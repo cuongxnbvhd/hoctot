@@ -8,7 +8,7 @@ Nếu Windows hỏi quyền mạng, chọn cho phép với mạng riêng (Privat
 
 ## 2. Đưa app lên mạng và cài lên iPad
 
-App nằm trên GitHub Pages: một địa chỉ `https://...` cố định, miễn phí. Kho trên GitHub phải để công khai (gói miễn phí yêu cầu vậy), nên trong thư mục này **không để tên thật, ảnh hay file sao lưu của cháu**. File `hoc-tot-*.json` đã được chặn sẵn, không bị đẩy lên.
+Địa chỉ của app: **https://cuongxnbvhd.github.io/hoctot/** (GitHub Pages, miễn phí). Đừng đổi tên kho sau khi đã cài lên iPad, vì kết quả học lưu theo địa chỉ. Kho trên GitHub phải để công khai (gói miễn phí yêu cầu vậy), nên trong thư mục này **không để tên thật, ảnh hay file sao lưu của cháu**. File `hoc-tot-*.json` đã được chặn sẵn, không bị đẩy lên.
 
 Cài lên iPad, làm một lần:
 

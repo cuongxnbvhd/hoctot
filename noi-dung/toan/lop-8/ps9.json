@@ -1,0 +1,60 @@
+{
+  "id": "ps9",
+  "ten": "Nhân, chia phân thức",
+  "lop": 8,
+  "sgk": "Toán 8, Bài 24",
+  "mo_ta": "Chặng cuối. Nhân chia phân thức là nhân chia phân số cộng với phân tích thành nhân tử.",
+  "y": [
+    {
+      "id": "a",
+      "ten": "Nhân phân thức",
+      "giang": [
+        { "dang": "chao", "noi": "Chào em! Sắp lên tới đỉnh núi rồi đấy. Hôm nay nhẹ nhàng thôi, mình nhân phân thức. Em nhìn bên trái, rồi thử nói xem bên phải làm thế nào?", "cot": ["$2/3 * 5/7 = 10/21$", "$2/x * 5/(x + 1)$"], "cho": 5 },
+        { "noi": "Tử nhân tử, mẫu nhân mẫu, chẳng khác chút nào. Hai nhân năm là mười. Còn mẫu thì cứ để dạng tích như thế, đừng nhân ra.", "cot": ["Tử nhân tử, mẫu nhân mẫu", "$= 10/(x(x + 1))$"] },
+        { "xoa": true, "noi": "Mẹo cũ của thầy vẫn còn nguyên: ngắm trước, rút gọn trước, rồi mới nhân. Bên phải, cụm x cộng một có ở cả trên lẫn dưới, bỏ đi. Còn x bình phương với x, thì rút gọn còn một chữ x.", "cot": ["$3/4 * 8/9 = 2/3$", "$(x + 1)/x * x^2/(x + 1) = x$"] },
+        { "xoa": true, "noi": "Giờ ta làm hẳn một bài đầy đủ. Em đừng sợ nó dài. Cứ hỏi mình một câu: chỗ nào tách được thành tích?", "bang": "$(x^2 - 4)/(3x) * 6/(x + 2)$", "cho": 4 },
+        { "noi": "Đúng chỗ ấy đấy, x bình phương trừ bốn. Tách thành x trừ hai, nhân x cộng hai. Rồi viết tất cả vào chung một phân thức.", "bang": "$= ((x - 2)(x + 2) * 6)/(3x * (x + 2))$" },
+        { "dang": "mung", "noi": "Giờ thì ngắm. Cụm x cộng hai, trên dưới đều có, bỏ đi. Sáu với ba, rút gọn còn hai. Thế là xong, gọn gàng.", "bang": "$= (2(x - 2))/x$" },
+        { "xoa": true, "noi": "Bạn nào nhân tung hết ra từ đầu thì khổ lắm. Nhân ra rồi, các cụm giống nhau trốn mất, tìm mỏi mắt không thấy. Nên nhớ thứ tự: phân tích, rút gọn, nhân sau cùng.", "bang": "**Phân tích → Rút gọn → Nhân**" },
+        { "xoa": true, "noi": "Đến em. Ngắm một lượt, xem cụm nào có cả trên lẫn dưới, rồi hãy chọn.", "bang": "$~x/(x - 5) * (x - 5)/3 = ?$", "chon": ["$x/3$", "$3x$", "$x/(x - 5)$"], "dung": 0, "khen": "Tinh mắt lắm! Bỏ cả cụm x trừ năm đi, còn lại x phần ba. Em ngắm trước, nên chẳng phải nhân gì nặng nhọc.", "khen_lai": "Phải rồi, x phần ba! Em ngắm kỹ lại một lượt, là thấy ngay chỗ nhầm.", "sua": [null, "Em bỏ cụm x trừ năm đúng rồi. Nhưng số ba đang nằm ở trên, hay ở dưới nhỉ? Em nhìn lại chỗ của nó, rồi chọn lại xem.", "Cụm x trừ năm có cả ở trên lẫn ở dưới, nên bỏ được hết. Còn số ba thì vẫn nằm ở mẫu, đừng để rơi mất. Em chọn lại xem."] },
+        { "xoa": true, "dang": "mung", "noi": "Em có thấy không, lên tới lớp tám rồi, mà đồ nghề vẫn là của lớp sáu, chỉ thêm việc phân tích thành nhân tử. Vào bài nhé, gần tới đỉnh rồi!", "bang": "Ngắm trước, **rút gọn trước**, nhân sau" }
+      ],
+      "ghi_nho": ["Nhân: tử nhân tử, mẫu nhân mẫu.", "Thứ tự làm: **phân tích thành nhân tử, rút gọn, rồi mới nhân**."],
+      "cau": [
+        { "id": "a1", "dang": "chon", "de": "Tính: $3/x * x^2/6$", "dung": "$x/2$", "bang": "3/x*x^2/6", "nhieu": [{ "c": "$2x$", "vi": "$3/6 = 1/2$, nên số 2 nằm ở mẫu." }, { "c": "$1/(2x)$", "vi": "$x^2$ ở tử nhiều thừa số x hơn nên x còn ở tử." }, { "c": "$x^2/2$", "vi": "Mẫu có x nên phải bỏ bớt một x ở tử." }], "goi_y": ["Viết chung: $(3 * x^2)/(x * 6)$"], "giai": ["$(3x^2)/(6x) = x/2$"] },
+        { "id": "a2", "dang": "chon", "de": "Tính: $(x + 3)/5 * 10/(x + 3)$", "dung": "$2$", "bang": "(x+3)/5*10/(x+3)", "nhieu": [{ "c": "$1/2$", "vi": "$10/5 = 2$, không phải $1/2$." }, { "c": "$2(x + 3)$", "vi": "$(x + 3)$ có ở cả tử và mẫu nên bỏ được." }, { "c": "$50$" }], "goi_y": ["$(x + 3)$ rút gọn với $(x + 3)$, 10 rút gọn với 5."], "giai": ["$((x + 3) * 10)/(5 * (x + 3)) = 10/5 = 2$"] },
+        { "id": "a3", "dang": "sap-xep", "de": "Xếp các bước tính $(2x + 4)/x * x/(x^2 - 4)$", "buoc": ["$(2x + 4)/x * x/(x^2 - 4)$", "$= ((2x + 4) * x)/(x(x^2 - 4))$", "$= (2(x + 2) * x)/(x(x - 2)(x + 2))$", "$= 2/(x - 2)$"], "goi_y": ["Viết chung một phân thức, phân tích, rồi rút gọn."], "giai": ["Viết chung, phân tích, rút gọn."] },
+        { "id": "a4", "dang": "tim-loi", "de": "Tìm dòng sai", "dong": ["$(x^2 - 1)/4 * 8/(x - 1)$", "$= ((x - 1)(x + 1) * 8)/(4(x - 1))$", "$= ((x + 1) * 8)/4$", "$= (x + 1)/2$"], "sai": 3, "sua": "$= 2(x + 1)$", "goi_y": ["$8/4$ bằng mấy?"], "giai": ["$8/4 = 2$ nên kết quả là $2(x + 1)$."] },
+        { "id": "a5", "dang": "chon", "de": "Tính: $(x^2 + 2x)/3 * 9/(x + 2)$", "dung": "$3x$", "bang": "(x^2+2x)/3*9/(x+2)", "nhieu": [{ "c": "$x/3$", "vi": "$9/3 = 3$ và nằm ở tử." }, { "c": "$3(x + 2)$", "vi": "Bỏ $(x + 2)$ thì còn lại $x$." }, { "c": "$3x^2$" }], "goi_y": ["$x^2 + 2x = x(x + 2)$"], "giai": ["$(x(x + 2) * 9)/(3(x + 2)) = 3x$"] },
+        { "id": "a6", "dang": "chon", "de": "Tính: $(x - 2)/6 * 3/(2 - x)$", "dung": "$-1/2$", "bang": "(x-2)/6*3/(2-x)", "nhieu": [{ "c": "$1/2$", "vi": "$2 - x = -(x - 2)$ nên phải có dấu trừ." }, { "c": "$-2$", "vi": "$3/6 = 1/2$, không phải 2." }, { "c": "$0$" }], "goi_y": ["$2 - x = -(x - 2)$"], "giai": ["$((x - 2) * 3)/(6 * (-(x - 2))) = -3/6 = -1/2$"] },
+        { "id": "a7", "dang": "chon", "de": "Hình chữ nhật có chiều dài $(x + 1)/2$ và chiều rộng $4/(x^2 + x)$ (với $x > 0$). Diện tích là gì?", "dung": "$2/x$", "bang": "(x+1)/2*4/(x^2+x)", "nhieu": [{ "c": "$2x$", "vi": "$x$ nằm ở mẫu: $x^2 + x = x(x + 1)$." }, { "c": "$2/(x + 1)$", "vi": "$(x + 1)$ đã rút gọn, còn lại $x$." }, { "c": "$4/x$", "vi": "Còn phải chia cho 2." }], "goi_y": ["Diện tích bằng dài nhân rộng.", "$x^2 + x = x(x + 1)$"], "giai": ["$((x + 1) * 4)/(2x(x + 1)) = 2/x$"] }
+      ]
+    },
+    {
+      "id": "b",
+      "ten": "Chia phân thức",
+      "giang": [
+        { "dang": "chao", "noi": "Chào em! Đây là chặng cuối trước khi lên tới đỉnh. Em còn nhớ chuyện ba lít nước cam, rót vào chai nửa lít không? Chia cho một phần hai, hoá ra là nhân với hai.", "bang": "$3 : 1/2 = 3 * 2 = 6$" },
+        { "xoa": true, "noi": "Phân thức cũng thế, chia là nhân với nghịch đảo. Ba chữ cũ vẫn dùng được: giữ, đổi, đảo.", "cot": ["$2/5 : 3/4 = 2/5 * 4/3$", "$2/x : 3/(x + 1) = 2/x * (x + 1)/3$"] },
+        { "noi": "Em nhìn cả hai bên xem. Phân thức đầu chẳng ai động vào. Chỉ có dấu chia đổi thành dấu nhân, và phân thức đứng sau thì lật ngược lại.", "bang": "**Giữ → Đổi → Đảo**" },
+        { "xoa": true, "noi": "Làm một bài đầy đủ nhé. Trước khi thầy viết, em nhẩm thử ba việc trong đầu: giữ gì, đổi gì, đảo gì?", "bang": "$(x^2 - 9)/x : (x + 3)/(2x)$", "cho": 5 },
+        { "noi": "Giữ phân thức đầu. Đổi chia thành nhân. Đảo phân thức sau, hai x nhảy lên trên, còn x cộng ba xuống dưới.", "bang": "$= (x^2 - 9)/x * (2x)/(x + 3)$" },
+        { "noi": "Từ đây là bài nhân hôm trước rồi. Lấy x bình phương trừ chín, tách thành x trừ ba, nhân x cộng ba.", "bang": "$= ((x - 3)(x + 3) * 2x)/(x(x + 3))$" },
+        { "dang": "mung", "noi": "Bỏ cụm x cộng ba, rồi bỏ luôn chữ x. Còn lại hai, nhân với cả cụm x trừ ba. Mẫu biến mất luôn!", "bang": "$= 2(x - 3)$" },
+        { "xoa": true, "noi": "Em thử nhé. Chưa cần ra đáp số, thầy chỉ hỏi bước đầu tiên thôi. Viết thế nào mới đúng?", "bang": "$~x/3 : (x + 1)/6 = ?$", "chon": ["$3/x * (x + 1)/6$", "$x/3 * 6/(x + 1)$", "$3/x * 6/(x + 1)$"], "dung": 1, "khen": "Chuẩn! Giữ phân thức đầu, chỉ lật phân thức sau. Bước đầu đúng, thì phần còn lại trôi chảy cả.", "khen_lai": "Đúng rồi! Phân thức đầu giữ nguyên, phân thức sau lật ngược. Giờ thì em chắc tay rồi.", "sua": ["Em đảo nhầm phân thức đứng trước mất rồi. Nhớ chuyện nước cam nhé: ba lít vẫn là ba lít, chỉ có cái chai là lật ngược thôi. Em chọn lại xem.", null, "Em lật cả hai mất rồi. Phân thức đầu thì giữ, chỉ đảo phân thức đứng sau dấu chia thôi. Em chọn lại xem."] },
+        { "xoa": true, "dang": "leo", "noi": "Em ngoái lại mà xem. Bắt đầu từ chuyện Nam với Hà chia bánh, mà giờ em đã chia được cả phân thức. Quy tắc nào cũng là người quen, chỉ thêm việc phân tích thành nhân tử.", "bang": "Phân thức = phân số + **phân tích thành nhân tử**" },
+        { "dang": "mung", "noi": "Thầy tự hào về em lắm. Còn mấy bước nữa thôi là tới đỉnh. Vào làm nốt nhé, lên đấy mình ngắm cảnh!" }
+      ],
+      "ghi_nho": ["Chia: **giữ** phân thức đầu, **đổi** chia thành nhân, **đảo** phân thức sau.", "Sau đó làm như phép nhân: phân tích, rút gọn, nhân."],
+      "cau": [
+        { "id": "b1", "dang": "chon", "de": "Phân thức nghịch đảo của $(x - 1)/(x + 2)$ (với $x != 1$) là gì?", "dung": "$(x + 2)/(x - 1)$", "nhieu": [{ "c": "$-(x - 1)/(x + 2)$", "vi": "Đó là phân thức **đối**, không phải nghịch đảo." }, { "c": "$(x + 1)/(x - 2)$", "vi": "Đổi chỗ tử và mẫu, không đổi dấu bên trong." }, { "c": "$(1 - x)/(x + 2)$" }], "goi_y": ["Đổi chỗ tử và mẫu cho nhau."], "giai": ["$(x - 1)/(x + 2) * (x + 2)/(x - 1) = 1$"] },
+        { "id": "b2", "dang": "chon", "de": "Tính: $4/x : 2/x^2$", "dung": "$2x$", "bang": "4/x:(2/x^2)", "nhieu": [{ "c": "$8/x^3$", "vi": "Em chưa đảo phân thức đứng sau." }, { "c": "$2/x$", "vi": "$x^2$ sau khi đảo nằm ở tử." }, { "c": "$x/2$", "vi": "Em đã đảo nhầm phân thức đứng trước." }], "goi_y": ["$4/x * x^2/2$"], "giai": ["$4/x * x^2/2 = (4x^2)/(2x) = 2x$"] },
+        { "id": "b3", "dang": "tim-loi", "de": "Tìm dòng sai", "dong": ["$x/5 : (x + 1)/10$", "$= 5/x * (x + 1)/10$", "$= (x + 1)/(2x)$"], "sai": 1, "sua": "$= x/5 * 10/(x + 1) = (2x)/(x + 1)$", "goi_y": ["Phải đảo phân thức nào?"], "giai": ["Giữ $x/5$, đảo $(x + 1)/10$.", "$x/5 * 10/(x + 1) = (2x)/(x + 1)$"] },
+        { "id": "b4", "dang": "sap-xep", "de": "Xếp các bước tính $(x^2 - 4)/6 : (x - 2)/3$", "buoc": ["$(x^2 - 4)/6 : (x - 2)/3$", "$= (x^2 - 4)/6 * 3/(x - 2)$", "$= ((x - 2)(x + 2) * 3)/(6(x - 2))$", "$= (x + 2)/2$"], "goi_y": ["Đổi chia thành nhân trước tiên."], "giai": ["Đổi thành phép nhân, phân tích, rút gọn."] },
+        { "id": "b5", "dang": "chon", "de": "Tính: $(x + 1)/(x - 1) : (x + 1)$", "dung": "$1/(x - 1)$", "bang": "(x+1)/(x-1):(x+1)", "nhieu": [{ "c": "$(x + 1)^2/(x - 1)$", "vi": "Đó là phép nhân. Phép chia phải nhân với $1/(x + 1)$." }, { "c": "$x - 1$", "vi": "$(x - 1)$ vẫn nằm ở mẫu." }, { "c": "$1$" }], "goi_y": ["$x + 1 = (x + 1)/1$ nên nghịch đảo là $1/(x + 1)$"], "giai": ["$(x + 1)/(x - 1) * 1/(x + 1) = 1/(x - 1)$"] },
+        { "id": "b6", "dang": "ghep", "de": "Ghép phép tính với kết quả", "cap": [["$x : 1/x$", "$x^2$"], ["$1/x : x$", "$1/x^2$"], ["$x^2 : x/2$", "$2x$"], ["$x/2 : x^2$", "$1/(2x)$"]], "goi_y": ["$1/x : x = 1/x * 1/x$"], "giai": ["$x : 1/x = x * x = x^2$", "$1/x : x = 1/x^2$", "$x^2 : x/2 = x^2 * 2/x = 2x$", "$x/2 : x^2 = x/2 * 1/x^2 = 1/(2x)$"] },
+        { "id": "b7", "dang": "chon", "de": "Tính: $(x^2 + 6x + 9)/(x - 1) : (x + 3)/(2x - 2)$", "dung": "$2(x + 3)$", "bang": "(x^2+6x+9)/(x-1):((x+3)/(2x-2))", "nhieu": [{ "c": "$2$", "vi": "$(x + 3)^2$ bỏ một thừa số thì vẫn còn một." }, { "c": "$(x + 3)/2$", "vi": "$2(x - 1)$ sau khi đảo nằm ở tử." }, { "c": "$x + 3$", "vi": "Còn thiếu số 2: $2x - 2 = 2(x - 1)$" }], "goi_y": ["Đổi thành: $(x + 3)^2/(x - 1) * (2(x - 1))/(x + 3)$", "Bỏ $(x - 1)$ và một thừa số $(x + 3)$."], "giai": ["$((x + 3)^2 * 2(x - 1))/((x - 1)(x + 3)) = 2(x + 3)$"] }
+      ]
+    }
+  ]
+}

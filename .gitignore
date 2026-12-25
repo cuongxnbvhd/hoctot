@@ -1,0 +1,6 @@
+# Máy phát hành tự tạo lại file này
+sw.js
+.claude/
+node_modules/
+# Bản sao lưu tiến độ của cháu: không bao giờ đưa lên mạng
+hoc-tot-*.json

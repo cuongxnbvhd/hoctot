@@ -1,0 +1,69 @@
+{
+  "id": "ps2",
+  "ten": "Quy đồng và so sánh",
+  "lop": 6,
+  "sgk": "Toán 6, Bài 24",
+  "mo_ta": "Đưa hai phân số về cùng mẫu. Đây là kĩ năng dùng lại nguyên vẹn khi cộng phân thức ở lớp 8.",
+  "y": [
+    {
+      "id": "a",
+      "ten": "Quy đồng mẫu số",
+      "giang": [
+        { "dang": "chao", "noi": "Chào em! Thầy đố nhé. Trong ví có hai tờ năm nghìn và ba tờ hai nghìn. Tất cả là năm tờ. Nhưng nếu ai hỏi em có bao nhiêu tiền, em có trả lời là năm không?", "cot": ["2 tờ **5 nghìn**", "3 tờ **2 nghìn**"] },
+        { "noi": "Không đời nào, đúng không? Mỗi loại một giá, đâu có đếm gộp được. Em phải đổi hết ra nghìn đồng đã. Mười nghìn, với sáu nghìn. Lúc ấy mới gộp được, thành mười sáu nghìn.", "cot": ["là 10 nghìn", "là 6 nghìn"] },
+        { "xoa": true, "noi": "Phân số cũng thế. Một phần sáu với ba phần tư là hai loại miếng, to nhỏ khác nhau. Để nguyên thế này thì khó so, mà cộng cũng chưa được.", "hinh": {"loai":"thanh","ds":[{"tu":1,"mau":6,"nhan":"$1/6$"},{"tu":3,"mau":4,"nhan":"$3/4$"}]} },
+        { "noi": "Muốn gộp được, mình phải cắt lại cho mọi miếng to bằng nhau. Việc ấy có cái tên nghe rất oai, là quy đồng mẫu số. Thật ra chỉ là đổi về cùng một loại thôi.", "bang": "**Quy đồng** = đổi về **cùng một mẫu**" },
+        { "xoa": true, "noi": "Vậy cắt thành bao nhiêu miếng thì vừa cho cả hai? Phải là một số chia hết cho sáu, lại chia hết cho cả bốn. Em nhẩm thử xem, số nào nhỏ nhất làm được việc ấy?", "bang": "$1/6$ và $3/4$", "cho": 5 },
+        { "noi": "Thầy thì nhẩm từ mẫu lớn: sáu, rồi mười hai, rồi mười tám. Sáu chia bốn không hết. Mười hai chia bốn thì hết. Dừng luôn ở mười hai, đấy chính là bội chung nhỏ nhất của sáu và bốn.", "bang": "**Mẫu chung:** $bcnn(6;4) = 12$" },
+        { "noi": "Tiếp theo, mỗi mẫu phải nhân với mấy để lên được mười hai? Sáu thì nhân hai. Bốn thì nhân ba. Hai số này gọi là thừa số phụ.", "bang": "**Thừa số phụ:** $12:6 = 2$ và $12:4 = 3$" },
+        { "xoa": true, "noi": "Còn bước cuối thì em biết rồi đấy. Vẫn là câu hôm trước: trên sao, dưới vậy. Mẫu nhân mấy, tử nhân mấy.", "bang": "$1/6 = (1*2)/(6*2) = 2/12$ và $3/4 = (3*3)/(4*3) = 9/12$" },
+        { "dang": "mung", "noi": "Em nhìn lại hai cái bánh xem. Giờ miếng nào cũng to bằng nhau rồi. Hai miếng, với chín miếng. Muốn so hay muốn cộng, đều dễ cả.", "hinh": {"loai":"thanh","ds":[{"tu":2,"mau":12,"nhan":"$2/12$"},{"tu":9,"mau":12,"nhan":"$9/12$"}]} },
+        { "xoa": true, "noi": "Thầy tóm lại ba bước nhé. Một, tìm mẫu chung. Hai, tìm thừa số phụ. Ba, nhân cả tử lẫn mẫu.", "bang": "**Mẫu chung → Thừa số phụ → Nhân cả tử và mẫu**" },
+        { "xoa": true, "noi": "Em thử bước đầu tiên nhé, vì bước này quan trọng nhất. Một phần hai và một phần năm, mẫu chung nhỏ nhất là bao nhiêu?", "bang": "$1/2$ và $1/5$", "chon": ["7", "10", "20"], "dung": 1, "khen": "Chuẩn rồi! Mười chia hết cho hai, lại chia hết cho năm, mà không còn số nào nhỏ hơn làm được thế.", "khen_lai": "Đúng rồi, là mười! Em đã biết tự thử: chia cho hai được, chia cho năm cũng được. Cứ thử như thế là chắc ăn.", "sua": ["Hình như em lấy hai cộng năm. Thử lại mà xem, bảy có chia hết cho hai không? Mẫu chung phải chia hết cho cả hai mẫu cơ. Em chọn lại xem.", null, "Hai mươi cũng dùng được đấy, không sai đâu. Nhưng thầy đang tìm số nhỏ nhất, để tính cho nhẹ. Có số nào bé hơn hai mươi mà vẫn chia hết cho cả hai và năm không?"] },
+        { "xoa": true, "noi": "Thêm một mẹo nữa, hay gặp lắm. Một phần ba và năm phần mười hai. Em để ý hai cái mẫu xem, mười hai với ba có gì đặc biệt?", "bang": "$1/3$ và $5/12$", "cho": 4 },
+        { "noi": "Mười hai chia hết luôn cho ba! Thế thì mẫu chung có sẵn rồi, chính là mười hai. Em chỉ phải đổi một phân số, còn phân số kia ngồi chơi.", "bang": "$1/3 = (1*4)/(3*4) = 4/12$, giữ nguyên $5/12$" },
+        { "xoa": true, "noi": "Có một chỗ nhiều bạn quên, thầy dặn trước. Đổi mẫu xong, đừng bỏ quên cái tử. Một phần sáu mà viết thành một phần mười hai, là mất đứt nửa miếng bánh đấy.", "bang": "$1/6 != 1/12$" },
+        { "dang": "mung", "noi": "Vậy là em đổi được các phân số về cùng một loại rồi. Bài sau, mình dùng nó để phân xử xem phân số nào lớn hơn. Còn giờ, vào luyện vài câu cho quen tay nào!", "bang": "Nhớ nhé: **cùng loại** rồi mới so, mới cộng" }
+      ],
+      "ghi_nho": ["Quy đồng 3 bước: **mẫu chung** (BCNN các mẫu), **thừa số phụ**, rồi **nhân cả tử và mẫu**.", "Mẫu lớn chia hết cho mẫu bé thì lấy luôn mẫu lớn làm mẫu chung."],
+      "cau": [
+        { "id": "a1", "dang": "dien", "tham": { "b": "3..9", "d": "4..12" }, "voi": ["b != d", "bcnn(b;d) <= 60"], "de": "Mẫu chung nhỏ nhất của $1/{b}$ và $1/{d}$ là số nào?", "dap": "{bcnn(b;d)}", "goi_y": ["Tìm số nhỏ nhất chia hết cho cả ${b}$ và ${d}$.", "Thử lần lượt các bội của ${d}$: ${d}$, ${2*d}$, ${3*d}$… Số nào chia hết cho ${b}$?"], "giai": ["$bcnn({b};{d}) = {bcnn(b;d)}$"] },
+        { "id": "a2", "dang": "dien", "tham": { "b": "3|4|5|6|8", "d": "4|6|10|12|9", "a": "1..4" }, "voi": ["b != d", "a < b", "bcnn(b;d) <= 40", "bcnn(b;d) != b"], "de": "Quy đồng với mẫu chung ${bcnn(b;d)}$: $~{a}/{b} = ?/{bcnn(b;d)}$", "dap": "{a*bcnn(b;d)/b}", "goi_y": ["Thừa số phụ: ${bcnn(b;d)} : {b} = {bcnn(b;d)/b}$", "Nhân tử ${a}$ với ${bcnn(b;d)/b}$."], "giai": ["Thừa số phụ là ${bcnn(b;d)/b}$.", "Tử mới: ${a} * {bcnn(b;d)/b} = {a*bcnn(b;d)/b}$"] },
+        { "id": "a3", "dang": "sap-xep", "de": "Xếp các bước quy đồng $5/6$ và $3/8$", "buoc": ["Mẫu chung: $bcnn(6;8) = 24$", "Thừa số phụ: $24:6 = 4$ và $24:8 = 3$", "Nhân: $(5*4)/(6*4)$ và $(3*3)/(8*3)$", "Kết quả: $20/24$ và $9/24$"], "goi_y": ["Chưa có mẫu chung thì chưa tìm được thừa số phụ."], "giai": ["Mẫu chung, thừa số phụ, nhân, kết quả."] },
+        { "id": "a4", "dang": "chon", "de": "Quy đồng $2/3$ và $1/4$ được cặp nào?", "dung": "$8/12$ và $3/12$", "nhieu": [{ "c": "$2/12$ và $1/12$", "vi": "Chỉ đổi mẫu mà quên nhân tử." }, { "c": "$3/7$ và $4/7$", "vi": "Mẫu chung không phải là tổng hai mẫu." }, { "c": "$6/12$ và $4/12$", "vi": "Thừa số phụ bị đổi chỗ: $12:3 = 4$ dành cho $2/3$." }], "goi_y": ["Mẫu chung là 12.", "Thừa số phụ của $2/3$ là 4, của $1/4$ là 3."], "giai": ["$2/3 = (2*4)/(3*4) = 8/12$", "$1/4 = (1*3)/(4*3) = 3/12$"] },
+        { "id": "a5", "dang": "tim-loi", "de": "Bạn Bình đưa $3/5$ về mẫu 20. Dòng nào sai?", "dong": ["$3/5$", "$= (3*4)/(5*4)$", "$= 7/20$"], "sai": 2, "sua": "$= 12/20$", "goi_y": ["Tính lại $3*4$."], "giai": ["$3*4 = 12$, không phải 7. Bình đã cộng thay vì nhân."] },
+        { "id": "a6", "dang": "chon", "de": "Mẫu chung nhỏ nhất của $1/2$, $1/3$ và $1/4$ là số nào?", "dung": "12", "nhieu": [{ "c": "24", "vi": "24 là mẫu chung nhưng chưa nhỏ nhất." }, { "c": "9", "vi": "9 không chia hết cho 2 và 4." }, { "c": "6", "vi": "6 không chia hết cho 4." }], "goi_y": ["Lấy các bội của 4: 4, 8, 12… Số nào chia hết cho cả 2 và 3?"], "giai": ["12 chia hết cho 2, 3 và 4, và là số nhỏ nhất như vậy."] },
+        { "id": "a7", "dang": "dien", "tham": { "b": "2..6", "k": "2..5", "a": "1..5" }, "voi": ["a < b", "ucln(a;b) = 1"], "de": "Để quy đồng ${a}/{b}$ và $1/{b*k}$, ta đổi $~{a}/{b} = ?/{b*k}$", "dap": "{a*k}", "goi_y": ["${b*k}$ chia hết cho ${b}$, nên chỉ cần đổi một phân số.", "${b*k} : {b} = {k}$"], "giai": ["${a}/{b} = ({a}*{k})/({b}*{k}) = {a*k}/{b*k}$"] }
+      ]
+    },
+    {
+      "id": "b",
+      "ten": "So sánh hai phân số",
+      "giang": [
+        { "dang": "chao", "noi": "Chào em! Nam với Hà đang cãi nhau, chẳng ai chịu ai. Nam sút bốn quả, vào ba. Hà sút bảy quả, vào năm. Bạn nào cũng bảo mình sút chuẩn hơn.", "cot": ["**Nam:** vào $3/4$ số quả", "**Hà:** vào $5/7$ số quả"] },
+        { "noi": "Em làm trọng tài nhé. Chưa cần tính, cứ nhìn rồi đoán thôi. Ai sút chuẩn hơn?", "doan": true, "chon": ["Nam", "Hà", "Bằng nhau"], "dap": ["Em nghiêng về Nam à? Khoan công bố vội, trọng tài thì phải có bằng chứng. Mình đi tìm nhé.", "Hà vào nhiều quả hơn thật. Nhưng Hà cũng được sút nhiều lần hơn. Mình đi tìm bằng chứng nhé.", "Đúng là hai bạn sát nhau lắm, nhìn bằng mắt khó mà biết. Mình đi tìm bằng chứng nhé."] },
+        { "xoa": true, "noi": "Làm việc dễ trước đã. Nếu các miếng to bằng nhau thì sao? Ba phần bảy với năm phần bảy, em nhìn hình là biết ngay.", "hinh": {"loai":"thanh","ds":[{"tu":3,"mau":7,"nhan":"$3/7$"},{"tu":5,"mau":7,"nhan":"$5/7$"}]} },
+        { "noi": "Miếng to như nhau, thì bên nào nhiều miếng hơn, bên ấy lớn hơn. Nói theo kiểu toán học là: cùng mẫu dương, tử lớn hơn thì phân số lớn hơn.", "bang": "$3/7 < 5/7$ vì $3 < 5$" },
+        { "xoa": true, "noi": "Quay lại vụ của Nam và Hà. Một bên chia bốn, một bên chia bảy, miếng to miếng nhỏ, nên chưa phân xử được. Em nhớ hôm trước mình làm gì để các miếng to bằng nhau không?", "bang": "So sánh $3/4$ và $5/7$", "cho": 4 },
+        { "noi": "Quy đồng, đúng rồi! Bốn với bảy thì mẫu chung là hai mươi tám. Nam được hai mươi mốt phần. Hà được hai mươi phần.", "bang": "$3/4 = 21/28$ và $5/7 = 20/28$" },
+        { "dang": "mung", "noi": "Ôi, hơn nhau có đúng một phần hai mươi tám thôi! Nam thắng sát nút. Không quy đồng thì trọng tài nào cũng chịu.", "bang": "$21/28 > 20/28$ nên $3/4 > 5/7$" },
+        { "xoa": true, "noi": "Cách ấy lúc nào cũng dùng được. Nhưng có khi chỉ cần liếc mắt là xong. Chín phần tám, với mười một phần mười hai. Cái nào quá một cái bánh, cái nào chưa đủ một cái?", "bang": "$9/8$ và $11/12$", "cho": 5 },
+        { "noi": "Chín phần tám là hơn một cái bánh rồi. Mười một phần mười hai thì còn thiếu một miếng mới đủ cái. Vậy khỏi cần quy đồng, chín phần tám lớn hơn.", "bang": "$9/8 > 1$ còn $11/12 < 1$ nên $9/8 > 11/12$" },
+        { "xoa": true, "noi": "Câu này gài bẫy nhiều bạn lắm, em cẩn thận nhé. Ba phần năm với ba phần tám, số nào lớn hơn? Cứ nghĩ tới cái bánh.", "bang": "$3/5$ và $3/8$", "chon": ["$3/5$ lớn hơn", "$3/8$ lớn hơn"], "dung": 0, "khen": "Em không mắc bẫy! Bánh chia năm thì miếng to hơn bánh chia tám. Cùng lấy ba miếng, miếng to hơn thì được nhiều hơn.", "khen_lai": "Đúng rồi! Em vừa tự gỡ được cái bẫy đấy. Càng chia nhiều phần, miếng bánh càng bé đi.", "sua": [null, "Tám lớn hơn năm, nên em thấy ba phần tám lớn hơn, phải không? Thầy hỏi nhé: một cái bánh chia cho tám người, với chia cho năm người, bên nào miếng to hơn? Em chọn lại xem."] },
+        { "xoa": true, "noi": "Em nhìn hình mà xem. Cùng ba miếng, nhưng miếng chia năm dài hơn hẳn. Vậy khi cùng tử, mẫu càng bé thì phân số càng lớn.", "hinh": {"loai":"thanh","ds":[{"tu":3,"mau":5,"nhan":"$3/5$"},{"tu":3,"mau":8,"nhan":"$3/8$"}]}, "bang": "**Cùng tử** dương: mẫu bé hơn thì phân số lớn hơn" },
+        { "xoa": true, "noi": "Vậy gặp bài so sánh, em hỏi lần lượt ba câu. Có cùng mẫu, hay cùng tử không? Có cái nào hơn một, cái nào kém một không? Nếu không, thì quy đồng.", "bang": "**Cùng mẫu, cùng tử? → So với 1? → Quy đồng**" },
+        { "dang": "mung", "noi": "Làm trọng tài là phải có lý lẽ, mà giờ em có đủ lý lẽ rồi. Vào phân xử mấy vụ tiếp theo nào!", "bang": "Nói hơn kém thì phải có **bằng chứng**" }
+      ],
+      "ghi_nho": ["Khác mẫu thì **quy đồng** rồi so sánh hai tử.", "Mẹo: so với 1, hoặc nếu **cùng tử** (dương) thì mẫu bé hơn là phân số lớn hơn."],
+      "cau": [
+        { "id": "b1", "dang": "chon", "de": "Dấu nào đúng? $5/9$ … $7/9$", "dung": "Nhỏ hơn (<)", "nhieu": ["Lớn hơn (>)", "Bằng nhau (=)"], "goi_y": ["Hai phân số cùng mẫu thì so sánh hai tử."], "giai": ["$5 < 7$ nên $5/9 < 7/9$"] },
+        { "id": "b2", "dang": "chon", "de": "Phân số nào lớn hơn: $2/3$ hay $3/5$?", "dung": "$2/3$", "nhieu": [{ "c": "$3/5$", "vi": "Tử lớn hơn chưa chắc phân số lớn hơn, vì hai mẫu khác nhau." }], "giai": ["$2/3 = 10/15$ và $3/5 = 9/15$", "$10/15 > 9/15$ nên $2/3 > 3/5$"] },
+        { "id": "b3", "dang": "chon", "de": "Phân số nào lớn hơn 1?", "dung": "$8/7$", "nhieu": [{ "c": "$7/8$", "vi": "Tử bé hơn mẫu nên nhỏ hơn 1." }, { "c": "$9/9$", "vi": "$9/9 = 1$, chưa lớn hơn 1." }, { "c": "$99/100$", "vi": "Rất gần 1 nhưng vẫn nhỏ hơn 1." }], "goi_y": ["Lớn hơn 1 khi tử lớn hơn mẫu."], "giai": ["$8/7 > 7/7$ nên $8/7 > 1$"] },
+        { "id": "b4", "dang": "sap-xep", "de": "Xếp từ bé đến lớn", "buoc": ["$1/4$", "$1/3$", "$1/2$", "$2/3$", "$3/4$"], "goi_y": ["Đưa hết về mẫu 12: $1/2 = 6/12$, $1/3 = 4/12$…"], "giai": ["Mẫu 12: $3/12 < 4/12 < 6/12 < 8/12 < 9/12$"] },
+        { "id": "b5", "dang": "tim-loi", "de": "Bạn Chi so sánh $4/5$ và $5/6$. Câu nào sai?", "dong": ["Mẫu chung: $bcnn(5;6) = 30$", "$4/5 = 24/30$", "$5/6 = 25/30$", "Vì $24 < 25$ nên $~4/5 > 5/6$"], "sai": 3, "sua": "Vì $24 < 25$ nên $4/5 < 5/6$", "khong_kiem": true, "goi_y": ["Quy đồng đã đúng chưa? Rồi xem lại kết luận."], "giai": ["Cùng mẫu 30, tử nào bé hơn thì phân số bé hơn: $4/5 < 5/6$"] },
+        { "id": "b6", "dang": "chon", "de": "Lớp 8A có $3/8$ số bạn thích bóng đá, $5/12$ số bạn thích cầu lông. Môn nào được thích nhiều hơn?", "dung": "Cầu lông", "nhieu": [{ "c": "Bóng đá", "vi": "Em quy đồng về mẫu 24 rồi so sánh hai tử." }, "Bằng nhau"], "goi_y": ["Mẫu chung của 8 và 12 là 24.", "$3/8 = 9/24$. Còn $5/12$ thì sao?"], "giai": ["$3/8 = 9/24$ và $5/12 = 10/24$", "$9/24 < 10/24$ nên cầu lông được thích nhiều hơn."] },
+        { "id": "b7", "dang": "chon", "de": "Cho $~a = 7/20$ và $~b = 7/15$. Khẳng định nào đúng?", "dung": "$a < b$", "nhieu": [{ "c": "$a > b$", "vi": "Cùng tử thì mẫu **lớn** hơn cho phân số **bé** hơn." }, "$~a = b$"], "goi_y": ["Hai phân số cùng tử 7. Chia làm 20 phần hay 15 phần thì mỗi phần to hơn?"], "giai": ["Cùng tử dương, $20 > 15$ nên $7/20 < 7/15$"] }
+      ]
+    }
+  ]
+}

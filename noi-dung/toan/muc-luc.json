@@ -1,0 +1,20 @@
+{
+  "mach": [
+    {
+      "id": "phan-so",
+      "ten": "Phân số đến Phân thức",
+      "dich": "Đỉnh Phân thức lớp 8",
+      "chang": [
+        { "id": "ps1", "lop": 6, "ten": "Phân số bằng nhau", "file": "lop-6/ps1.json" },
+        { "id": "ps2", "lop": 6, "ten": "Quy đồng và so sánh", "file": "lop-6/ps2.json" },
+        { "id": "ps3", "lop": 6, "ten": "Cộng, trừ phân số", "file": "lop-6/ps3.json" },
+        { "id": "ps4", "lop": 6, "ten": "Nhân, chia phân số", "file": "lop-6/ps4.json" },
+        { "id": "ps5", "lop": 7, "ten": "Số hữu tỉ và luỹ thừa", "file": "lop-7/ps5.json" },
+        { "id": "ps6", "lop": 8, "ten": "Phân tích thành nhân tử", "file": "lop-8/ps6.json" },
+        { "id": "ps7", "lop": 8, "ten": "Phân thức và rút gọn", "file": "lop-8/ps7.json" },
+        { "id": "ps8", "lop": 8, "ten": "Cộng, trừ phân thức", "file": "lop-8/ps8.json" },
+        { "id": "ps9", "lop": 8, "ten": "Nhân, chia phân thức", "file": "lop-8/ps9.json" }
+      ]
+    }
+  ]
+}

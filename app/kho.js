@@ -1,0 +1,24 @@
+// Tiến độ học, lưu ngay trong máy. Bật "Bố mẹ xem từ xa" thì dong-bo.js gửi thêm một bản lên kho gia đình.
+const KHOA = 'hoctot.v1';
+const MOI = () => ({ phienBan: 1, ten: '', met: 0, cau: {}, y: {}, chang: {}, ngay: {}, thuong: [], ma: '', tieng: true, tocDo: 1, saoLuu: '' });
+
+let dl = MOI();
+try { dl = { ...MOI(), ...JSON.parse(localStorage.getItem(KHOA) || '{}') }; } catch (e) { /* dữ liệu hỏng thì bắt đầu lại */ }
+
+export const kho = () => dl;
+let banGoc = null, nghe = null;      // banGoc: bố mẹ đang xem bản của con, mọi thay đổi chỉ là xem thử, không ghi lại
+export const khiLuu = (f) => { nghe = f; };
+export const dangXem = () => banGoc !== null;
+export function xemKho(moi, doiNgay = true) { kiemKho(moi); banGoc = JSON.stringify(moi); if (doiNgay) veBanGoc(); }
+export function veBanGoc() { if (banGoc !== null) dl = { ...MOI(), ...JSON.parse(banGoc) }; }
+export function luu() { if (banGoc !== null) return true; if (nghe) nghe(); try { localStorage.setItem(KHOA, JSON.stringify(dl)); return true; } catch (e) { return false; } }
+function kiemKho(moi) { if (!moi || moi.phienBan !== 1 || typeof moi.cau !== 'object' || typeof moi.ngay !== 'object') throw new Error('Đây không phải bản lưu tiến độ của Học Tốt.'); }
+export function thayKho(moi) {
+  kiemKho(moi);
+  dl = { ...MOI(), ...moi }; luu();
+}
+export function xoaTienDo() { const { ma, thuong, tieng, tocDo } = dl; dl = { ...MOI(), ma, thuong, tieng, tocDo }; luu(); }
+
+const hai = (n) => String(n).padStart(2, '0');
+export function ngayISO(lech = 0) { const d = new Date(); d.setHours(12, 0, 0, 0); d.setDate(d.getDate() + lech); return `${d.getFullYear()}-${hai(d.getMonth() + 1)}-${hai(d.getDate())}`; }
+export function homNay() { return (dl.ngay[ngayISO()] = dl.ngay[ngayISO()] || { giay: 0, cau: 0, dung: 0, luot: 0, met: 0 }); }

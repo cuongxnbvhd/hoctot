@@ -1,0 +1,91 @@
+{
+  "id": "ps5",
+  "ten": "Số hữu tỉ và luỹ thừa",
+  "lop": 7,
+  "sgk": "Toán 7, Bài 1 đến Bài 4",
+  "mo_ta": "Thêm số âm, thêm luỹ thừa, và biết tính cái gì trước. Phần này giúp em không sai dấu ở lớp 8.",
+  "y": [
+    {
+      "id": "a",
+      "ten": "Tính với số hữu tỉ âm",
+      "giang": [
+        { "dang": "chao", "noi": "Chào em, lên lớp bảy rồi! Thầy đố nhé. Trên đỉnh núi, sáng hôm trước âm ba độ, sáng hôm sau âm năm độ. Hôm nào rét hơn?", "doan": true, "chon": ["Hôm $-3$ độ", "Hôm $-5$ độ"], "dap": ["Ba bé hơn năm, nên dễ tưởng âm ba rét hơn. Nhưng em nghĩ tới cái nhiệt kế mà xem, âm năm còn tụt sâu hơn nữa.", "Chuẩn rồi. Âm năm tụt sâu hơn, nên rét hơn. Gặp số âm, cứ nghĩ tới cái nhiệt kế như thế."] },
+        { "xoa": true, "noi": "Đặt cái nhiệt kế nằm ngang, ta có trục số. Số âm ở bên trái số không. Càng sang trái thì càng nhỏ. Âm ba phần tư nằm bên này, còn một phần hai nằm bên kia.", "hinh": {"loai":"truc","tu":-2,"den":2,"chia":4,"diem":[{"x":"-3/4","nhan":"$-3/4$"},{"x":"1/2","nhan":"$1/2$"}]} },
+        { "xoa": true, "noi": "Những số viết được thành phân số, kể cả số âm, số nguyên, hay không phẩy năm, đều có chung một tên: số hữu tỉ. Tên thì mới, nhưng toàn người quen cả.", "bang": "$0,5 = 1/2$ và $-3 = (-3)/1$ đều là **số hữu tỉ**" },
+        { "xoa": true, "noi": "Nhân chia với số âm, thầy không tính vội. Dấu trước, số sau. Hai số cùng dấu thì ra dương. Hai số khác dấu thì ra âm.", "bang": "**Cùng dấu:** ra dương. **Khác dấu:** ra âm." },
+        { "noi": "Âm hai phần ba, nhân âm ba phần năm. Dấu trước đã: hai số cùng âm, nên kết quả dương. Giờ yên tâm quên dấu đi, rút gọn số ba, còn hai phần năm.", "bang": "$(-2/3) * (-3/5) = 2/5$" },
+        { "noi": "Có số thập phân xen vào, thì đổi ra phân số rồi làm như cũ. Không phẩy sáu là ba phần năm. Khác dấu, nên kết quả âm. Rút gọn xong, còn âm một phần ba.", "bang": "$0,6 * (-5/9) = 3/5 * (-5/9) = -1/3$" },
+        { "xoa": true, "noi": "Giờ em tập trung nhé, vì chỗ này nhiều bạn mất điểm nhất, từ lớp bảy tới tận lớp chín. Đó là bỏ ngoặc, khi đằng trước có dấu trừ. Em tính thử bài này xem.", "bang": "$10 - (6 - 4)$", "cho": 5 },
+        { "noi": "Trong ngoặc là hai, mười trừ hai còn tám. Nhưng nếu bỏ ngoặc mà chẳng đổi gì, thì mười trừ sáu, trừ bốn, chẳng còn gì. Sai hẳn!", "bang": "$10 - (6 - 4) = 8$ nhưng $10 - 6 - 4 = 0$" },
+        { "noi": "Phải là mười trừ sáu, cộng bốn. Được tám, khớp rồi. Dấu trừ trước ngoặc giống như cơn gió ngược: ai ở trong ngoặc cũng bị lật dấu, không chừa một ai.", "bang": "$10 - (6 - 4) = 10 - 6 + 4 = 8$" },
+        { "xoa": true, "noi": "Phân số cũng y như vậy. Một phần hai đang dương, ra ngoài thành âm. Trừ một phần ba, ra ngoài thành cộng.", "bang": "$-(1/2 - 1/3) = -1/2 + 1/3$" },
+        { "xoa": true, "noi": "Em thử nhé, lần này có cả chữ x. Hai, trừ đi cả cụm x trừ năm. Bỏ ngoặc ra thì được gì?", "bang": "$~2 - (x - 5) = ?$", "chon": ["$2 - x - 5$", "$2 - x + 5$", "$2 + x - 5$"], "dung": 1, "khen": "Không sót một ai! Cả x lẫn năm đều bị lật dấu. Giữ được thói quen này, lên lớp tám em sẽ nhàn lắm.", "khen_lai": "Đúng rồi! Lật dấu hết, không sót ai. Em nhớ lấy chỗ vừa vấp nhé, lần sau sẽ không quên nữa.", "sua": ["Em lật dấu của x rồi, đúng. Nhưng trong ngoặc còn một bạn bị bỏ quên. Trừ năm, ra ngoài phải thành gì? Em chọn lại xem.", null, "Hình như em quên mất dấu trừ đứng trước ngoặc. Nó lật dấu tất cả mọi bạn ở bên trong đấy. Chữ x đang dương, ra ngoài thì thành gì? Em chọn lại xem."] },
+        { "xoa": true, "dang": "mung", "noi": "Hôm nay em giữ lấy hai câu thôi. Nhân chia thì dấu trước, số sau. Trước ngoặc có dấu trừ thì lật dấu hết. Hai câu ấy sẽ theo em tới tận phòng thi. Vào bài nào!", "bang": "**Dấu trước, số sau.** Dấu trừ trước ngoặc: **lật dấu hết**." }
+      ],
+      "ghi_nho": ["Nhân, chia: **cùng dấu ra dương, khác dấu ra âm**.", "Trước ngoặc có dấu trừ: bỏ ngoặc phải **đổi dấu mọi số hạng** bên trong.", "Có số thập phân thì đổi ra phân số rồi tính."],
+      "cau": [
+        { "id": "a1", "dang": "chon", "de": "Số nào nhỏ nhất?", "dung": "$-3/2$", "nhieu": [{ "c": "$-1/2$", "vi": "$-1/2$ nằm bên phải $-3/2$ trên trục số nên lớn hơn." }, "0", "$1/4$"], "goi_y": ["Số càng nằm bên trái trục số thì càng nhỏ."], "giai": ["$-3/2 < -1/2 < 0 < 1/4$"] },
+        { "id": "a2", "dang": "dien", "kieu": "phan-so", "toi_gian": true, "tham": { "a": "1..4", "b": "3|5|7", "c": "2..6", "d": "3|5|7" }, "voi": ["a < b", "ucln(c;d) = 1", "ucln(a;b) = 1"], "de": "Tính: $(-{a}/{b}) * {c}/{d}$", "dap": "{-a*c/(b*d)}", "goi_y": ["Khác dấu nên kết quả mang dấu âm.", "Nhân tử với tử, mẫu với mẫu rồi rút gọn."], "giai": ["$(-{a}/{b}) * {c}/{d} = -{a*c}/{b*d}$", "Rút gọn nếu được: ${-a*c/(b*d)}$"] },
+        { "id": "a3", "dang": "chon", "de": "Tính: $(-3/4) : (-9/8)$", "dung": "$2/3$", "bang": "(-3/4):(-9/8)", "nhieu": [{ "c": "$-2/3$", "vi": "Hai số cùng dấu âm thì thương phải dương." }, { "c": "$27/32$", "vi": "Em quên đảo ngược số chia." }, { "c": "$3/2$", "vi": "Em đã đảo nhầm số bị chia." }], "goi_y": ["Xét dấu trước: âm chia âm được dương.", "$3/4 * 8/9$"], "giai": ["$(-3/4) : (-9/8) = 3/4 * 8/9 = 2/3$"] },
+        { "id": "a4", "dang": "ghep", "de": "Ghép số thập phân với phân số", "cap": [["$0,25$", "$1/4$"], ["$-0,5$", "$-1/2$"], ["$1,5$", "$3/2$"], ["$-0,2$", "$-1/5$"]], "goi_y": ["$0,25 = 25/100$, rồi rút gọn."], "giai": ["$0,25 = 1/4$", "$1,5 = 15/10 = 3/2$", "$0,2 = 2/10 = 1/5$"] },
+        { "id": "a5", "dang": "chon", "de": "Bỏ ngoặc: $-(3 - 2x)$", "dung": "$-3 + 2x$", "bang": "-(3-2x)", "nhieu": [{ "c": "$-3 - 2x$", "vi": "Số hạng $-2x$ cũng phải đổi dấu thành $+2x$." }, { "c": "$3 - 2x$" }, { "c": "$3 + 2x$", "vi": "Số 3 cũng phải đổi dấu thành $-3$." }], "goi_y": ["Đổi dấu từng số hạng trong ngoặc: 3 thành $-3$, còn $-2x$ thành gì?"], "giai": ["$-(3 - 2x) = -3 + 2x$"] },
+        { "id": "a6", "dang": "tim-loi", "de": "Tìm dòng sai", "dong": ["$5 - (2 - 7)$", "$= 5 - 2 - 7$", "$= 3 - 7$", "$= -4$"], "sai": 1, "sua": "$= 5 - 2 + 7 = 10$", "goi_y": ["Trước ngoặc là dấu trừ. Mọi số trong ngoặc đã đổi dấu chưa?"], "giai": ["$-7$ trong ngoặc phải đổi thành $+7$.", "$5 - (2 - 7) = 10$"] },
+        { "id": "a7", "dang": "dien", "kieu": "phan-so", "toi_gian": true, "tham": { "a": "1..3", "b": "4|5|6|8", "n": "1..3" }, "voi": ["ucln(a;b) = 1"], "de": "Tính: $-{n} + {a}/{b}$", "dap": "{a/b - n}", "goi_y": ["Viết $-{n} = (-{n*b})/{b}$", "Rồi cộng hai tử: $-{n*b} + {a}$"], "giai": ["$-{n} + {a}/{b} = (-{n*b} + {a})/{b}$", "$= {a/b-n}$"] }
+      ]
+    },
+    {
+      "id": "b",
+      "ten": "Luỹ thừa",
+      "giang": [
+        { "dang": "chao", "noi": "Chào em! Lấy một tờ giấy, gập đôi lại, được hai lớp. Gập đôi nữa, bốn lớp. Giả sử cứ gập được mười lần như thế, thì có bao nhiêu lớp?", "bang": "Gập 1 lần: 2 lớp. Gập 2 lần: 4 lớp. Gập 10 lần: ?", "doan": true, "chon": ["20 lớp", "100 lớp", "Hơn 1000 lớp"], "dap": ["Nếu mỗi lần chỉ thêm hai lớp, thì đúng là hai mươi. Nhưng mỗi lần gập là nhân đôi cơ, nên nó tăng nhanh khủng khiếp. Hơn một nghìn lớp đấy!", "Còn nhiều hơn nữa em ạ. Mỗi lần gập là nhân đôi, nên nó tăng nhanh khủng khiếp. Hơn một nghìn lớp đấy!", "Em đoán gan đấy, mà lại đúng! Mỗi lần gập là nhân đôi, nên nó tăng nhanh khủng khiếp."] },
+        { "xoa": true, "noi": "Viết mười số hai nhân với nhau thì mỏi tay lắm. Nên người ta nghĩ ra cách viết tắt: hai mũ mười. Số mũ chỉ để đếm xem có bao nhiêu thừa số thôi.", "bang": "$2^10 = 1024$: mười số 2 nhân với nhau" },
+        { "noi": "Hai mũ ba, là ba số hai nhân với nhau, bằng tám. Chứ không phải hai nhân ba đâu nhé. Nhầm chỗ này là sai cả bài đấy.", "bang": "$2^3 = 2*2*2 = 8$, **không phải** $2*3$" },
+        { "noi": "Phân số mà mũ lên thì sao? Hai phần ba, mũ hai, là hai phần ba nhân hai phần ba. Tử mũ lên, mẫu cũng mũ lên, chẳng ai đứng ngoài.", "bang": "$(2/3)^2 = 2^2/3^2 = 4/9$" },
+        { "xoa": true, "noi": "Chỗ này thầy chưa nói quy tắc vội, để em tự tìm nhé. Lấy x mũ hai, nhân với x mũ ba. Viết hết ra thì có tất cả mấy chữ x nhân với nhau?", "bang": "$x^2 * x^3 = (x*x)*(x*x*x)$", "cho": 4 },
+        { "dang": "mung", "noi": "Hai chữ, thêm ba chữ, là năm chữ. Vậy được x mũ năm. Nhân thì cộng số mũ. Em vừa tự tìm ra đấy, có phải học thuộc đâu.", "bang": "$x^2 * x^3 = x^5$: nhân thì **cộng** số mũ" },
+        { "xoa": true, "noi": "Chia thì ngược lại. Trên có năm chữ x, dưới có hai chữ. Rút gọn đi hai cặp, còn ba chữ. Nên chia thì trừ số mũ.", "bang": "$x^5 : x^2 = x^3$: chia thì **trừ** số mũ" },
+        { "noi": "Còn x mũ hai, tất cả mũ ba, nghĩa là có ba cụm, mỗi cụm hai chữ x. Ba nhân hai là sáu. Vậy luỹ thừa của luỹ thừa thì nhân hai số mũ.", "bang": "$(x^2)^3 = x^6$: luỹ thừa của luỹ thừa thì **nhân** số mũ" },
+        { "xoa": true, "noi": "Thêm một chút về số âm. Âm hai mũ hai, là âm nhân âm, ra dương bốn. Mũ ba thì còn thừa một dấu âm, nên ra âm tám. Mũ chẵn thì dương, mũ lẻ thì âm.", "bang": "$(-2)^2 = 4$ và $(-2)^3 = -8$" },
+        { "xoa": true, "noi": "Đến em. Lấy x mũ sáu, chia cho x mũ hai. Nếu quên quy tắc thì cứ đếm chữ x, thế nào cũng ra.", "bang": "$~x^6 : x^2 = ?$", "chon": ["$x^3$", "$x^4$", "$x^8$"], "dung": 1, "khen": "Tốt lắm! Sáu chữ, bớt đi hai chữ, còn bốn. Lúc quên mà vẫn đếm ra được, thế là hiểu thật.", "khen_lai": "Đúng rồi, x mũ bốn! Cứ nghĩ tới việc đếm chữ x, là em không lạc được đâu.", "sua": ["Em lấy sáu chia hai, phải không? Nhưng số mũ là để đếm. Trên có sáu chữ x, dưới có hai chữ, rút gọn đi hai cặp thì còn mấy chữ? Em chọn lại xem.", null, "Cộng số mũ là của phép nhân. Còn đây là phép chia, chữ x phải bớt đi chứ. Sáu chữ bớt hai chữ, còn mấy? Em chọn lại xem."] },
+        { "xoa": true, "dang": "mung", "noi": "Vậy nhé. Nhân thì cộng số mũ, chia thì trừ số mũ, luỹ thừa của luỹ thừa thì nhân số mũ. Lỡ có quên, thì viết ra mà đếm, chẳng phải sợ. Vào bài thôi!", "bang": "Quên quy tắc? **Viết ra rồi đếm.**" }
+      ],
+      "ghi_nho": ["Nhân cùng cơ số: **cộng** số mũ. Chia cùng cơ số: **trừ** số mũ.", "Luỹ thừa của luỹ thừa: **nhân** hai số mũ.", "Số âm mũ chẵn ra dương, mũ lẻ ra âm."],
+      "cau": [
+        { "id": "b1", "dang": "dien", "tham": { "a": "2..5", "n": "2..4" }, "voi": ["a^n <= 130", "a != n"], "de": "Tính: ${a}^{n}$", "dap": "{a^n}", "goi_y": ["Đó là ${n}$ thừa số ${a}$ nhân với nhau, không phải ${a} * {n}$."], "giai": ["${a}^{n} = {a^n}$"] },
+        { "id": "b2", "dang": "dien", "tham": { "m": "2..6", "n": "2..6" }, "voi": ["m != n"], "de": "Điền số mũ: $~x^{m} * x^{n} = x^?$", "dap": "{m+n}", "goi_y": ["Có ${m}$ thừa số x, thêm ${n}$ thừa số x nữa."], "giai": ["Cộng số mũ: ${m} + {n} = {m+n}$"] },
+        { "id": "b3", "dang": "chon", "de": "Tính: $(-1/2)^3$", "dung": "$-1/8$", "bang": "(-1/2)^3", "nhieu": [{ "c": "$1/8$", "vi": "Mũ 3 là mũ lẻ nên kết quả vẫn âm." }, { "c": "$-3/2$", "vi": "Luỹ thừa không phải là nhân với số mũ." }, { "c": "$-1/6$", "vi": "$2^3 = 8$, không phải 6." }], "goi_y": ["Mũ lẻ nên giữ dấu âm.", "$1^3 = 1$ và $2^3 = 8$"], "giai": ["$(-1/2)^3 = -1/8$"] },
+        { "id": "b4", "dang": "ghep", "de": "Ghép hai cách viết bằng nhau", "cap": [["$x^2 * x^4$", "$x^6$"], ["$(x^4)^2$", "$x^8$"], ["$x^9 : x^4$", "$x^5$"], ["$x * x^3$", "$x^4$"]], "goi_y": ["Nhân thì cộng mũ, chia thì trừ mũ, luỹ thừa của luỹ thừa thì nhân mũ.", "$x$ chính là $x^1$."], "giai": ["$x^2 * x^4 = x^6$", "$(x^4)^2 = x^8$", "$x^9 : x^4 = x^5$", "$x * x^3 = x^4$"] },
+        { "id": "b5", "dang": "tim-loi", "de": "Tìm dòng sai", "dong": ["$(x^3)^2 * x$", "$= x^5 * x$", "$= x^6$"], "sai": 1, "sua": "$= x^6 * x = x^7$", "goi_y": ["Luỹ thừa của luỹ thừa thì cộng hay nhân hai số mũ?"], "giai": ["$(x^3)^2 = x^6$ vì nhân hai số mũ: $3*2 = 6$.", "$(x^3)^2 * x = x^7$"] },
+        { "id": "b6", "dang": "dien", "kieu": "phan-so", "tham": { "a": "1..4", "b": "2..5" }, "voi": ["a < b", "ucln(a;b) = 1"], "de": "Tính: $({a}/{b})^2$", "dap": "{(a/b)^2}", "goi_y": ["Bình phương cả tử lẫn mẫu."], "giai": ["$({a}/{b})^2 = {a}^2/{b}^2 = {a^2}/{b^2}$"] },
+        { "id": "b7", "dang": "chon", "de": "Rút gọn: $x^5/x^3$ (với $x != 0$)", "dung": "$x^2$", "bang": "x^5/x^3", "nhieu": [{ "c": "$x^8$", "vi": "Chia thì **trừ** số mũ." }, { "c": "$5/3$", "vi": "Không rút gọn hai số mũ như phân số được." }, { "c": "$1/x^2$", "vi": "Tử có nhiều thừa số x hơn mẫu nên x còn lại ở tử." }], "goi_y": ["Tử có 5 thừa số x, mẫu có 3. Rút gọn 3 cặp thì còn mấy?"], "giai": ["$x^5/x^3 = x^2$"] }
+      ]
+    },
+    {
+      "id": "c",
+      "ten": "Tính cái gì trước?",
+      "giang": [
+        { "dang": "chao", "noi": "Chào em! Em mua một cái kẹo hai nghìn, với ba que kem, mỗi que bốn nghìn. Người bán tính: hai cộng ba là năm, nhân bốn là hai mươi nghìn. Em có trả không?", "bang": "$2 + 3 * 4$", "doan": true, "chon": ["Trả 20 nghìn", "Không trả"], "dap": ["Khoan, em bị hớ rồi! Ba que kem hết mười hai nghìn, thêm cái kẹo hai nghìn, tất cả chỉ mười bốn nghìn thôi.", "Phải thế chứ! Ba que kem hết mười hai nghìn, thêm cái kẹo hai nghìn, tất cả chỉ mười bốn nghìn thôi."] },
+        { "xoa": true, "noi": "Người bán cộng không sai, nhân cũng không sai, chỉ sai thứ tự thôi. Phải nhân trước, cộng sau. Vì tính xong tiền kem, rồi mới gộp với tiền kẹo được.", "bang": "$2 + 3 * 4 = 2 + 12 = 14$" },
+        { "xoa": true, "noi": "Thêm luỹ thừa vào thì sao? Em xem thầy đi từng bước nhé. Luỹ thừa khoẻ nhất, nên làm trước. Bốn mũ hai là mười sáu.", "bang": "$2 + 3 * 4^2 = 2 + 3 * 16$" },
+        { "noi": "Rồi đến phép nhân. Ba nhân mười sáu là bốn mươi tám. Cuối cùng mới tới phép cộng. Hai cộng bốn mươi tám, là năm mươi.", "bang": "$= 2 + 48 = 50$" },
+        { "xoa": true, "noi": "Còn nếu có ngoặc, thì ngoặc được ưu tiên hơn tất cả. Vậy thứ tự là: ngoặc, luỹ thừa, nhân chia, rồi mới cộng trừ.", "bang": "**Ngoặc → Luỹ thừa → Nhân, chia → Cộng, trừ**" },
+        { "xoa": true, "noi": "Đây là chỗ nhiều bạn giỏi cũng vấp. Mười hai, chia ba, nhân hai. Theo em, làm phép nào trước?", "bang": "$12 : 3 * 2$", "doan": true, "chon": ["Nhân trước", "Chia trước"], "dap": ["Nhiều bạn cũng nghĩ thế, vì hay nghe đọc là nhân chia, cộng trừ. Nhưng thật ra nhân với chia ngang hàng nhau.", "Đúng rồi. Không phải vì chia khoẻ hơn nhân đâu. Nhân với chia ngang hàng nhau."] },
+        { "noi": "Đã ngang hàng thì ai đứng trước làm trước, đi từ trái sang phải, như xếp hàng mua vé ấy. Mười hai chia ba là bốn, rồi nhân hai là tám.", "bang": "$= 4 * 2 = 8$" },
+        { "noi": "Cộng với trừ cũng ngang hàng nhau, cứ từ trái sang phải mà làm. Mười trừ bốn là sáu, cộng ba là chín.", "bang": "$10 - 4 + 3 = 6 + 3 = 9$" },
+        { "xoa": true, "noi": "Em thử nhé. Một phần hai, cộng với một phần hai nhân bốn. Nhìn một lượt xem phép nào khoẻ nhất đã, rồi hãy tính.", "bang": "$~1/2 + 1/2 * 4 = ?$", "chon": ["4", "$5/2$", "2"], "dung": 1, "khen": "Chính xác! Em nhân trước được hai, rồi mới cộng một phần hai. Không vội vàng, nên không sai.", "khen_lai": "Giờ thì chuẩn, năm phần hai! Nhân trước, cộng sau. Lần sau em cứ nhìn một lượt trước khi đặt bút nhé.", "sua": ["Hai nửa cộng lại thành một, nhìn ngon quá nên em cộng luôn, phải không? Cái bẫy nằm đúng chỗ ấy đấy. Phép nhân phải làm trước. Em chọn lại xem.", null, "Một phần hai nhân bốn được hai, đúng rồi. Nhưng còn một phần hai đứng đầu kia, em quên chưa cộng vào. Em chọn lại xem."] },
+        { "xoa": true, "noi": "Thầy có thói quen này, em bắt chước nhé. Trước khi tính, thầy gạch chân phép phải làm đầu tiên. Mất hai giây thôi, mà đỡ sai cả bài.", "bang": "Trước khi tính: **gạch chân phép làm đầu tiên**" },
+        { "dang": "mung", "noi": "Lần sau đi mua hàng, chẳng ai tính nhầm tiền của em được nữa. Vào làm bài nào!", "bang": "**Ngoặc → Luỹ thừa → Nhân, chia → Cộng, trừ**" }
+      ],
+      "ghi_nho": ["Thứ tự: **ngoặc, luỹ thừa, nhân chia, cộng trừ**.", "Cùng bậc thì tính **từ trái sang phải**."],
+      "cau": [
+        { "id": "c1", "dang": "dien", "tham": { "a": "2..9", "b": "2..6", "c": "2..6" }, "de": "Tính: ${a} + {b} * {c}$", "dap": "{a+b*c}", "goi_y": ["Nhân trước, cộng sau."], "giai": ["${b} * {c} = {b*c}$", "${a} + {b*c} = {a+b*c}$"] },
+        { "id": "c2", "dang": "sap-xep", "de": "Xếp các bước tính $1/2 + (2/3)^2 * 9/8$", "buoc": ["$1/2 + (2/3)^2 * 9/8$", "$= 1/2 + 4/9 * 9/8$", "$= 1/2 + 1/2$", "$= 1$"], "goi_y": ["Luỹ thừa trước, rồi nhân, rồi cộng."], "giai": ["Tính luỹ thừa, nhân, rồi cộng."] },
+        { "id": "c3", "dang": "chon", "de": "Tính: $18 : 3 * 2$", "dung": "12", "nhieu": [{ "c": "3", "vi": "Em đã nhân $3*2$ trước. Nhân chia thì làm từ trái sang phải." }, { "c": "9" }, { "c": "6", "vi": "Em còn phải nhân với 2." }], "goi_y": ["Chỉ có nhân và chia: làm từ trái sang phải."], "giai": ["$18 : 3 = 6$, rồi $6 * 2 = 12$"] },
+        { "id": "c4", "dang": "tim-loi", "de": "Tìm dòng sai", "dong": ["$3/4 - 1/4 * 2$", "$= 2/4 * 2$", "$= 1$"], "sai": 1, "sua": "$= 3/4 - 1/2 = 1/4$", "goi_y": ["Trừ và nhân, phép nào làm trước?"], "giai": ["Nhân trước: $1/4 * 2 = 1/2$", "Rồi trừ: $3/4 - 1/2 = 1/4$"] },
+        { "id": "c5", "dang": "dien", "tham": { "a": "2..5", "b": "2..5", "c": "1..9" }, "voi": ["a != b"], "de": "Tính: $({a} + {b})^2 - {c}$", "dap": "{(a+b)^2-c}", "goi_y": ["Trong ngoặc trước: ${a} + {b} = {a+b}$", "Rồi ${a+b}^2 = {(a+b)^2}$"], "giai": ["${a+b}^2 - {c} = {(a+b)^2} - {c} = {(a+b)^2-c}$"] },
+        { "id": "c6", "dang": "dien", "kieu": "phan-so", "toi_gian": true, "tham": { "a": "1..3", "b": "2..5", "c": "1..4", "d": "2..5" }, "voi": ["ucln(a;b) = 1", "ucln(c;d) = 1", "c < d"], "de": "Tính: ${a}/{b} - {c}/{d} : 2$", "dap": "{a/b - c/(2*d)}", "goi_y": ["Chia trước: ${c}/{d} : 2 = {c}/{2*d}$", "Rồi tính ${a}/{b} - {c}/{2*d}$"], "giai": ["${c}/{d} : 2 = {c}/{2*d}$", "${a}/{b} - {c}/{2*d} = {a/b-c/(2*d)}$"] },
+        { "id": "c7", "dang": "chon", "de": "Thay $~x = -2$ vào $x^2 - 3x$. Kết quả là bao nhiêu?", "dung": "10", "nhieu": [{ "c": "$-2$", "vi": "$-3 * (-2) = 6$, là cộng 6 chứ không phải trừ 6." }, { "c": "2", "vi": "$(-2)^2 = 4$, là số dương." }, { "c": "$-10$" }], "goi_y": ["Nhớ đặt $-2$ trong ngoặc: $(-2)^2 - 3*(-2)$"], "giai": ["$(-2)^2 - 3*(-2) = 4 + 6 = 10$"] }
+      ]
+    }
+  ]
+}

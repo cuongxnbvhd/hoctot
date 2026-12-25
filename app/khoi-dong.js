@@ -1,0 +1,74 @@
+// Mở app, chuyển màn hình và bật chế độ không cần mạng.
+import { h } from './dom.js';
+import { canhNen } from './canh-nui.js';
+import { saoLa } from './nhan-vat.js';
+import { khoiTao } from './hoc-lieu.js';
+import { dangXem, kho, luu, veBanGoc } from './kho.js';
+import { coKho, khoiDongGui, taiKhoan } from './dong-bo.js';
+import { batCheDoXem, coCon, manChuaCo, manDangNhap } from './man-hinh/bo-me.js';
+import { manBanDo } from './man-hinh/ban-do.js';
+import { manHoc } from './man-hinh/luot-hoc.js';
+import { manPhuHuynh } from './man-hinh/phu-huynh.js';
+
+const goc = document.getElementById('man');
+let dangMo = null;
+
+async function chuyen() {
+  if (dangMo && dangMo.dung) dangMo.dung();
+  dangMo = null;
+  const [, man, ...ts] = location.hash.split('/');
+  try {
+    const laBoMe = taiKhoan() && taiKhoan().vai === 'xem';
+    if (laBoMe) {
+      await batCheDoXem(chuyen);
+      if (!coCon()) return manChuaCo(goc);
+      if (dangXem()) veBanGoc();        // bỏ mọi thứ bố mẹ vừa làm thử
+    } else if (man === 'dang-nhap' && coKho()) return manDangNhap(goc, chuyen);
+    if (!kho().ten) return chao();
+    if (man === 'hoc') dangMo = await manHoc(goc, { loai: ts[0], idChang: ts[1], idY: ts[2] });
+    else if (man === 'phu-huynh') dangMo = manPhuHuynh(goc);
+    else dangMo = await manBanDo(goc);
+  } catch (e) {
+    console.error(e);
+    goc.replaceChildren(h('div.bao-loi', {}, h('h1', {}, 'Phần này chưa mở được'), h('p', {}, e.message),
+      h('button.nut', { type: 'button', onclick: () => { location.hash = '#/'; chuyen(); } }, 'Về bản đồ')));
+  }
+}
+
+function chao() {
+  const o = h('input', { type: 'text', id: 'ten', maxlength: '20', autocomplete: 'off', placeholder: 'Ví dụ: Minh' });
+  goc.replaceChildren(h('section.man-chao', {}, h('div.canh', { 'aria-hidden': 'true', html: canhNen() }), saoLa('chao'),
+    h('form.chao', { onsubmit: (e) => { e.preventDefault(); const t = o.value.trim(); if (!t) { o.focus(); return; } kho().ten = t; luu(); chuyen(); } },
+      h('h1', {}, 'Mỗi ngày leo một chặng'),
+      h('p', {}, 'Nghe giảng một ý, rồi làm vài câu, chừng 10 đến 15 phút. Sai cũng không sao, app sẽ gợi ý từng bước.'),
+      h('label', { for: 'ten' }, 'Em tên là gì?'), o,
+      h('button.nut.lon', { type: 'submit' }, 'Bắt đầu leo'),
+      coKho() ? h('a.nut-chu', { href: '#/dang-nhap' }, 'Bố mẹ đăng nhập để xem app của con') : null)));
+}
+
+const ranh = () => (!location.hash || location.hash === '#/') && !document.querySelector('.nen-mo') && !/^(INPUT|TEXTAREA)$/.test(document.activeElement ? document.activeElement.tagName : '');
+const baoNho = (chu, giay) => { const b = h('p.bao-nho', { role: 'status' }, chu); document.body.append(b); setTimeout(() => b.remove(), giay * 1000); };
+if (sessionStorage.getItem('vua-cap-nhat')) { sessionStorage.removeItem('vua-cap-nhat'); baoNho('Vừa cập nhật bài mới', 4); }
+// Trên máy đang sửa bài (localhost) không lưu đệm, trừ khi mở kèm ?offline
+const batOffline = 'serviceWorker' in navigator && (!/^(localhost|127\.0\.0\.1)$/.test(location.hostname) || location.search.includes('offline'));
+if (batOffline) {
+  let coSan = !!navigator.serviceWorker.controller;
+  navigator.serviceWorker.register('sw.js').then((dk) => {
+    // Có bản mới thì tự đổi khi đang ở bản đồ. Đang nghe giảng hay làm bài thì đợi về bản đồ mới đổi.
+    const xem = () => { if (dk.waiting && navigator.serviceWorker.controller && ranh()) { sessionStorage.setItem('vua-cap-nhat', '1'); dk.waiting.postMessage('dung-ban-moi'); } };
+    xem();
+    addEventListener('hashchange', () => setTimeout(xem, 300));
+    // App trên iPad có thể mở suốt nhiều ngày, nên phải tự hỏi bản mới mỗi khi mở màn hình, có mạng lại, và mỗi 30 phút
+    const hoi = () => { if (!document.hidden && navigator.onLine) dk.update().then(xem, () => {}); };
+    document.addEventListener('visibilitychange', hoi); addEventListener('online', hoi); setInterval(hoi, 1800000);
+    dk.addEventListener('updatefound', () => { const m = dk.installing; m.addEventListener('statechange', () => { if (m.state === 'installed') xem(); }); });
+  }).catch((e) => console.warn('Chưa bật được chế độ không cần mạng:', e));
+  // Lần đầu cài: tải xong hết bài và tiếng thì báo một lần, để biết lúc nào tắt mạng được
+  navigator.serviceWorker.ready.then(() => { if (!localStorage.getItem('hoctot.du')) { localStorage.setItem('hoctot.du', '1'); baoNho('Đã tải đủ bài. Giờ tắt mạng vẫn học được.', 10); } });
+  navigator.serviceWorker.addEventListener('controllerchange', () => { if (coSan) location.reload(); coSan = true; });
+}
+if (navigator.storage && navigator.storage.persist) navigator.storage.persist().catch(() => {});
+
+addEventListener('hashchange', chuyen);
+khoiDongGui();
+khoiTao().then(chuyen).catch((e) => { goc.replaceChildren(h('div.bao-loi', {}, h('h1', {}, 'Chưa mở được bài học'), h('p', {}, 'Lần đầu mở app cần có mạng. ' + e.message))); });

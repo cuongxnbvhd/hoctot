@@ -1,0 +1,61 @@
+{
+  "id": "ps8",
+  "ten": "Cộng, trừ phân thức",
+  "lop": 8,
+  "sgk": "Toán 8, Bài 23",
+  "mo_ta": "Cùng mẫu thì cộng tử, khác mẫu thì quy đồng. Y như phân số lớp 6.",
+  "y": [
+    {
+      "id": "a",
+      "ten": "Cộng, trừ cùng mẫu thức",
+      "giang": [
+        { "dang": "chao", "noi": "Chào em! Nhìn bảng nhé. Bên trái em làm từ lớp sáu rồi. Còn bên phải, thầy chưa dạy đâu. Nhưng thầy tin là em đoán được.", "cot": ["$2/7 + 3/7 = 5/7$", "$2/x + 3/x$"], "doan": true, "chon": ["$5/x$", "$5/(2x)$"], "dap": ["Đúng như em đoán! Cùng mẫu thì cộng hai tử, mẫu giữ nguyên. Luật cũ, dùng lại y nguyên.", "Em còn nhớ không, mẫu chỉ là tên gọi của cỡ miếng bánh, chẳng ai đi cộng tên. Nên mẫu giữ nguyên, kết quả là năm phần x."] },
+        { "xoa": true, "noi": "Tử dài hơn một chút thì cũng thế thôi. Cộng hai tử lại, rồi thu gọn. Hai chữ x thành hai x. Một với ba là bốn.", "bang": "$(x + 1)/(x + 2) + (x + 3)/(x + 2) = (2x + 4)/(x + 2)$" },
+        { "noi": "Xong chưa? Chưa đâu. Em nhìn cái tử xem, hai x cộng bốn, có đặt được gì ra ngoài không?", "cho": 4 },
+        { "dang": "mung", "noi": "Đặt số hai ra ngoài, trong ngoặc còn x cộng hai, giống hệt cái mẫu. Bỏ cả cụm ấy đi, còn đúng số hai. Đề dài thế, mà đáp số bé tí.", "bang": "$= (2(x + 2))/(x + 2) = 2$" },
+        { "xoa": true, "noi": "Phép cộng thì hiền. Phép trừ mới hay gài bẫy. Em xem kỹ bài này nhé.", "bang": "$(3x)/(x - 1) - (x + 2)/(x - 1)$" },
+        { "noi": "Trừ là trừ cả cụm x cộng hai, chứ không phải trừ mỗi chữ x. Nên việc đầu tiên thầy làm, là đeo ngoặc cho nó.", "bang": "$= (3x - (x + 2))/(x - 1)$" },
+        { "noi": "Có ngoặc rồi mới bỏ ngoặc. Dấu trừ đứng trước nên lật dấu hết: trừ x, trừ hai. Em còn nhớ cơn gió ngược hồi lớp bảy chứ?", "bang": "$= (3x - x - 2)/(x - 1) = (2x - 2)/(x - 1)$" },
+        { "xoa": true, "noi": "Tử còn hai x trừ hai. Đặt số hai ra ngoài, rồi rút gọn với mẫu. Lại còn đúng số hai.", "bang": "$(2x - 2)/(x - 1) = (2(x - 1))/(x - 1) = 2$" },
+        { "xoa": true, "noi": "Đến em. Hai mẫu giống nhau rồi. Lấy tử trước là năm, trừ đi cả cụm x trừ hai. Được tử mới là gì? Nhớ đeo ngoặc trước đã nhé.", "bang": "$5/(x + 1) - (x - 2)/(x + 1)$", "chon": ["$3 - x$", "$7 - x$", "$7 + x$"], "dung": 1, "khen": "Giỏi lắm! Trừ hai ở trong ngoặc, ra ngoài thành cộng hai, năm cộng hai là bảy. Em không để dấu trừ đánh lừa.", "khen_lai": "Đúng rồi, bảy trừ x! Đeo ngoặc trước, lật dấu sau. Em cứ làm đủ hai việc là chắc ăn.", "sua": ["Em mới lật dấu chữ x, còn bỏ quên số hai. Trong ngoặc đang là trừ hai, ra ngoài phải thành gì? Em chọn lại xem.", null, "Số bảy thì đúng rồi. Còn chữ x đang dương ở trong ngoặc, mà trước ngoặc là dấu trừ. Vậy ra ngoài nó mang dấu gì? Em chọn lại xem."] },
+        { "xoa": true, "dang": "mung", "noi": "Nhớ giúp thầy: cộng thì cứ cộng, còn trừ thì đeo ngoặc. Chỉ riêng cái ngoặc ấy thôi, đã cứu điểm cho biết bao nhiêu bạn rồi. Vào bài nào em!", "bang": "Trừ phân thức: **đeo ngoặc** cho tử đứng sau" }
+      ],
+      "ghi_nho": ["Cùng mẫu: cộng hoặc trừ hai tử, **giữ nguyên mẫu**, rồi rút gọn.", "Khi trừ, tử đứng sau phải **đặt trong ngoặc** rồi mới đổi dấu."],
+      "cau": [
+        { "id": "a1", "dang": "dien", "tham": { "a": "1..9", "b": "1..9" }, "de": "Điền số: $~{a}/x + {b}/x = ?/x$", "dap": "{a+b}", "goi_y": ["Cùng mẫu $x$ thì cộng hai tử."], "giai": ["${a}/x + {b}/x = {a+b}/x$"] },
+        { "id": "a2", "dang": "chon", "de": "Tính: $(2x)/(x + 3) + 6/(x + 3)$", "dung": "$2$", "bang": "(2x)/(x+3)+6/(x+3)", "nhieu": [{ "c": "$(8x)/(x + 3)$", "vi": "$2x$ và 6 không cộng gộp thành $8x$ được." }, { "c": "$(2x + 6)/(2x + 6)$", "vi": "Mẫu phải giữ nguyên là $x + 3$." }, { "c": "$6$" }], "goi_y": ["Cộng tử: $(2x + 6)/(x + 3)$", "$2x + 6 = 2(x + 3)$"], "giai": ["$(2x + 6)/(x + 3) = (2(x + 3))/(x + 3) = 2$"] },
+        { "id": "a3", "dang": "tim-loi", "de": "Tìm dòng sai", "dong": ["$(4x)/(x + 5) - (x - 5)/(x + 5)$", "$= (4x - x - 5)/(x + 5)$", "$= (3x - 5)/(x + 5)$"], "sai": 1, "sua": "$= (4x - (x - 5))/(x + 5) = (3x + 5)/(x + 5)$", "goi_y": ["Bỏ ngoặc của $-(x - 5)$ thì được gì?"], "giai": ["$-(x - 5) = -x + 5$", "Tử đúng là $4x - x + 5 = 3x + 5$"] },
+        { "id": "a4", "dang": "sap-xep", "de": "Xếp các bước tính $x^2/(x - 2) - 4/(x - 2)$", "buoc": ["$x^2/(x - 2) - 4/(x - 2)$", "$= (x^2 - 4)/(x - 2)$", "$= ((x - 2)(x + 2))/(x - 2)$", "$= x + 2$"], "goi_y": ["Trừ hai tử, phân tích thành nhân tử, rồi rút gọn."], "giai": ["Trừ tử, phân tích, rút gọn."] },
+        { "id": "a5", "dang": "chon", "de": "Tính: $(x + 4)/(2x) - 4/(2x)$", "dung": "$1/2$", "bang": "(x+4)/(2x)-4/(2x)", "nhieu": [{ "c": "$x/2$", "vi": "x ở tử và x ở mẫu rút gọn cho nhau, chỉ còn 1 ở tử." }, { "c": "$(x + 8)/(2x)$", "vi": "Đây là phép trừ: $4 - 4 = 0$." }, { "c": "$2$", "vi": "$x/(2x)$ là 1 phần 2, không phải 2." }], "goi_y": ["Tử: $x + 4 - 4 = x$"], "giai": ["$(x + 4 - 4)/(2x) = x/(2x) = 1/2$"] },
+        { "id": "a6", "dang": "chon", "de": "Tính: $3/(x - 1) + 2/(1 - x)$", "dung": "$1/(x - 1)$", "bang": "3/(x-1)+2/(1-x)", "nhieu": [{ "c": "$5/(x - 1)$", "vi": "Hai mẫu đối nhau, phải đổi dấu một phân thức trước." }, { "c": "$5/(1 - x)$", "vi": "Hai mẫu chưa giống nhau nên chưa cộng tử được." }, { "c": "$1/(1 - x)$", "vi": "Sai dấu ở mẫu." }], "goi_y": ["$1 - x = -(x - 1)$", "$2/(1 - x) = -2/(x - 1)$"], "giai": ["$3/(x - 1) + 2/(1 - x) = 3/(x - 1) - 2/(x - 1) = 1/(x - 1)$"] },
+        { "id": "a7", "dang": "ghep", "de": "Ghép phép tính với kết quả", "cap": [["$(2x)/(x + 1) + 2/(x + 1)$", "$2$"], ["$7/x - 4/x$", "$3/x$"], ["$x/3 + (2x)/3$", "$x$"], ["$(x + 2)/2 - x/2$", "$1$"]], "goi_y": ["Cộng trừ tử trước rồi rút gọn."], "giai": ["$(2x + 2)/(x + 1) = 2$", "$7/x - 4/x = 3/x$", "$x/3 + (2x)/3 = (3x)/3 = x$", "$(x + 2)/2 - x/2 = 2/2 = 1$"] }
+      ]
+    },
+    {
+      "id": "b",
+      "ten": "Cộng, trừ khác mẫu thức",
+      "giang": [
+        { "dang": "chao", "noi": "Chào em! Lại đặt hai bài cạnh nhau, bên trái lớp sáu, bên phải lớp tám. Cả hai bên đều đang vướng đúng một chuyện. Em nhìn ra chuyện gì không?", "cot": ["$1/2 + 1/3$", "$1/x + 1/(x + 1)$"], "cho": 4 },
+        { "noi": "Khác mẫu. Mà khác mẫu thì phải quy đồng. Bên trái, mẫu chung là hai nhân ba. Bên phải cũng thế, lấy hai mẫu nhân với nhau: x, nhân với cụm x cộng một.", "cot": ["Mẫu chung: $~2*3$", "Mẫu chung: $~x(x + 1)$"] },
+        { "noi": "Bên trái, mẫu hai còn thiếu số ba, thì nhân ba cả trên lẫn dưới. Bên phải, mẫu x còn thiếu cụm x cộng một, thì nhân thêm cụm ấy. Vẫn là trên sao, dưới vậy.", "cot": ["$= 3/6 + 2/6$", "$= (x + 1)/(x(x + 1)) + x/(x(x + 1))$"] },
+        { "noi": "Cùng mẫu rồi thì cộng hai tử là xong. Em thấy không, hai bên đi cạnh nhau từng bước một, chẳng bên nào phải đi đường lạ.", "cot": ["$= 5/6$", "$= (2x + 1)/(x(x + 1))$"] },
+        { "xoa": true, "noi": "Nhưng có bài phải tinh mắt một chút, đừng vội nhân hai mẫu với nhau. Em nhìn kỹ mẫu thứ hai xem, có tách ra được không?", "bang": "$1/(x - 2) - 4/(x^2 - 4)$", "cho": 4 },
+        { "noi": "Hiệu hai bình phương! Tách ra được x trừ hai, nhân x cộng hai. Trong đó có sẵn mẫu thứ nhất rồi. Vậy nó chính là mẫu chung, em chỉ phải đổi một phân thức thôi.", "bang": "$= (x + 2)/((x - 2)(x + 2)) - 4/((x - 2)(x + 2))$" },
+        { "dang": "mung", "noi": "Trừ hai tử: x cộng hai trừ bốn, còn x trừ hai. Bỏ nhân tử chung ấy đi, tử chỉ còn số một. Từ một bài dài ngoằng, ra một đáp số bé xinh.", "bang": "$= (x - 2)/((x - 2)(x + 2)) = 1/(x + 2)$" },
+        { "xoa": true, "noi": "Vậy trước khi quy đồng, luôn hỏi một câu: mẫu này có phân tích thành nhân tử được không? Hỏi một câu, đỡ được nửa trang giấy.", "bang": "Trước khi quy đồng: **phân tích các mẫu thành nhân tử**" },
+        { "xoa": true, "noi": "Em thử tìm mẫu chung nhỏ nhất của hai phân thức này nhé. Số tính riêng, chữ tính riêng.", "bang": "$1/(2x)$ và $1/(3x)$", "chon": ["$5x$", "$6x$", "$6x^2$"], "dung": 1, "khen": "Đúng rồi! Số thì hai với ba ra sáu. Còn chữ x, mẫu nào cũng có rồi, nên lấy một lần là đủ.", "khen_lai": "Sáu x, gọn nhất rồi đấy! Số riêng, chữ riêng, cứ tách ra mà nghĩ là không rối.", "sua": ["Hai cộng ba thì được năm. Nhưng mẫu chung phải chia hết cho cả hai lẫn ba cơ. Số nào nhỏ nhất làm được thế? Em chọn lại xem.", null, "Lấy sáu x bình phương thì vẫn quy đồng được, không sai. Nhưng hơi thừa. Mẫu nào cũng có sẵn một chữ x rồi, có cần tới hai chữ không? Em chọn lại xem."] },
+        { "xoa": true, "dang": "mung", "noi": "Em nhớ bốn bước nhé. Phân tích mẫu, tìm mẫu chung, nhân phần còn thiếu, rồi cộng trừ và rút gọn. Toàn những việc em đã biết cả. Vào bài thôi!", "bang": "**Phân tích mẫu → Mẫu chung → Nhân phần thiếu → Cộng trừ, rút gọn**" }
+      ],
+      "ghi_nho": ["Bốn bước: **phân tích mẫu**, tìm **mẫu chung**, **nhân thừa số còn thiếu**, cộng trừ tử rồi rút gọn.", "Nhân tử nào có ở cả hai mẫu thì chỉ lấy **một lần** với số mũ lớn nhất."],
+      "cau": [
+        { "id": "b1", "dang": "chon", "de": "Mẫu chung nhỏ nhất của $1/x$ và $1/(x - 3)$ là gì?", "dung": "$x(x - 3)$", "nhieu": [{ "c": "$2x - 3$", "vi": "Mẫu chung là tích, không phải tổng hai mẫu." }, { "c": "$x - 3$", "vi": "$x - 3$ không chia hết cho $x$." }, { "c": "$x^2 - 3$", "vi": "$x(x - 3) = x^2 - 3x$, không phải $x^2 - 3$." }], "goi_y": ["Hai mẫu không có nhân tử chung nên nhân hai mẫu với nhau."], "giai": ["Mẫu chung là $x(x - 3)$."] },
+        { "id": "b2", "dang": "chon", "de": "Tính: $1/x + 1/(2x)$", "dung": "$3/(2x)$", "bang": "1/x+1/(2x)", "nhieu": [{ "c": "$2/(3x)$", "vi": "Em đã cộng tử với tử, mẫu với mẫu." }, { "c": "$2/(2x)$", "vi": "Khi đổi $1/x$ sang mẫu $2x$ thì tử thành 2." }, { "c": "$3/(2x^2)$", "vi": "Mẫu chung chỉ cần $2x$." }], "goi_y": ["Mẫu chung là $2x$.", "$1/x = 2/(2x)$"], "giai": ["$1/x + 1/(2x) = 2/(2x) + 1/(2x) = 3/(2x)$"] },
+        { "id": "b3", "dang": "sap-xep", "de": "Xếp các bước tính $2/x - 2/(x + 1)$", "buoc": ["$2/x - 2/(x + 1)$", "$= (2(x + 1))/(x(x + 1)) - (2x)/(x(x + 1))$", "$= (2x + 2 - 2x)/(x(x + 1))$", "$= 2/(x(x + 1))$"], "goi_y": ["Quy đồng trước, rồi trừ tử."], "giai": ["Quy đồng, trừ tử, thu gọn."] },
+        { "id": "b4", "dang": "tim-loi", "de": "Tìm dòng sai", "dong": ["$3/(x - 1) + 1/x$", "$= (3x)/(x(x - 1)) + 1/(x(x - 1))$", "$= (3x + 1)/(x(x - 1))$"], "sai": 1, "sua": "$= (3x)/(x(x - 1)) + (x - 1)/(x(x - 1)) = (4x - 1)/(x(x - 1))$", "goi_y": ["Đổi $1/x$ sang mẫu $x(x - 1)$ thì tử phải nhân với gì?"], "giai": ["$1/x = (x - 1)/(x(x - 1))$, không phải $1/(x(x - 1))$.", "Tử đúng: $3x + x - 1 = 4x - 1$"] },
+        { "id": "b5", "dang": "chon", "de": "Tính: $x/(x + 2) + 2/(x - 2)$", "dung": "$(x^2 + 4)/(x^2 - 4)$", "bang": "x/(x+2)+2/(x-2)", "nhieu": [{ "c": "$(x + 2)/(2x)$", "vi": "Không được cộng mẫu với mẫu." }, { "c": "$(x + 2)/(x^2 - 4)$", "vi": "Mẫu chung đúng, nhưng quên nhân hai tử." }, { "c": "$(x^2 + 4x + 4)/(x^2 - 4)$", "vi": "$-2x$ và $+2x$ triệt tiêu nhau, em xem lại dấu." }], "goi_y": ["Mẫu chung: $(x + 2)(x - 2)$", "Tử: $x(x - 2) + 2(x + 2)$"], "giai": ["Tử: $x(x - 2) + 2(x + 2) = x^2 - 2x + 2x + 4 = x^2 + 4$", "Mẫu: $(x + 2)(x - 2) = x^2 - 4$"] },
+        { "id": "b6", "dang": "chon", "de": "Tính: $1/(x - 3) - 6/(x^2 - 9)$", "dung": "$1/(x + 3)$", "bang": "1/(x-3)-6/(x^2-9)", "nhieu": [{ "c": "$1/(x - 3)$", "vi": "Nhân tử bị rút gọn là $(x - 3)$ nên phải còn $(x + 3)$." }, { "c": "$-5/(x^2 - 9)$", "vi": "Quên nhân tử thứ nhất với $(x + 3)$." }, { "c": "$(x + 9)/(x^2 - 9)$", "vi": "Đây là phép trừ: $3 - 6 = -3$." }], "goi_y": ["$x^2 - 9 = (x - 3)(x + 3)$ là mẫu chung.", "Tử: $(x + 3) - 6 = x - 3$"], "giai": ["Tử: $x + 3 - 6 = x - 3$", "$(x - 3)/((x - 3)(x + 3)) = 1/(x + 3)$"] },
+        { "id": "b7", "dang": "dien", "tham": { "a": "2..5", "b": "2..5" }, "voi": ["a != b", "ucln(a;b) = 1"], "de": "Điền số: $~1/({a}x) + 1/({b}x) = ?/({a*b}x)$", "dap": "{a+b}", "goi_y": ["Tử của phân thức thứ nhất nhân với ${b}$, của phân thức thứ hai nhân với ${a}$."], "giai": ["$1/({a}x) + 1/({b}x) = {b}/({a*b}x) + {a}/({a*b}x) = {a+b}/({a*b}x)$"] }
+      ]
+    }
+  ]
+}

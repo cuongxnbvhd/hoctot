@@ -1,0 +1,71 @@
+{
+  "id": "ps1",
+  "ten": "Phân số bằng nhau",
+  "lop": 6,
+  "sgk": "Toán 6, Bài 23",
+  "mo_ta": "Nền móng của cả mạch này: đổi cách viết mà giá trị không đổi, rồi rút gọn cho gọn nhất.",
+  "y": [
+    {
+      "id": "a",
+      "ten": "Nhân hoặc chia cả tử và mẫu",
+      "giang": [
+        {"dang": "chao", "noi": "Chào em! Hôm nay mình bắt đầu bằng một chuyện rất thật: chia bánh. Mà chia bánh thì phải để ý, không là thiệt đấy nhé."},
+        {"noi": "Có hai cái bánh to như nhau. Bạn Nam cắt bánh làm bốn phần, ăn ba phần. Bạn Hà thì cắt nhỏ hơn, tận tám phần, và ăn sáu phần.", "cot": ["**Nam:** cắt 4, ăn 3", "**Hà:** cắt 8, ăn 6"]},
+        {"noi": "Khoan tính vội. Cứ đoán thôi, sai cũng chẳng sao. Theo em, ai được ăn nhiều bánh hơn?", "doan": true, "chon": ["Nam", "Hà", "Bằng nhau"], "dap": ["Ừ, miếng của Nam to hơn thật. Nhưng Hà lại ăn nhiều miếng hơn. Mình kiểm tra xem sao nhé.", "Sáu miếng thì nhiều hơn ba miếng thật. Nhưng miếng của Hà lại bé hơn. Mình kiểm tra xem sao nhé.", "Em đoán hay đấy! Nhưng mới đoán thì Nam với Hà chưa chịu đâu. Mình phải chỉ ra cho hai bạn ấy thấy."]},
+        {"xoa": true, "noi": "Thầy đặt hai cái bánh cạnh nhau. Em nhìn phần đã tô màu xem, mỗi bên dài đến đâu?", "hinh": {"loai": "thanh", "ds": [{"tu": 3, "mau": 4, "nhan": "$3/4$"},{"tu": 6, "mau": 8, "nhan": "$6/8$"}]}, "cho": 3},
+        {"noi": "Bằng nhau chằn chặn! Ba phần tư với sáu phần tám, nhìn thì khác, mà hoá ra vẫn là từng ấy bánh.", "bang": "$3/4 = 6/8$", "dang": "mung"},
+        {"xoa": true, "noi": "Lạ nhỉ? Số thì khác hẳn, mà bánh vẫn thế. Vì sao vậy? Em thử tưởng tượng: thầy cầm dao, cắt đôi từng miếng bánh của Nam. Chuyện gì xảy ra?", "hinh": {"loai": "thanh", "ds": [{"tu": 3, "mau": 4, "nhan": "$3/4$"}]}, "cho": 4},
+        {"noi": "Cả cái bánh, số miếng tăng gấp đôi. Phần Nam ăn, số miếng cũng tăng gấp đôi. Miếng bé đi, nhưng lại nhiều miếng lên. Thế là bánh vẫn y nguyên.", "hinh": {"loai": "thanh", "ds": [{"tu": 6, "mau": 8, "nhan": "$6/8$"}]}, "bang": "$3/4 = (3*2)/(4*2) = 6/8$"},
+        {"xoa": true, "noi": "Đấy, em vừa tự nhìn ra tính chất quan trọng nhất của phân số rồi. Nhân cả tử và mẫu với cùng một số khác không, thì phân số không đổi.", "bang": "**Nhân cả tử và mẫu** với cùng một số khác 0 thì phân số không đổi."},
+        {"noi": "Đi xuôi được thì đi ngược cũng được. Gộp các miếng nhỏ lại, tức là chia cả tử và mẫu cho cùng một ước chung, phân số cũng không đổi.", "bang": "**Chia cả tử và mẫu** cho một ước chung: $6/8 = (6:2)/(8:2) = 3/4$"},
+        {"noi": "Thầy gói lại thành bốn chữ cho dễ nhớ: trên sao, dưới vậy. Trên nhân mấy, dưới nhân mấy. Trên chia mấy, dưới chia mấy.", "bang": "Bốn chữ để nhớ: **trên sao, dưới vậy**"},
+        {"xoa": true, "noi": "Giờ em xem thầy nghĩ trong đầu thế nào nhé. Hai phần năm bằng mấy phần hai mươi? Thầy nhìn chỗ đã biết trước: từ năm lên hai mươi, là nhân bốn.", "bang": "$~2/5 = ?/20$"},
+        {"noi": "Dưới đã nhân bốn, thì trên cũng nhân bốn. Hai nhân bốn là tám. Xong rồi đấy, chỉ có hai bước thôi.", "bang": "$2/5 = (2*4)/(5*4) = 8/20$"},
+        {"xoa": true, "noi": "Đến lượt em. Một phần ba bằng mấy phần mười hai? Cứ từ từ thôi, nhìn mẫu trước nhé.", "bang": "$~1/3 = ?/12$", "chon": ["3", "4", "10"], "dung": 1, "khen": "Đúng rồi! Ba lên mười hai là nhân bốn, nên một cũng nhân bốn. Em nắm được cách nghĩ rồi đấy.", "khen_lai": "Đấy, đúng rồi! Em tự sửa được, thế mới là hiểu thật. Ba nhân bốn là mười hai, nên một cũng nhân bốn.", "sua": ["Ba là mẫu cũ rồi em ạ. Em hỏi thế này nhé: ba nhân với mấy thì được mười hai? Rồi một cũng nhân với từng ấy. Em chọn lại xem.",null, "Thầy đoán là em thấy từ ba lên mười hai thêm chín, nên một cũng thêm chín, phải không? Nhưng ở đây mình nhân, chứ không cộng. Ba nhân với mấy thì được mười hai? Em chọn lại xem."]},
+        {"xoa": true, "noi": "À, chỗ này hay vấp, nên thầy dặn riêng em. Nhân thì được, chia thì được, nhưng cộng thêm thì không được.", "bang": "Không được cộng: $3/4 != (3+2)/(4+2)$"},
+        {"noi": "Em không tin à? Lấy một phần hai, cộng thêm một cả trên lẫn dưới, sẽ thành hai phần ba. Có nửa cái bánh mà tự nhiên thành hai phần ba cái, lãi thế thì ai cũng muốn!", "bang": "$1/2 != (1+1)/(2+1)$"},
+        {"dang": "mung", "noi": "Vậy là hôm nay em có trong tay một chiếc chìa khoá. Mai kia gặp phân số cồng kềnh, hay phải cộng hai phân số khác mẫu, em đều dùng đến nó. Nào, vào làm vài câu cho nhớ nhé!", "bang": "Nhớ nhé: **trên sao, dưới vậy**"}
+      ],
+      "ghi_nho": ["Nhân hoặc chia **cả tử lẫn mẫu** cho cùng một số khác 0 thì phân số không đổi.","Cộng hay trừ cùng một số vào tử và mẫu thì phân số **bị thay đổi**."],
+      "cau": [
+        {"id": "a1", "dang": "dien", "tham": {"a": "1..5", "b": "2..7", "k": "2..5"}, "voi": ["a < b", "ucln(a;b) = 1"], "de": "Điền số vào ô trống: $~{a}/{b} = ?/{b*k}$", "dap": "{a*k}", "goi_y": ["Mẫu từ ${b}$ thành ${b*k}$ là đã nhân với mấy?", "Mẫu nhân với ${k}$ thì tử cũng nhân với ${k}$."], "giai": ["Mẫu: ${b} * {k} = {b*k}$", "Tử: ${a} * {k} = {a*k}$"]},
+        {"id": "a2", "dang": "chon", "de": "Phân số nào bằng $2/5$?", "dung": "$6/15$", "bang": "2/5", "nhieu": [{"c": "$5/8$", "vi": "Ở đây tử và mẫu cùng **cộng** 3. Chỉ được nhân hoặc chia."},{"c": "$4/5$", "vi": "Chỉ nhân tử mà quên nhân mẫu."},{"c": "$5/2$", "vi": "Tử và mẫu bị đổi chỗ cho nhau."}], "goi_y": ["Thử nhân cả tử và mẫu của $2/5$ với 3."], "giai": ["$2/5 = (2*3)/(5*3) = 6/15$"]},
+        {"id": "a3", "dang": "dien", "tham": {"a": "1..5", "b": "2..7", "k": "2..6"}, "voi": ["a < b", "ucln(a;b) = 1"], "de": "Điền số vào ô trống: $~{a*k}/{b*k} = {a}/?$", "dap": "{b}", "goi_y": ["Tử từ ${a*k}$ thành ${a}$ là đã chia cho mấy?", "Tử chia cho ${k}$ thì mẫu cũng chia cho ${k}$."], "giai": ["Tử: ${a*k} : {k} = {a}$", "Mẫu: ${b*k} : {k} = {b}$"]},
+        {"id": "a4", "dang": "ghep", "de": "Ghép hai phân số bằng nhau", "cap": [["$1/2$", "$5/10$"],["$2/3$", "$8/12$"],["$3/4$", "$15/20$"],["$4/5$", "$12/15$"]], "goi_y": ["Bắt đầu với mẫu số bên phải: 10 gấp mấy lần 2?", "Chia cả tử và mẫu của ô bên phải cho ước chung của chúng."], "giai": ["$1/2 = 5/10$", "$2/3 = 8/12$", "$3/4 = 15/20$", "$4/5 = 12/15$"]},
+        {"id": "a5", "dang": "chon", "de": "Bạn An viết $~2/3 = (2+3)/(3+3) = 5/6$. An làm đúng hay sai?", "dung": "Sai", "nhieu": [{"c": "Đúng", "vi": "An đã cộng 3 vào cả tử và mẫu, việc này làm phân số thay đổi."}], "giai": ["$2/3 = 4/6$, còn $5/6$ lớn hơn $4/6$.", "Chỉ được nhân hoặc chia cả tử và mẫu."]},
+        {"id": "a6", "dang": "chon", "de": "Phần tô màu bằng phân số nào?", "hinh": {"loai": "thanh", "ds": [{"tu": 4, "mau": 10}]}, "dung": "$2/5$", "bang": "4/10", "nhieu": [{"c": "$4/6$", "vi": "6 là số ô chưa tô. Mẫu số phải là **tổng** số ô."},{"c": "$3/5$", "vi": "Đó là phần chưa tô."},{"c": "$1/4$"}], "goi_y": ["Có 10 ô, tô 4 ô.", "Chia cả tử và mẫu của $4/10$ cho 2."], "giai": ["Tô 4 trên 10 ô: $4/10 = 2/5$"]},
+        {"id": "a7", "dang": "dien", "tham": {"a": "2..5", "b": "3..8", "k": "2..4", "n": "2..4"}, "voi": ["a < b", "ucln(a;b) = 1", "k != n"], "de": "Điền số vào ô trống: $~{a*k}/{b*k} = ?/{b*n}$", "dap": "{a*n}", "goi_y": ["Mẫu ${b*k}$ không nhân thẳng thành ${b*n}$ được. Em rút gọn ${a*k}/{b*k}$ trước.", "Rút gọn được ${a}/{b}$. Giờ đưa mẫu ${b}$ thành ${b*n}$."], "giai": ["${a*k}/{b*k} = {a}/{b}$", "${a}/{b} = ({a}*{n})/({b}*{n}) = {a*n}/{b*n}$"]}
+      ]
+    },
+    {
+      "id": "b",
+      "ten": "Rút gọn về phân số tối giản",
+      "giang": [
+        {"dang": "chao", "noi": "Em thử đọc to phân số này lên xem nào: bốn mươi tám phần bảy mươi hai. Dài quá, đúng không? Thật ra nó bé xíu thôi, chỉ là đang mặc áo rộng.", "bang": "$48/72$"},
+        {"noi": "Việc của mình hôm nay là cởi bớt áo cho nó: viết lại thật gọn, mà giá trị vẫn y như cũ. Việc ấy gọi là rút gọn.", "bang": "**Rút gọn:** viết gọn hơn, giá trị không đổi"},
+        {"xoa": true, "noi": "Tập với số dễ hơn đã nhé. Mười hai phần mười tám. Em nhẩm thử xem, cả hai số này cùng chia hết cho mấy?", "bang": "$12/18$", "cho": 4},
+        {"xoa": true, "noi": "Thầy thấy cả hai đều là số chẵn, nên thầy chia cho hai trước. Trên chia hai, dưới cũng chia hai. Vẫn là câu ấy: trên sao, dưới vậy.", "bang": "$12/18 = (12:2)/(18:2) = 6/9$"},
+        {"noi": "Được sáu phần chín. Dừng ở đây được chưa? Em nhìn kỹ xem, sáu với chín còn cùng chia hết cho số nào nữa không?", "cho": 3},
+        {"noi": "Còn đấy, là số ba. Mình chia tiếp, được hai phần ba.", "bang": "$6/9 = (6:3)/(9:3) = 2/3$"},
+        {"noi": "Còn hai với ba thì hết đường rồi, ngoài số một ra chẳng còn số nào chia hết được cả hai. Phân số đã gọn hết cỡ như thế, ta gọi là phân số tối giản.", "bang": "$2/3$ là **phân số tối giản**"},
+        {"xoa": true, "noi": "Cách vừa rồi giống như đi cầu thang bộ: từng bậc một, chắc chân, kiểu gì cũng tới. Nhưng nếu em đang vội, muốn đi thang máy thì sao?", "bang": "Đi từng bậc: $12/18 = 6/9 = 2/3$"},
+        {"noi": "Thang máy ở đây chính là ước chung lớn nhất. Ước chung lớn nhất của mười hai và mười tám là sáu.", "bang": "$ucln(12;18) = 6$"},
+        {"noi": "Chia một lần cho sáu là lên thẳng hai phần ba. Em thấy không, đi bộ hay đi thang máy đều tới đúng một chỗ. Em quen cách nào thì dùng cách ấy.", "bang": "$12/18 = (12:6)/(18:6) = 2/3$"},
+        {"xoa": true, "noi": "Đến em nhé. Mười phần mười lăm, rút gọn hết cỡ thì được bao nhiêu?", "bang": "$~10/15 = ?$", "toi_gian": true, "chon": ["$5/10$", "$2/3$", "$2/5$"], "dung": 1, "khen": "Chuẩn rồi! Chia cả hai cho năm, còn lại hai và ba, không chia chung được nữa.", "khen_lai": "Đúng rồi, hai phần ba! Lúc nãy em lạc một chút, giờ tự tìm lại được đường. Giỏi lắm.", "sua": ["Hình như em bớt đi năm ở cả trên lẫn dưới. Nhưng rút gọn là chia, chứ không phải trừ. Mười và mười lăm cùng chia hết cho mấy nhỉ? Em chọn lại xem.",null, "Em được một nửa rồi: mười chia năm, đúng là hai. Còn ở dưới, mười lăm chia năm được mấy nhỉ? Em chọn lại xem."]},
+        {"xoa": true, "noi": "Giờ quay lại anh chàng áo rộng lúc nãy. Bốn mươi tám phần bảy mươi hai. Em cởi hết áo giúp thầy, gọn hết cỡ vào, xem bên trong còn lại gì nào?", "bang": "$~48/72 = ?$", "toi_gian": true, "chon": ["$2/3$", "$4/6$", "$3/4$"], "dung": 0, "khen": "Đúng rồi! Lại là hai phần ba. Em thấy chưa, nhìn thì ghê gớm, mà bên trong chỉ có thế.", "khen_lai": "Ra rồi! Vẫn là hai phần ba. Em thấy chưa, cứ kiên nhẫn chia dần là số nào cũng chịu thua.", "sua": [null, "Sắp tới nơi rồi, chỉ thiếu một bậc nữa thôi. Bốn với sáu vẫn cùng chia hết cho hai đấy. Em chọn lại xem.", "Chưa phải, nhưng không sao. Số to thì mình đi từng bậc: chia cả hai cho hai, rồi lại cho hai, em sẽ gặp người quen lúc nãy. Em chọn lại xem."]},
+        {"xoa": true, "noi": "Thầy mách em một mẹo. Chưa nghĩ ra ước chung lớn nhất thì đừng ngồi im. Cứ thử chia cho hai, cho ba, cho năm, đến khi hết chia được thì thôi.", "bang": "Chưa tìm ra ƯCLN? Thử chia dần cho **2, 3, 5**."},
+        {"dang": "mung", "noi": "Và trước khi viết đáp số, liếc lại một cái: còn chia chung được nữa không? Liếc một giây thôi, mà đỡ mất điểm oan. Rồi, vào làm bài nào em!", "bang": "Trước khi chốt: **còn chia chung được nữa không?**"}
+      ],
+      "ghi_nho": ["Phân số **tối giản** khi tử và mẫu chỉ còn ước chung là 1 (và −1).","Rút gọn nhanh: chia cả tử và mẫu cho **ƯCLN** của chúng."],
+      "cau": [
+        {"id": "b1", "dang": "dien", "kieu": "phan-so", "toi_gian": true, "tham": {"a": "1..5", "b": "2..7", "k": "2..5"}, "voi": ["a < b", "ucln(a;b) = 1"], "de": "Rút gọn về tối giản: ${a*k}/{b*k}$", "dap": "{a/b}", "goi_y": ["Tìm một số mà cả ${a*k}$ và ${b*k}$ cùng chia hết.", "Cả hai cùng chia hết cho ${k}$."], "giai": ["${a*k}/{b*k} = ({a*k}:{k})/({b*k}:{k}) = {a}/{b}$"]},
+        {"id": "b2", "dang": "chon", "de": "Phân số nào đã tối giản?", "dung": "$8/15$", "nhieu": [{"c": "$6/9$", "vi": "6 và 9 cùng chia hết cho 3."},{"c": "$10/12$", "vi": "10 và 12 cùng chia hết cho 2."},{"c": "$7/21$", "vi": "21 chia hết cho 7."}], "goi_y": ["Với từng phân số, thử chia cả tử và mẫu cho 2, 3, 5, 7."], "giai": ["$ucln(8;15) = 1$ nên $8/15$ đã tối giản."]},
+        {"id": "b3", "dang": "dien", "tham": {"a": "2..6", "b": "3..8", "k": "3..7"}, "voi": ["a < b", "ucln(a;b) = 1"], "de": "Muốn rút gọn ${a*k}/{b*k}$ chỉ bằng một lần chia, em chia cả tử và mẫu cho số nào?", "dap": "{k}", "goi_y": ["Đó là ƯCLN của ${a*k}$ và ${b*k}$."], "giai": ["$ucln({a*k};{b*k}) = {k}$"]},
+        {"id": "b4", "dang": "tim-loi", "de": "Tìm dòng sai trong bài rút gọn này", "dong": ["$18/24$", "$= (18:2)/(24:2)$", "$= 9/12$", "$= (9:3)/(12:4)$", "$= 3/3$"], "sai": 3, "sua": "$= (9:3)/(12:3) = 3/4$", "goi_y": ["Tử và mẫu có được chia cho cùng một số không?"], "giai": ["Ở dòng 4, tử chia cho 3 mà mẫu lại chia cho 4.", "Phải chia cho cùng một số: $9/12 = (9:3)/(12:3) = 3/4$"]},
+        {"id": "b5", "dang": "dien", "kieu": "phan-so", "toi_gian": true, "tham": {"a": "2..5", "b": "3..7", "k": "4|6|8|9|10"}, "voi": ["a < b", "ucln(a;b) = 1"], "de": "Rút gọn về tối giản: ${a*k}/{b*k}$", "dap": "{a/b}", "goi_y": ["Chia dần cho 2, 3 hoặc 5 cũng được.", "ƯCLN của tử và mẫu là ${k}$."], "giai": ["${a*k}/{b*k} = ({a*k}:{k})/({b*k}:{k}) = {a}/{b}$"]},
+        {"id": "b6", "dang": "dien", "kieu": "phan-so", "toi_gian": true, "tham": {"t": "10|12|15|20|24|36|40|45"}, "de": "${t}$ phút bằng bao nhiêu phần của một giờ? (viết tối giản)", "dap": "{t/60}", "goi_y": ["Một giờ có 60 phút.", "Viết $({t})/60$ rồi rút gọn."], "giai": ["${t}/60 = {t/60}$"]},
+        {"id": "b7", "dang": "sap-xep", "de": "Xếp các bước rút gọn $30/42$ theo cách nhanh nhất", "buoc": ["Tìm $ucln(30;42) = 6$", "Chia cả tử và mẫu cho 6: $(30:6)/(42:6)$", "Được $5/7$", "Kiểm tra: 5 và 7 chỉ có ước chung là 1"], "goi_y": ["Phải biết chia cho số nào thì mới chia được."], "giai": ["Tìm ƯCLN, chia, viết kết quả, kiểm tra."]}
+      ]
+    }
+  ]
+}

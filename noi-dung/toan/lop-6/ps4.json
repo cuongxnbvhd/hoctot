@@ -1,0 +1,64 @@
+{
+  "id": "ps4",
+  "ten": "Nhân, chia phân số",
+  "lop": 6,
+  "sgk": "Toán 6, Bài 26",
+  "mo_ta": "Nhân chia còn dễ hơn cộng trừ vì không cần quy đồng. Bí quyết là rút gọn trước khi nhân.",
+  "y": [
+    {
+      "id": "a",
+      "ten": "Nhân phân số, rút gọn trước khi nhân",
+      "giang": [
+        { "dang": "chao", "noi": "Chào em! Trong tủ lạnh còn một phần ba cái bánh. Em lấy một nửa chỗ ấy thôi. Hỏi em ăn mấy phần của cả cái bánh?", "hinh": {"loai":"thanh","ds":[{"tu":1,"mau":3,"nhan":"$1/3$"}]} },
+        { "noi": "Em đoán thử nhé, chưa cần tính.", "doan": true, "chon": ["$1/5$", "$1/6$", "$2/3$"], "dap": ["Em lấy hai cộng ba, phải không? Mình cắt bánh ra, xem có đúng thế không nhé.", "Nghe có lý đấy. Mình cắt bánh ra, xem có đúng thế không nhé.", "Hai phần ba thì nhiều hơn cả chỗ bánh còn trong tủ rồi. Mình cắt bánh ra xem nhé."] },
+        { "xoa": true, "noi": "Thầy cắt đôi miếng một phần ba ấy. Muốn biết nó là mấy phần của cả cái, thì hai miếng kia cũng phải cắt đôi theo. Tất cả là sáu miếng nhỏ, em ăn một.", "hinh": {"loai":"thanh","ds":[{"tu":1,"mau":6,"nhan":"$1/6$"}]} },
+        { "noi": "Em để ý nhé. Lấy một nửa của một phần ba, trong toán chính là phép nhân: một phần hai nhân một phần ba. Trên nhân trên, dưới nhân dưới, ra đúng một phần sáu.", "bang": "$1/2 * 1/3 = (1*1)/(2*3) = 1/6$" },
+        { "xoa": true, "noi": "Vậy quy tắc rất gọn: tử nhân tử, mẫu nhân mẫu. Không cần quy đồng gì hết. Nhân còn dễ hơn cả cộng!", "bang": "$2/3 * 4/5 = (2*4)/(3*5) = 8/15$" },
+        { "noi": "Gặp số nguyên cũng đừng lo. Số ba thì coi như ba phần một. Thế nên chỉ nhân vào tử thôi, mẫu đứng yên.", "bang": "$3 * 2/7 = (3*2)/7 = 6/7$" },
+        { "xoa": true, "noi": "Giờ đến mẹo thầy thích nhất. Ba phần tư nhân tám phần chín. Nhân luôn thì được hai mươi tư phần ba mươi sáu, rồi lại hì hục rút gọn. Có cách nào nhàn hơn không?", "bang": "$3/4 * 8/9$", "cho": 4 },
+        { "noi": "Có chứ. Đừng nhân vội. Cứ viết chung vào một phân số, để nguyên các dấu nhân, rồi ngắm một chút.", "bang": "$= (3*8)/(4*9)$" },
+        { "dang": "mung", "noi": "Ba với chín, cùng chia được cho ba. Tám với bốn, cùng chia được cho bốn. Rút gọn ngay từ lúc số còn bé, thì nhẹ hẳn. Ra luôn hai phần ba.", "bang": "$= (1*2)/(1*3) = 2/3$" },
+        { "xoa": true, "noi": "Có điều phải cẩn thận. Chỉ rút gọn khi ở giữa là dấu nhân. Hai nhân năm, chia cho năm, thì còn hai. Nhưng hai cộng năm, chia cho năm, thì không phải là hai đâu.", "bang": "$(2*5)/5 = 2$ nhưng $(2+5)/5 != 2$" },
+        { "xoa": true, "noi": "Đến em nhé. Hai phần năm nhân năm phần bảy. Khoan nhân vội, nhìn xem có gì rút gọn được trước không.", "bang": "$~2/5 * 5/7 = ?$", "chon": ["$2/7$", "$7/12$", "$14/25$"], "dung": 0, "khen": "Tuyệt! Em thấy ngay số năm có ở cả trên lẫn dưới. Bỏ nó đi, còn đúng hai phần bảy, chẳng phải nhân gì nặng nhọc.", "khen_lai": "Ra rồi, hai phần bảy! Nhìn trước khi nhân, thói quen ấy sẽ giúp em nhiều lắm.", "sua": [null, "Em đang cộng tử với tử, mẫu với mẫu mất rồi. Đây là phép nhân cơ mà. Em viết chung vào một phân số, giữ dấu nhân, rồi xem số nào có ở cả trên lẫn dưới? Em chọn lại xem.", "Hình như em nhân chéo: hai nhân bảy, rồi năm nhân năm. Còn phép nhân thì đi thẳng: trên nhân trên, dưới nhân dưới. Em chọn lại xem."] },
+        { "xoa": true, "dang": "mung", "noi": "Em nhớ giúp thầy thứ tự này: viết chung, rút gọn, rồi mới nhân. Lên lớp tám gặp phân thức, em vẫn làm đúng y như thế. Rồi, vào luyện nào!", "bang": "**Viết chung → Rút gọn → Nhân**" }
+      ],
+      "ghi_nho": ["Nhân: **tử nhân tử, mẫu nhân mẫu**, không cần quy đồng.", "**Rút gọn trước** rồi mới nhân, số sẽ nhỏ và dễ tính.", "Chỉ rút gọn được khi tử và mẫu đều là tích."],
+      "cau": [
+        { "id": "a1", "dang": "dien", "kieu": "phan-so", "tham": { "a": "1..5", "b": "2..7", "c": "1..5", "d": "2..7" }, "voi": ["a < b", "c < d", "ucln(a*c;b*d) = 1"], "de": "Tính: ${a}/{b} * {c}/{d}$", "dap": "{a*c/(b*d)}", "goi_y": ["Tử nhân tử, mẫu nhân mẫu."], "giai": ["${a}/{b} * {c}/{d} = ({a}*{c})/({b}*{d}) = {a*c}/{b*d}$"] },
+        { "id": "a2", "dang": "chon", "de": "Tính: $5/6 * 3/10$", "dung": "$1/4$", "bang": "5/6*3/10", "nhieu": [{ "c": "$8/16$", "vi": "Phép nhân thì nhân tử với tử, không phải cộng." }, { "c": "$25/9$", "vi": "Đây là phép chia, em đã nhân chéo." }, { "c": "$15/16$", "vi": "Tử đúng, còn mẫu phải là $6*10$." }], "goi_y": ["Viết $(5*3)/(6*10)$ rồi rút gọn.", "5 rút gọn với 10, 3 rút gọn với 6."], "giai": ["$5/6 * 3/10 = (5*3)/(6*10) = (1*1)/(2*2) = 1/4$"] },
+        { "id": "a3", "dang": "dien", "kieu": "phan-so", "toi_gian": true, "tham": { "a": "1..4", "b": "2..5", "p": "2..5", "q": "2..5" }, "voi": ["a != b", "ucln(a;b) = 1", "p != q", "ucln(p;q) = 1"], "de": "Rút gọn rồi tính: ${a*p}/{q*3} * {q}/{b*p}$", "dap": "{a/(3*b)}", "goi_y": ["Viết chung: $({a*p} * {q})/({q*3} * {b*p})$", "Tìm thừa số có ở cả tử và mẫu: ${q}$ và ${p}$."], "giai": ["${a*p}/{q*3} * {q}/{b*p} = {a/(3*b)}$"] },
+        { "id": "a4", "dang": "dien", "tham": { "b": "3..8", "a": "2..7", "k": "2..9" }, "voi": ["a < b", "ucln(a;b) = 1"], "de": "$~{a}/{b}$ của ${b*k}$ là bao nhiêu?", "dap": "{a*k}", "goi_y": ["Tìm ${a}/{b}$ của một số: lấy số đó nhân với ${a}/{b}$.", "${b*k} : {b} = {k}$, rồi nhân với ${a}$."], "giai": ["${b*k} * {a}/{b} = {k} * {a} = {a*k}$"] },
+        { "id": "a5", "dang": "tim-loi", "de": "Tìm dòng sai", "dong": ["$4/9 * 3/8$", "$= (4*3)/(9*8)$", "$= (1*1)/(3*4)$", "$= 1/12$"], "sai": 2, "sua": "$= (1*1)/(3*2) = 1/6$", "goi_y": ["Rút gọn 4 với 8 thì ở mẫu còn mấy?"], "giai": ["$8:4 = 2$ nên mẫu còn $3*2 = 6$.", "$4/9 * 3/8 = 1/6$"] },
+        { "id": "a6", "dang": "chon", "de": "Tính: $(-2)/3 * 9/4$", "dung": "$-3/2$", "bang": "(-2)/3*9/4", "nhieu": [{ "c": "$3/2$", "vi": "Âm nhân dương phải ra âm." }, { "c": "$-8/27$", "vi": "Đây là phép chia, em đã nhân chéo." }, { "c": "$7/7$", "vi": "Em đã cộng tử với tử, mẫu với mẫu." }], "goi_y": ["Xác định dấu trước: âm nhân dương được âm.", "2 rút gọn với 4, 9 rút gọn với 3."], "giai": ["$(-2)/3 * 9/4 = (-1*3)/(1*2) = -3/2$"] },
+        { "id": "a7", "dang": "dien", "kieu": "phan-so", "toi_gian": true, "de": "Mảnh vườn hình chữ nhật dài $3/4$ km, rộng $2/9$ km. Diện tích là mấy phần ki-lô-mét vuông?", "dap": "3/4*2/9", "goi_y": ["Diện tích bằng dài nhân rộng.", "3 rút gọn với 9, 2 rút gọn với 4."], "giai": ["$3/4 * 2/9 = (1*1)/(2*3) = 1/6$"] }
+      ]
+    },
+    {
+      "id": "b",
+      "ten": "Chia phân số",
+      "giang": [
+        { "dang": "chao", "noi": "Chào em! Có ba lít nước cam, đem rót vào mấy cái chai nửa lít. Em nhẩm xem, rót đầy được mấy chai?", "bang": "$3 : 1/2$", "cho": 4 },
+        { "dang": "mung", "noi": "Mỗi lít rót được hai chai, ba lít thì được sáu chai. Khoan đã, lạ chưa! Ba chia cho một phần hai, mà lại ra sáu, to hơn cả ba. Chia mà lại tăng lên!", "bang": "$= 6$" },
+        { "xoa": true, "noi": "Em nhìn xem, ba làm gì để thành sáu? Nhân hai. Vậy chia cho một phần hai, hoá ra chính là nhân với hai.", "bang": "$3 : 1/2 = 3 * 2 = 6$" },
+        { "xoa": true, "noi": "Một phần hai với hai là một cặp đặc biệt, lật ngược số này thì được số kia. Ba phần tư, lật ngược lại là bốn phần ba. Toán học gọi hai số như thế là nghịch đảo của nhau.", "bang": "$3/4$ lật ngược thành $4/3$: hai số **nghịch đảo**" },
+        { "noi": "Nhân hai số nghịch đảo với nhau thì luôn được một. Em nhìn xem, trên dưới rút gọn hết cho nhau.", "bang": "$3/4 * 4/3 = 12/12 = 1$" },
+        { "xoa": true, "noi": "Thế là có quy tắc: chia cho một phân số, là nhân với nghịch đảo của nó. Thầy gói lại ba chữ: giữ, đổi, đảo. Giữ số đầu, đổi chia thành nhân, đảo số sau.", "bang": "**Giữ → Đổi → Đảo**" },
+        { "noi": "Thử với hai phần năm chia ba phần tư nhé. Giữ hai phần năm. Đổi chia thành nhân. Đảo ba phần tư thành bốn phần ba.", "bang": "$2/5 : 3/4 = 2/5 * 4/3$" },
+        { "noi": "Còn lại là phép nhân em đã thuộc. Trên nhân trên, dưới nhân dưới, được tám phần mười lăm.", "bang": "$= 8/15$" },
+        { "xoa": true, "noi": "Lỗi hay gặp nhất là đảo nhầm số đứng trước, hoặc cao hứng đảo luôn cả hai. Em nhớ chuyện rót nước nhé: ba lít vẫn là ba lít, chỉ có cái chai là lật ngược thôi.", "bang": "Chỉ đảo số **đứng sau** dấu chia" },
+        { "xoa": true, "noi": "Em thử nhé. Một phần hai chia cho một phần sáu. Nếu thích, em cứ tưởng tượng: nửa cái bánh thì chứa được mấy miếng một phần sáu?", "bang": "$~1/2 : 1/6 = ?$", "chon": ["$1/12$", "3", "$1/3$"], "dung": 1, "khen": "Đúng rồi, ba miếng! Vừa tính được, vừa hình dung ra được, thì chẳng bao giờ quên.", "khen_lai": "Là ba, chuẩn rồi! Giữ, đổi, đảo, em đi đủ ba bước là ra ngay.", "sua": ["Em nhân luôn rồi, mà quên chưa đảo số sau. Giữ, đổi, đảo. Em mới đổi thôi, còn thiếu đảo. Em chọn lại xem.", null, "Em đảo nhầm số đứng trước mất rồi. Số đầu thì giữ nguyên, chỉ đảo số đứng sau thôi. Em chọn lại xem."] },
+        { "xoa": true, "dang": "mung", "noi": "Vậy là em có đủ cả bốn phép tính với phân số rồi đấy. Cộng, trừ thì quy đồng. Nhân thì rút gọn rồi nhân. Chia thì giữ, đổi, đảo. Đi được một quãng dài rồi, vào bài nhé!", "bang": "Cộng, trừ: **quy đồng**. Nhân: **rút gọn trước**. Chia: **giữ, đổi, đảo**." }
+      ],
+      "ghi_nho": ["Chia cho một phân số là **nhân với nghịch đảo** của nó.", "Chỉ đảo số **đứng sau** dấu chia, số đứng trước giữ nguyên."],
+      "cau": [
+        { "id": "b1", "dang": "chon", "de": "Nghịch đảo của $5/8$ là số nào?", "dung": "$8/5$", "nhieu": [{ "c": "$-5/8$", "vi": "Đó là số **đối**, không phải nghịch đảo." }, { "c": "$5/8$" }, { "c": "$3/8$" }], "goi_y": ["Đổi chỗ tử và mẫu."], "giai": ["$5/8 * 8/5 = 1$ nên nghịch đảo của $5/8$ là $8/5$."] },
+        { "id": "b2", "dang": "dien", "kieu": "phan-so", "toi_gian": true, "tham": { "a": "1..5", "b": "2..7", "c": "1..5", "d": "2..7" }, "voi": ["a < b", "c < d", "ucln(a;b) = 1", "ucln(c;d) = 1", "a/b != c/d"], "de": "Tính: ${a}/{b} : {c}/{d}$", "dap": "{(a/b):(c/d)}", "goi_y": ["Đổi thành phép nhân: ${a}/{b} * {d}/{c}$"], "giai": ["${a}/{b} : {c}/{d} = {a}/{b} * {d}/{c}$", "$= {a*d}/{b*c}$", "$= {a*d/(b*c)}$"] },
+        { "id": "b3", "dang": "tim-loi", "de": "Tìm dòng sai", "dong": ["$3/5 : 9/10$", "$= 5/3 * 9/10$", "$= 45/30$", "$= 3/2$"], "sai": 1, "sua": "$= 3/5 * 10/9 = 30/45 = 2/3$", "goi_y": ["Phải đảo số đứng trước hay đứng sau dấu chia?"], "giai": ["Phải giữ $3/5$ và đảo $9/10$ thành $10/9$.", "$3/5 : 9/10 = 2/3$"] },
+        { "id": "b4", "dang": "chon", "de": "Tính: $6 : 2/3$", "dung": "9", "nhieu": [{ "c": "4", "vi": "Đó là $6 * 2/3$. Phép chia phải nhân với nghịch đảo $3/2$." }, { "c": "$1/9$", "vi": "Em đã đảo số 6. Chỉ đảo số đứng sau." }, { "c": "3" }], "goi_y": ["$6 : 2/3 = 6 * 3/2$"], "giai": ["$6 * 3/2 = 18/2 = 9$"] },
+        { "id": "b5", "dang": "dien", "kieu": "phan-so", "toi_gian": true, "tham": { "a": "2..7", "b": "3..8", "n": "2..5" }, "voi": ["a < b", "ucln(a;b) = 1"], "de": "Tính: ${a}/{b} : {n}$", "dap": "{a/(b*n)}", "goi_y": ["Nghịch đảo của ${n}$ là $1/{n}$.", "${a}/{b} * 1/{n}$"], "giai": ["${a}/{b} : {n} = {a}/{b} * 1/{n} = {a}/{b*n}$", "Rút gọn nếu được: ${a/(b*n)}$"] },
+        { "id": "b6", "dang": "ghep", "de": "Ghép phép chia với phép nhân tương ứng", "cap": [["$2/3 : 5/7$", "$2/3 * 7/5$"], ["$3/2 : 5/7$", "$3/2 * 7/5$"], ["$2/3 : 7/5$", "$2/3 * 5/7$"], ["$3/2 : 7$", "$3/2 * 1/7$"]], "goi_y": ["Số đầu giữ nguyên, số sau đảo ngược."], "giai": ["Giữ số đầu, đổi chia thành nhân, đảo số sau."] },
+        { "id": "b7", "dang": "dien", "de": "Có $3/4$ lít sữa, rót vào các cốc, mỗi cốc $1/8$ lít. Rót đầy được mấy cốc?", "dap": "3/4:1/8", "goi_y": ["Tính xem $3/4$ gấp mấy lần $1/8$.", "$3/4 : 1/8 = 3/4 * 8$"], "giai": ["$3/4 * 8 = 24/4 = 6$ cốc"] }
+      ]
+    }
+  ]
+}

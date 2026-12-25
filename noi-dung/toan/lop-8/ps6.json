@@ -1,0 +1,67 @@
+{
+  "id": "ps6",
+  "ten": "Phân tích thành nhân tử",
+  "lop": 8,
+  "sgk": "Toán 8, Bài 6 và Bài 9",
+  "mo_ta": "Muốn rút gọn thì tử và mẫu phải là tích. Chặng này học cách biến tổng thành tích.",
+  "y": [
+    {
+      "id": "a",
+      "ten": "Đặt nhân tử chung",
+      "giang": [
+        { "dang": "chao", "noi": "Chào em, lên lớp tám rồi! Em mua ba quyển vở, mỗi quyển x nghìn, và ba cái bút, mỗi cái hai nghìn. Tiền vở là ba x. Tiền bút là sáu. Tất cả là ba x cộng sáu.", "bang": "Vở: $3x$. Bút: $6$. Tất cả: $3x + 6$" },
+        { "noi": "Giờ em thử gom thành bộ, mỗi bộ một quyển vở với một cái bút. Vậy số tiền ấy còn viết được cách nào nữa?", "cho": 5 },
+        { "dang": "mung", "noi": "Mỗi bộ giá x cộng hai, có ba bộ thì nhân ba. Vẫn từng ấy tiền, mà viết được hai kiểu. Một kiểu là tổng, một kiểu là tích.", "bang": "$3x + 6 = 3(x + 2)$" },
+        { "xoa": true, "noi": "Biến một tổng thành một tích như thế, gọi là phân tích đa thức thành nhân tử. Tên thì dài, chứ việc thì em vừa làm xong rồi đấy.", "bang": "**Phân tích thành nhân tử** = viết tổng thành **tích**" },
+        { "noi": "Để làm gì à? Em nhớ hồi rút gọn phân số không, phải có dấu nhân mới rút gọn được. Lên lớp tám cũng vậy, muốn rút gọn thì phải có tích trước đã.", "bang": "$6/9 = (2*3)/(3*3) = 2/3$" },
+        { "xoa": true, "noi": "Làm sao để nhìn ra phần chung? Thầy tách từng số hạng ra. Số hạng đầu là x nhân x. Số hạng sau là năm nhân x. Cả hai bên cùng có gì nào?", "bang": "$x^2 - 5x = x*x - 5*x$", "cho": 3 },
+        { "noi": "Cùng có x. Vậy mời x ra ngoài. Còn lại những gì, thì để trong ngoặc.", "bang": "$= x(x - 5)$" },
+        { "xoa": true, "noi": "Nhiều khi phần chung có cả số lẫn chữ. Bốn x bình phương, cộng sáu x. Số thì cùng chia hết cho hai. Chữ thì cùng có một chữ x. Vậy phần chung là hai x.", "bang": "$4x^2 + 6x = 2x(2x + 3)$" },
+        { "noi": "Làm xong, thầy luôn nhân ngược lại để thử. Hai x nhân hai x, là bốn x bình phương. Hai x nhân ba, là sáu x. Khớp rồi, yên tâm.", "bang": "Thử lại: $2x(2x + 3) = 4x^2 + 6x$" },
+        { "xoa": true, "noi": "Có một chỗ hay sót. Ba x cộng ba. Mời số ba ra ngoài, thì chỗ của nó bên trong không bỏ trống đâu. Ba chia ba là một, nên vẫn còn số một ở đấy.", "bang": "$3x + 3 = 3(x + 1)$" },
+        { "xoa": true, "noi": "Em thử nhé. Năm x trừ mười lăm, phân tích thành gì? Chọn xong, em nhân ngược lại trong đầu xem có khớp không.", "bang": "$~5x - 15 = ?$", "chon": ["$5(x - 15)$", "$5(x - 3)$", "$x(5 - 15)$"], "dung": 1, "khen": "Đúng rồi! Năm nhân x là năm x, năm nhân ba là mười lăm. Nhân ngược lại, khớp từng số một.", "khen_lai": "Khớp rồi nhé! Em thấy chưa, nhân ngược lại là tự mình bắt được lỗi, chẳng cần ai chấm hộ.", "sua": ["Em mời được số năm ra ngoài rồi. Giờ nhân ngược lại xem, năm nhân mười lăm có còn là mười lăm nữa không? Em chọn lại xem.", null, "Em định mời x ra ngoài. Nhưng mười lăm có chữ x nào đâu mà mời. Hai bên cùng chia hết cho số nào nhỉ? Em chọn lại xem."] },
+        { "xoa": true, "dang": "mung", "noi": "Vậy là có ba việc: tìm phần chung, đưa ra ngoài ngoặc, rồi nhân ngược để thử. Đây là chìa khoá cho cả phần phân thức phía trước. Vào luyện thôi em!", "bang": "**Tìm phần chung → Đưa ra ngoài → Nhân thử lại**" }
+      ],
+      "ghi_nho": ["Tìm phần **có mặt trong mọi số hạng**, đưa ra ngoài ngoặc.", "Trong ngoặc là kết quả chia từng số hạng cho nhân tử chung.", "Nhân ngược lại để **tự kiểm tra**."],
+      "cau": [
+        { "id": "a1", "dang": "dien", "tham": { "k": "2..6", "m": "2..7" }, "de": "Điền số: $~{k}x + {k*m} = {k}(x + ?)$", "dap": "{m}", "goi_y": ["${k*m}$ chia cho ${k}$ được mấy?"], "giai": ["${k*m} : {k} = {m}$ nên ${k}x + {k*m} = {k}(x + {m})$"] },
+        { "id": "a2", "dang": "chon", "de": "Phân tích $x^2 + 7x$ thành nhân tử", "dung": "$x(x + 7)$", "bang": "x^2+7x", "nhieu": [{ "c": "$x(x + 7x)$", "vi": "$7x$ chia cho $x$ chỉ còn 7." }, { "c": "$7x(x + 1)$", "vi": "Nhân lại được $7x^2 + 7x$, không đúng đề." }, { "c": "$x^2(1 + 7)$", "vi": "$7x$ không có thừa số $x^2$." }], "goi_y": ["$x^2 = x*x$ và $7x = 7*x$. Phần chung là gì?"], "giai": ["$x^2 + 7x = x*x + 7*x = x(x + 7)$"] },
+        { "id": "a3", "dang": "chon", "de": "Nhân tử chung lớn nhất của $6x^2$ và $9x$ là gì?", "dung": "$3x$", "nhieu": [{ "c": "$3$", "vi": "Cả hai còn chung chữ x nữa." }, { "c": "$x$", "vi": "6 và 9 còn cùng chia hết cho 3." }, { "c": "$3x^2$", "vi": "$9x$ không chia hết cho $x^2$." }], "goi_y": ["Phần số: ƯCLN của 6 và 9.", "Phần chữ: x có mặt trong cả hai, lấy số mũ nhỏ nhất."], "giai": ["$6x^2 = 3x * 2x$ và $9x = 3x * 3$ nên nhân tử chung là $3x$."] },
+        { "id": "a4", "dang": "ghep", "de": "Ghép đa thức với dạng tích", "cap": [["$2x + 8$", "$2(x + 4)$"], ["$x^2 - 4x$", "$x(x - 4)$"], ["$2x^2 + 8x$", "$2x(x + 4)$"], ["$4x - 8$", "$4(x - 2)$"]], "goi_y": ["Thử nhân ngược dạng tích ở bên phải."], "giai": ["$2x + 8 = 2(x + 4)$", "$x^2 - 4x = x(x - 4)$", "$2x^2 + 8x = 2x(x + 4)$", "$4x - 8 = 4(x - 2)$"] },
+        { "id": "a5", "dang": "tim-loi", "de": "Tìm dòng sai", "dong": ["$6x^2 + 3x$", "$= 3x*2x + 3x*1$", "$= 3x(2x + 0)$", "$= 6x^2$"], "sai": 2, "sua": "$= 3x(2x + 1)$", "khong_kiem": true, "goi_y": ["$3x$ chia cho $3x$ được mấy?"], "giai": ["$(3x) : (3x) = 1$, không phải 0.", "$6x^2 + 3x = 3x(2x + 1)$"] },
+        { "id": "a6", "dang": "chon", "de": "Phân tích $a(x + 1) + 5(x + 1)$ thành nhân tử", "dung": "$(x + 1)(a + 5)$", "bang": "a(x+1)+5(x+1)", "nhieu": [{ "c": "$5a(x + 1)$", "vi": "Giữa $a$ và 5 là phép cộng, không phải nhân." }, { "c": "$(x + 1)^2 * (a + 5)$", "vi": "Nhân tử chung chỉ đưa ra ngoài một lần." }, { "c": "$(x + 1)(a - 5)$" }], "goi_y": ["Cả cụm $(x + 1)$ là nhân tử chung."], "giai": ["Đưa $(x + 1)$ ra ngoài, còn lại $a + 5$.", "$a(x + 1) + 5(x + 1) = (x + 1)(a + 5)$"] },
+        { "id": "a7", "dang": "chon", "de": "Biểu thức nào **đã** là tích?", "dung": "$3(x - 2)$", "nhieu": [{ "c": "$3x - 6$", "vi": "Phép tính làm sau cùng là phép trừ nên đây là hiệu." }, { "c": "$x(x + 1) + 2$", "vi": "Phép tính làm sau cùng là cộng 2 nên đây là tổng." }, { "c": "$x^2 + x$", "vi": "Đây là tổng của $x^2$ và $x$." }], "goi_y": ["Nhìn phép tính làm **sau cùng**: nếu là nhân thì biểu thức là tích."], "giai": ["$3(x - 2)$ có phép tính sau cùng là nhân 3 với $(x - 2)$."] }
+      ]
+    },
+    {
+      "id": "b",
+      "ten": "Dùng hằng đẳng thức",
+      "giang": [
+        { "dang": "chao", "noi": "Chào em! Thầy đố em tính nhẩm: chín mươi chín nhân một trăm linh một. Không dùng máy tính nhé. Thầy tính xong rồi đấy, mất đúng hai giây.", "bang": "$~99 * 101 = ?$", "cho": 5 },
+        { "xoa": true, "noi": "Chín nghìn chín trăm chín mươi chín. Thầy có bí quyết thôi. Chín mươi chín là một trăm bớt một. Một trăm linh một là một trăm thêm một.", "bang": "$99 * 101 = (100 - 1)(100 + 1)$" },
+        { "noi": "Hiệu nhân với tổng của cùng hai số, thì ra bình phương số này trừ bình phương số kia. Một trăm bình phương là mười nghìn, bớt một. Xong!", "bang": "$= 100^2 - 1^2 = 9999$" },
+        { "xoa": true, "noi": "Công thức đúng với mọi số như thế, gọi là hằng đẳng thức. Đây là cái đầu tiên, hiệu hai bình phương. Thấy bình phương trừ bình phương, là tách được ngay thành tích.", "bang": "**(1)** $A^2 - B^2 = (A - B)(A + B)$" },
+        { "noi": "Thử luôn với x bình phương trừ chín. Chín là ba bình phương. Vậy được x trừ ba, nhân với x cộng ba.", "bang": "$x^2 - 9 = x^2 - 3^2 = (x - 3)(x + 3)$" },
+        { "xoa": true, "noi": "Cái thứ hai là bình phương của một tổng. Cẩn thận nhé, không phải cứ bình phương từng số rồi cộng lại đâu. Ở giữa còn có hai lần tích của chúng nữa.", "bang": "**(2)** $(A + B)^2 = A^2 + 2AB + B^2$" },
+        { "noi": "Không tin thì thử bằng số. Hai cộng ba là năm, năm bình phương là hai mươi lăm. Còn bốn cộng chín mới được mười ba. Thiếu mười hai, đúng bằng hai lần hai nhân ba.", "bang": "$(2 + 3)^2 = 25$ còn $2^2 + 3^2 = 13$" },
+        { "noi": "Cái thứ ba là bình phương của một hiệu. Giống hệt cái trên, chỉ đổi dấu của số hạng ở giữa thành trừ.", "bang": "**(3)** $(A - B)^2 = A^2 - 2AB + B^2$" },
+        { "xoa": true, "noi": "Giờ đi ngược lại để phân tích. Có x bình phương, cộng sáu x, cộng chín. Thầy nhìn hai đầu trước: x bình phương, và ba bình phương. Rồi soi ở giữa: hai lần x nhân ba, đúng là sáu x.", "bang": "$x^2 + 6x + 9 = x^2 + 2*x*3 + 3^2$" },
+        { "dang": "mung", "noi": "Khớp cả ba chỗ. Vậy đây chính là bình phương của x cộng ba.", "bang": "$= (x + 3)^2$" },
+        { "xoa": true, "noi": "Còn bài này: hai x bình phương trừ tám. Nhìn mãi chẳng thấy hằng đẳng thức đâu. Nhưng mời số hai ra ngoài là nó hiện ra ngay. Nên em nhớ, luôn tìm nhân tử chung trước.", "bang": "$2x^2 - 8 = 2(x^2 - 4) = 2(x - 2)(x + 2)$" },
+        { "xoa": true, "noi": "Đến em nhé. Phân tích x bình phương trừ hai mươi lăm. Hai mươi lăm là bình phương của số nào?", "bang": "$~x^2 - 25 = ?$", "chon": ["$(x - 5)^2$", "$(x - 5)(x + 5)$", "$x(x - 25)$"], "dung": 1, "khen": "Chuẩn rồi! Bình phương trừ bình phương, thành một hiệu nhân một tổng. Em nhận mặt nhanh đấy.", "khen_lai": "Được rồi đấy! Giờ thì em phân biệt được hai cái tên dễ nhầm này rồi: hiệu hai bình phương, và bình phương của một hiệu.", "sua": ["Hai cái này tên na ná nhau nên hay nhầm lắm. Bình phương của một hiệu thì khai triển ra có ba số hạng, còn ở đây chỉ có hai. Em nhìn lại hằng đẳng thức đầu tiên, rồi chọn lại xem.", null, "Em thử nhân ngược lại nhé. Lấy x nhân hai mươi lăm thì ra hai mươi lăm x, chứ đâu ra hai mươi lăm. Ở đây không có x chung. Em nghĩ tới bình phương trừ bình phương xem."] },
+        { "xoa": true, "noi": "Thầy dặn thêm một điều. Tổng hai bình phương, như x bình phương cộng chín, thì không tách được bằng mấy công thức này. Gặp nó thì cứ để yên.", "bang": "$x^2 + 9$: để nguyên, không tách" },
+        { "dang": "mung", "noi": "Ba hằng đẳng thức này em sẽ gặp lại suốt lớp tám, lớp chín, và cả trong đề thi. Càng nhận mặt nhanh, làm bài càng nhàn. Vào tập nhận mặt nào!", "bang": "**Nhân tử chung trước**, rồi tới **hằng đẳng thức**" }
+      ],
+      "ghi_nho": ["$A^2 - B^2 = (A - B)(A + B)$", "$A^2 + 2AB + B^2 = (A + B)^2$", "$A^2 - 2AB + B^2 = (A - B)^2$", "Luôn tìm **nhân tử chung trước**, rồi mới nghĩ tới hằng đẳng thức."],
+      "cau": [
+        { "id": "b1", "dang": "dien", "tham": { "a": "2..10" }, "de": "Điền số: $~x^2 - {a^2} = (x - {a})(x + ?)$", "dap": "{a}", "goi_y": ["${a^2}$ là bình phương của số nào?"], "giai": ["$x^2 - {a^2} = x^2 - {a}^2 = (x - {a})(x + {a})$"] },
+        { "id": "b2", "dang": "dien", "tham": { "a": "2..9" }, "de": "Điền số: $~(x + {a})^2 = x^2 + ?x + {a^2}$", "dap": "{2*a}", "goi_y": ["Số hạng giữa là hai lần tích: $2 * x * {a}$"], "giai": ["$2 * x * {a} = {2*a}x$"] },
+        { "id": "b3", "dang": "chon", "de": "Phân tích $x^2 - 10x + 25$ thành nhân tử", "dung": "$(x - 5)^2$", "bang": "x^2-10x+25", "nhieu": [{ "c": "$(x + 5)^2$", "vi": "Số hạng giữa là $-10x$ nên trong ngoặc là dấu trừ." }, { "c": "$(x - 5)(x + 5)$", "vi": "Đó là $x^2 - 25$, thiếu số hạng giữa." }, { "c": "$(x - 10)^2$", "vi": "$10^2 = 100$, không phải 25." }], "goi_y": ["$25 = 5^2$, còn $10x = 2 * x * 5$"], "giai": ["$x^2 - 10x + 25 = x^2 - 2*x*5 + 5^2 = (x - 5)^2$"] },
+        { "id": "b4", "dang": "ghep", "de": "Ghép đa thức với dạng tích", "cap": [["$x^2 - 16$", "$(x - 4)(x + 4)$"], ["$x^2 + 8x + 16$", "$(x + 4)^2$"], ["$x^2 - 8x + 16$", "$(x - 4)^2$"], ["$x^2 - 16x$", "$x(x - 16)$"]], "goi_y": ["Hai số hạng hay ba số hạng? Có nhân tử chung không?"], "giai": ["$x^2 - 16 = (x - 4)(x + 4)$", "$x^2 + 8x + 16 = (x + 4)^2$", "$x^2 - 8x + 16 = (x - 4)^2$", "$x^2 - 16x = x(x - 16)$"] },
+        { "id": "b5", "dang": "chon", "de": "Phân tích $4x^2 - 9$ thành nhân tử", "dung": "$(2x - 3)(2x + 3)$", "bang": "4x^2-9", "nhieu": [{ "c": "$(4x - 3)(4x + 3)$", "vi": "$4x^2 = (2x)^2$, không phải $(4x)^2$." }, { "c": "$(2x - 3)^2$", "vi": "Bình phương của hiệu phải có thêm số hạng giữa." }, { "c": "$4(x - 3)(x + 3)$", "vi": "9 không chia hết cho 4 nên không đặt 4 ra ngoài được." }], "goi_y": ["$4x^2 = (2x)^2$ và $9 = 3^2$"], "giai": ["$4x^2 - 9 = (2x)^2 - 3^2 = (2x - 3)(2x + 3)$"] },
+        { "id": "b6", "dang": "sap-xep", "de": "Xếp các bước phân tích $3x^2 - 12$", "buoc": ["$3x^2 - 12$", "$= 3(x^2 - 4)$", "$= 3(x^2 - 2^2)$", "$= 3(x - 2)(x + 2)$"], "goi_y": ["Đặt nhân tử chung trước."], "giai": ["Đặt 3 ra ngoài, rồi dùng hiệu hai bình phương."] },
+        { "id": "b7", "dang": "tim-loi", "de": "Tìm dòng sai", "dong": ["$(x + 3)^2 - x^2$", "$= x^2 + 9 - x^2$", "$= 9$"], "sai": 1, "sua": "$= x^2 + 6x + 9 - x^2 = 6x + 9$", "goi_y": ["$(x + 3)^2$ khai triển ra có mấy số hạng?"], "giai": ["Thiếu số hạng giữa: $(x + 3)^2 = x^2 + 6x + 9$", "$(x + 3)^2 - x^2 = 6x + 9$"] }
+      ]
+    }
+  ]
+}

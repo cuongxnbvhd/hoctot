@@ -1,0 +1,239 @@
+// CÔNG THỨC TOÁN: đọc cách viết đơn giản trong file nội dung, vẽ ra màn hình và tính giá trị.
+//
+// Cách viết (đặt giữa hai dấu $):
+//   3/4   (x+1)/(x-2)   phân số (ngoặc bao ngoài tử/mẫu tự bỏ)
+//   x^2   x^(n+1)       luỹ thừa
+//   *  :  !=  <=  >=  =>   dấu nhân, chia, khác, nhỏ hơn hoặc bằng...
+//   0,5                 số thập phân dùng dấu phẩy
+//   ucln(12;18)  bcnn(4;6)  sqrt(5)  |x|
+//   ?                   ô trống        'chữ'  chữ thường trong công thức
+//   ~ ở đầu             "đây không phải đẳng thức luôn đúng", công cụ soát lỗi sẽ bỏ qua
+
+const SO_SANH = ['!=', '<=', '>=', '=>', '=', '<', '>'];
+const HAM = ['ucln', 'bcnn', 'sqrt'];
+
+function tachTu(s) {
+  const kq = [];
+  let i = 0;
+  while (i < s.length) {
+    const c = s[i];
+    const con = s.slice(i);
+    if (/\s/.test(c)) { i++; continue; }
+    if (/\d/.test(c)) {
+      const v = /^\d+(,\d+)?/.exec(con)[0];
+      kq.push({ k: 'so', v }); i += v.length; continue;
+    }
+    if (c === "'") {
+      const j = s.indexOf("'", i + 1);
+      if (j < 0) throw new Error("thiếu dấu ' đóng chữ");
+      kq.push({ k: 'chu', v: s.slice(i + 1, j) }); i = j + 1; continue;
+    }
+    const ham = HAM.find((t) => con.startsWith(t + '('));
+    if (ham) { kq.push({ k: 'ham', v: ham }); i += ham.length; continue; }
+    const hai = con.slice(0, 2);
+    if (['!=', '<=', '>=', '=>'].includes(hai)) { kq.push({ k: 'dau', v: hai }); i += 2; continue; }
+    if ('+-*:/^()=<>;?|'.includes(c)) { kq.push({ k: 'dau', v: c }); i++; continue; }
+    if (/[a-zA-Z]/.test(c)) { kq.push({ k: 'bien', v: c }); i++; continue; }
+    throw new Error('ký hiệu lạ "' + c + '"');
+  }
+  return kq;
+}
+
+const boNgoac = (n) => (n.k === 'ngoac' ? n.a : n);
+
+export function doc(chuoi) {
+  const t = tachTu(chuoi.replace(/^\s*~/, ''));
+  let i = 0;
+  let trongTri = 0;
+  const la = (v) => t[i] && t[i].k === 'dau' && t[i].v === v;
+  const can = (v) => { if (!la(v)) throw new Error('thiếu "' + v + '"'); i++; };
+
+  function quanHe() {
+    const dau = [];
+    const ve = [t[i] && t[i].k === 'dau' && SO_SANH.includes(t[i].v) ? null : tong()];
+    while (t[i] && t[i].k === 'dau' && SO_SANH.includes(t[i].v)) { dau.push(t[i++].v); ve.push(tong()); }
+    return dau.length ? { k: 'qh', ve, dau } : ve[0];
+  }
+  function tong() {
+    let a = tich();
+    while (la('+') || la('-')) { const d = t[i++].v; a = { k: 'hai', d, a, b: tich() }; }
+    return a;
+  }
+  function tich() {
+    let a = nhanTu();
+    for (;;) {
+      if (la('*') || la(':')) { const d = t[i++].v; a = { k: 'hai', d, a, b: nhanTu() }; continue; }
+      const n = t[i];
+      const lien = n && (n.k !== 'dau' || n.v === '(' || n.v === '?' || (n.v === '|' && !trongTri));
+      if (!lien) return a;
+      a = { k: 'hai', d: '', a, b: phanSo() };
+    }
+  }
+  function nhanTu() {
+    if (la('-')) { i++; return { k: 'am', a: nhanTu() }; }
+    if (la('+')) { i++; return { k: 'duong', a: nhanTu() }; }
+    return phanSo();
+  }
+  function phanSo() {
+    let a = luyThua();
+    while (la('/')) { i++; a = { k: 'ps', a: boNgoac(a), b: boNgoac(luyThua()) }; }
+    return a;
+  }
+  function luyThua() {
+    const a = nguyenTu();
+    if (!la('^')) return a;
+    i++;
+    return { k: 'mu', a, b: boNgoac(nguyenTu()) };
+  }
+  function nguyenTu() {
+    const n = t[i++];
+    if (!n) throw new Error('biểu thức bị cụt');
+    if (n.k === 'so' || n.k === 'bien' || n.k === 'chu') return n;
+    if (n.k === 'ham') {
+      can('(');
+      const ds = [tong()];
+      while (la(';')) { i++; ds.push(tong()); }
+      can(')');
+      return { k: 'ham', v: n.v, ds };
+    }
+    if (n.v === '(') { const giu = trongTri; trongTri = 0; const a = quanHe(); trongTri = giu; can(')'); return { k: 'ngoac', a }; }
+    if (n.v === '?') return { k: 'trong' };
+    if (n.v === '|') { trongTri++; const a = tong(); trongTri--; can('|'); return { k: 'tri', a }; }
+    throw new Error('dấu "' + n.v + '" đặt sai chỗ');
+  }
+
+  const kq = quanHe();
+  if (i < t.length) throw new Error('thừa "' + t[i].v + '"');
+  return kq;
+}
+
+// ---------- Vẽ ----------
+const DAU = { '+': '+', '-': '−', '*': '·', ':': ':', '=': '=', '!=': '≠', '<': '&lt;', '>': '&gt;', '<=': '≤', '>=': '≥', '=>': '⇒' };
+const an = (s) => s.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
+const coPhanSo = (n) => !!n && (n.k === 'ps' || ['a', 'b'].some((x) => coPhanSo(n[x])) || (n.ve || n.ds || []).some(coPhanSo));
+
+// Mỗi thành phần là một thẻ nằm phẳng cạnh nhau, để lúc giảng bài hiện dần từng mẩu.
+function ve(n) {
+  if (!n) return '';
+  switch (n.k) {
+    case 'so': return `<span>${n.v}</span>`;
+    case 'bien': return `<i>${n.v}</i>`;
+    case 'chu': return `<span class="ct-chu">${an(n.v)}</span>`;
+    case 'trong': return '<span class="ct-trong">?</span>';
+    case 'am': return `<span class="ct-am">−</span>${ve(n.a)}`;
+    case 'duong': return `<span class="ct-am">+</span>${ve(n.a)}`;
+    case 'hai': return n.d ? `${ve(n.a)}<span class="ct-dau">${DAU[n.d]}</span>${ve(n.b)}` : ve(n.a) + ve(n.b);
+    case 'ps': return `<span class="ct-ps"><span class="ct-tu">${ve(n.a)}</span><span class="ct-mau">${ve(n.b)}</span></span>`;
+    case 'mu': return coPhanSo(n.a)
+      ? `<span class="ct-khoi">${ve(n.a)}<sup class="ct-cao">${ve(n.b)}</sup></span>`
+      : `<span class="ct-lien">${ve(n.a)}<sup>${ve(n.b)}</sup></span>`;
+    case 'ngoac': return coPhanSo(n.a)
+      ? `<span class="ct-ngoac">${ve(n.a)}</span>`
+      : `<span>(</span>${ve(n.a)}<span>)</span>`;
+    case 'tri': return `<span class="ct-tri">${ve(n.a)}</span>`;
+    case 'ham': return n.v === 'sqrt'
+      ? `<span class="ct-can">${ve(n.ds[0])}</span>`
+      : `<span class="ct-chu">${n.v === 'ucln' ? 'ƯCLN' : 'BCNN'}(</span>${n.ds.map(ve).join('<span>;&nbsp;</span>')}<span>)</span>`;
+    case 'qh': return n.ve.map((v, i) => (i ? `<span class="ct-dau ct-qh">${DAU[n.dau[i - 1]]}</span>` : '') + ve(v)).join('');
+  }
+  return '';
+}
+
+export function veCongThuc(chuoi) {
+  try {
+    return `<span class="ct">${ve(doc(chuoi))}</span>`;
+  } catch (e) {
+    return `<span class="ct-loi">${an(chuoi)}</span>`;
+  }
+}
+
+// Chữ có xen công thức $...$ và **in đậm**
+export function chuHtml(s) {
+  return String(s).split('$').map((p, i) => (i % 2
+    ? veCongThuc(p)
+    : an(p).replace(/\*\*(.+?)\*\*/g, '<strong>$1</strong>').replace(/\n/g, '<br>'))).join('');
+}
+
+// ---------- Tính (phân số chính xác tuyệt đối, không làm tròn) ----------
+const uoc = (a, b) => { a = a < 0n ? -a : a; b = b < 0n ? -b : b; while (b) [a, b] = [b, a % b]; return a; };
+export function ps(t, m = 1n) {
+  t = BigInt(t); m = BigInt(m);
+  if (m === 0n) throw new Error('chia cho 0');
+  if (m < 0n) { t = -t; m = -m; }
+  const d = uoc(t, m) || 1n;
+  return { t: t / d, m: m / d };
+}
+export const bang = (a, b) => a.t === b.t && a.m === b.m;
+
+function mu(a, n) {
+  if (n.m !== 1n) throw new Error('số mũ phải nguyên');
+  const e = n.t < 0n ? -n.t : n.t;
+  return n.t < 0n ? ps(a.m ** e, a.t ** e) : ps(a.t ** e, a.m ** e);
+}
+
+export function tinh(n, bien = {}) {
+  if (typeof n === 'string') n = doc(n);
+  const v = (x) => tinh(x, bien);
+  switch (n.k) {
+    case 'so': { const [a, b = ''] = n.v.split(','); return ps(BigInt(a + b), 10n ** BigInt(b.length)); }
+    case 'bien': if (!(n.v in bien)) throw new Error('chưa có giá trị của ' + n.v); return bien[n.v];
+    case 'ngoac': case 'duong': return v(n.a);
+    case 'am': { const a = v(n.a); return ps(-a.t, a.m); }
+    case 'tri': { const a = v(n.a); return ps(a.t < 0n ? -a.t : a.t, a.m); }
+    case 'mu': return mu(v(n.a), v(n.b));
+    case 'ps': { const a = v(n.a), b = v(n.b); return ps(a.t * b.m, a.m * b.t); }
+    case 'hai': {
+      const a = v(n.a), b = v(n.b);
+      if (n.d === '+') return ps(a.t * b.m + b.t * a.m, a.m * b.m);
+      if (n.d === '-') return ps(a.t * b.m - b.t * a.m, a.m * b.m);
+      if (n.d === ':') return ps(a.t * b.m, a.m * b.t);
+      return ps(a.t * b.t, a.m * b.m);
+    }
+    case 'ham': {
+      const [a, b] = n.ds.map(v);
+      if (n.v === 'ucln') return ps(uoc(a.t, b.t));
+      if (n.v === 'bcnn') { const x = a.t * b.t; return ps((x < 0n ? -x : x) / uoc(a.t, b.t)); }
+    }
+  }
+  throw new Error('không tính được');
+}
+
+export function dungKhong(dieuKien, bien) {
+  const n = doc(dieuKien);
+  if (n.k !== 'qh') throw new Error('điều kiện phải có dấu so sánh');
+  const g = n.ve.map((x) => tinh(x, bien));
+  return n.dau.every((d, i) => {
+    const h = g[i].t * g[i + 1].m - g[i + 1].t * g[i].m;
+    return { '=': h === 0n, '!=': h !== 0n, '<': h < 0n, '>': h > 0n, '<=': h <= 0n, '>=': h >= 0n }[d];
+  });
+}
+
+export const raChuoi = (g) => (g.m === 1n ? String(g.t) : `${g.t}/${g.m}`);
+
+// Thay mỗi {biểu thức} bằng giá trị của nó
+export const thay = (s, bien) => s.replace(/\{([^{}]+)\}/g, (_, b) => raChuoi(tinh(b, bien)));
+
+export function cacBien(n, tap = new Set()) {
+  if (!n || typeof n !== 'object') return tap;
+  if (n.k === 'bien') tap.add(n.v);
+  [n.a, n.b, ...(n.ve || []), ...(n.ds || [])].forEach((x) => cacBien(x, tap));
+  return tap;
+}
+
+// Hai biểu thức có luôn bằng nhau không? (thử ở nhiều giá trị ngẫu nhiên)
+export function luonBang(a, b) {
+  if (typeof a === 'string') a = doc(a);
+  if (typeof b === 'string') b = doc(b);
+  const ten = [...cacBien(b, cacBien(a))];
+  let duoc = 0;
+  for (let lan = 0; lan < 80 && duoc < 8; lan++) {
+    const bien = {};
+    ten.forEach((x) => { bien[x] = ps(Math.floor(Math.random() * 60) - 30, 1 + Math.floor(Math.random() * 6)); });
+    let x, y;
+    try { x = tinh(a, bien); y = tinh(b, bien); } catch (e) { if (e.message === 'chia cho 0') continue; throw e; }
+    if (!bang(x, y)) return false;
+    duoc++;
+  }
+  if (!duoc) throw new Error('không thử được giá trị nào');
+  return true;
+}

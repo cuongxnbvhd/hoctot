@@ -1,0 +1,63 @@
+{
+  "id": "ps7",
+  "ten": "Phân thức và rút gọn",
+  "lop": 8,
+  "sgk": "Toán 8, Bài 21 và Bài 22",
+  "mo_ta": "Phân thức là phân số có chữ. Cách rút gọn y hệt lớp 6, chỉ thêm bước phân tích thành nhân tử.",
+  "y": [
+    {
+      "id": "a",
+      "ten": "Điều kiện xác định",
+      "giang": [
+        { "dang": "chao", "noi": "Chào em! Em thử bấm máy tính, lấy năm chia cho không xem. Máy báo lỗi ngay. Máy xịn đến mấy cũng chịu. Vì sao vậy nhỉ?", "bang": "$~5 : 0 = ?$", "cho": 4 },
+        { "noi": "Vì chẳng có số nào nhân với không mà lại ra năm cả. Nên từ lớp sáu, các thầy cô đã dặn: mẫu của phân số phải khác không.", "bang": "Mẫu **phải khác 0**" },
+        { "xoa": true, "noi": "Lên lớp tám, em gặp phân thức. Nó là anh em ruột của phân số. Phân số có tử và mẫu là số. Còn phân thức có tử và mẫu là đa thức.", "cot": ["Phân số: $3/5$", "Phân thức: $(x + 1)/(x - 2)$"] },
+        { "noi": "Đã là anh em thì chung luật nhà: mẫu phải khác không. Mẫu là số thì nhìn là biết ngay. Nhưng mẫu có chữ x, mà x thì thay đổi được.", "cot": ["Mẫu $5 != 0$", "Mẫu $x - 2 != 0$"] },
+        { "noi": "Em tìm giúp thầy xem. Khi x bằng bao nhiêu, thì cái mẫu x trừ hai kia bằng không?", "cho": 4 },
+        { "xoa": true, "noi": "Khi x bằng hai. Lúc ấy mẫu bằng không, không chia được nữa, y như lúc máy tính báo lỗi. Nên ta phải cấm x bằng hai.", "bang": "Khi $~x = 2$ thì mẫu $~x - 2 = 0$: không chia được" },
+        { "noi": "Lời cấm ấy có tên là điều kiện xác định, viết là x khác hai. Còn các giá trị khác thì cứ thoải mái.", "bang": "**Điều kiện xác định:** $x != 2$" },
+        { "xoa": true, "noi": "Em xem thầy làm một bài nhé. Thầy che hẳn cái tử đi, chỉ nhìn mẫu thôi: hai x cộng sáu. Rồi thầy hỏi: khi nào mẫu này bằng không?", "bang": "$5/(2x + 6)$" },
+        { "noi": "Hai x cộng sáu bằng không, thì hai x bằng âm sáu, vậy x bằng âm ba. Tìm ra thủ phạm rồi, cấm nó thôi.", "bang": "$~2x + 6 = 0$ khi $~x = -3$. Vậy điều kiện là $x != -3$" },
+        { "xoa": true, "noi": "Đến lượt em. Phân thức này có điều kiện xác định là gì? Nhớ che cái tử đi nhé.", "bang": "$(x - 1)/(x + 4)$", "chon": ["$x != 1$", "$x != 4$", "$x != -4$"], "dung": 2, "khen": "Đúng rồi! Em chỉ nhìn mẫu, lại để ý đúng cả dấu âm. Chỗ này nhiều bạn sai dấu lắm.", "khen_lai": "Phải rồi, x khác âm bốn! Lấy âm bốn thay vào mẫu, thấy mẫu đúng bằng không, thế là chắc chắn.", "sua": ["Khi x bằng một thì chỉ có tử bằng không, còn mẫu vẫn bình thường. Mà tử bằng không thì chẳng sao cả. Em che tử đi, chỉ nhìn mẫu, rồi chọn lại xem.", "Em nhìn đúng chỗ rồi đấy. Giờ thử thay x bằng bốn vào mẫu xem: bốn cộng bốn là tám, đâu có bằng không. Vậy phải là số nào? Em chọn lại xem.", null] },
+        { "xoa": true, "dang": "mung", "noi": "Thầy chốt một câu thôi. Tử bằng không thì không sao, mẫu bằng không mới hỏng. Từ nay gặp phân thức, việc đầu tiên là nhìn xuống mẫu. Vào bài nhé em!", "bang": "Gặp phân thức: **nhìn xuống mẫu trước**" }
+      ],
+      "ghi_nho": ["Phân thức xác định khi **mẫu khác 0**.", "Cho mẫu bằng 0, tìm x, rồi **loại** giá trị đó. Tử bằng 0 thì không sao."],
+      "cau": [
+        { "id": "a1", "dang": "dien", "tham": { "a": "2..9", "b": "1..9" }, "de": "Phân thức ${b}/(x - {a})$ xác định khi $x != ?$", "dap": "{a}", "goi_y": ["Cho mẫu bằng 0: $~x - {a} = 0$"], "giai": ["$~x - {a} = 0$ khi $~x = {a}$, nên phải có $x != {a}$"] },
+        { "id": "a2", "dang": "dien", "tham": { "a": "2..9" }, "de": "Phân thức $x/(x + {a})$ xác định khi $x != ?$", "dap": "{-a}", "goi_y": ["$x$ bằng mấy thì $~x + {a} = 0$?", "Kết quả là số âm. Dùng phím − nhé."], "giai": ["$~x + {a} = 0$ khi $~x = -{a}$, nên $x != -{a}$"] },
+        { "id": "a3", "dang": "dien", "tham": { "k": "2..5", "a": "2..6" }, "de": "Phân thức $7/({k}x - {k*a})$ xác định khi $x != ?$", "dap": "{a}", "goi_y": ["$~{k}x - {k*a} = 0$ thì $~{k}x = {k*a}$"], "giai": ["$~{k}x = {k*a}$ khi $~x = {a}$, nên $x != {a}$"] },
+        { "id": "a4", "dang": "chon", "de": "Điều kiện xác định của $(x + 5)/(x(x - 3))$ là gì?", "dung": "$x != 0$ và $x != 3$", "nhieu": [{ "c": "$x != 3$", "vi": "Mẫu còn bằng 0 khi $~x = 0$ nữa." }, { "c": "$x != -5$", "vi": "Tử bằng 0 không sao. Chỉ xét mẫu." }, { "c": "$x != 0$ và $x != -3$", "vi": "$~x - 3 = 0$ khi $~x = 3$, không phải $-3$." }], "goi_y": ["Một tích bằng 0 khi có một thừa số bằng 0.", "Xét từng thừa số: $x$ và $x - 3$."], "giai": ["$x != 0$ và $x - 3 != 0$, tức là $x != 0$ và $x != 3$"] },
+        { "id": "a5", "dang": "chon", "de": "Biểu thức nào **không** phải là phân thức?", "dung": "$2/(1 + 1/x)$", "nhieu": [{ "c": "$(x^2 + 1)/3$", "vi": "Tử và mẫu đều là đa thức (3 là đa thức bậc 0)." }, { "c": "$x + 7$", "vi": "Đa thức cũng là phân thức, với mẫu bằng 1." }, { "c": "$1/(x - 1)$", "vi": "Tử là 1, mẫu là đa thức khác đa thức 0." }], "goi_y": ["Tử và mẫu đều phải là **đa thức**."], "giai": ["Mẫu $1 + 1/x$ có x nằm dưới mẫu nên không phải là đa thức."] },
+        { "id": "a6", "dang": "dien", "kieu": "phan-so", "toi_gian": true, "tham": { "x": "1..5", "a": "1..5", "b": "1..5" }, "voi": ["x != b", "x + a != 0"], "de": "Tính giá trị của $(x + {a})/(x + {b})$ tại $~x = {x}$", "dap": "{(x+a)/(x+b)}", "goi_y": ["Thay $x$ bằng ${x}$ vào cả tử và mẫu.", "Tử: ${x} + {a} = {x+a}$. Mẫu: ${x} + {b} = {x+b}$."], "giai": ["$({x} + {a})/({x} + {b}) = {x+a}/{x+b}$", "Rút gọn nếu được: ${(x+a)/(x+b)}$"] },
+        { "id": "a7", "dang": "chon", "de": "Phân thức nào xác định với **mọi** giá trị của x?", "dung": "$x/(x^2 + 1)$", "nhieu": [{ "c": "$1/x$", "vi": "Không xác định khi $~x = 0$." }, { "c": "$x/(x - 1)$", "vi": "Không xác định khi $~x = 1$." }, { "c": "$1/(x^2 - 1)$", "vi": "Mẫu bằng 0 khi $~x = 1$ hoặc $~x = -1$." }], "goi_y": ["$x^2$ luôn lớn hơn hoặc bằng 0. Mẫu nào không bao giờ bằng 0?"], "giai": ["$x^2 + 1 >= 1$ nên luôn khác 0."] }
+      ]
+    },
+    {
+      "id": "b",
+      "ten": "Rút gọn phân thức",
+      "giang": [
+        { "dang": "chao", "noi": "Chào em! Hôm nay thầy đặt hai bài cạnh nhau. Bên trái là bài lớp sáu, em làm được rồi. Bên phải là bài lớp tám, trông hơi dữ. Để xem chúng có khác nhau thật không nhé.", "cot": ["$6/9$", "$(3x + 6)/(x^2 + 2x)$"] },
+        { "noi": "Hồi lớp sáu em làm gì với bài bên trái? Viết sáu là hai nhân ba, chín là ba nhân ba, tức là viết thành tích. Vậy bên phải, em có viết thành tích được không?", "cho": 4 },
+        { "noi": "Được chứ, bằng cách đặt nhân tử chung. Tử thì chung số ba. Mẫu thì chung chữ x. Hiện ra rồi kìa, cả trên lẫn dưới đều có cụm x cộng hai.", "cot": ["$= (2*3)/(3*3)$", "$= (3(x + 2))/(x(x + 2))$"] },
+        { "dang": "mung", "noi": "Bên trái, chia cả tử và mẫu cho ba. Bên phải, chia cả tử và mẫu cho cụm x cộng hai. Hai bên làm y như nhau! Phân thức chỉ là phân số mặc thêm cái áo có chữ thôi.", "cot": ["$= 2/3$", "$= 3/x$"] },
+        { "xoa": true, "noi": "Vậy rút gọn phân thức có hai bước. Phân tích tử và mẫu thành nhân tử. Rồi bỏ nhân tử chung. Phải có tích trước, rồi mới được bỏ.", "bang": "**Phân tích thành nhân tử → Bỏ nhân tử chung**" },
+        { "xoa": true, "noi": "Giờ thầy cho em chấm bài nhé. Bạn Nam thấy x ở trên, x ở dưới, thế là gạch luôn, còn lại ba. Em có cho điểm không?", "bang": "Nam viết: $~(x + 3)/x = 3$", "doan": true, "chon": ["Cho điểm", "Không cho"], "dap": ["Nhiều bạn cũng thấy hợp lý như em. Mình thử bằng số, xem bài của Nam có đứng vững không nhé.", "Em tinh đấy! Nhưng phải nói cho Nam hiểu vì sao. Mình thử bằng số nhé."] },
+        { "noi": "Cho x bằng một. Tử là một cộng ba, bằng bốn. Mẫu là một. Bốn chia một là bốn, chứ có phải ba đâu. Vậy là Nam sai rồi.", "bang": "Khi $~x = 1$: $(1 + 3)/1 = 4$, không phải 3" },
+        { "noi": "Sai vì ở trên là dấu cộng. Chữ x lúc ấy chỉ là một số hạng của tổng, chứ không phải thừa số của tích. Thấy dấu nhân thì được bỏ, thấy dấu cộng thì đừng đụng vào.", "bang": "Chỉ bỏ **thừa số** của tích, không bỏ **số hạng** của tổng" },
+        { "xoa": true, "noi": "Em thử nhé. Nhìn cái tử trước: x bình phương trừ bốn. Trông có quen không? Tách nó thành tích đã, rồi hãy rút gọn.", "bang": "$~(x^2 - 4)/(x + 2) = ?$", "chon": ["$x - 2$", "$x + 2$", "$x - 4$"], "dung": 0, "khen": "Chính xác! Hiệu hai bình phương, tách ra, bỏ x cộng hai, còn x trừ hai. Bài trước vừa học, em đem ra dùng được ngay.", "khen_lai": "Ra rồi, x trừ hai! Cứ tách thành tích đã, rồi cái cần bỏ tự nó hiện ra.", "sua": [null, "Gần lắm rồi. Tử tách thành x trừ hai, nhân x cộng hai. Em bỏ đi cụm giống với mẫu, thì còn lại cụm nào? Em chọn lại xem.", "Hình như em gạch từng chữ ở trên với từng chữ ở dưới. Nhưng ở đây mới chỉ có dấu trừ, dấu cộng, chưa có tích. Em tách tử thành tích đã, rồi chọn lại xem."] },
+        { "xoa": true, "noi": "Thêm một chiêu nữa. Trên là x trừ ba, dưới là ba trừ x. Nhìn thì khác, nhưng chúng chỉ ngược dấu nhau thôi. Đổi dấu ở mẫu, là rút gọn được ngay.", "bang": "$(x - 3)/(3 - x) = (x - 3)/(-(x - 3)) = -1$" },
+        { "xoa": true, "dang": "mung", "noi": "Bài lớp tám trông dữ, mà bên trong vẫn là bài lớp sáu. Em cứ nhớ: phân tích xong, rồi mới bỏ. Vào làm vài câu cho tự tin nào!", "bang": "Phân thức = phân số **mặc áo có chữ**" }
+      ],
+      "ghi_nho": ["Hai bước: **phân tích** tử và mẫu thành nhân tử, rồi **chia cho nhân tử chung**.", "Chỉ bỏ được **thừa số** của tích, không gạch số hạng của tổng.", "Gặp $A - B$ và $B - A$ thì đổi dấu: $B - A = -(A - B)$"],
+      "cau": [
+        { "id": "b1", "dang": "chon", "de": "Rút gọn: $(6x^2)/(9x)$", "dung": "$(2x)/3$", "bang": "(6x^2)/(9x)", "nhieu": [{ "c": "$2/3$", "vi": "Tử có 2 thừa số x, mẫu có 1, nên tử vẫn còn một x." }, { "c": "$2/(3x)$", "vi": "x còn lại phải nằm ở tử." }, { "c": "$(2x^2)/3$", "vi": "Mẫu có x nên phải bỏ bớt một x ở tử." }], "goi_y": ["Số: chia 6 và 9 cho 3.", "Chữ: $x^2 : x = x$"], "giai": ["$(6x^2)/(9x) = (3x * 2x)/(3x * 3) = (2x)/3$"] },
+        { "id": "b2", "dang": "sap-xep", "de": "Xếp các bước rút gọn $(x^2 - 9)/(2x + 6)$", "buoc": ["$(x^2 - 9)/(2x + 6)$", "$= ((x - 3)(x + 3))/(2(x + 3))$", "$= (x - 3)/2$"], "goi_y": ["Phân tích thành nhân tử trước, bỏ nhân tử chung sau."], "giai": ["Tử là hiệu hai bình phương, mẫu có nhân tử chung 2."] },
+        { "id": "b3", "dang": "tim-loi", "de": "Tìm dòng sai", "dong": ["$(x^2 + 2x)/(x^2)$", "$= (x(x + 2))/(x * x)$", "$= (x + 2)/x$", "$= 2$"], "sai": 3, "sua": "Dừng ở $(x + 2)/x$, không rút gọn được nữa", "goi_y": ["Tử $x + 2$ là tổng hay tích?"], "giai": ["$x + 2$ là tổng nên không được gạch x.", "Kết quả đúng: $(x + 2)/x$"] },
+        { "id": "b4", "dang": "chon", "de": "Rút gọn: $(5x - 10)/(x^2 - 4)$", "dung": "$5/(x + 2)$", "bang": "(5x-10)/(x^2-4)", "nhieu": [{ "c": "$5/(x - 2)$", "vi": "Nhân tử chung bị bỏ đi là $(x - 2)$, vậy phải còn $(x + 2)$." }, { "c": "$(5x - 5)/(x - 2)$", "vi": "Em đã gạch số hạng của tổng." }, { "c": "$5(x + 2)$", "vi": "$(x + 2)$ vẫn nằm ở mẫu." }], "goi_y": ["Tử: $5x - 10 = 5(x - 2)$", "Mẫu: $x^2 - 4 = (x - 2)(x + 2)$"], "giai": ["$(5(x - 2))/((x - 2)(x + 2)) = 5/(x + 2)$"] },
+        { "id": "b5", "dang": "ghep", "de": "Ghép phân thức với dạng rút gọn", "cap": [["$(2x + 2)/(x + 1)$", "$2$"], ["$(x^2 + x)/(x + 1)$", "$x$"], ["$(x^2 - 1)/(x + 1)$", "$x - 1$"], ["$(x + 1)^2/(x + 1)$", "$x + 1$"]], "goi_y": ["Phân tích từng tử số, tìm nhân tử $(x + 1)$."], "giai": ["$2x + 2 = 2(x + 1)$", "$x^2 + x = x(x + 1)$", "$x^2 - 1 = (x - 1)(x + 1)$"] },
+        { "id": "b6", "dang": "chon", "de": "Rút gọn: $(x - 3)/(3 - x)$", "dung": "$-1$", "bang": "(x-3)/(3-x)", "nhieu": [{ "c": "$1$", "vi": "$3 - x$ là số đối của $x - 3$, không phải bằng nhau." }, { "c": "$0$", "vi": "Một số chia cho số đối của nó thì được bao nhiêu?" }, { "c": "$x$" }], "goi_y": ["$3 - x = -(x - 3)$"], "giai": ["$(x - 3)/(-(x - 3)) = -1$"] },
+        { "id": "b7", "dang": "chon", "de": "Rút gọn: $(x^2 + 4x + 4)/(3x + 6)$", "dung": "$(x + 2)/3$", "bang": "(x^2+4x+4)/(3x+6)", "nhieu": [{ "c": "$(x + 2)/6$", "vi": "Mẫu là $3(x + 2)$ nên còn lại 3." }, { "c": "$(x^2 + 4)/3$", "vi": "Không được gạch số hạng của tổng." }, { "c": "$1/3$", "vi": "Tử là $(x + 2)^2$, có 2 thừa số nên vẫn còn một." }], "goi_y": ["Tử là bình phương của một tổng: $(x + 2)^2$", "Mẫu: $3(x + 2)$"], "giai": ["$(x + 2)^2/(3(x + 2)) = (x + 2)/3$"] }
+      ]
+    }
+  ]
+}

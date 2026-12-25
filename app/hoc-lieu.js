@@ -1,0 +1,46 @@
+// Đọc các file trong noi-dung/. Thêm môn, thêm mạch, thêm chặng chỉ cần thêm file, không sửa mã.
+import { kho } from './kho.js';
+
+const tai = async (d) => { const r = await fetch('noi-dung/' + d); if (!r.ok) throw new Error('Không mở được ' + d); return r.json(); };
+export let mach = [];      // mọi mạch của mọi môn
+export let nui = [];
+const noi = {};            // mã chặng -> { chang, mach }
+const daTai = {};
+
+export async function khoiTao() {
+  nui = await tai('moc-nui.json');
+  mach = [];
+  for (const m of await tai('mon.json')) {
+    const ml = await tai(`${m.thu_muc}/muc-luc.json`);
+    ml.mach.forEach((x) => { const y = { ...x, mon: m }; mach.push(y); y.chang.forEach((c) => { noi[c.id] = { chang: c, mach: y }; }); });
+  }
+}
+export const timChang = (id) => noi[id];
+export const taiChang = (id) => (daTai[id] = daTai[id] || tai(`${noi[id].mach.mon.thu_muc}/${noi[id].chang.file}`).catch((e) => { delete daTai[id]; throw e; }));
+
+export async function timCau(ma) {
+  const [id, idCau] = ma.split('/');
+  if (!noi[id]) return null;
+  const c = await taiChang(id);
+  for (const y of c.y) { const cau = y.cau.find((x) => x.id === idCau); if (cau) return { ma, cau, y, chang: c }; }
+  return null;
+}
+
+export const tinhTrang = (id) => ({ sao: 0, ...(kho().chang[id] || {}) });
+export const yXong = (chang, y) => !!kho().y[`${chang.id}/${y.id}`];
+
+// Việc nên làm tiếp trong một mạch
+export async function viecTiep(m) {
+  for (const c of m.chang) {
+    const t = tinhTrang(c.id);
+    if (t.sao > 0) continue;
+    const nd = await taiChang(c.id);
+    const y = nd.y.find((k) => !yXong(nd, k));
+    const batDau = nd.y.some((k) => yXong(nd, k));
+    if (!batDau && !t.kiemTra) return { loai: 'kiem-tra', chang: c, ten: 'Kiểm tra nhanh', phut: 4 };
+    if (y) return { loai: 'y', chang: c, y, ten: y.ten, phut: 12 };
+    return { loai: 'thu-thach', chang: c, ten: 'Thử thách lên đỉnh chặng', phut: 8 };
+  }
+  const c = m.chang.find((x) => tinhTrang(x.id).sao < 3);
+  return c ? { loai: 'thu-thach', chang: c, ten: 'Thử thách lấy đủ 3 sao', phut: 8 } : null;
+}

@@ -1,0 +1,64 @@
+{
+  "id": "ps3",
+  "ten": "Cộng, trừ phân số",
+  "lop": 6,
+  "sgk": "Toán 6, Bài 25",
+  "mo_ta": "Cùng mẫu thì cộng tử. Khác mẫu thì quy đồng trước. Lớp 8 làm y như vậy với phân thức.",
+  "y": [
+    {
+      "id": "a",
+      "ten": "Cộng phân số",
+      "giang": [
+        { "dang": "chao", "noi": "Chào em! Điện thoại của Hà cạn sạch pin. Buổi trưa cắm sạc, được một phần sáu pin. Buổi chiều cắm tiếp, thêm được ba phần tư pin nữa.", "cot": ["Trưa: $1/6$ pin", "Chiều: thêm $3/4$ pin"] },
+        { "noi": "Em đoán xem, pin của Hà giờ thế nào rồi?", "doan": true, "chon": ["Đầy rồi", "Gần đầy", "Chưa được nửa"], "dap": ["Nghe thì có vẻ đầy thật. Để biết chắc, mình phải cộng được hai phân số này. Đi từ chỗ dễ trước nhé.", "Em ước lượng có vẻ hợp lý đấy. Nhưng gần là gần bao nhiêu? Muốn biết chắc thì phải cộng được. Đi từ chỗ dễ trước nhé.", "Em nhìn lại xem, riêng buổi chiều đã thêm ba phần tư, quá nửa mất rồi. Muốn biết chính xác thì mình phải cộng. Đi từ chỗ dễ trước nhé."] },
+        { "xoa": true, "noi": "Hai phần bảy cộng ba phần bảy. Miếng nào cũng to bằng nhau, nên cứ đếm miếng thôi. Hai miếng, thêm ba miếng nữa. Được mấy miếng em nhỉ?", "hinh": {"loai":"thanh","ds":[{"tu":2,"mau":7,"nhan":"$2/7$"},{"tu":3,"mau":7,"nhan":"$3/7$"}]}, "cho": 3 },
+        { "noi": "Năm miếng, mà mỗi miếng vẫn là một phần bảy. Vậy là năm phần bảy. Số miếng thì tăng, còn cỡ miếng có đổi đâu.", "bang": "$2/7 + 3/7 = (2+3)/7 = 5/7$" },
+        { "xoa": true, "noi": "Nên em nhớ: cùng mẫu thì cộng hai tử, còn mẫu giữ nguyên. Mẫu chỉ là tên gọi của cỡ miếng bánh thôi, ai lại đi cộng tên bao giờ.", "bang": "**Cùng mẫu:** cộng tử, **giữ nguyên mẫu**" },
+        { "noi": "Bạn nào cộng cả mẫu, thì ra năm phần mười bốn. Em thử nghĩ xem, lúc đầu đã có ba phần bảy, thêm vào nữa mà lại còn ít đi. Cộng kiểu ấy thì lỗ to!", "bang": "$2/7 + 3/7 != 5/14$" },
+        { "xoa": true, "noi": "Giờ quay lại cục pin của Hà. Một phần sáu cộng ba phần tư. Miếng to miếng nhỏ lẫn lộn, chưa đếm chung được. Theo em phải làm gì trước?", "bang": "$1/6 + 3/4$", "cho": 4 },
+        { "noi": "Quy đồng, y như bài trước. Mẫu chung của sáu và bốn là mười hai. Một phần sáu thành hai phần mười hai. Ba phần tư thành chín phần mười hai.", "bang": "$= 2/12 + 9/12$" },
+        { "dang": "mung", "noi": "Cùng cỡ rồi thì chỉ việc đếm. Hai cộng chín là mười một. Mười một phần mười hai. Vậy là pin gần đầy, chỉ thiếu đúng một phần mười hai thôi.", "bang": "$= 11/12$" },
+        { "xoa": true, "noi": "Em thử sức nhé. Một phần hai cộng một phần ba. Nhớ hỏi mình trước: hai miếng này đã to bằng nhau chưa?", "bang": "$~1/2 + 1/3 = ?$", "chon": ["$2/5$", "$5/6$", "$1/6$"], "dung": 1, "khen": "Đúng rồi! Em đổi ra ba phần sáu và hai phần sáu, rồi mới cộng. Đổi trước, cộng sau, rất gọn gàng.", "khen_lai": "Đúng rồi, năm phần sáu! Em thấy không, chỉ cần đổi về cùng cỡ là đâu vào đấy ngay.", "sua": ["Em cộng trên với trên, dưới với dưới, phải không? Thử lại nhé: hai phần năm còn chưa được một nửa, mà em có sẵn một nửa rồi, lại còn thêm vào. Em quy đồng về mẫu sáu, rồi chọn lại xem.", null, "Mẫu sáu thì đúng rồi đấy. Nhưng nhớ đổi cả tử nữa. Một phần hai bằng mấy phần sáu? Một phần ba bằng mấy phần sáu? Em cộng lại xem."] },
+        { "xoa": true, "noi": "Còn một việc nhỏ lúc cuối bài. Một phần sáu cộng một phần ba, ra ba phần sáu. Thầy chưa dừng bút, vì ba phần sáu còn rút gọn được, thành một phần hai.", "bang": "$1/6 + 1/3 = 1/6 + 2/6 = 3/6 = 1/2$" },
+        { "dang": "mung", "noi": "Gói lại nhé. Đổi về cùng mẫu, cộng hai tử, rồi liếc xem có rút gọn được không. Ba việc thôi. Vào làm bài nào em!", "bang": "**Quy đồng → Cộng tử → Rút gọn**" }
+      ],
+      "ghi_nho": ["Cùng mẫu: cộng hai tử, **giữ nguyên mẫu**.", "Khác mẫu: **quy đồng** trước, rồi mới cộng. Cuối cùng rút gọn."],
+      "cau": [
+        { "id": "a1", "dang": "dien", "kieu": "phan-so", "tham": { "m": "5|7|9|11|13", "a": "1..6", "b": "1..6" }, "voi": ["a + b < m"], "de": "Tính: ${a}/{m} + {b}/{m}$", "dap": "{(a+b)/m}", "goi_y": ["Cùng mẫu thì cộng hai tử, giữ nguyên mẫu ${m}$."], "giai": ["${a}/{m} + {b}/{m} = ({a}+{b})/{m} = {a+b}/{m}$"] },
+        { "id": "a2", "dang": "chon", "de": "Tính: $1/4 + 2/3$", "dung": "$11/12$", "bang": "1/4+2/3", "nhieu": [{ "c": "$3/7$", "vi": "Em đã cộng tử với tử, mẫu với mẫu. Phải quy đồng trước." }, { "c": "$3/12$", "vi": "Mẫu chung đúng rồi, nhưng quên nhân tử với thừa số phụ." }, { "c": "$5/12$", "vi": "Em xem lại: $2/3 = 8/12$." }], "goi_y": ["Mẫu chung là 12.", "$1/4 = 3/12$ và $2/3 = 8/12$"], "giai": ["$1/4 + 2/3 = 3/12 + 8/12 = 11/12$"] },
+        { "id": "a3", "dang": "dien", "kieu": "phan-so", "toi_gian": true, "tham": { "a": "1..3", "b": "2..6", "c": "1..3", "k": "2..4" }, "voi": ["a < b", "c < b*k", "ucln(a;b) = 1", "ucln(c;b*k) = 1"], "de": "Tính rồi rút gọn: ${a}/{b} + {c}/{b*k}$", "dap": "{a/b + c/(b*k)}", "goi_y": ["${b*k}$ chia hết cho ${b}$, nên mẫu chung là ${b*k}$.", "${a}/{b} = {a*k}/{b*k}$"], "giai": ["${a}/{b} + {c}/{b*k} = {a*k}/{b*k} + {c}/{b*k}$", "$= {a*k+c}/{b*k}$", "$= {(a*k+c)/(b*k)}$"] },
+        { "id": "a4", "dang": "tim-loi", "de": "Tìm dòng sai", "dong": ["$3/4 + 1/6$", "$= 9/12 + 2/12$", "$= 11/24$"], "sai": 2, "sua": "$= 11/12$", "goi_y": ["Khi cộng hai phân số cùng mẫu, mẫu có thay đổi không?"], "giai": ["Mẫu phải giữ nguyên: $9/12 + 2/12 = 11/12$"] },
+        { "id": "a5", "dang": "dien", "kieu": "phan-so", "toi_gian": true, "tham": { "a": "1..4", "b": "3|4|5", "c": "1..4", "d": "4|5|6|7" }, "voi": ["a < b", "c < d", "b != d", "ucln(a;b) = 1", "ucln(c;d) = 1"], "de": "Tính: ${a}/{b} + {c}/{d}$", "dap": "{a/b + c/d}", "goi_y": ["Mẫu chung của ${b}$ và ${d}$ là ${bcnn(b;d)}$.", "${a}/{b} = {a*bcnn(b;d)/b}/{bcnn(b;d)}$ và ${c}/{d} = {c*bcnn(b;d)/d}/{bcnn(b;d)}$"], "giai": ["Quy đồng: ${a*bcnn(b;d)/b}/{bcnn(b;d)} + {c*bcnn(b;d)/d}/{bcnn(b;d)}$", "Đáp số: ${a}/{b} + {c}/{d} = {a/b+c/d}$"] },
+        { "id": "a6", "dang": "ghep", "de": "Ghép phép tính với kết quả", "cap": [["$1/2 + 1/4$", "$3/4$"], ["$1/3 + 1/6$", "$1/2$"], ["$1/5 + 1/10$", "$3/10$"], ["$1/2 + 1/8$", "$5/8$"]], "goi_y": ["Mỗi phép tính đều có một mẫu chia hết cho mẫu kia."], "giai": ["$1/2 + 1/4 = 3/4$", "$1/3 + 1/6 = 1/2$", "$1/5 + 1/10 = 3/10$", "$1/2 + 1/8 = 5/8$"] },
+        { "id": "a7", "dang": "dien", "kieu": "phan-so", "toi_gian": true, "de": "Buổi sáng Nam đọc $1/3$ quyển truyện, buổi chiều đọc tiếp $2/5$ quyển. Cả ngày Nam đọc được mấy phần quyển truyện?", "dap": "1/3+2/5", "goi_y": ["Em cần cộng hai phần đã đọc: $1/3 + 2/5$", "Mẫu chung là 15."], "giai": ["$1/3 + 2/5 = 5/15 + 6/15 = 11/15$"] }
+      ]
+    },
+    {
+      "id": "b",
+      "ten": "Trừ phân số và dấu âm",
+      "giang": [
+        { "dang": "chao", "noi": "Chào em! Trong hộp còn ba phần tư lít sữa. Em rót ra một phần sáu lít. Hỏi còn lại bao nhiêu? Phép cộng em làm được rồi, thì phép này em cũng làm được.", "bang": "$3/4 - 1/6$" },
+        { "noi": "Vẫn là miếng to miếng nhỏ, nên vẫn quy đồng về mẫu mười hai. Chín phần, bớt đi hai phần, còn bảy phần. Chỉ khác mỗi dấu cộng thành dấu trừ thôi.", "bang": "$= 9/12 - 2/12 = 7/12$" },
+        { "xoa": true, "noi": "Giờ thầy hỏi khó hơn. Có một phần năm, mà lại trừ đi tận ba phần năm. Có ít mà đòi lấy nhiều. Theo em thì sao?", "bang": "$1/5 - 3/5$", "doan": true, "chon": ["Không trừ được", "Ra số âm"], "dap": ["Hồi tiểu học thì đúng là chịu thật. Nhưng lên cấp hai, mình có số âm cứu rồi.", "Em nhớ số âm rồi, tốt quá! Lên cấp hai là mình có thứ ấy để dùng."] },
+        { "noi": "Em nghĩ thế này cho dễ. Có một nghìn, mà mua món đồ ba nghìn, thế là nợ hai nghìn, tức là âm hai. Phân số cũng vậy. Một trừ ba là âm hai, còn mẫu vẫn là năm.", "bang": "$= (1-3)/5 = -2/5$" },
+        { "xoa": true, "noi": "Dấu trừ này có tật hay chạy lung tung. Lúc thì đứng trước phân số, lúc thì leo lên tử, lúc lại tụt xuống mẫu. Đứng đâu thì giá trị cũng như nhau cả.", "bang": "$-2/5 = (-2)/5 = 2/(-5)$" },
+        { "noi": "Nhưng để nó chạy lung tung thì mình dễ nhầm. Thầy luôn bắt nó lên tử ngồi yên, còn mẫu thì để dương. Em cũng tập thói quen ấy nhé.", "bang": "Dấu trừ **lên tử**, mẫu **để dương**" },
+        { "xoa": true, "noi": "Còn đây là chỗ nhiều bạn sợ nhất, trừ đi một số âm. Một phần hai, trừ đi, âm một phần ba. Hai dấu trừ đứng cạnh nhau, trông mà ngại.", "bang": "$1/2 - (-1/3)$" },
+        { "noi": "Cứ nghĩ tới chuyện nợ là hết ngại. Âm là nợ. Trừ đi một món nợ, nghĩa là được xoá nợ. Mà được xoá nợ, thì khác gì được cho thêm tiền. Thế nên trừ âm thành cộng.", "bang": "$= 1/2 + 1/3$" },
+        { "noi": "Đến đây thì quen quá rồi. Ba phần sáu, cộng hai phần sáu, bằng năm phần sáu.", "bang": "$= 3/6 + 2/6 = 5/6$" },
+        { "xoa": true, "noi": "Em thử nhé. Một phần tư trừ ba phần tư. Làm xong nhớ nhìn xem đã gọn hết cỡ chưa.", "bang": "$~1/4 - 3/4 = ?$", "chon": ["$1/2$", "$-1/2$", "$-2/8$"], "dung": 1, "khen": "Đúng rồi! Một trừ ba là âm hai. Được âm hai phần tư, em còn nhớ rút gọn nữa. Cẩn thận thế là tốt lắm.", "khen_lai": "Đúng rồi, âm một phần hai! Tự soát lại để tìm ra chỗ sai, việc ấy còn khó hơn làm đúng ngay từ đầu đấy.", "sua": ["Con số thì đúng rồi, nhưng em xem lại dấu nhé. Có một phần mà lấy đi ba phần, thì là còn dư, hay là đang nợ? Em chọn lại xem.", null, "Phần tử em tính đúng rồi, là âm hai. Nhưng sao mẫu lại thành tám? Mẫu chỉ là tên gọi của cỡ miếng bánh thôi mà. Em chọn lại xem."] },
+        { "xoa": true, "dang": "mung", "noi": "Vậy là phép trừ chẳng có gì đáng sợ. Quy đồng, trừ hai tử, rồi để ý cái dấu. Gặp hai dấu trừ đứng sát nhau, thì nhớ chuyện xoá nợ. Vào bài thôi em!", "bang": "Trừ số âm = **xoá nợ** = cộng thêm" }
+      ],
+      "ghi_nho": ["Trừ phân số: **quy đồng** rồi trừ hai tử, mẫu giữ nguyên.", "$-2/5 = (-2)/5 = 2/(-5)$. Khi tính nên đưa dấu trừ lên tử.", "Trừ một số âm là **cộng số đối** của nó."],
+      "cau": [
+        { "id": "b1", "dang": "dien", "kieu": "phan-so", "toi_gian": true, "tham": { "a": "2..5", "b": "3..7", "c": "1..4", "k": "2..3" }, "voi": ["a < b", "c < b*k", "ucln(a;b) = 1", "ucln(c;b*k) = 1", "a*k > c"], "de": "Tính: ${a}/{b} - {c}/{b*k}$", "dap": "{a/b - c/(b*k)}", "goi_y": ["Mẫu chung là ${b*k}$.", "${a}/{b} = {a*k}/{b*k}$"], "giai": ["${a}/{b} - {c}/{b*k} = {a*k}/{b*k} - {c}/{b*k}$", "$= {a*k-c}/{b*k}$", "$= {(a*k-c)/(b*k)}$"] },
+        { "id": "b2", "dang": "dien", "kieu": "phan-so", "tham": { "m": "5|7|9|11", "a": "1..4", "b": "3..8" }, "voi": ["a < b", "b < m"], "de": "Tính: ${a}/{m} - {b}/{m}$", "dap": "{(a-b)/m}", "goi_y": ["Cùng mẫu: lấy ${a} - {b}$, giữ nguyên mẫu.", "${a} - {b} = {a-b}$. Bấm phím − để ghi dấu âm ở tử."], "giai": ["${a}/{m} - {b}/{m} = ({a-b})/{m}$"] },
+        { "id": "b3", "dang": "chon", "de": "Số nào **không** bằng $-3/7$?", "dung": "$(-3)/(-7)$", "nhieu": [{ "c": "$(-3)/7$", "vi": "Dấu trừ đặt ở tử vẫn là $-3/7$." }, { "c": "$3/(-7)$", "vi": "Dấu trừ đặt ở mẫu vẫn là $-3/7$." }], "goi_y": ["Âm chia âm thì được dương hay âm?"], "giai": ["$(-3)/(-7) = 3/7$, là số dương."] },
+        { "id": "b4", "dang": "chon", "de": "Tính: $1/3 - (-1/4)$", "dung": "$7/12$", "bang": "1/3-(-1/4)", "nhieu": [{ "c": "$1/12$", "vi": "Trừ số âm thì thành cộng: $1/3 + 1/4$." }, { "c": "$-7/12$" }, { "c": "$2/7$", "vi": "Không cộng mẫu với mẫu." }], "goi_y": ["Trừ đi $-1/4$ là cộng thêm $1/4$."], "giai": ["$1/3 - (-1/4) = 1/3 + 1/4 = 4/12 + 3/12 = 7/12$"] },
+        { "id": "b5", "dang": "tim-loi", "de": "Tìm dòng sai", "dong": ["$1/2 - 5/6$", "$= 3/6 - 5/6$", "$= (5-3)/6$", "$= 1/3$"], "sai": 2, "sua": "$= (3-5)/6 = -2/6 = -1/3$", "goi_y": ["Thứ tự hai số trong phép trừ có được đổi không?"], "giai": ["Phải lấy $3 - 5 = -2$. Đổi thứ tự là đổi dấu kết quả.", "$1/2 - 5/6 = -1/3$"] },
+        { "id": "b6", "dang": "dien", "kieu": "phan-so", "toi_gian": true, "tham": { "a": "1..3", "b": "3|4|5", "c": "1..4", "d": "4|5|6" }, "voi": ["a < b", "c < d", "b != d", "ucln(a;b) = 1", "ucln(c;d) = 1", "a/b != c/d"], "de": "Tính: $(-{a})/{b} + {c}/{d}$", "dap": "{c/d - a/b}", "goi_y": ["Mẫu chung là ${bcnn(b;d)}$.", "Tử: ${-a*bcnn(b;d)/b} + {c*bcnn(b;d)/d}$"], "giai": ["Quy đồng: $({-a*bcnn(b;d)/b})/{bcnn(b;d)} + {c*bcnn(b;d)/d}/{bcnn(b;d)}$", "Đáp số: $(-{a})/{b} + {c}/{d} = {c/d-a/b}$"] },
+        { "id": "b7", "dang": "dien", "kieu": "phan-so", "toi_gian": true, "de": "Bình nước đầy $5/6$. Rót ra $1/4$ bình. Còn lại mấy phần bình?", "dap": "5/6-1/4", "goi_y": ["Tính $5/6 - 1/4$.", "Mẫu chung là 12."], "giai": ["$5/6 - 1/4 = 10/12 - 3/12 = 7/12$"] }
+      ]
+    }
+  ]
+}

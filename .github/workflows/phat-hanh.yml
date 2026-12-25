@@ -1,0 +1,32 @@
+# Mỗi lần đẩy lên nhánh main: soát lỗi bài học, đóng gói, rồi đưa lên trang web của app.
+# Còn lỗi thì dừng ở bước đầu, iPad vẫn giữ bản cũ.
+name: Phát hành
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+concurrency:
+  group: pages
+  cancel-in-progress: false
+jobs:
+  phat-hanh:
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.dua-len.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v7
+      - name: Soát lỗi và đóng gói
+        run: node cong-cu/dong-goi.js
+      - name: Gom các file của app
+        run: mkdir ra && cp -r index.html manifest.webmanifest sw.js app noi-dung hinh ra/
+      - uses: actions/configure-pages@v6
+      - uses: actions/upload-pages-artifact@v5
+        with:
+          path: ra
+      - id: dua-len
+        uses: actions/deploy-pages@v5

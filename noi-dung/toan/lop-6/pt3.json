@@ -1,0 +1,66 @@
+{
+  "id": "pt3",
+  "ten": "Nhân, chia số nguyên",
+  "lop": 6,
+  "sgk": "Toán 6, Bài 16 và Bài 17",
+  "mo_ta": "Vì sao âm nhân âm lại ra dương, và một luật dấu dùng chung cho cả nhân lẫn chia.",
+  "y": [
+    {
+      "id": "a",
+      "ten": "Quy tắc dấu khi nhân",
+      "giang": [
+        { "dang": "chao", "noi": "Chào em! Cái bể cá ở lớp bị rò. Cứ mỗi giờ, mực nước tụt hai xăng ti mét, viết là âm hai. Vậy sau ba giờ thì nước thay đổi thế nào?", "bang": "Mỗi giờ: $-2$. Sau 3 giờ: ?", "cho": 3 },
+        { "noi": "Tụt ba lần, mỗi lần hai, tất cả là tụt sáu. Vậy âm hai nhân ba bằng âm sáu. Nhân với ba, chẳng qua là cộng ba lần.", "bang": "$(-2) * 3 = (-2) + (-2) + (-2) = -6$" },
+        { "xoa": true, "noi": "Giờ mới tới chỗ hay. Em quay ngược đồng hồ về ba giờ trước, tức là âm ba giờ. Lúc ấy nước cao hơn hay thấp hơn bây giờ?", "bang": "3 giờ **trước**: $(-2) * (-3)$", "doan": true, "chon": ["Cao hơn", "Thấp hơn"], "dap": ["Đúng, vì từ lúc ấy tới giờ nước cứ tụt dần. Em vừa tự nghĩ ra điều mà nhiều người phải học thuộc đấy.", "Nước tụt dần theo thời gian, nên càng về trước thì bể càng đầy. Em hình dung cái bể lúc chưa rò nhiều mà xem."] },
+        { "noi": "Ba giờ trước, nước cao hơn bây giờ sáu xăng ti mét. Vậy âm hai nhân âm ba, bằng sáu. Âm nhân âm ra dương, là có lý do cả.", "bang": "$(-2) * (-3) = 6$", "dang": "mung" },
+        { "xoa": true, "noi": "Em nhìn thêm dãy này cho chắc. Số bên phải cứ bớt dần một. Kết quả thay đổi thế nào, và dòng tiếp theo sẽ là bao nhiêu?", "bang": "$(-2) * 2 = -4$\n$(-2) * 1 = -2$\n$(-2) * 0 = 0$", "cho": 5 },
+        { "noi": "Mỗi dòng tăng thêm hai, nên dòng tiếp theo là hai. Lại đúng là âm nhân âm ra dương. Đi hai đường khác nhau, vẫn gặp một kết quả.", "bang": "$(-2) * (-1) = 2$" },
+        { "xoa": true, "noi": "Gói lại thành hai dòng thôi. Hai số cùng dấu thì tích dương. Hai số khác dấu thì tích âm.", "bang": "**Cùng dấu** → tích dương\n**Khác dấu** → tích âm" },
+        { "xoa": true, "noi": "Thầy tính âm bảy nhân tám nhé. Thầy chưa nhân vội. Một âm, một dương, khác dấu, nên đặt sẵn dấu trừ xuống. Bảy nhân tám là năm mươi sáu.", "bang": "$(-7) * 8 = -56$" },
+        { "xoa": true, "noi": "Nhân nhiều số thì sao? Cứ hai dấu âm gặp nhau là thành dương. Nên em chỉ việc đếm: số dấu âm chẵn thì tích dương, lẻ thì tích âm.", "bang": "Đếm dấu âm: **chẵn** → dương, **lẻ** → âm" },
+        { "noi": "Bài này có ba dấu âm, là số lẻ, nên kết quả âm. Hai nhân năm là mười, nhân ba là ba mươi. Vậy được âm ba mươi.", "bang": "$(-2) * (-5) * (-3) = -30$" },
+        { "xoa": true, "noi": "Em thử nhé. Âm bốn nhân âm sáu. Đặt dấu trước, rồi mới nhân.", "bang": "$~(-4) * (-6) = ?$", "chon": ["$-24$", "$24$", "$-10$"], "dung": 1, "khen": "Chuẩn! Cùng dấu nên ra dương, bốn nhân sáu là hai mươi tư. Hai việc tách riêng, chẳng việc nào lẫn việc nào.", "khen_lai": "Hai mươi tư, đúng rồi! Giờ thì cái bể cá đã giúp em nhớ được luật dấu.", "sua": ["Bốn nhân sáu đúng là hai mươi tư. Em xem lại dấu nhé: hai số này cùng dấu hay khác dấu? Em chọn lại xem.", null, "Âm mười là khi em cộng hai số này. Còn đây là phép nhân cơ mà. Bốn nhân sáu bằng mấy, và dấu thế nào? Em chọn lại xem."] },
+        { "xoa": true, "noi": "Đây là cái bẫy lớn nhất của bài này. Âm với âm ra dương chỉ đúng khi nhân. Còn khi cộng, hai số âm là cùng đội, càng gộp càng âm.", "cot": ["$(-4) * (-6) = 24$", "$(-4) + (-6) = -10$"] },
+        { "dang": "mung", "noi": "Trước khi áp dụng luật dấu, em liếc xem đang là phép nhân hay phép cộng. Chỉ cần liếc một cái là né được bẫy. Vào bài nào em!", "bang": "Luật dấu này chỉ dành cho **nhân và chia**" }
+      ],
+      "ghi_nho": ["**Cùng dấu** thì tích dương, **khác dấu** thì tích âm.", "Nhân nhiều số: số dấu âm **chẵn** ra dương, **lẻ** ra âm.", "Đừng mang luật này sang phép cộng: $(-4) + (-6) = -10$."],
+      "cau": [
+        { "id": "a1", "dang": "dien", "tham": { "a": "2..9", "b": "2..9" }, "de": "Tính: $(-{a}) * {b}$", "dap": "{-a*b}", "goi_y": ["Hai số khác dấu, nên kết quả mang dấu gì?", "${a} * {b} = {a*b}$, rồi đặt dấu trừ."], "giai": ["Khác dấu nên tích âm: $(-{a}) * {b} = {-a*b}$"] },
+        { "id": "a2", "dang": "dien", "tham": { "a": "2..9", "b": "3..9" }, "de": "Tính: $(-{a}) * (-{b})$", "dap": "{a*b}", "goi_y": ["Hai số cùng dấu, nên kết quả mang dấu gì?"], "giai": ["Cùng dấu nên tích dương: $(-{a}) * (-{b}) = {a*b}$"] },
+        { "id": "a3", "dang": "chon", "de": "Chưa cần tính. Tích nào là số **dương**?", "dung": "$(-3) * (-5) * 2$", "nhieu": [{ "c": "$(-3) * 5 * 2$", "vi": "Có 1 dấu âm, là số lẻ, nên tích âm." }, { "c": "$(-3) * (-5) * (-2)$", "vi": "Có 3 dấu âm, là số lẻ, nên tích âm." }, { "c": "$3 * (-5) * 2$", "vi": "Có 1 dấu âm, là số lẻ, nên tích âm." }], "goi_y": ["Đếm số dấu âm trong mỗi tích. Chẵn hay lẻ?"], "giai": ["Có 2 dấu âm, là số chẵn, nên tích dương: $(-3) * (-5) * 2 = 30$"] },
+        { "id": "a4", "dang": "ghep", "de": "Ghép phép tính với kết quả. Để ý dấu nhân và dấu cộng nhé", "cap": [["$(-3) * 4$", "$-12$"], ["$(-3) * (-4)$", "$12$"], ["$(-3) + (-4)$", "$-7$"], ["$3 + (-4)$", "$-1$"]], "goi_y": ["Phép nhân thì dùng luật dấu. Phép cộng thì nghĩ tới kéo co."], "giai": ["$(-3) * 4 = -12$", "$(-3) * (-4) = 12$", "$(-3) + (-4) = -7$", "$3 + (-4) = -1$"] },
+        { "id": "a5", "dang": "tim-loi", "de": "Tìm dòng sai", "dong": ["$(-2) * (-3) * (-5)$", "$= 6 * (-5)$", "$= 30$"], "sai": 2, "sua": "$= -30$", "goi_y": ["6 và $-5$ cùng dấu hay khác dấu?"], "giai": ["6 và $-5$ khác dấu nên tích âm: $6 * (-5) = -30$"] },
+        { "id": "a6", "dang": "dien", "tham": { "a": "3..12", "b": "2..8" }, "de": "Tàu lặn mỗi phút xuống sâu thêm {a} mét, viết là $-{a}$. Sau {b} phút, độ cao của tàu thay đổi bao nhiêu mét? (Viết bằng số nguyên)", "dap": "{-a*b}", "don_vi": "mét", "goi_y": ["{b} phút, mỗi phút $-{a}$ mét: $(-{a}) * {b}$"], "giai": ["$(-{a}) * {b} = {-a*b}$, tức là xuống sâu thêm {a*b} mét."] },
+        { "id": "a7", "dang": "dien", "tham": { "a": "2..6", "b": "2..6", "c": "1..9" }, "de": "Tính: $(-{a}) * {b} + {c}$", "dap": "{c-a*b}", "goi_y": ["Nhân trước, cộng sau.", "$(-{a}) * {b} = {-a*b}$, rồi cộng thêm ${c}$."], "giai": ["$(-{a}) * {b} + {c} = {-a*b} + {c} = {c-a*b}$"] }
+      ]
+    },
+    {
+      "id": "b",
+      "ten": "Chia và dấu của kết quả",
+      "giang": [
+        { "dang": "chao", "noi": "Chào em! Diều của Minh đứt dây, rơi đều sáu mươi mét trong ba giây. Rơi thì viết là âm. Hỏi mỗi giây độ cao thay đổi bao nhiêu?", "bang": "3 giây: $-60$ mét. 1 giây: ?", "cho": 3 },
+        { "noi": "Sáu mươi chia ba là hai mươi. Mà diều đang rơi, nên mỗi giây là âm hai mươi mét. Âm chia dương thì ra âm.", "bang": "$(-60) : 3 = -20$" },
+        { "noi": "Làm sao biết chắc là đúng? Vì chia chính là nhân đi ngược. Lấy âm hai mươi nhân ba, quay về đúng âm sáu mươi.", "bang": "vì $(-20) * 3 = -60$" },
+        { "xoa": true, "noi": "Nhờ đi ngược như thế, mình tìm được hết các trường hợp còn lại. Mười hai chia âm bốn. Số nào nhân với âm bốn thì ra mười hai?", "bang": "$12 : (-4)$", "cho": 5 },
+        { "noi": "Phải là âm ba, vì âm nhân âm mới ra dương được. Vậy dương chia âm cũng ra âm.", "bang": "$12 : (-4) = -3$ vì $(-3) * (-4) = 12$" },
+        { "noi": "Còn âm mười hai chia âm bốn? Số nào nhân với âm bốn thì ra âm mười hai? Là ba. Nên âm chia âm lại ra dương.", "bang": "$(-12) : (-4) = 3$ vì $3 * (-4) = -12$" },
+        { "xoa": true, "dang": "mung", "noi": "Em có thấy quen không? Cùng dấu ra dương, khác dấu ra âm. Y hệt phép nhân! Học một luật mà dùng được cho cả hai phép.", "bang": "Chia và nhân **chung một luật dấu**" },
+        { "xoa": true, "noi": "Thầy làm mẫu. Âm bốn mươi lăm chia chín. Khác dấu, đặt dấu trừ xuống trước. Bốn mươi lăm chia chín là năm. Vậy được âm năm.", "bang": "$(-45) : 9 = -5$" },
+        { "xoa": true, "noi": "Đến em. Âm hai mươi tám chia âm bảy thì được bao nhiêu?", "bang": "$~(-28) : (-7) = ?$", "chon": ["$-4$", "$4$", "$-21$"], "dung": 1, "khen": "Là bốn, không sai được! Cùng dấu nên ra dương. Thử ngược lại cũng khớp: bốn nhân âm bảy là âm hai mươi tám.", "khen_lai": "Bốn, chính xác! Lần sau còn phân vân về dấu, em cứ nhân ngược lại là biết ngay.", "sua": ["Phần số thì đúng. Giờ em nhân ngược lại xem: âm bốn nhân âm bảy ra dương hay âm? Có về lại được âm hai mươi tám không? Em chọn lại xem.", null, "Em lấy hai mươi tám bớt bảy, đúng không? Nhưng đây là dấu chia. Hai mươi tám chia bảy được mấy? Em chọn lại xem."] },
+        { "xoa": true, "noi": "Phép chia còn viết được thành phân số. Âm sáu phần ba, cũng là âm sáu chia ba, bằng âm hai. Lên lớp bảy, lớp tám, em gặp kiểu viết này suốt.", "bang": "$(-6)/3 = (-6) : 3 = -2$" },
+        { "xoa": true, "noi": "Còn chuyện ước nữa. Sáu chia hết cho hai, nên hai là ước của sáu. Sáu cũng chia hết cho âm hai, nên âm hai cũng là ước. Số ước nhiều gấp đôi.", "bang": "Ước của 6: $1$, $2$, $3$, $6$ và $-1$, $-2$, $-3$, $-6$" },
+        { "xoa": true, "dang": "mung", "noi": "Em giữ một thói quen này thôi: chia xong thì nhân ngược lại. Vừa kiểm tra được số, vừa kiểm tra được dấu. Vào làm bài nhé!", "bang": "Chia xong, **nhân ngược lại** để thử" }
+      ],
+      "ghi_nho": ["Chia dùng **chung luật dấu** với nhân: cùng dấu ra dương, khác dấu ra âm.", "Nhân ngược lại để thử: $12 : (-4) = -3$ vì $(-3) * (-4) = 12$.", "Ước của một số nguyên có cả số dương và số âm."],
+      "cau": [
+        { "id": "b1", "dang": "dien", "tham": { "a": "2..12", "b": "2..9" }, "de": "Tính: $(-{a*b}) : {b}$", "dap": "{-a}", "goi_y": ["Khác dấu, nên kết quả mang dấu gì?", "${a*b} : {b} = {a}$"], "giai": ["Khác dấu nên thương âm: $(-{a*b}) : {b} = {-a}$"] },
+        { "id": "b2", "dang": "dien", "tham": { "a": "2..12", "b": "2..9" }, "de": "Tính: $(-{a*b}) : (-{b})$", "dap": "{a}", "goi_y": ["Hai số cùng dấu.", "Số nào nhân với $-{b}$ thì ra $-{a*b}$?"], "giai": ["Cùng dấu nên thương dương: $(-{a*b}) : (-{b}) = {a}$"] },
+        { "id": "b3", "dang": "chon", "de": "Tính: $36 : (-4)$", "dung": "$-9$", "bang": "36:(-4)", "nhieu": [{ "c": "$9$", "vi": "Nhân ngược lại: $9 * (-4) = -36$, chưa về được 36." }, { "c": "$32$", "vi": "Đó là $36 + (-4)$. Ở đây là phép chia." }, { "c": "$-144$", "vi": "Đó là $36 * (-4)$. Ở đây là phép chia." }], "goi_y": ["Đặt dấu trước: hai số khác dấu."], "giai": ["$36 : (-4) = -9$ vì $(-9) * (-4) = 36$"] },
+        { "id": "b4", "dang": "dien", "tham": { "a": "2..9", "b": "2..9" }, "de": "Điền số vào ô trống: $~? * (-{a}) = {a*b}$", "dap": "{-b}", "goi_y": ["Tích là số dương, mà $-{a}$ là số âm. Vậy số cần tìm mang dấu gì?", "Đi ngược: ${a*b} : (-{a})$"], "giai": ["${a*b} : (-{a}) = {-b}$", "Thử lại: $(-{b}) * (-{a}) = {a*b}$"] },
+        { "id": "b5", "dang": "ghep", "de": "Ghép phép tính với kết quả", "cap": [["$(-20) : 4$", "$-5$"], ["$(-20) : (-4)$", "$5$"], ["$20 * (-4)$", "$-80$"], ["$-20 + 4$", "$-16$"]], "goi_y": ["Nhìn xem ô nào là chia, ô nào là nhân, ô nào là cộng đã."], "giai": ["$(-20) : 4 = -5$", "$(-20) : (-4) = 5$", "$20 * (-4) = -80$", "$-20 + 4 = -16$"] },
+        { "id": "b6", "dang": "chon", "de": "Số nào **không** phải là ước của 10?", "dung": "$-4$", "nhieu": [{ "c": "$-5$", "vi": "$10 : (-5) = -2$, chia hết nên $-5$ là ước." }, { "c": "$1$", "vi": "Số nào cũng chia hết cho 1." }, { "c": "$-10$", "vi": "$10 : (-10) = -1$, chia hết nên $-10$ là ước." }], "goi_y": ["Lấy 10 chia cho từng số. Số nào chia không hết?"], "giai": ["$10 : (-4) = -2,5$ không phải số nguyên, nên $-4$ không là ước của 10."] },
+        { "id": "b7", "dang": "sap-xep", "de": "Xếp các bước tính $(-18) : 3 + (-2) * (-5)$", "buoc": ["$(-18) : 3 + (-2) * (-5)$", "$= -6 + (-2) * (-5)$", "$= -6 + 10$", "$= 4$"], "goi_y": ["Nhân, chia làm trước, từ trái sang phải. Cộng để sau cùng."], "giai": ["Chia được $-6$, nhân được 10, rồi cộng: $-6 + 10 = 4$"] }
+      ]
+    }
+  ]
+}

@@ -29,7 +29,7 @@ Ba file cần đọc, theo thứ tự:
 
 ## Nền tảng
 
-Web thuần HTML, CSS, JavaScript, cài lên màn hình chính như app. `sw.js` lưu cả app lẫn bài và tiếng vào máy, khoảng 17 MB. Không có máy chủ riêng.
+Web thuần HTML, CSS, JavaScript, cài lên màn hình chính như app. `sw.js` lưu cả app lẫn bài và tiếng vào máy, khoảng 32 MB (mỗi mạch thêm chừng 15 MB tiếng). Không có máy chủ riêng.
 
 | Chỗ | Việc |
 |---|---|
@@ -108,9 +108,9 @@ Vài bài của mạch 1 viết trước khi có chuẩn này nên chưa đủ `
 
 ## Chỗ hay vấp
 
-- Công cụ soát tính được đẳng thức, so sánh và những đáp số ghi ở HUONG-DAN.md mục 8. Dòng có `~` ở đầu thì nó bỏ qua, nên nghiệm của phương trình `$~2x + 3 = 7$` chưa có gì soát. Xem việc nền của mạch 2 trong LO-TRINH.md. Đổi thứ tự hai bước trong `sap-xep`, viết sai lời trong gợi ý thì nó cũng không biết.
+- Công cụ soát tính được đẳng thức, so sánh và những đáp số ghi ở HUONG-DAN.md mục 8. Dòng có `~` ở đầu thì nó không coi là đẳng thức, nhưng phương trình bậc nhất một ẩn thì nó giải được và so nghiệm. Bài lời văn phải ghi thêm `pt` (và `hoi`), nó chỉ soát phần giải, không biết phương trình có dịch đúng lời văn không. Phương trình bậc hai, hệ phương trình, bất phương trình thì chưa soát được. Đổi thứ tự hai bước trong `sap-xep`, viết sai lời trong gợi ý thì nó cũng không biết.
 - Khai báo mạch vào `muc-luc.json` là mạch hiện ngay trên bản đồ. Bài chưa có tiếng thì `dong-goi.js` không đóng gói, cả ở máy này lẫn trên GitHub, nên không lên iPad được. Cần thử trên máy thì thêm `--chua-du-tieng`.
-- Câu `tim-loi`: máy coi các dòng là một chuỗi biểu thức bằng nhau. Dòng nào không phải kiểu đó thì đặt `"khong_kiem": true` và tự soát.
+- Câu `tim-loi`: máy coi các dòng là một chuỗi biểu thức bằng nhau, hoặc một chuỗi phương trình cùng nghiệm. Dòng nào không phải hai kiểu đó thì đặt `"khong_kiem": true` và tự soát.
 - `soat-tieng` in ra vài dòng "mốc 1/2 câu" là bình thường: chữ sáng lên lệch lời một chút ở câu đó. Đáng lo là "vỡ tiếng", "dài khác sổ", "nhịp".
 - Bộ thử hỏng thì xem lỗi ở bài hay ở phép đo trước khi sửa. Chạy riêng bộ đó một lần nữa để chắc.
 - Bộ thử chỉ nói bài chạy đúng, không nói bài hay. Phần đó phải tự đọc và cho anh xem.

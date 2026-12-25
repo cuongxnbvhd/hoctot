@@ -1,0 +1,65 @@
+{
+  "id": "pt1",
+  "ten": "Số âm trên trục số",
+  "lop": 6,
+  "sgk": "Toán 6, Bài 13",
+  "mo_ta": "Số âm là phía bên kia số 0. Hiểu được chỗ này thì cộng, trừ, giải phương trình đều không sợ dấu trừ.",
+  "y": [
+    {
+      "id": "a",
+      "ten": "Số âm để làm gì?",
+      "giang": [
+        { "dang": "chao", "noi": "Chào em! Em bước vào thang máy một toà nhà. Có nút một, hai, ba. Nút không là sảnh. Nhưng dưới cùng lại có nút âm một, âm hai.", "bang": "Bảng nút: $3$, $2$, $1$, $0$, $-1$, $-2$" },
+        { "noi": "Em đoán thử xem, bấm nút âm hai thì thang máy đưa mình đi đâu?", "doan": true, "chon": ["Lên tầng 2", "Xuống tầng hầm", "Nút bị hỏng"], "dap": ["Lên tầng hai thì đã có nút hai rồi. Nút này có thêm dấu trừ, chắc phải dẫn đi chỗ khác. Mình xem nhé.", "Đúng là đi xuống hầm rồi. Em đi thang máy nhiều đấy nhỉ! Giờ xem vì sao người ta lại ghi như thế nhé.", "Nút vẫn sáng bình thường em ạ. Người ta ghi dấu trừ là có ý cả đấy. Mình xem nhé."] },
+        { "xoa": true, "noi": "Mặt đất là số không. Đi lên thì đếm một, hai, ba. Đi xuống cũng đếm một, hai, nhưng phải đeo thêm dấu trừ, để khỏi lẫn với tầng trên.", "bang": "Trên mặt đất: $1$, $2$, $3$\nDưới mặt đất: $-1$, $-2$" },
+        { "noi": "Nên số âm chẳng có gì bí hiểm. Dấu trừ nói cho em biết phía nào, còn con số nói cho em biết bao xa. Âm hai là phía dưới, cách mặt đất hai tầng.", "bang": "$-2$: **phía dưới** số 0, cách 2 tầng" },
+        { "xoa": true, "noi": "Ngoài đời mình gặp nó suốt. Ngăn đá tủ lạnh, âm mười tám độ. Thợ lặn ở dưới mặt biển hai mươi mét, viết là âm hai mươi mét.", "bang": "Ngăn đá: $-18$ độ\nDưới mặt biển 20 mét: $-20$ mét" },
+        { "xoa": true, "noi": "Bây giờ thầy đặt cái thang máy nằm ngang ra. Số không ở giữa, số dương bên phải, số âm bên trái. Cái này gọi là trục số.", "hinh": { "loai": "truc", "tu": -5, "den": 5, "chia": 1, "diem": [{ "x": "-2", "nhan": "hầm" }, { "x": "3", "nhan": "tầng 3" }] } },
+        { "xoa": true, "noi": "Em nhìn hai chấm này xem. Âm ba với ba, chấm nào ở xa số không hơn?", "hinh": { "loai": "truc", "tu": -5, "den": 5, "chia": 1, "diem": [{ "x": "-3", "nhan": "$-3$" }, { "x": "3", "nhan": "$3$" }] }, "cho": 4 },
+        { "dang": "mung", "noi": "Xa bằng nhau, đều ba bước, chỉ khác phía. Hai số như thế gọi là hai số đối nhau. Số đối của ba là âm ba.", "bang": "$-3$ và $3$ là **hai số đối nhau**" },
+        { "xoa": true, "noi": "Gộp số âm, số không và số dương lại, ta được các số nguyên. Riêng số không đứng giữa, chẳng âm mà cũng chẳng dương.", "bang": "**Số nguyên:** … $-3$, $-2$, $-1$, $0$, $1$, $2$, $3$ …\nSố 0 không âm, cũng không dương" },
+        { "xoa": true, "noi": "Đến em nhé. Một con cá bơi ở dưới mặt nước bảy mét. Dùng số nguyên thì viết vị trí của nó thế nào?", "bang": "Mặt nước: $0$ mét. Cá ở **dưới** mặt nước 7 mét", "chon": ["$7$ mét", "$-7$ mét", "$0$ mét"], "dung": 1, "khen": "Đúng rồi! Em để ý chữ ở dưới, nên đã đeo dấu trừ cho số bảy. Vừa đủ cả phía, vừa đủ khoảng cách.", "khen_lai": "Được rồi, âm bảy mét! Có cả phía, có cả khoảng cách. Em tìm ra chỗ thiếu rồi đấy.", "sua": ["Bảy mét là khoảng cách, đúng rồi. Nhưng con chim bay trên mặt nước bảy mét cũng viết là bảy. Làm sao để biết cá ở phía dưới? Em chọn lại xem.", null, "Số không là ngay mặt nước rồi, con cá mà ở đấy thì mình nhìn thấy nó luôn. Nó ở dưới tận bảy mét cơ. Em chọn lại xem."] },
+        { "xoa": true, "noi": "Chỗ này hay nhầm, thầy dặn em. Số đối không phải lúc nào cũng là số âm. Số đối của âm năm lại là năm. Đối, nghĩa là nhảy sang phía bên kia.", "bang": "Số đối của $-5$ là $5$. Viết: $-(-5) = 5$" },
+        { "dang": "mung", "noi": "Từ nay thấy dấu trừ đứng trước một số, em cứ hỏi: số không ở đâu, còn nó ở phía nào? Trả lời được là hiểu ngay. Vào làm vài câu nhé!", "bang": "Số âm = **phía bên kia** số 0" }
+      ],
+      "ghi_nho": ["Số âm nằm **bên trái** số 0 trên trục số, số dương nằm bên phải.", "Hai số **đối nhau** cách đều số 0 và khác phía: $-3$ và $3$.", "Số 0 không âm, cũng không dương."],
+      "cau": [
+        { "id": "a1", "dang": "chon", "de": "Tàu ngầm đang ở dưới mặt biển 120 mét. Độ cao của tàu viết bằng số nguyên là", "dung": "$-120$ mét", "nhieu": [{ "c": "$120$ mét", "vi": "Viết vậy thì tàu đang bay **trên** mặt biển 120 mét." }, { "c": "$0$ mét", "vi": "Số 0 là ngay mặt biển." }], "goi_y": ["Mặt biển là số 0. Tàu ở phía trên hay phía dưới?"], "giai": ["Ở phía dưới số 0 nên có dấu trừ: $-120$ mét"] },
+        { "id": "a2", "dang": "dien", "tham": { "a": "2..30" }, "de": "Số đối của ${a}$ là số nào?", "dap": "{-a}", "goi_y": ["Số đối cách số 0 xa bằng số đã cho, nhưng ở phía bên kia.", "Phía bên kia của số dương là số âm. Dùng phím − nhé."], "giai": ["${a}$ ở bên phải số 0, nên số đối ở bên trái: ${-a}$"] },
+        { "id": "a3", "dang": "dien", "tham": { "a": "2..30" }, "de": "Số đối của $-{a}$ là số nào?", "dap": "{a}", "goi_y": ["$-{a}$ đang ở bên trái số 0. Nhảy sang phía bên kia thì được số nào?"], "giai": ["$-(-{a}) = {a}$"] },
+        { "id": "a4", "dang": "chon", "de": "Chấm tròn ở số nào? Số đối của nó là số nào?", "hinh": { "loai": "truc", "tu": -5, "den": 5, "chia": 1, "diem": [{ "x": "-4", "nhan": "?" }] }, "dung": "Ở $-4$, số đối là $4$", "nhieu": [{ "c": "Ở $4$, số đối là $-4$", "vi": "Chấm nằm bên trái số 0, nên nó là số âm." }, { "c": "Ở $-4$, số đối là $-4$", "vi": "Số đối phải nằm ở phía bên kia số 0." }], "goi_y": ["Chấm ở bên trái hay bên phải số 0?", "Đếm số bước từ chấm về số 0, rồi đi tiếp chừng ấy bước."], "giai": ["Chấm ở bên trái, cách số 0 bốn bước, nên là $-4$.", "Sang phía bên kia bốn bước là $4$."] },
+        { "id": "a5", "dang": "ghep", "de": "Lấy mặt nước là 0. Ghép vị trí với số nguyên", "cap": [["Dưới mặt nước 8 mét", "$-8$"], ["Trên mặt nước 8 mét", "$8$"], ["Ngay mặt nước", "$0$"], ["Dưới mặt nước 18 mét", "$-18$"]], "goi_y": ["Phía dưới thì có dấu trừ, phía trên thì không."], "giai": ["Phía dưới: $-8$ và $-18$. Phía trên: $8$. Mặt nước: $0$."] },
+        { "id": "a6", "dang": "chon", "de": "Số nào **không** phải là số nguyên?", "dung": "$1/2$", "nhieu": [{ "c": "$-7$", "vi": "Số âm như $-7$ vẫn là số nguyên." }, { "c": "$0$", "vi": "Số 0 cũng là số nguyên." }, { "c": "$25$", "vi": "1, 2, 3, … đều là số nguyên dương." }], "goi_y": ["Trên trục số, số nguyên nằm đúng ở vạch lớn. Số nào nằm giữa hai vạch?"], "giai": ["$1/2$ nằm giữa 0 và 1 nên không phải số nguyên."] },
+        { "id": "a7", "dang": "dien", "tham": { "a": "1..3", "b": "1..6" }, "de": "Mặt đất là tầng 0. Thang máy đang ở tầng $-{a}$, rồi đi lên đúng {a+b} tầng. Bây giờ nó ở tầng mấy?", "dap": "{b}", "truoc": "Tầng", "goi_y": ["Từ tầng $-{a}$ lên tới tầng 0 hết {a} tầng.", "Đi {a+b} tầng, đã dùng {a} tầng, còn mấy tầng nữa?"], "giai": ["Lên {a} tầng thì tới tầng 0.", "Còn lại: ${a+b} - {a} = {b}$, nên thang máy ở tầng {b}."] }
+      ]
+    },
+    {
+      "id": "b",
+      "ten": "So sánh số nguyên",
+      "giang": [
+        { "dang": "chao", "noi": "Chào em! Nam với Hà chơi đố vui, trả lời sai là bị trừ điểm. Hết giờ, Nam được âm tám điểm, Hà được âm ba điểm. Buồn quá, nhưng vẫn phải có người thắng.", "cot": ["**Nam:** $-8$ điểm", "**Hà:** $-3$ điểm"] },
+        { "noi": "Em làm giám khảo nhé. Theo em, ai thắng?", "doan": true, "chon": ["Nam", "Hà"], "dap": ["Tám to hơn ba, nên nhìn qua dễ chọn Nam. Nhưng đây là tám điểm bị trừ cơ. Mình đặt lên trục số xem nhé.", "Em nghĩ có lý đấy, bị trừ ít hơn thì hơn. Giờ mình đặt lên trục số, để Nam chịu thua tâm phục khẩu phục."] },
+        { "xoa": true, "noi": "Trên trục số, càng sang phải thì càng lớn. Hà đứng bên phải Nam. Vậy là Hà thắng.", "hinh": { "loai": "truc", "tu": -9, "den": 2, "chia": 1, "diem": [{ "x": "-8", "nhan": "Nam" }, { "x": "-3", "nhan": "Hà" }] } },
+        { "noi": "Viết gọn lại: âm tám bé hơn âm ba. Lạ mắt thật, nhưng em cứ nhìn vị trí hai chấm, là thấy đúng ngay.", "bang": "$-8 < -3$" },
+        { "xoa": true, "noi": "Thầy tóm thành một câu: bên trái bé hơn, bên phải lớn hơn. Câu này dùng cho mọi số, dương hay âm đều được.", "bang": "Trên trục số: **bên trái bé hơn, bên phải lớn hơn**" },
+        { "noi": "Từ câu ấy, em thấy ngay: số âm nào cũng bé hơn không, mà không lại bé hơn mọi số dương. Nên âm gặp dương thì âm luôn bé hơn, khỏi cần tính.", "bang": "$-100 < 0$ và $0 < 1$, nên $-100 < 1$" },
+        { "xoa": true, "noi": "Còn khi cả hai cùng âm thì hơi ngược đời. Em nhìn hai cột này, chiều của dấu so sánh có gì lạ?", "cot": ["$8 > 3$", "$-8 < -3$"], "cho": 4 },
+        { "noi": "Nó quay ngược lại. Giống như lặn xuống biển: con số càng to thì càng chìm sâu, mà càng chìm sâu thì càng thấp.", "bang": "Hai số âm: phần số **càng to** thì số đó **càng bé**" },
+        { "xoa": true, "noi": "Thầy làm mẫu nhé. Xếp bốn số này từ bé đến lớn. Đầu tiên thầy tách các số âm ra, vì chúng luôn đứng đầu hàng.", "bang": "Xếp từ bé đến lớn: $-6$; $4$; $0$; $-1$" },
+        { "noi": "Trong hai số âm, âm sáu chìm sâu hơn, nên đứng trước âm một. Tiếp theo là số không. Cuối hàng là bốn. Xong.", "bang": "$-6 < -1 < 0 < 4$" },
+        { "xoa": true, "noi": "Em thử nhé. Trong ba số này, số nào lớn nhất?", "bang": "$-15$; $-2$; $-9$", "chon": ["$-15$", "$-2$", "$-9$"], "dung": 1, "khen": "Chuẩn luôn! Ba bạn đều ở dưới nước, âm hai ở gần mặt nước nhất. Em không bị con số to đánh lừa.", "khen_lai": "Đúng, là âm hai! Em vừa đổi cách nhìn: không tìm con số to, mà tìm bạn ở gần mặt nước nhất.", "sua": ["Mười lăm to nhất, nếu không có dấu trừ. Nhưng có dấu trừ thì nó lại chìm sâu nhất đấy. Bạn nào ở gần mặt nước nhất nhỉ? Em chọn lại xem.", null, "Âm chín ở cao hơn âm mười lăm, đúng rồi. Nhưng còn một bạn nữa ở cao hơn cả âm chín. Em chọn lại xem."] },
+        { "xoa": true, "dang": "mung", "noi": "Lần sau so hai số âm, em đừng vội nhìn số to. Cứ hình dung xem ai ở gần mặt nước hơn là xong. Rồi, vào bài thôi em!", "bang": "So hai số âm: ai **gần số 0 hơn** thì lớn hơn" }
+      ],
+      "ghi_nho": ["Trên trục số, **bên trái bé hơn, bên phải lớn hơn**.", "Số âm luôn bé hơn 0, 0 luôn bé hơn số dương.", "Hai số cùng âm: số nào **gần số 0 hơn** thì lớn hơn, như $-3 > -8$."],
+      "cau": [
+        { "id": "b1", "dang": "chon", "de": "Cách viết nào đúng?", "dung": "$-12 < -5$", "nhieu": [{ "c": "$~-12 > -5$", "vi": "$-12$ chìm sâu hơn $-5$ nên phải bé hơn." }, { "c": "$~0 < -5$", "vi": "Số âm nào cũng bé hơn 0." }, { "c": "$~3 < -12$", "vi": "Số dương luôn lớn hơn số âm." }], "goi_y": ["Đặt từng cặp lên trục số. Số nào nằm bên trái?"], "giai": ["$-12$ nằm bên trái $-5$, nên $-12 < -5$"] },
+        { "id": "b2", "dang": "dien", "tham": { "a": "2..15" }, "de": "Trên trục số, bước sang **phải** một bước từ $-{a}$ thì tới số nào?", "dap": "{-a+1}", "goi_y": ["Sang phải là lớn lên, tức là gần số 0 hơn."], "giai": ["Sang phải một bước: $-{a} + 1 = {-a+1}$"] },
+        { "id": "b3", "dang": "chon", "de": "Số nào bé nhất?", "dung": "$-21$", "nhieu": [{ "c": "$-12$", "vi": "$-12$ ở gần số 0 hơn $-21$ nên lớn hơn." }, { "c": "$0$", "vi": "Số âm nào cũng bé hơn 0." }, { "c": "$-2$", "vi": "$-2$ ở rất gần số 0, nên nó lớn nhất trong các số âm ở đây." }], "goi_y": ["Tìm trong các số âm trước.", "Số âm nào xa số 0 nhất?"], "giai": ["$-21 < -12 < -2 < 0$"] },
+        { "id": "b4", "dang": "sap-xep", "de": "Xếp các số từ bé đến lớn", "buoc": ["$-9$", "$-4$", "$0$", "$3$", "$7$"], "goi_y": ["Các số âm đứng đầu hàng. Trong hai số âm, số nào xa số 0 hơn?"], "giai": ["$-9 < -4 < 0 < 3 < 7$"] },
+        { "id": "b5", "dang": "dien", "tham": { "a": "2..5", "b": "2..4" }, "de": "Có bao nhiêu số nguyên lớn hơn $-{a}$ và bé hơn ${b}$?", "dap": "{a+b-1}", "goi_y": ["Bắt đầu từ số ngay bên phải $-{a}$, đếm tới số ngay bên trái ${b}$.", "Đừng quên đếm cả số 0."], "giai": ["Các số từ ${-a+1}$ đến ${b-1}$.", "Số âm: {a-1} số. Số 0: 1 số. Số dương: {b-1} số.", "Tất cả: ${a-1} + 1 + {b-1} = {a+b-1}$"] },
+        { "id": "b6", "dang": "chon", "de": "Sáng nay Sa Pa $-2$ độ, ngăn đá tủ lạnh $-18$ độ, Hà Nội $14$ độ. Xếp từ lạnh nhất đến ấm nhất.", "dung": "$-18 < -2 < 14$", "nhieu": [{ "c": "$~-2 < -18 < 14$", "vi": "$-18$ độ lạnh hơn $-2$ độ, nên phải đứng trước." }, { "c": "$~14 < -2 < -18$", "vi": "Đây là xếp từ ấm nhất đến lạnh nhất." }], "goi_y": ["Lạnh nhất là số bé nhất."], "giai": ["$-18 < -2 < 14$: ngăn đá, Sa Pa, Hà Nội"] },
+        { "id": "b7", "dang": "chon", "de": "Hà nói: \"Phần số to hơn thì số đó lớn hơn.\" Cặp số nào cho thấy Hà nói sai?", "dung": "$-9$ và $-4$", "nhieu": [{ "c": "$9$ và $4$", "vi": "9 to hơn, và đúng là $9 > 4$. Cặp này chưa bắt được Hà." }, { "c": "$0$ và $5$", "vi": "5 to hơn, và đúng là $5 > 0$. Cặp này chưa bắt được Hà." }], "goi_y": ["Tìm cặp mà phần số to hơn nhưng số đó lại bé hơn."], "giai": ["9 to hơn 4, nhưng $-9 < -4$. Câu của Hà không đúng với số âm."] }
+      ]
+    }
+  ]
+}

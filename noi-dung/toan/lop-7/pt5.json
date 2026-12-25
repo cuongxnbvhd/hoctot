@@ -1,0 +1,64 @@
+{
+  "id": "pt5",
+  "ten": "Tìm x",
+  "lop": 7,
+  "sgk": "Toán 7, Bài 4",
+  "mo_ta": "Dấu bằng là một cái cân. Hiểu cái cân thì chuyển vế không còn là mẹo phải học thuộc.",
+  "y": [
+    {
+      "id": "a",
+      "ten": "Quy tắc chuyển vế",
+      "giang": [
+        { "dang": "chao", "noi": "Chào em! Thầy có cái cân đang thăng bằng. Đĩa trái có túi táo với quả cân ba lạng. Đĩa phải có quả cân tám lạng. Túi táo nặng mấy lạng nhỉ?", "cot": ["**Đĩa trái:** túi táo + 3 lạng", "**Đĩa phải:** 8 lạng"], "cho": 4 },
+        { "noi": "Muốn biết túi táo, thầy nhấc quả cân ba lạng ở bên trái ra. Nhưng thế thì cân lệch mất. Phải làm gì để cân thăng bằng trở lại?", "doan": true, "chon": ["Bớt 3 lạng ở đĩa phải", "Thêm 3 lạng vào đĩa phải"], "dap": ["Công bằng lắm! Bên này bớt ba, thì bên kia cũng bớt ba, cân mới chịu đứng yên.", "Em hình dung nhé: bên trái nhẹ đi, bên phải lại nặng thêm, cân nghiêng hẳn sang một bên. Phải bớt cả hai bên như nhau mới được."] },
+        { "xoa": true, "noi": "Gọi túi táo nặng x lạng. Ta có x cộng ba bằng tám. Hai bên cùng bớt ba, thì x bằng năm. Túi táo nặng năm lạng.", "bang": "$~x + 3 = 8$\n$~x + 3 - 3 = 8 - 3$\n$~x = 5$" },
+        { "noi": "Dấu bằng chính là cái cân đấy em. Làm gì ở vế trái, thì làm y như thế ở vế phải, cân sẽ không bao giờ lệch.", "bang": "Dấu bằng là **cái cân**: hai vế làm như nhau" },
+        { "xoa": true, "noi": "Giờ thầy viết tắt, bỏ dòng ở giữa đi. Em nhìn số ba: nó đi từ vế trái sang vế phải. Dấu của nó thay đổi thế nào?", "bang": "$~x + 3 = 8$\n$~x = 8 - 3$", "cho": 4 },
+        { "dang": "mung", "noi": "Đang cộng ba, sang bên kia thành trừ ba. Người ta gọi đó là chuyển vế. Em nhớ một câu: đi qua dấu bằng thì phải đổi dấu.", "bang": "**Chuyển vế thì đổi dấu**" },
+        { "xoa": true, "noi": "Ngược lại, đang trừ thì sang bên kia thành cộng. x trừ bảy bằng âm hai. Chuyển bảy sang, được âm hai cộng bảy, là năm.", "bang": "$~x - 7 = -2$\n$~x = -2 + 7$\n$~x = 5$" },
+        { "noi": "Tìm xong, thầy luôn thử lại, mất có vài giây. Lấy năm trừ bảy, đúng là âm hai. Vậy là chắc chắn đúng, chẳng cần ai chấm hộ.", "bang": "Thử lại: $5 - 7 = -2$" },
+        { "xoa": true, "noi": "Có phân số cũng không khác gì. Chuyển một phần hai sang, đổi dấu, rồi trừ hai phân số như em đã biết.", "bang": "$~x + 1/2 = 3/4$\n$~x = 3/4 - 1/2$\n$~x = 1/4$" },
+        { "xoa": true, "noi": "Em thử nhé. Chuyển số bốn sang vế phải, thì dòng tiếp theo viết thế nào?", "bang": "$~x - 4 = 9$", "chon": ["$~x = 9 - 4$", "$~x = 9 + 4$", "$~x = 4 - 9$"], "dung": 1, "khen": "Chuyển vế đẹp lắm! Trừ bốn đi qua dấu bằng thành cộng bốn. Vậy x bằng mười ba, thử lại thấy khớp luôn.", "khen_lai": "Chín cộng bốn, phải rồi! Em để ý được dấu của số bốn lúc nó đi qua dấu bằng rồi đấy.", "sua": ["Số bốn đang là trừ bốn ở vế trái. Đi qua dấu bằng thì dấu của nó phải thế nào? Em chọn lại xem.", null, "Số chín đang đứng yên ở vế phải, nó có đi đâu mà đổi dấu. Chỉ số bốn là chuyển vế thôi. Em chọn lại xem."] },
+        { "xoa": true, "noi": "Chỗ này hay vấp, em để ý giúp thầy. Chỉ số nào đi qua dấu bằng mới đổi dấu. Số nào đứng yên thì giữ nguyên, đừng đổi lây.", "bang": "Đi qua dấu bằng: **đổi dấu**\nĐứng yên tại chỗ: **giữ nguyên**" },
+        { "xoa": true, "dang": "mung", "noi": "Lỡ có quên đổi dấu hay không, em cứ nhớ về cái cân. Hai bên cùng bớt, hai bên cùng thêm. Vào tìm x nào em!", "bang": "Quên quy tắc? **Nghĩ tới cái cân.**" }
+      ],
+      "ghi_nho": ["Dấu bằng như cái cân: hai vế cùng thêm, cùng bớt như nhau thì vẫn bằng nhau.", "**Chuyển vế thì đổi dấu.** Số đứng yên thì giữ nguyên.", "Tìm được x thì thay vào để thử lại."],
+      "cau": [
+        { "id": "a1", "dang": "dien", "tham": { "a": "3..15", "b": "1..20" }, "voi": ["a != b"], "de": "Tìm $x$ biết $~x + {a} = {b}$", "dap": "{b-a}", "truoc": "x =", "goi_y": ["Chuyển ${a}$ sang vế phải, nhớ đổi dấu.", "$~x = {b} - {a}$"], "giai": ["$~x = {b} - {a}$", "$~x = {b-a}$"] },
+        { "id": "a2", "dang": "dien", "tham": { "a": "3..12", "b": "1..10" }, "voi": ["a != b"], "de": "Tìm $x$ biết $~x - {a} = -{b}$", "dap": "{a-b}", "truoc": "x =", "goi_y": ["$-{a}$ đi qua dấu bằng thì thành gì?", "$~x = -{b} + {a}$"], "giai": ["$~x = -{b} + {a}$", "$~x = {a-b}$"] },
+        { "id": "a3", "dang": "chon", "de": "Từ $~x + 8 = 3$, chuyển vế thì được dòng nào?", "dung": "$~x = 3 - 8$", "nhieu": [{ "c": "$~x = 3 + 8$", "vi": "Số 8 đi qua dấu bằng mà quên đổi dấu." }, { "c": "$~x = 8 - 3$", "vi": "Số 3 đứng yên thì phải giữ nguyên, chỉ số 8 đổi dấu." }], "goi_y": ["Số nào đi qua dấu bằng? Chỉ số ấy đổi dấu."], "giai": ["$~x = 3 - 8$, nên $~x = -5$"] },
+        { "id": "a4", "dang": "dien", "kieu": "phan-so", "toi_gian": true, "tham": { "a": "1..2", "b": "3|5", "c": "1..3", "d": "2|4" }, "voi": ["ucln(c;d) = 1"], "de": "Tìm $x$ biết $~x - {a}/{b} = {c}/{d}$", "dap": "{a/b+c/d}", "truoc": "x =", "goi_y": ["$~x = {c}/{d} + {a}/{b}$", "Quy đồng về mẫu ${b*d}$ rồi cộng."], "giai": ["$~x = {c}/{d} + {a}/{b}$", "$~x = {c*b}/{b*d} + {a*d}/{b*d}$", "$~x = {a/b+c/d}$"] },
+        { "id": "a5", "dang": "tim-loi", "de": "Tìm dòng sai", "dong": ["$~x - 6 = -10$", "$~x = -10 - 6$", "$~x = -16$"], "sai": 1, "sua": "$~x = -10 + 6 = -4$", "goi_y": ["$-6$ chuyển sang vế phải thì thành gì?"], "giai": ["$-6$ đi qua dấu bằng phải thành $+6$.", "$~x = -10 + 6$, nên $~x = -4$"] },
+        { "id": "a6", "dang": "dien", "tham": { "a": "5..20", "b": "1..15" }, "voi": ["a != b"], "de": "Tìm $x$ biết $~{a} - x = {b}$", "dap": "{a-b}", "truoc": "x =", "goi_y": ["Ở đây $x$ đang mang dấu trừ. Chuyển $-x$ sang vế phải thì thành $x$.", "$~{a} = {b} + x$"], "giai": ["$~{a} = {b} + x$", "$~x = {a} - {b}$", "$~x = {a-b}$"] },
+        { "id": "a7", "dang": "dien", "tham": { "a": "3..12", "b": "2..10" }, "de": "Minh nghĩ ra một số. Cộng số đó với ${a}$ thì được $-{b}$. Minh nghĩ số nào?", "pt": "x + {a} = -{b}", "dap": "{-b-a}", "goi_y": ["Gọi số đó là $x$ thì $~x + {a} = -{b}$", "Chuyển ${a}$ sang vế phải và đổi dấu."], "giai": ["$~x + {a} = -{b}$", "$~x = -{b} - {a}$", "$~x = {-a-b}$"] }
+      ]
+    },
+    {
+      "id": "b",
+      "ten": "Tìm x qua hai, ba bước",
+      "giang": [
+        { "dang": "chao", "noi": "Chào em! Buổi sáng em đi tất trước, rồi mới xỏ giày. Thế tối về nhà, em cởi cái nào trước?", "bang": "Sáng: đi tất → xỏ giày", "doan": true, "chon": ["Tất", "Giày"], "dap": ["Chân còn trong giày mà cởi được tất thì tài quá! Phải cởi giày trước. Cái gì mang vào sau cùng, thì cởi ra đầu tiên.", "Tất nhiên rồi! Cái gì mang vào sau cùng, thì cởi ra đầu tiên. Tìm x cũng làm y như thế."] },
+        { "xoa": true, "noi": "Em nhìn chữ x này nhé. Đầu tiên nó bị nhân hai, sau đó mới cộng ba. Nó đang mang hai lớp. Lớp nào ở ngoài cùng?", "bang": "$~2x + 3 = 11$", "cho": 4 },
+        { "noi": "Cộng ba là chiếc giày, cởi trước. Chuyển số ba sang vế phải, đổi dấu. Còn lại hai x bằng tám.", "bang": "$~2x = 11 - 3 = 8$" },
+        { "noi": "Nhân hai là chiếc tất. Muốn bỏ phép nhân thì chia. Chia cả hai vế cho hai, được x bằng bốn.", "bang": "$~x = 8 : 2 = 4$" },
+        { "dang": "mung", "noi": "Thử lại nào. Hai nhân bốn là tám, cộng ba là mười một. Khớp rồi! Cởi đúng thứ tự thì x tự hiện ra thôi.", "bang": "Thử lại: $2 * 4 + 3 = 11$" },
+        { "xoa": true, "noi": "Em để ý, hai số ấy ra đi bằng hai cách. Số đang cộng, trừ thì chuyển vế, đổi dấu. Số đang nhân với x thì chia cả hai vế cho nó.", "bang": "**Đang cộng, trừ:** chuyển vế, đổi dấu\n**Đang nhân với x:** chia hai vế cho số đó" },
+        { "xoa": true, "noi": "Đây là chỗ rất nhiều bạn mất điểm. Âm ba x bằng mười hai. Phải chia cho âm ba, mang theo cả dấu trừ. x bằng âm bốn.", "bang": "$~-3x = 12$\n$~x = 12 : (-3) = -4$" },
+        { "xoa": true, "noi": "Có khi x lại đang bị chia. Cởi lớp trừ hai trước, được x phần năm bằng ba. Đang chia cho năm thì nhân với năm. x bằng mười lăm.", "bang": "$~x/5 - 2 = 1$\n$~x/5 = 1 + 2 = 3$\n$~x = 3 * 5 = 15$" },
+        { "xoa": true, "noi": "Đến em nhé. Cởi giày trước, cởi tất sau. Dòng đầu tiên em viết là gì?", "bang": "$~5x - 7 = 18$", "chon": ["$~5x = 18 - 7$", "$~5x = 18 + 7$", "$~x = 18 : 5 + 7$"], "dung": 1, "khen": "Cởi đúng chiếc giày rồi! Trừ bảy là lớp ngoài cùng, chuyển sang thành cộng bảy.", "khen_lai": "Chuẩn rồi, mười tám cộng bảy! Tìm đúng lớp ngoài cùng, rồi đổi dấu nó, thế là xong nửa bài.", "sua": ["Em chọn đúng số cần chuyển rồi. Nhưng trừ bảy mà đi qua dấu bằng thì thành gì nhỉ? Em chọn lại xem.", null, "Em định cởi tất khi còn đi giày rồi. Lớp trừ bảy ở ngoài cùng, phải đi trước. Em chọn lại xem."] },
+        { "noi": "Được hai mươi lăm rồi. Giờ tới lượt chiếc tất. Vậy x bằng mấy?", "bang": "$~5x = 25$", "chon": ["$~x = 5$", "$~x = 20$", "$~x = 125$"], "dung": 0, "khen": "Ra rồi, x bằng năm! Thử lại, năm nhân năm trừ bảy là mười tám. Em làm trọn cả bài đấy.", "khen_lai": "x bằng năm, đúng rồi! Đang nhân thì chia, giờ em đã phân biệt được với chuyển vế.", "sua": [null, "Em lấy hai mươi lăm trừ năm, phải không? Nhưng số năm này đang nhân với x, chứ đâu có cộng. Muốn bỏ phép nhân thì làm phép gì? Em chọn lại xem.", "Em nhân thêm năm nữa thì x lại mặc dày hơn rồi. Đang nhân thì phải làm ngược lại chứ. Em chọn lại xem."] },
+        { "xoa": true, "dang": "mung", "noi": "Mỗi lần tìm x, em tự hỏi: chữ x đang mặc mấy lớp, lớp nào ngoài cùng? Cởi từ ngoài vào trong, từ tốn thôi. Vào làm bài nhé!", "bang": "Cởi từ **lớp ngoài cùng** vào trong" }
+      ],
+      "ghi_nho": ["Bỏ số đang cộng, trừ trước (**chuyển vế, đổi dấu**).", "Rồi bỏ số đang nhân với x (**chia hai vế** cho số đó, giữ cả dấu của nó).", "Thay x vừa tìm được vào đề để thử lại."],
+      "cau": [
+        { "id": "b1", "dang": "dien", "tham": { "a": "2..6", "b": "1..9", "k": "2..9" }, "de": "Tìm $x$ biết $~{a}x + {b} = {a*k+b}$", "dap": "{k}", "truoc": "x =", "goi_y": ["Lớp ngoài cùng là cộng ${b}$. Chuyển nó sang trước.", "$~{a}x = {a*k+b} - {b}$"], "giai": ["$~{a}x = {a*k+b} - {b} = {a*k}$", "$~x = {a*k} : {a} = {k}$"] },
+        { "id": "b2", "dang": "dien", "tham": { "a": "2..5", "b": "1..9", "k": "2..8" }, "de": "Tìm $x$ biết $~{a}x - {b} = {-a*k-b}$", "dap": "{-k}", "truoc": "x =", "goi_y": ["Chuyển $-{b}$ sang vế phải thành $+{b}$.", "$~{a}x = {-a*k-b} + {b}$"], "giai": ["$~{a}x = {-a*k-b} + {b} = {-a*k}$", "$~x = ({-a*k}) : {a} = {-k}$"] },
+        { "id": "b3", "dang": "chon", "de": "Tìm $x$ biết $~-4x = 20$", "dung": "$~x = -5$", "nhieu": [{ "c": "$~x = 5$", "vi": "Em chia cho 4 mà quên dấu trừ. Phải chia cho $-4$." }, { "c": "$~x = 24$", "vi": "$-4$ đang **nhân** với $x$ nên phải chia, không phải chuyển vế." }, { "c": "$~x = 16$", "vi": "$-4$ đang **nhân** với $x$. Muốn bỏ phép nhân thì chia." }], "goi_y": ["Số đang nhân với $x$ là $-4$, có cả dấu trừ.", "Chia hai vế cho $-4$."], "giai": ["$~x = 20 : (-4) = -5$", "Thử lại: $-4 * (-5) = 20$"] },
+        { "id": "b4", "dang": "tim-loi", "de": "Tìm dòng sai", "dong": ["$~3x + 5 = -1$", "$~3x = -1 + 5$", "$~3x = 4$", "$~x = 4/3$"], "sai": 1, "sua": "$~3x = -1 - 5 = -6$, nên $~x = -2$", "goi_y": ["Số 5 đi qua dấu bằng đã đổi dấu chưa?"], "giai": ["$+5$ chuyển sang phải thành $-5$.", "$~3x = -6$, nên $~x = -2$"] },
+        { "id": "b5", "dang": "dien", "tham": { "a": "2..6", "b": "1..9", "c": "1..12" }, "voi": ["b != c"], "de": "Tìm $x$ biết $~x/{a} + {b} = {c}$", "dap": "{a*(c-b)}", "truoc": "x =", "goi_y": ["Chuyển ${b}$ trước: $~x/{a} = {c} - {b}$", "$x$ đang bị chia cho ${a}$, nên nhân hai vế với ${a}$."], "giai": ["$~x/{a} = {c} - {b} = {c-b}$", "$~x = ({c-b}) * {a} = {a*(c-b)}$"] },
+        { "id": "b6", "dang": "sap-xep", "de": "Xếp các bước tìm $x$, biết $~2(x - 3) = 10$", "buoc": ["$~2(x - 3) = 10$", "$~x - 3 = 5$", "$~x = 5 + 3$", "$~x = 8$"], "goi_y": ["Cả cụm $x - 3$ đang bị nhân 2. Lớp ngoài cùng là nhân 2."], "giai": ["Chia hai vế cho 2, rồi chuyển $-3$ sang vế phải."] },
+        { "id": "b7", "dang": "dien", "tham": { "a": "3..5", "b": "4..9", "k": "6..12" }, "de": "Hà mua {a} quyển vở cùng giá và một cái bút {b} nghìn, hết tất cả {a*k+b} nghìn. Mỗi quyển vở giá bao nhiêu nghìn?", "pt": "{a}x + {b} = {a*k+b}", "dap": "{k}", "don_vi": "nghìn", "goi_y": ["Gọi giá một quyển vở là $x$ nghìn thì $~{a}x + {b} = {a*k+b}$", "Bớt tiền bút trước, rồi chia đều cho {a} quyển."], "giai": ["$~{a}x + {b} = {a*k+b}$", "$~{a}x = {a*k}$", "$~x = {k}$"] }
+      ]
+    }
+  ]
+}

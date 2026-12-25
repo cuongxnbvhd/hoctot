@@ -1,0 +1,64 @@
+{
+  "id": "pt4",
+  "ten": "Dấu ngoặc",
+  "lop": 6,
+  "sgk": "Toán 6, Bài 15",
+  "mo_ta": "Bỏ ngoặc mà không sai dấu, rồi dùng nó để tính nhanh. Lớp 8 giải phương trình ngày nào cũng cần đến.",
+  "y": [
+    {
+      "id": "a",
+      "ten": "Bỏ dấu ngoặc",
+      "giang": [
+        { "dang": "chao", "noi": "Chào em! Minh cầm một trăm nghìn đi mua quyển truyện giá ba mươi nghìn. Cô bán hàng bảo, hôm nay giảm năm nghìn. Minh còn lại bao nhiêu tiền?", "bang": "Có 100 nghìn. Giá 30 nghìn, giảm 5 nghìn" },
+        { "noi": "Có hai bạn viết hai phép tính khác nhau. Theo em, phép tính nào hợp lý?", "doan": true, "chon": ["$100 - 30 - 5$", "$100 - 30 + 5$"], "dap": ["Trừ thêm năm nữa, thì hoá ra được giảm giá mà Minh lại tốn thêm tiền. Mình tính thật kỹ xem nhé.", "Em nghĩ thực tế đấy! Được giảm giá thì phải còn nhiều tiền hơn chứ. Mình tính thật kỹ xem có đúng không nhé."] },
+        { "xoa": true, "noi": "Cách một, tính giá thật trước. Ba mươi bớt năm, còn hai mươi lăm. Một trăm trừ hai mươi lăm, còn bảy mươi lăm.", "bang": "$100 - (30 - 5) = 100 - 25 = 75$" },
+        { "noi": "Cách hai, Minh đưa hẳn ba mươi, rồi cô trả lại năm. Cũng còn bảy mươi lăm. Được trả lại, nên là cộng năm.", "bang": "$100 - 30 + 5 = 75$" },
+        { "xoa": true, "noi": "Đặt hai cách cạnh nhau nhé. Em nhìn kỹ dấu của số ba mươi và số năm, trước và sau khi bỏ ngoặc. Có gì thay đổi?", "bang": "$100 - (30 - 5) = 100 - 30 + 5$", "cho": 5 },
+        { "noi": "Đổi cả hai! Ba mươi đang cộng thì thành trừ, năm đang trừ thì thành cộng. Trước ngoặc có dấu trừ, bỏ ngoặc là đổi dấu mọi số bên trong.", "bang": "**Trước ngoặc là dấu −:** bỏ ngoặc thì **đổi dấu tất cả**" },
+        { "xoa": true, "noi": "Còn trước ngoặc là dấu cộng thì nhẹ nhàng hơn. Cứ mở cửa cho các số bước ra, ai mang dấu nào giữ nguyên dấu ấy.", "bang": "$8 + (5 - 12) = 8 + 5 - 12 = 1$\n**Trước ngoặc là dấu +:** giữ nguyên dấu" },
+        { "xoa": true, "noi": "Thầy làm mẫu câu này. Trong ngoặc có ba số: âm bốn, cộng bảy, trừ chín. Thầy chấm một chấm nhỏ dưới từng số, để không bỏ sót ai.", "bang": "$20 - (-4 + 7 - 9)$" },
+        { "noi": "Âm bốn thành cộng bốn. Cộng bảy thành trừ bảy. Trừ chín thành cộng chín. Đủ ba số rồi thầy mới tính tiếp, được hai mươi sáu.", "bang": "$= 20 + 4 - 7 + 9 = 26$" },
+        { "xoa": true, "noi": "Em thử nhé. Chỉ bỏ ngoặc thôi, chưa cần tính ra kết quả.", "bang": "$~15 - (6 - 10) = ?$", "chon": ["$15 - 6 - 10$", "$15 - 6 + 10$", "$15 + 6 - 10$"], "dung": 1, "khen": "Đổi đủ cả đôi rồi! Sáu thành trừ sáu, trừ mười thành cộng mười. Không số nào bị bỏ quên.", "khen_lai": "Đúng rồi! Giờ thì số nào trong ngoặc cũng được đổi dấu. Em soát lại từng số như thế là rất tốt.", "sua": ["Số sáu em đổi đúng rồi. Còn số mười, đang là trừ mười ở trong ngoặc, bước ra ngoài phải thành gì? Em chọn lại xem.", null, "Em để nguyên dấu cả hai số rồi. Nhưng trước ngoặc đang là dấu trừ cơ. Từng số bước ra phải đổi thế nào? Em chọn lại xem."] },
+        { "xoa": true, "noi": "Muốn tự chấm, em tính cả hai cách. Tính trong ngoặc trước được mười chín. Bỏ ngoặc rồi tính cũng ra mười chín. Khớp là yên tâm.", "bang": "$15 - (6 - 10) = 15 - (-4) = 19$\n$15 - 6 + 10 = 19$" },
+        { "xoa": true, "dang": "mung", "noi": "Em nhớ chuyện cô bán hàng trả lại năm nghìn là sẽ không quên đổi dấu. Vào làm vài câu cho nhuyễn tay nào!", "bang": "Dấu − trước ngoặc: **đổi hết**\nDấu + trước ngoặc: **giữ nguyên**" }
+      ],
+      "ghi_nho": ["Trước ngoặc là **dấu −**: bỏ ngoặc phải **đổi dấu mọi số** bên trong.", "Trước ngoặc là **dấu +**: bỏ ngoặc, giữ nguyên dấu."],
+      "cau": [
+        { "id": "a1", "dang": "chon", "de": "Bỏ ngoặc: $9 - (4 + 7)$", "dung": "$9 - 4 - 7$", "bang": "9-(4+7)", "nhieu": [{ "c": "$9 - 4 + 7$", "vi": "Số 7 cũng ở trong ngoặc, nên cũng phải đổi dấu." }, { "c": "$9 + 4 - 7$", "vi": "Số 4 đang dương, bước ra ngoài phải thành $-4$." }, { "c": "$9 + 4 + 7$", "vi": "Trước ngoặc là dấu trừ, không được giữ nguyên dấu." }], "goi_y": ["Trong ngoặc có hai số: 4 và 7. Đổi dấu từng số một."], "giai": ["$9 - (4 + 7) = 9 - 4 - 7$"] },
+        { "id": "a2", "dang": "chon", "de": "Bỏ ngoặc: $12 + (-5 + 8)$", "dung": "$12 - 5 + 8$", "bang": "12+(-5+8)", "nhieu": [{ "c": "$12 + 5 - 8$", "vi": "Trước ngoặc là dấu cộng, nên không đổi dấu." }, { "c": "$12 + 5 + 8$", "vi": "$-5$ phải giữ nguyên dấu trừ của nó." }, { "c": "$12 - 5 - 8$", "vi": "Số 8 đang dương, phải giữ nguyên là $+8$." }], "goi_y": ["Nhìn dấu ngay trước ngoặc: cộng hay trừ?"], "giai": ["Trước ngoặc là dấu cộng nên giữ nguyên: $12 + (-5 + 8) = 12 - 5 + 8$"] },
+        { "id": "a3", "dang": "dien", "tham": { "a": "10..30", "b": "2..9", "c": "2..15" }, "voi": ["b != c"], "de": "Tính: ${a} - ({b} - {c})$", "dap": "{a-b+c}", "goi_y": ["Bỏ ngoặc: ${b}$ thành $-{b}$, còn $-{c}$ thành gì?", "${a} - {b} + {c}$"], "giai": ["${a} - ({b} - {c}) = {a} - {b} + {c} = {a-b+c}$"] },
+        { "id": "a4", "dang": "dien", "tham": { "a": "15..60", "b": "2..14" }, "de": "Tính: ${a} - ({a} - {b})$", "dap": "{b}", "goi_y": ["Bỏ ngoặc ra xem có hai số nào triệt tiêu nhau không.", "${a} - {a} + {b}$"], "giai": ["${a} - ({a} - {b}) = {a} - {a} + {b} = {b}$"] },
+        { "id": "a5", "dang": "tim-loi", "de": "Tìm dòng sai", "dong": ["$30 - (12 - 8 + 5)$", "$= 30 - 12 + 8 + 5$", "$= 18 + 8 + 5$", "$= 31$"], "sai": 1, "sua": "$= 30 - 12 + 8 - 5 = 21$", "goi_y": ["Trong ngoặc có ba số. Cả ba đã đổi dấu chưa?"], "giai": ["Số 5 trong ngoặc đang dương, bước ra phải thành $-5$.", "$30 - 12 + 8 - 5 = 21$"] },
+        { "id": "a6", "dang": "ghep", "de": "Ghép với cách viết đã bỏ ngoặc", "cap": [["$10 - (3 - 6)$", "$10 - 3 + 6$"], ["$10 - (3 + 6)$", "$10 - 3 - 6$"], ["$10 + (3 - 6)$", "$10 + 3 - 6$"], ["$10 - (-3 - 6)$", "$10 + 3 + 6$"]], "goi_y": ["Nhìn dấu trước ngoặc, rồi xét từng số bên trong."], "giai": ["$10 - (3 - 6) = 10 - 3 + 6$", "$10 - (3 + 6) = 10 - 3 - 6$", "$10 + (3 - 6) = 10 + 3 - 6$", "$10 - (-3 - 6) = 10 + 3 + 6$"] },
+        { "id": "a7", "dang": "chon", "de": "Nam có 80 nghìn, mua quyển sách giá 45 nghìn, được giảm 10 nghìn. Biểu thức nào tính đúng số tiền còn lại?", "dung": "$80 - (45 - 10)$", "bang": "80-45+10", "nhieu": [{ "c": "$80 - 45 - 10$", "vi": "Được giảm giá mà lại trừ thêm 10 thì Nam bị thiệt." }, { "c": "$80 - (45 + 10)$", "vi": "Giảm giá thì giá phải bớt đi, không phải cộng thêm." }, { "c": "$80 + (45 - 10)$", "vi": "Mua sách thì tiền phải bớt đi." }], "goi_y": ["Giá thật phải trả là bao nhiêu?", "Lấy số tiền đang có trừ đi giá thật."], "giai": ["Giá thật: $45 - 10 = 35$ (nghìn)", "Còn lại: $80 - (45 - 10) = 45$ (nghìn)"] }
+      ]
+    },
+    {
+      "id": "b",
+      "ten": "Tính nhanh nhờ nhóm số",
+      "giang": [
+        { "dang": "chao", "noi": "Chào em! Thầy đố tính nhẩm: chín mươi bảy, cộng bốn mươi sáu, trừ chín mươi bảy. Đừng vội cộng. Em ngắm xem có gì hay không?", "bang": "$97 + 46 - 97$", "cho": 4 },
+        { "dang": "mung", "noi": "Chín mươi bảy vừa bước vào, lại bước ra, coi như chưa có gì. Còn đúng bốn mươi sáu. Chưa tới ba giây!", "bang": "$97 + 46 - 97 = 97 - 97 + 46 = 46$" },
+        { "xoa": true, "noi": "Làm được thế, là nhờ trong một dãy cộng trừ, các số được đổi chỗ cho nhau. Chỉ có một điều kiện: đi đâu cũng mang theo dấu đứng trước mình.", "bang": "Đổi chỗ được, nhưng phải **mang theo dấu đứng trước**" },
+        { "noi": "Giống như em đổi chỗ ngồi trong lớp, thì phải xách cặp của mình theo. Trừ hai mươi, chuyển đi đâu vẫn là trừ hai mươi.", "bang": "$35 - 20 + 65 = 35 + 65 - 20 = 80$" },
+        { "xoa": true, "noi": "Việc tiếp theo là rủ bạn thành nhóm. Thầy tìm hai số cộng lại tròn trăm. Hai mươi tám với bảy mươi hai, vừa khéo.", "bang": "$28 + 15 + 72 = (28 + 72) + 15 = 115$" },
+        { "xoa": true, "noi": "Nhóm các số đang bị trừ thì phải khéo. Trừ mười ba, rồi trừ tám mươi bảy, gộp lại là trừ đi một trăm. Còn một trăm năm mươi.", "bang": "$250 - 13 - 87$\n$= 250 - (13 + 87) = 150$" },
+        { "noi": "Em thấy không, trong ngoặc thành cộng tám mươi bảy. Trước ngoặc là dấu trừ, thì bước ra đổi dấu, mà bước vào cũng đổi dấu.", "bang": "Trước ngoặc là dấu −: **ra hay vào đều đổi dấu**" },
+        { "xoa": true, "noi": "Có bài phải mở ngoặc ra mới thấy bạn quen. Em nhìn này, tính trong ngoặc trước thì khá mệt. Em thử nhẩm bỏ ngoặc xem.", "bang": "$(157 - 64) - (57 - 64)$", "cho": 5 },
+        { "noi": "Bỏ ngoặc ra, trừ sáu mươi tư gặp cộng sáu mươi tư, thế là hết. Còn một trăm năm mươi bảy trừ năm mươi bảy, tròn một trăm.", "bang": "$= 157 - 64 - 57 + 64$\n$= 157 - 57 = 100$" },
+        { "xoa": true, "noi": "Em thử nhé. Ngắm ba giây trước đã, rồi hãy chọn.", "bang": "$~-39 + 84 + 39 = ?$", "chon": ["$84$", "$6$", "$162$"], "dung": 0, "khen": "Tinh mắt quá! Âm ba mươi chín gặp ba mươi chín là hết, còn nguyên tám mươi tư. Chẳng phải đặt bút tính gì.", "khen_lai": "Tám mươi tư, đúng rồi! Em ngắm lại thì thấy ngay hai bạn đối nhau.", "sua": [null, "Em lấy tám mươi tư trừ hai lần ba mươi chín rồi. Nhìn lại dấu xem: một bạn mang dấu trừ, bạn kia thì sao? Em chọn lại xem.", "Em cộng cả hai số ba mươi chín vào rồi. Nhưng bạn đứng đầu có dấu trừ cơ mà. Hai bạn ấy gặp nhau thì còn lại gì? Em chọn lại xem."] },
+        { "xoa": true, "dang": "mung", "noi": "Người tính nhanh không phải vì nhẩm giỏi, mà vì biết ngắm trước khi tính. Em tìm số đối nhau, rồi tìm nhóm tròn chục, tròn trăm. Vào thử tài nào!", "bang": "**Ngắm trước:** có số đối nhau? Có nhóm tròn trăm?" }
+      ],
+      "ghi_nho": ["Trong dãy cộng trừ, số nào đổi chỗ cũng **mang theo dấu đứng trước** nó.", "Tìm **số đối nhau** để triệt tiêu, tìm nhóm **tròn chục, tròn trăm**.", "Đưa vào ngoặc có dấu − đứng trước thì cũng phải đổi dấu."],
+      "cau": [
+        { "id": "b1", "dang": "dien", "tham": { "a": "37..98", "b": "11..69" }, "voi": ["a != b"], "de": "Tính: ${a} + {b} - {a}$", "dap": "{b}", "goi_y": ["Ngắm trước đã: có hai số nào triệt tiêu nhau không?"], "giai": ["${a} + {b} - {a} = {a} - {a} + {b} = {b}$"] },
+        { "id": "b2", "dang": "dien", "tham": { "a": "21..79", "b": "12..49" }, "voi": ["a != 50"], "de": "Tính: ${a} + {b} + {100-a}$", "dap": "{100+b}", "goi_y": ["Hai số nào cộng lại tròn 100?", "${a} + {100-a} = 100$"], "giai": ["$({a} + {100-a}) + {b} = 100 + {b} = {100+b}$"] },
+        { "id": "b3", "dang": "chon", "de": "Muốn tính nhanh $300 - 45 - 55$, nhóm thế nào thì đúng?", "dung": "$300 - (45 + 55)$", "bang": "300-45-55", "nhieu": [{ "c": "$300 - (45 - 55)$", "vi": "Đưa $-55$ vào ngoặc có dấu trừ đứng trước thì phải đổi thành $+55$." }, { "c": "$300 + (45 + 55)$", "vi": "45 và 55 đang bị trừ, không phải được cộng." }, { "c": "$(300 - 45) + 55$", "vi": "Số 55 chuyển đi mà bỏ quên dấu trừ của mình." }], "goi_y": ["Trừ 45 rồi trừ 55 thì tất cả là trừ đi bao nhiêu?"], "giai": ["$300 - 45 - 55 = 300 - (45 + 55) = 200$"] },
+        { "id": "b4", "dang": "sap-xep", "de": "Xếp các bước tính nhanh $(73 - 25) - (73 + 5)$", "buoc": ["$(73 - 25) - (73 + 5)$", "$= 73 - 25 - 73 - 5$", "$= (73 - 73) - (25 + 5)$", "$= -30$"], "goi_y": ["Bỏ ngoặc trước, rồi mới đổi chỗ và nhóm lại."], "giai": ["Bỏ ngoặc, nhóm 73 với $-73$, nhóm hai số bị trừ, rồi tính."] },
+        { "id": "b5", "dang": "tim-loi", "de": "Tìm dòng sai", "dong": ["$64 - 28 + 36$", "$= 64 + 36 + 28$", "$= 100 + 28$", "$= 128$"], "sai": 1, "sua": "$= 64 + 36 - 28 = 72$", "goi_y": ["Số 28 chuyển chỗ có mang theo dấu của mình không?"], "giai": ["28 đang mang dấu trừ nên phải viết $64 + 36 - 28$.", "$100 - 28 = 72$"] },
+        { "id": "b6", "dang": "dien", "tham": { "a": "10..40", "b": "101..199", "c": "5..30" }, "de": "Tính: $({a} + {b}) - ({b} - {c})$", "dap": "{a+c}", "goi_y": ["Bỏ ngoặc: ${a} + {b} - {b} + {c}$", "Hai số nào triệt tiêu nhau?"], "giai": ["$({a} + {b}) - ({b} - {c}) = {a} + {b} - {b} + {c}$", "$= {a} + {c} = {a+c}$"] },
+        { "id": "b7", "dang": "dien", "tham": { "a": "41..99", "b": "20..60", "c": "5..19" }, "de": "Tính: $-{a} + {b} + {a} - {c}$", "dap": "{b-c}", "goi_y": ["$-{a}$ và ${a}$ là hai số đối nhau.", "Còn lại ${b} - {c}$."], "giai": ["$(-{a} + {a}) + {b} - {c} = {b} - {c} = {b-c}$"] }
+      ]
+    }
+  ]
+}

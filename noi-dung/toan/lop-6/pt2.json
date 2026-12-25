@@ -1,0 +1,66 @@
+{
+  "id": "pt2",
+  "ten": "Cộng, trừ số nguyên",
+  "lop": 6,
+  "sgk": "Toán 6, Bài 14",
+  "mo_ta": "Cộng số nguyên giống như kéo co. Trừ thì đổi thành cộng. Nắm hai điều đó là hết sợ dấu trừ.",
+  "y": [
+    {
+      "id": "a",
+      "ten": "Cộng số nguyên",
+      "giang": [
+        { "dang": "chao", "noi": "Chào em! Hôm nay lớp mình chơi kéo co. Đội dương kéo sang phải, có ba bạn. Đội âm kéo sang trái, có năm bạn. Sức ai cũng như ai.", "cot": ["**Đội âm:** 5 bạn", "**Đội dương:** 3 bạn"] },
+        { "noi": "Em đoán xem, sợi dây chạy về phía nào?", "doan": true, "chon": ["Phía đội âm", "Phía đội dương", "Đứng yên"], "dap": ["Đông hơn thì khoẻ hơn, hợp lý đấy. Nhưng thắng được bao nhiêu? Mình xếp từng cặp ra xem.", "Đội dương có ba bạn mà phải chống lại tận năm bạn cơ. Mình xếp từng cặp ra xem nhé.", "Muốn đứng yên thì hai bên phải đông bằng nhau. Mình xếp từng cặp ra xem nhé."] },
+        { "xoa": true, "noi": "Một bạn bên này giữ được một bạn bên kia. Ba cặp giữ nhau, coi như hoà. Còn thừa hai bạn đội âm, nên dây chạy về phía âm.", "bang": "$3 + (-5) = -2$" },
+        { "noi": "Đấy chính là phép cộng số nguyên. Còn cái ngoặc quanh âm năm, chỉ để dấu cộng với dấu trừ khỏi dính vào nhau thôi.", "bang": "Số âm đứng sau dấu phép tính thì **đeo ngoặc**" },
+        { "xoa": true, "noi": "Nhìn trên trục số cũng ra như vậy. Em đứng ở số ba, rồi bước sang trái năm bước. Đếm thử xem, em dừng ở đâu?", "hinh": { "loai": "truc", "tu": -5, "den": 5, "chia": 1, "diem": [{ "x": "3", "nhan": "đứng đây" }] }, "cho": 5 },
+        { "xoa": true, "noi": "Dừng đúng ở âm hai. Vậy cộng số dương là bước sang phải, cộng số âm là bước sang trái.", "hinh": { "loai": "truc", "tu": -5, "den": 5, "chia": 1, "diem": [{ "x": "3", "nhan": "từ đây" }, { "x": "-2", "nhan": "tới đây" }] }, "bang": "$3 + (-5) = -2$" },
+        { "xoa": true, "noi": "Thầy gói lại. Hai số khác dấu, thì lấy phần số to trừ phần số bé, rồi giữ dấu của bên mạnh hơn.", "bang": "**Khác dấu:** lấy số to trừ số bé, giữ dấu của **bên mạnh hơn**" },
+        { "noi": "Còn hai số cùng âm? Bốn bạn kéo sang trái, thêm hai bạn nữa cũng sang trái. Cùng một đội thì cứ gộp sức lại, thành sáu.", "bang": "**Cùng dấu:** cộng phần số, giữ nguyên dấu. $-4 + (-2) = -6$" },
+        { "xoa": true, "noi": "Em xem thầy nghĩ nhé. Âm mười hai cộng bảy. Cùng đội hay khác đội? Khác đội. Ai mạnh hơn? Đội âm. Vậy kết quả chắc chắn mang dấu âm.", "bang": "$-12 + 7$" },
+        { "noi": "Có dấu rồi mới tính số. Mười hai trừ bảy là năm. Vậy được âm năm. Tìm dấu trước, tìm số sau, là khỏi lo nhầm.", "bang": "$= -5$" },
+        { "xoa": true, "noi": "Em thử nhé. Âm chín cộng bốn. Hỏi mình hai câu trước đã: cùng đội không, và ai mạnh hơn?", "bang": "$~-9 + 4 = ?$", "chon": ["$-13$", "$5$", "$-5$"], "dung": 2, "khen": "Kéo đúng phía rồi! Đội âm mạnh hơn, thừa ra năm bạn. Tìm dấu trước, tính số sau, rất chắc tay.", "khen_lai": "Âm năm, đúng rồi! Em đã tự hỏi lại xem dây chạy về phía nào. Cứ hỏi như thế là không nhầm.", "sua": ["Em gộp chín với bốn thành mười ba, tức là coi hai số cùng một đội. Nhưng bốn này kéo về phía nào nhỉ? Em chọn lại xem.", "Phần số năm là đúng rồi. Nhưng chín bạn đội âm, gặp bốn bạn đội dương, thì dây chạy về phía ai? Em chọn lại xem.", null] },
+        { "xoa": true, "noi": "Có một trường hợp rất đẹp. Năm bạn bên này, năm bạn bên kia, dây đứng im. Hai số đối nhau cộng lại luôn bằng không.", "bang": "$5 + (-5) = 0$" },
+        { "dang": "mung", "noi": "Lần tới gặp phép cộng có số âm, em cứ nghĩ tới sợi dây kéo co. Bên nào mạnh hơn, thừa ra bao nhiêu, thế thôi. Vào bài nào em!", "bang": "**Cùng đội thì gộp, khác đội thì bù trừ**" }
+      ],
+      "ghi_nho": ["**Cùng dấu:** cộng phần số, giữ nguyên dấu.", "**Khác dấu:** lấy phần số to trừ phần số bé, giữ dấu của bên mạnh hơn.", "Hai số đối nhau cộng lại bằng 0."],
+      "cau": [
+        { "id": "a1", "dang": "dien", "tham": { "a": "2..15", "b": "2..15" }, "de": "Tính: $-{a} + (-{b})$", "dap": "{-a-b}", "goi_y": ["Hai số cùng âm, tức là cùng một đội.", "Gộp lại: ${a} + {b} = {a+b}$, rồi giữ dấu trừ."], "giai": ["$-{a} + (-{b}) = -({a} + {b}) = {-a-b}$"] },
+        { "id": "a2", "dang": "dien", "tham": { "a": "8..20", "b": "2..12" }, "voi": ["a > b"], "de": "Tính: $-{a} + {b}$", "dap": "{b-a}", "goi_y": ["Khác dấu. Đội âm có {a}, đội dương có {b}. Bên nào mạnh hơn?", "Thừa ra ${a} - {b} = {a-b}$ bạn."], "giai": ["Đội âm mạnh hơn nên kết quả mang dấu âm.", "$-{a} + {b} = -({a} - {b}) = {b-a}$"] },
+        { "id": "a3", "dang": "chon", "de": "Tính: $15 + (-20)$", "dung": "$-5$", "bang": "15+(-20)", "nhieu": [{ "c": "$5$", "vi": "Đội âm có 20, mạnh hơn, nên kết quả phải mang dấu âm." }, { "c": "$-35$", "vi": "Em đã gộp 15 với 20. Chỉ gộp khi hai số cùng dấu." }, { "c": "$35$", "vi": "$-20$ là số âm, nó kéo về phía ngược lại." }], "goi_y": ["Hai số khác dấu. Bên nào mạnh hơn?"], "giai": ["$15 + (-20) = -(20 - 15) = -5$"] },
+        { "id": "a4", "dang": "ghep", "de": "Ghép phép tính với kết quả", "cap": [["$-6 + 9$", "$3$"], ["$6 + (-9)$", "$-3$"], ["$-6 + (-9)$", "$-15$"], ["$-9 + 9$", "$0$"]], "goi_y": ["Mỗi ô hỏi hai câu: cùng dấu hay khác dấu? Bên nào mạnh hơn?"], "giai": ["$-6 + 9 = 3$", "$6 + (-9) = -3$", "$-6 + (-9) = -15$", "$-9 + 9 = 0$"] },
+        { "id": "a5", "dang": "tim-loi", "de": "Tìm dòng sai", "dong": ["$-8 + 5 + (-2)$", "$= -13 + (-2)$", "$= -15$"], "sai": 1, "sua": "$= -3 + (-2) = -5$", "goi_y": ["$-8$ và $5$ cùng dấu hay khác dấu?"], "giai": ["$-8$ và $5$ khác dấu nên phải bù trừ: $-8 + 5 = -3$", "Rồi $-3 + (-2) = -5$"] },
+        { "id": "a6", "dang": "dien", "tham": { "a": "14..18", "b": "3..9" }, "de": "Ngăn đá đang ở $-{a}$ độ. Mất điện nên nhiệt độ tăng thêm {b} độ. Bây giờ là bao nhiêu độ?", "dap": "{b-a}", "don_vi": "độ", "goi_y": ["Tăng thêm {b} độ là cộng ${b}$.", "Tính $-{a} + {b}$. Bên âm vẫn mạnh hơn."], "giai": ["$-{a} + {b} = {b-a}$"] },
+        { "id": "a7", "dang": "dien", "tham": { "a": "2..9", "b": "3..12" }, "voi": ["a != b"], "de": "Điền số vào ô trống: $~{a} + ? = {a-b}$", "dap": "{-b}", "goi_y": ["Từ ${a}$ đến ${a-b}$ là bước sang trái hay sang phải?", "Sang trái {b} bước, tức là cộng một số âm."], "giai": ["Sang trái {b} bước là cộng ${-b}$.", "Thử lại: ${a} + (-{b}) = {a-b}$"] }
+      ]
+    },
+    {
+      "id": "b",
+      "ten": "Trừ là cộng số đối",
+      "giang": [
+        { "dang": "chao", "noi": "Chào em! Trong trò đố vui, mỗi câu sai bị gắn một thẻ phạt âm hai điểm. Hà đang có mười điểm. Bỗng trọng tài bảo: thẻ này gắn nhầm, gỡ ra.", "bang": "Đang có $10$ điểm. Gỡ một thẻ $-2$ điểm" },
+        { "noi": "Theo em, gỡ thẻ phạt ra thì điểm của Hà thế nào?", "doan": true, "chon": ["Tăng lên", "Giảm đi", "Giữ nguyên"], "dap": ["Phải tăng chứ, vì hết bị phạt rồi. Giờ xem viết thành phép tính thì trông ra sao nhé.", "Gỡ là bớt đi, nên dễ nghĩ là giảm. Nhưng cái bị bớt đi lại là thẻ phạt cơ mà. Mình viết ra xem nhé.", "Thẻ ấy đang làm Hà mất hai điểm đấy. Gỡ nó đi thì phải khác chứ. Mình viết ra xem nhé."] },
+        { "xoa": true, "noi": "Gỡ ra là trừ đi. Gỡ thẻ âm hai, điểm lại tăng hai. Vậy mười trừ âm hai, cũng là mười cộng hai, bằng mười hai.", "bang": "$10 - (-2) = 10 + 2 = 12$" },
+        { "xoa": true, "noi": "Em chưa tin hẳn cũng được. Mình thử đường khác. Nhìn ba dòng này, số bị lấy đi cứ bé dần. Còn kết quả thì sao?", "bang": "$5 - 2 = 3$\n$5 - 1 = 4$\n$5 - 0 = 5$", "cho": 4 },
+        { "dang": "mung", "noi": "Mỗi dòng tăng thêm một. Vậy lấy đi âm một thì phải ra sáu, lấy đi âm hai thì ra bảy. Hai đường khác nhau, mà tới cùng một chỗ!", "bang": "$5 - (-1) = 6$\n$5 - (-2) = 7$" },
+        { "xoa": true, "noi": "Quy tắc chỉ có một câu: trừ một số, là cộng với số đối của nó. Phép trừ biến thành phép cộng. Mà phép cộng thì em biết kéo co rồi.", "bang": "**Trừ** một số = **cộng số đối** của nó" },
+        { "xoa": true, "noi": "Trừ số dương cũng theo câu ấy. Ba trừ tám, là ba cộng âm tám. Ba bạn gặp tám bạn, đội âm thừa năm bạn.", "bang": "$3 - 8 = 3 + (-8) = -5$" },
+        { "xoa": true, "noi": "Âm bốn trừ sáu thì sao? Đổi thành âm bốn cộng âm sáu. Cùng đội âm, gộp lại thành âm mười. Nhiều bạn vội lấy sáu trừ bốn, thế là sai.", "bang": "$-4 - 6 = -4 + (-6) = -10$" },
+        { "xoa": true, "noi": "Em để ý nhé, dấu trừ có hai nghề. Đứng giữa hai số, nó là phép trừ. Đứng sát ngay trước một số, nó là dấu âm. Nhận đúng nghề rồi hãy làm.", "bang": "$5 - (-3)$: dấu đầu là **phép trừ**, dấu sau là **dấu âm**" },
+        { "xoa": true, "noi": "Em thử nhé. Âm hai trừ âm bảy. Đổi sang phép cộng trước đã, rồi hãy kéo co.", "bang": "$~-2 - (-7) = ?$", "chon": ["$-9$", "$5$", "$-5$"], "dung": 1, "khen": "Chính xác! Em đổi thành âm hai cộng bảy, đội dương thắng năm bạn. Đổi trước rồi tính, đúng cách rồi đấy.", "khen_lai": "Năm, đúng rồi! Trừ âm bảy thành cộng bảy, tới đó là mọi thứ sáng ra ngay.", "sua": ["Hình như em gộp hai với bảy. Nhưng trừ âm bảy thì đổi thành cộng mấy? Viết lại phép cộng đã, rồi em chọn lại xem.", null, "Phần số năm đúng rồi. Giờ em viết lại thành phép cộng xem: âm hai cộng bảy. Đội nào mạnh hơn? Em chọn lại xem."] },
+        { "noi": "Thầy có cách tự chấm. Lấy kết quả cộng với số vừa trừ, phải quay về số ban đầu. Năm cộng âm bảy là âm hai. Khớp!", "bang": "Thử lại: $5 + (-7) = -2$" },
+        { "xoa": true, "dang": "mung", "noi": "Vậy là từ nay em chỉ cần giỏi một phép thôi, là phép cộng. Gặp phép trừ nào, đổi nó thành cộng số đối. Vào luyện cho quen nhé!", "bang": "Gặp phép trừ: **đổi thành cộng số đối**" }
+      ],
+      "ghi_nho": ["Trừ một số là **cộng với số đối** của nó: $3 - 8 = 3 + (-8)$.", "Trừ số âm thành cộng: $5 - (-3) = 5 + 3$.", "Tự chấm: kết quả cộng với số trừ phải ra số ban đầu."],
+      "cau": [
+        { "id": "b1", "dang": "dien", "tham": { "a": "1..12", "b": "5..20" }, "voi": ["a < b"], "de": "Tính: ${a} - {b}$", "dap": "{a-b}", "goi_y": ["Đổi thành phép cộng: ${a} + (-{b})$", "Đội âm mạnh hơn, thừa ${b} - {a} = {b-a}$."], "giai": ["${a} - {b} = {a} + (-{b}) = {a-b}$"] },
+        { "id": "b2", "dang": "dien", "tham": { "a": "1..15", "b": "2..15" }, "de": "Tính: ${a} - (-{b})$", "dap": "{a+b}", "goi_y": ["Trừ số âm giống như gỡ thẻ phạt: điểm tăng hay giảm?", "Đổi thành ${a} + {b}$"], "giai": ["${a} - (-{b}) = {a} + {b} = {a+b}$"] },
+        { "id": "b3", "dang": "chon", "de": "Đổi $-7 - 4$ thành phép cộng thì được", "dung": "$-7 + (-4)$", "bang": "-7-4", "nhieu": [{ "c": "$-7 + 4$", "vi": "Trừ 4 phải đổi thành cộng **số đối** của 4." }, { "c": "$7 + (-4)$", "vi": "Số đứng đầu là $-7$, phải giữ nguyên." }, { "c": "$7 + 4$", "vi": "Số đứng đầu giữ nguyên, chỉ đổi số bị lấy đi." }], "goi_y": ["Số đứng đầu giữ nguyên. Dấu trừ thành dấu cộng, còn 4 thành số đối của nó."], "giai": ["$-7 - 4 = -7 + (-4) = -11$"] },
+        { "id": "b4", "dang": "dien", "tham": { "a": "2..15", "b": "2..15" }, "de": "Tính: $-{a} - {b}$", "dap": "{-a-b}", "goi_y": ["Đổi thành $-{a} + (-{b})$", "Cùng đội âm nên gộp lại."], "giai": ["$-{a} - {b} = -{a} + (-{b}) = {-a-b}$"] },
+        { "id": "b5", "dang": "tim-loi", "de": "Tìm dòng sai", "dong": ["$6 - (-4) - 3$", "$= 6 - 4 - 3$", "$= 2 - 3$", "$= -1$"], "sai": 1, "sua": "$= 6 + 4 - 3 = 7$", "goi_y": ["Trừ đi $-4$ thì đổi thành cộng mấy?"], "giai": ["$6 - (-4) = 6 + 4$, không phải $6 - 4$.", "$6 + 4 - 3 = 7$"] },
+        { "id": "b6", "dang": "dien", "tham": { "a": "6..15", "b": "1..5" }, "de": "Trên núi, buổi trưa ${a}$ độ, nửa đêm $-{b}$ độ. Buổi trưa ấm hơn nửa đêm bao nhiêu độ?", "dap": "{a+b}", "don_vi": "độ", "goi_y": ["Hơn bao nhiêu thì làm phép trừ: ${a} - (-{b})$"], "giai": ["${a} - (-{b}) = {a} + {b} = {a+b}$"] },
+        { "id": "b7", "dang": "sap-xep", "de": "Xếp các bước tính $-5 - (-8) + 2$", "buoc": ["$-5 - (-8) + 2$", "$= -5 + 8 + 2$", "$= 3 + 2$", "$= 5$"], "goi_y": ["Việc đầu tiên: đổi phép trừ thành phép cộng.", "Sau đó tính từ trái sang phải."], "giai": ["Trừ $-8$ thành cộng 8, rồi tính lần lượt từ trái sang phải."] }
+      ]
+    }
+  ]
+}

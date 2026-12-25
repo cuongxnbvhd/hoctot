@@ -14,7 +14,7 @@ Cài lên iPad, làm một lần:
 
 1. Bật Wi-Fi, mở địa chỉ của app bằng **Safari** (không dùng Chrome).
 2. Chạm nút **Chia sẻ**, chọn **Thêm vào MH chính**, rồi **Thêm**.
-3. Mở app từ biểu tượng Học Tốt khi còn mạng, để yên tới khi hiện dòng **Đã tải đủ bài. Giờ tắt mạng vẫn học được.** Lần đầu tải khoảng 17 MB, nhanh hay chậm tuỳ Wi-Fi.
+3. Mở app từ biểu tượng Học Tốt khi còn mạng, để yên tới khi hiện dòng **Đã tải đủ bài. Giờ tắt mạng vẫn học được.** Lần đầu tải khoảng 32 MB, nhanh hay chậm tuỳ Wi-Fi.
 4. Tắt Wi-Fi, mở lại app, vào nghe thử một bài. Có tiếng là đã xong. Bật lại Wi-Fi.
 5. Gõ tên của cháu ở màn hình đầu. Tên và kết quả học chỉ nằm trong iPad này.
 
@@ -128,7 +128,15 @@ Cách nhanh nhất để viết câu mới là chép một câu cùng dạng r�
 | `ghep` ghép cặp | `cap`: `[["trái", "phải"], ...]` |
 | `tim-loi` bắt lỗi | `dong`: các dòng bài giải. `sai`: dòng sai, **đếm từ 0**. `sua`: viết lại cho đúng. `khong_kiem`: tắt soát khi các dòng không phải chuỗi bằng nhau |
 
-Máy tự tính được đáp số của câu `dien` khi đề có dạng `$~... = ?$`, hoặc cả đề là một trong các mẫu `Tính: $...$`, `Rút gọn về tối giản: $...$`, `Tính rồi rút gọn: $...$`, `Rút gọn rồi tính: $...$`. Đề kiểu khác thì phải tự làm lại. Gõ `node cong-cu/kiem-tra.js ps7` để xem trong chặng ps7 câu nào máy không soát được.
+Máy tự tính được đáp số của câu `dien` khi đề có dạng `$~... = ?$`, hoặc cả đề là một trong các mẫu `Tính: $...$`, `Rút gọn về tối giản: $...$`, `Tính rồi rút gọn: $...$`, `Rút gọn rồi tính: $...$`. Máy cũng tự giải được **phương trình bậc nhất** và tính được **giá trị biểu thức**:
+
+- Đề có `Tìm $x$ biết $~2x + 3 = 11$` hoặc `Giải phương trình $~...$`: máy giải rồi so với đáp số, và báo nếu một đáp án nhiễu cũng là nghiệm.
+- Đề có `Tính giá trị của $...$ khi $~x = -2$`: máy thay số rồi so.
+- `sap-xep` và `tim-loi` gồm các dòng phương trình: mọi dòng đúng phải cùng nghiệm, dòng sai phải ra nghiệm khác.
+- Bài lời văn thì ghi thêm `"pt"`: phương trình của bài, không có `$` hay `~`, ví dụ `"pt": "2x + 4*(36-x) = 100"`. Đề hỏi thứ khác với x thì thêm `"hoi"`, ví dụ `"hoi": "36-x"`. Máy giải giúp, nhưng phương trình có dịch đúng lời văn hay không thì vẫn phải tự đọc.
+- `"nghiem": "3"`: nghiệm mà đáp án đúng phải có, dùng khi đáp án là một phương trình.
+
+Đề kiểu khác thì phải tự làm lại. Gõ `node cong-cu/kiem-tra.js ps7` để xem trong chặng ps7 câu nào máy không soát được.
 
 Câu có `"tham"` tự đổi số mỗi lần làm. `"tham": { "a": "1..5", "b": "3|5|7" }` thì `{a}` là một số từ 1 đến 5, `{b}` là một trong ba số. Trong ngoặc nhọn tính được luôn: `{a*b}`, `{-a}`. `"voi": ["a < b", "ucln(a;b) = 1"]` là điều kiện của số. Số có thể âm thì viết `({a})` khi đứng sau dấu phép tính. Đơn vị ngay sau công thức thì nối bằng dấu cách không ngắt `\u00a0` để khỏi rớt dòng.
 
@@ -150,7 +158,7 @@ Câu có `"tham"` tự đổi số mỗi lần làm. `"tham": { "a": "1..5", "b"
 | `"xoa": true` | xoá bảng trước khi viết |
 | `"cot": ["$3/5$", "$(x + 1)/(x - 2)$"]` | hai cột cạnh nhau để so sánh; dòng sau viết `$= ...$` thì nối tiếp cột đó |
 | `"hinh": {"loai": "thanh", "ds": [{"tu": 3, "mau": 4, "nhan": "$3/4$"}]}` | thanh chia phần, tô màu 3 trong 4 phần |
-| `"hinh": {"loai": "truc", "tu": -4, "den": 4, "chia": 1, "diem": [{"x": "-3", "nhan": "$-3$"}]}` | trục số từ −4 đến 4; `chia` là số vạch trong một đơn vị |
+| `"hinh": {"loai": "truc", "tu": -4, "den": 4, "chia": 1, "diem": [{"x": "-3", "nhan": "$-3$"}]}` | trục số từ −4 đến 4; `chia` là số vạch trong một đơn vị. `nhan` nên ngắn, một hai từ, vì nó nằm trên một dòng |
 | `"cho": 4` | nói xong thì im lặng 4 giây cho em nghĩ, có nút "Em nghĩ xong rồi" |
 | `"dang": "mung"` | dáng của chú sao la: `chao`, `noi`, `nghi`, `mung`, `dong-vien`, `leo` |
 | `"chon"`, `"doan": true`, `"dap"` | đoán thử, không chấm; mỗi lựa chọn một câu đáp lại |

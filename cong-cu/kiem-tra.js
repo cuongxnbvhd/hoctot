@@ -2,27 +2,62 @@
 // - Mọi đẳng thức $A = B$ được thử với nhiều số ngẫu nhiên (trừ công thức có dấu ~ ở đầu).
 // - Câu chọn có "bang": đáp án đúng phải bằng biểu thức đó, các đáp án nhiễu phải khác.
 // - Câu có "tham" được tạo thử 150 lần.
+// - Phương trình (viết có dấu ~) được giải ra nghiệm: đáp số phải là nghiệm, đáp án nhiễu thì không; các dòng của
+//   một bài giải phải cùng nghiệm, trừ dòng ghi là sai. Bài lời văn thì ghi thêm "pt" (xem HUONG-DAN.md mục 8).
 // Ghi thêm mã chặng ("node cong-cu/kiem-tra.js pt1") thì in cả danh sách những chỗ máy KHÔNG soát được, phải tự làm lại bằng tay.
 import { readFileSync, existsSync } from 'node:fs';
 import { dirname, join } from 'node:path';
 import { fileURLToPath } from 'node:url';
-import { doc, luonBang, tinh, veCongThuc } from '../app/cong-thuc.js';
+import { bang, cacBien, doc, luonBang, ps, raChuoi, tinh, veCongThuc } from '../app/cong-thuc.js';
 import { taoCau, noiDung, congThucTrong, loiCua } from '../app/tao-cau.js';
 
 const goc = join(dirname(fileURLToPath(import.meta.url)), '..');
 const nd = (f) => join(goc, 'noi-dung', f);
+const GIA_TRI = /^Tính giá trị của \$([^$~=]+)\$ (?:khi|tại) \$~[a-z] = [^$=]+\$$/;
 const DANG = ['chon', 'dien', 'sap-xep', 'ghep', 'tim-loi'];
 const DE_TINH = /^(?:Tính|Rút gọn về tối giản|Tính rồi rút gọn|Rút gọn rồi tính): \$([^$~]+)\$$/;
 const TINH_DUOC = new RegExp(DE_TINH.source + '|\\$~[^$]*\\?[^$]*\\$');      // đề viết kiểu này thì máy tự tính được đáp số
+const TIM_X = /[Tt]ìm \$x\$|[Gg]iải phương trình|nghiệm của phương trình/;      // đề hỏi nghiệm của phương trình ghi trong đề
+const TAI = /(?:khi|tại) \$~([a-z]) = ([^$=]+)\$/;                              // "... khi $~x = -2$": thay số vào rồi tính
 const HINH = ['thanh', 'truc'];
 // Các trường được dùng ở mỗi chỗ; gõ sai tên trường thì app lặng lẽ bỏ qua, nên phải bắt ở đây
 const TRUONG = {
   chang: ['id', 'ten', 'lop', 'sgk', 'mo_ta', 'y'], y: ['id', 'ten', 'giang', 'ghi_nho', 'cau'],
-  nhip: ['noi', 'bang', 'cot', 'hinh', 'xoa', 'dang', 'cho', 'chon', 'doan', 'dap', 'dung', 'khen', 'khen_lai', 'sua', 'toi_gian', 'tieng', 'tieng_dap', 'tieng_khen', 'tieng_khen_lai', 'tieng_sua'],
-  cau: ['id', 'dang', 'de', 'hinh', 'goi_y', 'giai', 'tham', 'voi'],
+  nhip: ['noi', 'bang', 'cot', 'hinh', 'xoa', 'dang', 'cho', 'nghiem', 'chon', 'doan', 'dap', 'dung', 'khen', 'khen_lai', 'sua', 'toi_gian', 'tieng', 'tieng_dap', 'tieng_khen', 'tieng_khen_lai', 'tieng_sua'],
+  cau: ['id', 'dang', 'de', 'hinh', 'goi_y', 'giai', 'tham', 'voi', 'pt', 'hoi', 'nghiem'],
   chon: ['dung', 'nhieu', 'bang'], dien: ['dap', 'kieu', 'toi_gian', 'truoc', 'don_vi'], 'sap-xep': ['buoc'], ghep: ['cap'], 'tim-loi': ['dong', 'sai', 'sua', 'khong_kiem'],
 };
 const THAY = ['chao', 'noi', 'nghi', 'mung', 'dong-vien', 'leo'];
+
+// Mọi phương trình một ẩn viết sau dấu ~ trong một chuỗi, kèm nghiệm: [{ p, an, ng }].
+// ng là số (đã ra chuỗi), 'vô nghiệm' hoặc 'mọi số'. Không phải bậc nhất, có ô trống, có hai ẩn thì bỏ qua.
+export function phuongTrinh(s, loi = () => {}) {
+  const kq = [];
+  ('' + s).split('$').forEach((p, i) => { if (i % 2 && /^\s*~/.test(p)) p.split('=>').forEach((q) => { const g = giaiPT(q, loi); if (g) kq.push(g); }); });
+  return kq;
+}
+function giaiPT(p, loi) {
+  if (/[?'<>]|!=/.test(p)) return null;
+  const n = doc(p);
+  if (n.k !== 'qh' || n.dau.some((d) => d !== '=') || n.ve[0] === null) return null;
+  const an = [...cacBien(n)], hieu = (a, b, x) => { const bien = { [an[0]]: ps(x) }, u = tinh(a, bien), v = tinh(b, bien); return ps(u.t * v.m - v.t * u.m, u.m * v.m); };
+  if (an.length !== 1) return null;
+  let ng = null;
+  for (let k = 1; k < n.ve.length; k++) {
+    const [a, b] = [n.ve[k - 1], n.ve[k]];
+    if (!cacBien(a).size && !cacBien(b).size) { if (!luonBang(a, b)) loi(`tính sai: ${p}`); continue; }
+    let f;
+    try { f = [1, 2, 3, 4].map((x) => hieu(a, b, x)); } catch (e) { return null; }
+    const tru = (u, v) => ps(u.t * v.m - v.t * u.m, u.m * v.m), h = tru(f[1], f[0]);
+    if (!bang(tru(f[2], f[1]), h) || !bang(tru(f[3], f[2]), h)) return null;       // không phải bậc nhất
+    // f(1) + h (x - 1) = 0
+    const g = h.t === 0n ? (f[0].t === 0n ? 'mọi số' : 'vô nghiệm') : raChuoi(ps(h.t * f[0].m - f[0].t * h.m, h.t * f[0].m));
+    if (ng !== null && ng !== 'mọi số' && g !== 'mọi số' && g !== ng) loi(`các vế không khớp nhau: ${p}`);
+    if (ng === null || ng === 'mọi số') ng = g;
+  }
+  return { p: p.trim(), an: an[0], ng };
+}
+const giaTri = (s) => { const c = congThucTrong(s) || (/^-?\d+$/.test(s) ? s : null); if (!c || /[=<>?~]/.test(c)) return null; const n = doc(c); return cacBien(n).size ? null : raChuoi(tinh(n)); };
 
 export function soat() {
   const loi = new Set(), xem = [];      // xem: chỗ máy không soát được
@@ -46,7 +81,7 @@ export function soat() {
       if (veCongThuc(p).includes('ct-loi')) loi.add(`${noi}: không vẽ được "${p}"`);
       if (/^\s*~/.test(p) || p.includes('?') || p.includes("'")) return;
       if (n.k !== 'qh') { cuoi = n; return; }
-      const ve = n.ve[0] === null ? [truoc, ...n.ve.slice(1)] : n.ve;
+      const ve = n.ve[0] === null ? [cuoi || truoc, ...n.ve.slice(1)] : n.ve;
       n.dau.forEach((d, k) => {
         if (!ve[k] || !ve[k + 1]) return;
         try {
@@ -70,7 +105,51 @@ export function soat() {
     if (h.loai === 'truc' && !(Number.isFinite(h.tu) && h.den > h.tu && h.chia >= 1 && Array.isArray(h.diem))) loi.add(`${noi}: trục số phải có đủ tu, den, chia, diem`);
   };
 
+  const ptTrong = (s, noi) => phuongTrinh(s, (t) => loi.add(`${noi}: ${t}`));
+  // Soát nghiệm. Trả về true nếu máy đã soát được đáp án của câu.
+  function soatNghiem(c, noi) {
+    const trongDe = ptTrong(c.de, noi + ' đề').filter((x) => !/^~?\s*[a-z]\s*=\s*\S+$/.test(x.p) || TIM_X.test(c.de)), hoi = TIM_X.test(c.de);
+    (c.goi_y || []).forEach((s) => ptTrong(s, noi));
+    // Hai phương trình trong cùng một dòng lời giải ("$~2x = 8$ thì $~x = 4$") phải cùng nghiệm
+    (c.giai || []).forEach((s) => ptTrong(s, noi).forEach((x, i, ds) => { if (i && x.an === ds[0].an && x.ng !== ds[0].ng) loi.add(`${noi} lời giải: "${ds[0].p}" có nghiệm ${ds[0].ng} mà "${x.p}" có nghiệm ${x.ng}`); }));
+    let goc = c.pt ? ptTrong('$~' + c.pt + '$', noi + ' pt')[0] : trongDe.length === 1 ? trongDe[0] : null, xong = false;
+    if (c.pt && !goc) { loi.add(`${noi}: "pt" không phải phương trình bậc nhất một ẩn: ${c.pt}`); return false; }
+    if (goc && !c.pt && !hoi && c.dang !== 'chon') goc = null;
+    // Lời giải của câu tìm nghiệm: dòng nào cũng phải cùng nghiệm
+    const cungNghiem = (ds, ng, an, ten) => ds.forEach((s) => ptTrong(s, noi).forEach((x) => { if (x.an === an && x.ng !== ng) loi.add(`${noi} ${ten}: nghiệm là ${x.ng}, đáng lẽ ${ng}: ${x.p}`); }));
+    if (c.dang === 'dien' && goc) {
+      let dung = goc.ng;
+      if (c.hoi) dung = /\d/.test(goc.ng) ? raChuoi(tinh(c.hoi, { [goc.an]: tinh(goc.ng) })) : null;
+      if (raChuoi(tinh(c.dap)) !== dung) loi.add(`${noi}: đáp số ${c.dap} khác nghiệm ${dung} của ${goc.p}`);
+      cungNghiem(c.goi_y || [], goc.ng, goc.an, 'gợi ý'); cungNghiem(c.giai, goc.ng, goc.an, 'lời giải'); xong = true;
+    } else if (c.dang === 'chon') {
+      const ds = [c.dung, ...c.nhieu.map(noiDung)], can = c.nghiem ? raChuoi(tinh(c.nghiem)) : goc && goc.ng;
+      const g = ds.map((s) => { const q = ptTrong(s, noi + ' lựa chọn'); return q.length === 1 ? q[0].ng : hoi || c.pt ? giaTri(s) : null; });
+      if (can !== null && can !== undefined && can !== false && g[0] !== null) {
+        g.forEach((v, i) => { if (v === null) { if (i) xem.push([noi.split('/')[0], `${noi}: lựa chọn "${ds[i]}" máy không thử vào phương trình được`]); } else if ((v === can) !== (i === 0)) loi.add(`${noi}: lựa chọn "${ds[i]}" ${i ? 'cũng đúng nghiệm ' + can : `có nghiệm ${v}, đáng lẽ ${can}`}`); });
+        cungNghiem(c.giai, can, goc ? goc.an : 'x', 'lời giải'); xong = true;
+      }
+    } else if (c.dang === 'sap-xep') {
+      const ds = c.buoc.flatMap((s) => ptTrong(s, noi + ' bước'));
+      ds.forEach((x) => { if (x.an === ds[0].an && x.ng !== ds[0].ng) loi.add(`${noi}: các bước không cùng nghiệm: ${ds[0].p} (${ds[0].ng}) và ${x.p} (${x.ng})`); });
+    } else if (c.dang === 'ghep') {
+      const g = c.cap.map(([a, b]) => [ptTrong(a, noi)[0], ptTrong(b, noi)[0]]);
+      if (g.every((x) => x[0] && x[1])) { g.forEach((x, i) => g.forEach((z, j) => { if ((x[0].ng === z[1].ng) !== (i === j)) loi.add(`${noi}: ${c.cap[i][0]} và ${c.cap[j][1]} ${i === j ? 'KHÔNG cùng nghiệm' : 'cũng ghép được'}`); })); xong = true; }
+    } else if (c.dang === 'tim-loi') {
+      const ds = c.dong.map((s) => ptTrong(s, noi + ' dòng')[0]);
+      if (ds.every(Boolean)) {
+        const sua = ptTrong(c.sua, noi + ' sửa');
+        ds.forEach((x, i) => { if (i && (x.ng === ds[i - 1].ng) === (i === c.sai)) loi.add(`${noi}: dòng ${i + 1} ${i === c.sai ? 'ghi là sai nhưng vẫn đúng nghiệm' : 'cũng sai nghiệm'}: ${c.dong[i]}`); });
+        if (!sua.length) loi.add(`${noi}: câu sửa chưa có phương trình nào`);
+        sua.forEach((x) => { if (x.ng !== ds[0].ng) loi.add(`${noi}: câu sửa có nghiệm ${x.ng}, đáng lẽ ${ds[0].ng}`); });
+        cungNghiem(c.giai, ds[0].ng, ds[0].an, 'lời giải'); xong = true;
+      }
+    }
+    return xong;
+  }
+
   function motCau(c, noi) {
+    const laPT = soatNghiem(c, noi), tai = TAI.exec(c.de), taiSo = tai && { [tai[1]]: tinh(tai[2]) };
     chuoi(c.de, noi + ' đề'); hinh(c.hinh, noi);
     day(c.goi_y, noi + ' gợi ý'); day(c.giai, noi + ' lời giải');
     if (!c.giai || !c.giai.length) loi.add(`${noi}: thiếu lời giải`);
@@ -87,18 +166,20 @@ export function soat() {
       if (m) { const thu = m[1].replace('?', `(${c.dap})`); const n = doc(thu); if (n.k === 'qh' && n.dau[0] === '=' && !luonBang(n.ve[0], n.ve[1])) loi.add(`${noi}: điền ${c.dap} vào thì sai: ${m[1]}`); }
       const t = DE_TINH.exec(c.de);
       if (t && !luonBang(t[1], c.dap)) loi.add(`${noi}: đáp số ${c.dap} khác kết quả của ${t[1]}`);
+      const gt = GIA_TRI.exec(c.de);
+      if (gt && !bang(tinh(gt[1], taiSo), g)) loi.add(`${noi}: đáp số ${c.dap} khác giá trị của ${gt[1]}`);
     } else if (c.dang === 'sap-xep') {
       day(c.buoc, noi + ' bước');
       if (new Set(c.buoc).size < c.buoc.length) loi.add(`${noi}: có hai bước giống nhau`);
     } else if (c.dang === 'ghep') {
-      c.cap.forEach(([a, b], i) => c.cap.forEach(([, b2], j) => {
+      if (!laPT) c.cap.forEach(([a, b], i) => c.cap.forEach(([, b2], j) => {
         const x = congThucTrong(a), y = congThucTrong(b2);
-        if (x && y && luonBang(x, y) !== (i === j)) loi.add(`${noi}: ${a} và ${b2} ${i === j ? 'KHÔNG bằng nhau' : 'cũng ghép được'}`);
+        if (x && y && (taiSo ? bang(tinh(x, taiSo), tinh(y, taiSo)) : luonBang(x, y)) !== (i === j)) loi.add(`${noi}: ${a} và ${b2} ${i === j ? 'KHÔNG bằng nhau' : 'cũng ghép được'}`);
       }));
     } else if (c.dang === 'tim-loi') {
       c.dong.forEach((d) => { const m = congThucTrong(d); if (m) doc(m); });
       chuoi(c.sua, noi + ' sửa', congThucTrong(c.dong[c.sai - 1]) && doc(congThucTrong(c.dong[c.sai - 1]).replace(/^=\s*/, '')));
-      if (!c.khong_kiem) for (let i = 1; i < c.dong.length; i++) {
+      if (!c.khong_kiem && !laPT) for (let i = 1; i < c.dong.length; i++) {
         const [a, b] = [c.dong[i - 1], c.dong[i]].map((d) => congThucTrong(d).replace(/^\s*=\s*/, ''));
         if (luonBang(a, b) === (i === c.sai)) loi.add(`${noi}: dòng ${i + 1} ${i === c.sai ? 'ghi là sai nhưng lại đúng' : 'cũng sai'}: ${c.dong[i]}`);
       }
@@ -151,6 +232,11 @@ export function soat() {
               const de = /^\$~(.+?)\s*=\s*(\?|\?\/\d+)\$$/.exec(n.bang || '');
               // "toi_gian": chỉ nhận phân số đã gọn hết cỡ, nên lựa chọn bằng giá trị mà còn rút gọn được thì vẫn tính là chưa đúng
               const ucln = (a, b) => (b ? ucln(b, a % b) : Math.abs(a)), gon = (x) => { const m = /(-?\d+)\/(\d+)/.exec(x); return !m || ucln(+m[1], +m[2]) === 1; };
+              // Lựa chọn là phương trình (kể cả "x = 5"): chỉ lựa chọn đúng cùng nghiệm với phương trình trên bảng, hoặc với "nghiem"
+              const tren = ptTrong(n.bang || '', o), lc = n.chon.map((x) => ptTrong(x, o)[0]), can = n.nghiem || (tren.length === 1 ? tren[0].ng : null);
+              if (can && lc.every(Boolean)) lc.forEach((x, k) => { if ((x.ng === can) !== (k === n.dung)) loi.add(`${o}: lựa chọn "${n.chon[k]}" có nghiệm ${x.ng}, nghiệm cần có là ${can}`); });
+              else if (lc.some(Boolean)) xem.push([f.id, `${o}: lựa chọn là phương trình nhưng máy không biết nghiệm nào đúng`]);
+              else if (!de) xem.push([f.id, `${o}: câu hỏi giữa giờ, máy không biết lựa chọn nào đúng`]);
               if (de) n.chon.forEach((x, k) => { const g = de[2].replace('?', `(${congThucTrong(x) || x})`); if ((luonBang(de[1], g) && !(n.toi_gian && !gon(x))) !== (k === n.dung)) loi.add(`${o}: lựa chọn "${x}" ${k === n.dung ? 'KHÔNG đúng' : 'cũng đúng'}`); });
             }
           }
@@ -159,6 +245,13 @@ export function soat() {
         let t = null;
         y.giang.forEach((n, i) => { if (n.xoa) t = null; if (n.bang) t = chuoi(n.bang, `${noi} giảng nhịp ${i + 1}`, t) || t; });
         for (const cot of [0, 1]) { t = null; y.giang.forEach((n, i) => { if (n.xoa) t = null; if (n.cot) t = chuoi(n.cot[cot], `${noi} giảng nhịp ${i + 1} cột ${cot + 1}`, t) || t; }); }
+        // Các phương trình trên cùng một bảng thường là một bài giải: khác nghiệm thì nhắc xem lại
+        let truoc = null;
+        y.giang.forEach((n, i) => {
+          if (n.xoa) truoc = null;
+          ptTrong(n.bang || '', `${noi} giảng nhịp ${i + 1}`).forEach((x) => { if (truoc && truoc.an === x.an && truoc.ng !== x.ng) xem.push([f.id, `${noi} giảng nhịp ${i + 1}: trên cùng bảng, "${truoc.p}" có nghiệm ${truoc.ng} mà "${x.p}" có nghiệm ${x.ng}`]); truoc = x; });
+          (n.cot || []).forEach((s) => ptTrong(s, `${noi} giảng nhịp ${i + 1}`));
+        });
         day(y.ghi_nho.map((g) => g), noi + ' ghi nhớ');
         for (const c of y.cau) {
           soCau++;
@@ -167,8 +260,9 @@ export function soat() {
           truong(c, TRUONG.cau.concat(TRUONG[c.dang] || []), `${noi}/${c.id}`);
           const o = `${noi}/${c.id} (${c.dang})`, tay = (t) => xem.push([f.id, `${o}: ${t}`]);
           if (!c.goi_y || !c.goi_y.length) tay('chưa có gợi ý');
-          if (c.dang === 'chon') { if (!c.bang) tay('không có "bang", máy không biết đáp án nào đúng'); if (c.nhieu.some((x) => !x.vi)) tay('có đáp án nhiễu chưa ghi "vi"'); }
-          if (c.dang === 'dien' && !TINH_DUOC.test(c.de)) tay('đề bằng lời hoặc là phương trình, máy không tính được đáp số');
+          if (c.dang === 'chon') { if (!c.bang && !c.nghiem && !c.pt && !(TIM_X.test(c.de) && /\$~/.test(c.de))) tay('không có "bang", máy không biết đáp án nào đúng'); if (c.nhieu.some((x) => !x.vi)) tay('có đáp án nhiễu chưa ghi "vi"'); }
+          if (c.dang === 'dien' && c.pt) tay(`máy đã giải "pt", còn đề bằng lời có đúng với ${c.pt} không thì phải tự đọc`);
+          else if (c.dang === 'dien' && !TINH_DUOC.test(c.de) && !GIA_TRI.test(c.de) && !(TIM_X.test(c.de) && /\$~/.test(c.de))) tay('đề bằng lời, máy không tính được đáp số');
           if (c.dang === 'sap-xep') tay('máy không biết thứ tự các bước có hợp lý không');
           if (c.dang === 'tim-loi' && c.khong_kiem) tay('đã tắt soát dòng sai');
           if (c.dang === 'ghep' && c.cap.some((x) => !x.every(congThucTrong))) tay('ghép bằng lời, máy không soát được cặp');
@@ -180,7 +274,7 @@ export function soat() {
       }
     }
   }
-  return { loi: [...loi], xem, thieuTieng: Object.keys(tieng.thieu), tom: `${soChang} chặng, ${soNhip} nhịp giảng, ${soCau} câu, đã soát ${soCT} công thức` + (tieng.co ? `\nTiếng giảng bài: đã có ${tieng.co} câu${Object.keys(tieng.thieu).length ? `, còn thiếu ở ${Object.entries(tieng.thieu).map(([k, v]) => `${k} (${v})`).join(', ')}` : ', đủ cả'}` : '') };
+  return { loi: [...loi], xem: [...new Map(xem.map((x) => [x.join(), x])).values()], thieuTieng: Object.keys(tieng.thieu), tom: `${soChang} chặng, ${soNhip} nhịp giảng, ${soCau} câu, đã soát ${soCT} công thức` + (tieng.co ? `\nTiếng giảng bài: đã có ${tieng.co} câu${Object.keys(tieng.thieu).length ? `, còn thiếu ở ${Object.entries(tieng.thieu).map(([k, v]) => `${k} (${v})`).join(', ')}` : ', đủ cả'}` : '') };
 }
 
 if (process.argv[1] && fileURLToPath(import.meta.url) === process.argv[1]) {

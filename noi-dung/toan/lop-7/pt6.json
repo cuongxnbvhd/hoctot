@@ -1,0 +1,92 @@
+{
+  "id": "pt6",
+  "ten": "Biểu thức có chữ",
+  "lop": 7,
+  "sgk": "Toán 7, Bài 24 đến Bài 27",
+  "mo_ta": "Thay số vào chữ, gom những thứ cùng loại, phá ngoặc. Ba việc này là đồ nghề để giải phương trình lớp 8.",
+  "y": [
+    {
+      "id": "a",
+      "ten": "Tính giá trị khi biết x",
+      "giang": [
+        { "dang": "chao", "noi": "Chào em! Bãi gửi xe treo bảng giá: vào cửa năm nghìn, rồi mỗi giờ thêm hai nghìn. Nam gửi ba giờ, Hà gửi bảy giờ. Mỗi bạn trả bao nhiêu?", "cot": ["**Nam:** gửi 3 giờ", "**Hà:** gửi 7 giờ"], "cho": 5 },
+        { "noi": "Nam trả mười một nghìn, Hà trả mười chín nghìn. Em thấy không, cách tính y hệt nhau, chỉ khác mỗi số giờ.", "cot": ["$5 + 2 * 3 = 11$", "$5 + 2 * 7 = 19$"] },
+        { "xoa": true, "noi": "Một ngày có cả trăm khách, chẳng lẽ viết cả trăm dòng? Ta gọi số giờ là x. Thế là một dòng này dùng được cho tất cả mọi người.", "bang": "$5 + 2x$ là một **biểu thức đại số**", "dang": "mung" },
+        { "noi": "Chữ x giống như ô trống, đang chờ mình điền số vào. Còn hai x nghĩa là hai nhân x, người ta bỏ dấu nhân đi cho gọn thôi.", "bang": "$2x$ nghĩa là $2 * x$" },
+        { "xoa": true, "noi": "Khách gửi mười giờ thì x bằng mười. Thay vào, năm cộng hai nhân mười, là hai mươi lăm nghìn.", "bang": "Khi $~x = 10$: $5 + 2 * 10 = 25$" },
+        { "noi": "Khi thay số, nhớ trả lại dấu nhân. Hai x, với x bằng mười, là hai mươi. Có bạn viết liền thành hai trăm mười, gửi xe thế thì đắt quá!", "bang": "$2x$ khi $~x = 10$ là $2 * 10 = 20$, **không phải** 210" },
+        { "xoa": true, "noi": "Còn khi thay số âm vào, em phải đeo ngoặc cho nó. x bằng âm ba, thì x bình phương là âm ba nhân âm ba, bằng chín.", "bang": "Khi $~x = -3$: $x^2$ là $(-3)^2 = 9$" },
+        { "noi": "Quên cặp ngoặc là ra âm chín ngay, vì lúc ấy chỉ có số ba được bình phương thôi. Một cặp ngoặc nhỏ, mà giữ được cả câu.", "bang": "$(-3)^2 = 9$ nhưng $-3^2 = -9$" },
+        { "xoa": true, "noi": "Thầy làm mẫu: x bình phương, trừ x, cộng năm, khi x bằng âm bốn. Chỗ nào có x, thầy thay bằng âm bốn có đeo ngoặc.", "bang": "$(-4)^2 - (-4) + 5$" },
+        { "noi": "Mười sáu, rồi trừ âm bốn thành cộng bốn, cộng năm nữa. Tất cả là hai mươi lăm.", "bang": "$= 16 + 4 + 5 = 25$" },
+        { "xoa": true, "noi": "Em thử nhé. Tính ba x cộng một, khi x bằng âm hai.", "bang": "Tính $3x + 1$ khi $~x = -2$", "chon": ["$7$", "$-5$", "$-3$"], "dung": 1, "khen": "Cẩn thận lắm! Ba nhân âm hai là âm sáu, cộng một là âm năm. Em vừa giữ được dấu, vừa giữ được thứ tự.", "khen_lai": "Âm năm, đúng rồi! Thay cẩn thận từng chỗ một, thì số âm cũng ngoan ngoãn thôi.", "sua": ["Bảy là khi x bằng hai. Còn ở đây x bằng âm hai cơ. Ba nhân âm hai được mấy? Em chọn lại xem.", null, "Hình như em cộng một trước, rồi mới nhân ba. Nhân phải làm trước chứ nhỉ? Em chọn lại xem."] },
+        { "xoa": true, "dang": "mung", "noi": "Thay số nghe thì dễ, nhưng ai làm ẩu là mất điểm. Trả lại dấu nhân, đeo ngoặc cho số âm, thế là ổn. Vào bài nào!", "bang": "Thay số: **trả dấu nhân, đeo ngoặc cho số âm**" }
+      ],
+      "ghi_nho": ["$2x$ nghĩa là $2 * x$. Thay số vào thì phải trả lại dấu nhân.", "Thay số **âm** thì phải đặt trong **ngoặc**: $(-3)^2 = 9$."],
+      "cau": [
+        { "id": "a1", "dang": "dien", "tham": { "a": "2..6", "b": "1..12", "c": "2..9" }, "de": "Tính giá trị của ${a}x + {b}$ khi $~x = {c}$", "dap": "{a*c+b}", "goi_y": ["${a}x$ nghĩa là ${a} * x$.", "Thay vào: ${a} * {c} + {b}$"], "giai": ["${a} * {c} + {b} = {a*c} + {b} = {a*c+b}$"] },
+        { "id": "a2", "dang": "dien", "tham": { "a": "2..6", "b": "1..9", "c": "2..6" }, "de": "Tính giá trị của ${a}x - {b}$ khi $~x = -{c}$", "dap": "{-a*c-b}", "goi_y": ["Đeo ngoặc cho số âm: ${a} * (-{c}) - {b}$", "${a} * (-{c}) = {-a*c}$, rồi trừ tiếp ${b}$."], "giai": ["${a} * (-{c}) - {b} = {-a*c} - {b} = {-a*c-b}$"] },
+        { "id": "a3", "dang": "dien", "tham": { "b": "1..12", "c": "2..6" }, "de": "Tính giá trị của $x^2 + {b}$ khi $~x = -{c}$", "dap": "{c^2+b}", "goi_y": ["$x^2$ là $(-{c})^2$, tức là $(-{c}) * (-{c})$.", "Âm nhân âm ra dương."], "giai": ["$(-{c})^2 + {b} = {c^2} + {b} = {c^2+b}$"] },
+        { "id": "a4", "dang": "chon", "de": "Một hộp sữa giá $x$ nghìn. An mua 4 hộp sữa và một cái bánh 9 nghìn. Biểu thức nào tính số tiền phải trả?", "dung": "$4x + 9$", "bang": "4x+9", "nhieu": [{ "c": "$4 + x + 9$", "vi": "4 hộp, mỗi hộp $x$ nghìn thì phải nhân, không phải cộng." }, { "c": "$4(x + 9)$", "vi": "Viết vậy là mua 4 hộp sữa và **4** cái bánh." }, { "c": "$13x$", "vi": "9 nghìn là tiền bánh, không phải 9 hộp sữa." }], "goi_y": ["Tính riêng tiền sữa, rồi cộng tiền bánh."], "giai": ["Tiền sữa: $4x$ (nghìn). Thêm bánh: $4x + 9$ (nghìn)."] },
+        { "id": "a5", "dang": "tim-loi", "de": "Bạn An tính $2x^2$ khi $~x = -3$. Tìm dòng sai", "dong": ["$2 * (-3)^2$", "$= 2 * (-9)$", "$= -18$"], "sai": 1, "sua": "$= 2 * 9 = 18$", "goi_y": ["$(-3)^2$ là $(-3) * (-3)$. Kết quả dương hay âm?"], "giai": ["$(-3)^2 = 9$, là số dương.", "$2 * 9 = 18$"] },
+        { "id": "a6", "dang": "ghep", "de": "Ghép biểu thức với giá trị của nó khi $~x = -2$", "cap": [["$x + 5$", "$3$"], ["$3x$", "$-6$"], ["$x^2$", "$4$"], ["$-x$", "$2$"]], "goi_y": ["Thay $x$ bằng $(-2)$, có đeo ngoặc.", "$-x$ là số đối của $x$."], "giai": ["$-2 + 5 = 3$", "$3 * (-2) = -6$", "$(-2)^2 = 4$", "$-(-2) = 2$"] },
+        { "id": "a7", "dang": "dien", "tham": { "a": "10..15", "b": "8..14", "c": "3..9" }, "de": "Đi taxi $x$ km hết ${a} + {b}x$ nghìn đồng. Vậy đi {c} km hết bao nhiêu nghìn đồng?", "dap": "{a+b*c}", "don_vi": "nghìn", "goi_y": ["Thay $x$ bằng ${c}$: ${a} + {b} * {c}$", "Nhân trước, cộng sau."], "giai": ["${a} + {b} * {c} = {a} + {b*c} = {a+b*c}$"] }
+      ]
+    },
+    {
+      "id": "b",
+      "ten": "Gom những thứ cùng loại",
+      "giang": [
+        { "dang": "chao", "noi": "Chào em! Trong giỏ có ba quả táo với hai quả cam. Mẹ bỏ thêm vào bốn quả táo và một quả cam nữa. Em đếm giúp thầy xem trong giỏ có gì nào?", "bang": "3 táo + 2 cam + 4 táo + 1 cam", "cho": 4 },
+        { "noi": "Bảy táo, ba cam. Chẳng ai bảo là mười quả táo cam cả. Phải cùng loại, thì mới đếm gộp được.", "bang": "= 7 táo + 3 cam" },
+        { "xoa": true, "noi": "Giờ thay quả táo bằng chữ x. Ba x cộng bốn x. Ba cái x, thêm bốn cái x nữa, thì là mấy cái x?", "bang": "$3x + 4x$", "cho": 3 },
+        { "dang": "mung", "noi": "Là bảy x. Chỉ cộng mấy con số đứng trước, còn chữ x giữ nguyên, y như chữ táo vậy.", "bang": "$= (3 + 4)x = 7x$" },
+        { "xoa": true, "noi": "Con số đứng trước chữ gọi là hệ số. x đứng một mình thì hệ số là một, người ta lười không viết ra. Nên năm x trừ x là bốn x.", "bang": "$x = 1x$, nên $5x - x = 5x - 1x = 4x$" },
+        { "xoa": true, "noi": "Còn ba x cộng hai? Số hai là số trơn, không có chữ x. Khác loại, nên cứ để nguyên như thế. Viết thành năm x là sai.", "bang": "$3x + 2$ để nguyên, vì $3x + 2 != 5x$" },
+        { "noi": "Không tin thì thử bằng số. Cho x bằng mười. Ba x cộng hai là ba mươi hai. Còn năm x là năm mươi. Khác nhau xa!", "bang": "Khi $~x = 10$: $3 * 10 + 2 = 32$, còn $5 * 10 = 50$" },
+        { "xoa": true, "noi": "x bình phương với x trơn cũng là hai loại khác nhau, giống như mét vuông với mét. Chỉ gộp x bình phương với x bình phương thôi.", "bang": "$2x^2 + 3x^2 = 5x^2$\n$x^2 + x$ để nguyên" },
+        { "xoa": true, "noi": "Gặp biểu thức dài, thầy gạch chân từng loại. Loại có x một kiểu, số trơn một kiểu. Bạn nào cũng mang theo dấu đứng trước mình.", "bang": "$6x - 5 - 2x + 8$" },
+        { "noi": "Sáu x trừ hai x, còn bốn x. Âm năm cộng tám, được ba. Vậy cả dãy dài thu gọn lại còn bốn x cộng ba.", "bang": "$= (6x - 2x) + (-5 + 8)$\n$= 4x + 3$" },
+        { "xoa": true, "noi": "Em thu gọn thử nhé. Tìm những bạn cùng loại trước đã.", "bang": "$~2x + 7 - 5x = ?$", "chon": ["$-3x + 7$", "$4x$", "$3x + 7$"], "dung": 0, "khen": "Rất gọn gàng! Hai x bớt năm x là âm ba x, còn số bảy đứng riêng. Em không gộp bừa táo với cam.", "khen_lai": "Âm ba x cộng bảy, đúng rồi! Tách được từng loại ra là không còn rối nữa.", "sua": [null, "Em gộp cả số bảy vào với x rồi. Số bảy là táo hay là cam nhỉ? Gộp riêng hai bạn có x thôi. Em chọn lại xem.", "Em tách loại đúng rồi đấy. Giờ xem lại dấu: có hai x mà bớt đi năm x, thì thừa hay thiếu? Em chọn lại xem."] },
+        { "xoa": true, "dang": "mung", "noi": "Người ta gọi việc này là thu gọn. Mỗi lần thu gọn, em cứ hình dung mình đang xếp táo ra táo, cam ra cam. Vào làm bài nhé em!", "bang": "**Thu gọn:** cùng loại thì gộp, khác loại để riêng" }
+      ],
+      "ghi_nho": ["Chỉ gộp những số hạng **cùng loại**: x với x, $x^2$ với $x^2$, số với số.", "Cộng các hệ số, giữ nguyên phần chữ: $3x + 4x = 7x$.", "$3x + 2$ không gộp được nữa."],
+      "cau": [
+        { "id": "b1", "dang": "chon", "de": "Thu gọn: $5x + 3x$", "dung": "$8x$", "bang": "5x+3x", "nhieu": [{ "c": "$15x$", "vi": "Đây là phép cộng: 5 cái x thêm 3 cái x." }, { "c": "$8x^2$", "vi": "Cộng thì phần chữ giữ nguyên. Táo cộng táo vẫn là táo." }, { "c": "$8$", "vi": "Chữ x đâu mất rồi? 5 quả táo thêm 3 quả táo là 8 **quả táo**." }], "goi_y": ["5 cái x, thêm 3 cái x nữa."], "giai": ["$5x + 3x = (5 + 3)x = 8x$"] },
+        { "id": "b2", "dang": "dien", "tham": { "a": "2..12", "b": "2..12" }, "voi": ["a != b", "a != b + 1", "b != a + 1"], "de": "Điền số vào ô trống: $~{a}x - {b}x = ?x$", "dap": "{a-b}", "goi_y": ["Chỉ tính hai con số đứng trước: ${a} - {b}$"], "giai": ["${a}x - {b}x = ({a} - {b})x$", "${a} - {b} = {a-b}$"] },
+        { "id": "b3", "dang": "chon", "de": "Thu gọn: $4x - 3 - x + 9$", "dung": "$3x + 6$", "bang": "4x-3-x+9", "nhieu": [{ "c": "$4x + 6$", "vi": "$4x - x$ là $4x - 1x$, còn mấy x?" }, { "c": "$3x + 12$", "vi": "Số 3 mang dấu trừ: $-3 + 9$." }, { "c": "$9x$", "vi": "Không gộp số trơn với x được." }], "goi_y": ["Các x: $4x - x$. Các số: $-3 + 9$"], "giai": ["$4x - 3 - x + 9 = (4x - x) + (-3 + 9) = 3x + 6$"] },
+        { "id": "b4", "dang": "ghep", "de": "Ghép hai cách viết bằng nhau", "cap": [["$x + x + x$", "$3x$"], ["$x * x * x$", "$x^3$"], ["$5x - x$", "$4x$"], ["$2x + 3 - 3$", "$2x$"]], "goi_y": ["Cộng ba lần x khác với nhân ba lần x."], "giai": ["$x + x + x = 3x$", "$x * x * x = x^3$", "$5x - x = 4x$", "$2x + 3 - 3 = 2x$"] },
+        { "id": "b5", "dang": "tim-loi", "de": "Tìm dòng sai", "dong": ["$7x - 2 - 3x$", "$= (7x - 3x) - 2$", "$= 4x - 2$", "$= 2x$"], "sai": 3, "sua": "Dừng ở $4x - 2$, không gộp được nữa", "goi_y": ["$4x$ và 2 có cùng loại không?"], "giai": ["$4x$ có chữ x, 2 là số trơn, nên không gộp được.", "Kết quả là $4x - 2$"] },
+        { "id": "b6", "dang": "sap-xep", "de": "Xếp các bước thu gọn", "buoc": ["$3x^2 + 5x - x^2 + 2x$", "$= (3x^2 - x^2) + (5x + 2x)$", "$= 2x^2 + 7x$"], "goi_y": ["Nhóm các bạn cùng loại lại với nhau trước."], "giai": ["Nhóm $x^2$ với $x^2$, x với x, rồi tính hệ số."] },
+        { "id": "b7", "dang": "chon", "de": "Hình chữ nhật có chiều rộng $x$, chiều dài $x + 4$. Chu vi của nó là", "dung": "$4x + 8$", "bang": "2(x+x+4)", "nhieu": [{ "c": "$2x + 4$", "vi": "Mới cộng một chiều dài với một chiều rộng. Chu vi có tới hai cặp như thế." }, { "c": "$4x + 4$", "vi": "Có hai chiều dài, nên số 4 phải được tính hai lần." }, { "c": "$8x$", "vi": "Không gộp số trơn với x được." }], "goi_y": ["Chu vi là tổng bốn cạnh: $x + (x + 4) + x + (x + 4)$", "Gom các x lại, rồi gom các số."], "giai": ["$x + (x + 4) + x + (x + 4) = 4x + 8$"] }
+      ]
+    },
+    {
+      "id": "c",
+      "ten": "Nhân số với ngoặc",
+      "giang": [
+        { "dang": "chao", "noi": "Chào em! Ba bạn rủ nhau ăn sáng. Mỗi bạn một suất, gồm bánh mì giá x nghìn, với hộp sữa bảy nghìn. Hỏi ba suất hết bao nhiêu?", "bang": "3 suất, mỗi suất $x + 7$ (nghìn)", "cho": 4 },
+        { "noi": "Nam nhẩm nhanh: ba x cộng bảy. Em thấy Nam tính đủ tiền chưa?", "bang": "Nam tính: $3x + 7$", "doan": true, "chon": ["Đủ rồi", "Còn thiếu"], "dap": ["Nhìn thì gọn đấy, nhưng em đếm lại số hộp sữa xem. Ba bạn uống, mà mới trả tiền có một hộp thôi.", "Tinh ý lắm! Ba bạn uống sữa, mà Nam mới trả tiền có một hộp."] },
+        { "xoa": true, "noi": "Ba suất thì có ba bánh mì, và ba hộp sữa. Ba x, cộng hai mươi mốt. Số ba phải nhân với cả hai món ở trong ngoặc.", "bang": "$3(x + 7) = 3 * x + 3 * 7 = 3x + 21$" },
+        { "noi": "Em cứ coi số đứng ngoài ngoặc như người đi phát quà. Bước vào phòng là phát đủ từng bạn, không bỏ sót một ai.", "bang": "Nhân với **từng số hạng** trong ngoặc" },
+        { "xoa": true, "noi": "Trong ngoặc là phép trừ cũng làm vậy. Năm nhân x, năm nhân hai, dấu trừ ở giữa giữ nguyên.", "bang": "$5(x - 2) = 5x - 10$" },
+        { "xoa": true, "noi": "Người phát quà mà mang dấu âm, thì phải để ý. Âm hai nhân x là âm hai x. Âm hai nhân âm năm, là cộng mười.", "bang": "$-2(x - 5) = -2x + 10$" },
+        { "noi": "Còn nếu trước ngoặc chỉ có mỗi dấu trừ, em coi như nhân với âm một. Vẫn là đổi dấu tất cả, như hồi lớp sáu.", "bang": "$-(x - 5) = -x + 5$" },
+        { "xoa": true, "noi": "Giờ ghép với bài trước nhé. Phá ngoặc xong thì gom cùng loại. Thầy đi từng dòng một, không nhảy cóc.", "bang": "$2(x + 3) + 4x$\n$= 2x + 6 + 4x$\n$= 6x + 6$" },
+        { "xoa": true, "noi": "Em làm thử nhé. Nhớ phát quà cho đủ cả phòng.", "bang": "$~4(x - 3) = ?$", "chon": ["$4x - 3$", "$4x - 12$", "$4x + 12$"], "dung": 1, "khen": "Đủ cả phòng rồi! Bốn nhân x, bốn nhân ba, dấu trừ giữ nguyên. Không ai bị quên quà.", "khen_lai": "Bốn x trừ mười hai, đúng rồi! Lần này số ba cũng được nhận quà.", "sua": ["Bạn x nhận được quà rồi. Còn bạn số ba thì sao? Bốn nhân ba là mấy? Em chọn lại xem.", null, "Phát đủ rồi đấy! Chỉ xem lại dấu thôi: trong ngoặc là trừ ba, thì bốn nhân với nó mang dấu gì? Em chọn lại xem."] },
+        { "xoa": true, "noi": "Không chắc thì thử bằng số. Cho x bằng một. Hai cách viết đều ra âm tám. Khớp thì mới yên tâm đi tiếp.", "bang": "Khi $~x = 1$: $4(1 - 3) = -8$\nvà $4 * 1 - 12 = -8$" },
+        { "xoa": true, "dang": "mung", "noi": "Phá được ngoặc, gom được cùng loại, lại biết chuyển vế nữa, là đồ nghề của em đã đầy ba lô. Luyện vài câu, rồi mình leo lên lớp tám!", "bang": "**Phá ngoặc → Gom cùng loại**" }
+      ],
+      "ghi_nho": ["Số ngoài ngoặc phải nhân với **mọi** số hạng bên trong: $3(x + 7) = 3x + 21$.", "Số ngoài ngoặc là số âm thì để ý dấu: $-2(x - 5) = -2x + 10$."],
+      "cau": [
+        { "id": "c1", "dang": "dien", "tham": { "a": "2..9", "b": "2..9" }, "de": "Điền số vào ô trống: $~{a}(x + {b}) = {a}x + ?$", "dap": "{a*b}", "goi_y": ["Số ${a}$ nhân với $x$ rồi, còn phải nhân với số nào nữa?"], "giai": ["${a} * {b} = {a*b}$", "${a}(x + {b}) = {a}x + {a*b}$"] },
+        { "id": "c2", "dang": "chon", "de": "Phá ngoặc: $-3(x - 4)$", "dung": "$-3x + 12$", "bang": "-3(x-4)", "nhieu": [{ "c": "$-3x - 12$", "vi": "$-3$ nhân với $-4$ ra dương hay âm?" }, { "c": "$-3x - 4$", "vi": "Số 4 cũng phải được nhân với $-3$." }, { "c": "$3x + 12$", "vi": "$-3$ nhân $x$ vẫn mang dấu trừ." }], "goi_y": ["Tính riêng: $-3 * x$ và $-3 * (-4)$"], "giai": ["$-3 * x = -3x$ và $-3 * (-4) = 12$", "$-3(x - 4) = -3x + 12$"] },
+        { "id": "c3", "dang": "dien", "tham": { "a": "2..6", "b": "1..9", "c": "2..9" }, "voi": ["b != c"], "de": "Tính giá trị của ${a}(x - {b})$ khi $~x = {c}$", "dap": "{a*(c-b)}", "goi_y": ["Thay $x$ vào, tính trong ngoặc trước: ${c} - {b}$"], "giai": ["Trong ngoặc: ${c} - {b} = {c-b}$", "${a} * ({c-b}) = {a*(c-b)}$"] },
+        { "id": "c4", "dang": "ghep", "de": "Ghép hai cách viết bằng nhau", "cap": [["$2(x + 3)$", "$2x + 6$"], ["$2(x - 3)$", "$2x - 6$"], ["$-2(x + 3)$", "$-2x - 6$"], ["$-2(x - 3)$", "$-2x + 6$"]], "goi_y": ["Xét dấu từng phần: số ngoài nhân với x, rồi nhân với 3."], "giai": ["$2(x + 3) = 2x + 6$", "$2(x - 3) = 2x - 6$", "$-2(x + 3) = -2x - 6$", "$-2(x - 3) = -2x + 6$"] },
+        { "id": "c5", "dang": "tim-loi", "de": "Tìm dòng sai", "dong": ["$5(x + 2) - 3x$", "$= 5x + 2 - 3x$", "$= 2x + 2$"], "sai": 1, "sua": "$= 5x + 10 - 3x = 2x + 10$", "goi_y": ["Số 5 đã nhân với đủ cả hai số trong ngoặc chưa?"], "giai": ["Số 2 trong ngoặc cũng phải nhân với 5: $5(x + 2) = 5x + 10$", "$5x + 10 - 3x = 2x + 10$"] },
+        { "id": "c6", "dang": "chon", "de": "Thu gọn: $3(x + 1) - 2(x - 1)$", "dung": "$x + 5$", "bang": "3(x+1)-2(x-1)", "nhieu": [{ "c": "$x + 1$", "vi": "$-2$ nhân với $-1$ là $+2$, không phải $-2$." }, { "c": "$5x + 1$", "vi": "Trước ngoặc thứ hai là $-2$, nên phải là $-2x$." }, { "c": "$x$", "vi": "Mỗi số 1 trong ngoặc cũng phải được nhân, không chỉ có x." }], "goi_y": ["Ngoặc đầu: $3x + 3$", "Ngoặc sau: $-2 * x = -2x$, còn $-2 * (-1) = 2$"], "giai": ["$3(x + 1) - 2(x - 1) = 3x + 3 - 2x + 2$", "$3x + 3 - 2x + 2 = x + 5$"] },
+        { "id": "c7", "dang": "sap-xep", "de": "Xếp các bước thu gọn $4(x - 1) - (x - 6)$", "buoc": ["$4(x - 1) - (x - 6)$", "$= 4x - 4 - x + 6$", "$= (4x - x) + (-4 + 6)$", "$= 3x + 2$"], "goi_y": ["Phá hết ngoặc trước, rồi mới gom cùng loại."], "giai": ["Phá ngoặc, nhóm x với x, số với số, rồi tính."] }
+      ]
+    }
+  ]
+}

@@ -15,6 +15,21 @@
         { "id": "ps8", "lop": 8, "ten": "Cộng, trừ phân thức", "file": "lop-8/ps8.json" },
         { "id": "ps9", "lop": 8, "ten": "Nhân, chia phân thức", "file": "lop-8/ps9.json" }
       ]
+    },
+    {
+      "id": "so-nguyen",
+      "ten": "Số nguyên đến Phương trình",
+      "dich": "Đỉnh Phương trình lớp 8",
+      "chang": [
+        { "id": "pt1", "lop": 6, "ten": "Số âm trên trục số", "file": "lop-6/pt1.json" },
+        { "id": "pt2", "lop": 6, "ten": "Cộng, trừ số nguyên", "file": "lop-6/pt2.json" },
+        { "id": "pt3", "lop": 6, "ten": "Nhân, chia số nguyên", "file": "lop-6/pt3.json" },
+        { "id": "pt4", "lop": 6, "ten": "Dấu ngoặc", "file": "lop-6/pt4.json" },
+        { "id": "pt5", "lop": 7, "ten": "Tìm x", "file": "lop-7/pt5.json" },
+        { "id": "pt6", "lop": 7, "ten": "Biểu thức có chữ", "file": "lop-7/pt6.json" },
+        { "id": "pt7", "lop": 8, "ten": "Phương trình bậc nhất", "file": "lop-8/pt7.json" },
+        { "id": "pt8", "lop": 8, "ten": "Giải toán bằng phương trình", "file": "lop-8/pt8.json" }
+      ]
     }
   ]
 }

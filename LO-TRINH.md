@@ -7,8 +7,8 @@ Tên và số bài lấy theo mục lục sách Kết nối tri thức với cu�
 | Mạch | Nội dung | Tình trạng |
 |---|---|---|
 | 1 | Phân số đến Phân thức | **Xong**, đang chạy trên iPad |
-| 2 | Số nguyên đến Phương trình bậc nhất | **Làm tiếp theo** |
-| 3 | Tỉ lệ đến Hàm số bậc nhất | Chưa làm |
+| 2 | Số nguyên đến Phương trình bậc nhất | **Xong**, chờ chủ dự án xem rồi mới đẩy lên mạng |
+| 3 | Tỉ lệ đến Hàm số bậc nhất | **Làm tiếp theo** |
 | 4 | Hình học: từ góc đến tam giác đồng dạng | Chưa làm, cần vẽ thêm loại hình |
 | 5 | Thống kê và xác suất | Chưa làm, cần vẽ biểu đồ |
 | 6 | Lớp 9 từng bài, rồi luyện đề | Chưa làm |
@@ -32,31 +32,24 @@ Tên và số bài lấy theo mục lục sách Kết nối tri thức với cu�
 
 Chưa có thầy cô nào đọc duyệt nội dung. Phát âm mới được nghe thử một bài.
 
-## Mạch 2. Số nguyên đến Phương trình bậc nhất (làm tiếp theo)
+## Mạch 2. Số nguyên đến Phương trình bậc nhất (xong)
 
-Mã mạch `so-nguyen`, tên `Số nguyên đến Phương trình`, đích `Đỉnh Phương trình lớp 8`. Mã chặng `pt1` đến `pt8`. Đây là chương ngay sau Phân thức trong Toán 8 tập 2, và là gốc của gần như mọi bài đại số lớp 9.
+Mã mạch `so-nguyen`. 8 chặng, 19 ý, 225 nhịp giảng, 133 câu, 336 câu có tiếng (khoảng 36 phút).
 
-| Chặng | Lớp | Sách | Các ý dự kiến |
-|---|---|---|---|
-| pt1 Số âm trên trục số | 6 | Toán 6, Bài 13 | Số âm để làm gì (nhiệt độ, nợ, tầng hầm); So sánh số nguyên |
-| pt2 Cộng, trừ số nguyên | 6 | Toán 6, Bài 14 | Cộng cùng dấu, khác dấu; Trừ là cộng số đối |
-| pt3 Nhân, chia số nguyên | 6 | Toán 6, Bài 16 và 17 | Quy tắc dấu khi nhân; Chia và dấu của kết quả |
-| pt4 Dấu ngoặc | 6 | Toán 6, Bài 15 | Bỏ ngoặc trước có dấu cộng, dấu trừ; Tính nhanh nhờ nhóm số |
-| pt5 Tìm x | 7 | Toán 7, Bài 4 | Cân thăng bằng và quy tắc chuyển vế; Tìm x qua hai, ba bước |
-| pt6 Biểu thức có chữ | 7 | Toán 7, Bài 24 đến 27 | Tính giá trị khi biết x; Thu gọn hạng tử giống nhau; Nhân số với ngoặc |
-| pt7 Phương trình bậc nhất | 8 | Toán 8, Bài 25 | Nghiệm là gì, thử nghiệm; Giải $ax + b = 0$; Đưa về dạng đó (có ngoặc, có mẫu số) |
-| pt8 Giải toán bằng cách lập phương trình | 8 | Toán 8, Bài 26 | Đặt ẩn và dịch lời thành phép tính; Bài tuổi và mua bán; Bài chuyển động |
+| Chặng | Sách | Các ý (và câu chuyện mở bài) |
+|---|---|---|
+| pt1 Số âm trên trục số | Toán 6, Bài 13 | Số âm để làm gì (nút thang máy); So sánh số nguyên |
+| pt2 Cộng, trừ số nguyên | Toán 6, Bài 14 | Cộng (kéo co); Trừ là cộng số đối (gỡ thẻ phạt) |
+| pt3 Nhân, chia số nguyên | Toán 6, Bài 16 và 17 | Quy tắc dấu khi nhân (bể nước rò); Chia và dấu của kết quả (diều đứt dây) |
+| pt4 Dấu ngoặc | Toán 6, Bài 15 | Bỏ dấu ngoặc (cô bán hàng trả lại tiền); Tính nhanh nhờ nhóm số |
+| pt5 Tìm x | Toán 7, Bài 4 | Quy tắc chuyển vế (cái cân); Tìm x qua hai, ba bước (cởi giày rồi cởi tất) |
+| pt6 Biểu thức có chữ | Toán 7, Bài 24 đến 27 | Tính giá trị khi biết x (bãi gửi xe); Gom cùng loại (táo, cam); Nhân số với ngoặc (người phát quà) |
+| pt7 Phương trình bậc nhất | Toán 8, Bài 25 | Nghiệm là gì (thầy nghĩ một số); Giải $ax + b = 0$; Dọn phương trình cho gọn (dọn phòng) |
+| pt8 Giải toán bằng phương trình | Toán 8, Bài 26 | Dịch lời thành phương trình (gà và chó); Bài tuổi và mua bán; Bài chuyển động (đuổi theo đưa hộp bút) |
 
-Lỗi cần nhắm tới: trừ số âm, quên đổi dấu cả ngoặc, chuyển vế không đổi dấu, chia hai vế quên dấu âm, nhân phá ngoặc sót hạng tử, đặt ẩn mà không ghi đơn vị và điều kiện.
+Chưa có thầy cô nào đọc duyệt nội dung. Phát âm chưa được nghe thử. Các chuyện trên đã dùng, mạch sau chọn chuyện khác.
 
-Mạch 1 đã chạm vào vài phần, đọc lại các ý này trước để khỏi lặp ví dụ và lời ví von: trừ số âm là xoá nợ (ps3b), bỏ ngoặc trước có dấu trừ (ps5a), thứ tự phép tính (ps5c), quy đồng (ps2a), tìm x để mẫu bằng 0 (ps7a). Học sinh có thể vào mạch 2 trước mạch 1, nên vẫn dạy đủ, chỉ đổi câu chuyện.
-
-**Việc nền phải làm trước khi viết pt5:**
-
-1. **Dạy công cụ soát nghiệm.** `cong-cu/kiem-tra.js` hiện bỏ qua mọi dòng có `~`, nên giải sai phương trình nó cũng không biết. Cần thêm: câu tìm x thì thay đáp số vào hai vế, phải bằng nhau; với `chon`, các đáp án nhiễu thay vào phải không bằng; với `sap-xep` và `tim-loi`, dòng nào là phương trình thì nghiệm phải thoả mãn mọi dòng đúng và không thoả mãn dòng sai. Phải thử công cụ bằng vài câu cố tình viết sai xem nó có bắt được không.
-2. **Trang Phụ huynh tách chặng theo mạch.** Hiện mục Các chặng (`app/man-hinh/phu-huynh.js`) đánh số nối tiếp 1 đến 17 cho cả hai mạch. Nên có tên mạch và đánh số lại từ 1, khớp với bản đồ.
-
-Đã thử chép nội dung giả thành hai mạch: bản đồ, nút chọn mạch và trang Phụ huynh đều chạy, không tràn, không phải sửa gì khác.
+Việc nền đã làm cùng mạch này: công cụ soát biết giải phương trình bậc nhất (HUONG-DAN.md mục 8), trang Phụ huynh tách chặng theo mạch.
 
 ## Mạch 3. Tỉ lệ đến Hàm số bậc nhất
 

@@ -1,0 +1,92 @@
+{
+  "id": "pt7",
+  "ten": "Phương trình bậc nhất",
+  "lop": 8,
+  "sgk": "Toán 8, Bài 25",
+  "mo_ta": "Phương trình là bài tìm x viết đàng hoàng hơn. Biết thử nghiệm, biết giải, biết dọn cho gọn.",
+  "y": [
+    {
+      "id": "a",
+      "ten": "Nghiệm là gì?",
+      "giang": [
+        { "dang": "chao", "noi": "Chào em! Thầy nghĩ một số ở trong đầu. Gấp đôi số ấy lên, rồi cộng thêm một, thì được chín. Đố em biết thầy nghĩ số nào?", "bang": "Gấp đôi, rồi cộng 1, được 9", "doan": true, "chon": ["3", "4", "5"], "dap": ["Mình thử nhé: ba gấp đôi là sáu, cộng một là bảy. Chưa tới chín. Lớn hơn một chút xem, bốn thì được đúng chín.", "Mình thử nhé: bốn gấp đôi là tám, cộng một là chín. Trúng phóc!", "Mình thử nhé: năm gấp đôi là mười, cộng một là mười một. Quá mất rồi. Bớt một chút, bốn thì được đúng chín."] },
+        { "xoa": true, "noi": "Em vừa làm đúng việc quan trọng nhất hôm nay: thay số vào, xem có khớp không. Giờ mình viết câu đố ấy bằng chữ x.", "bang": "$~2x + 1 = 9$" },
+        { "noi": "Câu đố có chữ x và dấu bằng như thế, gọi là phương trình. Còn chữ x gọi là ẩn, nghĩa là con số đang trốn.", "bang": "Đây là **phương trình** với **ẩn** x" },
+        { "dang": "mung", "noi": "Khi x bằng bốn thì hai vế bằng nhau. Ta nói bốn là nghiệm của phương trình. Nghiệm, là số làm cho câu đố thành đúng.", "bang": "$2 * 4 + 1 = 9$, nên 4 là **nghiệm**" },
+        { "xoa": true, "noi": "Muốn biết một số có phải nghiệm hay không, chẳng cần giải. Cứ thay vào cả hai vế rồi so. Em thử với số âm một xem.", "bang": "$~3x + 5 = x + 3$", "cho": 6 },
+        { "noi": "Vế trái, âm ba cộng năm là hai. Vế phải, âm một cộng ba cũng là hai. Hai bên bằng nhau, vậy âm một đúng là nghiệm.", "cot": ["Vế trái: $3 * (-1) + 5 = 2$", "Vế phải: $-1 + 3 = 2$"] },
+        { "xoa": true, "noi": "Em làm giám khảo nhé. Trong ba số này, số nào là nghiệm? Thay từng số vào cả hai vế.", "bang": "$~4x - 3 = 2x + 5$", "chon": ["$~x = 2$", "$~x = 4$", "$~x = -4$"], "dung": 1, "khen": "Chính xác! Thay bốn vào, hai vế cùng bằng mười ba. Em kiểm tra được mà chưa cần biết cách giải.", "khen_lai": "Bốn, đúng rồi! Hai vế cùng bằng mười ba. Chịu khó thay số là tìm ra thôi.", "sua": ["Thay hai vào, vế trái được năm, còn vế phải được chín. Cân lệch rồi. Em thử số khác xem.", null, "Thay âm bốn vào, vế trái được âm mười chín, vế phải được âm ba. Chưa bằng nhau. Em thử số khác xem."] },
+        { "xoa": true, "noi": "Có phương trình chẳng số nào hợp cả. Cùng một số, mà cộng một lại bằng cộng hai, thì vô lý quá. Ta nói phương trình ấy vô nghiệm.", "bang": "$~x + 1 = x + 2$: **vô nghiệm**" },
+        { "noi": "Lại có phương trình mà số nào cũng hợp. Hai x thì lúc nào chẳng bằng x cộng x. Ta nói nó có vô số nghiệm.", "bang": "$2x = x + x$: **vô số nghiệm**" },
+        { "xoa": true, "noi": "Loại em gặp nhiều nhất thì có đúng một nghiệm, tên là phương trình bậc nhất một ẩn. Chỉ có x trơn, không bình phương, cũng không nằm dưới mẫu.", "bang": "**Bậc nhất một ẩn:** $~ax + b = 0$, với $a != 0$\nVí dụ: $~2x - 6 = 0$" },
+        { "dang": "mung", "noi": "Em nhớ giúp thầy: thay số thì thay vào mọi chỗ có x, ở cả hai vế. Nắm chắc chữ nghiệm, là em luôn tự chấm được bài của mình. Vào bài nào!", "bang": "Nghiệm = số làm **hai vế bằng nhau**" }
+      ],
+      "ghi_nho": ["**Nghiệm** là số thay vào x thì hai vế bằng nhau.", "Muốn thử nghiệm: thay vào **cả hai vế**, ở mọi chỗ có x.", "Phương trình bậc nhất một ẩn có dạng $~ax + b = 0$ với $a != 0$, có đúng một nghiệm."],
+      "cau": [
+        { "id": "a1", "dang": "chon", "de": "Số nào là nghiệm của phương trình $~x + 7 = 3$?", "dung": "$-4$", "nhieu": [{ "c": "$4$", "vi": "Thay vào: $4 + 7 = 11$, không phải 3." }, { "c": "$10$", "vi": "Thay vào: $10 + 7 = 17$, không phải 3." }], "goi_y": ["Thay từng số vào chỗ của $x$. Số nào cho vế trái bằng 3?"], "giai": ["$-4 + 7 = 3$, nên $-4$ là nghiệm."] },
+        { "id": "a2", "dang": "chon", "de": "$~x = 2$ là nghiệm của phương trình nào?", "nghiem": "2", "dung": "$~3x - 1 = 5$", "nhieu": [{ "c": "$~3x + 1 = 5$", "vi": "Thay 2 vào: $3 * 2 + 1 = 7$, không phải 5." }, { "c": "$~x - 2 = 4$", "vi": "Thay 2 vào: $2 - 2 = 0$, không phải 4." }, { "c": "$~2x = 1$", "vi": "Thay 2 vào: $2 * 2 = 4$, không phải 1." }], "goi_y": ["Thay 2 vào chỗ của $x$ trong từng phương trình."], "giai": ["$3 * 2 - 1 = 5$, hai vế bằng nhau."] },
+        { "id": "a3", "dang": "chon", "de": "Phương trình nào là phương trình bậc nhất một ẩn?", "dung": "$~3x - 5 = 0$", "nhieu": [{ "c": "$~x^2 - 4 = 0$", "vi": "Có $x^2$, nên không phải bậc nhất." }, { "c": "$~0x + 3 = 0$", "vi": "Số đứng trước $x$ phải khác 0." }, { "c": "$~1/x = 2$", "vi": "$x$ nằm dưới mẫu, nên không có dạng $~ax + b = 0$." }], "goi_y": ["Tìm phương trình có dạng $~ax + b = 0$, với $a != 0$."], "giai": ["$~3x - 5 = 0$ có dạng $~ax + b = 0$, trong đó $a$ là 3, $b$ là $-5$."] },
+        { "id": "a4", "dang": "ghep", "de": "Ghép phương trình với nghiệm của nó", "cap": [["$~x - 3 = 0$", "$~x = 3$"], ["$~2x = -6$", "$~x = -3$"], ["$~x + 5 = 5$", "$~x = 0$"], ["$~4x = 24$", "$~x = 6$"]], "goi_y": ["Cầm một nghiệm bên phải, thay thử vào từng phương trình."], "giai": ["$3 - 3 = 0$", "$2 * (-3) = -6$", "$0 + 5 = 5$", "$4 * 6 = 24$"] },
+        { "id": "a5", "dang": "dien", "tham": { "a": "2..6", "k": "2..6", "c": "1..9" }, "de": "Biết $~x = {k}$ là nghiệm của phương trình $~{a}x + m = {a*k+c}$. Tìm số $m$.", "pt": "{a}*{k} + m = {a*k+c}", "dap": "{c}", "truoc": "m =", "goi_y": ["Là nghiệm thì thay vào hai vế phải bằng nhau. Em thay $x$ bằng ${k}$.", "$~{a} * {k} + m = {a*k+c}$"], "giai": ["$~{a} * {k} + m = {a*k+c}$", "$~{a*k} + m = {a*k+c}$", "$~m = {c}$"] },
+        { "id": "a6", "dang": "chon", "de": "Phương trình $~2x + 3 = 2x + 8$ có mấy nghiệm?", "dung": "Không có nghiệm nào", "nhieu": [{ "c": "Một nghiệm", "vi": "Em thử vài số xem: vế phải luôn hơn vế trái bao nhiêu?" }, { "c": "Số nào cũng là nghiệm", "vi": "Thử với 0: vế trái là 3, vế phải là 8. Đã không bằng nhau rồi." }], "goi_y": ["Hai vế cùng có $2x$. Một bên cộng 3, một bên cộng 8, có bao giờ bằng nhau không?"], "giai": ["Vế phải luôn hơn vế trái 5 đơn vị, nên phương trình vô nghiệm."] },
+        { "id": "a7", "dang": "dien", "tham": { "a": "2..5", "b": "1..9", "k": "2..9" }, "de": "Nam nghĩ một số. Nhân số đó với {a}, rồi trừ đi {b}, thì được {a*k-b}. Nam nghĩ số nào?", "pt": "{a}x - {b} = {a*k-b}", "dap": "{k}", "goi_y": ["Viết câu đố bằng chữ x: $~{a}x - {b} = {a*k-b}$", "Số nào trừ đi ${b}$ thì được ${a*k-b}$?"], "giai": ["$~{a}x - {b} = {a*k-b}$", "$~{a}x = {a*k}$", "$~x = {k}$"] }
+      ]
+    },
+    {
+      "id": "b",
+      "ten": "Giải phương trình bậc nhất",
+      "giang": [
+        { "dang": "chao", "noi": "Chào em! Hôm trước mình dò nghiệm bằng cách thử từng số. Nhưng nếu nghiệm là một trăm ba mươi bảy thì thử tới bao giờ? Phải có đường đi thẳng.", "bang": "Thử từng số? Hay **đi thẳng tới** nghiệm?" },
+        { "noi": "Đường ấy em đi từ lớp bảy rồi, chính là tìm x. Lên lớp tám, người ta gọi là giải phương trình. Tên mới, mà việc thì cũ.", "cot": ["Lớp 7: **tìm x**", "Lớp 8: **giải phương trình**"] },
+        { "xoa": true, "noi": "Năm x trừ ba mươi bằng không. Chuyển ba mươi sang vế phải, đổi dấu, được năm x bằng ba mươi.", "bang": "$~5x - 30 = 0$\n$~5x = 30$" },
+        { "noi": "Chia hai vế cho năm, x bằng sáu. Cuối bài, em viết thêm một câu kết luận cho đàng hoàng.", "bang": "$~x = 30 : 5 = 6$\nVậy nghiệm của phương trình là $~x = 6$" },
+        { "xoa": true, "noi": "Bài nào thuộc loại này cũng chỉ có hai bước. Một, chuyển số trơn sang vế phải. Hai, chia cho hệ số của x. Hết!", "bang": "**1.** Chuyển số sang vế phải, đổi dấu\n**2.** Chia hai vế cho hệ số của x" },
+        { "xoa": true, "noi": "Hệ số âm thì sao? Em nhìn bài này, rồi nghĩ thử xem: ở bước hai mình sẽ phải chia cho số mấy?", "bang": "$~-4x + 12 = 0$", "cho": 5 },
+        { "noi": "Chia cho âm bốn, phải mang theo cả dấu trừ. Âm mười hai chia âm bốn, âm chia âm ra dương, nên x bằng ba.", "bang": "$~-4x = -12$\n$~x = (-12) : (-4) = 3$" },
+        { "xoa": true, "noi": "Chia không hết thì cứ để phân số. Ba x cộng bảy bằng không, x bằng âm bảy phần ba. Nghiệm lẻ không có nghĩa là em làm sai đâu.", "bang": "$~3x + 7 = 0$\n$~3x = -7$\n$~x = -7/3$" },
+        { "xoa": true, "noi": "Muốn chắc ăn thì thay lại vào đề. Ba nhân âm bảy phần ba là âm bảy, cộng bảy thành không. Đúng rồi, khỏi lo.", "bang": "Thử lại: $3 * (-7/3) + 7 = -7 + 7 = 0$" },
+        { "xoa": true, "noi": "Đến lượt em. Đi đủ hai bước, rồi chọn nghiệm nhé.", "bang": "$~2x + 10 = 0$", "chon": ["$~x = 5$", "$~x = -5$", "$~x = -8$"], "dung": 1, "khen": "Đúng rồi, x bằng âm năm! Chuyển mười sang thành âm mười, chia hai. Hai bước gọn ghẽ.", "khen_lai": "Âm năm, chuẩn rồi! Thay lại vào đề, âm mười cộng mười bằng không. Em tự sửa được bài rồi đấy.", "sua": ["Thay năm vào thử xem: hai nhân năm cộng mười là hai mươi, chưa phải không. Số mười chuyển vế đã đổi dấu chưa? Em chọn lại xem.", null, "Âm mười thì em tìm đúng rồi. Nhưng số hai đang nhân với x, nên phải chia, chứ không phải cộng thêm hai. Em chọn lại xem."] },
+        { "xoa": true, "noi": "Có bạn giải ra x bằng không, rồi kết luận là vô nghiệm. Oan quá! Số không cũng là một số đàng hoàng, và ở đây nó chính là nghiệm.", "bang": "$~2x = 0$ có nghiệm là $~x = 0$" },
+        { "xoa": true, "dang": "mung", "noi": "Chuyển vế, rồi chia. Hai bước này em sẽ dùng từ giờ tới hết cấp ba. Vào luyện cho thành phản xạ nào!", "bang": "**Chuyển vế → Chia**, xong thì thử lại" }
+      ],
+      "ghi_nho": ["Hai bước: **chuyển số** sang vế phải (đổi dấu), rồi **chia** cho hệ số của x.", "Hệ số âm thì chia cho cả dấu âm của nó.", "$~x = 0$ vẫn là nghiệm, không phải vô nghiệm."],
+      "cau": [
+        { "id": "b1", "dang": "dien", "tham": { "a": "2..9", "k": "2..12" }, "de": "Giải phương trình $~{a}x - {a*k} = 0$", "dap": "{k}", "truoc": "x =", "goi_y": ["Chuyển $-{a*k}$ sang vế phải: $~{a}x = {a*k}$", "Chia hai vế cho ${a}$."], "giai": ["$~{a}x = {a*k}$", "$~x = {a*k} : {a} = {k}$"] },
+        { "id": "b2", "dang": "dien", "tham": { "a": "2..9", "k": "2..12" }, "de": "Giải phương trình $~{a}x + {a*k} = 0$", "dap": "{-k}", "truoc": "x =", "goi_y": ["${a*k}$ đi qua dấu bằng thì đổi dấu: $~{a}x = {-a*k}$", "Âm chia dương ra âm."], "giai": ["$~{a}x = {-a*k}$", "$~x = ({-a*k}) : {a} = {-k}$"] },
+        { "id": "b3", "dang": "dien", "kieu": "phan-so", "toi_gian": true, "tham": { "a": "2..7", "b": "1..9" }, "voi": ["ucln(a;b) = 1"], "de": "Giải phương trình $~{a}x + {b} = 0$", "dap": "{-b/a}", "truoc": "x =", "goi_y": ["$~{a}x = -{b}$", "Chia không hết thì để phân số. Dấu trừ đặt ở tử."], "giai": ["$~{a}x = -{b}$", "$~x = {-b/a}$"] },
+        { "id": "b4", "dang": "chon", "de": "Giải phương trình $~-7x + 21 = 0$", "dung": "$~x = 3$", "nhieu": [{ "c": "$~x = -3$", "vi": "$-21$ chia cho $-7$, âm chia âm ra dương." }, { "c": "$~x = -14$", "vi": "$-7$ đang nhân với $x$, nên phải chia, không phải cộng 7." }, { "c": "$~x = 28$", "vi": "$-7$ đang nhân với $x$, nên phải chia, không phải chuyển vế." }], "goi_y": ["$~-7x = -21$", "Chia hai vế cho $-7$, mang theo cả dấu trừ."], "giai": ["$~-7x = -21$", "$~x = (-21) : (-7) = 3$"] },
+        { "id": "b5", "dang": "tim-loi", "de": "Tìm dòng sai", "dong": ["$~-2x + 8 = 0$", "$~-2x = -8$", "$~x = -4$"], "sai": 2, "sua": "$~x = (-8) : (-2) = 4$", "goi_y": ["Ở dòng cuối, hai vế được chia cho 2 hay cho $-2$?"], "giai": ["Phải chia cho $-2$: $~x = (-8) : (-2) = 4$", "Thử lại: $-2 * 4 + 8 = 0$"] },
+        { "id": "b6", "dang": "sap-xep", "de": "Xếp các bước giải phương trình", "buoc": ["$~9 - 3x = 0$", "$~-3x = -9$", "$~x = (-9) : (-3)$", "$~x = 3$"], "goi_y": ["Chuyển số 9 sang vế phải trước, rồi mới chia."], "giai": ["Chuyển 9 sang vế phải, đổi dấu, rồi chia hai vế cho $-3$."] },
+        { "id": "b7", "dang": "ghep", "de": "Ghép phương trình với nghiệm của nó", "cap": [["$~2x - 8 = 0$", "$~x = 4$"], ["$~2x + 8 = 0$", "$~x = -4$"], ["$~8x - 2 = 0$", "$~x = 1/4$"], ["$~8x = 0$", "$~x = 0$"]], "goi_y": ["Chuyển số sang vế phải, rồi chia cho số đứng trước $x$."], "giai": ["$~2x = 8$ thì $~x = 4$", "$~2x = -8$ thì $~x = -4$", "$~8x = 2$ thì $~x = 2/8 = 1/4$", "$~8x = 0$ thì $~x = 0$"] }
+      ]
+    },
+    {
+      "id": "c",
+      "ten": "Dọn phương trình cho gọn",
+      "giang": [
+        { "dang": "chao", "noi": "Chào em! Phương trình này trông như một căn phòng bừa bộn. Bên nào cũng có x, lại còn đồ cất trong hộp. Dọn phòng thì em làm gì trước?", "bang": "$~3(x - 2) + 4 = x + 8$", "cho": 4 },
+        { "noi": "Mở hộp ra trước đã, tức là phá ngoặc. Ba x trừ sáu, cộng bốn. Gom hai số lại, còn ba x trừ hai.", "bang": "$~3x - 6 + 4 = x + 8$\n$~3x - 2 = x + 8$" },
+        { "xoa": true, "noi": "Rồi chia phòng làm hai góc: góc trái để x, góc phải để số. Bạn nào ở nhầm góc thì chuyển sang bên kia, và nhớ đổi dấu.", "bang": "$~3x - 2 = x + 8$\n$~3x - x = 8 + 2$" },
+        { "dang": "mung", "noi": "Hai x bằng mười, vậy x bằng năm. Căn phòng gọn gàng rồi! Bên trong sự bừa bộn, vẫn là bài hai bước em đã biết.", "bang": "$~2x = 10$\n$~x = 5$" },
+        { "xoa": true, "noi": "Thầy ghi lại thứ tự dọn dẹp nhé. Phá ngoặc, chuyển vế, thu gọn, rồi chia. Bài nào không có ngoặc thì bỏ qua việc đầu.", "bang": "**Phá ngoặc → Chuyển vế → Thu gọn → Chia**" },
+        { "xoa": true, "noi": "Nếu có mẫu số, thì làm thêm một việc trước tiên, là khử mẫu. Mẫu ở đây là hai và ba. Nhân cả hai vế với số nào, để hết sạch mẫu?", "bang": "$~(x + 1)/2 = (x + 3)/3$", "cho": 5 },
+        { "noi": "Nhân với sáu. Sáu chia hai được ba, sáu chia ba được hai. Mẫu biến mất, nhưng nhớ đeo ngoặc cho cả cái tử nhé.", "bang": "$~3(x + 1) = 2(x + 3)$" },
+        { "noi": "Từ đây thì toàn việc quen. Phá ngoặc, chuyển vế, và được x bằng ba.", "bang": "$~3x + 3 = 2x + 6$\n$~x = 3$" },
+        { "xoa": true, "noi": "Chỗ nhiều bạn mất điểm nhất là đây. Số một đứng riêng, không có mẫu, nên hay bị quên. Nhân sáu là nhân tất cả, kể cả nó.", "bang": "$~x/2 - 1 = x/3$\n$~3x - 6 = 2x$" },
+        { "xoa": true, "noi": "Em thử nhé. Đưa x về bên trái, đưa số về bên phải. Dòng nào chuyển vế đúng?", "bang": "$~5x + 4 = 2x - 11$", "chon": ["$~5x - 2x = -11 - 4$", "$~5x + 2x = -11 - 4$", "$~5x - 2x = -11 + 4$"], "dung": 0, "khen": "Đúng cả hai bạn! Hai x sang trái thành trừ hai x, bốn sang phải thành trừ bốn. Ai qua dấu bằng cũng đổi dấu.", "khen_lai": "Đủ cả hai rồi! Bạn nào chuyển chỗ cũng đã đổi dấu. Soát từng bạn như thế là chắc nhất.", "sua": [null, "Số bốn em đổi dấu đúng rồi. Còn hai x thì sao? Nó cũng vừa đi qua dấu bằng đấy. Em chọn lại xem.", "Hai x em đổi dấu đúng rồi. Còn số bốn thì sao? Nó cũng vừa đi qua dấu bằng đấy. Em chọn lại xem."] },
+        { "noi": "Thu gọn lại, được ba x bằng âm mười lăm. Nốt bước cuối nhé, x bằng bao nhiêu?", "bang": "$~3x = -15$", "chon": ["$~x = 5$", "$~x = -5$", "$~x = -18$"], "dung": 1, "khen": "Dọn xong cả căn phòng rồi! Từ một phương trình bừa bộn, em đã tìm ra tới tận nghiệm.", "khen_lai": "Ra âm năm rồi! Bước cuối mà vẫn soát lại cẩn thận, thầy rất thích.", "sua": ["Mười lăm chia ba đúng là năm. Nhưng âm mười lăm chia ba thì mang dấu gì? Em chọn lại xem.", null, "Số ba đang nhân với x. Muốn bỏ nó đi thì chia, chứ không trừ. Em chọn lại xem."] },
+        { "xoa": true, "dang": "mung", "noi": "Phương trình dài mấy cũng thế, em cứ dọn từng góc một. Mỗi dòng chỉ làm một việc, thì không rối. Vào dọn phòng thôi em!", "bang": "**Khử mẫu → Phá ngoặc → Chuyển vế → Thu gọn → Chia**" }
+      ],
+      "ghi_nho": ["Thứ tự: **khử mẫu, phá ngoặc, chuyển vế, thu gọn, chia**.", "Khử mẫu là nhân **mọi** số hạng của hai vế, kể cả số không có mẫu.", "Mỗi dòng chỉ nên làm một việc."],
+      "cau": [
+        { "id": "c1", "dang": "dien", "tham": { "d": "2..5", "c": "2..4", "b": "1..9", "k": "2..9" }, "de": "Giải phương trình $~{c+d}x + {b} = {c}x + {d*k+b}$", "dap": "{k}", "truoc": "x =", "goi_y": ["Đưa ${c}x$ sang vế trái, đưa ${b}$ sang vế phải, nhớ đổi dấu.", "$~{c+d}x - {c}x = {d*k+b} - {b}$"], "giai": ["$~{c+d}x - {c}x = {d*k+b} - {b}$", "$~{d}x = {d*k}$", "$~x = {k}$"] },
+        { "id": "c2", "dang": "dien", "tham": { "a": "2..5", "b": "1..6", "k": "-5..6" }, "voi": ["k != 0", "k + b != 0"], "de": "Giải phương trình $~{a}(x + {b}) = {a*(k+b)}$", "dap": "{k}", "truoc": "x =", "goi_y": ["Phá ngoặc: $~{a}x + {a*b} = {a*(k+b)}$", "Chuyển ${a*b}$ sang vế phải và đổi dấu."], "giai": ["$~{a}x + {a*b} = {a*(k+b)}$", "$~{a}x = {a*(k+b)} - {a*b} = {a*k}$", "$~x = {k}$"] },
+        { "id": "c3", "dang": "chon", "de": "Khử mẫu phương trình $~x/3 + 1 = x/2$ thì được dòng nào?", "dung": "$~2x + 6 = 3x$", "nhieu": [{ "c": "$~2x + 1 = 3x$", "vi": "Số 1 cũng phải nhân với 6." }, { "c": "$~3x + 6 = 2x$", "vi": "6 chia 3 được 2, nên bên trái là $2x$." }, { "c": "$~x + 1 = x$", "vi": "Không được xoá mẫu đi. Phải nhân hai vế với mẫu chung là 6." }], "goi_y": ["Nhân cả hai vế với 6.", "$6 * x/3 = 2x$ và $6 * 1 = 6$"], "giai": ["Nhân mọi số hạng với 6: $~2x + 6 = 3x$", "Giải tiếp thì được $~x = 6$"] },
+        { "id": "c4", "dang": "sap-xep", "de": "Xếp các bước giải phương trình", "buoc": ["$~2(x + 3) = 5x - 9$", "$~2x + 6 = 5x - 9$", "$~2x - 5x = -9 - 6$", "$~-3x = -15$", "$~x = 5$"], "goi_y": ["Phá ngoặc, chuyển vế, thu gọn, rồi chia."], "giai": ["Phá ngoặc, chuyển vế và đổi dấu, thu gọn, chia hai vế cho $-3$."] },
+        { "id": "c5", "dang": "tim-loi", "de": "Tìm dòng sai", "dong": ["$~4x - (x - 2) = 11$", "$~4x - x - 2 = 11$", "$~3x = 13$", "$~x = 13/3$"], "sai": 1, "sua": "$~4x - x + 2 = 11$, giải ra $~x = 3$", "goi_y": ["Trước ngoặc là dấu trừ. Cả hai số trong ngoặc đã đổi dấu chưa?"], "giai": ["$-2$ trong ngoặc bước ra phải thành $+2$.", "$~3x + 2 = 11$, nên $~3x = 9$ và $~x = 3$"] },
+        { "id": "c6", "dang": "dien", "tham": { "a": "1..9", "b": "2..5", "k": "2..6" }, "de": "Giải phương trình $~(x + {a})/{b} = {k}$", "dap": "{b*k-a}", "truoc": "x =", "goi_y": ["Nhân hai vế với ${b}$: $~x + {a} = {b*k}$"], "giai": ["$~x + {a} = {k} * {b} = {b*k}$", "$~x = {b*k} - {a} = {b*k-a}$"] },
+        { "id": "c7", "dang": "chon", "de": "Giải phương trình $~(x - 1)/2 = (x + 2)/3$", "dung": "$~x = 7$", "nhieu": [{ "c": "$~x = 3$", "vi": "Khi nhân, em quên đeo ngoặc cho tử, nên số 1 và số 2 chưa được nhân." }, { "c": "$~x = 1$", "vi": "$-3$ chuyển sang vế phải thì phải thành $+3$." }, { "c": "$~x = -7$", "vi": "Em thay lại xem: vế trái và vế phải có bằng nhau không?" }], "goi_y": ["Nhân hai vế với 6: $~3(x - 1) = 2(x + 2)$", "Phá ngoặc: $~3x - 3 = 2x + 4$"], "giai": ["$~3(x - 1) = 2(x + 2)$", "$~3x - 3 = 2x + 4$", "$~x = 4 + 3 = 7$"] }
+      ]
+    }
+  ]
+}

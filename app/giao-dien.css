@@ -35,7 +35,9 @@ h1, h2 { line-height: 1.22; font-weight: 800; text-wrap: balance; }
 button, input { font: inherit; color: inherit; }
 button { cursor: pointer; -webkit-user-select: none; user-select: none; touch-action: manipulation; }
 button:disabled { cursor: default; }
-:focus-visible { outline: 3.5px solid var(--cam); outline-offset: 3px; }
+/* Không vẽ khung quanh ô nhập hay nút đang chọn. Riêng máy tính, đi bằng phím Tab thì nút vẫn có viền để biết đang ở đâu */
+:focus { outline: none; }
+@media (hover: hover) and (pointer: fine) { button:focus-visible, a:focus-visible, summary:focus-visible { outline: 3px solid var(--xanh); outline-offset: 3px; } }
 [hidden] { display: none !important; }
 .phu { color: var(--muc-nhat); font-size: .86em; }
 .day { flex: 1; }

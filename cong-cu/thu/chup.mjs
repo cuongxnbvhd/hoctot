@@ -1,0 +1,41 @@
+// CHỤP BÀI ĐỂ XEM BẰNG MẮT: mỗi ý một ảnh ghép, gồm mọi nhịp giảng (lúc bảng đã hiện đủ) hoặc mọi câu hỏi.
+//   node cong-cu/thu/chup.mjs ps7            mọi ý của chặng ps7
+//   node cong-cu/thu/chup.mjs ps7/b          chỉ ý b
+//   thêm --cau để chụp câu hỏi thay cho bài giảng, --co=768x1024 để đổi cỡ màn
+import { join } from 'node:path';
+import { CHON, CO, TAM, cacChang, mayTinh, moApp, W } from './dk.mjs';
+import { TRA_LOI } from './tra-loi.mjs';
+const [rong, cao] = CO, cau = process.argv.includes('--cau'), app = await moApp(), c = await mayTinh();
+const viec = CHON.flatMap((x) => { const [ma, y] = x.split('/'); return cacChang([ma])[0].y.filter((k) => !y || k.id === y).map((k) => [ma, k]); });
+if (!viec.length) { console.log('Ghi mã chặng, ví dụ: node cong-cu/thu/chup.mjs ps7'); process.exit(1); }
+
+async function giang(m, ma, y) {
+  const anh = []; await m.js(`location.hash='#/hoc/y/${ma}/${y.id}'`);
+  for (const n of y.giang) {
+    await m.doi(`document.querySelector('.loi-giang')?.innerText.trim()===${JSON.stringify(n.noi.trim())}`, 7000);
+    if (n.chon) await m.doi(`document.querySelectorAll('.hoi-lop .lua').length>0`); else await m.doi(`![...document.querySelectorAll('.bang-viet .an')].length`, 5000);
+    if (!n.chon) await m.js(`document.querySelector('.nut-tron.chinh').click()`);      // dừng lại để chụp
+    anh.push(await m.chup());
+    if (n.chon) await m.js(`document.querySelectorAll('.hoi-lop .lua')[${n.dung ?? 0}].click()`);
+    else if (n !== y.giang.at(-1)) { await m.js(`document.querySelector('.nut-tron.chinh').click()`); if (n.cho) { await m.doi(`!!document.querySelector('.nghi')`); await m.nut('Em nghĩ xong rồi'); } }
+  }
+  return anh;
+}
+async function hoi(m, ma, y) {
+  const anh = []; await m.js(TRA_LOI);
+  for (const q of y.cau) {
+    await m.js(`const nd=await T.H.taiChang('${ma}'), y=nd.y.find(k=>k.id==='${y.id}'), het=y.cau; y.cau=het.filter(c=>c.id==='${q.id}'); T.K.kho().cau={}; window.dang?.dung(); window.dang=await (await import('/app/man-hinh/luot-hoc.js')).manHoc(document.getElementById('man'),{loai:'y',idChang:'${ma}',idY:'${y.id}'}); y.cau=het; T.nut('Bỏ qua');`);
+    anh.push(await m.chup()); await m.js(`T.tra(true);T.kt()`); await W(900); anh.push(await m.chup());
+  }
+  return anh;
+}
+await Promise.all([0, 1, 2].slice(0, viec.length).map(async (k) => {
+  const m = await c.may('m' + k, rong, cao, app.url); await m.mo(); await m.kho({ tieng: false, tocDo: 30 }); await m.mo();
+  while (viec.length) {
+    const [ma, y] = viec.shift(); await m.js(`location.hash='#/'`); await W(300);
+    const anh = await (cau ? hoi : giang)(m, ma, y), cot = rong > cao ? 3 : 5, w = 1560, moi = Math.floor(w / cot) - 4, f = `${ma}${y.id}${cau ? '-cau' : ''}-${rong}.png`;
+    const g = await c.may('ghép', w, Math.ceil(anh.length / cot) * (Math.round((moi * cao) / rong) + 6), 'about:blank'); await g.G('Page.navigate', { url: 'about:blank' }); await W(150);
+    await g.js(`document.body.style.margin=0;document.body.innerHTML=${JSON.stringify(anh.map((a) => `<img style="width:${moi}px;margin:2px;vertical-align:top" src="data:image/png;base64,${a}">`).join(''))}`); await W(500); await g.chup(f); console.log(join(TAM, f));
+  }
+}));
+await c.dong(); await app.tat(); process.exit();

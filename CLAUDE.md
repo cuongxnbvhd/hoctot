@@ -1,0 +1,116 @@
+# Học Tốt: bàn giao cho phiên làm việc sau
+
+App ôn Toán cấp 2 (sau này thêm Văn, Tiếng Anh), viết cho học sinh muốn lấy lại gốc. Học theo sách **Kết nối tri thức với cuộc sống**. Chạy **không cần mạng** trên một chiếc iPad cũ, bố mẹ xem tiến độ từ xa bằng điện thoại.
+
+Đang chạy thật tại https://cuongxnbvhd.github.io/hoctot/. Đẩy gì lên thì vài phút sau app trên iPad tự nhận, nên không đẩy bài làm dở.
+
+Ba file cần đọc, theo thứ tự:
+
+1. File này: luật chung và quy trình làm một mạch mới.
+2. [LO-TRINH.md](LO-TRINH.md): đã làm gì, tiếp theo làm gì, từng chặng dự kiến.
+3. [HUONG-DAN.md](HUONG-DAN.md) mục 6 và 8: giọng đọc, cách viết công thức, các dạng câu, các trường của một nhịp giảng. Đọc trước khi viết dòng nội dung đầu tiên.
+
+## Làm việc với chủ dự án
+
+- Trả lời bằng tiếng Việt, xưng em, gọi anh. Nói kết quả trước, tránh thuật ngữ kỹ thuật; chủ dự án không đọc mã.
+- **Mỗi lần đẩy lên mạng phải được anh đồng ý.** Trước đó chỉ ghi vào kho trên máy (`git commit`). Lời đồng ý của lần trước không dùng cho lần sau.
+- Giao diện (kiểu truyện tranh, chú sao la), giọng đọc và lối giảng **đã được duyệt**. Thêm bài thì giữ nguyên, không tự thiết kế lại.
+- Mỗi mạch làm trong một phiên riêng cho gọn. Làm xong một mạch thì cập nhật LO-TRINH.md.
+- Nói rõ điều chưa kiểm được. Máy không nghe được tiếng, nên phát âm phải nhờ anh nghe vài câu.
+
+## Luật không được phạm
+
+- **Kho trên GitHub là công khai.** Không đưa vào file, tên file, lời ghi commit hay địa chỉ web: tên thật, ảnh, tuổi, trường của người học, email hay mật khẩu của gia đình, file `hoc-tot-*.json`. Trong bài và khi thử, dùng tên chung như Minh, Nam, Hà.
+- Commit dùng danh tính noreply đã đặt sẵn trong kho này. Đừng đổi.
+- **Không đổi tên kho, không đổi địa chỉ app.** Kết quả học lưu theo địa chỉ, đổi là mất.
+- **Không đổi mã `id`** của chặng, ý, câu đã phát hành: kết quả của từng câu gắn với mã đó. Sửa lời, sửa số thì được.
+- Không đăng nhập, không xoá, không ghi thử vào kho Firebase thật. Bộ thử có kho giả riêng và chặn sẵn mọi lời gọi tới kho thật.
+- Mã phải chạy trên **Safari của iPadOS 15.8**: không dùng `:has`, CSS lồng nhau, container query, `dvh`, `structuredClone`, regex lookbehind. Không thêm thư viện, không thêm bước biên dịch.
+
+## Nền tảng
+
+Web thuần HTML, CSS, JavaScript, cài lên màn hình chính như app. `sw.js` lưu cả app lẫn bài và tiếng vào máy, khoảng 17 MB. Không có máy chủ riêng.
+
+| Chỗ | Việc |
+|---|---|
+| `noi-dung/` | Toàn bộ bài học, dạng JSON. Thêm mạch, thêm chặng, thêm môn chỉ sửa ở đây |
+| `noi-dung/toan/muc-luc.json` | Danh sách mạch và chặng của môn Toán, đúng thứ tự hiện trên bản đồ |
+| `noi-dung/am-thanh/` | Tiếng giảng và sổ `toan.json`, do công cụ tạo, không sửa tay |
+| `app/cong-thuc.js` | Đọc, vẽ và **tính** công thức. Nhờ tính được nên máy soát được đáp án |
+| `app/tao-cau.js`, `app/lich-on.js` | Đổi số ngẫu nhiên trong câu; hẹn ngày gặp lại câu đã làm (1, 3, 7, 16, 35 ngày) |
+| `app/hinh-ve.js` | Hình vẽ từ dữ liệu. Mới có `thanh` (thanh chia phần) và `truc` (trục số) |
+| `app/man-hinh/` | Bản đồ, giảng bài, làm bài, phụ huynh, bố mẹ xem |
+| `app/dong-bo.js`, `app/cau-hinh.js` | Gửi tiến độ lên Firebase bằng REST. Khoá web để công khai là bình thường, dữ liệu được giữ bằng luật trong `cong-cu/luat-firestore.txt` |
+| `cong-cu/kiem-tra.js`, `dong-goi.js` | Soát nội dung, rồi tạo `sw.js` (file này không nằm trong git, GitHub tự tạo lại) |
+| `cong-cu/thu/` | Các bộ thử tự động, chạy bằng Chrome ẩn |
+| `.github/workflows/phat-hanh.yml` | Đẩy lên nhánh `main` là GitHub soát lại rồi phát hành |
+
+Cây nội dung: môn → **mạch** (một ngọn núi) → **chặng** (một file) → **ý** (một bài giảng và 7 câu). Mỗi ý học chừng 10 đến 15 phút. Vào chặng mới có kiểm tra nhanh 5 câu, cuối chặng có thử thách 8 câu lấy sao.
+
+## Làm một mạch mới, từng bước
+
+Làm thẳng trong thư mục này, git giữ được bản cũ.
+
+1. **Chốt danh sách chặng** theo LO-TRINH.md. Tra từng bài trên mạng (vietjack.com hoặc loigiaihay.com, bộ Kết nối tri thức) để biết sách dạy tới đâu, gọi tên thế nào. Chỉ lấy thứ tự và từ ngữ chung, không chép lời văn hay bài tập của họ. Chỉ giữ thứ cần cho đích của mạch, bỏ phần rườm rà.
+2. **Viết trọn chặng đầu tiên**, tạo tiếng cho chặng đó, rồi mở app thử trong khung trình duyệt cho anh xem và nghe (`#/hoc/y/pt1/a` là vào thẳng ý a). Anh ưng mới viết tiếp. Mẫu về lời giảng: `noi-dung/toan/lop-6/ps1.json` (bài mở đầu) và `noi-dung/toan/lop-8/ps7.json` ý b (bài lớp 8 nối với lớp 6).
+3. Khai báo trong `muc-luc.json`. `id`, `ten`, `lop` phải trùng với file chặng.
+4. `node cong-cu/kiem-tra.js pt1` sau mỗi chặng, sửa tới khi hết lỗi.
+5. **Tự làm lại bằng tay** từng câu mà lệnh trên liệt kê là máy không soát được, rồi đọc lại mọi gợi ý và lời giải.
+6. Tạo tiếng (lệnh ở dưới). Sửa lời thì chạy lại, máy chỉ đọc câu mới. Mỗi câu mất vài giây.
+7. `node cong-cu/thu/chay.mjs <các chặng mới>`, rồi `node cong-cu/thu/chup.mjs <chặng>` và **mở ảnh ra xem bằng mắt** cả bảng lẫn câu hỏi. Có sửa mã trong `app/` thì chạy thêm `--app`.
+8. `node cong-cu/dong-goi.js`, commit trên máy, cập nhật LO-TRINH.md.
+9. Báo anh: đã có gì, thử được gì, chưa kiểm được gì. Hỏi anh có đẩy lên không.
+10. Anh đồng ý thì `git push`, đợi GitHub Actions xong, rồi `node cong-cu/thu/web-that.mjs <chặng mới>`.
+
+## Các lệnh
+
+```
+node cong-cu/kiem-tra.js [pt1]              soát nội dung; có mã chặng thì kể thêm chỗ máy không soát được
+node cong-cu/dong-goi.js                    soát và đóng gói; bài chưa có tiếng thì dừng
+node cong-cu/may-chu.js                     mở thử ở http://localhost:8123
+node cong-cu/thu/chay.mjs pt1 pt2           thử các chặng này (giảng, câu hỏi, tiếng), khoảng 1 phút cho hai chặng
+node cong-cu/thu/chay.mjs --app             thử khung: màn hình, cập nhật, tắt mạng, xem từ xa, khoảng 1 phút
+node cong-cu/thu/bai-giang.mjs pt1          chỉ thử phần giảng (cau-hoi.mjs: câu hỏi, tieng.mjs: tiếng)
+node cong-cu/thu/chup.mjs pt1/a [--cau]     ảnh ghép mọi nhịp giảng, hoặc mọi câu hỏi
+node cong-cu/thu/web-that.mjs               thử trang thật sau khi đẩy
+```
+
+Thêm `--co=768x1024` cho `bai-giang`, `cau-hoi`, `chup` để đổi cỡ màn. Ảnh nằm ở thư mục tạm `hoc-tot-thu`, lệnh nào cũng in ra đường dẫn. Trong ảnh, nút tốc độ không có chữ là do bộ thử chạy nhanh, không phải lỗi. Cần Node 22 trở lên và Chrome, máy này có đủ.
+
+Tạo tiếng: chủ dự án bấm đúp `Tao-giong.cmd`. Trong phiên làm việc thì gọi bằng Bash, bài dài nên chạy nền:
+
+```
+HF_HOME=D:/Hoc-Tot-giong-doc/mo-hinh HF_HUB_OFFLINE=1 PYTHONUTF8=1 D:/Hoc-Tot-giong-doc/moi-truong/Scripts/python.exe cong-cu/tao-giong.py pt1 pt2
+```
+
+Các file `.cmd` là để bấm đúp, có dòng chờ phím ở cuối. `Day-len.cmd` đẩy lên mạng thật.
+
+## Thế nào là một bài đạt
+
+**Lời giảng.** Bản đầu tiên từng bị chê là như máy đọc. Bản được duyệt theo sáu bước ghi ở HUONG-DAN.md mục 8. Ngoài ra:
+
+- Mỗi ý 10 đến 14 nhịp, mỗi nhịp một ý nhỏ, 2 đến 4 câu ngắn, `noi` không quá 180 ký tự kể cả dấu cách.
+- Mở bằng chuyện thật hoặc câu đố, cho đoán rồi mới dạy. Mỗi ý có ít nhất một chỗ để em nghĩ (`cho`) và một câu em tự làm (`chon`).
+- Mỗi lựa chọn sai phải đoán trúng chỗ em nghĩ nhầm và hỏi lại một câu. Không đưa đáp án, không nói "sai rồi" trống không.
+- Lời khen nói đúng việc em vừa làm được, và mỗi chỗ một khác. Trước khi xong, đọc lướt mọi câu mở đầu và câu khen trong mạch, thấy lặp thì đổi.
+- Có so sánh gần gũi: chia bánh, trên sao dưới vậy, phân số mặc áo có chữ. Kéo bài cũ sang bài mới: "bài này là bài lớp sáu có thêm chữ".
+- Toán xưng thầy, gọi em. Văn sau này xưng cô.
+
+**Lời nói và bảng tách nhau.** Lời nói (`noi`, `dap`, `khen`, `khen_lai`, `sua`) viết hết bằng chữ: "x bình phương trừ bốn", "âm ba phần tư", không có chữ số hay ký hiệu. Công thức để ở `bang` hoặc `cot`. Tránh viết tắt và chữ cái đứng lẻ ngoài x, y; chữ khác thì thêm cách đọc vào `CACH_DOC` trong `cong-cu/tao-giong.py`.
+
+**Bảng.** Không được cuộn trên iPad. Quá khoảng 4 dòng phân số thì thêm `"xoa": true` để sang bảng mới. Trên điện thoại (chỉ bố mẹ xem) thì cuộn được.
+
+**Câu hỏi.** Mỗi ý 7 câu, đi từ dễ đến vừa, trộn ba, bốn dạng trong năm dạng. Bài tính toán thì chừng ba câu có `tham` để đổi số; bài chữ nhiều, đổi số ra kết quả xấu thì thôi. Câu `chon`: mỗi đáp án nhiễu là một lỗi thật hay gặp, có `vi` giải thích; đáp án là số hay biểu thức thì có `bang` để máy soát. Câu nào cũng có `goi_y` từng bước và `giai`.
+
+Vài bài của mạch 1 viết trước khi có chuẩn này nên chưa đủ `vi` và `goi_y`. Theo chuẩn, đừng theo chỗ thiếu.
+
+**Mức độ.** Lớp 6 đến 8 là để lấy lại gốc: dễ hiểu, dễ làm, thấy mình làm được. Không đề thi, không đồng hồ, không câu đúng/sai bốn ý. Những thứ đó để dành cho lớp 9.
+
+## Chỗ hay vấp
+
+- Công cụ soát tính được đẳng thức, so sánh và những đáp số ghi ở HUONG-DAN.md mục 8. Dòng có `~` ở đầu thì nó bỏ qua, nên nghiệm của phương trình `$~2x + 3 = 7$` chưa có gì soát. Xem việc nền của mạch 2 trong LO-TRINH.md. Đổi thứ tự hai bước trong `sap-xep`, viết sai lời trong gợi ý thì nó cũng không biết.
+- Khai báo mạch vào `muc-luc.json` là mạch hiện ngay trên bản đồ. Bài chưa có tiếng thì `dong-goi.js` không đóng gói, cả ở máy này lẫn trên GitHub, nên không lên iPad được. Cần thử trên máy thì thêm `--chua-du-tieng`.
+- Câu `tim-loi`: máy coi các dòng là một chuỗi biểu thức bằng nhau. Dòng nào không phải kiểu đó thì đặt `"khong_kiem": true` và tự soát.
+- `soat-tieng` in ra vài dòng "mốc 1/2 câu" là bình thường: chữ sáng lên lệch lời một chút ở câu đó. Đáng lo là "vỡ tiếng", "dài khác sổ", "nhịp".
+- Bộ thử hỏng thì xem lỗi ở bài hay ở phép đo trước khi sửa. Chạy riêng bộ đó một lần nữa để chắc.
+- Bộ thử chỉ nói bài chạy đúng, không nói bài hay. Phần đó phải tự đọc và cho anh xem.

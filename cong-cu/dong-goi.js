@@ -7,9 +7,11 @@ import { fileURLToPath } from 'node:url';
 import { soat } from './kiem-tra.js';
 
 const goc = join(dirname(fileURLToPath(import.meta.url)), '..');
-const { loi, tom } = soat();
+const { loi, tom, thieuTieng } = soat();
 console.log(tom);
 if (loi.length) { console.log(`Chưa đóng gói vì còn ${loi.length} lỗi:`); loi.slice(0, 40).forEach((l) => console.log(' - ' + l)); process.exit(1); }
+// Bài chưa có tiếng là bài còn làm dở: dừng ở đây để không lỡ đẩy tới iPad. Thử trên máy thì thêm --chua-du-tieng
+if (thieuTieng.length && !process.argv.includes('--chua-du-tieng')) { console.log(`Chưa đóng gói vì chưa có tiếng giảng ở: ${thieuTieng.join(', ')}. Chạy Tao-giong.cmd rồi làm lại.`); process.exit(1); }
 
 const quet = (d) => readdirSync(d, { withFileTypes: true }).flatMap((f) => (f.isDirectory() ? quet(join(d, f.name)) : [join(d, f.name)]));
 const file = ['index.html', 'manifest.webmanifest', ...['app', 'noi-dung', 'hinh'].flatMap((d) => quet(join(goc, d)).map((f) => relative(goc, f).split(sep).join('/')))].sort();

@@ -104,7 +104,7 @@ Nội dung nằm trong `noi-dung/`:
 | Thêm môn | Thêm thư mục môn (có `muc-luc.json`), khai báo trong `mon.json` |
 | Đổi mốc núi | Sửa `moc-nui.json` |
 
-Sau khi sửa, bấm đúp **Dong-goi.cmd**. Công cụ sẽ soát mọi công thức và đáp án, báo rõ câu nào sai, và chỉ đóng gói khi không còn lỗi. Vừa ý rồi thì bấm **Day-len.cmd** để gửi tới iPad (mục 3).
+Sau khi sửa, bấm đúp **Dong-goi.cmd**. Công cụ soát công thức và những đáp án tính được, báo rõ câu nào sai, và chỉ đóng gói khi không còn lỗi và bài đã có tiếng. Vừa ý rồi thì bấm **Day-len.cmd** để gửi tới iPad (mục 3).
 
 ### Cách viết công thức (giữa hai dấu `$`)
 
@@ -118,9 +118,26 @@ Sau khi sửa, bấm đúp **Dong-goi.cmd**. Công cụ sẽ soát mọi công t
 
 ### Năm dạng câu hỏi
 
-`chon` (chọn đáp án), `dien` (điền số), `sap-xep` (xếp các bước), `ghep` (ghép cặp), `tim-loi` (bắt lỗi). Cách nhanh nhất để viết câu mới là chép một câu cùng dạng rồi sửa.
+Cách nhanh nhất để viết câu mới là chép một câu cùng dạng rồi sửa. Câu nào cũng có `id` (chữ của ý và số, như `a1`, không trùng trong chặng), `dang`, `de`, `goi_y` (danh sách gợi ý từng bước), `giai` (danh sách dòng lời giải, bắt buộc); thêm `hinh` nếu cần.
 
-Câu có `"tham"` tự đổi số mỗi lần làm. Ví dụ `"tham": { "a": "1..5" }` thì `{a}` là một số từ 1 đến 5.
+| `dang` | Trường riêng |
+|---|---|
+| `chon` chọn đáp án | `dung`: chữ của đáp án đúng. `nhieu`: các đáp án sai, viết `{"c": "$2/3$", "vi": "vì sao sai"}`. `bang`: biểu thức gốc, không có dấu `$`, để máy soát đáp án |
+| `dien` điền số | `dap`: đáp số. `kieu`: `"phan-so"` thì có ô tử và ô mẫu. `toi_gian`: bắt rút gọn. `truoc`, `don_vi`: chữ đứng trước và sau ô |
+| `sap-xep` xếp các bước | `buoc`: viết đúng thứ tự, app tự xáo |
+| `ghep` ghép cặp | `cap`: `[["trái", "phải"], ...]` |
+| `tim-loi` bắt lỗi | `dong`: các dòng bài giải. `sai`: dòng sai, **đếm từ 0**. `sua`: viết lại cho đúng. `khong_kiem`: tắt soát khi các dòng không phải chuỗi bằng nhau |
+
+Máy tự tính được đáp số của câu `dien` khi đề có dạng `$~... = ?$`, hoặc cả đề là một trong các mẫu `Tính: $...$`, `Rút gọn về tối giản: $...$`, `Tính rồi rút gọn: $...$`, `Rút gọn rồi tính: $...$`. Đề kiểu khác thì phải tự làm lại. Gõ `node cong-cu/kiem-tra.js ps7` để xem trong chặng ps7 câu nào máy không soát được.
+
+Câu có `"tham"` tự đổi số mỗi lần làm. `"tham": { "a": "1..5", "b": "3|5|7" }` thì `{a}` là một số từ 1 đến 5, `{b}` là một trong ba số. Trong ngoặc nhọn tính được luôn: `{a*b}`, `{-a}`. `"voi": ["a < b", "ucln(a;b) = 1"]` là điều kiện của số. Số có thể âm thì viết `({a})` khi đứng sau dấu phép tính. Đơn vị ngay sau công thức thì nối bằng dấu cách không ngắt `\u00a0` để khỏi rớt dòng.
+
+### Khung một file chặng
+
+```json
+{ "id": "pt1", "ten": "...", "lop": 6, "sgk": "Toán 6, Bài 13", "mo_ta": "một, hai câu",
+  "y": [ { "id": "a", "ten": "...", "giang": [các nhịp], "ghi_nho": ["..."], "cau": [các câu] } ] }
+```
 
 ### Một nhịp giảng bài
 
@@ -131,10 +148,13 @@ Câu có `"tham"` tự đổi số mỗi lần làm. Ví dụ `"tham": { "a": "1
 | Thêm vào nhịp | Tác dụng |
 |---|---|
 | `"xoa": true` | xoá bảng trước khi viết |
+| `"cot": ["$3/5$", "$(x + 1)/(x - 2)$"]` | hai cột cạnh nhau để so sánh; dòng sau viết `$= ...$` thì nối tiếp cột đó |
+| `"hinh": {"loai": "thanh", "ds": [{"tu": 3, "mau": 4, "nhan": "$3/4$"}]}` | thanh chia phần, tô màu 3 trong 4 phần |
+| `"hinh": {"loai": "truc", "tu": -4, "den": 4, "chia": 1, "diem": [{"x": "-3", "nhan": "$-3$"}]}` | trục số từ −4 đến 4; `chia` là số vạch trong một đơn vị |
 | `"cho": 4` | nói xong thì im lặng 4 giây cho em nghĩ, có nút "Em nghĩ xong rồi" |
-| `"dang": "mung"` | dáng của chú sao la: `chao`, `noi`, `nghi`, `mung`, `dong-vien` |
+| `"dang": "mung"` | dáng của chú sao la: `chao`, `noi`, `nghi`, `mung`, `dong-vien`, `leo` |
 | `"chon"`, `"doan": true`, `"dap"` | đoán thử, không chấm; mỗi lựa chọn một câu đáp lại |
-| `"chon"`, `"dung"`, `"khen"`, `"sua"` | câu hỏi giữa giờ. `"sua"` viết thành danh sách thì mỗi lựa chọn sai có gợi ý riêng và em được chọn lại; `"khen_lai"` là câu khen khi em tự sửa được |
+| `"chon"`, `"dung"`, `"khen"`, `"sua"` | câu hỏi giữa giờ. Ở đây `"dung"` là **số thứ tự** của lựa chọn đúng, đếm từ 0 (khác với câu hỏi `chon`). `"sua"` viết thành danh sách, ô của lựa chọn đúng để `null`, thì mỗi lựa chọn sai có gợi ý riêng và em được chọn lại; `"khen_lai"` là câu khen khi em tự sửa được |
 
 ### Viết lời giảng cho ra lời thầy cô
 
@@ -152,7 +172,8 @@ Viết như đang nói với một em: Toán xưng thầy, Văn xưng cô, câu 
 ## 9. Trong thư mục có gì
 
 - `app/`: khung chung. `giao-dien.css` là màu sắc và nút, `nhan-vat.js` là chú sao la, `canh-nui.js` là cảnh núi, `man-hinh/` là các màn hình, `dang-cau/` là các dạng câu hỏi, `phong/` là phông Be Vietnam Pro.
-- `noi-dung/`: bài học. `hinh/`: biểu tượng. `cong-cu/`: soát lỗi, đóng gói, chạy thử.
+- `noi-dung/`: bài học. `hinh/`: biểu tượng. `cong-cu/`: soát lỗi, đóng gói, chạy thử; `cong-cu/thu/` là các bộ thử tự động.
 - `app/dong-bo.js`: gửi và nhận tiến độ. `app/cau-hinh.js`: địa chỉ kho của gia đình, để trống thì app không gửi gì ra ngoài.
 - `.github/workflows/phat-hanh.yml`: việc GitHub tự làm mỗi lần đẩy bài lên.
 - `sw.js`: do công cụ đóng gói tự tạo, không sửa tay.
+- `CLAUDE.md`: bản bàn giao để mỗi phiên làm việc mới với Claude đọc trước. `LO-TRINH.md`: đã có bài nào, sắp làm bài nào.

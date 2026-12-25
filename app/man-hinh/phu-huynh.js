@@ -6,6 +6,7 @@ import { cacCon, chonCon, oDangNhap } from './bo-me.js';
 import { mach, taiChang, tinhTrang, timCau, viecTiep } from '../hoc-lieu.js';
 import { bayNgay, chuoiNgay } from '../lich-on.js';
 import { coGiong, tenGiong } from '../giong-noi.js';
+import { saoLa } from '../nhan-vat.js';
 
 let daMo = false;
 const phut = (g) => Math.round(g / 60);
@@ -42,22 +43,23 @@ function bieuDo() {
   const chuGiai = h('p.phu', { 'aria-live': 'polite' }, 'Chạm vào từng cột để xem chi tiết.');
   const xem = (d) => { chuGiai.textContent = `${ten(d)}: ${d.phut} phút, ${d.cau} câu, đúng ngay ${d.dung} câu.`; };
   return h('figure.bieu-do', {}, h('div.cot-cac-ngay', {}, ds.map((d, i) => h('button.cot-ngay', { type: 'button', 'aria-label': `${ten(d)}, ${d.phut} phút`, onclick: () => xem(d), onpointerenter: () => xem(d), onfocus: () => xem(d) },
-    h('span.than-cot', {}, (i === cao && d.phut) || i === 6 ? h('b', {}, `${d.phut}`) : null, h('i', { style: `height:${(d.phut / max) * 100}%` })), h('span', {}, ten(d))))), chuGiai,
-  h('details', {}, h('summary', {}, 'Xem dạng bảng'), h('table', {}, h('thead', {}, h('tr', {}, ['Ngày', 'Phút', 'Số câu', 'Đúng ngay'].map((t) => h('th', {}, t)))), h('tbody', {}, ds.map((d) => h('tr', {}, [ten(d), d.phut, d.cau, d.dung].map((t) => h('td', {}, t))))))));
+    h('span.than-cot', {}, (i === cao && d.phut) || i === 6 ? h('b', {}, `${d.phut}`) : null, h('i', { style: `height:${(d.phut / max) * 100}%` })), h('span', {}, ten(d))))), h('div.duoi-bieu-do', {}, chuGiai,
+  h('details', {}, h('summary', {}, 'Xem dạng bảng'), h('table', {}, h('thead', {}, h('tr', {}, ['Ngày', 'Phút', 'Số câu', 'Đúng ngay'].map((t) => h('th', {}, t)))), h('tbody', {}, ds.map((d) => h('tr', {}, [ten(d), d.phut, d.cau, d.dung].map((t) => h('td', {}, t)))))))));
 }
 
 // Trên iPad của con: bật gửi tiến độ để bố mẹ xem ở máy khác
 function theTuXa(goc) {
-  const the = h('section');
+  const the = h('section.xa');
   const ve = async (cu) => {
     const tk = taiKhoan(), dau = h('h2', {}, 'Bố mẹ xem từ xa');
+    the.classList.toggle('rong', !tk);
     if (!tk) { the.replaceChildren(dau, h('p', {}, 'Đăng nhập một lần trên máy này. Sau đó bố mẹ mở app ở điện thoại hoặc máy tính, đăng nhập cùng tài khoản là thấy app của con.'), oDangNhap('hoc', sauDangNhap, 'Bật xem từ xa')); return; }
     if (cu) {
       the.replaceChildren(dau, h('p', {}, 'Tài khoản này đã có tiến độ từ trước. Cháu học tiếp phần nào?'), h('div.hang-nut', {}, cu.map((d) => h('button.nut.vien', { type: 'button', onclick: () => { const { ma } = kho(); thayKho({ ...d.dl, ma }); nhanTiep(d.id); trang(goc); } }, `${d.ten}, ${d.dl.met.toLocaleString('vi-VN')} m`)), h('button.nut.vien', { type: 'button', onclick: () => { nhanTiep(null); ve(); } }, 'Bắt đầu mới')));
       return;
     }
     if (tk.cho) { the.replaceChildren(dau, h('p.phu', { role: 'status' }, tk.loi || 'Đang xem tài khoản đã có tiến độ chưa…'), ...(tk.loi ? [h('div.hang-nut', {}, h('button.nut-phu', { type: 'button', onclick: sauDangNhap }, 'Thử lại'), h('button.nut-phu', { type: 'button', onclick: () => { dangXuat(); ve(); } }, 'Đăng xuất'))] : [])); return; }
-    the.replaceChildren(dau, h('p', {}, `Đang gửi tới ${tk.email}.`), h('p.phu', {}, tk.loi ? `${tk.loi} Sẽ tự gửi lại khi có mạng.` : tk.luc ? `Lần gửi gần nhất: ${cachDay(tk.luc)}.` : 'Đang gửi lần đầu…'),
+    the.replaceChildren(dau, h('p', {}, `Đang gửi tới ${tk.email}. Bố mẹ đăng nhập tài khoản này ở máy khác là thấy app của con.`), h('p.phu', {}, tk.loi ? `${tk.loi} Sẽ tự gửi lại khi có mạng.` : tk.luc ? `Lần gửi gần nhất: ${cachDay(tk.luc)}.` : 'Đang gửi lần đầu…'),
       h('div.hang-nut', {}, h('button.nut-phu', { type: 'button', onclick: () => gui() }, 'Gửi ngay'), h('button.nut-phu', { type: 'button', onclick: () => { dangXuat(); ve(); } }, 'Ngừng gửi')));
   };
   async function sauDangNhap() {
@@ -78,7 +80,7 @@ function theTuXa(goc) {
 // Bố mẹ xem từ xa: hôm nay thế nào, con đang ở đâu
 async function theHomNay() {
   const n = kho().ngay[ngayISO()], m = mach.find((x) => x.id === kho().mach) || mach[0], t = await viecTiep(m), ds = cacCon();
-  return h('section.rong', {}, ds.length > 1 ? h('div.hang-nut', {}, ds.map((d) => h('button.nut-phu', { type: 'button', 'aria-pressed': String(d.dang), onclick: () => { chonCon(d.id); location.hash = '#/'; } }, d.ten))) : null,
+  return h('section.rong.hom-nay', {}, ds.length > 1 ? h('div.hang-nut', {}, ds.map((d) => h('button.nut-phu', { type: 'button', 'aria-pressed': String(d.dang), onclick: () => { chonCon(d.id); location.hash = '#/'; } }, d.ten))) : null,
     h('h2', {}, n && n.cau ? `Hôm nay ${kho().ten} đã học ${phut(n.giay) || 'chưa tới 1'} phút, làm ${n.cau} câu, đúng ngay ${n.dung} câu` : `Hôm nay ${kho().ten} chưa làm câu nào`),
     t ? h('p', {}, `Đang ở chặng ${m.chang.indexOf(t.chang) + 1} trên ${m.chang.length}: ${t.chang.ten}. Việc tiếp theo: ${t.ten}.`) : h('p', {}, 'Đã lấy đủ sao của mạch này.'));
 }
@@ -102,11 +104,11 @@ async function trang(goc) {
   const nghe = Object.entries(kho().y).filter(([k]) => k.startsWith('nghe:')).reduce((a, [, v]) => a + v, 0);
 
   const dsQua = h('ul.ds-qua');
-  const veQua = () => dsQua.replaceChildren(...kho().thuong.slice().sort((a, b) => a.met - b.met).map((x) => h('li', {}, h('span', {}, `${x.met.toLocaleString('vi-VN')} m: ${x.qua}`),
-    x.nhan ? h('span.phu', {}, 'Đã trao') : xem ? h('span.phu', {}, kho().met < x.met ? 'Chưa tới' : 'Đã đạt, chưa trao') : h('button.nut-phu', { type: 'button', disabled: kho().met < x.met, onclick: () => { x.nhan = true; luu(); veQua(); } }, 'Đánh dấu đã trao'),
+  const veQua = () => dsQua.replaceChildren(...kho().thuong.slice().sort((a, b) => a.met - b.met).map((x) => h('li', {}, h('span', {}, h('b', {}, `${x.met.toLocaleString('vi-VN')}\u00a0m`), ` ${x.qua}`),
+    x.nhan ? h('span.phu', {}, 'Đã trao') : kho().met < x.met ? h('span.phu', {}, `Còn ${(x.met - kho().met).toLocaleString('vi-VN')} m`) : xem ? h('span.phu', {}, 'Đã đạt, chưa trao') : h('button.nut-phu', { type: 'button', onclick: () => { x.nhan = true; luu(); veQua(); } }, 'Trao quà'),
     xem ? null : h('button.nut-tron.nho', { type: 'button', 'aria-label': 'Xoá phần thưởng', onclick: () => { kho().thuong.splice(kho().thuong.indexOf(x), 1); luu(); veQua(); } }, hinh('dong')))));
   veQua();
-  const met = h('input', { type: 'number', inputmode: 'numeric', min: '10', step: '10', id: 'q-met', placeholder: '200' }), qua = h('input', { type: 'text', id: 'q-ten', maxlength: '60', placeholder: 'Đi đá bóng cuối tuần' });
+  const met = h('input', { type: 'number', inputmode: 'numeric', min: '10', step: '10', id: 'q-met', placeholder: '200' }), qua = h('input', { type: 'text', id: 'q-ten', maxlength: '60', placeholder: 'Đi đá bóng' });
   const bao = h('p.phu', { 'aria-live': 'polite' }, kho().saoLuu ? `Lần sao lưu gần nhất: ${kho().saoLuu}` : 'Chưa sao lưu lần nào.');
 
   async function saoLuu() {
@@ -127,15 +129,17 @@ async function trang(goc) {
     h('header', {}, h('button.nut-tron', { type: 'button', 'aria-label': 'Về bản đồ', onclick: veNha }, hinh('lui')), h('h1', {}, `Việc học của ${kho().ten}`)),
     h('div.luoi', {},
       homNayXa,
-      h('section.rong', {}, h('h2', {}, 'Số phút học 7 ngày qua'), h('dl.so-lieu', {}, h('div', {}, h('dt', {}, 'Tổng cộng'), h('dd', {}, `${phut(tong.giay)} phút`)), h('div', {}, h('dt', {}, 'Đúng ngay lần đầu'), h('dd', {}, tong.cau ? `${Math.round((tong.dung / tong.cau) * 100)}%` : 'Chưa có')), h('div', {}, h('dt', {}, 'Chuỗi ngày học'), h('dd', {}, `${chuoiNgay()} ngày`)), h('div', {}, h('dt', {}, 'Nghe hết bài giảng'), h('dd', {}, `${nghe} lần`))), bieuDo()),
-      h('div.cot', {},
-        h('section', {}, h('h2', {}, 'Phần đang yếu'), yeu.length ? h('ul.ds', {}, yeu.map((t) => h('li', {}, h('b', {}, t.ten), h('span.phu', {}, `${t.chang}. Sai ${t.s} trong ${t.d + t.s} lần làm`)))) : h('p', {}, tong.cau ? 'Chưa thấy phần nào yếu rõ rệt.' : 'Cháu làm vài lượt thì mục này mới có số liệu.')),
-        h('section', {}, h('h2', {}, 'Phần thưởng'), h('p', {}, `Mỗi câu đúng ngay được 10 m, mỗi lượt khoảng 50 đến 70 m. Cháu đang ở ${kho().met.toLocaleString('vi-VN')} m.`), dsQua, xem && !kho().thuong.length ? h('p.phu', {}, 'Chưa đặt phần thưởng nào.') : null,
-        xem ? null : h('form.them-qua', { onsubmit: (e) => { e.preventDefault(); const m = parseInt(met.value, 10), q = qua.value.trim(); if (!(m > 0) || !q) return; kho().thuong.push({ met: m, qua: q, nhan: false }); luu(); met.value = qua.value = ''; veQua(); } }, h('label', { for: 'q-met' }, 'Mốc (m)'), met, h('label', { for: 'q-ten' }, 'Phần thưởng'), qua, h('button.nut.vien', { type: 'submit' }, 'Thêm')))),
-      h('div.cot', {},
-        h('section', {}, h('h2', {}, 'Các chặng'), h('ul.ds', {}, cacChang.map((x) => h('li.hang', {}, h('span', {}, x.c.ten), h('span.phu', {}, trangThai(x), ' ', sao(tinhTrang(x.c.id).sao)))))),
-        !xem && coKho() ? theTuXa(goc) : null,
-        xem ? null : h('section', {}, h('h2', {}, 'Giọng giảng bài'), h('p', {}, coGiong() ? `Bài có tiếng tạo sẵn thì phát tiếng đó. Bài chưa có thì dùng giọng "${tenGiong()}" của máy.` : 'Bài có tiếng tạo sẵn thì phát tiếng đó. Bài chưa có thì chỉ chạy chữ, vì máy này chưa có giọng đọc tiếng Việt. Trên iPad: Cài đặt, Trợ năng, Nội dung được đọc, Giọng nói, Tiếng Việt.')),
-        xem ? null : h('section', {}, h('h2', {}, 'Sao lưu'), h('p', {}, coKho() ? 'Bật "Bố mẹ xem từ xa" thì tiến độ có thêm một bản trong kho gia đình. Chưa bật thì xoá biểu tượng app là mất, nên mỗi tuần sao lưu một lần.' : 'Tiến độ chỉ nằm trong máy này. Xoá biểu tượng app là mất, nên mỗi tuần sao lưu một lần.'), h('div.hang-nut', {}, h('button.nut.vien', { type: 'button', onclick: saoLuu }, 'Sao lưu'), h('button.nut.vien', { type: 'button', onclick: () => chonFile.click() }, 'Khôi phục'), nutXoa, chonFile), bao)))));
+      h('section.rong.bay-ngay', {}, h('h2', {}, 'Số phút học 7 ngày qua'),
+        h('dl.so-lieu', {}, [['Tổng cộng', `${phut(tong.giay)} phút`], ['Đúng ngay lần đầu', tong.cau ? `${Math.round((tong.dung / tong.cau) * 100)}%` : 'Chưa có'], ['Chuỗi ngày học', `${chuoiNgay()} ngày`], ['Nghe hết bài giảng', `${nghe} lần`]].map(([t, so]) => h('div', {}, h('dt', {}, t), h('dd', {}, so)))), bieuDo()),
+      h('section.rong', {}, h('h2', {}, 'Các chặng'), h('ol.cac-chang', {}, cacChang.map((x, i) => { const t = tinhTrang(x.c.id).sao, tt = trangThai(x); return h('li' + (t ? '.xong' : tt === 'Chưa học' ? '' : '.dang'), {}, h('span.so-chang', { 'aria-hidden': 'true' }, String(i + 1)), h('b', {}, x.c.ten), h('span.tt-chang', {}, h('span.phu', {}, tt), sao(t))); }))),
+      h('section', {}, h('h2', {}, 'Phần đang yếu'), yeu.length ? h('ul.ds', {}, yeu.map((t) => h('li', {}, h('b', {}, t.ten), h('span.phu', {}, `${t.chang}. Sai ${t.s} trong ${t.d + t.s} lần làm`)))) : null, yeu.length ? (yeu.length < 4 ? h('div.chua-co.loi-khuyen', {}, saoLa('chao'), h('p', {}, 'Cho cháu nghe lại bài giảng phần này, rồi mới làm bài.')) : null) : h('div.chua-co', {}, saoLa('chao'), h('p', {}, tong.cau ? 'Chưa thấy phần nào yếu rõ rệt.' : 'Cháu làm vài lượt thì mục này mới có số liệu.'))),
+      h('section', {}, h('h2', {}, 'Phần thưởng'), h('p', {}, `Mỗi câu đúng ngay được 10 m, mỗi lượt khoảng 50 đến 70 m. Cháu đang ở ${kho().met.toLocaleString('vi-VN')}\u00a0m.`), dsQua, xem && !kho().thuong.length ? h('p.phu', {}, 'Chưa đặt phần thưởng nào.') : null,
+        xem ? null : h('form.them-qua', { onsubmit: (e) => { e.preventDefault(); const m = parseInt(met.value, 10), q = qua.value.trim(); if (!(m > 0) || !q) return; kho().thuong.push({ met: m, qua: q, nhan: false }); luu(); met.value = qua.value = ''; veQua(); } }, h('div.o-moc', {}, h('label', { for: 'q-met' }, 'Mốc (m)'), met), h('div', {}, h('label', { for: 'q-ten' }, 'Phần thưởng'), qua), h('button.nut.vien', { type: 'submit' }, 'Thêm'))),
+      ...(xem ? [] : [
+        h('h2.nhom', {}, 'Cài đặt máy này'),
+        coKho() ? theTuXa(goc) : null,
+        h('section', {}, h('h2', {}, 'Sao lưu'), h('p', {}, coKho() ? 'Đã bật "Bố mẹ xem từ xa" thì kho gia đình giữ thêm một bản. Chưa bật thì mỗi tuần sao lưu một lần, vì xoá app là mất.' : 'Tiến độ chỉ nằm trong máy này. Xoá biểu tượng app là mất, nên mỗi tuần sao lưu một lần.'), bao, h('div.hang-nut', {}, h('button.nut-phu', { type: 'button', onclick: saoLuu }, 'Sao lưu'), h('button.nut-phu', { type: 'button', onclick: () => chonFile.click() }, 'Khôi phục'), nutXoa, chonFile)),
+        h('section.giong', {}, h('h2', {}, 'Giọng giảng bài'), h('p', {}, coGiong() ? `Bài có tiếng tạo sẵn thì phát tiếng đó. Bài chưa có thì dùng giọng "${tenGiong()}" của máy.` : 'Bài có tiếng tạo sẵn thì phát tiếng đó. Bài chưa có thì chỉ chạy chữ, vì máy này chưa có giọng đọc tiếng Việt. Trên iPad: Cài đặt, Trợ năng, Nội dung được đọc, Giọng nói, Tiếng Việt.')),
+      ]))));
   goc.querySelector('.phu-huynh').scrollTop = cuon;
 }

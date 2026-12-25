@@ -35,6 +35,8 @@ iPad gửi tiến độ lên một kho riêng của gia đình trên Firebase (c
 
 ### Tạo kho, làm một lần trên máy tính
 
+**Đã làm ngày 25/12/2026:** dự án `hoctot-f5261`, đặt ở Singapore, gói miễn phí. Chỉ cần làm lại các bước dưới nếu muốn lập kho khác. Đổi mật khẩu gia đình: vào Firebase, **Authentication**, thẻ **Users**.
+
 Tên nút trên trang Firebase có thể khác đôi chút.
 
 1. Vào https://console.firebase.google.com bằng tài khoản Google, tạo một dự án mới. Google Analytics không cần, tắt đi.
@@ -43,7 +45,7 @@ Tên nút trên trang Firebase có thể khác đôi chút.
 4. Mục **Authentication** (trong Security), bấm **Get started**, mở thẻ **Sign-in method**, bật **Email/Password**, bấm **Save**.
 5. Thẻ **Users**, bấm **Add user**: nhập email và một mật khẩu riêng cho gia đình. Bố và mẹ dùng chung tài khoản này.
 6. Thẻ **Settings**, mục **User actions**: nếu có ô cho phép tạo tài khoản mới (create, sign-up) thì bỏ chọn, để người lạ không tạo thêm tài khoản trong kho.
-7. Biểu tượng bánh răng, **Project settings**, thẻ **General**: chép **Project ID** và **Web API Key** vào file `app/cau-hinh.js`. Hai giá trị này không phải mật khẩu. **Không ghi mật khẩu vào bất kỳ file nào.**
+7. Biểu tượng bánh răng, **Project settings**, thẻ **General**, mục **Your apps**: bấm biểu tượng web `</>`, đặt tên, bấm **Register app** (không cần Firebase Hosting). Chép `projectId` và `apiKey` hiện ra vào file `app/cau-hinh.js`. Hai giá trị này không phải mật khẩu. **Không ghi mật khẩu vào bất kỳ file nào.**
 8. Bấm đúp **Day-len.cmd**.
 
 ### Bật trên iPad, làm một lần

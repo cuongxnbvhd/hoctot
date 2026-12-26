@@ -49,7 +49,7 @@ Phiên sau cứ theo, không hỏi lại, không tự đổi. Anh chốt thêm �
 **Môn Văn**
 - App chỉ cho cháu trong nhà học, không chia sẻ. Dùng cả bài của tác giả còn bản quyền, ghi rõ tên bài, tên tác giả, để cháu gặp được nhiều tác giả (26/12/2026).
 - Bài viết tay do bố mẹ xem, máy không chấm. Bài nào cũng phải có đáp án và cách chấm soạn sẵn cho bố mẹ (26/12/2026).
-- Cách học (anh xem bản vẽ rồi đồng ý làm chặng thử, 26/12/2026): nghe cô giảng, làm vài câu, viết tay vào vở theo khung Ý, Lí, Ví, Kết, tự soát, chụp trang vở, bố mẹ chấm trên điện thoại. Đợi anh thử chụp ảnh trên iPad thật xong mới soạn tiếp cả núi.
+- Cách học (anh chạy chặng thử rồi chốt, 26/12/2026): nghe cô giảng, làm vài câu, viết tay vào vở theo khung Ý, Lí, Ví, Kết, tự soát, chụp trang vở, bố mẹ chấm trên điện thoại. Soạn tiếp núi nào thì đợi anh ra lệnh.
 - Không bắt anh mua hay chụp sách. Sách xem bản miễn phí trên mạng (LO-TRINH.md).
 
 **Màn hình**
@@ -58,6 +58,7 @@ Phiên sau cứ theo, không hỏi lại, không tự đổi. Anh chốt thêm �
 - Thẻ môn "Toán" luôn hiện, dù mới có một môn (26/12/2026).
 - Trên bản đồ không để thứ gì che nhau: nhãn lớp, biển đỉnh núi, sao la (26/12/2026).
 - Trang Phụ huynh (26/12/2026): chia mục Tổng quan, Bài viết, Bài học, Quà, Cài đặt, mỗi lần mở một mục. Hàng mục luôn nằm trên, cả trên điện thoại. Màu nhẹ, viền mảnh cho bố mẹ; phần của cháu vẫn kiểu truyện tranh. Danh sách dài thì gom lại (bài theo tháng, chặng theo núi), nút cùng hàng thì bằng nhau. Nút của bố mẹ dáng viên thuốc, viền một nét, chữ vừa đậm; mỗi khung chỉ việc chính mới dùng nút xanh đặc, nút lặp lại ở nhiều dòng dùng xanh nhạt (`.nut.diu`).
+- Không ghi lúc cháu rời app, không theo dõi cháu dùng app khác (26/12/2026). Muốn chặn thì khoá iPad theo HUONG-DAN.md mục 5.
 
 **Tiếng**
 - Nén nhẹ khoảng 34 kbps, anh đã nghe so sánh (26/12/2026). `cong-cu/tao-giong.py` tự làm, đừng đổi kiểu nén, đừng bỏ khung ghi độ dài ở đầu file (hàm `ghi_dai`): thiếu nó thì chữ chạy lệch lời tới ba giây.

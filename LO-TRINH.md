@@ -141,7 +141,7 @@ Núi 1 mới có chặng thử, 1 chặng, 2 ý, 28 nhịp giảng, 18 câu hỏ
 |---|---|---|
 | cd1 Nêu ý kiến của em | Ngữ văn 6, tập hai, Bài 8 | Nói ý kiến, kèm lí do (Nam và Hà xin nuôi mèo); Bốn câu Ý, Lí, Ví, Kết (hai bài về làm việc nhà) |
 
-- **Việc phải xong trước khi soạn tiếp**: anh thử chụp trang vở trên iPad thật, nghe thử giọng cô.
+- **Việc kế tiếp**: soạn trọn núi 1 kèm bài thi, khi anh ra lệnh. Anh chưa cho biết đã thử chụp trang vở trên iPad thật và nghe giọng cô hay chưa: hỏi lại lúc bắt đầu, vì hai điều này hỏng thì phải sửa ở mọi chặng.
 - Sách giáo khoa xem miễn phí ở taphuan.nxbgd.vn, bộ Kết nối tri thức. Đọc hiểu cần trọn bài văn: bài còn bản quyền không để trong kho công khai này, dự kiến để ở kho riêng của gia đình, app tải về máy. Phần này chưa làm.
 
 ## Mạch 7. Lớp 9 và luyện đề

@@ -16,7 +16,7 @@ Tên và số bài lấy theo mục lục sách Kết nối tri thức với cu�
 
 ## Mạch 1. Phân số đến Phân thức (xong)
 
-9 chặng, 19 ý, 225 nhịp giảng, 133 câu, 331 câu có tiếng (khoảng 39 phút).
+9 chặng, 19 ý, 225 nhịp giảng, 159 câu hỏi, 331 câu có tiếng (khoảng 39 phút).
 
 | Chặng | Sách | Các ý |
 |---|---|---|
@@ -34,7 +34,7 @@ Chưa có thầy cô nào đọc duyệt nội dung. Phát âm mới được ng
 
 ## Mạch 2. Số nguyên đến Phương trình bậc nhất (xong)
 
-Mã mạch `so-nguyen`. 8 chặng, 19 ý, 227 nhịp giảng, 133 câu, 338 câu có tiếng (khoảng 36 phút).
+Mã mạch `so-nguyen`. 8 chặng, 19 ý, 227 nhịp giảng, 157 câu hỏi, 338 câu có tiếng (khoảng 36 phút).
 
 | Chặng | Sách | Các ý (và câu chuyện mở bài) |
 |---|---|---|
@@ -52,6 +52,10 @@ Chưa có thầy cô nào đọc duyệt nội dung. Phát âm chưa được ng
 Việc nền đã làm cùng mạch này: công cụ soát biết giải phương trình bậc nhất (HUONG-DAN.md mục 8), trang Phụ huynh tách chặng theo mạch.
 
 Rà lại ngày 26/12/2026: tự làm lại mọi câu, toán không sai. Đã sửa: thêm hai nhịp dạy giảm giá phần trăm ở pt8 ý b (câu hỏi có mà bài chưa dạy), giải thích chữ "phần số", bảng thiếu đề hoặc không khớp lời thầy ở pt4, pt6, pt8, hai đáp án nhiễu và một câu trùng số với ví dụ, các câu khen và câu mời lặp, vị trí đáp án đúng ở câu hỏi giữa giờ.
+
+## Soạn lại câu hỏi hai mạch (26/12/2026)
+
+Từ 266 lên 316 câu, thêm 180 câu thay. Câu nào cũng ghi độ khó, ý nào cũng có hai, ba câu nâng cao ở cuối. Bốn câu lệch bài giảng đã viết lại (ps4/a6, ps5/c7, ps7/a5, ps7/a6), mã câu cũ giữ nguyên. Lời giảng không đổi. Mọi câu và câu thay đã được tự làm lại bằng tay, nhưng chưa có thầy cô nào đọc duyệt. Mạch sau soạn theo chuẩn mới này ngay từ đầu.
 
 ## Mạch 3. Tỉ lệ đến Hàm số bậc nhất
 

@@ -2,6 +2,11 @@
 import { kho, luu, ngayISO, homNay } from './kho.js';
 const KHOANG = [1, 3, 7, 16, 35];
 
+// Đã gặp câu này mấy lần, tính cả lần làm lại trong lượt. Dữ liệu cũ chưa đếm riêng thì lấy số lần đúng cộng số lần sai.
+const soGap = (c) => (c ? c.v ?? c.d + c.s : 0);
+export const lanGap = (ma) => soGap(kho().cau[ma]);
+export function themLanGap(ma) { const c = kho().cau[ma]; if (c) c.v = soGap(c) + 1; }
+
 export function ghiCau(ma, dungNgay) {
   const nay = ngayISO();
   const c = kho().cau[ma];
@@ -9,6 +14,7 @@ export function ghiCau(ma, dungNgay) {
   if (!dungNgay) t.h = 0;
   else if (c && c.den <= nay) t.h = Math.min(t.h + 1, KHOANG.length - 1);
   if (!c || !dungNgay || c.den <= nay) t.den = ngayISO(KHOANG[t.h]);
+  t.v = soGap(t) + 1;
   if (dungNgay) t.d++; else t.s++;
   kho().cau[ma] = t;
   const n = homNay();

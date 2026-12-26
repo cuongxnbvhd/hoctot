@@ -1,10 +1,11 @@
-// CHỤP BÀI ĐỂ XEM BẰNG MẮT: mỗi ý một ảnh ghép, gồm mọi nhịp giảng (lúc bảng đã hiện đủ) hoặc mọi câu hỏi.
+// CHỤP BÀI ĐỂ XEM BẰNG MẮT: mỗi ý một ảnh ghép, gồm mọi nhịp giảng (lúc bảng đã hiện đủ) hoặc mọi câu hỏi (cả câu thay).
 //   node cong-cu/thu/chup.mjs ps7            mọi ý của chặng ps7
 //   node cong-cu/thu/chup.mjs ps7/b          chỉ ý b
 //   thêm --cau để chụp câu hỏi thay cho bài giảng, --co=768x1024 để đổi cỡ màn
 import { join } from 'node:path';
 import { CHON, CO, TAM, cacChang, mayTinh, moApp, W } from './dk.mjs';
 import { TRA_LOI } from './tra-loi.mjs';
+import { cacBan } from '../../app/tao-cau.js';
 const [rong, cao] = CO, cau = process.argv.includes('--cau'), app = await moApp(), c = await mayTinh();
 const viec = CHON.flatMap((x) => { const [ma, y] = x.split('/'); return cacChang([ma])[0].y.filter((k) => !y || k.id === y).map((k) => [ma, k]); });
 if (!viec.length) { console.log('Ghi mã chặng, ví dụ: node cong-cu/thu/chup.mjs ps7'); process.exit(1); }
@@ -23,8 +24,8 @@ async function giang(m, ma, y) {
 }
 async function hoi(m, ma, y) {
   const anh = []; await m.js(TRA_LOI);
-  for (const q of y.cau) {
-    await m.js(`const nd=await T.H.taiChang('${ma}'), y=nd.y.find(k=>k.id==='${y.id}'), het=y.cau; y.cau=het.filter(c=>c.id==='${q.id}'); T.K.kho().cau={}; window.dang?.dung(); window.dang=await (await import('/app/man-hinh/luot-hoc.js')).manHoc(document.getElementById('man'),{loai:'y',idChang:'${ma}',idY:'${y.id}'}); y.cau=het; T.nut('Bỏ qua');`);
+  for (const [q, so] of y.cau.flatMap((x) => cacBan(x).map((_, i) => [x, i]))) {
+    await m.js(`const nd=await T.H.taiChang('${ma}'), y=nd.y.find(k=>k.id==='${y.id}'), het=y.cau; y.cau=[(await import('/app/tao-cau.js')).cacBan(het.find(c=>c.id==='${q.id}'))[${so}]]; T.K.kho().cau={}; T.K.kho().y={}; window.dang?.dung(); window.dang=await (await import('/app/man-hinh/luot-hoc.js')).manHoc(document.getElementById('man'),{loai:'y',idChang:'${ma}',idY:'${y.id}'}); y.cau=het; T.nut('Bỏ qua');`);
     anh.push(await m.chup()); await m.js(`T.tra(true);T.kt()`); await W(900); anh.push(await m.chup());
   }
   return anh;

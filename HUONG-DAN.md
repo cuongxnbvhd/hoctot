@@ -119,7 +119,7 @@ Sau khi sửa, bấm đúp **Dong-goi.cmd**. Công cụ soát công thức và n
 
 ### Năm dạng câu hỏi
 
-Cách nhanh nhất để viết câu mới là chép một câu cùng dạng rồi sửa. Câu nào cũng có `id` (chữ của ý và số, như `a1`, không trùng trong chặng), `dang`, `de`, `goi_y` (danh sách gợi ý từng bước), `giai` (danh sách dòng lời giải, bắt buộc); thêm `hinh` nếu cần.
+Cách nhanh nhất để viết câu mới là chép một câu cùng dạng rồi sửa. Câu nào cũng có `id` (chữ của ý và số, như `a1`, không trùng trong chặng), `dang`, `de`, `goi_y` (danh sách gợi ý từng bước), `giai` (danh sách dòng lời giải, bắt buộc), `muc` (1 dễ, 2 vừa, 3 nâng cao); thêm `hinh` nếu cần. Mỗi ý có ít nhất 2 câu dễ, 3 câu vừa, 2 câu nâng cao, viết từ dễ đến khó.
 
 | `dang` | Trường riêng |
 |---|---|
@@ -140,6 +140,22 @@ Máy tự tính được đáp số của câu `dien` khi đề có dạng `$~..
 Đề kiểu khác thì phải tự làm lại. Gõ `node cong-cu/kiem-tra.js ps7` để xem trong chặng ps7 câu nào máy không soát được.
 
 Câu có `"tham"` tự đổi số mỗi lần làm. `"tham": { "a": "1..5", "b": "3|5|7" }` thì `{a}` là một số từ 1 đến 5, `{b}` là một trong ba số. Trong ngoặc nhọn tính được luôn: `{a*b}`, `{-a}`. `"voi": ["a < b", "ucln(a;b) = 1"]` là điều kiện của số. Số có thể âm thì viết `({a})` khi đứng sau dấu phép tính. Đơn vị ngay sau công thức thì nối bằng dấu cách không ngắt `\u00a0` để khỏi rớt dòng.
+
+Câu không có `tham` thì phải có **câu thay**, để em làm lại không gặp y câu cũ:
+
+```json
+{ "id": "a3", "dang": "chon", "muc": 2, "de": "Tính: $15 + (-20)$", "dung": "$-5$", "nhieu": [...], "goi_y": [...], "giai": [...],
+  "khac": [ { "de": "Tính: $-8 + 14$", "dung": "$6$", "nhieu": [...], "goi_y": [...], "giai": [...] } ] }
+```
+
+Câu thay chỉ được mượn của câu gốc `id`, `dang`, `muc`, `de`, `kieu`, `toi_gian`, `truoc`, `don_vi`, `khong_kiem`. Mọi trường khác (đáp án, `bang`, `pt`, gợi ý, lời giải, hình) phải viết lại đủ. Câu `chon` thì câu thay có cùng số đáp án với câu gốc. App lần lượt dùng câu gốc, câu thay, rồi quay lại câu gốc.
+
+### App chọn câu thế nào
+
+- Học một ý: 2 câu dễ, 3 câu vừa, 2 câu nâng cao. Lần đầu theo đúng thứ tự đã soạn, học lại thì đảo câu trong từng mức và ưu tiên câu em ít gặp.
+- Xen thêm nhiều nhất 2 câu bài trước đã đến hẹn ôn. Chưa có câu nào đến hẹn thì hỏi lại 1 câu mức vừa của bài ngay trước, nếu em đã học bài đó.
+- Kiểm tra nhanh: 2 dễ, 2 vừa, 1 nâng cao. Thử thách: 3 dễ, 3 vừa, 2 nâng cao, rải đều các ý trong chặng.
+- Lượt nào cũng xếp từ dễ đến khó. Mỗi lần gặp lại, đáp án đúng dời sang ô kế tiếp.
 
 ### Khung một file chặng
 

@@ -32,7 +32,28 @@ function trungLap(cau) {
   return ds.slice(1).some((x) => { const c = congThucTrong(x); return c && luonBang(c, cau.bang); });
 }
 
-export function taoCau(khuon) {
+// Các bản cùng độ khó của một câu: câu gốc, rồi tới từng câu thay trong "khac".
+// Câu thay chỉ mượn của câu gốc những trường dưới đây, còn lại phải tự có đủ.
+const CHUNG = ['id', 'dang', 'muc', 'de', 'kieu', 'toi_gian', 'truoc', 'don_vi', 'khong_kiem'];
+export function cacBan({ khac = [], ...goc }) {
+  const chung = Object.fromEntries(CHUNG.filter((k) => k in goc).map((k) => [k, goc[k]]));
+  return [goc, ...khac.map((k) => ({ ...chung, ...k }))];
+}
+
+// Lần gặp thứ mấy thì lấy bản thứ ấy, đáp án đúng cũng dời sang ô khác ("cho", xem dang-cau/chon.js)
+export function taoCau(khuon, lan = 0, ma = '') {
+  const ban = cacBan(khuon);
+  return { ...lamCau(ban[lan % ban.length]), cho: oDau(ma) + lan };
+}
+// Ô của lần gặp đầu: mỗi câu một khác, rải đều các ô
+function oDau(ma) {
+  let h = 2166136261;
+  for (let i = 0; i < ma.length; i++) h = Math.imul(h ^ ma.charCodeAt(i), 16777619);
+  h = Math.imul(h ^ (h >>> 15), 2246822507); h = Math.imul(h ^ (h >>> 13), 3266489909);
+  return ((h ^ (h >>> 16)) >>> 0) % 5040;
+}
+
+function lamCau(khuon) {
   if (!khuon.tham) return khuon;
   const { tham, voi = [], ...con } = khuon;
   for (let lan = 0; lan < 500; lan++) {

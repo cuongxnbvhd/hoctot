@@ -1,7 +1,8 @@
 // SOÁT LỖI NỘI DUNG: chạy "node cong-cu/kiem-tra.js". Đọc mọi file trong noi-dung/ và báo chỗ sai.
 // - Mọi đẳng thức $A = B$ được thử với nhiều số ngẫu nhiên (trừ công thức có dấu ~ ở đầu).
 // - Câu chọn có "bang": đáp án đúng phải bằng biểu thức đó, các đáp án nhiễu phải khác.
-// - Câu có "tham" được tạo thử 150 lần.
+// - Câu có "tham" được tạo thử 150 lần. Câu thay trong "khac" được soát y như câu gốc.
+// - Mỗi ý phải đủ câu dễ, vừa, nâng cao ("muc"); câu không đổi số được thì phải có câu thay.
 // - Phương trình (viết có dấu ~) được giải ra nghiệm: đáp số phải là nghiệm, đáp án nhiễu thì không; các dòng của
 //   một bài giải phải cùng nghiệm, trừ dòng ghi là sai. Bài lời văn thì ghi thêm "pt" (xem HUONG-DAN.md mục 8).
 // Ghi thêm mã chặng ("node cong-cu/kiem-tra.js pt1") thì in cả danh sách những chỗ máy KHÔNG soát được, phải tự làm lại bằng tay.
@@ -9,7 +10,7 @@ import { readFileSync, existsSync } from 'node:fs';
 import { dirname, join } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { bang, cacBien, doc, luonBang, ps, raChuoi, tinh, veCongThuc } from '../app/cong-thuc.js';
-import { taoCau, noiDung, congThucTrong, loiCua } from '../app/tao-cau.js';
+import { cacBan, taoCau, noiDung, congThucTrong, loiCua } from '../app/tao-cau.js';
 
 const goc = join(dirname(fileURLToPath(import.meta.url)), '..');
 const nd = (f) => join(goc, 'noi-dung', f);
@@ -24,9 +25,11 @@ const HINH = ['thanh', 'truc'];
 const TRUONG = {
   chang: ['id', 'ten', 'lop', 'sgk', 'mo_ta', 'y'], y: ['id', 'ten', 'giang', 'ghi_nho', 'cau'],
   nhip: ['noi', 'bang', 'cot', 'hinh', 'xoa', 'dang', 'cho', 'nghiem', 'chon', 'doan', 'dap', 'dung', 'khen', 'khen_lai', 'sua', 'toi_gian', 'tieng', 'tieng_dap', 'tieng_khen', 'tieng_khen_lai', 'tieng_sua'],
-  cau: ['id', 'dang', 'de', 'hinh', 'goi_y', 'giai', 'tham', 'voi', 'pt', 'hoi', 'nghiem'],
+  cau: ['id', 'dang', 'muc', 'khac', 'de', 'hinh', 'goi_y', 'giai', 'tham', 'voi', 'pt', 'hoi', 'nghiem'],
   chon: ['dung', 'nhieu', 'bang'], dien: ['dap', 'kieu', 'toi_gian', 'truoc', 'don_vi'], 'sap-xep': ['buoc'], ghep: ['cap'], 'tim-loi': ['dong', 'sai', 'sua', 'khong_kiem'],
 };
+const IT_NHAT = [2, 3, 2];      // số câu dễ, vừa, nâng cao tối thiểu của một ý; app/man-hinh/luot-hoc.js lấy câu theo khung này
+const NOI_DUNG_CAU = ['de', 'dung', 'dap', 'buoc', 'cap', 'dong', 'hinh', 'tham'];
 const THAY = ['chao', 'noi', 'nghi', 'mung', 'dong-vien', 'leo'];
 
 // Mọi phương trình một ẩn viết sau dấu ~ trong một chuỗi, kèm nghiệm: [{ p, an, ng }].
@@ -253,22 +256,33 @@ export function soat() {
           (n.cot || []).forEach((s) => ptTrong(s, `${noi} giảng nhịp ${i + 1}`));
         });
         day(y.ghi_nho.map((g) => g), noi + ' ghi nhớ');
-        for (const c of y.cau) {
+        IT_NHAT.forEach((it, i) => { const co = y.cau.filter((c) => c.muc === i + 1).length; if (co < it) loi.add(`${noi}: mới có ${co} câu mức ${i + 1}, cần ít nhất ${it}`); });
+        for (const q of y.cau) {
           soCau++;
-          if (ma.has(c.id)) loi.add(`${noi}: mã câu ${c.id} bị trùng`);
-          ma.add(c.id);
-          truong(c, TRUONG.cau.concat(TRUONG[c.dang] || []), `${noi}/${c.id}`);
-          const o = `${noi}/${c.id} (${c.dang})`, tay = (t) => xem.push([f.id, `${o}: ${t}`]);
-          if (!c.goi_y || !c.goi_y.length) tay('chưa có gợi ý');
-          if (c.dang === 'chon') { if (!c.bang && !c.nghiem && !c.pt && !(TIM_X.test(c.de) && /\$~/.test(c.de))) tay('không có "bang", máy không biết đáp án nào đúng'); if (c.nhieu.some((x) => !x.vi)) tay('có đáp án nhiễu chưa ghi "vi"'); }
-          if (c.dang === 'dien' && c.pt) tay(`máy đã giải "pt", còn đề bằng lời có đúng với ${c.pt} không thì phải tự đọc`);
-          else if (c.dang === 'dien' && !TINH_DUOC.test(c.de) && !GIA_TRI.test(c.de) && !(TIM_X.test(c.de) && /\$~/.test(c.de))) tay('đề bằng lời, máy không tính được đáp số');
-          if (c.dang === 'sap-xep') tay('máy không biết thứ tự các bước có hợp lý không');
-          if (c.dang === 'tim-loi' && c.khong_kiem) tay('đã tắt soát dòng sai');
-          if (c.dang === 'ghep' && c.cap.some((x) => !x.every(congThucTrong))) tay('ghép bằng lời, máy không soát được cặp');
-          if (!DANG.includes(c.dang)) { loi.add(`${noi}/${c.id}: không có dạng "${c.dang}"`); continue; }
-          for (let k = 0; k < (c.tham ? 150 : 1); k++) {
-            try { motCau(taoCau(c), `${noi}/${c.id}`); } catch (e) { loi.add(`${noi}/${c.id}: ${e.message}`); break; }
+          const mq = `${noi}/${q.id}`;
+          if (ma.has(q.id)) loi.add(`${noi}: mã câu ${q.id} bị trùng`);
+          ma.add(q.id);
+          if (![1, 2, 3].includes(q.muc)) loi.add(`${mq}: "muc" phải là 1 (dễ), 2 (vừa) hoặc 3 (nâng cao)`);
+          if (!q.tham && !(q.khac || []).length) loi.add(`${mq}: chưa có "khac" (câu thay cùng độ khó) mà cũng không đổi số được`);
+          (q.khac || []).forEach((k, i) => truong(k, TRUONG.cau.filter((t) => !['id', 'dang', 'muc', 'khac'].includes(t)).concat(TRUONG[q.dang] || []), `${mq} bản ${i + 2}`));
+          truong(q, TRUONG.cau.concat(TRUONG[q.dang] || []), mq);
+          const ban = cacBan(q), giong = ban.map((b) => JSON.stringify(NOI_DUNG_CAU.map((t) => b[t])));
+          if (new Set(giong).size < ban.length) loi.add(`${mq}: câu thay giống hệt câu gốc`);
+          if (q.dang === 'chon' && new Set(ban.map((b) => (b.nhieu || []).length)).size > 1) loi.add(`${mq}: câu thay phải có cùng số đáp án với câu gốc`);
+          if (q.dang === 'tim-loi' && ban.length > 1 && new Set(ban.map((b) => b.sai)).size === 1) xem.push([f.id, `${mq} (tim-loi): mọi bản đều sai ở dòng ${q.sai + 1}, nên đổi chỗ cho em khỏi nhớ vị trí`]);
+          for (const [soBan, c] of ban.entries()) {
+            const nq = mq + (soBan ? ` bản ${soBan + 1}` : ''), o = `${nq} (${c.dang})`, tay = (t) => xem.push([f.id, `${o}: ${t}`]);
+            if (!c.goi_y || !c.goi_y.length) tay('chưa có gợi ý');
+            if (c.dang === 'chon') { if (!c.bang && !c.nghiem && !c.pt && !(TIM_X.test(c.de) && /\$~/.test(c.de))) tay('không có "bang", máy không biết đáp án nào đúng'); if (c.nhieu.some((x) => !x.vi)) tay('có đáp án nhiễu chưa ghi "vi"'); }
+            if (c.dang === 'dien' && c.pt) tay(`máy đã giải "pt", còn đề bằng lời có đúng với ${c.pt} không thì phải tự đọc`);
+            else if (c.dang === 'dien' && !TINH_DUOC.test(c.de) && !GIA_TRI.test(c.de) && !(TIM_X.test(c.de) && /\$~/.test(c.de))) tay('đề bằng lời, máy không tính được đáp số');
+            if (c.dang === 'sap-xep') tay('máy không biết thứ tự các bước có hợp lý không');
+            if (c.dang === 'tim-loi' && c.khong_kiem) tay('đã tắt soát dòng sai');
+            if (c.dang === 'ghep' && c.cap.some((x) => !x.every(congThucTrong))) tay('ghép bằng lời, máy không soát được cặp');
+            if (!DANG.includes(c.dang)) { loi.add(`${nq}: không có dạng "${c.dang}"`); continue; }
+            for (let k = 0; k < (c.tham ? 150 : 1); k++) {
+              try { motCau(taoCau(c), nq); } catch (e) { loi.add(`${nq}: ${e.message}`); break; }
+            }
           }
         }
       }

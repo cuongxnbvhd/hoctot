@@ -1,6 +1,6 @@
 // CHẠY CÁC BỘ THỬ, mỗi lúc hai bộ cho nhẹ máy, cuối cùng in bảng tóm tắt.
 //   node cong-cu/thu/chay.mjs st1 st2     thử nội dung các chặng này (giảng, câu hỏi ở ba cỡ màn; tiếng)
-//   node cong-cu/thu/chay.mjs --app       thử phần khung: cập nhật, không cần mạng, xem từ xa, các màn hình
+//   node cong-cu/thu/chay.mjs --app       thử phần khung: các lượt học, cập nhật, không cần mạng, xem từ xa, các màn hình
 //   node cong-cu/thu/chay.mjs --het       tất cả, mọi chặng (vài phút)
 import { spawn } from 'node:child_process';
 import { existsSync } from 'node:fs';
@@ -15,7 +15,7 @@ if (het || CHON.length) {
   const py = join(process.env.GIONG_DOC || 'D:/Hoc-Tot-giong-doc', 'moi-truong', 'Scripts', 'python.exe');
   if (existsSync(py)) for (const f of ['soat-tieng', 'soat-loi-doc']) viec.push([f, py, [join(GOC, 'cong-cu', 'thu', f + '.py')]]); else console.log('Không thấy bộ giọng đọc nên bỏ qua hai bộ soát tiếng.');
 }
-if (het || o('--app')) for (const t of ['man-hinh', 'cap-nhat', 'xem-xa']) them(t);
+if (het || o('--app')) for (const t of ['luot', 'man-hinh', 'cap-nhat', 'xem-xa']) them(t);
 if (!viec.length) { console.log('Ghi mã chặng, hoặc --app, hoặc --het.'); process.exit(1); }
 
 const kq = [], dau = Date.now();

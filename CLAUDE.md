@@ -30,6 +30,9 @@ Phiên sau cứ theo, không hỏi lại, không tự đổi. Anh chốt thêm �
 - **Leo từ thấp lên cao** (26/12/2026): trong một núi, chặng chỉ mở khi mọi chặng bên dưới đã có ít nhất 1 sao; chặng đã có sao thì luôn mở để học lại. Mỗi núi tính riêng, em chọn núi nào trước cũng được. Bố mẹ xem từ xa thấy khoá như con nhưng vẫn xem trước được bài. Luật nằm ở `daMo` trong `app/hoc-lieu.js`; địa chỉ kiểu `#/hoc/y/pt1/a` không bị khoá, để còn thử bài.
 - **Tiếng giảng nén nhẹ** (26/12/2026): anh được gửi hai mẫu để nghe so sánh rồi bảo làm, nhẹ hơn trước khoảng 40%. `cong-cu/tao-giong.py` tự làm, đừng đổi kiểu nén. Khung ghi độ dài ở đầu file (hàm `ghi_dai`) là bắt buộc: thiếu nó thì trình duyệt đoán sai độ dài tới ba giây, chữ chạy lệch lời.
 - **Đổi bố cục màn hình thì vẽ cho anh xem trước**, anh duyệt mới sửa app (26/12/2026).
+- **Chất lượng câu hỏi quan trọng hơn vẻ đẹp** (26/12/2026): câu hỏi chỉ nằm trong phạm vi bài vừa giảng; hai, ba câu cuối mỗi ý khó hơn để em nâng cao.
+- **Làm lại thì gặp câu khác** (26/12/2026): cùng độ khó, khác số hoặc khác đề, đáp án đúng dời sang ô khác; trong lượt nào cũng xếp từ dễ đến khó.
+- **Được ôn bài cũ, nhưng ít thôi** (26/12/2026): mỗi lượt học một ý xen nhiều nhất hai câu bài trước; câu ghép bài cũ với bài mới để ở nhóm nâng cao. Còn lại vẫn là luyện bài đang học.
 
 ## Luật không được phạm
 
@@ -50,15 +53,16 @@ Web thuần HTML, CSS, JavaScript, cài lên màn hình chính như app. `sw.js`
 | `noi-dung/toan/muc-luc.json` | Danh sách mạch và chặng của môn Toán, đúng thứ tự hiện trên bản đồ |
 | `noi-dung/am-thanh/` | Tiếng giảng và sổ `toan.json`, do công cụ tạo, không sửa tay |
 | `app/cong-thuc.js` | Đọc, vẽ và **tính** công thức. Nhờ tính được nên máy soát được đáp án |
-| `app/tao-cau.js`, `app/lich-on.js` | Đổi số ngẫu nhiên trong câu; hẹn ngày gặp lại câu đã làm (1, 3, 7, 16, 35 ngày) |
+| `app/tao-cau.js`, `app/lich-on.js` | Đổi số ngẫu nhiên, lấy câu thay, chọn ô cho đáp án đúng; đếm số lần gặp từng câu, hẹn ngày gặp lại (1, 3, 7, 16, 35 ngày) |
 | `app/hinh-ve.js` | Hình vẽ từ dữ liệu. Mới có `thanh` (thanh chia phần) và `truc` (trục số) |
+| `app/man-hinh/luot-hoc.js` | Chọn câu cho một lượt: bao nhiêu câu dễ, vừa, nâng cao (`KHUNG`), xen câu bài cũ |
 | `app/man-hinh/` | Bản đồ (`ban-do.js`, tấm chọn núi ở `chon-nui.js`), giảng bài, làm bài, phụ huynh, bố mẹ xem |
 | `app/dong-bo.js`, `app/cau-hinh.js` | Gửi tiến độ lên Firebase bằng REST. Khoá web để công khai là bình thường, dữ liệu được giữ bằng luật trong `cong-cu/luat-firestore.txt` |
 | `cong-cu/kiem-tra.js`, `dong-goi.js` | Soát nội dung, rồi tạo `sw.js` (file này không nằm trong git, GitHub tự tạo lại) |
 | `cong-cu/thu/` | Các bộ thử tự động, chạy bằng Chrome ẩn |
 | `.github/workflows/phat-hanh.yml` | Đẩy lên nhánh `main` là GitHub soát lại rồi phát hành |
 
-Cây nội dung: môn → **mạch** (một ngọn núi) → **chặng** (một file) → **ý** (một bài giảng và 7 câu). Mỗi ý học chừng 10 đến 15 phút. Vào chặng mới có kiểm tra nhanh 5 câu, cuối chặng có thử thách 8 câu lấy sao.
+Cây nội dung: môn → **mạch** (một ngọn núi) → **chặng** (một file) → **ý** (một bài giảng và 7 đến 9 câu). Mỗi ý học chừng 10 đến 15 phút. Vào chặng mới có kiểm tra nhanh 5 câu, cuối chặng có thử thách 8 câu lấy sao.
 
 ## Làm một mạch mới, từng bước
 
@@ -84,6 +88,7 @@ node cong-cu/may-chu.js                     mở thử ở http://localhost:8123
 node cong-cu/thu/chay.mjs pt1 pt2           thử các chặng này (giảng, câu hỏi, tiếng), khoảng 1 phút cho hai chặng
 node cong-cu/thu/chay.mjs --app             thử khung: màn hình, cập nhật, tắt mạng, xem từ xa, khoảng 1 phút
 node cong-cu/thu/bai-giang.mjs pt1          chỉ thử phần giảng (cau-hoi.mjs: câu hỏi, tieng.mjs: tiếng)
+node cong-cu/thu/luot.mjs [pt1]             học đi học lại sáu lượt: câu có đổi không, có từ dễ đến khó không
 node cong-cu/thu/chup.mjs pt1/a [--cau]     ảnh ghép mọi nhịp giảng, hoặc mọi câu hỏi
 node cong-cu/thu/web-that.mjs               thử trang thật sau khi đẩy
 ```
@@ -115,15 +120,16 @@ Các file `.cmd` là để bấm đúp, có dòng chờ phím ở cuối. `Day-l
 
 **Bảng.** Không được cuộn trên iPad. Quá khoảng 4 dòng phân số thì thêm `"xoa": true` để sang bảng mới. Trên điện thoại (chỉ bố mẹ xem) thì cuộn được.
 
-**Câu hỏi.** Mỗi ý 7 câu, đi từ dễ đến vừa, trộn ba, bốn dạng trong năm dạng. Bài tính toán thì chừng ba câu có `tham` để đổi số; bài chữ nhiều, đổi số ra kết quả xấu thì thôi. Câu `chon`: mỗi đáp án nhiễu là một lỗi thật hay gặp, có `vi` giải thích; đáp án là số hay biểu thức thì có `bang` để máy soát. Câu nào cũng có `goi_y` từng bước và `giai`.
+**Câu hỏi.** Chỉ hỏi thứ bài giảng của ý đó đã dạy. Mỗi ý 7 đến 9 câu, trộn ba, bốn dạng trong năm dạng, viết theo thứ tự từ dễ đến khó. Câu nào cũng ghi `muc`: 1 dễ, 2 vừa, 3 nâng cao; mỗi ý có **ít nhất 2 câu dễ, 3 câu vừa, 2 câu nâng cao**. Câu nâng cao vẫn dùng đúng kiến thức của ý, chỉ thêm một bước nghĩ (đi ngược, ghép hai bước, đọc lời văn), hoặc ghép với một bài đã học trước đó, mỗi ý không quá một, hai câu ghép.
 
-Vài bài của mạch 1 viết trước khi có chuẩn này nên chưa đủ `vi` và `goi_y`. Theo chuẩn, đừng theo chỗ thiếu.
+Câu nào cũng phải đổi được khi em làm lại: bài tính toán thì dùng `tham` để đổi số; bài chữ nhiều, đổi số ra kết quả xấu thì viết sẵn câu thay trong `khac`, cùng kiểu và cùng độ khó, không trùng ví dụ trên bảng. Câu `chon`: mỗi đáp án nhiễu là một lỗi thật hay gặp, có `vi` giải thích; đáp án là số hay biểu thức thì có `bang` để máy soát. Câu nào cũng có `goi_y` từng bước và `giai`.
 
-**Mức độ.** Lớp 6 đến 8 là để lấy lại gốc: dễ hiểu, dễ làm, thấy mình làm được. Không đề thi, không đồng hồ, không câu đúng/sai bốn ý. Những thứ đó để dành cho lớp 9.
+**Mức độ.** Lớp 6 đến 8 là để lấy lại gốc: phần lớn câu dễ hiểu, dễ làm, em thấy mình làm được; hai, ba câu cuối mỗi ý khó hơn một chút. Không đề thi, không đồng hồ, không câu đúng/sai bốn ý. Những thứ đó để dành cho lớp 9.
 
 ## Chỗ hay vấp
 
 - Công cụ soát tính được đẳng thức, so sánh và những đáp số ghi ở HUONG-DAN.md mục 8. Dòng có `~` ở đầu thì nó không coi là đẳng thức, nhưng phương trình bậc nhất một ẩn thì nó giải được và so nghiệm. Bài lời văn phải ghi thêm `pt` (và `hoi`), nó chỉ soát phần giải, không biết phương trình có dịch đúng lời văn không. Phương trình bậc hai, hệ phương trình, bất phương trình thì chưa soát được. Đổi thứ tự hai bước trong `sap-xep`, viết sai lời trong gợi ý thì nó cũng không biết.
+- Câu thay trong `khac` cũng phải tự làm lại bằng tay như câu gốc; công cụ soát in riêng từng bản ("bản 2").
 - Khai báo mạch vào `muc-luc.json` là mạch hiện ngay trên bản đồ. Bài chưa có tiếng thì `dong-goi.js` không đóng gói, cả ở máy này lẫn trên GitHub, nên không lên iPad được. Cần thử trên máy thì thêm `--chua-du-tieng`.
 - Câu `tim-loi`: máy coi các dòng là một chuỗi biểu thức bằng nhau, hoặc một chuỗi phương trình cùng nghiệm. Dòng nào không phải hai kiểu đó thì đặt `"khong_kiem": true` và tự soát.
 - `soat-tieng` in ra vài dòng "mốc 1/2 câu" là bình thường: chữ sáng lên lệch lời một chút ở câu đó. Đáng lo là "vỡ tiếng", "dài khác sổ", "nhịp".

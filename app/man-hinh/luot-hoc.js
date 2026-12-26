@@ -5,7 +5,7 @@ import { canhKetQua } from '../canh-nui.js';
 import { kho, luu, homNay } from '../kho.js';
 import { nui, taiChang, timCau, timChang, tinhTrang } from '../hoc-lieu.js';
 import { taoCau, tron, chon1, loiCua } from '../tao-cau.js';
-import { ghiCau, denHan } from '../lich-on.js';
+import { ghiCau, denHan, lanGap, themLanGap } from '../lich-on.js';
 import { bao, chuanBi } from '../giong-noi.js';
 import { veHinh } from '../hinh-ve.js';
 import { giangBai } from './giang-bai.js';
@@ -27,23 +27,42 @@ function banSao(tu) {
   setTimeout(() => no.remove(), 1050);
 }
 
-async function chonCau({ loai, nd, y }) {
-  const muc = (k, c) => ({ ma: `${nd.id}/${c.id}`, cau: c, y: k, chang: nd });
-  if (loai === 'on') return (await Promise.all(denHan().slice(0, 8).map(timCau))).filter(Boolean).map((m) => ({ ...m, on: true }));
-  if (loai === 'y') {
-    let ds = y.cau.map((c, i) => ({ i, m: muc(y, c) }));
-    while (ds.length > 7) ds.splice(Math.floor(Math.random() * ds.length), 1);
-    ds = ds.map((x) => x.m);
-    const cu = (await Promise.all(denHan().filter((ma) => !ds.some((d) => d.ma === ma)).slice(0, 2).map(timCau))).filter(Boolean);
-    cu.forEach((m, i) => ds.splice(3 + i * 3, 0, { ...m, on: true }));
-    return ds;
-  }
-  // kiểm tra nhanh 5 câu, thử thách 8 câu: lấy đều các ý
-  const can = loai === 'kiem-tra' ? 5 : 8;
-  const rieng = nd.y.map((k) => tron(k.cau.map((c) => muc(k, c))));
-  const ds = [];
-  for (let v = 0; ds.length < can && rieng.some((r) => r.length); v++) { const r = rieng[v % rieng.length]; if (r.length) ds.push(r.pop()); }
-  return tron(ds);
+// Mỗi lượt có sẵn khung độ khó: mấy câu dễ, mấy câu vừa, mấy câu nâng cao. Làm lại thì câu đổi, sức nặng vẫn thế
+export const KHUNG = { y: [2, 3, 2], 'kiem-tra': [2, 2, 1], 'thu-thach': [3, 3, 2] };
+const deDenKho = (ds) => ds.sort((a, b) => a.cau.muc - b.cau.muc);
+const cauCua = (nd, y) => y.cau.map((c) => ({ ma: `${nd.id}/${c.id}`, cau: c, y, chang: nd }));
+
+// Lấy câu theo khung, rải đều các ý, ưu tiên câu ít gặp nhất
+function layTheoKhung(tatCa, khung) {
+  const dem = new Map(), ds = [];
+  khung.forEach((can, i) => {
+    const con = tatCa.filter((m) => m.cau.muc === i + 1);
+    for (let k = 0; k < can && con.length; k++) {
+      const m = con.sort((a, b) => (dem.get(a.y) || 0) - (dem.get(b.y) || 0) || lanGap(a.ma) - lanGap(b.ma)).shift();
+      dem.set(m.y, (dem.get(m.y) || 0) + 1); ds.push(m);
+    }
+  });
+  return ds;
+}
+
+// Ý học ngay trước ý này trong cùng một mạch, nếu em đã học
+async function yTruoc(nd, y) {
+  const i = nd.y.indexOf(y), chang = timChang(nd.id).mach.chang, j = chang.findIndex((c) => c.id === nd.id);
+  const cu = i ? nd : j > 0 ? await taiChang(chang[j - 1].id).catch(() => null) : null, k = cu && (i ? nd.y[i - 1] : cu.y[cu.y.length - 1]);
+  return k && kho().y[`${cu.id}/${k.id}`] ? cauCua(cu, k) : [];
+}
+
+export async function chonCau({ loai, nd, y }) {
+  if (loai === 'on') return deDenKho(tron((await Promise.all(denHan().slice(0, 8).map(timCau))).filter(Boolean).map((m) => ({ ...m, on: true }))));
+  if (loai !== 'y') return deDenKho(tron(layTheoKhung(tron(nd.y.flatMap((k) => cauCua(nd, k))), KHUNG[loai])));
+  // Lần đầu học thì đi đúng thứ tự đã soạn, học lại thì đảo trong từng nấc
+  const cuaY = cauCua(nd, y), lanDau = !(kho().y[`${nd.id}/${y.id}`] || {}).lan;
+  const ds = layTheoKhung(lanDau ? cuaY : tron(cuaY), KHUNG.y);
+  // Xen hai câu bài cũ đã đến hẹn ôn; chưa có câu nào đến hẹn thì hỏi lại một câu của bài ngay trước
+  let cu = (await Promise.all(denHan().filter((ma) => !cuaY.some((m) => m.ma === ma)).slice(0, 2).map(timCau))).filter(Boolean);
+  if (!cu.length) cu = layTheoKhung(tron(await yTruoc(nd, y)), [0, 1, 0]);
+  const moi = lanDau ? ds : deDenKho(tron(ds));
+  return deDenKho([...moi, ...cu.map((m) => ({ ...m, on: true }))]);
 }
 
 export async function manHoc(goc, { loai, idChang, idY }) {
@@ -80,7 +99,7 @@ export async function manHoc(goc, { loai, idChang, idY }) {
   function hoiCau() {
     if (vt >= hang.length) return tongKet();
     const m = hang[vt];
-    const cau = taoCau(m.cau);
+    const cau = taoCau(m.cau, lanGap(m.ma), m.ma);
     const goi = cau.goi_y || [];
     let lan = 0, daGoi = 0, xong = false;
     const than = h('div.than-cau');
@@ -115,7 +134,7 @@ export async function manHoc(goc, { loai, idChang, idY }) {
       xong = true;
       const ngay = dungRoi && lan === 0 && daGoi === 0;
       const met = !dungRoi ? 0 : ngay && !m.lai ? MET.ngay : MET.goi;
-      if (!m.lai) { ghiCau(m.ma, ngay); kq.cau++; if (ngay) kq.dung++; else kq.sai.push(m); }
+      if (m.lai) themLanGap(m.ma); else { ghiCau(m.ma, ngay); kq.cau++; if (ngay) kq.dung++; else kq.sai.push(m); }
       kho().met += met; kq.met += met; homNay().met += met; luu();
       o.hien(dungRoi);
       if (!dungRoi && !thi && !m.lai && lai < 3) { lai++; hang.push({ ...m, lai: true }); }
@@ -140,7 +159,7 @@ export async function manHoc(goc, { loai, idChang, idY }) {
         h('div.thanh', { role: 'img', 'aria-label': `Câu ${vt + 1} trên ${hang.length}` }, thanh), h('span.met', {}, hinhMau('nui'), soMet)),
       h('div.giua', {}, h('div.cot-cau.loai-' + cau.dang, {},
         h('div.hoi', {}, ban, h('div.bong-noi', {},
-          h('p.phu', {}, m.lai ? 'Làm lại câu vừa sai' : m.on ? `Ôn lại: ${m.y.ten}` : `Câu ${vt + 1}: ${m.y.ten}`),
+          h('p.phu', {}, m.lai ? 'Thử lại với câu cùng kiểu' : m.on ? `Ôn bài cũ: ${m.y.ten}` : `Câu ${vt + 1}${m.cau.muc === 3 ? ', nâng cao' : ''}: ${m.y.ten}`),
           chu('h1.de', cau.de), cau.hinh ? h('div.hinh-de', {}, veHinh(cau.hinh)) : null)),
         than, cacGoi, loiGiai)),
       chan));

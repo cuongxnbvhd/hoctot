@@ -9,7 +9,7 @@ Cập nhật 26/12/2026. Thứ tự các mạch đã được chủ dự án đ�
 | 3 | Tỉ lệ đến Hàm số bậc nhất | **Xong**, đã đẩy lên 26/12/2026 |
 | 4 | Hình học: Góc đến Tam giác đồng dạng | **Xong**, đã đẩy lên 26/12/2026 |
 | 5 | Chu vi, diện tích và hình khối | **Xong**, đã đẩy lên 26/12/2026 |
-| 6 | Thống kê và xác suất | **Xong** 26/12/2026, chưa đẩy lên |
+| 6 | Thống kê và xác suất | **Xong**, đã đẩy lên 26/12/2026 |
 | 7 | Lớp 9 từng bài, rồi luyện đề | **Làm tiếp theo** |
 | Sau Toán | Văn (giọng Đoan Trang, xưng cô), Tiếng Anh | Chưa làm |
 

@@ -71,7 +71,7 @@ Bài thi `thi-hs`: trọng tâm là hs6 đến hs9. 9 câu tổng hợp riêng, 
 
 ### Mạch 4. Góc đến Tam giác đồng dạng (mã `hinh-hoc`)
 
-9 chặng, 21 ý, 255 nhịp giảng, 168 câu hỏi, khoảng 37 phút tiếng. Đã chọn lọc: bỏ tiên đề Euclid và phần viết giả thiết, kết luận thành bài riêng (Toán 7, Bài 11), bỏ hình đồng dạng nói chung (Toán 8, Bài 37).
+9 chặng, 21 ý, 255 nhịp giảng, 168 câu hỏi, khoảng 37 phút tiếng. Đã chọn lọc: bỏ tiên đề Euclid (Toán 7, Bài 10) và phần viết giả thiết, kết luận (Bài 11), bỏ hình đồng dạng nói chung (Toán 8, Bài 37).
 
 | Chặng | Sách | Các ý (và chuyện mở bài) |
 |---|---|---|

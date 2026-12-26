@@ -14,7 +14,7 @@ Cài lên iPad, làm một lần:
 
 1. Bật Wi-Fi, mở địa chỉ của app bằng **Safari** (không dùng Chrome).
 2. Chạm nút **Chia sẻ**, chọn **Thêm vào MH chính**, rồi **Thêm**.
-3. Mở app từ biểu tượng Học Tốt khi còn mạng, để yên tới khi hiện dòng **Đã tải đủ bài. Giờ tắt mạng vẫn học được.** Lần đầu tải khoảng 32 MB, nhanh hay chậm tuỳ Wi-Fi.
+3. Mở app từ biểu tượng Học Tốt khi còn mạng, để yên tới khi hiện dòng **Đã tải đủ bài. Giờ tắt mạng vẫn học được.** Lần đầu tải khoảng 20 MB, nhanh hay chậm tuỳ Wi-Fi.
 4. Tắt Wi-Fi, mở lại app, vào nghe thử một bài. Có tiếng là đã xong. Bật lại Wi-Fi.
 5. Gõ tên của cháu ở màn hình đầu. Tên và kết quả học chỉ nằm trong iPad này.
 

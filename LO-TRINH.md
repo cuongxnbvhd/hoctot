@@ -51,7 +51,7 @@ Chưa có thầy cô nào đọc duyệt nội dung. Phát âm chưa được ng
 
 Việc nền đã làm cùng mạch này: công cụ soát biết giải phương trình bậc nhất (HUONG-DAN.md mục 8), trang Phụ huynh tách chặng theo mạch.
 
-Rà lại ngày 26/12/2026: tự làm lại mọi câu, toán không sai. Đã sửa: thêm hai nhịp dạy giảm giá phần trăm ở pt8 ý b (câu hỏi có mà bài chưa dạy), giải thích chữ "phần số", bảng thiếu đề hoặc không khớp lời thầy ở pt4, pt6, pt8, hai đáp án nhiễu và một câu trùng số với ví dụ, các câu khen và câu mời lặp, vị trí đáp án đúng ở câu hỏi giữa giờ. Mạch 1 cũng bị dồn đáp án đúng vào ô giữa (14 trên 20 câu), chưa sửa.
+Rà lại ngày 26/12/2026: tự làm lại mọi câu, toán không sai. Đã sửa: thêm hai nhịp dạy giảm giá phần trăm ở pt8 ý b (câu hỏi có mà bài chưa dạy), giải thích chữ "phần số", bảng thiếu đề hoặc không khớp lời thầy ở pt4, pt6, pt8, hai đáp án nhiễu và một câu trùng số với ví dụ, các câu khen và câu mời lặp, vị trí đáp án đúng ở câu hỏi giữa giờ.
 
 ## Mạch 3. Tỉ lệ đến Hàm số bậc nhất
 
@@ -74,6 +74,12 @@ Toán 6 Bài 38 đến 43, Toán 7 Bài 17 đến 19 và 29, 30, Toán 8 Bài 18
 Theo đúng thứ tự 32 bài của Toán 9: hệ phương trình (Bài 1 đến 3), bất phương trình (4 đến 6), căn bậc hai (7 đến 10), hệ thức lượng (11, 12), đường tròn (13 đến 17), phương trình bậc hai và Viète (18 đến 21), thống kê, xác suất (22 đến 26), góc nội tiếp, tứ giác nội tiếp (27 đến 30), hình khối (31, 32).
 
 Khác lớp 6 đến 8: đi kỹ từng bài, có đề thi thử, có đồng hồ, có câu đúng/sai bốn ý nếu đề của tỉnh có. Bám đề vào 10 của các tỉnh phía Bắc mà chủ dự án đã chọn (danh sách nằm trong ghi nhớ riêng, không ghi ở kho công khai này). Trước khi soạn phải lấy đề chính thức mới nhất của từng nơi, vì cấu trúc đề đổi theo năm.
+
+## Việc còn treo
+
+- Mạch 1: đáp án đúng của câu hỏi giữa giờ dồn vào ô giữa (14 trên 20 câu). Đổi chỗ các lựa chọn cho rải đều ba ô, nhớ đổi theo `dung`, `sua`, `dap`. Không phải tạo tiếng lại. Đã báo anh, anh chưa bảo làm.
+- Khi có nhiều mạch, app tải lần đầu sẽ nặng dần (mỗi mạch chừng 9 MB tiếng). Có thể chỉ tải mạch đang học và mạch kế tiếp, đổi lại mở mạch chưa tải lúc mất mạng thì không có tiếng. Mới là đề xuất, làm thì phải hỏi anh.
+- Nhờ anh nghe thử cách đọc "không phẩy hai x", "không phẩy tám x" ở pt8 ý b.
 
 ## Còn thiếu, chưa xếp vào mạch nào
 

@@ -18,6 +18,18 @@ Ba file cần đọc, theo thứ tự:
 - Mỗi mạch làm trong một phiên riêng cho gọn. Làm xong một mạch thì cập nhật LO-TRINH.md.
 - Nói rõ điều chưa kiểm được. Máy không nghe được tiếng, nên phát âm phải nhờ anh nghe vài câu.
 
+## Những điều anh đã chốt
+
+Phiên sau cứ theo, không hỏi lại, không tự đổi. Anh chốt thêm điều gì thì ghi tiếp vào đây, kèm ngày.
+
+- **Thứ tự các mạch** như bảng trong LO-TRINH.md. Mỗi mạch một phiên, làm trọn mạch rồi mới dừng cho anh xem (25/12/2026).
+- **Kiểu truyện tranh, chú sao la, giọng Hải Đăng cho Toán, lối giảng sáu bước** (25/12/2026).
+- **Cột bên phải bản đồ** (26/12/2026): một khung gồm thẻ môn, núi đang leo, việc tiếp theo; dưới là câu cần ôn, chuỗi ngày, độ cao, quà. Bấm nút mũi tên thì mở tấm "Chọn núi để leo". Thêm mạch, thêm môn thì cột vẫn cao như cũ, không xếp nút dọc xuống cột nữa. Mã ở `app/man-hinh/chon-nui.js` và `ban-do.js`.
+- **Thẻ môn "Toán" luôn hiện**, dù mới có một môn (26/12/2026). Thêm môn thì khai trong `mon.json`, thẻ tự mọc ra.
+- **Trên bản đồ không để thứ gì che nhau** (26/12/2026): nhãn lớp tự đứng sang bên kia khi sao la ở gần, biển đỉnh núi nằm trên sừng sao la.
+- **Tiếng giảng nén nhẹ** (26/12/2026): anh được gửi hai mẫu để nghe so sánh rồi bảo làm, nhẹ hơn trước khoảng 40%. `cong-cu/tao-giong.py` tự làm, đừng đổi kiểu nén. Khung ghi độ dài ở đầu file (hàm `ghi_dai`) là bắt buộc: thiếu nó thì trình duyệt đoán sai độ dài tới ba giây, chữ chạy lệch lời.
+- **Đổi bố cục màn hình thì vẽ cho anh xem trước**, anh duyệt mới sửa app (26/12/2026).
+
 ## Luật không được phạm
 
 - **Kho trên GitHub là công khai.** Không đưa vào file, tên file, lời ghi commit hay địa chỉ web: tên thật, ảnh, tuổi, trường của người học, email hay mật khẩu của gia đình, file `hoc-tot-*.json`. Trong bài và khi thử, dùng tên chung như Minh, Nam, Hà.
@@ -29,7 +41,7 @@ Ba file cần đọc, theo thứ tự:
 
 ## Nền tảng
 
-Web thuần HTML, CSS, JavaScript, cài lên màn hình chính như app. `sw.js` lưu cả app lẫn bài và tiếng vào máy, khoảng 32 MB (mỗi mạch thêm chừng 15 MB tiếng). Không có máy chủ riêng.
+Web thuần HTML, CSS, JavaScript, cài lên màn hình chính như app. `sw.js` lưu cả app lẫn bài và tiếng vào máy, khoảng 20 MB (mỗi mạch thêm chừng 9 MB tiếng). Không có máy chủ riêng.
 
 | Chỗ | Việc |
 |---|---|
@@ -52,7 +64,7 @@ Cây nội dung: môn → **mạch** (một ngọn núi) → **chặng** (một 
 Làm thẳng trong thư mục này, git giữ được bản cũ.
 
 1. **Chốt danh sách chặng** theo LO-TRINH.md. Tra từng bài trên mạng (vietjack.com hoặc loigiaihay.com, bộ Kết nối tri thức) để biết sách dạy tới đâu, gọi tên thế nào. Chỉ lấy thứ tự và từ ngữ chung, không chép lời văn hay bài tập của họ. Chỉ giữ thứ cần cho đích của mạch, bỏ phần rườm rà.
-2. **Viết trọn chặng đầu tiên**, tạo tiếng cho chặng đó, rồi mở app thử trong khung trình duyệt cho anh xem và nghe (`#/hoc/y/pt1/a` là vào thẳng ý a). Anh ưng mới viết tiếp. Mẫu về lời giảng: `noi-dung/toan/lop-6/ps1.json` (bài mở đầu) và `noi-dung/toan/lop-8/ps7.json` ý b (bài lớp 8 nối với lớp 6).
+2. **Viết trọn chặng đầu tiên**, tạo tiếng cho chặng đó, rồi mở app thử trong khung trình duyệt (`#/hoc/y/pt1/a` là vào thẳng ý a), tự xem kỹ rồi viết tiếp cả mạch. Từ mạch 2 anh dặn không dừng hỏi giữa chừng. Mẫu về lời giảng: `noi-dung/toan/lop-6/ps1.json` (bài mở đầu) và `noi-dung/toan/lop-8/ps7.json` ý b (bài lớp 8 nối với lớp 6).
 3. Khai báo trong `muc-luc.json`. `id`, `ten`, `lop` phải trùng với file chặng.
 4. `node cong-cu/kiem-tra.js pt1` sau mỗi chặng, sửa tới khi hết lỗi.
 5. **Tự làm lại bằng tay** từng câu mà lệnh trên liệt kê là máy không soát được, rồi đọc lại mọi gợi ý và lời giải.

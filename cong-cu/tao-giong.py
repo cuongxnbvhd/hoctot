@@ -9,7 +9,7 @@ import lameenc, numpy as np, soxr
 
 GOC = Path(__file__).resolve().parent.parent / 'noi-dung'
 CACH_DOC = {'x': 'ích', 'y': 'y'}            # chữ cái đứng một mình thì đọc thế nào
-HZ, RA = 48000, 32000
+HZ, RA = 48000, 24000                        # giọng gốc không có gì trên 12 kHz nên lưu ở 24000 là đủ
 doc = lambda p: json.loads(p.read_text(encoding='utf8'))
 
 def cac_loi(bai):
@@ -65,9 +65,23 @@ def moc(loi, a):
                 if kk not in tot or gg < tot[kk][0]: tot[kk] = (gg, rr)
     return tot[A, B][1]
 
+KBPS = [0, 8, 16, 24, 32, 40, 48, 56, 64, 80, 96, 112, 128, 144, 160]     # MPEG-2 lớp III
+
 def mp3(a):
-    a = soxr.resample(a, HZ, RA); e = lameenc.Encoder(); e.set_bit_rate(56); e.set_in_sample_rate(RA); e.set_channels(1); e.set_quality(2); e.silence()
-    return bytes(e.encode((np.clip(a, -1, 1) * 32767).astype(np.int16).tobytes()) + e.flush())
+    """Nén co giãn theo lời (khoảng 34 kbps, nhẹ hơn nén đều 56 kbps chừng 40%, chủ dự án chốt ngày 26/12/2026)"""
+    a = soxr.resample(a, HZ, RA); e = lameenc.Encoder(); e.set_in_sample_rate(RA); e.set_out_sample_rate(RA); e.set_channels(1); e.set_quality(2); e.silence(); e.set_vbr(4); e.set_vbr_quality(7)
+    return ghi_dai(bytes(e.encode((np.clip(a, -1, 1) * 32767).astype(np.int16).tobytes()) + e.flush()))
+
+def ghi_dai(b):
+    """Nén co giãn thì trình duyệt không tự tính được độ dài, chữ sẽ chạy lệch lời. Thêm khung Xing ở đầu: số khung, số byte, bảng vị trí"""
+    vt, i = [], 0
+    while i + 4 <= len(b):
+        if b[i] != 0xFF or b[i + 1] & 0xFE != 0xF2 or b[i + 2] >> 2 & 3 != 1: raise ValueError(f'khung mp3 lạ ở byte {i}')
+        vt.append(i); i += 3 * KBPS[b[i + 2] >> 4] + (b[i + 2] >> 1 & 1)
+    if i != len(b): raise ValueError('mp3 đứt ở cuối')
+    dau = bytes([0xFF, 0xF3, 0x84, b[3]]) + bytes(9); tong = len(b) + 192          # khung 64 kbps dài 192 byte
+    bang = bytes(min(255, (192 + vt[k * len(vt) // 100]) * 256 // tong) for k in range(100))
+    return (dau + b'Xing' + (7).to_bytes(4, 'big') + len(vt).to_bytes(4, 'big') + tong.to_bytes(4, 'big') + bang).ljust(192, b'\0') + b
 
 def main():
     ts = sys.argv[1:]; lai = ts[ts.index('--lai') + 1] if '--lai' in ts else None

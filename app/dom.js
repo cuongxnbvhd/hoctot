@@ -31,6 +31,7 @@ const HINH = {
   loa: '<path d="M4 9.500v5h3.500L12 18.500v-13L7.500 9.500zM15.500 9a4 4 0 0 1 0 6M18 6.500a7.500 7.500 0 0 1 0 11"/>',
   cam: '<path d="M4 9.500v5h3.500L12 18.500v-13L7.500 9.500zM16 9.500l5 5M21 9.500l-5 5"/>',
   nguoi: '<circle cx="12" cy="8" r="3.500"/><path d="M5 20c.6-4 3.300-6 7-6s6.400 2 7 6"/>',
+  khoa: '<path d="M6 11h12v9H6z" fill="currentColor"/><path d="M8.500 11V8a3.500 3.500 0 0 1 7 0v3"/>',
   xoa: '<path d="M9 6h11v12H9l-5-6zM12.500 9.500l4 5M16.500 9.500l-4 5"/>',
 };
 export const hinh = (ten) => h('span.hinh', {

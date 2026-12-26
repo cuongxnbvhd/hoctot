@@ -3,7 +3,7 @@ import { h, hinh, hinhMau, sao } from '../dom.js';
 import { canhBanDo } from '../canh-nui.js';
 import { saoLa } from '../nhan-vat.js';
 import { dangXem, kho } from '../kho.js';
-import { mach, nui, taiChang, tinhTrang, viecTiep, yXong } from '../hoc-lieu.js';
+import { chuaQua, daMo, mach, nui, taiChang, tinhTrang, viecTiep, yXong } from '../hoc-lieu.js';
 import { bayNgay, chuoiNgay, denHan } from '../lich-on.js';
 import { cacMon, demSao, mauMon, moChonNui, theMon } from './chon-nui.js';
 
@@ -24,9 +24,9 @@ export function veBanDo(khung, m, tiep, mo) {
   });
   const tram = m.chang.map((c, i) => {
     const t = tinhTrang(c.id);
-    const lt = i === vt && tiep;
-    return h('button.tram' + (t.sao ? '.xong' : '') + (lt ? '.dang' : '') + (phai(i) ? '' : '.trai'), { type: 'button', style: `left:${X(i)}px;top:${Y(i)}px;--rong:${Math.max(120, (phai(i) ? W - X(i) : X(i)) - 62)}px`, onclick: () => mo(c) },
-      h('span.cot-moc', {}, String(i + 1)), h('span.ten-tram', {}, h('b', {}, c.ten), t.sao || !lt ? sao(t.sao) : h('span.o-day', {}, 'Em đang ở đây')));
+    const lt = i === vt && tiep, khoa = !daMo(m, c);
+    return h('button.tram' + (t.sao ? '.xong' : '') + (lt ? '.dang' : '') + (khoa ? '.khoa' : '') + (phai(i) ? '' : '.trai'), { type: 'button', style: `left:${X(i)}px;top:${Y(i)}px;--rong:${Math.max(120, (phai(i) ? W - X(i) : X(i)) - 62)}px`, onclick: () => mo(c) },
+      h('span.cot-moc', {}, String(i + 1), khoa ? h('span.o-khoa', {}, hinh('khoa')) : null), h('span.ten-tram', {}, h('b', {}, c.ten), khoa ? h('span.chua-mo', {}, 'Chưa mở') : t.sao || !lt ? sao(t.sao) : h('span.o-day', {}, 'Em đang ở đây')));
   });
   const rongBan = Math.min(92, (phai(vt) ? X(vt) : W - X(vt)) - 50);
   const ban = h('div.ban-dong-hanh', { style: `width:${rongBan}px;top:${Y(vt) + 44}px;left:${phai(vt) ? X(vt) - 48 - rongBan : X(vt) + 48}px` }, saoLa(tiep ? 'leo' : 'mung'));
@@ -35,6 +35,17 @@ export function veBanDo(khung, m, tiep, mo) {
   const o = (e) => e.getBoundingClientRect(), ten = [...khung.querySelectorAll('.ten-tram')].map(o);
   nhanLop.forEach((e) => { const a = o(e), b = ten.find((t) => t.top < a.top && t.bottom + 3 > a.top && t.left < a.right && t.right > a.left); if (b) e.style.marginTop = `${Math.ceil(b.bottom + 3 - a.top)}px`; });
   khung.scrollTop = Math.max(0, Y(vt) - khung.clientHeight * 0.6);
+}
+
+// Chạm vào chặng còn khoá: chỉ cho em chặng phải qua trước. Bố mẹ xem từ xa thì vẫn mở xem trước được
+function baoKhoa(m, c) {
+  const truoc = chuaQua(m), so = (x) => m.chang.indexOf(x) + 1, dong = () => nen.remove(), xem = dangXem();
+  const nen = h('div.nen-mo', { onclick: (e) => { if (e.target === nen) dong(); } }, h('section.tam.nho', { role: 'dialog', 'aria-label': 'Chặng chưa mở' },
+    h('h2', {}, `Chặng ${so(c)} chưa mở`),
+    h('p', {}, xem ? `Con phải qua chặng ${so(truoc)}, ${truoc.ten}, rồi leo dần lên đây. Bố mẹ vẫn xem trước bài được.` : `Leo núi thì đi từ thấp lên cao. Em lấy ít nhất 1\u00a0sao ở chặng ${so(truoc)}, ${truoc.ten}, rồi leo tiếp nhé.`),
+    h('footer', {}, h('button.nut.vien', { type: 'button', onclick: dong }, 'Đóng'),
+      h('button.nut', { type: 'button', onclick: () => { dong(); moChang(xem ? c : truoc); } }, xem ? 'Xem trước' : `Đến chặng ${so(truoc)}`))));
+  document.body.append(nen);
 }
 
 async function moChang(c) {
@@ -98,7 +109,7 @@ export async function manBanDo(goc) {
         h('div.do-cao', {}, h('p.dau-hang', {}, hinhMau('nui'), h('b', {}, `${so(kho().met)}\u00a0m`), h('span.phu', {}, moc ? `${moc.ten} còn ${so(moc.met - kho().met)}\u00a0m` : 'Cao hơn mọi ngọn núi')),
           moc ? h('div.thanh', {}, h('span', { style: `width:${Math.max(4, day)}%` })) : null,
           qua ? h('p.qua', {}, hinhMau('qua'), h('span', {}, kho().met >= qua.met ? `Đã đạt ${so(qua.met)} m, nhớ nhận quà: ${qua.qua}` : `${qua.qua} khi tới ${so(qua.met)}\u00a0m`)) : null)))));
-  const ve = () => veBanDo(khung, m, tiep, moChang);
+  const ve = () => veBanDo(khung, m, tiep, (c) => (daMo(m, c) ? moChang(c) : baoKhoa(m, c)));
   ve();
   let w = khung.clientWidth;
   const theo = () => { if (khung.isConnected && khung.clientWidth !== w) { w = khung.clientWidth; ve(); } };

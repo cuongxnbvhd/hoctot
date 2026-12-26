@@ -27,6 +27,7 @@ Phiên sau cứ theo, không hỏi lại, không tự đổi. Anh chốt thêm �
 - **Cột bên phải bản đồ** (26/12/2026): một khung gồm thẻ môn, núi đang leo, việc tiếp theo; dưới là câu cần ôn, chuỗi ngày, độ cao, quà. Bấm nút mũi tên thì mở tấm "Chọn núi để leo". Thêm mạch, thêm môn thì cột vẫn cao như cũ, không xếp nút dọc xuống cột nữa. Mã ở `app/man-hinh/chon-nui.js` và `ban-do.js`.
 - **Thẻ môn "Toán" luôn hiện**, dù mới có một môn (26/12/2026). Thêm môn thì khai trong `mon.json`, thẻ tự mọc ra.
 - **Trên bản đồ không để thứ gì che nhau** (26/12/2026): nhãn lớp tự đứng sang bên kia khi sao la ở gần, biển đỉnh núi nằm trên sừng sao la.
+- **Leo từ thấp lên cao** (26/12/2026): trong một núi, chặng chỉ mở khi mọi chặng bên dưới đã có ít nhất 1 sao; chặng đã có sao thì luôn mở để học lại. Mỗi núi tính riêng, em chọn núi nào trước cũng được. Bố mẹ xem từ xa thấy khoá như con nhưng vẫn xem trước được bài. Luật nằm ở `daMo` trong `app/hoc-lieu.js`; địa chỉ kiểu `#/hoc/y/pt1/a` không bị khoá, để còn thử bài.
 - **Tiếng giảng nén nhẹ** (26/12/2026): anh được gửi hai mẫu để nghe so sánh rồi bảo làm, nhẹ hơn trước khoảng 40%. `cong-cu/tao-giong.py` tự làm, đừng đổi kiểu nén. Khung ghi độ dài ở đầu file (hàm `ghi_dai`) là bắt buộc: thiếu nó thì trình duyệt đoán sai độ dài tới ba giây, chữ chạy lệch lời.
 - **Đổi bố cục màn hình thì vẽ cho anh xem trước**, anh duyệt mới sửa app (26/12/2026).
 

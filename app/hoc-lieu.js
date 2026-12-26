@@ -29,6 +29,10 @@ export async function timCau(ma) {
 export const tinhTrang = (id) => ({ sao: 0, ...(kho().chang[id] || {}) });
 export const yXong = (chang, y) => !!kho().y[`${chang.id}/${y.id}`];
 
+// Leo từ thấp lên cao: chặng mở ra khi mọi chặng bên dưới đã có sao. Chặng đã có sao thì luôn mở để học lại
+export const chuaQua = (m) => m.chang.find((c) => !tinhTrang(c.id).sao);
+export const daMo = (m, c) => { const x = chuaQua(m); return !x || tinhTrang(c.id).sao > 0 || c === x; };
+
 // Việc nên làm tiếp trong một mạch
 export async function viecTiep(m) {
   for (const c of m.chang) {

@@ -1,4 +1,4 @@
-// CÁC MÀN HÌNH: tràn mép ở nhiều cỡ máy, trang Phụ huynh (nút bấm, hai bên cao bằng nhau), không hiện khung khi chạm.
+// CÁC MÀN HÌNH: tràn mép ở nhiều cỡ máy, bản đồ mở chặng từ thấp lên cao, trang Phụ huynh (nút bấm, hai bên cao bằng nhau), không hiện khung khi chạm.
 //   node cong-cu/thu/man-hinh.mjs
 import { cacChang, docJSON, mayTinh, moApp, phieu, W } from './dk.mjs';
 const p = phieu(), app = await moApp(), c = await mayTinh(), ds = cacChang([]), nhieuCau = { met: 300, thuong: [{ met: 200, qua: 'Đi xem phim', nhan: false }], ma: '2580' };
@@ -25,6 +25,22 @@ async function phuHuynh() {
   p.dung('học lại từ đầu thì gõ được tên mới, giữ mã và quà', await m.doi(`document.body.innerText.includes('An')&&!!document.querySelector('.ban-do')`) && (await luu('ma')) === '"2580"' && (await luu('thuong')).includes('Đi xem phim')); p.dung('phụ huynh không lỗi JS', !m.loi.length, m.loi[0]);
 }
 
+// Bản đồ: chặng dưới có sao thì chặng trên mới mở; chạm chặng khoá không vào được bài; chặng đã có sao thì luôn mở; bố mẹ vẫn xem trước được
+async function khoaChang() {
+  const m = await c.may('khoá', 1024, 768, app.url), chang = docJSON(`${docJSON('mon.json')[0].thu_muc}/muc-luc.json`).mach[0].chang, n = chang.length, id = (i) => chang[i - 1].id;
+  const mo = async (sao) => { await m.mo(); await m.kho({ ma: '2580', chang: Object.fromEntries(sao.map((i) => [id(i), { sao: 1 }])) }); await m.mo(); };
+  const dangKhoa = () => m.js(`return [...document.querySelectorAll('.tram')].map((e,i)=>e.classList.contains('khoa')?i+1:0).filter(Boolean).join()`), tu = (a) => Array.from({ length: n - a + 1 }, (_, i) => a + i).join();
+  const cham = (i) => m.js(`document.querySelectorAll('.nen-mo').forEach(e=>e.remove());document.querySelectorAll('.tram')[${i - 1}].click()`), tam = () => m.js(`return (document.querySelector('.nen-mo')||{innerText:''}).innerText`), coBai = () => m.doi(`!!document.querySelector('.nen-mo .cac-y')`, 2500);
+  await mo([]); let d = await dangKhoa(); p.dung('mới học: chỉ chặng 1 mở', d === tu(2), d);
+  await cham(3); d = await tam(); p.dung('chạm chặng khoá: báo phải qua chặng 1, không cho vào bài', /Chặng 3 chưa mở/.test(d) && d.includes(chang[0].ten) && !(await m.js(`return !!document.querySelector('.nen-mo .cac-y')`)), d); p.dung('tấm báo khoá không tràn', !(await m.tran()));
+  await m.nut('Đến chặng 1'); p.dung('nút trên tấm báo mở đúng chặng 1', (await coBai()) && (await tam()).includes(chang[0].ten));
+  await mo([1]); d = await dangKhoa(); p.dung('chặng 1 có sao thì chặng 2 mở, chặng 3 vẫn khoá', d === tu(3), d); await cham(2); p.dung('vào được chặng 2', (await coBai()) && (await tam()).includes(chang[1].ten)); await cham(1); p.dung('chặng 1 vẫn học lại được', await coBai());
+  await mo([1, 4]); d = await dangKhoa(); p.dung('trước đây học nhảy cóc: chặng đã có sao vẫn mở, chỗ bỏ qua phải học bù', d === ['3', ...tu(5).split(',')].join(), d);
+  await mo(chang.map((_, i) => i + 1)); p.dung('đủ sao thì không còn khoá', (await dangKhoa()) === '');
+  await mo([]); await m.js(`const K=await import('/app/kho.js');K.xemKho({...K.kho()});location.hash='#/phu-huynh'`); await W(400); await m.js(`location.hash='#/'`); await W(500); await cham(3); d = await tam(); await m.nut('Xem trước'); p.dung('bố mẹ xem từ xa: thấy khoá như con, vẫn xem trước được bài', /Chặng 3 chưa mở/.test(d) && (await coBai()) && (await tam()).includes(chang[2].ten), d);
+  p.dung('khoá chặng không lỗi JS', !m.loi.length, m.loi[0]);
+}
+
 // Giả làm iPad (cảm ứng, không chuột): chọn từng ô và từng nút, không được có khung bao quanh. Máy tính đi bằng phím Tab thì vẫn phải thấy.
 async function khung() {
   const m = await c.may('chạm', 1024, 768, app.url), tab = async () => { for (const type of ['keyDown', 'keyUp']) await m.G('Input.dispatchKeyEvent', { type, key: 'Tab', code: 'Tab', windowsVirtualKeyCode: 9 }); };
@@ -33,5 +49,5 @@ async function khung() {
   await m.mo(); await soat('màn chào'); await m.kho(nhieuCau); await m.mo(); await soat('bản đồ'); await vaoPH(m); await soat('phụ huynh'); await m.mo(cacMan[1]); await soat('nghe giảng'); await m.nut('làm bài luôn'); await W(700); await soat('làm bài');
   await m.G('Emulation.setTouchEmulationEnabled', { enabled: false }); await kieu('hover', 'fine'); await tab(); p.dung('máy tính đi bằng phím Tab vẫn thấy nút đang chọn', (await m.js(`const b=[...document.querySelectorAll('button')].find(x=>x.getBoundingClientRect().width&&!x.disabled);b.focus();return getComputedStyle(b).outlineStyle`)) === 'solid');
 }
-await Promise.all([[1024, 768], [768, 1024], [390, 844], [1440, 900]].map(tran).concat(phuHuynh(), khung()).map((v) => v.catch((e) => p.hong(e.message))));
+await Promise.all([[1024, 768], [768, 1024], [390, 844], [1440, 900]].map(tran).concat(phuHuynh(), khoaChang(), khung()).map((v) => v.catch((e) => p.hong(e.message))));
 await c.dong(); await app.tat(); p.xong('Các màn hình'); process.exit();

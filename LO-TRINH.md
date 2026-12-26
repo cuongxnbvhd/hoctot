@@ -30,7 +30,7 @@ Tên và số bài lấy theo mục lục sách Kết nối tri thức với cu�
 | ps8 Cộng, trừ phân thức | Toán 8, Bài 23 | Cùng mẫu; Khác mẫu |
 | ps9 Nhân, chia phân thức | Toán 8, Bài 24 | Nhân; Chia |
 
-Chưa có thầy cô nào đọc duyệt nội dung. Phát âm mới được nghe thử một bài.
+Chưa có thầy cô nào đọc duyệt nội dung. Phát âm mới được nghe thử một bài. Ngày 26/12/2026 đã đổi chỗ các lựa chọn để đáp án đúng ở câu hỏi giữa giờ rải đều ba ô (7, 7, 6).
 
 ## Mạch 2. Số nguyên đến Phương trình bậc nhất (xong)
 
@@ -77,7 +77,6 @@ Khác lớp 6 đến 8: đi kỹ từng bài, có đề thi thử, có đồng h
 
 ## Việc còn treo
 
-- Mạch 1: đáp án đúng của câu hỏi giữa giờ dồn vào ô giữa (14 trên 20 câu). Đổi chỗ các lựa chọn cho rải đều ba ô, nhớ đổi theo `dung`, `sua`, `dap`. Không phải tạo tiếng lại. Đã báo anh, anh chưa bảo làm.
 - Khi có nhiều mạch, app tải lần đầu sẽ nặng dần (mỗi mạch chừng 9 MB tiếng). Có thể chỉ tải mạch đang học và mạch kế tiếp, đổi lại mở mạch chưa tải lúc mất mạng thì không có tiếng. Mới là đề xuất, làm thì phải hỏi anh.
 - Nhờ anh nghe thử cách đọc "không phẩy hai x", "không phẩy tám x" ở pt8 ý b.
 

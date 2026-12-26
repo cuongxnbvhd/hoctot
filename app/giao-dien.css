@@ -111,6 +111,9 @@ button:disabled { cursor: default; }
 .ten-tram { position: absolute; left: 48px; top: 2px; transform: translateY(-50%); display: grid; gap: 3px; justify-items: start; width: max-content; max-width: min(var(--rong), 250px); padding: 8px 14px; border-radius: 14px; background: #fff; line-height: 1.25; }
 .ten-tram b { font-weight: 700; }
 .tram.dang .ten-tram { left: 58px; border: var(--vien); } .tram.trai .ten-tram { left: auto; right: 48px; } .tram.trai.dang .ten-tram { right: 58px; }
+.tram.khoa .cot-moc { background: var(--ke); color: var(--muc-nhat); } .tram.khoa .ten-tram { background: var(--nhat); color: var(--muc-nhat); }
+.o-khoa { position: absolute; right: -9px; bottom: -7px; display: grid; place-items: center; width: 32px; height: 32px; border: 2.5px solid var(--muc); border-radius: 50%; background: #fff; color: var(--muc); font-size: 16px; } .o-khoa svg { width: 19px; height: 19px; }
+.chua-mo { font-size: .88em; font-weight: 700; }
 .o-day { color: var(--cam-dam); font-size: .88em; font-weight: 800; }
 .ban-dong-hanh { position: absolute; transform: translateY(-100%); pointer-events: none; } .ban-dong-hanh .nhan-vat { animation: nhun 2.4s ease-in-out infinite; }
 

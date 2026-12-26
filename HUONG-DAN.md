@@ -58,6 +58,7 @@ Mở địa chỉ của app, chạm **Bố mẹ đăng nhập để xem app củ
 
 - Thấy đúng bản đồ của con, con đang học bài nào, mở được bài giảng và bài tập. Bấm **Số liệu** để xem số phút học, phần đang yếu, từng chặng.
 - Bấm làm thử thoải mái, không tính vào tiến độ của con.
+- Con phải leo lần lượt: chặng dưới có ít nhất 1 sao thì chặng trên mới mở. Có 1 sao khi đúng ngay lần đầu 5 trên 8 câu Thử thách, hoặc 4 trên 5 câu Kiểm tra nhanh. Chặng còn khoá thì bố mẹ chạm vào, chọn **Xem trước** là mở được.
 - Đây không phải chiếu trực tiếp màn hình iPad. Tiến độ thường lên chậm khoảng một đến hai phút, và chỉ lên khi iPad có mạng. Mất mạng thì iPad để dành, có mạng gửi bù.
 - Dữ liệu gửi lên: tên cháu đặt trong app, kết quả từng câu, số phút học, phần thưởng. Nên dùng tên gọi ở nhà. Mã phụ huynh không gửi đi.
 - iPad hỏng hoặc lỡ xoá app: cài lại, đăng nhập ở mục **Bố mẹ xem từ xa**, chọn học tiếp phần cũ.

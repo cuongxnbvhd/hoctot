@@ -3,7 +3,7 @@
 import re, json
 from pathlib import Path
 from vieneu_utils.phonemize_text import _get_normalizer
-CACH_DOC = {'x': 'ích', 'y': 'y', 'b': 'bê', 'c': 'xê', 'd': 'đê', 'f': 'ép'}          # giống tao-giong.py
+CACH_DOC = {'x': 'ích', 'y': 'y', 'b': 'bê', 'c': 'xê', 'd': 'đê', 'f': 'ép', 'g': 'giê', 'h': 'hát', 'm': 'mờ', 'n': 'nờ', 'o': 'ô'}          # giống tao-giong.py
 goc = Path(__file__).resolve().parents[2]/'noi-dung'; n = _get_normalizer(CACH_DOC); dem = khac = 0
 tach = lambda s: re.findall(r'[^\W\d_]+|\d+|<[^>]+>', s.lower())
 for f in sorted(goc.glob('*/lop-*/*.json')):

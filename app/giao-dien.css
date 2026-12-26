@@ -85,6 +85,8 @@ button:disabled { cursor: default; }
 .ct-tri { display: inline-block; vertical-align: middle; border: solid; border-width: 0 .08em; padding: 0 .2em; margin: 0 .1em; }
 .ct-can { border-top: .08em solid; padding: 0 .15em; margin-left: .55em; position: relative; } .ct-can::before { content: "√"; position: absolute; left: -.6em; top: -.08em; }
 .ct-trong { display: inline-grid; place-items: center; min-width: 1.35em; height: 1.35em; border: .08em dashed var(--cam); border-radius: .25em; color: var(--cam-dam); font-family: var(--chu); font-size: .8em; }
+.ct-goc { position: relative; display: inline-block; padding-top: .14em; margin: 0 .04em; } .ct-goc svg { position: absolute; left: 0; top: -.08em; width: 100%; height: .24em; overflow: visible; }
+.ct-goc path, .ct-hinh path { fill: none; stroke: currentColor; stroke-width: 1.7px; vector-effect: non-scaling-stroke; } .ct-hinh { width: .72em; height: .72em; vertical-align: -.02em; }
 .ct-loi { background: #FFD9D9; }
 
 /* Cảnh nền và hiệu ứng. Không cho vật bên trong hình lớn chuyển động: iPad cũ phải vẽ lại cả hình */
@@ -196,6 +198,10 @@ button.nui-dang:active { background: var(--xanh-nhat); } .doi-nui { display: gri
 .hv-toado path { fill: none; stroke: currentColor; stroke-width: 2; } .hv-toado .o { opacity: .22; stroke-width: 1.2; } .hv-toado .mui { fill: currentColor; stroke: none; } .hv-toado .giong { stroke-dasharray: 7 5; } .hv-toado .duong { stroke: #FF9A3D; stroke-width: 4; } .hv-toado .d1 { stroke: #4AA3FF; } .hv-toado circle { fill: #FFD23F; stroke: currentColor; stroke-width: 2.4; }
 .hv-toado text { fill: currentColor; font: 18px var(--toan); text-anchor: middle; } .hv-toado .doc { text-anchor: end; } .hv-toado .ten { font-size: 21px; font-style: italic; }
 .hv-ten { position: absolute; white-space: nowrap; font-size: 20px; line-height: 1.2; } .hv-ten.phai { transform: translate(9px, -100%); } .hv-ten.trai { transform: translate(-100%, -100%) translateX(-9px); } .hv-ten.tren { transform: translate(-50%, -100%) translateY(-7px); } .hv-ten.duoi { transform: translate(9px, 2px); }
+.hv-phang { width: min(100%, var(--rong) * min(1.15px, var(--cao-nhat, 310px) / var(--cao))); margin: 0 auto; } .hinh-de .hv-phang { --cao-nhat: 215px; } .hv-phang svg { display: block; width: 100%; height: auto; }
+.hv-phang path { fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; } .hv-phang .net { stroke-width: 3; } .hv-phang .dut { stroke-width: 2.4; stroke-dasharray: 8 7; } .hv-phang .cam { stroke: #FF9A3D; stroke-width: 5; } .hv-phang .xanh { stroke: #4AA3FF; stroke-width: 5; } .hv-phang .dau { stroke-width: 2.6; }
+.hv-phang .to0 { fill: #FF9A3D; stroke: none; opacity: .28; } .hv-phang .to1 { fill: #4AA3FF; stroke: none; opacity: .3; } .hv-phang .dam { opacity: .6; } .hv-phang circle { fill: #FFD23F; stroke: currentColor; stroke-width: 2.4; }
+.hv-phang text { fill: currentColor; font: 22px var(--toan); text-anchor: middle; } .hv-phang .ten { font-size: 25px; font-style: italic; }
 
 /* Làm bài */
 .lam-bai { display: grid; grid-template-rows: auto minmax(0, 1fr) auto; height: 100%; }

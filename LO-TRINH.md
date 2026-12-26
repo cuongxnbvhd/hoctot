@@ -7,14 +7,14 @@ Cập nhật 26/12/2026. Thứ tự các mạch đã được chủ dự án đ�
 | 1 | Phân số đến Phân thức | **Xong**, đang chạy trên iPad |
 | 2 | Số nguyên đến Phương trình bậc nhất | **Xong**, đang chạy trên iPad |
 | 3 | Tỉ lệ đến Hàm số bậc nhất | **Xong**, đã đẩy lên 26/12/2026 |
-| 4 | Hình học: từ góc đến tam giác đồng dạng | **Làm tiếp theo** |
-| 5 | Thống kê và xác suất | Chưa làm |
+| 4 | Hình học: Góc đến Tam giác đồng dạng | **Xong**, lưu trên máy 26/12/2026, chưa đẩy lên |
+| 5 | Thống kê và xác suất | **Làm tiếp theo** |
 | 6 | Lớp 9 từng bài, rồi luyện đề | Chưa làm |
 | Sau Toán | Văn (giọng Đoan Trang, xưng cô), Tiếng Anh | Chưa làm |
 
 ## Đã xong
 
-Cả ba mạch: máy đã soát, từng câu đã được tự làm lại bằng tay. **Chưa có thầy cô nào đọc duyệt, phát âm mới được nghe thử một bài.** Chuyện mở bài ghi trong ngoặc là đã dùng, mạch sau chọn chuyện khác.
+Cả bốn mạch: máy đã soát, từng câu đã được tự làm lại bằng tay. **Chưa có thầy cô nào đọc duyệt, phát âm mới được nghe thử một bài.** Chuyện mở bài ghi trong ngoặc là đã dùng, mạch sau chọn chuyện khác.
 
 ### Mạch 1. Phân số đến Phân thức (mã `phan-so`)
 
@@ -69,13 +69,27 @@ Bài thi `thi-pt`: trọng tâm là pt7 và pt8. 10 câu tổng hợp riêng, b�
 
 Bài thi `thi-hs`: trọng tâm là hs6 đến hs9. 9 câu tổng hợp riêng, bài lời văn đã dùng góp tiền mua bóng, mảnh vườn, thợ sửa đường, cây nến.
 
+### Mạch 4. Góc đến Tam giác đồng dạng (mã `hinh-hoc`)
+
+9 chặng, 21 ý, 255 nhịp giảng, 168 câu hỏi, khoảng 37 phút tiếng. Đã chọn lọc: bỏ tiên đề Euclid và phần viết giả thiết, kết luận thành bài riêng (Toán 7, Bài 11), bỏ hình đồng dạng nói chung (Toán 8, Bài 37).
+
+| Chặng | Sách | Các ý (và chuyện mở bài) |
+|---|---|---|
+| hh1 Đoạn thẳng và góc | Toán 6, Bài 32 đến 37 | Đoạn thẳng và trung điểm (bập bênh); Góc và số đo góc (quạt giấy) |
+| hh2 Góc và đường song song | Toán 7, Bài 8 đến 10 | Kề bù, đối đỉnh, phân giác (cái kéo); So le trong, đồng vị (thang gỗ); Dấu hiệu song song (đóng giá sách) |
+| hh3 Tam giác bằng nhau | Toán 7, Bài 12 đến 15 | Ba góc cộng lại 180 độ (xé góc giấy); Ba cách nhận ra bằng nhau (kính cửa sổ vỡ); Tập giải thích từng bước (vé rạp xiếc) |
+| hh4 Tam giác cân | Toán 7, Bài 16 | Hai cạnh bên, hai góc đáy (mắc áo); Đường trung trực (khoan giếng chung) |
+| hh5 Cạnh, góc và đường đặc biệt | Toán 7, Bài 31 đến 35 | Cạnh dài, cạnh ngắn (đi tắt qua bãi cỏ); Những đường gặp nhau một điểm (tấm bìa trên ngón tay) |
+| hh6 Tứ giác | Toán 8, Bài 10 đến 14 | Bốn góc và hình thang cân (cắt tờ giấy); Hình bình hành (cần đèn học); Chữ nhật, thoi, vuông (bác thợ mộc đo khung cửa) |
+| hh7 Định lí Thalès | Toán 8, Bài 15 đến 17 | Kẻ song song, ra tỉ lệ (chia ruy băng trên vở kẻ dòng); Đường trung bình, đường phân giác (đo ao cá) |
+| hh8 Tam giác đồng dạng | Toán 8, Bài 33 và 34 | Giống nhau, khác cỡ (hai cái ê ke); Ba cách nhận ra (lều cho mèo) |
+| hh9 Định lí Pythagore | Toán 8, Bài 35 và 36 | Ba cạnh của tam giác vuông (cỡ ti vi); Tam giác vuông đồng dạng (soi gương đo cây) |
+
+Chứng minh được dạy ở hh3 ý c, rồi tập bằng câu `sap-xep`, `ghep`, `tim-loi` ở các chặng sau; em không phải tự gõ lời chứng minh.
+
+Bài thi `thi-hh`: trọng tâm là hh6 đến hh9. 10 câu tổng hợp riêng, đều là bài hình, chưa dùng chuyện nào.
+
 `kiem-tra.js` còn nhắc 9 chỗ chưa theo chuẩn ở hai mạch đầu (số nhịp, vài câu khen giống nhau, hai câu ít đề). Bài đã phát hành và anh đã xem, không phải sửa; mạch mới thì phải hết nhắc.
-
-## Mạch 4. Hình học
-
-Dự kiến chọn lọc: đoạn thẳng, tia, góc (Toán 6, Bài 32 đến 37), góc và đường thẳng song song (Toán 7, Bài 8 đến 11), tam giác bằng nhau, tam giác cân (Bài 12 đến 16), quan hệ cạnh góc và các đường đồng quy (Bài 31 đến 35), tứ giác (Toán 8, Bài 10 đến 14), định lí Thalès (Bài 15 đến 17), tam giác đồng dạng và Pythagore (Bài 33 đến 37). Dài, có thể tách hai mạch.
-
-Việc nền: loại hình vẽ từ toạ độ (điểm, đoạn, góc, dấu bằng nhau, dấu vuông góc); ký hiệu độ, song song, vuông góc, tam giác; cách dạy chứng minh bằng câu `sap-xep`, `ghep`; cách đọc tên điểm A, B, C trong `CACH_DOC`.
 
 ## Mạch 5. Thống kê và xác suất
 
@@ -90,6 +104,7 @@ Khác lớp 6 đến 8: đi kỹ từng bài, có đề thi thử, có đồng h
 ## Việc còn treo
 
 - Nhờ anh nghe thử cách đọc "không phẩy hai x", "không phẩy tám x" ở pt8 ý b; tên số "b", "f của x", "điểm C", "điểm D" ở hs6 và hs7.
+- Nhờ anh nghe thử ở mạch 4: tên điểm và tên đoạn đọc từng chữ như "A B", "M N", "H", "G", "O" (hh1 ý a, hh4 ý b, hh5 ý b, hh9 ý b); "Ta lét" ở hh7 ý a, "Pi ta go" ở hh9 ý a, "chữ Dét" ở hh2 ý b.
 - Mỗi mạch thêm chừng 10 MB tiếng, nhiều mạch thì lần tải đầu sẽ nặng. Có thể chỉ tải mạch đang học và mạch kế tiếp, đổi lại mở mạch chưa tải lúc mất mạng thì không có tiếng. Mới là đề xuất, làm thì phải hỏi anh.
 
 ## Còn thiếu, chưa xếp vào mạch nào

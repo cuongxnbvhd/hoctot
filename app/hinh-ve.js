@@ -3,9 +3,11 @@
 //   {loai:"truc", tu:-2, den:2, chia:4, diem:[{x:"-3/4", nhan:"$-3/4$"}]}
 //   {loai:"bang", hang:[["$x$","1","2"],["$y$","3","?"]]}
 //   {loai:"toado", x:[-3,3], y:[-2,4], diem:[{x:"1", y:"2", nhan:"$A$", giong:true}], duong:[{ham:"2x - 1", nhan:"$y = 2x - 1$", tai:2}]}
+//   {loai:"phang", diem:{...}, doan:"ABCA"}    hình phẳng: điểm, đoạn, góc, xem hinh-phang.js
 //       buoc:[1,10]: mỗi ô là mấy đơn vị trên hai trục; ben: nhãn nằm phía nào (tren, duoi, trai, phai)
 import { h, chu } from './dom.js';
 import { tinh } from './cong-thuc.js';
+import { vePhang } from './hinh-phang.js';
 
 const so = (s, bien) => { const g = tinh(String(s), bien); return Number(g.t) / Number(g.m); };
 const am = (x) => String(x).replace('-', '−').replace('.', ',');
@@ -23,6 +25,7 @@ const LOAI = {
     }), d.diem.map((p) => h('span.hv-diem', { style: `left:${vt(so(p.x))}%` }, chu('span', p.nhan))));
   },
   bang: (d) => h('table.hv-bang', {}, d.hang.map((g) => h('tr', {}, g.map((o, i) => chu(i ? 'td' : 'th', /[$\p{L}]/u.test(o) ? o : `$${o}$`))))),
+  phang(d) { const { rong, cao, svg } = vePhang(d); return h('div.hv-phang', { style: `--rong:${rong};--cao:${cao}`, html: svg }); },
   toado(d) {
     const [[x0, x1], [y0, y1]] = [d.x, d.y], [bx, by] = d.buoc || [1, 1], le = 28;      // mỗi ô 40 đơn vị vẽ
     const trai = Math.max(le, 14 + 10 * am(y1).length + x0 / bx * 40);         // đủ chỗ cho số dài trên trục đứng

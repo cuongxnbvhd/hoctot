@@ -49,6 +49,23 @@
         { "id": "hs8", "lop": 8, "ten": "Hệ số góc", "file": "lop-8/hs8.json" },
         { "id": "hs9", "lop": 8, "ten": "Tìm hàm số bậc nhất", "file": "lop-8/hs9.json" }
       ]
+    },
+    {
+      "id": "hinh-hoc",
+      "ten": "Góc đến Tam giác đồng dạng",
+      "dich": "Đỉnh Tam giác lớp 8",
+      "thi": { "id": "thi-hh", "file": "thi/thi-hh.json" },
+      "chang": [
+        { "id": "hh1", "lop": 6, "ten": "Đoạn thẳng và góc", "file": "lop-6/hh1.json" },
+        { "id": "hh2", "lop": 7, "ten": "Góc và đường song song", "file": "lop-7/hh2.json" },
+        { "id": "hh3", "lop": 7, "ten": "Tam giác bằng nhau", "file": "lop-7/hh3.json" },
+        { "id": "hh4", "lop": 7, "ten": "Tam giác cân", "file": "lop-7/hh4.json" },
+        { "id": "hh5", "lop": 7, "ten": "Cạnh, góc và đường đặc biệt", "file": "lop-7/hh5.json" },
+        { "id": "hh6", "lop": 8, "ten": "Tứ giác", "file": "lop-8/hh6.json" },
+        { "id": "hh7", "lop": 8, "ten": "Định lí Thalès", "file": "lop-8/hh7.json" },
+        { "id": "hh8", "lop": 8, "ten": "Tam giác đồng dạng", "file": "lop-8/hh8.json" },
+        { "id": "hh9", "lop": 8, "ten": "Định lí Pythagore", "file": "lop-8/hh9.json" }
+      ]
     }
   ]
 }

@@ -60,6 +60,9 @@ Cách viết:
 | `$A(1; -2)$`, `$(0; b)$` | toạ độ của điểm |
 | `$~y = 2x - 1$`, `$~f(3) = 5$` | hàm số và giá trị của nó |
 | `$sqrt(5)$`, `$ucln(12;18)$`, `$bcnn(4;6)$` | căn, ƯCLN, BCNN |
+| `$50°$`, `$goc(ABC)$`, `$goc(A)$`, `$tg(ABC)$` | số đo góc, tên góc có mũ, tam giác |
+| `$AB // CD$`, `$AH _|_ BC$`, `$tg(ABC) ~~ tg(DEF)$` | song song, vuông góc, đồng dạng |
+| `$~AB/DE = BC/EF$`, `$~goc(B) = 50°$` | hai chữ hoa liền nhau là một đoạn thẳng; đẳng thức có đoạn, có góc thì phải có `~` |
 | `$1/3 = ?/12$` | ô trống |
 | `$'chữ'$` | chữ thường nằm trong công thức |
 | `$~x = 3$` | dấu `~` báo "không phải đẳng thức luôn đúng"; phương trình và bất phương trình nào cũng phải có |
@@ -68,7 +71,7 @@ Cách viết:
 - Số âm đứng sau dấu phép tính phải có ngoặc: `$5 - (-3)$`. Số trong `tham` có thể âm thì viết `({a})`.
 - Dòng bắt đầu bằng `$= ...$` nối tiếp dòng ngay trước nó.
 - Đơn vị ngay sau công thức thì nối bằng dấu cách không ngắt `\u00a0` để khỏi rớt dòng.
-- **Chưa viết được trong `$`**: `°`, chỉ số dưới, dấu song song, vuông góc, số có dấu cách như 1 000 000. Để ngoài `$` hoặc trong nháy đơn.
+- **Chưa viết được trong `$`**: chỉ số dưới, số có dấu cách như 1 000 000. Để ngoài `$` hoặc trong nháy đơn.
 - App không tự gọn `1x`, `x + -3`, `({b})` khi b dương: chọn `tham`, `voi` để không ra những số ấy, hoặc tách làm hai câu thay.
 - **Dấu `{ }` không dùng được ở bất kỳ đâu**, kể cả ngoài `$`, vì dành riêng cho `tham`. Tập hợp thì viết bằng lời: "Ước của 16: 1; 2; 4; 8; 16".
 - Mạch nào dùng nhiều ký hiệu chưa có thì thêm vào app (CLAUDE.md mục 7).
@@ -105,6 +108,7 @@ Cách viết:
 | `"hinh": {"loai": "truc", "tu": -4, "den": 4, "chia": 1, "diem": [{"x": "-3", "nhan": "$-3$"}]}` | trục số từ −4 đến 4; `chia` là số vạch trong một đơn vị; `nhan` chỉ một, hai từ |
 | `"hinh": {"loai": "bang", "hang": [["$x$", "1", "2"], ["$y$", "3", "?"]], "luat": "3x"}` | bảng giá trị; ô đầu mỗi hàng là tên. `luat` để máy soát từng cột |
 | `"hinh": {"loai": "toado", "x": [-3, 4], "y": [-2, 4], "diem": [...], "duong": [...]}` | mặt phẳng toạ độ, xem dưới bảng này |
+| `"hinh": {"loai": "phang", "diem": {...}, "doan": "ABCA"}` | hình phẳng: điểm, đoạn, góc, tam giác, tứ giác, xem dưới bảng này |
 | `"cho": 4` | nói xong thì im lặng 4 giây cho em nghĩ (thường 3 đến 6), có nút "Em nghĩ xong rồi" |
 | `"dang": "mung"` | dáng chú sao la: `chao`, `noi`, `nghi`, `mung`, `dong-vien`, `leo` |
 
@@ -115,6 +119,24 @@ Một nhịp có nhiều thứ thì bảng luôn xếp hình ở trên, rồi ha
 - Điểm: `{"x": "-2", "y": "1", "nhan": "$C(-2; 1)$", "giong": true}`; `giong` kẻ đường gióng xuống hai trục.
 - Đường: `{"ham": "2x - 1", "nhan": "$~y = 2x - 1$", "tai": 2}`; `tai` là hoành độ chỗ đặt nhãn, `tu` là chỗ bắt đầu vẽ. Đường đầu màu cam, đường sau màu xanh.
 - Nhãn hay đè lên trục hoặc lên đường khác: chụp ảnh ra xem, rồi đổi `tai`, `ben`.
+
+**Hình phẳng** (đoạn thẳng, góc, tam giác, tứ giác) vẽ đúng tỉ lệ thật, nên máy đo lại được mọi số ghi trên hình:
+
+```json
+{ "loai": "phang", "diem": { "B": "0 0", "C": "6 0", "A": "B 50 C 60", "M": "BC 1/2" }, "doan": "ABCA", "cam": "AM",
+  "bang": "BM MC", "goc": [["ABC", "50°", 1], ["BCA", "?", 2]], "do": { "BC": "6 cm" }, "cao": 160 }
+```
+
+- Vị trí một điểm: `"2 3"` là toạ độ; `"B 50 4"` là từ B đi 4 đơn vị theo hướng 50°; `"B 50 C 60"` là đỉnh tam giác dựng trên BC, góc tại B rồi góc tại C (số âm thì ở phía dưới); `"BC 1/2"` chia đoạn BC; `"A _ BC"` là chân đường vuông góc kẻ từ A; `"AB x CD"` là giao điểm; `"A + BC"` là đi từ A theo đoạn BC, dùng cho đỉnh thứ tư của hình bình hành. Khai điểm nào trước thì điểm sau dùng được.
+- Tên điểm một chữ: chữ hoa có ghi tên trên hình, chữ thường là điểm phụ, không ghi tên. Số thập phân dùng dấu phẩy.
+- Nét: `doan` nét thường, `dut` nét đứt, `cam`, `xanh` nét màu, `duong` kéo dài thành đường thẳng. `"ABCA AM"` là vẽ liền A, B, C, A rồi vẽ AM. `to` là danh sách miền tô màu.
+- Dấu: `bang` đánh vạch bằng nhau, mỗi nhóm cách nhau bằng `|`; `vuong` là các góc vuông `"AHB CDE"`; `song` là các đường phải song song (chỉ để máy soát, một nhóm); `cham` là các điểm chấm tròn; `do` ghi số đo đoạn.
+- Góc: `[tên góc, chữ ghi, số cung]`. Cùng số cung nghĩa là bằng nhau, nên góc khác nhau phải khác số cung.
+- `chu` đổi chữ ghi ở một điểm, `ben` đổi phía đặt tên điểm, `xoay` xoay cả hình, `cao` là chiều cao hình, `"phac": true` là hình phác, tắt phần đo.
+- Tham số `{a}` dùng được trong mọi chuỗi của hình, nên đổi số thì hình đổi theo. Phải thử cả số nhỏ nhất và lớn nhất, vì góc quá hẹp thì chữ đè nhau.
+- Cỡ hình khi giảng: hình đứng một mình để 200; có một dòng chữ thì 140 đến 160; có hai dòng thì 120, trong đó có phân số thì 105. Quá thì đầu hình bị đẩy khỏi bảng, bộ thử `bai-giang` báo "bảng thừa dọc".
+- Cỡ hình khi hỏi: câu `dien` để mặc định, đề dài bốn dòng thì 115 đến 140; câu `chon`, `tim-loi` có dòng dài thì 90 đến 105; câu `ghep` không kèm hình, hết chỗ.
+- Điểm phụ ở xa làm cả hình bị thu nhỏ, kể cả khi không vẽ ra. Lấy hướng thì đi 1 đơn vị là đủ.
 
 **Đoán thử, không chấm**: mỗi lựa chọn một câu đáp.
 
@@ -228,12 +250,13 @@ Máy tự soát mọi đẳng thức và phép so sánh, các đáp án của c�
 | Bài lời văn có thêm `"pt": "2x + 4*(36-x) = 100"` (không có `$`, `~`); đề hỏi thứ khác x thì thêm `"hoi": "36-x"`. Bài lời văn không cần phương trình cũng dùng được: `"pt": "x = ucln({a};{b})"` | giải `pt` rồi so |
 | Đề có hàm số `$~y = 2x - 1$` hay `$~f(x) = ...$`, hoặc câu có trường `"ham": "2x - 1"` | thử `f(3)`, `Khi $~x = 3$`, `Cho $~x = 0$ thì $~y = -1$`, điểm thuộc đồ thị vào hàm số ấy; so với đường vẽ trong hình |
 | Câu `chon` có đáp án là hàm số, thêm `"qua": ["(1; 4)", "(2; 7)"]` | đáp án đúng phải đi qua đủ các điểm, đáp án nhiễu thì không |
+| Hình `phang` | đo lại góc, đoạn, dấu bằng nhau, vuông góc, song song đã ghi; câu `dien` có `?` trên hình thì đo chỗ ấy rồi so với đáp số |
 | `sap-xep`, `tim-loi` gồm các dòng phương trình | dòng đúng phải cùng nghiệm, dòng sai phải khác nghiệm |
 | Đáp án đúng của câu `chon` là một phương trình, có `"nghiem": "3"` | so nghiệm |
 
 Với `tim-loi`, các dòng phải là một chuỗi biểu thức bằng nhau hoặc một chuỗi phương trình cùng nghiệm; không phải hai kiểu đó thì đặt `"khong_kiem": true`. Khi đó máy bỏ qua cả những dòng ghi là đúng, phải tự soát hết.
 
-**Máy không biết**: phương trình có dịch đúng lời văn không; thứ tự các bước `sap-xep` có hợp lý không; lời trong gợi ý và lời giải có đúng không; câu hỏi có nằm trong bài giảng không; phương trình bậc hai, hệ phương trình, bất phương trình, hàm số bậc hai.
+**Máy không biết**: phương trình có dịch đúng lời văn không; ba cạnh cho trong đề có thành tam giác thật không, đề có hai đáp án không (từng ra tam giác cân có cạnh 4 và 7); thứ tự các bước `sap-xep` có hợp lý không; lời trong gợi ý và lời giải có đúng không; câu hỏi có nằm trong bài giảng không; phương trình bậc hai, hệ phương trình, bất phương trình, hàm số bậc hai.
 
 ## 10. Tự rà trước khi báo xong
 

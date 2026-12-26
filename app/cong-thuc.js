@@ -7,10 +7,13 @@
 //   0,5   20%           số thập phân dùng dấu phẩy, phần trăm
 //   A(1; 2)             toạ độ của một điểm
 //   ucln(12;18)  bcnn(4;6)  sqrt(5)  |x|
+//   50°                 số đo góc     goc(ABC)  tên góc có mũ     tg(ABC)  tam giác
+//   //  _|_  ~~         song song, vuông góc, đồng dạng (đặt giữa hai vế như dấu bằng)
+//   AB                  hai chữ hoa liền nhau là một đoạn thẳng, tính như một ẩn
 //   ?                   ô trống        'chữ'  chữ thường trong công thức
 //   ~ ở đầu             "đây không phải đẳng thức luôn đúng", công cụ soát lỗi sẽ bỏ qua
 
-const SO_SANH = ['!=', '<=', '>=', '=>', '=', '<', '>'];
+const SO_SANH = ['!=', '<=', '>=', '=>', '//', '_|_', '~~', '=', '<', '>'];
 const HAM = ['ucln', 'bcnn', 'sqrt'];
 
 function tachTu(s) {
@@ -29,11 +32,16 @@ function tachTu(s) {
       if (j < 0) throw new Error("thiếu dấu ' đóng chữ");
       kq.push({ k: 'chu', v: s.slice(i + 1, j) }); i = j + 1; continue;
     }
+    const hinh = /^(goc|tg)\(([A-Za-z]+)\)/.exec(con);
+    if (hinh) { kq.push({ k: 'bien', v: hinh[1] + ' ' + hinh[2] }); i += hinh[0].length; continue; }
     const ham = HAM.find((t) => con.startsWith(t + '('));
     if (ham) { kq.push({ k: 'ham', v: ham }); i += ham.length; continue; }
+    if (con.startsWith('_|_')) { kq.push({ k: 'dau', v: '_|_' }); i += 3; continue; }
     const hai = con.slice(0, 2);
-    if (['!=', '<=', '>=', '=>'].includes(hai)) { kq.push({ k: 'dau', v: hai }); i += 2; continue; }
-    if ('+-*:/^()=<>;?|%'.includes(c)) { kq.push({ k: 'dau', v: c }); i++; continue; }
+    if (['!=', '<=', '>=', '=>', '//', '~~'].includes(hai)) { kq.push({ k: 'dau', v: hai }); i += 2; continue; }
+    if ('+-*:/^()=<>;?|%°'.includes(c)) { kq.push({ k: 'dau', v: c }); i++; continue; }
+    const doan = /^[A-Z]{2,}/.exec(con);
+    if (doan) { kq.push({ k: 'bien', v: doan[0] }); i += doan[0].length; continue; }
     if (/[a-zA-Z]/.test(c)) { kq.push({ k: 'bien', v: c }); i++; continue; }
     throw new Error('ký hiệu lạ "' + c + '"');
   }
@@ -83,6 +91,7 @@ export function doc(chuoi) {
   function luyThua() {
     const a = nguyenTu();
     if (la('%')) { i++; return { k: 'pt', a }; }
+    if (la('°')) { i++; return { k: 'do', a }; }
     if (!la('^')) return a;
     i++;
     return { k: 'mu', a, b: boNgoac(nguyenTu()) };
@@ -110,7 +119,7 @@ export function doc(chuoi) {
 }
 
 // ---------- Vẽ ----------
-const DAU = { '+': '+', '-': '−', '*': '·', ':': ':', '=': '=', '!=': '≠', '<': '&lt;', '>': '&gt;', '<=': '≤', '>=': '≥', '=>': '⇒' };
+const DAU = { '+': '+', '-': '−', '*': '·', ':': ':', '=': '=', '!=': '≠', '<': '&lt;', '>': '&gt;', '<=': '≤', '>=': '≥', '=>': '⇒', '//': '//', '_|_': '<svg class="ct-hinh" viewBox="0 0 20 20"><path d="M10 1V19M0 19H20"/></svg>', '~~': '<svg class="ct-hinh" viewBox="0 0 20 20"><path d="M19 6C16 1 11 4 10 10S4 19 1 14"/></svg>' };
 const an = (s) => s.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
 const coPhanSo = (n) => !!n && (n.k === 'ps' || ['a', 'b'].some((x) => coPhanSo(n[x])) || (n.ve || n.ds || []).some(coPhanSo));
 
@@ -119,10 +128,11 @@ function ve(n) {
   if (!n) return '';
   switch (n.k) {
     case 'so': return `<span>${n.v}</span>`;
-    case 'bien': return `<i>${n.v}</i>`;
+    case 'bien': { const [loai, ten] = n.v.split(' '); return !ten ? `<i>${n.v}</i>` : loai === 'tg' ? `<span>Δ</span><i>${ten}</i>` : `<span class="ct-goc"><i>${ten}</i><svg viewBox="0 0 20 6" preserveAspectRatio="none"><path d="M1 6L10 1L19 6"/></svg></span>`; }
     case 'chu': return `<span class="ct-chu">${an(n.v)}</span>`;
     case 'trong': return '<span class="ct-trong">?</span>';
     case 'pt': return `${ve(n.a)}<span>%</span>`;
+    case 'do': return `${ve(n.a)}<span>°</span>`;
     case 'toado': return `<span>(</span>${n.ds.map(ve).join('<span>;&nbsp;</span>')}<span>)</span>`;
     case 'am': return `<span class="ct-am">−</span>${ve(n.a)}`;
     case 'duong': return `<span class="ct-am">+</span>${ve(n.a)}`;
@@ -175,13 +185,15 @@ function mu(a, n) {
   return n.t < 0n ? ps(a.m ** e, a.t ** e) : ps(a.t ** e, a.m ** e);
 }
 
+// AB là một đoạn thẳng, trừ khi A và B cũng đứng riêng trong công thức: khi đó là A nhân B, như (A + B)^2 = A^2 + 2AB + B^2
+const laTich = (ten, co) => /^[A-Z]{2,}$/.test(ten) && [...ten].every(co);
 export function tinh(n, bien = {}) {
   if (typeof n === 'string') n = doc(n);
   const v = (x) => tinh(x, bien);
   switch (n.k) {
     case 'so': { const [a, b = ''] = n.v.split(','); return ps(BigInt(a + b), 10n ** BigInt(b.length)); }
-    case 'bien': if (!(n.v in bien)) throw new Error('chưa có giá trị của ' + n.v); return bien[n.v];
-    case 'ngoac': case 'duong': return v(n.a);
+    case 'bien': if (laTich(n.v, (x) => x in bien)) return [...n.v].map((x) => bien[x]).reduce((a, b) => ps(a.t * b.t, a.m * b.m)); if (!(n.v in bien)) throw new Error('chưa có giá trị của ' + n.v); return bien[n.v];
+    case 'ngoac': case 'duong': case 'do': return v(n.a);
     case 'am': { const a = v(n.a); return ps(-a.t, a.m); }
     case 'tri': { const a = v(n.a); return ps(a.t < 0n ? -a.t : a.t, a.m); }
     case 'mu': return mu(v(n.a), v(n.b));
@@ -237,7 +249,7 @@ export function cacBien(n, tap = new Set()) {
 export function luonBang(a, b) {
   if (typeof a === 'string') a = doc(a);
   if (typeof b === 'string') b = doc(b);
-  const ten = [...cacBien(b, cacBien(a))];
+  const co = cacBien(b, cacBien(a)), ten = [...co].filter((x) => !laTich(x, (c) => co.has(c)));
   let duoc = 0;
   for (let lan = 0; lan < 80 && duoc < 8; lan++) {
     const bien = {};

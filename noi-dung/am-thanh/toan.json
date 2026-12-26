@@ -1,6 +1,6 @@
 {
 "giong": "Hải Đăng",
-"nhip": 0.617,
+"nhip": 0.624,
 "loi": {
 "Bằng nhau chằn chặn! Ba phần tư với sáu phần tám, nhìn thì khác, mà hoá ra vẫn là từng ấy bánh.": {
 "f": "toan/54bd8271e8.mp3",
@@ -13943,6 +13943,4448 @@
 [
 24,
 6.45
+]
+]
+},
+"Chào em! Ngọn núi này là núi hình học. Mình khởi hành từ sân chơi nhé. Nam với Hà ngồi ở hai đầu chiếc bập bênh dài bốn mét.": {
+"f": "toan/0f8269878b.mp3",
+"d": 7.3,
+"m": [
+[
+2,
+1.06
+],
+[
+9,
+2.96
+],
+[
+16,
+4.94
+]
+]
+},
+"Theo em, bác thợ nên đặt cái trụ ở đâu thì hai bạn chơi mới vui?": {
+"f": "toan/fce42809d5.mp3",
+"d": 3.55,
+"m": []
+},
+"Có lý đấy! Nhưng chính giữa là chỗ nào, tìm bằng cách gì? Mình cùng tìm nhé.": {
+"f": "toan/2f5c841e2c.mp3",
+"d": 4.38,
+"m": [
+[
+3,
+1.15
+],
+[
+13,
+3.46
+]
+]
+},
+"Thế thì Hà nặng gấp đôi rồi, Nam bị hất lên mất thôi! Mình tìm chỗ đẹp hơn nhé.": {
+"f": "toan/a8ea7dddb1.mp3",
+"d": 4.86,
+"m": [
+[
+13,
+3.47
+]
+]
+},
+"Gọi hai đầu là A và B. Nối chúng lại bằng một nét thẳng, ta có đoạn thẳng A B. Nó có hai đầu hẳn hoi, nên đo được độ dài.": {
+"f": "toan/8ae1aa7ac6.mp3",
+"d": 8.11,
+"m": [
+[
+7,
+1.87
+],
+[
+20,
+5.35
+]
+]
+},
+"Thầy chấm điểm M nằm giữa A và B. Cả đoạn tách thành hai khúc. Em nghĩ xem, ba độ dài này liên quan gì với nhau?": {
+"f": "toan/325384aa43.mp3",
+"d": 6.68,
+"m": [
+[
+9,
+2.46
+],
+[
+15,
+4.27
+]
+]
+},
+"Hai khúc ghép lại thì vừa khít cả đoạn. Nên khúc này cộng khúc kia, bằng cả đoạn.": {
+"f": "toan/b99244ba54.mp3",
+"d": 4.13,
+"m": [
+[
+9,
+2.32
+]
+]
+},
+"Biết cả đoạn, muốn tìm một khúc thì sao? Lấy cả đoạn trừ khúc kia. Mười trừ bốn còn sáu, khỏi cần đem thước ra đo.": {
+"f": "toan/bedad0cace.mp3",
+"d": 6.85,
+"m": [
+[
+9,
+2.81
+],
+[
+15,
+4.5
+]
+]
+},
+"Quay lại chiếc bập bênh. Cái trụ phải nằm giữa hai đầu, và cách đều hai đầu. Điểm như thế gọi là trung điểm của đoạn thẳng.": {
+"f": "toan/a2714c1991.mp3",
+"d": 6.36,
+"m": [
+[
+5,
+1.7
+],
+[
+17,
+4.5
+]
+]
+},
+"Mỗi nửa dài bằng cả đoạn chia hai. Bập bênh bốn mét, thì trụ cách mỗi bạn đúng hai mét.": {
+"f": "toan/efff9d4489.mp3",
+"d": 5.06,
+"m": [
+[
+8,
+2.14
+]
+]
+},
+"Coi chừng nhé! Điểm M lần này cách đều A và B đấy. Hai vạch nhỏ trên hình nghĩa là hai đoạn bằng nhau. Vậy nó có phải trung điểm không?": {
+"f": "toan/4cf5cfc3f9.mp3",
+"d": 7.77,
+"m": [
+[
+3,
+1.21
+],
+[
+13,
+3.71
+],
+[
+24,
+6.37
+]
+]
+},
+"Chưa phải đâu! Nó đứng tận trên cao, đâu có nằm giữa A và B. Muốn là trung điểm, phải đủ cả hai điều kiện.": {
+"f": "toan/7629c9c4e6.mp3",
+"d": 5.94,
+"m": [
+[
+3,
+1.13
+],
+[
+15,
+4.11
+]
+]
+},
+"Đến lượt em. I là trung điểm của A B. Một nửa dài bảy xăng ti mét, thì cả đoạn dài bao nhiêu?": {
+"f": "toan/cd153ed88e.mp3",
+"d": 6.33,
+"m": [
+[
+3,
+1.26
+],
+[
+10,
+3.04
+]
+]
+},
+"Đúng mười bốn! Em thấy hai nửa bằng nhau, nên lấy một nửa nhân đôi.": {
+"f": "toan/a1383015a0.mp3",
+"d": 4.08,
+"m": [
+[
+3,
+1.27
+]
+]
+},
+"Mười bốn mới khít! Hai khúc bảy đặt nối nhau thì ra cả đoạn.": {
+"f": "toan/1d8c5fb955.mp3",
+"d": 3.36,
+"m": [
+[
+4,
+1.47
+]
+]
+},
+"Em chia đôi rồi à? Bảy đã là một nửa rồi mà. Từ nửa muốn ra cả thì làm gì? Em chọn lại nhé.": {
+"f": "toan/2e3dae8e29.mp3",
+"d": 5.68,
+"m": [
+[
+5,
+1.37
+],
+[
+12,
+3.12
+],
+[
+20,
+4.93
+]
+]
+},
+"Bảy mới là một nửa, từ A tới I thôi. Còn khúc từ I tới B nữa. Em chọn lại nhé.": {
+"f": "toan/840506b08e.mp3",
+"d": 5.52,
+"m": [
+[
+10,
+3.1
+],
+[
+17,
+4.74
+]
+]
+},
+"Lần tới gấp đôi tờ giấy, em để ý nhé: nếp gấp đi qua đúng trung điểm của mép giấy đấy. Giờ mình đo thử vài đoạn nào!": {
+"f": "toan/5948990e32.mp3",
+"d": 6.95,
+"m": [
+[
+21,
+5.63
+]
+]
+},
+"Chào em! Trời nóng, em xoè chiếc quạt giấy ra. Hai nan ngoài cùng vẫn thế, chỉ có khoảng xoè giữa chúng là rộng dần lên.": {
+"f": "toan/960c5b75cf.mp3",
+"d": 7.01,
+"m": [
+[
+2,
+1.06
+],
+[
+10,
+3.97
+]
+]
+},
+"Giờ thay bằng hai nan dài gấp đôi, nhưng xoè y như cũ. Theo em góc có to ra không?": {
+"f": "toan/7efd6681cd.mp3",
+"d": 4.69,
+"m": [
+[
+13,
+3.33
+]
+]
+},
+"Nhiều bạn cũng nghĩ thế, vì trông cái quạt to hơn mà. Để thầy đặt chồng hai cái lên nhau xem nhé.": {
+"f": "toan/ea45aa81a3.mp3",
+"d": 4.79,
+"m": [
+[
+12,
+2.89
+]
+]
+},
+"Em nhìn đúng chỗ rồi đấy. Để thầy đặt chồng hai cái lên nhau cho chắc nhé.": {
+"f": "toan/ede7d37b36.mp3",
+"d": 3.82,
+"m": [
+[
+6,
+1.74
+]
+]
+},
+"Khít nhau! Góc chỉ đo độ xoè, không đo độ dài. Kéo hai cạnh dài tới đâu, góc vẫn thế thôi.": {
+"f": "toan/4feaf237fa.mp3",
+"d": 5.94,
+"m": [
+[
+2,
+1.03
+],
+[
+11,
+3.55
+]
+]
+},
+"Hai tia chung một gốc thì làm thành một góc. Gốc chung ấy gọi là đỉnh, hai tia là hai cạnh. Khi đọc tên góc, chữ ở đỉnh luôn đứng giữa.": {
+"f": "toan/aed3188091.mp3",
+"d": 7.57,
+"m": [
+[
+10,
+2.36
+],
+[
+21,
+5.07
+]
+]
+},
+"Góc đo bằng độ. Xoè thẳng băng ra, hai cạnh nằm trên một đường thẳng, là một trăm tám mươi độ. Đó là góc bẹt.": {
+"f": "toan/257feb6388.mp3",
+"d": 6.07,
+"m": [
+[
+4,
+1.35
+],
+[
+21,
+5.32
+]
+]
+},
+"Một nửa của nó là chín mươi độ, gọi là góc vuông, y như góc quyển vở. Lấy góc vuông làm mốc, mình phân loại được mọi góc.": {
+"f": "toan/3309e9c0fe.mp3",
+"d": 7.17,
+"m": [
+[
+17,
+3.55
+]
+]
+},
+"Bé hơn góc vuông là góc nhọn. Lớn hơn góc vuông mà chưa bẹt, là góc tù. Em ngắm ba góc này xem, mỗi góc thuộc loại nào?": {
+"f": "toan/b04396e40a.mp3",
+"d": 7.12,
+"m": [
+[
+7,
+1.95
+],
+[
+17,
+4.91
+]
+]
+},
+"Góc A nhọn, góc B vuông, còn góc C tù. Cái dấu ô vuông nhỏ trong góc, từ nay cứ thấy nó là em biết góc ấy chín mươi độ.": {
+"f": "toan/b8c0871f96.mp3",
+"d": 8.26,
+"m": [
+[
+10,
+2.47
+]
+]
+},
+"Trong hình có nhiều góc, thì gọi tên bằng ba chữ. Góc A B C là góc nào? Chữ đứng giữa là B, vậy đỉnh ở B.": {
+"f": "toan/069e31753d.mp3",
+"d": 6.76,
+"m": [
+[
+11,
+3.21
+],
+[
+18,
+5.02
+]
+]
+},
+"Nếu có một tia nằm giữa, nó tách góc to thành hai góc nhỏ. Giống hệt hai khúc của đoạn thẳng: góc nhỏ cộng góc nhỏ, ra góc to.": {
+"f": "toan/b384a93f4f.mp3",
+"d": 7.13,
+"m": [
+[
+14,
+3.61
+]
+]
+},
+"Thử tài em nhé. Cả góc to là bảy mươi độ, góc màu cam hai mươi lăm độ. Góc còn lại bao nhiêu độ?": {
+"f": "toan/2516a78c5c.mp3",
+"d": 6.38,
+"m": [
+[
+4,
+1.45
+],
+[
+18,
+5.3
+]
+]
+},
+"Bốn mươi lăm độ, khít luôn! Em lấy góc to trừ góc đã biết.": {
+"f": "toan/382969cf4e.mp3",
+"d": 3.39,
+"m": [
+[
+6,
+1.82
+]
+]
+},
+"Giờ thì khớp rồi! Hai mươi lăm cộng bốn mươi lăm vừa tròn bảy mươi.": {
+"f": "toan/37e498b41b.mp3",
+"d": 3.28,
+"m": [
+[
+4,
+1.36
+]
+]
+},
+"Góc nhỏ mà lại to hơn cả góc to à? Bảy mươi là cả góc rồi. Em chọn lại nhé.": {
+"f": "toan/14160f2fd0.mp3",
+"d": 4.97,
+"m": [
+[
+10,
+2.58
+],
+[
+16,
+4.15
+]
+]
+},
+"Hai góc nhỏ này đâu có dấu nào bảo chúng bằng nhau. Thử cộng lại xem có ra bảy mươi không? Em chọn lại nhé.": {
+"f": "toan/6737ffcfa8.mp3",
+"d": 6.17,
+"m": [
+[
+12,
+3.11
+],
+[
+21,
+5.36
+]
+]
+},
+"Kim đồng hồ, cánh cửa, cái kéo, chỗ nào cũng có góc đấy. Em cứ lấy góc quyển vở ra mà so. Mình đi đo góc nào!": {
+"f": "toan/b86a03ce5d.mp3",
+"d": 7.41,
+"m": [
+[
+13,
+4.22
+],
+[
+22,
+6.47
+]
+]
+},
+"Chào em, sang đất lớp bảy rồi! Em cầm cái kéo lên. Bóp hai tay cầm lại thì hai lưỡi kéo cũng khép vào. Mở tay cầm ra thì lưỡi kéo cũng mở theo.": {
+"f": "toan/e7027030eb.mp3",
+"d": 8.81,
+"m": [
+[
+7,
+2.73
+],
+[
+12,
+4.22
+],
+[
+24,
+7.03
+]
+]
+},
+"Tay cầm mở một góc, lưỡi kéo mở một góc. Em đoán xem, góc nào to hơn?": {
+"f": "toan/5a35ed9095.mp3",
+"d": 4.37,
+"m": [
+[
+10,
+2.96
+]
+]
+},
+"Đoán thế thôi chưa đủ, phải nói được vì sao nữa cơ. Mình cùng tìm lý do nhé.": {
+"f": "toan/56265d257a.mp3",
+"d": 4.08,
+"m": [
+[
+12,
+2.88
+]
+]
+},
+"Kéo dài ngắn thì tuỳ thật, nhưng mình đang nói tới góc mà. Để xem có quy luật gì không nhé.": {
+"f": "toan/4cf0cfe5e7.mp3",
+"d": 5.05,
+"m": [
+[
+13,
+3.58
+]
+]
+},
+"Khoan nói tới cái kéo. Nhìn hai góc nằm sát nhau đây: chung một cạnh, còn hai cạnh kia làm thành một đường thẳng. Gọi là hai góc kề bù.": {
+"f": "toan/12943fb2c0.mp3",
+"d": 7.46,
+"m": [
+[
+24,
+6.35
+]
+]
+},
+"Ghép lại, chúng thành đúng một góc bẹt. Vậy tổng của chúng bằng bao nhiêu độ nhỉ?": {
+"f": "toan/ff8319eab1.mp3",
+"d": 4.66,
+"m": [
+[
+8,
+2.71
+]
+]
+},
+"Một trăm tám mươi độ! Biết một góc là tính được ngay góc kia. Góc này năm mươi độ, thì góc bên cạnh là một trăm ba mươi độ.": {
+"f": "toan/5422d14c70.mp3",
+"d": 6.77,
+"m": [
+[
+5,
+1.57
+],
+[
+14,
+3.97
+]
+]
+},
+"Giờ quay lại cái kéo. Hai góc nằm đối diện nhau qua đỉnh O thì gọi là hai góc đối đỉnh. Hai cặp cạnh của chúng làm thành hai đường thẳng.": {
+"f": "toan/ee881d8cef.mp3",
+"d": 7.6,
+"m": [
+[
+5,
+1.56
+],
+[
+21,
+5.7
+]
+]
+},
+"Góc bên phải là năm mươi độ, nên góc phía trên là một trăm ba mươi. Góc bên trái lại kề bù với góc phía trên, nên nó bằng mấy?": {
+"f": "toan/22663169cd.mp3",
+"d": 7.24,
+"m": [
+[
+16,
+4.07
+]
+]
+},
+"Lại đúng năm mươi độ! Vì cùng cộng với một trăm ba mươi để ra góc bẹt. Thế là tay cầm với lưỡi kéo luôn mở bằng nhau.": {
+"f": "toan/c21769172f.mp3",
+"d": 6.26,
+"m": [
+[
+5,
+1.4
+],
+[
+17,
+4.27
+]
+]
+},
+"Thêm một người bạn nữa. Tia chia một góc thành hai góc bằng nhau thì gọi là tia phân giác. Góc sáu mươi độ, mỗi nửa ba mươi độ.": {
+"f": "toan/430dce236a.mp3",
+"d": 6.8,
+"m": [
+[
+5,
+1.5
+],
+[
+20,
+4.79
+]
+]
+},
+"Giống trung điểm phải không? Trung điểm chia đôi đoạn thẳng, còn tia phân giác thì chia đôi góc.": {
+"f": "toan/df24ddff10.mp3",
+"d": 4.89,
+"m": [
+[
+5,
+1.56
+]
+]
+},
+"Chỗ hay nhầm đây. Bù nhau thì cộng lại ra một trăm tám mươi, đối đỉnh thì bằng nhau. Đừng lấy một trăm tám mươi trừ cho góc đối đỉnh nhé.": {
+"f": "toan/bfd7dfe6c2.mp3",
+"d": 7.27,
+"m": [
+[
+4,
+1.38
+],
+[
+19,
+5.19
+]
+]
+},
+"Em thử xem. Góc bên phải bốn mươi độ. Góc có dấu hỏi bao nhiêu độ?": {
+"f": "toan/59a737d8ba.mp3",
+"d": 4.07,
+"m": [
+[
+3,
+1.24
+],
+[
+9,
+2.88
+]
+]
+},
+"Nhìn ra đối đỉnh ngay! Hai góc ấy bằng nhau, chẳng phải tính gì cả.": {
+"f": "toan/347977faa7.mp3",
+"d": 3.89,
+"m": [
+[
+5,
+1.55
+]
+]
+},
+"Bốn mươi độ là chuẩn! Hai góc đối đỉnh lúc nào cũng mở như nhau.": {
+"f": "toan/8b4e2afddb.mp3",
+"d": 3.44,
+"m": [
+[
+5,
+1.53
+]
+]
+},
+"Một trăm bốn mươi là góc nằm sát bên cạnh. Còn góc này nằm đối diện cơ. Em chọn lại nhé.": {
+"f": "toan/78a4869b92.mp3",
+"d": 5.08,
+"m": [
+[
+10,
+2.39
+],
+[
+17,
+4.24
+]
+]
+},
+"Em lấy chín mươi trừ đi à? Ở đây đâu có góc vuông nào. Nhớ lại cái kéo rồi em chọn lại nhé.": {
+"f": "toan/4afda9f7fe.mp3",
+"d": 5.28,
+"m": [
+[
+7,
+1.79
+],
+[
+14,
+3.54
+]
+]
+},
+"Hai đường thẳng cắt nhau có bốn góc, mà em chỉ cần đo một góc là biết cả bốn. Tiết kiệm công ghê chưa? Làm thử nhé!": {
+"f": "toan/a437cb9884.mp3",
+"d": 6.57,
+"m": [
+[
+19,
+4.4
+],
+[
+24,
+5.83
+]
+]
+},
+"Chào em! Em nhìn cái thang gỗ dựng nghiêng vào tường. Các bậc thang song song với nhau, còn thành thang thì cắt ngang qua tất cả.": {
+"f": "toan/9e1455440c.mp3",
+"d": 7.09,
+"m": [
+[
+2,
+1.15
+],
+[
+11,
+3.54
+]
+]
+},
+"Bậc nào gặp thành thang cũng tạo thành góc. Em đoán xem, góc ở bậc trên với góc ở bậc dưới có giống nhau không?": {
+"f": "toan/8c5a2a49d6.mp3",
+"d": 6.12,
+"m": [
+[
+9,
+2.46
+]
+]
+},
+"Nếu khác thì trông cái thang sẽ méo mó lắm. Mình đi gọi tên từng cặp góc nhé.": {
+"f": "toan/669991934f.mp3",
+"d": 4.48,
+"m": [
+[
+10,
+2.95
+]
+]
+},
+"Để thầy tô màu cho em so nhé. Có khi em lại đổi ý đấy.": {
+"f": "toan/fd2c1ce6cc.mp3",
+"d": 3.33,
+"m": [
+[
+8,
+2.0
+]
+]
+},
+"Đường c cắt hai đường a và b. Hai góc cam này nằm phía trong, ở hai bên so le nhau của đường c. Tên của chúng là hai góc so le trong.": {
+"f": "toan/36028480cf.mp3",
+"d": 7.97,
+"m": [
+[
+8,
+2.07
+],
+[
+24,
+6.14
+]
+]
+},
+"Mẹo nhận mặt: lấy tay lần theo hai góc ấy, em sẽ vẽ ra một chữ Dét. Hai góc nằm gọn trong hai khuỷu của chữ ấy.": {
+"f": "toan/13178b1994.mp3",
+"d": 7.09,
+"m": [
+[
+17,
+5.18
+]
+]
+},
+"Còn hai góc cam này thì cùng nằm bên phải, cùng ở phía trên. Vị trí y hệt nhau ở hai ngã tư. Gọi là hai góc đồng vị.": {
+"f": "toan/f787baaf43.mp3",
+"d": 7.25,
+"m": [
+[
+14,
+3.82
+],
+[
+23,
+6.12
+]
+]
+},
+"Giờ tới điều quan trọng nhất. Khi a song song với b, thì hai góc so le trong bằng nhau, và hai góc đồng vị cũng bằng nhau.": {
+"f": "toan/310b0a3522.mp3",
+"d": 6.47,
+"m": [
+[
+6,
+1.69
+]
+]
+},
+"Vì sao ư? Em tưởng tượng trượt ngã tư ở B dọc theo đường c lên tới A. Hai đường song song nên nó nằm khít lên nhau, góc nào vào chỗ góc nấy.": {
+"f": "toan/f363ce8451.mp3",
+"d": 8.5,
+"m": [
+[
+3,
+1.4
+],
+[
+18,
+4.87
+]
+]
+},
+"Còn hai góc cùng ở phía trong, lại cùng một bên thì sao? Một góc nhọn, một góc tù. Em thử nghĩ xem chúng cộng lại được bao nhiêu?": {
+"f": "toan/b8d2fda26a.mp3",
+"d": 7.19,
+"m": [
+[
+13,
+3.51
+],
+[
+19,
+5.3
+]
+]
+},
+"Góc so le trong với góc sáu mươi độ cũng là sáu mươi. Nó kề bù với góc có dấu hỏi. Vậy dấu hỏi là một trăm hai mươi, hai góc cộng lại vừa đủ góc bẹt.": {
+"f": "toan/ed5f5e8829.mp3",
+"d": 8.75,
+"m": [
+[
+13,
+3.23
+],
+[
+21,
+5.28
+]
+]
+},
+"Nhớ nhé, phải có song song thì các góc mới bằng nhau. Hai đường xiên vẹo cắt bừa thế này, vẫn có góc đồng vị, mà to bé khác nhau.": {
+"f": "toan/cb66158bda.mp3",
+"d": 7.46,
+"m": [
+[
+12,
+3.42
+]
+]
+},
+"Mời em. Hai đường a và b song song. Góc có dấu hỏi bằng bao nhiêu độ?": {
+"f": "toan/58e7651b05.mp3",
+"d": 4.72,
+"m": [
+[
+2,
+0.95
+],
+[
+9,
+3.04
+]
+]
+},
+"Em tìm ra chữ Dét rồi! So le trong thì bằng nhau, đều là bảy mươi độ.": {
+"f": "toan/bce4cf0058.mp3",
+"d": 4.88,
+"m": [
+[
+6,
+2.11
+]
+]
+},
+"Bảy mươi độ, khớp rồi! Lần sau cứ lần tay theo chữ Dét là thấy.": {
+"f": "toan/691017b48a.mp3",
+"d": 3.52,
+"m": [
+[
+5,
+1.54
+]
+]
+},
+"Em lấy góc bẹt trừ đi rồi. Hai góc này có kề bù nhau không? Lần theo chữ Dét rồi chọn lại nhé.": {
+"f": "toan/20a174275e.mp3",
+"d": 5.62,
+"m": [
+[
+7,
+1.96
+],
+[
+15,
+4.02
+]
+]
+},
+"Chẳng có góc vuông nào ở đây cả. Hai góc này nằm so le nhau mà. Em chọn lại nhé.": {
+"f": "toan/ed51ad398b.mp3",
+"d": 4.74,
+"m": [
+[
+8,
+2.02
+],
+[
+16,
+3.96
+]
+]
+},
+"Từ nay thấy hai đường song song, em cứ tìm chữ Dét, hoặc tìm hai ngã tư giống nhau. Một góc mở ra bảy góc còn lại. Bắt tay vào thử nào!": {
+"f": "toan/69a2a3ef58.mp3",
+"d": 8.15,
+"m": [
+[
+19,
+5.23
+],
+[
+27,
+7.25
+]
+]
+},
+"Chào em! Thầy vừa đóng xong cái giá sách, có hai tấm ván nằm ngang. Nhìn bằng mắt thì có vẻ song song. Nhưng có vẻ thôi thì chưa yên tâm.": {
+"f": "toan/e329c54a6e.mp3",
+"d": 8.64,
+"m": [
+[
+2,
+1.15
+],
+[
+15,
+4.87
+],
+[
+23,
+6.95
+]
+]
+},
+"Kéo dài hai tấm ván ra mãi để xem có gặp nhau không thì chịu. Theo em nên làm thế nào?": {
+"f": "toan/6aa2e9d358.mp3",
+"d": 4.69,
+"m": [
+[
+15,
+3.67
+]
+]
+},
+"Ý hay! Mà đo góc nào thì đủ nhỉ? Mình cùng xem.": {
+"f": "toan/69e76cf19c.mp3",
+"d": 3.4,
+"m": [
+[
+2,
+0.99
+],
+[
+9,
+2.61
+]
+]
+},
+"Hai tấm dài bằng nhau vẫn có thể đặt lệch chứ. Mình thử dùng góc xem sao.": {
+"f": "toan/99590ad03d.mp3",
+"d": 3.8,
+"m": [
+[
+11,
+2.51
+]
+]
+},
+"Đặt một cây thước cắt ngang qua cả hai tấm. Bài trước em biết: song song thì so le trong bằng nhau. Giờ đi ngược lại cũng đúng.": {
+"f": "toan/8031077ee1.mp3",
+"d": 6.83,
+"m": [
+[
+10,
+2.63
+],
+[
+22,
+5.69
+]
+]
+},
+"Hai góc đồng vị bằng nhau cũng kết luận được như thế. Chỉ cần một cặp bằng nhau thôi là đủ, không phải đo hết tám góc đâu.": {
+"f": "toan/20a082b3cd.mp3",
+"d": 6.41,
+"m": [
+[
+12,
+2.86
+]
+]
+},
+"Vậy có hai chiều, em đừng lẫn. Biết song song thì suy ra góc bằng nhau. Biết góc bằng nhau thì suy ra song song.": {
+"f": "toan/a743288cbb.mp3",
+"d": 6.91,
+"m": [
+[
+7,
+2.65
+],
+[
+16,
+4.98
+]
+]
+},
+"Có một trường hợp rất tiện. Đường a vuông góc với c, đường b cũng vuông góc với c. Em nghĩ xem a và b thế nào với nhau?": {
+"f": "toan/c5ef01d47d.mp3",
+"d": 6.97,
+"m": [
+[
+6,
+1.49
+],
+[
+19,
+5.03
+]
+]
+},
+"Hai góc đồng vị đều chín mươi độ, bằng nhau rồi, nên a song song với b. Bác thợ mộc dùng cây ê ke chính là vì thế đấy!": {
+"f": "toan/bf6d373909.mp3",
+"d": 6.7,
+"m": [
+[
+17,
+4.56
+]
+]
+},
+"Dấu hai gạch chéo đọc là song song. Dấu giống cái cọc cắm trên mặt đất đọc là vuông góc. Em sẽ gặp hai dấu này suốt ngọn núi hình học.": {
+"f": "toan/7b86db6f4d.mp3",
+"d": 8.24,
+"m": [
+[
+8,
+2.4
+],
+[
+20,
+5.63
+]
+]
+},
+"Coi chừng cái bẫy. Hai góc bằng nhau, nhưng là hai góc đối đỉnh, thì chẳng nói lên điều gì. Hai đường nào cắt nhau mà chẳng có góc đối đỉnh.": {
+"f": "toan/ec1910b650.mp3",
+"d": 8.24,
+"m": [
+[
+4,
+1.36
+],
+[
+20,
+6.01
+]
+]
+},
+"Còn nếu cho hai góc trong cùng phía thì sao? Cộng lại được một trăm tám mươi là song song. Một trăm mười với bảy mươi, vừa đủ!": {
+"f": "toan/d4802765bb.mp3",
+"d": 7.33,
+"m": [
+[
+10,
+2.41
+],
+[
+20,
+5.66
+]
+]
+},
+"Em làm thợ kiểm tra nhé. Trong ba cái giá sách này, cái nào chắc chắn có hai tấm ván song song?": {
+"f": "toan/f14df1b4f6.mp3",
+"d": 5.47,
+"m": [
+[
+6,
+1.82
+]
+]
+},
+"Thợ xịn đây rồi! Đúng cặp so le trong, lại bằng nhau.": {
+"f": "toan/2976e0389b.mp3",
+"d": 3.3,
+"m": [
+[
+4,
+1.51
+]
+]
+},
+"Cái giá này mới đạt! Em xem cả tên cặp góc lẫn số đo rồi đấy.": {
+"f": "toan/e971444a60.mp3",
+"d": 3.79,
+"m": [
+[
+5,
+1.56
+]
+]
+},
+"Đúng cặp góc rồi, nhưng lệch nhau bốn độ, kéo dài ra thế nào cũng gặp nhau. Em chọn lại nhé.": {
+"f": "toan/419ab219e8.mp3",
+"d": 5.86,
+"m": [
+[
+17,
+4.98
+]
+]
+},
+"Đối đỉnh thì lúc nào chẳng bằng nhau, có nói gì về hai tấm ván đâu. Em chọn lại nhé.": {
+"f": "toan/9623011ceb.mp3",
+"d": 4.75,
+"m": [
+[
+16,
+3.92
+]
+]
+},
+"Chẳng cần kéo dài tới tận chân trời, chỉ đo một cặp góc là biết. Toán học tiết kiệm sức cho mình thế đấy. Đi kiểm tra vài cặp đường nhé!": {
+"f": "toan/07e414c471.mp3",
+"d": 7.91,
+"m": [
+[
+15,
+4.15
+],
+[
+24,
+6.55
+]
+]
+},
+"Chào em! Em cắt một hình tam giác bằng giấy, to nhỏ tuỳ thích. Rồi xé rời ba cái góc của nó ra.": {
+"f": "toan/4aa1604be6.mp3",
+"d": 6.2,
+"m": [
+[
+2,
+1.03
+],
+[
+14,
+4.3
+]
+]
+},
+"Giờ đặt ba góc ấy sát cạnh nhau, chụm chung một đỉnh. Em đoán xem, ghép lại sẽ ra góc gì?": {
+"f": "toan/ad2d3e586d.mp3",
+"d": 5.99,
+"m": [
+[
+12,
+3.47
+]
+]
+},
+"Chín mươi độ thôi à? Ba góc cơ mà. Mình ghép thử xem nhé.": {
+"f": "toan/e8fd930fa5.mp3",
+"d": 3.77,
+"m": [
+[
+5,
+1.35
+],
+[
+9,
+2.73
+]
+]
+},
+"Em đoán táo bạo đấy! Mình ghép thử xem có thẳng băng thật không.": {
+"f": "toan/9895c34221.mp3",
+"d": 3.48,
+"m": [
+[
+5,
+1.71
+]
+]
+},
+"Nghe hợp lý, vì tam giác có muôn hình vạn trạng. Vậy mà điều bất ngờ sắp tới đây.": {
+"f": "toan/1d0762ed81.mp3",
+"d": 4.59,
+"m": [
+[
+11,
+3.16
+]
+]
+},
+"Thẳng băng! Ba góc ghép vừa khít một góc bẹt, một trăm tám mươi độ. Tam giác nào cũng thế, không trừ hình nào.": {
+"f": "toan/67417bb620.mp3",
+"d": 6.12,
+"m": [
+[
+2,
+0.89
+],
+[
+15,
+4.22
+]
+]
+},
+"Vì sao lại vậy? Thầy kẻ qua A một đường song song với cạnh đáy. Hai góc cam so le trong, bằng nhau. Hai góc xanh cũng thế.": {
+"f": "toan/baa735a4d3.mp3",
+"d": 6.75,
+"m": [
+[
+15,
+3.49
+],
+[
+23,
+5.66
+]
+]
+},
+"Thế là ba góc của tam giác dồn cả về đỉnh A, làm thành góc bẹt. Bài song song hôm trước giúp mình giải thích gọn ghẽ!": {
+"f": "toan/94314daa5f.mp3",
+"d": 6.77,
+"m": [
+[
+16,
+4.5
+]
+]
+},
+"Dùng ngay nhé. Biết hai góc, tìm góc thứ ba: lấy một trăm tám mươi trừ đi cả hai.": {
+"f": "toan/b12cb1c88d.mp3",
+"d": 4.97,
+"m": [
+[
+3,
+1.43
+]
+]
+},
+"Tam giác vuông có sẵn một góc chín mươi độ rồi. Vậy hai góc nhọn còn lại cộng vào nhau được bao nhiêu? Em nhẩm thử.": {
+"f": "toan/bdab1c5582.mp3",
+"d": 6.52,
+"m": [
+[
+11,
+2.66
+],
+[
+23,
+5.78
+]
+]
+},
+"Một trăm tám mươi bớt chín mươi, còn chín mươi. Trong tam giác vuông, hai góc nhọn cộng lại vừa bằng một góc vuông.": {
+"f": "toan/373662dce0.mp3",
+"d": 5.5,
+"m": [
+[
+10,
+2.75
+]
+]
+},
+"Kéo dài cạnh đáy ra một chút, ta được một góc nằm ngoài tam giác, kề bù với góc C. Người ta gọi nó là góc ngoài.": {
+"f": "toan/cbee91961f.mp3",
+"d": 6.62,
+"m": [
+[
+20,
+5.29
+]
+]
+},
+"Góc ngoài một trăm hai mươi độ. Nhìn sang hai góc ở xa nó: năm mươi với bảy mươi, cộng lại đúng một trăm hai mươi. Lần nào cũng thế!": {
+"f": "toan/522f2e868f.mp3",
+"d": 7.63,
+"m": [
+[
+7,
+1.85
+],
+[
+26,
+6.71
+]
+]
+},
+"Tới lượt em. Tam giác này vuông ở A, góc B là ba mươi lăm độ. Góc C bao nhiêu độ?": {
+"f": "toan/acf05f9ef0.mp3",
+"d": 5.9,
+"m": [
+[
+3,
+1.44
+],
+[
+16,
+4.9
+]
+]
+},
+"Gọn quá! Em lấy luôn chín mươi trừ ba mươi lăm.": {
+"f": "toan/94ec5ad545.mp3",
+"d": 2.77,
+"m": [
+[
+2,
+1.11
+]
+]
+},
+"Năm mươi lăm, đủ ba góc rồi! Cộng thử lại xem, vừa tròn một trăm tám mươi.": {
+"f": "toan/21ed79cb49.mp3",
+"d": 4.5,
+"m": [
+[
+7,
+2.41
+]
+]
+},
+"Em mới trừ một góc thôi, còn góc vuông ở A nữa. Em chọn lại nhé.": {
+"f": "toan/a0477f96a8.mp3",
+"d": 4.03,
+"m": [
+[
+12,
+3.15
+]
+]
+},
+"Hai góc nhọn này trông có bằng nhau đâu. Cộng chúng lại phải được mấy độ? Em chọn lại nhé.": {
+"f": "toan/a88eeb0ea6.mp3",
+"d": 5.14,
+"m": [
+[
+9,
+2.4
+],
+[
+16,
+4.17
+]
+]
+},
+"Tối nay thử xé một hình tam giác khác cho cả nhà xem, chắc ai cũng tròn mắt. Còn giờ, mình đi tìm mấy góc bị giấu nào!": {
+"f": "toan/00dfb40c2a.mp3",
+"d": 6.69,
+"m": [
+[
+18,
+4.75
+]
+]
+},
+"Chào em! Ô kính cửa sổ hình tam giác nhà Minh bị vỡ. Minh gọi điện cho thợ, nhờ cắt một tấm y hệt.": {
+"f": "toan/4ef93503b8.mp3",
+"d": 6.3,
+"m": [
+[
+2,
+1.06
+],
+[
+13,
+3.72
+]
+]
+},
+"Một tam giác có ba cạnh, ba góc, tất cả sáu số đo. Theo em Minh phải đọc cho bác thợ đủ sáu số không?": {
+"f": "toan/0558d23d47.mp3",
+"d": 6.6,
+"m": [
+[
+13,
+4.23
+]
+]
+},
+"Cẩn thận thế cũng tốt, nhưng leo trèo đo sáu lần thì mỏi lắm. Xem có đỡ được số nào không nhé.": {
+"f": "toan/22b716de6c.mp3",
+"d": 5.34,
+"m": [
+[
+14,
+3.8
+]
+]
+},
+"Khéo lắm! Vậy ít nhất là mấy số, và là những số nào? Mình tìm nhé.": {
+"f": "toan/c24e733050.mp3",
+"d": 4.49,
+"m": [
+[
+2,
+1.17
+],
+[
+13,
+3.71
+]
+]
+},
+"Hai tam giác bằng nhau là chồng lên nhau thì khít. Khi đó cả ba cạnh và ba góc tương ứng đều bằng nhau.": {
+"f": "toan/25eb758d47.mp3",
+"d": 5.2,
+"m": [
+[
+11,
+2.68
+]
+]
+},
+"Để ý thứ tự chữ nhé. A đi với D, B đi với E, C đi với chữ cuối. Viết đúng thứ tự thì đọc tên là biết ngay cạnh nào bằng cạnh nào.": {
+"f": "toan/3df028a711.mp3",
+"d": 8.52,
+"m": [
+[
+6,
+1.59
+],
+[
+19,
+5.75
+]
+]
+},
+"Cách một: đọc ba cạnh. Ba thanh gỗ ghép thành tam giác thì cứng ngắc, không xô lệch được, nên chỉ có một hình duy nhất.": {
+"f": "toan/8d7abccf98.mp3",
+"d": 7.41,
+"m": [
+[
+5,
+2.49
+]
+]
+},
+"Cách hai: đọc hai cạnh, và góc xen giữa hai cạnh ấy. Góc giữ cho hai cạnh mở đúng cỡ, nối hai đầu lại là xong.": {
+"f": "toan/5eff29bbc9.mp3",
+"d": 7.25,
+"m": [
+[
+12,
+3.85
+]
+]
+},
+"Cách ba: đọc một cạnh, với hai góc ở hai đầu cạnh đó. Hai cạnh kia tự gặp nhau ở đúng một chỗ.": {
+"f": "toan/74b9d1a83f.mp3",
+"d": 5.92,
+"m": [
+[
+13,
+3.97
+]
+]
+},
+"Vậy còn ba góc thì sao? Hai tấm này ba góc giống hệt nhau. Bác thợ cắt theo ba góc thôi, em nghĩ có chắc vừa cửa sổ không?": {
+"f": "toan/9d949d94fa.mp3",
+"d": 7.57,
+"m": [
+[
+6,
+1.94
+],
+[
+14,
+4.06
+]
+]
+},
+"Không chắc! Cùng góc mà vẫn có tấm to tấm nhỏ. Nên cách nào cũng phải có ít nhất một cạnh.": {
+"f": "toan/ca1685b817.mp3",
+"d": 5.26,
+"m": [
+[
+2,
+1.13
+],
+[
+11,
+3.51
+]
+]
+},
+"Nhớ kỹ chữ giữa. Hai cạnh thì góc phải nằm giữa hai cạnh ấy. Hai góc thì cạnh phải nối hai góc ấy. Sai chỗ là kính lệch đấy.": {
+"f": "toan/341d8b2de1.mp3",
+"d": 7.78,
+"m": [
+[
+4,
+1.57
+],
+[
+14,
+4.12
+],
+[
+23,
+5.17
+]
+]
+},
+"Nhìn các dấu trên hình nhé. Hai tam giác này bằng nhau theo cách nào?": {
+"f": "toan/e1a0b9258e.mp3",
+"d": 3.59,
+"m": [
+[
+6,
+1.87
+]
+]
+},
+"Bác thợ gật đầu ngay! Hai cạnh, với góc kẹp đúng ở giữa.": {
+"f": "toan/4cab0583cf.mp3",
+"d": 3.59,
+"m": [
+[
+5,
+1.51
+]
+]
+},
+"Cạnh, góc, cạnh, quá chuẩn! Em đã đếm lại từng dấu trên hình.": {
+"f": "toan/be578355c9.mp3",
+"d": 3.59,
+"m": [
+[
+5,
+1.89
+]
+]
+},
+"Đếm lại vạch trên các cạnh xem có đủ ba cặp không? Mới có hai cặp thôi. Em chọn lại nhé.": {
+"f": "toan/8b9fd3d144.mp3",
+"d": 5.41,
+"m": [
+[
+12,
+2.96
+],
+[
+17,
+4.53
+]
+]
+},
+"Cách ấy cần hai góc cơ, mà hình chỉ đánh dấu một góc. Em chọn lại nhé.": {
+"f": "toan/0cd1bc5cc1.mp3",
+"d": 4.58,
+"m": [
+[
+13,
+3.73
+]
+]
+},
+"Sáu số đo rút lại còn ba, Minh chỉ leo thang một lần là xong. Giờ em làm bác thợ kính, xem tấm nào cắt được nhé!": {
+"f": "toan/4b8cd68981.mp3",
+"d": 6.28,
+"m": [
+[
+15,
+3.96
+]
+]
+},
+"Chào em! Vào rạp xiếc phải có vé, không vé thì bác bảo vệ không cho qua. Lời giải hình học cũng thế: mỗi câu nói ra đều phải có vé.": {
+"f": "toan/4d5cdf0d82.mp3",
+"d": 8.06,
+"m": [
+[
+2,
+1.12
+],
+[
+17,
+5.57
+]
+]
+},
+"Tấm vé ấy là lý do. Em thử xem câu này đã có vé chưa: hai cạnh này bằng nhau, vì em nhìn thấy thế.": {
+"f": "toan/caaf378979.mp3",
+"d": 5.9,
+"m": [
+[
+6,
+1.84
+]
+]
+},
+"Mắt mình hay bị lừa lắm, bác bảo vệ không nhận đâu. Xem vé thật trông thế nào nhé.": {
+"f": "toan/b581aaeee0.mp3",
+"d": 4.91,
+"m": [
+[
+12,
+3.48
+]
+]
+},
+"Tinh ý đấy! Mắt nhìn thì chưa phải lý do. Xem vé thật trông thế nào nhé.": {
+"f": "toan/2efd83f630.mp3",
+"d": 4.29,
+"m": [
+[
+3,
+1.06
+],
+[
+10,
+2.9
+]
+]
+},
+"Có ba loại vé dùng được: điều đề bài cho, thứ dùng chung, và điều đã học. Ngoài ba loại ấy thì đừng viết.": {
+"f": "toan/4279e46570.mp3",
+"d": 6.53,
+"m": [
+[
+17,
+5.41
+]
+]
+},
+"Vào bài thật nhé. Cái diều A B C D có hai cạnh trên bằng nhau, hai cạnh dưới bằng nhau. Mình muốn chỉ ra góc B bằng góc D.": {
+"f": "toan/de1da229ee.mp3",
+"d": 7.5,
+"m": [
+[
+4,
+1.41
+],
+[
+21,
+5.77
+]
+]
+},
+"Muốn hai góc bằng nhau, ta tìm hai tam giác chứa chúng, rồi chỉ ra hai tam giác ấy bằng nhau. Nhưng tam giác ở đâu nhỉ? Em nghĩ thử xem.": {
+"f": "toan/2cfdbbe2db.mp3",
+"d": 8.22,
+"m": [
+[
+21,
+5.76
+],
+[
+27,
+7.41
+]
+]
+},
+"Kẻ đường nối A với C! Cái diều tách thành hai tam giác. Cạnh A C nằm trong cả hai, nên gọi là cạnh chung.": {
+"f": "toan/8e98dc1ee2.mp3",
+"d": 6.66,
+"m": [
+[
+6,
+1.89
+],
+[
+13,
+3.71
+]
+]
+},
+"Giờ viết ra, câu nào cũng kèm vé. Hai câu đầu đề bài cho, câu thứ ba là cạnh chung.": {
+"f": "toan/0a604856d3.mp3",
+"d": 5.07,
+"m": [
+[
+8,
+2.36
+]
+]
+},
+"Đủ ba cạnh, hai tam giác bằng nhau. Mà đã bằng nhau thì góc tương ứng cũng bằng nhau. Xong bài!": {
+"f": "toan/74aa05f14f.mp3",
+"d": 5.63,
+"m": [
+[
+8,
+2.66
+],
+[
+19,
+5.09
+]
+]
+},
+"Tam giác vuông thì đỡ hẳn việc, vì có sẵn góc vuông rồi. Thêm cạnh huyền với một góc nhọn là đủ. Cạnh huyền là cạnh nằm đối diện góc vuông.": {
+"f": "toan/7e22703bde.mp3",
+"d": 8.17,
+"m": [
+[
+13,
+3.88
+],
+[
+22,
+6.25
+]
+]
+},
+"Cạnh huyền với một cạnh góc vuông bằng nhau cũng đủ. Còn hai cạnh góc vuông bằng nhau thì chính là cạnh, góc, cạnh.": {
+"f": "toan/c48f95cd37.mp3",
+"d": 6.29,
+"m": [
+[
+11,
+2.74
+]
+]
+},
+"Em soát vé giúp thầy. Câu nào trong ba câu này chưa có vé hợp lệ?": {
+"f": "toan/fabaa3e69c.mp3",
+"d": 3.83,
+"m": [
+[
+5,
+1.72
+]
+]
+},
+"Bác bảo vệ tuyển em rồi! Trông giống nhau thì chưa phải là lý do.": {
+"f": "toan/9780b283c2.mp3",
+"d": 3.58,
+"m": [
+[
+6,
+1.83
+]
+]
+},
+"Bắt đúng người trốn vé! Từ nay em viết câu nào cũng nhớ kèm lý do nhé.": {
+"f": "toan/7f4e4e3a10.mp3",
+"d": 3.83,
+"m": [
+[
+5,
+1.51
+]
+]
+},
+"Đối đỉnh thì bằng nhau, mình học rồi, vé này xịn đấy. Em chọn lại nhé.": {
+"f": "toan/a43f9a8d9a.mp3",
+"d": 4.29,
+"m": [
+[
+12,
+3.52
+]
+]
+},
+"Một cạnh nằm trong cả hai tam giác, thì nó bằng chính nó. Vé này dùng được. Em chọn lại nhé.": {
+"f": "toan/3f0f529343.mp3",
+"d": 5.38,
+"m": [
+[
+17,
+4.41
+]
+]
+},
+"Lời giải hình học chỉ là một câu chuyện có đầu có đuôi: cho gì, xét gì, vì sao, suy ra gì. Em tập kể vài chuyện ngắn nhé!": {
+"f": "toan/188f823446.mp3",
+"d": 6.6,
+"m": [
+[
+22,
+5.15
+]
+]
+},
+"Chào em! Mở tủ quần áo ra, em lấy cho thầy cái mắc áo nhé. Hai vai của nó dài bằng nhau, nên áo treo lên mới không bị lệch.": {
+"f": "toan/626107aa2e.mp3",
+"d": 7.36,
+"m": [
+[
+2,
+0.95
+],
+[
+15,
+4.17
+]
+]
+},
+"Hai vai dài bằng nhau rồi. Thế còn hai góc nhọn ở hai đầu vai, em đoán xem có bằng nhau không?": {
+"f": "toan/20189673e7.mp3",
+"d": 5.84,
+"m": [
+[
+6,
+1.95
+]
+]
+},
+"Thầy cũng nghi thế. Gấp đôi nó lại là biết ngay!": {
+"f": "toan/842eb1dc2a.mp3",
+"d": 2.69,
+"m": [
+[
+4,
+1.38
+]
+]
+},
+"Cẩn thận là tốt. Gấp đôi nó lại là biết ngay!": {
+"f": "toan/0a472844f0.mp3",
+"d": 2.77,
+"m": [
+[
+4,
+1.4
+]
+]
+},
+"Trước hết đặt tên đã. Tam giác có hai cạnh bằng nhau là tam giác cân. Hai cạnh ấy là cạnh bên, cạnh còn lại là cạnh đáy.": {
+"f": "toan/02109d7aae.mp3",
+"d": 6.88,
+"m": [
+[
+5,
+1.53
+],
+[
+16,
+4.22
+]
+]
+},
+"Gấp theo đường phân giác của góc A. Cạnh bên này chồng khít lên cạnh bên kia, hai nửa bằng nhau theo cạnh, góc, cạnh.": {
+"f": "toan/b07218d357.mp3",
+"d": 6.7,
+"m": [
+[
+8,
+2.33
+]
+]
+},
+"Thế là hai góc ở đáy cũng chồng khít lên nhau. Cạnh bên bằng nhau thì kéo theo góc ở đáy bằng nhau.": {
+"f": "toan/563e24b661.mp3",
+"d": 5.08,
+"m": [
+[
+11,
+2.81
+]
+]
+},
+"Đi ngược lại cũng đúng. Thấy tam giác có hai góc bằng nhau, là em biết ngay nó cân, khỏi đo cạnh.": {
+"f": "toan/12d87f6012.mp3",
+"d": 5.3,
+"m": [
+[
+5,
+1.46
+]
+]
+},
+"Một góc ở đáy năm mươi độ thì góc kia cũng năm mươi. Hai góc hết một trăm độ, vậy góc ở đỉnh còn tám mươi.": {
+"f": "toan/7747694529.mp3",
+"d": 6.02,
+"m": [
+[
+13,
+3.1
+]
+]
+},
+"Giờ cho góc ở đỉnh bốn mươi độ, tìm góc ở đáy. Em nghĩ xem phải làm mấy bước?": {
+"f": "toan/8348290455.mp3",
+"d": 4.64,
+"m": [
+[
+12,
+3.34
+]
+]
+},
+"Hai bước. Bỏ góc đỉnh đi, còn một trăm bốn mươi độ cho cả hai góc đáy. Chúng bằng nhau, nên chia đôi, mỗi góc bảy mươi.": {
+"f": "toan/9154ccdfeb.mp3",
+"d": 6.55,
+"m": [
+[
+17,
+4.16
+]
+]
+},
+"Đặc biệt hơn nữa là tam giác đều: cả ba cạnh bằng nhau. Ba góc cũng bằng nhau, chia đều một trăm tám mươi, mỗi góc sáu mươi độ.": {
+"f": "toan/3afbb9c879.mp3",
+"d": 6.38,
+"m": [
+[
+13,
+3.14
+]
+]
+},
+"Đến em nào. Tam giác này cân tại B nhé, đọc kỹ chữ B. Hai góc nào bằng nhau?": {
+"f": "toan/909b2f2857.mp3",
+"d": 5.11,
+"m": [
+[
+3,
+1.24
+],
+[
+14,
+4.11
+]
+]
+},
+"Không bị lừa rồi! Đỉnh là B, nên hai góc ở đáy là hai góc còn lại.": {
+"f": "toan/f10fdba5d0.mp3",
+"d": 3.73,
+"m": [
+[
+4,
+1.4
+]
+]
+},
+"Phải rồi, A và C! Cân tại đỉnh nào thì bỏ đỉnh ấy ra.": {
+"f": "toan/4666b1644e.mp3",
+"d": 3.57,
+"m": [
+[
+5,
+1.01
+]
+]
+},
+"Cân tại B thì B là đỉnh, đâu có nằm ở đáy. Em chọn lại nhé.": {
+"f": "toan/b61c4c0904.mp3",
+"d": 3.95,
+"m": [
+[
+12,
+3.08
+]
+]
+},
+"B là đỉnh nối hai cạnh bên cơ mà. Vậy đáy nằm giữa hai điểm nào? Em chọn lại nhé.": {
+"f": "toan/904098c746.mp3",
+"d": 4.94,
+"m": [
+[
+9,
+2.32
+],
+[
+16,
+4.16
+]
+]
+},
+"Mái nhà, cái thang chữ A, lá cờ đuôi nheo, em nhìn đâu cũng thấy tam giác cân cho mà xem. Mình đi tính vài góc nhé!": {
+"f": "toan/fb4964bfe1.mp3",
+"d": 7.05,
+"m": [
+[
+21,
+5.83
+]
+]
+},
+"Chào em! Nhà Nam ở điểm A, nhà Hà ở điểm B. Hai nhà góp tiền khoan chung một cái giếng, và muốn đường ra giếng dài bằng nhau.": {
+"f": "toan/09f1c7b62f.mp3",
+"d": 7.2,
+"m": [
+[
+2,
+0.95
+],
+[
+12,
+3.3
+]
+]
+},
+"Đặt ở trung điểm thì được rồi. Nhưng lỡ chỗ ấy có cây to, thì còn chỗ nào khác nữa không?": {
+"f": "toan/bb2bed6bd0.mp3",
+"d": 5.28,
+"m": [
+[
+7,
+2.14
+]
+]
+},
+"Nhiều là bao nhiêu nhỉ? Chúng nằm rải rác, hay xếp thành hình gì? Xem nhé.": {
+"f": "toan/c844c0ee88.mp3",
+"d": 3.66,
+"m": [
+[
+5,
+1.52
+]
+]
+},
+"Thử đi lên phía trên một chút xem, biết đâu lại có.": {
+"f": "toan/2ff10a73e0.mp3",
+"d": 2.37,
+"m": []
+},
+"Từ trung điểm, thầy dựng một đường vuông góc với A B. Đường này gọi là đường trung trực của đoạn thẳng A B.": {
+"f": "toan/c8acd36e47.mp3",
+"d": 5.89,
+"m": [
+[
+12,
+3.61
+]
+]
+},
+"Lấy bừa một điểm M trên đường ấy, nối với hai nhà. Em so hai đoạn vừa nối xem, chúng thế nào với nhau?": {
+"f": "toan/cae06fc732.mp3",
+"d": 6.6,
+"m": [
+[
+12,
+3.72
+]
+]
+},
+"Bằng nhau! Hai tam giác vuông hai bên có hai cạnh góc vuông bằng nhau, nên bằng nhau. Đứng đâu trên đường này cũng cách đều hai nhà.": {
+"f": "toan/5af39f5861.mp3",
+"d": 7.13,
+"m": [
+[
+2,
+1.05
+],
+[
+18,
+5.19
+]
+]
+},
+"Đi ngược lại cũng đúng. Chỗ nào cách đều A và B, thì chỗ ấy nằm trên đường trung trực. Vậy mọi chỗ khoan giếng xếp thành một đường thẳng.": {
+"f": "toan/8eacc60ad0.mp3",
+"d": 7.36,
+"m": [
+[
+5,
+1.64
+],
+[
+20,
+5.43
+]
+]
+},
+"Muốn là đường trung trực thì phải đủ hai điều: đi qua trung điểm, và vuông góc. Đường này có vuông góc, nhưng lệch khỏi trung điểm, nên chưa phải.": {
+"f": "toan/305392a9d3.mp3",
+"d": 8.23,
+"m": [
+[
+17,
+5.0
+]
+]
+},
+"Giờ nối với bài tam giác cân. Tam giác cân tại A, thì A cách đều B và C. Vậy A nằm ở đâu, em đoán được chưa?": {
+"f": "toan/87073e0860.mp3",
+"d": 7.64,
+"m": [
+[
+7,
+2.02
+],
+[
+19,
+5.36
+]
+]
+},
+"Nằm trên đường trung trực của cạnh đáy! Trong tam giác cân, đường kẻ từ đỉnh xuống trung điểm của đáy thì vuông góc với đáy, và chia đôi luôn góc ở đỉnh.": {
+"f": "toan/38e96bea85.mp3",
+"d": 8.56,
+"m": [
+[
+8,
+2.16
+]
+]
+},
+"Dùng thử nhé. M nằm trên trung trực, M A dài bảy, thì M B cũng bảy. Tính chu vi tam giác thì cộng cả ba cạnh lại.": {
+"f": "toan/fcb90084a5.mp3",
+"d": 7.68,
+"m": [
+[
+3,
+1.43
+],
+[
+17,
+4.16
+]
+]
+},
+"Tới em. Đường cam là trung trực của A B. Điểm nào chắc chắn cách đều A và B?": {
+"f": "toan/0865122da0.mp3",
+"d": 4.89,
+"m": [
+[
+2,
+0.88
+],
+[
+10,
+3.13
+]
+]
+},
+"Khoan giếng ở đấy là công bằng nhất! Điểm ấy nằm đúng trên đường trung trực.": {
+"f": "toan/9d829781d2.mp3",
+"d": 4.02,
+"m": [
+[
+8,
+2.26
+]
+]
+},
+"Tìm được chỗ khoan giếng rồi! Cứ nằm trên đường cam là cách đều.": {
+"f": "toan/e6a039cfe4.mp3",
+"d": 3.32,
+"m": [
+[
+6,
+1.69
+]
+]
+},
+"Điểm này lệch hẳn về phía nhà Hà, Nam đi xa hơn đấy. Em chọn lại nhé.": {
+"f": "toan/7c8fbd2670.mp3",
+"d": 3.73,
+"m": [
+[
+13,
+3.0
+]
+]
+},
+"Điểm này ở gần nhà Nam hơn. Nhìn xem điểm nào nằm trên đường cam? Em chọn lại nhé.": {
+"f": "toan/8577d14bf2.mp3",
+"d": 4.68,
+"m": [
+[
+7,
+1.77
+],
+[
+15,
+3.83
+]
+]
+},
+"Sau này học tới đường tròn, em sẽ gặp lại đường trung trực nhiều lần nữa. Giờ mình đi khoan mấy cái giếng cho vui nào!": {
+"f": "toan/77c68f6a63.mp3",
+"d": 6.1,
+"m": [
+[
+16,
+4.19
+]
+]
+},
+"Chào em! Giữa công viên có bãi cỏ. Đường lát gạch thì đi vòng từ A qua B rồi tới C. Thế mà ai cũng thích băng thẳng từ A sang C.": {
+"f": "toan/5796594d11.mp3",
+"d": 7.67,
+"m": [
+[
+8,
+2.38
+],
+[
+21,
+5.38
+]
+]
+},
+"Cứ cho là được phép giẫm lên cỏ đi. Băng thẳng như thế có lúc nào lại dài hơn đi vòng không?": {
+"f": "toan/9a6a57dcc6.mp3",
+"d": 4.64,
+"m": [
+[
+9,
+2.24
+]
+]
+},
+"Chắc như đinh đóng cột nhỉ! Điều em vừa nói là cả một định lí đấy.": {
+"f": "toan/0fe67d90d5.mp3",
+"d": 3.45,
+"m": [
+[
+6,
+1.73
+]
+]
+},
+"Thử vẽ xem có hình nào như thế không. Thầy đoán là em tìm mãi cũng không ra.": {
+"f": "toan/99c9d16b81.mp3",
+"d": 4.18,
+"m": [
+[
+9,
+2.23
+]
+]
+},
+"Trong tam giác, cộng hai cạnh bất kỳ luôn lớn hơn cạnh còn lại. Đi vòng lúc nào cũng xa hơn đi thẳng.": {
+"f": "toan/0a58fbc5ed.mp3",
+"d": 5.58,
+"m": [
+[
+14,
+3.77
+]
+]
+},
+"Vậy ba que tính dài hai, ba và sáu xăng ti mét, có ghép thành tam giác được không? Em tưởng tượng thử xem.": {
+"f": "toan/7ab9f5e7fe.mp3",
+"d": 6.32,
+"m": [
+[
+19,
+5.28
+]
+]
+},
+"Không được! Hai que ngắn cộng lại mới có năm, với không tới hai đầu que sáu. Muốn kiểm tra, em chỉ cần cộng hai que ngắn, rồi so với que dài nhất.": {
+"f": "toan/a037230f3d.mp3",
+"d": 9.52,
+"m": [
+[
+2,
+1.1
+],
+[
+17,
+5.4
+]
+]
+},
+"Giờ sang chuyện góc. Em mở cái com pa ra. Mở càng rộng thì hai đầu càng xa nhau, đúng không?": {
+"f": "toan/ca62fc8436.mp3",
+"d": 5.3,
+"m": [
+[
+4,
+1.55
+],
+[
+10,
+3.14
+]
+]
+},
+"Trong một tam giác cũng thế. Góc lớn thì nhìn sang một cạnh dài. Góc bé thì nhìn sang một cạnh ngắn. Nhìn sang ở đây là cạnh nằm đối diện.": {
+"f": "toan/d5cf133f78.mp3",
+"d": 7.37,
+"m": [
+[
+6,
+1.69
+],
+[
+14,
+3.88
+],
+[
+22,
+5.75
+]
+]
+},
+"Tam giác này góc A lớn nhất, tám mươi độ. Cạnh đối diện góc A là cạnh không có chữ A, tức là B C. Vậy B C dài nhất.": {
+"f": "toan/8d5393fe0f.mp3",
+"d": 8.36,
+"m": [
+[
+10,
+3.09
+],
+[
+25,
+7.35
+]
+]
+},
+"Đi ngược lại cũng đúng nhé: cạnh dài nhất thì đối diện với góc lớn nhất. Biết thứ tự cạnh là biết thứ tự góc.": {
+"f": "toan/de1805b4a9.mp3",
+"d": 5.64,
+"m": [
+[
+16,
+4.06
+]
+]
+},
+"Nên trong tam giác vuông, cạnh huyền luôn dài nhất, vì nó đối diện góc vuông. Từ một điểm tới một đường thẳng, đi vuông góc là gần nhất.": {
+"f": "toan/2a7966633a.mp3",
+"d": 6.81,
+"m": [
+[
+16,
+4.56
+]
+]
+},
+"Tìm trúng ngay! Góc B lớn nhất, và cạnh đối diện nó thì không có chữ B.": {
+"f": "toan/7979b59efc.mp3",
+"d": 4.63,
+"m": [
+[
+3,
+1.4
+]
+]
+},
+"Lần này chính xác! Góc lớn nhất ở B, nhìn sang A C.": {
+"f": "toan/4f7708bd1f.mp3",
+"d": 3.26,
+"m": [
+[
+4,
+1.28
+]
+]
+},
+"Cạnh này đối diện với góc C, góc bé nhất. Em tìm góc lớn nhất trước rồi chọn lại nhé.": {
+"f": "toan/45cefe9067.mp3",
+"d": 5.24,
+"m": [
+[
+10,
+3.24
+]
+]
+},
+"Cạnh này đối diện với góc A. Góc A đã lớn nhất chưa? Em chọn lại nhé.": {
+"f": "toan/5783ab5c16.mp3",
+"d": 4.14,
+"m": [
+[
+7,
+1.85
+],
+[
+13,
+3.31
+]
+]
+},
+"Nhìn góc đoán được cạnh, nhìn cạnh đoán được góc. Còn đi công viên thì mình vẫn đi đường lát gạch em nhé! Vào bài nào.": {
+"f": "toan/ac0ae6da64.mp3",
+"d": 6.33,
+"m": [
+[
+10,
+3.01
+],
+[
+23,
+5.71
+]
+]
+},
+"Chào em! Cắt một hình tam giác bằng bìa cứng, rồi đặt nó nằm thăng bằng trên một đầu ngón tay. Chọn sai chỗ là nó rơi ngay.": {
+"f": "toan/c776d21df9.mp3",
+"d": 7.13,
+"m": [
+[
+2,
+0.99
+],
+[
+21,
+5.72
+]
+]
+},
+"Có đúng một chỗ đặt được. Em đoán chỗ ấy tìm bằng cách nào?": {
+"f": "toan/5c03db242d.mp3",
+"d": 3.04,
+"m": [
+[
+6,
+1.56
+]
+]
+},
+"Thử thì cũng ra, mà rơi bìa nhiều lần đấy. Thầy chỉ em cách kẻ là ra ngay.": {
+"f": "toan/60fbf38360.mp3",
+"d": 4.65,
+"m": [
+[
+10,
+3.19
+]
+]
+},
+"Nhanh nhạy lắm! Mà kẻ đường nào bây giờ? Xem nhé.": {
+"f": "toan/0268d9f3da.mp3",
+"d": 3.35,
+"m": [
+[
+3,
+1.17
+],
+[
+9,
+2.7
+]
+]
+},
+"Nối một đỉnh với trung điểm của cạnh đối diện, ta được một đường trung tuyến. Tam giác có ba đỉnh, nên có ba đường trung tuyến.": {
+"f": "toan/ca7af351e0.mp3",
+"d": 6.95,
+"m": [
+[
+16,
+4.24
+]
+]
+},
+"Kẻ đủ cả ba đường. Em nhìn kỹ giữa hình xem, có gì lạ không?": {
+"f": "toan/5ff98948d4.mp3",
+"d": 3.55,
+"m": [
+[
+5,
+1.41
+]
+]
+},
+"Cả ba cùng đi qua một điểm! Điểm ấy gọi là trọng tâm, chính là chỗ đặt ngón tay. Ba đường gặp nhau một điểm thì gọi là đồng quy.": {
+"f": "toan/400330f894.mp3",
+"d": 7.02,
+"m": [
+[
+7,
+1.96
+],
+[
+19,
+5.08
+]
+]
+},
+"Trọng tâm nằm ở đâu trên đường trung tuyến? Chia đường ấy làm ba phần, thì từ đỉnh tới trọng tâm là hai phần, còn lại một phần.": {
+"f": "toan/d50c0ba054.mp3",
+"d": 6.55,
+"m": [
+[
+9,
+2.23
+]
+]
+},
+"Đường trung tuyến dài chín xăng ti mét, thì từ đỉnh tới trọng tâm là sáu, còn lại ba. Phần gần đỉnh dài gấp đôi phần kia.": {
+"f": "toan/475474624e.mp3",
+"d": 7.5,
+"m": [
+[
+19,
+5.74
+]
+]
+},
+"Còn ba đường phân giác thì sao? Chúng cũng đồng quy. Điểm gặp nhau lần này cách đều ba cạnh của tam giác.": {
+"f": "toan/5ae4e33472.mp3",
+"d": 5.61,
+"m": [
+[
+7,
+1.86
+],
+[
+11,
+3.28
+]
+]
+},
+"Ba đường trung trực của ba cạnh cũng đồng quy, ở một điểm cách đều ba đỉnh. Ba nhà chung một giếng thì khoan ở đây!": {
+"f": "toan/59934c75cc.mp3",
+"d": 6.01,
+"m": [
+[
+17,
+4.26
+]
+]
+},
+"Cuối cùng là đường cao: kẻ từ đỉnh, vuông góc với cạnh đối diện. Ba đường cao cũng đồng quy, điểm gặp nhau gọi là trực tâm.": {
+"f": "toan/a5c065534c.mp3",
+"d": 6.46,
+"m": [
+[
+14,
+3.68
+]
+]
+},
+"Tám là vừa đẹp! Em chia ba, rồi lấy hai phần.": {
+"f": "toan/a3a009272a.mp3",
+"d": 2.86,
+"m": [
+[
+4,
+1.37
+]
+]
+},
+"Tám, thăng bằng rồi! Phần gần đỉnh lúc nào cũng dài gấp đôi.": {
+"f": "toan/be64299277.mp3",
+"d": 3.62,
+"m": [
+[
+4,
+0.87
+]
+]
+},
+"Bốn mới là một phần thôi, là đoạn từ trọng tâm xuống trung điểm. Em chọn lại nhé.": {
+"f": "toan/99e4f73429.mp3",
+"d": 4.48,
+"m": [
+[
+14,
+3.7
+]
+]
+},
+"Em chia đôi mất rồi. Trọng tâm không nằm chính giữa đâu, nó gần đáy hơn. Em chọn lại nhé.": {
+"f": "toan/21837fa423.mp3",
+"d": 5.17,
+"m": [
+[
+5,
+1.45
+],
+[
+16,
+4.25
+]
+]
+},
+"Lấy bìa ra thử đi em, đặt đúng trọng tâm là nó nằm im trên ngón tay, cả nhà phục lăn. Trước đó thì làm vài câu đã nhé!": {
+"f": "toan/5c5053aa29.mp3",
+"d": 7.16,
+"m": [
+[
+21,
+5.77
+]
+]
+},
+"Chào em lên lớp tám! Thầy có tờ giấy bốn cạnh, méo mó, chẳng ra hình vuông cũng chẳng ra chữ nhật. Cứ có bốn cạnh khép kín thì gọi là tứ giác.": {
+"f": "toan/3c3bfb9b32.mp3",
+"d": 8.1,
+"m": [
+[
+5,
+1.65
+],
+[
+22,
+6.09
+]
+]
+},
+"Ba góc của tam giác thì lúc nào cộng lại cũng bằng nhau rồi. Còn bốn góc của tứ giác thì sao, em đoán thử?": {
+"f": "toan/0d232cf960.mp3",
+"d": 5.94,
+"m": [
+[
+14,
+3.41
+]
+]
+},
+"Vậy là bao nhiêu độ nhỉ? Lấy kéo ra, một nhát cắt là biết.": {
+"f": "toan/42d0a65d79.mp3",
+"d": 3.65,
+"m": [
+[
+6,
+1.65
+]
+]
+},
+"Nghe cũng có lý. Lấy kéo ra, mình cắt một nhát rồi xem nhé.": {
+"f": "toan/e8e81143db.mp3",
+"d": 3.3,
+"m": [
+[
+4,
+1.4
+]
+]
+},
+"Cắt thẳng một đường từ đỉnh B sang đỉnh D. Đường nối hai đỉnh đối diện như thế gọi là đường chéo. Cắt xong được mấy mảnh, mảnh hình gì?": {
+"f": "toan/1b6972ba82.mp3",
+"d": 7.64,
+"m": [
+[
+10,
+2.35
+],
+[
+22,
+5.41
+]
+]
+},
+"Hai tam giác! Mỗi mảnh có ba góc cộng lại là một trăm tám mươi độ. Hai mảnh thì được ba trăm sáu mươi độ.": {
+"f": "toan/77c2aff45b.mp3",
+"d": 5.91,
+"m": [
+[
+3,
+1.26
+],
+[
+16,
+4.2
+]
+]
+},
+"Biết ba góc là tìm được góc thứ tư. Tám mươi, một trăm mười, bảy mươi, cộng lại được hai trăm sáu mươi. Còn thiếu đúng một trăm độ.": {
+"f": "toan/68a8415dba.mp3",
+"d": 7.43,
+"m": [
+[
+9,
+2.48
+],
+[
+23,
+6.22
+]
+]
+},
+"Giờ cầm mảnh tam giác, cắt bớt phần ngọn bằng một đường song song với đáy. Phần còn lại là hình thang: có hai cạnh song song, gọi là hai đáy.": {
+"f": "toan/f133ecdb1f.mp3",
+"d": 7.6,
+"m": [
+[
+16,
+4.18
+]
+]
+},
+"Hai đáy song song, nên hai góc kề cùng một cạnh bên cộng lại bằng một trăm tám mươi độ. Góc dưới sáu mươi lăm thì góc trên một trăm mười lăm.": {
+"f": "toan/0d1a3a18cd.mp3",
+"d": 7.65,
+"m": [
+[
+20,
+4.87
+]
+]
+},
+"Nếu hai góc ở cùng một đáy bằng nhau, thì là hình thang cân. Cái chao đèn, cái xô nước nhìn ngang đều có dáng này.": {
+"f": "toan/6f91f3dfa5.mp3",
+"d": 6.38,
+"m": [
+[
+14,
+3.51
+]
+]
+},
+"Gấp đôi nó lại theo đường chính giữa, hai nửa khít nhau. Cho nên hai cạnh bên bằng nhau, và hai đường chéo cũng bằng nhau.": {
+"f": "toan/3ff6a9f2ff.mp3",
+"d": 6.67,
+"m": [
+[
+12,
+3.47
+]
+]
+},
+"Cẩn thận chỗ này nhé. Hình thang có hai cạnh bên bằng nhau chưa chắc đã cân. Như hình đây, hai cạnh bên cùng ngả về một phía, hai góc ở đáy khác nhau.": {
+"f": "toan/5741abcd34.mp3",
+"d": 8.63,
+"m": [
+[
+5,
+1.55
+],
+[
+17,
+4.5
+]
+]
+},
+"Phần em đây. Hình thang cân này có góc C sáu mươi độ. Trong ba góc còn lại, góc nào cũng sáu mươi độ?": {
+"f": "toan/8dd757bdcf.mp3",
+"d": 6.15,
+"m": [
+[
+3,
+1.14
+],
+[
+13,
+3.49
+]
+]
+},
+"Em nhìn đúng cái đáy rồi! C và D cùng nằm ở đáy dưới nên bằng nhau.": {
+"f": "toan/ac90c4322a.mp3",
+"d": 3.77,
+"m": [
+[
+6,
+1.58
+]
+]
+},
+"Góc D, chuẩn rồi! Cùng một đáy thì bằng nhau.": {
+"f": "toan/3f9e9ad186.mp3",
+"d": 2.68,
+"m": [
+[
+4,
+1.45
+]
+]
+},
+"Góc này nằm ở đáy trên, nhìn nó tù cơ mà. Em tìm góc cùng đáy với C rồi chọn lại nhé.": {
+"f": "toan/cb12cc696a.mp3",
+"d": 5.53,
+"m": [
+[
+11,
+3.38
+]
+]
+},
+"B với C kề cùng một cạnh bên, cộng lại mới bằng một trăm tám mươi. Em chọn lại nhé.": {
+"f": "toan/9c22311c2c.mp3",
+"d": 4.87,
+"m": [
+[
+16,
+4.1
+]
+]
+},
+"Một nhát kéo mà ra cả quy luật. Sau này gặp hình nhiều cạnh hơn, em cứ cắt thành tam giác mà đếm. Giờ mình tính góc nhé!": {
+"f": "toan/150945d908.mp3",
+"d": 6.84,
+"m": [
+[
+8,
+2.0
+],
+[
+23,
+5.86
+]
+]
+},
+"Chào em! Cái đèn học của Hà có cần đèn là hai thanh sắt dài bằng nhau. Kéo lên hay hạ xuống, cái chao đèn vẫn nằm ngang, không bị nghiêng.": {
+"f": "toan/4c31454f1c.mp3",
+"d": 7.7,
+"m": [
+[
+2,
+0.93
+],
+[
+17,
+4.05
+]
+]
+},
+"Theo em, lúc kéo lên hạ xuống, hai thanh sắt ấy luôn thế nào với nhau?": {
+"f": "toan/ae1554b743.mp3",
+"d": 3.97,
+"m": []
+},
+"Mắt tinh đấy! Bí mật của cái đèn nằm cả ở đó.": {
+"f": "toan/26188a108d.mp3",
+"d": 2.76,
+"m": [
+[
+3,
+1.22
+]
+]
+},
+"Em nhìn hai hình trên bảng xem, chúng có định gặp nhau ở đâu không?": {
+"f": "toan/4d1341d37d.mp3",
+"d": 3.2,
+"m": []
+},
+"Hai thanh sắt song song, đế đèn với chao đèn cũng song song. Tứ giác có các cạnh đối song song như thế gọi là hình bình hành.": {
+"f": "toan/833ac1f25a.mp3",
+"d": 6.51,
+"m": [
+[
+13,
+3.67
+]
+]
+},
+"Em ngắm kỹ hai cạnh đối diện nhau, rồi hai góc đối diện nhau. Có cái gì bằng cái gì không?": {
+"f": "toan/d534712734.mp3",
+"d": 5.44,
+"m": [
+[
+14,
+4.16
+]
+]
+},
+"Kẻ đường chéo B D thì được hai tam giác bằng nhau, nhờ những góc so le trong. Vậy cạnh đối bằng nhau, góc đối cũng bằng nhau.": {
+"f": "toan/a5986ce7bc.mp3",
+"d": 6.85,
+"m": [
+[
+18,
+4.34
+]
+]
+},
+"Kẻ thêm đường chéo nữa. Hai đường chéo cắt nhau tại O, và O là trung điểm của cả hai đường.": {
+"f": "toan/bfd901dbb2.mp3",
+"d": 5.24,
+"m": [
+[
+5,
+1.79
+]
+]
+},
+"Nghe cho kỹ nhé: chúng chia đôi nhau, chứ không phải dài bằng nhau. Em nhìn hình xem, một đường dài, một đường ngắn mà.": {
+"f": "toan/cfac943901.mp3",
+"d": 6.22,
+"m": [
+[
+14,
+3.8
+]
+]
+},
+"Biết một góc là ra cả bốn góc. Góc D sáu mươi thì góc B cũng sáu mươi. Góc A và góc C mỗi góc một trăm hai mươi.": {
+"f": "toan/d3db5ab4b1.mp3",
+"d": 6.77,
+"m": [
+[
+8,
+2.06
+],
+[
+18,
+4.73
+]
+]
+},
+"Làm sao nhận ra một hình bình hành? Có nhiều dấu hiệu, chỉ cần thấy một dấu hiệu là đủ.": {
+"f": "toan/0bd0672b7d.mp3",
+"d": 5.05,
+"m": [
+[
+8,
+2.1
+]
+]
+},
+"Giờ giải được cái đèn rồi! Hai thanh bằng nhau, hai đầu cũng bằng nhau, nên là hình bình hành. Vì thế chao đèn luôn song song với đế.": {
+"f": "toan/df77605d78.mp3",
+"d": 7.79,
+"m": [
+[
+6,
+1.8
+],
+[
+20,
+5.97
+]
+]
+},
+"Em làm thử. Hình bình hành này có đường chéo A C dài mười xăng ti mét. Đoạn O A dài bao nhiêu?": {
+"f": "toan/2888db3d36.mp3",
+"d": 5.86,
+"m": [
+[
+3,
+1.14
+],
+[
+17,
+4.65
+]
+]
+},
+"Năm, gọn gàng! O chia đôi đường chéo nên em lấy một nửa.": {
+"f": "toan/4c5d9646b5.mp3",
+"d": 3.25,
+"m": [
+[
+3,
+1.38
+]
+]
+},
+"Thế mới là trung điểm chứ! Nửa của mười là năm.": {
+"f": "toan/a95327d4d9.mp3",
+"d": 2.51,
+"m": [
+[
+6,
+1.43
+]
+]
+},
+"Mười là cả đường chéo A C cơ. O nằm ở chỗ nào trên đường ấy? Em chọn lại nhé.": {
+"f": "toan/58a54c71d4.mp3",
+"d": 4.78,
+"m": [
+[
+8,
+2.0
+],
+[
+16,
+3.9
+]
+]
+},
+"O A nằm gọn trong A C, sao lại dài hơn được? Em chọn lại nhé.": {
+"f": "toan/2c033c637d.mp3",
+"d": 4.3,
+"m": [
+[
+12,
+3.39
+]
+]
+},
+"Tối nay bật đèn học, em thử kéo cần đèn lên xuống mà xem hình bình hành đổi dáng. Còn bây giờ, mình làm bài nào!": {
+"f": "toan/7d61dd9d14.mp3",
+"d": 6.11,
+"m": [
+[
+19,
+4.89
+]
+]
+},
+"Chào em! Bác thợ mộc vừa đóng xong khung cửa, hai thanh dọc bằng nhau, hai thanh ngang bằng nhau. Bác không đo góc, chỉ kéo thước đo hai đường chéo.": {
+"f": "toan/e5d849c77b.mp3",
+"d": 8.68,
+"m": [
+[
+2,
+1.05
+],
+[
+20,
+6.34
+]
+]
+},
+"Đo xong bác gật gù: bằng nhau, khung vuông vắn rồi. Em có tin cách đo ấy không?": {
+"f": "toan/a8e4526b91.mp3",
+"d": 4.95,
+"m": [
+[
+11,
+3.69
+]
+]
+},
+"Tin thì tin, nhưng thầy muốn em biết vì sao. Mình thử làm xiêu cái khung nhé.": {
+"f": "toan/67d8ccc0c9.mp3",
+"d": 3.95,
+"m": [
+[
+10,
+2.58
+]
+]
+},
+"Đúng kiểu người học toán rồi! Mình thử làm xiêu cái khung xem sao.": {
+"f": "toan/38fc132e97.mp3",
+"d": 3.63,
+"m": [
+[
+6,
+1.84
+]
+]
+},
+"Khung bị xô xiêu thì vẫn là hình bình hành, vì cạnh đối vẫn bằng nhau. Nhưng một đường chéo dài ra, còn đường kia ngắn lại.": {
+"f": "toan/bc2bdeca02.mp3",
+"d": 7.01,
+"m": [
+[
+16,
+4.23
+]
+]
+},
+"Dựng lại cho thẳng, bốn góc đều vuông: đó là hình chữ nhật. Nó cũng là hình bình hành, nhưng có thêm một điều: hai đường chéo bằng nhau.": {
+"f": "toan/353be28145.mp3",
+"d": 7.57,
+"m": [
+[
+13,
+3.86
+]
+]
+},
+"Lấy riêng nửa hình chữ nhật ra, được tam giác vuông. Đường từ đỉnh góc vuông tới trung điểm cạnh huyền dài đúng bằng nửa cạnh huyền.": {
+"f": "toan/74c67cd6f7.mp3",
+"d": 6.23,
+"m": [
+[
+11,
+3.23
+]
+]
+},
+"Sang hình thứ hai. Cửa xếp ở tiệm tạp hoá kéo ra khép vào, ô nào cũng có bốn cạnh bằng nhau. Tứ giác có bốn cạnh bằng nhau là hình thoi.": {
+"f": "toan/90a054766c.mp3",
+"d": 7.98,
+"m": [
+[
+4,
+1.45
+],
+[
+22,
+6.07
+]
+]
+},
+"Hình thoi cũng là hình bình hành. Nhưng hai đường chéo của nó có gì đặc biệt? Em nhìn chỗ chúng cắt nhau xem.": {
+"f": "toan/193990c695.mp3",
+"d": 5.81,
+"m": [
+[
+7,
+1.81
+],
+[
+17,
+4.3
+]
+]
+},
+"Chúng vuông góc với nhau! Thêm nữa, mỗi đường chéo còn chia đôi hai góc mà nó đi qua.": {
+"f": "toan/2c26fd990b.mp3",
+"d": 4.43,
+"m": [
+[
+5,
+1.52
+]
+]
+},
+"Hình nào vừa có bốn góc vuông, vừa có bốn cạnh bằng nhau? Hình vuông! Nó vừa là chữ nhật vừa là thoi, nên hưởng hết mọi điều của cả hai bên.": {
+"f": "toan/a0c39e4e9e.mp3",
+"d": 8.12,
+"m": [
+[
+13,
+3.18
+],
+[
+15,
+4.25
+]
+]
+},
+"Vậy từ hình bình hành, thêm một điều là lên được hình đặc biệt. Bác thợ mộc đã dùng đúng dòng thứ nhất đấy.": {
+"f": "toan/234e73cc08.mp3",
+"d": 5.52,
+"m": [
+[
+14,
+3.68
+]
+]
+},
+"Đố em câu này. Một hình bình hành có hai đường chéo vuông góc với nhau. Nó là hình gì?": {
+"f": "toan/d5087b160c.mp3",
+"d": 5.15,
+"m": [
+[
+4,
+1.43
+],
+[
+16,
+4.34
+]
+]
+},
+"Thoi, không lẫn đi đâu được! Cứ chéo nhau vuông góc là nghĩ tới cửa xếp.": {
+"f": "toan/b0eab8b230.mp3",
+"d": 4.34,
+"m": [
+[
+6,
+1.86
+]
+]
+},
+"Lần này em phân biệt được rồi: vuông góc thì thoi, bằng nhau thì chữ nhật.": {
+"f": "toan/103a7ac379.mp3",
+"d": 4.37,
+"m": []
+},
+"Chữ nhật thì hai đường chéo bằng nhau, chứ chưa chắc vuông góc. Em chọn lại nhé.": {
+"f": "toan/21ab8a7619.mp3",
+"d": 4.68,
+"m": [
+[
+13,
+3.79
+]
+]
+},
+"Hình thang cân thì hai đường chéo bằng nhau thôi. Em nhớ lại cái cửa xếp rồi chọn lại nhé.": {
+"f": "toan/537167d071.mp3",
+"d": 4.54,
+"m": [
+[
+10,
+2.52
+]
+]
+},
+"Cả họ nhà tứ giác quen mặt em rồi nhé. Ở nhà có cái khung ảnh nào, em thử đo hai đường chéo xem có bị méo không. Vào bài thôi!": {
+"f": "toan/3de0399f32.mp3",
+"d": 7.51,
+"m": [
+[
+10,
+2.47
+],
+[
+28,
+6.74
+]
+]
+},
+"Em dò giúp thầy. Ba góc của tam giác đây. Cạnh nào dài nhất?": {
+"f": "toan/8db4dfae3a.mp3",
+"d": 3.78,
+"m": [
+[
+4,
+1.36
+],
+[
+10,
+2.99
+]
+]
+},
+"Tìm chỗ thăng bằng nào. Trung tuyến A M dài mười hai xăng ti mét, G là trọng tâm. Đoạn A G dài mấy xăng ti mét?": {
+"f": "toan/a60a36c541.mp3",
+"d": 6.74,
+"m": [
+[
+5,
+1.43
+],
+[
+19,
+5.23
+]
+]
+},
+"Chào em! Hà muốn cắt dải ruy băng thành năm phần đều nhau mà không có thước. Hà đặt xiên dải ruy băng lên trang vở kẻ dòng.": {
+"f": "toan/4b75da0d14.mp3",
+"d": 6.99,
+"m": [
+[
+2,
+1.17
+],
+[
+17,
+4.69
+]
+]
+},
+"Các dòng kẻ cách đều nhau. Dải ruy băng nằm xiên bị chúng cắt thành năm đoạn. Em đoán năm đoạn ấy có dài bằng nhau không?": {
+"f": "toan/f1635a15f9.mp3",
+"d": 6.69,
+"m": [
+[
+6,
+1.87
+],
+[
+17,
+4.92
+]
+]
+},
+"Hà cũng nghĩ vậy nên mới dám cắt. Mình xem vì sao nhé.": {
+"f": "toan/67e0626042.mp3",
+"d": 3.12,
+"m": [
+[
+8,
+2.02
+]
+]
+},
+"Xoay kiểu gì thì cũng qua năm khoảng giống hệt nhau. Mình xem kỹ nhé.": {
+"f": "toan/e31b76000d.mp3",
+"d": 3.62,
+"m": [
+[
+11,
+2.69
+]
+]
+},
+"Bằng nhau thật. Những đường song song chia đường thẳng đứng thế nào, thì chia đường nằm xiên theo đúng tỉ lệ như thế.": {
+"f": "toan/a923f19e27.mp3",
+"d": 5.66,
+"m": [
+[
+3,
+1.24
+]
+]
+},
+"Đưa vào tam giác nào. D E song song với B C. Trên cạnh A B có hai phần và ba phần. Em đoán bên cạnh A C chia thế nào?": {
+"f": "toan/5a0138ed01.mp3",
+"d": 7.78,
+"m": [
+[
+5,
+1.67
+],
+[
+12,
+3.73
+],
+[
+22,
+6.13
+]
+]
+},
+"Cũng hai phần và ba phần! Đó là định lí Ta lét: đường song song với một cạnh thì chia hai cạnh kia theo cùng một tỉ lệ.": {
+"f": "toan/0481cf6cd7.mp3",
+"d": 6.19,
+"m": [
+[
+6,
+1.71
+]
+]
+},
+"Còn so được với cả cạnh nữa. Bên này lấy khúc trên chia cho cả cạnh, thì bên kia cũng phải lấy khúc trên chia cho cả cạnh.": {
+"f": "toan/0f0dfb9bb1.mp3",
+"d": 6.93,
+"m": [
+[
+7,
+2.14
+]
+]
+},
+"Tính thử nhé. A D dài bốn, D B dài hai, A E dài sáu. Bốn phần hai bằng sáu phần x. Đây đúng là bài tỉ lệ thức em học rồi.": {
+"f": "toan/69f108888e.mp3",
+"d": 9.34,
+"m": [
+[
+3,
+1.28
+],
+[
+15,
+3.88
+],
+[
+22,
+7.52
+]
+]
+},
+"Nhân chéo: bốn x bằng mười hai, x bằng ba. Vậy E C dài ba.": {
+"f": "toan/10fbe3e42d.mp3",
+"d": 4.2,
+"m": [
+[
+10,
+3.28
+]
+]
+},
+"Đi ngược lại cũng được. Đo thấy hai tỉ số bằng nhau, thì kết luận luôn hai đường song song.": {
+"f": "toan/b68b6c44ca.mp3",
+"d": 5.19,
+"m": [
+[
+5,
+1.54
+]
+]
+},
+"Lỗi hay gặp là ghép lệch: bên này so khúc trên với khúc dưới, bên kia lại so khúc trên với cả cạnh. Hai bên phải so giống hệt nhau.": {
+"f": "toan/fb928d9ca5.mp3",
+"d": 7.92,
+"m": [
+[
+23,
+6.53
+]
+]
+},
+"Việc của em đây. D E song song với B C. Ba đoạn đã biết ghi trên hình, đoạn còn lại dài bao nhiêu?": {
+"f": "toan/a78955541e.mp3",
+"d": 6.24,
+"m": [
+[
+4,
+1.33
+],
+[
+11,
+3.2
+]
+]
+},
+"Bốn, cắt ruy băng được rồi! Bên trái gấp đôi thì bên phải cũng gấp đôi.": {
+"f": "toan/c9560befb7.mp3",
+"d": 4.45,
+"m": [
+[
+6,
+2.44
+]
+]
+},
+"Bốn, thẳng hàng thẳng lối! Hai bên cùng gấp đôi.": {
+"f": "toan/e745ebe9e1.mp3",
+"d": 2.88,
+"m": [
+[
+5,
+1.93
+]
+]
+},
+"Bên trái khúc dưới dài hơn khúc trên, vậy bên phải cũng phải thế. Em chọn lại nhé.": {
+"f": "toan/27985cc810.mp3",
+"d": 4.93,
+"m": [
+[
+14,
+3.87
+]
+]
+},
+"Em cộng thêm một phải không? Ở đây mình so gấp mấy lần cơ. Em chọn lại nhé.": {
+"f": "toan/7793e2c3d9.mp3",
+"d": 4.29,
+"m": [
+[
+6,
+1.75
+]
+]
+},
+"Ông Ta lét sống cách đây hơn hai nghìn năm, mà mẹo của ông vẫn cắt được ruy băng cho Hà. Tới giờ em trổ tài rồi!": {
+"f": "toan/8537fd4728.mp3",
+"d": 6.4,
+"m": [
+[
+21,
+5.25
+]
+]
+},
+"Chào em! Sau nhà bà có cái ao cá. Minh muốn biết từ bờ B sang bờ C rộng bao nhiêu, mà không phải lội xuống nước.": {
+"f": "toan/4b5a3c125f.mp3",
+"d": 6.94,
+"m": [
+[
+2,
+1.13
+],
+[
+9,
+2.92
+]
+]
+},
+"Minh chỉ có một cuộn dây dài với mấy cái cọc. Theo em thì đo nổi không?": {
+"f": "toan/3c68b9bdbb.mp3",
+"d": 3.77,
+"m": [
+[
+11,
+2.63
+]
+]
+},
+"Ý chí tốt! Giờ thì cần một chút hình học nữa.": {
+"f": "toan/f90ff4964f.mp3",
+"d": 2.61,
+"m": [
+[
+3,
+1.07
+]
+]
+},
+"Khoan nhảy xuống đã! Có cách này khô ráo hơn nhiều.": {
+"f": "toan/299b8adf5d.mp3",
+"d": 2.63,
+"m": [
+[
+4,
+1.24
+]
+]
+},
+"Minh đóng cọc A trên bờ, căng dây tới B và C. Rồi tìm trung điểm M, N của hai sợi dây, và chỉ đo đoạn M N trên cạn.": {
+"f": "toan/a56a2de9b5.mp3",
+"d": 8.09,
+"m": [
+[
+12,
+3.49
+]
+]
+},
+"M và N chia hai cạnh theo cùng một tỉ lệ, nên theo Ta lét, M N song song với B C. Em nhìn xem M N dài bằng mấy phần B C?": {
+"f": "toan/048ec6f1a6.mp3",
+"d": 7.49,
+"m": [
+[
+22,
+5.39
+]
+]
+},
+"Đúng một nửa! Đoạn nối trung điểm hai cạnh của tam giác gọi là đường trung bình. Nó song song với cạnh thứ ba và bằng nửa cạnh ấy.": {
+"f": "toan/fde62e0492.mp3",
+"d": 6.6,
+"m": [
+[
+3,
+1.18
+],
+[
+17,
+4.4
+]
+]
+},
+"Minh đo được M N dài mười hai mét. Nhân đôi lên, vậy cái ao rộng hai mươi tư mét. Chân không ướt tí nào!": {
+"f": "toan/0727678ff6.mp3",
+"d": 6.15,
+"m": [
+[
+9,
+2.2
+],
+[
+20,
+5.16
+]
+]
+},
+"Giờ thay đường khác. Từ A kẻ tia phân giác, cắt cạnh B C tại D. D có phải trung điểm của B C không, em nhìn thử?": {
+"f": "toan/839448eba8.mp3",
+"d": 7.22,
+"m": [
+[
+4,
+1.65
+],
+[
+16,
+4.5
+]
+]
+},
+"Không phải, D lệch về phía cạnh ngắn hơn. Hai đoạn D B và D C tỉ lệ với đúng hai cạnh A B và A C.": {
+"f": "toan/e801b68874.mp3",
+"d": 6.61,
+"m": [
+[
+9,
+3.14
+]
+]
+},
+"Cách nhớ: đoạn nào thì đi với cạnh nằm cùng phía với nó. D B ở bên trái thì đi với A B, D C ở bên phải thì đi với A C.": {
+"f": "toan/0752884cd9.mp3",
+"d": 7.9,
+"m": [
+[
+13,
+3.68
+]
+]
+},
+"Tính thử nhé. A B dài bốn, A C dài sáu, vậy D B với D C tỉ lệ với bốn và sáu, tức là hai và ba.": {
+"f": "toan/41c48adf60.mp3",
+"d": 7.4,
+"m": [
+[
+3,
+1.2
+]
+]
+},
+"Cả cạnh B C dài năm, gồm hai phần với ba phần. Mỗi phần dài một. Vậy D B dài hai, D C dài ba. Chia theo tỉ lệ, em làm quen tay rồi.": {
+"f": "toan/cb46c87e0d.mp3",
+"d": 8.8,
+"m": [
+[
+12,
+3.05
+],
+[
+16,
+4.38
+],
+[
+25,
+6.62
+]
+]
+},
+"Hỏi nhanh em nhé. M, N là trung điểm hai cạnh, B C dài mười bốn xăng ti mét. M N dài bao nhiêu?": {
+"f": "toan/e7f0157cd7.mp3",
+"d": 6.78,
+"m": [
+[
+4,
+1.58
+],
+[
+19,
+5.7
+]
+]
+},
+"Bảy, chân vẫn khô nguyên! Trung bình thì lấy một nửa.": {
+"f": "toan/837f11c367.mp3",
+"d": 2.83,
+"m": [
+[
+5,
+1.77
+]
+]
+},
+"Bảy thì đúng là nửa cái ao rồi! Trung bình bằng nửa cạnh thứ ba.": {
+"f": "toan/36ebe325b3.mp3",
+"d": 3.64,
+"m": [
+[
+8,
+2.27
+]
+]
+},
+"Nhìn hình xem, M N có dài bằng cả B C không? Em chọn lại nhé.": {
+"f": "toan/2e538355cd.mp3",
+"d": 4.41,
+"m": [
+[
+12,
+3.52
+]
+]
+},
+"Em nhân đôi mất rồi. M N nằm phía trong, phải ngắn hơn. Em chọn lại nhé.": {
+"f": "toan/9950e79872.mp3",
+"d": 4.7,
+"m": [
+[
+5,
+1.52
+],
+[
+13,
+3.94
+]
+]
+},
+"Lần sau có ai đố đo bề ngang con mương, em cứ xin một cuộn dây. Còn bây giờ thì cầm bút lên đã!": {
+"f": "toan/16dfee73b3.mp3",
+"d": 5.62,
+"m": [
+[
+16,
+4.13
+]
+]
+},
+"Chào em! Trong hộp bút của em có cái ê ke nhỏ. Trên bảng, thầy có cái ê ke bằng gỗ to đùng. Trông chúng y như hai anh em.": {
+"f": "toan/7038622e37.mp3",
+"d": 7.57,
+"m": [
+[
+2,
+1.17
+],
+[
+12,
+3.32
+],
+[
+23,
+6.3
+]
+]
+},
+"Ê ke của thầy to hơn hẳn. Vậy các góc của nó có lớn hơn góc ê ke của em không?": {
+"f": "toan/927ea72a61.mp3",
+"d": 4.44,
+"m": [
+[
+7,
+1.85
+]
+]
+},
+"Nhiều bạn cũng nghĩ thế. Mình áp thử hai cái vào nhau xem sao.": {
+"f": "toan/61cbf5fbb5.mp3",
+"d": 3.32,
+"m": [
+[
+5,
+1.48
+]
+]
+},
+"Chắc chưa? Mình áp thử hai cái vào nhau cho rõ.": {
+"f": "toan/79994a9e93.mp3",
+"d": 2.83,
+"m": [
+[
+2,
+1.02
+]
+]
+},
+"Áp góc nhỏ vào góc to: khít hoàn toàn. Ba góc bằng nhau từng đôi một, chỉ có các cạnh là dài ra, và cùng dài ra một số lần như nhau.": {
+"f": "toan/09b69b26f8.mp3",
+"d": 8.46,
+"m": [
+[
+9,
+3.01
+]
+]
+},
+"Hai tam giác như thế gọi là đồng dạng: giống nhau về dáng, có thể khác nhau về cỡ. Góc thì bằng, cạnh thì tỉ lệ.": {
+"f": "toan/dc6044c697.mp3",
+"d": 6.91,
+"m": [
+[
+19,
+5.14
+]
+]
+},
+"Thứ tự các chữ lại là tấm bản đồ, như hồi học tam giác bằng nhau. Chữ thứ nhất đi với chữ thứ nhất, chữ thứ hai đi với chữ thứ hai.": {
+"f": "toan/3293ef7c6b.mp3",
+"d": 7.94,
+"m": [
+[
+16,
+4.57
+]
+]
+},
+"Đem một cạnh của tam giác thứ nhất chia cho cạnh đi với nó, được tỉ số đồng dạng. Sáu chia chín, rút gọn còn hai phần ba.": {
+"f": "toan/08a458c7ed.mp3",
+"d": 7.31,
+"m": [
+[
+19,
+4.75
+]
+]
+},
+"Biết tỉ số rồi thì tính được mọi cạnh. A B dài bốn, thì D E dài bao nhiêu? Em lập tỉ lệ thức thử xem.": {
+"f": "toan/86ce302bfa.mp3",
+"d": 6.1,
+"m": [
+[
+9,
+2.38
+],
+[
+19,
+4.78
+]
+]
+},
+"Bốn phần D E bằng hai phần ba. Nhân chéo, D E dài sáu. Ngắn đi với ngắn, dài đi với dài, đừng ghép chéo nhé.": {
+"f": "toan/5c7011acb4.mp3",
+"d": 6.58,
+"m": [
+[
+8,
+1.9
+],
+[
+14,
+3.86
+]
+]
+},
+"Muốn có hai tam giác đồng dạng thì dễ lắm: kẻ một đường song song với một cạnh. Tam giác nhỏ cắt ra đồng dạng với tam giác to.": {
+"f": "toan/ffa14000f9.mp3",
+"d": 7.14,
+"m": [
+[
+18,
+4.8
+]
+]
+},
+"Nhờ vậy tính được cả đoạn D E. A D dài hai, A B dài sáu, B C dài chín. Tỉ số là một phần ba, nên D E dài ba.": {
+"f": "toan/4c6207c7f6.mp3",
+"d": 7.14,
+"m": [
+[
+8,
+1.91
+],
+[
+20,
+5.35
+]
+]
+},
+"Bây giờ là phần của em. Hai tam giác này đồng dạng, A B dài mười, D E dài năm, E F dài bốn. B C dài mấy?": {
+"f": "toan/bda0021b14.mp3",
+"d": 7.95,
+"m": [
+[
+6,
+1.53
+],
+[
+24,
+7.12
+]
+]
+},
+"Tám, đúng cỡ anh cả! Tam giác đầu dài gấp đôi tam giác sau.": {
+"f": "toan/ac48ce9f46.mp3",
+"d": 3.62,
+"m": [
+[
+5,
+1.77
+]
+]
+},
+"Tám, hai anh em nhận ra nhau rồi! Gấp đôi cạnh này thì gấp đôi cạnh kia.": {
+"f": "toan/dc058f3fc7.mp3",
+"d": 4.4,
+"m": [
+[
+8,
+2.64
+]
+]
+},
+"Tam giác A B C là cái to hơn cơ mà, sao cạnh lại ngắn đi? Em chọn lại nhé.": {
+"f": "toan/5527eb8f92.mp3",
+"d": 5.03,
+"m": [
+[
+16,
+4.14
+]
+]
+},
+"Mười hơn năm là năm, nên em cộng thêm năm à? Mình so gấp mấy lần cơ. Em chọn lại nhé.": {
+"f": "toan/255b51d29a.mp3",
+"d": 5.39,
+"m": [
+[
+11,
+2.79
+],
+[
+17,
+4.58
+]
+]
+},
+"Tấm ảnh thu nhỏ, bản đồ, mô hình tàu thuỷ, tất cả đều là họ hàng đồng dạng cả đấy. Mình đi tìm mấy cạnh còn thiếu nhé!": {
+"f": "toan/3a23e48730.mp3",
+"d": 6.33,
+"m": [
+[
+20,
+4.87
+]
+]
+},
+"Chào em! Nhà Minh vừa đi cắm trại về. Minh muốn may cho con mèo một cái lều tí hon, mặt trước giống hệt cái lều to.": {
+"f": "toan/98239ca821.mp3",
+"d": 7.22,
+"m": [
+[
+2,
+1.03
+],
+[
+9,
+3.03
+]
+]
+},
+"Muốn cho giống hệt, Minh có phải đo đủ cả ba góc, cả ba cạnh của lều to không?": {
+"f": "toan/5daeab39f4.mp3",
+"d": 4.93,
+"m": []
+},
+"Làm thế thì chắc ăn, nhưng con mèo ngủ gật mất. Có cách nhanh hơn đấy.": {
+"f": "toan/c51b13eeee.mp3",
+"d": 4.48,
+"m": [
+[
+11,
+3.46
+]
+]
+},
+"Khôn đấy! Vậy đo mấy cái, và đo cái nào đây?": {
+"f": "toan/b0e156dc9a.mp3",
+"d": 2.75,
+"m": [
+[
+2,
+1.07
+]
+]
+},
+"Hai tam giác bằng nhau có ba cách nhận ra. Đồng dạng cũng có ba cách, gần như y hệt. Chỉ khác là cạnh thì tỉ lệ, chứ không cần bằng.": {
+"f": "toan/a83ba371fb.mp3",
+"d": 7.95,
+"m": [
+[
+10,
+2.73
+],
+[
+20,
+5.82
+]
+]
+},
+"Cách thứ nhất, cạnh cạnh cạnh: ba cạnh của tam giác này tỉ lệ với ba cạnh của tam giác kia.": {
+"f": "toan/05856bfd07.mp3",
+"d": 5.24,
+"m": []
+},
+"Mẹo soát cho nhanh: xếp ba cạnh từ ngắn tới dài, rồi ngắn chia ngắn, vừa chia vừa, dài chia dài. Cả ba thương bằng nhau là được.": {
+"f": "toan/a3cdc952cb.mp3",
+"d": 7.79,
+"m": [
+[
+21,
+6.61
+]
+]
+},
+"Cách thứ hai, cạnh góc cạnh: hai cặp cạnh tỉ lệ, và góc kẹp giữa hai cạnh ấy bằng nhau.": {
+"f": "toan/1f68a01dda.mp3",
+"d": 5.07,
+"m": []
+},
+"Cách thứ ba, nhanh nhất: góc góc. Chỉ cần hai cặp góc bằng nhau, chẳng phải đo cạnh nào. Vì sao hai góc là đủ, em nghĩ thử?": {
+"f": "toan/0ca42877f8.mp3",
+"d": 7.47,
+"m": [
+[
+7,
+2.16
+],
+[
+19,
+5.59
+]
+]
+},
+"Vì ba góc cộng lại luôn bằng một trăm tám mươi độ. Hai góc đã bằng nhau thì góc thứ ba tự khắc bằng.": {
+"f": "toan/d6078f2a02.mp3",
+"d": 5.31,
+"m": [
+[
+12,
+3.0
+]
+]
+},
+"Vậy Minh chỉ cần đo hai góc ở chân lều. Hai tam giác vuông thì còn sướng hơn: có sẵn góc vuông rồi, thêm một góc nhọn nữa là đủ.": {
+"f": "toan/c786c16460.mp3",
+"d": 7.69,
+"m": [
+[
+10,
+2.35
+]
+]
+},
+"Hay gặp nhất là hình chữ X. A B song song với C D nên có góc so le trong, ở giữa lại có góc đối đỉnh. Thế là đủ góc góc.": {
+"f": "toan/5daaaa4489.mp3",
+"d": 8.03,
+"m": [
+[
+7,
+1.83
+],
+[
+27,
+7.01
+]
+]
+},
+"Chốt lại bằng một câu đố. Tam giác của thầy có ba cạnh hai, ba, bốn. Tam giác nào đồng dạng với nó?": {
+"f": "toan/eb1c857c6d.mp3",
+"d": 5.86,
+"m": [
+[
+6,
+1.88
+],
+[
+16,
+4.47
+]
+]
+},
+"Mèo có lều mới rồi! Cạnh nào cũng gấp đúng ba lần.": {
+"f": "toan/fd853da91c.mp3",
+"d": 2.85,
+"m": [
+[
+5,
+1.6
+]
+]
+},
+"Cái lều này mới giống hệt! Cả ba cạnh cùng gấp ba.": {
+"f": "toan/f5ea509781.mp3",
+"d": 2.75,
+"m": [
+[
+6,
+1.5
+]
+]
+},
+"Mỗi cạnh cộng thêm một thì dáng nó đổi mất. Phải nhân cơ. Em chọn lại nhé.": {
+"f": "toan/b0d0821cd2.mp3",
+"d": 3.97,
+"m": [
+[
+10,
+2.38
+]
+]
+},
+"Hai cạnh đầu gấp đôi rồi, còn cạnh cuối thì sao? Em chọn lại nhé.": {
+"f": "toan/357e1f8a15.mp3",
+"d": 4.22,
+"m": [
+[
+11,
+3.43
+]
+]
+},
+"Có ba cách trong túi, gặp hai tam giác nào em cũng soi được. Nhớ ưu tiên tìm góc trước, vì góc góc là đỡ tốn công nhất. Vào việc nào!": {
+"f": "toan/17d5c69b1f.mp3",
+"d": 8.63,
+"m": [
+[
+14,
+3.88
+],
+[
+28,
+7.96
+]
+]
+},
+"Chào em! Nhà Hà mới mua ti vi. Người bán bảo màn hình ấy năm mươi in. Con số năm mươi đo từ chỗ nào tới chỗ nào nhỉ?": {
+"f": "toan/82042eecb7.mp3",
+"d": 6.59,
+"m": [
+[
+8,
+2.24
+],
+[
+17,
+4.32
+]
+]
+},
+"Em đoán xem người ta đo kiểu gì?": {
+"f": "toan/0d708930fb.mp3",
+"d": 1.61,
+"m": []
+},
+"Nghe hợp lý, mà không phải đâu. Người ta kéo thước đo xéo cơ.": {
+"f": "toan/5cba031eb0.mp3",
+"d": 3.52,
+"m": [
+[
+7,
+2.07
+]
+]
+},
+"Em rành ti vi ghê! Người ta kéo thước đo xéo đấy.": {
+"f": "toan/0d39416f53.mp3",
+"d": 2.8,
+"m": [
+[
+5,
+1.57
+]
+]
+},
+"Bề ngang, bề dọc và đường xéo làm thành một tam giác vuông. Biết ngang, biết dọc, liệu có tính ra đường xéo mà khỏi đo không?": {
+"f": "toan/39a7e80899.mp3",
+"d": 7.1,
+"m": [
+[
+13,
+3.36
+]
+]
+},
+"Thử với tam giác vuông có hai cạnh ba và bốn. Dựng một hình vuông lên mỗi cạnh. Hai hình nhỏ có chín ô và mười sáu ô.": {
+"f": "toan/4dc4c45bea.mp3",
+"d": 6.6,
+"m": [
+[
+11,
+2.81
+],
+[
+18,
+4.55
+]
+]
+},
+"Hình vuông to dựng trên cạnh huyền có hai mươi lăm ô. Đúng bằng chín cộng mười sáu! Mà hai mươi lăm là năm nhân năm.": {
+"f": "toan/4109ad310f.mp3",
+"d": 6.14,
+"m": [
+[
+12,
+2.72
+],
+[
+18,
+4.59
+]
+]
+},
+"Tam giác vuông nào cũng thế. Đó là định lí Pi ta go: bình phương cạnh huyền bằng tổng bình phương hai cạnh góc vuông.": {
+"f": "toan/c92d5ee818.mp3",
+"d": 5.95,
+"m": [
+[
+6,
+1.94
+]
+]
+},
+"Tính cạnh huyền: hai cạnh góc vuông là sáu và tám. Ba mươi sáu cộng sáu mươi tư được một trăm. Số nào nhân với chính nó ra một trăm?": {
+"f": "toan/d2563a20a6.mp3",
+"d": 7.78,
+"m": [
+[
+11,
+3.57
+],
+[
+21,
+6.01
+]
+]
+},
+"Là mười! Vậy cạnh huyền dài mười. Chú ý nhé: không phải sáu cộng tám bằng mười bốn đâu, phải bình phương trước đã.": {
+"f": "toan/6be7c93297.mp3",
+"d": 6.85,
+"m": [
+[
+2,
+1.21
+],
+[
+7,
+2.68
+]
+]
+},
+"Tìm cạnh góc vuông thì làm ngược: lấy bình phương cạnh huyền trừ đi. Một trăm sáu mươi chín trừ hai mươi lăm còn một trăm bốn mươi tư.": {
+"f": "toan/6c26c3972b.mp3",
+"d": 6.83,
+"m": [
+[
+14,
+4.05
+]
+]
+},
+"Đi ngược lại cũng đúng. Ba cạnh mà hợp với phép tính ấy, thì tam giác vuông. Thợ xây căng dây ba, bốn, năm để dựng góc tường là vì thế.": {
+"f": "toan/3741cbc988.mp3",
+"d": 8.01,
+"m": [
+[
+5,
+1.47
+],
+[
+17,
+4.76
+]
+]
+},
+"Cho em thử tay. Hai cạnh góc vuông dài chín và mười hai. Cạnh huyền dài bao nhiêu?": {
+"f": "toan/1e620a527a.mp3",
+"d": 4.71,
+"m": [
+[
+4,
+1.43
+],
+[
+13,
+3.73
+]
+]
+},
+"Mười lăm, ông Pi ta go chắc cũng mỉm cười! Bình phương, cộng, rồi tìm ngược lại.": {
+"f": "toan/26d9ed661e.mp3",
+"d": 4.37,
+"m": [
+[
+10,
+2.85
+]
+]
+},
+"Mười lăm là chuẩn! Mười lăm nhân mười lăm ra hai trăm hai mươi lăm.": {
+"f": "toan/c1029866a7.mp3",
+"d": 3.21,
+"m": [
+[
+4,
+1.37
+]
+]
+},
+"Em cộng thẳng hai cạnh rồi. Phải bình phương từng cạnh trước đã. Em chọn lại nhé.": {
+"f": "toan/d3d7e5a7ad.mp3",
+"d": 4.62,
+"m": [
+[
+6,
+1.78
+],
+[
+13,
+3.75
+]
+]
+},
+"Đấy mới là bình phương của cạnh huyền thôi. Số nào nhân với chính nó ra số ấy? Em chọn lại nhé.": {
+"f": "toan/22049aaf1a.mp3",
+"d": 5.44,
+"m": [
+[
+9,
+2.32
+],
+[
+18,
+4.65
+]
+]
+},
+"Từ nay mua ti vi, dựng góc tường, bắc thang, em đều có đồ nghề rồi. Lấy giấy nháp ra, mình tính vài tam giác nhé!": {
+"f": "toan/2aef3d8478.mp3",
+"d": 6.7,
+"m": [
+[
+16,
+4.67
+]
+]
+},
+"Chào em, sắp lên tới đỉnh núi rồi! Minh muốn biết cây bàng ở sân trường cao mấy mét. Minh không trèo, chỉ xin một cái gương nhỏ.": {
+"f": "toan/23141bd378.mp3",
+"d": 7.17,
+"m": [
+[
+8,
+2.44
+],
+[
+19,
+4.92
+]
+]
+},
+"Minh đặt gương nằm trên mặt đất, rồi lùi dần tới lúc thấy ngọn cây trong gương. Em đoán xem, thế đã đủ để tính chưa?": {
+"f": "toan/55264528ab.mp3",
+"d": 6.58,
+"m": [
+[
+17,
+4.34
+]
+]
+},
+"Tự tin quá! Thêm cái thước dây nữa thôi là xong.": {
+"f": "toan/d568b22430.mp3",
+"d": 2.66,
+"m": [
+[
+3,
+1.21
+]
+]
+},
+"Đúng là còn thiếu một thứ: cái thước dây. Có nó là xong.": {
+"f": "toan/579fdf7e1b.mp3",
+"d": 3.19,
+"m": [
+[
+9,
+2.4
+]
+]
+},
+"Ánh sáng từ ngọn cây chạm gương rồi hắt lên mắt Minh. Lúc tới và lúc hắt đi, nó tạo với mặt đất hai góc bằng nhau.": {
+"f": "toan/dd30735271.mp3",
+"d": 6.37,
+"m": [
+[
+12,
+3.36
+]
+]
+},
+"Cây mọc thẳng đứng, Minh đứng thẳng. Vậy ở hai bên có hai tam giác vuông. Chúng có đồng dạng không, theo cách nào?": {
+"f": "toan/ca4f7e966b.mp3",
+"d": 6.31,
+"m": [
+[
+7,
+2.63
+],
+[
+16,
+4.77
+]
+]
+},
+"Có chứ, góc góc! Một cặp góc vuông, một cặp góc nhọn ở chỗ cái gương. Đồng dạng rồi thì các cạnh tỉ lệ.": {
+"f": "toan/d715e331d4.mp3",
+"d": 7.03,
+"m": [
+[
+4,
+1.17
+],
+[
+16,
+5.49
+]
+]
+},
+"Gương cách cây tám mét, cách Minh hai mét, tức là gấp bốn. Mắt Minh cao một mét rưỡi, nhân bốn là sáu. Cây bàng cao sáu mét!": {
+"f": "toan/844feeb9d4.mp3",
+"d": 7.49,
+"m": [
+[
+13,
+3.68
+],
+[
+23,
+6.5
+]
+]
+},
+"Tam giác vuông có sẵn góc vuông rồi, nên chỉ cần thêm một điều trong ba điều này là đồng dạng.": {
+"f": "toan/83c1d2a870.mp3",
+"d": 4.66,
+"m": []
+},
+"Giờ tới một hình rất hay. Tam giác vuông tại A, kẻ đường cao A H. Trong hình có mấy tam giác đồng dạng với nhau, em tìm thử?": {
+"f": "toan/8425480fd2.mp3",
+"d": 7.29,
+"m": [
+[
+6,
+1.73
+],
+[
+16,
+4.77
+]
+]
+},
+"Ba cái, một to hai nhỏ! Tam giác nhỏ bên trái có góc vuông ở H, lại chung góc B với tam giác to, nên đồng dạng theo góc góc.": {
+"f": "toan/303950479a.mp3",
+"d": 7.81,
+"m": [
+[
+6,
+2.03
+]
+]
+},
+"Viết tỉ lệ rồi nhân chéo, được một công thức gọn: A B bình phương bằng B H nhân B C. Có công thức này thì tính B H rất nhanh.": {
+"f": "toan/d75bb86917.mp3",
+"d": 7.95,
+"m": [
+[
+21,
+6.09
+]
+]
+},
+"Chẳng hạn A B dài sáu, B C dài mười hai. Ba mươi sáu bằng B H nhân mười hai, vậy B H dài ba.": {
+"f": "toan/59fe0e4793.mp3",
+"d": 6.74,
+"m": [
+[
+11,
+3.73
+]
+]
+},
+"Câu cuối của núi này, dành cho em. Gương cách cột đèn mười mét, cách em hai mét, mắt em cao một mét rưỡi. Cột đèn cao bao nhiêu?": {
+"f": "toan/f37ca42703.mp3",
+"d": 8.06,
+"m": [
+[
+8,
+2.48
+],
+[
+24,
+7.04
+]
+]
+},
+"Bảy mét rưỡi, soi gương mà ra cả cột đèn! Mười gấp năm lần hai.": {
+"f": "toan/d7d4f5dbd3.mp3",
+"d": 3.81,
+"m": [
+[
+10,
+2.74
+]
+]
+},
+"Bảy mét rưỡi, thấy ngọn đèn trong gương rồi! Lấy một mét rưỡi nhân năm.": {
+"f": "toan/d3223b7a34.mp3",
+"d": 4.54,
+"m": [
+[
+9,
+3.26
+]
+]
+},
+"Em nhân với hai rồi. Mười gấp mấy lần hai cơ? Em chọn lại nhé.": {
+"f": "toan/d804b9e4b1.mp3",
+"d": 3.79,
+"m": [
+[
+5,
+1.51
+],
+[
+11,
+3.02
+]
+]
+},
+"Em nhân thẳng với mười. Phải so mười với hai trước đã. Em chọn lại nhé.": {
+"f": "toan/0931e1ed44.mp3",
+"d": 4.06,
+"m": [
+[
+5,
+1.44
+],
+[
+12,
+3.32
+]
+]
+},
+"Từ một đoạn thẳng ở sân chơi, em đã leo lên tới tam giác đồng dạng. Thầy tự hào về em lắm! Làm nốt mấy câu này rồi mình lên đỉnh nhé.": {
+"f": "toan/9984afaf08.mp3",
+"d": 7.62,
+"m": [
+[
+16,
+4.23
+],
+[
+22,
+5.86
 ]
 ]
 }

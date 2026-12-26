@@ -41,9 +41,14 @@ export function cacBan({ khac = [], ...goc }) {
 }
 
 // Lần gặp thứ mấy thì lấy bản thứ ấy, đáp án đúng cũng dời sang ô khác ("cho", xem dang-cau/chon.js)
+// Số bốc trùng y lần ngay trước (trong lúc app còn mở) thì bốc lại
+const lanTruoc = new Map();
 export function taoCau(khuon, lan = 0, ma = '') {
-  const ban = cacBan(khuon);
-  return { ...lamCau(ban[lan % ban.length]), cho: oDau(ma) + lan };
+  const ban = cacBan(khuon), k = ban[lan % ban.length];
+  let cau = lamCau(k);
+  for (let i = 0; k.tham && i < 20 && JSON.stringify(cau) === lanTruoc.get(ma); i++) cau = lamCau(k);
+  lanTruoc.set(ma, JSON.stringify(cau));
+  return { ...cau, cho: oDau(ma) + lan };
 }
 // Ô của lần gặp đầu: mỗi câu một khác, rải đều các ô
 function oDau(ma) {

@@ -7,7 +7,7 @@ import { CHON, CO, TAM, cacChang, mayTinh, moApp, W } from './dk.mjs';
 import { TRA_LOI } from './tra-loi.mjs';
 import { cacBan } from '../../app/tao-cau.js';
 const [rong, cao] = CO, cau = process.argv.includes('--cau'), app = await moApp(), c = await mayTinh();
-const viec = CHON.flatMap((x) => { const [ma, y] = x.split('/'); return cacChang([ma])[0].y.filter((k) => !y || k.id === y).map((k) => [ma, k]); });
+const viec = CHON.flatMap((x) => { const [ma, y] = x.split('/'); return cacChang([ma], true)[0].y.filter((k) => !y || k.id === y).map((k) => [ma, k]); });
 if (!viec.length) { console.log('Ghi mã chặng, ví dụ: node cong-cu/thu/chup.mjs ps7'); process.exit(1); }
 
 async function giang(m, ma, y) {
@@ -25,7 +25,7 @@ async function giang(m, ma, y) {
 async function hoi(m, ma, y) {
   const anh = []; await m.js(TRA_LOI);
   for (const [q, so] of y.cau.flatMap((x) => cacBan(x).map((_, i) => [x, i]))) {
-    await m.js(`const nd=await T.H.taiChang('${ma}'), y=nd.y.find(k=>k.id==='${y.id}'), het=y.cau; y.cau=[(await import('/app/tao-cau.js')).cacBan(het.find(c=>c.id==='${q.id}'))[${so}]]; T.K.kho().cau={}; T.K.kho().y={}; window.dang?.dung(); window.dang=await (await import('/app/man-hinh/luot-hoc.js')).manHoc(document.getElementById('man'),{loai:'y',idChang:'${ma}',idY:'${y.id}'}); y.cau=het; T.nut('Bỏ qua');`);
+    await m.js(`const nd=await T.H.taiChang('${ma}'), y=nd.y.find(k=>k.id==='${y.id}'), het=y.cau; y.cau=[(await import('/app/tao-cau.js')).cacBan(het.find(c=>c.id==='${q.id}'))[${so}]]; T.K.kho().cau={}; T.K.kho().y={}; window.dang?.dung(); window.dang=await (await import('/app/man-hinh/luot-hoc.js')).manHoc(document.getElementById('man'),{loai:'y',idChang:'${ma}',idY:'${y.id}'}); y.cau=het; if(y.giang) T.nut('Bỏ qua');`);
     anh.push(await m.chup()); await m.js(`T.tra(true);T.kt()`); await W(900); anh.push(await m.chup());
   }
   return anh;
@@ -34,7 +34,7 @@ await Promise.all([0, 1, 2].slice(0, viec.length).map(async (k) => {
   const m = await c.may('m' + k, rong, cao, app.url); await m.mo(); await m.kho({ tieng: false, tocDo: 30 }); await m.mo();
   while (viec.length) {
     const [ma, y] = viec.shift(); await m.js(`location.hash='#/'`); await W(300);
-    const anh = await (cau ? hoi : giang)(m, ma, y), cot = rong > cao ? 3 : 5, w = 1560, moi = Math.floor(w / cot) - 4, f = `${ma}${y.id}${cau ? '-cau' : ''}-${rong}.png`;
+    const anh = await (cau || !y.giang ? hoi : giang)(m, ma, y), cot = rong > cao ? 3 : 5, w = 1560, moi = Math.floor(w / cot) - 4, f = `${ma}${y.id}${cau || !y.giang ? '-cau' : ''}-${rong}.png`;
     const g = await c.may('ghép', w, Math.ceil(anh.length / cot) * (Math.round((moi * cao) / rong) + 6), 'about:blank'); await g.G('Page.navigate', { url: 'about:blank' }); await W(150);
     await g.js(`document.body.style.margin=0;document.body.innerHTML=${JSON.stringify(anh.map((a) => `<img style="width:${moi}px;margin:2px;vertical-align:top" src="data:image/png;base64,${a}">`).join(''))}`); await W(500); await g.chup(f); console.log(join(TAM, f));
   }

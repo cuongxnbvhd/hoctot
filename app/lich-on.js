@@ -22,6 +22,15 @@ export function ghiCau(ma, dungNgay) {
   luu();
 }
 
+// Đếm giờ học thật: bỏ qua lúc tắt màn hình hoặc để máy đó quá 90 giây. dangNghe: đang nghe giảng thì không cần chạm vẫn tính
+export function demGio(dangNghe = () => false) {
+  let cuoi = Date.now();
+  const cham = () => { cuoi = Date.now(); };
+  addEventListener('pointerdown', cham, true); addEventListener('keydown', cham, true);
+  const dongHo = setInterval(() => { if (!document.hidden && (dangNghe() || Date.now() - cuoi < 90000)) { homNay().giay += 5; luu(); } }, 5000);
+  return { cham, dung() { clearInterval(dongHo); removeEventListener('pointerdown', cham, true); removeEventListener('keydown', cham, true); } };
+}
+
 export const denHan = () => Object.entries(kho().cau).filter(([, c]) => c.den <= ngayISO()).sort((a, b) => a[1].h - b[1].h).map(([ma]) => ma);
 
 // Chuỗi ngày học: được nghỉ 1 ngày xen giữa mà không mất chuỗi

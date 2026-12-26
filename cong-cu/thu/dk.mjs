@@ -18,9 +18,9 @@ export const congTrong = () => new Promise((r) => { const s = createServer().lis
 export const CO = (process.argv.find((a) => a.startsWith('--co=')) || '--co=1024x768').slice(5).split('x').map(Number);
 export const CHON = process.argv.slice(2).filter((a) => !a.startsWith('--'));
 export const docJSON = (f) => JSON.parse(readFileSync(join(GOC, 'noi-dung', f), 'utf8'));
-// Mọi chặng của mọi môn, mọi mạch; có ghi mã chặng thì chỉ lấy các chặng đó
-export function cacChang(chi = CHON) {
-  const ds = docJSON('mon.json').flatMap((mon) => docJSON(`${mon.thu_muc}/muc-luc.json`).mach.flatMap((m) => m.chang.map((c) => ({ mon, ...docJSON(`${mon.thu_muc}/${c.file}`) }))));
+// Mọi chặng của mọi môn, mọi mạch; có ghi mã chặng thì chỉ lấy các chặng đó. caThi: kể cả các bài thi cuối mạch (có câu hỏi, không có phần giảng)
+export function cacChang(chi = CHON, caThi = false) {
+  const ds = docJSON('mon.json').flatMap((mon) => docJSON(`${mon.thu_muc}/muc-luc.json`).mach.flatMap((m) => [...m.chang, ...(caThi && m.thi ? [m.thi] : [])].map((c) => ({ mon, ...docJSON(`${mon.thu_muc}/${c.file}`) }))));
   const la = chi.filter((x) => !ds.some((c) => c.id === x));
   if (la.length) { console.log('Không có chặng: ' + la.join(', ')); process.exit(1); }
   return chi.length ? ds.filter((c) => chi.includes(c.id)) : ds;

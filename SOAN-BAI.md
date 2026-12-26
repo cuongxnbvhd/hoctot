@@ -8,7 +8,7 @@ Mẫu để bắt chước: `noi-dung/toan/lop-6/ps1.json` ý a (bài mở đầ
 
 - Tra từng bài trên vietjack.com hoặc loigiaihay.com (bộ Kết nối tri thức) để biết sách dạy tới đâu, gọi tên thế nào. Chỉ lấy thứ tự và từ ngữ chung, không chép lời văn hay bài tập của họ.
 - Chỉ giữ thứ cần cho đích của mạch, bỏ phần rườm rà.
-- Lớp 6 đến 8 là để lấy lại gốc: phần lớn dễ hiểu, dễ làm, em thấy mình làm được. Không đề thi, không đồng hồ, không câu đúng/sai bốn ý. Những thứ đó để dành cho lớp 9.
+- Lớp 6 đến 8 là để lấy lại gốc: phần lớn dễ hiểu, dễ làm, em thấy mình làm được. Không đồng hồ, không câu đúng/sai bốn ý, không bám đề vào 10: những thứ đó để dành cho lớp 9. Cuối mỗi mạch có một bài thi tổng hợp, soạn theo mục 8.
 - Mỗi chặng 2 đến 3 ý. Mỗi ý học chừng 10 đến 15 phút: một bài giảng 10 đến 14 nhịp, 2 đến 3 điều ghi nhớ, 7 đến 9 câu hỏi.
 - Trong bài dùng tên chung như Minh, Nam, Hà.
 
@@ -162,7 +162,7 @@ Làm sai một lần thì gợi ý kế tiếp tự hiện. Kiểm tra nhanh và
 ### Đổi số: `tham` và `voi`
 
 - `"a": "1..5"` là một số từ 1 đến 5, `"b": "3|5|7"` là một trong ba số, `"c": "8-b"` tính từ số đã có ở trên. Trong mọi trường khác viết `{a}`, tính luôn được: `{a*b}`, `{-a}`.
-- `"voi": ["a < b", "ucln(a;b) = 1"]` là điều kiện. Điều kiện quá chặt thì app phải bốc số rất nhiều lần, quá 2000 lần là báo lỗi giữa bài. Chọn khoảng số sao cho vài lần bốc là trúng, và có từ 8 đề khác nhau trở lên.
+- `"voi": ["a < b", "ucln(a;b) = 1"]` là điều kiện. Điều kiện quá chặt thì app phải bốc số rất nhiều lần, quá 2000 lần là báo lỗi giữa bài. Chọn khoảng số sao cho vài lần bốc là trúng, và có từ 8 đề khác nhau trở lên. Công thức dài thì thử với số lớn nhất: số hai chữ số từng làm một câu tràn khung mà lượt thử đầu bốc số nhỏ nên không thấy. Chạy `cau-hoi.mjs` vài lần cho chắc.
 
 ### Câu thay: `khac`
 
@@ -176,7 +176,33 @@ Làm sai một lần thì gợi ý kế tiếp tự hiện. Kiểm tra nhanh và
 - Kiểm tra nhanh: 2 dễ, 2 vừa, 1 nâng cao. Thử thách: 3 dễ, 3 vừa, 2 nâng cao, rải đều các ý trong chặng.
 - Lượt nào cũng xếp từ dễ đến khó. Mỗi lần gặp lại, đáp án đúng dời sang ô kế tiếp.
 
-## 8. Máy soát được gì
+## 8. Bài thi cuối núi
+
+Mỗi mạch có đúng một bài thi, nằm trên đỉnh núi, mở khi mọi chặng đã có ít nhất 1 sao. 20 câu, mỗi câu 0,5 điểm: **6 dễ, 10 vừa, 4 nâng cao**. Em chưa làm được câu nâng cao thì vẫn được 8, câu nâng cao là để lấy điểm 9, 10. Mẫu: `noi-dung/toan/thi/thi-pt.json`.
+
+Soạn sau khi cả mạch đã xong. Không soạn lại 20 câu: phần lớn câu app lấy từ các chặng, mình chỉ viết **khung đề** và các **câu tổng hợp**.
+
+```json
+{ "id": "thi-pt", "ten": "Bài thi Số nguyên đến Phương trình",
+  "de": [ { "tu": ["pt1"], "cau": [1, 0, 0] }, { "tu": ["pt7"], "cau": [1, 2, 1] }, { "tu": ["thi-pt"], "cau": [0, 0, 2] } ],
+  "y": [ { "id": "a", "ten": "Tổng hợp số âm và tìm x", "ghi_nho": [], "cau": [] } ] }
+```
+
+Để file trong `toan/thi/`, khai ở mạch trong `muc-luc.json`, ngay sau `dich`: `"thi": { "id": "thi-pt", "file": "thi/thi-pt.json" }`. Mã `id` không trùng mã chặng nào.
+
+**Khung đề `de`**: mỗi hàng lấy `cau` (số câu dễ, vừa, nâng cao) từ các chặng ghi trong `tu`. Muốn lấy riêng một ý thì ghi `"pt7/b"`. Ghi nhiều chặng thì lấy chung.
+
+- Chặng nào cũng có ít nhất một câu. Chặng trọng tâm, sát đích của mạch, thì nhiều câu hơn: mạch 2 cho pt7 bốn câu, pt8 ba câu, pt1 một câu.
+- 4 câu nâng cao: hai câu lấy của các chặng cuối, hai câu lấy của phần tổng hợp.
+- Mỗi hàng lấy `n` câu ở mức nào thì nguồn phải có ít nhất `2n` câu mức ấy, để thi lại còn câu khác mà đổi.
+
+**Câu tổng hợp `y`**: 8 đến 10 câu, đều `"muc": 3`, chia hai ý, mỗi ý có `ghi_nho` như một ý thường. Đây là câu chỉ gặp trong bài thi, mỗi câu phải ghép **từ hai bài trở lên** của mạch (rút gọn rồi mới thay số; giải phương trình rồi tính diện tích). Vẫn chỉ dùng điều đã giảng trong mạch. Viết như câu thường ở mục 7: có `tham` hoặc `khac`, có `goi_y` (câu sai vào lịch ôn, lúc ôn em được xem gợi ý), có `giai`. Đáp số là phân số thì chọn số sao cho lời giải dừng ở phân số đã tối giản.
+
+App tự làm phần còn lại, không phải soạn: bốc câu theo khung, ưu tiên câu em ít gặp; thi lại thì đổi thứ tự, đổi câu, đổi số, dời đáp án; câu 1 đến 20 đi từ dễ đến khó; chấm điểm, xếp loại (từ 5 Đạt, 6,5 Khá, 8 Giỏi), giữ điểm cao nhất, đưa câu sai vào lịch ôn. Bài thi không có tiếng, không phải tạo tiếng.
+
+Soát và thử như một chặng: `kiem-tra.js thi-pt`, `chay.mjs thi-pt`, `chup.mjs thi-pt`, thêm `thu/thi.mjs` để thử ra đề và chấm điểm.
+
+## 9. Máy soát được gì
 
 `node cong-cu/kiem-tra.js pt1` in ba danh sách: chỗ sai phải sửa, chỗ chưa theo chuẩn soạn bài, và chỗ máy không soát được.
 
@@ -195,7 +221,7 @@ Với `tim-loi`, các dòng phải là một chuỗi biểu thức bằng nhau h
 
 **Máy không biết**: phương trình có dịch đúng lời văn không; thứ tự các bước `sap-xep` có hợp lý không; lời trong gợi ý và lời giải có đúng không; câu hỏi có nằm trong bài giảng không; phương trình bậc hai, hệ phương trình, bất phương trình, hàm số hai chữ.
 
-## 9. Tự rà trước khi báo xong
+## 10. Tự rà trước khi báo xong
 
 Đây là những lỗi đã thật sự gặp ở hai mạch đầu, phải quay lại sửa. Đọc từng dòng, đối chiếu với bài vừa viết.
 
@@ -206,5 +232,6 @@ Với `tim-loi`, các dòng phải là một chuỗi biểu thức bằng nhau h
 - [ ] Đáp án nhiễu có cái nào vô tình cũng đúng, hoặc chẳng ai nghĩ nhầm như thế không?
 - [ ] Đọc lướt mọi câu mở đầu, câu mời làm bài, câu khen trong cả mạch: có lặp nhau, có lặp mạch trước không?
 - [ ] Bài lời văn: số có hợp đời thật không, đơn vị có đủ không?
+- [ ] Bài thi: tự làm trọn một đề trên app như em học sinh, có câu nào vượt bài giảng, có hết trong khoảng 25 phút không?
 - [ ] Danh sách "chưa theo chuẩn soạn bài" của `kiem-tra.js` đã hết chưa?
 - [ ] Đã mở ảnh chụp ra xem bằng mắt cả bảng lẫn câu hỏi chưa?

@@ -1,5 +1,6 @@
 // Danh sách dạng câu hỏi. Muốn thêm dạng mới: viết một file cùng kiểu rồi khai báo ở đây.
 // Mỗi dạng trả về: san() đủ để chấm chưa | cham() -> {dung, nhac, vi} | thuLai() | hien() hiện đáp án
+// lay(): bài em đang làm dở và chỗ của từng ô, đưa lại cho ve(khung, cau, doi, nho) thì dựng đúng như cũ (bài thi cần để quay lại câu trước)
 import chon from './chon.js';
 import dien from './dien.js';
 import sapXep from './sap-xep.js';

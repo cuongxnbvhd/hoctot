@@ -2,7 +2,7 @@
 import { h, hinh } from '../dom.js';
 import { saoLa } from '../nhan-vat.js';
 import { xemKho } from '../kho.js';
-import { taiChang, timChang } from '../hoc-lieu.js';
+import { mach, taiChang, timChang } from '../hoc-lieu.js';
 import { cachDay, dangNhap, dangXuat, layVe, quenMatKhau, taiKhoan } from '../dong-bo.js';
 
 const KHOA = 'hoctot.con';      // bản lấy về gần nhất, để mở là thấy ngay kể cả khi mất mạng
@@ -49,6 +49,7 @@ async function dangHoc(c) {
   const [, , loai, id, y] = (c.dang || '').split('/');
   if (!/^#\/hoc\//.test(c.dang || '') || Date.now() - new Date(c.luc) > 180000) return '';
   if (loai === 'on') return 'các câu ôn lại';
+  if (loai === 'thi') return `Bài thi, ${(mach.find((m) => m.id === id) || { ten: '' }).ten}`;
   if (!timChang(id)) return '';
   const nd = await taiChang(id), k = nd.y.find((x) => x.id === y);
   return loai === 'y' && k ? k.ten : `${loai === 'thu-thach' ? 'Thử thách' : 'Kiểm tra nhanh'}, ${nd.ten}`;

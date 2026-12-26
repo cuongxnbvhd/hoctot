@@ -1,0 +1,151 @@
+{
+  "id": "thi-pt",
+  "ten": "Bài thi Số nguyên đến Phương trình",
+  "de": [
+    { "tu": ["pt1"], "cau": [1, 0, 0] },
+    { "tu": ["pt2"], "cau": [1, 1, 0] },
+    { "tu": ["pt3"], "cau": [1, 1, 0] },
+    { "tu": ["pt4"], "cau": [1, 1, 0] },
+    { "tu": ["pt5"], "cau": [1, 1, 0] },
+    { "tu": ["pt6"], "cau": [0, 2, 0] },
+    { "tu": ["pt7"], "cau": [1, 2, 1] },
+    { "tu": ["pt8"], "cau": [0, 2, 1] },
+    { "tu": ["thi-pt"], "cau": [0, 0, 2] }
+  ],
+  "y": [
+    {
+      "id": "a",
+      "ten": "Tổng hợp số âm và tìm x",
+      "ghi_nho": [
+        "Bỏ ngoặc trước, **xem kỹ dấu đứng trước ngoặc**, rồi gom x về một vế, số về một vế.",
+        "Thay số âm vào chỗ có chữ thì **luôn viết số âm trong ngoặc**."
+      ],
+      "cau": [
+        {
+          "id": "a1", "dang": "dien", "muc": 3,
+          "tham": { "a": "2..5", "k": "2..6", "b": "3..15", "c": "b-a*k", "d": "2..6" },
+          "voi": ["c != 0"],
+          "de": "Biết $~{a}x + {b} = {c}$. Tính giá trị của $x^2 - {d}x$ với số $x$ vừa tìm được.",
+          "pt": "{a}x + {b} = {c}", "hoi": "x^2-{d}x", "dap": "{k*k+d*k}",
+          "goi_y": ["Tìm $x$ trước đã: chuyển {b} sang vế phải.", "Số $x$ là số âm, nhớ viết trong ngoặc khi thay vào. Trừ một số âm thì thành cộng."],
+          "giai": ["$~{a}x = {c} - {b}$, nên $~x = -{k}$", "Thay vào: $(-{k})^2 - {d} * (-{k}) = {k*k} + {d*k} = {k*k+d*k}$"]
+        },
+        {
+          "id": "a2", "dang": "dien", "muc": 3,
+          "tham": { "n": "3..30" },
+          "de": "Ba số nguyên liên tiếp có tổng bằng $-{3*n}$. Số bé nhất trong ba số là số nào?",
+          "pt": "x + (x + 1) + (x + 2) = -{3*n}", "dap": "-{n+1}",
+          "goi_y": ["Gọi số bé nhất là $x$. Hai số đứng sau nó viết thế nào?", "Gom lại: $~3x + 3 = -{3*n}$"],
+          "giai": ["$~x + (x + 1) + (x + 2) = -{3*n}$", "$~3x + 3 = -{3*n}$", "$~3x = -{3*n+3}$, nên $~x = -{n+1}$"]
+        },
+        {
+          "id": "a3", "dang": "tim-loi", "muc": 3, "de": "Tìm dòng sai",
+          "dong": ["$~5 - 2(x - 3) = 3x - 4$", "$~5 - 2x + 6 = 3x - 4$", "$~11 - 2x = 3x - 4$", "$~-2x - 3x = -4 + 11$", "$~x = -7/5$"], "sai": 3,
+          "sua": "$~-2x - 3x = -4 - 11$, giải ra $~x = 3$",
+          "goi_y": ["So từng dòng với dòng ngay trước. Số nào vừa sang vế khác? Dấu của nó đã đổi chưa?"],
+          "giai": ["Chuyển 11 sang vế phải thì thành $-11$: $~-2x - 3x = -4 - 11$", "$~-5x = -15$, nên $~x = 3$"],
+          "khac": [
+            {
+              "dong": ["$~4 - 3(x - 2) = x + 2$", "$~4 - 3x - 6 = x + 2$", "$~-3x - 2 = x + 2$", "$~-4x = 4$", "$~x = -1$"], "sai": 1,
+              "sua": "$~4 - 3x + 6 = x + 2$, giải ra $~x = 2$",
+              "goi_y": ["Nhân $-3$ vào từng số trong ngoặc. $-3$ nhân $-2$ ra số âm hay số dương?"],
+              "giai": ["$-3(x - 2) = -3x + 6$", "$~4 - 3x + 6 = x + 2$", "$~-4x = -8$, nên $~x = 2$"]
+            },
+            {
+              "dong": ["$~(x + 1)/2 - (x - 2)/3 = 2$", "$~3(x + 1) - 2(x - 2) = 12$", "$~3x + 3 - 2x - 4 = 12$", "$~x - 1 = 12$", "$~x = 13$"], "sai": 2,
+              "sua": "$~3x + 3 - 2x + 4 = 12$, giải ra $~x = 5$",
+              "goi_y": ["Trước ngoặc thứ hai là $-2$. Nhân vào từng số trong ngoặc thì dấu thế nào?"],
+              "giai": ["$-2(x - 2) = -2x + 4$", "$~3x + 3 - 2x + 4 = 12$", "$~x + 7 = 12$, nên $~x = 5$"]
+            }
+          ]
+        },
+        {
+          "id": "a4", "dang": "dien", "muc": 3,
+          "tham": { "a": "5..8", "c": "2..3", "b": "1..5", "d": "1..5", "k": "-5..5", "e": "a*b+c*d-(a-c)*k" },
+          "voi": ["k != 0", "e > 0"],
+          "de": "Tìm $x$ biết $~{a}(x - {b}) - {c}(x + {d}) = -{e}$",
+          "dap": "{k}",
+          "goi_y": ["Nhân vào từng ngoặc. Trước ngoặc thứ hai là dấu trừ, nhớ đổi dấu cả hai số.", "Gom lại: $~{a-c}x - {a*b+c*d} = -{e}$"],
+          "giai": ["$~{a}x - {a*b} - {c}x - {c*d} = -{e}$", "$~{a-c}x - {a*b+c*d} = -{e}$", "$~{a-c}x = {(a-c)*k}$, nên $~x = {k}$"]
+        },
+        {
+          "id": "a5", "dang": "dien", "muc": 3,
+          "tham": { "b": "2|3", "h": "3..6", "a": "2..5", "c": "b*h-a" },
+          "voi": ["c > 0", "b*h < 14"],
+          "de": "Một sáng mùa đông trên núi, lúc 6 giờ là $-{a}$ độ C. Sau đó cứ mỗi giờ ấm thêm {b} độ. Đến mấy giờ thì được {c} độ C?",
+          "pt": "-{a} + {b}x = {c}", "hoi": "6+x", "dap": "{6+h}", "don_vi": "giờ",
+          "goi_y": ["Gọi số giờ trôi qua là $x$. Lúc ấy nhiệt độ là $-{a} + {b}x$.", "Tìm được $x$ rồi thì tính từ 6 giờ sáng."],
+          "giai": ["$~-{a} + {b}x = {c}$", "$~{b}x = {c+a}$, nên $~x = {h}$", "Lúc ấy là: $6 + {h} = {6+h}$ (giờ)"]
+        }
+      ]
+    },
+    {
+      "id": "b",
+      "ten": "Tổng hợp giải toán bằng phương trình",
+      "ghi_nho": [
+        "Gọi thứ chưa biết là **x**, viết mọi thứ khác theo x, rồi tìm hai thứ **bằng nhau** để lập phương trình.",
+        "Giải xong đọc lại câu hỏi: đề hỏi **x** hay hỏi thứ khác?"
+      ],
+      "cau": [
+        {
+          "id": "b1", "dang": "dien", "muc": 3,
+          "tham": { "n": "20|25|30", "p": "5|10", "q": "2|3", "d": "12..26", "S": "p*d-q*(n-d)" },
+          "voi": ["d < n - 1"],
+          "de": "Cuộc thi có {n} câu. Mỗi câu đúng được {p} điểm, mỗi câu sai bị trừ {q} điểm. Hà làm hết các câu và được {S} điểm. Hà làm đúng mấy câu?",
+          "pt": "{p}x - {q}*({n} - x) = {S}", "dap": "{d}", "don_vi": "câu",
+          "goi_y": ["Gọi số câu đúng là $x$ thì số câu sai là ${n} - x$.", "Điểm được cộng, bớt đi điểm bị trừ: $~{p}x - {q}({n} - x) = {S}$"],
+          "giai": ["$~{p}x - {q}({n} - x) = {S}$", "$~{p}x - {q*n} + {q}x = {S}$", "$~{p+q}x = {S+q*n}$, nên $~x = {d}$"]
+        },
+        {
+          "id": "b2", "dang": "dien", "muc": 3,
+          "tham": { "w": "5..20", "d": "2..10" },
+          "de": "Mảnh vườn hình chữ nhật có chu vi {4*w+2*d} m, chiều dài hơn chiều rộng {d} m. Diện tích mảnh vườn là bao nhiêu mét vuông?",
+          "pt": "2*(x + x + {d}) = {4*w+2*d}", "hoi": "x*(x+{d})", "dap": "{w*(w+d)}", "don_vi": "mét vuông",
+          "goi_y": ["Gọi chiều rộng là $x$ thì chiều dài là $x + {d}$. Chu vi bằng hai lần tổng hai cạnh.", "Tìm được chiều rộng thì tính tiếp chiều dài, rồi mới tính diện tích."],
+          "giai": ["$~2(x + x + {d}) = {4*w+2*d}$", "$~2x + {d} = {2*w+d}$, nên $~x = {w}$", "Diện tích: ${w} * ({w} + {d}) = {w*(w+d)}$ (mét vuông)"]
+        },
+        {
+          "id": "b3", "dang": "dien", "muc": 3,
+          "tham": { "v": "30|35|40", "u": "50|60", "t": "2..4", "S": "v*(t+1)+u*t" },
+          "de": "Hai tỉnh cách nhau {S} km. Xe máy đi trước từ tỉnh này, mỗi giờ {v} km. Một giờ sau, ô tô đi từ tỉnh kia về phía xe máy, mỗi giờ {u} km. Ô tô đi mấy giờ thì gặp xe máy?",
+          "pt": "{v}*(x + 1) + {u}x = {S}", "dap": "{t}", "don_vi": "giờ",
+          "goi_y": ["Ô tô đi $x$ giờ thì xe máy đã đi $x + 1$ giờ.", "Đi về phía nhau, lúc gặp thì hai quãng đường cộng lại bằng {S} km."],
+          "giai": ["$~{v}(x + 1) + {u}x = {S}$", "$~{v+u}x + {v} = {S}$", "$~{v+u}x = {S-v}$, nên $~x = {t}$"]
+        },
+        {
+          "id": "b4", "dang": "dien", "muc": 3,
+          "tham": { "p": "2..5", "e": "2..5", "q": "p+e", "t": "4..12", "B": "10..30", "A": "B+e*t" },
+          "de": "Lợn tiết kiệm của Nam có {A} nghìn, của Hà có {B} nghìn. Mỗi ngày Nam bỏ thêm {p} nghìn, Hà bỏ thêm {q} nghìn. Sau mấy ngày thì hai bạn có số tiền bằng nhau?",
+          "pt": "{A} + {p}x = {B} + {q}x", "dap": "{t}", "don_vi": "ngày",
+          "goi_y": ["Sau $x$ ngày, Nam có ${A} + {p}x$ nghìn. Còn Hà có bao nhiêu?", "Hai số tiền bằng nhau. Chuyển $x$ về một vế, số về một vế."],
+          "giai": ["$~{A} + {p}x = {B} + {q}x$", "$~{A} - {B} = {q}x - {p}x$", "$~{e*t} = {e}x$, nên $~x = {t}$"]
+        },
+        {
+          "id": "b5", "dang": "chon", "muc": 3,
+          "de": "Đi taxi, ki-lô-mét đầu giá 12 nghìn, từ ki-lô-mét thứ hai mỗi ki-lô-mét 15 nghìn. Bác An đi $x$ ki-lô-mét hết 72 nghìn. Phương trình nào đúng?",
+          "nghiem": "5", "dung": "$~12 + 15(x - 1) = 72$",
+          "nhieu": [
+            { "c": "$~12 + 15x = 72$", "vi": "Ki-lô-mét đầu đã tính 12 nghìn rồi. Chỉ còn $x - 1$ ki-lô-mét tính giá 15 nghìn." },
+            { "c": "$~12x + 15(x - 1) = 72$", "vi": "Giá 12 nghìn chỉ trả một lần, cho ki-lô-mét đầu." },
+            { "c": "$~(12 + 15)x = 72$", "vi": "Mỗi ki-lô-mét chỉ tính một giá, không tính cả hai giá cùng lúc." }
+          ],
+          "goi_y": ["Đi $x$ ki-lô-mét thì có mấy ki-lô-mét tính giá 15 nghìn?", "Thử với 2 ki-lô-mét: phải trả $12 + 15$ nghìn. Phương trình nào cho ra đúng như vậy?"],
+          "giai": ["Ki-lô-mét đầu: 12 nghìn. Còn $x - 1$ ki-lô-mét, mỗi ki-lô-mét 15 nghìn.", "$~12 + 15(x - 1) = 72$, giải ra $~x = 5$"],
+          "khac": [
+            {
+              "de": "Thuê xe đạp, giờ đầu giá 20 nghìn, từ giờ thứ hai mỗi giờ 12 nghìn. Nam thuê $x$ giờ hết 68 nghìn. Phương trình nào đúng?",
+              "nghiem": "5", "dung": "$~20 + 12(x - 1) = 68$",
+              "nhieu": [
+                { "c": "$~20 + 12x = 68$", "vi": "Giờ đầu đã tính 20 nghìn rồi. Chỉ còn $x - 1$ giờ tính giá 12 nghìn." },
+                { "c": "$~20x + 12(x - 1) = 68$", "vi": "Giá 20 nghìn chỉ trả một lần, cho giờ đầu." },
+                { "c": "$~(20 + 12)x = 68$", "vi": "Mỗi giờ chỉ tính một giá, không tính cả hai giá cùng lúc." }
+              ],
+              "goi_y": ["Thuê $x$ giờ thì có mấy giờ tính giá 12 nghìn?", "Thử với 2 giờ: phải trả $20 + 12$ nghìn. Phương trình nào cho ra đúng như vậy?"],
+              "giai": ["Giờ đầu: 20 nghìn. Còn $x - 1$ giờ, mỗi giờ 12 nghìn.", "$~20 + 12(x - 1) = 68$, giải ra $~x = 5$"]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

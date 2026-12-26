@@ -7,10 +7,10 @@ const docSo = (s) => { const [a, b = ''] = s.replace('−', '-').split(','); ret
 const hopLe = (s) => /^−?\d+(,\d+)?$/.test(s);
 
 export default {
-  ve(khung, cau, doi) {
+  ve(khung, cau, doi, nho) {
     const laPS = cau.kieu === 'phan-so';
     const dap = tinh(cau.dap);
-    const o = laPS ? ['', ''] : [''];
+    const o = nho ? nho.slice() : laPS ? ['', ''] : [''];
     let dang = 0, khoa = false;
     const hop = o.map((_, i) => h('button.o-so', { type: 'button', 'aria-label': laPS ? (i ? 'Mẫu số' : 'Tử số') : 'Đáp số', onclick: () => { dang = i; ve(); } }));
     const ve = () => { hop.forEach((e, i) => { e.textContent = o[i]; e.classList.toggle('dang', i === dang && !khoa); }); };
@@ -44,6 +44,7 @@ export default {
     ve();
     return {
       san: () => o.every(hopLe),
+      lay: () => o.slice(),
       cham() {
         const g = o.map(docSo);
         if (laPS && g[1].t === 0n) return { dung: false, nhac: 'Mẫu số phải khác 0. Em sửa lại nhé.' };

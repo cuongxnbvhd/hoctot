@@ -1,0 +1,180 @@
+{
+  "id": "thi-ps",
+  "ten": "Bài thi Phân số đến Phân thức",
+  "de": [
+    { "tu": ["ps1"], "cau": [1, 1, 0] },
+    { "tu": ["ps2"], "cau": [1, 0, 0] },
+    { "tu": ["ps3"], "cau": [1, 1, 0] },
+    { "tu": ["ps4"], "cau": [1, 1, 0] },
+    { "tu": ["ps5"], "cau": [1, 1, 0] },
+    { "tu": ["ps6"], "cau": [1, 1, 0] },
+    { "tu": ["ps7"], "cau": [0, 2, 0] },
+    { "tu": ["ps8"], "cau": [0, 2, 0] },
+    { "tu": ["ps9"], "cau": [0, 1, 0] },
+    { "tu": ["ps6", "ps7"], "cau": [0, 0, 1] },
+    { "tu": ["ps8", "ps9"], "cau": [0, 0, 1] },
+    { "tu": ["thi-ps"], "cau": [0, 0, 2] }
+  ],
+  "y": [
+    {
+      "id": "a",
+      "ten": "Tổng hợp về phân số",
+      "ghi_nho": [
+        "Bài nhiều phép tính: **ngoặc, luỹ thừa, nhân chia, cộng trừ**. Làm từng bước, rút gọn ngay khi rút được.",
+        "Bài lời văn: coi cả phần đang nói tới là **1**, rồi hỏi đã dùng mấy phần, còn lại mấy phần."
+      ],
+      "cau": [
+        {
+          "id": "a1", "dang": "dien", "muc": 3, "kieu": "phan-so",
+          "tham": { "b": "2|3|4", "d": "3|4|5", "a": "1..3", "c": "1..4", "M": "b*d", "h": "a*d-c*b", "e": "5|7|11" },
+          "voi": ["a < b", "c < d", "ucln(b;d) = 1", "ucln(a;b) = 1", "ucln(c;d) = 1", "h < 3", "h > -3", "ucln(e;M) = 1"],
+          "de": "Tính: $({a}/{b} - {c}/{d})^2 : (-{e}/{M})$",
+          "dap": "-{h*h}/{M*e}",
+          "goi_y": ["Trong ngoặc trước: quy đồng về mẫu {M} rồi trừ.", "Bình phương xong mới chia. Chia cho một phân số là nhân với nghịch đảo của nó."],
+          "giai": ["Trong ngoặc: ${a}/{b} - {c}/{d} = ({a*d} - {c*b})/{M} = ({h})/{M}$", "Bình phương: $(({h})/{M})^2 = {h*h}/{M*M}$", "Chia: ${h*h}/{M*M} : (-{e}/{M}) = -{h*h}/{M*M} * {M}/{e} = -{h*h}/{M*e}$"]
+        },
+        {
+          "id": "a2", "dang": "dien", "muc": 3,
+          "tham": { "r": "2|3", "u": "1..4", "a": "(r+1)*u", "b": "r*a", "k": "r*u", "s": "0|1", "p": "a+s*(b-a)", "q": "a+b-p" },
+          "voi": ["b < 25"],
+          "de": "Vòi thứ nhất chảy một mình {p} giờ thì đầy bể, vòi thứ hai chảy một mình {q} giờ thì đầy. Mở cả hai vòi thì mấy giờ đầy bể?",
+          "pt": "x/{p} + x/{q} = 1", "dap": "{k}", "don_vi": "giờ",
+          "goi_y": ["Mỗi giờ, từng vòi chảy được mấy phần bể? Cộng hai phần ấy lại.", "Cả bể là 1. Lấy 1 chia cho phần bể mà hai vòi chảy được trong một giờ."],
+          "giai": ["Mỗi giờ cả hai vòi chảy được: $1/{p} + 1/{q} = 1/{k}$ (bể)", "Đầy bể sau: $1 : 1/{k} = {k}$ (giờ)"]
+        },
+        {
+          "id": "a3", "dang": "dien", "muc": 3,
+          "tham": { "b": "3|4|5", "a": "1..2", "d": "2|3|4", "c": "1..3", "k": "4..9", "T": "b*d*k", "K": "(b-a)*(d-c)*k" },
+          "voi": ["c < d", "ucln(a;b) = 1", "ucln(c;d) = 1"],
+          "de": "Buổi sáng cửa hàng bán ${a}/{b}$ số gạo. Buổi chiều bán tiếp ${c}/{d}$ số gạo **còn lại** thì còn {K} kg. Lúc đầu cửa hàng có bao nhiêu kg gạo?",
+          "pt": "x - {a}/{b}*x - {c}/{d}*(x - {a}/{b}*x) = {K}", "dap": "{T}", "don_vi": "kg",
+          "goi_y": ["Bán xong buổi sáng thì còn mấy phần số gạo? Buổi chiều còn lại ${d-c}/{d}$ của phần ấy.", "Tìm xem {K} kg là mấy phần số gạo lúc đầu, rồi lấy {K} chia cho phân số ấy."],
+          "giai": ["Sau buổi sáng còn: $1 - {a}/{b} = {b-a}/{b}$ (số gạo)", "Sau buổi chiều còn: ${b-a}/{b} * {d-c}/{d} = {(b-a)*(d-c)}/{b*d}$ (số gạo)", "Lúc đầu có: ${K} : {(b-a)*(d-c)}/{b*d} = {T}$ (kg)"]
+        },
+        {
+          "id": "a4", "dang": "dien", "muc": 3, "kieu": "phan-so",
+          "tham": { "a": "4..20" },
+          "voi": ["ucln(a-1;a+2) = 1"],
+          "de": "Tính: $(1 - 1/{a}) * (1 - 1/{a+1}) * (1 - 1/{a+2})$",
+          "dap": "{a-1}/{a+2}",
+          "goi_y": ["Tính từng ngoặc trước, mỗi ngoặc là một phép trừ rất ngắn.", "Viết ba phân số cạnh nhau rồi nhìn xem: mẫu của phân số trước có giống tử của phân số sau không?"],
+          "giai": ["Tính từng ngoặc: ${a-1}/{a} * {a}/{a+1} * {a+1}/{a+2}$", "Mẫu trước gạch với tử sau, chỉ còn: ${a-1}/{a+2}$"]
+        }
+      ]
+    },
+    {
+      "id": "b",
+      "ten": "Tổng hợp về phân thức",
+      "ghi_nho": [
+        "Gặp phân thức thì **phân tích tử và mẫu thành nhân tử trước**, rồi mới rút gọn, quy đồng hay nhân chia.",
+        "Trừ cả một cụm thì **đổi dấu mọi số hạng** trong cụm ấy.",
+        "Chỉ gạch được **thừa số** chung, không gạch số hạng của một tổng."
+      ],
+      "cau": [
+        {
+          "id": "b1", "dang": "dien", "muc": 3, "kieu": "phan-so",
+          "tham": { "a": "3|7|9|11", "n": "50|100|200" },
+          "de": "Tính giá trị của $(x^2 - {a*a})/(x^2 - {a}x)$ khi $~x = {n}$",
+          "dap": "{n+a}/{n}",
+          "goi_y": ["Thay số ngay thì phép tính rất to. Em rút gọn trước đã.", "Tử là một hằng đẳng thức, còn mẫu có $x$ chung."],
+          "giai": ["Rút gọn: $(x^2 - {a*a})/(x^2 - {a}x) = ((x - {a})(x + {a}))/(x(x - {a})) = (x + {a})/x$", "Thay số: $({n} + {a})/{n} = {n+a}/{n}$"]
+        },
+        {
+          "id": "b2", "dang": "chon", "muc": 3,
+          "de": "Tính: $(1/(x - 1) - 1/(x + 1)) * (x^2 - 1)/4$",
+          "dung": "$1/2$", "bang": "(1/(x-1)-1/(x+1))*((x^2-1)/4)",
+          "nhieu": [
+            { "c": "$0$", "vi": "Trừ cả cụm $(x - 1)$ thì phải đổi dấu: $(x + 1) - (x - 1) = 2$, không phải 0." },
+            { "c": "$x/2$", "vi": "Đây là kết quả khi cộng hai phân thức. Trong ngoặc là phép trừ." },
+            { "c": "$1/(2(x^2 - 1))$", "vi": "$x^2 - 1$ ở tử và ở mẫu đã gạch cho nhau rồi." }
+          ],
+          "goi_y": ["Tính trong ngoặc trước. Mẫu chung là $(x - 1)(x + 1)$.", "Mẫu chung ấy chính là $x^2 - 1$, nên gạch được với tử của phân thức sau."],
+          "giai": ["Trong ngoặc: $((x + 1) - (x - 1))/((x - 1)(x + 1)) = 2/(x^2 - 1)$", "Nhân: $2/(x^2 - 1) * (x^2 - 1)/4 = 1/2$"],
+          "khac": [
+            {
+              "de": "Tính: $(1/(x - 3) - 1/(x + 3)) * (x^2 - 9)/2$",
+              "dung": "$3$", "bang": "(1/(x-3)-1/(x+3))*((x^2-9)/2)",
+              "nhieu": [
+                { "c": "$0$", "vi": "Trừ cả cụm $(x - 3)$ thì phải đổi dấu: $(x + 3) - (x - 3) = 6$, không phải 0." },
+                { "c": "$x$", "vi": "Đây là kết quả khi cộng hai phân thức. Trong ngoặc là phép trừ." },
+                { "c": "$3/(x^2 - 9)$", "vi": "$x^2 - 9$ ở tử và ở mẫu đã gạch cho nhau rồi." }
+              ],
+              "goi_y": ["Tính trong ngoặc trước. Mẫu chung là $(x - 3)(x + 3)$.", "Mẫu chung ấy chính là $x^2 - 9$, nên gạch được với tử của phân thức sau."],
+              "giai": ["Trong ngoặc: $((x + 3) - (x - 3))/((x - 3)(x + 3)) = 6/(x^2 - 9)$", "Nhân: $6/(x^2 - 9) * (x^2 - 9)/2 = 3$"]
+            },
+            {
+              "de": "Tính: $(1/(x - 2) + 1/(x + 2)) * (x^2 - 4)/(6x)$",
+              "dung": "$1/3$", "bang": "(1/(x-2)+1/(x+2))*((x^2-4)/(6x))",
+              "nhieu": [
+                { "c": "$2/(3x)$", "vi": "Đây là kết quả khi trừ hai phân thức. Trong ngoặc là phép cộng." },
+                { "c": "$x/3$", "vi": "Tử có $2x$, mẫu có $6x$, nên $x$ cũng gạch hết." },
+                { "c": "$1/(3(x^2 - 4))$", "vi": "$x^2 - 4$ ở tử và ở mẫu đã gạch cho nhau rồi." }
+              ],
+              "goi_y": ["Tính trong ngoặc trước. Mẫu chung là $(x - 2)(x + 2)$.", "Cộng hai tử: $(x + 2) + (x - 2)$ còn lại gì?"],
+              "giai": ["Trong ngoặc: $((x + 2) + (x - 2))/((x - 2)(x + 2)) = (2x)/(x^2 - 4)$", "Nhân: $(2x)/(x^2 - 4) * (x^2 - 4)/(6x) = 1/3$"]
+            }
+          ]
+        },
+        {
+          "id": "b3", "dang": "tim-loi", "muc": 3, "de": "Tìm dòng sai",
+          "dong": ["$(x^2 - 4)/(x^2 + 2x)$", "$= ((x - 2)(x + 2))/(x(x + 2))$", "$= (x - 2)/x$", "$= -2$"], "sai": 3,
+          "sua": "Dừng ở $(x - 2)/x$ là gọn nhất rồi.",
+          "goi_y": ["Gạch được khi cả tử và mẫu đều là tích. Em xem lại từng chỗ gạch."],
+          "giai": ["Ở tử $x - 2$, chữ $x$ là số hạng của một hiệu, không phải thừa số, nên không gạch với $x$ ở mẫu được.", "Kết quả đúng là $(x - 2)/x$"],
+          "khac": [
+            {
+              "dong": ["$3/(x - 1) - (x + 5)/(x^2 - 1)$", "$= (3(x + 1))/(x^2 - 1) - (x + 5)/(x^2 - 1)$", "$= (3x + 3 - x + 5)/(x^2 - 1)$", "$= (2x + 8)/(x^2 - 1)$"], "sai": 2,
+              "sua": "$= (3x + 3 - x - 5)/(x^2 - 1) = 2/(x + 1)$",
+              "goi_y": ["Dấu trừ đứng trước cả cụm $x + 5$. Em xem dấu của từng số hạng."],
+              "giai": ["Trừ cả cụm: $-(x + 5) = -x - 5$", "Tử còn $2x - 2 = 2(x - 1)$", "$(2(x - 1))/((x - 1)(x + 1)) = 2/(x + 1)$"]
+            },
+            {
+              "dong": ["$(x^2 - 9)/x : (x + 3)/(2x)$", "$= x/(x^2 - 9) * (x + 3)/(2x)$", "$= (x(x + 3))/(2x(x - 3)(x + 3))$", "$= 1/(2(x - 3))$"], "sai": 1,
+              "sua": "$= (x^2 - 9)/x * (2x)/(x + 3) = 2(x - 3)$",
+              "goi_y": ["Chia thì đảo phân thức nào: đứng trước hay đứng sau dấu chia?"],
+              "giai": ["Chỉ đảo phân thức đứng sau: $(x^2 - 9)/x * (2x)/(x + 3)$", "$((x - 3)(x + 3) * 2x)/(x(x + 3)) = 2(x - 3)$"]
+            }
+          ]
+        },
+        {
+          "id": "b4", "dang": "chon", "muc": 3,
+          "de": "Hình chữ nhật có diện tích $(x^2 - 1)/6$ và chiều rộng $(x - 1)/3$ (với $x > 1$). Chiều dài hơn chiều rộng bao nhiêu?",
+          "dung": "$(x + 5)/6$", "bang": "((x^2-1)/6):((x-1)/3)-(x-1)/3",
+          "nhieu": [
+            { "c": "$(x + 1)/6$", "vi": "Trừ cả cụm thì phải đổi dấu: $-2(x - 1) = -2x + 2$." },
+            { "c": "$(x + 1)/2$", "vi": "Đây mới là chiều dài. Đề hỏi dài hơn rộng bao nhiêu." },
+            { "c": "$(5x + 1)/6$", "vi": "Đây là chiều dài cộng chiều rộng. Đề hỏi hiệu của chúng." }
+          ],
+          "goi_y": ["Chiều dài bằng diện tích chia chiều rộng.", "Có chiều dài rồi thì quy đồng và trừ đi chiều rộng. Cẩn thận dấu trừ."],
+          "giai": ["Chiều dài: $(x^2 - 1)/6 * 3/(x - 1) = (x + 1)/2$", "Hơn nhau: $(x + 1)/2 - (x - 1)/3 = (3(x + 1) - 2(x - 1))/6 = (x + 5)/6$"],
+          "khac": [
+            {
+              "de": "Hình chữ nhật có diện tích $(x^2 - 4)/10$ và chiều rộng $(x - 2)/5$ (với $x > 2$). Chiều dài hơn chiều rộng bao nhiêu?",
+              "dung": "$(3x + 14)/10$", "bang": "((x^2-4)/10):((x-2)/5)-(x-2)/5",
+              "nhieu": [
+                { "c": "$(3x + 6)/10$", "vi": "Trừ cả cụm thì phải đổi dấu: $-2(x - 2) = -2x + 4$." },
+                { "c": "$(x + 2)/2$", "vi": "Đây mới là chiều dài. Đề hỏi dài hơn rộng bao nhiêu." },
+                { "c": "$(7x + 6)/10$", "vi": "Đây là chiều dài cộng chiều rộng. Đề hỏi hiệu của chúng." }
+              ],
+              "goi_y": ["Chiều dài bằng diện tích chia chiều rộng.", "Có chiều dài rồi thì quy đồng và trừ đi chiều rộng. Cẩn thận dấu trừ."],
+              "giai": ["Chiều dài: $(x^2 - 4)/10 * 5/(x - 2) = (x + 2)/2$", "Hơn nhau: $(x + 2)/2 - (x - 2)/5 = (5(x + 2) - 2(x - 2))/10 = (3x + 14)/10$"]
+            }
+          ]
+        },
+        {
+          "id": "b5", "dang": "sap-xep", "muc": 3, "de": "Xếp các bước tính cho đúng thứ tự",
+          "buoc": ["$x/(x - 2) - 4/(x^2 - 2x)$", "$= x/(x - 2) - 4/(x(x - 2))$", "$= (x^2 - 4)/(x(x - 2))$", "$= ((x - 2)(x + 2))/(x(x - 2))$", "$= (x + 2)/x$"],
+          "goi_y": ["Bắt đầu từ đề bài, rồi phân tích mẫu thành nhân tử để tìm mẫu chung."],
+          "giai": ["Phân tích mẫu: $x^2 - 2x = x(x - 2)$, đó cũng là mẫu chung.", "Trừ hai tử được $x^2 - 4$, lại phân tích thành $(x - 2)(x + 2)$ rồi rút gọn."],
+          "khac": [
+            {
+              "buoc": ["$x/(x + 3) - 9/(x^2 + 3x)$", "$= x/(x + 3) - 9/(x(x + 3))$", "$= (x^2 - 9)/(x(x + 3))$", "$= ((x - 3)(x + 3))/(x(x + 3))$", "$= (x - 3)/x$"],
+              "goi_y": ["Bắt đầu từ đề bài, rồi phân tích mẫu thành nhân tử để tìm mẫu chung."],
+              "giai": ["Phân tích mẫu: $x^2 + 3x = x(x + 3)$, đó cũng là mẫu chung.", "Trừ hai tử được $x^2 - 9$, lại phân tích thành $(x - 3)(x + 3)$ rồi rút gọn."]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

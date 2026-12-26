@@ -1,19 +1,18 @@
 // MỘT LƯỢT HỌC: nghe giảng (nếu là ý mới) -> làm câu hỏi -> tổng kết.
-import { h, chu, hinh, hinhMau, sao } from '../dom.js';
+import { h, chu, hinh, hinhMau, hopHoi, sao } from '../dom.js';
 import { saoLa, saoLaSVG } from '../nhan-vat.js';
-import { canhKetQua } from '../canh-nui.js';
 import { kho, luu, homNay } from '../kho.js';
-import { nui, taiChang, timCau, timChang, tinhTrang } from '../hoc-lieu.js';
+import { taiChang, timCau, timChang, tinhTrang } from '../hoc-lieu.js';
 import { taoCau, tron, chon1, loiCua } from '../tao-cau.js';
-import { ghiCau, denHan, lanGap, themLanGap } from '../lich-on.js';
+import { demGio, ghiCau, denHan, lanGap, themLanGap } from '../lich-on.js';
 import { bao, chuanBi } from '../giong-noi.js';
 import { veHinh } from '../hinh-ve.js';
 import { giangBai } from './giang-bai.js';
+import { itDong, manKetQua } from './ket-qua.js';
 import DANG from '../dang-cau/index.js';
 
-const MET = { ngay: 10, goi: 5 };
+export const MET = { ngay: 10, goi: 5 };
 const KHEN = ['Đúng rồi!', 'Chính xác!', 'Chuẩn luôn!', 'Giỏi lắm!'];
-const itDong = () => matchMedia('(prefers-reduced-motion: reduce)').matches;
 
 // Sao và chấm màu bắn ra khi trả lời đúng
 function banSao(tu) {
@@ -29,11 +28,11 @@ function banSao(tu) {
 
 // Mỗi lượt có sẵn khung độ khó: mấy câu dễ, mấy câu vừa, mấy câu nâng cao. Làm lại thì câu đổi, sức nặng vẫn thế
 export const KHUNG = { y: [2, 3, 2], 'kiem-tra': [2, 2, 1], 'thu-thach': [3, 3, 2] };
-const deDenKho = (ds) => ds.sort((a, b) => a.cau.muc - b.cau.muc);
-const cauCua = (nd, y) => y.cau.map((c) => ({ ma: `${nd.id}/${c.id}`, cau: c, y, chang: nd }));
+export const deDenKho = (ds) => ds.sort((a, b) => a.cau.muc - b.cau.muc);
+export const cauCua = (nd, y) => y.cau.map((c) => ({ ma: `${nd.id}/${c.id}`, cau: c, y, chang: nd }));
 
 // Lấy câu theo khung, rải đều các ý, ưu tiên câu ít gặp nhất
-function layTheoKhung(tatCa, khung) {
+export function layTheoKhung(tatCa, khung) {
   const dem = new Map(), ds = [];
   khung.forEach((can, i) => {
     const con = tatCa.filter((m) => m.cau.muc === i + 1);
@@ -65,6 +64,9 @@ export async function chonCau({ loai, nd, y }) {
   return deDenKho([...moi, ...cu.map((m) => ({ ...m, on: true }))]);
 }
 
+// Đề bài trong bóng nói của sao la
+export const deBai = (ban, dong, cau) => h('div.hoi', {}, ban, h('div.bong-noi', {}, h('p.phu', {}, dong), chu('h1.de', cau.de), cau.hinh ? h('div.hinh-de', {}, veHinh(cau.hinh)) : null));
+
 export async function manHoc(goc, { loai, idChang, idY }) {
   const nd = idChang ? await taiChang(idChang) : null;
   const y = idY ? nd.y.find((k) => k.id === idY) : null;
@@ -72,20 +74,14 @@ export async function manHoc(goc, { loai, idChang, idY }) {
   const thi = loai === 'kiem-tra' || loai === 'thu-thach';
   const kq = { dung: 0, cau: 0, met: 0, sai: [] };
   const metDau = kho().met;
-  let vt = 0, giang = null, lai = 0, chamCuoi = Date.now(), xongLuot = false;
-
-  // Đếm thời gian học thật: bỏ qua lúc tắt màn hình hoặc để máy đó quá 90 giây
-  const cham = () => { chamCuoi = Date.now(); };
-  addEventListener('pointerdown', cham, true); addEventListener('keydown', cham, true);
-  const dongHo = setInterval(() => { if (!document.hidden && !xongLuot && (giang || Date.now() - chamCuoi < 90000)) { homNay().giay += 5; luu(); } }, 5000);
-  const dung = () => { clearInterval(dongHo); removeEventListener('pointerdown', cham, true); removeEventListener('keydown', cham, true); if (giang) giang.dung(); document.querySelectorAll('.nen-mo').forEach((e) => e.remove()); };
+  let vt = 0, giang = null, lai = 0;
+  const gio = demGio(() => !!giang);
+  const dung = () => { gio.dung(); if (giang) giang.dung(); document.querySelectorAll('.nen-mo').forEach((e) => e.remove()); };
   const veNha = () => { location.hash = '#/'; };
 
   function hoiThoat() {
     if (!kq.cau) return veNha();
-    const nen = h('div.nen-mo', {}, h('section.tam.nho', { role: 'dialog', 'aria-label': 'Nghỉ giữa chừng' }, h('h2', {}, 'Nghỉ giữa chừng?'), h('p', {}, 'Những câu đã làm vẫn được lưu, nhưng lượt này chưa tính là học xong.'),
-      h('footer', {}, h('button.nut.vien', { type: 'button', onclick: () => { nen.remove(); veNha(); } }, 'Nghỉ'), h('button.nut', { type: 'button', onclick: () => nen.remove() }, 'Học tiếp'))));
-    document.body.append(nen);
+    hopHoi('Nghỉ giữa chừng?', 'Những câu đã làm vẫn được lưu, nhưng lượt này chưa tính là học xong.', [['Nghỉ', veNha, true], ['Học tiếp']]);
   }
 
   function moGhiNho(k) {
@@ -158,16 +154,14 @@ export async function manHoc(goc, { loai, idChang, idY }) {
       h('header.dau-bai', {}, h('button.nut-tron', { type: 'button', 'aria-label': 'Thoát', onclick: hoiThoat }, hinh('dong')),
         h('div.thanh', { role: 'img', 'aria-label': `Câu ${vt + 1} trên ${hang.length}` }, thanh), h('span.met', {}, hinhMau('nui'), soMet)),
       h('div.giua', {}, h('div.cot-cau.loai-' + cau.dang, {},
-        h('div.hoi', {}, ban, h('div.bong-noi', {},
-          h('p.phu', {}, m.lai ? 'Thử lại với câu cùng kiểu' : m.on ? `Ôn bài cũ: ${m.y.ten}` : `Câu ${vt + 1}${m.cau.muc === 3 ? ', nâng cao' : ''}: ${m.y.ten}`),
-          chu('h1.de', cau.de), cau.hinh ? h('div.hinh-de', {}, veHinh(cau.hinh)) : null)),
+        deBai(ban, m.lai ? 'Thử lại với câu cùng kiểu' : m.on ? `Ôn bài cũ: ${m.y.ten}` : `Câu ${vt + 1}${m.cau.muc === 3 ? ', nâng cao' : ''}: ${m.y.ten}`, cau),
         than, cacGoi, loiGiai)),
       chan));
     ve();
   }
 
   function tongKet() {
-    xongLuot = true;
+    gio.dung();
     const n = homNay(); n.luot++;
     let tieuDe = 'Xong một lượt', loiNhan = '', soSao = null;
     if (loai === 'y') {
@@ -190,54 +184,15 @@ export async function manHoc(goc, { loai, idChang, idY }) {
       loiNhan = soSao < 3 ? 'Ôn lại những phần dưới đây rồi thử lần nữa để lấy thêm sao.' : 'Phần này em nắm rất chắc.';
     } else loiNhan = 'Mỗi lần nhớ lại đúng, câu đó sẽ lâu hơn mới hỏi lại.';
     luu();
-    const quaNui = nui.filter((x) => x.met > metDau && x.met <= kho().met);
-    const quaTang = kho().thuong.filter((x) => !x.nhan && x.met > metDau && x.met <= kho().met);
     const yeu = [...new Map(kq.sai.map((m) => [m.y.ten, m])).values()];
-    // Ngọn núi đang leo: nếu vừa vượt thì vẽ ngọn đó, sao la lên tới đỉnh
-    const so = (x) => x.toLocaleString('vi-VN');
-    const nuiNay = quaNui[quaNui.length - 1] || nui.find((x) => x.met > kho().met) || nui[nui.length - 1];
-    const chanNui = ([...nui].reverse().find((x) => x.met < nuiNay.met) || { met: 0 }).met;
-    const phan = (x) => Math.max(0, Math.min(1, (x - chanNui) / (nuiNay.met - chanNui)));
-    const canh = h('div.canh', { 'aria-hidden': 'true', html: canhKetQua() }), nguoiLeo = saoLa(quaNui.length || soSao === 3 ? 'mung' : 'leo'), doCao = h('b', {}, so(kho().met));
-    goc.replaceChildren(h('section.tong-ket', {},
-      h('div.canh-ket-qua', {}, canh, h('p.bien-nui', {}, h('b', {}, nuiNay.ten), ` ${so(nuiNay.met)} m`), nguoiLeo),
-      h('div.noi-dung', {},
-        soSao !== null ? h('div.sao-to', {}, sao(soSao)) : null,
-        h('h1', {}, tieuDe), h('p', {}, loiNhan),
-        h('dl.chi-so', {}, h('div', {}, hinhMau('len'), h('dd', {}, `+${kq.met}`), h('dt', {}, 'mét vừa leo')), h('div', {}, hinhMau('dich'), h('dd', {}, `${kq.dung}/${kq.cau}`), h('dt', {}, 'đúng ngay lần đầu')), h('div', {}, hinhMau('nui'), h('dd', {}, doCao), h('dt', {}, 'mét tất cả'))),
-        quaNui.map((x) => h('p.moc-moi', {}, hinhMau('nui'), h('span', {}, `Em vừa vượt ${x.ten} (${x.noi}), cao ${so(x.met)} m.`))),
-        quaTang.map((x) => h('p.moc-moi', {}, hinhMau('qua'), h('span', {}, `Em đạt mốc quà ${so(x.met)} m: ${x.qua}. Nói với người lớn để nhận nhé.`))),
-        yeu.length ? h('div.can-on', {}, h('h2', {}, 'Nên xem lại'), h('ul.ghi-nho', {}, yeu.map((m) => chu('li', `**${m.y.ten}:** ${m.y.ghi_nho[0]}`)))) : null,
-        h('button.nut.lon', { type: 'button', onclick: veNha }, 'Về bản đồ'))));
-    leoLen(canh, nguoiLeo, doCao, phan(metDau), phan(kho().met), metDau, kho().met);
-  }
-
-  // Cho sao la đi dọc con đường từ độ cao cũ tới độ cao mới
-  function leoLen(canh, nguoiLeo, doCao, tu, den, m0, m1) {
-    const svg = canh.querySelector('svg'), duong = canh.querySelector('.duong-len'), dai = duong.getTotalLength();
-    const dat = (p) => {
-      const d = duong.getPointAtLength(dai * p), k = svg.getScreenCTM(), b = canh.getBoundingClientRect();
-      duong.style.strokeDasharray = `${dai * p} ${dai + 60}`;
-      nguoiLeo.style.transform = `translate(${(d.x * k.a + k.e - b.left).toFixed(1)}px,${(d.y * k.d + k.f - b.top).toFixed(1)}px)`;
-    };
-    if (itDong()) { dat(den); return; }
-    dat(tu);
-    let dau = null;
-    const buoc = (t) => {
-      if (!nguoiLeo.isConnected) return;
-      dau = dau || t;
-      const p = Math.min(1, Math.max(0, (t - dau - 350) / 1500)), e = 1 - (1 - p) ** 3;
-      dat(tu + (den - tu) * e); doCao.textContent = Math.round(m0 + (m1 - m0) * e).toLocaleString('vi-VN');
-      if (p < 1) requestAnimationFrame(buoc);
-    };
-    requestAnimationFrame(buoc);
-    const xoay = () => { if (nguoiLeo.isConnected) dat(den); else removeEventListener('resize', xoay); };
-    addEventListener('resize', xoay);
+    manKetQua(goc, { metDau, dau: soSao !== null ? h('div.sao-to', {}, sao(soSao)) : null, vui: soSao === 3, tieuDe, loiNhan, dung: [kq.dung, kq.cau, 'đúng ngay lần đầu'],
+      xemLai: yeu.map((m) => `**${m.y.ten}:** ${m.y.ghi_nho[0]}`), nut: h('button.nut.lon', { type: 'button', onclick: veNha }, 'Về bản đồ') });
   }
 
   if (!hang.length) { goc.replaceChildren(h('div.bao-loi', {}, h('h1', {}, 'Hôm nay chưa có câu nào cần ôn'), h('button.nut', { type: 'button', onclick: veNha }, 'Về bản đồ'))); return { dung }; }
-  if (y) await chuanBi(timChang(nd.id).mach.mon.id, y.giang.flatMap(loiCua));
-  if (y) giang = giangBai(goc, y, { thoat: veNha, xong: (nghe) => { giang = null; const k = `nghe:${nd.id}/${y.id}`; if (nghe) { kho().y[k] = (kho().y[k] || 0) + 1; luu(); } cham(); hoiCau(); } });
+  const coGiang = y && y.giang;      // câu tổng hợp của bài thi không có phần giảng
+  if (coGiang) await chuanBi(timChang(nd.id).mach.mon.id, y.giang.flatMap(loiCua));
+  if (coGiang) giang = giangBai(goc, y, { thoat: veNha, xong: (nghe) => { giang = null; const k = `nghe:${nd.id}/${y.id}`; if (nghe) { kho().y[k] = (kho().y[k] || 0) + 1; luu(); } gio.cham(); hoiCau(); } });
   else hoiCau();
   return { dung };
 }

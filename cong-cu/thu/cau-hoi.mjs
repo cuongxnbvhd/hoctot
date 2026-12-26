@@ -1,10 +1,10 @@
 // CÂU HỎI: dựng từng câu và mọi câu thay của nó, trả lời đúng phải được chấm đúng, trả lời sai thì xem hết gợi ý tới lời giải.
 // Đo tràn ngang ở mọi trạng thái, đếm câu phải cuộn dọc.
 //   node cong-cu/thu/cau-hoi.mjs [--co=1024x768] [mã chặng...]
-import { CO, cacChang, mayTinh, moApp, phieu } from './dk.mjs';
+import { CHON, CO, cacChang, mayTinh, moApp, phieu } from './dk.mjs';
 import { TRA_LOI } from './tra-loi.mjs';
 const [rong, cao] = CO, p = phieu(), app = await moApp(), c = await mayTinh();
-const viec = cacChang().map((d) => d.id), ra = { cau: 0, cuon: 0, max: 0 };
+const viec = cacChang(CHON, true).map((d) => d.id), ra = { cau: 0, cuon: 0, max: 0 };
 const mot = (id) => `
  const MH=await import('/app/man-hinh/luot-hoc.js'), {cacBan}=await import('/app/tao-cau.js'), goc=document.getElementById('man'), ra={cau:0,hong:[],cuon:0,max:0};
  const xet=(ten)=>{ const k=document.querySelector('.giua'), loi=[]; if(k.scrollWidth>k.clientWidth+1) loi.push('cả khung');
@@ -15,7 +15,7 @@ const mot = (id) => `
    const la=document.body.innerText.match(/\\b(null|undefined|NaN)\\b|\\[object/); if(la) ra.hong.push(ten+' có chữ lạ '+la[0]); };
  const nd=await T.H.taiChang('${id}');
  for(const y of nd.y){ const het=y.cau; for(const [so,c] of het.flatMap(q=>cacBan(q).map((b,i)=>[i,b]))){ y.cau=[c]; for(const dung of [true,false]){
-   T.K.kho().cau={}; T.K.kho().y={}; const m=await MH.manHoc(goc,{loai:'y',idChang:'${id}',idY:y.id}); T.nut('Bỏ qua'); const ten='${id}/'+c.id+(so?' bản '+(so+1):'')+' ('+c.dang+')'; xet(ten);
+   T.K.kho().cau={}; T.K.kho().y={}; const m=await MH.manHoc(goc,{loai:'y',idChang:'${id}',idY:y.id}); if(y.giang) T.nut('Bỏ qua'); const ten='${id}/'+c.id+(so?' bản '+(so+1):'')+' ('+c.dang+')'; xet(ten);
    const k=document.querySelector('.giua'), du=k.scrollHeight-k.clientHeight, nut=()=>document.querySelector('.chan-bai .nut.lon');
    if(dung){ ra.cau++; if(du>2){ ra.cuon++; ra.max=Math.max(ra.max,du); } T.tra(true); xet(ten+' đã chọn'); T.kt(); xet(ten+' đúng'); if(!document.querySelector('.chan-bai.dung')) ra.hong.push(ten+' trả lời đúng mà không được chấm đúng'); }
    else for(let q=0;q<4&&nut().textContent==='Kiểm tra';q++){ try{ T.tra(false); }catch(e){} if(nut().disabled){ const l=[...document.querySelectorAll('.than-cau .lua')].find(e=>!e.disabled); if(l) l.click(); } if(nut().disabled) break; T.kt(); xet(ten+' sai'); }

@@ -32,6 +32,8 @@ Cả hai mạch: máy đã soát, từng câu đã được tự làm lại bằ
 | ps8 Cộng, trừ phân thức | Toán 8, Bài 23 | Cùng mẫu; Khác mẫu (đặt cạnh bài lớp 6) |
 | ps9 Nhân, chia phân thức | Toán 8, Bài 24 | Nhân (đặt cạnh bài lớp 6); Chia (nhắc lại nước cam) |
 
+Bài thi `thi-ps`: trọng tâm là ps6 đến ps9. 9 câu tổng hợp riêng, bài lời văn đã dùng hai vòi nước, cửa hàng bán gạo, hình chữ nhật có cạnh là phân thức.
+
 ### Mạch 2. Số nguyên đến Phương trình bậc nhất (mã `so-nguyen`)
 
 8 chặng, 19 ý, 227 nhịp giảng, 157 câu hỏi, khoảng 36 phút tiếng.
@@ -46,6 +48,8 @@ Cả hai mạch: máy đã soát, từng câu đã được tự làm lại bằ
 | pt6 Biểu thức có chữ | Toán 7, Bài 24 đến 27 | Tính giá trị khi biết x (bãi gửi xe); Gom cùng loại (táo, cam); Nhân số với ngoặc (người phát quà) |
 | pt7 Phương trình bậc nhất | Toán 8, Bài 25 | Nghiệm là gì (thầy nghĩ một số); Giải $ax + b = 0$; Dọn phương trình cho gọn (dọn phòng) |
 | pt8 Giải toán bằng phương trình | Toán 8, Bài 26 | Dịch lời thành phương trình (gà và chó); Bài tuổi và mua bán; Bài chuyển động (đuổi theo đưa hộp bút) |
+
+Bài thi `thi-pt`: trọng tâm là pt7 và pt8. 10 câu tổng hợp riêng, bài lời văn đã dùng sáng mùa đông trên núi, cuộc thi cộng trừ điểm, mảnh vườn, xe máy đi trước, lợn tiết kiệm, đi taxi.
 
 `kiem-tra.js` còn nhắc 9 chỗ chưa theo chuẩn ở hai mạch này (số nhịp, vài câu khen giống nhau, hai câu ít đề). Bài đã phát hành và anh đã xem, không phải sửa; mạch mới thì phải hết nhắc.
 

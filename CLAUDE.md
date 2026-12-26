@@ -25,7 +25,7 @@ Mỗi điều chỉ ghi ở một file. Sửa hay thêm điều gì thì tìm ch
 - **Kho trên GitHub là công khai.** Không đưa vào file, tên file, lời ghi commit hay địa chỉ web: tên thật, ảnh, tuổi, trường của người học, email hay mật khẩu của gia đình, file `hoc-tot-*.json`. Khi thử cũng dùng tên chung như Minh, Nam, Hà.
 - Commit dùng danh tính noreply đã đặt sẵn trong kho này. Đừng đổi.
 - **Không đổi tên kho, không đổi địa chỉ app.** Kết quả học lưu theo địa chỉ, đổi là mất.
-- **Không đổi mã `id`** của chặng, ý, câu đã phát hành: kết quả của từng câu gắn với mã đó. Sửa lời, sửa số thì được.
+- **Không đổi mã `id`** của mạch, chặng, bài thi, ý, câu đã phát hành: kết quả của từng câu gắn với mã đó. Sửa lời, sửa số thì được.
 - Không đăng nhập, không xoá, không ghi thử vào kho Firebase thật. Bộ thử có kho giả riêng và chặn sẵn mọi lời gọi tới kho thật.
 - Mã phải chạy trên **Safari của iPadOS 15.8**: không dùng `:has`, CSS lồng nhau, container query, `dvh`, `structuredClone`, regex lookbehind. Không thêm thư viện, không thêm bước biên dịch.
 
@@ -43,6 +43,7 @@ Phiên sau cứ theo, không hỏi lại, không tự đổi. Anh chốt thêm �
 - Chất lượng câu hỏi quan trọng hơn vẻ đẹp: chỉ hỏi trong phạm vi bài vừa giảng, hai, ba câu cuối mỗi ý khó hơn (26/12/2026).
 - Làm lại thì gặp câu khác cùng độ khó, đáp án đúng dời sang ô khác, lượt nào cũng từ dễ đến khó (26/12/2026).
 - Được ôn bài cũ nhưng ít thôi: mỗi lượt xen nhiều nhất hai câu bài trước, câu ghép bài cũ với bài mới để ở nhóm nâng cao (26/12/2026).
+- Cuối mỗi núi có một bài thi (26/12/2026): tổng hợp mọi chặng, bài trọng tâm nhiều câu hơn, dùng lại được câu trong bài, có câu khó để lấy điểm 10, có chấm điểm. Thi lại thì đổi thứ tự hoặc đổi sang câu tương đương. Mạch mới nào cũng phải có.
 
 **Màn hình**
 - Leo từ thấp lên cao (26/12/2026): trong một núi, chặng chỉ mở khi mọi chặng bên dưới đã có ít nhất 1 sao; chặng đã có sao thì luôn mở. Mỗi núi tính riêng, em chọn núi nào trước cũng được. Bố mẹ xem từ xa thấy khoá như con nhưng vẫn xem trước được bài.
@@ -61,9 +62,9 @@ Làm thẳng trong thư mục này, git giữ được bản cũ.
 2. Làm hết **việc nền** ghi ở mạch đó trước (loại hình, ký hiệu mới: xem mục 7), thử cho chạy, rồi mới soạn bài.
 3. **Viết trọn chặng đầu tiên**, khai trong `muc-luc.json`, soát, tạo tiếng, mở app ở `#/hoc/y/<chặng>/a` xem như một em học sinh. Ưng rồi mới viết tiếp cả mạch.
 4. Sau mỗi chặng: `node cong-cu/kiem-tra.js <chặng>`, sửa tới khi hết lỗi và hết chỗ chưa theo chuẩn, rồi tự làm lại bằng tay những câu máy không soát được.
-5. Xong cả mạch: rà theo danh sách ở SOAN-BAI.md mục 9. Bước này tìm ra nhiều lỗi nhất, đừng bỏ.
-6. Tạo tiếng. Sửa lời thì chạy lại, máy chỉ đọc câu mới.
-7. `node cong-cu/thu/chay.mjs <các chặng mới>`, rồi `chup.mjs <chặng>` và `chup.mjs <chặng> --cau`, **mở ảnh ra xem bằng mắt**. Có sửa mã trong `app/` thì chạy thêm `chay.mjs --app`.
+5. Xong cả mạch: soạn bài thi cuối núi theo SOAN-BAI.md mục 8, rồi rà theo danh sách ở mục 10. Bước rà tìm ra nhiều lỗi nhất, đừng bỏ.
+6. Tạo tiếng. Sửa lời thì chạy lại, máy chỉ đọc câu mới. Bài thi không cần tiếng.
+7. `node cong-cu/thu/chay.mjs <các chặng mới> <bài thi>` và `node cong-cu/thu/thi.mjs`, rồi `chup.mjs <chặng>` và `chup.mjs <chặng> --cau`, **mở ảnh ra xem bằng mắt**. Có sửa mã trong `app/` thì chạy thêm `chay.mjs --app`.
 8. Dọn mã thừa nếu có sửa mã. Cập nhật LO-TRINH.md (bảng chặng, chuyện đã dùng) và số MB ở HUONG-DAN.md mục 2. `node cong-cu/dong-goi.js`, commit trên máy.
 9. Báo anh: đã có gì, thử được gì, chưa kiểm được gì. Hỏi anh có đẩy lên không.
 10. Anh đồng ý thì `git push`, đợi GitHub phát hành (`gh run watch`), rồi `node cong-cu/thu/web-that.mjs <chặng mới>`. Dòng đầu của nó phải báo trang thật đúng là bản trên máy này; chưa đúng thì iPad chưa nhận được bài.
@@ -77,13 +78,14 @@ node cong-cu/kiem-tra.js [pt1]              soát nội dung; có mã chặng th
 node cong-cu/dong-goi.js                    soát và đóng gói; bài chưa có tiếng thì dừng (thử trên máy thì thêm --chua-du-tieng)
 node cong-cu/may-chu.js                     mở thử ở http://localhost:8123
 node cong-cu/thu/chay.mjs pt1 pt2           thử các chặng này (giảng, câu hỏi, tiếng): hai chặng khoảng 1 phút, sáu chặng khoảng 3 phút
-node cong-cu/thu/chay.mjs --app             thử khung: lượt học, màn hình, cập nhật, tắt mạng, xem từ xa, 2 đến 3 phút
+node cong-cu/thu/chay.mjs --app             thử khung: lượt học, bài thi, màn hình, cập nhật, tắt mạng, xem từ xa, 2 đến 3 phút
 node cong-cu/thu/bai-giang.mjs pt1          chỉ thử phần giảng (cau-hoi.mjs: câu hỏi, tieng.mjs: tiếng, luot.mjs: học đi học lại sáu lượt)
+node cong-cu/thu/thi.mjs                    chỉ thử bài thi: ra đề, làm, nộp, chấm, thi lại, biển trên bản đồ; nửa phút
 node cong-cu/thu/chup.mjs pt1/a [--cau]     ảnh ghép mọi nhịp giảng, hoặc mọi câu hỏi kể cả câu thay
 node cong-cu/thu/web-that.mjs [pt1]         thử trang thật sau khi đẩy, khoảng 2 phút
 ```
 
-Thêm `--co=768x1024` cho `bai-giang`, `cau-hoi`, `chup` để đổi cỡ màn. Ảnh nằm ở thư mục tạm `hoc-tot-thu`, lệnh nào cũng in ra đường dẫn. Cần Node 22 trở lên và Chrome, máy này có đủ.
+Mã bài thi như `thi-pt` dùng được ở `kiem-tra`, `chay`, `cau-hoi`, `chup` như một chặng. Thêm `--co=768x1024` cho `bai-giang`, `cau-hoi`, `chup` để đổi cỡ màn. Ảnh nằm ở thư mục tạm `hoc-tot-thu`, lệnh nào cũng in ra đường dẫn. Cần Node 22 trở lên và Chrome, máy này có đủ.
 
 Tạo tiếng: chủ dự án bấm đúp `Tao-giong.cmd`. Trong phiên làm việc thì gọi bằng Bash, mỗi câu mất vài giây nên chạy nền; dòng nào in "CẦN NGHE LẠI" thì báo anh:
 
@@ -103,13 +105,14 @@ Cây nội dung: môn → **mạch** (một ngọn núi) → **chặng** (một 
 |---|---|
 | `noi-dung/` | Toàn bộ bài học, dạng JSON. Thêm mạch, thêm chặng, thêm môn chỉ sửa ở đây |
 | `noi-dung/toan/muc-luc.json` | Danh sách mạch và chặng của môn Toán, đúng thứ tự trên bản đồ |
+| `noi-dung/toan/thi/` | Bài thi cuối mỗi mạch: khung đề và các câu tổng hợp |
 | `noi-dung/am-thanh/` | Tiếng giảng và sổ `toan.json`, do công cụ tạo, không sửa tay |
-| `app/khoi-dong.js`, `hoc-lieu.js`, `kho.js` | Mở app, chuyển màn; nạp bài và luật khoá chặng (`daMo`); lưu kết quả vào máy |
+| `app/khoi-dong.js`, `hoc-lieu.js`, `kho.js` | Mở app, chuyển màn; nạp bài, luật khoá chặng (`daMo`), khoá bài thi (`moThi`), việc tiếp theo; lưu kết quả vào máy. Bài thi đang làm dở để riêng, không gửi cho bố mẹ |
 | `app/cong-thuc.js` | Đọc, vẽ và **tính** công thức. Nhờ tính được nên máy soát được đáp án |
 | `app/tao-cau.js`, `lich-on.js` | Đổi số, lấy câu thay, chọn ô cho đáp án đúng; hẹn ngày gặp lại câu cũ |
 | `app/hinh-ve.js` | Hình vẽ từ dữ liệu. Mới có `thanh` (thanh chia phần) và `truc` (trục số) |
 | `app/dang-cau/` | Năm dạng câu hỏi |
-| `app/man-hinh/` | Bản đồ `ban-do.js`, tấm chọn núi `chon-nui.js`, giảng bài `giang-bai.js`, chọn câu và làm bài `luot-hoc.js`, phụ huynh `phu-huynh.js`, bố mẹ xem `bo-me.js` |
+| `app/man-hinh/` | Bản đồ `ban-do.js`, tấm chọn núi `chon-nui.js`, giảng bài `giang-bai.js`, chọn câu và làm bài `luot-hoc.js`, bài thi `bai-thi.js`, màn kết quả `ket-qua.js`, phụ huynh `phu-huynh.js`, bố mẹ xem `bo-me.js` |
 | `app/giao-dien.css`, `nhan-vat.js`, `canh-nui.js` | Màu sắc và nút, chú sao la, cảnh núi (đã có màu cho lớp 6 đến 9) |
 | `app/dong-bo.js`, `cau-hinh.js` | Gửi tiến độ lên Firebase bằng REST. Khoá web để công khai là bình thường, dữ liệu được giữ bằng luật trong `cong-cu/luat-firestore.txt` |
 | `cong-cu/` | Soát, đóng gói (tạo `sw.js`, file này không nằm trong git), máy chủ thử, tạo tiếng; `thu/` là các bộ thử chạy bằng Chrome ẩn |
@@ -132,7 +135,7 @@ Xong thì ghi cách viết vào SOAN-BAI.md mục 4 hoặc mục 6, chạy `kiem
 
 - **Bộ thử báo hỏng**: xem lỗi ở bài hay ở phép đo trước khi sửa, chạy riêng bộ đó một lần nữa để chắc. Mở quá hai lệnh `chay.mjs` cùng lúc thì phần giảng hay báo "không tới nhịp" oan, vì máy đo không kịp.
 - **Bộ thử báo đạt** chỉ nói bài chạy đúng, không nói bài hay. Phần đó phải tự đọc và cho anh xem.
-- **GitHub phát hành hỏng** ở bước cuối với câu "No artifacts named github-pages" là trục trặc phía GitHub, không phải lỗi bài. Chạy lại bằng `gh workflow run phat-hanh.yml`, đừng đẩy thêm commit.
+- **GitHub phát hành hỏng** ở bước cuối với câu "No artifacts named github-pages" hoặc "Deployment failed, try again later" là trục trặc phía GitHub, không phải lỗi bài. Chạy lại bằng `gh workflow run phat-hanh.yml`, đừng đẩy thêm commit.
 - `soat-tieng` in vài dòng "mốc 1/2 câu" là bình thường: chữ sáng lên lệch lời một chút ở câu đó. Đáng lo là "vỡ tiếng", "dài khác sổ", "nhịp".
 - Trong ảnh chụp, nút tốc độ không có chữ là do bộ thử chạy nhanh, không phải lỗi.
 - Địa chỉ kiểu `#/hoc/y/pt1/a` không bị khoá chặng, để còn thử bài.

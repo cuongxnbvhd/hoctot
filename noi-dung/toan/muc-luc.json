@@ -4,6 +4,7 @@
       "id": "phan-so",
       "ten": "Phân số đến Phân thức",
       "dich": "Đỉnh Phân thức lớp 8",
+      "thi": { "id": "thi-ps", "file": "thi/thi-ps.json" },
       "chang": [
         { "id": "ps1", "lop": 6, "ten": "Phân số bằng nhau", "file": "lop-6/ps1.json" },
         { "id": "ps2", "lop": 6, "ten": "Quy đồng và so sánh", "file": "lop-6/ps2.json" },
@@ -20,6 +21,7 @@
       "id": "so-nguyen",
       "ten": "Số nguyên đến Phương trình",
       "dich": "Đỉnh Phương trình lớp 8",
+      "thi": { "id": "thi-pt", "file": "thi/thi-pt.json" },
       "chang": [
         { "id": "pt1", "lop": 6, "ten": "Số âm trên trục số", "file": "lop-6/pt1.json" },
         { "id": "pt2", "lop": 6, "ten": "Cộng, trừ số nguyên", "file": "lop-6/pt2.json" },

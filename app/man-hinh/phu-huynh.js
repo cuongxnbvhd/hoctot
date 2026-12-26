@@ -1,9 +1,9 @@
 // TRANG PHỤ HUYNH: khoá bằng mã 4 số.
-import { h, hinh, sao } from '../dom.js';
+import { h, hinh, hinhMau, sao } from '../dom.js';
 import { dangXem, kho, luu, thayKho, xoaTienDo, ngayISO } from '../kho.js';
 import { cachDay, coKho, dangXuat, doiChon, gui, layVe, nhanTiep, taiKhoan } from '../dong-bo.js';
 import { cacCon, chonCon, oDangNhap } from './bo-me.js';
-import { mach, taiChang, tinhTrang, timCau, viecTiep } from '../hoc-lieu.js';
+import { chuDiem, diemThi, mach, moThi, taiChang, tinhTrang, timCau, viecTiep } from '../hoc-lieu.js';
 import { bayNgay, chuoiNgay } from '../lich-on.js';
 import { coGiong, tenGiong } from '../giong-noi.js';
 import { saoLa } from '../nhan-vat.js';
@@ -82,7 +82,14 @@ async function theHomNay() {
   const n = kho().ngay[ngayISO()], m = mach.find((x) => x.id === kho().mach) || mach[0], t = await viecTiep(m), ds = cacCon();
   return h('section.rong.hom-nay', {}, ds.length > 1 ? h('div.hang-nut', {}, ds.map((d) => h('button.nut-phu', { type: 'button', 'aria-pressed': String(d.dang), onclick: () => { chonCon(d.id); location.hash = '#/'; } }, d.ten))) : null,
     h('h2', {}, n && n.cau ? `Hôm nay ${kho().ten} đã học ${phut(n.giay) || 'chưa tới 1'} phút, làm ${n.cau} câu, đúng ngay ${n.dung} câu` : `Hôm nay ${kho().ten} chưa làm câu nào`),
-    t ? h('p', {}, `Đang ở chặng ${m.chang.indexOf(t.chang) + 1} trên ${m.chang.length}: ${t.chang.ten}. Việc tiếp theo: ${t.ten}.`) : h('p', {}, 'Đã lấy đủ sao của mạch này.'));
+    t && t.loai === 'thi' ? h('p', {}, `Đã qua đủ ${m.chang.length} chặng của núi ${m.ten}. Việc tiếp theo: ${t.ten}.`) : t ? h('p', {}, `Đang ở chặng ${m.chang.indexOf(t.chang) + 1} trên ${m.chang.length}: ${t.chang.ten}. Việc tiếp theo: ${t.ten}.`) : h('p', {}, 'Đã lấy đủ sao của mạch này.'));
+}
+
+// Điểm bài thi cuối núi, nằm sau các chặng của núi đó
+function dongThi(m) {
+  const t = diemThi(m), cuoi = t && t.ds[t.ds.length - 1];
+  return h('li.thi' + (t ? '.xong' : ''), {}, h('span.so-chang', { 'aria-hidden': 'true' }, hinhMau('dinh')), h('b', {}, 'Bài thi cuối núi'),
+    h('span.tt-chang', {}, h('span.phu', {}, t ? (t.ds.length < 2 ? `Thi ngày ${+cuoi.ngay.slice(8)}/${+cuoi.ngay.slice(5, 7)}` : `Thi ${t.ds.length} lần${cuoi.diem < t.cao ? `, vừa rồi ${chuDiem(cuoi.diem)}` : ''}`) : moThi(m) ? 'Chưa thi' : 'Chưa mở'), t ? h('b.diem', {}, `${chuDiem(t.cao)} điểm`) : null));
 }
 
 async function trang(goc) {
@@ -131,7 +138,7 @@ async function trang(goc) {
       homNayXa,
       h('section.rong.bay-ngay', {}, h('h2', {}, 'Số phút học 7 ngày qua'),
         h('dl.so-lieu', {}, [['Tổng cộng', `${phut(tong.giay)} phút`], ['Đúng ngay lần đầu', tong.cau ? `${Math.round((tong.dung / tong.cau) * 100)}%` : 'Chưa có'], ['Chuỗi ngày học', `${chuoiNgay()} ngày`], ['Nghe hết bài giảng', `${nghe} lần`]].map(([t, so]) => h('div', {}, h('dt', {}, t), h('dd', {}, so)))), bieuDo()),
-      h('section.rong', {}, h('h2', {}, 'Các chặng'), mach.map((m) => [mach.length > 1 ? h('h3.ten-mach', {}, m.ten) : null, h('ol.cac-chang', {}, cacChang.filter((x) => x.m === m).map((x) => { const t = tinhTrang(x.c.id).sao, tt = trangThai(x); return h('li' + (t ? '.xong' : tt === 'Chưa học' ? '' : '.dang'), {}, h('span.so-chang', { 'aria-hidden': 'true' }, String(m.chang.indexOf(x.c) + 1)), h('b', {}, x.c.ten), h('span.tt-chang', {}, h('span.phu', {}, tt), sao(t))); }))])),
+      h('section.rong', {}, h('h2', {}, 'Các chặng'), mach.map((m) => [mach.length > 1 ? h('h3.ten-mach', {}, m.ten) : null, h('ol.cac-chang', {}, cacChang.filter((x) => x.m === m).map((x) => { const t = tinhTrang(x.c.id).sao, tt = trangThai(x); return h('li' + (t ? '.xong' : tt === 'Chưa học' ? '' : '.dang'), {}, h('span.so-chang', { 'aria-hidden': 'true' }, String(m.chang.indexOf(x.c) + 1)), h('b', {}, x.c.ten), h('span.tt-chang', {}, h('span.phu', {}, tt), sao(t))); }), m.thi ? dongThi(m) : null)])),
       h('section', {}, h('h2', {}, 'Phần đang yếu'), yeu.length ? h('ul.ds', {}, yeu.map((t) => h('li', {}, h('b', {}, t.ten), h('span.phu', {}, `${t.chang}. Sai ${t.s} trong ${t.d + t.s} lần làm`)))) : null, yeu.length ? (yeu.length < 4 ? h('div.chua-co.loi-khuyen', {}, saoLa('chao'), h('p', {}, 'Cho cháu nghe lại bài giảng phần này, rồi mới làm bài.')) : null) : h('div.chua-co', {}, saoLa('chao'), h('p', {}, tong.cau ? 'Chưa thấy phần nào yếu rõ rệt.' : 'Cháu làm vài lượt thì mục này mới có số liệu.'))),
       h('section', {}, h('h2', {}, 'Phần thưởng'), h('p', {}, `Mỗi câu đúng ngay được 10 m, mỗi lượt khoảng 50 đến 70 m. Cháu đang ở ${kho().met.toLocaleString('vi-VN')}\u00a0m.`), dsQua, xem && !kho().thuong.length ? h('p.phu', {}, 'Chưa đặt phần thưởng nào.') : null,
         xem ? null : h('form.them-qua', { onsubmit: (e) => { e.preventDefault(); const m = parseInt(met.value, 10), q = qua.value.trim(); if (!(m > 0) || !q) return; kho().thuong.push({ met: m, qua: q, nhan: false }); luu(); met.value = qua.value = ''; veQua(); } }, h('div.o-moc', {}, h('label', { for: 'q-met' }, 'Mốc (m)'), met), h('div', {}, h('label', { for: 'q-ten' }, 'Phần thưởng'), qua), h('button.nut.vien', { type: 'submit' }, 'Thêm'))),

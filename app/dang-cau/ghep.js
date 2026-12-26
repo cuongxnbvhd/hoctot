@@ -3,10 +3,10 @@ import { h, chu } from '../dom.js';
 import { tron } from '../tao-cau.js';
 
 export default {
-  ve(khung, cau, doi) {
+  ve(khung, cau, doi, nho) {
     const n = cau.cap.length;
-    const thuTu = [tron([...Array(n).keys()]), tron([...Array(n).keys()])];
-    const noi = {};          // trái -> phải
+    const thuTu = nho ? nho.thuTu : [tron([...Array(n).keys()]), tron([...Array(n).keys()])];
+    const noi = nho ? { ...nho.noi } : {};          // trái -> phải
     const chac = new Set();
     let cho = null;          // {ben, i} đang chờ ghép
     const nut = [{}, {}];
@@ -36,6 +36,7 @@ export default {
     const dungHet = () => Object.keys(noi).filter((t) => noi[t] === +t);
     return {
       san: () => Object.keys(noi).length === n,
+      lay: () => ({ thuTu, noi: { ...noi } }),
       cham: () => { const d = dungHet().length; return d === n ? { dung: true } : { dung: false, vi: d ? `Đã đúng ${d} cặp. Em ghép lại những cặp còn lại.` : 'Chưa có cặp nào đúng. Em thử tính từng ô bên trái trước.' }; },
       thuLai() { const d = dungHet(); Object.keys(noi).forEach((t) => { if (!d.includes(t)) delete noi[t]; }); d.forEach((t) => chac.add(+t)); cho = null; ve(); },
       hien() { for (let i = 0; i < n; i++) noi[i] = i; cho = null; ve(true); },

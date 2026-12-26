@@ -57,7 +57,7 @@ export function canhBanDo({ W, H, B, chang, X, Y, vt = -1 }) {
   const duong = (d, nen, vach) => `<g fill="none" stroke-linecap="round"><path d="${d}" stroke="${V}" stroke-width="${30 * k + 5}"/><path d="${d}" stroke="${nen}" stroke-width="${30 * k - 3}"/><path d="${d}" stroke="${vach}" stroke-width="4" stroke-dasharray="1 15"/></g>`;
   return {
     truoc: r.join(''), dinh: [xd, yd],
-    duong: (vt) => duong(`${doan(0, n - 1)}L${xd} ${yd + 100}`, '#FFE6AE', '#C98F3C') + (vt > 0 ? duong(doan(0, vt), '#FF7A2B', '#FFFFFF') : '') + co(xd, yd + 4, 1.05 * k),
+    duong: (vt, toiDinh) => duong(`${doan(0, n - 1)}L${xd} ${yd + 100}`, '#FFE6AE', '#C98F3C') + (vt > 0 ? duong(doan(0, vt) + (toiDinh ? `L${xd} ${yd + 100}` : ''), '#FF7A2B', '#FFFFFF') : '') + co(xd, yd + 4, 1.05 * k),
   };
 }
 

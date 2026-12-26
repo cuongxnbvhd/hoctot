@@ -1,10 +1,10 @@
 // Đọc các file trong noi-dung/. Thêm môn, thêm mạch, thêm chặng chỉ cần thêm file, không sửa mã.
-import { kho } from './kho.js';
+import { baiDo, kho } from './kho.js';
 
 const tai = async (d) => { const r = await fetch('noi-dung/' + d); if (!r.ok) throw new Error('Không mở được ' + d); return r.json(); };
 export let mach = [];      // mọi mạch của mọi môn
 export let nui = [];
-const noi = {};            // mã chặng -> { chang, mach }
+const noi = {};            // mã chặng, mã bài thi -> { chang, mach }
 const daTai = {};
 
 export async function khoiTao() {
@@ -12,7 +12,7 @@ export async function khoiTao() {
   mach = [];
   for (const m of await tai('mon.json')) {
     const ml = await tai(`${m.thu_muc}/muc-luc.json`);
-    ml.mach.forEach((x) => { const y = { ...x, mon: m }; mach.push(y); y.chang.forEach((c) => { noi[c.id] = { chang: c, mach: y }; }); });
+    ml.mach.forEach((x) => { const y = { ...x, mon: m }; mach.push(y); [...y.chang, ...(y.thi ? [y.thi] : [])].forEach((c) => { noi[c.id] = { chang: c, mach: y }; }); });
   }
 }
 export const timChang = (id) => noi[id];
@@ -33,6 +33,12 @@ export const yXong = (chang, y) => !!kho().y[`${chang.id}/${y.id}`];
 export const chuaQua = (m) => m.chang.find((c) => !tinhTrang(c.id).sao);
 export const daMo = (m, c) => { const x = chuaQua(m); return !x || tinhTrang(c.id).sao > 0 || c === x; };
 
+// Bài thi cuối núi: mở khi mọi chặng đã có sao. Kết quả: { cao: điểm cao nhất, ds: [{ ngay, diem }] }
+export const THI = { cau: 20, phut: 25 };
+export const moThi = (m) => !!m.thi && !chuaQua(m);
+export const diemThi = (m) => kho().thi[m.id] || null;
+export const chuDiem = (x) => x.toLocaleString('vi-VN');
+
 // Việc nên làm tiếp trong một mạch
 export async function viecTiep(m) {
   for (const c of m.chang) {
@@ -45,6 +51,10 @@ export async function viecTiep(m) {
     if (y) return { loai: 'y', chang: c, y, ten: y.ten, phut: 12 };
     return { loai: 'thu-thach', chang: c, ten: 'Thử thách lên đỉnh chặng', phut: 8 };
   }
+  const thi = (ten) => ({ loai: 'thi', mach: m, ten, phut: THI.phut }), t = diemThi(m);
+  if (m.thi && baiDo(m.id)) return thi('Làm tiếp bài thi');
+  if (m.thi && !t) return thi('Bài thi lên đỉnh núi');
   const c = m.chang.find((x) => tinhTrang(x.id).sao < 3);
-  return c ? { loai: 'thu-thach', chang: c, ten: 'Thử thách lấy đủ 3 sao', phut: 8 } : null;
+  if (c) return { loai: 'thu-thach', chang: c, ten: 'Thử thách lấy đủ 3 sao', phut: 8 };
+  return m.thi && t.cao < 10 ? thi('Thi lại lấy điểm 10') : null;
 }

@@ -14,6 +14,13 @@ export function h(the, tt, ...con) {
   con.flat(9).forEach((c) => { if (c != null && c !== false) e.append(c.nodeType ? c : String(c)); });
   return e;
 }
+// Hộp hỏi nhỏ giữa màn. nut: [chữ, việc làm, nút phụ hay không]; chạm ra ngoài thì đóng lại
+export function hopHoi(ten, loi, nut) {
+  const dong = () => nen.remove();
+  const nen = h('div.nen-mo', { onclick: (e) => { if (e.target === nen) dong(); } }, h('section.tam.nho', { role: 'dialog', 'aria-label': ten }, h('h2', {}, ten), h('p', {}, loi),
+    h('footer', {}, nut.map(([chuNut, lam, phu]) => h('button.nut' + (phu ? '.vien' : ''), { type: 'button', onclick: () => { dong(); if (lam) lam(); } }, chuNut)))));
+  document.body.append(nen);
+}
 // Thẻ có chữ xen công thức
 export const chu = (the, s, tt) => h(the, { ...tt, html: chuHtml(s) });
 

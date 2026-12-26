@@ -2,7 +2,7 @@
 export const TRA_LOI = `
  const K=await import('/app/kho.js'), H=await import('/app/hoc-lieu.js'), D=(await import('/app/dang-cau/index.js')).default, dom=await import('/app/dom.js'), CT=await import('/app/cong-thuc.js');
  if(!window.T){
-  for(const k of Object.keys(D)){ const v=D[k].ve; D[k].ve=(a,c,b)=>{ window.cauNay=c; return v(a,c,b); }; }
+  for(const k of Object.keys(D)){ const v=D[k].ve; D[k].ve=(a,c,...b)=>{ window.cauNay=c; return v(a,c,...b); }; }
   const chuCua=(s)=>dom.chu('span',s).innerHTML, w=(ms)=>new Promise(r=>setTimeout(r,ms));
   const bam=(nut,s)=>{ const e=[...nut].find(b=>b.innerHTML===chuCua(s)&&!b.disabled); if(!e) throw new Error('không thấy nút '+s); e.click(); };
   const go=(s)=>[...s].forEach(c=>dispatchEvent(new KeyboardEvent('keydown',{key:c,bubbles:true})));

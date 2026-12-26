@@ -8,6 +8,7 @@ import { coKho, khoiDongGui, taiKhoan } from './dong-bo.js';
 import { batCheDoXem, coCon, manChuaCo, manDangNhap } from './man-hinh/bo-me.js';
 import { manBanDo } from './man-hinh/ban-do.js';
 import { manHoc } from './man-hinh/luot-hoc.js';
+import { manThi } from './man-hinh/bai-thi.js';
 import { manPhuHuynh } from './man-hinh/phu-huynh.js';
 
 const goc = document.getElementById('man');
@@ -25,7 +26,7 @@ async function chuyen() {
       if (dangXem()) veBanGoc();        // bỏ mọi thứ bố mẹ vừa làm thử
     } else if (man === 'dang-nhap' && coKho()) return manDangNhap(goc, chuyen);
     if (!kho().ten) return chao();
-    if (man === 'hoc') dangMo = await manHoc(goc, { loai: ts[0], idChang: ts[1], idY: ts[2] });
+    if (man === 'hoc') dangMo = await (ts[0] === 'thi' ? manThi(goc, ts[1]) : manHoc(goc, { loai: ts[0], idChang: ts[1], idY: ts[2] }));
     else if (man === 'phu-huynh') dangMo = manPhuHuynh(goc);
     else dangMo = await manBanDo(goc);
   } catch (e) {

@@ -6,7 +6,9 @@ import { mach, tinhTrang } from '../hoc-lieu.js';
 export const cacMon = () => [...new Set(mach.map((m) => m.mon))];
 export const mauMon = (mon) => mon.mau || '#1B6BE8';
 export const demSao = (m) => m.chang.reduce((a, c) => a + tinhTrang(c.id).sao, 0);
-const demChang = (m) => m.chang.filter((c) => tinhTrang(c.id).sao > 0).length;
+export const demChang = (m) => m.chang.filter((c) => tinhTrang(c.id).sao > 0).length;
+
+export const tranhNui = (m, dang = false) => h('span.tranh-nui', { html: nuiNho({ lop: m.chang.map((c) => c.lop), xong: demChang(m), i: mach.filter((x) => x.mon === m.mon).indexOf(m), dang }) });
 
 // Hàng thẻ môn. Mới có một môn thì vẫn hiện một thẻ, thêm môn thì thêm thẻ
 export const theMon = (dang, chon) => h('div.the-mon', {}, cacMon().map((x) => h('button', { type: 'button', 'aria-pressed': String(x === dang), onclick: () => chon(x) }, x.ten)));
@@ -17,11 +19,11 @@ export function moChonNui(m, chon) {
   const than = h('div.day-nui', {});
   const tam = h('section.tam.tam-nui', { role: 'dialog', 'aria-label': 'Chọn núi để leo' });
   const nen = h('div.nen-mo', { onclick: (e) => { if (e.target === nen) dong(); } }, tam);
-  const the = (x, i) => {
+  const the = (x) => {
     const xong = demChang(x), n = x.chang.length, lop = x.chang.map((c) => c.lop), dau = Math.min(...lop), cuoi = Math.max(...lop);
     const nhan = x === m ? ['dang', 'Đang leo'] : xong === n ? ['xong', 'Đã xong'] : null;
     return h('button.the-nui' + (x === m ? '.dang' : ''), { type: 'button', onclick: () => { dong(); chon(x); } },
-      h('span.tranh-nui', { html: nuiNho({ lop, xong, i, dang: x === m }) }),
+      tranhNui(x, x === m),
       h('b', {}, x.ten), h('span.lop-nui', {}, h('span.phu', {}, dau === cuoi ? `Lớp ${dau}` : `Lớp ${dau} đến ${cuoi}`), nhan ? h('span.nhan-nui.' + nhan[0], {}, nhan[1]) : null),
       h('span.so-nui', {}, h('span', {}, `${xong}/${n} chặng`), h('span', {}, hinhMau('sao'), `${demSao(x)}/${n * 3}`)));
   };

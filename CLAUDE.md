@@ -57,6 +57,7 @@ Phiên sau cứ theo, không hỏi lại, không tự đổi. Anh chốt thêm �
 - Cột bên phải bản đồ (26/12/2026): một khung gồm thẻ môn, núi đang leo, việc tiếp theo; dưới là câu cần ôn, chuỗi ngày, độ cao, quà. Nút mũi tên mở tấm "Chọn núi để leo". Thêm mạch, thêm môn thì cột vẫn cao như cũ, không xếp nút dọc xuống cột nữa.
 - Thẻ môn "Toán" luôn hiện, dù mới có một môn (26/12/2026).
 - Trên bản đồ không để thứ gì che nhau: nhãn lớp, biển đỉnh núi, sao la (26/12/2026).
+- Trang Phụ huynh (26/12/2026): chia mục Tổng quan, Bài viết, Bài học, Quà, Cài đặt, mỗi lần mở một mục. Hàng mục luôn nằm trên, cả trên điện thoại. Màu nhẹ, viền mảnh cho bố mẹ; phần của cháu vẫn kiểu truyện tranh. Danh sách dài thì gom lại (bài theo tháng, chặng theo núi), nút cùng hàng thì bằng nhau.
 
 **Tiếng**
 - Nén nhẹ khoảng 34 kbps, anh đã nghe so sánh (26/12/2026). `cong-cu/tao-giong.py` tự làm, đừng đổi kiểu nén, đừng bỏ khung ghi độ dài ở đầu file (hàm `ghi_dai`): thiếu nó thì chữ chạy lệch lời tới ba giây.
@@ -122,8 +123,8 @@ Cây nội dung: môn → **mạch** (một ngọn núi) → **chặng** (một 
 | `app/hinh-ve.js` | Hình vẽ từ dữ liệu. Đã có `thanh` (thanh chia phần), `truc` (trục số), `bang` (bảng giá trị), `toado` (mặt phẳng toạ độ), `phang` (hình phẳng, hình tròn, hình khối vẽ chếch; mã nằm ở `app/hinh-phang.js`), biểu đồ `cot`, `doan`, `quat`, `tranh` và đồ vật `vat` (mã nằm ở `app/bieu-do.js`), câu tách phần `cau`, trang vở `vo` |
 | `app/bai-viet.js` | Bài viết tay môn Văn: ảnh trang vở cất trong máy (IndexedDB), gửi lên kho gia đình, lấy nhận xét về, chữ sai thành câu ôn |
 | `app/dang-cau/` | Sáu dạng câu hỏi |
-| `app/man-hinh/` | Bản đồ `ban-do.js`, tấm chọn núi `chon-nui.js`, giảng bài `giang-bai.js`, chọn câu và làm bài `luot-hoc.js`, bài thi `bai-thi.js`, màn kết quả `ket-qua.js`, viết vở `viet-vo.js`, bố mẹ chấm `cham-bai.js`, con xem nhận xét `nhan-xet.js`, phụ huynh `phu-huynh.js`, bố mẹ xem `bo-me.js` |
-| `app/giao-dien.css`, `nhan-vat.js`, `canh-nui.js` | Màu sắc và nút, chú sao la, cảnh núi (đã có màu cho lớp 6 đến 9) |
+| `app/man-hinh/` | Bản đồ `ban-do.js`, tấm chọn núi `chon-nui.js`, giảng bài `giang-bai.js`, chọn câu và làm bài `luot-hoc.js`, bài thi `bai-thi.js`, màn kết quả `ket-qua.js`, viết vở `viet-vo.js`, bố mẹ chấm `cham-bai.js`, con xem nhận xét `nhan-xet.js`, trang phụ huynh chia mục `phu-huynh.js` (mục Bài viết ở `cham-bai.js`, mục Cài đặt ở `cai-dat.js`), bố mẹ xem `bo-me.js` |
+| `app/giao-dien.css`, `nhan-vat.js`, `canh-nui.js` | Màu sắc và nút, chú sao la, cảnh núi (đã có màu cho lớp 6 đến 9). Màu dịu của trang phụ huynh đặt lại ngay ở `.phu-huynh`, sửa ở đó thì không đụng màn của cháu |
 | `app/dong-bo.js`, `cau-hinh.js` | Gửi tiến độ lên Firebase bằng REST. Khoá web để công khai là bình thường, dữ liệu được giữ bằng luật trong `cong-cu/luat-firestore.txt` |
 | `cong-cu/` | Soát, đóng gói (tạo `sw.js`, file này không nằm trong git), máy chủ thử, tạo tiếng; `thu/` là các bộ thử chạy bằng Chrome ẩn |
 | `.github/workflows/phat-hanh.yml` | Đẩy lên nhánh `main` là GitHub soát lại rồi phát hành |

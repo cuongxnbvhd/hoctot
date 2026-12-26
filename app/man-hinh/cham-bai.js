@@ -1,22 +1,46 @@
 // BỐ MẸ CHẤM BÀI VIẾT TAY: ảnh trang vở bên trái; đáp án mẫu, các mục Đạt / Chưa, lời nhận xét soạn sẵn bên phải.
 // Mở được ở máy của bố mẹ, hoặc ngay trên máy của con trong trang Phụ huynh.
 import { h, hinh } from '../dom.js';
+import { saoLa } from '../nhan-vat.js';
 import { dangXem, kho } from '../kho.js';
 import { veHinh } from '../hinh-ve.js';
 import { cachDay } from '../dong-bo.js';
 import { baiCho, guiNhanXet, layAnh, nhanXet, soanLoi } from '../bai-viet.js';
 import { deCua, moAnh, moNhanXet } from './nhan-xet.js';
 
-// Mục "Bài viết" ở trang phụ huynh. Chưa có bài nào thì không hiện
-export async function theBaiViet(goc, veLai) {
-  const ds = await Promise.all(kho().viet.bai.slice(-6).reverse().map(async (b) => ({ b, de: await deCua(b).then((x) => x.de.hoi).catch(() => null) }))), cho = baiCho().length;
-  if (!ds.length) return null;
-  return h('section.rong.bai-viet', {}, h('h2', {}, cho ? `Bài viết tay: ${cho} bài chờ bố mẹ xem` : 'Bài viết tay của con'), h('ul.ds-qua', {}, ds.filter((x) => x.de).map(({ b, de }) => h('li', {}, h('span', {}, h('b', {}, de), h('span.phu', {}, ` Nộp ${cachDay(b.luc)}`)),
-    nhanXet(b) ? h('button.nut-phu', { type: 'button', onclick: () => moNhanXet(b, false) }, 'Đã chấm, xem lại') : h('button.nut', { type: 'button', onclick: () => manCham(goc, b, veLai) }, 'Xem và chấm')))));
+const chuNgay = (d) => `${d.getDate()}/${d.getMonth() + 1}`, chuThang = (d) => `Tháng ${d.getMonth() + 1}${d.getFullYear() === new Date().getFullYear() ? '' : ` năm ${d.getFullYear()}`}`;
+let thangMo = null;      // tháng nào đang mở ở danh sách bài đã chấm
+
+// Mở bài chờ lâu nhất để chấm. Hết bài chờ thì quay về
+export const chamTiep = (goc, veLai) => (baiCho().length ? manCham(goc, baiCho()[0], veLai).catch(veLai) : veLai());
+
+// MỤC "BÀI VIẾT" của trang phụ huynh: bài chờ chấm nằm trên, bài cũ trước; bài đã chấm gom theo tháng, chạm vào tháng mới mở
+export async function mucBaiViet({ goc, veLai }) {
+  const ds = (await Promise.all(kho().viet.bai.map(async (b) => ({ b, d: new Date(b.luc), nx: nhanXet(b), ...(await deCua(b).catch(() => ({}))) })))).filter((x) => x.de);
+  if (!ds.length) return [h('section.rong', {}, h('div.chua-co', {}, saoLa('chao'), h('p', {}, 'Con chưa nộp bài viết nào. Bài viết tay nằm trong môn Văn, con nộp là bố mẹ thấy ở đây.')))];
+  const cho = ds.filter((x) => !x.nx), xong = ds.filter((x) => x.nx).reverse(), thang = [...new Set(xong.map((x) => chuThang(x.d)))];
+  const hang = (x, phu, nut) => h('li', {}, h('span', {}, h('b', {}, x.de.hoi), h('span.phu', {}, phu)), nut);
+  const theCho = h('section.rong.bai-cho', {}, h('h2', {}, cho.length ? `Chờ chấm: ${cho.length} bài` : 'Không còn bài nào chờ chấm'), cho.length ? h('ul.ds-bai', {}, cho.map((x) => hang(x, `Nộp ${cachDay(x.b.luc)}`, h('button.nut', { type: 'button', onclick: () => manCham(goc, x.b, veLai) }, 'Chấm')))) : h('p.phu', {}, 'Con nộp bài mới thì bài hiện ở đây.'));
+  if (!xong.length) return [theCho];
+  if (!thang.includes(thangMo)) thangMo = thang[0];
+  const cacThang = h('ul.cac-thang'), ve = () => cacThang.replaceChildren(...thang.map((t) => {
+    const cua = xong.filter((x) => chuThang(x.d) === t), mo = t === thangMo;
+    return h('li' + (mo ? '.mo' : ''), {}, h('button.hang-thang', { type: 'button', 'aria-expanded': String(mo), onclick: () => { thangMo = mo ? '' : t; ve(); } }, h('b', {}, t), h('span.phu', {}, `${cua.length} bài`), hinh('xuong')),
+      mo ? h('ul.ds-bai', {}, cua.map((x) => { const dat = x.nx.dat.filter(Boolean).length, tong = x.nx.dat.length; return hang(x, `Ngày ${chuNgay(x.d)}, ${dat === tong ? 'đạt đủ các mục' : `đạt ${dat} trên ${tong} mục`}`, h('button.nut-phu', { type: 'button', onclick: () => moNhanXet(x.b, false) }, 'Xem lại')); })) : null);
+  }));
+  ve();
+  return [theCho, h('section.rong', {}, h('h2', {}, `Đã chấm: ${xong.length} bài`), tomTat(xong), cacThang)];
+}
+// Nhìn lại các bài đã chấm: mục nào con hay thiếu (8 bài gần đây), chữ nào hay sai
+function tomTat(xong) {
+  const thieu = {}, gan = xong.slice(0, 8);
+  gan.forEach((x) => x.viet.muc.forEach((m, i) => { if (x.nx.dat[i] === false) thieu[m.ten] = (thieu[m.ten] || 0) + 1; }));
+  const [ten, n] = Object.entries(thieu).sort((a, b) => b[1] - a[1])[0] || [], chu = [...new Set(xong.flatMap((x) => (x.nx.sai || []).map(([, dung]) => dung)))].slice(0, 5);
+  return n > 1 || chu.length ? h('div.tom-tat', {}, n > 1 ? h('p', {}, h('b', {}, 'Con hay thiếu: '), `mục ${ten}, ${n} trong ${gan.length} bài gần đây.`) : null, chu.length ? h('p', {}, h('b', {}, 'Chữ hay viết sai: '), `${chu.join(', ')}.`) : null) : null;
 }
 
-async function manCham(goc, b, veLai) {
-  const { viet, de, phe } = await deCua(b), dat = viet.muc.map(() => null), xa = dangXem();
+async function manCham(goc, b, veLai, vuaXong = false) {
+  const { viet, de, phe } = await deCua(b), dat = viet.muc.map(() => null), xa = dangXem(), con = baiCho().length;
   let chu = null, tuSua = false;
   const loi = h('textarea', { id: 'loi-nx', rows: '4', oninput: () => { tuSua = true; } }), bao = h('p.bao-loi-dn', { role: 'alert' });
   const nutGui = h('button.nut.lon', { type: 'button', disabled: true, onclick: gui }, xa ? 'Gửi cho con' : 'Lưu nhận xét');
@@ -29,7 +53,9 @@ async function manCham(goc, b, veLai) {
   async function gui() {
     nutGui.disabled = true; bao.textContent = '';
     const sai = [...cacChu.children].map((d) => [...d.querySelectorAll('input')].map((x) => x.value.trim())).filter(([x, y]) => x && y);
-    try { await guiNhanXet(b, { luc: new Date().toISOString(), dat, chu, sai, loi: loi.value.trim() || soanLoi(viet, dat, chu) }); veLai(); } catch (e) { bao.textContent = `Chưa gửi được. ${e.message}`; nutGui.disabled = false; }
+    try { await guiNhanXet(b, { luc: new Date().toISOString(), dat, chu, sai, loi: loi.value.trim() || soanLoi(viet, dat, chu) }); } catch (e) { bao.textContent = `Chưa gửi được. ${e.message}`; nutGui.disabled = false; return; }
+    const tiep = baiCho()[0];      // còn bài chờ thì mở luôn bài kế tiếp
+    if (tiep) manCham(goc, tiep, veLai, true).catch(veLai); else veLai();
   }
   const khungAnh = h('div.khung-anh');
   async function veAnh() {
@@ -42,7 +68,7 @@ async function manCham(goc, b, veLai) {
   }
   veAnh();
   goc.replaceChildren(h('section.phu-huynh.cham-bai', {},
-    h('header', {}, h('button.nut-tron', { type: 'button', 'aria-label': 'Quay lại', onclick: veLai }, hinh('lui')), h('h1', {}, `Bài viết của ${kho().ten}`)),
+    h('header', {}, h('button.nut-tron', { type: 'button', 'aria-label': 'Quay lại', onclick: veLai }, hinh('lui')), h('div', {}, h('h1', {}, `Bài viết của ${kho().ten}`), h('p.phu', { role: 'status' }, `${vuaXong ? (xa ? 'Đã gửi bài trước. ' : 'Đã lưu bài trước. ') : ''}${con > 1 ? `Còn ${con} bài chờ chấm.` : vuaXong ? 'Đây là bài cuối.' : ''}`))),
     h('div.hai-cham', {},
       h('div', {}, h('section', {}, h('p.phu', {}, 'Đề bài'), h('h2', {}, de.hoi), h('p', {}, 'Con chọn: ', h('b', {}, phe.ten)), khungAnh)),
       h('div', {},

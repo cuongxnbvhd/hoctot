@@ -63,7 +63,7 @@ async function veThanh() {
   const cho = c && !trongBai && !so ? baiCho().length : 0;
   const cap = c ? `Cập nhật ${cachDay(c.luc)}` : '';
   dong.replaceChildren(h('b', {}, !c ? 'Chưa có tiến độ' : trongBai ? 'Đang xem thử' : hoc ? `${c.ten} đang học` : `App của ${c.ten}`),
-    trongBai ? h('span', {}, 'Không tính vào tiến độ của con') : cho ? h('a', { href: '#/phu-huynh' }, `Có ${cho} bài viết chờ bố mẹ xem`) : hoc && !loi ? h('a', { href: c.dang }, hoc) : h('span', {}, loi ? `${loi} ${cap}` : cap));
+    trongBai ? h('span', {}, 'Không tính vào tiến độ của con') : cho ? h('a', { href: '#/phu-huynh/bai-viet' }, `Có ${cho} bài viết chờ bố mẹ xem`) : hoc && !loi ? h('a', { href: c.dang }, hoc) : h('span', {}, loi ? `${loi} ${cap}` : cap));
   thanh.querySelector('.den-so').textContent = so ? 'Bản đồ' : 'Số liệu';
 }
 
@@ -87,5 +87,5 @@ export const cacCon = () => ds.map((d) => ({ id: d.id, ten: d.ten, luc: d.luc, d
 export function chonCon(id) { chon = id; localStorage.setItem(KHOA, JSON.stringify({ ds, chon })); xemKho(con().dl); veThanh(); }
 export function manChuaCo(goc) {
   goc.replaceChildren(h('div.bao-loi', {}, saoLa('nghi'), h('h1', {}, 'Chưa có tiến độ của con'),
-    h('p', {}, loi || `Trên iPad của con: mở app, vào Phụ huynh, tìm mục "Bố mẹ xem từ xa" và đăng nhập bằng ${taiKhoan().email}. Màn này sẽ tự hiện ra sau khoảng một phút.`)));
+    h('p', {}, loi || `Trên iPad của con: mở app, vào Phụ huynh, mở mục Cài đặt, ở khung "Bố mẹ xem từ xa" đăng nhập bằng ${taiKhoan().email}. Màn này sẽ tự hiện ra sau khoảng một phút.`)));
 }

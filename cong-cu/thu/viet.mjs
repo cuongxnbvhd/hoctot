@@ -23,14 +23,14 @@ async function toiChup(m, y, chon, anh) {
   if (y.viet.hai_bai) { await m.js(`document.querySelectorAll('.bai-mau')[1].click()`); if (anh) await m.chup(anh + '-hai-bai.png'); await tran(m, 'hai bài'); await m.nut('Chụp trang vở'); await W(200); }
 }
 const dangNhap = async (m, nut) => { await m.dien('#dn-email', 'giadinh@vidu.test'); await m.dien('#dn-mk', 'thu-matkhau-1'); await m.nut(nut); };
-const vaoPH = async (m) => { await m.js(`location.hash='#/phu-huynh'`); await m.doi(`!!document.querySelector('.ban-phim')`); await m.ma(MA); return m.doi(`!!document.querySelector('.luoi')`); };
+const vaoPH = async (m, muc) => { await m.js(`location.hash='#/phu-huynh/${muc}'`); await m.doi(`!!document.querySelector('.ban-phim')`); await m.ma(MA); return m.doi(`!!document.querySelector('.luoi')`); };
 const cham = async (m, dat, chu, sai) => { await m.doi(`!!document.querySelector('.cham-bai')`); await m.js(`const h=[...document.querySelectorAll('.chon-mot')];${JSON.stringify(dat)}.forEach((d,i)=>h[i].children[d?0:1].click());h[h.length-1].children[${chu}].click();const o=document.querySelectorAll('.cac-chu input');${JSON.stringify(sai || [])}.forEach((s,i)=>{o[i].value=s})`); };
 
 async function chinh() {
   const ip = await c.may('iPad', 1024, 768, url), dt = await c.may('điện thoại', 390, 844, url);
   await ip.mo(); await ip.kho({ tieng: false, ma: MA }); await ip.mo();
-  await vaoPH(ip); await dangNhap(ip, 'Bật xem từ xa'); dung('iPad bật được xem từ xa', await ip.doi(`document.body.innerText.includes('vừa xong')`));
-  dung('chưa có bài viết thì trang phụ huynh không hiện mục bài viết', !(await ip.js(`return !!document.querySelector('.bai-viet')`)));
+  await vaoPH(ip, 'cai-dat'); await dangNhap(ip, 'Bật xem từ xa'); dung('iPad bật được xem từ xa', await ip.doi(`document.body.innerText.includes('vừa xong')`));
+  await ip.nut('Bài viết'); dung('chưa có bài viết thì mục Bài viết nói rõ', await ip.doi(`document.body.innerText.includes('Con chưa nộp bài viết nào')`));
   // Học trọn ý a: giảng, câu hỏi, rồi viết
   await ip.js(`location.hash='#/'`); await ip.doi(`!!document.querySelector('.the-mon')`); await ip.nut('Văn'); dung('bấm thẻ Văn thì sang núi môn Văn', await ip.doi(`document.querySelector('.nui-dang').innerText.includes('Từ câu đến đoạn')`)); await ip.chup('viet-0-ban-do.png'); await tran(ip, 'bản đồ Văn');
   await ip.js(TRA_LOI); await ip.js(`location.hash='${U(ya)}'`); await ip.doi(`document.body.innerText.includes('làm bài luôn')||document.body.innerText.includes('Bỏ qua')`); await ip.js(`T.nut('Bỏ qua')`); await W(300);
@@ -49,13 +49,13 @@ async function chinh() {
 
   // Bố mẹ chấm trên điện thoại
   await dt.mo('#/dang-nhap'); await dangNhap(dt, 'Đăng nhập'); dung('điện thoại báo có bài chờ xem', await dt.doi(`(document.querySelector('.thanh-xem')||{innerText:''}).innerText.includes('Có 1 bài viết chờ bố mẹ xem')`), await dt.js(`return (document.querySelector('.thanh-xem')||{}).innerText`)); await dt.chup('viet-6-dt-bao.png');
-  await dt.js(`document.querySelector('.chu-thanh a').click()`); await dt.doi(`!!document.querySelector('.bai-viet')`); await tran(dt, 'mục bài viết'); await dt.js(`document.querySelector('.bai-viet').scrollIntoView()`); await dt.chup('viet-7-dt-muc.png'); await dt.nut('Xem và chấm');
+  await dt.js(`document.querySelector('.chu-thanh a').click()`); dung('chạm vào là tới thẳng mục Bài viết', await dt.doi(`!!document.querySelector('.bai-cho .nut')`)); await tran(dt, 'mục bài viết'); await dt.chup('viet-7-dt-muc.png'); await dt.js(`document.querySelector('.bai-cho .nut').click()`);
   dung('điện thoại mở được ảnh trang vở', await dt.doi(`!!document.querySelector('.khung-anh img')`)); await dt.chup('viet-8-dt-cham.png'); await tran(dt, 'chấm');
   dung('chưa chọn đủ thì chưa gửi được', await dt.js(`return document.querySelector('.hai-cham .nut.lon').disabled`));
   await cham(dt, [true, false, true], 1, ['chuột nhắc', 'chuột nhắt']); const loi = await dt.js(`return document.querySelector('#loi-nx').value`); dung('lời nhận xét soạn sẵn: một khen, một dặn', loi.includes(ya.viet.muc[1].sua) && [0, 2].some((i) => loi.includes(ya.viet.muc[i].khen)), loi);
   await dt.js(`document.querySelector('.phu-huynh').scrollTop=99999`); await dt.chup('viet-9-dt-loi.png'); await tran(dt, 'chấm xong');
   K.hong = true; await dt.nut('Gửi cho con'); dung('mất mạng lúc gửi: báo rõ, không mất lời đã gõ', await dt.doi(`document.querySelector('.bao-loi-dn').textContent.includes('Chưa gửi được')`) && (await dt.js(`return document.querySelector('#loi-nx').value`)) === loi); K.hong = false;
-  await dt.nut('Gửi cho con'); dung('gửi được, danh sách ghi đã chấm', await dt.doi(`document.body.innerText.includes('Đã chấm, xem lại')`)); dung('nhận xét lên kho', [...K.docs.keys()].some((k) => k.startsWith('cham:uidA/')));
+  await dt.nut('Gửi cho con'); dung('gửi được, danh sách ghi đã chấm', await dt.doi(`document.body.innerText.includes('Đã chấm: 1 bài')`)); dung('nhận xét lên kho', [...K.docs.keys()].some((k) => k.startsWith('cham:uidA/')));
 
   // Nhận xét về iPad
   await ip.js(`dispatchEvent(new Event('online'))`); dung('iPad tự hiện lời nhận xét ở bản đồ', await ip.doi(`!!document.querySelector('.tam-nx')&&document.querySelector('.tam-nx').innerText.includes(${JSON.stringify(loi.slice(0, 30))})`)); await W(500); await ip.chup('viet-10-nhan-xet.png'); await tran(ip, 'nhận xét');
@@ -67,7 +67,7 @@ async function chinh() {
   await ip.js(`location.hash='#/'`); await W(400); await ip.js(TRA_LOI); await ip.js(`location.hash='${U(yb)}'`); await W(700); await ip.js(`T.nut('Bỏ qua')`); await W(300); await lamCau(ip); await toiChup(ip, yb, [0, 0, 0], 'viet-b'); await chupGia(ip, 1600, 1200); await ip.doi(`!!document.querySelector('.anh-vo')`, 15000);
   K.hong = true; await ip.nut('Nộp bài'); dung('mất mạng vẫn nộp được', await ip.doi(`document.body.innerText.includes('Em viết xong bài rồi')`)); await W(600); dung('ảnh để dành trong máy', anhKho() === 1); K.hong = false; await ip.js(`dispatchEvent(new Event('online'))`); await W(1500); dung('có mạng lại thì gửi bù ảnh', anhKho() === 2, anhKho());
   // Chấm ngay trên iPad của con
-  await ip.js(`location.hash='#/'`); await W(400); await vaoPH(ip); await ip.nut('Xem và chấm'); dung('chấm ngay trên iPad: thấy ảnh', await ip.doi(`!!document.querySelector('.khung-anh img')`)); await cham(ip, [true, true, true, true], 0); await ip.chup('viet-12-ipad-cham.png'); await tran(ip, 'chấm trên iPad'); await ip.nut('Lưu nhận xét'); await ip.doi(`!!document.querySelector('.luoi')`); await ip.js(`location.hash='#/'`); dung('con về bản đồ là thấy lời nhận xét', await ip.doi(`!!document.querySelector('.tam-nx')`)); await ip.nut('Em xem rồi'); await W(300);
+  await ip.js(`location.hash='#/'`); await W(400); await vaoPH(ip, 'tong-quan'); await ip.nut('Chấm ngay'); dung('chấm ngay trên iPad: thấy ảnh', await ip.doi(`!!document.querySelector('.khung-anh img')`)); await cham(ip, [true, true, true, true], 0); await ip.chup('viet-12-ipad-cham.png'); await tran(ip, 'chấm trên iPad'); await ip.nut('Lưu nhận xét'); await ip.doi(`!!document.querySelector('.luoi')`); await ip.js(`location.hash='#/'`); dung('con về bản đồ là thấy lời nhận xét', await ip.doi(`!!document.querySelector('.tam-nx')`)); await ip.nut('Em xem rồi'); await W(300);
   // Không chụp được thì nộp không ảnh
   await ip.js(`location.hash='${U(ya)}'`); await W(700); await ip.js(`T.nut('Bỏ qua')`); await W(300); await lamCau(ip); await toiChup(ip, ya, [1, 1, 1]); await ip.nut('Không chụp được'); await W(200); await ip.nut('Nộp không có ảnh'); dung('không chụp được vẫn nộp được', await ip.doi(`document.body.innerText.includes('Em đưa vở cho bố mẹ xem')`)); dung('đã có ba bài', (await kho(ip, 'viet.bai.length')) === 3);
   await ip.js(`location.hash='#/'`); await W(2600);

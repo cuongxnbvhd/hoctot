@@ -57,6 +57,9 @@ const MAU = {
   sao: `<path d="${SAO}" fill="#FFC72E"/>`,
   qua: '<path d="M4 11h16v10H4z" fill="#FF5A6E"/><path d="M2.500 7h19v4.500h-19z" fill="#FF7C8C"/><path d="M10 7h4v14h-4z" fill="#FFD23F"/><path d="M12 7C8 7 6.500 5.500 7 4s3.500-1.500 5 3c1.500-4.500 4.500-4.500 5-3s-1 3-5 3z" fill="#FFD23F"/>',
   on: '<path d="M4 12a8 8 0 0 1 13.700-5.600L20 4v6.500h-6.500l2.200-2.200A5 5 0 0 0 7 12z" fill="#FFC72E"/><path d="M20 12a8 8 0 0 1-13.700 5.600L4 20v-6.500h6.500l-2.200 2.200A5 5 0 0 0 17 12z" fill="#fff"/>',
+  cot: '<path d="M3 21.500h18"/><path d="M4.500 12.500h4v9h-4z" fill="#8CC8F5"/><path d="M10 4h4v17.500h-4z" fill="#3D86FF"/><path d="M15.500 9h4v12.500h-4z" fill="#8FD9A0"/>',
+  vo: '<path d="M4 3h13v18.500H4z" fill="#fff"/><path d="M4 3h3v18.500H4z" fill="#8CC8F5"/><path d="M9.500 8h5M9.500 12h3"/><path d="M11.500 18l.8-3.300 7-7 2.500 2.500-7 7z" fill="#FFC72E"/>',
+  cai: '<path d="M10.300 2h3.400l.6 2.700 2 .9 2.400-1.500 2.400 2.400-1.500 2.400.9 2 2.700.6v3.400l-2.700.6-.9 2 1.500 2.400-2.400 2.400-2.400-1.500-2 .9-.6 2.700h-3.400l-.6-2.700-2-.9-2.400 1.500-2.400-2.400 1.500-2.400-.9-2L.8 14.900v-3.400l2.700-.6.9-2-1.500-2.400 2.400-2.400 2.400 1.500 2-.9z" transform="translate(1.200 -.6) scale(.9)" fill="#C3CEE8"/><circle cx="12" cy="11.300" r="3.200" fill="#fff"/>',
   len: '<path d="M12 2l8.500 9H16v10H8V11H3.500z" fill="#2DB24A"/>',
   dich: '<circle cx="12" cy="12" r="10" fill="#FF5A6E"/><circle cx="12" cy="12" r="6" fill="#fff"/><circle cx="12" cy="12" r="2.300" fill="#FF5A6E"/>',
 };

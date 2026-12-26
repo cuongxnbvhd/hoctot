@@ -18,7 +18,7 @@ function tachMau(goc) {
         n.textContent.split(/(\s+)/).forEach((t) => { if (!t.trim()) { m.append(t); return; } const s = h('span.mau', {}, t); mau.push(s); m.append(s); });
         n.replaceWith(m);
       } else if (n.classList.contains('ct')) [...n.children].forEach((c) => { c.classList.add('mau'); mau.push(c); });
-      else if (n.classList.contains('hv-thanh') || n.classList.contains('hv-truc')) { n.classList.add('mau'); mau.push(n); }
+      else if (/(^| )hv-/.test(n.className)) { n.classList.add('mau'); mau.push(n); }
       else di(n);
     });
   })(goc);

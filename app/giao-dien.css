@@ -191,6 +191,11 @@ button.nui-dang:active { background: var(--xanh-nhat); } .doi-nui { display: gri
 .hv-truc { position: relative; height: 112px; margin: 0 26px; } .hv-ke { position: absolute; left: -18px; right: -18px; top: 66px; border-top: 3px solid; }
 .hv-vach { position: absolute; top: 60px; height: 15px; border-left: 2.5px solid; margin-left: -1.25px; } .hv-vach.nguyen { top: 55px; height: 25px; } .hv-vach b { position: absolute; top: 23px; left: 0; transform: translateX(-50%); font-size: .76em; line-height: 1; }
 .hv-diem { position: absolute; top: 58px; width: 19px; height: 19px; margin-left: -9.500px; border-radius: 50%; background: #FF9A3D; border: 2.5px solid; } .hv-diem > span { position: absolute; white-space: nowrap; bottom: 17px; left: 50%; transform: translateX(-50%); }
+.hv-bang { border-collapse: collapse; font-size: .92em; } .hv-bang th, .hv-bang td { min-width: 3em; padding: .3em .6em; border: 2.5px solid; text-align: center; font-weight: inherit; } .hv-bang th { background: rgba(255, 154, 61, .3); }
+.hv-toado { position: relative; width: min(100%, var(--rong) * min(42px, var(--cao-nhat, 320px) / var(--cao))); margin: 0 auto; } .hinh-de .hv-toado { --cao-nhat: 200px; } .hv-toado svg { display: block; width: 100%; height: 100%; } .hv-toado > div { position: absolute; left: 0; top: 0; width: 100%; height: 100%; }
+.hv-toado path { fill: none; stroke: currentColor; stroke-width: 2; } .hv-toado .o { opacity: .22; stroke-width: 1.2; } .hv-toado .mui { fill: currentColor; stroke: none; } .hv-toado .giong { stroke-dasharray: 7 5; } .hv-toado .duong { stroke: #FF9A3D; stroke-width: 4; } .hv-toado .d1 { stroke: #4AA3FF; } .hv-toado circle { fill: #FFD23F; stroke: currentColor; stroke-width: 2.4; }
+.hv-toado text { fill: currentColor; font: 18px var(--toan); text-anchor: middle; } .hv-toado .doc { text-anchor: end; } .hv-toado .ten { font-size: 21px; font-style: italic; }
+.hv-ten { position: absolute; white-space: nowrap; font-size: 20px; line-height: 1.2; } .hv-ten.phai { transform: translate(9px, -100%); } .hv-ten.trai { transform: translate(-100%, -100%) translateX(-9px); } .hv-ten.tren { transform: translate(-50%, -100%) translateY(-7px); } .hv-ten.duoi { transform: translate(9px, 2px); }
 
 /* Làm bài */
 .lam-bai { display: grid; grid-template-rows: auto minmax(0, 1fr) auto; height: 100%; }

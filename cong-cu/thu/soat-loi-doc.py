@@ -3,7 +3,8 @@
 import re, json
 from pathlib import Path
 from vieneu_utils.phonemize_text import _get_normalizer
-goc = Path(__file__).resolve().parents[2]/'noi-dung'; n = _get_normalizer({'x': 'ích', 'y': 'y'}); dem = khac = 0
+CACH_DOC = {'x': 'ích', 'y': 'y', 'b': 'bê', 'c': 'xê', 'd': 'đê', 'f': 'ép'}          # giống tao-giong.py
+goc = Path(__file__).resolve().parents[2]/'noi-dung'; n = _get_normalizer(CACH_DOC); dem = khac = 0
 tach = lambda s: re.findall(r'[^\W\d_]+|\d+|<[^>]+>', s.lower())
 for f in sorted(goc.glob('*/lop-*/*.json')):
     for y in json.loads(f.read_text(encoding='utf8'))['y']:
@@ -13,5 +14,5 @@ for f in sorted(goc.glob('*/lop-*/*.json')):
                 for s in (v if isinstance(v, list) else [v]):
                     if not s: continue
                     dem += 1; r = n.normalize(s)
-                    if tach(r) != ['ích' if t == 'x' else t for t in tach(s)]: khac += 1; print(' -', f.stem, '|', s, '->', r)
+                    if tach(r) != [CACH_DOC.get(t, t) for t in tach(s)]: khac += 1; print(' -', f.stem, '|', s, '->', r)
 print(dem, 'câu,', khac, 'câu đọc khác chữ viết')

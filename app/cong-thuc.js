@@ -4,7 +4,8 @@
 //   3/4   (x+1)/(x-2)   phân số (ngoặc bao ngoài tử/mẫu tự bỏ)
 //   x^2   x^(n+1)       luỹ thừa
 //   *  :  !=  <=  >=  =>   dấu nhân, chia, khác, nhỏ hơn hoặc bằng...
-//   0,5                 số thập phân dùng dấu phẩy
+//   0,5   20%           số thập phân dùng dấu phẩy, phần trăm
+//   A(1; 2)             toạ độ của một điểm
 //   ucln(12;18)  bcnn(4;6)  sqrt(5)  |x|
 //   ?                   ô trống        'chữ'  chữ thường trong công thức
 //   ~ ở đầu             "đây không phải đẳng thức luôn đúng", công cụ soát lỗi sẽ bỏ qua
@@ -32,7 +33,7 @@ function tachTu(s) {
     if (ham) { kq.push({ k: 'ham', v: ham }); i += ham.length; continue; }
     const hai = con.slice(0, 2);
     if (['!=', '<=', '>=', '=>'].includes(hai)) { kq.push({ k: 'dau', v: hai }); i += 2; continue; }
-    if ('+-*:/^()=<>;?|'.includes(c)) { kq.push({ k: 'dau', v: c }); i++; continue; }
+    if ('+-*:/^()=<>;?|%'.includes(c)) { kq.push({ k: 'dau', v: c }); i++; continue; }
     if (/[a-zA-Z]/.test(c)) { kq.push({ k: 'bien', v: c }); i++; continue; }
     throw new Error('ký hiệu lạ "' + c + '"');
   }
@@ -81,6 +82,7 @@ export function doc(chuoi) {
   }
   function luyThua() {
     const a = nguyenTu();
+    if (la('%')) { i++; return { k: 'pt', a }; }
     if (!la('^')) return a;
     i++;
     return { k: 'mu', a, b: boNgoac(nguyenTu()) };
@@ -96,7 +98,7 @@ export function doc(chuoi) {
       can(')');
       return { k: 'ham', v: n.v, ds };
     }
-    if (n.v === '(') { const giu = trongTri; trongTri = 0; const a = quanHe(); trongTri = giu; can(')'); return { k: 'ngoac', a }; }
+    if (n.v === '(') { const giu = trongTri; trongTri = 0; const a = quanHe(), ds = [a]; while (la(';')) { i++; ds.push(tong()); } trongTri = giu; can(')'); return ds.length > 1 ? { k: 'toado', ds } : { k: 'ngoac', a }; }
     if (n.v === '?') return { k: 'trong' };
     if (n.v === '|') { trongTri++; const a = tong(); trongTri--; can('|'); return { k: 'tri', a }; }
     throw new Error('dấu "' + n.v + '" đặt sai chỗ');
@@ -120,6 +122,8 @@ function ve(n) {
     case 'bien': return `<i>${n.v}</i>`;
     case 'chu': return `<span class="ct-chu">${an(n.v)}</span>`;
     case 'trong': return '<span class="ct-trong">?</span>';
+    case 'pt': return `${ve(n.a)}<span>%</span>`;
+    case 'toado': return `<span>(</span>${n.ds.map(ve).join('<span>;&nbsp;</span>')}<span>)</span>`;
     case 'am': return `<span class="ct-am">−</span>${ve(n.a)}`;
     case 'duong': return `<span class="ct-am">+</span>${ve(n.a)}`;
     case 'hai': return n.d ? `${ve(n.a)}<span class="ct-dau">${DAU[n.d]}</span>${ve(n.b)}` : ve(n.a) + ve(n.b);
@@ -181,6 +185,7 @@ export function tinh(n, bien = {}) {
     case 'am': { const a = v(n.a); return ps(-a.t, a.m); }
     case 'tri': { const a = v(n.a); return ps(a.t < 0n ? -a.t : a.t, a.m); }
     case 'mu': return mu(v(n.a), v(n.b));
+    case 'pt': { const a = v(n.a); return ps(a.t, a.m * 100n); }
     case 'ps': { const a = v(n.a), b = v(n.b); return ps(a.t * b.m, a.m * b.t); }
     case 'hai': {
       const a = v(n.a), b = v(n.b);
@@ -209,9 +214,17 @@ export function dungKhong(dieuKien, bien) {
 }
 
 export const raChuoi = (g) => (g.m === 1n ? String(g.t) : `${g.t}/${g.m}`);
+// 1/2 thành "0,5". Số không viết gọn được (như 1/3) thì trả về dạng phân số
+export function raThapPhan(g) {
+  let le = 0;
+  while (le < 7 && 10n ** BigInt(le) % g.m) le++;
+  if (le === 7) return raChuoi(g);
+  const s = String((g.t < 0n ? -g.t : g.t) * 10n ** BigInt(le) / g.m).padStart(le + 1, '0');
+  return (g.t < 0n ? '-' : '') + (le ? s.slice(0, -le) + ',' + s.slice(-le) : s);
+}
 
-// Thay mỗi {biểu thức} bằng giá trị của nó
-export const thay = (s, bien) => s.replace(/\{([^{}]+)\}/g, (_, b) => raChuoi(tinh(b, bien)));
+// Thay mỗi {biểu thức} bằng giá trị của nó; {,biểu thức} thì viết ra số thập phân
+export const thay = (s, bien) => s.replace(/\{(,?)([^{}]+)\}/g, (_, le, b) => (le ? raThapPhan : raChuoi)(tinh(b, bien)));
 
 export function cacBien(n, tap = new Set()) {
   if (!n || typeof n !== 'object') return tap;

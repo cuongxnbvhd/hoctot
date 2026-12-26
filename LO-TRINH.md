@@ -6,15 +6,15 @@ Cập nhật 26/12/2026. Thứ tự các mạch đã được chủ dự án đ�
 |---|---|---|
 | 1 | Phân số đến Phân thức | **Xong**, đang chạy trên iPad |
 | 2 | Số nguyên đến Phương trình bậc nhất | **Xong**, đang chạy trên iPad |
-| 3 | Tỉ lệ đến Hàm số bậc nhất | **Làm tiếp theo** |
-| 4 | Hình học: từ góc đến tam giác đồng dạng | Chưa làm |
+| 3 | Tỉ lệ đến Hàm số bậc nhất | **Xong trên máy này**, chờ anh đồng ý đẩy lên |
+| 4 | Hình học: từ góc đến tam giác đồng dạng | **Làm tiếp theo** |
 | 5 | Thống kê và xác suất | Chưa làm |
 | 6 | Lớp 9 từng bài, rồi luyện đề | Chưa làm |
 | Sau Toán | Văn (giọng Đoan Trang, xưng cô), Tiếng Anh | Chưa làm |
 
 ## Đã xong
 
-Cả hai mạch: máy đã soát, từng câu đã được tự làm lại bằng tay. **Chưa có thầy cô nào đọc duyệt, phát âm mới được nghe thử một bài.** Chuyện mở bài ghi trong ngoặc là đã dùng, mạch sau chọn chuyện khác.
+Cả ba mạch: máy đã soát, từng câu đã được tự làm lại bằng tay. **Chưa có thầy cô nào đọc duyệt, phát âm mới được nghe thử một bài.** Chuyện mở bài ghi trong ngoặc là đã dùng, mạch sau chọn chuyện khác.
 
 ### Mạch 1. Phân số đến Phân thức (mã `phan-so`)
 
@@ -51,17 +51,25 @@ Bài thi `thi-ps`: trọng tâm là ps6 đến ps9. 9 câu tổng hợp riêng, 
 
 Bài thi `thi-pt`: trọng tâm là pt7 và pt8. 10 câu tổng hợp riêng, bài lời văn đã dùng sáng mùa đông trên núi, cuộc thi cộng trừ điểm, mảnh vườn, xe máy đi trước, lợn tiết kiệm, đi taxi.
 
-`kiem-tra.js` còn nhắc 9 chỗ chưa theo chuẩn ở hai mạch này (số nhịp, vài câu khen giống nhau, hai câu ít đề). Bài đã phát hành và anh đã xem, không phải sửa; mạch mới thì phải hết nhắc.
+### Mạch 3. Tỉ lệ đến Hàm số bậc nhất (mã `ti-le`)
 
-## Mạch 3. Tỉ lệ đến Hàm số bậc nhất
+9 chặng, 20 ý, 247 nhịp giảng, 166 câu hỏi, khoảng 38 phút tiếng.
 
-Dự kiến: tỉ số và phần trăm (Toán 6, Bài 31), tỉ lệ thức và dãy tỉ số bằng nhau (Toán 7, Bài 20 và 21), tỉ lệ thuận và nghịch (Bài 22 và 23), mặt phẳng toạ độ và hàm số (Toán 8, Bài 27), đồ thị hàm số bậc nhất (Bài 28), hệ số góc (Bài 29).
+| Chặng | Sách | Các ý (và chuyện mở bài) |
+|---|---|---|
+| hs1 Tỉ số và phần trăm | Toán 6, Bài 31 | Tỉ số và tỉ số phần trăm (pha nước chanh); Tìm phần trăm của một số (gieo hạt); Tìm một số khi biết phần trăm (đọc truyện trên máy) |
+| hs2 Tỉ lệ thức | Toán 7, Bài 20 | Hai tỉ số bằng nhau (phóng ảnh treo tường); Nhân chéo để tìm x (bóng nắng cột cờ) |
+| hs3 Dãy tỉ số bằng nhau | Toán 7, Bài 21 | Cộng trên, cộng dưới (hai ca si rô); Chia theo tỉ lệ (nhặt vỏ chai chia tiền) |
+| hs4 Đại lượng tỉ lệ thuận | Toán 7, Bài 22 | Cái này gấp, cái kia cũng gấp (đếm giây nghe sấm); Giải bài toán (làm bánh cho mười người) |
+| hs5 Đại lượng tỉ lệ nghịch | Toán 7, Bài 23 | Cái này tăng, cái kia giảm (chia kẹo); Giải bài toán (dọn sân trường) |
+| hs6 Hàm số và toạ độ | Toán 8, Bài 27 | Hàm số là gì (cái máy nhả số); Mặt phẳng toạ độ (ghế rạp phim); Đồ thị (cây đậu đo mỗi ngày) |
+| hs7 Hàm số bậc nhất | Toán 8, Bài 28 | Hàm số bậc nhất là gì (cây nến cháy); Vẽ đường thẳng bằng hai điểm (bác thợ căng dây) |
+| hs8 Hệ số góc | Toán 8, Bài 29 | Con số đo độ dốc (đạp xe leo dốc); Song song hay cắt nhau (đường ray tàu) |
+| hs9 Tìm hàm số bậc nhất | Toán 8, Bài 28 và 29 | Tìm a và b (thám tử); Hàm số trong chuyện thật (vé bể bơi) |
 
-Việc nền, làm trước khi soạn:
+Bài thi `thi-hs`: trọng tâm là hs6 đến hs9. 9 câu tổng hợp riêng, bài lời văn đã dùng góp tiền mua bóng, mảnh vườn, thợ sửa đường, cây nến.
 
-- **Đáp số thập phân** (0,5; 2,5) trong câu `dien` chưa dùng được: `kiem-tra.js` báo "không gõ được bằng ô số", app hiện đáp số thành 1/2 (`raChuoi` trong `app/dang-cau/dien.js`), bộ thử gõ nhầm thành 1/2 (`cong-cu/thu/tra-loi.mjs`). Sửa cả ba chỗ.
-- **Hình mặt phẳng toạ độ** (trục, điểm, đường thẳng), theo CLAUDE.md mục 7.
-- **Ký hiệu** `%` và toạ độ `(1; 2)` trong công thức. Máy cũng chưa soát được hàm số có hai chữ x, y: dạy nó thay toạ độ điểm vào hàm số.
+`kiem-tra.js` còn nhắc 9 chỗ chưa theo chuẩn ở hai mạch đầu (số nhịp, vài câu khen giống nhau, hai câu ít đề). Bài đã phát hành và anh đã xem, không phải sửa; mạch mới thì phải hết nhắc.
 
 ## Mạch 4. Hình học
 
@@ -81,7 +89,7 @@ Khác lớp 6 đến 8: đi kỹ từng bài, có đề thi thử, có đồng h
 
 ## Việc còn treo
 
-- Nhờ anh nghe thử cách đọc "không phẩy hai x", "không phẩy tám x" ở pt8 ý b.
+- Nhờ anh nghe thử cách đọc "không phẩy hai x", "không phẩy tám x" ở pt8 ý b; tên số "b", "f của x", "điểm C", "điểm D" ở hs6 và hs7.
 - Mỗi mạch thêm chừng 10 MB tiếng, nhiều mạch thì lần tải đầu sẽ nặng. Có thể chỉ tải mạch đang học và mạch kế tiếp, đổi lại mở mạch chưa tải lúc mất mạng thì không có tiếng. Mới là đề xuất, làm thì phải hỏi anh.
 
 ## Còn thiếu, chưa xếp vào mạch nào

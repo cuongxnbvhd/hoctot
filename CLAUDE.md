@@ -110,7 +110,7 @@ Cây nội dung: môn → **mạch** (một ngọn núi) → **chặng** (một 
 | `app/khoi-dong.js`, `hoc-lieu.js`, `kho.js` | Mở app, chuyển màn; nạp bài, luật khoá chặng (`daMo`), khoá bài thi (`moThi`), việc tiếp theo; lưu kết quả vào máy. Bài thi đang làm dở để riêng, không gửi cho bố mẹ |
 | `app/cong-thuc.js` | Đọc, vẽ và **tính** công thức. Nhờ tính được nên máy soát được đáp án |
 | `app/tao-cau.js`, `lich-on.js` | Đổi số, lấy câu thay, chọn ô cho đáp án đúng; hẹn ngày gặp lại câu cũ |
-| `app/hinh-ve.js` | Hình vẽ từ dữ liệu. Mới có `thanh` (thanh chia phần) và `truc` (trục số) |
+| `app/hinh-ve.js` | Hình vẽ từ dữ liệu. Đã có `thanh` (thanh chia phần), `truc` (trục số), `bang` (bảng giá trị), `toado` (mặt phẳng toạ độ) |
 | `app/dang-cau/` | Năm dạng câu hỏi |
 | `app/man-hinh/` | Bản đồ `ban-do.js`, tấm chọn núi `chon-nui.js`, giảng bài `giang-bai.js`, chọn câu và làm bài `luot-hoc.js`, bài thi `bai-thi.js`, màn kết quả `ket-qua.js`, phụ huynh `phu-huynh.js`, bố mẹ xem `bo-me.js` |
 | `app/giao-dien.css`, `nhan-vat.js`, `canh-nui.js` | Màu sắc và nút, chú sao la, cảnh núi (đã có màu cho lớp 6 đến 9) |
@@ -120,12 +120,11 @@ Cây nội dung: môn → **mạch** (một ngọn núi) → **chặng** (một 
 
 ## 7. Thêm loại hình hoặc ký hiệu mới
 
-**Loại hình mới** phải sửa đủ bốn chỗ, thiếu một là hỏng:
+**Loại hình mới** phải sửa đủ ba chỗ, thiếu một là hỏng:
 
-1. `app/hinh-ve.js`: thêm vào `LOAI`, vẽ từ dữ liệu, bọc trong một thẻ có lớp `hv-<tên>`.
+1. `app/hinh-ve.js`: thêm vào `LOAI`, vẽ từ dữ liệu, bọc trong một thẻ có lớp `hv-<tên>`; nhờ tên lớp ấy mà cả hình hiện một lượt lúc thầy giảng.
 2. `app/giao-dien.css`: kiểu dáng, cạnh các dòng `.hv-`. Hình nằm trên bảng tối khi giảng và trên nền sáng khi hỏi, nên dùng màu nét theo chữ (`currentColor`).
-3. `app/man-hinh/giang-bai.js`, hàm `tachMau`: thêm lớp `hv-<tên>` để cả hình hiện một lượt. Quên chỗ này thì hình bị xé ra từng mẩu lúc thầy giảng.
-4. `cong-cu/kiem-tra.js`: thêm tên vào `HINH` và soát đủ trường trong hàm `hinh`.
+3. `cong-cu/kiem-tra.js`: thêm tên vào `HINH` và soát đủ trường trong hàm `hinh`.
 
 **Ký hiệu mới**: sửa `tachTu`, `doc`, `ve`, `tinh` trong `app/cong-thuc.js`. Máy phải tính được thì mới soát được đáp án. Kiểu câu mới mà máy chưa soát được (hàm số, hệ phương trình) thì dạy nó trong `soatNghiem` hoặc `motCau` của `kiem-tra.js` trước khi soạn hàng loạt câu.
 

@@ -1,6 +1,6 @@
 # Soạn bài: chuẩn và cách viết
 
-Đọc trọn file này trước khi viết dòng nội dung đầu tiên. Hai mạch đang chạy đã theo chuẩn này; làm mạch mới thì theo y như vậy, không tự nghĩ ra chuẩn khác.
+Đọc trọn file này trước khi viết dòng nội dung đầu tiên. Các mạch đã làm đều theo chuẩn này; làm mạch mới thì theo y như vậy, không tự nghĩ ra chuẩn khác.
 
 Mẫu để bắt chước: `noi-dung/toan/lop-6/ps1.json` ý a (bài mở đầu, anh đã nghe và duyệt; bắt chước giọng giảng, đừng theo số nhịp, bài này hơi dài), `noi-dung/toan/lop-8/ps7.json` ý b (bài lớp 8 nối với lớp 6), `noi-dung/toan/lop-6/pt1.json` (bài mới nhất về cách soạn).
 
@@ -55,7 +55,10 @@ Cách viết:
 | `$3/4$`, `$(x+1)/(x-2)$` | phân số, phân thức; ngoặc bao cả tử hay cả mẫu tự bỏ |
 | `$x^2$`, `$2^(n+1)$`, `$x^(-1)$` | luỹ thừa; số mũ âm phải có ngoặc |
 | `$2*3$`, `$6:2$`, `$x != 3$`, `$x >= 2$`, `$a => b$` | dấu nhân, chia, khác, lớn hơn hoặc bằng, suy ra |
-| `$0,5x$` | số thập phân dùng dấu phẩy |
+| `$0,5x$` | số thập phân dùng dấu phẩy; `{,a/b}` thì số tính từ `tham` hiện ra dạng thập phân |
+| `$20%$`, `$80 * 20% = 16$` | phần trăm, máy tính được |
+| `$A(1; -2)$`, `$(0; b)$` | toạ độ của điểm |
+| `$~y = 2x - 1$`, `$~f(3) = 5$` | hàm số và giá trị của nó |
 | `$sqrt(5)$`, `$ucln(12;18)$`, `$bcnn(4;6)$` | căn, ƯCLN, BCNN |
 | `$1/3 = ?/12$` | ô trống |
 | `$'chữ'$` | chữ thường nằm trong công thức |
@@ -65,7 +68,8 @@ Cách viết:
 - Số âm đứng sau dấu phép tính phải có ngoặc: `$5 - (-3)$`. Số trong `tham` có thể âm thì viết `({a})`.
 - Dòng bắt đầu bằng `$= ...$` nối tiếp dòng ngay trước nó.
 - Đơn vị ngay sau công thức thì nối bằng dấu cách không ngắt `\u00a0` để khỏi rớt dòng.
-- **Chưa viết được trong `$`**: `%`, `°`, chỉ số dưới, dấu song song, vuông góc, toạ độ `(1; 2)`, số có dấu cách như 1 000 000. Để ngoài `$` hoặc trong nháy đơn: `$'A(1; 2)'$`.
+- **Chưa viết được trong `$`**: `°`, chỉ số dưới, dấu song song, vuông góc, số có dấu cách như 1 000 000. Để ngoài `$` hoặc trong nháy đơn.
+- App không tự gọn `1x`, `x + -3`, `({b})` khi b dương: chọn `tham`, `voi` để không ra những số ấy, hoặc tách làm hai câu thay.
 - **Dấu `{ }` không dùng được ở bất kỳ đâu**, kể cả ngoài `$`, vì dành riêng cho `tham`. Tập hợp thì viết bằng lời: "Ước của 16: 1; 2; 4; 8; 16".
 - Mạch nào dùng nhiều ký hiệu chưa có thì thêm vào app (CLAUDE.md mục 7).
 
@@ -99,10 +103,18 @@ Cách viết:
 | `"cot": ["$3/5$", "$(x + 1)/(x - 2)$"]` | hai cột cạnh nhau để so sánh; nhịp sau viết `$= ...$` thì nối tiếp cột đó |
 | `"hinh": {"loai": "thanh", "ds": [{"tu": 3, "mau": 4, "nhan": "$3/4$"}]}` | thanh chia phần, tô màu 3 trong 4 phần |
 | `"hinh": {"loai": "truc", "tu": -4, "den": 4, "chia": 1, "diem": [{"x": "-3", "nhan": "$-3$"}]}` | trục số từ −4 đến 4; `chia` là số vạch trong một đơn vị; `nhan` chỉ một, hai từ |
+| `"hinh": {"loai": "bang", "hang": [["$x$", "1", "2"], ["$y$", "3", "?"]], "luat": "3x"}` | bảng giá trị; ô đầu mỗi hàng là tên. `luat` để máy soát từng cột |
+| `"hinh": {"loai": "toado", "x": [-3, 4], "y": [-2, 4], "diem": [...], "duong": [...]}` | mặt phẳng toạ độ, xem dưới bảng này |
 | `"cho": 4` | nói xong thì im lặng 4 giây cho em nghĩ (thường 3 đến 6), có nút "Em nghĩ xong rồi" |
 | `"dang": "mung"` | dáng chú sao la: `chao`, `noi`, `nghi`, `mung`, `dong-vien`, `leo` |
 
 Một nhịp có nhiều thứ thì bảng luôn xếp hình ở trên, rồi hai cột, rồi `bang`.
+
+**Hình toạ độ**: `x`, `y` là khoảng vẽ, phải chứa số 0; số lớn thì thêm `"buoc": [1, 50]`. Khung cao quá 7 ô thì chữ nhỏ và hết chỗ cho dòng khác. `nhan` và `ben` (`phai`, `trai`, `tren`, `duoi`) bỏ được.
+
+- Điểm: `{"x": "-2", "y": "1", "nhan": "$C(-2; 1)$", "giong": true}`; `giong` kẻ đường gióng xuống hai trục.
+- Đường: `{"ham": "2x - 1", "nhan": "$~y = 2x - 1$", "tai": 2}`; `tai` là hoành độ chỗ đặt nhãn, `tu` là chỗ bắt đầu vẽ. Đường đầu màu cam, đường sau màu xanh.
+- Nhãn hay đè lên trục hoặc lên đường khác: chụp ảnh ra xem, rồi đổi `tai`, `ben`.
 
 **Đoán thử, không chấm**: mỗi lựa chọn một câu đáp.
 
@@ -130,7 +142,7 @@ Câu nào cũng có `id` (chữ của ý và số, như `a1`, không trùng tron
 | `dang` | Trường riêng | Số lần làm |
 |---|---|---|
 | `chon` chọn đáp án | `dung`: **chữ** của đáp án đúng. `nhieu`: 3 đáp án sai, mỗi cái `{"c", "vi"}`. `bang`: biểu thức gốc, không có `$`, để máy soát | 2 (có hai lựa chọn thì 1) |
-| `dien` điền số | `dap`: số nguyên nhiều nhất 6 chữ số; đáp số thập phân thì **chưa dùng được**, xem LO-TRINH.md mạch 3. `kieu`: `"phan-so"` thì có ô tử và ô mẫu. `toi_gian`: bắt rút gọn. `truoc`, `don_vi`: chữ trước và sau ô | 3 |
+| `dien` điền số | `dap`: số nguyên nhiều nhất 6 chữ số; số thập phân hữu hạn viết `"2,5"` hay `"{,a/b}"`. `kieu`: `"phan-so"` thì có ô tử và ô mẫu. `toi_gian`: bắt rút gọn. `truoc`, `don_vi`: chữ trước và sau ô | 3 |
 | `sap-xep` xếp các bước | `buoc`: 3 đến 5 bước, viết đúng thứ tự, app tự xáo | 3 |
 | `ghep` ghép cặp | `cap`: 4 cặp `["trái", "phải"]`, mỗi vế trái chỉ khớp đúng một vế phải | 3 |
 | `tim-loi` bắt lỗi | `dong`: 3 đến 5 dòng, đúng một dòng sai. `sai`: dòng sai, **đếm từ 0**, câu thay thì sai ở dòng khác. `sua`: viết lại cho đúng. `khong_kiem`: tắt soát | 2 |
@@ -214,16 +226,18 @@ Máy tự soát mọi đẳng thức và phép so sánh, các đáp án của c�
 | `Tìm $x$ biết $~2x + 3 = 11$`, `Giải phương trình $~...$` | giải phương trình bậc nhất rồi so nghiệm, báo nếu đáp án nhiễu cũng là nghiệm |
 | `Tính giá trị của $...$ khi $~x = -2$` | thay số rồi so |
 | Bài lời văn có thêm `"pt": "2x + 4*(36-x) = 100"` (không có `$`, `~`); đề hỏi thứ khác x thì thêm `"hoi": "36-x"`. Bài lời văn không cần phương trình cũng dùng được: `"pt": "x = ucln({a};{b})"` | giải `pt` rồi so |
+| Đề có hàm số `$~y = 2x - 1$` hay `$~f(x) = ...$`, hoặc câu có trường `"ham": "2x - 1"` | thử `f(3)`, `Khi $~x = 3$`, `Cho $~x = 0$ thì $~y = -1$`, điểm thuộc đồ thị vào hàm số ấy; so với đường vẽ trong hình |
+| Câu `chon` có đáp án là hàm số, thêm `"qua": ["(1; 4)", "(2; 7)"]` | đáp án đúng phải đi qua đủ các điểm, đáp án nhiễu thì không |
 | `sap-xep`, `tim-loi` gồm các dòng phương trình | dòng đúng phải cùng nghiệm, dòng sai phải khác nghiệm |
 | Đáp án đúng của câu `chon` là một phương trình, có `"nghiem": "3"` | so nghiệm |
 
 Với `tim-loi`, các dòng phải là một chuỗi biểu thức bằng nhau hoặc một chuỗi phương trình cùng nghiệm; không phải hai kiểu đó thì đặt `"khong_kiem": true`. Khi đó máy bỏ qua cả những dòng ghi là đúng, phải tự soát hết.
 
-**Máy không biết**: phương trình có dịch đúng lời văn không; thứ tự các bước `sap-xep` có hợp lý không; lời trong gợi ý và lời giải có đúng không; câu hỏi có nằm trong bài giảng không; phương trình bậc hai, hệ phương trình, bất phương trình, hàm số hai chữ.
+**Máy không biết**: phương trình có dịch đúng lời văn không; thứ tự các bước `sap-xep` có hợp lý không; lời trong gợi ý và lời giải có đúng không; câu hỏi có nằm trong bài giảng không; phương trình bậc hai, hệ phương trình, bất phương trình, hàm số bậc hai.
 
 ## 10. Tự rà trước khi báo xong
 
-Đây là những lỗi đã thật sự gặp ở hai mạch đầu, phải quay lại sửa. Đọc từng dòng, đối chiếu với bài vừa viết.
+Đây là những lỗi đã thật sự gặp ở các mạch đã làm, phải quay lại sửa. Đọc từng dòng, đối chiếu với bài vừa viết.
 
 - [ ] Tự làm lại bằng tay từng câu, từng câu thay mà máy kể là không soát được. Đọc hết gợi ý và lời giải, kể cả câu máy đã soát.
 - [ ] Đặt câu hỏi cạnh bài giảng: có câu nào hỏi thứ thầy chưa dạy, có chữ nào thầy chưa giải thích (từng sót: giảm giá phần trăm, chữ "phần số")?
@@ -231,7 +245,7 @@ Với `tim-loi`, các dòng phải là một chuỗi biểu thức bằng nhau h
 - [ ] Từng nhịp giảng: bảng có đủ đề, khớp lời thầy không?
 - [ ] Đáp án nhiễu có cái nào vô tình cũng đúng, hoặc chẳng ai nghĩ nhầm như thế không?
 - [ ] Đọc lướt mọi câu mở đầu, câu mời làm bài, câu khen trong cả mạch: có lặp nhau, có lặp mạch trước không?
-- [ ] Bài lời văn: số có hợp đời thật không, đơn vị có đủ không?
+- [ ] Bài lời văn: số có hợp đời thật không, đơn vị có đủ không? Thử cả số nhỏ nhất và lớn nhất của `tham` (từng ra nến còn 0 cm, pin 111%, về quê hết 18 giờ).
 - [ ] Bài thi: tự làm trọn một đề trên app như em học sinh, có câu nào vượt bài giảng, có hết trong khoảng 25 phút không?
 - [ ] Danh sách "chưa theo chuẩn soạn bài" của `kiem-tra.js` đã hết chưa?
 - [ ] Đã mở ảnh chụp ra xem bằng mắt cả bảng lẫn câu hỏi chưa?

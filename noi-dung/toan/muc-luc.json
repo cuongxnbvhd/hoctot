@@ -32,6 +32,23 @@
         { "id": "pt7", "lop": 8, "ten": "Phương trình bậc nhất", "file": "lop-8/pt7.json" },
         { "id": "pt8", "lop": 8, "ten": "Giải toán bằng phương trình", "file": "lop-8/pt8.json" }
       ]
+    },
+    {
+      "id": "ti-le",
+      "ten": "Tỉ lệ đến Hàm số bậc nhất",
+      "dich": "Đỉnh Hàm số lớp 8",
+      "thi": { "id": "thi-hs", "file": "thi/thi-hs.json" },
+      "chang": [
+        { "id": "hs1", "lop": 6, "ten": "Tỉ số và phần trăm", "file": "lop-6/hs1.json" },
+        { "id": "hs2", "lop": 7, "ten": "Tỉ lệ thức", "file": "lop-7/hs2.json" },
+        { "id": "hs3", "lop": 7, "ten": "Dãy tỉ số bằng nhau", "file": "lop-7/hs3.json" },
+        { "id": "hs4", "lop": 7, "ten": "Đại lượng tỉ lệ thuận", "file": "lop-7/hs4.json" },
+        { "id": "hs5", "lop": 7, "ten": "Đại lượng tỉ lệ nghịch", "file": "lop-7/hs5.json" },
+        { "id": "hs6", "lop": 8, "ten": "Hàm số và toạ độ", "file": "lop-8/hs6.json" },
+        { "id": "hs7", "lop": 8, "ten": "Hàm số bậc nhất", "file": "lop-8/hs7.json" },
+        { "id": "hs8", "lop": 8, "ten": "Hệ số góc", "file": "lop-8/hs8.json" },
+        { "id": "hs9", "lop": 8, "ten": "Tìm hàm số bậc nhất", "file": "lop-8/hs9.json" }
+      ]
     }
   ]
 }

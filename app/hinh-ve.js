@@ -1,8 +1,14 @@
 // HÌNH MINH HOẠ vẽ từ dữ liệu, không cần file ảnh.
 //   {loai:"thanh", ds:[{tu:3, mau:4, nhan:"$3/4$"}]}
 //   {loai:"truc", tu:-2, den:2, chia:4, diem:[{x:"-3/4", nhan:"$-3/4$"}]}
+//   {loai:"bang", hang:[["$x$","1","2"],["$y$","3","?"]]}
+//   {loai:"toado", x:[-3,3], y:[-2,4], diem:[{x:"1", y:"2", nhan:"$A$", giong:true}], duong:[{ham:"2x - 1", nhan:"$y = 2x - 1$", tai:2}]}
+//       buoc:[1,10]: mỗi ô là mấy đơn vị trên hai trục; ben: nhãn nằm phía nào (tren, duoi, trai, phai)
 import { h, chu } from './dom.js';
 import { tinh } from './cong-thuc.js';
+
+const so = (s, bien) => { const g = tinh(String(s), bien); return Number(g.t) / Number(g.m); };
+const am = (x) => String(x).replace('-', '−').replace('.', ',');
 
 const LOAI = {
   thanh: (d) => h('div.hv-thanh', {}, d.ds.map((b) => h('div.hv-dong', {},
@@ -10,12 +16,37 @@ const LOAI = {
     b.nhan ? chu('div.hv-nhan', b.nhan) : null))),
   truc(d) {
     const vt = (x) => ((x - d.tu) / (d.den - d.tu)) * 100;
-    const so = (s) => { const g = tinh(String(s)); return Number(g.t) / Number(g.m); };
     const vach = Array.from({ length: (d.den - d.tu) * d.chia + 1 }, (_, i) => d.tu + i / d.chia);
     return h('div.hv-truc', {}, h('div.hv-ke'), vach.map((x) => {
       const nguyen = Math.abs(x - Math.round(x)) < 1e-9;
-      return h('span.hv-vach' + (nguyen ? '.nguyen' : ''), { style: `left:${vt(x)}%` }, nguyen ? h('b', {}, String(Math.round(x)).replace('-', '−')) : null);
+      return h('span.hv-vach' + (nguyen ? '.nguyen' : ''), { style: `left:${vt(x)}%` }, nguyen ? h('b', {}, am(Math.round(x))) : null);
     }), d.diem.map((p) => h('span.hv-diem', { style: `left:${vt(so(p.x))}%` }, chu('span', p.nhan))));
+  },
+  bang: (d) => h('table.hv-bang', {}, d.hang.map((g) => h('tr', {}, g.map((o, i) => chu(i ? 'td' : 'th', /[$\p{L}]/u.test(o) ? o : `$${o}$`))))),
+  toado(d) {
+    const [[x0, x1], [y0, y1]] = [d.x, d.y], [bx, by] = d.buoc || [1, 1], le = 28;      // mỗi ô 40 đơn vị vẽ
+    const trai = Math.max(le, 14 + 10 * am(y1).length + x0 / bx * 40);         // đủ chỗ cho số dài trên trục đứng
+    const X = (x) => (x - x0) / bx * 40 + trai, Y = (y) => (y1 - y) / by * 40 + le, rong = X(x1) + le, cao = Y(y0) + le;
+    const tri = (k, x) => so(k.ham, { x: tinh(String(x).replace('.', ',')) });      // tung độ của đường k tại x
+    const net = (lop, a, b, c, e) => `<path class="${lop}" d="M${a} ${b}L${c} ${e}"/>`, chuSo = (x, y, t, lop = '') => `<text class="${lop}" x="${x}" y="${y}">${t}</text>`;
+    const vach = (a, b, buoc) => Array.from({ length: Math.round((b - a) / buoc) + 1 }, (_, i) => +(a + i * buoc).toFixed(6));
+    let ve = vach(x0, x1, bx).map((x) => net('o', X(x), Y(y1), X(x), Y(y0)) + (x ? chuSo(X(x), Y(0) + 23, am(x)) : '')).join('')
+      + vach(y0, y1, by).map((y) => net('o', X(x0), Y(y), X(x1), Y(y)) + (y ? chuSo(X(0) - 7, Y(y) + 6, am(y), 'doc') : '')).join('')
+      + net('truc', 4, Y(0), rong - 4, Y(0)) + net('truc', X(0), cao - 4, X(0), 4)
+      + `<path class="mui" d="M${rong} ${Y(0)}l-14 -7v14zM${X(0)} 0l-7 14h14z"/>` + chuSo(rong - 8, Y(0) - 11, 'x', 'ten') + chuSo(X(0) + 14, 15, 'y', 'ten') + chuSo(X(0) - 11, Y(0) + 21, 'O', 'ten');
+    // Đường thẳng: tính ở hai đầu rồi cắt cho vừa khung
+    (d.duong || []).forEach((k, i) => {
+      const b = tri(k, 0), a = tri(k, 1) - b;
+      let [t, s] = [k.tu ?? x0 - bx / 2, x1 + bx / 2];
+      if (a) { const [u, v] = [(y0 - by / 2 - b) / a, (y1 + by / 2 - b) / a].sort((p, q) => p - q); t = Math.max(t, u); s = Math.min(s, v); }
+      ve += net('duong d' + i, X(t), Y(a * t + b), X(s), Y(a * s + b));
+    });
+    const diem = (d.diem || []).map((p) => ({ ...p, x: so(p.x), y: so(p.y) }));
+    diem.forEach((p) => { if (p.giong) ve += net('giong', X(p.x), Y(0), X(p.x), Y(p.y)) + net('giong', X(0), Y(p.y), X(p.x), Y(p.y)); });
+    diem.forEach((p) => { ve += `<circle cx="${X(p.x)}" cy="${Y(p.y)}" r="7"/>`; });
+    const nhan = (x, y, t, ben, lop = '') => t && chu(`span.hv-ten.${ben}${lop}`, t, { style: `left:${X(x) / rong * 100}%;top:${Y(y) / cao * 100}%` });
+    return h('div.hv-toado', { style: `--rong:${rong / 40};--cao:${cao / 40};aspect-ratio:${rong}/${cao}` }, h('div', { html: `<svg viewBox="0 0 ${rong} ${cao}">${ve}</svg>` }),
+      diem.map((p) => nhan(p.x, p.y, p.nhan, p.ben || 'phai')), (d.duong || []).map((k, i) => nhan(k.tai ?? x1, tri(k, k.tai ?? x1), k.nhan, k.ben || (tri(k, 1) > tri(k, 0) ? 'duoi' : 'phai'), '.d' + i)      /* đường đi lên thì nhãn nằm dưới, khỏi đè lên đường */));
   },
 };
 export const veHinh = (d) => LOAI[d.loai](d);

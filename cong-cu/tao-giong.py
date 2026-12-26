@@ -8,7 +8,7 @@ from pathlib import Path
 import lameenc, numpy as np, soxr
 
 GOC = Path(__file__).resolve().parent.parent / 'noi-dung'
-CACH_DOC = {'x': 'ích', 'y': 'y'}            # chữ cái đứng một mình thì đọc thế nào
+CACH_DOC = {'x': 'ích', 'y': 'y', 'b': 'bê', 'c': 'xê', 'd': 'đê', 'f': 'ép'}            # chữ cái đứng một mình thì đọc thế nào
 HZ, RA = 48000, 24000                        # giọng gốc không có gì trên 12 kHz nên lưu ở 24000 là đủ
 doc = lambda p: json.loads(p.read_text(encoding='utf8'))
 

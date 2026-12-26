@@ -1,7 +1,7 @@
-// ĐIỀN SỐ bằng bàn phím riêng trên màn hình.  dap: "12" hoặc "3/4"
+// ĐIỀN SỐ bằng bàn phím riêng trên màn hình.  dap: "12", "0,5" hoặc "3/4"
 // kieu: "so" (mặc định) hoặc "phan-so";  toi_gian: true nếu bắt buộc rút gọn
 import { h, hinh, chu } from '../dom.js';
-import { ps, tinh, bang, raChuoi } from '../cong-thuc.js';
+import { ps, tinh, bang, raChuoi, raThapPhan } from '../cong-thuc.js';
 
 const docSo = (s) => { const [a, b = ''] = s.replace('−', '-').split(','); return ps(BigInt(a + b), 10n ** BigInt(b.length)); };
 const hopLe = (s) => /^−?\d+(,\d+)?$/.test(s);
@@ -57,7 +57,7 @@ export default {
       hien(dung) {
         khoa = true; ve(); hop.forEach((e) => { e.disabled = true; e.classList.add(dung ? 'dung' : 'sai'); });
         banPhim.remove();
-        if (!dung) tren.append(chu('span.dap-dung', `Đáp số: $${raChuoi(dap)}$`));
+        if (!dung) tren.append(chu('span.dap-dung', `Đáp số: $${(laPS ? raChuoi : raThapPhan)(dap)}$`));
       },
     };
   },

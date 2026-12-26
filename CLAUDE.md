@@ -133,5 +133,6 @@ Câu nào cũng phải đổi được khi em làm lại: bài tính toán thì 
 - Khai báo mạch vào `muc-luc.json` là mạch hiện ngay trên bản đồ. Bài chưa có tiếng thì `dong-goi.js` không đóng gói, cả ở máy này lẫn trên GitHub, nên không lên iPad được. Cần thử trên máy thì thêm `--chua-du-tieng`.
 - Câu `tim-loi`: máy coi các dòng là một chuỗi biểu thức bằng nhau, hoặc một chuỗi phương trình cùng nghiệm. Dòng nào không phải hai kiểu đó thì đặt `"khong_kiem": true` và tự soát.
 - `soat-tieng` in ra vài dòng "mốc 1/2 câu" là bình thường: chữ sáng lên lệch lời một chút ở câu đó. Đáng lo là "vỡ tiếng", "dài khác sổ", "nhịp".
-- Bộ thử hỏng thì xem lỗi ở bài hay ở phép đo trước khi sửa. Chạy riêng bộ đó một lần nữa để chắc.
+- Bộ thử hỏng thì xem lỗi ở bài hay ở phép đo trước khi sửa. Chạy riêng bộ đó một lần nữa để chắc. Mở quá hai lệnh `chay.mjs` cùng lúc thì phần giảng hay báo "không tới nhịp" oan, vì máy đo không kịp.
+- Câu có `tham` mà điều kiện trong `voi` quá chặt thì app phải bốc số rất nhiều lần, quá 2000 lần là báo lỗi giữa bài. Chọn khoảng số sao cho cứ vài lần bốc là trúng, và có ít nhất chục đề khác nhau.
 - Bộ thử chỉ nói bài chạy đúng, không nói bài hay. Phần đó phải tự đọc và cho anh xem.

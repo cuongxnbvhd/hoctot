@@ -2,7 +2,7 @@
 // saoLa('chao' | 'noi' | 'nghi' | 'mung' | 'dong-vien' | 'leo', { nua: true }) - nua: chỉ vẽ từ ngực trở lên
 import { h } from './dom.js';
 
-const V = '#1A2150', NAU = '#A85F32', NAU_DAM = '#7E4322', KEM = '#FFE9CF', AO = '#1F74F2', AO_DAM = '#1553BC', KHAN = '#FF6A1A', MONG = '#33294A';
+const V = '#1A2150', NAU = '#A85F32', NAU_DAM = '#7E4322', KEM = '#FFE9CF', AO = '#1F74F2', KHAN = '#FF6A1A', MONG = '#33294A';
 
 // Tay, chân: một nét đậm làm viền, một nét màu đè lên
 const chi = (d, mau) => `<path d="${d}" fill="none" stroke="${V}" stroke-width="29"/><path d="${d}" fill="none" stroke="${mau}" stroke-width="19"/>`;

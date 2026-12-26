@@ -7,9 +7,9 @@ import { chuaQua, daMo, mach, nui, taiChang, tinhTrang, viecTiep, yXong } from '
 import { bayNgay, chuoiNgay, denHan } from '../lich-on.js';
 import { cacMon, demSao, mauMon, moChonNui, theMon } from './chon-nui.js';
 
-export const mocTiep = () => nui.find((n) => n.met > kho().met) || null;
+const mocTiep = () => nui.find((n) => n.met > kho().met) || null;
 
-export function veBanDo(khung, m, tiep, mo) {
+function veBanDo(khung, m, tiep, mo) {
   const W = khung.clientWidth, n = m.chang.length, B = 148, H = 440 + (n - 1) * B;
   const X = (i) => W * (0.5 + 0.23 * Math.sin(i * 1.2 + 3.6));
   const Y = (i) => H - 96 - i * B;

@@ -7,7 +7,7 @@ import { join } from 'node:path';
 import { TAM } from './dk.mjs';
 
 export const DU_AN = 'du-an-thu', KHOA = 'khoa-thu';
-export const TK = { 'giadinh@vidu.test': { mk: 'thu-matkhau-1', uid: 'uidA' }, 'nhakhac@vidu.test': { mk: 'thu-matkhau-2', uid: 'uidB' } };
+const TK = { 'giadinh@vidu.test': { mk: 'thu-matkhau-1', uid: 'uidA' }, 'nhakhac@vidu.test': { mk: 'thu-matkhau-2', uid: 'uidB' } };
 
 // Chứng chỉ tự ký cho máy chủ giả: tạo một lần trong thư mục tạm, không cất vào dự án
 function chungChi() {

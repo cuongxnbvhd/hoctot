@@ -140,7 +140,7 @@ export async function manHoc(goc, { loai, idChang, idY }) {
       if (!dungRoi && !thi && !m.lai && lai < 3) { lai++; hang.push({ ...m, lai: true }); }
       const giai = (cau.giai || []).map((g) => chu('li', g));
       dang(dungRoi ? 'mung' : 'dong-vien');
-      if (dungRoi) { noi('dung', h('strong', {}, chon1(KHEN), h('span.cong-met', {}, `+${met} m`)), cau.them ? chu('p', cau.them) : null); banSao(ban); }
+      if (dungRoi) { noi('dung', h('strong', {}, chon1(KHEN), h('span.cong-met', {}, `+${met} m`))); banSao(ban); }
       else {
         noi('chua', h('strong', {}, giai.length ? 'Mình cùng xem lời giải nhé' : 'Chưa đúng'), vi ? chu('p', vi) : null);
         if (giai.length) loiGiai.replaceChildren(h('h2', {}, 'Lời giải'), h('ol.loi-giai', {}, giai));

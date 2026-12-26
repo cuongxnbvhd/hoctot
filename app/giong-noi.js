@@ -34,7 +34,6 @@ export async function chuanBi(mon, cacLoi) {
   try { const r = await fetch(`noi-dung/am-thanh/${mon}.json`); if (r.ok) ds = (await r.json()).loi; } catch (e) { /* môn này chưa có tiếng */ }
   (async () => { const cua = daTai; for (const s of cacLoi) if (ds[s] && cua === daTai) await lay('am-thanh/' + ds[s].f); })();
 }
-export const coTieng = (s) => !!ds[s];
 
 export const thuLaiGiong = () => { hong = 0; };
 export const coGiong = () => { if (!giong) tim(); return !!giong; };

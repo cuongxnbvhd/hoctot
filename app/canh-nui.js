@@ -1,7 +1,7 @@
 // CẢNH NÚI vẽ bằng SVG: rừng (lớp 6), ruộng bậc thang (lớp 7), núi tuyết (lớp 8). Không dùng file ảnh nên nhẹ và luôn nét.
 import { saoLaSVG } from './nhan-vat.js';
 const V = '#1A2150';
-export const TONG_LOP = {
+const TONG_LOP = {
   6: { doi: ['#35A84A', '#4DBB4B', '#6CCB4E', '#93DB5B'], sang: '#C5F07F' },
   7: { doi: ['#E9B52B', '#F6CC45'], sang: '#FFEB94' },
   8: { doi: ['#6E8FE6', '#8BA9F1', '#AFC9FA', '#D9E9FF'], sang: '#FFFFFF' },
@@ -9,13 +9,13 @@ export const TONG_LOP = {
 };
 const nhom = (x, y, k, trong) => `<g transform="translate(${x.toFixed(1)} ${y.toFixed(1)}) scale(${k})" stroke="${V}" stroke-width="3" stroke-linejoin="round" stroke-linecap="round">${trong}</g>`;
 
-export const thong = (x, y, k = 1, mau = '#1F8F4A') => nhom(x, y, k, `<path d="M-5 0v-14H5V0z" fill="#9A6236"/><path d="M0-80L-17-52h8L-23-32h9L-28-11H28L14-32h9L9-52h8z" fill="${mau}"/><path d="M0-76L14-54H7L20-34H11L24-13H8C12-36 7-58 0-76z" fill="#0B3B3A" opacity=".18" stroke="none"/>`);
-export const bui = (x, y, k = 1) => nhom(x, y, k, '<path d="M-26 0c-10 0-10-15 0-16 0-13 18-17 23-7 8-9 25-3 23 8 11 0 11 15 1 15z" fill="#2FA34C"/><circle cx="-10" cy="-9" r="2.500" fill="#FF5A6E" stroke="none"/><circle cx="6" cy="-13" r="2.500" fill="#FFD23F" stroke="none"/><circle cx="12" cy="-5" r="2.500" fill="#FF5A6E" stroke="none"/>');
-export const da = (x, y, k = 1, tuyet = true) => nhom(x, y, k, `<path d="M-30 0l7-22 15-15 17 6 9 15 12 16z" fill="#7F93CC"/>${tuyet ? '<path d="M-23-22l15-15 17 6 5 8-9-3-7 6-9-5z" fill="#fff"/>' : ''}`);
-export const may = (x, y, k = 1) => `<path transform="translate(${x} ${y}) scale(${k})" d="M-52 16c-20 0-22-26-2-28 1-22 32-28 42-9 14-13 38-3 35 14 21-1 24 23 4 23z" fill="#fff"/>`;
-export const nhaSan = (x, y, k = 1) => nhom(x, y, k, '<path d="M-24-2v-20M24-2v-20M-8-2v-20M8-2v-20" stroke-width="5"/><path d="M-30-22h60v-22h-60z" fill="#E9A25B"/><path d="M-6-22v-15H6v15z" fill="#7A4524"/><path d="M12-38h10v8H12z" fill="#FFE27A"/><path d="M-44-42L-22-72h44L44-42z" fill="#B5562B"/><path d="M-34-50h68M-28-60h56" stroke-width="2" opacity=".45"/>');
-export const co = (x, y, k = 1) => nhom(x, y, k, '<path d="M0 0v-62" stroke-width="5"/><path class="la-co" d="M1-61C14-69 26-53 46-61v29C26-24 14-40 1-32z" fill="#FF3B4E"/>');
-export const matTroi = (x, y, k = 1) => `<g transform="translate(${x} ${y}) scale(${k})"><circle r="52" fill="#fff" opacity=".32"/><circle r="36" fill="#FFD23F"/></g>`;
+const thong = (x, y, k = 1, mau = '#1F8F4A') => nhom(x, y, k, `<path d="M-5 0v-14H5V0z" fill="#9A6236"/><path d="M0-80L-17-52h8L-23-32h9L-28-11H28L14-32h9L9-52h8z" fill="${mau}"/><path d="M0-76L14-54H7L20-34H11L24-13H8C12-36 7-58 0-76z" fill="#0B3B3A" opacity=".18" stroke="none"/>`);
+const bui = (x, y, k = 1) => nhom(x, y, k, '<path d="M-26 0c-10 0-10-15 0-16 0-13 18-17 23-7 8-9 25-3 23 8 11 0 11 15 1 15z" fill="#2FA34C"/><circle cx="-10" cy="-9" r="2.500" fill="#FF5A6E" stroke="none"/><circle cx="6" cy="-13" r="2.500" fill="#FFD23F" stroke="none"/><circle cx="12" cy="-5" r="2.500" fill="#FF5A6E" stroke="none"/>');
+const da = (x, y, k = 1, tuyet = true) => nhom(x, y, k, `<path d="M-30 0l7-22 15-15 17 6 9 15 12 16z" fill="#7F93CC"/>${tuyet ? '<path d="M-23-22l15-15 17 6 5 8-9-3-7 6-9-5z" fill="#fff"/>' : ''}`);
+const may = (x, y, k = 1) => `<path transform="translate(${x} ${y}) scale(${k})" d="M-52 16c-20 0-22-26-2-28 1-22 32-28 42-9 14-13 38-3 35 14 21-1 24 23 4 23z" fill="#fff"/>`;
+const nhaSan = (x, y, k = 1) => nhom(x, y, k, '<path d="M-24-2v-20M24-2v-20M-8-2v-20M8-2v-20" stroke-width="5"/><path d="M-30-22h60v-22h-60z" fill="#E9A25B"/><path d="M-6-22v-15H6v15z" fill="#7A4524"/><path d="M12-38h10v8H12z" fill="#FFE27A"/><path d="M-44-42L-22-72h44L44-42z" fill="#B5562B"/><path d="M-34-50h68M-28-60h56" stroke-width="2" opacity=".45"/>');
+const co = (x, y, k = 1) => nhom(x, y, k, '<path d="M0 0v-62" stroke-width="5"/><path class="la-co" d="M1-61C14-69 26-53 46-61v29C26-24 14-40 1-32z" fill="#FF3B4E"/>');
+const matTroi = (x, y, k = 1) => `<g transform="translate(${x} ${y}) scale(${k})"><circle r="52" fill="#fff" opacity=".32"/><circle r="36" fill="#FFD23F"/></g>`;
 
 // Một lớp đồi: mép trên lượn sóng, có viền sáng dọc mép
 function doi(W, H, y, a, lech, mau, sang) {

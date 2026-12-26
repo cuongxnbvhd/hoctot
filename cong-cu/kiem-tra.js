@@ -34,7 +34,7 @@ const THAY = ['chao', 'noi', 'nghi', 'mung', 'dong-vien', 'leo'];
 
 // Mọi phương trình một ẩn viết sau dấu ~ trong một chuỗi, kèm nghiệm: [{ p, an, ng }].
 // ng là số (đã ra chuỗi), 'vô nghiệm' hoặc 'mọi số'. Không phải bậc nhất, có ô trống, có hai ẩn thì bỏ qua.
-export function phuongTrinh(s, loi = () => {}) {
+function phuongTrinh(s, loi = () => {}) {
   const kq = [];
   ('' + s).split('$').forEach((p, i) => { if (i % 2 && /^\s*~/.test(p)) p.split('=>').forEach((q) => { const g = giaiPT(q, loi); if (g) kq.push(g); }); });
   return kq;

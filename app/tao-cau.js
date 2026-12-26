@@ -1,6 +1,6 @@
 // Tạo một câu hỏi cụ thể từ khuôn trong file nội dung.
 // Khuôn có "tham" thì mỗi lần làm ra một bộ số mới, nên cháu không học thuộc đáp án được.
-import { doc, tinh, ps, thay, dungKhong, luonBang } from './cong-thuc.js';
+import { tinh, ps, thay, dungKhong, luonBang } from './cong-thuc.js';
 
 export const chon1 = (ds) => ds[Math.floor(Math.random() * ds.length)];
 export function tron(ds) {
@@ -65,7 +65,6 @@ function lamCau(khuon) {
   }
   throw new Error('không tạo được số phù hợp cho câu ' + khuon.id);
 }
-export { doc };
 
 // Mọi lời nói trong một nhịp giảng (cong-cu/tao-giong.py cũng đọc đúng các mục này)
 export const loiCua = (n) => ['noi', 'dap', 'khen', 'khen_lai', 'sua'].flatMap((k) => (Array.isArray(n[k]) ? n[k] : [n[k]])).filter(Boolean);

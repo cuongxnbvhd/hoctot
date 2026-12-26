@@ -101,7 +101,7 @@ Nội dung nằm trong `noi-dung/`:
 |---|---|
 | Sửa một câu | Mở file chặng, ví dụ `toan/lop-6/ps1.json` |
 | Thêm chặng, thêm mạch | Thêm file chặng, khai báo trong `toan/muc-luc.json` |
-| Thêm môn | Thêm thư mục môn (có `muc-luc.json`), khai báo trong `mon.json` |
+| Thêm môn | Thêm thư mục môn (có `muc-luc.json`), khai báo trong `mon.json`. Ghi thêm `"mau"` (ví dụ `"#7A45D6"`) thì khung học của môn đó mang màu riêng, không ghi thì là xanh dương |
 | Đổi mốc núi | Sửa `moc-nui.json` |
 
 Sau khi sửa, bấm đúp **Dong-goi.cmd**. Công cụ soát công thức và những đáp án tính được, báo rõ câu nào sai, và chỉ đóng gói khi không còn lỗi và bài đã có tiếng. Vừa ý rồi thì bấm **Day-len.cmd** để gửi tới iPad (mục 3).

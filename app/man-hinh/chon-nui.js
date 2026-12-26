@@ -1,0 +1,36 @@
+// CHỌN NÚI: mỗi mạch là một ngọn núi. Tấm này mở ra khi chạm tên mạch ở bảng bên; thêm bao nhiêu mạch thì bảng bên vẫn thế.
+import { h, hinh, hinhMau } from '../dom.js';
+import { nuiNho } from '../canh-nui.js';
+import { mach, tinhTrang } from '../hoc-lieu.js';
+
+export const cacMon = () => [...new Set(mach.map((m) => m.mon))];
+export const mauMon = (mon) => mon.mau || '#1B6BE8';
+export const demSao = (m) => m.chang.reduce((a, c) => a + tinhTrang(c.id).sao, 0);
+const demChang = (m) => m.chang.filter((c) => tinhTrang(c.id).sao > 0).length;
+
+// Hàng thẻ môn. Mới có một môn thì vẫn hiện một thẻ, thêm môn thì thêm thẻ
+export const theMon = (dang, chon) => h('div.the-mon', {}, cacMon().map((x) => h('button', { type: 'button', 'aria-pressed': String(x === dang), onclick: () => chon(x) }, x.ten)));
+
+export function moChonNui(m, chon) {
+  let mon = m.mon;
+  const dong = () => nen.remove();
+  const than = h('div.day-nui', {});
+  const tam = h('section.tam.tam-nui', { role: 'dialog', 'aria-label': 'Chọn núi để leo' });
+  const nen = h('div.nen-mo', { onclick: (e) => { if (e.target === nen) dong(); } }, tam);
+  const the = (x, i) => {
+    const xong = demChang(x), n = x.chang.length, lop = x.chang.map((c) => c.lop), dau = Math.min(...lop), cuoi = Math.max(...lop);
+    const nhan = x === m ? ['dang', 'Đang leo'] : xong === n ? ['xong', 'Đã xong'] : null;
+    return h('button.the-nui' + (x === m ? '.dang' : ''), { type: 'button', onclick: () => { dong(); chon(x); } },
+      h('span.tranh-nui', { html: nuiNho({ lop, xong, i, dang: x === m }) }),
+      h('b', {}, x.ten), h('span.lop-nui', {}, h('span.phu', {}, dau === cuoi ? `Lớp ${dau}` : `Lớp ${dau} đến ${cuoi}`), nhan ? h('span.nhan-nui.' + nhan[0], {}, nhan[1]) : null),
+      h('span.so-nui', {}, h('span', {}, `${xong}/${n} chặng`), h('span', {}, hinhMau('sao'), `${demSao(x)}/${n * 3}`)));
+  };
+  const ve = () => {
+    tam.replaceChildren(h('header', {}, h('h2', {}, 'Chọn núi để leo'), h('button.nut-tron', { type: 'button', 'aria-label': 'Đóng', onclick: dong }, hinh('dong'))),
+      ...(cacMon().length > 1 ? [theMon(mon, (x) => { mon = x; ve(); })] : []), than);
+    than.replaceChildren(...mach.filter((x) => x.mon === mon).map(the)); than.scrollTop = 0;
+    tam.classList.toggle('it', cacMon().length < 2 && mach.length < 3);
+  };
+  ve();
+  document.body.append(nen);
+}

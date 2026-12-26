@@ -39,7 +39,7 @@ Web thuần HTML, CSS, JavaScript, cài lên màn hình chính như app. `sw.js`
 | `app/cong-thuc.js` | Đọc, vẽ và **tính** công thức. Nhờ tính được nên máy soát được đáp án |
 | `app/tao-cau.js`, `app/lich-on.js` | Đổi số ngẫu nhiên trong câu; hẹn ngày gặp lại câu đã làm (1, 3, 7, 16, 35 ngày) |
 | `app/hinh-ve.js` | Hình vẽ từ dữ liệu. Mới có `thanh` (thanh chia phần) và `truc` (trục số) |
-| `app/man-hinh/` | Bản đồ, giảng bài, làm bài, phụ huynh, bố mẹ xem |
+| `app/man-hinh/` | Bản đồ (`ban-do.js`, tấm chọn núi ở `chon-nui.js`), giảng bài, làm bài, phụ huynh, bố mẹ xem |
 | `app/dong-bo.js`, `app/cau-hinh.js` | Gửi tiến độ lên Firebase bằng REST. Khoá web để công khai là bình thường, dữ liệu được giữ bằng luật trong `cong-cu/luat-firestore.txt` |
 | `cong-cu/kiem-tra.js`, `dong-goi.js` | Soát nội dung, rồi tạo `sw.js` (file này không nằm trong git, GitHub tự tạo lại) |
 | `cong-cu/thu/` | Các bộ thử tự động, chạy bằng Chrome ẩn |
@@ -93,6 +93,8 @@ Các file `.cmd` là để bấm đúp, có dòng chờ phím ở cuối. `Day-l
 - Mở bằng chuyện thật hoặc câu đố, cho đoán rồi mới dạy. Mỗi ý có ít nhất một chỗ để em nghĩ (`cho`) và một câu em tự làm (`chon`).
 - Mỗi lựa chọn sai phải đoán trúng chỗ em nghĩ nhầm và hỏi lại một câu. Không đưa đáp án, không nói "sai rồi" trống không.
 - Lời khen nói đúng việc em vừa làm được, và mỗi chỗ một khác. Trước khi xong, đọc lướt mọi câu mở đầu và câu khen trong mạch, thấy lặp thì đổi.
+- Đáp án đúng của câu `chon` giữa giờ rải đều ba ô, vì app giữ nguyên thứ tự đã viết (câu hỏi cuối ý thì app tự đảo).
+- Thầy nói đang làm gì thì bảng phải hiện đúng thứ ấy, có đủ đề. Câu hỏi không hỏi thứ bài giảng chưa dạy.
 - Có so sánh gần gũi: chia bánh, trên sao dưới vậy, phân số mặc áo có chữ. Kéo bài cũ sang bài mới: "bài này là bài lớp sáu có thêm chữ".
 - Toán xưng thầy, gọi em. Văn sau này xưng cô.
 

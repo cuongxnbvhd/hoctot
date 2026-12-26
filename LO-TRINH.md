@@ -1,6 +1,6 @@
 # Lộ trình nội dung
 
-Cập nhật 25/12/2026. Thứ tự các mạch đã được chủ dự án đồng ý. Danh sách chặng bên dưới là dự kiến, phiên nào làm mạch đó thì xem lại sách rồi chốt.
+Cập nhật 26/12/2026. Thứ tự các mạch đã được chủ dự án đồng ý. Danh sách chặng bên dưới là dự kiến, phiên nào làm mạch đó thì xem lại sách rồi chốt.
 
 Tên và số bài lấy theo mục lục sách Kết nối tri thức với cuộc sống.
 
@@ -34,7 +34,7 @@ Chưa có thầy cô nào đọc duyệt nội dung. Phát âm mới được ng
 
 ## Mạch 2. Số nguyên đến Phương trình bậc nhất (xong)
 
-Mã mạch `so-nguyen`. 8 chặng, 19 ý, 225 nhịp giảng, 133 câu, 336 câu có tiếng (khoảng 36 phút).
+Mã mạch `so-nguyen`. 8 chặng, 19 ý, 227 nhịp giảng, 133 câu, 338 câu có tiếng (khoảng 36 phút).
 
 | Chặng | Sách | Các ý (và câu chuyện mở bài) |
 |---|---|---|
@@ -51,11 +51,13 @@ Chưa có thầy cô nào đọc duyệt nội dung. Phát âm chưa được ng
 
 Việc nền đã làm cùng mạch này: công cụ soát biết giải phương trình bậc nhất (HUONG-DAN.md mục 8), trang Phụ huynh tách chặng theo mạch.
 
+Rà lại ngày 26/12/2026: tự làm lại mọi câu, toán không sai. Đã sửa: thêm hai nhịp dạy giảm giá phần trăm ở pt8 ý b (câu hỏi có mà bài chưa dạy), giải thích chữ "phần số", bảng thiếu đề hoặc không khớp lời thầy ở pt4, pt6, pt8, hai đáp án nhiễu và một câu trùng số với ví dụ, các câu khen và câu mời lặp, vị trí đáp án đúng ở câu hỏi giữa giờ. Mạch 1 cũng bị dồn đáp án đúng vào ô giữa (14 trên 20 câu), chưa sửa.
+
 ## Mạch 3. Tỉ lệ đến Hàm số bậc nhất
 
 Dự kiến: tỉ số và phần trăm (Toán 6, Bài 31), tỉ lệ thức và dãy tỉ số bằng nhau (Toán 7, Bài 20 và 21), tỉ lệ thuận và nghịch (Bài 22 và 23), mặt phẳng toạ độ và hàm số (Toán 8, Bài 27), đồ thị hàm số bậc nhất (Bài 28), hệ số góc (Bài 29).
 
-Việc nền: thêm loại hình **mặt phẳng toạ độ** (trục, điểm, đường thẳng) vào `app/hinh-ve.js` và `HINH` trong `kiem-tra.js`. Có ba mạch thì ba nút chọn mạch chiếm nhiều chỗ ở bảng bên của bản đồ, nên gom thành một nút mở danh sách.
+Việc nền: thêm loại hình **mặt phẳng toạ độ** (trục, điểm, đường thẳng) vào `app/hinh-ve.js` và `HINH` trong `kiem-tra.js`. Bảng bên của bản đồ không phải sửa nữa: thêm mạch, thêm môn thì cột vẫn cao như cũ (`app/man-hinh/chon-nui.js`).
 
 ## Mạch 4. Hình học
 

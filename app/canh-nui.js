@@ -1,4 +1,5 @@
 // CẢNH NÚI vẽ bằng SVG: rừng (lớp 6), ruộng bậc thang (lớp 7), núi tuyết (lớp 8). Không dùng file ảnh nên nhẹ và luôn nét.
+import { saoLaSVG } from './nhan-vat.js';
 const V = '#1A2150';
 export const TONG_LOP = {
   6: { doi: ['#35A84A', '#4DBB4B', '#6CCB4E', '#93DB5B'], sang: '#C5F07F' },
@@ -65,3 +66,21 @@ export const canhNen = () => `<svg viewBox="0 0 1024 768" preserveAspectRatio="x
 
 // Cảnh màn kết quả: một ngọn núi, đường lên đỉnh có id "duong-len"
 export const canhKetQua = () => `<svg viewBox="0 0 440 768" preserveAspectRatio="xMidYMax slice" aria-hidden="true"><defs><linearGradient id="troi-kq" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1E8BFF"/><stop offset="1" stop-color="#BFE9FF"/></linearGradient></defs><rect width="440" height="768" fill="url(#troi-kq)"/>${matTroi(66, 92, 0.95)}${may(352, 150, 0.85)}${may(70, 260, 0.7)}<path d="M-20 640L70 380l60 90 90-150 130 170 60-60 60 210z" fill="#7FB4F7"/><g stroke="${V}" stroke-width="4" stroke-linejoin="round"><path d="M-30 700L118 372l34 18L230 196l70 130 34-16L480 700z" fill="#5E7FD9"/><path d="M188 300L230 196l70 130-26-6-26 32-28-36-24 28-26 1z" fill="#fff"/></g>${co(230, 200, 1.15)}${doi(440, 768, 610, 44, 0.4, '#6CCB4E', '#C5F07F')}${thong(38, 640, 1)}${thong(404, 634, 1.15)}<g fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M96 720C190 690 330 690 326 628S130 590 134 530S300 500 294 440S186 408 194 366S232 330 230 292" stroke="${V}" stroke-width="27"/><path d="M96 720C190 690 330 690 326 628S130 590 134 530S300 500 294 440S186 408 194 366S232 330 230 292" stroke="#FFE6AE" stroke-width="19"/><path class="duong-len" d="M96 720C190 690 330 690 326 628S130 590 134 530S300 500 294 440S186 408 194 366S232 330 230 292" stroke="#FF7A2B" stroke-width="19"/></g>${bui(40, 752, 1.2)}${bui(392, 748, 1.1)}</svg>`;
+
+// Tranh nhỏ của một mạch trên tấm chọn núi: các vành màu theo lớp, đường cam là phần đã leo, lên tới đỉnh thì có cờ
+export function nuiNho({ lop, xong, i = 0, dang = false }) {
+  const n = lop.length, ma = 'nn' + (++soTranh), px = [150, 126, 164, 138, 156, 120][i % 6], y0 = 140, y1 = 34, Yt = (t) => y0 - 8 - t * (y0 - 8 - y1);
+  const nui = `M-4 150L${px - 84} 92L${px - 68} 96L${px - 30} 50L${px - 20} 52L${px} 26L${px + 18} 48L${px + 27} 46L${px + 66} 90L${px + 80} 84L304 150Z`;
+  const vanh = [...new Set(lop)].map((l) => {
+    const t = lop.indexOf(l) / n, y = t ? Yt(t) : 160, mau = (TONG_LOP[l] || TONG_LOP[8]);
+    return `<path d="M-10 ${y}q40 -13 80 0t80 0t80 0t80 0V-10H-10Z" fill="${mau.doi[l === 8 ? 0 : 1]}"${t ? ` stroke="${mau.sang}" stroke-width="4"` : ''}/>`;
+  }).join('');
+  const diem = (t) => [px + Math.sin(t * 9.5 + i) * 62 * (1 - t) ** 0.8, Yt(t)];
+  const duong = (a) => Array.from({ length: 41 }, (_, k) => diem((k / 40) * a)).map(([x, y], k) => `${k ? 'L' : 'M'}${x.toFixed(1)} ${y.toFixed(1)}`).join('');
+  const phan = xong / n, [mx, my] = diem(phan), dinh = phan === 1;
+  return `<svg viewBox="0 0 300 146" preserveAspectRatio="xMidYMax slice" aria-hidden="true"><defs><clipPath id="${ma}"><path d="${nui}"/></clipPath></defs><rect width="300" height="146" fill="#A6E0FF"/>${matTroi(i % 2 ? 40 : 262, 34, 0.42)}${may(i % 2 ? 246 : 52, 44, 0.42)}
+<g clip-path="url(#${ma})">${vanh}<path d="M${px - 40} 62L${px - 20} 58L${px - 8} 66L${px + 6} 56L${px + 18} 64L${px + 40} 56V10H${px - 40}Z" fill="#fff"/></g><path d="${nui}" fill="none" stroke="${V}" stroke-width="3.5" stroke-linejoin="round"/>
+<g fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="${duong(1)}" stroke="${V}" stroke-width="10"/><path d="${duong(1)}" stroke="#FFE6AE" stroke-width="5.5"/>${xong ? `<path d="${duong(phan)}" stroke="#FF7A2B" stroke-width="5.5"/>` : ''}</g>
+${thong(22, 146, 0.5)}${thong(280, 144, 0.42, '#2BA653')}${dinh ? co(px, 34, 0.52) : ''}${dang && !dinh ? `<circle cx="${mx}" cy="${my}" r="9" fill="#FFC72E" stroke="${V}" stroke-width="3"/>${saoLaSVG('leo').replace('<svg ', `<svg x="${mx + (mx > 150 ? 4 : -43)}" y="${my - 58}" width="42" height="67" `)}` : xong && !dinh ? `<circle cx="${mx}" cy="${my}" r="7" fill="#FFC72E" stroke="${V}" stroke-width="3"/>` : ''}</svg>`;
+}
+let soTranh = 0;

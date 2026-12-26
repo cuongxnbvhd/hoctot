@@ -1,6 +1,6 @@
 {
 "giong": "Hải Đăng",
-"nhip": 0.619,
+"nhip": 0.607,
 "loi": {
 "Bằng nhau chằn chặn! Ba phần tư với sáu phần tám, nhìn thì khác, mà hoá ra vẫn là từng ấy bánh.": {
 "f": "toan/54bd8271e8.mp3",
@@ -5088,16 +5088,6 @@
 ]
 ]
 },
-"Nó quay ngược lại. Giống như lặn xuống biển: con số càng to thì càng chìm sâu, mà càng chìm sâu thì càng thấp.": {
-"f": "toan/8e355e30a1.mp3",
-"d": 6,
-"m": [
-[
-4,
-1.47
-]
-]
-},
 "Thầy làm mẫu nhé. Xếp bốn số này từ bé đến lớn. Đầu tiên thầy tách các số âm ra, vì chúng luôn đứng đầu hàng.": {
 "f": "toan/19280a409d.mp3",
 "d": 6.63,
@@ -5652,20 +5642,6 @@
 ]
 ]
 },
-"Em thử nhé. Âm hai trừ âm bảy. Đổi sang phép cộng trước đã, rồi hãy kéo co.": {
-"f": "toan/dedcd8f429.mp3",
-"d": 5.12,
-"m": [
-[
-3,
-1.15
-],
-[
-8,
-2.5
-]
-]
-},
 "Chính xác! Em đổi thành âm hai cộng bảy, đội dương thắng năm bạn. Đổi trước rồi tính, đúng cách rồi đấy.": {
 "f": "toan/7fa129149d.mp3",
 "d": 5.97,
@@ -5677,16 +5653,6 @@
 [
 14,
 4.29
-]
-]
-},
-"Năm, đúng rồi! Trừ âm bảy thành cộng bảy, tới đó là mọi thứ sáng ra ngay.": {
-"f": "toan/b808a92641.mp3",
-"d": 5.02,
-"m": [
-[
-3,
-0.83
 ]
 ]
 },
@@ -5830,20 +5796,6 @@
 ]
 ]
 },
-"Em nhìn thêm dãy này cho chắc. Số bên phải cứ bớt dần một. Kết quả thay đổi thế nào, và dòng tiếp theo sẽ là bao nhiêu?": {
-"f": "toan/0ee8e73e6c.mp3",
-"d": 7.12,
-"m": [
-[
-7,
-2.06
-],
-[
-14,
-3.91
-]
-]
-},
 "Mỗi dòng tăng thêm hai, nên dòng tiếp theo là hai. Lại đúng là âm nhân âm ra dương. Đi hai đường khác nhau, vẫn gặp một kết quả.": {
 "f": "toan/3a7e7fb78f.mp3",
 "d": 7.33,
@@ -5918,16 +5870,6 @@
 ]
 ]
 },
-"Em thử nhé. Âm bốn nhân âm sáu. Đặt dấu trước, rồi mới nhân.": {
-"f": "toan/1c0b5d7245.mp3",
-"d": 3.78,
-"m": [
-[
-3,
-1.26
-]
-]
-},
 "Chuẩn! Cùng dấu nên ra dương, bốn nhân sáu là hai mươi tư. Hai việc tách riêng, chẳng việc nào lẫn việc nào.": {
 "f": "toan/6d32522947.mp3",
 "d": 6.67,
@@ -5939,16 +5881,6 @@
 [
 13,
 4.48
-]
-]
-},
-"Hai mươi tư, đúng rồi! Giờ thì cái bể cá đã giúp em nhớ được luật dấu.": {
-"f": "toan/fcc1d143b2.mp3",
-"d": 4.1,
-"m": [
-[
-5,
-1.82
 ]
 ]
 },
@@ -6374,20 +6306,6 @@
 ]
 ]
 },
-"Thầy làm mẫu câu này. Trong ngoặc có ba số: âm bốn, cộng bảy, trừ chín. Thầy chấm một chấm nhỏ dưới từng số, để không bỏ sót ai.": {
-"f": "toan/e8335a7bf5.mp3",
-"d": 7.3,
-"m": [
-[
-5,
-1.43
-],
-[
-16,
-4.66
-]
-]
-},
 "Âm bốn thành cộng bốn. Cộng bảy thành trừ bảy. Trừ chín thành cộng chín. Đủ ba số rồi thầy mới tính tiếp, được hai mươi sáu.": {
 "f": "toan/5ee752a247.mp3",
 "d": 7.61,
@@ -6618,16 +6536,6 @@
 ]
 ]
 },
-"Em thử nhé. Ngắm ba giây trước đã, rồi hãy chọn.": {
-"f": "toan/a847a8875e.mp3",
-"d": 2.86,
-"m": [
-[
-3,
-1.17
-]
-]
-},
 "Tinh mắt quá! Âm ba mươi chín gặp ba mươi chín là hết, còn nguyên tám mươi tư. Chẳng phải đặt bút tính gì.": {
 "f": "toan/eed763a84c.mp3",
 "d": 5.93,
@@ -6639,16 +6547,6 @@
 [
 18,
 4.87
-]
-]
-},
-"Tám mươi tư, đúng rồi! Em ngắm lại thì thấy ngay hai bạn đối nhau.": {
-"f": "toan/aa4a6cee05.mp3",
-"d": 3.37,
-"m": [
-[
-5,
-1.53
 ]
 ]
 },
@@ -6848,16 +6746,6 @@
 ]
 ]
 },
-"Em thử nhé. Chuyển số bốn sang vế phải, thì dòng tiếp theo viết thế nào?": {
-"f": "toan/b672d002a0.mp3",
-"d": 4.22,
-"m": [
-[
-3,
-1.06
-]
-]
-},
 "Chuyển vế đẹp lắm! Trừ bốn đi qua dấu bằng thành cộng bốn. Vậy x bằng mười ba, thử lại thấy khớp luôn.": {
 "f": "toan/994e9b2bfe.mp3",
 "d": 5.99,
@@ -6921,20 +6809,6 @@
 [
 19,
 5.19
-]
-]
-},
-"Lỡ có quên đổi dấu hay không, em cứ nhớ về cái cân. Hai bên cùng bớt, hai bên cùng thêm. Vào tìm x nào em!": {
-"f": "toan/fc65c686c9.mp3",
-"d": 7.37,
-"m": [
-[
-13,
-3.81
-],
-[
-21,
-6.37
 ]
 ]
 },
@@ -7177,16 +7051,6 @@
 [
 15,
 4.07
-]
-]
-},
-"x bằng năm, đúng rồi! Đang nhân thì chia, giờ em đã phân biệt được với chuyển vế.": {
-"f": "toan/b95a282864.mp3",
-"d": 5.09,
-"m": [
-[
-5,
-2.08
 ]
 ]
 },
@@ -7552,20 +7416,6 @@
 ]
 ]
 },
-"Gặp biểu thức dài, thầy gạch chân từng loại. Loại có x một kiểu, số trơn một kiểu. Bạn nào cũng mang theo dấu đứng trước mình.": {
-"f": "toan/320a4e185e.mp3",
-"d": 7.39,
-"m": [
-[
-9,
-2.66
-],
-[
-18,
-5.5
-]
-]
-},
 "Sáu x trừ hai x, còn bốn x. Âm năm cộng tám, được ba. Vậy cả dãy dài thu gọn lại còn bốn x cộng ba.": {
 "f": "toan/50808f8691.mp3",
 "d": 6.3,
@@ -7601,16 +7451,6 @@
 [
 17,
 4.53
-]
-]
-},
-"Âm ba x cộng bảy, đúng rồi! Tách được từng loại ra là không còn rối nữa.": {
-"f": "toan/966d434c1b.mp3",
-"d": 4.43,
-"m": [
-[
-7,
-2.58
 ]
 ]
 },
@@ -7956,20 +7796,6 @@
 ]
 ]
 },
-"Muốn biết một số có phải nghiệm hay không, chẳng cần giải. Cứ thay vào cả hai vế rồi so. Em thử với số âm một xem.": {
-"f": "toan/1fea700230.mp3",
-"d": 6.99,
-"m": [
-[
-12,
-3.48
-],
-[
-20,
-5.54
-]
-]
-},
 "Vế trái, âm ba cộng năm là hai. Vế phải, âm một cộng ba cũng là hai. Hai bên bằng nhau, vậy âm một đúng là nghiệm.": {
 "f": "toan/08e237fc68.mp3",
 "d": 6.74,
@@ -7984,20 +7810,6 @@
 ]
 ]
 },
-"Em làm giám khảo nhé. Trong ba số này, số nào là nghiệm? Thay từng số vào cả hai vế.": {
-"f": "toan/d540e5c564.mp3",
-"d": 5.24,
-"m": [
-[
-5,
-1.74
-],
-[
-13,
-3.59
-]
-]
-},
 "Chính xác! Thay bốn vào, hai vế cùng bằng mười ba. Em kiểm tra được mà chưa cần biết cách giải.": {
 "f": "toan/2b24ce3063.mp3",
 "d": 6.06,
@@ -8009,20 +7821,6 @@
 [
 11,
 4.21
-]
-]
-},
-"Bốn, đúng rồi! Hai vế cùng bằng mười ba. Chịu khó thay số là tìm ra thôi.": {
-"f": "toan/7399f76314.mp3",
-"d": 4.59,
-"m": [
-[
-3,
-1.27
-],
-[
-9,
-3.02
 ]
 ]
 },
@@ -8440,20 +8238,6 @@
 ]
 ]
 },
-"Em thử nhé. Đưa x về bên trái, đưa số về bên phải. Dòng nào chuyển vế đúng?": {
-"f": "toan/24d9a7f517.mp3",
-"d": 4.82,
-"m": [
-[
-3,
-1.24
-],
-[
-13,
-3.83
-]
-]
-},
 "Đúng cả hai bạn! Hai x sang trái thành trừ hai x, bốn sang phải thành trừ bốn. Ai qua dấu bằng cũng đổi dấu.": {
 "f": "toan/d11c12ba18.mp3",
 "d": 5.78,
@@ -8849,16 +8633,6 @@
 ]
 ]
 },
-"Em đoán sát lắm! Nhưng làm sao để ra thẳng con số ấy, khỏi phải đoán? Để x tính cho mình nhé.": {
-"f": "toan/c1d17b9962.mp3",
-"d": 5.28,
-"m": [
-[
-16,
-4.03
-]
-]
-},
 "Bài tuổi nào thầy cũng ghi hai dòng: bây giờ, và sau x năm. Mỗi năm qua đi, ai cũng thêm một tuổi, chẳng ai đứng lại chờ ai.": {
 "f": "toan/dbeb15c891.mp3",
 "d": 7.25,
@@ -8954,24 +8728,6 @@
 [
 24,
 7.37
-]
-]
-},
-"Em thử nhé. Bố ba mươi tám tuổi, con tám tuổi. Sau x năm nữa, tuổi bố gấp ba tuổi con. Phương trình nào đúng?": {
-"f": "toan/2800c54f42.mp3",
-"d": 7.9,
-"m": [
-[
-3,
-1.27
-],
-[
-11,
-3.91
-],
-[
-21,
-7.01
 ]
 ]
 },
@@ -9130,20 +8886,6 @@
 ]
 ]
 },
-"Hai xe cách nhau một trăm tám mươi ki lô mét, chạy về phía nhau. Một xe bốn mươi, một xe năm mươi ki lô mét mỗi giờ. Hai giờ là gặp.": {
-"f": "toan/04a8384b0f.mp3",
-"d": 7.27,
-"m": [
-[
-15,
-3.62
-],
-[
-28,
-6.53
-]
-]
-},
 "Lời dặn cho bài chuyển động là soát đơn vị. Vận tốc tính theo giờ, thì ba mươi phút phải đổi thành nửa giờ, rồi mới được thay vào.": {
 "f": "toan/dd77fd359e.mp3",
 "d": 7.5,
@@ -9151,20 +8893,6 @@
 [
 10,
 2.63
-]
-]
-},
-"Em thử nhé. Quãng đường dài x ki lô mét, xe chạy năm mươi ki lô mét mỗi giờ. Thời gian đi viết thế nào?": {
-"f": "toan/1e31cd4e6f.mp3",
-"d": 6.01,
-"m": [
-[
-3,
-1.2
-],
-[
-19,
-4.96
 ]
 ]
 },
@@ -9179,16 +8907,6 @@
 [
 10,
 3.33
-]
-]
-},
-"x phần năm mươi, đúng rồi! Lần sau phân vân, em cứ thay số thật vào mà thử.": {
-"f": "toan/8f456b1809.mp3",
-"d": 4.25,
-"m": [
-[
-6,
-1.93
 ]
 ]
 },
@@ -9220,20 +8938,6 @@
 ]
 ]
 },
-"Nhờ thế, mình làm được bài đi và về. Đi bốn mươi, về sáu mươi ki lô mét mỗi giờ, cả đi cả về hết năm giờ. Khử mẫu, x bằng một trăm hai mươi.": {
-"f": "toan/8004b026d3.mp3",
-"d": 8.52,
-"m": [
-[
-9,
-2.46
-],
-[
-27,
-6.83
-]
-]
-},
 "Từ nút thang máy âm hai, em đã leo tới tận đây, tự giải được cả bài đuổi nhau trên đường. Thầy vui lắm! Làm nốt mấy câu, rồi mình cắm cờ nhé!": {
 "f": "toan/a6f9ca20d0.mp3",
 "d": 8.53,
@@ -9245,6 +8949,342 @@
 [
 24,
 6.65
+]
+]
+},
+"Nó quay ngược lại. Bỏ dấu trừ ra, còn lại thầy gọi là phần số. Giống như lặn biển, phần số càng to thì càng chìm sâu, mà càng sâu thì càng thấp.": {
+"f": "toan/1da99d31e9.mp3",
+"d": 8.96,
+"m": [
+[
+4,
+1.31
+],
+[
+15,
+4.65
+]
+]
+},
+"Lượt của em. Âm hai trừ âm bảy. Đổi sang phép cộng trước đã, rồi hãy kéo co.": {
+"f": "toan/2abb4ab91d.mp3",
+"d": 4.83,
+"m": [
+[
+3,
+1.39
+],
+[
+8,
+2.81
+]
+]
+},
+"Thấy chưa, ra năm ngay! Trừ âm bảy đổi thành cộng bảy, phần còn lại chỉ là kéo co thôi.": {
+"f": "toan/e0b9f9aaba.mp3",
+"d": 5.57,
+"m": [
+[
+5,
+1.06
+]
+]
+},
+"Em nhìn thêm dãy này cho chắc. Số đứng sau dấu nhân cứ bớt dần một. Kết quả thay đổi thế nào, và dòng tiếp theo sẽ là bao nhiêu?": {
+"f": "toan/c479611286.mp3",
+"d": 8.13,
+"m": [
+[
+7,
+2.01
+],
+[
+16,
+4.82
+]
+]
+},
+"Câu này thầy nhờ em. Âm bốn nhân âm sáu. Đặt dấu trước, rồi mới nhân.": {
+"f": "toan/9efc1501e6.mp3",
+"d": 4.65,
+"m": [
+[
+5,
+1.54
+],
+[
+10,
+2.97
+]
+]
+},
+"Gỡ được rồi, hai mươi tư! Lần sau quên luật dấu, em cứ nghĩ lại chuyện cái bể cá.": {
+"f": "toan/5b2d32e1f4.mp3",
+"d": 4.1,
+"m": [
+[
+6,
+1.7
+]
+]
+},
+"Thầy làm mẫu câu này. Đếm trước cho khỏi sót: trong ngoặc có ba số, là âm bốn, cộng bảy, trừ chín. Vậy phải đổi dấu đủ ba lần.": {
+"f": "toan/2e8b90e23f.mp3",
+"d": 7.77,
+"m": [
+[
+5,
+1.37
+],
+[
+22,
+6.29
+]
+]
+},
+"Giờ tới lượt em ngắm. Ba giây thôi, rồi hãy chọn.": {
+"f": "toan/d051e074fb.mp3",
+"d": 2.64,
+"m": [
+[
+5,
+1.52
+]
+]
+},
+"Em thấy ra hai bạn đối nhau rồi! Hai bạn ấy gặp nhau là hết, còn đúng tám mươi tư.": {
+"f": "toan/fa5bf399ac.mp3",
+"d": 4.12,
+"m": [
+[
+8,
+1.99
+]
+]
+},
+"Mình đổi vai, em viết, thầy nhìn. Chuyển số bốn sang vế phải, thì dòng tiếp theo viết thế nào?": {
+"f": "toan/e62d4961ab.mp3",
+"d": 5.41,
+"m": [
+[
+7,
+2.14
+]
+]
+},
+"Lỡ quên mất có phải đổi dấu không, em cứ nghĩ tới cái cân. Hai bên cùng bớt, hai bên cùng thêm. Vào tìm x nào em!": {
+"f": "toan/597ec52649.mp3",
+"d": 7.15,
+"m": [
+[
+14,
+3.56
+],
+[
+22,
+6.14
+]
+]
+},
+"Xong trọn bài, x bằng năm! Đang nhân thì chia, giờ em đã phân biệt được với chuyển vế.": {
+"f": "toan/c9eb3a14c5.mp3",
+"d": 5.82,
+"m": [
+[
+6,
+2.58
+]
+]
+},
+"Gặp biểu thức dài, thầy tách ra từng loại. Loại có x một hàng, số trơn một hàng. Bạn nào cũng mang theo dấu đứng trước mình.": {
+"f": "toan/aaac33fe23.mp3",
+"d": 6.49,
+"m": [
+[
+9,
+2.08
+],
+[
+18,
+4.76
+]
+]
+},
+"Gọn rồi đấy, âm ba x cộng bảy! Tách được từng loại ra là hết rối ngay.": {
+"f": "toan/485a352196.mp3",
+"d": 4.12,
+"m": [
+[
+8,
+2.52
+]
+]
+},
+"Muốn biết một số có phải nghiệm hay không, chẳng cần giải. Cứ thay vào cả hai vế rồi so. Em thử với âm một xem.": {
+"f": "toan/91c4e512bd.mp3",
+"d": 6.53,
+"m": [
+[
+12,
+3.36
+],
+[
+20,
+5.34
+]
+]
+},
+"Giờ em tự kiểm tra nhé. Trong ba số này, số nào là nghiệm? Thay từng số vào cả hai vế.": {
+"f": "toan/f9d7c7182e.mp3",
+"d": 5.76,
+"m": [
+[
+6,
+1.64
+],
+[
+14,
+4.18
+]
+]
+},
+"Tìm ra rồi, là bốn! Hai vế cùng bằng mười ba. Chịu khó thay số thì nghiệm không trốn được.": {
+"f": "toan/cbf35a0d1a.mp3",
+"d": 5.15,
+"m": [
+[
+5,
+1.54
+],
+[
+11,
+3.23
+]
+]
+},
+"Tới em dọn phòng đây. Đưa x về bên trái, đưa số về bên phải. Dòng nào chuyển vế đúng?": {
+"f": "toan/7b54e82cd1.mp3",
+"d": 5.1,
+"m": [
+[
+5,
+1.47
+],
+[
+15,
+4.04
+]
+]
+},
+"Cửa hàng còn hay treo biển giảm hai mươi phần trăm. Gọi giá cũ là x. Mình được bớt hai mươi phần trăm của x, tức là không phẩy hai x.": {
+"f": "toan/9432fe95c2.mp3",
+"d": 7.38,
+"m": [
+[
+11,
+2.79
+],
+[
+16,
+4.38
+]
+]
+},
+"Bớt rồi, chỉ còn phải trả không phẩy tám x. Em để ý nhé, là hai mươi phần trăm của giá cũ, chứ không phải bớt hai mươi nghìn.": {
+"f": "toan/3cd657ea95.mp3",
+"d": 7.23,
+"m": [
+[
+10,
+3.28
+]
+]
+},
+"Bài này em lập phương trình nhé. Bố ba mươi tám tuổi, con tám tuổi. Sau x năm nữa, tuổi bố gấp ba tuổi con. Phương trình nào đúng?": {
+"f": "toan/b0b07fa2b9.mp3",
+"d": 7.57,
+"m": [
+[
+7,
+2.81
+],
+[
+15,
+3.96
+],
+[
+25,
+6.75
+]
+]
+},
+"Hai xe cách nhau một trăm tám mươi ki lô mét, cùng lúc chạy về phía nhau. Một xe bốn mươi, một xe năm mươi ki lô mét mỗi giờ. Hai giờ là gặp.": {
+"f": "toan/b07a8e7561.mp3",
+"d": 7.96,
+"m": [
+[
+17,
+4.2
+],
+[
+30,
+7.23
+]
+]
+},
+"Thầy đố ngược lại một chút. Quãng đường dài x ki lô mét, xe chạy năm mươi ki lô mét mỗi giờ. Thời gian đi viết thế nào?": {
+"f": "toan/97efd79166.mp3",
+"d": 6.04,
+"m": [
+[
+6,
+1.63
+],
+[
+22,
+4.87
+]
+]
+},
+"Khớp rồi, x phần năm mươi! Lần sau phân vân, em cứ thay số thật vào mà thử.": {
+"f": "toan/7fa95a17b9.mp3",
+"d": 4.8,
+"m": [
+[
+6,
+2.0
+]
+]
+},
+"Nhờ thế, mình làm được bài đi và về. Quãng đường vẫn là x. Đi bốn mươi, về sáu mươi ki lô mét mỗi giờ, cả đi cả về hết năm giờ. Khử mẫu, x bằng một trăm hai mươi.": {
+"f": "toan/528bf0de53.mp3",
+"d": 10.16,
+"m": [
+[
+9,
+2.32
+],
+[
+14,
+3.86
+],
+[
+32,
+8.05
+]
+]
+},
+"Trúng rồi đấy! Nhưng gặp số khó hơn thì đoán mãi không ra. Mình để x tính cho quen tay nhé.": {
+"f": "toan/6c13383d26.mp3",
+"d": 5.22,
+"m": [
+[
+3,
+1.21
+],
+[
+13,
+3.65
 ]
 ]
 }

@@ -10,8 +10,9 @@ Cập nhật 26/12/2026. Thứ tự các mạch đã được chủ dự án đ�
 | 4 | Hình học: Góc đến Tam giác đồng dạng | **Xong**, đã đẩy lên 26/12/2026 |
 | 5 | Chu vi, diện tích và hình khối | **Xong**, đã đẩy lên 26/12/2026 |
 | 6 | Thống kê và xác suất | **Xong**, đã đẩy lên 26/12/2026 |
-| 7 | Lớp 9 từng bài, rồi luyện đề | **Làm tiếp theo** |
-| Sau Toán | Văn (giọng Đoan Trang, xưng cô), Tiếng Anh | Chưa làm |
+| 7 | Lớp 9 từng bài, rồi luyện đề | Để sau, khi anh yêu cầu (26/12/2026) |
+| Văn | Trọng tâm lớp 6 đến 8 (giọng Đoan Trang, xưng cô) | **Làm tiếp theo**, đang bàn cách học |
+| Văn 9, Tiếng Anh | Văn 9 đi chi tiết hơn | Để sau |
 
 ## Đã xong
 

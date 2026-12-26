@@ -46,6 +46,10 @@ Phiên sau cứ theo, không hỏi lại, không tự đổi. Anh chốt thêm �
 - Được ôn bài cũ nhưng ít thôi: mỗi lượt xen nhiều nhất hai câu bài trước, câu ghép bài cũ với bài mới để ở nhóm nâng cao (26/12/2026).
 - Cuối mỗi núi có một bài thi (26/12/2026): tổng hợp mọi chặng, bài trọng tâm nhiều câu hơn, dùng lại được câu trong bài, có câu khó để lấy điểm 10, có chấm điểm. Thi lại thì đổi thứ tự hoặc đổi sang câu tương đương. Mạch mới nào cũng phải có.
 
+**Môn Văn**
+- App chỉ cho cháu trong nhà học, không chia sẻ. Dùng cả bài của tác giả còn bản quyền, ghi rõ tên bài, tên tác giả, để cháu gặp được nhiều tác giả (26/12/2026).
+- Bài viết tay do bố mẹ xem, máy không chấm. Bài nào cũng phải có đáp án và cách chấm soạn sẵn cho bố mẹ (26/12/2026).
+
 **Màn hình**
 - Leo từ thấp lên cao (26/12/2026): trong một núi, chặng chỉ mở khi mọi chặng bên dưới đã có ít nhất 1 sao; chặng đã có sao thì luôn mở. Mỗi núi tính riêng, em chọn núi nào trước cũng được. Bố mẹ xem từ xa thấy khoá như con nhưng vẫn xem trước được bài.
 - Cột bên phải bản đồ (26/12/2026): một khung gồm thẻ môn, núi đang leo, việc tiếp theo; dưới là câu cần ôn, chuỗi ngày, độ cao, quà. Nút mũi tên mở tấm "Chọn núi để leo". Thêm mạch, thêm môn thì cột vẫn cao như cũ, không xếp nút dọc xuống cột nữa.

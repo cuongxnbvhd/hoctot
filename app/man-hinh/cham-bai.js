@@ -20,7 +20,7 @@ export async function mucBaiViet({ goc, veLai }) {
   if (!ds.length) return [h('section.rong', {}, h('div.chua-co', {}, saoLa('chao'), h('p', {}, 'Con chưa nộp bài viết nào. Bài viết tay nằm trong môn Văn, con nộp là bố mẹ thấy ở đây.')))];
   const cho = ds.filter((x) => !x.nx), xong = ds.filter((x) => x.nx).reverse(), thang = [...new Set(xong.map((x) => chuThang(x.d)))];
   const hang = (x, phu, nut) => h('li', {}, h('span', {}, h('b', {}, x.de.hoi), h('span.phu', {}, phu)), nut);
-  const theCho = h('section.rong.bai-cho', {}, h('h2', {}, cho.length ? `Chờ chấm: ${cho.length} bài` : 'Không còn bài nào chờ chấm'), cho.length ? h('ul.ds-bai', {}, cho.map((x) => hang(x, `Nộp ${cachDay(x.b.luc)}`, h('button.nut', { type: 'button', onclick: () => manCham(goc, x.b, veLai) }, 'Chấm')))) : h('p.phu', {}, 'Con nộp bài mới thì bài hiện ở đây.'));
+  const theCho = h('section.rong.bai-cho', {}, h('h2', {}, cho.length ? `Chờ chấm: ${cho.length} bài` : 'Không còn bài nào chờ chấm'), cho.length ? h('ul.ds-bai', {}, cho.map((x) => hang(x, `Nộp ${cachDay(x.b.luc)}`, h('button.nut.diu', { type: 'button', onclick: () => manCham(goc, x.b, veLai) }, 'Chấm')))) : h('p.phu', {}, 'Con nộp bài mới thì bài hiện ở đây.'));
   if (!xong.length) return [theCho];
   if (!thang.includes(thangMo)) thangMo = thang[0];
   const cacThang = h('ul.cac-thang'), ve = () => cacThang.replaceChildren(...thang.map((t) => {

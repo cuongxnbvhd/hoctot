@@ -1,7 +1,15 @@
-// TRANG THẬT sau khi đẩy bài: mở app như một iPad mới, đợi tải đủ, rồi cắt mạng mở lại, bài vẫn phải có tiếng.
+// TRANG THẬT sau khi đẩy bài: đúng bản trên máy này chưa (GitHub phát hành hỏng thì trang vẫn chạy bản cũ), rồi mở app như một iPad mới, đợi tải đủ, rồi cắt mạng mở lại, bài vẫn phải có tiếng.
 //   node cong-cu/thu/web-that.mjs [mã chặng vừa thêm]
-import { CHON, cacChang, mayTinh, phieu, W } from './dk.mjs';
+import { createHash } from 'node:crypto';
+import { existsSync, readFileSync } from 'node:fs';
+import { join } from 'node:path';
+import { CHON, GOC, cacChang, mayTinh, phieu, W } from './dk.mjs';
 const p = phieu(), U = 'https://cuongxnbvhd.github.io/hoctot/', bai = cacChang().at(CHON.length ? 0 : -1), them = ['--autoplay-policy=no-user-gesture-required'];
+// sw.js trên trang có dấu của từng file; so với file trên máy, bỏ qua khác biệt xuống dòng kiểu Windows
+const bam = (b) => createHash('sha256').update(b).digest('hex').slice(0, 16), sw = await (await fetch(U + 'sw.js?' + Date.now())).text(), web = [...sw.matchAll(/^ \["([^"]+)","(\w{16})"\]/gm)].map((x) => [x[1] === './' ? 'index.html' : x[1], x[2]]);
+const lech = web.filter(([f, dau]) => { const t = join(GOC, f); if (!existsSync(t)) return true; const b = readFileSync(t); return bam(b) !== dau && bam(Buffer.from(b.toString('latin1').replace(/\r\n/g, '\n'), 'latin1')) !== dau; }).map((x) => x[0]);
+for (const d of cacChang([])) if (!web.some(([f]) => f.endsWith(`/${d.id}.json`))) lech.push(d.id + ' chưa có trên trang');
+p.dung('trang thật đúng là bản trên máy này', web.length && !lech.length, `lệch ${lech.length} file: ${lech.slice(0, 5).join(', ')}. Xem GitHub Actions đã phát hành xong chưa (gh run list), hỏng thì chạy lại: gh workflow run phat-hanh.yml`);
 let c = await mayTinh({ them, giuHoSo: true }), m = await c.may('iPad', 1024, 768, U, true);
 await m.mo(); p.dung('mở được trang thật', await m.doi(`!!document.querySelector('#ten')`, 15000));
 const t0 = Date.now(); p.dung('báo đã tải đủ', await m.doi(`document.querySelector('.bao-nho')?.innerText.includes('Đã tải đủ')`, 150000)); console.log(`     sau ${((Date.now() - t0) / 1000).toFixed(0)} giây`);

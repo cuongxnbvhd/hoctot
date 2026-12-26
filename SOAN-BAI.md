@@ -1,0 +1,210 @@
+# Soạn bài: chuẩn và cách viết
+
+Đọc trọn file này trước khi viết dòng nội dung đầu tiên. Hai mạch đang chạy đã theo chuẩn này; làm mạch mới thì theo y như vậy, không tự nghĩ ra chuẩn khác.
+
+Mẫu để bắt chước: `noi-dung/toan/lop-6/ps1.json` ý a (bài mở đầu, anh đã nghe và duyệt; bắt chước giọng giảng, đừng theo số nhịp, bài này hơi dài), `noi-dung/toan/lop-8/ps7.json` ý b (bài lớp 8 nối với lớp 6), `noi-dung/toan/lop-6/pt1.json` (bài mới nhất về cách soạn).
+
+## 1. Chọn nội dung
+
+- Tra từng bài trên vietjack.com hoặc loigiaihay.com (bộ Kết nối tri thức) để biết sách dạy tới đâu, gọi tên thế nào. Chỉ lấy thứ tự và từ ngữ chung, không chép lời văn hay bài tập của họ.
+- Chỉ giữ thứ cần cho đích của mạch, bỏ phần rườm rà.
+- Lớp 6 đến 8 là để lấy lại gốc: phần lớn dễ hiểu, dễ làm, em thấy mình làm được. Không đề thi, không đồng hồ, không câu đúng/sai bốn ý. Những thứ đó để dành cho lớp 9.
+- Mỗi chặng 2 đến 3 ý. Mỗi ý học chừng 10 đến 15 phút: một bài giảng 10 đến 14 nhịp, 2 đến 3 điều ghi nhớ, 7 đến 9 câu hỏi.
+- Trong bài dùng tên chung như Minh, Nam, Hà.
+
+## 2. Lời giảng
+
+Bản đầu tiên từng bị chê là như máy đọc. Bản được duyệt đi theo sáu bước:
+
+1. **Gợi tò mò** bằng một chuyện thật hoặc một câu đố, cho em đoán trước khi học.
+2. **Cho em nhìn và tự phát hiện**, hỏi rồi chờ em nghĩ, chưa vội nêu quy tắc.
+3. **Gọi tên quy tắc** sau khi em đã thấy, kèm một câu ngắn dễ nhớ ("trên sao, dưới vậy").
+4. **Làm mẫu và nói ra cách nghĩ**: nhìn vào đâu trước, vì sao làm bước đó.
+5. **Em thử ngay** bằng một câu hỏi giữa giờ.
+6. **Dặn lỗi hay gặp, rồi chốt**: học xong dùng vào việc gì.
+
+Cách viết:
+
+- Như đang nói với một em. Toán xưng thầy, Văn sau này xưng cô, gọi "em". Câu ngắn, có hỏi, có ngắt. Đọc to lên, thấy ngượng miệng thì sửa.
+- Mỗi nhịp một ý nhỏ, 2 đến 4 câu ngắn, `noi` không quá 180 ký tự kể cả dấu cách.
+- Mỗi ý có ít nhất một chỗ dừng cho em nghĩ (`cho`) và một câu em tự làm (`chon` có chấm).
+- So sánh gần gũi: chia bánh, phân số mặc áo. Kéo bài cũ sang bài mới: "bài này là bài lớp sáu có thêm chữ". Chuyện nào đã dùng thì xem ở LO-TRINH.md, mạch sau chọn chuyện khác.
+- Mỗi lựa chọn sai phải đoán trúng chỗ em nghĩ nhầm rồi hỏi lại một câu. Không đưa đáp án, không nói "sai rồi" trống không.
+- Lời khen nói đúng việc em vừa làm được, mỗi chỗ một khác.
+
+**Lời nói và bảng tách nhau.** Lời nói (`noi`, `dap`, `khen`, `khen_lai`, `sua`) để máy đọc, nên viết hết bằng chữ: "x bình phương trừ bốn", "âm ba phần tư". Không chữ số, không ký hiệu, tránh viết tắt và chữ cái đứng lẻ ngoài x, y; cần chữ khác thì thêm cách đọc vào `CACH_DOC` trong `cong-cu/tao-giong.py`. Công thức để ở `bang` hoặc `cot`.
+
+**Bảng.** Thầy nói đang làm gì thì bảng phải hiện đúng thứ ấy, có đủ đề. Bảng không được cuộn trên iPad: quá khoảng 4 dòng phân số thì thêm `"xoa": true` để sang bảng mới. Trên điện thoại chỉ bố mẹ xem, cuộn được.
+
+## 3. Câu hỏi
+
+- **Chỉ hỏi thứ bài giảng của ý đó đã dạy**, cả cách làm lẫn từ ngữ.
+- Mỗi ý 7 đến 9 câu, trộn ba, bốn dạng, viết từ dễ đến khó. Câu nào cũng ghi `muc`: 1 dễ, 2 vừa, 3 nâng cao. Mỗi ý có **ít nhất 2 câu dễ, 3 câu vừa, 2 câu nâng cao**.
+- Câu nâng cao dùng đúng kiến thức của ý, chỉ thêm một bước nghĩ (đi ngược, ghép hai bước, đọc lời văn), hoặc ghép với một bài đã học. Mỗi ý không quá hai câu ghép.
+- Câu nào cũng phải đổi được khi em làm lại: bài tính toán thì dùng `tham` để đổi số; bài chữ nhiều, đổi số ra kết quả xấu thì viết câu thay trong `khac`, cùng kiểu, cùng độ khó.
+- Không trùng số với ví dụ trên bảng. Câu có `tham` thì loại số của ví dụ bằng `voi`, ví dụ `"a != 3"`. Máy không nhắc chỗ này.
+- Đáp án nhiễu nào cũng là một lỗi thật hay gặp, có `vi` giải thích.
+- Có `goi_y` từng bước (gợi hướng nghĩ, không lộ đáp án) và `giai` đủ để em tự hiểu. Lời giải dài thì tách dòng, vì màn điện thoại hẹp.
+
+## 4. Viết công thức
+
+Đặt giữa hai dấu `$`. In đậm bằng `**chữ**`, xuống dòng bằng `\n`.
+
+| Viết | Hiện ra |
+|---|---|
+| `$3/4$`, `$(x+1)/(x-2)$` | phân số, phân thức; ngoặc bao cả tử hay cả mẫu tự bỏ |
+| `$x^2$`, `$2^(n+1)$`, `$x^(-1)$` | luỹ thừa; số mũ âm phải có ngoặc |
+| `$2*3$`, `$6:2$`, `$x != 3$`, `$x >= 2$`, `$a => b$` | dấu nhân, chia, khác, lớn hơn hoặc bằng, suy ra |
+| `$0,5x$` | số thập phân dùng dấu phẩy |
+| `$sqrt(5)$`, `$ucln(12;18)$`, `$bcnn(4;6)$` | căn, ƯCLN, BCNN |
+| `$1/3 = ?/12$` | ô trống |
+| `$'chữ'$` | chữ thường nằm trong công thức |
+| `$~x = 3$` | dấu `~` báo "không phải đẳng thức luôn đúng"; phương trình và bất phương trình nào cũng phải có |
+
+- Giá trị tuyệt đối viết bằng hai gạch đứng: `$|-3| = 3$`.
+- Số âm đứng sau dấu phép tính phải có ngoặc: `$5 - (-3)$`. Số trong `tham` có thể âm thì viết `({a})`.
+- Dòng bắt đầu bằng `$= ...$` nối tiếp dòng ngay trước nó.
+- Đơn vị ngay sau công thức thì nối bằng dấu cách không ngắt `\u00a0` để khỏi rớt dòng.
+- **Chưa viết được trong `$`**: `%`, `°`, chỉ số dưới, dấu song song, vuông góc, toạ độ `(1; 2)`, số có dấu cách như 1 000 000. Để ngoài `$` hoặc trong nháy đơn: `$'A(1; 2)'$`.
+- **Dấu `{ }` không dùng được ở bất kỳ đâu**, kể cả ngoài `$`, vì dành riêng cho `tham`. Tập hợp thì viết bằng lời: "Ước của 16: 1; 2; 4; 8; 16".
+- Mạch nào dùng nhiều ký hiệu chưa có thì thêm vào app (CLAUDE.md mục 7).
+
+## 5. Một file chặng
+
+```json
+{ "id": "pt1", "ten": "Số âm trên trục số", "lop": 6, "sgk": "Toán 6, Bài 13", "mo_ta": "Một, hai câu, dưới 100 ký tự.",
+  "y": [ { "id": "a", "ten": "Số âm để làm gì?", "giang": [], "ghi_nho": [], "cau": [] } ] }
+```
+
+- Khai mạch và chặng trong `toan/muc-luc.json`, đúng thứ tự leo núi. `dich` là chữ trên biển ở đỉnh núi. `id`, `ten`, `lop` của chặng ở hai nơi phải trùng nhau. Mã chặng không trùng với bất kỳ chặng nào khác.
+
+  ```
+  { "id": "so-nguyen", "ten": "Số nguyên đến Phương trình", "dich": "Đỉnh Phương trình lớp 8",
+    "chang": [ { "id": "pt1", "lop": 6, "ten": "Số âm trên trục số", "file": "lop-6/pt1.json" } ] }
+  ```
+- Tên chặng dưới 28 ký tự, tên ý dưới 37 ký tự, cho vừa bản đồ. Mỗi mạch 8, 9 chặng là vừa.
+- `ghi_nho`: dòng đầu tiên phải đứng một mình cũng hiểu, vì cuối lượt app nhắc lại đúng dòng ấy cho em còn yếu.
+- Khai mạch xong là mạch hiện ngay trên bản đồ ở máy này. Bài chưa có tiếng thì không đóng gói được, nên không lên iPad.
+- Môn mới: thêm thư mục môn có `muc-luc.json`, khai trong `mon.json` kèm `giong` và màu riêng, ví dụ `"mau": "#7A45D6"` (không ghi thì xanh dương).
+
+## 6. Một nhịp giảng
+
+```json
+{ "noi": "Bằng nhau chằn chặn! Ba phần tư với sáu phần tám vẫn là từng ấy bánh.", "bang": "$3/4 = 6/8$", "dang": "mung" }
+```
+
+| Thêm vào nhịp | Tác dụng |
+|---|---|
+| `"xoa": true` | xoá bảng trước khi viết |
+| `"cot": ["$3/5$", "$(x + 1)/(x - 2)$"]` | hai cột cạnh nhau để so sánh; nhịp sau viết `$= ...$` thì nối tiếp cột đó |
+| `"hinh": {"loai": "thanh", "ds": [{"tu": 3, "mau": 4, "nhan": "$3/4$"}]}` | thanh chia phần, tô màu 3 trong 4 phần |
+| `"hinh": {"loai": "truc", "tu": -4, "den": 4, "chia": 1, "diem": [{"x": "-3", "nhan": "$-3$"}]}` | trục số từ −4 đến 4; `chia` là số vạch trong một đơn vị; `nhan` chỉ một, hai từ |
+| `"cho": 4` | nói xong thì im lặng 4 giây cho em nghĩ (thường 3 đến 6), có nút "Em nghĩ xong rồi" |
+| `"dang": "mung"` | dáng chú sao la: `chao`, `noi`, `nghi`, `mung`, `dong-vien`, `leo` |
+
+Một nhịp có nhiều thứ thì bảng luôn xếp hình ở trên, rồi hai cột, rồi `bang`.
+
+**Đoán thử, không chấm**: mỗi lựa chọn một câu đáp.
+
+```json
+{ "noi": "Cứ đoán thôi, sai cũng chẳng sao. Ai ăn nhiều bánh hơn?", "doan": true, "chon": ["Nam", "Bằng nhau"],
+  "dap": ["Miếng của Nam to hơn thật. Mình kiểm tra xem sao nhé.", "Em đoán hay đấy! Mình phải chỉ ra cho hai bạn ấy thấy."] }
+```
+
+**Câu hỏi giữa giờ, có chấm**: ba lựa chọn, `dung` là **số thứ tự đếm từ 0**. Trong cả mạch, đáp án đúng rải đều ba ô, vì app giữ nguyên thứ tự đã viết. `sua` là danh sách gợi ý cho từng lựa chọn sai, ô của lựa chọn đúng để `null`; `khen_lai` là câu khen khi em tự sửa được.
+
+```json
+{ "xoa": true, "noi": "Đến lượt em. Một phần ba bằng mấy phần mười hai?", "bang": "$~1/3 = ?/12$", "chon": ["3", "4", "10"], "dung": 1,
+  "khen": "Đúng rồi! Ba lên mười hai là nhân bốn, nên một cũng nhân bốn.", "khen_lai": "Em tự sửa được, thế mới là hiểu thật. Ba nhân bốn là mười hai.",
+  "sua": ["Ba là mẫu cũ rồi em ạ. Ba nhân với mấy thì được mười hai? Em chọn lại xem.", null, "Em cộng thêm chín cả trên lẫn dưới, phải không? Ở đây mình nhân. Em chọn lại xem."] }
+```
+
+Máy chỉ soát được đáp án khi `bang` của nhịp ấy là **đúng một dòng** `$~... = ?$` hoặc `$~... = ?/12$`, không kèm chữ hay dòng khác. Dữ kiện khác thì để ở nhịp trước hoặc ở `cot`.
+
+Lựa chọn là phương trình mà trên bảng không có phương trình gốc thì ghi thêm `"nghiem": "3"`. Câu hỏi rút gọn thì ghi `"toi_gian": true`, để lựa chọn đúng giá trị mà chưa gọn hết vẫn tính là chưa đúng.
+
+## 7. Năm dạng câu hỏi
+
+Câu nào cũng có `id` (chữ của ý và số, như `a1`, không trùng trong chặng), `dang`, `muc`, `de`, `goi_y`, `giai`, thêm `hinh` nếu cần. Gõ sai tên trường thì công cụ soát báo ngay.
+
+| `dang` | Trường riêng | Số lần làm |
+|---|---|---|
+| `chon` chọn đáp án | `dung`: **chữ** của đáp án đúng. `nhieu`: 3 đáp án sai, mỗi cái `{"c", "vi"}`. `bang`: biểu thức gốc, không có `$`, để máy soát | 2 (có hai lựa chọn thì 1) |
+| `dien` điền số | `dap`: số nguyên nhiều nhất 6 chữ số; đáp số thập phân thì **chưa dùng được**, xem LO-TRINH.md mạch 3. `kieu`: `"phan-so"` thì có ô tử và ô mẫu. `toi_gian`: bắt rút gọn. `truoc`, `don_vi`: chữ trước và sau ô | 3 |
+| `sap-xep` xếp các bước | `buoc`: 3 đến 5 bước, viết đúng thứ tự, app tự xáo | 3 |
+| `ghep` ghép cặp | `cap`: 4 cặp `["trái", "phải"]`, mỗi vế trái chỉ khớp đúng một vế phải | 3 |
+| `tim-loi` bắt lỗi | `dong`: 3 đến 5 dòng, đúng một dòng sai. `sai`: dòng sai, **đếm từ 0**, câu thay thì sai ở dòng khác. `sua`: viết lại cho đúng. `khong_kiem`: tắt soát | 2 |
+
+Làm sai một lần thì gợi ý kế tiếp tự hiện. Kiểm tra nhanh và Thử thách chỉ được làm một lần, không có gợi ý.
+
+```json
+[
+  { "id": "a1", "dang": "dien", "muc": 1, "tham": { "a": "2..30" }, "de": "Số đối của $-{a}$ là số nào?", "dap": "{a}",
+    "goi_y": ["$-{a}$ đang ở bên trái số 0. Nhảy sang phía bên kia thì được số nào?"], "giai": ["$-(-{a}) = {a}$"] },
+  { "id": "a2", "dang": "chon", "muc": 2, "de": "Tính: $15 + (-20)$", "bang": "15 + (-20)", "dung": "$-5$",
+    "nhieu": [{ "c": "$5$", "vi": "Phía âm mạnh hơn, nên kết quả phải là số âm." }, { "c": "$35$", "vi": "Hai số khác dấu thì kéo về hai phía, không cộng dồn." }, { "c": "$-35$", "vi": "Hai số khác dấu thì trừ cho nhau, không cộng." }],
+    "goi_y": ["Bên nào kéo mạnh hơn, và mạnh hơn bao nhiêu?"], "giai": ["$15 + (-20) = -(20 - 15) = -5$"],
+    "khac": [{ "de": "Tính: $-8 + 14$", "bang": "-8 + 14", "dung": "$6$",
+      "nhieu": [{ "c": "$-6$", "vi": "Phía dương mạnh hơn, nên kết quả phải là số dương." }, { "c": "$22$", "vi": "Hai số khác dấu thì kéo về hai phía, không cộng dồn." }, { "c": "$-22$", "vi": "Hai số khác dấu thì trừ cho nhau, không cộng." }],
+      "goi_y": ["Bên nào kéo mạnh hơn, và mạnh hơn bao nhiêu?"], "giai": ["$-8 + 14 = 14 - 8 = 6$"] }] },
+  { "id": "a3", "dang": "sap-xep", "muc": 2, "de": "Xếp các bước thu gọn", "buoc": ["$3x^2 + 5x - x^2 + 2x$", "$= (3x^2 - x^2) + (5x + 2x)$", "$= 2x^2 + 7x$"],
+    "goi_y": ["Nhóm các bạn cùng loại lại với nhau trước."], "giai": ["Nhóm $x^2$ với $x^2$, x với x, rồi tính hệ số."],
+    "khac": [{ "buoc": ["$5x^2 + 4x - 2x^2 + 3x$", "$= (5x^2 - 2x^2) + (4x + 3x)$", "$= 3x^2 + 7x$"], "goi_y": ["Nhóm các bạn cùng loại lại với nhau trước."], "giai": ["Nhóm $x^2$ với $x^2$, x với x, rồi tính hệ số."] }] },
+  { "id": "a4", "dang": "ghep", "muc": 2, "de": "Ghép phép chia với phép nhân tương ứng", "cap": [["$2/3 : 5/7$", "$2/3 * 7/5$"], ["$3/2 : 5/7$", "$3/2 * 7/5$"], ["$2/3 : 7/5$", "$2/3 * 5/7$"], ["$3/2 : 7$", "$3/2 * 1/7$"]],
+    "goi_y": ["Số đầu giữ nguyên, số sau đảo ngược."], "giai": ["Giữ số đầu, đổi chia thành nhân, đảo số sau."],
+    "khac": [{ "cap": [["$3/4 : 2/5$", "$3/4 * 5/2$"], ["$4/3 : 2/5$", "$4/3 * 5/2$"], ["$3/4 : 5/2$", "$3/4 * 2/5$"], ["$4/3 : 5$", "$4/3 * 1/5$"]], "goi_y": ["Số đầu giữ nguyên, số sau đảo ngược."], "giai": ["Giữ số đầu, đổi chia thành nhân, đảo số sau."] }] },
+  { "id": "a5", "dang": "tim-loi", "muc": 3, "de": "Tìm dòng sai", "dong": ["$3/4 - 1/4 * 2$", "$= 2/4 * 2$", "$= 1$"], "sai": 1, "sua": "$= 3/4 - 1/2 = 1/4$",
+    "goi_y": ["Trừ và nhân, phép nào làm trước?"], "giai": ["Nhân trước: $1/4 * 2 = 1/2$", "Rồi trừ: $3/4 - 1/2 = 1/4$"],
+    "khac": [{ "dong": ["$1/2 + 3/4 * 2/3$", "$= 1/2 + 1/2$", "$= 2/4$"], "sai": 2, "sua": "$= 2/2 = 1$", "goi_y": ["Hai nửa cái bánh gộp lại thành mấy cái bánh?"], "giai": ["Cùng mẫu thì mẫu giữ nguyên: $1/2 + 1/2 = 2/2 = 1$"] }] }
+]
+```
+
+### Đổi số: `tham` và `voi`
+
+- `"a": "1..5"` là một số từ 1 đến 5, `"b": "3|5|7"` là một trong ba số, `"c": "8-b"` tính từ số đã có ở trên. Trong mọi trường khác viết `{a}`, tính luôn được: `{a*b}`, `{-a}`.
+- `"voi": ["a < b", "ucln(a;b) = 1"]` là điều kiện. Điều kiện quá chặt thì app phải bốc số rất nhiều lần, quá 2000 lần là báo lỗi giữa bài. Chọn khoảng số sao cho vài lần bốc là trúng, và có từ 8 đề khác nhau trở lên.
+
+### Câu thay: `khac`
+
+- Câu thay chỉ được mượn của câu gốc `id`, `dang`, `muc`, `de`, `kieu`, `toi_gian`, `truoc`, `don_vi`, `khong_kiem`. Mọi trường khác (đáp án, `bang`, `pt`, gợi ý, lời giải, hình) phải viết lại đủ. Câu `chon` thì số đáp án bằng câu gốc.
+- App lần lượt dùng câu gốc, câu thay, rồi quay lại câu gốc.
+
+### App chọn câu thế nào
+
+- Học một ý: 2 câu dễ, 3 câu vừa, 2 câu nâng cao. Lần đầu theo thứ tự đã soạn, học lại thì đảo câu trong từng mức và ưu tiên câu em ít gặp.
+- Xen nhiều nhất 2 câu bài trước đã đến hẹn ôn (1, 3, 7, 16, 35 ngày). Chưa có câu nào đến hẹn thì hỏi lại 1 câu mức vừa của bài ngay trước. App tự làm việc này, không phải soạn.
+- Kiểm tra nhanh: 2 dễ, 2 vừa, 1 nâng cao. Thử thách: 3 dễ, 3 vừa, 2 nâng cao, rải đều các ý trong chặng.
+- Lượt nào cũng xếp từ dễ đến khó. Mỗi lần gặp lại, đáp án đúng dời sang ô kế tiếp.
+
+## 8. Máy soát được gì
+
+`node cong-cu/kiem-tra.js pt1` in ba danh sách: chỗ sai phải sửa, chỗ chưa theo chuẩn soạn bài, và chỗ máy không soát được.
+
+Máy tự soát mọi đẳng thức và phép so sánh, các đáp án của câu `chon` có `bang`, và đáp số của câu `dien` khi đề viết đúng một trong các mẫu:
+
+| Đề viết | Máy làm |
+|---|---|
+| `Tính: $...$`, `Rút gọn về tối giản: $...$`, `Tính rồi rút gọn: $...$`, `Rút gọn rồi tính: $...$` (cả đề chỉ có vậy), hoặc có `$~... = ?$` | tính ra rồi so |
+| `Tìm $x$ biết $~2x + 3 = 11$`, `Giải phương trình $~...$` | giải phương trình bậc nhất rồi so nghiệm, báo nếu đáp án nhiễu cũng là nghiệm |
+| `Tính giá trị của $...$ khi $~x = -2$` | thay số rồi so |
+| Bài lời văn có thêm `"pt": "2x + 4*(36-x) = 100"` (không có `$`, `~`); đề hỏi thứ khác x thì thêm `"hoi": "36-x"`. Bài lời văn không cần phương trình cũng dùng được: `"pt": "x = ucln({a};{b})"` | giải `pt` rồi so |
+| `sap-xep`, `tim-loi` gồm các dòng phương trình | dòng đúng phải cùng nghiệm, dòng sai phải khác nghiệm |
+| Đáp án đúng của câu `chon` là một phương trình, có `"nghiem": "3"` | so nghiệm |
+
+Với `tim-loi`, các dòng phải là một chuỗi biểu thức bằng nhau hoặc một chuỗi phương trình cùng nghiệm; không phải hai kiểu đó thì đặt `"khong_kiem": true`. Khi đó máy bỏ qua cả những dòng ghi là đúng, phải tự soát hết.
+
+**Máy không biết**: phương trình có dịch đúng lời văn không; thứ tự các bước `sap-xep` có hợp lý không; lời trong gợi ý và lời giải có đúng không; câu hỏi có nằm trong bài giảng không; phương trình bậc hai, hệ phương trình, bất phương trình, hàm số hai chữ.
+
+## 9. Tự rà trước khi báo xong
+
+Đây là những lỗi đã thật sự gặp ở hai mạch đầu, phải quay lại sửa. Đọc từng dòng, đối chiếu với bài vừa viết.
+
+- [ ] Tự làm lại bằng tay từng câu, từng câu thay mà máy kể là không soát được. Đọc hết gợi ý và lời giải, kể cả câu máy đã soát.
+- [ ] Đặt câu hỏi cạnh bài giảng: có câu nào hỏi thứ thầy chưa dạy, có chữ nào thầy chưa giải thích (từng sót: giảm giá phần trăm, chữ "phần số")?
+- [ ] Câu hỏi, câu thay có trùng số với ví dụ trên bảng không?
+- [ ] Từng nhịp giảng: bảng có đủ đề, khớp lời thầy không?
+- [ ] Đáp án nhiễu có cái nào vô tình cũng đúng, hoặc chẳng ai nghĩ nhầm như thế không?
+- [ ] Đọc lướt mọi câu mở đầu, câu mời làm bài, câu khen trong cả mạch: có lặp nhau, có lặp mạch trước không?
+- [ ] Bài lời văn: số có hợp đời thật không, đơn vị có đủ không?
+- [ ] Danh sách "chưa theo chuẩn soạn bài" của `kiem-tra.js` đã hết chưa?
+- [ ] Đã mở ảnh chụp ra xem bằng mắt cả bảng lẫn câu hỏi chưa?

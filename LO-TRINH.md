@@ -6,7 +6,7 @@ Cập nhật 26/12/2026. Thứ tự các mạch đã được chủ dự án đ�
 |---|---|---|
 | 1 | Phân số đến Phân thức | **Xong**, đang chạy trên iPad |
 | 2 | Số nguyên đến Phương trình bậc nhất | **Xong**, đang chạy trên iPad |
-| 3 | Tỉ lệ đến Hàm số bậc nhất | **Xong trên máy này**, chờ anh đồng ý đẩy lên |
+| 3 | Tỉ lệ đến Hàm số bậc nhất | **Xong**, đã đẩy lên 26/12/2026 |
 | 4 | Hình học: từ góc đến tam giác đồng dạng | **Làm tiếp theo** |
 | 5 | Thống kê và xác suất | Chưa làm |
 | 6 | Lớp 9 từng bài, rồi luyện đề | Chưa làm |

@@ -4,10 +4,12 @@
 //   {loai:"bang", hang:[["$x$","1","2"],["$y$","3","?"]]}
 //   {loai:"toado", x:[-3,3], y:[-2,4], diem:[{x:"1", y:"2", nhan:"$A$", giong:true}], duong:[{ham:"2x - 1", nhan:"$y = 2x - 1$", tai:2}]}
 //   {loai:"phang", diem:{...}, doan:"ABCA"}    hình phẳng: điểm, đoạn, góc, xem hinh-phang.js
+//   {loai:"cot", ten:["Tổ 1","Tổ 2"], so:["12","9"], den:15, buoc:3}    biểu đồ cột; còn doan, quat, tranh, vat, xem bieu-do.js
 //       buoc:[1,10]: mỗi ô là mấy đơn vị trên hai trục; ben: nhãn nằm phía nào (tren, duoi, trai, phai)
 import { h, chu } from './dom.js';
 import { tinh } from './cong-thuc.js';
 import { vePhang } from './hinh-phang.js';
+import { BIEU_DO } from './bieu-do.js';
 
 const so = (s, bien) => { const g = tinh(String(s), bien); return Number(g.t) / Number(g.m); };
 const am = (x) => String(x).replace('-', '−').replace('.', ',');
@@ -52,4 +54,6 @@ const LOAI = {
       diem.map((p) => nhan(p.x, p.y, p.nhan, p.ben || 'phai')), (d.duong || []).map((k, i) => nhan(k.tai ?? x1, tri(k, k.tai ?? x1), k.nhan, k.ben || (tri(k, 1) > tri(k, 0) ? 'duoi' : 'phai'), '.d' + i)      /* đường đi lên thì nhãn nằm dưới, khỏi đè lên đường */));
   },
 };
+// Biểu đồ và đồ vật
+for (const [ten, ve] of Object.entries(BIEU_DO)) LOAI[ten] = (d) => { const { rong, cao, svg } = ve(d); return h('div.hv-bd', { style: `--rong:${rong};--cao:${cao}`, html: svg }); };
 export const veHinh = (d) => LOAI[d.loai](d);

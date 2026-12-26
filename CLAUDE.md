@@ -110,7 +110,7 @@ Cây nội dung: môn → **mạch** (một ngọn núi) → **chặng** (một 
 | `app/khoi-dong.js`, `hoc-lieu.js`, `kho.js` | Mở app, chuyển màn; nạp bài, luật khoá chặng (`daMo`), khoá bài thi (`moThi`), việc tiếp theo; lưu kết quả vào máy. Bài thi đang làm dở để riêng, không gửi cho bố mẹ |
 | `app/cong-thuc.js` | Đọc, vẽ và **tính** công thức. Nhờ tính được nên máy soát được đáp án |
 | `app/tao-cau.js`, `lich-on.js` | Đổi số, lấy câu thay, chọn ô cho đáp án đúng; hẹn ngày gặp lại câu cũ |
-| `app/hinh-ve.js` | Hình vẽ từ dữ liệu. Đã có `thanh` (thanh chia phần), `truc` (trục số), `bang` (bảng giá trị), `toado` (mặt phẳng toạ độ), `phang` (hình phẳng, hình tròn, hình khối vẽ chếch; mã nằm ở `app/hinh-phang.js`) |
+| `app/hinh-ve.js` | Hình vẽ từ dữ liệu. Đã có `thanh` (thanh chia phần), `truc` (trục số), `bang` (bảng giá trị), `toado` (mặt phẳng toạ độ), `phang` (hình phẳng, hình tròn, hình khối vẽ chếch; mã nằm ở `app/hinh-phang.js`), biểu đồ `cot`, `doan`, `quat`, `tranh` và đồ vật `vat` (mã nằm ở `app/bieu-do.js`) |
 | `app/dang-cau/` | Năm dạng câu hỏi |
 | `app/man-hinh/` | Bản đồ `ban-do.js`, tấm chọn núi `chon-nui.js`, giảng bài `giang-bai.js`, chọn câu và làm bài `luot-hoc.js`, bài thi `bai-thi.js`, màn kết quả `ket-qua.js`, phụ huynh `phu-huynh.js`, bố mẹ xem `bo-me.js` |
 | `app/giao-dien.css`, `nhan-vat.js`, `canh-nui.js` | Màu sắc và nút, chú sao la, cảnh núi (đã có màu cho lớp 6 đến 9) |

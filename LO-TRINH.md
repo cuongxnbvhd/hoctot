@@ -9,13 +9,13 @@ Cập nhật 26/12/2026. Thứ tự các mạch đã được chủ dự án đ�
 | 3 | Tỉ lệ đến Hàm số bậc nhất | **Xong**, đã đẩy lên 26/12/2026 |
 | 4 | Hình học: Góc đến Tam giác đồng dạng | **Xong**, đã đẩy lên 26/12/2026 |
 | 5 | Chu vi, diện tích và hình khối | **Xong**, đã đẩy lên 26/12/2026 |
-| 6 | Thống kê và xác suất | **Làm tiếp theo** |
-| 7 | Lớp 9 từng bài, rồi luyện đề | Chưa làm |
+| 6 | Thống kê và xác suất | **Xong** 26/12/2026, chưa đẩy lên |
+| 7 | Lớp 9 từng bài, rồi luyện đề | **Làm tiếp theo** |
 | Sau Toán | Văn (giọng Đoan Trang, xưng cô), Tiếng Anh | Chưa làm |
 
 ## Đã xong
 
-Cả năm mạch: máy đã soát, từng câu đã được tự làm lại bằng tay. **Chưa có thầy cô nào đọc duyệt, phát âm mới được nghe thử một bài.** Chuyện mở bài ghi trong ngoặc là đã dùng, mạch sau chọn chuyện khác.
+Cả sáu mạch: máy đã soát, từng câu đã được tự làm lại bằng tay. **Chưa có thầy cô nào đọc duyệt, phát âm mới được nghe thử một bài.** Chuyện mở bài ghi trong ngoặc là đã dùng, mạch sau chọn chuyện khác.
 
 ### Mạch 1. Phân số đến Phân thức (mã `phan-so`)
 
@@ -110,11 +110,25 @@ Pi luôn lấy 3,14. Bộ số Pythagore chỉ dùng cạnh huyền tới 26, v�
 
 Bài thi `thi-kh`: 20 câu, rải đều cả núi, nặng hơn ở kh8 và kh9. 10 câu tổng hợp riêng.
 
+### Mạch 6. Thống kê và xác suất (mã `thong-ke`)
+
+9 chặng, 19 ý, 220 nhịp giảng, 152 câu hỏi, khoảng 27 phút tiếng. Lớp 6, 7 gọi là "xác suất thực nghiệm" và "khả năng như nhau", tới tk8 mới có "kết quả thuận lợi" và "đồng khả năng", đúng thứ tự của sách.
+
+| Chặng | Sách | Các ý (và chuyện mở bài) |
+|---|---|---|
+| tk1 Dữ liệu và bảng thống kê | Toán 6, Bài 38 và 39 | Dữ liệu là gì (lớp chọn con vật nuôi); Bảng thống kê, biểu đồ tranh (cỡ áo đồng phục) |
+| tk2 Biểu đồ cột | Toán 6, Bài 40 và 41 | Đọc biểu đồ cột (thi nhảy dây); Cột kép (huy chương hội thao) |
+| tk3 Trò chơi và xác suất | Toán 6, Bài 42 và 43 | Kết quả có thể, sự kiện (oẳn tù tì giành bánh rán); Xác suất thực nghiệm (tung nắp chai) |
+| tk4 Biểu đồ hình quạt tròn | Toán 7, Bài 18 | Đọc phần trăm (thùng rác nhà Hà); Đổi số liệu ra góc (vẽ báo tường) |
+| tk5 Biểu đồ đoạn thẳng | Toán 7, Bài 19 | Đọc chỗ tăng, chỗ giảm (nhịp tim khi chạy); Tăng, giảm bao nhiêu phần trăm (đàn cò về vườn tre) |
+| tk6 Biến cố và xác suất | Toán 7, Bài 29 và 30 | Chắc chắn, không thể, ngẫu nhiên (cờ cá ngựa khấn ra bảy chấm); Xác suất từ 0 đến 1 (tung đồng xu giành phát cầu) |
+| tk7 Chọn và phân tích biểu đồ | Toán 8, Bài 18 đến 20 | Chọn biểu đồ cho hợp (đi câu, đếm cá và cân cá); Trục bị cắt (quảng cáo dầu gội) |
+| tk8 Tính xác suất bằng tỉ số | Toán 8, Bài 30 và 31 | Kết quả thuận lợi (vòng quay hội chợ); Tỉ số (lấy tất trong ngăn kéo lúc mất điện); Chọn từ một bảng (bốc thăm lên hát) |
+| tk9 Xác suất trong đời thật | Toán 8, Bài 32 | Thử nhiều lần (Nam tung đồng xu); Dự đoán số lần (xưởng bóng đèn) |
+
+Bài thi `thi-tk`: đủ cả 9 chặng, nặng nhất ở tk8 (5 câu). 10 câu tổng hợp riêng, bài lời văn đã dùng tiệm sách lãi lỗ, bốc bi rồi bỏ lại, chuẩn bị quà cho vòng quay.
+
 `kiem-tra.js` còn nhắc 9 chỗ chưa theo chuẩn ở hai mạch đầu (số nhịp, vài câu khen giống nhau, hai câu ít đề). Bài đã phát hành và anh đã xem, không phải sửa; mạch mới thì phải hết nhắc.
-
-## Mạch 6. Thống kê và xác suất
-
-Toán 6 Bài 38 đến 43, Toán 7 Bài 17 đến 19 và 29, 30, Toán 8 Bài 18 đến 20 và 30 đến 32. Việc nền: biểu đồ cột, đoạn thẳng, quạt tròn.
 
 ## Mạch 7. Lớp 9 và luyện đề
 
@@ -127,7 +141,8 @@ Khác lớp 6 đến 8: đi kỹ từng bài, có đề thi thử, có đồng h
 - Nhờ anh nghe thử cách đọc "không phẩy hai x", "không phẩy tám x" ở pt8 ý b; tên số "b", "f của x", "điểm C", "điểm D" ở hs6 và hs7.
 - Nhờ anh nghe thử ở mạch 4: tên điểm và tên đoạn đọc từng chữ như "A B", "M N", "H", "G", "O" (hh1 ý a và b, hh4 ý b, hh5 ý b, hh9 ý c); "Ta lét" ở hh7 ý a, "Pi ta go" ở hh9 ý a, "chữ Dét" ở hh2 ý b.
 - Nhờ anh nghe thử ở mạch 5: "xăng ti mét vuông", "đề xi mét khối" (kh1 ý b, kh5 ý b), "ba phẩy mười bốn" (kh3), "Kê ốp" ở kh9 ý b, tên đoạn "S O", "S M" ở kh8 và kh9.
-- Mỗi mạch thêm chừng 10 MB tiếng, nhiều mạch thì lần tải đầu sẽ nặng (đo sau núi 5: 1939 file, máy mới tải mất gần 4 phút; iPad đang dùng chỉ tải phần mới). Có thể chỉ tải mạch đang học và mạch kế tiếp, đổi lại mở mạch chưa tải lúc mất mạng thì không có tiếng. Mới là đề xuất, làm thì phải hỏi anh.
+- Nhờ anh nghe thử ở mạch 6: "không phẩy bốn lăm", "không phẩy sáu hai" (tk9 ý a), "ba phẩy sáu độ" (tk4 ý b), "oẳn tù tì" (tk3 ý a), "ki lô gam" (tk4 ý a, tk7).
+- Mỗi mạch thêm chừng 10 MB tiếng, nhiều mạch thì lần tải đầu sẽ nặng (sau núi 6: 2282 file, 58 MB; đo sau núi 5, 1939 file, thì máy mới tải mất gần 4 phút; iPad đang dùng chỉ tải phần mới). Có thể chỉ tải mạch đang học và mạch kế tiếp, đổi lại mở mạch chưa tải lúc mất mạng thì không có tiếng. Mới là đề xuất, làm thì phải hỏi anh.
 
 ## Còn thiếu, chưa xếp vào mạch nào
 

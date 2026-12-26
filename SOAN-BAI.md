@@ -64,6 +64,7 @@ Cách viết:
 | `$AB // CD$`, `$AH _|_ BC$`, `$tg(ABC) ~~ tg(DEF)$` | song song, vuông góc, đồng dạng |
 | `$~AB/DE = BC/EF$`, `$~goc(B) = 50°$` | hai chữ hoa liền nhau là một đoạn thẳng; đẳng thức có đoạn, có góc thì phải có `~` |
 | `$1/3 = ?/12$` | ô trống |
+| `$310/500 ~= 0,6$` | gần bằng, hiện dấu ≈; máy báo nếu lệch quá 6% |
 | `$'chữ'$` | chữ thường nằm trong công thức |
 | `$~x = 3$` | dấu `~` báo "không phải đẳng thức luôn đúng"; phương trình và bất phương trình nào cũng phải có |
 
@@ -106,9 +107,10 @@ Cách viết:
 | `"cot": ["$3/5$", "$(x + 1)/(x - 2)$"]` | hai cột cạnh nhau để so sánh; nhịp sau viết `$= ...$` thì nối tiếp cột đó |
 | `"hinh": {"loai": "thanh", "ds": [{"tu": 3, "mau": 4, "nhan": "$3/4$"}]}` | thanh chia phần, tô màu 3 trong 4 phần |
 | `"hinh": {"loai": "truc", "tu": -4, "den": 4, "chia": 1, "diem": [{"x": "-3", "nhan": "$-3$"}]}` | trục số từ −4 đến 4; `chia` là số vạch trong một đơn vị; `nhan` chỉ một, hai từ |
-| `"hinh": {"loai": "bang", "hang": [["$x$", "1", "2"], ["$y$", "3", "?"]], "luat": "3x"}` | bảng giá trị; ô đầu mỗi hàng là tên. `luat` để máy soát từng cột |
+| `"hinh": {"loai": "bang", "hang": [["$x$", "1", "2"], ["$y$", "3", "?"]], "luat": "3x"}` | bảng giá trị; ô đầu mỗi hàng là tên, không ô nào để trống. `luat` để máy soát từng cột |
 | `"hinh": {"loai": "toado", "x": [-3, 4], "y": [-2, 4], "diem": [...], "duong": [...]}` | mặt phẳng toạ độ, xem dưới bảng này |
 | `"hinh": {"loai": "phang", "diem": {...}, "doan": "ABCA"}` | hình phẳng và hình khối: điểm, đoạn, góc, đa giác, hình tròn, hình hộp, hình chóp, xem dưới bảng này |
+| `"hinh": {"loai": "cot", ...}` | biểu đồ `cot`, `doan`, `quat`, `tranh`, và đồ vật `vat` (bi, thẻ, xúc xắc), xem **Biểu đồ và đồ vật** dưới đây |
 | `"cho": 4` | nói xong thì im lặng 4 giây cho em nghĩ (thường 3 đến 6), có nút "Em nghĩ xong rồi" |
 | `"dang": "mung"` | dáng chú sao la: `chao`, `noi`, `nghi`, `mung`, `dong-vien`, `leo` |
 
@@ -141,6 +143,23 @@ Một nhịp có nhiều thứ thì bảng luôn xếp hình ở trên, rồi ha
 - Cỡ hình khi giảng: hình đứng một mình để 200; có một dòng chữ thì 140 đến 160; có hai dòng thì 120, trong đó có phân số thì 105. Quá thì đầu hình bị đẩy khỏi bảng, bộ thử `bai-giang` báo "bảng thừa dọc".
 - Cỡ hình khi hỏi: câu `dien` để mặc định, đề dài bốn dòng thì 115 đến 140; câu `chon`, `tim-loi` có dòng dài thì 90 đến 105; câu `ghep` không kèm hình, hết chỗ.
 - Điểm phụ ở xa làm cả hình bị thu nhỏ, kể cả khi không vẽ ra. Lấy hướng thì đi 1 đơn vị là đủ.
+
+**Biểu đồ và đồ vật** (mã ở `app/bieu-do.js`):
+
+```json
+{ "loai": "cot", "ten": ["Tổ 1", "Tổ 2"], "so": ["15", "20"], "so2": ["10", "25"], "chu": ["Nam", "Nữ"], "den": 30, "buoc": 5, "don_vi": "bạn" }
+{ "loai": "quat", "ten": ["Sách", "Bơi", "Vẽ"], "so": ["45", "30", "25"], "hoi": 2 }
+{ "loai": "tranh", "ten": ["Tổ 1", "Tổ 2"], "so": ["3", "2,5"], "hinh": "cay", "moi": "10 cây" }
+{ "loai": "vat", "kieu": "bi", "ds": [["3", "đỏ"], ["2", "xanh"]] }
+{ "loai": "vat", "kieu": "xucxac", "ds": ["1", "2", "3", "4", "5", "6"], "to": ["2", "4", "6"] }
+```
+
+- `cot` (biểu đồ cột, thêm `so2` và `chu` là cột kép) và `doan` (đoạn thẳng): `tu` là số ở chân trục, không ghi thì 0; tối đa 8 vạch. `"ghi": true` ghi số lên đầu cột; không ghi thì số phải nằm đúng vạch hoặc chính giữa hai vạch để em đọc được. `giong` kẻ đường dóng, `sang` làm nổi vài cột, đều là danh sách số thứ tự đếm từ 0.
+- `quat`: `so` là phần trăm, tổng đúng 100, mỗi phần từ 10 trở lên. `"goc": true` thì ghi số độ. Vòng quay: `"trong": true` để tên nằm trong ô, `"kim": true` vẽ kim, lúc này `so` không cần tổng 100.
+- `hoi` là số thứ tự của chỗ hiện dấu "?" (dãy hai của `cot` thì `hoi2`). Trong `so` vẫn khai số thật.
+- `tranh`: `hinh` là `sach`, `cay` hoặc `bong`; mỗi hàng tới 9 hình, lẻ thì chỉ lẻ nửa hình.
+- `vat`: `bi` có đỏ, xanh, vàng, trắng, tím (trắng và tím cùng hiện chữ T, đừng để chung hộp); `the`, `xucxac` thì `to` là những cái làm nổi.
+- Cỡ khi giảng (`cao`): biểu đồ cột, đoạn thẳng đứng một mình 170 đến 190, kèm một dòng chữ 110 đến 125, hai dòng 85 đến 90; hình quạt 165 đến 200. Khi hỏi: câu `dien` để mặc định, đề bốn dòng thì 135 đến 150, có ô phân số thì đề ba dòng, bỏ `don_vi` và 80; câu `chon`, `tim-loi` 80 đến 110, hình quạt 112 đến 140.
 
 **Đoán thử, không chấm**: mỗi lựa chọn một câu đáp.
 
@@ -200,7 +219,7 @@ Làm sai một lần thì gợi ý kế tiếp tự hiện. Kiểm tra nhanh và
 ### Đổi số: `tham` và `voi`
 
 - `"a": "1..5"` là một số từ 1 đến 5, `"b": "3|5|7"` là một trong ba số, `"c": "8-b"` tính từ số đã có ở trên. Trong mọi trường khác viết `{a}`, tính luôn được: `{a*b}`, `{-a}`.
-- `"voi": ["a < b", "ucln(a;b) = 1"]` là điều kiện. Điều kiện quá chặt thì app phải bốc số rất nhiều lần, quá 2000 lần là báo lỗi giữa bài. Chọn khoảng số sao cho vài lần bốc là trúng, và có từ 8 đề khác nhau trở lên. Công thức dài thì thử với số lớn nhất: số hai chữ số từng làm một câu tràn khung mà lượt thử đầu bốc số nhỏ nên không thấy. Chạy `cau-hoi.mjs` vài lần cho chắc.
+- `"voi": ["a < b", "ucln(a;b) = 1"]` là điều kiện. Điều kiện quá chặt thì app phải bốc số rất nhiều lần, quá 2000 lần là báo lỗi giữa bài. Chọn khoảng số sao cho vài lần bốc là trúng, và có từ 8 đề khác nhau trở lên. Trong biểu thức, `%` là phần trăm chứ không phải phép lấy số dư. Công thức dài thì thử với số lớn nhất: số hai chữ số từng làm một câu tràn khung mà lượt thử đầu bốc số nhỏ nên không thấy. Chạy `cau-hoi.mjs` vài lần cho chắc.
 
 ### Câu thay: `khac`
 
@@ -254,6 +273,7 @@ Máy tự soát mọi đẳng thức và phép so sánh, các đáp án của c�
 | Bài lời văn có thêm `"pt": "2x + 4*(36-x) = 100"` (không có `$`, `~`); đề hỏi thứ khác x thì thêm `"hoi": "36-x"`. Bài lời văn không cần phương trình cũng dùng được: `"pt": "x = ucln({a};{b})"` | giải `pt` rồi so |
 | Đề có hàm số `$~y = 2x - 1$` hay `$~f(x) = ...$`, hoặc câu có trường `"ham": "2x - 1"` | thử `f(3)`, `Khi $~x = 3$`, `Cho $~x = 0$ thì $~y = -1$`, điểm thuộc đồ thị vào hàm số ấy; so với đường vẽ trong hình |
 | Câu `chon` có đáp án là hàm số, thêm `"qua": ["(1; 4)", "(2; 7)"]` | đáp án đúng phải đi qua đủ các điểm, đáp án nhiễu thì không |
+| Câu có hình là bảng hoặc biểu đồ, thêm `"so_hinh": "b/(a+b+c)*100"`: các số của dãy đầu là a, b, c... theo thứ tự, dãy hai là A, B, C...; với hộp bi là số viên mỗi màu | lấy số trên hình tính ra rồi so với đáp số |
 | Hình `phang` | đo lại góc, đoạn (cả hình khối), hai đầu cung có cách đều tâm, dấu bằng nhau, vuông góc, song song đã ghi; câu `dien` có `?` trên hình thì đo chỗ ấy rồi so với đáp số |
 | `sap-xep`, `tim-loi` gồm các dòng phương trình | dòng đúng phải cùng nghiệm, dòng sai phải khác nghiệm |
 | Đáp án đúng của câu `chon` là một phương trình, có `"nghiem": "3"` | so nghiệm |

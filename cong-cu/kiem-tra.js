@@ -15,6 +15,7 @@ import { dirname, join } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { bang, cacBien, doc, luonBang, ps, raChuoi, raThapPhan, tinh, veCongThuc } from '../app/cong-thuc.js';
 import { cacDiem, cacDoan, cacNet, dai, gocDo, lech, tru as hieu2 } from '../app/hinh-phang.js';
+import { soTrenHinh } from '../app/bieu-do.js';
 import { cacBan, taoCau, noiDung, congThucTrong, loiCua } from '../app/tao-cau.js';
 
 const goc = join(dirname(fileURLToPath(import.meta.url)), '..');
@@ -25,7 +26,9 @@ const DE_TINH = /^(?:Tính|Rút gọn về tối giản|Tính rồi rút gọn|R
 const TINH_DUOC = new RegExp(DE_TINH.source + '|\\$~[^$]*\\?[^$]*\\$');      // đề viết kiểu này thì máy tự tính được đáp số
 const TIM_X = /[Tt]ìm \$x\$|[Gg]iải phương trình|nghiệm của phương trình/;      // đề hỏi nghiệm của phương trình ghi trong đề
 const TAI = /(?:khi|tại) \$~([a-z]) = ([^$=]+)\$/;                              // "... khi $~x = -2$": thay số vào rồi tính
-const HINH = ['thanh', 'truc', 'bang', 'toado', 'phang'];
+const HINH = ['thanh', 'truc', 'bang', 'toado', 'phang', 'cot', 'doan', 'quat', 'tranh', 'vat'];
+const TRUC = ['loai', 'ten', 'so', 'so2', 'chu', 'don_vi', 'tu', 'den', 'buoc', 'ghi', 'hoi', 'hoi2', 'giong', 'sang', 'cao'];
+const BIEU_DO = { cot: TRUC, doan: TRUC, quat: ['loai', 'ten', 'so', 'trong', 'mau', 'kim', 'goc', 'hoi', 'sang', 'cao'], tranh: ['loai', 'ten', 'so', 'hinh', 'moi', 'hoi', 'cao'], vat: ['loai', 'kieu', 'ds', 'to', 'hang'] };
 const PHANG = ['loai', 'diem', 'doan', 'dut', 'cam', 'xanh', 'duong', 'to', 'tron', 'cung', 'luoi', 'bang', 'goc', 'vuong', 'song', 'do', 'chu', 'ben', 'cham', 'xoay', 'cao', 'phac'];
 const DINH_NGHIA = /\$~?(?:y|(?:y = )?f\(x\)) = ([^$=]*x[^$=]*)\$/g;               // $~y = 2x - 1$, $~f(x) = 2x - 1$, $~y = f(x) = 2x - 1$
 const DIEM = /\(([^();$]+);([^();$]+)\)/;                                        // toạ độ (1; 2)
@@ -33,7 +36,7 @@ const DIEM = /\(([^();$]+);([^();$]+)\)/;                                       
 const TRUONG = {
   chang: ['id', 'ten', 'lop', 'sgk', 'mo_ta', 'y'], y: ['id', 'ten', 'giang', 'ghi_nho', 'cau'],
   nhip: ['noi', 'bang', 'cot', 'hinh', 'xoa', 'dang', 'cho', 'nghiem', 'chon', 'doan', 'dap', 'dung', 'khen', 'khen_lai', 'sua', 'toi_gian', 'tieng', 'tieng_dap', 'tieng_khen', 'tieng_khen_lai', 'tieng_sua'],
-  cau: ['id', 'dang', 'muc', 'khac', 'de', 'hinh', 'goi_y', 'giai', 'tham', 'voi', 'pt', 'hoi', 'nghiem', 'ham', 'qua'],
+  cau: ['id', 'dang', 'muc', 'khac', 'de', 'hinh', 'goi_y', 'giai', 'tham', 'voi', 'pt', 'hoi', 'nghiem', 'ham', 'qua', 'so_hinh'],
   chon: ['dung', 'nhieu', 'bang'], dien: ['dap', 'kieu', 'toi_gian', 'truoc', 'don_vi'], 'sap-xep': ['buoc'], ghep: ['cap'], 'tim-loi': ['dong', 'sai', 'sua', 'khong_kiem'],
 };
 const IT_NHAT = [2, 3, 2];      // số câu dễ, vừa, nâng cao tối thiểu của một ý; app/man-hinh/luot-hoc.js lấy câu theo khung này
@@ -109,6 +112,7 @@ export function soat() {
         try {
           if (d === '=' && !luonBang(ve[k], ve[k + 1])) loi.add(`${noi}: hai vế KHÔNG bằng nhau: ${p}`);
           if (d === '!=' && luonBang(ve[k], ve[k + 1])) loi.add(`${noi}: hai vế lại bằng nhau: ${p}`);
+          if (d === '~=') { const a = tinh(ve[k]), b = tinh(ve[k + 1]), t = Number(a.t * b.m) / Number(b.t * a.m); if (Math.abs(t - 1) > 0.06) loi.add(`${noi}: hai vế không gần bằng nhau: ${p}`); }
           if ('<=>='.includes(d) && d !== '=' ) {
             const a = tinh(ve[k]), b = tinh(ve[k + 1]), h = a.t * b.m - b.t * a.m;
             if (!{ '<': h < 0n, '>': h > 0n, '<=': h <= 0n, '>=': h >= 0n }[d]) loi.add(`${noi}: so sánh sai: ${p}`);
@@ -141,6 +145,19 @@ export function soat() {
       return hoi;
     } catch (e) { loi.add(`${noi}: ${e.message}`); return {}; }
   }
+  // Biểu đồ: đủ số cho mọi tên, số nằm trong trục và đọc được trên vạch, phần trăm cộng lại đủ 100
+  function bieuDo(h, noi) {
+    const sai = (t) => loi.add(`${noi}: ${t}`), so = (x) => { const g = tinh(String(x)); return Number(g.t) / Number(g.m); };
+    Object.keys(h).forEach((k) => { if (!BIEU_DO[h.loai].includes(k)) sai(`hình "${h.loai}" không có trường "${k}"`); });
+    if (h.loai === 'vat') { if (!['bi', 'the', 'xucxac'].includes(h.kieu) || !(h.ds || []).length) return sai('hình "vat" phải có kieu (bi, the, xucxac) và ds'); if (h.kieu === 'bi') h.ds.forEach(([n, m]) => { if (!(+n > 0) || !['đỏ', 'xanh', 'vàng', 'trắng', 'tím'].includes(m)) sai(`viên bi "${n} ${m}" không vẽ được`); }); const co = h.kieu === 'bi' ? h.ds.map((x) => x[1]) : h.ds; (h.to || []).forEach((t) => { if (!co.includes(t)) sai(`hình không có "${t}" để tô`); }); return; }
+    if (!Array.isArray(h.ten) || !Array.isArray(h.so) || h.so.length !== h.ten.length || (h.so2 && h.so2.length !== h.ten.length)) return sai('biểu đồ phải có mỗi tên một số');
+    if (h.loai === 'quat') { const t = h.so.reduce((x, y) => x + so(y), 0); if (!h.trong && t !== 100) sai(`các phần trăm cộng lại được ${t}, không phải 100`); if (h.so.some((x) => so(x) / t < 0.095)) sai('có hình quạt nhỏ quá, không ghi được số'); return; }
+    if (h.loai === 'tranh') { if (!['sach', 'cay', 'bong'].includes(h.hinh) || !h.moi) sai('biểu đồ tranh phải có "hinh" (sach, cay, bong) và "moi"'); if (h.so.some((x) => so(x) > 9 || so(x) * 2 % 1)) sai('biểu đồ tranh chỉ vẽ được tới 9 hình, lẻ nửa hình'); return; }
+    const [tu, den, buoc] = [Number(h.tu || 0), Number(h.den), Number(h.buoc)], day = [h.so, h.so2].filter(Boolean).flat().map(so);
+    if (!(den > tu) || !(buoc > 0) || Math.abs((den - tu) / buoc % 1) > 1e-9 || (den - tu) / buoc > 8) return sai('biểu đồ phải có den, buoc, chia trục chẵn vạch và không quá 8 vạch');
+    if (h.so2 && !(h.chu || []).length) sai('biểu đồ hai dãy số phải có "chu"');
+    day.forEach((v) => { if (v < tu || v > den) sai(`số ${v} nằm ngoài trục từ ${tu} tới ${den}`); if (!h.ghi && Math.abs((v - tu) / buoc * 2 % 1) > 1e-9) sai(`số ${v} không nằm trên vạch hay giữa hai vạch, em không đọc được; thêm "ghi": true`); });
+  }
   const hinh = (h, noi) => {
     if (!h) return;
     if (!HINH.includes(h.loai)) return loi.add(`${noi}: không có loại hình "${h.loai}"`);
@@ -157,8 +174,10 @@ export function soat() {
       (h.diem || []).forEach((p) => { if (!trong(p.x, h.x) || !trong(p.y, h.y)) loi.add(`${noi}: điểm (${p.x}; ${p.y}) nằm ngoài khung hình`); if (p.nhan) { chuoi(p.nhan, noi + ' hình'); const m = DIEM.exec(p.nhan); if (m && !/[?a-z]/i.test(m[1] + m[2]) && !(bang(tinh(m[1]), tinh(String(p.x))) && bang(tinh(m[2]), tinh(String(p.y))))) loi.add(`${noi}: nhãn ${p.nhan} khác toạ độ (${p.x}; ${p.y})`); } });
       (h.duong || []).forEach((k) => { tai(k.ham, '1'); if (k.nhan) { chuoi(k.nhan, noi + ' hình'); const m = [...k.nhan.matchAll(DINH_NGHIA)][0]; if (m && !luonBang(m[1], k.ham)) loi.add(`${noi}: nhãn ${k.nhan} khác đường vẽ ${k.ham}`); } });
     }
+    if (BIEU_DO[h.loai]) bieuDo(h, noi);
     if (h.loai === 'phang') phang(h, noi);
     if (h.loai === 'truc' && !(Number.isFinite(h.tu) && h.den > h.tu && h.chia >= 1 && Array.isArray(h.diem))) loi.add(`${noi}: trục số phải có đủ tu, den, chia, diem`);
+    if (h.loai === 'truc') (h.diem || []).forEach((p) => p.nhan || loi.add(`${noi}: điểm ${p.x} trên trục số thiếu nhan`));
   };
 
   // "Cho $~x = 0$ thì $~y = 4$" không phải phương trình: thử hai số ấy vào hàm số đang nói tới
@@ -234,10 +253,21 @@ export function soat() {
     return false;
   }
 
+  // "so_hinh": cách tính đáp số từ các số trên hình (a, b, c... là dãy đầu, A, B, C... là dãy hai)
+  function soatSoHinh(c, noi) {
+    if (!c.so_hinh) return false;
+    if (!c.hinh) { loi.add(`${noi}: có "so_hinh" mà không có hình`); return false; }
+    const g = tinh(c.so_hinh, soTrenHinh(c.hinh)), dung = (s) => { const t = congThucTrong(s) || (/^-?[\d,]+$/.test(s) ? s : null); return t && !cacBien(doc(t)).size ? bang(tinh(t), g) : null; };
+    if (c.dang === 'dien') { if (!bang(tinh(c.dap), g)) loi.add(`${noi}: đáp số ${c.dap} khác ${raChuoi(g)} tính từ hình`); return true; }
+    if (c.dang !== 'chon' || dung(c.dung) === null) { loi.add(`${noi}: "so_hinh" chỉ dùng cho câu điền số, hoặc câu chọn có đáp án là số`); return false; }
+    [c.dung, ...c.nhieu.map(noiDung)].forEach((s, i) => { if (dung(s) === (i > 0)) loi.add(`${noi}: lựa chọn "${s}" ${i ? 'cũng đúng' : 'KHÔNG đúng'} với hình`); });
+    return true;
+  }
+
   function motCau(c, noi) {
     const tren = c.hinh && c.hinh.loai === 'phang' && c.dang === 'dien' ? phang(c.hinh, noi) : {}, doDuoc = tren.g ?? tren.d, dap = c.dang === 'dien' && Number(raThapPhan(tinh(c.dap)).replace(',', '.'));
     if (doDuoc !== undefined && Math.abs(doDuoc - dap) > (tren.g ? 0.6 : 0.012 * dap)) loi.add(`${noi}: đáp số ${c.dap} mà đo trên hình được ${doDuoc.toFixed(2)}`);
-    const daSoat = soatHam(c, noi) || doDuoc !== undefined, laPT = soatNghiem(c, noi), oTai = TAI.exec(c.de), taiSo = oTai && { [oTai[1]]: tinh(oTai[2]) };
+    const daSoat = soatHam(c, noi) || doDuoc !== undefined || soatSoHinh(c, noi), laPT = soatNghiem(c, noi), oTai = TAI.exec(c.de), taiSo = oTai && { [oTai[1]]: tinh(oTai[2]) };
     chuoi(c.de, noi + ' đề'); hinh(c.hinh, noi);
     day(c.goi_y, noi + ' gợi ý'); day(c.giai, noi + ' lời giải');
     if (!c.giai || !c.giai.length) loi.add(`${noi}: thiếu lời giải`);

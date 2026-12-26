@@ -10,10 +10,11 @@
 //   50°                 số đo góc     goc(ABC)  tên góc có mũ     tg(ABC)  tam giác
 //   //  _|_  ~~         song song, vuông góc, đồng dạng (đặt giữa hai vế như dấu bằng)
 //   AB                  hai chữ hoa liền nhau là một đoạn thẳng, tính như một ẩn
+//   ~=                  gần bằng (đặt giữa hai vế)
 //   ?                   ô trống        'chữ'  chữ thường trong công thức
 //   ~ ở đầu             "đây không phải đẳng thức luôn đúng", công cụ soát lỗi sẽ bỏ qua
 
-const SO_SANH = ['!=', '<=', '>=', '=>', '//', '_|_', '~~', '=', '<', '>'];
+const SO_SANH = ['!=', '<=', '>=', '=>', '//', '_|_', '~~', '~=', '=', '<', '>'];
 const HAM = ['ucln', 'bcnn', 'sqrt'];
 
 function tachTu(s) {
@@ -38,7 +39,7 @@ function tachTu(s) {
     if (ham) { kq.push({ k: 'ham', v: ham }); i += ham.length; continue; }
     if (con.startsWith('_|_')) { kq.push({ k: 'dau', v: '_|_' }); i += 3; continue; }
     const hai = con.slice(0, 2);
-    if (['!=', '<=', '>=', '=>', '//', '~~'].includes(hai)) { kq.push({ k: 'dau', v: hai }); i += 2; continue; }
+    if (['!=', '<=', '>=', '=>', '//', '~~', '~='].includes(hai)) { kq.push({ k: 'dau', v: hai }); i += 2; continue; }
     if ('+-*:/^()=<>;?|%°'.includes(c)) { kq.push({ k: 'dau', v: c }); i++; continue; }
     const doan = /^[A-Z]{2,}/.exec(con);
     if (doan) { kq.push({ k: 'bien', v: doan[0] }); i += doan[0].length; continue; }
@@ -119,7 +120,7 @@ export function doc(chuoi) {
 }
 
 // ---------- Vẽ ----------
-const DAU = { '+': '+', '-': '−', '*': '·', ':': ':', '=': '=', '!=': '≠', '<': '&lt;', '>': '&gt;', '<=': '≤', '>=': '≥', '=>': '⇒', '//': '//', '_|_': '<svg class="ct-hinh" viewBox="0 0 20 20"><path d="M10 1V19M0 19H20"/></svg>', '~~': '<svg class="ct-hinh" viewBox="0 0 20 20"><path d="M19 6C16 1 11 4 10 10S4 19 1 14"/></svg>' };
+const DAU = { '+': '+', '-': '−', '*': '·', ':': ':', '=': '=', '!=': '≠', '<': '&lt;', '>': '&gt;', '<=': '≤', '>=': '≥', '=>': '⇒', '~=': '≈', '//': '//', '_|_': '<svg class="ct-hinh" viewBox="0 0 20 20"><path d="M10 1V19M0 19H20"/></svg>', '~~': '<svg class="ct-hinh" viewBox="0 0 20 20"><path d="M19 6C16 1 11 4 10 10S4 19 1 14"/></svg>' };
 const an = (s) => s.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
 const coPhanSo = (n) => !!n && (n.k === 'ps' || ['a', 'b'].some((x) => coPhanSo(n[x])) || (n.ve || n.ds || []).some(coPhanSo));
 

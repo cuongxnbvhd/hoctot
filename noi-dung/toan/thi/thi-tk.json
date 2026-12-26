@@ -1,0 +1,44 @@
+{
+  "id": "thi-tk",
+  "ten": "Bài thi Thống kê và xác suất",
+  "de": [
+    { "tu": ["tk1"], "cau": [1, 0, 0] },
+    { "tu": ["tk2"], "cau": [1, 1, 0] },
+    { "tu": ["tk3"], "cau": [1, 1, 0] },
+    { "tu": ["tk4"], "cau": [1, 1, 0] },
+    { "tu": ["tk5"], "cau": [0, 1, 0] },
+    { "tu": ["tk6"], "cau": [1, 1, 0] },
+    { "tu": ["tk7"], "cau": [0, 1, 0] },
+    { "tu": ["tk8"], "cau": [1, 3, 1] },
+    { "tu": ["tk9"], "cau": [0, 1, 1] },
+    { "tu": ["thi-tk"], "cau": [0, 0, 2] }
+  ],
+  "y": [
+    {
+      "id": "a",
+      "ten": "Tổng hợp biểu đồ",
+      "ghi_nho": ["Đọc **số thật** trên biểu đồ trước, rồi mới so sánh hay tính phần trăm.", "Cả hình quạt tròn là 100%, ứng với $360°$ và ứng với tổng số.", "Phần trăm tăng, giảm thì so với số **lúc đầu**."],
+      "cau": [
+        { "id": "a1", "dang": "dien", "muc": 3, "tham": { "a": "20|25|30|35|40", "b": "15|20|25|30|35", "c": "100-a-b", "n": "200|300|400|600|800" }, "voi": ["c >= 15", "c != a", "c != b"], "de": "Trường hỏi {n} bạn về món quà yêu thích. Có bao nhiêu bạn thích **đồ chơi**?", "hinh": { "loai": "quat", "ten": ["Sách", "Quần áo", "Đồ chơi"], "so": ["{a}", "{b}", "{c}"], "hoi": 2, "cao": 165 }, "pt": "x = {n}*(100-{a}-{b})/100", "dap": "{n*c/100}", "don_vi": "bạn", "goi_y": ["Cả hình là 100%. Miếng đồ chơi chiếm bao nhiêu phần trăm?", "Rồi tìm số phần trăm ấy của {n} bạn."], "giai": ["Đồ chơi chiếm: $100% - {a}% - {b}% = {c}%$", "${n} * {c}% = {n*c/100}$ (bạn)"] },
+        { "id": "a2", "dang": "dien", "muc": 3, "tham": { "s": "20|40|100", "a": "1..6", "b": "1..6", "c": "2..6", "p": "5|10|15|20|25" }, "voi": ["ucln(c*s*p;100) = 100", "a != b", "b != c"], "de": "Tháng 4, số khách của quán **tăng {p}%** so với tháng 3. Tháng 4 có bao nhiêu khách?", "hinh": { "loai": "doan", "ten": ["Tháng 1", "Tháng 2", "Tháng 3"], "so": ["{a*s}", "{b*s}", "{c*s}"], "den": "{6*s}", "buoc": "{s}", "don_vi": "khách" }, "so_hinh": "c + c*{p}/100", "dap": "{c*s+c*s*p/100}", "don_vi": "khách", "goi_y": ["Đọc số khách của tháng 3.", "{p}% của số ấy là bao nhiêu? Cộng thêm vào."], "giai": ["Tháng 3 có {c*s} khách.", "Tăng thêm: ${c*s} * {p}% = {c*s*p/100}$ (khách)", "Tháng 4: ${c*s} + {c*s*p/100} = {c*s+c*s*p/100}$ (khách)"] },
+        { "id": "a3", "dang": "dien", "muc": 3, "tham": { "s": "5|10", "a": "3..6", "b": "3..6", "d": "1..4", "e": "1..4" }, "voi": ["a > d", "b - e > a - d"], "de": "Biểu đồ ghi tiền thu và chi của tiệm sách. Tháng 2 **lãi nhiều hơn** tháng 1 bao nhiêu triệu đồng?", "hinh": { "loai": "cot", "ten": ["Tháng 1", "Tháng 2"], "so": ["{a*s}", "{b*s}"], "den": "{6*s}", "buoc": "{s}", "so2": ["{d*s}", "{e*s}"], "chu": ["Thu", "Chi"] }, "so_hinh": "(b-B) - (a-A)", "dap": "{(b-e-a+d)*s}", "don_vi": "triệu", "goi_y": ["Lãi bằng thu trừ chi. Tính lãi của từng tháng.", "Rồi mới so hai số lãi."], "giai": ["Tháng 1 lãi: ${a*s} - {d*s} = {(a-d)*s}$ (triệu)", "Tháng 2 lãi: ${b*s} - {e*s} = {(b-e)*s}$ (triệu)", "Hơn nhau: ${(b-e)*s} - {(a-d)*s} = {(b-e-a+d)*s}$ (triệu)"] },
+        { "id": "a4", "dang": "chon", "muc": 3, "de": "Biểu đồ ghi số học sinh giỏi. Nhận xét nào **đúng**?", "hinh": { "loai": "cot", "ten": ["Năm ngoái", "Năm nay"], "so": ["50", "60"], "den": 60, "buoc": 5, "tu": 45, "cao": 90 }, "dung": "Năm nay tăng 20% so với năm ngoái", "nhieu": [{ "c": "Năm nay gấp 3 lần năm ngoái", "vi": "Chỉ có cột trông cao gấp 3, vì trục bắt đầu từ 45." }, { "c": "Năm nay tăng 10% so với năm ngoái", "vi": "10 là số bạn tăng thêm, không phải phần trăm." }], "goi_y": ["Trục bắt đầu từ mấy? Đọc số thật của hai năm.", "Lấy phần tăng thêm chia cho số của năm ngoái."], "giai": ["Tăng thêm: $60 - 50 = 10$ (bạn)", "$10/50 = 20%$"],
+          "khac": [{ "de": "Biểu đồ ghi số thành viên câu lạc bộ. Nhận xét nào **đúng**?", "hinh": { "loai": "cot", "ten": ["Kì 1", "Kì 2"], "so": ["40", "50"], "den": 50, "buoc": 5, "tu": 35, "cao": 90 }, "dung": "Kì 2 tăng 25% so với kì 1", "nhieu": [{ "c": "Kì 2 gấp 3 lần kì 1", "vi": "Chỉ có cột trông cao gấp 3, vì trục bắt đầu từ 35." }, { "c": "Kì 2 tăng 20% so với kì 1", "vi": "Em chia cho 50 rồi. Phải so với số lúc đầu là 40." }], "goi_y": ["Trục bắt đầu từ mấy? Đọc số thật của hai kì.", "Lấy phần tăng thêm chia cho số của kì 1."], "giai": ["Tăng thêm: $50 - 40 = 10$ (bạn)", "$10/40 = 25%$"] }] },
+        { "id": "a5", "dang": "dien", "muc": 3, "tham": { "d": "2|3|4|5|6", "m": "10..60", "k": "10..60" }, "voi": ["ucln(m*d;10) = 10", "ucln(k*d;10) = 10", "m != k", "m*d >= 40", "k*d >= 40", "m*d <= 200", "m*d + k*d <= 320"], "de": "Trên biểu đồ hình quạt tròn, miếng \"bóng đá\" có góc ${m*d}°$, ứng với {m} bạn. Miếng \"bơi\" có góc ${k*d}°$. Có bao nhiêu bạn thích bơi?", "pt": "x*{m*d} = {m}*{k*d}", "dap": "{k}", "don_vi": "bạn", "goi_y": ["{m} bạn ứng với {m*d} độ. Vậy một bạn ứng với mấy độ?"], "giai": ["Một bạn: ${m*d} : {m} = {d}$ (độ)", "Thích bơi: ${k*d} : {d} = {k}$ (bạn)"] }
+      ]
+    },
+    {
+      "id": "b",
+      "ten": "Tổng hợp xác suất",
+      "ghi_nho": ["Các kết quả **đồng khả năng** thì xác suất bằng số kết quả thuận lợi chia cho tổng số kết quả có thể.", "Thử rất nhiều lần thì ước lượng được xác suất, rồi nhân với số lần thử để dự đoán."],
+      "cau": [
+        { "id": "b1", "dang": "dien", "muc": 3, "tham": { "a": "4..18", "b": "4..18", "c": "4..18", "d": "4..18" }, "voi": ["a+b+c+d <= 45", "a+b+c+d >= 28", "a != b", "b != c", "c != d", "a != c"], "de": "Biểu đồ ghi số bạn chọn mỗi môn. Gọi ngẫu nhiên một bạn, tính xác suất bạn ấy chọn **chạy hoặc võ**.", "hinh": { "loai": "cot", "ten": ["Đá bóng", "Bơi", "Chạy", "Võ"], "so": ["{a}", "{b}", "{c}", "{d}"], "den": 20, "buoc": 5, "ghi": true, "cao": 80 }, "kieu": "phan-so", "so_hinh": "(c+d)/(a+b+c+d)", "dap": "{c+d}/{a+b+c+d}", "goi_y": ["Cả lớp có bao nhiêu bạn?", "Có bao nhiêu bạn chọn chạy, bao nhiêu bạn chọn võ? Cộng cả hai."], "giai": ["Cả lớp: ${a} + {b} + {c} + {d} = {a+b+c+d}$ (bạn)", "Chạy hoặc võ: ${c} + {d} = {c+d}$ (bạn)", "Xác suất là ${c+d}/{a+b+c+d}$."] },
+        { "id": "b2", "dang": "dien", "muc": 3, "tham": { "t": "20|40|50|60|80", "n": "200|300|400|500", "p": "10|15|20|30|35|40|45|55|60" }, "voi": ["ucln(t*p;100) = 100", "t*p >= 400"], "de": "Hộp có {t} viên bi đỏ và xanh. Lấy một viên, xem màu rồi **bỏ lại**. Làm {n} lần thì {n*p/100} lần được bi đỏ. Hộp có khoảng bao nhiêu bi đỏ?", "pt": "x/{t} = {n*p/100}/{n}", "dap": "{t*p/100}", "don_vi": "viên", "goi_y": ["Ước lượng xác suất lấy được bi đỏ trước.", "Bi đỏ chiếm chừng ấy phần của cả hộp."], "giai": ["Xác suất lấy được bi đỏ khoảng: ${n*p/100}/{n} = {p}%$", "Số bi đỏ khoảng: ${t} * {p}% = {t*p/100}$ (viên)"] },
+        { "id": "b3", "dang": "dien", "muc": 3, "tham": { "a": "3..6", "b": "2..5" }, "voi": ["a != b"], "de": "Minh lấy ra một viên **bi đỏ** trong hộp rồi cất đi. Sau đó Hà nhắm mắt lấy một viên. Tính xác suất Hà cũng lấy được bi đỏ.", "hinh": { "loai": "vat", "kieu": "bi", "ds": [["{a}", "đỏ"], ["{b}", "xanh"]] }, "kieu": "phan-so", "so_hinh": "(a-1)/(a+b-1)", "dap": "{a-1}/{a+b-1}", "goi_y": ["Lúc Hà lấy thì trong hộp còn mấy viên đỏ? Còn tất cả mấy viên?"], "giai": ["Còn lại: ${a} - 1 = {a-1}$ viên đỏ, tất cả ${a+b} - 1 = {a+b-1}$ viên.", "Xác suất là ${a-1}/{a+b-1}$."] },
+        { "id": "b4", "dang": "dien", "muc": 3, "tham": { "n": "5|8|10|12|20", "t": "2..7", "k": "10..60" }, "voi": ["t < n", "2*t != n", "ucln(n*k;100) = 100", "t*k <= 300"], "de": "Vòng quay có {n} ô bằng nhau, trong đó {t} ô có quà. Cả ngày hội có {n*k} lượt quay. Phải chuẩn bị **khoảng** bao nhiêu phần quà?", "pt": "x/{n*k} = {t}/{n}", "dap": "{t*k}", "don_vi": "phần", "goi_y": ["Xác suất quay trúng ô có quà là bao nhiêu?", "Lấy số lượt quay nhân với xác suất."], "giai": ["Xác suất trúng quà là ${t}/{n}$.", "${n*k} * {t}/{n} = {t*k}$ (phần)"] },
+        { "id": "b5", "dang": "tim-loi", "muc": 3, "khong_kiem": true, "de": "Lớp có 18 bạn nam và 22 bạn nữ. Cô chọn ngẫu nhiên một bạn. Tìm dòng sai.", "dong": ["Có tất cả $18 + 22 = 40$ kết quả có thể", "Xác suất được bạn nữ là $22/40 = 55%$", "Xác suất được bạn nam là $18/22 = 9/11$"], "sai": 2, "sua": "Xác suất được bạn nam là $18/40 = 45%$", "goi_y": ["Cô chọn từ bao nhiêu bạn? Mẫu của các phân số phải là số nào?"], "giai": ["Chọn từ cả lớp nên mẫu là 40: $18/40 = 45%$."],
+          "khac": [{ "de": "Lớp có 21 bạn nam và 14 bạn nữ. Cô chọn ngẫu nhiên một bạn. Tìm dòng sai.", "dong": ["Chỉ có nam hoặc nữ nên xác suất được bạn nam là $1/2$", "Có tất cả $21 + 14 = 35$ kết quả có thể", "Xác suất được bạn nữ là $14/35 = 40%$"], "sai": 0, "sua": "Xác suất được bạn nam là $21/35 = 60%$", "goi_y": ["Số bạn nam và số bạn nữ có bằng nhau không?"], "giai": ["Phải đếm theo từng bạn: 21 bạn nam trong 35 bạn, $21/35 = 60%$."] }] }
+      ]
+    }
+  ]
+}

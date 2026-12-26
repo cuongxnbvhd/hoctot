@@ -83,6 +83,23 @@
         { "id": "kh8", "lop": 8, "ten": "Hình chóp tam giác đều", "file": "lop-8/kh8.json" },
         { "id": "kh9", "lop": 8, "ten": "Hình chóp tứ giác đều", "file": "lop-8/kh9.json" }
       ]
+    },
+    {
+      "id": "thong-ke",
+      "ten": "Thống kê và xác suất",
+      "dich": "Đỉnh Xác suất lớp 8",
+      "thi": { "id": "thi-tk", "file": "thi/thi-tk.json" },
+      "chang": [
+        { "id": "tk1", "lop": 6, "ten": "Dữ liệu và bảng thống kê", "file": "lop-6/tk1.json" },
+        { "id": "tk2", "lop": 6, "ten": "Biểu đồ cột", "file": "lop-6/tk2.json" },
+        { "id": "tk3", "lop": 6, "ten": "Trò chơi và xác suất", "file": "lop-6/tk3.json" },
+        { "id": "tk4", "lop": 7, "ten": "Biểu đồ hình quạt tròn", "file": "lop-7/tk4.json" },
+        { "id": "tk5", "lop": 7, "ten": "Biểu đồ đoạn thẳng", "file": "lop-7/tk5.json" },
+        { "id": "tk6", "lop": 7, "ten": "Biến cố và xác suất", "file": "lop-7/tk6.json" },
+        { "id": "tk7", "lop": 8, "ten": "Chọn và phân tích biểu đồ", "file": "lop-8/tk7.json" },
+        { "id": "tk8", "lop": 8, "ten": "Tính xác suất bằng tỉ số", "file": "lop-8/tk8.json" },
+        { "id": "tk9", "lop": 8, "ten": "Xác suất trong đời thật", "file": "lop-8/tk9.json" }
+      ]
     }
   ]
 }

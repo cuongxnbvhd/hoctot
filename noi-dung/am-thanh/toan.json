@@ -1,6 +1,6 @@
 {
 "giong": "Hải Đăng",
-"nhip": 0.628,
+"nhip": 0.603,
 "loi": {
 "Bằng nhau chằn chặn! Ba phần tư với sáu phần tám, nhìn thì khác, mà hoá ra vẫn là từng ấy bánh.": {
 "f": "toan/54bd8271e8.mp3",
@@ -19134,6 +19134,4185 @@
 [
 22,
 5.99
+]
+]
+},
+"Chào em! Đây là ngọn núi của thước dây, thùng sơn và hộp quà. Mở đầu nhé: có con kiến bò một vòng quanh mép bàn học.": {
+"f": "toan/b530fea52d.mp3",
+"d": 6.78,
+"m": [
+[
+2,
+1.01
+],
+[
+14,
+4.39
+]
+]
+},
+"Con kiến phải bò bao xa nhỉ? Em đoán xem, mình cần đo mấy cạnh của mặt bàn?": {
+"f": "toan/2ebc881b4b.mp3",
+"d": 4.54,
+"m": [
+[
+7,
+1.85
+]
+]
+},
+"Đo cả bốn thì chắc chắn đúng, chỉ hơi tốn công. Mình xem có cách nào đỡ hơn không nhé.": {
+"f": "toan/fffe7340f6.mp3",
+"d": 5.08,
+"m": [
+[
+11,
+3.28
+]
+]
+},
+"Em tinh đấy! Đo hai cạnh là đủ. Mình xem vì sao nhé.": {
+"f": "toan/c88adc8776.mp3",
+"d": 3.49,
+"m": [
+[
+3,
+1.17
+],
+[
+8,
+2.57
+]
+]
+},
+"Bàn dài mười hai gang tay, rộng sáu gang. Kiến đi hết chiều dài, rẽ sang chiều rộng, rồi lại chiều dài, lại chiều rộng.": {
+"f": "toan/5cf3c720dd.mp3",
+"d": 6.89,
+"m": [
+[
+9,
+2.65
+]
+]
+},
+"Quãng đường ấy gọi là chu vi. Chu vi là độ dài một vòng quanh hình. Cộng hết các cạnh lại là ra.": {
+"f": "toan/26b5ced03c.mp3",
+"d": 5.76,
+"m": [
+[
+7,
+2.0
+],
+[
+16,
+4.38
+]
+]
+},
+"Em nhìn lại phép cộng ấy đi. Số nào cũng có mặt hai lần. Viết gọn hơn được không?": {
+"f": "toan/5735b4e539.mp3",
+"d": 4.82,
+"m": [
+[
+7,
+1.87
+],
+[
+14,
+3.73
+]
+]
+},
+"Được chứ! Lấy dài cộng rộng, rồi nhân hai. Nhớ cộng trước, nhân sau, nên phải có dấu ngoặc.": {
+"f": "toan/f5ed97ced4.mp3",
+"d": 5.71,
+"m": [
+[
+2,
+1.15
+],
+[
+9,
+2.33
+]
+]
+},
+"Hình vuông còn dễ nữa: bốn cạnh bằng nhau thì lấy một cạnh nhân bốn. Hình thoi cũng có bốn cạnh bằng nhau, nên làm y hệt.": {
+"f": "toan/e575250f5f.mp3",
+"d": 6.37,
+"m": [
+[
+15,
+4.07
+]
+]
+},
+"Hình méo mó cũng thế thôi. Đi một vòng, gặp cạnh nào cộng cạnh ấy, về đúng chỗ xuất phát thì dừng.": {
+"f": "toan/452c3f722e.mp3",
+"d": 5.64,
+"m": [
+[
+6,
+1.94
+]
+]
+},
+"Giờ đi ngược lại nhé. Sợi dây dài hai mươi xăng ti mét, uốn vừa khít thành hình chữ nhật có chiều dài bảy. Chiều rộng là mấy?": {
+"f": "toan/e842bdd664.mp3",
+"d": 7.01,
+"m": [
+[
+5,
+1.54
+],
+[
+24,
+6.19
+]
+]
+},
+"Hai mươi là cả vòng. Nửa vòng là mười, gồm một chiều dài và một chiều rộng. Bớt bảy đi thì còn ba.": {
+"f": "toan/5006eefce1.mp3",
+"d": 5.8,
+"m": [
+[
+5,
+1.25
+],
+[
+17,
+4.6
+]
+]
+},
+"Hai mươi tám mét, rào kín cả vườn! Em cộng trước rồi mới nhân đôi, đúng thứ tự.": {
+"f": "toan/636e5aef00.mp3",
+"d": 4.41,
+"m": [
+[
+8,
+2.37
+]
+]
+},
+"Hai mươi tám, giờ thì gà hết đường chui ra! Đủ cả bốn cạnh rồi đấy.": {
+"f": "toan/afd7be2c40.mp3",
+"d": 3.9,
+"m": [
+[
+10,
+2.88
+]
+]
+},
+"Mười bốn mét mới rào được nửa vườn thôi, còn hai cạnh bỏ ngỏ. Em chọn lại nhé.": {
+"f": "toan/c158b2c2cd.mp3",
+"d": 4.77,
+"m": [
+[
+14,
+3.9
+]
+]
+},
+"Em nhân dài với rộng rồi. Ở đây mình đi một vòng, nên phải cộng các cạnh. Em chọn lại nhé.": {
+"f": "toan/da9f629654.mp3",
+"d": 5.78,
+"m": [
+[
+6,
+1.76
+],
+[
+17,
+4.92
+]
+]
+},
+"Rào vườn, viền khăn, đóng khung tranh, cái gì chạy quanh mép đều là chu vi. Trước khi cộng, nhớ đổi về cùng một đơn vị. Mình làm nhé!": {
+"f": "toan/01a7693336.mp3",
+"d": 7.81,
+"m": [
+[
+16,
+4.61
+],
+[
+26,
+7.08
+]
+]
+},
+"Chào em! Nhà Hà sắp lát lại nền phòng. Mỗi tấm gạch là hình vuông cạnh đúng một mét. Bác thợ hỏi: cần mua mấy tấm?": {
+"f": "toan/e37e71aab2.mp3",
+"d": 7.32,
+"m": [
+[
+2,
+1.06
+],
+[
+9,
+3.25
+],
+[
+19,
+5.46
+]
+]
+},
+"Thầy kẻ nền nhà ra thành từng ô như thế này. Em đếm giúp thầy xem có mấy ô. Có cách nào khỏi đếm từng ô một không?": {
+"f": "toan/54343e3f2f.mp3",
+"d": 6.78,
+"m": [
+[
+11,
+2.67
+],
+[
+19,
+4.9
+]
+]
+},
+"Có ba hàng, hàng nào cũng năm ô. Năm nhân ba là mười lăm. Mười lăm tấm gạch, khỏi phải chỉ tay đếm từng ô.": {
+"f": "toan/5a22d1796f.mp3",
+"d": 6.24,
+"m": [
+[
+8,
+2.12
+],
+[
+14,
+3.68
+]
+]
+},
+"Số ô vuông phủ kín mặt hình gọi là diện tích. Ô cạnh một mét là một mét vuông. Ô cạnh một xăng ti mét là một xăng ti mét vuông.": {
+"f": "toan/7395191d76.mp3",
+"d": 6.93,
+"m": [
+[
+11,
+2.74
+],
+[
+19,
+4.77
+]
+]
+},
+"Thế là có công thức: hình chữ nhật lấy dài nhân rộng. Hình vuông thì dài với rộng bằng nhau, nên lấy cạnh nhân cạnh.": {
+"f": "toan/242c9bdf78.mp3",
+"d": 6.95,
+"m": [
+[
+12,
+3.41
+]
+]
+},
+"Cùng một căn phòng mà có hai con số khác nhau. Đi quanh phòng thì mười sáu mét. Phủ kín nền thì mười lăm mét vuông.": {
+"f": "toan/2c16d83a8c.mp3",
+"d": 6.05,
+"m": [
+[
+11,
+2.66
+],
+[
+18,
+4.58
+]
+]
+},
+"Giờ thầy đố em. Một mét bằng mười đề xi mét. Thế một mét vuông bằng mấy đề xi mét vuông?": {
+"f": "toan/a0be2d7dc6.mp3",
+"d": 5.38,
+"m": [
+[
+4,
+1.49
+],
+[
+11,
+3.52
+]
+]
+},
+"Nghe thì xuôi tai lắm. Mình kẻ ô ra đếm thử nhé.": {
+"f": "toan/778db02fc2.mp3",
+"d": 2.99,
+"m": [
+[
+5,
+1.5
+]
+]
+},
+"Em đoán hay quá! Mình kẻ ô ra để thấy tận mắt nhé.": {
+"f": "toan/0763f0317c.mp3",
+"d": 3.0,
+"m": [
+[
+4,
+1.4
+]
+]
+},
+"Một mét là mười đề xi mét, nên có mười hàng, mỗi hàng mười ô. Một trăm ô cả thảy! Đơn vị vuông thì mỗi bậc gấp một trăm.": {
+"f": "toan/8cc5849fa6.mp3",
+"d": 7.52,
+"m": [
+[
+15,
+4.31
+],
+[
+20,
+5.77
+]
+]
+},
+"Từ mét vuông xuống xăng ti mét vuông là hai bậc: gấp một trăm, rồi lại gấp một trăm. Đi ngược lên thì chia.": {
+"f": "toan/e71afee8cd.mp3",
+"d": 6.6,
+"m": [
+[
+19,
+5.49
+]
+]
+},
+"Biết diện tích thì đi ngược lại cũng được. Tấm bìa rộng sáu xăng ti mét, diện tích bốn mươi tám. Muốn tìm chiều dài, em làm phép gì?": {
+"f": "toan/246e7f29eb.mp3",
+"d": 7.36,
+"m": [
+[
+9,
+2.16
+],
+[
+21,
+5.47
+]
+]
+},
+"Dài nhân sáu ra bốn mươi tám. Vậy lấy bốn mươi tám chia sáu, chiều dài là tám.": {
+"f": "toan/516d59f133.mp3",
+"d": 4.15,
+"m": [
+[
+7,
+1.94
+]
+]
+},
+"Em thử nhé. Cái chiếu dài hai mét, rộng mười lăm đề xi mét. Diện tích chiếu là bao nhiêu đề xi mét vuông?": {
+"f": "toan/186c3bcd92.mp3",
+"d": 5.93,
+"m": [
+[
+3,
+1.25
+],
+[
+14,
+3.99
+]
+]
+},
+"Ba trăm, trải chiếu ra ngồi thôi! Em đổi mét ra đề xi mét trước khi nhân, rất chắc tay.": {
+"f": "toan/7cc4e515fe.mp3",
+"d": 5.22,
+"m": [
+[
+7,
+2.2
+]
+]
+},
+"Ba trăm, khớp rồi! Hai mét là hai mươi đề xi mét, nhân với mười lăm.": {
+"f": "toan/40219a7004.mp3",
+"d": 4.24,
+"m": [
+[
+4,
+1.52
+]
+]
+},
+"Hai là mét, mười lăm là đề xi mét. Hai số chưa cùng đơn vị đâu. Đổi đã rồi chọn lại nhé.": {
+"f": "toan/873540c0fd.mp3",
+"d": 5.32,
+"m": [
+[
+9,
+2.43
+],
+[
+16,
+4.17
+]
+]
+},
+"Bảy mươi là đi một vòng quanh chiếu rồi. Phủ kín mặt chiếu thì nhân cơ mà. Em chọn lại nhé.": {
+"f": "toan/9935ada39f.mp3",
+"d": 5.06,
+"m": [
+[
+9,
+2.25
+],
+[
+17,
+4.32
+]
+]
+},
+"Chạy quanh mép thì cộng, phủ kín mặt thì nhân. Nhớ một câu ấy thôi là em không lẫn nữa. Lấy bút ra tính nào!": {
+"f": "toan/4c7a95f858.mp3",
+"d": 6.61,
+"m": [
+[
+10,
+2.89
+],
+[
+20,
+5.55
+]
+]
+},
+"Chào em! Em có hay ăn bánh mì lát không? Lát bánh hình chữ nhật, mẹ cầm dao cắt một đường chéo, thế là được hai miếng.": {
+"f": "toan/ef8f4a22b0.mp3",
+"d": 6.9,
+"m": [
+[
+2,
+1.02
+],
+[
+10,
+2.91
+]
+]
+},
+"Đố em, hai miếng bánh ấy có bằng nhau không?": {
+"f": "toan/c97663cca2.mp3",
+"d": 2.65,
+"m": []
+},
+"Chuẩn! Xoay một miếng lại là chồng khít lên miếng kia.": {
+"f": "toan/506cdaf632.mp3",
+"d": 3.06,
+"m": [
+[
+1,
+0.96
+]
+]
+},
+"Nhìn thì dễ nghĩ thế. Mà em thử xoay một miếng xem, nó chồng khít lên miếng kia đấy.": {
+"f": "toan/3185a6b621.mp3",
+"d": 5.17,
+"m": [
+[
+5,
+1.73
+]
+]
+},
+"Vậy mỗi miếng là một nửa hình chữ nhật. Diện tích tam giác vuông bằng dài nhân rộng, rồi chia hai.": {
+"f": "toan/27dcc2c138.mp3",
+"d": 5.39,
+"m": [
+[
+9,
+2.32
+]
+]
+},
+"Còn tam giác không có góc vuông thì sao? Từ đỉnh, thầy kẻ một đường xuống vuông góc với cạnh dưới. Em thấy gì nào?": {
+"f": "toan/ba73c92fe0.mp3",
+"d": 6.79,
+"m": [
+[
+9,
+2.33
+],
+[
+21,
+5.99
+]
+]
+},
+"Đóng khung lại thành hình chữ nhật. Phần bên trái là một nửa ô trái, phần bên phải là một nửa ô phải. Gộp lại vẫn đúng một nửa!": {
+"f": "toan/3a5dfa3582.mp3",
+"d": 6.96,
+"m": [
+[
+7,
+1.81
+],
+[
+23,
+5.77
+]
+]
+},
+"Thế nên tam giác nào cũng vậy: lấy cạnh đáy nhân chiều cao, rồi chia hai. Nhắc lại lần nữa nhé: chia hai!": {
+"f": "toan/49248b4f50.mp3",
+"d": 6.38,
+"m": [
+[
+16,
+4.81
+]
+]
+},
+"Chiều cao phải vuông góc với đáy. Ở hình này, cạnh nghiêng dài năm chỉ để đánh lừa em. Chiều cao là đoạn bốn cơ.": {
+"f": "toan/865b231b25.mp3",
+"d": 6.52,
+"m": [
+[
+7,
+1.97
+],
+[
+19,
+5.32
+]
+]
+},
+"Có khi chiều cao chạy ra ngoài tam giác. Không sao cả, em kéo dài cạnh đáy ra mà kẻ. Công thức vẫn thế.": {
+"f": "toan/1c7b929522.mp3",
+"d": 6.37,
+"m": [
+[
+9,
+2.33
+],
+[
+20,
+5.51
+]
+]
+},
+"Bài ngược đây. Tam giác có diện tích mười lăm, đáy sáu. Chiều cao là mấy? Em thử gỡ phép chia hai ra trước xem.": {
+"f": "toan/0ac5383897.mp3",
+"d": 7.03,
+"m": [
+[
+3,
+1.24
+],
+[
+12,
+3.58
+],
+[
+16,
+5.08
+]
+]
+},
+"Gấp đôi mười lăm là ba mươi, đó chính là đáy nhân chiều cao. Lấy ba mươi chia sáu, được năm.": {
+"f": "toan/2d7736ff69.mp3",
+"d": 4.87,
+"m": [
+[
+14,
+3.24
+]
+]
+},
+"Em thử sức nhé. Tam giác có đáy mười, chiều cao bảy. Diện tích là bao nhiêu?": {
+"f": "toan/1e01322240.mp3",
+"d": 4.59,
+"m": [
+[
+4,
+1.4
+],
+[
+12,
+3.58
+]
+]
+},
+"Ba mươi lăm, em nhớ chia hai rồi! Đấy là chỗ nhiều bạn quên nhất.": {
+"f": "toan/9ecb81788b.mp3",
+"d": 3.52,
+"m": [
+[
+8,
+2.15
+]
+]
+},
+"Ba mươi lăm đây rồi! Đúng một nửa hình chữ nhật bao quanh nó.": {
+"f": "toan/baa2901383.mp3",
+"d": 3.2,
+"m": [
+[
+5,
+1.47
+]
+]
+},
+"Đấy là cả hình chữ nhật bao quanh. Tam giác chiếm mấy phần của nó? Em chọn lại xem.": {
+"f": "toan/d25bf520a6.mp3",
+"d": 5.02,
+"m": [
+[
+8,
+2.09
+],
+[
+15,
+4.09
+]
+]
+},
+"Em cộng đáy với chiều cao rồi. Phủ kín mặt thì mình nhân cơ mà. Em chọn lại xem.": {
+"f": "toan/7229f707c4.mp3",
+"d": 4.55,
+"m": [
+[
+7,
+1.86
+],
+[
+15,
+3.79
+]
+]
+},
+"Gặp tam giác thì em chọn đáy, tìm đường vuông góc với đáy, nhân lại, chia hai. Bốn việc gọn lỏn. Tập tay một chút nhé!": {
+"f": "toan/43d26f8be3.mp3",
+"d": 6.83,
+"m": [
+[
+17,
+4.4
+],
+[
+21,
+5.89
+]
+]
+},
+"Chào em! Em xếp một chồng vở ngay ngắn trên bàn. Rồi em lấy tay đẩy cho chồng vở xô nghiêng sang một bên.": {
+"f": "toan/c07b1caebf.mp3",
+"d": 5.97,
+"m": [
+[
+2,
+1.1
+],
+[
+11,
+3.52
+]
+]
+},
+"Nhìn từ bên cạnh, hình chữ nhật đã thành hình bình hành. Theo em, diện tích có đổi không?": {
+"f": "toan/ce466f0578.mp3",
+"d": 4.79,
+"m": [
+[
+12,
+3.32
+]
+]
+},
+"Tinh quá! Vẫn từng ấy quyển vở thì vẫn từng ấy diện tích.": {
+"f": "toan/65e75efe56.mp3",
+"d": 3.05,
+"m": [
+[
+2,
+1.12
+]
+]
+},
+"Nghiêng đi nên trông hụt thật. Mà vở có bớt quyển nào đâu, nên diện tích vẫn thế.": {
+"f": "toan/9900019bb3.mp3",
+"d": 4.26,
+"m": [
+[
+6,
+1.65
+]
+]
+},
+"Thầy cho em xem một cách khác nữa. Đây là hình bình hành. Thầy cắt rời mẩu tam giác ở bên trái.": {
+"f": "toan/7fb7e7be1f.mp3",
+"d": 5.26,
+"m": [
+[
+8,
+1.89
+],
+[
+13,
+3.42
+]
+]
+},
+"Rồi thầy dán mẩu ấy sang bên phải. Em nhìn xem, nó thành hình gì rồi?": {
+"f": "toan/f51a8c909e.mp3",
+"d": 4.01,
+"m": [
+[
+8,
+1.95
+]
+]
+},
+"Thành hình chữ nhật! Dài bằng cạnh đáy, rộng bằng chiều cao. Vậy diện tích hình bình hành là đáy nhân chiều cao.": {
+"f": "toan/bf1593f0c0.mp3",
+"d": 6.31,
+"m": [
+[
+4,
+1.23
+],
+[
+12,
+4.16
+]
+]
+},
+"Làm thử nhé: đáy bảy, chiều cao bốn. Bảy nhân bốn là hai mươi tám. Lần này không chia hai đâu!": {
+"f": "toan/a75fc973a6.mp3",
+"d": 5.64,
+"m": [
+[
+15,
+4.47
+]
+]
+},
+"Vẫn cái bẫy cũ: cạnh nghiêng dài năm không phải chiều cao. Nhưng nó không vô dụng đâu, tính chu vi thì cần đến nó.": {
+"f": "toan/4f1b842f56.mp3",
+"d": 6.23,
+"m": [
+[
+12,
+3.32
+]
+]
+},
+"Đi ngược lại xem sao. Hình bình hành có diện tích ba mươi, cạnh đáy sáu. Chiều cao là mấy?": {
+"f": "toan/aed2e8a5ef.mp3",
+"d": 5.35,
+"m": [
+[
+5,
+1.54
+],
+[
+16,
+4.46
+]
+]
+},
+"Ba mươi chia sáu bằng năm. Gọn hơn tam giác, vì chẳng phải gấp đôi gì cả.": {
+"f": "toan/dfc2212c7d.mp3",
+"d": 4.42,
+"m": [
+[
+6,
+1.73
+]
+]
+},
+"Đến lượt em. Hình bình hành có đáy chín, chiều cao bốn, cạnh nghiêng năm. Diện tích là bao nhiêu?": {
+"f": "toan/bb9e419f0f.mp3",
+"d": 5.35,
+"m": [
+[
+3,
+1.25
+]
+]
+},
+"Ba mươi sáu, chuẩn! Em không bị cạnh nghiêng đánh lừa.": {
+"f": "toan/e659c8c44b.mp3",
+"d": 3.0,
+"m": [
+[
+4,
+1.63
+]
+]
+},
+"Ba mươi sáu mới đúng là chồng vở ấy! Đáy nhân chiều cao, thế thôi.": {
+"f": "toan/9d94d5b21e.mp3",
+"d": 3.04,
+"m": []
+},
+"Em lấy cạnh nghiêng mất rồi. Đoạn nào vuông góc với đáy? Em chọn lại nhé.": {
+"f": "toan/8a13c04dca.mp3",
+"d": 4.37,
+"m": [
+[
+6,
+1.75
+],
+[
+12,
+3.46
+]
+]
+},
+"Chia hai là chuyện của tam giác. Hình này ghép lại được cả hình chữ nhật cơ mà. Em chọn lại nhé.": {
+"f": "toan/9cfe50fe75.mp3",
+"d": 5.47,
+"m": [
+[
+7,
+2.03
+],
+[
+18,
+4.55
+]
+]
+},
+"Hình bình hành chỉ là hình chữ nhật bị xô nghiêng thôi. Cứ tìm đáy với chiều cao là xong. Mình xô thử vài hình nhé!": {
+"f": "toan/f80355a34b.mp3",
+"d": 6.02,
+"m": [
+[
+12,
+2.84
+],
+[
+20,
+4.88
+]
+]
+},
+"Chào em! Hà có cái áo len dệt toàn hình quả trám. Quả trám ấy chính là hình thoi: bốn cạnh dài bằng nhau.": {
+"f": "toan/6e0a150717.mp3",
+"d": 6.17,
+"m": [
+[
+2,
+0.96
+],
+[
+12,
+3.43
+]
+]
+},
+"Thầy phóng to một quả trám, vẽ thêm hai đường chéo. Em nhìn kĩ xem hai đường chéo có gì đặc biệt.": {
+"f": "toan/f35d1469a1.mp3",
+"d": 5.76,
+"m": [
+[
+11,
+3.57
+]
+]
+},
+"Chúng vuông góc với nhau và cắt nhau đúng chính giữa. Thế là hình thoi bị chia thành bốn tam giác vuông bằng nhau.": {
+"f": "toan/cdf0f9ad44.mp3",
+"d": 5.54,
+"m": [
+[
+11,
+2.97
+]
+]
+},
+"Thầy đóng khung quanh hình thoi. Khung dài bằng đường chéo này, rộng bằng đường chéo kia. Hình thoi chiếm mấy phần cái khung?": {
+"f": "toan/da2684a8f2.mp3",
+"d": 6.58,
+"m": [
+[
+6,
+1.69
+],
+[
+17,
+5.24
+]
+]
+},
+"Mắt em tinh ghê! Mình đếm lại cho chắc nhé.": {
+"f": "toan/c9a93317e8.mp3",
+"d": 2.72,
+"m": [
+[
+4,
+1.58
+]
+]
+},
+"Trông nó đầy đặn nên dễ đoán thế lắm. Mình đếm thử nhé.": {
+"f": "toan/f313870631.mp3",
+"d": 3.15,
+"m": [
+[
+9,
+2.2
+]
+]
+},
+"Trong hình thoi có bốn tam giác. Ngoài bốn góc khung cũng có bốn cái y như thế. Vậy hình thoi chiếm đúng một nửa!": {
+"f": "toan/a441de8f36.mp3",
+"d": 5.96,
+"m": [
+[
+7,
+1.99
+],
+[
+18,
+4.57
+]
+]
+},
+"Diện tích hình thoi bằng tích hai đường chéo, rồi chia hai. Chỗ này thì phải chia hai nhé!": {
+"f": "toan/f9ca295a68.mp3",
+"d": 4.85,
+"m": [
+[
+12,
+3.53
+]
+]
+},
+"Ví dụ hai đường chéo dài tám và sáu. Tám nhân sáu là bốn mươi tám, chia hai còn hai mươi tư.": {
+"f": "toan/7539f5860f.mp3",
+"d": 4.87,
+"m": [
+[
+9,
+2.41
+]
+]
+},
+"Thế còn chu vi? Chu vi cần cạnh, không cần đường chéo. Cạnh dài năm thì chu vi bằng năm nhân bốn, là hai mươi.": {
+"f": "toan/160c63a699.mp3",
+"d": 6.5,
+"m": [
+[
+4,
+1.31
+],
+[
+12,
+3.9
+]
+]
+},
+"Hình thoi cũng là một hình bình hành. Nên khi đề cho cạnh và chiều cao, em cứ lấy cạnh nhân chiều cao như bài trước.": {
+"f": "toan/71e1581b84.mp3",
+"d": 6.04,
+"m": [
+[
+8,
+1.96
+]
+]
+},
+"Miếng đề can hình thoi có hai đường chéo dài chín và sáu xăng ti mét. Diện tích miếng ấy là bao nhiêu?": {
+"f": "toan/c84639ff9e.mp3",
+"d": 5.09,
+"m": [
+[
+16,
+3.85
+]
+]
+},
+"Hai mươi bảy, vừa khít miếng đề can! Một nửa cái khung chín nhân sáu.": {
+"f": "toan/9643041be3.mp3",
+"d": 4.12,
+"m": [
+[
+8,
+2.65
+]
+]
+},
+"Năm mươi tư là cả cái khung bao quanh. Hình thoi chiếm mấy phần khung? Em chọn lại nhé.": {
+"f": "toan/66e9782720.mp3",
+"d": 4.84,
+"m": [
+[
+9,
+2.3
+],
+[
+15,
+3.94
+]
+]
+},
+"Em cộng hai đường chéo rồi. Phủ kín mặt thì phải nhân. Em chọn lại nhé.": {
+"f": "toan/ab2e37a3a7.mp3",
+"d": 4.22,
+"m": [
+[
+6,
+1.74
+],
+[
+12,
+3.37
+]
+]
+},
+"Thấy đường chéo thì nhân rồi chia hai. Thấy cạnh với chiều cao thì nhân thẳng. Đề cho gì, em dùng nấy. Bắt đầu nhé!": {
+"f": "toan/8c5c1979de.mp3",
+"d": 6.3,
+"m": [
+[
+8,
+2.05
+],
+[
+16,
+4.04
+],
+[
+22,
+5.75
+]
+]
+},
+"Chào em! Lớp Nam có loại bàn mặt hình thang. Kê một mình thì ngồ ngộ, mà ghép hai cái lại thì hay lắm.": {
+"f": "toan/bd20fbb08c.mp3",
+"d": 6.14,
+"m": [
+[
+2,
+1.19
+],
+[
+10,
+3.27
+]
+]
+},
+"Lật ngược một cái rồi kê sát vào cái kia. Em đoán xem, hai cái bàn ghép lại thành hình gì?": {
+"f": "toan/19cb7584c9.mp3",
+"d": 4.98,
+"m": [
+[
+10,
+2.57
+]
+]
+},
+"Tưởng tượng giỏi thế! Mình ghép thử xem nào.": {
+"f": "toan/7caf1452fe.mp3",
+"d": 2.13,
+"m": []
+},
+"Để thầy ghép cho em xem nhé, không phải hình vuông đâu.": {
+"f": "toan/6a1020a37a.mp3",
+"d": 2.82,
+"m": []
+},
+"Đây rồi, một hình bình hành! Đáy của nó gồm một đáy lớn nối với một đáy nhỏ. Chiều cao vẫn là chiều cao cái bàn.": {
+"f": "toan/aa1be33bf1.mp3",
+"d": 6.67,
+"m": [
+[
+6,
+2.33
+],
+[
+18,
+5.13
+]
+]
+},
+"Diện tích hình bình hành này là đáy lớn cộng đáy nhỏ, rồi nhân chiều cao. Thế một cái bàn thì tính sao?": {
+"f": "toan/168e9fdf5a.mp3",
+"d": 5.56,
+"m": [
+[
+16,
+4.32
+]
+]
+},
+"Chia hai chứ còn gì nữa! Cộng hai đáy, nhân chiều cao, rồi chia hai. Em đọc to lên một lần cho nhớ nhé.": {
+"f": "toan/2657d52e49.mp3",
+"d": 6.42,
+"m": [
+[
+6,
+1.72
+],
+[
+15,
+4.87
+]
+]
+},
+"Tính cho cái bàn: hai đáy bảy và ba, cao ba. Bảy cộng ba là mười, nhân ba là ba mươi, chia hai còn mười lăm.": {
+"f": "toan/2beddd371d.mp3",
+"d": 6.67,
+"m": [
+[
+11,
+3.17
+]
+]
+},
+"Thứ tự quan trọng lắm. Phải cộng hai đáy trước, vì chúng nằm trong ngoặc. Nhân ngay là lệch hết.": {
+"f": "toan/b8cf9785f9.mp3",
+"d": 5.47,
+"m": [
+[
+5,
+1.52
+],
+[
+15,
+4.37
+]
+]
+},
+"Hình thang vuông có một cạnh bên vuông góc với đáy. Cạnh ấy chính là chiều cao, khỏi phải kẻ thêm.": {
+"f": "toan/da1d52a611.mp3",
+"d": 5.57,
+"m": [
+[
+11,
+2.77
+]
+]
+},
+"Bài ngược: hình thang có diện tích bốn mươi, hai đáy bảy và ba. Chiều cao là mấy? Nhớ gỡ phép chia hai trước.": {
+"f": "toan/4bc0d040a6.mp3",
+"d": 6.72,
+"m": [
+[
+14,
+3.96
+],
+[
+18,
+5.51
+]
+]
+},
+"Gấp đôi bốn mươi được tám mươi. Hai đáy cộng lại là mười. Tám mươi chia mười, chiều cao là tám.": {
+"f": "toan/de28674245.mp3",
+"d": 4.93,
+"m": [
+[
+7,
+2.0
+],
+[
+13,
+3.41
+]
+]
+},
+"Em thử nhé. Cắt ngang con đê thì được hình thang, hai đáy sáu mét và mười mét, cao bốn mét. Diện tích là bao nhiêu?": {
+"f": "toan/1cfad7958a.mp3",
+"d": 6.86,
+"m": [
+[
+3,
+1.42
+],
+[
+21,
+5.8
+]
+]
+},
+"Ba mươi hai, đê này vững rồi! Cộng, nhân, chia hai, em làm đủ ba bước.": {
+"f": "toan/b99ba630f8.mp3",
+"d": 3.72,
+"m": [
+[
+7,
+1.84
+]
+]
+},
+"Sáu mươi tư là hai con đê ghép lại rồi. Một con thì sao? Em chọn lại nhé.": {
+"f": "toan/ab0ff55eab.mp3",
+"d": 4.85,
+"m": [
+[
+10,
+2.55
+],
+[
+14,
+3.93
+]
+]
+},
+"Em nhân trước khi cộng hai đáy, phải không? Làm trong ngoặc trước đã. Em chọn lại nhé.": {
+"f": "toan/a228599f9c.mp3",
+"d": 4.84,
+"m": [
+[
+9,
+2.42
+],
+[
+14,
+4.0
+]
+]
+},
+"Em có để ý không? Đáy nhỏ co lại còn một điểm thì hình thang thành tam giác. Công thức nào cũng họ hàng cả. Làm bài thôi!": {
+"f": "toan/fcb8544de2.mp3",
+"d": 7.0,
+"m": [
+[
+5,
+1.45
+],
+[
+18,
+4.53
+],
+[
+25,
+6.28
+]
+]
+},
+"Chào em! Minh bôi một vệt sơn lên lốp xe đạp, rồi dắt xe cho bánh lăn đúng một vòng. Vệt sơn in xuống đường hai lần.": {
+"f": "toan/70ac25d006.mp3",
+"d": 6.74,
+"m": [
+[
+2,
+1.05
+],
+[
+20,
+5.34
+]
+]
+},
+"Đoán xem, quãng giữa hai vệt sơn ấy dài gấp mấy lần bề ngang cái bánh?": {
+"f": "toan/2b5c1aa757.mp3",
+"d": 3.77,
+"m": []
+},
+"Nhìn thì dễ tưởng thế. Lát nữa mình đo cho em xem.": {
+"f": "toan/8cc11a0093.mp3",
+"d": 3.06,
+"m": [
+[
+5,
+1.69
+]
+]
+},
+"Mắt em như có thước ấy! Lát nữa mình đo lại nhé.": {
+"f": "toan/227a1d0447.mp3",
+"d": 3.02,
+"m": [
+[
+6,
+1.73
+]
+]
+},
+"Gọi tên trước đã. Từ tâm ra mép là bán kính. Từ mép bên này, qua tâm, sang mép bên kia là đường kính.": {
+"f": "toan/874f87fcbf.mp3",
+"d": 6.16,
+"m": [
+[
+4,
+1.41
+],
+[
+11,
+3.45
+]
+]
+},
+"Giờ thì đo. Bánh có đường kính một mét, lăn một vòng được chừng ba mét mười bốn. Bánh nào cũng gấp chừng ấy lần.": {
+"f": "toan/055203452d.mp3",
+"d": 6.29,
+"m": [
+[
+3,
+1.14
+],
+[
+18,
+5.03
+]
+]
+},
+"Con số ba phẩy mười bốn ấy đi theo mọi hình tròn, to hay nhỏ cũng thế. Chu vi bằng đường kính nhân ba phẩy mười bốn.": {
+"f": "toan/86a660afb6.mp3",
+"d": 6.37,
+"m": [
+[
+17,
+4.37
+]
+]
+},
+"Thật ra con số ấy còn dài mãi không hết. Lên lớp trên em sẽ biết tên nó là pi. Còn bây giờ, ba phẩy mười bốn là đủ dùng.": {
+"f": "toan/8a989d6f73.mp3",
+"d": 7.4,
+"m": [
+[
+10,
+2.54
+],
+[
+20,
+5.23
+]
+]
+},
+"Làm mẫu nhé. Đường kính hai mươi thì lấy hai mươi nhân ba phẩy mười bốn, được sáu mươi hai phẩy tám.": {
+"f": "toan/8d20cede52.mp3",
+"d": 5.24,
+"m": [
+[
+3,
+1.34
+]
+]
+},
+"Đề cho bán kính thì phải gấp đôi lên trước. Bán kính ba thì đường kính sáu, rồi mới nhân tiếp.": {
+"f": "toan/a112de0dc7.mp3",
+"d": 5.44,
+"m": [
+[
+10,
+2.46
+]
+]
+},
+"Bài ngược đây. Bác Tư quấn dây một vòng quanh gốc cây cổ thụ, hết sáu phẩy hai mươi tám mét. Thân cây to ngang mấy mét?": {
+"f": "toan/bde921df65.mp3",
+"d": 7.23,
+"m": [
+[
+3,
+1.41
+],
+[
+21,
+5.96
+]
+]
+},
+"Lấy một vòng chia cho ba phẩy mười bốn, được hai mét. Chẳng phải cưa cây mà vẫn biết thân cây to chừng nào!": {
+"f": "toan/20d6280e6a.mp3",
+"d": 5.68,
+"m": [
+[
+12,
+3.36
+]
+]
+},
+"Cái đĩa có bán kính năm xăng ti mét. Mẹ muốn viền chỉ vàng quanh mép đĩa. Cần bao nhiêu xăng ti mét chỉ?": {
+"f": "toan/c201c3bac5.mp3",
+"d": 5.77,
+"m": [
+[
+9,
+2.27
+],
+[
+17,
+4.47
+]
+]
+},
+"Ba mươi mốt phẩy tư, viền kín cái đĩa luôn! Em gấp đôi bán kính trước, đúng bài.": {
+"f": "toan/fefc6f37a4.mp3",
+"d": 4.66,
+"m": [
+[
+10,
+3.1
+]
+]
+},
+"Em nhân thẳng bán kính rồi. Từ bán kính ra đường kính thì làm gì trước? Em chọn lại nhé.": {
+"f": "toan/5210cd9e97.mp3",
+"d": 5.0,
+"m": [
+[
+6,
+1.77
+],
+[
+16,
+4.23
+]
+]
+},
+"Em nhân bán kính với chính nó, phải không? Ở đây mình chỉ đi quanh mép thôi. Em chọn lại nhé.": {
+"f": "toan/91f474dd1b.mp3",
+"d": 4.75,
+"m": [
+[
+9,
+2.34
+]
+]
+},
+"Thấy bán kính thì gấp đôi, thấy đường kính thì nhân luôn. Ra đường gặp cái gì tròn, em cứ nhẩm thử xem. Mình đi tiếp nhé!": {
+"f": "toan/b34d3a0d28.mp3",
+"d": 6.87,
+"m": [
+[
+12,
+3.43
+],
+[
+23,
+6.04
+]
+]
+},
+"Chào em! Tiệm pít da có hai lựa chọn cùng giá: một cái to đường kính ba mươi, hoặc hai cái nhỏ đường kính hai mươi.": {
+"f": "toan/aa2ee64db6.mp3",
+"d": 6.65,
+"m": [
+[
+2,
+1.06
+]
+]
+},
+"Em chọn bên nào thì được ăn nhiều bánh hơn?": {
+"f": "toan/f1fffdcfa5.mp3",
+"d": 2.0,
+"m": []
+},
+"Để xem em có tinh không nhé. Lát nữa mình tính ra ngay.": {
+"f": "toan/3731af45da.mp3",
+"d": 3.09,
+"m": [
+[
+7,
+1.78
+]
+]
+},
+"Hai cái nghe nhiều hơn thật. Lát nữa mình tính xem có đúng không nhé.": {
+"f": "toan/ed4ac47d35.mp3",
+"d": 3.62,
+"m": [
+[
+6,
+1.71
+]
+]
+},
+"Thầy dựng một ô vuông có cạnh đúng bằng bán kính. Em ước thử xem, cả hình tròn to bằng khoảng mấy ô vuông như thế?": {
+"f": "toan/e11a69083a.mp3",
+"d": 6.13,
+"m": [
+[
+11,
+2.69
+]
+]
+},
+"Bốn ô thì thừa ra ngoài, nên phải ít hơn bốn. Người ta đong kĩ thì được khoảng ba phẩy mười bốn ô. Lại là con số ấy!": {
+"f": "toan/526bce6a8a.mp3",
+"d": 6.84,
+"m": [
+[
+11,
+3.18
+],
+[
+23,
+5.93
+]
+]
+},
+"Vậy diện tích hình tròn bằng bán kính nhân bán kính, rồi nhân ba phẩy mười bốn.": {
+"f": "toan/8feb775242.mp3",
+"d": 4.01,
+"m": []
+},
+"Làm mẫu: bán kính hai. Hai nhân hai là bốn. Bốn nhân ba phẩy mười bốn được mười hai phẩy năm mươi sáu.": {
+"f": "toan/ac5b6cc374.mp3",
+"d": 5.7,
+"m": [
+[
+5,
+1.96
+],
+[
+10,
+3.37
+]
+]
+},
+"Đề cho đường kính thì chia đôi trước đã. Đường kính mười hai thì bán kính sáu. Sáu nhân sáu là ba mươi sáu, rồi nhân tiếp.": {
+"f": "toan/bed3383729.mp3",
+"d": 6.7,
+"m": [
+[
+9,
+2.14
+],
+[
+17,
+4.1
+]
+]
+},
+"Chỗ này hay lẫn nhất. Quanh mép thì bán kính nhân hai. Kín mặt thì bán kính nhân với chính nó.": {
+"f": "toan/cf3426319b.mp3",
+"d": 5.14,
+"m": [
+[
+5,
+1.52
+],
+[
+12,
+3.43
+]
+]
+},
+"Quay lại tiệm pít da nào. Cái to có bán kính mười lăm, hai cái nhỏ có bán kính mười. Em ước xem bên nào hơn.": {
+"f": "toan/cf49484f71.mp3",
+"d": 6.5,
+"m": [
+[
+6,
+1.7
+],
+[
+20,
+5.25
+]
+]
+},
+"Cái to hơn bảy trăm, hai cái nhỏ cộng lại mới sáu trăm hai mươi tám. Hoá ra một cái to lại được ăn nhiều hơn!": {
+"f": "toan/340589ae6a.mp3",
+"d": 5.96,
+"m": [
+[
+16,
+4.35
+]
+]
+},
+"Em thử nhé. Cái đồng hồ treo tường hình tròn, bán kính ba đề xi mét. Diện tích mặt đồng hồ là bao nhiêu?": {
+"f": "toan/625e176afd.mp3",
+"d": 6.41,
+"m": [
+[
+3,
+1.24
+],
+[
+16,
+5.04
+]
+]
+},
+"Hai mươi tám phẩy hai mươi sáu, đồng hồ chạy đúng rồi! Ba nhân ba rồi mới nhân tiếp.": {
+"f": "toan/03f57dc94f.mp3",
+"d": 4.56,
+"m": [
+[
+12,
+3.17
+]
+]
+},
+"Đấy là đi quanh mép đồng hồ. Kín mặt thì bán kính nhân với gì? Em chọn lại nhé.": {
+"f": "toan/ac75527a57.mp3",
+"d": 5.4,
+"m": [
+[
+7,
+2.0
+],
+[
+15,
+4.53
+]
+]
+},
+"Em mới dùng bán kính có một lần thôi. Phải nhân nó với chính nó. Em chọn lại nhé.": {
+"f": "toan/6c8c0d11b8.mp3",
+"d": 4.74,
+"m": [
+[
+9,
+2.11
+],
+[
+15,
+3.91
+]
+]
+},
+"Lần sau vào tiệm bánh, em cứ nhẩm bán kính nhân bán kính mà chọn. Toán có lúc ngon thế đấy! Giờ thì làm bài nào.": {
+"f": "toan/2df6470a49.mp3",
+"d": 6.28,
+"m": [
+[
+15,
+3.5
+],
+[
+21,
+5.13
+]
+]
+},
+"Chào em! Phòng khách nhà Nam trông như chiếc ủng, có một góc thụt vào. Bố Nam muốn lát sàn gỗ cho căn phòng ấy.": {
+"f": "toan/283be41af0.mp3",
+"d": 6.52,
+"m": [
+[
+2,
+1.07
+],
+[
+15,
+4.54
+]
+]
+},
+"Hình chiếc ủng thì làm gì có công thức. Theo em, bố Nam phải tính sao?": {
+"f": "toan/91c2083ab7.mp3",
+"d": 4.29,
+"m": [
+[
+9,
+2.18
+]
+]
+},
+"Đúng ý thầy! Cắt ra thành hình quen thuộc là tính được ngay.": {
+"f": "toan/37d94ac1f7.mp3",
+"d": 3.2,
+"m": [
+[
+3,
+1.3
+]
+]
+},
+"Đừng chịu thua sớm thế! Mình cầm bút kẻ thử một đường xem.": {
+"f": "toan/e37cca6103.mp3",
+"d": 3.08,
+"m": [
+[
+5,
+1.67
+]
+]
+},
+"Kẻ một đường thôi, là hiện ra hai hình chữ nhật quen thuộc.": {
+"f": "toan/2ac77cf951.mp3",
+"d": 3.18,
+"m": []
+},
+"Hình dưới dài tám, rộng ba, được hai mươi tư. Hình trên dài bốn, rộng bốn, được mười sáu. Cộng lại là bốn mươi mét vuông.": {
+"f": "toan/d216b5f065.mp3",
+"d": 6.13,
+"m": [
+[
+10,
+2.5
+],
+[
+19,
+4.94
+]
+]
+},
+"Kẻ dọc có được không? Được chứ! Cắt kiểu nào thì diện tích cũng phải ra bốn mươi. Em dùng cách này mà thử lại.": {
+"f": "toan/f06fa612cb.mp3",
+"d": 6.39,
+"m": [
+[
+5,
+1.46
+],
+[
+7,
+2.59
+],
+[
+18,
+5.13
+]
+]
+},
+"Chỗ hay vấp: có cạnh đề không ghi. Cả bức cao bảy, phần dưới cao ba. Vậy phần trên cao mấy?": {
+"f": "toan/a1f9edfe3e.mp3",
+"d": 5.61,
+"m": [
+[
+8,
+2.31
+],
+[
+16,
+4.55
+]
+]
+},
+"Bảy trừ ba là bốn. Thiếu cạnh nào thì nhìn sang phía đối diện, rồi cộng hoặc trừ.": {
+"f": "toan/289dc38328.mp3",
+"d": 4.32,
+"m": [
+[
+5,
+1.66
+]
+]
+},
+"Mặt trước ngôi nhà: dưới là hình chữ nhật, trên là tam giác. Tính riêng từng mảnh rồi cộng. Mảnh tam giác nhớ chia hai.": {
+"f": "toan/3474709fbe.mp3",
+"d": 6.86,
+"m": [
+[
+13,
+3.47
+],
+[
+19,
+5.46
+]
+]
+},
+"Tính chu vi hình ghép thì cẩn thận: chỉ đi theo đường viền ngoài. Nét cắt ở bên trong không được tính vào.": {
+"f": "toan/50124d0e4b.mp3",
+"d": 4.83,
+"m": [
+[
+14,
+3.13
+]
+]
+},
+"Hình này gồm một hình vuông cạnh bốn, và một tam giác có chiều cao hai. Diện tích cả hình là bao nhiêu?": {
+"f": "toan/269a01b54c.mp3",
+"d": 5.39,
+"m": [
+[
+16,
+4.01
+]
+]
+},
+"Hai mươi, xây xong ngôi nhà rồi! Cả tường lẫn mái em đều tính đủ.": {
+"f": "toan/dbb50c2b54.mp3",
+"d": 4.02,
+"m": [
+[
+7,
+2.52
+]
+]
+},
+"Mái là tam giác, mà tam giác thì còn phải làm gì sau khi nhân? Em chọn lại nhé.": {
+"f": "toan/90dbb26c40.mp3",
+"d": 4.66,
+"m": [
+[
+15,
+3.84
+]
+]
+},
+"Mới có phần tường thôi, cái mái để ngoài mưa mất rồi. Em chọn lại nhé.": {
+"f": "toan/7ea0a80a0f.mp3",
+"d": 4.22,
+"m": [
+[
+12,
+3.36
+]
+]
+},
+"Hình lạ đến mấy, cắt ra cũng thành hình quen. Cắt, tính từng mảnh, rồi cộng lại. Em cầm bút cắt thử nhé!": {
+"f": "toan/204054037d.mp3",
+"d": 5.97,
+"m": [
+[
+10,
+2.68
+],
+[
+17,
+4.7
+]
+]
+},
+"Chào em! Hà có bức tranh lồng trong khung gỗ. Hà muốn sơn lại cái khung, chỉ cái khung thôi, đừng dây vào tranh.": {
+"f": "toan/7e3786377a.mp3",
+"d": 6.83,
+"m": [
+[
+2,
+0.96
+],
+[
+10,
+3.02
+]
+]
+},
+"Cắt khung thành bốn thanh gỗ rồi cộng cũng được. Theo em có cách nào nhanh hơn không?": {
+"f": "toan/d4ce5357bd.mp3",
+"d": 4.33,
+"m": [
+[
+10,
+2.67
+]
+]
+},
+"Tự tin đấy! Mình xem có trùng ý em không nhé.": {
+"f": "toan/a84f00a943.mp3",
+"d": 2.71,
+"m": [
+[
+3,
+1.15
+]
+]
+},
+"Có đấy em ạ, mà lại nhanh hơn nhiều. Em xem nhé.": {
+"f": "toan/bd4c07c321.mp3",
+"d": 2.8,
+"m": [
+[
+9,
+2.12
+]
+]
+},
+"Lấy cả tấm to, trừ đi phần tranh ở giữa. Phần còn lại đúng là cái khung!": {
+"f": "toan/9c54930956.mp3",
+"d": 4.13,
+"m": [
+[
+10,
+2.89
+]
+]
+},
+"Khu vườn có cái ao tròn ở giữa cũng làm y như vậy. Lấy cả vườn trừ đi cái ao.": {
+"f": "toan/4cc15ab772.mp3",
+"d": 4.06,
+"m": [
+[
+13,
+2.64
+]
+]
+},
+"Bãi cỏ dài mười mét, rộng sáu mét, có lối đi rộng một mét cắt ngang. Diện tích cỏ còn bao nhiêu nhỉ?": {
+"f": "toan/7030a64b5e.mp3",
+"d": 6.31,
+"m": [
+[
+16,
+4.95
+]
+]
+},
+"Mẹo hay lắm: nhấc lối đi ra, đẩy hai mảnh cỏ lại sát nhau. Còn một hình chữ nhật dài chín, rộng sáu.": {
+"f": "toan/75f04b4d45.mp3",
+"d": 6.62,
+"m": [
+[
+14,
+4.65
+]
+]
+},
+"Tường thì trừ cửa. Tường dài sáu mét, cao ba mét, có cái cửa rộng một mét, cao hai mét. Phải sơn bao nhiêu mét vuông?": {
+"f": "toan/521b991b18.mp3",
+"d": 7.21,
+"m": [
+[
+4,
+1.49
+],
+[
+20,
+5.99
+]
+]
+},
+"Mười tám trừ hai, còn mười sáu mét vuông. Chẳng ai sơn lên cái cửa cả!": {
+"f": "toan/5e82f9ca62.mp3",
+"d": 3.78,
+"m": [
+[
+9,
+2.58
+]
+]
+},
+"Còn lát gạch thì chia. Lấy diện tích nền chia cho diện tích một viên thì ra số viên. Nhớ đổi về cùng một đơn vị.": {
+"f": "toan/6897fc39e0.mp3",
+"d": 6.26,
+"m": [
+[
+5,
+1.59
+],
+[
+19,
+4.97
+]
+]
+},
+"Tấm bìa hình vuông cạnh mười, khoét một hình tròn bán kính ba. Phần bìa còn lại là bao nhiêu?": {
+"f": "toan/da13fc8915.mp3",
+"d": 4.84,
+"m": [
+[
+13,
+3.63
+]
+]
+},
+"Bảy mươi mốt phẩy bảy mươi tư, vừa khéo! Một trăm trừ đi cái lỗ.": {
+"f": "toan/6f85f0ec3f.mp3",
+"d": 3.5,
+"m": [
+[
+9,
+2.28
+]
+]
+},
+"Khoét đi mà bìa lại to ra à? Cộng hay trừ, em nghĩ lại rồi chọn nhé.": {
+"f": "toan/8ed03f6457.mp3",
+"d": 4.09,
+"m": [
+[
+8,
+1.86
+]
+]
+},
+"Em trừ đi chu vi hình tròn rồi. Cái lỗ thì phải tính diện tích cơ. Em chọn lại nhé.": {
+"f": "toan/dc425f03b5.mp3",
+"d": 4.71,
+"m": [
+[
+8,
+1.97
+],
+[
+16,
+3.96
+]
+]
+},
+"Cộng mảnh hay trừ lỗ, em thấy đường nào ngắn thì đi đường ấy. Giờ ra tay với mấy hình khoét lỗ nhé!": {
+"f": "toan/b63e6ce00f.mp3",
+"d": 5.39,
+"m": [
+[
+14,
+3.76
+]
+]
+},
+"Chào em, sang lớp bảy rồi! Sinh nhật Minh, Hà có hộp quà cần bọc giấy. Bao nhiêu giấy thì vừa đủ, không thiếu cũng chẳng thừa?": {
+"f": "toan/2265c86646.mp3",
+"d": 7.3,
+"m": [
+[
+6,
+1.78
+],
+[
+16,
+4.92
+]
+]
+},
+"Làm quen với cái hộp trước đã. Em đếm thử xem nó có mấy mặt, mấy đỉnh, mấy cạnh. Nét đứt là những cạnh bị che khuất.": {
+"f": "toan/104c69b4c2.mp3",
+"d": 7.03,
+"m": [
+[
+7,
+2.04
+],
+[
+19,
+5.56
+]
+]
+},
+"Sáu mặt, tám đỉnh, mười hai cạnh. Mặt nào cũng là hình chữ nhật, và hai mặt đối diện thì bằng nhau.": {
+"f": "toan/01f6d3181d.mp3",
+"d": 5.85,
+"m": [
+[
+7,
+2.64
+]
+]
+},
+"Nếu cả sáu mặt đều là hình vuông thì đó là hình lập phương. Con xúc xắc em hay gieo đấy, cạnh nào cũng dài như nhau.": {
+"f": "toan/22d23e472f.mp3",
+"d": 6.58,
+"m": [
+[
+14,
+3.49
+]
+]
+},
+"Giờ thầy rạch cái hộp rồi trải phẳng ra. Bốn mặt bên nối nhau thành một dải chữ nhật dài. Hai đáy dính ở trên và ở dưới.": {
+"f": "toan/8d999cd66e.mp3",
+"d": 6.72,
+"m": [
+[
+9,
+2.45
+],
+[
+20,
+5.1
+]
+]
+},
+"Em nhìn dải bốn mặt bên ấy. Nó dài bằng mấy, rộng bằng mấy, tính theo cái hộp ban đầu?": {
+"f": "toan/88a70c4bb8.mp3",
+"d": 4.58,
+"m": [
+[
+7,
+1.9
+]
+]
+},
+"Dải ấy dài bằng chu vi đáy, rộng bằng chiều cao hộp. Nhân lại thì ra diện tích xung quanh, tức là bốn mặt bên.": {
+"f": "toan/1a284f5c7c.mp3",
+"d": 6.54,
+"m": [
+[
+12,
+3.6
+]
+]
+},
+"Đáy dài năm, rộng ba nên chu vi là mười sáu. Hộp cao bốn. Mười sáu nhân bốn là sáu mươi tư đề xi mét vuông.": {
+"f": "toan/cab9103124.mp3",
+"d": 6.74,
+"m": [
+[
+11,
+3.22
+],
+[
+14,
+4.39
+]
+]
+},
+"Bọc kín thì phải thêm hai đáy nữa, gọi là diện tích toàn phần. Mỗi đáy mười lăm, hai đáy ba mươi. Tất cả chín mươi tư.": {
+"f": "toan/c66376118a.mp3",
+"d": 7.26,
+"m": [
+[
+14,
+4.03
+],
+[
+22,
+6.28
+]
+]
+},
+"Hình lập phương thì nhàn hơn nhiều. Xung quanh là bốn hình vuông, toàn phần là sáu hình vuông.": {
+"f": "toan/7cd53a5ace.mp3",
+"d": 5.02,
+"m": [
+[
+7,
+2.01
+]
+]
+},
+"Đọc đề phải để ý: hộp không nắp thì chỉ có một đáy. Còn sơn bốn bức tường thì chẳng có đáy nào cả.": {
+"f": "toan/228fab49b5.mp3",
+"d": 5.94,
+"m": [
+[
+13,
+3.86
+]
+]
+},
+"Cái hộp dài bốn, rộng hai, cao năm xăng ti mét. Diện tích xung quanh là bao nhiêu?": {
+"f": "toan/dfae9f1a30.mp3",
+"d": 5.09,
+"m": [
+[
+11,
+3.75
+]
+]
+},
+"Sáu mươi, bọc khéo như tiệm quà! Chu vi đáy mười hai, nhân với năm.": {
+"f": "toan/accf983bda.mp3",
+"d": 4.15,
+"m": [
+[
+7,
+2.59
+]
+]
+},
+"Em mới đi nửa vòng quanh đáy thôi. Đủ một vòng thì bao nhiêu? Em chọn lại nhé.": {
+"f": "toan/eabbfac122.mp3",
+"d": 4.28,
+"m": [
+[
+8,
+1.97
+],
+[
+14,
+3.54
+]
+]
+},
+"Em tính cả hai đáy rồi. Xung quanh thì chỉ có mấy mặt? Em chọn lại nhé.": {
+"f": "toan/7466289ca0.mp3",
+"d": 4.25,
+"m": [
+[
+6,
+1.65
+],
+[
+13,
+3.39
+]
+]
+},
+"Bọc quà, sơn thùng, gò tôn, đều là bài này cả. Cứ tưởng tượng mình trải phẳng cái hộp ra là thấy. Bọc thử vài hộp nhé!": {
+"f": "toan/9272d0e3a0.mp3",
+"d": 6.96,
+"m": [
+[
+11,
+3.48
+],
+[
+22,
+5.98
+]
+]
+},
+"Chào em! Nhà Nam mới mua bể cá. Nam phải xách từng can nước đổ vào, nên muốn biết trước bể chứa được mấy lít.": {
+"f": "toan/119f06d517.mp3",
+"d": 6.54,
+"m": [
+[
+2,
+1.12
+],
+[
+8,
+2.88
+]
+]
+},
+"Thầy xếp vào bể những khối lập phương cạnh một đề xi mét. Đây là lớp dưới cùng. Lớp ấy có mấy khối, em đếm xem?": {
+"f": "toan/b8132f84ef.mp3",
+"d": 6.15,
+"m": [
+[
+13,
+2.83
+],
+[
+18,
+4.49
+]
+]
+},
+"Năm nhân ba là mười lăm khối. Bể cao bốn đề xi mét nên xếp được bốn lớp như thế. Tất cả là sáu mươi khối.": {
+"f": "toan/7581b9e7ca.mp3",
+"d": 6.09,
+"m": [
+[
+7,
+1.94
+],
+[
+20,
+4.99
+]
+]
+},
+"Số khối lấp đầy bên trong gọi là thể tích. Khối cạnh một xăng ti mét là một xăng ti mét khối, cạnh một mét là một mét khối.": {
+"f": "toan/12905c6fa8.mp3",
+"d": 6.98,
+"m": [
+[
+10,
+2.54
+]
+]
+},
+"Vậy là có công thức. Hộp chữ nhật thì lấy dài nhân rộng nhân cao. Lập phương thì cạnh nhân cạnh nhân cạnh.": {
+"f": "toan/78af8020c8.mp3",
+"d": 5.49,
+"m": [
+[
+5,
+1.33
+],
+[
+15,
+4.01
+]
+]
+},
+"Một đề xi mét khối đúng bằng một lít. Thế thì bể cá của Nam chứa sáu mươi lít nước. Xách cũng mỏi tay đấy!": {
+"f": "toan/8d31e2837c.mp3",
+"d": 6.03,
+"m": [
+[
+9,
+2.26
+],
+[
+20,
+4.91
+]
+]
+},
+"Đố em, một mét khối bằng bao nhiêu đề xi mét khối?": {
+"f": "toan/a887aed6c9.mp3",
+"d": 3.1,
+"m": []
+},
+"Một trăm là của mét vuông cơ. Khối thì còn có thêm chiều cao nữa.": {
+"f": "toan/2b575c6d86.mp3",
+"d": 3.79,
+"m": [
+[
+7,
+2.04
+]
+]
+},
+"Trúng phóc! Mình xếp khối ra để thấy vì sao nhé.": {
+"f": "toan/195719e2f8.mp3",
+"d": 2.71,
+"m": [
+[
+2,
+0.93
+]
+]
+},
+"Mười hàng, mỗi hàng mười khối, rồi chồng lên mười lớp. Mười nhân mười nhân mười là một nghìn. Khối thì mỗi bậc gấp một nghìn.": {
+"f": "toan/2da7cd7b56.mp3",
+"d": 6.58,
+"m": [
+[
+11,
+3.17
+],
+[
+19,
+5.33
+]
+]
+},
+"Đi ngược nhé. Bể có đáy dài sáu, rộng năm đề xi mét. Đổ vào một trăm hai mươi lít nước thì mực nước cao bao nhiêu?": {
+"f": "toan/08b4a02503.mp3",
+"d": 6.31,
+"m": [
+[
+3,
+1.3
+],
+[
+13,
+3.99
+]
+]
+},
+"Đáy rộng ba mươi đề xi mét vuông. Lấy một trăm hai mươi chia ba mươi, nước cao bốn đề xi mét.": {
+"f": "toan/53ed53c718.mp3",
+"d": 5.22,
+"m": [
+[
+8,
+2.21
+]
+]
+},
+"Cái thùng dài ba, rộng hai, cao bảy đề xi mét. Thùng ấy chứa được mấy lít nước?": {
+"f": "toan/a287a06190.mp3",
+"d": 4.66,
+"m": [
+[
+11,
+3.37
+]
+]
+},
+"Bốn mươi hai, đầy ắp mà không tràn! Ba số nhân với nhau là ra.": {
+"f": "toan/bb1595d502.mp3",
+"d": 3.51,
+"m": [
+[
+8,
+2.3
+]
+]
+},
+"Em cộng ba số rồi. Xếp khối thành hàng, thành lớp thì mình nhân. Em chọn lại nhé.": {
+"f": "toan/56a28d7bd2.mp3",
+"d": 4.38,
+"m": [
+[
+5,
+1.58
+]
+]
+},
+"Đấy là diện tích vỏ thùng. Nước nằm ở bên trong cơ mà. Em chọn lại nhé.": {
+"f": "toan/5f033da861.mp3",
+"d": 4.39,
+"m": [
+[
+6,
+1.74
+],
+[
+13,
+3.51
+]
+]
+},
+"Bọc ngoài thì tính diện tích, đựng trong thì tính thể tích. Phân biệt được thế là em nắm chắc rồi. Đổ nước vào thôi!": {
+"f": "toan/1483e4735d.mp3",
+"d": 6.54,
+"m": [
+[
+12,
+3.44
+],
+[
+21,
+5.59
+]
+]
+},
+"Chào em! Trên bàn Hà có tờ lịch để bàn. Nhìn từ đầu này thì là tam giác, nhìn từ phía trước lại là hình chữ nhật. Khối gì lạ thế?": {
+"f": "toan/90e419f249.mp3",
+"d": 8.55,
+"m": [
+[
+2,
+1.39
+],
+[
+10,
+3.33
+],
+[
+27,
+7.74
+]
+]
+},
+"Thầy dựng nó đứng lên cho dễ nhìn. Trên và dưới là hai tam giác bằng nhau. Các mặt đứng xung quanh đều là hình chữ nhật.": {
+"f": "toan/abc915646e.mp3",
+"d": 6.76,
+"m": [
+[
+8,
+2.07
+],
+[
+17,
+4.45
+]
+]
+},
+"Khối ấy tên là hình lăng trụ đứng tam giác. Hai tam giác là hai đáy. Cạnh đứng vuông góc với đáy, dài đúng bằng chiều cao.": {
+"f": "toan/b146931a15.mp3",
+"d": 6.74,
+"m": [
+[
+10,
+2.35
+],
+[
+16,
+4.05
+]
+]
+},
+"Đáy là tứ giác thì gọi là lăng trụ đứng tứ giác. Cái hộp chữ nhật bài trước cũng là người cùng một nhà đấy!": {
+"f": "toan/7ed9860495.mp3",
+"d": 5.02,
+"m": [
+[
+12,
+2.78
+]
+]
+},
+"Quay lại khối đáy tam giác. Em đoán xem nó có mấy mặt bên?": {
+"f": "toan/fb5ec8b900.mp3",
+"d": 3.42,
+"m": [
+[
+6,
+1.76
+]
+]
+},
+"Đúng rồi đấy! Đáy có mấy cạnh thì có bấy nhiêu mặt bên.": {
+"f": "toan/47d40d5738.mp3",
+"d": 3.19,
+"m": [
+[
+3,
+1.22
+]
+]
+},
+"Bốn là của cái hộp cơ. Đáy có ba cạnh thì chỉ có ba mặt bên thôi.": {
+"f": "toan/42119015e9.mp3",
+"d": 3.92,
+"m": [
+[
+6,
+1.84
+]
+]
+},
+"Rạch theo một cạnh đứng rồi trải ba mặt bên ra. Em nhìn xem dải này dài bằng mấy, rộng bằng mấy?": {
+"f": "toan/8c19188a02.mp3",
+"d": 5.22,
+"m": [
+[
+11,
+2.53
+]
+]
+},
+"Dài bằng chu vi đáy, rộng bằng chiều cao. Y hệt cái hộp quà! Thế nên công thức cũng y hệt.": {
+"f": "toan/9fe18dc49a.mp3",
+"d": 5.19,
+"m": [
+[
+9,
+2.71
+],
+[
+14,
+4.08
+]
+]
+},
+"Khối nằm như tờ lịch thì đừng vội lấy mặt dưới làm đáy. Hai đáy là hai mặt bằng nhau, song song, ở hai đầu.": {
+"f": "toan/b21cef8e98.mp3",
+"d": 5.88,
+"m": [
+[
+13,
+3.02
+]
+]
+},
+"Khối này dài sáu, đáy là tam giác có ba cạnh bốn, năm, ba. Chu vi đáy là mười hai, nhân với sáu được bảy mươi hai.": {
+"f": "toan/3b0a4ce562.mp3",
+"d": 6.46,
+"m": [
+[
+14,
+3.46
+]
+]
+},
+"Toàn phần thì cộng thêm hai đáy. Đáy là tam giác vuông có hai cạnh góc vuông ba và bốn, nên mỗi đáy bằng sáu.": {
+"f": "toan/db7e8b7bd4.mp3",
+"d": 6.49,
+"m": [
+[
+7,
+2.22
+]
+]
+},
+"Lăng trụ đứng có đáy là tam giác ba cạnh năm, sáu, bảy xăng ti mét, cao mười xăng ti mét. Diện tích xung quanh là bao nhiêu?": {
+"f": "toan/b107d4fb50.mp3",
+"d": 7.74,
+"m": [
+[
+21,
+6.26
+]
+]
+},
+"Một trăm tám mươi, dán hộp không hở mép nào! Đi một vòng quanh đáy rồi nhân.": {
+"f": "toan/1b5dd1aa96.mp3",
+"d": 4.65,
+"m": [
+[
+10,
+3.32
+]
+]
+},
+"Em cộng chu vi đáy với chiều cao. Tính mặt chữ nhật thì cộng hay nhân? Em chọn lại nhé.": {
+"f": "toan/94be588ed4.mp3",
+"d": 5.09,
+"m": [
+[
+8,
+2.22
+],
+[
+16,
+4.3
+]
+]
+},
+"Em nhân ba cạnh đáy với nhau rồi. Đi một vòng quanh đáy thì cộng cơ. Em chọn lại nhé.": {
+"f": "toan/6f5a93865e.mp3",
+"d": 4.95,
+"m": [
+[
+8,
+1.96
+],
+[
+16,
+4.06
+]
+]
+},
+"Đáy hình gì cũng được, cứ đi một vòng quanh đáy rồi nhân với chiều cao. Giờ em làm thợ dán hộp nhé!": {
+"f": "toan/2790ca30a7.mp3",
+"d": 5.01,
+"m": [
+[
+16,
+3.7
+]
+]
+},
+"Chào em! Mẹ mua miếng đậu phụ hình hộp chữ nhật. Mẹ cắt chéo một nhát từ trên xuống, được hai miếng lăng trụ tam giác.": {
+"f": "toan/e1572f3d1e.mp3",
+"d": 6.35,
+"m": [
+[
+2,
+0.98
+],
+[
+11,
+3.11
+]
+]
+},
+"Mỗi miếng bằng mấy phần miếng đậu ban đầu?": {
+"f": "toan/ebd3085abb.mp3",
+"d": 1.75,
+"m": []
+},
+"Nhìn chuẩn đấy! Hai miếng y hệt nhau mà.": {
+"f": "toan/ba858a7100.mp3",
+"d": 2.19,
+"m": [
+[
+3,
+1.12
+]
+]
+},
+"Mẹ cắt có một nhát thôi, được hai miếng bằng nhau. Vậy mỗi miếng là một nửa.": {
+"f": "toan/1e14bd7f96.mp3",
+"d": 4.43,
+"m": [
+[
+11,
+3.16
+]
+]
+},
+"Cả miếng có đáy hai mươi tư, cao ba. Cắt đôi thì đáy còn mười hai, chiều cao vẫn thế. Vậy cứ lấy đáy nhân chiều cao.": {
+"f": "toan/eac495043d.mp3",
+"d": 6.85,
+"m": [
+[
+9,
+2.74
+],
+[
+20,
+5.48
+]
+]
+},
+"Lăng trụ đứng nào cũng tính như vậy. Thể tích bằng diện tích đáy nhân với chiều cao.": {
+"f": "toan/7f46b79e4a.mp3",
+"d": 4.19,
+"m": [
+[
+8,
+2.28
+]
+]
+},
+"Em hình dung một chồng bìa tam giác giống hệt nhau. Mỗi tấm là một đáy. Chồng cao bao nhiêu thì nhân lên bấy nhiêu.": {
+"f": "toan/9c28e04105.mp3",
+"d": 6.25,
+"m": [
+[
+11,
+3.02
+],
+[
+16,
+4.49
+]
+]
+},
+"Làm mẫu nhé. Đáy là tam giác vuông ba, bốn. Khối dài mười. Việc đầu tiên là tính diện tích đáy. Em tính thử đi.": {
+"f": "toan/98c77428c5.mp3",
+"d": 7.14,
+"m": [
+[
+3,
+1.19
+],
+[
+10,
+3.34
+],
+[
+13,
+4.56
+],
+[
+21,
+6.39
+]
+]
+},
+"Đáy bằng sáu. Rồi nhân với chiều dài mười, được sáu mươi xăng ti mét khối. Hai bước thôi, đừng làm tắt.": {
+"f": "toan/8c2436c9f0.mp3",
+"d": 6.03,
+"m": [
+[
+3,
+1.39
+],
+[
+16,
+4.63
+]
+]
+},
+"Cái máng này đáy hình thang: hai đáy bốn và hai, cao ba. Máng dài mười đề xi mét. Nó nằm, nên chiều dài chính là chiều cao.": {
+"f": "toan/ac51ac8c18.mp3",
+"d": 6.84,
+"m": [
+[
+13,
+2.94
+],
+[
+19,
+4.55
+]
+]
+},
+"Đáy hình thang bằng chín. Chín nhân mười là chín mươi đề xi mét khối, tức là chín mươi lít nước.": {
+"f": "toan/f640658e20.mp3",
+"d": 5.1,
+"m": [
+[
+5,
+1.58
+]
+]
+},
+"Đi ngược thì chia. Thể tích tám mươi tư, diện tích đáy mười hai, vậy chiều cao là bảy.": {
+"f": "toan/9e76409b60.mp3",
+"d": 4.52,
+"m": [
+[
+4,
+1.43
+]
+]
+},
+"Cái lều có mặt trước là tam giác, đáy ba mét, cao hai mét. Lều dài bốn mét. Trong lều có bao nhiêu mét khối không khí?": {
+"f": "toan/4867050eaf.mp3",
+"d": 7.28,
+"m": [
+[
+14,
+4.17
+],
+[
+18,
+5.72
+]
+]
+},
+"Mười hai, lều này vừa vặn rồi! Đáy là tam giác nên đã được chia hai.": {
+"f": "toan/466d3bace0.mp3",
+"d": 3.84,
+"m": [
+[
+7,
+2.17
+]
+]
+},
+"Hai mươi tư là cái hộp bao quanh lều. Đáy lều là tam giác cơ mà. Em chọn lại nhé.": {
+"f": "toan/bf8b525065.mp3",
+"d": 4.83,
+"m": [
+[
+9,
+2.16
+],
+[
+16,
+3.99
+]
+]
+},
+"Em cộng ba số rồi. Thể tích thì lấy đáy nhân chiều cao. Em chọn lại nhé.": {
+"f": "toan/ec06486b3a.mp3",
+"d": 4.34,
+"m": [
+[
+5,
+1.72
+],
+[
+13,
+3.56
+]
+]
+},
+"Đáy trước, chiều cao sau, nhân lại là xong. Công thức này em còn dùng mãi tới lớp chín. Vào làm nào!": {
+"f": "toan/0badd513ce.mp3",
+"d": 6.03,
+"m": [
+[
+9,
+3.06
+],
+[
+19,
+5.36
+]
+]
+},
+"Chào em, lên lớp tám rồi! Thầy muốn may lá cờ hình tam giác cân: hai cạnh bên năm, cạnh đáy sáu đề xi mét. Hết bao nhiêu vải?": {
+"f": "toan/069073e050.mp3",
+"d": 8.16,
+"m": [
+[
+6,
+2.46
+],
+[
+25,
+7.46
+]
+]
+},
+"Diện tích tam giác cần đáy và chiều cao. Đáy thì có rồi, là sáu. Thế còn chiều cao, đề giấu ở đâu nhỉ?": {
+"f": "toan/d0bf442c9b.mp3",
+"d": 6.58,
+"m": [
+[
+9,
+2.54
+],
+[
+15,
+3.74
+]
+]
+},
+"Đề không cho thì mình tự tìm. Kẻ đường cao từ đỉnh. Tam giác cân nên nó rơi đúng giữa đáy, chia sáu thành ba và ba.": {
+"f": "toan/77925db8f2.mp3",
+"d": 7.0,
+"m": [
+[
+7,
+1.93
+],
+[
+12,
+3.68
+]
+]
+},
+"Thấy tam giác vuông chưa? Cạnh huyền năm, một cạnh góc vuông ba. Gọi ông Pi ta go ra là có chiều cao ngay.": {
+"f": "toan/f9132917b1.mp3",
+"d": 6.05,
+"m": [
+[
+5,
+1.75
+],
+[
+13,
+4.03
+]
+]
+},
+"Chiều cao là bốn. Diện tích bằng sáu nhân bốn chia hai, được mười hai đề xi mét vuông vải. May cờ thôi!": {
+"f": "toan/080f595330.mp3",
+"d": 6.23,
+"m": [
+[
+4,
+1.35
+],
+[
+20,
+5.57
+]
+]
+},
+"Hình thang cân cũng thế. Kẻ hai đường cao. Đáy lớn mười, đáy nhỏ bốn, vậy mỗi bên thừa ra mấy?": {
+"f": "toan/839d660bb1.mp3",
+"d": 4.74,
+"m": [
+[
+9,
+2.36
+]
+]
+},
+"Mười trừ bốn còn sáu, chia đều hai bên, mỗi bên ba. Cạnh bên năm, nên chiều cao lại là bốn.": {
+"f": "toan/e2a279cc30.mp3",
+"d": 5.36,
+"m": [
+[
+12,
+3.5
+]
+]
+},
+"Hình thoi thì có sẵn góc vuông ở giữa. Biết cạnh mười và nửa đường chéo tám, em tìm được nửa đường chéo kia.": {
+"f": "toan/4a319cff63.mp3",
+"d": 5.73,
+"m": [
+[
+9,
+2.14
+]
+]
+},
+"Vậy hai đường chéo dài mười sáu và mười hai. Nhân lại, chia hai, diện tích là chín mươi sáu.": {
+"f": "toan/ba8adccf0c.mp3",
+"d": 5.01,
+"m": [
+[
+10,
+2.58
+]
+]
+},
+"Có khi chiều cao không ra số tròn. Tam giác đều cạnh mười thì chiều cao khoảng tám phẩy sáu mươi sáu. Khi đó đề sẽ cho sẵn.": {
+"f": "toan/df92c90b2d.mp3",
+"d": 7.21,
+"m": [
+[
+8,
+2.53
+],
+[
+22,
+5.99
+]
+]
+},
+"Em thử nhé. Tam giác cân có hai cạnh bên mười ba, cạnh đáy mười. Diện tích là bao nhiêu?": {
+"f": "toan/8e74a1c675.mp3",
+"d": 5.01,
+"m": [
+[
+3,
+1.25
+],
+[
+15,
+4.0
+]
+]
+},
+"Lá cờ này may khéo quá, đúng sáu mươi! Em tìm chiều cao mười hai trước rồi mới tính.": {
+"f": "toan/4ea73e0ffe.mp3",
+"d": 4.91,
+"m": [
+[
+9,
+2.96
+]
+]
+},
+"Ông Pi ta go gật gù rồi, đúng sáu mươi! Chiều cao là mười hai đấy.": {
+"f": "toan/240ee00620.mp3",
+"d": 4.18,
+"m": [
+[
+10,
+2.97
+]
+]
+},
+"Em lấy cạnh bên làm chiều cao rồi. Cạnh bên đâu có vuông góc với đáy. Em chọn lại nhé.": {
+"f": "toan/7bf03628a8.mp3",
+"d": 4.86,
+"m": [
+[
+8,
+2.18
+],
+[
+16,
+4.0
+]
+]
+},
+"Chiều cao đúng rồi đấy, chỉ quên một bước cuối của tam giác thôi. Em chọn lại nhé.": {
+"f": "toan/92f77c3f77.mp3",
+"d": 4.02,
+"m": [
+[
+14,
+3.14
+]
+]
+},
+"Thiếu chiều cao thì đừng bỏ cuộc. Kẻ một đường, tìm tam giác vuông, là gỡ được hết. Vào việc nào!": {
+"f": "toan/f8e82350a7.mp3",
+"d": 6.07,
+"m": [
+[
+7,
+2.01
+],
+[
+18,
+5.24
+]
+]
+},
+"Chào em! Cô chủ quán trà sữa có tấm biển nhỏ. Cô muốn làm tấm mới y như thế, dài gấp đôi, rộng cũng gấp đôi.": {
+"f": "toan/d754f5ab3e.mp3",
+"d": 6.52,
+"m": [
+[
+2,
+1.06
+],
+[
+11,
+3.26
+]
+]
+},
+"Sơn tấm cũ hết đúng một hộp sơn. Theo em, sơn tấm mới hết mấy hộp?": {
+"f": "toan/9a46b43d04.mp3",
+"d": 4.27,
+"m": [
+[
+8,
+2.16
+]
+]
+},
+"Cô chủ quán cũng nghĩ vậy, nên mua thiếu sơn mất rồi! Mình xem vì sao nhé.": {
+"f": "toan/f651f48a92.mp3",
+"d": 4.38,
+"m": [
+[
+12,
+3.37
+]
+]
+},
+"Em cứu cô chủ quán một chuyến ra cửa hàng rồi đấy! Mình xem vì sao nhé.": {
+"f": "toan/5a7b46d690.mp3",
+"d": 3.9,
+"m": [
+[
+12,
+2.79
+]
+]
+},
+"Đặt thử tấm cũ lên tấm mới. Vừa khít bốn tấm! Dài gấp đôi, rộng gấp đôi, nên diện tích gấp bốn.": {
+"f": "toan/c7862bfc11.mp3",
+"d": 6.13,
+"m": [
+[
+7,
+2.0
+],
+[
+11,
+3.34
+]
+]
+},
+"Tam giác cũng thế. Hai tam giác này đồng dạng, cạnh gấp đôi nhau. Em đếm xem tam giác to gồm mấy tam giác nhỏ.": {
+"f": "toan/7d3940ef33.mp3",
+"d": 6.69,
+"m": [
+[
+4,
+1.5
+],
+[
+14,
+4.47
+]
+]
+},
+"Bốn cái! Cạnh gấp hai thì diện tích gấp bốn. Cạnh gấp ba thì diện tích gấp chín. Em thấy quy luật chưa?": {
+"f": "toan/377f58b000.mp3",
+"d": 6.29,
+"m": [
+[
+2,
+1.09
+],
+[
+10,
+3.07
+],
+[
+18,
+5.32
+]
+]
+},
+"Vì diện tích có đáy nhân chiều cao. Đáy gấp ba, chiều cao cũng gấp ba, thành ra gấp ba nhân ba là chín.": {
+"f": "toan/05be21f690.mp3",
+"d": 6.15,
+"m": [
+[
+8,
+1.94
+]
+]
+},
+"Còn chu vi chỉ là cộng các cạnh. Cạnh nào cũng gấp đôi thì cộng lại cũng chỉ gấp đôi. Chu vi đi theo cạnh.": {
+"f": "toan/c11b13393a.mp3",
+"d": 5.87,
+"m": [
+[
+8,
+2.06
+],
+[
+20,
+4.9
+]
+]
+},
+"Làm mẫu nhé. Tam giác nhỏ có chu vi mười hai, diện tích sáu. Tam giác to đồng dạng với nó, cạnh gấp năm lần.": {
+"f": "toan/f48d338dcb.mp3",
+"d": 6.29,
+"m": [
+[
+3,
+1.28
+],
+[
+14,
+4.06
+]
+]
+},
+"Đi ngược lại thử. Hai tam giác đồng dạng có diện tích bốn và ba mươi sáu. Cạnh của chúng gấp nhau mấy lần?": {
+"f": "toan/22b07e3ca2.mp3",
+"d": 5.94,
+"m": [
+[
+4,
+1.42
+],
+[
+17,
+4.61
+]
+]
+},
+"Diện tích gấp chín lần. Số nào nhân với chính nó ra chín? Là ba. Vậy cạnh gấp nhau ba lần.": {
+"f": "toan/1e195bd3d1.mp3",
+"d": 5.6,
+"m": [
+[
+13,
+3.37
+],
+[
+15,
+4.42
+]
+]
+},
+"Hà in to một bức hình lên, cạnh nào cũng gấp bốn. Lượng mực phủ kín tờ giấy tốn gấp mấy lần?": {
+"f": "toan/1190439aeb.mp3",
+"d": 5.19,
+"m": [
+[
+12,
+3.19
+]
+]
+},
+"Mười sáu lần, tốn mực ghê chưa! Bốn nhân bốn, em nhớ cả hai chiều.": {
+"f": "toan/e870f74feb.mp3",
+"d": 3.6,
+"m": [
+[
+7,
+1.9
+]
+]
+},
+"Bốn mới là một chiều thôi. Chiều kia cũng dài ra mà. Em chọn lại nhé.": {
+"f": "toan/a9f85c41b9.mp3",
+"d": 4.28,
+"m": [
+[
+6,
+1.73
+],
+[
+12,
+3.35
+]
+]
+},
+"Hai chiều cùng gấp bốn thì nhân với nhau, chứ không cộng. Em chọn lại nhé.": {
+"f": "toan/f19c898583.mp3",
+"d": 4.79,
+"m": [
+[
+12,
+4.01
+]
+]
+},
+"Từ giờ ai rủ phóng to gấp đôi, em nhớ hỏi: gấp đôi cạnh hay gấp đôi diện tích? Khác nhau nhiều lắm đấy. Làm bài nhé!": {
+"f": "toan/998dee86ad.mp3",
+"d": 7.38,
+"m": [
+[
+19,
+5.27
+],
+[
+24,
+6.73
+]
+]
+},
+"Chào em! Em ăn bánh giò bao giờ chưa? Dưới phẳng, trên chụm lại một đầu nhọn. Hôm nay mình học những khối có đỉnh nhọn như thế.": {
+"f": "toan/338632ef0d.mp3",
+"d": 7.24,
+"m": [
+[
+2,
+1.15
+],
+[
+9,
+2.94
+],
+[
+17,
+5.13
+]
+]
+},
+"Đây là hình chóp tam giác đều. Đáy là tam giác đều. Còn các mặt bên, em nhìn xem có mấy mặt, là hình gì?": {
+"f": "toan/851ecc34f3.mp3",
+"d": 6.84,
+"m": [
+[
+7,
+1.97
+],
+[
+12,
+3.36
+]
+]
+},
+"Ba mặt bên là ba tam giác cân bằng nhau, cùng chụm lại ở đỉnh. Thêm một đáy nữa, vậy cả khối có bốn mặt.": {
+"f": "toan/34e1790d6a.mp3",
+"d": 6.22,
+"m": [
+[
+15,
+3.72
+]
+]
+},
+"Thả một sợi dây dọi từ đỉnh thẳng xuống đáy, nó rơi đúng tâm tam giác đáy. Đoạn dây ấy là chiều cao của hình chóp.": {
+"f": "toan/8a8df54769.mp3",
+"d": 6.04,
+"m": [
+[
+17,
+4.4
+]
+]
+},
+"Còn đường màu cam nằm trên mặt bên. Nó đi từ đỉnh, vuông góc với cạnh đáy. Tên nó là trung đoạn.": {
+"f": "toan/94d967ca00.mp3",
+"d": 6.1,
+"m": [
+[
+8,
+2.36
+],
+[
+17,
+5.18
+]
+]
+},
+"Đố em, chiều cao với trung đoạn, đoạn nào dài hơn?": {
+"f": "toan/559320a30c.mp3",
+"d": 2.86,
+"m": []
+},
+"Chuẩn! Đi xiên bao giờ cũng xa hơn đi thẳng xuống.": {
+"f": "toan/0f55a53922.mp3",
+"d": 3.13,
+"m": [
+[
+1,
+0.93
+]
+]
+},
+"Dây dọi thả thẳng xuống là đường ngắn nhất. Trung đoạn đi xiên nên phải dài hơn chứ.": {
+"f": "toan/8812ff3f30.mp3",
+"d": 4.22,
+"m": [
+[
+9,
+2.52
+]
+]
+},
+"Giờ trải ba mặt bên ra. Mỗi tam giác có đáy là cạnh đáy của hình chóp, còn chiều cao chính là trung đoạn.": {
+"f": "toan/52dc2ef40c.mp3",
+"d": 5.55,
+"m": [
+[
+6,
+1.88
+]
+]
+},
+"Ba mặt gộp lại: cộng ba cạnh đáy, chia hai, nhân trung đoạn. Tức là nửa chu vi đáy nhân với trung đoạn.": {
+"f": "toan/340d1cc547.mp3",
+"d": 5.89,
+"m": [
+[
+13,
+4.05
+]
+]
+},
+"Ví dụ nhé. Cạnh đáy sáu, trung đoạn mười. Em thử tính nửa chu vi đáy trước xem.": {
+"f": "toan/d04fc34028.mp3",
+"d": 4.88,
+"m": [
+[
+3,
+1.18
+],
+[
+9,
+3.18
+]
+]
+},
+"Chu vi đáy mười tám, một nửa là chín. Chín nhân mười là chín mươi. Quên chia đôi là tốn gấp hai lần giấy dán đấy.": {
+"f": "toan/958bc993f6.mp3",
+"d": 6.35,
+"m": [
+[
+9,
+2.79
+],
+[
+15,
+4.42
+]
+]
+},
+"Muốn có diện tích toàn phần thì cộng thêm đáy. Nhớ là hình chóp chỉ có một đáy thôi, đầu kia nhọn mất rồi.": {
+"f": "toan/1c6ec09d77.mp3",
+"d": 5.64,
+"m": [
+[
+10,
+2.72
+]
+]
+},
+"Hộp giấy hình chóp tam giác đều có cạnh đáy tám, trung đoạn năm. Ba mặt bên hết bao nhiêu giấy?": {
+"f": "toan/3c716e1785.mp3",
+"d": 4.97,
+"m": [
+[
+14,
+3.56
+]
+]
+},
+"Gấp hộp được luôn, sáu mươi! Nửa chu vi đáy là mười hai, nhân năm.": {
+"f": "toan/672fa2d02f.mp3",
+"d": 3.63,
+"m": [
+[
+6,
+2.02
+]
+]
+},
+"Ba mặt dán kín rồi, đúng sáu mươi! Em nhớ chỉ lấy nửa chu vi thôi.": {
+"f": "toan/2ecbc1f48e.mp3",
+"d": 4.24,
+"m": [
+[
+8,
+2.78
+]
+]
+},
+"Em lấy cả chu vi đáy rồi. Mặt bên là tam giác, nên còn phải làm gì nữa? Em chọn lại nhé.": {
+"f": "toan/88fb71a458.mp3",
+"d": 5.43,
+"m": [
+[
+7,
+1.75
+],
+[
+18,
+4.5
+]
+]
+},
+"Hai mươi mới được một mặt thôi. Có mấy mặt bên nào? Em chọn lại nhé.": {
+"f": "toan/77103778b8.mp3",
+"d": 4.15,
+"m": [
+[
+7,
+1.82
+],
+[
+12,
+3.27
+]
+]
+},
+"Hình lăng trụ thì lấy cả chu vi, hình chóp thì lấy nửa chu vi, rồi nhân trung đoạn. Đừng lẫn nhé. Em làm thử nhé!": {
+"f": "toan/54caa985d8.mp3",
+"d": 6.84,
+"m": [
+[
+19,
+4.94
+],
+[
+22,
+6.02
+]
+]
+},
+"Chào em! Minh có hai cái cốc nhựa: một cái hình lăng trụ, một cái hình chóp. Đáy bằng nhau, chiều cao cũng bằng nhau.": {
+"f": "toan/1964f9a31e.mp3",
+"d": 7.05,
+"m": [
+[
+2,
+1.12
+],
+[
+17,
+4.18
+]
+]
+},
+"Đổ đầy nước vào cốc hình chóp rồi trút sang cốc lăng trụ. Em đoán mấy lần thì đầy?": {
+"f": "toan/67217b90cc.mp3",
+"d": 4.6,
+"m": [
+[
+13,
+3.37
+]
+]
+},
+"Nhìn thì tưởng một nửa thật. Mình đổ thử nhé.": {
+"f": "toan/5acdc4642e.mp3",
+"d": 2.25,
+"m": [
+[
+6,
+1.49
+]
+]
+},
+"Ước lượng siêu quá! Mình đổ thử cho chắc nhé.": {
+"f": "toan/c98ffab6f4.mp3",
+"d": 2.52,
+"m": [
+[
+4,
+1.42
+]
+]
+},
+"Lần một, lần hai, lần ba, vừa đầy tới miệng! Thế là hình chóp chỉ chứa bằng một phần ba lăng trụ cùng đáy, cùng chiều cao.": {
+"f": "toan/5202f8341d.mp3",
+"d": 6.21,
+"m": [
+[
+10,
+2.85
+]
+]
+},
+"Mẹo nhớ đây. Khối nào thẳng từ dưới lên trên thì nhân luôn. Khối nào thót lại thành một đỉnh nhọn thì chia ba.": {
+"f": "toan/bcc8b2abb8.mp3",
+"d": 5.9,
+"m": [
+[
+3,
+1.25
+],
+[
+13,
+3.83
+]
+]
+},
+"Làm mẫu: diện tích đáy mười lăm, chiều cao tám. Em nhẩm thử xem được bao nhiêu.": {
+"f": "toan/f2e3b20959.mp3",
+"d": 4.44,
+"m": [
+[
+10,
+3.07
+]
+]
+},
+"Mười lăm nhân tám là một trăm hai mươi. Chia ba còn bốn mươi xăng ti mét khối.": {
+"f": "toan/7618b73b40.mp3",
+"d": 4.09,
+"m": [
+[
+9,
+2.19
+]
+]
+},
+"Đề chưa cho diện tích đáy thì mình tự tính. Đáy là tam giác cạnh bốn, đường cao của nó khoảng ba phẩy năm.": {
+"f": "toan/ddc58b8ef8.mp3",
+"d": 5.58,
+"m": [
+[
+10,
+2.66
+]
+]
+},
+"Đừng lẫn hai chiều cao nhé. Một cái nằm trong tam giác đáy, một cái dựng đứng từ đáy lên đỉnh. Mỗi cái một việc.": {
+"f": "toan/f4466a97a5.mp3",
+"d": 6.66,
+"m": [
+[
+6,
+2.11
+],
+[
+21,
+5.78
+]
+]
+},
+"Đi ngược: thể tích hai mươi, diện tích đáy mười hai. Muốn tìm chiều cao thì gỡ phép chia ba ra trước.": {
+"f": "toan/7aaaf0929a.mp3",
+"d": 6.06,
+"m": [
+[
+11,
+4.01
+]
+]
+},
+"Khối đèn trang trí hình chóp tam giác đều có diện tích đáy mười hai, chiều cao mười. Thể tích là bao nhiêu?": {
+"f": "toan/30992ddc5b.mp3",
+"d": 5.66,
+"m": [
+[
+18,
+4.81
+]
+]
+},
+"Bốn mươi, đúng ba lần đổ rồi! Một trăm hai mươi chia ba.": {
+"f": "toan/ca67cffd20.mp3",
+"d": 3.0,
+"m": [
+[
+7,
+1.94
+]
+]
+},
+"Đấy là lăng trụ, thẳng từ dưới lên. Khối này đỉnh nhọn cơ mà. Em chọn lại nhé.": {
+"f": "toan/5ab15503e0.mp3",
+"d": 5.35,
+"m": [
+[
+8,
+2.86
+],
+[
+14,
+4.51
+]
+]
+},
+"Chia hai là của tam giác phẳng. Khối nhọn thì mấy lần đổ mới đầy? Em chọn lại nhé.": {
+"f": "toan/f43ff8caca.mp3",
+"d": 4.55,
+"m": [
+[
+7,
+1.86
+],
+[
+15,
+3.73
+]
+]
+},
+"Tính đáy, nhân chiều cao, rồi nhìn xem khối có nhọn không để chia ba. Em nhớ ba lần đổ là nhớ mãi. Bắt tay nào!": {
+"f": "toan/cdaf9b37f1.mp3",
+"d": 6.99,
+"m": [
+[
+15,
+4.25
+],
+[
+23,
+6.33
+]
+]
+},
+"Chào em, chặng cuối cùng rồi! Nam làm đèn Trung thu, nắp đèn là khối nhọn có đáy hình vuông. Dán nắp hết bao nhiêu giấy màu?": {
+"f": "toan/710a7a8a24.mp3",
+"d": 7.3,
+"m": [
+[
+6,
+2.13
+],
+[
+20,
+5.88
+]
+]
+},
+"Đây là hình chóp tứ giác đều. Đáy là hình vuông. Em nhìn xem có mấy mặt bên, và chúng có bằng nhau không?": {
+"f": "toan/53e573d515.mp3",
+"d": 6.23,
+"m": [
+[
+7,
+1.87
+],
+[
+11,
+3.19
+]
+]
+},
+"Bốn mặt bên là bốn tam giác cân bằng nhau. Cùng một nhà với hình chóp bài trước, chỉ thêm một mặt thôi.": {
+"f": "toan/fdbefb518d.mp3",
+"d": 5.47,
+"m": [
+[
+10,
+2.45
+]
+]
+},
+"Chiều cao thả từ đỉnh xuống đúng tâm hình vuông. Trung đoạn thì nằm trên mặt bên, vuông góc với cạnh đáy.": {
+"f": "toan/42ff167652.mp3",
+"d": 6.1,
+"m": [
+[
+10,
+2.9
+]
+]
+},
+"Công thức vẫn như cũ: nửa chu vi đáy nhân trung đoạn. Đáy vuông cạnh tám, trung đoạn chín. Em tính thử đi.": {
+"f": "toan/4f03fe0cec.mp3",
+"d": 5.77,
+"m": [
+[
+12,
+2.84
+],
+[
+19,
+4.93
+]
+]
+},
+"Chu vi đáy ba mươi hai, một nửa là mười sáu. Nhân chín được một trăm bốn mươi tư. Toàn phần thì cộng thêm đáy vuông.": {
+"f": "toan/a1fa427e93.mp3",
+"d": 6.14,
+"m": [
+[
+11,
+2.65
+],
+[
+19,
+4.79
+]
+]
+},
+"Nhưng đề hay giấu trung đoạn, chỉ cho chiều cao. Em nhìn tam giác vuông tô màu: một cạnh là chiều cao, một cạnh nằm dưới đáy.": {
+"f": "toan/6a13176479.mp3",
+"d": 7.28,
+"m": [
+[
+10,
+3.17
+]
+]
+},
+"Cạnh nằm dưới đáy đi từ tâm hình vuông ra tới cạnh, nên chỉ dài bằng nửa cạnh đáy. Cạnh đáy sáu thì đoạn ấy là ba.": {
+"f": "toan/99c9fb077b.mp3",
+"d": 6.15,
+"m": [
+[
+19,
+4.63
+]
+]
+},
+"Cao bốn, nửa cạnh đáy ba, vậy trung đoạn là năm. Xong rồi thì quay lại công thức quen thuộc.": {
+"f": "toan/2cfc3a28b9.mp3",
+"d": 5.09,
+"m": [
+[
+11,
+3.35
+]
+]
+},
+"Nắp đèn của Nam có cạnh đáy mười, trung đoạn sáu. Bốn mặt bên hết bao nhiêu giấy màu?": {
+"f": "toan/4c392e9100.mp3",
+"d": 5.0,
+"m": [
+[
+11,
+3.53
+]
+]
+},
+"Một trăm hai mươi, đèn Trung thu xong rồi! Nửa chu vi đáy là hai mươi, nhân sáu.": {
+"f": "toan/05528c4c37.mp3",
+"d": 4.55,
+"m": [
+[
+9,
+2.61
+]
+]
+},
+"Em lấy cả chu vi đáy rồi. Mặt bên là tam giác, chỉ bằng nửa hình chữ nhật thôi. Em chọn lại nhé.": {
+"f": "toan/c67e3b6f80.mp3",
+"d": 6.24,
+"m": [
+[
+7,
+1.85
+],
+[
+19,
+5.39
+]
+]
+},
+"Sáu mươi mới được hai mặt. Nắp đèn có mấy mặt bên? Em chọn lại nhé.": {
+"f": "toan/0b14311138.mp3",
+"d": 4.08,
+"m": [
+[
+6,
+1.71
+],
+[
+12,
+3.2
+]
+]
+},
+"Đề cho trung đoạn thì tính luôn. Đề cho chiều cao thì tìm tam giác vuông, nhớ dùng nửa cạnh đáy. Thắp đèn lên nào!": {
+"f": "toan/4d85d3a5d2.mp3",
+"d": 6.38,
+"m": [
+[
+7,
+1.88
+],
+[
+21,
+5.56
+]
+]
+},
+"Chào em, sắp chạm đỉnh núi rồi! Ở Ai Cập có kim tự tháp Kê ốp, xếp bằng đá từ hơn bốn nghìn năm trước. Nó to cỡ nào nhỉ?": {
+"f": "toan/c4a8829cd3.mp3",
+"d": 7.82,
+"m": [
+[
+7,
+1.15
+],
+[
+25,
+6.97
+]
+]
+},
+"Đáy của nó là hình vuông cạnh khoảng hai trăm ba mươi mét. Em đoán đáy ấy rộng bằng mấy sân bóng đá?": {
+"f": "toan/b314a1ae00.mp3",
+"d": 4.82,
+"m": [
+[
+13,
+2.94
+]
+]
+},
+"Còn hơn thế nhiều! Phải hơn bảy sân bóng mới phủ kín được.": {
+"f": "toan/8e007dedb1.mp3",
+"d": 2.98,
+"m": [
+[
+4,
+1.38
+]
+]
+},
+"Đúng thế đấy, hơn bảy sân bóng! Đứng dưới chân nó chắc chóng mặt.": {
+"f": "toan/f7188dbe85.mp3",
+"d": 3.71,
+"m": [
+[
+7,
+2.3
+]
+]
+},
+"Thể tích vẫn là một phần ba diện tích đáy nhân chiều cao. Đáy là hình vuông nên diện tích đáy bằng cạnh nhân cạnh.": {
+"f": "toan/b566563d88.mp3",
+"d": 5.84,
+"m": [
+[
+13,
+3.3
+]
+]
+},
+"Tập với khối nhỏ trước. Cạnh đáy sáu, chiều cao năm. Em nhẩm thử nào.": {
+"f": "toan/1e11b93cad.mp3",
+"d": 4.34,
+"m": [
+[
+5,
+1.72
+],
+[
+11,
+3.49
+]
+]
+},
+"Đáy ba mươi sáu. Nhân năm được một trăm tám mươi, chia ba còn sáu mươi xăng ti mét khối.": {
+"f": "toan/8fcac3bc2e.mp3",
+"d": 4.29,
+"m": [
+[
+4,
+1.33
+]
+]
+},
+"Giờ tới kim tự tháp. Nó cao khoảng một trăm bốn mươi bảy mét. Tính ra gần hai triệu sáu trăm nghìn mét khối đá!": {
+"f": "toan/b230fd5536.mp3",
+"d": 6.32,
+"m": [
+[
+5,
+1.72
+],
+[
+14,
+4.13
+]
+]
+},
+"Có khi đề cho trung đoạn mà giấu chiều cao. Cạnh đáy mười hai, trung đoạn mười. Em tìm chiều cao thế nào?": {
+"f": "toan/8f12b6a7cd.mp3",
+"d": 5.34,
+"m": [
+[
+10,
+2.17
+],
+[
+17,
+4.15
+]
+]
+},
+"Trung đoạn là cạnh huyền, nên lấy bình phương của nó trừ đi. Chiều cao là tám. Rồi mới tính thể tích.": {
+"f": "toan/cde3663309.mp3",
+"d": 5.33,
+"m": [
+[
+13,
+3.07
+],
+[
+17,
+4.46
+]
+]
+},
+"Nhắc lại chỗ dễ lẫn. Trung đoạn để tính diện tích xung quanh. Chiều cao để tính thể tích. Đừng đổi chỗ cho nhau nhé.": {
+"f": "toan/95ad3b4bcd.mp3",
+"d": 6.94,
+"m": [
+[
+5,
+1.52
+],
+[
+13,
+3.81
+],
+[
+19,
+5.66
+]
+]
+},
+"Khối ru bích hình chóp tứ giác đều có cạnh đáy ba, chiều cao bảy. Thể tích là bao nhiêu?": {
+"f": "toan/8561f2c163.mp3",
+"d": 4.63,
+"m": [
+[
+15,
+3.79
+]
+]
+},
+"Hai mươi mốt, khối này xếp xong rồi! Chín nhân bảy chia ba.": {
+"f": "toan/06674556cf.mp3",
+"d": 3.79,
+"m": [
+[
+8,
+2.76
+]
+]
+},
+"Đấy là khối hộp thẳng đứng. Khối nhọn thì còn thiếu một bước. Em chọn lại nhé.": {
+"f": "toan/e95f0f242b.mp3",
+"d": 4.34,
+"m": [
+[
+6,
+1.66
+],
+[
+13,
+3.41
+]
+]
+},
+"Đáy là hình vuông cạnh ba, vậy diện tích đáy là mấy? Em tính lại rồi chọn nhé.": {
+"f": "toan/c6d80a50ce.mp3",
+"d": 4.49,
+"m": [
+[
+12,
+3.33
+]
+]
+},
+"Từ con kiến bò quanh mép bàn, em đã đi tới tận kim tự tháp. Thầy phục em lắm! Làm nốt mấy câu này là chạm đỉnh.": {
+"f": "toan/49b328777b.mp3",
+"d": 6.99,
+"m": [
+[
+15,
+4.05
+],
+[
+19,
+5.47
+]
+]
+},
+"Đến lượt em. Vườn nuôi gà hình chữ nhật dài chín mét, rộng năm mét. Rào kín quanh vườn cần mấy mét lưới?": {
+"f": "toan/21383525b9.mp3",
+"d": 6.74,
+"m": [
+[
+3,
+1.29
+],
+[
+15,
+3.87
+]
+]
+},
+"Nhân hai đường chéo rồi chia hai, em làm gọn lắm! Đúng hai mươi bảy.": {
+"f": "toan/b99379c427.mp3",
+"d": 4.11,
+"m": [
+[
+11,
+3.27
+]
+]
+},
+"Đủ cả bước chia hai rồi, giỏi lắm! Ba mươi hai mét vuông.": {
+"f": "toan/522ab42e3b.mp3",
+"d": 3.09,
+"m": [
+[
+8,
+2.11
+]
+]
+},
+"Em sửa nhanh thật! Bán kính năm thì đường kính mười, nhân ra ba mươi mốt phẩy tư.": {
+"f": "toan/8114e46396.mp3",
+"d": 4.37,
+"m": [
+[
+4,
+1.21
+]
+]
+},
+"Em nhân bán kính với chính nó, không lẫn với chu vi. Giỏi lắm!": {
+"f": "toan/d757664b01.mp3",
+"d": 3.8,
+"m": [
+[
+12,
+3.18
+]
+]
+},
+"Còn đây là sân khấu: hình chữ nhật nối với nửa hình tròn. Cạnh nối dài bốn chính là đường kính, nên bán kính là hai.": {
+"f": "toan/474f8b231c.mp3",
+"d": 6.35,
+"m": [
+[
+13,
+3.06
+]
+]
+},
+"Em nhớ ra cái mái phải chia hai rồi nhé! Mười sáu với bốn là hai mươi.": {
+"f": "toan/12182f08be.mp3",
+"d": 3.77,
+"m": [
+[
+10,
+2.43
+]
+]
+},
+"Cả tấm: chín nhân sáu, năm mươi tư. Tranh dài bảy, rộng bốn, được hai mươi tám. Vậy khung còn hai mươi sáu đề xi mét vuông.": {
+"f": "toan/55a6079065.mp3",
+"d": 6.9,
+"m": [
+[
+8,
+2.19
+],
+[
+17,
+5.18
+]
+]
+},
+"Lấy cả tấm trừ đi cái lỗ, em làm đúng ý thầy rồi! Còn bảy mươi mốt phẩy bảy mươi tư.": {
+"f": "toan/c56d39bebc.mp3",
+"d": 5.08,
+"m": [
+[
+13,
+3.68
+]
+]
+},
+"Lần này em đi đủ một vòng quanh đáy rồi mới nhân. Sáu mươi là chuẩn!": {
+"f": "toan/988d9fb1ae.mp3",
+"d": 3.85,
+"m": [
+[
+12,
+3.07
+]
+]
+},
+"Dài nhân rộng nhân cao, em tính nhanh quá! Bốn mươi hai lít, tưới được cả vườn rau.": {
+"f": "toan/3bf27e65b3.mp3",
+"d": 4.56,
+"m": [
+[
+9,
+2.44
+]
+]
+},
+"Cộng ba cạnh đáy trước, thế là đúng đường! Mười tám nhân mười.": {
+"f": "toan/88ad96d335.mp3",
+"d": 3.42,
+"m": [
+[
+9,
+2.44
+]
+]
+},
+"Em tính đáy trước rồi mới nhân chiều dài, rất đúng bài! Mười hai mét khối.": {
+"f": "toan/0710d9f13b.mp3",
+"d": 4.1,
+"m": [
+[
+12,
+3.29
+]
+]
+},
+"Nói bằng tỉ số cũng vậy. Tỉ số hai cạnh là hai phần ba, thì tỉ số hai diện tích là hai phần ba bình phương, bằng bốn phần chín.": {
+"f": "toan/6aa1147106.mp3",
+"d": 7.25,
+"m": [
+[
+6,
+1.65
+]
+]
+},
+"Cả ngang lẫn dọc đều gấp bốn, em nhìn ra rồi đấy! Thành mười sáu lần.": {
+"f": "toan/0ce48e8207.mp3",
+"d": 3.74,
+"m": [
+[
+12,
+2.88
+]
+]
+},
+"Em không quên chia ba, thầy mừng quá! Đúng bốn mươi.": {
+"f": "toan/c33768c10c.mp3",
+"d": 2.7,
+"m": [
+[
+8,
+2.05
+]
+]
+},
+"Nửa chu vi đáy nhân trung đoạn, em nắm chắc rồi! Một trăm hai mươi.": {
+"f": "toan/827bd45c8a.mp3",
+"d": 3.67,
+"m": [
+[
+11,
+2.76
+]
+]
+},
+"Bình phương cạnh đáy, nhân cao, chia ba, em làm đủ cả! Hai mươi mốt đấy.": {
+"f": "toan/ae84e80f03.mp3",
+"d": 4.37,
+"m": [
+[
+12,
+3.68
 ]
 ]
 }

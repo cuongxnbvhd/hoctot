@@ -66,6 +66,23 @@
         { "id": "hh8", "lop": 8, "ten": "Tam giác đồng dạng", "file": "lop-8/hh8.json" },
         { "id": "hh9", "lop": 8, "ten": "Định lí Pythagore", "file": "lop-8/hh9.json" }
       ]
+    },
+    {
+      "id": "hinh-khoi",
+      "ten": "Chu vi, diện tích và hình khối",
+      "dich": "Đỉnh Hình khối lớp 8",
+      "thi": { "id": "thi-kh", "file": "thi/thi-kh.json" },
+      "chang": [
+        { "id": "kh1", "lop": 6, "ten": "Chu vi và diện tích", "file": "lop-6/kh1.json" },
+        { "id": "kh2", "lop": 6, "ten": "Bình hành, thoi, hình thang", "file": "lop-6/kh2.json" },
+        { "id": "kh3", "lop": 6, "ten": "Hình tròn", "file": "lop-6/kh3.json" },
+        { "id": "kh4", "lop": 6, "ten": "Hình ghép và hình khoét", "file": "lop-6/kh4.json" },
+        { "id": "kh5", "lop": 7, "ten": "Hộp chữ nhật, lập phương", "file": "lop-7/kh5.json" },
+        { "id": "kh6", "lop": 7, "ten": "Hình lăng trụ đứng", "file": "lop-7/kh6.json" },
+        { "id": "kh7", "lop": 8, "ten": "Diện tích và đồng dạng", "file": "lop-8/kh7.json" },
+        { "id": "kh8", "lop": 8, "ten": "Hình chóp tam giác đều", "file": "lop-8/kh8.json" },
+        { "id": "kh9", "lop": 8, "ten": "Hình chóp tứ giác đều", "file": "lop-8/kh9.json" }
+      ]
     }
   ]
 }

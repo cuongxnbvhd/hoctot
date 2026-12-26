@@ -1,0 +1,42 @@
+{
+  "id": "thi-kh",
+  "ten": "Bài thi Chu vi, diện tích và hình khối",
+  "de": [
+    { "tu": ["kh1"], "cau": [1, 1, 0] },
+    { "tu": ["kh2"], "cau": [1, 1, 0] },
+    { "tu": ["kh3"], "cau": [1, 1, 0] },
+    { "tu": ["kh4"], "cau": [0, 1, 0] },
+    { "tu": ["kh5"], "cau": [1, 1, 0] },
+    { "tu": ["kh6"], "cau": [1, 1, 0] },
+    { "tu": ["kh7"], "cau": [0, 1, 0] },
+    { "tu": ["kh8"], "cau": [1, 1, 1] },
+    { "tu": ["kh9"], "cau": [0, 2, 1] },
+    { "tu": ["thi-kh"], "cau": [0, 0, 2] }
+  ],
+  "y": [
+    {
+      "id": "a",
+      "ten": "Tổng hợp chu vi và diện tích",
+      "ghi_nho": ["Muốn tính diện tích thì tìm đủ các đoạn vuông góc với nhau trước.", "Biết chu vi hay diện tích thì đi ngược để tìm cạnh."],
+      "cau": [
+        { "id": "a1", "dang": "dien", "muc": 3, "tham": { "n": "1..3", "m": "2..5", "s": "0|1", "a": "s*(m*m-n*n)+(1-s)*2*m*n", "b": "(1-s)*(m*m-n*n)+s*2*m*n", "c": "m*m+n*n" }, "voi": ["m > n", "c <= 20", "a < 3*b", "b < 3*a"], "de": "Mảnh đất hình chữ nhật có một cạnh dài {a} m, đường chéo dài {c} m. Tính diện tích mảnh đất.", "pt": "x = {a}*{b}", "dap": "{a*b}", "don_vi": "m²", "goi_y": ["Đường chéo chia hình chữ nhật thành hai tam giác vuông.", "Tìm cạnh còn lại bằng định lí Pythagore."], "giai": ["${c}^2 - {a}^2 = {b*b} = {b}^2$ nên cạnh kia dài {b} m.", "Diện tích: ${a} * {b} = {a*b}$ (m²)"] },
+        { "id": "a2", "dang": "dien", "muc": 3, "tham": { "k": "2..9", "p": "20|30|50" }, "de": "Mảnh vườn hình vuông có hàng rào quanh vườn dài {8*k} m. Trồng rau hết {p} nghìn đồng mỗi mét vuông. Trồng kín vườn hết bao nhiêu nghìn đồng?", "pt": "x = ({8*k}:4)*({8*k}:4)*{p}", "dap": "{4*k*k*p}", "don_vi": "nghìn đồng", "goi_y": ["Hàng rào quanh vườn là chu vi hay diện tích?", "Từ chu vi tìm cạnh, rồi tính diện tích."], "giai": ["Cạnh: ${8*k} : 4 = {2*k}$ (m)", "Diện tích: ${2*k} * {2*k} = {4*k*k}$ (m²)", "Tiền trồng: ${4*k*k} * {p} = {4*k*k*p}$ (nghìn đồng)"] },
+        { "id": "a3", "dang": "dien", "muc": 3, "tham": { "n": "1..3", "m": "2..5", "s": "0|1", "a": "s*(m*m-n*n)+(1-s)*2*m*n", "b": "(1-s)*(m*m-n*n)+s*2*m*n", "c": "m*m+n*n", "t": "4..12" }, "voi": ["m > n", "c <= 20", "a < 3*b", "b < 3*a", "t != b"], "de": "Mảnh vườn hình thang vuông $ABCD$, vuông góc tại $A$ và $D$, có $~AB = {t}$ m, $~CD = {a+t}$ m, $~BC = {c}$ m. Tính diện tích.", "hinh": { "loai": "phang", "diem": { "D": "0 0", "C": "{a+t} 0", "B": "{t} {b}", "A": "0 {b}", "H": "{t} 0" }, "doan": "ABCDA", "cam": "BH", "vuong": "ADC BHC", "do": { "AB": "{t} m", "BC": "{c} m" }, "cao": 140 }, "pt": "x = ({t}+{a+t})*{b}:2", "dap": "{,(a+2*t)*b/2}", "don_vi": "m²", "goi_y": ["Kẻ $BH$ vuông góc với $CD$. $HC$ dài bao nhiêu?", "Tam giác $BHC$ vuông tại $H$, tìm được chiều cao $BH$."], "giai": ["$~HC = {a+t} - {t} = {a}$ (m)", "$~BH^2 = {c}^2 - {a}^2 = {b*b} = {b}^2$ nên $~BH = {b}$ (m)", "$~S = (({t} + {a+t}) * {b})/2 = {,(a+2*t)*b/2}$ (m²)"] },
+        { "id": "a4", "dang": "dien", "muc": 3, "tham": { "k": "2..12" }, "voi": ["k != 3"], "de": "Một hình vuông có chu vi {8*k} cm. Hình tròn nằm khít bên trong hình vuông ấy có diện tích bao nhiêu?", "hinh": { "loai": "phang", "diem": { "d": "0 0", "c": "6 0", "b": "6 6", "a": "0 6", "O": "3 3", "m": "6 3" }, "chu": { "O": " " }, "tron": "Om", "phac": true, "doan": "abcda", "cao": 140 }, "pt": "x = ({8*k}:4:2)*({8*k}:4:2)*3,14", "dap": "{,k*k*314/100}", "don_vi": "cm²", "goi_y": ["Tìm cạnh hình vuông trước.", "Hình tròn nằm khít thì đường kính bằng cạnh hình vuông."], "giai": ["Cạnh hình vuông: ${8*k} : 4 = {2*k}$ (cm)", "Bán kính: ${2*k} : 2 = {k}$ (cm)", "Diện tích: ${k} * {k} * 3,14 = {,k*k*314/100}$ (cm²)"] },
+        { "id": "a5", "dang": "dien", "muc": 3, "tham": { "d": "2..9", "h": "2..7", "k": "2|3|4" }, "voi": ["d*h*k*k <= 600"], "de": "Hình bình hành $ABCD$ có đáy $~DC = {2*d}$ cm, chiều cao {h} cm. Hình bình hành to đồng dạng với nó, cạnh nào cũng gấp {k} lần. Tính diện tích hình to.", "pt": "x = {2*d}*{h}*{k}*{k}", "dap": "{2*d*h*k*k}", "don_vi": "cm²", "goi_y": ["Tính diện tích hình nhỏ trước.", "Cạnh gấp {k} lần thì diện tích gấp mấy lần?"], "giai": ["Hình nhỏ: ${2*d} * {h} = {2*d*h}$ (cm²)", "Diện tích gấp ${k}^2 = {k*k}$ lần: ${2*d*h} * {k*k} = {2*d*h*k*k}$ (cm²)"] }
+      ]
+    },
+    {
+      "id": "b",
+      "ten": "Tổng hợp hình khối",
+      "ghi_nho": ["Khối thẳng thì nhân đáy với chiều cao, khối nhọn thì chia ba.", "Đem khối này đổ sang khối kia thì thể tích không đổi."],
+      "cau": [
+        { "id": "b1", "dang": "dien", "muc": 3, "tham": { "a": "2..9", "h": "3..12" }, "de": "Cái hộp hình hộp chữ nhật có đáy là hình vuông, chu vi đáy {4*a} cm, diện tích xung quanh {4*a*h} cm². Tính thể tích hộp.", "pt": "x = ({4*a}:4)*({4*a}:4)*({4*a*h}:{4*a})", "dap": "{a*a*h}", "don_vi": "cm³", "goi_y": ["Từ chu vi đáy tìm cạnh đáy.", "Diện tích xung quanh bằng chu vi đáy nhân chiều cao. Vậy chiều cao là bao nhiêu?"], "giai": ["Cạnh đáy: ${4*a} : 4 = {a}$ (cm)", "Chiều cao: ${4*a*h} : {4*a} = {h}$ (cm)", "$~V = {a} * {a} * {h} = {a*a*h}$ (cm³)"] },
+        { "id": "b2", "dang": "dien", "muc": 3, "tham": { "n": "1..3", "m": "2..5", "s": "0|1", "a": "s*(m*m-n*n)+(1-s)*2*m*n", "b": "(1-s)*(m*m-n*n)+s*2*m*n", "c": "m*m+n*n", "l": "10|20|30" }, "voi": ["m > n", "c <= 20", "a < 3*b", "b < 3*a", "c != 5"], "de": "Lăng trụ đứng dài {l} cm có đáy là tam giác vuông. Tam giác ấy có cạnh huyền {c} cm, một cạnh góc vuông {a} cm. Tính thể tích.", "pt": "x = {a}*{b}:2*{l}", "dap": "{a*b*l/2}", "don_vi": "cm³", "goi_y": ["Tìm cạnh góc vuông còn lại của đáy.", "Tính diện tích đáy, rồi nhân với chiều dài khối."], "giai": ["${c}^2 - {a}^2 = {b*b} = {b}^2$ nên cạnh kia dài {b} cm.", "Đáy: ${a} * {b} : 2 = {,a*b/2}$ (cm²)", "$~V = {,a*b/2} * {l} = {a*b*l/2}$ (cm³)"] },
+        { "id": "b3", "dang": "dien", "muc": 3, "tham": { "a": "2..6", "t": "1..4", "p": "2..5" }, "voi": ["a*t != 6"], "de": "Đúc một khối nhựa hình chóp tứ giác đều có cạnh đáy {a} cm, chiều cao {3*t} cm. Nung chảy {p} khối như thế rồi đúc lại thành một hình hộp có đáy vuông cạnh {a} cm. Hình hộp cao bao nhiêu?", "pt": "x = {p}*({a}*{a}*{3*t}:3):({a}*{a})", "dap": "{p*t}", "don_vi": "cm", "goi_y": ["Tính thể tích một khối chóp trước.", "Đúc lại thì thể tích không đổi. Có thể tích và đáy rồi, tìm chiều cao."], "giai": ["Một khối chóp: $1/3 * {a}^2 * {3*t} = {a*a*t}$ (cm³)", "{p} khối: ${p} * {a*a*t} = {p*a*a*t}$ (cm³)", "Chiều cao hộp: ${p*a*a*t} : {a*a} = {p*t}$ (cm)"] },
+        { "id": "b4", "dang": "dien", "muc": 3, "tham": { "n": "1..3", "m": "2..5", "s": "0|1", "a": "s*(m*m-n*n)+(1-s)*2*m*n", "b": "(1-s)*(m*m-n*n)+s*2*m*n", "c": "m*m+n*n" }, "voi": ["m > n", "c <= 20", "a < 3*b", "b < 3*a", "c != 5"], "de": "Hình chóp tứ giác đều có cạnh đáy {2*a} cm, chiều cao {b} cm. Tính diện tích **toàn phần**.", "pt": "x = {2*a}*4:2*{c}+{2*a}*{2*a}", "dap": "{4*a*c+4*a*a}", "don_vi": "cm²", "goi_y": ["Tìm trung đoạn trước, dùng nửa cạnh đáy.", "Toàn phần gồm bốn mặt bên và một đáy vuông."], "giai": ["${b}^2 + {a}^2 = {c*c} = {c}^2$ nên trung đoạn là {c} cm.", "Xung quanh: ${4*a} * {c} = {4*a*c}$ (cm²), đáy: ${2*a} * {2*a} = {4*a*a}$ (cm²)", "Toàn phần: ${4*a*c} + {4*a*a} = {4*a*c+4*a*a}$ (cm²)"] },
+        { "id": "b5", "dang": "dien", "muc": 3, "tham": { "a": "3..8", "b": "2..5", "h": "2..4", "r": "1|2" }, "voi": ["a > b", "b >= 2*r"], "de": "Khối gỗ hình hộp chữ nhật có đáy dài {10*a} cm, rộng {10*b} cm, cao {10*h} cm. Người ta khoét xuyên từ trên xuống một lỗ có đáy hình vuông cạnh {10*r} cm. Tính thể tích phần gỗ còn lại.", "pt": "x = ({10*a}*{10*b}-{10*r}*{10*r})*{10*h}", "dap": "{1000*(a*b-r*r)*h}", "don_vi": "cm³", "goi_y": ["Mặt trên là hình chữ nhật khoét một ô vuông. Tính diện tích ấy.", "Khối vẫn thẳng từ trên xuống, nên nhân với chiều cao."], "giai": ["Đáy còn lại: ${10*a} * {10*b} - {10*r} * {10*r} = {100*(a*b-r*r)}$ (cm²)", "$~V = {100*(a*b-r*r)} * {10*h} = {1000*(a*b-r*r)*h}$ (cm³)"] }
+      ]
+    }
+  ]
+}

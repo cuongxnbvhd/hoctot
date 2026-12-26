@@ -8,14 +8,14 @@ Cập nhật 26/12/2026. Thứ tự các mạch đã được chủ dự án đ�
 | 2 | Số nguyên đến Phương trình bậc nhất | **Xong**, đang chạy trên iPad |
 | 3 | Tỉ lệ đến Hàm số bậc nhất | **Xong**, đã đẩy lên 26/12/2026 |
 | 4 | Hình học: Góc đến Tam giác đồng dạng | **Xong**, đã đẩy lên 26/12/2026 |
-| 5 | Chu vi, diện tích và hình khối | **Làm tiếp theo**, anh chốt 26/12/2026 |
-| 6 | Thống kê và xác suất | Chưa làm |
+| 5 | Chu vi, diện tích và hình khối | **Xong** trên máy 26/12/2026, chờ anh cho đẩy lên |
+| 6 | Thống kê và xác suất | **Làm tiếp theo** |
 | 7 | Lớp 9 từng bài, rồi luyện đề | Chưa làm |
 | Sau Toán | Văn (giọng Đoan Trang, xưng cô), Tiếng Anh | Chưa làm |
 
 ## Đã xong
 
-Cả bốn mạch: máy đã soát, từng câu đã được tự làm lại bằng tay. **Chưa có thầy cô nào đọc duyệt, phát âm mới được nghe thử một bài.** Chuyện mở bài ghi trong ngoặc là đã dùng, mạch sau chọn chuyện khác.
+Cả năm mạch: máy đã soát, từng câu đã được tự làm lại bằng tay. **Chưa có thầy cô nào đọc duyệt, phát âm mới được nghe thử một bài.** Chuyện mở bài ghi trong ngoặc là đã dùng, mạch sau chọn chuyện khác.
 
 ### Mạch 1. Phân số đến Phân thức (mã `phan-so`)
 
@@ -90,20 +90,27 @@ Chứng minh được dạy ở hh3 ý c, rồi tập bằng câu `sap-xep`, `gh
 
 Bài thi `thi-hh`: trọng tâm là hh6 đến hh9. 10 câu tổng hợp riêng, đều là bài hình, chưa dùng chuyện nào.
 
+### Mạch 5. Chu vi, diện tích và hình khối (mã `hinh-khoi`)
+
+9 chặng, 20 ý, 239 nhịp giảng, 160 câu hỏi, khoảng 31 phút tiếng. Dự kiến 5, 6 chặng, khi làm tách thành 9 cho mỗi bài ngắn lại. Mỗi công thức đều được cắt ghép hoặc rót nước ra cho em thấy vì sao, rồi mới dùng.
+
+| Chặng | Sách | Các ý (và chuyện mở bài) |
+|---|---|---|
+| kh1 Chu vi và diện tích | Toán 6, Bài 18 đến 20 | Chu vi (kiến bò quanh bàn); Diện tích, đổi đơn vị (lát nền phòng); Diện tích tam giác (bánh mì cắt chéo) |
+| kh2 Bình hành, thoi, hình thang | Toán 6, Bài 20 | Bình hành (chồng vở xô nghiêng); Hình thoi (áo len quả trám); Hình thang (bàn học ghép đôi) |
+| kh3 Hình tròn | nhắc lại lớp 5 | Chu vi (vệt sơn trên lốp xe đạp); Diện tích (một pít da to hay hai cái nhỏ) |
+| kh4 Hình ghép và hình khoét | Toán 6, Bài 20 | Cắt ra rồi cộng (phòng khách hình chiếc ủng); Khoét ra thì trừ (sơn khung tranh) |
+| kh5 Hộp chữ nhật, lập phương | Toán 7, Bài 36 | Xung quanh, toàn phần (bọc hộp quà); Thể tích, lít (bể cá) |
+| kh6 Hình lăng trụ đứng | Toán 7, Bài 37 | Các mặt, diện tích xung quanh (tờ lịch để bàn); Thể tích (cắt chéo miếng đậu phụ) |
+| kh7 Diện tích và đồng dạng | nối từ mạch 4 | Tìm chiều cao nhờ Pythagore (may lá cờ); Cạnh gấp k thì diện tích gấp k² (biển quán trà sữa) |
+| kh8 Hình chóp tam giác đều | Toán 8, Bài 38 | Trung đoạn, xung quanh (bánh giò); Thể tích (hai cái cốc nhựa đổ nước) |
+| kh9 Hình chóp tứ giác đều | Toán 8, Bài 39 | Xung quanh (nắp đèn Trung thu); Thể tích (kim tự tháp Kê ốp) |
+
+Pi luôn lấy 3,14. Bộ số Pythagore chỉ dùng cạnh huyền tới 26, vì em tính tay.
+
+Bài thi `thi-kh`: 20 câu, rải đều cả núi, nặng hơn ở kh8 và kh9. 10 câu tổng hợp riêng.
+
 `kiem-tra.js` còn nhắc 9 chỗ chưa theo chuẩn ở hai mạch đầu (số nhịp, vài câu khen giống nhau, hai câu ít đề). Bài đã phát hành và anh đã xem, không phải sửa; mạch mới thì phải hết nhắc.
-
-## Mạch 5. Chu vi, diện tích và hình khối
-
-Phải xong trước lớp 9, vì lớp 9 có hình quạt tròn, hình trụ, hình nón, hình cầu. Dự kiến 5, 6 chặng, tra sách rồi chốt:
-
-1. Chu vi, diện tích hình vuông, chữ nhật, tam giác (Toán 6, Bài 18 đến 20)
-2. Diện tích hình bình hành, hình thang, hình thoi (Toán 6, Bài 20)
-3. Hình tròn (nhắc lại từ tiểu học) và hình ghép từ nhiều hình
-4. Tỉ số chu vi, tỉ số diện tích của hai tam giác đồng dạng; tính đường cao bằng Pythagore rồi ra diện tích (nối từ mạch 4)
-5. Hình hộp chữ nhật, hình lập phương, lăng trụ đứng (Toán 7, Bài 36 và 37)
-6. Hình chóp tam giác đều, tứ giác đều (Toán 8, Bài 38 và 39)
-
-Việc nền: hình tròn, tô miền diện tích, vẽ hình khối có nét khuất.
 
 ## Mạch 6. Thống kê và xác suất
 
@@ -119,6 +126,7 @@ Khác lớp 6 đến 8: đi kỹ từng bài, có đề thi thử, có đồng h
 
 - Nhờ anh nghe thử cách đọc "không phẩy hai x", "không phẩy tám x" ở pt8 ý b; tên số "b", "f của x", "điểm C", "điểm D" ở hs6 và hs7.
 - Nhờ anh nghe thử ở mạch 4: tên điểm và tên đoạn đọc từng chữ như "A B", "M N", "H", "G", "O" (hh1 ý a và b, hh4 ý b, hh5 ý b, hh9 ý c); "Ta lét" ở hh7 ý a, "Pi ta go" ở hh9 ý a, "chữ Dét" ở hh2 ý b.
+- Nhờ anh nghe thử ở mạch 5: "xăng ti mét vuông", "đề xi mét khối" (kh1 ý b, kh5 ý b), "ba phẩy mười bốn" (kh3), "Kê ốp" ở kh9 ý b, tên đoạn "S O", "S M" ở kh8 và kh9.
 - Mỗi mạch thêm chừng 10 MB tiếng, nhiều mạch thì lần tải đầu sẽ nặng. Có thể chỉ tải mạch đang học và mạch kế tiếp, đổi lại mở mạch chưa tải lúc mất mạng thì không có tiếng. Mới là đề xuất, làm thì phải hỏi anh.
 
 ## Còn thiếu, chưa xếp vào mạch nào

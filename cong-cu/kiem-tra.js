@@ -14,7 +14,7 @@ import { readFileSync, existsSync } from 'node:fs';
 import { dirname, join } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { bang, cacBien, doc, luonBang, ps, raChuoi, raThapPhan, tinh, veCongThuc } from '../app/cong-thuc.js';
-import { cacDiem, cacDoan, cheo, dai, gocDo, tru as hieu2, vo } from '../app/hinh-phang.js';
+import { cacDiem, cacDoan, cacNet, dai, gocDo, lech, tru as hieu2 } from '../app/hinh-phang.js';
 import { cacBan, taoCau, noiDung, congThucTrong, loiCua } from '../app/tao-cau.js';
 
 const goc = join(dirname(fileURLToPath(import.meta.url)), '..');
@@ -26,7 +26,7 @@ const TINH_DUOC = new RegExp(DE_TINH.source + '|\\$~[^$]*\\?[^$]*\\$');      // 
 const TIM_X = /[Tt]ìm \$x\$|[Gg]iải phương trình|nghiệm của phương trình/;      // đề hỏi nghiệm của phương trình ghi trong đề
 const TAI = /(?:khi|tại) \$~([a-z]) = ([^$=]+)\$/;                              // "... khi $~x = -2$": thay số vào rồi tính
 const HINH = ['thanh', 'truc', 'bang', 'toado', 'phang'];
-const PHANG = ['loai', 'diem', 'doan', 'dut', 'cam', 'xanh', 'duong', 'to', 'bang', 'goc', 'vuong', 'song', 'do', 'chu', 'ben', 'cham', 'xoay', 'cao', 'phac'];
+const PHANG = ['loai', 'diem', 'doan', 'dut', 'cam', 'xanh', 'duong', 'to', 'tron', 'cung', 'luoi', 'bang', 'goc', 'vuong', 'song', 'do', 'chu', 'ben', 'cham', 'xoay', 'cao', 'phac'];
 const DINH_NGHIA = /\$~?(?:y|(?:y = )?f\(x\)) = ([^$=]*x[^$=]*)\$/g;               // $~y = 2x - 1$, $~f(x) = 2x - 1$, $~y = f(x) = 2x - 1$
 const DIEM = /\(([^();$]+);([^();$]+)\)/;                                        // toạ độ (1; 2)
 // Các trường được dùng ở mỗi chỗ; gõ sai tên trường thì app lặng lẽ bỏ qua, nên phải bắt ở đây
@@ -126,11 +126,13 @@ export function soat() {
     try {
       const P = cacDiem(h.diem), d = (s) => dai(hieu2(P[s[1]], P[s[0]])), v = (s) => hieu2(P[s[1]], P[s[0]]), hoi = {}, tach = (s) => (s || '').split(/\s+/).filter(Boolean), so = (t) => { const m = /^(\d+(?:,\d+)?)\s*(?:°|cm|m|km|dm|mm)?$/.exec(t); return m && Number(m[1].replace(',', '.')); };
       ['doan', 'dut', 'cam', 'xanh', 'duong'].forEach((k) => cacDoan(h[k]).forEach((s) => { if (d(s) < 1e-6) loi.add(`${noi}: đoạn ${s} dài bằng 0`); }));
-      [...(h.to || []).join(''), ...(h.cham || ''), ...Object.keys(h.chu || {}), ...Object.keys(h.ben || {})].forEach((t) => { if (!P[t]) loi.add(`${noi}: hình không có điểm ${t}`); });
+      const cong = [...(h.tron || '').split(/\s+/).filter(Boolean).map((s) => `(${s})`), h.cung || ''].flatMap((s) => cacNet(s)).concat((h.to || []).flatMap((s) => cacNet(s, true))).flat();
+      cong.forEach(([a, b, t]) => { const o = t.slice(-1); [a, b, ...o].forEach((x) => { if (!P[x]) throw new Error(`hình: chưa có điểm ${x}`); }); if (o && Math.abs(d(o + a) / d(o + b) - 1) > 0.004) loi.add(`${noi}: cung ${a}${b} mà ${a}, ${b} không cách đều tâm ${o}`); });
+      [...(h.cham || ''), ...Object.keys(h.chu || {}), ...Object.keys(h.ben || {})].forEach((t) => { if (!P[t]) loi.add(`${noi}: hình không có điểm ${t}`); });
       if (h.phac) return {};
       (h.bang || '').split('|').forEach((n) => { const ds = tach(n); ds.forEach((s) => { if (Math.abs(d(s) / d(ds[0]) - 1) > 0.004) loi.add(`${noi}: trên hình ${s} không bằng ${ds[0]}`); }); });
       tach(h.vuong).forEach((g) => { if (Math.abs(gocDo(P, g) - 90) > 0.3) loi.add(`${noi}: góc ${g} trên hình là ${gocDo(P, g).toFixed(1)}, không vuông`); });
-      tach(h.song).forEach((s, i, ds) => { if (Math.abs(cheo(v(s), v(ds[0]))) > 0.004 * d(s) * d(ds[0])) loi.add(`${noi}: trên hình ${s} không song song với ${ds[0]}`); });
+      tach(h.song).forEach((s, i, ds) => { if (lech(v(s), v(ds[0])) > 0.004 * d(s) * d(ds[0])) loi.add(`${noi}: trên hình ${s} không song song với ${ds[0]}`); });
       const nhom = {};
       (h.goc || []).forEach(([g, t = '', n]) => { const a = gocDo(P, g), x = so(t); if (x !== null && Math.abs(a - x) > 0.6) loi.add(`${noi}: góc ${g} ghi ${t} mà trên hình là ${a.toFixed(1)}°`); if (/^[?x]°?$/.test(t)) hoi.g = a; if (n) { if (nhom[n] !== undefined && Math.abs(nhom[n] - a) > 0.6) loi.add(`${noi}: hai góc cùng ký hiệu mà không bằng nhau (${g})`); nhom[n] = a; } });
       let ti = 0;

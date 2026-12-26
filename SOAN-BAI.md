@@ -108,7 +108,7 @@ Cách viết:
 | `"hinh": {"loai": "truc", "tu": -4, "den": 4, "chia": 1, "diem": [{"x": "-3", "nhan": "$-3$"}]}` | trục số từ −4 đến 4; `chia` là số vạch trong một đơn vị; `nhan` chỉ một, hai từ |
 | `"hinh": {"loai": "bang", "hang": [["$x$", "1", "2"], ["$y$", "3", "?"]], "luat": "3x"}` | bảng giá trị; ô đầu mỗi hàng là tên. `luat` để máy soát từng cột |
 | `"hinh": {"loai": "toado", "x": [-3, 4], "y": [-2, 4], "diem": [...], "duong": [...]}` | mặt phẳng toạ độ, xem dưới bảng này |
-| `"hinh": {"loai": "phang", "diem": {...}, "doan": "ABCA"}` | hình phẳng: điểm, đoạn, góc, tam giác, tứ giác, xem dưới bảng này |
+| `"hinh": {"loai": "phang", "diem": {...}, "doan": "ABCA"}` | hình phẳng và hình khối: điểm, đoạn, góc, đa giác, hình tròn, hình hộp, hình chóp, xem dưới bảng này |
 | `"cho": 4` | nói xong thì im lặng 4 giây cho em nghĩ (thường 3 đến 6), có nút "Em nghĩ xong rồi" |
 | `"dang": "mung"` | dáng chú sao la: `chao`, `noi`, `nghi`, `mung`, `dong-vien`, `leo` |
 
@@ -130,6 +130,10 @@ Một nhịp có nhiều thứ thì bảng luôn xếp hình ở trên, rồi ha
 - Vị trí một điểm: `"2 3"` là toạ độ; `"B 50 4"` là từ B đi 4 đơn vị theo hướng 50°; `"B 50 C 60"` là đỉnh tam giác dựng trên BC, góc tại B rồi góc tại C (số âm thì ở phía dưới); `"BC 1/2"` chia đoạn BC; `"A _ BC"` là chân đường vuông góc kẻ từ A; `"AB x CD"` là giao điểm; `"A + BC"` là đi từ A theo đoạn BC, dùng cho đỉnh thứ tư của hình bình hành. Khai điểm nào trước thì điểm sau dùng được.
 - Tên điểm một chữ: chữ hoa có ghi tên trên hình, chữ thường là điểm phụ, không ghi tên. Số thập phân dùng dấu phẩy.
 - Nét: `doan` nét thường, `dut` nét đứt, `cam`, `xanh` nét màu, `duong` kéo dài thành đường thẳng. `"ABCA AM"` là vẽ liền A, B, C, A rồi vẽ AM. `to` là danh sách miền tô màu.
+- Đường cong: `"tron": "OA"` là đường tròn tâm O qua A (nhiều vòng thì cách nhau dấu cách); `"cung": "A(O)B"` là cung tâm O từ A tới B ngược chiều kim đồng hồ, `"A(-O)B"` thì xuôi chiều. Trong `to` cũng viết cung được: `"AB(O)"` là nửa hình tròn. Hai mảnh cách nhau bằng dấu cách thì mảnh sau **khoét** khỏi mảnh trước: `"ABCD (OM)"` là hình chữ nhật khoét hình tròn.
+- Lưới ô vuông: `"luoi": "5 3"` là 5 cột, 3 hàng, cạnh ô bằng 1, góc dưới bên trái ở `0 0`.
+- **Hình khối**: viết mọi điểm bằng ba số `"4 0 3"`, là sang phải 4, vào sâu 0, lên cao 3. App tự vẽ chếch, máy vẫn đo được độ dài thật. Nét khuất phải tự đưa vào `dut`; đường cao của khối thì để điểm có tên. Đừng trộn điểm hai số với điểm ba số trong một hình.
+- Chữ ghi số đo tự tránh nét, tên điểm và mép đường tròn, nhưng hình nhỏ quá thì vẫn chật: chụp ảnh ra xem.
 - Dấu: `bang` đánh vạch bằng nhau, mỗi nhóm cách nhau bằng `|`; `vuong` là các góc vuông `"AHB CDE"`; `song` là các đường phải song song (chỉ để máy soát, một nhóm); `cham` là các điểm chấm tròn; `do` ghi số đo đoạn.
 - Góc: `[tên góc, chữ ghi, số cung]`. Cùng số cung nghĩa là bằng nhau, nên góc khác nhau phải khác số cung.
 - `chu` đổi chữ ghi ở một điểm, `ben` đổi phía đặt tên điểm, `xoay` xoay cả hình, `cao` là chiều cao hình, `"phac": true` là hình phác, tắt phần đo.
@@ -250,7 +254,7 @@ Máy tự soát mọi đẳng thức và phép so sánh, các đáp án của c�
 | Bài lời văn có thêm `"pt": "2x + 4*(36-x) = 100"` (không có `$`, `~`); đề hỏi thứ khác x thì thêm `"hoi": "36-x"`. Bài lời văn không cần phương trình cũng dùng được: `"pt": "x = ucln({a};{b})"` | giải `pt` rồi so |
 | Đề có hàm số `$~y = 2x - 1$` hay `$~f(x) = ...$`, hoặc câu có trường `"ham": "2x - 1"` | thử `f(3)`, `Khi $~x = 3$`, `Cho $~x = 0$ thì $~y = -1$`, điểm thuộc đồ thị vào hàm số ấy; so với đường vẽ trong hình |
 | Câu `chon` có đáp án là hàm số, thêm `"qua": ["(1; 4)", "(2; 7)"]` | đáp án đúng phải đi qua đủ các điểm, đáp án nhiễu thì không |
-| Hình `phang` | đo lại góc, đoạn, dấu bằng nhau, vuông góc, song song đã ghi; câu `dien` có `?` trên hình thì đo chỗ ấy rồi so với đáp số |
+| Hình `phang` | đo lại góc, đoạn (cả hình khối), hai đầu cung có cách đều tâm, dấu bằng nhau, vuông góc, song song đã ghi; câu `dien` có `?` trên hình thì đo chỗ ấy rồi so với đáp số |
 | `sap-xep`, `tim-loi` gồm các dòng phương trình | dòng đúng phải cùng nghiệm, dòng sai phải khác nghiệm |
 | Đáp án đúng của câu `chon` là một phương trình, có `"nghiem": "3"` | so nghiệm |
 

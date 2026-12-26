@@ -56,7 +56,7 @@ function oDau(ma) {
 function lamCau(khuon) {
   if (!khuon.tham) return khuon;
   const { tham, voi = [], ...con } = khuon;
-  for (let lan = 0; lan < 500; lan++) {
+  for (let lan = 0; lan < 2000; lan++) {
     const bien = {};
     for (const [ten, k] of Object.entries(tham)) bien[ten] = giaTri(k, bien);
     if (!voi.every((d) => dungKhong(d, bien))) continue;

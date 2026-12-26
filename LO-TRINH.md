@@ -7,7 +7,7 @@ Tên và số bài lấy theo mục lục sách Kết nối tri thức với cu�
 | Mạch | Nội dung | Tình trạng |
 |---|---|---|
 | 1 | Phân số đến Phân thức | **Xong**, đang chạy trên iPad |
-| 2 | Số nguyên đến Phương trình bậc nhất | **Xong**, chờ chủ dự án xem rồi mới đẩy lên mạng |
+| 2 | Số nguyên đến Phương trình bậc nhất | **Xong**, đã đẩy lên mạng 26/12/2026 |
 | 3 | Tỉ lệ đến Hàm số bậc nhất | **Làm tiếp theo** |
 | 4 | Hình học: từ góc đến tam giác đồng dạng | Chưa làm, cần vẽ thêm loại hình |
 | 5 | Thống kê và xác suất | Chưa làm, cần vẽ biểu đồ |

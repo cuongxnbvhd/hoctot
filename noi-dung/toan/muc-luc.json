@@ -56,7 +56,7 @@
       "dich": "Đỉnh Tam giác lớp 8",
       "thi": { "id": "thi-hh", "file": "thi/thi-hh.json" },
       "chang": [
-        { "id": "hh1", "lop": 6, "ten": "Đoạn thẳng và góc", "file": "lop-6/hh1.json" },
+        { "id": "hh1", "lop": 6, "ten": "Điểm, đoạn thẳng và góc", "file": "lop-6/hh1.json" },
         { "id": "hh2", "lop": 7, "ten": "Góc và đường song song", "file": "lop-7/hh2.json" },
         { "id": "hh3", "lop": 7, "ten": "Tam giác bằng nhau", "file": "lop-7/hh3.json" },
         { "id": "hh4", "lop": 7, "ten": "Tam giác cân", "file": "lop-7/hh4.json" },

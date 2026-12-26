@@ -34,7 +34,7 @@ Mỗi điều chỉ ghi ở một file. Sửa hay thêm điều gì thì tìm ch
 Phiên sau cứ theo, không hỏi lại, không tự đổi. Anh chốt thêm điều gì thì ghi tiếp vào đây, kèm ngày.
 
 **Cách làm**
-- Thứ tự các mạch như bảng trong LO-TRINH.md (25/12/2026).
+- Thứ tự các mạch như bảng trong LO-TRINH.md (25/12/2026). Chèn "Chu vi, diện tích và hình khối" thành mạch 5, trước Thống kê (26/12/2026).
 - Đổi bố cục màn hình thì vẽ cho anh xem trước, anh duyệt mới sửa app (26/12/2026).
 - Xong việc thì dọn mã thừa, lưu thành một commit riêng, không làm đổi giao diện hay cách chạy (26/12/2026).
 

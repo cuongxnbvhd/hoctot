@@ -8,8 +8,9 @@ Cập nhật 26/12/2026. Thứ tự các mạch đã được chủ dự án đ�
 | 2 | Số nguyên đến Phương trình bậc nhất | **Xong**, đang chạy trên iPad |
 | 3 | Tỉ lệ đến Hàm số bậc nhất | **Xong**, đã đẩy lên 26/12/2026 |
 | 4 | Hình học: Góc đến Tam giác đồng dạng | **Xong**, lưu trên máy 26/12/2026, chưa đẩy lên |
-| 5 | Thống kê và xác suất | **Làm tiếp theo** |
-| 6 | Lớp 9 từng bài, rồi luyện đề | Chưa làm |
+| 5 | Chu vi, diện tích và hình khối | **Làm tiếp theo**, anh chốt 26/12/2026 |
+| 6 | Thống kê và xác suất | Chưa làm |
+| 7 | Lớp 9 từng bài, rồi luyện đề | Chưa làm |
 | Sau Toán | Văn (giọng Đoan Trang, xưng cô), Tiếng Anh | Chưa làm |
 
 ## Đã xong
@@ -71,31 +72,44 @@ Bài thi `thi-hs`: trọng tâm là hs6 đến hs9. 9 câu tổng hợp riêng, 
 
 ### Mạch 4. Góc đến Tam giác đồng dạng (mã `hinh-hoc`)
 
-9 chặng, 21 ý, 255 nhịp giảng, 168 câu hỏi, khoảng 37 phút tiếng. Đã chọn lọc: bỏ tiên đề Euclid (Toán 7, Bài 10) và phần viết giả thiết, kết luận (Bài 11), bỏ hình đồng dạng nói chung (Toán 8, Bài 37).
+9 chặng, 24 ý, 299 nhịp giảng, 201 câu hỏi, khoảng 43 phút tiếng. Đã chọn lọc: bỏ tiên đề Euclid (Toán 7, Bài 10) và phần viết giả thiết, kết luận (Bài 11), bỏ hình đồng dạng nói chung (Toán 8, Bài 37).
 
 | Chặng | Sách | Các ý (và chuyện mở bài) |
 |---|---|---|
-| hh1 Đoạn thẳng và góc | Toán 6, Bài 32 đến 37 | Đoạn thẳng và trung điểm (bập bênh); Góc và số đo góc (quạt giấy) |
+| hh1 Điểm, đoạn thẳng và góc | Toán 6, Bài 32 đến 37 | Điểm, đường thẳng, tia (đèn pin lúc mất điện); Đoạn thẳng và trung điểm (bập bênh); Góc và số đo góc (quạt giấy) |
 | hh2 Góc và đường song song | Toán 7, Bài 8 đến 10 | Kề bù, đối đỉnh, phân giác (cái kéo); So le trong, đồng vị (thang gỗ); Dấu hiệu song song (đóng giá sách) |
-| hh3 Tam giác bằng nhau | Toán 7, Bài 12 đến 15 | Ba góc cộng lại 180 độ (xé góc giấy); Ba cách nhận ra bằng nhau (kính cửa sổ vỡ); Tập giải thích từng bước (vé rạp xiếc) |
+| hh3 Tam giác bằng nhau | Toán 7, Bài 12 đến 15 | Ba góc cộng lại 180 độ (xé góc giấy); Ba cách nhận ra bằng nhau (kính cửa sổ vỡ); Tập giải thích từng bước (vé rạp xiếc, dây chằng cột) |
 | hh4 Tam giác cân | Toán 7, Bài 16 | Hai cạnh bên, hai góc đáy (mắc áo); Đường trung trực (khoan giếng chung) |
-| hh5 Cạnh, góc và đường đặc biệt | Toán 7, Bài 31 đến 35 | Cạnh dài, cạnh ngắn (đi tắt qua bãi cỏ); Những đường gặp nhau một điểm (tấm bìa trên ngón tay) |
+| hh5 Cạnh, góc và đường đặc biệt | Toán 7, Bài 31 đến 35 | Cạnh dài, cạnh ngắn (đi tắt qua bãi cỏ); Trọng tâm (tấm bìa trên ngón tay); Phân giác, trung trực, đường cao (cướp cờ, bồn hoa) |
 | hh6 Tứ giác | Toán 8, Bài 10 đến 14 | Bốn góc và hình thang cân (cắt tờ giấy); Hình bình hành (cần đèn học); Chữ nhật, thoi, vuông (bác thợ mộc đo khung cửa) |
 | hh7 Định lí Thalès | Toán 8, Bài 15 đến 17 | Kẻ song song, ra tỉ lệ (chia ruy băng trên vở kẻ dòng); Đường trung bình, đường phân giác (đo ao cá) |
 | hh8 Tam giác đồng dạng | Toán 8, Bài 33 và 34 | Giống nhau, khác cỡ (hai cái ê ke); Ba cách nhận ra (lều cho mèo) |
-| hh9 Định lí Pythagore | Toán 8, Bài 35 và 36 | Ba cạnh của tam giác vuông (cỡ ti vi); Tam giác vuông đồng dạng (soi gương đo cây) |
+| hh9 Định lí Pythagore | Toán 8, Bài 35 và 36 | Ba cạnh của tam giác vuông (cỡ ti vi); Tam giác vuông đồng dạng (soi gương đo cây); Đường cao trong tam giác vuông (cắt miếng bìa) |
 
-Chứng minh được dạy ở hh3 ý c, rồi tập bằng câu `sap-xep`, `ghep`, `tim-loi` ở các chặng sau; em không phải tự gõ lời chứng minh.
+Chứng minh được dạy ở hh3 ý c, rồi tập bằng câu `sap-xep`, `ghep`, `tim-loi` ở các chặng sau; em không phải tự gõ lời chứng minh. Số trong bài Pythagore chỉ lấy những số có trong bảng bình phương ở mục Ghi nhớ của hh9 ý a, hoặc số tròn chục.
 
 Bài thi `thi-hh`: trọng tâm là hh6 đến hh9. 10 câu tổng hợp riêng, đều là bài hình, chưa dùng chuyện nào.
 
 `kiem-tra.js` còn nhắc 9 chỗ chưa theo chuẩn ở hai mạch đầu (số nhịp, vài câu khen giống nhau, hai câu ít đề). Bài đã phát hành và anh đã xem, không phải sửa; mạch mới thì phải hết nhắc.
 
-## Mạch 5. Thống kê và xác suất
+## Mạch 5. Chu vi, diện tích và hình khối
+
+Phải xong trước lớp 9, vì lớp 9 có hình quạt tròn, hình trụ, hình nón, hình cầu. Dự kiến 5, 6 chặng, tra sách rồi chốt:
+
+1. Chu vi, diện tích hình vuông, chữ nhật, tam giác (Toán 6, Bài 18 đến 20)
+2. Diện tích hình bình hành, hình thang, hình thoi (Toán 6, Bài 20)
+3. Hình tròn (nhắc lại từ tiểu học) và hình ghép từ nhiều hình
+4. Tỉ số chu vi, tỉ số diện tích của hai tam giác đồng dạng; tính đường cao bằng Pythagore rồi ra diện tích (nối từ mạch 4)
+5. Hình hộp chữ nhật, hình lập phương, lăng trụ đứng (Toán 7, Bài 36 và 37)
+6. Hình chóp tam giác đều, tứ giác đều (Toán 8, Bài 38 và 39)
+
+Việc nền: hình tròn, tô miền diện tích, vẽ hình khối có nét khuất.
+
+## Mạch 6. Thống kê và xác suất
 
 Toán 6 Bài 38 đến 43, Toán 7 Bài 17 đến 19 và 29, 30, Toán 8 Bài 18 đến 20 và 30 đến 32. Việc nền: biểu đồ cột, đoạn thẳng, quạt tròn.
 
-## Mạch 6. Lớp 9 và luyện đề
+## Mạch 7. Lớp 9 và luyện đề
 
 Theo đúng thứ tự 32 bài của Toán 9: hệ phương trình (Bài 1 đến 3), bất phương trình (4 đến 6), căn bậc hai (7 đến 10), hệ thức lượng (11, 12), đường tròn (13 đến 17), phương trình bậc hai và Viète (18 đến 21), thống kê, xác suất (22 đến 26), góc nội tiếp, tứ giác nội tiếp (27 đến 30), hình khối (31, 32).
 
@@ -104,9 +118,9 @@ Khác lớp 6 đến 8: đi kỹ từng bài, có đề thi thử, có đồng h
 ## Việc còn treo
 
 - Nhờ anh nghe thử cách đọc "không phẩy hai x", "không phẩy tám x" ở pt8 ý b; tên số "b", "f của x", "điểm C", "điểm D" ở hs6 và hs7.
-- Nhờ anh nghe thử ở mạch 4: tên điểm và tên đoạn đọc từng chữ như "A B", "M N", "H", "G", "O" (hh1 ý a, hh4 ý b, hh5 ý b, hh9 ý b); "Ta lét" ở hh7 ý a, "Pi ta go" ở hh9 ý a, "chữ Dét" ở hh2 ý b.
+- Nhờ anh nghe thử ở mạch 4: tên điểm và tên đoạn đọc từng chữ như "A B", "M N", "H", "G", "O" (hh1 ý a và b, hh4 ý b, hh5 ý b, hh9 ý c); "Ta lét" ở hh7 ý a, "Pi ta go" ở hh9 ý a, "chữ Dét" ở hh2 ý b.
 - Mỗi mạch thêm chừng 10 MB tiếng, nhiều mạch thì lần tải đầu sẽ nặng. Có thể chỉ tải mạch đang học và mạch kế tiếp, đổi lại mở mạch chưa tải lúc mất mạng thì không có tiếng. Mới là đề xuất, làm thì phải hỏi anh.
 
 ## Còn thiếu, chưa xếp vào mạch nào
 
-Ước chung, bội chung (Toán 6, Bài 8 đến 12), số thập phân (Bài 28 đến 30), căn bậc hai số học và số thực (Toán 7, Bài 5 đến 7), hằng đẳng thức bậc ba (Toán 8, Bài 7 và 8), chia đa thức (Toán 7 Bài 28, Toán 8 Bài 5), diện tích và thể tích các hình khối. Gặp mạch nào cần thì chèn vào mạch đó.
+Ước chung, bội chung (Toán 6, Bài 8 đến 12), số thập phân (Bài 28 đến 30), căn bậc hai số học và số thực (Toán 7, Bài 5 đến 7), hằng đẳng thức bậc ba (Toán 8, Bài 7 và 8), chia đa thức (Toán 7 Bài 28, Toán 8 Bài 5). Gặp mạch nào cần thì chèn vào mạch đó.

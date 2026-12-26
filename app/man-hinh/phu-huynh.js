@@ -3,6 +3,8 @@ import { h, hinh, hinhMau, sao } from '../dom.js';
 import { dangXem, kho, luu, thayKho, xoaTienDo, ngayISO } from '../kho.js';
 import { cachDay, coKho, dangXuat, doiChon, gui, layVe, nhanTiep, taiKhoan } from '../dong-bo.js';
 import { cacCon, chonCon, oDangNhap } from './bo-me.js';
+import { theBaiViet } from './cham-bai.js';
+import { xoaAnh } from '../bai-viet.js';
 import { chuDiem, diemThi, mach, moThi, taiChang, tinhTrang, timCau, viecTiep } from '../hoc-lieu.js';
 import { bayNgay, chuoiNgay } from '../lich-on.js';
 import { coGiong, tenGiong } from '../giong-noi.js';
@@ -128,14 +130,15 @@ async function trang(goc) {
   }
   const chonFile = h('input', { type: 'file', accept: '.json,application/json', hidden: true, onchange: async () => { try { thayKho(JSON.parse(await chonFile.files[0].text())); bao.textContent = 'Đã khôi phục tiến độ.'; trang(goc); } catch (e) { bao.textContent = 'Không khôi phục được. ' + e.message; } } });
   let chac = false;
-  const nutXoa = h('button.nut-phu', { type: 'button', onclick: () => { if (!chac) { chac = true; nutXoa.textContent = 'Chạm lần nữa để xoá hết tiến độ'; setTimeout(() => { chac = false; nutXoa.textContent = 'Học lại từ đầu'; }, 5000); return; } xoaTienDo(); veNha(); } }, 'Học lại từ đầu');
+  const nutXoa = h('button.nut-phu', { type: 'button', onclick: () => { if (!chac) { chac = true; nutXoa.textContent = 'Chạm lần nữa để xoá hết tiến độ'; setTimeout(() => { chac = false; nutXoa.textContent = 'Học lại từ đầu'; }, 5000); return; } xoaAnh(); xoaTienDo(); veNha(); } }, 'Học lại từ đầu');
 
-  const homNayXa = xem ? await theHomNay() : null;
+  const homNayXa = xem ? await theHomNay() : null, baiViet = await theBaiViet(goc, () => trang(goc));
   const cu = goc.querySelector('.phu-huynh'), cuon = cu ? cu.scrollTop : 0;   // vẽ lại khi có số mới thì giữ nguyên chỗ đang đọc
   goc.replaceChildren(h('section.phu-huynh', {},
     h('header', {}, h('button.nut-tron', { type: 'button', 'aria-label': 'Về bản đồ', onclick: veNha }, hinh('lui')), h('h1', {}, `Việc học của ${kho().ten}`)),
     h('div.luoi', {},
       homNayXa,
+      baiViet,
       h('section.rong.bay-ngay', {}, h('h2', {}, 'Số phút học 7 ngày qua'),
         h('dl.so-lieu', {}, [['Tổng cộng', `${phut(tong.giay)} phút`], ['Đúng ngay lần đầu', tong.cau ? `${Math.round((tong.dung / tong.cau) * 100)}%` : 'Chưa có'], ['Chuỗi ngày học', `${chuoiNgay()} ngày`], ['Nghe hết bài giảng', `${nghe} lần`]].map(([t, so]) => h('div', {}, h('dt', {}, t), h('dd', {}, so)))), bieuDo()),
       h('section.rong', {}, h('h2', {}, 'Các chặng'), mach.map((m) => [mach.length > 1 ? h('h3.ten-mach', {}, m.ten) : null, h('ol.cac-chang', {}, cacChang.filter((x) => x.m === m).map((x) => { const t = tinhTrang(x.c.id).sao, tt = trangThai(x); return h('li' + (t ? '.xong' : tt === 'Chưa học' ? '' : '.dang'), {}, h('span.so-chang', { 'aria-hidden': 'true' }, String(m.chang.indexOf(x.c) + 1)), h('b', {}, x.c.ten), h('span.tt-chang', {}, h('span.phu', {}, tt), sao(t))); }), m.thi ? dongThi(m) : null)])),

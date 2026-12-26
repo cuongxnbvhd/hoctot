@@ -2,13 +2,14 @@
 import { h, chu, hinh, hinhMau, hopHoi, sao } from '../dom.js';
 import { saoLa, saoLaSVG } from '../nhan-vat.js';
 import { kho, luu, homNay } from '../kho.js';
-import { taiChang, timCau, timChang, tinhTrang } from '../hoc-lieu.js';
+import { monCua, taiChang, timCau, timChang, tinhTrang } from '../hoc-lieu.js';
 import { taoCau, tron, chon1, loiCua } from '../tao-cau.js';
 import { demGio, ghiCau, denHan, lanGap, themLanGap } from '../lich-on.js';
 import { bao, chuanBi } from '../giong-noi.js';
 import { veHinh } from '../hinh-ve.js';
 import { giangBai } from './giang-bai.js';
 import { itDong, manKetQua } from './ket-qua.js';
+import { dangVietDo, manViet } from './viet-vo.js';
 import DANG from '../dang-cau/index.js';
 
 export const MET = { ngay: 10, goi: 5 };
@@ -27,7 +28,7 @@ function banSao(tu) {
 }
 
 // Mỗi lượt có sẵn khung độ khó: mấy câu dễ, mấy câu vừa, mấy câu nâng cao. Làm lại thì câu đổi, sức nặng vẫn thế
-export const KHUNG = { y: [2, 3, 2], 'kiem-tra': [2, 2, 1], 'thu-thach': [3, 3, 2] };
+export const KHUNG = { y: [2, 3, 2], viet: [1, 2, 2], 'kiem-tra': [2, 2, 1], 'thu-thach': [3, 3, 2] };      // viet: ý có phần viết vở thì ít câu hơn
 export const deDenKho = (ds) => ds.sort((a, b) => a.cau.muc - b.cau.muc);
 export const cauCua = (nd, y) => y.cau.map((c) => ({ ma: `${nd.id}/${c.id}`, cau: c, y, chang: nd }));
 
@@ -56,9 +57,9 @@ export async function chonCau({ loai, nd, y }) {
   if (loai !== 'y') return deDenKho(tron(layTheoKhung(tron(nd.y.flatMap((k) => cauCua(nd, k))), KHUNG[loai])));
   // Lần đầu học thì đi đúng thứ tự đã soạn, học lại thì đảo trong từng nấc
   const cuaY = cauCua(nd, y), lanDau = !(kho().y[`${nd.id}/${y.id}`] || {}).lan;
-  const ds = layTheoKhung(lanDau ? cuaY : tron(cuaY), KHUNG.y);
-  // Xen hai câu bài cũ đã đến hẹn ôn; chưa có câu nào đến hẹn thì hỏi lại một câu của bài ngay trước
-  let cu = (await Promise.all(denHan().filter((ma) => !cuaY.some((m) => m.ma === ma)).slice(0, 2).map(timCau))).filter(Boolean);
+  const ds = layTheoKhung(lanDau ? cuaY : tron(cuaY), y.viet ? KHUNG.viet : KHUNG.y);
+  // Xen hai câu bài cũ cùng môn đã đến hẹn ôn (ý có phần viết vở thì một câu); chưa có câu nào đến hẹn thì hỏi lại một câu của bài ngay trước
+  let cu = (await Promise.all(denHan().filter((ma) => monCua(ma) === timChang(nd.id).mach.mon.id && !cuaY.some((m) => m.ma === ma)).slice(0, y.viet ? 1 : 2).map(timCau))).filter(Boolean);
   if (!cu.length) cu = layTheoKhung(tron(await yTruoc(nd, y)), [0, 1, 0]);
   const moi = lanDau ? ds : deDenKho(tron(ds));
   return deDenKho([...moi, ...cu.map((m) => ({ ...m, on: true }))]);
@@ -75,7 +76,7 @@ export async function manHoc(goc, { loai, idChang, idY }) {
   const kq = { dung: 0, cau: 0, met: 0, sai: [] };
   const metDau = kho().met;
   let vt = 0, giang = null, lai = 0;
-  const gio = demGio(() => !!giang);
+  const gio = demGio(() => !!giang && (!giang.dangViet || giang.dangViet()));
   const dung = () => { gio.dung(); if (giang) giang.dung(); document.querySelectorAll('.nen-mo').forEach((e) => e.remove()); };
   const veNha = () => { location.hash = '#/'; };
 
@@ -93,7 +94,7 @@ export async function manHoc(goc, { loai, idChang, idY }) {
   }
 
   function hoiCau() {
-    if (vt >= hang.length) return tongKet();
+    if (vt >= hang.length) return y && y.viet ? vietVo({ dung: kq.dung, cau: kq.cau, metDau, sai: [...new Set(kq.sai.map((m) => m.y))].map((k) => `**${k.ten}:** ${k.ghi_nho[0]}`) }) : tongKet();
     const m = hang[vt];
     const cau = taoCau(m.cau, lanGap(m.ma), m.ma);
     const goi = cau.goi_y || [];
@@ -142,7 +143,7 @@ export async function manHoc(goc, { loai, idChang, idY }) {
         if (giai.length) loiGiai.replaceChildren(h('h2', {}, 'Lời giải'), h('ol.loi-giai', {}, giai));
       }
       if (nutGoi) nutGoi.remove();
-      nutChinh.disabled = false; nutChinh.textContent = vt + 1 < hang.length ? 'Câu tiếp' : 'Xem kết quả';
+      nutChinh.disabled = false; nutChinh.textContent = vt + 1 < hang.length ? 'Câu tiếp' : y && y.viet ? 'Viết vào vở' : 'Xem kết quả';
       ve();
       if (loiGiai.firstChild) loiGiai.scrollIntoView({ block: 'nearest' });
     }
@@ -160,13 +161,25 @@ export async function manHoc(goc, { loai, idChang, idY }) {
     ve();
   }
 
+  // Ý có phần viết vở: viết xong, nộp bài rồi mới tính là học xong ý này. Đang viết dở thì lần sau vào thẳng đây
+  function vietVo(kqCau) {
+    giang = manViet(goc, { nd, y, kqCau, thoat: veNha, xong: (d, coAnh) => {
+      giang = null; ghiXongY();
+      const c = d.kq;
+      manKetQua(goc, { metDau: c.metDau, tieuDe: 'Em viết xong bài rồi', loiNhan: coAnh ? 'Bài đã nộp. Bố mẹ xem xong, lời nhận xét sẽ hiện ngay ở bản đồ.' : 'Em đưa vở cho bố mẹ xem nhé. Lời nhận xét sẽ hiện ngay ở bản đồ.',
+        dung: [c.dung, c.cau, 'đúng ngay lần đầu'], xemLai: c.sai, nut: h('button.nut.lon', { type: 'button', onclick: veNha }, 'Về bản đồ') });
+    } });
+  }
+  function ghiXongY() {
+    gio.dung(); homNay().luot++;
+    const k = `${nd.id}/${y.id}`, cu = kho().y[k] || { lan: 0 };
+    kho().y[k] = { ...cu, ngay: new Date().toISOString().slice(0, 10), lan: cu.lan + 1 }; luu();
+  }
+
   function tongKet() {
-    gio.dung();
-    const n = homNay(); n.luot++;
+    if (loai === 'y') ghiXongY(); else { gio.dung(); homNay().luot++; }
     let tieuDe = 'Xong một lượt', loiNhan = '', soSao = null;
     if (loai === 'y') {
-      const k = `${nd.id}/${y.id}`, cu = kho().y[k] || { lan: 0 };
-      kho().y[k] = { ...cu, ngay: new Date().toISOString().slice(0, 10), lan: cu.lan + 1 };
       tieuDe = `Xong ý: ${y.ten}`;
       loiNhan = kq.sai.length ? 'Những câu chưa chắc sẽ quay lại vào ngày mai.' : 'Em làm đúng hết ngay từ lần đầu.';
     } else if (loai === 'kiem-tra') {
@@ -190,6 +203,7 @@ export async function manHoc(goc, { loai, idChang, idY }) {
   }
 
   if (!hang.length) { goc.replaceChildren(h('div.bao-loi', {}, h('h1', {}, 'Hôm nay chưa có câu nào cần ôn'), h('button.nut', { type: 'button', onclick: veNha }, 'Về bản đồ'))); return { dung }; }
+  if (y && y.viet && dangVietDo(`${nd.id}/${y.id}`)) { vietVo(); return { dung }; }
   const coGiang = y && y.giang;      // câu tổng hợp của bài thi không có phần giảng
   if (coGiang) await chuanBi(timChang(nd.id).mach.mon.id, y.giang.flatMap(loiCua));
   if (coGiang) giang = giangBai(goc, y, { thoat: veNha, xong: (nghe) => { giang = null; const k = `nghe:${nd.id}/${y.id}`; if (nghe) { kho().y[k] = (kho().y[k] || 0) + 1; luu(); } gio.cham(); hoiCau(); } });

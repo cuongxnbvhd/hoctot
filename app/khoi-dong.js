@@ -5,6 +5,7 @@ import { saoLa } from './nhan-vat.js';
 import { khoiTao } from './hoc-lieu.js';
 import { dangXem, kho, luu, veBanGoc } from './kho.js';
 import { coKho, khoiDongGui, taiKhoan } from './dong-bo.js';
+import { khoiDongBaiViet } from './bai-viet.js';
 import { batCheDoXem, coCon, manChuaCo, manDangNhap } from './man-hinh/bo-me.js';
 import { manBanDo } from './man-hinh/ban-do.js';
 import { manHoc } from './man-hinh/luot-hoc.js';
@@ -72,4 +73,5 @@ if (navigator.storage && navigator.storage.persist) navigator.storage.persist().
 
 addEventListener('hashchange', chuyen);
 khoiDongGui();
-khoiTao().then(chuyen).catch((e) => { goc.replaceChildren(h('div.bao-loi', {}, h('h1', {}, 'Chưa mở được bài học'), h('p', {}, 'Lần đầu mở app cần có mạng. ' + e.message))); });
+addEventListener('nhan-xet', () => { if (!dangXem() && ranh()) chuyen(); });      // bố mẹ vừa chấm bài: đang ở bản đồ thì hiện lời nhận xét ngay
+khoiTao().then(chuyen).then(khoiDongBaiViet).catch((e) => { goc.replaceChildren(h('div.bao-loi', {}, h('h1', {}, 'Chưa mở được bài học'), h('p', {}, 'Lần đầu mở app cần có mạng. ' + e.message))); });

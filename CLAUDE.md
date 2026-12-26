@@ -1,6 +1,6 @@
 # Học Tốt: bàn giao cho phiên làm việc sau
 
-App ôn Toán cấp 2 (sau này thêm Văn, Tiếng Anh), viết cho học sinh muốn lấy lại gốc. Học theo sách **Kết nối tri thức với cuộc sống**. Chạy **không cần mạng** trên một chiếc iPad cũ, bố mẹ xem tiến độ từ xa bằng điện thoại.
+App ôn Toán, Văn cấp 2 (sau này thêm Tiếng Anh), viết cho học sinh muốn lấy lại gốc. Học theo sách **Kết nối tri thức với cuộc sống**. Chạy **không cần mạng** trên một chiếc iPad cũ, bố mẹ xem tiến độ từ xa bằng điện thoại.
 
 Đang chạy thật tại https://cuongxnbvhd.github.io/hoctot/. Đẩy gì lên thì vài phút sau app trên iPad tự nhận, nên không đẩy bài làm dở.
 
@@ -49,6 +49,8 @@ Phiên sau cứ theo, không hỏi lại, không tự đổi. Anh chốt thêm �
 **Môn Văn**
 - App chỉ cho cháu trong nhà học, không chia sẻ. Dùng cả bài của tác giả còn bản quyền, ghi rõ tên bài, tên tác giả, để cháu gặp được nhiều tác giả (26/12/2026).
 - Bài viết tay do bố mẹ xem, máy không chấm. Bài nào cũng phải có đáp án và cách chấm soạn sẵn cho bố mẹ (26/12/2026).
+- Cách học (anh xem bản vẽ rồi đồng ý làm chặng thử, 26/12/2026): nghe cô giảng, làm vài câu, viết tay vào vở theo khung Ý, Lí, Ví, Kết, tự soát, chụp trang vở, bố mẹ chấm trên điện thoại. Đợi anh thử chụp ảnh trên iPad thật xong mới soạn tiếp cả núi.
+- Không bắt anh mua hay chụp sách. Sách xem bản miễn phí trên mạng (LO-TRINH.md).
 
 **Màn hình**
 - Leo từ thấp lên cao (26/12/2026): trong một núi, chặng chỉ mở khi mọi chặng bên dưới đã có ít nhất 1 sao; chặng đã có sao thì luôn mở. Mỗi núi tính riêng, em chọn núi nào trước cũng được. Bố mẹ xem từ xa thấy khoá như con nhưng vẫn xem trước được bài.
@@ -83,9 +85,10 @@ node cong-cu/kiem-tra.js [pt1]              soát nội dung; có mã chặng th
 node cong-cu/dong-goi.js                    soát và đóng gói; bài chưa có tiếng thì dừng (thử trên máy thì thêm --chua-du-tieng)
 node cong-cu/may-chu.js                     mở thử ở http://localhost:8123
 node cong-cu/thu/chay.mjs pt1 pt2           thử các chặng này (giảng, câu hỏi, tiếng): hai chặng khoảng 1 phút, sáu chặng khoảng 3 phút
-node cong-cu/thu/chay.mjs --app             thử khung: lượt học, bài thi, màn hình, cập nhật, tắt mạng, xem từ xa, 2 đến 3 phút
+node cong-cu/thu/chay.mjs --app             thử khung: lượt học, bài thi, viết vở, màn hình, cập nhật, tắt mạng, xem từ xa, 2 đến 3 phút
 node cong-cu/thu/bai-giang.mjs pt1          chỉ thử phần giảng (cau-hoi.mjs: câu hỏi, tieng.mjs: tiếng, luot.mjs: học đi học lại sáu lượt)
 node cong-cu/thu/thi.mjs                    chỉ thử bài thi: ra đề, làm, nộp, chấm, thi lại, biển trên bản đồ; nửa phút
+node cong-cu/thu/viet.mjs                   chỉ thử phần viết vở: viết, chụp ảnh giả, nộp, chấm, nhận xét về; một phút
 node cong-cu/thu/chup.mjs pt1/a [--cau]     ảnh ghép mọi nhịp giảng, hoặc mọi câu hỏi kể cả câu thay
 node cong-cu/thu/web-that.mjs [pt1]         thử trang thật sau khi đẩy, tải trọn app như iPad mới nên mất 1 đến 8 phút, chạy nền
 ```
@@ -111,13 +114,15 @@ Cây nội dung: môn → **mạch** (một ngọn núi) → **chặng** (một 
 | `noi-dung/` | Toàn bộ bài học, dạng JSON. Thêm mạch, thêm chặng, thêm môn chỉ sửa ở đây |
 | `noi-dung/toan/muc-luc.json` | Danh sách mạch và chặng của môn Toán, đúng thứ tự trên bản đồ |
 | `noi-dung/toan/thi/` | Bài thi cuối mỗi mạch: khung đề và các câu tổng hợp |
-| `noi-dung/am-thanh/` | Tiếng giảng và sổ `toan.json`, do công cụ tạo, không sửa tay |
+| `noi-dung/van/` | Môn Văn, cùng cách xếp như `toan/` |
+| `noi-dung/am-thanh/` | Tiếng giảng và sổ `toan.json`, `van.json`, do công cụ tạo, không sửa tay |
 | `app/khoi-dong.js`, `hoc-lieu.js`, `kho.js` | Mở app, chuyển màn; nạp bài, luật khoá chặng (`daMo`), khoá bài thi (`moThi`), việc tiếp theo; lưu kết quả vào máy. Bài thi đang làm dở để riêng, không gửi cho bố mẹ |
 | `app/cong-thuc.js` | Đọc, vẽ và **tính** công thức. Nhờ tính được nên máy soát được đáp án |
 | `app/tao-cau.js`, `lich-on.js` | Đổi số, lấy câu thay, chọn ô cho đáp án đúng; hẹn ngày gặp lại câu cũ |
-| `app/hinh-ve.js` | Hình vẽ từ dữ liệu. Đã có `thanh` (thanh chia phần), `truc` (trục số), `bang` (bảng giá trị), `toado` (mặt phẳng toạ độ), `phang` (hình phẳng, hình tròn, hình khối vẽ chếch; mã nằm ở `app/hinh-phang.js`), biểu đồ `cot`, `doan`, `quat`, `tranh` và đồ vật `vat` (mã nằm ở `app/bieu-do.js`) |
-| `app/dang-cau/` | Năm dạng câu hỏi |
-| `app/man-hinh/` | Bản đồ `ban-do.js`, tấm chọn núi `chon-nui.js`, giảng bài `giang-bai.js`, chọn câu và làm bài `luot-hoc.js`, bài thi `bai-thi.js`, màn kết quả `ket-qua.js`, phụ huynh `phu-huynh.js`, bố mẹ xem `bo-me.js` |
+| `app/hinh-ve.js` | Hình vẽ từ dữ liệu. Đã có `thanh` (thanh chia phần), `truc` (trục số), `bang` (bảng giá trị), `toado` (mặt phẳng toạ độ), `phang` (hình phẳng, hình tròn, hình khối vẽ chếch; mã nằm ở `app/hinh-phang.js`), biểu đồ `cot`, `doan`, `quat`, `tranh` và đồ vật `vat` (mã nằm ở `app/bieu-do.js`), câu tách phần `cau`, trang vở `vo` |
+| `app/bai-viet.js` | Bài viết tay môn Văn: ảnh trang vở cất trong máy (IndexedDB), gửi lên kho gia đình, lấy nhận xét về, chữ sai thành câu ôn |
+| `app/dang-cau/` | Sáu dạng câu hỏi |
+| `app/man-hinh/` | Bản đồ `ban-do.js`, tấm chọn núi `chon-nui.js`, giảng bài `giang-bai.js`, chọn câu và làm bài `luot-hoc.js`, bài thi `bai-thi.js`, màn kết quả `ket-qua.js`, viết vở `viet-vo.js`, bố mẹ chấm `cham-bai.js`, con xem nhận xét `nhan-xet.js`, phụ huynh `phu-huynh.js`, bố mẹ xem `bo-me.js` |
 | `app/giao-dien.css`, `nhan-vat.js`, `canh-nui.js` | Màu sắc và nút, chú sao la, cảnh núi (đã có màu cho lớp 6 đến 9) |
 | `app/dong-bo.js`, `cau-hinh.js` | Gửi tiến độ lên Firebase bằng REST. Khoá web để công khai là bình thường, dữ liệu được giữ bằng luật trong `cong-cu/luat-firestore.txt` |
 | `cong-cu/` | Soát, đóng gói (tạo `sw.js`, file này không nằm trong git), máy chủ thử, tạo tiếng; `thu/` là các bộ thử chạy bằng Chrome ẩn |

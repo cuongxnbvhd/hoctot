@@ -5,6 +5,7 @@
 //   {loai:"toado", x:[-3,3], y:[-2,4], diem:[{x:"1", y:"2", nhan:"$A$", giong:true}], duong:[{ham:"2x - 1", nhan:"$y = 2x - 1$", tai:2}]}
 //   {loai:"phang", diem:{...}, doan:"ABCA"}    hình phẳng: điểm, đoạn, góc, xem hinh-phang.js
 //   {loai:"cot", ten:["Tổ 1","Tổ 2"], so:["12","9"], den:15, buoc:3}    biểu đồ cột; còn doan, quat, tranh, vat, xem bieu-do.js
+//   {loai:"vo", dong:["Em nghĩ...","Lí do là..."], nhan:["Ý","Lí"], sang:[1]}    trang vở;  {loai:"cau", manh:[["Em ở nhà","ý kiến"],["vì"]]}    câu tách phần
 //       buoc:[1,10]: mỗi ô là mấy đơn vị trên hai trục; ben: nhãn nằm phía nào (tren, duoi, trai, phai)
 import { h, chu } from './dom.js';
 import { tinh } from './cong-thuc.js';
@@ -54,6 +55,10 @@ const LOAI = {
       diem.map((p) => nhan(p.x, p.y, p.nhan, p.ben || 'phai')), (d.duong || []).map((k, i) => nhan(k.tai ?? x1, tri(k, k.tai ?? x1), k.nhan, k.ben || (tri(k, 1) > tri(k, 0) ? 'duoi' : 'phai'), '.d' + i)      /* đường đi lên thì nhãn nằm dưới, khỏi đè lên đường */));
   },
 };
+// Môn Văn. cau: một câu tách ra từng phần, phần nào có tên thì ghi tên ở dưới, phần không tên là chữ nối
+LOAI.cau = (d) => h('div.hv-cau', {}, d.manh.map(([c, ten]) => h('span' + (ten ? '' : '.noi'), {}, chu('b', c), ten ? h('i', {}, ten) : null)));
+// vo: một trang vở, mỗi câu một dòng; nhan: tên câu ghi ở lề; sang: số thứ tự các câu được tô bút màu
+LOAI.vo = (d) => h('div.hv-vo' + (d.nhan ? '.co-nhan' : ''), {}, d.ten ? h('p.ten-vo', {}, d.ten) : null, d.dong.map((c, i) => h('p' + ((d.sang || []).includes(i) ? '.sang' : ''), {}, d.nhan ? h('b', {}, d.nhan[i]) : null, chu('span', c))));
 // Biểu đồ và đồ vật
 for (const [ten, ve] of Object.entries(BIEU_DO)) LOAI[ten] = (d) => { const { rong, cao, svg } = ve(d); return h('div.hv-bd', { style: `--rong:${rong};--cao:${cao}`, html: svg }); };
 export const veHinh = (d) => LOAI[d.loai](d);

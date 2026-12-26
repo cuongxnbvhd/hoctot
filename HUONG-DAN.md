@@ -63,8 +63,9 @@ Mở địa chỉ của app, chạm **Bố mẹ đăng nhập để xem app củ
 - Bấm làm thử thoải mái, không tính vào tiến độ của con.
 - Con phải leo lần lượt: chặng dưới có ít nhất 1 sao thì chặng trên mới mở. Có 1 sao khi đúng ngay lần đầu 5 trên 8 câu Thử thách, hoặc 4 trên 5 câu Kiểm tra nhanh. Chặng còn khoá thì bố mẹ chạm vào, chọn **Xem trước** là mở được.
 - Qua hết các chặng thì bài thi trên đỉnh núi mở ra: 20 câu, thang điểm 10, chừng 25 phút, không có gợi ý. Đang làm mà nghỉ thì lần sau làm tiếp. Thi lại bao nhiêu lần cũng được, app giữ điểm cao nhất. Bố mẹ xem điểm ở **Số liệu**, mục **Các chặng**.
+- **Môn Văn, bài viết tay**: con viết vào vở, chụp trang vở rồi nộp. Thanh trên cùng báo "Có 1 bài viết chờ bố mẹ xem", chạm vào, chọn **Xem và chấm**. Có sẵn đáp án mẫu và cách chấm: bố mẹ chọn Đạt hay Chưa ở từng mục, ghi chữ sai chính tả nếu có, sửa lời nhận xét cho giống lời mình rồi bấm **Gửi cho con**. Lời nhận xét tự hiện trên iPad, chữ sai thì hôm sau app hỏi lại con.
 - Đây không phải chiếu trực tiếp màn hình iPad. Tiến độ thường lên chậm khoảng một đến hai phút, và chỉ lên khi iPad có mạng. Mất mạng thì iPad để dành, có mạng gửi bù.
-- Dữ liệu gửi lên: tên cháu đặt trong app, kết quả từng câu, số phút học, phần thưởng. Nên dùng tên gọi ở nhà. Mã phụ huynh không gửi đi.
+- Dữ liệu gửi lên: tên cháu đặt trong app, kết quả từng câu, số phút học, phần thưởng, ảnh trang vở của bài viết tay và lời nhận xét. Ảnh chỉ nằm trong iPad và kho riêng của gia đình, không lên trang công khai. Nên dùng tên gọi ở nhà. Mã phụ huynh không gửi đi.
 - iPad hỏng hoặc lỡ xoá app: cài lại, đăng nhập ở mục **Bố mẹ xem từ xa**, chọn học tiếp phần cũ.
 
 ## 5. Khoá iPad chỉ dùng app này
@@ -77,7 +78,7 @@ Cứ để Wi-Fi bật để iPad nhận bài mới và gửi tiến độ. Kho�
 
 ## 6. Giọng giảng bài
 
-Tiếng giảng được tạo sẵn thành file, nên iPad nghe được khi không có mạng. Giọng của từng môn ghi ở `"giong"` trong `noi-dung/mon.json`: môn Toán là **Hải Đăng** (thầy), môn Văn sau này là **Đoan Trang** (cô).
+Tiếng giảng được tạo sẵn thành file, nên iPad nghe được khi không có mạng. Giọng của từng môn ghi ở `"giong"` trong `noi-dung/mon.json`: môn Toán là **Hải Đăng** (thầy), môn Văn là **Đoan Trang** (cô).
 
 Viết bài mới hoặc sửa lời giảng xong, bấm đúp **Tao-giong.cmd**. Công cụ chỉ đọc những câu còn thiếu hoặc vừa sửa. Câu nào nghe chưa ưng thì đọc lại riêng câu đó:
 
@@ -95,6 +96,7 @@ Tao-giong.cmd --lai "Bằng nhau chằn chặn"
 Chạm **Phụ huynh** ngay dưới lời chào, đặt mã 4 số ở lần đầu. Trong đó có số phút học, phần đang yếu, phần thưởng và sao lưu.
 
 - Chưa bật "Bố mẹ xem từ xa" (mục 4) thì **sao lưu mỗi tuần một lần**, vì xoá biểu tượng app là mất tiến độ.
+- Chấm bài viết tay ngay trên iPad cũng được, ở mục **Bài viết tay** đầu trang. Con không chụp được ảnh thì vẫn nộp, bố mẹ mở vở ra xem rồi chấm ở đây.
 - Quên mã: ở màn nhập mã, chạm 10 lần vào dòng chữ "Nhập mã phụ huynh" để đặt mã mới.
 
 ## 8. Tự sửa một câu

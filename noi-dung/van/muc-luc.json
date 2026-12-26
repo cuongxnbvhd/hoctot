@@ -1,0 +1,9 @@
+{
+  "mach": [
+    { "id": "cau-doan", "ten": "Từ câu đến đoạn", "dich": "Đỉnh Đoạn văn lớp 8",
+      "chang": [
+        { "id": "cd1", "lop": 6, "ten": "Nêu ý kiến của em", "file": "lop-6/cd1.json" }
+      ]
+    }
+  ]
+}

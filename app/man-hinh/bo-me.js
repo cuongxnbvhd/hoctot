@@ -3,6 +3,7 @@ import { h, hinh } from '../dom.js';
 import { saoLa } from '../nhan-vat.js';
 import { xemKho } from '../kho.js';
 import { mach, taiChang, timChang } from '../hoc-lieu.js';
+import { baiCho, boCham, layNhanXet } from '../bai-viet.js';
 import { cachDay, dangNhap, dangXuat, layVe, quenMatKhau, taiKhoan } from '../dong-bo.js';
 
 const KHOA = 'hoctot.con';      // bản lấy về gần nhất, để mở là thấy ngay kể cả khi mất mạng
@@ -38,12 +39,13 @@ export async function lamMoi() {
     const cu = con() ? con().luc : '';
     try { ds = await layVe(); loi = ''; localStorage.setItem(KHOA, JSON.stringify({ ds, chon })); } catch (e) { loi = e.message; if (e.hetPhien) { thoat(); return false; } }
     if (con()) xemKho(con().dl, !location.hash.startsWith('#/hoc'));   // đang làm thử một bài thì để yên, xong bài mới đổi số
+    if (con()) await layNhanXet();
     veThanh();
     return !!con() && con().luc !== cu;
   })();
   try { return await dangTai; } finally { dangTai = null; }
 }
-function thoat() { dangXuat(); ds = []; chon = ''; localStorage.removeItem(KHOA); location.hash = '#/'; location.reload(); }
+function thoat() { dangXuat(); boCham(); ds = []; chon = ''; localStorage.removeItem(KHOA); location.hash = '#/'; location.reload(); }
 
 async function dangHoc(c) {
   const [, , loai, id, y] = (c.dang || '').split('/');
@@ -58,9 +60,10 @@ async function veThanh() {
   if (!thanh) return;
   const c = con(), hoc = c ? await dangHoc(c).catch(() => '') : '', trongBai = location.hash.startsWith('#/hoc');
   const so = location.hash.startsWith('#/phu-huynh');
+  const cho = c && !trongBai && !so ? baiCho().length : 0;
   const cap = c ? `Cập nhật ${cachDay(c.luc)}` : '';
   dong.replaceChildren(h('b', {}, !c ? 'Chưa có tiến độ' : trongBai ? 'Đang xem thử' : hoc ? `${c.ten} đang học` : `App của ${c.ten}`),
-    trongBai ? h('span', {}, 'Không tính vào tiến độ của con') : hoc && !loi ? h('a', { href: c.dang }, hoc) : h('span', {}, loi ? `${loi} ${cap}` : cap));
+    trongBai ? h('span', {}, 'Không tính vào tiến độ của con') : cho ? h('a', { href: '#/phu-huynh' }, `Có ${cho} bài viết chờ bố mẹ xem`) : hoc && !loi ? h('a', { href: c.dang }, hoc) : h('span', {}, loi ? `${loi} ${cap}` : cap));
   thanh.querySelector('.den-so').textContent = so ? 'Bản đồ' : 'Số liệu';
 }
 
@@ -75,7 +78,7 @@ export async function batCheDoXem(veLai) {
   addEventListener('hashchange', veThanh);
   if (con()) xemKho(con().dl);
   veThanh();
-  const hoi = async () => { if (document.hidden) return; const moi = await lamMoi(); if (moi && !location.hash.startsWith('#/hoc') && !document.querySelector('.nen-mo')) veLai(); };
+  const hoi = async () => { if (document.hidden) return; const moi = await lamMoi(); if (moi && !location.hash.startsWith('#/hoc') && !document.querySelector('.nen-mo, .cham-bai')) veLai(); };
   document.addEventListener('visibilitychange', hoi); addEventListener('online', hoi); setInterval(hoi, 60000);
   if (con()) hoi(); else await lamMoi();
 }

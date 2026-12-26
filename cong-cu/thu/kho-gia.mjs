@@ -1,12 +1,12 @@
 // KHO GIẢ giống Firebase, chỉ chạy trong máy: kiểm chặt đường dẫn, thẻ đăng nhập, kiểu dữ liệu và luật "chỉ xem được của nhà mình".
-// Chỉnh K.hong = true (mất mạng), K.chuaLuat = true (quên dán luật); K.docs là dữ liệu đã nhận.
+// Chỉnh K.hong = true (mất mạng), K.chuaLuat = true (quên dán luật); K.docs là dữ liệu đã nhận: tiến độ ở "uid/máy", ảnh và nhận xét bài viết ở "bai:uid/mã", "cham:uid/mã".
 import { execFileSync } from 'node:child_process';
-import { existsSync, readFileSync } from 'node:fs';
+import { cpSync, existsSync, mkdtempSync, readFileSync, rmSync, writeFileSync } from 'node:fs';
 import { createServer } from 'node:https';
 import { join } from 'node:path';
-import { TAM } from './dk.mjs';
+import { GOC, TAM, mayTinh, moApp } from './dk.mjs';
 
-export const DU_AN = 'du-an-thu', KHOA = 'khoa-thu';
+const DU_AN = 'du-an-thu', KHOA = 'khoa-thu';
 const TK = { 'giadinh@vidu.test': { mk: 'thu-matkhau-1', uid: 'uidA' }, 'nhakhac@vidu.test': { mk: 'thu-matkhau-2', uid: 'uidB' } };
 
 // Chứng chỉ tự ký cho máy chủ giả: tạo một lần trong thư mục tạm, không cất vào dự án
@@ -19,7 +19,7 @@ function chungChi() {
   return { key: readFileSync(k), cert: readFileSync(c) };
 }
 
-export async function moKhoGia() {
+async function moKhoGia() {
   const K = { nk: [], hong: false, chuaLuat: false, docs: new Map(), the: new Map(), lamMoi: new Map(), dem: 0 };
   const sv = createServer(chungChi(), (q, r) => {
     let b = ''; q.on('data', (d) => { b += d; }); q.on('end', () => {
@@ -36,14 +36,30 @@ export async function moKhoGia() {
       }
       if (u.host === 'securetoken.googleapis.com' && u.pathname === '/v1/token') { const f = new URLSearchParams(b), uid = K.lamMoi.get(f.get('refresh_token')); if (!uid || f.get('grant_type') !== 'refresh_token') return loi(400, 'INVALID_REFRESH_TOKEN'); const [i, l] = cap(uid); return tra(200, { id_token: i, refresh_token: l, expires_in: '3600' }); }
       if (u.host === 'firestore.googleapis.com') {
-        const m = new RegExp(`^/v1/projects/${DU_AN}/databases/\\(default\\)/documents/giaDinh/([^/]+)/may(?:/([^/]+))?$`).exec(decodeURIComponent(u.pathname)); if (!m) return loi(404, 'x', 'NOT_FOUND');
-        const uid = K.the.get((q.headers.authorization || '').replace('Bearer ', '')); if (!uid || uid !== m[1] || K.chuaLuat) return loi(403, 'Missing or insufficient permissions.', 'PERMISSION_DENIED');
-        if (q.method === 'PATCH' && m[2]) { const j = JSON.parse(b); for (const v of Object.values(j.fields)) if (typeof v.stringValue !== 'string') return loi(400, 'kiểu dữ liệu sai', 'INVALID_ARGUMENT'); const d = { name: u.pathname.slice(4), fields: j.fields, updateTime: new Date().toISOString() }; K.docs.set(uid + '/' + m[2], d); return tra(200, d); }
-        if (q.method === 'GET' && !m[2]) { const ds = [...K.docs].filter(([k]) => k.startsWith(uid + '/')).map(([, d]) => d); return tra(200, ds.length ? { documents: ds } : {}); }
+        const duong = decodeURIComponent(u.pathname), uid = K.the.get((q.headers.authorization || '').replace('Bearer ', '')), tep = (s) => new RegExp(`^projects/${DU_AN}/databases/\\(default\\)/documents/giaDinh/([^/]+)/(may|bai|cham)(?:/([^/]+))?$`).exec(s), khoa = (t) => (t[2] === 'may' ? '' : t[2] + ':') + t[1] + '/' + t[3];
+        if (q.method === 'POST' && duong === `/v1/projects/${DU_AN}/databases/(default)/documents:batchGet`) {
+          const ds = JSON.parse(b).documents.map((n) => [n, tep(n)]); if (ds.some(([, t]) => !t || !t[3])) return loi(400, 'đường dẫn sai', 'INVALID_ARGUMENT'); if (!uid || K.chuaLuat || ds.some(([, t]) => t[1] !== uid)) return loi(403, 'Missing or insufficient permissions.', 'PERMISSION_DENIED');
+          return tra(200, ds.map(([n, t]) => (K.docs.has(khoa(t)) ? { found: K.docs.get(khoa(t)) } : { missing: n })));
+        }
+        const m = tep(duong.slice(4)); if (!m) return loi(404, 'x', 'NOT_FOUND'); if (!uid || uid !== m[1] || K.chuaLuat) return loi(403, 'Missing or insufficient permissions.', 'PERMISSION_DENIED');
+        if (q.method === 'PATCH' && m[3]) { if (b.length > 1048576) return loi(400, 'tệp quá 1 MB', 'INVALID_ARGUMENT'); const j = JSON.parse(b); for (const v of Object.values(j.fields)) if (typeof v.stringValue !== 'string') return loi(400, 'kiểu dữ liệu sai', 'INVALID_ARGUMENT'); const d = { name: u.pathname.slice(4), fields: j.fields, updateTime: new Date().toISOString() }; K.docs.set(khoa(m), d); return tra(200, d); }
+        if (q.method === 'GET' && m[3]) return K.docs.has(khoa(m)) ? tra(200, K.docs.get(khoa(m))) : loi(404, 'chưa có', 'NOT_FOUND');
+        if (q.method === 'GET' && m[2] === 'may') { const ds = [...K.docs].filter(([k]) => k.startsWith(uid + '/')).map(([, d]) => d); return tra(200, ds.length ? { documents: ds } : {}); }
       }
       loi(404, 'KHONG_CO', 'NOT_FOUND');
     });
   });
   await new Promise((r) => sv.listen(0, '127.0.0.1', r));
   return { K, cong: sv.address().port, tat: () => { sv.closeAllConnections(); sv.close(); } };
+}
+
+// Bản sao của app đã trỏ sang kho giả, kèm Chrome nối vào kho ấy. Dùng xong gọi dong()
+export async function moNhaGia() {
+  const sao = mkdtempSync(join(TAM, 'xa-')), ch = join(sao, 'app', 'cau-hinh.js');
+  for (const f of ['app', 'noi-dung', 'hinh', 'cong-cu', 'index.html', 'manifest.webmanifest', 'package.json']) cpSync(join(GOC, f), join(sao, f), { recursive: true, filter: (x) => !x.endsWith('.mp3') });
+  const moi = readFileSync(ch, 'utf8').replace(/(duAn:\s*)'[^']*'/, `$1'${DU_AN}'`).replace(/(khoa:\s*)'[^']*'/, `$1'${KHOA}'`);
+  if (!moi.includes(DU_AN) || !moi.includes(KHOA)) throw new Error('không đổi được cau-hinh.js sang kho giả');
+  writeFileSync(ch, moi);
+  const { K, cong, tat } = await moKhoGia(), app = await moApp(sao), c = await mayTinh({ kho: cong });
+  return { K, c, url: app.url, dong: async () => { await c.dong(); await app.tat(); tat(); rmSync(sao, { recursive: true, force: true }); } };
 }

@@ -6,4 +6,5 @@ import dien from './dien.js';
 import sapXep from './sap-xep.js';
 import ghep from './ghep.js';
 import timLoi from './tim-loi.js';
-export default { chon, dien, 'sap-xep': sapXep, ghep, 'tim-loi': timLoi };
+import ghepCau from './ghep-cau.js';
+export default { chon, dien, 'sap-xep': sapXep, ghep, 'tim-loi': timLoi, 'ghep-cau': ghepCau };

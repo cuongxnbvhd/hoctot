@@ -11,7 +11,7 @@ Cập nhật 26/12/2026. Thứ tự các mạch đã được chủ dự án đ�
 | 5 | Chu vi, diện tích và hình khối | **Xong**, đã đẩy lên 26/12/2026 |
 | 6 | Thống kê và xác suất | **Xong**, đã đẩy lên 26/12/2026 |
 | 7 | Lớp 9 từng bài, rồi luyện đề | Để sau, khi anh yêu cầu (26/12/2026) |
-| Văn | Trọng tâm lớp 6 đến 8 (giọng Đoan Trang, xưng cô) | **Làm tiếp theo**, đang bàn cách học |
+| Văn | Trọng tâm lớp 6 đến 8 (giọng Đoan Trang, xưng cô) | **Đang làm**: có một chặng thử trên máy này, chưa đẩy lên |
 | Văn 9, Tiếng Anh | Văn 9 đi chi tiết hơn | Để sau |
 
 ## Đã xong
@@ -130,6 +130,19 @@ Bài thi `thi-kh`: 20 câu, rải đều cả núi, nặng hơn ở kh8 và kh9.
 Bài thi `thi-tk`: đủ cả 9 chặng, nặng nhất ở tk8 (5 câu). 10 câu tổng hợp riêng, bài lời văn đã dùng tiệm sách lãi lỗ, bốc bi rồi bỏ lại, chuẩn bị quà cho vòng quay.
 
 `kiem-tra.js` còn nhắc 9 chỗ chưa theo chuẩn ở hai mạch đầu (số nhịp, vài câu khen giống nhau, hai câu ít đề). Bài đã phát hành và anh đã xem, không phải sửa; mạch mới thì phải hết nhắc.
+
+## Môn Văn, lớp 6 đến 8
+
+Bốn núi dự kiến, phiên nào làm núi nào thì xem lại sách rồi chốt chặng: **1. Từ câu đến đoạn** (mã `cau-doan`), 2. Tiếng Việt, 3. Đọc hiểu, 4. Viết bài.
+
+Núi 1 mới có chặng thử, 1 chặng, 2 ý, 28 nhịp giảng, 18 câu hỏi, 5 đề viết, khoảng 4 phút tiếng. Chưa có bài thi.
+
+| Chặng | Sách | Các ý (và chuyện mở bài) |
+|---|---|---|
+| cd1 Nêu ý kiến của em | Ngữ văn 6, tập hai, Bài 8 | Nói ý kiến, kèm lí do (Nam và Hà xin nuôi mèo); Bốn câu Ý, Lí, Ví, Kết (hai bài về làm việc nhà) |
+
+- **Việc phải xong trước khi soạn tiếp**: anh thử chụp trang vở trên iPad thật, nghe thử giọng cô.
+- Sách giáo khoa xem miễn phí ở taphuan.nxbgd.vn, bộ Kết nối tri thức. Đọc hiểu cần trọn bài văn: bài còn bản quyền không để trong kho công khai này, dự kiến để ở kho riêng của gia đình, app tải về máy. Phần này chưa làm.
 
 ## Mạch 7. Lớp 9 và luyện đề
 

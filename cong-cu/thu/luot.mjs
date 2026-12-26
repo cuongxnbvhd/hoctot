@@ -10,7 +10,7 @@ const mot = (id) => `${DAU}
  const nd=await H.taiChang('${id}'), ra={luot:0,trung:0,chung:0,cau:0,o:[0,0,0,0],hong:[]}, hong=(t)=>ra.hong.push('${id} '+t);
  const noi=(x)=>{ const {cho,goi_y,giai,...r}=x; return JSON.stringify(r); };
  for(const [loai,y] of [['kiem-tra'],['thu-thach'],...nd.y.map(y=>['y',y])]){
-  k.cau={}; k.y={}; let truoc=null; const khung=MH.KHUNG[loai], ten=loai+(y?' '+y.id:'');
+  k.cau={}; k.y={}; let truoc=null; const khung=MH.KHUNG[y&&y.viet?'viet':loai], ten=loai+(y?' '+y.id:'');
   for(let lan=0;lan<6;lan++){
    const ds=await MH.chonCau({loai,nd,y}), t=ten+' lượt '+(lan+1); ra.luot++;
    if(ds.some((m,i)=>i&&m.cau.muc<ds[i-1].cau.muc)) hong(t+': không xếp từ dễ đến khó: '+ds.map(m=>m.cau.muc));

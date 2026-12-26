@@ -24,7 +24,7 @@ const HET_PHIEN = /TOKEN_EXPIRED|INVALID_REFRESH_TOKEN|USER_NOT_FOUND|USER_DISAB
 
 async function goi(url, tt = {}) {
   // iPad cho app ngủ giữa chừng thì lời gọi có thể treo mãi, nên quá 20 giây là bỏ, lần sau gọi lại
-  const cat = new AbortController(), gio = setTimeout(() => cat.abort(), 20000);
+  const cat = new AbortController(), gio = setTimeout(() => cat.abort(), tt.lau || 20000);
   let r;
   try { r = await fetch(url, { ...tt, signal: cat.signal }); } catch (e) { const l = new Error('Chưa có mạng.'); throw l; } finally { clearTimeout(gio); }
   const j = await r.json().catch(() => ({}));
@@ -37,7 +37,8 @@ async function goi(url, tt = {}) {
 }
 const json = (b) => ({ method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(b) });
 const cua = (viec) => `https://identitytoolkit.googleapis.com/v1/accounts:${viec}?key=${encodeURIComponent(CH.khoa)}`;
-const noi = () => `https://firestore.googleapis.com/v1/projects/${CH.duAn}/databases/(default)/documents/giaDinh/${tk.uid}/may`;
+const GOC = `projects/${CH.duAn}/databases/(default)/documents`, nha = (loai) => `${GOC}/giaDinh/${tk.uid}/${loai}`, API = 'https://firestore.googleapis.com/v1/';
+const noi = () => API + nha('may');
 
 export async function dangNhap(email, matKhau, vai) {
   const j = await goi(cua('signInWithPassword'), json({ email, password: matKhau, returnSecureToken: true }));
@@ -78,6 +79,15 @@ export async function layVe() {
   const j = await goi(`${noi()}?pageSize=20`, { headers: { Authorization: `Bearer ${await layThe()}` } });
   return (j.documents || []).map((d) => ({ id: d.name.split('/').pop(), luc: d.updateTime, ten: d.fields.ten.stringValue, dang: d.fields.dang ? d.fields.dang.stringValue : '', dl: JSON.parse(d.fields.dl.stringValue) }))
     .sort((a, b) => (a.luc < b.luc ? 1 : -1));
+}
+// Bài viết tay: mỗi ảnh, mỗi nhận xét là một tệp riêng, chỉ có một chuỗi "dl". loai: 'bai' (ảnh trang vở) hoặc 'cham' (nhận xét)
+const kem = async () => ({ 'Content-Type': 'application/json', Authorization: `Bearer ${await layThe()}` }), LAU = 60000;
+export const ghiTep = async (loai, id, dl) => goi(`${API}${nha(loai)}/${id}`, { method: 'PATCH', headers: await kem(), body: JSON.stringify({ fields: { dl: { stringValue: dl } } }), lau: LAU });
+export const docTep = async (loai, id) => (await goi(`${API}${nha(loai)}/${id}`, { headers: await kem(), lau: LAU })).fields.dl.stringValue;
+// Hỏi nhiều tệp một lượt, tệp chưa có thì bỏ qua. Trả về { mã: chuỗi }
+export async function docNhieu(loai, ids) {
+  const j = await goi(`${API}${GOC}:batchGet`, { method: 'POST', headers: await kem(), body: JSON.stringify({ documents: ids.map((id) => `${nha(loai)}/${id}`) }) });
+  return Object.fromEntries(j.filter((x) => x.found).map((x) => [x.found.name.split('/').pop(), x.found.fields.dl.stringValue]));
 }
 // Cài lại app hoặc đổi máy: nhận tiếp phần của máy cũ (thay = null: bắt đầu mới)
 export function nhanTiep(id) { if (id) localStorage.setItem(KHOA_MAY, id); delete tk.cho; tk.loi = ''; tk.doi = true; ghi(); gui(); }

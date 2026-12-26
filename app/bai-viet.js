@@ -1,0 +1,105 @@
+// BÀI VIẾT TAY: danh sách bài em đã nộp, ảnh trang vở, nhận xét của bố mẹ, gửi ảnh đi và lấy nhận xét về.
+//   kho().viet.bai: [{ id, y: "cd1/a", luc, de, phe, li, anh: có ảnh, gui: đã gửi ảnh, nx: nhận xét, xem: "sau" | "xong" }]
+//   kho().viet.do:  bài đang viết dở (xem man-hinh/viet-vo.js)
+// Ảnh nặng nên để riêng trong IndexedDB, không nằm chung với tiến độ.
+import { dangXem, kho, luu, homNay, ngayISO } from './kho.js';
+import { docTep, docNhieu, ghiTep, taiKhoan } from './dong-bo.js';
+
+export const MET_VIET = { nop: 20, sua: 10 };
+const KHOA_CHAM = 'hoctot.cham';
+let cham = {};             // máy bố mẹ: nhận xét đã gửi mà máy của con chưa kịp nhận
+try { cham = JSON.parse(localStorage.getItem(KHOA_CHAM) || '{}'); } catch (e) { /* lấy lại từ kho */ }
+
+/* Ảnh */
+const mo = () => new Promise((ok, loi) => { const r = indexedDB.open('hoctot', 1); r.onupgradeneeded = () => r.result.createObjectStore('anh'); r.onsuccess = () => ok(r.result); r.onerror = () => loi(r.error); });
+async function trongKhoAnh(kieu, lam) {
+  const db = await mo();
+  try { return await new Promise((ok, loi) => { const t = db.transaction('anh', kieu), r = lam(t.objectStore('anh')); t.oncomplete = () => ok(r.result); t.onerror = t.onabort = () => loi(t.error); }); } finally { db.close(); }
+}
+export const cat = (id, anh) => trongKhoAnh('readwrite', (k) => k.put(anh, id));
+export const xoaAnh = (id) => trongKhoAnh('readwrite', (k) => (id ? k.delete(id) : k.clear())).catch(() => {});
+export const anhTrongMay = (id) => trongKhoAnh('readonly', (k) => k.get(id)).catch(() => null);
+
+// Thu ảnh lại cho vừa một tệp của kho gia đình (dưới 1 MB) mà chữ vẫn đọc được
+const TOI_DA = 700000;
+export async function thuAnh(file) {
+  const u = URL.createObjectURL(file);
+  try {
+    const a = await new Promise((ok, loi) => { const i = new Image(); i.onload = () => ok(i); i.onerror = () => loi(new Error('Ảnh này không mở được.')); i.src = u; });
+    for (const [canh, net] of [[1600, 0.72], [1600, 0.55], [1280, 0.55], [1000, 0.45]]) {
+      const k = Math.min(1, canh / Math.max(a.naturalWidth, a.naturalHeight)), c = document.createElement('canvas');
+      c.width = Math.round(a.naturalWidth * k); c.height = Math.round(a.naturalHeight * k);
+      c.getContext('2d').drawImage(a, 0, 0, c.width, c.height);
+      const s = c.toDataURL('image/jpeg', net);
+      if (s.length <= TOI_DA) return s;
+    }
+    throw new Error('Ảnh này nặng quá.');
+  } finally { URL.revokeObjectURL(u); }
+}
+
+/* Bài và nhận xét */
+export const nhanXet = (b) => b.nx || cham[b.id] || null;
+export const baiCua = (y) => kho().viet.bai.filter((b) => b.y === y).reverse();
+export const baiCho = () => kho().viet.bai.filter((b) => !nhanXet(b));
+
+// Nộp bài: cất ảnh xong mới tính là đã nộp. Bố mẹ làm thử thì không cất, không gửi
+export async function nop(b, anh) {
+  b.id = Date.now().toString(36) + Math.random().toString(36).slice(2, 6); b.luc = new Date().toISOString(); b.anh = !!anh;
+  if (anh && !dangXem()) { await cat(b.id, anh); xoaAnh('do'); }
+  kho().viet.bai.push(b); kho().viet.do = null;
+  kho().met += MET_VIET.nop; homNay().met += MET_VIET.nop; luu();
+  guiBai();
+}
+
+let dangGui = false;
+// Máy của con: gửi những ảnh còn nợ
+export async function guiBai() {
+  if (dangGui || !taiKhoan() || taiKhoan().vai !== 'hoc' || taiKhoan().cho) return;
+  dangGui = true;
+  try {
+    for (const b of kho().viet.bai) if (b.anh && !b.gui && !b.nx) { const a = await anhTrongMay(b.id); if (a) await ghiTep('bai', b.id, a); b.gui = true; luu(); }
+  } catch (e) { /* mất mạng thì lần sau gửi tiếp */ } finally { dangGui = false; }
+}
+// Lấy nhận xét về: máy của con cất hẳn vào bài, máy bố mẹ giữ tạm để biết bài nào đã xem rồi
+export async function layNhanXet() {
+  const cho = kho().viet.bai.filter((b) => !b.nx && !(dangXem() && cham[b.id]));
+  if (!cho.length || !taiKhoan() || taiKhoan().cho) return;
+  let ds;
+  try { ds = await docNhieu('cham', cho.map((b) => b.id)); } catch (e) { return; }
+  let moi = 0;
+  for (const [id, s] of Object.entries(ds)) { const nx = JSON.parse(s); moi++; if (dangXem()) cham[id] = nx; else nhan(cho.find((b) => b.id === id), nx); }
+  if (moi && dangXem()) giuCham();
+  if (moi) dispatchEvent(new Event('nhan-xet'));
+}
+const giuCham = () => localStorage.setItem(KHOA_CHAM, JSON.stringify(cham));
+export function boCham() { cham = {}; localStorage.removeItem(KHOA_CHAM); }
+
+const sach = (s) => String(s).replace(/[$*~{}|/\\<>]/g, ' ').replace(/\s+/g, ' ').trim();
+// Chữ hay viết sai thành câu ôn, hôm sau app hỏi lại
+function nhan(b, nx) {
+  b.nx = nx; b.xem = '';
+  (nx.sai || []).forEach(([x, y]) => { const ma = `chinh-ta/${sach(x)}|${sach(y)}`; if (sach(x) && sach(y) && sach(x) !== sach(y) && !kho().cau[ma]) kho().cau[ma] = { h: 0, den: ngayISO(1), d: 0, s: 0 }; });
+  luu();
+}
+// Bố mẹ chấm xong: ở máy khác thì gửi lên kho, ngay trên máy của con thì cất luôn
+export async function guiNhanXet(b, nx) {
+  if (!dangXem()) return nhan(b, nx);
+  await ghiTep('cham', b.id, JSON.stringify(nx));
+  cham[b.id] = nx; giuCham();
+}
+export async function layAnh(b) { return b.anh ? (await anhTrongMay(b.id)) || (taiKhoan() ? docTep('bai', b.id) : null) : null; }
+export function suaXong(b) { b.xem = 'xong'; kho().met += MET_VIET.sua; homNay().met += MET_VIET.sua; luu(); }
+
+// Lời nhận xét app soạn sẵn: khen một điều, dặn sửa một điều, thêm một câu về chữ viết.
+//   dat: [true, false, ...] theo từng mục chấm;  chu: 0 đọc được hết, 1 phải đoán vài chữ, 2 phải đoán nhiều
+export function soanLoi(viet, dat, chu) {
+  const uu = viet.uu_tien || viet.muc.map((_, i) => i), k = uu.find((i) => dat[i]), s = uu.find((i) => dat[i] === false);
+  return [k === undefined ? 'Con đã chịu khó viết, thế là tốt rồi.' : viet.muc[k].khen, s === undefined ? 'Bài này đủ ý rồi, lần sau con viết như thế nhé.' : viet.muc[s].sua,
+    chu === 2 ? 'Con chép lại hai dòng khó đọc nhất cho rõ.' : chu === 0 ? 'Chữ con dễ đọc.' : ''].filter(Boolean).join(' ');
+}
+
+export function khoiDongBaiViet() {
+  const di = () => { if (document.hidden) return; guiBai(); if (!dangXem()) layNhanXet(); };       // máy bố mẹ hỏi cùng lúc lấy tiến độ, xem bo-me.js
+  addEventListener('online', di); document.addEventListener('visibilitychange', di);
+  setInterval(di, 120000); di();
+}

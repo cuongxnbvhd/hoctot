@@ -12,6 +12,7 @@ export const TRA_LOI = `
      else if(c.dang==='dien'){ const v=CT.tinh(c.dap); if(c.kieu==='phan-so'){ const [t,m]=dung?[v.t,v.m]:[v.t+1n,v.m+1n]; go(String(t).replace('-','')); if(t<0n)go('-'); go('/'); go(String(m)); } else { const s=dung?CT.raThapPhan(v):'99'; go(s.replace(/[-−]/,'')); if(/[-−]/.test(s))go('-'); } }
      else if(c.dang==='sap-xep'){ (dung?c.buoc:[c.buoc[0],...c.buoc.slice(1).reverse()]).forEach(b=>bam(q('.kho-buoc .lua'),b)); }
      else if(c.dang==='ghep'){ const [a,b]=q('.cot-ghep'); c.cap.forEach((p,i)=>{ bam(a.querySelectorAll('.lua'),p[0]); bam(b.querySelectorAll('.lua'),(dung?p:c.cap[(i+1)%c.cap.length])[1]); }); }
+     else if(c.manh){ (dung?c.manh:c.thua?[c.thua[0].c,c.manh[0]]:[...c.manh].reverse()).forEach(m=>bam(q('.kho-manh .lua'),m)); }
      else { q('.bai-giai .lua')[dung?c.sai:(c.sai+1)%c.dong.length].click(); } },
    kt:()=>document.querySelector('.chan-bai .nut.lon').click(),
    nut:(t)=>[...document.querySelectorAll('button')].find(b=>b.textContent.includes(t)).click() };

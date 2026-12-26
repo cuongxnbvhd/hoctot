@@ -1,13 +1,9 @@
 // BỐ MẸ XEM TỪ XA: iPad giả, điện thoại, máy tính và một nhà khác cùng nối vào kho giả. Không đụng tới kho thật.
 //   node cong-cu/thu/xem-xa.mjs
-import { cpSync, mkdtempSync, readFileSync, rmSync, writeFileSync } from 'node:fs';
-import { join } from 'node:path';
-import { GOC, TAM, mayTinh, moApp, phieu, W } from './dk.mjs';
-import { DU_AN, KHOA, moKhoGia } from './kho-gia.mjs';
+import { phieu, W } from './dk.mjs';
+import { moNhaGia } from './kho-gia.mjs';
 import { TRA_LOI } from './tra-loi.mjs';
-const p = phieu(), dung = p.dung, sao = mkdtempSync(join(TAM, 'xa-')); for (const f of ['app', 'noi-dung', 'hinh', 'cong-cu', 'index.html', 'manifest.webmanifest', 'package.json']) cpSync(join(GOC, f), join(sao, f), { recursive: true, filter: (x) => !x.endsWith('.mp3') });
-const ch = join(sao, 'app', 'cau-hinh.js'), cu = readFileSync(ch, 'utf8'), moi = cu.replace(/(duAn:\s*)'[^']*'/, `$1'${DU_AN}'`).replace(/(khoa:\s*)'[^']*'/, `$1'${KHOA}'`); if (!moi.includes(DU_AN) || !moi.includes(KHOA)) throw new Error('không đổi được cau-hinh.js sang kho giả'); writeFileSync(ch, moi);
-const { K, cong, tat } = await moKhoGia(), app = await moApp(sao), c = await mayTinh({ kho: cong }), U = app.url, CAI = TRA_LOI;
+const p = phieu(), dung = p.dung, { K, c, url: U, dong } = await moNhaGia(), CAI = TRA_LOI;
 const ip=await c.may('iPad',1024,768,U), dt=await c.may('điện thoại',375,812,U), pc=await c.may('máy tính',1440,900,U), la=await c.may('nhà khác',1024,768,U);
 try{
 // --- iPad: đặt tên, vào phụ huynh, bật xem từ xa
@@ -64,4 +60,4 @@ K.lamMoi.clear(); await dt.mo(); dung('hết phiên thì quay về màn đầu �
 await pc.nut('Thoát'); dung('thoát xong không còn dữ liệu của con trên máy đó',await pc.doi(`document.body.innerText.includes('Bố mẹ đăng nhập để xem')&&!JSON.stringify(localStorage).includes('Minh')`));
 for(const m of [ip,dt,pc,la,ip2]) dung(`${m.ten}: không lỗi JS`,!m.loi.length,m.loi.slice(0,2).join(' || '));
 }catch(e){ p.hong("dừng giữa chừng: "+e.message); for(const m of [ip,dt,pc,la]) if(m.loi.length) console.log(m.ten,m.loi.slice(0,2)); }
-await c.dong(); await app.tat(); tat(); rmSync(sao, { recursive: true, force: true }); p.xong('Bố mẹ xem từ xa'); process.exit();
+await dong(); p.xong('Bố mẹ xem từ xa'); process.exit();

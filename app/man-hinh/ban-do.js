@@ -3,9 +3,10 @@ import { h, hinh, hinhMau, hopHoi, sao } from '../dom.js';
 import { canhBanDo } from '../canh-nui.js';
 import { saoLa } from '../nhan-vat.js';
 import { baiDo, dangXem, kho } from '../kho.js';
-import { THI, chuDiem, chuaQua, daMo, diemThi, mach, moThi, nui, taiChang, tinhTrang, viecTiep, yXong } from '../hoc-lieu.js';
+import { THI, chuDiem, chuaQua, coViet, daMo, diemThi, mach, moThi, nui, taiChang, tinhTrang, viecTiep, yXong } from '../hoc-lieu.js';
 import { bayNgay, chuoiNgay, denHan } from '../lich-on.js';
 import { cacMon, demSao, mauMon, moChonNui, theMon } from './chon-nui.js';
+import { cacBaiDaViet, moNhanXetMoi } from './nhan-xet.js';
 
 const mocTiep = () => nui.find((n) => n.met > kho().met) || null;
 
@@ -75,9 +76,10 @@ async function moChang(c) {
     h('header', {}, h('span.so-chang', {}, String(so)), h('div', {}, h('p.phu', {}, nd.sgk), h('h2', {}, nd.ten)), h('button.nut-tron', { type: 'button', 'aria-label': 'Đóng', onclick: dong }, hinh('dong'))),
     h('p', {}, nd.mo_ta),
     h('div.cac-y', {}, nd.y.map((y) => h('button.y', { type: 'button', onclick: () => di(`#/hoc/y/${c.id}/${y.id}`) },
-      h('span.o-y' + (yXong(nd, y) ? '.xong' : ''), {}, hinh(yXong(nd, y) ? 'tich' : 'sach')), h('span', {}, y.ten), h('span.phu', {}, yXong(nd, y) ? 'Học lại' : 'Nghe giảng và làm bài')))),
+      h('span.o-y' + (yXong(nd, y) ? '.xong' : ''), {}, hinh(yXong(nd, y) ? 'tich' : 'sach')), h('span', {}, y.ten), h('span.phu', {}, yXong(nd, y) ? 'Học lại' : y.viet ? 'Nghe giảng, viết vở' : 'Nghe giảng và làm bài')))),
+    cacBaiDaViet(nd),
     h('footer', {},
-      !xongHet && !t.kiemTra ? h('button.nut.vien', { type: 'button', onclick: () => di(`#/hoc/kiem-tra/${c.id}`) }, 'Kiểm tra nhanh') : null,
+      !xongHet && !t.kiemTra && !coViet(nd) ? h('button.nut.vien', { type: 'button', onclick: () => di(`#/hoc/kiem-tra/${c.id}`) }, 'Kiểm tra nhanh') : null,
       h('button.nut' + (xongHet ? '' : '.vien'), { type: 'button', onclick: () => di(`#/hoc/thu-thach/${c.id}`) }, 'Thử thách 8 câu ', sao(t.sao)))));
   document.body.append(nen);
 }
@@ -105,7 +107,7 @@ export async function manBanDo(goc) {
     h('div.khung-tap', {},
       nhieu ? h('button.nui-dang', { type: 'button', 'aria-label': `Đang leo: ${m.ten}. Chạm để chọn núi khác`, onclick: () => moChonNui(m, doi) }, tenNui, h('span.doi-nui', {}, hinh('xuong'))) : h('div.nui-dang', {}, tenNui),
       tiep ? h('div.viec-tiep', {}, h('p.phu', {}, choThi ? 'Đã qua mọi chặng' : tiep.chang.ten), h('h2', {}, tiep.ten),
-        h('p', {}, `${{ 'kiem-tra': 'Vài câu ngắn', y: 'Nghe giảng, làm bài', thi: `${THI.cau} câu, có chấm điểm` }[tiep.loai] || '8 câu trộn cả chặng'}, ${tiep.phut} phút`),
+        h('p', {}, `${{ 'kiem-tra': 'Vài câu ngắn', y: tiep.viec, thi: `${THI.cau} câu, có chấm điểm` }[tiep.loai] || '8 câu trộn cả chặng'}, ${tiep.phut} phút`),
         h('button.nut.lon', { type: 'button', onclick: () => { if (choThi) { if (baiDo(m.id)) diThi(m); else moThiTam(m); } else location.hash = `#/hoc/${tiep.loai}/${tiep.chang.id}${tiep.y ? '/' + tiep.y.id : ''}`; } }, hinh('phat'), tiep.loai === 'y' ? 'Học tiếp' : choThi ? (baiDo(m.id) ? 'Làm tiếp' : 'Vào thi') : 'Bắt đầu'))
         : h('div.viec-tiep', {}, h('h2', {}, 'Em đã lấy đủ sao của núi này'), h('p', {}, 'Vài ngày nữa app sẽ nhắc ôn lại.'), nhieu ? h('button.nut.lon', { type: 'button', onclick: () => moChonNui(m, doi) }, 'Chọn núi khác') : null)));
   const theOn = on.length ? h('div.the-viec.on' + (uuTienOn ? '.gap' : ''), {}, hinhMau('on'), h('div', {}, h('h2', {}, `${on.length} câu cần ôn`), h('p', {}, 'Vài phút là xong')),
@@ -127,6 +129,7 @@ export async function manBanDo(goc) {
           qua ? h('p.qua', {}, hinhMau('qua'), h('span', {}, kho().met >= qua.met ? `Đã đạt ${so(qua.met)} m, nhớ nhận quà: ${qua.qua}` : `${qua.qua} khi tới ${so(qua.met)}\u00a0m`)) : null)))));
   const ve = () => veBanDo(khung, m, tiep, (c) => (daMo(m, c) ? moChang(c) : baoKhoa(m, c)), () => (moThi(m) ? moThiTam(m) : baoKhoa(m)));
   ve();
+  if (!dangXem()) moNhanXetMoi();
   let w = khung.clientWidth;
   const theo = () => { if (khung.isConnected && khung.clientWidth !== w) { w = khung.clientWidth; ve(); } };
   addEventListener('resize', theo);

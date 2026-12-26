@@ -1,6 +1,6 @@
 # Soạn bài: chuẩn và cách viết
 
-Đọc trọn file này trước khi viết dòng nội dung đầu tiên. Các mạch đã làm đều theo chuẩn này; làm mạch mới thì theo y như vậy, không tự nghĩ ra chuẩn khác.
+Đọc trọn file này trước khi viết dòng nội dung đầu tiên. Môn Văn đọc thêm mục 11. Các mạch đã làm đều theo chuẩn này; làm mạch mới thì theo y như vậy, không tự nghĩ ra chuẩn khác.
 
 Mẫu để bắt chước: `noi-dung/toan/lop-6/ps1.json` ý a (bài mở đầu, anh đã nghe và duyệt; bắt chước giọng giảng, đừng theo số nhịp, bài này hơi dài), `noi-dung/toan/lop-8/ps7.json` ý b (bài lớp 8 nối với lớp 6), `noi-dung/toan/lop-6/pt1.json` (bài mới nhất về cách soạn).
 
@@ -25,7 +25,7 @@ Bản đầu tiên từng bị chê là như máy đọc. Bản được duyệt
 
 Cách viết:
 
-- Như đang nói với một em. Toán xưng thầy, Văn sau này xưng cô, gọi "em". Câu ngắn, có hỏi, có ngắt. Đọc to lên, thấy ngượng miệng thì sửa.
+- Như đang nói với một em. Toán xưng thầy, Văn xưng cô, gọi "em". Câu ngắn, có hỏi, có ngắt. Đọc to lên, thấy ngượng miệng thì sửa.
 - Mỗi nhịp một ý nhỏ, 2 đến 4 câu ngắn, `noi` không quá 180 ký tự kể cả dấu cách.
 - Mỗi ý có ít nhất một chỗ dừng cho em nghĩ (`cho`) và một câu em tự làm (`chon` có chấm).
 - So sánh gần gũi: chia bánh, phân số mặc áo. Kéo bài cũ sang bài mới: "bài này là bài lớp sáu có thêm chữ". Chuyện nào đã dùng thì xem ở LO-TRINH.md, mạch sau chọn chuyện khác.
@@ -48,7 +48,7 @@ Cách viết:
 
 ## 4. Viết công thức
 
-Đặt giữa hai dấu `$`. In đậm bằng `**chữ**`, xuống dòng bằng `\n`.
+Đặt giữa hai dấu `$`. In đậm bằng `**chữ**`, gạch bỏ bằng `~~chữ~~` (chỉ ngoài `$`), xuống dòng bằng `\n`.
 
 | Viết | Hiện ra |
 |---|---|
@@ -111,6 +111,8 @@ Cách viết:
 | `"hinh": {"loai": "toado", "x": [-3, 4], "y": [-2, 4], "diem": [...], "duong": [...]}` | mặt phẳng toạ độ, xem dưới bảng này |
 | `"hinh": {"loai": "phang", "diem": {...}, "doan": "ABCA"}` | hình phẳng và hình khối: điểm, đoạn, góc, đa giác, hình tròn, hình hộp, hình chóp, xem dưới bảng này |
 | `"hinh": {"loai": "cot", ...}` | biểu đồ `cot`, `doan`, `quat`, `tranh`, và đồ vật `vat` (bi, thẻ, xúc xắc), xem **Biểu đồ và đồ vật** dưới đây |
+| `"hinh": {"loai": "cau", "manh": [["Con muốn nuôi mèo", "ý kiến"], ["vì"], ["nhà nhiều chuột", "lí do"]]}` | câu tách phần, có tên dưới mỗi phần; mảnh không có tên là chữ nối, tô cam |
+| `"hinh": {"loai": "vo", "dong": ["...", "..."], "nhan": ["Ý", "Lí"], "sang": [1]}` | trang vở kẻ dòng; `nhan` là chữ ở lề (bỏ được), `sang` làm nổi vài dòng, đếm từ 0 |
 | `"cho": 4` | nói xong thì im lặng 4 giây cho em nghĩ (thường 3 đến 6), có nút "Em nghĩ xong rồi" |
 | `"dang": "mung"` | dáng chú sao la: `chao`, `noi`, `nghi`, `mung`, `dong-vien`, `leo` |
 
@@ -180,7 +182,7 @@ Máy chỉ soát được đáp án khi `bang` của nhịp ấy là **đúng m�
 
 Lựa chọn là phương trình mà trên bảng không có phương trình gốc thì ghi thêm `"nghiem": "3"`. Câu hỏi rút gọn thì ghi `"toi_gian": true`, để lựa chọn đúng giá trị mà chưa gọn hết vẫn tính là chưa đúng.
 
-## 7. Năm dạng câu hỏi
+## 7. Sáu dạng câu hỏi
 
 Câu nào cũng có `id` (chữ của ý và số, như `a1`, không trùng trong chặng), `dang`, `muc`, `de`, `goi_y`, `giai`, thêm `hinh` nếu cần. Gõ sai tên trường thì công cụ soát báo ngay.
 
@@ -190,7 +192,8 @@ Câu nào cũng có `id` (chữ của ý và số, như `a1`, không trùng tron
 | `dien` điền số | `dap`: số nguyên nhiều nhất 6 chữ số; số thập phân hữu hạn viết `"2,5"` hay `"{,a/b}"`. `kieu`: `"phan-so"` thì có ô tử và ô mẫu. `toi_gian`: bắt rút gọn. `truoc`, `don_vi`: chữ trước và sau ô | 3 |
 | `sap-xep` xếp các bước | `buoc`: 3 đến 5 bước, viết đúng thứ tự, app tự xáo | 3 |
 | `ghep` ghép cặp | `cap`: 4 cặp `["trái", "phải"]`, mỗi vế trái chỉ khớp đúng một vế phải | 3 |
-| `tim-loi` bắt lỗi | `dong`: 3 đến 5 dòng, đúng một dòng sai. `sai`: dòng sai, **đếm từ 0**, câu thay thì sai ở dòng khác. `sua`: viết lại cho đúng. `khong_kiem`: tắt soát | 2 |
+| `tim-loi` bắt lỗi | `dong`: 3 đến 5 dòng, đúng một dòng sai. `sai`: dòng sai, **đếm từ 0**, câu thay thì sai ở dòng khác. `sua`: viết lại cho đúng. `vi`: lời giải thích cho từng dòng không sai, dòng sai để `null` (bỏ được). `khong_kiem`: tắt soát | 2 |
+| `ghep-cau` ghép mảnh thành câu | `manh`: 3 đến 5 mảnh, viết đúng thứ tự. `thua`: 1, 2 mảnh thừa, mỗi cái `{"c", "vi"}`. `cach`: mọi cách xếp khác cũng đúng, viết `"vì \| trời mưa, \| em ở nhà"`. App tự viết hoa đầu câu, thêm dấu chấm | 3 |
 
 Làm sai một lần thì gợi ý kế tiếp tự hiện. Kiểm tra nhanh và Thử thách chỉ được làm một lần, không có gợi ý.
 
@@ -296,3 +299,31 @@ Với `tim-loi`, các dòng phải là một chuỗi biểu thức bằng nhau h
 - [ ] Bài thi: tự làm trọn một đề trên app như em học sinh, có câu nào vượt bài giảng, có hết trong khoảng 25 phút không?
 - [ ] Danh sách "chưa theo chuẩn soạn bài" của `kiem-tra.js` đã hết chưa?
 - [ ] Đã mở ảnh chụp ra xem bằng mắt cả bảng lẫn câu hỏi chưa?
+
+## 11. Riêng môn Văn
+
+Mẫu: `noi-dung/van/lop-6/cd1.json`. Mọi chuẩn ở trên vẫn giữ, khác ở mấy điểm sau.
+
+**Giảng.** Cô viết mẫu ngay trên bảng: viết một câu dở, nói chỗ chưa ổn, gạch đi (`~~chữ~~`), viết lại. Em thấy cô cũng sửa thì bớt sợ viết. Chuyện trong bài là chuyện nhỏ ở nhà, ở lớp. Trích câu của tác giả thì ngắn thôi, ghi tên bài, tên tác giả.
+
+**Câu hỏi.** Hầu hết là câu bằng lời, máy không soát được, nên phải tự rà hết. Chỗ hay hỏng nhất là `ghep-cau`: thử xếp các mảnh theo mọi thứ tự, kể cả dùng mảnh thừa. Ra thêm một câu nghe được thì đưa vào `cach`, hoặc đổi mảnh. Câu "A vì B" thì đừng để thừa chữ "nên", vì "B nên A" cũng đúng. `tim-loi` thì đặt `khong_kiem` và viết `vi`.
+
+**Viết vào vở.** Ý nào có `viet` thì sau 5 câu hỏi (1 dễ, 2 vừa, 2 nâng cao) em sang phần viết: chọn đề, chọn ý kiến, chọn lí do; ghép câu; viết tay; tự soát; chụp trang vở. Nộp bài rồi mới tính là học xong ý ấy.
+
+```json
+"viet": {
+  "ghep": "Em ghép các mảnh thành câu Lí. Có một mảnh thừa đấy.",
+  "khung": [{ "ten": "Ý", "viec": "Em chọn bên nào? Nói thẳng ra.", "dau": "Em nghĩ …" }],
+  "goi_y": ["Hiện từng câu khi em bấm Em bí quá"], "soat": ["Từng dòng em tự đánh dấu trước khi chụp"],
+  "hai_bai": { "hoi": "", "chung": ["bài khen chung chung"], "that": ["bài có chuyện thật"], "khen": "", "nhac": "" },
+  "muc": [{ "ten": "Ý", "dat": "thế nào là đạt", "chua": "thế nào là chưa", "khen": "Lời khen gửi con.", "sua": "Lời dặn gửi con.", "sua_ngan": "việc em phải sửa, viết gọn" }], "uu_tien": [0],
+  "de": [{ "hoi": "Đề bài?", "phe": [{ "ten": "Nên", "mau": ["đáp án mẫu, mỗi câu một dòng"], "li": [{ "c": "Lí do, viết gọn", "manh": [], "thua": [], "cach": [] }] }] }]
+}
+```
+
+- `mau` là đáp án mẫu bố mẹ xem lúc chấm: phe nào cũng phải có, số câu đúng bằng số dòng của `khung`. `dat`, `chua` viết cho người không dạy Văn đọc là chấm được.
+- `uu_tien` là thứ tự mục nào đáng khen, đáng dặn trước. App ghép sẵn một lời khen với một lời dặn, bố mẹ sửa lại được.
+- `dat`, `chua`, `khen`, `sua` là lời bố mẹ, gọi "con". `viec`, `soat`, `sua_ngan` là lời app, gọi "em". `dau` trong `khung` phải hợp với mọi đề của ý ấy.
+- `hai_bai` bỏ được. Đề có từ hai phe trở lên, phe nào cũng viết được, không có phe "đúng".
+- **Đã phát hành thì không đổi thứ tự** `de`, `phe`, `li`, `muc`: bài đã nộp nhớ theo số thứ tự. Thêm thì thêm vào cuối.
+- Bài đầu viết 1 đến 4 câu, sau lên 8 đến 10 câu, rồi cả bài.

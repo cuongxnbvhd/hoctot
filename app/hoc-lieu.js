@@ -18,8 +18,17 @@ export async function khoiTao() {
 export const timChang = (id) => noi[id];
 export const taiChang = (id) => (daTai[id] = daTai[id] || tai(`${noi[id].mach.mon.thu_muc}/${noi[id].chang.file}`).catch((e) => { delete daTai[id]; throw e; }));
 
+// Chữ em hay viết sai, bố mẹ ghi lại lúc chấm bài: mã "chinh-ta/<chữ sai>|<chữ đúng>", không nằm trong file nào
+const CHINH_TA = { chang: { id: 'chinh-ta', ten: 'Chính tả' }, y: { id: 'chinh-ta', ten: 'Chữ em hay viết nhầm', ghi_nho: ['Viết xong, đọc lại một lượt chỉ để soi chính tả.'] } };
+function cauChinhTa(ma, [sai, dung]) {
+  return { ma, ...CHINH_TA, cau: { id: 'chinh-ta', dang: 'chon', muc: 1, de: 'Cách viết nào đúng?', dung, nhieu: [{ c: sai, vi: `Lần trước em viết "${sai}" trong vở. Viết đúng là "${dung}".` }], giai: [`Viết đúng là **${dung}**. Em viết chữ này ra nháp ba lần cho quen tay.`] } };
+}
+// Môn của một câu, để lượt học môn nào chỉ ôn xen câu của môn ấy
+export const monCua = (ma) => { const id = ma.split('/')[0]; return id === 'chinh-ta' ? 'van' : noi[id] && noi[id].mach.mon.id; };
+
 export async function timCau(ma) {
   const [id, idCau] = ma.split('/');
+  if (id === 'chinh-ta') return cauChinhTa(ma, idCau.split('|'));
   if (!noi[id]) return null;
   const c = await taiChang(id);
   for (const y of c.y) { const cau = y.cau.find((x) => x.id === idCau); if (cau) return { ma, cau, y, chang: c }; }
@@ -39,16 +48,20 @@ export const moThi = (m) => !!m.thi && !chuaQua(m);
 export const diemThi = (m) => kho().thi[m.id] || null;
 export const chuDiem = (x) => x.toLocaleString('vi-VN');
 
+// Chặng có phần viết vở thì phải viết mới qua được, nên không mời "Kiểm tra nhanh"
+export const coViet = (nd) => nd.y.some((y) => y.viet);
 // Việc nên làm tiếp trong một mạch
 export async function viecTiep(m) {
+  const dang = kho().viet.do, cd = dang && m.chang.find((c) => c.id === dang.y.split('/')[0]);
+  if (cd) { const y = (await taiChang(cd.id)).y.find((k) => k.id === dang.y.split('/')[1]); if (y) return { loai: 'y', chang: cd, y, ten: 'Viết tiếp bài đang dở', phut: 8, viec: 'Làm tiếp từ chỗ vừa nghỉ' }; }
   for (const c of m.chang) {
     const t = tinhTrang(c.id);
     if (t.sao > 0) continue;
     const nd = await taiChang(c.id);
     const y = nd.y.find((k) => !yXong(nd, k));
     const batDau = nd.y.some((k) => yXong(nd, k));
-    if (!batDau && !t.kiemTra) return { loai: 'kiem-tra', chang: c, ten: 'Kiểm tra nhanh', phut: 4 };
-    if (y) return { loai: 'y', chang: c, y, ten: y.ten, phut: 12 };
+    if (!batDau && !t.kiemTra && !coViet(nd)) return { loai: 'kiem-tra', chang: c, ten: 'Kiểm tra nhanh', phut: 4 };
+    if (y) return { loai: 'y', chang: c, y, ten: y.ten, phut: y.viet ? 20 : 12, viec: y.viet ? 'Nghe giảng, viết vở' : 'Nghe giảng, làm bài' };
     return { loai: 'thu-thach', chang: c, ten: 'Thử thách lên đỉnh chặng', phut: 8 };
   }
   const thi = (ten) => ({ loai: 'thi', mach: m, ten, phut: THI.phut }), t = diemThi(m);

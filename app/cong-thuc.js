@@ -166,7 +166,7 @@ export function veCongThuc(chuoi) {
 export function chuHtml(s) {
   return String(s).split('$').map((p, i) => (i % 2
     ? veCongThuc(p)
-    : an(p).replace(/\*\*(.+?)\*\*/g, '<strong>$1</strong>').replace(/\n/g, '<br>'))).join('');
+    : an(p).replace(/\*\*(.+?)\*\*/g, '<strong>$1</strong>').replace(/~~(.+?)~~/g, '<s>$1</s>').replace(/\n/g, '<br>'))).join('');
 }
 
 // ---------- Tính (phân số chính xác tuyệt đối, không làm tròn) ----------

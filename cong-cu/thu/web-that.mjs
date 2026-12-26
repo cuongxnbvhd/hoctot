@@ -12,7 +12,8 @@ for (const d of cacChang([])) if (!web.some(([f]) => f.endsWith(`/${d.id}.json`)
 p.dung('trang thật đúng là bản trên máy này', web.length && !lech.length, `lệch ${lech.length} file: ${lech.slice(0, 5).join(', ')}. Xem GitHub Actions đã phát hành xong chưa (gh run list), hỏng thì chạy lại: gh workflow run phat-hanh.yml`);
 let c = await mayTinh({ them, giuHoSo: true }), m = await c.may('iPad', 1024, 768, U, true);
 await m.mo(); p.dung('mở được trang thật', await m.doi(`!!document.querySelector('#ten')`, 15000));
-const t0 = Date.now(); p.dung('báo đã tải đủ', await m.doi(`document.querySelector('.bao-nho')?.innerText.includes('Đã tải đủ')`, 150000)); console.log(`     sau ${((Date.now() - t0) / 1000).toFixed(0)} giây`);
+const t0 = Date.now(); p.dung('báo đã tải đủ', await m.doi(`document.querySelector('.bao-nho')?.innerText.includes('Đã tải đủ')`, 60000 + web.length * 250));      // GitHub trả chừng 8 đến 40 file mỗi giây, tuỳ lúc
+ console.log(`     sau ${((Date.now() - t0) / 1000).toFixed(0)} giây`);
 await m.kho({ tieng: true, tocDo: 1 }); await W(800); p.dung('không lỗi JS', !m.loi.length, m.loi.join()); await c.dong();
 c = await mayTinh({ them: [...them, '--host-resolver-rules=MAP * ~NOTFOUND , EXCLUDE 127.0.0.1', '--disk-cache-size=1'], hoSo: c.hoSo }); m = await c.may('iPad', 1024, 768, U, true); await m.mo();
 p.dung('cắt mạng, mở lại vẫn được', (await m.chu()).includes('Minh')); p.dung('mạng đã cắt thật', await m.js(`try{await fetch('https://github.com/?'+Date.now(),{mode:'no-cors'});return false}catch(e){return true}`));

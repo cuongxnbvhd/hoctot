@@ -82,7 +82,7 @@ node cong-cu/thu/chay.mjs --app             thử khung: lượt học, bài thi
 node cong-cu/thu/bai-giang.mjs pt1          chỉ thử phần giảng (cau-hoi.mjs: câu hỏi, tieng.mjs: tiếng, luot.mjs: học đi học lại sáu lượt)
 node cong-cu/thu/thi.mjs                    chỉ thử bài thi: ra đề, làm, nộp, chấm, thi lại, biển trên bản đồ; nửa phút
 node cong-cu/thu/chup.mjs pt1/a [--cau]     ảnh ghép mọi nhịp giảng, hoặc mọi câu hỏi kể cả câu thay
-node cong-cu/thu/web-that.mjs [pt1]         thử trang thật sau khi đẩy, khoảng 2 phút
+node cong-cu/thu/web-that.mjs [pt1]         thử trang thật sau khi đẩy, tải trọn app như iPad mới nên mất 1 đến 8 phút, chạy nền
 ```
 
 Mã bài thi như `thi-pt` dùng được ở `kiem-tra`, `chay`, `cau-hoi`, `chup` như một chặng. Thêm `--co=768x1024` cho `bai-giang`, `cau-hoi`, `chup` để đổi cỡ màn. Ảnh nằm ở thư mục tạm `hoc-tot-thu`, lệnh nào cũng in ra đường dẫn. Cần Node 22 trở lên và Chrome, máy này có đủ.

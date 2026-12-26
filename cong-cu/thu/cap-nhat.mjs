@@ -24,7 +24,7 @@ try {
   p.dung('đang nghe giảng: tải ngầm, không cắt ngang', await ip.js(`return window.dau===1&&location.hash==='${bai}'`) && (await ban()).includes(b3)); await ip.js(`location.hash='#/'`); p.dung('về bản đồ thì đổi sang bài mới', await ip.doi(`!window.dau&&document.body.innerText.includes('(mới 3)')`));
 
   await W(500); await ip.js(`window.dau=1`); doiTen(' (mới 4)'); goi(); const f = join(sao, 'noi-dung', mon.thu_muc, 'muc-luc.json'), tot = readFileSync(f, 'utf8'); writeFileSync(f, tot + ' '); await goiLai(); await W(3000);
-  p.dung('file tải về chưa khớp: giữ nguyên bản cũ', await ip.js(`return window.dau===1&&document.body.innerText.includes('(mới 3)')`)); writeFileSync(f, tot); await goiLai(); p.dung('lần sau tải đủ thì đổi', await ip.doi(`document.body.innerText.includes('(mới 4)')`, 15000)); await W(500);
+  p.dung('file tải về chưa khớp: giữ nguyên bản cũ', await ip.js(`return window.dau===1&&document.body.innerText.includes('(mới 3)')`)); writeFileSync(f, tot); p.dung('hỏng thoáng qua thì tự thử lại, tải đủ thì đổi', await ip.doi(`document.body.innerText.includes('(mới 4)')`, 15000)); await W(500);
 
   await app.tat(); await ip.mo(); p.dung('tắt mạng vẫn mở được bản mới nhất', (await ip.chu()).includes('(mới 4)'));
   const thieu = await ip.js(`let t=0;for(const mon of await (await fetch('noi-dung/mon.json')).json()){ if(!mon.giong) continue; const d=(await (await fetch('noi-dung/am-thanh/'+mon.id+'.json')).json()).loi; for(const v of Object.values(d)){ const r=await fetch('noi-dung/am-thanh/'+v.f).catch(()=>null); if(!r||!r.ok||(await r.blob()).size<3000) t++; } } return t`); p.dung('tắt mạng vẫn đủ mọi file tiếng', thieu === 0, 'thiếu ' + thieu);

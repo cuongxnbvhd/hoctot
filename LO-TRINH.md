@@ -1,6 +1,6 @@
 # Lộ trình nội dung
 
-Cập nhật 26/12/2026. Thứ tự các mạch đã được chủ dự án đồng ý. Danh sách chặng của mạch chưa làm là dự kiến, phiên nào làm mạch đó thì xem lại sách rồi chốt. Tên và số bài theo mục lục sách Kết nối tri thức với cuộc sống.
+Cập nhật 27/12/2026. Thứ tự các mạch đã được chủ dự án đồng ý. Danh sách chặng của mạch chưa làm là dự kiến, phiên nào làm mạch đó thì xem lại sách rồi chốt. Tên và số bài theo mục lục sách Kết nối tri thức với cuộc sống.
 
 | Mạch | Nội dung | Tình trạng |
 |---|---|---|
@@ -11,7 +11,7 @@ Cập nhật 26/12/2026. Thứ tự các mạch đã được chủ dự án đ�
 | 5 | Chu vi, diện tích và hình khối | **Xong**, đã đẩy lên 26/12/2026 |
 | 6 | Thống kê và xác suất | **Xong**, đã đẩy lên 26/12/2026 |
 | 7 | Lớp 9 từng bài, rồi luyện đề | Để sau, khi anh yêu cầu (26/12/2026) |
-| Văn | Trọng tâm lớp 6 đến 8 (giọng Đoan Trang, xưng cô) | **Đang làm**: có một chặng thử trên máy này, chưa đẩy lên |
+| Văn | Trọng tâm lớp 6 đến 8, bốn núi (giọng Đoan Trang, xưng cô) | **Núi 1 xong** trên máy này, chưa đẩy lên. Làm tiếp núi 2 khi anh ra lệnh |
 | Văn 9, Tiếng Anh | Văn 9 đi chi tiết hơn | Để sau |
 
 ## Đã xong
@@ -133,16 +133,123 @@ Bài thi `thi-tk`: đủ cả 9 chặng, nặng nhất ở tk8 (5 câu). 10 câu
 
 ## Môn Văn, lớp 6 đến 8
 
-Bốn núi dự kiến, phiên nào làm núi nào thì xem lại sách rồi chốt chặng: **1. Từ câu đến đoạn** (mã `cau-doan`), 2. Tiếng Việt, 3. Đọc hiểu, 4. Viết bài.
+Khảo sát sách Ngữ văn 6, 7, 8 Kết nối tri thức và đề kiểm tra ngày 27/12/2026, rồi chia lại thành bốn núi cho học sinh mất gốc. **Phiên nào làm núi nào thì đọc mục này, xem lại sách, chốt chặng, rồi làm theo CLAUDE.md mục 4 và SOAN-BAI.md mục 11.** Sách mỗi lớp 10 bài, bài nào cũng trộn đọc, tiếng Việt, viết. Em mất gốc học theo thứ tự ấy thì rối, nên gom lại theo việc phải làm được, mỗi núi đi từ lớp 6 lên lớp 8:
 
-Núi 1 mới có chặng thử, 1 chặng, 2 ý, 28 nhịp giảng, 18 câu hỏi, 5 đề viết, khoảng 4 phút tiếng. Chưa có bài thi.
+| Núi | Leo xong thì em làm được gì | Lấy điểm ở đâu trong đề | Tình trạng |
+|---|---|---|---|
+| 1. Từ câu đến đoạn (`cau-doan`) | Viết câu không cụt, đoạn 8 câu có bằng chứng | Câu trả lời tự luận, và là nền của bài viết | **Xong** trên máy này, chưa đẩy lên |
+| 2. Tiếng Việt (`tieng-viet`) | Hiểu nghĩa từ, gọi tên biện pháp tu từ và nói được tác dụng | 2 đến 3 câu trong phần đọc hiểu | Chưa làm, **làm tiếp theo** |
+| 3. Đọc hiểu (`doc-hieu`) | Đọc một bài lạ, trả lời được trắc nghiệm và tự luận ngắn | Phần đọc hiểu, 5 đến 6 điểm | Chưa làm |
+| 4. Viết bài (`viet-bai`) | Viết trọn bài văn có mở, thân, kết | Phần viết, 4 đến 5 điểm | Chưa làm |
+
+Cách học của cả bốn núi như núi 1: nghe cô giảng, làm vài câu, viết vào vở theo khung có tên từng câu, tự soát, chụp, bố mẹ chấm. Núi sau dùng lại khung của núi trước, đừng đặt tên mới cho việc cũ: **Ý, Lí, Ví, Kết** (cd1), **mắt, tai, mũi, tay** (cd3), **báo tin, cho thấy** (cd4), **Tên, Chọn, Thấy, Nhớ, Kết** (cd6), **câu chủ đề là cái ô** (cd7), **Khác, Đáp** (cd8).
+
+### Núi 1. Từ câu đến đoạn (mã `cau-doan`)
+
+8 chặng, 16 ý, 197 nhịp giảng, 130 câu hỏi, 9 phần viết vở với 21 đề, khoảng 31 phút tiếng.
 
 | Chặng | Sách | Các ý (và chuyện mở bài) |
 |---|---|---|
-| cd1 Nêu ý kiến của em | Ngữ văn 6, tập hai, Bài 8 | Nói ý kiến, kèm lí do (Nam và Hà xin nuôi mèo); Bốn câu Ý, Lí, Ví, Kết (hai bài về làm việc nhà) |
+| cd1 Nêu ý kiến của em | Ngữ văn 6, tập hai, Bài 8 | Nói ý kiến, kèm lí do (Nam và Hà xin nuôi mèo), viết 2 câu; Bốn câu Ý, Lí, Ví, Kết (hai bài về làm việc nhà), viết 4 câu |
+| cd2 Câu đủ ý, đúng dấu | Ngữ văn 6, tập một, Bài 3 | Câu phải có ai và làm gì (mẩu giấy năm chữ trên tủ lạnh); Dấu chấm, dấu phẩy đúng chỗ (viết một mạch quên chấm, dấu phẩy cứu con bò), viết 3 câu |
+| cd3 Thêm chi tiết cho câu | Ngữ văn 6, tập một, Bài 5 | Hỏi thêm cho câu rõ hơn (con mèo ngủ); Tả bằng mắt, tai, mũi, tay (tới đầu ngõ đã biết nhà nấu gì), viết 4 câu |
+| cd4 Kể một chuyện nhỏ | Ngữ văn 6, tập một, Bài 1 | Kể đúng thứ tự (Nam mất xe đạp, nồi cá kho cháy); Kể cho người ta thấy (làm vỡ lọ hoa), viết 5 câu |
+| cd5 Nối câu cho liền mạch | Ngữ văn 7, tập hai, Bài 7 | Thay chữ cho khỏi lặp (đếm chữ con mèo); Chữ nối giữa các câu (toa tàu và cái móc), viết 5 câu |
+| cd6 Cảm nghĩ về bài thơ | Ngữ văn 7, tập một, Bài 2 | Chọn một hình ảnh mình thích (ca dao hoa sen); Đoạn cảm nghĩ năm câu (hai bạn cùng viết về hoa sen), viết 5 câu |
+| cd7 Câu chủ đề của đoạn | Ngữ văn 8, tập một, Bài 3 | Tìm câu chủ đề (tóm lại là sao hả con, cái ô); Diễn dịch và quy nạp (khoe tin vui, đôi bàn tay bố), viết 6 câu |
+| cd8 Đoạn văn hoàn chỉnh | Ngữ văn 8, tập một, Bài 3 | Song song và phối hợp (đoạn văn không có ô, hoa bốn mùa); Đoạn tám câu có bằng chứng (nên dạy bơi), viết 8 câu |
 
-- **Việc kế tiếp**: soạn trọn núi 1 kèm bài thi, khi anh ra lệnh. Anh chưa cho biết đã thử chụp trang vở trên iPad thật và nghe giọng cô hay chưa: hỏi lại lúc bắt đầu, vì hai điều này hỏng thì phải sửa ở mọi chặng.
-- Sách giáo khoa xem miễn phí ở taphuan.nxbgd.vn, bộ Kết nối tri thức. Đọc hiểu cần trọn bài văn: bài còn bản quyền không để trong kho công khai này, dự kiến để ở kho riêng của gia đình, app tải về máy. Phần này chưa làm.
+Bài thi `thi-cd`: nặng hơn ở cd5, cd7, cd8. 9 câu tổng hợp riêng, chia hai phần "Sửa câu, nối câu" và "Nhận ra và xây đoạn". Bài thi không có phần viết tay.
+
+Đã trích: ca dao hoa sen, ca dao công cha nghĩa mẹ, Thu điếu (Nguyễn Khuyến), Bánh trôi nước (Hồ Xuân Hương), Qua Đèo Ngang (Bà Huyện Thanh Quan), Cảnh khuya (Hồ Chí Minh), Mẹ (Trần Quốc Minh, hai câu), Hai đứa trẻ (Thạch Lam, một câu).
+
+### Núi 2. Tiếng Việt (mã `tieng-viet`, chặng `tv1`…), dự kiến
+
+Không học thuộc định nghĩa. Gặp chữ nào thì hỏi: nó nghĩa gì ở câu này, bỏ đi thì mất gì. Câu trả lời về biện pháp tu từ luôn theo ba bước **gọi tên, chỉ ra chữ nào, nói nó cho mình thấy gì**, dùng lại Chọn và Thấy của cd6. Từ tv5 thì viết vào vở câu trả lời 3 câu ấy, vì đề hỏi đúng kiểu này.
+
+| Chặng | Sách | Các ý |
+|---|---|---|
+| tv1 Từ và nghĩa của từ | Lớp 6 Bài 1; lớp 7 Bài 1, 2 | Từ đơn, từ ghép, từ láy; Đoán nghĩa nhờ các chữ đứng cạnh |
+| tv2 Một chữ, nhiều nghĩa | Lớp 6 Bài 4; lớp 7 Bài 4 | Từ nhiều nghĩa; Từ đồng âm; Chọn chữ hợp chỗ, chữ khen và chữ chê |
+| tv3 Hán Việt, từ mượn, thành ngữ | Lớp 6 Bài 9; lớp 7 Bài 6, 9; lớp 8 Bài 4 | Những tiếng Hán Việt hay gặp trong đề; Từ mượn dùng lúc nào; Thành ngữ hay hỏi |
+| tv4 Cụm từ và trạng ngữ | Lớp 6 Bài 3, 8; lớp 7 Bài 1 | Nở một từ thành một cụm; Trạng ngữ nói lúc nào, ở đâu, vì sao (nối từ cd2, cd3) |
+| tv5 So sánh, nhân hoá | Lớp 6 Bài 1, 2; lớp 7 Bài 2, 4 | So sánh; Nhân hoá; Viết 3 câu nêu tác dụng |
+| tv6 Ẩn dụ, hoán dụ | Lớp 6 Bài 2, 4 | Ẩn dụ là so sánh giấu một vế; Hoán dụ, và cách khỏi lẫn với ẩn dụ |
+| tv7 Lặp, dồn, phóng to, nói nhẹ | Lớp 6 Bài 7; lớp 7 Bài 2, 6; lớp 8 Bài 2, 5 | Điệp ngữ, liệt kê; Nói quá, nói giảm; Đảo ngữ, câu hỏi tu từ |
+| tv8 Những loại từ đề hay hỏi | Lớp 7 Bài 3, 5; lớp 8 Bài 1, 2, 6 | Tượng hình, tượng thanh; Số từ, phó từ, trợ từ, thán từ (chỉ cần nhận ra); Từ địa phương, biệt ngữ |
+| tv9 Câu và dấu câu | Lớp 6 Bài 5, 6; lớp 7 Bài 5, 7; lớp 8 Bài 5, 8, 9 | Câu hỏi, câu khiến, câu cảm, câu kể, câu phủ định; Nói thẳng và nói ý; Ngoặc kép, gạch ngang, chấm phẩy, chấm lửng |
+
+Trọng tâm bài thi `thi-tv`: tv5, tv6, tv7. Bỏ qua thuật ngữ, cước chú, thành phần biệt lập đi sâu, vì ít hỏi mà dễ nản. Việc nền: không có, đủ dạng câu hỏi rồi.
+
+### Núi 3. Đọc hiểu (mã `doc-hieu`, chặng `dh1`…), dự kiến
+
+Đề lớp 7, 8 cho bài ngoài sách, nên dạy **cách đọc một bài lạ**, không dạy thuộc bài trong sách. Chặng nào cũng một bài đọc ngắn chừng 150 đến 400 chữ, hỏi từ dễ đến khó: bài kể gì, ai kể, chữ này nghĩa gì, biện pháp gì, em rút ra điều gì.
+
+| Chặng | Sách | Các ý |
+|---|---|---|
+| dh1 Đọc truyện | Lớp 6 Bài 1, 3; lớp 7 Bài 1, 3 | Ai kể, kể chuyện ai (ngôi kể); Hiểu nhân vật qua lời nói, việc làm; Tóm tắt trong ba câu |
+| dh2 Truyền thuyết, cổ tích | Lớp 6 Bài 6, 7 | Chi tiết thần kì để làm gì; Người xưa gửi gắm điều gì |
+| dh3 Ngụ ngôn, tục ngữ, truyện cười | Lớp 7 Bài 6; lớp 8 Bài 5 | Bài học giấu trong chuyện; Cười ai, cười vì sao |
+| dh4 Đọc thơ | Lớp 6 Bài 2, 4; lớp 7 Bài 2, 4; lớp 8 Bài 7 | Lục bát, bốn chữ, năm chữ, tự do; Vần và nhịp; Ai đang nói, nói với ai, lòng ra sao |
+| dh5 Thơ Đường luật, thơ trào phúng | Lớp 8 Bài 2, 4 | Tám câu và bốn câu; Đọc thơ xưa mà hiểu; Cười mà đau |
+| dh6 Kí và tản văn | Lớp 6 Bài 5; lớp 7 Bài 4, 5 | Người viết đi đâu, thấy gì, nghĩ gì |
+| dh7 Văn nghị luận | Lớp 6 Bài 8; lớp 7 Bài 6, 8; lớp 8 Bài 3 | Luận đề, luận điểm, lí lẽ, bằng chứng (nối từ cd8); Vẽ sơ đồ một bài |
+| dh8 Văn bản thông tin | Lớp 6 Bài 9; lớp 7 Bài 9; lớp 8 Bài 9 | Đọc nhanh tìm ý; Hình, số, sơ đồ nói gì |
+| dh9 Làm phần đọc hiểu trong đề | Khung đề ở dưới | Tám câu trắc nghiệm: loại dần; Câu tự luận 1 điểm: trả lời 3 đến 5 câu; Nêu thông điệp mà không chép sáo |
+
+Trọng tâm bài thi `thi-dh`: dh1, dh4, dh7, dh9.
+
+**Việc nền phải làm trước khi soạn**: màn đọc bài dài (cuộn được, đánh số đoạn hay số dòng thơ, lúc trả lời mở lại bài được); nhiều câu hỏi cùng một bài đọc, câu thay cũng theo bài ấy; bộ soát và bộ thử hiểu kiểu này. Đổi màn hình thì vẽ cho anh duyệt trước.
+
+**Lấy bài đọc ở đâu.** Bài của tác giả mất đã quá 50 năm thì hết bản quyền, để thẳng trong kho được: ca dao, tục ngữ, truyện dân gian (tự kể lại), Trần Quốc Tuấn, Nguyễn Trãi, Hồ Xuân Hương, Bà Huyện Thanh Quan, Nguyễn Khuyến, Trần Tế Xương, Thạch Lam, Nam Cao, Ngô Tất Tố, Vũ Trọng Phụng, Hàn Mặc Tử, Nguyễn Huy Tưởng, Hồ Chí Minh. Văn bản thông tin, nghị luận thì tự viết. Bài còn bản quyền thì không để trong kho công khai này, dự kiến để ở kho riêng của gia đình, app tải về máy; phần này chưa làm.
+
+### Núi 4. Viết bài (mã `viet-bai`, chặng `vb1`…), dự kiến
+
+Một bài văn là vài đoạn của núi 1 ghép lại. Chặng nào cũng đi: lập dàn ý bằng cách chọn và xếp, viết từng đoạn vào vở, rồi mới viết cả bài.
+
+| Chặng | Sách | Các ý |
+|---|---|---|
+| vb1 Từ đoạn lên bài | nối từ cd7, cd8 | Dàn ý mở, thân, kết; Ba cách mở bài; Kết bài đừng chép lại mở bài |
+| vb2 Kể một trải nghiệm | Lớp 6 Bài 1, 3; lớp 8 Bài 1 | Chuyện của mình; Một chuyến đi tham quan |
+| vb3 Tả cảnh, tả lòng mình | Lớp 6 Bài 5; lớp 7 Bài 4 | Tả một cảnh sinh hoạt; Cảm xúc về một người |
+| vb4 Kể lại theo cách của em | Lớp 6 Bài 7; lớp 7 Bài 7 | Đóng vai nhân vật cổ tích; Kể chuyện thật về nhân vật lịch sử |
+| vb5 Bàn một chuyện đời sống | Lớp 6 Bài 8; lớp 7 Bài 6, 8; lớp 8 Bài 3, 5 | Tán thành; Phản đối; Bàn về một thói xấu |
+| vb6 Phân tích truyện, nhân vật | Lớp 7 Bài 3; lớp 8 Bài 6, 8 | Đặc điểm nhân vật và bằng chứng; Phân tích một truyện ngắn |
+| vb7 Phân tích bài thơ | Lớp 6 Bài 2, 4; lớp 7 Bài 2; lớp 8 Bài 2, 4, 7 | Từ đoạn cảm nghĩ (cd6) lên bài; Thơ Đường luật, thơ trào phúng |
+| vb8 Văn bản phải viết hằng ngày | Lớp 6 Bài 6, 9; lớp 7 Bài 5, 9; lớp 8 Bài 9 | Thuyết minh; Tường trình, kiến nghị, biên bản |
+| vb9 Làm trọn một đề 90 phút | Khung đề ở dưới | Chia giờ; Soát bài trong năm phút cuối |
+
+Trọng tâm: **vb5 nhiều nhất**, rồi vb6, vb7, vb2. **Việc nền phải làm trước**: một bài nhiều trang ảnh; viết dở để hôm sau viết tiếp từng đoạn; bố mẹ chấm theo phần mở, thân, kết và cho điểm theo thang của đề. Bài thi cuối núi có phần viết tay thì phải tính lại cách chấm điểm, hỏi anh trước.
+
+### Khung đề kiểm tra
+
+Xem 7 đề lớp 7 và 8 của vài trường, trong đó 4 đề có nguyên văn; **chưa có đề lớp 6, chưa có đề của trường cháu**. Có đề thật thì sửa lại mục này.
+
+- 90 phút. Cuối kì: đọc hiểu 6 điểm, viết 4 điểm. Giữa kì có nơi chia 5 và 5.
+- Đọc hiểu thường là 8 câu trắc nghiệm, mỗi câu 0,5 điểm, thêm 2 câu tự luận, mỗi câu 1 điểm. Lớp 8 dùng bài ngoài sách.
+- Hay hỏi, từ nhiều xuống ít: nội dung chính hay luận đề; thể loại, phương thức biểu đạt; thông điệp, bài học; nhân vật, lí do, tâm trạng; nghĩa của từ, thành ngữ, từ Hán Việt; biện pháp tu từ và tác dụng; vai trò của câu, kiểu đoạn; ngôi kể.
+- Bài viết: bàn một chuyện đời sống gặp nhiều nhất, rồi phân tích tác phẩm hay nhân vật, rồi kể một chuyến đi.
+
+### Sách dạy gì ở từng bài
+
+Tên bài, kiểu bài viết đã đối chiếu trên mạng. Phần tiếng Việt có dấu (?) là ghi theo trí nhớ, **làm núi 2 thì phải xem lại sách**.
+
+| Bài | Lớp 6 | Lớp 7 | Lớp 8 |
+|---|---|---|---|
+| 1 | Tôi và các bạn. Kể trải nghiệm. Từ đơn, từ phức, nghĩa của từ, so sánh (?) | Bầu trời tuổi thơ. Tóm tắt văn bản. Mở rộng trạng ngữ, thành phần câu, từ láy | Câu chuyện của lịch sử. Kể một chuyến đi. Biệt ngữ xã hội, từ địa phương |
+| 2 | Gõ cửa trái tim. Đoạn cảm xúc về bài thơ. Nhân hoá, ẩn dụ (?) | Khúc nhạc tâm hồn. Thơ bốn, năm chữ. Nói giảm nói tránh, nghĩa của từ, điệp từ, liệt kê | Vẻ đẹp cổ điển. Phân tích thơ Đường luật. Tượng hình, tượng thanh, đảo ngữ |
+| 3 | Yêu thương và chia sẻ. Kể trải nghiệm. Cụm danh từ, cụm động từ, cụm tính từ (?) | Cội nguồn yêu thương. Phân tích nhân vật. Số từ, phó từ | Lời sông núi. Nghị luận đời sống. Bốn kiểu đoạn văn |
+| 4 | Quê hương yêu dấu. Thơ lục bát. Đồng âm, đa nghĩa, hoán dụ (?) | Giai điệu đất nước. Biểu cảm về người, việc. Ngữ cảnh, so sánh | Tiếng cười trào phúng trong thơ. Phân tích thơ trào phúng. Hán Việt, sắc thái nghĩa |
+| 5 | Những nẻo đường xứ sở. Tả cảnh sinh hoạt. Dấu ngoặc kép (?) | Màu sắc trăm miền. Tường trình. Dấu gạch ngang, từ địa phương | Những câu chuyện hài. Bàn một thói xấu. Câu hỏi tu từ, nghĩa hàm ẩn |
+| 6 | Chuyện kể về những người anh hùng. Thuật lại sự kiện. Dấu chấm phẩy | Bài học cuộc sống. Nghị luận tán thành. Thành ngữ, nói quá | Chân dung cuộc sống. Phân tích truyện. Trợ từ, thán từ |
+| 7 | Thế giới cổ tích. Đóng vai kể lại. Nghĩa của từ, điệp ngữ, liệt kê (?) | Thế giới viễn tưởng. Kể về nhân vật lịch sử. Mạch lạc, liên kết, dấu chấm lửng (?) | Tin yêu và ước vọng. Cảm nghĩ về thơ tự do. Tiếng Việt chưa tra được |
+| 8 | Khác biệt và gần gũi. Nêu ý kiến. Trạng ngữ, chọn từ ngữ (?) | Trải nghiệm để trưởng thành. Nghị luận phản đối. Liên kết, thuật ngữ | Nhà văn và trang viết. Phân tích truyện. Thành phần biệt lập |
+| 9 | Trái Đất, ngôi nhà chung. Biên bản, tóm tắt bằng sơ đồ. Từ mượn | Hoà điệu với tự nhiên. Thuyết minh luật chơi. Cước chú, từ Hán Việt (?) | Hôm nay và ngày mai. Thuyết minh, kiến nghị. Kiểu câu, câu phủ định |
+| 10 | Cuốn sách tôi yêu | Trang sách và cuộc sống | Sách, người bạn đồng hành |
+
+Sách xem miễn phí ở taphuan.nxbgd.vn, bộ Kết nối tri thức. Trang soạn bài dễ tra: loigiaihay.com, vietjack.com, hoatieu.vn.
+
+**Hỏi lại anh lúc bắt đầu núi sau**: đã thử chụp trang vở trên iPad thật và nghe giọng cô chưa, vì hai điều này hỏng thì phải sửa ở mọi chặng.
 
 ## Mạch 7. Lớp 9 và luyện đề
 
@@ -157,6 +264,9 @@ Khác lớp 6 đến 8: đi kỹ từng bài, có đề thi thử, có đồng h
 - Nhờ anh nghe thử ở mạch 5: "xăng ti mét vuông", "đề xi mét khối" (kh1 ý b, kh5 ý b), "ba phẩy mười bốn" (kh3), "Kê ốp" ở kh9 ý b, tên đoạn "S O", "S M" ở kh8 và kh9.
 - Nhờ anh nghe thử ở mạch 6: "không phẩy bốn lăm", "không phẩy sáu hai" (tk9 ý a), "ba phẩy sáu độ" (tk4 ý b), "oẳn tù tì" (tk3 ý a), "ki lô gam" (tk4 ý a, tk7).
 - Mỗi mạch thêm chừng 10 MB tiếng, nhiều mạch thì lần tải đầu sẽ nặng (sau núi 6: 2282 file, 58 MB; đo sau núi 5, 1939 file, thì máy mới tải mất gần 4 phút; iPad đang dùng chỉ tải phần mới). Có thể chỉ tải mạch đang học và mạch kế tiếp, đổi lại mở mạch chưa tải lúc mất mạng thì không có tiếng. Mới là đề xuất, làm thì phải hỏi anh.
+
+- **Thông báo trên màn hình chờ iPhone khi cháu nộp bài** (anh hỏi 27/12/2026, chưa làm, chờ anh chốt). Làm được bằng thông báo của chính app (Web Push): bố mẹ thêm app vào màn hình chính iPhone, cần iOS 16.4 trở lên, rồi bấm cho phép. Phải có thêm một trạm gửi nhỏ trên mạng vì app không có máy chủ, anh tự tạo tài khoản. Lời báo không ghi tên cháu. Không dùng ntfy.sh được, nơi ấy chặn trang web khác gửi tới.
+- Nhờ anh nghe thử giọng cô Đoan Trang ở núi 1 môn Văn: câu thơ (cd6), lời nói trong ngoặc kép (cd4 ý b).
 
 ## Còn thiếu, chưa xếp vào mạch nào
 

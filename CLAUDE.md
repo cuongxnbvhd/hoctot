@@ -50,6 +50,8 @@ Phiên sau cứ theo, không hỏi lại, không tự đổi. Anh chốt thêm �
 - App chỉ cho cháu trong nhà học, không chia sẻ. Dùng cả bài của tác giả còn bản quyền, ghi rõ tên bài, tên tác giả, để cháu gặp được nhiều tác giả (26/12/2026).
 - Bài viết tay do bố mẹ xem, máy không chấm. Bài nào cũng phải có đáp án và cách chấm soạn sẵn cho bố mẹ (26/12/2026).
 - Cách học (anh chạy chặng thử rồi chốt, 26/12/2026): nghe cô giảng, làm vài câu, viết tay vào vở theo khung Ý, Lí, Ví, Kết, tự soát, chụp trang vở, bố mẹ chấm trên điện thoại. Soạn tiếp núi nào thì đợi anh ra lệnh.
+- Bố mẹ có quyền bảo cháu viết lại cả bài (27/12/2026). Viết lại thì giữ đúng đề cũ, làm từ đầu, bài cũ không xoá.
+- Lộ trình bốn núi lớp 6 đến 8 cho học sinh mất gốc ghi ở LO-TRINH.md, phiên sau bám vào đó mà làm (27/12/2026).
 - Không bắt anh mua hay chụp sách. Sách xem bản miễn phí trên mạng (LO-TRINH.md).
 
 **Màn hình**
@@ -90,7 +92,7 @@ node cong-cu/thu/chay.mjs pt1 pt2           thử các chặng này (giảng, c�
 node cong-cu/thu/chay.mjs --app             thử khung: lượt học, bài thi, viết vở, màn hình, cập nhật, tắt mạng, xem từ xa, 2 đến 3 phút
 node cong-cu/thu/bai-giang.mjs pt1          chỉ thử phần giảng (cau-hoi.mjs: câu hỏi, tieng.mjs: tiếng, luot.mjs: học đi học lại sáu lượt)
 node cong-cu/thu/thi.mjs                    chỉ thử bài thi: ra đề, làm, nộp, chấm, thi lại, biển trên bản đồ; nửa phút
-node cong-cu/thu/viet.mjs                   chỉ thử phần viết vở: viết, chụp ảnh giả, nộp, chấm, nhận xét về; một phút
+node cong-cu/thu/viet.mjs [chinh|tran]      chỉ thử phần viết vở: viết, chụp ảnh giả, nộp, chấm, viết lại, chữ có tràn không; một phút rưỡi
 node cong-cu/thu/chup.mjs pt1/a [--cau]     ảnh ghép mọi nhịp giảng, hoặc mọi câu hỏi kể cả câu thay
 node cong-cu/thu/web-that.mjs [pt1]         thử trang thật sau khi đẩy, tải trọn app như iPad mới nên mất 1 đến 8 phút, chạy nền
 ```

@@ -302,7 +302,7 @@ Với `tim-loi`, các dòng phải là một chuỗi biểu thức bằng nhau h
 
 ## 11. Riêng môn Văn
 
-Mẫu: `noi-dung/van/lop-6/cd1.json`. Mọi chuẩn ở trên vẫn giữ, khác ở mấy điểm sau.
+Mẫu: `noi-dung/van/lop-6/cd1.json`, đề có bài thơ thì xem `lop-7/cd6.json`, đoạn dài thì xem `lop-8/cd8.json`. Mọi chuẩn ở trên vẫn giữ, khác ở mấy điểm sau.
 
 **Giảng.** Cô viết mẫu ngay trên bảng: viết một câu dở, nói chỗ chưa ổn, gạch đi (`~~chữ~~`), viết lại. Em thấy cô cũng sửa thì bớt sợ viết. Chuyện trong bài là chuyện nhỏ ở nhà, ở lớp. Trích câu của tác giả thì ngắn thôi, ghi tên bài, tên tác giả.
 
@@ -324,6 +324,7 @@ Mẫu: `noi-dung/van/lop-6/cd1.json`. Mọi chuẩn ở trên vẫn giữ, khác
 - `mau` là đáp án mẫu bố mẹ xem lúc chấm: phe nào cũng phải có, số câu đúng bằng số dòng của `khung`. `dat`, `chua` viết cho người không dạy Văn đọc là chấm được.
 - `uu_tien` là thứ tự mục nào đáng khen, đáng dặn trước. App ghép sẵn một lời khen với một lời dặn, bố mẹ sửa lại được.
 - `dat`, `chua`, `khen`, `sua` là lời bố mẹ, gọi "con". `viec`, `soat`, `sua_ngan` là lời app, gọi "em". `dau` trong `khung` phải hợp với mọi đề của ý ấy.
+- `hoi` (cạnh `ghep`) là ba lời app nói lúc em chọn: hỏi chọn phe, hỏi chọn lí do, chữ trên nút "điều khác". Bỏ trống thì app hỏi theo kiểu nêu ý kiến. Bài kể, bài tả, bài cảm nghĩ thì phải viết riêng. `doc` (trong một đề) là bài thơ hay đoạn đọc kèm đề, hiện cho em lúc viết và cho bố mẹ lúc chấm, dòng cuối ghi tên tác giả, tên bài.
 - `hai_bai` bỏ được. Đề có từ hai phe trở lên, phe nào cũng viết được, không có phe "đúng".
 - **Đã phát hành thì không đổi thứ tự** `de`, `phe`, `li`, `muc`: bài đã nộp nhớ theo số thứ tự. Thêm thì thêm vào cuối.
 - Bài đầu viết 1 đến 4 câu, sau lên 8 đến 10 câu, rồi cả bài.

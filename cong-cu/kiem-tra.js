@@ -35,10 +35,10 @@ const DINH_NGHIA = /\$~?(?:y|(?:y = )?f\(x\)) = ([^$=]*x[^$=]*)\$/g;            
 const DIEM = /\(([^();$]+);([^();$]+)\)/;                                        // toạ độ (1; 2)
 // Các trường được dùng ở mỗi chỗ; gõ sai tên trường thì app lặng lẽ bỏ qua, nên phải bắt ở đây
 const TRUONG = {
-  chang: ['id', 'ten', 'lop', 'sgk', 'mo_ta', 'y'], y: ['id', 'ten', 'giang', 'ghi_nho', 'cau', 'viet'],
+  chang: ['id', 'ten', 'lop', 'sgk', 'mo_ta', 'y'], y: ['id', 'ten', 'giang', 'ghi_nho', 'cau', 'viet', 'bai'], bai: ['ten', 'tg', 'nguon', 'tho', 'doan', 'chu'],
   viet: ['ghep', 'hoi', 'khung', 'goi_y', 'soat', 'hai_bai', 'uu_tien', 'muc', 'de'], khung: ['ten', 'viec', 'dau'], muc: ['ten', 'dat', 'chua', 'khen', 'sua', 'sua_ngan'], de: ['hoi', 'doc', 'phe'], phe: ['ten', 'mau', 'li'], li: ['c', 'manh', 'thua', 'cach'], hai_bai: ['hoi', 'chung', 'that', 'khen', 'nhac'],
   nhip: ['noi', 'bang', 'cot', 'hinh', 'xoa', 'dang', 'cho', 'nghiem', 'chon', 'doan', 'dap', 'dung', 'khen', 'khen_lai', 'sua', 'toi_gian', 'tieng', 'tieng_dap', 'tieng_khen', 'tieng_khen_lai', 'tieng_sua'],
-  cau: ['id', 'dang', 'muc', 'khac', 'de', 'hinh', 'goi_y', 'giai', 'tham', 'voi', 'pt', 'hoi', 'nghiem', 'ham', 'qua', 'so_hinh'],
+  cau: ['id', 'dang', 'muc', 'khac', 'de', 'hinh', 'goi_y', 'giai', 'tham', 'voi', 'pt', 'hoi', 'nghiem', 'ham', 'qua', 'so_hinh', 'doc'],
   chon: ['dung', 'nhieu', 'bang'], dien: ['dap', 'kieu', 'toi_gian', 'truoc', 'don_vi'], 'sap-xep': ['buoc'], ghep: ['cap'], 'tim-loi': ['dong', 'sai', 'sua', 'vi', 'khong_kiem'], 'ghep-cau': ['manh', 'thua', 'cach'],
 };
 const IT_NHAT = [2, 3, 2];      // số câu dễ, vừa, nâng cao tối thiểu của một ý; app/man-hinh/luot-hoc.js lấy câu theo khung này
@@ -334,8 +334,25 @@ export function soat() {
     return daSoat;
   }
 
+  // Bài đọc của một ý: đủ tên, đủ đoạn. Câu có "doc" thì đoạn ghi trong ấy phải có thật, chữ trích trong ngoặc kép phải có trong bài
+  const gon = (s) => s.toLowerCase().replace(/[^\p{L}\d]+/gu, ' ').trim();
+  function baiDoc(b, noi) {
+    truong(b, TRUONG.bai, noi + ' bài đọc');
+    if (!b.ten || !Array.isArray(b.doan) || !b.doan.filter(Boolean).length) return loi.add(`${noi}: bài đọc phải có "ten" và "doan"`);
+    b.doan.forEach((d, i) => chuoi(d, `${noi} bài đọc đoạn ${i + 1}`)); if (!b.tho && b.doan.includes('')) loi.add(`${noi}: chỉ thơ mới có dòng trống trong "doan"`);
+    (b.chu || []).forEach(([c]) => { if (!gon([b.ten, ...b.doan].join(' ')).includes(gon(c))) loi.add(`${noi}: chữ khó "${c}" không có trong bài đọc`); });
+  }
+  function soatDoc(c, bai, nq, tay) {
+    if (!c.doc) return;
+    if (!bai) return loi.add(`${nq}: có "doc" mà ý này không có bài đọc`);
+    const so = bai.doan.filter(Boolean).length, ca = gon(bai.doan.join(' '));
+    if (!Array.isArray(c.doc) || c.doc.some((k) => !(k >= 1 && k <= so))) loi.add(`${nq}: "doc" chỉ đoạn không có trong bài (bài có ${so})`);
+    for (const [, t] of JSON.stringify([c.de, c.dung, c.dong, c.cap, c.giai, c.goi_y]).matchAll(/“([^”]+)”/g)) if (!t.split(/…|\.\.\./).every((k) => ca.includes(gon(k)))) tay(`chữ trích không có trong bài đọc: “${t}”`);
+  }
+
   // Mọi câu hỏi của một ý. ma: các mã câu đã có trong file
-  function cacCau(ds, noi, id, ma) {
+  function cacCau(ds, noi, id, ma, bai) {
+    if (bai) baiDoc(bai, noi);
     const daSoat = new Set();      // câu mà máy đã soát được nhờ hàm số
     for (const q of ds) {
       soCau++;
@@ -349,10 +366,12 @@ export function soat() {
       const ban = cacBan(q), giong = ban.map((b) => JSON.stringify(NOI_DUNG_CAU.map((t) => b[t])));
       if (new Set(giong).size < ban.length) loi.add(`${mq}: câu thay giống hệt câu gốc`);
       if (q.dang === 'chon' && new Set(ban.map((b) => (b.nhieu || []).length)).size > 1) loi.add(`${mq}: câu thay phải có cùng số đáp án với câu gốc`);
+      if (new Set(ban.map((b) => !b.doc)).size > 1) loi.add(`${mq}: câu gốc và câu thay phải cùng có hoặc cùng không có "doc"`);
       if (q.dang === 'tim-loi' && ban.length > 1 && new Set(ban.map((b) => b.sai)).size === 1) xem.push([id, `${mq} (tim-loi): mọi bản đều sai ở dòng ${q.sai + 1}, nên đổi chỗ cho em khỏi nhớ vị trí`]);
       for (const [soBan, c] of ban.entries()) {
         const nq = mq + (soBan ? ` bản ${soBan + 1}` : ''), o = `${nq} (${c.dang})`, tay = (t) => xem.push([id, `${o}: ${t}`]);
         if (!c.goi_y || !c.goi_y.length) tay('chưa có gợi ý');
+        soatDoc(c, bai, nq, tay);
         if (c.dang === 'chon') { if (!c.bang && !c.nghiem && !c.pt && !(TIM_X.test(c.de) && /\$~/.test(c.de))) tay('không có "bang", máy không biết đáp án nào đúng'); if (c.nhieu.some((x) => !x.vi)) tay('có đáp án nhiễu chưa ghi "vi"'); }
         if (c.dang === 'dien' && c.pt) tay(`máy đã giải "pt", còn đề bằng lời có đúng với ${c.pt} không thì phải tự đọc`);
         else if (c.dang === 'dien' && !TINH_DUOC.test(c.de) && !GIA_TRI.test(c.de) && !(TIM_X.test(c.de) && /\$~/.test(c.de))) tay('đề bằng lời, máy không tính được đáp số');
@@ -383,9 +402,9 @@ export function soat() {
     const ma = new Set(), tong = [0, 0, 0], co = new Set(), daLay = new Set();
     for (const y of f.y) {
       const noi = `${f.id}/${y.id}`;
-      truong(y, ['id', 'ten', 'ghi_nho', 'cau'], noi); day(y.ghi_nho, noi + ' ghi nhớ');
+      truong(y, ['id', 'ten', 'ghi_nho', 'cau', 'bai'], noi); day(y.ghi_nho, noi + ' ghi nhớ');
       if (!y.ghi_nho || !y.ghi_nho.length) loi.add(`${noi}: thiếu ghi_nho`);
-      cacCau(y.cau, noi, f.id, ma);
+      cacCau(y.cau, noi, f.id, ma, y.bai);
     }
     f.de.forEach((r, i) => {
       const o = `${f.id} khung đề hàng ${i + 1}`;
@@ -394,7 +413,9 @@ export function soat() {
         tong[k] += n;
         if (!n) return;
         ds.forEach(([t]) => { if (daLay.has(t + k)) loi.add(`${o}: câu mức ${k + 1} của ${t} đã lấy ở hàng khác`); daLay.add(t + k); });
-        const kho = ds.reduce((x, [, y]) => x + y.cau.filter((q) => q.muc === k + 1).length, 0);
+        // Hàng "mot" lấy mọi câu từ một bài đọc nên bài nào cũng phải đủ câu; hàng khác không lấy câu phải nhìn vào bài đọc
+        const co = ([, y]) => y.cau.filter((q) => q.muc === k + 1 && (r.mot || !q.doc)).length, kho = ds.reduce((x, d) => x + co(d), 0);
+        if (r.mot) ds.forEach((d) => { if (co(d) < n) loi.add(`${o}: bài ${d[0]} mới có ${co(d)} câu mức ${k + 1}, cần ${n}`); });
         if (kho < n * 2) loi.add(`${o}: lấy ${n} câu mức ${k + 1} mà chỉ có ${kho} câu, cần ít nhất ${n * 2} để thi lại có câu khác`);
       });
     });
@@ -480,8 +501,8 @@ export function soat() {
         ham = null;
         day(y.ghi_nho, noi + ' ghi nhớ');
         IT_NHAT.forEach((it, i) => { const co = y.cau.filter((c) => c.muc === i + 1).length; if (co < it) loi.add(`${noi}: mới có ${co} câu mức ${i + 1}, cần ít nhất ${it}`); });
-        cacCau(y.cau, noi, f.id, ma);
-        if (y.viet) phanViet(y.viet, noi + ' viết vở');
+        cacCau(y.cau, noi, f.id, ma, y.bai);
+        if (y.viet) { phanViet(y.viet, noi + ' viết vở'); if (!y.bai && y.viet.de.some((d) => d.doc === true)) loi.add(`${noi} viết vở: đề ghi "doc": true mà ý này không có bài đọc`); }
       }
     }
     const ca = m.chang.map((c) => c.id);

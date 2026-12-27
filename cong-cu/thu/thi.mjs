@@ -13,7 +13,7 @@ async function de(m, x) {
   const r = await m.js(`const {chonDe}=await import('/app/man-hinh/bai-thi.js'), H=await import('/app/hoc-lieu.js'), L=await import('/app/lich-on.js'), k=(await import('/app/kho.js')).kho();
    const nui=H.mach.find(m=>m.id==='${x.id}'), khung=(await H.taiChang(nui.thi.id)).de, ra={hong:[],chung:0,tong:[]}, noi=({cho,goi_y,giai,...r})=>JSON.stringify(r); let truoc=new Map(), dau=''; k.cau={};
    for(let lan=1;lan<=8;lan++){ const ds=await chonDe(nui), hong=(t)=>ra.hong.push('${x.id} đề '+lan+': '+t);
-    if(ds.some((a,i)=>i&&a.cau.muc<ds[i-1].cau.muc)) hong('không xếp từ dễ đến khó'); if(new Set(ds.map(a=>a.ma)).size<ds.length) hong('một câu hỏi hai lần');
+    const bai=(a)=>a.cau.doc?a.y.id:''; if(ds.some((a,i)=>i&&bai(a)===bai(ds[i-1])&&a.cau.muc<ds[i-1].cau.muc)) hong('không xếp từ dễ đến khó'); if(new Set(ds.map(a=>a.ma)).size<ds.length) hong('một câu hỏi hai lần');
     const dem=[1,2,3].map(v=>ds.filter(a=>a.cau.muc===v).length); if(dem.join()!=='${THI.join()}') hong('độ khó '+dem);
     khung.forEach((h,i)=>{ const cua=ds.filter(a=>h.tu.some(t=>t===a.chang.id||t===a.chang.id+'/'+a.y.id)); h.cau.forEach((n,v)=>{ if(n&&cua.filter(a=>a.cau.muc===v+1).length<n) hong('hàng '+(i+1)+' thiếu câu mức '+(v+1)); }); });
     const nay=new Map(ds.map(a=>[a.ma,noi(a.cau)])); nay.forEach((v,ma)=>{ if(truoc.has(ma)){ ra.chung++; if(truoc.get(ma)===v) hong(ma+' y hệt đề trước'); } }); const thuTu=ds.map(a=>a.ma).join(); if(thuTu===dau) hong('thứ tự y hệt đề trước'); dau=thuTu; truoc=nay; ds.forEach(a=>L.ghiCau(a.ma,true)); }

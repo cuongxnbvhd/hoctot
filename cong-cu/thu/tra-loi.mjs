@@ -1,4 +1,4 @@
-// Đoạn mã nạp vào trang để bộ thử tự trả lời câu hỏi: T.tra(true) đúng, T.tra(false) sai, T.kt() bấm Kiểm tra, T.nut('chữ') bấm nút.
+// Đoạn mã nạp vào trang để bộ thử tự trả lời câu hỏi: T.tra(true) đúng, T.tra(false) sai, T.kt() bấm Kiểm tra, T.nut('chữ') bấm nút, T.doc() bấm qua màn đọc bài nếu đang ở đó.
 export const TRA_LOI = `
  const K=await import('/app/kho.js'), H=await import('/app/hoc-lieu.js'), D=(await import('/app/dang-cau/index.js')).default, dom=await import('/app/dom.js'), CT=await import('/app/cong-thuc.js');
  if(!window.T){
@@ -14,6 +14,7 @@ export const TRA_LOI = `
      else if(c.dang==='ghep'){ const [a,b]=q('.cot-ghep'); c.cap.forEach((p,i)=>{ bam(a.querySelectorAll('.lua'),p[0]); bam(b.querySelectorAll('.lua'),(dung?p:c.cap[(i+1)%c.cap.length])[1]); }); }
      else if(c.manh){ (dung?c.manh:c.thua?[c.thua[0].c,c.manh[0]]:[...c.manh].reverse()).forEach(m=>bam(q('.kho-manh .lua'),m)); }
      else { q('.bai-giai .lua')[dung?c.sai:(c.sai+1)%c.dong.length].click(); } },
+   doc:()=>{ const b=document.querySelector('.doc-truoc~.chan-bai .nut.lon'); if(b) b.click(); },
    kt:()=>document.querySelector('.chan-bai .nut.lon').click(),
    nut:(t)=>[...document.querySelectorAll('button')].find(b=>b.textContent.includes(t)).click() };
  }`;

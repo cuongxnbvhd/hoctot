@@ -7,15 +7,15 @@ const [rong, cao] = CO, p = phieu(), app = await moApp(), c = await mayTinh();
 const viec = cacChang(CHON, true).map((d) => d.id), ra = { cau: 0, cuon: 0, max: 0 };
 const mot = (id) => `
  const MH=await import('/app/man-hinh/luot-hoc.js'), {cacBan}=await import('/app/tao-cau.js'), goc=document.getElementById('man'), ra={cau:0,hong:[],cuon:0,max:0};
- const xet=(ten)=>{ const k=document.querySelector('.giua'), loi=[]; if(k.scrollWidth>k.clientWidth+1) loi.push('cả khung');
-   k.querySelectorAll('.lua,.de,.goi-y li,.o-loi-giai,.bong-noi,.dap-so,.sua-lai,.hinh-de').forEach(e=>{ const b=e.getBoundingClientRect(); if(b.right>innerWidth+1||e.scrollWidth>e.clientWidth+2) loi.push(e.className||e.tagName);
+ const xet=(ten)=>{ const k=document.querySelector('.giua')||document.querySelector('.doc-truoc'), loi=[]; if(k.scrollWidth>k.clientWidth+1) loi.push('cả khung');
+   k.closest('.lam-bai').querySelectorAll('.to-bai,.to-bai li>span,.lua,.de,.goi-y li,.o-loi-giai,.bong-noi,.dap-so,.sua-lai,.hinh-de').forEach(e=>{ const b=e.getBoundingClientRect(); if(b.right>innerWidth+1||e.scrollWidth>e.clientWidth+2) loi.push(e.className||e.tagName);
      e.querySelectorAll('.ct').forEach(x=>{ const cb=x.getBoundingClientRect(); if(cb.right>b.right+1||cb.left<b.left-1) loi.push('công thức trong '+(e.className||e.tagName)); }); });
    const pc=document.querySelector('.chan-bai'); if(pc.scrollWidth>pc.clientWidth+1) loi.push('chân bài');
    if(loi.length) ra.hong.push(ten+' tràn ngang: '+[...new Set(loi)].join(', '));
    const la=document.body.innerText.match(/\\b(null|undefined|NaN)\\b|\\[object/); if(la) ra.hong.push(ten+' có chữ lạ '+la[0]); };
  const nd=await T.H.taiChang('${id}');
  for(const y of nd.y){ const het=y.cau; for(const [so,c] of het.flatMap(q=>cacBan(q).map((b,i)=>[i,b]))){ y.cau=[c]; for(const dung of [true,false]){
-   T.K.kho().cau={}; T.K.kho().y={}; const m=await MH.manHoc(goc,{loai:'y',idChang:'${id}',idY:y.id}); if(y.giang) T.nut('Bỏ qua'); const ten='${id}/'+c.id+(so?' bản '+(so+1):'')+' ('+c.dang+')'; xet(ten);
+   T.K.kho().cau={}; T.K.kho().y={}; const m=await MH.manHoc(goc,{loai:'y',idChang:'${id}',idY:y.id}); if(y.giang) T.nut('Bỏ qua'); const ten='${id}/'+c.id+(so?' bản '+(so+1):'')+' ('+c.dang+')'; xet(ten); T.doc(); xet(ten);
    const k=document.querySelector('.giua'), du=k.scrollHeight-k.clientHeight, nut=()=>document.querySelector('.chan-bai .nut.lon');
    if(dung){ ra.cau++; if(du>2){ ra.cuon++; ra.max=Math.max(ra.max,du); } T.tra(true); xet(ten+' đã chọn'); T.kt(); xet(ten+' đúng'); if(!document.querySelector('.chan-bai.dung')) ra.hong.push(ten+' trả lời đúng mà không được chấm đúng'); }
    else for(let q=0;q<4&&nut().textContent==='Kiểm tra';q++){ try{ T.tra(false); }catch(e){} if(nut().disabled){ const l=[...document.querySelectorAll('.than-cau .lua')].find(e=>!e.disabled); if(l) l.click(); } if(nut().disabled) break; T.kt(); xet(ten+' sai'); }

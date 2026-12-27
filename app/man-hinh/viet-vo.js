@@ -6,6 +6,7 @@ import { dangXem, kho, luu } from '../kho.js';
 import { bao } from '../giong-noi.js';
 import { veHinh } from '../hinh-ve.js';
 import { anhTrongMay, cat, nop, thuAnh } from '../bai-viet.js';
+import { chuBai } from './bai-doc.js';
 import GHEP, { cauGhep } from '../dang-cau/ghep-cau.js';
 
 const BUOC = ['chon', 'ghep', 'vo', 'soat', 'chup'], TEN = ['Chọn ý', 'Ghép câu', 'Viết vào vở', 'Tự soát bài', 'Chụp trang vở'];
@@ -25,7 +26,7 @@ export function manViet(goc, { nd, y, kqCau, thoat, xong }) {
   const noi = (lop, ...con) => { nhac.className = 'phan-hoi ' + lop; chan.className = 'chan-bai ' + lop; nhac.replaceChildren(...con); };
   const nut = (ten, lam, tt) => h('button.nut.lon', { type: 'button', onclick: lam, ...tt }, ten);
   const phu = (ten, lam, h1) => h('button.nut-phu', { type: 'button', onclick: lam }, h1 ? hinh(h1) : null, ten);
-  const baiTho = () => (de().doc ? chu('p.bai-tho', de().doc) : null);
+  const baiTho = () => (de().doc ? chu('p.bai-tho', chuBai(y, de())) : null);
   const nghi = () => hopHoi('Nghỉ một lát?', 'Bài đang viết được giữ nguyên. Lần sau em vào là làm tiếp từ đúng chỗ này.', [['Nghỉ', thoat, true], ['Viết tiếp']]);
   // Khung chung của năm bước: sao la hỏi ở trên, việc phải làm ở giữa, nút ở chân
   function man(hoi, than, { dang = 'noi', dong, cacNut }) {

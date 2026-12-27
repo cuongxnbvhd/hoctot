@@ -7,6 +7,7 @@ import { chuDiem, diemThi, mach, taiChang, timCau } from '../hoc-lieu.js';
 import { taoCau, tron } from '../tao-cau.js';
 import { demGio, ghiCau, lanGap } from '../lich-on.js';
 import { MET, cauCua, deBai, deDenKho, layTheoKhung } from './luot-hoc.js';
+import { kemBai, veBai } from './bai-doc.js';
 import { manKetQua } from './ket-qua.js';
 import DANG from '../dang-cau/index.js';
 
@@ -18,15 +19,18 @@ const LOAI = [
   [0, 'Lần này chưa đạt, mình ôn thêm nhé', 'Bài thi chỉ cho em biết cần ôn phần nào. Học lại những phần dưới đây rồi thi lại, em sẽ gặp câu khác.'],
 ];
 
-// Ra đề theo khung "de" trong file bài thi. Câu ít gặp được lấy trước, câu gặp lại thì đổi số hoặc đổi đề
+// Ra đề theo khung "de" trong file bài thi. Câu ít gặp được lấy trước, câu gặp lại thì đổi số hoặc đổi đề.
+// Hàng có "mot": chọn một ý trong "tu" (một bài đọc) rồi hỏi mấy câu liền về bài ấy; các hàng khác không lấy câu phải nhìn vào bài đọc
 export async function chonDe(m) {
-  const ds = [];
+  const ds = [], baiDoc = [];
   for (const r of (await taiChang(m.thi.id)).de) {
     const nguon = [];
     for (const t of r.tu) { const [id, idY] = t.split('/'), c = await taiChang(id); c.y.filter((y) => !idY || y.id === idY).forEach((y) => nguon.push(...cauCua(c, y))); }
-    ds.push(...layTheoKhung(tron(nguon), r.cau));
+    if (!r.mot) { ds.push(...layTheoKhung(tron(nguon.filter((x) => !x.cau.doc)), r.cau)); continue; }
+    const gap = (y) => nguon.reduce((t, x) => t + (x.y === y ? lanGap(x.ma) : 0), 0), y = tron([...new Set(nguon.map((x) => x.y))]).sort((a, b) => gap(a) - gap(b))[0];
+    baiDoc.push(...deDenKho(tron(layTheoKhung(tron(nguon.filter((x) => x.y === y)), r.cau))));
   }
-  return deDenKho(tron(ds)).map((x) => ({ ...x, cau: taoCau(x.cau, lanGap(x.ma), x.ma) }));
+  return [...deDenKho(tron(ds)), ...baiDoc].map((x) => ({ ...x, cau: taoCau(x.cau, lanGap(x.ma), x.ma) }));
 }
 
 // Câu sai thì nói rõ sai ở đâu, để lúc xem lại em biết mình đã trả lời gì
@@ -59,7 +63,7 @@ export async function manThi(goc, idMach) {
   const giua = h('div.giua'), chan = h('footer.chan-bai');
   const so = hang.map((_, i) => h('button', { type: 'button', onclick: () => mo(i) }, String(i + 1)));
   const phai = h('div.goc-thi', {}, h('button.nut-phu', { type: 'button', onclick: hoiNop }, 'Nộp bài'));
-  const man = h('section.lam-bai', {}, h('header.dau-bai.dau-thi', {}, h('button.nut-tron', { type: 'button', 'aria-label': 'Thoát', onclick: hoiThoat }, hinh('dong')), h('div.dai-cau', { role: 'group', 'aria-label': 'Các câu trong bài' }, so), phai), giua, chan);
+  const dau = h('header.dau-bai.dau-thi', {}, h('button.nut-tron', { type: 'button', 'aria-label': 'Thoát', onclick: hoiThoat }, hinh('dong')), h('div.dai-cau', { role: 'group', 'aria-label': 'Các câu trong bài' }, so), phai), man = h('section.lam-bai');
 
   function veDai() {
     hang.forEach((x, i) => {
@@ -71,7 +75,7 @@ export async function manThi(goc, idMach) {
 
   function mo(i) {
     vt = i;
-    const x = hang[i], { cau } = x, xem = diem !== null, cuoi = i === n - 1, than = h('div.than-cau');
+    const x = hang[i], { cau } = x, xem = diem !== null, cuoi = i === n - 1, than = h('div.than-cau'), bai = cau.doc ? veBai(x.y.bai) : null;
     o = DANG[cau.dang].ve(than, cau, () => { x.nho = o.lay(); x.du = o.san(); daLam = true; veDai(); giu(); }, x.nho);
     x.nho = o.lay();        // nhớ luôn chỗ của từng ô, quay lại thì ô nào vẫn ở chỗ ấy
     if (xem) o.hien(x.dung);
@@ -80,6 +84,9 @@ export async function manThi(goc, idMach) {
       than,
       !xem && cau.toi_gian ? h('p.dan-do', {}, 'Nhớ viết phân số ở dạng tối giản.') : null,
       xem && cau.giai ? h('div.o-loi-giai', {}, h('h2', {}, 'Lời giải'), h('ol.loi-giai', {}, cau.giai.map((g) => chu('li', g)))) : null));
+    man.className = 'lam-bai' + (bai ? ' co-bai' : '');
+    man.replaceChildren(dau, kemBai(bai, giua), chan);
+    if (bai && xem) bai.sang(cau.doc);
     giua.scrollTop = 0;
     chan.className = 'chan-bai' + (!xem ? '' : x.dung ? ' dung' : ' chua');
     chan.replaceChildren(

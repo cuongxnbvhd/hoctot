@@ -98,6 +98,12 @@ async function doTran([rong, cao]) {
       for(const [a,d] of y.viet.de.entries()) for(const [b,f] of d.phe.entries()) for(const [e] of f.li.entries()){ const t='${nd.id}/${y.id} đề '+(a+1)+'/'+(b+1)+'/'+(e+1); T.K.kho().viet={bai:[],do:null}; manViet(goc,{nd,y,kqCau:{},thoat(){},xong(){}}); xet(t+' đề'); con(a); xet(t+' phe'); con(b); xet(t+' lí do'); con(e); xet(t+' ghép'); T.tra(true); xet(t+' ghép đủ'); T.kt(); xet(t+' ghép xong'); if(!document.querySelector('.chan-bai.dung')) hong.push(t+' ghép đúng mà không được chấm đúng'); T.kt(); xet(t+' viết'); }
       return {hong:[...new Set(hong)],so};`); so += r.so; r.hong.slice(0, 6).forEach((x) => p.hong(`${m.ten} ${x}`));
   }
+  // Màn chấm mở được với mọi đề, nhất là đề kèm bài đọc
+  const ch = await m.js(`const {chamTiep}=await import('/app/man-hinh/cham-bai.js'), goc=document.getElementById('man'), hong=[]; let so=0;
+    for(const [c,y,n] of ${JSON.stringify(coViet.flatMap((nd) => nd.y.filter((y) => y.viet).map((y) => [nd.id, y.id, y.viet.de.length])))}) for(let d=0;d<n;d++){ so++; const t=c+'/'+y+' đề '+(d+1); let lui=false; goc.replaceChildren(); T.K.kho().viet={bai:[{id:'t'+so,y:c+'/'+y,de:d,phe:0,li:0,luc:new Date().toISOString()}],do:null}; await chamTiep(goc,()=>{lui=true;}); for(let i=0;i<40&&!lui&&!document.querySelector('.cham-bai');i++) await T.w(25);
+      if(lui||!document.querySelector('.cham-bai')) hong.push(t+' không mở được màn chấm'); else if(document.querySelector('.cham-bai').scrollWidth>innerWidth+1) hong.push(t+' màn chấm tràn ngang'); }
+    return {hong,so};`); ch.hong.slice(0, 6).forEach((x) => p.hong(`${m.ten} ${x}`));
+  dung(`${m.ten}: ${ch.so} đề mở được màn chấm`, !ch.hong.length);
   dung(`${m.ten}: ${so} màn viết vở, không lỗi JS`, !m.loi.length, m.loi[0]);
 }
 const phan = process.argv[2];      // 'chinh' hoặc 'tran': chỉ chạy một phần, để mở hai lệnh cùng lúc

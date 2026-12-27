@@ -1,4 +1,4 @@
-// CÁC LƯỢT HỌC: làm lại thì câu phải khác lần trước mà độ khó vẫn thế, xếp từ dễ đến khó, đáp án đúng dời sang ô khác; xen câu bài cũ vừa phải.
+// CÁC LƯỢT HỌC: làm lại thì câu phải khác lần trước mà độ khó vẫn thế, xếp từ dễ đến khó (câu cùng một bài đọc đứng liền nhau), đáp án đúng dời sang ô khác; xen câu bài cũ vừa phải.
 //   node cong-cu/thu/luot.mjs [mã chặng...]
 import { cacChang, mayTinh, moApp, phieu } from './dk.mjs';
 import { TRA_LOI } from './tra-loi.mjs';
@@ -7,17 +7,18 @@ const DAU = `const MH=await import('/app/man-hinh/luot-hoc.js'), K=await import(
 
 // Học đi học lại sáu lượt mỗi loại, ghi như em làm đúng hết
 const mot = (id) => `${DAU}
- const nd=await H.taiChang('${id}'), ra={luot:0,trung:0,chung:0,cau:0,o:[0,0,0,0],hong:[]}, hong=(t)=>ra.hong.push('${id} '+t);
+ const nd=await H.taiChang('${id}'), ra={luot:0,trung:0,chung:0,cau:0,o:[0,0,0,0],hong:[]}, hong=(t)=>ra.hong.push('${id} '+t), bai=(m)=>m.cau.doc&&!m.on?m.y.id:'';
  const noi=(x)=>{ const {cho,goi_y,giai,...r}=x; return JSON.stringify(r); };
  for(const [loai,y] of [['kiem-tra'],['thu-thach'],...nd.y.map(y=>['y',y])]){
   k.cau={}; k.y={}; let truoc=null; const khung=MH.KHUNG[y&&y.viet?'viet':loai], ten=loai+(y?' '+y.id:'');
   for(let lan=0;lan<6;lan++){
    const ds=await MH.chonCau({loai,nd,y}), t=ten+' lượt '+(lan+1); ra.luot++;
-   if(ds.some((m,i)=>i&&m.cau.muc<ds[i-1].cau.muc)) hong(t+': không xếp từ dễ đến khó: '+ds.map(m=>m.cau.muc));
+   if(ds.some((m,i)=>i&&bai(m)===bai(ds[i-1])&&m.cau.muc<ds[i-1].cau.muc)) hong(t+': không xếp từ dễ đến khó: '+ds.map(m=>m.cau.muc));
    const dem=[1,2,3].map(v=>ds.filter(m=>!m.on&&m.cau.muc===v).length); if(dem.join()!==khung.join()) hong(t+': khung độ khó '+dem+', đáng lẽ '+khung);
+   if(new Set(ds.filter((m,i)=>!i||bai(m)!==bai(ds[i-1])).map(bai)).size<ds.filter((m,i)=>!i||bai(m)!==bai(ds[i-1])).length) hong(t+': câu cùng một bài đọc không đứng liền nhau');
    if(new Set(ds.map(m=>m.ma)).size<ds.length) hong(t+': một câu hỏi hai lần');
    if(!y){ const cua=nd.y.map(z=>ds.filter(m=>m.y===z).length); if(Math.max(...cua)-Math.min(...cua)>khung.length) hong(t+': các ý lệch nhau '+cua); }
-   if(y&&!lan&&ds.some((m,i)=>i&&m.cau.muc===ds[i-1].cau.muc&&y.cau.indexOf(m.cau)<y.cau.indexOf(ds[i-1].cau))) hong(t+': lần đầu phải theo thứ tự đã soạn');
+   if(y&&!lan&&ds.some((m,i)=>i&&bai(m)===bai(ds[i-1])&&m.cau.muc===ds[i-1].cau.muc&&y.cau.indexOf(m.cau)<y.cau.indexOf(ds[i-1].cau))) hong(t+': lần đầu phải theo thứ tự đã soạn');
    const nay=new Map(ds.map(m=>[m.ma,[TC.taoCau(m.cau,L.lanGap(m.ma),m.ma),m.cau]]));
    if(truoc) for(const [ma,[x,q]] of nay) if(truoc.has(ma)){ ra.chung++; if(!q.tham&&noi(x)===noi(truoc.get(ma)[0])){ ra.trung++; hong(t+': '+ma+' y hệt lượt trước'); } }
    ra.cau+=ds.length; truoc=nay; ds.forEach(m=>L.ghiCau(m.ma,true)); if(y) k.y['${id}/'+y.id]={lan:lan+1};

@@ -23,10 +23,11 @@ async function giang(m, ma, y) {
   return anh;
 }
 async function hoi(m, ma, y) {
-  const anh = []; await m.js(TRA_LOI);
+  const anh = []; let daDoc = false; await m.js(TRA_LOI);
   for (const [q, so] of y.cau.flatMap((x) => cacBan(x).map((_, i) => [x, i]))) {
     await m.js(`const nd=await T.H.taiChang('${ma}'), y=nd.y.find(k=>k.id==='${y.id}'), het=y.cau; y.cau=[(await import('/app/tao-cau.js')).cacBan(het.find(c=>c.id==='${q.id}'))[${so}]]; T.K.kho().cau={}; T.K.kho().y={}; window.dang?.dung(); window.dang=await (await import('/app/man-hinh/luot-hoc.js')).manHoc(document.getElementById('man'),{loai:'y',idChang:'${ma}',idY:'${y.id}'}); y.cau=het; if(y.giang) T.nut('Bỏ qua');`);
-    anh.push(await m.chup()); await m.js(`T.tra(true);T.kt()`); await W(900); anh.push(await m.chup());
+    if (!daDoc && await m.js(`return !!document.querySelector('.doc-truoc')`)) { daDoc = true; anh.push(await m.chup()); }      // màn đọc trọn bài, chụp một lần
+    await m.js(`T.doc()`); anh.push(await m.chup()); await m.js(`T.tra(true);T.kt()`); await W(900); anh.push(await m.chup());
   }
   return anh;
 }

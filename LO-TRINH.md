@@ -185,7 +185,7 @@ Bài thi `thi-tv`: nặng hơn ở tv5, tv6, tv7. 9 câu tổng hợp riêng, ch
 
 Bỏ qua thuật ngữ, cước chú, thành phần biệt lập, vì ít hỏi mà dễ nản. Từ mượn chỉ dạy hai nhịp cuối tv3 ý a, chưa có ý riêng.
 
-Đã trích: Truyện Kiều (Nguyễn Du), Bánh trôi nước, Tự tình II (Hồ Xuân Hương), Qua Đèo Ngang (Bà Huyện Thanh Quan), Thu điếu, Thu ẩm, Khóc Dương Khuê (Nguyễn Khuyến), Thương vợ (Trần Tế Xương), Đây thôn Vĩ Dạ (Hàn Mặc Tử), Cảnh khuya, Trẻ con (Hồ Chí Minh), Lão Hạc (Nam Cao), truyện cười Lợn cưới áo mới, ca dao: khăn thương nhớ ai, thuyền về có nhớ bến chăng, trâu ơi, công cha nghĩa mẹ, người ta đi cấy, thân cò, mận hỏi đào.
+Đã trích: Truyện Kiều (Nguyễn Du), Bánh trôi nước, Tự tình II (Hồ Xuân Hương), Qua Đèo Ngang (Bà Huyện Thanh Quan), Thu điếu, Thu ẩm, Khóc Dương Khuê (Nguyễn Khuyến), Thương vợ (Trần Tế Xương), Đây thôn Vĩ Dạ (Hàn Mặc Tử), Cảnh khuya, Trẻ con (Hồ Chí Minh), Lão Hạc (Nam Cao), truyện cười Lợn cưới áo mới, ca dao: khăn thương nhớ ai, thuyền về có nhớ bến chăng, trâu ơi, công cha nghĩa mẹ, người ta đi cấy, thân cò, mận hỏi đào. Đã so từng chữ với bản trên mạng ngày 27/12/2026, không dòng nào sai. Bốn chỗ có dị bản, giữ bản quen trong sách giáo khoa hoặc bản phổ biến: "râu rồng" (có nơi "tơ hồng") trời cho, "đơm" (có nơi "đâm") bông, "chẳng" (có nơi "không") thấy người thương, vườn hồng "có lối" (có nơi "rộng mở"). Truyện Lợn cưới áo mới là kể gọn lại, chỉ lời thoại giữ nguyên.
 
 ### Núi 3. Đọc hiểu (mã `doc-hieu`, chặng `dh1`…), dự kiến
 

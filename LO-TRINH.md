@@ -11,7 +11,7 @@ Cập nhật 27/12/2026. Thứ tự các mạch đã được chủ dự án đ�
 | 5 | Chu vi, diện tích và hình khối | **Xong**, đã đẩy lên 26/12/2026 |
 | 6 | Thống kê và xác suất | **Xong**, đã đẩy lên 26/12/2026 |
 | 7 | Lớp 9 từng bài, rồi luyện đề | Để sau, khi anh yêu cầu (26/12/2026) |
-| Văn | Trọng tâm lớp 6 đến 8, bốn núi (giọng Đoan Trang, xưng cô) | **Núi 1 xong**, đã đẩy lên 27/12/2026. **Núi 2 xong**, đã đẩy lên 27/12/2026. **Núi 3 xong**, đã đẩy lên 27/12/2026. **Núi riêng Đọc cùng sách** mới có 3 chặng, chưa đẩy lên. Làm tiếp núi 4 khi anh ra lệnh |
+| Văn | Trọng tâm lớp 6 đến 8, bốn núi (giọng Đoan Trang, xưng cô) | **Núi 1 xong**, đã đẩy lên 27/12/2026. **Núi 2 xong**, đã đẩy lên 27/12/2026. **Núi 3 xong**, đã đẩy lên 27/12/2026. **Núi riêng Đọc cùng sách** mới có 3 chặng, đã đẩy lên 27/12/2026. Làm tiếp núi 4 khi anh ra lệnh |
 | Văn 9, Tiếng Anh | Văn 9 đi chi tiết hơn | Để sau |
 
 ## Đã xong

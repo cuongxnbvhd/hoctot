@@ -1,0 +1,240 @@
+{
+  "id": "tv3", "ten": "Hán Việt và thành ngữ", "lop": 6, "sgk": "Ngữ văn 6, tập hai, Bài 9; Ngữ văn 7, tập hai, Bài 6; Ngữ văn 8, tập một, Bài 4", "mo_ta": "Mở từ Hán Việt bằng từng tiếng một. Nhìn hình ảnh trong thành ngữ mà hiểu ý.",
+  "y": [
+    {
+      "id": "a", "ten": "Tiếng Hán Việt hay gặp",
+      "giang": [
+        { "noi": "Nghỉ hè, bố chở Hà ra biển. Dọc đường Hà đọc được ba tấm biển: hải sản, hải quân, ra hải đảo. Sao chỗ nào cũng có chữ hải nhỉ?", "bang": "**hải** sản\n**hải** quân\n**hải** đảo", "dang": "chao" },
+        { "noi": "Em đoán xem, chữ hải nghĩa là gì?", "dang": "nghi", "doan": true, "chon": ["Biển", "Cá"], "dap": ["Trúng rồi đấy. Đồ ăn từ biển, quân giữ biển, đảo ngoài biển.", "Hải sản có cá thật. Nhưng hải quân thì đâu phải quân bắt cá. Ba chữ ấy cùng dính tới biển em ạ."] },
+        { "xoa": true, "noi": "Biết một tiếng hải, em hiểu luôn cả một xâu từ. Tiếng như thế mượn từ chữ Hán ngày xưa, đọc theo kiểu của mình, gọi là Hán Việt.", "bang": "**hải** = biển\nhải sản: đồ ăn từ biển\nhải quân: quân giữ biển\nhải đảo: đảo ngoài biển" },
+        { "xoa": true, "noi": "Học Hán Việt không phải học thuộc cả quyển từ điển. Em nhặt từng tiếng một, mỗi tiếng như một chiếc chìa khoá.", "bang": "**Một tiếng hiểu cả xâu từ**" },
+        { "xoa": true, "noi": "Cô đưa em mấy chiếc chìa hay dùng nhất. Em đọc chậm, nghĩ xem mình từng gặp chúng trong từ nào.", "bang": "**quốc:** nước (quốc ca)\n**gia:** nhà (gia đình)\n**nhân:** người (nhân dân)\n**thiên:** trời (thiên nhiên)", "cho": 6 },
+        { "xoa": true, "noi": "Thêm bốn chiếc nữa nhé. Hai chiếc cuối là để nói không, rất hay ra trong đề.", "bang": "**sơn:** núi (sơn dương)\n**mẫu:** mẹ (phụ mẫu)\n**vô:** không có (vô ích)\n**bất:** không (bất ngờ)" },
+        { "xoa": true, "noi": "Giờ cô thử mở một từ lạ: vô gia cư. Vô là không, gia là nhà, cư là ở. Ghép lại em hiểu là gì?", "hinh": { "loai": "cau", "manh": [["vô", "không"], ["gia", "nhà"], ["cư", "ở"]] }, "cho": 5, "dang": "nghi" },
+        { "xoa": true, "noi": "Là người không có nhà để ở. Đấy, từ nghe ghê gớm mà tách ra thì hiền khô.", "bang": "**vô gia cư:** không có nhà để ở", "dang": "mung" },
+        { "xoa": true, "noi": "Coi chừng có tiếng trùng âm. Phụ tử là cha con, tử là con. Còn tử trận, tử lại là chết. Phải nhìn chữ đứng cạnh.", "bang": "phụ **tử**: cha và con\n**tử** trận: chết ngoài mặt trận", "dang": "nghi" },
+        { "xoa": true, "noi": "Đến lượt em. Bất là không. Vậy bất tử nghĩa là gì?", "bang": "người anh hùng **bất tử**", "chon": ["không có con", "không chết, sống mãi", "rất đông con"], "dung": 1, "khen": "Mở khoá thành công! Bất là không, tử là chết, nên người anh hùng sống mãi trong lòng mọi người.", "khen_lai": "Lần này em nhìn chữ anh hùng rồi. Không chết, tức là sống mãi.", "sua": ["Tử có lúc là con thật. Nhưng khen người anh hùng thì ai lại khen không có con. Em thử nghĩa kia xem.", null, "Bất là không cơ mà em. Còn tử đứng cạnh chữ anh hùng thì là con hay là chết?"] },
+        { "xoa": true, "noi": "Tiếng mình còn mượn cả của phương Tây nữa. Xà phòng, ga, ti vi, đều là đồ mượn, dùng quen quá nên mình quên mất.", "bang": "**Từ mượn**\nxà phòng, ga, ti vi, xăng" },
+        { "xoa": true, "noi": "Mượn khi tiếng mình chưa có chữ thì tốt. Còn có rồi mà vẫn mượn cho oai thì người nghe chỉ thấy khó hiểu.", "bang": "~~Tối nay em busy.~~\nTối nay em **bận**.", "dang": "nghi" },
+        { "xoa": true, "noi": "Vậy là em có một chùm chìa khoá rồi. Gặp từ Hán Việt lạ, đừng bỏ qua, cứ tách ra từng tiếng mà mở.", "bang": "**Tách ra – Mở từng tiếng – Ghép lại**", "dang": "leo" }
+      ],
+      "ghi_nho": [
+        "Gặp từ Hán Việt lạ thì **tách từng tiếng**, hiểu từng tiếng, rồi ghép lại.",
+        "**hải:** biển, **quốc:** nước, **gia:** nhà, **nhân:** người, **thiên:** trời, **sơn:** núi, **mẫu:** mẹ.",
+        "**vô:** không có, **bất:** không.",
+        "Có tiếng trùng âm: phụ **tử** là cha con, **tử** trận là chết. Phải nhìn chữ đứng cạnh."
+      ],
+      "cau": [
+        { "id": "a1", "dang": "ghep", "muc": 1, "de": "Nối tiếng Hán Việt với nghĩa của nó.",
+          "cap": [["**hải** (hải sản)", "biển"], ["**quốc** (quốc ca)", "nước"], ["**gia** (gia đình)", "nhà"], ["**sơn** (sơn dương)", "núi"]],
+          "goi_y": ["Nhìn từ trong ngoặc, nói nghĩa của nó ra: hải sản là đồ ăn từ đâu?"],
+          "giai": ["Hải sản: đồ biển. Quốc ca: bài hát của cả nước.", "Gia đình: những người trong một nhà. Sơn dương: con dê núi."],
+          "khac": [
+            { "cap": [["**nhân** (nhân dân)", "người"], ["**thiên** (thiên nhiên)", "trời"], ["**mẫu** (phụ mẫu)", "mẹ"], ["**vô** (vô ích)", "không có"]],
+              "goi_y": ["Nhìn từ trong ngoặc, nói nghĩa của nó ra: vô ích là có ích hay không?"],
+              "giai": ["Nhân dân: người dân. Thiên nhiên: trời đất, cây cỏ.", "Phụ mẫu: cha mẹ. Vô ích: không có ích."] }
+          ] },
+        { "id": "a2", "dang": "chon", "muc": 1, "de": "**Quốc** là nước, **kì** là cờ. Vậy \"quốc kì\" là gì?",
+          "dung": "lá cờ của cả nước",
+          "nhieu": [{ "c": "bài hát của cả nước", "vi": "Bài hát của cả nước là quốc ca. Ở đây tiếng thứ hai là \"kì\" cơ mà." }, { "c": "ngày lễ của cả nước", "vi": "Ngày lễ lớn của cả nước là quốc khánh. \"Kì\" nghĩa là gì, đề đã cho đấy em." }],
+          "goi_y": ["Ghép hai nghĩa đề đã cho lại."],
+          "giai": ["Quốc: nước. Kì: cờ. Quốc kì: lá cờ của cả nước."],
+          "khac": [
+            { "de": "**Gia** là nhà, **súc** là con vật nuôi. Vậy \"gia súc\" là gì?",
+              "dung": "con vật nuôi trong nhà",
+              "nhieu": [{ "c": "con thú sống trong rừng", "vi": "Thú rừng thì đâu có \"gia\". \"Gia\" nghĩa là gì, đề đã cho đấy em." }, { "c": "người trong một nhà", "vi": "\"Súc\" là con vật nuôi, không phải người đâu em." }],
+              "goi_y": ["Ghép hai nghĩa đề đã cho lại."],
+              "giai": ["Gia: nhà. Súc: con vật nuôi. Gia súc: trâu, bò, lợn nuôi trong nhà."] },
+            { "de": "**Hải** là biển, **cảng** là bến tàu. Vậy \"hải cảng\" là gì?",
+              "dung": "bến tàu ở biển",
+              "nhieu": [{ "c": "bến xe ở thành phố", "vi": "Có \"hải\" thì phải ở biển chứ em." }, { "c": "con tàu đi trên biển", "vi": "\"Cảng\" là bến, chỗ tàu đậu, chưa phải con tàu." }],
+              "goi_y": ["Ghép hai nghĩa đề đã cho lại."],
+              "giai": ["Hải: biển. Cảng: bến tàu. Hải cảng: bến cho tàu biển đậu."] }
+          ] },
+        { "id": "a3", "dang": "tim-loi", "muc": 2, "khong_kiem": true, "de": "Minh mở nghĩa bốn từ. Dòng nào mở **sai**?",
+          "dong": ["\"quốc gia\": đất nước", "\"vô tận\": có chỗ hết", "\"nhân loại\": loài người", "\"thiên tai\": tai hoạ do trời gây ra"],
+          "sai": 1,
+          "sua": "\"vô tận\": **không** có chỗ hết",
+          "vi": ["Đúng: quốc là nước.", null, "Đúng: nhân là người.", "Đúng: thiên là trời, như bão, lụt."],
+          "goi_y": ["Tách từng từ. Tiếng nào có nghĩa là \"không\"?"],
+          "giai": ["Vô là không có, tận là hết.", "Vô tận: không có chỗ hết, như bầu trời vô tận."],
+          "khac": [
+            { "dong": ["\"bất ổn\": không yên ổn", "\"gia sản\": của cải trong nhà", "\"quốc ngữ\": tiếng nói, chữ viết của nước mình", "\"nhân tạo\": do trời đất sinh ra"],
+              "sai": 3,
+              "sua": "\"nhân tạo\": do **con người** làm ra",
+              "vi": ["Đúng: bất là không, ổn là yên.", "Đúng: gia là nhà.", "Đúng: quốc là nước.", null],
+              "goi_y": ["Tách từng từ. \"Nhân\" nghĩa là gì?"],
+              "giai": ["Nhân là người, tạo là làm ra.", "Nhân tạo: do con người làm ra, như hồ nhân tạo."] }
+          ] },
+        { "id": "a4", "dang": "chon", "muc": 2, "de": "Tiếng **thiên** ở đâu có nghĩa là **trời**?",
+          "dung": "thiên nhiên (trời đất, cây cỏ)",
+          "nhieu": [{ "c": "thiên lí mã (con ngựa đi nghìn dặm)", "vi": "Con ngựa đi \"nghìn dặm\", vậy \"thiên\" ở đây là nghìn." }, { "c": "thiên đô (dời kinh đô)", "vi": "\"Dời kinh đô\", vậy \"thiên\" ở đây là dời." }],
+          "goi_y": ["Đọc lời trong ngoặc, xem \"thiên\" ứng với chữ nào."],
+          "giai": ["Thiên nhiên là trời đất, sông núi, cây cỏ.", "Hai từ kia trùng âm: thiên là nghìn, thiên là dời."],
+          "khac": [
+            { "de": "Tiếng **tử** ở đâu có nghĩa là **con**?",
+              "dung": "phụ tử (cha và con)",
+              "nhieu": [{ "c": "tử thần (thần chết)", "vi": "\"Thần chết\", vậy \"tử\" ở đây là chết." }, { "c": "cảm tử (dám chết)", "vi": "\"Dám chết\", vậy \"tử\" ở đây là chết." }],
+              "goi_y": ["Đọc lời trong ngoặc, xem \"tử\" ứng với chữ nào."],
+              "giai": ["Phụ là cha, tử là con.", "Hai từ kia trùng âm: tử là chết."] },
+            { "de": "Tiếng **gia** ở đâu có nghĩa là **nhà**?",
+              "dung": "gia cảnh (hoàn cảnh của một nhà)",
+              "nhieu": [{ "c": "gia vị (thứ thêm vào cho đậm đà)", "vi": "\"Thêm vào\", vậy \"gia\" ở đây là thêm." }, { "c": "gia tăng (thêm nhiều lên)", "vi": "\"Thêm lên\", vậy \"gia\" ở đây là thêm." }],
+              "goi_y": ["Đọc lời trong ngoặc, xem \"gia\" ứng với chữ nào."],
+              "giai": ["Gia cảnh là cảnh nhà.", "Hai từ kia trùng âm: gia là thêm."] }
+          ] },
+        { "id": "a5", "dang": "ghep", "muc": 2, "de": "Nối từ Hán Việt với cách nói quen thuộc.",
+          "cap": [["**vô tâm**", "không để ý tới người khác"], ["**bất công**", "không công bằng"], ["**gia truyền**", "truyền lại trong nhà"], ["**sơn lâm**", "núi rừng"]],
+          "goi_y": ["Tách tiếng ra: vô, bất là không, gia là nhà, sơn là núi."],
+          "giai": ["Vô tâm: không để tâm. Bất công: không công bằng.", "Gia truyền: nhà truyền lại. Sơn lâm: núi rừng."],
+          "khac": [
+            { "cap": [["**vô danh**", "không ai biết tên"], ["**bất hạnh**", "không may, khổ sở"], ["**hải lưu**", "dòng nước chảy trong biển"], ["**mẫu tử**", "mẹ và con"]],
+              "goi_y": ["Tách tiếng ra: vô, bất là không, hải là biển, mẫu là mẹ."],
+              "giai": ["Vô danh: không có tên. Bất hạnh: không may mắn.", "Hải lưu: dòng chảy trong biển. Mẫu tử: mẹ con."] }
+          ] },
+        { "id": "a6", "dang": "chon", "muc": 3, "de": "Nam viết thư cho bà ở quê. Câu nào dùng chữ **bà đọc là hiểu ngay**?",
+          "dung": "Bà ơi, cuối tuần cháu về thăm bà nhé.",
+          "nhieu": [{ "c": "Bà ơi, weekend cháu về thăm bà nhé.", "vi": "Tiếng mình có \"cuối tuần\" rồi, mượn làm gì cho bà phải đi hỏi." }, { "c": "Bà ơi, cuối tuần cháu hồi hương vấn an bà nhé.", "vi": "\"Hồi hương vấn an\" là về quê thăm hỏi. Viết cho bà mà nghiêm quá, nghe như đọc chiếu của vua." }],
+          "goi_y": ["Chữ nào tiếng mình có rồi mà vẫn mượn?", "Chữ nào đúng nghĩa mà nghiêm trang quá mức?"],
+          "giai": ["Có chữ quen thì dùng chữ quen.", "Từ mượn, từ Hán Việt chỉ dùng khi cần và hợp chỗ."],
+          "khac": [
+            { "de": "Hà viết bảng nội quy lớp. Câu nào vừa **đúng nghĩa**, vừa **dễ hiểu**?",
+              "dung": "Không ăn quà trong giờ học.",
+              "nhieu": [{ "c": "No ăn quà trong giờ học.", "vi": "Tiếng mình có chữ \"không\" rồi, mượn \"no\" làm gì em." }, { "c": "Bất thực trong giờ học.", "vi": "\"Bất thực\" là không ăn, nhưng viết thế thì mấy bạn phải ngồi đoán." }],
+              "goi_y": ["Chữ nào tiếng mình có rồi mà vẫn mượn?", "Chữ nào đúng nghĩa mà nghiêm trang quá mức?"],
+              "giai": ["Nội quy thì ai đọc cũng phải hiểu ngay.", "Có chữ quen thì dùng chữ quen."] }
+          ] },
+        { "id": "a7", "dang": "chon", "muc": 3, "de": "\"Nam quốc **sơn hà** Nam đế cư\" (Nam quốc sơn hà)\nBiết \"hà\" là sông. \"Sơn hà\" ở đây nói về điều gì?",
+          "dung": "đất nước, vì đất nước có núi có sông",
+          "nhieu": [{ "c": "một ngọn núi có con sông chảy qua", "vi": "Nghĩa từng tiếng thì đúng. Nhưng đứng sau \"Nam quốc\" là nước Nam, câu thơ đâu chỉ nói một ngọn núi." }, { "c": "cảnh núi non để đi chơi", "vi": "\"Quốc\" là nước, \"đế\" là vua. Câu này đang nói chuyện rất nghiêm trang, không phải đi chơi." }],
+          "goi_y": ["Mở từng tiếng: sơn là núi, hà là sông.", "\"Nam quốc\" là nước Nam. Vậy núi sông ấy là của ai?"],
+          "giai": ["Sơn hà: núi sông. Núi sông của nước Nam, tức là đất nước.", "Cả câu: núi sông nước Nam thì vua nước Nam ở."],
+          "khac": [
+            { "de": "\"Bảy nổi ba chìm với **nước non**\" (Hồ Xuân Hương, Bánh trôi nước)\n\"Nước non\" gần nghĩa với từ Hán Việt nào?",
+              "dung": "sơn thuỷ (núi và nước)",
+              "nhieu": [{ "c": "hải sản (đồ ăn từ biển)", "vi": "Hải sản thì có biển, có cá, chứ không có núi." }, { "c": "gia đình (người trong một nhà)", "vi": "\"Gia\" là nhà. \"Nước non\" thì nói tới sông nước, núi non." }],
+              "goi_y": ["\"Non\" là núi. \"Nước non\" gồm hai thứ gì?", "Tiếng nào nghĩa là núi?"],
+              "giai": ["Non là núi, tức là sơn. Nước là thuỷ.", "\"Nước non\" gần nghĩa với \"sơn thuỷ\"."] }
+          ] }
+      ]
+    },
+    {
+      "id": "b", "ten": "Thành ngữ hay hỏi",
+      "giang": [
+        { "noi": "Chín giờ tối, Nam mới nhớ ra mai kiểm tra. Mẹ lắc đầu: đúng là nước đến chân mới nhảy. Nam nhìn xuống chân, có thấy nước đâu.", "bang": "\"Nước đến chân mới nhảy\"", "dang": "chao" },
+        { "noi": "Mẹ muốn nói gì với Nam nhỉ?", "dang": "nghi", "doan": true, "chon": ["Để sát giờ mới lo", "Nhà bị ngập"], "dap": ["Đúng ý mẹ rồi. Chẳng có giọt nước nào cả, chỉ có Nam là cuống.", "Nam cũng tưởng thế đấy. Nhưng nhà khô ráo, chỉ có việc học là để tới sát giờ mới lo."] },
+        { "xoa": true, "noi": "Mấy chữ ấy bao giờ cũng đi với nhau, thứ tự không đổi, nói một hình ảnh mà ý lại nằm ở chỗ khác. Đó là thành ngữ.", "bang": "**Thành ngữ**\ncụm chữ có sẵn, không đổi thứ tự\nnói hình ảnh để chỉ ý khác" },
+        { "xoa": true, "noi": "Muốn hiểu, em làm hai bước. Bước một, nhìn cho ra hình ảnh. Bước hai, hỏi hình ảnh ấy giống chuyện gì ở đời.", "bang": "**Bước 1:** thấy hình ảnh gì?\n**Bước 2:** giống chuyện gì ở đời?" },
+        { "xoa": true, "noi": "Cô làm thử: ếch ngồi đáy giếng. Em nhắm mắt lại, thấy con ếch ấy nhìn lên thì trời to bằng nào?", "bang": "**Ếch ngồi đáy giếng**", "cho": 5, "dang": "nghi" },
+        { "xoa": true, "noi": "Trời chỉ bằng cái miệng giếng. Mà nó cứ tưởng thế là hết. Vậy câu này nói người biết ít mà tưởng mình biết nhiều.", "bang": "hình ảnh: ếch thấy trời bằng miệng giếng\ný: **biết ít mà tưởng biết nhiều**" },
+        { "xoa": true, "noi": "Có câu thì khen. Một nắng hai sương là làm từ tinh mơ tới tối mịt, nói người chăm chỉ, chịu khó.", "bang": "**Một nắng hai sương**\nlàm lụng vất vả từ sớm tới tối" },
+        { "xoa": true, "noi": "Thành ngữ là một miếng ghép, phải đặt vào câu mới dùng được. Khác với tục ngữ, tự nó đã là một lời khuyên trọn vẹn.", "cot": ["**Thành ngữ**\nmột cụm, ghép vào câu:\nBà em **một nắng hai sương**.", "**Tục ngữ**\ntrọn một lời khuyên:\nCó công mài sắt, có ngày nên kim."] },
+        { "xoa": true, "noi": "Cô viết một câu, em soi xem có hợp không nhé. Cô viết: bạn Hà rất chăm, học hành nước đến chân mới nhảy.", "bang": "Bạn Hà rất chăm, học hành **nước đến chân mới nhảy**.", "cho": 5, "dang": "nghi" },
+        { "xoa": true, "noi": "Hỏng rồi. Khen chăm mà lại ghép câu chê người để sát giờ. Dùng thành ngữ là phải biết nó khen hay chê.", "bang": "Bạn Hà rất chăm, ~~học hành nước đến chân mới nhảy~~ bài nào cũng làm xong từ sớm." },
+        { "xoa": true, "noi": "Đến lượt em. Đẽo cày giữa đường là chuyện anh thợ, ai góp ý cũng sửa theo, cuối cùng hỏng cả khúc gỗ. Câu này chê người thế nào?", "bang": "**Đẽo cày giữa đường**", "chon": ["không chịu nghe ai", "làm nghề mộc kém", "ai nói gì cũng nghe, không có ý của mình"], "dung": 2, "khen": "Nhìn qua hình ảnh thấy ngay ý! Khúc gỗ hỏng vì anh thợ chẳng tự quyết được việc gì.", "khen_lai": "Trúng ý rồi em. Nghe ai cũng sửa thì đến cái cày cũng chẳng còn.", "sua": ["Anh thợ nghe nhiều quá đấy chứ. Ai nói cũng sửa cơ mà. Em xem lại nhé.", "Đẽo cày chỉ là hình ảnh thôi. Khúc gỗ hỏng vì tay nghề, hay vì cứ sửa theo lời người khác?", null] },
+        { "xoa": true, "noi": "Từ nay nghe ông bà nói câu nào lạ tai, em hỏi ngay. Mỗi câu là một bức tranh nhỏ, nhớ tranh là nhớ nghĩa.", "bang": "**Thấy hình ảnh – Hiểu ý – Biết khen hay chê**", "dang": "mung" }
+      ],
+      "ghi_nho": [
+        "Thành ngữ nói **hình ảnh** để chỉ **ý khác**: thấy hình ảnh gì, giống chuyện gì ở đời?",
+        "Thành ngữ là **một cụm**, phải ghép vào câu. Tục ngữ là **trọn một lời khuyên**.",
+        "Trước khi dùng phải biết câu ấy **khen hay chê**."
+      ],
+      "cau": [
+        { "id": "b1", "dang": "ghep", "muc": 1, "de": "Nối thành ngữ với ý của nó.",
+          "cap": [["**chậm như rùa**", "làm gì cũng lâu"], ["**mẹ tròn con vuông**", "sinh nở an toàn"], ["**lên thác xuống ghềnh**", "vất vả, nguy hiểm"], ["**khoẻ như voi**", "rất nhiều sức"]],
+          "goi_y": ["Nhìn hình ảnh trước: con rùa đi thế nào, thác ghềnh ra sao?"],
+          "giai": ["Rùa thì chậm, voi thì khoẻ, thác ghềnh thì nguy hiểm.", "Câu còn lại là lời chúc khi có em bé ra đời."],
+          "khac": [
+            { "cap": [["**nhanh như cắt**", "loáng cái đã xong"], ["**nhát như cáy**", "hay sợ"], ["**chân lấm tay bùn**", "làm ruộng vất vả"], ["**đầu xuôi đuôi lọt**", "mở đầu tốt thì xong việc dễ"]],
+              "goi_y": ["Nhìn hình ảnh trước: tay chân dính bùn là đang làm gì?"],
+              "giai": ["Cắt là loài chim bay rất nhanh. Cáy là con vật nhỏ, thấy người là chui vào hang.", "Tay chân dính bùn là làm ruộng. Đầu qua được thì đuôi cũng qua."] }
+          ] },
+        { "id": "b2", "dang": "chon", "muc": 1, "de": "\"Hai anh em Nam thương nhau **như thể tay chân**.\"\nThành ngữ in đậm nói điều gì?",
+          "dung": "gắn bó, không rời được nhau",
+          "nhieu": [{ "c": "tay chân khoẻ mạnh", "vi": "Tay chân chỉ là hình ảnh. Tay với chân trên một người thì thế nào với nhau?" }, { "c": "hay đánh nhau", "vi": "Câu có chữ \"thương nhau\" rồi, sao lại đánh nhau được em." }],
+          "goi_y": ["Tay với chân cùng trên một người. Có rời nhau được không?"],
+          "giai": ["Tay chân cùng một cơ thể, đau thì cùng đau.", "Anh em cũng gắn bó như thế."],
+          "khac": [
+            { "de": "\"Trời tối đen, Hà run **như cầy sấy**.\"\nThành ngữ in đậm nói điều gì?",
+              "dung": "run bần bật, không ngừng",
+              "nhieu": [{ "c": "người nóng bừng bừng", "vi": "Có chữ \"run\" rồi, sao lại nóng được em." }, { "c": "nhanh nhẹn như con cầy", "vi": "Con cầy chỉ là hình ảnh. Trong câu, Hà đang làm sao?" }],
+              "goi_y": ["Chữ đứng ngay trước thành ngữ là chữ gì?"],
+              "giai": ["\"Run như cầy sấy\" là run rất mạnh, vì rét hoặc vì sợ."] },
+            { "de": "\"Chợ Tết **đông như kiến**, em phải nắm chặt tay mẹ.\"\nThành ngữ in đậm nói điều gì?",
+              "dung": "người rất đông, chen chúc",
+              "nhieu": [{ "c": "chợ có nhiều kiến", "vi": "Kiến chỉ là hình ảnh. Vì sao em phải nắm chặt tay mẹ?" }, { "c": "người đi chợ rất chăm", "vi": "Kiến chăm thật, nhưng ở đây có chữ \"đông\" cơ mà." }],
+              "goi_y": ["Kiến trong tổ thì thế nào? Vì sao em phải nắm chặt tay mẹ?"],
+              "giai": ["Kiến bò cả đàn, chen nhau.", "Chợ Tết cũng chen chúc như thế, buông tay là lạc."] }
+          ] },
+        { "id": "b3", "dang": "chon", "muc": 2, "de": "Chọn thành ngữ hợp chỗ trống:\n\"Bố mẹ em …… ngoài đồng để nuôi hai chị em ăn học.\"",
+          "dung": "một nắng hai sương",
+          "nhieu": [{ "c": "nước đến chân mới nhảy", "vi": "Câu này chê người để sát giờ mới lo. Bố mẹ đang làm lụng vất vả cơ mà." }, { "c": "ếch ngồi đáy giếng", "vi": "Câu này chê người biết ít mà tưởng biết nhiều, chẳng hợp với bố mẹ em chút nào." }],
+          "goi_y": ["Câu đang khen hay chê bố mẹ?", "Thành ngữ nào tả cảnh làm việc từ sớm tới tối?"],
+          "giai": ["Làm ruộng từ sương sớm tới sương đêm: một nắng hai sương."],
+          "khac": [
+            { "de": "Chọn thành ngữ hợp chỗ trống:\n\"Mới học được vài miếng võ mà Minh cứ tưởng mình giỏi nhất, đúng là …….\"",
+              "dung": "ếch ngồi đáy giếng",
+              "nhieu": [{ "c": "một nắng hai sương", "vi": "Câu này khen người chịu khó làm lụng, không nói chuyện tưởng mình giỏi." }, { "c": "đẽo cày giữa đường", "vi": "Câu này chê người ai nói gì cũng nghe. Minh thì lại tự tin quá." }],
+              "goi_y": ["Minh biết nhiều hay biết ít? Minh nghĩ về mình thế nào?"],
+              "giai": ["Biết ít mà tưởng giỏi nhất: như ếch dưới giếng."] },
+            { "de": "Chọn thành ngữ hợp chỗ trống:\n\"Hà định vẽ con mèo, bạn bảo vẽ chó thì sửa thành chó, bạn khác bảo vẽ gà lại sửa, đúng là …….\"",
+              "dung": "đẽo cày giữa đường",
+              "nhieu": [{ "c": "chân lấm tay bùn", "vi": "Câu này nói người làm ruộng vất vả. Hà đang vẽ tranh mà em." }, { "c": "nước đến chân mới nhảy", "vi": "Câu này chê người để sát giờ mới lo. Hà thì khổ vì nghe ai cũng sửa." }],
+              "goi_y": ["Vì sao bức tranh cứ phải sửa mãi?"],
+              "giai": ["Ai nói gì cũng sửa theo, không có ý của mình: đẽo cày giữa đường."] }
+          ] },
+        { "id": "b4", "dang": "tim-loi", "muc": 2, "khong_kiem": true, "de": "Câu nào dùng thành ngữ **không hợp**?",
+          "dong": ["Chị Hà vừa sinh em bé, mẹ tròn con vuông.", "Đoàn thuyền lên thác xuống ghềnh suốt ba ngày.", "Bạn Nam chạy về nhất, đúng là chậm như rùa.", "Bà con quê em chân lấm tay bùn quanh năm."],
+          "sai": 2,
+          "sua": "Bạn Nam chạy về nhất, đúng là **nhanh như cắt**.",
+          "vi": ["Sinh nở an toàn thì nói mẹ tròn con vuông, hợp rồi.", "Đi thuyền vất vả, nguy hiểm, hợp rồi.", null, "Làm ruộng vất vả quanh năm, hợp rồi."],
+          "goi_y": ["Với từng câu, xem thành ngữ có nói ngược với phần còn lại không."],
+          "giai": ["Về nhất thì phải nhanh chứ sao lại chậm.", "\"Nhanh như cắt\" mới hợp."],
+          "khac": [
+            { "dong": ["Minh nhát như cáy, một mình đuổi được cả đàn ngỗng dữ.", "Sân vận động đông như kiến.", "Nam khoẻ như voi, vác cả bao gạo.", "Mùa gặt, bố mẹ em một nắng hai sương."],
+              "sai": 0,
+              "sua": "Minh **gan dạ lắm**, một mình đuổi được cả đàn ngỗng dữ.",
+              "vi": [null, "Rất nhiều người, hợp rồi.", "Vác được cả bao gạo thì khoẻ, hợp rồi.", "Làm lụng từ sớm tới tối, hợp rồi."],
+              "goi_y": ["Với từng câu, xem thành ngữ có nói ngược với phần còn lại không."],
+              "giai": ["Dám đuổi cả đàn ngỗng dữ thì sao lại nhát.", "\"Nhát như cáy\" là chê hay sợ, dùng ở đây là ngược."] }
+          ] },
+        { "id": "b5", "dang": "ghep-cau", "muc": 2, "de": "Ghép câu có thành ngữ **hợp ý**. Thừa **một** mảnh.",
+          "manh": ["Nam", "để tới tối mới học,", "đúng là", "nước đến chân mới nhảy"],
+          "cach": ["đúng là | Nam | để tới tối mới học | nước đến chân mới nhảy", "Nam | đúng là | để tới tối mới học | nước đến chân mới nhảy"],
+          "thua": [{ "c": "một nắng hai sương", "vi": "Câu này khen người làm lụng vất vả từ sớm. Nam thì để sát giờ mới lo cơ mà." }],
+          "goi_y": ["Nam đáng khen hay đáng chê? Thành ngữ nào nói chuyện để sát giờ?"],
+          "giai": ["Để tới tối mới học là để sát giờ mới lo.", "Hợp với \"nước đến chân mới nhảy\"."],
+          "khac": [
+            { "manh": ["bà em", "thức khuya dậy sớm,", "quanh năm", "chân lấm tay bùn"],
+              "cach": ["quanh năm | bà em | thức khuya dậy sớm, | chân lấm tay bùn", "bà em | quanh năm | thức khuya dậy sớm, | chân lấm tay bùn", "thức khuya dậy sớm | bà em | quanh năm | chân lấm tay bùn", "thức khuya dậy sớm | quanh năm | bà em | chân lấm tay bùn", "bà em | quanh năm | chân lấm tay bùn | thức khuya dậy sớm", "quanh năm | bà em | chân lấm tay bùn | thức khuya dậy sớm", "bà em | chân lấm tay bùn | quanh năm | thức khuya dậy sớm", "bà em | chân lấm tay bùn | thức khuya dậy sớm | quanh năm"],
+              "thua": [{ "c": "ếch ngồi đáy giếng", "vi": "Câu này chê người biết ít mà tưởng biết nhiều. Mình đang thương bà cơ mà." }],
+              "goi_y": ["Câu này thương bà vất vả hay chê bà? Thành ngữ nào tả người làm ruộng?"],
+              "giai": ["Thức khuya dậy sớm, tay chân dính bùn: bà rất vất vả."] }
+          ] },
+        { "id": "b6", "dang": "chon", "muc": 3, "de": "Câu nào là **thành ngữ**, chưa phải một lời khuyên trọn vẹn?",
+          "dung": "khua môi múa mép",
+          "nhieu": [{ "c": "Gần mực thì đen, gần đèn thì rạng.", "vi": "Câu này khuyên trọn vẹn: chọn bạn tốt mà chơi. Đây là tục ngữ." }, { "c": "Đi một ngày đàng, học một sàng khôn.", "vi": "Câu này khuyên trọn vẹn: chịu khó đi thì học được nhiều. Đây là tục ngữ." }],
+          "goi_y": ["Câu nào đọc xong đã thành một lời khuyên?", "Câu nào còn phải hỏi: ai khua, ai múa?"],
+          "giai": ["\"Khua môi múa mép\" là một cụm, phải ghép vào câu: \"Anh ta chỉ giỏi khua môi múa mép.\"", "Nó chê người nói nhiều, nói khoác."],
+          "khac": [
+            { "dung": "nước mắt cá sấu",
+              "nhieu": [{ "c": "Ăn quả nhớ kẻ trồng cây.", "vi": "Câu này khuyên trọn vẹn: phải biết ơn. Đây là tục ngữ." }, { "c": "Có công mài sắt, có ngày nên kim.", "vi": "Câu này khuyên trọn vẹn: kiên trì thì việc khó cũng xong. Đây là tục ngữ." }],
+              "goi_y": ["Câu nào đọc xong đã thành một lời khuyên?", "Câu nào mới chỉ là một cụm, phải ghép thêm vào câu khác?"],
+              "giai": ["\"Nước mắt cá sấu\" là một cụm, phải ghép vào câu: \"Đừng tin nước mắt cá sấu của hắn.\"", "Nó chỉ sự thương xót giả vờ."] }
+          ] },
+        { "id": "b7", "dang": "chon", "muc": 3, "de": "\"Nước non lận đận một mình\nThân cò **lên thác xuống ghềnh** bấy nay.\" (Ca dao)\nThành ngữ trong hai câu này giúp người đọc thấy điều gì?",
+          "dung": "Cuộc sống của cò gian nan, hết khó này tới khó khác",
+          "nhieu": [{ "c": "Cò rất thích đi chơi thác nước", "vi": "Có chữ \"lận đận\" cơ mà. Đi chơi thì sao lại lận đận?" }, { "c": "Cò bơi rất giỏi, không sợ nước", "vi": "Hai câu không khen cò bơi giỏi. Em nhìn chữ \"lận đận\", \"một mình\" xem." }],
+          "goi_y": ["Hình ảnh: lên thác rồi lại xuống ghềnh, có dễ không?", "\"Lận đận\" là vất vả mãi không thôi. Vậy hai câu đang vui hay đang thương?"],
+          "giai": ["Lên thác xuống ghềnh: hết chỗ khó này tới chỗ khó khác.", "Đứng cạnh \"lận đận\", \"một mình\", ta thấy cò vất vả, đáng thương."],
+          "khac": [
+            { "de": "\"Cả xóm **đồng cam cộng khổ**, nhà nào ngập trước thì cả xóm tới khiêng đồ giúp.\"\nThành ngữ in đậm nói điều gì về xóm này?",
+              "dung": "Vui cùng hưởng, khổ cùng chịu",
+              "nhieu": [{ "c": "Nhà nào cũng trồng cam", "vi": "\"Cam\" ở đây là ngọt, không phải quả cam. \"Khổ\" là đắng. Em nhìn việc cả xóm làm xem." }, { "c": "Ai lo việc nhà nấy", "vi": "Cả xóm tới khiêng đồ giúp cơ mà em." }],
+              "goi_y": ["\"Đồng\" và \"cộng\" đều là cùng nhau. \"Cam\" là ngọt, \"khổ\" là đắng.", "Cả xóm đang làm gì cho nhau?"],
+              "giai": ["Đồng cam: cùng hưởng cái ngọt. Cộng khổ: cùng chịu cái đắng.", "Nhà ngập thì cả xóm cùng khiêng đồ."] }
+          ] }
+      ]
+    }
+  ]
+}

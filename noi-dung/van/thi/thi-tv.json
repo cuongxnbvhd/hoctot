@@ -1,0 +1,161 @@
+{
+  "id": "thi-tv", "ten": "Bài thi Tiếng Việt",
+  "de": [
+    { "tu": ["tv1"], "cau": [1, 1, 0] },
+    { "tu": ["tv2"], "cau": [1, 1, 0] },
+    { "tu": ["tv3"], "cau": [1, 1, 0] },
+    { "tu": ["tv4"], "cau": [1, 1, 0] },
+    { "tu": ["tv5"], "cau": [1, 2, 0] },
+    { "tu": ["tv6"], "cau": [1, 2, 0] },
+    { "tu": ["tv7"], "cau": [0, 1, 1] },
+    { "tu": ["tv8"], "cau": [0, 1, 0] },
+    { "tu": ["tv9"], "cau": [0, 0, 1] },
+    { "tu": ["thi-tv"], "cau": [0, 0, 2] }
+  ],
+  "y": [
+    {
+      "id": "a", "ten": "Gọi tên phép, nói tác dụng",
+      "ghi_nho": [
+        "Một câu có thể có **hai phép** cùng lúc. Tìm chữ của từng phép rồi mới gọi tên.",
+        "Thêm chữ **\"như\"** vào giữa: có lí là ẩn dụ, vô lí là hoán dụ.",
+        "Câu nào dán sang bài khác vẫn vừa thì là **khen suông**."
+      ],
+      "cau": [
+        { "id": "a1", "dang": "chon", "muc": 3, "de": "Câu nào vừa có **liệt kê**, vừa có **nhân hoá**?",
+          "dung": "Bàn, ghế, tủ, giường thi nhau kêu ca.",
+          "nhieu": [{ "c": "Nhà em có bàn, ghế, tủ, giường bằng gỗ.", "vi": "Có liệt kê rồi, nhưng chưa có vật nào làm việc của người." }, { "c": "Cái tủ già than đau lưng suốt đêm.", "vi": "Có nhân hoá rồi, nhưng chỉ có một cái tủ, chưa kể ra một loạt." }],
+          "goi_y": ["Liệt kê thì phải kể ra một loạt thứ.", "Nhân hoá thì vật phải làm việc của người."],
+          "giai": ["Kể ra bốn thứ: liệt kê.", "\"Thi nhau kêu ca\" là việc của người: nhân hoá."],
+          "khac": [
+            { "de": "Câu nào vừa có **so sánh**, vừa có **nói quá**?",
+              "dung": "Tiếng ngáy như sấm, bật tung cả mái nhà.",
+              "nhieu": [{ "c": "Tiếng ngáy đều đều như nhịp võng đưa.", "vi": "Có so sánh rồi, nhưng đều như nhịp võng thì là chuyện thật, chưa phóng to." }, { "c": "Tiếng ngáy làm bật tung cả mái nhà.", "vi": "Có nói quá rồi, nhưng chưa ví tiếng ngáy với cái gì." }],
+              "goi_y": ["So sánh thì có hai bên và chữ nối.", "Nói quá thì phóng to tới mức không thể có thật."],
+              "giai": ["\"Tiếng ngáy như sấm\": so sánh.", "\"Bật tung cả mái nhà\": phóng to, nói quá."] },
+            { "de": "Câu nào vừa có **điệp ngữ**, vừa có **nhân hoá**?",
+              "dung": "Gió gọi em, gió gọi cây, gió gọi cả dòng sông.",
+              "nhieu": [{ "c": "Gió thổi, gió thổi mãi, gió thổi suốt đêm.", "vi": "Có điệp ngữ rồi, nhưng thổi vốn là việc của gió." }, { "c": "Ngọn gió đứng ngoài cửa rủ em ra chơi.", "vi": "Có nhân hoá rồi, nhưng chưa có chữ nào lặp lại." }],
+              "goi_y": ["Điệp ngữ thì có chữ lặp lại.", "Nhân hoá thì vật phải làm việc của người."],
+              "giai": ["\"Gió gọi\" lặp ba lần: điệp ngữ.", "\"Gọi\" là việc của người, dùng cho gió: nhân hoá."] }
+          ] },
+        { "id": "a2", "dang": "tim-loi", "muc": 3, "khong_kiem": true, "de": "Minh gọi tên phép trong từng câu. Dòng nào **sai**?",
+          "dong": ["\"Thuyền về có nhớ bến chăng\": ẩn dụ", "\"Áo trắng ùa ra cổng trường\": hoán dụ", "\"Trông trời, trông đất, trông mây\": nhân hoá", "\"Đêm tháng năm chưa nằm đã sáng\": nói quá"],
+          "sai": 2,
+          "sua": "\"Trông trời, trông đất, trông mây\": **điệp ngữ**",
+          "vi": ["Đúng: người đi xa như chiếc thuyền, nghe có lí.", "Đúng: học trò hay mặc áo trắng, đi liền nhau.", null, "Đúng: phóng to cho thấy đêm rất ngắn."],
+          "goi_y": ["Dòng nào có chữ lặp lại? Dòng nào gọi tên thay cho người?", "Nhân hoá thì vật phải làm việc của người."],
+          "giai": ["Ở đây người đang trông trời, không có vật nào làm việc của người.", "Chữ \"trông\" lặp lại để nhấn, nên là điệp ngữ."],
+          "khac": [
+            { "de": "Hà gọi tên phép trong từng câu. Dòng nào **sai**?",
+              "dong": ["\"Nhà bác có năm miệng ăn\": ẩn dụ", "\"Trẻ em như búp trên cành\": so sánh", "\"Trâu ơi ta bảo trâu này\": nhân hoá", "\"Lom khom dưới núi, tiều vài chú\": đảo ngữ"],
+              "sai": 0,
+              "sua": "\"Nhà bác có năm miệng ăn\": **hoán dụ**",
+              "vi": [null, "Đúng: đủ hai bên, có chữ \"như\".", "Đúng: trò chuyện với trâu như với người.", "Đúng: \"lom khom\" được đưa lên đứng đầu."],
+              "goi_y": ["Thử thêm chữ \"như\" vào những câu gọi tên thay."],
+              "giai": ["\"Người như cái miệng\": vô lí.", "Miệng là một phần của người, đi liền nhau, nên là hoán dụ."] },
+            { "de": "Nam gọi tên phép trong từng câu. Dòng nào **sai**?",
+              "dong": ["\"Ăn quả nhớ kẻ trồng cây\": ẩn dụ", "\"Ông cụ đã đi xa\": nói giảm, nói tránh", "\"Nước mắt rơi như mưa\": so sánh", "\"Ai làm cho bể kia đầy?\": nói quá"],
+              "sai": 3,
+              "sua": "\"Ai làm cho bể kia đầy?\": **câu hỏi tu từ**",
+              "vi": ["Đúng: người làm ra như người trồng cây, nghe có lí.", "Đúng: nói nhẹ đi chuyện đã mất.", "Đúng: đủ hai bên, có chữ \"như\".", null],
+              "goi_y": ["Dòng nào có câu hỏi? Người hỏi có chờ trả lời không?"],
+              "giai": ["Hỏi \"ai làm\" mà không chờ trả lời, hỏi để trách.", "Đó là câu hỏi tu từ."] }
+          ] },
+        { "id": "a3", "dang": "chon", "muc": 3, "de": "\"Nước non lận đận một mình\nThân cò **lên thác xuống ghềnh** bấy nay.\" (Ca dao)\nHiểu thế nào là **đúng cả hai chỗ**?",
+          "dung": "\"Thân cò\" là ẩn dụ chỉ người nghèo. Thành ngữ in đậm nói họ hết khổ này tới khổ khác.",
+          "nhieu": [{ "c": "\"Thân cò\" là hoán dụ chỉ người nghèo. Thành ngữ in đậm nói họ hết khổ này tới khổ khác.", "vi": "Nửa sau đúng rồi. Còn \"người nghèo như thân cò\" nghe có lí, vậy là giống nhau." }, { "c": "\"Thân cò\" là ẩn dụ chỉ người nghèo. Thành ngữ in đậm khen họ bơi giỏi.", "vi": "Nửa đầu đúng rồi. Còn có chữ \"lận đận\" đứng trước, đang khen hay đang thương?" }],
+          "goi_y": ["Thêm chữ \"như\": \"người nghèo như thân cò\" có lí không?", "Nhìn hình ảnh: lên thác rồi lại xuống ghềnh, sướng hay khổ?"],
+          "giai": ["Người nghèo với con cò giống nhau ở chỗ lam lũ, một mình: ẩn dụ.", "Lên thác, xuống ghềnh: chỗ nào cũng khó."],
+          "khac": [
+            { "de": "\"**Cả khán đài** đứng dậy, hò reo **rầm rầm**.\"\nHiểu thế nào là **đúng cả hai chỗ**?",
+              "dung": "\"Cả khán đài\" là hoán dụ chỉ người xem. \"Rầm rầm\" là từ tượng thanh, cho nghe tiếng rất to.",
+              "nhieu": [{ "c": "\"Cả khán đài\" là ẩn dụ chỉ người xem. \"Rầm rầm\" là từ tượng thanh, cho nghe tiếng rất to.", "vi": "Nửa sau đúng rồi. Còn \"người xem như cái khán đài\" thì vô lí, vậy không phải giống nhau." }, { "c": "\"Cả khán đài\" là hoán dụ chỉ người xem. \"Rầm rầm\" là từ tượng hình, cho thấy dáng đứng.", "vi": "Nửa đầu đúng rồi. Còn \"rầm rầm\" thì nhắm mắt có nghe thấy không?" }],
+              "goi_y": ["Thêm chữ \"như\": \"người xem như cái khán đài\" có lí không?", "Nhắm mắt lại, \"rầm rầm\" còn nghe thấy không?"],
+              "giai": ["Người xem ngồi ở khán đài, đi liền nhau: hoán dụ.", "Nhắm mắt vẫn nghe \"rầm rầm\": từ tượng thanh."] }
+          ] },
+        { "id": "a4", "dang": "sap-xep", "muc": 3, "de": "Xếp thành bài viết về câu \"Cục vàng của bố ngáy khò khò\".",
+          "buoc": ["Câu văn dùng ẩn dụ ở chữ \"cục vàng\".", "Chữ ấy chỉ em Na, vì bố quý em như quý vàng.", "Đi kèm với nó là từ tượng thanh \"khò khò\", nghe rõ tiếng em ngáy.", "Đọc cả câu, em vừa buồn cười vừa thấy bố thương con."],
+          "goi_y": ["Câu Tên đứng đầu. \"Chữ ấy\" là chữ nào thì phải đứng ngay sau câu có chữ ấy.", "Câu nào gộp cả bài lại thì đứng cuối."],
+          "giai": ["Tên, rồi Chọn của ẩn dụ, rồi tới từ tượng thanh.", "\"Đọc cả câu\" là câu Thấy, gộp lại, đứng cuối."],
+          "khac": [
+            { "de": "Xếp thành bài viết về câu \"Áo trắng ùa ra, ríu rít như chim\".",
+              "buoc": ["Câu văn dùng hoán dụ ở chữ \"áo trắng\".", "Chữ ấy chỉ học trò, vì các bạn hay mặc áo trắng tới trường.", "Biết là học trò rồi, ta gặp tiếp phép so sánh, ví tiếng các bạn với tiếng chim.", "Đọc cả câu, em thấy cổng trường vừa sáng vừa rộn rã."],
+              "goi_y": ["Câu Tên đứng đầu. \"Chữ ấy\" là chữ nào thì phải đứng ngay sau câu có chữ ấy.", "Câu nào gộp cả bài lại thì đứng cuối."],
+              "giai": ["Tên, rồi Chọn của hoán dụ, rồi tới phép so sánh.", "\"Đọc cả câu\" là câu Thấy, gộp lại, đứng cuối."] }
+          ] },
+        { "id": "a5", "dang": "chon", "muc": 3, "de": "\"Dưới trăng quyên đã gọi hè\nĐầu tường **lửa lựu lập loè** đơm bông.\"\n(Nguyễn Du, Truyện Kiều)\nBài nào vừa **gọi đúng tên**, vừa **không khen suông**?",
+          "dung": "\"Lửa\" là ẩn dụ chỉ hoa lựu đỏ rực. \"Lập loè\" cho thấy hoa lúc ẩn lúc hiện sau lá.",
+          "nhieu": [{ "c": "\"Lửa\" là hoán dụ chỉ hoa lựu đỏ rực. \"Lập loè\" cho thấy hoa lúc ẩn lúc hiện sau lá.", "vi": "Nói đúng cảnh rồi. Nhưng \"hoa lựu như lửa\" nghe có lí, vậy là phép nào?" }, { "c": "\"Lửa\" là ẩn dụ rất đặc sắc. \"Lập loè\" là từ tượng hình rất gợi hình, gợi cảm.", "vi": "Gọi tên đúng rồi. Nhưng \"đặc sắc\", \"gợi cảm\" thì dán vào bài nào cũng vừa." }],
+          "goi_y": ["Thử thêm chữ \"như\" vào giữa hoa lựu và lửa.", "Bài nào cho em nhìn thấy bông hoa?"],
+          "giai": ["Hoa lựu đỏ như lửa: giống nhau, nên là ẩn dụ.", "\"Lúc ẩn lúc hiện sau lá\" là điều nhìn thấy được."],
+          "khac": [
+            { "de": "\"Thuyền về có nhớ bến chăng\n**Bến** thì một dạ **khăng khăng** đợi thuyền.\" (Ca dao)\nBài nào vừa **gọi đúng tên**, vừa **không khen suông**?",
+              "dung": "\"Bến\" là ẩn dụ chỉ người ở nhà. \"Khăng khăng\" cho thấy lòng người ấy không hề đổi.",
+              "nhieu": [{ "c": "\"Bến\" là hoán dụ chỉ người ở nhà. \"Khăng khăng\" cho thấy lòng người ấy không hề đổi.", "vi": "Nói đúng ý rồi. Nhưng \"người chờ như cái bến\" nghe có lí, vậy là phép nào?" }, { "c": "\"Bến\" là ẩn dụ rất sâu sắc. \"Khăng khăng\" là từ láy rất hay, rất gợi cảm.", "vi": "Gọi tên đúng rồi. Nhưng \"sâu sắc\", \"gợi cảm\" thì dán vào bài nào cũng vừa." }],
+              "goi_y": ["Thử thêm chữ \"như\" vào giữa người chờ và cái bến.", "Bài nào nói rõ lòng người ở nhà thế nào?"],
+              "giai": ["Người chờ đứng yên như cái bến: giống nhau, nên là ẩn dụ.", "\"Không hề đổi\" là nói rõ nghĩa của \"khăng khăng\"."] }
+          ] }
+      ]
+    },
+    {
+      "id": "b", "ten": "Nghĩa của chữ, ý của câu",
+      "ghi_nho": [
+        "Một chữ mà hai người hiểu hai kiểu: xem đó là **từ đồng âm**, **từ địa phương** hay **biệt ngữ**.",
+        "Chọn chữ phải đúng nghĩa, đúng tình cảm, và đặt **đúng dấu câu**.",
+        "Vỏ ngoài là câu hỏi, câu cảm, mà bên trong có khi là lời **nhờ**, lời **trách**."
+      ],
+      "cau": [
+        { "id": "b1", "dang": "chon", "muc": 3, "de": "Nam khoe: \"Cháu trúng tủ bà ạ!\" Bà hốt hoảng: \"Tủ nào đổ vào cháu?\"\nVì sao bà hiểu nhầm?",
+          "dung": "Bà nghĩ \"tủ\" là đồ vật, còn Nam dùng biệt ngữ của học trò",
+          "nhieu": [{ "c": "Bà nghĩ \"tủ\" là đồ vật, còn Nam dùng từ địa phương", "vi": "Nửa đầu đúng rồi. Nhưng \"trúng tủ\" là chữ của một vùng quê hay của học trò hả em?" }, { "c": "Bà nghe nhầm chữ \"tủ\" thành một chữ khác", "vi": "Bà nhắc lại đúng chữ \"tủ\" cơ mà. Bà nghe rõ, chỉ hiểu sang nghĩa khác thôi." }],
+          "goi_y": ["Trong đầu bà, \"tủ\" là cái gì?", "Ai hay nói \"trúng tủ\" với nhau?"],
+          "giai": ["Bà hiểu theo nghĩa quen thuộc: cái tủ.", "Học trò nói \"trúng tủ\" là gặp đúng bài đã học: biệt ngữ."],
+          "khac": [
+            { "de": "Dì ở miền Nam cầm cái áo, kêu: \"Áo này mắc quá!\" Hà nhìn quanh xem áo mắc vào đâu.\nVì sao Hà hiểu nhầm?",
+              "dung": "Hà nghĩ \"mắc\" là vướng vào, còn dì dùng từ địa phương, nghĩa là đắt",
+              "nhieu": [{ "c": "Hà nghĩ \"mắc\" là vướng vào, còn dì dùng biệt ngữ của học trò", "vi": "Nửa đầu đúng rồi. Nhưng dì là người miền Nam, \"mắc\" là chữ của vùng quê hay của học trò?" }, { "c": "Hà nghe nhầm chữ \"mắc\" thành chữ \"mặc\"", "vi": "Hà nhìn xem áo mắc vào đâu cơ mà. Hà nghe rõ, chỉ hiểu sang nghĩa khác thôi." }],
+              "goi_y": ["Trong đầu Hà, \"mắc\" là làm sao?", "Người miền Nam nói \"mắc\" nghĩa là gì?"],
+              "giai": ["Hà hiểu theo nghĩa quen thuộc: vướng vào.", "Người miền Nam nói \"mắc\" là đắt: từ địa phương."] }
+          ] },
+        { "id": "b2", "dang": "chon", "muc": 3, "de": "Hà viết thư chia buồn với bác Tư. Câu nào **đúng chữ**, lại **đúng dấu câu**?",
+          "dung": "Cháu nghe tin cụ vừa qua đời, cháu xin chia buồn cùng bác.",
+          "nhieu": [{ "c": "Cháu nghe tin cụ vừa chết, cháu xin chia buồn cùng bác.", "vi": "Dấu câu ổn rồi. Nhưng chữ \"chết\" làm bác đau thêm. Có cách nói nhẹ hơn mà em." }, { "c": "Cháu nghe tin cụ vừa \"qua đời\", cháu xin chia buồn cùng bác.", "vi": "Chữ chọn đúng rồi. Nhưng đặt trong ngoặc kép thì nghe như Hà không tin, như nói mỉa." }],
+          "goi_y": ["Chữ nào nói nhẹ đi cho người nghe đỡ đau?", "Ngoặc kép ôm một chữ thì câu nghe thế nào?"],
+          "giai": ["\"Qua đời\" là nói giảm, nói tránh, kính trọng người đã mất.", "Không có ngoặc kép, vì đây là lời nói thật lòng."],
+          "khac": [
+            { "de": "Nam viết thiệp mừng thọ bà. Câu nào **đúng chữ**, lại **đúng dấu câu**?",
+              "dung": "Cháu chúc bà sống lâu trăm tuổi ạ!",
+              "nhieu": [{ "c": "Cháu chúc bà sống dai trăm tuổi ạ!", "vi": "Dấu câu ổn rồi. Nhưng \"sống dai\" nghe như chê, bà đọc xong lại dỗi." }, { "c": "Cháu chúc bà \"sống lâu\" trăm tuổi ạ!", "vi": "Chữ chọn đúng rồi. Nhưng đặt trong ngoặc kép thì nghe như lời chúc không thật." }],
+              "goi_y": ["Chữ nào nghe quý mến, chữ nào nghe như chê?", "Ngoặc kép ôm một chữ thì câu nghe thế nào?"],
+              "giai": ["\"Sống lâu\" đúng nghĩa, lại quý mến.", "Không có ngoặc kép, vì đây là lời chúc thật lòng."] }
+          ] },
+        { "id": "b3", "dang": "ghep-cau", "muc": 3, "de": "Ghép câu **mở đầu bằng trạng ngữ** nói lúc nào, có **từ tượng thanh**. Thừa **hai** mảnh.",
+          "manh": ["đêm khuya,", "tiếng mưa", "lộp độp", "trên mái lá"],
+          "cach": ["đêm khuya | tiếng mưa | trên mái lá | lộp độp", "đêm khuya | lộp độp | tiếng mưa | trên mái lá", "đêm khuya | lộp độp | trên mái lá | tiếng mưa", "đêm khuya | trên mái lá | tiếng mưa | lộp độp", "đêm khuya | trên mái lá | lộp độp | tiếng mưa"],
+          "thua": [{ "c": "lom khom", "vi": "\"Lom khom\" là dáng người cúi, là từ tượng hình. Mưa thì cúi làm sao được em." }, { "c": "để đêm khuya,", "vi": "\"Để\" là nói mục đích. Tiếng mưa đâu có rơi để cho đêm khuya." }],
+          "goi_y": ["Trạng ngữ ở đây trả lời câu hỏi \"lúc nào\".", "Nhắm mắt lại, từ nào còn nghe thấy?"],
+          "giai": ["\"Đêm khuya\" cho biết lúc nào: trạng ngữ.", "\"Lộp độp\" cho nghe tiếng mưa: từ tượng thanh."],
+          "khac": [
+            { "de": "Ghép câu **mở đầu bằng trạng ngữ** nói ở đâu, có **từ tượng hình**. Thừa **hai** mảnh.",
+              "manh": ["ngoài đồng,", "bà em", "lom khom", "nhổ cỏ"],
+              "cach": ["ngoài đồng | lom khom | bà em | nhổ cỏ", "ngoài đồng | bà em | nhổ cỏ | lom khom"],
+              "thua": [{ "c": "lộp độp", "vi": "\"Lộp độp\" là tiếng mưa rơi, là từ tượng thanh. Bà nhổ cỏ có kêu thế đâu em." }, { "c": "để ngoài đồng,", "vi": "\"Để\" là nói mục đích. Ở đây mình cần nói chỗ bà đang làm." }],
+              "goi_y": ["Trạng ngữ ở đây trả lời câu hỏi \"ở đâu\".", "Bịt tai lại, từ nào còn nhìn thấy?"],
+              "giai": ["\"Ngoài đồng\" cho biết ở đâu: trạng ngữ.", "\"Lom khom\" cho thấy dáng cúi: từ tượng hình."] }
+          ] },
+        { "id": "b4", "dang": "chon", "muc": 3, "de": "Nam về nhà lúc trời tối mịt. Mẹ đứng ở cửa: \"Con có biết mấy giờ rồi không?\"\nHiểu câu của mẹ thế nào là **đúng**?",
+          "dung": "Vỏ ngoài là câu hỏi, dùng để trách con về muộn",
+          "nhieu": [{ "c": "Vỏ ngoài là câu hỏi, dùng để biết giờ", "vi": "Mẹ đứng đợi ở cửa thì biết giờ quá rõ rồi. Mẹ hỏi vì chuyện khác cơ." }, { "c": "Vỏ ngoài là câu khiến, dùng để trách con về muộn", "vi": "Ý thì đúng rồi. Nhưng câu có \"có… không?\" thì vỏ ngoài là kiểu câu gì?" }],
+          "goi_y": ["Nhìn vỏ ngoài: có chữ hỏi, có dấu chấm hỏi không?", "Lúc ấy trời tối, mẹ đứng ở cửa. Mẹ đang thấy thế nào?"],
+          "giai": ["\"Có biết… không?\" là câu hỏi.", "Mẹ biết giờ rồi, hỏi để con nhận ra mình về muộn."],
+          "khac": [
+            { "de": "Trời mưa, Hà không mang ô. Hà nhìn cái ô của Nam: \"Chà, ô của cậu to thật đấy!\"\nHiểu câu của Hà thế nào là **đúng**?",
+              "dung": "Vỏ ngoài là câu cảm, dùng để xin đi chung ô",
+              "nhieu": [{ "c": "Vỏ ngoài là câu cảm, dùng để khen cái ô đẹp", "vi": "Trời mưa mà không có ô, Hà còn lòng nào đứng khen ô hả em?" }, { "c": "Vỏ ngoài là câu hỏi, dùng để xin đi chung ô", "vi": "Ý thì đúng rồi. Nhưng câu có \"chà\", có dấu chấm than thì vỏ ngoài là kiểu câu gì?" }],
+              "goi_y": ["Nhìn vỏ ngoài: có tiếng bật ra, có dấu chấm than không?", "Lúc ấy trời mưa, Hà không mang ô. Hà mong điều gì?"],
+              "giai": ["\"Chà… thật đấy!\" là câu cảm.", "Khen ô to để Nam tự hiểu: to thế thì che được hai người."] }
+          ] }
+      ]
+    }
+  ]
+}

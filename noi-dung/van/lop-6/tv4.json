@@ -1,0 +1,238 @@
+{
+  "id": "tv4", "ten": "Cụm từ và trạng ngữ", "lop": 6, "sgk": "Ngữ văn 6, tập một, Bài 3; tập hai, Bài 8; Ngữ văn 7, tập một, Bài 1", "mo_ta": "Nở một từ thành một cụm, thêm trạng ngữ cho câu rõ lúc nào, ở đâu.",
+  "y": [
+    {
+      "id": "a", "ten": "Nở một từ thành một cụm",
+      "giang": [
+        { "noi": "Mẹ nhắn Nam ra chợ mua con cá. Nam hớn hở xách về một túi nước, bên trong có con cá vàng đang bơi.", "bang": "Mẹ nhắn: \"Mua cho mẹ **con cá**.\"", "dang": "chao" },
+        { "noi": "Theo em, tại Nam hay tại tin nhắn?", "dang": "nghi", "doan": true, "chon": ["Tại tin nhắn thiếu chữ", "Tại Nam"], "dap": ["Cô cũng nghĩ thế. Cá thì có cả trăm loại. Thiếu mấy chữ là cá kho thành cá cảnh ngay.", "Nam nghe được chắc oan lắm. Mẹ bảo mua cá, Nam mua đúng cá rồi còn gì. Tại chữ cá rộng quá."] },
+        { "xoa": true, "noi": "Giá mẹ nhắn là một con cá chép thật tươi, thì Nam hết đường nhầm. Từ một chữ, cô nở nó ra thành cả một cụm từ.", "bang": "~~con cá~~\n**một con cá chép thật tươi**" },
+        { "xoa": true, "noi": "Em nhìn nhé. Phần chính đứng giữa, như cái thân cây. Đằng trước nói bao nhiêu, đằng sau nói con ấy ra sao.", "hinh": { "loai": "cau", "manh": [["một", "phần trước"], ["con cá chép", "phần chính"], ["thật tươi", "phần sau"]] } },
+        { "xoa": true, "noi": "Phần chính là tên người, tên vật thì cả cụm gọi là cụm danh từ. Con cá chép là tên con vật, nên đây là cụm danh từ.", "bang": "**Cụm danh từ**\nphần chính: tên người, tên vật\nmột **con cá chép** thật tươi" },
+        { "xoa": true, "noi": "Phần chính là việc làm thì thành cụm động từ. Phần chính tả đặc điểm thì thành cụm tính từ.", "cot": ["**Cụm động từ**\nđang **chạy** rất nhanh", "**Cụm tính từ**\nvẫn **trẻ** như ngày nào"] },
+        { "xoa": true, "noi": "Muốn tìm phần chính, em bỏ thử từng chữ. Chữ nào bỏ đi mà cả cụm hỏng hẳn, thì chính là nó. Em thử với cụm in đậm này xem.", "bang": "Hà **đang đọc một cuốn truyện cổ**.", "cho": 6, "dang": "nghi" },
+        { "xoa": true, "noi": "Bỏ chữ đang, vẫn hiểu. Bỏ cuốn truyện cổ, vẫn hiểu. Bỏ chữ đọc thì chịu, chẳng biết Hà làm gì. Đọc là phần chính.", "bang": "Hà ~~đang~~ **đọc** ~~một cuốn truyện cổ~~." },
+        { "xoa": true, "noi": "Giờ cô nở câu cho em xem. Câu gốc cụt ngủn thế này. Đọc lên, em có thấy hoa gì, ở đâu, nở ra sao không?", "bang": "Hoa nở.", "cho": 4, "dang": "nghi" },
+        { "xoa": true, "noi": "Cô nở chữ hoa trước, rồi nở tiếp chữ nở. Vẫn là câu ấy thôi, mà giờ em nhìn thấy cả một góc vườn.", "bang": "~~Hoa nở.~~\nMấy bông **hoa** cúc cạnh hàng rào\nđang **nở** vàng rực." },
+        { "xoa": true, "noi": "Đến lượt em. Trong cụm in đậm, phần chính là chữ nào?", "bang": "Nam **đã làm xong hết bài tập**.", "chon": ["làm", "bài tập", "đã"], "dung": 0, "khen": "Bắt được thân cây rồi! Có làm thì mới có chuyện xong hay chưa, làm cái gì.", "khen_lai": "Đúng chữ làm rồi em. Mấy chữ kia đều đi theo nó cả.", "sua": [null, "Bài tập chỉ nói rõ làm cái gì thôi. Em bỏ chữ làm đi xem, câu có hỏng không?", "Chữ đã chỉ báo xong rồi hay chưa. Bỏ nó đi, em vẫn hiểu đúng không? Thử chữ khác nhé."] },
+        { "xoa": true, "noi": "Nhưng đừng nhồi nhiều quá em nhé. Con mèo này đeo nhiều chữ tới mức ngủ cũng không yên. Mỗi câu nở một hai chỗ là vừa.", "bang": "~~Con mèo mướp béo tròn lông vàng mắt xanh đuôi dài~~ ngủ.\nCon mèo mướp ngủ **bên bếp ấm**." },
+        { "xoa": true, "noi": "Từ nay thấy câu nào cụt quá, em tìm phần chính, rồi hỏi: bao nhiêu, nào, thế nào. Trả lời xong là câu tự nở ra.", "bang": "**Phần chính**, rồi hỏi:\nbao nhiêu? nào? thế nào?", "dang": "mung" }
+      ],
+      "ghi_nho": [
+        "Cụm từ có **phần chính** ở giữa, phần trước và phần sau đi theo cho rõ nghĩa.",
+        "Phần chính là tên người, vật: **cụm danh từ**. Là việc làm: **cụm động từ**. Là đặc điểm: **cụm tính từ**.",
+        "Tìm phần chính bằng cách **bỏ thử từng chữ**: bỏ đi mà cả cụm hỏng thì chính là nó."
+      ],
+      "cau": [
+        { "id": "a1", "dang": "ghep", "muc": 1, "de": "Nối mỗi cụm từ với **phần chính** của nó.",
+          "cap": [["hai con trâu đen", "con trâu"], ["đang đá bóng ngoài sân", "đá"], ["rất cao so với em", "cao"], ["những ngọn núi xa xa", "ngọn núi"]],
+          "goi_y": ["Bỏ thử từng chữ. Chữ nào bỏ đi thì cả cụm không còn hiểu được?"],
+          "giai": ["Cụm nói về cái gì, việc gì, đặc điểm gì thì đó là phần chính.", "\"Hai\", \"đang\", \"rất\", \"những\" chỉ là phần trước."],
+          "khac": [
+            { "cap": [["mấy quyển vở mới", "quyển vở"], ["vẫn hát dưới mưa", "hát"], ["đẹp như tranh", "đẹp"], ["một dòng sông nhỏ", "dòng sông"]],
+              "goi_y": ["Bỏ thử từng chữ. Chữ nào bỏ đi thì cả cụm không còn hiểu được?"],
+              "giai": ["Cụm nói về cái gì, việc gì, đặc điểm gì thì đó là phần chính.", "\"Mấy\", \"vẫn\", \"một\" chỉ là phần trước."] }
+          ] },
+        { "id": "a2", "dang": "chon", "muc": 1, "de": "Đâu là **cụm danh từ**?",
+          "dung": "những con đường làng",
+          "nhieu": [{ "c": "đang đi trên đường", "vi": "Phần chính là \"đi\", một việc làm. Đây là cụm động từ." }, { "c": "dài như dải lụa", "vi": "Phần chính là \"dài\", một đặc điểm. Đây là cụm tính từ." }],
+          "goi_y": ["Cụm nào nói về một thứ, có thể chỉ tay vào nó?"],
+          "giai": ["Phần chính là \"con đường\", tên một vật.", "Vậy cả cụm là cụm danh từ."],
+          "khac": [
+            { "de": "Đâu là **cụm động từ**?",
+              "dung": "đang tưới rau sau nhà",
+              "nhieu": [{ "c": "mấy luống rau sau nhà", "vi": "Phần chính là \"luống rau\", tên một vật. Đây là cụm danh từ." }, { "c": "xanh như lá chuối", "vi": "Phần chính là \"xanh\", một đặc điểm. Đây là cụm tính từ." }],
+              "goi_y": ["Cụm nào nói về một việc đang làm?"],
+              "giai": ["Phần chính là \"tưới\", một việc làm.", "Vậy cả cụm là cụm động từ."] },
+            { "de": "Đâu là **cụm tính từ**?",
+              "dung": "ngọt tới tận cổ",
+              "nhieu": [{ "c": "một cốc nước mía", "vi": "Phần chính là \"cốc nước mía\", tên một thứ. Đây là cụm danh từ." }, { "c": "đang uống nước mía", "vi": "Phần chính là \"uống\", một việc làm. Đây là cụm động từ." }],
+              "goi_y": ["Cụm nào nói về đặc điểm, trả lời câu hỏi \"thế nào\"?"],
+              "giai": ["Phần chính là \"ngọt\", một đặc điểm.", "Vậy cả cụm là cụm tính từ."] }
+          ] },
+        { "id": "a3", "dang": "chon", "muc": 2, "de": "Câu gốc: \"Mưa rơi.\"\nCâu nào đã nở chữ **\"mưa\"**?",
+          "dung": "Cơn mưa rào đầu mùa rơi.",
+          "nhieu": [{ "c": "Mưa rơi lộp bộp trên mái tôn.", "vi": "Phần nở thêm đứng sau chữ \"rơi\", nói rõ rơi thế nào, ở đâu. Chữ \"mưa\" vẫn trơ trọi." }, { "c": "Mưa đang rơi.", "vi": "Chữ \"đang\" đi với chữ \"rơi\". Chữ \"mưa\" vẫn trơ trọi." }],
+          "goi_y": ["Nhìn quanh chữ \"mưa\": có thêm chữ nào đi với nó không?"],
+          "giai": ["\"Cơn mưa rào đầu mùa\": trước và sau chữ \"mưa\" đều có thêm chữ.", "Đọc lên biết ngay là mưa nào."],
+          "khac": [
+            { "de": "Câu gốc: \"Nam chạy.\"\nCâu nào đã nở chữ **\"chạy\"**?",
+              "dung": "Nam chạy một mạch về nhà.",
+              "nhieu": [{ "c": "Cậu bạn Nam cùng bàn với em chạy.", "vi": "Phần nở thêm nói rõ Nam là ai. Chữ \"chạy\" vẫn trơ trọi." }, { "c": "Bạn Nam tóc xoăn chạy.", "vi": "\"Tóc xoăn\" nói về Nam. Chữ \"chạy\" vẫn trơ trọi." }],
+              "goi_y": ["Nhìn quanh chữ \"chạy\": có thêm chữ nào đi với nó không?"],
+              "giai": ["\"Chạy một mạch về nhà\": sau chữ \"chạy\" có thêm chữ.", "Đọc lên biết ngay chạy thế nào, chạy đi đâu."] }
+          ] },
+        { "id": "a4", "dang": "tim-loi", "muc": 2, "khong_kiem": true, "de": "Hà chỉ ra phần chính của bốn cụm. Dòng nào **sai**?",
+          "dong": ["\"một bức tranh đẹp\": phần chính là \"bức tranh\"", "\"đang vẽ con mèo\": phần chính là \"con mèo\"", "\"rất chăm chỉ\": phần chính là \"chăm chỉ\"", "\"những đám mây trắng\": phần chính là \"đám mây\""],
+          "sai": 1,
+          "sua": "\"đang vẽ con mèo\": phần chính là **\"vẽ\"**",
+          "vi": ["Đúng: cả cụm nói về bức tranh.", null, "Đúng: bỏ \"chăm chỉ\" thì còn mỗi chữ \"rất\".", "Đúng: cả cụm nói về đám mây."],
+          "goi_y": ["Bỏ thử chữ Hà chọn. Cụm còn hiểu được không?"],
+          "giai": ["Bỏ \"con mèo\", vẫn hiểu là đang vẽ.", "Bỏ \"vẽ\" thì chẳng biết đang làm gì. \"Vẽ\" mới là phần chính."],
+          "khac": [
+            { "de": "Nam chỉ ra phần chính của bốn cụm. Dòng nào **sai**?",
+              "dong": ["\"mấy con gà con\": phần chính là \"con gà\"", "\"sắp về tới nhà\": phần chính là \"về\"", "\"đỏ như gấc chín\": phần chính là \"đỏ\"", "\"một cốc sữa nóng\": phần chính là \"nóng\""],
+              "sai": 3,
+              "sua": "\"một cốc sữa nóng\": phần chính là **\"cốc sữa\"**",
+              "vi": ["Đúng: cả cụm nói về con gà.", "Đúng: bỏ \"về\" thì chẳng biết sắp làm gì.", "Đúng: cả cụm nói về màu đỏ.", null],
+              "goi_y": ["Bỏ thử chữ Nam chọn. Cụm còn hiểu được không?"],
+              "giai": ["Bỏ \"nóng\", vẫn hiểu là một cốc sữa.", "Bỏ \"cốc sữa\" thì chẳng biết cái gì nóng. \"Cốc sữa\" mới là phần chính."] }
+          ] },
+        { "id": "a5", "dang": "ghep-cau", "muc": 2, "de": "Ghép câu, để mỗi chữ đi đúng chỗ của nó. Thừa **một** mảnh.",
+          "manh": ["mấy", "bạn nhỏ", "lớp em", "đang hát vang"],
+          "cach": ["lớp em | mấy | bạn nhỏ | đang hát vang"],
+          "thua": [{ "c": "rất", "vi": "\"Rất\" đi với đặc điểm: rất ngoan, rất cao. Ở đây không có chữ nào hợp với nó." }],
+          "goi_y": ["Phần chính là \"bạn nhỏ\". Phần nào đứng trước, phần nào đứng sau?"],
+          "giai": ["\"Mấy\" nói bao nhiêu, đứng trước.", "\"Lớp em\" nói bạn nào, đứng sau."],
+          "khac": [
+            { "manh": ["một", "cơn gió", "mát rượi", "vừa thổi qua"],
+              "cach": ["vừa thổi qua | một | cơn gió | mát rượi", "một | cơn gió | vừa thổi qua | mát rượi", "mát rượi | một | cơn gió | vừa thổi qua"],
+              "thua": [{ "c": "sẽ", "vi": "\"Sẽ\" là chuyện chưa tới. Câu có chữ \"vừa\" rồi cơ mà." }],
+              "goi_y": ["Phần chính là \"cơn gió\". Phần nào đứng trước, phần nào đứng sau?"],
+              "giai": ["\"Một\" nói bao nhiêu, đứng trước.", "\"Mát rượi\" nói gió thế nào, đứng sau."] }
+          ] },
+        { "id": "a6", "dang": "chon", "muc": 3, "de": "Nam nhờ mẹ mua giày. Câu nhắn nào **đủ rõ** mà **không thừa**?",
+          "dung": "Mẹ mua giúp con đôi giày vải trắng cỡ 38 nhé.",
+          "nhieu": [{ "c": "Mẹ mua giúp con đôi giày đẹp đẹp nhé.", "vi": "\"Đẹp đẹp\" thì mỗi người nghĩ một kiểu. Mẹ dễ mua nhầm như Nam mua cá." }, { "c": "Mẹ mua giúp con đôi giày có hai chiếc để đi vào chân nhé.", "vi": "Đôi giày nào chẳng có hai chiếc để đi vào chân. Thêm chữ mà chẳng thêm được gì." }],
+          "goi_y": ["Đọc xong, mẹ có mua đúng được không?", "Có chữ nào bỏ đi mà vẫn biết hết không?"],
+          "giai": ["\"Vải\", \"trắng\", \"cỡ 38\": mỗi chữ giúp mẹ chọn đúng thêm một chút.", "Nở câu là thêm điều người nghe cần."],
+          "khac": [
+            { "de": "Hà nhờ bố tìm quyển vở để quên. Câu nhắn nào **đủ rõ** mà **không thừa**?",
+              "dung": "Bố tìm giúp con quyển vở Văn bìa xanh trên bàn học nhé.",
+              "nhieu": [{ "c": "Bố tìm giúp con quyển vở của con nhé.", "vi": "Vở của Hà có cả chồng. Bố biết lấy quyển nào?" }, { "c": "Bố tìm giúp con quyển vở có nhiều trang giấy để viết nhé.", "vi": "Quyển vở nào chẳng có nhiều trang giấy để viết. Thêm chữ mà chẳng thêm được gì." }],
+              "goi_y": ["Đọc xong, bố có tìm đúng được không?", "Có chữ nào bỏ đi mà vẫn biết hết không?"],
+              "giai": ["\"Văn\", \"bìa xanh\", \"trên bàn học\": mỗi chữ giúp bố tìm nhanh hơn.", "Nở câu là thêm điều người nghe cần."] }
+          ] },
+        { "id": "a7", "dang": "chon", "muc": 3, "de": "\"Lom khom dưới núi, tiều **vài** chú\nLác đác bên sông, chợ **mấy** nhà.\"\n(Bà Huyện Thanh Quan, Qua Đèo Ngang)\nHai chữ in đậm cho em thấy cảnh ở đây thế nào?",
+          "dung": "Người và nhà rất thưa, rất vắng",
+          "nhieu": [{ "c": "Đông vui, nhộn nhịp như ngày hội", "vi": "\"Vài\", \"mấy\" là nhiều hay ít hả em? Lại còn có chữ \"lác đác\" nữa." }, { "c": "Có rất nhiều chợ dọc bờ sông", "vi": "\"Mấy\" ở đây là chỉ có vài cái thôi em ạ." }],
+          "goi_y": ["\"Vài\", \"mấy\" nói bao nhiêu? Nhiều hay ít?", "Nhìn thêm chữ \"lác đác\"."],
+          "giai": ["\"Vài chú\" tiều, \"mấy nhà\" chợ: đếm trên đầu ngón tay.", "Một chữ nhỏ nói bao nhiêu mà làm cả đèo vắng tanh."],
+          "khac": [
+            { "de": "\"Ao thu lạnh lẽo nước trong veo\n**Một chiếc** thuyền câu **bé tẻo teo**.\"\n(Nguyễn Khuyến, Thu điếu)\nNhững chữ in đậm cho em thấy cảnh ở đây thế nào?",
+              "dung": "Ao nhỏ, vắng, chỉ có một chiếc thuyền xíu xiu",
+              "nhieu": [{ "c": "Ao đông thuyền bè qua lại", "vi": "\"Một chiếc\" cơ mà em. Đông sao được." }, { "c": "Chiếc thuyền chở đầy cá", "vi": "Không chữ nào nói tới cá trên thuyền. \"Bé tẻo teo\" thì chở được mấy con." }],
+              "goi_y": ["\"Một chiếc\" nói bao nhiêu? \"Bé tẻo teo\" nói thuyền thế nào?", "Thuyền ấy nằm trên ao thì ao trông đông hay vắng?"],
+              "giai": ["\"Một chiếc\" đứng trước, \"bé tẻo teo\" đứng sau chữ thuyền câu.", "Nhờ hai phần ấy, ta thấy cảnh ao nhỏ xinh và vắng lặng."] }
+          ] }
+      ]
+    },
+    {
+      "id": "b", "ten": "Trạng ngữ: lúc nào, ở đâu",
+      "giang": [
+        { "noi": "Nam nhắn cả nhóm: đá bóng nhé! Chiều hôm ấy, một bạn ra sân trường, một bạn ra bãi cỏ. Còn Nam thì đang ngủ ở nhà.", "bang": "Nam: \"Đá bóng nhé!\"", "dang": "chao" },
+        { "noi": "Tin nhắn của Nam thiếu gì nhỉ?", "dang": "nghi", "doan": true, "chon": ["Thiếu lúc nào, ở đâu", "Thiếu tên người đá"], "dap": ["Đúng hai thứ ấy. Thiếu chúng là cả nhóm mỗi người một ngả.", "Cả nhóm thì ai cũng biết nhau rồi. Lạc nhau là vì chẳng ai biết mấy giờ, ở đâu."] },
+        { "xoa": true, "noi": "Nam sửa lại: chiều mai, ở sân trường, bọn mình đá bóng nhé. Thêm có mấy chữ mà chẳng ai lạc nữa.", "bang": "**Chiều mai, ở sân trường,** bọn mình đá bóng nhé!" },
+        { "xoa": true, "noi": "Phần thêm vào để nói lúc nào, ở đâu, vì sao, để làm gì cho cả câu, gọi là trạng ngữ.", "bang": "**Trạng ngữ** trả lời:\nlúc nào? ở đâu?\nvì sao? để làm gì?" },
+        { "xoa": true, "noi": "Em xem bốn câu này, mỗi câu một kiểu trạng ngữ. Thử xem chúng trả lời câu hỏi nào.", "bang": "**Sáng sớm,** bà quét sân.\n**Ngoài vườn,** chim hót.\n**Vì mưa,** trận đấu hoãn lại.\n**Để khỏi quên,** Hà ghi vào tay.", "cho": 8, "dang": "nghi" },
+        { "xoa": true, "noi": "Sáng sớm là lúc nào. Ngoài vườn là ở đâu. Vì mưa là vì sao. Để khỏi quên là để làm gì. Đủ mặt bốn anh em.", "bang": "**Sáng sớm:** lúc nào\n**Ngoài vườn:** ở đâu\n**Vì mưa:** vì sao\n**Để khỏi quên:** để làm gì" },
+        { "xoa": true, "noi": "Trạng ngữ hay đứng đầu câu, sau nó có dấu phẩy. Nhưng nó cũng chạy được xuống giữa câu, cuối câu.", "bang": "**Từ sáng sớm,** bà đã quét sân.\nBà đã quét sân **từ sáng sớm**." },
+        { "xoa": true, "noi": "Cô đố nhé. Mùa xuân đã về. Mùa xuân ở câu này có phải trạng ngữ không?", "bang": "**Mùa xuân** đã về.", "cho": 5, "dang": "nghi" },
+        { "xoa": true, "noi": "Không phải đâu. Thử bỏ mùa xuân đi, còn lại đã về, chẳng biết ai về. Bỏ mà câu hỏng, thì không phải trạng ngữ. Ở đây nó là chủ ngữ.", "bang": "~~Mùa xuân~~ đã về.\nCái gì đã về? Câu hỏng." },
+        { "xoa": true, "noi": "Còn câu này, bỏ mùa xuân đi thì cây bàng vẫn cứ ra lá. Bỏ được, đó mới là trạng ngữ.", "bang": "~~Mùa xuân,~~ cây bàng ra lá.\nCâu vẫn đứng được: **trạng ngữ**" },
+        { "xoa": true, "noi": "Đến lượt em. Ba câu đều có đêm qua. Ở câu nào thì đêm qua là trạng ngữ?", "bang": "**Bỏ đi mà câu vẫn đứng được**", "chon": ["Đêm qua, mèo đẻ ba con.", "Đêm qua thật là dài.", "Đêm qua trôi rất chậm."], "dung": 0, "khen": "Bỏ đêm qua đi, mèo vẫn đẻ ba con. Em dùng phép thử thạo rồi đấy!", "khen_lai": "Câu này thì đúng. Đêm qua chỉ báo lúc nào, bỏ đi mèo vẫn đẻ.", "sua": [null, "Bỏ đêm qua đi thì còn thật là dài. Cái gì dài? Câu hỏng mất rồi, em thử câu khác.", "Câu này mà bỏ đêm qua thì chẳng biết cái gì trôi. Em tìm câu bỏ được nhé."] },
+        { "xoa": true, "noi": "Trạng ngữ cũng nở ra được, như bài trước. Từ đêm qua, cô nở thành cả một cụm, người đọc thấy ngay khung cảnh.", "bang": "~~Đêm qua,~~ mèo đẻ ba con.\n**Vào một đêm mưa rả rích,** mèo đẻ ba con." },
+        { "xoa": true, "noi": "Viết xong một câu, em thử hỏi: lúc nào, ở đâu, vì sao, để làm gì. Thiếu gì quan trọng thì thêm, kẻo lạc nhau như nhóm của Nam.", "bang": "**Lúc nào? Ở đâu?**\n**Vì sao? Để làm gì?**", "dang": "mung" }
+      ],
+      "ghi_nho": [
+        "**Trạng ngữ** cho biết lúc nào, ở đâu, vì sao, để làm gì.",
+        "Phép thử: **bỏ đi mà câu vẫn đứng được** thì là trạng ngữ. Bỏ mà câu hỏng thì **không phải** trạng ngữ.",
+        "Trạng ngữ đứng đầu câu thì sau nó có **dấu phẩy**."
+      ],
+      "cau": [
+        { "id": "b1", "dang": "ghep", "muc": 1, "de": "Phần in đậm trả lời câu hỏi nào?",
+          "cap": [["**Tối qua,** cả nhà xem phim.", "Lúc nào?"], ["**Dưới gốc đa,** trâu nằm nghỉ.", "Ở đâu?"], ["**Vì tắc đường,** bố về muộn.", "Vì sao?"], ["**Để mẹ vui,** Nam rửa bát.", "Để làm gì?"]],
+          "goi_y": ["Đọc phần in đậm, xem nó nói giờ giấc, chỗ, lí do hay mục đích."],
+          "giai": ["Tối qua: lúc nào. Dưới gốc đa: ở đâu.", "Vì tắc đường: vì sao. Để mẹ vui: để làm gì."],
+          "khac": [
+            { "cap": [["**Mỗi sáng Chủ nhật,** ông đi câu.", "Lúc nào?"], ["**Trên mái nhà,** mèo phơi nắng.", "Ở đâu?"], ["**Do ngủ quên,** Minh lỡ xe.", "Vì sao?"], ["**Để kịp giờ,** cả lớp chạy.", "Để làm gì?"]],
+              "goi_y": ["Đọc phần in đậm, xem nó nói giờ giấc, chỗ, lí do hay mục đích."],
+              "giai": ["Mỗi sáng Chủ nhật: lúc nào. Trên mái nhà: ở đâu.", "Do ngủ quên: vì sao. Để kịp giờ: để làm gì."] }
+          ] },
+        { "id": "b2", "dang": "chon", "muc": 1, "de": "Tìm trạng ngữ trong câu:\n\"Trên cành cao, hai chú chim đang hót.\"",
+          "dung": "Trên cành cao",
+          "nhieu": [{ "c": "hai chú chim", "vi": "Bỏ \"hai chú chim\" thì chẳng biết ai hót. Đây là chủ ngữ." }, { "c": "đang hót", "vi": "\"Đang hót\" là việc chim làm, bỏ đi thì câu cụt mất." }],
+          "goi_y": ["Phần nào bỏ đi mà câu vẫn đứng được?"],
+          "giai": ["Bỏ đi còn \"Hai chú chim đang hót\": vẫn đứng được.", "\"Trên cành cao\" cho biết ở đâu."],
+          "khac": [
+            { "de": "Tìm trạng ngữ trong câu:\n\"Chiều mai, đội bóng lớp em đấu với lớp bên.\"",
+              "dung": "Chiều mai",
+              "nhieu": [{ "c": "đội bóng lớp em", "vi": "Bỏ \"đội bóng lớp em\" thì chẳng biết ai đấu. Đây là chủ ngữ." }, { "c": "đấu với lớp bên", "vi": "Đây là việc đội bóng làm, bỏ đi thì câu cụt mất." }],
+              "goi_y": ["Phần nào bỏ đi mà câu vẫn đứng được?"],
+              "giai": ["Bỏ đi còn \"Đội bóng lớp em đấu với lớp bên\": vẫn đứng được.", "\"Chiều mai\" cho biết lúc nào."] },
+            { "de": "Tìm trạng ngữ trong câu:\n\"Vì trời rét, bà mặc thêm áo bông.\"",
+              "dung": "Vì trời rét",
+              "nhieu": [{ "c": "bà", "vi": "Bỏ \"bà\" thì chẳng biết ai mặc áo. Đây là chủ ngữ." }, { "c": "mặc thêm áo bông", "vi": "Đây là việc bà làm, bỏ đi thì câu cụt mất." }],
+              "goi_y": ["Phần nào bỏ đi mà câu vẫn đứng được?"],
+              "giai": ["Bỏ đi còn \"Bà mặc thêm áo bông\": vẫn đứng được.", "\"Vì trời rét\" cho biết vì sao."] }
+          ] },
+        { "id": "b3", "dang": "chon", "muc": 2, "de": "\"Buổi sáng\" ở câu nào là **trạng ngữ**?",
+          "dung": "Buổi sáng, sương giăng kín ngõ.",
+          "nhieu": [{ "c": "Buổi sáng ở quê rất yên.", "vi": "Bỏ \"buổi sáng ở quê\" thì chẳng biết cái gì yên. Ở đây nó là chủ ngữ." }, { "c": "Em thích buổi sáng ở quê.", "vi": "\"Buổi sáng\" là thứ em thích. Bỏ đi thì \"em thích\" cái gì?" }],
+          "goi_y": ["Thử bỏ \"buổi sáng\" ở từng câu. Câu nào vẫn đứng được?"],
+          "giai": ["Bỏ đi còn \"Sương giăng kín ngõ\": vẫn đứng được.", "Ở đây \"buổi sáng\" cho biết lúc nào."],
+          "khac": [
+            { "de": "\"Ngày mai\" ở câu nào là **trạng ngữ**?",
+              "dung": "Ngày mai, lớp em đi tham quan.",
+              "nhieu": [{ "c": "Ngày mai là Chủ nhật.", "vi": "Bỏ \"ngày mai\" thì chẳng biết cái gì là Chủ nhật. Ở đây nó là chủ ngữ." }, { "c": "Cả lớp mong ngày mai.", "vi": "\"Ngày mai\" là điều cả lớp mong. Bỏ đi thì mong cái gì?" }],
+              "goi_y": ["Thử bỏ \"ngày mai\" ở từng câu. Câu nào vẫn đứng được?"],
+              "giai": ["Bỏ đi còn \"Lớp em đi tham quan\": vẫn đứng được.", "Ở đây \"ngày mai\" cho biết lúc nào."] }
+          ] },
+        { "id": "b4", "dang": "tim-loi", "muc": 2, "khong_kiem": true, "de": "Minh ghi xem trạng ngữ trả lời câu hỏi nào. Dòng nào **sai**?",
+          "dong": ["\"Bên bờ suối, nai uống nước.\": ở đâu", "\"Vì kẹt xe, bác tới muộn.\": vì sao", "\"Để kịp tàu, cả nhà dậy sớm.\": lúc nào", "\"Tối thứ Bảy, em xem đá bóng.\": lúc nào"],
+          "sai": 2,
+          "sua": "\"Để kịp tàu, cả nhà dậy sớm.\": **để làm gì**",
+          "vi": ["Đúng: bờ suối là một chỗ.", "Đúng: kẹt xe là lí do.", null, "Đúng: tối thứ Bảy là thời gian."],
+          "goi_y": ["Nhìn chữ mở đầu trạng ngữ: \"bên\", \"vì\", \"để\"…"],
+          "giai": ["\"Để kịp tàu\" là mục đích của việc dậy sớm.", "Nó trả lời câu hỏi \"để làm gì\"."],
+          "khac": [
+            { "de": "Hà ghi xem trạng ngữ trả lời câu hỏi nào. Dòng nào **sai**?",
+              "dong": ["\"Nhờ cô giúp, em hiểu bài.\": ở đâu", "\"Cuối tuần, em về quê.\": lúc nào", "\"Quanh bếp lửa, cả nhà quây quần.\": ở đâu", "\"Để đỡ mỏi, bà kê thêm cái gối.\": để làm gì"],
+              "sai": 0,
+              "sua": "\"Nhờ cô giúp, em hiểu bài.\": **vì sao**",
+              "vi": [null, "Đúng: cuối tuần là thời gian.", "Đúng: quanh bếp lửa là một chỗ.", "Đúng: đỡ mỏi là mục đích."],
+              "goi_y": ["Nhìn chữ mở đầu trạng ngữ: \"nhờ\", \"quanh\", \"để\"…"],
+              "giai": ["Vì sao em hiểu bài? Nhờ cô giúp.", "\"Nhờ\" nói lí do, giống như \"vì\"."] }
+          ] },
+        { "id": "b5", "dang": "ghep-cau", "muc": 2, "de": "Ghép câu có trạng ngữ nói **vì sao**. Thừa **một** mảnh.",
+          "manh": ["vì trời rét", "đàn trâu", "nhà bác Tư", "được nghỉ cày"],
+          "cach": ["đàn trâu | nhà bác Tư | được nghỉ cày | vì trời rét", "đàn trâu | nhà bác Tư | vì trời rét | được nghỉ cày", "nhà bác Tư | đàn trâu | được nghỉ cày | vì trời rét", "vì trời rét | nhà bác Tư | đàn trâu | được nghỉ cày", "nhà bác Tư | vì trời rét | đàn trâu | được nghỉ cày", "nhà bác Tư | đàn trâu | vì trời rét | được nghỉ cày"],
+          "thua": [{ "c": "để trời rét", "vi": "\"Để\" là nói mục đích. Có ai nghỉ cày để cho trời rét đâu em." }],
+          "goi_y": ["Muốn nói vì sao thì dùng chữ \"vì\" hay chữ \"để\"?"],
+          "giai": ["Vì sao trâu được nghỉ? Vì trời rét.", "Trạng ngữ đứng đầu câu hay cuối câu đều được."],
+          "khac": [
+            { "de": "Ghép câu có trạng ngữ nói **để làm gì**. Thừa **một** mảnh.",
+              "manh": ["để đón", "chuyến xe đầu tiên", "Hà", "dậy từ tinh mơ"],
+              "cach": ["Hà | dậy từ tinh mơ | để đón | chuyến xe đầu tiên", "Hà | để đón | chuyến xe đầu tiên | dậy từ tinh mơ"],
+              "thua": [{ "c": "để lỡ", "vi": "Dậy sớm mà để lỡ chuyến xe thì phí công dậy em ạ." }],
+              "goi_y": ["Hà dậy sớm để đón xe hay để lỡ xe?"],
+              "giai": ["Dậy từ tinh mơ để làm gì? Để đón chuyến xe đầu tiên.", "Trạng ngữ đứng đầu câu hay cuối câu đều được."] }
+          ] },
+        { "id": "b6", "dang": "chon", "muc": 3, "de": "Câu gốc: \"Đêm, em nghe tiếng mưa.\"\nCâu nào đã **nở trạng ngữ** cho người đọc thấy rõ cảnh?",
+          "dung": "Đêm cuối đông lạnh buốt, em nghe tiếng mưa.",
+          "nhieu": [{ "c": "Đêm, em nghe tiếng mưa rơi rào rào trên mái.", "vi": "Có nở, nhưng nở chỗ \"tiếng mưa\". Trạng ngữ vẫn trơ một chữ \"Đêm\"." }, { "c": "Đêm vào lúc ban đêm, em nghe tiếng mưa.", "vi": "Đêm thì tất nhiên là ban đêm rồi. Thêm chữ mà chẳng thấy thêm cảnh gì." }],
+          "goi_y": ["Trạng ngữ đứng trước dấu phẩy. Câu nào có phần ấy dài ra mà có ích?"],
+          "giai": ["\"Đêm cuối đông lạnh buốt\" cho biết đêm nào, đêm thế nào.", "Chưa đọc hết câu đã thấy rét."],
+          "khac": [
+            { "de": "Câu gốc: \"Sáng, bà ra vườn.\"\nCâu nào đã **nở trạng ngữ** cho người đọc thấy rõ cảnh?",
+              "dung": "Sáng mùa hè còn đẫm sương, bà ra vườn.",
+              "nhieu": [{ "c": "Sáng, bà ra vườn hái mớ rau dền.", "vi": "Có nở, nhưng nở chỗ \"ra vườn\". Trạng ngữ vẫn trơ một chữ \"Sáng\"." }, { "c": "Sáng vào buổi sáng, bà ra vườn.", "vi": "Sáng thì tất nhiên là buổi sáng rồi. Thêm chữ mà chẳng thấy thêm cảnh gì." }],
+              "goi_y": ["Trạng ngữ đứng trước dấu phẩy. Câu nào có phần ấy dài ra mà có ích?"],
+              "giai": ["\"Sáng mùa hè còn đẫm sương\" cho biết sáng nào, sáng thế nào.", "Đọc lên thấy ngay cỏ ướt, trời mát."] }
+          ] },
+        { "id": "b7", "dang": "chon", "muc": 3, "de": "\"**Chiều chiều** ra đứng ngõ sau\nTrông về quê mẹ, ruột đau chín chiều.\" (Ca dao)\nTrạng ngữ \"chiều chiều\" làm em hiểu thêm điều gì?",
+          "dung": "Chiều nào cũng thế, nỗi nhớ mẹ cứ lặp lại",
+          "nhieu": [{ "c": "Quê mẹ ở rất xa", "vi": "\"Chiều chiều\" trả lời \"lúc nào\", không nói xa hay gần." }, { "c": "Người ấy chỉ nhớ mẹ đúng một buổi chiều", "vi": "Nếu chỉ một buổi thì viết \"chiều qua\" là đủ. Sao lại viết hai chữ \"chiều\"?" }],
+          "goi_y": ["Trạng ngữ này trả lời câu hỏi nào?", "\"Chiều chiều\" khác gì \"chiều qua\"?"],
+          "giai": ["\"Chiều chiều\" là chiều nào cũng vậy.", "Chiều là lúc ai cũng về nhà, người ở xa càng nhớ mẹ."],
+          "khac": [
+            { "de": "\"**Đêm qua** ra đứng bờ ao\nTrông cá, cá lặn, trông sao, sao mờ.\" (Ca dao)\nTrạng ngữ \"đêm qua\" làm em hiểu thêm điều gì?",
+              "dung": "Khuya vắng, ai cũng ngủ, người ấy đứng một mình nên càng buồn",
+              "nhieu": [{ "c": "Người ấy ra ao để bắt cá", "vi": "\"Trông cá\" mà \"cá lặn\" mất, có ai đi bắt cá kiểu ấy đâu." }, { "c": "Bờ ao ở ngay sau nhà", "vi": "\"Đêm qua\" trả lời \"lúc nào\", không nói bờ ao ở đâu." }],
+              "goi_y": ["Trạng ngữ này trả lời câu hỏi nào?", "Ban đêm mà còn đứng ngoài bờ ao thì lòng người ấy thế nào?"],
+              "giai": ["\"Đêm qua\" là lúc mọi người đã ngủ.", "Đứng một mình lúc ấy, cá lặn, sao mờ, nên càng thấy buồn."] }
+          ] }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,288 @@
+{
+  "id": "tv6", "ten": "Ẩn dụ, hoán dụ", "lop": 6, "sgk": "Ngữ văn 6, tập một, Bài 2, Bài 4, Bài 5", "mo_ta": "Tìm ra người được giấu trong câu. Giống nhau là ẩn dụ, đi liền nhau là hoán dụ.",
+  "y": [
+    {
+      "id": "a", "ten": "Ẩn dụ: so sánh giấu một bên",
+      "giang": [
+        { "noi": "Có khách tới chơi, bố khoe: cục vàng của bố đang ngủ trong kia. Khách rón rén ngó vào, thấy em Na đang ngáy khò khò.", "bang": "Bố: \"**Cục vàng** của bố đang ngủ.\"", "dang": "chao" },
+        { "noi": "Cục vàng là ai em nhỉ?", "dang": "nghi", "doan": true, "chon": ["Là em Na", "Là vàng thật"], "dap": ["Đúng rồi. Bố chẳng nhắc tên em Na, mà ai cũng hiểu.", "Vàng thật mà ngáy khò khò thì gay to. Cục vàng ở đây là em Na đấy."] },
+        { "xoa": true, "noi": "Nếu bố nói em Na quý như cục vàng, thì đó là so sánh, bày đủ cả hai bên. Đằng này bố giấu hẳn em Na đi.", "bang": "**So sánh:** em Na quý như cục vàng\n**Giấu bớt:** ~~em Na quý như~~ **cục vàng**" },
+        { "xoa": true, "noi": "Gọi thứ này bằng tên thứ khác vì chúng giống nhau, mà giấu thứ được ví đi. Đó là ẩn dụ. Ẩn là giấu.", "bang": "**Ẩn dụ**\nẩn: giấu\nso sánh mà **giấu thứ được ví**" },
+        { "xoa": true, "noi": "Muốn hiểu một ẩn dụ, em hỏi hai câu. Thật ra đang nói ai, nói cái gì? Hai thứ ấy giống nhau ở chỗ nào?", "bang": "**1.** Thật ra đang nói ai?\n**2.** Giống nhau ở chỗ nào?" },
+        { "xoa": true, "noi": "Em thử với câu tục ngữ này. Kẻ trồng cây thật ra là ai?", "bang": "\"Ăn quả nhớ **kẻ trồng cây**.\" (Tục ngữ)", "cho": 6, "dang": "nghi" },
+        { "xoa": true, "noi": "Quả là thứ mình được hưởng. Kẻ trồng cây là người đã vất vả làm ra. Có người làm trước thì mình mới có cái để hưởng.", "bang": "**quả:** thứ mình được hưởng\n**kẻ trồng cây:** người đã làm ra nó" },
+        { "xoa": true, "noi": "Câu ca dao này thì hay lắm. Thuyền đi, bến ở lại. Em đoán xem đang nói về ai?", "bang": "\"**Thuyền** về có nhớ **bến** chăng\nBến thì một dạ khăng khăng đợi thuyền.\"\n(Ca dao)", "cho": 6, "dang": "nghi" },
+        { "xoa": true, "noi": "Thuyền là người đi xa, bến là người ở nhà chờ. Người chờ ngại nói thẳng, nên mượn bến mà hỏi. Nghe mà thương.", "bang": "**thuyền:** người đi xa\n**bến:** người ở lại chờ" },
+        { "xoa": true, "noi": "Có một kiểu ẩn dụ rất lạ. Giọng nói thì nghe bằng tai, sao lại bảo là ngọt? Ngọt thì phải nếm chứ. Đấy là đổi giác quan.", "bang": "**Đổi giác quan**\ngiọng nói **ngọt**\ntiếng cười **giòn**\nmàu áo **mát**" },
+        { "xoa": true, "noi": "Đến lượt em. Gần mực thì đen, gần đèn thì rạng. Mực ở đây chỉ gì?", "bang": "\"Gần **mực** thì đen, gần đèn thì rạng.\"\n(Tục ngữ)", "chon": ["lọ mực để viết", "con mực ngoài biển", "người xấu, thói xấu"], "dung": 2, "khen": "Vén được tấm màn rồi! Gần mực dễ dây bẩn, gần người xấu dễ nhiễm thói xấu.", "khen_lai": "Trúng rồi em. Mực làm bẩn tay, thói xấu thì làm hỏng tính nết.", "sua": ["Đúng là loại mực ấy, nhưng câu này đang khuyên chuyện chơi với ai cơ. Em nghĩ tiếp xem.", "Con mực ấy thì phải nướng lên chứ em. Ở đây người ta khuyên nên gần ai, tránh ai.", null] },
+        { "xoa": true, "noi": "Nhớ nhé. So sánh thì bày cả hai bên ra. Ẩn dụ giấu một bên, để người đọc tự tìm. Tìm ra thì sướng lắm.", "bang": "**So sánh:** bày cả hai bên\n**Ẩn dụ:** giấu một bên, em tự tìm", "dang": "mung" }
+      ],
+      "ghi_nho": [
+        "**Ẩn dụ** là gọi thứ này bằng tên thứ khác **giống nó**, mà giấu thứ được ví đi.",
+        "Hỏi hai câu: thật ra đang nói **ai, cái gì**? Giống nhau **ở chỗ nào**?",
+        "Có kiểu **đổi giác quan**: giọng nói ngọt, tiếng cười giòn."
+      ],
+      "cau": [
+        { "id": "a1", "dang": "ghep", "muc": 1, "de": "Ẩn dụ in đậm thật ra chỉ ai?",
+          "cap": [["**Người lái đò** đưa trò sang sông.", "thầy cô giáo"], ["**Mầm non** tung tăng tới trường.", "trẻ em"], ["**Con cáo già** lại lừa bác Tư.", "kẻ gian xảo"], ["**Con rùa** của lớp lại tới muộn.", "bạn chậm chạp"]],
+          "goi_y": ["Lái đò đưa khách qua sông. Ai đưa học trò đi từng năm một?"],
+          "giai": ["Đưa từng lớp trò đi: thầy cô. Còn non, đang lớn: trẻ em.", "Khôn ranh như cáo: kẻ gian. Chậm như rùa: bạn chậm chạp."],
+          "khac": [
+            { "cap": [["**Ngôi sao** của đội ghi ba bàn.", "cầu thủ giỏi nhất"], ["**Con ong** của tổ quét lớp sớm.", "bạn chăm chỉ"], ["**Cái loa** của xóm biết mọi chuyện.", "người hay kể chuyện"], ["**Con sâu** làm rầu nồi canh.", "người làm xấu cả nhóm"]],
+              "goi_y": ["Con ong thì thế nào? Cái loa thì làm gì? Ai giống như thế?"],
+              "giai": ["Sao thì sáng, ong thì chăm.", "Loa thì nói to cho cả xóm nghe, sâu thì làm hỏng cả nồi canh."] }
+          ] },
+        { "id": "a2", "dang": "chon", "muc": 1, "de": "Câu nào có **ẩn dụ**?",
+          "dung": "Cục vàng của mẹ ngủ rồi.",
+          "nhieu": [{ "c": "Em bé quý như cục vàng.", "vi": "Có cả \"em bé\", có cả \"cục vàng\", có chữ \"như\". Bày đủ hai bên thì là so sánh." }, { "c": "Mẹ cất cục vàng vào tủ.", "vi": "Cất vào tủ thì là vàng thật rồi em." }],
+          "goi_y": ["Câu nào gọi người bằng tên một thứ khác, mà giấu người ấy đi?"],
+          "giai": ["\"Cục vàng\" biết ngủ, vậy thật ra là em bé.", "Em bé bị giấu đi, nên là ẩn dụ."],
+          "khac": [
+            { "dung": "Bông hồng của lớp em hát rất hay.",
+              "nhieu": [{ "c": "Bạn ấy tươi như bông hồng.", "vi": "Có cả \"bạn ấy\", có cả \"bông hồng\", có chữ \"như\". Bày đủ hai bên thì là so sánh." }, { "c": "Lớp em cắm một bông hồng trên bàn cô.", "vi": "Cắm trên bàn thì là hoa thật rồi em." }],
+              "goi_y": ["Câu nào gọi người bằng tên một thứ khác, mà giấu người ấy đi?"],
+              "giai": ["\"Bông hồng\" biết hát, vậy thật ra là một bạn trong lớp.", "Bạn ấy bị giấu đi, nên là ẩn dụ."] },
+            { "dung": "Mấy cái loa của xóm lại bàn tán rồi.",
+              "nhieu": [{ "c": "Bác ấy nói to như cái loa.", "vi": "Có cả \"bác ấy\", có cả \"cái loa\", có chữ \"như\". Bày đủ hai bên thì là so sánh." }, { "c": "Cái loa của xóm treo trên cột điện.", "vi": "Treo trên cột điện thì là loa thật rồi em." }],
+              "goi_y": ["Câu nào gọi người bằng tên một thứ khác, mà giấu người ấy đi?"],
+              "giai": ["\"Cái loa\" biết bàn tán, vậy thật ra là mấy người hay chuyện.", "Mấy người ấy bị giấu đi, nên là ẩn dụ."] }
+          ] },
+        { "id": "a3", "dang": "chon", "muc": 2, "de": "Câu nào tả điều **nghe được** mà như **nếm được**?",
+          "dung": "Giọng cô kể chuyện ngọt lịm.",
+          "nhieu": [{ "c": "Quả xoài này ngọt lịm.", "vi": "Xoài thì nếm thật mà. Ở đây chẳng đổi giác quan nào cả." }, { "c": "Giọng cô kể chuyện rất to.", "vi": "To hay nhỏ thì vẫn là nghe bằng tai. Chưa đổi giác quan." }],
+          "goi_y": ["Giọng nói thì dùng tai. Chữ nào lại dùng tới lưỡi?"],
+          "giai": ["Giọng thì nghe, \"ngọt\" thì nếm.", "Đổi như thế, ta thấy giọng cô dịu dàng, dễ chịu."],
+          "khac": [
+            { "de": "Câu nào tả điều **nhìn thấy** mà như **sờ được**?",
+              "dung": "Màu xanh của bức tường trông rất mát.",
+              "nhieu": [{ "c": "Bát chè đỗ đen rất mát.", "vi": "Chè thì ăn vào thấy mát thật mà. Ở đây chẳng đổi giác quan nào cả." }, { "c": "Màu xanh của bức tường trông rất đậm.", "vi": "Đậm hay nhạt thì vẫn là nhìn bằng mắt. Chưa đổi giác quan." }],
+              "goi_y": ["Màu sơn thì dùng mắt. Chữ nào lại dùng tới da?"],
+              "giai": ["Màu thì nhìn, \"mát\" thì da mới thấy.", "Đổi như thế, ta thấy màu xanh ấy dễ chịu."] }
+          ] },
+        { "id": "a4", "dang": "tim-loi", "muc": 2, "khong_kiem": true, "de": "Minh ghi xem ẩn dụ chỉ gì. Dòng nào **sai**?",
+          "dong": ["\"Thuyền\" trong \"Thuyền về có nhớ bến chăng\": người đi xa", "\"Đèn\" trong \"Gần đèn thì rạng\": người tốt", "\"Quả\" trong \"Ăn quả nhớ kẻ trồng cây\": quả chín trên cây", "\"Cục vàng\" trong \"Cục vàng của bố ngủ rồi\": con của bố"],
+          "sai": 2,
+          "sua": "\"Quả\" trong \"Ăn quả nhớ kẻ trồng cây\": **thứ mình được hưởng**",
+          "vi": ["Đúng: thuyền rời bến như người rời nhà.", "Đúng: gần người tốt thì học được điều hay.", null, "Đúng: bố quý con như vàng."],
+          "goi_y": ["Dòng nào Minh mới chỉ nói nghĩa đen, chưa tìm ra điều bị giấu?"],
+          "giai": ["Câu tục ngữ không chỉ nói chuyện ăn quả.", "\"Quả\" là mọi thứ mình được hưởng nhờ người đi trước."],
+          "khac": [
+            { "de": "Hà ghi xem ẩn dụ chỉ gì. Dòng nào **sai**?",
+              "dong": ["\"Bến\" trong \"Bến thì một dạ khăng khăng đợi thuyền\": người ở lại chờ", "\"Lá rách\" trong \"Lá lành đùm lá rách\": cái lá bị thủng", "\"Kẻ trồng cây\" trong \"Ăn quả nhớ kẻ trồng cây\": người làm ra", "\"Mực\" trong \"Gần mực thì đen\": người xấu"],
+              "sai": 1,
+              "sua": "\"Lá rách\" trong \"Lá lành đùm lá rách\": **người thiếu thốn**",
+              "vi": ["Đúng: bến đứng yên như người chờ ở nhà.", null, "Đúng: có người làm thì mới có cái để hưởng.", "Đúng: gần người xấu dễ nhiễm thói xấu."],
+              "goi_y": ["Dòng nào Hà mới chỉ nói nghĩa đen, chưa tìm ra điều bị giấu?"],
+              "giai": ["Câu tục ngữ không chỉ nói chuyện gói lá.", "\"Lá rách\" là người thiếu thốn, \"lá lành\" là người đủ đầy hơn."] }
+          ] },
+        { "id": "a5", "dang": "ghep-cau", "muc": 2, "de": "Ghép câu gọi thầy cô bằng một **ẩn dụ**. Thừa **một** mảnh.",
+          "manh": ["người lái đò", "vẫn lặng lẽ", "đưa học trò", "sang sông"],
+          "cach": ["vẫn lặng lẽ | người lái đò | đưa học trò | sang sông"],
+          "thua": [{ "c": "giống thầy cô", "vi": "Thêm mảnh này là lộ mất người được giấu, câu thành so sánh rồi." }],
+          "goi_y": ["Ẩn dụ thì phải giấu một bên. Mảnh nào làm lộ ra?"],
+          "giai": ["\"Người lái đò\" đứng một mình, người đọc tự nghĩ tới thầy cô."],
+          "khac": [
+            { "de": "Ghép câu gọi em bé bằng một **ẩn dụ**. Thừa **một** mảnh.",
+              "manh": ["cục vàng", "của bà", "đang tập đi", "ngoài sân"],
+              "cach": ["ngoài sân | cục vàng | của bà | đang tập đi", "cục vàng | của bà | ngoài sân | đang tập đi"],
+              "thua": [{ "c": "giống em bé", "vi": "Thêm mảnh này là lộ mất người được giấu, câu thành so sánh rồi." }],
+              "goi_y": ["Ẩn dụ thì phải giấu một bên. Mảnh nào làm lộ ra?"],
+              "giai": ["\"Cục vàng\" mà biết tập đi, người đọc tự nghĩ tới em bé."] }
+          ] },
+        { "id": "a6", "dang": "chon", "muc": 3, "de": "\"Con cò mà đi ăn đêm\nĐậu phải cành mềm lộn cổ xuống ao.\" (Ca dao)\n**Con cò** thật ra chỉ ai, giống ở chỗ nào?",
+          "dung": "Người nông dân nghèo, vì cũng lam lũ, gặp nhiều rủi ro",
+          "nhieu": [{ "c": "Người thích đi chơi khuya, vì cũng thức đêm", "vi": "Cò đi \"ăn đêm\" là đi kiếm ăn, đâu phải đi chơi. Kiếm ăn ban đêm thì khổ hay sướng?" }, { "c": "Người bơi giỏi, vì cũng xuống ao", "vi": "\"Lộn cổ xuống ao\" là gặp nạn đấy em, bơi lội gì đâu." }],
+          "goi_y": ["Cò phải đi kiếm ăn lúc nào? Chuyện gì xảy ra với nó?", "Ngày xưa, ai cũng vất vả và hay gặp rủi ro như thế?"],
+          "giai": ["Cò kiếm ăn cả đêm, lại còn ngã xuống ao.", "Người nông dân ngày xưa cũng lam lũ mà vẫn gặp khổ."],
+          "khac": [
+            { "de": "\"Trong đầm gì đẹp bằng sen\nLá xanh bông trắng lại chen nhị vàng.\" Bài ca dao kết: \"Gần bùn mà chẳng hôi tanh mùi bùn.\"\n**Hoa sen** thật ra chỉ ai, giống ở chỗ nào?",
+              "dung": "Người sống trong sạch, vì ở chỗ xấu mà không nhiễm xấu",
+              "nhieu": [{ "c": "Người trồng sen, vì cũng ở gần đầm", "vi": "Bài ca dao không nhắc tới người trồng. Em nhìn câu kết: gần bùn mà thế nào?" }, { "c": "Người thích mặc áo trắng, vì sen có bông trắng", "vi": "Màu áo thì đâu có liên quan tới bùn. Em nhìn câu kết xem." }],
+              "goi_y": ["Bùn thì bẩn, sen thì sao?", "Người nào ở giữa chỗ xấu mà vẫn giữ được mình?"],
+              "giai": ["Sen mọc từ bùn mà vẫn thơm.", "Có người sống giữa chỗ xấu mà vẫn ngay thẳng, trong sạch."] }
+          ] },
+        { "id": "a7", "dang": "chon", "muc": 3, "de": "Nam viết thiệp chúc mẹ. Câu nào có **ẩn dụ** mà cũng **hợp tình cảm**?",
+          "dung": "Con chúc ngọn lửa ấm của nhà mình luôn vui.",
+          "nhieu": [{ "c": "Con chúc mẹ ấm áp như ngọn lửa.", "vi": "Tình cảm thì hợp rồi. Nhưng có cả \"mẹ\", có chữ \"như\", đây là so sánh." }, { "c": "Con chúc cái máy giặt của nhà mình luôn khoẻ.", "vi": "Ẩn dụ thật đấy, nhưng gọi mẹ là máy giặt thì mẹ dỗi mất." }],
+          "goi_y": ["Câu nào giấu chữ \"mẹ\" đi?", "Trong những câu ấy, câu nào mẹ đọc mà vui?"],
+          "giai": ["\"Ngọn lửa ấm của nhà mình\" là mẹ, đã được giấu đi.", "Lửa sưởi ấm cả nhà, mẹ cũng thế."],
+          "khac": [
+            { "de": "Hà viết thiệp mừng thọ ông. Câu nào có **ẩn dụ** mà cũng **hợp tình cảm**?",
+              "dung": "Cháu mong cây cổ thụ của nhà mình mãi xanh.",
+              "nhieu": [{ "c": "Cháu mong ông vững như cây cổ thụ.", "vi": "Tình cảm thì hợp rồi. Nhưng có cả \"ông\", có chữ \"như\", đây là so sánh." }, { "c": "Cháu mong khúc gỗ già của nhà mình mãi khoẻ.", "vi": "Ẩn dụ thật đấy, nhưng gọi ông là khúc gỗ già thì ông dỗi mất." }],
+              "goi_y": ["Câu nào giấu chữ \"ông\" đi?", "Trong những câu ấy, câu nào ông đọc mà vui?"],
+              "giai": ["\"Cây cổ thụ của nhà mình\" là ông, đã được giấu đi.", "Cây cổ thụ sống lâu, che bóng mát, ông cũng thế."] }
+          ] }
+      ]
+    },
+    {
+      "id": "b", "ten": "Hoán dụ, và cách khỏi lẫn",
+      "giang": [
+        { "noi": "Trận bóng đang căng. Trọng tài tuýt còi, chỉ tay: áo đỏ phạm lỗi! Em Na ngồi xem thắc mắc: cái áo mà cũng biết phạm lỗi à?", "bang": "Trọng tài: \"**Áo đỏ** phạm lỗi!\"", "dang": "chao" },
+        { "noi": "Áo đỏ ở đây là gì?", "dang": "nghi", "doan": true, "chon": ["Bạn đang mặc áo đỏ", "Cái áo màu đỏ"], "dap": ["Đúng thế. Người với áo đi liền nhau, gọi áo là biết người.", "Cái áo mà phạm lỗi thì đem giặt chứ phạt gì. Trọng tài gọi bạn đang mặc áo đỏ đấy."] },
+        { "xoa": true, "noi": "Gọi thứ này bằng tên thứ khác vì chúng luôn đi liền với nhau. Đó là hoán dụ. Hoán là đổi.", "bang": "**Hoán dụ**\nhoán: đổi\ngọi bằng tên thứ **đi liền** với nó" },
+        { "xoa": true, "noi": "Đi liền thì có mấy kiểu. Em đọc rồi nghĩ xem chữ in đậm chỉ ai.", "bang": "Nhà có năm **miệng ăn**.\n**Cả làng** ra xem hội.\n**Áo trắng** ùa ra cổng trường.", "cho": 7, "dang": "nghi" },
+        { "xoa": true, "noi": "Miệng là một phần của người. Làng là chỗ người ta ở. Áo trắng là thứ học trò hay mặc. Cái nào cũng dính liền với người.", "bang": "**miệng ăn:** một phần của người\n**cả làng:** chỗ người ta ở\n**áo trắng:** thứ học trò hay mặc" },
+        { "xoa": true, "noi": "Giờ tới chỗ ai cũng lẫn. Ẩn dụ với hoán dụ đều gọi tên này thay tên kia. Khác nhau ở sợi dây nối.", "cot": ["**Ẩn dụ**\nvì **giống nhau**\ncục vàng – em Na", "**Hoán dụ**\nvì **đi liền nhau**\náo đỏ – cầu thủ"] },
+        { "xoa": true, "noi": "Cô có phép thử: thêm chữ như vào giữa. Nghe có lí thì là ẩn dụ. Nghe vô lí thì là hoán dụ.", "bang": "**Thêm chữ \"như\" vào giữa:**\ncó lí: ẩn dụ\nvô lí: hoán dụ" },
+        { "xoa": true, "noi": "Em Na như cục vàng, nghe có lí, vậy là ẩn dụ. Còn cầu thủ như cái áo đỏ thì sao, em nghe thế nào?", "bang": "em Na **như** cục vàng: có lí\ncầu thủ **như** cái áo đỏ: ?", "cho": 5, "dang": "nghi" },
+        { "xoa": true, "noi": "Người mà giống cái áo thì vô lí quá. Cậu ấy mặc áo thôi, đâu có giống áo. Vậy áo đỏ là hoán dụ.", "bang": "cầu thủ **như** cái áo đỏ: vô lí\n**áo đỏ** là hoán dụ" },
+        { "xoa": true, "noi": "Dùng hoán dụ để làm gì? Để nói gọn mà trúng ngay điểm nổi nhất. Đọc áo trắng ùa ra, em thấy ngay một màu trắng tinh.", "bang": "~~Học sinh~~ ùa ra cổng trường.\n**Áo trắng** ùa ra cổng trường." },
+        { "xoa": true, "noi": "Đến lượt em. Một tay bà nuôi lớn mấy anh em. Một tay là ẩn dụ hay hoán dụ?", "bang": "\"**Một tay** bà nuôi lớn mấy anh em.\"", "chon": ["Hoán dụ, vì tay là một phần của bà", "Ẩn dụ, vì bà giống cái tay", "Chẳng có phép nào"], "dung": 0, "khen": "Phép thử giúp em rồi đấy! Bà đâu có giống cái tay, tay là một phần của bà thôi.", "khen_lai": "Đúng là hoán dụ. Tay đi liền với bà, nhắc tay là thấy bà làm lụng.", "sua": [null, "Em thử nói bà như cái tay xem. Nghe vô lí đúng không? Vậy dây nối không phải là giống nhau rồi.", "Có phép đấy em. Bà nuôi con bằng cả sức mình, sao lại chỉ nhắc tới tay nhỉ?"] },
+        { "xoa": true, "noi": "Nêu tác dụng thì vẫn khung cũ: Tên, Chọn, Thấy. Với hoán dụ, câu Chọn nói hai thứ ấy đi liền nhau thế nào.", "bang": "**Tên:** \"áo trắng\" là hoán dụ\n**Chọn:** học trò hay mặc áo trắng\n**Thấy:** em thấy cổng trường sáng bừng lên" },
+        { "xoa": true, "noi": "Giống nhau là ẩn dụ, đi liền nhau là hoán dụ. Thuộc đúng câu ấy là hết lẫn, đến trọng tài cũng phải khen.", "bang": "**Giống nhau:** ẩn dụ\n**Đi liền nhau:** hoán dụ", "dang": "mung" }
+      ],
+      "ghi_nho": [
+        "**Hoán dụ** là gọi thứ này bằng tên thứ khác luôn **đi liền** với nó.",
+        "**Giống nhau** là ẩn dụ. **Đi liền nhau** là hoán dụ.",
+        "Phép thử: thêm chữ **\"như\"** vào giữa. Có lí là ẩn dụ, vô lí là hoán dụ."
+      ],
+      "cau": [
+        { "id": "b1", "dang": "ghep", "muc": 1, "de": "Hoán dụ in đậm chỉ ai?",
+          "cap": [["**Cả khán đài** đứng dậy vỗ tay.", "những người ngồi xem"], ["Đội vừa có thêm **chân sút** mới.", "cầu thủ ghi bàn"], ["**Áo blu trắng** thức suốt đêm trực.", "bác sĩ"], ["Nhà bác Tư có sáu **miệng ăn**.", "sáu người trong nhà"]],
+          "goi_y": ["Ai ngồi trên khán đài? Ai mặc áo blu trắng?"],
+          "giai": ["Khán đài là chỗ người xem ngồi. Áo blu là thứ bác sĩ mặc.", "Chân sút, miệng ăn là một phần của người."],
+          "khac": [
+            { "cap": [["**Cả lớp** cười ầm lên.", "các bạn học sinh"], ["Ban nhạc vừa có **giọng ca** mới.", "người hát"], ["**Khăn quàng đỏ** xếp hàng chào cờ.", "đội viên"], ["Xưởng mộc đang thiếu **tay thợ** giỏi.", "người làm mộc"]],
+              "goi_y": ["Ai ngồi trong lớp? Ai đeo khăn quàng đỏ?"],
+              "giai": ["Lớp là chỗ học sinh ngồi. Khăn quàng đỏ là thứ đội viên đeo.", "Giọng ca, tay thợ là một phần của người."] }
+          ] },
+        { "id": "b2", "dang": "chon", "muc": 1, "de": "Câu nào có **hoán dụ**?",
+          "dung": "Cả xóm ra đón đội bóng.",
+          "nhieu": [{ "c": "Xóm em nằm cạnh con sông.", "vi": "Đây là cái xóm thật, chỗ có nhà, có đường. Không gọi thay cho ai cả." }, { "c": "Con đường xóm em cong như con rắn.", "vi": "Có chữ \"như\", ví con đường với con rắn. Đây là so sánh." }],
+          "goi_y": ["Câu nào lấy tên chỗ ở để gọi người?"],
+          "giai": ["Xóm thì đâu biết đi đón. Đây là người trong xóm.", "Người sống trong xóm, hai thứ đi liền nhau."],
+          "khac": [
+            { "dung": "Áo vàng vừa ghi bàn.",
+              "nhieu": [{ "c": "Áo vàng treo trên dây phơi.", "vi": "Treo trên dây thì là cái áo thật. Không gọi thay cho ai cả." }, { "c": "Cái áo vàng như nghệ.", "vi": "Có chữ \"như\", ví màu áo với nghệ. Đây là so sánh." }],
+              "goi_y": ["Câu nào lấy tên đồ mặc để gọi người?"],
+              "giai": ["Áo thì đâu biết ghi bàn. Đây là cầu thủ mặc áo vàng.", "Người mặc áo, hai thứ đi liền nhau."] }
+          ] },
+        { "id": "b3", "dang": "chon", "muc": 2, "de": "Chữ in đậm ở câu nào là **hoán dụ**?",
+          "dung": "**Khăn quàng đỏ** xếp hàng vào lớp.",
+          "nhieu": [{ "c": "**Mầm non** của đất nước xếp hàng vào lớp.", "vi": "Trẻ em như mầm non: nghe có lí. Vậy là giống nhau, là ẩn dụ." }, { "c": "Các em nhỏ **tươi như hoa** xếp hàng vào lớp.", "vi": "Bày đủ hai bên, có chữ \"như\". Đây là so sánh." }],
+          "goi_y": ["Thêm chữ \"như\" vào giữa. Câu nào nghe vô lí?"],
+          "giai": ["\"Học sinh như cái khăn quàng\": vô lí.", "Học sinh đeo khăn, hai thứ đi liền nhau, nên là hoán dụ."],
+          "khac": [
+            { "de": "Chữ in đậm ở câu nào là **ẩn dụ**?",
+              "dung": "**Bông hoa nhỏ** của cô múa rất dẻo.",
+              "nhieu": [{ "c": "**Áo hồng** đứng giữa múa rất dẻo.", "vi": "\"Cô bé như cái áo hồng\": vô lí. Cô bé mặc áo, hai thứ đi liền nhau, là hoán dụ." }, { "c": "Cô bé múa **dẻo như** cành liễu.", "vi": "Bày đủ hai bên, có chữ \"như\". Đây là so sánh." }],
+              "goi_y": ["Thêm chữ \"như\" vào giữa. Câu nào nghe có lí?"],
+              "giai": ["\"Cô bé như bông hoa nhỏ\": có lí.", "Hai thứ giống nhau, lại giấu cô bé đi, nên là ẩn dụ."] }
+          ] },
+        { "id": "b4", "dang": "tim-loi", "muc": 2, "khong_kiem": true, "de": "Hà gọi tên phép ở chữ in đậm. Dòng nào **sai**?",
+          "dong": ["\"**Cả trường** nghỉ học vì bão.\": hoán dụ", "\"**Con cáo già** lại giở trò.\": ẩn dụ", "\"**Mái đầu bạc** gật gù bên bàn cờ.\": ẩn dụ", "\"Trăng **như cái đĩa** bạc.\": so sánh"],
+          "sai": 2,
+          "sua": "\"**Mái đầu bạc** gật gù bên bàn cờ.\": **hoán dụ**",
+          "vi": ["Đúng: người trong trường, đi liền với trường.", "Đúng: kẻ gian như con cáo, nghe có lí.", null, "Đúng: đủ hai bên, có chữ \"như\"."],
+          "goi_y": ["Thử thêm chữ \"như\" vào giữa ở từng dòng."],
+          "giai": ["\"Ông cụ như mái đầu bạc\": vô lí.", "Mái đầu là một phần của ông cụ, nên là hoán dụ."],
+          "khac": [
+            { "de": "Nam gọi tên phép ở chữ in đậm. Dòng nào **sai**?",
+              "dong": ["\"**Áo dài** bước lên sân khấu.\": ẩn dụ", "\"**Ngôi sao** của đội ghi bàn.\": ẩn dụ", "\"**Cả nhà** cùng dọn cỗ.\": hoán dụ", "\"Nước mắt **như mưa**.\": so sánh"],
+              "sai": 0,
+              "sua": "\"**Áo dài** bước lên sân khấu.\": **hoán dụ**",
+              "vi": [null, "Đúng: cầu thủ sáng như ngôi sao, nghe có lí.", "Đúng: người trong nhà, đi liền với nhà.", "Đúng: đủ hai bên, có chữ \"như\"."],
+              "goi_y": ["Thử thêm chữ \"như\" vào giữa ở từng dòng."],
+              "giai": ["\"Cô gái như cái áo dài\": vô lí.", "Cô gái mặc áo dài, hai thứ đi liền nhau, nên là hoán dụ."] }
+          ] },
+        { "id": "b5", "dang": "ghep-cau", "muc": 2, "de": "Ghép câu có **hoán dụ**. Thừa **một** mảnh.",
+          "manh": ["khi bóng vào lưới", "cả khán đài", "đứng bật dậy", "hò reo"],
+          "cach": ["cả khán đài | đứng bật dậy | hò reo | khi bóng vào lưới", "khi bóng vào lưới | cả khán đài | hò reo | đứng bật dậy", "cả khán đài | hò reo | đứng bật dậy | khi bóng vào lưới", "cả khán đài | khi bóng vào lưới | đứng bật dậy | hò reo", "cả khán đài | khi bóng vào lưới | hò reo | đứng bật dậy"],
+          "thua": [{ "c": "vắng tanh", "vi": "Vắng tanh thì ai đứng dậy, ai hò reo hả em?" }],
+          "goi_y": ["Ai đứng dậy hò reo? Người ta gọi họ bằng tên chỗ ngồi."],
+          "giai": ["\"Cả khán đài\" là những người đang ngồi xem."],
+          "khac": [
+            { "manh": ["tan trường", "áo trắng", "ùa ra", "kín cả phố"],
+              "cach": ["áo trắng | tan trường | ùa ra | kín cả phố"],
+              "thua": [{ "c": "phơi trên dây", "vi": "Phơi trên dây thì là cái áo thật, có phải học trò đâu em." }],
+              "goi_y": ["Ai ùa ra lúc tan trường? Người ta gọi họ bằng tên đồ mặc."],
+              "giai": ["\"Áo trắng\" là các bạn học trò mặc áo trắng."] }
+          ] },
+        { "id": "b6", "dang": "chon", "muc": 3, "de": "\"**Đầu xanh** có tội tình gì\n**Má hồng** đến quá nửa thì chưa thôi!\"\n(Nguyễn Du, Truyện Kiều)\nHai chữ in đậm chỉ ai, vì sao gọi thế?",
+          "dung": "Người con gái trẻ, vì tóc xanh, má hồng đi liền với tuổi trẻ",
+          "nhieu": [{ "c": "Người con gái trẻ, vì cô ấy giống mái tóc", "vi": "Đúng người rồi. Nhưng \"cô gái như mái tóc\" thì vô lí. Dây nối ở đây không phải là giống nhau." }, { "c": "Cái cây ngoài vườn, vì cây có lá xanh, hoa hồng", "vi": "Cây thì làm gì có đầu, có má. Lại còn hỏi \"có tội tình gì\" nữa." }],
+          "goi_y": ["Ai thường có tóc xanh, má hồng?", "Tóc và má là một phần của ai?"],
+          "giai": ["Tóc còn xanh, má còn hồng là người trẻ.", "Tóc, má là một phần của người, nên đây là hoán dụ."],
+          "khac": [
+            { "de": "\"**Sen** tàn **cúc** lại nở hoa\nSầu dài ngày ngắn, đông đà sang xuân.\"\n(Nguyễn Du, Truyện Kiều)\nSen, cúc chỉ gì, vì sao gọi thế?",
+              "dung": "Mùa hè, mùa thu, vì sen nở mùa hè, cúc nở mùa thu",
+              "nhieu": [{ "c": "Mùa hè, mùa thu, vì mùa hè giống bông sen", "vi": "Đúng mùa rồi. Nhưng \"mùa hè như bông sen\" thì vô lí. Dây nối ở đây không phải là giống nhau." }, { "c": "Hai cô gái, vì họ đẹp như hoa", "vi": "Câu sau nói đông sang xuân. Vậy câu này đang nói chuyện bốn mùa em ạ." }],
+              "goi_y": ["Câu sau nhắc tới mùa đông, mùa xuân. Vậy câu trước nhắc tới mùa nào?", "Sen nở mùa nào, cúc nở mùa nào?"],
+              "giai": ["Sen tàn là hết hè, cúc nở là sang thu.", "Hoa đi liền với mùa, nên đây là hoán dụ."] }
+          ] },
+        { "id": "b7", "dang": "chon", "muc": 3, "de": "\"**Áo xanh** toả ra khắp phố nhặt rác.\"\nBài nào **đủ và đúng** cả ba câu Tên, Chọn, Thấy?",
+          "dung": "Hoán dụ ở chữ \"áo xanh\". Các anh chị tình nguyện mặc áo xanh. Em thấy phố sạch dần, rộn tiếng cười.",
+          "nhieu": [{ "c": "Ẩn dụ ở chữ \"áo xanh\". Các anh chị trông giống cái áo. Em thấy phố sạch dần, rộn tiếng cười.", "vi": "Câu Thấy hay rồi. Nhưng \"các anh chị như cái áo\" thì vô lí, vậy không phải ẩn dụ." }, { "c": "Hoán dụ ở chữ \"áo xanh\". Phép ấy rất đặc sắc. Câu văn vì thế rất sinh động.", "vi": "Gọi tên đúng rồi. Nhưng hai câu sau dán vào bài nào cũng vừa." }],
+          "goi_y": ["Thử thêm chữ \"như\" để biết phép nào.", "Câu nào dán sang bài khác vẫn vừa thì loại."],
+          "giai": ["Các anh chị tình nguyện mặc áo xanh: đi liền nhau, nên là hoán dụ.", "Câu cuối nói đúng cảnh dọn rác trên phố."],
+          "khac": [
+            { "de": "\"**Cả làng** thức đợi thuyền về.\"\nBài nào **đủ và đúng** cả ba câu Tên, Chọn, Thấy?",
+              "dung": "Hoán dụ ở chữ \"cả làng\". Người dân sống trong làng. Em thấy không nhà nào ngủ được vì lo.",
+              "nhieu": [{ "c": "Ẩn dụ ở chữ \"cả làng\". Người dân trông giống cái làng. Em thấy không nhà nào ngủ được vì lo.", "vi": "Câu Thấy hay rồi. Nhưng \"người dân như cái làng\" thì vô lí, vậy không phải ẩn dụ." }, { "c": "Hoán dụ ở chữ \"cả làng\". Phép ấy rất hay. Câu văn vì thế rất hấp dẫn.", "vi": "Gọi tên đúng rồi. Nhưng hai câu sau dán vào bài nào cũng vừa." }],
+              "goi_y": ["Thử thêm chữ \"như\" để biết phép nào.", "Câu nào dán sang bài khác vẫn vừa thì loại."],
+              "giai": ["Người dân sống trong làng: đi liền nhau, nên là hoán dụ.", "Câu cuối nói đúng nỗi lo của người chờ thuyền."] }
+          ] }
+      ],
+      "viet": {
+        "ghep": "Em ghép các mảnh thành câu **Thấy**. Có **một** mảnh thừa đấy.",
+        "hoi": ["Em chọn hình ảnh nào để viết?", "Đọc tới đó, trong đầu em hiện ra điều gì?", "Em thấy điều khác"],
+        "khung": [
+          { "ten": "Tên", "viec": "Ẩn dụ hay hoán dụ, ở chữ nào? Chép đúng chữ ấy, đặt trong ngoặc kép." },
+          { "ten": "Chọn", "viec": "Chữ ấy thật ra chỉ ai? Vì giống nhau hay vì đi liền nhau?" },
+          { "ten": "Thấy", "viec": "Đọc lên, em thấy gì, nghe gì, thương ai?", "dau": "Em thấy …" }
+        ],
+        "goi_y": [
+          "Chưa biết phép nào thì thêm chữ \"như\" vào giữa: có lí là ẩn dụ, vô lí là hoán dụ.",
+          "Bí câu Chọn thì viết: chữ ấy chỉ …, vì …",
+          "Bí câu Thấy thì chép câu vừa ghép, đổi vài chữ cho đúng ý em."
+        ],
+        "soat": [
+          "Có gọi tên phép: ẩn dụ hay hoán dụ.",
+          "Có chữ chép từ bài, đúng từng chữ, trong ngoặc kép.",
+          "Có nói chữ ấy thật ra chỉ ai, vì sao gọi thế.",
+          "Không có câu nào kiểu \"sinh động, hấp dẫn\".",
+          "Đầu câu viết hoa, cuối câu có dấu chấm."
+        ],
+        "uu_tien": [1, 2, 0],
+        "muc": [
+          { "ten": "Gọi đúng tên", "dat": "thuyền, bến là ẩn dụ; áo trắng, mái đầu bạc là hoán dụ. Có chép chữ của bài trong ngoặc kép.", "chua": "gọi lẫn hai phép, hoặc không chép chữ nào ra.", "khen": "Con phân biệt ẩn dụ với hoán dụ rất đúng, chỗ này nhiều người còn lẫn.", "sua": "Con thử thêm chữ \"như\" vào giữa xem có lí không, rồi gọi lại tên phép nhé.", "sua_ngan": "thêm chữ \"như\" vào giữa để thử, rồi gọi lại tên phép" },
+          { "ten": "Nói chữ ấy chỉ ai", "dat": "nói rõ chữ ấy chỉ ai và vì sao: giống nhau, hoặc đi liền nhau.", "chua": "chỉ viết \"phép ấy rất đặc sắc\", không nói chỉ ai.", "khen": "Con tìm ra người được giấu trong câu rất tinh.", "sua": "Con viết thêm chữ ấy thật ra chỉ ai, vì sao gọi như thế nhé.", "sua_ngan": "viết thêm chữ ấy thật ra chỉ ai, vì sao" },
+          { "ten": "Nói mình thấy gì", "dat": "có một hình ảnh, một âm thanh hoặc một tình cảm rõ ràng hiện ra khi đọc.", "chua": "chỉ viết \"sinh động, hấp dẫn, rất hay\".", "khen": "Câu cuối của con đọc lên thấy cả cảnh, bố mẹ rất thích.", "sua": "Con đổi chữ \"sinh động, hấp dẫn\" thành điều con thấy trong đầu nhé.", "sua_ngan": "đổi \"sinh động, hấp dẫn\" thành điều em thấy trong đầu" }
+        ],
+        "de": [
+          { "hoi": "Nêu tác dụng của một hình ảnh ẩn dụ trong câu ca dao này.", "doc": "Thuyền về có nhớ bến chăng\nBến thì một dạ khăng khăng đợi thuyền.\n(Ca dao)",
+            "phe": [
+              { "ten": "Hình ảnh chiếc thuyền",
+                "mau": ["Câu ca dao dùng ẩn dụ ở chữ \"thuyền\".", "Thuyền chỉ người đi xa, vì cả hai đều nay đây mai đó.", "Em thấy người ở nhà cứ hỏi với theo mà chẳng có ai trả lời."],
+                "li": [
+                  { "c": "Người đi mãi chưa về", "manh": ["em thấy", "chiếc thuyền xa dần", "chưa hẹn ngày về"], "cach": ["chiếc thuyền xa dần | em thấy | chưa hẹn ngày về"], "thua": [{ "c": "rất là sinh động", "vi": "\"Rất là sinh động\" là khen suông. Em tìm mảnh cho thấy chiếc thuyền đang thế nào." }] },
+                  { "c": "Người ở nhà hỏi với theo", "manh": ["em nghe như", "có người trên bờ", "hỏi với theo"], "thua": [{ "c": "vô cùng đặc sắc", "vi": "\"Vô cùng đặc sắc\" là khen suông. Em tìm mảnh cho biết mình nghe thấy gì." }] }
+                ] },
+              { "ten": "Hình ảnh cái bến",
+                "mau": ["Câu ca dao dùng ẩn dụ ở chữ \"bến\".", "Bến chỉ người ở nhà, vì cả hai đều đứng yên một chỗ mà chờ.", "Em thấy người ấy đợi đã lâu lắm mà lòng vẫn không đổi."],
+                "li": [
+                  { "c": "Đợi mãi không đổi lòng", "manh": ["em thấy", "người ở nhà", "đợi mãi không đổi lòng"], "cach": ["người ở nhà | em thấy | đợi mãi không đổi lòng"], "thua": [{ "c": "rất là sâu sắc", "vi": "\"Rất là sâu sắc\" là khen suông. Em tìm mảnh cho thấy người ấy đợi thế nào." }] },
+                  { "c": "Bến vắng ngóng thuyền", "manh": ["bến vắng", "nằm im", "ngóng ra sông"], "cach": ["nằm im | bến vắng | ngóng ra sông"], "thua": [{ "c": "vô cùng ý nghĩa", "vi": "\"Vô cùng ý nghĩa\" là khen suông. Em tìm mảnh cho thấy cái bến trông thế nào." }] }
+                ] }
+            ] },
+          { "hoi": "Nêu tác dụng của một hình ảnh hoán dụ trong đoạn này.", "doc": "Tiếng trống vừa dứt, áo trắng ùa ra kín sân trường.\nTrên lầu, một mái đầu bạc đứng nhìn theo, mỉm cười.\n(Đoạn viết riêng cho bài này)",
+            "phe": [
+              { "ten": "Chữ \"áo trắng\"",
+                "mau": ["Đoạn văn dùng hoán dụ ở chữ \"áo trắng\".", "Áo trắng chỉ học trò, vì các bạn hay mặc áo trắng tới trường.", "Em thấy cả sân trường bỗng sáng bừng lên, rộn rã."],
+                "li": [
+                  { "c": "Sân trường sáng bừng", "manh": ["em thấy", "cả sân trường", "sáng bừng một màu trắng"], "cach": ["cả sân trường | em thấy | sáng bừng một màu trắng"], "thua": [{ "c": "rất là hấp dẫn", "vi": "\"Rất là hấp dẫn\" là khen suông. Em tìm mảnh cho thấy sân trường trông thế nào." }] },
+                  { "c": "Ríu rít, vui nhộn", "manh": ["em nghe", "tiếng cười đùa", "vỡ ra khắp sân"], "thua": [{ "c": "vô cùng sinh động", "vi": "\"Vô cùng sinh động\" là khen suông. Em tìm mảnh cho biết mình nghe thấy gì." }] }
+                ] },
+              { "ten": "Chữ \"mái đầu bạc\"",
+                "mau": ["Đoạn văn dùng hoán dụ ở chữ \"mái đầu bạc\".", "Mái đầu bạc chỉ người thầy đã già, vì tóc là một phần của thầy.", "Em thấy thầy đã đứng trên lầu ấy nhìn bao nhiêu lớp học trò đi qua."],
+                "li": [
+                  { "c": "Thầy đã dạy nhiều năm", "manh": ["em thấy", "tóc thầy bạc dần", "qua bao mùa học trò"], "cach": ["em thấy | qua bao mùa học trò | tóc thầy bạc dần", "qua bao mùa học trò | em thấy | tóc thầy bạc dần"], "thua": [{ "c": "rất là đặc sắc", "vi": "\"Rất là đặc sắc\" là khen suông. Em tìm mảnh cho thấy mái tóc thầy thế nào." }] },
+                  { "c": "Thầy thương học trò", "manh": ["em thấy", "thầy đứng lặng", "nhìn học trò mà cười"], "thua": [{ "c": "vô cùng ý nghĩa", "vi": "\"Vô cùng ý nghĩa\" là khen suông. Em tìm mảnh cho thấy thầy đang làm gì." }] }
+                ] }
+            ] }
+        ]
+      }
+    }
+  ]
+}

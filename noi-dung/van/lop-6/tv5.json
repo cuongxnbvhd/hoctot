@@ -1,0 +1,416 @@
+{
+  "id": "tv5", "ten": "So sánh, nhân hoá", "lop": 6, "sgk": "Ngữ văn 6, tập một, Bài 1, Bài 2; Ngữ văn 7, tập một, Bài 2, Bài 4", "mo_ta": "Tìm chỗ giống nhau, cho vật sống như người, rồi nêu tác dụng bằng ba câu Tên, Chọn, Thấy.",
+  "y": [
+    {
+      "id": "a", "ten": "So sánh: tìm chỗ giống nhau",
+      "giang": [
+        { "noi": "Năm ông thầy bói rủ nhau đi sờ voi. Ông sờ vòi bảo voi như con đỉa. Ông sờ chân bảo voi như cái cột đình. Cãi nhau ầm cả lên.", "bang": "vòi voi: **như con đỉa**\nchân voi: **như cái cột đình**\ntai voi: **như cái quạt thóc**", "dang": "chao" },
+        { "noi": "Lạ nhỉ. Các ông chưa nhìn thấy voi bao giờ, mà nghe xong mình lại hình dung ra được. Nhờ đâu thế em?", "dang": "nghi", "doan": true, "chon": ["Nhờ ví với thứ quen", "Nhờ các ông nói to"], "dap": ["Đúng rồi. Cột đình thì ai cũng thấy, nên nghe là hình dung ngay ra cái chân voi to tròn.", "Nói to thì chỉ điếc tai thôi. Em để ý xem các ông đem voi ví với những thứ gì, mình có quen không?"] },
+        { "xoa": true, "noi": "Đặt hai thứ cạnh nhau vì chúng có chỗ giống, để người nghe hình dung rõ hơn. Đó là so sánh.", "bang": "**So sánh**\nđặt hai thứ cạnh nhau\nvì có **chỗ giống**" },
+        { "xoa": true, "noi": "Một phép so sánh có hai bên và một chữ nối. Bên trái là thứ mình tả. Bên phải là thứ quen thuộc, đem ra để ví.", "hinh": { "loai": "cau", "manh": [["chân voi", "thứ mình tả"], ["như", "chữ nối"], ["cái cột đình", "thứ đem ví"]] } },
+        { "xoa": true, "noi": "Chữ nối không chỉ có như đâu. Có khi là tựa, giống, là. Có khi là hơn, kém, chẳng bằng, để nói hai bên không ngang nhau.", "bang": "**Ngang nhau:** như, tựa, giống, là\n**Không ngang:** hơn, kém, chẳng bằng" },
+        { "xoa": true, "noi": "Em đọc câu ca dao này. Hai bên là gì, chữ nối ở đâu, giống nhau ở chỗ nào?", "bang": "\"Công cha **như** núi Thái Sơn.\" (Ca dao)", "cho": 6, "dang": "nghi" },
+        { "xoa": true, "noi": "Quan trọng nhất là chỗ giống. Công cha với núi đều to lớn, vững chãi. Tìm ra chỗ giống là hiểu câu so sánh.", "bang": "công cha – núi Thái Sơn\n**chỗ giống:** to lớn, vững chãi" },
+        { "xoa": true, "noi": "Có câu so để đo thôi, chẳng tả gì cả. Nam cao hơn Hà, đó là chuyện số đo. Nam cao như cây tre, nghe mới ra hình ảnh.", "cot": ["**So để đo**\nNam cao hơn Hà.", "**So để tả**\nNam cao như cây tre."] },
+        { "xoa": true, "noi": "Cô viết thử một câu nhé. Mắt em bé tròn như cái bánh xe. Em nghe có ổn không?", "bang": "Mắt em bé tròn **như cái bánh xe**.", "cho": 5, "dang": "nghi" },
+        { "xoa": true, "noi": "Tròn thì đúng là tròn, mà nghe giật cả mình. Cô đổi thành hai hạt nhãn, vừa tròn, vừa đen láy, vừa xinh.", "bang": "Mắt em bé tròn ~~như cái bánh xe~~ **như hai hạt nhãn**." },
+        { "xoa": true, "noi": "Đến lượt em. Bác Hồ ví trẻ em như búp trên cành. Chỗ giống ở đây là gì?", "bang": "\"Trẻ em **như** búp trên cành.\"\n(Hồ Chí Minh, Trẻ con)", "chon": ["đều có màu xanh", "đều ở trên cây", "đều non nớt, đang lớn"], "dung": 2, "khen": "Tìm ra chỗ giống là hiểu cả câu thơ rồi! Non nớt, đang lớn, nên phải nâng niu.", "khen_lai": "Giờ thì trúng. Búp non dễ gãy, trẻ nhỏ cũng cần được chăm.", "sua": ["Búp thì xanh, nhưng trẻ em đâu có xanh hả em. Chỗ giống phải có ở cả hai bên cơ.", "Trẻ em mà ở trên cây thì người lớn chạy theo hụt hơi. Em tìm chỗ có ở cả hai bên nhé.", null] },
+        { "xoa": true, "noi": "Muốn có câu so sánh hay, đừng vớ ngay câu ai cũng nói. Trắng như tuyết, nghe mòn lắm rồi. Em nhìn quanh nhà mình xem.", "bang": "trắng ~~như tuyết~~ **như bát cơm mới**" },
+        { "xoa": true, "noi": "Nhớ ba việc: tìm hai bên, tìm chữ nối, rồi tìm chỗ giống. Thầy bói còn ví được, em ví hay hơn là chắc.", "bang": "**Hai bên – Chữ nối – Chỗ giống**", "dang": "mung" }
+      ],
+      "ghi_nho": [
+        "**So sánh** là đặt hai thứ cạnh nhau vì có **chỗ giống**, để người đọc hình dung rõ hơn.",
+        "Chữ nối: như, tựa, giống, là; hơn, kém, chẳng bằng.",
+        "So để **đo** (cao hơn, nặng bằng) khác với so để **tả** (cao như cây tre)."
+      ],
+      "cau": [
+        { "id": "a1", "dang": "ghep", "muc": 1, "de": "Nối mỗi thứ với cái đem ví hợp nhất.",
+          "cap": [["Cánh đồng lúa chín trải rộng", "như tấm thảm vàng"], ["Mái tóc bà trắng", "như cước"], ["Trăng rằm tròn", "như cái đĩa"], ["Giọt sương long lanh", "như hạt ngọc"]],
+          "goi_y": ["Chữ đứng cuối bên trái chính là chỗ giống: trải rộng, trắng, tròn, long lanh."],
+          "giai": ["Thảm thì trải rộng, cước thì trắng.", "Đĩa thì tròn, ngọc thì long lanh."],
+          "khac": [
+            { "cap": [["Con đường làng uốn lượn", "như dải lụa"], ["Trưa hè nóng", "như đổ lửa"], ["Hai má em bé đỏ", "như quả cà chua"], ["Bàn tay bố sần sùi", "như vỏ cây"]],
+              "goi_y": ["Chữ đứng cuối bên trái chính là chỗ giống: uốn lượn, nóng, đỏ, sần sùi."],
+              "giai": ["Dải lụa thì uốn lượn, lửa thì nóng.", "Cà chua thì đỏ, vỏ cây thì sần sùi."] }
+          ] },
+        { "id": "a2", "dang": "chon", "muc": 1, "de": "Câu nào có phép **so sánh**?",
+          "dung": "Tiếng ve râm ran như dàn nhạc.",
+          "nhieu": [{ "c": "Như đã hẹn, Nam đến đúng giờ.", "vi": "\"Như đã hẹn\" là đúng theo lời hẹn. Ở đây không có hai thứ nào được đặt cạnh nhau." }, { "c": "Tiếng ve kêu suốt cả buổi trưa.", "vi": "Chỉ có một thứ là tiếng ve, chưa ví với cái gì." }],
+          "goi_y": ["Tìm câu có đủ hai bên: thứ được tả và thứ đem ví."],
+          "giai": ["Hai bên là \"tiếng ve\" và \"dàn nhạc\", chữ nối là \"như\".", "Chỗ giống: nhiều tiếng cùng vang lên."],
+          "khac": [
+            { "dung": "Dòng sông là dải lụa vắt ngang làng.",
+              "nhieu": [{ "c": "Dòng sông là nơi em tập bơi.", "vi": "Chữ \"là\" ở đây chỉ để giới thiệu. Dòng sông có giống \"nơi tập bơi\" đâu." }, { "c": "Dòng sông chảy qua làng em.", "vi": "Chỉ có một thứ là dòng sông, chưa ví với cái gì." }],
+              "goi_y": ["Tìm câu có đủ hai bên: thứ được tả và thứ đem ví."],
+              "giai": ["Hai bên là \"dòng sông\" và \"dải lụa\", chữ nối là \"là\".", "Chỗ giống: dài, mềm mại, uốn lượn."] },
+            { "dung": "Đêm rằm sáng tựa ban ngày.",
+              "nhieu": [{ "c": "Đêm rằm nào nhà em cũng phá cỗ.", "vi": "Câu này kể việc nhà em làm, chưa ví với cái gì." }, { "c": "Ông ngồi tựa cửa ngắm trăng.", "vi": "\"Tựa cửa\" là dựa lưng vào cửa, không phải chữ nối." }],
+              "goi_y": ["Tìm câu có đủ hai bên: thứ được tả và thứ đem ví."],
+              "giai": ["Hai bên là \"đêm rằm\" và \"ban ngày\", chữ nối là \"tựa\".", "Chỗ giống: sáng rõ."] }
+          ] },
+        { "id": "a3", "dang": "chon", "muc": 2, "de": "\"**Thân em** như **tấm lụa đào**\nPhất phơ giữa chợ biết vào tay ai.\" (Ca dao)\nCô gái giống tấm lụa ở chỗ nào?",
+          "dung": "Đẹp, mà không được tự quyết đời mình",
+          "nhieu": [{ "c": "Đều bán được nhiều tiền", "vi": "Đọc cả câu sau: \"biết vào tay ai\". Cô ấy đang lo, đâu có khoe giá." }, { "c": "Đều có màu hồng", "vi": "Lụa đào thì hồng thật. Nhưng cô gái buồn vì màu áo hay vì \"biết vào tay ai\"?" }],
+          "goi_y": ["Tấm lụa ngoài chợ có tự chọn được người mua không?"],
+          "giai": ["Lụa đào thì đẹp và quý.", "Nhưng ai mua thì về tay người ấy. Cô gái ngày xưa cũng thế."],
+          "khac": [
+            { "de": "\"**Nghĩa mẹ** như **nước trong nguồn** chảy ra.\" (Ca dao)\nNghĩa mẹ giống nước nguồn ở chỗ nào?",
+              "dung": "Chảy mãi, không bao giờ cạn",
+              "nhieu": [{ "c": "Đều trong, nhìn thấy đáy", "vi": "Nước nguồn trong thật. Nhưng em nghe hai chữ \"chảy ra\" xem, câu muốn nói trong hay nói nhiều?" }, { "c": "Đều lạnh ngắt", "vi": "Tình mẹ mà lạnh thì buồn quá em. Chỗ giống phải có ở cả hai bên cơ." }],
+              "goi_y": ["Nước trong nguồn có khi nào hết không?"],
+              "giai": ["Nước nguồn cứ chảy ra mãi, không cạn.", "Tình thương của mẹ cũng nhiều và bền như thế."] },
+            { "de": "\"**Con mắt em liếc** như là **dao cau**.\" (Ca dao)\nCái liếc mắt giống dao cau ở chỗ nào?",
+              "dung": "Sắc, lướt nhanh một cái",
+              "nhieu": [{ "c": "Đều làm bằng sắt", "vi": "Dao thì bằng sắt, mắt người thì không. Chỗ giống phải có ở cả hai bên cơ." }, { "c": "Đều đáng sợ, ai thấy cũng chạy", "vi": "Đây là lời khen cô gái mắt đẹp cơ mà. Em nghĩ tới lưỡi dao nhỏ bổ cau xem." }],
+              "goi_y": ["Dao bổ cau là con dao nhỏ, lưỡi thế nào?"],
+              "giai": ["Dao cau nhỏ và sắc, đưa một cái là ngọt.", "Cái liếc cũng nhanh và sắc như thế, làm người ta nhớ mãi."] }
+          ] },
+        { "id": "a4", "dang": "tim-loi", "muc": 2, "khong_kiem": true, "de": "Nam xếp xem câu nào so để đo, câu nào so để tả. Dòng nào **sai**?",
+          "dong": ["\"Hà chạy nhanh hơn Nam.\": để đo", "\"Hà chạy nhanh như sóc.\": để tả", "\"Cặp em nặng bằng cặp Hà.\": để tả", "\"Cặp em nặng như đeo đá.\": để tả"],
+          "sai": 2,
+          "sua": "\"Cặp em nặng bằng cặp Hà.\": **để đo**",
+          "vi": ["Đúng: chỉ nói ai nhanh hơn.", "Đúng: nghe như thấy con sóc vụt qua.", null, "Đúng: nghe là thấy vai trĩu xuống."],
+          "goi_y": ["Câu nào làm hiện ra một hình ảnh trong đầu em?"],
+          "giai": ["Hai cái cặp nặng bằng nhau, cân lên là biết.", "Câu ấy không gợi ra hình ảnh gì, nên là so để đo."],
+          "khac": [
+            { "de": "Minh xếp xem câu nào so để đo, câu nào so để tả. Dòng nào **sai**?",
+              "dong": ["\"Nước mắt rơi như mưa.\": để tả", "\"Cây cau cao hơn cây ổi.\": để tả", "\"Bài này dài bằng bài kia.\": để đo", "\"Mây trắng như bông.\": để tả"],
+              "sai": 1,
+              "sua": "\"Cây cau cao hơn cây ổi.\": **để đo**",
+              "vi": ["Đúng: nghe là thấy nước mắt rơi nhiều.", null, "Đúng: chỉ nói hai bài dài bằng nhau.", "Đúng: nghe là thấy mây xốp, mềm."],
+              "goi_y": ["Câu nào làm hiện ra một hình ảnh trong đầu em?"],
+              "giai": ["Cây nào cao hơn, đo là biết.", "Câu ấy không gợi ra hình ảnh gì, nên là so để đo."] }
+          ] },
+        { "id": "a5", "dang": "ghep-cau", "muc": 2, "de": "Ghép câu so sánh để **tả bàn tay bà**. Thừa **một** mảnh.",
+          "manh": ["hai bàn tay bà", "nhăn nheo", "như", "vỏ cây già"],
+          "cach": ["hai bàn tay bà | như | vỏ cây già | nhăn nheo", "nhăn nheo | hai bàn tay bà | như | vỏ cây già", "nhăn nheo | như | vỏ cây già | hai bàn tay bà", "như | vỏ cây già | hai bàn tay bà | nhăn nheo"],
+          "thua": [{ "c": "hòn bi ve", "vi": "Hòn bi thì nhẵn bóng. Nó với bàn tay nhăn không có chỗ nào giống nhau." }],
+          "goi_y": ["Thứ nào cũng nhăn nheo như bàn tay bà?"],
+          "giai": ["Vỏ cây già có nhiều nếp nhăn, giống bàn tay bà."],
+          "khac": [
+            { "de": "Ghép câu so sánh để **tả tiếng ve**. Thừa **một** mảnh.",
+              "manh": ["tiếng ve", "râm ran", "như", "một dàn nhạc"],
+              "cach": ["râm ran | tiếng ve | như | một dàn nhạc", "tiếng ve | như | một dàn nhạc | râm ran", "như | một dàn nhạc | tiếng ve | râm ran", "râm ran | như | một dàn nhạc | tiếng ve"],
+              "thua": [{ "c": "một cái ghế", "vi": "Cái ghế có kêu bao giờ đâu. Nó với tiếng ve không có chỗ nào giống nhau." }],
+              "goi_y": ["Thứ nào cũng phát ra nhiều tiếng cùng lúc như tiếng ve?"],
+              "giai": ["Dàn nhạc có nhiều tiếng cùng vang lên, giống tiếng ve."] }
+          ] },
+        { "id": "a6", "dang": "chon", "muc": 3, "de": "Hà tả: \"Lưng bà em còng như …….\"\nThứ nào vừa **có chỗ giống**, vừa **hợp tình cảm**?",
+          "dung": "dấu hỏi nhỏ",
+          "nhieu": [{ "c": "con tôm luộc", "vi": "Cong thì giống đấy, nhưng ví bà với con tôm luộc thì nghe như trêu bà." }, { "c": "cây cột đình", "vi": "Cột đình thẳng đuột, lưng bà thì còng. Không có chỗ giống rồi em." }],
+          "goi_y": ["Thứ nào cũng cong?", "Trong những thứ cong, thứ nào bà nghe mà không buồn?"],
+          "giai": ["Dấu hỏi cong ở trên, giống dáng bà.", "Nghe nhẹ nhàng, thương thương, không có ý trêu."],
+          "khac": [
+            { "de": "Nam tả: \"Bàn tay bố em ráp như …….\"\nThứ nào vừa **có chỗ giống**, vừa **hợp tình cảm**?",
+              "dung": "vỏ cây che mưa nắng",
+              "nhieu": [{ "c": "cái bàn chải cọ nhà tắm", "vi": "Ráp thì giống đấy, nhưng ví tay bố với bàn chải nhà tắm thì nghe như trêu bố." }, { "c": "tờ giấy mới", "vi": "Giấy mới thì nhẵn, tay bố thì ráp. Không có chỗ giống rồi em." }],
+              "goi_y": ["Thứ nào cũng ráp?", "Trong những thứ ráp, thứ nào bố nghe mà ấm lòng?"],
+              "giai": ["Vỏ cây ráp, giống tay bố.", "Vỏ cây còn che chở cho cây, giống bố che chở cho em."] }
+          ] },
+        { "id": "a7", "dang": "chon", "muc": 3, "de": "\"Đôi ta như lửa mới nhen\nNhư trăng mới mọc, như đèn mới khêu.\" (Ca dao)\nBa thứ đem ví có chung điều gì?",
+          "dung": "Đều vừa bắt đầu, sẽ còn sáng hơn",
+          "nhieu": [{ "c": "Đều dùng để thắp sáng trong nhà", "vi": "Trăng thì ai thắp được trong nhà. Em nhìn chữ được nhắc ba lần xem." }, { "c": "Đều sắp tắt", "vi": "\"Mới nhen\", \"mới mọc\", \"mới khêu\" cơ mà. Vừa bắt đầu thì sao đã tắt." }],
+          "goi_y": ["Chữ nào lặp lại ba lần?", "Lửa mới nhen, trăng mới mọc thì lát nữa sẽ thế nào?"],
+          "giai": ["Chữ \"mới\" lặp ba lần: cái gì cũng vừa bắt đầu.", "Tình cảm của hai người cũng vừa chớm, rồi sẽ sáng lên."],
+          "khac": [
+            { "de": "\"Công cha như núi ngất trời\nNghĩa mẹ như nước ở ngoài biển Đông.\" (Ca dao)\nHai thứ đem ví có chung điều gì?",
+              "dung": "Đều to lớn, không đo hết được",
+              "nhieu": [{ "c": "Đều ở rất xa nhà em", "vi": "Công cha nghĩa mẹ thì ở ngay bên em chứ. Em nghĩ xem ai đo được núi ngất trời, nước biển Đông?" }, { "c": "Đều có màu xanh", "vi": "Núi xanh, biển xanh thật, nhưng công cha thì có màu gì đâu em." }],
+              "goi_y": ["Núi \"ngất trời\" thì cao thế nào? Nước ngoài biển Đông có múc hết được không?"],
+              "giai": ["Núi cao ngất trời, nước biển mênh mông: không đo hết được.", "Công ơn cha mẹ cũng thế."] }
+          ] }
+      ]
+    },
+    {
+      "id": "b", "ten": "Nhân hoá: cho vật sống như người",
+      "giang": [
+        { "noi": "Sáu giờ sáng, cái đồng hồ báo thức gào lên. Nam quờ tay bịt miệng nó lại rồi ngủ tiếp. Khoan, đồng hồ có miệng à?", "bang": "Cái đồng hồ báo thức **gào lên**.", "dang": "chao" },
+        { "noi": "Đồng hồ biết gào thật không em?", "dang": "nghi", "doan": true, "chon": ["Không, tả cho vui thôi", "Có, nó kêu to mà"], "dap": ["Ừ, gào là việc của người. Cô mượn cho cái đồng hồ, thế là nó sống hẳn dậy.", "Kêu thì đúng là nó kêu. Nhưng gào, rồi có miệng, là chuyện của người. Cô mượn cho nó đấy."] },
+        { "xoa": true, "noi": "Lấy chữ vốn để nói về người đem dùng cho con vật, cây cối, đồ đạc. Đó là nhân hoá. Nhân là người, em nhớ không?", "bang": "**Nhân hoá**\nnhân: người\nlấy chữ của **người** dùng cho **vật**" },
+        { "xoa": true, "noi": "Có ba cách. Cách một, gọi vật như gọi người: bác gà trống, chị gió, ông mặt trời.", "bang": "**Cách 1:** gọi như người\n**bác** gà trống, **chị** gió, **ông** mặt trời" },
+        { "xoa": true, "noi": "Cách hai, cho vật làm việc, buồn vui như người. Hàng tre mà cũng biết thì thầm kể chuyện. Cách này hay gặp nhất.", "bang": "**Cách 2:** làm, nghĩ, buồn vui như người\nHàng tre **thì thầm kể chuyện**." },
+        { "xoa": true, "noi": "Cách ba, trò chuyện với vật như với người. Bác nông dân rủ trâu đi cày, nghe như rủ bạn.", "bang": "**Cách 3:** trò chuyện với vật\n\"Trâu **ơi** ta **bảo** trâu này\nTrâu ra ngoài ruộng trâu cày với ta.\"\n(Ca dao)" },
+        { "xoa": true, "noi": "Giờ cô gài bẫy nhé. Con chó sủa ầm lên. Có phải nhân hoá không em?", "bang": "Con chó **sủa** ầm lên.", "cho": 5, "dang": "nghi" },
+        { "xoa": true, "noi": "Không đâu. Sủa vốn là việc của chó. Phải là việc của riêng người mới tính. Chó mà cằn nhằn thì mới là nhân hoá.", "cot": ["Con chó **sủa**.\nviệc của chó", "Con chó **cằn nhằn**.\nviệc của người: nhân hoá"] },
+        { "xoa": true, "noi": "Cô làm mẫu nhé. Câu này khô quá: cái quạt cũ chạy rất to. Nó cũ, nó kêu rè rè, giống ai em nhỉ?", "bang": "Cái quạt cũ chạy rất to.", "cho": 5, "dang": "nghi" },
+        { "xoa": true, "noi": "Giống một ông cụ ho. Cô viết lại: ông quạt già ho khù khụ suốt đêm. Nghe vừa thương vừa buồn cười.", "bang": "~~Cái quạt cũ chạy rất to.~~\n**Ông** quạt già **ho khù khụ** suốt đêm." },
+        { "xoa": true, "noi": "Đến lượt em. Câu nào có nhân hoá?", "bang": "**Việc ấy là của riêng người, hay của vật?**", "chon": ["Mấy bông hoa nghiêng đầu chào nắng.", "Mấy bông hoa nở vàng bên rào.", "Mấy bông hoa rụng đầy sân."], "dung": 0, "khen": "Tinh mắt thật! Chào là việc của người, mấy bông hoa bỗng thành mấy em bé ngoan.", "khen_lai": "Chào thì chỉ người mới chào. Câu này đúng rồi em.", "sua": [null, "Nở là việc của hoa, hoa nào chẳng nở. Em tìm câu có việc của người nhé.", "Rụng thì hoa tàn nào cũng rụng. Có câu nào hoa làm việc mà chỉ người mới làm không em?"] },
+        { "xoa": true, "noi": "Nhân hoá để làm gì? Để vật gần lại với mình, và để gửi tình cảm vào đó. Quạt ho, là vì cô thương cái quạt.", "bang": "**Để làm gì?**\nvật thành gần gũi, như có hồn\ngửi tình cảm của mình vào" },
+        { "xoa": true, "noi": "Tối nay em nhìn quanh phòng, xem đồ nào giống người nhất. Cái ba lô há miệng, cái bút hay đi trốn, nhiều lắm đấy.", "bang": "**Nhìn quanh: đồ nào giống người nhất?**", "dang": "mung" }
+      ],
+      "ghi_nho": [
+        "**Nhân hoá** là lấy chữ của người dùng cho vật.",
+        "Ba cách: **gọi** như người, cho **làm việc, buồn vui** như người, **trò chuyện** với vật.",
+        "Bẫy: chó sủa, hoa nở là việc của chính nó, **không phải** nhân hoá."
+      ],
+      "cau": [
+        { "id": "b1", "dang": "ghep", "muc": 1, "de": "Nối mỗi vật với việc của người hợp với nó nhất.",
+          "cap": [["Cái ấm nước trên bếp", "réo gọi cả nhà xuống uống trà"], ["Cái bút bi", "trốn biệt mỗi khi em cần viết"], ["Ông mặt trời", "thức dậy sau rặng tre"], ["Cơn gió", "lật trộm trang vở của em"]],
+          "goi_y": ["Vật ấy thường làm gì? Việc của người nào giống thế?"],
+          "giai": ["Ấm sôi thì reo, bút thì hay lạc.", "Mặt trời mọc như thức dậy, gió thổi tung trang vở như lật trộm."],
+          "khac": [
+            { "cap": [["Hàng cây ven đường", "đứng gác suốt đêm ngày"], ["Cái bụng đói", "biểu tình ầm ĩ giữa giờ học"], ["Con dế", "ôm đàn hát dưới cỏ"], ["Đôi dép cũ", "há miệng đòi đi sửa"]],
+              "goi_y": ["Vật ấy thường làm gì? Việc của người nào giống thế?"],
+              "giai": ["Cây đứng thẳng hàng như đứng gác. Bụng đói kêu như biểu tình.", "Dế kêu như hát. Dép há mõm như há miệng đòi."] }
+          ] },
+        { "id": "b2", "dang": "chon", "muc": 1, "de": "Câu nào có **nhân hoá**?",
+          "dung": "Chiếc lá thì thầm với gió.",
+          "nhieu": [{ "c": "Chiếc lá rơi xuống sân.", "vi": "Rơi thì lá nào chẳng rơi. Đó không phải việc của riêng người." }, { "c": "Chiếc lá xanh như ngọc.", "vi": "Lá đặt cạnh ngọc, có chữ \"như\". Đây là so sánh." }],
+          "goi_y": ["Việc nào chỉ người mới làm?"],
+          "giai": ["\"Thì thầm\" là việc của người, dùng cho chiếc lá."],
+          "khac": [
+            { "dung": "Cái trống trường nằm buồn suốt mùa hè.",
+              "nhieu": [{ "c": "Cái trống trường đặt ở cuối sân.", "vi": "Trống đặt ở đâu thì nói thế thôi. Đó không phải việc của riêng người." }, { "c": "Cái trống trường to như cái chum.", "vi": "Trống đặt cạnh chum, có chữ \"như\". Đây là so sánh." }],
+              "goi_y": ["Việc nào chỉ người mới làm?"],
+              "giai": ["\"Buồn\" là tình cảm của người, dùng cho cái trống."] },
+            { "dung": "Những đám mây rủ nhau đi chơi.",
+              "nhieu": [{ "c": "Những đám mây trôi rất nhanh.", "vi": "Trôi thì mây nào chẳng trôi. Đó không phải việc của riêng người." }, { "c": "Những đám mây trắng như bông.", "vi": "Mây đặt cạnh bông, có chữ \"như\". Đây là so sánh." }],
+              "goi_y": ["Việc nào chỉ người mới làm?"],
+              "giai": ["\"Rủ nhau đi chơi\" là việc của người, dùng cho đám mây."] }
+          ] },
+        { "id": "b3", "dang": "chon", "muc": 2, "de": "Câu nào nhân hoá bằng cách **trò chuyện với vật**?",
+          "dung": "Thuyền ơi, mai lại ra khơi với bác nhé!",
+          "nhieu": [{ "c": "Con thuyền nằm nghỉ trên bãi cát.", "vi": "Đây là cho thuyền làm việc như người: \"nằm nghỉ\"." }, { "c": "Anh thuyền thúng tròn xoe.", "vi": "Đây là gọi thuyền như gọi người: \"anh\"." }],
+          "goi_y": ["Câu nào có người đang nói với vật?"],
+          "giai": ["\"Thuyền ơi\", \"nhé\": đang nói chuyện với thuyền như với bạn."],
+          "khac": [
+            { "de": "Câu nào nhân hoá bằng cách **gọi vật như gọi người**?",
+              "dung": "Cô chổi rơm đứng sau cánh cửa.",
+              "nhieu": [{ "c": "Núi ơi, sao núi cao thế!", "vi": "Đây là trò chuyện với núi." }, { "c": "Cánh cửa rên rỉ mỗi lần mở.", "vi": "Đây là cho cửa làm việc như người: \"rên rỉ\"." }],
+              "goi_y": ["Câu nào có chữ như cô, bác, anh, chị đứng trước tên vật?"],
+              "giai": ["\"Cô\" là chữ gọi người, đem gọi cái chổi."] },
+            { "de": "Câu nào nhân hoá bằng cách cho vật **làm việc, buồn vui như người**?",
+              "dung": "Dòng sông lặng lẽ ôm lấy xóm nhỏ.",
+              "nhieu": [{ "c": "Sông ơi, cho em tắm với nhé!", "vi": "Đây là trò chuyện với sông." }, { "c": "Bác cần cẩu cao nhất công trường.", "vi": "Đây là gọi cần cẩu như gọi người: \"bác\"." }],
+              "goi_y": ["Câu nào có một việc của người mà vật đang làm?"],
+              "giai": ["\"Ôm\" là việc của người, dùng cho dòng sông."] }
+          ] },
+        { "id": "b4", "dang": "tim-loi", "muc": 2, "khong_kiem": true, "de": "Hà ghi xem chữ in đậm có phải nhân hoá không. Dòng nào **sai**?",
+          "dong": ["\"Cây bàng **khoác áo** mới.\": phải", "\"Con bò **gặm** cỏ.\": phải", "\"Chiếc xe già **càu nhàu** lên dốc.\": phải", "\"Con gà **mổ** thóc.\": không phải"],
+          "sai": 1,
+          "sua": "\"Con bò **gặm** cỏ.\": **không phải**",
+          "vi": ["Đúng: khoác áo là việc của người.", null, "Đúng: càu nhàu là việc của người.", "Đúng: mổ thóc là việc của gà."],
+          "goi_y": ["Với từng dòng, hỏi: việc ấy vốn là của ai?"],
+          "giai": ["Gặm cỏ vốn là việc của bò.", "Vật làm đúng việc của nó thì không phải nhân hoá."],
+          "khac": [
+            { "de": "Nam ghi xem chữ in đậm có phải nhân hoá không. Dòng nào **sai**?",
+              "dong": ["\"Ngọn nến **khóc** suốt đêm.\": phải", "\"Con mèo **cào** cửa.\": không phải", "\"Bầu trời **cau mặt**.\": phải", "\"Đồng hồ **thúc giục** em.\": không phải"],
+              "sai": 3,
+              "sua": "\"Đồng hồ **thúc giục** em.\": **phải**",
+              "vi": ["Đúng: khóc là việc của người.", "Đúng: cào là việc của mèo.", "Đúng: cau mặt là việc của người.", null],
+              "goi_y": ["Với từng dòng, hỏi: việc ấy vốn là của ai?"],
+              "giai": ["Thúc giục là việc của người: \"Nhanh lên, nhanh lên!\"", "Dùng cho đồng hồ thì là nhân hoá."] }
+          ] },
+        { "id": "b5", "dang": "ghep-cau", "muc": 2, "de": "Ghép câu có **nhân hoá**. Thừa **một** mảnh.",
+          "manh": ["ngọn gió", "nhón chân", "đi qua", "vườn nhà em"],
+          "cach": ["nhón chân | ngọn gió | đi qua | vườn nhà em", "đi qua | vườn nhà em | ngọn gió | nhón chân"],
+          "thua": [{ "c": "mạnh cấp sáu", "vi": "Đây là lời bản tin thời tiết. Gió mạnh thế thì nhón chân sao nổi em." }],
+          "goi_y": ["Mảnh nào là việc của người?"],
+          "giai": ["\"Nhón chân\" là việc của người đi rón rén.", "Dùng cho gió, ta thấy gió rất nhẹ."],
+          "khac": [
+            { "manh": ["cái ba lô", "há miệng", "chờ em", "bỏ sách vào"],
+              "cach": ["há miệng | cái ba lô | chờ em | bỏ sách vào"],
+              "thua": [{ "c": "đóng kín mít", "vi": "Đóng kín mít thì há miệng sao được, em bỏ sách vào đằng nào?" }],
+              "goi_y": ["Mảnh nào là việc của người?"],
+              "giai": ["\"Há miệng\", \"chờ\" là việc của người.", "Dùng cho ba lô, ta thấy nó như một người bạn nhỏ."] }
+          ] },
+        { "id": "b6", "dang": "chon", "muc": 3, "de": "\"**Khăn thương nhớ ai**\nKhăn rơi xuống đất?\" (Ca dao)\nHỏi chiếc khăn, mà thật ra là nói về ai?",
+          "dung": "Cô gái đang nhớ người yêu, đứng ngồi không yên",
+          "nhieu": [{ "c": "Chiếc khăn bị ai đó đánh rơi", "vi": "Khăn thì biết thương nhớ ai đâu em. Ai là người cầm chiếc khăn ấy?" }, { "c": "Người bán khăn ngoài chợ", "vi": "Người bán khăn thì hỏi \"ai mua\" chứ. Ở đây là \"thương nhớ ai\" cơ mà." }],
+          "goi_y": ["Khăn có biết thương nhớ không?", "Vậy nỗi nhớ ấy là của người cầm khăn. Người ấy đang thế nào mà đánh rơi khăn?"],
+          "giai": ["Cô gái ngại nói thẳng, nên mượn chiếc khăn mà hỏi.", "Khăn rơi, vì người cầm khăn đang mải nhớ."],
+          "khac": [
+            { "de": "\"**Núi cao chi lắm núi ơi**\nNúi che mặt trời chẳng thấy người thương!\" (Ca dao)\nTrách ngọn núi, mà thật ra là nói điều gì?",
+              "dung": "Người nói đang rất nhớ người thương ở xa",
+              "nhieu": [{ "c": "Ngọn núi ấy che hết nắng của ruộng lúa", "vi": "Hai câu không nói gì tới ruộng. Em nhìn mấy chữ cuối xem, người ấy tiếc không thấy ai?" }, { "c": "Người nói sợ leo núi", "vi": "Người ấy có định leo đâu. Người ấy trách núi che mất điều gì?" }],
+              "goi_y": ["Núi có lỗi gì đâu. Người ấy trách vì không thấy ai?"],
+              "giai": ["Nhớ mà không thấy được nhau, nên trách cả ngọn núi.", "Trò chuyện với núi như với người, nỗi nhớ mới bật ra được."] }
+          ] },
+        { "id": "b7", "dang": "chon", "muc": 3, "de": "Cây bàng già ở sân trường sắp bị chặt. Hà muốn người đọc **thấy thương**. Câu nào hợp nhất?",
+          "dung": "Cây bàng già lặng lẽ chào từng đứa một.",
+          "nhieu": [{ "c": "Cây bàng già nhảy múa tưng bừng trong gió.", "vi": "Có nhân hoá đấy, nhưng vui thế thì ai thương. Hà đang buồn cơ mà." }, { "c": "Cây bàng già cao bảy mét, lá rất to.", "vi": "Đúng sự thật, nhưng đọc lên chưa thấy thương. Câu này cũng chưa có nhân hoá." }],
+          "goi_y": ["Câu nào có nhân hoá?", "Trong những câu ấy, câu nào nghe buồn?"],
+          "giai": ["\"Lặng lẽ chào\" là việc của người lúc chia tay.", "Nhân hoá phải hợp với tình cảm em muốn gửi vào."],
+          "khac": [
+            { "de": "Nam tả giờ ra chơi, muốn người đọc **thấy vui nhộn**. Câu nào hợp nhất?",
+              "dung": "Trống vừa hô một tiếng, cả sân trường bật dậy.",
+              "nhieu": [{ "c": "Tiếng trống thở dài, sân trường ủ rũ.", "vi": "Có nhân hoá đấy, nhưng ủ rũ thì đâu phải giờ ra chơi." }, { "c": "Trống đánh ba hồi, học sinh ra sân.", "vi": "Đúng sự thật, nhưng đọc lên chưa thấy vui. Câu này cũng chưa có nhân hoá." }],
+              "goi_y": ["Câu nào có nhân hoá?", "Trong những câu ấy, câu nào nghe vui?"],
+              "giai": ["Trống \"hô\", sân trường \"bật dậy\": cả hai đều như người.", "Đọc lên nghe rộn ràng, đúng giờ ra chơi."] }
+          ] }
+      ]
+    },
+    {
+      "id": "c", "ten": "Ba câu nêu tác dụng",
+      "giang": [
+        { "noi": "Đề hỏi: nêu tác dụng của phép so sánh. Cả lớp Nam cùng viết một câu y như nhau. Cô chấm bài xong, thở dài.", "bang": "\"Phép so sánh giúp câu văn **sinh động, hấp dẫn**.\"", "dang": "chao" },
+        { "noi": "Theo em, câu ấy bị ít điểm vì sao?", "dang": "nghi", "doan": true, "chon": ["Nó chẳng nói gì về bài này", "Nó viết ngắn quá"], "dap": ["Trúng phóc. Câu ấy dán vào bài nào cũng vừa, thành ra chẳng nói gì về bài này.", "Ngắn không phải lỗi đâu. Em thử đem câu ấy dán sang bài thơ khác xem, vẫn vừa khít. Đấy mới là lỗi."] },
+        { "xoa": true, "noi": "Cô cho em cái khung ba câu. Câu một gọi Tên. Câu hai nói vì sao tác giả Chọn. Câu ba nói em Thấy gì.", "bang": "**Tên:** phép gì, ở chữ nào?\n**Chọn:** giống nhau ở chỗ nào?\n**Thấy:** em hình dung ra gì?" },
+        { "xoa": true, "noi": "Cô làm với câu thơ này nhé. Em đọc chậm, thử nghĩ ba ý trước cô xem.", "bang": "\"Tiếng suối trong **như** tiếng hát xa.\"\n(Hồ Chí Minh, Cảnh khuya)", "cho": 7, "dang": "nghi" },
+        { "xoa": true, "noi": "Câu Tên. Cô gọi tên phép, rồi chép đúng chữ trong bài, để trong ngoặc kép.", "hinh": { "loai": "vo", "nhan": ["Tên"], "dong": ["Câu thơ so sánh \"tiếng suối\" với \"tiếng hát xa\"."] } },
+        { "xoa": true, "noi": "Câu Chọn. Cô hỏi: tiếng suối với tiếng hát giống nhau ở đâu? Đều trong, đều vọng lại từ xa.", "hinh": { "loai": "vo", "nhan": ["Tên", "Chọn"], "dong": ["Câu thơ so sánh \"tiếng suối\" với \"tiếng hát xa\".", "Hai tiếng ấy đều trong trẻo, vọng lại từ xa."] } },
+        { "xoa": true, "noi": "Câu Thấy. Cô viết thế này, em xem đã được chưa?", "hinh": { "loai": "vo", "nhan": ["Tên", "Chọn", "Thấy"], "dong": ["Câu thơ so sánh \"tiếng suối\" với \"tiếng hát xa\".", "Hai tiếng ấy đều trong trẻo, vọng lại từ xa.", "Câu thơ rất hay và hấp dẫn."], "sang": [2] }, "cho": 5, "dang": "nghi" },
+        { "xoa": true, "noi": "Chưa được. Lại là câu dán vào đâu cũng vừa. Cô nhắm mắt, nghe thử tiếng suối, rồi viết đúng điều cô thấy.", "hinh": { "loai": "vo", "nhan": ["Tên", "Chọn", "Thấy"], "dong": ["Câu thơ so sánh \"tiếng suối\" với \"tiếng hát xa\".", "Hai tiếng ấy đều trong trẻo, vọng lại từ xa.", "~~Câu thơ rất hay và hấp dẫn.~~ Em thấy rừng đêm vắng mà ấm, như có người ở gần đâu đây."], "sang": [2] } },
+        { "xoa": true, "noi": "Gặp nhân hoá cũng dùng khung ấy. Chỉ khác câu Chọn: nói xem vật ấy giống người ở điểm nào.", "bang": "\"Ông quạt già **ho khù khụ**.\"\n**Chọn:** quạt cũ kêu rè rè, giống người già ho" },
+        { "xoa": true, "noi": "Mẹo kiểm tra đây. Em đọc câu Thấy lên, rồi thử dán sang bài khác. Vẫn vừa khít thì phải viết lại.", "bang": "**Dán sang bài khác có vừa không?**\nVừa khít: viết lại\nKhông vừa: được rồi" },
+        { "xoa": true, "noi": "Đến lượt em. Tóc bà trắng như cước. Câu Thấy nào chỉ dán được vào đúng câu này?", "bang": "\"Tóc bà trắng **như cước**.\"", "chon": ["Câu văn rất sinh động, gợi hình.", "Em thấy bà đã già, mái tóc sáng lên trong nắng.", "Em rất thích câu văn này."], "dung": 1, "khen": "Có bà, có mái tóc sáng, nên chẳng dán đi đâu được. Câu Thấy như thế là đắt!", "khen_lai": "Đổi sang câu này là phải. Đọc lên thấy cả bà lẫn mái tóc.", "sua": ["Câu này dán vào bài tả con mèo cũng vừa em ạ. Em tìm câu có bà, có mái tóc xem.", null, "Thích thì tốt rồi, mà thích vì thấy gì mới là điều cô chờ. Em chọn câu có hình ảnh nhé."] },
+        { "xoa": true, "noi": "Ba câu, mỗi câu một việc. Không cần chữ to tát, chỉ cần nói đúng về bài này. Giờ em tự tay làm một bài nhé.", "bang": "**Tên – Chọn – Thấy**", "dang": "mung" }
+      ],
+      "ghi_nho": [
+        "Nêu tác dụng bằng ba câu: **Tên** (phép gì, chữ nào), **Chọn** (giống ở chỗ nào), **Thấy** (em hình dung ra gì).",
+        "Chép đúng chữ của bài, đặt trong **ngoặc kép**.",
+        "Câu nào **dán sang bài khác vẫn vừa** thì phải viết lại."
+      ],
+      "cau": [
+        { "id": "c1", "dang": "sap-xep", "muc": 1, "de": "Xếp các việc khi trả lời câu hỏi nêu tác dụng.",
+          "buoc": ["Đọc kĩ, tìm chữ có so sánh hay nhân hoá.", "**Tên:** gọi tên phép, chép chữ ấy ra.", "**Chọn:** nói hai bên giống nhau ở chỗ nào.", "**Thấy:** nói em hình dung ra gì."],
+          "goi_y": ["Phải tìm ra chữ trước rồi mới gọi tên được."],
+          "giai": ["Tìm chữ, rồi viết ba câu theo thứ tự Tên, Chọn, Thấy."],
+          "khac": [
+            { "de": "Xếp thành bài trả lời cho câu \"Tóc bà trắng như cước\".",
+              "buoc": ["Câu văn so sánh \"tóc bà\" với \"cước\".", "Hai thứ ấy đều trắng và bóng.", "Đọc lên, em thấy mái tóc bà sáng trong nắng."],
+              "goi_y": ["Theo thứ tự Tên, Chọn, Thấy. Câu nào nói \"hai thứ ấy\" thì phải đứng sau câu kể ra hai thứ."],
+              "giai": ["Câu đầu là Tên, câu hai là Chọn, câu cuối là Thấy."] }
+          ] },
+        { "id": "c2", "dang": "chon", "muc": 1, "de": "\"Dòng sông hát ru đôi bờ.\"\nCâu nào là câu **Tên** đủ ý?",
+          "dung": "Câu văn nhân hoá dòng sông ở chữ \"hát ru\".",
+          "nhieu": [{ "c": "Câu văn dùng một biện pháp nghệ thuật.", "vi": "Biện pháp gì, ở chữ nào? Câu này chưa gọi tên ra." }, { "c": "Em thấy dòng sông hiền và êm.", "vi": "Đây là câu Thấy, để dành viết sau cùng." }],
+          "goi_y": ["Câu Tên trả lời: phép gì, ở chữ nào?"],
+          "giai": ["Có tên phép là nhân hoá, có chữ chép ra là \"hát ru\"."],
+          "khac": [
+            { "de": "\"Trăng rằm tròn như cái đĩa.\"\nCâu nào là câu **Tên** đủ ý?",
+              "dung": "Câu văn so sánh \"trăng rằm\" với \"cái đĩa\".",
+              "nhieu": [{ "c": "Câu văn dùng từ ngữ rất chọn lọc.", "vi": "Phép gì, ở chữ nào? Câu này chưa gọi tên ra." }, { "c": "Em thấy trăng sáng và đầy đặn.", "vi": "Đây là câu Thấy, để dành viết sau cùng." }],
+              "goi_y": ["Câu Tên trả lời: phép gì, ở chữ nào?"],
+              "giai": ["Có tên phép là so sánh, có đủ hai bên chép ra."] }
+          ] },
+        { "id": "c3", "dang": "chon", "muc": 2, "de": "\"Ánh trăng trải xuống sân như tấm lụa.\"\nCâu **Chọn** nào nói đúng chỗ giống?",
+          "dung": "Ánh trăng với tấm lụa đều mềm mại, óng ánh.",
+          "nhieu": [{ "c": "Ánh trăng với tấm lụa đều dùng để may áo.", "vi": "Lụa thì may áo được, trăng thì chịu. Chỗ giống phải có ở cả hai bên." }, { "c": "Ánh trăng rất đẹp, tấm lụa cũng rất đẹp.", "vi": "\"Rất đẹp\" thì thứ gì cũng nói được. Em tìm câu nói rõ đẹp thế nào." }],
+          "goi_y": ["Chỗ giống phải có ở cả trăng lẫn lụa, và phải nói rõ."],
+          "giai": ["Trải xuống sân, mềm mại, óng ánh: trăng cũng thế, lụa cũng thế."],
+          "khac": [
+            { "de": "\"Tiếng trống trường dồn dập như nhịp tim em.\"\nCâu **Chọn** nào nói đúng chỗ giống?",
+              "dung": "Hai thứ ấy đều đập từng nhịp, mỗi lúc một nhanh.",
+              "nhieu": [{ "c": "Hai thứ ấy đều do bác bảo vệ đánh.", "vi": "Tim em mà bác bảo vệ đánh được thì nguy to. Chỗ giống phải có ở cả hai bên." }, { "c": "Hai thứ ấy đều rất hay.", "vi": "\"Rất hay\" thì thứ gì cũng nói được. Em tìm câu nói rõ giống thế nào." }],
+              "goi_y": ["Chỗ giống phải có ở cả tiếng trống lẫn nhịp tim, và phải nói rõ."],
+              "giai": ["Trống dồn dập, tim cũng dồn dập, từng nhịp một."] }
+          ] },
+        { "id": "c4", "dang": "tim-loi", "muc": 2, "khong_kiem": true, "de": "Nam viết về câu \"Ông quạt già ho khù khụ suốt đêm\". Câu nào **dán vào bài nào cũng vừa**?",
+          "dong": ["Câu văn nhân hoá cái quạt ở chữ \"ông\", chữ \"ho khù khụ\".", "Quạt cũ kêu rè rè, giống người già ho.", "Câu văn rất sinh động, hấp dẫn người đọc.", "Em thấy thương cái quạt đã yếu mà vẫn cố chạy."],
+          "sai": 2,
+          "sua": "Câu văn làm cái quạt **như một ông cụ trong nhà**.",
+          "vi": ["Câu này có chữ chép ra từ bài, chỉ dùng cho câu này thôi.", "Câu này nói rõ chỗ giống, chỉ dùng cho cái quạt thôi.", null, "Câu này nói đúng về cái quạt già."],
+          "goi_y": ["Che chữ \"quạt\" đi. Câu nào vẫn dùng được cho bài khác?"],
+          "giai": ["\"Sinh động, hấp dẫn\" thì dán vào đâu cũng vừa.", "Viết rõ cái quạt trở nên thế nào thì mới là của bài này."],
+          "khac": [
+            { "de": "Hà viết về câu \"Bàn tay bố ráp như vỏ cây\". Câu nào **dán vào bài nào cũng vừa**?",
+              "dong": ["Tác giả dùng phép so sánh rất đặc sắc.", "Bàn tay với vỏ cây đều sần sùi, thô ráp.", "Em thấy bố đã làm việc nặng bao nhiêu năm.", "Em muốn nắm bàn tay ấy lâu hơn một chút."],
+              "sai": 0,
+              "sua": "Câu văn so sánh **\"bàn tay bố\" với \"vỏ cây\"**.",
+              "vi": [null, "Câu này nói rõ chỗ giống, chỉ dùng cho câu này thôi.", "Câu này nói đúng về bố trong câu văn.", "Câu này nói đúng về bàn tay bố."],
+              "goi_y": ["Che chữ \"bàn tay\", chữ \"bố\" đi. Câu nào vẫn dùng được cho bài khác?"],
+              "giai": ["\"Phép so sánh rất đặc sắc\" thì câu so sánh nào cũng dán được.", "Phải chép ra so sánh cái gì với cái gì."] }
+          ] },
+        { "id": "c5", "dang": "ghep-cau", "muc": 2, "de": "\"Hàng tre thì thầm kể chuyện.\"\nGhép câu **Thấy**. Thừa **một** mảnh.",
+          "manh": ["em nghe như", "có ai đang", "nói rất khẽ", "sau nhà"],
+          "cach": ["em nghe như | sau nhà | có ai đang | nói rất khẽ", "sau nhà | em nghe như | có ai đang | nói rất khẽ"],
+          "thua": [{ "c": "vô cùng đặc sắc", "vi": "\"Vô cùng đặc sắc\" là khen suông. Em tìm mảnh cho biết mình nghe thấy gì." }],
+          "goi_y": ["Nhắm mắt lại: gió thổi qua tre nghe thế nào?"],
+          "giai": ["\"Nói rất khẽ\" là điều nghe được, đúng với chữ \"thì thầm\"."],
+          "khac": [
+            { "de": "\"Cái ba lô há miệng chờ em.\"\nGhép câu **Thấy**. Thừa **một** mảnh.",
+              "manh": ["em thấy", "cái ba lô", "như đứa em nhỏ", "đang đòi ăn"],
+              "cach": ["cái ba lô | em thấy | như đứa em nhỏ | đang đòi ăn", "em thấy | cái ba lô | đang đòi ăn | như đứa em nhỏ", "cái ba lô | em thấy | đang đòi ăn | như đứa em nhỏ"],
+              "thua": [{ "c": "rất giàu hình ảnh", "vi": "\"Rất giàu hình ảnh\" là khen suông. Em tìm mảnh cho biết cái ba lô trông thế nào." }],
+              "goi_y": ["Nhắm mắt lại: ba lô mở ra trông giống ai?"],
+              "giai": ["\"Như đứa em nhỏ đang đòi ăn\" là điều nhìn thấy được, đúng với chữ \"há miệng\"."] }
+          ] },
+        { "id": "c6", "dang": "chon", "muc": 3, "de": "\"Cày đồng đang buổi ban trưa\n**Mồ hôi thánh thót như mưa** ruộng cày.\" (Ca dao)\nBài nào **đủ cả ba câu** Tên, Chọn, Thấy?",
+          "dung": "So sánh \"mồ hôi\" với \"mưa\". Cả hai đều rơi nhiều, không dứt. Em thấy người đi cày mệt nhoài giữa nắng.",
+          "nhieu": [{ "c": "So sánh \"mồ hôi\" với \"mưa\". Phép so sánh làm câu ca dao rất sinh động. Em thấy câu này rất hay.", "vi": "Có câu Tên rồi. Nhưng giống nhau ở chỗ nào, em thấy gì, thì chưa nói." }, { "c": "Trời trưa nắng gắt. Em thấy người đi cày rất mệt. Em thương bác nông dân vô cùng.", "vi": "Câu Thấy thì có rồi. Nhưng phép gì, ở chữ nào, giống ở đâu, thì chưa nói." }],
+          "goi_y": ["Đánh dấu từng câu: câu nào là Tên, câu nào là Chọn, câu nào là Thấy?"],
+          "giai": ["Câu một gọi tên phép. Câu hai nói chỗ giống.", "Câu ba nói điều hiện ra trong đầu."],
+          "khac": [
+            { "de": "\"**Trâu ơi ta bảo trâu này**\nTrâu ra ngoài ruộng trâu cày với ta.\" (Ca dao)\nBài nào **đủ cả ba câu** Tên, Chọn, Thấy?",
+              "dung": "Nhân hoá con trâu ở lời gọi \"trâu ơi\". Bác nói với trâu như nói với bạn. Em thấy người với trâu thân nhau lắm.",
+              "nhieu": [{ "c": "Nhân hoá con trâu ở lời gọi \"trâu ơi\". Phép ấy rất đặc sắc. Câu ca dao vì thế rất hấp dẫn.", "vi": "Có câu Tên rồi. Nhưng trâu giống người ở đâu, em thấy gì, thì chưa nói." }, { "c": "Con trâu rất khoẻ. Em thấy bác nông dân rất chăm. Em thích câu ca dao này.", "vi": "Phép gì, ở chữ nào, bài này chưa nói tới." }],
+              "goi_y": ["Đánh dấu từng câu: câu nào là Tên, câu nào là Chọn, câu nào là Thấy?"],
+              "giai": ["Câu một gọi tên phép. Câu hai nói trâu được coi như bạn.", "Câu ba nói điều hiện ra trong đầu."] }
+          ] },
+        { "id": "c7", "dang": "chon", "muc": 3, "de": "\"**Nghĩa mẹ** như **nước trong nguồn** chảy ra.\" (Ca dao)\nCâu **Thấy** nào chỉ dùng được cho đúng câu này?",
+          "dung": "Em thấy tình thương của mẹ cứ chảy mãi, lúc nào quay về cũng có.",
+          "nhieu": [{ "c": "Em thấy câu ca dao vô cùng ý nghĩa và sâu sắc.", "vi": "Câu ca dao nào chẳng khen thế được. Em thử dán sang câu khác xem, vẫn vừa." }, { "c": "Em thấy tác giả dùng từ rất gợi hình, gợi cảm.", "vi": "Bài nào cũng dán được câu này. Em tìm câu có mẹ, có dòng nước." }],
+          "goi_y": ["Thử dán từng câu sang bài tả con mèo. Câu nào không vừa?"],
+          "giai": ["\"Chảy mãi\" lấy từ dòng nước nguồn, \"tình thương của mẹ\" lấy từ nghĩa mẹ.", "Đem sang bài khác thì không hợp, thế là đúng."],
+          "khac": [
+            { "de": "\"**Trẻ em** như **búp trên cành**.\" (Hồ Chí Minh, Trẻ con)\nCâu **Thấy** nào chỉ dùng được cho đúng câu này?",
+              "dung": "Em thấy bọn trẻ non nớt, phải nâng niu như giữ chồi cây.",
+              "nhieu": [{ "c": "Em thấy câu thơ rất hay, rất giàu ý nghĩa.", "vi": "Câu thơ nào chẳng khen thế được. Em thử dán sang câu khác xem, vẫn vừa." }, { "c": "Em thấy phép so sánh làm câu thơ thêm sinh động.", "vi": "Câu nào có so sánh cũng dán được. Em tìm câu có trẻ nhỏ, có chồi cây." }],
+              "goi_y": ["Thử dán từng câu sang bài tả con mèo. Câu nào không vừa?"],
+              "giai": ["\"Bọn trẻ\" lấy từ trẻ em, \"chồi cây\" lấy từ búp trên cành.", "Đem sang bài khác thì không hợp, thế là đúng."] }
+          ] }
+      ],
+      "viet": {
+        "ghep": "Em ghép các mảnh thành câu **Thấy**. Có **một** mảnh thừa đấy.",
+        "hoi": ["Em chọn chỗ nào để viết?", "Đọc tới đó, trong đầu em hiện ra điều gì?", "Em thấy điều khác"],
+        "khung": [
+          { "ten": "Tên", "viec": "Phép gì, ở chữ nào? Chép đúng chữ ấy, đặt trong ngoặc kép.", "dau": "Câu ca dao …" },
+          { "ten": "Chọn", "viec": "Hai bên giống nhau ở chỗ nào?" },
+          { "ten": "Thấy", "viec": "Đọc lên, em thấy gì, nghe gì, nghĩ tới ai?", "dau": "Em thấy …" }
+        ],
+        "goi_y": [
+          "Câu Tên thì hỏi: đây là so sánh hay nhân hoá? Nhìn vào chữ nào mà biết?",
+          "Bí câu Chọn thì nói nghĩa của từng bên ra, rồi tìm điểm chung.",
+          "Bí câu Thấy thì chép câu vừa ghép, đổi vài chữ cho đúng ý em."
+        ],
+        "soat": [
+          "Có gọi tên phép: so sánh hay nhân hoá.",
+          "Có chữ chép từ bài, đúng từng chữ, trong ngoặc kép.",
+          "Có nói giống nhau ở chỗ nào.",
+          "Không có câu nào kiểu \"sinh động, hấp dẫn\".",
+          "Đầu câu viết hoa, cuối câu có dấu chấm."
+        ],
+        "hai_bai": { "hoi": "Hai bạn cùng viết về câu \"Tóc bà trắng như cước\". Bài của em giống bài nào hơn?", "chung": ["Câu văn dùng phép so sánh.", "Phép ấy rất đặc sắc.", "Câu văn rất sinh động, hấp dẫn."], "that": ["Câu văn so sánh \"tóc bà\" với \"cước\".", "Hai thứ ấy đều trắng và bóng.", "Em thấy bà ngồi bên cửa, mái tóc sáng lên trong nắng."], "khen": "Thế thì chắc tay rồi! Người đọc nhìn thấy đúng điều em thấy.", "nhac": "Không sao, em gạch chữ \"sinh động, hấp dẫn\", rồi viết điều mình nhìn thấy trong đầu. Viết thêm vào vở xong thì mình chụp." },
+        "uu_tien": [2, 1, 0],
+        "muc": [
+          { "ten": "Gọi đúng tên", "dat": "nói đúng so sánh hay nhân hoá, có chép chữ của bài trong ngoặc kép.", "chua": "không gọi tên phép, gọi nhầm, hoặc không chép chữ nào ra.", "khen": "Con gọi tên phép rất đúng, lại chép đúng chữ của bài.", "sua": "Con ghi rõ đó là phép gì, ở chữ nào trong bài nhé.", "sua_ngan": "ghi rõ phép gì, chép đúng chữ ấy trong ngoặc kép" },
+          { "ten": "Nói chỗ giống", "dat": "nói rõ hai bên giống nhau ở điểm nào, hoặc vật ấy được coi như người thế nào.", "chua": "chỉ viết \"phép ấy rất đặc sắc\", không nói giống ở đâu.", "khen": "Con tìm ra chỗ giống nhau rất tinh.", "sua": "Con nói thêm hai bên giống nhau ở chỗ nào nhé.", "sua_ngan": "viết thêm hai bên giống nhau ở chỗ nào" },
+          { "ten": "Nói mình thấy gì", "dat": "có một hình ảnh, một âm thanh hoặc một người cụ thể hiện ra khi đọc.", "chua": "chỉ viết \"sinh động, hấp dẫn, rất hay\".", "khen": "Bố mẹ đọc câu cuối của con mà như nhìn thấy trước mắt.", "sua": "Con đổi chữ \"sinh động, hấp dẫn\" thành điều con thấy trong đầu nhé.", "sua_ngan": "đổi \"sinh động, hấp dẫn\" thành điều em thấy trong đầu" }
+        ],
+        "de": [
+          { "hoi": "Nêu tác dụng của một phép so sánh trong bài ca dao này.", "doc": "Công cha như núi ngất trời\nNghĩa mẹ như nước ở ngoài biển Đông\nNúi cao biển rộng mênh mông\nCù lao chín chữ ghi lòng con ơi!\n(Ca dao. Cù lao chín chữ: công cha mẹ sinh ra, nuôi dạy)",
+            "phe": [
+              { "ten": "Công cha như núi",
+                "mau": ["Câu ca dao so sánh \"công cha\" với \"núi ngất trời\".", "Cả hai đều lớn lao, vững chãi, che chở được cho người khác.", "Em thấy mình bé xíu bên bố, mà đứng cạnh bố thì chẳng sợ gì."],
+                "li": [
+                  { "c": "Bố che chở cho cả nhà", "manh": ["em thấy", "bố như ngọn núi", "chắn gió cho cả nhà"], "thua": [{ "c": "rất là sinh động", "vi": "\"Rất là sinh động\" là khen suông. Em tìm mảnh cho thấy bố giống núi thế nào." }] },
+                  { "c": "Em nhỏ bé bên bố", "manh": ["khi đứng cạnh bố", "em thấy mình", "bé như hòn sỏi"], "cach": ["em thấy mình | bé như hòn sỏi | khi đứng cạnh bố", "em thấy mình | khi đứng cạnh bố | bé như hòn sỏi"], "thua": [{ "c": "vô cùng đặc sắc", "vi": "\"Vô cùng đặc sắc\" là khen suông. Em tìm mảnh cho thấy mình thế nào khi ở bên bố." }] }
+                ] },
+              { "ten": "Nghĩa mẹ như nước biển",
+                "mau": ["Câu ca dao so sánh \"nghĩa mẹ\" với \"nước ở ngoài biển Đông\".", "Cả hai đều mênh mông, không bao giờ vơi cạn.", "Em thấy tình thương của mẹ ở khắp quanh mình, lúc nào cũng đầy."],
+                "li": [
+                  { "c": "Không bao giờ cạn", "manh": ["em thấy", "tình thương của mẹ", "múc mãi không vơi"], "cach": ["tình thương của mẹ | em thấy | múc mãi không vơi"], "thua": [{ "c": "rất là hấp dẫn", "vi": "\"Rất là hấp dẫn\" là khen suông. Em tìm mảnh cho thấy tình thương ấy nhiều thế nào." }] },
+                  { "c": "Bao bọc quanh em", "manh": ["tình thương của mẹ", "bao quanh em", "như biển ôm hòn đảo"], "cach": ["như biển ôm hòn đảo | tình thương của mẹ | bao quanh em", "tình thương của mẹ | như biển ôm hòn đảo | bao quanh em"], "thua": [{ "c": "vô cùng ý nghĩa", "vi": "\"Vô cùng ý nghĩa\" là khen suông. Em tìm mảnh cho thấy mẹ bao bọc em thế nào." }] }
+                ] }
+            ] },
+          { "hoi": "Nêu tác dụng của phép nhân hoá trong bài ca dao này.", "doc": "Trâu ơi ta bảo trâu này\nTrâu ra ngoài ruộng trâu cày với ta\nCấy cày vốn nghiệp nông gia\nTa đây trâu đấy ai mà quản công.\n(Ca dao)",
+            "phe": [
+              { "ten": "Lời gọi \"Trâu ơi\"",
+                "mau": ["Câu ca dao nhân hoá con trâu bằng lời gọi \"Trâu ơi ta bảo trâu này\".", "Bác nông dân nói với trâu như nói với một người bạn.", "Em thấy như có giọng ai nhỏ nhẹ, thân thiết ngoài đồng buổi sớm."],
+                "li": [
+                  { "c": "Thân nhau như bạn", "manh": ["em thấy", "bác với trâu", "thân như đôi bạn"], "cach": ["bác với trâu | em thấy | thân như đôi bạn"], "thua": [{ "c": "rất là đặc sắc", "vi": "\"Rất là đặc sắc\" là khen suông. Em tìm mảnh cho thấy người với trâu thế nào." }] },
+                  { "c": "Giọng gọi nhỏ nhẹ", "manh": ["em nghe", "tiếng gọi trâu", "nhẹ như lời thủ thỉ"], "cach": ["tiếng gọi trâu | em nghe | nhẹ như lời thủ thỉ"], "thua": [{ "c": "vô cùng hấp dẫn", "vi": "\"Vô cùng hấp dẫn\" là khen suông. Em tìm mảnh cho thấy tiếng gọi ấy nghe thế nào." }] }
+                ] },
+              { "ten": "Câu \"Ta đây trâu đấy\"",
+                "mau": ["Câu ca dao nhân hoá con trâu ở mấy chữ \"Ta đây trâu đấy\".", "Trâu được đặt ngang hàng với người, cùng làm, cùng mệt.", "Em thấy bác nông dân thương trâu, chẳng coi nó là con vật để sai khiến."],
+                "li": [
+                  { "c": "Cùng nhau chịu khó", "manh": ["em thấy", "người với trâu", "cùng đổ mồ hôi"], "cach": ["người với trâu | em thấy | cùng đổ mồ hôi"], "thua": [{ "c": "rất là sâu sắc", "vi": "\"Rất là sâu sắc\" là khen suông. Em tìm mảnh cho thấy người với trâu cùng làm gì." }] },
+                  { "c": "Có nhau thì đỡ mệt", "manh": ["có trâu bên cạnh", "bác nông dân", "quên cả mệt"], "cach": ["bác nông dân | có trâu bên cạnh | quên cả mệt", "bác nông dân | quên cả mệt | có trâu bên cạnh"], "thua": [{ "c": "vô cùng ý nghĩa", "vi": "\"Vô cùng ý nghĩa\" là khen suông. Em tìm mảnh cho thấy bác nông dân thế nào khi có trâu." }] }
+                ] }
+            ] }
+        ]
+      }
+    }
+  ]
+}

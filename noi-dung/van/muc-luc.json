@@ -9,4 +9,17 @@
     { "id": "cd6", "lop": 7, "ten": "Cảm nghĩ về bài thơ", "file": "lop-7/cd6.json" },
     { "id": "cd7", "lop": 8, "ten": "Câu chủ đề của đoạn", "file": "lop-8/cd7.json" },
     { "id": "cd8", "lop": 8, "ten": "Đoạn văn hoàn chỉnh", "file": "lop-8/cd8.json" }
+  ] },
+  { "id": "tieng-viet", "ten": "Tiếng Việt", "dich": "Đỉnh Tiếng Việt lớp 8",
+  "thi": { "id": "thi-tv", "file": "thi/thi-tv.json" },
+  "chang": [
+    { "id": "tv1", "lop": 6, "ten": "Từ và nghĩa của từ", "file": "lop-6/tv1.json" },
+    { "id": "tv2", "lop": 6, "ten": "Một chữ, nhiều nghĩa", "file": "lop-6/tv2.json" },
+    { "id": "tv3", "lop": 6, "ten": "Hán Việt và thành ngữ", "file": "lop-6/tv3.json" },
+    { "id": "tv4", "lop": 6, "ten": "Cụm từ và trạng ngữ", "file": "lop-6/tv4.json" },
+    { "id": "tv5", "lop": 6, "ten": "So sánh, nhân hoá", "file": "lop-6/tv5.json" },
+    { "id": "tv6", "lop": 6, "ten": "Ẩn dụ, hoán dụ", "file": "lop-6/tv6.json" },
+    { "id": "tv7", "lop": 7, "ten": "Lặp, nói quá, nói tránh", "file": "lop-7/tv7.json" },
+    { "id": "tv8", "lop": 8, "ten": "Những loại từ hay hỏi", "file": "lop-8/tv8.json" },
+    { "id": "tv9", "lop": 8, "ten": "Câu, ý ngầm và dấu câu", "file": "lop-8/tv9.json" }
   ] } ] }

@@ -1,0 +1,397 @@
+{
+  "id": "tv9", "ten": "Câu, ý ngầm và dấu câu", "lop": 8, "sgk": "Ngữ văn 8, tập một, Bài 5; tập hai, Bài 8, Bài 9; Ngữ văn 7, tập một, Bài 5; tập hai, Bài 7", "mo_ta": "Bốn kiểu câu, điều người ta không nói thẳng ra, và mấy dấu câu biết nói.",
+  "y": [
+    {
+      "id": "a", "ten": "Câu kể, câu hỏi, câu khiến, câu cảm",
+      "giang": [
+        { "noi": "Cả nhà đang ăn cơm, Hà nhìn ra cửa sổ rồi buột miệng hai chữ: mưa rồi. Thế mà mẹ hỏi, bố hỏi, bà cũng hỏi lại.", "bang": "Hà: \"Mưa rồi\"", "dang": "chao" },
+        { "noi": "Theo em, sao cả nhà phải hỏi lại?", "dang": "nghi", "doan": true, "chon": ["Vì chưa rõ ý Hà", "Vì Hà nói nhỏ quá"], "dap": ["Đúng thế. Hà báo tin, Hà hỏi, hay Hà mừng? Mỗi giọng một nghĩa.", "Hà nói rõ lắm đấy. Khổ nỗi hai chữ ấy nói giọng nào cũng được, mà mỗi giọng một nghĩa."] },
+        { "xoa": true, "noi": "Em đọc to ba câu này. Nhìn dấu ở cuối câu mà đổi giọng nhé.", "bang": "Mưa rồi.\nMưa rồi à?\nMưa rồi, thích quá!", "cho": 6 },
+        { "xoa": true, "noi": "Câu một để kể, để báo tin. Câu hai để hỏi. Câu ba bật ra vì sướng, gọi là câu cảm.", "bang": "Mưa rồi. **câu kể**\nMưa rồi à? **câu hỏi**\nMưa rồi, thích quá! **câu cảm**" },
+        { "xoa": true, "noi": "Còn một kiểu nữa, để bảo, để nhờ, để ngăn. Cất quần áo vào đi! Đó là câu khiến.", "bang": "**Câu khiến**\nCất quần áo vào đi!\nhay có chữ: hãy, đừng, chớ, đi, nào, nhé" },
+        { "xoa": true, "noi": "Nhưng đừng chỉ nhìn dấu câu. Câu này có dấu chấm hỏi hẳn hoi. Theo em, mẹ có đang cần một câu trả lời không?", "bang": "Mẹ: \"Con tắt ti vi được chưa?\"", "cho": 5, "dang": "nghi" },
+        { "xoa": true, "noi": "Mẹ cần cái ti vi tắt ngay. Vỏ ngoài là câu hỏi, mà việc nó làm là sai bảo. Đề lớp tám rất hay hỏi chỗ này.", "bang": "**Vỏ ngoài:** câu hỏi\n**Dùng để:** bảo con tắt ti vi" },
+        { "xoa": true, "noi": "Giờ tới câu phủ định, câu có chữ không, chưa, chẳng, đâu phải. Nó để nói là không có, hoặc để cãi lại.", "bang": "**Câu phủ định**\nTớ **không** lấy.\nEm **chưa** ăn.\n**Đâu phải** tại tớ." },
+        { "xoa": true, "noi": "Cẩn thận câu có hai lần không nhé. Câu này nghĩa là ai cũng thích Tết, hay chẳng ai thích?", "bang": "\"**Không** ai là **không** thích Tết.\"", "cho": 5, "dang": "nghi" },
+        { "xoa": true, "noi": "Hai lần không thì thành có. Ai cũng thích Tết. Mà nói kiểu ấy nghe còn chắc hơn nói thẳng.", "bang": "**Không** ai là **không** thích Tết.\n= **Ai cũng** thích Tết." },
+        { "xoa": true, "noi": "Đến lượt em. Câu nào là câu khiến?", "bang": "**Câu nào bảo người ta làm gì?**", "chon": ["Cửa sổ mở rồi.", "Đóng cửa sổ lại nhé!", "Ai mở cửa sổ thế?"], "dung": 1, "khen": "Nghe xong là có người đứng dậy đóng cửa ngay! Đúng câu khiến rồi.", "khen_lai": "Đổi sang câu này là phải. Có chữ nhé, nghe là biết đang nhờ.", "sua": ["Câu này chỉ báo cho biết cửa đang mở. Em tìm câu mà nghe xong phải đứng dậy làm gì đó.", null, "Câu này để hỏi, nghe xong thì trả lời là xong. Em tìm câu mà nghe xong phải làm gì đó nhé."] },
+        { "xoa": true, "noi": "Muốn biết một câu là kiểu gì, em hỏi: nghe xong người ta biết tin, trả lời, làm việc, hay vui buồn cùng mình?", "bang": "**Biết tin:** câu kể\n**Trả lời:** câu hỏi\n**Làm việc:** câu khiến\n**Vui buồn cùng:** câu cảm", "dang": "mung" }
+      ],
+      "ghi_nho": [
+        "**Câu kể** báo tin, **câu hỏi** cần trả lời, **câu khiến** bảo làm gì, **câu cảm** bật ra cảm xúc.",
+        "Vỏ ngoài là câu hỏi mà có khi dùng để **sai bảo**, để **khen**, để **trách**.",
+        "**Câu phủ định** có chữ không, chưa, chẳng, đâu phải. **Hai lần không thì thành có.**"
+      ],
+      "cau": [
+        { "id": "a1", "dang": "ghep", "muc": 1, "de": "Mỗi câu thuộc kiểu nào?",
+          "cap": [["Bà em trồng nhiều hoa.", "câu kể"], ["Bà trồng hoa gì thế?", "câu hỏi"], ["Bà nghỉ tay một lát đi!", "câu khiến"], ["Ôi, hoa của bà đẹp quá!", "câu cảm"]],
+          "goi_y": ["Nghe xong, người ta biết tin, trả lời, làm việc, hay vui cùng?"],
+          "giai": ["Câu một báo tin, câu hai cần trả lời.", "Câu ba khuyên bà nghỉ tay, câu bốn bật ra vì thấy đẹp."],
+          "khac": [
+            { "cap": [["Đội em thắng hai bàn.", "câu kể"], ["Đội em thắng mấy bàn?", "câu hỏi"], ["Cố lên các bạn ơi!", "câu khiến"], ["Chao ôi, sướng quá!", "câu cảm"]],
+              "goi_y": ["Nghe xong, người ta biết tin, trả lời, làm việc, hay vui cùng?"],
+              "giai": ["Câu một báo tin, câu hai cần trả lời.", "Câu ba giục các bạn cố gắng, câu bốn bật ra vì sướng."] }
+          ] },
+        { "id": "a2", "dang": "chon", "muc": 1, "de": "Câu nào là **câu phủ định**?",
+          "dung": "Nam chưa làm xong bài.",
+          "nhieu": [{ "c": "Nam làm xong bài rồi.", "vi": "Câu này nói là có, đã xong. Không có chữ nào để nói \"không\"." }, { "c": "Nam vừa làm xong bài.", "vi": "\"Vừa\" là mới xong thôi, nhưng vẫn là có xong." }],
+          "goi_y": ["Tìm chữ: không, chưa, chẳng, đâu phải."],
+          "giai": ["Có chữ \"chưa\": bài vẫn còn dở."],
+          "khac": [
+            { "dung": "Đâu phải em làm vỡ lọ hoa.",
+              "nhieu": [{ "c": "Em lỡ tay làm vỡ lọ hoa.", "vi": "Câu này nhận là có làm vỡ." }, { "c": "Đúng là em làm vỡ lọ hoa.", "vi": "Câu này nhận là có làm vỡ, lại còn nói chắc." }],
+              "goi_y": ["Tìm chữ: không, chưa, chẳng, đâu phải."],
+              "giai": ["Có chữ \"đâu phải\": người nói đang chối, đang cãi lại."] },
+            { "dung": "Hôm nay trời chẳng có gió.",
+              "nhieu": [{ "c": "Hôm nay trời gió to.", "vi": "Câu này nói là có gió." }, { "c": "Hôm nay trời gió nhẹ.", "vi": "Gió nhẹ thì vẫn là có gió." }],
+              "goi_y": ["Tìm chữ: không, chưa, chẳng, đâu phải."],
+              "giai": ["Có chữ \"chẳng\": nói là không có gió."] }
+          ] },
+        { "id": "a3", "dang": "chon", "muc": 2, "de": "Câu hỏi nào thật ra dùng để **nhờ**?",
+          "dung": "Cậu cho tớ mượn cái bút được không?",
+          "nhieu": [{ "c": "Cậu mua cái bút này ở đâu?", "vi": "Câu này hỏi để biết thật. Trả lời tên cửa hàng là xong." }, { "c": "Cậu thích bút xanh hay bút đỏ?", "vi": "Câu này hỏi để biết thật. Trả lời một màu là xong." }],
+          "goi_y": ["Nghe xong câu nào thì phải làm một việc, chứ không chỉ trả lời?"],
+          "giai": ["Nếu chỉ đáp \"Được\" rồi ngồi im thì bạn vẫn chưa có bút.", "Vỏ ngoài là câu hỏi, dùng để nhờ."],
+          "khac": [
+            { "de": "Câu hỏi nào thật ra dùng để **khen**?",
+              "dung": "Sao mà cậu khéo tay thế?",
+              "nhieu": [{ "c": "Ai dạy cậu gấp con hạc này?", "vi": "Câu này hỏi để biết thật. Trả lời tên người dạy là xong." }, { "c": "Gấp con hạc này mất bao lâu?", "vi": "Câu này hỏi để biết thật. Trả lời mấy phút là xong." }],
+              "goi_y": ["Nghe xong câu nào thì mình cười sướng, chứ không cần trả lời?"],
+              "giai": ["Chẳng ai đáp \"Tại tay tớ có năm ngón\".", "Vỏ ngoài là câu hỏi, dùng để khen."] }
+          ] },
+        { "id": "a4", "dang": "tim-loi", "muc": 2, "khong_kiem": true, "de": "Minh gọi tên kiểu câu. Dòng nào **sai**?",
+          "dong": ["\"Đừng hái hoa!\": câu khiến", "\"Trời ơi, cao quá!\": câu cảm", "\"Hôm nay lớp em trực nhật.\": câu hỏi", "\"Mấy giờ thì tan học?\": câu hỏi"],
+          "sai": 2,
+          "sua": "\"Hôm nay lớp em trực nhật.\": **câu kể**",
+          "vi": ["Đúng: \"đừng\" để ngăn người ta làm.", "Đúng: tiếng bật ra vì ngạc nhiên.", null, "Đúng: cần một câu trả lời."],
+          "goi_y": ["Với từng câu, nghe xong thì mình làm gì?"],
+          "giai": ["Nghe xong câu ấy ta chỉ biết thêm một tin.", "Để báo tin thì là câu kể."],
+          "khac": [
+            { "de": "Hà gọi tên kiểu câu. Dòng nào **sai**?",
+              "dong": ["\"Hãy xếp thành hai hàng!\": câu kể", "\"Quê em có con sông nhỏ.\": câu kể", "\"Ai trực nhật hôm nay?\": câu hỏi", "\"Chà, thơm quá!\": câu cảm"],
+              "sai": 0,
+              "sua": "\"Hãy xếp thành hai hàng!\": **câu khiến**",
+              "vi": [null, "Đúng: báo cho biết quê có sông.", "Đúng: cần một câu trả lời.", "Đúng: tiếng bật ra vì thích."],
+              "goi_y": ["Với từng câu, nghe xong thì mình làm gì?"],
+              "giai": ["Có chữ \"hãy\", nghe xong thì phải xếp hàng.", "Để bảo người ta làm thì là câu khiến."] }
+          ] },
+        { "id": "a5", "dang": "ghep-cau", "muc": 2, "de": "Ghép một **câu khiến** để nhờ bố, thật lễ phép. Thừa **một** mảnh.",
+          "manh": ["bố", "đọc truyện", "cho con nghe", "với nhé"],
+          "thua": [{ "c": "ngay lập tức", "vi": "Nói thế là ra lệnh cho bố rồi em ạ." }],
+          "goi_y": ["Mảnh nào nghe như ra lệnh?"],
+          "giai": ["\"Với nhé\" là lời nhờ nhẹ nhàng.", "\"Ngay lập tức\" thì chỉ hợp với ra lệnh."],
+          "khac": [
+            { "de": "Ghép một **câu phủ định**. Thừa **một** mảnh.",
+              "manh": ["chưa ai", "trong lớp", "làm được", "bài toán này"],
+              "cach": ["trong lớp | chưa ai | làm được | bài toán này", "bài toán này | chưa ai | trong lớp | làm được", "bài toán này | trong lớp | chưa ai | làm được", "chưa ai | làm được | bài toán này | trong lớp", "trong lớp | bài toán này | chưa ai | làm được", "bài toán này | chưa ai | làm được | trong lớp"],
+              "thua": [{ "c": "mọi người", "vi": "\"Mọi người\" là ai cũng làm được, ngược hẳn với \"chưa ai\"." }],
+              "goi_y": ["Câu phủ định phải có chữ như không, chưa, chẳng."],
+              "giai": ["\"Chưa ai\" làm cho câu thành câu phủ định."] }
+          ] },
+        { "id": "a6", "dang": "chon", "muc": 3, "de": "\"Trong lớp, **không** ai là **không** quý Hà.\"\nCâu này nghĩa là gì?",
+          "dung": "Cả lớp ai cũng quý Hà",
+          "nhieu": [{ "c": "Cả lớp không ai quý Hà", "vi": "Em mới đếm một chữ \"không\" thôi. Còn một chữ nữa đứng trước \"quý\" cơ." }, { "c": "Chỉ có vài bạn quý Hà", "vi": "\"Không ai là không\" thì không trừ ra một ai cả." }],
+          "goi_y": ["Đếm xem có mấy chữ \"không\".", "Thử tìm một bạn không quý Hà xem. Có bạn nào như thế không?"],
+          "giai": ["Tìm bạn không quý Hà: chẳng có ai.", "Vậy ai cũng quý Hà. Hai lần không thì thành có."],
+          "khac": [
+            { "de": "\"**Không phải** Nam **không** biết bơi, chỉ là Nam lười.\"\nCâu này cho biết điều gì?",
+              "dung": "Nam biết bơi",
+              "nhieu": [{ "c": "Nam không biết bơi", "vi": "Em mới đếm một chữ \"không\" thôi. Còn hai chữ \"không phải\" ở đầu câu cơ." }, { "c": "Nam chưa bao giờ xuống nước", "vi": "Câu chỉ nói Nam lười, chưa nói Nam chưa từng xuống nước." }],
+              "goi_y": ["Đếm xem có mấy lần phủ định.", "Bỏ cả hai lần đi thì câu còn lại là gì?"],
+              "giai": ["Hai lần không thì thành có: Nam biết bơi.", "Phần sau nói thêm lí do Nam ít bơi: vì lười."] }
+          ] },
+        { "id": "a7", "dang": "chon", "muc": 3, "de": "\"Lão Hạc ơi! **Lão hãy yên lòng mà nhắm mắt!**\"\n(Nam Cao, Lão Hạc)\nÔng giáo nói thầm câu này khi lão Hạc đã mất. Câu ấy dùng để làm gì?",
+          "dung": "Để thương tiếc và hứa giữ lời với lão",
+          "nhieu": [{ "c": "Để giục lão đi ngủ cho sớm", "vi": "Lão đã mất rồi em ạ. \"Nhắm mắt\" ở đây là nói nhẹ đi chuyện ấy." }, { "c": "Để hỏi xem lão có yên lòng không", "vi": "Câu có chữ \"hãy\", không phải để hỏi. Mà lão cũng đâu còn trả lời được." }],
+          "goi_y": ["Vỏ ngoài là câu khiến, có chữ \"hãy\". Nhưng người nghe còn làm theo được không?", "Vậy ông giáo nói thầm để nhẹ lòng ai?"],
+          "giai": ["Người đã mất thì đâu làm theo lời bảo được.", "Ông giáo nói thầm vì thương lão, và tự hứa sẽ lo việc lão gửi lại."],
+          "khac": [
+            { "de": "\"**Ai ơi bưng bát cơm đầy**\nDẻo thơm một hạt, đắng cay muôn phần.\" (Ca dao)\nHai câu này dùng để làm gì?",
+              "dung": "Để nhắc người ăn nhớ công người trồng lúa",
+              "nhieu": [{ "c": "Để hỏi xem ai đang bưng bát cơm", "vi": "\"Ai ơi\" là tiếng gọi mọi người, không phải để hỏi tên." }, { "c": "Để khen bát cơm nấu rất khéo", "vi": "\"Dẻo thơm\" thì có khen, nhưng còn \"đắng cay muôn phần\" nữa cơ mà." }],
+              "goi_y": ["\"Ai ơi\" gọi những ai?", "\"Đắng cay muôn phần\" là nói chuyện của người nào?"],
+              "giai": ["Gọi mọi người, rồi kể nỗi vất vả sau mỗi hạt cơm.", "Đó là lời nhắc: ăn thì nhớ người làm ra."] }
+          ] }
+      ]
+    },
+    {
+      "id": "b", "ten": "Nói thẳng và nói ý",
+      "giang": [
+        { "noi": "Bà ngồi bên cửa, thở dài: nhà này im quá, chẳng nghe tiếng chổi đâu. Nam đang chơi, gật đầu lia lịa: vâng, im thật bà ạ.", "bang": "Bà: \"Nhà này im quá, chẳng nghe **tiếng chổi** đâu.\"", "dang": "chao" },
+        { "noi": "Bà muốn nói gì nhỉ?", "dang": "nghi", "doan": true, "chon": ["Nhắc Nam quét nhà", "Khen nhà yên tĩnh"], "dap": ["Em tinh hơn Nam rồi đấy. Bà nhắc quét nhà mà chẳng nói thẳng ra.", "Nam cũng tưởng thế, nên cứ ngồi chơi tiếp. Bà nhắc tiếng chổi là để có người đứng dậy quét nhà đấy."] },
+        { "xoa": true, "noi": "Câu của bà có hai lớp. Lớp ngoài là nghĩa của từng chữ, nói thẳng ra. Lớp trong là ý bà muốn mình tự hiểu.", "bang": "**Nghĩa tường minh:** nói thẳng ra bằng chữ\n**Nghĩa hàm ẩn:** giấu bên trong, tự hiểu" },
+        { "xoa": true, "noi": "Muốn mở lớp trong, em hỏi ba câu. Ai nói với ai? Lúc ấy có chuyện gì? Nói thế để mong điều gì?", "bang": "**Ai** nói với ai?\n**Lúc ấy** có chuyện gì?\nNói thế để **mong** điều gì?" },
+        { "xoa": true, "noi": "Mình mở câu của bà nhé. Bà nói với Nam. Lúc ấy nhà đầy rác, Nam thì ngồi chơi. Bà mong Nam cầm cái chổi lên.", "bang": "**Ai:** bà nói với Nam\n**Lúc ấy:** nhà đầy rác, Nam ngồi chơi\n**Mong:** Nam quét nhà" },
+        { "xoa": true, "noi": "Sao không nói thẳng cho nhanh? Có khi vì ngại. Có khi để nhẹ nhàng. Có khi chỉ để đùa cho vui.", "bang": "**Nói ý để làm gì?**\nđỡ ngại – nhẹ nhàng – vui hơn" },
+        { "xoa": true, "noi": "Có truyện cười này. Anh kia mất con lợn, chạy đi tìm, gặp ngay một anh đang đứng khoe áo. Em đọc hai câu của họ nhé.", "bang": "\"Bác có thấy con **lợn cưới** của tôi chạy qua đây không?\"\n\"Từ lúc tôi mặc cái **áo mới** này, tôi chẳng thấy con lợn nào chạy qua đây cả!\"\n(Truyện cười dân gian)", "cho": 8 },
+        { "xoa": true, "noi": "Tìm lợn thì đâu cần nói lợn cưới. Trả lời thì đâu cần kể áo mới. Chữ nào thừa ra, chữ ấy mách cho mình ý bị giấu.", "bang": "**lợn cưới:** khoe nhà có đám cưới\n**áo mới:** khoe áo\nMẹo: tìm **chữ thừa**, chữ **lạc đề**" },
+        { "xoa": true, "noi": "Đề hỏi thì mình trả lời ba câu. Câu Nói, chép lời ra. Câu Ý, điều thật ra muốn nói. Câu Lí, vì sao em biết.", "hinh": { "loai": "vo", "nhan": ["Nói", "Ý", "Lí"], "dong": ["Bà bảo: \"Nhà này im quá, chẳng nghe tiếng chổi đâu.\"", "Thật ra bà nhắc Nam quét nhà.", "Vì lúc ấy nhà đầy rác mà Nam vẫn ngồi chơi."] } },
+        { "xoa": true, "noi": "Đến lượt em. Nam rủ đá bóng, Hà đáp: mai tớ kiểm tra Toán rồi. Hà muốn nói gì?", "bang": "Nam: \"Chiều nay đá bóng đi!\"\nHà: \"Mai tớ kiểm tra Toán rồi.\"", "chon": ["Hà khoe sắp được kiểm tra", "Hà nhờ Nam giảng Toán", "Hà không đi được"], "dung": 2, "khen": "Em nghe được cả điều bạn không nói ra! Hà phải ở nhà ôn bài.", "khen_lai": "Trúng ý Hà rồi. Từ chối khéo như thế, bạn nghe không buồn.", "sua": ["Kiểm tra thì có gì mà khoe hả em. Nam vừa rủ đi đâu, Hà đáp thế là nhận lời hay chối?", "Hà có nhờ gì đâu. Em nhìn lại câu Nam rủ, rồi nghĩ xem Hà có đi được không.", null] },
+        { "xoa": true, "noi": "Nghe ra ý rồi thì đáp cho khéo. Nam mà đáp ừ kệ cậu thì hỏng. Nam bảo thế để hôm khác nhé, thì cả hai cùng vui.", "bang": "~~\"Kệ cậu.\"~~\n\"Thế để hôm khác nhé, cậu ôn tốt!\"" },
+        { "xoa": true, "noi": "Tối nay cả nhà nói chuyện, em thử lắng nghe xem câu nào có hai lớp. Nghe ra là em đã lớn thêm một chút rồi đấy.", "bang": "**Nghe chữ – Nhìn chuyện – Hiểu ý**", "dang": "mung" }
+      ],
+      "ghi_nho": [
+        "**Nghĩa tường minh** nói thẳng ra bằng chữ. **Nghĩa hàm ẩn** giấu bên trong, phải tự hiểu.",
+        "Muốn hiểu ý thì hỏi: **ai** nói với ai, **lúc ấy** có chuyện gì, nói thế để **mong** gì?",
+        "Mẹo: tìm **chữ thừa**, câu trả lời **lạc đề**. Ý bị giấu hay nằm ở đó."
+      ],
+      "cau": [
+        { "id": "b1", "dang": "ghep", "muc": 1, "de": "Vừa nhìn vừa nói thế, người ấy thật ra muốn gì?",
+          "cap": [["Nhìn cái quạt: \"Nóng quá!\"", "bật quạt giúp với"], ["Nhìn Nam chơi: \"Mấy giờ rồi?\"", "thôi chơi đi"], ["Nhìn bút của bạn: \"Tớ hết mực.\"", "cho tớ mượn bút"], ["Đứng dậy: \"Muộn quá rồi!\"", "xin phép về"]],
+          "goi_y": ["Người ấy đang nhìn vào đâu, đang làm gì khi nói?"],
+          "giai": ["Nhìn cái quạt thì muốn bật quạt, nhìn bút thì muốn mượn bút.", "Nhìn Nam chơi thì muốn Nam nghỉ, đứng dậy thì muốn về."],
+          "khac": [
+            { "cap": [["Nhìn nồi thịt: \"Thơm quá!\"", "cho nếm thử với"], ["Nhìn cái làn: \"Nặng thật!\"", "xách giúp với"], ["Nhìn em bé ngủ: \"Ồn quá!\"", "nói khẽ thôi"], ["Chìa gói kẹo: \"Ngon lắm!\"", "mời cậu ăn"]],
+              "goi_y": ["Người ấy đang nhìn vào đâu, đang làm gì khi nói?"],
+              "giai": ["Nhìn nồi thịt thì muốn nếm, kêu làn nặng thì muốn được xách giúp.", "Có em bé ngủ thì phải nói khẽ, chìa gói kẹo ra là để mời."] }
+          ] },
+        { "id": "b2", "dang": "chon", "muc": 1, "de": "Bà bảo Nam: \"Nhà này im quá, chẳng nghe tiếng chổi đâu.\"\n**Nghĩa tường minh** của câu là gì?",
+          "dung": "Trong nhà yên ắng, không có tiếng quét nhà",
+          "nhieu": [{ "c": "Nam phải đứng dậy quét nhà", "vi": "Đúng là ý bà, nhưng bà đâu có nói ra bằng chữ. Đây là nghĩa hàm ẩn." }, { "c": "Bà đang rất giận Nam", "vi": "Không chữ nào trong câu nói bà giận cả." }],
+          "goi_y": ["Tường minh là chỉ dựa vào chữ, chưa đoán gì hết."],
+          "giai": ["\"Im quá\": yên ắng. \"Chẳng nghe tiếng chổi\": không ai quét.", "Đó là nghĩa nói thẳng ra bằng chữ."],
+          "khac": [
+            { "de": "Mẹ hỏi Nam đang chơi điện tử: \"Mấy giờ rồi con?\"\n**Nghĩa hàm ẩn** của câu là gì?",
+              "dung": "Con thôi chơi đi",
+              "nhieu": [{ "c": "Mẹ muốn biết bây giờ là mấy giờ", "vi": "Đấy là nghĩa nói thẳng ra bằng chữ, tức là nghĩa tường minh." }, { "c": "Mẹ khen Nam biết xem giờ", "vi": "Nam đang chơi cơ mà, mẹ khen vào lúc ấy làm gì hả em?" }],
+              "goi_y": ["Hàm ẩn là ý mẹ muốn Nam tự hiểu. Lúc ấy Nam đang làm gì?"],
+              "giai": ["Mẹ có đồng hồ, đâu cần hỏi giờ.", "Hỏi lúc con đang chơi là để con biết đã chơi quá lâu."] }
+          ] },
+        { "id": "b3", "dang": "chon", "muc": 2, "de": "Hà hát xong, hỏi: \"Tớ hát hay không?\"\nNam đáp: \"Ừm… cái áo của cậu đẹp đấy.\"\nNam muốn nói gì?",
+          "dung": "Hà hát chưa hay, nhưng Nam ngại nói thẳng",
+          "nhieu": [{ "c": "Nam thích cái áo hơn mọi thứ trên đời", "vi": "Hà hỏi về hát, Nam lại đáp về áo. Câu trả lời lạc đề là có ý giấu bên trong." }, { "c": "Nam không nghe thấy câu hỏi", "vi": "Nam có \"ừm\" một tiếng rồi mới đáp cơ mà. Nghe rõ đấy, chỉ đang tìm cách nói." }],
+          "goi_y": ["Hà hỏi một đằng, Nam đáp một nẻo. Vì sao thế?"],
+          "giai": ["Hỏi hát mà khen áo: câu trả lời lạc đề.", "Nam tránh nói thẳng để bạn khỏi buồn."],
+          "khac": [
+            { "de": "Cô giáo nhìn cái bảng đầy chữ, hỏi: \"Hôm nay bạn nào trực nhật nhỉ?\"\nCô muốn nói gì?",
+              "dung": "Bạn trực nhật lên lau bảng đi",
+              "nhieu": [{ "c": "Cô quên mất tên các bạn trong lớp", "vi": "Cô vừa nhìn cái bảng vừa hỏi. Vậy cô đang nghĩ tới việc gì?" }, { "c": "Cô khen bạn trực nhật làm rất tốt", "vi": "Bảng còn đầy chữ thì khen làm sao được em." }],
+              "goi_y": ["Cô nhìn vào đâu khi hỏi? Chỗ ấy đang thế nào?"],
+              "giai": ["Bảng đầy chữ là việc trực nhật chưa làm.", "Hỏi thế để bạn ấy tự nhớ ra, khỏi ngượng."] }
+          ] },
+        { "id": "b4", "dang": "tim-loi", "muc": 2, "khong_kiem": true, "de": "Minh ghi ý bị giấu trong từng câu. Dòng nào **sai**?",
+          "dong": ["Mẹ vấp đôi giày: \"Giày biết đi lạc à?\": cất giày vào chỗ đi con", "Bà đưa cây kim: \"Mắt bà kém rồi.\": xâu kim giúp bà", "Na nhìn que kem: \"Lâu lắm em chưa ăn kem.\": em ghét ăn kem", "Bạn nhìn đồng hồ: \"Sắp vào lớp rồi.\": đi nhanh lên"],
+          "sai": 2,
+          "sua": "Na nhìn que kem: \"Lâu lắm em chưa ăn kem.\": **cho em ăn với**",
+          "vi": ["Đúng: giày vứt giữa nhà làm mẹ vấp.", "Đúng: đưa kim ra là để nhờ xâu.", null, "Đúng: sắp muộn thì phải đi nhanh."],
+          "goi_y": ["Người nói đang nhìn vào đâu, muốn điều gì xảy ra?"],
+          "giai": ["Mắt Na nhìn que kem, lại than lâu chưa được ăn.", "Thế là Na đang thèm, muốn được ăn."],
+          "khac": [
+            { "de": "Hà ghi ý bị giấu trong từng câu. Dòng nào **sai**?",
+              "dong": ["Bố nhìn sàn ướt: \"Có ai vừa tắm biển à?\": lau sàn đi con", "Bạn ôm bụng: \"Mấy giờ thì ăn trưa nhỉ?\": tớ no quá rồi", "Ông chìa quyển báo: \"Chữ bé quá.\": đọc giúp ông", "Chị nhìn phòng em: \"Bão vừa qua đây à?\": dọn phòng đi"],
+              "sai": 1,
+              "sua": "Bạn ôm bụng: \"Mấy giờ thì ăn trưa nhỉ?\": **tớ đói rồi**",
+              "vi": ["Đúng: nước tắm chảy ướt sàn thì phải lau.", null, "Đúng: chìa báo ra là để nhờ đọc.", "Đúng: phòng bừa như sau bão thì phải dọn."],
+              "goi_y": ["Người nói đang nhìn vào đâu, muốn điều gì xảy ra?"],
+              "giai": ["Ôm bụng mà hỏi giờ ăn trưa.", "Thế là bạn ấy đang đói, mong tới giờ ăn."] }
+          ] },
+        { "id": "b5", "dang": "ghep-cau", "muc": 2, "de": "Hà muốn đi nhờ ô, mà **không nói thẳng**. Ghép câu của Hà. Thừa **một** mảnh.",
+          "manh": ["mưa to", "thế này", "mà tớ", "quên mang ô"],
+          "cach": ["mưa to | mà tớ | quên mang ô | thế này"],
+          "thua": [{ "c": "xin đi nhờ ô", "vi": "Nói mảnh này ra là nói thẳng mất rồi, còn đâu ý để bạn tự hiểu." }],
+          "goi_y": ["Mảnh nào nói toạc điều Hà muốn?"],
+          "giai": ["Hà chỉ kể trời mưa, kể mình quên ô.", "Bạn nghe là tự hiểu, liền che chung."],
+          "khac": [
+            { "de": "Nam muốn ăn thêm bánh, mà **không nói thẳng**. Ghép câu của Nam. Thừa **một** mảnh.",
+              "manh": ["bánh bà làm", "ngon tới mức", "cháu ăn một cái", "mà vẫn còn thèm"],
+              "cach": [],
+              "thua": [{ "c": "cho cháu thêm", "vi": "Nói mảnh này ra là nói thẳng mất rồi, còn đâu ý để bà tự hiểu." }],
+              "goi_y": ["Mảnh nào nói toạc điều Nam muốn?"],
+              "giai": ["Nam chỉ khen ngon, kể mình còn thèm.", "Bà nghe là tự hiểu, liền gắp thêm."] }
+          ] },
+        { "id": "b6", "dang": "chon", "muc": 3, "de": "\"Bây giờ **mận** mới hỏi **đào**\n**Vườn hồng** đã có ai vào hay chưa?\" (Ca dao)\nChàng trai thật ra muốn hỏi gì?",
+          "dung": "Cô đã có người thương chưa",
+          "nhieu": [{ "c": "Vườn nhà cô có bị ai vào hái trộm không", "vi": "Mận với đào mà biết hỏi nhau thì chắc không phải chuyện cây trái rồi em." }, { "c": "Cô có bán mận, bán đào không", "vi": "Không chữ nào nói mua bán. Em nghĩ xem \"mận\" là ai, \"đào\" là ai?" }],
+          "goi_y": ["Mận hỏi đào: thật ra là ai hỏi ai?", "\"Vườn hồng\" chưa có ai vào là lòng cô gái thế nào?"],
+          "giai": ["Mận là chàng trai, đào là cô gái.", "Hỏi thẳng thì ngượng, nên mượn chuyện vườn cây mà hỏi."],
+          "khac": [
+            { "de": "\"Mận hỏi thì đào xin thưa\n**Vườn hồng có lối nhưng chưa ai vào.**\" (Ca dao)\nCô gái thật ra muốn đáp gì?",
+              "dung": "Em chưa có ai, anh cứ làm quen",
+              "nhieu": [{ "c": "Vườn nhà em khó vào lắm, anh về đi", "vi": "\"Có lối\" cơ mà. Vườn có lối vào là đang mời hay đang đuổi hả em?" }, { "c": "Vườn nhà em chưa trồng cây gì", "vi": "Đào đáp mận, đâu phải chuyện trồng cây. Em nghĩ xem \"chưa ai vào\" là chưa có ai." }],
+              "goi_y": ["\"Chưa ai vào\" cho biết điều gì về cô gái?", "\"Có lối\" là đang mở ra hay đang đóng lại?"],
+              "giai": ["\"Chưa ai vào\": cô chưa có người thương.", "\"Có lối\": cô bằng lòng cho chàng trai làm quen."] }
+          ] },
+        { "id": "b7", "dang": "chon", "muc": 3, "de": "Bà gọi điện: \"Lâu rồi chẳng thấy đứa nào về, vườn ổi chín rụng hết cả.\"\nNam đáp câu nào là **hiểu ý bà**?",
+          "dung": "Chủ nhật này cháu về với bà nhé!",
+          "nhieu": [{ "c": "Vâng, ổi chín thì phải rụng thôi bà ạ.", "vi": "Nam mới nghe lớp ngoài, chuyện quả ổi. Bà đang nhớ ai cơ?" }, { "c": "Bà bán bớt ổi đi cho khỏi phí ạ.", "vi": "Bà có tiếc mấy quả ổi đâu em. Em nhìn chữ \"chẳng thấy đứa nào về\"." }],
+          "goi_y": ["Bà kể chuyện ổi rụng để nói điều gì?", "Bà mong điều gì nhất?"],
+          "giai": ["Ổi rụng vì không có cháu về ăn.", "Bà nhớ các cháu mà không nói thẳng. Về thăm là đúng ý bà nhất."],
+          "khac": [
+            { "de": "Hà nói nhỏ: \"Hôm nay sinh nhật tớ mà chẳng ai nhớ.\"\nNam đáp câu nào là **hiểu ý Hà**?",
+              "dung": "Tớ xin lỗi! Chúc mừng sinh nhật cậu nhé!",
+              "nhieu": [{ "c": "Ừ, đúng là chẳng ai nhớ thật.", "vi": "Nam mới nghe lớp ngoài, lại còn làm bạn buồn thêm." }, { "c": "Năm sau cậu dán giấy lên bảng cho mọi người nhớ.", "vi": "Nghe thì có ích đấy, nhưng Hà đang buồn vì hôm nay cơ mà." }],
+              "goi_y": ["Hà nói thế để làm gì? Hà đang thấy thế nào?"],
+              "giai": ["Hà buồn vì bị quên, và mong được chúc mừng.", "Xin lỗi rồi chúc ngay là đúng ý Hà nhất."] }
+          ] }
+      ],
+      "viet": {
+        "ghep": "Em ghép các mảnh thành câu **Lí**. Có **một** mảnh thừa đấy.",
+        "hoi": ["Em chọn lời của ai?", "Vì sao em biết người ấy có ý khác?", "Em biết nhờ điều khác"],
+        "khung": [
+          { "ten": "Nói", "viec": "Ai nói câu gì? Chép đúng lời, đặt sau dấu hai chấm, trong ngoặc kép." },
+          { "ten": "Ý", "viec": "Người ấy thật ra muốn nói gì?", "dau": "Thật ra …" },
+          { "ten": "Lí", "viec": "Vì sao em biết? Nhìn chữ thừa, nhìn việc đang xảy ra lúc ấy.", "dau": "Vì …" }
+        ],
+        "goi_y": [
+          "Bí câu Ý thì hỏi: nói xong câu ấy, người nói mong điều gì xảy ra?",
+          "Bí câu Lí thì tìm một chữ thừa, hoặc xem lúc nói người ấy đang nhìn vào đâu.",
+          "Viết câu Lí thì chép câu vừa ghép, đổi vài chữ cho đúng ý em."
+        ],
+        "soat": [
+          "Có chép đúng lời nhân vật, trong ngoặc kép.",
+          "Có nói người ấy thật ra muốn gì.",
+          "Có câu bắt đầu bằng \"Vì\", nói rõ em dựa vào đâu.",
+          "Đầu câu viết hoa, cuối câu có dấu chấm."
+        ],
+        "uu_tien": [2, 1, 0],
+        "muc": [
+          { "ten": "Chép đúng lời", "dat": "có chép lời nhân vật, đặt sau dấu hai chấm, trong ngoặc kép.", "chua": "không chép lời nào, hoặc quên ngoặc kép.", "khen": "Con chép lời nhân vật rất đúng, dấu câu cũng gọn gàng.", "sua": "Con chép thêm lời nhân vật, đặt trong ngoặc kép nhé.", "sua_ngan": "chép lời nhân vật, đặt sau dấu hai chấm, trong ngoặc kép" },
+          { "ten": "Hiểu ý bị giấu", "dat": "nói ra được điều nhân vật muốn mà không nói thẳng: khoe đám cưới, khoe áo, nhờ rửa bát, xin ăn dưa.", "chua": "chỉ kể lại nghĩa ngoài của câu nói.", "khen": "Con nghe ra được điều người ta không nói, tinh ý thật.", "sua": "Con nghĩ thêm: nói xong câu ấy, người đó mong điều gì xảy ra nhé.", "sua_ngan": "viết rõ nói xong câu ấy, người đó mong điều gì" },
+          { "ten": "Có lí do", "dat": "chỉ ra một chữ thừa, một cái nhìn hoặc một việc đang xảy ra làm bằng chứng.", "chua": "không có lí do, hoặc chỉ viết \"vì em thấy thế\".", "khen": "Lí do con đưa ra rất chắc, bố mẹ đọc là tin ngay.", "sua": "Con viết thêm dựa vào chữ nào, việc nào mà con biết nhé.", "sua_ngan": "viết thêm một câu \"Vì\", dựa vào chữ nào, việc nào" }
+        ],
+        "de": [
+          { "hoi": "Tìm ý bị giấu trong lời một nhân vật của truyện cười này.", "doc": "Một anh tính hay khoe, may được cái áo mới, liền mặc vào rồi đứng ở cửa đợi người đi qua khen. Đứng mãi chẳng ai hỏi tới.\nChợt một anh khác, tính cũng hay khoe, chạy tới hỏi: \"Bác có thấy con lợn cưới của tôi chạy qua đây không?\"\nAnh kia liền giơ vạt áo ra: \"Từ lúc tôi mặc cái áo mới này, tôi chẳng thấy con lợn nào chạy qua đây cả!\"\n(Truyện cười dân gian, Lợn cưới, áo mới)",
+            "phe": [
+              { "ten": "Lời anh tìm lợn",
+                "mau": ["Anh tìm lợn hỏi: \"Bác có thấy con lợn cưới của tôi chạy qua đây không?\"", "Thật ra anh muốn khoe nhà mình sắp có đám cưới.", "Vì đi tìm lợn thì chỉ cần tả con lợn, chữ \"cưới\" là chữ thừa."],
+                "li": [
+                  { "c": "Chữ \"cưới\" bị thừa", "manh": ["vì hỏi tìm lợn", "thì đâu cần", "nói thêm chữ \"cưới\""], "thua": [{ "c": "rất là buồn cười", "vi": "\"Rất là buồn cười\" là cảm nghĩ, chưa phải lí do. Em tìm mảnh nói rõ chữ nào bị thừa." }] },
+                  { "c": "Chẳng ai hỏi chuyện cưới", "manh": ["vì chẳng có ai", "hỏi anh ấy", "chuyện đám cưới"], "thua": [{ "c": "em thấy khó chịu", "vi": "\"Em thấy khó chịu\" là cảm nghĩ, chưa phải lí do. Em tìm mảnh nói rõ người ta có hỏi chuyện ấy không." }] }
+                ] },
+              { "ten": "Lời anh mặc áo mới",
+                "mau": ["Anh kia đáp: \"Từ lúc tôi mặc cái áo mới này, tôi chẳng thấy con lợn nào chạy qua đây cả!\"", "Thật ra anh muốn khoe cái áo vừa may.", "Vì người ta hỏi con lợn, anh lại kể chuyện mặc áo, còn giơ cả vạt áo ra."],
+                "li": [
+                  { "c": "Trả lời lạc đề", "manh": ["vì người ta hỏi lợn", "mà anh ấy", "lại kể chuyện áo"], "thua": [{ "c": "rất là buồn cười", "vi": "\"Rất là buồn cười\" là cảm nghĩ, chưa phải lí do. Em tìm mảnh nói rõ câu trả lời lạc ở đâu." }] },
+                  { "c": "Anh giơ vạt áo ra", "manh": ["vì lúc trả lời", "anh ấy còn", "giơ cả vạt áo ra"], "thua": [{ "c": "em không thích", "vi": "\"Em không thích\" là cảm nghĩ, chưa phải lí do. Em tìm mảnh nói rõ anh ấy đã làm gì." }] }
+                ] }
+            ] },
+          { "hoi": "Tìm ý bị giấu trong lời một người ở đoạn này.", "doc": "Cả nhà vừa ăn cơm xong. Mẹ nhìn chồng bát, xoa xoa cổ tay: \"Hôm nay tay mẹ mỏi quá.\"\nEm Na thì không rời mắt khỏi đĩa dưa hấu: \"Dưa đỏ ghê, mẹ nhỉ!\"\n(Đoạn viết riêng cho bài này)",
+            "phe": [
+              { "ten": "Lời của mẹ",
+                "mau": ["Mẹ nói: \"Hôm nay tay mẹ mỏi quá.\"", "Thật ra mẹ mong có người rửa bát giúp.", "Vì lúc nói, mẹ đang nhìn chồng bát vừa ăn xong."],
+                "li": [
+                  { "c": "Mẹ nhìn chồng bát", "manh": ["vì lúc nói câu ấy", "mẹ đang nhìn", "chồng bát bẩn"], "thua": [{ "c": "em thương mẹ", "vi": "\"Em thương mẹ\" là cảm nghĩ, chưa phải lí do. Em tìm mảnh nói rõ mẹ đang nhìn vào đâu." }] },
+                  { "c": "Bát chưa ai rửa", "manh": ["vì cả nhà", "vừa ăn xong", "mà bát chưa ai rửa"], "thua": [{ "c": "rất là tội nghiệp", "vi": "\"Rất là tội nghiệp\" là cảm nghĩ, chưa phải lí do. Em tìm mảnh nói rõ lúc ấy có việc gì chưa làm." }] }
+                ] },
+              { "ten": "Lời của em Na",
+                "mau": ["Em Na nói: \"Dưa đỏ ghê, mẹ nhỉ!\"", "Thật ra em Na muốn được ăn dưa.", "Vì mắt em không rời đĩa dưa, khen màu đỏ chỉ là cái cớ."],
+                "li": [
+                  { "c": "Mắt không rời đĩa dưa", "manh": ["vì lúc nói câu ấy", "mắt em Na", "không rời đĩa dưa"], "thua": [{ "c": "rất là đáng yêu", "vi": "\"Rất là đáng yêu\" là cảm nghĩ, chưa phải lí do. Em tìm mảnh nói rõ mắt em Na nhìn vào đâu." }] },
+                  { "c": "Khen để được mời", "manh": ["vì khen dưa đỏ", "chỉ là cái cớ", "để được mẹ cho ăn"], "thua": [{ "c": "em cũng thích dưa", "vi": "\"Em cũng thích dưa\" là cảm nghĩ, chưa phải lí do. Em tìm mảnh nói rõ khen để làm gì." }] }
+                ] }
+            ] }
+        ]
+      }
+    },
+    {
+      "id": "c", "ten": "Bốn dấu câu hay hỏi",
+      "giang": [
+        { "noi": "Nam đọc tấm biển trước quán: phở bò, mà chữ bò lại nằm trong ngoặc kép. Nam kéo tay bố: thôi, mình sang quán khác đi ạ.", "bang": "Biển quán: **PHỞ \"BÒ\"**", "dang": "chao" },
+        { "noi": "Sao Nam lại sợ thế nhỉ?", "dang": "nghi", "doan": true, "chon": ["Ngoặc kép làm chữ bò đáng ngờ", "Nam không thích phở bò"], "dap": ["Đúng rồi. Hai cái ngoặc bé tí làm mình tự hỏi: bò thật hay bò gì đây?", "Nam mê phở bò lắm đấy. Tại hai cái ngoặc làm Nam tự hỏi: bò thật hay bò gì đây?"] },
+        { "xoa": true, "noi": "Ngoặc kép có ba việc. Chép đúng lời người khác. Ghi tên sách, tên bài. Và báo rằng chữ này có ý khác, có khi là ý mỉa.", "bang": "**Ngoặc kép**\nBà dặn: \"Về sớm nhé!\"\ntruyện \"Lão Hạc\"\nPhở \"bò\"" },
+        { "xoa": true, "noi": "Phở bò trong ngoặc là việc thứ ba, nên ai đọc cũng nghi. Chủ quán chắc chỉ định trang trí cho đẹp thôi.", "bang": "Phở \"bò\": nghe như **không phải bò thật**\n~~Phở \"bò\"~~ Phở bò" },
+        { "xoa": true, "noi": "Dấu gạch ngang. Đầu dòng, nó báo có người đang nói. Giữa câu, nó chen lời giải thích. Nó còn nối hai đầu một chặng đường.", "bang": "**Gạch ngang**\n– Con về rồi ạ!\nNam – bạn thân của em – rất vui tính.\ntàu Hà Nội – Vinh" },
+        { "xoa": true, "noi": "Đừng lẫn với dấu gạch nối nhé. Gạch nối ngắn hơn, nằm giữa các tiếng của một từ mượn.", "bang": "**gạch ngang:** Hà Nội – Vinh\n**gạch nối:** ki-lô-mét, ra-đi-ô" },
+        { "xoa": true, "noi": "Dấu chấm phẩy mạnh hơn dấu phẩy, nhẹ hơn dấu chấm. Nó ngăn các phần lớn, khi trong mỗi phần đã có dấu phẩy rồi.", "bang": "**Chấm phẩy**\nTổ một quét lớp, lau bảng**;** tổ hai tưới cây, nhổ cỏ." },
+        { "xoa": true, "noi": "Dấu chấm lửng là ba chấm liền nhau. Có khi nó báo là còn nữa, chưa kể hết.", "bang": "**Chấm lửng**\nChợ có cam, quýt, bưởi, na…" },
+        { "xoa": true, "noi": "Có khi nó cho mình nghe giọng nói. Em đọc câu của Nam xem, sao lại lắm dấu chấm lửng thế?", "bang": "Nam: \"Mẹ ơi… con… lỡ làm vỡ… cái lọ.\"", "cho": 5, "dang": "nghi" },
+        { "xoa": true, "noi": "Nam sợ quá, nói không thành câu. Có khi dấu chấm lửng lại bắt mình đợi, để một điều buồn cười hiện ra ở phía sau.", "bang": "Cả nhà nín thở mở hộp quà. Bên trong là… một chiếc tất." },
+        { "xoa": true, "noi": "Đến lượt em. Câu nào dùng ngoặc kép để tỏ ý mỉa?", "bang": "**Chữ trong ngoặc có ngược với sự thật không?**", "chon": ["Anh \"chăm chỉ\" ấy ngủ tới trưa.", "Bà dặn: \"Nhớ mặc ấm nhé!\"", "Em vừa đọc xong truyện \"Tấm Cám\"."], "dung": 0, "khen": "Chăm chỉ mà ngủ tới trưa! Em thấy hai cái ngoặc đang cười tủm tỉm rồi đấy.", "khen_lai": "Đúng câu này. Bảo chăm mà ngủ tới trưa, thế là nói mỉa.", "sua": [null, "Ở đây ngoặc kép chép đúng lời bà dặn, chẳng mỉa ai cả. Em tìm câu có chữ ngược với sự thật nhé.", "Ngoặc kép ở đây để ghi tên truyện thôi em. Em tìm câu có chữ ngược với sự thật nhé."] },
+        { "xoa": true, "noi": "Dấu câu chẳng có tiếng mà nói được khối chuyện. Viết xong, em nhớ đọc lại cả dấu, kẻo thành phở bò trong ngoặc.", "bang": "**Ngoặc kép – Gạch ngang**\n**Chấm phẩy – Chấm lửng**", "dang": "mung" }
+      ],
+      "ghi_nho": [
+        "**Ngoặc kép:** chép đúng lời, ghi tên tác phẩm, hoặc báo chữ có ý khác, ý mỉa.",
+        "**Gạch ngang:** đánh dấu lời nói, chen lời giải thích, nối hai đầu. Gạch nối thì ngắn hơn, nằm trong từ mượn.",
+        "**Chấm phẩy** ngăn các phần lớn đã có dấu phẩy bên trong.",
+        "**Chấm lửng:** chưa kể hết, nói ngập ngừng, hoặc bắt người đọc đợi."
+      ],
+      "cau": [
+        { "id": "c1", "dang": "ghep", "muc": 1, "de": "Dấu câu ở mỗi chỗ dùng để làm gì?",
+          "cap": [["Bà bảo: \"Đi ngủ đi cháu!\"", "chép đúng lời nói"], ["Vườn có na, ổi, mít…", "chưa kể hết"], ["Hà – lớp trưởng lớp em – hát rất hay.", "chen lời giải thích"], ["tàu Hà Nội – Hải Phòng", "nối hai đầu chặng đường"]],
+          "goi_y": ["Bỏ dấu ấy đi thì câu mất điều gì?"],
+          "giai": ["Ngoặc kép chép lời bà. Chấm lửng báo còn nữa.", "Hai gạch ngang chen lời giải thích Hà là ai. Một gạch ngang nối hai nơi."],
+          "khac": [
+            { "cap": [["Em thích truyện \"Thạch Sanh\".", "ghi tên truyện"], ["\"Con… con xin lỗi mẹ.\"", "lời nói ngập ngừng"], ["– Bác ơi, cho cháu hỏi đường!", "báo có người đang nói"], ["Ông \"siêng năng\" ấy ngủ tới trưa.", "tỏ ý mỉa"]],
+              "goi_y": ["Bỏ dấu ấy đi thì câu mất điều gì?"],
+              "giai": ["Ngoặc kép có khi ghi tên truyện, có khi tỏ ý mỉa.", "Chấm lửng cho nghe giọng ngập ngừng. Gạch đầu dòng báo lời nói."] }
+          ] },
+        { "id": "c2", "dang": "chon", "muc": 1, "de": "Chỗ nào là **dấu gạch nối**?",
+          "dung": "ki-lô-mét",
+          "nhieu": [{ "c": "Huế – Đà Nẵng", "vi": "Dấu này dài, nối hai nơi. Đây là dấu gạch ngang." }, { "c": "– Cháu chào bà ạ!", "vi": "Dấu này đứng đầu dòng, báo lời nói. Đây là dấu gạch ngang." }],
+          "goi_y": ["Gạch nối ngắn, nằm giữa các tiếng của một từ mượn."],
+          "giai": ["\"Ki-lô-mét\" là từ mượn, gạch nối nằm giữa các tiếng."],
+          "khac": [
+            { "de": "Chỗ nào là **dấu gạch ngang**?",
+              "dung": "xe khách Vinh – Huế",
+              "nhieu": [{ "c": "ra-đi-ô", "vi": "Dấu này ngắn, nằm giữa các tiếng của từ mượn. Đây là dấu gạch nối." }, { "c": "vi-ta-min", "vi": "Dấu này ngắn, nằm giữa các tiếng của từ mượn. Đây là dấu gạch nối." }],
+              "goi_y": ["Gạch ngang dài hơn, đứng tách ra khỏi chữ hai bên."],
+              "giai": ["Dấu này nối hai đầu chặng đường: Vinh và Huế."] }
+          ] },
+        { "id": "c3", "dang": "chon", "muc": 2, "de": "Câu nào dùng **dấu chấm phẩy** đúng?",
+          "dung": "Sáng, em học Toán, học Văn; chiều, em đá bóng, tưới cây.",
+          "nhieu": [{ "c": "Em; học Toán rất chăm.", "vi": "Dấu chấm phẩy đã cắt đôi một câu đang liền mạch. Ở đây không cần dấu gì cả." }, { "c": "Hôm nay em học Toán;", "vi": "Hết câu kể thì phải dùng dấu chấm chứ em." }],
+          "goi_y": ["Dấu chấm phẩy ngăn hai phần lớn. Câu nào có hai phần, phần nào cũng có dấu phẩy rồi?"],
+          "giai": ["Phần một là buổi sáng, phần hai là buổi chiều.", "Trong mỗi phần đã có dấu phẩy, nên giữa hai phần dùng chấm phẩy."],
+          "khac": [
+            { "dung": "Bố sửa mái, trát tường; mẹ quét sân, nấu cơm.",
+              "nhieu": [{ "c": "Bố em; sửa mái nhà.", "vi": "Dấu chấm phẩy đã cắt đôi một câu đang liền mạch. Ở đây không cần dấu gì cả." }, { "c": "Bố em sửa mái nhà;", "vi": "Hết câu kể thì phải dùng dấu chấm chứ em." }],
+              "goi_y": ["Dấu chấm phẩy ngăn hai phần lớn. Câu nào có hai phần, phần nào cũng có dấu phẩy rồi?"],
+              "giai": ["Phần một là việc của bố, phần hai là việc của mẹ.", "Trong mỗi phần đã có dấu phẩy, nên giữa hai phần dùng chấm phẩy."] }
+          ] },
+        { "id": "c4", "dang": "tim-loi", "muc": 2, "khong_kiem": true, "de": "Nam ghi xem dấu câu dùng để làm gì. Dòng nào **sai**?",
+          "dong": ["\"Hộp có bút, thước, tẩy…\": chưa kể hết", "Bố hỏi: \"Con ăn chưa?\": chép đúng lời nói", "Người \"hiền lành\" ấy vừa đá con mèo: ghi tên truyện", "\"Cháu… cháu quên rồi ạ.\": lời nói ngập ngừng"],
+          "sai": 2,
+          "sua": "Người \"hiền lành\" ấy vừa đá con mèo: **tỏ ý mỉa**",
+          "vi": ["Đúng: chấm lửng báo trong hộp còn nữa.", "Đúng: ngoặc kép chép lời bố.", null, "Đúng: chấm lửng cho nghe giọng lúng túng."],
+          "goi_y": ["Chữ trong ngoặc kép có ngược với sự thật không?"],
+          "giai": ["Đá con mèo mà gọi là hiền lành thì ngược quá.", "Ngoặc kép ở đây để tỏ ý mỉa."],
+          "khac": [
+            { "de": "Hà ghi xem dấu câu dùng để làm gì. Dòng nào **sai**?",
+              "dong": ["Em đọc bài \"Cảnh khuya\": ghi tên bài", "Ông Tư – bác của Nam – là thợ mộc: chen lời giải thích", "– Mẹ ơi, con đói!: báo có người đang nói", "Tôi mở cửa, thấy… một con ếch: chưa kể hết"],
+              "sai": 3,
+              "sua": "Tôi mở cửa, thấy… một con ếch: **bắt người đọc đợi**",
+              "vi": ["Đúng: ngoặc kép ghi tên bài thơ.", "Đúng: hai gạch ngang chen lời giải thích ông Tư là ai.", "Đúng: gạch đầu dòng báo lời nói.", null],
+              "goi_y": ["Sau dấu chấm lửng, câu còn nói tiếp không?"],
+              "giai": ["Câu còn nói tiếp, lại hiện ra một điều bất ngờ.", "Chấm lửng ở đây bắt người đọc đợi một nhịp."] }
+          ] },
+        { "id": "c5", "dang": "ghep-cau", "muc": 2, "de": "Ghép câu có lời giải thích **chen ở giữa**. Thừa **một** mảnh.",
+          "manh": ["bác Tư", "– thợ mộc giỏi nhất xóm –", "đang đóng", "cái tủ mới"],
+          "thua": [{ "c": "– thợ mộc giỏi nhất xóm", "vi": "Mảnh này mới mở gạch mà quên đóng. Lời chen giữa câu thì phải có gạch ở cả hai đầu." }],
+          "goi_y": ["Lời chen vào giữa câu thì mấy dấu gạch ngang?"],
+          "giai": ["Hai dấu gạch ngang ôm lấy lời giải thích, như hai cánh cửa."],
+          "khac": [
+            { "de": "Ghép câu có **chép lời dặn** của bà. Thừa **một** mảnh.",
+              "manh": ["bà dặn:", "\"Con nhớ", "mang theo", "áo mưa\""],
+              "cach": [],
+              "thua": [{ "c": "áo mưa", "vi": "Mảnh này quên đóng ngoặc kép. Đã mở ngoặc thì phải đóng lại." }],
+              "goi_y": ["Ngoặc kép mở ở mảnh nào? Phải đóng ở mảnh nào?"],
+              "giai": ["Ngoặc kép mở ra trước lời nói, đóng lại khi hết lời nói."] }
+          ] },
+        { "id": "c6", "dang": "chon", "muc": 3, "de": "\"Khốn nạn**…** Ông giáo ơi!**…** Nó có biết gì đâu!\"\n(Nam Cao, Lão Hạc)\nLão Hạc kể chuyện bán con chó. Dấu chấm lửng cho em nghe thấy gì?",
+          "dung": "Tiếng lão nghẹn lại, vừa nói vừa khóc",
+          "nhieu": [{ "c": "Lão còn kể tên nhiều con chó nữa", "vi": "Chấm lửng này đứng sau tiếng kêu than, có phải đang kể một loạt đâu em." }, { "c": "Lão đang nghĩ xem nên nói đùa thế nào", "vi": "Lão vừa bán con chó mình thương nhất, còn lòng nào mà đùa." }],
+          "goi_y": ["Dấu ấy đứng sau tiếng gì? Đọc to lên, nghỉ ở chỗ chấm lửng.", "Người đang đau lòng thì nói liền mạch hay đứt quãng?"],
+          "giai": ["Câu cứ đứt ra từng khúc.", "Đọc nghỉ đúng chỗ, em nghe được cả tiếng nấc của lão."],
+          "khac": [
+            { "de": "\"Nam mở cặp ra trước cả lớp. Bên trong có sách, vở và**…** một con ếch.\"\nDấu chấm lửng ở đây để làm gì?",
+              "dung": "Để người đọc đợi một nhịp, rồi bật cười",
+              "nhieu": [{ "c": "Để báo Nam nói lắp", "vi": "Đây là lời kể, có phải lời Nam nói đâu em." }, { "c": "Để báo trong cặp còn nhiều thứ chưa kể", "vi": "Nếu thế thì chấm lửng phải đứng cuối câu. Ở đây sau nó còn \"một con ếch\" cơ mà." }],
+              "goi_y": ["Sau dấu chấm lửng là thứ gì? Có ai ngờ tới không?", "Bỏ dấu ấy đi, câu còn buồn cười bằng không?"],
+              "giai": ["Sách, vở rồi dừng lại một nhịp, ai cũng chờ.", "Con ếch nhảy ra đúng lúc ấy nên mới buồn cười."] }
+          ] },
+        { "id": "c7", "dang": "chon", "muc": 3, "de": "Nhờ **\"tài nấu nướng\"** của bố, tối qua cả nhà ăn mì gói.\nNgoặc kép ở đây cho biết điều gì?",
+          "dung": "Bố nấu hỏng, người viết trêu bố cho vui",
+          "nhieu": [{ "c": "Bố là đầu bếp nổi tiếng", "vi": "Đầu bếp nổi tiếng mà cả nhà phải ăn mì gói hả em?" }, { "c": "\"Tài nấu nướng\" là tên một quyển sách", "vi": "Nếu là tên sách thì sao lại \"của bố\", lại còn làm cả nhà ăn mì?" }],
+          "goi_y": ["Chữ trong ngoặc khen bố nấu giỏi. Phần sau có đúng thế không?"],
+          "giai": ["Khen có tài mà kết quả là mì gói: ngược hẳn nhau.", "Ngoặc kép báo rằng lời khen ấy là nói trêu."],
+          "khac": [
+            { "de": "Một cửa hàng treo biển: **Thịt \"tươi\" mỗi ngày.**\nKhách đọc xong thì nghĩ gì?",
+              "dung": "Nghi thịt không tươi thật",
+              "nhieu": [{ "c": "Tin là thịt tươi hơn hàng khác", "vi": "Muốn khách tin thì viết thẳng chữ tươi ra. Đặt trong ngoặc kép lại như đang nói ngược." }, { "c": "Biết đó là tên của cửa hàng", "vi": "\"Tươi mỗi ngày\" là nói về thịt chứ đâu phải tên hàng em." }],
+              "goi_y": ["Nhớ lại tấm biển phở bò. Chữ nằm trong ngoặc kép thì nghe thế nào?"],
+              "giai": ["Ngoặc kép báo chữ ấy có ý khác.", "Chủ hàng muốn khen thịt, mà thành ra tự chê. Phải bỏ ngoặc kép đi."] }
+          ] }
+      ]
+    }
+  ]
+}

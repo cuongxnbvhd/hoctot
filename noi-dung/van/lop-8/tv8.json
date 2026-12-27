@@ -1,0 +1,408 @@
+{
+  "id": "tv8", "ten": "Những loại từ hay hỏi", "lop": 8, "sgk": "Ngữ văn 8, tập một, Bài 1, Bài 2; tập hai, Bài 6; Ngữ văn 7, tập một, Bài 3, Bài 5", "mo_ta": "Chữ cho nghe thấy, chữ cho nhìn thấy, mấy chữ bé tí đổi cả thái độ, chữ của từng vùng quê.",
+  "y": [
+    {
+      "id": "a", "ten": "Từ tượng hình, từ tượng thanh",
+      "giang": [
+        { "noi": "Em mở truyện tranh ra, trang nào cũng có mấy chữ to đùng. Thử xoá hết đi xem, đánh nhau mà cứ im như tờ.", "bang": "**RẦM! BỤP! VÈO!**", "dang": "chao" },
+        { "noi": "Mấy chữ ấy để làm gì nhỉ?", "dang": "nghi", "doan": true, "chon": ["Để mình nghe thấy tiếng", "Để kín trang giấy"], "dap": ["Đúng rồi. Giấy thì câm, chữ rầm làm cho nó kêu lên.", "Kín giấy thì vẽ thêm mây cũng được. Mấy chữ ấy để mình đọc mà như nghe thấy tiếng đấy em."] },
+        { "xoa": true, "noi": "Từ bắt chước tiếng của người, của vật, gọi là từ tượng thanh. Thanh là tiếng.", "bang": "**Từ tượng thanh**\nthanh: tiếng\nrì rào, khúc khích, lộp độp" },
+        { "xoa": true, "noi": "Còn từ gợi ra dáng vẻ, hình thù, kiểu đi đứng, gọi là từ tượng hình. Hình là dáng.", "bang": "**Từ tượng hình**\nhình: dáng vẻ\nlom khom, gập ghềnh, tròn xoe" },
+        { "xoa": true, "noi": "Cách chia rất dễ. Nhắm mắt mà vẫn nghe thấy, là tượng thanh. Bịt tai mà vẫn nhìn thấy, là tượng hình.", "bang": "**Nhắm mắt vẫn nghe:** tượng thanh\n**Bịt tai vẫn thấy:** tượng hình" },
+        { "xoa": true, "noi": "Em thử chia ba từ này nhé. Nhắm mắt trước, rồi bịt tai sau.", "bang": "ào ào – khẳng khiu – ngoằn ngoèo", "cho": 6, "dang": "nghi" },
+        { "xoa": true, "noi": "Ào ào thì nhắm mắt vẫn nghe. Khẳng khiu, ngoằn ngoèo thì phải nhìn mới thấy.", "cot": ["**Tượng thanh**\nào ào", "**Tượng hình**\nkhẳng khiu\nngoằn ngoèo"] },
+        { "xoa": true, "noi": "Nhà văn Nam Cao tả lão Hạc khóc, vì vừa phải bán con chó lão thương. Em tìm xem có từ tượng hình nào, tượng thanh nào.", "bang": "\"...cái miệng móm mém của lão mếu như con nít. Lão hu hu khóc...\"\n(Nam Cao, Lão Hạc)", "cho": 8, "dang": "nghi" },
+        { "xoa": true, "noi": "Móm mém cho em thấy cái miệng đã rụng hết răng. Hu hu cho em nghe tiếng khóc. Hai từ thôi mà lão Hạc như ngồi ngay trước mặt.", "bang": "**móm mém:** thấy khuôn mặt già\n**hu hu:** nghe tiếng khóc to" },
+        { "xoa": true, "noi": "Cô viết thử một câu. Câu này khô quá, em thêm hộ cô một tiếng mưa xem nào.", "bang": "Mưa rơi trên mái tôn. Bà chạy ra cất thóc.", "cho": 5, "dang": "nghi" },
+        { "xoa": true, "noi": "Cô thêm rào rào cho em nghe, thêm lom khom cho em thấy. Một câu mà đủ cả tiếng lẫn hình.", "bang": "~~Mưa rơi trên mái tôn. Bà chạy ra cất thóc.~~\nMưa **rào rào** trên mái tôn, bà **lom khom** cất thóc." },
+        { "xoa": true, "noi": "Đến lượt em. Từ nào là từ tượng thanh?", "bang": "**Nhắm mắt mà vẫn nghe thấy**", "chon": ["lênh khênh", "loẹt quẹt", "gầy gò"], "dung": 1, "khen": "Nghe thấy cả đôi dép kéo lê trên sân rồi đấy! Loẹt quẹt là từ tượng thanh.", "khen_lai": "Đúng loẹt quẹt. Nhắm mắt lại vẫn nghe tiếng dép kéo lê.", "sua": ["Lênh khênh là dáng cao mà gầy, phải mở mắt mới thấy. Em nhắm mắt, nghe thử từ khác xem.", null, "Gầy gò thì phải nhìn mới biết, có kêu tiếng nào đâu. Em thử lại nhé."] },
+        { "xoa": true, "noi": "Từ giờ viết văn tả, câu nào im lìm quá thì em cho nó một tiếng, hoặc một dáng. Chữ sẽ tự sống dậy.", "bang": "**Cho nó một tiếng, hoặc một dáng**", "dang": "mung" }
+      ],
+      "ghi_nho": [
+        "**Từ tượng thanh** bắt chước tiếng: rì rào, khúc khích. **Từ tượng hình** gợi dáng vẻ: lom khom, khẳng khiu.",
+        "Nhắm mắt vẫn **nghe** là tượng thanh. Bịt tai vẫn **thấy** là tượng hình.",
+        "Nêu tác dụng thì nói từ ấy cho em **nghe thấy gì, nhìn thấy gì**."
+      ],
+      "cau": [
+        { "id": "a1", "dang": "ghep", "muc": 1, "de": "Mỗi từ tượng hình tả dáng vẻ nào?",
+          "cap": [["**móm mém**", "miệng rụng hết răng"], ["**lom khom**", "cúi còng lưng xuống"], ["**rón rén**", "đi rất khẽ, sợ ai biết"], ["**lênh khênh**", "cao mà gầy, như sắp đổ"]],
+          "goi_y": ["Thử làm theo từng từ xem: lom khom thì lưng thế nào, rón rén thì chân thế nào?"],
+          "giai": ["Móm mém tả cái miệng, lom khom tả cái lưng.", "Rón rén tả bước chân, lênh khênh tả dáng người."],
+          "khac": [
+            { "de": "Mỗi từ tượng thanh là tiếng của cái gì?",
+              "cap": [["**rì rào**", "gió thổi qua hàng cây"], ["**lộp độp**", "mưa rơi trên lá chuối"], ["**khúc khích**", "mấy bạn cười nhỏ với nhau"], ["**ùng oàng**", "sấm nổ đằng xa"]],
+              "goi_y": ["Đọc to từng từ lên. Tiếng ấy to hay nhỏ, nặng hay nhẹ?"],
+              "giai": ["Rì rào nhẹ và đều như gió. Lộp độp từng tiếng như giọt mưa.", "Khúc khích là tiếng cười nhỏ. Ùng oàng to và nặng như sấm."] }
+          ] },
+        { "id": "a2", "dang": "chon", "muc": 1, "de": "Từ nào là **từ tượng hình**?",
+          "dung": "khẳng khiu",
+          "nhieu": [{ "c": "xào xạc", "vi": "Nhắm mắt vẫn nghe tiếng lá khô. Đây là từ tượng thanh." }, { "c": "ầm ầm", "vi": "Nhắm mắt vẫn nghe tiếng to như sấm. Đây là từ tượng thanh." }],
+          "goi_y": ["Bịt tai lại, từ nào vẫn cho em nhìn thấy?"],
+          "giai": ["\"Khẳng khiu\" là gầy, trơ cành, phải nhìn mới thấy."],
+          "khac": [
+            { "de": "Từ nào là **từ tượng thanh**?",
+              "dung": "lạch cạch",
+              "nhieu": [{ "c": "gồ ghề", "vi": "Mặt đường gồ ghề thì phải nhìn mới thấy. Đây là từ tượng hình." }, { "c": "thướt tha", "vi": "Dáng đi thướt tha thì phải nhìn mới thấy. Đây là từ tượng hình." }],
+              "goi_y": ["Nhắm mắt lại, từ nào vẫn cho em nghe thấy?"],
+              "giai": ["\"Lạch cạch\" là tiếng đồ vật cứng chạm nhau."] },
+            { "dung": "khấp khểnh",
+              "nhieu": [{ "c": "thình thịch", "vi": "Nhắm mắt vẫn nghe tiếng chân chạy. Đây là từ tượng thanh." }, { "c": "vù vù", "vi": "Nhắm mắt vẫn nghe tiếng gió thổi. Đây là từ tượng thanh." }],
+              "goi_y": ["Bịt tai lại, từ nào vẫn cho em nhìn thấy?"],
+              "giai": ["\"Khấp khểnh\" là chỗ cao chỗ thấp, phải nhìn mới thấy."] }
+          ] },
+        { "id": "a3", "dang": "chon", "muc": 2, "de": "Chọn từ hợp nhất:\n\"Ông cụ chống gậy, …… bước từng bước qua đường.\"",
+          "dung": "lò dò",
+          "nhieu": [{ "c": "thoăn thoắt", "vi": "\"Thoăn thoắt\" là rất nhanh. Ông cụ chống gậy thì đi nhanh sao được em." }, { "c": "ào ào", "vi": "\"Ào ào\" là tiếng mưa, tiếng gió to. Ông cụ đi có kêu thế đâu." }],
+          "goi_y": ["Ông cụ đi nhanh hay chậm? Cần một tiếng kêu hay một dáng đi?"],
+          "giai": ["\"Lò dò\" là đi chậm, dò từng bước.", "Đọc lên, ta thấy ngay cây gậy và bước chân của ông."],
+          "khac": [
+            { "de": "Chọn từ hợp nhất:\n\"Đêm khuya, chiếc đồng hồ treo tường kêu …… đều đều.\"",
+              "dung": "tích tắc",
+              "nhieu": [{ "c": "ầm ầm", "vi": "\"Ầm ầm\" thì cả nhà dậy hết. Đồng hồ kêu to thế sao được em." }, { "c": "lắc lư", "vi": "\"Lắc lư\" là dáng nghiêng qua nghiêng lại, không phải tiếng kêu." }],
+              "goi_y": ["Chỗ trống đứng sau chữ \"kêu\". Tiếng ấy to hay nhỏ?"],
+              "giai": ["\"Tích tắc\" là tiếng đồng hồ, nhỏ và đều.", "Nghe rõ tiếng ấy thì biết đêm rất yên."] }
+          ] },
+        { "id": "a4", "dang": "tim-loi", "muc": 2, "khong_kiem": true, "de": "Minh xếp các từ in đậm. Dòng nào **sai**?",
+          "dong": ["\"Tiếng suối **róc rách**.\": tượng thanh", "\"Con đường **ngoằn ngoèo**.\": tượng hình", "\"Chị ấy đi **thướt tha**.\": tượng thanh", "\"Cánh cửa kêu **kẽo kẹt**.\": tượng thanh"],
+          "sai": 2,
+          "sua": "\"Chị ấy đi **thướt tha**.\": **tượng hình**",
+          "vi": ["Đúng: nhắm mắt vẫn nghe tiếng suối.", "Đúng: phải nhìn mới thấy con đường uốn lượn.", null, "Đúng: nhắm mắt vẫn nghe tiếng cửa."],
+          "goi_y": ["Với từng từ, thử nhắm mắt rồi thử bịt tai."],
+          "giai": ["\"Thướt tha\" là dáng đi mềm mại, phải nhìn mới thấy.", "Nó chẳng kêu tiếng nào, nên là từ tượng hình."],
+          "khac": [
+            { "de": "Hà xếp các từ in đậm. Dòng nào **sai**?",
+              "dong": ["\"Em bé đi **lẫm chẫm**.\": tượng hình", "\"Bụng em sôi **ùng ục**.\": tượng hình", "\"Cành cây **khẳng khiu**.\": tượng hình", "\"Đàn vịt kêu **cạc cạc**.\": tượng thanh"],
+              "sai": 1,
+              "sua": "\"Bụng em sôi **ùng ục**.\": **tượng thanh**",
+              "vi": ["Đúng: phải nhìn mới thấy bước chân chưa vững.", null, "Đúng: phải nhìn mới thấy cành trơ trụi.", "Đúng: nhắm mắt vẫn nghe tiếng vịt."],
+              "goi_y": ["Với từng từ, thử nhắm mắt rồi thử bịt tai."],
+              "giai": ["Nhắm mắt vẫn nghe tiếng bụng sôi.", "Nên \"ùng ục\" là từ tượng thanh."] }
+          ] },
+        { "id": "a5", "dang": "ghep-cau", "muc": 2, "de": "Ghép câu vừa **thấy dáng**, vừa **nghe tiếng**. Thừa **một** mảnh.",
+          "manh": ["cụ già", "lom khom", "kéo đôi dép", "loẹt quẹt"],
+          "cach": ["lom khom | cụ già | kéo đôi dép | loẹt quẹt", "cụ già | lom khom | loẹt quẹt | kéo đôi dép", "lom khom | cụ già | loẹt quẹt | kéo đôi dép", "loẹt quẹt | cụ già | lom khom | kéo đôi dép"],
+          "thua": [{ "c": "chạy vùn vụt", "vi": "Cụ già lom khom mà chạy vùn vụt thì lạ quá em." }],
+          "goi_y": ["Từ nào cho thấy dáng cụ? Từ nào là tiếng dép?"],
+          "giai": ["\"Lom khom\" cho thấy dáng, \"loẹt quẹt\" cho nghe tiếng dép."],
+          "khac": [
+            { "manh": ["chiếc xe bò", "lắc lư", "qua cầu gỗ", "kêu cọt kẹt"],
+              "cach": ["chiếc xe bò | lắc lư | kêu cọt kẹt | qua cầu gỗ", "chiếc xe bò | kêu cọt kẹt | lắc lư | qua cầu gỗ", "chiếc xe bò | qua cầu gỗ | lắc lư | kêu cọt kẹt", "chiếc xe bò | qua cầu gỗ | kêu cọt kẹt | lắc lư", "lắc lư | chiếc xe bò | qua cầu gỗ | kêu cọt kẹt", "qua cầu gỗ | chiếc xe bò | lắc lư | kêu cọt kẹt", "lắc lư | chiếc xe bò | kêu cọt kẹt | qua cầu gỗ", "lắc lư | qua cầu gỗ | chiếc xe bò | kêu cọt kẹt", "qua cầu gỗ | chiếc xe bò | kêu cọt kẹt | lắc lư", "qua cầu gỗ | lắc lư | chiếc xe bò | kêu cọt kẹt"],
+              "thua": [{ "c": "bay vèo vèo", "vi": "Xe bò đi chậm lắm, bay sao được em." }],
+              "goi_y": ["Từ nào cho thấy dáng xe đi? Từ nào là tiếng bánh xe?"],
+              "giai": ["\"Lắc lư\" cho thấy dáng, \"cọt kẹt\" cho nghe tiếng xe."] }
+          ] },
+        { "id": "a6", "dang": "chon", "muc": 3, "de": "\"Lão **hu hu** khóc...\" (Nam Cao, Lão Hạc)\nSao nhà văn không viết \"Lão khóc\" cho gọn?",
+          "dung": "Để ta nghe được tiếng khóc to, nức nở như trẻ con",
+          "nhieu": [{ "c": "Để câu văn dài thêm một chút", "vi": "Nhà văn không đếm chữ như mình đâu em. Thử bỏ \"hu hu\" đi xem, tai em mất cái gì?" }, { "c": "Để ta biết lão chỉ khóc giả vờ", "vi": "Lão vừa bán con chó mình thương nhất. Khóc thành tiếng thế là đau thật đấy." }],
+          "goi_y": ["Bỏ \"hu hu\" đi, em còn nghe được gì?", "Người già thường khóc thầm. Lão lại khóc thành tiếng, vậy lão đau tới đâu?"],
+          "giai": ["\"Khóc\" chỉ báo tin. \"Hu hu\" cho nghe thấy tiếng.", "Một ông lão mà khóc như đứa trẻ, đau quá không giấu nổi."],
+          "khac": [
+            { "de": "\"**Eo sèo** mặt nước buổi đò đông.\"\n(Trần Tế Xương, Thương vợ)\n\"Eo sèo\" là tiếng kì kèo, lời qua tiếng lại. Sao nhà thơ không viết \"Ồn ào\"?",
+              "dung": "Để ta nghe được cảnh chen chúc, mặc cả mà bà Tú phải chịu",
+              "nhieu": [{ "c": "Để ta thấy mặt nước rất trong và phẳng", "vi": "\"Eo sèo\" là tiếng, nhắm mắt mới nghe ra. Từ này không tả mặt nước đâu em." }, { "c": "Để ta nghe được tiếng hát trên sông", "vi": "Tiếng kì kèo thì đâu phải tiếng hát. Em đọc lại nghĩa của từ trong đề xem." }],
+              "goi_y": ["\"Ồn ào\" thì chợ nào cũng ồn. \"Eo sèo\" cho biết ồn vì chuyện gì?", "Ai đang phải đứng giữa những tiếng ấy?"],
+              "giai": ["\"Ồn ào\" chỉ báo là to tiếng.", "\"Eo sèo\" cho nghe rõ tiếng mặc cả, chen nhau, nên càng thương bà Tú."] }
+          ] },
+        { "id": "a7", "dang": "chon", "muc": 3, "de": "Nam tả buổi trưa vắng ở quê. Câu nào cho người đọc **vừa nghe, vừa thấy**, lại **đúng cảnh vắng**?",
+          "dung": "Cái võng kẽo kẹt, con mèo cuộn tròn vo.",
+          "nhieu": [{ "c": "Tiếng trống thùng thùng, người đi nườm nượp.", "vi": "Có tiếng, có hình đấy, nhưng đây là cảnh hội làng rồi em." }, { "c": "Buổi trưa ở quê rất vắng và rất yên.", "vi": "Câu này chỉ báo tin là vắng. Em chưa nghe được gì, chưa thấy được gì." }],
+          "goi_y": ["Câu nào có một tiếng nhỏ và một dáng nằm im?"],
+          "giai": ["\"Kẽo kẹt\" cho nghe tiếng võng, \"tròn vo\" cho thấy con mèo.", "Nghe được cả tiếng võng thì buổi trưa phải vắng lắm."],
+          "khac": [
+            { "de": "Hà tả phiên chợ Tết đông vui. Câu nào cho người đọc **vừa nghe, vừa thấy**, lại **đúng cảnh vui**?",
+              "dung": "Người chen nườm nượp, tiếng mời chào í ới.",
+              "nhieu": [{ "c": "Lá khô xào xạc, sân chợ trống huơ trống hoác.", "vi": "Có tiếng, có hình đấy, nhưng đây là lúc chợ tan rồi em." }, { "c": "Phiên chợ Tết rất đông và rất vui.", "vi": "Câu này chỉ báo tin là vui. Em chưa nghe được gì, chưa thấy được gì." }],
+              "goi_y": ["Câu nào có tiếng người gọi nhau và dáng người chen nhau?"],
+              "giai": ["\"Nườm nượp\" cho thấy dòng người, \"í ới\" cho nghe tiếng gọi.", "Cả hai đều hợp với chợ Tết."] }
+          ] }
+      ],
+      "viet": {
+        "ghep": "Em ghép các mảnh thành câu **Thấy**. Có **một** mảnh thừa đấy.",
+        "hoi": ["Em chọn từ nào để viết?", "Đọc tới đó, em nghe gì, thấy gì?", "Em thấy điều khác"],
+        "khung": [
+          { "ten": "Tên", "viec": "Từ tượng hình hay tượng thanh? Chép đúng từ ấy, đặt trong ngoặc kép." },
+          { "ten": "Chọn", "viec": "Từ ấy tả dáng vẻ gì, tiếng gì, của ai?" },
+          { "ten": "Thấy", "viec": "Đọc lên, em hình dung ra gì, thương ai, thích gì?", "dau": "Em thấy …" }
+        ],
+        "goi_y": [
+          "Chưa biết loại nào thì nhắm mắt: còn nghe thấy là tượng thanh.",
+          "Bí câu Chọn thì nói nghĩa của từ ấy ra: từ ấy là dáng …, là tiếng …",
+          "Bí câu Thấy thì chép câu vừa ghép, đổi vài chữ cho đúng ý em."
+        ],
+        "soat": [
+          "Có gọi tên: từ tượng hình hay từ tượng thanh.",
+          "Có chép đúng từ ấy, đặt trong ngoặc kép.",
+          "Có nói từ ấy tả dáng gì, tiếng gì, của ai.",
+          "Không có câu nào kiểu \"gợi hình, gợi cảm\".",
+          "Đầu câu viết hoa, cuối câu có dấu chấm."
+        ],
+        "uu_tien": [2, 1, 0],
+        "muc": [
+          { "ten": "Gọi đúng tên", "dat": "\"hu hu\" là từ tượng thanh; \"móm mém\", \"lập loè\", \"lóng lánh\" là từ tượng hình. Có chép từ ấy trong ngoặc kép.", "chua": "gọi lẫn hai loại, hoặc không chép từ nào ra.", "khen": "Con gọi đúng loại từ, chép cũng rất cẩn thận.", "sua": "Con thử nhắm mắt xem từ ấy còn nghe thấy không, rồi gọi lại tên nhé.", "sua_ngan": "nhắm mắt thử xem còn nghe thấy không, rồi gọi lại tên" },
+          { "ten": "Nói nghĩa của từ", "dat": "nói rõ từ ấy là dáng vẻ gì hoặc tiếng gì, của ai, của vật nào.", "chua": "chỉ viết \"từ này rất gợi hình\", không nói gợi ra cái gì.", "khen": "Con hiểu từ này rất kĩ, nói ra được cả dáng vẻ của nó.", "sua": "Con viết thêm từ ấy tả dáng gì, tiếng gì, của ai nhé.", "sua_ngan": "viết thêm từ ấy tả dáng gì, tiếng gì, của ai" },
+          { "ten": "Nói mình thấy gì", "dat": "có một hình ảnh, một âm thanh hoặc một tình cảm rõ ràng hiện ra khi đọc.", "chua": "chỉ viết \"gợi hình, gợi cảm, rất hay\".", "khen": "Bố mẹ đọc câu cuối của con mà như thấy cảnh ấy trước mắt.", "sua": "Con đổi chữ \"gợi hình, gợi cảm\" thành điều con thấy trong đầu nhé.", "sua_ngan": "đổi \"gợi hình, gợi cảm\" thành điều em thấy trong đầu" }
+        ],
+        "de": [
+          { "hoi": "Nêu tác dụng của một từ tượng hình hoặc tượng thanh trong đoạn này.", "doc": "Cái đầu lão ngoẹo về một bên và cái miệng móm mém của lão mếu như con nít. Lão hu hu khóc...\n(Nam Cao, Lão Hạc)",
+            "phe": [
+              { "ten": "Từ \"móm mém\"",
+                "mau": ["Nhà văn dùng từ tượng hình \"móm mém\".", "Từ ấy tả cái miệng đã rụng hết răng của lão Hạc.", "Em thấy một ông cụ rất già, khổ cả đời, giờ mếu máo như đứa trẻ."],
+                "li": [
+                  { "c": "Khuôn mặt già nua", "manh": ["em thấy", "khuôn mặt lão Hạc", "nhăn nheo, hõm lại"], "cach": ["khuôn mặt lão Hạc | em thấy | nhăn nheo, hõm lại"], "thua": [{ "c": "rất là gợi hình", "vi": "\"Rất là gợi hình\" là khen suông. Em tìm mảnh cho thấy khuôn mặt ấy trông thế nào." }] },
+                  { "c": "Muốn dỗ dành lão", "manh": ["em chỉ muốn", "nắm tay lão", "mà dỗ dành"], "thua": [{ "c": "vô cùng đặc sắc", "vi": "\"Vô cùng đặc sắc\" là khen suông. Em tìm mảnh cho biết mình muốn làm gì cho lão." }] }
+                ] },
+              { "ten": "Từ \"hu hu\"",
+                "mau": ["Nhà văn dùng từ tượng thanh \"hu hu\".", "Đó là tiếng khóc to, nức nở, không kìm lại được.", "Em thấy lão thương con chó như thương người nhà, bán nó đi mà đau xé lòng."],
+                "li": [
+                  { "c": "Tiếng khóc vỡ ra", "manh": ["em nghe", "tiếng khóc của lão", "vỡ ra, không kìm được"], "thua": [{ "c": "rất là gợi cảm", "vi": "\"Rất là gợi cảm\" là khen suông. Em tìm mảnh cho biết tiếng khóc nghe thế nào." }] },
+                  { "c": "Khóc như đứa trẻ", "manh": ["em thấy", "ông lão ấy khóc", "như đứa trẻ lạc mẹ"], "cach": ["ông lão ấy khóc | em thấy | như đứa trẻ lạc mẹ"], "thua": [{ "c": "vô cùng sinh động", "vi": "\"Vô cùng sinh động\" là khen suông. Em tìm mảnh cho thấy lão khóc thế nào." }] }
+                ] }
+            ] },
+          { "hoi": "Nêu tác dụng của một từ tượng hình trong bốn câu thơ này.", "doc": "Năm gian nhà cỏ thấp le te\nNgõ tối đêm sâu đóm lập loè\nLưng giậu phất phơ màu khói nhạt\nLàn ao lóng lánh bóng trăng loe.\n(Nguyễn Khuyến, Thu ẩm)",
+            "phe": [
+              { "ten": "Từ \"lập loè\"",
+                "mau": ["Nhà thơ dùng từ tượng hình \"lập loè\".", "Từ ấy tả ánh sáng đom đóm lúc loé lên, lúc tắt đi trong ngõ tối.", "Em thấy đêm quê rất tối và rất yên, chỉ có mấy đốm sáng bay qua."],
+                "li": [
+                  { "c": "Mấy đốm sáng nhỏ xíu", "manh": ["em thấy", "mấy đốm sáng nhỏ", "chớp tắt trong ngõ"], "thua": [{ "c": "rất là gợi hình", "vi": "\"Rất là gợi hình\" là khen suông. Em tìm mảnh cho thấy ánh sáng ấy thế nào." }] },
+                  { "c": "Đêm quê yên ắng", "manh": ["em thấy", "đêm quê", "tối và yên như ngủ"], "cach": ["đêm quê | em thấy | tối và yên như ngủ"], "thua": [{ "c": "vô cùng hấp dẫn", "vi": "\"Vô cùng hấp dẫn\" là khen suông. Em tìm mảnh cho thấy đêm ấy thế nào." }] }
+                ] },
+              { "ten": "Từ \"lóng lánh\"",
+                "mau": ["Nhà thơ dùng từ tượng hình \"lóng lánh\".", "Từ ấy tả mặt ao rung rinh, phản chiếu ánh trăng.", "Em thấy cả mặt ao như rắc bạc, đẹp mà vắng người."],
+                "li": [
+                  { "c": "Mặt ao như rắc bạc", "manh": ["em thấy", "cả mặt ao", "như được rắc bạc"], "cach": ["cả mặt ao | em thấy | như được rắc bạc"], "thua": [{ "c": "rất là đặc sắc", "vi": "\"Rất là đặc sắc\" là khen suông. Em tìm mảnh cho thấy mặt ao trông thế nào." }] },
+                  { "c": "Trăng vỡ trên sóng nhỏ", "manh": ["ánh trăng", "vỡ ra thành nhiều mảnh", "trên mặt nước"], "cach": ["trên mặt nước | ánh trăng | vỡ ra thành nhiều mảnh", "ánh trăng | trên mặt nước | vỡ ra thành nhiều mảnh"], "thua": [{ "c": "vô cùng gợi cảm", "vi": "\"Vô cùng gợi cảm\" là khen suông. Em tìm mảnh cho thấy ánh trăng thế nào." }] }
+                ] }
+            ] }
+        ]
+      }
+    },
+    {
+      "id": "b", "ten": "Số từ, phó từ, trợ từ, thán từ",
+      "giang": [
+        { "noi": "Nam khoe với mẹ: con ăn có hai bát thôi. Em Na mách luôn: anh ăn những hai bát! Cùng là hai bát, sao nghe khác hẳn nhau?", "bang": "ăn **có** hai bát\năn **những** hai bát", "dang": "chao" },
+        { "noi": "Câu nào nghe như chê ăn nhiều?", "dang": "nghi", "doan": true, "chon": ["Ăn những hai bát", "Ăn có hai bát"], "dap": ["Đúng rồi. Một chữ bé tí mà đổi cả thái độ của người nói.", "Em đọc to lên xem. Có hai bát thôi, nghe như còn thòm thèm. Câu có chữ những mới là chê nhiều."] },
+        { "xoa": true, "noi": "Những chữ bé tí như thế, đề hay bảo em gọi tên. Hôm nay mình làm quen bốn loại, nhận ra được là đủ.", "bang": "**số từ – phó từ – trợ từ – thán từ**" },
+        { "xoa": true, "noi": "Số từ dễ nhất. Nó chỉ bao nhiêu, hoặc thứ mấy.", "bang": "**Số từ**\n**ba** con gà, **hai mươi** bạn\nbàn thứ **hai**, lớp **sáu**" },
+        { "xoa": true, "noi": "Phó từ đi kèm một việc hay một đặc điểm. Nó nói thêm: đã hay chưa, có hay không, nhiều hay ít.", "bang": "**Phó từ**\n**đã** ăn, **đang** ngủ, **sẽ** về\n**không** khóc, **đừng** chạy, **rất** vui" },
+        { "xoa": true, "noi": "Trợ từ là chữ có, chữ những lúc nãy. Nó để nhấn mạnh, hoặc để lộ ra người nói đang nghĩ gì.", "bang": "**Trợ từ**\năn **những** hai bát\n**chính** Nam làm\n**ngay cả** bà cũng cười" },
+        { "xoa": true, "noi": "Thán từ là tiếng bật ra khi vui, khi đau, khi giật mình, hoặc tiếng để gọi, để đáp.", "bang": "**Thán từ**\n**Ôi**, đẹp quá!\n**Này**, đợi tớ với!\n**Vâng**, con làm ngay ạ." },
+        { "xoa": true, "noi": "Trợ từ khó nhận nhất, nên cô cho em phép thử. Bỏ chữ ấy đi, xem câu mất cái gì.", "bang": "**Chính** Nam làm vỡ cái lọ.", "cho": 5, "dang": "nghi" },
+        { "xoa": true, "noi": "Vẫn là Nam làm vỡ lọ. Chỉ mất cái giọng chỉ tay: đúng cậu này, không phải ai khác. Mất giọng mà không mất chuyện, thì là trợ từ.", "bang": "~~Chính~~ Nam làm vỡ cái lọ.\nCòn nguyên **chuyện**, chỉ mất **giọng**: trợ từ" },
+        { "xoa": true, "noi": "Coi chừng chữ những. Những bông hoa thì chỉ là nhiều hoa thôi. Những hai bát, đứng trước con số, thì mới là trợ từ.", "bang": "**những** bông hoa: nhiều hoa\năn **những** hai bát: chê là nhiều" },
+        { "xoa": true, "noi": "Đến lượt em. Ối, đau quá! Chữ ối là loại từ nào?", "bang": "\"**Ối**, đau quá!\"", "chon": ["phó từ", "trợ từ", "thán từ"], "dung": 2, "khen": "Ối một tiếng là bật ra ngay, chẳng kịp nghĩ. Đúng là thán từ!", "khen_lai": "Chuẩn thán từ rồi. Tiếng bật ra khi đau, khi giật mình.", "sua": ["Phó từ phải đi kèm một việc, như đã ăn, đang ngủ. Ối thì đứng một mình, bật ra khi đau cơ mà.", "Trợ từ nhấn vào chữ đứng ngay sau nó. Ối thì đứng riêng, có dấu phẩy ngăn ra. Em nghĩ lại nhé.", null] },
+        { "xoa": true, "noi": "Không phải học thuộc cả danh sách đâu. Gặp chữ bé tí, em cứ hỏi: đếm, đi kèm, nhấn giọng, hay bật ra thành tiếng?", "bang": "**Đếm:** số từ\n**Đi kèm một việc:** phó từ\n**Nhấn giọng:** trợ từ\n**Bật ra thành tiếng:** thán từ", "dang": "dong-vien" }
+      ],
+      "ghi_nho": [
+        "**Số từ:** ba, hai mươi, thứ nhất. **Phó từ:** đã, đang, sẽ, không, rất, đừng.",
+        "**Trợ từ:** những, có, chính, ngay cả. Bỏ đi thì còn nguyên chuyện, chỉ mất **giọng**.",
+        "**Thán từ:** ôi, ối, này, vâng. Tiếng bật ra, tiếng gọi, tiếng đáp."
+      ],
+      "cau": [
+        { "id": "b1", "dang": "ghep", "muc": 1, "de": "Chữ in đậm thuộc loại từ nào?",
+          "cap": [["Nhà em có **ba** con mèo.", "số từ"], ["Bà **đang** ngủ trưa.", "phó từ"], ["**Ngay cả** ông cũng bật cười.", "trợ từ"], ["**Ôi**, trăng sáng quá!", "thán từ"]],
+          "goi_y": ["Chữ ấy để đếm, để đi kèm một việc, để nhấn giọng, hay bật ra thành tiếng?"],
+          "giai": ["\"Ba\" để đếm. \"Đang\" đi kèm việc ngủ.", "\"Ngay cả\" nhấn giọng. \"Ôi\" bật ra vì thấy đẹp."],
+          "khac": [
+            { "cap": [["Em ngồi ở bàn thứ **hai**.", "số từ"], ["Mai em **sẽ** dậy sớm.", "phó từ"], ["Cậu ấy ăn **những** năm cái bánh.", "trợ từ"], ["**Này**, cho tớ mượn bút!", "thán từ"]],
+              "goi_y": ["Chữ ấy để đếm, để đi kèm một việc, để nhấn giọng, hay bật ra thành tiếng?"],
+              "giai": ["\"Hai\" chỉ thứ mấy. \"Sẽ\" đi kèm việc dậy.", "\"Những\" đứng trước con số, chê là nhiều. \"Này\" là tiếng gọi."] }
+          ] },
+        { "id": "b2", "dang": "chon", "muc": 1, "de": "Câu nào có **thán từ**?",
+          "dung": "Vâng, cháu hiểu rồi ạ.",
+          "nhieu": [{ "c": "Cháu đã hiểu bài này rồi.", "vi": "\"Đã\" đi kèm việc hiểu, là phó từ. Không có tiếng nào bật ra để gọi hay đáp." }, { "c": "Chính cháu làm bài này đấy.", "vi": "\"Chính\" để nhấn giọng, là trợ từ." }],
+          "goi_y": ["Câu nào có tiếng gọi, tiếng đáp, hay tiếng kêu đứng riêng?"],
+          "giai": ["\"Vâng\" là tiếng đáp, đứng riêng, có dấu phẩy ngăn ra."],
+          "khac": [
+            { "de": "Câu nào có **số từ**?",
+              "dung": "Bố vừa đóng sáu cái ghế.",
+              "nhieu": [{ "c": "Bố đóng nhiều ghế lắm.", "vi": "\"Nhiều\" không cho biết đúng con số nào." }, { "c": "Bố đang đóng ghế ngoài sân.", "vi": "\"Đang\" đi kèm việc đóng, là phó từ." }],
+              "goi_y": ["Câu nào có con số?"],
+              "giai": ["\"Sáu\" cho biết có bao nhiêu cái ghế."] },
+            { "de": "Câu nào có **phó từ**?",
+              "dung": "Em đừng trèo cây nhé.",
+              "nhieu": [{ "c": "Em trèo cây bưởi.", "vi": "Không có chữ nào đi kèm việc trèo để nói thêm." }, { "c": "Ối, em ngã!", "vi": "\"Ối\" là tiếng kêu, là thán từ." }],
+              "goi_y": ["Tìm chữ đứng ngay trước một việc làm, để nói thêm về việc ấy."],
+              "giai": ["\"Đừng\" đi kèm việc trèo, để can ngăn."] }
+          ] },
+        { "id": "b3", "dang": "chon", "muc": 2, "de": "Câu nào tỏ ý **chê là nhiều, là đắt**?",
+          "dung": "Đôi dép này giá những ba trăm nghìn.",
+          "nhieu": [{ "c": "Đôi dép này giá có ba trăm nghìn.", "vi": "Chữ \"có\" làm cho con số nghe nhỏ lại. Người này thấy rẻ." }, { "c": "Đôi dép này giá ba trăm nghìn.", "vi": "Câu này chỉ báo giá, chưa lộ ra người nói nghĩ gì." }],
+          "goi_y": ["Trợ từ nào làm con số nghe to lên?"],
+          "giai": ["\"Những\" đứng trước con số thì chê là nhiều.", "\"Có\" đứng trước con số thì coi là ít."],
+          "khac": [
+            { "de": "Câu nào tỏ ý **coi là ít**?",
+              "dung": "Cả tối nó học có mười phút.",
+              "nhieu": [{ "c": "Cả tối nó học những ba tiếng.", "vi": "Chữ \"những\" làm cho con số nghe to lên. Người này thấy nhiều." }, { "c": "Cả tối nó học ba mươi phút.", "vi": "Câu này chỉ báo thời gian, chưa lộ ra người nói nghĩ gì." }],
+              "goi_y": ["Trợ từ nào làm con số nghe nhỏ lại?"],
+              "giai": ["\"Có\" đứng trước con số thì coi là ít.", "\"Những\" đứng trước con số thì coi là nhiều."] }
+          ] },
+        { "id": "b4", "dang": "tim-loi", "muc": 2, "khong_kiem": true, "de": "Hà gọi tên loại từ in đậm. Dòng nào **sai**?",
+          "dong": ["\"Hoa **rất** thơm.\": phó từ", "\"**Đừng** khóc nữa em.\": phó từ", "\"**Những** bông hoa đã nở.\": trợ từ", "\"**Chính** mắt tớ thấy.\": trợ từ"],
+          "sai": 2,
+          "sua": "\"**Những** bông hoa đã nở.\": chỉ **nhiều bông hoa**, không phải trợ từ",
+          "vi": ["Đúng: đi kèm chữ \"thơm\", nói nhiều hay ít.", "Đúng: đi kèm việc khóc, để can ngăn.", null, "Đúng: nhấn giọng, tận mắt thấy chứ không nghe ai kể."],
+          "goi_y": ["Bỏ thử chữ in đậm. Dòng nào mất cả nghĩa chứ không chỉ mất giọng?"],
+          "giai": ["Bỏ \"những\" thì không còn biết là nhiều bông.", "Phải đứng trước con số để tỏ ý chê nhiều thì mới là trợ từ."],
+          "khac": [
+            { "de": "Nam gọi tên loại từ in đậm. Dòng nào **sai**?",
+              "dong": ["\"**Than ôi**, vỡ mất rồi!\": trợ từ", "\"Em **chưa** ăn cơm.\": phó từ", "\"**Hai** quyển vở mới.\": số từ", "\"**Ngay cả** thầy cũng ngạc nhiên.\": trợ từ"],
+              "sai": 0,
+              "sua": "\"**Than ôi**, vỡ mất rồi!\": **thán từ**",
+              "vi": [null, "Đúng: đi kèm việc ăn, nói là còn chưa.", "Đúng: cho biết có bao nhiêu quyển.", "Đúng: nhấn giọng, đến thầy mà cũng thế."],
+              "goi_y": ["Chữ nào đứng riêng, bật ra thành tiếng?"],
+              "giai": ["\"Than ôi\" bật ra vì tiếc, đứng riêng, có dấu phẩy ngăn ra.", "Nên nó là thán từ."] }
+          ] },
+        { "id": "b5", "dang": "ghep-cau", "muc": 2, "de": "Mẹ gọi: \"Nam ơi, đang làm gì đấy?\"\nGhép câu đáp, có **thán từ để đáp**. Thừa **một** mảnh.",
+          "manh": ["vâng,", "con đang", "dọn phòng", "đây ạ"],
+          "thua": [{ "c": "ối,", "vi": "\"Ối\" là tiếng kêu khi đau, khi giật mình. Mẹ gọi thì phải đáp chứ em." }],
+          "goi_y": ["Hai mảnh đều là thán từ. Mảnh nào dùng để đáp lời?"],
+          "giai": ["\"Vâng\" là tiếng đáp lễ phép.", "\"Ối\" là tiếng kêu, dùng ở đây thì mẹ giật mình."],
+          "khac": [
+            { "de": "Ghép câu có trợ từ, nhấn rằng **đúng bà, không phải ai khác**. Thừa **một** mảnh.",
+              "manh": ["chính bà", "đã trồng", "cây bưởi này", "từ hồi còn trẻ"],
+              "cach": ["từ hồi còn trẻ | chính bà | đã trồng | cây bưởi này", "chính bà | từ hồi còn trẻ | đã trồng | cây bưởi này", "cây bưởi này | chính bà | đã trồng | từ hồi còn trẻ", "cây bưởi này | chính bà | từ hồi còn trẻ | đã trồng"],
+              "thua": [{ "c": "cả bà", "vi": "\"Cả bà\" là bà cùng làm với người khác nữa. Mình đang nhấn riêng một mình bà cơ mà." }],
+              "goi_y": ["Trợ từ nào chỉ tay đúng vào một người?"],
+              "giai": ["\"Chính\" chỉ đúng một người, không phải ai khác."] }
+          ] },
+        { "id": "b6", "dang": "chon", "muc": 3, "de": "Chữ **\"có\"** ở câu nào là **trợ từ**?",
+          "dung": "Em ngủ có năm phút mà tỉnh hẳn.",
+          "nhieu": [{ "c": "Em có năm cái bút chì.", "vi": "Bỏ \"có\" đi thì câu hỏng: \"Em năm cái bút chì\". Ở đây \"có\" là của mình." }, { "c": "Trong hộp có kẹo.", "vi": "Bỏ \"có\" đi thì còn \"Trong hộp kẹo\", mất hẳn chuyện. Ở đây \"có\" cho biết kẹo nằm trong hộp." }],
+          "goi_y": ["Bỏ chữ \"có\" ở từng câu. Câu nào còn nguyên chuyện, chỉ mất giọng?"],
+          "giai": ["\"Em ngủ năm phút mà tỉnh hẳn\": vẫn đúng chuyện.", "Chữ \"có\" chỉ thêm giọng: năm phút là ít."],
+          "khac": [
+            { "de": "Chữ **\"những\"** ở câu nào là **trợ từ**?",
+              "dung": "Tối qua Nam giải những mười bài toán.",
+              "nhieu": [{ "c": "Những bài toán này khó quá.", "vi": "\"Những\" ở đây chỉ nhiều bài, không đứng trước con số nào để tỏ ý khen chê." }, { "c": "Em nhớ những ngày mưa ở quê.", "vi": "\"Những\" ở đây chỉ nhiều ngày, không để nhấn giọng." }],
+              "goi_y": ["Bỏ chữ \"những\" ở từng câu. Câu nào còn nguyên chuyện, chỉ mất giọng?"],
+              "giai": ["\"Tối qua Nam giải mười bài toán\": vẫn đúng chuyện.", "Chữ \"những\" chỉ thêm giọng: mười bài là nhiều."] }
+          ] },
+        { "id": "b7", "dang": "chon", "muc": 3, "de": "\"**Hỡi** cô tát nước bên đàng\nSao cô múc ánh trăng vàng đổ đi?\" (Ca dao)\nThán từ \"hỡi\" cho em nghe thấy điều gì?",
+          "dung": "Lời gọi tình tứ của chàng trai muốn làm quen",
+          "nhieu": [{ "c": "Tiếng kêu vì chàng trai giật mình", "vi": "Giật mình thì kêu \"ối\", \"ơ\". \"Hỡi\" là tiếng để gọi em ạ." }, { "c": "Lời ra lệnh, bắt cô gái dừng tay", "vi": "Câu sau khen cô múc cả ánh trăng, nghe có giống ra lệnh không em?" }],
+          "goi_y": ["\"Hỡi\" là tiếng kêu hay tiếng gọi?", "Câu sau nói chuyện gì? Nghe giận hay nghe khen?"],
+          "giai": ["\"Hỡi\" là tiếng gọi, nghe trang trọng và tha thiết.", "Gọi như thế rồi khen ánh trăng, chàng trai làm quen khéo lắm."],
+          "khac": [
+            { "de": "\"**Ngay cả** con vẹt cũng thuộc bài hát của Nam.\"\nTrợ từ \"ngay cả\" cho em biết người nói nghĩ gì?",
+              "dung": "Nam hát nhiều tới mức khó tin",
+              "nhieu": [{ "c": "Chỉ có mỗi con vẹt thuộc bài hát", "vi": "Nếu chỉ mỗi con vẹt thì phải nói \"chỉ con vẹt\". \"Ngay cả\" thì mọi người đều thuộc rồi." }, { "c": "Con vẹt hát hay hơn Nam", "vi": "Câu chỉ nói con vẹt thuộc bài, không so ai hát hay hơn." }],
+              "goi_y": ["Bỏ \"ngay cả\" đi, câu mất cái giọng gì?", "Đến con vẹt mà cũng thuộc, vậy mọi người trong nhà thì sao?"],
+              "giai": ["\"Ngay cả\" nhấn vào chuyện khó tin nhất.", "Con vẹt còn thuộc thì ai mà chẳng thuộc, đủ biết Nam hát nhiều cỡ nào."] }
+          ] }
+      ]
+    },
+    {
+      "id": "c", "ten": "Từ địa phương, biệt ngữ",
+      "giang": [
+        { "noi": "Nam vào miền Nam chơi. Dì bảo: con lấy trái thơm cho dì. Nam cúi ngửi hết cả mâm quả, trái nào cũng thơm, biết lấy trái nào?", "bang": "Dì: \"Con lấy **trái thơm** cho dì!\"", "dang": "chao" },
+        { "noi": "Trái thơm là quả gì em nhỉ?", "dang": "nghi", "doan": true, "chon": ["Quả dứa", "Quả nào có mùi thơm"], "dap": ["Đúng rồi. Trong Nam gọi quả dứa là trái thơm.", "Nam cũng nghĩ thế nên mới đi ngửi cả mâm. Trong Nam, trái thơm là quả dứa đấy em."] },
+        { "xoa": true, "noi": "Từ chỉ dùng ở một vùng, gọi là từ ngữ địa phương. Từ mà cả nước đều hiểu, gọi là từ toàn dân.", "cot": ["**Địa phương**\ntrái thơm\nbắp\nheo", "**Toàn dân**\nquả dứa\nngô\nlợn"] },
+        { "xoa": true, "noi": "Miền Trung có mấy chữ nghe rất ngộ. Mô là đâu, tê là kia, răng là sao, rứa là thế. Đi mô rứa, tức là đi đâu thế.", "bang": "**mô:** đâu – **tê:** kia\n**răng:** sao – **rứa:** thế\nĐi mô rứa? = Đi đâu thế?" },
+        { "xoa": true, "noi": "Giờ em đọc câu ca dao này, xem mình tự hiểu được không nhé.", "bang": "\"Đứng bên **ni** đồng, ngó bên **tê** đồng, mênh mông bát ngát...\"\n(Ca dao)", "cho": 6, "dang": "nghi" },
+        { "xoa": true, "noi": "Ni là này, tê là kia. Đổi thành này với kia thì vẫn hiểu. Nhưng mất giọng cô gái miền Trung, tiếc lắm.", "bang": "**ni:** này – **tê:** kia\nGiữ lại thì nghe được **giọng quê**" },
+        { "xoa": true, "noi": "Từ địa phương không xấu, chỉ cần đúng chỗ. Lời nhân vật thì nên giữ. Bài làm cho người khắp nơi đọc thì nên đổi.", "bang": "**Nên giữ:** lời nhân vật, chuyện với người cùng quê\n**Nên đổi:** bài làm, đơn từ, người nơi khác đọc" },
+        { "xoa": true, "noi": "Lại có những từ chỉ một nhóm người hiểu với nhau. Học trò hay nói trúng tủ, ăn ngỗng. Đó là biệt ngữ xã hội.", "bang": "**Biệt ngữ xã hội**\n**trúng tủ:** gặp đúng bài đã học\n**ăn ngỗng:** bị điểm hai" },
+        { "xoa": true, "noi": "Nam kể với bà: hôm nay cháu trúng tủ bà ạ! Bà hốt hoảng: tủ nào đổ, có đau lắm không cháu?", "bang": "Nam: \"Cháu **trúng tủ** bà ạ!\"\nBà: \"Tủ nào đổ, có đau không cháu?\"", "cho": 3 },
+        { "xoa": true, "noi": "Cô chữa cho Nam nhé. Nói với bà thì chọn chữ bà nghe là hiểu, bà mới mừng cùng mình được.", "bang": "\"Cháu ~~trúng tủ~~ **gặp đúng bài đã học** bà ạ!\"" },
+        { "xoa": true, "noi": "Đến lượt em. Viết bài kiểm tra để ai đọc cũng hiểu, em chọn câu nào?", "bang": "**Người đọc có thể ở bất cứ đâu**", "chon": ["Mẹ em đi chợ mua ngô và dứa.", "Mẹ em đi chợ mua bắp và thơm.", "Mẹ em đi chợ, vớ được mánh ngô với dứa."], "dung": 0, "khen": "Ở đâu đọc cũng hiểu ngay. Viết bài mà nghĩ cho người đọc như thế là rất đáng khen!", "khen_lai": "Câu này thì cả nước đều hiểu, không ai phải đoán.", "sua": [null, "Câu này nghe rất thân, kể chuyện ở nhà thì hay. Nhưng có nơi đọc lên lại phải đoán thơm là gì đấy em.", "Vớ được mánh là chữ của riêng một nhóm người. Cô giáo đọc xong lại phải đi hỏi mất."] },
+        { "xoa": true, "noi": "Đi đâu nghe chữ lạ, đừng cười người ta. Hỏi một câu, em có thêm một chữ mới, lại có thêm một người bạn.", "bang": "**Đúng người – Đúng chỗ – Đúng chữ**", "dang": "mung" }
+      ],
+      "ghi_nho": [
+        "**Từ ngữ địa phương** chỉ dùng ở một vùng: trái thơm, bắp, mô, tê, răng, rứa.",
+        "**Biệt ngữ xã hội** chỉ một nhóm người hiểu: trúng tủ, ăn ngỗng.",
+        "Lời nhân vật thì **nên giữ**. Bài làm, đơn từ thì **nên đổi** sang từ toàn dân."
+      ],
+      "cau": [
+        { "id": "c1", "dang": "ghep", "muc": 1, "de": "Nối từ địa phương với từ toàn dân cùng nghĩa.",
+          "cap": [["**heo**", "lợn"], ["**bắp**", "ngô"], ["**trái thơm**", "quả dứa"], ["**chén** (ăn cơm)", "bát"]],
+          "goi_y": ["Nghĩ tới lời người miền Nam nói trong bữa cơm."],
+          "giai": ["Miền Nam gọi lợn là heo, ngô là bắp.", "Quả dứa là trái thơm, bát ăn cơm là chén."],
+          "khac": [
+            { "cap": [["**mô**", "đâu"], ["**tê**", "kia"], ["**răng**", "sao"], ["**rứa**", "thế"]],
+              "goi_y": ["Nhớ lại câu \"Đi mô rứa?\" cô vừa giảng."],
+              "giai": ["Đi mô rứa: đi đâu thế.", "Bên tê: bên kia. Răng khóc: sao khóc."] }
+          ] },
+        { "id": "c2", "dang": "chon", "muc": 1, "de": "Bà ở Huế hỏi: \"Con đi **mô rứa**?\"\nBà hỏi gì?",
+          "dung": "Con đi đâu thế?",
+          "nhieu": [{ "c": "Con đi bao giờ thế?", "vi": "\"Mô\" hỏi về một chỗ, không hỏi giờ giấc." }, { "c": "Con đi với ai thế?", "vi": "\"Mô\" hỏi về một chỗ, không hỏi người đi cùng." }],
+          "goi_y": ["\"Mô\" là đâu. \"Rứa\" là thế."],
+          "giai": ["Con đi đâu thế: \"mô\" là đâu, \"rứa\" là thế."],
+          "khac": [
+            { "de": "Bà ở Huế hỏi: \"**Răng** con khóc?\"\nBà hỏi gì?",
+              "dung": "Sao con khóc?",
+              "nhieu": [{ "c": "Con đau răng à?", "vi": "Nghe thì giống thế, nhưng \"răng\" trong tiếng miền Trung không phải cái răng đâu em." }, { "c": "Con khóc lúc nào?", "vi": "\"Răng\" hỏi lí do, không hỏi giờ giấc." }],
+              "goi_y": ["Trong tiếng miền Trung, \"răng\" là chữ để hỏi."],
+              "giai": ["\"Răng\" là sao, vì sao."] },
+            { "de": "Bà ở Huế chỉ tay: \"Nhà bà ở bên **tê**.\"\nBà nói gì?",
+              "dung": "Nhà bà ở bên kia.",
+              "nhieu": [{ "c": "Nhà bà ở bên này.", "vi": "\"Bên này\" thì là \"bên ni\" em ạ." }, { "c": "Bà ngồi lâu nên tê chân.", "vi": "\"Tê\" ở đây không phải tê chân. Bà đang chỉ tay mà em." }],
+              "goi_y": ["Bà chỉ tay ra xa. \"Tê\" ngược với \"ni\" là này."],
+              "giai": ["\"Ni\" là này, \"tê\" là kia."] }
+          ] },
+        { "id": "c3", "dang": "chon", "muc": 2, "de": "Câu nào có **biệt ngữ** của học trò?",
+          "dung": "Bài này em lệch tủ rồi.",
+          "nhieu": [{ "c": "Cái tủ nhà em bị lệch rồi.", "vi": "Đây là cái tủ thật, bị kê lệch. Ai nghe cũng hiểu." }, { "c": "Bữa ni trời nắng quá.", "vi": "\"Bữa ni\" là hôm nay, là từ địa phương miền Trung, không phải chữ riêng của học trò." }],
+          "goi_y": ["Câu nào mà bà nghe xong sẽ hiểu nhầm?"],
+          "giai": ["\"Lệch tủ\" là bài thi ra khác phần đã học.", "Chỉ học trò hiểu với nhau, nên là biệt ngữ."],
+          "khac": [
+            { "dung": "Nó giấu phao trong hộp bút để chép bài.",
+              "nhieu": [{ "c": "Em ôm phao tập bơi ở ao làng.", "vi": "Đây là cái phao thật để tập bơi. Ai nghe cũng hiểu." }, { "c": "Má em mua cho em cái chén mới.", "vi": "\"Má\", \"chén\" là từ địa phương miền Nam, không phải chữ riêng của học trò." }],
+              "goi_y": ["Câu nào mà bà nghe xong sẽ hiểu nhầm?"],
+              "giai": ["\"Phao\" ở đây là giấy nhỏ chép sẵn để nhìn trộm.", "Chỉ học trò gọi thế với nhau, nên là biệt ngữ."] }
+          ] },
+        { "id": "c4", "dang": "tim-loi", "muc": 2, "khong_kiem": true, "de": "Minh ghi nghĩa của mấy từ miền Nam. Dòng nào **sai**?",
+          "dong": ["\"Con **ngó** ra cửa coi!\": nhìn", "\"**Má** đi chợ chưa về.\": mẹ", "\"Cái áo này **mắc** quá!\": rẻ", "\"**Bông** nở đầy sân.\": hoa"],
+          "sai": 2,
+          "sua": "\"Cái áo này **mắc** quá!\": **đắt**",
+          "vi": ["Đúng: ngó là nhìn.", "Đúng: má là mẹ.", null, "Đúng: bông là hoa."],
+          "goi_y": ["Khen áo rẻ thì ai lại kêu \"quá!\" với giọng than thở."],
+          "giai": ["Miền Nam nói \"mắc\" là đắt.", "Đi chợ mà nghe nhầm thì tốn tiền đấy."],
+          "khac": [
+            { "dong": ["\"Vô nhà chơi con!\": **vô** là vào", "\"Thằng nhỏ **ốm** nhom.\": béo", "\"Đi **ghe** ra chợ nổi.\": thuyền", "\"Ăn **trái** bưởi đi con!\": quả"],
+              "sai": 1,
+              "sua": "\"Thằng nhỏ **ốm** nhom.\": **gầy**",
+              "vi": ["Đúng: vô là vào.", null, "Đúng: ghe là thuyền.", "Đúng: trái là quả."],
+              "goi_y": ["\"Ốm nhom\" gần với \"gầy nhom\". Vậy \"ốm\" là gì?"],
+              "giai": ["Miền Nam nói \"ốm\" là gầy.", "Còn người bị sốt, bị cảm thì trong ấy nói là \"bệnh\"."] }
+          ] },
+        { "id": "c5", "dang": "ghep-cau", "muc": 2, "de": "Nam khoe điểm với bà. Ghép câu để **bà nghe là hiểu ngay**. Thừa **một** mảnh.",
+          "manh": ["bà ơi,", "hôm nay", "cháu được", "điểm mười"],
+          "cach": ["bà ơi, | cháu được | điểm mười | hôm nay", "hôm nay | cháu được | điểm mười | bà ơi", "cháu được | điểm mười | hôm nay | bà ơi"],
+          "thua": [{ "c": "ăn ngỗng", "vi": "\"Ăn ngỗng\" là bị điểm hai, chữ riêng của học trò. Bà nghe xong lại đi tìm con ngỗng mất." }],
+          "goi_y": ["Mảnh nào chỉ học trò mới hiểu?"],
+          "giai": ["\"Điểm mười\" thì ai nghe cũng hiểu.", "Nói với bà thì tránh biệt ngữ."],
+          "khac": [
+            { "de": "Hà nhắn cho dì ở miền Nam. Ghép câu để **dì đọc là hiểu ngay**. Thừa **một** mảnh.",
+              "manh": ["dì ơi,", "mai con", "vào thăm", "dì nhé"],
+              "cach": ["mai con | vào thăm | dì nhé | dì ơi"],
+              "thua": [{ "c": "cúp cua", "vi": "\"Cúp cua\" là trốn học, chữ riêng của học trò. Dì đọc xong lại lo cuống lên." }],
+              "goi_y": ["Mảnh nào chỉ học trò mới hiểu?"],
+              "giai": ["\"Vào thăm\" thì ở đâu đọc cũng hiểu.", "Nhắn cho người lớn thì tránh biệt ngữ."] }
+          ] },
+        { "id": "c6", "dang": "chon", "muc": 3, "de": "Nam viết truyện có một bà cụ người Huế. Bà nói: \"**Mạ con đi mô rồi?**\"\nVì sao Nam nên **giữ** mấy chữ ấy?",
+          "dung": "Để người đọc nghe được giọng thật của bà cụ",
+          "nhieu": [{ "c": "Để người đọc khó hiểu, phải đoán", "vi": "Làm khó người đọc thì viết làm gì hả em. Giữ lại vì nó có cái hay riêng cơ." }, { "c": "Vì bài nào cũng nên có từ địa phương", "vi": "Đơn xin nghỉ học mà viết \"đi mô\" thì chưa hợp. Phải xem chỗ nào mới dùng." }],
+          "goi_y": ["Đây là lời của ai?", "Đổi thành \"Mẹ con đi đâu rồi?\" thì còn ra bà cụ người Huế không?"],
+          "giai": ["Lời nhân vật thì nên giữ giọng quê.", "Đọc \"mạ\", \"mô\" là thấy ngay một bà cụ người Huế."],
+          "khac": [
+            { "de": "\"Đứng bên **ni** đồng, ngó bên **tê** đồng...\" (Ca dao)\nVì sao không nên đổi thành \"bên này\", \"bên kia\"?",
+              "dung": "Vì sẽ mất giọng quê của cô gái miền Trung",
+              "nhieu": [{ "c": "Vì \"ni\", \"tê\" khó đọc hơn nên hay hơn", "vi": "Khó đọc đâu phải là hay. Em nghĩ xem \"ni\", \"tê\" là lời của người ở đâu?" }, { "c": "Vì đổi thì câu ca dao thành sai nghĩa", "vi": "Nghĩa vẫn y như thế đấy em. Cái mất đi là thứ khác cơ." }],
+              "goi_y": ["Đổi xong thì nghĩa có khác không?", "Nghĩa không khác, vậy tai em mất cái gì?"],
+              "giai": ["Nghĩa vẫn thế, nhưng nghe không còn là người miền Trung nữa.", "Từ địa phương trong ca dao giữ lại giọng của một vùng quê."] }
+          ] },
+        { "id": "c7", "dang": "chon", "muc": 3, "de": "Chỗ nào **nên đổi** sang chữ ai cũng hiểu?",
+          "dung": "Đơn xin nghỉ học: \"Em xin cô cho em cúp một buổi ạ.\"",
+          "nhieu": [{ "c": "Lời nhân vật dì Tư trong truyện: \"Con ăn trái thơm không?\"", "vi": "Đây là lời nhân vật, giữ lại thì mới ra giọng dì Tư." }, { "c": "Tin nhắn cho bà ở Huế: \"Mai con vô thăm mệ.\"", "vi": "Bà ở Huế đọc là hiểu, lại còn thấy thân. Đâu cần đổi." }],
+          "goi_y": ["Chỗ nào người đọc là cô giáo, cần nghiêm trang?", "Chỗ nào giữ lại thì có ích?"],
+          "giai": ["\"Cúp\" là trốn học, chữ riêng của học trò.", "Đơn gửi cô thì phải viết: \"Em xin phép nghỉ một buổi ạ.\""],
+          "khac": [
+            { "dung": "Bài văn thi: \"Trưa ni, em ra đồng coi ba cắt lúa.\"",
+              "nhieu": [{ "c": "Lời cậu học trò trong truyện: \"Tớ trúng tủ rồi!\"", "vi": "Đây là lời nhân vật, giữ lại thì mới ra giọng học trò." }, { "c": "Nam nói với bạn thân: \"Hôm nay tớ lệch tủ.\"", "vi": "Bạn cùng lớp nghe là hiểu ngay, đâu cần đổi." }],
+              "goi_y": ["Chỗ nào người đọc có thể ở bất cứ đâu?", "Chỗ nào giữ lại thì có ích?"],
+              "giai": ["Bài thi thì người chấm có thể ở nơi khác.", "Nên viết: \"Trưa nay, em ra đồng xem bố cắt lúa.\""] }
+          ] }
+      ]
+    }
+  ]
+}

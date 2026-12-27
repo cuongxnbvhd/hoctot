@@ -1,0 +1,250 @@
+{
+  "id": "tv1", "ten": "Từ và nghĩa của từ", "lop": 6, "sgk": "Ngữ văn 6, tập một, Bài 1", "mo_ta": "Từ đơn, từ ghép, từ láy. Gặp từ lạ thì nhờ các chữ đứng cạnh mà đoán.",
+  "y": [
+    {
+      "id": "a", "ten": "Từ đơn, từ ghép, từ láy",
+      "giang": [
+        { "noi": "Chào em! Em bé nhà Hà mới tập nói. Cả ngày nó chỉ nói ba tiếng: bà, cơm, mèo. Vậy mà cả nhà ai cũng hiểu.", "bang": "**bà – cơm – mèo**", "dang": "chao" },
+        { "noi": "Theo em, vì sao mỗi lần có một tiếng mà ai cũng hiểu?", "dang": "nghi", "doan": true, "chon": ["Vì bé nói rất to", "Vì tiếng nào cũng có nghĩa"], "dap": ["Bé hét cũng to thật. Nhưng hét chữ gì vô nghĩa thì cả nhà cũng chịu thôi em ạ.", "Đúng chỗ rồi đấy. Bà là bà, cơm là cơm, một tiếng là đủ biết bé muốn gì."] },
+        { "xoa": true, "noi": "Một tiếng, có nghĩa, đứng một mình được, thì gọi là từ đơn. Nhà, cây, chạy, ngon, đều là từ đơn cả.", "bang": "**Từ đơn:** một tiếng\nnhà, cây, chạy, ngon" },
+        { "xoa": true, "noi": "Giờ em lấy chữ xe, thêm một tiếng nữa vào sau. Xe đạp, xe máy, xe bò. Em nghĩ thêm được xe gì nữa không?", "bang": "xe + đạp\nxe + máy\nxe + bò\nxe + ……", "cho": 5, "dang": "nghi" },
+        { "xoa": true, "noi": "Mỗi lần thêm là ra một thứ xe khác. Hai tiếng đều có nghĩa, ghép vào nhau thành từ mới. Đó là từ ghép.", "bang": "**Từ ghép**", "hinh": { "loai": "cau", "manh": [["xe", "có nghĩa"], ["đạp", "có nghĩa"]] } },
+        { "xoa": true, "noi": "Còn chữ này thì lạ này. Tim em đập thình thịch. Em thử tách ra mà hỏi: thình là gì, thịch là gì?", "bang": "Tim em đập **thình thịch**.", "cho": 5, "dang": "nghi" },
+        { "xoa": true, "noi": "Tách ra thì chịu. Nhưng đọc liền lên là nghe thấy tim đang đập. Hai tiếng ấy không ghép nghĩa, chúng chỉ na ná nhau về âm.", "hinh": { "loai": "cau", "manh": [["thình", "?"], ["thịch", "?"]] } },
+        { "xoa": true, "noi": "Các tiếng giống nhau về âm như thế là từ láy. Có khi giống âm đầu, có khi giống vần, có khi giống cả tiếng.", "bang": "**thình thịch:** giống âm đầu\n**lom khom:** giống vần\n**xinh xinh:** giống cả tiếng" },
+        { "xoa": true, "noi": "Có từ láy mà một tiếng có nghĩa hẳn hoi, như xinh xắn. Xinh thì có nghĩa, còn xắn chỉ đi theo cho vui tai. Vẫn là láy nhé.", "hinh": { "loai": "cau", "manh": [["xinh", "có nghĩa"], ["xắn", "đi theo cho vui tai"]] } },
+        { "xoa": true, "noi": "Từ láy để làm gì? Em đọc hai câu này rồi nghe thử, câu nào có tiếng mưa.", "cot": ["**Câu 1**\nMưa rơi trên mái tôn.", "**Câu 2**\nMưa rơi **lộp độp** trên mái tôn."], "cho": 5 },
+        { "xoa": true, "noi": "Coi chừng có chữ giả vờ láy. Mặt mũi, nghe thì giống, mà mặt có nghĩa, mũi cũng có nghĩa. Vậy nó là từ ghép.", "bang": "**mặt mũi**\nmặt: có nghĩa\nmũi: có nghĩa\nlà từ **ghép**", "dang": "nghi" },
+        { "xoa": true, "noi": "Đến lượt em. Trong ba từ này, từ nào là từ láy? Cứ hỏi nghĩa từng tiếng là ra.", "bang": "Từ nào là **từ láy**?", "chon": ["quần áo", "hí hửng", "đi lại"], "dung": 1, "khen": "Hỏi đúng cách là ra ngay! Hí một mình chẳng nói gì, hai tiếng chỉ giống nhau ở âm đầu.", "khen_lai": "Em tự gỡ được rồi. Hí hửng tách ra thì không còn nghĩa, vậy là láy.", "sua": ["Quần là một thứ, áo là một thứ, tiếng nào cũng có nghĩa. Em tìm từ mà tách ra thì chịu ấy.", null, "Đi có nghĩa, lại cũng có nghĩa. Em thử tách hai từ còn lại xem."] },
+        { "xoa": true, "noi": "Vậy là gặp từ hai tiếng, em tách ra mà hỏi. Cả hai có nghĩa là ghép. Không đủ nghĩa mà giống âm thì là láy.", "bang": "**Cả hai có nghĩa:** ghép\n**Chỉ giống âm:** láy", "dang": "mung" }
+      ],
+      "ghi_nho": [
+        "Hai tiếng **đều có nghĩa** là từ ghép. Chỉ **giống nhau về âm** là từ láy.",
+        "Một tiếng, có nghĩa, đứng một mình được là **từ đơn**.",
+        "Từ láy cho mình **nghe** tiếng, **thấy** dáng: lộp độp, lom khom.",
+        "\"Mặt mũi\" nghe giống láy, nhưng tiếng nào cũng có nghĩa, nên là từ ghép."
+      ],
+      "cau": [
+        { "id": "a1", "dang": "ghep", "muc": 1, "de": "Nối hai tiếng để thành một **từ ghép**.",
+          "cap": [["bút", "chì"], ["áo", "mưa"], ["bánh", "mì"], ["máy", "giặt"]],
+          "goi_y": ["Đọc liền hai tiếng lên. Có thứ đồ nào tên như thế không?"],
+          "giai": ["Bút chì, áo mưa, bánh mì, máy giặt: tiếng nào cũng có nghĩa."],
+          "khac": [
+            { "cap": [["xe", "buýt"], ["cá", "chép"], ["giày", "dép"], ["nhà", "bếp"]],
+              "goi_y": ["Đọc liền hai tiếng lên. Có thứ đồ nào tên như thế không?"],
+              "giai": ["Xe buýt, cá chép, giày dép, nhà bếp: đọc lên là có ngay thứ ấy."] }
+          ] },
+        { "id": "a2", "dang": "chon", "muc": 1, "de": "Từ nào là **từ láy**?",
+          "dung": "lấp ló",
+          "nhieu": [{ "c": "lá cây", "vi": "Lá có nghĩa, cây có nghĩa, ghép lại nên là từ ghép." }, { "c": "bàn ghế", "vi": "Bàn là một thứ, ghế là một thứ, ghép lại nên là từ ghép." }],
+          "goi_y": ["Tách từng từ ra, hỏi nghĩa từng tiếng."],
+          "giai": ["\"Ló\" có nghĩa, còn \"lấp\" ở đây chỉ đi theo cho giống âm đầu.", "Vậy \"lấp ló\" là từ láy."],
+          "khac": [
+            { "dung": "rì rầm",
+              "nhieu": [{ "c": "bút mực", "vi": "Bút có nghĩa, mực có nghĩa, ghép lại nên là từ ghép." }, { "c": "sông núi", "vi": "Sông là một thứ, núi là một thứ, ghép lại nên là từ ghép." }],
+              "goi_y": ["Tách từng từ ra, hỏi nghĩa từng tiếng."],
+              "giai": ["Tách ra thì \"rì\", \"rầm\" chẳng nói gì. Đọc liền mới nghe thấy tiếng nói nhỏ."] },
+            { "dung": "lim dim",
+              "nhieu": [{ "c": "mắt kính", "vi": "Mắt có nghĩa, kính có nghĩa, ghép lại nên là từ ghép." }, { "c": "trâu bò", "vi": "Trâu là một con, bò là một con, ghép lại nên là từ ghép." }],
+              "goi_y": ["Tách từng từ ra, hỏi nghĩa từng tiếng."],
+              "giai": ["\"Lim dim\" giống nhau ở vần \"im\", tách ra thì không còn nghĩa ấy nữa."] }
+          ] },
+        { "id": "a3", "dang": "chon", "muc": 2, "de": "Từ láy nào hợp với chỗ trống?\nBà cụ chống gậy, đi …… qua đường.",
+          "dung": "lọm khọm",
+          "nhieu": [{ "c": "tung tăng", "vi": "Tung tăng là dáng trẻ con đang vui, chân sáo. Bà cụ chống gậy đi thế sao được." }, { "c": "ầm ầm", "vi": "Ầm ầm là tiếng rất to, như xe tải chạy. Ở đây cần chữ tả dáng đi." }],
+          "goi_y": ["Nhắm mắt lại xem: bà cụ chống gậy thì dáng đi thế nào?"],
+          "giai": ["\"Lọm khọm\" là dáng người già lưng còng, đi chậm."],
+          "khac": [
+            { "de": "Từ láy nào hợp với chỗ trống?\nEm bé mới tập đi, bước …… từng bước một.",
+              "dung": "chập chững",
+              "nhieu": [{ "c": "phăm phăm", "vi": "Phăm phăm là đi nhanh, đi mạnh. Mới tập đi thì chưa thế được." }, { "c": "rì rào", "vi": "Rì rào là tiếng gió, tiếng sóng. Ở đây cần chữ tả dáng đi." }],
+              "goi_y": ["Nhắm mắt lại xem: bé mới tập đi thì dáng đi thế nào?"],
+              "giai": ["\"Chập chững\" là dáng đi chưa vững, muốn ngã."] },
+            { "de": "Từ láy nào hợp với chỗ trống?\nĐêm khuya, gió thổi …… qua khe cửa.",
+              "dung": "vi vu",
+              "nhieu": [{ "c": "ríu rít", "vi": "Ríu rít là tiếng chim, tiếng trẻ con gọi nhau." }, { "c": "chót vót", "vi": "Chót vót là rất cao. Ở đây cần chữ tả tiếng gió." }],
+              "goi_y": ["Ở đây cần nghe thấy tiếng gì? Từ nào kêu giống tiếng ấy?"],
+              "giai": ["\"Vi vu\" kêu giống tiếng gió lùa."] }
+          ] },
+        { "id": "a4", "dang": "tim-loi", "muc": 2, "khong_kiem": true, "de": "Minh gom bốn từ vào nhóm **từ láy**. Từ nào bị gom **nhầm**?",
+          "dong": ["lao xao", "đi đứng", "thì thầm", "lung linh"],
+          "sai": 1,
+          "sua": "**đi đứng** là từ ghép",
+          "vi": ["Giống nhau ở vần \"ao\", tách ra không có nghĩa ấy nữa: từ láy.", null, "Giống nhau ở âm đầu \"th\": từ láy, tả tiếng nói nhỏ.", "Giống nhau ở âm đầu \"l\": từ láy, tả ánh sáng rung rinh."],
+          "goi_y": ["Từ nào tách ra mà tiếng nào cũng có nghĩa?"],
+          "giai": ["Đi có nghĩa, đứng có nghĩa.", "Hai tiếng cùng bắt đầu bằng \"đ\" chỉ là tình cờ thôi."],
+          "khac": [
+            { "de": "Hà gom bốn từ vào nhóm **từ ghép**. Từ nào bị gom **nhầm**?",
+              "dong": ["nhà cửa", "ăn uống", "sách vở", "ngơ ngác"],
+              "sai": 3,
+              "sua": "**ngơ ngác** là từ láy",
+              "vi": ["Nhà có nghĩa, cửa có nghĩa: từ ghép.", "Ăn có nghĩa, uống có nghĩa: từ ghép.", "Sách có nghĩa, vở có nghĩa: từ ghép.", null],
+              "goi_y": ["Từ nào tách ra thì có tiếng không còn nghĩa?"],
+              "giai": ["\"Ngác\" đứng một mình thì chẳng nói gì.", "Hai tiếng giống nhau ở âm đầu \"ng\", nên là từ láy."] }
+          ] },
+        { "id": "a5", "dang": "ghep", "muc": 2, "de": "Mỗi từ láy cho em **nghe** hay **thấy** điều gì?",
+          "cap": [["khúc khích", "tiếng cười nhỏ, vui"], ["ào ào", "tiếng mưa rất to"], ["khập khiễng", "dáng đi chân cao chân thấp"], ["chót vót", "rất cao, ngửa mỏi cổ mới thấy đỉnh"]],
+          "goi_y": ["Đọc to từng từ. Từ nào kêu lên thành tiếng, từ nào vẽ ra một dáng?"],
+          "giai": ["\"Khúc khích\", \"ào ào\" là nghe tiếng.", "\"Khập khiễng\", \"chót vót\" là thấy dáng."],
+          "khac": [
+            { "cap": [["ríu rít", "tiếng chim trên cành"], ["rầm rầm", "tiếng xe tải chạy qua"], ["ngoằn ngoèo", "con đường nhiều khúc cong"], ["mập mạp", "người tròn, đầy thịt"]],
+              "goi_y": ["Đọc to từng từ. Từ nào kêu lên thành tiếng, từ nào vẽ ra một dáng?"],
+              "giai": ["\"Ríu rít\", \"rầm rầm\" là nghe tiếng.", "\"Ngoằn ngoèo\", \"mập mạp\" là thấy dáng."] }
+          ] },
+        { "id": "a6", "dang": "ghep-cau", "muc": 2, "de": "Ghép thành câu có **từ láy**, đọc lên là nghe thấy tiếng. Thừa **một** mảnh.",
+          "manh": ["con suối", "chảy róc rách", "sau nhà bà"],
+          "cach": ["sau nhà bà, | con suối | chảy róc rách", "con suối | sau nhà bà | chảy róc rách"],
+          "thua": [{ "c": "chảy rất nhiều", "vi": "Chảy rất nhiều thì cũng đúng, mà chưa nghe được tiếng nước. Mảnh nào có từ láy hả em?" }],
+          "goi_y": ["Hai mảnh cùng nói về nước chảy. Mảnh nào kêu lên thành tiếng?"],
+          "giai": ["\"Róc rách\" là từ láy, đọc lên nghe thấy tiếng suối."],
+          "khac": [
+            { "manh": ["đàn vịt", "kêu cạc cạc", "ngoài ao"],
+              "cach": ["ngoài ao, | đàn vịt | kêu cạc cạc", "đàn vịt | ngoài ao | kêu cạc cạc"],
+              "thua": [{ "c": "kêu rất to", "vi": "Kêu rất to thì cũng đúng, mà chưa nghe ra tiếng vịt. Mảnh nào có từ láy hả em?" }],
+              "goi_y": ["Hai mảnh cùng nói vịt kêu. Mảnh nào nhại đúng tiếng vịt?"],
+              "giai": ["\"Cạc cạc\" là từ láy, đọc lên nghe thấy tiếng vịt."] }
+          ] },
+        { "id": "a7", "dang": "chon", "muc": 3, "de": "Từ nào nghe giống láy mà thật ra là **từ ghép**?",
+          "dung": "tươi tốt",
+          "nhieu": [{ "c": "đẹp đẽ", "vi": "Đẹp có nghĩa, còn \"đẽ\" thì không, nó chỉ đi theo cho vui tai. Đây là từ láy thật." }, { "c": "nhỏ nhắn", "vi": "Nhỏ có nghĩa, còn \"nhắn\" ở đây chỉ đi theo cho vui tai. Đây là từ láy thật." }],
+          "goi_y": ["Tách từng từ ra. Từ nào cả hai tiếng đều nói được một điều hợp với nghĩa chung?"],
+          "giai": ["Tươi có nghĩa, tốt cũng có nghĩa, nên \"tươi tốt\" là từ ghép.", "Giống âm đầu thôi thì chưa đủ để gọi là láy."],
+          "khac": [
+            { "dung": "buôn bán",
+              "nhieu": [{ "c": "khoẻ khoắn", "vi": "Khoẻ có nghĩa, còn \"khoắn\" chỉ đi theo cho vui tai. Đây là từ láy thật." }, { "c": "sạch sẽ", "vi": "Sạch có nghĩa, còn \"sẽ\" ở đây chỉ đi theo cho vui tai. Đây là từ láy thật." }],
+              "goi_y": ["Tách từng từ ra. Từ nào cả hai tiếng đều nói được một điều hợp với nghĩa chung?"],
+              "giai": ["Buôn là mua về để bán, bán là đưa hàng lấy tiền. Hai tiếng đều có nghĩa: từ ghép."] },
+            { "dung": "đưa đón",
+              "nhieu": [{ "c": "gọn gàng", "vi": "Gọn có nghĩa, còn \"gàng\" chỉ đi theo cho vui tai. Đây là từ láy thật." }, { "c": "lạnh lẽo", "vi": "Lạnh có nghĩa, còn \"lẽo\" chỉ đi theo cho vui tai. Đây là từ láy thật." }],
+              "goi_y": ["Tách từng từ ra. Từ nào cả hai tiếng đều nói được một điều hợp với nghĩa chung?"],
+              "giai": ["Đưa là đưa đi, đón là đón về. Hai tiếng đều có nghĩa: từ ghép."] }
+          ] },
+        { "id": "a8", "dang": "chon", "muc": 3, "de": "\"Con mèo **rón rén** bước qua bếp, mắt **chăm chăm** nhìn đĩa cá.\"\nHai từ láy in đậm cho em thấy điều gì?",
+          "dung": "Con mèo đi thật khẽ, đang rình đĩa cá",
+          "nhieu": [{ "c": "Con mèo no rồi, chỉ đi dạo cho vui", "vi": "Đi dạo thì cần gì rón rén. \"Chăm chăm\" là nhìn không rời, nó đang thèm đấy." }, { "c": "Con mèo sợ quá nên chạy thật nhanh", "vi": "\"Rón rén\" là đi nhẹ, đi chậm, đâu phải chạy em." }],
+          "goi_y": ["\"Rón rén\" là đi thế nào? \"Chăm chăm\" là nhìn thế nào?", "Ghép hai điều ấy lại: con mèo đang định làm gì?"],
+          "giai": ["\"Rón rén\": bước thật khẽ. \"Chăm chăm\": nhìn không rời.", "Khẽ chân, không rời mắt, vậy là đang rình."],
+          "khac": [
+            { "de": "\"Nam **lững thững** ra cổng, trên tay **lủng lẳng** cái cặp.\"\nHai từ láy in đậm cho em thấy điều gì?",
+              "dung": "Nam đi thong thả, cái cặp đung đưa theo",
+              "nhieu": [{ "c": "Nam chạy vội vì sắp muộn học", "vi": "\"Lững thững\" là đi chậm rãi, đâu có vội em." }, { "c": "Nam ôm chặt cái cặp trước ngực", "vi": "\"Lủng lẳng\" là treo lơ lửng, đung đưa. Ôm chặt thì sao đung đưa được." }],
+              "goi_y": ["\"Lững thững\" là đi nhanh hay chậm? \"Lủng lẳng\" là ôm chặt hay treo lơ lửng?"],
+              "giai": ["\"Lững thững\": đi chậm, chẳng vội gì. \"Lủng lẳng\": treo lơ lửng, đung đưa."] }
+          ] }
+      ]
+    },
+    {
+      "id": "b", "ten": "Đoán nghĩa nhờ chữ đứng cạnh",
+      "giang": [
+        { "noi": "Hà về quê chơi. Bà ngoại đang bê nồi canh nóng, vội gọi: lấy hộ bà cái rế! Hà đứng ngẩn ra, rế là cái gì nhỉ?", "bang": "\"Lấy hộ bà cái **rế**, bà đặt nồi canh xuống!\"", "dang": "chao" },
+        { "noi": "Em đoán thử giúp Hà xem, cái rế là cái gì?", "dang": "nghi", "doan": true, "chon": ["Cái để lót nồi", "Cái để múc canh"], "dap": ["Cô cũng đoán thế. Bà đang cần chỗ đặt nồi xuống cơ mà.", "Cũng có lí, vì có nồi canh. Nhưng em đọc nốt xem, bà cần để múc hay để đặt nồi xuống?"] },
+        { "xoa": true, "noi": "Chẳng ai dạy Hà chữ ấy, vậy mà đoán ra được. Nhờ mấy chữ đứng cạnh nó mách cho đấy: đặt nồi canh xuống.", "bang": "\"Lấy hộ bà cái **rế**, bà **đặt nồi canh xuống**!\"\nrế: đồ đan bằng tre để lót nồi" },
+        { "xoa": true, "noi": "Mấy chữ đứng quanh một từ, sách gọi là ngữ cảnh. Gặp từ lạ, đừng hoảng. Em cứ hỏi hàng xóm của nó trước.", "bang": "**Ngữ cảnh**\nnhững chữ đứng quanh, mách nghĩa cho từ lạ" },
+        { "xoa": true, "noi": "Cô làm thử nhé. Mẹ hớt hải chạy ra cổng, tóc tai rối bù, dép xỏ nhầm hai bên. Hớt hải là thế nào? Em nhìn quanh nó xem.", "bang": "Mẹ **hớt hải** chạy ra cổng, tóc tai rối bù, dép xỏ nhầm hai bên.", "cho": 6, "dang": "nghi" },
+        { "xoa": true, "noi": "Chạy này, tóc rối này, xỏ nhầm cả dép này. Người ta như thế khi vừa vội vừa lo. Vậy hớt hải là vội vàng, lo lắng.", "bang": "chạy, tóc rối, xỏ nhầm dép\n**hớt hải:** vội vàng, lo lắng" },
+        { "xoa": true, "noi": "Đoán xong phải thử. Em đặt nghĩa vừa đoán vào đúng chỗ ấy, đọc lại cả câu. Nghe xuôi thì tin được.", "bang": "Mẹ ~~hớt hải~~ **vội vàng, lo lắng** chạy ra cổng.\nĐọc xuôi: đoán đúng rồi." },
+        { "xoa": true, "noi": "Có lúc chữ mách nước lại nói ngược. Thấy chữ nhưng, chữ còn, là em biết hai bên trái nhau. Em thử với chữ kiệm lời nào.", "bang": "Anh Nam gặp ai cũng nói cười, **còn** anh Minh thì rất **kiệm lời**.", "cho": 6, "dang": "nghi" },
+        { "xoa": true, "noi": "Một bên gặp ai cũng nói cười, bên kia ngược lại. Vậy kiệm lời là ít nói. Đấy, chữ còn đã mách cho mình.", "bang": "nói cười nhiều ↔ **kiệm lời**\n**kiệm lời:** ít nói" },
+        { "xoa": true, "noi": "Đừng bắt lấy một tiếng rồi đoán bừa nhé. Nam kể bà bị trẹo mắt cá. Em bé hỏi ngay: thế con cá có đau không?", "bang": "Bà vấp bậc thềm, trẹo **mắt cá**, phải đi cà nhắc.", "dang": "nghi" },
+        { "xoa": true, "noi": "Vấp chân, đi cà nhắc, thế thì mắt cá phải ở chân. Nó là cái xương lồi ở cổ chân, chẳng dính gì tới con cá.", "bang": "**mắt cá:** chỗ xương lồi ở cổ chân" },
+        { "xoa": true, "noi": "Đến lượt em. Đọc cả câu rồi đoán xem tằn tiện là thế nào.", "bang": "Bà sống **tằn tiện**, áo rách thì vá lại mặc, cơm nguội cũng không bỏ.", "chon": ["nghèo và hay buồn", "thích ăn cơm nguội", "tiết kiệm, không phí thứ gì"], "dung": 2, "khen": "Em hỏi đúng hàng xóm của nó rồi! Vá áo, không bỏ cơm nguội, thế là chẳng phí thứ gì.", "khen_lai": "Ra rồi em. Áo rách còn vá, cơm nguội còn giữ, đúng là tiết kiệm.", "sua": ["Trong câu có chữ nào nói bà buồn đâu em. Vá áo, giữ cơm nguội là để làm gì?", "Cơm nguội chỉ là một ví dụ thôi. Em nghĩ xem vá áo với giữ cơm có điểm gì chung?", null] },
+        { "xoa": true, "noi": "Đi thi, câu hỏi nghĩa của từ nằm ngay trong bài đọc. Em đọc câu có chữ ấy, nhìn quanh, đoán, rồi đặt vào đọc thử.", "bang": "**Nhìn quanh – Đoán – Đặt vào đọc thử**", "dang": "mung" }
+      ],
+      "ghi_nho": [
+        "Gặp từ lạ thì **nhìn các chữ đứng quanh**, chúng mách nghĩa cho mình.",
+        "Đoán xong, đặt nghĩa ấy vào câu, đọc lại. **Nghe xuôi** thì mới tin.",
+        "Có chữ \"nhưng\", \"còn\" thì hai bên thường **trái nhau**.",
+        "Đừng bắt lấy một tiếng rồi đoán: \"mắt cá\" không phải mắt của con cá."
+      ],
+      "cau": [
+        { "id": "b1", "dang": "chon", "muc": 1, "de": "\"Chạy ba vòng sân, Minh **mệt lử**, ngồi phịch xuống cỏ, thở không ra hơi.\"\n\"Mệt lử\" nghĩa là gì?",
+          "dung": "mệt tới mức không còn sức",
+          "nhieu": [{ "c": "hơi mệt một chút", "vi": "Mệt chút xíu thì đâu tới nỗi ngồi phịch xuống, thở không ra hơi." }, { "c": "chán, không thích chạy", "vi": "Câu này không nói Minh chán. Em nhìn chữ \"thở không ra hơi\" xem." }],
+          "goi_y": ["Đọc lại mấy chữ đứng sau: ngồi phịch, thở không ra hơi."],
+          "giai": ["Ngồi phịch xuống, thở không ra hơi: mệt lắm rồi, hết cả sức."],
+          "khac": [
+            { "de": "\"Trời **âm u**, mây đen kéo tới, mới ba giờ chiều đã phải bật đèn.\"\n\"Âm u\" nghĩa là gì?",
+              "dung": "tối, thiếu ánh sáng",
+              "nhieu": [{ "c": "mát mẻ, dễ chịu", "vi": "Mát hay không thì câu chưa nói. Em nhìn chữ \"phải bật đèn\" xem." }, { "c": "nắng chói chang", "vi": "Mây đen kéo tới thì lấy đâu ra nắng hả em." }],
+              "goi_y": ["Đọc lại mấy chữ đứng sau: mây đen, phải bật đèn."],
+              "giai": ["Mây đen, ba giờ chiều đã bật đèn: trời tối sầm lại."] },
+            { "de": "\"Con đường **gập ghềnh**, xe đi cứ nảy lên từng cái, cốc nước sánh cả ra ngoài.\"\n\"Gập ghềnh\" nghĩa là gì?",
+              "dung": "chỗ cao chỗ thấp, không phẳng",
+              "nhieu": [{ "c": "rất dài và rất xa", "vi": "Dài hay ngắn thì câu chưa nói. Em nhìn chữ \"nảy lên từng cái\" xem." }, { "c": "trơn và ướt", "vi": "Nước sánh ra là vì xe nảy, đâu phải vì đường ướt." }],
+              "goi_y": ["Đọc lại mấy chữ đứng sau: xe nảy lên, nước sánh ra."],
+              "giai": ["Xe nảy từng cái, nước sánh ra: mặt đường chỗ cao chỗ thấp."] }
+          ] },
+        { "id": "b2", "dang": "ghep", "muc": 1, "de": "Nối mỗi từ với nghĩa của nó.",
+          "cap": [["**giản dị**", "đơn sơ, không cầu kì"], ["**hối hả**", "rất vội vàng"], ["**ân cần**", "quan tâm, chăm chút"], ["**bỡ ngỡ**", "lạ, chưa quen"]],
+          "goi_y": ["Đặt thử mỗi từ vào một câu quen, ví dụ: ngày đầu tới lớp mới, em thấy thế nào?"],
+          "giai": ["Áo quần giản dị, bước chân hối hả, cô y tá ân cần, ngày đầu tới lớp bỡ ngỡ."],
+          "khac": [
+            { "cap": [["**lễ phép**", "biết kính trên, nói năng có thưa gửi"], ["**cau có**", "nhăn mặt, khó chịu"], ["**thong thả**", "từ từ, không vội"], ["**vắng vẻ**", "ít người"]],
+              "goi_y": ["Đặt thử mỗi từ vào một câu quen, ví dụ: đêm khuya, ngoài đường thế nào?"],
+              "giai": ["Chào hỏi lễ phép, mặt mũi cau có, đi thong thả, đường khuya vắng vẻ."] }
+          ] },
+        { "id": "b3", "dang": "chon", "muc": 2, "de": "\"Nhà bác Tư thì **khấm khá**, xây được cả nhà tầng, còn nhà chú Ba vẫn **chật vật**.\"\n\"Chật vật\" ở đây nghĩa là gì?",
+          "dung": "khó khăn, thiếu thốn",
+          "nhieu": [{ "c": "nhà nhỏ quá, không đủ chỗ ở", "vi": "Em bắt lấy mỗi tiếng \"chật\" rồi. Chữ \"còn\" báo rằng nhà chú Ba trái hẳn với nhà bác Tư khấm khá." }, { "c": "giàu có, dư dả", "vi": "Thế thì giống hệt nhà bác Tư. Mà chữ \"còn\" lại báo hai nhà trái nhau." }],
+          "goi_y": ["Chữ \"còn\" báo điều gì về hai nhà?", "Nhà bác Tư xây được nhà tầng. Trái với thế là sao?"],
+          "giai": ["Bác Tư khấm khá, xây được nhà tầng.", "Chữ \"còn\" báo trái nhau, vậy \"chật vật\" là khó khăn."],
+          "khac": [
+            { "de": "\"Lúc ở nhà, em bé **lém lỉnh**, nói không ngớt, nhưng tới lớp lại rất **rụt rè**.\"\n\"Rụt rè\" ở đây nghĩa là gì?",
+              "dung": "nhút nhát, không dám nói",
+              "nhieu": [{ "c": "rụt tay lại vì lạnh", "vi": "Em bắt lấy mỗi tiếng \"rụt\" rồi. Chữ \"nhưng\" báo ở lớp trái hẳn với ở nhà." }, { "c": "nghịch ngợm, hay nói", "vi": "Thế thì giống hệt lúc ở nhà. Mà chữ \"nhưng\" lại báo hai bên trái nhau." }],
+              "goi_y": ["Chữ \"nhưng\" báo điều gì?", "Ở nhà bé nói không ngớt. Trái với thế là sao?"],
+              "giai": ["Ở nhà nói không ngớt, chữ \"nhưng\" báo trái lại.", "Vậy tới lớp bé nhút nhát, không dám nói."] }
+          ] },
+        { "id": "b4", "dang": "sap-xep", "muc": 2, "de": "Xếp các bước đoán nghĩa một từ lạ.",
+          "buoc": ["Đọc trọn câu có từ lạ.", "Nhìn các chữ đứng quanh nó, xem chúng mách điều gì.", "Đoán một nghĩa hợp với những chữ ấy.", "Đặt nghĩa vừa đoán vào câu, đọc lại xem có xuôi không."],
+          "goi_y": ["Có đọc cả câu thì mới thấy chữ đứng quanh.", "Thử lại bao giờ cũng để sau cùng."],
+          "giai": ["Đọc cả câu, nhìn quanh, đoán, rồi đặt vào đọc thử."],
+          "khac": [
+            { "de": "Đọc câu: \"Em bé **mếu máo**, nước mắt lưng tròng, đòi mẹ bế.\"\nXếp các bước Hà nghĩ để hiểu \"mếu máo\".",
+              "buoc": ["Hà đọc trọn câu, thấy từ \"mếu máo\" là lạ.", "Hà nhìn quanh, thấy \"nước mắt lưng tròng\", \"đòi mẹ bế\".", "Hà đoán: mếu máo là méo miệng, sắp khóc.", "Hà đọc thử: \"Em bé méo miệng, sắp khóc, nước mắt lưng tròng.\" Nghe xuôi."],
+              "goi_y": ["Có đọc cả câu thì mới thấy chữ đứng quanh.", "Thử lại bao giờ cũng để sau cùng."],
+              "giai": ["Đọc cả câu, nhìn quanh, đoán, rồi đặt vào đọc thử."] }
+          ] },
+        { "id": "b5", "dang": "tim-loi", "muc": 2, "khong_kiem": true, "de": "Nam giải nghĩa mấy từ trong bài. Dòng nào giải nghĩa **sai**?",
+          "dong": ["\"ngăn nắp\": đồ đạc để đúng chỗ, gọn gàng", "\"tíu tít\": nói cười liên tục, vui vẻ", "\"chân trời\": cái chân của ông trời", "\"nặng trĩu\": rất nặng, như bị kéo xuống"],
+          "sai": 2,
+          "sua": "\"chân trời\": chỗ xa tít, trông như trời chạm đất",
+          "vi": ["Đúng: bàn học ngăn nắp là đồ nào ở chỗ nấy.", "Đúng: các bạn tíu tít là vừa nói vừa cười.", null, "Đúng: cành cây nặng trĩu quả thì bị kéo cong xuống."],
+          "goi_y": ["Dòng nào bắt lấy một tiếng rồi đoán bừa?"],
+          "giai": ["\"Chân\" ở đây là phần dưới cùng, chỗ trời như chạm xuống đất.", "Muốn chắc thì đặt vào câu: \"Mặt trời lặn xuống chân trời.\""],
+          "khac": [
+            { "dong": ["\"tay lái\": người có tay rất khoẻ", "\"đông nghịt\": rất đông, chen chúc", "\"lặng thinh\": im, không nói gì", "\"lác đác\": thưa, chỗ có chỗ không"],
+              "sai": 0,
+              "sua": "\"tay lái\": bộ phận để lái xe",
+              "vi": [null, "Đúng: chợ đông nghịt là người chen nhau.", "Đúng: hỏi mà lặng thinh là không trả lời.", "Đúng: lác đác vài người là chỉ có mấy người."],
+              "goi_y": ["Dòng nào bắt lấy một tiếng rồi đoán bừa?"],
+              "giai": ["\"Tay lái\" là cái mình cầm để lái xe.", "Muốn chắc thì đặt vào câu: \"Bố bẻ tay lái sang trái.\""] }
+          ] },
+        { "id": "b6", "dang": "chon", "muc": 3, "de": "\"Trời rét căm căm mà bác lái đò vẫn **phong phanh** một manh áo mỏng.\"\nNhững chữ nào **mách nghĩa** cho từ \"phong phanh\"?",
+          "dung": "\"rét căm căm\", \"một manh áo mỏng\"",
+          "nhieu": [{ "c": "\"bác lái đò\"", "vi": "Bác ấy lái đò hay đi cấy thì cũng không cho biết \"phong phanh\" là gì." }, { "c": "\"trời\", \"vẫn\"", "vi": "Hai chữ này đứng một mình thì chưa nói gì về cái áo." }],
+          "goi_y": ["Hỏi: từ ấy nói về cái gì của bác, tay chèo hay quần áo?"],
+          "giai": ["Rét căm căm mà chỉ một manh áo mỏng: \"phong phanh\" là mặc quá ít, không đủ ấm."],
+          "khac": [
+            { "de": "\"Bị cả lớp trêu, Nam vẫn **điềm nhiên** ngồi đọc sách, mặt không đổi sắc.\"\nNhững chữ nào **mách nghĩa** cho từ \"điềm nhiên\"?",
+              "dung": "\"mặt không đổi sắc\"",
+              "nhieu": [{ "c": "\"ngồi\"", "vi": "Ngồi hay đứng thì cũng chưa cho biết Nam ra sao." }, { "c": "\"đọc sách\"", "vi": "Đọc sách hay viết bài thì cũng thế. Chữ nào tả vẻ mặt của Nam cơ?" }],
+              "goi_y": ["Bị trêu mà Nam ra sao? Tìm chữ tả vẻ mặt."],
+              "giai": ["Bị trêu mà mặt vẫn không đổi: \"điềm nhiên\" là bình tĩnh như không có chuyện gì."] }
+          ] },
+        { "id": "b7", "dang": "chon", "muc": 3, "de": "\"Một cây làm chẳng nên non,\nBa cây **chụm** lại nên hòn núi cao.\" (Ca dao)\nThay \"chụm\" bằng chữ nào thì câu vẫn giữ **đúng nghĩa nhất**?",
+          "dung": "đứng sát",
+          "nhieu": [{ "c": "chặt", "vi": "Chặt đi thì lấy đâu ra núi cao nữa em." }, { "c": "mọc", "vi": "Ba cây mọc xa nhau thì vẫn là ba cây lẻ, chưa thành núi được." }],
+          "goi_y": ["Câu trước nói một cây thì không làm nên gì. Vậy ba cây phải thế nào với nhau?", "Đặt từng chữ vào, đọc cả hai câu lên."],
+          "giai": ["Một cây lẻ thì yếu, ba cây sát lại mới thành núi.", "\"Chụm\" là sát vào nhau, ý khuyên người ta đoàn kết."],
+          "khac": [
+            { "de": "\"Bầu ơi thương lấy bí cùng,\nTuy rằng khác giống nhưng **chung** một giàn.\" (Ca dao)\nThay \"chung\" bằng chữ nào thì câu vẫn giữ **đúng nghĩa nhất**?",
+              "dung": "cùng ở",
+              "nhieu": [{ "c": "leo hỏng", "vi": "Leo hỏng giàn thì đâu phải lí do để thương nhau." }, { "c": "tranh nhau", "vi": "Tranh nhau thì trái hẳn với lời khuyên thương lấy nhau ở câu trên." }],
+              "goi_y": ["Câu trên khuyên bầu thương bí. Vì sao phải thương nhau?", "Đặt từng chữ vào, đọc cả hai câu lên."],
+              "giai": ["Khác giống, \"nhưng\" lại ở một chỗ, nên phải thương nhau.", "\"Chung một giàn\" là cùng ở trên một giàn."] }
+          ] }
+      ]
+    }
+  ]
+}

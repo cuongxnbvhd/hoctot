@@ -1,0 +1,454 @@
+{
+  "id": "tv7", "ten": "Lặp, nói quá, nói tránh", "lop": 7, "sgk": "Ngữ văn 7, tập một, Bài 2; tập hai, Bài 6; Ngữ văn 8, tập một, Bài 2, Bài 5", "mo_ta": "Lặp cho thấm, phóng to cho rõ, nói nhẹ cho đỡ đau, đổi chỗ cho nổi bật.",
+  "y": [
+    {
+      "id": "a", "ten": "Điệp ngữ, liệt kê",
+      "giang": [
+        { "noi": "Nam hát suốt buổi sáng, mà chỉ hát đúng một câu điệp khúc. Đến trưa, cả nhà ai cũng lẩm nhẩm theo, con vẹt cũng hát.", "bang": "**Điệp khúc**\ncâu hát cứ lặp đi lặp lại", "dang": "chao" },
+        { "noi": "Sao cả nhà lại thuộc nhỉ?", "dang": "nghi", "doan": true, "chon": ["Vì nghe lặp lại mãi", "Vì Nam hát hay"], "dap": ["Đúng rồi. Cái gì lặp lại thì ngấm. Người làm thơ cũng biết mẹo ấy.", "Con vẹt thì biết khen hay với dở gì đâu. Thuộc là vì câu ấy cứ lặp đi lặp lại đấy em."] },
+        { "xoa": true, "noi": "Cố ý lặp lại một chữ, một cụm, một câu để nhấn cho thấm, đó là điệp ngữ. Điệp là lặp lại.", "bang": "**Điệp ngữ**\nđiệp: lặp lại\n**cố ý** lặp để nhấn mạnh" },
+        { "xoa": true, "noi": "Em đọc hai câu ca dao này. Chữ nào lặp lại? Lặp mấy lần?", "bang": "\"Trông trời, trông đất, trông mây\nTrông mưa, trông nắng, trông ngày, trông đêm.\"\n(Ca dao)", "cho": 7, "dang": "nghi" },
+        { "xoa": true, "noi": "Bảy chữ trông liền nhau. Trông hết thứ này tới thứ khác, ta thấy người đi cấy lo không lúc nào ngơi.", "bang": "\"**Trông** trời, **trông** đất, **trông** mây\n**Trông** mưa, **trông** nắng, **trông** ngày, **trông** đêm.\"" },
+        { "xoa": true, "noi": "Câu ấy còn một phép nữa. Trời, đất, mây, mưa, nắng, ngày, đêm, kể ra cả một loạt. Đó là liệt kê.", "bang": "**Liệt kê**\nkể ra một loạt thứ cùng loại\ntrời, đất, mây, mưa, nắng, ngày, đêm" },
+        { "xoa": true, "noi": "Liệt kê để cho thấy nhiều, thấy đủ. Bảo phòng Nam bừa lắm thì chưa thấy gì. Kể hết ra thì thấy ngay.", "bang": "~~Phòng Nam bừa lắm.~~\nGiường Nam có **vở, tất, quả bóng, nửa cái bánh mì**." },
+        { "xoa": true, "noi": "Nhưng khoan, không phải cứ lặp là hay. Em đọc câu này xem, lặp chữ con mèo có ích gì không?", "bang": "**Con mèo** của em là **con mèo** mướp. **Con mèo** rất ngoan.", "cho": 5, "dang": "nghi" },
+        { "xoa": true, "noi": "Đấy là lặp vì bí chữ, nghe vướng tai. Cô bỏ bớt, rồi thay bằng chữ nó, đọc lên thoáng hẳn.", "bang": "~~Con mèo của em là con mèo mướp. Con mèo rất ngoan.~~\nCon mèo mướp của em rất ngoan. **Nó** hay nằm cạnh bếp." },
+        { "xoa": true, "noi": "Làm sao biết lặp vụng hay lặp có ý? Em thử bỏ bớt đi. Bỏ mà hay hơn là lặp vụng. Bỏ mà thấy tiếc là điệp ngữ.", "bang": "**Thử bỏ bớt chữ lặp:**\nhay hơn: lặp vụng\nthấy tiếc: điệp ngữ" },
+        { "xoa": true, "noi": "Đến lượt em. Câu nào lặp có ý, là điệp ngữ?", "bang": "**Bỏ bớt chữ lặp, có thấy tiếc không?**", "chon": ["Hà là bạn em, Hà là bạn học giỏi nhất.", "Xa mẹ, em nhớ tiếng chổi, nhớ mùi cơm, nhớ cả lời mắng.", "Em đi học thì em đi xe, em đi với anh em."], "dung": 1, "khen": "Mấy chữ nhớ dồn lại, nghe mà cay mắt! Bớt đi một chữ là nhẹ hẳn.", "khen_lai": "Đúng câu này. Cứ mỗi chữ nhớ là thêm một điều thương.", "sua": ["Lặp chữ Hà, chữ bạn ở đây nghe vướng tai lắm. Gộp lại một câu là gọn ngay, vậy là lặp vụng.", null, "Em bỏ bớt mấy chữ em đi thử xem, nghe gọn hơn hẳn. Đấy là lặp vụng."] },
+        { "xoa": true, "noi": "Nêu tác dụng thì vẫn Tên, Chọn, Thấy. Câu Chọn đổi một chút: lặp chữ ấy, kể loạt ấy, để nhấn vào điều gì?", "bang": "**Tên:** điệp ngữ \"trông\"\n**Chọn:** nhấn vào nỗi lo không dứt\n**Thấy:** em thấy người ấy cứ ngửa mặt nhìn trời mãi" },
+        { "xoa": true, "noi": "Lặp có ý thì thấm. Kể một loạt thì đầy. Lần sau nghe điệp khúc, em nhớ tới điệp ngữ nhé.", "bang": "**Điệp ngữ:** lặp cho thấm\n**Liệt kê:** kể cho đầy", "dang": "mung" }
+      ],
+      "ghi_nho": [
+        "**Điệp ngữ** là cố ý lặp lại để nhấn mạnh. **Liệt kê** là kể ra một loạt thứ cùng loại.",
+        "Bỏ bớt chữ lặp mà **hay hơn** là lặp vụng. Bỏ mà **thấy tiếc** là điệp ngữ.",
+        "Nêu tác dụng: lặp chữ ấy, kể loạt ấy, để **nhấn vào điều gì**?"
+      ],
+      "cau": [
+        { "id": "a1", "dang": "ghep", "muc": 1, "de": "Chữ lặp lại nhấn vào điều gì?",
+          "cap": [["**Chờ** mãi, **chờ** mãi, chưa thấy xe.", "chờ rất lâu"], ["**Xa** lắm, **xa** lắm mới tới nhà bà.", "đường rất dài"], ["**Đông** quá, **đông** quá, không nhích nổi.", "rất nhiều người"], ["**Im**, **im** như không có ai.", "không một tiếng động"]],
+          "goi_y": ["Chữ nào lặp lại thì điều ấy được nhấn mạnh."],
+          "giai": ["Lặp \"chờ\" thì thấy chờ lâu, lặp \"xa\" thì thấy đường dài.", "Lặp \"đông\" thì thấy nhiều người, lặp \"im\" thì thấy vắng lặng."],
+          "khac": [
+            { "cap": [["**Mưa**, **mưa** nữa, **mưa** mãi.", "trời chưa chịu tạnh"], ["**Cố** lên, **cố** lên nào!", "giục gắng sức"], ["**Không**, em **không** ăn, **không** ăn đâu!", "nhất định chối"], ["**Vui** quá, **vui** quá là **vui**!", "sướng không giấu được"]],
+              "goi_y": ["Chữ nào lặp lại thì điều ấy được nhấn mạnh."],
+              "giai": ["Lặp \"mưa\" thì thấy mưa dai, lặp \"cố\" thì thấy giục giã.", "Lặp \"không\" thì thấy chối đây đẩy, lặp \"vui\" thì thấy sướng lắm."] }
+          ] },
+        { "id": "a2", "dang": "chon", "muc": 1, "de": "Câu nào có phép **liệt kê**?",
+          "dung": "Mẹ mua rau, cá, đậu phụ, cà chua.",
+          "nhieu": [{ "c": "Mẹ mua rất nhiều thứ.", "vi": "Nhiều thứ là những thứ gì? Câu này chưa kể ra." }, { "c": "Mẹ mua nhiều như đi buôn.", "vi": "Có chữ \"như\", ví với đi buôn. Đây là so sánh." }],
+          "goi_y": ["Câu nào kể ra một loạt thứ cùng loại?"],
+          "giai": ["Rau, cá, đậu phụ, cà chua: một loạt đồ ăn."],
+          "khac": [
+            { "dung": "Vườn bà có na, ổi, mít, bưởi.",
+              "nhieu": [{ "c": "Vườn bà nhiều cây lắm.", "vi": "Nhiều cây là những cây gì? Câu này chưa kể ra." }, { "c": "Vườn bà xanh như một cánh rừng nhỏ.", "vi": "Có chữ \"như\", ví với cánh rừng. Đây là so sánh." }],
+              "goi_y": ["Câu nào kể ra một loạt thứ cùng loại?"],
+              "giai": ["Na, ổi, mít, bưởi: một loạt cây ăn quả."] }
+          ] },
+        { "id": "a3", "dang": "chon", "muc": 2, "de": "Câu nào **lặp vụng**, nên bỏ bớt?",
+          "dung": "Cái cặp của em là cái cặp màu xanh.",
+          "nhieu": [{ "c": "Đi mãi, đi mãi, trời tối lúc nào không hay.", "vi": "Bỏ bớt một lần \"đi mãi\" thì mất cảm giác đường dài. Đây là lặp có ý." }, { "c": "Bà thương con, thương cháu, thương cả người dưng.", "vi": "Mỗi chữ \"thương\" thêm một người được bà thương. Đây là lặp có ý." }],
+          "goi_y": ["Thử bỏ bớt chữ lặp ở từng câu. Câu nào hay hơn?"],
+          "giai": ["Bỏ bớt còn \"Cái cặp của em màu xanh\": gọn mà vẫn đủ ý.", "Vậy lặp ở đây là vụng."],
+          "khac": [
+            { "dung": "Quyển truyện này là quyển truyện em mới mua.",
+              "nhieu": [{ "c": "Một người gọi, hai người gọi, rồi cả xóm gọi.", "vi": "Mỗi chữ \"gọi\" thêm người, nghe ngày một to. Đây là lặp có ý." }, { "c": "Sóng xô, sóng đẩy, sóng gầm suốt đêm.", "vi": "Mỗi chữ \"sóng\" là một đợt sóng nữa ập vào. Đây là lặp có ý." }],
+              "goi_y": ["Thử bỏ bớt chữ lặp ở từng câu. Câu nào hay hơn?"],
+              "giai": ["Bỏ bớt còn \"Quyển truyện này em mới mua\": gọn mà vẫn đủ ý.", "Vậy lặp ở đây là vụng."] }
+          ] },
+        { "id": "a4", "dang": "tim-loi", "muc": 2, "khong_kiem": true, "de": "Minh gọi tên phép trong từng câu. Dòng nào **sai**?",
+          "dong": ["\"Nhà bà nuôi ngan, ngỗng, gà, vịt.\": liệt kê", "\"Gió, gió nữa, gió mãi.\": điệp ngữ", "\"Hộp bút đựng thước, tẩy, bút chì.\": điệp ngữ", "\"Về rồi, về rồi, mẹ về rồi!\": điệp ngữ"],
+          "sai": 2,
+          "sua": "\"Hộp bút đựng thước, tẩy, bút chì.\": **liệt kê**",
+          "vi": ["Đúng: kể ra một loạt con vật nuôi.", "Đúng: chữ \"gió\" lặp ba lần.", null, "Đúng: chữ \"về rồi\" lặp ba lần."],
+          "goi_y": ["Có chữ nào lặp lại không? Hay là kể ra nhiều thứ khác nhau?"],
+          "giai": ["Thước, tẩy, bút chì là ba thứ khác nhau, không có chữ nào lặp.", "Kể ra một loạt thì là liệt kê."],
+          "khac": [
+            { "de": "Hà gọi tên phép trong từng câu. Dòng nào **sai**?",
+              "dong": ["\"Ngủ đi con, ngủ đi con.\": liệt kê", "\"Chợ bán cua, ốc, tôm, tép.\": liệt kê", "\"Xanh lá, xanh trời, xanh mặt nước.\": điệp ngữ", "\"Sân nhà có cau, na, chuối.\": liệt kê"],
+              "sai": 0,
+              "sua": "\"Ngủ đi con, ngủ đi con.\": **điệp ngữ**",
+              "vi": [null, "Đúng: kể ra một loạt thứ ở chợ.", "Đúng: chữ \"xanh\" lặp ba lần.", "Đúng: kể ra một loạt cây."],
+              "goi_y": ["Có chữ nào lặp lại không? Hay là kể ra nhiều thứ khác nhau?"],
+              "giai": ["\"Ngủ đi con\" lặp lại y nguyên, nghe như lời ru.", "Lặp có ý thì là điệp ngữ."] }
+          ] },
+        { "id": "a5", "dang": "ghep-cau", "muc": 2, "de": "Ghép câu có chữ \"thương\" **lặp ba lần**. Thừa **một** mảnh.",
+          "manh": ["bà thương con,", "thương cháu,", "thương cả", "người ngoài ngõ"],
+          "thua": [{ "c": "quý mến", "vi": "Cùng một ý, mà đổi chữ thì mất tiếng lặp, câu nhẹ hẳn đi." }],
+          "goi_y": ["Mảnh nào không có chữ \"thương\"? Nó có phải là người được thương không?"],
+          "giai": ["Ba chữ \"thương\" nối nhau, ta thấy lòng bà rộng dần ra."],
+          "khac": [
+            { "de": "Ghép câu có chữ \"mưa\" **lặp ba lần**. Thừa **một** mảnh.",
+              "manh": ["mưa trên mái,", "mưa ngoài sân,", "mưa ướt cả", "giấc ngủ của em"],
+              "cach": ["mưa ngoài sân, | mưa trên mái, | mưa ướt cả | giấc ngủ của em"],
+              "thua": [{ "c": "nước rơi vào", "vi": "Cùng chuyện mưa, mà đổi chữ thì mất tiếng lặp, câu nhẹ hẳn đi." }],
+              "goi_y": ["Hai mảnh cùng nói chuyện mưa rơi. Mảnh nào có chữ \"mưa\"?"],
+              "giai": ["Ba chữ \"mưa\" nối nhau, ta thấy đâu đâu cũng là mưa."] }
+          ] },
+        { "id": "a6", "dang": "chon", "muc": 3, "de": "\"**Buồn trông** cửa bể chiều hôm…\n**Buồn trông** ngọn nước mới sa…\"\n(Nguyễn Du, Truyện Kiều)\nLặp \"buồn trông\" để nhấn vào điều gì?",
+          "dung": "Nhìn đâu cũng thấy buồn, buồn chồng lên buồn",
+          "nhieu": [{ "c": "Cảnh biển buổi chiều rất đẹp", "vi": "Cảnh thì có thể đẹp, nhưng chữ được lặp lại là chữ gì hả em?" }, { "c": "Nàng Kiều đang đợi thuyền để đi chơi", "vi": "Đi chơi thì sao lại \"buồn trông\", mà buồn tới hai lần?" }],
+          "goi_y": ["Chữ nào đứng đầu cả hai câu?", "Nhìn chỗ này buồn, nhìn chỗ kia vẫn buồn. Vậy lòng người ấy thế nào?"],
+          "giai": ["Mỗi lần \"buồn trông\" là một lần nhìn sang cảnh khác.", "Cảnh nào cũng buồn, vì chính lòng nàng Kiều đang buồn."],
+          "khac": [
+            { "de": "\"**Khăn thương nhớ ai**\nKhăn rơi xuống đất?\n**Khăn thương nhớ ai**\nKhăn vắt lên vai?\" (Ca dao)\nLặp \"Khăn thương nhớ ai\" để nhấn vào điều gì?",
+              "dung": "Nỗi nhớ cứ quay lại, không lúc nào thôi",
+              "nhieu": [{ "c": "Cô gái có rất nhiều khăn", "vi": "Vẫn là một chiếc khăn ấy thôi. Câu được lặp lại là câu hỏi về điều gì?" }, { "c": "Chiếc khăn rất đẹp và quý", "vi": "Không chữ nào khen khăn đẹp. Em nhìn chữ \"thương nhớ\" được nhắc mấy lần." }],
+              "goi_y": ["Câu nào được hỏi đi hỏi lại?", "Hỏi mãi một câu thì lòng người ấy đang thế nào?"],
+              "giai": ["Hỏi đi hỏi lại đúng một câu \"thương nhớ ai\".", "Nỗi nhớ cũng quay đi quay lại như thế, không dứt."] }
+          ] },
+        { "id": "a7", "dang": "chon", "muc": 3, "de": "\"Mẹ đi chợ, nấu cơm, giặt áo, dạy em học, rồi vá cặp cho em.\"\nPhép liệt kê ở đây cho thấy điều gì?",
+          "dung": "Mẹ làm hết việc này tới việc khác, không ngơi tay",
+          "nhieu": [{ "c": "Mẹ rất thích đi chợ", "vi": "Đi chợ mới là việc đầu tiên thôi. Phía sau còn cả một dãy việc nữa." }, { "c": "Câu văn rất đầy đủ, chi tiết", "vi": "Câu này dán vào bài nào cũng vừa. Em tìm câu nói đúng về mẹ." }],
+          "goi_y": ["Đếm xem mẹ làm mấy việc. Có lúc nào nghỉ không?"],
+          "giai": ["Năm việc nối nhau trong một câu, không có chỗ nghỉ.", "Đọc lên cũng thấy mệt thay cho mẹ."],
+          "khac": [
+            { "de": "\"Trong cặp Nam có sách, vở, một con dế, ba hòn sỏi, nửa cái bánh.\"\nPhép liệt kê ở đây cho thấy điều gì?",
+              "dung": "Nam nghịch ngợm, gặp gì cũng nhặt",
+              "nhieu": [{ "c": "Nam học rất chăm", "vi": "Sách vở thì có đấy, nhưng con dế, hòn sỏi thì để học môn gì hả em?" }, { "c": "Câu văn rất phong phú, sinh động", "vi": "Câu này dán vào bài nào cũng vừa. Em tìm câu nói đúng về Nam." }],
+              "goi_y": ["Những thứ nào không phải để đi học?"],
+              "giai": ["Dế, sỏi, nửa cái bánh: toàn thứ nhặt nhạnh.", "Kể hết ra, ta thấy ngay một cậu bé hay nghịch."] }
+          ] }
+      ],
+      "viet": {
+        "ghep": "Em ghép các mảnh thành câu **Thấy**. Có **một** mảnh thừa đấy.",
+        "hoi": ["Em chọn chỗ nào để viết?", "Đọc tới đó, trong đầu em hiện ra điều gì?", "Em thấy điều khác"],
+        "khung": [
+          { "ten": "Tên", "viec": "Điệp ngữ hay liệt kê, ở chữ nào? Chép đúng chữ ấy, đặt trong ngoặc kép.", "dau": "Bài ca dao …" },
+          { "ten": "Chọn", "viec": "Lặp như thế, kể như thế, để nhấn vào điều gì?" },
+          { "ten": "Thấy", "viec": "Đọc lên, em thấy ai, đang thế nào?", "dau": "Em thấy …" }
+        ],
+        "goi_y": [
+          "Câu Tên thì đếm xem chữ ấy lặp mấy lần, hoặc kể ra mấy thứ.",
+          "Bí câu Chọn thì viết: lặp như thế để nhấn vào …",
+          "Bí câu Thấy thì chép câu vừa ghép, đổi vài chữ cho đúng ý em."
+        ],
+        "soat": [
+          "Có gọi tên phép: điệp ngữ hay liệt kê.",
+          "Có chữ chép từ bài, đúng từng chữ, trong ngoặc kép.",
+          "Có nói phép ấy nhấn vào điều gì.",
+          "Không có câu nào kiểu \"sinh động, hấp dẫn\".",
+          "Đầu câu viết hoa, cuối câu có dấu chấm."
+        ],
+        "uu_tien": [1, 2, 0],
+        "muc": [
+          { "ten": "Gọi đúng tên", "dat": "có chữ lặp lại thì gọi là điệp ngữ, kể ra một loạt thì gọi là liệt kê. Có chép chữ của bài.", "chua": "gọi lẫn hai phép, hoặc không chép chữ nào ra.", "khen": "Con gọi tên phép rất đúng, lại chép đúng chữ của bài.", "sua": "Con ghi rõ chữ nào lặp lại, hoặc những thứ nào được kể ra nhé.", "sua_ngan": "ghi rõ chữ nào lặp lại, hoặc những thứ nào được kể ra" },
+          { "ten": "Nói nhấn vào điều gì", "dat": "nói rõ phép ấy làm nổi lên nỗi lo, nỗi nhớ hay điều gì của người trong bài.", "chua": "chỉ viết \"để nhấn mạnh\", không nói nhấn vào đâu.", "khen": "Con hiểu được vì sao người ta phải lặp lại, thế là đọc rất kĩ.", "sua": "Con viết tiếp chữ \"nhấn mạnh\": nhấn vào điều gì nhé.", "sua_ngan": "viết tiếp sau chữ \"nhấn mạnh\": nhấn vào điều gì" },
+          { "ten": "Nói mình thấy gì", "dat": "có một người, một dáng vẻ, một việc làm cụ thể hiện ra khi đọc.", "chua": "chỉ viết \"sinh động, hấp dẫn, rất hay\".", "khen": "Bố mẹ đọc câu cuối của con mà như thấy người ấy trước mặt.", "sua": "Con đổi chữ \"sinh động, hấp dẫn\" thành điều con thấy trong đầu nhé.", "sua_ngan": "đổi \"sinh động, hấp dẫn\" thành điều em thấy trong đầu" }
+        ],
+        "de": [
+          { "hoi": "Nêu tác dụng của điệp ngữ hoặc liệt kê trong bài ca dao này.", "doc": "Người ta đi cấy lấy công\nTôi nay đi cấy còn trông nhiều bề\nTrông trời, trông đất, trông mây\nTrông mưa, trông nắng, trông ngày, trông đêm\nTrông cho chân cứng đá mềm\nTrời yên biển lặng mới yên tấm lòng.\n(Ca dao)",
+            "phe": [
+              { "ten": "Chữ \"trông\" lặp lại",
+                "mau": ["Bài ca dao dùng điệp ngữ, lặp đi lặp lại chữ \"trông\".", "Lặp như thế để nhấn vào nỗi lo không lúc nào dứt của người đi cấy.", "Em thấy người ấy vừa cấy vừa ngẩng lên nhìn trời, chẳng phút nào yên."],
+                "li": [
+                  { "c": "Ngẩng lên nhìn trời mãi", "manh": ["em thấy", "người đi cấy", "cứ ngẩng nhìn trời mãi"], "cach": ["người đi cấy | em thấy | cứ ngẩng nhìn trời mãi"], "thua": [{ "c": "rất là sinh động", "vi": "\"Rất là sinh động\" là khen suông. Em tìm mảnh cho thấy người ấy đang làm gì." }] },
+                  { "c": "Lo tới mất ngủ", "manh": ["đêm nằm nghe gió", "người ấy", "lại lo cho ruộng lúa"], "cach": ["người ấy | đêm nằm nghe gió | lại lo cho ruộng lúa", "người ấy | lại lo cho ruộng lúa | đêm nằm nghe gió"], "thua": [{ "c": "vô cùng đặc sắc", "vi": "\"Vô cùng đặc sắc\" là khen suông. Em tìm mảnh cho thấy người ấy lo điều gì." }] }
+                ] },
+              { "ten": "Kể ra trời, đất, mây, mưa",
+                "mau": ["Bài ca dao dùng liệt kê: \"trời\", \"đất\", \"mây\", \"mưa\", \"nắng\", \"ngày\", \"đêm\".", "Kể ra cả một loạt để thấy người làm ruộng phải lo đủ thứ.", "Em thấy hạt gạo mình ăn phải qua bao nhiêu nắng mưa mới có."],
+                "li": [
+                  { "c": "Phải lo đủ thứ", "manh": ["em thấy", "bao nhiêu nỗi lo", "đè lên vai một người"], "cach": ["bao nhiêu nỗi lo | em thấy | đè lên vai một người"], "thua": [{ "c": "rất là phong phú", "vi": "\"Rất là phong phú\" là khen suông. Em tìm mảnh cho thấy người ấy phải chịu gì." }] },
+                  { "c": "Hạt gạo rất quý", "manh": ["em thấy", "mỗi hạt gạo", "đều có nắng có mưa"], "cach": ["mỗi hạt gạo | em thấy | đều có nắng có mưa"], "thua": [{ "c": "vô cùng ý nghĩa", "vi": "\"Vô cùng ý nghĩa\" là khen suông. Em tìm mảnh nói về hạt gạo." }] }
+                ] }
+            ] },
+          { "hoi": "Nêu tác dụng của điệp ngữ trong bài ca dao này.", "doc": "Khăn thương nhớ ai\nKhăn rơi xuống đất?\nKhăn thương nhớ ai\nKhăn vắt lên vai?\nKhăn thương nhớ ai\nKhăn chùi nước mắt?\n(Ca dao)",
+            "phe": [
+              { "ten": "Câu \"Khăn thương nhớ ai\"",
+                "mau": ["Bài ca dao dùng điệp ngữ, lặp ba lần câu \"Khăn thương nhớ ai\".", "Hỏi đi hỏi lại như thế để nhấn vào nỗi nhớ cứ quay về mãi.", "Em thấy cô gái cầm chiếc khăn, đứng lên lại ngồi xuống, không yên."],
+                "li": [
+                  { "c": "Đứng ngồi không yên", "manh": ["em thấy", "cô gái ấy", "đứng ngồi không yên"], "cach": ["cô gái ấy | em thấy | đứng ngồi không yên"], "thua": [{ "c": "rất là hấp dẫn", "vi": "\"Rất là hấp dẫn\" là khen suông. Em tìm mảnh cho thấy cô gái đang thế nào." }] },
+                  { "c": "Nỗi nhớ quay lại như sóng", "manh": ["nỗi nhớ", "cứ quay lại", "như từng đợt sóng"], "cach": ["như từng đợt sóng | nỗi nhớ | cứ quay lại", "nỗi nhớ | như từng đợt sóng | cứ quay lại"], "thua": [{ "c": "vô cùng sâu sắc", "vi": "\"Vô cùng sâu sắc\" là khen suông. Em tìm mảnh cho thấy nỗi nhớ ấy thế nào." }] }
+                ] },
+              { "ten": "Chữ \"khăn\" lặp lại",
+                "mau": ["Bài ca dao dùng điệp ngữ, câu nào cũng mở đầu bằng chữ \"Khăn\".", "Lặp như thế để nhấn: nhìn đâu cô gái cũng chỉ thấy vật nhắc tới người thương.", "Em thấy chiếc khăn ướt nước mắt mà cô vẫn nắm chặt trong tay."],
+                "li": [
+                  { "c": "Nắm chặt chiếc khăn", "manh": ["em thấy", "cô gái ấy", "nắm chặt chiếc khăn"], "cach": ["cô gái ấy | em thấy | nắm chặt chiếc khăn"], "thua": [{ "c": "rất là đặc sắc", "vi": "\"Rất là đặc sắc\" là khen suông. Em tìm mảnh cho thấy cô gái làm gì." }] },
+                  { "c": "Chiếc khăn như người bạn", "manh": ["chiếc khăn", "như người bạn", "nghe cô kể nỗi nhớ"], "cach": ["như người bạn | chiếc khăn | nghe cô kể nỗi nhớ", "chiếc khăn | nghe cô kể nỗi nhớ | như người bạn"], "thua": [{ "c": "vô cùng ý nghĩa", "vi": "\"Vô cùng ý nghĩa\" là khen suông. Em tìm mảnh cho thấy chiếc khăn giống ai." }] }
+                ] }
+            ] }
+        ]
+      }
+    },
+    {
+      "id": "b", "ten": "Nói quá, nói giảm nói tránh",
+      "giang": [
+        { "noi": "Đá bóng về, Nam ngồi phịch xuống: con đói tới mức ăn được cả con voi! Mẹ bưng cơm ra. Ăn hai bát, Nam đã kêu no căng.", "bang": "Nam: \"Con đói **ăn được cả con voi**!\"", "dang": "chao" },
+        { "noi": "Nam có nói dối mẹ không em?", "dang": "nghi", "doan": true, "chon": ["Không, nói to lên cho vui", "Có, ai ăn được voi"], "dap": ["Cô cũng nghĩ thế. Nam phóng to lên để mẹ thấy mình đói cỡ nào.", "Voi thì chẳng ai ăn nổi. Nhưng mẹ nghe đâu có tưởng thật. Cả hai mẹ con đều biết là nói to lên thôi."] },
+        { "xoa": true, "noi": "Phóng to sự thật lên để nhấn mạnh, mà người nghe biết ngay là phóng to. Đó là nói quá.", "bang": "**Nói quá**\nphóng to sự thật để **nhấn mạnh**" },
+        { "xoa": true, "noi": "Tục ngữ có câu này. Em nghĩ xem, sự thật là gì, đã phóng to lên thế nào?", "bang": "\"Đêm tháng năm **chưa nằm đã sáng**.\"\n(Tục ngữ)", "cho": 6, "dang": "nghi" },
+        { "xoa": true, "noi": "Sự thật là đêm mùa hè rất ngắn. Phóng to thành chưa kịp nằm đã sáng, nghe một lần là nhớ cả đời.", "bang": "**sự thật:** đêm mùa hè ngắn\n**phóng to:** chưa kịp nằm đã sáng" },
+        { "xoa": true, "noi": "Nói quá khác nói dối nhé. Nói quá thì ai cũng biết là quá. Nói dối thì muốn người ta tin là thật.", "cot": ["**Nói quá**\nai cũng biết là phóng to", "**Nói dối**\nmuốn người ta tin là thật"] },
+        { "xoa": true, "noi": "Giờ sang chuyện ngược lại. Cô hàng xóm bảo Nam: bà cụ đầu ngõ mất rồi cháu ạ. Nam sốt sắng: mất ở đâu, để cháu đi tìm!", "bang": "\"Bà cụ đầu ngõ **mất** rồi.\"" },
+        { "xoa": true, "noi": "Mất ở đây là qua đời. Cô ấy tránh chữ chết, vì nghe đau lòng quá. Nói nhẹ đi cho người nghe đỡ đau, đỡ ngượng.", "bang": "**Nói giảm, nói tránh**\nnói nhẹ đi cho người nghe đỡ đau, đỡ ngượng\n~~chết~~ **mất**, **qua đời**, **đi xa**" },
+        { "xoa": true, "noi": "Cô chữa thử một câu góp ý. Bạn vẽ chưa đẹp, mà em bảo bức tranh xấu quá, bạn có muốn vẽ nữa không?", "bang": "\"Bức tranh của cậu **xấu quá**.\"", "cho": 5, "dang": "nghi" },
+        { "xoa": true, "noi": "Cô đổi thành: chỗ này tô thêm chút nữa thì đẹp hơn đấy. Vẫn là góp ý thật, mà bạn còn muốn vẽ tiếp.", "bang": "~~\"Bức tranh của cậu xấu quá.\"~~\n\"Chỗ này **tô thêm chút nữa thì đẹp hơn** đấy.\"" },
+        { "xoa": true, "noi": "Đến lượt em. Câu nào là nói quá?", "bang": "**Phóng to lên, mà ai cũng biết là phóng to**", "chon": ["Ông cụ đã đi xa.", "Nhà tớ nuôi voi thật đấy, tin tớ đi.", "Mồ hôi đổ ra thành sông."], "dung": 2, "khen": "Mồ hôi mà thành sông, nghe là biết mệt cỡ nào rồi!", "khen_lai": "Câu này thì đúng. Ai cũng biết là phóng to, mà vẫn thấy mệt lây.", "sua": ["Đi xa ở đây là qua đời, nói cho nhẹ lòng. Nhẹ đi chứ có phóng to lên đâu em.", "Bạn này muốn mình tin là thật cơ mà. Thế là nói dối. Em tìm câu ai nghe cũng biết là quá nhé.", null] },
+        { "xoa": true, "noi": "Muốn nhấn mạnh thì phóng to. Muốn người nghe đỡ đau thì nói nhẹ. Khéo hai cái ấy thì ai cũng thích nghe em nói.", "bang": "**Nhấn mạnh:** nói quá\n**Đỡ đau, đỡ ngượng:** nói giảm, nói tránh", "dang": "mung" }
+      ],
+      "ghi_nho": [
+        "**Nói quá** là phóng to sự thật để nhấn mạnh, ai nghe cũng biết là phóng to.",
+        "**Nói giảm, nói tránh** là nói nhẹ đi, cho người nghe đỡ đau, đỡ ngượng.",
+        "Nói quá khác **nói dối**: nói dối thì muốn người ta tin là thật."
+      ],
+      "cau": [
+        { "id": "b1", "dang": "ghep", "muc": 1, "de": "Mỗi câu nói quá thật ra muốn nói gì?",
+          "cap": [["đói ăn được cả con voi", "rất đói"], ["chạy nhanh hơn cả gió", "chạy rất nhanh"], ["cười vỡ cả bụng", "cười rất nhiều"], ["khoẻ nhổ bật cả cây đa", "rất khoẻ"]],
+          "goi_y": ["Thu nhỏ điều phóng to lại, xem sự thật là gì."],
+          "giai": ["Bỏ phần phóng to đi thì còn lại sự thật: rất đói, rất nhanh, cười nhiều, rất khoẻ."],
+          "khac": [
+            { "cap": [["mệt đứt cả hơi", "rất mệt"], ["sợ vỡ cả mật", "rất sợ"], ["nghĩ nát cả óc", "nghĩ rất nhiều"], ["chờ dài cả cổ", "chờ rất lâu"]],
+              "goi_y": ["Thu nhỏ điều phóng to lại, xem sự thật là gì."],
+              "giai": ["Bỏ phần phóng to đi thì còn lại sự thật: rất mệt, rất sợ, nghĩ nhiều, chờ lâu."] }
+          ] },
+        { "id": "b2", "dang": "chon", "muc": 1, "de": "Câu nào là **nói giảm, nói tránh**?",
+          "dung": "Cụ đã yên nghỉ từ hôm qua.",
+          "nhieu": [{ "c": "Cụ nằm nghỉ trưa từ lúc một giờ.", "vi": "Đây là nghỉ trưa thật, không tránh điều gì cả." }, { "c": "Cụ khoẻ tới mức vác được cả cột đình.", "vi": "Đây là phóng to lên, là nói quá." }],
+          "goi_y": ["Câu nào có điều đau buồn được nói nhẹ đi?"],
+          "giai": ["\"Yên nghỉ\" là đã mất, nói thế cho người nghe đỡ đau."],
+          "khac": [
+            { "dung": "Bài này em làm chưa được tốt lắm.",
+              "nhieu": [{ "c": "Bài này em làm sai be bét.", "vi": "Nói thẳng thế thì chẳng nhẹ chút nào." }, { "c": "Bài này em làm trong nháy mắt.", "vi": "\"Trong nháy mắt\" là phóng to lên, là nói quá." }],
+              "goi_y": ["Câu nào có điều đáng ngượng được nói nhẹ đi?"],
+              "giai": ["\"Chưa được tốt lắm\" là còn sai nhiều, nói thế cho đỡ ngượng."] },
+            { "dung": "Dạo này bác Tư không được khoẻ.",
+              "nhieu": [{ "c": "Bác Tư ốm nặng lắm rồi.", "vi": "Nói thẳng thế thì chẳng nhẹ chút nào." }, { "c": "Bác Tư khoẻ nhổ bật cả gốc tre.", "vi": "Đây là phóng to lên, là nói quá." }],
+              "goi_y": ["Câu nào có điều đáng lo được nói nhẹ đi?"],
+              "giai": ["\"Không được khoẻ\" là đang ốm, nói thế cho người nghe đỡ lo."] }
+          ] },
+        { "id": "b3", "dang": "chon", "muc": 2, "de": "Câu nào là **nói quá**?",
+          "dung": "Nghe tin đỗ, mẹ mừng nhảy lên tận mây xanh.",
+          "nhieu": [{ "c": "Nghe tin đỗ, mẹ mừng rơi nước mắt.", "vi": "Mừng mà khóc là chuyện có thật, nhiều người thế lắm." }, { "c": "Nghe tin đỗ, mẹ gọi điện khoe với bà.", "vi": "Đây là chuyện thật, không phóng to gì cả." }],
+          "goi_y": ["Việc nào không thể có thật, mà ai nghe cũng hiểu ý?"],
+          "giai": ["Không ai nhảy lên tới mây được.", "Nói thế để thấy mẹ mừng tới cỡ nào."],
+          "khac": [
+            { "dung": "Tiếng loa làm rung chuyển cả quả núi.",
+              "nhieu": [{ "c": "Tiếng loa to làm em phải bịt tai.", "vi": "Loa to thì bịt tai, đấy là chuyện thật." }, { "c": "Tiếng loa vang từ đầu xóm tới cuối xóm.", "vi": "Loa xóm thì vang thế thật, không phóng to gì cả." }],
+              "goi_y": ["Việc nào không thể có thật, mà ai nghe cũng hiểu ý?"],
+              "giai": ["Loa nào mà rung chuyển được cả quả núi.", "Nói thế để thấy tiếng loa to tới cỡ nào."] }
+          ] },
+        { "id": "b4", "dang": "tim-loi", "muc": 2, "khong_kiem": true, "de": "Hà gọi tên phép trong từng câu. Dòng nào **sai**?",
+          "dong": ["\"Trời nóng chảy cả mỡ.\": nói quá", "\"Bà cụ đã về với tổ tiên.\": nói giảm, nói tránh", "\"Cậu hát chưa đều nhịp lắm.\": nói quá", "\"Em khóc cạn cả nước mắt.\": nói quá"],
+          "sai": 2,
+          "sua": "\"Cậu hát chưa đều nhịp lắm.\": **nói giảm, nói tránh**",
+          "vi": ["Đúng: phóng to cho thấy rất nóng.", "Đúng: nói nhẹ đi chuyện đã mất.", null, "Đúng: phóng to cho thấy khóc nhiều."],
+          "goi_y": ["Câu nào phóng to lên, câu nào nhẹ đi?"],
+          "giai": ["Hát sai nhịp mà nói \"chưa đều lắm\" là nhẹ đi, cho bạn đỡ ngượng."],
+          "khac": [
+            { "de": "Nam gọi tên phép trong từng câu. Dòng nào **sai**?",
+              "dong": ["\"Chú ấy hơi kém may mắn.\": nói giảm, nói tránh", "\"Vắt chân lên cổ mà chạy.\": nói giảm, nói tránh", "\"Đắt cắt cả cổ.\": nói quá", "\"Bác ấy không còn trẻ nữa.\": nói giảm, nói tránh"],
+              "sai": 1,
+              "sua": "\"Vắt chân lên cổ mà chạy.\": **nói quá**",
+              "vi": ["Đúng: nói nhẹ đi chuyện buồn.", null, "Đúng: phóng to cho thấy rất đắt.", "Đúng: nói nhẹ đi chuyện đã già."],
+              "goi_y": ["Câu nào phóng to lên, câu nào nhẹ đi?"],
+              "giai": ["Chẳng ai vắt được chân lên cổ mà chạy.", "Phóng to như thế để thấy chạy rất vội."] }
+          ] },
+        { "id": "b5", "dang": "ghep-cau", "muc": 2, "de": "Ghép lời góp ý **nhẹ nhàng** cho bạn. Thừa **một** mảnh.",
+          "manh": ["cậu hát", "khá rồi,", "nhỏ tiếng một chút", "thì hay hơn nữa"],
+          "cach": ["khá rồi | cậu hát | nhỏ tiếng một chút | thì hay hơn nữa"],
+          "thua": [{ "c": "nhức cả tai,", "vi": "Có khi đúng thật, nhưng bạn nghe xong là hết muốn hát luôn." }],
+          "goi_y": ["Bạn nghe mảnh nào thì còn muốn hát tiếp?"],
+          "giai": ["Khen trước một câu, rồi nói việc cần sửa cho nhẹ.", "Góp ý vẫn thật, mà bạn không ngượng."],
+          "khac": [
+            { "de": "Ghép lời báo cho em Na một tin buồn, thật **nhẹ nhàng**. Thừa **một** mảnh.",
+              "manh": ["con cá vàng", "của em", "không còn", "bơi nữa rồi"],
+              "cach": [],
+              "thua": [{ "c": "chết ngắc", "vi": "Đúng là thế, nhưng em Na nghe xong khoé miệng mếu ngay." }],
+              "goi_y": ["Em Na còn bé. Mảnh nào nghe đỡ đau hơn?"],
+              "giai": ["\"Không còn bơi nữa\" là nói nhẹ đi, em Na vẫn hiểu."] }
+          ] },
+        { "id": "b6", "dang": "chon", "muc": 3, "de": "\"Lỗ mũi mười tám gánh lông\nChồng yêu chồng bảo: râu rồng trời cho.\" (Ca dao)\nPhóng to như thế để làm gì?",
+          "dung": "Để cười vui: đã yêu nhau thì xấu cũng hoá đẹp",
+          "nhieu": [{ "c": "Để chê người vợ, đòi bỏ nhau", "vi": "Chồng bảo là \"râu rồng trời cho\" cơ mà. Đấy là khen, là bênh vợ đấy em." }, { "c": "Để kể một chuyện có thật trong làng", "vi": "Mười tám gánh lông thì mũi nào chứa cho nổi hả em?" }],
+          "goi_y": ["Sự thật là gì, đã phóng to lên thế nào?", "Người chồng nói gì? Nghe giận hay nghe thương?"],
+          "giai": ["Lông mũi mà mười tám gánh là phóng to cho buồn cười.", "Người chồng thương vợ, nên cái xấu nhất cũng thành quý."],
+          "khac": [
+            { "de": "\"Bao giờ cây cải làm đình\nGỗ lim thái ghém thì mình lấy ta.\" (Ca dao)\nPhóng to như thế để làm gì?",
+              "dung": "Để từ chối: chẳng bao giờ mình lấy nhau",
+              "nhieu": [{ "c": "Để hẹn khi nào xây xong đình thì cưới", "vi": "Cây rau cải mà làm cột đình thì bao giờ mới xong hả em?" }, { "c": "Để khoe cây cải nhà mình rất to", "vi": "Còn cả gỗ lim đem thái ghém ăn nữa cơ. Hai chuyện ấy có xảy ra được không?" }],
+              "goi_y": ["Cây cải làm được đình không? Gỗ lim thái ra ăn được không?", "Hẹn tới lúc có hai chuyện ấy là hẹn tới bao giờ?"],
+              "giai": ["Hai chuyện ấy không bao giờ xảy ra.", "Nên cả câu là một lời từ chối, nói cho vui mà rất rõ."] }
+          ] },
+        { "id": "b7", "dang": "chon", "muc": 3, "de": "\"Bác Dương **thôi đã thôi rồi**\nNước mây man mác ngậm ngùi lòng ta.\"\n(Nguyễn Khuyến, Khóc Dương Khuê)\nVì sao nhà thơ viết \"thôi đã thôi rồi\"?",
+          "dung": "Tránh chữ \"chết\", vì mất bạn, đau quá không nói ra được",
+          "nhieu": [{ "c": "Vì bác Dương thôi không làm quan nữa", "vi": "Câu sau có chữ \"ngậm ngùi\", tên bài lại là khóc bạn. Có phải chuyện thôi việc đâu em." }, { "c": "Vì nhà thơ giận bạn, không chơi nữa", "vi": "Giận thì ai lại khóc thương, \"ngậm ngùi lòng ta\" như thế." }],
+          "goi_y": ["Tên bài thơ cho biết chuyện gì vừa xảy ra?", "Nói thẳng ra thì nhà thơ thấy thế nào?"],
+          "giai": ["Bạn thân vừa mất, nhà thơ khóc bạn.", "\"Thôi đã thôi rồi\" nói nhẹ đi, mà nghe như tiếng thở dài."],
+          "khac": [
+            { "de": "Cô giáo nói với mẹ Nam: \"Dạo này Nam **hơi mải chơi một chút** chị ạ.\"\nVì sao cô nói thế?",
+              "dung": "Để nhắc chuyện Nam ham chơi mà mẹ không phát hoảng",
+              "nhieu": [{ "c": "Vì Nam chỉ chơi đúng một chút", "vi": "Nếu chỉ một chút thật thì cô đâu cần gặp mẹ để nói hả em?" }, { "c": "Để khen Nam biết chơi đùa", "vi": "\"Mải chơi\" đâu phải lời khen. Cô đang nói một chuyện cần sửa đấy." }],
+              "goi_y": ["Nếu cô nói \"Nam ham chơi lắm, bỏ hết bài\" thì mẹ thấy thế nào?", "\"Hơi\", \"một chút\" làm câu nặng thêm hay nhẹ đi?"],
+              "giai": ["\"Hơi\", \"một chút\" là nói nhẹ đi.", "Mẹ vẫn hiểu là phải nhắc Nam, mà không thấy ngượng."] }
+          ] }
+      ]
+    },
+    {
+      "id": "c", "ten": "Đảo ngữ, câu hỏi tu từ",
+      "giang": [
+        { "noi": "Mẹ mở cửa phòng Nam, giật cả mình: đây là phòng hay là cái chợ thế này? Nam ngẩng lên, rất lễ phép: dạ, phòng ạ.", "bang": "Mẹ: \"Đây là **phòng** hay là **cái chợ**?\"", "dang": "chao" },
+        { "noi": "Mẹ có cần Nam trả lời không?", "dang": "nghi", "doan": true, "chon": ["Không cần", "Có, mẹ hỏi mà"], "dap": ["Đúng thế. Mẹ biết thừa đây là phòng. Mẹ hỏi để Nam đứng dậy mà dọn.", "Nam cũng nghĩ thế, nên bị mắng thêm. Mẹ biết thừa đây là phòng, hỏi là để nhắc dọn thôi."] },
+        { "xoa": true, "noi": "Hỏi mà không cần trả lời, hỏi để nói một ý khác cho thấm. Đó là câu hỏi tu từ.", "bang": "**Câu hỏi tu từ**\nhỏi mà **không cần trả lời**\n\"Phòng hay cái chợ?\" nghĩa là: dọn đi con!" },
+        { "xoa": true, "noi": "Em đọc hai câu ca dao này. Người hỏi có chờ ai trả lời không?", "bang": "\"**Ai làm** cho bể kia đầy\nCho ao kia cạn, cho gầy cò con?\"\n(Ca dao)", "cho": 6, "dang": "nghi" },
+        { "xoa": true, "noi": "Chẳng chờ ai đáp cả. Hỏi ai làm, là để trách kẻ gây ra cảnh khổ. Hỏi như thế đau hơn cả nói thẳng.", "bang": "Hỏi: \"Ai làm…?\"\nThật ra: **trách** kẻ gây khổ, **thương** đàn cò con" },
+        { "xoa": true, "noi": "Có phép thử rất vui. Em thử trả lời câu hỏi ấy xem. Trả lời mà nghe buồn cười như Nam, thì là câu hỏi tu từ.", "bang": "\"Mấy giờ rồi?\" – \"Bảy giờ.\" hỏi thật\n\"Phòng hay cái chợ?\" – \"Dạ, phòng ạ.\" **tu từ**" },
+        { "xoa": true, "noi": "Giờ sang phép thứ hai. Cô viết hai câu, chữ y như nhau, chỉ khác chỗ đứng. Em đọc to cả hai xem.", "bang": "Lá bàng rơi **lộp độp** ngoài sân.\n**Lộp độp** ngoài sân, lá bàng rơi.", "cho": 6, "dang": "nghi" },
+        { "xoa": true, "noi": "Ở câu sau, tiếng lộp độp đập vào tai trước, rồi mới biết là lá rơi. Chữ nào được lên trước thì nổi bật hẳn.", "bang": "**Đảo ngữ**\nđổi thứ tự thường ngày\nđể chữ được đưa lên **nổi bật**" },
+        { "xoa": true, "noi": "Bà Huyện Thanh Quan đưa chữ lom khom lên đầu câu. Đọc lên, em thấy ngay mấy dáng người nhỏ xíu, còng xuống.", "bang": "~~Vài chú tiều lom khom dưới núi.~~\n\"**Lom khom** dưới núi, tiều vài chú\"\n(Qua Đèo Ngang)" },
+        { "xoa": true, "noi": "Đến lượt em. Câu nào có đảo ngữ?", "bang": "**Câu nào đổi chỗ khác thường ngày?**", "chon": ["Xanh mướt trước mắt em cánh đồng lúa non.", "Cánh đồng lúa non xanh mướt trước mắt em.", "Trước mắt em, cánh đồng lúa non xanh mướt."], "dung": 0, "khen": "Màu xanh ùa ra trước cả cánh đồng! Em nhìn ra chỗ đảo rồi.", "khen_lai": "Đúng câu này. Xanh mướt vốn đứng sau, nay được nhảy lên đầu.", "sua": [null, "Câu này nói đúng thứ tự thường ngày em ạ. Em tìm câu có màu sắc nhảy lên đứng đầu nhé.", "Trước mắt em là trạng ngữ, đứng đầu là chuyện bình thường. Em tìm câu có màu sắc nhảy lên đầu xem."] },
+        { "xoa": true, "noi": "Nêu tác dụng thì vẫn khung cũ. Câu hỏi tu từ thì nói thật ra người ấy muốn nói gì. Đảo ngữ thì nói chữ nào được làm nổi.", "bang": "**Tên – Chọn – Thấy**\ncâu hỏi tu từ: thật ra muốn nói gì?\nđảo ngữ: chữ nào được làm nổi?" },
+        { "xoa": true, "noi": "Tối nay mẹ mà hỏi phòng hay cái chợ, em đừng trả lời nhé. Đứng dậy dọn thôi.", "bang": "**Hỏi mà không cần trả lời:** câu hỏi tu từ\n**Đổi chỗ cho nổi bật:** đảo ngữ", "dang": "mung" }
+      ],
+      "ghi_nho": [
+        "**Câu hỏi tu từ** là hỏi mà không cần trả lời, hỏi để nói một ý khác.",
+        "**Đảo ngữ** là đổi thứ tự thường ngày, để chữ được đưa lên nổi bật.",
+        "Trạng ngữ đứng đầu câu là chuyện bình thường, **không phải** đảo ngữ."
+      ],
+      "cau": [
+        { "id": "c1", "dang": "ghep", "muc": 1, "de": "Mỗi câu hỏi tu từ thật ra muốn nói gì?",
+          "cap": [["\"Ai mà chẳng có lúc sai?\"", "ai cũng có lúc sai"], ["\"Con định ngủ tới trưa à?\"", "dậy đi con"], ["\"Quét thế này mà gọi là quét à?\"", "quét chưa sạch"], ["\"Sao mà vui thế được nhỉ?\"", "vui quá"]],
+          "goi_y": ["Đừng trả lời câu hỏi. Nghĩ xem người hỏi muốn nói gì."],
+          "giai": ["Người hỏi biết câu trả lời rồi.", "Hỏi là để khuyên, để nhắc, để chê, để khen."],
+          "khac": [
+            { "cap": [["\"Đẹp thế, ai mà không thích?\"", "ai cũng thích"], ["\"Mấy giờ rồi mà còn chơi?\"", "muộn rồi, nghỉ đi"], ["\"Mẹ đã dặn bao nhiêu lần rồi?\"", "mẹ dặn nhiều lần rồi"], ["\"Làm thế có khác gì phá không?\"", "làm thế là phá"]],
+              "goi_y": ["Đừng trả lời câu hỏi. Nghĩ xem người hỏi muốn nói gì."],
+              "giai": ["Người hỏi biết câu trả lời rồi.", "Hỏi là để khen, để nhắc, để trách."] }
+          ] },
+        { "id": "c2", "dang": "chon", "muc": 1, "de": "Câu nào có **đảo ngữ**?",
+          "dung": "Róc rách bên đồi con suối nhỏ.",
+          "nhieu": [{ "c": "Con suối nhỏ chảy róc rách bên đồi.", "vi": "Đây là thứ tự thường ngày: con gì, làm gì, ở đâu." }, { "c": "Bên đồi, con suối nhỏ chảy róc rách.", "vi": "\"Bên đồi\" là trạng ngữ, đứng đầu câu là chuyện bình thường." }],
+          "goi_y": ["Câu nào có tiếng nước chảy nhảy lên đứng đầu?"],
+          "giai": ["Ngày thường ta nói con suối trước, tiếng nước sau.", "Đưa \"róc rách\" lên đầu, ta nghe tiếng nước trước tiên."],
+          "khac": [
+            { "dung": "Đỏ rực cuối làng cây gạo già.",
+              "nhieu": [{ "c": "Cây gạo già đỏ rực cuối làng.", "vi": "Đây là thứ tự thường ngày: cái gì, thế nào, ở đâu." }, { "c": "Cuối làng, cây gạo già đỏ rực.", "vi": "\"Cuối làng\" là trạng ngữ, đứng đầu câu là chuyện bình thường." }],
+              "goi_y": ["Câu nào có màu sắc nhảy lên đứng đầu?"],
+              "giai": ["Ngày thường ta nói cây gạo trước, màu đỏ sau.", "Đưa \"đỏ rực\" lên đầu, ta thấy màu đỏ trước tiên."] }
+          ] },
+        { "id": "c3", "dang": "chon", "muc": 2, "de": "Câu nào là **câu hỏi tu từ**?",
+          "dung": "Nghịch thế này thì ai mà chịu nổi?",
+          "nhieu": [{ "c": "Ai để quên cái mũ ở đây?", "vi": "Người hỏi muốn biết thật để trả mũ. Trả lời \"Của tớ\" là xong." }, { "c": "Bao giờ thì mẹ về hả bố?", "vi": "Người hỏi muốn biết thật. Bố trả lời \"Sáu giờ\" là xong." }],
+          "goi_y": ["Thử trả lời từng câu. Câu nào trả lời nghe buồn cười?"],
+          "giai": ["Chẳng ai trả lời \"Dạ, bác Tư chịu nổi ạ\".", "Hỏi thế nghĩa là: nghịch quá, không ai chịu nổi."],
+          "khac": [
+            { "dung": "Quê mình đẹp thế, sao mà quên được?",
+              "nhieu": [{ "c": "Quê bạn ở tỉnh nào thế?", "vi": "Người hỏi muốn biết thật. Trả lời tên tỉnh là xong." }, { "c": "Sao hôm nay bạn tới muộn?", "vi": "Người hỏi muốn biết thật. Trả lời \"Xe tớ hỏng\" là xong." }],
+              "goi_y": ["Thử trả lời từng câu. Câu nào trả lời nghe buồn cười?"],
+              "giai": ["Chẳng ai trả lời \"Dạ, vì trí nhớ tốt ạ\".", "Hỏi thế nghĩa là: không thể nào quên được quê mình."] }
+          ] },
+        { "id": "c4", "dang": "tim-loi", "muc": 2, "khong_kiem": true, "de": "Minh xếp xem câu nào có đảo ngữ. Dòng nào **sai**?",
+          "dong": ["\"Lác đác trên sân vài chiếc lá.\": có", "\"Buổi sáng, chim hót líu lo.\": có", "\"Thấp thoáng sau rặng tre mái đình.\": có", "\"Mấy em bé chạy tung tăng.\": không"],
+          "sai": 1,
+          "sua": "\"Buổi sáng, chim hót líu lo.\": **không**",
+          "vi": ["Đúng: thường ngày nói \"vài chiếc lá lác đác trên sân\".", null, "Đúng: thường ngày nói \"mái đình thấp thoáng sau rặng tre\".", "Đúng: đây là thứ tự thường ngày."],
+          "goi_y": ["Chữ đứng đầu câu có phải trạng ngữ không?"],
+          "giai": ["\"Buổi sáng\" là trạng ngữ, đứng đầu câu là bình thường.", "\"Chim hót líu lo\" vẫn đúng thứ tự thường ngày."],
+          "khac": [
+            { "de": "Hà xếp xem câu nào có đảo ngữ. Dòng nào **sai**?",
+              "dong": ["\"Vi vu ngoài bãi tiếng sáo diều.\": có", "\"Đàn cò trắng bay về tổ.\": không", "\"Trên cành, chim sẻ nhảy nhót.\": không", "\"Lấp lánh trên cỏ những giọt sương.\": không"],
+              "sai": 3,
+              "sua": "\"Lấp lánh trên cỏ những giọt sương.\": **có**",
+              "vi": ["Đúng: thường ngày nói \"tiếng sáo diều vi vu ngoài bãi\".", "Đúng: đây là thứ tự thường ngày.", "Đúng: \"trên cành\" là trạng ngữ, đứng đầu là bình thường.", null],
+              "goi_y": ["Thử nói lại từng câu theo kiểu thường ngày. Câu nào phải đổi chỗ?"],
+              "giai": ["Thường ngày ta nói \"những giọt sương lấp lánh trên cỏ\".", "\"Lấp lánh\" được đưa lên đầu, nên là đảo ngữ."] }
+          ] },
+        { "id": "c5", "dang": "ghep-cau", "muc": 2, "de": "Ghép câu có đảo ngữ, để **\"lom khom\" đứng đầu**. Thừa **một** mảnh.",
+          "manh": ["lom khom", "giữa ruộng", "mấy bác", "nhổ mạ"],
+          "cach": ["lom khom | mấy bác | nhổ mạ | giữa ruộng", "lom khom | mấy bác | giữa ruộng | nhổ mạ"],
+          "thua": [{ "c": "đứng thẳng lưng", "vi": "Đang lom khom thì sao đứng thẳng lưng được em." }],
+          "goi_y": ["Dáng người đứng trước, rồi mới tới ai, làm gì, ở đâu."],
+          "giai": ["\"Lom khom\" lên đầu, ta thấy dáng cúi trước tiên."],
+          "khac": [
+            { "de": "Ghép câu có đảo ngữ, để **\"lấp ló\" đứng đầu**. Thừa **một** mảnh.",
+              "manh": ["lấp ló", "sau cánh cửa", "một cái đầu", "tóc xù"],
+              "cach": ["lấp ló | một cái đầu | tóc xù | sau cánh cửa"],
+              "thua": [{ "c": "đi mất hẳn", "vi": "Lấp ló là lúc thò ra, lúc thụt vào. Đi mất hẳn thì còn lấp ló gì nữa." }],
+              "goi_y": ["Dáng vẻ đứng trước, rồi mới tới cái gì, ở đâu."],
+              "giai": ["\"Lấp ló\" lên đầu, ta tò mò ngay: ai đấy nhỉ?"] }
+          ] },
+        { "id": "c6", "dang": "chon", "muc": 3, "de": "\"**Xiên ngang** mặt đất, rêu từng đám\n**Đâm toạc** chân mây, đá mấy hòn.\"\n(Hồ Xuân Hương, Tự tình II)\nĐưa hai chữ in đậm lên đầu câu để làm nổi điều gì?",
+          "dung": "Sức mạnh: rêu, đá bé nhỏ mà không chịu nằm yên",
+          "nhieu": [{ "c": "Rêu với đá rất mềm, rất yếu", "vi": "\"Xiên ngang\", \"đâm toạc\" mà yếu sao được em. Đọc to hai chữ ấy lên xem." }, { "c": "Nhà thơ đang đi chơi núi", "vi": "Hai câu không nói gì tới chuyện đi chơi. Em nhìn hai chữ đứng đầu câu xem." }],
+          "goi_y": ["Đọc to hai chữ đầu câu. Nghe nhẹ hay nghe mạnh?", "Ai đang làm hai việc ấy?"],
+          "giai": ["Hai việc rất mạnh được đẩy lên trước.", "Rêu, đá cũng cựa quậy, như lòng nhà thơ không chịu đầu hàng."],
+          "khac": [
+            { "de": "\"**Lặn lội** thân cò khi quãng vắng\n**Eo sèo** mặt nước buổi đò đông.\"\n(Trần Tế Xương, Thương vợ)\nĐưa hai chữ in đậm lên đầu câu để làm nổi điều gì?",
+              "dung": "Nỗi vất vả của bà Tú khi đi buôn bán",
+              "nhieu": [{ "c": "Cảnh con cò bắt cá ngoài sông", "vi": "\"Thân cò\" là để nói bà Tú đấy em. Bài thơ tên là Thương vợ cơ mà." }, { "c": "Bà Tú rất thích đi đò", "vi": "\"Eo sèo\" là tiếng kì kèo, cãi cọ lúc chen nhau. Ai mà thích cho được." }],
+              "goi_y": ["\"Lặn lội\" với \"eo sèo\" (tiếng kì kèo, lời qua tiếng lại) là sướng hay khổ?", "Ai đang phải chịu hai điều ấy?"],
+              "giai": ["Hai chữ nói cái khổ được đẩy lên trước.", "Chưa thấy người đã thấy vất vả, càng thương bà Tú."] }
+          ] },
+        { "id": "c7", "dang": "chon", "muc": 3, "de": "\"**Sao anh không về chơi thôn Vĩ?**\"\n(Hàn Mặc Tử, Đây thôn Vĩ Dạ)\nCâu hỏi này thật ra muốn nói gì?",
+          "dung": "Vừa mời, vừa trách nhẹ, vì nhớ",
+          "nhieu": [{ "c": "Muốn biết đường về thôn Vĩ có xa không", "vi": "Câu không hỏi đường xa hay gần. Em thử trả lời \"Tại xa quá\" xem, nghe cụt hứng chưa." }, { "c": "Muốn anh đừng về thôn Vĩ nữa", "vi": "Ngược rồi em. \"Sao anh không về\" là mong anh về hay mong anh đừng về?" }],
+          "goi_y": ["Người hỏi mong anh về hay không?", "Nói thẳng ra thì câu này thành câu gì?"],
+          "giai": ["Thật ra là: anh về chơi đi, lâu quá rồi.", "Hỏi như thế thì vừa mời, vừa trách yêu."],
+          "khac": [
+            { "de": "\"**Ai đi muôn dặm non sông**\n**Để ai chứa chất sầu đong vơi đầy?**\" (Ca dao)\nCâu hỏi này thật ra muốn nói gì?",
+              "dung": "Người ở nhà đang buồn nhớ, trách nhẹ người đi xa",
+              "nhieu": [{ "c": "Người hỏi muốn biết ai vừa đi ngang qua", "vi": "Người hỏi biết thừa ai đi rồi. \"Để ai chứa chất sầu\" là đang nói về chính mình đấy." }, { "c": "Người hỏi đang vui vì sắp được đi xa", "vi": "\"Sầu đong vơi đầy\" mà vui sao được em." }],
+              "goi_y": ["Chữ \"ai\" thứ nhất là người đi. Chữ \"ai\" thứ hai là người nào?", "\"Sầu\" là buồn. Ai đang buồn?"],
+              "giai": ["Người đi đã đi rồi, người ở nhà ôm nỗi buồn.", "Hỏi \"ai\" mà chẳng gọi tên, vừa trách vừa thương."] }
+          ] }
+      ],
+      "viet": {
+        "ghep": "Em ghép các mảnh thành câu **Thấy**. Có **một** mảnh thừa đấy.",
+        "hoi": ["Em chọn chỗ nào để viết?", "Đọc tới đó, trong đầu em hiện ra điều gì?", "Em thấy điều khác"],
+        "khung": [
+          { "ten": "Tên", "viec": "Đảo ngữ hay câu hỏi tu từ, ở chữ nào? Chép đúng chữ ấy, đặt trong ngoặc kép." },
+          { "ten": "Chọn", "viec": "Đảo ngữ: chữ nào được làm nổi? Câu hỏi tu từ: thật ra muốn nói gì?" },
+          { "ten": "Thấy", "viec": "Đọc lên, em thấy gì, thương ai?", "dau": "Em thấy …" }
+        ],
+        "goi_y": [
+          "Gặp đảo ngữ thì nói lại câu ấy theo kiểu thường ngày, rồi so xem chữ nào nhảy lên trước.",
+          "Gặp câu hỏi tu từ thì đổi nó thành câu nói thẳng, đấy chính là câu Chọn.",
+          "Bí câu Thấy thì chép câu vừa ghép, đổi vài chữ cho đúng ý em."
+        ],
+        "soat": [
+          "Có gọi tên phép: đảo ngữ hay câu hỏi tu từ.",
+          "Có chữ chép từ bài, đúng từng chữ, trong ngoặc kép.",
+          "Có nói chữ nào được làm nổi, hoặc câu hỏi thật ra muốn nói gì.",
+          "Không có câu nào kiểu \"sinh động, hấp dẫn\".",
+          "Đầu câu viết hoa, cuối câu có dấu chấm."
+        ],
+        "uu_tien": [1, 2, 0],
+        "muc": [
+          { "ten": "Gọi đúng tên", "dat": "bài Qua Đèo Ngang là đảo ngữ, bài ca dao là câu hỏi tu từ. Có chép chữ của bài trong ngoặc kép.", "chua": "gọi nhầm tên phép, hoặc không chép chữ nào ra.", "khen": "Con gọi tên phép rất đúng, lại chép đúng chữ của bài.", "sua": "Con ghi rõ đó là phép gì, ở chữ nào trong bài nhé.", "sua_ngan": "ghi rõ phép gì, chép đúng chữ ấy trong ngoặc kép" },
+          { "ten": "Nói phép ấy để làm gì", "dat": "nói được chữ nào nổi lên trước, hoặc câu hỏi thật ra muốn trách, muốn than điều gì.", "chua": "chỉ viết \"để nhấn mạnh\", không nói nhấn vào đâu.", "khen": "Con hiểu được ý nằm sau câu chữ, chỗ này khó mà con làm được.", "sua": "Con viết thêm: chữ nào được làm nổi, hoặc câu hỏi thật ra muốn nói gì nhé.", "sua_ngan": "viết thêm chữ nào được làm nổi, hoặc câu hỏi thật ra muốn nói gì" },
+          { "ten": "Nói mình thấy gì", "dat": "có một hình ảnh hoặc một tình cảm rõ ràng hiện ra khi đọc.", "chua": "chỉ viết \"sinh động, hấp dẫn, rất hay\".", "khen": "Câu cuối của con đọc lên thấy cả cảnh, bố mẹ rất thích.", "sua": "Con đổi chữ \"sinh động, hấp dẫn\" thành điều con thấy trong đầu nhé.", "sua_ngan": "đổi \"sinh động, hấp dẫn\" thành điều em thấy trong đầu" }
+        ],
+        "de": [
+          { "hoi": "Nêu tác dụng của một chỗ đảo ngữ trong bốn câu thơ này.", "doc": "Bước tới Đèo Ngang bóng xế tà\nCỏ cây chen đá, lá chen hoa\nLom khom dưới núi, tiều vài chú\nLác đác bên sông, chợ mấy nhà.\n(Bà Huyện Thanh Quan, Qua Đèo Ngang)",
+            "phe": [
+              { "ten": "Chữ \"Lom khom\" đứng đầu",
+                "mau": ["Câu thơ dùng đảo ngữ, đưa \"Lom khom\" lên đầu.", "Dáng cúi của mấy chú tiều được làm nổi lên trước cả người.", "Em thấy con người bé tí, còng lưng dưới chân ngọn núi to."],
+                "li": [
+                  { "c": "Con người bé tí", "manh": ["em thấy", "mấy chú tiều", "bé tí dưới chân núi"], "cach": ["mấy chú tiều | em thấy | bé tí dưới chân núi"], "thua": [{ "c": "rất là sinh động", "vi": "\"Rất là sinh động\" là khen suông. Em tìm mảnh cho thấy mấy chú tiều trông thế nào." }] },
+                  { "c": "Dáng còng vì gánh củi", "manh": ["em thấy", "những cái lưng còng", "gánh củi về muộn"], "thua": [{ "c": "vô cùng đặc sắc", "vi": "\"Vô cùng đặc sắc\" là khen suông. Em tìm mảnh cho thấy họ đang làm gì." }] }
+                ] },
+              { "ten": "Chữ \"Lác đác\" đứng đầu",
+                "mau": ["Câu thơ dùng đảo ngữ, đưa \"Lác đác\" lên đầu.", "Sự thưa thớt được làm nổi lên trước cả mấy ngôi nhà.", "Em thấy bờ sông vắng tanh, nhà thơ đứng nhìn mà thấy buồn."],
+                "li": [
+                  { "c": "Bờ sông vắng tanh", "manh": ["em thấy", "bờ sông vắng tanh", "chỉ có vài mái nhà"], "cach": ["bờ sông vắng tanh | em thấy | chỉ có vài mái nhà"], "thua": [{ "c": "rất là hấp dẫn", "vi": "\"Rất là hấp dẫn\" là khen suông. Em tìm mảnh cho thấy bờ sông trông thế nào." }] },
+                  { "c": "Nhà thơ thấy buồn", "manh": ["giữa cảnh vắng", "nhà thơ", "thấy mình lẻ loi"], "cach": ["nhà thơ | thấy mình lẻ loi | giữa cảnh vắng", "nhà thơ | giữa cảnh vắng | thấy mình lẻ loi"], "thua": [{ "c": "vô cùng ý nghĩa", "vi": "\"Vô cùng ý nghĩa\" là khen suông. Em tìm mảnh cho thấy lòng nhà thơ thế nào." }] }
+                ] }
+            ] },
+          { "hoi": "Nêu tác dụng của câu hỏi tu từ trong bài ca dao này.", "doc": "Nước non lận đận một mình\nThân cò lên thác xuống ghềnh bấy nay\nAi làm cho bể kia đầy\nCho ao kia cạn, cho gầy cò con?\n(Ca dao)",
+            "phe": [
+              { "ten": "Hỏi để trách",
+                "mau": ["Bài ca dao dùng câu hỏi tu từ: \"Ai làm cho bể kia đầy / Cho ao kia cạn, cho gầy cò con?\"", "Hỏi \"ai làm\" không phải để chờ trả lời, mà để trách kẻ đã gây ra cảnh khổ.", "Em thấy con cò bé nhỏ mà dám ngẩng lên hỏi cho ra lẽ."],
+                "li": [
+                  { "c": "Con cò dám hỏi cho ra lẽ", "manh": ["em thấy", "con cò bé nhỏ", "ngẩng lên hỏi cho ra lẽ"], "cach": ["con cò bé nhỏ | em thấy | ngẩng lên hỏi cho ra lẽ"], "thua": [{ "c": "rất là sâu sắc", "vi": "\"Rất là sâu sắc\" là khen suông. Em tìm mảnh cho thấy con cò đang làm gì." }] },
+                  { "c": "Nghe như tiếng kêu ấm ức", "manh": ["em nghe như", "có tiếng kêu ấm ức", "giữa đồng cạn"], "cach": ["em nghe như | giữa đồng cạn | có tiếng kêu ấm ức", "giữa đồng cạn | em nghe như | có tiếng kêu ấm ức"], "thua": [{ "c": "vô cùng hấp dẫn", "vi": "\"Vô cùng hấp dẫn\" là khen suông. Em tìm mảnh cho biết mình nghe thấy gì." }] }
+                ] },
+              { "ten": "Hỏi để than",
+                "mau": ["Bài ca dao dùng câu hỏi tu từ ở hai câu cuối, mở đầu bằng chữ \"Ai làm\".", "Hỏi như thế là để than cho thân cò, cũng là thân người nghèo ngày xưa.", "Em thấy thương nhất là \"cò con\", chưa làm gì nên tội mà đã phải đói."],
+                "li": [
+                  { "c": "Thương đàn cò con đói", "manh": ["em thấy thương", "đàn cò con gầy", "nằm đợi mẹ kiếm ăn"], "cach": ["đàn cò con gầy | nằm đợi mẹ kiếm ăn | em thấy thương"], "thua": [{ "c": "rất là đặc sắc", "vi": "\"Rất là đặc sắc\" là khen suông. Em tìm mảnh cho thấy đàn cò con thế nào." }] },
+                  { "c": "Cò mẹ một mình vất vả", "manh": ["em thấy", "cò mẹ một mình", "đi hết ghềnh tới thác"], "cach": ["cò mẹ một mình | em thấy | đi hết ghềnh tới thác"], "thua": [{ "c": "vô cùng ý nghĩa", "vi": "\"Vô cùng ý nghĩa\" là khen suông. Em tìm mảnh cho thấy cò mẹ phải làm gì." }] }
+                ] }
+            ] }
+        ]
+      }
+    }
+  ]
+}

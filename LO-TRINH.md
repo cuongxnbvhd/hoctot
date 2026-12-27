@@ -11,7 +11,7 @@ Cập nhật 27/12/2026. Thứ tự các mạch đã được chủ dự án đ�
 | 5 | Chu vi, diện tích và hình khối | **Xong**, đã đẩy lên 26/12/2026 |
 | 6 | Thống kê và xác suất | **Xong**, đã đẩy lên 26/12/2026 |
 | 7 | Lớp 9 từng bài, rồi luyện đề | Để sau, khi anh yêu cầu (26/12/2026) |
-| Văn | Trọng tâm lớp 6 đến 8, bốn núi (giọng Đoan Trang, xưng cô) | **Núi 1 xong**, đã đẩy lên 27/12/2026. Làm tiếp núi 2 khi anh ra lệnh |
+| Văn | Trọng tâm lớp 6 đến 8, bốn núi (giọng Đoan Trang, xưng cô) | **Núi 1 xong**, đã đẩy lên 27/12/2026. **Núi 2 xong**, chờ anh cho đẩy lên. Làm tiếp núi 3 khi anh ra lệnh |
 | Văn 9, Tiếng Anh | Văn 9 đi chi tiết hơn | Để sau |
 
 ## Đã xong
@@ -138,11 +138,11 @@ Khảo sát sách Ngữ văn 6, 7, 8 Kết nối tri thức và đề kiểm tra
 | Núi | Leo xong thì em làm được gì | Lấy điểm ở đâu trong đề | Tình trạng |
 |---|---|---|---|
 | 1. Từ câu đến đoạn (`cau-doan`) | Viết câu không cụt, đoạn 8 câu có bằng chứng | Câu trả lời tự luận, và là nền của bài viết | **Xong**, đã đẩy lên 27/12/2026 |
-| 2. Tiếng Việt (`tieng-viet`) | Hiểu nghĩa từ, gọi tên biện pháp tu từ và nói được tác dụng | 2 đến 3 câu trong phần đọc hiểu | Chưa làm, **làm tiếp theo** |
-| 3. Đọc hiểu (`doc-hieu`) | Đọc một bài lạ, trả lời được trắc nghiệm và tự luận ngắn | Phần đọc hiểu, 5 đến 6 điểm | Chưa làm |
+| 2. Tiếng Việt (`tieng-viet`) | Hiểu nghĩa từ, gọi tên biện pháp tu từ và nói được tác dụng | 2 đến 3 câu trong phần đọc hiểu | **Xong** 27/12/2026, chờ anh cho đẩy lên |
+| 3. Đọc hiểu (`doc-hieu`) | Đọc một bài lạ, trả lời được trắc nghiệm và tự luận ngắn | Phần đọc hiểu, 5 đến 6 điểm | Chưa làm, **làm tiếp theo** |
 | 4. Viết bài (`viet-bai`) | Viết trọn bài văn có mở, thân, kết | Phần viết, 4 đến 5 điểm | Chưa làm |
 
-Cách học của cả bốn núi như núi 1: nghe cô giảng, làm vài câu, viết vào vở theo khung có tên từng câu, tự soát, chụp, bố mẹ chấm. Núi sau dùng lại khung của núi trước, đừng đặt tên mới cho việc cũ: **Ý, Lí, Ví, Kết** (cd1), **mắt, tai, mũi, tay** (cd3), **báo tin, cho thấy** (cd4), **Tên, Chọn, Thấy, Nhớ, Kết** (cd6), **câu chủ đề là cái ô** (cd7), **Khác, Đáp** (cd8).
+Cách học của cả bốn núi như núi 1: nghe cô giảng, làm vài câu, viết vào vở theo khung có tên từng câu, tự soát, chụp, bố mẹ chấm. Núi sau dùng lại khung của núi trước, đừng đặt tên mới cho việc cũ: **Ý, Lí, Ví, Kết** (cd1), **mắt, tai, mũi, tay** (cd3), **báo tin, cho thấy** (cd4), **Tên, Chọn, Thấy, Nhớ, Kết** (cd6), **câu chủ đề là cái ô** (cd7), **Khác, Đáp** (cd8), **Tên, Chọn, Thấy** để nêu tác dụng (tv5), **Nói, Ý, Lí** để tìm hàm ý (tv9).
 
 ### Núi 1. Từ câu đến đoạn (mã `cau-doan`)
 
@@ -163,23 +163,29 @@ Bài thi `thi-cd`: nặng hơn ở cd5, cd7, cd8. 9 câu tổng hợp riêng, ch
 
 Đã trích: ca dao hoa sen, ca dao công cha nghĩa mẹ, Thu điếu (Nguyễn Khuyến), Bánh trôi nước (Hồ Xuân Hương), Qua Đèo Ngang (Bà Huyện Thanh Quan), Cảnh khuya (Hồ Chí Minh), Mẹ (Trần Quốc Minh, hai câu), Hai đứa trẻ (Thạch Lam, một câu).
 
-### Núi 2. Tiếng Việt (mã `tieng-viet`, chặng `tv1`…), dự kiến
+### Núi 2. Tiếng Việt (mã `tieng-viet`)
 
-Không học thuộc định nghĩa. Gặp chữ nào thì hỏi: nó nghĩa gì ở câu này, bỏ đi thì mất gì. Câu trả lời về biện pháp tu từ luôn theo ba bước **gọi tên, chỉ ra chữ nào, nói nó cho mình thấy gì**, dùng lại Chọn và Thấy của cd6. Từ tv5 thì viết vào vở câu trả lời 3 câu ấy, vì đề hỏi đúng kiểu này.
+9 chặng, 22 ý, 276 nhịp giảng, 164 câu hỏi, 6 phần viết vở với 12 đề, khoảng 41 phút tiếng.
 
-| Chặng | Sách | Các ý |
+Không học thuộc định nghĩa, ý nào cũng có một phép thử để em tự nhận ra: thêm chữ "như" vào giữa (ẩn dụ hay hoán dụ), bỏ đi xem câu còn đứng được không (trạng ngữ, trợ từ), nhắm mắt hay bịt tai (tượng thanh, tượng hình). Câu trả lời về tác dụng luôn ba câu **Tên, Chọn, Thấy**, không khen suông kiểu "rất sinh động".
+
+| Chặng | Sách | Các ý (và chuyện mở bài) |
 |---|---|---|
-| tv1 Từ và nghĩa của từ | Lớp 6 Bài 1; lớp 7 Bài 1, 2 | Từ đơn, từ ghép, từ láy; Đoán nghĩa nhờ các chữ đứng cạnh |
-| tv2 Một chữ, nhiều nghĩa | Lớp 6 Bài 4; lớp 7 Bài 4 | Từ nhiều nghĩa; Từ đồng âm; Chọn chữ hợp chỗ, chữ khen và chữ chê |
-| tv3 Hán Việt, từ mượn, thành ngữ | Lớp 6 Bài 9; lớp 7 Bài 6, 9; lớp 8 Bài 4 | Những tiếng Hán Việt hay gặp trong đề; Từ mượn dùng lúc nào; Thành ngữ hay hỏi |
-| tv4 Cụm từ và trạng ngữ | Lớp 6 Bài 3, 8; lớp 7 Bài 1 | Nở một từ thành một cụm; Trạng ngữ nói lúc nào, ở đâu, vì sao (nối từ cd2, cd3) |
-| tv5 So sánh, nhân hoá | Lớp 6 Bài 1, 2; lớp 7 Bài 2, 4 | So sánh; Nhân hoá; Viết 3 câu nêu tác dụng |
-| tv6 Ẩn dụ, hoán dụ | Lớp 6 Bài 2, 4 | Ẩn dụ là so sánh giấu một vế; Hoán dụ, và cách khỏi lẫn với ẩn dụ |
-| tv7 Lặp, dồn, phóng to, nói nhẹ | Lớp 6 Bài 7; lớp 7 Bài 2, 6; lớp 8 Bài 2, 5 | Điệp ngữ, liệt kê; Nói quá, nói giảm; Đảo ngữ, câu hỏi tu từ |
-| tv8 Những loại từ đề hay hỏi | Lớp 7 Bài 3, 5; lớp 8 Bài 1, 2, 6 | Tượng hình, tượng thanh; Số từ, phó từ, trợ từ, thán từ (chỉ cần nhận ra); Từ địa phương, biệt ngữ |
-| tv9 Câu và dấu câu | Lớp 6 Bài 5, 6; lớp 7 Bài 5, 7; lớp 8 Bài 5, 8, 9 | Câu hỏi, câu khiến, câu cảm, câu kể, câu phủ định; Nói thẳng và nói ý; Ngoặc kép, gạch ngang, chấm phẩy, chấm lửng |
+| tv1 Từ và nghĩa của từ | Lớp 6 Bài 1 | Từ đơn, từ ghép, từ láy (em bé tập nói ba tiếng); Đoán nghĩa nhờ chữ đứng cạnh (bà gọi lấy cái rế) |
+| tv2 Một chữ, nhiều nghĩa | Lớp 6 Bài 4 | Từ nhiều nghĩa, từ đồng âm (cái bàn, cái kiềng, ngọn núi đều có chân); Chọn chữ hợp chỗ (tấm thiệp mừng ông) |
+| tv3 Hán Việt và thành ngữ | Lớp 6 Bài 9; lớp 7 Bài 6; lớp 8 Bài 4 | Tiếng Hán Việt hay gặp (ba tấm biển có chữ hải); Thành ngữ hay hỏi (nước đến chân mới nhảy) |
+| tv4 Cụm từ và trạng ngữ | Lớp 6 Bài 3, 8; lớp 7 Bài 1 | Nở một từ thành một cụm (đi mua cá, xách về cá vàng); Trạng ngữ (tin nhắn rủ đá bóng thiếu giờ, thiếu chỗ) |
+| tv5 So sánh, nhân hoá | Lớp 6 Bài 1, 2; lớp 7 Bài 2, 4 | So sánh (thầy bói xem voi); Nhân hoá (đồng hồ báo thức gào); Ba câu nêu tác dụng (cả lớp viết một câu y như nhau), viết 3 câu |
+| tv6 Ẩn dụ, hoán dụ | Lớp 6 Bài 2, 4, 5 | Ẩn dụ (cục vàng ngáy khò khò); Hoán dụ (áo đỏ phạm lỗi), viết 3 câu |
+| tv7 Lặp, nói quá, nói tránh | Lớp 7 Bài 2, 6; lớp 8 Bài 2, 5 | Điệp ngữ, liệt kê (hát mãi một câu điệp khúc), viết 3 câu; Nói quá, nói giảm nói tránh (đói ăn được cả con voi); Đảo ngữ, câu hỏi tu từ (phòng hay cái chợ), viết 3 câu |
+| tv8 Những loại từ hay hỏi | Lớp 7 Bài 3, 5; lớp 8 Bài 1, 2, 6 | Tượng hình, tượng thanh (truyện tranh xoá hết chữ rầm, bụp), viết 3 câu; Số từ, phó từ, trợ từ, thán từ (ăn có hai bát, ăn những hai bát); Từ địa phương, biệt ngữ (trái thơm, trúng tủ) |
+| tv9 Câu, ý ngầm và dấu câu | Lớp 7 Bài 5, 7; lớp 8 Bài 5, 8, 9 | Bốn kiểu câu, câu phủ định (mưa rồi, nói ba giọng); Nói thẳng và nói ý (chẳng nghe tiếng chổi đâu), viết 3 câu; Bốn dấu câu (biển quán phở "bò") |
 
-Trọng tâm bài thi `thi-tv`: tv5, tv6, tv7. Bỏ qua thuật ngữ, cước chú, thành phần biệt lập đi sâu, vì ít hỏi mà dễ nản. Việc nền: không có, đủ dạng câu hỏi rồi.
+Bài thi `thi-tv`: nặng hơn ở tv5, tv6, tv7. 9 câu tổng hợp riêng, chia hai phần "Gọi tên phép, nói tác dụng" và "Nghĩa của chữ, ý của câu".
+
+Bỏ qua thuật ngữ, cước chú, thành phần biệt lập, vì ít hỏi mà dễ nản. Từ mượn chỉ dạy hai nhịp cuối tv3 ý a, chưa có ý riêng.
+
+Đã trích: Truyện Kiều (Nguyễn Du), Bánh trôi nước, Tự tình II (Hồ Xuân Hương), Qua Đèo Ngang (Bà Huyện Thanh Quan), Thu điếu, Thu ẩm, Khóc Dương Khuê (Nguyễn Khuyến), Thương vợ (Trần Tế Xương), Đây thôn Vĩ Dạ (Hàn Mặc Tử), Cảnh khuya, Trẻ con (Hồ Chí Minh), Lão Hạc (Nam Cao), truyện cười Lợn cưới áo mới, ca dao: khăn thương nhớ ai, thuyền về có nhớ bến chăng, trâu ơi, công cha nghĩa mẹ, người ta đi cấy, thân cò, mận hỏi đào.
 
 ### Núi 3. Đọc hiểu (mã `doc-hieu`, chặng `dh1`…), dự kiến
 
@@ -232,18 +238,18 @@ Xem 7 đề lớp 7 và 8 của vài trường, trong đó 4 đề có nguyên v
 
 ### Sách dạy gì ở từng bài
 
-Tên bài, kiểu bài viết đã đối chiếu trên mạng. Phần tiếng Việt có dấu (?) là ghi theo trí nhớ, **làm núi 2 thì phải xem lại sách**.
+Tên bài, kiểu bài viết đã đối chiếu trên mạng. Phần tiếng Việt đã đối chiếu lại khi làm núi 2, chỗ còn dấu (?) là chưa tra được.
 
 | Bài | Lớp 6 | Lớp 7 | Lớp 8 |
 |---|---|---|---|
-| 1 | Tôi và các bạn. Kể trải nghiệm. Từ đơn, từ phức, nghĩa của từ, so sánh (?) | Bầu trời tuổi thơ. Tóm tắt văn bản. Mở rộng trạng ngữ, thành phần câu, từ láy | Câu chuyện của lịch sử. Kể một chuyến đi. Biệt ngữ xã hội, từ địa phương |
-| 2 | Gõ cửa trái tim. Đoạn cảm xúc về bài thơ. Nhân hoá, ẩn dụ (?) | Khúc nhạc tâm hồn. Thơ bốn, năm chữ. Nói giảm nói tránh, nghĩa của từ, điệp từ, liệt kê | Vẻ đẹp cổ điển. Phân tích thơ Đường luật. Tượng hình, tượng thanh, đảo ngữ |
-| 3 | Yêu thương và chia sẻ. Kể trải nghiệm. Cụm danh từ, cụm động từ, cụm tính từ (?) | Cội nguồn yêu thương. Phân tích nhân vật. Số từ, phó từ | Lời sông núi. Nghị luận đời sống. Bốn kiểu đoạn văn |
-| 4 | Quê hương yêu dấu. Thơ lục bát. Đồng âm, đa nghĩa, hoán dụ (?) | Giai điệu đất nước. Biểu cảm về người, việc. Ngữ cảnh, so sánh | Tiếng cười trào phúng trong thơ. Phân tích thơ trào phúng. Hán Việt, sắc thái nghĩa |
-| 5 | Những nẻo đường xứ sở. Tả cảnh sinh hoạt. Dấu ngoặc kép (?) | Màu sắc trăm miền. Tường trình. Dấu gạch ngang, từ địa phương | Những câu chuyện hài. Bàn một thói xấu. Câu hỏi tu từ, nghĩa hàm ẩn |
+| 1 | Tôi và các bạn. Kể trải nghiệm. Từ đơn, từ phức, nghĩa của từ, so sánh | Bầu trời tuổi thơ. Tóm tắt văn bản. Mở rộng trạng ngữ, thành phần câu, từ láy | Câu chuyện của lịch sử. Kể một chuyến đi. Biệt ngữ xã hội, từ địa phương |
+| 2 | Gõ cửa trái tim. Đoạn cảm xúc về bài thơ. Nhân hoá, ẩn dụ | Khúc nhạc tâm hồn. Thơ bốn, năm chữ. Nói giảm nói tránh, nghĩa của từ, điệp từ, liệt kê | Vẻ đẹp cổ điển. Phân tích thơ Đường luật. Tượng hình, tượng thanh, đảo ngữ |
+| 3 | Yêu thương và chia sẻ. Kể trải nghiệm. Cụm danh từ, cụm động từ, cụm tính từ | Cội nguồn yêu thương. Phân tích nhân vật. Số từ, phó từ | Lời sông núi. Nghị luận đời sống. Bốn kiểu đoạn văn |
+| 4 | Quê hương yêu dấu. Thơ lục bát. Đồng âm, đa nghĩa, hoán dụ | Giai điệu đất nước. Biểu cảm về người, việc. Ngữ cảnh, so sánh | Tiếng cười trào phúng trong thơ. Phân tích thơ trào phúng. Hán Việt, sắc thái nghĩa |
+| 5 | Những nẻo đường xứ sở. Tả cảnh sinh hoạt. Dấu ngoặc kép | Màu sắc trăm miền. Tường trình. Dấu gạch ngang, từ địa phương | Những câu chuyện hài. Bàn một thói xấu. Câu hỏi tu từ, nghĩa hàm ẩn |
 | 6 | Chuyện kể về những người anh hùng. Thuật lại sự kiện. Dấu chấm phẩy | Bài học cuộc sống. Nghị luận tán thành. Thành ngữ, nói quá | Chân dung cuộc sống. Phân tích truyện. Trợ từ, thán từ |
-| 7 | Thế giới cổ tích. Đóng vai kể lại. Nghĩa của từ, điệp ngữ, liệt kê (?) | Thế giới viễn tưởng. Kể về nhân vật lịch sử. Mạch lạc, liên kết, dấu chấm lửng (?) | Tin yêu và ước vọng. Cảm nghĩ về thơ tự do. Tiếng Việt chưa tra được |
-| 8 | Khác biệt và gần gũi. Nêu ý kiến. Trạng ngữ, chọn từ ngữ (?) | Trải nghiệm để trưởng thành. Nghị luận phản đối. Liên kết, thuật ngữ | Nhà văn và trang viết. Phân tích truyện. Thành phần biệt lập |
+| 7 | Thế giới cổ tích. Đóng vai kể lại. Nghĩa của từ, điệp ngữ, liệt kê | Thế giới viễn tưởng. Kể về nhân vật lịch sử. Mạch lạc, liên kết, dấu chấm lửng (?) | Tin yêu và ước vọng. Cảm nghĩ về thơ tự do. Tiếng Việt chưa tra được |
+| 8 | Khác biệt và gần gũi. Nêu ý kiến. Trạng ngữ, chọn từ ngữ | Trải nghiệm để trưởng thành. Nghị luận phản đối. Liên kết, thuật ngữ | Nhà văn và trang viết. Phân tích truyện. Thành phần biệt lập |
 | 9 | Trái Đất, ngôi nhà chung. Biên bản, tóm tắt bằng sơ đồ. Từ mượn | Hoà điệu với tự nhiên. Thuyết minh luật chơi. Cước chú, từ Hán Việt (?) | Hôm nay và ngày mai. Thuyết minh, kiến nghị. Kiểu câu, câu phủ định |
 | 10 | Cuốn sách tôi yêu | Trang sách và cuộc sống | Sách, người bạn đồng hành |
 
@@ -266,7 +272,7 @@ Khác lớp 6 đến 8: đi kỹ từng bài, có đề thi thử, có đồng h
 - Mỗi mạch thêm chừng 10 MB tiếng, nhiều mạch thì lần tải đầu sẽ nặng (sau núi 6: 2282 file, 58 MB; đo sau núi 5, 1939 file, thì máy mới tải mất gần 4 phút; iPad đang dùng chỉ tải phần mới). Có thể chỉ tải mạch đang học và mạch kế tiếp, đổi lại mở mạch chưa tải lúc mất mạng thì không có tiếng. Mới là đề xuất, làm thì phải hỏi anh.
 
 - **Thông báo trên màn hình chờ iPhone khi cháu nộp bài** (anh hỏi 27/12/2026, chưa làm, chờ anh chốt). Làm được bằng thông báo của chính app (Web Push): bố mẹ thêm app vào màn hình chính iPhone, cần iOS 16.4 trở lên, rồi bấm cho phép. Phải có thêm một trạm gửi nhỏ trên mạng vì app không có máy chủ, anh tự tạo tài khoản. Lời báo không ghi tên cháu. Không dùng ntfy.sh được, nơi ấy chặn trang web khác gửi tới.
-- Nhờ anh nghe thử giọng cô Đoan Trang ở núi 1 môn Văn: câu thơ (cd6), lời nói trong ngoặc kép (cd4 ý b).
+- Nhờ anh nghe thử giọng cô Đoan Trang ở núi 1 môn Văn: câu thơ (cd6), lời nói trong ngoặc kép (cd4 ý b); ở núi 2: mấy chữ miền Trung mô, tê, răng, rứa (tv8 ý c), các từ láy (tv1 ý a, tv8 ý a), câu "ăn những hai bát" (tv8 ý b).
 
 ## Còn thiếu, chưa xếp vào mạch nào
 

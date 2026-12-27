@@ -16,7 +16,7 @@ Cài lên iPad, làm một lần:
 
 1. Bật Wi-Fi, mở địa chỉ của app bằng **Safari** (không dùng Chrome).
 2. Chạm nút **Chia sẻ**, chọn **Thêm vào MH chính**, rồi **Thêm**.
-3. Mở app từ biểu tượng Học Tốt khi còn mạng, gõ tên của cháu, rồi để yên tới khi hiện dòng **Đã tải đủ bài. Giờ tắt mạng vẫn học được.** Lần đầu tải khoảng 85 MB, thường mất 2 đến 9 phút, nhớ để màn hình sáng. Lỡ tắt giữa chừng thì lần mở sau tải tiếp.
+3. Mở app từ biểu tượng Học Tốt khi còn mạng, gõ tên của cháu, rồi để yên tới khi hiện dòng **Đã tải đủ bài. Giờ tắt mạng vẫn học được.** Lần đầu tải khoảng 87 MB, thường mất 2 đến 9 phút, nhớ để màn hình sáng. Lỡ tắt giữa chừng thì lần mở sau tải tiếp.
 4. Tắt Wi-Fi, mở lại app, vào nghe thử một bài. Có tiếng là đã xong. Bật lại Wi-Fi.
 
 Tên và kết quả học chỉ nằm trong iPad này, trừ khi bật "Bố mẹ xem từ xa" (mục 4).
@@ -100,7 +100,7 @@ Chạm **Phụ huynh** ngay dưới lời chào, đặt mã 4 số ở lần đ�
 
 - **Tổng quan**: việc chờ bố mẹ (bài chưa chấm, quà chưa trao), số phút học 7 ngày, con đang học tới đâu, phần đang yếu.
 - **Bài viết**: bài chờ chấm ở trên, bài đã chấm gom theo tháng, chạm vào tháng để mở. Có dòng tóm tắt con hay thiếu mục nào, hay sai chữ nào.
-- **Bài học**: chọn môn, chạm vào núi để xem từng chặng và điểm thi.
+- **Bài học**: chọn môn, chạm vào núi để xem từng chặng và điểm thi. Trên máy bố mẹ còn có khung nạp trang sách (mục 8).
 - **Quà**: đặt mốc quà, đánh dấu đã trao. Xem từ điện thoại thì chỉ xem được, muốn sửa thì làm trên iPad.
 - **Cài đặt**: bật xem từ xa, sao lưu, giọng đọc. Chỉ có trên iPad.
 
@@ -111,6 +111,18 @@ Cần nhớ:
 - Quên mã: ở màn nhập mã, chạm 10 lần vào dòng chữ "Nhập mã phụ huynh" để đặt mã mới.
 
 ## 8. Sách Ngữ văn trên iPad
+
+### Nạp trang sách vào app, làm một lần trên máy tính
+
+Núi **Đọc cùng sách** của môn Văn gồm những bài còn bản quyền, như Bài học đường đời đầu tiên của Tô Hoài. App không chép sẵn các bài ấy, mà lấy từ file sách của nhà mình rồi cất vào kho riêng, chỉ tài khoản nhà mình mở được. Phải bật xem từ xa trước (mục 4).
+
+1. Trên máy tính, mở app, đăng nhập tài khoản gia đình, chạm **Số liệu**, chọn mục **Bài học**, kéo xuống khung **Trang sách của nhà mình**.
+2. Bấm **Chọn file sách**, vào thư mục `Sách Ngữ văn 6-9`, chọn các cuốn mà khung đang ghi là cần. Chọn nhiều cuốn một lúc được. Giữ nguyên tên file.
+3. Đợi hiện chữ **Đã gửi đủ trang**, rồi mở app trên iPad khi có mạng. Chừng hai phút sau núi mới hiện ra, từ đó tắt mạng vẫn đọc được.
+
+Sau này có thêm bài mới cần thêm trang thì khung ấy lại hiện nút, làm như trên. iPad cài lại thì tự tải về, không phải nạp lại.
+
+### Chép cả cuốn vào iPad
 
 Vài đề viết vở môn Văn bảo con **mở sách Ngữ văn, trang mấy**. Con có sách giấy thì dùng sách giấy. Không có thì chép bản PDF vào iPad một lần, sau đó đọc không cần mạng:
 

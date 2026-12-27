@@ -11,7 +11,7 @@ Cập nhật 27/12/2026. Thứ tự các mạch đã được chủ dự án đ�
 | 5 | Chu vi, diện tích và hình khối | **Xong**, đã đẩy lên 26/12/2026 |
 | 6 | Thống kê và xác suất | **Xong**, đã đẩy lên 26/12/2026 |
 | 7 | Lớp 9 từng bài, rồi luyện đề | Để sau, khi anh yêu cầu (26/12/2026) |
-| Văn | Trọng tâm lớp 6 đến 8, bốn núi (giọng Đoan Trang, xưng cô) | **Núi 1 xong**, đã đẩy lên 27/12/2026. **Núi 2 xong**, đã đẩy lên 27/12/2026. **Núi 3 xong** 27/12/2026, chưa đẩy lên. Làm tiếp núi 4 khi anh ra lệnh |
+| Văn | Trọng tâm lớp 6 đến 8, bốn núi (giọng Đoan Trang, xưng cô) | **Núi 1 xong**, đã đẩy lên 27/12/2026. **Núi 2 xong**, đã đẩy lên 27/12/2026. **Núi 3 xong**, đã đẩy lên 27/12/2026. **Núi riêng Đọc cùng sách** mới có 3 chặng, chưa đẩy lên. Làm tiếp núi 4 khi anh ra lệnh |
 | Văn 9, Tiếng Anh | Văn 9 đi chi tiết hơn | Để sau |
 
 ## Đã xong
@@ -139,8 +139,8 @@ Khảo sát sách Ngữ văn 6, 7, 8 Kết nối tri thức và đề kiểm tra
 |---|---|---|---|
 | 1. Từ câu đến đoạn (`cau-doan`) | Viết câu không cụt, đoạn 8 câu có bằng chứng | Câu trả lời tự luận, và là nền của bài viết | **Xong**, đã đẩy lên 27/12/2026 |
 | 2. Tiếng Việt (`tieng-viet`) | Hiểu nghĩa từ, gọi tên biện pháp tu từ và nói được tác dụng | 2 đến 3 câu trong phần đọc hiểu | **Xong**, đã đẩy lên 27/12/2026 |
-| 3. Đọc hiểu (`doc-hieu`) | Đọc một bài lạ, trả lời được trắc nghiệm và tự luận ngắn | Phần đọc hiểu, 5 đến 6 điểm | Chưa làm, **làm tiếp theo** |
-| 4. Viết bài (`viet-bai`) | Viết trọn bài văn có mở, thân, kết | Phần viết, 4 đến 5 điểm | Chưa làm |
+| 3. Đọc hiểu (`doc-hieu`) | Đọc một bài lạ, trả lời được trắc nghiệm và tự luận ngắn | Phần đọc hiểu, 5 đến 6 điểm | **Xong**, đã đẩy lên 27/12/2026 |
+| 4. Viết bài (`viet-bai`) | Viết trọn bài văn có mở, thân, kết | Phần viết, 4 đến 5 điểm | Chưa làm, **làm tiếp theo** |
 
 Cách học của cả bốn núi như núi 1: nghe cô giảng, làm vài câu, viết vào vở theo khung có tên từng câu, tự soát, chụp, bố mẹ chấm. Núi sau dùng lại khung của núi trước, đừng đặt tên mới cho việc cũ: **Ý, Lí, Ví, Kết** (cd1), **mắt, tai, mũi, tay** (cd3), **báo tin, cho thấy** (cd4), **Tên, Chọn, Thấy, Nhớ, Kết** (cd6), **câu chủ đề là cái ô** (cd7), **Khác, Đáp** (cd8), **Tên, Chọn, Thấy** để nêu tác dụng (tv5), **Nói, Ý, Lí** để tìm hàm ý (tv9).
 
@@ -207,11 +207,25 @@ Bỏ qua thuật ngữ, cước chú, thành phần biệt lập, vì ít hỏi 
 
 Bài thi `thi-dh`: 9 câu khởi động lấy từ chín chặng, thêm **hai bài đọc chưa gặp**, mỗi lần thi bốc một trong hai: văn xuôi (Đôi giày múa, hoặc Nhà mẹ Lê trích) và thơ hay nghị luận (Chiều thu trích, hoặc Đừng sợ hỏi).
 
-**Bài đọc lấy ở đâu.** Kho và trang web là công khai, nên trong app chỉ để nguyên văn bài của tác giả mất đã quá 50 năm (Thạch Lam, Nguyễn Nhược Pháp, Nguyễn Bính, Nguyễn Khuyến, Trần Tế Xương, Hồ Chí Minh), truyện dân gian tự kể lại, và bài tự viết ("Viết riêng cho app"). Bài còn bản quyền thì đưa vào đề viết vở kiểu **"Mở sách Ngữ văn … trang …"**, đáp án mẫu soạn sẵn cho bố mẹ, cùng ý ấy luôn có đề khác dùng bài sẵn trong app. Đã dùng: Gặp lá cơm nếp (Thanh Thảo, lớp 7 tập một trang 43), Bài học đường đời đầu tiên (Tô Hoài, lớp 6 tập một trang 12), Bồng chanh đỏ (Đỗ Chu, lớp 7 tập một trang 11).
+**Bài đọc lấy ở đâu.** Kho và trang web là công khai, nên trong app chỉ để nguyên văn bài của tác giả mất đã quá 50 năm (Thạch Lam, Nguyễn Nhược Pháp, Nguyễn Bính, Nguyễn Khuyến, Trần Tế Xương, Hồ Chí Minh), truyện dân gian tự kể lại, và bài tự viết ("Viết riêng cho app"). Bài còn bản quyền thì học ở núi Đọc cùng sách (ngay dưới), hoặc đưa vào đề viết vở kiểu **"Mở sách Ngữ văn … trang …"**, đáp án mẫu soạn sẵn cho bố mẹ, cùng ý ấy luôn có đề khác dùng bài sẵn trong app. Đã dùng: Gặp lá cơm nếp (Thanh Thảo, lớp 7 tập một trang 43), Bài học đường đời đầu tiên (Tô Hoài, lớp 6 tập một trang 12), Bồng chanh đỏ (Đỗ Chu, lớp 7 tập một trang 11).
 
 Đã trích thêm trong lời giảng: Bầm ơi (Tố Hữu, hai câu), ca dao: trâu ơi, dung dăng dung dẻ, cày đồng, anh em như chân với tay, chiều chiều ra đứng ngõ sau; Qua Đèo Ngang, Vịnh tiến sĩ giấy.
 
 Thu điếu, Qua Đèo Ngang, Lễ xướng danh, Tinh thần yêu nước đã so với ảnh trang sách lớp 8. Gió lạnh đầu mùa đã so với sách lớp 6 tập một trang 70, 71. **Cốm, Nhà mẹ Lê, Chùa Hương, Chiều thu lấy trên mạng**; bản Cốm trên mạng chép sai vài chữ, đã sửa theo bản quen trong sách giáo khoa cũ nhưng chưa có bản in để so.
+
+### Núi riêng. Đọc cùng sách (mã `doc-sach`)
+
+Bài còn bản quyền trong sách, học trên **ảnh trang sách của nhà mình** (anh đồng ý 27/12/2026). Trong kho công khai chỉ có lời giảng, câu hỏi và chỗ cắt trang, không có chữ hay ảnh của sách. Bố mẹ nạp file PDF một lần, iPad đủ trang của chặng nào thì chặng ấy hiện ra. Cách viết ở SOAN-BAI.md mục 11, cách chạy ở đầu file `app/trang-sach.js`.
+
+3 chặng, 6 ý. Ý a dẫn vào rồi cho em đọc, ý b đọc lại và nghĩ sâu.
+
+| Chặng | Sách | Các ý (chuyện mở bài) |
+|---|---|---|
+| sg1 Bài học đường đời đầu tiên, Tô Hoài | Lớp 6 tập một, trang 12 đến 18 | Tự khen hay **việc làm** (bạn hay khoe). **Lần ngược chuỗi việc**, lúc yên và lúc nguy, nhận lỗi thật (rung tổ ong) |
+| sg2 Gặp lá cơm nếp, Thanh Thảo | Lớp 7 tập một, trang 43 | Đếm tiếng, vần liền, ai nói (mùi khói bếp). **Chữ dùng lạ**, nhân hoá, khuôn cảm nghĩ (chia cái bánh) |
+| sg3 Bồng chanh đỏ, Đỗ Chu | Lớp 7 tập một, trang 11 đến 16 | **Muốn gì, làm gì, chỗ rẽ** (con sóc bỏ ăn). Hai kiểu yêu, nhân vật lớn lên, lời nhắn gửi (bông hoa trong vườn trường) |
+
+**Đề xuất làm tiếp, chờ anh chốt**: Chuyện cổ tích về loài người (Xuân Quỳnh), Cô Tô (Nguyễn Tuân) lớp 6; Bầy chim chìa vôi (Nguyễn Quang Thiều), Đồng dao mùa xuân (Nguyễn Khoa Điềm) lớp 7; Lặng lẽ Sa Pa (Nguyễn Thành Long), Đồng chí (Chính Hữu) lớp 8. Đủ khoảng 9 chặng thì soạn bài thi cuối núi `thi-sg`, bây giờ chưa có.
 
 ### Núi 4. Viết bài (mã `viet-bai`, chặng `vb1`…), dự kiến
 

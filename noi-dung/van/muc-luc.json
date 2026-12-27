@@ -34,4 +34,10 @@
     { "id": "dh7", "lop": 8, "ten": "Đọc văn nghị luận", "file": "lop-8/dh7.json" },
     { "id": "dh8", "lop": 8, "ten": "Văn bản thông tin", "file": "lop-8/dh8.json" },
     { "id": "dh9", "lop": 8, "ten": "Làm phần đọc hiểu trong đề", "file": "lop-8/dh9.json" }
+  ] },
+  { "id": "doc-sach", "ten": "Đọc cùng sách", "dich": "Đỉnh Đọc cùng sách",
+  "chang": [
+    { "id": "sg1", "lop": 6, "ten": "Bài học đường đời đầu tiên", "file": "lop-6/sg1.json", "sach": { "v6t1": [12, 13, 14, 15, 16, 17, 18] } },
+    { "id": "sg2", "lop": 7, "ten": "Gặp lá cơm nếp", "file": "lop-7/sg2.json", "sach": { "v7t1": [43] } },
+    { "id": "sg3", "lop": 7, "ten": "Bồng chanh đỏ", "file": "lop-7/sg3.json", "sach": { "v7t1": [11, 12, 13, 14, 15, 16] } }
   ] } ] }

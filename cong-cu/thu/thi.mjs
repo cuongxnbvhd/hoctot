@@ -52,6 +52,7 @@ async function lamBai(x) {
   p.dung(x.id + ': thi lại làm đúng hết thì 10 điểm', /^10\s*điểm/.test(t) && /tuyệt đối/i.test(t) && k.thi[x.id].cao === 10 && k.thi[x.id].ds.map((d) => d.diem).join() === '9,10', t + JSON.stringify(k.thi));
   await m.js(`location.hash='#/'`); await m.doi(`!!document.querySelector('.ban-do')`); p.dung(x.id + ': biển trên đỉnh ghi điểm cao nhất', /10 điểm/.test(await m.js(`return document.querySelector('.dich').innerText`)));
   p.dung(x.id + ': làm bài không lỗi JS', !m.loi.length, m.loi[0]);
+  await m.dong();
 }
 
 // Biển thi trên bản đồ: chưa đủ sao thì khoá; ở mọi cỡ màn, biển không đè sao la, tên chặng, nhãn lớp, không tràn mép
@@ -70,8 +71,10 @@ async function bien([rong, cao]) {
     for (const met of [0, 150, 640]) { await m.js(`const K=await import('/app/kho.js'),R=await import('/app/man-hinh/ket-qua.js'),g=document.createElement('div');K.kho().met=${met}+60;R.manKetQua(document.getElementById('man'),{metDau:${met},dau:null,vui:false,tieuDe:'Thử',loiNhan:'',dung:[1,1,''],xemLai:[],nut:g})`); await W(2100);
       const r = await m.js(`const o=e=>e.getBoundingClientRect(),k=o(document.querySelector('.canh-ket-qua')),s=o(document.querySelector('.canh-ket-qua > .nhan-vat')),b=o(document.querySelector('.bien-nui'));return s.top<b.bottom-1&&s.left<b.right&&s.right>b.left?'che biển tên núi':s.top<k.top||s.bottom>k.bottom+1?'ra ngoài khung':''`); if (r) p.hong(`${m.ten}: màn kết quả lúc ${met} m, sao la ${r}`); }
     if (m.loi.length) p.hong(`${m.ten} lỗi JS ${m.loi[0]}`);
+    await m.dong();
   }
 }
+const doiLam = [...mach], lam = async () => { while (doiLam.length) { const x = doiLam.shift(); await lamBai(x).catch((e) => p.hong(e.message)); } };
 const m = await mo('ra đề'); await m.kho({ tieng: false }); await m.mo();
-await Promise.all([(async () => { for (const x of mach) await de(m, x); })(), ...[[1024, 768], [768, 1024], [390, 844], [1440, 900]].map(bien), ...mach.map(lamBai)].map((v) => v.catch((e) => p.hong(e.message))));
+await Promise.all([(async () => { for (const x of mach) await de(m, x); })(), ...[[1024, 768], [768, 1024], [390, 844], [1440, 900]].map(bien), lam(), lam(), lam()].map((v) => v.catch((e) => p.hong(e.message))));
 await c.dong(); await app.tat(); p.xong(`Bài thi, ${tom.de} đề, ${tom.chung} câu gặp lại ở đề kế, đều đã đổi`); process.exit();

@@ -79,6 +79,8 @@ export async function mayTinh({ kho = 9, them = [], hoSo = mkdtempSync(join(TAM,
     const anh = async (f) => { await W(300); const d = (await G('Page.captureScreenshot', { format: 'png' })).result.data; if (f) writeFileSync(join(TAM, f), Buffer.from(d, 'base64')); return d; };
     return {
       ten, loi, js, doi, G, chup: anh,
+      // Xong thì đóng, bộ thử mở nhiều màn mà để cả đó là máy hết bộ nhớ
+      dong: () => g(chung ? 'Target.closeTarget' : 'Target.disposeBrowserContext', chung ? { targetId } : ngan),
       mo: async (duoi = '') => { await G('Page.navigate', { url: 'about:blank' }); await W(100); await G('Page.navigate', { url: url + duoi }); await doi(`!!document.querySelector('#man > :not(.dang-mo)')`, 15000); await W(350); },
       kho: (dl) => js(`localStorage.setItem('hoctot.v1',${JSON.stringify(JSON.stringify({ phienBan: 1, ten: 'Minh', ...dl }))})`),
       nut: (t) => js(`const e=[...document.querySelectorAll('button,a')].find(b=>b.textContent.trim().includes(${JSON.stringify(t)})&&b.getBoundingClientRect().width);if(!e)throw new Error('không thấy nút '+${JSON.stringify(t)});e.click();`),

@@ -15,7 +15,7 @@ if (het || CHON.length) {
   const py = join(process.env.GIONG_DOC || 'D:/Hoc-Tot-giong-doc', 'moi-truong', 'Scripts', 'python.exe');
   if (existsSync(py)) for (const f of ['soat-tieng', 'soat-loi-doc']) viec.push([f, py, [join(GOC, 'cong-cu', 'thu', f + '.py')]]); else console.log('Không thấy bộ giọng đọc nên bỏ qua hai bộ soát tiếng.');
 }
-if (het || o('--app')) for (const t of ['luot', 'thi', 'man-hinh', 'cap-nhat', 'xem-xa', 'viet']) them(t);
+if (het || o('--app')) for (const t of ['luot', 'thi', 'man-hinh', 'cap-nhat', 'xem-xa', 'viet', 'sach']) them(t);
 if (!viec.length) { console.log('Ghi mã chặng, hoặc --app, hoặc --het.'); process.exit(1); }
 
 const kq = [], dau = Date.now();

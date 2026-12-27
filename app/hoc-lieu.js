@@ -2,18 +2,26 @@
 import { baiDo, kho } from './kho.js';
 
 const tai = async (d) => { const r = await fetch('noi-dung/' + d); if (!r.ok) throw new Error('Không mở được ' + d); return r.json(); };
-export let mach = [];      // mọi mạch của mọi môn
+export let mach = [];      // mọi mạch đang hiện của mọi môn
 export let nui = [];
 const noi = {};            // mã chặng, mã bài thi -> { chang, mach }
 const daTai = {};
+let tatCa = [];            // [mạch, mọi chặng của mạch], kể cả chặng cần trang sách riêng mà máy chưa có
 
 export async function khoiTao() {
   nui = await tai('moc-nui.json');
-  mach = [];
+  tatCa = [];
   for (const m of await tai('mon.json')) {
     const ml = await tai(`${m.thu_muc}/muc-luc.json`);
-    ml.mach.forEach((x) => { const y = { ...x, mon: m }; mach.push(y); [...y.chang, ...(y.thi ? [y.thi] : [])].forEach((c) => { noi[c.id] = { chang: c, mach: y }; }); });
+    ml.mach.forEach((x) => { const y = { ...x, mon: m }; tatCa.push([y, y.chang]); [...y.chang, ...(y.thi ? [y.thi] : [])].forEach((c) => { noi[c.id] = { chang: c, mach: y }; }); });
   }
+  locNui();
+}
+// Chặng dùng trang sách của nhà mình ("sach" trong muc-luc.json) chỉ hiện khi iPad của con đã tải đủ trang, xem trang-sach.js
+export const changRieng = () => tatCa.flatMap(([, ds]) => ds.filter((c) => c.sach));
+export function locNui() {
+  tatCa.forEach(([m, ds]) => { m.chang = ds.filter((c) => !c.sach || kho().sach[c.id]); });
+  mach = tatCa.map(([m]) => m).filter((m) => m.chang.length);
 }
 export const timChang = (id) => noi[id];
 export const taiChang = (id) => (daTai[id] = daTai[id] || tai(`${noi[id].mach.mon.thu_muc}/${noi[id].chang.file}`).catch((e) => { delete daTai[id]; throw e; }));

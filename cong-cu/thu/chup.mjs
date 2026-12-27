@@ -5,6 +5,7 @@
 import { join } from 'node:path';
 import { CHON, CO, TAM, cacChang, mayTinh, moApp, W } from './dk.mjs';
 import { TRA_LOI } from './tra-loi.mjs';
+import { catTrangSach } from './sach-that.mjs';
 import { cacBan } from '../../app/tao-cau.js';
 const [rong, cao] = CO, cau = process.argv.includes('--cau'), app = await moApp(), c = await mayTinh();
 const viec = CHON.flatMap((x) => { const [ma, y] = x.split('/'); return cacChang([ma], true)[0].y.filter((k) => !y || k.id === y).map((k) => [ma, k]); });
@@ -32,7 +33,7 @@ async function hoi(m, ma, y) {
   return anh;
 }
 await Promise.all([0, 1, 2].slice(0, viec.length).map(async (k) => {
-  const m = await c.may('m' + k, rong, cao, app.url); await m.mo(); await m.kho({ tieng: false, tocDo: 30 }); await m.mo();
+  const m = await c.may('m' + k, rong, cao, app.url); await m.mo(); await m.kho({ tieng: false, tocDo: 30 }); await m.mo(); if (cau) await catTrangSach(m, viec.map(([, y]) => y));
   while (viec.length) {
     const [ma, y] = viec.shift(); await m.js(`location.hash='#/'`); await W(300);
     const anh = await (cau || !y.giang ? hoi : giang)(m, ma, y), cot = rong > cao ? 3 : 5, w = 1560, moi = Math.floor(w / cot) - 4, f = `${ma}${y.id}${cau || !y.giang ? '-cau' : ''}-${rong}.png`;

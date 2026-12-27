@@ -36,7 +36,7 @@ async function moKhoGia() {
       }
       if (u.host === 'securetoken.googleapis.com' && u.pathname === '/v1/token') { const f = new URLSearchParams(b), uid = K.lamMoi.get(f.get('refresh_token')); if (!uid || f.get('grant_type') !== 'refresh_token') return loi(400, 'INVALID_REFRESH_TOKEN'); const [i, l] = cap(uid); return tra(200, { id_token: i, refresh_token: l, expires_in: '3600' }); }
       if (u.host === 'firestore.googleapis.com') {
-        const duong = decodeURIComponent(u.pathname), uid = K.the.get((q.headers.authorization || '').replace('Bearer ', '')), tep = (s) => new RegExp(`^projects/${DU_AN}/databases/\\(default\\)/documents/giaDinh/([^/]+)/(may|bai|cham)(?:/([^/]+))?$`).exec(s), khoa = (t) => (t[2] === 'may' ? '' : t[2] + ':') + t[1] + '/' + t[3];
+        const duong = decodeURIComponent(u.pathname), uid = K.the.get((q.headers.authorization || '').replace('Bearer ', '')), tep = (s) => new RegExp(`^projects/${DU_AN}/databases/\\(default\\)/documents/giaDinh/([^/]+)/(may|bai|cham|sach)(?:/([^/]+))?$`).exec(s), khoa = (t) => (t[2] === 'may' ? '' : t[2] + ':') + t[1] + '/' + t[3];
         if (q.method === 'POST' && duong === `/v1/projects/${DU_AN}/databases/(default)/documents:batchGet`) {
           const ds = JSON.parse(b).documents.map((n) => [n, tep(n)]); if (ds.some(([, t]) => !t || !t[3])) return loi(400, 'đường dẫn sai', 'INVALID_ARGUMENT'); if (!uid || K.chuaLuat || ds.some(([, t]) => t[1] !== uid)) return loi(403, 'Missing or insufficient permissions.', 'PERMISSION_DENIED');
           return tra(200, ds.map(([n, t]) => (K.docs.has(khoa(t)) ? { found: K.docs.get(khoa(t)) } : { missing: n })));

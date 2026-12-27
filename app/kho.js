@@ -1,6 +1,6 @@
 // Tiến độ học, lưu ngay trong máy. Bật "Bố mẹ xem từ xa" thì dong-bo.js gửi thêm một bản lên kho gia đình.
 const KHOA = 'hoctot.v1';
-const MOI = () => ({ phienBan: 1, ten: '', met: 0, cau: {}, y: {}, chang: {}, ngay: {}, thi: {}, viet: { bai: [], do: null }, thuong: [], ma: '', tieng: true, tocDo: 1, saoLuu: '' });
+const MOI = () => ({ phienBan: 1, ten: '', met: 0, cau: {}, y: {}, chang: {}, ngay: {}, thi: {}, viet: { bai: [], do: null }, sach: {}, thuong: [], ma: '', tieng: true, tocDo: 1, saoLuu: '' });
 
 let dl = MOI();
 try { dl = { ...MOI(), ...JSON.parse(localStorage.getItem(KHOA) || '{}') }; } catch (e) { /* dữ liệu hỏng thì bắt đầu lại */ }

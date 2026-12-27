@@ -19,6 +19,7 @@ async function trongKhoAnh(kieu, lam) {
 }
 export const cat = (id, anh) => trongKhoAnh('readwrite', (k) => k.put(anh, id));
 export const xoaAnh = (id) => trongKhoAnh('readwrite', (k) => (id ? k.delete(id) : k.clear())).catch(() => {});
+export const maTrongMay = () => trongKhoAnh('readonly', (k) => k.getAllKeys());
 export const anhTrongMay = (id) => trongKhoAnh('readonly', (k) => k.get(id)).catch(() => null);
 
 // Thu ảnh lại cho vừa một tệp của kho gia đình (dưới 1 MB) mà chữ vẫn đọc được

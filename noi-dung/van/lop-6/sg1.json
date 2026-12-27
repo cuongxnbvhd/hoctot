@@ -1,0 +1,167 @@
+{
+  "id": "sg1", "ten": "Bài học đường đời đầu tiên", "lop": 6, "sgk": "Ngữ văn 6, tập một, trang 12", "mo_ta": "Dế Mèn kiêu căng, một trò đùa dại và bài học đầu đời.",
+  "y": [
+    {
+      "id": "a",
+      "ten": "Chàng dế oai nhất xóm",
+      "bai": { "ten": "Bài học đường đời đầu tiên", "tg": "Tô Hoài", "nguon": "trích Dế Mèn phiêu lưu kí", "doan": [
+        {"anh":[["v6t1-012",12.2,60.22,91.8,76.01],["v6t1-013",12.2,8.66,91.8,31.25]]},
+        {"anh":[["v6t1-012",12.2,78.19,91.8,89.88]],"chu":true},
+        {"anh":[["v6t1-013",12.2,31.38,91.8,70.25],["v6t1-014",12.2,8.63,91.8,13.87]]},
+        {"anh":[["v6t1-013",12.2,71.97,91.8,89.88]],"chu":true},
+        {"anh":[["v6t1-014",12.2,14.26,91.8,30.6]]},
+        {"anh":[["v6t1-014",12.2,30.7,91.8,57.13]]},
+        {"anh":[["v6t1-014",12.2,57.19,91.8,67.9],["v6t1-015",12.2,8.69,91.8,22.66]]},
+        {"anh":[["v6t1-014",12.2,68.55,91.8,89.81]],"chu":true},
+        {"anh":[["v6t1-015",12.2,22.66,91.8,46.42]]},
+        {"anh":[["v6t1-015",12.2,46.45,91.8,76.95]]},
+        {"anh":[["v6t1-015",12.2,80.14,91.8,89.84]],"chu":true},
+        {"anh":[["v6t1-016",12.2,8.92,91.8,34.83]]},
+        {"anh":[["v6t1-016",12.2,34.83,91.8,77.28]]},
+        {"anh":[["v6t1-016",12.2,79.33,91.8,89.84]],"chu":true},
+        {"anh":[["v6t1-017",12.2,8.76,91.8,29.79]]},
+        {"anh":[["v6t1-017",12.2,29.85,91.8,81.32]]},
+        {"anh":[["v6t1-017",12.2,81.8,91.8,89.84]],"chu":true},
+        {"anh":[["v6t1-018",12.2,8.69,91.8,23.37]]},
+        {"anh":[["v6t1-018",12.2,23.44,91.8,50.42]]},
+        {"anh":[["v6t1-018",12.2,50.52,91.8,61.3]]},
+        {"anh":[["v6t1-018",12.2,61.3,91.8,79]]},
+        {"anh":[["v6t1-018",12.2,85.06,91.8,89.84]],"chu":true}
+      ] },
+      "giang": [
+        {"xoa":true,"noi":"Em có quen ai đi đâu cũng khoe mình giỏi nhất không? Hôm nay cô giới thiệu một bạn như thế. Bạn ấy là một con dế.","bang":"**Bài học đường đời đầu tiên**\nTrích Dế Mèn phiêu lưu kí, Tô Hoài","dang":"chao"},
+        {"noi":"Em đoán xem, bạn dế ấy lấy gì ra mà khoe?","dang":"nghi","doan":true,"chon":["Khoe sức khoẻ","Khoe học giỏi"],"dap":["Trúng rồi. Bạn ấy vừa khoẻ vừa đẹp, và biết rõ điều đó lắm.","Bạn ấy chưa đi học ngày nào đâu. Bạn ấy khoe sức khoẻ cơ."]},
+        {"xoa":true,"noi":"Nhà văn Tô Hoài hồi nhỏ hay chơi dế ngoài bãi. Nên con dế ông viết ra đi đứng, vuốt râu y như dế thật.","bang":"**Tô Hoài** nhìn dế thật, viết ra Dế Mèn"},
+        {"xoa":true,"noi":"Dế mà biết nghĩ, biết nói, biết xấu hổ như người. Truyện kiểu ấy gọi là truyện đồng thoại.","bang":"**Truyện đồng thoại:** con vật, đồ vật\nbiết nghĩ, biết nói như người"},
+        {"xoa":true,"noi":"Đọc đồng thoại, em nhìn hai lớp. Em xem câu này: chỗ nào là mèo thật, chỗ nào giống người?","bang":"Chú mèo vểnh râu nằm sưởi nắng,\nmơ được điểm mười.","cho":5,"dang":"nghi"},
+        {"xoa":true,"noi":"Vểnh râu, sưởi nắng là mèo thật. Mơ điểm mười là người rồi. Hai lớp ấy đi cùng nhau thì truyện mới vui.","bang":"**Giống mèo:** vểnh râu, nằm sưởi nắng\n**Giống người:** mơ được điểm mười"},
+        {"xoa":true,"noi":"Chính Dế Mèn kể lại chuyện cũ của mình, xưng tôi. Người tự kể về mình thì hay tự khen. Em phải nghe cho kĩ.","bang":"Người kể: **Dế Mèn**, xưng tôi\nKể lại **chuyện cũ** của mình"},
+        {"xoa":true,"noi":"Cô có một bạn kể thế này. Bạn ấy oai thật không? Em nhìn vào chữ nào mà biết?","bang":"Tôi giật đồ chơi của em gái.\nAi cũng thấy tôi thật oai.","cho":5,"dang":"nghi"},
+        {"xoa":true,"noi":"Giật đồ chơi của em gái là việc đã làm. Còn chữ oai là bạn ấy tự phong. Muốn hiểu người thật, em tin vào việc làm.","bang":"**Việc làm:** giật đồ chơi của em gái\n~~**Tự khen:** thật oai~~","dang":"mung"},
+        {"xoa":true,"noi":"Em thử nhé. Trong lời kể này, đâu là việc làm?","bang":"Tôi hét to cho cả ngõ giật mình.\nTrong ngõ, tôi là số một.","chon":["Hét cho cả ngõ giật mình","Là số một trong ngõ","Cả ngõ đều phục"],"dung":0,"khen":"Chuẩn rồi! Hét ầm lên là việc làm, còn số một là tự phong.","khen_lai":"Em tìm ra rồi. Bạn ấy hét ầm lên, đấy mới là việc làm.","sua":[null,"Số một là bạn ấy tự phong cho mình. Em tìm xem bạn ấy đã làm gì.","Trong lời kể không hề có chuyện ấy. Em đọc lại dòng đầu nhé."]},
+        {"xoa":true,"noi":"Hiểu một nhân vật, em gom bốn thứ: trông thế nào, làm gì, nói gì, nghĩ gì.","bang":"**Hình dáng** · **Việc làm**\n**Lời nói** · **Ý nghĩ**"},
+        {"xoa":true,"noi":"Giờ em mở trang sách ra. Chữ nhỏ dưới mỗi trang là lời giải nghĩa từ khó. Vừa đọc vừa canh: Mèn đáng khen chỗ nào, đáng chê chỗ nào.","bang":"**Đáng khen:** …\n**Đáng chê:** …"}
+      ],
+      "ghi_nho": [
+        "Nhân vật tự khen thì chưa vội tin: em nhìn vào **việc làm** của nhân vật.",
+        "**Truyện đồng thoại**: con vật, đồ vật biết nghĩ, biết nói như người mà vẫn giữ nét riêng của loài.",
+        "Hiểu nhân vật qua bốn thứ: **hình dáng, việc làm, lời nói, ý nghĩ**."
+      ],
+      "cau": [
+        {"id":"a1","dang":"chon","muc":1,"de":"Câu nào là của **truyện đồng thoại**?","dung":"Bác kiến thở dài: “Mai tôi phải dậy sớm.”","nhieu":[{"c":"Đàn kiến tha mồi về tổ trước cơn mưa.","vi":"Kiến ở đây làm đúng việc của kiến, không nghĩ, không nói như người."},{"c":"Bạn Hà ngồi xem đàn kiến bò.","vi":"Câu này kể về bạn Hà, còn kiến vẫn chỉ là kiến."}],"goi_y":["Tìm câu mà con vật nói, nghĩ như người."],"giai":["Bác kiến biết thở dài, biết lo việc ngày mai.","Con vật mà như người: truyện đồng thoại."],
+          "khac": [
+            {"de":"“Bác gà trống vỗ cánh, lo mai ngủ quên.” Chi tiết nào viết gà **như người**?","dung":"Lo mai ngủ quên","nhieu":[{"c":"Vỗ cánh","vi":"Gà thật cũng vỗ cánh. Đây là nét riêng của loài gà."},{"c":"Là gà trống","vi":"Đó là tên loài vật, chưa có gì giống người."}],"goi_y":["Việc nào gà thật không làm được?"],"giai":["Gà thật cũng vỗ cánh, nhưng không biết lo ngủ quên.","Biết lo là viết như người."]}
+          ] },
+        {"id":"a2","dang":"ghep","muc":2,"de":"Minh ghi về một bạn trong truyện. Ghép mỗi thứ với **chi tiết** của nó.","cap":[["Hình dáng","Cao lêu nghêu"],["Việc làm","Đẩy bạn ngã"],["Lời nói","“Tránh ra cho tớ!”"],["Ý nghĩ","Thầm coi thường bạn"]],"goi_y":["Cái gì nhìn thấy, cái gì nghe thấy, cái gì ở trong bụng?"],"giai":["Cao lêu nghêu là nhìn thấy, đẩy bạn là việc làm.","Trong ngoặc kép là lời nói, “thầm” là ý nghĩ."],
+          "khac": [
+            {"de":"Hà ghi về một bạn trong truyện. Ghép mỗi thứ với **chi tiết** của nó.","cap":[["Hình dáng","Tóc cắt ngắn"],["Việc làm","Nhường ghế"],["Lời nói","“Bạn ngồi đi!”"],["Ý nghĩ","Thầm lo cho bạn"]],"goi_y":["Cái gì nhìn thấy, cái gì nghe thấy, cái gì ở trong bụng?"],"giai":["Tóc ngắn là nhìn thấy, nhường ghế là việc làm.","Trong ngoặc kép là lời nói, “thầm” là ý nghĩ."]}
+          ] },
+        {"id":"a3","dang":"chon","muc":1,"de":"**Đoạn 1** chủ yếu cho em biết điều gì?","dung":"Dế Mèn khoẻ, đẹp và rất tự hào về mình","nhieu":[{"c":"Dế Mèn hay gây sự với bà con","vi":"Chuyện gây sự có thật, nhưng nằm ở đoạn 2."},{"c":"Dế Mèn chăm giúp đỡ hàng xóm","vi":"Bài không hề kể Mèn giúp ai."}],"goi_y":["Đoạn 1 tả vuốt, cánh, răng, râu. Mèn nghĩ gì về chúng?"],"giai":["Đoạn 1 tả càng, vuốt, cánh, đầu, răng, râu đều khoẻ và đẹp.","Mèn còn nói rõ là mình hãnh diện."],"doc":[1],
+          "khac": [
+            {"de":"Theo lời Dế Mèn ở **đoạn 1**, nhờ đâu mà chóng lớn?","dung":"Ăn và làm đều có chừng mực","nhieu":[{"c":"Được mẹ chăm từng bữa","vi":"Đoạn này không nhắc tới mẹ."},{"c":"Ngày nào cũng đi đánh nhau","vi":"Mèn thử vuốt vào ngọn cỏ thôi, không kể chuyện đánh nhau."}],"goi_y":["Đọc lại câu đầu tiên của đoạn."],"giai":["Ngay câu đầu, Mèn kể mình ăn uống, làm việc điều độ.","Nhờ thế mà chóng lớn. Chỗ này Mèn đáng khen."],"doc":[1]}
+          ] },
+        {"id":"a4","dang":"tim-loi","muc":2,"khong_kiem":true,"de":"Minh ghi việc Dế Mèn làm ở **đoạn 2**. Dòng nào **sai**?","dong":["Gây sự với bà con trong xóm","Quát mấy chị Cào Cào","Giúp anh Gọng Vó kiếm mồi","Nghĩ mình sắp đứng đầu thiên hạ"],"sai":2,"sua":"**Trêu ghẹo** anh Gọng Vó","vi":["Đúng: với ai trong xóm Mèn cũng dám cà khịa.","Đúng: bị quát nên các chị thấy Mèn là phải nấp.",null,"Đúng: cuối đoạn, Mèn tưởng mình ghê gớm lắm."],"goi_y":["Tìm chỗ có anh Gọng Vó. Mèn làm gì anh ấy?"],"giai":["Mèn giơ chân trêu anh Gọng Vó cho vui.","Không có chuyện giúp đỡ ở đây."],"doc":[2],
+          "khac": [
+            {"khong_kiem":true,"de":"Hà ghi lại **đoạn 2**. Dòng nào **sai**?","dong":["Mèn cố đi đứng cho ra vẻ oai","Mèn to tiếng, bà con cãi lại","Mèn tự cho là mình giỏi","Mấy chị Cào Cào thấy Mèn là phải nấp"],"sai":1,"sua":"Mèn to tiếng, bà con **đều nhịn**","vi":["Đúng: mỗi bước đi Mèn đều làm điệu.",null,"Đúng: không ai nói gì nên Mèn tưởng mình tài.","Đúng: các chị nấp dưới nhánh cỏ, chỉ dám nhìn trộm."],"goi_y":["Mèn to tiếng thì hàng xóm làm gì?"],"giai":["Bà con quen nhau cả nên ai cũng nhịn, không đáp lại.","Mèn lại tưởng thế là mình giỏi."],"doc":[2]}
+          ] },
+        {"id":"a5","dang":"chon","muc":2,"de":"Qua **đoạn 4**, Dế Choắt là người thế nào?","dung":"Gầy yếu, ốm đau luôn","nhieu":[{"c":"Khoẻ mà lười làm","vi":"Mèn chê thế, nhưng ngay sau đó lại nói thật là Choắt ốm, không làm được."},{"c":"Nhỏ nhưng hung dữ","vi":"Bài nói ngược lại: Choắt sợ Mèn lắm."}],"goi_y":["Tìm chỗ trong ngoặc đơn. Vì sao Choắt không đào được hang sâu?"],"giai":["Choắt gầy, cánh ngắn, càng nặng nề.","Trong ngoặc đơn ghi rõ: vì ốm đau luôn nên không làm được."],"doc":[4],
+          "khac": [
+            {"de":"Vì sao Dế Mèn gọi bạn hàng xóm là **Dế Choắt**?","dung":"Để chế giễu bạn gầy gò, yếu ớt","nhieu":[{"c":"Vì đó là tên mẹ bạn đặt","vi":"Đoạn 4 ghi rõ: tên ấy do Mèn đặt."},{"c":"Vì hai người thân nhau","vi":"Mèn coi thường bạn, đâu có coi là bạn thân."}],"goi_y":["Đọc hai câu đầu của đoạn 4: ai đặt tên, đặt với ý gì?"],"giai":["Tên này do Mèn đặt, đặt để chế giễu.","Choắt là gầy quắt lại. Đặt tên như thế là coi thường bạn."],"doc":[4]}
+          ] },
+        {"id":"a6","dang":"sap-xep","muc":2,"de":"Xếp lại chuyện Dế Mèn **sang nhà Dế Choắt**.","buoc":["Mèn chê nhà cửa bừa bộn","Choắt than mình yếu, không đào nổi","Choắt xin Mèn đào giúp cái ngách","Mèn mắng Choắt rồi ra về"],"goi_y":["Mèn nói trước hay Choắt nói trước? Lời xin nằm ở đoạn nào?"],"giai":["Đoạn 5 Mèn chê, đoạn 6 Choắt than.","Đoạn 7 Choắt xin giúp, bị Mèn mắng."],"doc":[5,6,7],
+          "khac": [
+            {"buoc":["Mèn sang chơi, thấy nhà tuềnh toàng","Mèn doạ chim Cắt sẽ mổ trúng Choắt","Choắt buồn rầu nói mình không còn sức","Choắt ngập ngừng nhờ Mèn giúp"],"goi_y":["Chuyện chim Cắt nằm ở đoạn nào? Lời nhờ nằm ở đoạn nào?"],"giai":["Đoạn 5 Mèn sang chơi rồi doạ chuyện chim Cắt.","Đoạn 6 Choắt trả lời, đoạn 7 mới dám nhờ."],"doc":[5,6,7]}
+          ] },
+        {"id":"a7","dang":"chon","muc":3,"de":"Cách Dế Mèn từ chối ở **đoạn 7** cho thấy điều gì?","dung":"Ích kỉ, coi thường bạn yếu hơn","nhieu":[{"c":"Thật thà, nghĩ sao nói vậy","vi":"Thật thà thì vẫn nói tử tế được. Mèn chê bạn hôi, mắng bạn, bảo bạn cứ chịu lấy."},{"c":"Bận quá, không giúp được","vi":"Mèn không hề nói mình bận. Mèn chỉ chê bạn."}],"goi_y":["Em gom lời nói và vẻ mặt của Mèn lúc ấy."],"giai":["Bạn chưa nói hết câu, Mèn đã chê bạn hôi rồi mắng át đi.","Bạn gặp nguy mà mặc kệ, thế là ích kỉ."],"doc":[7],
+          "khac": [
+            {"de":"Chi tiết nào ở **đoạn 7** cho thấy mắng bạn xong, Mèn **không hề áy náy**?","dung":"Mèn ra về, chẳng bận lòng","nhieu":[{"c":"Mèn hếch răng, xì một hơi dài","vi":"Đó là lúc Mèn đang từ chối, chưa phải lúc mắng xong."},{"c":"Mèn bảo Choắt cứ nói thẳng","vi":"Đó là trước khi Choắt ngỏ lời nhờ."}],"goi_y":["Mắng xong thì Mèn làm gì? Đọc câu cuối đoạn."],"giai":["Câu cuối đoạn: Mèn về, trong lòng không chút băn khoăn.","Đó mới là chi tiết sau khi mắng."],"doc":[7]}
+          ] },
+        {"id":"a8","dang":"chon","muc":3,"de":"Mèn tự thấy mình **ghê gớm**. Việc làm ở đoạn 2 cho thấy sự thật là gì?","dung":"Mèn chỉ bắt nạt người hiền, người nhỏ","nhieu":[{"c":"Mèn đánh thắng nhiều kẻ mạnh","vi":"Đoạn 2 không có trận nào với kẻ mạnh cả."},{"c":"Mèn được cả xóm yêu quý","vi":"Bà con nhịn vì quen nhau, chứ không ai khen Mèn."}],"goi_y":["Mèn quát ai, đá ai? Những người ấy có mạnh không?"],"giai":["Mèn quát chị Cào Cào, ghẹo anh Gọng Vó, toàn người hiền.","Ghê gớm chỉ là lời Mèn tự khen."],"doc":[2],
+          "khac": [
+            {"de":"Ở **đoạn 3**, Mèn tự trách mình, khác hẳn đoạn 2. Vì sao?","dung":"Đây là lời Mèn khi đã ân hận về sau","nhieu":[{"c":"Đây là lời của Dế Choắt","vi":"Vẫn là người xưng “tôi” ấy kể. Choắt tới đoạn 6 mới nói."},{"c":"Mèn giả vờ ngoan để được khen","vi":"Đoạn 3 nói rõ Mèn ân hận mãi, không phải giả vờ."}],"goi_y":["Mèn kể chuyện này lúc đang xảy ra, hay khi đã qua lâu rồi?"],"giai":["Mèn kể lại chuyện cũ. Lúc kể, Mèn đã trải qua và đã ân hận.","Nên đoạn 3 báo trước: sắp có chuyện buồn."],"doc":[3]}
+          ] }
+      ]
+    },
+    {
+      "id": "b",
+      "ten": "Trò đùa và cái giá",
+      "bai": { "ten": "Bài học đường đời đầu tiên", "tg": "Tô Hoài", "nguon": "trích Dế Mèn phiêu lưu kí", "doan": [
+        {"anh":[["v6t1-012",12.2,60.22,91.8,76.01],["v6t1-013",12.2,8.66,91.8,31.25]]},
+        {"anh":[["v6t1-012",12.2,78.19,91.8,89.88]],"chu":true},
+        {"anh":[["v6t1-013",12.2,31.38,91.8,70.25],["v6t1-014",12.2,8.63,91.8,13.87]]},
+        {"anh":[["v6t1-013",12.2,71.97,91.8,89.88]],"chu":true},
+        {"anh":[["v6t1-014",12.2,14.26,91.8,30.6]]},
+        {"anh":[["v6t1-014",12.2,30.7,91.8,57.13]]},
+        {"anh":[["v6t1-014",12.2,57.19,91.8,67.9],["v6t1-015",12.2,8.69,91.8,22.66]]},
+        {"anh":[["v6t1-014",12.2,68.55,91.8,89.81]],"chu":true},
+        {"anh":[["v6t1-015",12.2,22.66,91.8,46.42]]},
+        {"anh":[["v6t1-015",12.2,46.45,91.8,76.95]]},
+        {"anh":[["v6t1-015",12.2,80.14,91.8,89.84]],"chu":true},
+        {"anh":[["v6t1-016",12.2,8.92,91.8,34.83]]},
+        {"anh":[["v6t1-016",12.2,34.83,91.8,77.28]]},
+        {"anh":[["v6t1-016",12.2,79.33,91.8,89.84]],"chu":true},
+        {"anh":[["v6t1-017",12.2,8.76,91.8,29.79]]},
+        {"anh":[["v6t1-017",12.2,29.85,91.8,81.32]]},
+        {"anh":[["v6t1-017",12.2,81.8,91.8,89.84]],"chu":true},
+        {"anh":[["v6t1-018",12.2,8.69,91.8,23.37]]},
+        {"anh":[["v6t1-018",12.2,23.44,91.8,50.42]]},
+        {"anh":[["v6t1-018",12.2,50.52,91.8,61.3]]},
+        {"anh":[["v6t1-018",12.2,61.3,91.8,79]]},
+        {"anh":[["v6t1-018",12.2,85.06,91.8,89.84]],"chu":true}
+      ] },
+      "giang": [
+        {"xoa":true,"noi":"Nam rung tổ ong cho vui rồi chạy mất. Hà đi sau, bị ong đốt sưng tay. Nam cãi: tớ có đốt cậu đâu!","bang":"Nam: “Tớ có đốt cậu đâu!”","dang":"chao"},
+        {"noi":"Theo em, Nam có lỗi không?","dang":"nghi","doan":true,"chon":["Có lỗi","Không có lỗi"],"dap":["Cô cũng nghĩ thế. Mình cùng tìm cách nói cho Nam hiểu nhé.","Nhiều người cũng nghĩ như em. Nhưng em thử xem chuyện bắt đầu từ đâu đã."]},
+        {"xoa":true,"noi":"Cô xếp lại thành một chuỗi, việc trước kéo theo việc sau.","bang":"Nam rung tổ ong\n→ ong bay ra\n→ **Hà bị đốt**"},
+        {"xoa":true,"noi":"Bây giờ cô gạch việc đầu tiên đi. Em xem, những việc sau còn không?","bang":"~~Nam rung tổ ong~~\n→ ong bay ra?\n→ Hà bị đốt?","cho":5,"dang":"nghi"},
+        {"xoa":true,"noi":"Không còn gì nữa cả. Thế thì người làm việc đầu tiên phải nhận lỗi, dù tay mình không đốt ai.","bang":"Bỏ việc đầu, **cả chuỗi không xảy ra**\nNgười làm việc đầu có lỗi","dang":"mung"},
+        {"xoa":true,"noi":"Đọc truyện cũng thế. Thấy chuyện buồn, em lần ngược lên, tìm việc đầu tiên. Đó là điều thứ nhất.","bang":"**1.** Lần ngược lên việc đầu tiên"},
+        {"xoa":true,"noi":"Điều thứ hai, nhìn nhân vật lúc nguy hiểm. Nam từng khoe chó nào cũng không sợ. Chó sủa, Nam trèo tót lên cây, bỏ em gái ở dưới.","bang":"**Lúc yên:** “Tớ chả sợ gì!”\n**Lúc nguy:** trèo lên cây, bỏ em gái ở dưới"},
+        {"xoa":true,"noi":"Đặt hai lúc cạnh nhau là em thấy ngay người thật. Nói thì to, gặp chuyện thì trốn.","bang":"**2.** So lúc yên với lúc nguy"},
+        {"xoa":true,"noi":"Điều thứ ba, xem cuối truyện nhân vật có thay đổi không. Có người mắc lỗi xong vẫn y nguyên. Có người khác hẳn đi.","bang":"**3.** Cuối truyện, nhân vật có đổi không?"},
+        {"xoa":true,"noi":"Em thử nhé. Câu nào cho thấy Nam đã thay đổi?","bang":"**Nam làm Hà bị ong đốt. Sau đó …**","chon":["Nam cười: “Ai bảo Hà đi chậm!”","Nam nói với Hà: “Lỗi tại tớ.”","Nam kể lại cho cả lớp cười."],"dung":1,"khen":"Hay lắm! Nam đã dám nhận việc đầu tiên là của mình.","khen_lai":"Giờ thì đúng rồi. Dám nói lỗi tại tớ là đã khác trước.","sua":["Nam vẫn đổ lỗi cho Hà. Em tìm câu Nam nhận phần mình.",null,"Đem ra làm trò cười thì chưa hề biết lỗi. Em thử câu khác xem."]},
+        {"xoa":true,"noi":"Nhận lỗi thật có hai phần: nói rõ việc mình làm sai, và nghĩ tới người bị đau. Thiếu một phần là chưa thật lòng.","bang":"Nhận lỗi thật:\n**việc mình làm sai** + **người bị đau**"},
+        {"xoa":true,"noi":"Giờ em đọc lại truyện, chậm hơn từ đoạn tám. Em tìm việc đầu tiên của chuỗi, tìm Mèn lúc nguy, và Mèn ở cuối truyện.","bang":"Việc đầu tiên: …\nMèn lúc nguy: …\nMèn cuối truyện: …"}
+      ],
+      "ghi_nho": [
+        "Gặp chuyện buồn trong truyện, **lần ngược lên việc đầu tiên** để biết ai có lỗi.",
+        "So nhân vật **lúc yên** với **lúc nguy**: lúc nguy mới lộ người thật.",
+        "Nhận lỗi thật là nói rõ **việc mình làm sai** và nghĩ tới **người bị đau**."
+      ],
+      "cau": [
+        {"id":"b1","dang":"chon","muc":1,"de":"“Minh mở vòi rồi quên. Nước tràn ra sân. Bà trượt chân.” **Việc đầu tiên** của chuỗi là gì?","dung":"Minh mở vòi rồi quên","nhieu":[{"c":"Nước tràn ra sân","vi":"Nước tràn là vì vòi bị mở mà không khoá. Em lần ngược thêm một bước."},{"c":"Bà trượt chân","vi":"Đó là việc cuối cùng của chuỗi."}],"goi_y":["Bỏ việc nào đi thì hai việc kia không xảy ra?"],"giai":["Minh khoá vòi thì sân không ướt, bà không ngã.","Việc đầu tiên là Minh mở vòi rồi quên."],
+          "khac": [
+            {"de":"“Hà bịa là có chó dữ. Em bé sợ, chạy vội. Em bé ngã.” **Việc đầu tiên** của chuỗi là gì?","dung":"Hà bịa là có chó dữ","nhieu":[{"c":"Em bé chạy vội","vi":"Em bé chạy vì sợ. Em lần ngược thêm một bước."},{"c":"Em bé ngã","vi":"Đó là việc cuối cùng của chuỗi."}],"goi_y":["Bỏ việc nào đi thì hai việc kia không xảy ra?"],"giai":["Hà không bịa thì em bé không sợ, không ngã.","Việc đầu tiên là Hà bịa chuyện."]}
+          ] },
+        {"id":"b2","dang":"chon","muc":2,"de":"Lời xin lỗi nào **thật lòng** nhất?","dung":"“Tớ đùa dại làm cậu đau. Tớ xin lỗi.”","nhieu":[{"c":"“Xin lỗi, nhưng tại cậu đứng đấy.”","vi":"Vừa xin lỗi vừa đổ sang bạn, chưa nhận việc mình làm sai."},{"c":"“Thôi, xin lỗi cho xong.”","vi":"Không nói mình sai gì, cũng không nghĩ tới bạn đang đau."}],"goi_y":["Tìm câu có đủ hai phần: việc mình làm sai, người bị đau."],"giai":["“Đùa dại” là việc sai, “làm cậu đau” là nghĩ tới bạn.","Đủ hai phần thì mới thật lòng."],
+          "khac": [
+            {"de":"Nam giằng co với bạn, làm **rách vở** của bạn. Lời xin lỗi nào **thật lòng** nhất?","dung":"“Tớ giật mạnh làm vở cậu rách. Để tớ dán.”","nhieu":[{"c":"“Xin lỗi, ai bảo cậu không buông.”","vi":"Vẫn đổ lỗi cho bạn."},{"c":"“Rách có tí mà cậu cũng buồn.”","vi":"Coi nhẹ nỗi buồn của bạn, cũng không nhận lỗi."}],"goi_y":["Tìm câu có đủ hai phần: việc mình làm sai, người bị thiệt."],"giai":["“Tớ giật mạnh” là nhận việc sai.","“Để tớ dán” là nghĩ tới bạn."]}
+          ] },
+        {"id":"b3","dang":"chon","muc":1,"de":"Dế Mèn bày **trò gì** với chị Cốc?","dung":"Hát trêu chị rồi trốn vào hang","nhieu":[{"c":"Ném đất vào chị rồi chạy","vi":"Mèn không ném gì. Em đọc lại bốn dòng in nghiêng."},{"c":"Rủ chị thi xem ai hát hay","vi":"Mèn hát để trêu tức, có thi thố gì đâu."}],"goi_y":["Đọc bốn dòng in nghiêng ở đoạn 10, rồi xem Mèn đi đâu ở đoạn 11."],"giai":["Mèn hát mấy câu trêu tức chị Cốc.","Hát xong thì chui tọt vào hang."],"doc":[10,11],
+          "khac": [
+            {"de":"Khi Mèn rủ trêu chị Cốc, **Dế Choắt** thế nào?","dung":"Sợ, can Mèn đừng trêu","nhieu":[{"c":"Thích, chạy ra xem cùng","vi":"Choắt hé mắt nhìn ra thôi, rồi sợ quá xin thôi."},{"c":"Giận, đuổi Mèn về","vi":"Choắt van xin chứ không dám đuổi."}],"goi_y":["Nghe tên chị Cốc xong, Choắt nói gì?"],"giai":["Choắt lạy van, xin anh đừng trêu.","Rồi Choắt xin để Mèn đùa một mình."],"doc":[9,10]}
+          ] },
+        {"id":"b4","dang":"sap-xep","muc":2,"de":"Xếp lại **chuỗi việc** từ câu hát trêu.","buoc":["Mèn hát trêu chị Cốc","Mèn chui vào hang nằm khểnh","Chị Cốc thấy Choắt ở cửa hang","Choắt bị chị Cốc mổ"],"goi_y":["Hát xong Mèn trốn ngay. Chị Cốc nhìn thấy ai?"],"giai":["Mèn hát rồi trốn, chị Cốc chỉ thấy Choắt.","Choắt chối không được, bị mổ oan."],"doc":[10,11,12],
+          "khac": [
+            {"de":"Xếp lại những việc **sau khi chị Cốc mổ xong**.","buoc":["Chị Cốc bay đi","Mèn bò lên, sang với Choắt","Choắt khuyên Mèn một điều","Mèn đắp mộ cho Choắt"],"goi_y":["Mèn chờ lúc nào mới dám bò lên?"],"giai":["Chị Cốc đi rồi Mèn mới dám lên.","Choắt nói lời cuối rồi mất, Mèn đem chôn."],"doc":[12,13,14,15]}
+          ] },
+        {"id":"b5","dang":"ghep","muc":2,"de":"Ghép mỗi lúc với việc **Dế Mèn** làm.","cap":[["Rủ Choắt đi trêu","Khoe chẳng sợ ai"],["Chị Cốc tìm tới","Chui tọt vào hang"],["Choắt đang bị mổ","Nằm im không dám kêu"],["Chị Cốc bay mất","Mon men bò lên"]],"goi_y":["Mỗi lúc nằm ở một đoạn. Em tìm lần lượt từ đoạn 9."],"giai":["Đoạn 9 khoe không sợ ai, đoạn 11 đã trốn.","Đoạn 12 nằm im, đoạn 13 mới dám bò lên."],"doc":[9,11,12,13],
+          "khac": [
+            {"de":"Ghép mỗi lúc với việc **Dế Choắt** làm.","cap":[["Nghe rủ trêu chị Cốc","Van Mèn đừng trêu"],["Bị chị Cốc quát hỏi","Chối, rồi lủi vào hang"],["Bị mổ trúng","Lăn ra kêu đau"],["Lúc sắp mất","Khuyên Mèn một điều"]],"goi_y":["Mỗi lúc nằm ở một đoạn: 9, 11, 12, 14."],"giai":["Đoạn 9 Choắt van xin, đoạn 11 chối vì mình có hát đâu.","Đoạn 12 bị đòn oan, đoạn 14 vẫn lo cho Mèn."],"doc":[9,11,12,14]}
+          ] },
+        {"id":"b6","dang":"chon","muc":2,"de":"Trước khi mất, Dế Choắt **khuyên** Mèn điều gì?","dung":"Bỏ thói hung hăng, làm gì cũng phải nghĩ","nhieu":[{"c":"Trả thù chị Cốc cho mình","vi":"Choắt không hề nhắc tới trả thù."},{"c":"Đào hang sâu hơn để tránh nguy","vi":"Chuyện đào hang là ở đoạn 7, lúc trước kia."}],"goi_y":["Đọc kĩ lời nói sau dấu gạch ngang ở đoạn 14."],"giai":["Choắt bảo: hung hăng mà không biết nghĩ thì sớm muộn cũng mang vạ.","Lời khuyên ấy là cho Mèn, không phải cho mình."],"doc":[14],
+          "khac": [
+            {"de":"Lời cuối cùng cho thấy **Dế Choắt** là người thế nào?","dung":"Rộng lượng, vẫn lo cho Mèn","nhieu":[{"c":"Giận, oán trách Mèn","vi":"Choắt không trách một câu nào, chỉ khuyên."},{"c":"Sợ, không dám nói gì","vi":"Choắt nói rất rõ điều Mèn sai."}],"goi_y":["Choắt đau vì Mèn. Vậy lời cuối là lời trách hay lời khuyên?"],"giai":["Bị oan mà Choắt không oán, còn khuyên để Mèn tránh vạ.","Thế là rộng lượng."],"doc":[14]}
+          ] },
+        {"id":"b7","dang":"chon","muc":3,"de":"Chị Cốc mổ Choắt. Vì sao **Mèn** vẫn là người có lỗi trước hết?","dung":"Mèn hát trêu là việc đầu tiên của chuỗi","nhieu":[{"c":"Mèn không chịu rủ Choắt chơi","vi":"Mèn có rủ, nhưng Choắt sợ nên không theo."},{"c":"Mèn không biết chị Cốc ở đó","vi":"Mèn nhìn thấy chị rõ ràng, còn rình rồi mới hát."}],"goi_y":["Lần ngược chuỗi việc. Bỏ việc nào đi thì Choắt không chết?"],"giai":["Không có câu hát trêu thì chị Cốc không tức.","Chính Mèn cũng nhận ra điều ấy ở đoạn 15."],"doc":[10,11,15],
+          "khac": [
+            {"de":"Nếu muốn **cứu Choắt**, Mèn phải lên tiếng vào lúc nào?","dung":"Lúc chị Cốc quát hỏi Choắt","nhieu":[{"c":"Lúc chị Cốc đã bay đi","vi":"Lúc ấy Choắt đã bị thương nặng rồi."},{"c":"Lúc Choắt nói lời khuyên","vi":"Lúc ấy Choắt sắp mất, không kịp nữa."}],"goi_y":["Tìm lúc chị Cốc còn đang hỏi, chưa mổ."],"giai":["Chị Cốc quát hỏi Choắt trước rồi mới mổ.","Mèn nhận ngay lúc ấy thì bạn đã thoát. Nhưng Mèn nằm im."],"doc":[11]}
+          ] },
+        {"id":"b8","dang":"chon","muc":3,"de":"Chi tiết nào cho thấy Mèn đã **thay đổi thật**?","dung":"Nhận là tại mình, đứng lặng lâu trước mộ","nhieu":[{"c":"Đợi chị Cốc đi mới bò lên","vi":"Lúc ấy Mèn vẫn còn sợ cho mình."},{"c":"Chạy nhanh vào hang nên thoát","vi":"Đó là lúc Mèn chỉ lo cho thân mình."}],"goi_y":["Nhận lỗi thật có hai phần. Tìm chỗ có cả hai."],"giai":["Mèn nói rõ tại mình ngông cuồng, và thương Choắt.","Đứng lặng trước mộ là đang nghĩ về lỗi của mình."],"doc":[13,15],
+          "khac": [
+            {"de":"“Bài học đường đời đầu tiên” của Mèn là gì?","dung":"Nghịch dại có thể làm hại người khác","nhieu":[{"c":"Đừng chơi với người yếu hơn mình","vi":"Mèn hại bạn vì thói hung hăng, đâu phải vì bạn yếu."},{"c":"Trêu ai thì phải trốn cho kĩ","vi":"Mèn trốn rất kĩ, và chính vì thế Choắt mới bị oan."}],"goi_y":["Ghép lời Choắt khuyên với điều Mèn ân hận."],"giai":["Choắt khuyên bỏ thói hung hăng.","Mèn hiểu ra khi trò đùa của mình đã làm chết một người."],"doc":[14,15]}
+          ] }
+      ]
+    }
+  ]
+}

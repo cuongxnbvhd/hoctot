@@ -320,7 +320,21 @@ Mẫu: `noi-dung/van/lop-6/cd1.json`, đề có bài thơ thì xem `lop-7/cd6.js
 - Mỗi ý: 1 câu dễ và 1, 2 câu vừa **không** có `doc` để khởi động (bài thi cũng lấy những câu này), còn lại có `doc`.
 - Câu không được trả lời được nếu chưa đọc bài. Đáp án nhiễu lấy từ ba kiểu sai: trái bài, bài không nói, đúng mà lạc câu hỏi.
 - Đề viết vở hỏi về chính bài đọc của ý thì ghi `"doc": true`, app tự kèm bài cho em lúc viết và cho bố mẹ lúc chấm.
-- Bài lấy ở đâu, bài còn bản quyền thì làm thế nào: xem núi 3 trong LO-TRINH.md.
+- Bài lấy ở đâu, bài còn bản quyền thì làm thế nào: xem núi 3 và núi riêng trong LO-TRINH.md.
+
+**Bài đọc là trang sách của nhà mình.** Mẫu: `noi-dung/van/lop-6/sg1.json` (truyện), `lop-7/sg2.json` (thơ). Mỗi mục của `doan` là một hay vài mảnh cắt từ trang sách; bốn số là mép trái, trên, phải, dưới, tính bằng phần trăm của trang:
+
+```json
+"doan": [ { "anh": [["v6t1-012", 12.2, 60.2, 91.8, 76], ["v6t1-013", 12.2, 8.9, 91.8, 31]] },
+          { "anh": [["v6t1-012", 12.2, 78.5, 91.8, 89.8]], "chu": true } ]
+```
+
+- `v6t1-012` là lớp 6, tập một, trang 12. `"chu": true` là chú thích cuối trang, không đánh số. Thơ thì ghi `"tho": true`, mỗi mục một khổ.
+- Chặng trong `muc-luc.json` khai đủ các trang dùng tới: `"sach": { "v6t1": [12, 13] }`. Máy soát hai chỗ khớp nhau.
+- Mép trên, mép dưới đặt vào khe trắng giữa hai dòng. Mọi mảnh của một bài rộng bằng nhau thì chữ mới đều cỡ.
+- **Không chép câu của sách** vào lời giảng, câu hỏi, lời giải: kể lại bằng lời mình, chỉ chỗ bằng số đoạn. Ví dụ trên bảng thì cô tự viết.
+- Em nghe giảng trước khi đọc, nên ý đầu dẫn vào bài, đừng kể mất chuyện. Ý sau mới đào sâu.
+- `chup.mjs <chặng> --cau` tự lấy trang thật từ thư mục `Sách Ngữ văn 6-9` cạnh thư mục dự án để xem bằng mắt.
 
 **Viết vào vở.** Ý nào có `viet` thì sau 5 câu hỏi (1 dễ, 2 vừa, 2 nâng cao) em sang phần viết: chọn đề, chọn ý kiến, chọn lí do; ghép câu; viết tay; tự soát; chụp trang vở. Nộp bài rồi mới tính là học xong ý ấy.
 

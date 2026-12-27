@@ -1,0 +1,157 @@
+{
+  "id": "sg3", "ten": "Bồng chanh đỏ", "lop": 7, "sgk": "Ngữ văn 7, tập một, trang 11", "mo_ta": "Hai anh em mê chim và một đêm ra đầm.",
+  "y": [
+    {
+      "id": "a",
+      "ten": "Hai anh em và con chim lạ",
+      "bai": { "ten": "Bồng chanh đỏ", "tg": "Đỗ Chu", "nguon": "trích", "doan": [
+        {"anh":[["v7t1-011",9.6,32.75,91.3,51.89]]},
+        {"anh":[["v7t1-011",9.6,52.12,91.3,87.73],["v7t1-012",12.5,8.3,94.3,13.35]]},
+        {"anh":[["v7t1-011",9.6,87.83,91.3,91.7]],"chu":true},
+        {"anh":[["v7t1-012",12.5,13.35,94.3,33.43]]},
+        {"anh":[["v7t1-012",12.5,33.46,94.3,50.88]]},
+        {"anh":[["v7t1-012",12.5,51.17,94.3,76.6]]},
+        {"anh":[["v7t1-012",12.5,76.63,94.3,91.21],["v7t1-013",9.6,8.79,91.3,31.87]]},
+        {"anh":[["v7t1-013",9.6,31.87,91.3,62.89]]},
+        {"anh":[["v7t1-013",9.6,62.89,91.3,91.15],["v7t1-014",12.5,8.24,94.3,15.76]]},
+        {"anh":[["v7t1-014",12.5,16.02,94.3,32.58]]},
+        {"anh":[["v7t1-014",12.5,32.75,94.3,64.29]]},
+        {"anh":[["v7t1-014",12.5,64.29,94.3,91.18]]},
+        {"anh":[["v7t1-015",9.6,8.66,91.3,32.55]]},
+        {"anh":[["v7t1-015",9.6,32.65,91.3,89]]},
+        {"anh":[["v7t1-016",12.5,8.24,94.3,17.84]]},
+        {"anh":[["v7t1-016",12.5,17.9,94.3,34.02]]}
+      ] },
+      "giang": [
+        {"xoa":true,"noi":"Em có bao giờ thích một thứ tới mức chỉ muốn giữ cho riêng mình không? Hôm nay có hai anh em mê một con chim như thế.","bang":"**Bồng chanh đỏ**\nĐỗ Chu","dang":"chao"},
+        {"noi":"Nếu bắt được một con chim thật đẹp, em sẽ làm gì?","dang":"nghi","doan":true,"chon":["Nuôi trong lồng","Thả nó đi"],"dap":["Nhiều bạn cũng muốn thế. Hai anh em trong truyện cũng vậy, em đọc rồi xem chuyện ra sao nhé.","Em giữ ý ấy nhé. Đọc xong truyện, em xem hai anh em có giống mình không."]},
+        {"xoa":true,"noi":"Bồng chanh đỏ là loài chim nhỏ, họ hàng với bói cá, lông rực rỡ. Chúng đào hang ở bờ đất bên đầm để làm tổ.","bang":"**Bồng chanh đỏ:** chim nhỏ, lông rực rỡ,\nlàm tổ trong hang ở bờ đất"},
+        {"xoa":true,"noi":"Trước khi đọc, cô chỉ em một cách theo dõi truyện. Nhân vật muốn gì? Muốn rồi thì làm gì? Làm rồi thì chuyện đi tới đâu?","bang":"**Muốn gì? → Làm gì? → Rồi sao?**"},
+        {"xoa":true,"noi":"Cô kể chuyện ngắn này. Đang đi một đường, chuyện bỗng rẽ sang đường khác. Em tìm xem rẽ ở chỗ nào.","bang":"Nam muốn có con sóc. Nam đặt bẫy.\nSóc sập bẫy, bỏ ăn hai ngày.\nNam mở cửa lồng.","cho":6,"dang":"nghi"},
+        {"xoa":true,"noi":"Rẽ ở chỗ mở cửa lồng. Đang muốn giữ mà lại thả. Việc làm ngược với điều đang muốn, cô gọi là chỗ rẽ.","bang":"Muốn giữ sóc → **mở cửa lồng**\n= **chỗ rẽ** của truyện","dang":"mung"},
+        {"xoa":true,"noi":"Gặp chỗ rẽ, em hỏi vì sao. Câu trả lời thường nằm ngay gần đó. Ở đây là con sóc bỏ ăn, Nam nhìn mà thương.","bang":"Vì sao thả? ← sóc bỏ ăn, Nam thương"},
+        {"xoa":true,"noi":"Em thử tìm chỗ rẽ trong chuyện của Hà nhé.","bang":"Hà để dành tiền mua giày.\nHà gặp bà cụ đánh rơi tiền thuốc.\nHà đưa bà số tiền của mình.","chon":["Hà để dành tiền","Hà đưa tiền cho bà cụ","Bà cụ đánh rơi tiền"],"dung":1,"khen":"Giỏi! Đang để dành mua giày mà lại đưa đi, chuyện rẽ ở đó.","khen_lai":"Em tìm được rồi. Hà làm ngược với điều đang muốn.","sua":["Để dành tiền là đúng với điều Hà muốn. Em tìm việc làm ngược lại.",null,"Đó là lí do khiến chuyện rẽ. Còn Hà đã làm gì?"]},
+        {"xoa":true,"noi":"Truyện này do cậu em kể, xưng tôi. Lòng cậu em thì mình nghe được. Còn lòng người anh, mình phải đoán.","bang":"**Người kể:** cậu em, xưng tôi\n**Anh Hiền:** phải đoán qua lời nói, việc làm"},
+        {"xoa":true,"noi":"Đoán bằng cách nào? Em để ý lúc người ta im lặng, hay nói cộc một câu rồi thôi. Khi ấy trong lòng thường có chuyện.","bang":"Im lặng rất lâu …\n“Thôi, mở cửa cho nó.”"},
+        {"xoa":true,"noi":"Truyện hơi dài, em cứ đọc thong thả. Vừa đọc vừa canh hai điều: hai anh em muốn gì, và chỗ rẽ ở đâu.","bang":"Hai anh em muốn gì?\nChỗ rẽ ở đoạn nào?"}
+      ],
+      "ghi_nho": [
+        "Đọc truyện, theo dõi: **nhân vật muốn gì, làm gì, rồi sao**.",
+        "**Chỗ rẽ** là lúc nhân vật làm ngược với điều đang muốn. Hỏi ngay: vì sao?",
+        "Người kể không nói lòng ai thì mình **đoán qua lời nói, việc làm**, cả lúc im lặng."
+      ],
+      "cau": [
+        {"id":"a1","dang":"chon","muc":1,"de":"“Minh muốn thắng cờ. Minh tính nước rất kĩ. Thấy em sắp khóc, Minh cố ý đi sai.” **Chỗ rẽ** là gì?","dung":"Minh cố ý đi sai","nhieu":[{"c":"Minh tính nước rất kĩ","vi":"Tính kĩ là để thắng, đúng với điều Minh muốn."},{"c":"Minh muốn thắng cờ","vi":"Đó là điều Minh muốn, chưa phải chỗ rẽ."}],"goi_y":["Việc nào ngược với điều Minh đang muốn?"],"giai":["Minh muốn thắng mà lại cố ý đi sai.","Ngược với điều đang muốn: đó là chỗ rẽ."],
+          "khac": [
+            {"de":"“Lan muốn giấu cái bình vỡ. Lan quét vụn đi. Mẹ về, Lan nói thật.” **Chỗ rẽ** là gì?","dung":"Lan nói thật với mẹ","nhieu":[{"c":"Lan quét vụn bình","vi":"Quét đi là để giấu, đúng với điều Lan muốn."},{"c":"Lan muốn giấu bình vỡ","vi":"Đó là điều Lan muốn, chưa phải chỗ rẽ."}],"goi_y":["Việc nào ngược với điều Lan đang muốn?"],"giai":["Lan muốn giấu mà lại nói thật.","Ngược với điều đang muốn: đó là chỗ rẽ."]}
+          ] },
+        {"id":"a2","dang":"sap-xep","muc":2,"de":"Xếp thành một câu chuyện có **chỗ rẽ** ở cuối.","buoc":["Nam muốn có một con sáo","Nam trèo cây, bắt được sáo non","Sáo non kêu gọi mẹ suốt đêm","Nam đưa sáo về tổ"],"goi_y":["Muốn trước, làm sau, rồi tới lí do, cuối cùng là chỗ rẽ."],"giai":["Nam muốn sáo nên đi bắt.","Nghe sáo gọi mẹ, Nam thương nên trả về."],
+          "khac": [
+            {"buoc":["Hà muốn hái hết hoa cải","Hà hái được một nắm","Hà thấy ong bay đến tìm hoa","Hà thôi hái, để hoa cho ong"],"goi_y":["Muốn trước, làm sau, rồi tới lí do, cuối cùng là chỗ rẽ."],"giai":["Hà muốn hoa nên đi hái.","Thấy ong tìm hoa, Hà đổi ý để lại."]}
+          ] },
+        {"id":"a3","dang":"chon","muc":1,"de":"Ai **chỉ cho** Hoài thấy con bồng chanh đỏ lần đầu?","dung":"Anh Hiền","nhieu":[{"c":"Các bạn trong làng","vi":"Các bạn tới đoạn 4 mới được Hoài rủ ra xem."},{"c":"Hoài tự nhìn thấy","vi":"Hoài nhìn mãi không ra, phải có người chỉ."}],"goi_y":["Hôm ấy Hoài đi ra đầm với ai?"],"giai":["Đoạn 1: Hoài theo anh ra đầm tập bơi, anh chỉ cho xem.","Đoạn 2: anh còn ném đất cho chim bay lên."],"doc":[1,2],
+          "khac": [
+            {"de":"Người kể xưng “tôi” trong truyện **tên là gì**?","dung":"Hoài","nhieu":[{"c":"Hiền","vi":"Hiền là người anh, được gọi là “anh Hiền”."},{"c":"Đỗ Chu","vi":"Đỗ Chu là nhà văn viết ra truyện, không phải nhân vật."}],"goi_y":["Tìm chỗ anh Hiền gọi tên em ở đoạn 4."],"giai":["Đoạn 4, anh Hiền gọi em là Hoài.","Người được gọi chính là người xưng “tôi”."],"doc":[4]}
+          ] },
+        {"id":"a4","dang":"chon","muc":2,"de":"Vì sao các bạn đùa anh Hiền là **nhà sinh vật học**?","dung":"Anh biết rõ các loài chim","nhieu":[{"c":"Anh học giỏi nhất trường","vi":"Đoạn 3 không nói chuyện điểm số."},{"c":"Anh làm ở vườn thú","vi":"Anh còn đi học, bài không nói anh đi làm."}],"goi_y":["Đọc câu ngay trước chỗ ấy ở đoạn 3."],"giai":["Gặp chim nào anh cũng nói được tên và nếp sống.","Vì thế các bạn đùa anh là nhà sinh vật học."],"doc":[3],
+          "khac": [
+            {"de":"Chi tiết nào ở **đoạn 3** cho thấy anh Hiền **mê nuôi chim**?","dung":"Tự vót tre đan lồng, nuôi bảy tám con","nhieu":[{"c":"Bơi rất đẹp, dạy cho em","vi":"Đúng là anh bơi đẹp, nhưng đó là đoạn 1 và không nói về chim."},{"c":"Ngày nào cũng rủ bạn đi bắt chim","vi":"Đoạn 3 không kể như thế. Người rủ bạn ra đầm là Hoài."}],"goi_y":["Tìm chuyện hai cái lồng."],"giai":["Trước nhà có hai cái lồng do tay anh đan.","Trong lồng nhốt bảy tám con chim."],"doc":[3]}
+          ] },
+        {"id":"a5","dang":"sap-xep","muc":2,"de":"Xếp lại chuyện **đêm ra đầm** của hai anh em.","buoc":["Hiền rủ Hoài ra đầm","Hiền lấy tay bịt cửa hang","Hiền bắt được một con chim","Hiền đặt chim trở lại tổ"],"goi_y":["Mỗi việc nằm ở một đoạn, từ đoạn 5 tới đoạn 8."],"giai":["Đoạn 5 rủ đi, đoạn 6 bịt hang.","Đoạn 7 bắt được chim, đoạn 8 thả lại."],"doc":[5,6,7,8],
+          "khac": [
+            {"de":"Xếp lại những việc quanh **cái hang chim**.","buoc":["Hoài thò tay vào hang, không thấy gì","Hiền xuống làm thay em","Hoài được cầm con chim, vuốt ve nó","Hoài hắt hơi thật to rồi lên bờ"],"goi_y":["Ai thò tay vào hang trước?"],"giai":["Đoạn 6 Hoài tìm không thấy, đoạn 7 Hiền làm thay.","Có chim, Hoài vuốt ve. Hết đoạn 8 mới lên bờ."],"doc":[6,7,8]}
+          ] },
+        {"id":"a6","dang":"chon","muc":2,"de":"Anh Hiền nói **vì sao** phải thả con chim?","dung":"Vợ chồng nó còn có con nhỏ","nhieu":[{"c":"Con chim bị đau cánh","vi":"Chim nằm im vì sợ, bài không nói nó đau."},{"c":"Hoài xin anh thả ra","vi":"Ngược lại, Hoài tiếc, không muốn đưa."}],"goi_y":["Đọc câu anh nói sau khi đặt chim vào tổ."],"giai":["Anh nói đôi chim đang nuôi con, nên phải để chúng yên.","Anh nghĩ tới cả một gia đình chim."],"doc":[8],
+          "khac": [
+            {"de":"Lúc anh Hiền thả chim, **Hoài** thấy thế nào?","dung":"Tiếc lắm nhưng đành nghe anh","nhieu":[{"c":"Mừng vì chim được tự do","vi":"Mừng thì đã không tiếc ngẩn ngơ. Lúc này Hoài chưa hiểu anh."},{"c":"Giận, cãi nhau với anh","vi":"Hoài chỉ hắt hơi to để tỏ ý không ưng, chứ không cãi."}],"goi_y":["Đọc phần cuối đoạn 8, tìm chữ nói lòng Hoài."],"giai":["Hoài mơ con chim cả trong giấc ngủ, nay phải thả nên tiếc.","Nhưng anh đã quyết thì Hoài đành theo."],"doc":[8]}
+          ] },
+        {"id":"a7","dang":"chon","muc":3,"de":"**Chỗ rẽ** của truyện nằm ở việc nào?","dung":"Hiền lấy lại con chim, đặt vào tổ","nhieu":[{"c":"Hiền rủ em ra đầm ban đêm","vi":"Ra đầm là để bắt chim, đúng với điều hai anh em muốn."},{"c":"Hiền thò tay bắt con thứ hai","vi":"Lúc ấy anh vẫn đang muốn bắt cả đôi."}],"goi_y":["Hai anh em mê chim từ lâu. Việc nào ngược lại điều ấy?"],"giai":["Mơ mãi mới bắt được chim mà lại thả.","Ngược với điều đang muốn: đó là chỗ rẽ."],"doc":[8],
+          "khac": [
+            {"de":"Trước khi thả chim, anh Hiền **im lặng đứng** trước cửa hang. Điều đó cho thấy gì?","dung":"Trong lòng anh đang giằng co","nhieu":[{"c":"Anh bực vì bắt hụt một con","vi":"Hoài cũng đoán như thế, nhưng việc anh làm sau đó cho thấy Hoài đoán sai."},{"c":"Anh đang rình con thứ hai","vi":"Nếu rình thì anh đã không đòi con kia để thả."}],"goi_y":["Im lặng xong anh làm gì? Từ đó đoán ngược lại."],"giai":["Im lặng xong anh thả chim, vì thương chúng còn con.","Vậy lúc im là lúc anh vừa mê chim vừa thấy thương."],"doc":[8]}
+          ] },
+        {"id":"a8","dang":"tim-loi","muc":3,"khong_kiem":true,"de":"Minh ghi lòng **Hoài** ở từng lúc. Dòng nào **sai**?","dong":["Được cầm chim: nâng niu, vuốt ve","Anh tìm con thứ hai: sốt ruột chờ","Anh đòi lại chim: đưa ngay","Phải thả chim: tiếc mãi"],"sai":2,"sua":"Anh đòi lại chim: **ngần ngừ**, chưa muốn đưa","vi":["Đúng: Hoài vuốt nhẹ đôi cánh nó.","Đúng: anh tìm lâu làm Hoài sốt cả ruột.",null,"Đúng: rời tổ chim với Hoài thật khó."],"goi_y":["Anh bảo đưa chim cho anh. Hoài làm gì trước?"],"giai":["Hoài chột dạ, ngần ngừ, anh phải lấy từ tay Hoài.","Ngần ngừ là vì còn muốn giữ."],"doc":[7,8],
+          "khac": [
+            {"khong_kiem":true,"de":"Hà ghi lòng **Hoài** ở từng lúc. Dòng nào **sai**?","dong":["Được rủ ra đầm: háo hức, đoán già đoán non","Tìm trong hang không thấy gì: thấy nhẹ nhõm","Được cầm chim: âu yếm nó","Thấy anh thả chim: không hiểu nổi"],"sai":1,"sua":"Tìm trong hang không thấy gì: **thất vọng**","vi":["Đúng: Hoài đi theo ngay, đoán có điều thú vị.",null,"Đúng: Hoài vuốt ve để an ủi nó.","Đúng: Hoài nói mình không sao hiểu được."],"goi_y":["Không thấy chim, Hoài rút tay ra và làm gì?"],"giai":["Hoài thở dài, không giấu được thất vọng.","Hoài đang rất mong bắt được chim."],"doc":[5,6,7,8]}
+          ] }
+      ]
+    },
+    {
+      "id": "b",
+      "ten": "Yêu chim thì để chim bay",
+      "bai": { "ten": "Bồng chanh đỏ", "tg": "Đỗ Chu", "nguon": "trích", "doan": [
+        {"anh":[["v7t1-011",9.6,32.75,91.3,51.89]]},
+        {"anh":[["v7t1-011",9.6,52.12,91.3,87.73],["v7t1-012",12.5,8.3,94.3,13.35]]},
+        {"anh":[["v7t1-011",9.6,87.83,91.3,91.7]],"chu":true},
+        {"anh":[["v7t1-012",12.5,13.35,94.3,33.43]]},
+        {"anh":[["v7t1-012",12.5,33.46,94.3,50.88]]},
+        {"anh":[["v7t1-012",12.5,51.17,94.3,76.6]]},
+        {"anh":[["v7t1-012",12.5,76.63,94.3,91.21],["v7t1-013",9.6,8.79,91.3,31.87]]},
+        {"anh":[["v7t1-013",9.6,31.87,91.3,62.89]]},
+        {"anh":[["v7t1-013",9.6,62.89,91.3,91.15],["v7t1-014",12.5,8.24,94.3,15.76]]},
+        {"anh":[["v7t1-014",12.5,16.02,94.3,32.58]]},
+        {"anh":[["v7t1-014",12.5,32.75,94.3,64.29]]},
+        {"anh":[["v7t1-014",12.5,64.29,94.3,91.18]]},
+        {"anh":[["v7t1-015",9.6,8.66,91.3,32.55]]},
+        {"anh":[["v7t1-015",9.6,32.65,91.3,89]]},
+        {"anh":[["v7t1-016",12.5,8.24,94.3,17.84]]},
+        {"anh":[["v7t1-016",12.5,17.9,94.3,34.02]]}
+      ] },
+      "giang": [
+        {"xoa":true,"noi":"Vườn trường có bông hoa đẹp. Một bạn ngắt đem về cắm lọ. Một bạn sáng nào cũng ra tưới. Bạn nào cũng bảo mình yêu hoa.","bang":"Bạn thứ nhất: **ngắt về**\nBạn thứ hai: **ra tưới**","dang":"chao"},
+        {"noi":"Theo em, bạn nào yêu hoa hơn?","dang":"nghi","doan":true,"chon":["Bạn ngắt về","Bạn ra tưới"],"dap":["Bạn ấy thích hoa thật. Nhưng ba hôm nữa bông hoa sẽ thế nào, em nhỉ?","Cô cũng nghĩ vậy. Nhờ bạn ấy mà bông hoa được tươi lâu."]},
+        {"xoa":true,"noi":"Có hai kiểu yêu. Một là muốn nó thành của mình. Hai là muốn nó được sống vui, dù không phải của mình.","bang":"**Kiểu một:** muốn nó là của mình\n**Kiểu hai:** muốn nó được sống vui"},
+        {"xoa":true,"noi":"Trong truyện, có nhân vật đi từ kiểu một sang kiểu hai. Muốn thấy, em so lúc đầu với lúc cuối. Em thử xem Nam đổi thế nào.","bang":"**Đầu:** Nam khóc, đòi giữ con chó lạc.\n**Cuối:** Nam dán giấy tìm chủ cho nó.","cho":6,"dang":"nghi"},
+        {"xoa":true,"noi":"Lúc đầu Nam nghĩ cho mình. Lúc cuối Nam nghĩ cho con chó. Đổi được như thế là lớn lên rồi đấy.","bang":"Nghĩ cho mình → **nghĩ cho nó**\n= **nhân vật lớn lên**","dang":"mung"},
+        {"xoa":true,"noi":"Vì sao người ta đổi được? Thường là nhờ một câu hỏi, bắt mình đứng vào chỗ của người khác.","bang":"**Nếu là mình thì sao?**"},
+        {"xoa":true,"noi":"Câu nào giúp Nam đứng vào chỗ của con chó lạc?","bang":"**Chị nói với Nam …**","chon":["Con chó này đẹp thật đấy.","Em đừng khóc nữa nhé.","Nếu em bị lạc, em mong gì?"],"dung":2,"khen":"Em chọn trúng rồi! Nghe xong câu ấy, Nam nghĩ khác ngay.","khen_lai":"Đúng câu này. Nó bắt Nam tưởng tượng mình là con chó.","sua":["Câu này chỉ khen con chó thôi. Em tìm câu bắt Nam phải nghĩ.","Câu này dỗ cho nín. Em tìm câu bắt Nam đặt mình vào chỗ khác.",null]},
+        {"xoa":true,"noi":"Lớn lên không có nghĩa là hết tiếc. Nam trả con chó, đi về mà mắt đỏ hoe. Tiếc mà vẫn làm, thế mới quý.","bang":"Vẫn tiếc + vẫn làm điều đúng"},
+        {"xoa":true,"noi":"Đọc xong truyện, em rút ra điều truyện nhắn gửi. Đừng kể lại chuyện. Hãy nói một điều đúng cho cả mình.","bang":"~~Nam trả con chó cho chủ.~~ (kể lại)\n**Yêu là nghĩ cho người mình yêu.**"},
+        {"xoa":true,"noi":"Muốn thử, em bỏ tên nhân vật đi. Câu ấy đem nói với bạn mình mà vẫn đúng, thì đó là lời nhắn gửi.","bang":"Bỏ tên nhân vật đi, **vẫn đúng** với mọi người"},
+        {"xoa":true,"noi":"Em đọc lại truyện nhé. Tìm câu hỏi làm Hoài hết cãi, tìm lúc Hoài lớn lên, và xem cuối cùng đôi chim ra sao.","bang":"Câu hỏi nào làm Hoài hết cãi?\nHoài lớn lên lúc nào?\nĐôi chim ra sao?"}
+      ],
+      "ghi_nho": [
+        "Nhân vật **lớn lên** khi chuyển từ nghĩ cho mình sang nghĩ cho người khác. So **lúc đầu** với **lúc cuối** là thấy.",
+        "Câu hỏi giúp người ta đổi ý: **Nếu là mình thì sao?**",
+        "**Lời nhắn gửi** không kể lại truyện: bỏ tên nhân vật đi vẫn đúng với mọi người."
+      ],
+      "cau": [
+        {"id":"b1","dang":"chon","muc":1,"de":"Việc nào là **yêu kiểu hai**, muốn con vật được sống vui?","dung":"Đặt chậu nước cho chim trong vườn","nhieu":[{"c":"Bắt ve nhốt hộp để nghe kêu","vi":"Ve kêu cho mình nghe, còn ve thì khổ. Đó là kiểu một."},{"c":"Cắt bớt cánh cho chim khỏi bay","vi":"Như thế là giữ cho mình, chim không còn được bay."}],"goi_y":["Việc nào có lợi cho con vật, chứ không phải cho mình?"],"giai":["Chim có nước uống, vẫn bay tự do.","Nghĩ cho chim: đó là kiểu hai."],
+          "khac": [
+            {"dung":"Thả cá con mắc cạn về sông","nhieu":[{"c":"Vớt cá lên bờ để ngắm","vi":"Mình được ngắm, cá thì chết khô. Đó là kiểu một."},{"c":"Nuôi thật nhiều cá trong lọ bé","vi":"Nhiều cá cho mình thích, nhưng cá không thở nổi."}],"goi_y":["Việc nào có lợi cho con vật, chứ không phải cho mình?"],"giai":["Cá con được về sông sống tiếp.","Nghĩ cho cá: đó là kiểu hai."]}
+          ] },
+        {"id":"b2","dang":"chon","muc":2,"de":"Truyện kể Nam nói dối, rồi nhận lỗi và được bạn tin lại. Câu nào là **lời nhắn gửi**?","dung":"Biết nhận lỗi thì được tin lại.","nhieu":[{"c":"Nam đã nhận lỗi với bạn.","vi":"Câu này kể lại chuyện của Nam."},{"c":"Bạn của Nam rất tốt bụng.","vi":"Câu này nhận xét một nhân vật, chưa đúng cho mọi người."}],"goi_y":["Bỏ tên nhân vật đi, câu nào vẫn đúng với mọi người?"],"giai":["Câu ấy không có tên ai, ai nghe cũng thấy đúng cho mình.","Hai câu kia chỉ nói về Nam và bạn Nam."],
+          "khac": [
+            {"de":"Truyện kể Hà dắt bà cụ qua đường, cả ngày thấy vui. Câu nào là **lời nhắn gửi**?","dung":"Giúp người thì lòng mình cũng vui.","nhieu":[{"c":"Hà dắt bà cụ qua đường.","vi":"Câu này kể lại chuyện của Hà."},{"c":"Bà cụ đi lại rất khó khăn.","vi":"Câu này nói về bà cụ, chưa đúng cho mọi người."}],"goi_y":["Bỏ tên nhân vật đi, câu nào vẫn đúng với mọi người?"],"giai":["Câu ấy không có tên ai, ai nghe cũng thấy đúng cho mình.","Hai câu kia chỉ nói về Hà và bà cụ."]}
+          ] },
+        {"id":"b3","dang":"chon","muc":1,"de":"**Hôm sau** Hoài ra đầm tìm, đôi chim thế nào?","dung":"Không thấy đâu nữa","nhieu":[{"c":"Đang nằm trong tổ","vi":"Hoài tìm khắp đầm mà không thấy bóng chim."},{"c":"Bị bạn khác bắt mất","vi":"Không ai bắt. Anh Hiền nói chúng dời tổ đi rồi."}],"goi_y":["Nấp sau mô đất, Hoài có thấy chim không?"],"giai":["Đoạn 9: Hoài tìm quanh đầm mà chẳng thấy con chim đỏ.","Đoạn 10, anh Hiền cho biết chúng đã chuyển tổ."],"doc":[9,10],
+          "khac": [
+            {"de":"Theo anh Hiền, vì sao đôi chim **chuyển tổ**?","dung":"Vì tổ của chúng bị động","nhieu":[{"c":"Vì trời trở lạnh","vi":"Bài không nhắc tới trời lạnh."},{"c":"Vì đầm hết tôm cá","vi":"Ngược lại, Hoài bảo đồng ở đây nhiều tôm tép."}],"goi_y":["Đêm qua có chuyện gì xảy ra ở cái hang?"],"giai":["Anh Hiền nói loài này thấy động là đi ngay.","Đêm qua hai anh em vừa bắt chúng."],"doc":[10]}
+          ] },
+        {"id":"b4","dang":"chon","muc":2,"de":"Ở **đoạn 10**, anh Hiền làm cách nào để Hoài **hết cãi**?","dung":"Hỏi nếu nhà Hoài bị phá thì sao","nhieu":[{"c":"Doạ về mách bố mẹ","vi":"Anh không doạ, cũng không nhắc tới bố mẹ."},{"c":"Hứa bắt cho con khác","vi":"Anh không hề hứa bắt thêm con nào."}],"goi_y":["Tìm câu hỏi của anh bắt Hoài đứng vào chỗ đôi chim."],"giai":["Anh hỏi: có kẻ phá nhà mình thì mình làm gì?","Hoài bảo sẽ đánh. Thế là Hoài hiểu đôi chim nghĩ gì về mình."],"doc":[10],
+          "khac": [
+            {"de":"Ở **đoạn 10**, anh Hiền ví người đi bắt chim với ai?","dung":"Kẻ cướp vào phá nhà người ta","nhieu":[{"c":"Người thợ săn tài giỏi","vi":"Anh đang chê việc ấy, không khen."},{"c":"Người bạn của loài chim","vi":"Bạn thì không đi phá tổ của nhau."}],"goi_y":["Tìm chữ anh dùng ngay sau khi Hoài bảo sẽ đánh."],"giai":["Anh hỏi em có muốn làm kẻ cướp với gia đình chim không.","Nghe thế, Hoài đuối lí, nằm im."],"doc":[10]}
+          ] },
+        {"id":"b5","dang":"chon","muc":2,"de":"Ở **đoạn 11**, nằm bên bờ đầm, Hoài nghĩ gì về đôi chim?","dung":"Thương chúng, mong chúng trở về","nhieu":[{"c":"Tính cách bắt lại cả đôi","vi":"Hoài hứa cho chúng yên, không tính bắt nữa."},{"c":"Quên chúng, nghĩ chuyện khác","vi":"Cả đoạn, Hoài chỉ nghĩ tới đôi chim."}],"goi_y":["Hoài lo cho chim điều gì? Hoài thầm gọi chim làm gì?"],"giai":["Hoài lo chúng vất vả xây tổ mới, tha con đi xa.","Rồi Hoài thầm gọi chúng về với đầm."],"doc":[11],
+          "khac": [
+            {"de":"Ở **đoạn 11**, Hoài thầm **hứa** gì với đôi chim?","dung":"Ở đầm này yên ổn, đủ cái ăn","nhieu":[{"c":"Sẽ đan cho chiếc lồng đẹp","vi":"Hoài không nhắc tới lồng nữa."},{"c":"Sẽ đi tìm chúng khắp nơi","vi":"Hoài gọi chúng về, chứ không nói sẽ đi tìm."}],"goi_y":["Đọc phần trong ngoặc kép ở đoạn 11."],"giai":["Hoài bảo ở đây có sẵn nhà, đồng nhiều tôm tép.","Hoài đã nghĩ xem chim cần gì, chứ không nghĩ mình thích gì."],"doc":[11]}
+          ] },
+        {"id":"b9","dang":"sap-xep","muc":2,"de":"Xếp lại **phần cuối** truyện.","buoc":["Anh Hiền sắp đi chiến đấu","Hai anh em xách lồng ra đầm","Đàn chim được thả bay đi","Đôi bồng chanh trở về"],"goi_y":["Đọc lần lượt đoạn 12, 13 rồi 15, xem việc nào tới trước."],"giai":["Vì sắp đi xa nên anh Hiền muốn thả hết chim.","Thả xong một thời gian, đôi bồng chanh cũng về lại đầm."],"doc":[12,13,15],
+          "khac": [
+            {"de":"Xếp lại những việc **sau đêm bắt chim**.","buoc":["Hoài ra đầm, không thấy đôi chim","Anh Hiền hỏi vặn, Hoài hết cãi","Hoài nằm nhớ và gọi thầm đôi chim","Hoài báo tin thả chim cho các bạn"],"goi_y":["Mỗi việc nằm ở một đoạn, từ đoạn 9 tới đoạn 12."],"giai":["Tìm không thấy chim, Hoài gặp anh và bị hỏi vặn.","Hiểu ra rồi Hoài mới thương nhớ chim."],"doc":[9,10,11,12]}
+          ] },
+        {"id":"b6","dang":"ghep","muc":2,"de":"Ghép mỗi lúc với **lòng Hoài** khi ấy.","cap":[["Anh thả bồng chanh","Tiếc, không hiểu anh"],["Anh hỏi vặn lại","Đuối lí, nằm im"],["Nhớ đôi chim","Thương, mong chim về"],["Thả hết chim trong lồng","Tiếc mà thấy là đúng"]],"goi_y":["Bốn lúc nằm ở đoạn 8, 10, 11 và 14."],"giai":["Từ tiếc cho mình, Hoài chuyển sang thương chim.","Tới đoạn 14, Hoài vẫn tiếc nhưng tin là việc phải làm."],"doc":[8,10,11,14],
+          "khac": [
+            {"de":"Ghép mỗi nhân vật với việc ở **phần cuối truyện**.","cap":[["Anh Hiền","Lên đường chiến đấu"],["Hoài","Xách hai lồng ra đầm"],["Con sáo đen","Nhảy mãi chưa chịu bay"],["Đôi bồng chanh","Về lại bên gốc vối"]],"goi_y":["Tìm từng tên trong đoạn 12, 13 và 15."],"giai":["Đoạn 12 anh Hiền đi chiến đấu, Hoài xách lồng.","Đoạn 13 con sáo quyến luyến, đoạn 15 đôi chim trở về."],"doc":[12,13,15]}
+          ] },
+        {"id":"b7","dang":"chon","muc":3,"de":"Ở **đoạn 14**, điều gì cho thấy Hoài đã **lớn lên**?","dung":"Vẫn tiếc nhưng tin thả chim là phải","nhieu":[{"c":"Không còn thích chim nữa","vi":"Hoài vẫn đang tiếc ngẩn ngơ cơ mà."},{"c":"Được mọi người khen ngợi","vi":"Hoài tự thấy mình đáng được các bạn quý, chứ đoạn này không có ai khen."}],"goi_y":["Lớn lên là hết tiếc, hay là tiếc mà vẫn làm?"],"giai":["Hoài kể thật là mình tiếc.","Nhưng Hoài coi thả chim là việc người đứng đắn phải làm."],"doc":[14],
+          "khac": [
+            {"de":"So **đoạn 4** với **đoạn 14, 15**, cách Hoài yêu chim đổi thế nào?","dung":"Từ muốn có chim sang muốn chim tự do","nhieu":[{"c":"Từ sợ chim sang quý chim","vi":"Hoài mê chim ngay từ đầu, không hề sợ."},{"c":"Từ yêu chim sang chán chim","vi":"Đoạn 14, Hoài vẫn tiếc chim ngẩn ngơ, đâu có chán."}],"goi_y":["Đoạn 4, hai anh em ước gì? Đoạn 15, đôi chim sống ở đâu, có ai bắt không?"],"giai":["Đầu truyện ước có một đôi để nuôi.","Cuối truyện chim sống bên gốc vối, không ai bắt nữa."],"doc":[4,14,15]}
+          ] },
+        {"id":"b8","dang":"chon","muc":3,"de":"**Đoạn cuối**, đôi chim trở về, sinh con. Chi tiết ấy muốn nói gì?","dung":"Không bị phá, thiên nhiên sẽ ở lại","nhieu":[{"c":"Chim nhớ chiếc lồng của anh Hiền","vi":"Đôi chim này chưa ở lồng ngày nào."},{"c":"Muốn bắt chim thì phải chờ lâu","vi":"Lúc này không ai muốn bắt chúng nữa."}],"goi_y":["Lúc bị bắt, chim làm gì? Lúc được yên, chim làm gì?"],"giai":["Bị động thì chúng bỏ đi, được yên thì chúng về.","Con người biết tôn trọng, chim muông sẽ ở cạnh."],"doc":[10,15],
+          "khac": [
+            {"de":"Câu nào là **lời nhắn gửi** của truyện?","dung":"Yêu thiên nhiên thì để nó sống tự do.","nhieu":[{"c":"Hoài và anh đã thả hết chim.","vi":"Câu này kể lại chuyện."},{"c":"Muốn nuôi chim phải có lồng tốt.","vi":"Truyện nói ngược lại: mở lồng cho chim bay."}],"goi_y":["Bỏ tên nhân vật đi, câu nào vẫn đúng và hợp với cả truyện?"],"giai":["Hai lần thả chim, rồi chim trở về.","Cả truyện nói: yêu là để cho nó được sống đời của nó."],"doc":[]}
+          ] }
+      ]
+    }
+  ]
+}

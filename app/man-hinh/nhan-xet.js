@@ -11,8 +11,8 @@ export async function deCua(b) {
   return { y, viet: y.viet, de, phe: de.phe[b.phe] };
 }
 // Xem ảnh trang vở thật to, chạm lần nữa thì về cỡ vừa màn
-export function moAnh(anh) {
-  const dong = () => nen.remove(), a = h('img', { src: anh, alt: 'Trang vở', onclick: () => a.classList.toggle('to') });
+export function moAnh(anh, ten = 'Trang vở') {
+  const dong = () => nen.remove(), a = h('img', { src: anh, alt: ten, onclick: () => a.classList.toggle('to') });
   const nen = h('div.nen-mo.xem-anh', { onclick: (e) => { if (e.target === nen) dong(); } }, h('div.o-anh', {}, a), h('button.nut-tron', { type: 'button', 'aria-label': 'Đóng', onclick: dong }, hinh('dong')));
   document.body.append(nen);
 }

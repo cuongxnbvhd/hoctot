@@ -3,6 +3,7 @@ import { h, hinh, hinhMau, sao } from '../dom.js';
 import { dangXem, kho, luu, ngayISO } from '../kho.js';
 import { cacCon, chonCon } from './bo-me.js';
 import { chamTiep, mucBaiViet } from './cham-bai.js';
+import { theSach } from './nap-sach.js';
 import { mucCaiDat } from './cai-dat.js';
 import { cacMon, demChang, demSao, tranhNui } from './chon-nui.js';
 import { baiCho } from '../bai-viet.js';
@@ -145,7 +146,7 @@ async function mucBaiHoc() {
     if (cham) khung.scrollTop += dong().getBoundingClientRect().top - y;
   }
   await ve();
-  return [the];
+  return [the, dangXem() ? theSach() : null];
 }
 
 /* Quà */

@@ -334,19 +334,21 @@ export function soat() {
     return daSoat;
   }
 
+  const trangDung = new Set();       // các trang sách mà chặng đang soát dùng tới, phải đúng như "sach" trong muc-luc.json
   // Bài đọc của một ý: đủ tên, đủ đoạn. Câu có "doc" thì đoạn ghi trong ấy phải có thật, chữ trích trong ngoặc kép phải có trong bài
   const gon = (s) => s.toLowerCase().replace(/[^\p{L}\d]+/gu, ' ').trim();
   function baiDoc(b, noi) {
     truong(b, TRUONG.bai, noi + ' bài đọc');
     if (!b.ten || !Array.isArray(b.doan) || !b.doan.filter(Boolean).length) return loi.add(`${noi}: bài đọc phải có "ten" và "doan"`);
-    b.doan.forEach((d, i) => chuoi(d, `${noi} bài đọc đoạn ${i + 1}`)); if (!b.tho && b.doan.includes('')) loi.add(`${noi}: chỉ thơ mới có dòng trống trong "doan"`);
+    b.doan.forEach((d, i) => { if (!d.anh) return chuoi(d, `${noi} bài đọc đoạn ${i + 1}`); truong(d, ['anh', 'chu'], `${noi} bài đọc đoạn ${i + 1}`); d.anh.forEach(([t, x, y, x2, y2]) => { trangDung.add(t); if (!/^v[6-9]t[12]-\d{3}$/.test(t) || !(x >= 0 && x < x2 && x2 <= 100 && y >= 0 && y < y2 && y2 <= 100)) loi.add(`${noi} bài đọc đoạn ${i + 1}: mảnh trang sách ghi sai`); }); }); if (!b.tho && b.doan.includes('')) loi.add(`${noi}: chỉ thơ mới có dòng trống trong "doan"`);
     (b.chu || []).forEach(([c]) => { if (!gon([b.ten, ...b.doan].join(' ')).includes(gon(c))) loi.add(`${noi}: chữ khó "${c}" không có trong bài đọc`); });
   }
   function soatDoc(c, bai, nq, tay) {
     if (!c.doc) return;
     if (!bai) return loi.add(`${nq}: có "doc" mà ý này không có bài đọc`);
-    const so = bai.doan.filter(Boolean).length, ca = gon(bai.doan.join(' '));
+    const so = bai.doan.filter((d) => d && !d.chu).length, ca = gon(bai.doan.join(' '));
     if (!Array.isArray(c.doc) || c.doc.some((k) => !(k >= 1 && k <= so))) loi.add(`${nq}: "doc" chỉ đoạn không có trong bài (bài có ${so})`);
+    if (bai.doan[0].anh) return tay('bài đọc là ảnh trang sách, phải tự mở sách đối chiếu');
     for (const [, t] of JSON.stringify([c.de, c.dung, c.dong, c.cap, c.giai, c.goi_y]).matchAll(/“([^”]+)”/g)) if (!t.split(/…|\.\.\./).every((k) => ca.includes(gon(k)))) tay(`chữ trích không có trong bài đọc: “${t}”`);
   }
 
@@ -439,7 +441,7 @@ export function soat() {
       truong(f, TRUONG.chang, f.id);
       if (!Array.isArray(f.y) || !f.y.length) { loi.add(`${f.id}: chưa có ý nào`); continue; }
       if (f.id !== c.id || f.ten !== c.ten || f.lop !== c.lop) loi.add(`${c.id}: mã, tên hoặc lớp trong file khác với muc-luc.json`);
-      const ma = new Set(), maY = new Set();
+      const ma = new Set(), maY = new Set(); trangDung.clear();
       for (const y of f.y) {
         const noi = `${f.id}/${y.id}`;
         if (maY.has(y.id)) loi.add(`${noi}: mã ý bị trùng`);
@@ -504,6 +506,8 @@ export function soat() {
         cacCau(y.cau, noi, f.id, ma, y.bai);
         if (y.viet) { phanViet(y.viet, noi + ' viết vở'); if (!y.bai && y.viet.de.some((d) => d.doc === true)) loi.add(`${noi} viết vở: đề ghi "doc": true mà ý này không có bài đọc`); }
       }
+      const khai = Object.entries(c.sach || {}).flatMap(([q, ds]) => ds.map((t) => `${q}-${String(t).padStart(3, '0')}`)).sort().join(), dung = [...trangDung].sort().join();
+      if (khai !== dung) loi.add(`${f.id}: "sach" trong muc-luc.json phải đúng bằng các trang bài đọc dùng tới: ${dung}`);
     }
     const ca = m.chang.map((c) => c.id);
     if (m.thi) baiThi(m, mon, bai); else nhac.push([ca, `mạch ${m.id}: chưa có bài thi cuối mạch`]);

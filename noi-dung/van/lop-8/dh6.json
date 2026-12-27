@@ -1,0 +1,137 @@
+{
+  "id": "dh6", "ten": "Thơ Đường luật, trào phúng", "lop": 8, "sgk": "Ngữ văn 8, tập một, Bài 2, Bài 4", "mo_ta": "Mở bài thơ tám câu như mở bốn ngăn ba lô, rồi nghe tiếng cười có nước mắt.",
+  "y": [
+    {
+      "id": "a",
+      "ten": "Tám câu gói một nỗi lòng",
+      "bai": { "ten": "Thu điếu (Mùa thu câu cá)", "tg": "Nguyễn Khuyến", "tho": true, "doan": [
+        "Ao thu lạnh lẽo nước trong veo,",
+        "Một chiếc thuyền câu bé tẻo teo.",
+        "Sóng biếc theo làn hơi gợn tí,",
+        "Lá vàng trước gió sẽ đưa vèo.",
+        "Tầng mây lơ lửng trời xanh ngắt,",
+        "Ngõ trúc quanh co khách vắng teo.",
+        "Tựa gối, buông cần lâu chẳng được,",
+        "Cá đâu đớp động dưới chân bèo."
+      ], "chu": [["gợn tí","lay động rất nhẹ"],["trúc","cây cùng họ với tre, thân nhỏ"],["tựa gối","ngồi tì vào đầu gối"],["cần","cần câu cá"]] },
+      "giang": [
+        {"xoa":true,"noi":"Cả nhà đi chơi ba ngày. Bố bảo Lan: con chỉ được mang một cái ba lô bé tí thôi. Lan nhìn đống đồ, thở dài.","bang":"Ba ngày đi chơi,\n**một ba lô bé tí**","dang":"chao"},
+        {"noi":"Nếu là Lan, em sẽ làm gì?","dang":"nghi","doan":true,"chon":["Chọn thứ cần nhất, gấp gọn","Cố nhét hết vào"],"dap":["Khôn lắm. Chỗ càng bé thì càng phải chọn kĩ.","Nhét hết thì rách ba lô mất. Lan đành chọn thứ cần nhất, gấp cho thật gọn."]},
+        {"xoa":true,"noi":"Thơ Đường luật cũng là một cái ba lô bé. Cả bài chỉ tám dòng, mỗi dòng bảy tiếng. Nên chữ nào có mặt cũng được chọn rất kĩ.","bang":"**Thơ Đường luật tám câu** (thất ngôn bát cú):\n8 dòng, mỗi dòng 7 tiếng"},
+        {"xoa":true,"noi":"Có loại còn bé hơn, chỉ bốn dòng, gọi là tứ tuyệt. Bài Cảnh khuya của Bác Hồ là loại bốn dòng ấy.","bang":"**Bốn câu** (thất ngôn tứ tuyệt):\n4 dòng, mỗi dòng 7 tiếng"},
+        {"xoa":true,"noi":"Gặp bài tám dòng, em đừng đọc một lèo. Chia làm bốn cặp, mở từng ngăn một. Mình mở thử bài Qua Đèo Ngang nhé.","bang":"**Bốn cặp:** 1-2, 3-4, 5-6, 7-8"},
+        {"xoa":true,"noi":"Ngăn đầu, mở ra cảnh. Ở đâu, lúc nào, có những gì?","bang":"Bước tới Đèo Ngang bóng xế tà,\nCỏ cây chen đá, lá chen hoa.\n(Bà Huyện Thanh Quan)","cho":6,"dang":"nghi"},
+        {"xoa":true,"noi":"Đèo Ngang, lúc chiều xuống, chỉ có cây với đá. Ngăn thứ hai, nhìn thấy người. Nhưng em xem, người nhiều hay ít?","bang":"Lom khom dưới núi, tiều **vài** chú,\nLác đác bên sông, chợ **mấy** nhà.\n(tiều: người kiếm củi)","cho":6,"dang":"nghi"},
+        {"xoa":true,"noi":"Vài chú, mấy nhà, vắng tanh. Mà em có thấy hai dòng ấy như soi gương không? Đó là phép đối.","bang":"lom khom ↔ lác đác\ndưới núi ↔ bên sông\nvài chú ↔ mấy nhà"},
+        {"xoa":true,"noi":"Đối thường nằm ở hai cặp giữa bài. Dòng khó hiểu, em nhìn sang dòng đối của nó, đoán được ngay.","bang":"**Đối:** cặp 3-4 và cặp 5-6.\nHai dòng sóng đôi, chữ này gọi chữ kia"},
+        {"xoa":true,"noi":"Ngăn thứ ba, lát nữa em tự mở. Giờ sang ngăn cuối, mở ra tấm lòng. Trời nước mênh mông, còn lại một mình.","bang":"Dừng chân đứng lại: trời, non, nước,\nMột mảnh tình riêng, ta với ta.","cho":5},
+        {"xoa":true,"noi":"Thơ xưa hay đi như thế: cảnh trước, tình sau. Cảnh vắng, vì lòng người đang buồn, đang nhớ nhà.","bang":"**Cảnh trước, tình sau.**\nCảnh ở ngoài hợp với lòng ở trong","dang":"mung"},
+        {"xoa":true,"noi":"Em thử nhé. Chữ nào đối với chữ bên sông?","bang":"Lom khom **dưới núi**, tiều vài chú,\nLác đác **bên sông**, chợ mấy nhà.","chon":["lom khom","vài chú","dưới núi"],"dung":2,"khen":"Soi gương chuẩn quá! Núi đối với sông, dưới đối với bên.","khen_lai":"Đúng chỗ rồi. Núi với sông, hai nơi soi vào nhau.","sua":["Lom khom tả dáng người, nó đối với lác đác. Em tìm chữ chỉ nơi chốn, giống bên sông ấy.","Vài chú là đếm người, nó đối với mấy nhà. Em tìm chữ chỉ nơi chốn, giống bên sông ấy.",null]},
+        {"xoa":true,"noi":"Chia bốn cặp, tìm cảnh, xem đối, rồi hỏi lòng người. Bài thơ hơn trăm tuổi cũng chịu mở cửa cho em.","bang":"Chia **4 cặp** → tìm **cảnh** → xem **đối** → hỏi **lòng người**","dang":"leo"}
+      ],
+      "ghi_nho": [
+        "**Thất ngôn bát cú:** 8 dòng, mỗi dòng 7 tiếng. **Tứ tuyệt:** 4 dòng. Đọc bài tám dòng thì **chia bốn cặp**.",
+        "**Đối** thường ở cặp 3-4 và 5-6: hai dòng sóng đôi, chữ này gọi chữ kia.",
+        "Thơ xưa hay đi **cảnh trước, tình sau**: cảnh ngoài hợp với lòng người."
+      ],
+      "cau": [
+        {"id":"a1","dang":"chon","muc":1,"de":"Bài thơ có **8 dòng**, mỗi dòng **7 tiếng**. Đó là thể thơ gì?","dung":"Thất ngôn bát cú","nhieu":[{"c":"Lục bát","vi":"Lục bát có dòng 6 tiếng xen dòng 8 tiếng."},{"c":"Thất ngôn tứ tuyệt","vi":"Tứ tuyệt chỉ có 4 dòng."}],"goi_y":["“Thất” là bảy, “bát” là tám, “tứ” là bốn."],"giai":["Thất ngôn: bảy tiếng. Bát cú: tám câu.","Vậy là thất ngôn bát cú."],
+          "khac": [
+            {"de":"Bài thơ có **4 dòng**, mỗi dòng **7 tiếng**. Đó là thể thơ gì?","dung":"Thất ngôn tứ tuyệt","nhieu":[{"c":"Thất ngôn bát cú","vi":"Bát cú phải có 8 dòng."},{"c":"Thơ bốn chữ","vi":"Thơ bốn chữ thì mỗi dòng 4 tiếng, ở đây mỗi dòng 7 tiếng."}],"goi_y":["“Thất” là bảy, “bát” là tám, “tứ” là bốn."],"giai":["Thất ngôn: bảy tiếng. Tứ tuyệt: bốn câu.","Vậy là thất ngôn tứ tuyệt."]}
+          ] },
+        {"id":"a2","dang":"ghep","muc":2,"de":"“Nhớ nước đau lòng con quốc quốc,\nThương nhà mỏi miệng cái gia gia.”\nGhép các chữ **đối** nhau.","cap":[["nhớ nước","thương nhà"],["đau lòng","mỏi miệng"],["con quốc quốc","cái gia gia"]],"goi_y":["Hai dòng xếp chồng lên nhau, nhìn thẳng từ trên xuống."],"giai":["Nhớ nước đối thương nhà, đau lòng đối mỏi miệng.","Con quốc quốc đối cái gia gia, đều gọi theo tiếng chim kêu."],
+          "khac": [
+            {"de":"“Trên trời mây trắng bay chầm chậm,\nDưới đất hoa vàng nở vội vàng.”\nGhép các chữ **đối** nhau.","cap":[["trên trời","dưới đất"],["mây trắng","hoa vàng"],["bay chầm chậm","nở vội vàng"]],"goi_y":["Hai dòng xếp chồng lên nhau, nhìn thẳng từ trên xuống."],"giai":["Trên trời đối dưới đất, mây trắng đối hoa vàng.","Bay chầm chậm đối nở vội vàng."]}
+          ] },
+        {"id":"a3","dang":"chon","muc":1,"de":"Bài thơ tả cảnh **mùa nào**, người trong thơ đang **làm gì**?","dung":"Mùa thu, ngồi câu cá","nhieu":[{"c":"Mùa hè, chèo thuyền đi chơi","vi":"Dòng 1 viết “Ao thu”, còn thuyền là thuyền câu."},{"c":"Mùa thu, đi thăm bạn","vi":"Dòng 6 viết khách vắng, nhà thơ thì đang “buông cần”."}],"goi_y":["Đọc dòng 1 và dòng 7."],"giai":["Dòng 1: “Ao thu”. Dòng 7: “Tựa gối, buông cần”."],"doc":[1,7],
+          "khac": [
+            {"de":"**Tiếng cuối** các dòng 1, 2, 4, 6, 8 vần với nhau. Chúng có đuôi gì?","dung":"eo","nhieu":[{"c":"ât","vi":"Tiếng cuối dòng 5 là “ngắt”, nhưng dòng 5 không nằm trong số ấy."},{"c":"ươc","vi":"Tiếng cuối dòng 7 là “được”, nhưng dòng 7 không nằm trong số ấy."}],"goi_y":["Đọc to tiếng cuối: veo, teo…"],"giai":["veo, teo, vèo, teo, bèo: cùng đuôi “eo”.","Đuôi “eo” nghe bé nhỏ, hợp với cái ao, chiếc thuyền bé."],"doc":[1,2,4,6,8]}
+          ] },
+        {"id":"a4","dang":"ghep","muc":2,"de":"Dòng 3 và dòng 4 **đối** nhau. Em ghép cho đúng.","cap":[["sóng biếc","lá vàng"],["theo làn","trước gió"],["hơi gợn tí","sẽ đưa vèo"]],"goi_y":["Xếp dòng 4 xuống dưới dòng 3, nhìn thẳng từ trên xuống."],"giai":["Sóng biếc đối lá vàng, đều có màu.","Theo làn đối trước gió, hơi gợn tí đối sẽ đưa vèo."],"doc":[3,4],
+          "khac": [
+            {"de":"Dòng 5 và dòng 6 **đối** nhau. Em ghép cho đúng.","cap":[["tầng mây","ngõ trúc"],["lơ lửng","quanh co"],["trời xanh ngắt","khách vắng teo"]],"goi_y":["Xếp dòng 6 xuống dưới dòng 5, nhìn thẳng từ trên xuống."],"giai":["Tầng mây đối ngõ trúc, lơ lửng đối quanh co.","Trời xanh ngắt đối khách vắng teo."],"doc":[5,6]}
+          ] },
+        {"id":"a5","dang":"chon","muc":2,"de":"Cảnh trong bài **yên tĩnh** tới mức nào?","dung":"Tới mức nghe cả tiếng cá đớp dưới bèo","nhieu":[{"c":"Tới mức không có gì chuyển động","vi":"Có chứ: sóng gợn, lá bay, mây trôi, chỉ là rất nhẹ."},{"c":"Tới mức nghe tiếng khách nói cười","vi":"Dòng 6 viết khách vắng teo, có ai đâu mà cười."}],"goi_y":["Đọc dòng 8. Tiếng động ấy to hay nhỏ?"],"giai":["Tiếng cá đớp nhỏ xíu mà vẫn nghe được.","Dùng một tiếng động nhỏ để tả cái lặng im rất lớn."],"doc":[8],
+          "khac": [
+            {"de":"Các chữ **“bé tẻo teo”, “hơi gợn tí”, “vắng teo”** gợi cảnh thế nào?","dung":"Nhỏ bé, nhẹ và vắng lặng","nhieu":[{"c":"Rộng lớn, đông vui","vi":"“Teo” là bé đi, vắng đi, trái hẳn với rộng và đông."},{"c":"Dữ dội, ồn ào","vi":"“Hơi gợn tí” là chỉ lay một chút thôi."}],"goi_y":["Đọc to ba cụm ấy, chú ý chữ “bé”, “tí”, “vắng”."],"giai":["Thuyền bé, sóng khẽ, ngõ không người.","Cảnh nhỏ, nhẹ và vắng."],"doc":[2,3,6]}
+          ] },
+        {"id":"a6","dang":"chon","muc":3,"de":"Câu cá mà cá đớp **“đâu”** đó nhà thơ cũng không rõ. Điều ấy cho thấy gì?","dung":"Lòng ông đang để ở nơi khác","nhieu":[{"c":"Ông câu cá rất giỏi","vi":"Dòng 7 viết “lâu chẳng được”, tức là chưa được con nào."},{"c":"Ao này không có cá","vi":"Có cá chứ, cá vừa “đớp động” đấy thôi."}],"goi_y":["Người mải nghĩ thì có để ý xung quanh không?","Chữ “đâu” là nghe rõ hay nghe lơ mơ?"],"giai":["Ngồi câu mà không để ý cá, nghe tiếng đớp mới giật mình.","Câu cá chỉ là cái cớ để ngồi yên mà nghĩ."],"doc":[7,8],
+          "khac": [
+            {"de":"Cả bài không có chữ **“buồn”** nào. Vì sao đọc xong ta vẫn thấy buồn?","dung":"Vì cảnh lạnh, vắng, người ngồi một mình","nhieu":[{"c":"Vì nhà thơ không câu được con cá nào","vi":"Mất con cá thì chỉ tiếc một lúc. Em nhìn cả cảnh xem."},{"c":"Vì mùa thu trời hay mưa","vi":"Trời trong bài xanh ngắt, không có mưa."}],"goi_y":["Cảnh trước, tình sau. Nhặt các chữ tả cảnh: lạnh lẽo, vắng teo…"],"giai":["Nước lạnh lẽo, ngõ vắng teo, một người tựa gối.","Cảnh nói hộ lòng người, không cần chữ buồn."],"doc":[1,6,7]}
+          ] },
+        {"id":"a7","dang":"tim-loi","muc":3,"khong_kiem":true,"de":"Hà viết ba câu **Tên, Chọn, Thấy** về dòng 6 và thêm một câu kết. Dòng nào **sai với bài thơ**?","dong":["Nhà thơ dùng chữ “quanh co” để tả cái ngõ.","Em chọn “Ngõ trúc quanh co khách vắng teo”.","Ngõ dài hun hút mà không một bóng người.","Vì thế ta thấy nhà thơ đang rất vui."],"sai":3,"sua":"Vì thế ta thấy nhà thơ đang **cô đơn**.","vi":["Đúng: “quanh co” cho ta thấy cái ngõ vòng vèo.","Đúng: chép đúng dòng 6.","Đúng: quanh co, vắng teo là không có ai.",null],"goi_y":["Cảnh trước, tình sau. Cảnh vắng thì lòng người thế nào?"],"giai":["Ngõ vắng, không ai tới, chỉ có một mình ngồi câu.","Cảnh ấy hợp với lòng cô đơn, không phải vui."],"doc":[6],
+          "khac": [
+            {"khong_kiem":true,"de":"Nam viết về hai dòng cuối. Dòng nào **sai với bài thơ**?","dong":["Nhà thơ ngồi bó gối, thả cần câu.","Ông câu được rất nhiều cá.","Bỗng có tiếng cá đớp dưới bèo.","Tiếng động nhỏ làm cảnh càng thêm lặng."],"sai":1,"sua":"Ông ngồi lâu mà **chưa câu được**.","vi":["Đúng: “Tựa gối, buông cần”.",null,"Đúng: “Cá đâu đớp động dưới chân bèo”.","Đúng: phải lặng lắm mới nghe được tiếng ấy."],"goi_y":["Đọc kĩ ba chữ cuối dòng 7."],"giai":["Dòng 7: “lâu chẳng được”.","Tức là ngồi lâu mà chưa được con nào."],"doc":[7,8]}
+          ] }
+      ]
+    },
+    {
+      "id": "b",
+      "ten": "Cười mà đau",
+      "bai": { "ten": "Lễ xướng danh khoa Đinh Dậu", "tg": "Trần Tế Xương", "tho": true, "doan": [
+        "Nhà nước ba năm mở một khoa,",
+        "Trường Nam thi lẫn với trường Hà.",
+        "Lôi thôi sĩ tử vai đeo lọ,",
+        "Ậm oẹ quan trường miệng thét loa.",
+        "Cờ kéo rợp trời, quan sứ đến,",
+        "Váy lê quét đất, mụ đầm ra.",
+        "Nhân tài đất Bắc nào ai đó,",
+        "Ngoảnh cổ mà trông cảnh nước nhà."
+      ], "chu": [["xướng danh","đọc to tên người thi đỗ"],["khoa","kì thi"],["sĩ tử","người đi thi"],["lọ","ống đựng bút lông của người đi thi"],["quan sứ","quan cai trị người Pháp"],["mụ đầm","bà Tây, ở đây là vợ quan Pháp"],["nhân tài","người có tài"]] },
+      "giang": [
+        {"xoa":true,"noi":"Nam ra hiệu đồ chơi, mua một cái cúp vàng choé. Về nhà Nam đặt lên nóc tủ, dán chữ vô địch. Anh trai đứng ngắm, vỗ tay rõ to.","bang":"Anh trai: “Ôi, nhà mình có nhà vô địch cơ đấy!”","dang":"chao"},
+        {"noi":"Theo em, anh khen thật hay trêu?","dang":"nghi","doan":true,"chon":["Khen thật","Trêu đấy"],"dap":["Lời thì đúng là lời khen. Nhưng cái cúp thì mua ở đâu nhỉ?","Tinh lắm. Lời nói một đằng, sự thật một nẻo."]},
+        {"xoa":true,"noi":"Thơ trào phúng cũng cười kiểu ấy. Trào phúng là dùng tiếng cười để chê cái dởm, cái xấu.","bang":"**Thơ trào phúng:** cười để **chê** cái dởm, cái xấu"},
+        {"xoa":true,"noi":"Ngày xưa, Trung thu có ông tiến sĩ làm bằng giấy cho trẻ con chơi. Cụ Nguyễn Khuyến nhìn món đồ chơi ấy mà viết thế này.","bang":"Cũng cờ, cũng biển, cũng cân đai,\nCũng gọi ông nghè có kém ai.\n(Nguyễn Khuyến, Vịnh tiến sĩ giấy)","cho":6},
+        {"xoa":true,"noi":"Ông nghè là ông tiến sĩ. Em đếm xem có mấy chữ cũng. Cái gì mà cứ cũng, cũng, cũng, thì có phải đồ thật không?","bang":"**Cũng** cờ, **cũng** biển, **cũng** cân đai,\n**Cũng** gọi ông nghè…","cho":5,"dang":"nghi"},
+        {"xoa":true,"noi":"Bốn chữ cũng, nghe như khen, mà hoá ra là giống thật thôi, chứ không phải thật. Đấy, chỗ giễu nằm ở đó.","bang":"Nghe thì **khen**: đủ cờ, đủ biển\nHoá ra **chê**: chỉ giống thật thôi","dang":"mung"},
+        {"xoa":true,"noi":"Nhưng cụ cười ai? Cười món đồ chơi thì cười làm gì. Em đọc hai dòng cuối nhé.","bang":"Ghế chéo, lọng xanh ngồi bảnh choẹ,\nNghĩ rằng đồ thật hoá đồ chơi!","cho":6,"dang":"nghi"},
+        {"xoa":true,"noi":"Cụ cười những ông tiến sĩ có danh mà không có tài, không giúp được gì lúc đất nước đang mất. Ngồi oai thế, mà như hình nộm.","bang":"**Cười ai:** kẻ có danh mà không có thực,\nvô dụng lúc nước mất"},
+        {"xoa":true,"noi":"Cụ Nguyễn Khuyến cũng là một ông tiến sĩ. Nên cụ cười người, rồi cười luôn cả mình. Cười mà đau là vì thế.","bang":"Nguyễn Khuyến cũng đỗ tiến sĩ\n→ cười người, **cười cả mình**\n→ cười mà **đau**"},
+        {"xoa":true,"noi":"Thử nhé. Câu trên bảng nghe như khen. Thật ra là gì?","bang":"“Bác ấy họp chăm lắm,\nbuổi nào cũng ngủ ngon từ đầu tới cuối.”","chon":["Khen bác chịu khó","Chê bác họp mà ngủ","Tả bác bị mất ngủ"],"dung":1,"khen":"Nghe ra tiếng cười rồi! Chăm họp để ngủ thì ai mà khen cho được.","khen_lai":"Giờ thì đúng. Lời khen đặt cạnh giấc ngủ, thành ra chê.","sua":["Chịu khó mà ngủ từ đầu tới cuối à? Em xem lời khen có khớp với việc bác làm không nhé.",null,"Bác ngủ ngon thế cơ mà, có mất ngủ đâu. Em xem lời khen có khớp với việc bác làm không nhé."]},
+        {"xoa":true,"noi":"Còn một cách cười nữa. Đặt hai thứ chẳng hợp nhau cạnh nhau. Áo vest thắt cà vạt, chân thì đi dép tổ ong. Trông là bật cười.","bang":"áo vest, cà vạt + dép tổ ong\n→ **không hợp nhau** mà đứng cạnh nhau"},
+        {"xoa":true,"noi":"Đọc thơ trào phúng, em hỏi ba câu. Cười ai? Cười bằng cách nào? Đằng sau tiếng cười là nỗi gì?","bang":"Cười **ai**? → Bằng **cách** nào? → Sau tiếng cười là **nỗi gì**?"},
+        {"xoa":true,"noi":"Bài đọc tới đây cũng cười to lắm. Mà đọc tới hai dòng cuối, tiếng cười tự nhiên tắt. Em để ý nhé.","bang":"Đọc tới **hai dòng cuối**, xem tiếng cười còn không","dang":"leo"}
+      ],
+      "ghi_nho": [
+        "**Thơ trào phúng** dùng tiếng cười để chê cái dởm, cái xấu.",
+        "Hỏi ba câu: **Cười ai? Bằng cách nào? Đằng sau là nỗi gì?**",
+        "Các cách hay gặp: **khen mà là chê**, đặt hai cái **không hợp nhau** cạnh nhau, **đảo chữ** lên đầu dòng cho nổi bật."
+      ],
+      "cau": [
+        {"id":"b1","dang":"chon","muc":1,"de":"Câu nào **nghe như khen mà là chê**?","dung":"Bạn chăm quá, chép bài không sót lỗi nào của tớ","nhieu":[{"c":"Bạn chăm quá, sáng nào cũng tưới cây","vi":"Đây là khen thật, việc bạn làm tốt đấy chứ."},{"c":"Bạn nên chăm học hơn một chút","vi":"Đây là góp ý thẳng, không giả vờ khen."}],"goi_y":["Tìm lời khen không khớp với việc làm."],"giai":["Chép bài của người khác, chép cả lỗi sai.","Khen “chăm” ở đây là giễu."],
+          "khac": [
+            {"dung":"Anh ấy hào phóng lắm, toàn tặng lời khuyên","nhieu":[{"c":"Anh ấy hào phóng lắm, hay giúp người nghèo","vi":"Đây là khen thật."},{"c":"Anh ấy hơi keo kiệt","vi":"Đây là chê thẳng, không giả vờ khen."}],"goi_y":["Tìm lời khen không khớp với việc làm."],"giai":["Hào phóng là cho đi thứ mình có. Tặng lời khuyên thì chẳng mất gì.","Khen “hào phóng” ở đây là giễu."]}
+          ] },
+        {"id":"b2","dang":"ghep","muc":2,"de":"Mỗi câu gây cười bằng **cách** nào?","cap":[["Khoẻ đến nỗi vác ngược cả con voi","nói quá"],["Giỏi ghê, thi mười điểm được hai","khen mà là chê"],["Lạch bạch ông béo chạy theo xe","đảo chữ lên đầu"]],"goi_y":["Chuyện không thể có, lời khen không khớp, hay chữ tả bị đưa lên trước?"],"giai":["Vác voi là nói quá, được hai điểm mà khen là chê.","“Lạch bạch” đưa lên đầu dòng là đảo chữ."],
+          "khac": [
+            {"cap":[["Ngáy to tới mức nhà bên tưởng sấm","nói quá"],["Nhanh thật, hẹn bảy giờ thì chín giờ tới","khen mà là chê"],["Loạng choạng chú gà say đứng dậy","đảo chữ lên đầu"]],"goi_y":["Chuyện không thể có, lời khen không khớp, hay chữ tả bị đưa lên trước?"],"giai":["Ngáy như sấm là nói quá, muộn hai tiếng mà khen nhanh là chê.","“Loạng choạng” đưa lên đầu dòng là đảo chữ."]}
+          ] },
+        {"id":"b3","dang":"chon","muc":1,"de":"Bài thơ kể về **việc gì**?","dung":"Lễ gọi tên người thi đỗ","nhieu":[{"c":"Lễ cưới của nhà quan","vi":"Xem nghĩa của “xướng danh” ở dưới bài."},{"c":"Lễ hội đón năm mới","vi":"Dòng 1 nói tới khoa thi."}],"goi_y":["Đọc tên bài và dòng 1."],"giai":["“Xướng danh” là đọc to tên người thi đỗ.","Dòng 1: “ba năm mở một khoa”."],"doc":[1],
+          "khac": [
+            {"de":"Có **hai người nước ngoài** trong bài. Họ là ai?","dung":"Quan sứ và mụ đầm","nhieu":[{"c":"Sĩ tử và quan trường","vi":"Sĩ tử là người đi thi, quan trường là quan coi thi, đều là người nước mình."},{"c":"Nhân tài và quan sứ","vi":"Nhân tài ở đây là người tài “đất Bắc”."}],"goi_y":["Đọc dòng 5, dòng 6 và phần nghĩa của chữ."],"giai":["Quan sứ là quan người Pháp, mụ đầm là vợ quan.","Thi cử của ta mà họ ngồi trên."],"doc":[5,6]}
+          ] },
+        {"id":"b4","dang":"chon","muc":2,"de":"Dòng 3 đưa chữ **“Lôi thôi”** lên đầu. Ta thấy sĩ tử thế nào?","dung":"Nhếch nhác, không ra dáng người học","nhieu":[{"c":"Gọn gàng, oai phong","vi":"“Lôi thôi” ngược hẳn với gọn gàng."},{"c":"Vui vẻ, háo hức","vi":"“Lôi thôi” tả vẻ ngoài luộm thuộm."}],"goi_y":["Chữ đứng đầu dòng là chữ đập vào mắt trước tiên."],"giai":["Chưa thấy người đã thấy luộm thuộm.","Đảo chữ lên trước làm hình ảnh ấy nổi bật và buồn cười."],"doc":[3],
+          "khac": [
+            {"de":"Dòng 4 đưa chữ **“Ậm oẹ”** lên đầu. Ta thấy quan trường thế nào?","dung":"Ra oai mà nói chẳng rõ lời","nhieu":[{"c":"Giọng ấm, đọc rất rõ","vi":"“Ậm oẹ” là tiếng nghe không ra câu."},{"c":"Hiền lành, nói khẽ","vi":"Dòng 4 viết “miệng thét loa” cơ mà."}],"goi_y":["Đọc to “ậm oẹ” xem nghe ra chữ gì không."],"giai":["Thét loa thì to, mà “ậm oẹ” chẳng ra lời.","Quan chỉ được cái làm oai."],"doc":[4]}
+          ] },
+        {"id":"b5","dang":"ghep","muc":2,"de":"Dòng 5 và dòng 6 **đối** nhau. Em ghép cho đúng.","cap":[["cờ","váy"],["kéo rợp trời","lê quét đất"],["quan sứ đến","mụ đầm ra"]],"goi_y":["Xếp dòng 6 xuống dưới dòng 5, nhìn thẳng từ trên xuống."],"giai":["Cờ đối với váy, trời đối với đất.","Quan sứ đối với mụ đầm."],"doc":[5,6],
+          "khac": [
+            {"de":"Mỗi người trong bài hiện ra **thế nào**?","cap":[["sĩ tử","lôi thôi, vai đeo lọ"],["quan trường","ậm oẹ, thét loa"],["quan sứ","cờ đón rợp trời"],["mụ đầm","váy quét đất"]],"goi_y":["Đọc từ dòng 3 tới dòng 6."],"giai":["Người thi nhếch nhác, quan coi thi ậm oẹ.","Quan Tây với vợ thì được đón rình rang."],"doc":[3,4,5,6]}
+          ] },
+        {"id":"b8","dang":"tim-loi","muc":2,"khong_kiem":true,"de":"Hà viết ba câu **Tên, Chọn, Thấy** về dòng 4 và thêm một câu kết. Dòng nào **sai với bài thơ**?","dong":["Nhà thơ đảo chữ “Ậm oẹ” lên đầu dòng.","Em chọn “Ậm oẹ quan trường miệng thét loa”.","Quan coi thi nói năng rõ ràng, dõng dạc.","Trường thi vì thế trông thật lố bịch."],"sai":2,"sua":"Quan coi thi **thét to mà chẳng ra lời**.","vi":["Đúng: bình thường phải nói “quan trường ậm oẹ”.","Đúng: chép đúng dòng 4.",null,"Đúng: chỗ thi cử mà quan thì ậm oẹ, thí sinh thì lôi thôi."],"goi_y":["“Ậm oẹ” là tiếng nghe rõ hay không rõ?"],"giai":["“Ậm oẹ” là tiếng ú ớ trong họng, nghe không ra câu.","Nên không thể gọi là rõ ràng, dõng dạc."],"doc":[3,4],
+          "khac": [
+            {"khong_kiem":true,"de":"Nam viết ba câu **Tên, Chọn, Thấy** về dòng 3 và thêm một câu kết. Dòng nào **sai với bài thơ**?","dong":["Nhà thơ khen sĩ tử ăn mặc chỉnh tề.","Em chọn “Lôi thôi sĩ tử vai đeo lọ”.","Người đi thi trông nhếch nhác, luộm thuộm.","Cảnh ấy làm ta cười mà thấy buồn."],"sai":0,"sua":"Nhà thơ **đảo chữ “Lôi thôi” lên đầu dòng để giễu**.","vi":[null,"Đúng: chép đúng dòng 3.","Đúng: “lôi thôi” là luộm thuộm.","Đúng: người học của nước mình mà ra nông nỗi ấy."],"goi_y":["“Lôi thôi” là khen hay chê?"],"giai":["“Lôi thôi” ngược hẳn với chỉnh tề.","Đưa lên đầu dòng để ai cũng thấy ngay."],"doc":[3]}
+          ] },
+        {"id":"b6","dang":"chon","muc":3,"de":"Nhà thơ cho **“cờ”** đối với **“váy”**. Vì sao chỗ này vừa cười vừa cay?","dung":"Cờ trang nghiêm bị đặt ngang cái váy","nhieu":[{"c":"Vì cờ và váy cùng màu đẹp","vi":"Bài không nói màu của cờ hay của váy."},{"c":"Vì nhà thơ thích váy của bà đầm","vi":"Gọi là “mụ” thì đâu phải thích."}],"goi_y":["Cờ vốn là thứ thế nào? Váy lê đất thì sao?"],"giai":["Cờ đón quan mà đem đối với váy bà đầm thì hết cả oai.","Cười thế là cười thẳng vào bọn cai trị."],"doc":[5,6],
+          "khac": [
+            {"de":"Ở lễ của người học **nước ta**, ai lại oai nhất? Vì sao điều ấy **đau**?","dung":"Quan Tây, vì nước ta đang mất","nhieu":[{"c":"Sĩ tử, vì họ học rất giỏi","vi":"Sĩ tử trong bài lôi thôi, có ai để ý đâu."},{"c":"Quan trường, vì thét rất to","vi":"Thét to mà ậm oẹ. Cờ rợp trời là để đón người khác cơ."}],"goi_y":["Cờ kéo rợp trời để đón ai?"],"giai":["Lễ của mình mà cờ thì đón quan Pháp.","Nước mất chủ quyền nên ngày vui cũng thành nhục."],"doc":[3,4,5,6]}
+          ] },
+        {"id":"b7","dang":"chon","muc":3,"de":"Tới **hai dòng cuối**, giọng thơ đổi thế nào?","dung":"Từ giễu cợt sang đau xót","nhieu":[{"c":"Từ buồn bã sang vui vẻ","vi":"Hai dòng cuối gọi người ta nhìn “cảnh nước nhà”, có vui đâu."},{"c":"Vẫn cười đùa như trước","vi":"Hai dòng này không còn gì để cười nữa rồi."}],"goi_y":["Nhà thơ gọi ai? Bảo họ nhìn cái gì?"],"giai":["Gọi người tài đất Bắc, bảo ngoảnh lại nhìn nước mất.","Tiếng cười tắt, còn lại nỗi đau."],"doc":[7,8],
+          "khac": [
+            {"de":"**“Ngoảnh cổ mà trông cảnh nước nhà”** là lời nhắn gì cho người có tài?","dung":"Đừng ham đỗ đạt mà quên nước đang mất","nhieu":[{"c":"Hãy quay lại xem lễ cho vui","vi":"Cảnh nước nhà lúc này là cảnh mất nước, vui gì."},{"c":"Hãy cố thi đỗ để được đón rước","vi":"Bài thơ đang giễu chính cảnh thi cử, đón rước này."}],"goi_y":["Lúc này “cảnh nước nhà” ra sao? Dòng 5, 6 đã cho thấy rồi đấy."],"giai":["Nước nằm trong tay quan sứ, người tài thì mải thi cử.","Nhà thơ gọi họ tỉnh ra."],"doc":[7,8]}
+          ] }
+      ]
+    }
+  ]
+}

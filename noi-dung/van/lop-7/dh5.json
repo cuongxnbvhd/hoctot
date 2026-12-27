@@ -1,0 +1,123 @@
+{
+  "id": "dh5", "ten": "Kí và tản văn", "lop": 7, "sgk": "Ngữ văn 6, tập một, Bài 5; Ngữ văn 7, tập một, Bài 5", "mo_ta": "Theo chân người viết đi một chuyến, rồi chậm lại ngắm một điều nhỏ.",
+  "y": [
+    {
+      "id": "a",
+      "ten": "Đi đâu, thấy gì, nghĩ gì",
+      "bai": { "ten": "Buổi sáng ở chợ nổi", "nguon": "Bài kí viết riêng cho app", "doan": [
+        "Năm giờ sáng, chú lái đò gọi cửa. Tôi dụi mắt, ôm áo khoác chạy theo bố xuống bến Ninh Kiều. Sông Cần Thơ còn tối, gió thổi lạnh cả hai tai.",
+        "Đi chừng nửa tiếng thì trời hửng. Chợ nổi Cái Răng hiện ra, ghe to ghe nhỏ đậu san sát. Không có biển hiệu nào cả. Mỗi ghe dựng một cây sào, bán gì thì treo nấy lên ngọn: quả dứa, củ khoai, chùm hành. Chú lái đò bảo đó là cây bẹo.",
+        "Một chiếc xuồng nhỏ cặp sát thuyền tôi. Cô bán hàng một tay giữ mái chèo, một tay chan nước dùng vào tô hủ tiếu, không sánh ra một giọt. Tôi bưng tô, hơi nóng phả lên mặt, mùi hành phi thơm lừng. Sóng đưa, cả tôi lẫn cái tô cùng lắc lư.",
+        "Phía sau cô, một em bé ngồi học bài ngay trên sàn xuồng. Em tì vở lên thùng nước, nắn nót tô chữ “mẹ”. Xuồng chòng chành, nét chữ cong đi, em lại tẩy, lại tô.",
+        "Trên đường về, nắng đã lên. Tôi nghĩ mãi tới cái bàn học ở nhà, cái bàn không bao giờ biết chòng chành. Thế mà tối nào tôi cũng kêu chữ xấu là tại cái bàn."
+      ], "chu": [["ghe","thuyền, tiếng gọi ở miền Nam"],["cây bẹo","cây sào treo hàng mẫu để khách nhìn từ xa"],["sánh","tràn ra ngoài vì bị lắc"],["chòng chành","nghiêng bên này, ngả bên kia"]] },
+      "giang": [
+        {"xoa":true,"noi":"Hà đi biển về, khoe tấm bưu thiếp có bãi cát trắng tinh. Nam ngắm nghía một lúc rồi hỏi: cái này hiệu sách nào chẳng bán, cậu đi thật không đấy?","bang":"Nam: “Hiệu sách nào chẳng bán.\nCậu có **đi thật** không đấy?”","dang":"chao"},
+        {"noi":"Theo em, Hà nên kể gì để Nam tin?","dang":"nghi","doan":true,"chon":["Kể chuyện chính mình gặp","Kể biển xanh, cát trắng"],"dap":["Ừ, chuyện chính mình gặp thì không bưu thiếp nào có.","Biển nào chẳng xanh, cát nào chẳng trắng. Phải kể cái mà chỉ người đi rồi mới biết cơ."]},
+        {"xoa":true,"noi":"Hà bèn kể: tớ giẫm phải con sứa, chân đỏ rát, bà bán bánh canh chạy ra đắp cho nắm lá. Nam tin liền.","bang":"Hà: “Tớ giẫm phải con sứa.\nBà bán bánh canh đắp cho nắm lá.”"},
+        {"xoa":true,"noi":"Văn cũng có kiểu kể như thế, gọi là kí. Người viết đi thật, gặp thật, rồi ghi lại.","bang":"**Kí:** ghi lại việc thật, người thật.\nNgười viết có mặt ở đó, thường xưng **tôi**"},
+        {"xoa":true,"noi":"Đọc bài kí, em đi theo người viết, vừa đi vừa hỏi ba câu.","bang":"**Đi đâu?**\n**Thấy gì?**\n**Nghĩ gì?**"},
+        {"xoa":true,"noi":"Thử nhé. Câu nào người viết đang thấy, câu nào người viết đang nghĩ?","bang":"Bà cụ ngồi vá lưới, tay gầy mà thoăn thoắt.\nTôi bỗng nhớ những con cá trên mâm cơm nhà mình.","cho":7,"dang":"nghi"},
+        {"xoa":true,"noi":"Câu đầu là thấy, vì mắt nhìn được. Câu sau là nghĩ, vì nó ở trong lòng, đứng cạnh chẳng ai biết.","bang":"**Thấy:** tay gầy mà thoăn thoắt\n**Nghĩ:** nhớ những con cá trên mâm cơm","dang":"mung"},
+        {"xoa":true,"noi":"Chỗ thấy thì có mắt, tai, mũi, tay. Chỗ nghĩ thì hay có mấy chữ này, em gặp là khoanh lại ngay.","bang":"**Dấu hiệu chỗ nghĩ:**\ntôi bỗng nhớ, tôi chợt hiểu, tôi nghĩ mãi, tôi ước gì…"},
+        {"xoa":true,"noi":"Vì sao phải tìm chỗ nghĩ? Vì cùng một bà cụ, có người đi qua là quên, có người thương. Chỗ nghĩ cho em biết người viết là ai.","bang":"Cùng một cảnh, mỗi người **nghĩ** một khác.\nChỗ nghĩ = **tấm lòng** người viết"},
+        {"xoa":true,"noi":"Em thử xem. Câu nào là chỗ nghĩ?","bang":"Bài kí đi thăm bản trên núi:","chon":["Sương trắng phủ kín con đường","Tôi chợt hiểu vì sao bà nhớ bản","Tiếng gà gáy vang bên kia suối"],"dung":1,"khen":"Tìm đúng tấm lòng người viết rồi! Chữ chợt hiểu làm lộ ra ngay.","khen_lai":"Sửa thế là đúng. Chợt hiểu là việc ở trong lòng.","sua":["Sương thì mắt ai cũng nhìn thấy. Em tìm câu nói chuyện ở trong lòng nhé.",null,"Tiếng gà thì tai ai cũng nghe được. Em tìm câu nói chuyện ở trong lòng nhé."]},
+        {"xoa":true,"noi":"Còn một điều nữa. Bài kí thường kể theo đường đi, hoặc theo giờ. Em gạch chân chỗ chuyển là không bao giờ lạc.","bang":"**Theo giờ:** sáng sớm → trưa → chiều về\n**Theo đường:** xuống bến → ra chợ → quay về"},
+        {"xoa":true,"noi":"Đi đâu, thấy gì, nghĩ gì. Đọc xong mà kể lại được ba điều ấy, em coi như vừa đi một chuyến, chẳng tốn đồng nào.","bang":"Đi đâu? → Thấy gì? → **Nghĩ gì**?","dang":"leo"}
+      ],
+      "ghi_nho": [
+        "**Kí** ghi lại việc thật, người viết có mặt ở đó. Đọc kí, hỏi: **Đi đâu? Thấy gì? Nghĩ gì?**",
+        "**Chỗ thấy** thì mắt, tai, mũi, tay nhận ra được. **Chỗ nghĩ** hay có chữ: tôi bỗng nhớ, tôi chợt hiểu, tôi nghĩ mãi…",
+        "Chỗ nghĩ cho em biết **tấm lòng người viết**."
+      ],
+      "cau": [
+        {"id":"a1","dang":"chon","muc":1,"de":"Câu nào là lời của người **có mặt thật** ở đó?","dung":"Tôi trượt chân, dép trôi theo dòng suối","nhieu":[{"c":"Suối là dòng nước nhỏ chảy từ núi","vi":"Câu này sách nào cũng có, không cần đi vẫn viết được."},{"c":"Nước ta có rất nhiều con suối đẹp","vi":"Câu này nói chung chung, không phải chuyện mình gặp."}],"goi_y":["Câu nào kể chuyện chính người viết gặp?"],"giai":["Dép trôi là chuyện chỉ người ở đó mới biết.","Có “tôi”, có việc cụ thể: đúng giọng của kí."],
+          "khac": [
+            {"dung":"Bác lái xe dúi cho tôi củ khoai còn nóng","nhieu":[{"c":"Khoai lang là món ăn dân dã","vi":"Câu này sách nào cũng có, không cần đi vẫn viết được."},{"c":"Người miền núi thường rất tốt bụng","vi":"Câu này nói chung chung, không phải chuyện mình gặp."}],"goi_y":["Câu nào kể chuyện chính người viết gặp?"],"giai":["Củ khoai còn nóng trong tay là chuyện chỉ người ở đó mới biết.","Có “tôi”, có việc cụ thể: đúng giọng của kí."]}
+          ] },
+        {"id":"a2","dang":"ghep","muc":2,"de":"Mỗi câu trong bài kí đang làm **việc gì**?","cap":[["Bảy giờ, tôi tới chân núi","cho biết đi đâu"],["Sương trắng phủ kín lối mòn","ghi điều mắt thấy"],["Tiếng suối reo đâu đó dưới khe","ghi điều tai nghe"],["Tôi chợt thấy mình thật nhỏ bé","ghi điều nghĩ"]],"goi_y":["Hỏi: câu này dùng chân, mắt, tai hay dùng lòng?"],"giai":["Tới chân núi là đi, sương là mắt thấy, tiếng suối là tai nghe.","“Tôi chợt thấy mình” là chuyện trong lòng."],
+          "khac": [
+            {"cap":[["Trưa, thuyền ghé vào đảo","cho biết đi đâu"],["Cát mịn lọt qua kẽ ngón chân","ghi điều da chạm"],["Mùi cá nướng bay khắp bến","ghi điều mũi ngửi"],["Tôi ước mẹ cũng ở đây","ghi điều nghĩ"]],"goi_y":["Hỏi: câu này dùng chân đi, da, mũi hay dùng lòng?"],"giai":["Ghé vào đảo là đi, cát mịn là da chạm, mùi cá là mũi ngửi.","“Tôi ước” là chuyện trong lòng."]}
+          ] },
+        {"id":"a3","dang":"chon","muc":1,"de":"Người viết đi **đâu**?","dung":"Chợ nổi Cái Răng","nhieu":[{"c":"Một ngôi chợ trên núi","vi":"Chợ này họp trên sông, toàn ghe với xuồng."},{"c":"Quán hủ tiếu trên bờ","vi":"Tô hủ tiếu được bán từ một chiếc xuồng."}],"goi_y":["Đọc câu thứ hai của đoạn 2."],"giai":["Đoạn 2: “Chợ nổi Cái Răng hiện ra, ghe to ghe nhỏ đậu san sát”."],"doc":[2],
+          "khac": [
+            {"de":"Em bé trên xuồng đang **làm gì**?","dung":"Tô chữ “mẹ” vào vở","nhieu":[{"c":"Giúp mẹ chan nước dùng","vi":"Chan nước dùng là việc của cô bán hàng."},{"c":"Chèo xuồng ra giữa sông","vi":"Em ngồi trên sàn xuồng, tì vở lên thùng nước."}],"goi_y":["Đọc đoạn 4."],"giai":["Đoạn 4: “Em tì vở lên thùng nước, nắn nót tô chữ “mẹ””."],"doc":[4]}
+          ] },
+        {"id":"a4","dang":"sap-xep","muc":2,"de":"Người viết đi và gặp gì? Xếp theo **đúng thứ tự** trong bài.","buoc":["Chạy theo bố xuống bến","Thấy các ghe dựng cây sào","Ăn tô hủ tiếu trên thuyền","Nhìn em bé ngồi tô chữ"],"goi_y":["Bài kể theo giờ: còn tối, trời hửng, rồi nắng lên."],"giai":["Đoạn 1 xuống bến, đoạn 2 tới chợ.","Đoạn 3 ăn hủ tiếu, đoạn 4 gặp em bé."],"doc":[1,2,3,4],
+          "khac": [
+            {"de":"Trời sáng dần thế nào? Xếp theo **đúng thứ tự** trong bài.","buoc":["Chú lái đò gọi cửa","Sông còn tối, gió lạnh","Trời hửng, chợ hiện ra","Nắng lên, thuyền quay về"],"goi_y":["Tìm chữ nói về trời ở đoạn 1, 2 và 5."],"giai":["Đoạn 1: năm giờ, sông còn tối. Đoạn 2: trời hửng.","Đoạn 5: trên đường về, nắng đã lên."],"doc":[1,2,5]}
+          ] },
+        {"id":"a5","dang":"chon","muc":2,"de":"**Cây bẹo** dùng để làm gì?","dung":"Cho khách ở xa biết ghe bán gì","nhieu":[{"c":"Để buộc ghe cho khỏi trôi","vi":"Bài viết là “bán gì thì treo nấy lên ngọn”."},{"c":"Để đẩy ghe đi cho nhanh","vi":"Cây sào này dựng lên và treo hàng, không dùng để đẩy."}],"goi_y":["Chợ này “không có biển hiệu nào cả”. Vậy lấy gì thay biển?"],"giai":["Bán gì thì treo thứ ấy lên ngọn sào.","Khách ngồi thuyền nhìn từ xa là biết."],"doc":[2],
+          "khac": [
+            {"de":"Chi tiết nào cho thấy cô bán hàng **rất khéo tay**?","dung":"Chan nước dùng, không sánh ra một giọt","nhieu":[{"c":"Xuồng cặp sát thuyền khách","vi":"Cặp sát thì mới bán được hàng, chưa nói tới khéo tay."},{"c":"Mùi hành phi thơm lừng","vi":"Cái này cho thấy món ăn ngon."}],"goi_y":["Xuồng thì chòng chành. Việc gì khó làm nhất lúc ấy?"],"giai":["Một tay chèo, một tay chan, xuồng lắc mà không sánh giọt nào.","Phải làm quen tay lắm mới được thế."],"doc":[3]}
+          ] },
+        {"id":"a6","dang":"chon","muc":3,"de":"Câu cuối: **“Thế mà tối nào tôi cũng kêu chữ xấu là tại cái bàn.”** Người viết đang thấy thế nào?","dung":"Ngượng vì mình hay đổ lỗi","nhieu":[{"c":"Bực vì cái bàn ở nhà xấu","vi":"Người viết vừa nhận ra cái bàn ở nhà đứng yên, tốt lắm rồi."},{"c":"Vui vì sắp được mua bàn mới","vi":"Bài không nhắc gì tới bàn mới."}],"goi_y":["So chỗ học của em bé với chỗ học của người viết.","Ai khó hơn, ai kêu nhiều hơn?"],"giai":["Em bé học trên xuồng chòng chành mà không kêu.","Người viết có bàn vững mà lại kêu, nên thấy ngượng."],"doc":[4,5],
+          "khac": [
+            {"de":"Người viết nhắc **“cái bàn không bao giờ biết chòng chành”** để làm gì?","dung":"Để thấy mình học sướng hơn em bé nhiều","nhieu":[{"c":"Để khoe nhà có bàn đẹp","vi":"Giọng câu này không khoe. Đọc thêm câu sau xem người viết tự trách ai."},{"c":"Để tả cái bàn cho kĩ","vi":"Tả bàn thì phải có màu, có gỗ. Ở đây chỉ nói nó đứng yên."}],"goi_y":["Ở đoạn 4, cái gì chòng chành?"],"giai":["Vở của em bé tì lên thùng nước, xuồng thì lắc.","Bàn đứng yên là điều may mắn mà trước nay người viết không để ý."],"doc":[4,5]}
+          ] },
+        {"id":"a7","dang":"chon","muc":3,"de":"Bài có nhiều cảnh. Cảnh nào người viết **nhớ lâu nhất**?","dung":"Em bé tì vở tô chữ trên xuồng","nhieu":[{"c":"Các ghe treo quả dứa, củ khoai","vi":"Cảnh ấy lạ mắt, nhưng trên đường về người viết không nhắc lại."},{"c":"Tô hủ tiếu nóng thơm lừng","vi":"Tô hủ tiếu ngon, nhưng trên đường về người viết không nhắc lại."}],"goi_y":["Trên đường về, người viết “nghĩ mãi” tới cái gì? Nó giống cảnh nào?"],"giai":["Đoạn 5 nghĩ về bàn học, tức là đang nghĩ tới chỗ học của em bé.","Cảnh nào làm mình nghĩ mãi thì đó là cảnh nhớ nhất."],"doc":[5],
+          "khac": [
+            {"de":"Muốn nói **người viết biết tự nhìn lại mình**, em chọn bằng chứng nào?","dung":"“Thế mà tối nào tôi cũng kêu chữ xấu”","nhieu":[{"c":"“Tôi dụi mắt, ôm áo khoác chạy theo bố”","vi":"Câu này chỉ kể việc dậy sớm."},{"c":"“Sóng đưa, cả tôi lẫn cái tô cùng lắc lư”","vi":"Câu này tả cảnh ngồi ăn trên thuyền."}],"goi_y":["Tìm chỗ nghĩ, không tìm chỗ thấy."],"giai":["Nhìn lại mình là việc ở trong lòng.","Câu ấy là lời tự trách, nằm ở đoạn 5."],"doc":[5]}
+          ] }
+      ]
+    },
+    {
+      "id": "b",
+      "ten": "Đọc tản văn: ngắm cái gì, quý ở đâu",
+      "bai": { "ten": "Một thứ quà của lúa non: Cốm (trích)", "tg": "Thạch Lam", "nguon": "Hà Nội băm sáu phố phường", "doan": [
+        "Cơn gió mùa hạ lướt qua vừng sen trên hồ, nhuần thấm cái hương thơm của lá, như báo trước mùa về của một thức quà thanh nhã và tinh khiết. […]",
+        "Trong cái vỏ xanh kia, có một giọt sữa trắng thơm, phảng phất hương vị ngàn hoa cỏ. Dưới ánh nắng, giọt sữa dần dần đông lại, bông lúa ngày càng cong xuống, nặng vì cái chất quý trong sạch của Trời. […]",
+        "Cốm không phải là thức quà của người vội; ăn cốm phải ăn từng chút ít, thong thả và ngẫm nghĩ. Lúc bấy giờ ta mới thấy thu lại cả trong hương vị ấy, cái mùi thơm phức của lúa mới, của hoa cỏ dại ven bờ: trong màu xanh của cốm, cái tươi mát của lá non, và trong chất ngọt của cốm, cái dịu dàng thanh đạm của loài thảo mộc. […]",
+        "Hỡi các bà mua hàng! Chớ có thọc tay mân mê thức quà thần tiên ấy, hãy nhẹ nhàng mà nâng đỡ, chút chiu mà vuốt ve… Phải nên kính trọng cái lộc của Trời, cái khéo léo của người, và sự cố sức tiềm tàng và nhẫn nại của thần lúa."
+      ], "chu": [["vừng sen","đám lá sen tròn trên hồ"],["thanh nhã","đẹp nhẹ nhàng, không loè loẹt"],["thảo mộc","cây cỏ"],["chút chiu","nâng niu từng tí"],["tiềm tàng","có sẵn bên trong mà chưa lộ ra"]] },
+      "giang": [
+        {"xoa":true,"noi":"Ông nội pha trà mất mười lăm phút. Tráng ấm, thả trà, đợi, rót. Rồi ông nhấp đúng một ngụm bé xíu, nhắm mắt lại.","bang":"Mười lăm phút pha trà,\n**một ngụm** bé xíu","dang":"chao"},
+        {"noi":"Sao ông không mua chai trà đóng sẵn, tu một hơi cho nhanh nhỉ?","dang":"nghi","doan":true,"chon":["Vì ông thích chậm rãi","Vì ông tiết kiệm"],"dap":["Phải rồi. Với ông, cái chậm mới là cái ngon.","Tiết kiệm cũng tốt. Nhưng nhìn ông nhắm mắt kìa, ông đang thưởng thức đấy chứ."]},
+        {"xoa":true,"noi":"Có một kiểu văn cũng nhâm nhi như thế, gọi là tản văn. Chẳng có chuyện gì li kì. Chỉ ngắm một điều nhỏ, rồi nói lòng mình.","bang":"**Tản văn:** ngắm một điều nhỏ trong đời,\nrồi nói **lòng mình** về nó"},
+        {"xoa":true,"noi":"Đọc tản văn mà cứ hỏi rồi sao nữa thì chán ngay. Em đổi câu hỏi đi.","bang":"~~Rồi sao nữa?~~\n**Ngắm cái gì?**\n**Quý nó ở chỗ nào?**"},
+        {"xoa":true,"noi":"Thử với đoạn này nhé. Người viết ngắm cái gì, quý nó ở chỗ nào?","bang":"Cái quạt nan của bà sờn hết mép. Quạt điện mát hơn nhiều. Nhưng quạt điện đâu biết dừng lại, khi tôi đã ngủ say.","cho":8,"dang":"nghi"},
+        {"xoa":true,"noi":"Ngắm cái quạt nan cũ. Quý vì sau cái quạt có bà, ngồi thức, đợi cháu ngủ mới thôi quạt.","bang":"**Ngắm:** cái quạt nan\n**Quý ở chỗ:** có bà ngồi thức quạt cho cháu","dang":"mung"},
+        {"xoa":true,"noi":"Tấm lòng ấy thường không nói thẳng ra. Nó nằm trong mấy chữ được chọn rất kĩ. Em nhìn hai câu này xem.","bang":"Bà **bỏ** xôi vào lá.\nBà **ủ** xôi vào lá.","cho":5,"dang":"nghi"},
+        {"xoa":true,"noi":"Bỏ thì ai chẳng bỏ. Còn ủ thì ấm, thì giữ gìn. Gặp chữ như thế, em khoanh lại, đó là chỗ người viết để lòng mình.","bang":"**Chữ nâng niu:** ủ, gói ghém, khẽ khàng, từng chút một"},
+        {"xoa":true,"noi":"Tản văn xưa hay có câu dài. Đừng sợ. Cứ gặp dấu phẩy thì dừng, đọc từng khúc một, rồi nối lại.","bang":"Dưới ánh nắng, **/** giọt sữa dần dần đông lại, **/** bông lúa ngày càng cong xuống\n(Thạch Lam)"},
+        {"xoa":true,"noi":"Thử một câu nhé. Chữ nào cho thấy người viết nâng niu hạt gạo?","bang":"Mẹ nhặt từng hạt gạo rơi, khẽ thổi bụi, rồi thả lại vào thúng.","chon":["khẽ thổi","vào thúng","rồi"],"dung":0,"khen":"Khoanh trúng chữ rồi! Khẽ thổi, như sợ hạt gạo đau.","khen_lai":"Chính chữ ấy đấy. Phải quý lắm mới thổi khẽ như thế.","sua":[null,"Vào thúng chỉ cho biết gạo để ở đâu. Em tìm chữ tả bàn tay mẹ nhẹ nhàng thế nào nhé.","Rồi chỉ để nối hai việc thôi. Em tìm chữ tả bàn tay mẹ nhẹ nhàng thế nào nhé."]},
+        {"xoa":true,"noi":"Bài đọc hôm nay viết về cốm, đã hơn tám mươi năm rồi. Em đọc chậm thôi, như ông nhấp trà ấy.","bang":"Ngắm cái gì? → **Quý** ở chỗ nào? → **Chữ nào** cho biết?","dang":"leo"}
+      ],
+      "ghi_nho": [
+        "**Tản văn** ngắm một điều nhỏ rồi nói lòng mình. Đọc tản văn, hỏi: **Ngắm cái gì? Quý nó ở chỗ nào?**",
+        "Tình cảm nằm ở **những chữ nâng niu** mà người viết chọn: ủ, khẽ, từng chút…",
+        "Câu dài thì dừng ở dấu phẩy, đọc **từng khúc** một."
+      ],
+      "cau": [
+        {"id":"b1","dang":"ghep","muc":1,"de":"Chữ nào **nâng niu** hơn? Em ghép chữ thường với chữ nâng niu cùng nghĩa.","cap":[["bọc","ủ"],["cầm","nâng"],["ăn","nhâm nhi"],["nhìn","ngắm"]],"goi_y":["Hai chữ cùng chỉ một việc, một chữ thì làm nhẹ nhàng hơn."],"giai":["Bọc nhẹ cho ấm là ủ, cầm khẽ là nâng.","Ăn chậm là nhâm nhi, nhìn say sưa là ngắm."],
+          "khac": [
+            {"de":"Mỗi chữ cho thấy người viết **cảm thấy** thế nào?","cap":[["nâng niu tấm áo cũ","quý"],["thèm một bát canh chua","nhớ vị"],["tiếc cây đa đầu làng","tiếc nuối"],["say sưa nghe tiếng sáo","thích thú"]],"goi_y":["Đọc cả cụm, tìm chữ nói về lòng người."],"giai":["Nâng niu là quý, thèm là nhớ vị.","Tiếc là tiếc nuối, say sưa là thích thú."]}
+          ] },
+        {"id":"b2","dang":"chon","muc":2,"de":"“Bánh mì đầu ngõ chỉ vài nghìn. Nhưng tôi vẫn đứng đợi mẻ mới ra lò, nghe vỏ bánh nứt lách tách như đang cười.”\nNgười viết **quý** bánh mì ở chỗ nào?","dung":"Ở lúc mới ra lò, nóng giòn, vui tai","nhieu":[{"c":"Ở cái giá rất rẻ","vi":"Sau chữ “Nhưng” mới là điều người viết quý."},{"c":"Ở chỗ mua được ngay","vi":"Người viết phải đứng đợi mà vẫn thích đấy."}],"goi_y":["Đọc phần sau chữ “Nhưng”."],"giai":["Người viết đợi mẻ mới, lắng nghe vỏ bánh nứt.","Quý cái nóng giòn, chứ không quý vì rẻ."],
+          "khac": [
+            {"de":"“Cây bàng trường tôi chẳng có quả ngon. Nhưng trưa nào nó cũng xoè ô, che cho cả lớp chơi chuyền.”\nNgười viết **quý** cây bàng ở chỗ nào?","dung":"Ở bóng mát che cho cả lớp","nhieu":[{"c":"Ở những quả rất ngon","vi":"Người viết bảo “chẳng có quả ngon” rồi mà."},{"c":"Ở chỗ cây cao nhất trường","vi":"Đoạn văn không so cây cao hay thấp."}],"goi_y":["Đọc phần sau chữ “Nhưng”."],"giai":["Cây xoè ô cho cả lớp chơi.","Quý cái bóng mát, quý kỉ niệm dưới gốc cây."]}
+          ] },
+        {"id":"b3","dang":"chon","muc":1,"de":"Theo Thạch Lam, ăn cốm phải ăn **thế nào**?","dung":"Từng chút ít, thong thả","nhieu":[{"c":"Thật nhanh kẻo nguội","vi":"Bài viết cốm “không phải là thức quà của người vội”."},{"c":"Thật nhiều mới thấy ngon","vi":"Bài viết là “từng chút ít” cơ mà."}],"goi_y":["Đọc câu đầu đoạn 3."],"giai":["Đoạn 3: “ăn cốm phải ăn từng chút ít, thong thả và ngẫm nghĩ”."],"doc":[3],
+          "khac": [
+            {"de":"Mùi hương nào **báo trước** mùa cốm về?","dung":"Hương lá sen","nhieu":[{"c":"Hương hoa bưởi","vi":"Bài không nhắc tới hoa bưởi."},{"c":"Mùi rơm mới phơi","vi":"Bài không nhắc tới rơm."}],"goi_y":["Đọc đoạn 1. Gió đi qua đâu?"],"giai":["Đoạn 1: gió “lướt qua vừng sen trên hồ, nhuần thấm cái hương thơm của lá”."],"doc":[1]}
+          ] },
+        {"id":"b4","dang":"ghep","muc":2,"de":"Trong hạt cốm, tác giả **tìm thấy** những gì? Ghép theo đoạn 3.","cap":[["mùi thơm phức","lúa mới, hoa cỏ dại"],["màu xanh","lá non tươi mát"],["chất ngọt","thảo mộc dịu dàng"]],"goi_y":["Câu dài thì đọc từng khúc, dừng ở dấu phẩy."],"giai":["Mùi thơm của lúa mới, màu xanh của lá non.","Chất ngọt dịu dàng của thảo mộc, tức là cây cỏ."],"doc":[3],
+          "khac": [
+            {"de":"Theo đoạn 4, ta phải **kính trọng** những gì? Ghép cho đúng.","cap":[["Trời","cái lộc"],["người làm cốm","cái khéo léo"],["thần lúa","sức nhẫn nại"]],"goi_y":["Đọc câu cuối của bài, dừng ở từng dấu phẩy."],"giai":["“Cái lộc của Trời, cái khéo léo của người”.","Và sự nhẫn nại của thần lúa."],"doc":[4]}
+          ] },
+        {"id":"b5","dang":"chon","muc":2,"de":"**“Giọt sữa trắng thơm”** ở đoạn 2 là gì?","dung":"Hạt lúa non, bên trong còn lỏng","nhieu":[{"c":"Sữa mẹ cho em bé bú","vi":"Giọt sữa này nằm “trong cái vỏ xanh”, dưới nắng thì đông lại."},{"c":"Hạt sương đọng trên lá","vi":"Sương gặp nắng thì tan, còn giọt này thì đông lại."}],"goi_y":["Giọt sữa ở “trong cái vỏ xanh”, rồi làm bông lúa nặng, cong xuống."],"giai":["Hạt lúa non có nước trắng như sữa.","Nắng lên, sữa đông lại thành hạt, bông lúa nặng dần."],"doc":[2],
+          "khac": [
+            {"de":"Vì sao **bông lúa ngày càng cong xuống**?","dung":"Vì hạt chắc dần, nặng thêm","nhieu":[{"c":"Vì gió mùa hạ thổi mạnh","vi":"Gió ở đoạn 1 chỉ lướt qua hồ sen."},{"c":"Vì lúa bị héo dưới nắng","vi":"Nắng ở đây làm sữa đông thành hạt, lúa đang lớn khoẻ."}],"goi_y":["Đọc tiếp sau chữ “cong xuống”."],"giai":["“Nặng vì cái chất quý trong sạch của Trời”.","Sữa đông thành hạt nên bông lúa trĩu xuống."],"doc":[2]}
+          ] },
+        {"id":"b6","dang":"chon","muc":3,"de":"Vì sao tác giả gọi cốm là **“thức quà thần tiên”**, dặn người mua **“nhẹ nhàng mà nâng đỡ”**?","dung":"Vì tác giả quý cốm như báu vật","nhieu":[{"c":"Vì cốm đắt tiền, sợ làm rơi","vi":"Bài không nhắc gì tới giá tiền."},{"c":"Vì cốm dễ làm bẩn tay người mua","vi":"Tác giả lo cho cốm, chứ không lo cho tay người mua."}],"goi_y":["Người ta nâng đỡ, vuốt ve những thứ như thế nào?"],"giai":["“Thần tiên”, “nâng đỡ”, “chút chiu”, “vuốt ve” đều là chữ nâng niu.","Dùng cho hạt cốm nhỏ là tỏ lòng quý trọng lắm."],"doc":[4],
+          "khac": [
+            {"de":"Những chữ **“thanh nhã”, “tinh khiết”, “trong sạch”** nói lên điều gì về cách tác giả nhìn cốm?","dung":"Cốm đẹp một cách giản dị, sạch trong","nhieu":[{"c":"Cốm sang trọng, cầu kì","vi":"“Thanh nhã” là đẹp nhẹ nhàng, ngược với cầu kì."},{"c":"Cốm đã được rửa rất sạch","vi":"Đây là nói vẻ đẹp của cốm, không phải chuyện rửa."}],"goi_y":["Xem nghĩa của “thanh nhã” ở dưới bài."],"giai":["Ba chữ ấy đều gợi vẻ nhẹ nhàng, sạch trong.","Tác giả thấy trong cốm có cái đẹp của đồng quê."],"doc":[1,2]}
+          ] },
+        {"id":"b7","dang":"ghep-cau","muc":3,"de":"Ghép câu nói **tấm lòng** của tác giả. Thừa **một** mảnh.","manh":["tác giả","quý hạt cốm","vì trong đó có","trời đất và công người"],"cach":["vì trong đó có | trời đất và công người, | tác giả | quý hạt cốm"],"thua":[{"c":"giá rất đắt","vi":"Bài không nhắc giá tiền của cốm."}],"goi_y":["Ai quý cái gì? Rồi tới vì sao."],"giai":["Câu cuối nhắc lộc của Trời, khéo léo của người.","Vì thế tác giả quý từng hạt cốm."],"doc":[4],
+          "khac": [
+            {"de":"Ghép câu nêu **vì sao phải ăn cốm thong thả**. Thừa **một** mảnh.","manh":["ăn chậm","ta mới nhận ra","hương đồng cỏ nội","trong hạt cốm"],"cach":["ăn chậm | ta mới nhận ra | trong hạt cốm | hương đồng cỏ nội"],"thua":[{"c":"no thật lâu","vi":"Tác giả nói chuyện thưởng thức, không nói chuyện no."}],"goi_y":["Làm thế nào thì nhận ra được điều gì?"],"giai":["Đoạn 3: ăn thong thả “ta mới thấy” mùi lúa mới, hoa cỏ.","Vội thì chỉ thấy ngọt thôi."],"doc":[3]}
+          ] }
+      ]
+    }
+  ]
+}

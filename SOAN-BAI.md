@@ -255,6 +255,7 @@ Soạn sau khi cả mạch đã xong. Không soạn lại 20 câu: phần lớn 
 - Chặng nào cũng có ít nhất một câu. Chặng trọng tâm, sát đích của mạch, thì nhiều câu hơn: mạch 2 cho pt7 bốn câu, pt8 ba câu, pt1 một câu.
 - 4 câu nâng cao: hai câu lấy của các chặng cuối, hai câu lấy của phần tổng hợp.
 - Mỗi hàng lấy `n` câu ở mức nào thì nguồn phải có ít nhất `2n` câu mức ấy, để thi lại còn câu khác mà đổi.
+- Môn Văn có bài đọc: hàng thêm `"mot": true` thì mỗi lần thi bốc **một** ý trong `tu` rồi lấy mọi câu của hàng từ ý ấy, để các câu cùng hỏi một bài. Hàng không có `mot` thì bỏ qua câu có `doc`, vì hỏi lẻ một câu mà bắt đọc cả bài. Mẫu: `noi-dung/van/thi/thi-dh.json`.
 
 **Câu tổng hợp `y`**: 8 đến 10 câu, đều `"muc": 3`, chia hai ý, mỗi ý có `ghi_nho` như một ý thường. Đây là câu chỉ gặp trong bài thi, mỗi câu phải ghép **từ hai bài trở lên** của mạch (rút gọn rồi mới thay số; giải phương trình rồi tính diện tích). Vẫn chỉ dùng điều đã giảng trong mạch. Viết như câu thường ở mục 7: có `tham` hoặc `khac`, có `goi_y` (câu sai vào lịch ôn, lúc ôn em được xem gợi ý), có `giai`. Đáp số là phân số thì chọn số sao cho lời giải dừng ở phân số đã tối giản.
 
@@ -307,6 +308,19 @@ Mẫu: `noi-dung/van/lop-6/cd1.json`, đề có bài thơ thì xem `lop-7/cd6.js
 **Giảng.** Cô viết mẫu ngay trên bảng: viết một câu dở, nói chỗ chưa ổn, gạch đi (`~~chữ~~`), viết lại. Em thấy cô cũng sửa thì bớt sợ viết. Chuyện trong bài là chuyện nhỏ ở nhà, ở lớp. Trích câu của tác giả thì ngắn thôi, ghi tên bài, tên tác giả.
 
 **Câu hỏi.** Hầu hết là câu bằng lời, máy không soát được, nên phải tự rà hết. Chỗ hay hỏng nhất là `ghep-cau`: thử xếp các mảnh theo mọi thứ tự, kể cả dùng mảnh thừa. Ra thêm một câu nghe được thì đưa vào `cach`, hoặc đổi mảnh. Câu "A vì B" thì đừng để thừa chữ "nên", vì "B nên A" cũng đúng. `tim-loi` thì đặt `khong_kiem` và viết `vi`.
+
+**Bài đọc.** Ý có `bai` thì em đọc trọn bài một lượt, rồi trả lời với bài nằm ngay bên cạnh. Mẫu: `noi-dung/van/lop-6/dh1.json` (văn xuôi), `lop-7/dh4.json` (thơ).
+
+```json
+"bai": { "ten": "Gió lạnh đầu mùa", "tg": "Thạch Lam", "nguon": "trích", "doan": ["đoạn 1", "đoạn 2"], "chu": [["chữ khó", "nghĩa"]] }
+```
+
+- Thơ thì thêm `"tho": true`, mỗi dòng thơ là một mục của `doan`, mục `""` là chỗ cách khổ. Văn xuôi 150 đến 250 chữ, 4 đến 7 đoạn; đoạn có lời thoại thì xuống dòng bằng `\n`. Chữ khó phải có thật trong bài hay tên bài.
+- Câu hỏi về bài thì thêm `"doc": [2, 3]`: số thứ tự các đoạn, các dòng chứa câu trả lời, đếm từ 1, mục cách khổ không đếm. `[]` là phải đọc cả bài. Từng bản `khac` cũng phải có `doc` của nó. Làm xong thì đúng những đoạn ấy sáng lên, nên trỏ sai là em thấy ngay.
+- Mỗi ý: 1 câu dễ và 1, 2 câu vừa **không** có `doc` để khởi động (bài thi cũng lấy những câu này), còn lại có `doc`.
+- Câu không được trả lời được nếu chưa đọc bài. Đáp án nhiễu lấy từ ba kiểu sai: trái bài, bài không nói, đúng mà lạc câu hỏi.
+- Đề viết vở hỏi về chính bài đọc của ý thì ghi `"doc": true`, app tự kèm bài cho em lúc viết và cho bố mẹ lúc chấm.
+- Bài lấy ở đâu, bài còn bản quyền thì làm thế nào: xem núi 3 trong LO-TRINH.md.
 
 **Viết vào vở.** Ý nào có `viet` thì sau 5 câu hỏi (1 dễ, 2 vừa, 2 nâng cao) em sang phần viết: chọn đề, chọn ý kiến, chọn lí do; ghép câu; viết tay; tự soát; chụp trang vở. Nộp bài rồi mới tính là học xong ý ấy.
 

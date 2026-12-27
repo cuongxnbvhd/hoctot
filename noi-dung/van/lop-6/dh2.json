@@ -1,0 +1,127 @@
+{
+  "id": "dh2", "ten": "Truyền thuyết, cổ tích", "lop": 6, "sgk": "Ngữ văn 6, tập hai, Bài 6, Bài 7", "mo_ta": "Chuyện lạ trong truyện xưa để làm gì, và người xưa cất giấc mơ nào ở đó.",
+  "y": [
+    {
+      "id": "a",
+      "ten": "Chi tiết thần kì để làm gì",
+      "bai": { "ten": "Sự tích Hồ Gươm", "nguon": "Truyền thuyết, kể lại gọn", "doan": [
+        "Thuở giặc Minh sang cướp nước ta, nghĩa quân Lam Sơn nổi dậy. Buổi đầu người ít, gươm giáo thiếu, đánh trận nào cũng khó. Đức Long Quân thương, bèn cho mượn gươm thần.",
+        "Ở Thanh Hoá có chàng đánh cá tên là Lê Thận. Ba lần thả lưới ở ba khúc sông khác nhau, lần nào Thận cũng kéo lên đúng một lưỡi gươm. Thận đem về cất ở góc nhà, rồi đi theo nghĩa quân.",
+        "Một hôm, chủ tướng Lê Lợi ghé nhà Thận. Lưỡi gươm bỗng sáng rực lên hai chữ “Thuận Thiên”. Ít lâu sau, đi qua một khu rừng, Lê Lợi bắt được một cái chuôi gươm nạm ngọc trên ngọn đa. Đem tra vào lưỡi gươm của Thận thì vừa như in.",
+        "Từ đó, gươm thần đi tới đâu, giặc tan tới đó. Đất nước sạch bóng quân thù.",
+        "Một năm sau, vua Lê Lợi dạo thuyền trên hồ Tả Vọng. Rùa Vàng nhô lên, xin vua hoàn gươm cho Long Quân. Vua nâng gươm, Rùa há miệng đớp lấy rồi lặn xuống. Dưới làn nước xanh, vệt sáng còn le lói mãi.",
+        "Từ đó, hồ có tên là Hồ Gươm, còn gọi là hồ Hoàn Kiếm."
+      ], "chu": [["Thuận Thiên","thuận theo ý trời"],["nạm","gắn vào cho đẹp"],["hoàn","trả lại"]] },
+      "giang": [
+        {"xoa":true,"noi":"Ông ngoại Nam kể: hồi bé ông bơi qua sông nhanh tới mức cá phải nhảy lên xem. Cả nhà cười ầm. Mà Nam cứ đòi ông kể lại.","bang":"Ông: “Ông bơi nhanh tới mức\ncá phải nhảy lên xem!”","dang":"chao"},
+        {"noi":"Cá nào lại đi xem người bơi. Theo em, sao ông không nói luôn là ông bơi nhanh?","dang":"nghi","doan":true,"chon":["Nói thế cho nhớ","Ông thích nói dối"],"dap":["Đúng vậy. Có con cá nhảy lên xem, cả nhà nhớ chuyện ấy mãi.","Ông có lừa ai đâu, cả nhà biết thừa mà. Ông thêm con cá vào để mọi người nhớ mãi."]},
+        {"xoa":true,"noi":"Truyện xưa cũng thích kể như thế. Em nhớ Thánh Gióng chứ? Trong này có mấy điều không thể có thật.","bang":"Lên ba chưa biết nói.\nNghe tin có giặc, bỗng **cất tiếng nói**.\nĂn mấy cũng không no, **vươn vai thành tráng sĩ**.","cho":6,"dang":"nghi"},
+        {"xoa":true,"noi":"Những điều ấy gọi là chi tiết thần kì, có sách gọi là kì ảo. Tức là chuyện lạ lùng, ngoài đời không có.","bang":"**Chi tiết thần kì** (kì ảo):\nchuyện lạ, ngoài đời không thể có"},
+        {"xoa":true,"noi":"Gặp chi tiết thần kì, em đừng vội bảo vô lí. Em thử bỏ nó đi, xem truyện mất cái gì.","bang":"**Phép thử:** bỏ chi tiết ấy đi,\ntruyện mất cái gì?"},
+        {"xoa":true,"noi":"Bỏ cái vươn vai đi, Gióng cứ lớn từ từ, mười mấy năm sau mới đánh giặc. Thế thì nước mất từ lâu rồi.","bang":"~~vươn vai thành tráng sĩ~~\nGióng lớn từ từ, giặc thì đã tới nơi…"},
+        {"xoa":true,"noi":"Vậy cái vươn vai ấy nói hộ một điều. Nước nguy thì người bé nhất cũng lớn lên ngay để đánh giặc.","bang":"**Chọn:** Gióng vươn vai thành tráng sĩ\n**Thấy:** nước nguy, ai cũng lớn dậy, sức mạnh phi thường","dang":"mung"},
+        {"xoa":true,"noi":"Còn chuyện bà con góp gạo nuôi Gióng thì sao? Chi tiết này không lạ, ai cũng làm được. Mà nó hay không kém.","bang":"Bà con góp gạo nuôi Gióng\n→ người anh hùng lớn lên **nhờ sức của mọi người**"},
+        {"xoa":true,"noi":"Thánh Gióng là truyền thuyết. Truyền thuyết kể về người, về việc có dính tới lịch sử, thường có tên đất, tên người rõ ràng.","bang":"**Truyền thuyết:** dính tới lịch sử, có tên đất, tên người\n(Thánh Gióng, làng Phù Đổng, đời Hùng Vương)"},
+        {"xoa":true,"noi":"Đến lượt em. Chi tiết nào là chi tiết thần kì?","bang":"Trong truyện Sơn Tinh, Thuỷ Tinh:","chon":["Vua Hùng kén rể cho con gái","Sơn Tinh dời từng dãy núi","Vua gọi quần thần vào bàn bạc"],"dung":1,"khen":"Trúng rồi! Chẳng ai bưng nổi một dãy núi cả.","khen_lai":"Em sửa đúng rồi. Dời núi thì chỉ có thần mới làm được.","sua":["Kén rể thì đời thật vẫn có. Em tìm việc mà người thường không thể làm nhé.",null,"Họp bàn thì đời thật vẫn có. Em tìm việc mà người thường không thể làm."]},
+        {"xoa":true,"noi":"Chi tiết thần kì hay làm ba việc. Tôn người anh hùng lên. Giải thích một cái tên, một cảnh vật. Nói hộ điều người xưa mơ ước.","bang":"**1.** Làm người anh hùng thêm lớn lao\n**2.** Giải thích tên đất, cảnh vật\n**3.** Nói điều người xưa mơ ước"},
+        {"xoa":true,"noi":"Lần sau gặp chuyện lạ trong truyện, em hỏi: người xưa nhờ nó nói hộ điều gì? Hỏi được thế là đọc giỏi rồi.","bang":"Lạ quá! → Bỏ đi thì **mất gì**? → Người xưa **muốn nói gì**?","dang":"leo"}
+      ],
+      "ghi_nho": [
+        "**Chi tiết thần kì** là chuyện lạ ngoài đời không có. Bỏ thử nó đi, xem truyện **mất gì** thì biết nó để làm gì.",
+        "Nó thường để: **tôn người anh hùng**, **giải thích tên đất, cảnh vật**, **nói điều mơ ước**.",
+        "**Truyền thuyết** dính tới lịch sử, có tên đất, tên người rõ ràng."
+      ],
+      "cau": [
+        {"id":"a1","dang":"chon","muc":1,"de":"Chi tiết nào là **chi tiết thần kì**?","dung":"Con ngựa sắt phun ra lửa","nhieu":[{"c":"Người thợ rèn đúc ngựa sắt","vi":"Thợ rèn đúc sắt thì ngoài đời có thật."},{"c":"Nhà vua sai người đi tìm người tài","vi":"Vua cho tìm người tài thì ngoài đời có thật."}],"goi_y":["Việc nào ngoài đời không thể có?"],"giai":["Ngựa đúc bằng sắt thì không phun lửa được.","Đó là chuyện lạ, chuyện thần kì."],
+          "khac": [
+            {"dung":"Tiếng đàn biết kể tội kẻ gian","nhieu":[{"c":"Chàng trai đốn củi nuôi thân","vi":"Đốn củi là việc nhiều người vẫn làm."},{"c":"Nhà vua mở hội cho dân xem","vi":"Mở hội thì ngoài đời có thật."}],"goi_y":["Việc nào ngoài đời không thể có?"],"giai":["Tiếng đàn ngoài đời đâu biết nói, biết kể tội ai.","Đó là chuyện lạ, chuyện thần kì."]}
+          ] },
+        {"id":"a2","dang":"ghep","muc":2,"de":"Mỗi chi tiết thần kì **giải thích** điều gì ngoài đời?","cap":[["Thuỷ Tinh năm nào cũng dâng nước","nạn lụt hằng năm"],["Ngựa Gióng phun lửa cháy tre","tre có đốt vàng óng"],["Rồng nhả ngọc xuống biển hoá đá","vịnh có nhiều đảo"],["Vết chân ngựa Gióng in xuống đất","những ao hồ liền nhau"]],"goi_y":["Nước thì gây ra gì? Lửa làm tre đổi màu thế nào? Vết chân lõm xuống thì thành gì?"],"giai":["Nước dâng thành lụt, lửa làm tre vàng.","Ngọc rồng hoá đảo, vết chân ngựa thành ao hồ."],
+          "khac": [
+            {"de":"Mỗi chi tiết thần kì **nói lên** điều gì?","cap":[["Gióng vươn vai thành tráng sĩ","sức mạnh khi nước nguy"],["Niêu cơm ăn mãi không hết","mơ được no đủ"],["Bụt hiện lên giúp cô Tấm","mơ người hiền được giúp"],["Sơn Tinh nâng núi cao mãi","ý chí thắng lũ lụt"]],"goi_y":["Hỏi: người xưa đang lo gì, mơ gì?"],"giai":["Đánh giặc, no đủ, công bằng, chống lụt.","Đó là bốn điều người xưa mong nhất."]}
+          ] },
+        {"id":"a3","dang":"chon","muc":1,"de":"Ai **cho mượn** gươm thần?","dung":"Đức Long Quân","nhieu":[{"c":"Chàng Lê Thận","vi":"Thận chỉ kéo được lưỡi gươm lên từ sông."},{"c":"Vua Lê Lợi","vi":"Lê Lợi là người được mượn gươm."}],"goi_y":["Đọc câu cuối đoạn 1."],"giai":["Đoạn 1: “Đức Long Quân thương, bèn cho mượn gươm thần”."],"doc":[1],
+          "khac": [
+            {"de":"Vì sao Long Quân cho mượn gươm?","dung":"Vì nghĩa quân ít người, thiếu gươm","nhieu":[{"c":"Vì Lê Thận xin được gươm","vi":"Thận chỉ đi thả lưới, không xin ai cả."},{"c":"Vì nhà vua muốn dạo thuyền","vi":"Dạo thuyền là chuyện sau khi đã thắng giặc."}],"goi_y":["Đọc đoạn 1. Buổi đầu nghĩa quân ra sao?"],"giai":["Đoạn 1: “người ít, gươm giáo thiếu, đánh trận nào cũng khó”.","Long Quân thương nên giúp."],"doc":[1]}
+          ] },
+        {"id":"a4","dang":"sap-xep","muc":2,"de":"Xếp các việc theo **đúng thứ tự** trong truyện.","buoc":["Thận kéo được lưỡi gươm","Lê Lợi bắt được chuôi gươm","Nghĩa quân đánh tan giặc","Rùa Vàng đòi lại gươm"],"goi_y":["Tìm xem mỗi việc nằm ở đoạn mấy."],"giai":["Lưỡi gươm ở đoạn 2, chuôi gươm ở đoạn 3.","Thắng giặc ở đoạn 4, trả gươm ở đoạn 5."],"doc":[2,3,4,5],
+          "khac": [
+            {"buoc":["Long Quân cho mượn gươm","Lưỡi gươm sáng hai chữ","Vua dạo thuyền trên hồ","Hồ mang tên Hồ Gươm"],"goi_y":["Tìm xem mỗi việc nằm ở đoạn mấy."],"giai":["Đoạn 1 cho mượn, đoạn 3 gươm sáng chữ.","Đoạn 5 dạo thuyền, đoạn 6 đặt tên hồ."],"doc":[1,3,5,6]}
+          ] },
+        {"id":"a5","dang":"chon","muc":2,"de":"Chi tiết **Rùa Vàng đòi gươm** giải thích điều gì ngoài đời?","dung":"Vì sao hồ có tên Hoàn Kiếm","nhieu":[{"c":"Vì sao nước hồ màu xanh","vi":"Truyện có tả nước xanh, nhưng không giải thích vì sao xanh."},{"c":"Vì sao trong hồ có rùa","vi":"Truyện không kể rùa ở đâu mà có."}],"goi_y":["“Hoàn” là trả lại, “kiếm” là gươm."],"giai":["Đoạn 6: từ đó hồ có tên là Hồ Gươm, hồ Hoàn Kiếm.","Hoàn Kiếm nghĩa là trả gươm."],"doc":[5,6],
+          "khac": [
+            {"de":"Bằng chứng nào cho biết đây là **truyền thuyết**?","dung":"Có tên Lê Lợi, giặc Minh, Hồ Gươm","nhieu":[{"c":"Có Rùa Vàng biết nói chuyện","vi":"Cổ tích cũng có con vật biết nói. Chi tiết này chưa đủ."},{"c":"Có người làm nghề đánh cá","vi":"Nghề đánh cá thì truyện nào cũng có thể có."}],"goi_y":["Truyền thuyết thì dính tới lịch sử, có tên đất, tên người."],"giai":["Lê Lợi, giặc Minh, Hồ Gươm đều có thật trong lịch sử.","Đó là dấu hiệu của truyền thuyết."],"doc":[1,3,6]}
+          ] },
+        {"id":"a6","dang":"chon","muc":3,"de":"Lưỡi gươm ở **dưới sông**, chuôi gươm ở **trên rừng**, ghép lại **vừa như in**. Chi tiết này nói điều gì?","dung":"Miền xuôi, miền ngược chung sức đánh giặc","nhieu":[{"c":"Người thợ rèn làm gươm rất khéo","vi":"Đây là gươm của thần. Truyện không nhắc người thợ nào."},{"c":"Lê Lợi may mắn hơn người khác","vi":"Không chỉ là may. Gươm chờ đúng lúc hai phần gặp nhau mới thành."}],"goi_y":["Sông nước là nơi nào ở, rừng núi là nơi nào ở?","Hai nửa rời nhau thì có đánh giặc được không?"],"giai":["Mỗi nơi giữ một nửa, hợp lại mới thành gươm thần.","Người xưa muốn nói: cả nước đồng lòng thì mới thắng."],"doc":[2,3],
+          "khac": [
+            {"de":"Gươm sáng lên hai chữ **“Thuận Thiên”** khi Lê Lợi đến. Chi tiết này nói điều gì?","dung":"Trời cũng ủng hộ Lê Lợi đánh giặc","nhieu":[{"c":"Nhà Lê Thận rất tối","vi":"Tối hay sáng không phải ý của truyện. Em xem nghĩa hai chữ ấy."},{"c":"Lê Lợi học rất giỏi chữ","vi":"Truyện không kể chuyện Lê Lợi học chữ."}],"goi_y":["Xem nghĩa của “Thuận Thiên” ở dưới bài.","Vì sao gươm chỉ sáng khi Lê Lợi đến?"],"giai":["“Thuận Thiên” là thuận theo ý trời.","Người xưa tôn Lê Lợi: đánh giặc là việc đúng, trời cũng giúp."],"doc":[3]}
+          ] },
+        {"id":"a7","dang":"chon","muc":3,"de":"Thắng giặc rồi, Long Quân **đòi lại gươm**. Người xưa muốn nói điều gì?","dung":"Hết giặc thì cất gươm, sống hoà bình","nhieu":[{"c":"Long Quân tiếc của quý","vi":"Nếu tiếc của thì ngay từ đầu Long Quân đã không cho mượn."},{"c":"Vua Lê Lợi dùng gươm chưa giỏi","vi":"Gươm trong tay vua “đi tới đâu, giặc tan tới đó” cơ mà."}],"goi_y":["Gươm dùng để làm gì? Lúc ấy có còn cần không?"],"giai":["Gươm chỉ cần khi có giặc.","Trả gươm là nói: dân ta đánh giặc để được sống yên, không phải vì thích đánh nhau."],"doc":[4,5],
+          "khac": [
+            {"de":"Bỏ hết chuyện gươm thần đi, chỉ kể “Lê Lợi đánh thắng giặc Minh”. Truyện **mất** điều gì nhiều nhất?","dung":"Lòng tôn kính của dân với cuộc đánh giặc","nhieu":[{"c":"Tên của vị chủ tướng","vi":"Câu ấy vẫn còn tên Lê Lợi."},{"c":"Kết quả của cuộc chiến","vi":"Câu ấy vẫn nói là đã thắng."}],"goi_y":["Dùng phép thử: bỏ đi thì còn gì, mất gì?"],"giai":["Tên người, kết quả thì vẫn còn.","Nhưng không còn thấy trời đất, thần linh cũng đứng về phía nghĩa quân. Đó là cách dân tỏ lòng tôn kính."],"doc":[]}
+          ] }
+      ]
+    },
+    {
+      "id": "b",
+      "ten": "Người xưa gửi gắm điều gì",
+      "bai": { "ten": "Cây khế", "nguon": "Truyện cổ tích, kể lại gọn", "doan": [
+        "Nhà nọ có hai anh em, cha mẹ mất sớm. Người anh lấy hết nhà cửa, ruộng vườn, chỉ chia cho vợ chồng em một túp lều với cây khế ngọt trước sân.",
+        "Người em không kêu ca, ngày ngày đi cày thuê, chăm bón cây khế. Đến mùa, khế chín vàng. Bỗng có con chim lớn bay tới ăn. Người vợ than thở:\n– Nhà tôi chỉ trông vào cây khế, chim ăn hết thì lấy gì mà sống?",
+        "Chim đáp:\n– Ăn một quả, trả cục vàng. May túi ba gang, mang đi mà đựng!",
+        "Người em may đúng cái túi ba gang. Chim cõng anh ra một hòn đảo, vàng bạc sáng loá. Anh nhặt vừa đầy túi rồi về. Có của ăn của để, anh đem giúp bà con nghèo trong vùng.",
+        "Người anh nghe chuyện, nằng nặc đòi đổi hết gia tài lấy cây khế. Chim cũng đến ăn, cũng dặn may túi ba gang. Nhưng người anh may hẳn cái túi mười hai gang.",
+        "Ra tới đảo, anh ta nhồi vàng đầy túi, còn giắt kín cả người. Bay về giữa biển, chim đuối sức, nghiêng cánh. Người anh cùng túi vàng rơi xuống nước sâu."
+      ], "chu": [["gang","từ đầu ngón cái tới đầu ngón giữa khi xoè tay, chừng hai mươi xăng ti mét"],["gia tài","của cải cha mẹ để lại"]] },
+      "giang": [
+        {"xoa":true,"noi":"Tối nào bà cũng kể chuyện cho Hà nghe. Nghe tới chuyện thứ mười, Hà ngồi bật dậy: sao người tốt cứ thắng mãi thế hả bà?","bang":"Hà: “Sao người tốt cứ thắng mãi thế, bà?”","dang":"chao"},
+        {"noi":"Theo em, ngoài đời người tốt có phải lúc nào cũng thắng không?","dang":"nghi","doan":true,"chon":["Có chứ","Không phải lúc nào cũng thế"],"dap":["Cô cũng ước như em. Nhưng ngày xưa người nghèo hay bị chèn ép lắm.","Đúng đấy, buồn vậy đó. Ngày xưa người nghèo hay bị chèn ép lắm."]},
+        {"xoa":true,"noi":"Ngoài đời chưa được, nên họ kể thành chuyện cho được. Truyện cổ tích là chỗ người xưa cất giấc mơ của mình.","bang":"**Truyện cổ tích:** ngày xửa ngày xưa, ở làng nọ…\nlà nơi người xưa **cất giấc mơ**"},
+        {"xoa":true,"noi":"Muốn tìm giấc mơ ấy, em hỏi hai câu thật dễ. Ai được thưởng? Ai bị phạt?","bang":"**Ai được thưởng?**\n**Ai bị phạt?**"},
+        {"xoa":true,"noi":"Thử với Tấm Cám nhé. Ai được thưởng, ai bị phạt? Rồi nghĩ thêm: vì cái tính gì?","bang":"Tấm: mồ côi, chăm chỉ, bị bắt nạt\nCám: lười, lừa chị trút hết giỏ cá","cho":6,"dang":"nghi"},
+        {"xoa":true,"noi":"Tấm hiền lành, chăm chỉ, nên cuối cùng được làm hoàng hậu. Cám gian dối, nên mất hết. Thưởng phạt rành rọt.","bang":"Tấm: chăm, hiền → **được thưởng**\nCám: lười, gian → **bị phạt**"},
+        {"xoa":true,"noi":"Từ đó mà ra điều người xưa gửi gắm. Ông bà gói nó trong bốn chữ thôi.","bang":"**Ở hiền gặp lành**","dang":"mung"},
+        {"xoa":true,"noi":"Cổ tích còn hay chọn người thiệt thòi làm nhân vật chính. Em mồ côi, em út, người nghèo, người xấu xí. Vì sao nhỉ?","bang":"Tấm **mồ côi**\nThạch Sanh **nghèo**, ở gốc đa\nSọ Dừa **xấu xí**","cho":5,"dang":"nghi"},
+        {"xoa":true,"noi":"Vì người kể chuyện cũng là người nghèo khổ. Họ thương mình, và mong có ngày được bù đắp.","bang":"Người thiệt thòi → cuối cùng **được bù đắp**\nĐó là mong ước về sự **công bằng**"},
+        {"xoa":true,"noi":"Đến lượt em. Thạch Sanh hiền lành thật thà, được làm vua. Lý Thông lừa lọc thì bị trừng trị. Người xưa mong điều gì?","bang":"**Thưởng:** Thạch Sanh thật thà\n**Phạt:** Lý Thông lừa lọc","chon":["Ai cũng được làm vua","Ai cũng khoẻ mạnh","Thật thà thắng gian dối"],"dung":2,"khen":"Đọc trúng lòng người xưa rồi! Nhìn thưởng, nhìn phạt là ra ngay.","khen_lai":"Giờ thì đúng rồi. Người thật thà được thưởng, kẻ gian dối bị phạt.","sua":["Lý Thông có được làm vua đâu. Em xem ai được thưởng, vì cái tính gì nhé.","Truyện không so ai khoẻ hơn ai. Em xem ai được thưởng, vì cái tính gì nhé.",null]},
+        {"xoa":true,"noi":"Khi trả lời, đừng viết trống trơn là khuyên ta sống tốt. Em nói rõ, tốt là thế nào, dựa vào ai trong truyện.","bang":"~~Truyện khuyên ta sống tốt.~~\n**Ý:** Truyện mong người thật thà được đền đáp.\n**Ví:** Thạch Sanh bị lừa nhiều lần, cuối cùng vẫn được làm vua."},
+        {"xoa":true,"noi":"Thưởng ai, phạt ai, vì tính gì, vậy người xưa mong gì. Bốn bước nhỏ, truyện cổ tích nào cũng mở ra được.","bang":"Thưởng ai? Phạt ai? → Vì **tính** gì? → Người xưa **mong** gì?","dang":"leo"}
+      ],
+      "ghi_nho": [
+        "Tìm điều người xưa gửi gắm: **ai được thưởng, ai bị phạt, vì tính gì**.",
+        "Cổ tích hay kể về **người thiệt thòi**: mồ côi, em út, người nghèo. Người xưa mong họ được đối xử **công bằng**.",
+        "Đừng viết chung chung “khuyên ta sống tốt”. Nói rõ **tốt là thế nào**, ai trong truyện cho thấy điều đó."
+      ],
+      "cau": [
+        {"id":"b1","dang":"ghep","muc":1,"de":"Nhân vật nào trong cổ tích thuộc **kiểu người** nào?","cap":[["Tấm","cô gái mồ côi"],["Sọ Dừa","người xấu xí"],["Thạch Sanh","dũng sĩ nghèo"],["Lý Thông","kẻ lừa lọc"]],"goi_y":["Nhớ lại dáng vẻ, hoàn cảnh của từng người."],"giai":["Tấm mồ côi mẹ, Sọ Dừa tròn lông lốc.","Thạch Sanh đốn củi, diệt chằn tinh, Lý Thông cướp công."],
+          "khac": [
+            {"de":"Kết truyện, mỗi nhân vật **ra sao**?","cap":[["Tấm chăm chỉ","thành hoàng hậu"],["Thạch Sanh thật thà","được làm vua"],["Lý Thông gian dối","bị trừng trị"],["Sọ Dừa có tài","trút bỏ lốt xấu"]],"goi_y":["Người tốt thì được gì, kẻ xấu thì chịu gì?"],"giai":["Người hiền, người thật thà được thưởng.","Kẻ gian dối bị phạt. Ở hiền gặp lành."]}
+          ] },
+        {"id":"b2","dang":"chon","muc":2,"de":"Truyện kể: “Người em bị anh giành hết của cải, cuối cùng lại có cuộc sống ấm no.”\nNgười xưa **mong** điều gì?","dung":"Người thiệt thòi được bù đắp","nhieu":[{"c":"Làm em thì không cần chăm chỉ","vi":"Câu ấy không hề khen lười. Người em chịu thiệt chứ không lười."},{"c":"Làm anh thì được phần hơn","vi":"Người anh giành hết, mà truyện đâu có khen."}],"goi_y":["Ai chịu thiệt lúc đầu? Cuối cùng người ấy thế nào?"],"giai":["Lúc đầu em mất phần, cuối cùng em ấm no.","Đó là mong ước về sự công bằng."],
+          "khac": [
+            {"de":"Truyện kể: “Kẻ tham lam giấu của, cuối cùng của cải hoá thành đá.”\nNgười xưa **muốn nói** điều gì?","dung":"Tham lam thì chẳng được gì","nhieu":[{"c":"Nên giấu của cho thật kĩ","vi":"Giấu rồi mà của vẫn hoá đá, giấu kĩ có ích gì đâu."},{"c":"Đá quý hơn vàng bạc","vi":"Hoá thành đá là bị mất hết, không phải được thêm."}],"goi_y":["Kẻ ấy được thưởng hay bị phạt? Vì tính gì?"],"giai":["Của hoá đá là bị phạt, phạt vì tham.","Vậy người xưa chê thói tham lam."]}
+          ] },
+        {"id":"b3","dang":"chon","muc":1,"de":"Lúc chia gia tài, người em **được gì**?","dung":"Túp lều và cây khế","nhieu":[{"c":"Nhà cửa và ruộng vườn","vi":"Phần ấy người anh lấy hết rồi."},{"c":"Túi vàng ba gang","vi":"Vàng là về sau chim mới trả."}],"goi_y":["Đọc đoạn 1."],"giai":["Đoạn 1: “chỉ chia cho vợ chồng em một túp lều với cây khế ngọt trước sân”."],"doc":[1],
+          "khac": [
+            {"de":"Có vàng rồi, người em **làm gì**?","dung":"Giúp bà con nghèo trong vùng","nhieu":[{"c":"Đòi lại phần gia tài","vi":"Trong bài người em chưa bao giờ đòi gì cả."},{"c":"May thêm một cái túi to","vi":"May túi to là việc của người anh."}],"goi_y":["Đọc câu cuối đoạn 4."],"giai":["Đoạn 4: “anh đem giúp bà con nghèo trong vùng”."],"doc":[4]}
+          ] },
+        {"id":"b4","dang":"ghep","muc":2,"de":"Ghép mỗi chi tiết với **tính nết** của người làm việc ấy.","cap":[["Bị chia ít, không kêu ca","hiền lành"],["Ngày ngày cày thuê","chăm chỉ"],["Đem của giúp người nghèo","biết thương người"],["May túi mười hai gang","tham lam"]],"goi_y":["Ba việc đầu là của người em, việc cuối là của người anh."],"giai":["Người em hiền, chăm, lại biết thương người.","Người anh may túi to gấp bốn lời chim dặn: tham lam."],"doc":[1,2,4,5],
+          "khac": [
+            {"de":"Hai anh em **khác nhau** thế nào? Em ghép cho đúng.","cap":[["Túi của người em","ba gang"],["Túi của người anh","mười hai gang"],["Người em lấy vàng","vừa đầy túi"],["Người anh lấy vàng","giắt kín cả người"]],"goi_y":["So đoạn 4 với đoạn 5 và 6."],"giai":["Cùng một lời chim dặn, em làm đúng, anh làm quá.","Khác nhau ở lòng tham."],"doc":[4,5,6]}
+          ] },
+        {"id":"b5","dang":"chon","muc":2,"de":"Vì sao người anh rơi xuống biển?","dung":"Vì lấy quá nhiều vàng","nhieu":[{"c":"Vì chim ghét người anh","vi":"Truyện kể chim “đuối sức”, tức là mệt vì chở nặng."},{"c":"Vì trời nổi gió bão","vi":"Trong bài không có câu nào kể gió bão."}],"goi_y":["Đọc đoạn 6. Vì sao chim đuối sức?"],"giai":["Vàng đầy túi, lại giắt kín cả người, nên chim chở không nổi.","Chính lòng tham làm anh ta rơi."],"doc":[6],
+          "khac": [
+            {"de":"Trong truyện này, **chim** đóng vai gì?","dung":"Người thưởng, phạt công bằng","nhieu":[{"c":"Kẻ đi lấy trộm khế","vi":"Chim ăn khế nhưng hẹn trả vàng, và trả thật."},{"c":"Con vật nuôi trong nhà","vi":"Chim bay từ xa tới, không phải của nhà ai."}],"goi_y":["Chim đối với hai anh em có giống nhau không?"],"giai":["Chim hẹn hai người như nhau: túi ba gang.","Ai giữ đúng thì được, ai tham thì mất. Chim giống như người cầm cân."],"doc":[3,5,6]}
+          ] },
+        {"id":"b6","dang":"tim-loi","muc":3,"khong_kiem":true,"de":"Minh viết câu trả lời: người xưa gửi gắm điều gì. Dòng nào **chưa được**?","dong":["Truyện chê thói tham lam.","Vì người anh may túi mười hai gang nên rơi xuống biển.","Truyện mong người hiền được đền đáp.","Truyện rất hay, khuyên ta sống tốt."],"sai":3,"sua":"Truyện khuyên ta **sống hiền lành, đừng tham của**.","vi":["Được: nói rõ chê tính gì.","Được: có bằng chứng trong truyện.","Được: nói rõ mong điều gì.",null],"goi_y":["Dòng nào mà ghép vào truyện nào cũng đúng?"],"giai":["“Sống tốt” thì chung chung quá, truyện nào ghép vào chẳng được.","Phải nói rõ tốt là thế nào."],"doc":[4,5,6],
+          "khac": [
+            {"khong_kiem":true,"de":"Hà viết câu trả lời: người xưa gửi gắm điều gì. Dòng nào **sai với truyện**?","dong":["Người em được thưởng vì chăm và hiền.","Người anh bị phạt vì không biết bơi.","Truyện đứng về phía người thiệt thòi.","Truyện chê kẻ chỉ biết vơ cho mình."],"sai":1,"sua":"Người anh bị phạt **vì tham lam**.","vi":["Đúng với đoạn 2 và đoạn 4.",null,"Đúng: người em bị chia ít mà cuối cùng ấm no.","Đúng: người anh giành hết gia tài, giắt vàng kín người."],"goi_y":["Với mỗi dòng, thử chỉ vào một chỗ trong bài."],"giai":["Bơi được hay không thì truyện không nhắc.","Người anh rơi vì chở quá nhiều vàng, tức là vì tham."],"doc":[2,5,6]}
+          ] },
+        {"id":"b7","dang":"chon","muc":3,"de":"Câu chim dặn **“May túi ba gang”** là để thử điều gì?","dung":"Xem ai biết dừng lại đúng lúc","nhieu":[{"c":"Xem ai may vá khéo hơn","vi":"Khéo hay vụng thì chim không để ý, chỉ có to hay nhỏ mới thành chuyện."},{"c":"Xem ai chạy nhanh hơn","vi":"Hai anh em không thi chạy, chim cõng cả hai."}],"goi_y":["Hai anh em cùng nghe một câu. Ai làm đúng, ai làm quá?"],"giai":["Người em may đúng ba gang rồi về, nên bình yên.","Người anh không biết dừng, nên mất cả vàng lẫn mình."],"doc":[3,4,5,6],
+          "khac": [
+            {"de":"Vì sao người xưa để người em **đem của giúp bà con**, không dừng ở chỗ có vàng?","dung":"Để thấy người em giàu mà vẫn tốt","nhieu":[{"c":"Để thấy vàng bạc không quý","vi":"Vàng vẫn quý, nhờ có vàng mới giúp được bà con."},{"c":"Để thấy người em tiêu hoang","vi":"Giúp người nghèo không phải là tiêu hoang."}],"goi_y":["Nếu người em giàu rồi giữ hết một mình thì ta còn quý không?"],"giai":["Có của mà vẫn thương người thì mới đáng được thưởng.","Người xưa mong người giàu cũng biết nghĩ tới người nghèo."],"doc":[4]}
+          ] }
+      ]
+    }
+  ]
+}

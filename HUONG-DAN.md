@@ -16,7 +16,7 @@ Cài lên iPad, làm một lần:
 
 1. Bật Wi-Fi, mở địa chỉ của app bằng **Safari** (không dùng Chrome).
 2. Chạm nút **Chia sẻ**, chọn **Thêm vào MH chính**, rồi **Thêm**.
-3. Mở app từ biểu tượng Học Tốt khi còn mạng, gõ tên của cháu, rồi để yên tới khi hiện dòng **Đã tải đủ bài. Giờ tắt mạng vẫn học được.** Lần đầu tải khoảng 75 MB, thường mất 2 đến 8 phút, nhớ để màn hình sáng. Lỡ tắt giữa chừng thì lần mở sau tải tiếp.
+3. Mở app từ biểu tượng Học Tốt khi còn mạng, gõ tên của cháu, rồi để yên tới khi hiện dòng **Đã tải đủ bài. Giờ tắt mạng vẫn học được.** Lần đầu tải khoảng 85 MB, thường mất 2 đến 9 phút, nhớ để màn hình sáng. Lỡ tắt giữa chừng thì lần mở sau tải tiếp.
 4. Tắt Wi-Fi, mở lại app, vào nghe thử một bài. Có tiếng là đã xong. Bật lại Wi-Fi.
 
 Tên và kết quả học chỉ nằm trong iPad này, trừ khi bật "Bố mẹ xem từ xa" (mục 4).
@@ -110,7 +110,17 @@ Cần nhớ:
 - Chấm bài viết tay ngay trên iPad cũng được, ở mục **Bài viết**. Con không chụp được ảnh thì vẫn nộp, bố mẹ mở vở ra xem rồi chấm ở đây.
 - Quên mã: ở màn nhập mã, chạm 10 lần vào dòng chữ "Nhập mã phụ huynh" để đặt mã mới.
 
-## 8. Tự sửa một câu
+## 8. Sách Ngữ văn trên iPad
+
+Vài đề viết vở môn Văn bảo con **mở sách Ngữ văn, trang mấy**. Con có sách giấy thì dùng sách giấy. Không có thì chép bản PDF vào iPad một lần, sau đó đọc không cần mạng:
+
+1. Tám cuốn nằm ở thư mục `Sách Ngữ văn 6-9`, cạnh thư mục dự án trên máy tính. Đưa hai cuốn cần trước lên iCloud Drive hoặc Google Drive: lớp 6 tập một và lớp 7 tập một.
+2. Trên iPad, mở file ấy, chạm **Chia sẻ**, chọn **Sách** (Books).
+3. Tắt Wi-Fi, mở thử trong app Sách.
+
+Mỗi phần viết vở luôn có đề khác dùng bài sẵn trong app, nên chưa chép sách vẫn học được. Đừng để sách trong thư mục dự án này, vì thư mục này được đẩy lên mạng công khai.
+
+## 9. Tự sửa một câu
 
 1. Mở file của chặng, ví dụ `noi-dung/toan/lop-6/ps1.json`, sửa chữ hoặc số. Đừng đổi `id`, vì kết quả của cháu gắn với mã đó.
 2. Có sửa lời thầy giảng thì bấm đúp **Tao-giong.cmd**.

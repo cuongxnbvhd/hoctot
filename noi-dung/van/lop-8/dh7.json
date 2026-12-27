@@ -1,0 +1,124 @@
+{
+  "id": "dh7", "ten": "Đọc văn nghị luận", "lop": 8, "sgk": "Ngữ văn 7, tập hai, Bài 8; Ngữ văn 8, tập một, Bài 3", "mo_ta": "Tháo bài nghị luận như tháo cái bàn, rồi vẽ bản đồ để khỏi lạc.",
+  "y": [
+    {
+      "id": "a",
+      "ten": "Mặt bàn và những cái chân",
+      "bai": { "ten": "Lời xin lỗi không làm ta bé đi", "nguon": "Bài viết riêng cho app", "doan": [
+        "Nhiều bạn nghĩ rằng xin lỗi là thua, là mất mặt. Tôi thì tin ngược lại: biết xin lỗi làm ta lớn hơn.",
+        "Trước hết, xin lỗi cần lòng dũng cảm. Cãi thì dễ, đổ cho người khác còn dễ hơn. Đứng trước mặt bạn mà nói “tớ sai rồi” thì tim đập, mặt nóng ran. Việc khó như thế, người nhát không làm được.",
+        "Thứ hai, lời xin lỗi giữ lại những điều quý. Có lần, tôi làm gãy cây bút mà bạn thân được bố tặng, rồi im lặng. Hai đứa không nhìn nhau suốt một tháng. Khi tôi dám nói lời xin lỗi, bạn chỉ bảo: “Tớ đợi câu ấy mãi.” Cây bút không lành lại, nhưng tình bạn thì lành.",
+        "Tất nhiên, xin lỗi cho xong rồi hôm sau lại làm y như cũ thì chẳng ích gì. Xin lỗi thật phải đi kèm với sửa lỗi.",
+        "Vậy nên, lần tới khi làm sai, bạn đừng sợ mình bé đi. Người dám nhận lỗi mới là người đang lớn."
+      ] },
+      "giang": [
+        {"xoa":true,"noi":"Lên xe về quê, Nam với anh trai tranh nhau ghế cạnh cửa sổ. Anh hét to hơn. Bố chỉ hỏi một câu: vì sao con phải ngồi đó?","bang":"Bố: “**Vì sao** con phải ngồi đó?”","dang":"chao"},
+        {"noi":"Theo em, bố sẽ cho ai ngồi ghế ấy?","dang":"nghi","doan":true,"chon":["Người nói có lí hơn","Người hét to hơn"],"dap":["Bố công bằng thế chứ. Nam bảo con hay say xe, lần trước nôn ra áo anh. Thế là được ghế.","Hét to thì bố chỉ thêm đau đầu thôi. Nam bảo con hay say xe, lần trước nôn ra áo anh. Thế là được ghế."]},
+        {"xoa":true,"noi":"Bài văn nghị luận cũng làm việc ấy. Nó muốn mình tin một điều, và đưa ra lí để mình tin.","bang":"**Văn nghị luận:** muốn người đọc **tin** một điều,\nnên đưa ra lí lẽ, bằng chứng"},
+        {"xoa":true,"noi":"Em hình dung một cái bàn. Mặt bàn là vấn đề bài đang bàn. Sách gọi là luận đề.","bang":"**Luận đề** = mặt bàn\n(cả bài bàn chuyện gì, muốn ta tin điều gì)"},
+        {"xoa":true,"noi":"Mặt bàn không tự đứng được, phải có chân. Mỗi cái chân là một ý lớn, gọi là luận điểm.","bang":"**Luận điểm** = chân bàn\n(mỗi ý lớn đỡ cho luận đề)"},
+        {"xoa":true,"noi":"Chân bàn lại phải bắt đinh cho chắc. Có hai loại đinh, là lí lẽ và bằng chứng.","bang":"**Lí lẽ:** lời giải thích vì sao\n**Bằng chứng:** việc thật, người thật, con số"},
+        {"xoa":true,"noi":"Mình tháo thử một cái bàn nhỏ. Em tìm xem đâu là mặt bàn, đâu là chân, đâu là đinh.","bang":"Nên ăn sáng trước khi đi học. Ăn sáng giúp ta học vào hơn, vì đói thì đầu óc chỉ nghĩ tới bánh mì. Hôm qua nhịn, tiết hai em đã ngủ gật.","cho":9,"dang":"nghi"},
+        {"xoa":true,"noi":"Mặt bàn là nên ăn sáng. Chân bàn là giúp ta học vào hơn. Còn hai cái đinh, em xem trên bảng.","bang":"**Luận đề:** nên ăn sáng trước khi đi học\n**Luận điểm:** ăn sáng giúp học vào hơn\n**Lí lẽ:** đói thì chỉ nghĩ tới bánh mì\n**Bằng chứng:** hôm qua nhịn, tiết hai ngủ gật","dang":"mung"},
+        {"xoa":true,"noi":"Khó nhất là phân biệt lí lẽ với bằng chứng. Mẹo đây: việc ấy đã xảy ra rồi, đếm được, chỉ ra được, thì là bằng chứng.","bang":"Đã **xảy ra**, chỉ ra được → **bằng chứng**\nLời **giải thích** → **lí lẽ**"},
+        {"xoa":true,"noi":"Em thử nhé. Câu nào là bằng chứng?","bang":"Luận điểm: **Đọc sách giúp ta kể chuyện hay hơn.**","chon":["Vì sách cho ta nhiều từ mới","Ai cũng nên đọc sách mỗi ngày","Lan đọc hết mười cuốn, thi kể chuyện được giải"],"dung":2,"khen":"Chỉ trúng cái đinh chắc nhất rồi! Có Lan, có giải, việc đã xảy ra.","khen_lai":"Giờ thì đúng. Chuyện của Lan đã xảy ra, ai cũng kiểm được.","sua":["Câu ấy có chữ vì, đang giải thích, nên là lí lẽ. Em tìm việc đã xảy ra rồi nhé.","Câu ấy là lời khuyên thôi. Em tìm việc đã xảy ra rồi, có người thật nhé.",null]},
+        {"xoa":true,"noi":"Tìm luận điểm thì để ý mấy chữ đứng đầu đoạn. Trước hết, thứ hai, hơn nữa, cuối cùng. Mỗi chữ thường báo một cái chân.","bang":"**Biển báo luận điểm:**\nTrước hết… Thứ hai… Hơn nữa… Cuối cùng…"},
+        {"xoa":true,"noi":"Mặt bàn, chân bàn, đinh. Gặp bài nghị luận nào em cũng tháo ra được, mà tháo ra được thì cãi lại cũng được đấy.","bang":"**Mặt bàn** → mấy **chân**? → mỗi chân có **đinh** gì?","dang":"leo"}
+      ],
+      "ghi_nho": [
+        "**Luận đề**: cả bài bàn chuyện gì, muốn ta tin điều gì. **Luận điểm**: mỗi ý lớn đỡ cho luận đề.",
+        "**Lí lẽ** là lời giải thích vì sao. **Bằng chứng** là việc thật, người thật, con số.",
+        "Biển báo luận điểm: **trước hết, thứ hai, hơn nữa, cuối cùng**."
+      ],
+      "cau": [
+        {"id":"a1","dang":"ghep","muc":1,"de":"Mỗi thứ trong bài nghị luận giống **phần nào của cái bàn**?","cap":[["luận đề","mặt bàn"],["luận điểm","chân bàn"],["lí lẽ, bằng chứng","đinh bắt chân bàn"]],"goi_y":["Cái gì ở trên cùng, cái gì đỡ, cái gì giữ cho chắc?"],"giai":["Luận đề trùm cả bài: mặt bàn. Luận điểm đỡ: chân.","Lí lẽ, bằng chứng giữ cho chắc: đinh."],
+          "khac": [
+            {"de":"Ghép mỗi tên gọi với **việc** của nó.","cap":[["luận đề","điều cả bài muốn ta tin"],["luận điểm","một ý lớn đỡ cho bài"],["lí lẽ","lời giải thích vì sao"],["bằng chứng","việc thật, con số"]],"goi_y":["Nhớ cái bàn: mặt, chân, rồi tới đinh."],"giai":["Mặt bàn là điều cả bài muốn nói, chân là ý lớn.","Đinh có hai loại: giải thích và việc thật."]}
+          ] },
+        {"id":"a2","dang":"chon","muc":2,"de":"Luận điểm: “Trồng cây làm sân trường mát hơn.” Câu nào là **bằng chứng**?","dung":"Từ khi có hàng phượng, giờ chơi hết nắng","nhieu":[{"c":"Vì lá cây che bớt ánh nắng","vi":"Có chữ “Vì”, đang giải thích: đây là lí lẽ."},{"c":"Chúng ta hãy cùng trồng cây","vi":"Đây là lời kêu gọi, không phải bằng chứng."}],"goi_y":["Tìm việc đã xảy ra, chỉ ra được."],"giai":["Hàng phượng có thật, giờ chơi hết nắng là việc đã xảy ra.","Đó là bằng chứng."],
+          "khac": [
+            {"de":"Luận điểm: “Trồng cây làm sân trường mát hơn.” Câu nào là **lí lẽ**?","dung":"Vì tán lá che bớt nắng cho sân","nhieu":[{"c":"Sân lớp tớ có ba cây bàng, trưa nào cũng mát","vi":"Việc có thật, đếm được: đây là bằng chứng."},{"c":"Chúng ta hãy cùng trồng cây","vi":"Đây là lời kêu gọi, chưa giải thích gì."}],"goi_y":["Tìm lời giải thích vì sao."],"giai":["“Vì tán lá che bớt nắng” cho biết tại sao mát.","Đó là lí lẽ."]}
+          ] },
+        {"id":"a3","dang":"chon","muc":1,"de":"**Luận đề** của bài nằm ở câu nào?","dung":"“Biết xin lỗi làm ta lớn hơn.”","nhieu":[{"c":"“Nhiều bạn nghĩ rằng xin lỗi là thua.”","vi":"Đây là ý của nhiều bạn. Người viết “tin ngược lại”."},{"c":"“Hai đứa không nhìn nhau suốt một tháng.”","vi":"Đây là một việc nhỏ trong đoạn 3."}],"goi_y":["Đọc đoạn 1. Người viết muốn ta tin điều gì?"],"giai":["Sau chữ “Tôi thì tin ngược lại” là điều người viết muốn nói.","Cả bài đỡ cho câu ấy."],"doc":[1],
+          "khac": [
+            {"de":"Bài này **bàn về chuyện gì**?","dung":"Việc biết nói lời xin lỗi","nhieu":[{"c":"Cách giữ bút cho bền","vi":"Cây bút gãy chỉ là một ví dụ ở đoạn 3."},{"c":"Cách cãi nhau cho thắng","vi":"Đoạn 2 có nhắc cãi nhau, nhưng để so với xin lỗi."}],"goi_y":["Đọc tên bài và đoạn 1."],"giai":["Đoạn nào cũng nói tới lời xin lỗi.","Đó là chuyện cả bài đang bàn."],"doc":[1]}
+          ] },
+        {"id":"a4","dang":"ghep","muc":2,"de":"Mỗi đoạn làm **việc gì** trong bài?","cap":[["Đoạn 1","nêu luận đề"],["Đoạn 2","xin lỗi cần dũng cảm"],["Đoạn 3","xin lỗi giữ được điều quý"],["Đoạn 4","nhắc phải sửa lỗi"]],"goi_y":["Đoạn 2, 3 đọc câu đầu. Đoạn 1, 4 đọc cả câu cuối."],"giai":["Đoạn 1 là mặt bàn, đoạn 2 và 3 là hai cái chân.","Đoạn 4 dặn thêm: xin lỗi phải đi cùng sửa lỗi."],"doc":[1,2,3,4],
+          "khac": [
+            {"de":"Mỗi câu dưới đây là **gì** trong bài?","cap":[["“Biết xin lỗi làm ta lớn hơn”","luận đề"],["“Xin lỗi cần lòng dũng cảm”","luận điểm"],["“Việc khó như thế, người nhát không làm được”","lí lẽ"],["Chuyện làm gãy cây bút của bạn","bằng chứng"]],"goi_y":["Mặt bàn, chân bàn, lời giải thích hay việc đã xảy ra?"],"giai":["Đoạn 1 nêu luận đề, câu đầu đoạn 2 là luận điểm.","Câu cuối đoạn 2 giải thích, chuyện cây bút là việc thật."],"doc":[1,2,3]}
+          ] },
+        {"id":"a5","dang":"chon","muc":2,"de":"Chuyện **làm gãy cây bút** đỡ cho luận điểm nào?","dung":"Lời xin lỗi giữ lại những điều quý","nhieu":[{"c":"Xin lỗi cần lòng dũng cảm","vi":"Luận điểm này ở đoạn 2, chuyện cây bút thì ở đoạn 3."},{"c":"Xin lỗi phải đi kèm sửa lỗi","vi":"Ý này ở đoạn 4, chuyện cây bút thì ở đoạn 3."}],"goi_y":["Chuyện cây bút nằm ở đoạn mấy? Đọc câu đầu đoạn ấy."],"giai":["Đoạn 3 mở bằng: “lời xin lỗi giữ lại những điều quý”.","Cây bút không lành, nhưng tình bạn thì lành."],"doc":[3],
+          "khac": [
+            {"de":"Người viết dùng **lí lẽ** nào để nói xin lỗi cần dũng cảm?","dung":"Nhận lỗi trước mặt bạn khó hơn cãi","nhieu":[{"c":"Bạn thân đã đợi câu ấy mãi","vi":"Đây là lời của người bạn ở đoạn 3."},{"c":"Xin lỗi xong lại làm y như cũ","vi":"Đây là điều đoạn 4 không đồng ý."}],"goi_y":["Đọc đoạn 2. Việc gì dễ, việc gì khó?"],"giai":["Cãi thì dễ, đổ lỗi còn dễ hơn, nhận sai mới khó.","Làm được việc khó là dũng cảm."],"doc":[2]}
+          ] },
+        {"id":"a6","dang":"chon","muc":3,"de":"Bỏ **đoạn 4** đi, người đọc có thể cãi lại thế nào?","dung":"“Vậy cứ xin lỗi rồi lại làm sai tiếp à?”","nhieu":[{"c":"“Vậy xin lỗi có cần dũng cảm đâu?”","vi":"Đoạn 2 đã trả lời chuyện dũng cảm rồi, bỏ đoạn 4 vẫn còn."},{"c":"“Vậy tình bạn có lành lại đâu?”","vi":"Đoạn 3 đã kể tình bạn lành lại rồi, bỏ đoạn 4 vẫn còn."}],"goi_y":["Đoạn 4 nhắc điều gì? Không nhắc thì người ta hỏi vặn chỗ nào?"],"giai":["Đoạn 4 chặn trước câu hỏi vặn: xin lỗi suông thì sao.","Nhờ thế lập luận chắc hơn."],"doc":[4],
+          "khac": [
+            {"de":"Người viết nhắc ý **“xin lỗi là thua”** ngay câu đầu để làm gì?","dung":"Để nói lại rằng nghĩ thế là chưa đúng","nhieu":[{"c":"Để khuyên ta đừng xin lỗi ai","vi":"Câu ngay sau là “Tôi thì tin ngược lại”."},{"c":"Để khoe mình chưa bao giờ thua","vi":"Bài kể cả chuyện người viết đã làm sai."}],"goi_y":["Đọc tiếp câu thứ hai."],"giai":["Nêu ý của người khác trước, rồi mới nói ý mình.","Người đang nghĩ “xin lỗi là thua” sẽ thấy bài viết cho mình."],"doc":[1]}
+          ] },
+        {"id":"a7","dang":"tim-loi","muc":3,"khong_kiem":true,"de":"Nam muốn **thêm bằng chứng** cho luận điểm “xin lỗi giữ lại những điều quý”. Dòng nào **không dùng được**?","dong":["Hà xin lỗi em, hai chị em lại chơi với nhau.","Lan xin lỗi cô, cô càng quý Lan hơn.","Minh rất thích sưu tầm bút máy đẹp.","Bố xin lỗi con vì lỡ hẹn, con lại cười."],"sai":2,"sua":"Minh **xin lỗi bạn vì làm hỏng bút, hai bạn lại thân nhau**.","vi":["Dùng được: giữ lại tình chị em.","Dùng được: giữ lại lòng quý mến của cô.",null,"Dùng được: giữ lại niềm vui của hai bố con."],"goi_y":["Bằng chứng phải có hai thứ: lời xin lỗi, và điều quý được giữ lại."],"giai":["Chuyện Minh thích bút không có lời xin lỗi nào.","Bằng chứng phải đỡ đúng luận điểm."],"doc":[3],
+          "khac": [
+            {"khong_kiem":true,"de":"Hà **tóm lại bài đọc**. Dòng nào **sai với bài**?","dong":["Người viết tin rằng biết xin lỗi làm ta lớn hơn.","Ai đã xin lỗi thì không cần sửa lỗi nữa.","Người viết từng làm gãy bút của bạn thân.","Nhận lỗi khó hơn cãi, nên cần dũng cảm."],"sai":1,"sua":"Xin lỗi thật **phải đi kèm với sửa lỗi**.","vi":["Đúng với đoạn 1.",null,"Đúng với đoạn 3.","Đúng với đoạn 2."],"goi_y":["Tìm dòng nói ngược với đoạn 4."],"giai":["Đoạn 4: “Xin lỗi thật phải đi kèm với sửa lỗi”.","Dòng ấy nói ngược hẳn lại."],"doc":[1,2,3,4]}
+          ] }
+      ]
+    },
+    {
+      "id": "b",
+      "ten": "Vẽ bản đồ một bài văn",
+      "bai": { "ten": "Tinh thần yêu nước của nhân dân ta", "tg": "Hồ Chí Minh", "doan": [
+        "Dân ta có một lòng nồng nàn yêu nước. Đó là một truyền thống quý báu của ta. Từ xưa đến nay, mỗi khi Tổ quốc bị xâm lăng, thì tinh thần ấy lại sôi nổi, nó kết thành một làn sóng vô cùng mạnh mẽ, to lớn, nó lướt qua mọi sự nguy hiểm, khó khăn, nó nhấn chìm tất cả lũ bán nước và lũ cướp nước.",
+        "Lịch sử ta đã có nhiều cuộc kháng chiến vĩ đại chứng tỏ tinh thần yêu nước của dân ta. Chúng ta có quyền tự hào vì những trang lịch sử vẻ vang thời đại Bà Trưng, Bà Triệu, Trần Hưng Đạo, Lê Lợi, Quang Trung,… Chúng ta phải ghi nhớ công lao của các vị anh hùng dân tộc, vì các vị ấy là tiêu biểu của một dân tộc anh hùng.",
+        "Đồng bào ta ngày nay cũng rất xứng đáng với tổ tiên ta ngày trước. Từ các cụ già tóc bạc đến các cháu nhi đồng trẻ thơ, từ những kiều bào ở nước ngoài đến những đồng bào ở vùng tạm bị chiếm, từ nhân dân miền ngược đến miền xuôi, ai cũng một lòng nồng nàn yêu nước, ghét giặc. Từ những chiến sĩ ngoài mặt trận chịu đói mấy ngày để bám sát lấy giặc đặng tiêu diệt giặc, đến những công chức ở hậu phương nhịn ăn để ủng hộ bộ đội, từ những phụ nữ khuyên chồng con đi tòng quân mà mình thì xung phong giúp việc vận tải, cho đến các bà mẹ chiến sĩ săn sóc yêu thương bộ đội như con đẻ của mình. Từ những nam nữ công nhân và nông dân thi đua tăng gia sản xuất, không quản khó nhọc để giúp một phần vào kháng chiến, cho đến những đồng bào điền chủ quyên đất ruộng cho Chính phủ,… Những cử chỉ cao quý đó, tuy khác nhau nơi việc làm, nhưng đều giống nhau nơi lòng nồng nàn yêu nước.",
+        "Tinh thần yêu nước cũng như các thứ của quý. Có khi được trưng bày trong tủ kính, trong bình pha lê, rõ ràng dễ thấy. Nhưng cũng có khi cất giấu kín đáo trong rương, trong hòm. Bổn phận của chúng ta là làm cho những của quý kín đáo ấy đều được đưa ra trưng bày. Nghĩa là phải ra sức giải thích, tuyên truyền, tổ chức, lãnh đạo, làm cho tinh thần yêu nước của tất cả mọi người đều được thực hành vào công việc yêu nước, công việc kháng chiến."
+      ], "chu": [["xâm lăng","đem quân sang cướp nước"],["kiều bào","người Việt Nam sống ở nước ngoài"],["hậu phương","vùng ở phía sau, không trực tiếp đánh giặc"],["tòng quân","đi bộ đội"],["điền chủ","người có nhiều ruộng đất"],["bổn phận","việc mình phải làm"]] },
+      "giang": [
+        {"xoa":true,"noi":"Cả nhà vào công viên, em Lan muốn xem voi. Đi vòng ba lượt vẫn quay lại chỗ bán kem. Bố bèn ra cổng, chụp lại tấm bản đồ.","bang":"Ba vòng công viên,\nvẫn về **chỗ bán kem**","dang":"chao"},
+        {"noi":"Tấm bản đồ ấy có vẽ từng cái cây, từng cái ghế không nhỉ?","dang":"nghi","doan":true,"chon":["Không, chỉ vẽ lối đi","Có, vẽ hết"],"dap":["Đúng, vẽ hết thì ai mà xem nổi. Chỉ vẽ cái chính thôi.","Vẽ hết thì tấm bản đồ to bằng cả công viên mất. Người ta chỉ vẽ cái chính thôi."]},
+        {"xoa":true,"noi":"Bài nghị luận dài cũng dễ lạc như thế. Mình vẽ cho nó một tấm bản đồ, chỉ ghi ý lớn. Đó là sơ đồ bài.","bang":"**Sơ đồ bài** = bản đồ:\nchỉ ghi ý lớn, bỏ chi tiết"},
+        {"xoa":true,"noi":"Bước một. Mỗi đoạn, em đọc kĩ câu đầu và câu cuối. Ý lớn hay nằm ở đấy lắm.","bang":"**Bước 1:** đọc câu **đầu** và câu **cuối** mỗi đoạn"},
+        {"xoa":true,"noi":"Thử một đoạn nhé. Ý lớn là gì? Em gói lại trong mấy chữ thôi.","bang":"Đi bộ giúp người khoẻ ra. Chân chắc hơn, ngủ ngon hơn. Ông em đi bộ mỗi sáng, mười năm nay chẳng ốm trận nào.","cho":7,"dang":"nghi"},
+        {"xoa":true,"noi":"Đi bộ thì khoẻ. Bốn chữ, đủ rồi. Chân chắc, ngủ ngon, chuyện ông, đều là chi tiết, để lại trong bài.","bang":"→ **Đi bộ thì khoẻ**\n~~chân chắc, ngủ ngon, ông đi bộ mười năm~~","dang":"mung"},
+        {"xoa":true,"noi":"Bước hai. Tìm luận đề, câu trùm lên cả bài. Nó hay ở đoạn đầu, có khi để tới đoạn cuối.","bang":"**Bước 2:** tìm **luận đề**, ghi lên trên cùng"},
+        {"xoa":true,"noi":"Bước ba. Mỗi đoạn, em hỏi: đoạn này làm gì cho luận đề? Nêu ra, chứng minh, hay kêu gọi?","bang":"**Bước 3:** mỗi đoạn làm việc gì?\nnêu ý, chứng minh, kêu gọi…"},
+        {"xoa":true,"noi":"Thế là có bản đồ. Em nhìn xem, cả một bài văn nằm gọn trong bốn dòng.","bang":"**Nên đi bộ tới trường**\n↳ đoạn 1: nêu ý\n↳ đoạn 2: đi bộ thì khoẻ\n↳ đoạn 3: đi bộ đỡ tắc đường, kêu gọi các bạn"},
+        {"xoa":true,"noi":"Em thử gói đoạn này. Ghi gì lên bản đồ?","bang":"Đi bộ còn vui nữa. Hôm thì gặp chú mèo ngủ trên tường, hôm thì cùng bạn đá lon sữa bò. Quãng đường cứ ngắn lại.","chon":["Đi bộ thì vui","Chú mèo ngủ trên tường","Đá lon sữa bò"],"dung":0,"khen":"Gói gọn ghê! Nhìn bốn chữ ấy là nhớ ra cả đoạn.","khen_lai":"Sửa khéo đấy. Con mèo với cái lon chỉ để cho thấy đi bộ vui.","sua":[null,"Chú mèo chỉ là một chi tiết thôi. Em đọc lại câu đầu đoạn xem đoạn này nói điều gì.","Cái lon chỉ là một chi tiết thôi. Em đọc lại câu đầu đoạn xem đoạn này nói điều gì."]},
+        {"xoa":true,"noi":"Vẽ xong thì thử lại. Che bài đi, nhìn bản đồ mà kể. Kể trôi là bản đồ tốt. Tắc chỗ nào, vẽ lại chỗ ấy.","bang":"**Thử lại:** che bài, nhìn sơ đồ mà kể"},
+        {"xoa":true,"noi":"Bài hôm nay của Bác Hồ, viết giữa lúc cả nước đánh Pháp. Bốn đoạn thôi. Em vừa đọc vừa vẽ nhé.","bang":"Câu đầu, câu cuối → **ý lớn** → tìm **luận đề** → mỗi đoạn **làm gì**?","dang":"leo"}
+      ],
+      "ghi_nho": [
+        "**Sơ đồ bài** như bản đồ: chỉ ghi ý lớn, mỗi đoạn vài chữ.",
+        "Ba bước: đọc **câu đầu, câu cuối** mỗi đoạn; tìm **luận đề**; hỏi mỗi đoạn **làm việc gì**.",
+        "Thử lại: che bài, nhìn sơ đồ mà **kể được** là đúng."
+      ],
+      "cau": [
+        {"id":"b1","dang":"chon","muc":1,"de":"“Nuôi chó dạy ta biết lo cho kẻ khác. Sáng phải cho ăn, chiều phải dắt đi dạo, trời lạnh phải lót thêm chăn.”\nGhi gì lên **sơ đồ**?","dung":"Nuôi chó: biết lo cho kẻ khác","nhieu":[{"c":"Trời lạnh phải lót chăn","vi":"Đây là một chi tiết. Em đọc lại câu đầu."},{"c":"Buổi chiều dắt chó đi dạo","vi":"Đây là một chi tiết. Em đọc lại câu đầu."}],"goi_y":["Câu nào trùm lên các câu còn lại?"],"giai":["Cho ăn, dắt đi, lót chăn đều là lo cho con chó.","Câu đầu gói hết các việc ấy."],
+          "khac": [
+            {"de":"“Sáng thì tắc ở ngã tư, trưa thì tắc trước cổng chợ, tan học lại tắc trước cổng trường. Phố em lúc nào cũng tắc đường.”\nGhi gì lên **sơ đồ**?","dung":"Phố em hay tắc đường","nhieu":[{"c":"Buổi trưa tắc trước cổng chợ","vi":"Đây là một chi tiết. Em đọc lại câu cuối."},{"c":"Cổng trường lúc tan học","vi":"Đây là một chi tiết. Em đọc lại câu cuối."}],"goi_y":["Câu nào trùm lên các câu còn lại? Có thể là câu cuối."],"giai":["Ngã tư, cổng chợ, cổng trường đều là chỗ tắc.","Câu cuối gói hết lại."]}
+          ] },
+        {"id":"b2","dang":"sap-xep","muc":2,"de":"Muốn **vẽ sơ đồ** một bài nghị luận, em làm theo thứ tự nào?","buoc":["Đọc câu đầu, câu cuối mỗi đoạn","Gói mỗi đoạn thành vài chữ","Che bài, nhìn sơ đồ kể lại"],"goi_y":["Phải đọc rồi mới gói được, có sơ đồ rồi mới thử được."],"giai":["Đọc để tìm ý lớn, rồi gói lại.","Cuối cùng che bài, thử kể theo sơ đồ."],
+          "khac": [
+            {"de":"Xếp các ý thành một **sơ đồ bài nghị luận** hợp lí, từ mở tới kết.","buoc":["Nên để dành tiền tiêu vặt","Để dành thì có tiền lúc cần","Như Nam để dành, mua được bóng","Vậy từ hôm nay ta nuôi lợn đất"],"goi_y":["Nêu ý, giải thích, bằng chứng, rồi kêu gọi."],"giai":["Đầu tiên là luận đề, rồi tới lí lẽ.","Chuyện của Nam là bằng chứng, cuối cùng là lời kêu gọi."]}
+          ] },
+        {"id":"b3","dang":"chon","muc":1,"de":"Câu nào là **luận đề** của bài?","dung":"“Dân ta có một lòng nồng nàn yêu nước.”","nhieu":[{"c":"“Có khi được trưng bày trong tủ kính…”","vi":"Đây là một hình ảnh so sánh ở đoạn 4."},{"c":"“Chúng ta phải ghi nhớ công lao…”","vi":"Đây là lời nhắc trong đoạn 2."}],"goi_y":["Đọc câu đầu tiên của bài."],"giai":["Câu mở đầu nêu ngay điều cả bài muốn nói.","Ba đoạn sau đều đỡ cho câu ấy."],"doc":[1],
+          "khac": [
+            {"de":"Đoạn 1 ví tinh thần yêu nước với **cái gì**?","dung":"Một làn sóng mạnh mẽ","nhieu":[{"c":"Một ngọn lửa","vi":"Trong bài không có hình ảnh ngọn lửa."},{"c":"Một bình pha lê","vi":"Bình pha lê ở đoạn 4, là chỗ bày của quý."}],"goi_y":["Đọc câu cuối đoạn 1."],"giai":["Đoạn 1: “nó kết thành một làn sóng vô cùng mạnh mẽ, to lớn”."],"doc":[1]}
+          ] },
+        {"id":"b4","dang":"ghep","muc":2,"de":"Vẽ sơ đồ: ghép mỗi đoạn với **ý lớn** của nó.","cap":[["Đoạn 1","dân ta nồng nàn yêu nước"],["Đoạn 2","yêu nước trong lịch sử"],["Đoạn 3","yêu nước ngày nay"],["Đoạn 4","việc chúng ta phải làm"]],"goi_y":["Đọc câu đầu đoạn 2 và đoạn 3, câu cuối đoạn 4."],"giai":["Nêu ý, chứng minh bằng ngày xưa, rồi bằng ngày nay.","Cuối cùng là bổn phận của chúng ta."],"doc":[1,2,3,4],
+          "khac": [
+            {"de":"Mỗi đoạn **làm việc gì** cho luận đề?","cap":[["Đoạn 1","nêu luận đề"],["Đoạn 2","chứng minh bằng ngày xưa"],["Đoạn 3","chứng minh bằng ngày nay"],["Đoạn 4","kêu gọi"]],"goi_y":["Đọc câu đầu đoạn 2 và đoạn 3, câu cuối đoạn 4."],"giai":["Đoạn 2 kể Bà Trưng, Trần Hưng Đạo. Đoạn 3 kể đồng bào ngày nay.","Đoạn 4 nói bổn phận, tức là kêu gọi."],"doc":[1,2,3,4]}
+          ] },
+        {"id":"b5","dang":"chon","muc":2,"de":"Đoạn 2 nêu **Bà Trưng, Bà Triệu, Trần Hưng Đạo…** Đó là gì trong bài nghị luận?","dung":"Bằng chứng","nhieu":[{"c":"Luận đề","vi":"Luận đề là câu mở đầu bài, nói về lòng yêu nước."},{"c":"Lời kêu gọi","vi":"Lời kêu gọi nằm ở đoạn 4."}],"goi_y":["Đó là người thật, việc thật trong lịch sử."],"giai":["Các vị anh hùng đều có thật, việc đã xảy ra.","Người thật, việc thật là bằng chứng."],"doc":[2],
+          "khac": [
+            {"de":"Đoạn 3 lặp mãi kiểu câu **“Từ… đến…”**. Để làm gì?","dung":"Cho thấy ai cũng yêu nước, không trừ ai","nhieu":[{"c":"Để chỉ đường đi từ nơi này tới nơi kia","vi":"Đây là già với trẻ, trong nước với ngoài nước, không phải đường đi."},{"c":"Để đếm số người có mặt","vi":"Đoạn văn không có con số nào."}],"goi_y":["Già, trẻ, trong nước, ngoài nước, miền ngược, miền xuôi: còn sót ai không?"],"giai":["Kể từ đầu này tới đầu kia, gom hết mọi người vào giữa.","Vì thế bằng chứng rất đầy đủ."],"doc":[3]}
+          ] },
+        {"id":"b6","dang":"chon","muc":3,"de":"Yêu nước như **của quý cất trong rương, trong hòm**. Hình ảnh ấy nói về ai?","dung":"Người yêu nước mà chưa thể hiện ra","nhieu":[{"c":"Người không yêu nước","vi":"Trong rương vẫn là của quý. Có đấy, chỉ là chưa ai thấy."},{"c":"Người giàu có, nhiều của","vi":"Của quý ở đây là lòng yêu nước, không phải vàng bạc."}],"goi_y":["Của quý trong tủ kính thì ai cũng thấy. Trong rương thì sao?"],"giai":["Có người yêu nước mà để trong lòng, chưa làm gì.","Vì thế phải giúp họ “đưa ra trưng bày”, tức là làm thành việc."],"doc":[4],
+          "khac": [
+            {"de":"Đoạn 1 dùng liền **“kết thành”, “lướt qua”, “nhấn chìm”**. Các chữ ấy cho thấy điều gì?","dung":"Sức mạnh cuồn cuộn của lòng yêu nước","nhieu":[{"c":"Biển nước ta hay có bão","vi":"Đây là so sánh. Bài đang nói lòng yêu nước, không nói biển."},{"c":"Lòng yêu nước đến rồi đi rất nhanh","vi":"Làn sóng này “nhấn chìm” quân cướp nước, đâu phải thoáng qua."}],"goi_y":["Đó là việc của làn sóng. Làn sóng ấy mạnh hay yếu?"],"giai":["Ba động từ nối nhau, sau mạnh hơn trước.","Lòng yêu nước dâng lên thì giặc nào cũng chìm."],"doc":[1]}
+          ] },
+        {"id":"b7","dang":"ghep-cau","muc":3,"de":"Ghép câu gói **cả bài** cho sơ đồ. Thừa **một** mảnh.","manh":["xưa cũng như nay","dân ta","đều nồng nàn yêu nước","nên phải biến lòng ấy thành việc làm"],"cach":["dân ta | xưa cũng như nay | đều nồng nàn yêu nước | nên phải biến lòng ấy thành việc làm","dân ta | đều nồng nàn yêu nước | xưa cũng như nay | nên phải biến lòng ấy thành việc làm"],"thua":[{"c":"chỉ khi có của quý","vi":"Của quý chỉ là hình ảnh so sánh ở đoạn 4."}],"goi_y":["Đi theo sơ đồ: đoạn 2 xưa, đoạn 3 nay, đoạn 4 việc phải làm."],"giai":["Xưa và nay là đoạn 2, đoạn 3. Yêu nước là luận đề.","Biến thành việc làm là đoạn 4."],"doc":[],
+          "khac": [
+            {"de":"Ghép câu nói **đoạn 2 và đoạn 3 để làm gì**. Thừa **một** mảnh.","manh":["hai đoạn này","nêu bằng chứng","của ngày xưa và ngày nay","để đỡ cho luận đề"],"thua":[{"c":"để kêu gọi mọi người","vi":"Kêu gọi là việc của đoạn 4."}],"goi_y":["Hai đoạn ấy kể người thật, việc thật ở những thời nào?"],"giai":["Đoạn 2 kể ngày xưa, đoạn 3 kể ngày nay.","Đều là bằng chứng đỡ cho luận đề."],"doc":[2,3]}
+          ] }
+      ]
+    }
+  ]
+}

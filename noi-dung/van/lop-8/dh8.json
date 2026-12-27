@@ -1,0 +1,122 @@
+{
+  "id": "dh8", "ten": "Văn bản thông tin", "lop": 8, "sgk": "Ngữ văn 7, tập hai, Bài 9; Ngữ văn 8, tập hai, Bài 9", "mo_ta": "Lướt đề mục mà tìm cho trúng, rồi bắt hình và số phải lên tiếng.",
+  "y": [
+    {
+      "id": "a",
+      "ten": "Đọc nhanh mà tìm trúng",
+      "bai": { "ten": "Sao la, con thú bí ẩn của Trường Sơn", "nguon": "Bài viết riêng cho app", "doan": [
+        "Có một loài thú to bằng con bê, sống ngay trong rừng nước ta, mà tới cuối thế kỉ 20 cả thế giới mới biết tới. Đó là sao la.",
+        "**Tìm ra bằng cặp sừng**\nNăm 1992, các nhà khoa học đi khảo sát rừng Vũ Quang, tỉnh Hà Tĩnh. Họ thấy trong nhà dân có mấy cặp sừng dài, thẳng, không giống sừng của loài nào đã biết. Từ đó, họ lần ra một loài thú mới.",
+        "**Hình dáng**\nSao la nặng chừng 80 đến 100 kg, lông nâu sẫm, trên mặt có những vệt trắng. Cả con đực lẫn con cái đều có hai sừng, thon và gần như song song, dài tới khoảng 50 cm.",
+        "**Nơi ở**\nSao la chỉ sống ở vùng núi Trường Sơn, giữa Việt Nam và Lào. Chúng rất nhút nhát. Năm 2013, máy ảnh đặt trong rừng Quảng Nam chụp được một con, sau 15 năm vắng bóng ở nước ta.",
+        "**Vì sao sắp mất?**\nNguy hiểm nhất là bẫy dây. Người ta đặt bẫy để bắt lợn rừng, hoẵng, nhưng sao la cũng mắc phải. Rừng lại ngày càng bị chia nhỏ. Hiện nay, sao la được xếp vào mức cực kì nguy cấp, chỉ cách tuyệt chủng trong tự nhiên một bậc."
+      ], "chu": [["khảo sát","đi xem xét tận nơi"],["nguy cấp","nguy hiểm và gấp gáp"],["tuyệt chủng","chết hết, không còn con nào"]] },
+      "giang": [
+        {"xoa":true,"noi":"Nhà mới mua nồi cơm điện. Quyển hướng dẫn dày ba mươi trang. Bố thì chỉ muốn biết nấu cháo bấm nút nào.","bang":"Quyển hướng dẫn: **30 trang**\nBố cần: **1 dòng**","dang":"chao"},
+        {"noi":"Nếu là em, em tìm thế nào?","dang":"nghi","doan":true,"chon":["Xem mục lục, tìm chữ cháo","Đọc từ trang đầu"],"dap":["Nhanh gọn. Lật mục lục, thấy chữ cháo là nhảy tới luôn.","Đọc từ đầu thì cháo nguội mất. Lật mục lục, thấy chữ cháo là nhảy tới luôn."]},
+        {"xoa":true,"noi":"Hướng dẫn, bản tin, bài giới thiệu, đều là văn bản thông tin. Nó viết ra để mình biết và để mình dùng.","bang":"**Văn bản thông tin:** viết để ta **biết** và **dùng**\n(bản tin, hướng dẫn, bài giới thiệu…)"},
+        {"xoa":true,"noi":"Đọc loại này, em khỏi phải đọc đều đều từ đầu tới cuối. Em đi ba bước.","bang":"**Bước 1:** lướt tên bài và các **đề mục**\n**Bước 2:** đoán câu trả lời ở mục nào\n**Bước 3:** vào đúng mục, tìm **chữ khoá**"},
+        {"xoa":true,"noi":"Đề mục là dòng chữ đậm, đứng đầu mỗi phần. Nó như cái biển treo trước cửa phòng.","bang":"**Đề mục** = biển treo trước cửa phòng"},
+        {"xoa":true,"noi":"Thử nhé. Câu hỏi là, mèo ngủ mấy tiếng một ngày? Bài về con mèo có bốn mục. Em vào mục nào?","bang":"**Giống mèo**\n**Thức ăn**\n**Giấc ngủ**\n**Bệnh hay gặp**","cho":5,"dang":"nghi"},
+        {"xoa":true,"noi":"Vào mục giấc ngủ. Tới nơi thì tìm chữ khoá. Hỏi mấy tiếng, vậy em đi tìm con số đứng cạnh chữ tiếng.","bang":"**Giấc ngủ**\nMèo ngủ nhiều. Một ngày, mèo lớn ngủ khoảng **12 đến 16 tiếng**.","dang":"mung"},
+        {"xoa":true,"noi":"Mỗi kiểu câu hỏi có chữ khoá riêng. Em nhìn bảng này, nhớ nó là đi tìm nhanh lắm.","bang":"hỏi **khi nào** → tìm năm, tháng\nhỏi **ở đâu** → tìm tên đất\nhỏi **bao nhiêu** → tìm con số\nhỏi **vì sao** → tìm vì, do, nên"},
+        {"xoa":true,"noi":"Tìm thấy rồi, đừng vội mừng. Đọc cả câu đã. Con số ấy có đúng là của thứ mình hỏi không?","bang":"Mèo con ngủ tới 20 tiếng.\nMèo **lớn** ngủ 12 đến 16 tiếng.\nHỏi mèo lớn mà chép 20 là sai!"},
+        {"xoa":true,"noi":"Em thử nhé. Câu hỏi là, bảo tàng mở cửa lúc mấy giờ? Em vào mục nào?","bang":"Tờ giới thiệu bảo tàng có ba mục:","chon":["Lịch sử","Giờ tham quan","Hiện vật quý"],"dung":1,"khen":"Vào đúng phòng rồi, chẳng mất công đi lòng vòng!","khen_lai":"Đúng cửa rồi đấy. Hỏi giờ thì tìm mục có chữ giờ.","sua":["Lịch sử kể bảo tàng có từ bao giờ. Mình đang cần biết giờ mở cửa cơ mà, em chọn lại nhé.",null,"Mục ấy kể về đồ trưng bày. Mình đang cần biết giờ mở cửa cơ mà, em chọn lại nhé."]},
+        {"xoa":true,"noi":"Bài đọc này viết về một người bạn em gặp suốt trên núi. Lướt đề mục trước nhé, rồi hẵng đọc kĩ.","bang":"Lướt **đề mục** → chọn **phòng** → tìm **chữ khoá** → đọc **cả câu**","dang":"leo"}
+      ],
+      "ghi_nho": [
+        "**Văn bản thông tin** viết để ta biết và dùng. Đọc: lướt **đề mục**, vào đúng mục, tìm **chữ khoá**.",
+        "Hỏi **khi nào** thì tìm năm tháng, **ở đâu** tìm tên đất, **bao nhiêu** tìm con số, **vì sao** tìm chữ vì, do, nên.",
+        "Tìm thấy rồi thì **đọc cả câu**, xem có đúng thứ mình hỏi không."
+      ],
+      "cau": [
+        {"id":"a1","dang":"ghep","muc":1,"de":"Mỗi câu hỏi thì đi tìm **chữ khoá** nào?","cap":[["Khi nào?","năm, tháng, ngày"],["Ở đâu?","tên tỉnh, tên sông"],["Bao nhiêu?","con số, đơn vị đo"],["Vì sao?","chữ vì, do, nên"]],"goi_y":["Nghĩ xem câu trả lời sẽ là thứ gì."],"giai":["Hỏi thời gian thì tìm ngày tháng, hỏi nơi thì tìm tên đất.","Hỏi lượng thì tìm số, hỏi lí do thì tìm chữ “vì”."],
+          "khac": [
+            {"de":"Mỗi câu hỏi thì vào **mục** nào?","cap":[["Đi xe nào tới vườn thú?","Đường đi"],["Vé trẻ em bao nhiêu tiền?","Giá vé"],["Mấy giờ thì đóng cửa?","Giờ mở cửa"],["Có được cho khỉ ăn không?","Nội quy"]],"goi_y":["Đọc biển trước cửa phòng, đoán trong phòng có gì."],"giai":["Xe cộ là đường đi, tiền là giá vé.","Mấy giờ là giờ mở cửa, được hay không là nội quy."]}
+          ] },
+        {"id":"a2","dang":"chon","muc":2,"de":"“Bể bơi sâu 1,2 m ở khu trẻ em và 2 m ở khu người lớn. Vé 30 000 đồng.”\nHỏi: **khu trẻ em** sâu bao nhiêu?","dung":"1,2 m","nhieu":[{"c":"2 m","vi":"Đó là khu người lớn. Đọc cả câu rồi hẵng chép."},{"c":"30 000 đồng","vi":"Đó là giá vé, không phải độ sâu."}],"goi_y":["Tìm con số đứng cạnh chữ “khu trẻ em”."],"giai":["“1,2 m ở khu trẻ em”.","Bài có ba con số, phải chọn đúng số của thứ mình hỏi."],
+          "khac": [
+            {"de":"“Tàu rời Hà Nội lúc 6 giờ, tới Vinh lúc 12 giờ, nghỉ 15 phút.”\nHỏi: tàu **tới Vinh** lúc mấy giờ?","dung":"12 giờ","nhieu":[{"c":"6 giờ","vi":"Đó là lúc tàu rời Hà Nội. Đọc cả câu rồi hẵng chép."},{"c":"15 phút","vi":"Đó là thời gian tàu nghỉ."}],"goi_y":["Tìm con số đứng cạnh chữ “tới Vinh”."],"giai":["“Tới Vinh lúc 12 giờ”.","Bài có ba con số, phải chọn đúng số của thứ mình hỏi."]}
+          ] },
+        {"id":"a3","dang":"chon","muc":1,"de":"Sao la được phát hiện **năm nào**?","dung":"1992","nhieu":[{"c":"2013","vi":"Đó là năm máy ảnh chụp được sao la ở Quảng Nam."},{"c":"1998","vi":"Bài không có số này. Em vào mục “Tìm ra bằng cặp sừng”."}],"goi_y":["Vào mục “Tìm ra bằng cặp sừng”, tìm con số chỉ năm."],"giai":["Đoạn 2: “Năm 1992, các nhà khoa học đi khảo sát rừng Vũ Quang”."],"doc":[2],
+          "khac": [
+            {"de":"Sừng sao la dài **tới khoảng bao nhiêu**?","dung":"50 cm","nhieu":[{"c":"100 kg","vi":"Đó là cân nặng của cả con."},{"c":"15 cm","vi":"Số 15 trong bài là số năm vắng bóng."}],"goi_y":["Vào mục “Hình dáng”, tìm số có đơn vị cm."],"giai":["Đoạn 3: hai sừng “dài tới khoảng 50 cm”."],"doc":[3]}
+          ] },
+        {"id":"a4","dang":"ghep","muc":2,"de":"Mỗi câu hỏi thì tìm ở **mục** nào của bài?","cap":[["Lông sao la màu gì?","Hình dáng"],["Loài này sống ở nước nào?","Nơi ở"],["Vì đâu mà sao la chết nhiều?","Vì sao sắp mất?"],["Nhờ đâu mà biết có sao la?","Tìm ra bằng cặp sừng"]],"goi_y":["Lướt các dòng chữ đậm trong bài."],"giai":["Màu lông là hình dáng, nước nào là nơi ở.","Chết nhiều là sắp mất, nhờ đâu biết là chuyện cặp sừng."],"doc":[2,3,4,5],
+          "khac": [
+            {"de":"Mỗi con số trong bài nói về **cái gì**?","cap":[["80 đến 100 kg","cân nặng"],["50 cm","độ dài của sừng"],["1992","năm phát hiện"],["15 năm","thời gian vắng bóng ở nước ta"]],"goi_y":["Tìm từng số trong bài rồi đọc cả câu."],"giai":["kg đo cân nặng, cm đo chiều dài.","1992 ở đoạn 2, 15 năm ở đoạn 4."],"doc":[2,3,4]}
+          ] },
+        {"id":"a5","dang":"chon","muc":2,"de":"Người ta **không định bắt** sao la, vì sao chúng vẫn chết?","dung":"Vì mắc vào bẫy đặt cho thú khác","nhieu":[{"c":"Vì chúng hay ra gần nhà dân","vi":"Bài viết sao la “rất nhút nhát”."},{"c":"Vì chúng tranh ăn với lợn rừng","vi":"Bài nhắc lợn rừng vì người ta đặt bẫy bắt lợn rừng."}],"goi_y":["Vào mục cuối, tìm chữ “bẫy”."],"giai":["Đoạn 5: bẫy để bắt lợn rừng, hoẵng, “nhưng sao la cũng mắc phải”."],"doc":[5],
+          "khac": [
+            {"de":"Dựa vào mục “Nơi ở”, em đoán vì sao **mãi tới năm 1992** thế giới mới biết tới sao la?","dung":"Vì chúng nhút nhát, sống trong núi sâu","nhieu":[{"c":"Vì trước đó chưa có sao la","vi":"Người dân đã có mấy cặp sừng ở trong nhà từ trước."},{"c":"Vì chúng quá bé, khó nhìn thấy","vi":"Sao la to bằng con bê, nặng tới 100 kg."}],"goi_y":["Đọc mục “Nơi ở”. Tính nết sao la thế nào?"],"giai":["Chỉ sống ở vùng núi Trường Sơn, lại rất nhút nhát.","Tới máy ảnh đặt trong rừng cũng hiếm khi chụp được."],"doc":[4]}
+          ] },
+        {"id":"a6","dang":"chon","muc":3,"de":"Bài nêu **năm, cân nặng, độ dài, tên tỉnh** rất rõ. Để làm gì?","dung":"Để thông tin đáng tin, kiểm lại được","nhieu":[{"c":"Để câu văn có vần, dễ thuộc","vi":"Đây không phải thơ, các con số có vần gì đâu."},{"c":"Để khoe người viết giỏi Toán","vi":"Số ở đây chỉ để cho biết, không phải tính toán."}],"goi_y":["“Sao la khá to” và “sao la nặng 80 đến 100 kg”: câu nào cho biết rõ hơn?"],"giai":["“Khá to” thì mỗi người nghĩ một kiểu.","Con số, tên đất thì ai cũng kiểm lại được."],"doc":[2,3,4],
+          "khac": [
+            {"de":"Người viết đặt đề mục cuối là một **câu hỏi**: “Vì sao sắp mất?” Có gì hay?","dung":"Làm người đọc tò mò, muốn đọc tiếp","nhieu":[{"c":"Vì người viết không biết câu trả lời","vi":"Ngay bên dưới, người viết trả lời rõ là do bẫy dây."},{"c":"Để người đọc tự viết câu trả lời vào","vi":"Câu trả lời có sẵn trong mục ấy rồi."}],"goi_y":["Thấy câu hỏi, trong đầu em bật ra điều gì?"],"giai":["Câu hỏi làm ta muốn biết ngay lí do.","Đọc tiếp là gặp câu trả lời."],"doc":[5]}
+          ] },
+        {"id":"a7","dang":"tim-loi","muc":3,"khong_kiem":true,"de":"Hà ghi lại bài đọc. Dòng nào **sai với bài**?","dong":["Sao la sống ở Trường Sơn, cả bên Việt Nam lẫn bên Lào.","Chỉ con đực mới có sừng.","Bẫy dây là mối nguy lớn nhất.","Năm 2013, có ảnh chụp sao la ở Quảng Nam."],"sai":1,"sua":"**Cả con đực lẫn con cái** đều có sừng.","vi":["Đúng với đoạn 4.",null,"Đúng với đoạn 5.","Đúng với đoạn 4."],"goi_y":["Với mỗi dòng, tìm đúng mục rồi so từng chữ."],"giai":["Đoạn 3: “Cả con đực lẫn con cái đều có hai sừng”.","Một chữ “chỉ” làm sai cả dòng."],"doc":[3,4,5],
+          "khac": [
+            {"khong_kiem":true,"de":"Nam ghi lại bài đọc. Dòng nào **sai với bài**?","dong":["Người ta tìm ra sao la nhờ mấy cặp sừng lạ.","Sao la nặng nhất cũng chỉ chừng 100 kg.","Sao la đã tuyệt chủng trong tự nhiên.","Rừng bị chia nhỏ cũng làm sao la khó sống."],"sai":2,"sua":"Sao la đang **cực kì nguy cấp**, chưa tuyệt chủng.","vi":["Đúng với đoạn 2.","Đúng với đoạn 3.",null,"Đúng với đoạn 5."],"goi_y":["Đọc kĩ câu cuối của bài."],"giai":["“Chỉ cách tuyệt chủng trong tự nhiên một bậc”, tức là chưa tới.","Vẫn còn kịp để giữ chúng lại."],"doc":[2,3,5]}
+          ] }
+      ]
+    },
+    {
+      "id": "b",
+      "ten": "Hình, số, sơ đồ nói gì",
+      "bai": { "ten": "Một tuần đếm túi ni lông", "nguon": "Bài viết riêng cho app", "doan": [
+        "Lớp 8A có 40 bạn. Cô chủ nhiệm giao một việc lạ: trong một tuần, mỗi sáng đếm xem cả lớp mang bao nhiêu túi ni lông tới trường.",
+        "Thứ Hai, cả lớp giật mình: 45 cái, tính ra mỗi bạn hơn một cái. Phần lớn là túi đựng xôi, đựng bánh mì. Dùng chừng mười phút là vứt.",
+        "Chiều thứ Ba, lớp bàn cách bớt. Bạn thì mang hộp cơm từ nhà, bạn thì xin cô bán xôi gói bằng lá. Từ thứ Tư, con số bắt đầu giảm hẳn.",
+        "Tới thứ Sáu chỉ còn 20 cái. Lớp trưởng dán biểu đồ ở cửa lớp, kèm một dòng: “Tuần sau, mình thử xuống 10 nhé!”"
+      ] },
+      "giang": [
+        {"xoa":true,"noi":"Nam chạy về khoe bố: con được mười điểm! Bố mừng lắm, rồi hỏi: mười trên bao nhiêu hả con?","bang":"Nam: “Con được **10** điểm!”\nBố: “10 trên **bao nhiêu**?”","dang":"chao"},
+        {"noi":"Theo em, sao bố phải hỏi thêm câu ấy?","dang":"nghi","doan":true,"chon":["Vì chưa biết thang điểm","Vì bố không tin Nam"],"dap":["Ừ. Mười trên mười thì giỏi, mười trên một trăm thì, thôi khỏi khoe.","Bố tin chứ. Nhưng mười trên mười thì giỏi, còn mười trên một trăm thì phải nói chuyện khác."]},
+        {"xoa":true,"noi":"Một con số đứng một mình thì câm. Nó chỉ nói khi được đặt cạnh số khác.","bang":"**Số đứng một mình thì câm.**\nHỏi: so với cái gì?"},
+        {"xoa":true,"noi":"Bài thông tin hay có hình, bảng, biểu đồ đi kèm. Em đọc hình trước, theo ba bước.","bang":"**1.** Đọc tên hình: hình nói về cái gì?\n**2.** Đọc đơn vị: đếm bằng gì?\n**3.** So: cao nhất, thấp nhất, tăng hay giảm?"},
+        {"xoa":true,"noi":"Thử với hình này nhé. Đây là số sách lớp Hà mượn ở thư viện. Tháng nào mượn nhiều nhất?","hinh":{"loai":"cot","ten":["Th9","Th10","Th11","Th12"],"so":["10","20","40","15"],"den":50,"buoc":10,"don_vi":"cuốn"},"cho":6,"dang":"nghi"},
+        {"xoa":true,"noi":"Tháng mười một, cột cao vọt lên, bốn mươi cuốn. Nhưng hình chỉ nói được thế thôi. Vì sao cao thế, phải hỏi bài viết.","hinh":{"loai":"cot","ten":["Th9","Th10","Th11","Th12"],"so":["10","20","40","15"],"den":50,"buoc":10,"don_vi":"cuốn","sang":[2]}},
+        {"xoa":true,"noi":"Bài viết kể: tháng mười một, trường tổ chức thi kể chuyện sách. À, ra thế. Hình nói bao nhiêu, chữ nói vì sao.","bang":"**Hình** nói: bao nhiêu, tăng hay giảm\n**Chữ** nói: vì sao","dang":"mung"},
+        {"xoa":true,"noi":"Vậy đọc loại bài này, mắt em phải chạy qua chạy lại, từ hình sang chữ, từ chữ sang hình.","bang":"Hình ↔ Chữ"},
+        {"xoa":true,"noi":"Còn sơ đồ thì có mũi tên. Mũi tên nghĩa là đi tiếp, hoặc sinh ra. Em đọc theo chiều mũi tên là hiểu.","bang":"ít cây → đất trơ → mưa cuốn đất đi → sạt lở","cho":5},
+        {"xoa":true,"noi":"Đến lượt em. Nhìn sơ đồ, cái gì sinh ra sạt lở?","bang":"ít cây → đất trơ → **mưa cuốn đất đi → sạt lở**","chon":["Sạt lở làm mưa to","Cây mọc quá nhiều","Mưa cuốn đất đi"],"dung":2,"khen":"Đi đúng chiều mũi tên rồi! Cái đứng trước sinh ra cái đứng sau.","khen_lai":"Phải rồi, mưa cuốn đất đứng ngay trước mũi tên trỏ vào sạt lở.","sua":["Em đang đi ngược mũi tên đấy. Cái đứng trước mũi tên mới là cái sinh ra nhé.","Sơ đồ ghi ít cây cơ mà. Em nhìn cái đứng ngay trước mũi tên trỏ vào sạt lở nhé.",null]},
+        {"xoa":true,"noi":"Đọc tên, đọc đơn vị, rồi so. Hình nói bao nhiêu, chữ nói vì sao. Nhớ thế là chẳng con số nào doạ được em.","bang":"Tên → Đơn vị → **So** → tìm **vì sao** trong chữ","dang":"leo"}
+      ],
+      "ghi_nho": [
+        "Đọc hình: **tên** hình, **đơn vị**, rồi **so** cao nhất, thấp nhất, tăng hay giảm.",
+        "**Hình** nói bao nhiêu, **chữ** nói vì sao. Đọc cả hai.",
+        "Sơ đồ thì đi theo **mũi tên**: cái đứng trước sinh ra cái đứng sau."
+      ],
+      "cau": [
+        {"id":"b1","dang":"chon","muc":1,"de":"Biểu đồ số cây mỗi tổ trồng. **Tổ nào trồng nhiều nhất**?","hinh":{"loai":"cot","ten":["Tổ 1","Tổ 2","Tổ 3"],"so":["20","30","10"],"den":40,"buoc":10,"don_vi":"cây"},"dung":"Tổ 2","nhieu":[{"c":"Tổ 1","vi":"Cột tổ 1 cao tới 20, còn cột khác cao hơn."},{"c":"Tổ 3","vi":"Cột tổ 3 thấp nhất đấy."}],"goi_y":["Nhìn cột cao nhất."],"giai":["Cột tổ 2 cao tới 30 cây.","Hơn tổ 1 (20 cây) và tổ 3 (10 cây)."],
+          "khac": [
+            {"de":"Biểu đồ số cây mỗi tổ trồng. **Tổ nào trồng ít nhất**?","hinh":{"loai":"cot","ten":["Tổ 1","Tổ 2","Tổ 3"],"so":["10","20","30"],"den":40,"buoc":10,"don_vi":"cây"},"dung":"Tổ 1","nhieu":[{"c":"Tổ 2","vi":"Cột tổ 2 cao hơn cột tổ 1."},{"c":"Tổ 3","vi":"Cột tổ 3 cao nhất đấy."}],"goi_y":["Nhìn cột thấp nhất."],"giai":["Cột tổ 1 chỉ tới 10 cây.","Tổ 2 trồng 20 cây, tổ 3 trồng 30 cây."]}
+          ] },
+        {"id":"b2","dang":"sap-xep","muc":2,"de":"Xếp thành **sơ đồ** nguyên nhân, kết quả: cái trước sinh ra cái sau.","buoc":["Thức khuya xem phim","Sáng dậy muộn","Ra tới bến, xe đã chạy","Tới lớp muộn giờ"],"goi_y":["Việc nào xảy ra trước, làm sinh ra việc sau?"],"giai":["Thức khuya nên dậy muộn, dậy muộn nên lỡ xe.","Lỡ xe nên tới lớp muộn."],
+          "khac": [
+            {"buoc":["Vứt rác xuống cống","Cống bị tắc","Mưa xuống, nước không thoát","Phố ngập"],"goi_y":["Việc nào xảy ra trước, làm sinh ra việc sau?"],"giai":["Rác làm tắc cống, cống tắc thì nước không thoát.","Nước không thoát nên phố ngập."]}
+          ] },
+        {"id":"b3","dang":"chon","muc":1,"de":"**Thứ Hai**, cả lớp mang bao nhiêu túi?","hinh":{"loai":"cot","ten":["T2","T3","T4","T5","T6"],"so":["45","40","30","25","20"],"den":50,"buoc":10,"don_vi":"túi"},"dung":"45 túi","nhieu":[{"c":"40 túi","vi":"40 là số bạn trong lớp, cũng là số túi của thứ Ba."},{"c":"20 túi","vi":"20 là số túi của thứ Sáu."}],"goi_y":["Nhìn cột T2, hoặc đọc đoạn 2."],"giai":["Cột T2 nằm giữa 40 và 50, tức là 45.","Đoạn 2 cũng ghi 45 cái."],"doc":[2],
+          "khac": [
+            {"de":"Ngày nào mang **ít túi nhất**?","hinh":{"loai":"cot","ten":["T2","T3","T4","T5","T6"],"so":["45","40","30","25","20"],"den":50,"buoc":10,"don_vi":"túi"},"dung":"Thứ Sáu","nhieu":[{"c":"Thứ Hai","vi":"Cột thứ Hai cao nhất đấy."},{"c":"Thứ Tư","vi":"Sau thứ Tư, cột còn thấp xuống nữa."}],"goi_y":["Nhìn cột thấp nhất trong hình."],"giai":["Cột T6 thấp nhất, còn 20 túi.","Đoạn 4 cũng ghi như thế."],"doc":[4]}
+          ] },
+        {"id":"b4","dang":"chon","muc":2,"de":"Nhìn cả năm cột, số túi **thay đổi thế nào**?","hinh":{"loai":"cot","ten":["T2","T3","T4","T5","T6"],"so":["45","40","30","25","20"],"den":50,"buoc":10,"don_vi":"túi"},"dung":"Giảm dần từ đầu tuần tới cuối tuần","nhieu":[{"c":"Tăng dần từ đầu tuần tới cuối tuần","vi":"Cột đầu cao nhất, cột cuối thấp nhất cơ mà."},{"c":"Lúc tăng, lúc giảm","vi":"Không có ngày nào cột cao hơn ngày trước nó."}],"goi_y":["Đi từ cột đầu sang cột cuối, thấy lên hay xuống?"],"giai":["45, 40, 30, 25, 20: ngày sau ít hơn ngày trước.","Tức là giảm dần."],"doc":[2,3,4],
+          "khac": [
+            {"de":"Từ ngày nào tới ngày nào, số túi **giảm mạnh nhất**?","hinh":{"loai":"cot","ten":["T2","T3","T4","T5","T6"],"so":["45","40","30","25","20"],"den":50,"buoc":10,"don_vi":"túi"},"dung":"Từ thứ Ba sang thứ Tư","nhieu":[{"c":"Từ thứ Hai sang thứ Ba","vi":"Chỉ giảm từ 45 xuống 40, tức là 5 túi."},{"c":"Từ thứ Năm sang thứ Sáu","vi":"Chỉ giảm từ 25 xuống 20, tức là 5 túi."}],"goi_y":["Tìm chỗ hai cột cạnh nhau chênh nhau nhiều nhất."],"giai":["Từ 40 xuống 30, giảm 10 túi.","Các ngày khác chỉ giảm 5 túi."],"doc":[3]}
+          ] },
+        {"id":"b5","dang":"chon","muc":2,"de":"Biểu đồ cho thấy thứ Tư giảm mạnh. **Vì sao**? Hãy tìm trong chữ.","hinh":{"loai":"cot","ten":["T2","T3","T4","T5","T6"],"so":["45","40","30","25","20"],"den":50,"buoc":10,"don_vi":"túi"},"dung":"Chiều thứ Ba, lớp bàn cách bớt túi","nhieu":[{"c":"Thứ Tư có nhiều bạn nghỉ học","vi":"Bài không nói bạn nào nghỉ học."},{"c":"Cô bán xôi nghỉ bán","vi":"Bài viết các bạn xin cô gói xôi bằng lá, tức là cô vẫn bán."}],"goi_y":["Hình nói bao nhiêu, chữ nói vì sao. Đọc đoạn 3."],"giai":["Chiều thứ Ba bàn nhau mang hộp cơm, gói xôi bằng lá.","Nên từ thứ Tư, số túi giảm hẳn."],"doc":[3],
+          "khac": [
+            {"de":"Đoạn 2 viết **“mỗi bạn hơn một cái”**. Lấy đâu ra điều ấy?","hinh":{"loai":"cot","ten":["T2","T3","T4","T5","T6"],"so":["45","40","30","25","20"],"den":50,"buoc":10,"don_vi":"túi"},"dung":"So 45 cái túi với 40 bạn","nhieu":[{"c":"So thứ Hai với thứ Sáu","vi":"So hai ngày thì biết giảm bao nhiêu, không biết mỗi bạn mấy cái."},{"c":"Đếm số túi đựng xôi","vi":"Bài không ghi riêng có bao nhiêu túi xôi."}],"goi_y":["Số đứng một mình thì câm. 45 được đặt cạnh số nào?"],"giai":["Lớp có 40 bạn mà tới 45 túi.","Nên tính ra mỗi bạn hơn một cái."],"doc":[1,2]}
+          ] },
+        {"id":"b6","dang":"ghep-cau","muc":3,"de":"Ghép câu **nói lại biểu đồ**, có cả số lẫn lí do. Thừa **một** mảnh.","manh":["số túi giảm","từ 45 xuống 20","vì các bạn","mang hộp từ nhà"],"cach":["vì các bạn | mang hộp từ nhà, | số túi giảm | từ 45 xuống 20"],"thua":[{"c":"vì cô phạt","vi":"Bài không kể cô phạt ai cả."}],"goi_y":["Cái gì thay đổi, từ đâu tới đâu, vì sao?"],"giai":["Hình cho biết từ 45 xuống 20.","Chữ cho biết lí do: mang hộp cơm từ nhà."],"doc":[2,3,4],
+          "khac": [
+            {"manh":["từ thứ Tư","túi ni lông ít hẳn","vì lớp đã bàn","cách dùng hộp và lá"],"cach":["túi ni lông ít hẳn | từ thứ Tư | vì lớp đã bàn | cách dùng hộp và lá","vì lớp đã bàn | cách dùng hộp và lá, | từ thứ Tư | túi ni lông ít hẳn","vì lớp đã bàn | cách dùng hộp và lá, | túi ni lông ít hẳn | từ thứ Tư","từ thứ Tư, | vì lớp đã bàn | cách dùng hộp và lá, | túi ni lông ít hẳn"],"thua":[{"c":"vì trời mưa to","vi":"Bài không nhắc gì tới mưa."}],"goi_y":["Từ khi nào, cái gì thay đổi, vì sao?"],"giai":["Hình cho thấy từ thứ Tư cột thấp hẳn.","Chữ cho biết lí do: lớp bàn nhau từ chiều thứ Ba."],"doc":[3]}
+          ] },
+        {"id":"b7","dang":"chon","muc":3,"de":"Minh bảo: “Lớp 8A dùng **ít túi nhất trường**.” Nói thế được chưa?","hinh":{"loai":"cot","ten":["T2","T3","T4","T5","T6"],"so":["45","40","30","25","20"],"den":50,"buoc":10,"don_vi":"túi"},"dung":"Chưa, vì bài không có số của lớp khác","nhieu":[{"c":"Được, vì 20 là số nhỏ nhất trong hình","vi":"Nhỏ nhất trong hình là so các ngày của lớp 8A thôi."},{"c":"Chưa, vì lớp 8A dùng tới 45 túi","vi":"45 là của thứ Hai. Nhưng đây chưa phải chỗ hở chính của câu ấy."}],"goi_y":["Muốn so với lớp khác thì phải có số của ai?"],"giai":["Số đứng một mình thì câm.","Bài chỉ có số của lớp 8A nên không so với lớp khác được."],"doc":[],
+          "khac": [
+            {"de":"Vì sao lớp trưởng dán câu **“mình thử xuống 10 nhé”** cạnh biểu đồ?","hinh":{"loai":"cot","ten":["T2","T3","T4","T5","T6"],"so":["45","40","30","25","20"],"den":50,"buoc":10,"don_vi":"túi"},"dung":"Để cả lớp thấy đã giảm được mà thêm tin","nhieu":[{"c":"Để che bớt các con số xấu","vi":"Câu ấy dán kèm chứ không che đi. Lớp còn tự hào nữa là."},{"c":"Để báo tuần sau thôi không đếm","vi":"“Thử xuống 10” tức là vẫn đếm tiếp."}],"goi_y":["Nhìn cột từ 45 xuống 20, em nghĩ xuống 10 có làm được không?"],"giai":["Hình cho thấy cố gắng là có kết quả.","Vì thế lời rủ tiếp theo rất dễ nghe."],"doc":[4]}
+          ] }
+      ]
+    }
+  ]
+}

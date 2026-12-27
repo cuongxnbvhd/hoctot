@@ -11,7 +11,7 @@ Cập nhật 27/12/2026. Thứ tự các mạch đã được chủ dự án đ�
 | 5 | Chu vi, diện tích và hình khối | **Xong**, đã đẩy lên 26/12/2026 |
 | 6 | Thống kê và xác suất | **Xong**, đã đẩy lên 26/12/2026 |
 | 7 | Lớp 9 từng bài, rồi luyện đề | Để sau, khi anh yêu cầu (26/12/2026) |
-| Văn | Trọng tâm lớp 6 đến 8, bốn núi (giọng Đoan Trang, xưng cô) | **Núi 1 xong**, đã đẩy lên 27/12/2026. **Núi 2 xong**, đã đẩy lên 27/12/2026. Làm tiếp núi 3 khi anh ra lệnh |
+| Văn | Trọng tâm lớp 6 đến 8, bốn núi (giọng Đoan Trang, xưng cô) | **Núi 1 xong**, đã đẩy lên 27/12/2026. **Núi 2 xong**, đã đẩy lên 27/12/2026. **Núi 3 xong** 27/12/2026, chưa đẩy lên. Làm tiếp núi 4 khi anh ra lệnh |
 | Văn 9, Tiếng Anh | Văn 9 đi chi tiết hơn | Để sau |
 
 ## Đã xong
@@ -187,27 +187,31 @@ Bỏ qua thuật ngữ, cước chú, thành phần biệt lập, vì ít hỏi 
 
 Đã trích: Truyện Kiều (Nguyễn Du), Bánh trôi nước, Tự tình II (Hồ Xuân Hương), Qua Đèo Ngang (Bà Huyện Thanh Quan), Thu điếu, Thu ẩm, Khóc Dương Khuê (Nguyễn Khuyến), Thương vợ (Trần Tế Xương), Đây thôn Vĩ Dạ (Hàn Mặc Tử), Cảnh khuya, Trẻ con (Hồ Chí Minh), Lão Hạc (Nam Cao), truyện cười Lợn cưới áo mới, ca dao: khăn thương nhớ ai, thuyền về có nhớ bến chăng, trâu ơi, công cha nghĩa mẹ, người ta đi cấy, thân cò, mận hỏi đào. Đã so từng chữ với bản trên mạng ngày 27/12/2026, không dòng nào sai. Bốn chỗ có dị bản, giữ bản quen trong sách giáo khoa hoặc bản phổ biến: "râu rồng" (có nơi "tơ hồng") trời cho, "đơm" (có nơi "đâm") bông, "chẳng" (có nơi "không") thấy người thương, vườn hồng "có lối" (có nơi "rộng mở"). Truyện Lợn cưới áo mới là kể gọn lại, chỉ lời thoại giữ nguyên.
 
-### Núi 3. Đọc hiểu (mã `doc-hieu`, chặng `dh1`…), dự kiến
+### Núi 3. Đọc hiểu (mã `doc-hieu`)
 
-Đề lớp 7, 8 cho bài ngoài sách, nên dạy **cách đọc một bài lạ**, không dạy thuộc bài trong sách. Chặng nào cũng một bài đọc ngắn chừng 150 đến 400 chữ, hỏi từ dễ đến khó: bài kể gì, ai kể, chữ này nghĩa gì, biện pháp gì, em rút ra điều gì.
+9 chặng, 20 ý, 238 nhịp giảng, 144 câu hỏi, 4 phần viết vở với 12 đề, khoảng 34 phút tiếng.
 
-| Chặng | Sách | Các ý |
+Đề lớp 7, 8 cho bài ngoài sách, nên dạy **cách đọc một bài lạ**, không dạy thuộc bài trong sách. Ý nào cũng có một bài đọc riêng và một khung ngắn để em cầm theo (chữ đậm trong bảng). Hai câu đầu mỗi ý là khởi động, năm câu sau hỏi trên bài đọc.
+
+| Chặng | Sách | Các ý: khung. Bài đọc (chuyện mở bài) |
 |---|---|---|
-| dh1 Đọc truyện | Lớp 6 Bài 1, 3; lớp 7 Bài 1, 3 | Ai kể, kể chuyện ai (ngôi kể); Hiểu nhân vật qua lời nói, việc làm; Tóm tắt trong ba câu |
-| dh2 Truyền thuyết, cổ tích | Lớp 6 Bài 6, 7 | Chi tiết thần kì để làm gì; Người xưa gửi gắm điều gì |
-| dh3 Ngụ ngôn, tục ngữ, truyện cười | Lớp 7 Bài 6; lớp 8 Bài 5 | Bài học giấu trong chuyện; Cười ai, cười vì sao |
-| dh4 Đọc thơ | Lớp 6 Bài 2, 4; lớp 7 Bài 2, 4; lớp 8 Bài 7 | Lục bát, bốn chữ, năm chữ, tự do; Vần và nhịp; Ai đang nói, nói với ai, lòng ra sao |
-| dh5 Thơ Đường luật, thơ trào phúng | Lớp 8 Bài 2, 4 | Tám câu và bốn câu; Đọc thơ xưa mà hiểu; Cười mà đau |
-| dh6 Kí và tản văn | Lớp 6 Bài 5; lớp 7 Bài 4, 5 | Người viết đi đâu, thấy gì, nghĩ gì |
-| dh7 Văn nghị luận | Lớp 6 Bài 8; lớp 7 Bài 6, 8; lớp 8 Bài 3 | Luận đề, luận điểm, lí lẽ, bằng chứng (nối từ cd8); Vẽ sơ đồ một bài |
-| dh8 Văn bản thông tin | Lớp 6 Bài 9; lớp 7 Bài 9; lớp 8 Bài 9 | Đọc nhanh tìm ý; Hình, số, sơ đồ nói gì |
-| dh9 Làm phần đọc hiểu trong đề | Khung đề ở dưới | Tám câu trắc nghiệm: loại dần; Câu tự luận 1 điểm: trả lời 3 đến 5 câu; Nêu thông điệp mà không chép sáo |
+| dh1 Đọc truyện | Lớp 6 Bài 1, 3; lớp 7 Bài 1, 3 | Ai kể: xưng tôi hay giấu mặt. Đôi giày của Bách (tranh cái cánh gà). Hiểu nhân vật: **dáng, lời, việc, nghĩ**. Gió lạnh đầu mùa, trích (hai bạn cùng nói "tớ có giận đâu"). Tóm tắt: **Gặp, Làm, Xong**, viết vở. Con diều cánh đỏ (kể phim bốn mươi phút) |
+| dh2 Truyền thuyết, cổ tích | Lớp 6 Bài 6, 7 | Chi tiết thần kì: **bỏ đi thì mất gì**. Sự tích Hồ Gươm (ông ngoại bơi nhanh, cá nhảy lên xem). Gửi gắm: **thưởng ai, phạt ai**. Cây khế (sao người tốt cứ thắng) |
+| dh3 Ngụ ngôn, truyện cười | Lớp 7 Bài 6; lớp 8 Bài 5 | Bài học: **vỏ và ruột**. Đẽo cày giữa đường (con thỏ ăn kẹo không đánh răng). Cười ai: **chỗ vênh**. Tam đại con gà (bố tìm kính trên trán) |
+| dh4 Đọc thơ | Lớp 6 Bài 2, 4; lớp 7 Bài 2, 4; lớp 8 Bài 7 | Thể thơ: **đếm tiếng, tìm vần, gõ nhịp**. Chùa Hương, trích (bài hát dễ thuộc hơn bài Sử). Tâm trạng: **ai nói với ai, lòng ra sao**, viết vở **Tên, Ý, Chọn, Thấy**. Gửi bà (tin nhắn số lạ dặn mặc ấm) |
+| dh5 Kí và tản văn | Lớp 6 Bài 5; lớp 7 Bài 4, 5 | Kí: **Đi đâu, Thấy gì, Nghĩ gì**. Buổi sáng ở chợ nổi (tấm bưu thiếp biển). Tản văn: **ngắm cái gì, quý ở đâu**. Cốm, trích (ông nội pha trà) |
+| dh6 Thơ xưa | Lớp 8 Bài 2, 4 | Đường luật: **bốn cặp, đối, cảnh trước tình sau**. Thu điếu (ba lô bé tí). Trào phúng: **cười ai, cách nào, nỗi gì**. Lễ xướng danh khoa Đinh Dậu (cúp vàng tự mua) |
+| dh7 Văn nghị luận | Lớp 6 Bài 8; lớp 7 Bài 6, 8; lớp 8 Bài 3 | **Mặt bàn, chân bàn, đinh** (luận đề, luận điểm, lí lẽ và bằng chứng). Lời xin lỗi không làm ta bé đi (tranh ghế cạnh cửa sổ xe). **Vẽ bản đồ bài**. Tinh thần yêu nước của nhân dân ta (lạc trong công viên) |
+| dh8 Văn bản thông tin | Lớp 6 Bài 9; lớp 7 Bài 9; lớp 8 Bài 9 | Đọc nhanh: **đề mục, chữ khoá**. Sao la (hướng dẫn nồi cơm điện ba mươi trang). Hình, số, sơ đồ: **tên hình, đơn vị, so**. Một tuần đếm túi ni lông (mười trên bao nhiêu điểm) |
+| dh9 Làm phần đọc hiểu | Khung đề ở dưới | Trắc nghiệm: **loại ba kiểu sai** (trái bài, bài không nói, đúng mà lạc câu hỏi). Chiếc xe đạp của ông (mất miếng bánh kem). Tự luận ba đến năm câu: **Ý, Lí, Ví, Kết**, viết vở. Chỗ trống cạnh cửa sổ (nhắn tin lan man chuyện bơi). Thông điệp: **Nhắc, Nhờ, Vì, Làm**, viết vở. Ổ gà đầu ngõ (mẹ dặn "ngoan nhé", bà dặn nhìn bên trái) |
 
-Trọng tâm bài thi `thi-dh`: dh1, dh4, dh7, dh9.
+Bài thi `thi-dh`: 9 câu khởi động lấy từ chín chặng, thêm **hai bài đọc chưa gặp**, mỗi lần thi bốc một trong hai: văn xuôi (Đôi giày múa, hoặc Nhà mẹ Lê trích) và thơ hay nghị luận (Chiều thu trích, hoặc Đừng sợ hỏi).
 
-**Việc nền phải làm trước khi soạn**: màn đọc bài dài (cuộn được, đánh số đoạn hay số dòng thơ, lúc trả lời mở lại bài được); nhiều câu hỏi cùng một bài đọc, câu thay cũng theo bài ấy; bộ soát và bộ thử hiểu kiểu này. Đổi màn hình thì vẽ cho anh duyệt trước.
+**Bài đọc lấy ở đâu.** Kho và trang web là công khai, nên trong app chỉ để nguyên văn bài của tác giả mất đã quá 50 năm (Thạch Lam, Nguyễn Nhược Pháp, Nguyễn Bính, Nguyễn Khuyến, Trần Tế Xương, Hồ Chí Minh), truyện dân gian tự kể lại, và bài tự viết ("Viết riêng cho app"). Bài còn bản quyền thì đưa vào đề viết vở kiểu **"Mở sách Ngữ văn … trang …"**, đáp án mẫu soạn sẵn cho bố mẹ, cùng ý ấy luôn có đề khác dùng bài sẵn trong app. Đã dùng: Gặp lá cơm nếp (Thanh Thảo, lớp 7 tập một trang 43), Bài học đường đời đầu tiên (Tô Hoài, lớp 6 tập một trang 12), Bồng chanh đỏ (Đỗ Chu, lớp 7 tập một trang 11).
 
-**Lấy bài đọc ở đâu.** Bài của tác giả mất đã quá 50 năm thì hết bản quyền, để thẳng trong kho được: ca dao, tục ngữ, truyện dân gian (tự kể lại), Trần Quốc Tuấn, Nguyễn Trãi, Hồ Xuân Hương, Bà Huyện Thanh Quan, Nguyễn Khuyến, Trần Tế Xương, Thạch Lam, Nam Cao, Ngô Tất Tố, Vũ Trọng Phụng, Hàn Mặc Tử, Nguyễn Huy Tưởng, Hồ Chí Minh. Văn bản thông tin, nghị luận thì tự viết. Bài còn bản quyền thì không để trong kho công khai này, dự kiến để ở kho riêng của gia đình, app tải về máy; phần này chưa làm.
+Đã trích thêm trong lời giảng: Bầm ơi (Tố Hữu, hai câu), ca dao: trâu ơi, dung dăng dung dẻ, cày đồng, anh em như chân với tay, chiều chiều ra đứng ngõ sau; Qua Đèo Ngang, Vịnh tiến sĩ giấy.
+
+Thu điếu, Qua Đèo Ngang, Lễ xướng danh, Tinh thần yêu nước đã so với ảnh trang sách lớp 8. Gió lạnh đầu mùa đã so với sách lớp 6 tập một trang 70, 71. **Cốm, Nhà mẹ Lê, Chùa Hương, Chiều thu lấy trên mạng**; bản Cốm trên mạng chép sai vài chữ, đã sửa theo bản quen trong sách giáo khoa cũ nhưng chưa có bản in để so.
 
 ### Núi 4. Viết bài (mã `viet-bai`, chặng `vb1`…), dự kiến
 
@@ -253,7 +257,7 @@ Tên bài, kiểu bài viết đã đối chiếu trên mạng. Phần tiếng V
 | 9 | Trái Đất, ngôi nhà chung. Biên bản, tóm tắt bằng sơ đồ. Từ mượn | Hoà điệu với tự nhiên. Thuyết minh luật chơi. Cước chú, từ Hán Việt (?) | Hôm nay và ngày mai. Thuyết minh, kiến nghị. Kiểu câu, câu phủ định |
 | 10 | Cuốn sách tôi yêu | Trang sách và cuộc sống | Sách, người bạn đồng hành |
 
-Sách xem miễn phí ở taphuan.nxbgd.vn, bộ Kết nối tri thức. Trang soạn bài dễ tra: loigiaihay.com, vietjack.com, hoatieu.vn.
+Sách Ngữ văn 6 đến 9 bộ Kết nối tri thức, đủ tám cuốn PDF, đã tải từ nút tải chính thức ở taphuan.nxbgd.vn về thư mục `Sách Ngữ văn 6-9` nằm cạnh thư mục dự án (27/12/2026), không đưa vào kho này. Sách môn khác xem miễn phí cũng ở đó. Trang soạn bài dễ tra: loigiaihay.com, vietjack.com, hoatieu.vn.
 
 **Hỏi lại anh lúc bắt đầu núi sau**: đã thử chụp trang vở trên iPad thật và nghe giọng cô chưa, vì hai điều này hỏng thì phải sửa ở mọi chặng.
 
@@ -272,7 +276,7 @@ Khác lớp 6 đến 8: đi kỹ từng bài, có đề thi thử, có đồng h
 - Mỗi mạch thêm chừng 10 MB tiếng, nhiều mạch thì lần tải đầu sẽ nặng (sau núi 6: 2282 file, 58 MB; đo sau núi 5, 1939 file, thì máy mới tải mất gần 4 phút; iPad đang dùng chỉ tải phần mới). Có thể chỉ tải mạch đang học và mạch kế tiếp, đổi lại mở mạch chưa tải lúc mất mạng thì không có tiếng. Mới là đề xuất, làm thì phải hỏi anh.
 
 - **Thông báo trên màn hình chờ iPhone khi cháu nộp bài** (anh hỏi 27/12/2026, chưa làm, chờ anh chốt). Làm được bằng thông báo của chính app (Web Push): bố mẹ thêm app vào màn hình chính iPhone, cần iOS 16.4 trở lên, rồi bấm cho phép. Phải có thêm một trạm gửi nhỏ trên mạng vì app không có máy chủ, anh tự tạo tài khoản. Lời báo không ghi tên cháu. Không dùng ntfy.sh được, nơi ấy chặn trang web khác gửi tới.
-- Nhờ anh nghe thử giọng cô Đoan Trang ở núi 1 môn Văn: câu thơ (cd6), lời nói trong ngoặc kép (cd4 ý b); ở núi 2: mấy chữ miền Trung mô, tê, răng, rứa (tv8 ý c), các từ láy (tv1 ý a, tv8 ý a), câu "ăn những hai bát" (tv8 ý b).
+- Giọng cô Đoan Trang nói chung anh đã nghe, ổn (27/12/2026). Còn nhờ anh nghe riêng: ở núi 2 mấy chữ miền Trung mô, tê, răng, rứa (tv8 ý c), các từ láy (tv1 ý a, tv8 ý a), câu "ăn những hai bát" (tv8 ý b).
 
 ## Còn thiếu, chưa xếp vào mạch nào
 

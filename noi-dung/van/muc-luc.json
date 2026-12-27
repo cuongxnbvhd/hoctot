@@ -22,4 +22,16 @@
     { "id": "tv7", "lop": 7, "ten": "Lặp, nói quá, nói tránh", "file": "lop-7/tv7.json" },
     { "id": "tv8", "lop": 8, "ten": "Những loại từ hay hỏi", "file": "lop-8/tv8.json" },
     { "id": "tv9", "lop": 8, "ten": "Câu, ý ngầm và dấu câu", "file": "lop-8/tv9.json" }
+  ] },
+  { "id": "doc-hieu", "ten": "Đọc hiểu", "dich": "Đỉnh Đọc hiểu lớp 8", "thi": { "id": "thi-dh", "file": "thi/thi-dh.json" },
+  "chang": [
+    { "id": "dh1", "lop": 6, "ten": "Đọc truyện", "file": "lop-6/dh1.json" },
+    { "id": "dh2", "lop": 6, "ten": "Truyền thuyết, cổ tích", "file": "lop-6/dh2.json" },
+    { "id": "dh3", "lop": 7, "ten": "Ngụ ngôn, truyện cười", "file": "lop-7/dh3.json" },
+    { "id": "dh4", "lop": 7, "ten": "Đọc thơ", "file": "lop-7/dh4.json" },
+    { "id": "dh5", "lop": 7, "ten": "Kí và tản văn", "file": "lop-7/dh5.json" },
+    { "id": "dh6", "lop": 8, "ten": "Thơ Đường luật, trào phúng", "file": "lop-8/dh6.json" },
+    { "id": "dh7", "lop": 8, "ten": "Đọc văn nghị luận", "file": "lop-8/dh7.json" },
+    { "id": "dh8", "lop": 8, "ten": "Văn bản thông tin", "file": "lop-8/dh8.json" },
+    { "id": "dh9", "lop": 8, "ten": "Làm phần đọc hiểu trong đề", "file": "lop-8/dh9.json" }
   ] } ] }

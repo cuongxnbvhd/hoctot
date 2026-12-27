@@ -52,6 +52,8 @@ Phiên sau cứ theo, không hỏi lại, không tự đổi. Anh chốt thêm �
 - Cách học (anh chạy chặng thử rồi chốt, 26/12/2026): nghe cô giảng, làm vài câu, viết tay vào vở theo khung Ý, Lí, Ví, Kết, tự soát, chụp trang vở, bố mẹ chấm trên điện thoại. Soạn tiếp núi nào thì đợi anh ra lệnh.
 - Bố mẹ có quyền bảo cháu viết lại cả bài (27/12/2026). Viết lại thì giữ đúng đề cũ, làm từ đầu, bài cũ không xoá.
 - Lộ trình bốn núi lớp 6 đến 8 cho học sinh mất gốc ghi ở LO-TRINH.md, phiên sau bám vào đó mà làm (27/12/2026).
+- Màn đọc bài (duyệt 27/12/2026): em đọc trọn bài trước, lúc trả lời thì bài nằm bên trái, cuộn riêng (cầm dọc thì ở trên), làm xong thì đoạn chứa câu trả lời sáng lên.
+- Chụp trang vở trên iPad và giọng cô Đoan Trang: anh đã dùng thật, ổn (27/12/2026).
 - Không bắt anh mua hay chụp sách. Sách xem bản miễn phí trên mạng (LO-TRINH.md).
 
 **Màn hình**
@@ -126,7 +128,7 @@ Cây nội dung: môn → **mạch** (một ngọn núi) → **chặng** (một 
 | `app/hinh-ve.js` | Hình vẽ từ dữ liệu. Đã có `thanh` (thanh chia phần), `truc` (trục số), `bang` (bảng giá trị), `toado` (mặt phẳng toạ độ), `phang` (hình phẳng, hình tròn, hình khối vẽ chếch; mã nằm ở `app/hinh-phang.js`), biểu đồ `cot`, `doan`, `quat`, `tranh` và đồ vật `vat` (mã nằm ở `app/bieu-do.js`), câu tách phần `cau`, trang vở `vo` |
 | `app/bai-viet.js` | Bài viết tay môn Văn: ảnh trang vở cất trong máy (IndexedDB), gửi lên kho gia đình, lấy nhận xét về, chữ sai thành câu ôn |
 | `app/dang-cau/` | Sáu dạng câu hỏi |
-| `app/man-hinh/` | Bản đồ `ban-do.js`, tấm chọn núi `chon-nui.js`, giảng bài `giang-bai.js`, chọn câu và làm bài `luot-hoc.js`, bài thi `bai-thi.js`, màn kết quả `ket-qua.js`, viết vở `viet-vo.js`, bố mẹ chấm `cham-bai.js`, con xem nhận xét `nhan-xet.js`, trang phụ huynh chia mục `phu-huynh.js` (mục Bài viết ở `cham-bai.js`, mục Cài đặt ở `cai-dat.js`), bố mẹ xem `bo-me.js` |
+| `app/man-hinh/` | Bản đồ `ban-do.js`, tấm chọn núi `chon-nui.js`, giảng bài `giang-bai.js`, chọn câu và làm bài `luot-hoc.js`, bài thi `bai-thi.js`, màn kết quả `ket-qua.js`, bài đọc môn Văn `bai-doc.js`, viết vở `viet-vo.js`, bố mẹ chấm `cham-bai.js`, con xem nhận xét `nhan-xet.js`, trang phụ huynh chia mục `phu-huynh.js` (mục Bài viết ở `cham-bai.js`, mục Cài đặt ở `cai-dat.js`), bố mẹ xem `bo-me.js` |
 | `app/giao-dien.css`, `nhan-vat.js`, `canh-nui.js` | Màu sắc và nút, chú sao la, cảnh núi (đã có màu cho lớp 6 đến 9). Màu dịu của trang phụ huynh đặt lại ngay ở `.phu-huynh`, sửa ở đó thì không đụng màn của cháu |
 | `app/dong-bo.js`, `cau-hinh.js` | Gửi tiến độ lên Firebase bằng REST. Khoá web để công khai là bình thường, dữ liệu được giữ bằng luật trong `cong-cu/luat-firestore.txt` |
 | `cong-cu/` | Soát, đóng gói (tạo `sw.js`, file này không nằm trong git), máy chủ thử, tạo tiếng; `thu/` là các bộ thử chạy bằng Chrome ẩn |

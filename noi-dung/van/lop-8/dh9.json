@@ -1,0 +1,549 @@
+{
+  "id": "dh9", "ten": "Làm phần đọc hiểu trong đề", "lop": 8, "sgk": "Phần Đọc hiểu trong đề kiểm tra lớp 7, lớp 8", "mo_ta": "Loại dần đáp án sai, trả lời ba đến năm câu, nêu thông điệp bằng lời của mình.",
+  "y": [
+    {
+      "id": "a",
+      "ten": "Trắc nghiệm: loại dần",
+      "bai": { "ten": "Chiếc xe đạp của ông", "nguon": "Truyện viết riêng cho app", "doan": [
+        "Nhà Minh có hai chiếc xe đạp. Một chiếc mới tinh của Minh. Một chiếc cũ kĩ của ông ngoại, yên bọc vải, chuông kêu lạch cạch.",
+        "Sáng thứ Bảy nào ông cũng dắt xe ra từ lúc trời còn mờ. Ông bảo đi tập thể dục. Minh tin thế, chỉ lạ một điều: lúc đi, giỏ xe đầy, lúc về, giỏ lại rỗng.",
+        "Một hôm, Minh lẳng lặng đạp theo. Ông không ra công viên. Ông rẽ vào một con ngõ sâu, dừng trước nhà một ông cụ ngồi xe lăn. Ông bê từ trong giỏ ra cặp lồng cháo, rồi ngồi đọc báo cho cụ nghe.",
+        "Minh nấp sau bức tường. Tiếng ông đọc chậm rãi, thỉnh thoảng hai ông già lại cười khà khà.",
+        "Về nhà, Minh không hỏi gì. Sáng thứ Bảy sau, ông dắt xe ra, thấy chiếc xe cũ đã được lau sạch bong, xích tra dầu êm ru. Trong giỏ có thêm hai quả cam."
+      ], "chu": [["lẳng lặng","im lặng làm, không để ai biết"],["cặp lồng","hộp nhiều ngăn có quai xách để đựng thức ăn"]] },
+      "giang": [
+        {"xoa":true,"noi":"Trong tủ lạnh mất một miếng bánh kem. Bốn người bị nghi. Mẹ không hỏi ai ăn. Mẹ hỏi, ai chắc chắn không ăn?","bang":"Bánh kem: **mất một miếng**\nNghi can: bố, anh, Lan, bà","dang":"chao"},
+        {"noi":"Sao mẹ lại hỏi ngược thế nhỉ?","dang":"nghi","doan":true,"chon":["Để loại bớt người","Để không ai giận"],"dap":["Mẹ làm thám tử đấy. Bà đang ở quê, loại. Bố kiêng ngọt, loại. Còn hai người thôi.","Cũng khéo thật. Nhưng mẹ còn đang làm thám tử nữa. Bà ở quê, loại. Bố kiêng ngọt, loại."]},
+        {"xoa":true,"noi":"Làm trắc nghiệm cũng y như vậy. Đừng chỉ đi tìm câu đúng. Em đi loại câu sai trước, câu nào còn lại thì xem thật kĩ.","bang":"**Loại câu sai trước**,\ncòn lại mới chọn"},
+        {"xoa":true,"noi":"Việc đầu tiên là gạch chân chữ quan trọng trong câu hỏi. Có chữ không, là câu hỏi quay ngược lại đấy.","bang":"Chi tiết nào **không** có trong bài?\nNội dung **chính** của bài là gì?"},
+        {"xoa":true,"noi":"Rồi tới lượt các đáp án. Có ba kiểu sai hay gặp. Kiểu một, nói ngược với bài.","bang":"**Sai kiểu 1: trái bài**\nBài: trời mưa to. Đáp án: ~~trời nắng đẹp~~"},
+        {"xoa":true,"noi":"Kiểu hai, nghe rất hay mà bài không hề nói. Em lấy tay dò, không chỉ được vào chỗ nào thì gạch.","bang":"**Sai kiểu 2: bài không nói**\nKhông chỉ tay vào đâu được thì gạch"},
+        {"xoa":true,"noi":"Kiểu ba mới ranh. Nói đúng với bài hẳn hoi, nhưng lại trả lời một câu hỏi khác.","bang":"**Sai kiểu 3: đúng mà lạc câu hỏi**\nHỏi: **vì sao** An khóc? Đáp án: ~~An khóc ở ngoài sân~~"},
+        {"xoa":true,"noi":"Thử nhé. Bài kể: Tí dậy muộn, quên ăn sáng, chạy tới lớp thì đói lả. Hỏi, vì sao Tí đói? Em gạch câu nào?","bang":"A. Vì Tí quên ăn sáng\nB. Tí chạy tới lớp\nC. Vì nhà Tí hết gạo","cho":8,"dang":"nghi"},
+        {"xoa":true,"noi":"Câu C, bài không nói. Câu B, có chạy thật, nhưng đói là do bụng rỗng. Còn A.","bang":"A. Vì Tí quên ăn sáng\n~~B. Tí chạy tới lớp~~ (lạc câu hỏi)\n~~C. Vì nhà Tí hết gạo~~ (bài không nói)","dang":"mung"},
+        {"xoa":true,"noi":"Giờ tới em. Bài kể Lan tặng áo mưa cho bạn, rồi về ướt sũng mà vẫn cười. Đáp án trên bảng sai kiểu gì?","bang":"Hỏi: Vì sao Lan vẫn cười?\nĐáp án: **Vì Lan được mẹ mua áo mới**","chon":["Trái với bài","Đúng mà lạc câu hỏi","Bài không nói tới"],"dung":2,"khen":"Dò tay không thấy chỗ nào, gạch luôn, đúng rồi!","khen_lai":"Giờ thì đúng. Trong bài không có chỗ nào nhắc áo mới cả.","sua":["Trái bài là bài có nói, mà đáp án nói ngược lại. Chuyện áo mới thì bài có nói tới không em?","Kiểu ấy thì trong bài phải có thật cơ. Chuyện áo mới thì em chỉ được vào chỗ nào không?",null]},
+        {"xoa":true,"noi":"Còn hai câu phân vân thì sao? Quay lại bài, đọc đúng đoạn ấy lần nữa. Đừng chọn theo cảm giác, cũng đừng chọn câu dài nhất.","bang":"Phân vân → **quay lại bài**\n~~chọn theo cảm giác, chọn câu dài nhất~~"},
+        {"xoa":true,"noi":"Gạch chân câu hỏi, loại dần, quay lại bài. Bí quá thì vẫn chọn một câu, bỏ trống là mất chắc điểm.","bang":"**Gạch chân** → **loại** → **quay lại bài** → không bỏ trống","dang":"leo"}
+      ],
+      "ghi_nho": [
+        "**Gạch chân** chữ quan trọng trong câu hỏi: không, chính, vì sao, ai.",
+        "Loại ba kiểu sai: **trái bài**, **bài không nói**, **đúng mà lạc câu hỏi**.",
+        "Phân vân thì **quay lại bài** đọc đúng đoạn ấy. Không bỏ trống câu nào."
+      ],
+      "cau": [
+        {"id":"a1","dang":"ghep","muc":1,"de":"Bài kể: “Nam đi học bằng xe buýt vì xe đạp hỏng.” Hỏi: vì sao Nam đi xe buýt? Mỗi đáp án thuộc **kiểu** nào?","cap":[["Vì xe đạp hỏng","đúng"],["Vì xe đạp vẫn tốt","trái bài"],["Vì trời mưa to","bài không nói"],["Nam đi học bằng xe buýt","lạc câu hỏi"]],"goi_y":["Dò từng đáp án vào câu kể. Có nói không? Có trả lời “vì sao” không?"],"giai":["Xe hỏng là lí do. Xe tốt thì ngược với bài.","Mưa thì bài không nhắc, câu cuối không trả lời vì sao."],
+          "khac": [
+            {"de":"Bài kể: “Hà về muộn vì ở lại trực nhật.” Hỏi: vì sao Hà về muộn? Mỗi đáp án thuộc **kiểu** nào?","cap":[["Vì ở lại trực nhật","đúng"],["Vì được về sớm","trái bài"],["Vì ghé nhà bạn chơi","bài không nói"],["Hôm ấy Hà về muộn","lạc câu hỏi"]],"goi_y":["Dò từng đáp án vào câu kể. Có nói không? Có trả lời “vì sao” không?"],"giai":["Trực nhật là lí do. Về sớm thì ngược với bài.","Ghé nhà bạn thì bài không nhắc, câu cuối không trả lời vì sao."]}
+          ] },
+        {"id":"a2","dang":"chon","muc":2,"de":"Đề hỏi: “Nhân vật nào **không** giúp bà cụ?” Em phải tìm ai?","dung":"Người đứng nhìn rồi bỏ đi","nhieu":[{"c":"Người dắt bà cụ qua đường","vi":"Người này có giúp. Em nhìn lại chữ in đậm."},{"c":"Người xách giỏ hộ bà cụ","vi":"Người này có giúp. Em nhìn lại chữ in đậm."}],"goi_y":["Gạch chân chữ “không” trong câu hỏi."],"giai":["Chữ “không” làm câu hỏi quay ngược lại.","Hai người kia đều giúp, chỉ người bỏ đi là không."],
+          "khac": [
+            {"de":"Đề hỏi: “Ý nào **không đúng** với bài?” Em phải chọn ý nào?","dung":"Ý nói ngược lại với bài","nhieu":[{"c":"Ý chép nguyên trong bài","vi":"Ý ấy đúng với bài. Em nhìn lại chữ in đậm."},{"c":"Ý nói lại bài bằng lời khác","vi":"Ý ấy vẫn đúng với bài. Em nhìn lại chữ in đậm."}],"goi_y":["Gạch chân chữ “không đúng” trong câu hỏi."],"giai":["Đề hỏi ý sai, không hỏi ý đúng.","Vậy phải tìm ý ngược với bài."]}
+          ] },
+        {"id":"a3","dang":"chon","muc":1,"de":"Sáng thứ Bảy, ông **đi đâu**?","dung":"Tới nhà một ông cụ ngồi xe lăn","nhieu":[{"c":"Ra công viên tập thể dục","vi":"Đó là lời ông nói. Đoạn 3: “Ông không ra công viên”."},{"c":"Ra chợ mua cam","vi":"Bài không kể ông đi chợ."}],"goi_y":["Loại câu trái bài trước. Đọc đoạn 3."],"giai":["Đoạn 3: ông “dừng trước nhà một ông cụ ngồi xe lăn”."],"doc":[3],
+          "khac": [
+            {"de":"Chi tiết nào **không** có trong bài?","dung":"Ông mua cho Minh một chiếc xe mới","nhieu":[{"c":"Xe của ông có yên bọc vải","vi":"Có đấy, ở đoạn 1. Đề hỏi chi tiết không có."},{"c":"Ông đọc báo cho ông cụ nghe","vi":"Có đấy, ở đoạn 3. Đề hỏi chi tiết không có."}],"goi_y":["Gạch chân chữ “không”, rồi dò từng chi tiết."],"giai":["Yên bọc vải ở đoạn 1, đọc báo ở đoạn 3.","Bài không nói ai mua xe cho Minh."],"doc":[1,3]}
+          ] },
+        {"id":"a4","dang":"chon","muc":2,"de":"Vì sao **lúc về giỏ xe lại rỗng**?","dung":"Vì ông đã đem cháo cho ông cụ","nhieu":[{"c":"Vì giỏ xe bị thủng","vi":"Bài không nói giỏ thủng."},{"c":"Vì ông về nhà lúc trời đã sáng","vi":"Có thể đúng, nhưng không trả lời vì sao giỏ rỗng."}],"goi_y":["Trong giỏ có gì? Đọc đoạn 3."],"giai":["Ông bê từ trong giỏ ra cặp lồng cháo cho cụ.","Đồ trong giỏ đã đem cho rồi."],"doc":[2,3],
+          "khac": [
+            {"de":"Vì sao Minh **đạp xe đi theo** ông?","dung":"Vì thấy lạ chuyện cái giỏ xe","nhieu":[{"c":"Vì ông rủ Minh đi cùng","vi":"Minh “lẳng lặng đạp theo”, tức là ông không biết."},{"c":"Vì Minh có chiếc xe mới tinh","vi":"Đúng là Minh có xe mới, nhưng không trả lời vì sao đi theo."}],"goi_y":["Đọc câu cuối đoạn 2."],"giai":["Giỏ lúc đi đầy, lúc về rỗng, Minh thấy lạ.","Nên một hôm Minh đi theo xem."],"doc":[2,3]}
+          ] },
+        {"id":"a5","dang":"chon","muc":2,"de":"**Ai** đã lau xe và để hai quả cam vào giỏ?","dung":"Minh","nhieu":[{"c":"Ông ngoại","vi":"Ông dắt xe ra mới “thấy” xe đã sạch, tức là không phải ông làm."},{"c":"Ông cụ ngồi xe lăn","vi":"Ông cụ ở nhà mình trong ngõ, không tới lau xe được."}],"goi_y":["Bài không nói thẳng. Ai vừa biết bí mật của ông?"],"giai":["Chỉ Minh biết ông đi đâu, và Minh “không hỏi gì”.","Hôm sau xe sạch, có thêm cam: Minh đã lặng lẽ giúp."],"doc":[5],
+          "khac": [
+            {"de":"Truyện được kể theo **ngôi thứ mấy**?","dung":"Ngôi thứ ba","nhieu":[{"c":"Ngôi thứ nhất, Minh xưng “tôi”","vi":"Người kể gọi “Minh”, không có ai xưng “tôi”."},{"c":"Ngôi thứ nhất, ông xưng “tôi”","vi":"Người kể gọi “ông”, không có ai xưng “tôi”."}],"goi_y":["Người kể gọi nhân vật bằng tên hay xưng “tôi”?"],"giai":["Người kể đứng ngoài, gọi “Minh”, gọi “ông”.","Đó là ngôi thứ ba."],"doc":[1,2]}
+          ] },
+        {"id":"a8","dang":"sap-xep","muc":2,"de":"Minh khám phá **bí mật** của ông thế nào? Xếp theo thứ tự.","buoc":["Thấy lạ vì giỏ xe về rỗng","Lẳng lặng đạp xe đi theo","Nấp sau tường, nghe ông đọc","Lau xe, để cam vào giỏ"],"goi_y":["Tìm xem mỗi việc nằm ở đoạn mấy."],"giai":["Đoạn 2 thấy lạ, đoạn 3 đi theo.","Đoạn 4 nấp nghe, đoạn 5 lặng lẽ góp sức."],"doc":[2,3,4,5],
+          "khac": [
+            {"de":"Sáng thứ Bảy ấy, **ông** làm gì? Xếp theo thứ tự.","buoc":["Dắt xe ra lúc trời còn mờ","Rẽ vào con ngõ sâu","Bê cặp lồng cháo ra","Đọc báo cho cụ nghe"],"goi_y":["Đọc đoạn 2 rồi tới đoạn 3."],"giai":["Đoạn 2: dắt xe từ lúc trời mờ.","Đoạn 3: rẽ vào ngõ, bê cháo ra, rồi đọc báo."],"doc":[2,3]}
+          ] },
+        {"id":"a6","dang":"chon","muc":3,"de":"Ông bảo là **đi tập thể dục**. Vì sao ông không kể thật?","dung":"Vì ông giúp người mà không muốn khoe","nhieu":[{"c":"Vì ông sợ bị cả nhà mắng","vi":"Bài không có chi tiết nào cho thấy ông sợ."},{"c":"Vì ông thật sự có ra công viên","vi":"Trái bài rồi. Đoạn 3: “Ông không ra công viên”."}],"goi_y":["Loại câu trái bài, rồi loại câu bài không nói."],"giai":["Ông giúp đều đặn mỗi thứ Bảy mà chẳng kể với ai.","Đó là giúp thật lòng, không cần ai khen."],"doc":[2,3],
+          "khac": [
+            {"de":"Biết bí mật rồi, Minh **“không hỏi gì”**. Vì sao?","dung":"Vì hiểu ông muốn giữ kín, nên lặng lẽ góp","nhieu":[{"c":"Vì Minh không quan tâm tới ông","vi":"Không quan tâm thì ai lau xe, để thêm hai quả cam?"},{"c":"Vì Minh giận ông đã nói dối","vi":"Giận thì đâu có tra dầu, lau xe cho ông."}],"goi_y":["Xem Minh làm gì ngay sau đó."],"giai":["Minh lau xe, tra dầu, để thêm cam.","Minh học cách của ông: giúp mà không nói."],"doc":[5]}
+          ] },
+        {"id":"a7","dang":"chon","muc":3,"de":"**Nội dung chính** của truyện là gì?","dung":"Hai ông cháu lặng lẽ làm điều tốt","nhieu":[{"c":"Ông cụ ngồi xe lăn thích nghe đọc báo","vi":"Đúng với bài, nhưng chỉ là một chi tiết ở đoạn 3."},{"c":"Minh có xe đạp mới, ông có xe cũ","vi":"Đúng với bài, nhưng chỉ là chuyện mở đầu."}],"goi_y":["Gạch chân chữ “chính”. Ý nào trùm cả đầu lẫn cuối truyện?"],"giai":["Đầu truyện ông lặng lẽ giúp cụ, cuối truyện Minh lặng lẽ giúp ông.","Hai đáp án kia chỉ đúng một chỗ."],"doc":[],
+          "khac": [
+            {"de":"Tên nào **hợp nhất** để đặt lại cho truyện?","dung":"Bí mật sáng thứ Bảy","nhieu":[{"c":"Ông cụ và tờ báo","vi":"Tên này chỉ nói được đoạn 3."},{"c":"Hai quả cam","vi":"Tên này chỉ nói được câu cuối cùng."}],"goi_y":["Tên truyện nên trùm cả bài, không chỉ một chi tiết."],"giai":["Cả truyện đi tìm bí mật mỗi sáng thứ Bảy của ông.","Cuối truyện, Minh cũng giữ một bí mật."],"doc":[]}
+          ] }
+      ]
+    },
+    {
+      "id": "b",
+      "ten": "Câu tự luận ba đến năm câu",
+      "bai": { "ten": "Chỗ trống cạnh cửa sổ", "nguon": "Truyện viết riêng cho app", "doan": [
+        "An là học sinh mới. Hôm đầu vào lớp, cô bảo An tìm chỗ ngồi. Cả lớp chỉ còn hai chỗ trống: một ở bàn cuối, một cạnh cửa sổ, bên bàn của Vy.",
+        "An vừa bước tới, Vy vội đặt cặp lên ghế:\n– Chỗ này có người rồi!\nAn gật đầu, xuống bàn cuối. Cả buổi, chiếc ghế ấy vẫn không có ai ngồi.",
+        "Giờ ra chơi, Hà nói nhỏ với An:\n– Đấy là chỗ của Mai. Mai chuyển vào Nam từ hè. Ngày nào Vy cũng giữ chỗ cho bạn ấy.\nAn nhìn Vy. Vy đang ngồi một mình, tay vuốt mặt ghế.",
+        "Hôm sau, An tới sớm. Vy vào lớp, thấy trên chiếc ghế trống có một chậu xương rồng bé xíu, kèm mẩu giấy: “Cho bạn này ngồi giữ chỗ giúp Mai nhé. Tớ là An, ở bàn cuối.”",
+        "Vy đọc đi đọc lại. Rồi Vy bê chậu cây đặt lên bệ cửa sổ, quay xuống:\n– An ơi, lên đây ngồi với tớ!"
+      ], "chu": [["bệ cửa sổ","chỗ bằng phẳng ở chân cửa sổ, đặt được đồ vật"]] },
+      "giang": [
+        {"xoa":true,"noi":"Nam nhắn hỏi Lan: mai đi bơi không? Lan nhắn lại một tràng. Nam đọc xong, vẫn chẳng biết mai có đi hay không.","bang":"Lan: “Bể bơi mới sơn lại đẹp lắm, hôm nọ tớ qua thấy đông ơi là đông, mà kính bơi của tớ thì…”","dang":"chao"},
+        {"noi":"Lan quên mất điều gì?","dang":"nghi","doan":true,"chon":["Quên trả lời có hay không","Quên tả bể bơi"],"dap":["Đấy, câu quan trọng nhất thì Lan quên mất.","Bể bơi thì tả kĩ quá rồi còn gì. Cái Nam cần chỉ là một chữ, đi hay không đi."]},
+        {"xoa":true,"noi":"Bài làm của nhiều bạn cũng thế, viết dài mà cô tìm mãi không thấy câu trả lời. Câu đầu tiên, em trả lời thẳng luôn.","bang":"**Câu 1 trả lời thẳng** vào câu hỏi.\nMượn luôn chữ của đề"},
+        {"xoa":true,"noi":"Mượn thế nào ư? Đề hỏi, vì sao Tí khóc. Em viết, Tí khóc vì, rồi viết tiếp. Vừa nhanh, vừa không lạc.","bang":"Đề: Vì sao **Tí khóc**?\n→ **Tí khóc vì** nhớ mẹ."},
+        {"xoa":true,"noi":"Sau đó thì sao? Em có bốn người bạn cũ rồi. Ý, Lí, Ví, Kết. Lần này, chữ Ví là lấy ngay trong bài đọc.","bang":"**Ý:** trả lời thẳng\n**Lí:** vì sao em nghĩ thế\n**Ví:** chi tiết **trong bài**\n**Kết:** một câu chốt, nói điều em nghĩ"},
+        {"xoa":true,"noi":"Thử nhé. Truyện kể, bố thức cả đêm quạt cho con. Đề hỏi, bố là người thế nào? Em nghĩ câu Ý xem.","bang":"Đề: Người bố trong truyện là người thế nào?","cho":7,"dang":"nghi"},
+        {"xoa":true,"noi":"Đây là một cách trả lời. Em để ý câu Ví, có chữ trong truyện, đọc thấy ngay là đã đọc bài.","bang":"**Ý:** Người bố rất thương con.\n**Lí:** Bố quên cả mệt để con được ngủ ngon.\n**Ví:** Bố thức cả đêm quạt cho con.\n**Kết:** Em nghĩ tình thương của bố nằm ở chính việc làm ấy.","dang":"mung"},
+        {"xoa":true,"noi":"Đề cho một điểm, thường có hai phần. Trả lời đúng thì được nửa điểm. Nửa còn lại nằm ở giải thích với chi tiết trong bài.","bang":"1 điểm = **trả lời đúng** + **giải thích, có chi tiết trong bài**"},
+        {"xoa":true,"noi":"Có một lỗi mất điểm oan lắm. Đề hỏi hai ý mà chỉ trả lời một. Em đánh số từng ý trong đề trước khi viết.","bang":"Đề: Vì sao Tí khóc **(1)**? Nếu là em, em sẽ làm gì **(2)**?"},
+        {"xoa":true,"noi":"Giờ thử nhé. Câu mở đầu nào trả lời thẳng?","bang":"Đề: Vì sao cậu bé trả lại chiếc ví?","chon":["Cậu bé trả lại ví vì thương người mất.","Truyện này kể về một cậu bé.","Chiếc ví màu nâu, rơi ở cổng chợ."],"dung":0,"khen":"Vào thẳng cửa luôn! Cô đọc một câu là biết em hiểu bài.","khen_lai":"Ừ, câu này mới có chữ vì, trả lời đúng cái đề hỏi.","sua":[null,"Câu ấy đúng, nhưng chưa trả lời vì sao. Em tìm câu có chữ vì nhé.","Câu ấy chỉ tả cái ví, chưa trả lời vì sao. Em tìm câu có chữ vì nhé."]},
+        {"xoa":true,"noi":"Trả lời thẳng, giải thích, chỉ vào bài, rồi chốt. Bốn câu, năm phút là xong. Mình viết thử vào vở nhé.","bang":"**Ý → Lí → Ví → Kết**, 3 đến 5 câu là đủ","dang":"leo"}
+      ],
+      "ghi_nho": [
+        "Câu đầu **trả lời thẳng**, mượn luôn chữ của đề.",
+        "Viết theo **Ý, Lí, Ví, Kết**. **Ví** phải là chi tiết có trong bài đọc.",
+        "Đề hỏi mấy ý thì trả lời đủ **mấy ý**. Đánh số trước khi viết."
+      ],
+      "cau": [
+        {"id":"b1","dang":"chon","muc":1,"de":"Đề hỏi: “Vì sao Hà tặng sách cho bạn?” Câu nào **trả lời thẳng**?","dung":"Hà tặng sách vì bạn chưa có sách học.","nhieu":[{"c":"Hà là một học sinh lớp 6.","vi":"Câu này giới thiệu Hà, chưa trả lời vì sao."},{"c":"Quyển sách có bìa màu xanh.","vi":"Câu này tả quyển sách, chưa trả lời vì sao."}],"goi_y":["Tìm câu mượn chữ của đề và có chữ “vì”."],"giai":["Mượn “Hà tặng sách”, thêm “vì…”.","Đọc một câu là biết câu trả lời."],
+          "khac": [
+            {"de":"Đề hỏi: “Người chị là người thế nào?” Câu nào **trả lời thẳng**?","dung":"Người chị rất biết nhường nhịn em.","nhieu":[{"c":"Người chị có mái tóc dài.","vi":"Câu này tả tóc, chưa nói tính nết."},{"c":"Truyện có hai chị em.","vi":"Câu này đếm nhân vật, chưa trả lời câu hỏi."}],"goi_y":["“Người thế nào” là hỏi tính nết."],"giai":["Mượn “Người chị”, rồi nói tính nết.","Đọc một câu là biết câu trả lời."]}
+          ] },
+        {"id":"b2","dang":"sap-xep","muc":2,"de":"Xếp thành câu trả lời **Ý, Lí, Ví, Kết**. Đề: “Bạn Tí là người thế nào?”","buoc":["Tí là người rất thật thà.","Vì Tí không giữ thứ không phải của mình.","Nhặt được ví, Tí đem ngay ra trả.","Em nghĩ ai có bạn như Tí cũng yên lòng."],"goi_y":["Trả lời thẳng trước. Câu có chữ “vì” đứng thứ hai."],"giai":["Ý: thật thà. Lí: vì không giữ của người khác.","Ví: chuyện cái ví. Kết: điều em nghĩ."],
+          "khac": [
+            {"de":"Xếp thành câu trả lời **Ý, Lí, Ví, Kết**. Đề: “Bà cụ là người thế nào?”","buoc":["Bà cụ là người rất tốt bụng.","Vì bà luôn lo cho người khác trước.","Trời rét, bà nhường áo ấm cho cậu bé.","Em nghĩ tấm áo ấy ấm nhờ lòng bà."],"goi_y":["Trả lời thẳng trước. Câu có chữ “vì” đứng thứ hai."],"giai":["Ý: tốt bụng. Lí: vì lo cho người khác.","Ví: chuyện nhường áo. Kết: điều em nghĩ."]}
+          ] },
+        {"id":"b3","dang":"chon","muc":1,"de":"Vì sao Vy bảo **“Chỗ này có người rồi”**?","dung":"Vì Vy giữ chỗ cho Mai","nhieu":[{"c":"Vì Hà sắp ngồi vào đó","vi":"Hà chỉ là người kể chuyện cho An nghe."},{"c":"Vì cô giáo dặn thế","vi":"Cô bảo An tự tìm chỗ ngồi."}],"goi_y":["Đọc lời của Hà ở đoạn 3."],"giai":["Đoạn 3: “Đấy là chỗ của Mai… Ngày nào Vy cũng giữ chỗ cho bạn ấy”."],"doc":[2,3],
+          "khac": [
+            {"de":"An để **cái gì** lên chiếc ghế trống?","dung":"Chậu xương rồng và mẩu giấy","nhieu":[{"c":"Chiếc cặp của mình","vi":"Đặt cặp lên ghế là việc của Vy."},{"c":"Một bức ảnh của Mai","vi":"Bài không nhắc bức ảnh nào."}],"goi_y":["Đọc đoạn 4."],"giai":["Đoạn 4: “một chậu xương rồng bé xíu, kèm mẩu giấy”."],"doc":[4]}
+          ] },
+        {"id":"b4","dang":"chon","muc":2,"de":"Đề hỏi: “Vy là người thế nào?” Chi tiết nào làm được câu **Ví** cho ý **“Vy rất nhớ bạn cũ”**?","dung":"Vy ngồi một mình, tay vuốt mặt ghế","nhieu":[{"c":"Cô bảo An tìm chỗ ngồi","vi":"Đây là việc của cô giáo, không nói gì về Vy."},{"c":"An xuống ngồi ở bàn cuối","vi":"Đây là việc của An, không nói gì về Vy."}],"goi_y":["Tìm việc làm của Vy với chiếc ghế của Mai."],"giai":["Mai đi rồi mà Vy còn vuốt mặt ghế.","Nhìn là biết Vy đang nhớ bạn."],"doc":[3],
+          "khac": [
+            {"de":"Đề hỏi: “An là người thế nào?” Chi tiết nào làm được câu **Ví** cho ý **“An rất tinh tế”**?","dung":"An gửi chậu cây để giữ chỗ giúp Mai","nhieu":[{"c":"An là học sinh mới","vi":"Đây là hoàn cảnh của An, chưa cho thấy tính nết."},{"c":"An ngồi ở bàn cuối","vi":"Đây là chỗ ngồi của An, chưa cho thấy tính nết."}],"goi_y":["Tìm việc An làm sau khi biết chuyện của Mai."],"giai":["An không trách, còn nghĩ cách giữ chỗ giúp Vy.","Như thế là hiểu lòng bạn."],"doc":[4]}
+          ] },
+        {"id":"b5","dang":"tim-loi","muc":2,"khong_kiem":true,"de":"Đề: “Vì sao cuối truyện Vy gọi An lên ngồi cùng?” Dòng nào **không giúp trả lời**?","dong":["Vy gọi An vì cảm động trước lòng tốt của An.","Bởi An không giận mà còn hiểu nỗi nhớ của Vy.","An đã tặng chậu xương rồng để giữ chỗ giúp Mai.","Xương rồng là loài cây sống được ở sa mạc."],"sai":3,"sua":"Em nghĩ **một việc nhỏ của An đã mở được lòng Vy**.","vi":["Đây là câu Ý, trả lời thẳng.","Đây là câu Lí, giải thích vì sao.","Đây là câu Ví, lấy chi tiết trong bài.",null],"goi_y":["Dòng nào bỏ đi mà câu trả lời vẫn đủ?"],"giai":["Xương rồng sống ở đâu thì không liên quan tới Vy và An.","Câu cuối nên là điều em nghĩ."],"doc":[4,5],
+          "khac": [
+            {"khong_kiem":true,"de":"Đề: “Vì sao An không giận Vy?” Dòng nào **sai với bài**?","dong":["An không giận vì hiểu Vy đang nhớ bạn.","Bởi ai xa bạn thân cũng buồn như thế.","Chính Vy đã kể cho An nghe chuyện của Mai.","Em nghĩ An rất biết đặt mình vào chỗ người khác."],"sai":2,"sua":"Chính **Hà** đã kể cho An nghe chuyện của Mai.","vi":["Đúng: An còn gửi chậu cây để giữ chỗ giúp Mai.","Đây là câu Lí, giải thích hợp lí.",null,"Đây là câu Kết, nói điều em nghĩ."],"goi_y":["Dò câu Ví vào đoạn 3. Ai là người kể?"],"giai":["Đoạn 3: “Hà nói nhỏ với An”.","Ví mà sai tên nhân vật là mất điểm."],"doc":[3,4]}
+          ] },
+        {"id":"b6","dang":"chon","muc":3,"de":"Vy **“bê chậu cây đặt lên bệ cửa sổ”** rồi mời An ngồi. Chi tiết này nói điều gì?","dung":"Vy vẫn nhớ Mai, nhưng mở lòng với bạn mới","nhieu":[{"c":"Vy đã quên hẳn Mai","vi":"Quên thì đã bỏ chậu cây đi. Vy vẫn đặt nó ở ngay bên cạnh."},{"c":"Vy không thích chậu xương rồng","vi":"Không thích thì Vy đâu có đặt chậu cây ngay cạnh mình."}],"goi_y":["Chậu cây đang giữ chỗ cho ai? Vy có bỏ nó đi không?"],"giai":["Chậu cây, tức là kỉ niệm về Mai, vẫn ở cạnh Vy.","Còn chiếc ghế thì dành cho An. Có bạn mới đâu cần quên bạn cũ."],"doc":[4,5],
+          "khac": [
+            {"de":"Vì sao An viết thêm **“Tớ là An, ở bàn cuối”**?","dung":"Để ngỏ lời làm bạn mà không ép Vy","nhieu":[{"c":"Để trách Vy bắt mình ngồi bàn cuối","vi":"Đọc cả mẩu giấy xem, giọng An rất nhẹ nhàng."},{"c":"Để cô giáo biết chỗ của mình","vi":"Mẩu giấy để trên ghế cạnh Vy, là viết cho Vy."}],"goi_y":["An có đòi ngồi chỗ ấy không? An chỉ cho Vy biết điều gì?"],"giai":["An không đòi ghế, chỉ cho Vy biết mình là ai, ở đâu.","Muốn làm bạn thì Vy tự gọi."],"doc":[4]}
+          ] },
+        {"id":"b7","dang":"chon","muc":3,"de":"Đề: “An đã làm gì? Vì sao em quý An?” Bài làm: “An tặng Vy chậu cây để giữ chỗ giúp Mai.” **Thiếu gì**?","dung":"Thiếu ý thứ hai: vì sao em quý An","nhieu":[{"c":"Thiếu câu tả chậu cây","vi":"Đề không hỏi chậu cây trông thế nào."},{"c":"Không thiếu gì cả","vi":"Đếm dấu hỏi trong đề xem có mấy câu hỏi."}],"goi_y":["Đánh số từng ý trong đề."],"giai":["Đề có hai câu hỏi: An làm gì, và vì sao em quý An.","Bài mới trả lời câu đầu."],"doc":[4],
+          "khac": [
+            {"de":"Đề: “Vy là người thế nào? Tìm một chi tiết cho thấy điều ấy.” Bài làm: “Vy là người rất nặng tình với bạn cũ.” **Thiếu gì**?","dung":"Thiếu một chi tiết trong bài","nhieu":[{"c":"Thiếu tên của cô giáo","vi":"Đề không hỏi gì về cô giáo."},{"c":"Không thiếu gì cả","vi":"Đếm xem đề yêu cầu mấy việc."}],"goi_y":["Đánh số từng ý trong đề."],"giai":["Đề yêu cầu hai việc: nói tính nết, và tìm chi tiết.","Có thể thêm: ngày nào Vy cũng giữ chỗ cho Mai."],"doc":[3]}
+          ] }
+      ],
+      "viet": {
+       "ghep": "Em ghép các mảnh thành câu **Lí**. Có **một** mảnh thừa đấy.",
+       "hoi": [
+        "Em trả lời câu hỏi của đề thế nào?",
+        "Vì sao em nghĩ thế?",
+        "Em có lí do khác"
+       ],
+       "khung": [
+        {
+         "ten": "Ý",
+         "viec": "Trả lời thẳng câu hỏi, mượn luôn chữ của đề."
+        },
+        {
+         "ten": "Lí",
+         "viec": "Vì sao em nghĩ thế?",
+         "dau": "Bởi vì …"
+        },
+        {
+         "ten": "Ví",
+         "viec": "Chi tiết nào trong bài cho thấy điều đó?"
+        },
+        {
+         "ten": "Kết",
+         "viec": "Một câu chốt lại, nói điều em nghĩ.",
+         "dau": "Em nghĩ …"
+        }
+       ],
+       "goi_y": [
+        "Câu Ý: chép lại mấy chữ của đề, rồi viết tiếp câu trả lời.",
+        "Câu Ví: mở lại bài, chỉ tay vào chỗ em định kể. Không chỉ được thì đổi chi tiết khác.",
+        "Câu Kết: điều gì trong bài làm em nhớ nhất?"
+       ],
+       "soat": [
+        "Câu đầu trả lời thẳng câu hỏi.",
+        "Có câu giải thích vì sao.",
+        "Có một chi tiết lấy trong bài, đúng tên nhân vật.",
+        "Đề hỏi mấy ý thì trả lời đủ mấy ý.",
+        "Đầu câu viết hoa, cuối câu có dấu chấm."
+       ],
+       "uu_tien": [
+        0,
+        2,
+        1
+       ],
+       "muc": [
+        {
+         "ten": "Trả lời thẳng, đủ ý",
+         "dat": "câu đầu đọc lên là biết câu trả lời; đề hỏi mấy ý thì có đủ mấy ý.",
+         "chua": "kể lại truyện dài dòng, tìm mãi không thấy câu trả lời.",
+         "khen": "Con trả lời thẳng vào câu hỏi, đọc một câu là hiểu.",
+         "sua": "Con viết câu đầu trả lời luôn câu hỏi của đề nhé.",
+         "sua_ngan": "viết câu đầu trả lời thẳng câu hỏi"
+        },
+        {
+         "ten": "Có giải thích",
+         "dat": "có câu nói vì sao, khớp với câu trả lời.",
+         "chua": "chỉ nêu ý rồi dừng.",
+         "khen": "Con giải thích rất có lí.",
+         "sua": "Con thêm một câu bắt đầu bằng “Bởi vì” nhé.",
+         "sua_ngan": "thêm một câu bắt đầu bằng “Bởi vì”"
+        },
+        {
+         "ten": "Có chi tiết trong bài",
+         "dat": "kể đúng một việc, một lời nói có trong bài đọc.",
+         "chua": "không có chi tiết, hoặc nhớ nhầm nhân vật, nhầm việc.",
+         "khen": "Con chọn chi tiết trong bài rất trúng.",
+         "sua": "Con mở lại bài, tìm một việc cho thấy điều con vừa nói nhé.",
+         "sua_ngan": "thêm một chi tiết trong bài đọc"
+        }
+       ],
+       "de": [
+        {
+         "hoi": "An là người thế nào? Tìm một chi tiết cho thấy điều ấy.",
+         "doc": true,
+         "phe": [
+          {
+           "ten": "An tốt bụng, hiểu lòng bạn",
+           "mau": [
+            "An là người rất hiểu lòng bạn.",
+            "Bởi vì bị từ chối, An không giận mà còn nghĩ tới nỗi buồn của Vy.",
+            "An đặt chậu xương rồng lên ghế để giữ chỗ giúp Mai.",
+            "Em nghĩ ai có người bạn như An thì thật may mắn."
+           ],
+           "li": [
+            { "c": "Không giận bạn", "manh": [ "bị từ chối,", "An không giận", "mà nghĩ tới nỗi buồn của Vy" ], "thua": [ { "c": "nên truyện rất hay", "vi": "Đây là khen truyện, chưa giải thích về An." } ]
+            },
+            { "c": "Nghĩ cho người khác trước", "manh": [ "biết Vy nhớ bạn,", "An tìm cách", "làm Vy vui lên" ], "thua": [ { "c": "vì An là học sinh mới", "vi": "An mới hay cũ thì không cho thấy An tốt." } ]
+            }
+           ]
+          },
+          {
+           "ten": "An khéo léo, muốn có bạn",
+           "mau": [
+            "An là người rất khéo léo trong cách làm quen.",
+            "Bởi vì An muốn có bạn mà không đòi ngồi vào chỗ của Mai.",
+            "An chỉ viết trong mẩu giấy: “Tớ là An, ở bàn cuối.”",
+            "Em nghĩ nhờ nhẹ nhàng như thế nên Vy mới mở lòng."
+           ],
+           "li": [
+            { "c": "Không đòi chỗ", "manh": [ "An muốn làm bạn", "mà không đòi", "ngồi vào chỗ của Mai" ], "thua": [ { "c": "nên truyện rất cảm động", "vi": "Đây là khen truyện, chưa giải thích về An." } ]
+            },
+            { "c": "Để bạn tự chọn", "manh": [ "An chỉ cho Vy biết", "mình ngồi ở đâu,", "chờ Vy tự gọi" ], "thua": [ { "c": "vì lớp còn hai chỗ trống", "vi": "Lớp còn mấy chỗ thì không cho thấy An khéo." } ]
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "hoi": "Vì sao cuối truyện Vy gọi An lên ngồi cùng? Nếu là Vy, em có làm thế không?",
+         "doc": true,
+         "phe": [
+          {
+           "ten": "Em cũng gọi An",
+           "mau": [
+            "Vy gọi An lên ngồi cùng vì cảm động trước tấm lòng của An. Nếu là Vy, em cũng làm thế.",
+            "Bởi vì An hiểu nỗi nhớ của Vy chứ không trách móc.",
+            "An còn gửi chậu xương rồng để giữ chỗ giúp Mai.",
+            "Em nghĩ có thêm bạn mới đâu có nghĩa là quên bạn cũ."
+           ],
+           "li": [
+            { "c": "An hiểu nỗi nhớ của Vy", "manh": [ "An hiểu", "Vy đang nhớ Mai", "nên không trách" ], "thua": [ { "c": "vì ghế ở cạnh cửa sổ", "vi": "Ghế ở đâu thì không trả lời vì sao Vy đổi ý." } ]
+            },
+            { "c": "Người tốt đáng làm bạn", "manh": [ "một người", "biết nghĩ cho mình", "thì rất đáng làm bạn" ], "thua": [ { "c": "vì cô giáo dặn thế", "vi": "Trong bài cô không dặn Vy điều ấy." } ]
+            }
+           ]
+          },
+          {
+           "ten": "Em cần thêm thời gian",
+           "mau": [
+            "Vy gọi An lên ngồi vì thấy An thật lòng. Nếu là Vy, em sẽ cảm ơn An trước, vài hôm sau mới mời.",
+            "Bởi vì em cần chút thời gian để quen với việc Mai đã đi xa.",
+            "Trong truyện, ngày nào Vy cũng giữ chỗ cho Mai, tức là Vy nhớ bạn nhiều lắm.",
+            "Em nghĩ An sẽ hiểu và chờ được."
+           ],
+           "li": [
+            { "c": "Cần thời gian cho quen", "manh": [ "em cần thời gian", "để quen với việc", "Mai đã đi xa" ], "thua": [ { "c": "vì xương rồng có gai", "vi": "Cây có gai hay không thì không liên quan tới lòng Vy." } ]
+            },
+            { "c": "Muốn mời thật lòng", "manh": [ "em muốn", "khi mời An ngồi", "thì trong lòng đã thật vui" ], "cach": [ "khi mời An ngồi | em muốn | thì trong lòng đã thật vui" ], "thua": [ { "c": "vì An ngồi ở bàn cuối", "vi": "An ngồi đâu thì không giải thích vì sao em chờ." } ]
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "hoi": "Mở sách Ngữ văn 6, tập một, trang 12, đọc bài “Bài học đường đời đầu tiên” của Tô Hoài. Dế Mèn đáng trách hay đáng thương?",
+         "phe": [
+          {
+           "ten": "Đáng trách",
+           "mau": [
+            "Dế Mèn đáng trách hơn đáng thương.",
+            "Bởi vì Mèn kiêu ngạo, chỉ thích trêu người khác cho vui.",
+            "Mèn trêu chị Cốc rồi chui tọt vào hang, để Dế Choắt bị mổ oan.",
+            "Em nghĩ khoẻ mà không nghĩ tới người yếu thì cái khoẻ ấy thành ra có hại."
+           ],
+           "li": [
+            { "c": "Trêu người rồi trốn", "manh": [ "Mèn gây chuyện", "rồi trốn vào hang,", "để bạn chịu thay" ], "thua": [ { "c": "vì Mèn có đôi càng đẹp", "vi": "Càng đẹp thì không có gì đáng trách." } ]
+            },
+            { "c": "Coi thường bạn yếu", "manh": [ "Mèn chê bạn yếu", "mà không chịu", "giúp bạn đào hang" ], "thua": [ { "c": "vì truyện rất hay", "vi": "Đây là khen truyện, chưa giải thích về Mèn." } ]
+            }
+           ]
+          },
+          {
+           "ten": "Vừa đáng trách, vừa đáng thương",
+           "mau": [
+            "Dế Mèn đáng trách, nhưng cũng đáng thương.",
+            "Bởi vì Mèn đã biết hối hận khi mọi chuyện quá muộn.",
+            "Mèn chôn cất Dế Choắt rồi đứng lặng hồi lâu bên mộ bạn.",
+            "Em nghĩ người biết nhận ra lỗi của mình thì vẫn có thể tốt lên."
+           ],
+           "li": [
+            { "c": "Đã biết hối hận", "manh": [ "Mèn đã nhận ra lỗi", "khi bạn", "không còn nữa" ], "cach": [ "khi bạn | không còn nữa | Mèn đã nhận ra lỗi" ], "thua": [ { "c": "vì Mèn ăn uống điều độ", "vi": "Chuyện ăn uống không cho thấy Mèn đáng thương." } ]
+            },
+            { "c": "Nhớ mãi lỗi cũ", "manh": [ "Mèn sẽ nhớ mãi", "cái chết của bạn", "do mình gây ra" ], "thua": [ { "c": "vì chị Cốc rất to", "vi": "Chị Cốc to hay nhỏ thì không cho thấy Mèn đáng thương." } ]
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      }
+    },
+    {
+      "id": "c",
+      "ten": "Nêu thông điệp, đừng chép sáo",
+      "bai": { "ten": "Ổ gà đầu ngõ", "nguon": "Truyện viết riêng cho app", "doan": [
+        "Đầu ngõ nhà Nam có một cái ổ gà. Ai đi qua cũng xóc nảy người, ai cũng kêu: “Đường với chả sá! Sao không ai chịu sửa?” Kêu xong, ai lại đi việc nấy.",
+        "Một chiều mưa, bác đưa thư ngã xe. Thư ướt hết. Cả ngõ xúm lại, lại kêu thêm một trận nữa.",
+        "Sáng hôm sau, Nam thấy bà Tư bán nước ngồi bên ổ gà. Bà nhặt từng viên gạch vỡ quanh đó, thả xuống, lấy chân giậm cho chặt. Lưng bà còng gần sát mặt đường.\n– Bà ơi, bao giờ mới đầy được? – Nam hỏi.\n– Thì mỗi hôm một ít, cháu ạ.",
+        "Nam chạy về, xách ra nửa xô gạch vụn. Trưa, chú thợ xây đi làm về, để lại bao cát. Tối, bố Nam mang xẻng ra.",
+        "Ba hôm sau, ổ gà biến mất. Người ta đi qua, chẳng ai xóc, cũng chẳng ai để ý. Chỉ có bà Tư nhìn theo từng chiếc xe, cười móm mém."
+      ], "chu": [["ổ gà","chỗ mặt đường bị lõm thành hố nhỏ"],["giậm","lấy chân nện xuống cho chặt"]] },
+      "giang": [
+        {"xoa":true,"noi":"Sáng nào mẹ cũng dặn Nam: ngoan nhé con. Nam vâng, rồi quên luôn. Bà thì dặn: qua ngã ba, nhìn bên trái, xe máy hay lao ra lắm.","bang":"Mẹ: “Ngoan nhé con!”\nBà: “Qua ngã ba, nhìn **bên trái**,\nxe máy hay lao ra lắm!”","dang":"chao"},
+        {"noi":"Theo em, Nam nhớ lời dặn nào hơn?","dang":"nghi","doan":true,"chon":["Lời của bà","Lời của mẹ"],"dap":["Ừ, nghe là biết phải làm gì ngay.","Lời mẹ thương lắm, mà ngoan là làm gì thì Nam chẳng rõ. Lời bà thì nghe là biết phải làm gì ngay."]},
+        {"xoa":true,"noi":"Thông điệp là điều câu chuyện muốn nhắn với mình. Viết kiểu ngoan nhé thì ai cũng gật, rồi quên.","bang":"**Thông điệp:** điều bài đọc muốn nhắn với ta\n~~Phải sống tốt. Phải yêu thương mọi người.~~"},
+        {"xoa":true,"noi":"Mấy câu ấy đâu có sai. Chỉ là dán vào truyện nào cũng vừa. Đó là phép thử của mình.","bang":"**Phép thử:** dán sang truyện khác mà vẫn vừa\n→ **sáo**, phải viết lại"},
+        {"xoa":true,"noi":"Muốn khỏi sáo, em nói rõ hai điều. Trong lúc nào, thì nên làm gì.","bang":"**Khi** … **thì hãy** …"},
+        {"xoa":true,"noi":"Thử với truyện Lan và quyển vở nhé. Lan chép bài của bạn, được điểm cao, nhưng cả tuần không dám nhìn cô. Em nhắn gì?","bang":"Khi … thì hãy …","cho":8,"dang":"nghi"},
+        {"xoa":true,"noi":"Cô nhắn thế này. Khi không làm được bài, thì hãy nói là không làm được. Điểm thấp còn dễ chịu hơn nỗi sợ.","bang":"~~Phải trung thực.~~\n**Khi** không làm được bài, **thì hãy** nói thật,\nđiểm thấp còn dễ chịu hơn nỗi sợ.","dang":"mung"},
+        {"xoa":true,"noi":"Đề hay hỏi thông điệp nào có ý nghĩa nhất với em, vì sao. Em viết bốn câu. Nhắc, Nhờ, Vì, Làm.","bang":"**Nhắc:** truyện nhắc em điều gì\n**Nhờ:** nhờ chi tiết nào mà em thấy thế\n**Vì:** vì sao điều ấy quan trọng với em\n**Làm:** em sẽ làm một việc gì"},
+        {"xoa":true,"noi":"Câu Làm phải là việc bé thôi, mai làm được luôn. Đừng hứa sẽ thành người có ích cho xã hội, xa lắm.","bang":"~~Em sẽ trở thành người có ích.~~\n**Tối nay em sẽ** tự rửa bát của mình."},
+        {"xoa":true,"noi":"Em chọn thử nhé. Truyện kể hai anh em giành nhau cái bánh, bánh rơi xuống đất. Thông điệp nào không sáo?","bang":"Hai anh em **giành nhau** cái bánh,\nbánh **rơi xuống đất**.","chon":["Phải biết sống tốt với mọi người","Khi cùng thích một thứ, hãy chia đôi","Bánh rơi thì không ăn được nữa"],"dung":1,"khen":"Rõ ràng, nghe xong làm được luôn!","khen_lai":"Ừ, câu này nói rõ lúc nào, làm gì. Hai anh em mà nghe thì còn bánh ăn.","sua":["Câu ấy dán vào truyện nào cũng vừa. Em tìm câu nói rõ lúc nào, nên làm gì nhé.",null,"Đó mới là chuyện của cái bánh thôi. Em tìm câu nhắn cho người, lúc nào, nên làm gì nhé."]},
+        {"xoa":true,"noi":"Một truyện có thể có nhiều thông điệp, em chọn điều chạm tới mình nhất. Không ai chấm em sai, nếu em chỉ được vào truyện.","bang":"Nhiều thông điệp đều đúng,\nmiễn là **chỉ được vào chi tiết** trong truyện"},
+        {"xoa":true,"noi":"Nhắc, Nhờ, Vì, Làm. Giờ mình lấy vở, viết thử bốn câu, bằng đúng giọng của em nhé.","bang":"**Nhắc → Nhờ → Vì → Làm**","dang":"leo"}
+      ],
+      "ghi_nho": [
+        "**Thông điệp** là điều bài đọc muốn nhắn với ta. Dán sang truyện khác vẫn vừa thì là **sáo**.",
+        "Nói cho rõ: **Khi… thì hãy…**",
+        "Viết bốn câu: **Nhắc, Nhờ, Vì, Làm**. Câu Làm là việc nhỏ, mai làm được luôn."
+      ],
+      "cau": [
+        {"id":"c1","dang":"chon","muc":1,"de":"Thông điệp nào **không sáo**?","dung":"Khi bạn kể chuyện buồn, hãy nghe hết đã","nhieu":[{"c":"Phải luôn yêu thương mọi người","vi":"Câu này dán vào truyện nào cũng vừa."},{"c":"Hãy trở thành người có ích","vi":"Câu này dán vào truyện nào cũng vừa, lại chưa rõ làm gì."}],"goi_y":["Câu nào nói rõ lúc nào, nên làm gì?"],"giai":["“Khi bạn kể chuyện buồn” là lúc nào, “nghe hết đã” là làm gì.","Nghe xong là làm được."],
+          "khac": [
+            {"dung":"Khi lỡ hẹn, hãy báo cho bạn trước","nhieu":[{"c":"Phải sống thật tốt đẹp","vi":"Câu này dán vào truyện nào cũng vừa."},{"c":"Cuộc sống có nhiều điều ý nghĩa","vi":"Câu này chưa nhắn ta làm gì cả."}],"goi_y":["Câu nào nói rõ lúc nào, nên làm gì?"],"giai":["“Khi lỡ hẹn” là lúc nào, “báo cho bạn trước” là làm gì.","Nghe xong là làm được."]}
+          ] },
+        {"id":"c2","dang":"ghep","muc":2,"de":"Ghép mỗi truyện ngắn với **thông điệp** của nó.","cap":[["Rùa đi đều, thắng thỏ ngủ quên","bền bỉ thì tới đích"],["Bẻ bó đũa không gãy, bẻ từng chiếc thì gãy","gắn bó thì mạnh"],["Kêu cứu đùa mãi, lúc thật chẳng ai tới","nói dối thì mất niềm tin"],["Giết ngỗng đẻ trứng vàng, chẳng còn gì","tham quá thì mất hết"]],"goi_y":["Mỗi nhân vật được gì, mất gì, vì làm sao?"],"giai":["Rùa bền bỉ, đũa cả bó thì chắc.","Đùa mãi mất lòng tin, tham quá mất ngỗng."],
+          "khac": [
+            {"de":"Ghép mỗi câu với **phần** của nó trong bốn câu Nhắc, Nhờ, Vì, Làm.","cap":[["Truyện nhắc em đừng chê bạn chậm","Nhắc"],["Chú rùa trong truyện tới đích trước","Nhờ"],["Em cũng từng bị chê viết chậm","Vì"],["Mai em sẽ đợi Nam chép xong bài","Làm"]],"goi_y":["Nhờ là chi tiết trong truyện. Vì là chuyện của chính em."],"giai":["Nhắc nêu thông điệp, Nhờ chỉ vào truyện.","Vì nói chuyện của em, Làm là việc ngày mai."]}
+          ] },
+        {"id":"c3","dang":"chon","muc":1,"de":"**Ai** là người đầu tiên bắt tay lấp ổ gà?","dung":"Bà Tư bán nước","nhieu":[{"c":"Chú thợ xây","vi":"Chú thợ xây để lại bao cát, nhưng là sau bà Tư và Nam."},{"c":"Bác đưa thư","vi":"Bác đưa thư là người bị ngã xe."}],"goi_y":["Đọc đoạn 3."],"giai":["Đoạn 3: bà Tư “nhặt từng viên gạch vỡ quanh đó, thả xuống”."],"doc":[3],
+          "khac": [
+            {"de":"Trước khi có bà Tư, mọi người trong ngõ **làm gì** với cái ổ gà?","dung":"Kêu ca rồi ai đi việc nấy","nhieu":[{"c":"Góp tiền thuê thợ sửa","vi":"Bài không kể ai góp tiền."},{"c":"Dựng biển báo cho xe tránh","vi":"Bài không kể ai dựng biển."}],"goi_y":["Đọc câu cuối đoạn 1."],"giai":["Đoạn 1: “Kêu xong, ai lại đi việc nấy”."],"doc":[1]}
+          ] },
+        {"id":"c4","dang":"sap-xep","muc":2,"de":"Mọi người góp tay theo **thứ tự** nào?","buoc":["Bà Tư nhặt gạch vỡ","Nam xách xô gạch vụn","Chú thợ xây để lại bao cát","Bố Nam mang xẻng ra"],"goi_y":["Đọc đoạn 3 và đoạn 4: sáng, trưa, tối."],"giai":["Sáng bà Tư làm, Nam chạy về lấy gạch.","Trưa chú thợ xây, tối bố Nam."],"doc":[3,4],
+          "khac": [
+            {"de":"Xếp các việc theo **đúng thứ tự** trong truyện.","buoc":["Ai đi qua cũng kêu","Bác đưa thư ngã xe","Bà Tư ngồi lấp ổ gà","Ổ gà biến mất"],"goi_y":["Mỗi việc nằm ở một đoạn, từ đoạn 1 tới đoạn 5."],"giai":["Đoạn 1 kêu ca, đoạn 2 bác đưa thư ngã.","Đoạn 3 bà Tư làm, đoạn 5 ổ gà hết."],"doc":[1,2,3,5]}
+          ] },
+        {"id":"c5","dang":"chon","muc":2,"de":"Vì sao sau đó **Nam, chú thợ xây, bố Nam** cùng góp tay?","dung":"Vì thấy bà Tư già yếu mà vẫn làm trước","nhieu":[{"c":"Vì bà Tư đi từng nhà nhờ giúp","vi":"Bà không nhờ ai cả, bà chỉ ngồi làm."},{"c":"Vì bác đưa thư bắt phải sửa","vi":"Bác đưa thư ngã xe thôi, không bắt ai."}],"goi_y":["Trước đó họ chỉ kêu. Điều gì đã đổi?"],"giai":["Có người bắt đầu thì người khác làm theo.","Một việc nhỏ của bà kéo theo bao người."],"doc":[3,4],
+          "khac": [
+            {"de":"Câu **“Thì mỗi hôm một ít, cháu ạ”** cho thấy bà Tư là người thế nào?","dung":"Bền bỉ, không ngại việc lâu","nhieu":[{"c":"Chậm chạp, lười làm","vi":"Lưng còng mà vẫn ngồi nhặt từng viên gạch, sao gọi là lười."},{"c":"Không tin là sẽ lấp đầy","vi":"Bà nói mỗi hôm một ít, tức là tin rồi sẽ đầy."}],"goi_y":["Nam lo bao giờ mới đầy. Bà có lo không?"],"giai":["Bà không chờ ai, không sợ lâu.","Mỗi hôm một ít rồi cũng xong."],"doc":[3]}
+          ] },
+        {"id":"c6","dang":"chon","muc":3,"de":"Thông điệp nào **hợp với truyện này nhất**?","dung":"Khi thấy việc hỏng, hãy làm một chút thay vì kêu","nhieu":[{"c":"Phải yêu thương mọi người","vi":"Dán sang truyện nào cũng vừa. Truyện này nói chuyện kêu và làm cơ mà."},{"c":"Đi đường phải cẩn thận kẻo ngã","vi":"Đó chỉ là chuyện của bác đưa thư, không phải điều cả truyện nhắn."}],"goi_y":["So hai kiểu người: người chỉ kêu, và bà Tư."],"giai":["Kêu mãi ổ gà vẫn còn, làm mỗi hôm một ít thì hết.","Truyện nhắn điều ấy, rất rõ."],"doc":[],
+          "khac": [
+            {"de":"Bạn Hà rút ra: “**Đừng chê việc nhỏ, góp lại sẽ thành việc lớn.**” Chi tiết nào làm được câu **Nhờ**?","dung":"Gạch vụn, bao cát, cái xẻng làm đầy ổ gà","nhieu":[{"c":"Bác đưa thư ngã, thư ướt hết","vi":"Chi tiết này nói ổ gà nguy hiểm, chưa nói việc nhỏ góp lại."},{"c":"Chẳng ai để ý ổ gà đã hết","vi":"Chi tiết này nói về người làm thầm lặng, không nói việc góp lại."}],"goi_y":["Tìm chỗ nhiều người góp, mỗi người một chút."],"giai":["Mỗi người góp một thứ nhỏ, ba hôm là đầy.","Đúng là việc nhỏ góp thành việc lớn."],"doc":[4,5]}
+          ] },
+        {"id":"c7","dang":"tim-loi","muc":3,"khong_kiem":true,"de":"Nam viết bốn câu **Nhắc, Nhờ, Vì, Làm**. Dòng nào còn **sáo**?","dong":["Truyện nhắc em bớt kêu ca, bắt tay vào làm.","Bà Tư lưng còng vẫn ngồi nhặt từng viên gạch.","Em cũng hay kêu nhà bừa mà không dọn.","Em sẽ trở thành người có ích cho xã hội."],"sai":3,"sua":"**Tối nay em sẽ dọn cái bàn học của mình.**","vi":["Rõ: nói đúng chuyện kêu và làm.","Được: lấy đúng chi tiết trong truyện.","Được: chuyện thật của chính Nam.",null],"goi_y":["Dòng nào dán sang truyện khác vẫn vừa?"],"giai":["Người có ích là làm gì, bao giờ làm? Chẳng rõ.","Câu Làm phải là việc nhỏ, làm được ngay."],"doc":[],
+          "khac": [
+            {"khong_kiem":true,"de":"Lan viết bốn câu **Nhắc, Nhờ, Vì, Làm**. Dòng nào **sai với truyện**?","dong":["Truyện nhắc em: có người bắt đầu thì sẽ có người theo.","Thấy bà Tư làm, cả ngõ liền góp tiền thuê thợ.","Ở lớp em, ai cũng chờ người khác nhặt rác trước.","Mai em sẽ là người cúi xuống đầu tiên."],"sai":1,"sua":"Thấy bà Tư làm, **Nam, chú thợ xây, bố Nam mỗi người góp một tay**.","vi":["Được: rõ ràng, khớp với truyện.",null,"Được: chuyện thật của lớp Lan.","Được: việc nhỏ, mai làm được luôn."],"goi_y":["Dò câu Nhờ vào đoạn 4."],"giai":["Đoạn 4 kể gạch vụn, bao cát, cái xẻng, không có tiền thuê thợ.","Câu Nhờ phải đúng với truyện."],"doc":[4]}
+          ] }
+      ],
+      "viet": {
+       "ghep": "Em ghép các mảnh thành câu **Vì**. Có **một** mảnh thừa đấy.",
+       "hoi": [
+        "Truyện nhắc em điều gì?",
+        "Vì sao điều ấy quan trọng với em?",
+        "Em có lí do khác"
+       ],
+       "khung": [
+        {
+         "ten": "Nhắc",
+         "viec": "Truyện nhắc em điều gì? Nói rõ lúc nào, nên làm gì.",
+         "dau": "Truyện nhắc em …"
+        },
+        {
+         "ten": "Nhờ",
+         "viec": "Nhờ chi tiết nào trong truyện mà em thấy thế?"
+        },
+        {
+         "ten": "Vì",
+         "viec": "Vì sao điều ấy quan trọng với em?",
+         "dau": "Điều ấy quan trọng với em vì …"
+        },
+        {
+         "ten": "Làm",
+         "viec": "Em sẽ làm một việc nhỏ gì, bao giờ?"
+        }
+       ],
+       "goi_y": [
+        "Câu Nhắc: thử viết “Khi … thì hãy …”. Dán sang truyện khác vẫn vừa thì viết lại.",
+        "Câu Nhờ: mở lại bài, chọn một việc của nhân vật.",
+        "Câu Vì: nhớ một chuyện của chính em, giống chuyện trong bài.",
+        "Câu Làm: chọn việc tối nay hoặc ngày mai làm được luôn."
+       ],
+       "soat": [
+        "Thông điệp nói rõ, không dán được sang truyện khác.",
+        "Có một chi tiết đúng trong truyện.",
+        "Có chuyện của chính em.",
+        "Việc em sẽ làm là việc nhỏ, làm được ngay.",
+        "Đầu câu viết hoa, cuối câu có dấu chấm."
+       ],
+       "uu_tien": [
+        0,
+        1,
+        2
+       ],
+       "muc": [
+        {
+         "ten": "Thông điệp rõ, không sáo",
+         "dat": "nói cụ thể lúc nào nên làm gì, khớp với câu chuyện.",
+         "chua": "chỉ viết “phải sống tốt”, “phải yêu thương mọi người”.",
+         "khen": "Con nêu thông điệp rất rõ, đọc là biết nên làm gì.",
+         "sua": "Con thử viết lại câu Nhắc theo kiểu “Khi … thì hãy …” nhé.",
+         "sua_ngan": "viết lại câu Nhắc theo kiểu “Khi … thì hãy …”"
+        },
+        {
+         "ten": "Có chi tiết trong truyện",
+         "dat": "kể đúng một việc có trong truyện, hợp với thông điệp.",
+         "chua": "không có chi tiết, hoặc nhớ nhầm.",
+         "khen": "Con chọn chi tiết rất hợp với điều con muốn nói.",
+         "sua": "Con mở lại truyện, thêm một chi tiết làm chứng nhé.",
+         "sua_ngan": "thêm một chi tiết trong truyện"
+        },
+        {
+         "ten": "Nối với chính mình",
+         "dat": "có chuyện thật của con, có một việc nhỏ con sẽ làm.",
+         "chua": "hứa chung chung như “em sẽ thành người có ích”.",
+         "khen": "Bố mẹ rất thích đoạn con nói về chính mình.",
+         "sua": "Con đổi câu Làm thành một việc nhỏ, làm được ngay tối nay nhé.",
+         "sua_ngan": "đổi câu Làm thành một việc nhỏ làm được ngay"
+        }
+       ],
+       "de": [
+        {
+         "hoi": "Truyện “Ổ gà đầu ngõ” nhắn em điều gì có ý nghĩa nhất? Vì sao?",
+         "doc": true,
+         "phe": [
+          {
+           "ten": "Làm thay vì kêu",
+           "mau": [
+            "Truyện nhắc em khi thấy việc hỏng thì hãy làm một chút, đừng chỉ kêu.",
+            "Cả ngõ kêu mãi mà ổ gà vẫn còn, tới lúc bà Tư nhặt gạch thì mới hết.",
+            "Điều ấy quan trọng với em vì em cũng hay kêu phòng bừa mà không dọn.",
+            "Tối nay em sẽ gấp chăn và xếp lại giá sách."
+           ],
+           "li": [
+            { "c": "Em cũng hay kêu", "manh": [ "em hay kêu", "phòng bừa", "mà không chịu dọn" ], "thua": [ { "c": "vì truyện rất ý nghĩa", "vi": "Đây là khen suông. Em nói chuyện của chính em nhé." } ]
+            },
+            { "c": "Kêu mãi chẳng được gì", "manh": [ "em từng kêu", "bài khó cả buổi", "mà chưa làm câu nào" ], "thua": [ { "c": "vì ai cũng nên sống tốt", "vi": "Câu này sáo. Em nói chuyện của chính em nhé." } ]
+            }
+           ]
+          },
+          {
+           "ten": "Dám là người bắt đầu",
+           "mau": [
+            "Truyện nhắc em khi việc chưa ai làm thì hãy là người bắt đầu.",
+            "Bà Tư làm một mình trước, rồi Nam, chú thợ xây, bố Nam mới làm theo.",
+            "Điều ấy quan trọng với em vì ở lớp em ai cũng chờ người khác nhặt rác trước.",
+            "Mai em sẽ cúi xuống nhặt trước."
+           ],
+           "li": [
+            { "c": "Ai cũng chờ nhau", "manh": [ "ở lớp em,", "ai cũng chờ", "người khác làm trước" ], "thua": [ { "c": "vì truyện rất cảm động", "vi": "Đây là khen suông. Em nói chuyện của chính em nhé." } ]
+            },
+            { "c": "Em hay ngại đi đầu", "manh": [ "em hay ngại", "giơ tay đầu tiên", "dù đã biết câu trả lời" ], "cach": [ "dù đã biết câu trả lời, | em hay ngại | giơ tay đầu tiên" ], "thua": [ { "c": "vì cuộc sống rất đẹp", "vi": "Câu này sáo. Em nói chuyện của chính em nhé." } ]
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "hoi": "Mẩu chuyện này nhắn em điều gì có ý nghĩa nhất? Vì sao?",
+         "doc": "Tối nào Hà cũng gọi điện cho bạn cả tiếng. Bà ngồi cạnh, mấy lần định nói gì rồi lại thôi.\n\nMột hôm, Hà thấy bà cầm cái điện thoại đồ chơi của em, áp lên tai: “A lô, Hà đấy à? Hôm nay cháu ăn cơm có ngon không?”\n\nHà đặt máy xuống.\n\n(Truyện viết riêng cho app)",
+         "phe": [
+          {
+           "ten": "Dành thời gian cho người nhà",
+           "mau": [
+            "Truyện nhắc em khi có người thân ngồi cạnh thì hãy bỏ điện thoại xuống mà trò chuyện.",
+            "Bà muốn nói chuyện với Hà tới mức phải gọi bằng điện thoại đồ chơi.",
+            "Điều ấy quan trọng với em vì bữa cơm nào em cũng vừa ăn vừa xem máy.",
+            "Tối nay em sẽ cất điện thoại trước khi ngồi vào mâm."
+           ],
+           "li": [
+            { "c": "Em vừa ăn vừa xem máy", "manh": [ "bữa cơm nào", "em cũng vừa ăn", "vừa xem điện thoại" ], "thua": [ { "c": "vì truyện rất hay", "vi": "Đây là khen suông. Em nói chuyện của chính em nhé." } ]
+            },
+            { "c": "Lâu rồi em chưa hỏi chuyện ông bà", "manh": [ "đã lâu rồi", "em chưa ngồi", "nghe bà kể chuyện" ], "cach": [ "em chưa ngồi | nghe bà kể chuyện | đã lâu rồi" ], "thua": [ { "c": "vì phải yêu thương mọi người", "vi": "Câu này sáo. Em nói chuyện của chính em nhé." } ]
+            }
+           ]
+          },
+          {
+           "ten": "Để ý người ít nói",
+           "mau": [
+            "Truyện nhắc em khi ai đó định nói rồi lại thôi thì hãy hỏi họ trước.",
+            "Bà mấy lần định nói mà không dám làm phiền Hà.",
+            "Điều ấy quan trọng với em vì mẹ em mệt cũng hay bảo là không sao.",
+            "Tối nay em sẽ hỏi mẹ hôm nay đi làm có mệt không."
+           ],
+           "li": [
+            { "c": "Mẹ em hay giấu mệt", "manh": [ "mẹ em mệt", "mà vẫn bảo", "là không sao" ], "thua": [ { "c": "vì truyện rất cảm động", "vi": "Đây là khen suông. Em nói chuyện của chính em nhé." } ]
+            },
+            { "c": "Bạn em buồn mà không nói", "manh": [ "bạn em buồn", "cả tuần liền", "mà em không để ý" ], "cach": [ "cả tuần liền | bạn em buồn | mà em không để ý", "bạn em buồn | mà em không để ý | cả tuần liền" ], "thua": [ { "c": "vì cuộc sống rất đẹp", "vi": "Câu này sáo. Em nói chuyện của chính em nhé." } ]
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "hoi": "Mở sách Ngữ văn 7, tập một, trang 11, đọc truyện “Bồng chanh đỏ” của Đỗ Chu. Truyện nhắn em điều gì có ý nghĩa nhất? Vì sao?",
+         "phe": [
+          {
+           "ten": "Để con vật được tự do",
+           "mau": [
+            "Truyện nhắc em khi yêu một con vật thì hãy để nó được sống ở nhà của nó.",
+            "Bắt được chim rồi, anh Hiền lại thả vì chúng còn có con nhỏ.",
+            "Điều ấy quan trọng với em vì em từng nhốt một con cào cào tới chết.",
+            "Mai em sẽ rắc ít gạo ngoài sân cho chim sẻ, không đuổi bắt chúng nữa."
+           ],
+           "li": [
+            { "c": "Em từng nhốt con vật", "manh": [ "em từng nhốt", "con cào cào", "trong hộp tới chết" ], "thua": [ { "c": "vì truyện rất hay", "vi": "Đây là khen suông. Em nói chuyện của chính em nhé." } ]
+            },
+            { "c": "Em thích ngắm chim", "manh": [ "em chỉ thấy vui", "khi con chim", "bay nhảy trên cành" ], "cach": [ "khi con chim | bay nhảy trên cành, | em chỉ thấy vui" ], "thua": [ { "c": "vì phải sống thật tốt", "vi": "Câu này sáo. Em nói chuyện của chính em nhé." } ]
+            }
+           ]
+          },
+          {
+           "ten": "Đặt mình vào chỗ người khác",
+           "mau": [
+            "Truyện nhắc em khi sắp làm gì với ai thì hãy thử đứng vào chỗ của họ.",
+            "Anh Hiền hỏi Hoài: nếu có đứa phá rối nhà mình thì sao, thế là Hoài thấy thương đôi chim.",
+            "Điều ấy quan trọng với em vì em hay trêu em bé tới phát khóc.",
+            "Tối nay em sẽ thử hỏi em thích chơi trò gì rồi chơi cùng."
+           ],
+           "li": [
+            { "c": "Em hay trêu quá tay", "manh": [ "em hay trêu", "em bé của mình", "tới phát khóc" ], "thua": [ { "c": "vì truyện rất ý nghĩa", "vi": "Đây là khen suông. Em nói chuyện của chính em nhé." } ]
+            },
+            { "c": "Em từng bị trêu", "manh": [ "em từng bị trêu", "nên biết", "cảm giác ấy buồn lắm" ], "thua": [ { "c": "vì cuộc sống rất đẹp", "vi": "Câu này sáo. Em nói chuyện của chính em nhé." } ]
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      }
+    }
+  ]
+}

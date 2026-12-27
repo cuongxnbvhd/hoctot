@@ -1,0 +1,170 @@
+{
+  "id": "thi-dh", "ten": "Bài thi Đọc hiểu", "de": [{"tu":["dh1"],"cau":[1,0,0]},{"tu":["dh2"],"cau":[1,0,0]},{"tu":["dh3"],"cau":[1,0,0]},{"tu":["dh5"],"cau":[1,0,0]},{"tu":["dh6"],"cau":[1,0,0]},{"tu":["dh8"],"cau":[1,0,0]},{"tu":["dh4"],"cau":[0,1,0]},{"tu":["dh7"],"cau":[0,1,0]},{"tu":["dh9"],"cau":[0,1,0]},{"tu":["thi-dh/a","thi-dh/b"],"cau":[0,4,2],"mot":true},{"tu":["thi-dh/c","thi-dh/d"],"cau":[0,3,2],"mot":true}],
+  "y": [
+    {
+      "id": "a",
+      "ten": "Đọc truyện: Đôi giày múa",
+      "bai": { "ten": "Đôi giày múa", "nguon": "Truyện viết riêng cho app", "doan": [
+        "Trước cổng trường Hà có một người sửa giày. Đó là bố của Hà. Hà chưa kể điều ấy với ai. Tan học, Hà luôn vòng ra cổng sau.",
+        "Hôm hội diễn, giày múa của Lan bung đế. Chỉ còn mười lăm phút nữa là tới tiết mục của lớp. Lan ngồi thụp xuống, nước mắt lã chã.",
+        "– Ngoài cổng có bác sửa giày đấy! – Nam reo lên, rồi kéo cả bọn chạy ra. Hà đi sau cùng, chân cứ như dính xuống đất.",
+        "Bố Hà nhìn thấy con, hơi sững lại, rồi cúi xuống làm ngay. Ông chỉ hỏi Lan: “Chân cháu có đau không?” Đôi tay chai sần đưa mũi kim thoăn thoắt. Mười phút sau, đôi giày lành lặn. Lan chìa tiền, ông xua tay: “Bác mừng lớp cháu.”",
+        "Trên đường chạy vào, Lan bảo:\n– Bác ấy khéo thật! Không biết bác là bố của ai nhỉ?\nHà đứng lại. Mặt Hà nóng bừng.\n– Bố tớ đấy.",
+        "Chiều hôm ấy, Hà ra cổng trước."
+      ] },
+      "ghi_nho": [
+        "Hiểu nhân vật qua **dáng, lời, việc, nghĩ**.",
+        "Chi tiết không nói thẳng thì hỏi: **vì sao** nhân vật làm thế?"
+      ],
+      "cau": [
+        {"id":"a1","dang":"chon","muc":2,"de":"Vì sao Hà **luôn vòng ra cổng sau**?","dung":"Vì ngại các bạn biết nghề của bố","nhieu":[{"c":"Vì cổng sau gần nhà hơn","vi":"Bài không nói cổng nào gần nhà."},{"c":"Vì bố dặn Hà đi lối ấy","vi":"Bài không có lời dặn nào của bố."}],"goi_y":["Cổng trước có ai? Hà “chưa kể điều ấy với ai”."],"giai":["Bố ngồi sửa giày ở cổng trước.","Hà giấu các bạn nên tránh lối ấy."],"doc":[1],
+          "khac": [
+            {"de":"Chi tiết **“chân cứ như dính xuống đất”** cho thấy Hà thế nào?","dung":"Lưỡng lự, sợ các bạn biết chuyện","nhieu":[{"c":"Mệt vì chạy quá nhanh","vi":"Hà “đi sau cùng”, có chạy nhanh đâu."},{"c":"Đau chân vì giày hỏng","vi":"Giày hỏng là giày của Lan."}],"goi_y":["Hà sắp gặp ai ở ngoài cổng?"],"giai":["Ra cổng là gặp bố, chuyện giấu bấy lâu sẽ lộ.","Nên Hà ngập ngừng, bước không nổi."],"doc":[1,3]}
+          ] },
+        {"id":"a2","dang":"chon","muc":2,"de":"Bố “**hơi sững lại, rồi cúi xuống làm ngay**”, không gọi tên Hà. Vì sao?","dung":"Ông hiểu con đang ngại nên không nói ra","nhieu":[{"c":"Ông không nhận ra con mình","vi":"Bài viết rõ: ông “nhìn thấy con”."},{"c":"Ông giận Hà nên không thèm gọi","vi":"Giận thì ông đâu có làm ngay, lại còn mừng cho lớp."}],"goi_y":["Ông nhìn thấy con, sững lại. Trong đầu ông nghĩ gì?"],"giai":["Ông biết con chưa kể với bạn.","Ông im lặng để con khỏi khó xử."],"doc":[4],
+          "khac": [
+            {"de":"Việc bố **xua tay, không lấy tiền** cho thấy ông là người thế nào?","dung":"Rộng lòng, quý các bạn của con","nhieu":[{"c":"Nhà giàu, không cần tiền","vi":"Bài không nói nhà Hà giàu."},{"c":"Vội dọn hàng về nhà","vi":"Bài không nói ông vội về."}],"goi_y":["Ông nói câu gì khi xua tay?"],"giai":["Ông nói: “Bác mừng lớp cháu”.","Đó là món quà của ông cho lớp con gái."],"doc":[4]}
+          ] },
+        {"id":"a3","dang":"sap-xep","muc":2,"de":"Lòng Hà **thay đổi** thế nào? Xếp theo thứ tự trong truyện.","buoc":["Vòng ra cổng sau để tránh","Đi sau cùng, chân dính đất","Nói với Lan: “Bố tớ đấy”","Tan học, ra cổng trước"],"goi_y":["Tìm việc của Hà ở đoạn 1, 3, 5, 6."],"giai":["Từ tránh, tới ngập ngừng, rồi dám nói.","Cuối cùng đường hoàng đi cổng trước."],"doc":[1,3,5,6],
+          "khac": [
+            {"de":"Xếp các việc theo **đúng thứ tự** trong truyện.","buoc":["Giày của Lan bung đế","Nam kéo cả bọn ra cổng","Bố Hà khâu lại đôi giày","Lan khen bác khéo tay"],"goi_y":["Tìm xem mỗi việc nằm ở đoạn mấy."],"giai":["Đoạn 2 giày hỏng, đoạn 3 chạy ra cổng.","Đoạn 4 khâu giày, đoạn 5 Lan khen."],"doc":[2,3,4,5]}
+          ] },
+        {"id":"a4","dang":"chon","muc":2,"de":"Truyện được kể theo **ngôi thứ mấy**?","dung":"Ngôi thứ ba","nhieu":[{"c":"Ngôi thứ nhất, Hà kể","vi":"Người kể gọi “Hà”, không xưng “tôi”."},{"c":"Ngôi thứ nhất, Lan kể","vi":"Người kể gọi “Lan”, không xưng “tôi”."}],"goi_y":["Người kể gọi nhân vật bằng tên hay xưng “tôi”?"],"giai":["Người kể đứng ngoài, gọi tên Hà, Lan, Nam.","Đó là ngôi thứ ba."],"doc":[1,2],
+          "khac": [
+            {"de":"**Dáng** nào cho thấy bố Hà đã làm nghề này rất lâu?","dung":"Đôi tay chai sần, mũi kim thoăn thoắt","nhieu":[{"c":"Mặt nóng bừng","vi":"Đó là Hà, lúc nói với Lan."},{"c":"Ngồi thụp xuống, nước mắt lã chã","vi":"Đó là Lan, lúc giày hỏng."}],"goi_y":["Đọc câu tả đôi tay ở đoạn 4."],"giai":["Tay chai vì làm nhiều, kim thoăn thoắt vì quen tay.","Phải làm lâu năm mới được thế."],"doc":[4]}
+          ] },
+        {"id":"a5","dang":"chon","muc":3,"de":"Câu cuối: **“Chiều hôm ấy, Hà ra cổng trước.”** Câu ngắn ấy nói điều gì?","dung":"Hà không còn xấu hổ về bố nữa","nhieu":[{"c":"Cổng sau hôm ấy bị khoá","vi":"Bài không nói cổng nào bị khoá."},{"c":"Hà ra sửa giày cho mình","vi":"Bài không nói giày của Hà hỏng."}],"goi_y":["So với câu cuối đoạn 1.","Ở cổng trước có ai?"],"giai":["Đầu truyện Hà tránh cổng trước, cuối truyện Hà đi ra đó.","Hà đã tự hào mà gặp bố."],"doc":[1,6],
+          "khac": [
+            {"de":"Lúc nói **“Bố tớ đấy”**, vì sao mặt Hà **nóng bừng**?","dung":"Vừa ngượng vì từng giấu, vừa thương bố","nhieu":[{"c":"Vì trời hôm ấy rất nắng","vi":"Bài không nói gì về nắng."},{"c":"Vì giận Lan hỏi nhiều quá","vi":"Lan đang khen bác khéo, có gì mà giận."}],"goi_y":["Lan vừa khen bố. Trước đó Hà đã làm gì với bố?"],"giai":["Bạn khen bố mình, còn mình thì giấu bố.","Hà ngượng, rồi dám nhận."],"doc":[5]}
+          ] },
+        {"id":"a6","dang":"chon","muc":3,"de":"Thông điệp nào **không sáo** và hợp với truyện?","dung":"Khi bố mẹ làm nghề lương thiện, hãy tự hào nói ra","nhieu":[{"c":"Phải yêu thương tất cả mọi người","vi":"Dán sang truyện nào cũng vừa."},{"c":"Trước khi múa, nên kiểm tra giày","vi":"Đó chỉ là chuyện của đôi giày."}],"goi_y":["Truyện chủ yếu kể sự thay đổi của ai?"],"giai":["Hà từ giấu tới dám nói về nghề của bố.","Thông điệp phải chạm vào chuyện ấy."],"doc":[],
+          "khac": [
+            {"de":"**Nội dung chính** của truyện là gì?","dung":"Hà từ chỗ giấu bố tới chỗ tự hào về bố","nhieu":[{"c":"Lan bị hỏng giày trước giờ múa","vi":"Đúng với bài, nhưng chỉ là việc mở ra câu chuyện."},{"c":"Bố Hà sửa giày rất nhanh","vi":"Đúng với bài, nhưng chỉ là một chi tiết."}],"goi_y":["Ý nào trùm cả đoạn 1 lẫn đoạn 6?"],"giai":["Đoạn 1 Hà tránh, đoạn 6 Hà tới.","Cả truyện là quãng đường giữa hai cổng."],"doc":[]}
+          ] }
+      ]
+    },
+    {
+      "id": "b",
+      "ten": "Đọc truyện: Nhà mẹ Lê",
+      "bai": { "ten": "Nhà mẹ Lê (trích)", "tg": "Thạch Lam", "doan": [
+        "Nhà mẹ Lê là một gia đình một người mẹ với mười một người con. Bác Lê là một người đàn bà quê chắc chắn và thấp bé, da mặt và chân tay nhăn nheo như một quả trám khô. […]",
+        "Từ buổi sáng tinh sương, mùa nực cũng như mùa rét, bác ta đã phải trở dậy để đi làm mướn cho những người trong làng. Những ngày có người mướn ấy, tuy bác phải làm vất vả, nhưng chắc chắn buổi tối được mấy bát gạo và mấy đồng xu về nuôi lũ con đói đợi ở nhà. Đó là những ngày sung sướng. […]",
+        "Bác Lê ôm lấy con trong ổ rơm, để mong lấy cái ấm của mình ấp ủ cho nó. Thằng con lớn thì từ sáng đã cùng thằng Ba ra cánh đồng kiếm con cua, con ốc, hay sau mùa gặt, đi mót những bông lúa còn sót lại trong khe ruộng. […]",
+        "Vội vàng bác Lê đẩy con ra, vơ lấy bó lúa, đem để xuống dưới chân vò nát, vét hột thóc giã lấy gạo. Rồi làm một bữa cơm nóng lúc buổi tối giá rét, mẹ con ngồi chung quanh nồi cơm bốc hơi, trong khi bên ngoài gió lạnh rít qua mái tranh."
+      ], "chu": [["tinh sương","lúc trời còn rất sớm, còn sương"],["mùa nực","mùa nóng"],["làm mướn","làm thuê"],["mót","nhặt nhạnh thứ còn sót lại"],["trám","một loại quả, khô thì nhăn nheo"]] },
+      "ghi_nho": [
+        "Hiểu nhân vật qua **dáng, lời, việc, nghĩ**.",
+        "**So sánh** thì hỏi: hai bên giống nhau ở chỗ nào?"
+      ],
+      "cau": [
+        {"id":"b1","dang":"chon","muc":2,"de":"Da bác Lê được ví với **quả trám khô**. Hình ảnh ấy cho thấy điều gì?","dung":"Bác vất vả, dãi nắng dầm mưa lâu năm","nhieu":[{"c":"Bác thích ăn quả trám","vi":"Đây là so sánh. Bài không nói bác ăn gì."},{"c":"Bác là người rất khó tính","vi":"Hình ảnh này tả da mặt, chân tay, không tả tính nết."}],"goi_y":["Hai bên giống nhau ở chỗ nào? Vì đâu mà da như thế?"],"giai":["Giống ở chỗ nhăn nheo.","Làm lụng ngoài trời quanh năm nên da mới như vậy."],"doc":[1],
+          "khac": [
+            {"de":"Đoạn 1 tả bác Lê chủ yếu qua **ô cửa** nào?","dung":"Dáng vẻ bên ngoài","nhieu":[{"c":"Lời nói","vi":"Đoạn 1 không có câu nói nào của bác."},{"c":"Ý nghĩ trong đầu","vi":"Đoạn 1 không kể bác nghĩ gì."}],"goi_y":["“Chắc chắn và thấp bé”, “nhăn nheo” là tả cái gì?"],"giai":["Người thấp, da nhăn là dáng vẻ.","Nhìn dáng đã biết cuộc đời khó nhọc."],"doc":[1]}
+          ] },
+        {"id":"b2","dang":"chon","muc":2,"de":"Bác đi làm **“từ buổi sáng tinh sương”**, mùa nóng cũng như mùa rét. Điều ấy cho thấy điều gì?","dung":"Bác chịu khó, vất vả quanh năm vì con","nhieu":[{"c":"Bác có thói quen tập thể dục","vi":"Bác dậy để “đi làm mướn”."},{"c":"Bác bị mất ngủ","vi":"Bài nói bác “phải trở dậy để đi làm”."}],"goi_y":["Bác dậy sớm để làm gì, cho ai?"],"giai":["Bác đi làm thuê lấy gạo nuôi con.","Nóng hay rét, bác cũng dậy từ tinh mơ."],"doc":[2],
+          "khac": [
+            {"de":"Đi làm mướn cả ngày, bác Lê **được trả** những gì?","dung":"Mấy bát gạo và mấy đồng xu","nhieu":[{"c":"Một bó lúa và con cua","vi":"Lúa, cua là các con ra đồng kiếm về."},{"c":"Một ổ rơm mới","vi":"Ổ rơm là chỗ mẹ con nằm."}],"goi_y":["Đọc câu thứ hai đoạn 2."],"giai":["Đoạn 2: “buổi tối được mấy bát gạo và mấy đồng xu”."],"doc":[2]}
+          ] },
+        {"id":"b3","dang":"ghep","muc":2,"de":"Mỗi việc làm cho thấy **điều gì** ở nhà mẹ Lê?","cap":[["Ôm con trong ổ rơm","mẹ thương con"],["Con lớn đi mót lúa, bắt cua","con biết đỡ mẹ"],["Quây quanh nồi cơm nóng","cả nhà sum họp"]],"goi_y":["Ai làm việc ấy, làm cho ai?"],"giai":["Mẹ ủ ấm cho con, con kiếm thêm cái ăn.","Nồi cơm nóng kéo cả nhà lại gần nhau."],"doc":[3,4],
+          "khac": [
+            {"de":"Mỗi người trong nhà **làm gì**?","cap":[["bác Lê, ban ngày","đi làm mướn"],["thằng con lớn và thằng Ba","ra đồng mót lúa"],["bác Lê, buổi tối","vò lúa, giã gạo"]],"goi_y":["Đọc đoạn 2, đoạn 3, rồi đoạn 4."],"giai":["Đoạn 2 mẹ đi làm, đoạn 3 con ra đồng.","Đoạn 4 mẹ giã gạo nấu cơm."],"doc":[2,3,4]}
+          ] },
+        {"id":"b4","dang":"chon","muc":2,"de":"Vì sao bác Lê **“vội vàng”** vò lúa, giã gạo?","dung":"Vì các con đang đói, chờ cơm","nhieu":[{"c":"Vì sợ người ta đòi lại lúa","vi":"Lúa mót được, bài không nói có ai đòi."},{"c":"Vì sắp phải đi làm mướn","vi":"Lúc ấy là “buổi tối giá rét”."}],"goi_y":["Ở đoạn 2, các con ở nhà thế nào?"],"giai":["Đoạn 2 gọi là “lũ con đói đợi ở nhà”.","Có lúa là mẹ làm cơm ngay."],"doc":[2,4],
+          "khac": [
+            {"de":"Trong cảnh cuối, cái gì **ấm**, cái gì **lạnh**?","dung":"Nồi cơm ấm, gió bên ngoài lạnh","nhieu":[{"c":"Mái tranh ấm, nồi cơm lạnh","vi":"Nồi cơm đang “bốc hơi” cơ mà."},{"c":"Cả trong nhà lẫn ngoài trời đều ấm","vi":"Bên ngoài “gió lạnh rít qua mái tranh”."}],"goi_y":["Đọc câu cuối đoạn 4."],"giai":["“Nồi cơm bốc hơi”, “bên ngoài gió lạnh rít”.","Hai thứ đặt cạnh nhau cho ta thấy rõ hơn."],"doc":[4]}
+          ] },
+        {"id":"b5","dang":"chon","muc":3,"de":"Được mấy bát gạo mà tác giả gọi là **“những ngày sung sướng”**. Đọc câu ấy, ta thấy gì?","dung":"Thương, vì niềm vui của họ nhỏ quá","nhieu":[{"c":"Buồn cười, vì tác giả nói đùa","vi":"Giọng văn ở đây không đùa. Em nghĩ tới những ngày không có gạo xem."},{"c":"Yên tâm, vì nhà bác đã đủ đầy","vi":"Chỉ có mấy bát gạo cho mười một đứa con, sao gọi là đủ đầy."}],"goi_y":["Với em, ngày sung sướng là ngày thế nào? Còn với họ?"],"giai":["Vất vả cả ngày, đổi được mấy bát gạo, đã là sung sướng.","Vậy những ngày khác còn khổ tới mức nào."],"doc":[2],
+          "khac": [
+            {"de":"Chỗ chăn ấm không có, **bác Lê lấy cái gì sưởi cho con**? Chi tiết ấy nói lên điều gì?","dung":"Lấy hơi ấm của mình, có gì cho con hết","nhieu":[{"c":"Lấy bếp lửa, vì nhà có nhiều củi","vi":"Đoạn 3 không nhắc bếp lửa nào."},{"c":"Lấy áo bông mới, vì vừa có tiền","vi":"Bài không có chiếc áo bông nào."}],"goi_y":["Đọc câu đầu đoạn 3."],"giai":["Bác ôm con “lấy cái ấm của mình ấp ủ cho nó”.","Không còn gì, mẹ vẫn còn tấm lòng."],"doc":[3]}
+          ] },
+        {"id":"b6","dang":"chon","muc":3,"de":"Tác giả đặt **nồi cơm bốc hơi** cạnh **gió lạnh rít** để làm gì?","dung":"Cho thấy tình mẹ con ấm giữa cảnh nghèo","nhieu":[{"c":"Cho thấy nhà bác Lê xây rất kín","vi":"Gió còn “rít qua mái tranh”, đâu có kín."},{"c":"Cho thấy mùa đông năm ấy ngắn","vi":"Bài không nói mùa đông dài hay ngắn."}],"goi_y":["Bên ngoài khắc nghiệt. Bên trong có gì giữ họ lại với nhau?"],"giai":["Ngoài càng lạnh, bữa cơm trong nhà càng ấm.","Cái ấm ấy là tình mẹ con."],"doc":[4],
+          "khac": [
+            {"de":"Câu nào nói đúng nhất **tình cảm của tác giả** với nhà mẹ Lê?","dung":"Thương và quý những người nghèo mà gắn bó","nhieu":[{"c":"Chê họ nghèo mà đông con","vi":"Trong đoạn trích không có lời chê nào."},{"c":"Dửng dưng, chỉ ghi lại cho đủ","vi":"Dửng dưng thì đâu để ý tới hơi ấm, nồi cơm bốc hơi."}],"goi_y":["Tác giả chọn kể những việc nào của mẹ con?"],"giai":["Mẹ ôm con, con đi mót lúa, cả nhà quanh nồi cơm.","Chọn kể như vậy là vì thương, vì quý."],"doc":[]}
+          ] }
+      ]
+    },
+    {
+      "id": "c",
+      "ten": "Đọc thơ: Chiều thu",
+      "bai": { "ten": "Chiều thu (trích)", "tg": "Nguyễn Bính", "tho": true, "doan": [
+        "Thăm thẳm trời xanh lộng đáy hồ,",
+        "Mùi hoa thiên lý thoảng chiều thu.",
+        "Con cò bay lả trong câu hát,",
+        "Giấc trẻ say dài nhịp võng ru.",
+        "",
+        "Lá thấp cành cao gió đuổi nhau,",
+        "Góc vườn rụng vội chiếc mo cau.",
+        "Trái na mở mắt, nhìn ngơ ngác,",
+        "Đàn kiến trường chinh tự thủa nào.",
+        "",
+        "Lúa trổ đòng tơ, ngậm cốm non,",
+        "Lá dài vươn sắc lưỡi gươm con.",
+        "Tiếng chim mách lẻo cây hồng chín,",
+        "Điểm nhạt da trời những chấm son."
+      ], "chu": [["thiên lý","loài hoa nhỏ, thơm nhẹ, hay trồng cho leo giàn"],["mo cau","bẹ của tàu lá cau, khô thì rụng xuống"],["trường chinh","đi xa, đi lâu ngày"],["đòng","bông lúa non còn nằm trong bẹ lá"]] },
+      "ghi_nho": [
+        "Đọc thơ: **ai nói, lòng ra sao, nhờ chữ nào**.",
+        "Gọi tên phép bằng phép thử: vật làm việc của người là **nhân hoá**."
+      ],
+      "cau": [
+        {"id":"c1","dang":"chon","muc":2,"de":"Mỗi dòng thơ có **mấy tiếng**? Khổ 1 **vần** với nhau ở những tiếng nào?","dung":"Bảy tiếng; vần: hồ, thu, ru","nhieu":[{"c":"Bảy tiếng; vần: xanh, hoa, võng","vi":"Ba tiếng này đuôi khác hẳn nhau, lại không ở cuối dòng."},{"c":"Tám tiếng; vần: hồ, thu, ru","vi":"Vần thì đúng, nhưng em đếm lại số tiếng ở dòng 1."}],"goi_y":["Đếm dòng 1, rồi đọc to tiếng cuối các dòng."],"giai":["Thăm, thẳm, trời, xanh, lộng, đáy, hồ: bảy tiếng.","Hồ, thu, ru nghe gần giống nhau ở phần đuôi."],"doc":[1,2,4],
+          "khac": [
+            {"de":"Mỗi dòng thơ có **mấy tiếng**? Khổ 2 **vần** với nhau ở những tiếng nào?","dung":"Bảy tiếng; vần: nhau, cau, nào","nhieu":[{"c":"Bảy tiếng; vần: thấp, vội, mắt","vi":"Ba tiếng này đuôi khác hẳn nhau, lại không ở cuối dòng."},{"c":"Sáu tiếng; vần: nhau, cau, nào","vi":"Vần thì đúng, nhưng em đếm lại số tiếng ở dòng 5."}],"goi_y":["Đếm dòng 5, rồi đọc to tiếng cuối các dòng."],"giai":["Lá, thấp, cành, cao, gió, đuổi, nhau: bảy tiếng.","Nhau, cau cùng đuôi “au”, nào thì nghe gần giống."],"doc":[5,6,8]}
+          ] },
+        {"id":"c2","dang":"chon","muc":2,"de":"**“Trái na mở mắt, nhìn ngơ ngác”** dùng phép gì?","dung":"Nhân hoá","nhieu":[{"c":"Điệp ngữ","vi":"Dòng này không có chữ nào lặp lại."},{"c":"Nói giảm nói tránh","vi":"Không có điều gì đau buồn cần nói tránh."}],"goi_y":["“Nhìn ngơ ngác” vốn là việc của ai?"],"giai":["Trái na mà biết nhìn, biết ngơ ngác như em bé.","Vật làm việc của người: nhân hoá."],"doc":[7],
+          "khac": [
+            {"de":"**“Tiếng chim mách lẻo cây hồng chín”** dùng phép gì?","dung":"Nhân hoá","nhieu":[{"c":"So sánh","vi":"Không có hai vật đặt cạnh nhau để ví."},{"c":"Nói quá","vi":"Không có chuyện gì phóng to tới mức vô lí."}],"goi_y":["“Mách lẻo” vốn là việc của ai?"],"giai":["Chim mà biết mách lẻo như đứa trẻ.","Vật làm việc của người: nhân hoá."],"doc":[11]}
+          ] },
+        {"id":"c3","dang":"ghep","muc":2,"de":"Nhà thơ nhận ra mùa thu bằng **giác quan** nào?","cap":[["trời xanh lộng đáy hồ","mắt nhìn"],["mùi hoa thiên lý","mũi ngửi"],["tiếng chim mách lẻo","tai nghe"]],"goi_y":["Trời xanh, mùi hoa, tiếng chim: nhờ đâu mà biết?"],"giai":["Trời xanh thì nhìn, mùi hoa thì ngửi.","Tiếng chim thì nghe."],"doc":[1,2,11],
+          "khac": [
+            {"de":"Ghép mỗi vật trong thơ với **việc** của nó.","cap":[["gió","đuổi nhau"],["mo cau","rụng vội"],["lúa","ngậm cốm non"],["đàn kiến","trường chinh"]],"goi_y":["Tìm từng vật ở khổ 2 và khổ 3."],"giai":["Gió đuổi nhau dòng 5, mo cau rụng vội dòng 6.","Kiến trường chinh dòng 8, lúa ngậm cốm dòng 9."],"doc":[5,6,8,9]}
+          ] },
+        {"id":"c4","dang":"chon","muc":3,"de":"**“Điểm nhạt da trời những chấm son”**: “chấm son” là gì?","dung":"Những quả hồng chín đỏ trên cây","nhieu":[{"c":"Những ngôi sao mới mọc","vi":"Đang là chiều, trời còn xanh. Em đọc lại dòng ngay trên."},{"c":"Những vết mực đỏ trên giấy","vi":"Chấm son này ở trên “da trời”. Em đọc lại dòng ngay trên."}],"goi_y":["Đọc liền dòng 11 và 12. Son là màu gì?"],"giai":["Son là màu đỏ. Dòng trên vừa nhắc cây hồng chín.","Quả hồng in lên trời xanh như chấm son: ẩn dụ."],"doc":[11,12],
+          "khac": [
+            {"de":"**“Lưỡi gươm con”** ở dòng 10 là gì?","dung":"Lá lúa dài, nhọn và cứng cáp","nhieu":[{"c":"Một món đồ chơi của trẻ con","vi":"Khổ này đang tả ruộng lúa."},{"c":"Lưỡi liềm để gặt lúa","vi":"Lúa mới trổ đòng, chưa tới lúc gặt."}],"goi_y":["Cái gì “dài”, “vươn sắc”? Đọc đầu dòng 10."],"giai":["Lá lúa dài, đầu nhọn, vươn lên như lưỡi gươm nhỏ.","Hai vật giống nhau ở dáng."],"doc":[9,10]}
+          ] },
+        {"id":"c5","dang":"chon","muc":3,"de":"Đọc cả đoạn thơ, **lòng người viết** với cảnh quê ra sao?","dung":"Yêu và gần gũi, để ý từng vật nhỏ","nhieu":[{"c":"Buồn chán, muốn đi xa","vi":"Cảnh trong thơ vui mắt: gió đuổi nhau, na mở mắt."},{"c":"Sợ hãi trước cảnh vắng","vi":"Có tiếng ru, tiếng chim, đâu có vắng vẻ đáng sợ."}],"goi_y":["Người ta để ý tới trái na, đàn kiến, mo cau khi nào?"],"giai":["Phải yêu lắm mới thấy trái na biết nhìn, chim biết mách.","Cảnh nhỏ, tình thì nhiều."],"doc":[],
+          "khac": [
+            {"de":"Khổ 1 có tiếng ru, võng đưa. Chúng làm chiều thu **thêm** thế nào?","dung":"Êm đềm, bình yên","nhieu":[{"c":"Ồn ào, vội vã","vi":"“Say dài” là ngủ ngon, đâu có ồn."},{"c":"Lạnh lẽo, buồn tẻ","vi":"Khổ thơ có hương hoa, tiếng hát ru, không hề lạnh."}],"goi_y":["Em bé đang làm gì? Nhịp võng nhanh hay chậm?"],"giai":["Em bé ngủ say trong tiếng ru, võng đưa đều.","Nhịp thơ cũng chậm, nghe rất yên."],"doc":[3,4]}
+          ] }
+      ]
+    },
+    {
+      "id": "d",
+      "ten": "Đọc nghị luận: Đừng sợ hỏi",
+      "bai": { "ten": "Đừng sợ hỏi", "nguon": "Bài viết riêng cho app", "doan": [
+        "Thầy giảng xong, hỏi cả lớp: “Có ai chưa hiểu không?” Lớp im phăng phắc. Nhưng im lặng đâu có nghĩa là đã hiểu. Theo tôi, dám hỏi là cách học nhanh nhất.",
+        "Trước hết, hỏi giúp ta gỡ đúng chỗ rối. Tự mò một bài toán có khi mất cả buổi tối, trong khi một câu hỏi chỉ mất nửa phút. Chỗ vướng được gỡ rồi thì những bài sau mới thông.",
+        "Hơn nữa, câu hỏi của ta giúp được cả người khác. Tuần trước, bạn Nam lớp tôi rụt rè giơ tay hỏi vì sao phải đổi dấu khi chuyển vế. Thầy giảng lại, và có tới 12 bạn thở phào: “Tớ cũng không hiểu mà không dám nói.”",
+        "Có người bảo hỏi nhiều thì bị chê dốt. Tôi nghĩ khác. Không biết mà hỏi thì chỉ dốt trong nửa phút. Không biết mà giấu thì có thể dốt tới cuối năm.",
+        "Vậy ngày mai, khi thầy cô hỏi “Có ai chưa hiểu không?”, bạn hãy thử là người đầu tiên giơ tay."
+      ], "chu": [["rụt rè","e ngại, không mạnh dạn"]] },
+      "ghi_nho": [
+        "**Luận đề** là mặt bàn, **luận điểm** là chân bàn.",
+        "**Lí lẽ** thì giải thích, **bằng chứng** là việc đã xảy ra."
+      ],
+      "cau": [
+        {"id":"d1","dang":"chon","muc":2,"de":"**Luận đề** của bài là gì?","dung":"Dám hỏi là cách học nhanh nhất","nhieu":[{"c":"Thầy cô nên giảng bài chậm hơn","vi":"Bài không góp ý gì cho thầy cô."},{"c":"Im lặng nghĩa là đã hiểu bài","vi":"Trái bài rồi: “im lặng đâu có nghĩa là đã hiểu”."}],"goi_y":["Tìm chữ “Theo tôi” ở đoạn 1."],"giai":["Sau “Theo tôi” là điều người viết muốn ta tin.","Các đoạn sau đều đỡ cho câu ấy."],"doc":[1],
+          "khac": [
+            {"de":"**Đoạn 4** làm việc gì trong bài?","dung":"Đáp lại ý kiến cho rằng hỏi là dốt","nhieu":[{"c":"Nêu luận đề của bài","vi":"Luận đề ở đoạn 1, sau chữ “Theo tôi”."},{"c":"Kêu gọi mọi người giơ tay","vi":"Lời kêu gọi ở đoạn 5."}],"goi_y":["“Có người bảo… Tôi nghĩ khác.”"],"giai":["Người viết nhắc ý của người khác, rồi cãi lại.","Làm thế thì bài chắc hơn."],"doc":[4]}
+          ] },
+        {"id":"d2","dang":"ghep","muc":2,"de":"Vẽ sơ đồ: ghép mỗi đoạn với **ý lớn** của nó.","cap":[["Đoạn 2","hỏi để gỡ chỗ rối"],["Đoạn 3","hỏi giúp cả người khác"],["Đoạn 4","hỏi không phải là dốt"],["Đoạn 5","kêu gọi giơ tay"]],"goi_y":["Đọc câu đầu mỗi đoạn."],"giai":["Đoạn 2 và 3 là hai cái chân, có chữ “Trước hết”, “Hơn nữa”.","Đoạn 4 cãi lại, đoạn 5 kêu gọi."],"doc":[2,3,4,5],
+          "khac": [
+            {"de":"Mỗi câu trong bài là **gì**?","cap":[["“Dám hỏi là cách học nhanh nhất”","luận đề"],["“Câu hỏi của ta giúp được cả người khác”","luận điểm"],["Chuyện bạn Nam giơ tay hỏi","bằng chứng"],["“Bạn hãy thử là người đầu tiên giơ tay”","lời kêu gọi"]],"goi_y":["Mặt bàn, chân bàn, đinh, hay lời rủ?"],"giai":["Luận đề ở đoạn 1, luận điểm mở đầu đoạn 3.","Chuyện Nam là việc đã xảy ra, câu cuối là lời rủ."],"doc":[1,3,5]}
+          ] },
+        {"id":"d3","dang":"chon","muc":2,"de":"Con số **“12 bạn”** ở đoạn 3 có tác dụng gì?","dung":"Cho thấy nhiều người cũng không hiểu mà im","nhieu":[{"c":"Cho biết lớp có 12 học sinh","vi":"“Có tới 12 bạn thở phào” là số bạn cũng chưa hiểu, không phải cả lớp."},{"c":"Cho biết Nam hỏi 12 câu","vi":"Nam chỉ hỏi một câu về đổi dấu."}],"goi_y":["12 bạn ấy nói câu gì?"],"giai":["“Tớ cũng không hiểu mà không dám nói”.","Một câu hỏi của Nam gỡ cho cả 12 bạn."],"doc":[3],
+          "khac": [
+            {"de":"Bằng chứng ở đoạn 3 **đỡ cho luận điểm** nào?","dung":"Câu hỏi của ta giúp được cả người khác","nhieu":[{"c":"Hỏi giúp ta gỡ đúng chỗ rối","vi":"Luận điểm này ở đoạn 2."},{"c":"Hỏi nhiều thì bị chê dốt","vi":"Đây là ý kiến mà đoạn 4 cãi lại."}],"goi_y":["Đọc câu đầu đoạn 3."],"giai":["Nam hỏi, 12 bạn khác cùng hiểu ra.","Tức là câu hỏi của Nam giúp cả người khác."],"doc":[3]}
+          ] },
+        {"id":"d4","dang":"tim-loi","muc":3,"khong_kiem":true,"de":"Hà tóm lại bài. Dòng nào **sai với bài**?","dong":["Hỏi một câu nhanh hơn tự mò cả buổi tối.","Hỏi thì chỉ có mình ta được lợi.","Giấu cái không biết thì dốt càng lâu.","Người viết rủ ta giơ tay từ ngày mai."],"sai":1,"sua":"Hỏi thì **cả các bạn khác cũng** được lợi.","vi":["Đúng với đoạn 2.",null,"Đúng với đoạn 4.","Đúng với đoạn 5."],"goi_y":["Dò từng dòng vào từng đoạn. Đoạn 3 nói gì?"],"giai":["Đoạn 3: “câu hỏi của ta giúp được cả người khác”.","Chữ “chỉ có mình ta” nói ngược lại."],"doc":[2,3,4,5],
+          "khac": [
+            {"khong_kiem":true,"de":"Minh muốn **thêm bằng chứng** cho ý “hỏi để gỡ chỗ rối”. Dòng nào **không dùng được**?","dong":["Lan hỏi cô một câu, làm được cả trang bài tập.","Tí hỏi anh cách tra từ điển, từ đó tự tra được.","Hà rất thích ngồi bàn đầu gần cửa sổ.","Nam hỏi lại đề, nhận ra mình đọc sót một chữ."],"sai":2,"sua":"Hà **hỏi bạn cách vẽ hình, rồi tự vẽ được cả bài sau**.","vi":["Dùng được: hỏi xong gỡ được cả trang.","Dùng được: hỏi một lần, tự làm được về sau.",null,"Dùng được: hỏi xong thấy chỗ sai."],"goi_y":["Bằng chứng phải có hai thứ: một câu hỏi, và chỗ rối được gỡ."],"giai":["Chuyện Hà thích ngồi bàn đầu không có câu hỏi nào.","Bằng chứng phải đỡ đúng luận điểm."],"doc":[2]}
+          ] },
+        {"id":"d5","dang":"chon","muc":3,"de":"**“Dốt trong nửa phút”** và **“dốt tới cuối năm”** đặt cạnh nhau để làm gì?","dung":"Cho thấy giấu dốt thiệt hơn hỏi rất nhiều","nhieu":[{"c":"Để chê các bạn học kém","vi":"Bài rủ các bạn mạnh dạn hỏi, không chê ai."},{"c":"Để tính xem một năm có mấy phút","vi":"Đây là cách nói cho thấy khác nhau xa, không phải bài toán."}],"goi_y":["So hai quãng thời gian: ngắn thế nào, dài thế nào?"],"giai":["Ngượng nửa phút hay không hiểu cả năm, chọn cái nào?","Đặt cạnh nhau thì ai cũng thấy nên hỏi."],"doc":[4],
+          "khac": [
+            {"de":"Bài mở đầu và kết thúc đều có câu **“Có ai chưa hiểu không?”** Lặp lại như thế có gì hay?","dung":"Đầu bài lớp im, cuối bài rủ ta giơ tay","nhieu":[{"c":"Vì người viết quên đã viết rồi","vi":"Lặp ở đúng câu mở và câu kết thì là có ý."},{"c":"Vì câu hỏi ấy khó trả lời","vi":"Câu hỏi không khó, cái khó là dám giơ tay."}],"goi_y":["Đầu bài, lớp làm gì khi nghe câu hỏi ấy? Cuối bài thì sao?"],"giai":["Cùng một câu hỏi, đầu bài là im lặng, cuối bài là giơ tay.","Đó chính là điều bài muốn thay đổi ở ta."],"doc":[1,5]}
+          ] }
+      ]
+    }
+  ]
+}

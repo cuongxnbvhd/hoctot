@@ -1,0 +1,354 @@
+{
+  "id": "dh1", "ten": "Đọc truyện", "lop": 6, "sgk": "Ngữ văn 6, tập một, Bài 1, Bài 3; Ngữ văn 7, tập một, Bài 1, Bài 3", "mo_ta": "Ai đang kể, nhân vật là người thế nào, và gói cả truyện vào ba câu.",
+  "y": [
+    {
+      "id": "a",
+      "ten": "Ai kể, kể chuyện ai",
+      "bai": { "ten": "Đôi giày của Bách", "nguon": "Truyện viết riêng cho app", "doan": [
+        "Năm lớp sáu, tôi được chọn vào đội bóng của lớp, chỉ để ngồi ghế dự bị. Ngồi cạnh tôi là Nam. Nam đá hay nhất lớp, nhưng hôm ấy cậu cũng phải ngồi ngoài, vì đôi giày đã há mõm từ trận trước.",
+        "Bách, đội trưởng, đi ngang qua. Cậu ta nhìn đôi giày của Nam rồi quay mặt đi chỗ khác. Tôi nghĩ bụng: “Đúng là đồ kiêu.”",
+        "Hết hiệp một, đội tôi thua hai bàn. Bách tập tễnh đi ra, ngồi phịch xuống, cởi giày.\n– Tớ bị chuột rút rồi. Nam, cậu vào thay tớ nhé. Đi tạm giày của tớ này!",
+        "Nam vào sân, ghi liền ba bàn. Cả lớp hò reo. Chỉ có tôi ngồi gần nên thấy: Bách chạy đi lấy nước cho cả đội, chân bước phăm phăm, chẳng tập tễnh chút nào.",
+        "Tôi không kể với ai. Nhưng từ hôm đó, tôi thôi gọi Bách là đồ kiêu."
+      ], "chu": [["dự bị","ngồi chờ ở ngoài, khi cần mới vào thay"],["tập tễnh","đi bước thấp bước cao vì đau chân"]] },
+      "giang": [
+        {"xoa":true,"noi":"Nhà Minh ăn cơm có món gà. Đĩa thịt còn đúng một cái cánh, và thế là có chuyện. Em nghe từng người kể nhé.","bang":"Minh: “Em tranh mất cánh gà của con!”\nEm gái: “Anh ăn một cái rồi mà!”","dang":"chao"},
+        {"noi":"Chuyện có một mà nghe như hai chuyện khác nhau. Theo em, vì sao thế?","dang":"nghi","doan":true,"chon":["Vì mỗi người đứng một chỗ","Vì có người nói dối"],"dap":["Đúng rồi đấy. Đứng ở đâu thì kể cái mình thấy ở đó.","Chưa chắc đâu em. Có khi cả hai đều nói thật, chỉ là mỗi người kể phần mình thấy."]},
+        {"xoa":true,"noi":"Truyện trong sách cũng vậy. Mở một truyện ra, việc đầu tiên em hỏi: ai đang kể cho mình nghe?","bang":"**Câu hỏi số một:**\nAi đang kể?"},
+        {"xoa":true,"noi":"Em đọc hai câu này. Hai câu cùng một chuyện, mà người kể khác nhau. Khác ở chữ nào?","bang":"Tôi giấu bài kiểm tra vào cặp.\nNam giấu bài kiểm tra vào cặp.","cho":5,"dang":"nghi"},
+        {"xoa":true,"noi":"Câu trên có chữ tôi. Người kể đang ở ngay trong chuyện, tự kể việc mình. Đó là ngôi thứ nhất.","bang":"**Tôi** giấu bài kiểm tra vào cặp.\n**Ngôi thứ nhất:** người kể xưng tôi, em, mình"},
+        {"xoa":true,"noi":"Câu dưới gọi tên Nam. Người kể đứng ngoài, nhìn vào mà kể. Đó là ngôi thứ ba.","bang":"**Nam** giấu bài kiểm tra vào cặp.\n**Ngôi thứ ba:** người kể giấu mình, gọi tên nhân vật"},
+        {"xoa":true,"noi":"Có một cái bẫy nhé. Câu này có chữ tớ hẳn hoi, mà vẫn là ngôi thứ ba. Em thử nghĩ xem vì sao.","bang":"Nam cười: “Tớ thắng rồi!”","cho":5,"dang":"nghi"},
+        {"xoa":true,"noi":"Chữ tớ nằm trong lời Nam nói. Còn người kể thì gọi tên Nam. Tìm ngôi kể, em bỏ hết lời trong ngoặc kép, sau gạch ngang ra đã.","bang":"**Nam cười:** ~~“Tớ thắng rồi!”~~\nBỏ lời thoại, còn lại chữ Nam: **ngôi thứ ba**"},
+        {"xoa":true,"noi":"Bẫy thứ hai. Người xưng tôi chưa chắc là người được kể nhiều nhất. Em xem câu này, chuyện là chuyện của ai?","bang":"Tôi ngồi bên cửa sổ, nhìn **bà** nhặt từng cọng rau,\nrồi **bà** phần tôi miếng ngon nhất."},
+        {"xoa":true,"noi":"Tôi kể, nhưng kể chuyện bà. Nên lúc nào em cũng hỏi đủ hai câu, đừng gộp làm một.","bang":"**Ai kể?** Người xưng tôi\n**Kể chuyện ai?** Bà","dang":"mung"},
+        {"xoa":true,"noi":"Đến lượt em. Câu nào là ngôi thứ nhất?","bang":"**Câu nào người kể ở trong chuyện?**","chon":["Hà nói: “Mình đói quá!”","Cậu bé chạy ra cổng.","Chúng tôi chạy ra cổng."],"dung":2,"khen":"Tinh lắm! Chúng tôi là có cả người kể ở trong đó.","khen_lai":"Em sửa đúng rồi. Có chữ chúng tôi, người kể đang chạy cùng các bạn.","sua":["Chữ mình nằm trong lời Hà nói. Em bỏ lời nói ra, xem người kể gọi Hà bằng gì.","Người kể gọi là cậu bé, tức là đứng ngoài nhìn vào. Em tìm câu có người kể ở trong nhé.",null]},
+        {"xoa":true,"noi":"Người kể xưng tôi thì chỉ kể được cái mình thấy, mình nghĩ. Người kể đứng ngoài thì vào nhà nào cũng được. Đọc truyện, em để ý chỗ ấy nhé.","bang":"**Xưng tôi:** nghe được lòng người kể\n**Đứng ngoài:** biết chuyện của nhiều người"}
+      ],
+      "ghi_nho": [
+        "**Ngôi thứ nhất**: người kể xưng tôi, em, mình và ở trong chuyện. **Ngôi thứ ba**: người kể đứng ngoài, gọi tên nhân vật.",
+        "Tìm ngôi kể thì **bỏ hết lời thoại** ra đã.",
+        "Hỏi đủ hai câu: **Ai kể? Kể chuyện ai?** Người xưng tôi chưa chắc là nhân vật chính."
+      ],
+      "cau": [
+        {"id":"a1","dang":"chon","muc":1,"de":"Câu nào kể theo **ngôi thứ nhất**?","dung":"Tôi dắt xe ra khỏi cổng.","nhieu":[{"c":"Minh dắt xe ra khỏi cổng.","vi":"Người kể gọi tên Minh, tức là đứng ngoài. Đây là ngôi thứ ba."},{"c":"Cô bé dắt xe ra khỏi cổng.","vi":"Người kể gọi là cô bé, tức là đứng ngoài. Đây là ngôi thứ ba."}],"goi_y":["Tìm câu mà người kể tự nói về mình."],"giai":["Có chữ “tôi”: người kể ở ngay trong chuyện.","Đó là ngôi thứ nhất."],
+          "khac": [
+            {"de":"Câu nào kể theo **ngôi thứ ba**?","dung":"Hà lặng lẽ gấp chiếc áo.","nhieu":[{"c":"Tôi lặng lẽ gấp chiếc áo.","vi":"Có chữ “tôi”, người kể ở trong chuyện. Đây là ngôi thứ nhất."},{"c":"Em lặng lẽ gấp áo cho mẹ của em.","vi":"Người kể xưng “em”, tự kể việc mình làm. Đây là ngôi thứ nhất."}],"goi_y":["Tìm câu mà người kể đứng ngoài, gọi tên nhân vật."],"giai":["Người kể gọi tên Hà, không xưng gì cả.","Đó là ngôi thứ ba."]}
+          ] },
+        {"id":"a2","dang":"tim-loi","muc":2,"khong_kiem":true,"de":"Minh ghi ngôi kể của từng câu. Dòng nào **sai**?","dong":["“Mẹ gọi, tôi dạ thật to.”: ngôi thứ nhất","“Ông lão ngồi vá lưới.”: ngôi thứ ba","“Nam reo: Tớ làm được rồi!”: ngôi thứ nhất","“Chúng em xếp hàng vào lớp.”: ngôi thứ nhất"],"sai":2,"sua":"“Nam reo: Tớ làm được rồi!”: **ngôi thứ ba**","vi":["Đúng: người kể xưng “tôi”.","Đúng: người kể gọi là ông lão, đứng ngoài nhìn vào.",null,"Đúng: “chúng em” có cả người kể."],"goi_y":["Bỏ lời nói của nhân vật ra rồi hãy tìm."],"giai":["“Tớ” nằm trong lời Nam reo lên.","Người kể thì gọi tên Nam, nên là ngôi thứ ba."],
+          "khac": [
+            {"khong_kiem":true,"de":"Hà ghi ngôi kể của từng câu. Dòng nào **sai**?","dong":["“Bà cụ dặn: Cháu đi cẩn thận nhé!”: ngôi thứ ba","“Tôi ôm con mèo vào lòng.”: ngôi thứ ba","“Lan thở dài, nhìn ra sân.”: ngôi thứ ba","“Hôm ấy, mình dậy rất sớm.”: ngôi thứ nhất"],"sai":1,"sua":"“Tôi ôm con mèo vào lòng.”: **ngôi thứ nhất**","vi":["Đúng: “cháu” nằm trong lời dặn, còn người kể gọi là bà cụ.",null,"Đúng: người kể gọi tên Lan.","Đúng: người kể xưng “mình”."],"goi_y":["Bỏ lời nói của nhân vật ra rồi hãy tìm."],"giai":["Người kể xưng “tôi”, tự kể việc mình.","Đó là ngôi thứ nhất."]}
+          ] },
+        {"id":"a3","dang":"chon","muc":1,"de":"Trong truyện này, **ai** là người kể?","dung":"Một bạn ngồi ghế dự bị cạnh Nam","nhieu":[{"c":"Nam, bạn đá hay nhất lớp","vi":"Người kể viết “Ngồi cạnh tôi là Nam”, vậy Nam là người khác."},{"c":"Bách, bạn đội trưởng","vi":"Người kể gọi Bách là “cậu ta”, vậy Bách là người khác."}],"goi_y":["Tìm chữ “tôi” ở đoạn 1. Người ấy đang ngồi ở đâu?"],"giai":["Đoạn 1: “tôi được chọn vào đội bóng của lớp, chỉ để ngồi ghế dự bị”.","Người xưng “tôi” chính là người kể."],"doc":[1],
+          "khac": [
+            {"de":"Trong câu “Tớ bị chuột rút rồi”, chữ “tớ” là **ai**?","dung":"Bách","nhieu":[{"c":"Người kể chuyện","vi":"Người kể xưng “tôi”. Câu này nằm sau dấu gạch ngang, là lời nhân vật."},{"c":"Nam","vi":"Nam là người được gọi: “Nam, cậu vào thay tớ nhé”."}],"goi_y":["Ai vừa tập tễnh đi ra ở ngay câu trước?"],"giai":["Câu trước kể Bách tập tễnh đi ra, ngồi phịch xuống.","Gạch ngang ngay sau đó là lời của Bách."],"doc":[3]}
+          ] },
+        {"id":"a4","dang":"chon","muc":2,"de":"Người kể xưng “tôi”, nhưng truyện này **chủ yếu kể chuyện ai**?","dung":"Bách","nhieu":[{"c":"Người xưng “tôi”","vi":"“Tôi” chỉ ngồi nhìn và kể lại. Việc đáng nhớ nhất là của người khác."},{"c":"Cả lớp","vi":"Cả lớp chỉ hiện ra có một lần, lúc hò reo."}],"goi_y":["Ai làm việc khiến người kể phải đổi ý?"],"giai":["Bách nhìn đôi giày rách, giả vờ đau, nhường giày.","Đoạn cuối cũng nói về Bách. Nhân vật chính là Bách."],"doc":[2,3,4,5],
+          "khac": [
+            {"de":"Vì sao đá hay nhất lớp mà Nam phải **ngồi ngoài**?","dung":"Vì giày của Nam đã rách","nhieu":[{"c":"Vì Nam bị đau chân","vi":"Người tập tễnh là Bách, mà là ở đoạn 3."},{"c":"Vì Bách không ưa Nam","vi":"Bách không bắt Nam ngồi ngoài. Đoạn 1 ghi rõ lí do là đôi giày."}],"goi_y":["Đọc lại câu cuối đoạn 1, tìm chữ “vì”."],"giai":["Đoạn 1: “vì đôi giày đã há mõm từ trận trước”.","Giày há mõm là giày rách mũi."],"doc":[1]}
+          ] },
+        {"id":"a5","dang":"ghep","muc":2,"de":"Ghép mỗi người với **việc của người ấy** trong truyện.","cap":[["Người kể","ngồi ghế dự bị"],["Nam","ghi ba bàn"],["Bách","nhường giày"],["Cả lớp","hò reo"]],"goi_y":["Tìm từng tên trong bài, đọc chữ đứng ngay sau."],"giai":["Người kể ngồi ghế dự bị, Nam vào sân ghi bàn.","Bách cởi giày cho Nam, cả lớp hò reo."],"doc":[1,3,4],
+          "khac": [
+            {"de":"Mỗi đoạn kể chuyện gì?","cap":[["Đoạn 1","Nam ngồi ngoài"],["Đoạn 2","Bách đi ngang qua"],["Đoạn 3","Bách nhường giày"],["Đoạn 4","Nam ghi bàn"]],"goi_y":["Mỗi đoạn, em tìm xem ai làm việc gì."],"giai":["Đoạn 1 giày rách, đoạn 2 Bách nhìn rồi quay đi.","Đoạn 3 Bách cởi giày, đoạn 4 Nam vào sân."],"doc":[1,2,3,4]}
+          ] },
+        {"id":"a6","dang":"chon","muc":3,"de":"Nhờ đâu người kể biết Bách **không đau chân thật**?","dung":"Nhìn thấy Bách đi phăm phăm","nhieu":[{"c":"Được Bách kể cho nghe","vi":"Trong bài Bách không hề kể. Người kể tự nhìn ra."},{"c":"Nghe cả lớp bàn tán","vi":"Cả lớp đang hò reo. Bài ghi rõ “Chỉ có tôi ngồi gần nên thấy”."}],"goi_y":["Người xưng “tôi” chỉ kể được cái mình thấy. Ở đoạn 4, bạn ấy thấy gì?"],"giai":["Đoạn 4: “chân bước phăm phăm, chẳng tập tễnh chút nào”.","Người đau chân thì không đi như thế được."],"doc":[4],
+          "khac": [
+            {"de":"Nếu **Nam** là người kể thì chi tiết nào **khó có** trong truyện?","dung":"Bách bước phăm phăm đi lấy nước","nhieu":[{"c":"Đôi giày há mõm từ trận trước","vi":"Giày của Nam thì Nam biết rõ nhất."},{"c":"Bách bảo Nam đi tạm giày","vi":"Lời ấy Bách nói thẳng với Nam, Nam nghe được."}],"goi_y":["Lúc Bách đi lấy nước, Nam đang ở đâu?"],"giai":["Lúc ấy Nam đang đá trong sân, khó mà thấy được.","Người xưng “tôi” chỉ kể được cái mình thấy."],"doc":[4]}
+          ] },
+        {"id":"a7","dang":"chon","muc":3,"de":"Kể theo ngôi thứ nhất, truyện này cho em biết thêm điều gì?","dung":"Người kể nghĩ thầm gì về Bách","nhieu":[{"c":"Bách nghĩ thầm gì về Nam","vi":"Không có câu nào kể ý nghĩ của Bách. Người kể đâu vào được đầu Bách."},{"c":"Nam nghĩ gì khi đi giày bạn","vi":"Truyện chỉ kể Nam vào sân và ghi bàn, không kể Nam nghĩ gì."}],"goi_y":["Tìm câu có chữ “nghĩ bụng”. Ai nghĩ?"],"giai":["Đoạn 2: “Tôi nghĩ bụng: Đúng là đồ kiêu.”","Xưng “tôi” thì ta nghe được lòng người kể, chứ không nghe được lòng người khác."],"doc":[2],
+          "khac": [
+            {"de":"Muốn đổi truyện này sang **ngôi thứ ba**, câu “Tôi nghĩ bụng” phải viết lại thế nào?","dung":"Cậu bé dự bị nghĩ bụng","nhieu":[{"c":"Mình nghĩ bụng","vi":"“Mình” vẫn là người kể tự xưng, vẫn là ngôi thứ nhất."},{"c":"Chúng tôi nghĩ bụng","vi":"“Chúng tôi” có cả người kể, vẫn là ngôi thứ nhất."}],"goi_y":["Ngôi thứ ba thì người kể gọi nhân vật bằng tên, hoặc bằng cậu bé, cô bé."],"giai":["Người kể phải đứng ra ngoài, gọi nhân vật là cậu bé.","“Mình”, “chúng tôi” vẫn là người kể tự xưng."],"doc":[2]}
+          ] }
+      ]
+    },
+    {
+      "id": "b",
+      "ten": "Nhân vật là người thế nào",
+      "bai": { "ten": "Gió lạnh đầu mùa (trích)", "tg": "Thạch Lam", "doan": [
+        "Chị Lan bỗng giơ tay vẫy một con bé, từ nãy vẫn đứng dựa vào cột quán, gọi:\n– Sao không lại đây, Hiên? Lại đây chơi với tôi.",
+        "Hiên là đứa con gái bên hàng xóm, bạn chơi với Lan và Duyên. Sơn thấy chị gọi nó không lại, bước đến gần, trông thấy con bé co ro đứng bên cột quán, chỉ mặc có manh áo rách tả tơi, hở cả lưng và tay. Chị Lan cũng đến hỏi:\n– Sao áo mày rách thế, Hiên? Áo lành đâu không mặc?",
+        "Con bé bịu xịu nói:\n– Hết áo rồi, chỉ còn cái này.\n– Sao không bảo u mày may cho?",
+        "Sơn bấy giờ mới chợt nhớ ra là mẹ cái Hiên rất nghèo, chỉ có nghề đi mò cua bắt ốc thì còn lấy đâu ra tiền mà sắm áo cho con nữa. Sơn thấy động lòng thương cũng như ban sáng Sơn đã nhớ thương đến em Duyên ngày trước vẫn chơi cùng với Hiên, đùa nghịch ở vườn nhà. Một ý nghĩ tốt bỗng thoáng qua trong trí, Sơn lại gần chị thì thầm:\n– Hay là chúng ta đem cho nó cái áo bông cũ, chị ạ.",
+        "– Ừ, phải đấy. Để chị về lấy.",
+        "Với lòng ngây thơ của tuổi trẻ, chị Lan hăm hở chạy về nhà lấy áo. Sơn đứng lặng yên đợi, trong lòng tự nhiên thấy ấm áp vui vui."
+      ], "chu": [["bịu xịu","mặt xị xuống, sắp khóc"],["u","mẹ, cách gọi ở nhiều vùng quê miền Bắc"],["Duyên","em gái của Sơn, đã mất từ năm lên bốn tuổi"]] },
+      "giang": [
+        {"xoa":true,"noi":"Hai bạn cùng nói một câu: tớ có giận đâu. Bạn thứ nhất chìa cho em cái kẹo. Bạn thứ hai quay ngoắt đi.","bang":"Bạn 1: “Tớ có giận đâu.” (chìa cái kẹo)\nBạn 2: “Tớ có giận đâu.” (quay ngoắt đi)","dang":"chao"},
+        {"noi":"Lời y hệt nhau. Em tin bạn nào hết giận rồi?","dang":"nghi","doan":true,"chon":["Bạn chìa cái kẹo","Tin cả hai"],"dap":["Cô cũng tin bạn ấy. Tay đã chìa kẹo thì lòng hết giận thật.","Em tốt bụng quá. Nhưng nhìn cái quay ngoắt kia kìa, cô thấy vẫn còn giận đấy."]},
+        {"xoa":true,"noi":"Vậy là em vừa đọc được lòng người, mà chẳng cần ai nói cho. Đọc truyện cũng y như thế.","bang":"Nhà văn ít khi viết: **Bạn ấy tốt bụng.**\nNhà văn để ta **tự nhìn ra**."},
+        {"xoa":true,"noi":"Muốn hiểu một nhân vật, em nhìn qua bốn ô cửa. Người ấy trông thế nào, nói gì, làm gì, nghĩ gì.","bang":"**Dáng:** trông thế nào\n**Lời:** nói gì\n**Việc:** làm gì\n**Nghĩ:** trong bụng nghĩ gì"},
+        {"xoa":true,"noi":"Mình thử nhé. Trời mưa to, tan học. Em đọc mấy câu này, rồi nhìn vào ô cửa việc.","bang":"Hà che ô cho em lớp một ra tận cổng.\nVề đến lớp, một bên vai áo Hà ướt sũng.","cho":6,"dang":"nghi"},
+        {"xoa":true,"noi":"Vai Hà ướt, vì ô nghiêng hết sang em bé. Không có chữ tốt bụng nào, mà ta biết Hà là người biết nhường.","bang":"**Việc:** ô nghiêng sang em bé, vai mình ướt\n**Suy ra:** Hà biết nhường, thương em nhỏ","dang":"mung"},
+        {"xoa":true,"noi":"Khi trả lời, cô viết thử một câu cho em xem. Câu này chưa ổn. Thiếu gì nhỉ?","bang":"Hà là người rất tốt.","cho":4},
+        {"xoa":true,"noi":"Thiếu bằng chứng. Ai đọc cũng hỏi: sao em biết? Cô gạch đi, viết lại hai câu, một câu Ý, một câu Ví.","bang":"~~Hà là người rất tốt.~~\n**Ý:** Hà là người biết nhường em nhỏ.\n**Ví:** Bạn nghiêng ô cho em bé, để vai mình ướt sũng."},
+        {"xoa":true,"noi":"Còn gọi tên tính nết thì phải vừa khít. Đừng cái gì cũng tốt bụng, dũng cảm. Em chọn chữ theo đúng việc người ấy làm.","bang":"Nhặt được ví, đem trả: **thật thà**\nGiấu chuyện buồn, tự chịu: **kín đáo**\nThấy bạn khổ, đau theo: **giàu tình thương**"},
+        {"xoa":true,"noi":"Đến lượt em. Đọc câu trên bảng, bạn Nam là người thế nào?","bang":"Nam xếp lại từng đôi dép cho ngay hàng,\nrồi mới bước vào phòng.","chon":["Cẩn thận, ngăn nắp","Dũng cảm, gan dạ","Vui tính, hay đùa"],"dung":0,"khen":"Vừa khít! Xếp từng đôi dép thì đúng là người ngăn nắp.","khen_lai":"Đúng rồi đấy. Nhìn vào việc xếp dép là ra chữ ngăn nắp ngay.","sua":[null,"Dũng cảm thì phải có chuyện gì nguy hiểm chứ. Em nhìn lại việc Nam làm nhé.","Ở đây chưa có câu nào đùa vui cả. Em nhìn lại việc Nam làm với mấy đôi dép."]},
+        {"xoa":true,"noi":"Lỗi hay gặp nhất là đoán theo ý mình. Trong bài không có thì đừng nói. Có chi tiết nào, nói tới đó.","bang":"**Đoán bừa:** Chắc Nam sợ bị mắng.\n**Có chi tiết:** Nam xếp “từng đôi”, nên Nam cẩn thận."},
+        {"xoa":true,"noi":"Nhớ nhé: nhìn việc, gọi tên tính, rồi chỉ vào bài mà nói. Ba bước ấy, nhân vật nào em cũng đọc được.","bang":"Nhìn việc → gọi tên tính → **chỉ vào bài**","dang":"mung"}
+      ],
+      "ghi_nho": [
+        "Hiểu nhân vật qua bốn ô cửa: **dáng, lời, việc, ý nghĩ**.",
+        "Trả lời hai câu: **Ý** là nhân vật thế nào, **Ví** là chi tiết nào trong bài cho thấy điều ấy.",
+        "Gọi tên tính nết cho **vừa khít** với việc nhân vật làm. Bài không có thì đừng đoán."
+      ],
+      "cau": [
+        {"id":"b1","dang":"ghep","muc":1,"de":"Nhìn việc, gọi tên tính. Em ghép cho đúng.","cap":[["Nhặt được tiền, đem trả","thật thà"],["Ngày nào cũng dậy sớm học","chăm chỉ"],["Nhường ghế cho cụ già","lễ phép"],["Nhảy xuống sông cứu bạn","dũng cảm"]],"goi_y":["Hỏi từng việc: người thế nào thì mới làm như vậy?"],"giai":["Trả lại tiền là thật thà, đều đặn học là chăm chỉ.","Nhường người già là lễ phép, dám cứu người là dũng cảm."],
+          "khac": [
+            {"cap":[["Nhận lỗi dù chẳng ai biết","trung thực"],["Kể công suốt ngày","khoe khoang"],["Có kẹo thì giấu ăn một mình","ích kỉ"],["Hứa giờ nào đến đúng giờ ấy","giữ lời"]],"goi_y":["Hỏi từng việc: người thế nào thì mới làm như vậy?"],"giai":["Tự nhận lỗi là trung thực, kể công là khoe khoang.","Giấu ăn một mình là ích kỉ, đúng hẹn là giữ lời."]}
+          ] },
+        {"id":"b2","dang":"chon","muc":2,"de":"“Bà bẻ đôi củ khoai, đưa em nửa to, rồi ngồi ăn nửa bé.”\nBiết bà thương cháu là nhờ ô cửa nào?","dung":"Việc bà làm","nhieu":[{"c":"Lời bà nói","vi":"Trong câu này bà chưa nói lời nào cả."},{"c":"Dáng bà","vi":"Câu này không tả bà trông ra sao."}],"goi_y":["Câu ấy kể bà nói, bà làm, hay tả bà trông thế nào?"],"giai":["Bẻ khoai, đưa nửa to là việc làm.","Không cần lời nào, ta vẫn thấy bà thương cháu."],
+          "khac": [
+            {"de":"“Thôi, bố ăn rồi, các con ăn đi!”, bố nói, dù từ sáng bố chưa ăn gì.\nBiết bố thương con là nhờ ô cửa nào?","dung":"Lời bố nói","nhieu":[{"c":"Dáng bố","vi":"Câu này không tả bố trông ra sao."},{"c":"Ý nghĩ của bố","vi":"Người kể không kể bố nghĩ gì, chỉ ghi lời bố nói."}],"goi_y":["Câu ấy ghi lời nói, tả dáng, hay kể ý nghĩ?"],"giai":["Trong ngoặc kép là lời bố nói để nhường phần.","Chưa ăn mà bảo ăn rồi, là để dành phần cho con."]}
+          ] },
+        {"id":"b3","dang":"chon","muc":1,"de":"Hiên **ăn mặc** thế nào giữa trời rét?","dung":"Chỉ có một manh áo rách","nhieu":[{"c":"Một cái áo bông cũ","vi":"Áo bông cũ là áo hai chị em Sơn định đem cho."},{"c":"Một cái áo mới may","vi":"Hiên nói “Hết áo rồi”, đâu có áo mới."}],"goi_y":["Đọc đoạn 2, tìm chỗ tả áo của Hiên."],"giai":["Đoạn 2: “chỉ mặc có manh áo rách tả tơi, hở cả lưng và tay”."],"doc":[2],
+          "khac": [
+            {"de":"Ai là người **nghĩ ra** việc đem áo cho Hiên?","dung":"Sơn","nhieu":[{"c":"Chị Lan","vi":"Chị Lan là người đồng ý và chạy về lấy áo."},{"c":"Mẹ của Hiên","vi":"Mẹ Hiên không có mặt ở đây."}],"goi_y":["Đọc cuối đoạn 4. Ai lại gần chị thì thầm?"],"giai":["Đoạn 4: “Sơn lại gần chị thì thầm”.","Câu “Hay là chúng ta đem cho nó cái áo bông cũ” là lời Sơn."],"doc":[4]}
+          ] },
+        {"id":"b4","dang":"chon","muc":2,"de":"Việc **thì thầm** với chị cho thấy Sơn là cậu bé thế nào?","dung":"Giàu tình thương mà tế nhị","nhieu":[{"c":"Nhút nhát, sợ người lạ","vi":"Hiên là bạn hàng xóm, Sơn quen lâu rồi."},{"c":"Kiêu ngạo, coi thường bạn","vi":"Kiêu ngạo thì đâu thấy “động lòng thương”."}],"goi_y":["Nếu Sơn nói to lên thì Hiên sẽ thấy thế nào?"],"giai":["Sơn thương bạn nên muốn cho áo.","Sơn nói nhỏ để Hiên khỏi tủi. Biết nghĩ cho bạn như thế là tế nhị."],"doc":[4],
+          "khac": [
+            {"de":"Việc chị Lan **hăm hở chạy** về lấy áo cho thấy chị là người thế nào?","dung":"Tốt bụng, muốn giúp ngay","nhieu":[{"c":"Hiếu thắng, thích chạy đua","vi":"Chị chạy để lấy áo cho Hiên, đâu có đua với ai."},{"c":"Sợ sệt, muốn về nhà cho nhanh","vi":"“Hăm hở” là vui vẻ, sốt sắng, không phải sợ."}],"goi_y":["“Hăm hở” là vui hay buồn, nhanh hay chậm?"],"giai":["Nghe em nói, chị “Ừ, phải đấy” rồi chạy ngay.","Thương bạn thì không chần chừ."],"doc":[5,6]}
+          ] },
+        {"id":"b5","dang":"tim-loi","muc":2,"khong_kiem":true,"de":"Nam ghi lại điều mình hiểu về nhân vật. Dòng nào **không có trong bài**?","dong":["Hiên co ro: Hiên đang rét","Mẹ Hiên mò cua bắt ốc: nhà Hiên nghèo","Sơn nhớ em Duyên: Sơn thương em","Hiên không lại gần: Hiên ghét chị Lan"],"sai":3,"sua":"Hiên không lại gần: **Hiên ngại vì áo rách**","vi":["Có: “co ro đứng bên cột quán”.","Có: “rất nghèo, chỉ có nghề đi mò cua bắt ốc”.","Có: “nhớ thương đến em Duyên”.",null],"goi_y":["Với mỗi dòng, thử chỉ vào một câu trong bài."],"giai":["Bài kể Hiên là “bạn chơi với Lan”, vậy đâu có ghét.","Áo rách hở cả lưng nên Hiên ngại, chỉ đứng dựa vào cột quán."],"doc":[1,2],
+          "khac": [
+            {"khong_kiem":true,"de":"Minh ghi lại điều mình hiểu về nhân vật. Dòng nào **không có trong bài**?","dong":["Chị Lan vẫy Hiên: chị muốn Hiên chơi cùng","Hiên bịu xịu: Hiên giận mẹ","Sơn động lòng: Sơn thương Hiên","Sơn thấy ấm áp: Sơn vui vì làm việc tốt"],"sai":1,"sua":"Hiên bịu xịu: **Hiên tủi thân vì hết áo**","vi":["Có: “Lại đây chơi với tôi”.",null,"Có: “Sơn thấy động lòng thương”.","Có: “trong lòng tự nhiên thấy ấm áp vui vui”."],"goi_y":["Với mỗi dòng, thử chỉ vào một câu trong bài."],"giai":["Hiên nói “Hết áo rồi, chỉ còn cái này”, không trách mẹ câu nào.","Bịu xịu ở đây là tủi thân."],"doc":[3]}
+          ] },
+        {"id":"b6","dang":"chon","muc":3,"de":"Trời đang rét, Sơn lại chỉ đứng đợi. Vì sao Sơn thấy **ấm áp vui vui**?","dung":"Vì sắp làm được việc tốt cho bạn","nhieu":[{"c":"Vì Sơn đang mặc áo ấm","vi":"Áo ấm thì ấm người. Bài viết là “trong lòng” ấm áp."},{"c":"Vì trời bắt đầu có nắng","vi":"Trong đoạn không có câu nào tả nắng."}],"goi_y":["Ấm ở ngoài da, hay ấm ở trong lòng?","Ngay trước đó Sơn vừa nghĩ ra điều gì?"],"giai":["Bài viết “trong lòng tự nhiên thấy ấm áp”.","Cái ấm ấy đến từ ý nghĩ đem áo cho Hiên."],"doc":[6],
+          "khac": [
+            {"de":"Vì sao nhìn Hiên, Sơn lại nhớ tới **em Duyên**?","dung":"Vì Hiên từng chơi cùng em Duyên","nhieu":[{"c":"Vì em Duyên cũng mặc áo rách","vi":"Bài không kể em Duyên ăn mặc thế nào ở đoạn này."},{"c":"Vì em Duyên đang đợi ở nhà","vi":"Em Duyên đã mất rồi. Em xem phần chữ khó dưới bài."}],"goi_y":["Đọc lại câu thứ hai của đoạn 4.","Em Duyên và Hiên có gì chung?"],"giai":["Đoạn 4: “em Duyên ngày trước vẫn chơi cùng với Hiên, đùa nghịch ở vườn nhà”.","Thương em nên Sơn càng thương bạn của em."],"doc":[4]}
+          ] },
+        {"id":"b7","dang":"ghep-cau","muc":3,"de":"Ghép câu **Ví** cho ý “Sơn là cậu bé giàu tình thương”. Thừa **một** mảnh.","manh":["thấy Hiên rách áo,","Sơn động lòng","và muốn đem cho bạn","cái áo bông cũ"],"thua":[{"c":"là người rất tốt","vi":"Đây là khen chung chung. Câu Ví cần việc Sơn làm, có trong bài."}],"goi_y":["Câu Ví phải kể việc có trong bài.","Bắt đầu từ điều Sơn nhìn thấy."],"giai":["Sơn thấy gì, lòng thế nào, muốn làm gì: đủ cả ba.","“Là người rất tốt” chỉ là lời khen, chưa có bằng chứng."],"doc":[2,4],
+          "khac": [
+            {"de":"Ghép câu **Ví** cho ý “Hiên rất tủi thân vì nghèo”. Thừa **một** mảnh.","manh":["Hiên đứng co ro","bên cột quán,","bịu xịu nói","rằng mình hết áo"],"cach":["bên cột quán, | Hiên đứng co ro | bịu xịu nói | rằng mình hết áo"],"thua":[{"c":"vô cùng đáng thương","vi":"Đây là nhận xét của em. Câu Ví cần dáng, lời, việc của Hiên trong bài."}],"goi_y":["Câu Ví phải kể điều có trong bài: dáng Hiên, lời Hiên."],"giai":["Có dáng (co ro), có lời (nói mình hết áo).","“Vô cùng đáng thương” là nhận xét, chưa phải bằng chứng."],"doc":[2,3]}
+          ] }
+      ]
+    },
+    {
+      "id": "c",
+      "ten": "Tóm tắt truyện trong ba câu",
+      "bai": { "ten": "Con diều cánh đỏ", "nguon": "Truyện viết riêng cho app", "doan": [
+        "Chiều nào có gió, bọn trẻ xóm Đình cũng rủ nhau ra đê thả diều. Con diều của Hà đẹp nhất, do ông nội vót từng thanh tre, phất bằng giấy vàng.",
+        "Hôm ấy gió giật mạnh, dây diều đứt phựt. Con diều chao nghiêng rồi mắc vào ngọn cây gạo cao vút bên bờ sông.",
+        "Hà đứng dưới gốc cây, mếu máo. Bọn trẻ mỗi đứa bàn một cách. Đứa thì ném đất, đứa đòi rung cây. Con diều vẫn nằm im trên ấy.",
+        "Minh chạy về nhà, vác ra cây sào bố vẫn dùng để chọc bưởi. Sào ngắn quá! Nam bèn tháo dây giày, buộc thêm một cây sào nữa vào. Hà trèo lên lưng Minh, với, với mãi. Soạt! Con diều rơi xuống, rách mất một bên cánh.",
+        "Tối hôm đó, ba đứa ngồi quanh ông nội, cùng cắt giấy dán lại cánh diều. Nhà hết giấy vàng, đành vá bằng giấy đỏ.",
+        "Chiều hôm sau, con diều vàng có một cánh đỏ lại bay trên đê. Từ xa nhìn lên, ai cũng nhận ra đó là diều của Hà."
+      ], "chu": [["phất","dán giấy lên khung tre"],["cây gạo","cây thân cao, hoa đỏ, hay mọc ở đầu làng, bến sông"]] },
+      "giang": [
+        {"xoa":true,"noi":"Tối qua Minh kể phim cho bố nghe. Kể từ lúc hiện chữ đầu tiên. Bốn mươi phút sau, bố ngáp, hỏi đúng một câu.","bang":"Bố: “Rốt cuộc phim kể chuyện gì hả con?”","dang":"chao"},
+        {"noi":"Theo em, bố cần nghe gì?","dang":"nghi","doan":true,"chon":["Vài câu là đủ","Kể lại thật kĩ"],"dap":["Đúng thế. Vài câu mà đủ đầu, đủ cuối là bố hiểu ngay.","Kĩ thế thì bố ngủ mất. Bố chỉ cần biết chuyện gì xảy ra và kết ra sao."]},
+        {"xoa":true,"noi":"Nói lại một truyện dài bằng vài câu, đó là tóm tắt. Đề kiểm tra hay hỏi: truyện kể về việc gì? Trả lời được là nhờ tóm tắt.","bang":"**Tóm tắt** = kể lại thật gọn, vẫn đủ chuyện"},
+        {"xoa":true,"noi":"Cô chỉ em cách ba câu. Câu một, ai gặp chuyện gì. Câu hai, người ấy làm gì. Câu ba, cuối cùng ra sao.","bang":"**Gặp:** ai gặp chuyện gì\n**Làm:** người ấy làm gì\n**Xong:** cuối cùng ra sao"},
+        {"xoa":true,"noi":"Thử với truyện này nhé. Em đọc hết đi, rồi tìm chữ Gặp trước.","bang":"Thỏ chê Rùa chậm, rủ Rùa chạy thi. Thỏ chạy một đoạn, thấy còn xa mới thua, bèn hái hoa, đuổi bướm, rồi ngủ. Rùa cứ bước đều. Lúc Thỏ tỉnh dậy, Rùa đã tới đích.","cho":9,"dang":"nghi"},
+        {"xoa":true,"noi":"Cô viết câu Gặp trước. Có tên, có chuyện. Gọn thế thôi.","bang":"**Gặp:** Thỏ chê Rùa chậm, hai con chạy thi."},
+        {"xoa":true,"noi":"Câu Làm. Bản đầu cô lỡ kể cả hoa cả bướm. Bỏ đi, vì không có hoa bướm thì chuyện vẫn thế.","bang":"**Làm:** ~~Thỏ hái hoa, đuổi bướm, rồi ngủ.~~\nThỏ ham chơi rồi ngủ quên, còn Rùa cứ bước đều."},
+        {"xoa":true,"noi":"Câu Xong thì nói kết quả. Ba câu ghép lại, đọc lên là đủ một câu chuyện.","bang":"**Gặp:** Thỏ chê Rùa chậm, hai con chạy thi.\n**Làm:** Thỏ ham chơi rồi ngủ quên, còn Rùa cứ bước đều.\n**Xong:** Rùa tới đích trước, Thỏ thua.","dang":"mung"},
+        {"xoa":true,"noi":"Làm sao biết chi tiết nào bỏ được? Em che nó đi. Chuyện vẫn hiểu thì bỏ. Chuyện gãy ngang thì giữ.","bang":"Che **hoa, bướm**: vẫn hiểu → bỏ\nChe **Thỏ ngủ quên**: sao Rùa thắng? → **giữ**"},
+        {"xoa":true,"noi":"Đến lượt em. Chi tiết nào phải giữ lại khi tóm tắt?","bang":"Truyện: Nam nhặt được ví, đem trả bà cụ.","chon":["Cái ví màu nâu","Nam đem trả ví","Trời hôm đó nắng"],"dung":1,"khen":"Chuẩn! Bỏ việc trả ví đi thì chẳng còn chuyện gì để kể.","khen_lai":"Em chọn lại đúng rồi. Trả ví là việc làm nên câu chuyện.","sua":["Ví màu gì thì chuyện vẫn thế. Em thử che từng chi tiết xem cái nào làm chuyện gãy ngang.",null,"Nắng hay mưa thì chuyện vẫn thế. Em thử che từng chi tiết đi xem nhé."]},
+        {"xoa":true,"noi":"Hai lỗi nữa cô hay gặp. Một là chen lời khen chê của mình vào. Hai là kể lộn đuôi lên đầu.","bang":"~~Em thấy Rùa rất đáng khen.~~ Đó là ý của em\n~~Rùa thắng. Lúc đầu Thỏ chê Rùa.~~ Ngược thứ tự"},
+        {"xoa":true,"noi":"Gặp, Làm, Xong. Nhớ ba chữ ấy là truyện dài mấy em cũng gói lại được, cầm gọn trong tay.","bang":"**Gặp → Làm → Xong**","dang":"leo"}
+      ],
+      "ghi_nho": [
+        "Tóm tắt truyện bằng ba câu: **Gặp** chuyện gì, **Làm** gì, **Xong** ra sao.",
+        "Che một chi tiết đi: **chuyện vẫn hiểu thì bỏ**, chuyện gãy ngang thì giữ.",
+        "Kể đúng thứ tự, **không chen lời khen chê** của mình."
+      ],
+      "cau": [
+        {"id":"c1","dang":"sap-xep","muc":1,"de":"Xếp ba câu tóm tắt truyện cổ tích quen thuộc cho đúng thứ tự.","buoc":["Tấm mồ côi, bị dì ghẻ bắt làm lụng vất vả.","Nhờ Bụt giúp, Tấm có quần áo đẹp đi xem hội.","Tấm đánh rơi giày, vua nhặt được và cưới Tấm."],"goi_y":["Câu nào nói Tấm gặp chuyện gì? Câu nào là kết quả?"],"giai":["Gặp: mồ côi, vất vả. Làm: được giúp, đi xem hội.","Xong: vua nhặt giày rồi cưới Tấm."],
+          "khac": [
+            {"de":"Xếp ba câu tóm tắt một chuyện nhỏ cho đúng thứ tự.","buoc":["Minh làm mất quyển truyện mượn của Hà.","Minh nhịn quà cả tháng để mua quyển khác.","Hà nhận truyện mới, hai bạn lại thân nhau."],"goi_y":["Câu nào nói Minh gặp chuyện gì? Câu nào là kết quả?"],"giai":["Gặp: làm mất truyện. Làm: nhịn quà để mua đền.","Xong: hai bạn lại thân nhau."]}
+          ] },
+        {"id":"c2","dang":"chon","muc":2,"de":"Truyện kể: “Bác Tư mặc áo nâu, lội qua dòng nước xiết, cõng được em bé vào bờ.”\nTóm tắt thì **bỏ** chi tiết nào?","dung":"Bác Tư mặc áo nâu","nhieu":[{"c":"Bác lội qua dòng nước xiết","vi":"Bỏ chỗ này thì không biết bác làm gì để cứu em bé."},{"c":"Bác cõng em bé vào bờ","vi":"Bỏ chỗ này thì mất luôn kết quả của chuyện."}],"goi_y":["Thử che từng chi tiết. Che cái nào thì chuyện vẫn hiểu?"],"giai":["Áo nâu hay áo xanh thì chuyện vẫn thế.","Lội nước và cõng em bé là việc chính."],
+          "khac": [
+            {"de":"Truyện kể: “Sáng chủ nhật đẹp trời, Lan dắt bà cụ qua đường, nên bị muộn buổi tập văn nghệ.”\nTóm tắt thì **bỏ** chi tiết nào?","dung":"Hôm ấy đẹp trời","nhieu":[{"c":"Lan dắt bà cụ qua đường","vi":"Đây là việc chính của Lan. Bỏ đi thì không hiểu vì sao Lan muộn."},{"c":"Lan bị muộn buổi tập","vi":"Đây là chuyện xảy ra sau đó. Bỏ đi thì chuyện cụt đuôi."}],"goi_y":["Thử che từng chi tiết. Che cái nào thì chuyện vẫn hiểu?"],"giai":["Trời đẹp hay xấu thì chuyện vẫn thế.","Dắt bà cụ và bị muộn là hai việc chính."]}
+          ] },
+        {"id":"c3","dang":"chon","muc":1,"de":"Trong truyện, Hà **gặp chuyện gì**?","dung":"Diều đứt dây, mắc trên cây gạo","nhieu":[{"c":"Diều bị bạn lấy mất","vi":"Không ai lấy cả. Đoạn 2 kể gió làm đứt dây."},{"c":"Ông nội không làm diều cho","vi":"Con diều do chính ông nội vót tre, phất giấy."}],"goi_y":["Đọc đoạn 2."],"giai":["Đoạn 2: dây đứt phựt, con diều “mắc vào ngọn cây gạo cao vút”.","Đó là câu Gặp."],"doc":[2],
+          "khac": [
+            {"de":"Cuối truyện, con diều **ra sao**?","dung":"Được vá cánh đỏ, bay lại trên đê","nhieu":[{"c":"Rách hẳn, phải bỏ đi","vi":"Chỉ rách một bên cánh, và đã được dán lại."},{"c":"Vẫn nằm trên ngọn cây","vi":"Đoạn 4 kể con diều đã rơi xuống."}],"goi_y":["Đọc đoạn 6."],"giai":["Đoạn 6: “con diều vàng có một cánh đỏ lại bay trên đê”.","Đó là câu Xong."],"doc":[6]}
+          ] },
+        {"id":"c4","dang":"sap-xep","muc":2,"de":"Xếp các việc theo **đúng thứ tự** trong truyện.","buoc":["Diều mắc trên cây gạo","Nam buộc hai cây sào","Con diều rơi xuống","Vá cánh bằng giấy đỏ"],"goi_y":["Tìm xem mỗi việc nằm ở đoạn mấy."],"giai":["Đoạn 2 mắc cây, đoạn 4 nối sào rồi diều rơi.","Đoạn 5 vá cánh diều."],"doc":[2,4,5],
+          "khac": [
+            {"buoc":["Dây diều đứt phựt","Bọn trẻ ném đất","Minh vác sào ra","Diều lại bay trên đê"],"goi_y":["Tìm xem mỗi việc nằm ở đoạn mấy."],"giai":["Đoạn 2 đứt dây, đoạn 3 ném đất.","Đoạn 4 vác sào, đoạn 6 diều bay lại."],"doc":[2,3,4,6]}
+          ] },
+        {"id":"c5","dang":"chon","muc":2,"de":"Tóm tắt truyện này, chi tiết nào **bỏ được**?","dung":"Cây sào vẫn dùng để chọc bưởi","nhieu":[{"c":"Diều mắc trên ngọn cây","vi":"Bỏ chỗ này thì không còn chuyện gì để giải quyết."},{"c":"Ba bạn cùng lấy diều xuống","vi":"Đây là việc chính các bạn làm."}],"goi_y":["Thử che từng chi tiết. Che cái nào thì chuyện vẫn hiểu?"],"giai":["Sào dùng chọc bưởi hay phơi áo thì chuyện vẫn thế.","Diều mắc cây và việc lấy xuống thì phải giữ."],"doc":[4],
+          "khac": [
+            {"de":"Tóm tắt truyện này, chi tiết nào **phải giữ**?","dung":"Các bạn nối sào lấy được diều","nhieu":[{"c":"Bọn trẻ bàn cách ném đất","vi":"Ném đất không được, bỏ đi chuyện vẫn hiểu."},{"c":"Cây gạo mọc bên bờ sông","vi":"Cây mọc ở đâu thì chuyện vẫn thế."}],"goi_y":["Thử che từng chi tiết. Che cái nào thì chuyện gãy ngang?"],"giai":["Không có việc nối sào thì diều đâu xuống được.","Hai chi tiết kia bỏ đi vẫn hiểu."],"doc":[4]}
+          ] },
+        {"id":"c6","dang":"tim-loi","muc":3,"khong_kiem":true,"de":"Hà tóm tắt truyện. Dòng nào **không nên có**?","dong":["Diều của Hà đứt dây, mắc trên cây gạo.","Minh, Nam và Hà nối sào, lấy được diều.","Em rất khâm phục ba bạn nhỏ thông minh.","Ba bạn vá cánh rách, diều lại bay."],"sai":2,"sua":"~~Em rất khâm phục ba bạn nhỏ thông minh.~~","vi":["Đây là câu Gặp.","Đây là câu Làm.",null,"Đây là câu Xong."],"goi_y":["Dòng nào không phải là việc xảy ra trong truyện?"],"giai":["“Khâm phục” là ý của người tóm tắt, truyện không kể.","Bỏ dòng ấy đi thì còn đủ Gặp, Làm, Xong."],"doc":[2,4,5,6],
+          "khac": [
+            {"khong_kiem":true,"de":"Nam tóm tắt truyện. Dòng nào **sai với truyện**?","dong":["Diều của Hà mắc trên ngọn cây gạo.","Bố Minh trèo lên cây lấy diều xuống.","Cánh diều rách, ba bạn vá bằng giấy đỏ.","Hôm sau, con diều lại bay trên đê."],"sai":1,"sua":"**Ba bạn nối sào** lấy diều xuống.","vi":["Đúng với đoạn 2.",null,"Đúng với đoạn 5.","Đúng với đoạn 6."],"goi_y":["So từng dòng với bài. Ai lấy diều xuống?"],"giai":["Đoạn 4: Minh vác sào, Nam nối sào, Hà với tay.","Bố Minh chỉ là chủ cây sào."],"doc":[4]}
+          ] },
+        {"id":"c7","dang":"chon","muc":3,"de":"Câu nào **gói được cả truyện** trong một câu?","dung":"Nhờ bạn giúp, Hà lấy lại và vá được con diều mắc cây","nhieu":[{"c":"Bọn trẻ xóm Đình hay ra đê thả diều lúc có gió","vi":"Đây mới là đoạn 1. Thiếu hẳn chuyện chính."},{"c":"Ông nội vót tre, phất giấy làm diều cho Hà","vi":"Đây chỉ là một chi tiết ở đoạn 1."}],"goi_y":["Câu gói trọn phải có cả Gặp, Làm và Xong."],"giai":["Gặp: diều mắc cây. Làm: bạn giúp lấy. Xong: vá được.","Hai câu kia chỉ nằm trong đoạn 1."],"doc":[],
+          "khac": [
+            {"de":"Bạn Lan tóm tắt: “Diều của Hà mắc cây. Hôm sau diều lại bay.”\nBài của Lan **thiếu** câu nào?","dung":"Câu Làm: các bạn lấy diều, vá cánh","nhieu":[{"c":"Câu Gặp: diều của Hà mắc cây","vi":"Câu ấy Lan viết rồi, ở ngay đầu."},{"c":"Câu Xong: diều lại bay","vi":"Câu ấy Lan viết rồi, ở cuối."}],"goi_y":["Đặt tên cho từng câu của Lan: Gặp, Làm hay Xong?"],"giai":["Câu một là Gặp, câu hai là Xong.","Thiếu câu Làm nên không ai hiểu vì sao diều lại bay được."],"doc":[]}
+          ] }
+      ],
+      "viet": {
+       "ghep": "Em ghép các mảnh thành câu **Làm**. Có **một** mảnh thừa đấy.",
+       "hoi": [
+        "Em định kể quanh ai?",
+        "Trong truyện, việc nào là việc chính?",
+        "Em chọn việc khác"
+       ],
+       "khung": [
+        {
+         "ten": "Gặp",
+         "viec": "Ai gặp chuyện gì? Gọi tên nhân vật ra."
+        },
+        {
+         "ten": "Làm",
+         "viec": "Người ấy đã làm gì? Chỉ kể việc chính."
+        },
+        {
+         "ten": "Xong",
+         "viec": "Cuối cùng chuyện ra sao?",
+         "dau": "Cuối cùng, …"
+        }
+       ],
+       "goi_y": [
+        "Câu Gặp thường nằm ở mấy đoạn đầu của truyện.",
+        "Bí câu Làm thì che thử từng việc. Việc nào che đi mà chuyện gãy ngang thì đó là việc chính.",
+        "Câu Xong nằm ở đoạn cuối. Em kể kết quả, đừng khen chê."
+       ],
+       "soat": [
+        "Đủ ba câu: Gặp, Làm, Xong, đúng thứ tự.",
+        "Có tên nhân vật, không xưng “tôi” theo truyện.",
+        "Không có câu nào khen chê, câu nào nói “em thấy”.",
+        "Đầu câu viết hoa, cuối câu có dấu chấm."
+       ],
+       "uu_tien": [
+        1,
+        0,
+        2
+       ],
+       "muc": [
+        {
+         "ten": "Đủ ba phần",
+         "dat": "người chưa đọc truyện nghe xong vẫn hiểu: ai gặp chuyện gì, làm gì, kết ra sao.",
+         "chua": "thiếu một phần, nhất là thiếu kết quả, hoặc kể lộn thứ tự.",
+         "khen": "Con tóm tắt gọn mà nghe vẫn đủ đầu đủ cuối.",
+         "sua": "Con xem lại xem còn thiếu câu Gặp, câu Làm hay câu Xong nhé.",
+         "sua_ngan": "viết thêm cho đủ ba câu Gặp, Làm, Xong"
+        },
+        {
+         "ten": "Chỉ giữ việc chính",
+         "dat": "không sa vào màu áo, thời tiết, lời thoại; mỗi câu một việc.",
+         "chua": "kể dài dòng, chép lại cả lời nhân vật.",
+         "khen": "Con biết bỏ bớt chuyện phụ, chỉ giữ việc chính, rất tốt.",
+         "sua": "Con thử che từng chi tiết đi, cái nào không cần thì bỏ nhé.",
+         "sua_ngan": "bỏ bớt một chi tiết phụ"
+        },
+        {
+         "ten": "Kể, không khen chê",
+         "dat": "chỉ kể điều có trong truyện.",
+         "chua": "chen lời khen, lời khuyên, hoặc thêm chuyện truyện không có.",
+         "khen": "Con kể đúng như truyện, không thêm bớt.",
+         "sua": "Con bỏ câu khen chê ra, tóm tắt thì chỉ kể lại thôi.",
+         "sua_ngan": "bỏ câu khen chê ra khỏi bài"
+        }
+       ],
+       "de": [
+        {
+         "hoi": "Tóm tắt truyện “Con diều cánh đỏ” trong ba câu.",
+         "doc": true,
+         "phe": [
+          {
+           "ten": "Kể quanh Hà",
+           "mau": [
+            "Hà đang thả diều thì dây đứt, con diều mắc trên ngọn cây gạo.",
+            "Hà cùng Minh và Nam nối hai cây sào, khều được con diều xuống.",
+            "Cuối cùng, Hà vá cánh rách bằng giấy đỏ và con diều lại bay."
+           ],
+           "li": [
+            { "c": "Khều diều xuống", "manh": [ "Hà và hai bạn", "nối hai cây sào,", "khều con diều xuống" ], "cach": [ "nối hai cây sào, | Hà và hai bạn | khều con diều xuống" ], "thua": [ { "c": "và em rất khâm phục", "vi": "Đây là lời khen của em. Tóm tắt thì chỉ kể việc." } ]
+            },
+            { "c": "Vá lại cánh diều", "manh": [ "Hà cùng các bạn", "cắt giấy đỏ,", "vá lại cánh diều" ], "cach": [ "cắt giấy đỏ, | Hà cùng các bạn | vá lại cánh diều" ], "thua": [ { "c": "trông thật là đẹp", "vi": "Đây là lời khen của em. Tóm tắt thì chỉ kể việc." } ]
+            }
+           ]
+          },
+          {
+           "ten": "Kể quanh ba bạn nhỏ",
+           "mau": [
+            "Con diều của Hà bị đứt dây, mắc trên ngọn cây gạo cao.",
+            "Minh vác sào, Nam nối sào, Hà trèo lên lưng bạn để khều diều.",
+            "Cuối cùng, ba bạn cùng vá cánh diều rách, hôm sau diều lại bay trên đê."
+           ],
+           "li": [
+            { "c": "Mỗi bạn góp một tay", "manh": [ "Minh vác sào,", "rồi Nam nối sào,", "Hà khều diều xuống" ], "thua": [ { "c": "các bạn rất đoàn kết", "vi": "Đây là nhận xét của em. Tóm tắt thì chỉ kể việc." } ]
+            },
+            { "c": "Cùng nhau vá diều", "manh": [ "ba bạn", "ngồi quanh ông nội,", "cùng vá cánh diều" ], "cach": [ "ngồi quanh ông nội, | ba bạn | cùng vá cánh diều" ], "thua": [ { "c": "thật là cảm động", "vi": "Đây là cảm xúc của em. Tóm tắt thì chỉ kể việc." } ]
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "hoi": "Mở sách Ngữ văn 6, tập một, trang 67, đọc truyện “Gió lạnh đầu mùa” của Thạch Lam, rồi tóm tắt trong ba câu.",
+         "phe": [
+          {
+           "ten": "Kể quanh Sơn",
+           "mau": [
+            "Một hôm trời trở rét, Sơn ra chợ thấy bạn Hiên chỉ có manh áo rách.",
+            "Sơn cùng chị Lan lén lấy cái áo bông cũ của em Duyên cho Hiên.",
+            "Cuối cùng, mẹ Hiên đem trả áo, mẹ Sơn cho mẹ Hiên vay tiền may áo và ôm hai con vào lòng."
+           ],
+           "li": [
+            { "c": "Cho bạn cái áo", "manh": [ "Sơn và chị Lan", "lấy cái áo bông cũ", "đem cho Hiên" ], "thua": [ { "c": "vì rất tốt bụng", "vi": "Đây là lời khen của em. Tóm tắt thì chỉ kể việc." } ]
+            },
+            { "c": "Lo sợ đi tìm áo", "manh": [ "sợ mẹ mắng,", "hai chị em", "đi tìm Hiên để đòi lại áo" ], "cach": [ "hai chị em | sợ mẹ mắng, | đi tìm Hiên để đòi lại áo" ], "thua": [ { "c": "thật là tội nghiệp", "vi": "Đây là cảm xúc của em. Tóm tắt thì chỉ kể việc." } ]
+            }
+           ]
+          },
+          {
+           "ten": "Kể quanh cái áo bông",
+           "mau": [
+            "Trời rét, mẹ Sơn lấy ra cái áo bông cũ của em Duyên đã mất.",
+            "Hai chị em Sơn đem cái áo ấy cho Hiên, vì Hiên chỉ có áo rách.",
+            "Cuối cùng, mẹ Hiên mang áo đến trả, và mẹ Sơn cho vay tiền để may áo mới."
+           ],
+           "li": [
+            { "c": "Áo sang tay Hiên", "manh": [ "hai chị em Sơn", "đem cái áo bông", "cho Hiên mặc" ], "thua": [ { "c": "rất đáng khen ngợi", "vi": "Đây là lời khen của em. Tóm tắt thì chỉ kể việc." } ]
+            },
+            { "c": "Áo được trả lại", "manh": [ "mẹ Hiên", "mang cái áo bông", "đến trả mẹ Sơn" ], "thua": [ { "c": "thật là cao đẹp", "vi": "Đây là lời khen của em. Tóm tắt thì chỉ kể việc." } ]
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "hoi": "Mở sách Ngữ văn 6, tập một, trang 12, đọc “Bài học đường đời đầu tiên” của Tô Hoài, rồi tóm tắt trong ba câu.",
+         "phe": [
+          {
+           "ten": "Kể quanh Dế Mèn",
+           "mau": [
+            "Dế Mèn khoẻ mạnh nhưng kiêu căng, coi thường anh hàng xóm Dế Choắt ốm yếu.",
+            "Dế Mèn trêu chị Cốc rồi trốn vào hang, khiến Dế Choắt bị chị Cốc mổ oan.",
+            "Cuối cùng, Dế Choắt chết, Dế Mèn ân hận, rút ra bài học đường đời đầu tiên."
+           ],
+           "li": [
+            { "c": "Trêu chị Cốc", "manh": [ "Dế Mèn", "trêu chị Cốc", "rồi trốn vào hang" ], "thua": [ { "c": "thật là đáng ghét", "vi": "Đây là lời chê của em. Tóm tắt thì chỉ kể việc." } ]
+            },
+            { "c": "Coi thường bạn", "manh": [ "Dế Mèn", "không cho Dế Choắt", "đào ngách thông sang nhà mình" ], "thua": [ { "c": "quá là ích kỉ", "vi": "Đây là lời chê của em. Tóm tắt thì chỉ kể việc." } ]
+            }
+           ]
+          },
+          {
+           "ten": "Kể quanh Dế Choắt",
+           "mau": [
+            "Dế Choắt gầy yếu, ở cạnh nhà Dế Mèn, xin đào ngách phòng khi nguy hiểm mà không được.",
+            "Dế Mèn trêu chị Cốc, chị Cốc tưởng Dế Choắt trêu nên mổ Choắt.",
+            "Cuối cùng, trước khi chết, Dế Choắt khuyên Dế Mèn bỏ thói hung hăng."
+           ],
+           "li": [
+            { "c": "Bị mổ oan", "manh": [ "chị Cốc", "tưởng Dế Choắt trêu mình,", "nên mổ Choắt" ], "thua": [ { "c": "thật là oan uổng quá", "vi": "Đây là cảm xúc của em. Tóm tắt thì chỉ kể việc." } ]
+            },
+            { "c": "Khuyên Dế Mèn", "manh": [ "trước khi chết,", "Dế Choắt", "khuyên Dế Mèn bỏ thói hung hăng" ], "cach": [ "Dế Choắt, | trước khi chết, | khuyên Dế Mèn bỏ thói hung hăng" ], "thua": [ { "c": "vô cùng cao thượng", "vi": "Đây là lời khen của em. Tóm tắt thì chỉ kể việc." } ]
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      }
+    }
+  ]
+}

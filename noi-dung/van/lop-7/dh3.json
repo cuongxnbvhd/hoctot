@@ -1,0 +1,126 @@
+{
+  "id": "dh3", "ten": "Ngụ ngôn, truyện cười", "lop": 7, "sgk": "Ngữ văn 7, tập hai, Bài 6; Ngữ văn 8, tập một, Bài 5", "mo_ta": "Bóc vỏ câu chuyện để lấy bài học, và tìm chỗ vênh làm mình bật cười.",
+  "y": [
+    {
+      "id": "a",
+      "ten": "Bài học giấu trong chuyện",
+      "bai": { "ten": "Đẽo cày giữa đường", "nguon": "Truyện ngụ ngôn, kể lại gọn", "doan": [
+        "Có anh thợ mộc dốc hết vốn mua gỗ về đẽo cày để bán. Cửa hàng của anh ở ngay bên đường, người qua kẻ lại tấp nập.",
+        "Một ông cụ đi qua, bảo:\n– Cày phải to, phải cao thì mới dễ cày chứ!\nAnh cho là phải, bèn đẽo cày vừa to vừa cao.",
+        "Một bác nông dân ghé vào, lắc đầu:\n– To thế thì vác sao nổi? Cày phải nhỏ, phải thấp mới nhẹ.\nAnh lại cho là phải, đẽo cày vừa nhỏ vừa thấp.",
+        "Rồi có người mách:\n– Trên núi đang phá hoang, toàn cày bằng voi. Anh đẽo loại to gấp năm, gấp bảy, thế nào cũng lãi to!\nNghe tới chữ lãi, anh mừng quá, còn bao nhiêu gỗ đem đẽo hết thành cày cho voi.",
+        "Ngày qua, tháng qua, chẳng thấy ai tới mua cày voi. Cày to, cày nhỏ nằm chỏng chơ. Gỗ hết, vốn cũng hết. Lúc anh hiểu ra thì đã muộn."
+      ], "chu": [["dốc hết vốn","bỏ ra tất cả số tiền để làm ăn"],["phá hoang","vỡ đất hoang để trồng trọt"],["chỏng chơ","nằm trơ ra, không ai ngó tới"]] },
+      "giang": [
+        {"xoa":true,"noi":"Em Minh không chịu đánh răng. Mẹ không mắng, mẹ kể: ngày xưa có con thỏ nọ, tối nào cũng ăn kẹo rồi đi ngủ luôn…","bang":"Mẹ: “Ngày xưa có con thỏ nọ,\ntối nào cũng ăn kẹo rồi đi ngủ luôn…”","dang":"chao"},
+        {"noi":"Nghe chưa hết chuyện, em Minh đã chạy đi lấy bàn chải. Mẹ đang nói về ai thế?","dang":"nghi","doan":true,"chon":["Về con thỏ","Về em Minh"],"dap":["Vỏ ngoài là con thỏ thật. Nhưng ai mới là người đang ăn kẹo rồi đi ngủ nào?","Trúng rồi. Mượn con thỏ để nói chuyện người, nghe nhẹ mà thấm."]},
+        {"xoa":true,"noi":"Kiểu chuyện ấy gọi là truyện ngụ ngôn. Mượn con vật, đồ vật, hay một người nào đó, để khuyên người ta một điều.","bang":"**Truyện ngụ ngôn:** mượn chuyện này\nđể khuyên chuyện khác"},
+        {"xoa":true,"noi":"Nó như quả nhãn. Câu chuyện là vỏ, bài học là ruột. Đọc xong mà chưa bóc vỏ thì mới biết chuyện con thỏ thôi.","bang":"**Vỏ:** câu chuyện\n**Ruột:** bài học cho người"},
+        {"xoa":true,"noi":"Mình bóc thử một quả nhé. Em đọc đi, rồi tìm xem con ếch sai ở đâu.","bang":"Ếch sống lâu trong giếng, nhìn lên thấy trời bé bằng cái vung, tưởng mình oai nhất. Mưa to, nước tràn, ếch ra ngoài, vẫn nghênh ngang, bị trâu giẫm bẹp.","cho":8,"dang":"nghi"},
+        {"xoa":true,"noi":"Cô hỏi ba câu. Ai? Sai ở đâu? Hậu quả thế nào?","bang":"**Ai:** con ếch\n**Sai ở đâu:** biết ít mà tưởng mình nhất\n**Hậu quả:** bị giẫm bẹp"},
+        {"xoa":true,"noi":"Rồi bóc vỏ. Bỏ con ếch ra, thay bằng chữ ta. Bài học hiện ra ngay.","bang":"~~Con ếch~~ **Ta** biết ít thì đừng tưởng mình nhất.\nPhải ra ngoài mà học thêm.","dang":"mung"},
+        {"xoa":true,"noi":"Lỗi hay gặp là quên bóc vỏ. Viết thế này là vẫn đang nói chuyện con ếch.","bang":"~~Bài học: ếch không nên ra khỏi giếng.~~\nVẫn còn vỏ!"},
+        {"xoa":true,"noi":"Có những câu ông bà gói bài học còn gọn hơn nữa. Đó là tục ngữ. Cũng có vỏ, có ruột.","bang":"“Gần mực thì đen, gần đèn thì sáng.”\n**Vỏ:** chạm mực thì lấm, ngồi cạnh đèn thì sáng","cho":5,"dang":"nghi"},
+        {"xoa":true,"noi":"Mực với đèn là vỏ thôi. Ruột là: chơi với người xấu dễ hư, gần người tốt thì mình tốt lên.","bang":"**Ruột:** chơi với người thế nào,\nmình dễ thành người thế ấy"},
+        {"xoa":true,"noi":"Đến lượt em. Ruột của câu tục ngữ này là gì?","bang":"“Có công mài sắt, có ngày nên kim.”","chon":["Kiên trì thì việc khó cũng thành","Sắt mài lâu thì nhỏ dần","Nên học nghề làm kim"],"dung":0,"khen":"Bóc vỏ khéo quá! Kim với sắt biến mất, còn lại chữ kiên trì.","khen_lai":"Đổi sang câu này là đúng. Mài mãi cũng xong, tức là kiên trì.","sua":[null,"Đó là chuyện của cục sắt, tức là vẫn còn vỏ. Em thử bỏ chữ sắt ra xem người ta khuyên gì.","Em còn đang nói chuyện cái kim đấy. Thử bỏ cái kim ra, người xưa khuyên mình điều gì nhỉ?"]},
+        {"xoa":true,"noi":"Ai, sai ở đâu, hậu quả gì. Xong thì bóc vỏ, thay bằng chữ ta. Thế là em cầm được bài học trong tay.","bang":"Ai? → Sai ở đâu? → Hậu quả? → **Ta** nên thế nào?","dang":"leo"}
+      ],
+      "ghi_nho": [
+        "**Truyện ngụ ngôn** mượn chuyện con vật, đồ vật, người khác để khuyên ta. Chuyện là **vỏ**, bài học là **ruột**.",
+        "Tìm bài học: **Ai? Sai ở đâu? Hậu quả gì?** Rồi thay nhân vật bằng chữ **ta**.",
+        "**Tục ngữ** cũng có vỏ, có ruột: nghĩa đen ở ngoài, lời khuyên ở trong."
+      ],
+      "cau": [
+        {"id":"a1","dang":"ghep","muc":1,"de":"Bóc vỏ mỗi câu tục ngữ.","cap":[["Gần mực thì đen","chọn bạn mà chơi"],["Nước chảy đá mòn","kiên trì"],["Ăn quả nhớ kẻ trồng cây","biết ơn"],["Một cây làm chẳng nên non","đoàn kết"]],"goi_y":["Bỏ mực, nước, quả, cây ra. Người xưa khuyên gì?"],"giai":["Mực: bạn xấu. Nước chảy mãi: kiên trì.","Nhớ người trồng: biết ơn. Nhiều cây: đoàn kết."],
+          "khac": [
+            {"cap":[["Đói cho sạch, rách cho thơm","giữ mình trong sạch"],["Lá lành đùm lá rách","giúp người khó khăn"],["Đi một ngày đàng, học một sàng khôn","đi nhiều, học nhiều"],["Kiến tha lâu cũng đầy tổ","chăm chỉ, bền bỉ"]],"goi_y":["Bỏ lá, đàng, kiến ra. Người xưa khuyên gì?"],"giai":["Nghèo vẫn sống sạch, lành giúp rách.","Đi để học hỏi, góp ít thành nhiều."]}
+          ] },
+        {"id":"a2","dang":"chon","muc":2,"de":"“Con quạ cắm lông công vào mình, khoe là công. Công xúm lại nhổ hết lông, quạ về, đàn quạ cũng không nhận.”\nBài học là gì?","dung":"Ta nên sống đúng là mình","nhieu":[{"c":"Quạ không nên nhặt lông công","vi":"Vẫn còn vỏ đấy em. Hãy thay con quạ bằng chữ “ta”."},{"c":"Ta nên ăn mặc thật đẹp","vi":"Quạ mặc đẹp mà cuối cùng bị cả hai bên chê đấy thôi."}],"goi_y":["Quạ sai ở đâu? Rồi thay con quạ bằng chữ “ta”."],"giai":["Quạ sai ở chỗ giả làm người khác.","Bóc vỏ: ta đừng vờ là người khác, hãy sống đúng là mình."],
+          "khac": [
+            {"de":"“Con chó ngậm miếng thịt qua cầu, thấy bóng mình dưới nước, tưởng chó khác có miếng to hơn. Nó há mồm đớp, miếng thịt rơi mất.”\nBài học là gì?","dung":"Ta tham quá thì mất cả cái đang có","nhieu":[{"c":"Chó không nên đi qua cầu","vi":"Vẫn còn vỏ đấy em. Hãy thay con chó bằng chữ “ta”."},{"c":"Ta nên đem thịt đi cho bạn","vi":"Chuyện không nhắc tới việc cho ai cả."}],"goi_y":["Con chó sai ở đâu? Rồi thay nó bằng chữ “ta”."],"giai":["Chó sai ở chỗ có rồi còn tham thêm.","Bóc vỏ: ta tham quá thì mất luôn cái đang có."]}
+          ] },
+        {"id":"a3","dang":"chon","muc":1,"de":"Anh thợ mộc **mở cửa hàng ở đâu**?","dung":"Bên đường, đông người qua lại","nhieu":[{"c":"Trên núi, nơi phá hoang","vi":"Đó là nơi có người mách anh bán cày voi."},{"c":"Trong làng, chỗ vắng vẻ","vi":"Đoạn 1 viết “người qua kẻ lại tấp nập”."}],"goi_y":["Đọc câu thứ hai của đoạn 1."],"giai":["Đoạn 1: “ở ngay bên đường, người qua kẻ lại tấp nập”."],"doc":[1],
+          "khac": [
+            {"de":"Cuối truyện, anh thợ mộc **ra sao**?","dung":"Hết gỗ, hết sạch vốn","nhieu":[{"c":"Bán cày voi, lãi rất to","vi":"Đoạn 5 kể chẳng ai tới mua cày voi."},{"c":"Chuyển lên núi làm ăn","vi":"Truyện không kể anh đi đâu cả."}],"goi_y":["Đọc đoạn 5."],"giai":["Đoạn 5: “Gỗ hết, vốn cũng hết”."],"doc":[5]}
+          ] },
+        {"id":"a4","dang":"sap-xep","muc":2,"de":"Anh thợ mộc đẽo cày theo thứ tự nào? Xếp cho đúng, kể cả **kết cục**.","buoc":["Đẽo cày to và cao","Đẽo cày nhỏ và thấp","Đẽo cày cho voi","Ế hàng, hết vốn"],"goi_y":["Đọc từ đoạn 2 tới đoạn 5."],"giai":["Nghe ông cụ thì đẽo to, nghe bác nông dân thì đẽo nhỏ.","Nghe mách thì đẽo cho voi, rồi ế."],"doc":[2,3,4,5],
+          "khac": [
+            {"de":"Xếp những người góp ý theo **đúng thứ tự**, rồi tới kết cục.","buoc":["Ông cụ khuyên đẽo to","Bác nông dân khuyên đẽo nhỏ","Có người mách đẽo cày voi","Không ai tới mua"],"goi_y":["Đọc từ đoạn 2 tới đoạn 5."],"giai":["Đoạn 2 ông cụ, đoạn 3 bác nông dân.","Đoạn 4 người mách cày voi, đoạn 5 ế."],"doc":[2,3,4,5]}
+          ] },
+        {"id":"a5","dang":"chon","muc":2,"de":"Anh thợ mộc **sai ở đâu**?","dung":"Ai nói gì cũng nghe, không tự nghĩ","nhieu":[{"c":"Không chịu nghe lời ai cả","vi":"Ngược lại rồi. Lần nào anh cũng “cho là phải”."},{"c":"Lười, không chịu đẽo cày","vi":"Anh đẽo hết cả đống gỗ, đâu có lười."}],"goi_y":["Đếm xem mấy lần anh “cho là phải”."],"giai":["Ông cụ nói, anh nghe. Bác nông dân nói ngược lại, anh cũng nghe.","Anh không hề tự hỏi mình bán cho ai."],"doc":[2,3,4],
+          "khac": [
+            {"de":"Câu **“Anh lại cho là phải”** cho thấy anh thợ mộc là người thế nào?","dung":"Không có ý kiến của riêng mình","nhieu":[{"c":"Rất lễ phép với người lớn","vi":"Lễ phép là lắng nghe. Ở đây anh nghe rồi đổi luôn, chẳng nghĩ gì."},{"c":"Rất giỏi nghề đẽo cày","vi":"Giỏi nghề thì phải biết cày nào hợp với ai."}],"goi_y":["Hai người khuyên ngược nhau, sao anh thấy ai cũng phải?"],"giai":["Người bảo to, người bảo nhỏ, anh đều gật.","Tức là anh không có ý kiến của mình."],"doc":[3]}
+          ] },
+        {"id":"a6","dang":"chon","muc":3,"de":"Bài học nào **bóc hết vỏ** của truyện này?","dung":"Nghe góp ý thì phải tự suy xét","nhieu":[{"c":"Không nên đẽo cày cho voi","vi":"Vẫn còn vỏ đấy em. Đời nay có mấy ai đẽo cày cho voi."},{"c":"Đừng bao giờ nghe ai góp ý","vi":"Góp ý không sai. Sai ở chỗ nghe mà không nghĩ."}],"goi_y":["Thay anh thợ mộc bằng chữ “ta”.","Truyện chê việc nghe, hay chê việc không nghĩ?"],"giai":["Ai góp ý cũng có lí của người ấy.","Ta nghe, rồi tự nghĩ xem có hợp với việc của mình không."],"doc":[],
+          "khac": [
+            {"de":"Bạn nào đang **“đẽo cày giữa đường”**?","dung":"Nghe ai cũng đổi, vẽ mãi không xong tranh","nhieu":[{"c":"Hỏi cô giáo rồi sửa bài cho đúng","vi":"Hỏi đúng người, sửa có suy nghĩ thì tốt chứ."},{"c":"Vẽ một mình, không cho ai xem","vi":"Bạn này không nghe ai, ngược hẳn với anh thợ mộc."}],"goi_y":["Tìm bạn ai nói gì cũng nghe, mà việc thì hỏng."],"giai":["Anh thợ mộc nghe ai cũng đổi, cuối cùng hỏng việc.","Bạn vẽ tranh ấy cũng y như vậy."],"doc":[]}
+          ] },
+        {"id":"a7","dang":"ghep-cau","muc":3,"de":"Ghép câu nêu **bài học** của truyện. Thừa **một** mảnh.","manh":["ta phải","tự suy nghĩ","trước khi làm theo","lời người khác"],"cach":["trước khi làm theo | lời người khác, | ta phải | tự suy nghĩ"],"thua":[{"c":"anh thợ mộc","vi":"Còn “anh thợ mộc” là còn vỏ. Bài học phải nói với “ta”."}],"goi_y":["Bài học thì nói với “ta”, không nói chuyện nhân vật nữa."],"giai":["Bóc vỏ: bỏ anh thợ mộc, còn lại chữ “ta”.","Ta nghe, ta nghĩ, rồi ta mới làm."],"doc":[],
+          "khac": [
+            {"de":"Ghép câu nêu **vì sao** anh thợ mộc hết vốn. Thừa **một** mảnh.","manh":["anh thợ mộc","hết sạch vốn","vì ai nói gì","cũng làm theo"],"cach":["vì ai nói gì | cũng làm theo, | anh thợ mộc | hết sạch vốn","anh thợ mộc | vì ai nói gì | cũng làm theo | hết sạch vốn"],"thua":[{"c":"rất đáng khen","vi":"Chuyện này chê chứ không khen em ạ."}],"goi_y":["Kết quả trước, rồi tới chữ “vì”."],"giai":["Hậu quả là hết vốn, nguyên nhân là ai nói cũng nghe.","Truyện không khen anh."],"doc":[2,3,4,5]}
+          ] }
+      ]
+    },
+    {
+      "id": "b",
+      "ten": "Cười ai, cười vì sao",
+      "bai": { "ten": "Tam đại con gà", "nguon": "Truyện cười dân gian, kể lại gọn", "doan": [
+        "Có anh học hành dốt nát mà đi đâu cũng khoe mình hay chữ. Có nhà tưởng thật, đón về dạy trẻ.",
+        "Hôm ấy, sách có chữ “kê”, nghĩa là gà. Thầy không biết chữ gì. Trò hỏi gấp, thầy nói liều:\n– Dủ dỉ là con dù dì!\nNhưng thầy sợ sai, bảo trò đọc khe khẽ thôi.",
+        "Trong nhà có bàn thờ Thổ Công. Thầy khấn, xin ba đài âm dương thì được cả ba. Thầy đắc chí lắm. Hôm sau, thầy ngồi bệ vệ trên giường, bảo trẻ đọc cho thật to. Lũ trẻ gân cổ lên gào:\n– Dủ dỉ là con dù dì! Dủ dỉ là con dù dì!",
+        "Bố chúng đang cuốc vườn, nghe lạ, chạy vào xem sách rồi kêu lên:\n– Chết chửa! Chữ “kê” là gà, sao thầy lại dạy ra dủ dỉ?\nThầy nghĩ thầm: “Mình đã dốt, Thổ Công nhà nó còn dốt hơn!”",
+        "Nhưng thầy chống chế ngay:\n– Tôi vẫn biết chữ ấy là gà. Tôi dạy thế là để cháu biết tới tận tam đại con gà kia!",
+        "Chủ nhà hỏi tam đại con gà là thế nào. Thầy đáp:\n– Dủ dỉ là con dù dì, dù dì là chị con công, con công là ông con gà!"
+      ], "chu": [["hay chữ","học giỏi, biết nhiều chữ"],["tam đại","ba đời"],["Thổ Công","vị thần trông coi đất đai, nhà cửa"],["đài âm dương","gieo hai đồng tiền để hỏi ý thần, sấp ngửa đúng kiểu là thần ưng"],["đắc chí","thích thú vì tưởng mình giỏi"],["chống chế","cãi để che chỗ sai"]] },
+      "giang": [
+        {"xoa":true,"noi":"Sáng nay cả nhà cuống lên tìm kính cho bố. Tìm gầm giường, tìm cả tủ lạnh. Em có thấy cái kính ở đâu không?","bang":"Bố: “Ai lấy kính của bố rồi?”\n(cái kính đang nằm trên trán bố)","dang":"chao"},
+        {"noi":"Theo em, vì sao cả nhà bật cười?","dang":"nghi","doan":true,"chon":["Vì cái kính đẹp","Vì tìm thứ đang ở trên đầu"],"dap":["Kính thì vẫn là cái kính hôm qua thôi. Cái buồn cười là nó nằm ngay trên trán bố kìa.","Chuẩn. Một đằng đi tìm, một đằng kính ở ngay đấy. Hai thứ vênh nhau."]},
+        {"xoa":true,"noi":"Cái cười sinh ra ở chỗ vênh. Người ta tưởng một đằng, sự thật một nẻo. Vênh càng to, cười càng to.","bang":"Tưởng một đằng ≠ Sự thật một nẻo\n→ **chỗ vênh**, chỗ bật cười"},
+        {"xoa":true,"noi":"Đọc truyện cười, em hỏi hai câu. Cười ai? Vênh ở đâu? Mình thử với truyện Treo biển nhé.","bang":"Nhà hàng treo biển: **Ở đây có bán cá tươi**"},
+        {"xoa":true,"noi":"Người qua đường chê chữ tươi, chủ bỏ chữ tươi. Người khác chê chữ ở đây, bỏ luôn. Cứ thế, em đoán xem biển còn gì?","bang":"Ở đây có bán cá ~~tươi~~\n~~Ở đây~~ có bán cá\n~~có bán~~ cá","cho":5,"dang":"nghi"},
+        {"xoa":true,"noi":"Còn mỗi chữ cá, lại có người chê: đến đầu phố đã ngửi thấy mùi tanh, treo làm gì. Thế là ông chủ cất luôn cái biển.","bang":"~~cá~~\nCất luôn cái biển!"},
+        {"xoa":true,"noi":"Cười ai? Cười ông chủ. Vênh ở đâu? Biển của mình mà cứ để người khác quyết, tới mức chẳng còn biển.","bang":"**Cười ai:** ông chủ hàng cá\n**Vênh ở đâu:** biển của mình mà để ai cũng sửa,\nsửa tới mất cả biển","dang":"mung"},
+        {"xoa":true,"noi":"Cười xong thì được gì? Truyện cười chê nhẹ một thói xấu. Ai có thói ấy, cười xong là tự giật mình.","bang":"**Chê thói gì:** không có chính kiến,\nai nói cũng nghe"},
+        {"xoa":true,"noi":"Nhớ này, truyện cười chê cái thói, không chê người nghèo, người yếu, người có tật. Cười thế thì ác, không phải hài.","bang":"Cười **thói xấu**: khoe khoang, tham ăn, giấu dốt\n~~Cười người tàn tật, người nghèo~~"},
+        {"xoa":true,"noi":"Đến lượt em. Chuyện trên bảng, chỗ vênh nằm ở đâu?","bang":"Nam khoe: “Tớ dậy sớm lắm,\nngày nào cũng 10 giờ sáng đã dậy rồi!”","chon":["Nam thích khoe với bạn","10 giờ sáng thì đâu còn sớm","Ngày nào Nam cũng dậy"],"dung":1,"khen":"Bắt đúng chỗ vênh! Khoe sớm mà mặt trời đã lên tới đỉnh đầu.","khen_lai":"Em bắt được chỗ vênh rồi. Lời khoe nói sớm, đồng hồ lại nói muộn.","sua":["Khoe thì đúng là có khoe, nhưng chỗ làm mình bật cười là lời khoe không khớp với cái gì?",null,"Ngày nào chẳng phải dậy hả em. Em xem lời Nam khoe có khớp với giờ giấc không."]},
+        {"xoa":true,"noi":"Có một mẹo nữa. Truyện cười hay để câu buồn cười nhất ở cuối cùng. Đọc tới đó, em dừng lại, nhìn cho kĩ.","bang":"Câu cuối truyện thường là chỗ **vênh to nhất**"},
+        {"xoa":true,"noi":"Cười ai, vênh ở đâu, chê thói gì. Đọc truyện cười mà trả lời được ba câu ấy là em vừa vui vừa khôn ra.","bang":"Cười **ai**? → **Vênh** ở đâu? → Chê **thói** gì?","dang":"leo"}
+      ],
+      "ghi_nho": [
+        "Đọc truyện cười, hỏi ba câu: **Cười ai? Vênh ở đâu? Chê thói gì?**",
+        "**Chỗ vênh** là chỗ lời nói, ý nghĩ không khớp với sự thật. Câu cuối thường vênh to nhất.",
+        "Truyện cười chê **thói xấu**, không cười người nghèo, người có tật."
+      ],
+      "cau": [
+        {"id":"b1","dang":"chon","muc":1,"de":"“Lan khoe: Nhà tớ ngăn nắp lắm, cái gì cũng có chỗ. Rồi Lan mất cả buổi tìm đôi dép.”\n**Vênh** ở đâu?","dung":"Khoe ngăn nắp mà không tìm ra dép","nhieu":[{"c":"Lan chỉ có một đôi dép","vi":"Truyện không nói Lan có mấy đôi. Có một đôi cũng chẳng buồn cười."},{"c":"Nhà Lan có rất nhiều đồ","vi":"Nhiều đồ hay ít đồ đều không ngược với lời khoe."}],"goi_y":["Lời Lan khoe là gì? Sự thật thế nào?"],"giai":["Lời khoe: cái gì cũng có chỗ. Sự thật: dép ở đâu chẳng biết.","Hai điều không khớp nhau, đó là chỗ vênh."],
+          "khac": [
+            {"de":"“Minh nói thật to: Suỵt, cả nhà im lặng cho em bé ngủ!”\n**Vênh** ở đâu?","dung":"Bảo im lặng mà chính mình nói to","nhieu":[{"c":"Em bé ngủ vào ban ngày","vi":"Em bé ngủ ngày là chuyện thường."},{"c":"Cả nhà đang ngồi cùng nhau","vi":"Ngồi cùng nhau thì chẳng có gì ngược cả."}],"goi_y":["Minh bảo mọi người làm gì? Còn Minh thì làm gì?"],"giai":["Lời nói: im lặng. Việc làm: nói thật to.","Hai điều không khớp nhau, đó là chỗ vênh."]}
+          ] },
+        {"id":"b2","dang":"ghep","muc":2,"de":"Mỗi câu chuyện **chê thói** nào?","cap":[["Áo mới đứng khoe suốt cả ngày","khoe của"],["Không biết mà cứ nói liều","giấu dốt"],["Ăn cỗ gắp lia lịa, quên cả chào","tham ăn"],["Ai bảo gì cũng gật, cũng sửa","không có chính kiến"]],"goi_y":["Mỗi người làm quá cái gì?"],"giai":["Khoe áo là khoe của, nói liều là giấu dốt.","Gắp lia lịa là tham ăn, ai nói cũng nghe là không có chính kiến."],
+          "khac": [
+            {"cap":[["Rơi xuống sông vẫn tiếc tiền thuê người cứu","keo kiệt"],["Nói mình bắt được cá to bằng con trâu","khoác lác"],["Nằm chờ quả sung rụng vào miệng","lười biếng"],["Nghe khen một câu là phổng mũi","ưa nịnh"]],"goi_y":["Mỗi người làm quá cái gì?"],"giai":["Tiếc tiền hơn mạng là keo kiệt, cá to bằng trâu là khoác lác.","Chờ sung rụng là lười, thích khen là ưa nịnh."]}
+          ] },
+        {"id":"b3","dang":"chon","muc":1,"de":"Chữ **“kê”** trong truyện nghĩa là gì?","dung":"Con gà","nhieu":[{"c":"Con công","vi":"“Con công” là thầy bịa ra ở câu cuối."},{"c":"Con dù dì","vi":"“Dù dì” là thầy nói liều vì không biết chữ."}],"goi_y":["Đọc câu đầu đoạn 2."],"giai":["Đoạn 2: “chữ “kê”, nghĩa là gà”."],"doc":[2],
+          "khac": [
+            {"de":"Vì sao lúc đầu thầy bảo trò **đọc khe khẽ**?","dung":"Vì thầy sợ mình dạy sai","nhieu":[{"c":"Vì có em bé đang ngủ","vi":"Trong bài không nhắc em bé nào."},{"c":"Vì trò đọc rất hay","vi":"Thầy có khen trò câu nào đâu."}],"goi_y":["Đọc câu cuối đoạn 2."],"giai":["Đoạn 2: “Nhưng thầy sợ sai, bảo trò đọc khe khẽ thôi”."],"doc":[2]}
+          ] },
+        {"id":"b4","dang":"chon","muc":2,"de":"Truyện này **cười ai**?","dung":"Ông thầy dốt mà hay khoe","nhieu":[{"c":"Lũ trẻ đọc bài quá to","vi":"Trẻ chỉ làm theo lời thầy."},{"c":"Ông bố đang cuốc vườn","vi":"Ông bố là người biết chữ, và hỏi rất đúng."}],"goi_y":["Ai là người có lời nói không khớp với sự thật?"],"giai":["Thầy khoe hay chữ mà chữ “gà” cũng không biết.","Tiếng cười chĩa vào ông thầy."],"doc":[1,2],
+          "khac": [
+            {"de":"Truyện này **chê thói** gì?","dung":"Dốt mà còn giấu dốt","nhieu":[{"c":"Nghèo mà vẫn đi học","vi":"Truyện không nói ai nghèo, và cũng không cười người nghèo."},{"c":"Lười làm việc nhà","vi":"Không ai trong truyện bị chê vì lười."}],"goi_y":["Thầy dốt đã đành. Nhưng bị hỏi thì thầy làm gì?"],"giai":["Không biết chữ thì hỏi là xong.","Thầy lại nói liều, rồi cãi quanh. Đó là giấu dốt."],"doc":[2,5,6]}
+          ] },
+        {"id":"b5","dang":"sap-xep","muc":2,"de":"Thầy đồ **giấu dốt** ngày một quá. Xếp theo thứ tự trong truyện.","buoc":["Nói liều cho qua chuyện","Bảo trò đọc khe khẽ","Bảo trò đọc thật to","Bịa ra ba đời con gà"],"goi_y":["Tìm xem mỗi việc nằm ở đoạn mấy."],"giai":["Đoạn 2: nói liều, rồi dặn đọc khẽ.","Đoạn 3: tưởng đúng, bảo đọc to. Đoạn 6: bịa tam đại."],"doc":[2,3,6],
+          "khac": [
+            {"de":"Xếp các việc theo **đúng thứ tự** trong truyện.","buoc":["Thầy xin đài âm dương","Lũ trẻ gào thật to","Ông bố chạy vào hỏi","Thầy cãi là dạy tam đại"],"goi_y":["Đọc từ đoạn 3 tới đoạn 5."],"giai":["Đoạn 3: xin đài, rồi trẻ gào.","Đoạn 4: ông bố hỏi. Đoạn 5: thầy chống chế."],"doc":[3,4,5]}
+          ] },
+        {"id":"b6","dang":"chon","muc":3,"de":"Thầy nghĩ thầm: “Mình đã dốt, Thổ Công nhà nó còn dốt hơn!”\nCâu này buồn cười vì sao?","dung":"Vì biết mình dốt mà còn đổ cho thần","nhieu":[{"c":"Vì Thổ Công đúng là dạy sai chữ","vi":"Thổ Công có dạy ai đâu. Thầy tự gieo đồng tiền rồi tự tin."},{"c":"Vì thầy nhận lỗi trước mọi người","vi":"Thầy chỉ nghĩ thầm thôi. Ngoài miệng thầy vẫn cãi."}],"goi_y":["Thầy tự nhận điều gì? Rồi thầy đổ lỗi cho ai?"],"giai":["Trong bụng thì biết mình dốt.","Vậy mà không nhận lỗi, lại chê cả thần. Đó là chỗ vênh."],"doc":[4],
+          "khac": [
+            {"de":"Câu cuối: **“con công là ông con gà”**. Vì sao đây là chỗ **vênh to nhất**?","dung":"Vì càng cãi thì càng lộ ra là dốt","nhieu":[{"c":"Vì con công đẹp hơn con gà","vi":"Đẹp hay xấu không làm nên tiếng cười ở đây."},{"c":"Vì chủ nhà rất thích nuôi công","vi":"Bài không kể chủ nhà nuôi gì."}],"goi_y":["Thầy nói câu ấy để tỏ ra giỏi hay dốt? Người nghe thấy thế nào?"],"giai":["Thầy muốn tỏ ra hiểu tới ba đời con gà.","Nhưng càng bịa càng vô lí, ai nghe cũng biết thầy dốt."],"doc":[6]}
+          ] },
+        {"id":"b7","dang":"chon","muc":3,"de":"Theo truyện này, **không biết** điều gì đó thì nên làm thế nào?","dung":"Nói là chưa biết rồi đi hỏi","nhieu":[{"c":"Nói nhỏ để không ai nghe thấy","vi":"Đọc khẽ cũng là cách ông thầy đã làm, và vẫn hỏng."},{"c":"Tìm một lí do nghe cho hay","vi":"Đó là “tam đại con gà”, càng cãi càng lộ."}],"goi_y":["Nếu ngay từ đầu thầy làm khác đi thì có bị cười không?"],"giai":["Dốt không đáng cười, giấu dốt mới đáng cười.","Hỏi một câu là xong, khỏi phải bịa."],"doc":[],
+          "khac": [
+            {"de":"Bạn nào giống ông thầy trong truyện **nhất**?","dung":"Đọc sai, bị nhắc thì bảo cố tình đùa","nhieu":[{"c":"Đọc sai, bị nhắc thì cảm ơn và sửa","vi":"Bạn này không giấu dốt, ngược hẳn với ông thầy."},{"c":"Chưa hiểu bài nên giơ tay hỏi cô","vi":"Bạn này dám hỏi, ngược hẳn với ông thầy."}],"goi_y":["Ông thầy bị hỏi thì làm gì: nhận sai, hay cãi quanh?"],"giai":["Ông thầy sai rồi còn chống chế.","Bạn bảo “tớ cố tình đùa đấy” cũng là chống chế."],"doc":[5]}
+          ] }
+      ]
+    }
+  ]
+}

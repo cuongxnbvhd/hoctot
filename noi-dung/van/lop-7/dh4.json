@@ -1,0 +1,336 @@
+{
+  "id": "dh4", "ten": "Đọc thơ", "lop": 7, "sgk": "Ngữ văn 6, tập một, Bài 2, Bài 4; Ngữ văn 7, tập một, Bài 2, Bài 4; Ngữ văn 8, tập hai, Bài 7", "mo_ta": "Nghe vần, gõ nhịp, rồi nghe ra ai đang nói và lòng người ấy ra sao.",
+  "y": [
+    {
+      "id": "a",
+      "ten": "Thể thơ, vần và nhịp",
+      "bai": { "ten": "Chùa Hương (trích)", "tg": "Nguyễn Nhược Pháp", "tho": true, "doan": [
+        "Hôm nay đi chùa Hương,",
+        "Hoa cỏ mờ hơi sương.",
+        "Cùng thầy me em dậy,",
+        "Em vấn đầu soi gương.",
+        "",
+        "Khăn nhỏ, đuôi gà cao,",
+        "Em đeo dải yếm đào,",
+        "Quần lĩnh, áo the mới,",
+        "Tay cầm nón quai thao.",
+        "",
+        "Me cười: “Thầy nó trông!",
+        "Chân đi đôi dép cong,",
+        "Con tôi xinh xinh quá!",
+        "Bao giờ cô lấy chồng?”"
+      ], "chu": [["thầy me","bố mẹ, cách gọi ở miền Bắc ngày xưa"],["quai thao","dây tua thả hai bên vành nón của con gái ngày xưa"],["dải yếm đào","dải buộc cái yếm màu hồng"],["quần lĩnh, áo the","quần áo may bằng tơ mỏng, mặc ngày lễ"]] },
+      "giang": [
+        {"xoa":true,"noi":"Bài hát mới ra, Nam nghe hai lần là thuộc. Bài cũ môn Sử, Nam đọc mười lần vẫn quên. Lạ không em?","bang":"Bài hát: nghe 2 lần, **thuộc**\nBài cũ: đọc 10 lần, **quên**","dang":"chao"},
+        {"noi":"Theo em, vì sao lời hát lại dễ thuộc thế?","dang":"nghi","doan":true,"chon":["Vì có vần, có nhịp","Vì lời hát ngắn"],"dap":["Chính nó. Tiếng này gọi tiếng kia, đọc câu trước là bật ra câu sau.","Ngắn cũng dễ hơn thật. Nhưng còn một bí quyết nữa, giấu trong tai mình."]},
+        {"xoa":true,"noi":"Thơ cũng dùng bí quyết ấy. Đọc một bài thơ, đầu tiên em đếm: mỗi dòng mấy tiếng?","bang":"**Bước 1:** đếm số tiếng mỗi dòng"},
+        {"xoa":true,"noi":"Đếm thử hai dòng này nhé. Dòng trên mấy tiếng, dòng dưới mấy tiếng?","bang":"Trâu ơi ta bảo trâu này\nTrâu ra ngoài ruộng trâu cày với ta\n(Ca dao)","cho":7,"dang":"nghi"},
+        {"xoa":true,"noi":"Trên sáu, dưới tám. Cứ thế đi thành từng cặp. Đó là thơ lục bát, thể thơ của ca dao, của lời ru.","bang":"6 tiếng, rồi 8 tiếng, đi thành cặp: **lục bát**"},
+        {"xoa":true,"noi":"Dòng nào cũng bốn tiếng thì gọi là thơ bốn chữ. Năm tiếng là thơ năm chữ. Dài ngắn tuỳ ý là thơ tự do.","bang":"4 tiếng mỗi dòng: **thơ bốn chữ**\n5 tiếng mỗi dòng: **thơ năm chữ**\ndài ngắn không đều: **thơ tự do**"},
+        {"xoa":true,"noi":"Bước hai, tìm vần. Hai tiếng nghe na ná nhau ở phần đuôi, thế là vần với nhau. Em nghe này: này, cày.","bang":"**Bước 2:** tìm vần\nta bảo trâu **này**\nngoài ruộng trâu **cày** với ta"},
+        {"xoa":true,"noi":"Lục bát hay vần kiểu ấy: tiếng thứ sáu dòng trên gọi tiếng thứ sáu dòng dưới. Em thử tìm vần ở bài đồng dao này.","bang":"Dung dăng dung dẻ\nDắt trẻ đi chơi\nĐến ngõ nhà trời\nLạy cậu lạy mợ","cho":7,"dang":"nghi"},
+        {"xoa":true,"noi":"Dẻ với trẻ, chơi với trời. Một tiếng ở cuối dòng này, gọi một tiếng ở dòng kia. Thế nên trẻ con hát mãi không quên.","bang":"Dung dăng dung **dẻ** / Dắt **trẻ** đi **chơi**\nĐến ngõ nhà **trời**","dang":"mung"},
+        {"xoa":true,"noi":"Bước ba, tìm nhịp, tức là chỗ mình nghỉ hơi. Em đọc to, vừa đọc vừa gõ tay xuống bàn.","bang":"**Bước 3:** tìm nhịp\nTrâu ơi / ta bảo / trâu này\nDung dăng / dung dẻ","cho":5},
+        {"xoa":true,"noi":"Giờ em làm nhé. Hai dòng này thuộc thể thơ nào?","bang":"Con về thăm ngoại\nVườn cau trổ hoa","chon":["Thơ bốn chữ","Thơ năm chữ","Thơ lục bát"],"dung":0,"khen":"Bốn tiếng một dòng, gõ nhịp nghe rộn cả lên!","khen_lai":"Đếm lại là ra ngay. Mỗi dòng bốn tiếng.","sua":[null,"Em đếm lại từng tiếng xem. Con, về, thăm, ngoại, được mấy tiếng?","Lục bát thì một dòng sáu, một dòng tám cơ. Em giơ ngón tay ra đếm từng tiếng nhé."]},
+        {"xoa":true,"noi":"Đếm tiếng, tìm vần, gõ nhịp. Nhịp ngắn nghe vui, nhanh. Nhịp dài nghe êm như ru. Đó là điều tai mình đọc được.","bang":"**Đếm tiếng → tìm vần → gõ nhịp**\nNhịp ngắn: vui, nhanh. Nhịp dài: êm, chậm","dang":"leo"}
+      ],
+      "ghi_nho": [
+        "Tìm thể thơ thì **đếm tiếng**: sáu rồi tám là **lục bát**, đều bốn là **bốn chữ**, đều năm là **năm chữ**, không đều là **tự do**.",
+        "**Vần** là hai tiếng có phần đuôi nghe giống nhau. **Nhịp** là chỗ nghỉ hơi.",
+        "Nhịp ngắn nghe vui, nhanh; nhịp dài nghe êm, chậm."
+      ],
+      "cau": [
+        {"id":"a1","dang":"ghep","muc":1,"de":"Nhìn số tiếng, gọi tên **thể thơ**.","cap":[["Dòng 6 tiếng, dòng 8 tiếng","lục bát"],["Dòng nào cũng 4 tiếng","bốn chữ"],["Dòng nào cũng 5 tiếng","năm chữ"],["Dòng dài, dòng ngắn","tự do"]],"goi_y":["“Lục” là sáu, “bát” là tám."],"giai":["Sáu rồi tám là lục bát, đều nhau thì gọi theo số chữ.","Không đều là thơ tự do."],
+          "khac": [
+            {"de":"Mỗi câu thơ có **mấy tiếng**?","cap":[["Mưa rơi rơi","ba tiếng"],["Dắt trẻ đi chơi","bốn tiếng"],["Hoa cỏ mờ hơi sương","năm tiếng"],["Trâu ơi ta bảo trâu này","sáu tiếng"]],"goi_y":["Giơ ngón tay, đếm từng tiếng một."],"giai":["Mỗi chữ viết rời là một tiếng.","Đếm lần lượt: ba, bốn, năm, sáu."]}
+          ] },
+        {"id":"a2","dang":"chon","muc":2,"de":"“Cày đồng đang buổi ban trưa\nMồ hôi thánh thót như mưa ruộng cày” (Ca dao)\nHai tiếng nào **vần** với nhau?","dung":"trưa và mưa","nhieu":[{"c":"đồng và cày","vi":"Hai tiếng này có đuôi khác hẳn nhau: “ông” và “ay”."},{"c":"buổi và ruộng","vi":"Hai tiếng này có đuôi khác nhau: “uôi” và “uông”."}],"goi_y":["Lục bát: tiếng thứ sáu dòng trên gọi tiếng thứ sáu dòng dưới."],"giai":["Tiếng thứ sáu dòng trên: trưa. Tiếng thứ sáu dòng dưới: mưa.","Cùng đuôi “ưa”, nên vần với nhau."],
+          "khac": [
+            {"de":"“Anh em như chân với tay\nRách lành đùm bọc, dở hay đỡ đần” (Ca dao)\nHai tiếng nào **vần** với nhau?","dung":"tay và hay","nhieu":[{"c":"em và đùm","vi":"Đuôi “em” và đuôi “um” khác nhau."},{"c":"bọc và đần","vi":"Đuôi “oc” và đuôi “ân” khác hẳn nhau."}],"goi_y":["Tiếng thứ sáu dòng trên gọi tiếng thứ sáu dòng dưới."],"giai":["Tiếng thứ sáu dòng trên: tay. Tiếng thứ sáu dòng dưới: hay.","Cùng đuôi “ay”, nên vần với nhau."]}
+          ] },
+        {"id":"a3","dang":"chon","muc":1,"de":"Bài thơ này thuộc **thể thơ** nào?","dung":"Thơ năm chữ","nhieu":[{"c":"Thơ bốn chữ","vi":"Đếm lại dòng 1 nhé: Hôm, nay, đi, chùa, Hương."},{"c":"Thơ lục bát","vi":"Lục bát thì dòng sáu, dòng tám xen nhau."}],"goi_y":["Đếm số tiếng ở dòng 1, dòng 2."],"giai":["Hôm nay đi chùa Hương: năm tiếng.","Dòng nào cũng năm tiếng, nên là thơ năm chữ."],"doc":[1,2],
+          "khac": [
+            {"de":"Đoạn thơ có **mấy khổ**, mỗi khổ mấy dòng?","dung":"Ba khổ, mỗi khổ bốn dòng","nhieu":[{"c":"Bốn khổ, mỗi khổ ba dòng","vi":"Em đếm ngược rồi. Giữa hai khổ có một khoảng trống."},{"c":"Một khổ, mười hai dòng","vi":"Có khoảng trống ở sau dòng 4 và sau dòng 8 mà."}],"goi_y":["Khổ là một nhóm dòng, các khổ cách nhau bằng khoảng trống."],"giai":["Trống sau dòng 4, trống sau dòng 8.","Vậy có ba khổ, mỗi khổ bốn dòng."],"doc":[]}
+          ] },
+        {"id":"a4","dang":"ghep","muc":2,"de":"Tìm tiếng **vần** với nhau trong bài.","cap":[["Hương","sương"],["cao","đào"],["trông","cong"]],"goi_y":["Nhìn tiếng cuối dòng trong từng khổ."],"giai":["Hương với sương, cao với đào, trông với cong.","Tiếng cuối dòng này gọi tiếng cuối dòng kia."],"doc":[1,2,5,6,9,10],
+          "khac": [
+            {"de":"Mỗi tiếng này vần với tiếng nào?","cap":[["gương","sương"],["thao","đào"],["chồng","trông"]],"goi_y":["Nhìn tiếng cuối dòng trong từng khổ."],"giai":["Gương với sương, thao với đào, chồng với trông.","Tiếng cuối dòng này gọi tiếng cuối dòng kia."],"doc":[2,4,6,8,9,12]}
+          ] },
+        {"id":"a5","dang":"chon","muc":2,"de":"Dòng **“Khăn nhỏ, đuôi gà cao”** nên ngắt nhịp thế nào?","dung":"Khăn nhỏ / đuôi gà cao","nhieu":[{"c":"Khăn / nhỏ đuôi / gà cao","vi":"Ngắt thế thì “đuôi gà” bị chặt làm đôi, nghe chẳng ra nghĩa."},{"c":"Khăn nhỏ đuôi / gà cao","vi":"Thành ra con gà cao mất rồi. Đuôi gà là cách vấn tóc."}],"goi_y":["Dấu phẩy là chỗ nghỉ hơi."],"giai":["Có dấu phẩy sau “nhỏ”: nghỉ ở đó.","Nhịp là hai tiếng, rồi ba tiếng."],"doc":[5],
+          "khac": [
+            {"de":"Dòng **“Quần lĩnh, áo the mới”** nên ngắt nhịp thế nào?","dung":"Quần lĩnh / áo the mới","nhieu":[{"c":"Quần / lĩnh áo / the mới","vi":"Ngắt thế thì “áo the” bị chặt làm đôi."},{"c":"Quần lĩnh áo / the mới","vi":"“Áo the” là một thứ áo, không tách ra được."}],"goi_y":["Dấu phẩy là chỗ nghỉ hơi."],"giai":["Có dấu phẩy sau “lĩnh”: nghỉ ở đó.","Nhịp là hai tiếng, rồi ba tiếng."],"doc":[7]}
+          ] },
+        {"id":"a8","dang":"tim-loi","muc":2,"khong_kiem":true,"de":"Minh gạch nhịp bốn dòng thơ. Dòng nào **ngắt sai**, làm vỡ nghĩa?","dong":["Hoa cỏ / mờ hơi sương","Tay cầm / nón quai thao","Em vấn đầu soi / gương","Con tôi / xinh xinh quá"],"sai":2,"sua":"Em vấn đầu / **soi gương**","vi":["Ngắt được: hoa cỏ thế nào? mờ hơi sương.","Ngắt được: tay cầm cái gì? nón quai thao.",null,"Ngắt được: con tôi thế nào? xinh xinh quá."],"goi_y":["Đọc to từng dòng. Chỗ nào chữ đi đôi bị cắt rời?"],"giai":["“Soi gương” là một việc, không cắt đôi được.","Ngắt sau “đầu” thì thành hai việc: vấn đầu, soi gương."],"doc":[2,4,8,11],
+          "khac": [
+            {"khong_kiem":true,"de":"Hà gạch nhịp bốn dòng thơ. Dòng nào **ngắt sai**, làm vỡ nghĩa?","dong":["Cùng thầy me / em dậy","Em đeo / dải yếm đào","Chân đi / đôi dép cong","Bao giờ cô lấy / chồng"],"sai":3,"sua":"Bao giờ / **cô lấy chồng**","vi":["Ngắt được: cùng ai? cùng thầy me.","Ngắt được: em đeo cái gì? dải yếm đào.","Ngắt được: chân đi cái gì? đôi dép cong.",null],"goi_y":["Đọc to từng dòng. Chỗ nào chữ đi đôi bị cắt rời?"],"giai":["“Lấy chồng” là một việc, không cắt đôi được.","Ngắt sau “Bao giờ” thì nghe ra câu hỏi ngay."],"doc":[3,6,10,12]}
+          ] },
+        {"id":"a6","dang":"chon","muc":3,"de":"Dòng thơ ngắn, nhịp nhanh làm cho đoạn thơ nghe **thế nào**?","dung":"Tung tăng như cô bé sắp đi hội","nhieu":[{"c":"Nặng nề như người gánh nước","vi":"Nhịp ngắn thì nhẹ và nhanh. Cô bé đang háo hức cơ mà."},{"c":"Chậm rãi như người đang ru ngủ","vi":"Ru thì nhịp dài, đều đều. Đây là nhịp hai, ba nhanh gọn."}],"goi_y":["Đọc to lên, vừa đọc vừa gõ tay.","Cô bé trong bài đang chuẩn bị đi đâu?"],"giai":["Mỗi dòng chỉ năm tiếng, đọc nhanh và nhẹ.","Hợp với lòng cô bé đang háo hức được đi chùa."],"doc":[1,5,6,7,8],
+          "khac": [
+            {"de":"Khổ 2 kể liền **khăn, yếm, quần, áo, nón**. Kể nhanh như thế cho thấy điều gì?","dung":"Cô bé háo hức khoe từng món đồ đẹp","nhieu":[{"c":"Cô bé chán, kể cho xong","vi":"Chán thì chẳng ai nhớ kĩ từng món, từng màu như thế."},{"c":"Cô bé có quá ít quần áo","vi":"Cô kể một loạt món, món nào cũng đẹp."}],"goi_y":["Khi khoe đồ mới với bạn, em kể nhanh hay chậm?"],"giai":["Nhịp ngắn, món nọ nối món kia, như đang quay một vòng trước gương.","Đó là giọng háo hức."],"doc":[5,6,7,8]}
+          ] },
+        {"id":"a7","dang":"chon","muc":3,"de":"Bạn Hà viết thêm một dòng cho hợp cả **thể thơ** lẫn **vần “ương”** của khổ 1. Dòng nào đúng?","dung":"Gió đưa thoảng mùi hương","nhieu":[{"c":"Gió thoảng đưa hương","vi":"Vần thì hợp, nhưng mới có bốn tiếng thôi."},{"c":"Gió đưa thoảng mùi hoa","vi":"Đủ năm tiếng, nhưng “hoa” không vần với “sương”."}],"goi_y":["Kiểm hai việc: đủ năm tiếng chưa, tiếng cuối có đuôi “ương” không?"],"giai":["Gió đưa thoảng mùi hương: đủ năm tiếng.","Tiếng cuối “hương” vần với “sương”, “gương”."],"doc":[1,2,4],
+          "khac": [
+            {"de":"Bạn Nam viết thêm một dòng cho hợp cả **thể thơ** lẫn **vần “ao”** của khổ 2. Dòng nào đúng?","dung":"Lòng em vui biết bao","nhieu":[{"c":"Vui biết bao","vi":"Vần thì hợp, nhưng mới có ba tiếng thôi."},{"c":"Lòng em vui lắm rồi","vi":"Đủ năm tiếng, nhưng “rồi” không vần với “đào”."}],"goi_y":["Kiểm hai việc: đủ năm tiếng chưa, tiếng cuối có đuôi “ao” không?"],"giai":["Lòng em vui biết bao: đủ năm tiếng.","Tiếng cuối “bao” vần với “cao”, “đào”, “thao”."],"doc":[5,6,8]}
+          ] }
+      ]
+    },
+    {
+      "id": "b",
+      "ten": "Ai nói với ai, lòng ra sao",
+      "bai": { "ten": "Gửi bà", "nguon": "Thơ viết riêng cho app", "tho": true, "doan": [
+        "Bà ơi, ở thành phố",
+        "Đêm sáng tựa ban ngày",
+        "Mà cháu nằm vẫn nhớ",
+        "Đom đóm vườn nhà bay.",
+        "",
+        "Sáng nay trời trở gió",
+        "Mẹ lấy áo len ra",
+        "Cháu ấp tay vào áo",
+        "Ngỡ ấp vào tay bà.",
+        "",
+        "Áo này bà đan vội",
+        "Từ mùa đông năm nào",
+        "Giờ tay áo đã ngắn",
+        "Lưng bà còng thêm bao?",
+        "",
+        "Tết này cháu về nhé",
+        "Bà đừng ngồi ngóng xa",
+        "Cháu sẽ đi thật khẽ",
+        "Ôm chầm lấy lưng bà."
+      ], "chu": [["ấp","áp sát vào cho ấm"],["ngỡ","tưởng như là"],["ngóng","trông chờ"]] },
+      "giang": [
+        {"xoa":true,"noi":"Máy của mẹ báo có tin nhắn, chỉ vỏn vẹn một câu, từ số lạ. Thế mà mẹ đọc xong, mắt đỏ hoe.","bang":"“Trời rét rồi, nhớ mặc ấm nghe con.”","dang":"chao"},
+        {"noi":"Theo em, ai gửi tin nhắn này?","dang":"nghi","doan":true,"chon":["Bà ngoại","Một người bạn"],"dap":["Cô cũng đoán thế. Số thì lạ, mà lời thì quen lắm.","Bạn của mẹ thì đâu có gọi mẹ là con. Em nhìn chữ cuối cùng nhé."]},
+        {"xoa":true,"noi":"Chỉ một chữ con, em đoán được người nói, người nghe. Chữ rét, chữ ấm, em đoán được cả tấm lòng. Đọc thơ y hệt thế.","bang":"**Ai nói? Nói với ai?**\n**Lòng người ấy ra sao?**"},
+        {"xoa":true,"noi":"Người đang nói trong bài thơ, sách gọi là nhân vật trữ tình. Người ấy chưa chắc là nhà thơ đâu nhé.","bang":"**Nhân vật trữ tình:** người đang nói lòng mình trong bài thơ"},
+        {"xoa":true,"noi":"Bài Chùa Hương em vừa đọc, xưng em, là một cô bé mười lăm tuổi. Còn người viết là ông Nguyễn Nhược Pháp.","bang":"Người nói: **cô bé** đi chùa\nNgười viết: **nhà thơ** Nguyễn Nhược Pháp"},
+        {"xoa":true,"noi":"Giờ em nghe hai câu ca dao. Ai đang nói? Người ấy đứng ở đâu, nhìn về đâu?","bang":"Chiều chiều ra đứng ngõ sau\nTrông về quê mẹ ruột đau chín chiều.\n(Ca dao)","cho":7,"dang":"nghi"},
+        {"xoa":true,"noi":"Một người con gái lấy chồng xa. Chị không kêu nhớ. Chị chỉ ra ngõ sau, đứng lặng, trông về quê.","bang":"**Ai nói:** người con gái lấy chồng xa\n**Nói về:** mẹ, quê mẹ"},
+        {"xoa":true,"noi":"Muốn biết lòng chị, em nhặt ba thứ. Chữ chỉ cảm xúc, hình ảnh, và chữ lặp đi lặp lại.","bang":"**Chữ cảm xúc:** ruột đau chín chiều\n**Hình ảnh:** đứng ngõ sau, trông về\n**Chữ lặp:** chiều chiều, tức là chiều nào cũng vậy"},
+        {"xoa":true,"noi":"Ghép lại thành lời. Đừng chỉ viết là buồn. Buồn vì ai, buồn tới mức nào, câu thơ nào cho em biết?","bang":"~~Bài ca dao rất buồn.~~\n**Ý:** Người con gái nhớ mẹ da diết.\n**Chọn:** “Trông về quê mẹ ruột đau chín chiều”.","dang":"mung"},
+        {"xoa":true,"noi":"Em thử nhé. Trong hai câu này, ai nói với ai?","bang":"“Con đi đánh giặc mười năm\nChưa bằng khó nhọc đời bầm sáu mươi.”\n(Tố Hữu, Bầm ơi)","chon":["Mẹ nói với con","Hai người lính nói với nhau","Con đi xa nói với mẹ"],"dung":2,"khen":"Nghe ra tiếng người con rồi đấy! Bầm là mẹ, ở vùng trung du.","khen_lai":"Giờ thì đúng. Người xưng con, đi đánh giặc xa, nói với mẹ.","sua":["Người nói tự xưng là con cơ mà. Bầm là tiếng gọi mẹ ở vùng trung du. Em chọn lại nhé.","Có chữ con, có chữ bầm. Bầm là tiếng gọi mẹ ở vùng trung du đấy. Em chọn lại nhé.",null]},
+        {"xoa":true,"noi":"Lòng người trong thơ hay đổi, như trời có lúc nắng lúc mưa. Đọc hết bài, em xem cuối bài có khác đầu bài không.","bang":"Đầu bài: lòng thế nào?\nCuối bài: có **đổi** không?"},
+        {"xoa":true,"noi":"Ai nói, với ai, lòng ra sao, nhờ chữ nào mà biết. Bốn câu ấy trả lời xong là em hiểu bài thơ rồi, thật đấy.","bang":"Ai nói? → Với ai? → Lòng ra sao? → **Nhờ chữ nào**?","dang":"leo"}
+      ],
+      "ghi_nho": [
+        "Đọc thơ, hỏi: **Ai nói? Với ai? Lòng ra sao? Nhờ chữ nào mà biết?**",
+        "Người nói trong bài thơ (**nhân vật trữ tình**) chưa chắc là nhà thơ.",
+        "Tìm lòng người nói ở **chữ cảm xúc, hình ảnh, chữ lặp lại**."
+      ],
+      "cau": [
+        {"id":"b1","dang":"chon","muc":1,"de":"“Mẹ ơi, trăng rằm sáng quá\nCon để phần mẹ nửa vầng.”\n**Ai** đang nói với **ai**?","dung":"Con nói với mẹ","nhieu":[{"c":"Mẹ nói với con","vi":"Người nói gọi “Mẹ ơi” và xưng “con” cơ mà."},{"c":"Trăng nói với mẹ","vi":"Trăng chỉ được nhắc tới thôi, không phải người nói."}],"goi_y":["Tìm tiếng gọi và tiếng xưng."],"giai":["Gọi “Mẹ ơi”, xưng “con”.","Vậy là con nói với mẹ."],
+          "khac": [
+            {"de":"“Em ngủ ngoan, chị quạt\nTrưa hè gió đi đâu.”\n**Ai** đang nói với **ai**?","dung":"Chị nói với em","nhieu":[{"c":"Em nói với chị","vi":"Người nói đang dỗ em ngủ và xưng là “chị”."},{"c":"Gió nói với em","vi":"Gió chỉ được nhắc tới, đang bị hỏi “đi đâu”."}],"goi_y":["Tìm tiếng gọi và tiếng xưng."],"giai":["Gọi “em”, xưng “chị”, tay đang quạt.","Vậy là chị nói với em."]}
+          ] },
+        {"id":"b2","dang":"ghep","muc":2,"de":"Mỗi câu cho thấy **lòng người nói** thế nào?","cap":[["Em ra cổng đứng ngóng anh về","mong chờ"],["Cả nhà ôm nhau cười chảy nước mắt","sung sướng"],["Con lỡ lời, đêm nằm không ngủ","ân hận"],["Căn nhà cũ giờ khoá im lìm","trống vắng"]],"goi_y":["Đặt mình vào chỗ người nói. Lúc ấy em thấy thế nào?"],"giai":["Ngóng là mong, cười chảy nước mắt là sướng.","Lỡ lời mà mất ngủ là ân hận, nhà khoá im là trống vắng."],
+          "khac": [
+            {"cap":[["Tay con run, tim đập thình thịch","hồi hộp"],["Bạn đi rồi, sân trường rộng quá","hụt hẫng"],["Bố gầy đi, con chẳng dám nhìn lâu","xót xa"],["Lá cờ bay, ngực em căng gió","tự hào"]],"goi_y":["Đặt mình vào chỗ người nói. Lúc ấy em thấy thế nào?"],"giai":["Tim đập thình thịch là hồi hộp, sân bỗng rộng là hụt hẫng.","Nhìn bố gầy là xót xa, nhìn cờ bay là tự hào."]}
+          ] },
+        {"id":"b3","dang":"chon","muc":1,"de":"Bài thơ là lời của **ai** nói với **ai**?","dung":"Cháu nói với bà","nhieu":[{"c":"Bà nói với cháu","vi":"Người nói gọi “Bà ơi” và xưng “cháu”."},{"c":"Mẹ nói với bà","vi":"Mẹ chỉ được nhắc tới ở dòng 6: “Mẹ lấy áo len ra”."}],"goi_y":["Tìm tiếng gọi ở dòng 1, tiếng xưng ở dòng 3."],"giai":["Dòng 1 gọi “Bà ơi”, dòng 3 xưng “cháu”.","Đây là lời cháu nói với bà."],"doc":[1,3],
+          "khac": [
+            {"de":"Người cháu đang **ở đâu**?","dung":"Ở thành phố, xa bà","nhieu":[{"c":"Ở quê, trong vườn nhà bà","vi":"Vườn nhà bà là chỗ cháu nhớ tới thôi."},{"c":"Đang ngồi trên tàu về quê","vi":"Cháu hẹn Tết mới về, bây giờ chưa đi."}],"goi_y":["Đọc dòng 1."],"giai":["Dòng 1: “Bà ơi, ở thành phố”.","Dòng 13: “Tết này cháu về nhé”, tức là bây giờ đang ở xa."],"doc":[1,13]}
+          ] },
+        {"id":"b4","dang":"chon","muc":2,"de":"Đêm thành phố “sáng tựa ban ngày”, mà cháu lại nhớ **đom đóm**. Vì sao?","dung":"Vì đom đóm là hình ảnh của quê bà","nhieu":[{"c":"Vì đom đóm sáng hơn đèn phố","vi":"Đom đóm chỉ lập loè thôi. Cháu nhớ không phải vì sáng."},{"c":"Vì cháu bị mất điện","vi":"Dòng 2 nói đêm sáng như ban ngày mà."}],"goi_y":["Đom đóm ở đâu? Đọc dòng 4."],"giai":["Dòng 4: “Đom đóm vườn nhà bay”.","Nhớ đốm sáng nhỏ ấy là nhớ nhà bà."],"doc":[2,3,4],
+          "khac": [
+            {"de":"Vì sao ấp tay vào áo mà cháu **“ngỡ ấp vào tay bà”**?","dung":"Vì áo do chính tay bà đan","nhieu":[{"c":"Vì bà đang mặc cái áo ấy","vi":"Áo của cháu, mẹ vừa lấy ra cho cháu mà."},{"c":"Vì áo có thêu hình bàn tay","vi":"Bài thơ không nhắc hình thêu nào."}],"goi_y":["Đọc sang dòng 9."],"giai":["Dòng 9: “Áo này bà đan vội”.","Hơi ấm của áo làm cháu nhớ hơi ấm tay bà."],"doc":[7,8,9]}
+          ] },
+        {"id":"b5","dang":"chon","muc":2,"de":"Câu nào cho thấy cháu **thương bà già yếu**?","dung":"“Lưng bà còng thêm bao?”","nhieu":[{"c":"“Đêm sáng tựa ban ngày”","vi":"Câu này tả đèn thành phố."},{"c":"“Mẹ lấy áo len ra”","vi":"Câu này kể việc của mẹ."}],"goi_y":["Người già thì dáng đi thay đổi thế nào?"],"giai":["Áo ngắn đi vì cháu lớn lên, còn lưng bà thì còng thêm.","Câu hỏi ấy đầy lo lắng."],"doc":[12],
+          "khac": [
+            {"de":"Câu nào cho thấy cháu biết bà **vẫn mong mình**?","dung":"“Bà đừng ngồi ngóng xa”","nhieu":[{"c":"“Sáng nay trời trở gió”","vi":"Câu này tả thời tiết."},{"c":"“Từ mùa đông năm nào”","vi":"Câu này nói cái áo đan từ bao giờ."}],"goi_y":["Tìm chữ có nghĩa là trông chờ."],"giai":["“Ngóng” là trông chờ.","Cháu biết bà hay ngồi đợi nên mới dặn như thế."],"doc":[14]}
+          ] },
+        {"id":"b8","dang":"tim-loi","muc":2,"khong_kiem":true,"de":"Lan ghép mỗi ý với một dòng thơ làm chứng. Dòng nào **chưa khớp**?","dong":["Nhớ vườn quê: “Đom đóm vườn nhà bay”","Nhớ tay bà: “Ngỡ ấp vào tay bà”","Lo bà già yếu: “Sáng nay trời trở gió”","Mong được gặp: “Tết này cháu về nhé”"],"sai":2,"sua":"Lo bà già yếu: **“Lưng bà còng thêm bao?”**","vi":["Khớp: đom đóm ở vườn nhà bà.","Khớp: chạm áo mà tưởng tay bà.",null,"Khớp: cháu hẹn ngày về."],"goi_y":["Với mỗi dòng, hỏi: câu thơ có cho thấy điều ấy không?"],"giai":["“Sáng nay trời trở gió” chỉ nói thời tiết.","Lo cho bà thì phải là câu về cái lưng còng."],"doc":[4,5,8,12,13],
+          "khac": [
+            {"khong_kiem":true,"de":"Nam ghép mỗi ý với một dòng thơ làm chứng. Dòng nào **chưa khớp**?","dong":["Bà thương cháu: “Áo này bà đan vội”","Cháu ở xa: “Bà ơi, ở thành phố”","Bà hay chờ cháu: “Bà đừng ngồi ngóng xa”","Cháu nhớ bà: “Đêm sáng tựa ban ngày”"],"sai":3,"sua":"Cháu nhớ bà: **“Mà cháu nằm vẫn nhớ”**","vi":["Khớp: bà tự tay đan áo cho cháu.","Khớp: cháu ở thành phố, bà ở quê.","Khớp: “ngóng” là trông chờ.",null],"goi_y":["Với mỗi dòng, hỏi: câu thơ có cho thấy điều ấy không?"],"giai":["“Đêm sáng tựa ban ngày” chỉ tả đèn phố.","Dòng 3 mới có chữ “nhớ”."],"doc":[1,2,3,9,14]}
+          ] },
+        {"id":"b6","dang":"chon","muc":3,"de":"**“Giờ tay áo đã ngắn”** kín đáo nói điều gì?","dung":"Đã lâu lắm cháu chưa về với bà","nhieu":[{"c":"Bà đan áo quá nhỏ","vi":"Lúc đan thì vừa. Áo ngắn là vì cháu đã lớn lên."},{"c":"Áo giặt nhiều nên bị co lại","vi":"Bài thơ không nói áo bị co. Em nhìn dòng 10 xem."}],"goi_y":["Áo không đổi, vậy cái gì đổi?","Dòng 10 viết áo đan từ bao giờ?"],"giai":["Áo đan “từ mùa đông năm nào”, nay cháu lớn nên áo ngắn.","Bao nhiêu mùa đã qua, bà cháu xa nhau lâu rồi."],"doc":[10,11],
+          "khac": [
+            {"de":"Cả bài nhắc tới chữ **“bà”** rất nhiều lần. Lặp như thế để làm gì?","dung":"Cho thấy cháu lúc nào cũng nghĩ tới bà","nhieu":[{"c":"Cho đủ số tiếng trong dòng","vi":"Đủ tiếng thì dùng chữ khác cũng được. Nhà thơ chọn lặp là có ý."},{"c":"Cho người đọc khỏi quên tên bà","vi":"Bài không hề nói tên bà là gì."}],"goi_y":["Khi nhớ một ai, mình có hay nhắc tới người ấy không?"],"giai":["Khổ nào cũng quay về với bà: vườn nhà, tay bà, lưng bà.","Lặp lại vì trong lòng cháu lúc nào cũng có bà."],"doc":[]}
+          ] },
+        {"id":"b7","dang":"chon","muc":3,"de":"So với đầu bài, **cuối bài** lòng người cháu đổi thế nào?","dung":"Từ nhớ nhung sang háo hức sắp gặp","nhieu":[{"c":"Từ vui vẻ sang giận dỗi","vi":"Cháu hẹn ôm bà thật chặt, đâu có giận."},{"c":"Từ buồn bã sang quên hẳn","vi":"Cuối bài cháu còn hẹn Tết về, sao gọi là quên."}],"goi_y":["Khổ 1 có chữ “nhớ”. Khổ cuối cháu hẹn điều gì?"],"giai":["Khổ 1: nằm nhớ vườn nhà. Khổ cuối: hẹn Tết về ôm bà.","Nỗi nhớ đã thành niềm mong gặp."],"doc":[3,13,16],
+          "khac": [
+            {"de":"Vì sao cháu định **“đi thật khẽ”** rồi mới ôm bà?","dung":"Muốn làm bà bất ngờ, vui sướng","nhieu":[{"c":"Sợ bà mắng vì về muộn","vi":"Cháu dặn bà đừng ngóng, chứ không sợ mắng."},{"c":"Vì cháu còn đang buồn ngủ","vi":"Bài thơ không nói cháu buồn ngủ."}],"goi_y":["Đọc liền dòng 15 và 16. Đi khẽ để rồi làm gì?"],"giai":["Đi khẽ, rồi “ôm chầm” lấy bà: một trò vui của đứa cháu yêu bà.","Tưởng tượng thôi đã thấy ấm."],"doc":[15,16]}
+          ] }
+      ],
+      "viet": {
+       "ghep": "Em ghép các mảnh thành câu **Thấy**. Có **một** mảnh thừa đấy.",
+       "hoi": [
+        "Em thấy rõ nhất tình cảm nào?",
+        "Câu thơ em chọn cho em thấy điều gì?",
+        "Em thấy điều khác"
+       ],
+       "khung": [
+        {
+         "ten": "Tên",
+         "viec": "Bài gì? Là lời của ai nói với ai?",
+         "dau": "Bài …"
+        },
+        {
+         "ten": "Ý",
+         "viec": "Lòng người ấy ra sao? Buồn, vui, nhớ thì nói rõ vì ai."
+        },
+        {
+         "ten": "Chọn",
+         "viec": "Câu thơ nào cho em biết điều ấy? Chép đúng, đặt trong ngoặc kép.",
+         "dau": "Em chọn câu …"
+        },
+        {
+         "ten": "Thấy",
+         "viec": "Câu thơ ấy làm em hiểu thêm điều gì về người nói?"
+        }
+       ],
+       "goi_y": [
+        "Câu Tên thì tìm tiếng gọi, tiếng xưng trong bài.",
+        "Câu Ý đừng dừng ở chữ buồn. Buồn vì ai, vì chuyện gì?",
+        "Bí câu Thấy thì hỏi: người ấy đang làm gì, đang nghĩ tới ai?"
+       ],
+       "soat": [
+        "Nói rõ ai nói với ai.",
+        "Tình cảm có nói rõ dành cho ai.",
+        "Có một câu thơ chép đúng, trong ngoặc kép.",
+        "Không có câu nào chỉ khen “rất hay, rất xúc động”.",
+        "Đầu câu viết hoa, cuối câu có dấu chấm."
+       ],
+       "uu_tien": [
+        1,
+        2,
+        0
+       ],
+       "muc": [
+        {
+         "ten": "Ai nói với ai",
+         "dat": "nói đúng người đang nói trong bài và người được nói tới.",
+         "chua": "bỏ qua, hoặc nói nhầm người nói.",
+         "khen": "Con nhận ra đúng ai đang nói với ai.",
+         "sua": "Con tìm lại tiếng gọi, tiếng xưng trong bài rồi viết rõ ai nói với ai nhé.",
+         "sua_ngan": "viết rõ bài thơ là lời của ai nói với ai"
+        },
+        {
+         "ten": "Tình cảm nói rõ",
+         "dat": "nêu tình cảm cụ thể: nhớ ai, thương ai, vì sao.",
+         "chua": "chỉ viết “bài thơ rất buồn, rất hay”.",
+         "khen": "Con đọc được lòng người trong bài thơ rất tinh.",
+         "sua": "Con nói rõ thêm: nhớ ai, thương ai, vì chuyện gì nhé.",
+         "sua_ngan": "nói rõ nhớ ai, thương ai, vì sao"
+        },
+        {
+         "ten": "Có câu thơ làm chứng",
+         "dat": "chép đúng một câu thơ trong ngoặc kép, hợp với tình cảm vừa nêu.",
+         "chua": "không có câu thơ nào, hoặc câu thơ không liên quan.",
+         "khen": "Con chọn câu thơ rất trúng.",
+         "sua": "Con chép thêm một câu thơ cho thấy điều con vừa nói nhé.",
+         "sua_ngan": "chép một câu thơ làm bằng chứng"
+        }
+       ],
+       "de": [
+        {
+         "hoi": "Bài thơ “Gửi bà” là lời của ai nói với ai? Lòng người ấy ra sao?",
+         "doc": true,
+         "phe": [
+          {
+           "ten": "Nhớ bà",
+           "mau": [
+            "Bài “Gửi bà” là lời của người cháu ở thành phố nói với bà ở quê.",
+            "Cháu nhớ bà, nhớ cả hơi ấm bàn tay bà.",
+            "Em chọn câu “Ngỡ ấp vào tay bà”.",
+            "Cháu chạm vào áo mà tưởng như đang được nắm tay bà."
+           ],
+           "li": [
+            { "c": "Áo như tay bà", "manh": [ "chạm vào áo len,", "cháu tưởng như", "đang nắm tay bà" ], "thua": [ { "c": "thật là cảm động", "vi": "Đây là khen suông. Em tìm mảnh nói rõ cháu tưởng điều gì." } ]
+            },
+            { "c": "Nhớ cả đom đóm quê", "manh": [ "nằm giữa phố sáng đèn,", "cháu vẫn nhớ", "đốm sáng nhỏ ở vườn bà" ], "thua": [ { "c": "vô cùng ý nghĩa", "vi": "Đây là khen suông. Em tìm mảnh nói rõ cháu nhớ gì." } ]
+            }
+           ]
+          },
+          {
+           "ten": "Thương bà già yếu",
+           "mau": [
+            "Bài “Gửi bà” là lời của người cháu đi xa nói với bà.",
+            "Cháu thương bà ngày một già mà mình thì ở xa.",
+            "Em chọn câu “Lưng bà còng thêm bao?”.",
+            "Cháu lớn lên từng ngày, lại lo bà yếu đi từng ngày."
+           ],
+           "li": [
+            { "c": "Lo lưng bà còng", "manh": [ "thấy tay áo ngắn đi,", "cháu lại lo", "lưng bà còng thêm" ], "thua": [ { "c": "rất là hay", "vi": "Đây là khen suông. Em tìm mảnh nói rõ cháu lo điều gì." } ]
+            },
+            { "c": "Sợ bà ngồi đợi", "manh": [ "cháu biết", "bà hay ngồi ngóng,", "nên hẹn Tết sẽ về" ], "thua": [ { "c": "thật là sâu sắc", "vi": "Đây là khen suông. Em tìm mảnh nói rõ cháu biết điều gì." } ]
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "hoi": "Bài ca dao này là lời của ai? Lòng người ấy ra sao?",
+         "doc": "Chiều chiều ra đứng ngõ sau\nTrông về quê mẹ ruột đau chín chiều.\n(Ca dao)",
+         "phe": [
+          {
+           "ten": "Nhớ mẹ, nhớ quê",
+           "mau": [
+            "Bài ca dao là lời của người con gái lấy chồng xa.",
+            "Chị nhớ mẹ, nhớ quê mà chưa về được.",
+            "Em chọn câu “Trông về quê mẹ ruột đau chín chiều”.",
+            "Nỗi nhớ làm chị đau như cắt trong lòng."
+           ],
+           "li": [
+            { "c": "Nhớ tới đau lòng", "manh": [ "chị nhớ mẹ", "tới mức", "đau như cắt trong lòng" ], "thua": [ { "c": "rất là xúc động", "vi": "Đây là khen suông. Em tìm mảnh nói rõ chị nhớ tới mức nào." } ]
+            },
+            { "c": "Chiều nào cũng nhớ", "manh": [ "chiều nào", "chị cũng ra ngõ", "ngóng về quê" ], "thua": [ { "c": "vô cùng đặc sắc", "vi": "Đây là khen suông. Em tìm mảnh nói rõ chị làm gì." } ]
+            }
+           ]
+          },
+          {
+           "ten": "Cô đơn nơi nhà chồng",
+           "mau": [
+            "Bài ca dao là lời của người con gái sống xa nhà mẹ đẻ.",
+            "Chị cô đơn, có nỗi buồn mà không nói được với ai.",
+            "Em chọn câu “Chiều chiều ra đứng ngõ sau”.",
+            "Chị phải ra tận ngõ sau, chỗ vắng, mới dám đứng buồn một mình."
+           ],
+           "li": [
+            { "c": "Đứng buồn chỗ vắng", "manh": [ "chị ra tận ngõ sau", "mới dám", "đứng buồn một mình" ], "thua": [ { "c": "thật là đáng thương", "vi": "Đây là khen suông. Em tìm mảnh nói rõ chị làm gì." } ]
+            },
+            { "c": "Không ai để kể", "manh": [ "chị có nỗi buồn", "mà chẳng biết", "kể cùng ai" ], "thua": [ { "c": "hết sức cảm động", "vi": "Đây là khen suông. Em tìm mảnh nói rõ vì sao chị cô đơn." } ]
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "hoi": "Mở sách Ngữ văn 7, tập một, trang 43, đọc bài “Gặp lá cơm nếp” của Thanh Thảo. Bài thơ là lời của ai? Lòng người ấy ra sao?",
+         "phe": [
+          {
+           "ten": "Nhớ mẹ",
+           "mau": [
+            "Bài “Gặp lá cơm nếp” là lời của người con đi lính nói về mẹ.",
+            "Anh nhớ mẹ, nhớ nồi xôi mẹ nấu ở quê.",
+            "Em chọn câu “Mà thơm suốt đường con”.",
+            "Gặp mùi lá trong rừng mà anh tưởng như mẹ đang đứng bên bếp lửa."
+           ],
+           "li": [
+            { "c": "Mùi lá gọi mẹ về", "manh": [ "ngửi mùi lá,", "anh tưởng như mẹ", "đang nấu xôi bên bếp" ], "thua": [ { "c": "rất là cảm động", "vi": "Đây là khen suông. Em tìm mảnh nói rõ anh tưởng điều gì." } ]
+            },
+            { "c": "Thèm bát xôi quê", "manh": [ "xa nhà mấy năm,", "anh vẫn thèm", "bát xôi mùa gặt của mẹ" ], "thua": [ { "c": "vô cùng ý nghĩa", "vi": "Đây là khen suông. Em tìm mảnh nói rõ anh thèm gì." } ]
+            }
+           ]
+          },
+          {
+           "ten": "Thương cả mẹ và đất nước",
+           "mau": [
+            "Bài “Gặp lá cơm nếp” là lời của một người lính trên đường ra trận.",
+            "Lòng anh vừa thương mẹ già, vừa thương đất nước.",
+            "Em chọn câu “Chia đều nỗi nhớ thương”.",
+            "Anh yêu mẹ bao nhiêu thì yêu đất nước bấy nhiêu, nên anh vẫn bước tiếp."
+           ],
+           "li": [
+            { "c": "Hai tình yêu ngang nhau", "manh": [ "anh thương mẹ bao nhiêu", "thì thương đất nước", "bấy nhiêu" ], "thua": [ { "c": "rất là sâu sắc", "vi": "Đây là khen suông. Em tìm mảnh nói rõ anh thương ai." } ]
+            },
+            { "c": "Nhớ mẹ mà vẫn đi", "manh": [ "nhớ mẹ lắm,", "nhưng anh vẫn bước tiếp", "vì đất nước cần anh" ], "thua": [ { "c": "thật là cao đẹp", "vi": "Đây là khen suông. Em tìm mảnh nói rõ anh làm gì." } ]
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      }
+    }
+  ]
+}

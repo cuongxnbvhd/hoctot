@@ -12,7 +12,10 @@ const doiTen = (them) => { for (const x of ['muc-luc.json', dau.file]) { const f
 const cong = await congTrong(); let app = await moApp(sao, cong); const c = await mayTinh({ them: ['--autoplay-policy=no-user-gesture-required'] }), ip = await c.may('iPad', 1024, 768, app.url + '?offline');
 const goiLai = () => ip.js(`dispatchEvent(new Event('online'));document.dispatchEvent(new Event('visibilitychange'))`), ban = () => ip.js(`return (await caches.keys()).join(',')`);
 try {
-  const b1 = goi(); await ip.mo(); p.dung('lần đầu mở không tự tải lại trang', await ip.doi(`!!navigator.serviceWorker.controller`) && !(await ip.chu()).includes('Vừa cập nhật'));
+  // Máy mới cài, vướng một file chưa khớp quá lâu nên hỏng cả lượt tải đầu: cứ để app mở, nó phải tự tải tiếp
+  const b1 = goi(), ml = join(sao, 'noi-dung', mon.thu_muc, 'muc-luc.json'), dung = readFileSync(ml, 'utf8'); writeFileSync(ml, dung + ' '); await ip.mo();
+  p.dung('lượt tải đầu hỏng thật', await ip.doi(`!(await navigator.serviceWorker.getRegistration())&&(await caches.keys()).length===1`, 40000)); writeFileSync(ml, dung);
+  p.dung('lần đầu mở không tự tải lại trang', await ip.doi(`!!navigator.serviceWorker.controller`, 40000) && !(await ip.chu()).includes('Vừa cập nhật'));
   p.dung('tải xong thì báo Đã tải đủ bài', await ip.doi(`document.querySelector('.bao-nho')?.innerText.includes('Đã tải đủ bài')`, 40000));
   await ip.dien('#ten', 'Minh'); await ip.nut('Bắt đầu leo'); await ip.doi(`!!document.querySelector('.ban-do')`); await W(500); p.dung('đã lưu bản đầu', (await ban()) === 'hoc-tot-' + b1, await ban());
 
@@ -23,8 +26,8 @@ try {
   const bai = `#/hoc/y/${dau.id}/a`; await ip.js(`location.hash='${bai}'`); await W(900); await ip.js(`window.dau=1`); doiTen(' (mới 3)'); const b3 = goi(); await goiLai(); await ip.doi(`(await caches.keys()).length===2`, 15000); await W(2500);
   p.dung('đang nghe giảng: tải ngầm, không cắt ngang', await ip.js(`return window.dau===1&&location.hash==='${bai}'`) && (await ban()).includes(b3)); await ip.js(`location.hash='#/'`); p.dung('về bản đồ thì đổi sang bài mới', await ip.doi(`!window.dau&&document.body.innerText.includes('(mới 3)')`));
 
-  await W(500); await ip.js(`window.dau=1`); doiTen(' (mới 4)'); goi(); const f = join(sao, 'noi-dung', mon.thu_muc, 'muc-luc.json'), tot = readFileSync(f, 'utf8'); writeFileSync(f, tot + ' '); await goiLai(); await W(3000);
-  p.dung('file tải về chưa khớp: giữ nguyên bản cũ', await ip.js(`return window.dau===1&&document.body.innerText.includes('(mới 3)')`)); writeFileSync(f, tot); p.dung('hỏng thoáng qua thì tự thử lại, tải đủ thì đổi', await ip.doi(`document.body.innerText.includes('(mới 4)')`, 15000)); await W(500);
+  await W(500); await ip.js(`window.dau=1`); doiTen(' (mới 4)'); goi(); const tot = readFileSync(ml, 'utf8'); writeFileSync(ml, tot + ' '); await goiLai(); await W(3000);
+  p.dung('file tải về chưa khớp: giữ nguyên bản cũ', await ip.js(`return window.dau===1&&document.body.innerText.includes('(mới 3)')`)); writeFileSync(ml, tot); p.dung('hỏng thoáng qua thì tự thử lại, tải đủ thì đổi', await ip.doi(`document.body.innerText.includes('(mới 4)')`, 15000)); await W(500);
 
   await app.tat(); await ip.mo(); p.dung('tắt mạng vẫn mở được bản mới nhất', (await ip.chu()).includes('(mới 4)'));
   const thieu = await ip.js(`let t=0;for(const mon of await (await fetch('noi-dung/mon.json')).json()){ if(!mon.giong) continue; const d=(await (await fetch('noi-dung/am-thanh/'+mon.id+'.json')).json()).loi; for(const v of Object.values(d)){ const r=await fetch('noi-dung/am-thanh/'+v.f).catch(()=>null); if(!r||!r.ok||(await r.blob()).size<3000) t++; } } return t`); p.dung('tắt mạng vẫn đủ mọi file tiếng', thieu === 0, 'thiếu ' + thieu);

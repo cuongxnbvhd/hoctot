@@ -54,16 +54,19 @@ if (sessionStorage.getItem('vua-cap-nhat')) { sessionStorage.removeItem('vua-cap
 // Trên máy đang sửa bài (localhost) không lưu đệm, trừ khi mở kèm ?offline
 const batOffline = 'serviceWorker' in navigator && (!/^(localhost|127\.0\.0\.1)$/.test(location.hostname) || location.search.includes('offline'));
 if (batOffline) {
-  let coSan = !!navigator.serviceWorker.controller;
-  navigator.serviceWorker.register('sw.js').then((dk) => {
-    // Có bản mới thì tự đổi khi đang ở bản đồ. Đang nghe giảng hay làm bài thì đợi về bản đồ mới đổi.
-    const xem = () => { if (dk.waiting && navigator.serviceWorker.controller && ranh()) { sessionStorage.setItem('vua-cap-nhat', '1'); dk.waiting.postMessage('dung-ban-moi'); } };
+  let coSan = !!navigator.serviceWorker.controller, dk;
+  // Có bản mới thì tự đổi khi đang ở bản đồ. Đang nghe giảng hay làm bài thì đợi về bản đồ mới đổi.
+  const xem = () => { if (dk.waiting && navigator.serviceWorker.controller && ranh()) { sessionStorage.setItem('vua-cap-nhat', '1'); dk.waiting.postMessage('dung-ban-moi'); } };
+  // Trình duyệt cắt lượt tải nào quá chừng 5 phút, mạng rớt cũng hỏng cả lượt: 20 giây sau tự tải tiếp phần còn thiếu
+  const theo = () => { const m = dk.installing; if (m) m.onstatechange = () => { if (m.state === 'installed') xem(); if (m.state === 'redundant') setTimeout(hoi, 20000); }; };
+  const bat = () => navigator.serviceWorker.register('sw.js').then((r) => { dk = r; dk.onupdatefound = theo; theo(); });
+  // Máy mới cài mà lượt tải đầu hỏng thì trình duyệt bỏ hẳn, phải bật lại chứ không hỏi bản mới được
+  const hoi = () => { if (!document.hidden && navigator.onLine) (dk.installing || dk.waiting || dk.active ? dk.update() : bat()).then(xem, () => {}); };
+  bat().then(() => {
     xem();
     addEventListener('hashchange', () => setTimeout(xem, 300));
     // App trên iPad có thể mở suốt nhiều ngày, nên phải tự hỏi bản mới mỗi khi mở màn hình, có mạng lại, và mỗi 30 phút
-    const hoi = () => { if (!document.hidden && navigator.onLine) dk.update().then(xem, () => {}); };
     document.addEventListener('visibilitychange', hoi); addEventListener('online', hoi); setInterval(hoi, 1800000);
-    dk.addEventListener('updatefound', () => { const m = dk.installing; m.addEventListener('statechange', () => { if (m.state === 'installed') xem(); }); });
   }).catch((e) => console.warn('Chưa bật được chế độ không cần mạng:', e));
   // Lần đầu cài: tải xong hết bài và tiếng thì báo một lần, để biết lúc nào tắt mạng được
   navigator.serviceWorker.ready.then(() => { if (!localStorage.getItem('hoctot.du')) { localStorage.setItem('hoctot.du', '1'); baoNho('Đã tải đủ bài. Giờ tắt mạng vẫn học được.', 10); } });

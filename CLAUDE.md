@@ -149,6 +149,7 @@ Xong thì ghi cách viết vào SOAN-BAI.md mục 4 hoặc mục 6, chạy `kiem
 - **Bộ thử báo hỏng**: xem lỗi ở bài hay ở phép đo trước khi sửa, chạy riêng bộ đó một lần nữa để chắc. Mở quá hai lệnh `chay.mjs` cùng lúc thì phần giảng hay báo "không tới nhịp" oan, vì máy đo không kịp.
 - **Bộ thử báo đạt** chỉ nói bài chạy đúng, không nói bài hay. Phần đó phải tự đọc và cho anh xem.
 - **GitHub phát hành hỏng** ở bước cuối với câu "No artifacts named github-pages" hoặc "Deployment failed, try again later" là trục trặc phía GitHub, không phải lỗi bài. Chạy lại bằng `gh workflow run phat-hanh.yml`, đừng đẩy thêm commit.
+- **Trình duyệt chỉ cho mỗi lượt tải ngầm chừng 5 phút** (đo trên Chrome 27/12/2026), quá giờ thì cắt. Bài nhiều mà mạng chậm thì máy mới cài vướng ngay. App tự tải tiếp phần thiếu sau 20 giây (`theo`, `bat`, `hoi` trong `app/khoi-dong.js`), đừng bỏ đoạn ấy.
 - `soat-tieng` in vài dòng "mốc 1/2 câu" là bình thường: chữ sáng lên lệch lời một chút ở câu đó. Đáng lo là "vỡ tiếng", "dài khác sổ", "nhịp".
 - Trong ảnh chụp, nút tốc độ không có chữ là do bộ thử chạy nhanh, không phải lỗi.
 - Địa chỉ kiểu `#/hoc/y/pt1/a` không bị khoá chặng, để còn thử bài.

@@ -11,7 +11,7 @@ Cập nhật 27/12/2026. Thứ tự các mạch đã được chủ dự án đ�
 | 5 | Chu vi, diện tích và hình khối | **Xong**, đã đẩy lên 26/12/2026 |
 | 6 | Thống kê và xác suất | **Xong**, đã đẩy lên 26/12/2026 |
 | 7 | Lớp 9 từng bài, rồi luyện đề | Để sau, khi anh yêu cầu (26/12/2026) |
-| Văn | Trọng tâm lớp 6 đến 8, bốn núi (giọng Đoan Trang, xưng cô) | **Núi 1 xong**, đã đẩy lên 27/12/2026. **Núi 2 xong**, chờ anh cho đẩy lên. Làm tiếp núi 3 khi anh ra lệnh |
+| Văn | Trọng tâm lớp 6 đến 8, bốn núi (giọng Đoan Trang, xưng cô) | **Núi 1 xong**, đã đẩy lên 27/12/2026. **Núi 2 xong**, đã đẩy lên 27/12/2026. Làm tiếp núi 3 khi anh ra lệnh |
 | Văn 9, Tiếng Anh | Văn 9 đi chi tiết hơn | Để sau |
 
 ## Đã xong
@@ -138,7 +138,7 @@ Khảo sát sách Ngữ văn 6, 7, 8 Kết nối tri thức và đề kiểm tra
 | Núi | Leo xong thì em làm được gì | Lấy điểm ở đâu trong đề | Tình trạng |
 |---|---|---|---|
 | 1. Từ câu đến đoạn (`cau-doan`) | Viết câu không cụt, đoạn 8 câu có bằng chứng | Câu trả lời tự luận, và là nền của bài viết | **Xong**, đã đẩy lên 27/12/2026 |
-| 2. Tiếng Việt (`tieng-viet`) | Hiểu nghĩa từ, gọi tên biện pháp tu từ và nói được tác dụng | 2 đến 3 câu trong phần đọc hiểu | **Xong** 27/12/2026, chờ anh cho đẩy lên |
+| 2. Tiếng Việt (`tieng-viet`) | Hiểu nghĩa từ, gọi tên biện pháp tu từ và nói được tác dụng | 2 đến 3 câu trong phần đọc hiểu | **Xong**, đã đẩy lên 27/12/2026 |
 | 3. Đọc hiểu (`doc-hieu`) | Đọc một bài lạ, trả lời được trắc nghiệm và tự luận ngắn | Phần đọc hiểu, 5 đến 6 điểm | Chưa làm, **làm tiếp theo** |
 | 4. Viết bài (`viet-bai`) | Viết trọn bài văn có mở, thân, kết | Phần viết, 4 đến 5 điểm | Chưa làm |
 

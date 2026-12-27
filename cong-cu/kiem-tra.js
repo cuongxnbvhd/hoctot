@@ -510,6 +510,7 @@ export function soat() {
       if (khai !== dung) loi.add(`${f.id}: "sach" trong muc-luc.json phải đúng bằng các trang bài đọc dùng tới: ${dung}`);
     }
     const ca = m.chang.map((c) => c.id);
+    m.chang.forEach((c) => { if (c.sau && (!c.moi || !ml.mach.some((x) => x.chang.some((k) => k.id === c.sau)))) loi.add(`${c.id}: có "sau" thì phải là mã một chặng cùng môn, kèm lời mời "moi"`); });
     if (m.thi) baiThi(m, mon, bai); else nhac.push([ca, `mạch ${m.id}: chưa có bài thi cuối mạch`]);
     if (Math.max(...oDung) - Math.min(...oDung) > 3) nhac.push([ca, `mạch ${m.id}: đáp án đúng của câu hỏi giữa giờ nằm ở ô 1, 2, 3: ${oDung.join(', ')} lần, nên rải đều`]);
     Object.entries(khen).forEach(([k, n]) => { if (n > 4) nhac.push([ca, `mạch ${m.id}: ${n} câu khen cùng mở đầu "${k}", nên đổi bớt`]); });

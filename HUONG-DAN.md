@@ -116,11 +116,13 @@ Cần nhớ:
 
 Núi **Đọc cùng sách** của môn Văn gồm những bài còn bản quyền, như Bài học đường đời đầu tiên của Tô Hoài. App không chép sẵn các bài ấy, mà lấy từ file sách của nhà mình rồi cất vào kho riêng, chỉ tài khoản nhà mình mở được. Phải bật xem từ xa trước (mục 4).
 
-1. Trên máy tính, mở app, đăng nhập tài khoản gia đình, chạm **Số liệu**, chọn mục **Bài học**, kéo xuống khung **Trang sách của nhà mình**.
+1. Trên máy tính, mở app, đăng nhập tài khoản gia đình, chạm **Số liệu**, chọn mục **Bài học**, kéo xuống khung **Trang sách của nhà mình**. Máy tính đã từng gõ tên để học thử thì không thấy chỗ đăng nhập: mở thẳng `https://cuongxnbvhd.github.io/hoctot/#/dang-nhap`.
 2. Bấm **Chọn file sách**, vào thư mục `Sách Ngữ văn 6-9`, chọn các cuốn mà khung đang ghi là cần. Chọn nhiều cuốn một lúc được. Giữ nguyên tên file.
 3. Đợi hiện chữ **Đã gửi đủ trang**, rồi mở app trên iPad khi có mạng. Chừng hai phút sau núi mới hiện ra, từ đó tắt mạng vẫn đọc được.
 
 Sau này có thêm bài mới cần thêm trang thì khung ấy lại hiện nút, làm như trên. iPad cài lại thì tự tải về, không phải nạp lại.
+
+Con học xong chặng Đọc truyện, Đọc thơ thì app mời đọc bài hợp với chặng ấy. Con chọn **Để sau** cũng được, lúc nào muốn đọc thì mở tấm **Chọn núi để leo**.
 
 ### Chép cả cuốn vào iPad
 

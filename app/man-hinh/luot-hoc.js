@@ -2,7 +2,7 @@
 import { h, chu, hinh, hinhMau, hopHoi, sao } from '../dom.js';
 import { saoLa, saoLaSVG } from '../nhan-vat.js';
 import { kho, luu, homNay } from '../kho.js';
-import { monCua, taiChang, timCau, timChang, tinhTrang } from '../hoc-lieu.js';
+import { baiDoi, chonNui, mach, monCua, taiChang, timCau, timChang, tinhTrang } from '../hoc-lieu.js';
 import { taoCau, tron, chon1, loiCua } from '../tao-cau.js';
 import { demGio, ghiCau, denHan, lanGap, themLanGap } from '../lich-on.js';
 import { bao, chuanBi } from '../giong-noi.js';
@@ -193,7 +193,19 @@ export async function manHoc(goc, { loai, idChang, idY }) {
     kho().y[k] = { ...cu, ngay: new Date().toISOString().slice(0, 10), lan: cu.lan + 1 }; luu();
   }
 
+  // Vừa qua chặng này mà có bài kèm tới lúc đọc thì mời, mỗi bài một lần. Đọc xong bài kèm thì về lại núi đang leo dở
+  function nutCuoi(doiTruoc) {
+    const c = mach.flatMap(baiDoi).find((x) => !doiTruoc.includes(x)), { chang, mach: nuiNay } = timChang(nd.id), xongKem = chang.sau && tinhTrang(nd.id).sao;
+    const ve = xongKem && mach.find((m) => m.id === kho().veNui), veDo = () => { if (ve) { chonNui(ve); luu(); } veNha(); };
+    if (!c) return { nut: h('button.nut.lon', { type: 'button', onclick: veDo }, ve ? `Leo tiếp núi ${ve.ten}` : 'Về bản đồ') };
+    const tg = h('small', {}, `Sách Ngữ văn ${c.lop}`); taiChang(c.id).then((x) => { tg.textContent = `${x.y[0].bai.tg}, sách Ngữ văn ${c.lop}`; }, () => {});
+    const doc = async () => { chonNui(timChang(c.id).mach, (ve || nuiNay).id); luu(); location.hash = `#/hoc/y/${c.id}/${(await taiChang(c.id)).y[0].id}`; };
+    return { moi: h('div.moi-doc', {}, hinhMau('vo'), h('p', {}, c.moi), h('b', {}, c.ten, tg)),
+      nut: [h('button.nut.lon', { type: 'button', onclick: doc }, 'Đọc luôn'), h('button.nut-phu', { type: 'button', onclick: veDo }, 'Để sau, về bản đồ')] };
+  }
+
   function tongKet() {
+    const doiTruoc = mach.flatMap(baiDoi);
     if (loai === 'y') ghiXongY(); else { gio.dung(); homNay().luot++; }
     let tieuDe = 'Xong một lượt', loiNhan = '', soSao = null;
     if (loai === 'y') {
@@ -213,10 +225,11 @@ export async function manHoc(goc, { loai, idChang, idY }) {
       tieuDe = [kq.dung >= kq.cau * 0.4 ? 'Chưa tới đỉnh, sắp rồi' : 'Chặng này mình học lại từng ý nhé', 'Em đã lên đỉnh chặng', 'Lên đỉnh rất vững', 'Tuyệt đối, đủ 3 sao'][soSao];
       loiNhan = soSao < 3 ? 'Ôn lại những phần dưới đây rồi thử lần nữa để lấy thêm sao.' : 'Phần này em nắm rất chắc.';
     } else loiNhan = 'Mỗi lần nhớ lại đúng, câu đó sẽ lâu hơn mới hỏi lại.';
+    const cuoi = nutCuoi(doiTruoc);
     luu();
     const yeu = [...new Map(kq.sai.map((m) => [m.y.ten, m])).values()];
     manKetQua(goc, { metDau, dau: soSao !== null ? h('div.sao-to', {}, sao(soSao)) : null, vui: soSao === 3, tieuDe, loiNhan, dung: [kq.dung, kq.cau, 'đúng ngay lần đầu'],
-      xemLai: yeu.map((m) => `**${m.y.ten}:** ${m.y.ghi_nho[0]}`), nut: h('button.nut.lon', { type: 'button', onclick: veNha }, 'Về bản đồ') });
+      xemLai: yeu.map((m) => `**${m.y.ten}:** ${m.y.ghi_nho[0]}`), ...cuoi });
   }
 
   if (!hang.length) { goc.replaceChildren(h('div.bao-loi', {}, h('h1', {}, 'Hôm nay chưa có câu nào cần ôn'), h('button.nut', { type: 'button', onclick: veNha }, 'Về bản đồ'))); return { dung }; }

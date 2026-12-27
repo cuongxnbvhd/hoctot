@@ -50,6 +50,13 @@ export const yXong = (chang, y) => !!kho().y[`${chang.id}/${y.id}`];
 export const chuaQua = (m) => m.chang.find((c) => !tinhTrang(c.id).sao);
 export const daMo = (m, c) => { const x = chuaQua(m); return !x || tinhTrang(c.id).sao > 0 || c === x; };
 
+// Bài đọc kèm một chặng của núi khác ("sau" trong muc-luc.json): các chặng của núi m đã tới lúc đọc mà em chưa đọc
+export const baiDoi = (m) => m.chang.filter((c) => c.sau && tinhTrang(c.sau).sao && !tinhTrang(c.id).sao && daMo(m, c));
+// Núi đang leo. Đổi núi thì ghi vào kho; ve: núi sẽ quay về khi đọc xong bài kèm
+let nuiChon = null;
+export function nuiDang() { if (!mach.includes(nuiChon)) nuiChon = mach.find((m) => m.id === kho().mach) || mach[0]; return nuiChon; }
+export function chonNui(m, ve) { const k = kho(); nuiChon = m; k.mach = m.id; k.machMon = { ...k.machMon, [m.mon.id]: m.id }; k.veNui = ve; }
+
 // Bài thi cuối núi: mở khi mọi chặng đã có sao. Kết quả: { cao: điểm cao nhất, ds: [{ ngay, diem }] }
 export const THI = { cau: 20, phut: 25 };
 export const moThi = (m) => !!m.thi && !chuaQua(m);

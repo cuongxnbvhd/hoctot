@@ -322,6 +322,8 @@ Mẫu: `noi-dung/van/lop-6/cd1.json`, đề có bài thơ thì xem `lop-7/cd6.js
 - Đề viết vở hỏi về chính bài đọc của ý thì ghi `"doc": true`, app tự kèm bài cho em lúc viết và cho bố mẹ lúc chấm.
 - Bài lấy ở đâu, bài còn bản quyền thì làm thế nào: xem núi 3 và núi riêng trong LO-TRINH.md.
 
+**Bài đọc kèm** khai thêm hai trường ở `muc-luc.json`: `"sau"` là mã chặng phải qua trước, `"moi"` là một câu cô mời em đọc. Trong núi kèm, chặng vẫn mở lần lượt, nên bài thứ hai cùng một chặng thì `sau` là bài kèm đứng trước nó.
+
 **Bài đọc là trang sách của nhà mình.** Mẫu: `noi-dung/van/lop-6/sg1.json` (truyện), `lop-7/sg2.json` (thơ). Mỗi mục của `doan` là một hay vài mảnh cắt từ trang sách; bốn số là mép trái, trên, phải, dưới, tính bằng phần trăm của trang:
 
 ```json

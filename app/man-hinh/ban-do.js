@@ -3,7 +3,7 @@ import { h, hinh, hinhMau, hopHoi, sao } from '../dom.js';
 import { canhBanDo } from '../canh-nui.js';
 import { saoLa } from '../nhan-vat.js';
 import { baiDo, dangXem, kho } from '../kho.js';
-import { THI, chuDiem, chuaQua, coViet, daMo, diemThi, mach, moThi, nui, taiChang, tinhTrang, viecTiep, yXong } from '../hoc-lieu.js';
+import { THI, chonNui, chuDiem, chuaQua, coViet, daMo, diemThi, mach, moThi, nui, nuiDang, taiChang, tinhTrang, viecTiep, yXong } from '../hoc-lieu.js';
 import { bayNgay, chuoiNgay, denHan } from '../lich-on.js';
 import { cacMon, demSao, mauMon, moChonNui, theMon } from './chon-nui.js';
 import { cacBaiDaViet, moNhanXet, moNhanXetMoi } from './nhan-xet.js';
@@ -84,10 +84,8 @@ async function moChang(c) {
   document.body.append(nen);
 }
 
-let machChon = null;
 export async function manBanDo(goc) {
-  if (!mach.includes(machChon)) machChon = mach.find((m) => m.id === kho().mach) || mach[0];
-  const m = machChon;
+  const m = nuiDang();
   const tiep = await viecTiep(m), choThi = !!tiep && tiep.loai === 'thi';
   const on = denHan();
   const moc = mocTiep();
@@ -97,7 +95,7 @@ export async function manBanDo(goc) {
   const uuTienOn = on.length >= 6;
   const khung = h('div.ban-do', { tabindex: '-1' });
 
-  const doi = (x) => { machChon = x; kho().mach = x.id; kho().machMon = { ...kho().machMon, [x.mon.id]: x.id }; manBanDo(goc); };
+  const doi = (x) => { chonNui(x); manBanDo(goc); };
   const doiMon = (mon) => { if (mon !== m.mon) doi(mach.find((x) => x.mon === mon && x.id === (kho().machMon || {})[mon.id]) || mach.find((x) => x.mon === mon)); };
   const nhieu = mach.length > 1;
   const tenNui = [hinhMau('dinh'), h('span', {}, h('b', {}, m.ten), h('span.sao-nui', {}, hinhMau('sao'), `${demSao(m)}/${m.chang.length * 3} sao`))];

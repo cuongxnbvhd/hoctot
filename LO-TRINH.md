@@ -217,7 +217,7 @@ Thu điếu, Qua Đèo Ngang, Lễ xướng danh, Tinh thần yêu nước đã 
 
 Bài còn bản quyền trong sách, học trên **ảnh trang sách của nhà mình** (anh đồng ý 27/12/2026). Trong kho công khai chỉ có lời giảng, câu hỏi và chỗ cắt trang, không có chữ hay ảnh của sách. Bố mẹ nạp file PDF một lần, iPad đủ trang của chặng nào thì chặng ấy hiện ra. Cách viết ở SOAN-BAI.md mục 11, cách chạy ở đầu file `app/trang-sach.js`.
 
-Núi này để **đem cách làm ở các núi kia ra dùng**, không dạy khung mới: gọi đúng tên cũ (**dáng, lời, việc, ý nghĩ**; **Gặp, Làm, Xong**; **Ai nói, Với ai, Lòng ra sao**; **Tên, Chọn, Thấy**). Để núi riêng, không trộn vào núi 3 (anh đồng ý 27/12/2026): sg1 đọc sau dh1; sg2, sg3 đọc sau dh4.
+Núi này để **đem cách làm ở các núi kia ra dùng**, không dạy khung mới: gọi đúng tên cũ (**dáng, lời, việc, ý nghĩ**; **Gặp, Làm, Xong**; **Ai nói, Với ai, Lòng ra sao**; **Tên, Chọn, Thấy**). Để núi riêng, không trộn vào núi 3 (anh đồng ý 27/12/2026): sg1 đọc sau dh1; sg2, sg3 đọc sau dh4. App tự mời đúng lúc, thứ tự ghi ở `sau` trong `muc-luc.json`.
 
 3 chặng, 6 ý. Ý a dẫn vào rồi cho em đọc, ý b đọc lại và nghĩ sâu.
 

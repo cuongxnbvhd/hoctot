@@ -1,7 +1,8 @@
-// TRANG SÁCH CỦA NHÀ MÌNH: bố mẹ chọn file PDF, iPad tự tải, đủ trang thì núi hiện ra, tắt mạng vẫn đọc được. Dùng kho giả và file PDF giả.
+// TRANG SÁCH CỦA NHÀ MÌNH: bố mẹ chọn file PDF, iPad tự tải, đủ trang thì núi hiện ra, tắt mạng vẫn đọc được; lời mời đọc bài kèm. Dùng kho giả và file PDF giả.
 //   node cong-cu/thu/sach.mjs
 import { docJSON, phieu, W } from './dk.mjs';
 import { moNhaGia } from './kho-gia.mjs';
+import { TRA_LOI } from './tra-loi.mjs';
 const p = phieu(), { K, c, url: U, dong } = await moNhaGia(), MA = '2580', dung = p.dung;
 const rieng = docJSON('mon.json').flatMap((m) => docJSON(`${m.thu_muc}/muc-luc.json`).mach).find((m) => m.chang.some((x) => x.sach)), c1 = rieng.chang[0], can = [...new Set(rieng.chang.flatMap((x) => Object.entries(x.sach).flatMap(([q, ds]) => ds.map((t) => `${q}-${String(t).padStart(3, '0')}`))))];
 const ip = await c.may('iPad', 1024, 768, U), pc = await c.may('máy tính', 1280, 800, U), dt = await c.may('điện thoại', 390, 844, U);
@@ -35,6 +36,19 @@ try {
   dung('điện thoại mở được ảnh trang', (await dt.js(`return (await (await import('/app/trang-sach.js')).anhTrang('${can[0]}')).slice(0,5)`)) === 'blob:'); await dt.js(`location.hash='#/phu-huynh/bai-hoc'`); await dt.doi(`/iPad của con đã tải đủ/.test((document.querySelector('.nap-sach')||{}).innerText||'')`); dung('điện thoại báo iPad đã tải đủ', (await dt.chu()).includes('iPad của con đã tải đủ')); dung('điện thoại không tràn', !(await dt.tran()), await dt.tran()); await dt.js(`document.querySelector('.nap-sach').scrollIntoView()`); await dt.chup('sach-02-dt.png');
   // Học lại từ đầu: ảnh bị xoá, iPad tự tải lại
   await ip.js(`(await import('/app/bai-viet.js')).xoaAnh();(await import('/app/kho.js')).xoaTienDo()`); await W(300); await ip.js(`dispatchEvent(new Event('online'))`); dung('xoá tiến độ xong, iPad tự tải lại trang sách', await ip.doi(`Object.keys((await import('/app/kho.js')).kho().sach).length===${rieng.chang.length}`, 15000));
+  // Lời mời đọc bài kèm: qua dh1 thì mời, đọc luôn thì sang núi kèm, qua bài kèm thì về lại núi đang leo; để sau thì tấm chọn núi có nhãn
+  const [a, b, d3] = rieng.chang, truoc = docJSON('van/muc-luc.json').mach.find((x) => x.chang.some((k) => k.id === a.sau)), ids = truoc.chang.map((x) => x.id), sao = (...x) => Object.fromEntries(x.map((k) => [k, { sao: 1 }])), sach = Object.fromEntries(rieng.chang.map((x) => [x.id, 1]));
+  const qua = async (id) => { await ip.js(TRA_LOI + `window.cauNay=null;location.hash='#/hoc/thu-thach/${id}'`); await ip.doi(`!!window.cauNay||!!document.querySelector('.doc-truoc')`); await ip.js(`for(let i=0;i<40&&!document.querySelector('.tong-ket');i++){T.doc();await T.w(60);T.tra(true);T.kt();await T.w(60);T.kt();await T.w(120)}`); return ip.js(`return document.querySelector('.tong-ket')?.innerText||'không tới màn kết quả'`); };
+  const dat = async (chang, them = {}) => { await ip.mo(); await ip.js(`const K=(await import('/app/kho.js')),H=await import('/app/hoc-lieu.js');Object.assign(K.kho(),{ten:'Minh',tieng:false,met:300,y:{},chang:${JSON.stringify(chang)},veNui:undefined,...${JSON.stringify(them)}});H.locNui();H.chonNui(H.mach.find(m=>m.id==='${truoc.id}'));K.luu()`); };
+  const nuiNay = () => ip.js(`return (await import('/app/kho.js')).kho().mach`);
+  await dat({}, { sach: {} }); let t = await qua(a.sau); dung('chưa có trang sách thì không mời', /Về bản đồ/.test(t) && !/Đọc luôn/.test(t), t);
+  await dat({}, { sach }); t = await qua(a.sau); dung(`qua ${a.sau} thì mời đọc ${a.ten}`, t.includes(a.ten) && /Đọc luôn/.test(t) && /Để sau/.test(t), t); await ip.chup('sach-03-moi.png'); dung('tấm mời không tràn', !(await ip.tran()), await ip.tran());
+  await ip.js(`T.nut('Để sau')`); await ip.doi(`!!document.querySelector('.ban-do')`); dung('để sau thì vẫn ở núi đang leo', (await nuiNay()) === truoc.id); await ip.js(`document.querySelector('.nui-dang').click()`); dung('tấm chọn núi có nhãn bài đợi em', /1 bài đợi em/.test(await ip.chu())); await ip.chup('sach-04-nhan.png'); await ip.js(`document.querySelector('.nen-mo').remove()`);
+  t = await qua(a.sau); dung('mỗi bài chỉ mời một lần', !/Đọc luôn/.test(t), t);
+  await dat({}, { sach }); await qua(a.sau); await ip.js(`T.nut('Đọc luôn')`); dung('đọc luôn thì vào thẳng bài giảng đầu', await ip.doi(`location.hash==='#/hoc/y/${a.id}/a'&&!!document.querySelector('.bang-viet')`) && (await nuiNay()) === rieng.id);
+  t = await qua(a.id); dung('qua bài kèm thì mời leo tiếp núi cũ', t.includes(`Leo tiếp núi ${truoc.ten}`) && !/Đọc luôn/.test(t), t); await ip.js(`T.nut('Leo tiếp')`); await ip.doi(`!!document.querySelector('.ban-do')`); dung('về đúng núi đang leo dở', (await nuiNay()) === truoc.id && (await ip.js(`return document.querySelector('.nui-dang').innerText`)).includes(truoc.ten));
+  await dat(sao(...ids.slice(0, ids.indexOf(b.sau)), a.id), { sach }); t = await qua(b.sau); dung(`qua ${b.sau} thì mời đọc ${b.ten}`, t.includes(b.ten) && /Đọc luôn/.test(t), t); await ip.js(`T.nut('Đọc luôn')`); await ip.doi(`!!document.querySelector('.bang-viet')`);
+  t = await qua(b.id); dung(`đọc xong thì mời tiếp ${d3.ten}`, t.includes(d3.ten) && /Đọc luôn/.test(t), t); await ip.js(`T.nut('Để sau')`); await ip.doi(`!!document.querySelector('.ban-do')`); dung('để sau thì cũng về núi đang leo dở', (await nuiNay()) === truoc.id);
   for (const m of [ip, pc, dt]) dung(`${m.ten}: không lỗi JS`, !m.loi.length, m.loi.slice(0, 2).join(' || '));
 } catch (e) { p.hong('dừng giữa chừng: ' + e.message); for (const m of [ip, pc, dt]) if (m.loi.length) console.log(m.ten, m.loi.slice(0, 2)); }
 await dong(); p.xong('Trang sách'); process.exit();

@@ -55,6 +55,7 @@ Phiên sau cứ theo, không hỏi lại, không tự đổi. Anh chốt thêm �
 - Màn đọc bài (duyệt 27/12/2026): em đọc trọn bài trước, lúc trả lời thì bài nằm bên trái, cuộn riêng (cầm dọc thì ở trên), làm xong thì đoạn chứa câu trả lời sáng lên.
 - Chụp trang vở trên iPad và giọng cô Đoan Trang: anh đã dùng thật, ổn (27/12/2026).
 - Kho bài đọc riêng (27/12/2026): bài còn bản quyền học ở núi Đọc cùng sách. Trang sách chỉ nằm trong kho gia đình và trong iPad, không bao giờ vào kho GitHub. Mục Bài học trên máy bố mẹ có khung chọn file PDF.
+- Lời mời đọc (duyệt 27/12/2026): qua chặng nào thì màn kết quả mời đọc bài trong sách hợp với chặng ấy, có nút Đọc luôn và Để sau, mỗi bài mời một lần. Để sau thì ở tấm chọn núi có nhãn "1 bài đợi em". Không đọc vẫn leo tiếp bình thường; máy chưa có trang sách thì không mời.
 - Không bắt anh mua hay chụp sách. Sách xem bản miễn phí trên mạng (LO-TRINH.md).
 
 **Màn hình**
@@ -96,7 +97,7 @@ node cong-cu/thu/chay.mjs --app             thử khung: lượt học, bài thi
 node cong-cu/thu/bai-giang.mjs pt1          chỉ thử phần giảng (cau-hoi.mjs: câu hỏi, tieng.mjs: tiếng, luot.mjs: học đi học lại sáu lượt)
 node cong-cu/thu/thi.mjs                    chỉ thử bài thi: ra đề, làm, nộp, chấm, thi lại, biển trên bản đồ; hai phút
 node cong-cu/thu/viet.mjs [chinh|tran]      chỉ thử phần viết vở: viết, chụp ảnh giả, nộp, chấm, viết lại, chữ có tràn không; một phút rưỡi
-node cong-cu/thu/sach.mjs                   chỉ thử trang sách của nhà mình, bằng kho giả và PDF giả; nửa phút
+node cong-cu/thu/sach.mjs                   chỉ thử trang sách của nhà mình và lời mời đọc, bằng kho giả và PDF giả; nửa phút
 node cong-cu/thu/chup.mjs pt1/a [--cau]     ảnh ghép mọi nhịp giảng, hoặc mọi câu hỏi kể cả câu thay
 node cong-cu/thu/web-that.mjs [pt1]         thử trang thật sau khi đẩy, tải trọn app như iPad mới nên mất 1 đến 8 phút, chạy nền
 ```

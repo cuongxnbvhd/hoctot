@@ -1,7 +1,7 @@
 // CHỌN NÚI: mỗi mạch là một ngọn núi. Tấm này mở ra khi chạm tên mạch ở bảng bên; thêm bao nhiêu mạch thì bảng bên vẫn thế.
 import { h, hinh, hinhMau } from '../dom.js';
 import { nuiNho } from '../canh-nui.js';
-import { mach, tinhTrang } from '../hoc-lieu.js';
+import { baiDoi, mach, tinhTrang } from '../hoc-lieu.js';
 
 export const cacMon = () => [...new Set(mach.map((m) => m.mon))];
 export const mauMon = (mon) => mon.mau || '#1B6BE8';
@@ -21,7 +21,7 @@ export function moChonNui(m, chon) {
   const nen = h('div.nen-mo', { onclick: (e) => { if (e.target === nen) dong(); } }, tam);
   const the = (x) => {
     const xong = demChang(x), n = x.chang.length, lop = x.chang.map((c) => c.lop), dau = Math.min(...lop), cuoi = Math.max(...lop);
-    const nhan = x === m ? ['dang', 'Đang leo'] : xong === n ? ['xong', 'Đã xong'] : null;
+    const nhan = x === m ? ['dang', 'Đang leo'] : xong === n ? ['xong', 'Đã xong'] : baiDoi(x).length ? ['doi', `${baiDoi(x).length} bài đợi em`] : null;
     return h('button.the-nui' + (x === m ? '.dang' : ''), { type: 'button', onclick: () => { dong(); chon(x); } },
       tranhNui(x, x === m),
       h('b', {}, x.ten), h('span.lop-nui', {}, h('span.phu', {}, dau === cuoi ? `Lớp ${dau}` : `Lớp ${dau} đến ${cuoi}`), nhan ? h('span.nhan-nui.' + nhan[0], {}, nhan[1]) : null),

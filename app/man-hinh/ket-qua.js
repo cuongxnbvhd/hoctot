@@ -8,8 +8,8 @@ import { nui } from '../hoc-lieu.js';
 export const itDong = () => matchMedia('(prefers-reduced-motion: reduce)').matches;
 const so = (x) => x.toLocaleString('vi-VN');
 
-// dau: sao hoặc điểm nằm trên cùng;  dung: [số câu đúng, tổng, chữ ghi dưới], không có câu hỏi thì bỏ;  xemLai: các dòng nhắc;  nut: các nút cuối màn
-export function manKetQua(goc, { metDau, dau, vui, tieuDe, loiNhan, dung, xemLai, nut }) {
+// dau: sao hoặc điểm nằm trên cùng;  dung: [số câu đúng, tổng, chữ ghi dưới], không có câu hỏi thì bỏ;  xemLai: các dòng nhắc;  moi: tấm mời đọc bài kèm;  nut: các nút cuối màn
+export function manKetQua(goc, { metDau, dau, vui, tieuDe, loiNhan, dung, xemLai, moi, nut }) {
   const nay = kho().met;
   const quaNui = nui.filter((x) => x.met > metDau && x.met <= nay);
   const quaTang = kho().thuong.filter((x) => !x.nhan && x.met > metDau && x.met <= nay);
@@ -24,7 +24,7 @@ export function manKetQua(goc, { metDau, dau, vui, tieuDe, loiNhan, dung, xemLai
       h('dl.chi-so', {}, h('div', {}, hinhMau('len'), h('dd', {}, `+${nay - metDau}`), h('dt', {}, 'mét vừa leo')), dung ? h('div', {}, hinhMau('dich'), h('dd', {}, `${dung[0]}/${dung[1]}`), h('dt', {}, dung[2])) : null, h('div', {}, hinhMau('nui'), h('dd', {}, doCao), h('dt', {}, 'mét tất cả'))),
       quaNui.map((x) => h('p.moc-moi', {}, hinhMau('nui'), h('span', {}, `Em vừa vượt ${x.ten} (${x.noi}), cao ${so(x.met)} m.`))),
       quaTang.map((x) => h('p.moc-moi', {}, hinhMau('qua'), h('span', {}, `Em đạt mốc quà ${so(x.met)} m: ${x.qua}. Nói với người lớn để nhận nhé.`))),
-      xemLai.length ? h('div.can-on', {}, h('h2', {}, 'Nên xem lại'), h('ul.ghi-nho', {}, xemLai.map((t) => chu('li', t)))) : null,
+      xemLai.length ? h('div.can-on', {}, h('h2', {}, 'Nên xem lại'), h('ul.ghi-nho', {}, xemLai.map((t) => chu('li', t)))) : null, moi,
       h('div.hang-nut', {}, nut))));
   leoLen(canh, nguoiLeo, doCao, phan(metDau), phan(nay), metDau, nay);
 }

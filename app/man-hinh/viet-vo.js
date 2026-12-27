@@ -9,11 +9,13 @@ import { anhTrongMay, cat, nop, thuAnh } from '../bai-viet.js';
 import GHEP, { cauGhep } from '../dang-cau/ghep-cau.js';
 
 const BUOC = ['chon', 'ghep', 'vo', 'soat', 'chup'], TEN = ['Chọn ý', 'Ghép câu', 'Viết vào vở', 'Tự soát bài', 'Chụp trang vở'];
+// Ba câu hỏi lúc chọn ý, bài nào không phải nêu ý kiến thì ghi lại ở "hoi"
+const HOI = ['Em chọn ý nào? Chọn ý nào cũng được, miễn là nói được vì sao.', 'Vì sao em nghĩ thế? Em nói to lí do lên, rồi chọn.', 'Em có lí do khác'];
 export const dangVietDo = (y) => !dangXem() && !!kho().viet.do && kho().viet.do.y === y;
 
 // kqCau: kết quả các câu hỏi vừa làm, giữ lại để hiện ở màn cuối.  xong(d, có ảnh hay không)
 export function manViet(goc, { nd, y, kqCau, thoat, xong }) {
-  const v = y.viet, ma = `${nd.id}/${y.id}`;
+  const v = y.viet, hoi = v.hoi || HOI, ma = `${nd.id}/${y.id}`;
   if (!dangVietDo(ma)) kho().viet.do = { y: ma, buoc: 'chon', kq: kqCau, soat: [] };
   const d = kho().viet.do, de = () => v.de[d.de], phe = () => de().phe[d.phe], li = () => phe().li[d.li];
   let luc = 0, nhac, chan;
@@ -23,6 +25,7 @@ export function manViet(goc, { nd, y, kqCau, thoat, xong }) {
   const noi = (lop, ...con) => { nhac.className = 'phan-hoi ' + lop; chan.className = 'chan-bai ' + lop; nhac.replaceChildren(...con); };
   const nut = (ten, lam, tt) => h('button.nut.lon', { type: 'button', onclick: lam, ...tt }, ten);
   const phu = (ten, lam, h1) => h('button.nut-phu', { type: 'button', onclick: lam }, h1 ? hinh(h1) : null, ten);
+  const baiTho = () => (de().doc ? chu('p.bai-tho', de().doc) : null);
   const nghi = () => hopHoi('Nghỉ một lát?', 'Bài đang viết được giữ nguyên. Lần sau em vào là làm tiếp từ đúng chỗ này.', [['Nghỉ', thoat, true], ['Viết tiếp']]);
   // Khung chung của năm bước: sao la hỏi ở trên, việc phải làm ở giữa, nút ở chân
   function man(hoi, than, { dang = 'noi', dong, cacNut }) {
@@ -37,12 +40,12 @@ export function manViet(goc, { nd, y, kqCau, thoat, xong }) {
 
   const buoc = {
     chon() {
-      const chon = (hoi, ds, k, lui) => man(hoi, h('div.cac-lua.dai', {}, ds.map(([ten, i]) => h('button.lua', { type: 'button', onclick: () => { d[k] = i; luu(); buoc.chon(); } }, ten))),
-        { dang: 'nghi', dong: k === 'de' ? 'Hôm nay em viết 1 bài thật ngắn' : de().hoi, cacNut: lui ? [phu('Chọn lại', () => { delete d[lui]; luu(); buoc.chon(); }, 'lui')] : [] });
+      const chon = (de1, ds, k, lui) => man(de1, [lui ? baiTho() : null, h('div.cac-lua.dai', {}, ds.map(([ten, i]) => h('button.lua', { type: 'button', onclick: () => { d[k] = i; luu(); buoc.chon(); } }, ten)))],
+        { dang: 'nghi', dong: k === 'de' ? `Hôm nay em viết ${v.khung.length} câu` : de().hoi, cacNut: lui && !(d.lai && lui === 'de') ? [phu('Chọn lại', () => { delete d[lui]; luu(); buoc.chon(); }, 'lui')] : [] });
       const lan = (i) => kho().viet.bai.filter((b) => b.y === ma && b.de === i).length;
       if (d.de === undefined) return chon('Em muốn viết về chuyện gì?', v.de.map((x, i) => [x.hoi, i]).sort((a, b) => lan(a[1]) - lan(b[1])), 'de');
-      if (d.phe === undefined) return chon('Em chọn ý nào? Chọn ý nào cũng được, miễn là nói được vì sao.', de().phe.map((x, i) => [x.ten, i]), 'phe', 'de');
-      if (d.li === undefined) return chon('Vì sao em nghĩ thế? Em nói to lí do lên, rồi chọn.', [...phe().li.map((x, i) => [x.c, i]), ['Em có lí do khác', -1]], 'li', 'phe');
+      if (d.phe === undefined) return chon(hoi[0], de().phe.map((x, i) => [x.ten, i]), 'phe', 'de');
+      if (d.li === undefined) return chon(hoi[1], [...phe().li.map((x, i) => [x.c, i]), [hoi[2], -1]], 'li', 'phe');
       return di(d.li < 0 ? 'vo' : 'ghep');
     },
     ghep() {
@@ -66,8 +69,9 @@ export function manViet(goc, { nd, y, kqCau, thoat, xong }) {
       let k = 0;
       const bi = goi.length ? phu('Em bí quá', () => { cacGoi.append(chu('li', goi[k++])); if (k >= goi.length) bi.disabled = true; cacGoi.lastChild.scrollIntoView({ block: 'nearest' }); }, 'den') : null;
       luc = Date.now();
+      const cu = d.lai && kho().viet.bai.find((b) => b.id === d.lai);
       man('Em viết vào vở nhé. Xong thì quay lại đây.', [
-        d.cau ? h('p.cau-mo', {}, h('span.phu', {}, 'Câu em vừa ghép, chép vào vở được luôn:'), h('b', {}, d.cau)) : null,
+        baiTho(), cu ? h('p.cau-mo', {}, h('span.phu', {}, 'Bố mẹ dặn:'), h('b', {}, cu.nx.loi)) : null, d.cau ? h('p.cau-mo', {}, h('span.phu', {}, 'Câu em vừa ghép, chép vào vở được luôn:'), h('b', {}, d.cau)) : null,
         h('ol.khung-viet', {}, v.khung.map((x) => h('li', {}, h('b.nhan-y', {}, x.ten), h('div', {}, chu('p', x.viec), x.dau ? h('p.phu', {}, `Mở đầu bằng: ${x.dau}`) : null)))), cacGoi],
       { dong: de().hoi, cacNut: [bi, h('span.day'), nut('Em viết xong rồi', () => { luc = 0; di('soat'); })] });
     },
@@ -93,7 +97,7 @@ export function manViet(goc, { nd, y, kqCau, thoat, xong }) {
       };
       const mayAnh = h('input', { type: 'file', accept: 'image/*', capture: 'environment', hidden: true, onchange: nhanAnh }), coSan = h('input', { type: 'file', accept: 'image/*', hidden: true, onchange: nhanAnh });
       const nutNop = nut('Nộp bài', () => gui(true));
-      const gui = async (coAnh) => { nutNop.disabled = true; try { await nop({ y: ma, de: d.de, phe: d.phe, li: d.li }, coAnh ? anh : null); xong(d, coAnh); } catch (x) { nutNop.disabled = false; bao1.textContent = 'Máy chưa lưu được ảnh. Em thử chụp lại, hoặc nộp không có ảnh.'; } };
+      const gui = async (coAnh) => { nutNop.disabled = true; try { await nop({ y: ma, de: d.de, phe: d.phe, li: d.li, ...(d.lai ? { lai: d.lai } : {}) }, coAnh ? anh : null); xong(d, coAnh); } catch (x) { nutNop.disabled = false; bao1.textContent = 'Máy chưa lưu được ảnh. Em thử chụp lại, hoặc nộp không có ảnh.'; } };
       const khong = h('button.nut-chu', { type: 'button', onclick: () => hopHoi('Không chụp được ảnh?', 'Không sao, em cứ nộp. Rồi em đưa vở cho bố mẹ xem trực tiếp nhé.', [['Chụp lại', null, true], ['Nộp không có ảnh', () => gui(false)]]) }, 'Không chụp được');
       const veAnh = () => (anh
         ? man('Ảnh có rõ chữ, đủ cả bài chưa? Được rồi thì em nộp nhé.', h('div.chup-vo', {}, h('img.anh-vo', { src: anh, alt: 'Ảnh trang vở của em' }), bao1), { dang: 'mung', dong: de().hoi, cacNut: [phu('Chụp lại', () => { anh = null; veAnh(); }, 'anh'), h('span.day'), nutNop] })

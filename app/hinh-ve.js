@@ -58,7 +58,7 @@ const LOAI = {
 // Môn Văn. cau: một câu tách ra từng phần, phần nào có tên thì ghi tên ở dưới, phần không tên là chữ nối
 LOAI.cau = (d) => h('div.hv-cau', {}, d.manh.map(([c, ten]) => h('span' + (ten ? '' : '.noi'), {}, chu('b', c), ten ? h('i', {}, ten) : null)));
 // vo: một trang vở, mỗi câu một dòng; nhan: tên câu ghi ở lề; sang: số thứ tự các câu được tô bút màu
-LOAI.vo = (d) => h('div.hv-vo' + (d.nhan ? '.co-nhan' : ''), {}, d.ten ? h('p.ten-vo', {}, d.ten) : null, d.dong.map((c, i) => h('p' + ((d.sang || []).includes(i) ? '.sang' : ''), {}, d.nhan ? h('b', {}, d.nhan[i]) : null, chu('span', c))));
+LOAI.vo = (d) => h('div.hv-vo' + (d.nhan ? '.co-nhan' : '') + ((d.nhan || []).some((n) => n.length > 5) ? '.nhan-dai' : ''), {}, d.ten ? h('p.ten-vo', {}, d.ten) : null, d.dong.map((c, i) => h('p' + ((d.sang || []).includes(i) ? '.sang' : ''), {}, d.nhan ? h('b', {}, d.nhan[i]) : null, chu('span', c))));
 // Biểu đồ và đồ vật
 for (const [ten, ve] of Object.entries(BIEU_DO)) LOAI[ten] = (d) => { const { rong, cao, svg } = ve(d); return h('div.hv-bd', { style: `--rong:${rong};--cao:${cao}`, html: svg }); };
 export const veHinh = (d) => LOAI[d.loai](d);

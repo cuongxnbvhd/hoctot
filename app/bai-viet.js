@@ -1,5 +1,6 @@
 // BÀI VIẾT TAY: danh sách bài em đã nộp, ảnh trang vở, nhận xét của bố mẹ, gửi ảnh đi và lấy nhận xét về.
 //   kho().viet.bai: [{ id, y: "cd1/a", luc, de, phe, li, anh: có ảnh, gui: đã gửi ảnh, nx: nhận xét, xem: "sau" | "xong" }]
+//   nx.lai: bố mẹ bảo viết lại cả bài. Bài viết lại là một bài mới, có lai: mã bài cũ
 //   kho().viet.do:  bài đang viết dở (xem man-hinh/viet-vo.js)
 // Ảnh nặng nên để riêng trong IndexedDB, không nằm chung với tiến độ.
 import { dangXem, kho, luu, homNay, ngayISO } from './kho.js';
@@ -47,7 +48,9 @@ export async function nop(b, anh) {
   b.id = Date.now().toString(36) + Math.random().toString(36).slice(2, 6); b.luc = new Date().toISOString(); b.anh = !!anh;
   if (anh && !dangXem()) { await cat(b.id, anh); xoaAnh('do'); }
   kho().viet.bai.push(b); kho().viet.do = null;
-  kho().met += MET_VIET.nop; homNay().met += MET_VIET.nop; luu();
+  const cu = b.lai && kho().viet.bai.find((x) => x.id === b.lai), met = cu ? MET_VIET.sua : MET_VIET.nop;      // viết lại thì tính như sửa bài
+  if (cu) cu.xem = 'xong';
+  kho().met += met; homNay().met += met; luu();
   guiBai();
 }
 
@@ -88,14 +91,16 @@ export async function guiNhanXet(b, nx) {
   cham[b.id] = nx; giuCham();
 }
 export async function layAnh(b) { return b.anh ? (await anhTrongMay(b.id)) || (taiKhoan() ? docTep('bai', b.id) : null) : null; }
+// Bố mẹ bảo viết lại: mở bài mới, vẫn đề cũ, chọn lại ý từ đầu
+export function vietLai(b) { b.xem = 'sau'; kho().viet.do = { y: b.y, buoc: 'chon', de: b.de, lai: b.id, soat: [], kq: { metDau: kho().met, dung: 0, cau: 0, sai: [] } }; luu(); }
 export function suaXong(b) { b.xem = 'xong'; kho().met += MET_VIET.sua; homNay().met += MET_VIET.sua; luu(); }
 
 // Lời nhận xét app soạn sẵn: khen một điều, dặn sửa một điều, thêm một câu về chữ viết.
-//   dat: [true, false, ...] theo từng mục chấm;  chu: 0 đọc được hết, 1 phải đoán vài chữ, 2 phải đoán nhiều
-export function soanLoi(viet, dat, chu) {
+//   dat: [true, false, ...] theo từng mục chấm;  chu: 0 đọc được hết, 1 phải đoán vài chữ, 2 phải đoán nhiều;  lai: bảo viết lại cả bài, chưa chấm mục nào cũng được
+export function soanLoi(viet, dat, chu, lai) {
   const uu = viet.uu_tien || viet.muc.map((_, i) => i), k = uu.find((i) => dat[i]), s = uu.find((i) => dat[i] === false);
-  return [k === undefined ? 'Con đã chịu khó viết, thế là tốt rồi.' : viet.muc[k].khen, s === undefined ? 'Bài này đủ ý rồi, lần sau con viết như thế nhé.' : viet.muc[s].sua,
-    chu === 2 ? 'Con chép lại hai dòng khó đọc nhất cho rõ.' : chu === 0 ? 'Chữ con dễ đọc.' : ''].filter(Boolean).join(' ');
+  return [k === undefined ? (lai ? '' : 'Con đã chịu khó viết, thế là tốt rồi.') : viet.muc[k].khen, s === undefined ? (lai ? '' : 'Bài này đủ ý rồi, lần sau con viết như thế nhé.') : viet.muc[s].sua,
+    chu === 2 ? (lai ? 'Chữ bài này khó đọc quá.' : 'Con chép lại hai dòng khó đọc nhất cho rõ.') : chu === 0 ? 'Chữ con dễ đọc.' : '', lai ? 'Con viết lại cả bài này nhé, viết chậm thôi, đủ từng câu trong khung.' : ''].filter(Boolean).join(' ');
 }
 
 export function khoiDongBaiViet() {

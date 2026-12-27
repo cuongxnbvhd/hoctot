@@ -6,7 +6,7 @@ import { baiDo, dangXem, kho } from '../kho.js';
 import { THI, chuDiem, chuaQua, coViet, daMo, diemThi, mach, moThi, nui, taiChang, tinhTrang, viecTiep, yXong } from '../hoc-lieu.js';
 import { bayNgay, chuoiNgay, denHan } from '../lich-on.js';
 import { cacMon, demSao, mauMon, moChonNui, theMon } from './chon-nui.js';
-import { cacBaiDaViet, moNhanXetMoi } from './nhan-xet.js';
+import { cacBaiDaViet, moNhanXet, moNhanXetMoi } from './nhan-xet.js';
 
 const mocTiep = () => nui.find((n) => n.met > kho().met) || null;
 
@@ -108,7 +108,7 @@ export async function manBanDo(goc) {
       nhieu ? h('button.nui-dang', { type: 'button', 'aria-label': `Đang leo: ${m.ten}. Chạm để chọn núi khác`, onclick: () => moChonNui(m, doi) }, tenNui, h('span.doi-nui', {}, hinh('xuong'))) : h('div.nui-dang', {}, tenNui),
       tiep ? h('div.viec-tiep', {}, h('p.phu', {}, choThi ? 'Đã qua mọi chặng' : tiep.chang.ten), h('h2', {}, tiep.ten),
         h('p', {}, `${{ 'kiem-tra': 'Vài câu ngắn', y: tiep.viec, thi: `${THI.cau} câu, có chấm điểm` }[tiep.loai] || '8 câu trộn cả chặng'}, ${tiep.phut} phút`),
-        h('button.nut.lon', { type: 'button', onclick: () => { if (choThi) { if (baiDo(m.id)) diThi(m); else moThiTam(m); } else location.hash = `#/hoc/${tiep.loai}/${tiep.chang.id}${tiep.y ? '/' + tiep.y.id : ''}`; } }, hinh('phat'), tiep.loai === 'y' ? 'Học tiếp' : choThi ? (baiDo(m.id) ? 'Làm tiếp' : 'Vào thi') : 'Bắt đầu'))
+        h('button.nut.lon', { type: 'button', onclick: () => { if (choThi) { if (baiDo(m.id)) diThi(m); else moThiTam(m); } else if (tiep.lai) moNhanXet(tiep.lai, !dangXem()); else location.hash = `#/hoc/${tiep.loai}/${tiep.chang.id}${tiep.y ? '/' + tiep.y.id : ''}`; } }, hinh('phat'), tiep.loai === 'y' ? 'Học tiếp' : choThi ? (baiDo(m.id) ? 'Làm tiếp' : 'Vào thi') : 'Bắt đầu'))
         : h('div.viec-tiep', {}, h('h2', {}, 'Em đã lấy đủ sao của núi này'), h('p', {}, 'Vài ngày nữa app sẽ nhắc ôn lại.'), nhieu ? h('button.nut.lon', { type: 'button', onclick: () => moChonNui(m, doi) }, 'Chọn núi khác') : null)));
   const theOn = on.length ? h('div.the-viec.on' + (uuTienOn ? '.gap' : ''), {}, hinhMau('on'), h('div', {}, h('h2', {}, `${on.length} câu cần ôn`), h('p', {}, 'Vài phút là xong')),
     h('button.nut', { type: 'button', onclick: () => { location.hash = '#/hoc/on'; } }, `Ôn ${Math.min(8, on.length)} câu`)) : null;

@@ -36,7 +36,7 @@ const DIEM = /\(([^();$]+);([^();$]+)\)/;                                       
 // Các trường được dùng ở mỗi chỗ; gõ sai tên trường thì app lặng lẽ bỏ qua, nên phải bắt ở đây
 const TRUONG = {
   chang: ['id', 'ten', 'lop', 'sgk', 'mo_ta', 'y'], y: ['id', 'ten', 'giang', 'ghi_nho', 'cau', 'viet'],
-  viet: ['ghep', 'khung', 'goi_y', 'soat', 'hai_bai', 'uu_tien', 'muc', 'de'], khung: ['ten', 'viec', 'dau'], muc: ['ten', 'dat', 'chua', 'khen', 'sua', 'sua_ngan'], de: ['hoi', 'phe'], phe: ['ten', 'mau', 'li'], li: ['c', 'manh', 'thua', 'cach'], hai_bai: ['hoi', 'chung', 'that', 'khen', 'nhac'],
+  viet: ['ghep', 'hoi', 'khung', 'goi_y', 'soat', 'hai_bai', 'uu_tien', 'muc', 'de'], khung: ['ten', 'viec', 'dau'], muc: ['ten', 'dat', 'chua', 'khen', 'sua', 'sua_ngan'], de: ['hoi', 'doc', 'phe'], phe: ['ten', 'mau', 'li'], li: ['c', 'manh', 'thua', 'cach'], hai_bai: ['hoi', 'chung', 'that', 'khen', 'nhac'],
   nhip: ['noi', 'bang', 'cot', 'hinh', 'xoa', 'dang', 'cho', 'nghiem', 'chon', 'doan', 'dap', 'dung', 'khen', 'khen_lai', 'sua', 'toi_gian', 'tieng', 'tieng_dap', 'tieng_khen', 'tieng_khen_lai', 'tieng_sua'],
   cau: ['id', 'dang', 'muc', 'khac', 'de', 'hinh', 'goi_y', 'giai', 'tham', 'voi', 'pt', 'hoi', 'nghiem', 'ham', 'qua', 'so_hinh'],
   chon: ['dung', 'nhieu', 'bang'], dien: ['dap', 'kieu', 'toi_gian', 'truoc', 'don_vi'], 'sap-xep': ['buoc'], ghep: ['cap'], 'tim-loi': ['dong', 'sai', 'sua', 'vi', 'khong_kiem'], 'ghep-cau': ['manh', 'thua', 'cach'],
@@ -280,8 +280,8 @@ export function soat() {
   }
   // Phần viết vào vở: đủ khung, mục chấm có đủ lời cho bố mẹ, mỗi phe có đáp án mẫu đúng số câu của khung
   function phanViet(v, noi) {
-    const co = (o, ten, cho) => { truong(o, TRUONG[ten], cho); TRUONG[ten].filter((k) => !['dau', 'cach', 'goi_y', 'hai_bai', 'uu_tien'].includes(k)).forEach((k) => { if (!o[k] || !o[k].length) loi.add(`${cho}: thiếu "${k}"`); }); };
-    co(v, 'viet', noi); if (v.hai_bai) co(v.hai_bai, 'hai_bai', noi + ' hai bài');
+    const co = (o, ten, cho) => { truong(o, TRUONG[ten], cho); TRUONG[ten].filter((k) => !['dau', 'cach', 'goi_y', 'hai_bai', 'uu_tien', 'doc'].concat(ten === 'viet' ? 'hoi' : []).includes(k)).forEach((k) => { if (!o[k] || !o[k].length) loi.add(`${cho}: thiếu "${k}"`); }); };
+    co(v, 'viet', noi); if (v.hoi && v.hoi.length !== 3) loi.add(`${noi}: "hoi" phải có đủ ba câu`); if (v.hai_bai) co(v.hai_bai, 'hai_bai', noi + ' hai bài');
     (v.khung || []).forEach((k, i) => co(k, 'khung', `${noi} khung ${i + 1}`)); (v.muc || []).forEach((k, i) => co(k, 'muc', `${noi} mục chấm ${i + 1}`));
     if (v.uu_tien && [...v.uu_tien].sort().join() !== (v.muc || []).map((_, i) => i).join()) loi.add(`${noi}: "uu_tien" phải kể đủ các mục chấm`);
     (v.de || []).forEach((d, i) => { const o = `${noi} đề ${i + 1}`; co(d, 'de', o); if ((d.phe || []).length < 2) loi.add(`${o}: phải có từ hai phe để em chọn`);

@@ -19,13 +19,13 @@
         {"xoa":true,"noi":"Dòng nào cũng năm tiếng, nên gọi là thơ năm chữ. Dòng ngắn, đọc lên như lời nói thầm.","bang":"Em / về / qua / ngõ / nhỏ: năm tiếng\n→ **thơ năm chữ**"},
         {"xoa":true,"noi":"Việc thứ hai là tìm vần. Vần là những tiếng nghe giống nhau ở cuối dòng. Em tìm thử trong khổ này.","bang":"Mưa rơi trên mái lá\nCon mèo nằm co ro\nBà ngồi bên bếp lò\nKể em nghe chuyện cũ","cho":6,"dang":"nghi"},
         {"xoa":true,"noi":"Ro với lò, đúng không? Hai dòng nằm sát nhau mà vần với nhau thì gọi là vần liền.","bang":"Con mèo nằm co **ro**\nBà ngồi bên bếp **lò**\n→ **vần liền**","dang":"mung"},
-        {"xoa":true,"noi":"Việc thứ ba, em hỏi: ai đang nói, người ấy ở đâu, đang nhớ ai?","bang":"**Ai nói? Ở đâu? Nhớ ai?**"},
+        {"xoa":true,"noi":"Việc thứ ba, em hỏi: ai nói, nói với ai, lòng người ấy ra sao?","bang":"**Ai nói? Với ai? Lòng ra sao?**"},
         {"xoa":true,"noi":"Em thử với hai dòng này. Ai đang nói?","bang":"Con đứng gác đêm nay\nThương bếp lửa mẹ nhen","chon":["Người mẹ ở nhà","Một em bé đi chơi","Người con đang đứng gác"],"dung":2,"khen":"Đúng thế! Con đứng gác, tức là người con đang làm nhiệm vụ.","khen_lai":"Ừ, đúng rồi. Người ấy xưng con và đang đứng gác.","sua":["Mẹ là người được nhắc tới. Em xem người nói tự gọi mình là gì.","Em bé thì chưa đi gác được đâu. Đọc lại dòng đầu nhé.",null]},
         {"xoa":true,"noi":"Người đi xa thường nhớ người nhà bằng hình ảnh. Mẹ đang nhen bếp, bố đang vá lưới. Gặp chỗ ấy, em dừng lại, vẽ ra trong đầu.","bang":"Dừng lại, **vẽ ra trong đầu**:\nngười ấy đang làm gì?"},
         {"xoa":true,"noi":"Giờ em đọc bài thơ trên trang sách. Đọc thầm một lượt, rồi đọc thành tiếng thật khẽ. Để ý xem anh bộ đội thấy mẹ đang làm gì.","bang":"Mùi gì làm anh nhớ?\nAnh thấy mẹ đang làm gì?"}
       ],
       "ghi_nho": [
-        "Đọc thơ, hỏi trước hết: **ai đang nói, ở đâu, đang nhớ ai**.",
+        "Đọc thơ, hỏi: **Ai nói? Với ai? Lòng ra sao?**",
         "Mỗi dòng năm tiếng là **thơ năm chữ**.",
         "**Vần** là những tiếng cuối dòng nghe giống nhau. Hai dòng sát nhau mà vần là **vần liền**."
       ],
@@ -81,16 +81,16 @@
         {"xoa":true,"noi":"Em thử nhé. Trong câu này, chữ gói thường dùng cho cái gì? Và ở đây ba đang nghĩ gì?","bang":"Ba **gói** cả mùa hè vào ba lô.","cho":6,"dang":"nghi"},
         {"xoa":true,"noi":"Gói là gói bánh, gói quà. Ba gói mùa hè, tức là ba muốn mang theo hết những ngày vui, không muốn quên.","bang":"**gói** quà → **gói** mùa hè\n= muốn mang theo, không quên","dang":"mung"},
         {"xoa":true,"noi":"Trong thơ còn có cây cỏ biết buồn, biết đợi. Tre làm sao biết đợi hả em? Người đang mong về nên thấy tre cũng mong.","bang":"Hàng tre **đợi** em về."},
-        {"xoa":true,"noi":"Viết cây cỏ, đồ vật như người, gọi là nhân hoá. Đọc nhân hoá, em hỏi: lòng ai đang ở trong đó?","bang":"**Nhân hoá:** viết vật như người\n→ Lòng **ai** ở trong đó?"},
+        {"xoa":true,"noi":"Đợi là chữ của người. Lấy chữ của người dùng cho vật, gọi là nhân hoá. Đọc nhân hoá, em hỏi: lòng ai đang ở trong đó?","bang":"**Nhân hoá:** lấy chữ của người dùng cho vật\n→ Lòng **ai** ở trong đó?"},
         {"xoa":true,"noi":"Câu này cho em thấy điều gì?","bang":"Ngọn đèn **thức** cùng mẹ suốt đêm.","chon":["Mẹ thức khuya, chỉ có đèn làm bạn","Ngọn đèn bị hỏng, không tắt được","Mẹ sợ bóng tối nên để đèn sáng"],"dung":0,"khen":"Em hiểu đúng rồi. Nói đèn mà thương mẹ.","khen_lai":"Đúng rồi đấy. Đèn thức là để nói mẹ thức.","sua":[null,"Chữ thức là chữ của người. Em nghĩ xem ai mới thật sự thức.","Câu này không có chữ nào nói mẹ sợ. Em nhìn lại chữ thức cùng."]},
-        {"xoa":true,"noi":"Muốn nói cảm nghĩ về một câu thơ, cô có cái khuôn ba phần. Chữ nào hay, chữ ấy gợi ra gì, em thấy thế nào.","bang":"**Chữ nào? Gợi ra gì? Em thấy sao?**"},
-        {"xoa":true,"noi":"Cô làm mẫu với hàng tre lúc nãy. Em nghe xem có đủ ba phần không nhé.","bang":"**Chữ “đợi”** làm hàng tre **như người thân**.\n**Em thấy** đi xa về mà ấm lòng."},
+        {"xoa":true,"noi":"Muốn viết về một chữ hay, em dùng khung ba câu. Câu Tên: phép gì, ở chữ nào. Câu Chọn: vật giống người ở điểm nào. Câu Thấy: em thấy gì.","bang":"**Tên:** phép gì, ở chữ nào?\n**Chọn:** giống người ở điểm nào?\n**Thấy:** em thấy gì?"},
+        {"xoa":true,"noi":"Cô làm mẫu với hàng tre lúc nãy. Em xem có đủ ba câu không nhé.","bang":"**Tên:** nhân hoá, ở chữ “đợi”\n**Chọn:** tre như người thân ngóng em về\n**Thấy:** đi xa về mà ấm lòng"},
         {"xoa":true,"noi":"Bài thơ của mình có một chữ chia ở khổ ba, và một cái cây biết hiểu lòng người ở khổ cuối. Em đọc lại, tìm cho ra nhé.","bang":"Khổ 3: chữ **chia**\nKhổ 4: cây biết **hiểu lòng**"}
       ],
       "ghi_nho": [
         "Gặp chữ dùng lạ trong thơ, hỏi hai câu: **chữ này thường dùng cho cái gì? Ở đây nó nói gì về lòng người?**",
-        "**Nhân hoá** là viết cây cỏ, đồ vật như người. Hỏi xem lòng ai ở trong đó.",
-        "Nói cảm nghĩ theo khuôn: **chữ nào, gợi ra gì, em thấy sao**."
+        "**Nhân hoá** là lấy chữ của người dùng cho vật. Hỏi xem lòng ai ở trong đó.",
+        "Viết về một chữ hay: **Tên** (phép gì, chữ nào), **Chọn** (giống người ở điểm nào), **Thấy** (em thấy gì)."
       ],
       "cau": [
         {"id":"b1","dang":"chon","muc":1,"de":"“Em **nhốt** tiếng ve vào trang vở.” Chữ **nhốt** thường dùng cho cái gì?","dung":"Con vật như gà, chim","nhieu":[{"c":"Âm thanh","vi":"Tiếng ve là âm thanh, nên dùng “nhốt” ở đây mới lạ."},{"c":"Nỗi buồn","vi":"Nỗi buồn cũng không nhốt được. Em nghĩ xem ở nhà người ta nhốt gì."}],"goi_y":["Hằng ngày em nhốt cái gì?"],"giai":["Người ta nhốt gà, nhốt chim.","Nhốt tiếng ve là cách nói lạ: muốn giữ lại mùa hè."],
@@ -113,17 +113,17 @@
           "khac": [
             {"de":"Nói cây rừng **hiểu lòng mình**, người con đang thấy thế nào?","dung":"Giữa rừng vẫn có bạn sẻ chia","nhieu":[{"c":"Sợ hãi vì rừng vắng","vi":"Khổ 4 không có chữ nào nói sợ."},{"c":"Bực vì cây làm mình nhớ","vi":"Con biết ơn cây nên mới nói cây thơm mãi."}],"goi_y":["Lòng ai ở trong cái cây ấy?"],"giai":["Người con nhớ nhà, thấy cây toả hương như an ủi mình.","Cây thành người bạn giữa rừng."],"doc":[4]}
           ] },
-        {"id":"b6","dang":"ghep-cau","muc":2,"de":"“Con suối **ru** cánh rừng ngủ.” Ghép thành câu nói **cảm nghĩ**.","manh":["Chữ “ru”","làm con suối","như người mẹ"],"thua":[{"c":"chảy rất xiết","vi":"Suối chảy xiết thì đâu còn dịu dàng như ru."}],"goi_y":["Theo khuôn: chữ nào trước, gợi ra gì sau."],"giai":["**Chữ “ru” làm con suối như người mẹ.**","Ru là việc của mẹ, nên con suối thành ra dịu dàng."],
+        {"id":"b6","dang":"ghep-cau","muc":2,"de":"“Con suối **ru** cánh rừng ngủ.” Ghép thành câu **Chọn**.","manh":["Chữ “ru”","làm con suối","như người mẹ"],"thua":[{"c":"chảy rất xiết","vi":"Suối chảy xiết thì đâu còn dịu dàng như ru."}],"goi_y":["Câu Chọn nói vật giống người ở điểm nào. Con suối giống ai?"],"giai":["**Chữ “ru” làm con suối như người mẹ.**","Ru là việc của mẹ, nên con suối thành ra dịu dàng."],
           "khac": [
-            {"de":"“Vầng trăng **canh** biển suốt đêm.” Ghép thành câu nói **cảm nghĩ**.","manh":["Chữ “canh”","làm vầng trăng","như người lính"],"thua":[{"c":"tròn vành vạnh","vi":"Trăng tròn hay khuyết không liên quan tới chữ “canh”."}],"goi_y":["Theo khuôn: chữ nào trước, gợi ra gì sau."],"giai":["**Chữ “canh” làm vầng trăng như người lính.**","Canh gác là việc của lính, nên trăng cũng như đang thức."]}
+            {"de":"“Vầng trăng **canh** biển suốt đêm.” Ghép thành câu **Chọn**.","manh":["Chữ “canh”","làm vầng trăng","như người lính"],"thua":[{"c":"tròn vành vạnh","vi":"Trăng tròn hay khuyết không liên quan tới chữ “canh”."}],"goi_y":["Câu Chọn nói vật giống người ở điểm nào. Vầng trăng giống ai?"],"giai":["**Chữ “canh” làm vầng trăng như người lính.**","Canh gác là việc của lính, nên trăng cũng như đang thức."]}
           ] },
         {"id":"b7","dang":"chon","muc":3,"de":"Bài thơ kể chuyện một mùi thơm. **Điều sâu nhất** bài thơ nói là gì?","dung":"Yêu mẹ và yêu nước hoà làm một","nhieu":[{"c":"Xôi nếp mùa gặt rất ngon","vi":"Xôi chỉ là chỗ bắt đầu của nỗi nhớ thôi."},{"c":"Rừng Trường Sơn nhiều cây lạ","vi":"Cây chỉ có ở khổ cuối, và cũng để nói lòng người."}],"goi_y":["Khổ nào nói rõ lòng người con nhất? Trong đó có hai điều gì?"],"giai":["Từ mùi xôi, con nhớ mẹ, rồi nhớ cả đất nước.","Khổ 3 đặt hai tình yêu ấy cạnh nhau, chia đều."],"doc":[3],
           "khac": [
             {"de":"Nhớ mẹ như thế, vì sao người con **vẫn ở lại rừng**?","dung":"Vì đất nước cũng ở trong lòng anh","nhieu":[{"c":"Vì anh không nhớ đường về","vi":"Bài không nói thế. Anh nhớ quê rõ từng mùi vị."},{"c":"Vì mẹ không cho anh về","vi":"Bài không kể mẹ nói gì cả."}],"goi_y":["Ngoài mẹ, trong lòng anh còn gì nữa?"],"giai":["Khổ 3: nỗi nhớ chia đều cho mẹ già và đất nước.","Anh ở lại rừng để giữ nước, cũng là giữ cho mẹ."],"doc":[3,4]}
           ] },
-        {"id":"b8","dang":"tim-loi","muc":3,"khong_kiem":true,"de":"Minh viết cảm nghĩ về **khổ 3**. Dòng nào **sai**?","dong":["Khổ 3 có chữ “chia” dùng rất lạ.","“Chia” vốn dùng cho bánh kẹo, đồ vật.","Nhớ thêm đất nước nên con nhớ mẹ ít đi.","Em thấy người con thật giàu tình cảm."],"sai":2,"sua":"Con nhớ mẹ và nhớ nước **như nhau**.","vi":["Đúng: “chia” đi với nỗi nhớ là lạ.","Đúng: đó là nghĩa hằng ngày.",null,"Đúng: đây là phần “em thấy sao”."],"goi_y":["Chia đều thì có bên nào ít hơn không?"],"giai":["“Chia đều” là hai bên như nhau.","Thương nước không làm con bớt thương mẹ."],"doc":[3],
+        {"id":"b8","dang":"tim-loi","muc":3,"khong_kiem":true,"de":"Minh viết cảm nghĩ về **khổ 3**. Dòng nào **sai**?","dong":["Khổ 3 có chữ “chia” dùng rất lạ.","“Chia” vốn dùng cho bánh kẹo, đồ vật.","Nhớ thêm đất nước nên con nhớ mẹ ít đi.","Em thấy người con thật giàu tình cảm."],"sai":2,"sua":"Con nhớ mẹ và nhớ nước **như nhau**.","vi":["Đúng: “chia” đi với nỗi nhớ là lạ.","Đúng: đó là nghĩa hằng ngày.",null,"Đúng: đây là câu Thấy."],"goi_y":["Chia đều thì có bên nào ít hơn không?"],"giai":["“Chia đều” là hai bên như nhau.","Thương nước không làm con bớt thương mẹ."],"doc":[3],
           "khac": [
-            {"khong_kiem":true,"de":"Hà viết cảm nghĩ về **khổ 4**. Dòng nào **sai**?","dong":["Khổ 4 có cái cây biết hiểu lòng người.","Nhà thơ đã dùng phép so sánh.","Cây như một người bạn của anh bộ đội.","Em thấy ấm áp dù anh ở giữa rừng."],"sai":1,"sua":"Nhà thơ đã dùng phép **nhân hoá**.","vi":["Đúng: cây được viết như biết hiểu.",null,"Đúng: đây là điều chữ ấy gợi ra.","Đúng: đây là phần “em thấy sao”."],"goi_y":["Viết cây biết hiểu như người thì gọi là gì?"],"giai":["Hiểu lòng là việc của người.","Viết cây như người là nhân hoá."],"doc":[4]}
+            {"khong_kiem":true,"de":"Hà viết cảm nghĩ về **khổ 4**. Dòng nào **sai**?","dong":["Khổ 4 có cái cây biết hiểu lòng người.","Nhà thơ đã dùng phép so sánh.","Cây như một người bạn của anh bộ đội.","Em thấy ấm áp dù anh ở giữa rừng."],"sai":1,"sua":"Nhà thơ đã dùng phép **nhân hoá**.","vi":["Đúng: hiểu là chữ của người, dùng cho cây.",null,"Đúng: đây là câu Chọn.","Đúng: đây là câu Thấy."],"goi_y":["Viết cây biết hiểu như người thì gọi là gì?"],"giai":["Hiểu lòng là việc của người.","Viết cây như người là nhân hoá."],"doc":[4]}
           ] }
       ]
     }

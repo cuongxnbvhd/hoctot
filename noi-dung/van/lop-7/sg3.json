@@ -26,7 +26,7 @@
         {"xoa":true,"noi":"Em có bao giờ thích một thứ tới mức chỉ muốn giữ cho riêng mình không? Hôm nay có hai anh em mê một con chim như thế.","bang":"**Bồng chanh đỏ**\nĐỗ Chu","dang":"chao"},
         {"noi":"Nếu bắt được một con chim thật đẹp, em sẽ làm gì?","dang":"nghi","doan":true,"chon":["Nuôi trong lồng","Thả nó đi"],"dap":["Nhiều bạn cũng muốn thế. Hai anh em trong truyện cũng vậy, em đọc rồi xem chuyện ra sao nhé.","Em giữ ý ấy nhé. Đọc xong truyện, em xem hai anh em có giống mình không."]},
         {"xoa":true,"noi":"Bồng chanh đỏ là loài chim nhỏ, họ hàng với bói cá, lông rực rỡ. Chúng đào hang ở bờ đất bên đầm để làm tổ.","bang":"**Bồng chanh đỏ:** chim nhỏ, lông rực rỡ,\nlàm tổ trong hang ở bờ đất"},
-        {"xoa":true,"noi":"Trước khi đọc, cô chỉ em một cách theo dõi truyện. Nhân vật muốn gì? Muốn rồi thì làm gì? Làm rồi thì chuyện đi tới đâu?","bang":"**Muốn gì? → Làm gì? → Rồi sao?**"},
+        {"xoa":true,"noi":"Trước khi đọc, cô đưa em bốn chữ để theo dõi truyện. Nhân vật muốn gì, gặp chuyện gì, làm gì, rồi xong ra sao?","bang":"**Muốn** gì? → **Gặp** gì?\n→ **Làm** gì? → **Xong** ra sao?"},
         {"xoa":true,"noi":"Cô kể chuyện ngắn này. Đang đi một đường, chuyện bỗng rẽ sang đường khác. Em tìm xem rẽ ở chỗ nào.","bang":"Nam muốn có con sóc. Nam đặt bẫy.\nSóc sập bẫy, bỏ ăn hai ngày.\nNam mở cửa lồng.","cho":6,"dang":"nghi"},
         {"xoa":true,"noi":"Rẽ ở chỗ mở cửa lồng. Đang muốn giữ mà lại thả. Việc làm ngược với điều đang muốn, cô gọi là chỗ rẽ.","bang":"Muốn giữ sóc → **mở cửa lồng**\n= **chỗ rẽ** của truyện","dang":"mung"},
         {"xoa":true,"noi":"Gặp chỗ rẽ, em hỏi vì sao. Câu trả lời thường nằm ngay gần đó. Ở đây là con sóc bỏ ăn, Nam nhìn mà thương.","bang":"Vì sao thả? ← sóc bỏ ăn, Nam thương"},
@@ -36,7 +36,7 @@
         {"xoa":true,"noi":"Truyện hơi dài, em cứ đọc thong thả. Vừa đọc vừa canh hai điều: hai anh em muốn gì, và chỗ rẽ ở đâu.","bang":"Hai anh em muốn gì?\nChỗ rẽ ở đoạn nào?"}
       ],
       "ghi_nho": [
-        "Đọc truyện, theo dõi: **nhân vật muốn gì, làm gì, rồi sao**.",
+        "Theo dõi truyện bằng bốn chữ: **Muốn** gì, **Gặp** gì, **Làm** gì, **Xong** ra sao.",
         "**Chỗ rẽ** là lúc nhân vật làm ngược với điều đang muốn. Hỏi ngay: vì sao?",
         "Người kể không nói lòng ai thì mình **đoán qua lời nói, việc làm**, cả lúc im lặng."
       ],
@@ -105,23 +105,23 @@
         {"xoa":true,"noi":"Vì sao người ta đổi được? Thường là nhờ một câu hỏi, bắt mình đứng vào chỗ của người khác.","bang":"**Nếu là mình thì sao?**"},
         {"xoa":true,"noi":"Câu nào giúp Nam đứng vào chỗ của con chó lạc?","bang":"**Chị nói với Nam …**","chon":["Con chó này đẹp thật đấy.","Em đừng khóc nữa nhé.","Nếu em bị lạc, em mong gì?"],"dung":2,"khen":"Em chọn trúng rồi! Nghe xong câu ấy, Nam nghĩ khác ngay.","khen_lai":"Đúng câu này. Nó bắt Nam tưởng tượng mình là con chó.","sua":["Câu này chỉ khen con chó thôi. Em tìm câu bắt Nam phải nghĩ.","Câu này dỗ cho nín. Em tìm câu bắt Nam đặt mình vào chỗ khác.",null]},
         {"xoa":true,"noi":"Lớn lên không có nghĩa là hết tiếc. Nam trả con chó, đi về mà mắt đỏ hoe. Tiếc mà vẫn làm, thế mới quý.","bang":"Vẫn tiếc + vẫn làm điều đúng"},
-        {"xoa":true,"noi":"Đọc xong truyện, em rút ra điều truyện nhắn gửi. Đừng kể lại chuyện. Hãy nói một điều đúng cho cả mình.","bang":"~~Nam trả con chó cho chủ.~~ (kể lại)\n**Yêu là nghĩ cho người mình yêu.**"},
-        {"xoa":true,"noi":"Muốn thử, em bỏ tên nhân vật đi. Câu ấy đem nói với bạn mình mà vẫn đúng, thì đó là lời nhắn gửi.","bang":"Bỏ tên nhân vật đi, **vẫn đúng** với mọi người"},
+        {"xoa":true,"noi":"Đọc xong, em rút ra thông điệp, tức là điều truyện muốn nhắn với mình. Đừng kể lại chuyện. Hãy nói một điều đúng cho cả mình.","bang":"~~Nam trả con chó cho chủ.~~ (kể lại)\n**Yêu là nghĩ cho người mình yêu.**"},
+        {"xoa":true,"noi":"Muốn thử, em bỏ tên nhân vật đi. Câu ấy đem nói với bạn mình mà vẫn đúng, thì đó là thông điệp.","bang":"Bỏ tên nhân vật đi, **vẫn đúng** với mọi người"},
         {"xoa":true,"noi":"Em đọc lại truyện nhé. Tìm câu hỏi làm Hoài hết cãi, tìm lúc Hoài lớn lên, và xem cuối cùng đôi chim ra sao.","bang":"Câu hỏi nào làm Hoài hết cãi?\nHoài lớn lên lúc nào?\nĐôi chim ra sao?"}
       ],
       "ghi_nho": [
         "Nhân vật **lớn lên** khi chuyển từ nghĩ cho mình sang nghĩ cho người khác. So **lúc đầu** với **lúc cuối** là thấy.",
         "Câu hỏi giúp người ta đổi ý: **Nếu là mình thì sao?**",
-        "**Lời nhắn gửi** không kể lại truyện: bỏ tên nhân vật đi vẫn đúng với mọi người."
+        "**Thông điệp** là điều truyện muốn nhắn, không phải kể lại truyện: bỏ tên nhân vật đi vẫn đúng với mọi người."
       ],
       "cau": [
         {"id":"b1","dang":"chon","muc":1,"de":"Việc nào là **yêu kiểu hai**, muốn con vật được sống vui?","dung":"Đặt chậu nước cho chim trong vườn","nhieu":[{"c":"Bắt ve nhốt hộp để nghe kêu","vi":"Ve kêu cho mình nghe, còn ve thì khổ. Đó là kiểu một."},{"c":"Cắt bớt cánh cho chim khỏi bay","vi":"Như thế là giữ cho mình, chim không còn được bay."}],"goi_y":["Việc nào có lợi cho con vật, chứ không phải cho mình?"],"giai":["Chim có nước uống, vẫn bay tự do.","Nghĩ cho chim: đó là kiểu hai."],
           "khac": [
             {"dung":"Thả cá con mắc cạn về sông","nhieu":[{"c":"Vớt cá lên bờ để ngắm","vi":"Mình được ngắm, cá thì chết khô. Đó là kiểu một."},{"c":"Nuôi thật nhiều cá trong lọ bé","vi":"Nhiều cá cho mình thích, nhưng cá không thở nổi."}],"goi_y":["Việc nào có lợi cho con vật, chứ không phải cho mình?"],"giai":["Cá con được về sông sống tiếp.","Nghĩ cho cá: đó là kiểu hai."]}
           ] },
-        {"id":"b2","dang":"chon","muc":2,"de":"Truyện kể Nam nói dối, rồi nhận lỗi và được bạn tin lại. Câu nào là **lời nhắn gửi**?","dung":"Biết nhận lỗi thì được tin lại.","nhieu":[{"c":"Nam đã nhận lỗi với bạn.","vi":"Câu này kể lại chuyện của Nam."},{"c":"Bạn của Nam rất tốt bụng.","vi":"Câu này nhận xét một nhân vật, chưa đúng cho mọi người."}],"goi_y":["Bỏ tên nhân vật đi, câu nào vẫn đúng với mọi người?"],"giai":["Câu ấy không có tên ai, ai nghe cũng thấy đúng cho mình.","Hai câu kia chỉ nói về Nam và bạn Nam."],
+        {"id":"b2","dang":"chon","muc":2,"de":"Truyện kể Nam nói dối, rồi nhận lỗi và được bạn tin lại. Câu nào là **thông điệp**?","dung":"Biết nhận lỗi thì được tin lại.","nhieu":[{"c":"Nam đã nhận lỗi với bạn.","vi":"Câu này kể lại chuyện của Nam."},{"c":"Bạn của Nam rất tốt bụng.","vi":"Câu này nhận xét một nhân vật, chưa đúng cho mọi người."}],"goi_y":["Bỏ tên nhân vật đi, câu nào vẫn đúng với mọi người?"],"giai":["Câu ấy không có tên ai, ai nghe cũng thấy đúng cho mình.","Hai câu kia chỉ nói về Nam và bạn Nam."],
           "khac": [
-            {"de":"Truyện kể Hà dắt bà cụ qua đường, cả ngày thấy vui. Câu nào là **lời nhắn gửi**?","dung":"Giúp người thì lòng mình cũng vui.","nhieu":[{"c":"Hà dắt bà cụ qua đường.","vi":"Câu này kể lại chuyện của Hà."},{"c":"Bà cụ đi lại rất khó khăn.","vi":"Câu này nói về bà cụ, chưa đúng cho mọi người."}],"goi_y":["Bỏ tên nhân vật đi, câu nào vẫn đúng với mọi người?"],"giai":["Câu ấy không có tên ai, ai nghe cũng thấy đúng cho mình.","Hai câu kia chỉ nói về Hà và bà cụ."]}
+            {"de":"Truyện kể Hà dắt bà cụ qua đường, cả ngày thấy vui. Câu nào là **thông điệp**?","dung":"Giúp người thì lòng mình cũng vui.","nhieu":[{"c":"Hà dắt bà cụ qua đường.","vi":"Câu này kể lại chuyện của Hà."},{"c":"Bà cụ đi lại rất khó khăn.","vi":"Câu này nói về bà cụ, chưa đúng cho mọi người."}],"goi_y":["Bỏ tên nhân vật đi, câu nào vẫn đúng với mọi người?"],"giai":["Câu ấy không có tên ai, ai nghe cũng thấy đúng cho mình.","Hai câu kia chỉ nói về Hà và bà cụ."]}
           ] },
         {"id":"b3","dang":"chon","muc":1,"de":"**Hôm sau** Hoài ra đầm tìm, đôi chim thế nào?","dung":"Không thấy đâu nữa","nhieu":[{"c":"Đang nằm trong tổ","vi":"Hoài tìm khắp đầm mà không thấy bóng chim."},{"c":"Bị bạn khác bắt mất","vi":"Không ai bắt. Anh Hiền nói chúng dời tổ đi rồi."}],"goi_y":["Nấp sau mô đất, Hoài có thấy chim không?"],"giai":["Đoạn 9: Hoài tìm quanh đầm mà chẳng thấy con chim đỏ.","Đoạn 10, anh Hiền cho biết chúng đã chuyển tổ."],"doc":[9,10],
           "khac": [
@@ -149,7 +149,7 @@
           ] },
         {"id":"b8","dang":"chon","muc":3,"de":"**Đoạn cuối**, đôi chim trở về, sinh con. Chi tiết ấy muốn nói gì?","dung":"Không bị phá, thiên nhiên sẽ ở lại","nhieu":[{"c":"Chim nhớ chiếc lồng của anh Hiền","vi":"Đôi chim này chưa ở lồng ngày nào."},{"c":"Muốn bắt chim thì phải chờ lâu","vi":"Lúc này không ai muốn bắt chúng nữa."}],"goi_y":["Lúc bị bắt, chim làm gì? Lúc được yên, chim làm gì?"],"giai":["Bị động thì chúng bỏ đi, được yên thì chúng về.","Con người biết tôn trọng, chim muông sẽ ở cạnh."],"doc":[10,15],
           "khac": [
-            {"de":"Câu nào là **lời nhắn gửi** của truyện?","dung":"Yêu thiên nhiên thì để nó sống tự do.","nhieu":[{"c":"Hoài và anh đã thả hết chim.","vi":"Câu này kể lại chuyện."},{"c":"Muốn nuôi chim phải có lồng tốt.","vi":"Truyện nói ngược lại: mở lồng cho chim bay."}],"goi_y":["Bỏ tên nhân vật đi, câu nào vẫn đúng và hợp với cả truyện?"],"giai":["Hai lần thả chim, rồi chim trở về.","Cả truyện nói: yêu là để cho nó được sống đời của nó."],"doc":[]}
+            {"de":"Câu nào là **thông điệp** của truyện?","dung":"Yêu thiên nhiên thì để nó sống tự do.","nhieu":[{"c":"Hoài và anh đã thả hết chim.","vi":"Câu này kể lại chuyện."},{"c":"Muốn nuôi chim phải có lồng tốt.","vi":"Truyện nói ngược lại: mở lồng cho chim bay."}],"goi_y":["Bỏ tên nhân vật đi, câu nào vẫn đúng và hợp với cả truyện?"],"giai":["Hai lần thả chim, rồi chim trở về.","Cả truyện nói: yêu là để cho nó được sống đời của nó."],"doc":[]}
           ] }
       ]
     }

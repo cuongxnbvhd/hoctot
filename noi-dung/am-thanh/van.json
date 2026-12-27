@@ -1,6 +1,6 @@
 {
 "giong": "Đoan Trang",
-"nhip": 0.713,
+"nhip": 0.737,
 "loi": {
 "Chào em! Hôm nay cô dạy em một món rất được việc: muốn xin gì, nói sao cho người lớn phải gật đầu.": {
 "f": "van/8d536808f0.mp3",
@@ -11960,11 +11960,6 @@
 ]
 ]
 },
-"Hiểu một nhân vật, em gom bốn thứ: trông thế nào, làm gì, nói gì, nghĩ gì.": {
-"f": "van/7002cb6812.mp3",
-"d": 4.97,
-"m": []
-},
 "Giờ em mở trang sách ra. Chữ nhỏ dưới mỗi trang là lời giải nghĩa từ khó. Vừa đọc vừa canh: Mèn đáng khen chỗ nào, đáng chê chỗ nào.": {
 "f": "van/c632c6a9c5.mp3",
 "d": 8.8,
@@ -12225,11 +12220,6 @@
 ]
 ]
 },
-"Việc thứ ba, em hỏi: ai đang nói, người ấy ở đâu, đang nhớ ai?": {
-"f": "van/91a1cdf9b5.mp3",
-"d": 4.67,
-"m": []
-},
 "Em thử với hai dòng này. Ai đang nói?": {
 "f": "van/a36f074f2a.mp3",
 "d": 2.73,
@@ -12405,16 +12395,6 @@
 ]
 ]
 },
-"Viết cây cỏ, đồ vật như người, gọi là nhân hoá. Đọc nhân hoá, em hỏi: lòng ai đang ở trong đó?": {
-"f": "van/a7ce580db6.mp3",
-"d": 7.42,
-"m": [
-[
-11,
-4.11
-]
-]
-},
 "Câu này cho em thấy điều gì?": {
 "f": "van/4bcff21cfa.mp3",
 "d": 1.47,
@@ -12457,26 +12437,6 @@
 [
 9,
 2.73
-]
-]
-},
-"Muốn nói cảm nghĩ về một câu thơ, cô có cái khuôn ba phần. Chữ nào hay, chữ ấy gợi ra gì, em thấy thế nào.": {
-"f": "van/68b076c25f.mp3",
-"d": 7.69,
-"m": [
-[
-14,
-4.42
-]
-]
-},
-"Cô làm mẫu với hàng tre lúc nãy. Em nghe xem có đủ ba phần không nhé.": {
-"f": "van/0ff6a66bd7.mp3",
-"d": 3.97,
-"m": [
-[
-8,
-2.25
 ]
 ]
 },
@@ -12532,24 +12492,6 @@
 [
 15,
 3.84
-]
-]
-},
-"Trước khi đọc, cô chỉ em một cách theo dõi truyện. Nhân vật muốn gì? Muốn rồi thì làm gì? Làm rồi thì chuyện đi tới đâu?": {
-"f": "van/fc0733f9cc.mp3",
-"d": 8.68,
-"m": [
-[
-11,
-3.27
-],
-[
-15,
-5.09
-],
-[
-20,
-7.15
 ]
 ]
 },
@@ -12832,30 +12774,6 @@
 ]
 ]
 },
-"Đọc xong truyện, em rút ra điều truyện nhắn gửi. Đừng kể lại chuyện. Hãy nói một điều đúng cho cả mình.": {
-"f": "van/ffbc76762a.mp3",
-"d": 6.83,
-"m": [
-[
-10,
-3.63
-],
-[
-14,
-5.27
-]
-]
-},
-"Muốn thử, em bỏ tên nhân vật đi. Câu ấy đem nói với bạn mình mà vẫn đúng, thì đó là lời nhắn gửi.": {
-"f": "van/207aaef191.mp3",
-"d": 6.93,
-"m": [
-[
-8,
-3.1
-]
-]
-},
 "Em đọc lại truyện nhé. Tìm câu hỏi làm Hoài hết cãi, tìm lúc Hoài lớn lên, và xem cuối cùng đôi chim ra sao.": {
 "f": "van/db94424208.mp3",
 "d": 7.33,
@@ -12929,6 +12847,97 @@
 [
 14,
 4.29
+]
+]
+},
+"Muốn hiểu một nhân vật, em nhìn qua bốn ô cửa: dáng, lời, việc, ý nghĩ. Với bạn hay khoe, em nhìn ô việc kĩ nhất.": {
+"f": "van/e69cfae87a.mp3",
+"d": 9.04,
+"m": [
+[
+16,
+5.41
+]
+]
+},
+"Việc thứ ba, em hỏi: ai nói, nói với ai, lòng người ấy ra sao?": {
+"f": "van/afa258f303.mp3",
+"d": 4.91,
+"m": []
+},
+"Đợi là chữ của người. Lấy chữ của người dùng cho vật, gọi là nhân hoá. Đọc nhân hoá, em hỏi: lòng ai đang ở trong đó?": {
+"f": "van/bd72dbc271.mp3",
+"d": 9.12,
+"m": [
+[
+5,
+1.96
+],
+[
+16,
+5.78
+]
+]
+},
+"Muốn viết về một chữ hay, em dùng khung ba câu. Câu Tên: phép gì, ở chữ nào. Câu Chọn: vật giống người ở điểm nào. Câu Thấy: em thấy gì.": {
+"f": "van/173390340d.mp3",
+"d": 10.21,
+"m": [
+[
+11,
+3.61
+],
+[
+18,
+6.44
+],
+[
+26,
+9.17
+]
+]
+},
+"Cô làm mẫu với hàng tre lúc nãy. Em xem có đủ ba câu không nhé.": {
+"f": "van/026c937eb1.mp3",
+"d": 3.63,
+"m": [
+[
+8,
+2.24
+]
+]
+},
+"Trước khi đọc, cô đưa em bốn chữ để theo dõi truyện. Nhân vật muốn gì, gặp chuyện gì, làm gì, rồi xong ra sao?": {
+"f": "van/40a571d449.mp3",
+"d": 8.18,
+"m": [
+[
+12,
+3.91
+]
+]
+},
+"Đọc xong, em rút ra thông điệp, tức là điều truyện muốn nhắn với mình. Đừng kể lại chuyện. Hãy nói một điều đúng cho cả mình.": {
+"f": "van/d91e3e853a.mp3",
+"d": 8.91,
+"m": [
+[
+15,
+5.66
+],
+[
+19,
+7.34
+]
+]
+},
+"Muốn thử, em bỏ tên nhân vật đi. Câu ấy đem nói với bạn mình mà vẫn đúng, thì đó là thông điệp.": {
+"f": "van/d1aa386347.mp3",
+"d": 6.64,
+"m": [
+[
+8,
+2.99
 ]
 ]
 }

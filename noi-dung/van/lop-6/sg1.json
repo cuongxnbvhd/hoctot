@@ -39,22 +39,22 @@
         {"xoa":true,"noi":"Cô có một bạn kể thế này. Bạn ấy oai thật không? Em nhìn vào chữ nào mà biết?","bang":"Tôi giật đồ chơi của em gái.\nAi cũng thấy tôi thật oai.","cho":5,"dang":"nghi"},
         {"xoa":true,"noi":"Giật đồ chơi của em gái là việc đã làm. Còn chữ oai là bạn ấy tự phong. Muốn hiểu người thật, em tin vào việc làm.","bang":"**Việc làm:** giật đồ chơi của em gái\n~~**Tự khen:** thật oai~~","dang":"mung"},
         {"xoa":true,"noi":"Em thử nhé. Trong lời kể này, đâu là việc làm?","bang":"Tôi hét to cho cả ngõ giật mình.\nTrong ngõ, tôi là số một.","chon":["Hét cho cả ngõ giật mình","Là số một trong ngõ","Cả ngõ đều phục"],"dung":0,"khen":"Chuẩn rồi! Hét ầm lên là việc làm, còn số một là tự phong.","khen_lai":"Em tìm ra rồi. Bạn ấy hét ầm lên, đấy mới là việc làm.","sua":[null,"Số một là bạn ấy tự phong cho mình. Em tìm xem bạn ấy đã làm gì.","Trong lời kể không hề có chuyện ấy. Em đọc lại dòng đầu nhé."]},
-        {"xoa":true,"noi":"Hiểu một nhân vật, em gom bốn thứ: trông thế nào, làm gì, nói gì, nghĩ gì.","bang":"**Hình dáng** · **Việc làm**\n**Lời nói** · **Ý nghĩ**"},
+        {"xoa":true,"noi":"Muốn hiểu một nhân vật, em nhìn qua bốn ô cửa: dáng, lời, việc, ý nghĩ. Với bạn hay khoe, em nhìn ô việc kĩ nhất.","bang":"**Dáng** · **Lời** · **Việc** · **Ý nghĩ**"},
         {"xoa":true,"noi":"Giờ em mở trang sách ra. Chữ nhỏ dưới mỗi trang là lời giải nghĩa từ khó. Vừa đọc vừa canh: Mèn đáng khen chỗ nào, đáng chê chỗ nào.","bang":"**Đáng khen:** …\n**Đáng chê:** …"}
       ],
       "ghi_nho": [
         "Nhân vật tự khen thì chưa vội tin: em nhìn vào **việc làm** của nhân vật.",
         "**Truyện đồng thoại**: con vật, đồ vật biết nghĩ, biết nói như người mà vẫn giữ nét riêng của loài.",
-        "Hiểu nhân vật qua bốn thứ: **hình dáng, việc làm, lời nói, ý nghĩ**."
+        "Hiểu nhân vật qua bốn ô cửa: **dáng, lời, việc, ý nghĩ**."
       ],
       "cau": [
         {"id":"a1","dang":"chon","muc":1,"de":"Câu nào là của **truyện đồng thoại**?","dung":"Bác kiến thở dài: “Mai tôi phải dậy sớm.”","nhieu":[{"c":"Đàn kiến tha mồi về tổ trước cơn mưa.","vi":"Kiến ở đây làm đúng việc của kiến, không nghĩ, không nói như người."},{"c":"Bạn Hà ngồi xem đàn kiến bò.","vi":"Câu này kể về bạn Hà, còn kiến vẫn chỉ là kiến."}],"goi_y":["Tìm câu mà con vật nói, nghĩ như người."],"giai":["Bác kiến biết thở dài, biết lo việc ngày mai.","Con vật mà như người: truyện đồng thoại."],
           "khac": [
             {"de":"“Bác gà trống vỗ cánh, lo mai ngủ quên.” Chi tiết nào viết gà **như người**?","dung":"Lo mai ngủ quên","nhieu":[{"c":"Vỗ cánh","vi":"Gà thật cũng vỗ cánh. Đây là nét riêng của loài gà."},{"c":"Là gà trống","vi":"Đó là tên loài vật, chưa có gì giống người."}],"goi_y":["Việc nào gà thật không làm được?"],"giai":["Gà thật cũng vỗ cánh, nhưng không biết lo ngủ quên.","Biết lo là viết như người."]}
           ] },
-        {"id":"a2","dang":"ghep","muc":2,"de":"Minh ghi về một bạn trong truyện. Ghép mỗi thứ với **chi tiết** của nó.","cap":[["Hình dáng","Cao lêu nghêu"],["Việc làm","Đẩy bạn ngã"],["Lời nói","“Tránh ra cho tớ!”"],["Ý nghĩ","Thầm coi thường bạn"]],"goi_y":["Cái gì nhìn thấy, cái gì nghe thấy, cái gì ở trong bụng?"],"giai":["Cao lêu nghêu là nhìn thấy, đẩy bạn là việc làm.","Trong ngoặc kép là lời nói, “thầm” là ý nghĩ."],
+        {"id":"a2","dang":"ghep","muc":2,"de":"Minh ghi về một bạn trong truyện. Ghép mỗi **ô cửa** với chi tiết của nó.","cap":[["Dáng","Cao lêu nghêu"],["Việc","Đẩy bạn ngã"],["Lời","“Tránh ra cho tớ!”"],["Ý nghĩ","Thầm coi thường bạn"]],"goi_y":["Cái gì nhìn thấy, cái gì nghe thấy, cái gì ở trong bụng?"],"giai":["Cao lêu nghêu là dáng, đẩy bạn ngã là việc.","Trong ngoặc kép là lời, có chữ “thầm” là ý nghĩ."],
           "khac": [
-            {"de":"Hà ghi về một bạn trong truyện. Ghép mỗi thứ với **chi tiết** của nó.","cap":[["Hình dáng","Tóc cắt ngắn"],["Việc làm","Nhường ghế"],["Lời nói","“Bạn ngồi đi!”"],["Ý nghĩ","Thầm lo cho bạn"]],"goi_y":["Cái gì nhìn thấy, cái gì nghe thấy, cái gì ở trong bụng?"],"giai":["Tóc ngắn là nhìn thấy, nhường ghế là việc làm.","Trong ngoặc kép là lời nói, “thầm” là ý nghĩ."]}
+            {"de":"Hà ghi về một bạn trong truyện. Ghép mỗi **ô cửa** với chi tiết của nó.","cap":[["Dáng","Tóc cắt ngắn"],["Việc","Nhường ghế"],["Lời","“Bạn ngồi đi!”"],["Ý nghĩ","Thầm lo cho bạn"]],"goi_y":["Cái gì nhìn thấy, cái gì nghe thấy, cái gì ở trong bụng?"],"giai":["Tóc cắt ngắn là dáng, nhường ghế là việc.","Trong ngoặc kép là lời, có chữ “thầm” là ý nghĩ."]}
           ] },
         {"id":"a3","dang":"chon","muc":1,"de":"**Đoạn 1** chủ yếu cho em biết điều gì?","dung":"Dế Mèn khoẻ, đẹp và rất tự hào về mình","nhieu":[{"c":"Dế Mèn hay gây sự với bà con","vi":"Chuyện gây sự có thật, nhưng nằm ở đoạn 2."},{"c":"Dế Mèn chăm giúp đỡ hàng xóm","vi":"Bài không hề kể Mèn giúp ai."}],"goi_y":["Đoạn 1 tả vuốt, cánh, răng, râu. Mèn nghĩ gì về chúng?"],"giai":["Đoạn 1 tả càng, vuốt, cánh, đầu, răng, râu đều khoẻ và đẹp.","Mèn còn nói rõ là mình hãnh diện."],"doc":[1],
           "khac": [

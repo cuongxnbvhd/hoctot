@@ -217,13 +217,15 @@ Thu điếu, Qua Đèo Ngang, Lễ xướng danh, Tinh thần yêu nước đã 
 
 Bài còn bản quyền trong sách, học trên **ảnh trang sách của nhà mình** (anh đồng ý 27/12/2026). Trong kho công khai chỉ có lời giảng, câu hỏi và chỗ cắt trang, không có chữ hay ảnh của sách. Bố mẹ nạp file PDF một lần, iPad đủ trang của chặng nào thì chặng ấy hiện ra. Cách viết ở SOAN-BAI.md mục 11, cách chạy ở đầu file `app/trang-sach.js`.
 
+Núi này để **đem cách làm ở các núi kia ra dùng**, không dạy khung mới: gọi đúng tên cũ (**dáng, lời, việc, ý nghĩ**; **Gặp, Làm, Xong**; **Ai nói, Với ai, Lòng ra sao**; **Tên, Chọn, Thấy**). Để núi riêng, không trộn vào núi 3 (anh đồng ý 27/12/2026): sg1 đọc sau dh1; sg2, sg3 đọc sau dh4.
+
 3 chặng, 6 ý. Ý a dẫn vào rồi cho em đọc, ý b đọc lại và nghĩ sâu.
 
 | Chặng | Sách | Các ý (chuyện mở bài) |
 |---|---|---|
 | sg1 Bài học đường đời đầu tiên, Tô Hoài | Lớp 6 tập một, trang 12 đến 18 | Tự khen hay **việc làm** (bạn hay khoe). **Lần ngược chuỗi việc**, lúc yên và lúc nguy, nhận lỗi thật (rung tổ ong) |
-| sg2 Gặp lá cơm nếp, Thanh Thảo | Lớp 7 tập một, trang 43 | Đếm tiếng, vần liền, ai nói (mùi khói bếp). **Chữ dùng lạ**, nhân hoá, khuôn cảm nghĩ (chia cái bánh) |
-| sg3 Bồng chanh đỏ, Đỗ Chu | Lớp 7 tập một, trang 11 đến 16 | **Muốn gì, làm gì, chỗ rẽ** (con sóc bỏ ăn). Hai kiểu yêu, nhân vật lớn lên, lời nhắn gửi (bông hoa trong vườn trường) |
+| sg2 Gặp lá cơm nếp, Thanh Thảo | Lớp 7 tập một, trang 43 | Đếm tiếng, vần liền, ai nói (mùi khói bếp). **Chữ dùng lạ**, nhân hoá, khung Tên, Chọn, Thấy (chia cái bánh) |
+| sg3 Bồng chanh đỏ, Đỗ Chu | Lớp 7 tập một, trang 11 đến 16 | **Muốn, Gặp, Làm, Xong**, chỗ rẽ (con sóc bỏ ăn). Hai kiểu yêu, nhân vật lớn lên, thông điệp (bông hoa trong vườn trường) |
 
 **Đề xuất làm tiếp, chờ anh chốt**: Chuyện cổ tích về loài người (Xuân Quỳnh), Cô Tô (Nguyễn Tuân) lớp 6; Bầy chim chìa vôi (Nguyễn Quang Thiều), Đồng dao mùa xuân (Nguyễn Khoa Điềm) lớp 7; Lặng lẽ Sa Pa (Nguyễn Thành Long), Đồng chí (Chính Hữu) lớp 8. Đủ khoảng 9 chặng thì soạn bài thi cuối núi `thi-sg`, bây giờ chưa có.
 

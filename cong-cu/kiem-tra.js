@@ -36,7 +36,7 @@ const DIEM = /\(([^();$]+);([^();$]+)\)/;                                       
 // Các trường được dùng ở mỗi chỗ; gõ sai tên trường thì app lặng lẽ bỏ qua, nên phải bắt ở đây
 const TRUONG = {
   chang: ['id', 'ten', 'lop', 'sgk', 'mo_ta', 'y'], y: ['id', 'ten', 'giang', 'ghi_nho', 'cau', 'viet', 'bai'], bai: ['ten', 'tg', 'nguon', 'tho', 'doan', 'chu'],
-  viet: ['ghep', 'hoi', 'khung', 'goi_y', 'soat', 'hai_bai', 'uu_tien', 'muc', 'de'], khung: ['ten', 'viec', 'dau'], muc: ['ten', 'dat', 'chua', 'khen', 'sua', 'sua_ngan'], de: ['hoi', 'doc', 'phe'], phe: ['ten', 'mau', 'li'], li: ['c', 'manh', 'thua', 'cach'], hai_bai: ['hoi', 'chung', 'that', 'khen', 'nhac'],
+  viet: ['theo', 'ghep', 'hoi', 'khung', 'goi_y', 'soat', 'hai_bai', 'uu_tien', 'muc', 'de'], bai_dai: ['theo', 'hoi', 'chon', 'mau_doc', 'phan', 'soat', 'uu_tien', 'muc', 'de'], phan: ['ten', 'y', 'nhap', 'khung', 'goi_y'], khung: ['ten', 'viec', 'dau'], muc: ['ten', 'diem', 'dat', 'chua', 'khen', 'sua', 'sua_ngan'], de: ['hoi', 'doc', 'phan', 'phe'], phe: ['ten', 'mau', 'li', 'thua'], li: ['c', 'manh', 'thua', 'cach'], hai_bai: ['hoi', 'chung', 'that', 'khen', 'nhac'],
   nhip: ['noi', 'bang', 'cot', 'hinh', 'xoa', 'dang', 'cho', 'nghiem', 'chon', 'doan', 'dap', 'dung', 'khen', 'khen_lai', 'sua', 'toi_gian', 'tieng', 'tieng_dap', 'tieng_khen', 'tieng_khen_lai', 'tieng_sua'],
   cau: ['id', 'dang', 'muc', 'khac', 'de', 'hinh', 'goi_y', 'giai', 'tham', 'voi', 'pt', 'hoi', 'nghiem', 'ham', 'qua', 'so_hinh', 'doc'],
   chon: ['dung', 'nhieu', 'bang'], dien: ['dap', 'kieu', 'toi_gian', 'truoc', 'don_vi'], 'sap-xep': ['buoc'], ghep: ['cap'], 'tim-loi': ['dong', 'sai', 'sua', 'vi', 'khong_kiem'], 'ghep-cau': ['manh', 'thua', 'cach'],
@@ -97,6 +97,7 @@ export function soat() {
     if (/[{}]/.test(s)) loi.add(`${noi}: còn dấu { } chưa thay: ${s}`);
     const manh = s.split('$');
     if (manh.length % 2 === 0) loi.add(`${noi}: lẻ dấu $: ${s}`);
+    manh.filter((_, i) => !(i % 2)).join('').split('\n').forEach((d) => { for (const k of ['**', '~~']) if (d.split(k).length % 2 === 0) loi.add(`${noi}: dấu ${k} phải mở và đóng trên cùng một dòng: ${d}`); });
     let cuoi = null;
     manh.forEach((p, i) => {
       if (!(i % 2)) return;
@@ -280,12 +281,38 @@ export function soat() {
   }
   // Phần viết vào vở: đủ khung, mục chấm có đủ lời cho bố mẹ, mỗi phe có đáp án mẫu đúng số câu của khung
   function phanViet(v, noi) {
-    const co = (o, ten, cho) => { truong(o, TRUONG[ten], cho); TRUONG[ten].filter((k) => !['dau', 'cach', 'goi_y', 'hai_bai', 'uu_tien', 'doc'].concat(ten === 'viet' ? 'hoi' : []).includes(k)).forEach((k) => { if (!o[k] || !o[k].length) loi.add(`${cho}: thiếu "${k}"`); }); };
+    const co = (o, ten, cho) => { truong(o, TRUONG[ten], cho); TRUONG[ten].filter((k) => !['dau', 'cach', 'goi_y', 'hai_bai', 'uu_tien', 'doc', 'theo', 'diem', 'phan', 'y', 'nhap'].concat(ten === 'viet' ? 'hoi' : ten === 'phe' ? 'thua' : []).includes(k)).forEach((k) => { if (!o[k] || !o[k].length) loi.add(`${cho}: thiếu "${k}"`); }); };
+    if (v.phan || v.de.some((d) => d.phan)) return baiDai(v, noi, co);
     co(v, 'viet', noi); if (v.hoi && v.hoi.length !== 3) loi.add(`${noi}: "hoi" phải có đủ ba câu`); if (v.hai_bai) co(v.hai_bai, 'hai_bai', noi + ' hai bài');
     (v.khung || []).forEach((k, i) => co(k, 'khung', `${noi} khung ${i + 1}`)); (v.muc || []).forEach((k, i) => co(k, 'muc', `${noi} mục chấm ${i + 1}`));
     if (v.uu_tien && [...v.uu_tien].sort().join() !== (v.muc || []).map((_, i) => i).join()) loi.add(`${noi}: "uu_tien" phải kể đủ các mục chấm`);
     (v.de || []).forEach((d, i) => { const o = `${noi} đề ${i + 1}`; co(d, 'de', o); if ((d.phe || []).length < 2) loi.add(`${o}: phải có từ hai phe để em chọn`);
       (d.phe || []).forEach((p) => { const q = `${o} "${p.ten}"`; co(p, 'phe', q); if ((p.mau || []).length !== (v.khung || []).length) loi.add(`${q}: đáp án mẫu phải có ${v.khung.length} câu như khung`); (p.li || []).forEach((l) => { co(l, 'li', `${q}, lí do "${l.c}"`); ghepCau(l, `${q}, lí do "${l.c}"`); }); }); });
+  }
+
+  // Bài viết nhiều đoạn: mỗi "phan" là một đoạn có khung riêng, bài mẫu xếp theo từng đoạn. Cách viết ở SOAN-BAI.md mục 11
+  function baiDai(v, noi, co) {
+    truong(v, TRUONG.bai_dai, noi); ['soat', 'muc', 'de'].forEach((k) => { if (!v[k] || !v[k].length) loi.add(`${noi}: thiếu "${k}"`); });
+    const bo = (ds, o) => ds.forEach((p, i) => { const q = `${o} đoạn ${i + 1}`; truong(p, TRUONG.phan, q); if (!p.ten || !(p.khung || []).length) loi.add(`${q}: thiếu "ten" hoặc "khung"`); (p.khung || []).forEach((k, j) => co(k, 'khung', `${q} khung ${j + 1}`)); day(p.goi_y || [], q + ' gợi ý'); });
+    if (v.phan) bo(v.phan, noi);
+    if (v.mau_doc) { truong(v.mau_doc, ['ten', 'doan'], noi + ' bài mẫu cho em đọc'); (v.mau_doc.doan || []).forEach((x) => { if (Array.isArray(x) ? x.length !== 2 || !['giua', 'phai'].includes(x[0]) : typeof x !== 'string') loi.add(`${noi}: "mau_doc" mỗi đoạn là một chuỗi, hoặc ["giua" | "phai", chuỗi]`); }); }
+    day(v.hoi || [], noi + ' câu hỏi'); day(v.soat || [], noi + ' tự soát'); v.muc.forEach((k, i) => co(k, 'muc', `${noi} mục chấm ${i + 1}`));
+    if (v.uu_tien && [...v.uu_tien].sort().join() !== v.muc.map((_, i) => i).join()) loi.add(`${noi}: "uu_tien" phải kể đủ các mục chấm`);
+    const diem = v.muc.filter((m) => m.diem); if (diem.length && (diem.length < v.muc.length || diem.reduce((x, m) => x + m.diem, 0) !== 4)) loi.add(`${noi}: mục chấm phải cùng có "diem", cộng lại đúng 4`);
+    v.de.forEach((d, i) => {
+      const o = `${noi} đề ${i + 1}`, phan = d.phan || v.phan; co(d, 'de', o); if (d.phan) bo(d.phan, o); if (typeof d.doc === 'string') chuoi(d.doc, o + ' bài đọc');
+      if (!phan) return loi.add(`${o}: thiếu "phan"`);
+      if (d.phe.length > 1 && !(v.hoi || [])[0]) loi.add(`${o}: có nhiều phe mà thiếu câu hỏi chọn phe`);
+      const nhap = phan.filter((p) => !p.y && p.nhap).length; if (nhap && nhap < phan.filter((p) => !p.y).length) loi.add(`${o}: đoạn thì có câu gợi dàn ý "nhap", đoạn thì không`);
+      d.phe.forEach((p) => {
+        const q = `${o} "${p.ten}"`; truong(p, TRUONG.phe, q);
+        if ((p.mau || []).length !== phan.length || p.mau.some((m, k) => m.length !== phan[k].khung.length)) loi.add(`${q}: bài mẫu phải đủ từng đoạn, mỗi đoạn đúng số câu của khung`);
+        const li = p.li || [], y = phan.filter((x) => x.y).length; [...li, ...(p.thua || [])].forEach((l) => truong(l, ['c', 'vi'], q + ' ý'));
+        if ((p.thua || []).some((l) => !l.vi)) loi.add(`${q}: ý thừa phải có "vi"`);
+        if (li.length ? !v.chon || li.length <= v.chon || !(v.hoi || [])[1] : v.chon) loi.add(`${q}: "li", "chon" và câu hỏi chọn ý phải đi cùng nhau, "li" nhiều hơn "chon"`);
+        if (phan.length > 1 && y !== (li.length ? v.chon : 0)) loi.add(`${q}: số đoạn có "y" phải bằng "chon"`);
+      });
+    });
   }
 
   function motCau(c, noi) {
@@ -504,7 +531,8 @@ export function soat() {
         day(y.ghi_nho, noi + ' ghi nhớ');
         IT_NHAT.forEach((it, i) => { const co = y.cau.filter((c) => c.muc === i + 1).length; if (co < it) loi.add(`${noi}: mới có ${co} câu mức ${i + 1}, cần ít nhất ${it}`); });
         cacCau(y.cau, noi, f.id, ma, y.bai);
-        if (y.viet) { phanViet(y.viet, noi + ' viết vở'); if (!y.bai && y.viet.de.some((d) => d.doc === true)) loi.add(`${noi} viết vở: đề ghi "doc": true mà ý này không có bài đọc`); }
+        if (y.viet) { phanViet(y.viet, noi + ' viết vở'); if (!y.bai && y.viet.de.some((d) => d.doc === true)) loi.add(`${noi} viết vở: đề ghi "doc": true mà ý này không có bài đọc`);
+          (y.viet.theo || []).forEach((t) => { const [id, k] = t.split('/'), truoc = (id === f.id ? f : bai[id] || { y: [] }).y.find((x) => x.id === k); if (!truoc || !truoc.viet || truoc.viet.de.length !== y.viet.de.length || truoc.viet.de.some((d, i) => d.phe.length !== y.viet.de[i].phe.length)) loi.add(`${noi} viết vở: "theo" phải trỏ tới ý viết vở có cùng số đề, số phe: ${t}`); }); }
       }
       const khai = Object.entries(c.sach || {}).flatMap(([q, ds]) => ds.map((t) => `${q}-${String(t).padStart(3, '0')}`)).sort().join(), dung = [...trangDung].sort().join();
       if (khai !== dung) loi.add(`${f.id}: "sach" trong muc-luc.json phải đúng bằng các trang bài đọc dùng tới: ${dung}`);

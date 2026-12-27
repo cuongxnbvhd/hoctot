@@ -65,9 +65,11 @@ export const chuDiem = (x) => x.toLocaleString('vi-VN');
 
 // Chặng có phần viết vở thì phải viết mới qua được, nên không mời "Kiểm tra nhanh"
 export const coViet = (nd) => nd.y.some((y) => y.viet);
+// Các đoạn của một bài viết dài (mỗi đề có thể có bộ đoạn riêng); bài một đoạn thì không có
+export const phanCua = (viet, de = viet.de[0]) => de.phan || viet.phan || null;
 // Việc nên làm tiếp trong một mạch
 export async function viecTiep(m) {
-  const dang = kho().viet.do, cd = dang && m.chang.find((c) => c.id === dang.y.split('/')[0]);
+  const { do: dangDo, gac } = kho().viet, dang = [dangDo, ...Object.values(gac || {})].find((d) => d && m.chang.some((c) => c.id === d.y.split('/')[0])), cd = dang && m.chang.find((c) => c.id === dang.y.split('/')[0]);
   if (cd) { const y = (await taiChang(cd.id)).y.find((k) => k.id === dang.y.split('/')[1]); if (y) return { loai: 'y', chang: cd, y, ten: 'Viết tiếp bài đang dở', phut: 8, viec: 'Làm tiếp từ chỗ vừa nghỉ' }; }
   const lai = kho().viet.bai.find((b) => b.nx && b.nx.lai && b.xem !== 'xong' && m.chang.some((c) => c.id === b.y.split('/')[0]));
   if (lai) { const [id, k] = lai.y.split('/'), chang = m.chang.find((c) => c.id === id), y = (await taiChang(id)).y.find((x) => x.id === k); if (y) return { loai: 'y', chang, y, lai, ten: 'Viết lại bài bố mẹ dặn', phut: 10, viec: y.viet.de[lai.de].hoi.replace(/[.?]$/, '') }; }
@@ -78,7 +80,7 @@ export async function viecTiep(m) {
     const y = nd.y.find((k) => !yXong(nd, k));
     const batDau = nd.y.some((k) => yXong(nd, k));
     if (!batDau && !t.kiemTra && !coViet(nd)) return { loai: 'kiem-tra', chang: c, ten: 'Kiểm tra nhanh', phut: 4 };
-    if (y) return { loai: 'y', chang: c, y, ten: y.ten, phut: y.viet ? 20 : 12, viec: y.viet ? 'Nghe giảng, viết vở' : 'Nghe giảng, làm bài' };
+    if (y) return { loai: 'y', chang: c, y, ten: y.ten, phut: !y.viet ? 12 : (phanCua(y.viet) || []).length > 1 ? 40 : 20, viec: y.viet ? 'Nghe giảng, viết vở' : 'Nghe giảng, làm bài' };
     return { loai: 'thu-thach', chang: c, ten: 'Thử thách lên đỉnh chặng', phut: 8 };
   }
   const thi = (ten) => ({ loai: 'thi', mach: m, ten, phut: THI.phut }), t = diemThi(m);

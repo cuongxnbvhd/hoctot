@@ -48,7 +48,7 @@ Cách viết:
 
 ## 4. Viết công thức
 
-Đặt giữa hai dấu `$`. In đậm bằng `**chữ**`, gạch bỏ bằng `~~chữ~~` (chỉ ngoài `$`), xuống dòng bằng `\n`.
+Đặt giữa hai dấu `$`. In đậm bằng `**chữ**`, gạch bỏ bằng `~~chữ~~` (chỉ ngoài `$`), mở và đóng trên cùng một dòng; xuống dòng bằng `\n`.
 
 | Viết | Hiện ra |
 |---|---|
@@ -358,3 +358,24 @@ Mẫu: `noi-dung/van/lop-6/cd1.json`, đề có bài thơ thì xem `lop-7/cd6.js
 - `hai_bai` bỏ được. Đề có từ hai phe trở lên, phe nào cũng viết được, không có phe "đúng".
 - **Đã phát hành thì không đổi thứ tự** `de`, `phe`, `li`, `muc`: bài đã nộp nhớ theo số thứ tự. Thêm thì thêm vào cuối.
 - Bài đầu viết 1 đến 4 câu, sau lên 8 đến 10 câu, rồi cả bài.
+
+**Bài dài, nhiều đoạn** (núi Viết bài). `viet` có `phan` thì app đi theo lối khác: chọn đề, đọc trọn một bài mẫu của đề khác, chọn ý và ghi dàn ý, viết từng đoạn (nghỉ lúc nào cũng được), tự soát, chụp tới sáu trang. Mẫu: `noi-dung/van/lop-7/vb5.json`.
+
+```json
+"viet": {
+  "theo": ["vb1/a"], "hoi": ["Hỏi chọn phe", "Chọn **hai** lí do em có chuyện thật để kể."], "chon": 2,
+  "phan": [{ "ten": "Mở bài", "nhap": "câu gợi lúc ghi dàn ý", "khung": [{ "ten": "Gọi", "viec": "", "dau": "" }], "goi_y": [] },
+           { "ten": "Lí do 1", "y": true, "khung": [], "goi_y": [] }],
+  "soat": [], "uu_tien": [0], "muc": [{ "ten": "Đủ ba phần", "diem": 0.5, "dat": "", "chua": "", "khen": "", "sua": "", "sua_ngan": "" }],
+  "de": [{ "hoi": "Đề bài", "phe": [{ "ten": "Tán thành", "li": [{ "c": "ý viết gọn" }], "thua": [{ "c": "ý lạc", "vi": "vì sao lạc" }], "mau": [["câu Gọi", "câu Đề", "câu Ý"], ["đoạn sau"]] }] }]
+}
+```
+
+- `y: true` là đoạn ứng với một ý em chọn, số đoạn ấy bằng `chon`; em chạm ý nào trước thì viết trước. Không có `li` thì bỏ `chon`. Không đoạn nào có `nhap`, cũng không có `li` thì app bỏ bước dàn ý. Chỉ một `phan` là bài lập dàn ý.
+- `mau` xếp theo từng đoạn, mỗi mục ứng một dòng khung, một mục được gồm hai ba câu. **Em cũng đọc `mau`** (của đề khác), nên phải đáng học, và chuyện trong đó không trùng chuyện cô giảng, chuyện trong câu hỏi. Bài văn chừng 260 đến 340 chữ. Muốn em đọc bài riêng thì thêm `"mau_doc": { "ten": "", "doan": ["", ["giua", ""], ["phai", ""]] }`.
+- Một đề được có một phe. Đề nào cần bộ đoạn riêng thì để `phan` trong đề ấy (mẫu: vb9 ý b).
+- `theo`: bài viết tiếp bài hôm trước, app giữ đúng đề, đúng phe đã chọn, nên hai ý phải cùng số đề, số phe, cùng thứ tự.
+- `muc` có `diem` thì cả bộ phải có, cộng lại đúng 4; bố mẹ chọn Đạt, Một nửa, Chưa, app cộng điểm. Dàn ý, văn bản hành chính thì không chấm điểm.
+- `sua` phải chữa đúng cái lỗi ghi ở `chua`, vì app ghép sẵn thành lời dặn gửi cho con.
+- Lời đề, tên kiểu bài viết đúng như sách và đề thi (nghị luận, biểu cảm, thuyết minh, đặc sắc nghệ thuật), rồi giải nghĩa bằng lời dễ. Đối chiếu yêu cầu của kiểu bài trong sách, vì thầy cô chấm theo đó.
+- Xong một núi trọng tâm thì giao một người rà độc lập (Opus, mức suy nghĩ cao), đưa file bài và chuẩn soạn, không nói trước ý mình. Lần đầu với núi 4 bắt được hơn trăm chỗ mà tự rà bỏ sót.

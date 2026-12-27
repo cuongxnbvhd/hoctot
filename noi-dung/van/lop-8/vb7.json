@@ -1,0 +1,1132 @@
+{
+  "id": "vb7",
+  "ten": "Viết về một bài thơ",
+  "lop": 8,
+  "sgk": "Ngữ văn 8, tập một, Bài 2, Bài 4",
+  "mo_ta": "Phân tích thơ Đường luật và thơ trào phúng: dừng ở từng chữ, không diễn thơ ra văn xuôi.",
+  "y": [
+    {
+      "id": "a",
+      "ten": "Phân tích bài thơ Đường luật",
+      "bai": {
+        "ten": "Cảnh khuya",
+        "tg": "Hồ Chí Minh",
+        "tho": true,
+        "doan": ["Tiếng suối trong như tiếng hát xa,","Trăng lồng cổ thụ, bóng lồng hoa.","Cảnh khuya như vẽ, người chưa ngủ,","Chưa ngủ vì lo nỗi nước nhà."],
+        "chu": [["cổ thụ","cây to, sống đã lâu năm"],["lồng","cái này đan vào trong cái kia"],["nỗi nước nhà","việc của đất nước"]]
+      },
+      "giang": [
+        {
+          "xoa": true,
+          "noi": "Bà hỏi: bài thơ này hay ở đâu hả Nam? Nam đáp: dạ, tức là có cỏ, có cây, có đá, có hoa ạ. Bà bảo: thế để bà đọc thơ còn hơn!",
+          "bang": "“Cỏ cây chen đá, lá chen hoa”\nNam: “Tức là có cỏ, có cây, có đá, có hoa ạ.”",
+          "dang": "chao"
+        },
+        {
+          "xoa": true,
+          "noi": "Nam làm gì với câu thơ vậy nhỉ?",
+          "bang": "Nam: “Tức là có cỏ, có cây…”",
+          "doan": true,
+          "chon": ["Nói lại câu thơ bằng văn xuôi","Phân tích câu thơ"],
+          "dap": [
+            "Cô cũng nghĩ thế. Nói lại như vậy thì thơ mất hết nhạc, mà mình chẳng thêm được điều gì.",
+            "Nam mới đếm những thứ có trong câu thơ thôi. Bà vẫn chưa biết nó hay ở đâu."
+          ],
+          "dang": "nghi"
+        },
+        {
+          "xoa": true,
+          "noi": "Đó là lỗi hay gặp nhất khi viết về thơ: diễn thơ ra văn xuôi. Phân tích là dừng lại ở một chữ, nói xem chữ ấy làm được việc gì.",
+          "bang": "~~Diễn thơ ra văn xuôi~~\n**Dừng ở một chữ:** chữ ấy làm được việc gì?"
+        },
+        {
+          "xoa": true,
+          "noi": "Cô dừng ở chữ chen. Cỏ cây với đá, lá với hoa, sao không đứng cạnh, mà lại chen? Em thử nghĩ xem.",
+          "bang": "“Cỏ cây **chen** đá, lá **chen** hoa”\n(Bà Huyện Thanh Quan, Qua Đèo Ngang)",
+          "cho": 6,
+          "dang": "nghi"
+        },
+        {
+          "xoa": true,
+          "noi": "Chen là chật, là um tùm, không có lối cho người. Nên đọc lên, mình thấy cảnh đèo rậm rạp, hoang vắng. Cô viết lại đủ ba câu nhé.",
+          "hinh": {
+            "loai": "vo",
+            "dong": [
+              "Cảnh đèo um tùm mà vắng vẻ.",
+              "“Cỏ cây chen đá, lá chen hoa”: một câu có tới hai chữ “chen”.",
+              "Cây cỏ phải chen nhau mà sống, như thể đã lâu chẳng có ai đi qua."
+            ],
+            "nhan": ["Ý","Ví","Thấy"]
+          }
+        },
+        {
+          "xoa": true,
+          "noi": "Vẫn là Ý, Ví, Thấy, như khi viết về truyện. Còn chia thân bài thế nào? Nhiều bài thơ Đường luật tả cảnh thì cảnh trước, tình sau. Mình thử lối ấy nhé.",
+          "bang": "**Cảnh trước, tình sau**\nĐoạn 1: cảnh\nĐoạn 2: tình"
+        },
+        {
+          "xoa": true,
+          "noi": "Qua Đèo Ngang cũng thế. Mấy câu đầu là cỏ cây, nhà chợ. Tới cuối, lòng người mới hiện ra, chỉ có mình với mình.",
+          "bang": "“Dừng chân đứng lại: trời, non, nước,\nMột mảnh tình riêng, **ta với ta**.”"
+        },
+        {
+          "xoa": true,
+          "noi": "Rồi thêm một đoạn về cách viết, đề thi gọi là đặc sắc nghệ thuật. Phép so sánh, hai câu đối, hay chữ lặp, chọn một thứ rồi nói nó làm được gì.",
+          "hinh": {
+            "loai": "vo",
+            "dong": [
+              "Nhà thơ để hai chữ “ta” đứng cạnh nhau.",
+              "“Ta với ta” nghe như hai người, hoá ra chỉ có một.",
+              "Trời đất rộng thế mà người thì lẻ loi, càng đọc càng thấy cô đơn."
+            ],
+            "nhan": ["Cách viết","Ví","Thấy"]
+          }
+        },
+        {
+          "xoa": true,
+          "noi": "Đến lượt em. Trong Thu điếu có câu: lá vàng trước gió sẽ đưa vèo. Câu nào phân tích được chữ vèo?",
+          "bang": "“Lá vàng trước gió sẽ đưa **vèo**.”\n(Nguyễn Khuyến, Thu điếu)",
+          "chon": [
+            "Có chiếc lá vàng bị gió thổi bay đi trước mặt nhà thơ",
+            "Câu thơ rất hay, dùng từ ngữ giàu hình ảnh, gợi cảm",
+            "Lá rụng nhanh, thoáng cái đã mất, làm cảnh càng tĩnh"
+          ],
+          "dung": 2,
+          "khen": "Hay lắm! Chỉ một chữ vèo mà em nghe ra cả cái lặng của mùa thu.",
+          "khen_lai": "Câu này dừng ở đúng một chữ, rồi nói chữ ấy làm được việc gì. Phân tích là thế.",
+          "sua": [
+            "Câu này diễn lại câu thơ, giống Nam lúc nãy. Em tìm câu nói về riêng chữ vèo xem.",
+            "Câu này khen suông, dán vào câu thơ nào cũng vừa. Em tìm câu nói chữ vèo làm được gì nhé.",
+            null
+          ]
+        },
+        {
+          "xoa": true,
+          "noi": "Dặn em, thơ chép vào bài thì chép đúng từng chữ, từng dấu phẩy, đặt trong ngoặc kép. Chép sai một chữ là mất điểm oan. Hai câu liền nhau thì ngăn bằng một gạch chéo.",
+          "bang": "“Cảnh khuya như vẽ, người chưa ngủ, **/** Chưa ngủ vì lo nỗi nước nhà.”\nchép **đúng từng chữ**"
+        },
+        {
+          "xoa": true,
+          "noi": "Đừng cố nói hết mọi chữ. Mỗi đoạn chọn một, hai chữ đắt nhất. Đi chậm ở chỗ đẹp, giống như lúc em đi chơi xa ấy.",
+          "bang": "Mỗi đoạn: **một, hai chữ đắt**"
+        },
+        {
+          "xoa": true,
+          "noi": "Cảnh, tình, rồi cách viết. Giờ em đọc một bài chỉ có bốn câu, Bác Hồ viết giữa rừng Việt Bắc, hồi đang kháng chiến.",
+          "bang": "**Mở bài → Cảnh → Tình → Cách viết → Kết bài**",
+          "dang": "leo"
+        }
+      ],
+      "ghi_nho": [
+        "Đừng **diễn thơ ra văn xuôi**. Dừng ở một chữ, nói chữ ấy làm được gì.",
+        "Thơ Đường luật **tả cảnh** hay đi **cảnh trước, tình sau**. Mỗi thứ một đoạn, viết **Ý, Ví, Thấy**.",
+        "Chép thơ đúng từng chữ, đặt trong ngoặc kép. Hai câu liền thì ngăn bằng gạch chéo."
+      ],
+      "cau": [
+        {
+          "id": "a1",
+          "dang": "chon",
+          "muc": 1,
+          "de": "Câu nào **phân tích** câu thơ đầu, không phải diễn lại?",
+          "dung": "So suối với tiếng hát làm rừng khuya bỗng ấm hơi người",
+          "nhieu": [
+            {"c":"Tiếng suối chảy rất trong, nghe giống như tiếng ai hát ở xa","vi":"Đây là diễn lại câu thơ bằng văn xuôi, chưa thêm được gì."},
+            {"c":"Câu thơ rất hay, đã tả tiếng suối một cách sinh động nhất","vi":"Đây là khen suông, chưa nói hay ở chữ nào."}
+          ],
+          "goi_y": ["Câu nào nói được: phép so sánh ấy làm nên điều gì?"],
+          "giai": ["Suối thì lạnh, tiếng hát thì ấm: rừng vắng mà không buồn.","Nói được điều phép so sánh làm ra là phân tích."],
+          "doc": [1],
+          "khac": [
+            {
+              "de": "Câu nào **phân tích** câu thơ thứ hai, không phải diễn lại?",
+              "dung": "Hai chữ “lồng” làm trăng, cây, hoa quấn quýt lấy nhau",
+              "nhieu": [
+                {"c":"Ánh trăng chiếu vào cây cổ thụ, bóng cây thì in vào hoa","vi":"Đây là diễn lại câu thơ bằng văn xuôi, chưa thêm được gì."},
+                {"c":"Câu thơ rất đẹp, cho thấy tác giả yêu thiên nhiên vô cùng","vi":"Đây là khen suông, chưa nói đẹp ở chữ nào."}
+              ],
+              "goi_y": ["Câu nào dừng lại ở một chữ, nói chữ ấy làm được gì?"],
+              "giai": ["“Lồng” là cái này đan vào cái kia, chẳng thứ gì đứng một mình.","Nói được việc của một chữ là phân tích."],
+              "doc": [2]
+            }
+          ]
+        },
+        {
+          "id": "a2",
+          "dang": "ghep",
+          "muc": 1,
+          "de": "Đoạn văn về câu thơ đầu của bài “Cảnh khuya”. Nối mỗi tên với câu của nó.",
+          "cap": [
+            ["**Ý**","Đêm rừng Việt Bắc vắng mà không lạnh lẽo."],
+            ["**Ví**","“Tiếng suối trong như tiếng hát xa”"],
+            ["**Thấy**","Suối mà nghe như có người hát, thì đêm đâu còn hoang vu nữa."],
+            ["Diễn lại thơ","Có một con suối chảy ở xa, nghe như ai đang hát."]
+          ],
+          "goi_y": ["Câu nào chép từ thơ? Câu nào nói điều mình nghĩ ra?"],
+          "giai": ["Ý nêu cảm nhận, Ví chép thơ, Thấy nói phép so sánh làm được gì.","Câu cuối chỉ nói lại câu thơ."],
+          "doc": [1],
+          "khac": [
+            {
+              "de": "Đoạn văn về câu thơ cuối của bài “Cảnh khuya”. Nối mỗi tên với câu của nó.",
+              "cap": [
+                ["**Ý**","Người trong bài thức vì một nỗi lo lớn."],
+                ["**Ví**","“Chưa ngủ vì lo nỗi nước nhà”"],
+                ["**Thấy**","Tưởng thức để ngắm trăng, hoá ra trong lòng là cả đất nước."],
+                ["Diễn lại thơ","Bác chưa ngủ, vì Bác đang lo việc nước."]
+              ],
+              "goi_y": ["Câu nào chép từ thơ? Câu nào nói điều mình nghĩ ra?"],
+              "giai": ["Ý nêu cảm nhận, Ví chép thơ, Thấy nói điều ẩn sau câu thơ.","Câu cuối chỉ nói lại câu thơ."],
+              "doc": [4]
+            }
+          ]
+        },
+        {
+          "id": "a3",
+          "dang": "chon",
+          "muc": 2,
+          "de": "Bài thơ đi từ **cảnh** sang **tình** ở chỗ nào?",
+          "dung": "Ngay giữa câu 3: “như vẽ” còn là cảnh, “người chưa ngủ” là người",
+          "nhieu": [
+            {"c":"Ở đầu câu 2, vì câu 2 có trăng, có cây và có hoa","vi":"Trăng, cây, hoa vẫn là cảnh. Em tìm chỗ có người xuất hiện."},
+            {"c":"Ở câu 1, vì có tiếng hát thì phải có người đang hát","vi":"“Như tiếng hát” là so sánh thôi, chưa có ai hát cả."}
+          ],
+          "goi_y": ["Tìm chữ đầu tiên nói tới con người."],
+          "giai": ["Nửa câu đầu khép lại bức tranh, nửa câu sau mở ra lòng người.","Biết chỗ rẽ là biết chia thân bài."],
+          "doc": [3],
+          "khac": [
+            {
+              "de": "Viết bài phân tích, em chia hai đoạn **Cảnh** và **Tình** thế nào cho hợp?",
+              "dung": "Cảnh: câu 1, 2; Tình: câu 3, 4, từ chỗ người hiện ra",
+              "nhieu": [
+                {"c":"Cảnh: câu 1; Tình: câu 2, 3, 4, vì trăng rất tình tứ","vi":"Câu 2 toàn trăng, cây, hoa: vẫn là cảnh. Người tới câu 3 mới xuất hiện."},
+                {"c":"Mỗi câu thơ một đoạn, để khỏi phải tìm xem câu nào là cảnh","vi":"Chia thế thì bốn đoạn vụn, dễ thành diễn lại từng câu."}
+              ],
+              "goi_y": ["Người xuất hiện ở câu thơ thứ mấy?"],
+              "giai": ["Hai câu đầu là rừng đêm, hai câu sau là lòng người.","Cảnh trước, tình sau."],
+              "doc": [2,3]
+            }
+          ]
+        },
+        {
+          "id": "a4",
+          "dang": "chon",
+          "muc": 2,
+          "de": "Câu 3 kết thúc bằng “**chưa ngủ**”, câu 4 mở đầu lại bằng “**chưa ngủ**”. Câu Thấy nào hợp nhất?",
+          "dung": "Cùng một lần thức mà có hai lẽ: vì cảnh đẹp, và vì lo cho nước",
+          "nhieu": [
+            {"c":"Tác giả nhắc lại để người đọc nhớ rằng đêm đã khuya lắm rồi","vi":"Khuya thì chữ “khuya” đã nói. Hai chữ “chưa ngủ” nối sang điều khác."},
+            {"c":"Tác giả lặp lại để than rằng mình bị mất ngủ, người rất mệt","vi":"Bài không có chữ nào than mệt. Câu bốn nói rõ vì sao chưa ngủ."}
+          ],
+          "goi_y": ["Đọc câu 3 xong, em đoán vì sao người chưa ngủ? Đọc câu 4 thì sao?"],
+          "giai": ["Tới câu 3 mình tưởng Bác thức ngắm cảnh, sang câu 4 mới biết còn nỗi lo.","Chữ lặp như bản lề nối hai nửa ấy."],
+          "doc": [3,4],
+          "khac": [
+            {
+              "de": "Câu 2 có hai chữ “**lồng**”. Câu Thấy nào hợp nhất?",
+              "dung": "Trăng, cây, hoa đan vào nhau, đêm rừng nhiều tầng mà êm",
+              "nhieu": [
+                {"c":"Tác giả dùng lại chữ cũ vì chưa tìm ra chữ nào khác để thay","vi":"Chữ lặp trong thơ hay là có ý. Em nghĩ xem nó làm nên hình ảnh gì."},
+                {"c":"Trăng ở trên trời, còn cây và hoa thì ở dưới mặt đất rất xa","vi":"“Lồng” là đan vào trong nhau, ngược hẳn với xa nhau."}
+              ],
+              "goi_y": ["“Lồng” là đặt cái này vào trong cái kia. Hai lần như thế thì cảnh ra sao?"],
+              "giai": ["Trăng vào trong cây, bóng cây vào trong hoa: chỗ nào cũng chạm nhau.","Một chữ lặp mà vẽ được cả chiều sâu."],
+              "doc": [2]
+            }
+          ]
+        },
+        {
+          "id": "a5",
+          "dang": "sap-xep",
+          "muc": 2,
+          "de": "Xếp thành **dàn ý** bài phân tích bài thơ “Cảnh khuya”.",
+          "buoc": [
+            "Giới thiệu bài thơ, tác giả, và cảm nhận chung",
+            "Cảnh: tiếng suối, trăng, cổ thụ, hoa quấn quýt trong đêm",
+            "Tình: người thức giữa cảnh đẹp ấy vì lo nỗi nước nhà",
+            "Cách viết: chữ “chưa ngủ” lặp lại, nối cảnh với tình",
+            "Bài thơ để lại gì trong em"
+          ],
+          "goi_y": ["Thơ Đường luật tả cảnh: cảnh trước, tình sau.","“Cảnh đẹp ấy” phải đứng sau chỗ tả cảnh."],
+          "giai": ["Mở bài, cảnh, tình, cách viết, kết bài.","Bài Đường luật tả cảnh nào cũng thử được lối này."],
+          "khac": [
+            {
+              "de": "Xếp thành **dàn ý** bài phân tích bài thơ “Qua Đèo Ngang”.",
+              "buoc": [
+                "Giới thiệu bài thơ, tác giả, và cảm nhận chung",
+                "Cảnh: chiều xuống, cỏ cây chen nhau, nhà chợ thưa thớt",
+                "Tình: đứng giữa cảnh vắng ấy mà nhớ nước, thương nhà",
+                "Cách viết: hai chữ “ta với ta” làm nổi nỗi cô đơn",
+                "Bài thơ để lại gì trong em"
+              ],
+              "goi_y": ["Thơ Đường luật tả cảnh: cảnh trước, tình sau.","“Cảnh vắng ấy” phải đứng sau chỗ tả cảnh."],
+              "giai": ["Mở bài, cảnh, tình, cách viết, kết bài.","Bài Đường luật tả cảnh nào cũng thử được lối này."]
+            }
+          ]
+        },
+        {
+          "id": "a6",
+          "dang": "tim-loi",
+          "muc": 2,
+          "khong_kiem": true,
+          "de": "Đoạn văn của Hà về bài “Cảnh khuya”. Câu nào **chỉ diễn thơ ra văn xuôi**?",
+          "dong": [
+            "Hai câu đầu là một bức tranh có cả tiếng lẫn hình.",
+            "Tiếng suối trong, trăng chiếu vào cây, bóng in lên hoa.",
+            "Chữ “lồng” nhắc hai lần, làm trăng với cây như ôm lấy nhau.",
+            "Đêm khuya giữa rừng mà chẳng thấy gì lạnh lẽo."
+          ],
+          "sai": 1,
+          "sua": "Nhà thơ nghe trước rồi mới nhìn: “tiếng suối” rồi mới tới “trăng”.",
+          "vi": ["Câu này là Ý, nêu cảm nhận chung về hai câu thơ.",null,"Câu này dừng ở chữ “lồng”, nói nó làm được gì.","Câu này nói điều Hà cảm thấy."],
+          "goi_y": ["Câu nào chỉ đếm lại những thứ có trong thơ?"],
+          "giai": ["Suối, trăng, cây, hoa: đọc thơ là thấy rồi, không cần nói lại.","Thay bằng một điều mình nhận ra thì đoạn văn mới dày."],
+          "doc": [1,2],
+          "khac": [
+            {
+              "de": "Đoạn văn của Nam về bài “Cảnh khuya”. Câu nào **chỉ diễn thơ ra văn xuôi**?",
+              "dong": [
+                "Tới hai câu sau, con người mới hiện ra.",
+                "Cảnh “như vẽ” mà người ngắm lại không thảnh thơi.",
+                "“Chưa ngủ” nhắc hai lần, lần sau nặng hơn lần trước.",
+                "Bác chưa ngủ, và Bác chưa ngủ là vì lo việc nước."
+              ],
+              "sai": 3,
+              "sua": "Hoá ra trong người ngắm trăng còn có một người đang gánh việc nước.",
+              "vi": [
+                "Câu này là Ý, nêu cảm nhận chung về hai câu thơ.",
+                "Câu này đặt cảnh cạnh người, thấy được chỗ khác nhau.",
+                "Câu này dừng ở chữ lặp, nói nó làm được gì.",
+                null
+              ],
+              "goi_y": ["Câu nào chỉ nói lại điều câu thơ đã nói?"],
+              "giai": ["Câu thơ thứ tư nói y như thế, mà nói hay hơn.","Thay bằng một điều mình nhận ra thì đoạn văn mới dày."],
+              "doc": [3,4]
+            }
+          ]
+        },
+        {
+          "id": "a7",
+          "dang": "chon",
+          "muc": 3,
+          "de": "Bài thơ có cảnh rất đẹp, mà người thì lo lắng. Hai điều ấy **đặt cạnh nhau** cho thấy gì?",
+          "dung": "Bác vừa là người yêu cái đẹp, vừa là người gánh việc nước",
+          "nhieu": [
+            {
+              "c": "Bác không còn lòng nào để ngắm cảnh nữa, vì việc nước quá nặng",
+              "vi": "Nếu không ngắm thì đâu nghe được suối “như tiếng hát”, thấy được trăng “lồng” cây."
+            },
+            {"c":"Bác thức chỉ để ngắm cảnh, còn việc nước thì nhắc thêm cho đủ câu","vi":"Câu cuối nói rõ: “vì lo nỗi nước nhà”. Đó là chỗ nặng nhất của bài."}
+          ],
+          "goi_y": ["Một người chỉ lo thì có viết được hai câu đầu không? Người chỉ ngắm thì có viết câu cuối không?"],
+          "giai": ["Lo mà vẫn thấy trăng đẹp, ngắm trăng mà vẫn không quên nước.","Nói được cả hai điều thì bài mới trọn."],
+          "doc": [1,2,3,4],
+          "khac": [
+            {
+              "de": "Có bạn viết: “Hai câu đầu tả cảnh, bỏ đi cũng được, vì ý chính nằm ở câu cuối.” Em đáp thế nào cho đúng?",
+              "dung": "Không bỏ được: cảnh có đẹp thì mới thấy nỗi lo kia lớn tới đâu",
+              "nhieu": [
+                {
+                  "c": "Không bỏ được: thơ bốn câu mà bỏ hai câu thì không còn đúng thể thơ",
+                  "vi": "Đúng là sai thể thơ, nhưng đó chưa phải điều làm hai câu ấy cần cho bài."
+                },
+                {"c":"Bỏ được: chỉ cần câu cuối là người đọc hiểu Bác yêu nước rồi","vi":"Hiểu thì hiểu, nhưng mất hẳn người biết nghe suối, ngắm trăng."}
+              ],
+              "goi_y": ["Đêm đẹp như thế mà vẫn không ngủ được. Thử bỏ cái đẹp đi xem."],
+              "giai": ["Cảnh càng đẹp càng cho thấy nỗi lo lớn: đẹp thế mà lòng vẫn không yên.","Cảnh và tình cần nhau."],
+              "doc": [1,2,3,4]
+            }
+          ]
+        },
+        {
+          "id": "a8",
+          "dang": "chon",
+          "muc": 3,
+          "de": "**Mở bài** nào hợp nhất cho bài phân tích “Cảnh khuya”?",
+          "dung": "“Có đêm người ta thức vì trăng, có đêm vì một nỗi lo. Trong bài tứ tuyệt “Cảnh khuya”, Hồ Chí Minh thức vì cả hai.”",
+          "nhieu": [
+            {
+              "c": "“Tiếng suối trong, trăng sáng, hoa đẹp, Bác chưa ngủ. Bài thơ “Cảnh khuya” của Hồ Chí Minh tả như thế đấy.”",
+              "vi": "Đây là diễn lại cả bài thơ ở ngay cửa, chưa nói cảm nhận nào."
+            },
+            {
+              "c": "“Việt Nam có rất nhiều nhà thơ lớn, mỗi người một vẻ. “Cảnh khuya” của Hồ Chí Minh là một bài thơ rất nổi tiếng.”",
+              "vi": "Câu đầu dán vào bài thơ nào cũng vừa, và chưa nói bài này hay ở đâu."
+            }
+          ],
+          "goi_y": ["Mở bài cần: câu gọi dính tới bài, tên bài, tác giả, thể thơ, cảm nhận chung."],
+          "giai": ["Hai câu mà đủ câu gọi, tên bài, tác giả, thể thơ, và cái hay của bài: một lần thức, hai lẽ."],
+          "khac": [
+            {
+              "de": "**Mở bài** nào hợp nhất cho bài phân tích “Thu điếu”?",
+              "dung": "“Có những bài thơ phải đọc thật khẽ. Bài bát cú “Thu điếu” của Nguyễn Khuyến là một bài như thế: thu rất đẹp, và rất lặng.”",
+              "nhieu": [
+                {
+                  "c": "“Ao nước trong, thuyền bé, lá vàng bay, cá đớp mồi. Bài “Thu điếu” của Nguyễn Khuyến kể lại một buổi câu cá như vậy.”",
+                  "vi": "Đây là diễn lại cả bài thơ ở ngay cửa, chưa nói cảm nhận nào."
+                },
+                {
+                  "c": "“Một năm có bốn mùa, mùa nào cũng có vẻ đẹp riêng. Nguyễn Khuyến là nhà thơ nổi tiếng, viết bài “Thu điếu” về mùa thu.”",
+                  "vi": "Câu đầu dán vào bài nào về mùa cũng vừa, và chưa nói bài này hay ở đâu."
+                }
+              ],
+              "goi_y": ["Mở bài cần: câu gọi dính tới bài, tên bài, tác giả, thể thơ, cảm nhận chung."],
+              "giai": ["Hai câu mà đủ câu gọi, tên bài, tác giả, thể thơ, và cái hay của bài: đẹp mà lặng."]
+            }
+          ]
+        }
+      ],
+      "viet": {
+        "hoi": ["Em phân tích bài thơ nào? Đọc to từng bài một lần rồi hãy chọn."],
+        "phan": [
+          {
+            "ten": "Mở bài",
+            "nhap": "Câu Gọi, và cảm nhận chung về bài",
+            "khung": [
+              {"ten":"Gọi","viec":"Một câu dính tới bài thơ."},
+              {"ten":"Đề","viec":"Tên bài thơ, tên tác giả, thể thơ: bốn câu là tứ tuyệt, tám câu là bát cú."},
+              {"ten":"Ý","viec":"Đọc xong, em thấy bài thế nào."}
+            ],
+            "goi_y": ["Câu Gọi có thể tả giọng đọc: đọc khẽ, đọc chậm, đọc một mình.","Mỗi câu bảy chữ thì gọi là thất ngôn: thất ngôn tứ tuyệt, thất ngôn bát cú."]
+          },
+          {
+            "ten": "Cảnh",
+            "nhap": "Cảnh thế nào? Chữ nào đắt nhất?",
+            "khung": [
+              {"ten":"Ý","viec":"Cảnh trong bài thế nào.","dau":"Trước hết, …"},
+              {"ten":"Ví","viec":"Chép câu thơ, hoặc mấy chữ đắt, đặt trong ngoặc kép."},
+              {"ten":"Thấy","viec":"Chữ ấy cho em thấy, nghe, hiểu điều gì?"}
+            ],
+            "goi_y": [
+              "Em nghe thấy gì, nhìn thấy gì trong mấy câu đầu? Bài “Thu điếu” thì sáu câu đầu là cảnh, hai câu cuối mới thấy người.",
+              "Thử thay chữ ấy bằng một chữ khác. Mất gì thì nói cái ấy ra."
+            ]
+          },
+          {
+            "ten": "Tình",
+            "nhap": "Lòng người thế nào? Chữ nào lộ ra?",
+            "khung": [
+              {"ten":"Ý","viec":"Người trong bài mang nỗi lòng gì.","dau":"Sau cảnh ấy là …"},
+              {"ten":"Ví","viec":"Chép câu thơ, hoặc mấy chữ đắt, đặt trong ngoặc kép."},
+              {"ten":"Thấy","viec":"Chữ ấy cho em thấy, nghe, hiểu điều gì?"}
+            ],
+            "goi_y": ["Tìm chỗ con người hiện ra.","Người ấy đang làm gì mà để lộ nỗi lòng?"]
+          },
+          {
+            "ten": "Cách viết",
+            "nhap": "Phép nào, chữ lặp nào em thích?",
+            "khung": [
+              {"ten":"Cách viết","viec":"Gọi tên một cách viết: so sánh, chữ lặp, hai câu đối, cách gieo vần.","dau":"Về đặc sắc nghệ thuật, …"},
+              {"ten":"Ví","viec":"Chỉ đúng chỗ ấy trong bài."},
+              {"ten":"Thấy","viec":"Nhờ thế mà bài thơ được gì.","dau":"Nhờ thế, …"}
+            ],
+            "goi_y": ["Chỉ chọn một cách viết, nói cho rõ.","Đọc to mấy chữ cuối câu, nghe xem vần có gì lạ."]
+          },
+          {
+            "ten": "Kết bài",
+            "nhap": "Bài thơ để lại gì trong em?",
+            "khung": [{"ten":"Chốt","viec":"Cái hay của cả bài, lời mới."},{"ten":"Lòng em","viec":"Đọc xong, em nghĩ gì hay muốn làm gì."}],
+            "goi_y": ["Nhặt một hình ảnh trong thơ bỏ vào câu Chốt."]
+          }
+        ],
+        "soat": [
+          "Mở bài có tên bài thơ, tên tác giả, thể thơ.",
+          "Câu thơ chép đúng từng chữ, đặt trong ngoặc kép.",
+          "Không có câu nào chỉ diễn thơ ra văn xuôi.",
+          "Sau câu thơ nào cũng có câu Thấy.",
+          "Cảnh một đoạn, tình một đoạn.",
+          "Đọc to một lượt, chỗ nào hụt hơi thì thêm dấu chấm."
+        ],
+        "uu_tien": [2,1,3,4,0],
+        "muc": [
+          {
+            "ten": "Đủ ba phần",
+            "diem": 0.5,
+            "dat": "có mở bài, thân bài, kết bài; thân bài tách thành vài đoạn.",
+            "chua": "viết liền một khối, hoặc thiếu hẳn mở bài hay kết bài.",
+            "khen": "Bài của con có đủ mở, thân, kết, nhìn là thấy gọn.",
+            "sua": "Con xem lại đã đủ mở, thân, kết chưa, rồi hết cảnh sang tình thì xuống dòng nhé.",
+            "sua_ngan": "xem lại đã đủ mở, thân, kết chưa, hết cảnh sang tình thì xuống dòng"
+          },
+          {
+            "ten": "Hiểu bài thơ",
+            "diem": 1,
+            "dat": "nói đúng cảnh trong bài và nỗi lòng của người trong bài.",
+            "chua": "chỉ nói cảnh, quên nỗi lòng, hoặc hiểu sai.",
+            "khen": "Con hiểu cả cảnh lẫn lòng người trong bài.",
+            "sua": "Con thêm một câu nói rõ người trong bài thơ mang nỗi lòng gì.",
+            "sua_ngan": "thêm một câu nói rõ người trong bài thơ mang nỗi lòng gì"
+          },
+          {
+            "ten": "Dẫn thơ",
+            "diem": 1,
+            "dat": "ý nào cũng có câu thơ hay chữ trong thơ làm chứng, chép đúng.",
+            "chua": "không dẫn câu nào, hoặc chép sai chữ.",
+            "khen": "Con chọn chữ trong thơ rất trúng.",
+            "sua": "Con mở bài thơ, chép thêm câu làm chứng cho ý này nhé.",
+            "sua_ngan": "mở bài thơ, chép thêm câu làm chứng"
+          },
+          {
+            "ten": "Câu Thấy",
+            "diem": 1,
+            "dat": "sau câu thơ có lời của mình, nói rõ chữ nào hay, hay nhờ đâu.",
+            "chua": "chỉ diễn câu thơ ra văn xuôi, hoặc khen “rất hay”.",
+            "khen": "Con không diễn lại thơ mà nói được điều con thấy, rất hay.",
+            "sua": "Con chọn một chữ trong câu thơ, nói rõ vì sao chữ ấy hay.",
+            "sua_ngan": "chọn một chữ trong câu thơ, nói rõ vì sao chữ ấy hay"
+          },
+          {
+            "ten": "Câu, chữ",
+            "diem": 0.5,
+            "dat": "câu có dấu chấm, sai dưới năm lỗi chính tả, chữ đọc được.",
+            "chua": "viết dài không chấm, hoặc sai nhiều lỗi chính tả.",
+            "khen": "Câu gọn, chữ rõ, bố mẹ đọc rất dễ.",
+            "sua": "Con đọc to lại, chỗ nào ngắt hơi thì đặt dấu chấm.",
+            "sua_ngan": "đọc to lại, chỗ nào ngắt hơi thì đặt dấu chấm"
+          }
+        ],
+        "de": [
+          {
+            "hoi": "Viết bài văn phân tích bài thơ “Cảnh khuya” của Hồ Chí Minh.",
+            "doc": true,
+            "phe": [
+              {
+                "ten": "Cảnh khuya",
+                "mau": [
+                  [
+                    "Bài thơ này, đọc lần đầu em thấy trăng, đọc lần thứ hai em mới thấy người.",
+                    "Đó là “Cảnh khuya”, bài thơ thất ngôn tứ tuyệt của Hồ Chí Minh.",
+                    "Bốn câu thơ ngắn mà em đọc thấy có tới hai con người trong Bác."
+                  ],
+                  [
+                    "Trước hết, cảnh rừng đêm trong bài vắng mà không lạnh.",
+                    "“Tiếng suối trong như tiếng hát xa, / Trăng lồng cổ thụ, bóng lồng hoa.”",
+                    "Suối được so với tiếng hát nên rừng khuya bỗng có hơi người. Còn hai chữ “lồng” làm trăng, cây, hoa như đang ôm lấy nhau. Thay “lồng” bằng “chiếu” thì trăng vẫn sáng, mà cái ôm ấy mất đi."
+                  ],
+                  [
+                    "Sau cảnh ấy là một người không ngủ được.",
+                    "“Cảnh khuya như vẽ, người chưa ngủ, / Chưa ngủ vì lo nỗi nước nhà.”",
+                    "Đọc tới “như vẽ”, em cứ tưởng Bác chỉ mải ngắm cảnh, tới câu cuối mới biết lòng Bác đang nặng. Đêm đẹp như thế mà vẫn không yên, đủ thấy nỗi lo cho đất nước lớn tới mức nào."
+                  ],
+                  [
+                    "Về đặc sắc nghệ thuật, em thích nhất cách nhà thơ lặp lại hai chữ “chưa ngủ”.",
+                    "Lần đầu, hai chữ ấy khép lại câu ba. Lần sau, chúng mở ngay đầu câu bốn.",
+                    "Nhờ thế, hai câu thơ nối nhau như một cái bản lề, mở từ cảnh đẹp sang nỗi lòng. Cùng một lần thức mà có tới hai lẽ."
+                  ],
+                  [
+                    "Tiếng suối đêm ấy trong như tiếng hát, mà người nghe thì nặng việc nước non.",
+                    "Đọc xong, em hiểu người lo việc lớn vẫn có thể dừng lại nghe một dòng suối. Hôm nào bài tập nhiều quá, em cũng muốn mở cửa sổ một lúc, xem trăng đêm nay thế nào."
+                  ]
+                ]
+              }
+            ]
+          },
+          {
+            "hoi": "Viết bài văn phân tích bài thơ “Thu điếu” (Mùa thu câu cá) của Nguyễn Khuyến. (Nhà thơ viết khi đã bỏ quan về quê, lúc nước đang rơi vào tay Pháp.)",
+            "doc": "Ao thu lạnh lẽo nước trong veo,\nMột chiếc thuyền câu bé tẻo teo.\nSóng biếc theo làn hơi gợn tí,\nLá vàng trước gió sẽ đưa vèo.\nTầng mây lơ lửng trời xanh ngắt,\nNgõ trúc quanh co khách vắng teo.\nTựa gối, buông cần lâu chẳng được,\nCá đâu đớp động dưới chân bèo.",
+            "phe": [
+              {
+                "ten": "Thu điếu",
+                "mau": [
+                  [
+                    "Đọc bài thơ này, tự nhiên em hạ giọng xuống lúc nào không hay.",
+                    "Đó là “Thu điếu”, bài thơ thất ngôn bát cú của Nguyễn Khuyến.",
+                    "Em thấy mùa thu trong bài rất đẹp, mà người ngồi giữa mùa thu thì buồn."
+                  ],
+                  [
+                    "Trước hết, cảnh thu ở đây vừa trong vừa nhỏ xíu.",
+                    "Ao thì “trong veo”, thuyền thì “bé tẻo teo”, sóng chỉ “hơi gợn tí”. Có chiếc lá vàng bay thì cũng “sẽ đưa vèo”, một thoáng là hết.",
+                    "Thứ gì cũng khẽ khàng, như thể cả mùa thu đang nín thở. Chữ “vèo” nhanh thế mà lại làm cảnh lặng thêm, vì lá bay rồi thì chẳng còn gì động nữa."
+                  ],
+                  [
+                    "Sau cảnh ấy là một ông câu chẳng để ý gì tới cá.",
+                    "“Tựa gối, buông cần lâu chẳng được, / Cá đâu đớp động dưới chân bèo.”",
+                    "Đi câu mà nghe cá đớp vẫn hững hờ, hẳn lòng người đang ở nơi khác. Lúc ấy nước đang rơi vào tay Pháp, còn nhà thơ thì đã bỏ quan về làng. Em nghĩ ông nặng lòng vì nước nhà, mà nỗi ấy không biết nói cùng ai."
+                  ],
+                  [
+                    "Về đặc sắc nghệ thuật, em thích nhất cách nhà thơ gieo vần “eo” suốt cả bài.",
+                    "“Trong veo”, “tẻo teo”, “vèo”, “vắng teo”, “chân bèo”: vần nào đọc lên miệng cũng khép nhỏ lại.",
+                    "Nhờ thế, cái ao như bé thêm, còn chỗ trống quanh ông câu thì như rộng ra."
+                  ],
+                  [
+                    "Con cá đớp một tiếng rồi thôi, mà cái lặng trong bài thì còn mãi.",
+                    "Trước đây em tưởng buồn thì phải khóc, phải than. Đọc “Thu điếu”, em biết có nỗi buồn chỉ ngồi yên bên ao mà ai đọc cũng thấy."
+                  ]
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "b",
+      "ten": "Phân tích bài thơ trào phúng",
+      "bai": {
+        "ten": "Vịnh tiến sĩ giấy",
+        "tg": "Nguyễn Khuyến",
+        "tho": true,
+        "doan": [
+          "Cũng cờ, cũng biển, cũng cân đai,",
+          "Cũng gọi ông nghè có kém ai.",
+          "Mảnh giấy làm nên thân giáp bảng,",
+          "Nét son điểm rõ mặt văn khôi.",
+          "Tấm thân xiêm áo sao mà nhẹ?",
+          "Cái giá khoa danh thế mới hời!",
+          "Ghế chéo, lọng xanh ngồi bảnh choẹ,",
+          "Nghĩ rằng đồ thật hoá đồ chơi!"
+        ],
+        "chu": [
+          ["tiến sĩ giấy","ông tiến sĩ làm bằng giấy, đồ chơi Trung thu cho trẻ con"],
+          ["cân đai","khăn và đai áo của người đỗ đạt"],
+          ["ông nghè","cách gọi người đỗ tiến sĩ"],
+          ["giáp bảng","bảng ghi tên người đỗ tiến sĩ"],
+          ["văn khôi","người đứng đầu làng văn"],
+          ["biển","tấm bảng vua ban cho người đỗ"],
+          ["khoa danh","tiếng tăm nhờ thi đỗ"],
+          ["hời","mua được rẻ"],
+          ["bảnh choẹ","ngồi oai vệ, ra vẻ ta đây"]
+        ]
+      },
+      "giang": [
+        {
+          "xoa": true,
+          "noi": "Em Bi làm đổ cả cốc sữa. Nam bảo: giỏi quá, lau bàn bằng sữa cơ đấy! Em Bi tưởng khen, vỗ tay. Cả nhà cười.",
+          "bang": "Nam: “**Giỏi quá**, lau bàn bằng sữa cơ đấy!”",
+          "dang": "chao"
+        },
+        {
+          "xoa": true,
+          "noi": "Khen mà thật ra là chê. Thơ trào phúng cũng hay nói kiểu ấy. Nếu mình nghe như em Bi, tưởng khen thật, là phân tích sai cả bài.",
+          "bang": "Miệng nói: **khen**\nTrong bụng: **chê**"
+        },
+        {
+          "xoa": true,
+          "noi": "Ở núi Đọc hiểu, em đã có ba câu hỏi cho thơ trào phúng. Giờ mỗi câu hỏi thành một đoạn thân bài. Thế là có sẵn dàn ý rồi.",
+          "bang": "**Cười ai?** → đoạn 1\n**Cười bằng cách nào?** → đoạn 2\n**Nỗi gì ở phía sau?** → đoạn 3"
+        },
+        {
+          "xoa": true,
+          "noi": "Mình lấy bài Lễ xướng danh khoa Đinh Dậu mà em đã đọc, của Trần Tế Xương, hay gọi là Tú Xương. Đây là lúc gọi tên người thi đỗ. Em xem ai đang bị cười?",
+          "bang": "“Lôi thôi sĩ tử vai đeo lọ,\nẬm oẹ quan trường miệng thét loa.”",
+          "cho": 6,
+          "dang": "nghi"
+        },
+        {
+          "xoa": true,
+          "noi": "Cười cả trò lẫn quan. Trò thì lôi thôi, quan thì ậm oẹ. Cô viết đoạn một: gọi đúng tên người bị cười, rồi chỉ ra họ đáng cười chỗ nào.",
+          "hinh": {
+            "loai": "vo",
+            "dong": [
+              "Bài thơ cười một trường thi chẳng ra trường thi.",
+              "Trò thì “lôi thôi”, đeo lọ như đi chợ; quan thì “ậm oẹ”, phải thét vào loa.",
+              "Chỗ đáng lẽ trang nghiêm nhất nước mà nhếch nhác như thế, bảo sao không cười."
+            ],
+            "nhan": ["Cười ai","Ví","Thấy"]
+          }
+        },
+        {
+          "xoa": true,
+          "noi": "Đoạn hai, cười bằng cách nào? Nhà thơ đưa hai chữ lôi thôi, ậm oẹ lên đầu câu, gọi là đảo ngữ. Chưa thấy người, đã thấy cái buồn cười rồi.",
+          "hinh": {
+            "loai": "vo",
+            "dong": [
+              "Tú Xương cười bằng phép đảo ngữ, đưa chữ tả lên đầu câu.",
+              "“Lôi thôi sĩ tử”, “Ậm oẹ quan trường”.",
+              "Người chưa kịp hiện ra thì cái nhếch nhác đã đập vào mắt."
+            ],
+            "nhan": ["Cách nào","Ví","Thấy"]
+          }
+        },
+        {
+          "xoa": true,
+          "noi": "Nhà thơ hay có mấy cách này để cười. Đó là phần đặc sắc nghệ thuật của bài. Em nhận ra một, hai cách, rồi nói nó làm ai lộ ra điều gì.",
+          "bang": "**Nói ngược:** khen mà chê\n**Đặt cạnh nhau:** oai với nhếch nhác\n**Nói quá**\n**Đảo ngữ:** đưa chữ lên đầu câu"
+        },
+        {
+          "xoa": true,
+          "noi": "Đoạn ba quan trọng nhất. Cười xong, nhà thơ thấy gì trong lòng? Hai câu cuối bài, em nghe giọng còn cười nữa không?",
+          "bang": "“Nhân tài đất Bắc nào ai đó,\nNgoảnh cổ mà trông **cảnh nước nhà**.”",
+          "cho": 5,
+          "dang": "nghi"
+        },
+        {
+          "xoa": true,
+          "noi": "Hết cười rồi, giọng thành đau. Thì ra ông cười trường thi, mà xót cho cả nước. Viết được nỗi ấy là bài em sâu hơn hẳn.",
+          "hinh": {
+            "loai": "vo",
+            "dong": [
+              "Sau tiếng cười là nỗi đau của người mất nước.",
+              "Ông gọi: “Ngoảnh cổ mà trông cảnh nước nhà”.",
+              "Cười xong mà cay mắt, vì cái nhếch nhác kia là của chính nước mình."
+            ],
+            "nhan": ["Nỗi gì","Ví","Thấy"]
+          }
+        },
+        {
+          "xoa": true,
+          "noi": "Đến lượt em. Bài em sắp đọc viết về ông tiến sĩ làm bằng giấy, đồ chơi Trung thu. Câu cũng gọi ông nghè có kém ai, giọng thế nào?",
+          "bang": "“Cũng gọi ông nghè **có kém ai**.”",
+          "chon": ["Khen thật, vì ông nghè là người học giỏi","Miệng khen mà bụng chê: ông nghè bằng giấy","Buồn bã, vì không ai chịu chơi với ông"],
+          "dung": 1,
+          "khen": "Giỏi thật, cô khen thật đấy nhé! Em nghe ra ngay cái giọng nói ngược.",
+          "khen_lai": "Giọng nói ngược đấy. Khen một ông bằng giấy là để chê những ông thật mà rỗng.",
+          "sua": [
+            "Ông này bằng giấy cơ mà em, đã học chữ nào đâu. Nhớ câu Nam khen em Bi xem.",
+            null,
+            "Nghe chữ có kém ai, giọng đang tâng lên đấy chứ. Mà tâng một ông bằng giấy thì là ý gì nhỉ?"
+          ]
+        },
+        {
+          "xoa": true,
+          "noi": "Dặn em, đừng dừng ở chỗ bài thơ rất buồn cười. Phải nói cười ai, cười để làm gì. Tiếng cười trào phúng bao giờ cũng muốn sửa một điều.",
+          "bang": "~~Bài thơ rất hài hước.~~\nCười **ai**? Để **làm gì**?"
+        },
+        {
+          "xoa": true,
+          "noi": "Cười ai, cách nào, nỗi gì. Em đọc bài Vịnh tiến sĩ giấy, nhớ nghe cho ra giọng nói ngược nhé.",
+          "bang": "**Mở bài → Cười ai → Cách nào → Nỗi gì → Kết bài**",
+          "dang": "leo"
+        }
+      ],
+      "ghi_nho": [
+        "Thân bài có ba đoạn: **cười ai, cách nào, nỗi gì** ở phía sau.",
+        "Coi chừng **nói ngược**: miệng khen mà bụng chê.",
+        "Đừng chỉ viết “rất hài hước”. Tiếng cười trào phúng bao giờ cũng muốn **sửa một điều**."
+      ],
+      "cau": [
+        {
+          "id": "b1",
+          "dang": "chon",
+          "muc": 1,
+          "de": "Bài thơ tả ông tiến sĩ bằng giấy, nhưng thật ra **cười ai**?",
+          "dung": "Những người có danh tiến sĩ mà bên trong rỗng",
+          "nhieu": [
+            {
+              "c": "Những người thợ làm đồ chơi, vì làm ông tiến sĩ không giống",
+              "vi": "Ông giấy có đủ “cờ”, “biển”, “cân đai”, làm giống lắm chứ. Nhà thơ không cười người thợ."
+            },
+            {"c":"Những đứa trẻ, vì tưởng ông tiến sĩ giấy là ông tiến sĩ thật","vi":"Bài không nhắc tới đứa trẻ nào cả."}
+          ],
+          "goi_y": ["Ông giấy có mũ áo mà ruột rỗng. Ngoài đời ai giống thế?"],
+          "giai": ["Ông giấy là vỏ, người có danh mà không có tài là ruột.","Cười đồ chơi để cười người thật."],
+          "doc": [1,2,8],
+          "khac": [
+            {
+              "de": "Đọc hai câu cuối: “ngồi **bảnh choẹ**”, rồi “**đồ thật hoá đồ chơi**”. Nhà thơ cười điều gì?",
+              "dung": "Vẻ oai vệ bên ngoài, còn bên trong thì chẳng có gì",
+              "nhieu": [
+                {"c":"Cái ghế chéo với cái lọng xanh, vì làm bằng giấy nên không chắc","vi":"Ghế với lọng chỉ là đồ bày ra cho oai. Nhà thơ cười người ngồi trên ghế."},
+                {"c":"Trò chơi của trẻ con, vì mùa Trung thu nào cũng giống nhau","vi":"Bài không chê trò chơi của trẻ con."}
+              ],
+              "goi_y": ["“Bảnh choẹ” là dáng ngồi thế nào? Người ngồi ấy bằng gì?"],
+              "giai": ["Dáng thì oai mà thân thì giấy: vênh như thế nên buồn cười.","Đó là chỗ nhà thơ nhắm vào."],
+              "doc": [7,8]
+            }
+          ]
+        },
+        {
+          "id": "b9",
+          "dang": "ghep",
+          "muc": 1,
+          "de": "Nối mỗi **cách cười** với ví dụ của nó.",
+          "cap": [
+            ["**Nói ngược**","Bạn đến muộn một tiếng, Hà bảo: “Sớm thế!”"],
+            ["**Đặt cạnh nhau**","Áo thì may thật oai, mà chân đi đôi dép đứt"],
+            ["**Nói quá**","Ngáp to tới mức bay cả mũ người ngồi trước"],
+            ["**Đảo ngữ**","“Lôi thôi sĩ tử vai đeo lọ”"]
+          ],
+          "goi_y": ["Câu nào miệng khen mà bụng chê?","Câu nào đưa chữ tả dáng người lên đầu?"],
+          "giai": ["Bốn cách, cách nào cũng làm cho cái đáng cười tự lộ ra.","Nhận ra cách cười là có sẵn đoạn hai của thân bài."],
+          "khac": [
+            {
+              "cap": [
+                ["**Nói ngược**","Em Bi vẽ kín tường, Nam bảo: “Tường đẹp hẳn ra!”"],
+                ["**Đặt cạnh nhau**","Cổng to như cung điện, trong nhà có mỗi cái ghế gãy"],
+                ["**Nói quá**","Tiết kiệm tới mức đếm từng hạt cơm trước khi ăn"],
+                ["**Đảo ngữ**","“Ậm oẹ quan trường miệng thét loa”"]
+              ],
+              "goi_y": ["Câu nào miệng khen mà bụng chê?","Câu nào đưa chữ tả tiếng nói lên đầu?"],
+              "giai": ["Bốn cách, cách nào cũng làm cho cái đáng cười tự lộ ra.","Nhận ra cách cười là có sẵn đoạn hai của thân bài."]
+            }
+          ]
+        },
+        {
+          "id": "b2",
+          "dang": "ghep",
+          "muc": 2,
+          "de": "Dàn ý bài phân tích “Vịnh tiến sĩ giấy”. Nối mỗi đoạn với ý của nó.",
+          "cap": [
+            ["**Cười ai**","Người có cờ, có biển, có áo mũ mà không có thực tài"],
+            ["**Cách nào**","Khen ngược: ông giấy mà “có kém ai”"],
+            ["**Nỗi gì**","Chua chát khi thấy cái danh quý nay rẻ như đồ chơi"],
+            ["Diễn lại thơ","Ông tiến sĩ ngồi ghế chéo, che lọng xanh"]
+          ],
+          "goi_y": ["Ba đoạn trả lời ba câu hỏi. Mảnh nào chỉ nói lại câu thơ?"],
+          "giai": ["Ba câu hỏi thành ba đoạn thân bài.","Mảnh cuối chỉ nói lại câu bảy."],
+          "khac": [
+            {
+              "de": "Dàn ý bài phân tích “Lễ xướng danh khoa Đinh Dậu”. Nối mỗi đoạn với ý của nó.",
+              "cap": [
+                ["**Cười ai**","Trò thì lôi thôi, quan thì ậm oẹ, giữa chốn trường thi"],
+                ["**Cách nào**","Đảo ngữ: đưa “lôi thôi”, “ậm oẹ” lên đầu câu"],
+                ["**Nỗi gì**","Đau vì cảnh nước nhà mà người tài chẳng thấy đâu"],
+                ["Diễn lại thơ","Các sĩ tử đeo lọ trên vai, còn quan thì thét loa"]
+              ],
+              "goi_y": ["Ba đoạn trả lời ba câu hỏi. Mảnh nào chỉ nói lại câu thơ?"],
+              "giai": ["Ba câu hỏi thành ba đoạn thân bài.","Mảnh cuối chỉ nói lại hai câu thơ."]
+            }
+          ]
+        },
+        {
+          "id": "b3",
+          "dang": "chon",
+          "muc": 2,
+          "de": "Hai câu đầu có tới **bốn chữ “cũng”**. Câu Thấy nào hợp nhất?",
+          "dung": "Cái gì cũng có, chỉ thiếu cái quan trọng nhất là người thật",
+          "nhieu": [
+            {"c":"Nhắc nhiều lần cho người đọc biết đủ các món đồ của ông nghè","vi":"Biết đủ món thì kể một lượt là xong. Chữ “cũng” đang chê đấy."},
+            {"c":"Ông tiến sĩ giấy này giỏi chẳng thua gì các ông tiến sĩ thật","vi":"Đó là lời khen ngoài miệng. Nghe thành khen thật là bị lừa giống em Bi."}
+          ],
+          "goi_y": ["Thử nói: “Nó cũng cặp, cũng vở, cũng bút”, rồi dừng. Người nghe chờ chữ gì?"],
+          "giai": ["“Cũng” là giống bên ngoài thôi, càng nhắc càng lộ ra cái thiếu.","Chữ lặp làm cho lời khen hoá lời chê."],
+          "doc": [1,2],
+          "khac": [
+            {
+              "de": "“Tấm thân xiêm áo sao mà **nhẹ**?” Câu Thấy nào hợp nhất?",
+              "dung": "Nhẹ vì bằng giấy, và nhẹ cả vì không có tài đức ở trong",
+              "nhieu": [
+                {"c":"Nhẹ vì ông nghè còn trẻ, đi đứng nhanh nhẹn, khoẻ mạnh","vi":"Ông này bằng giấy, có đi lại được đâu mà nhanh nhẹn."},
+                {"c":"Nhẹ vì xiêm áo may bằng lụa mỏng, mặc mùa thu rất mát","vi":"Nhà thơ không khen vải. Chữ “nhẹ” ở đây có hai lớp nghĩa cơ."}
+              ],
+              "goi_y": ["Giấy thì nhẹ. Còn một người mà bị chê là “nhẹ” thì nghĩa là gì?"],
+              "giai": ["Một chữ mà hai lớp nghĩa: thân giấy nhẹ, giá trị cũng nhẹ.","Tìm ra lớp thứ hai là đã phân tích."],
+              "doc": [5]
+            }
+          ]
+        },
+        {
+          "id": "b4",
+          "dang": "chon",
+          "muc": 2,
+          "de": "“Mảnh giấy làm nên thân giáp bảng, Nét son điểm rõ mặt văn khôi.” Nhà thơ cười **bằng cách nào**?",
+          "dung": "Đặt thứ bé tí cạnh thứ to tát: mảnh giấy cạnh thân giáp bảng",
+          "nhieu": [
+            {"c":"Kể một câu chuyện thật dài rồi mới cho biết ai là người bị cười","vi":"Hai câu này không kể chuyện. Em so hai đầu của mỗi câu xem."},
+            {"c":"Đưa chữ tả dáng người lên đầu câu, như “lôi thôi sĩ tử”","vi":"Đó là cách của Tú Xương ở bài kia. Đầu hai câu này là “mảnh giấy”, “nét son”."}
+          ],
+          "goi_y": ["Đầu câu là thứ gì, cuối câu là thứ gì? Hai thứ có xứng nhau không?"],
+          "giai": ["Danh to như thế mà chỉ cần mảnh giấy, nét son là xong.","Chênh nhau càng xa thì càng buồn cười."],
+          "doc": [3,4],
+          "khac": [
+            {
+              "de": "“Cái giá khoa danh thế **mới hời**!” Nhà thơ cười **bằng cách nào**?",
+              "dung": "Nói ngược: khen mua được rẻ, để chê cái danh nay rẻ quá",
+              "nhieu": [
+                {"c":"Nói thật: ông mừng vì năm nay đồ chơi Trung thu bán rẻ hơn","vi":"Ông nói về “khoa danh”, tức là tiếng đỗ đạt, không nói giá đồ chơi."},
+                {"c":"Nói quá: ông bảo ai cũng đỗ được tiến sĩ, không cần thi cử","vi":"Câu thơ không nói ai cũng đỗ. Em để ý giọng của chữ “hời”."}
+              ],
+              "goi_y": ["“Hời” là lời khen khi mua đồ. Khen một cái danh là “hời” thì ý gì?"],
+              "giai": ["Danh tiến sĩ mà mua rẻ được thì còn quý gì nữa.","Khen như thế đau hơn cả chê."],
+              "doc": [6]
+            }
+          ]
+        },
+        {
+          "id": "b5",
+          "dang": "sap-xep",
+          "muc": 2,
+          "de": "Xếp thành **đoạn văn** “Nỗi gì” về bài “Vịnh tiến sĩ giấy”.",
+          "buoc": [
+            "Nhưng cười xong, em lại thấy chua chát.",
+            "Câu cuối thốt lên: “Nghĩ rằng đồ thật hoá đồ chơi!”",
+            "Chữ “hoá” như một lần sững lại, khi nhận ra điều mình quý chỉ là trò chơi.",
+            "Người sững lại ấy, Nguyễn Khuyến, cũng là một ông nghè thật, nên càng đau."
+          ],
+          "goi_y": ["Câu có “Nhưng cười xong” chuyển từ đoạn trước sang.","“Người sững lại ấy” phải đứng sau câu nói về lần sững lại."],
+          "giai": ["Ý, câu thơ làm chứng, dừng ở một chữ, rồi điều mình nghĩ thêm."],
+          "khac": [
+            {
+              "de": "Xếp thành **đoạn văn** “Cách nào” về bài “Vịnh tiến sĩ giấy”.",
+              "buoc": [
+                "Nguyễn Khuyến cười rất kín, toàn bằng lời khen.",
+                "Ông khen: “Cũng gọi ông nghè có kém ai.”",
+                "Hai chữ “có kém” nghe như tâng bốc, mà người được tâng lại bằng giấy.",
+                "Nghe người ta tâng một ông bằng giấy như thế, các ông nghè rỗng hẳn phải nóng mặt."
+              ],
+              "goi_y": ["Câu nêu cách cười đứng đầu.","“Tâng một ông bằng giấy như thế” phải đứng sau câu nói về người được tâng."],
+              "giai": ["Ý, câu thơ làm chứng, dừng ở một chữ, rồi điều mình nghĩ thêm."]
+            }
+          ]
+        },
+        {
+          "id": "b6",
+          "dang": "tim-loi",
+          "muc": 2,
+          "khong_kiem": true,
+          "de": "Đoạn văn của Minh về “Vịnh tiến sĩ giấy”. Câu nào **hiểu nhầm giọng** bài thơ?",
+          "dong": [
+            "Nhà thơ gọi ông tiến sĩ giấy là “ông nghè” hẳn hoi.",
+            "Qua đó, ông tỏ lòng kính trọng những người đỗ đạt như thế.",
+            "Ông còn cho “ghế chéo, lọng xanh”, ngồi “bảnh choẹ”.",
+            "Càng bày ra cho oai thì cái ruột giấy càng lộ."
+          ],
+          "sai": 1,
+          "sua": "Gọi trịnh trọng như thế là để chê cái danh không có người thật.",
+          "vi": ["Câu này dẫn đúng chữ trong bài.",null,"Câu này dẫn đúng chữ trong bài.","Câu này hiểu đúng giọng chê sau vẻ oai."],
+          "goi_y": ["Câu nào nghe lời khen thành khen thật?"],
+          "giai": ["Gọi trịnh trọng một ông bằng giấy là nói ngược.","Nghe ra “kính trọng” là giống em Bi vỗ tay."],
+          "doc": [2,7],
+          "khac": [
+            {
+              "de": "Đoạn văn của Lan về “Vịnh tiến sĩ giấy”. Câu nào **hiểu nhầm giọng** bài thơ?",
+              "dong": [
+                "“Cũng cờ, cũng biển, cũng cân đai”, ông tiến sĩ giấy chẳng thiếu món nào.",
+                "Thế mà “tấm thân xiêm áo” lại nhẹ bẫng.",
+                "Có áo mũ mà không có người ở trong thì nhẹ là phải.",
+                "Cuối bài, nhà thơ vui vì mua được món đồ chơi rất rẻ."
+              ],
+              "sai": 3,
+              "sua": "Cuối bài, nhà thơ chua chát vì cái danh thật cũng hoá trò chơi.",
+              "vi": ["Câu này dẫn đúng chữ trong bài.","Câu này dẫn đúng chữ trong bài.","Câu này hiểu đúng ý chê sau chữ “nhẹ”.",null],
+              "goi_y": ["Câu nào nghe lời khen thành khen thật?"],
+              "giai": ["“Thế mới hời” là nói ngược, đau chứ không vui.","Nghe ra “vui” là giống em Bi vỗ tay."],
+              "doc": [1,5,6,8]
+            }
+          ]
+        },
+        {
+          "id": "b7",
+          "dang": "chon",
+          "muc": 3,
+          "de": "Nguyễn Khuyến từng **đỗ đầu ba kì thi**, là một ông nghè thật. Biết thế, đọc câu cuối em hiểu thêm điều gì?",
+          "dung": "Tiếng cười có cả chỗ tự giễu: danh của ông cũng thành trò chơi",
+          "nhieu": [
+            {"c":"Ông khoe mình giỏi thật, khác hẳn mấy ông tiến sĩ bằng giấy","vi":"Bài không có câu nào khoe. Câu cuối nghe buồn, không nghe tự hào."},
+            {"c":"Ông ghét chuyện học, nên khuyên mọi người đừng đi thi nữa","vi":"Ông cười cái danh rỗng, đâu có cười chuyện học."}
+          ],
+          "goi_y": ["Câu cuối ông “nghĩ” về ai? Có khi nghĩ cả về mình không?"],
+          "giai": ["Nước mất rồi, ông nghè thật cũng chẳng cứu được gì.","Cười người mà thấy cả mình trong đó, nên mới chua chát."],
+          "doc": [8],
+          "khac": [
+            {
+              "de": "Bài thơ viết hơn trăm năm rồi, ông nghè giấy cũng không còn. Vì sao đọc **bây giờ** vẫn thấy thấm?",
+              "dung": "Vì thời nào cũng có người chuộng vỏ mà quên ruột",
+              "nhieu": [
+                {"c":"Vì Trung thu bây giờ trẻ con vẫn chơi ông tiến sĩ giấy","vi":"Có nơi còn làm ông tiến sĩ giấy thật, nhưng cái thấm không nằm ở món đồ chơi."},
+                {"c":"Vì bài thơ có nhiều chữ cổ, đọc lên nghe rất trang trọng","vi":"Chữ cổ làm bài khó hơn, chưa phải điều làm mình thấm."}
+              ],
+              "goi_y": ["Bây giờ, có gì giống ông tiến sĩ giấy: vỏ thì oai mà ruột thì rỗng?"],
+              "giai": ["Mua điểm, mua bằng, mua lời khen: vẫn là chuyện tiến sĩ giấy.","Điều này viết vào kết bài rất hay."],
+              "doc": [7,8]
+            }
+          ]
+        },
+        {
+          "id": "b8",
+          "dang": "chon",
+          "muc": 3,
+          "de": "Đoạn văn của Hà: “Bài thơ rất hài hước. Nhà thơ dùng nhiều từ ngữ buồn cười như “bảnh choẹ”. Đọc xong ai cũng bật cười.”\nHà cần **thêm gì trước nhất**?",
+          "dung": "Cười ai, và cười để chê điều gì",
+          "nhieu": [
+            {"c":"Vài từ ngữ buồn cười nữa cho đủ","vi":"Thêm chữ buồn cười thì vẫn chưa biết nhà thơ cười ai."},
+            {"c":"Một câu kể Trung thu nhà Hà","vi":"Chuyện nhà Hà để ở mở bài hay kết bài thì được. Chỗ thiếu ở đây là cái khác."}
+          ],
+          "goi_y": ["Trào phúng khác chuyện cười chơi ở chỗ nào?"],
+          "giai": ["Hà mới nói bài thơ buồn cười, chưa nói nó nhắm vào ai.","Tiếng cười trào phúng bao giờ cũng muốn sửa một điều."],
+          "doc": [7],
+          "khac": [
+            {
+              "de": "Đoạn văn của Nam: “Nguyễn Khuyến cười những kẻ có danh mà không có tài. Ông cười rất hay và rất sâu cay.”\nNam cần **thêm gì trước nhất**?",
+              "dung": "Câu thơ làm chứng, và chữ nào sâu cay",
+              "nhieu": [
+                {"c":"Tên thật, năm sinh, quê quán của nhà thơ","vi":"Mấy điều ấy không làm cho lời khen “sâu cay” đứng vững được."},
+                {"c":"Thêm mấy chữ khen như “đặc sắc”, “thâm thuý”","vi":"Thêm chữ khen thì vẫn là khen suông."}
+              ],
+              "goi_y": ["Nam có Ý rồi. Còn thiếu câu nào trong bộ Ý, Ví, Thấy?"],
+              "giai": ["Ý của Nam rất đúng, nhưng chưa có Ví và Thấy.","Dẫn “có kém ai”, rồi nói vì sao khen thế là chê."],
+              "doc": [2]
+            }
+          ]
+        }
+      ],
+      "viet": {
+        "hoi": ["Em phân tích bài thơ nào? Đọc to từng bài, nghe xem giọng thật hay giọng nói ngược."],
+        "phan": [
+          {
+            "ten": "Mở bài",
+            "nhap": "Câu Gọi: chuyện khen mà chê, hay vỏ oai ruột rỗng?",
+            "khung": [
+              {"ten":"Gọi","viec":"Một câu dẫn vào tiếng cười của bài."},
+              {"ten":"Đề","viec":"Tên bài thơ, tên tác giả."},
+              {"ten":"Ý","viec":"Tiếng cười ấy thế nào: vui, cay, hay buồn?"}
+            ],
+            "goi_y": ["Kể một lần em nghe câu khen mà thật ra là chê."]
+          },
+          {
+            "ten": "Cười ai",
+            "nhap": "Bài thơ cười ai, chỗ nào đáng cười?",
+            "khung": [
+              {"ten":"Ý","viec":"Nói rõ bài thơ cười ai.","dau":"Bài thơ cười …"},
+              {"ten":"Ví","viec":"Chép câu thơ, hoặc mấy chữ đắt, đặt trong ngoặc kép."},
+              {"ten":"Thấy","viec":"Chữ ấy cho em thấy, nghe, hiểu điều gì?"}
+            ],
+            "goi_y": ["Tìm cái vỏ trước, như ông giấy, ông phỗng. Rồi hỏi: ngoài đời ai giống thế?"]
+          },
+          {
+            "ten": "Cách nào",
+            "nhap": "Nói ngược, đặt cạnh nhau, hay hỏi mà không cần đáp?",
+            "khung": [
+              {"ten":"Ý","viec":"Nhà thơ cười bằng cách nào."},
+              {"ten":"Ví","viec":"Chép câu thơ, hoặc mấy chữ đắt, đặt trong ngoặc kép."},
+              {"ten":"Thấy","viec":"Chữ ấy cho em thấy, nghe, hiểu điều gì?"}
+            ],
+            "goi_y": ["Nói ngược, đặt cạnh nhau, nói quá, đảo ngữ, hoặc hỏi dồn. Chọn một cách.","Đề thi gọi phần này là đặc sắc nghệ thuật."]
+          },
+          {
+            "ten": "Nỗi gì",
+            "nhap": "Sau tiếng cười là nỗi lòng gì?",
+            "khung": [
+              {"ten":"Ý","viec":"Sau tiếng cười, nhà thơ thấy gì trong lòng.","dau":"Nhưng cười xong, …"},
+              {"ten":"Ví","viec":"Chép câu thơ, hoặc mấy chữ đắt, đặt trong ngoặc kép."},
+              {"ten":"Thấy","viec":"Chữ ấy cho em thấy, nghe, hiểu điều gì?"}
+            ],
+            "goi_y": ["Đọc lại câu cuối bài. Giọng có còn cười không?"]
+          },
+          {
+            "ten": "Kết bài",
+            "nhap": "Bây giờ còn ai giống thế không?",
+            "khung": [{"ten":"Chốt","viec":"Bài thơ cười để nhắc ta điều gì."},{"ten":"Lòng em","viec":"Em nhìn lại mình, hay việc quanh em."}],
+            "goi_y": ["Có lúc nào chính em cũng chuộng cái vỏ không?"]
+          }
+        ],
+        "soat": [
+          "Mở bài có tên bài thơ, tên tác giả.",
+          "Nói rõ bài thơ cười ai, không chỉ khen hài hước.",
+          "Nghe đúng giọng: chỗ nào khen mà thật ra là chê.",
+          "Có đoạn nói nỗi lòng sau tiếng cười.",
+          "Câu thơ chép đúng từng chữ, đặt trong ngoặc kép.",
+          "Đọc to một lượt, chỗ nào hụt hơi thì thêm dấu chấm."
+        ],
+        "uu_tien": [2,1,3,4,0],
+        "muc": [
+          {
+            "ten": "Đủ ba phần",
+            "diem": 0.5,
+            "dat": "có mở bài, thân bài, kết bài; thân bài tách thành vài đoạn.",
+            "chua": "viết liền một khối, hoặc thiếu hẳn mở bài hay kết bài.",
+            "khen": "Bài của con có đủ mở, thân, kết, nhìn là thấy gọn.",
+            "sua": "Con xem lại đã đủ mở, thân, kết chưa, rồi sang câu hỏi mới thì xuống dòng nhé.",
+            "sua_ngan": "xem lại đã đủ mở, thân, kết chưa, sang câu hỏi mới thì xuống dòng"
+          },
+          {
+            "ten": "Hiểu tiếng cười",
+            "diem": 1,
+            "dat": "nói đúng bài thơ cười ai, và nỗi lòng ở phía sau.",
+            "chua": "tưởng khen thật, hoặc chỉ nói “bài thơ hài hước”.",
+            "khen": "Con nghe ra được cả nỗi buồn sau tiếng cười.",
+            "sua": "Con viết thêm: nhà thơ cười ai, và cười để nhắc điều gì.",
+            "sua_ngan": "viết thêm: nhà thơ cười ai, và cười để nhắc điều gì"
+          },
+          {
+            "ten": "Dẫn thơ",
+            "diem": 1,
+            "dat": "ý nào cũng có câu thơ hay chữ trong thơ làm chứng, chép đúng.",
+            "chua": "không dẫn câu nào, hoặc chép sai chữ.",
+            "khen": "Con chọn chữ trong thơ rất trúng.",
+            "sua": "Con mở bài thơ, chép thêm câu làm chứng cho ý này nhé.",
+            "sua_ngan": "mở bài thơ, chép thêm câu làm chứng"
+          },
+          {
+            "ten": "Câu Thấy",
+            "diem": 1,
+            "dat": "sau câu thơ có lời của mình, nói rõ chữ nào hay, hay nhờ đâu.",
+            "chua": "chỉ diễn câu thơ ra văn xuôi, hoặc khen “rất hay”.",
+            "khen": "Con không diễn lại thơ mà nói được điều con thấy, rất hay.",
+            "sua": "Con chọn một chữ trong câu thơ, nói rõ vì sao chữ ấy hay.",
+            "sua_ngan": "chọn một chữ trong câu thơ, nói rõ vì sao chữ ấy hay"
+          },
+          {
+            "ten": "Câu, chữ",
+            "diem": 0.5,
+            "dat": "câu có dấu chấm, sai dưới năm lỗi chính tả, chữ đọc được.",
+            "chua": "viết dài không chấm, hoặc sai nhiều lỗi chính tả.",
+            "khen": "Câu gọn, chữ rõ, bố mẹ đọc rất dễ.",
+            "sua": "Con đọc to lại, chỗ nào ngắt hơi thì đặt dấu chấm.",
+            "sua_ngan": "đọc to lại, chỗ nào ngắt hơi thì đặt dấu chấm"
+          }
+        ],
+        "de": [
+          {
+            "hoi": "Viết bài văn phân tích bài thơ “Vịnh tiến sĩ giấy” của Nguyễn Khuyến.",
+            "doc": true,
+            "phe": [
+              {
+                "ten": "Vịnh tiến sĩ giấy",
+                "mau": [
+                  [
+                    "Có lần em làm vỡ cái cốc, chị em vỗ tay: “Khéo tay quá!”, và em biết ngay chị chẳng khen gì.",
+                    "Đọc “Vịnh tiến sĩ giấy” của Nguyễn Khuyến, em lại gặp đúng cái giọng khen ấy.",
+                    "Tiếng cười trong bài kín mà cay, càng nghĩ càng thấm."
+                  ],
+                  [
+                    "Bài thơ cười những người có danh tiến sĩ mà không có thực tài.",
+                    "Ông tiến sĩ giấy “cũng cờ, cũng biển, cũng cân đai”, thứ gì cũng đủ. Nhà thơ còn khen ông “có kém ai”.",
+                    "Nghe thì oai, nhưng bốn chữ “cũng” ở hai câu đầu càng kể nhiều càng lộ ra thứ còn thiếu. Thứ ấy là một con người thật ở bên trong."
+                  ],
+                  [
+                    "Nguyễn Khuyến cười bằng cách đặt cái bé tí cạnh cái to tát.",
+                    "“Mảnh giấy làm nên thân giáp bảng, / Nét son điểm rõ mặt văn khôi.”",
+                    "Đầu câu chỉ là giấy với son, cuối câu đã thành giáp bảng, văn khôi. Danh vọng cả đời người mà chỉ cần chừng ấy là xong, thế thì còn quý ở chỗ nào?"
+                  ],
+                  [
+                    "Nhưng cười xong, em lại thấy nhà thơ buồn.",
+                    "Câu cuối như một lần sững người: “Nghĩ rằng đồ thật hoá đồ chơi!”",
+                    "Chính Nguyễn Khuyến cũng là một ông nghè thật. Thấy cái danh mình từng quý hoá ra giống món đồ chơi, hẳn ông xót lắm. Trong tiếng cười ấy có cả phần ông cười mình."
+                  ],
+                  [
+                    "Ông tiến sĩ bằng giấy nhắc em đừng chỉ lo cho cái vỏ.",
+                    "Có lần em được điểm cao nhờ đoán mò, về nhà vẫn khoe. Từ nay, được điểm cao mà trong đầu chưa hiểu, em sẽ nhớ tới ông, rồi mở vở ra học lại."
+                  ]
+                ]
+              }
+            ]
+          },
+          {
+            "hoi": "Viết bài văn phân tích bài thơ “Ông phỗng đá” của Nguyễn Khuyến. (Ông phỗng là pho tượng người hầu, hay đặt ở đền, ở vườn nhà quan. Nhà thơ viết khi nước đã mất vào tay Pháp.)",
+            "doc": "Ông đứng làm chi đấy hỡi ông?\nTrơ trơ như đá, vững như đồng.\nĐêm ngày gìn giữ cho ai đó?\nNon nước đầy vơi có biết không?",
+            "phe": [
+              {
+                "ten": "Ông phỗng đá",
+                "mau": [
+                  [
+                    "Hỏi chuyện một pho tượng thì chẳng bao giờ có câu trả lời.",
+                    "Vậy mà trong bài “Ông phỗng đá”, Nguyễn Khuyến vẫn hỏi liền ba câu.",
+                    "Đọc lần đầu thì buồn cười, đọc tới lần thứ ba thì em thấy nặng cả lòng."
+                  ],
+                  [
+                    "Bài thơ cười những người đứng yên trước cảnh nước mất.",
+                    "Ông phỗng đứng đó, “trơ trơ như đá, vững như đồng”, ai hỏi cũng không đáp.",
+                    "“Vững như đồng” nghe như lời khen, nhưng đi với “trơ trơ” thì thành lời chê. Tượng đá trơ thì đành, còn người mà cũng trơ như thế thì thật đáng cười."
+                  ],
+                  [
+                    "Nguyễn Khuyến cười bằng cách hỏi dồn một người không biết trả lời.",
+                    "“Ông đứng làm chi đấy hỡi ông?”, rồi lại “Đêm ngày gìn giữ cho ai đó?”",
+                    "Giọng hỏi thì lễ phép, mà câu nào cũng như một mũi kim. Đứng canh chăm chỉ suốt đêm ngày, hoá ra chẳng biết mình canh cho ai."
+                  ],
+                  [
+                    "Nhưng cười xong, câu hỏi cuối lại làm em lặng đi.",
+                    "“Non nước đầy vơi có biết không?”",
+                    "“Non nước” ở đây đâu chỉ là núi với sông, mà là cả đất nước đang đổi chủ. Em nghĩ ông hỏi cả chính mình nữa, vì ông cũng đang đứng nhìn nước mất mà chưa làm được gì."
+                  ],
+                  [
+                    "Ông phỗng không đáp, nên câu hỏi còn nguyên cho người đọc.",
+                    "Em nhớ có lần thấy bạn bị trêu mà em cứ đứng im, coi như không biết. Lần sau, em sẽ bước tới nói một câu, chứ không đứng trơ ra như ông phỗng nữa."
+                  ]
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    }
+  ]
+}

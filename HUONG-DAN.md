@@ -16,7 +16,7 @@ Cài lên iPad, làm một lần:
 
 1. Bật Wi-Fi, mở địa chỉ của app bằng **Safari** (không dùng Chrome).
 2. Chạm nút **Chia sẻ**, chọn **Thêm vào MH chính**, rồi **Thêm**.
-3. Mở app từ biểu tượng Học Tốt khi còn mạng, gõ tên của cháu, rồi để yên tới khi hiện dòng **Đã tải đủ bài. Giờ tắt mạng vẫn học được.** Lần đầu tải khoảng 87 MB, thường mất 2 đến 9 phút, nhớ để màn hình sáng. Lỡ tắt giữa chừng thì lần mở sau tải tiếp.
+3. Mở app từ biểu tượng Học Tốt khi còn mạng, gõ tên của cháu, rồi để yên tới khi hiện dòng **Đã tải đủ bài. Giờ tắt mạng vẫn học được.** Lần đầu tải khoảng 96 MB, thường mất 2 đến 9 phút, nhớ để màn hình sáng. Lỡ tắt giữa chừng thì lần mở sau tải tiếp.
 4. Tắt Wi-Fi, mở lại app, vào nghe thử một bài. Có tiếng là đã xong. Bật lại Wi-Fi.
 
 Tên và kết quả học chỉ nằm trong iPad này, trừ khi bật "Bố mẹ xem từ xa" (mục 4).
@@ -63,7 +63,7 @@ Mở địa chỉ của app, chạm **Bố mẹ đăng nhập để xem app củ
 - Bấm làm thử thoải mái, không tính vào tiến độ của con.
 - Con phải leo lần lượt: chặng dưới có ít nhất 1 sao thì chặng trên mới mở. Có 1 sao khi đúng ngay lần đầu 5 trên 8 câu Thử thách, hoặc 4 trên 5 câu Kiểm tra nhanh. Chặng còn khoá thì bố mẹ chạm vào, chọn **Xem trước** là mở được.
 - Qua hết các chặng thì bài thi trên đỉnh núi mở ra: 20 câu, thang điểm 10, chừng 25 phút, không có gợi ý. Đang làm mà nghỉ thì lần sau làm tiếp. Thi lại bao nhiêu lần cũng được, app giữ điểm cao nhất. Bố mẹ xem điểm ở **Số liệu**, mục **Bài học**.
-- **Môn Văn, bài viết tay**: con viết vào vở, chụp trang vở rồi nộp. Thanh trên cùng báo "Có 1 bài viết chờ bố mẹ xem", chạm vào là tới danh sách bài, bấm **Chấm**. Có sẵn đáp án mẫu và cách chấm: bố mẹ chọn Đạt hay Chưa ở từng mục, ghi chữ sai chính tả nếu có, sửa lời nhận xét cho giống lời mình rồi bấm **Gửi cho con**. Còn bài chờ thì app mở luôn bài kế tiếp. Lời nhận xét tự hiện trên iPad, chữ sai thì hôm sau app hỏi lại con.
+- **Môn Văn, bài viết tay**: con viết vào vở, chụp trang vở rồi nộp. Thanh trên cùng báo "Có 1 bài viết chờ bố mẹ xem", chạm vào là tới danh sách bài, bấm **Chấm**. Có sẵn đáp án mẫu và cách chấm: bố mẹ chọn Đạt hay Chưa ở từng mục, ghi chữ sai chính tả nếu có, sửa lời nhận xét cho giống lời mình rồi bấm **Gửi cho con**. Bài văn dài thì mỗi mục chọn Đạt, Một nửa hay Chưa, app tự cộng điểm theo thang 4 như phần viết trong đề kiểm tra; con chụp mấy trang thì bố mẹ thấy đủ mấy trang, và có bài mẫu từng đoạn để so. Còn bài chờ thì app mở luôn bài kế tiếp. Lời nhận xét tự hiện trên iPad, chữ sai thì hôm sau app hỏi lại con.
 - **Bảo con viết lại cả bài**: lúc chấm, ở khung **Con làm gì tiếp?** chọn **Viết lại cả bài**, sửa lời dặn, bấm **Gửi, bảo con viết lại**. Không cần chấm hết các ô. Trên iPad con thấy lời dặn, bấm **Viết lại** là làm lại đúng đề ấy từ đầu, rồi nộp bài mới cho bố mẹ chấm. Bài cũ vẫn giữ để so.
 - Đây không phải chiếu trực tiếp màn hình iPad. Tiến độ thường lên chậm khoảng một đến hai phút, và chỉ lên khi iPad có mạng. Mất mạng thì iPad để dành, có mạng gửi bù.
 - Dữ liệu gửi lên: tên cháu đặt trong app, kết quả từng câu, số phút học, phần thưởng, ảnh trang vở của bài viết tay và lời nhận xét. Ảnh chỉ nằm trong iPad và kho riêng của gia đình, không lên trang công khai. Nên dùng tên gọi ở nhà. Mã phụ huynh không gửi đi.

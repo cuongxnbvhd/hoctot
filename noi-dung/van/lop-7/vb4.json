@@ -1,0 +1,1033 @@
+{
+  "id": "vb4",
+  "ten": "Kể lại theo cách của em",
+  "lop": 7,
+  "sgk": "Ngữ văn 6, tập hai, Bài 7; Ngữ văn 7, tập hai, Bài 7",
+  "mo_ta": "Đóng vai nhân vật cổ tích để kể lại; kể chuyện thật về người xưa mà vẫn sống động.",
+  "y": [
+    {
+      "id": "a",
+      "ten": "Đóng vai, kể lại truyện cổ tích",
+      "giang": [
+        {
+          "xoa": true,
+          "noi": "Tan trận bóng, thủ môn kể: cả buổi tôi đứng một mình, lạnh run. Tiền đạo kể: tôi chạy đứt cả hơi. Mà hai người đá cùng một trận!",
+          "bang": "**Thủ môn:** “Tôi đứng một mình, lạnh run.”\n**Tiền đạo:** “Tôi chạy đứt cả hơi!”",
+          "dang": "chao"
+        },
+        {
+          "xoa": true,
+          "noi": "Vì sao cùng một trận mà kể khác nhau thế nhỉ?",
+          "bang": "Một trận bóng, hai câu chuyện",
+          "doan": true,
+          "chon": ["Vì mỗi người đứng một chỗ","Vì có một người kể sai"],
+          "dap": [
+            "Đúng rồi. Đứng ở đâu thì thấy cái ở đấy, và mệt cái mệt của mình.",
+            "Chẳng ai sai cả, tỉ số vẫn y nguyên. Chỉ là mỗi người đứng một chỗ, thấy một nẻo thôi em."
+          ],
+          "dang": "nghi"
+        },
+        {
+          "xoa": true,
+          "noi": "Đóng vai nhân vật kể lại truyện cổ tích cũng thế. Em bước vào truyện, đứng đúng chỗ nhân vật ấy, xưng tôi hoặc ta, rồi kể điều mình thấy.",
+          "bang": "**Đóng vai:** em là nhân vật trong truyện\nxưng **“tôi”** hoặc **“ta”** (**ngôi thứ nhất**),\nkể điều mình thấy"
+        },
+        {
+          "xoa": true,
+          "noi": "Có một thứ không được đổi, là tỉ số trận bóng. Tức là cốt truyện: ai làm gì, việc nào trước, việc nào sau, cuối cùng ra sao.",
+          "bang": "**Giữ nguyên:** việc chính, thứ tự, kết thúc"
+        },
+        {
+          "xoa": true,
+          "noi": "Thế thì em được thêm cái gì? Thêm điều chỉ mình nhân vật ấy biết. Lúc ấy tôi nhìn thấy gì, trong bụng nghĩ gì, thầm nói câu gì.",
+          "bang": "**Được thêm:** tôi thấy gì, tôi nghĩ gì,\ntôi nói thầm điều gì"
+        },
+        {
+          "xoa": true,
+          "noi": "Cô làm thử với truyện Cây khế nhé. Cô không làm người em, cũng chẳng làm người anh. Cô làm con chim! Em xem câu này ổn chưa?",
+          "hinh": {"loai":"vo","dong":["Ngày xưa, có một con chim lạ bay đến ăn khế."]},
+          "cho": 5,
+          "dang": "nghi"
+        },
+        {
+          "xoa": true,
+          "noi": "Chưa ổn, vì chim đang kể mà lại gọi mình là một con chim lạ. Cô gạch đi. Cô là chim cơ mà, phải xưng tôi, và giới thiệu mình.",
+          "hinh": {
+            "loai": "vo",
+            "dong": [
+              "~~Ngày xưa, có một con chim lạ bay đến ăn khế.~~ Tôi là con chim đã chở hai anh em nhà nọ ra đảo vàng.",
+              "Người đời kể chuyện ấy nhiều rồi, nay để chính tôi kể."
+            ],
+            "nhan": ["Tôi là ai","Chuyện gì"]
+          }
+        },
+        {
+          "xoa": true,
+          "noi": "Rồi cô thêm điều chỉ con chim mới biết. Trong truyện cũ có ai kể người anh nặng thế nào trên lưng chim đâu, phải không em?",
+          "hinh": {
+            "loai": "vo",
+            "dong": [
+              "Người em bước lên lưng tôi nhẹ như một chiếc lá.",
+              "Còn người anh thì đeo cái túi to gấp ba lần, đè tôi muốn sụn cả cánh.",
+              "Tôi nghĩ thầm: “Vứt bớt đi, bác ơi, tôi bay không nổi nữa rồi.”"
+            ],
+            "nhan": ["Tôi thấy","Tôi thấy","Tôi nghĩ"],
+            "sang": [2]
+          },
+          "cho": 8
+        },
+        {
+          "xoa": true,
+          "noi": "Em để ý xem, cô thêm bao nhiêu là thứ, mà cốt truyện vẫn y nguyên. Người anh vẫn tham, túi vẫn to, rồi vẫn rơi xuống biển.",
+          "bang": "Việc chính: **giữ nguyên** ✓\nLòng con chim: **thêm vào** ✓"
+        },
+        {
+          "xoa": true,
+          "noi": "Đến lượt em. Đóng vai cô Tấm kể chuyện, câu nào thêm đúng cách?",
+          "bang": "Đóng vai **Tấm**, câu nào thêm đúng cách?",
+          "chon": ["Tấm ngồi khóc bên bờ ruộng, giỏ cá trống không","Tôi úp cái giỏ xuống, chỉ còn một con bống nhìn tôi","Tôi giận quá, xông tới giật lại hết cá của Cám"],
+          "dung": 1,
+          "khen": "Tuyệt! Có tôi, có con bống nhìn tôi, mà cốt truyện vẫn y nguyên.",
+          "khen_lai": "Đúng câu ấy. Truyện giữ nguyên, chỉ thêm điều Tấm nhìn thấy thôi.",
+          "sua": [
+            "Tấm đang kể mà lại gọi mình là Tấm, nghe như người khác kể vậy. Em tìm câu có chữ tôi nhé.",
+            null,
+            "Có chữ tôi rồi, mà giật lại cá thì truyện rẽ mất, làm gì còn chuyện nuôi bống nữa. Em chọn lại xem."
+          ]
+        },
+        {
+          "xoa": true,
+          "noi": "Lỗi hay gặp là đang tôi lại nhảy sang gọi tên mình. Viết xong, em dò lại từng câu, câu nào cũng phải là tôi đang kể.",
+          "bang": "~~Rồi **Thạch Sanh** giương cung lên.~~\nRồi **tôi** giương cung lên."
+        },
+        {
+          "xoa": true,
+          "noi": "Cuối bài, nhân vật dặn người nghe một câu, rút từ chuyện của chính mình. Giờ em chọn vai đi. Muốn đứng chỗ nào trong truyện?",
+          "bang": "**Tôi là ai → Chuyện bắt đầu → Lúc gay cấn → Kết thúc → Lời nhắn**",
+          "dang": "leo"
+        }
+      ],
+      "ghi_nho": [
+        "Đóng vai: xưng **“tôi”** hoặc **“ta”** (ngôi thứ nhất) từ đầu tới cuối, mở bài nói rõ **tôi là ai**.",
+        "**Giữ nguyên** việc chính, thứ tự, kết thúc. **Thêm** điều tôi thấy, tôi nghĩ.",
+        "Kết bài là **lời nhắn** của nhân vật, rút từ chuyện của mình."
+      ],
+      "cau": [
+        {
+          "id": "a1",
+          "dang": "ghep",
+          "muc": 1,
+          "de": "Đóng vai **người em** kể truyện Cây khế. Nối mỗi phần với câu của nó.",
+          "cap": [
+            ["**Tôi là ai**","Tôi là người em út, được chia đúng một cây khế."],
+            ["**Tôi thấy**","Chim xoè cánh, cả vườn khế tối sầm lại."],
+            ["**Tôi nghĩ**","Hay là chim chê khế nhà mình chua?"],
+            ["**Lời nhắn**","Lấy vừa đủ thôi, túi nặng quá thì chẳng ai chở nổi."]
+          ],
+          "goi_y": ["Câu hỏi thầm là tôi nghĩ. Câu dặn người nghe là lời nhắn."],
+          "giai": ["Giới thiệu mình ở mở bài, dặn người nghe ở kết bài.","Ở giữa là điều tôi thấy, tôi nghĩ."],
+          "khac": [
+            {
+              "de": "Đóng vai **con ngựa sắt** kể truyện Thánh Gióng. Nối mỗi phần với câu của nó.",
+              "cap": [
+                ["**Tôi là ai**","Tôi là con ngựa sắt do thợ rèn cả nước góp tay đúc nên."],
+                ["**Tôi thấy**","Cậu bé vươn vai một cái, cao lớn hơn cả mái đình."],
+                ["**Tôi nghĩ**","Cậu bé này mà cưỡi nổi mình ư?"],
+                ["**Lời nhắn**","Lúc nước cần, đứa trẻ bé nhất cũng có thể đứng dậy."]
+              ],
+              "goi_y": ["Câu hỏi thầm là tôi nghĩ. Câu dặn người nghe là lời nhắn."],
+              "giai": ["Giới thiệu mình ở mở bài, nhắn người nghe ở kết bài.","Ở giữa là điều tôi thấy, tôi nghĩ."]
+            }
+          ]
+        },
+        {
+          "id": "a2",
+          "dang": "chon",
+          "muc": 1,
+          "de": "Đóng vai **Thạch Sanh** kể chuyện. Câu nào **sai ngôi kể**?",
+          "dung": "Thạch Sanh nhìn xuống hang, thấy tối om",
+          "nhieu": [
+            {"c":"Tôi nhìn xuống hang, chỉ thấy một màu đen","vi":"Câu này xưng tôi, đúng là Thạch Sanh đang kể."},
+            {"c":"Sợi dây trên tay tôi cứ rung lên từng chặp","vi":"Câu này có “tay tôi”, đúng là Thạch Sanh đang kể."}
+          ],
+          "goi_y": ["Tìm câu mà người kể lại gọi tên chính mình."],
+          "giai": ["Thạch Sanh đang kể thì phải xưng tôi.","Gọi “Thạch Sanh” thì thành người khác kể mất rồi."],
+          "khac": [
+            {
+              "de": "Đóng vai **con gà** trong truyện Tấm Cám. Câu nào **sai ngôi kể**?",
+              "dung": "Con gà đứng ở góc sân, nghe Tấm khóc mãi",
+              "nhieu": [
+                {"c":"Tôi đang bới đất ở góc sân thì nghe tiếng khóc","vi":"Câu này xưng tôi, đúng là con gà đang kể."},
+                {"c":"Tấm cho tôi nắm thóc, tôi bới xương bống lên giúp","vi":"Câu này có “cho tôi”, đúng là con gà đang kể."}
+              ],
+              "goi_y": ["Tìm câu mà người kể lại gọi tên chính mình."],
+              "giai": ["Con gà đang kể thì phải xưng tôi.","Gọi “con gà” thì thành người khác kể mất rồi."]
+            }
+          ]
+        },
+        {
+          "id": "a3",
+          "dang": "chon",
+          "muc": 2,
+          "de": "Đóng vai **Sơn Tinh** kể truyện Sơn Tinh, Thuỷ Tinh. Chi tiết nào thêm vào mà **không làm hỏng cốt truyện**?",
+          "dung": "Đêm ấy tôi thức trắng, tay vẫn đặt trên sườn đồi",
+          "nhieu": [
+            {"c":"Tôi với Thuỷ Tinh uống rượu, rồi kết nghĩa anh em","vi":"Hai thần kết nghĩa thì đâu còn chuyện năm nào cũng đánh nhau."},
+            {"c":"Tôi tới muộn, Thuỷ Tinh đã rước Mị Nương đi mất","vi":"Trong truyện, Sơn Tinh tới trước nên cưới được Mị Nương. Đổi thế là đổi cốt truyện."}
+          ],
+          "goi_y": ["Thêm vào rồi, các việc chính sau đó có còn xảy ra được không?"],
+          "giai": ["Thức canh đồi thì truyện vẫn thế, chỉ thấy rõ Sơn Tinh lo hơn.","Hai chi tiết kia làm chuyện rẽ sang hướng khác."],
+          "khac": [
+            {
+              "de": "Đóng vai **mẹ Gióng** kể truyện Thánh Gióng. Chi tiết nào thêm vào mà **không làm hỏng cốt truyện**?",
+              "dung": "Tôi nghe con cất tiếng nói đầu tiên, đánh rơi cả rá gạo",
+              "nhieu": [
+                {"c":"Tôi giữ con lại, nhất định không cho đi đánh giặc","vi":"Gióng ở nhà thì ai đánh giặc? Truyện rẽ mất rồi."},
+                {"c":"Ba năm sau, con tôi về làng, cày ruộng với tôi tới già","vi":"Trong truyện, Gióng bay về trời. Đổi thế là đổi kết thúc."}
+              ],
+              "goi_y": ["Thêm vào rồi, các việc chính sau đó có còn xảy ra được không?"],
+              "giai": ["Đánh rơi rá gạo thì truyện vẫn thế, chỉ thấy rõ mẹ sững sờ.","Hai chi tiết kia làm chuyện rẽ sang hướng khác."]
+            }
+          ]
+        },
+        {
+          "id": "a4",
+          "dang": "tim-loi",
+          "muc": 2,
+          "khong_kiem": true,
+          "de": "Đóng vai **người em** kể truyện Cây khế. Dòng nào **kể điều người em không thể biết**?",
+          "dong": [
+            "Tôi may cái túi vừa đúng ba gang.",
+            "Chim đưa tôi ra hòn đảo toàn vàng, tôi nhặt đầy túi rồi về.",
+            "Anh tôi nghe chuyện, đòi đổi cả gia tài lấy cây khế.",
+            "Giữa biển, anh tôi thầm nghĩ: “Hay là vứt bớt vàng đi?”"
+          ],
+          "sai": 3,
+          "sua": "Từ hôm anh đi, chiều nào tôi cũng leo lên ngọn khế, ngóng ra phía biển.",
+          "vi": ["Việc của chính người em, biết rõ.","Người em được chim chở đi nên biết.","Người anh tới tận nhà đòi đổi, người em nghe tận tai.",null],
+          "goi_y": ["Lúc việc ấy xảy ra, người em đang ở đâu?"],
+          "giai": ["Lúc người anh ở giữa biển thì người em ở nhà.","Đứng chỗ nào chỉ kể được điều ở chỗ ấy."],
+          "khac": [
+            {
+              "de": "Đóng vai **con chim** kể truyện Cây khế. Dòng nào **kể điều con chim không thể biết**?",
+              "dong": [
+                "Hồi cha mẹ còn sống, hai anh em đã chia nhau củ khoai thế nào, tôi nhớ như in.",
+                "Tôi ăn khế, thấy người em ngồi dưới gốc mà khóc.",
+                "Tôi bảo: “Ăn một quả, trả cục vàng, may túi ba gang, mang đi mà đựng.”",
+                "Lưng tôi oằn xuống vì cái túi của người anh."
+              ],
+              "sai": 0,
+              "sua": "Tôi bay qua vườn ấy, thấy cây khế sai quả nhất vùng nên đáp xuống.",
+              "vi": [null,"Chim đậu trên cây nên thấy người em.","Đây là lời của chính con chim.","Chim chở người anh nên biết túi nặng thế nào."],
+              "goi_y": ["Lúc việc ấy xảy ra, con chim đã tới vườn chưa?"],
+              "giai": ["Chuyện hồi nhỏ của hai anh em, chim chưa tới thì sao biết.","Đứng chỗ nào chỉ kể được điều ở chỗ ấy."]
+            }
+          ]
+        },
+        {
+          "id": "a5",
+          "dang": "ghep-cau",
+          "muc": 2,
+          "de": "Đóng vai **Thạch Sanh** lúc gặp trăn tinh. Ghép câu **Tôi thấy**. Thừa **một** mảnh.",
+          "manh": ["hai con mắt trăn tinh","sáng rực","ngay trước mặt tôi"],
+          "thua": [{"c":"làm Thạch Sanh sợ hãi","vi":"Đang xưng tôi, không gọi tên mình là Thạch Sanh được."}],
+          "cach": ["ngay trước mặt tôi | hai con mắt trăn tinh | sáng rực","hai con mắt trăn tinh | ngay trước mặt tôi | sáng rực"],
+          "goi_y": ["Xưng tôi thì mảnh nào gọi tên mình là mảnh thừa."],
+          "giai": ["Hai con mắt sáng rực trước mặt tôi: đúng điều Thạch Sanh nhìn thấy."],
+          "khac": [
+            {
+              "de": "Đóng vai **Tấm** lúc cưỡi ngựa đi xem hội, qua chỗ lội. Ghép câu **Tôi thấy**. Thừa **một** mảnh.",
+              "manh": ["chiếc giày của tôi","tuột khỏi chân,","rơi tõm xuống nước"],
+              "thua": [{"c":"khiến cô Tấm tiếc ngẩn ngơ","vi":"Đang xưng tôi, không gọi tên mình là Tấm được."}],
+              "goi_y": ["Xưng tôi thì mảnh nào gọi tên mình là mảnh thừa."],
+              "giai": ["Chiếc giày rơi tõm xuống nước: đúng điều Tấm nhìn thấy."]
+            }
+          ]
+        },
+        {
+          "id": "a6",
+          "dang": "chon",
+          "muc": 3,
+          "de": "Minh đóng vai **Lý Thông** kể truyện Thạch Sanh. Đoạn nào kể **đúng cốt truyện** mà thấy được lòng Lý Thông?",
+          "dung": "“Tôi lấp cửa hang rồi mà tai vẫn nghe tiếng nó gọi. Tôi tự nhủ: gió thôi.”",
+          "nhieu": [
+            {
+              "c": "“Lý Thông độc ác lấp cửa hang, trong lòng mừng rỡ vì sắp được làm phò mã.”",
+              "vi": "Lý Thông đang kể thì phải xưng tôi, không gọi tên mình. Cũng chẳng ai tự chê mình độc ác."
+            },
+            {"c":"“Tôi định lấp cửa hang, nhưng thương nó quá nên lại thả dây kéo nó lên.”","vi":"Kéo Thạch Sanh lên thì truyện rẽ mất rồi."}
+          ],
+          "goi_y": ["Soát ba điều: có xưng tôi không, cốt truyện còn không, có thấy lòng người kể không."],
+          "giai": ["Vẫn lấp hang như truyện, mà nghe được cả nỗi chột dạ của Lý Thông.","“Gió thôi” là lời tự dối mình, rất đúng người ấy."],
+          "khac": [
+            {
+              "de": "Hà đóng vai **người anh** kể truyện Cây khế. Đoạn nào kể **đúng cốt truyện** mà thấy được lòng người anh?",
+              "dung": "“Túi đầy rồi, tôi còn nhét thêm vào ống tay áo. Tôi tự nhủ: một cục nữa thôi.”",
+              "nhieu": [
+                {
+                  "c": "“Người anh tham lam nhét vàng đầy túi, đầy cả ống tay áo rồi mới chịu lên lưng chim.”",
+                  "vi": "Người anh đang kể thì phải xưng tôi, không gọi mình là “người anh”. Cũng chẳng ai tự chê mình tham."
+                },
+                {"c":"“Tôi may túi đúng ba gang như chim dặn, nhặt vừa đủ rồi bay về bình an.”","vi":"Người anh về bình an thì truyện đổi mất kết thúc rồi."}
+              ],
+              "goi_y": ["Soát ba điều: có xưng tôi không, cốt truyện còn không, có thấy lòng người kể không."],
+              "giai": ["Vẫn tham như truyện, mà nghe được cả cách người anh tự bào chữa.","“Một cục nữa thôi” là câu của người không biết dừng."]
+            }
+          ]
+        },
+        {
+          "id": "a7",
+          "dang": "chon",
+          "muc": 3,
+          "de": "Đóng vai **con chim** kể truyện Cây khế. **Lời nhắn** nào hợp nhất ở cuối bài?",
+          "dung": "“Lưng tôi chở được người, chẳng chở nổi lòng tham. Ai lên lưng tôi, xin nhớ đo cái túi.”",
+          "nhieu": [
+            {
+              "c": "“Qua câu chuyện trên, em rút ra bài học là không nên tham lam trong cuộc sống.”",
+              "vi": "Đang là con chim lại nhảy ra xưng em, thế là thoát vai mất rồi."
+            },
+            {"c":"“Tôi khuyên các bạn nên trồng nhiều khế, vì khế vừa dễ trồng vừa bán được tiền.”","vi":"Chim khuyên trồng khế thì lạc mất điều câu chuyện muốn nói."}
+          ],
+          "goi_y": ["Lời nhắn phải do con chim nói, và rút từ chuyện chim vừa kể."],
+          "giai": ["Vẫn là con chim, vẫn cái lưng ấy, cái túi ấy.","Nói về lòng tham mà không cần chữ “bài học”."],
+          "khac": [
+            {
+              "de": "Đóng vai **Thạch Sanh** kể chuyện. **Lời nhắn** nào hợp nhất ở cuối bài?",
+              "dung": "“Niêu cơm ấy tới giờ vẫn đầy. Ai đánh nhau mệt rồi, cứ ngồi xuống ăn với tôi một bữa.”",
+              "nhieu": [
+                {"c":"“Qua truyện Thạch Sanh, em thấy ở hiền thì gặp lành, còn ác thì gặp ác.”","vi":"Đang là Thạch Sanh lại nhảy ra xưng em, thế là thoát vai mất rồi."},
+                {"c":"“Tôi khuyên các bạn nên tập bắn cung, vì bắn cung giúp mắt tinh, tay khoẻ.”","vi":"Khuyên tập bắn cung thì lạc mất điều câu chuyện muốn nói."}
+              ],
+              "goi_y": ["Lời nhắn phải do Thạch Sanh nói, và rút từ chuyện vừa kể."],
+              "giai": ["Vẫn là Thạch Sanh, vẫn niêu cơm đãi quân mười tám nước.","Nói về lòng tốt mà không cần chữ “bài học”."]
+            }
+          ]
+        }
+      ],
+      "viet": {
+        "hoi": ["Em vào vai nào?"],
+        "phan": [
+          {
+            "ten": "Mở bài",
+            "nhap": "Tôi là ai? Tôi sắp kể chuyện gì?",
+            "khung": [
+              {"ten":"Tôi là ai","viec":"Nhân vật tự giới thiệu, theo cách riêng của mình.","dau":"Tôi là …"},
+              {"ten":"Chuyện gì","viec":"Vì sao hôm nay tôi kể lại chuyện này."}
+            ],
+            "goi_y": ["Người đời kể chuyện của tôi đúng chưa? Tôi muốn nói thêm điều gì?","Ông vua nói khác con chim. Thử đọc to xem có đúng giọng nhân vật ấy không."]
+          },
+          {
+            "ten": "Chuyện bắt đầu",
+            "nhap": "Lúc đầu tôi sống ra sao? Việc gì tới?",
+            "khung": [
+              {"ten":"Trước đó","viec":"Tôi sống ở đâu, với ai."},
+              {"ten":"Việc đầu","viec":"Việc đầu tiên xảy ra trong truyện."},
+              {"ten":"Tôi nghĩ","viec":"Lúc ấy trong bụng tôi nghĩ gì."}
+            ],
+            "goi_y": ["Nhìn bản tóm tắt, lấy đúng hai, ba việc đầu."]
+          },
+          {
+            "ten": "Lúc gay cấn",
+            "nhap": "Lúc nào gay cấn nhất? Tôi thấy gì, nghĩ gì?",
+            "khung": [
+              {"ten":"Có chuyện","viec":"Việc gay cấn nhất trong truyện."},
+              {"ten":"Tôi thấy","viec":"Tôi nhìn thấy gì, nghe thấy gì, tay chân ra sao."},
+              {"ten":"Tôi nghĩ","viec":"Điều chỉ mình tôi biết."},
+              {"ten":"Tôi làm","viec":"Tôi đã làm gì, đúng như trong truyện."}
+            ],
+            "goi_y": ["Quay chậm chỗ này. Truyện cũ chỉ kể việc, em thêm tay chân, mắt, tai."]
+          },
+          {
+            "ten": "Kết thúc",
+            "nhap": "Các việc còn lại, cuối cùng ra sao?",
+            "khung": [
+              {"ten":"Rồi thì","viec":"Các việc tiếp theo, kể lướt."},
+              {"ten":"Cuối cùng","viec":"Kết thúc đúng như truyện."},
+              {"ten":"Lòng tôi","viec":"Lúc ấy tôi thấy sao."}
+            ],
+            "goi_y": ["Đọc lại tóm tắt xem còn sót việc chính nào không."]
+          },
+          {
+            "ten": "Kết bài",
+            "nhap": "Tôi nhắn người nghe điều gì?",
+            "khung": [{"ten":"Bây giờ","viec":"Giờ tôi ra sao, nhìn lại thấy gì."},{"ten":"Lời nhắn","viec":"Một câu nhắn, rút từ chuyện của tôi. Vẫn xưng tôi."}],
+            "goi_y": ["Đừng viết “Qua câu chuyện trên, em rút ra bài học”. Em vẫn đang là nhân vật."]
+          }
+        ],
+        "soat": [
+          "Câu nào cũng là “tôi” (hoặc “ta”) đang kể, không gọi tên mình.",
+          "Đủ các việc chính, đúng thứ tự như bản tóm tắt.",
+          "Có ít nhất ba điều truyện cũ không kể: tôi thấy, tôi nghĩ.",
+          "Tôi không kể điều mà lúc ấy tôi không thể biết.",
+          "Kết bài vẫn ở trong vai, không nhảy ra xưng em.",
+          "Đọc to một lượt, chỗ nào hụt hơi thì thêm dấu chấm."
+        ],
+        "uu_tien": [3,1,2,0,4],
+        "muc": [
+          {
+            "ten": "Đủ ba phần",
+            "diem": 0.5,
+            "dat": "có mở bài, thân bài, kết bài; thân bài tách thành vài đoạn.",
+            "chua": "viết liền một khối, hoặc thiếu hẳn mở bài hay kết bài.",
+            "khen": "Bài của con có đủ mở, thân, kết, nhìn là thấy gọn.",
+            "sua": "Con xem lại đã đủ mở, thân, kết chưa, rồi sang việc mới thì xuống dòng nhé.",
+            "sua_ngan": "xem lại đã đủ mở, thân, kết chưa, sang việc mới thì xuống dòng"
+          },
+          {
+            "ten": "Đúng vai",
+            "diem": 1,
+            "dat": "xưng “tôi” hoặc “ta”, chọn một cách rồi giữ tới cuối bài, nghe đúng là nhân vật ấy nói.",
+            "chua": "lúc xưng “tôi”, lúc gọi tên mình, hoặc cuối bài nhảy ra xưng “em”.",
+            "khen": "Con ở trong vai từ đầu tới cuối, nghe như nhân vật kể thật.",
+            "sua": "Con dò lại, chỗ nào gọi tên mình thì đổi thành “tôi” hoặc “ta” nhé.",
+            "sua_ngan": "chỗ nào gọi tên mình thì đổi thành “tôi” hoặc “ta”"
+          },
+          {
+            "ten": "Giữ cốt truyện",
+            "diem": 1,
+            "dat": "đủ các việc chính, đúng thứ tự, đúng kết thúc như bản tóm tắt. Vai nào không thấy được đoạn cuối thì kể tới lúc vai ấy còn thấy, vẫn đạt.",
+            "chua": "thiếu việc quan trọng, hoặc đổi kết thúc.",
+            "khen": "Truyện đủ đầu đuôi, không sót việc nào.",
+            "sua": "Con xem lại bản tóm tắt, thêm việc còn thiếu nhé.",
+            "sua_ngan": "xem lại bản tóm tắt, thêm việc còn thiếu"
+          },
+          {
+            "ten": "Thêm điều mới",
+            "diem": 1,
+            "dat": "có vài chỗ kể điều nhân vật thấy, nghĩ, mà truyện cũ không có.",
+            "chua": "gần như chép lại bản tóm tắt hay lời kể trong bài giảng, chỉ đổi vài chữ.",
+            "khen": "Mấy chỗ nhân vật nghĩ thầm rất hay, truyện cũ đâu có.",
+            "sua": "Con thêm xem lúc gay cấn nhất, nhân vật nhìn thấy gì, nghĩ gì.",
+            "sua_ngan": "thêm điều nhân vật nhìn thấy, nghĩ thầm lúc gay cấn"
+          },
+          {
+            "ten": "Câu, chữ",
+            "diem": 0.5,
+            "dat": "câu có dấu chấm, sai dưới năm lỗi chính tả, chữ đọc được.",
+            "chua": "viết dài không chấm, hoặc sai nhiều lỗi chính tả.",
+            "khen": "Câu gọn, chữ rõ, bố mẹ đọc rất dễ.",
+            "sua": "Con đọc to lại, chỗ nào ngắt hơi thì đặt dấu chấm.",
+            "sua_ngan": "đọc to lại, chỗ nào ngắt hơi thì đặt dấu chấm"
+          }
+        ],
+        "de": [
+          {
+            "hoi": "Đóng vai một nhân vật, kể lại truyện cổ tích Thạch Sanh.",
+            "doc": "**Tóm tắt truyện Thạch Sanh**\nThạch Sanh mồ côi, sống dưới gốc đa, đốn củi nuôi thân. Lý Thông thấy chàng khoẻ thì rủ kết nghĩa anh em, rồi lừa chàng đi canh miếu chết thay mình. Thạch Sanh giết được trăn tinh. Lý Thông bảo đó là trăn của vua nuôi, giục chàng trốn đi để cướp công.\nĐại bàng quắp công chúa bay qua. Thạch Sanh bắn nó bị thương, lần theo vết máu tìm ra hang. Lý Thông nhờ chàng dẫn tới. Chàng xuống hang, giết đại bàng, cứu công chúa. Lý Thông cho kéo công chúa lên rồi lấp cửa hang. Dưới hang, chàng cứu con vua Thuỷ Tề, được tặng cây đàn thần.\nHồn trăn tinh, đại bàng vu oan, chàng bị giam. Tiếng đàn làm công chúa đang câm bỗng nói được. Chàng được minh oan, tha cho mẹ con Lý Thông, nhưng họ bị sét đánh chết giữa đường. Chàng cưới công chúa. Quân mười tám nước kéo sang, nghe đàn thì lui, được chàng đãi một niêu cơm ăn mãi không hết. Về sau, chàng được nối ngôi vua.\n(Có bản kể hơi khác. Em kể theo bản nào thì giữ đúng bản ấy.)",
+            "phe": [
+              {
+                "ten": "Thạch Sanh",
+                "mau": [
+                  [
+                    "Tôi là Thạch Sanh, người ngày xưa sống dưới gốc đa, cả gia tài chỉ có một lưỡi búa.",
+                    "Người đời hay kể tôi giết trăn tinh, bắn đại bàng, nhưng ít ai hỏi lúc ấy tôi có sợ không."
+                  ],
+                  [
+                    "Tôi mồ côi từ bé, nên khi Lý Thông gọi một tiếng “em”, tôi mừng rơi nước mắt.",
+                    "Một hôm, anh nhờ tôi ra miếu canh hộ một đêm. Trăn tinh tới thật, và tôi đã giết nó. Anh bảo đó là vật vua nuôi, giục tôi trốn đi.",
+                    "Tôi tin ngay, vì tôi nghĩ anh em ai lại lừa nhau."
+                  ],
+                  [
+                    "Ít lâu sau, tôi bắn trúng con đại bàng đang quắp công chúa, lần theo vết máu tìm ra hang. Lý Thông nhờ tôi dẫn tới đó.",
+                    "Tôi bám dây tụt xuống, hang tối om, chỉ nghe tiếng mình thở. Giết xong đại bàng, tôi buộc dây cho công chúa lên trước. Rồi tôi ngước nhìn, thấy từng tảng đá rơi xuống, bịt kín khoảng trời.",
+                    "Lúc ấy tôi không sợ chết, chỉ thấy lạnh: hoá ra tiếng “em” kia là giả.",
+                    "Tôi đi sâu vào hang, cứu được con vua Thuỷ Tề, được tặng một cây đàn."
+                  ],
+                  [
+                    "Về tới gốc đa, tôi lại bị hồn trăn tinh, đại bàng vu oan, phải ngồi trong ngục. Buồn quá, tôi đem đàn ra gảy. Công chúa đang câm, nghe đàn thì bật nói, thế là tôi được minh oan.",
+                    "Vua giao cho tôi xử mẹ con Lý Thông. Tôi nhớ những bữa cơm chung ngày trước nên tha, vậy mà đi nửa đường, họ bị sét đánh chết. Tôi cưới công chúa. Quân mười tám nước kéo sang, nghe đàn thì xin lui, tôi đãi cả đoàn một niêu cơm ăn mãi không hết.",
+                    "Nhìn họ ngồi ăn, tôi thấy nhẹ cả người."
+                  ],
+                  [
+                    "Giờ tôi đã nối ngôi vua, mà lưỡi búa cũ vẫn để ở đầu giường.",
+                    "Tôi chỉ muốn nhắn: ai gọi mình là anh em, hãy xem lúc mình ở dưới hang, họ có thả dây xuống không."
+                  ]
+                ]
+              },
+              {
+                "ten": "Lý Thông",
+                "mau": [
+                  [
+                    "Tôi là Lý Thông, trước bán rượu, sau làm quan, còn đêm nay thì chẳng là gì cả.",
+                    "Mẹ con tôi đang trên đường về quê, trời nổi giông, chẳng biết có về tới nơi không, nên tôi muốn kể thật một lần."
+                  ],
+                  [
+                    "Ngày ấy, gặp Thạch Sanh gánh củi khoẻ như voi, tôi rủ nó kết nghĩa anh em để có người làm hộ.",
+                    "Tới lượt tôi phải nộp mạng cho trăn tinh, tôi bảo nó ra canh miếu thay. Nửa đêm nó gõ cửa, mẹ con tôi tưởng hồn ma, ai ngờ nó giết được trăn tinh thật.",
+                    "Tôi nghĩ ngay ra một cách: bảo đó là trăn của vua nuôi, giục nó trốn đi, rồi tôi đem đầu trăn lĩnh thưởng."
+                  ],
+                  [
+                    "Làm quan rồi, tôi lại phải đi tìm công chúa bị đại bàng bắt, và lại phải nhờ tới nó.",
+                    "Nó tụt xuống hang. Sợi dây trong tay tôi giật mấy cái, công chúa đã lên tới nơi. Tôi nhìn xuống, thấy nó ngửa mặt cười, chờ tôi thả dây lần nữa.",
+                    "Tôi nghĩ: nó mà lên thì ai còn tin mình?",
+                    "Thế là tôi cho lấp cửa hang. Tảng đá cuối cùng lăn xuống rồi, lòng bàn tay tôi vẫn còn hằn vết dây."
+                  ],
+                  [
+                    "Tôi tưởng thế là xong. Nào ngờ công chúa về cung thì câm, còn nó thì thoát ra được, lại có cây đàn thần.",
+                    "Nó bị vu oan, ngồi trong ngục gảy đàn. Công chúa nghe đàn thì bật nói, bao nhiêu tội của tôi phơi ra hết. Vua giao cho nó xử, vậy mà nó tha, cho mẹ con tôi về quê.",
+                    "Tôi cúi đầu lạy, không dám nhìn lên. Giá nó mắng tôi một câu, có khi tôi còn dễ thở hơn."
+                  ],
+                  [
+                    "Giờ thì chớp đang rạch ngang trời, sấm mỗi lúc một gần, mẹ tôi nắm chặt lấy tay tôi.",
+                    "Tôi nhắn người nghe một câu: cướp được công của người ta, chứ chẳng cướp được một đêm ngủ ngon."
+                  ]
+                ]
+              }
+            ]
+          },
+          {
+            "hoi": "Đóng vai một nhân vật, kể lại truyện cổ tích Cây khế.",
+            "doc": "**Tóm tắt truyện Cây khế**\nCha mẹ mất, người anh chiếm hết gia tài, chỉ chia cho vợ chồng người em một túp lều và một cây khế. Người em chăm cây, khế sai trĩu quả.\nMột con chim lạ tới ăn khế. Người em than thở, chim đáp: “Ăn một quả, trả cục vàng, may túi ba gang, mang đi mà đựng.” Chim chở người em ra đảo vàng. Người em chỉ nhặt ít nhiều, về nhà trở nên khá giả.\nNgười anh nghe chuyện, đòi đổi cả gia tài lấy cây khế, người em ưng thuận. Chim lại tới, cũng dặn như thế. Người anh may túi to gấp ba lần, nhét vàng đầy túi, rồi nhét cả vào ống tay áo, ống quần. Bay giữa biển, chim đuối sức, lại gặp gió mạnh, đâm bổ xuống. Người anh cùng túi vàng bị sóng cuốn đi, còn chim vùng lên bay về núi.\n(Có bản kể hơi khác. Em kể theo bản nào thì giữ đúng bản ấy.)",
+            "phe": [
+              {
+                "ten": "Người em",
+                "mau": [
+                  [
+                    "Ai hỏi nhà tôi ở đâu, người làng chỉ bảo: cứ tới chỗ cây khế. Tôi là người em út, cha mẹ mất đi chỉ được chia một túp lều với cái cây ấy.",
+                    "Nay nhà đã đủ ăn, mà cứ mùa khế chín là tôi lại nhớ anh tôi."
+                  ],
+                  [
+                    "Ngày anh chia của, vợ chồng tôi dắt nhau ra ở túp lều dưới gốc khế.",
+                    "Tôi tưới cây từ lúc gà chưa gáy, năm ấy khế sai tới mức phải chống cành.",
+                    "Tôi nhẩm tính: bán hết chỗ này, may ra đủ gạo tới Tết."
+                  ],
+                  [
+                    "Bỗng một sáng, gió thổi rạp cả cỏ, một con chim to như cái thuyền đáp xuống ăn khế.",
+                    "Vợ tôi khóc, còn tôi đứng dưới gốc, đếm từng quả rơi vào mỏ nó.",
+                    "Tôi nghĩ: hết khế rồi thì nhà mình sống bằng gì? Tôi đánh liều than với chim. Nó đáp: “Ăn một quả, trả cục vàng, may túi ba gang, mang đi mà đựng.”",
+                    "Tôi may đúng ba gang, cưỡi chim ra đảo. Vàng chói tới nhức mắt, tôi chỉ nhặt ít nhiều vào cái túi nhỏ rồi trèo lên lưng chim."
+                  ],
+                  [
+                    "Anh tôi nghe chuyện, đòi đổi cả gia tài lấy cây khế. Tôi thương anh nên ưng ngay.",
+                    "Hôm anh đi, tôi thấy cái túi trên vai anh to gấp ba túi của tôi. Rồi anh không về nữa, chỉ có con chim ướt sũng bay ngang trời, về phía núi.",
+                    "Tôi gọi với theo, hỏi anh tôi đâu, nó không ngoái lại. Tôi ngồi giữa ngôi nhà vừa đổi được mà thấy nó rộng quá."
+                  ],
+                  [
+                    "Cây khế giờ vẫn sai quả, mùa nào tôi cũng để phần một cành cho chim.",
+                    "Tôi chỉ tiếc hôm ấy không giằng lấy cái túi của anh mà khâu nhỏ lại: ba gang là đủ sống, anh ơi."
+                  ]
+                ]
+              },
+              {
+                "ten": "Con chim",
+                "mau": [
+                  [
+                    "Tôi là con chim sống trên núi, cánh dài bằng cả mái nhà, mê nhất là khế chín.",
+                    "Cũng vì mê khế mà tôi dính vào chuyện của hai anh em nhà kia, giờ kể lại vẫn còn ê vai."
+                  ],
+                  [
+                    "Tôi bay qua nhiều vườn, chưa thấy cây nào sai quả như cây khế bên túp lều rách ấy.",
+                    "Tôi ăn ngon quá, tới lúc nhìn xuống mới thấy hai vợ chồng người em đứng khóc dưới gốc.",
+                    "Tôi nghĩ: ăn của người ta thì phải trả chứ. Tôi bèn bảo: “Ăn một quả, trả cục vàng, may túi ba gang, mang đi mà đựng.”"
+                  ],
+                  [
+                    "Người em ra đảo chỉ nhặt một ít, dọc đường về cứ hỏi tôi có mệt không. Rồi người anh đổi cả gia tài lấy cây khế, và tới lượt tôi chở người anh.",
+                    "Bác ấy mang theo cái túi to gấp ba túi người em. Đầy túi rồi, bác ấy nhét vàng vào cả ống tay áo, ống quần, đi lạch bạch như con vịt.",
+                    "Ra giữa biển, gió nổi ngược chiều, hai cánh tôi tê dại. Tôi nghĩ: có chở cả một ngôi nhà chắc cũng chỉ nặng thế này.",
+                    "Tôi cố thêm được mấy sải, rồi đuối hẳn, đâm bổ xuống biển."
+                  ],
+                  [
+                    "Sóng ập tới, cuốn người anh đi cùng cái túi.",
+                    "Tôi ướt sũng, lượn trên chỗ ấy tới lúc trời tối hẳn, chỉ thấy sóng với sóng, rồi mới bay về núi.",
+                    "Lưng thì nhẹ bẫng mà lòng tôi cứ nằng nặng: giá lúc đi, tôi dặn thêm bác ấy một câu."
+                  ],
+                  [
+                    "Giờ mỗi mùa khế chín, tôi vẫn ghé vườn người em, ăn đúng vài quả rồi đi.",
+                    "Tôi nhắn các vị: lúc nhét cho đầy túi, xin nghĩ tới cái lưng đang chở mình."
+                  ]
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "b",
+      "ten": "Kể chuyện thật về người xưa",
+      "giang": [
+        {
+          "xoa": true,
+          "noi": "Nam kể chuyện Trần Quốc Toản. Nam viết: bị vua cho về, Quốc Toản buồn quá, mở điện thoại ra nhắn tin cho mẹ. Cả lớp cười ầm.",
+          "bang": "Trần Quốc Toản, năm 1282:\n“Mẹ ơi, con buồn quá 😢”",
+          "dang": "chao"
+        },
+        {
+          "xoa": true,
+          "noi": "Buồn cười ở chỗ nào nhỉ?",
+          "bang": "Năm 1282 mà có điện thoại?",
+          "doan": true,
+          "chon": ["Thời ấy làm gì có điện thoại","Quốc Toản không biết buồn"],
+          "dap": [
+            "Thì đấy. Bảy trăm năm trước, muốn nhắn mẹ thì phải sai người chạy ngựa cơ.",
+            "Buồn thì có chứ em, bị cho về cơ mà. Chỉ là thời ấy chưa có điện thoại để nhắn thôi."
+          ],
+          "dang": "nghi"
+        },
+        {
+          "xoa": true,
+          "noi": "Truyện cổ tích thì con chim nói được. Còn đây là người có thật, việc có thật. Có những điều mình không được phép đổi, dù chỉ một chữ.",
+          "bang": "**Phần thật, giữ nguyên:**\n**ai**, **bao giờ**, **ở đâu**, **làm việc gì**"
+        },
+        {
+          "xoa": true,
+          "noi": "Thế viết ra có khô như sách Sử không? Không đâu, mình vẫn được thêm: trời hôm ấy, nét mặt, bàn tay. Miễn là hợp với thời ấy.",
+          "bang": "**Phần được thêm, vừa phải:**\ntrời đất, nét mặt, bàn tay, ý nghĩ\n(phải **hợp thời ấy**)"
+        },
+        {
+          "xoa": true,
+          "noi": "Cô thử nhé. Sách Sử chép ngắn thế này. Em tìm cho cô bốn điều thật: ai, bao giờ, ở đâu, làm gì.",
+          "bang": "Tháng 10 âm lịch năm 1282, vua họp bàn đánh giặc ở **Bình Than**. **Trần Quốc Toản** còn nhỏ, không được dự. Trong tay đang cầm quả cam, cậu **bóp nát lúc nào không biết**.",
+          "cho": 9
+        },
+        {
+          "xoa": true,
+          "noi": "Đủ cả bốn rồi, cô giữ nguyên. Giờ cô thêm. Câu này của cô có một chỗ không hợp thời ấy, em soi giúp xem.",
+          "hinh": {
+            "loai": "vo",
+            "dong": ["Gió bến Bình Than thổi lồng lộng.","Quốc Toản đứng ngoài, giậm đôi giày thể thao xuống đất."],
+            "nhan": ["Trời đất","Nét mặt, tay chân"],
+            "sang": [1]
+          },
+          "cho": 5,
+          "dang": "nghi"
+        },
+        {
+          "xoa": true,
+          "noi": "Đôi giày thể thao, cô gạch ngay. Thay bằng cái mà thời nào cũng có: bàn tay, đôi mắt, tiếng thở.",
+          "hinh": {
+            "loai": "vo",
+            "dong": [
+              "Gió bến Bình Than thổi lồng lộng.",
+              "~~Quốc Toản giậm đôi giày thể thao xuống đất.~~ Quốc Toản đứng ngoài, mắt không rời con thuyền đang họp.",
+              "Quả cam trong tay cậu nát ra từ lúc nào, nước chảy ướt cả cổ tay."
+            ],
+            "nhan": ["Trời đất","Nét mặt","Việc thật"]
+          }
+        },
+        {
+          "xoa": true,
+          "noi": "Bài văn thì có thêm một việc nữa, là nói ý nghĩa. Chuyện ấy cho mình thấy người xưa quý ở điều gì? Một, hai câu thôi.",
+          "hinh": {"loai":"vo","dong":["Một quả cam nát, mà thấy cả tấm lòng của cậu bé mới mười mấy tuổi."],"nhan":["Ý nghĩa"]}
+        },
+        {
+          "xoa": true,
+          "noi": "Đến lượt em. Kể chuyện Bác Hồ ra đi tìm đường cứu nước, năm một nghìn chín trăm mười một. Câu nào được phép thêm?",
+          "bang": "Câu nào **được thêm** vào chuyện thật?",
+          "chon": ["Bác đi từ bến cảng Hải Phòng, vào mùa đông","Bác vẫy tay chào rồi bước lên máy bay","Con tàu rời bến, tiếng còi kéo dài trên mặt sông"],
+          "dung": 2,
+          "khen": "Hợp quá! Tàu thuỷ thì phải có còi, có mặt sông, mà việc thật vẫn nguyên.",
+          "khen_lai": "Đúng câu ấy. Tiếng còi, mặt sông thì thêm được, chẳng đổi điều gì thật cả.",
+          "sua": [
+            "Bến cảng với mùa là phần thật, mà ở đây lại sai. Bác đi từ Sài Gòn, đầu tháng Sáu. Phần thật thì mình giữ nguyên em nhé.",
+            "Hồi ấy người ta đi biển bằng tàu thuỷ, chưa có máy bay chở khách đâu. Em tìm câu hợp thời ấy hơn xem.",
+            null
+          ]
+        },
+        {
+          "xoa": true,
+          "noi": "Lỗi hay gặp là không nhớ chắc năm nào, ở đâu, mà vẫn viết bừa. Không chắc thì mở sách ra xem, hoặc bỏ con số ấy đi.",
+          "bang": "~~Hình như năm 1300 gì đó…~~\nKhông chắc thì **tra lại**, hoặc **bỏ ra**."
+        },
+        {
+          "xoa": true,
+          "noi": "Phần thật thì giữ như giữ của quý, phần thêm thì vừa đủ cho chuyện sống dậy. Em chọn một người xưa em thích, rồi kể nhé.",
+          "bang": "**Giới thiệu → Việc thật (có thêm) → Ý nghĩa**",
+          "dang": "leo"
+        }
+      ],
+      "ghi_nho": [
+        "Kể chuyện người có thật: **ai, bao giờ, ở đâu, làm gì** phải giữ nguyên.",
+        "Được thêm **trời đất, nét mặt, bàn tay**, miễn là hợp thời ấy.",
+        "Nói **ý nghĩa** một, hai câu. Con số nào không chắc thì tra lại hoặc bỏ ra."
+      ],
+      "cau": [
+        {
+          "id": "b1",
+          "dang": "ghep",
+          "muc": 1,
+          "de": "Chuyện Trần Quốc Toản. Nối mỗi tên với câu của nó.",
+          "cap": [
+            ["**Phần thật**","Năm 1282, vua họp ở bến Bình Than."],
+            ["**Thêm đúng cách**","Cậu mím chặt môi, nhìn ra con thuyền đang họp."],
+            ["**Sai thời**","Cậu nhảy lên xe đạp, đạp một mạch về nhà."],
+            ["**Đổi việc thật**","Vua phong cậu làm tướng ngay hôm ấy."]
+          ],
+          "goi_y": ["Thứ gì bảy trăm năm trước chưa có? Việc gì sách Sử không hề chép?"],
+          "giai": ["Có năm, có nơi, sách có chép: phần thật. Nét mặt thì được thêm.","Xe đạp là sai thời, phong tướng ngay là đổi việc thật."],
+          "khac": [
+            {
+              "de": "Chuyện Bác Hồ ra đi tìm đường cứu nước. Nối mỗi tên với câu của nó.",
+              "cap": [
+                ["**Phần thật**","Ngày 5 tháng 6 năm 1911, tàu rời bến Nhà Rồng."],
+                ["**Thêm đúng cách**","Anh vịn lan can, nhìn bến tàu nhỏ dần."],
+                ["**Sai thời**","Anh bật ti vi xem tin trời biển."],
+                ["**Đổi việc thật**","Anh mua vé hạng sang, đi làm khách trên tàu."]
+              ],
+              "goi_y": ["Thứ gì hồi năm 1911 chưa có? Việc gì trái với sách Sử?"],
+              "giai": ["Có ngày, có nơi, sách có chép: phần thật. Ánh mắt, bàn tay thì được thêm.","Ti vi là sai thời. Bác làm phụ bếp, nên đi làm khách là đổi việc thật."]
+            }
+          ]
+        },
+        {
+          "id": "b2",
+          "dang": "chon",
+          "muc": 1,
+          "de": "Kể chuyện Quốc Toản đứng ngoài bến Bình Than. Câu nào **thêm đúng cách**?",
+          "dung": "Nắng chiếu vào mắt, cậu chẳng buồn đưa tay lên che",
+          "nhieu": [
+            {"c":"Cậu xem đồng hồ đeo tay, đã quá trưa mà chưa ai gọi","vi":"Thời Trần chưa có đồng hồ đeo tay."},
+            {"c":"Vua thương tình, cho cậu vào ngồi cạnh bàn việc nước","vi":"Quốc Toản không được dự họp. Đổi thế là đổi mất việc thật."}
+          ],
+          "goi_y": ["Soát hai điều: có hợp thời ấy không, có đổi việc thật không?"],
+          "giai": ["Nắng với bàn tay thì thời nào cũng có, việc thật vẫn nguyên."],
+          "khac": [
+            {
+              "de": "Kể chuyện Bác Hồ làm phụ bếp trên tàu. Câu nào **thêm đúng cách**?",
+              "dung": "Sóng to, nồi niêu trong bếp va vào nhau loảng xoảng",
+              "nhieu": [
+                {"c":"Tối tối, anh gọi điện về nhà báo tin mình vẫn khoẻ","vi":"Hồi ấy giữa biển làm gì có điện thoại mà gọi về nhà."},
+                {"c":"Được một tuần, anh nhớ nhà quá nên theo tàu quay về","vi":"Bác đi suốt ba mươi năm mới về nước. Đổi thế là đổi mất việc thật."}
+              ],
+              "goi_y": ["Soát hai điều: có hợp thời ấy không, có đổi việc thật không?"],
+              "giai": ["Sóng to, nồi niêu va nhau thì bếp tàu nào cũng thế, việc thật vẫn nguyên."]
+            }
+          ]
+        },
+        {
+          "id": "b3",
+          "dang": "tim-loi",
+          "muc": 2,
+          "khong_kiem": true,
+          "de": "Bài kể chuyện thầy giáo **Chu Văn An**, đời Trần, dâng sớ xin vua chém bảy tên nịnh thần. Dòng nào **không hợp thời ấy**?",
+          "dong": [
+            "Thầy thức suốt đêm, mực trong nghiên cạn mấy lần.",
+            "Sáng ra, thầy đi xe máy vào cung.",
+            "Vua đọc sớ rồi lặng im, không nghe theo.",
+            "Thầy treo mũ quan, về núi Chí Linh dạy học."
+          ],
+          "sai": 1,
+          "sua": "Sáng ra, thầy chỉnh lại khăn áo, đi bộ vào cung.",
+          "vi": ["Mực, nghiên thì thời ấy có thật, thêm vào được.",null,"Đây là việc thật: vua không nghe theo.","Đây là việc thật: thầy bỏ quan về dạy học."],
+          "goi_y": ["Dòng nào có đồ vật mà gần bảy trăm năm trước chưa ai làm ra?"],
+          "giai": ["Đời Trần chưa có xe máy.","Đi bộ, đi ngựa, đi thuyền thì hợp."],
+          "khac": [
+            {
+              "de": "Bài kể chuyện **Yết Kiêu**, đời Trần, lặn xuống nước đục thuyền giặc. Dòng nào **không hợp thời ấy**?",
+              "dong": [
+                "Yết Kiêu đeo kính lặn, cắn chặt cái dùi.",
+                "Nước sông lạnh buốt, trên đầu là tiếng chèo của giặc.",
+                "Ông đục hết thuyền này sang thuyền khác.",
+                "Thuyền giặc chìm dần, trên thuyền kêu la ầm ĩ."
+              ],
+              "sai": 0,
+              "sua": "Yết Kiêu hít một hơi dài, cắn chặt cái dùi.",
+              "vi": [null,"Nước lạnh, tiếng chèo thì thời nào cũng có.","Đây là việc chính của chuyện.","Đây là kết quả của việc ấy, hợp lí."],
+              "goi_y": ["Dòng nào có đồ vật mà bảy trăm năm trước chưa ai làm ra?"],
+              "giai": ["Đời Trần chưa có kính lặn.","Hít một hơi dài rồi lặn thì hợp."]
+            }
+          ]
+        },
+        {
+          "id": "b4",
+          "dang": "sap-xep",
+          "muc": 2,
+          "de": "Xếp thành bài kể chuyện **Trần Quốc Toản**.",
+          "buoc": [
+            "Trong những người trẻ tuổi đánh giặc, em nhớ nhất Trần Quốc Toản",
+            "Năm 1282, vua họp ở Bình Than, cậu còn nhỏ nên không được dự",
+            "Đứng ngoài, cậu bóp nát quả cam trong tay lúc nào không biết",
+            "Về nhà, cậu tập hợp hơn nghìn người, làm lá cờ sáu chữ đi đánh giặc",
+            "Quả cam nát ấy cho em thấy, yêu nước không đợi tới lúc lớn"
+          ],
+          "goi_y": ["Giới thiệu trước. Việc nào xảy ra trước kể trước.","Ý nghĩa thì để cuối."],
+          "giai": ["Giới thiệu, không được dự, bóp nát cam, về dựng cờ, rồi ý nghĩa."],
+          "khac": [
+            {
+              "de": "Xếp thành bài kể chuyện **Bác Hồ ra đi**.",
+              "buoc": [
+                "Trong những chuyến đi em biết, chuyến đi năm 1911 của Bác Hồ là dài nhất",
+                "Anh Ba rủ một người bạn cùng đi, bạn hỏi lấy tiền đâu mà đi",
+                "Anh giơ hai bàn tay ra: “Đây, tiền đây!”",
+                "Ngày 5 tháng 6, anh lên tàu làm phụ bếp, rời bến Nhà Rồng",
+                "Hai bàn tay ấy cho em thấy, muốn đi xa không cần đợi đủ đầy"
+              ],
+              "goi_y": ["Giới thiệu trước. Hỏi rồi mới trả lời.","Ý nghĩa thì để cuối."],
+              "giai": ["Giới thiệu, bạn hỏi, anh giơ tay, lên tàu, rồi ý nghĩa."]
+            }
+          ]
+        },
+        {
+          "id": "b8",
+          "dang": "ghep-cau",
+          "muc": 2,
+          "de": "Kể chuyện Quốc Toản đứng ngoài bến Bình Than. Ghép một câu **thêm đúng cách**. Thừa **một** mảnh.",
+          "manh": ["tiếng chèo khua nước","vọng vào tận chỗ","cậu đứng"],
+          "thua": [{"c":"cậu rút máy ra chụp ảnh","vi":"Thời Trần chưa có máy ảnh, thêm vào là sai thời."}],
+          "goi_y": ["Soát từng mảnh: thời ấy đã có thứ này chưa?"],
+          "giai": ["Tiếng chèo, tiếng nước thì thời nào cũng có, việc thật vẫn nguyên."],
+          "khac": [
+            {
+              "de": "Kể chuyện Bác Hồ rời bến Nhà Rồng. Ghép một câu **thêm đúng cách**. Thừa **một** mảnh.",
+              "manh": ["khói tàu","bay ngược","về phía bờ"],
+              "thua": [{"c":"anh lấy điện thoại ra xem","vi":"Năm 1911 chưa có điện thoại cầm tay, thêm vào là sai thời."}],
+              "goi_y": ["Soát từng mảnh: thời ấy đã có thứ này chưa?"],
+              "giai": ["Tàu thuỷ hồi ấy chạy bằng than nên có khói, việc thật vẫn nguyên."]
+            }
+          ]
+        },
+        {
+          "id": "b5",
+          "dang": "chon",
+          "muc": 3,
+          "de": "Hà viết: “Tháng 10 năm 1282 vua họp ở Bình Than. Trần Quốc Toản không được dự. Trần Quốc Toản bóp nát quả cam. Trần Quốc Toản về nhà.”\nBài **đúng hết** mà khô như ngói. Hà nên thêm gì?",
+          "dung": "Đôi mắt, bàn tay của cậu lúc đứng ngoài bến",
+          "nhieu": [
+            {"c":"Vài con số nữa: năm sinh, năm mất, cân nặng của cậu","vi":"Thêm số thì càng giống sách Sử, mà cân nặng thì sách nào chép."},
+            {"c":"Một trận đánh thật to do em nghĩ ra cho hồi hộp","vi":"Nghĩ ra cả một trận đánh là bịa việc thật, không được."}
+          ],
+          "goi_y": ["Phần nào được phép thêm mà không đổi việc thật?"],
+          "giai": ["Nét mặt, bàn tay làm chuyện sống dậy, việc thật vẫn nguyên.","Trận đánh thì phải có trong sách mới được kể."],
+          "khac": [
+            {
+              "de": "Nam viết: “Ngày 5 tháng 6 năm 1911 anh Ba lên tàu. Tàu rời bến Nhà Rồng. Anh Ba làm phụ bếp. Tàu đi sang Pháp.”\nBài **đúng hết** mà khô như ngói. Nam nên thêm gì?",
+              "dung": "Bàn tay, ánh mắt anh Ba lúc tàu rời bến",
+              "nhieu": [
+                {"c":"Vài con số nữa: tàu dài bao nhiêu mét, nặng bao nhiêu tấn","vi":"Thêm số thì càng giống tờ khai, người đọc vẫn chưa thấy anh Ba."},
+                {"c":"Một trận bão thật to do em nghĩ ra, anh Ba cứu cả tàu","vi":"Nghĩ ra cả một việc lớn như thế là bịa việc thật, không được."}
+              ],
+              "goi_y": ["Phần nào được phép thêm mà không đổi việc thật?"],
+              "giai": ["Bàn tay, ánh mắt làm chuyện sống dậy, việc thật vẫn nguyên.","Việc lớn thì phải có trong sách mới được kể."]
+            }
+          ]
+        },
+        {
+          "id": "b6",
+          "dang": "chon",
+          "muc": 3,
+          "de": "Em đang viết, chợt quên: trên lá cờ của Trần Quốc Toản có **mấy chữ**?\nEm nên làm gì?",
+          "dung": "Mở sách tra lại, chưa tra được thì tạm viết “lá cờ có đề chữ”",
+          "nhieu": [
+            {"c":"Cứ viết mười chữ, cô chấm bài chắc cũng không nhớ đâu","vi":"Phần thật mà viết bừa thì cả bài mất tin, dù cô có nhớ hay không."},
+            {"c":"Bỏ hẳn lá cờ đi, kể chuyện khác cho khỏi phải nhớ","vi":"Lá cờ là chi tiết hay, bỏ thì phí. Chỉ con số là chưa chắc thôi."}
+          ],
+          "goi_y": ["Con số thuộc phần thật hay phần được thêm?"],
+          "giai": ["Con số là phần thật, phải đúng. Chưa chắc thì tra, hoặc nói tránh con số ra.","Lá cờ ấy có sáu chữ: “Phá cường địch, báo hoàng ân”."],
+          "khac": [
+            {
+              "de": "Em đang viết, chợt quên: Bác Hồ rời bến Nhà Rồng **ngày nào** tháng 6?\nEm nên làm gì?",
+              "dung": "Mở sách tra lại, chưa tra được thì tạm viết “đầu tháng Sáu”",
+              "nhieu": [
+                {"c":"Cứ viết ngày 20, cô chấm bài chắc cũng không để ý đâu","vi":"Phần thật mà viết bừa thì cả bài mất tin, dù cô có để ý hay không."},
+                {"c":"Bỏ hẳn chuyện rời bến đi, kể chuyện khác cho khỏi nhớ","vi":"Rời bến là việc chính của chuyện, bỏ sao được. Chỉ cái ngày là chưa chắc thôi."}
+              ],
+              "goi_y": ["Ngày tháng thuộc phần thật hay phần được thêm?"],
+              "giai": ["Ngày tháng là phần thật, phải đúng. Chưa chắc thì tra, hoặc nói tránh đi.","Hôm ấy là ngày 5 tháng 6 năm 1911."]
+            }
+          ]
+        },
+        {
+          "id": "b7",
+          "dang": "chon",
+          "muc": 3,
+          "de": "Bài kể chuyện thầy **Chu Văn An** treo mũ quan về dạy học.\nCâu **ý nghĩa** nào hợp nhất?",
+          "dung": "“Thầy bỏ cái mũ quan, mà giữ được lời nói thẳng.”",
+          "nhieu": [
+            {"c":"“Vì vậy, chúng ta phải cố gắng học thật giỏi để sau này làm quan.”","vi":"Thầy vừa bỏ quan mà về, câu này nói ngược lại chuyện."},
+            {"c":"“Thầy Chu Văn An là một người rất tốt, em rất kính trọng thầy.”","vi":"Câu này đổi sang ai cũng vừa, chưa nói được thầy quý ở điều gì."}
+          ],
+          "goi_y": ["Trong chuyện này, thầy mất gì và giữ được gì?"],
+          "giai": ["Mất chức quan, giữ được sự ngay thẳng: đúng điều chuyện ấy cho thấy."],
+          "khac": [
+            {
+              "de": "Bài kể chuyện **anh Ba** giơ hai bàn tay ra trước lúc đi xa.\nCâu **ý nghĩa** nào hợp nhất?",
+              "dung": "“Anh không có tiền, nhưng anh có hai bàn tay và một điều muốn tìm.”",
+              "nhieu": [
+                {"c":"“Vì vậy, chúng ta phải để dành thật nhiều tiền trước khi đi xa.”","vi":"Anh đi mà chẳng có tiền, câu này nói ngược lại chuyện."},
+                {"c":"“Bác Hồ là một người rất vĩ đại, em rất kính yêu Bác.”","vi":"Câu này đúng, nhưng đặt vào chuyện nào về Bác cũng vừa."}
+              ],
+              "goi_y": ["Trong chuyện này, anh Ba thiếu gì và có gì?"],
+              "giai": ["Thiếu tiền, có hai bàn tay, có ý chí: đúng điều chuyện ấy cho thấy."]
+            }
+          ]
+        }
+      ],
+      "viet": {
+        "hoi": ["Em kể chuyện của ai?"],
+        "phan": [
+          {
+            "ten": "Mở bài",
+            "nhap": "Người ấy là ai? Vì sao em chọn chuyện này?",
+            "khung": [{"ten":"Gọi","viec":"Một hình ảnh trong chuyện làm em nhớ mãi."},{"ten":"Đề","viec":"Người ấy là ai, sống thời nào, chuyện gì."}],
+            "goi_y": ["Bắt đầu bằng một đồ vật trong chuyện: quả cam, hai bàn tay, cái mũ quan."]
+          },
+          {
+            "ten": "Việc thật",
+            "nhap": "Bao giờ, ở đâu, chuyện gì xảy ra?",
+            "khung": [
+              {"ten":"Bao giờ, ở đâu","viec":"Phần thật, chép đúng như trong phần dữ kiện."},
+              {"ten":"Chuyện gì","viec":"Lúc ấy có việc gì, người ấy gặp khó gì."},
+              {"ten":"Thêm vào","viec":"Một câu tả trời đất hay nét mặt, hợp thời ấy."}
+            ],
+            "goi_y": ["Vừa viết vừa nhìn phần dữ kiện. Con số nào cũng phải đúng."]
+          },
+          {
+            "ten": "Lúc đáng nhớ",
+            "nhap": "Người ấy làm gì, nói gì?",
+            "khung": [
+              {"ten":"Người ấy làm","viec":"Việc làm đáng nhớ nhất."},
+              {"ten":"Quay chậm","viec":"Bàn tay, đôi mắt, giọng nói lúc ấy."},
+              {"ten":"Rồi sao","viec":"Chuyện tiếp theo ra sao, đúng như dữ kiện."}
+            ],
+            "goi_y": ["Lời nói của người ấy thì lấy đúng trong dữ kiện, đừng tự nghĩ ra lời to tát."]
+          },
+          {
+            "ten": "Kết bài",
+            "nhap": "Chuyện ấy quý ở điều gì?",
+            "khung": [{"ten":"Ý nghĩa","viec":"Người ấy quý ở điều gì, gắn với một chi tiết trong chuyện."},{"ten":"Em","viec":"Chuyện ấy làm em nghĩ tới việc gì của mình."}],
+            "goi_y": ["Đừng viết “em rất kính trọng”. Nói xem quý ở việc làm nào."]
+          }
+        ],
+        "soat": [
+          "Ai, bao giờ, ở đâu, làm gì: dò lại với phần dữ kiện, đúng hết.",
+          "Những chỗ em thêm đều hợp thời ấy.",
+          "Có một chỗ quay chậm: bàn tay, đôi mắt, giọng nói.",
+          "Kết bài nói được người ấy quý ở điều gì.",
+          "Tên người, tên đất viết hoa.",
+          "Đọc to một lượt, chỗ nào hụt hơi thì thêm dấu chấm."
+        ],
+        "uu_tien": [1,2,3,0,4],
+        "muc": [
+          {
+            "ten": "Đủ ba phần",
+            "diem": 0.5,
+            "dat": "có mở bài, thân bài, kết bài; thân bài tách thành vài đoạn.",
+            "chua": "viết liền một khối, hoặc thiếu hẳn mở bài hay kết bài.",
+            "khen": "Bài của con có đủ mở, thân, kết, nhìn là thấy gọn.",
+            "sua": "Con xem lại đã đủ mở, thân, kết chưa, rồi sang việc mới thì xuống dòng nhé.",
+            "sua_ngan": "xem lại đã đủ mở, thân, kết chưa, sang việc mới thì xuống dòng"
+          },
+          {
+            "ten": "Đúng sự thật",
+            "diem": 1.5,
+            "dat": "tên người, năm, nơi chốn, việc làm đúng như phần dữ kiện; không có đồ vật sai thời.",
+            "chua": "sai năm, sai nơi, hoặc tự nghĩ thêm một việc lớn không có thật.",
+            "khen": "Năm, nơi, việc con kể đều đúng, đọc rất tin.",
+            "sua": "Con dò lại với phần dữ kiện, sửa chỗ sai năm hay sai nơi nhé.",
+            "sua_ngan": "dò lại với phần dữ kiện, sửa chỗ sai"
+          },
+          {
+            "ten": "Chuyện sống động",
+            "diem": 1,
+            "dat": "có tả trời đất, nét mặt, bàn tay hay lời nói lúc đáng nhớ nhất.",
+            "chua": "khô như sách Sử, chỉ có năm và việc.",
+            "khen": "Con thêm mấy nét rất khéo, người xưa như đứng trước mặt.",
+            "sua": "Con thêm một câu tả bàn tay hay nét mặt lúc đáng nhớ nhất.",
+            "sua_ngan": "thêm một câu tả bàn tay hay nét mặt lúc đáng nhớ nhất"
+          },
+          {
+            "ten": "Ý nghĩa",
+            "diem": 0.5,
+            "dat": "nói được người ấy quý ở điều gì, gắn với việc trong chuyện.",
+            "chua": "chỉ có “em rất kính trọng”.",
+            "khen": "Con hiểu đúng điều đáng quý của người ấy.",
+            "sua": "Con viết thêm: người ấy quý ở việc làm nào?",
+            "sua_ngan": "viết thêm: người ấy quý ở việc làm nào"
+          },
+          {
+            "ten": "Câu, chữ",
+            "diem": 0.5,
+            "dat": "câu có dấu chấm, sai dưới năm lỗi chính tả, chữ đọc được.",
+            "chua": "viết dài không chấm, hoặc sai nhiều lỗi chính tả.",
+            "khen": "Câu gọn, chữ rõ, bố mẹ đọc rất dễ.",
+            "sua": "Con đọc to lại, chỗ nào ngắt hơi thì đặt dấu chấm.",
+            "sua_ngan": "đọc to lại, chỗ nào ngắt hơi thì đặt dấu chấm"
+          }
+        ],
+        "de": [
+          {
+            "hoi": "Viết bài văn kể lại một sự việc có thật: Trần Quốc Toản bóp nát quả cam.",
+            "doc": "**Dữ kiện (phần thật, giữ nguyên)**\n- Trần Quốc Toản sống đời nhà Trần, lúc ấy khoảng mười lăm, mười sáu tuổi.\n- Tháng 10 âm lịch năm 1282, vua Trần họp các vương hầu ở bến Bình Than, bàn kế đánh quân Nguyên.\n- Quốc Toản còn nhỏ nên không được dự. Cậu vừa thẹn vừa tức, tay đang cầm quả cam, bóp nát lúc nào không biết.\n- Có truyện kể quả cam ấy do vua ban. Em kể theo cách ấy cũng được.\n- Về nhà, cậu tập hợp hơn một nghìn người nhà và gia nô, sắm vũ khí, đóng thuyền, làm lá cờ có sáu chữ “Phá cường địch, báo hoàng ân” (phá giặc mạnh, báo ơn vua).\n- Khi ra trận, cậu luôn xông lên trước, giặc trông thấy phải lui tránh.",
+            "phe": [
+              {
+                "ten": "Trần Quốc Toản",
+                "mau": [
+                  [
+                    "Có một quả cam đã nát hơn bảy trăm năm mà người ta vẫn còn nhắc.",
+                    "Nó nằm trong tay Trần Quốc Toản, một cậu bé đời nhà Trần, lúc ấy mới khoảng mười lăm, mười sáu tuổi."
+                  ],
+                  [
+                    "Tháng mười âm lịch năm 1282, vua Trần họp các vương hầu ở bến Bình Than, bàn kế đánh quân Nguyên.",
+                    "Quốc Toản cũng tới. Nhưng cậu còn nhỏ, nên không được vào dự. Người lớn bàn việc nước ở trong, còn cậu phải đứng ở ngoài.",
+                    "Gió bến sông thổi tung vạt áo. Cậu cứ đứng đó, mắt không rời con thuyền đang họp, tai dỏng lên mà chẳng nghe được câu nào."
+                  ],
+                  [
+                    "Cậu vừa thẹn vừa tức. Trong tay đang cầm quả cam, cậu bóp nát lúc nào không biết.",
+                    "Các ngón tay cứ siết lại, siết mãi. Tới khi xoè ra, chỉ còn vỏ với bã, nước cam chảy ướt cả cổ tay.",
+                    "Về nhà, cậu không ngồi dỗi. Cậu tập hợp hơn một nghìn người, sắm vũ khí, đóng thuyền, làm lá cờ có sáu chữ “Phá cường địch, báo hoàng ân”, nghĩa là phá giặc mạnh, báo ơn vua. Khi ra trận, cậu luôn xông lên trước, giặc trông thấy phải lui tránh."
+                  ],
+                  [
+                    "Quả cam nát ấy cho em thấy, lòng yêu nước có khi không nói thành lời, nó nằm trong một bàn tay siết chặt. Nhưng điều quý nhất là nát quả cam rồi, cậu biết đứng dậy mà làm việc.",
+                    "Em cũng hay bị chê là còn nhỏ, và lần nào em cũng dỗi. Lần sau, em sẽ nhớ tới cậu: muốn được tin thì phải làm cho người ta thấy."
+                  ]
+                ]
+              }
+            ]
+          },
+          {
+            "hoi": "Viết bài văn kể lại một sự việc có thật: Bác Hồ ra đi tìm đường cứu nước.",
+            "doc": "**Dữ kiện (phần thật, giữ nguyên)**\n- Năm 1911, Bác Hồ tên là Nguyễn Tất Thành, hai mươi mốt tuổi, lúc xuống tàu lấy tên là Văn Ba.\n- Anh muốn sang nước Pháp và các nước khác, xem họ làm thế nào, rồi về giúp đồng bào mình.\n- Trước khi đi, anh rủ một người bạn. Bạn hỏi lấy tiền đâu mà đi. Anh giơ hai bàn tay ra: “Đây, tiền đây! Chúng ta sẽ làm việc.”\n- Người bạn sau đó không đi. Ngày 5 tháng 6 năm 1911, anh rời bến Nhà Rồng, Sài Gòn, làm phụ bếp trên một con tàu của Pháp.\n- Công việc rất nặng: nhóm lò, khuân than, nhặt rau, rửa nồi từ sáng sớm tới tối.\n- Ba mươi năm sau, năm 1941, Bác mới trở về nước.",
+            "phe": [
+              {
+                "ten": "Anh Văn Ba",
+                "mau": [
+                  ["Có người đi khắp thế giới mà hành trang chỉ là hai bàn tay.","Đó là anh Nguyễn Tất Thành, sau này là Bác Hồ, trong chuyến đi năm 1911."],
+                  [
+                    "Năm ấy, anh hai mươi mốt tuổi, đang ở Sài Gòn.",
+                    "Nước mình khi đó bị Pháp chiếm. Anh muốn sang Pháp và các nước khác, xem họ làm thế nào, rồi về giúp đồng bào mình. Anh rủ một người bạn cùng đi, bạn hỏi ngay: “Lấy tiền đâu mà đi?”",
+                    "Ngoài đường, nắng chói chang. Chắc người bạn cứ đứng nhìn, chờ anh móc túi ra."
+                  ],
+                  [
+                    "Anh không móc túi. Anh giơ hai bàn tay lên: “Đây, tiền đây! Chúng ta sẽ làm việc.”",
+                    "Hai bàn tay trống không, các ngón xoè ra, mà giọng anh thì chắc như người đã cầm sẵn vé.",
+                    "Người bạn sau đó không đi. Còn anh thì đi thật. Ngày 5 tháng 6, anh lấy tên là Văn Ba, làm phụ bếp trên một con tàu của Pháp, rời bến Nhà Rồng. Từ sáng sớm tới tối, anh nhóm lò, khuân than, nhặt rau, rửa nồi. Ba mươi năm sau, anh mới trở về nước."
+                  ],
+                  [
+                    "Điều quý ở anh Ba là nói xong thì làm, và làm từ việc nhỏ nhất, chẳng đợi có đủ mọi thứ rồi mới bắt đầu.",
+                    "Em hay bảo: “Em không có đủ đồ nên chưa làm được.” Lần sau, trước khi nói câu ấy, em sẽ nhìn lại hai bàn tay mình trước đã. Việc nào hai bàn tay này làm được, em làm luôn, còn thiếu gì thì tính sau."
+                  ]
+                ]
+              }
+            ]
+          },
+          {
+            "hoi": "Viết bài văn kể lại một sự việc có thật: thầy Chu Văn An dâng sớ rồi bỏ quan về dạy học.",
+            "doc": "**Dữ kiện (phần thật, giữ nguyên)**\n- Chu Văn An là thầy giáo nổi tiếng đời nhà Trần, từng dạy học cho thái tử ở Quốc Tử Giám.\n- Đời vua Trần Dụ Tông, vua ham chơi, quan nịnh làm bậy. Thầy dâng sớ (bản viết tâu lên vua) xin chém bảy tên nịnh thần, người đời gọi là “Thất trảm sớ”.\n- Vua không nghe. Thầy treo mũ quan, bỏ về núi ở Chí Linh dạy học.\n- Khi thầy mất, vua đời sau (Trần Nghệ Tông) cho thờ thầy ở Văn Miếu.",
+            "phe": [
+              {
+                "ten": "Thầy Chu Văn An",
+                "mau": [
+                  ["Có một cái mũ quan được treo lên, và từ đó không ai đội nữa.","Đó là mũ của thầy Chu Văn An, người thầy nổi tiếng đời nhà Trần."],
+                  [
+                    "Chuyện xảy ra ở triều đình nhà Trần, đời vua Trần Dụ Tông.",
+                    "Thầy từng dạy học cho thái tử ở Quốc Tử Giám, trong triều ai cũng nể. Nhưng vua thì ham chơi, bọn quan nịnh mặc sức làm bậy. Nói ra thì trái ý vua, có khi mất mạng, còn im lặng thì thầy không chịu được.",
+                    "Đêm ấy, chắc thầy thức khuya lắm. Mực trong nghiên cạn rồi lại mài, ngọn đèn dầu cháy tới sáng."
+                  ],
+                  [
+                    "Thầy dâng lên vua một lá sớ, xin chém bảy tên nịnh thần. Người đời gọi đó là “Thất trảm sớ”.",
+                    "Em hình dung thầy đứng thẳng, hai tay dâng lá sớ, giọng chậm rãi mà không run. Xung quanh im phăng phắc, chẳng ai dám ho một tiếng.",
+                    "Vua không nghe. Thầy treo mũ quan, về núi ở Chí Linh dạy học. Khi thầy mất, vua đời sau cho thờ thầy ở Văn Miếu, nơi tới giờ học trò vẫn ghé vào trước mỗi mùa thi."
+                  ],
+                  [
+                    "Điều quý ở thầy là dám nói điều đúng với chính người mà ai cũng sợ, nói rồi thì chịu, chẳng tiếc chức quan.",
+                    "Em nghĩ tới những lần thấy bạn mình làm sai mà em im lặng vì sợ mất lòng. Im thì dễ. Nhưng từ nay, em sẽ thử nói ra, nhẹ nhàng mà thẳng. Bạn có giận một buổi thì cũng còn hơn là sai mãi."
+                  ]
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    }
+  ]
+}

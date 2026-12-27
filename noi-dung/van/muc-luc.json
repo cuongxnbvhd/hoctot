@@ -35,6 +35,18 @@
     { "id": "dh8", "lop": 8, "ten": "Văn bản thông tin", "file": "lop-8/dh8.json" },
     { "id": "dh9", "lop": 8, "ten": "Làm phần đọc hiểu trong đề", "file": "lop-8/dh9.json" }
   ] },
+  { "id": "viet-bai", "ten": "Viết bài", "dich": "Đỉnh Viết bài lớp 8", "thi": { "id": "thi-vb", "file": "thi/thi-vb.json" },
+  "chang": [
+    { "id": "vb1", "lop": 6, "ten": "Từ đoạn lên bài", "file": "lop-6/vb1.json" },
+    { "id": "vb2", "lop": 6, "ten": "Kể một trải nghiệm", "file": "lop-6/vb2.json" },
+    { "id": "vb3", "lop": 6, "ten": "Tả cảnh, tả lòng mình", "file": "lop-6/vb3.json" },
+    { "id": "vb4", "lop": 7, "ten": "Kể lại theo cách của em", "file": "lop-7/vb4.json" },
+    { "id": "vb5", "lop": 7, "ten": "Bàn một chuyện đời sống", "file": "lop-7/vb5.json" },
+    { "id": "vb6", "lop": 8, "ten": "Viết về một truyện", "file": "lop-8/vb6.json" },
+    { "id": "vb7", "lop": 8, "ten": "Viết về một bài thơ", "file": "lop-8/vb7.json" },
+    { "id": "vb8", "lop": 8, "ten": "Giới thiệu, tường trình", "file": "lop-8/vb8.json" },
+    { "id": "vb9", "lop": 8, "ten": "Làm trọn một đề", "file": "lop-8/vb9.json" }
+  ] },
   { "id": "doc-sach", "ten": "Đọc cùng sách", "dich": "Đỉnh Đọc cùng sách",
   "chang": [
     { "id": "sg1", "lop": 6, "ten": "Bài học đường đời đầu tiên", "file": "lop-6/sg1.json", "sau": "dh1", "moi": "Em đọc được truyện rồi. Thử với truyện trong sách nhé?", "sach": { "v6t1": [12, 13, 14, 15, 16, 17, 18] } },

@@ -1,0 +1,1085 @@
+{
+  "id": "vb3",
+  "ten": "Tả cảnh, tả lòng mình",
+  "lop": 6,
+  "sgk": "Ngữ văn 6, tập một, Bài 5; Ngữ văn 7, tập một, Bài 4",
+  "mo_ta": "Tả cảnh như cầm máy ảnh, lùi ra rồi tiến lại; viết về người mình thương bằng nét riêng của họ.",
+  "y": [
+    {
+      "id": "a",
+      "ten": "Tả cảnh: lùi ra, rồi tiến lại",
+      "giang": [
+        {
+          "xoa": true,
+          "noi": "Nam được giao chụp ảnh giờ ra chơi. Tấm thứ nhất chỉ thấy một cái lỗ mũi. Tấm thứ hai toàn chấm li ti, chẳng biết ai với ai.",
+          "bang": "**Ảnh 1:** gần quá, một cái lỗ mũi\n**Ảnh 2:** xa quá, toàn chấm li ti",
+          "dang": "chao"
+        },
+        {
+          "xoa": true,
+          "noi": "Muốn người xem biết giờ ra chơi vui thế nào, Nam nên chụp ra sao?",
+          "bang": "Chụp gần hay chụp xa?",
+          "doan": true,
+          "chon": ["Vài tấm xa, vài tấm gần","Chỉ một tấm thật đẹp là đủ"],
+          "dap": [
+            "Đúng ý cô rồi. Có xa mới biết đang ở đâu, có gần mới thấy mặt người.",
+            "Một tấm thì hoặc thấy cả sân, hoặc thấy một người. Cả cái sân trường, một tấm chứa sao hết em."
+          ],
+          "dang": "nghi"
+        },
+        {
+          "xoa": true,
+          "noi": "Tả cảnh cũng cầm máy ảnh như thế. Trước hết lùi ra xa, cho thấy cả cảnh. Rồi tiến lại gần, ngắm từng góc một.",
+          "bang": "**Xa:** cả cảnh, đông hay vắng, ồn hay lặng\n**Gần:** từng góc, ai đang làm gì\n**Lòng:** em thấy thế nào"
+        },
+        {
+          "xoa": true,
+          "noi": "Còn một điều nữa. Tả cảnh sinh hoạt là tả người ta đang làm việc. Sân trường có cây bàng, có ghế đá, nhưng cái đáng tả là mấy đứa đang chạy.",
+          "bang": "Cảnh sinh hoạt: phải có **người**,\nvà người ấy **đang làm gì đó**"
+        },
+        {
+          "xoa": true,
+          "noi": "Cô thử tả giờ ra chơi. Câu đầu cô lùi ra xa. Em xem cô đã cho em nghe thấy tiếng gì chưa?",
+          "hinh": {"loai":"vo","dong":["Giờ ra chơi, sân trường đang vắng bỗng đông nghịt."],"nhan":["Xa"]},
+          "cho": 4,
+          "dang": "nghi"
+        },
+        {
+          "xoa": true,
+          "noi": "Mới có mắt thôi. Em còn nhớ bốn người thợ mắt, tai, mũi, tay không? Cô gọi thêm tai ra.",
+          "hinh": {
+            "loai": "vo",
+            "dong": ["Giờ ra chơi, sân trường đang vắng bỗng đông nghịt.","Tiếng cười, tiếng gọi, tiếng dép chạy trộn vào nhau, ù cả tai."],
+            "nhan": ["Xa","Xa"],
+            "sang": [1]
+          }
+        },
+        {
+          "xoa": true,
+          "noi": "Giờ tiến lại gần. Góc thứ nhất, cô viết: các bạn nữ nhảy dây rất vui. Chữ rất vui nghe như ảnh mờ, cô gạch đi, chụp lại cho rõ.",
+          "hinh": {
+            "loai": "vo",
+            "dong": ["Dưới gốc bàng, các bạn nữ nhảy dây ~~rất vui~~.","Sợi dây quất xuống đất đen đét, bím tóc của Lan nảy lên theo từng nhịp."],
+            "nhan": ["Gần","Gần"]
+          }
+        },
+        {
+          "xoa": true,
+          "noi": "Sang góc thứ hai. Muốn người đọc biết mình vừa đi sang chỗ khác, em cắm một cái biển chỉ đường ở đầu đoạn.",
+          "bang": "Dưới gốc bàng, …\n**Phía bên kia sân,** …\n**Còn ở hành lang,** …\n**Trống vào lớp,** …"
+        },
+        {
+          "xoa": true,
+          "noi": "Đi theo chỗ hay đi theo lúc đều được. Chọn một đường rồi đi cho hết, đừng đang ở gốc bàng lại nhảy vèo ra cổng, rồi lại về gốc bàng.",
+          "bang": "**Theo chỗ:** gốc bàng → giữa sân → hành lang\n**Theo lúc:** trống ra chơi → giữa giờ → trống vào"
+        },
+        {
+          "xoa": true,
+          "noi": "Đến lượt em. Tả bữa cơm tối ở nhà. Câu nào là một tấm ảnh gần, rõ nét?",
+          "bang": "Câu nào là **ảnh gần, rõ nét**?",
+          "chon": ["Bữa cơm nhà em rất ấm cúng và vui vẻ","Nhà em có bốn người, tối nào cũng ăn cơm","Bố gắp miếng cá, gỡ xương xong mới bỏ vào bát em"],
+          "dung": 2,
+          "khen": "Rõ từng cái xương cá! Chẳng nói bố thương em mà ai cũng thấy.",
+          "khen_lai": "Đúng tấm ấy. Có bố, có cái tay đang gỡ xương, gần lắm rồi.",
+          "sua": [
+            "Ấm cúng thì đúng rồi, nhưng mình chưa thấy ai cả. Em tìm câu có người, có tay đang làm gì.",
+            "Đây là tấm ảnh chụp từ xa, cả nhà bốn người. Em tiến lại gần thêm chút nữa xem.",
+            null
+          ]
+        },
+        {
+          "xoa": true,
+          "noi": "Lỗi hay gặp là tả đồ vật mà quên người, hoặc tả ai cũng giống ai: các bạn chơi vui vẻ. Mỗi góc em chọn hẳn một người có tên.",
+          "bang": "~~Các bạn chơi đùa vui vẻ.~~\n**Nam** đuổi theo quả cầu, tuột cả một chiếc dép."
+        },
+        {
+          "xoa": true,
+          "noi": "Vậy là em có máy ảnh rồi. Lùi ra một tấm, tiến lại hai tấm, rồi nói lòng mình. Giờ em chọn cảnh, lập dàn ý, viết từng đoạn nhé.",
+          "bang": "**Mở bài → Nhìn xa → Góc gần 1 → Góc gần 2 → Kết bài**",
+          "dang": "leo"
+        }
+      ],
+      "ghi_nho": [
+        "Tả cảnh sinh hoạt: **Xa** (cả cảnh) → **Gần** (từng góc, ai làm gì) → **Lòng** (em thấy sao).",
+        "Cảnh phải có **người đang làm việc**. Mỗi góc chọn một người có tên.",
+        "Đi theo **chỗ** hoặc theo **lúc**, cắm biển ở đầu đoạn."
+      ],
+      "cau": [
+        {
+          "id": "a1",
+          "dang": "ghep",
+          "muc": 1,
+          "de": "Tả cảnh cả xóm dọn ngõ. Nối mỗi tên với câu của nó.",
+          "cap": [
+            ["**Xa**","Từ đầu ngõ tới cuối ngõ, chỗ nào cũng có người cầm chổi."],
+            ["**Gần**","Bác Tư ngồi xổm, cạo từng mẩu giấy dán trên cột điện."],
+            ["**Biển chỉ đường**","Còn phía cuối ngõ, …"],
+            ["**Lòng**","Cái ngõ này, giờ em không nỡ vứt xuống một vỏ kẹo."]
+          ],
+          "goi_y": ["Thấy cả ngõ là ảnh xa. Thấy tay một người là ảnh gần."],
+          "giai": ["Cả ngõ là xa, tay bác Tư là gần.","“Còn phía cuối ngõ” báo mình sang chỗ khác."],
+          "khac": [
+            {
+              "de": "Tả cảnh sân bóng chiều Chủ nhật. Nối mỗi tên với câu của nó.",
+              "cap": [
+                ["**Xa**","Bãi đất trống đông kín, bụi bay mù lên trong nắng."],
+                ["**Gần**","Nam quỳ xuống buộc dây giày, mắt vẫn không rời quả bóng."],
+                ["**Biển chỉ đường**","Phía sau khung thành, …"],
+                ["**Lòng**","Trời tối rồi mà em chẳng muốn ai gọi về ăn cơm."]
+              ],
+              "goi_y": ["Thấy cả bãi là ảnh xa. Thấy tay một người là ảnh gần."],
+              "giai": ["Cả bãi đất là xa, Nam buộc dây giày là gần.","“Phía sau khung thành” báo mình sang chỗ khác."]
+            }
+          ]
+        },
+        {
+          "id": "a2",
+          "dang": "chon",
+          "muc": 1,
+          "de": "Đề: **Tả một cảnh sinh hoạt** ở chỗ em ở.\nĐoạn nào đúng là tả cảnh sinh hoạt?",
+          "dung": "“Chị Hoa vừa bẻ rau vừa hát, bà cụ bên cạnh đập muỗi đen đét.”",
+          "nhieu": [
+            {"c":"“Khu nhà em có năm tầng, tường vàng, cửa xanh, trước cổng có hai cây sấu.”","vi":"Đoạn này tả nhà, tả cây, chưa có ai đang làm gì."},
+            {
+              "c": "“Bác Tư cao, gầy, tóc muối tiêu, đeo kính, năm nay bác sáu mươi tuổi.”",
+              "vi": "Đoạn này tả hình dáng một người đứng yên, chưa phải một cảnh có người đang làm việc."
+            }
+          ],
+          "goi_y": ["Cảnh sinh hoạt phải có hai thứ: có người, và người ấy đang làm gì."],
+          "giai": ["Chị Hoa bẻ rau, bà cụ đập muỗi: có người, có việc, có cả tiếng."],
+          "khac": [
+            {
+              "de": "Đề: **Tả một cảnh sinh hoạt** trong trường em.\nĐoạn nào đúng là tả cảnh sinh hoạt?",
+              "dung": "“Minh ôm chồng vở cao tới cằm, Lan chạy theo nhặt quyển rơi, cười rũ ra.”",
+              "nhieu": [
+                {"c":"“Lớp em có mười hai cái bàn, bốn cái quạt, một bảng đen dài gần hết bức tường.”","vi":"Đoạn này kể đồ đạc, chưa có ai đang làm gì."},
+                {
+                  "c": "“Trường em xây đã hai mươi năm, nằm cạnh con sông, mùa hè rất mát.”",
+                  "vi": "Đoạn này giới thiệu ngôi trường, chưa phải một cảnh có người đang làm việc."
+                }
+              ],
+              "goi_y": ["Cảnh sinh hoạt phải có hai thứ: có người, và người ấy đang làm gì."],
+              "giai": ["Minh ôm vở, Lan nhặt vở: có người, có việc, có cả tiếng cười."]
+            }
+          ]
+        },
+        {
+          "id": "a3",
+          "dang": "sap-xep",
+          "muc": 2,
+          "de": "Xếp bài tả **sân trường giờ chào cờ**, từ xa tới gần. Dòng cuối là lúc cảnh **đổi hẳn**.",
+          "buoc": [
+            "Từ cổng nhìn vào, cả sân trắng xoá áo đồng phục",
+            "Gần hơn, từng hàng ghế nhựa xanh thẳng tắp",
+            "Ngay trước mặt em, Hà đang lén nhét vạt áo vào quần",
+            "Bỗng trống nổi lên, tất cả đứng bật dậy, im phăng phắc"
+          ],
+          "goi_y": ["Nhìn cả sân trước, rồi hàng ghế, rồi tới một người.","“Bỗng trống nổi lên” là lúc sau cùng."],
+          "giai": ["Cả sân, hàng ghế, một bạn ngay trước mặt: máy ảnh tiến dần lại.","Trống nổi thì cảnh đổi hẳn."],
+          "khac": [
+            {
+              "de": "Xếp bài tả **bến sông buổi chiều**, từ xa tới gần. Dòng cuối là lúc cảnh **đổi hẳn**.",
+              "buoc": [
+                "Từ trên đê nhìn xuống, khúc sông đỏ rực nắng chiều",
+                "Gần hơn, năm sáu cái thuyền buộc sát vào nhau",
+                "Trên chiếc thuyền ngoài cùng, chú Bảy ngồi vá lưới, miệng ngậm cái kim",
+                "Trời tối hẳn, từng chiếc đèn trên thuyền bật lên"
+              ],
+              "goi_y": ["Nhìn cả khúc sông trước, rồi mấy cái thuyền, rồi tới một người.","“Trời tối hẳn” là lúc sau cùng."],
+              "giai": ["Khúc sông, mấy cái thuyền, chú Bảy: máy ảnh tiến dần lại.","Trời tối, đèn bật thì cảnh đổi hẳn."]
+            }
+          ]
+        },
+        {
+          "id": "a4",
+          "dang": "tim-loi",
+          "muc": 2,
+          "khong_kiem": true,
+          "de": "Đoạn tả giờ ra chơi này có một câu là **ảnh mờ**, chẳng thấy ai. Câu nào?",
+          "dong": [
+            "Phía cuối sân, Minh nhắm một mắt, ngắm viên bi.",
+            "Các bạn chơi đùa vui vẻ, thật là náo nhiệt.",
+            "Viên bi lăn chậm rì, cả bọn bò rạp xuống nhìn theo.",
+            "Tiếng “ồ” kéo dài khi nó dừng ngay mép lỗ."
+          ],
+          "sai": 1,
+          "sua": "Hà với Nam nằm bẹp xuống đất, thổi phù phù cho viên bi lăn tiếp.",
+          "vi": ["Câu này có Minh, có con mắt đang nhắm.",null,"Câu này có viên bi, có cả bọn đang bò.","Câu này có tiếng, nghe được cả sự hồi hộp."],
+          "goi_y": ["Câu nào dán vào giờ ra chơi trường nào cũng vừa?"],
+          "giai": ["“Vui vẻ, náo nhiệt” là tên của không khí, chưa thấy ai.","Thay bằng một bạn có tên, đang làm một việc."],
+          "khac": [
+            {
+              "de": "Đoạn tả bếp ngày giỗ này có một câu là **ảnh mờ**, chẳng thấy ai. Câu nào?",
+              "dong": [
+                "Bác cả đứng thái thịt, dao gõ lốc cốc đều như gõ mõ.",
+                "Bà ngồi góc bếp, thổi lửa, mắt nheo lại vì khói.",
+                "Mọi người tất bật chuẩn bị, không khí thật ấm áp.",
+                "Em Bi lượn qua, nhón một miếng giò, mẹ giả vờ không thấy."
+              ],
+              "sai": 2,
+              "sua": "Cô Út bê mâm đi nghiêng người, kêu: “Nước sôi, nước sôi, tránh ra!”",
+              "vi": ["Câu này có bác cả, có tiếng dao.","Câu này có bà, có đôi mắt nheo.",null,"Câu này có em Bi, có cả mẹ đang giả vờ."],
+              "goi_y": ["Câu nào dán vào bếp nhà ai cũng vừa?"],
+              "giai": ["“Tất bật, ấm áp” là tên của không khí, chưa thấy ai.","Thay bằng một người đang làm một việc."]
+            }
+          ]
+        },
+        {
+          "id": "a5",
+          "dang": "ghep-cau",
+          "muc": 2,
+          "de": "Ghép một câu **ảnh gần** trong bài tả lớp học giờ kiểm tra. Thừa **một** mảnh.",
+          "manh": ["ở bàn cuối,","Nam cắn nắp bút,","mắt nhìn lên trần nhà"],
+          "thua": [{"c":"không khí vô cùng căng thẳng","vi":"Mảnh này là ảnh mờ, chỉ gọi tên không khí, chưa thấy Nam làm gì."}],
+          "goi_y": ["Ảnh gần thì có chỗ nào, có ai, đang làm gì."],
+          "giai": ["Có chỗ, có Nam, có cái nắp bút bị cắn: ai cũng thấy là đang bí."],
+          "khac": [
+            {
+              "de": "Ghép một câu **ảnh gần** trong bài tả bến xe ngày Tết. Thừa **một** mảnh.",
+              "manh": ["cạnh cửa xe,","một bà cụ ôm chặt cái làn,","trong làn thò ra cái đầu gà"],
+              "thua": [{"c":"khung cảnh hết sức nhộn nhịp","vi":"Mảnh này là ảnh mờ, chỉ gọi tên không khí, chưa thấy ai làm gì."}],
+              "goi_y": ["Ảnh gần thì có chỗ nào, có ai, đang làm gì."],
+              "giai": ["Có chỗ, có bà cụ, có cả cái đầu gà: nhìn là thấy Tết."]
+            }
+          ]
+        },
+        {
+          "id": "a6",
+          "dang": "chon",
+          "muc": 3,
+          "de": "Hà tả chợ hoa: đoạn 1 ở cổng chợ, đoạn 2 ở hàng đào cuối chợ, đoạn 3 lại ở cổng chợ, đoạn 4 ở giữa chợ.\nNgười đọc kêu: **chóng mặt quá**. Hà nên làm gì?",
+          "dung": "Xếp lại: cổng chợ, giữa chợ, rồi tới cuối chợ",
+          "nhieu": [
+            {"c":"Thêm từ tả màu sắc cho cả bốn đoạn thật rực rỡ","vi":"Màu đẹp đến mấy thì người đọc vẫn phải chạy đi chạy lại."},
+            {"c":"Bỏ hết các chỗ, chỉ viết cảm xúc của mình về hoa","vi":"Bỏ hết chỗ thì không còn là tả cảnh nữa."},
+            {"c":"Thêm biển “Phía cổng chợ” vào đầu cả đoạn 1 và đoạn 3","vi":"Có biển thì biết đang ở đâu, nhưng vẫn phải quay lại cổng chợ lần nữa."}
+          ],
+          "goi_y": ["Vẽ đường đi của Hà ra: cổng, cuối, cổng, giữa. Có thấy rối không?"],
+          "giai": ["Đi một đường từ cổng vào trong thì người đọc theo được.","Hai đoạn ở cổng chợ thì gộp làm một."],
+          "khac": [
+            {
+              "de": "Nam tả buổi cắm trại theo lúc: đoạn 1 sáng dựng lều, đoạn 2 tối đốt lửa, đoạn 3 trưa nấu cơm, đoạn 4 sáng căng dây lều.\nNgười đọc kêu: **chóng mặt quá**. Nam nên làm gì?",
+              "dung": "Xếp lại: sáng dựng lều, trưa nấu cơm, tối đốt lửa",
+              "nhieu": [
+                {"c":"Thêm từ tả âm thanh cho cả bốn đoạn thật rộn ràng","vi":"Tiếng vui đến mấy thì người đọc vẫn phải nhảy từ tối về trưa."},
+                {"c":"Bỏ hết các lúc, chỉ viết cảm xúc của mình về buổi trại","vi":"Bỏ hết lúc thì không còn thấy cảnh đi tới đâu nữa."},
+                {"c":"Thêm biển “Buổi sáng” vào đầu cả đoạn 1 và đoạn 4","vi":"Có biển thì biết là lúc nào, nhưng vẫn phải quay lại buổi sáng lần nữa."}
+              ],
+              "goi_y": ["Vẽ đường đi của Nam ra: sáng, tối, trưa, sáng. Có thấy rối không?"],
+              "giai": ["Đi một đường từ sáng tới tối thì người đọc theo được.","Hai đoạn buổi sáng thì gộp làm một."]
+            }
+          ]
+        },
+        {
+          "id": "a7",
+          "dang": "chon",
+          "muc": 3,
+          "de": "Bài tả cảnh **đưa em bé đi tiêm** ở trạm y tế.\nCâu nào nói được **lòng em** mà vẫn là một tấm ảnh?",
+          "dung": "Em chìa ngón tay ra, thằng bé nắm chặt tới nỗi đỏ cả lên.",
+          "nhieu": [
+            {"c":"Em cảm thấy rất thương em bé và mong em mau khoẻ.","vi":"Câu này nói thẳng ra lòng mình, nhưng chẳng có gì để nhìn."},
+            {"c":"Cô y tá mặc áo trắng, đeo khẩu trang, tay cầm khay thuốc.","vi":"Câu này là một tấm ảnh rõ, nhưng của cô y tá, chưa thấy lòng em."}
+          ],
+          "goi_y": ["Câu nào vừa có em ở trong, vừa nhìn thấy được?"],
+          "giai": ["Chìa ngón tay cho bé nắm: nhìn là biết em thương.","Lòng mình giấu trong một việc thì người đọc tin hơn."],
+          "khac": [
+            {
+              "de": "Bài tả cảnh **tiễn anh trai đi bộ đội** ở sân đình.\nCâu nào nói được **lòng em** mà vẫn là một tấm ảnh?",
+              "dung": "Em cứ vuốt mãi cái quai ba lô của anh, vuốt tới lúc xe nổ máy.",
+              "nhieu": [
+                {"c":"Em cảm thấy rất tự hào về anh và cũng rất buồn.","vi":"Câu này nói thẳng ra lòng mình, nhưng chẳng có gì để nhìn."},
+                {"c":"Các anh xếp hai hàng, áo xanh, ba lô xanh, đứng thẳng tắp.","vi":"Câu này là một tấm ảnh rõ, nhưng của các anh, chưa thấy lòng em."}
+              ],
+              "goi_y": ["Câu nào vừa có em ở trong, vừa nhìn thấy được?"],
+              "giai": ["Vuốt mãi cái quai ba lô: nhìn là biết em chưa muốn anh đi.","Lòng mình giấu trong một việc thì người đọc tin hơn."]
+            }
+          ]
+        },
+        {
+          "id": "a8",
+          "dang": "chon",
+          "muc": 3,
+          "de": "Kết bài nào hợp nhất với bài tả **phiên chợ sớm đầu làng**?",
+          "dung": "“Chợ tan, dưới đất chỉ còn mấy cọng rau. Em đi chậm lại, vẫn nghe như có tiếng ai mời.”",
+          "nhieu": [
+            {"c":"“Chợ bán rất nhiều loại thực phẩm. Mỗi chúng ta cần chú ý ăn uống cho hợp vệ sinh.”","vi":"Bài đang tả cảnh, kết bài lại rẽ sang khuyên ăn uống."},
+            {
+              "c": "“Đó là một cảnh sinh hoạt rất đẹp và ý nghĩa. Em rất yêu quê hương của em và sẽ nhớ mãi về nơi này.”",
+              "vi": "Câu này dán vào cảnh nào cũng vừa, chưa có gì của phiên chợ hôm ấy."
+            }
+          ],
+          "goi_y": ["Kết bài phải còn thấy đúng phiên chợ ấy, và thấy lòng em."],
+          "giai": ["Chợ tan mà em đi chậm lại: em đang tiếc.","Chẳng cần nói tiếc mà vẫn hiểu."],
+          "khac": [
+            {
+              "de": "Kết bài nào hợp nhất với bài tả **cả xóm xem chung trận bóng ngoài sân đình**?",
+              "dung": "“Chiếu đã cuộn hết. Em xách cái ghế cuối cùng về, gọi mẹ mở cửa mà giọng khản đặc.”",
+              "nhieu": [
+                {"c":"“Bóng đá là môn thể thao vua. Chúng ta cần chăm tập thể dục để có sức khoẻ tốt.”","vi":"Bài đang tả cảnh, kết bài lại rẽ sang lời kêu gọi."},
+                {
+                  "c": "“Đó là một cảnh sinh hoạt rất đẹp và ấm áp. Em rất yêu cái xóm nhỏ của em.”",
+                  "vi": "Câu này dán vào cảnh nào cũng vừa, chưa có gì của trận bóng hôm ấy."
+                }
+              ],
+              "goi_y": ["Kết bài phải còn thấy đúng cảnh ấy, và thấy lòng em."],
+              "giai": ["Cái ghế cuối cùng: em là người về sau cùng, vì chưa muốn về.","Cảnh tan rồi mà tiếng hò vẫn còn trong cái giọng khản."]
+            }
+          ]
+        }
+      ],
+      "viet": {
+        "hoi": ["Em tả cảnh ở đâu? Chọn cảnh em đã đứng nhìn thật."],
+        "phan": [
+          {
+            "ten": "Mở bài",
+            "nhap": "Cảnh gì, ở đâu, lúc nào?",
+            "khung": [{"ten":"Gọi","viec":"Một tiếng, một mùi hay một việc kéo người đọc tới cảnh ấy."},{"ten":"Đề","viec":"Cảnh gì, ở đâu, lúc nào."}],
+            "goi_y": ["Cảnh ấy có tiếng gì nghe thấy đầu tiên? Bắt đầu bằng tiếng ấy."]
+          },
+          {
+            "ten": "Nhìn xa",
+            "nhap": "Lùi ra: đông hay vắng, có tiếng gì, mùi gì?",
+            "khung": [{"ten":"Mắt","viec":"Nhìn chung cả cảnh thấy gì.","dau":"Nhìn từ xa, …"},{"ten":"Tai, mũi","viec":"Tiếng gì, mùi gì trùm lên cả cảnh."}],
+            "goi_y": ["Hai câu là đủ. Đừng tả từng người vội."]
+          },
+          {
+            "ten": "Góc gần 1",
+            "nhap": "Góc thứ nhất: ai, đang làm gì?",
+            "khung": [
+              {"ten":"Ai","viec":"Ở chỗ nào, có ai, đang làm gì."},
+              {"ten":"Rõ nét","viec":"Tiến lại sát hơn: tay, mặt, đồ vật người ấy cầm."},
+              {"ten":"Lời nói","viec":"Một câu nói, hay một tiếng nghe được ở đó."}
+            ],
+            "goi_y": ["Viết tên người thật ra: bác Tư, chị Hoa, Nam."]
+          },
+          {
+            "ten": "Góc gần 2",
+            "nhap": "Góc thứ hai: ai, đang làm gì?",
+            "khung": [
+              {"ten":"Biển","viec":"Sang chỗ khác, hay sang lúc khác. Có ai, đang làm gì?","dau":"Còn ở …, …"},
+              {"ten":"Rõ nét","viec":"Tiến lại sát hơn: tay, mặt, đồ vật người ấy cầm."},
+              {"ten":"Em","viec":"Em ở đâu trong cảnh ấy, em làm gì."}
+            ],
+            "goi_y": ["Góc này nên khác góc trước: góc kia ồn thì góc này lặng."]
+          },
+          {
+            "ten": "Kết bài",
+            "nhap": "Lúc cảnh tan, em thấy sao?",
+            "khung": [{"ten":"Tan","viec":"Cảnh ấy hết ra sao."},{"ten":"Lòng","viec":"Một việc hay một hình ảnh cho thấy lòng em."}],
+            "goi_y": ["Thử dán câu cuối sang cảnh khác. Vẫn vừa thì viết lại."]
+          }
+        ],
+        "soat": [
+          "Có đủ năm đoạn, đoạn nào cũng lùi vào một chút.",
+          "Có câu nhìn xa, rồi mới tới từng góc gần.",
+          "Góc nào cũng có người đang làm việc, có tên gọi.",
+          "Gọi được ít nhất hai người thợ: mắt, tai, mũi, tay.",
+          "Tìm chữ “vui vẻ, nhộn nhịp, ấm áp”: đổi được câu nào thì đổi.",
+          "Đọc to một lượt, chỗ nào hụt hơi thì thêm dấu chấm."
+        ],
+        "uu_tien": [2,1,3,0,4],
+        "muc": [
+          {
+            "ten": "Đủ ba phần",
+            "diem": 0.5,
+            "dat": "có mở bài, thân bài, kết bài; thân bài tách thành vài đoạn.",
+            "chua": "viết liền một khối, hoặc thiếu hẳn mở bài hay kết bài.",
+            "khen": "Bài của con có đủ mở, thân, kết, nhìn là thấy gọn.",
+            "sua": "Con tách bài ra từng đoạn, sang góc khác thì xuống dòng nhé.",
+            "sua_ngan": "tách bài ra từng đoạn, sang góc khác thì xuống dòng"
+          },
+          {
+            "ten": "Có xa, có gần",
+            "diem": 1,
+            "dat": "nhìn chung cả cảnh trước, rồi đi tới từng góc, không nhảy lung tung.",
+            "chua": "chỉ liệt kê, hoặc đang ở góc này nhảy sang góc kia rồi lại quay về.",
+            "khen": "Bố mẹ như đi theo con từ xa vào tới tận nơi.",
+            "sua": "Con thêm một câu nhìn chung cả cảnh ở đầu, rồi hãy tả từng góc.",
+            "sua_ngan": "thêm một câu nhìn chung cả cảnh, rồi hãy tả từng góc"
+          },
+          {
+            "ten": "Người đang làm việc",
+            "diem": 1.5,
+            "dat": "góc nào cũng có một người cụ thể đang làm gì, có tiếng, có mùi hoặc lời nói.",
+            "chua": "chỉ tả đồ vật, hoặc nói chung “mọi người vui vẻ”.",
+            "khen": "Con tả tay chân, tiếng nói rất rõ, đọc là thấy người.",
+            "sua": "Con chọn một người trong cảnh rồi tả kĩ người ấy đang làm gì nhé.",
+            "sua_ngan": "chọn một người trong cảnh, tả kĩ người ấy đang làm gì"
+          },
+          {
+            "ten": "Lòng con",
+            "diem": 0.5,
+            "dat": "cuối bài thấy được con yêu, tiếc hay vui vì cảnh ấy.",
+            "chua": "hết cảnh là hết bài, hoặc chỉ có “em rất yêu”.",
+            "khen": "Câu cuối của con làm bố mẹ muốn quay lại cảnh ấy.",
+            "sua": "Con thêm một câu cuối: lúc cảnh tan, con làm gì, con nghĩ gì?",
+            "sua_ngan": "thêm một câu cuối: lúc cảnh tan, em làm gì"
+          },
+          {
+            "ten": "Câu, chữ",
+            "diem": 0.5,
+            "dat": "câu có dấu chấm, sai dưới năm lỗi chính tả, chữ đọc được.",
+            "chua": "viết dài không chấm, hoặc sai nhiều lỗi chính tả.",
+            "khen": "Câu gọn, chữ rõ, bố mẹ đọc rất dễ.",
+            "sua": "Con đọc to lại, chỗ nào ngắt hơi thì đặt dấu chấm.",
+            "sua_ngan": "đọc to lại, chỗ nào ngắt hơi thì đặt dấu chấm"
+          }
+        ],
+        "de": [
+          {
+            "hoi": "Viết bài văn tả một cảnh sinh hoạt ở trường hoặc ở nơi em ở.",
+            "phe": [
+              {
+                "ten": "Ở trường",
+                "mau": [
+                  [
+                    "Xoảng một tiếng, xô nước đổ, thế là buổi tổng vệ sinh lớp em bắt đầu.",
+                    "Hôm ấy là chiều thứ Sáu, tuần cuối trước khi nghỉ Tết, cả lớp ở lại tới năm giờ."
+                  ],
+                  [
+                    "Nhìn từ xa, lớp học như vừa có trận bão, bàn ghế dồn hết ra hành lang, cái nọ gác chân lên cái kia.",
+                    "Tiếng chổi quẹt sàn sột soạt, mùi nước lau nhà chanh sả bay ra tận cầu thang. Ai đi ngang qua cũng phải nhón chân."
+                  ],
+                  [
+                    "Bên cửa sổ, Hà đứng trên ghế, kiễng chân lau ô kính trên cùng.",
+                    "Bạn hà hơi vào kính, lau một vòng tròn, rồi lại hà hơi, má phồng lên như ngậm kẹo. Lau tới đâu, trời xanh hiện ra tới đó.",
+                    "Nam giữ ghế bên dưới, chốc chốc lại kêu: “Xong chưa, tê hết tay rồi!” Hà chỉ đáp: “Còn một góc nữa thôi!” Mà cái góc ấy lau mãi chẳng xong."
+                  ],
+                  [
+                    "Còn ở ngoài hành lang, cô giáo xắn tay áo, ngồi cạo bã kẹo cao su dưới gầm bàn.",
+                    "Cô cạo một miếng, gõ thước kẻ cái cạch, lại dịch sang bàn bên. Mạng nhện dính cả vào tóc mà cô không biết.",
+                    "Em nhìn miếng kẹo dưới đúng bàn mình, mặt nóng ran, vội ngồi xuống cạo cùng. Cô quay sang, cười: “Thủ phạm đây rồi.”"
+                  ],
+                  [
+                    "Năm giờ, bàn ghế về chỗ cũ, nắng cuối ngày chiếu qua ô kính sáng choang.",
+                    "Cả lớp xách dép trên tay đi ra, chẳng ai nỡ đi dép lên sàn. Em ra sau cùng, khép cửa thật khẽ, như sợ làm nó bẩn lại."
+                  ]
+                ]
+              },
+              {
+                "ten": "Ở ngõ, ở xóm",
+                "mau": [
+                  ["Phụt, cả ngõ tối om, rồi có tiếng ai reo lên: “Mất điện rồi, ra ngoài thôi!”","Mùa hè năm ngoái, ngõ nhà em hay có những buổi tối như thế."],
+                  [
+                    "Nhìn từ xa, cái ngõ như một dòng sông tối, lấp loáng ánh đèn pin, chỗ nào cũng có người bưng ghế ra.",
+                    "Tiếng quạt nan phành phạch, tiếng ghế nhựa kéo lê lạch cạch, lẫn trong mùi hoa nhài nhà bác Tư."
+                  ],
+                  [
+                    "Ngay đầu ngõ, bà Năm trải chiếu, bày ra một rổ ngô luộc còn bốc khói.",
+                    "Bà vừa phe phẩy quạt vừa lần tay đếm xem có bao nhiêu đứa trẻ. Đếm tới đứa thứ bảy thì có đứa chạy mất, bà lại phải đếm từ đầu.",
+                    "Bà gọi: “Đứa nào chưa có thì giơ tay lên!” Rồi bà tự cười khà khà, vì tối thế này, giơ tay bà cũng có thấy đâu."
+                  ],
+                  [
+                    "Còn ở bậc thềm nhà em, bố với chú Ba đánh cờ bằng một cái đèn pin.",
+                    "Ai tới lượt đi thì người kia soi. Bóng hai cái đầu in lên tường, to như hai quả núi đang cãi nhau.",
+                    "Em ngồi sát vào lưng bố, gặm ngô, nghe quân cờ gõ cộc cộc, chẳng biết ai thắng ai thua. Bố đi nhầm một nước, kêu “ối” một tiếng làm em rơi cả ngô."
+                  ],
+                  [
+                    "Điện bật sáng, cả ngõ ồ lên một tiếng, rồi ghế nhà ai nhà nấy bưng về.",
+                    "Em đứng lại thêm một lúc giữa cái ngõ sáng trưng, tự dưng mong mấy cái bóng đèn kia tắt đi lần nữa."
+                  ]
+                ]
+              }
+            ]
+          },
+          {
+            "hoi": "Viết bài văn tả cảnh cả nhà em cùng làm một việc.",
+            "phe": [
+              {
+                "ten": "Ngày Tết, ngày giỗ",
+                "mau": [
+                  [
+                    "Chưa thấy bánh đâu, cả nhà em đã ngửi thấy mùi lá dong.",
+                    "Năm nào cũng vậy, tối hai mươi tám Tết, nhà em gói bánh chưng, từ ông nội tới em Bi, chẳng ai chịu đứng ngoài."
+                  ],
+                  [
+                    "Nhìn từ cửa vào, cả nhà ngồi thành một vòng trên hai cái chiếu, giữa vòng là núi lá xanh, cạnh núi lá là thúng gạo trắng.",
+                    "Tiếng lạt tước soàn soạt, mùi đỗ hấp thơm bùi bay khắp nhà."
+                  ],
+                  [
+                    "Đầu chiếu, ông nội xếp lá vào khuôn, gấp bốn góc vuông chằn chặn.",
+                    "Tay ông gầy, nổi gân xanh, mà buộc lạt thì chắc, kéo một cái là lạt kêu ken két. Xong cái nào, ông cũng đặt lên lòng bàn tay, xoay một vòng ngắm nghía.",
+                    "Ông đẩy cái bánh sang cho bố, bảo: “Vuông thế này mới gọi là bánh.” Bố nhìn cái mình vừa gói, lặng lẽ giấu ra sau lưng."
+                  ],
+                  [
+                    "Còn ở góc chiếu bên kia, em Bi tự gói một cái bánh bé bằng bàn tay.",
+                    "Nó đổ gạo ra ngoài nhiều hơn vào trong, mặt dính hai hạt đỗ mà không biết. Buộc mãi không được, nó ngồi hẳn lên cái bánh cho khỏi bung.",
+                    "Em nhặt gạo rơi cho nó, rồi lén bọc giúp thêm một lớp lá."
+                  ],
+                  [
+                    "Khuya, chiếu đã dọn, chỉ còn nồi bánh sôi lục bục ngoài sân, lửa hắt đỏ cả bức tường.",
+                    "Em định thức canh nồi cùng bố, mà tỉnh dậy đã thấy mình nằm trong chăn, bên gối có cái bánh bé tí còn ấm."
+                  ]
+                ]
+              },
+              {
+                "ten": "Ngày thường",
+                "mau": [
+                  [
+                    "Sáu rưỡi tối, nghe tiếng bát lách cách là em biết phải cất sách.",
+                    "Đó là lúc cả nhà em cùng nấu cơm, trong gian bếp chỉ rộng bằng hai cái chiếu. Bếp bé thế mà chẳng ai chịu ra ngoài ngồi đợi."
+                  ],
+                  [
+                    "Nhìn từ cửa vào, bốn người chen nhau, ai cũng phải đi nghiêng, như đi trên xe buýt giờ tan tầm.",
+                    "Mỡ kêu xèo xèo, mùi hành phi bay ra tới tận cầu thang."
+                  ],
+                  [
+                    "Bên bếp, mẹ một tay đảo rau, một tay với lọ muối trên giá.",
+                    "Mẹ chẳng nhìn mà lấy vẫn trúng, rắc một nhúm, nếm một tí, gật đầu. Mồ hôi lấm tấm trên trán, mẹ quệt vào vai áo rồi lại đảo.",
+                    "Mẹ bảo mà không quay lại: “Bố lấy hộ mẹ cái đĩa, cái to ấy.” Bố đưa nhầm cái bé, mẹ cầm lên, thở dài một cái rõ to."
+                  ],
+                  [
+                    "Còn ở chậu rửa, bố quay về với rổ trứng luộc, tay to quá nên bóc quả nào cũng sứt.",
+                    "Quả sứt nhất, bố bỏ tọt vào mồm, nháy mắt với em Bi. Thế là em Bi cũng xin bóc, cố làm cho sứt để được ăn trước.",
+                    "Em xếp đũa, đếm đủ bốn đôi, so cho bằng đầu rồi mới đặt xuống mâm."
+                  ],
+                  [
+                    "Bảy giờ, bếp tắt, cả nhà ngồi xuống, tự nhiên im đi một lúc vì đói.",
+                    "Em nhìn đĩa trứng quả nào cũng sứt, thấy ngon hơn mọi đĩa trứng ở ngoài hàng. Em Bi thì đã kịp giấu một quả dưới bát cơm."
+                  ]
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "b",
+      "ten": "Viết về một người em thương",
+      "giang": [
+        {
+          "xoa": true,
+          "noi": "Đề bảo viết về bà. Nam chép trong sách văn mẫu: bà em tóc bạc phơ, lưng còng, móm mém nhai trầu. Rồi Nam đọc cho bà nghe.",
+          "bang": "“Bà em tóc **bạc phơ**, lưng **còng**, **móm mém** nhai trầu.”",
+          "dang": "chao"
+        },
+        {
+          "xoa": true,
+          "noi": "Bà nghe xong, ngơ ngác hỏi: bà nào đấy cháu? Bà còn đang nhuộm tóc nâu, sáng nào cũng đi nhảy dân vũ cơ mà.",
+          "bang": "Bà: “**Bà nào** đấy cháu?”",
+          "dang": "nghi"
+        },
+        {
+          "xoa": true,
+          "noi": "Bài của Nam hỏng ở đâu nhỉ?",
+          "bang": "Bà trong bài không phải bà của Nam",
+          "doan": true,
+          "chon": ["Vì đi chép, không phải bà thật","Vì viết ngắn quá, chưa đủ chi tiết"],
+          "dap": [
+            "Trúng rồi. Bà trong sách mẫu thì hiền thật đấy, nhưng là bà của ai cơ.",
+            "Viết dài thêm thì vẫn là bà của người khác thôi em ạ. Phải là chi tiết của bà mình cơ."
+          ]
+        },
+        {
+          "xoa": true,
+          "noi": "Cô có một phép thử. Em đọc câu ấy cho bạn bàn bên nghe. Bạn bảo: bà tớ cũng thế! Vậy đấy là câu sáo, chưa phải người em thương.",
+          "bang": "“Bà em rất hiền, rất yêu thương em.”\nBạn: “**Bà tớ cũng thế!**” → **câu sáo**"
+        },
+        {
+          "xoa": true,
+          "noi": "Vậy viết gì bây giờ? Thứ nhất là một nét riêng. Một thói quen, một câu cửa miệng, một món đồ, mà cả đời em chỉ thấy ở người ấy.",
+          "bang": "**Nét riêng:** thói quen, câu cửa miệng,\nmón đồ chỉ người ấy có"
+        },
+        {
+          "xoa": true,
+          "noi": "Thứ hai là một kỉ niệm. Một lần thôi, kể ngắn, có chỗ quay chậm như em đã học. Rồi thứ ba, nói thẳng lòng mình, một hai câu là đủ.",
+          "bang": "**Nét riêng** → **Kỉ niệm** → **Lòng em**\n(nói thẳng lòng mình: một, hai câu)"
+        },
+        {
+          "xoa": true,
+          "noi": "Đi thi, đề này có tên là văn biểu cảm về con người. Thấy chữ biểu cảm thì em cứ nhớ: viết ra lòng mình với người ấy.",
+          "bang": "**Văn biểu cảm về con người:**\nviết ra lòng mình với người ấy"
+        },
+        {
+          "xoa": true,
+          "noi": "Cô viết về ông ngoại nhé. Câu này của cô, em thử nghĩ xem: ông nhà bạn bên cạnh có thế không?",
+          "hinh": {"loai":"vo","dong":["Ông ngoại em rất hiền và rất thương con cháu."],"nhan":["Nét riêng"]},
+          "cho": 5,
+          "dang": "nghi"
+        },
+        {
+          "xoa": true,
+          "noi": "Bạn nào cũng bảo ông tớ cũng thế, vậy là sáo rồi. Cô gạch đi, nhắm mắt lại nhớ xem ông có cái gì chẳng giống ai.",
+          "hinh": {
+            "loai": "vo",
+            "dong": [
+              "~~Ông ngoại em rất hiền và rất thương con cháu.~~ Túi áo ông ngoại lúc nào cũng có một cái tua vít.",
+              "Nhà ai có cái gì lung lay, ông gõ hai cái, vặn ba vòng, rồi bảo: “Còn dùng tốt chán!”"
+            ],
+            "nhan": ["Nét riêng","Nét riêng"]
+          }
+        },
+        {
+          "xoa": true,
+          "noi": "Rồi tới kỉ niệm. Hồi bé cô làm gãy chân con búp bê, khóc mãi. Em đọc xem ông làm gì, rồi tìm câu cô nói thẳng lòng mình.",
+          "hinh": {
+            "loai": "vo",
+            "dong": ["Có lần, búp bê của em gãy chân, ông ngồi vặn cả buổi tối dưới đèn.","Con búp bê đi cà nhắc, giống hệt ông.","Em thương ông từ cái dáng cà nhắc ấy."],
+            "nhan": ["Kỉ niệm","Kỉ niệm","Lòng em"],
+            "sang": [2]
+          },
+          "cho": 7
+        },
+        {
+          "xoa": true,
+          "noi": "Đến lượt em. Viết về mẹ, câu nào đọc lên mà chẳng bạn nào bảo mẹ tớ cũng thế?",
+          "bang": "Câu nào là **nét riêng** của mẹ?",
+          "chon": ["Mẹ nấu ăn thì hát, hát tới đoạn cao là nêm nhầm muối","Mẹ em rất đảm đang và luôn hết lòng vì gia đình","Mẹ là người mà em yêu quý nhất trên đời này"],
+          "dung": 0,
+          "khen": "Hát tới đoạn cao là nêm nhầm muối, thương ghê! Đọc một câu mà thấy cả người mẹ ấy.",
+          "khen_lai": "Em tìm ra rồi. Vừa hát vừa nêm nhầm muối thì chỉ có mẹ của bạn ấy thôi.",
+          "sua": [
+            null,
+            "Hỏi bạn bàn bên xem, mẹ bạn ấy có đảm đang không? Mình tìm câu chỉ mẹ em mới có.",
+            "Câu này nói lòng em, còn mẹ có gì riêng thì chưa thấy. Em tìm một thói quen của mẹ xem."
+          ]
+        },
+        {
+          "xoa": true,
+          "noi": "Dặn em, đừng tả từ đầu tới chân như làm thẻ căn cước. Cũng đừng viết chữ yêu, chữ thương ở mọi câu. Chọn chỗ đắt nhất mà nói.",
+          "bang": "~~Bà cao một mét năm, mặt tròn, mũi tẹt…~~\n~~Em yêu bà, em thương bà, em quý bà…~~"
+        },
+        {
+          "xoa": true,
+          "noi": "Người em thương, chẳng ai viết hay bằng em, vì chỉ em mới biết những chuyện ấy. Em nghĩ tới ai đầu tiên thì viết về người ấy nhé.",
+          "bang": "**Mở bài → Nét riêng → Kỉ niệm → Lòng em → Kết bài**",
+          "dang": "leo"
+        }
+      ],
+      "ghi_nho": [
+        "Văn **biểu cảm về con người**: **Nét riêng** → **Kỉ niệm** → **Lòng em**.",
+        "Phép thử: bạn em kêu “**nhà tớ cũng thế**” thì đấy là câu sáo.",
+        "Nói thẳng lòng mình **một, hai câu** thôi, còn lại để việc làm nói hộ."
+      ],
+      "cau": [
+        {
+          "id": "b1",
+          "dang": "ghep",
+          "muc": 1,
+          "de": "Viết về chị gái. Nối mỗi tên với câu của nó.",
+          "cap": [
+            ["**Nét riêng**","Chị vừa đánh răng vừa hát, bọt bay cả lên gương."],
+            ["**Kỉ niệm**","Hôm em sốt, chị ngồi quạt cho em, ngủ gật mà tay vẫn quạt."],
+            ["**Lòng em**","Em hay cãi chị, nhưng vắng chị một hôm là em nhớ."],
+            ["**Câu sáo**","Chị em xinh đẹp, học giỏi, chăm ngoan."]
+          ],
+          "goi_y": ["“Hôm em sốt” là một lần. Câu nào bạn bàn bên cũng nói được thì là câu sáo."],
+          "giai": ["Thói quen hát lúc đánh răng là nét riêng, “hôm em sốt” là kỉ niệm.","“Xinh đẹp, học giỏi” thì chị nhà ai cũng thế."],
+          "khac": [
+            {
+              "de": "Viết về bác bảo vệ trường. Nối mỗi tên với câu của nó.",
+              "cap": [
+                ["**Nét riêng**","Bác có chùm chìa khoá kêu leng keng, nghe là biết bác tới."],
+                ["**Kỉ niệm**","Chiều mưa ấy, bác đứng che ô cho em đợi mẹ tới sáu giờ."],
+                ["**Lòng em**","Đi qua cổng trường cũ, em vẫn dỏng tai nghe tiếng chìa khoá."],
+                ["**Câu sáo**","Bác rất tốt bụng, luôn hoàn thành tốt công việc."]
+              ],
+              "goi_y": ["“Chiều mưa ấy” là một lần. Câu nào bạn bàn bên cũng nói được thì là câu sáo."],
+              "giai": ["Chùm chìa khoá là nét riêng, “chiều mưa ấy” là kỉ niệm.","“Tốt bụng, hoàn thành tốt” thì bác nào cũng thế."]
+            }
+          ]
+        },
+        {
+          "id": "b2",
+          "dang": "chon",
+          "muc": 1,
+          "de": "Đọc từng câu cho cả lớp nghe. Câu nào **không ai** kêu lên được: “Bố tớ cũng thế!”?",
+          "dung": "Bố gấp bản đồ cũ làm bao sách cho em, bìa nào cũng có biển",
+          "nhieu": [
+            {"c":"Bố là chỗ dựa vững chắc của cả gia đình em trong mọi lúc khó khăn","vi":"Bố nhà ai chẳng là chỗ dựa."},
+            {"c":"Bố làm việc vất vả để nuôi hai chị em khôn lớn","vi":"Bố nhà nào cũng vất vả nuôi con."}
+          ],
+          "goi_y": ["Thử nghĩ bạn bàn bên đang nghe. Câu nào làm bạn ấy phải ngạc nhiên?"],
+          "giai": ["Bọc sách bằng bản đồ cũ thì chỉ ông bố này mới làm.","Hai câu kia thì bố bạn nào cũng thế."],
+          "khac": [
+            {
+              "de": "Đọc từng câu cho bạn trường khác nghe. Câu nào bạn ấy **không** kêu lên được: “Cô tớ cũng thế!”?",
+              "dung": "Cô Thu mất giọng thì viết lời giảng lên bảng, viết cả chữ “e hèm”",
+              "nhieu": [
+                {"c":"Cô Thu giảng bài rất dễ hiểu và luôn tận tình với học sinh","vi":"Thầy cô nào dạy tốt cũng được khen thế."},
+                {"c":"Cô Thu như người mẹ hiền thứ hai của tất cả học sinh chúng em khi ở trường","vi":"Câu này lớp nào cũng viết về cô giáo của mình."}
+              ],
+              "goi_y": ["Thử nghĩ bạn ấy đang nghe. Câu nào làm bạn ấy phải ngạc nhiên?"],
+              "giai": ["Viết cả chữ “e hèm” lên bảng thì chỉ cô Thu mới có.","Hai câu kia thì cô giáo lớp nào cũng thế."]
+            }
+          ]
+        },
+        {
+          "id": "b3",
+          "dang": "sap-xep",
+          "muc": 2,
+          "de": "Xếp thành bài viết về **bà nội**, mỗi dòng là một đoạn.",
+          "buoc": [
+            "Mở bài: túi áo bà nội lúc nào cũng có mùi kẹo gừng",
+            "Nét riêng: gặp đứa trẻ nào khóc, bà cũng móc ra đúng một cái",
+            "Kỉ niệm: hôm em trượt đội bóng, bà ngồi xuống cạnh, chìa ra cả nắm",
+            "Lòng em: em mới biết, bà không hỏi vì bà hiểu hết rồi",
+            "Kết bài: giờ trong cặp em cũng có kẹo gừng, để phần bà"
+          ],
+          "goi_y": ["Nét riêng là chuyện ngày nào cũng thế. Kỉ niệm là một hôm.","“Em mới biết” là lúc hiểu ra, nên đứng sau kỉ niệm."],
+          "giai": ["Mở bài giới thiệu, nét riêng, một lần đáng nhớ, rồi mới nói lòng mình.","“Để phần bà” là việc em làm, ở kết bài."],
+          "khac": [
+            {
+              "de": "Xếp thành bài viết về **bác xe ôm đầu ngõ**, mỗi dòng là một đoạn.",
+              "buoc": [
+                "Mở bài: sáng nào trước cổng nhà em cũng có hai tiếng còi, là bác Tư",
+                "Nét riêng: bác chạy xe ôm mà ngâm thơ suốt dọc đường",
+                "Kỉ niệm: hôm em chưa thuộc thơ, bác đọc cho em thuộc ngay trên yên xe",
+                "Lòng em: hoá ra bấy lâu, em học Văn trên lưng áo bác",
+                "Kết bài: giờ tự đạp xe đi học, em vẫn lẩm nhẩm mấy câu bác dạy"
+              ],
+              "goi_y": ["Nét riêng là chuyện ngày nào cũng thế. Kỉ niệm là một hôm.","“Hoá ra” là lúc em hiểu ra, nên đứng sau kỉ niệm."],
+              "giai": ["Mở bài giới thiệu, nét riêng, một lần đáng nhớ, rồi mới nói lòng mình.","“Giờ, em vẫn lẩm nhẩm” là việc em làm, ở kết bài."]
+            }
+          ]
+        },
+        {
+          "id": "b4",
+          "dang": "tim-loi",
+          "muc": 2,
+          "khong_kiem": true,
+          "de": "Đoạn viết về ông nội này có một **câu sáo**, nhà ai cũng nói được. Câu nào?",
+          "dong": [
+            "Ông nội nghe đài từ năm giờ sáng, vặn nhỏ hết cỡ vì sợ cháu thức.",
+            "Ông có cái ghế mây lõm đúng hình người ông.",
+            "Ông luôn yêu thương, quan tâm, chăm sóc mọi người.",
+            "Ai ngồi nhầm, ông chỉ cười: “Ghế ấy khó tính lắm.”"
+          ],
+          "sai": 2,
+          "sua": "Mùa đông, ông dậy trước, ngồi ủ ấm cái ghế rồi mới gọi cháu ra ăn sáng.",
+          "vi": ["Đài vặn nhỏ vì sợ cháu thức: nét riêng của ông.","Cái ghế mây lõm thì chỉ ông mới có.",null,"Câu cửa miệng này là của riêng ông."],
+          "goi_y": ["Đọc từng câu, hỏi: ông nhà bạn khác có thế không?"],
+          "giai": ["“Yêu thương, quan tâm, chăm sóc” thì ông nhà ai cũng thế.","Thay bằng một việc ông làm."],
+          "khac": [
+            {
+              "de": "Đoạn viết về em gái này có một **câu sáo**, nhà ai cũng nói được. Câu nào?",
+              "dong": [
+                "Em gái em rất dễ thương, ngoan ngoãn, ai cũng quý.",
+                "Con bé ngủ phải có đủ ba thứ: gối, gấu, và một chiếc tất của mẹ.",
+                "Thiếu cái tất là nó ngồi dậy, đi khắp nhà lục tìm.",
+                "Tìm được rồi, nó áp lên má, thở ra một cái, ngủ luôn."
+              ],
+              "sai": 0,
+              "sua": "Em gái em bốn tuổi, có thể cãi nhau với cả con mèo.",
+              "vi": [null,"Ngủ phải có cái tất của mẹ thì chỉ con bé này mới thế.","Đi lục tìm cái tất: một việc rất riêng.","Áp cái tất lên má: đọc là thấy ngay con bé."],
+              "goi_y": ["Đọc từng câu, hỏi: em gái nhà bạn khác có thế không?"],
+              "giai": ["“Dễ thương, ngoan ngoãn” thì em nhà ai cũng thế.","Thay bằng một việc con bé làm."]
+            }
+          ]
+        },
+        {
+          "id": "b5",
+          "dang": "ghep-cau",
+          "muc": 2,
+          "de": "Ghép câu **nét riêng** của bố. Thừa **một** mảnh.",
+          "manh": ["mới nghe tiếng bố huýt sáo","ở đầu ngõ,","cả nhà đã biết phải dọn cơm"],
+          "thua": [{"c":"bố rất thương con","vi":"Mảnh này nói về bố nào cũng đúng, chưa phải nét riêng."}],
+          "goi_y": ["Nét riêng là một thói quen, thấy là nhận ra ngay người ấy."],
+          "giai": ["Tiếng huýt sáo ở đầu ngõ là của riêng bố nhà này."],
+          "khac": [
+            {
+              "de": "Ghép câu **nét riêng** của cô giáo. Thừa **một** mảnh.",
+              "manh": ["cô bẻ phấn làm đôi,","giữ lại một nửa,","còn một nửa cho bạn lên bảng"],
+              "thua": [{"c":"cô rất yêu nghề","vi":"Mảnh này nói về cô giáo nào cũng đúng, chưa phải nét riêng."}],
+              "goi_y": ["Nét riêng là một thói quen, thấy là nhận ra ngay người ấy."],
+              "giai": ["Viên phấn bẻ đôi là của riêng cô giáo này."]
+            }
+          ]
+        },
+        {
+          "id": "b6",
+          "dang": "chon",
+          "muc": 3,
+          "de": "Kỉ niệm: em đánh vỡ cái cốc mẹ thích nhất. Mẹ nhặt mảnh vỡ, hỏi: “Tay con có sao không?”\nCâu **Lòng em** nào hay nhất?",
+          "dung": "Em mới biết, với mẹ, cái tay em quý hơn mọi cái cốc.",
+          "nhieu": [
+            {"c":"Em yêu mẹ, em quý mẹ, em biết ơn mẹ rất nhiều, mẹ ơi.","vi":"Có nói thẳng đấy, nhưng chưa dính gì tới chuyện hôm ấy. Bài nào cũng chép vào được."},
+            {"c":"Từ đó, em tự nhủ sẽ không bao giờ làm vỡ cốc nữa.","vi":"Câu này nói về cái cốc. Điều đáng nhớ ở đây là mẹ lo cho em cơ."}
+          ],
+          "goi_y": ["Câu nào nói ra điều em hiểu về mẹ, mà vẫn thấy chuyện hôm ấy?"],
+          "giai": ["Mẹ hỏi cái tay trước, chưa hỏi cái cốc: đó là lúc em hiểu mẹ.","Nói thẳng điều mình hiểu ra, mà gắn đúng vào chuyện vừa kể."],
+          "khac": [
+            {
+              "de": "Kỉ niệm: em chê bát cháo của ông mặn. Tối, em thấy ông ngồi nếm từng thìa cháo, ghi gì đó ra giấy.\nCâu **Lòng em** nào hay nhất?",
+              "dung": "Em mới biết, ông thương em tới từng hạt muối.",
+              "nhieu": [
+                {"c":"Em thương ông, em kính trọng ông, em nhớ ơn ông.","vi":"Có nói thẳng đấy, nhưng chưa dính gì tới chuyện hôm ấy. Bài nào cũng chép vào được."},
+                {"c":"Từ đó, em biết nấu cháo thì phải cho muối vừa phải.","vi":"Câu này nói về cách nấu cháo. Điều đáng nhớ ở đây là ông để ý tới em cơ."}
+              ],
+              "goi_y": ["Câu nào nói ra điều em hiểu về ông, mà vẫn thấy chuyện hôm ấy?"],
+              "giai": ["Ông nếm lại để lần sau nấu vừa miệng cháu: đó là lúc em hiểu ông.","Nói thẳng điều mình hiểu ra, mà gắn đúng vào chuyện vừa kể."]
+            }
+          ]
+        },
+        {
+          "id": "b7",
+          "dang": "chon",
+          "muc": 3,
+          "de": "Bài viết về **cô bán xôi** đầu ngõ, có nét riêng: cô nhớ hết ai thích ăn hành, ai không. Gói của em, cô buộc dây đỏ, không hành.\nKết bài nào hợp nhất?",
+          "dung": "“Hôm nay em đi học muộn, hàng đã vãn, mà trên mẹt vẫn còn đúng một gói xôi buộc dây đỏ.”",
+          "nhieu": [
+            {"c":"“Xôi là món ăn sáng quen thuộc của người Việt Nam. Ai cũng nên ăn sáng đầy đủ.”","vi":"Kết bài rẽ sang món xôi mất rồi, cô bán xôi đâu còn ở đó."},
+            {"c":"“Cô bán xôi là người em vô cùng yêu quý. Em chúc cô luôn mạnh khoẻ, hạnh phúc.”","vi":"Câu này viết cho ai cũng được, chưa có gì của riêng cô."}
+          ],
+          "goi_y": ["Kết bài nào còn thấy nét riêng ấy, mà cho biết cô nhớ tới em?"],
+          "giai": ["Gói xôi dây đỏ để phần lại: cô vẫn nhớ tới em.","Nét riêng ở thân bài quay lại ở câu cuối, đọc là thấy ấm."],
+          "khac": [
+            {
+              "de": "Bài viết về **anh trai**, có nét riêng: đi đâu anh cũng đi trước em đúng ba bước.\nKết bài nào hợp nhất?",
+              "dung": "“Anh đi học xa rồi. Ra đường, em vẫn quen để trống phía trước ba bước chân.”",
+              "nhieu": [
+                {"c":"“Tình anh em là tình cảm thiêng liêng. Anh em phải biết đùm bọc lẫn nhau.”","vi":"Kết bài rẽ sang lời khuyên chung, anh trai đâu còn ở đó."},
+                {"c":"“Anh trai là người em vô cùng kính trọng. Em mong anh luôn học giỏi, thành công.”","vi":"Câu này viết cho ai cũng được, chưa có gì của riêng anh."}
+              ],
+              "goi_y": ["Kết bài nào còn thấy nét riêng ấy, mà cho biết em nhớ anh?"],
+              "giai": ["Ba bước chân để trống: anh đi vắng mà chỗ của anh vẫn còn.","Nét riêng ở thân bài quay lại ở câu cuối, đọc là thấy nhớ."]
+            }
+          ]
+        },
+        {
+          "id": "b8",
+          "dang": "chon",
+          "muc": 3,
+          "de": "Hà viết về bà: đoạn 1 tả tóc, mắt, mũi, tay, dáng đi. Đoạn 2 kể bà nấu cơm, giặt giũ, đi chợ, tưới rau. Đoạn 3: “Em rất yêu bà.”\nBài **thiếu** gì nhất?",
+          "dung": "Một lần cụ thể của riêng hai bà cháu",
+          "nhieu": [
+            {"c":"Vài câu tả thêm quần áo và giọng nói của bà","vi":"Đã tả từ đầu tới chân rồi, thêm áo quần thì càng giống tờ khai."},
+            {"c":"Vài việc nữa bà hay làm trong nhà mỗi ngày","vi":"Danh sách việc đã dài rồi, thêm nữa thì vẫn là bà nào cũng làm."},
+            {"c":"Vài câu nữa nói em yêu quý bà tới nhường nào","vi":"Nói thêm chữ yêu thì người đọc vẫn chưa biết vì sao em yêu."}
+          ],
+          "goi_y": ["Bài có dáng, có việc, có cả lòng em. Còn thiếu câu chuyện nào?"],
+          "giai": ["Không có kỉ niệm thì bà trong bài là bà của mọi người.","Một lần thôi, kể rõ, là thành bà của Hà."],
+          "khac": [
+            {
+              "de": "Nam viết về bạn thân: đoạn 1 kể bạn học giỏi, hát hay, đá bóng giỏi. Đoạn 2 kể hai đứa thân nhau từ lớp một. Đoạn 3: “Em rất quý bạn.”\nBài **thiếu** gì nhất?",
+              "dung": "Một lần cụ thể của riêng hai đứa",
+              "nhieu": [
+                {"c":"Vài câu tả thêm chiều cao, cân nặng của bạn","vi":"Tả thêm chiều cao thì bài càng giống tờ khai."},
+                {"c":"Vài môn nữa mà bạn cũng học rất giỏi","vi":"Danh sách điểm tốt đã dài rồi, thêm nữa thì bạn nào giỏi cũng thế."},
+                {"c":"Vài câu nữa nói em quý bạn tới nhường nào","vi":"Nói thêm chữ quý thì người đọc vẫn chưa biết vì sao em quý."}
+              ],
+              "goi_y": ["Bài có điểm tốt, có cả lòng em. Còn thiếu câu chuyện nào?"],
+              "giai": ["Không có kỉ niệm thì đó là bạn thân của ai cũng được.","Một lần thôi, kể rõ, là thành bạn của Nam."]
+            }
+          ]
+        }
+      ],
+      "viet": {
+        "hoi": ["Em viết về ai?"],
+        "phan": [
+          {
+            "ten": "Mở bài",
+            "nhap": "Ai? Một thứ làm em nghĩ ngay tới người ấy?",
+            "khung": [{"ten":"Gọi","viec":"Một tiếng, một mùi, một món đồ làm em nhớ tới người ấy."},{"ten":"Đề","viec":"Người ấy là ai với em."}],
+            "goi_y": ["Nhắm mắt lại, nghĩ tới người ấy. Cái gì hiện ra trước nhất?"]
+          },
+          {
+            "ten": "Nét riêng",
+            "nhap": "Thói quen, câu nói, món đồ chỉ người ấy có?",
+            "khung": [
+              {"ten":"Nét ấy","viec":"Thói quen hay món đồ chỉ người ấy có."},
+              {"ten":"Rõ nét","viec":"Người ấy làm việc đó ra sao: tay, mặt, giọng."},
+              {"ten":"Lời nói","viec":"Câu người ấy hay nói. Đặt trong ngoặc kép."}
+            ],
+            "goi_y": ["Đọc nét ấy cho một bạn nghe. Bạn bảo “nhà tớ cũng thế” thì em tìm nét khác.","Hỏi cả nhà: “Nhắc tới … thì mọi người nhớ cái gì trước?”"]
+          },
+          {
+            "ten": "Kỉ niệm",
+            "nhap": "Một lần nào của riêng hai người?",
+            "khung": [
+              {"ten":"Lần ấy","viec":"Hồi nào, ở đâu, có chuyện gì.","dau":"Có lần, …"},
+              {"ten":"Em lúc ấy","viec":"Lúc ấy em đang làm gì, nghĩ gì."},
+              {"ten":"Người ấy làm","viec":"Người ấy làm gì, nói gì. Kể thật chậm."},
+              {"ten":"Xong","viec":"Chuyện xong ra sao."}
+            ],
+            "goi_y": ["Kỉ niệm nhỏ cũng được: một cái ô, một bát cháo, một lần bị mắng."]
+          },
+          {
+            "ten": "Lòng em",
+            "nhap": "Nhờ lần ấy em hiểu ra điều gì về người ấy?",
+            "khung": [{"ten":"Hiểu ra","viec":"Nhờ lần ấy, em hiểu điều gì về người ấy.","dau":"Em mới biết, …"},{"ten":"Nói thẳng","viec":"Một câu nói thẳng lòng mình."}],
+            "goi_y": ["Một câu nói thẳng là đủ. Gắn nó với một chi tiết trong kỉ niệm."]
+          },
+          {
+            "ten": "Kết bài",
+            "nhap": "Giờ em làm gì cho người ấy?",
+            "khung": [{"ten":"Chốt","viec":"Cho nét riêng ở trên quay lại một lần nữa."},{"ten":"Làm","viec":"Một việc nhỏ em làm cho người ấy."}],
+            "goi_y": ["Đừng chúc “luôn mạnh khoẻ, hạnh phúc”. Viết một việc em sẽ làm."]
+          }
+        ],
+        "soat": [
+          "Có đủ năm đoạn, đoạn nào cũng lùi vào một chút.",
+          "Đoạn Nét riêng không ai kêu lên được: “Nhà tớ cũng thế!”",
+          "Có một lần cụ thể, kể rõ việc, có lời nói.",
+          "Nói thẳng lòng mình chỉ một, hai câu.",
+          "Không tả từ đầu tới chân.",
+          "Đọc to một lượt, chỗ nào hụt hơi thì thêm dấu chấm."
+        ],
+        "uu_tien": [1,2,3,0,4],
+        "muc": [
+          {
+            "ten": "Đủ ba phần",
+            "diem": 0.5,
+            "dat": "có mở bài, thân bài, kết bài; thân bài tách thành vài đoạn.",
+            "chua": "viết liền một khối, hoặc thiếu hẳn mở bài hay kết bài.",
+            "khen": "Bài của con có đủ mở, thân, kết, nhìn là thấy gọn.",
+            "sua": "Con tách bài ra từng đoạn, sang ý khác thì xuống dòng nhé.",
+            "sua_ngan": "tách bài ra từng đoạn, sang ý khác thì xuống dòng"
+          },
+          {
+            "ten": "Nét riêng",
+            "diem": 1,
+            "dat": "có một thói quen, câu nói hay món đồ mà đọc là nhận ra đúng người ấy.",
+            "chua": "toàn lời chung như “hiền lành, đảm đang, yêu thương con cháu”.",
+            "khen": "Đọc nét ấy, bố mẹ nhận ra ngay con viết về ai.",
+            "sua": "Con tìm một thói quen hay câu nói mà chỉ người ấy mới có nhé.",
+            "sua_ngan": "tìm một thói quen hay câu nói chỉ người ấy mới có"
+          },
+          {
+            "ten": "Kỉ niệm",
+            "diem": 1,
+            "dat": "kể một lần cụ thể, có việc, có lời nói.",
+            "chua": "chỉ kể những việc ngày nào cũng làm, không có lần nào đáng nhớ.",
+            "khen": "Chuyện con kể nhỏ mà bố mẹ đọc xong thấy ấm.",
+            "sua": "Con kể một lần cụ thể của riêng hai người, có lời nói nhé.",
+            "sua_ngan": "kể một lần cụ thể của riêng hai người, có lời nói"
+          },
+          {
+            "ten": "Lòng con",
+            "diem": 1,
+            "dat": "nói được con hiểu ra điều gì về người ấy, lời thật, không hô to.",
+            "chua": "chỉ lặp lại “em rất yêu, em rất quý”.",
+            "khen": "Con nói lòng mình rất thật, không cần chữ to.",
+            "sua": "Con viết thêm: nhờ chuyện ấy, con hiểu ra điều gì về người ấy?",
+            "sua_ngan": "viết thêm: nhờ chuyện ấy, em hiểu ra điều gì về người ấy"
+          },
+          {
+            "ten": "Câu, chữ",
+            "diem": 0.5,
+            "dat": "câu có dấu chấm, sai dưới năm lỗi chính tả, chữ đọc được.",
+            "chua": "viết dài không chấm, hoặc sai nhiều lỗi chính tả.",
+            "khen": "Câu gọn, chữ rõ, bố mẹ đọc rất dễ.",
+            "sua": "Con đọc to lại, chỗ nào ngắt hơi thì đặt dấu chấm.",
+            "sua_ngan": "đọc to lại, chỗ nào ngắt hơi thì đặt dấu chấm"
+          }
+        ],
+        "de": [
+          {
+            "hoi": "Viết bài văn biểu cảm về một người thân trong nhà, nói ra tình cảm của em với người ấy.",
+            "phe": [
+              {
+                "ten": "Ông hoặc bà",
+                "mau": [
+                  [
+                    "Bảy giờ tối, điện thoại nhà em reo, không cần nhìn em cũng biết là ai.",
+                    "Đó là bà ngoại em, ở quê, cách nhà em hai tiếng đi xe. Cả năm em về thăm bà được đôi lần, nhưng tiếng bà thì tối nào em cũng nghe."
+                  ],
+                  [
+                    "Bà gọi ngày nào cũng đúng giờ ấy, và chỉ hỏi đúng một câu.",
+                    "Bà áp sát mồm vào máy, nói rất to, cứ như phải gọi với qua cánh đồng. Ở đầu này, em phải để máy cách tai một gang.",
+                    "Bà hỏi: “Ăn chưa?”, nghe em đáp “Rồi ạ” là bà tắt máy cái cụp."
+                  ],
+                  [
+                    "Có lần, em bị điểm hai môn Toán, bỏ cơm, nằm úp mặt vào tường.",
+                    "Em chẳng kể với ai, chỉ mong mọi người để em yên.",
+                    "Bảy giờ, bà gọi. Bà hỏi “Ăn chưa?”, em im thin thít. Bà cũng im, em nghe rõ cả tiếng dế ở đầu dây bên kia. Rồi bà nói rất nhỏ: “Bà để dành quả na, chín rồi, mai cậu mang ra.”",
+                    "Hôm sau có quả na thật, bọc trong bốn lớp giấy báo, không giập một mắt nào."
+                  ],
+                  ["Em mới biết, hai chữ “ăn chưa” của bà có nghĩa là bà nhớ em, bà lo cho em.","Em thương bà, thương cả cái giọng nói to vì sợ cháu không nghe thấy."],
+                  [
+                    "Giờ, bảy giờ kém năm, em đã ngồi cạnh điện thoại.",
+                    "Em gọi trước, và hỏi thật to: “Bà ăn chưa ạ?” Đầu dây bên kia, bà cười một tiếng, rồi lại tắt máy cái cụp."
+                  ]
+                ]
+              },
+              {
+                "ten": "Bố, mẹ, anh chị em",
+                "mau": [
+                  ["Nhà em có một người không bao giờ vào nhà ngay, mà đứng ở cửa một lúc.","Đó là mẹ em, người về muộn nhất và dậy sớm nhất nhà."],
+                  [
+                    "Đi làm về, mẹ đứng ở bậc cửa đếm dép.",
+                    "Ngón tay mẹ chỉ từng đôi, môi lẩm nhẩm, đủ bốn đôi mới cởi giày. Hôm nào dép vứt lung tung, mẹ lại phải đếm từ đầu.",
+                    "Thiếu đôi nào là mẹ gọi ngay: “Đứa nào chưa về đấy?” Có hôm thiếu đôi của bố, mẹ cũng gọi y như thế."
+                  ],
+                  [
+                    "Có lần, em mải đá bóng, trời tối mịt mới nhớ ra.",
+                    "Em rón rén về, trong đầu nghĩ sẵn ba lời xin lỗi.",
+                    "Mẹ đang ngồi ở bậc cửa, cạnh ba đôi dép, tay cầm đèn pin. Thấy em, mẹ đứng dậy, nhìn em từ đầu tới chân, rồi chỉ bảo: “Vào ăn cơm.”",
+                    "Em cúi xuống cất dép, mới thấy chân mẹ vẫn đi nguyên đôi giày từ chỗ làm về. Mâm cơm trong nhà đã nguội, chưa ai động đũa."
+                  ],
+                  [
+                    "Em mới biết, mẹ chưa cởi giày vì mẹ định đi tìm em.",
+                    "Em thương mẹ nhất ở chỗ ấy: mẹ lo mà chẳng nói ra. Ba lời xin lỗi nghĩ sẵn, em quên sạch, chỉ ôm mẹ một cái."
+                  ],
+                  [
+                    "Tối nào mẹ cũng đếm đủ bốn đôi dép rồi mới yên lòng.",
+                    "Từ hôm ấy, em về sớm, xếp dép ngay ngắn một hàng cho mẹ dễ đếm. Bốn đôi, mũi dép quay ra ngoài, đứng từ ngõ đã thấy đủ."
+                  ]
+                ]
+              }
+            ]
+          },
+          {
+            "hoi": "Viết bài văn biểu cảm về một người ngoài gia đình, nói ra tình cảm của em với người ấy.",
+            "phe": [
+              {
+                "ten": "Thầy giáo, cô giáo",
+                "mau": [
+                  [
+                    "Trong vở em có mười bảy con ốc sên, con nào cũng màu tím.",
+                    "Người vẽ chúng là cô Mai, cô giáo dạy Văn lớp sáu của em. Cả năm học ấy, em viết cũng vì muốn có thêm một con."
+                  ],
+                  [
+                    "Cô chấm bài bằng bút tím, chỗ nào hay cô vẽ một con ốc sên bên lề.",
+                    "Con nào cũng có hai cái râu cong, vẽ một nét không nhấc bút. Trả bài, cả lớp em đếm ốc trước, xem điểm sau.",
+                    "Có bạn hỏi vì sao lại là ốc sên, cô bảo: “Vì nó đi chậm mà không đi lùi.”"
+                  ],
+                  [
+                    "Có lần, bài của em chi chít chỗ sai, đọc điểm xong em gập vở lại.",
+                    "Em nghĩ mình chẳng bao giờ viết được đâu, từ mai cứ chép văn mẫu cho xong.",
+                    "Tan học, cô gọi em lại, mở đúng trang ấy, chỉ xuống dòng cuối: “Em có thấy nó không?” Em cúi sát xuống mới thấy một con ốc bé bằng hạt đỗ, nằm nép cạnh dấu chấm.",
+                    "Cả bài dở, chỉ có một câu tạm được, và cô đã tìm ra câu ấy."
+                  ],
+                  ["Em mới biết, chấm bài không phải chỉ để tìm chỗ sai.","Em biết ơn cô vì con ốc bé tí hôm ấy, hơn mọi điểm mười em có về sau."],
+                  [
+                    "Lên lớp tám, không còn ai vẽ ốc sên vào vở em nữa.",
+                    "Viết được câu nào ưng ý, em tự vẽ một con, cũng bằng bút tím. Nó hơi méo, nhưng vẫn đi về phía trước."
+                  ]
+                ]
+              },
+              {
+                "ten": "Bạn bè, hàng xóm",
+                "mau": [
+                  [
+                    "Ngăn bàn bên cạnh em lúc nào cũng thoang thoảng mùi dầu gió.",
+                    "Đó là chỗ của Hà, bạn cùng bàn với em suốt hai năm nay. Lúc đầu em chê mùi ấy, giờ thì hôm nào vắng là thấy thiếu."
+                  ],
+                  [
+                    "Cặp của Hà nặng nhất lớp, vì bạn mang theo gần đủ một hiệu thuốc.",
+                    "Ai kêu đau, Hà lục cục mở từng ngăn, khi thì miếng băng, khi thì lọ dầu, tìm được mới thôi.",
+                    "Bạn ấy có một câu nói mãi không chán: “Để tớ xem nào.” Cả lớp gọi bạn là bác sĩ Hà, bạn cũng gật."
+                  ],
+                  [
+                    "Có lần, em trượt chân ở cầu thang, đầu gối rách một miếng, máu thấm ra cả ống quần.",
+                    "Em cắn răng, định bụng không kêu một tiếng.",
+                    "Hà chạy tới, bảo “Để tớ xem nào”, xé băng, thổi phù phù vào vết thương. Dán chưa xong thì nước mắt bạn đã rơi lộp độp xuống chân em.",
+                    "Thành ra người đau là em, mà em phải ngồi dỗ bạn ấy tới lúc trống vào lớp."
+                  ],
+                  [
+                    "Em mới biết, bạn mang thuốc đi khắp nơi vì bạn sợ người khác đau.",
+                    "Có một người bạn như thế ngồi cạnh, em thấy mình may. Em chưa nói với Hà câu ấy bao giờ, nên viết ra đây."
+                  ],
+                  [
+                    "Giờ trong cặp em cũng có một lọ dầu gió, mùi giống hệt của Hà.",
+                    "Em để dành, lỡ có hôm người cần dán băng lại là bạn ấy. Lúc đó, em sẽ nói: “Để tớ xem nào.”"
+                  ]
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    }
+  ]
+}

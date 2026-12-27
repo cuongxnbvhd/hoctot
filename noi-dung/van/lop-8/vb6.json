@@ -1,0 +1,1148 @@
+{
+  "id": "vb6",
+  "ten": "Viết về một truyện",
+  "lop": 8,
+  "sgk": "Ngữ văn 7, tập một, Bài 3; Ngữ văn 8, tập hai, Bài 6",
+  "mo_ta": "Phân tích một nhân vật, rồi cả một truyện, mà không sa vào kể lại.",
+  "y": [
+    {
+      "id": "a",
+      "ten": "Phân tích một nhân vật",
+      "bai": {
+        "ten": "Gió lạnh đầu mùa (trích)",
+        "tg": "Thạch Lam",
+        "doan": [
+          "Chị Lan bỗng giơ tay vẫy một con bé, từ nãy vẫn đứng dựa vào cột quán, gọi:\n– Sao không lại đây, Hiên? Lại đây chơi với tôi.",
+          "Hiên là đứa con gái bên hàng xóm, bạn chơi với Lan và Duyên. Sơn thấy chị gọi nó không lại, bước đến gần, trông thấy con bé co ro đứng bên cột quán, chỉ mặc có manh áo rách tả tơi, hở cả lưng và tay. […]",
+          "Sơn bấy giờ mới chợt nhớ ra là mẹ cái Hiên rất nghèo, chỉ có nghề đi mò cua bắt ốc thì còn lấy đâu ra tiền mà sắm áo cho con nữa. Sơn thấy động lòng thương cũng như ban sáng Sơn đã nhớ thương đến em Duyên ngày trước vẫn chơi cùng với Hiên, đùa nghịch ở vườn nhà. Một ý nghĩ tốt bỗng thoáng qua trong trí, Sơn lại gần chị thì thầm:\n– Hay là chúng ta đem cho nó cái áo bông cũ, chị ạ.\n– Ừ, phải đấy. Để chị về lấy.",
+          "Với lòng ngây thơ của tuổi trẻ, chị Lan hăm hở chạy về nhà lấy áo. Sơn đứng lặng yên đợi, trong lòng tự nhiên thấy ấm áp vui vui.",
+          "(Lược một đoạn: nghe tin có người sắp mách mẹ, hai chị em sợ quá, đi tìm Hiên để đòi lại áo mà không gặp.)\nHai chị em lo lắng dắt nhau lẻn về nhà. Đến cửa, Sơn nghe thấy có tiếng mẹ nói ở trong với tiếng người đàn bà khác nữa, nghe quen quen. Lan dắt tay Sơn khép nép bước vào; hai chị em ngạc nhiên đứng sững ra khi thấy mẹ con Hiên đang ngồi ở cái ghế con trên đất trước mặt mẹ, tay cầm cái áo bông cũ. Thấy hai con về, mẹ Sơn ngửng lên nhìn rồi nghiêm nghị bảo:\n– Kìa, hai cô cậu đã về kia. Thế áo bông của tôi đâu mà tự tiện đem cho đấy?\n(Lược vài câu: thì ra bác Hiên biết áo là của nhà Sơn nên đem sang trả.)",
+          "Mẹ Sơn hỏi:\n– Con Hiên nó không có áo à?\n– Bẩm nhà cháu độ này khổ lắm, chẳng để dành ra được đồng nào may áo cho con cả. Thành thử vẫn cái áo từ năm ngoái nó mặc mãi.\nMẹ Sơn với cái âu đồng lấy tiền đưa cho bác Hiên:\n– Đây, tôi cho mượn năm hào về mà may áo cho con.",
+          "Khi bác Hiên bước ra khỏi cửa, mẹ Sơn vẫy hai con lại gần, rồi âu yếm ôm vào lòng mà bảo:\n– Hai con tôi quý quá, dám tự do lấy áo đem cho người ta không sợ mẹ mắng ư?"
+        ],
+        "chu": [
+          ["Duyên","em gái của Sơn, đã mất từ năm lên bốn tuổi"],
+          ["âu đồng","cái đồ đựng nhỏ bằng đồng"],
+          ["năm hào","nửa đồng bạc ngày xưa"],
+          ["âu yếm","dịu dàng, đầy yêu thương"]
+        ]
+      },
+      "giang": [
+        {
+          "xoa": true,
+          "noi": "Nam xin mẹ cho Bách về nhà chơi. Mẹ hỏi: bạn ấy là người thế nào? Nam bảo: bạn ấy tốt lắm! Mẹ hỏi tiếp: tốt thế nào?",
+          "bang": "Nam: “Bạn ấy **tốt lắm**!”\nMẹ: “Tốt **thế nào**?”",
+          "dang": "chao"
+        },
+        {
+          "xoa": true,
+          "noi": "Nam kể: hôm mưa, bạn ấy đưa con cái áo mưa, còn bạn ấy đội cặp chạy về. Mẹ gật đầu ngay. Một việc nhỏ thôi mà mẹ hiểu cả một người.",
+          "bang": "“Bạn ấy đưa con cái áo mưa,\ncòn bạn ấy **đội cặp chạy về**.”"
+        },
+        {
+          "xoa": true,
+          "noi": "Phân tích nhân vật cũng y như thế. Em giới thiệu một người trong truyện, nói người ấy thế nào, rồi chỉ vào truyện mà làm chứng.",
+          "bang": "Phân tích nhân vật =\n**nói người ấy thế nào + chỉ vào truyện**"
+        },
+        {
+          "xoa": true,
+          "noi": "Mình làm thử với Bách, cậu đội trưởng ở truyện Đôi giày của Bách. Bách giả vờ bị chuột rút, để Nam có giày mà vào sân.",
+          "bang": "**Đôi giày của Bách**\n“Tớ bị chuột rút rồi. Nam, cậu vào thay tớ nhé.”"
+        },
+        {
+          "xoa": true,
+          "noi": "Có bạn viết thế này. Em đọc xem, bạn ấy đang phân tích, hay đang làm việc khác?",
+          "hinh": {"loai":"vo","dong":["Hết hiệp một, Bách tập tễnh đi ra rồi cởi giày cho Nam.","Nam vào sân ghi ba bàn.","Sau đó Bách chạy đi lấy nước cho cả đội."]},
+          "cho": 6,
+          "dang": "nghi"
+        },
+        {
+          "xoa": true,
+          "noi": "Bạn ấy đang làm gì vậy?",
+          "bang": "Phân tích, hay…?",
+          "doan": true,
+          "chon": ["Đang kể lại truyện","Đang phân tích Bách"],
+          "dap": [
+            "Đúng rồi. Kể lại thì người đọc biết chuyện, chứ chưa biết Bách là người thế nào.",
+            "Ừ, câu nào cũng có Bách, nhưng em tìm xem có câu nào nói Bách là người thế nào không?"
+          ]
+        },
+        {
+          "xoa": true,
+          "noi": "Kể lại là lỗi mất điểm nhiều nhất của bài này. Muốn thành phân tích, mỗi đoạn có đủ ba câu: Ý, Ví, Thấy. Toàn tên cũ cả thôi.",
+          "bang": "**Ý:** nhân vật có nét gì\n**Ví:** chữ nào trong truyện làm chứng\n**Thấy:** chữ ấy cho thấy điều gì"
+        },
+        {
+          "xoa": true,
+          "noi": "Cô viết nhé. Câu Ví thì chép chữ của truyện, đặt trong ngoặc kép. Câu Thấy mới là của mình, và là câu hay bị quên nhất.",
+          "hinh": {
+            "loai": "vo",
+            "dong": [
+              "Bách là người giúp bạn mà không để bạn ngại.",
+              "Cậu nói mình “bị chuột rút”, mà lúc đi lấy nước thì “bước phăm phăm”.",
+              "Thì ra Bách giả vờ đau, để Nam nhận đôi giày mà không thấy mình đi xin."
+            ],
+            "nhan": ["Ý","Ví","Thấy"]
+          }
+        },
+        {
+          "xoa": true,
+          "noi": "Còn tìm nét ở đâu? Ở bốn chỗ em biết rồi: dáng, lời, việc, nghĩ. Thân bài chọn hai nét thôi, nét nào cũng phải chỉ được vào truyện.",
+          "bang": "**dáng, lời, việc, nghĩ**\nChọn **hai nét** rõ nhất."
+        },
+        {
+          "xoa": true,
+          "noi": "Đến lượt em. Bách đi ngang qua, nhìn đôi giày của Nam rồi quay mặt đi. Câu nào là câu Thấy?",
+          "bang": "“Cậu ta nhìn đôi giày của Nam rồi **quay mặt đi** chỗ khác.”",
+          "chon": ["Bách đi ngang qua chỗ Nam ngồi, nhìn xuống đôi giày","Tưởng là kiêu, hoá ra Bách sợ Nam xấu hổ","“Cậu ta nhìn đôi giày của Nam rồi quay mặt đi”"],
+          "dung": 1,
+          "khen": "Tinh quá! Cùng một cái quay mặt, em nhìn ra được điều nằm ở phía sau.",
+          "khen_lai": "Câu này mới là câu Thấy: nó trả lời cái quay mặt ấy nói lên điều gì.",
+          "sua": [
+            "Đây là kể lại việc trong truyện. Em tìm câu nói việc ấy cho mình hiểu điều gì xem.",
+            null,
+            "Đây là câu Ví, chép đúng chữ của truyện. Còn câu Thấy là lời của em cơ."
+          ]
+        },
+        {
+          "xoa": true,
+          "noi": "Đoạn cuối thân bài nói về cách viết, đề thi gọi là đặc sắc nghệ thuật. Nhà văn không khen Bách câu nào, chỉ để người kể tự hiểu ra. Thế mới khéo.",
+          "hinh": {
+            "loai": "vo",
+            "dong": [
+              "Tác giả không khen Bách một lời nào.",
+              "Bạn kể chuyện chê cậu “kiêu” lúc đầu, rồi cuối truyện tự rút lại.",
+              "Nhờ thế, người đọc cũng được một phen giật mình."
+            ],
+            "nhan": ["Cách viết","Ví","Thấy"]
+          }
+        },
+        {
+          "xoa": true,
+          "noi": "Dặn em: đừng khen chung chung như tốt bụng, dũng cảm rồi bỏ đó. Mẹ sẽ lại hỏi: tốt thế nào? Lúc nào bí, cứ nghĩ tới câu hỏi của mẹ.",
+          "bang": "~~Bách rất tốt bụng.~~ Tốt **thế nào**?"
+        },
+        {
+          "xoa": true,
+          "noi": "Nói nét, dẫn chữ, rồi nói điều mình thấy. Giờ em đọc một truyện rất đẹp của Thạch Lam, về một cái áo bông cũ.",
+          "bang": "**Mở bài → Nét 1 → Nét 2 → Cách viết → Kết bài**",
+          "dang": "leo"
+        }
+      ],
+      "ghi_nho": [
+        "Mỗi nét của nhân vật viết đủ ba câu: **Ý, Ví, Thấy**.",
+        "**Ví** là chữ của truyện, đặt trong ngoặc kép. **Thấy** là lời của em.",
+        "Kể lại truyện chưa phải phân tích. Hỏi mình: việc ấy **cho thấy** điều gì?"
+      ],
+      "cau": [
+        {
+          "id": "a1",
+          "dang": "ghep",
+          "muc": 1,
+          "de": "Đoạn văn về nhân vật **Sơn**. Nối mỗi tên với câu của nó.",
+          "cap": [
+            ["**Ý**","Sơn là cậu bé rất dễ động lòng."],
+            ["**Ví**","Thấy Hiên co ro, Sơn “thấy động lòng thương”, nhớ cả tới em Duyên."],
+            ["**Thấy**","Người từng mất em nên nhìn bạn rét cũng xót như xót em mình."],
+            ["Kể lại truyện","Sau đó chị Lan chạy về nhà lấy áo."]
+          ],
+          "goi_y": ["Câu nào có chữ trong ngoặc kép? Câu nào nói điều ẩn sau chữ ấy?"],
+          "giai": ["Ý nêu nét, Ví dẫn chữ của truyện, Thấy nói điều mình hiểu.","Câu cuối chỉ kể tiếp chuyện, không nói Sơn là người thế nào."],
+          "doc": [3],
+          "khac": [
+            {
+              "de": "Đoạn văn về nhân vật **mẹ Sơn**. Nối mỗi tên với câu của nó.",
+              "cap": [
+                ["**Ý**","Mẹ Sơn giúp người mà rất khéo."],
+                ["**Ví**","Bà nói “tôi cho mượn năm hào”, chứ không nói cho hẳn."],
+                ["**Thấy**","Chữ “mượn” giữ cho bác Hiên khỏi tủi vì phải nhận của cho."],
+                ["Kể lại truyện","Sau đó bác Hiên bước ra khỏi cửa."]
+              ],
+              "goi_y": ["Câu nào có chữ trong ngoặc kép? Câu nào nói điều ẩn sau chữ ấy?"],
+              "giai": ["Ý nêu nét, Ví dẫn chữ của truyện, Thấy nói điều mình hiểu.","Câu cuối chỉ kể tiếp chuyện, không nói mẹ Sơn là người thế nào."],
+              "doc": [6]
+            }
+          ]
+        },
+        {
+          "id": "a9",
+          "dang": "ghep",
+          "muc": 1,
+          "de": "Tìm nét của nhân vật ở **bốn chỗ**. Nối mỗi chỗ với chữ của truyện.",
+          "cap": [
+            ["**dáng**","Hiên “co ro đứng bên cột quán”"],
+            ["**lời**","“Hay là chúng ta đem cho nó cái áo bông cũ, chị ạ.”"],
+            ["**việc**","Chị Lan “hăm hở chạy về nhà lấy áo”"],
+            ["**nghĩ**","Sơn “chợt nhớ ra là mẹ cái Hiên rất nghèo”"]
+          ],
+          "goi_y": ["Câu có gạch đầu dòng trong truyện là lời nói.","Điều chỉ có trong đầu Sơn thì là nghĩ."],
+          "giai": ["Bốn chỗ ấy, chỗ nào cũng có thể làm chứng cho một nét của nhân vật.","Bí thì cứ lần lượt hỏi: dáng, lời, việc, nghĩ."],
+          "doc": [2,3,4],
+          "khac": [
+            {
+              "cap": [
+                ["**dáng**","Hai chị em “ngạc nhiên đứng sững ra”"],
+                ["**lời**","“Đây, tôi cho mượn năm hào về mà may áo cho con.”"],
+                ["**việc**","Mẹ Sơn “vẫy hai con lại gần”"],
+                ["**nghĩ**","Sơn “nhớ thương đến em Duyên ngày trước”"]
+              ],
+              "goi_y": ["Câu có gạch đầu dòng trong truyện là lời nói.","Điều chỉ có trong lòng Sơn thì là nghĩ."],
+              "giai": ["Bốn chỗ ấy, chỗ nào cũng có thể làm chứng cho một nét của nhân vật.","Bí thì cứ lần lượt hỏi: dáng, lời, việc, nghĩ."],
+              "doc": [3,5,6,7]
+            }
+          ]
+        },
+        {
+          "id": "a2",
+          "dang": "chon",
+          "muc": 2,
+          "de": "Câu nào là **phân tích**, không phải kể lại?",
+          "dung": "Sơn “thì thầm” với chị, vì sợ Hiên nghe thấy sẽ tủi",
+          "nhieu": [
+            {"c":"Sơn lại gần chị Lan, thì thầm bàn chuyện đem áo cho Hiên","vi":"Câu này kể việc Sơn làm, chưa nói việc ấy cho thấy điều gì."},
+            {"c":"Chị Lan đồng ý ngay với Sơn, rồi hăm hở chạy về nhà lấy áo","vi":"Câu này kể tiếp chuyện, chưa nói ai là người thế nào."}
+          ],
+          "goi_y": ["Câu nào trả lời được: việc ấy cho thấy điều gì?"],
+          "giai": ["“Vì sợ Hiên tủi” là điều truyện không nói ra, mình phải nghĩ mới thấy.","Đó là phân tích."],
+          "doc": [3],
+          "khac": [
+            {
+              "dung": "Hai chị em “lẻn về nhà”: làm việc tốt mà vẫn sợ mẹ mắng",
+              "nhieu": [
+                {"c":"Hai chị em lo lắng dắt nhau về, tới cửa thì nghe tiếng mẹ nói","vi":"Câu này kể việc hai chị em làm, chưa nói việc ấy cho thấy điều gì."},
+                {"c":"Về tới nhà, hai chị em ngạc nhiên thấy mẹ con Hiên đang ngồi đó","vi":"Câu này kể tiếp chuyện, chưa nói ai là người thế nào."}
+              ],
+              "goi_y": ["Câu nào trả lời được: việc ấy cho thấy điều gì?"],
+              "giai": ["“Lẻn” là đi rón rén, đúng dáng hai đứa trẻ đang sợ.","Nhìn ra nỗi sợ sau một chữ là phân tích."],
+              "doc": [5]
+            }
+          ]
+        },
+        {
+          "id": "a3",
+          "dang": "chon",
+          "muc": 2,
+          "de": "Ý: **“Sơn vui khi làm được việc tốt.”**\nChữ nào trong truyện làm chứng **trúng nhất**?",
+          "dung": "“trong lòng tự nhiên thấy ấm áp vui vui”",
+          "nhieu": [
+            {"c":"“Một ý nghĩ tốt bỗng thoáng qua trong trí”","vi":"Chữ này cho thấy lúc Sơn nảy ra ý định, chưa phải lúc vui."},
+            {"c":"“Hay là chúng ta đem cho nó cái áo bông cũ”","vi":"Chữ này làm chứng cho việc Sơn muốn giúp, chưa nói Sơn thấy vui."}
+          ],
+          "goi_y": ["Tìm đúng chữ nói về niềm vui."],
+          "giai": ["Trời đang rét mà lòng lại ấm: niềm vui của người vừa giúp bạn.","Ví phải trúng ngay vào Ý."],
+          "doc": [4],
+          "khac": [
+            {
+              "de": "Ý: **“Nhà Hiên rất nghèo.”**\nChữ nào trong truyện làm chứng **trúng nhất**?",
+              "dung": "“chỉ có nghề đi mò cua bắt ốc”",
+              "nhieu": [
+                {"c":"“bạn chơi với Lan và Duyên”","vi":"Chữ này cho biết Hiên là bạn của ai, không nói nhà nghèo."},
+                {"c":"“đứng dựa vào cột quán”","vi":"Chữ này cho thấy Hiên ngại, đứng xa, chưa nói nhà nghèo."}
+              ],
+              "goi_y": ["Tìm đúng chữ nói về cảnh nhà Hiên."],
+              "giai": ["Mò cua bắt ốc thì được bữa nào hay bữa ấy, lấy đâu tiền may áo.","Ví phải trúng ngay vào Ý."],
+              "doc": [2,3]
+            }
+          ]
+        },
+        {
+          "id": "a4",
+          "dang": "tim-loi",
+          "muc": 2,
+          "khong_kiem": true,
+          "de": "Hà phân tích nhân vật Sơn. Câu nào **chỉ kể lại**, chưa phân tích?",
+          "dong": [
+            "Sơn là cậu bé biết để ý tới người khác.",
+            "Chị gọi mà Hiên không lại, Sơn “bước đến gần” xem sao.",
+            "Rồi chị Lan chạy về nhà, còn Sơn đứng đợi ở chợ.",
+            "Bạn không lại thì mình tới: phải quan tâm lắm mới làm thế."
+          ],
+          "sai": 2,
+          "sua": "Nhờ bước lại gần, Sơn mới thấy bạn đang rét tới mức nào.",
+          "vi": ["Câu này là Ý, nêu một nét của Sơn.","Câu này là Ví, có chữ của truyện trong ngoặc kép.",null,"Câu này là Thấy, nói điều ẩn sau bước chân ấy."],
+          "goi_y": ["Bỏ câu nào đi thì mình vẫn hiểu Sơn y như cũ?"],
+          "giai": ["Câu ba chỉ kể tiếp chuyện, không nói thêm gì về Sơn.","Bài phân tích có một câu như thế là thừa một câu."],
+          "doc": [2,4],
+          "khac": [
+            {
+              "de": "Nam phân tích nhân vật mẹ Sơn. Câu nào **chỉ kể lại**, chưa phân tích?",
+              "dong": [
+                "Lúc ấy bác Hiên đang ngồi, tay cầm cái áo bông.",
+                "Mẹ Sơn là người thương con mà không chiều con.",
+                "Bà hỏi “không sợ mẹ mắng ư?”, tay thì “âu yếm ôm vào lòng”.",
+                "Lời thì trách mà tay thì ôm, trách như thế là đang khen."
+              ],
+              "sai": 0,
+              "sua": "Mẹ Sơn vừa nghiêm vừa hiền, hai nét ấy đi liền nhau.",
+              "vi": [null,"Câu này là Ý, nêu một nét của mẹ Sơn.","Câu này là Ví, có chữ của truyện trong ngoặc kép.","Câu này là Thấy, nói điều ẩn sau cái ôm."],
+              "goi_y": ["Bỏ câu nào đi thì mình vẫn hiểu mẹ Sơn y như cũ?"],
+              "giai": ["Câu một chỉ kể cảnh trong nhà, không nói gì về mẹ Sơn.","Bài phân tích có một câu như thế là thừa một câu."],
+              "doc": [5,7]
+            }
+          ]
+        },
+        {
+          "id": "a5",
+          "dang": "sap-xep",
+          "muc": 2,
+          "de": "Xếp thành **dàn ý** bài phân tích nhân vật Sơn.",
+          "buoc": [
+            "Giới thiệu truyện Gió lạnh đầu mùa của Thạch Lam và cậu bé Sơn",
+            "Trước hết, Sơn dễ động lòng thương: thấy Hiên rét là nhớ tới em mình",
+            "Nhưng Sơn vẫn là một đứa trẻ: cho rồi lại sợ mẹ mắng",
+            "Cách viết: không khen thẳng, chỉ tả điều Sơn thấy trong lòng",
+            "Tình cảm của em với Sơn, và việc em muốn làm"
+          ],
+          "goi_y": ["Giới thiệu, hai nét, cách viết, rồi kết bài.","Chữ “nhưng” cho biết nét nào phải đứng sau."],
+          "giai": ["Mở bài giới thiệu, thân bài hai nét rồi tới cách viết, kết bài nói lòng em.","Nhân vật nào cũng viết được theo dàn ý này."],
+          "khac": [
+            {
+              "de": "Xếp thành **dàn ý** bài phân tích nhân vật mẹ Sơn.",
+              "buoc": [
+                "Giới thiệu truyện Gió lạnh đầu mùa của Thạch Lam và mẹ của Sơn",
+                "Mẹ Sơn giúp người rất khéo, chỉ nói là “cho mượn”",
+                "Với con, bà cũng khéo như thế: trách mà lại ôm vào lòng",
+                "Cách viết: để bà hiện ra qua vài lời nói, vài cử chỉ",
+                "Điều em học được từ cách giúp người của mẹ Sơn"
+              ],
+              "goi_y": ["Giới thiệu, hai nét, cách viết, rồi kết bài.","Chữ “cũng khéo như thế” cho biết nét nào phải đứng sau."],
+              "giai": ["Mở bài giới thiệu, thân bài hai nét rồi tới cách viết, kết bài nói lòng em.","Nhân vật nào cũng viết được theo dàn ý này."]
+            }
+          ]
+        },
+        {
+          "id": "a6",
+          "dang": "chon",
+          "muc": 3,
+          "de": "Sơn cho áo rồi lại đi tìm Hiên để **đòi áo**. Câu **Thấy** nào hiểu Sơn đúng nhất?",
+          "dung": "Sơn thương bạn thật, nhưng vẫn là đứa trẻ sợ mẹ mắng",
+          "nhieu": [
+            {"c":"Sơn chỉ giả vờ tốt bụng, thật ra trong lòng vẫn tiếc cái áo bông","vi":"Lúc cho áo, Sơn “thấy ấm áp vui vui”, đâu có tiếc. Sơn đòi vì sợ mẹ."},
+            {"c":"Sơn là người hay thay đổi, nói một đằng nhưng rồi làm một nẻo","vi":"Câu này quên mất vì sao Sơn đi đòi: truyện nói rõ hai chị em sợ quá."}
+          ],
+          "goi_y": ["Vì sao Sơn đi đòi áo? Đọc lại đoạn 5."],
+          "giai": ["Vừa thương bạn vừa sợ mẹ: thế mới đúng là một cậu bé.","Nhân vật hay thường không chỉ có một nét."],
+          "doc": [4,5],
+          "khac": [
+            {
+              "de": "Bác Hiên nghèo mà vẫn **đem áo sang trả**. Câu **Thấy** nào hiểu bác đúng nhất?",
+              "dung": "Bác nghèo nhưng tự trọng, không nhận thứ chưa rõ người lớn có cho không",
+              "nhieu": [
+                {
+                  "c": "Bác chê cái áo bông đã cũ, không muốn cho con gái mình mặc áo cũ của người khác",
+                  "vi": "Truyện không có chữ nào nói bác chê áo. Nhà bác còn “chẳng để dành ra được đồng nào”."
+                },
+                {
+                  "c": "Bác giận hai chị em Sơn vì đã tự ý cho Hiên cái áo mà không hỏi bác trước",
+                  "vi": "Truyện không có chữ nào nói bác giận. Bác đem trả là giữ lòng ngay thẳng."
+                }
+              ],
+              "goi_y": ["Áo ấy do trẻ con tự đem cho. Bác nghĩ gì mà phải sang tận nơi?"],
+              "giai": ["Rét thế, nghèo thế mà vẫn đem trả: đói cho sạch, rách cho thơm.","Câu Thấy phải dựa vào điều có trong truyện."],
+              "doc": [5,6]
+            }
+          ]
+        },
+        {
+          "id": "a7",
+          "dang": "chon",
+          "muc": 3,
+          "de": "Sao nhà văn **không** viết thẳng: “Sơn là một cậu bé rất tốt bụng”?",
+          "dung": "Để người đọc nhìn việc Sơn làm mà tự nhận ra",
+          "nhieu": [
+            {"c":"Vì nhà văn chưa chắc Sơn có tốt bụng hay không","vi":"Truyện cho thấy rất rõ Sơn thương bạn. Nhà văn giấu lời khen đi là có ý."},
+            {"c":"Vì nhà văn muốn giữ bí mật, tới cuối truyện mới nói ra","vi":"Tới cuối truyện nhà văn cũng không nói câu ấy. Em nghĩ xem ai là người phải nhận ra."}
+          ],
+          "goi_y": ["Nhớ lại chuyện Nam kể với mẹ: cái áo mưa hay chữ “tốt lắm” làm mẹ tin?"],
+          "giai": ["Tự mình nhận ra thì tin hơn được nghe khen hộ.","Viết điều này vào đoạn Cách viết là rất hay."],
+          "doc": [3,4],
+          "khac": [
+            {
+              "de": "Giữa ngày rét, nhà văn viết Sơn thấy trong lòng “**ấm áp**”. Chữ ấy hay ở chỗ nào?",
+              "dung": "Người ấm lên nhờ việc tốt mình vừa làm, không nhờ áo",
+              "nhieu": [
+                {"c":"Cho biết trời lúc ấy đã bớt rét so với ban sáng","vi":"Ấm “trong lòng”, đâu phải ấm ngoài trời."},
+                {"c":"Cho biết Sơn mặc nhiều áo hơn các bạn ở chợ","vi":"Câu văn nói về lòng Sơn, không nói về áo Sơn mặc."}
+              ],
+              "goi_y": ["Sơn đang đứng ngoài chợ rét. Cái ấm ấy từ đâu tới?"],
+              "giai": ["Trời rét mà lòng ấm: nhà văn chỉ tả thế thôi, mà mình tự thấy Sơn tốt.","Viết điều này vào đoạn Cách viết là rất hay."],
+              "doc": [4]
+            }
+          ]
+        },
+        {
+          "id": "a8",
+          "dang": "chon",
+          "muc": 3,
+          "de": "**Mở bài** nào hợp nhất cho bài phân tích nhân vật Sơn?",
+          "dung": "“Có những cái áo làm ấm cả người cho. Đọc “Gió lạnh đầu mùa” của Thạch Lam, em nhớ mãi cậu bé Sơn dễ động lòng.”",
+          "nhieu": [
+            {
+              "c": "“Thạch Lam sinh năm 1910, mất năm 1942, tên thật là Nguyễn Tường Vinh, sinh ra ở Hà Nội. Ông viết rất nhiều truyện ngắn.”",
+              "vi": "Đọc hết vẫn chưa biết bài sẽ nói về nhân vật nào."
+            },
+            {
+              "c": "“Hôm ấy trời rét, chị em Sơn ra chợ chơi thì gặp Hiên. Thấy Hiên áo rách, Sơn bàn với chị đem áo cho bạn.”",
+              "vi": "Đây là kể lại truyện, chưa giới thiệu nhân vật và ý của người viết."
+            }
+          ],
+          "goi_y": ["Mở bài cần đủ: tên truyện, tác giả, nhân vật, và một nét của nhân vật."],
+          "giai": ["Có câu gọi, có tên truyện, tác giả, có Sơn và nét dễ động lòng.","Đủ cả Gọi, Đề, Ý."],
+          "khac": [
+            {
+              "de": "**Mở bài** nào hợp nhất cho bài phân tích nhân vật mẹ Sơn?",
+              "dung": "“Giúp người đã khó, giúp mà người ta không tủi còn khó hơn. Mẹ Sơn trong “Gió lạnh đầu mùa” của Thạch Lam làm được cả hai.”",
+              "nhieu": [
+                {
+                  "c": "“Trong cuộc sống, ai cũng có mẹ. Mẹ là người sinh ra ta, nuôi ta khôn lớn. Vì thế ai cũng phải yêu thương mẹ của mình.”",
+                  "vi": "Ba câu này nói về mẹ nói chung, chưa có tên truyện, chưa có mẹ Sơn."
+                },
+                {
+                  "c": "“Bác Hiên đem áo sang trả. Mẹ Sơn hỏi chuyện rồi cho bác mượn năm hào. Sau đó bà ôm hai con vào lòng và mắng yêu.”",
+                  "vi": "Đây là kể lại truyện, chưa giới thiệu nhân vật và ý của người viết."
+                }
+              ],
+              "goi_y": ["Mở bài cần đủ: tên truyện, tác giả, nhân vật, và một nét của nhân vật."],
+              "giai": ["Có câu gọi, có tên truyện, tác giả, có mẹ Sơn và nét giúp người khéo.","Đủ cả Gọi, Đề, Ý."]
+            }
+          ]
+        }
+      ],
+      "viet": {
+        "hoi": ["Em phân tích nhân vật nào? Chọn người mà em chỉ được hai nét trong truyện."],
+        "phan": [
+          {
+            "ten": "Mở bài",
+            "nhap": "Câu Gọi, và nét em nhớ nhất",
+            "khung": [
+              {"ten":"Gọi","viec":"Một câu nói điều nhân vật làm em nghĩ tới."},
+              {"ten":"Đề","viec":"Tên truyện, tên tác giả, tên nhân vật."},
+              {"ten":"Ý","viec":"Em nhớ nhân vật ấy vì điều gì."}
+            ],
+            "goi_y": ["Gọn thì nói thẳng: “Trong truyện … của …, em nhớ nhất …”."]
+          },
+          {
+            "ten": "Nét 1",
+            "khung": [
+              {"ten":"Ý","viec":"Nêu một nét của nhân vật.","dau":"Trước hết, …"},
+              {"ten":"Ví","viec":"Chép vài chữ trong truyện, đặt trong ngoặc kép."},
+              {"ten":"Thấy","viec":"Mấy chữ ấy cho thấy điều gì? Đây là câu của em.","dau":"Chi tiết ấy cho thấy …"}
+            ],
+            "nhap": "Nét gì? Chữ nào trong truyện làm chứng?",
+            "goi_y": ["Mở lại truyện, tìm ở dáng, lời, việc, nghĩ.","Viết xong câu Ví, hỏi mình: thì sao? Trả lời được là có câu Thấy."]
+          },
+          {
+            "ten": "Nét 2",
+            "khung": [
+              {"ten":"Ý","viec":"Một nét nữa, khác nét trên.","dau":"Không chỉ thế, …"},
+              {"ten":"Ví","viec":"Chép vài chữ trong truyện, đặt trong ngoặc kép."},
+              {"ten":"Thấy","viec":"Mấy chữ ấy cho thấy điều gì? Đây là câu của em.","dau":"Chi tiết ấy cho thấy …"}
+            ],
+            "nhap": "Nét khác là gì? Chữ nào làm chứng?",
+            "goi_y": ["Nét hai có khi hơi trái với nét một. Người thật cũng thế."]
+          },
+          {
+            "ten": "Cách viết",
+            "nhap": "Nhà văn làm em thấy nhân vật bằng cách nào?",
+            "khung": [
+              {
+                "ten": "Cách viết",
+                "viec": "Nhà văn cho mình thấy nhân vật qua điều gì: lời nói, việc làm, ý nghĩ, hay cảnh vật.",
+                "dau": "Về đặc sắc nghệ thuật, Thạch Lam …"
+              },
+              {"ten":"Ví","viec":"Một chỗ làm chứng."},
+              {"ten":"Thấy","viec":"Viết thế thì người đọc cảm thấy gì.","dau":"Nhờ thế, …"}
+            ],
+            "goi_y": ["Hỏi: nhà văn có khen thẳng nhân vật không, hay để mình tự nhận ra?"]
+          },
+          {
+            "ten": "Kết bài",
+            "nhap": "Nhân vật ấy làm em muốn làm gì?",
+            "khung": [{"ten":"Chốt","viec":"Nói lại nét của nhân vật, lời mới."},{"ten":"Lòng em","viec":"Em nghĩ gì, muốn làm gì sau khi đọc."}],
+            "goi_y": ["Nhặt một vật trong truyện bỏ vào câu Chốt, như cái áo, năm hào."]
+          }
+        ],
+        "soat": [
+          "Mở bài có tên truyện, tên tác giả, tên nhân vật.",
+          "Mỗi nét đều có chữ của truyện, đặt trong ngoặc kép.",
+          "Sau câu Ví nào cũng có câu Thấy.",
+          "Không có đoạn nào chỉ kể lại truyện.",
+          "Tên người viết hoa, chữ chép từ truyện không sai.",
+          "Đọc to một lượt, chỗ nào hụt hơi thì thêm dấu chấm."
+        ],
+        "uu_tien": [2,1,3,0,4],
+        "muc": [
+          {
+            "ten": "Đủ ba phần",
+            "diem": 0.5,
+            "dat": "có mở bài, thân bài, kết bài; thân bài tách thành vài đoạn.",
+            "chua": "viết liền một khối, hoặc thiếu hẳn mở bài hay kết bài.",
+            "khen": "Bài của con có đủ mở, thân, kết, nhìn là thấy gọn.",
+            "sua": "Con xem lại đã đủ mở, thân, kết chưa, rồi sang nét mới thì xuống dòng nhé.",
+            "sua_ngan": "xem lại đã đủ mở, thân, kết chưa, sang nét mới thì xuống dòng"
+          },
+          {
+            "ten": "Nêu đúng nét",
+            "diem": 1,
+            "dat": "nêu được hai nét khác nhau của nhân vật, đúng với truyện.",
+            "chua": "chỉ kể lại truyện, hoặc khen “rất tốt” mà không rõ tốt thế nào.",
+            "khen": "Con hiểu nhân vật này rất đúng.",
+            "sua": "Con thêm một câu nói rõ nhân vật là người thế nào nhé.",
+            "sua_ngan": "thêm một câu nói rõ nhân vật là người thế nào"
+          },
+          {
+            "ten": "Dẫn chữ trong truyện",
+            "diem": 1,
+            "dat": "ý nào cũng có chữ chép từ truyện, đặt trong ngoặc kép, chép đúng.",
+            "chua": "chỉ kể lại bằng lời mình, không có chữ nào của truyện.",
+            "khen": "Con nhặt chi tiết trong truyện rất trúng.",
+            "sua": "Con mở lại truyện, chép thêm vài chữ làm chứng nhé.",
+            "sua_ngan": "mở lại truyện, chép thêm vài chữ làm chứng"
+          },
+          {
+            "ten": "Câu Thấy và cách viết",
+            "diem": 1,
+            "dat": "chữ dẫn nào cũng có câu nói điều mình hiểu; thêm một chỗ nói về cách nhà văn viết thì càng tốt.",
+            "chua": "dẫn chữ xong bỏ đó, không nói chữ ấy cho thấy gì.",
+            "khen": "Câu con tự nghĩ sau mỗi chữ dẫn rất hay.",
+            "sua": "Sau mỗi chữ dẫn, con viết thêm: chi tiết ấy cho thấy điều gì.",
+            "sua_ngan": "viết thêm: chi tiết ấy cho thấy điều gì"
+          },
+          {
+            "ten": "Câu, chữ",
+            "diem": 0.5,
+            "dat": "câu có dấu chấm, sai dưới năm lỗi chính tả, chữ đọc được.",
+            "chua": "viết dài không chấm, hoặc sai nhiều lỗi chính tả.",
+            "khen": "Câu gọn, chữ rõ, bố mẹ đọc rất dễ.",
+            "sua": "Con đọc to lại, chỗ nào ngắt hơi thì đặt dấu chấm.",
+            "sua_ngan": "đọc to lại, chỗ nào ngắt hơi thì đặt dấu chấm"
+          }
+        ],
+        "de": [
+          {
+            "hoi": "Viết bài văn phân tích nhân vật Sơn trong truyện “Gió lạnh đầu mùa” của Thạch Lam.",
+            "doc": true,
+            "phe": [
+              {
+                "ten": "Sơn",
+                "mau": [
+                  [
+                    "Em từng tưởng cho ai cái gì thì mình mất đi cái ấy.",
+                    "Đọc truyện ngắn “Gió lạnh đầu mùa” của Thạch Lam, em gặp cậu bé Sơn, cho đi một cái áo mà thấy lòng ấm hơn.",
+                    "Em nhớ Sơn vì cậu rất dễ động lòng, mà vẫn trẻ con hết sức."
+                  ],
+                  [
+                    "Trước hết, Sơn là cậu bé dễ động lòng thương.",
+                    "Thấy Hiên “co ro đứng bên cột quán”, áo rách hở cả lưng, Sơn “động lòng thương cũng như ban sáng” đã nhớ thương em Duyên. Cậu lại gần chị, “thì thầm” bàn cho Hiên cái áo bông.",
+                    "Chi tiết ấy cho thấy cậu nhìn cái rét của bạn bằng chính nỗi nhớ em mình, nên mới xót đến thế. Còn hai chữ “thì thầm” làm em đoán cậu sợ Hiên nghe thấy sẽ tủi."
+                  ],
+                  [
+                    "Không chỉ thế, Sơn vẫn đúng là một đứa trẻ.",
+                    "Vừa “ấm áp vui vui” xong, nghe có người sắp mách mẹ, cậu đã sợ, đi tìm Hiên đòi áo, rồi cùng chị “lo lắng dắt nhau lẻn về nhà”.",
+                    "Chữ “lẻn” vẽ ra đúng dáng một đứa trẻ sợ bị mắng. Nhưng em không trách Sơn: lúc sợ mẹ cậu sợ thật, mà lúc thương bạn cậu cũng thương thật."
+                  ],
+                  [
+                    "Về đặc sắc nghệ thuật, Thạch Lam không khen thẳng Sơn câu nào, chỉ kể điều cậu thấy trong lòng.",
+                    "Lúc chờ chị về lấy áo, Sơn “đứng lặng yên đợi, trong lòng tự nhiên thấy ấm áp vui vui”.",
+                    "Ngoài chợ đang rét mà trong lòng lại ấm. Nhờ thế, người đọc như đứng cạnh Sơn, cũng thấy ấm theo, rồi tự hiểu cậu là người tốt."
+                  ],
+                  [
+                    "Cái áo bông cũ rồi cũng về lại nhà Sơn, nhưng hơi ấm của nó thì ở lại.",
+                    "Gấp truyện lại, em nhớ trong lớp mình cũng có bạn mùa rét vẫn mặc áo mỏng. Tối nay em sẽ mở tủ, tìm một chiếc áo còn lành, rồi thì thầm hỏi mẹ như Sơn đã hỏi chị."
+                  ]
+                ]
+              }
+            ]
+          },
+          {
+            "hoi": "Viết bài văn phân tích nhân vật mẹ của Sơn trong truyện “Gió lạnh đầu mùa” của Thạch Lam.",
+            "doc": true,
+            "phe": [
+              {
+                "ten": "Mẹ Sơn",
+                "mau": [
+                  [
+                    "Có lần em được người ta cho quà mà chỉ muốn cúi mặt xuống đất.",
+                    "Trong truyện “Gió lạnh đầu mùa” của Thạch Lam, em chú ý nhất tới mẹ Sơn ở đoạn cuối.",
+                    "Bà nói rất ít, mà câu nào cũng khéo và cũng thương."
+                  ],
+                  [
+                    "Trước hết, mẹ Sơn giúp người rất tế nhị.",
+                    "Nghe bác Hiên kể “chẳng để dành ra được đồng nào may áo cho con”, bà lấy tiền đưa cho bác và nói: “tôi cho mượn năm hào về mà may áo cho con”.",
+                    "Chữ “mượn” ấy giữ cho bác Hiên khỏi ngượng, vì người mượn vẫn ngang hàng với người cho mượn. Bà thương cái nghèo của bác, và giữ cả lòng tự trọng cho bác nữa."
+                  ],
+                  [
+                    "Không chỉ thế, bà còn rất hiểu lòng con.",
+                    "Thấy hai con về, bà “nghiêm nghị” hỏi chuyện cái áo. Vậy mà khách vừa ra khỏi cửa, bà đã “âu yếm ôm vào lòng” rồi bảo: “Hai con tôi quý quá”.",
+                    "Từ nghiêm nghị sang âu yếm, bà cho hai con hiểu cả hai điều: tự tiện lấy đồ là chưa đúng, nhưng biết thương bạn thì rất đáng quý."
+                  ],
+                  [
+                    "Về đặc sắc nghệ thuật, Thạch Lam để mẹ Sơn hiện ra chỉ bằng vài câu nói, vài cử chỉ.",
+                    "Ông không viết bà nhân hậu, chỉ viết bà “với cái âu đồng lấy tiền đưa cho bác Hiên”.",
+                    "Nhờ thế, em tự hiểu bà là người thế nào, chẳng cần ai nói hộ. Cái với tay nhẹ như không ấy làm em nhớ lâu hơn một lời khen."
+                  ],
+                  [
+                    "Năm hào và một cái ôm, mẹ Sơn sưởi ấm được cả hai nhà.",
+                    "Đọc truyện, em hiểu rằng giúp ai thì phải nghĩ cả tới nỗi ngại của người ấy. Lần sau cho bạn mượn bút, em sẽ học bà mà nói: “Cậu cứ cầm tạm nhé.”"
+                  ]
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "b",
+      "ten": "Phân tích cả một truyện",
+      "bai": {
+        "ten": "Cái bát thứ năm",
+        "nguon": "Truyện viết riêng cho app",
+        "doan": [
+          "Nhà tôi còn bốn người, vậy mà tối nào mẹ cũng dọn ra năm cái bát. Cái thứ năm là của anh Hai. Anh đi bộ đội ngoài đảo, một năm mới về một lần.",
+          "Tôi là đứa rửa bát. Rửa một cái bát sạch bong, chưa ai ăn, tôi tức lắm.\n– Anh có về đâu mà mẹ cứ dọn!\nMẹ chỉ cười:\n– Ừ, mẹ quen tay.\nHôm sau, trên mâm vẫn năm cái bát.",
+          "Một tối tháng Bảy, mưa trắng trời, cả ngõ mất điện. Có chú thợ điện leo cột ngoài ngõ, xuống tới đất thì ướt như chuột lột, đứng nép dưới hiên nhà tôi. Mẹ mở cửa:\n– Chú vào ăn với nhà tôi bát cơm. Bát có sẵn rồi đây.",
+          "Chú ngồi xuống đúng chỗ của anh Hai. Chú ăn rất nhanh, rồi bỗng dừng đũa, nhìn cái bát:\n– Nhà em ở tận Nghệ An. Giờ này chắc mẹ em cũng đang dọn cơm.\nMẹ tôi không nói gì, gắp thêm cho chú một miếng cá.",
+          "Đêm ấy tạnh mưa, đèn trong ngõ bật sáng. Tôi rửa bát. Tới cái thứ năm, tôi nghĩ: ngoài đảo xa kia, những hôm mưa, có ai gọi anh Hai vào nhà không nhỉ?",
+          "Từ hôm đó, tôi vẫn rửa năm cái bát. Cái thứ năm, tôi rửa kĩ nhất."
+        ],
+        "chu": [["nép","đứng sát vào cho khỏi ướt"],["hiên","chỗ có mái che ở trước cửa nhà"]]
+      },
+      "giang": [
+        {
+          "xoa": true,
+          "noi": "Bà hỏi: phim hôm qua hay không con? Hay ạ. Hay chỗ nào? Dạ… hay từ đầu tới cuối ạ. Thế là bà chẳng biết có nên xem hay không.",
+          "bang": "Bà: “Hay **chỗ nào**?”\nNam: “Dạ… hay từ đầu tới cuối ạ.”",
+          "dang": "chao"
+        },
+        {
+          "xoa": true,
+          "noi": "Phân tích một truyện là trả lời cho bà thật rõ. Truyện này nói điều gì? Và hay ở chỗ nào? Chỗ hay ấy, đề thi gọi là đặc sắc nghệ thuật.",
+          "bang": "**1. Truyện nói điều gì?** (chủ đề)\n**2. Hay ở chỗ nào?** (đặc sắc nghệ thuật)"
+        },
+        {
+          "xoa": true,
+          "noi": "Cô lấy truyện Con diều cánh đỏ em đã đọc. Diều của Hà mắc trên cây, ba bạn cùng gỡ, rồi cả nhà vá lại bằng giấy đỏ.",
+          "bang": "**Con diều cánh đỏ**\nDiều mắc cây → ba bạn cùng gỡ → vá cánh bằng giấy đỏ"
+        },
+        {
+          "xoa": true,
+          "noi": "Truyện ấy nói điều gì? Có bạn đáp: nói về một con diều. Em thấy trả lời thế đã đủ chưa?",
+          "bang": "“Truyện nói về một con diều.”",
+          "cho": 5,
+          "dang": "nghi"
+        },
+        {
+          "xoa": true,
+          "noi": "Con diều là cái vỏ thôi. Ruột nằm sâu hơn: cùng nhau gỡ, cùng nhau vá, thì thứ bị rách lại thành thứ đẹp nhất. Đó là chủ đề.",
+          "bang": "Vỏ: một con diều bị rách\nRuột: **có bạn cùng vá, chỗ rách hoá thành chỗ đẹp**"
+        },
+        {
+          "xoa": true,
+          "noi": "Nêu chủ đề rồi phải chỉ được vào truyện, vẫn Ý, Ví, Thấy. Em nhìn cô viết đoạn đầu nhé.",
+          "hinh": {
+            "loai": "vo",
+            "dong": [
+              "Truyện nói về tình bạn, thứ làm lành được cả cái đã rách.",
+              "Minh vác sào, Nam tháo dây giày, Hà trèo lên lưng bạn “với, với mãi”.",
+              "Không ai gỡ được một mình, phải góp lại thì diều mới xuống."
+            ],
+            "nhan": ["Ý","Ví","Thấy"]
+          }
+        },
+        {
+          "xoa": true,
+          "noi": "Bây giờ tới chỗ hay. Mẹo của cô là tìm chi tiết đắt: bỏ nó đi thì truyện hụt hẳn. Bỏ mảnh giấy đỏ đi, chuyện còn gì đáng nhớ không?",
+          "bang": "**Chi tiết đắt:** bỏ đi thì truyện hụt hẳn",
+          "cho": 5,
+          "dang": "nghi"
+        },
+        {
+          "xoa": true,
+          "noi": "Còn lại một con diều đẹp như cũ, chẳng ai nhớ. Nhờ mảnh giấy đỏ, đứng từ xa ai cũng nhận ra. Cô viết thành đoạn cách kể.",
+          "hinh": {
+            "loai": "vo",
+            "dong": [
+              "Hay nhất là chi tiết cánh diều vá bằng giấy đỏ.",
+              "Cuối truyện, “từ xa nhìn lên, ai cũng nhận ra đó là diều của Hà”.",
+              "Chỗ vá không bị giấu đi, mà thành dấu riêng của mấy người bạn."
+            ],
+            "nhan": ["Cách kể","Ví","Thấy"]
+          }
+        },
+        {
+          "xoa": true,
+          "noi": "Ngoài chi tiết đắt, em còn khen được ba chỗ nữa: ai kể chuyện, chỗ bất ngờ, và cái kết. Chọn một, hai chỗ thôi, đừng ôm hết.",
+          "bang": "**Chi tiết đắt**\n**Ai kể**, vì sao kể thế hay\n**Chỗ bất ngờ**\n**Cái kết** bỏ lửng hay khép lại"
+        },
+        {
+          "xoa": true,
+          "noi": "Đến lượt em. Ở Đôi giày của Bách, người kể ban đầu hiểu lầm Bách. Kể bằng con mắt một người hiểu lầm thì hay ở đâu?",
+          "bang": "Tôi nghĩ bụng: “Đúng là đồ kiêu.”",
+          "chon": ["Người đọc cũng hiểu lầm theo, rồi cùng vỡ ra","Người đọc biết ngay Bách là người tốt","Người đọc biết trận bóng có mấy bàn thắng"],
+          "dung": 0,
+          "khen": "Chuẩn quá! Mình bị lừa cùng người kể, nên lúc hiểu ra mới thấm.",
+          "khen_lai": "Người kể nhầm, mình nhầm theo, rồi cùng ngượng với nhau. Hay là ở đó.",
+          "sua": [
+            null,
+            "Nếu biết ngay thì còn gì để vỡ ra ở cuối truyện. Em nghĩ xem lúc đọc, mình tin ai.",
+            "Cái ấy ai kể cũng biết được. Em tìm điều chỉ có nhờ bạn ấy hiểu lầm cơ."
+          ]
+        },
+        {
+          "xoa": true,
+          "noi": "Khen cách kể thì phải nói rõ hay thế nào. Viết hấp dẫn, lôi cuốn, đặc sắc rồi bỏ đó, là quay về câu hay từ đầu tới cuối của Nam.",
+          "bang": "~~Truyện rất hấp dẫn, lôi cuốn, đặc sắc.~~\nHay **chỗ nào**? Nhờ đâu?"
+        },
+        {
+          "xoa": true,
+          "noi": "Nói điều gì, hay chỗ nào. Có hai câu ấy là em viết được về mọi truyện. Giờ em đọc một truyện ngắn, để ý xem cái gì cứ trở đi trở lại nhé.",
+          "bang": "**Mở bài → Truyện nói gì → Chi tiết đắt → Cách kể → Kết bài**",
+          "dang": "leo"
+        }
+      ],
+      "ghi_nho": [
+        "Phân tích một truyện, trả lời hai câu: **nói điều gì** và **hay ở chỗ nào**.",
+        "Chủ đề là cái **ruột**, không phải cái vỏ. Nêu ra rồi phải chỉ được vào truyện.",
+        "**Chi tiết đắt**: bỏ nó đi thì truyện hụt hẳn. Khen thì phải nói hay **nhờ đâu**."
+      ],
+      "cau": [
+        {
+          "id": "b1",
+          "dang": "chon",
+          "muc": 1,
+          "de": "Câu nào nêu đúng **chủ đề** của truyện “Cái bát thứ năm”?",
+          "dung": "Tình thương người ở xa làm ta biết thương cả người lạ",
+          "nhieu": [
+            {"c":"Một gia đình bốn người mà tối nào cũng dọn ra năm cái bát","vi":"Đây là cái vỏ, là chuyện xảy ra. Chủ đề là điều truyện muốn nói qua chuyện ấy."},
+            {"c":"Trẻ con phải chăm rửa bát, không được cằn nhằn với mẹ","vi":"Bạn nhỏ có cằn nhằn thật, nhưng truyện không nhằm dạy chuyện rửa bát."}
+          ],
+          "goi_y": ["Cái bát dành cho ai, rồi ai ngồi vào? Hai người ấy có gì giống nhau?"],
+          "giai": ["Thương anh Hai nên mẹ thương cả chú thợ điện xa nhà.","Đó là ruột của câu chuyện."],
+          "doc": [3,4,5],
+          "khac": [
+            {
+              "de": "Câu nào nêu đúng điều **bạn nhỏ hiểu ra** ở cuối truyện?",
+              "dung": "Cái bát là nỗi nhớ của mẹ, và giờ cũng là của mình",
+              "nhieu": [
+                {"c":"Rửa bát kĩ thì bát mới sạch, cả nhà ăn mới ngon miệng","vi":"Đây là cái vỏ. Bạn ấy rửa kĩ vì một điều khác trong lòng."},
+                {"c":"Chú thợ điện rất vất vả nên phải để dành bát cho chú","vi":"Cái bát vẫn là của anh Hai. Chú thợ điện chỉ ngồi vào một tối."}
+              ],
+              "goi_y": ["Vì sao trước thì tức, sau lại rửa cái thứ năm kĩ nhất?"],
+              "giai": ["Trước, bạn chỉ thấy một cái bát thừa. Sau, bạn thấy anh Hai trong đó.","Đó là ruột của câu chuyện."],
+              "doc": [5,6]
+            }
+          ]
+        },
+        {
+          "id": "b9",
+          "dang": "ghep",
+          "muc": 1,
+          "de": "Mấy câu này nói về truyện **Con diều cánh đỏ**. Nối mỗi tên với câu của nó.",
+          "cap": [
+            ["**Chủ đề**","Có bạn cùng vá, chỗ rách hoá thành chỗ đẹp."],
+            ["**Chi tiết đắt**","Mảnh giấy đỏ trên cánh con diều vàng."],
+            ["**Cái kết**","Diều lại bay, đứng xa ai cũng nhận ra."],
+            ["Kể lại truyện","Nam tháo dây giày, buộc thêm một cây sào."]
+          ],
+          "goi_y": ["Câu nào nói điều truyện muốn nói?","Vật nào bỏ đi thì truyện hụt hẳn?"],
+          "giai": ["Chủ đề trả lời: truyện nói điều gì.","Chi tiết đắt và cái kết trả lời: truyện hay ở chỗ nào."],
+          "khac": [
+            {
+              "de": "Mấy câu này nói về truyện **Đôi giày của Bách**. Nối mỗi tên với câu của nó.",
+              "cap": [
+                ["**Chủ đề**","Giúp bạn mà giữ cho bạn khỏi ngại."],
+                ["**Chi tiết đắt**","Kêu chuột rút mà chân bước phăm phăm."],
+                ["**Ai kể**","Một bạn lúc đầu tưởng Bách kiêu."],
+                ["Kể lại truyện","Hết hiệp một, đội bóng thua hai bàn."]
+              ],
+              "goi_y": ["Câu nào nói điều truyện muốn nói?","Chỗ nào làm mình biết Bách giả vờ?"],
+              "giai": ["Chủ đề trả lời: truyện nói điều gì.","Chi tiết đắt và người kể trả lời: truyện hay ở chỗ nào."]
+            }
+          ]
+        },
+        {
+          "id": "b2",
+          "dang": "chon",
+          "muc": 2,
+          "de": "Chi tiết nào là **chi tiết đắt nhất**, bỏ đi thì truyện hụt hẳn?",
+          "dung": "Cái bát dọn thừa trên mâm",
+          "nhieu": [
+            {"c":"Đèn trong ngõ bật sáng","vi":"Bỏ chi tiết này, câu chuyện vẫn đi tiếp được."},
+            {"c":"Miếng cá mẹ gắp thêm","vi":"Chi tiết này đẹp, nhưng bỏ đi thì truyện vẫn còn."}
+          ],
+          "goi_y": ["Thử bỏ từng chi tiết. Bỏ cái nào thì không còn truyện nữa?"],
+          "giai": ["Không có cái bát thừa thì không có chuyện tức, không có chỗ cho chú thợ điện.","Nó có mặt từ câu đầu tới câu cuối."],
+          "doc": [1,3,6],
+          "khac": [
+            {
+              "de": "Chi tiết nào **trở đi trở lại** và làm nên cả câu chuyện?",
+              "dung": "Năm cái bát, tối nào cũng năm cái",
+              "nhieu": [
+                {"c":"Cơn mưa trắng trời làm cả ngõ mất điện","vi":"Mưa chỉ có một tối. Em tìm thứ có mặt từ đầu tới cuối."},
+                {"c":"Cây cột điện mà chú thợ leo lên để sửa","vi":"Cột điện chỉ nhắc một lần. Em tìm thứ có mặt từ đầu tới cuối."}
+              ],
+              "goi_y": ["Thứ nào có mặt ở cả câu đầu lẫn câu cuối truyện?"],
+              "giai": ["Đầu truyện năm cái bát làm bạn tức, cuối truyện vẫn năm cái mà bạn thương.","Vật thì y nguyên, chỉ lòng người là khác."],
+              "doc": [1,2,6]
+            }
+          ]
+        },
+        {
+          "id": "b3",
+          "dang": "ghep",
+          "muc": 2,
+          "de": "Nối mỗi chi tiết với điều nó **cho thấy**.",
+          "cap": [
+            ["Mẹ chỉ cười: “Ừ, mẹ quen tay.”","Mẹ nhớ con mà không nói thẳng ra"],
+            ["“Bát có sẵn rồi đây.”","Mời người lạ mà làm như chuyện thường, cho họ khỏi ngại"],
+            ["Chú thợ điện “bỗng dừng đũa”","Bữa cơm làm chú nhớ nhà"],
+            ["Cái thứ năm, “tôi rửa kĩ nhất”","Bạn nhỏ đã hiểu lòng mẹ"]
+          ],
+          "goi_y": ["Với mỗi chi tiết, hỏi: người ấy đang nghĩ gì mà không nói?"],
+          "giai": ["Truyện này ít nói thẳng, điều hay nằm sau lời nói và việc làm.","Câu Thấy chính là nói ra điều ấy."],
+          "doc": [2,3,4,6],
+          "khac": [
+            {
+              "cap": [
+                ["“Anh có về đâu mà mẹ cứ dọn!”","Bạn nhỏ chưa hiểu lòng mẹ"],
+                ["“Hôm sau, trên mâm vẫn năm cái bát.”","Nỗi nhớ của mẹ bền lắm, chẳng vì ai nói mà thôi"],
+                ["Mẹ “không nói gì, gắp thêm” cho chú miếng cá","Mẹ thương chú như thương con mình"],
+                ["“Có ai gọi anh Hai vào nhà không nhỉ?”","Bạn nhỏ bắt đầu lo cho anh"]
+              ],
+              "goi_y": ["Với mỗi chi tiết, hỏi: người ấy đang nghĩ gì mà không nói?"],
+              "giai": ["Truyện này ít nói thẳng, điều hay nằm sau lời nói và việc làm.","Câu Thấy chính là nói ra điều ấy."],
+              "doc": [2,4,5]
+            }
+          ]
+        },
+        {
+          "id": "b4",
+          "dang": "sap-xep",
+          "muc": 2,
+          "de": "Xếp thành **đoạn văn** nói về cách kể, đúng thứ tự.",
+          "buoc": [
+            "Truyện được kể bằng lời của bạn nhỏ rửa bát.",
+            "Lúc đầu bạn “tức lắm”, vì chỉ thấy một cái bát thừa.",
+            "Tới cuối truyện, cũng cái bát ấy, bạn “rửa kĩ nhất”.",
+            "Nhờ đi cùng bạn từ tức tới thương, người đọc cũng lớn lên một chút."
+          ],
+          "goi_y": ["Câu nêu cách kể đứng đầu.","“Lúc đầu” rồi mới “tới cuối truyện”, sau đó mới nói mình thấy gì."],
+          "giai": ["Cách kể, hai chỗ làm chứng, rồi điều mình thấy."],
+          "khac": [
+            {
+              "de": "Xếp thành **đoạn văn** nói về chi tiết đắt, đúng thứ tự.",
+              "buoc": [
+                "Đắt nhất trong truyện là cái bát thứ năm.",
+                "Đầu truyện, nó nằm không trên mâm, chờ anh Hai.",
+                "Giữa truyện, nó đón một chú thợ điện ướt mưa.",
+                "Một cái bát trống mà chứa được cả nỗi nhớ lẫn lòng tốt."
+              ],
+              "goi_y": ["Câu nêu chi tiết đứng đầu.","“Đầu truyện” rồi mới “giữa truyện”, sau đó mới nói mình thấy gì."],
+              "giai": ["Nêu chi tiết, hai chỗ làm chứng, rồi điều mình thấy."]
+            }
+          ]
+        },
+        {
+          "id": "b5",
+          "dang": "tim-loi",
+          "muc": 2,
+          "khong_kiem": true,
+          "de": "Minh khen truyện “Cái bát thứ năm”. Câu nào **khen suông**, chẳng chỉ ra hay chỗ nào?",
+          "dong": [
+            "Mẹ chẳng nói “mẹ nhớ con”, chỉ bảo “mẹ quen tay”.",
+            "Người nhớ thật thường nói rất ít.",
+            "Truyện viết rất hấp dẫn, đặc sắc và lôi cuốn.",
+            "Vì thế, một câu nói thường mà đọc xong thấy nghẹn."
+          ],
+          "sai": 2,
+          "sua": "Tác giả để nỗi nhớ nằm trong việc dọn bát, không gọi tên nó ra.",
+          "vi": ["Câu này có chữ của truyện làm chứng.","Câu này nói điều Minh nghĩ ra từ câu nói của mẹ.",null,"Câu này nói rõ người đọc thấy gì, nhờ câu nói nào."],
+          "goi_y": ["Câu nào đem dán vào truyện nào cũng vừa?"],
+          "giai": ["“Hấp dẫn, đặc sắc, lôi cuốn” dán vào truyện nào cũng được.","Khen thì phải nói hay chỗ nào, nhờ đâu."],
+          "doc": [2],
+          "khac": [
+            {
+              "de": "Hà khen cái kết của “Cái bát thứ năm”. Câu nào **khen suông**, chẳng chỉ ra hay chỗ nào?",
+              "dong": [
+                "Kết truyện rất hay, để lại ấn tượng sâu sắc.",
+                "Câu cuối chỉ có mấy chữ: “tôi rửa kĩ nhất”.",
+                "Bạn nhỏ không nói mình đã hiểu, chỉ rửa bát.",
+                "Cái tay rửa kĩ ấy thay cho một lời xin lỗi mẹ."
+              ],
+              "sai": 0,
+              "sua": "Truyện khép lại bằng một việc làm, không bằng một lời dạy.",
+              "vi": [null,"Câu này chỉ vào đúng câu cuối truyện.","Câu này nói rõ cái kết khéo ở chỗ nào.","Câu này nói điều Hà thấy sau việc rửa bát."],
+              "goi_y": ["Câu nào đem dán vào truyện nào cũng vừa?"],
+              "giai": ["“Rất hay, ấn tượng sâu sắc” dán vào truyện nào cũng được.","Khen thì phải nói hay chỗ nào, nhờ đâu."],
+              "doc": [6]
+            }
+          ]
+        },
+        {
+          "id": "b6",
+          "dang": "chon",
+          "muc": 3,
+          "de": "Giả sử người kể là **mẹ**, không phải bạn nhỏ. Truyện mất đi điều gì hay nhất?",
+          "dung": "Mất quãng đường bạn nhỏ đi từ chỗ tức tới chỗ hiểu",
+          "nhieu": [
+            {"c":"Mất chuyện anh Hai đi bộ đội, vì mẹ không biết anh ở đâu","vi":"Mẹ biết rõ anh ở đâu, mẹ vẫn dọn bát chờ anh mà."},
+            {"c":"Chẳng mất gì, vì ai kể thì chuyện cũng xảy ra như thế","vi":"Chuyện thì như thế, nhưng mẹ đã hiểu sẵn từ đầu rồi, đâu còn gì để vỡ ra."}
+          ],
+          "goi_y": ["Ở đầu truyện, ai đã hiểu cái bát, ai chưa hiểu?"],
+          "giai": ["Mẹ hiểu từ đầu. Chỉ bạn nhỏ là phải học để hiểu, và mình học cùng bạn.","Chọn ai kể là chọn cho người đọc đi con đường nào."],
+          "doc": [2,5,6],
+          "khac": [
+            {
+              "de": "Giả sử truyện **kết** bằng câu: “Tôi hiểu rằng phải biết yêu thương mọi người.” So với câu kết thật thì sao?",
+              "dung": "Kém hơn, vì nói hộ mất điều người đọc đang tự nhận ra",
+              "nhieu": [
+                {"c":"Hay hơn, vì bài học được nói ra rõ ràng cho ai cũng hiểu","vi":"Rõ thì có rõ, nhưng thành lời dạy mất rồi. Việc rửa bát kĩ đã nói đủ."},
+                {"c":"Cũng thế thôi, vì hai câu ấy đều nói cùng một ý như nhau","vi":"Cùng ý mà khác cách. Một câu bảo mình phải hiểu, một câu để mình tự hiểu."}
+              ],
+              "goi_y": ["Một câu nói ra bài học, một câu chỉ kể việc rửa bát. Câu nào để phần cho em nghĩ?"],
+              "giai": ["“Tôi rửa kĩ nhất” không dạy ai điều gì, mà ai cũng hiểu.","Đó là chỗ hay của cái kết."],
+              "doc": [6]
+            }
+          ]
+        },
+        {
+          "id": "b7",
+          "dang": "chon",
+          "muc": 3,
+          "de": "Đoạn văn của Nam: “Truyện nói về tình thương lan từ người nhà sang người lạ. Mẹ gọi chú thợ điện vào ăn cơm. Chú ăn rất nhanh. Rồi trời tạnh mưa.”\nNam cần **sửa gì trước nhất**?",
+          "dung": "Thêm câu Thấy: vì sao mẹ gọi chú, việc ấy nói lên điều gì",
+          "nhieu": [
+            {"c":"Kể thêm cho đủ từ lúc mưa tới lúc đèn trong ngõ bật sáng","vi":"Nam đang kể nhiều quá rồi. Kể thêm thì càng xa phân tích."},
+            {"c":"Bỏ câu đầu đi, vì câu ấy không có trong truyện","vi":"Câu đầu là Ý, là câu hay nhất đoạn. Bỏ nó thì chỉ còn kể lại."}
+          ],
+          "goi_y": ["Đoạn này có Ý, có việc trong truyện. Còn thiếu câu nào?"],
+          "giai": ["Nêu ý xong, Nam kể tiếp truyện, quên nói việc ấy cho thấy điều gì.","Thêm: “Mời chú, mẹ như đang mời chính con mình.”"],
+          "doc": [3,4],
+          "khac": [
+            {
+              "de": "Đoạn văn của Lan: “Hay nhất là câu “Bát có sẵn rồi đây”. Câu ấy rất hay và ý nghĩa. Em rất thích câu ấy.”\nLan cần **sửa gì trước nhất**?",
+              "dung": "Nói rõ câu ấy hay vì sao: nó làm người lạ thấy mình được chờ",
+              "nhieu": [
+                {"c":"Đổi sang khen một câu khác trong truyện, dài hơn câu này","vi":"Câu Lan chọn rất trúng. Chỗ thiếu là chưa nói hay vì sao."},
+                {"c":"Thêm vài chữ khen nữa như “sâu sắc”, “cảm động vô cùng”","vi":"Thêm chữ khen thì vẫn là khen suông thôi."}
+              ],
+              "goi_y": ["Lan đã chỉ đúng chỗ. Bà sẽ hỏi tiếp câu gì?"],
+              "giai": ["“Rất hay”, “rất thích” chưa cho ai biết hay vì sao.","“Có sẵn rồi” nghĩa là chú không làm phiền ai, như thể nhà vẫn đợi chú."],
+              "doc": [3]
+            }
+          ]
+        },
+        {
+          "id": "b8",
+          "dang": "chon",
+          "muc": 3,
+          "de": "Nhìn **cái bát thứ năm**, em hiểu ra điều gì truyện không nói thẳng? Câu nào vừa đúng vừa chỉ được vào truyện?",
+          "dung": "Là nỗi nhớ của mẹ: anh Hai không về mà hôm nào bát cũng có mặt",
+          "nhieu": [
+            {"c":"Là sự giàu có của gia đình: nhà ít người mà vẫn có thừa bát để dọn","vi":"Truyện không nói gì tới giàu nghèo. Bát dọn ra là để dành cho anh Hai."},
+            {
+              "c": "Là lòng dũng cảm của người lính: anh Hai đứng gác ngoài đảo xa đêm ngày",
+              "vi": "Truyện có nói anh đi đảo, nhưng cái bát là việc của mẹ, không phải của anh."
+            }
+          ],
+          "goi_y": ["Ai dọn cái bát ấy? Dọn để làm gì?"],
+          "giai": ["Bát là thứ nhìn thấy, nỗi nhớ là thứ không nhìn thấy.","Nói được điều ấy là em đã đọc rất sâu."],
+          "doc": [1,2],
+          "khac": [
+            {
+              "de": "Chú thợ điện ngồi **đúng chỗ của anh Hai**. Câu nào vừa đúng vừa chỉ được vào truyện?",
+              "dung": "Chú và anh Hai giống nhau: đều xa nhà, đều có mẹ đang dọn cơm",
+              "nhieu": [
+                {"c":"Chú và anh Hai là bạn cùng đơn vị: chú vào nhà để đưa tin của anh","vi":"Truyện không có chữ nào nói chú quen anh Hai. Chú chỉ vào trú mưa thôi."},
+                {"c":"Chú ngồi nhầm chỗ: mẹ phải nhắc chú rằng chỗ ấy để dành cho anh Hai rồi","vi":"Chính mẹ mời chú vào, còn bảo “bát có sẵn rồi”."}
+              ],
+              "goi_y": ["Chú nói gì lúc dừng đũa? Câu ấy làm em nghĩ tới ai?"],
+              "giai": ["“Giờ này chắc mẹ em cũng đang dọn cơm”: ở một nhà khác, cũng có một cái bát chờ.","Nói được điều ấy là em đã đọc rất sâu."],
+              "doc": [4]
+            }
+          ]
+        }
+      ],
+      "viet": {
+        "hoi": ["Em viết về truyện nào? Chọn truyện mà em chỉ ra được một chi tiết đắt."],
+        "phan": [
+          {
+            "ten": "Mở bài",
+            "nhap": "Đọc xong, em nhớ nhất cái gì?",
+            "khung": [
+              {"ten":"Gọi","viec":"Một câu dẫn vào truyện."},
+              {"ten":"Đề","viec":"Tên truyện, và tên tác giả nếu bài có ghi."},
+              {"ten":"Ý","viec":"Truyện nói điều gì, một câu thôi."}
+            ],
+            "goi_y": ["Câu Gọi có thể nói về chính cái vật trong truyện: cái bát, nồi canh."]
+          },
+          {
+            "ten": "Truyện nói gì",
+            "khung": [
+              {"ten":"Ý","viec":"Điều truyện muốn nói. Nhớ là ruột, không phải vỏ.","dau":"Truyện nói về …"},
+              {"ten":"Ví","viec":"Chép vài chữ trong truyện, đặt trong ngoặc kép."},
+              {"ten":"Thấy","viec":"Mấy chữ ấy cho thấy điều gì? Đây là câu của em.","dau":"Chi tiết ấy cho thấy …"}
+            ],
+            "nhap": "Ruột của truyện là gì? Chỗ nào làm chứng?",
+            "goi_y": ["Nói được “truyện kể chuyện ai làm gì” là mới tới vỏ. Hỏi thêm: để nói điều gì?"]
+          },
+          {
+            "ten": "Chi tiết đắt",
+            "khung": [
+              {"ten":"Ý","viec":"Gọi tên chi tiết em thấy đắt nhất.","dau":"Đắt nhất trong truyện là …"},
+              {"ten":"Ví","viec":"Chép vài chữ trong truyện, đặt trong ngoặc kép."},
+              {"ten":"Thấy","viec":"Mấy chữ ấy cho thấy điều gì? Đây là câu của em.","dau":"Chi tiết ấy cho thấy …"}
+            ],
+            "nhap": "Bỏ chi tiết nào thì truyện hụt hẳn?",
+            "goi_y": ["Tìm thứ trở đi trở lại, hoặc thứ có mặt ở cuối truyện."]
+          },
+          {
+            "ten": "Cách kể",
+            "nhap": "Ai kể? Kết truyện thế nào? Chọn một điều.",
+            "khung": [
+              {"ten":"Cách kể","viec":"Ai kể chuyện, hoặc truyện kết thế nào.","dau":"Về đặc sắc nghệ thuật, …"},
+              {"ten":"Ví","viec":"Một chỗ làm chứng, đặt trong ngoặc kép."},
+              {"ten":"Thấy","viec":"Kể thế thì người đọc thấy gì.","dau":"Nhờ thế, …"}
+            ],
+            "goi_y": ["Thử đổi người kể, hoặc đổi cái kết. Truyện mất gì thì chỗ ấy là chỗ hay."]
+          },
+          {
+            "ten": "Kết bài",
+            "nhap": "Đọc xong, em nhìn điều gì khác đi?",
+            "khung": [{"ten":"Chốt","viec":"Truyện để lại gì trong em, lời mới."},{"ten":"Lòng em","viec":"Sau khi đọc, em nghĩ tới ai, muốn làm gì."}],
+            "goi_y": ["Đọc xong truyện, em có nhìn cái gì trong nhà khác đi không?"]
+          }
+        ],
+        "soat": [
+          "Mở bài có tên truyện, và nói được truyện nói điều gì.",
+          "Chủ đề là cái ruột, không phải kể lại chuyện.",
+          "Có gọi tên một chi tiết đắt, nói rõ vì sao đắt.",
+          "Sau câu Ví nào cũng có câu Thấy.",
+          "Không có chữ khen suông: hấp dẫn, đặc sắc, lôi cuốn.",
+          "Đọc to một lượt, chỗ nào hụt hơi thì thêm dấu chấm."
+        ],
+        "uu_tien": [3,1,2,4,0],
+        "muc": [
+          {
+            "ten": "Đủ ba phần",
+            "diem": 0.5,
+            "dat": "có mở bài, thân bài, kết bài; thân bài tách thành vài đoạn.",
+            "chua": "viết liền một khối, hoặc thiếu hẳn mở bài hay kết bài.",
+            "khen": "Bài của con có đủ mở, thân, kết, nhìn là thấy gọn.",
+            "sua": "Con xem lại đã đủ mở, thân, kết chưa, rồi sang ý mới thì xuống dòng nhé.",
+            "sua_ngan": "xem lại đã đủ mở, thân, kết chưa, sang ý mới thì xuống dòng"
+          },
+          {
+            "ten": "Truyện nói điều gì",
+            "diem": 1,
+            "dat": "nêu được điều truyện muốn nói, có chỗ trong truyện làm chứng.",
+            "chua": "chỉ kể lại chuyện từ đầu tới cuối.",
+            "khen": "Con hiểu được cái ruột của truyện.",
+            "sua": "Con thêm một câu: truyện kể chuyện ấy là để nói điều gì.",
+            "sua_ngan": "thêm một câu: truyện kể chuyện ấy là để nói điều gì"
+          },
+          {
+            "ten": "Dẫn chữ trong truyện",
+            "diem": 1,
+            "dat": "ý nào cũng có chữ chép từ truyện, đặt trong ngoặc kép, chép đúng.",
+            "chua": "chỉ kể lại bằng lời mình, không có chữ nào của truyện.",
+            "khen": "Con nhặt chi tiết trong truyện rất trúng.",
+            "sua": "Con mở lại truyện, chép thêm vài chữ làm chứng nhé.",
+            "sua_ngan": "mở lại truyện, chép thêm vài chữ làm chứng"
+          },
+          {
+            "ten": "Hay ở chỗ nào",
+            "diem": 1,
+            "dat": "chỉ ra một chi tiết đắt hoặc một cách kể, nói rõ hay nhờ đâu.",
+            "chua": "khen “hấp dẫn, lôi cuốn” mà không chỉ ra chỗ nào.",
+            "khen": "Con chỉ ra chỗ hay rất đúng, bố mẹ đọc cũng thấy hay theo.",
+            "sua": "Con chọn một chi tiết rồi nói rõ nó hay nhờ đâu nhé.",
+            "sua_ngan": "chọn một chi tiết rồi nói rõ nó hay nhờ đâu"
+          },
+          {
+            "ten": "Câu, chữ",
+            "diem": 0.5,
+            "dat": "câu có dấu chấm, sai dưới năm lỗi chính tả, chữ đọc được.",
+            "chua": "viết dài không chấm, hoặc sai nhiều lỗi chính tả.",
+            "khen": "Câu gọn, chữ rõ, bố mẹ đọc rất dễ.",
+            "sua": "Con đọc to lại, chỗ nào ngắt hơi thì đặt dấu chấm.",
+            "sua_ngan": "đọc to lại, chỗ nào ngắt hơi thì đặt dấu chấm"
+          }
+        ],
+        "de": [
+          {
+            "hoi": "Viết bài văn phân tích truyện “Cái bát thứ năm”.",
+            "doc": true,
+            "phe": [
+              {
+                "ten": "Cái bát thứ năm",
+                "mau": [
+                  [
+                    "Có những thứ để không mà lại đầy ắp.",
+                    "Đọc truyện ngắn “Cái bát thứ năm”, em nghĩ thế về một cái bát chẳng ai ăn.",
+                    "Từ một cái bát, truyện cho em thấy tình thương có thể lan xa tới đâu."
+                  ],
+                  [
+                    "Truyện nói về tình thương lan từ người nhà sang người ngoài.",
+                    "Anh Hai ở đảo xa, tối nào mẹ cũng dọn bát chờ anh. Rồi một đêm mưa, chỗ của anh thành chỗ cho chú thợ điện ướt sũng: “Bát có sẵn rồi đây.”",
+                    "Chi tiết ấy cho thấy vì thương con mình xa nhà nên mẹ thương luôn con của người khác. Chữ “có sẵn” còn làm chú khỏi ngại, như thể cả nhà vẫn đợi chú."
+                  ],
+                  [
+                    "Đắt nhất trong truyện là chính cái bát dọn thừa.",
+                    "Đầu truyện, bạn nhỏ rửa nó mà “tức lắm”. Cuối truyện, cũng cái bát ấy, bạn “rửa kĩ nhất”.",
+                    "Cái bát không đổi, chỉ có lòng người rửa bát là đã khác. Bỏ cái bát đi thì không còn chuyện tức, cũng chẳng có chỗ nào cho người lạ ngồi vào."
+                  ],
+                  [
+                    "Về đặc sắc nghệ thuật, truyện hay nhờ được kể bằng lời của bạn nhỏ, người lúc đầu chưa hiểu gì.",
+                    "Bạn hỏi “Anh có về đâu mà mẹ cứ dọn!”, còn mẹ chỉ đáp “mẹ quen tay”.",
+                    "Nhờ thế, người đọc cũng thắc mắc như bạn, rồi tự mình hiểu ra mà chẳng cần ai giảng. Nếu mẹ là người kể, ta đã biết hết từ câu đầu."
+                  ],
+                  [
+                    "Một cái bát trống mà giữ được chỗ cho cả một người đi xa.",
+                    "Đọc xong, em nhớ chị em đang đi học xa. Tối nay dọn mâm, em sẽ chụp mâm cơm gửi cho chị."
+                  ]
+                ]
+              }
+            ]
+          },
+          {
+            "hoi": "Viết bài văn phân tích truyện “Nồi canh đầu tiên”.",
+            "doc": "Hôm ấy mẹ về muộn, tôi vào bếp. Lần đầu tiên trong đời, tôi tự nấu được một nồi canh.\nCả nhà ngồi vào mâm. Bố húp một thìa, dừng lại một chút, rồi gật gù:\n– Canh đậm đà đấy!\nBà nội xin thêm bát nữa. Mẹ chan tới giọt cuối cùng. Tới lượt tôi thì nồi đã sạch trơn. Không được miếng nào mà tôi sướng rơn.\nNửa đêm, nghe tiếng lạch cạch dưới bếp, tôi rón rén xuống xem. Bố đang đứng uống nước, uống liền hai cốc. Một lát sau, mẹ ra, cũng rót một cốc đầy. Rồi bà nội lò dò tới, tay cầm sẵn cái cốc không. Ba người nhìn nhau, bịt miệng cười, rung cả vai.\nĐợi mọi người đi ngủ, tôi mở cái nồi chưa rửa, quệt ngón tay vào đáy, đưa lên miệng. Mặn chát!\nSáng hôm sau, trên bàn có mẩu giấy, chữ của bố: “Chiều nay con lại nấu canh nhé!”\nCạnh mẩu giấy là một ấm nước to, đầy tới miệng.",
+            "phe": [
+              {
+                "ten": "Nồi canh đầu tiên",
+                "mau": [
+                  [
+                    "Có những lời khen không thật mà nghe xong chỉ thấy thương.",
+                    "Truyện ngắn “Nồi canh đầu tiên” kể về một lời khen như thế, bên một nồi canh nấu hỏng.",
+                    "Đọc xong, em hiểu có khi người nhà thương nhau chỉ bằng cách lặng lẽ ăn cho hết."
+                  ],
+                  [
+                    "Truyện nói về tình thương của cả nhà dành cho một đứa trẻ mới tập làm việc.",
+                    "Canh mặn chát mà bố vẫn khen “đậm đà”, bà nội “xin thêm bát nữa”, còn mẹ thì “chan tới giọt cuối cùng”.",
+                    "Chi tiết ấy cho thấy không ai bảo ai mà cả nhà cùng giấu chung một bí mật. Họ ăn hết không phải vì canh ngon, mà để người nấu khỏi buồn, lần sau còn dám vào bếp."
+                  ],
+                  [
+                    "Đắt nhất trong truyện là ấm nước “đầy tới miệng” ở câu cuối.",
+                    "Đêm trước, ba người lớn khát quá, phải lần lượt xuống bếp uống nước. Vậy mà sáng ra, bố vẫn viết: “Chiều nay con lại nấu canh nhé!”",
+                    "Ấm nước nói hộ điều bố không viết ra: con cứ nấu đi, mặn mấy cả nhà cũng ăn. Bỏ ấm nước ấy, mẩu giấy chỉ còn là một lời nhờ nấu canh."
+                  ],
+                  [
+                    "Về đặc sắc nghệ thuật, truyện hay nhờ để chính bạn nhỏ nấu canh kể lại.",
+                    "Lúc đầu bạn “sướng rơn” vì thấy nồi sạch trơn, mãi tới khi “quệt ngón tay vào đáy” mới biết canh “mặn chát”.",
+                    "Nhờ thế, người đọc cũng bị giấu như bạn, rồi cùng bạn vỡ lẽ. Em bật cười trước, một lúc sau mới thấy cay cay ở mũi."
+                  ],
+                  [
+                    "Nồi canh đầu tiên thì mặn, mà bữa cơm hôm ấy lại ngọt.",
+                    "Hôm nào em bé nhà em bưng ra món gì nó tự làm, em sẽ ăn cho hết. Ăn xong, em lặng lẽ đi rót một cốc nước là được."
+                  ]
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,287 @@
+{
+  "id": "thi-vb",
+  "ten": "Bài thi Viết bài",
+  "de": [
+    {"tu":["vb1"],"cau":[1,1,0]},
+    {"tu":["vb2"],"cau":[1,1,0]},
+    {"tu":["vb3"],"cau":[0,1,0]},
+    {"tu":["vb4"],"cau":[1,0,0]},
+    {"tu":["vb5"],"cau":[1,3,1]},
+    {"tu":["vb6"],"cau":[0,1,0]},
+    {"tu":["vb7"],"cau":[0,1,0]},
+    {"tu":["vb6","vb7"],"cau":[0,0,1]},
+    {"tu":["vb8"],"cau":[1,1,0]},
+    {"tu":["vb9"],"cau":[1,1,0]},
+    {"tu":["thi-vb"],"cau":[0,0,2]}
+  ],
+  "y": [
+    {
+      "id": "a",
+      "ten": "Đề này đi lối nào",
+      "ghi_nho": [
+        "Chữ đầu đề cho biết lối đi: **kể, tả, tán thành, phản đối, phân tích, giới thiệu, tường trình**.",
+        "Mỗi loại bài cần một kiểu **bằng chứng** riêng: chuyện thật, chữ trong truyện, câu thơ, hay giờ giấc.",
+        "Cùng một chuyện, viết cho người khác, để làm việc khác, thì **viết khác**."
+      ],
+      "cau": [
+        {
+          "id": "a1",
+          "dang": "ghep",
+          "muc": 3,
+          "de": "Bốn bài cùng nói chuyện **bơi**, mỗi bài cần một kiểu **bằng chứng**. Nối cho đúng.",
+          "cap": [
+            ["Tán thành ý kiến “Nên biết bơi”","Hè trước, em họ em trượt xuống ao, tự bơi vào được"],
+            ["Kiến nghị mở lớp dạy bơi","Khối tám có hơn trăm bạn, mới mười hai bạn biết bơi"],
+            ["Tường trình việc ngã ở bể bơi","Khoảng bốn giờ, ở đầu bể phía nông, bạn Nam trượt chân"],
+            ["Phân tích một bài thơ về bơi","Chữ “quẫy” lặp lại hai lần ở khổ cuối"]
+          ],
+          "goi_y": ["Bài nào cần giờ, chỗ? Bài nào cần chữ của nhà thơ? Bài nào cần con số?"],
+          "giai": ["Nghị luận cần chuyện thật; kiến nghị cần việc chưa ổn, có số; tường trình cần giờ, chỗ; phân tích cần chữ trong bài."],
+          "khac": [
+            {
+              "de": "Bốn bài cùng nói chuyện **cây ở sân trường**, mỗi bài cần một kiểu **bằng chứng**. Nối cho đúng.",
+              "cap": [
+                ["Tán thành ý kiến “Nên trồng cây ở sân trường”","Trưa qua, nhờ bóng bàng mà cả tổ em ngồi học ngoài sân được"],
+                ["Kiến nghị tỉa cành khô","Trong một tuần, hai cành khô đã rơi xuống lối đi"],
+                ["Tường trình việc làm gãy cành","Khoảng chín giờ, ở góc sân sau, em đu gãy một cành"],
+                ["Phân tích một bài thơ về cây bàng","Chữ “ngỡ” đứng đầu khổ hai"]
+              ],
+              "goi_y": ["Bài nào cần giờ, chỗ? Bài nào cần chữ của nhà thơ? Bài nào cần con số?"],
+              "giai": ["Nghị luận cần chuyện thật; kiến nghị cần việc chưa ổn, có số; tường trình cần giờ, chỗ; phân tích cần chữ trong bài."]
+            }
+          ]
+        },
+        {
+          "id": "a2",
+          "dang": "chon",
+          "muc": 3,
+          "de": "Đề: **“Từ câu chuyện một lần em mắc lỗi, hãy bàn về việc dám nhận lỗi.”**\nLối đi nào hợp nhất?",
+          "dung": "Kể gọn chuyện ở mở bài, thân bài nêu lí do nên nhận lỗi",
+          "nhieu": [
+            {"c":"Kể trọn chuyện mắc lỗi, quay chậm ở chỗ rẽ, cuối bài thêm một câu","vi":"Đề hỏi “hãy bàn”. Kể trọn cả bài thì thành bài kể mất rồi."},
+            {"c":"Nêu hai lí do ngay, bỏ chuyện mắc lỗi vì đề này là bài nghị luận","vi":"Đề dặn đi “từ câu chuyện”. Bỏ nó là làm thiếu một nửa lời dặn."}
+          ],
+          "goi_y": ["Gạch đề: “từ câu chuyện”, “hãy bàn”. Chữ nào là việc chính?"],
+          "giai": ["Việc chính là bàn; câu chuyện làm câu Gọi và làm Ví.","Đọc đủ mọi chỗ trong đề mới khỏi lệch."],
+          "khac": [
+            {
+              "de": "Đề: **“Kể lại một lần em được khen, và cho biết lời khen ấy làm em thay đổi thế nào.”**\nLối đi nào hợp nhất?",
+              "dung": "Kể chuyện, quay chậm lúc được khen, kết bằng việc em đã đổi",
+              "nhieu": [
+                {"c":"Nêu hai lí do vì sao mọi người nên khen nhau, mỗi lí do một chuyện","vi":"Đề bảo “kể lại”. Nêu lí do cả bài thì thành bài bàn luận mất rồi."},
+                {"c":"Kể thật kĩ lời khen, còn chuyện thay đổi thì để người đọc tự đoán","vi":"Đề hỏi rõ “thay đổi thế nào”. Bỏ nó là làm thiếu một nửa lời dặn."}
+              ],
+              "goi_y": ["Gạch đề: “kể lại”, “thay đổi thế nào”. Chữ nào là việc chính?"],
+              "giai": ["Việc chính là kể; sự thay đổi là phần kết, cho thấy bằng một việc làm.","Đọc đủ mọi chỗ trong đề mới khỏi lệch."]
+            }
+          ]
+        },
+        {
+          "id": "a3",
+          "dang": "chon",
+          "muc": 3,
+          "de": "Cùng chuyện **con mèo làm đổ lọ hoa**. Câu nào để vào **bản tường trình**?",
+          "dung": "“Bảy giờ, em vào phòng, thấy lọ hoa vỡ dưới sàn, con mèo ngồi trên bàn.”",
+          "nhieu": [
+            {
+              "c": "“Nó ngồi đó, liếm chân, mặt tỉnh bơ, như thể lọ hoa tự nhảy xuống đất.”",
+              "vi": "Câu này có duyên, hợp với bài văn kể. Tường trình chỉ ghi điều nhìn thấy."
+            },
+            {"c":"“Nuôi mèo tập cho ta tính kiên nhẫn, vì chẳng ai giận nó được quá một phút.”","vi":"Câu này là một lí do, hợp với bài bàn luận."}
+          ],
+          "goi_y": ["Tường trình như máy ảnh: giờ nào, thấy gì."],
+          "giai": ["Có giờ, có điều mắt thấy, không đoán ai làm đổ.","Cùng một chuyện, viết để làm gì thì chọn câu như thế."],
+          "khac": [
+            {
+              "de": "Cùng chuyện **mất điện cả ngõ**. Câu nào để vào **bài văn kể**?",
+              "dung": "“Phụt một cái, cả ngõ ồ lên, rồi có tiếng ai cười khúc khích trong bóng tối.”",
+              "nhieu": [
+                {"c":"“Khoảng bảy giờ tối, cả ngõ mất điện, tới tám giờ mười thì có lại.”","vi":"Câu này đúng và gọn như máy ảnh, hợp với bản tường trình."},
+                {"c":"“Thỉnh thoảng mất điện cũng hay, vì cả nhà lại ngồi nói chuyện với nhau.”","vi":"Câu này là một lí do, hợp với bài bàn luận."}
+              ],
+              "goi_y": ["Bài văn kể cần làm người đọc nghe thấy, nhìn thấy."],
+              "giai": ["Có tiếng ồ, tiếng cười trong bóng tối: người đọc như đang đứng đó.","Cùng một chuyện, viết để làm gì thì chọn câu như thế."]
+            }
+          ]
+        },
+        {
+          "id": "a4",
+          "dang": "sap-xep",
+          "muc": 3,
+          "de": "Xếp dàn ý bài **phản đối** ý kiến “Có máy tính rồi, không cần viết tay”.",
+          "buoc": [
+            "Tấm thiệp mẹ viết tay, em còn giữ; có ý kiến như thế, em không đồng tình",
+            "Đúng là gõ máy thì nhanh và sạch",
+            "Trước hết, viết tay phải chậm lại mà nghĩ, nên nhớ lâu hơn",
+            "Quan trọng hơn, nét chữ mang theo cả người viết",
+            "Tấm thiệp ấy không máy nào gõ ra được; tối nay em viết thư cho bà"
+          ],
+          "goi_y": ["Nhận một chỗ đúng rồi mới bẻ.","Hình ảnh ở mở bài quay lại ở kết bài."],
+          "giai": ["Mở bài, Nhận, Bẻ 1, Bẻ 2, Kết bài.","Tấm thiệp mở ra rồi khép lại cả bài."],
+          "khac": [
+            {
+              "de": "Xếp dàn ý bài **phân tích nhân vật** Bách.",
+              "buoc": [
+                "Có người tốt mà lại giả vờ không tốt; Bách trong “Đôi giày của Bách” là như thế",
+                "Trước hết, cậu tinh ý: nhìn đôi giày há mõm rồi “quay mặt đi”",
+                "Không chỉ thế, cậu giúp mà giấu: nói “bị chuột rút” mà chân “bước phăm phăm”",
+                "Truyện để người kể hiểu lầm Bách, rồi tự hiểu ra",
+                "Đôi giày cho mượn một trận, còn cách cho thì em nhớ mãi"
+              ],
+              "goi_y": ["Hai nét rồi mới tới cách viết.","“Không chỉ thế” đứng sau “Trước hết”."],
+              "giai": ["Mở bài, Nét 1, Nét 2, Cách viết, Kết bài.","Nét nào cũng có chữ của truyện làm chứng."]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "b",
+      "ten": "Sửa bài của bạn",
+      "ghi_nho": [
+        "Đọc bài của bạn thì hỏi: đang **làm việc gì**, và câu này có làm việc ấy không?",
+        "Lỗi hay gặp: **kể lại** khi phải phân tích, **khen suông**, **rút lui** ở kết bài, **đoán** trong tường trình.",
+        "Sửa chỗ **thiếu hẳn** trước, chỗ chưa hay sau."
+      ],
+      "cau": [
+        {
+          "id": "b1",
+          "dang": "tim-loi",
+          "muc": 3,
+          "khong_kiem": true,
+          "de": "Bài tán thành ý kiến “Nên nuôi một con vật”. Dòng nào **làm yếu** cả bài?",
+          "dong": [
+            "Trước hết, nuôi một con vật thì học được cách chăm người khác.",
+            "Con chó nhà em ốm, em thức đút cháo cho nó tới khuya.",
+            "Quan trọng hơn, nó làm cả nhà nói chuyện với nhau nhiều hơn.",
+            "Nhưng nuôi cũng bẩn và tốn, nên có lẽ không nuôi thì hơn."
+          ],
+          "sai": 3,
+          "sua": "Tối nào cả nhà cũng tranh nhau kể hôm nay nó vừa nghịch gì.",
+          "vi": ["Dòng này nêu lí do thứ nhất.","Dòng này là chuyện thật làm chứng.","Dòng này nêu lí do thứ hai, khác lí do trên.",null],
+          "goi_y": ["Đề bảo tán thành. Dòng nào đứng về bên kia?"],
+          "giai": ["Đang tán thành mà “không nuôi thì hơn” là rút lui.","Lí do thứ hai lại đang thiếu một chuyện thật, thay vào đó là vừa."],
+          "khac": [
+            {
+              "de": "Bài phân tích bài thơ “Thu điếu”. Dòng nào **làm yếu** cả bài?",
+              "dong": [
+                "Cảnh thu trong bài nhỏ và lặng.",
+                "Có ao, có thuyền, có sóng, có lá vàng bay trước gió.",
+                "Vần “eo” đọc lên miệng cứ khép nhỏ lại, làm cái ao như bé thêm.",
+                "Phải lặng lắm thì mới nghe ra tiếng cá đớp dưới chân bèo."
+              ],
+              "sai": 1,
+              "sua": "“Bé tẻo teo”, “hơi gợn tí”: thứ gì cũng khẽ khàng.",
+              "vi": ["Dòng này nêu ý về cảnh.",null,"Dòng này dừng ở vần thơ, nói nó làm được gì.","Dòng này nói điều người viết nhận ra."],
+              "goi_y": ["Đề bảo phân tích. Dòng nào chỉ đếm lại những thứ có trong thơ?"],
+              "giai": ["Kể ra ao, thuyền, sóng, lá là diễn thơ ra văn xuôi.","Thay bằng chữ đắt của bài thơ."]
+            }
+          ]
+        },
+        {
+          "id": "b2",
+          "dang": "chon",
+          "muc": 3,
+          "de": "Bài kể của Hà: mở bài ba câu, “Trước” **mười bốn câu**, chỗ rẽ **một câu**: “Thế rồi em bị lạc, may mà gặp chú công an.”\nCô khuyên Hà thế nào?",
+          "dung": "Rút “Trước” còn ba, bốn câu, dành chỗ quay chậm lúc bị lạc",
+          "nhieu": [
+            {"c":"Giữ nguyên, thêm một đoạn nêu hai lí do trẻ em không nên đi một mình","vi":"Đang là bài kể. Thêm đoạn lí do vào giữa thì thành hai bài dính nhau."},
+            {"c":"Bỏ hẳn “Trước”, vào thẳng câu bị lạc cho nhanh","vi":"Mất phần trước thì người đọc không biết em đang ở đâu, đang nghĩ gì."}
+          ],
+          "goi_y": ["Chỗ nào người đọc muốn xem kĩ nhất?"],
+          "giai": ["Lúc bị lạc là lúc hồi hộp nhất mà lại kể có một câu.","Trước thì lướt, tới chỗ rẽ thì quay chậm."],
+          "khac": [
+            {
+              "de": "Bài bàn về thói trễ hẹn của Nam: “Hại gì” **mười hai câu**, còn “Sửa thế nào” **một câu**: “Vì vậy phải có ý thức hơn.”\nCô khuyên Nam thế nào?",
+              "dung": "Rút “Hại gì” còn ba, bốn câu, thêm một cách sửa làm được ngay",
+              "nhieu": [
+                {"c":"Giữ nguyên, thêm vào kết bài một câu thật mạnh: “Hãy tránh xa thói xấu ấy!”","vi":"Câu hô ấy vẫn chưa cho ai biết phải làm gì."},
+                {"c":"Bỏ hẳn “Hại gì”, vì trễ hẹn có hại thì ai cũng biết rồi","vi":"Không nói hại thì người ta chẳng thấy cần sửa."}
+              ],
+              "goi_y": ["“Có ý thức hơn” thì ngày mai làm gì?"],
+              "giai": ["Kể hại mười hai câu nghe như bị mắng.","Một việc như đặt chuông sớm mười lăm phút thì giúp được người ta hơn."]
+            }
+          ]
+        },
+        {
+          "id": "b3",
+          "dang": "chon",
+          "muc": 3,
+          "de": "Lan viết ở kết bài **phân tích nhân vật Sơn**: “Tóm lại, em hoàn toàn đồng ý rằng chúng ta nên giúp đỡ người nghèo vì hai lí do trên.”\nLan **lẫn** ở đâu?",
+          "dung": "Lẫn sang bài bàn ý kiến, quên mất cậu bé Sơn",
+          "nhieu": [
+            {"c":"Lẫn sang bài văn kể, vì có câu nói lên lòng mình","vi":"Câu này không kể chuyện gì cả. Em để ý chữ “đồng ý”, “hai lí do”."},
+            {"c":"Không lẫn, chỉ cần bỏ hai chữ “Tóm lại” là được","vi":"Bỏ “Tóm lại” rồi thì câu vẫn chưa nói gì tới Sơn."}
+          ],
+          "goi_y": ["“Đồng ý”, “lí do” là chữ của loại bài nào?"],
+          "giai": ["Kết bài phân tích phải chốt về nhân vật, rồi mới tới lòng em.","Thử: “Cái áo bông trả lại rồi, mà hơi ấm Sơn cho thì còn.”"],
+          "khac": [
+            {
+              "de": "Minh viết ở kết **bản kiến nghị** thay bóng đèn ngõ: “Kỉ niệm về con ngõ tối ấy sẽ theo em suốt đời.”\nMinh **lẫn** ở đâu?",
+              "dung": "Lẫn sang bài văn kể, quên mất lời mong được giải quyết",
+              "nhieu": [
+                {"c":"Lẫn sang bản tường trình, vì có nhắc chuyện đã qua","vi":"Tường trình cũng không kết như thế: nó cần lời cam đoan."},
+                {"c":"Không lẫn, chỉ cần thêm chữ kí ở dưới là được","vi":"Có chữ kí rồi thì người đọc vẫn chưa thấy lời mong của Minh."}
+              ],
+              "goi_y": ["“Kỉ niệm”, “theo em suốt đời” là chữ của loại bài nào?"],
+              "giai": ["Kiến nghị nhìn tới việc cần làm, không ngoái lại kỉ niệm.","Thử: “Chúng em rất mong bác xem xét sớm.”"]
+            }
+          ]
+        },
+        {
+          "id": "b4",
+          "dang": "chon",
+          "muc": 3,
+          "de": "Bài **phản đối** ý kiến “Con gái thì đá bóng làm gì” có đoạn: “Đúng là ít bạn gái đá bóng. Đúng là đá bóng dễ ngã. Đúng là con gái chân yếu hơn.”\nĐoạn này nên **sửa thế nào**?",
+          "dung": "Giữ một câu “Đúng là”, rồi “Nhưng” và đưa ra một bạn gái đá hay",
+          "nhieu": [
+            {"c":"Thêm một câu “Đúng là” nữa cho người đọc thấy mình thật công bằng","vi":"Nhận ba câu đã là nhiều quá. Thêm nữa thì thành bài tán thành."},
+            {"c":"Bỏ hết, thay bằng: “Ai nói câu ấy là người lạc hậu, không biết gì.”","vi":"Thế là quay sang bẻ người, ý kiến thì vẫn nguyên."}
+          ],
+          "goi_y": ["Nhận mấy câu là đủ? Bao giờ thì bẻ?"],
+          "giai": ["Nhận một câu là đủ công bằng, bẻ thì cần chuyện thật.","Một bạn gái ghi bàn thì bẻ được chữ “làm gì”."],
+          "khac": [
+            {
+              "de": "Bài **tán thành** ý kiến “Nên học thuộc thơ” có đoạn: “Trước hết, thuộc thơ rất có ích. Hơn nữa, thuộc thơ rất bổ ích. Cuối cùng, thuộc thơ rất hữu ích.”\nĐoạn này nên **sửa thế nào**?",
+              "dung": "Giữ một ý, nói rõ ích ở đâu, rồi kể một lần thuộc thơ được việc",
+              "nhieu": [
+                {"c":"Đổi “hữu ích” thành “tuyệt vời” để ba câu khỏi lặp chữ với nhau","vi":"Đổi chữ thì vẫn là một điều nói ba lần, chưa ai biết ích ở đâu."},
+                {
+                  "c": "Thêm câu “Đúng là học thuộc thơ thì mệt và hay quên” cho công bằng",
+                  "vi": "Câu ấy không sai, nhưng chỗ hỏng là ba câu trùng ý. Thêm nó vào thì vẫn hỏng."
+                }
+              ],
+              "goi_y": ["Ba câu nói mấy điều? Có câu Rõ, câu Ví nào chưa?"],
+              "giai": ["“Có ích, bổ ích, hữu ích” là một.","Lí, Rõ, Ví: ích ở đâu, nhờ đâu, chuyện nào làm chứng."]
+            }
+          ]
+        },
+        {
+          "id": "b5",
+          "dang": "chon",
+          "muc": 3,
+          "de": "Mở bài của Nam, đề **phân tích “Vịnh tiến sĩ giấy”**: “Trong cuộc sống, ai cũng thích được khen. Khen làm ta vui. Vì thế chúng ta nên khen nhau nhiều hơn.”\nCần **sửa gì trước nhất**?",
+          "dung": "Kéo về đề: nhắc bài thơ, tác giả, và lời khen mà hoá ra chê",
+          "nhieu": [
+            {"c":"Thêm một câu tả Nguyễn Khuyến đang ngồi câu cá ở ao thu","vi":"Đấy là chuyện của “Thu điếu”. Mở bài này đang thiếu tên bài thơ của đề."},
+            {"c":"Đổi “Trong cuộc sống” thành một câu hỏi cho người đọc tò mò","vi":"Có câu hỏi hay thì bài vẫn chưa nói tới bài thơ nào."}
+          ],
+          "goi_y": ["Đọc xong ba câu, em có biết đề là gì không?"],
+          "giai": ["Mở bài cần Gọi, Đề, Ý. Nam mới có Gọi, lại rẽ sang khuyên khen nhau.","Từ “khen” bắc sang “khen mà chê” là vào đúng bài thơ."],
+          "khac": [
+            {
+              "de": "Mở bài của Hà, đề **kể một chuyến đi đáng nhớ**: “Đi lại rất có ích. Thứ nhất, đi thì mở mang. Thứ hai, đi thì khoẻ người.”\nCần **sửa gì trước nhất**?",
+              "dung": "Kéo về đề: chuyến đi nào, hồi nào, giờ nhớ lại thấy sao",
+              "nhieu": [
+                {"c":"Thêm “Thứ ba, đi thì có nhiều bạn mới” cho đủ ba điều có ích","vi":"Thêm điều có ích thì bài càng thành bài bàn luận."},
+                {"c":"Đổi “Thứ nhất, thứ hai” thành “Trước hết, hơn nữa” cho hay","vi":"Đổi chữ nối thì vẫn chưa có chuyến đi nào."}
+              ],
+              "goi_y": ["Đọc xong ba câu, em có biết Hà đi đâu không?"],
+              "giai": ["Đề bảo kể, mà Hà đang nêu lí do.","Mở bài kể cần câu Gọi, chuyến đi nào, và giờ nhớ lại thấy sao."]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

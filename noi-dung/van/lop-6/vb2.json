@@ -1,0 +1,1669 @@
+{
+  "id": "vb2",
+  "ten": "Kể một trải nghiệm",
+  "lop": 6,
+  "sgk": "Ngữ văn 6, tập một, Bài 1, Bài 3; Ngữ văn 8, tập một, Bài 1",
+  "mo_ta": "Chọn chuyện nhỏ có chỗ rẽ, quay chậm chỗ hay nhất, kể chuyến đi mà không như giờ tàu.",
+  "y": [
+    {
+      "id": "a",
+      "ten": "Chọn một chuyện nhỏ của mình",
+      "giang": [
+        {
+          "xoa": true,
+          "noi": "Đề bảo: kể lại một trải nghiệm của em. Nam cắn bút nửa tiếng, rồi kêu lên: em có gặp cướp biển bao giờ đâu mà kể!",
+          "bang": "Đề: Kể lại một **trải nghiệm** của em.\nNam: “Em chẳng có cái nào cả!”",
+          "dang": "chao"
+        },
+        {
+          "xoa": true,
+          "noi": "Em thấy Nam nói có đúng không?",
+          "bang": "Phải gặp cướp biển mới có chuyện để kể?",
+          "doan": true,
+          "chon": ["Đúng, chuyện thường ai thèm đọc","Không, chuyện nhỏ cũng kể được"],
+          "dap": [
+            "Nhiều bạn cũng nghĩ thế. Lát nữa cô kể một chuyện bằng hai nghìn đồng, em xem có thèm đọc không nhé.",
+            "Cô cũng nghĩ như em. Nhưng chuyện nhỏ nào thì đáng kể? Mình đi tìm nhé."
+          ],
+          "dang": "nghi"
+        },
+        {
+          "xoa": true,
+          "noi": "Em đọc hai chuyện này. Chuyện nào to hơn, chuyện nào làm em muốn nghe tiếp?",
+          "cot": [
+            "**Chuyện 1**\nEm đi Đà Nẵng bốn ngày. Khách sạn cao mười tầng. Rồi em về.",
+            "**Chuyện 2**\nEm lấy trộm hai nghìn của bà để mua kẹo. Tối, bà dúi cho em hai nghìn: “Mai mua kẹo mà ăn.”"
+          ],
+          "cho": 8,
+          "dang": "nghi"
+        },
+        {
+          "xoa": true,
+          "noi": "Chuyện một to thật, nhưng đi rồi về, có gì xảy ra đâu. Chuyện hai có mỗi hai nghìn, mà tới lúc bà dúi tiền, mình khựng lại.",
+          "bang": "Bà dúi cho em hai nghìn:\n“Mai mua kẹo mà ăn.”"
+        },
+        {
+          "xoa": true,
+          "noi": "Chỗ làm mình khựng lại ấy, cô gọi là chỗ rẽ. Trước đó em nghĩ một kiểu, qua chỗ ấy em nghĩ kiểu khác hẳn.",
+          "bang": "**Trước:** “Lấy có tí, bà chẳng biết đâu.”\n**Chỗ rẽ:** bà dúi cho hai nghìn\n**Sau:** ngậm cái kẹo mà thấy đắng ngắt"
+        },
+        {
+          "xoa": true,
+          "noi": "Vậy trải nghiệm chẳng cần to. Đó là chuyện của chính em, em xưng em hoặc tôi mà kể. Có một chỗ rẽ, và xong chuyện thì em khác đi một chút.",
+          "bang": "**Trải nghiệm:** chuyện của chính em\ncó một **chỗ rẽ**, xong thì **em khác trước**\nkể bằng **ngôi thứ nhất**: xưng “em” hoặc “tôi”"
+        },
+        {
+          "xoa": true,
+          "noi": "Tìm nó ở đâu? Em mở bốn ngăn kéo này ra. Ngăn nào cũng có chuyện, chỉ tại lâu rồi mình không mở.",
+          "bang": "**Lần đầu** em làm một việc\n**Lần lỡ** làm sai\n**Lần được** ai đó giúp\n**Lần tưởng** thế này, hoá ra thế kia"
+        },
+        {
+          "xoa": true,
+          "noi": "Cô mở ngăn đầu tiên nhé. Hồi bé, lần đầu cô đi chợ một mình, cầm mớ rau rồi mới biết rơi mất tiền. Cô ghi dàn ý, vài chữ thôi.",
+          "hinh": {
+            "loai": "vo",
+            "dong": ["Lần đầu đi chợ một mình.","Mẹ đưa tiền, đi đường oai lắm.","Cầm mớ rau, sờ túi: mất tiền!","Bà bán rau cho nợ, về kể với mẹ.","Có người lạ tin mình."],
+            "nhan": ["Mở bài","Trước","Chỗ rẽ","Sau","Kết bài"],
+            "sang": [2]
+          }
+        },
+        {
+          "xoa": true,
+          "noi": "Cô còn nhớ hôm sau đi chợ, bị con ngỗng đuổi chạy tụt cả dép. Vui quá, cô thêm vào đây được không em?",
+          "hinh": {
+            "loai": "vo",
+            "dong": ["Cầm mớ rau, sờ túi: mất tiền!","Bà bán rau cho nợ, về kể với mẹ.","Hôm sau, bị ngỗng đuổi tụt cả dép.","Có người lạ tin mình."],
+            "nhan": ["Chỗ rẽ","Sau","?","Kết bài"],
+            "sang": [2]
+          },
+          "cho": 5,
+          "dang": "nghi"
+        },
+        {
+          "xoa": true,
+          "noi": "Tiếc lắm, nhưng cô gạch. Con ngỗng là chuyện khác, có chỗ rẽ khác. Một bài kể một chuyện thôi, con ngỗng để dành bài sau.",
+          "hinh": {
+            "loai": "vo",
+            "dong": ["Cầm mớ rau, sờ túi: mất tiền!","Bà bán rau cho nợ, về kể với mẹ.","~~Hôm sau, bị ngỗng đuổi tụt cả dép.~~","Có người lạ tin mình."],
+            "nhan": ["Chỗ rẽ","Sau","","Kết bài"]
+          }
+        },
+        {
+          "xoa": true,
+          "noi": "Đến lượt em. Trong ba chuyện này, chuyện nào có chỗ rẽ?",
+          "bang": "Chuyện nào có **chỗ rẽ**?",
+          "chon": ["Hè này em được xem rất nhiều phim hay","Chê áo cũ, đêm thấy mẹ ngồi khâu lại nó","Sáng dậy, đánh răng, ăn xôi rồi đi học"],
+          "dung": 1,
+          "khen": "Đúng chuyện ấy! Thấy mẹ khâu dưới đèn, ai còn dám chê cái áo nữa.",
+          "khen_lai": "Em tìm thấy rồi. Trước thì chê, sau thì thương, chỗ rẽ nằm ngay giữa.",
+          "sua": [
+            "Xem nhiều thì vui thật, nhưng trước với sau vẫn y như nhau. Em tìm chuyện có lúc phải khựng lại.",
+            null,
+            "Ngày nào chẳng thế. Em tìm chuyện mà xong rồi, mình nghĩ khác lúc đầu nhé."
+          ]
+        },
+        {
+          "xoa": true,
+          "noi": "Dặn em một điều. Đừng bịa mình cứu người, nhặt được ví. Cô giáo đọc ba mươi bài thì gặp hai chục cái ví rồi.",
+          "bang": "~~Em nhặt được cái ví mười triệu…~~\nChuyện thật, nhỏ, **chỉ mình em có**"
+        },
+        {
+          "xoa": true,
+          "noi": "Thế là em có cách tìm chuyện rồi. Mở ngăn kéo, tìm chỗ rẽ, ghi năm dòng. Giờ em lập dàn ý cho chuyện của em, bài sau mình viết cả bài.",
+          "bang": "**Mở bài → Trước → Chỗ rẽ → Sau → Kết bài**",
+          "dang": "leo"
+        }
+      ],
+      "ghi_nho": [
+        "Trải nghiệm đáng kể là chuyện **của chính em**, có một **chỗ rẽ**, xong thì **em khác trước**.",
+        "Bí chuyện thì nhớ: **lần đầu**, **lần lỡ**, **lần được giúp**, **lần tưởng nhầm**.",
+        "Một bài kể **một chuyện**. Việc thuộc chuyện khác thì gạch."
+      ],
+      "cau": [
+        {
+          "id": "a1",
+          "dang": "ghep",
+          "muc": 1,
+          "de": "Bài kể về lần đầu em tập bơi. Nối mỗi phần với việc của nó.",
+          "cap": [
+            ["**Trước**","Đứng trên bờ, em sợ nước, viện cớ đau bụng."],
+            ["**Chỗ rẽ**","Em trượt chân, uống một ngụm, rồi thấy mình nổi!"],
+            ["**Sau**","Em xin chú dạy thêm mười phút nữa."],
+            ["**Kết bài**","Giờ gặp việc gì sợ, em lại nhớ cái bể bơi ấy."]
+          ],
+          "goi_y": ["Tìm lúc em đang nghĩ một kiểu bỗng nghĩ kiểu khác: đó là chỗ rẽ."],
+          "giai": ["Trước thì sợ, sau thì xin học thêm. Ở giữa là lúc thấy mình nổi.","Kết bài nói điều còn lại tới bây giờ."],
+          "khac": [
+            {
+              "de": "Bài kể về lần em cãi nhau với Hà. Nối mỗi phần với việc của nó.",
+              "cap": [
+                ["**Trước**","Em đinh ninh Hà lấy bút của em, giận không thèm nhìn."],
+                ["**Chỗ rẽ**","Cái bút rơi ra từ gấu áo khoác của chính em."],
+                ["**Sau**","Em chạy sang bàn Hà, lắp bắp mãi mới xin lỗi được."],
+                ["**Kết bài**","Từ hôm ấy, em tìm ba lần rồi mới dám hỏi ai."]
+              ],
+              "goi_y": ["Tìm lúc em đang nghĩ một kiểu bỗng nghĩ kiểu khác: đó là chỗ rẽ."],
+              "giai": ["Trước thì giận bạn, sau thì xin lỗi. Ở giữa là lúc cái bút rơi ra.","Kết bài nói điều còn lại tới bây giờ."]
+            }
+          ]
+        },
+        {
+          "id": "a2",
+          "dang": "chon",
+          "muc": 1,
+          "de": "Chuyện nào có **chỗ rẽ**, đáng kể nhất?",
+          "dung": "Em tưởng bác Tư khó tính, tới hôm bác lén vá xe cho em",
+          "nhieu": [
+            {"c":"Chủ nhật nào em cũng sang nhà bác Tư xem đánh cờ rồi về","vi":"Chuyện này tuần nào cũng thế, trước với sau chẳng có gì khác."},
+            {"c":"Bác Tư cao, gầy, tóc bạc, thích uống trà buổi sáng","vi":"Đây là tả bác Tư, chưa có việc gì xảy ra cả."}
+          ],
+          "goi_y": ["Chuyện nào có “tưởng thế này, hoá ra thế kia”?"],
+          "giai": ["Trước thì tưởng bác khó tính, sau thì biết bác tốt bụng.","Chỗ rẽ là lúc thấy bác vá xe."],
+          "khac": [
+            {
+              "dung": "Em khoe không sợ ma, tới lúc cái áo mưa ngoài hiên động đậy",
+              "nhieu": [
+                {"c":"Tối nào cả nhà em cũng ra hiên ngồi hóng mát, rồi vào đi ngủ","vi":"Chuyện này tối nào cũng thế, trước với sau chẳng có gì khác."},
+                {"c":"Hiên nhà em rộng, lát gạch đỏ, mẹ treo ở đó hai giỏ hoa lan","vi":"Đây là tả cái hiên, chưa có việc gì xảy ra cả."}
+              ],
+              "goi_y": ["Chuyện nào có “tưởng thế này, hoá ra thế kia”?"],
+              "giai": ["Trước thì khoe gan, sau thì hét ầm lên vì một cái áo mưa.","Chỗ rẽ là lúc cái áo động đậy."]
+            }
+          ]
+        },
+        {
+          "id": "a3",
+          "dang": "chon",
+          "muc": 2,
+          "de": "Em đọc chuyện của Minh:\n“**1.** Minh giữ hàng cho lớp, cứ đứng trên bậc mà quát. **2.** Một em lớp dưới bịt tai, hỏi: “Sao anh ồn nhất thế ạ?” **3.** Minh im bặt, bước xuống, đứng nghiêm. **4.** Từng bạn một, im lặng xếp theo.”\n**Chỗ rẽ** nằm ở việc nào?",
+          "dung": "Việc 2",
+          "nhieu": [
+            {"c":"Việc 1","vi":"Đây là lúc bắt đầu, Minh vẫn quát như mọi hôm."},
+            {"c":"Việc 3","vi":"Minh đổi cách rồi, nhưng vì sao mà đổi? Có một việc xảy ra ngay trước đó."},
+            {"c":"Việc 4","vi":"Đây là kết quả, có được nhờ Minh đã đổi cách."}
+          ],
+          "goi_y": ["Việc nào làm Minh khựng lại?"],
+          "giai": ["Đang quát mà bị một em bé hỏi thế, Minh mới biết mình ồn nhất.","Từ đấy, mọi thứ quay sang hướng khác."],
+          "khac": [
+            {
+              "de": "Em đọc chuyện của Hà:\n“**1.** Hà ghét món canh mướp đắng của bà. **2.** Hà đổ trộm bát canh ra gốc cây. **3.** Hà nghe bà khoe với bác hàng xóm: “Cháu tôi thích canh tôi nấu lắm.” **4.** Bữa sau, Hà húp hết bát canh.”\n**Chỗ rẽ** nằm ở việc nào?",
+              "dung": "Việc 3",
+              "nhieu": [
+                {"c":"Việc 1","vi":"Đây là lúc bắt đầu, Hà chưa có gì khác cả."},
+                {"c":"Việc 2","vi":"Ở việc này Hà vẫn đang ghét món canh như trước."},
+                {"c":"Việc 4","vi":"Đây là kết quả, có được nhờ một điều Hà nghe thấy trước đó."}
+              ],
+              "goi_y": ["Tới việc nào thì Hà bắt đầu nghĩ khác?"],
+              "giai": ["Nghe bà khoe, Hà hiểu bà vui vì tưởng cháu thích.","Từ đấy, Hà mới húp hết bát canh."]
+            }
+          ]
+        },
+        {
+          "id": "a4",
+          "dang": "sap-xep",
+          "muc": 2,
+          "de": "Xếp thành **dàn ý** cho chuyện “Lần đầu em ở nhà một mình”.",
+          "buoc": [
+            "Mở bài: buổi tối ấy, em bảy tuổi, nhà chỉ có mình em",
+            "Trước: bố mẹ vừa đi, em bật ti vi, thấy mình oai như người lớn",
+            "Chỗ rẽ: mất điện, có tiếng cào ở cửa sổ",
+            "Sau: em cầm đèn pin ra xem, hoá ra cành na",
+            "Kết bài: từ đó, sợ cái gì em cũng thử soi đèn vào"
+          ],
+          "goi_y": ["Đang oai thì có chuyện: đó là chỗ rẽ.","Kết bài nói điều còn lại tới bây giờ."],
+          "giai": ["Trước thì oai, tới lúc mất điện thì sợ, soi đèn thì hết sợ.","“Từ đó” là điều còn lại, nên là kết bài."],
+          "khac": [
+            {
+              "de": "Xếp thành **dàn ý** cho chuyện “Con cá vàng của em”.",
+              "buoc": [
+                "Mở bài: năm lớp ba, em có một con cá vàng tên Bơ",
+                "Trước: em thương nó nên cho ăn liền năm bữa một ngày",
+                "Chỗ rẽ: sáng hôm ấy, Bơ nằm im, bụng trắng phơi trên mặt nước",
+                "Sau: bố bảo, cá no quá cũng chết, rồi hai bố con ra vườn chôn nó",
+                "Kết bài: giờ em biết, thương thì phải hỏi xem người ta cần gì"
+              ],
+              "goi_y": ["Đang yên thì có chuyện: đó là chỗ rẽ.","Kết bài nói điều còn lại tới bây giờ."],
+              "giai": ["Trước thì cho ăn thật nhiều, tới lúc cá chết mới hiểu ra.","“Giờ em biết” là điều còn lại, nên là kết bài."]
+            }
+          ]
+        },
+        {
+          "id": "a5",
+          "dang": "tim-loi",
+          "muc": 2,
+          "khong_kiem": true,
+          "de": "Dàn ý kể chuyện “Em làm mất chìa khoá nhà” có một dòng thuộc **chuyện khác**. Dòng nào?",
+          "dong": [
+            "Trước: được giao chìa khoá, em đeo ở cổ, đi đâu cũng khoe",
+            "Chỗ rẽ: về tới cửa, sờ lên cổ, chỉ còn sợi dây",
+            "Hôm trước, em được cô khen viết chữ đẹp",
+            "Sau: em lần lại từng chỗ đã chơi, tìm thấy nó dưới cầu trượt"
+          ],
+          "sai": 2,
+          "sua": "Bỏ dòng ấy",
+          "vi": [
+            "Dòng này cho biết trước đó em oai thế nào, giúp chỗ rẽ hay hơn.",
+            "Dòng này là chỗ rẽ, lúc chuyện xảy ra.",
+            null,
+            "Dòng này kể em xoay xở ra sao sau khi mất chìa."
+          ],
+          "goi_y": ["Bỏ thử từng dòng. Bỏ dòng nào mà chuyện vẫn nguyên?"],
+          "giai": ["Chữ đẹp chẳng dính gì tới cái chìa khoá.","Một bài chỉ kể một chuyện."],
+          "khac": [
+            {
+              "de": "Dàn ý kể chuyện “Lần em nói dối cô giáo” có một dòng thuộc **chuyện khác**. Dòng nào?",
+              "dong": [
+                "Nhà em vừa sơn lại cổng màu xanh",
+                "Trước: em chưa làm bài, bảo cô là để quên vở ở nhà",
+                "Chỗ rẽ: cô bảo: “Nhà em gần, về lấy đi, cô đợi.”",
+                "Sau: em đi tới cổng trường thì quay lại, nói thật với cô"
+              ],
+              "sai": 0,
+              "sua": "Bỏ dòng ấy",
+              "vi": [null,"Dòng này kể em nói dối thế nào, chuyện bắt đầu từ đây.","Dòng này là chỗ rẽ, em không ngờ cô lại đợi.","Dòng này kể em đã làm gì sau đó."],
+              "goi_y": ["Bỏ thử từng dòng. Bỏ dòng nào mà chuyện vẫn nguyên?"],
+              "giai": ["Cổng sơn màu gì cũng chẳng dính tới lời nói dối.","Một bài chỉ kể một chuyện."]
+            }
+          ]
+        },
+        {
+          "id": "a6",
+          "dang": "chon",
+          "muc": 2,
+          "de": "Chuyện: em chê đôi dép mẹ mua, rồi biết hôm ấy mẹ đi bộ về để dành tiền xe.\nXong chuyện, **em khác trước** ở chỗ nào?",
+          "dung": "Em thôi chê, biết nhìn ra công sức của mẹ",
+          "nhieu": [
+            {"c":"Em có thêm một đôi dép mới để đi học hằng ngày","vi":"Đó là món đồ em có thêm, còn trong lòng em khác đi thế nào thì chưa nói."},
+            {"c":"Em biết đường từ chợ về nhà mình khá là xa","vi":"Đường xa là điều để hiểu mẹ mệt. Chỗ khác trước phải là cách em nghĩ về mẹ."}
+          ],
+          "goi_y": ["So lòng em lúc đầu với lúc cuối."],
+          "giai": ["Lúc đầu chê, lúc cuối thương.","Bài kể cần cho người đọc thấy được chỗ đổi ấy."],
+          "khac": [
+            {
+              "de": "Chuyện: em sợ nói trước lớp, hôm bí quá đành kể chuyện con chó nhà mình, cả lớp cười ầm.\nXong chuyện, **em khác trước** ở chỗ nào?",
+              "dung": "Em bớt sợ, biết cứ kể chuyện thật là có người nghe",
+              "nhieu": [
+                {"c":"Em được cả lớp biết là nhà mình có nuôi một con chó rất khôn","vi":"Đó là điều các bạn biết thêm, còn em khác đi thế nào thì chưa nói."},
+                {"c":"Em nhớ ra giờ Văn hôm ấy cả lớp cười to hơn mọi hôm","vi":"Tiếng cười là việc xảy ra. Chỗ khác trước phải là cách em nghĩ về việc nói trước lớp."}
+              ],
+              "goi_y": ["So lòng em lúc đầu với lúc cuối."],
+              "giai": ["Lúc đầu sợ, lúc cuối bớt sợ.","Bài kể cần cho người đọc thấy được chỗ đổi ấy."]
+            }
+          ]
+        },
+        {
+          "id": "a7",
+          "dang": "chon",
+          "muc": 3,
+          "de": "Hà viết: “Hôm ấy em đi thi vẽ. Em vẽ cái cây. Em được giải ba. Em rất vui.”\nBài đủ việc mà đọc xong **quên ngay**. Hà cần thêm gì?",
+          "dung": "Lúc làm đổ màu lên tranh, rồi nghĩ cách vẽ vết ấy thành tổ chim",
+          "nhieu": [
+            {
+              "c": "Tên của tất cả các bạn được giải nhất, giải nhì và giải khuyến khích",
+              "vi": "Thêm tên thì bài dài ra, nhưng Hà vẫn đi thẳng một mạch, chẳng có chỗ nào khựng lại."
+            },
+            {"c":"Vài câu tả hội trường: tường màu gì, có mấy cửa sổ, mấy cái quạt","vi":"Tả thêm phòng thì rõ chỗ, nhưng chuyện vẫn chưa có chỗ rẽ."}
+          ],
+          "goi_y": ["Bài của Hà đi một mạch từ đầu tới cuối. Nó thiếu một chỗ…?"],
+          "giai": ["Đổ màu lên tranh: đang yên thì có chuyện, Hà phải xoay xở.","Có chỗ rẽ rồi, giải ba mới đáng nhớ."],
+          "khac": [
+            {
+              "de": "Nam viết: “Hôm ấy em nấu mì cho em Bi. Em Bi ăn hết. Em rất vui.”\nBài đủ việc mà đọc xong **quên ngay**. Nam cần thêm gì?",
+              "dung": "Lúc lỡ đổ cả gói muối, rồi nghĩ cách chữa bát mì",
+              "nhieu": [
+                {"c":"Tên hãng mì, giá tiền một gói và chỗ mẹ hay mua","vi":"Thêm thế thì bài dài ra, nhưng Nam vẫn đi thẳng một mạch, chẳng có chỗ nào khựng lại."},
+                {"c":"Vài câu tả gian bếp: tường màu gì, có mấy cái tủ, mấy cái nồi","vi":"Tả thêm bếp thì rõ chỗ, nhưng chuyện vẫn chưa có chỗ rẽ."}
+              ],
+              "goi_y": ["Bài của Nam đi một mạch từ đầu tới cuối. Nó thiếu một chỗ…?"],
+              "giai": ["Đổ cả gói muối: đang yên thì có chuyện, Nam phải xoay xở.","Có chỗ rẽ rồi, bát mì mới đáng nhớ."]
+            }
+          ]
+        },
+        {
+          "id": "a8",
+          "dang": "chon",
+          "muc": 3,
+          "de": "Bài kể: em tưởng cô Hoa ghét mình, hoá ra ngày nào cô cũng để dành quyển truyện cho em.\n**Mở bài** nào gọi được người đọc mà **chưa lộ** chỗ rẽ?",
+          "dung": "“Suốt một tháng, em tin chắc cô thư viện ghét mình. Giờ nhớ lại, em vẫn thấy ngượng.”",
+          "nhieu": [
+            {"c":"“Cô Hoa tưởng ghét em, hoá ra ngày nào cũng để dành truyện cho em. Em kể cho các bạn nghe.”","vi":"Chỗ rẽ lộ hết rồi, người đọc chẳng còn gì để đợi."},
+            {
+              "c": "“Trường em có một thư viện rất to và đẹp. Ở đó có nhiều sách. Em rất thích đọc sách.”",
+              "vi": "Câu này chưa cho biết sắp có chuyện gì giữa em với cô Hoa."
+            }
+          ],
+          "goi_y": ["Mở bài báo có chuyện hay, nhưng giữ kín chỗ rẽ."],
+          "giai": ["“Tin chắc cô ghét mình”, “thấy ngượng”: người đọc muốn biết vì sao.","Việc cô để dành truyện thì để tới thân bài."],
+          "khac": [
+            {
+              "de": "Bài kể: em cáu vì bố quên sinh nhật, hoá ra bố giấu cái bánh trên nóc tủ.\n**Mở bài** nào gọi được người đọc mà **chưa lộ** chỗ rẽ?",
+              "dung": "“Sinh nhật năm ấy, em giận bố suốt một ngày. Tới giờ, nhìn lên nóc tủ, em vẫn buồn cười.”",
+              "nhieu": [
+                {
+                  "c": "“Bố em không quên sinh nhật em đâu, bố giấu cái bánh trên nóc tủ. Em kể cho các bạn nghe.”",
+                  "vi": "Chỗ rẽ lộ hết rồi, người đọc chẳng còn gì để đợi."
+                },
+                {
+                  "c": "“Ai cũng có một ngày sinh nhật. Đó là ngày rất vui. Sinh nhật em vào tháng Tư, trời rất đẹp.”",
+                  "vi": "Câu này chưa cho biết sắp có chuyện gì giữa em với bố."
+                }
+              ],
+              "goi_y": ["Mở bài báo có chuyện hay, nhưng giữ kín chỗ rẽ."],
+              "giai": ["Vì sao giận, vì sao nóc tủ lại buồn cười? Người đọc phải đọc tiếp.","Việc bố giấu bánh thì để tới thân bài."]
+            }
+          ]
+        }
+      ],
+      "viet": {
+        "hoi": ["Chuyện của em nằm ở ngăn kéo nào?"],
+        "phan": [
+          {
+            "ten": "Dàn ý",
+            "khung": [
+              {"ten":"Mở bài","viec":"Chuyện gì, hồi nào?"},
+              {"ten":"Trước","viec":"Lúc đầu em nghĩ gì, tin điều gì?"},
+              {"ten":"Chỗ rẽ","viec":"Việc gì làm em khựng lại?"},
+              {"ten":"Sau","viec":"Rồi em làm gì, chuyện xong ra sao?"},
+              {"ten":"Kết bài","viec":"Giờ em khác trước ở chỗ nào?","dau":"Giờ em …"}
+            ],
+            "goi_y": [
+              "Chưa nhớ ra chuyện nào thì hỏi bố mẹ: “Hồi bé con có lần nào làm cả nhà cười, hay làm bố mẹ lo không?”",
+              "Ghi dòng Chỗ rẽ trước cũng được. Có chỗ rẽ rồi thì hai bên tự hiện ra."
+            ]
+          }
+        ],
+        "soat": [
+          "Chuyện của chính em, có thật.",
+          "Có một chỗ rẽ, đọc tới là thấy có chuyện.",
+          "Lúc đầu em nghĩ một kiểu, lúc cuối nghĩ kiểu khác.",
+          "Không có việc nào thuộc chuyện khác.",
+          "Mỗi dòng chỉ vài chữ."
+        ],
+        "uu_tien": [0,1,2],
+        "muc": [
+          {
+            "ten": "Chỗ rẽ",
+            "dat": "có một việc làm con khựng lại, từ đó chuyện quay sang hướng khác.",
+            "chua": "các việc nối nhau đều đều, như đi chơi rồi về.",
+            "khen": "Con tìm được chỗ rẽ rất hay, bố mẹ muốn nghe kể kĩ ngay.",
+            "sua": "Con nhớ thêm xem hôm ấy có lúc nào bất ngờ nhất không.",
+            "sua_ngan": "tìm thêm lúc bất ngờ nhất của chuyện"
+          },
+          {
+            "ten": "Con khác trước",
+            "dat": "dòng Trước và dòng Kết bài cho thấy con đã nghĩ khác đi.",
+            "chua": "đọc xong chưa biết chuyện ấy để lại gì cho con.",
+            "khen": "Bố mẹ thấy con đã nghĩ khác đi sau chuyện ấy.",
+            "sua": "Con ghi thêm ở dòng cuối: giờ con khác trước ở chỗ nào?",
+            "sua_ngan": "ghi thêm ở dòng cuối: giờ em khác trước ở chỗ nào"
+          },
+          {
+            "ten": "Một chuyện",
+            "dat": "năm dòng cùng thuộc một chuyện, việc trước ghi trước.",
+            "chua": "lẫn việc của chuyện khác.",
+            "khen": "Năm dòng gọn trong một chuyện, rất dễ theo dõi.",
+            "sua": "Có một dòng thuộc chuyện khác, con gạch đi nhé.",
+            "sua_ngan": "gạch dòng thuộc chuyện khác"
+          }
+        ],
+        "de": [
+          {
+            "hoi": "Lập dàn ý: Kể lại một trải nghiệm làm em nhớ mãi.",
+            "phe": [
+              {
+                "ten": "Một lần em lỡ làm sai",
+                "mau": [
+                  [
+                    "Lỡ xoá hết ảnh trong điện thoại của mẹ, hồi lớp bốn.",
+                    "Nghĩ: mẹ bận thế, chắc chẳng để ý đâu.",
+                    "Tối, nghe mẹ bảo bố: “Chắc em lẩm cẩm, bấm nhầm rồi.”",
+                    "Nói thật với mẹ, hai mẹ con đi xin lại từng tấm.",
+                    "Giờ lỡ tay làm gì, em nói ngay."
+                  ]
+                ]
+              },
+              {
+                "ten": "Một lần đầu tiên",
+                "mau": [
+                  [
+                    "Lần đầu nấu cơm, hồi lớp năm.",
+                    "Nghĩ: dễ ợt, thế mà mẹ cứ dặn mãi.",
+                    "Mở nồi ra, gạo vẫn nằm nguyên dưới nước!",
+                    "Cả nhà cười, mẹ cầm tay em bật nút.",
+                    "Giờ em làm gì xong cũng nhìn lại lần nữa."
+                  ]
+                ]
+              },
+              {
+                "ten": "Một lần em tưởng nhầm",
+                "mau": [
+                  [
+                    "Tưởng ông nội không thích em, hồi lớp bốn.",
+                    "Nghĩ: ông chỉ quý em Bi, chẳng khen em bao giờ.",
+                    "Mở tủ ông, thấy tranh em vẽ kẹp kín một tập.",
+                    "Vẽ một bức mới, để ngay trên bàn ông.",
+                    "Giờ em không vội bảo ai không thương mình."
+                  ]
+                ]
+              }
+            ]
+          },
+          {
+            "hoi": "Lập dàn ý: Kể lại một lần em được giúp đỡ, hoặc em giúp người khác.",
+            "phe": [
+              {
+                "ten": "Một lần em được giúp",
+                "mau": [
+                  [
+                    "Xe tuột xích giữa trời mưa, hồi lớp sáu.",
+                    "Thấy bác dắt xe hỏng, nghĩ: chắc bác ấy tự lo được.",
+                    "Cạch một tiếng, xe đứng im, đường vắng tanh.",
+                    "Một chú dừng lại lắp xích, chưa kịp hỏi tên.",
+                    "Giờ em để sẵn đôi găng tay trong cặp."
+                  ]
+                ]
+              },
+              {
+                "ten": "Một lần em giúp người khác",
+                "mau": [
+                  [
+                    "Đọc thư hộ ông Bảy, trưa hè năm ngoái.",
+                    "Nghĩ: đọc nhanh cho xong rồi về, đá đang chảy.",
+                    "Ông bảo: “Chậm thôi cháu, ông nghe cho rõ.”",
+                    "Ngồi xuống đọc hai lần, đá chảy hết.",
+                    "Giờ em biết giúp người có khi chỉ là đọc chậm lại."
+                  ]
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "b",
+      "ten": "Tới chỗ rẽ thì quay chậm",
+      "giang": [
+        {
+          "xoa": true,
+          "noi": "Xem bóng đá, cả trận chỉ chiếu một lần. Riêng bàn thắng thì ti vi chiếu lại, mà còn chiếu thật chậm, từng bước chân một.",
+          "bang": "**VÀOOO!**\n(xem lại, quay chậm)",
+          "dang": "chao"
+        },
+        {
+          "xoa": true,
+          "noi": "Vì sao chỉ quay chậm bàn thắng, mà không quay chậm lúc cầu thủ buộc dây giày?",
+          "bang": "Quay chậm chỗ nào?",
+          "doan": true,
+          "chon": ["Vì bàn thắng là lúc ai cũng đợi","Vì nó nhanh quá, xem không kịp"],
+          "dap": ["Chính nó! Quay chậm để người xem được ở lại lâu hơn với cái giây mình đợi.","Em tinh đấy. Có một giây thôi, không quay chậm thì vèo một cái là hết."],
+          "dang": "nghi"
+        },
+        {
+          "xoa": true,
+          "noi": "Bài kể của em cũng có một bàn thắng, đó là chỗ rẽ. Chỗ khác kể lướt, tới chỗ rẽ thì mình quay chậm.",
+          "bang": "**Trước:** kể lướt\n**Chỗ rẽ:** quay thật chậm\n**Sau:** kể lướt"
+        },
+        {
+          "xoa": true,
+          "noi": "Hôm trước cô có dàn ý đi chợ rơi tiền. Tới chỗ rẽ, cô viết thế này. Em thấy cái giây ấy dài hay ngắn?",
+          "hinh": {"loai":"vo","dong":["Cô sờ túi, tiền mất rồi.","Cô rất lo."]},
+          "cho": 4,
+          "dang": "nghi"
+        },
+        {
+          "xoa": true,
+          "noi": "Vèo một cái, hết chuyện. Mà lại toàn báo tin, chẳng cho ai thấy gì. Cô phải quay chậm lại.",
+          "hinh": {"loai":"vo","dong":["Cô sờ túi, tiền mất rồi.","~~Cô rất lo.~~"]}
+        },
+        {
+          "xoa": true,
+          "noi": "Muốn quay chậm, em hỏi bốn câu. Lúc ấy tay chân em làm gì, mắt tai thấy nghe gì, trong đầu nghĩ gì, và có ai nói câu nào không.",
+          "bang": "**Tay chân** làm gì?\n**Mắt, tai** thấy gì, nghe gì?\n**Trong đầu** nghĩ gì?\n**Có ai nói** câu nào?"
+        },
+        {
+          "xoa": true,
+          "noi": "Cô làm hai câu đầu. Tay thì mò trong túi. Còn tai thì lạ lắm, lúc sợ, tự dưng nghe rõ tiếng dao băm thịt ở hàng bên.",
+          "hinh": {"loai":"vo","dong":["Tay cô thò vào túi, mò mãi chỉ thấy cái cúc áo.","Hàng bên cạnh, dao băm thịt cứ cộp, cộp, cộp."],"nhan":["Tay chân","Mắt, tai"]}
+        },
+        {
+          "xoa": true,
+          "noi": "Rồi tới ý nghĩ chạy vụt qua trong đầu. Cô viết thật nhé, ý nghĩ ấy chẳng đẹp gì đâu. Nhưng thật thì người ta mới tin.",
+          "hinh": {
+            "loai": "vo",
+            "dong": ["Tay cô thò vào túi, mò mãi chỉ thấy cái cúc áo.","Hàng bên cạnh, dao băm thịt cứ cộp, cộp, cộp.","Hay là bỏ mớ rau xuống rồi chạy?"],
+            "nhan": ["Tay chân","Mắt, tai","Trong đầu"],
+            "sang": [2]
+          }
+        },
+        {
+          "xoa": true,
+          "noi": "Cuối cùng, bà bán rau nói một câu. Em đọc cả đoạn xem, ngoài đời chừng mười giây, mà mình được đứng ở đấy bao lâu?",
+          "hinh": {
+            "loai": "vo",
+            "dong": [
+              "Tay cô thò vào túi, mò mãi chỉ thấy cái cúc áo.",
+              "Hàng bên cạnh, dao băm thịt cứ cộp, cộp, cộp.",
+              "Hay là bỏ mớ rau xuống rồi chạy?",
+              "Bà bán rau nhìn cô, bảo: “Cầm về cho mẹ đi, mai trả bà cũng được.”"
+            ],
+            "nhan": ["Tay chân","Mắt, tai","Trong đầu","Lời nói"]
+          },
+          "cho": 8
+        },
+        {
+          "xoa": true,
+          "noi": "Qua chỗ rẽ thì kể lướt lại, nhưng phải cho thấy lòng mình đã đổi. Cô không viết em rất biết ơn, cô viết thế này.",
+          "hinh": {"loai":"vo","dong":["~~Cô rất biết ơn bà.~~ Cả đường về, cô ôm mớ rau bằng hai tay, sợ rơi mất một cọng."],"nhan":["Sau"]}
+        },
+        {
+          "xoa": true,
+          "noi": "Đến lượt em. Nam bị gọi lên bảng mà chưa học bài. Câu nào quay chậm được cái giây ấy?",
+          "bang": "Nam bị gọi lên bảng, chưa học bài.",
+          "chon": ["Nam rất là sợ, sợ vô cùng, sợ ơi là sợ","Nam lên bảng, bị điểm kém rồi về chỗ ngồi","Viên phấn trơn tuột, Nam nghe rõ tiếng quạt quay trên đầu"],
+          "dung": 2,
+          "khen": "Quay chậm đẹp lắm! Có tay, có tai, chẳng nói chữ sợ mà ai cũng thấy sợ.",
+          "khen_lai": "Đúng câu ấy rồi. Tay cầm phấn, tai nghe quạt, cái giây ấy dài hẳn ra.",
+          "sua": [
+            "Ba chữ sợ mà mình vẫn chưa thấy Nam đâu. Em tìm câu có tay, có chân, có tiếng gì đó.",
+            "Câu này lại chạy nhanh quá, chưa kịp nhìn đã về chỗ rồi. Em tìm câu cho mình đứng lại lâu hơn.",
+            null
+          ]
+        },
+        {
+          "xoa": true,
+          "noi": "Lỗi hay gặp là quay chậm cả trận. Đánh răng, xỏ dép, khoá cửa cũng tả kĩ, tới chỗ rẽ thì người đọc ngủ mất rồi.",
+          "bang": "~~Em đánh răng bằng bàn chải màu xanh…~~\nCả bài **một chỗ** quay chậm thôi."
+        },
+        {
+          "xoa": true,
+          "noi": "Hôm nay em viết cả bài, từ dàn ý hôm trước. Đừng hoảng, có năm đoạn, viết từng đoạn một. Mệt thì mai viết tiếp, app giữ bài cho em.",
+          "bang": "**Mở bài:** Gọi → Đề → Ý (giờ nhớ lại, em thấy sao)\n**Trước** → **Chỗ rẽ** → **Sau**\n**Kết bài:** Chốt → Làm",
+          "dang": "leo"
+        }
+      ],
+      "ghi_nho": [
+        "Chỗ khác **kể lướt**, tới chỗ rẽ thì **quay chậm**.",
+        "Quay chậm bằng bốn câu hỏi: **tay chân** làm gì, **mắt tai** thấy nghe gì, **trong đầu** nghĩ gì, **ai nói** gì.",
+        "Qua chỗ rẽ, **cho thấy** lòng mình đã đổi, đừng chỉ báo tin."
+      ],
+      "cau": [
+        {
+          "id": "b1",
+          "dang": "ghep",
+          "muc": 1,
+          "de": "Chỗ rẽ: em bấm chuông nhà hàng xóm để xin lỗi vì làm vỡ kính. Nối mỗi câu hỏi với câu trả lời.",
+          "cap": [
+            ["**Tay chân** làm gì?","Em giơ tay lên rồi lại bỏ xuống, ba lần."],
+            ["**Tai** nghe gì?","Trong nhà có tiếng dép lẹt quẹt đi ra."],
+            ["**Trong đầu** nghĩ gì?","Hay là để mai?"],
+            ["**Ai nói** gì?","Bác bảo: “Vào đây, bác đợi cháu từ sáng.”"]
+          ],
+          "goi_y": ["Có tiếng động là tai. Có câu hỏi thầm là trong đầu."],
+          "giai": ["Bốn câu hỏi, bốn câu trả lời, ghép lại là cả một giây quay chậm."],
+          "khac": [
+            {
+              "de": "Chỗ rẽ: em đứng trên cầu nhảy cao ở bể bơi. Nối mỗi câu hỏi với câu trả lời.",
+              "cap": [
+                ["**Tay chân** làm gì?","Mười ngón chân em bấu chặt mép ván."],
+                ["**Tai** nghe gì?","Tiếng các bạn đếm bên dưới nghe xa tít."],
+                ["**Trong đầu** nghĩ gì?","Giờ mà quay xuống thì có ai cười không nhỉ?"],
+                ["**Ai nói** gì?","Bố gọi với lên: “Bố ở ngay đây!”"]
+              ],
+              "goi_y": ["Có tiếng động là tai. Có câu hỏi thầm là trong đầu."],
+              "giai": ["Bốn câu hỏi, bốn câu trả lời, ghép lại là cả một giây quay chậm."]
+            }
+          ]
+        },
+        {
+          "id": "b2",
+          "dang": "chon",
+          "muc": 1,
+          "de": "Bài kể: em lần đầu tự đi xe buýt và xuống **nhầm bến**.\nViệc nào nên **quay chậm**?",
+          "dung": "Xe chạy mất, em nhìn quanh, không thấy nhà nào quen",
+          "nhieu": [
+            {"c":"Buổi sáng, em dậy, đánh răng, ăn bát mì rồi xỏ giày","vi":"Đây là lúc bình thường, chưa có chuyện gì. Kể lướt nửa câu là đủ."},
+            {"c":"Em đứng đợi xe ở bến gần nhà chừng mười lăm phút","vi":"Đứng đợi thì chưa có gì xảy ra, kể lướt thôi."}
+          ],
+          "goi_y": ["Đâu là chỗ rẽ của chuyện này?"],
+          "giai": ["Xuống nhầm bến, xe chạy mất: đó là lúc người đọc nín thở.","Chỗ ấy mới đáng quay chậm."],
+          "khac": [
+            {
+              "de": "Bài kể: em trông em bé và **em bé biến mất** khỏi phòng.\nViệc nào nên **quay chậm**?",
+              "dung": "Em vén chăn lên, chỉ còn cái gối ôm",
+              "nhieu": [
+                {"c":"Mẹ dặn dò rồi khoá cổng đi chợ như mọi ngày","vi":"Đây là lúc bình thường, chưa có chuyện gì. Kể lướt nửa câu là đủ."},
+                {"c":"Em ngồi xem hết một tập phim hoạt hình","vi":"Ngồi xem phim thì chưa có gì xảy ra, kể lướt thôi."}
+              ],
+              "goi_y": ["Đâu là chỗ rẽ của chuyện này?"],
+              "giai": ["Vén chăn, chỉ còn cái gối: đó là lúc người đọc nín thở.","Chỗ ấy mới đáng quay chậm."]
+            }
+          ]
+        },
+        {
+          "id": "b3",
+          "dang": "sap-xep",
+          "muc": 2,
+          "de": "Xếp thành **chỗ rẽ quay chậm**: lúc em tìm thấy con chó bị lạc.",
+          "buoc": [
+            "Trời gần tối, em đã gọi khản cả cổ mà chẳng thấy nó đâu.",
+            "Bỗng có tiếng ư ử rất nhỏ dưới gầm cầu.",
+            "Em nằm rạp xuống, thò tay vào chỗ tối, chạm phải cái mũi ướt.",
+            "Nó liếm tay em, cái đuôi đập bồm bộp xuống bùn."
+          ],
+          "goi_y": ["Đang không thấy thì “Bỗng” có tiếng.","Phải thò tay vào, chạm được rồi nó mới liếm tay."],
+          "giai": ["Tìm mãi không thấy, bỗng nghe tiếng, thò tay chạm mũi, nó liếm tay.","Tai trước, tay sau, đúng như người đang tìm."],
+          "khac": [
+            {
+              "de": "Xếp thành **chỗ rẽ quay chậm**: lúc em mở phong bì báo kết quả thi.",
+              "buoc": [
+                "Phong bì nằm trên bàn từ trưa mà em chưa dám đụng vào.",
+                "Rồi em cũng cầm lên, xé một góc, tay cứ trượt đi.",
+                "Tờ giấy lộ ra từng chút, em nhìn thấy chữ “Chúc”.",
+                "Em hét to tới nỗi con gà ngoài sân cũng giật mình."
+              ],
+              "goi_y": ["Chưa dám đụng thì đứng trước “cũng cầm lên”.","Có xé thì tờ giấy mới lộ ra."],
+              "giai": ["Chưa dám đụng, cầm lên xé, tờ giấy lộ ra, rồi mới hét.","Mỗi câu nhích một chút, người đọc hồi hộp theo."]
+            }
+          ]
+        },
+        {
+          "id": "b4",
+          "dang": "tim-loi",
+          "muc": 3,
+          "khong_kiem": true,
+          "de": "Đoạn quay chậm này có một câu **chỉ báo tin**. Câu nào?",
+          "dong": [
+            "Em đứng sau cánh gà, hai bàn tay lạnh ngắt.",
+            "Bên ngoài, tiếng vỗ tay rào rào rồi tắt hẳn.",
+            "Em cảm thấy vô cùng hồi hộp và lo lắng.",
+            "Cô đẩy nhẹ vào lưng em: “Tới con rồi đấy.”"
+          ],
+          "sai": 2,
+          "sua": "Em nuốt nước bọt, câu hát đầu tiên bay đi đâu mất.",
+          "vi": ["Câu này có tay, đọc là thấy lạnh theo.","Câu này có tai, nghe được cả tiếng vỗ tay.",null,"Câu này có lời nói thật của cô."],
+          "goi_y": ["Câu nào chỉ gọi tên cảm xúc, mà chẳng có tay, có tai, có tiếng?"],
+          "giai": ["“Hồi hộp, lo lắng” là tên của cảm xúc, chưa cho thấy gì.","Thay bằng việc cổ họng, cái đầu lúc ấy ra sao."],
+          "khac": [
+            {
+              "de": "Con chó nhà em bị lạc. Đoạn quay chậm này có một câu **chỉ báo tin**. Câu nào?",
+              "dong": [
+                "Em buồn không thể tả được.",
+                "Em ngồi bệt xuống bậc cửa, tay vẫn cầm cái dây dắt.",
+                "Bát cơm của nó còn nguyên trong góc bếp.",
+                "Bà ngồi xuống cạnh em, chẳng nói câu nào."
+              ],
+              "sai": 0,
+              "sua": "Cổ em nghẹn lại, gọi tên nó mà không ra tiếng.",
+              "vi": [
+                null,
+                "Câu này có tay, có chỗ ngồi, nhìn là biết đang nhớ con chó.",
+                "Câu này có mắt, bát cơm còn nguyên nói hộ nỗi buồn.",
+                "Câu này có việc bà làm, im lặng mà thấy thương."
+              ],
+              "goi_y": ["Câu nào chỉ gọi tên cảm xúc, mà chẳng có tay, có tai, có tiếng?"],
+              "giai": ["“Buồn không thể tả” là chịu, không tả nữa.","Thay bằng việc cổ họng, giọng nói lúc ấy ra sao."]
+            }
+          ]
+        },
+        {
+          "id": "b6",
+          "dang": "ghep-cau",
+          "muc": 2,
+          "de": "Ghép câu **quay chậm** lúc em nghe tiếng bố gọi tên mình rất to. Thừa **một** mảnh.",
+          "manh": ["tay em","khựng lại","giữa chừng quyển truyện"],
+          "thua": [{"c":"cảm thấy vô cùng sợ hãi","vi":"Mảnh này gọi tên cảm xúc, chỉ báo tin. Mình đang cần tay chân cơ."}],
+          "cach": ["giữa chừng quyển truyện | tay em | khựng lại"],
+          "goi_y": ["Quay chậm thì bắt đầu từ tay, chân, mắt, tai."],
+          "giai": ["Tay đang lật truyện mà khựng lại: ai cũng thấy là giật mình.","“Vô cùng sợ hãi” thì chỉ báo tin."],
+          "khac": [
+            {
+              "de": "Ghép câu **quay chậm** lúc em đợi mẹ mở quà em tặng. Thừa **một** mảnh.",
+              "manh": ["mắt em","dán chặt","vào hai bàn tay mẹ"],
+              "thua": [{"c":"hồi hộp không sao tả xiết","vi":"Mảnh này gọi tên cảm xúc, chỉ báo tin. Mình đang cần mắt, cần tay cơ."}],
+              "goi_y": ["Quay chậm thì bắt đầu từ tay, chân, mắt, tai."],
+              "giai": ["Mắt dán chặt vào tay mẹ: ai cũng thấy là đang hồi hộp.","“Không sao tả xiết” thì chỉ báo tin."]
+            }
+          ]
+        },
+        {
+          "id": "b7",
+          "dang": "chon",
+          "muc": 2,
+          "de": "Chuyện: em được giao bế em bé lần đầu.\nCâu nào trả lời cho câu hỏi **trong đầu nghĩ gì**?",
+          "dung": "Nhỡ nó khóc thì mình dỗ bằng cái gì?",
+          "nhieu": [
+            {"c":"Hai cánh tay em cứng đơ như hai khúc gỗ.","vi":"Đây là tay chân lúc ấy ra sao."},
+            {"c":"Mẹ dặn: “Đỡ lấy cái đầu của em đấy nhé con.”","vi":"Đây là lời mẹ nói ra, chưa phải điều em nghĩ thầm."}
+          ],
+          "goi_y": ["Câu nào là lời em nói thầm với chính mình?"],
+          "giai": ["Hỏi thầm “nhỡ nó khóc thì sao” là ý nghĩ trong đầu.","Ý nghĩ thật thì viết đúng như lúc nó chạy qua, không cần đẹp."],
+          "khac": [
+            {
+              "de": "Chuyện: em lỡ gửi nhầm tin nhắn chê bạn vào nhóm lớp.\nCâu nào trả lời cho câu hỏi **mắt, tai** thấy nghe gì?",
+              "dung": "Số người đã xem cứ nhảy: ba, bảy, mười hai.",
+              "nhieu": [
+                {"c":"Giá mà quay lại được một phút thôi nhỉ.","vi":"Đây là ý nghĩ chạy qua trong đầu."},
+                {"c":"Ngón tay em bấm loạn cả lên tìm nút xoá.","vi":"Đây là tay lúc ấy làm gì."}
+              ],
+              "goi_y": ["Câu nào là điều em nhìn thấy, nghe thấy ngay trước mặt?"],
+              "giai": ["Số người đã xem tăng dần là điều mắt nhìn thấy.","Chẳng cần nói sợ mà đọc là thấy sợ."]
+            }
+          ]
+        },
+        {
+          "id": "b8",
+          "dang": "chon",
+          "muc": 3,
+          "de": "Bài của Nam: Mở bài 3 câu. Trước 12 câu, tả cả bữa sáng, đường đi, cổng trường. Chỗ rẽ 1 câu: “Em ngã trước cả trường.” Sau 2 câu. Kết bài 2 câu.\nNam nên sửa chỗ nào **trước tiên**?",
+          "dung": "Rút đoạn Trước còn vài câu, thêm câu cho Chỗ rẽ",
+          "nhieu": [
+            {"c":"Viết mở bài dài thêm để cho cân với đoạn Trước","vi":"Mở bài ba câu là vừa rồi. Chỗ mất cân nằm giữa đoạn Trước với Chỗ rẽ."},
+            {"c":"Thêm vài câu ở đoạn Sau kể nốt cả buổi học hôm ấy","vi":"Kể nốt buổi học thì lại thêm một đoạn dài dòng, chỗ hay nhất vẫn có một câu."},
+            {"c":"Giữ nguyên, vì bài có đủ năm phần theo đúng dàn ý","vi":"Đủ phần rồi, nhưng chỗ đáng xem nhất lại vèo một câu là hết."}
+          ],
+          "goi_y": ["Chỗ nào đáng quay chậm? Chỗ nào đáng lướt? Nhìn số câu của từng đoạn."],
+          "giai": ["Lúc ngã là bàn thắng của bài mà chỉ có một câu.","Bữa sáng, đường đi thì kể lướt."],
+          "khac": [
+            {
+              "de": "Bài của Hà: Mở bài 3 câu. Trước 3 câu. Chỗ rẽ 2 câu: “Em mở cặp, thấy bài của Lan nằm trong đó. Em rất bối rối.” Sau 9 câu, kể cả chuyện đi ăn chè với Lan. Kết bài 2 câu.\nHà nên sửa chỗ nào **trước tiên**?",
+              "dung": "Quay chậm Chỗ rẽ, bỏ chuyện ăn chè ở đoạn Sau",
+              "nhieu": [
+                {"c":"Viết đoạn Trước dài thêm để cho cân với đoạn Sau","vi":"Đoạn Trước ba câu là vừa rồi, vì chỗ ấy chỉ cần kể lướt."},
+                {"c":"Thêm vài câu tả quán chè cho đoạn Sau sinh động hơn","vi":"Quán chè là chuyện khác rồi, tả thêm thì chỗ hay nhất càng bị lấn."},
+                {"c":"Giữ nguyên, vì bài có đủ năm phần theo đúng dàn ý","vi":"Đủ phần rồi, nhưng chỗ đáng xem nhất chỉ có hai câu, một câu lại báo tin."}
+              ],
+              "goi_y": ["Chỗ nào đáng quay chậm? Chỗ nào đáng lướt? Nhìn số câu của từng đoạn."],
+              "giai": ["Lúc mở cặp là bàn thắng của bài mà chỉ có hai câu.","Chuyện ăn chè là chuyện khác, bỏ được."]
+            }
+          ]
+        },
+        {
+          "id": "b5",
+          "dang": "chon",
+          "muc": 3,
+          "de": "Bài kể: em cãi mẹ rồi bỏ ra ngõ ngồi. Trời mưa, mẹ mang áo mưa ra.\nCâu nào **cho thấy** lòng em đã đổi, mà không cần nói thẳng ra?",
+          "dung": "Em xích sang một bên, kéo vạt áo mưa che cho cả mẹ.",
+          "nhieu": [
+            {"c":"Em hiểu ra rằng mẹ rất thương em nên em vô cùng hối hận.","vi":"Câu này nói thẳng tên cảm xúc: hối hận. Em tìm câu chỉ có việc làm."},
+            {"c":"Mưa mỗi lúc một to, nước chảy thành dòng dọc theo con ngõ nhỏ.","vi":"Câu này tả mưa thì rõ, nhưng chưa thấy lòng em khác đi thế nào."}
+          ],
+          "goi_y": ["Đang giận mẹ mà hết giận thì tay em sẽ làm gì?"],
+          "giai": ["Đang giận thì ngồi riêng. Hết giận thì xích lại, che cho mẹ.","Một việc nhỏ thay được cả câu “em rất hối hận”."],
+          "khac": [
+            {
+              "de": "Bài kể: em ganh với Hà vì Hà được giải. Hà chạy tới khoe em đầu tiên.\nCâu nào **cho thấy** lòng em đã đổi, mà không cần nói thẳng ra?",
+              "dung": "Em cầm tấm giấy khen, vuốt lại cái góc bị quăn.",
+              "nhieu": [
+                {"c":"Em nhận ra mình ích kỉ và từ đó em không ganh tị với bạn nữa.","vi":"Câu này nói thẳng ra hết. Em tìm câu chỉ có việc làm."},
+                {"c":"Tấm giấy khen màu vàng, có viền đỏ, có con dấu tròn ở góc.","vi":"Câu này tả tờ giấy thì rõ, nhưng chưa thấy lòng em khác đi thế nào."}
+              ],
+              "goi_y": ["Đang ganh mà hết ganh thì tay em sẽ làm gì?"],
+              "giai": ["Ganh thì chẳng muốn nhìn. Hết ganh thì vuốt phẳng giấy khen cho bạn.","Một việc nhỏ thay được cả câu “em không ganh tị nữa”."]
+            }
+          ]
+        }
+      ],
+      "viet": {
+        "theo": ["vb2/a"],
+        "hoi": ["Chuyện của em gần với kiểu nào? Mở dàn ý hôm trước ra nhé."],
+        "phan": [
+          {
+            "ten": "Mở bài",
+            "nhap": "Chuyện gì, hồi nào? Giờ nhớ lại em thấy sao?",
+            "khung": [
+              {"ten":"Gọi","viec":"Một câu làm người đọc tò mò. Đừng kể lộ chỗ rẽ."},
+              {"ten":"Đề","viec":"Chuyện gì, xảy ra hồi nào."},
+              {"ten":"Ý","viec":"Giờ nhớ lại, em thấy thế nào?","dau":"Tới giờ, …"}
+            ],
+            "goi_y": ["Thử bắt đầu bằng: “Có một lần, em tưởng …”","Đừng nói trước chuyện kết thúc ra sao."]
+          },
+          {
+            "ten": "Trước",
+            "nhap": "Lúc đầu có ai, ở đâu? Em đang nghĩ gì?",
+            "khung": [
+              {"ten":"Lúc nào","viec":"Hôm ấy là lúc nào, ở đâu, có những ai.","dau":"Hôm ấy, …"},
+              {"ten":"Đang làm","viec":"Em đang làm việc gì."},
+              {"ten":"Đang nghĩ","viec":"Lúc ấy em nghĩ gì, tin điều gì."}
+            ],
+            "goi_y": ["Kể lướt thôi, ba bốn câu là đủ.","Lúc đầu em nghĩ khác lúc cuối, nên nhớ ghi điều em nghĩ lúc đầu."]
+          },
+          {
+            "ten": "Chỗ rẽ",
+            "nhap": "Việc gì làm em khựng lại?",
+            "khung": [
+              {"ten":"Có chuyện","viec":"Việc gì xảy ra.","dau":"Bỗng nhiên, …"},
+              {"ten":"Tay chân","viec":"Tay chân, mặt mũi em lúc ấy ra sao."},
+              {"ten":"Mắt, tai","viec":"Em nhìn thấy gì, nghe thấy gì."},
+              {"ten":"Trong đầu","viec":"Ý nghĩ nào chạy qua trong đầu."},
+              {"ten":"Lời nói","viec":"Ai nói câu gì? Đặt trong ngoặc kép."}
+            ],
+            "goi_y": ["Nhắm mắt lại, nhớ xem lúc ấy tay em đang cầm gì.","Đây là đoạn dài nhất bài. Cứ viết chậm."]
+          },
+          {
+            "ten": "Sau",
+            "nhap": "Rồi em làm gì? Chuyện xong ra sao?",
+            "khung": [
+              {"ten":"Làm gì","viec":"Em đã làm gì sau đó.","dau":"Một lát sau, …"},
+              {"ten":"Kết thúc","viec":"Chuyện xong ra sao.","dau":"Cuối cùng, …"},
+              {"ten":"Cho thấy","viec":"Một việc nhỏ cho thấy lòng em đã đổi."}
+            ],
+            "goi_y": ["Đừng viết “em rất vui”, “em hối hận”. Kể một việc tay em đã làm."]
+          },
+          {
+            "ten": "Kết bài",
+            "nhap": "Chuyện ấy để lại cho em điều gì?",
+            "khung": [
+              {"ten":"Chốt","viec":"Điều em hiểu ra. Nhặt một hình ảnh trong chuyện bỏ vào."},
+              {"ten":"Làm","viec":"Từ đó em khác đi ở việc nhỏ nào.","dau":"Từ hôm ấy, …"}
+            ],
+            "goi_y": ["Bài kể thì không cần câu Rộng. Hai câu là đủ."]
+          }
+        ],
+        "soat": [
+          "Có đủ năm đoạn, đoạn nào cũng lùi vào một chút.",
+          "Cả bài xưng “em” hoặc “tôi”, không đổi giữa chừng.",
+          "Chỉ kể một chuyện, đúng thứ tự.",
+          "Chỗ rẽ dài nhất, có tay chân, có tiếng, có lời nói.",
+          "Tìm chữ “rất vui, rất buồn, rất sợ”: đổi được câu nào thì đổi.",
+          "Đọc to một lượt, chỗ nào hụt hơi thì thêm dấu chấm."
+        ],
+        "uu_tien": [2,1,3,0,4],
+        "muc": [
+          {
+            "ten": "Đủ ba phần",
+            "diem": 0.5,
+            "dat": "có mở bài, thân bài, kết bài; thân bài tách thành vài đoạn.",
+            "chua": "viết liền một khối, hoặc thiếu hẳn mở bài hay kết bài.",
+            "khen": "Bài của con có đủ mở, thân, kết, nhìn là thấy gọn.",
+            "sua": "Con tách bài ra từng đoạn, sang việc mới thì xuống dòng nhé.",
+            "sua_ngan": "tách bài ra từng đoạn, sang việc mới thì xuống dòng"
+          },
+          {
+            "ten": "Một chuyện, dễ theo dõi",
+            "diem": 1,
+            "dat": "kể đúng một chuyện của con, việc trước kể trước, đọc hiểu ngay đầu đuôi.",
+            "chua": "lẫn hai ba chuyện, hoặc đọc xong chưa rõ chuyện gì đã xảy ra.",
+            "khen": "Bố mẹ theo được câu chuyện từ đầu tới cuối, không lạc chỗ nào.",
+            "sua": "Con xem lại có việc nào thuộc chuyện khác thì gạch đi nhé.",
+            "sua_ngan": "gạch việc thuộc chuyện khác, kể việc trước trước"
+          },
+          {
+            "ten": "Chỗ rẽ quay chậm",
+            "diem": 1,
+            "dat": "đoạn này dài nhất, có việc tay chân làm, có tiếng hoặc lời nói.",
+            "chua": "chỗ hay nhất chỉ có một hai câu, hoặc toàn “em rất sợ, em rất lo”.",
+            "khen": "Đọc tới chỗ hồi hộp, bố mẹ như đang đứng ở đấy với con.",
+            "sua": "Con kể kĩ hơn lúc hồi hộp nhất: khi ấy tay con làm gì, con nghe thấy gì?",
+            "sua_ngan": "kể kĩ hơn lúc hồi hộp nhất: tay làm gì, nghe thấy gì"
+          },
+          {
+            "ten": "Lòng con đổi khác",
+            "diem": 1,
+            "dat": "thấy được lúc đầu con nghĩ một kiểu, lúc cuối nghĩ kiểu khác, và kết bài nói được điều con hiểu ra.",
+            "chua": "kể xong việc là hết, không biết con nghĩ gì.",
+            "khen": "Bố mẹ thấy con đã nghĩ khác đi sau chuyện ấy, đó là chỗ quý nhất.",
+            "sua": "Con viết thêm: sau chuyện ấy, con hiểu ra điều gì?",
+            "sua_ngan": "viết thêm điều em hiểu ra sau chuyện ấy"
+          },
+          {
+            "ten": "Câu, chữ",
+            "diem": 0.5,
+            "dat": "câu có dấu chấm, sai dưới năm lỗi chính tả, chữ đọc được.",
+            "chua": "viết dài không chấm, hoặc sai nhiều lỗi chính tả.",
+            "khen": "Câu gọn, chữ rõ, bố mẹ đọc rất dễ.",
+            "sua": "Con đọc to lại, chỗ nào ngắt hơi thì đặt dấu chấm.",
+            "sua_ngan": "đọc to lại, chỗ nào ngắt hơi thì đặt dấu chấm"
+          }
+        ],
+        "de": [
+          {
+            "hoi": "Viết bài văn kể lại một trải nghiệm làm em nhớ mãi.",
+            "phe": [
+              {
+                "ten": "Một lần em lỡ làm sai",
+                "mau": [
+                  [
+                    "Trong điện thoại của mẹ có một mục tên là “Xin lại”, gồm ba mươi mốt tấm ảnh.",
+                    "Chuyện bắt đầu từ một buổi chiều hồi em học lớp bốn, và người gây ra là em.",
+                    "Tới giờ, nhìn thấy mục ấy, em vẫn nóng hai tai."
+                  ],
+                  [
+                    "Hôm ấy, mẹ đi chợ, để quên điện thoại trên bàn.",
+                    "Em muốn tải một trò chơi mà máy báo đầy, em bèn xoá bớt ảnh. Bấm thế nào mà màn hình trắng tinh, chẳng còn tấm nào.",
+                    "Em nghĩ bụng: mẹ bận thế, chắc cả tháng chẳng mở ra xem đâu. Rồi em để máy về đúng chỗ cũ, ra sân chơi như không có chuyện gì."
+                  ],
+                  [
+                    "Bỗng nhiên, tối ấy, mẹ ngồi xuống giường, mở máy ra tìm ảnh.",
+                    "Em đang cầm quyển vở, mấy ngón tay bấm vào gáy vở tới trắng bệch.",
+                    "Ngón tay mẹ kéo lên, kéo xuống, chỉ thấy một khoảng trắng. Ngoài bếp, vòi nước nhỏ tong tong, em nghe rõ từng giọt.",
+                    "Hay là cứ im đi, mai mẹ quên ngay ấy mà?",
+                    "Nhưng mẹ quay sang bố, nói nhỏ: “Chắc em lẩm cẩm, bấm nhầm lúc nào rồi. Mất cả mấy tấm hồi Bi mới đẻ.”"
+                  ],
+                  [
+                    "Một lát sau, em ra đứng trước mặt mẹ, nói một hơi: “Con xoá đấy ạ, không phải mẹ đâu.”",
+                    "Cuối cùng, mẹ không mắng, chỉ thở ra một cái: “Thế thì hai mẹ con mình đi xin lại.” Suốt tuần ấy, em nhắn cho từng người trong họ, xin về được ba mươi mốt tấm.",
+                    "Tấm nào gửi tới, em cũng đưa mẹ xem trước, rồi mới dám cất vào máy."
+                  ],
+                  ["Ảnh mất thì còn xin lại được, chứ để mẹ nhận lỗi hộ mình thì em không nỡ.","Từ hôm ấy, lỡ tay làm gì, em nói ngay, kể cả lúc hai tai đang nóng ran."]
+                ]
+              },
+              {
+                "ten": "Một lần đầu tiên",
+                "mau": [
+                  [
+                    "Cả nhà em ai cũng biết nấu cơm, trừ em.",
+                    "Cho tới một buổi chiều hồi lớp năm, em nhận lấy việc ấy.",
+                    "Tới giờ, mỗi lần bật nồi cơm, em vẫn phải nhìn lại hai lần."
+                  ],
+                  [
+                    "Hôm ấy, bố mẹ về muộn, trong nhà chỉ có em với em Bi.",
+                    "Em vo gạo ba lần, đong nước bằng đốt ngón tay y như mẹ, đặt nồi vào, đậy nắp, rồi ngồi xem ti vi.",
+                    "Em nghĩ thầm: dễ ợt, thế mà mẹ cứ dặn mãi. Em còn khoe với em Bi, từ mai cơm nhà này em lo hết."
+                  ],
+                  [
+                    "Bỗng nhiên, lúc cả nhà đã ngồi vào mâm, em mở nắp nồi ra, và gạo vẫn nằm nguyên dưới nước.",
+                    "Tay em cầm cái muôi, cứng đờ giữa chừng.",
+                    "Cái đèn trên nồi tắt ngấm. Cả bếp im tới nỗi nghe rõ bụng em Bi réo ùng ục.",
+                    "Mình quên bật nút rồi, em nghĩ, mà mặt nóng ran như vừa ngồi cạnh bếp lò.",
+                    "Bố ngó vào nồi, gật gù: “Món gạo ngâm này bố chưa ăn bao giờ.”"
+                  ],
+                  [
+                    "Một lát sau, khi cả nhà đã cười xong, mẹ cầm tay em, ấn vào cái nút bé tí bên thành nồi.",
+                    "Cuối cùng, tám giờ tối, nhà em mới có cơm, ăn với đĩa trứng rán đã nguội ngắt.",
+                    "Em xới cho từng người, bát của em Bi em xới đầy nhất, vì nó đói nhất mà chẳng kêu câu nào."
+                  ],
+                  ["Một cái nút bé bằng hạt lạc mà dạy em đừng vội khoe, nhất là lúc việc chưa xong.","Từ hôm ấy, làm xong việc gì, em cũng quay lại nhìn thêm lần nữa."]
+                ]
+              },
+              {
+                "ten": "Một lần em tưởng nhầm",
+                "mau": [
+                  [
+                    "Trong tủ của ông nội có một tập giấy mà em không được phép biết.",
+                    "Em tìm thấy nó vào một buổi chiều hồi lớp bốn.",
+                    "Tới giờ, nghĩ lại, em vẫn thấy ngượng với ông."
+                  ],
+                  [
+                    "Hôm ấy, ông đang cuốc ngoài vườn, nhờ em vào tủ lấy hộ cái kính.",
+                    "Em vừa đi vừa vùng vằng, vì ông mới khen em Bi xếp dép gọn mà chẳng nói gì tới em.",
+                    "Em nghĩ: ông có thích mình đâu. Bức tranh em vẽ tặng hôm nọ, ông cũng chỉ ậm ừ một tiếng."
+                  ],
+                  [
+                    "Bỗng nhiên, một tập giấy trượt khỏi ngăn tủ, rơi xoà xuống đất.",
+                    "Em cúi nhặt, tay chạm vào những nét sáp màu quen quen.",
+                    "Cái máy bay gãy cánh, con gà ba chân, ông mặt trời méo: toàn là tranh em vẽ rồi vứt đi, có tờ còn nguyên vết vò.",
+                    "Hay là ông nhặt lại từ thùng rác? Em đứng ngẩn ra, quên cả cái kính.",
+                    "Ngoài vườn, ông gọi vọng vào: “Kính ở ngăn trên, đừng mở ngăn dưới nhé!”"
+                  ],
+                  [
+                    "Một lát sau, em xếp lại tập giấy, vuốt từng góc cho phẳng, đặt về đúng chỗ cũ.",
+                    "Cuối cùng, em mang kính ra, chẳng nói gì chuyện ngăn tủ, ông cũng chỉ ậm ừ một tiếng như mọi hôm.",
+                    "Tối ấy, em vẽ một bức mới, lần này vẽ con gà đủ hai chân, rồi để ngay trên bàn ông."
+                  ],
+                  ["Có người thương mình mà chỉ cất trong ngăn tủ dưới, không nói ra.","Từ hôm ấy, em không vội bảo ai là không thương mình."]
+                ]
+              }
+            ]
+          },
+          {
+            "hoi": "Viết bài văn kể lại một lần em được giúp đỡ, hoặc em giúp người khác.",
+            "phe": [
+              {
+                "ten": "Một lần em được giúp",
+                "mau": [
+                  [
+                    "Em không biết tên chú ấy, chỉ nhớ chú đội cái mũ bảo hiểm sứt một góc.",
+                    "Chuyện xảy ra vào một buổi chiều mưa, hồi em học lớp sáu.",
+                    "Tới giờ, gặp ai dắt xe hỏng, em vẫn ngoái lại nhìn."
+                  ],
+                  [
+                    "Hôm ấy, em tan học muộn, đạp xe về một mình, trời đã sầm lại.",
+                    "Em đạp thật nhanh, vượt qua một bác đang dắt chiếc xe hỏng bên lề.",
+                    "Em nghĩ: chắc bác ấy tự lo được, mình dừng lại thì ướt mất."
+                  ],
+                  [
+                    "Bỗng nhiên, cạch một tiếng, bàn đạp quay tít mà xe không chạy.",
+                    "Em ngồi thụp xuống, tay lóng ngóng, dầu xe đen sì cả mười ngón.",
+                    "Mưa quất rát mặt, xe máy cứ vèo vèo chạy qua, chẳng ai ngoái lại.",
+                    "Hay là vứt xe ở đây rồi đi bộ về? Rồi em nhớ tới bác dắt xe ban nãy, cổ họng tự dưng nghẹn lại.",
+                    "Một chiếc xe máy dừng lại, có tiếng hỏi: “Tuột xích hả cháu? Tránh ra để chú.”"
+                  ],
+                  [
+                    "Một lát sau, em giơ vạt áo mưa che cho chú, còn chú quỳ xuống vũng nước, loay hoay lắp lại cái xích.",
+                    "Cuối cùng, xe chạy được, em chưa kịp hỏi tên thì chú đã đi mất.",
+                    "Em đứng nhìn theo cái mũ sứt, tới lúc nó khuất hẳn ở cuối đường."
+                  ],
+                  [
+                    "Giữa bao nhiêu xe chạy qua, chỉ cần một người dừng lại là đủ ấm cả buổi chiều.",
+                    "Từ hôm ấy, trong cặp em có thêm đôi găng tay, để có lúc em là người dừng lại."
+                  ]
+                ]
+              },
+              {
+                "ten": "Một lần em giúp người khác",
+                "mau": [
+                  [
+                    "Trước đây, em cứ nghĩ giúp người là phải làm việc gì to lắm.",
+                    "Tới một buổi trưa hè năm ngoái, em mới nghĩ khác.",
+                    "Tới giờ, đi qua ngõ ấy, em vẫn ngó xem ông Bảy có ngồi ngoài cửa không."
+                  ],
+                  [
+                    "Hôm ấy, ông Bảy ngồi trước cửa, tay cầm một tờ giấy, giơ ra xa rồi lại đưa vào gần.",
+                    "Em đi mua đá cho mẹ, vừa ngang qua đó.",
+                    "Em định đi thẳng, vì đá trong túi đang chảy, mà mẹ thì đang đợi ở nhà."
+                  ],
+                  [
+                    "Bỗng nhiên, ông gọi: “Cháu ơi, đọc hộ ông cái này với.”",
+                    "Em cầm tờ giấy, tay ướt làm nhoè cả một góc.",
+                    "Đó là thư của con trai ông, chữ viết nhỏ như con kiến, nét nào cũng nắn nót.",
+                    "Đọc nhanh cho xong rồi về, em nghĩ thế, và định đọc một lèo như đọc bảng cửu chương.",
+                    "Nhưng mới hết dòng đầu, ông đã đặt tay lên vai em: “Chậm thôi cháu, ông nghe cho rõ. Nửa năm nó mới viết một lần.”"
+                  ],
+                  [
+                    "Một lát sau, em ngồi hẳn xuống bậc cửa, đọc lại từ đầu, từng chữ một.",
+                    "Cuối cùng, đọc xong hai lượt, túi đá của em chỉ còn là túi nước.",
+                    "Em xách túi nước về nhà, vừa đi vừa nhớ cách ông gấp lá thư làm tư, cất vào túi áo ngực."
+                  ],
+                  ["Hoá ra giúp một người có khi chỉ là đọc chậm lại một chút.","Từ hôm ấy, trưa Chủ nhật nào em cũng ghé hỏi: “Ông có thư không ạ?”"]
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "c",
+      "ten": "Chuyến đi: đừng kể như giờ tàu",
+      "giang": [
+        {
+          "xoa": true,
+          "noi": "Loa ở ga tàu đọc thế này: sáu giờ khởi hành, tám giờ tới ga, mười hai giờ dừng ăn trưa. Nghe xong, em có muốn đi chơi không?",
+          "bang": "**6 giờ** khởi hành.\n**8 giờ** tới ga.\n**12 giờ** dừng ăn trưa.",
+          "dang": "chao"
+        },
+        {
+          "xoa": true,
+          "noi": "Còn đây là bài kể chuyến tham quan của Nam. Em đọc xem, có giống cái loa ấy không?",
+          "bang": "“Sáu giờ, xe chạy. Tám giờ, tới nơi. Chúng em xem gốm. Mười hai giờ, ăn cơm. Rồi đi về. Chuyến đi rất vui.”",
+          "cho": 8,
+          "dang": "nghi"
+        },
+        {
+          "xoa": true,
+          "noi": "Bài của Nam thiếu cái gì nhỉ?",
+          "bang": "Đi cả ngày mà kể có sáu câu",
+          "doan": true,
+          "chon": ["Thiếu cảnh, chẳng thấy gì cả","Thiếu Nam, chẳng biết Nam nghĩ gì"],
+          "dap": ["Ừ nhỉ, tới tận làng gốm mà không thấy một cái bát nào.","Em tinh lắm. Đọc xong, không biết Nam thích gì, nhớ gì."]
+        },
+        {
+          "xoa": true,
+          "noi": "Đi cả ngày thì nhiều việc lắm, kể hết là thành cái loa. Mình học cách của máy ảnh, đi qua thì nhiều, mà dừng lại chụp thì một hai chỗ.",
+          "bang": "**Trên đường:** kể lướt\n**Một chỗ dừng:** đứng lại thật lâu\n**Lúc về:** mang theo điều gì"
+        },
+        {
+          "xoa": true,
+          "noi": "Chỗ dừng là chỗ em nhớ nhất. Ở đấy em kể bốn điều: thấy nghe gì, chạm vào cái gì, biết thêm điều gì, và lòng em ra sao.",
+          "bang": "**Thấy, nghe** gì?\n**Chạm vào** cái gì, làm việc gì?\n**Biết thêm** điều gì?\n**Lòng em** ra sao?"
+        },
+        {
+          "xoa": true,
+          "noi": "Cô chữa bài cho Nam nhé. Chỗ dừng là xưởng gốm. Câu của Nam, chúng em xem gốm, cô gạch đi. Mình gọi mắt, tai với tay ra.",
+          "hinh": {
+            "loai": "vo",
+            "dong": ["~~Chúng em xem gốm.~~ Trong xưởng, hơi đất ẩm mát lạnh, bàn xoay kêu rè rè.","Bác thợ đặt tay em lên cục đất, nó trơn tuột như con cá."],
+            "nhan": ["Thấy, nghe","Chạm vào"]
+          }
+        },
+        {
+          "xoa": true,
+          "noi": "Đi tham quan thì phải biết thêm được điều gì. Đừng chép tấm biển ở cổng. Hỏi bác thợ một câu, rồi viết đúng câu bác trả lời.",
+          "hinh": {
+            "loai": "vo",
+            "dong": [
+              "Trong xưởng, hơi đất ẩm mát lạnh, bàn xoay kêu rè rè.",
+              "Bác thợ đặt tay em lên cục đất, nó trơn tuột như con cá.",
+              "Bác bảo: “Đất này ủ mấy tháng mới dẻo thế đấy.”"
+            ],
+            "nhan": ["Thấy, nghe","Chạm vào","Biết thêm"],
+            "sang": [2]
+          }
+        },
+        {
+          "xoa": true,
+          "noi": "Rồi tới lòng em. Nam nặn được cái bát méo xẹo, và Nam nghĩ thế này. Em đọc cả đoạn, có thấy mình đang đứng trong xưởng không?",
+          "hinh": {
+            "loai": "vo",
+            "dong": [
+              "Trong xưởng, hơi đất ẩm mát lạnh, bàn xoay kêu rè rè.",
+              "Bác thợ đặt tay em lên cục đất, nó trơn tuột như con cá.",
+              "Bác bảo: “Đất này ủ mấy tháng mới dẻo thế đấy.”",
+              "Bát của em méo xẹo. Hoá ra một cái bát tròn khó làm tới thế."
+            ],
+            "nhan": ["Thấy, nghe","Chạm vào","Biết thêm","Lòng em"]
+          },
+          "cho": 9
+        },
+        {
+          "xoa": true,
+          "noi": "Còn mấy chỗ khác thì sao? Đừng bỏ hẳn, mỗi chỗ một câu, đúng thứ tự đã đi. Người đọc biết em đi những đâu, rồi mới đứng lại cùng em.",
+          "hinh": {
+            "loai": "vo",
+            "dong": ["Đầu tiên, chúng em xem sân phơi bát, rồi ngó vào lò nung.","Trong xưởng, hơi đất ẩm mát lạnh, bàn xoay kêu rè rè."],
+            "nhan": ["Đi qua","Thấy, nghe"],
+            "sang": [0]
+          }
+        },
+        {
+          "xoa": true,
+          "noi": "Còn mở bài thì nói vì sao có chuyến đi. Kết bài nói mình mang về được gì, không phải mua về cái gì đâu nhé.",
+          "bang": "**Mở bài:** đi đâu, vì sao đi\n**Kết bài:** mang về điều gì trong đầu"
+        },
+        {
+          "xoa": true,
+          "noi": "Đến lượt em. Đi thăm một ngôi chùa cổ, câu nào cho biết thêm một điều, mà không như chép biển?",
+          "bang": "Câu nào là câu **Biết thêm** hay nhất?",
+          "chon": [
+            "Bác trông chùa chỉ cột gỗ: “Cây này, ba người ôm mới hết đấy.”",
+            "Chùa là di tích kiến trúc nghệ thuật cấp quốc gia được xếp hạng.",
+            "Ngôi chùa rất cổ, rất đẹp và rất có ý nghĩa."
+          ],
+          "dung": 0,
+          "khen": "Hay lắm! Ba người ôm mới hết, đọc là thấy ngay cái cột to chừng nào.",
+          "khen_lai": "Đúng câu ấy. Có người chỉ, có cây cột thật, người đọc nhớ được lâu.",
+          "sua": [
+            null,
+            "Câu này đúng là ở tấm biển ngoài cổng rồi. Em tìm câu có người nói, có cái để hình dung.",
+            "Chữ rất thì nhiều mà chưa biết thêm được gì. Em tìm câu cho mình hình dung ra ngôi chùa xem."
+          ]
+        },
+        {
+          "xoa": true,
+          "noi": "Lỗi hay gặp là kể quá nhiều chuyện xe cộ, ăn uống, tới lúc vào xưởng gốm thì hết giấy. Nhớ nhé, đường đi thì lướt.",
+          "bang": "~~Trên xe, chúng em ăn bim bim, ăn xúc xích, rồi hát…~~\nĐường đi: **hai, ba câu**"
+        },
+        {
+          "xoa": true,
+          "noi": "Vậy là em không làm cái loa nữa, em làm người dẫn đường. Chọn chỗ dừng, đứng lại thật lâu, rồi mang về một điều.",
+          "bang": "**Mở bài → Trên đường → Chỗ dừng → Lúc về → Kết bài**",
+          "dang": "leo"
+        }
+      ],
+      "ghi_nho": [
+        "Kể chuyến đi: chọn **một chỗ dừng** thật lâu. Đường đi và chỗ khác thì **lướt**, đúng thứ tự.",
+        "Ở chỗ dừng: **thấy nghe** gì, **chạm vào** gì, **biết thêm** gì, **lòng em** ra sao.",
+        "Mở bài nói **vì sao đi**, kết bài nói **mang về điều gì trong đầu**."
+      ],
+      "cau": [
+        {
+          "id": "c9",
+          "dang": "chon",
+          "muc": 1,
+          "de": "Hà kể chuyến thăm làng nón. Câu nào chỉ nên **kể lướt**, ở đoạn Trên đường?",
+          "dung": "Xe chạy qua hai cây cầu, cả lớp ngủ gà ngủ gật.",
+          "nhieu": [
+            {"c":"Bà chủ cầm tay em, dạy khâu mũi kim đầu tiên.","vi":"Có bà chủ, có tay em khâu: đây là chỗ dừng, phải kể kĩ."},
+            {"c":"Lá nón phơi trắng cả sân, gió lùa qua sột soạt.","vi":"Cảnh này ở ngay làng nón, là điều thấy, nghe được ở chỗ dừng."}
+          ],
+          "goi_y": ["Câu nào là lúc còn chưa tới nơi?"],
+          "giai": ["Còn ngồi trên xe thì hai, ba câu là đủ.","Hai câu kia ở ngay làng nón, đáng kể thật kĩ."],
+          "khac": [
+            {
+              "de": "Minh kể chuyến ra đảo. Câu nào chỉ nên **kể lướt**, ở đoạn Trên đường?",
+              "dung": "Tàu chạy chừng một tiếng, sóng lắc lư, ai cũng nằm im.",
+              "nhieu": [
+                {"c":"Chú lính đảo cho em cầm thử cái ống nhòm nặng trịch.","vi":"Có chú lính, có tay em cầm: đây là chỗ dừng, phải kể kĩ."},
+                {"c":"Ngọn hải đăng quét từng vệt sáng qua mặt chúng em.","vi":"Cảnh này ở ngay trên đảo, là điều thấy được ở chỗ dừng."}
+              ],
+              "goi_y": ["Câu nào là lúc còn chưa tới nơi?"],
+              "giai": ["Còn ngồi trên tàu thì hai, ba câu là đủ.","Hai câu kia ở ngay trên đảo, đáng kể thật kĩ."]
+            }
+          ]
+        },
+        {
+          "id": "c1",
+          "dang": "ghep",
+          "muc": 1,
+          "de": "Thăm làng nón. Nối mỗi câu hỏi với câu trả lời.",
+          "cap": [
+            ["**Thấy, nghe** gì?","Sân nhà nào cũng phơi lá trắng xoá, gió lùa sột soạt."],
+            ["**Chạm vào** cái gì?","Em khâu thử ba mũi, kim đâm vào tay hai lần."],
+            ["**Biết thêm** gì?","Bà chủ bảo, một cái nón có mười sáu vành tre."],
+            ["**Lòng em** ra sao?","Từ nay, em không dám ngồi lên nón của mẹ nữa."]
+          ],
+          "goi_y": ["Có tay làm là chạm. Có người kể cho nghe là biết thêm."],
+          "giai": ["Bốn câu hỏi, bốn câu trả lời, ghép lại là một chỗ dừng."],
+          "khac": [
+            {
+              "de": "Thăm bảo tàng lịch sử. Nối mỗi câu hỏi với câu trả lời.",
+              "cap": [
+                ["**Thấy, nghe** gì?","Trong tủ kính có đôi dép cao su mòn vẹt một bên gót."],
+                ["**Chạm vào** cái gì?","Em được sờ vào ghi đông chiếc xe đạp thồ, sắt lạnh ngắt."],
+                ["**Biết thêm** gì?","Chú hướng dẫn kể, xe này từng chở hơn hai tạ gạo."],
+                ["**Lòng em** ra sao?","Em nhìn đôi giày của mình, tự dưng hết chê nó cũ."]
+              ],
+              "goi_y": ["Có tay sờ là chạm. Có người kể cho nghe là biết thêm."],
+              "giai": ["Bốn câu hỏi, bốn câu trả lời, ghép lại là một chỗ dừng."]
+            }
+          ]
+        },
+        {
+          "id": "c2",
+          "dang": "tim-loi",
+          "muc": 2,
+          "khong_kiem": true,
+          "de": "Hà kể chuyến thăm vườn chim. Đoạn **Chỗ dừng** có một câu chỉ như **loa ga tàu**. Câu nào?",
+          "dong": [
+            "Hàng trăm con cò đậu trắng cả ngọn tre.",
+            "Tiếng chúng gọi nhau ồn như chợ vỡ.",
+            "Mười giờ, đoàn em tới vườn chim, mười một giờ thì đi.",
+            "Bác chủ vườn thì thầm: “Nói nhỏ thôi, chúng đang ấp.”"
+          ],
+          "sai": 2,
+          "sua": "Em nín thở, nhón chân, sợ một tiếng lá khô cũng làm chúng bay.",
+          "vi": ["Câu này cho thấy cảnh, có cò, có ngọn tre.","Câu này cho nghe tiếng.",null,"Câu này có người nói, cho biết thêm một điều."],
+          "goi_y": ["Câu nào chỉ có giờ giấc, chẳng thấy, chẳng nghe được gì?"],
+          "giai": ["Tới lúc nào, đi lúc nào thì để lướt ở đoạn trên đường.","Chỗ dừng là để đứng lại nhìn, nghe, chạm."],
+          "khac": [
+            {
+              "de": "Minh kể chuyến ra biển. Đoạn **Chỗ dừng** có một câu chỉ như **loa ga tàu**. Câu nào?",
+              "dong": [
+                "Tám giờ tới biển, chín giờ tắm, mười giờ lên bờ.",
+                "Sóng xô vào chân rồi rút cát đi, đứng một lúc là lún tới mắt cá.",
+                "Bác đánh cá gỡ lưới, tay thoăn thoắt, vảy cá bắn lấp lánh.",
+                "Bác bảo: “Hôm nay gió nồm, cá vào gần bờ lắm.”"
+              ],
+              "sai": 0,
+              "sua": "Biển sáng sớm còn vắng, chỉ có mấy cái thuyền úp trên cát.",
+              "vi": [null,"Câu này có chân chạm vào cát, vào sóng.","Câu này cho thấy bác đánh cá đang làm việc.","Câu này có người nói, cho biết thêm một điều."],
+              "goi_y": ["Câu nào chỉ có giờ giấc, chẳng thấy, chẳng nghe được gì?"],
+              "giai": ["Giờ giấc thì để lướt ở đoạn trên đường.","Chỗ dừng là để đứng lại nhìn, nghe, chạm."]
+            }
+          ]
+        },
+        {
+          "id": "c3",
+          "dang": "ghep-cau",
+          "muc": 2,
+          "de": "Ghép câu **Lòng em** ở chỗ dừng: làng dệt chiếu. Thừa **một** mảnh.",
+          "manh": ["về nhà,","em trải lại","cái chiếu cho phẳng"],
+          "thua": [{"c":"làng nghề rất nổi tiếng","vi":"Câu này đọc ở biển cổng làng, chưa phải lòng em."}],
+          "goi_y": ["Lòng em hiện ra ở một việc làm."],
+          "giai": ["Biết dệt chiếu vất vả, về nhà em trải lại chiếu cho phẳng.","Chỉ một việc nhỏ mà thấy em đã quý cái chiếu."],
+          "khac": [
+            {
+              "de": "Ghép câu **Lòng em** ở chỗ dừng: ruộng muối. Thừa **một** mảnh.",
+              "manh": ["bữa tối,","em gạt lại","từng hạt muối rơi trên mâm"],
+              "thua": [{"c":"muối có vị rất mặn","vi":"Điều này ai cũng biết, chưa phải lòng em."}],
+              "goi_y": ["Lòng em hiện ra ở một việc làm."],
+              "giai": ["Biết làm muối vất vả, bữa tối em gạt lại từng hạt rơi.","Chỉ một việc nhỏ mà thấy em đã quý hạt muối."]
+            }
+          ]
+        },
+        {
+          "id": "c6",
+          "dang": "sap-xep",
+          "muc": 2,
+          "de": "Xếp thành bài kể **chuyến thăm vườn ong**, mỗi dòng là một đoạn.",
+          "buoc": [
+            "Vì sao đi: đọc sách thấy bảo ong biết múa để chỉ đường, cả tổ em xin cô cho đi xem",
+            "Trên đường: hai câu, qua cánh đồng cải vàng",
+            "Chỗ dừng: ghé tai vào thùng ong, nghe u u, bác chủ chỉ con ong chúa",
+            "Lúc về: không ai dám đập con ong bay lạc vào xe nữa",
+            "Kết bài: từ đó, ăn thìa mật là nhớ tiếng u u"
+          ],
+          "goi_y": ["Vì sao đi thì ở mở bài. Trên đường rồi mới tới chỗ dừng.","“Từ đó” là điều còn lại."],
+          "giai": ["Vì sao đi, trên đường, chỗ dừng, lúc về, rồi điều mang về.","Đi đâu cũng dùng được khung ấy."],
+          "khac": [
+            {
+              "de": "Xếp thành bài kể **chuyến thăm lớp mẫu giáo trên bản**, mỗi dòng là một đoạn.",
+              "buoc": [
+                "Vì sao đi: lớp em gom được hai thùng truyện cũ, cả lớp muốn mang tới tận nơi",
+                "Trên đường: hai câu, ai cũng ôm một chồng sách trên đùi",
+                "Chỗ dừng: đọc truyện cho bé Na, bé đòi đọc lại một trang năm lần",
+                "Lúc về: bé Na đứng ở cổng, giơ quyển truyện lên vẫy",
+                "Kết bài: từ đó, em đọc truyện cho em mình mà không cáu nữa"
+              ],
+              "goi_y": ["Vì sao đi thì ở mở bài. Trên đường rồi mới tới chỗ dừng.","“Từ đó” là điều còn lại."],
+              "giai": ["Vì sao đi, trên đường, chỗ dừng, lúc về, rồi điều mang về.","Đi đâu cũng dùng được khung ấy."]
+            }
+          ]
+        },
+        {
+          "id": "c7",
+          "dang": "chon",
+          "muc": 2,
+          "de": "Câu nào là câu **Biết thêm** tốt nhất trong bài kể chuyến thăm vườn quốc gia?",
+          "dung": "Chú kiểm lâm chỉ gốc cây: “Vết cào này là của gấu, mới đêm qua thôi.”",
+          "nhieu": [
+            {
+              "c": "Vườn quốc gia là khu rừng được Nhà nước bảo vệ nghiêm ngặt theo quy định.",
+              "vi": "Nghe như chép từ biển báo. Câu Biết thêm nên có người chỉ, có cái để nhìn."
+            },
+            {"c":"Rừng ở đây rất rộng, rất nhiều cây, không khí rất trong lành và mát mẻ.","vi":"Rừng nào nói thế cũng đúng, chưa có gì riêng của nơi này."}
+          ],
+          "goi_y": ["Câu nào có người thật nói, và có thứ để nhìn tận mắt?"],
+          "giai": ["Có chú kiểm lâm, có vết cào mới: người đọc nổi cả da gà.","Một điều nhỏ mà riêng hơn cả một câu chung chung."],
+          "khac": [
+            {
+              "de": "Câu nào là câu **Biết thêm** tốt nhất trong bài kể chuyến thăm ga tàu cũ?",
+              "dung": "Bác gác ghi cầm cái đèn bão: “Ngày xưa, tàu nhìn cái đèn này mà chạy.”",
+              "nhieu": [
+                {
+                  "c": "Nhà ga là công trình giao thông quan trọng, góp phần phát triển kinh tế đất nước.",
+                  "vi": "Nghe như chép từ sách. Câu Biết thêm nên có người chỉ, có cái để nhìn."
+                },
+                {"c":"Nhà ga ở đây rất cổ kính, rất đẹp, ai đến cũng thích chụp ảnh làm kỉ niệm.","vi":"Nơi cổ nào nói thế cũng đúng, chưa có gì riêng của cái ga này."}
+              ],
+              "goi_y": ["Câu nào có người thật nói, và có thứ để nhìn tận mắt?"],
+              "giai": ["Có bác gác ghi, có cái đèn bão: người đọc hình dung ra ngay.","Một điều nhỏ mà riêng hơn cả một câu chung chung."]
+            }
+          ]
+        },
+        {
+          "id": "c4",
+          "dang": "chon",
+          "muc": 3,
+          "de": "Nam đi thăm khu di tích một ngày: lên xe, mua vé, xem nhà sàn, gặp bác cựu chiến binh kể chuyện, ăn trưa, mua quà, về.\nNam nên chọn **chỗ dừng** nào?",
+          "dung": "Lúc ngồi nghe bác cựu chiến binh kể chuyện",
+          "nhieu": [
+            {"c":"Lúc ăn trưa, vì cả lớp ngồi ăn cùng nhau rất vui","vi":"Ăn trưa thì đi đâu cũng có. Chỗ dừng phải là chỗ chỉ chuyến đi này mới gặp."},
+            {"c":"Tất cả các chỗ, mỗi chỗ kể đúng hai câu cho đều","vi":"Chỗ nào cũng kể đều nhau thì lại thành cái loa ga tàu."}
+          ],
+          "goi_y": ["Chỗ nào chỉ chuyến đi này mới có, và cho Nam biết thêm nhiều nhất?"],
+          "giai": ["Được nghe người từng ở đó kể: có người thật, lời thật, có điều mới.","Mấy chỗ kia vẫn nhắc, mỗi chỗ một câu lướt qua."],
+          "khac": [
+            {
+              "de": "Hà đi thăm làng cá một ngày: lên xe, ăn sáng, xem chợ cá lúc bốn giờ, theo thuyền ra gần bờ kéo lưới, tắm biển, về.\nHà nên chọn **chỗ dừng** nào?",
+              "dung": "Lúc theo thuyền ra kéo lưới",
+              "nhieu": [
+                {"c":"Lúc ăn sáng, vì tô bún ở đó rất to và rẻ","vi":"Ăn sáng thì đi đâu cũng có. Chỗ dừng phải là chỗ chỉ chuyến đi này mới gặp."},
+                {"c":"Tất cả các chỗ, mỗi chỗ kể đúng hai câu cho đều","vi":"Chỗ nào cũng kể đều nhau thì lại thành cái loa ga tàu."}
+              ],
+              "goi_y": ["Chỗ nào chỉ chuyến đi này mới có, và Hà được tự tay làm?"],
+              "giai": ["Được tự tay kéo lưới: có cái để thấy, để chạm, để biết thêm.","Mấy chỗ kia vẫn nhắc, mỗi chỗ một câu lướt qua."]
+            }
+          ]
+        },
+        {
+          "id": "c8",
+          "dang": "chon",
+          "muc": 3,
+          "de": "Câu mở đầu nào làm người đọc muốn **đi cùng** nhất, trong bài kể chuyến thăm nhà tù Côn Đảo?",
+          "dung": "“Cánh cửa sắt kéo lại sau lưng, ngoài kia trưa nắng mà trước mắt em tối sầm.”",
+          "nhieu": [
+            {"c":"“Đất nước ta có rất nhiều di tích lịch sử, mỗi nơi có một vẻ đẹp riêng.”","vi":"Câu này dán vào chuyến đi nào cũng vừa, chưa đưa ai tới Côn Đảo cả."},
+            {"c":"“Nhà tù Côn Đảo nằm trên quần đảo Côn Đảo, ở phía đông nam nước ta.”","vi":"Câu này cho biết chỗ, như một dòng trong sách Địa, chưa gọi được ai."}
+          ],
+          "goi_y": ["Câu nào cho người đọc đứng ngay ở nơi ấy?"],
+          "giai": ["Có cánh cửa, có cái tối trước mắt: người đọc đã bước vào trong.","Hai câu kia đúng, mà đứng từ xa nói vọng vào."],
+          "khac": [
+            {
+              "de": "Câu mở đầu nào làm người đọc muốn **đi cùng** nhất, trong bài kể chuyến đi chợ phiên vùng cao?",
+              "dung": "“Con lợn con trong cái gùi thò mũi ra hít tay em, thế là em tỉnh cả ngủ.”",
+              "nhieu": [
+                {"c":"“Chợ phiên là nét văn hoá lâu đời, đặc sắc của đồng bào vùng cao nước ta.”","vi":"Câu này như một dòng trong sách, chưa đưa ai tới chợ cả."},
+                {"c":"“Trong đời, mỗi người đều có những chuyến đi đáng nhớ, và em cũng thế.”","vi":"Câu này dán vào chuyến đi nào cũng vừa, chưa gọi được ai."}
+              ],
+              "goi_y": ["Câu nào cho người đọc đứng ngay ở nơi ấy?"],
+              "giai": ["Có con lợn, có cái gùi, có bàn tay: người đọc đã ở giữa chợ.","Hai câu kia đúng, mà đứng từ xa nói vọng vào."]
+            }
+          ]
+        },
+        {
+          "id": "c5",
+          "dang": "chon",
+          "muc": 3,
+          "de": "Bài kể chuyến thăm làng gốm, chỗ dừng là lúc em nặn cái bát méo.\n**Kết bài** nào mang về được một điều?",
+          "dung": "“Cái bát méo giờ nằm trên bàn học. Mỗi lần rửa bát, em lại nhẹ tay hơn một chút.”",
+          "nhieu": [
+            {
+              "c": "“Chuyến đi thật vui và bổ ích. Em mong sẽ được đi nhiều nơi hơn nữa trong những năm học tới.”",
+              "vi": "Câu này dán vào chuyến đi nào cũng vừa. Người đọc chẳng biết em vừa ở làng gốm về."
+            },
+            {
+              "c": "“Em mua được hai cái cốc, một cái chuông gió và một con lợn đất, tất cả hết tám mươi nghìn.”",
+              "vi": "Đây là đồ em mua về. Kết bài cần điều em mang về trong đầu."
+            }
+          ],
+          "goi_y": ["Thử dán từng câu sang chuyến đi biển. Câu nào dán vẫn vừa thì hỏng."],
+          "giai": ["Cái bát méo chỉ chuyến đi này mới có.","“Nhẹ tay hơn” cho thấy em đã quý cái bát."],
+          "khac": [
+            {
+              "de": "Bài kể chuyến lên núi, chỗ dừng là lúc em gặp các bạn đi bộ hai tiếng tới trường.\n**Kết bài** nào mang về được một điều?",
+              "dung": "“Sáng nay ngủ dậy, em nhớ tới con dốc ấy. Trường em chỉ cách nhà có năm phút.”",
+              "nhieu": [
+                {
+                  "c": "“Đó là một chuyến đi đầy ý nghĩa. Em sẽ nhớ mãi chuyến đi này và cố gắng học tập thật tốt.”",
+                  "vi": "Câu này dán vào chuyến đi nào cũng vừa. Người đọc chẳng biết em vừa ở trên núi về."
+                },
+                {
+                  "c": "“Em mua được một cái khăn thổ cẩm cho mẹ và một túi hạt dẻ, vừa đi vừa ăn hết cả đường về.”",
+                  "vi": "Đây là đồ em mua về. Kết bài cần điều em mang về trong đầu."
+                }
+              ],
+              "goi_y": ["Thử dán từng câu sang chuyến đi biển. Câu nào dán vẫn vừa thì hỏng."],
+              "giai": ["Con dốc là của riêng chuyến đi này.","“Cách nhà có năm phút”: em tự so với các bạn, chẳng cần hứa gì to."]
+            }
+          ]
+        }
+      ],
+      "viet": {
+        "hoi": ["Chuyến đi của em là kiểu nào?"],
+        "phan": [
+          {
+            "ten": "Mở bài",
+            "nhap": "Đi đâu, đi với ai? Vì sao có chuyến đi?",
+            "khung": [
+              {"ten":"Gọi","viec":"Một câu làm người đọc muốn đi cùng."},
+              {"ten":"Đề","viec":"Đi đâu, hồi nào, đi với ai."},
+              {"ten":"Ý","viec":"Vì sao đi, trước lúc đi em nghĩ gì."}
+            ],
+            "goi_y": ["Thử bắt đầu bằng một thứ em nhớ nhất ở nơi ấy: một mùi, một tiếng, một người."]
+          },
+          {
+            "ten": "Trên đường",
+            "nhap": "Hai, ba việc trên đường, kể lướt",
+            "khung": [{"ten":"Đi","viec":"Đi bằng gì, dọc đường thấy gì."},{"ten":"Tới nơi","viec":"Điều đầu tiên em nhìn thấy khi tới nơi.","dau":"Vừa tới nơi, …"}],
+            "goi_y": ["Hai, ba câu thôi. Bỏ hết chuyện ăn gì, mua gì."]
+          },
+          {
+            "ten": "Chỗ dừng",
+            "nhap": "Chỗ em nhớ nhất. Ở đấy em thấy gì, làm gì?",
+            "khung": [
+              {"ten":"Đi qua","viec":"Một câu kể lướt các chỗ khác, đúng thứ tự, tới chỗ em dừng.","dau":"Đầu tiên, … Rồi …"},
+              {"ten":"Thấy, nghe","viec":"Cảnh, tiếng ở chỗ ấy."},
+              {"ten":"Chạm vào","viec":"Em sờ vào cái gì, làm thử việc gì."},
+              {"ten":"Biết thêm","viec":"Ai kể cho em điều gì? Viết đúng lời người ấy."},
+              {"ten":"Lòng em","viec":"Em nghĩ gì, hay làm một việc nhỏ gì cho thấy lòng mình."}
+            ],
+            "goi_y": ["Không nhớ lời người hướng dẫn thì viết điều em nhớ được, bằng lời của em.","Đây là đoạn dài nhất bài."]
+          },
+          {
+            "ten": "Lúc về",
+            "nhap": "Lúc về có gì khác lúc đi?",
+            "khung": [{"ten":"Về","viec":"Lúc ra về, trời đất, mọi người ra sao."},{"ten":"Khác","viec":"Lúc này em khác với lúc đi ở chỗ nào."}],
+            "goi_y": ["So với điều em nghĩ ở mở bài: trước lúc đi em nghĩ gì, giờ em nghĩ gì?"]
+          },
+          {
+            "ten": "Kết bài",
+            "nhap": "Em mang về điều gì trong đầu?",
+            "khung": [{"ten":"Chốt","viec":"Điều em mang về, gắn với một hình ảnh ở chỗ dừng."},{"ten":"Làm","viec":"Từ đó em làm khác đi việc gì."}],
+            "goi_y": ["Viết xong, thử dán sang chuyến đi khác. Vẫn vừa thì viết lại."]
+          }
+        ],
+        "soat": [
+          "Có đủ năm đoạn, đoạn nào cũng lùi vào một chút.",
+          "Mở bài có nói đi đâu, vì sao đi.",
+          "Trên đường chỉ hai, ba câu, không kể ăn gì, mua gì.",
+          "Chỗ dừng dài nhất, có điều em thấy, em chạm, em biết thêm. Chỗ khác nhắc lướt, đúng thứ tự.",
+          "Kết bài không dán được sang chuyến đi khác.",
+          "Tên riêng viết hoa: tên làng, tên đền, tên người."
+        ],
+        "uu_tien": [1,3,2,0,4],
+        "muc": [
+          {
+            "ten": "Đủ ba phần",
+            "diem": 0.5,
+            "dat": "có mở bài nói đi đâu, vì sao đi; thân bài tách đoạn; có kết bài.",
+            "chua": "viết liền một khối, hoặc thiếu hẳn mở bài hay kết bài.",
+            "khen": "Bài của con có đủ mở, thân, kết, nhìn là thấy gọn.",
+            "sua": "Con tách bài ra từng đoạn, sang chỗ mới thì xuống dòng nhé.",
+            "sua_ngan": "tách bài ra từng đoạn, sang chỗ mới thì xuống dòng"
+          },
+          {
+            "ten": "Chỗ dừng kể kĩ",
+            "diem": 1,
+            "dat": "có một chỗ kể thật kĩ: thấy gì, nghe gì, làm gì ở đó; các chỗ khác được nhắc lướt, đúng thứ tự.",
+            "chua": "chỗ nào cũng kể một hai câu, toàn giờ giấc, ăn uống.",
+            "khen": "Bố mẹ đọc tới chỗ ấy mà như được đi cùng con.",
+            "sua": "Con chọn một chỗ nhớ nhất rồi kể kĩ hơn: thấy gì, nghe gì, chạm vào gì?",
+            "sua_ngan": "chọn một chỗ nhớ nhất, kể kĩ: thấy gì, nghe gì, chạm gì"
+          },
+          {
+            "ten": "Biết thêm một điều",
+            "diem": 1,
+            "dat": "kể được một điều hay về nơi ấy, nhất là nghe từ người thật.",
+            "chua": "không có gì để biết đó là nơi nào, có gì đặc biệt.",
+            "khen": "Nhờ bài của con mà bố mẹ biết thêm một điều về nơi ấy.",
+            "sua": "Con thêm một điều con biết được ở nơi ấy, ai kể cho con cũng được.",
+            "sua_ngan": "thêm một điều em biết được ở nơi ấy"
+          },
+          {
+            "ten": "Lòng con",
+            "diem": 1,
+            "dat": "thấy được trước khi đi con nghĩ gì, đi về con nghĩ khác thế nào.",
+            "chua": "chỉ có “rất vui, rất bổ ích”.",
+            "khen": "Bố mẹ thấy chuyến đi ấy đã để lại một điều trong con.",
+            "sua": "Con đổi “rất vui, rất bổ ích” thành một điều chỉ chuyến đi này mới có.",
+            "sua_ngan": "đổi “rất vui, bổ ích” thành điều chỉ chuyến này mới có"
+          },
+          {
+            "ten": "Câu, chữ",
+            "diem": 0.5,
+            "dat": "câu có dấu chấm, tên riêng viết hoa, sai dưới năm lỗi chính tả.",
+            "chua": "viết dài không chấm, hoặc sai nhiều lỗi chính tả.",
+            "khen": "Câu gọn, chữ rõ, bố mẹ đọc rất dễ.",
+            "sua": "Con đọc to lại, chỗ nào ngắt hơi thì đặt dấu chấm.",
+            "sua_ngan": "đọc to lại, chỗ nào ngắt hơi thì đặt dấu chấm"
+          }
+        ],
+        "de": [
+          {
+            "hoi": "Viết bài văn kể lại một chuyến tham quan: di tích, bảo tàng hoặc làng nghề.",
+            "phe": [
+              {
+                "ten": "Di tích, bảo tàng",
+                "mau": [
+                  [
+                    "Có những con rùa đã đứng yên một chỗ mấy trăm năm mà không kêu mỏi.",
+                    "Em gặp chúng ở Văn Miếu, Hà Nội, trong chuyến đi của lớp hồi tháng Mười.",
+                    "Sắp thi giữa kì, cô muốn cả lớp tới xem ngày xưa người ta học hành ra sao, còn em chỉ nghĩ: chắc lại xem nhà cổ, chán lắm."
+                  ],
+                  ["Xe chạy gần hai tiếng, cả lớp hát tới khản cổ.","Vừa tới nơi, em thấy một cái cổng gạch rêu phủ, bước qua là tiếng còi xe tắt hẳn."],
+                  [
+                    "Đầu tiên, chúng em qua Khuê Văn Các, đi vòng quanh cái hồ vuông. Rồi em dừng lại ở vườn bia.",
+                    "Bia đá dựng trên lưng rùa, tấm nọ nối tấm kia, tấm nào cũng kín đặc chữ.",
+                    "Em ngồi thụp xuống cạnh hàng rào, nhìn sát một con. Cái đầu nó mòn nhẵn, bóng như có người lau hằng ngày.",
+                    "Cô hướng dẫn kể: “Ngày trước ai đi thi cũng tới xoa đầu rùa lấy may. Xoa nhiều quá, giờ phải rào lại.”",
+                    "Hoá ra ai đi thi cũng run như em. Em rụt cái tay đang định thò qua rào, chỉ khẽ vẫy nó một cái."
+                  ],
+                  ["Lúc ra về, trời đổ mưa nhỏ, mái ngói mấy dãy nhà bia ướt sẫm lại.","Sáng nay em chỉ mong được về sớm, vậy mà lên xe rồi em còn ngoái nhìn mãi."],
+                  [
+                    "Em mang về cái đầu rùa mòn bóng, và ý nghĩ rằng ai học hành cũng có lúc sợ.",
+                    "Từ đó, trước giờ kiểm tra, em không xoa đầu ai cả, em xem lại bài thêm một lượt."
+                  ]
+                ]
+              },
+              {
+                "ten": "Làng nghề",
+                "mau": [
+                  [
+                    "Trên tường phòng em có một con gà trống, bộ lông đỏ mọc lệch hẳn ra ngoài nét vẽ.",
+                    "Em tự in nó ở làng tranh Đông Hồ, hôm cả lớp đi tham quan hồi đầu năm lớp tám.",
+                    "Cô cho đi để biết tranh Tết ngày xưa làm ra sao, còn em thì nghĩ: in tranh chứ có gì đâu, ấn một cái là xong."
+                  ],
+                  [
+                    "Xe chạy dọc bờ đê, cả lớp hát hết bài này sang bài khác.",
+                    "Vừa tới nơi, em thấy tranh phơi kín dây trong sân, gà, lợn, chuột nằm sát nhau như đang ngủ trưa."
+                  ],
+                  [
+                    "Đầu tiên, chúng em xem kho ván khắc, xem các cô quét giấy. Rồi em dừng lại ở gian in tranh.",
+                    "Mùi hồ nếp thoang thoảng, tiếng xơ mướp xoa lên giấy nghe soàn soạt.",
+                    "Em ấn tấm ván màu đỏ xuống, xoa thật nhanh. Tới lúc in nét đen thì con gà đã lệch hẳn ra ngoài.",
+                    "Bác thợ cầm lên xem, cười: “Mỗi màu một tấm ván cháu ạ. Vội một tấm là hỏng cả con gà.”",
+                    "Em xin in lại tờ nữa, lần này nín thở, đặt từng góc giấy cho khớp rồi mới dám xoa."
+                  ],
+                  [
+                    "Lúc ra về, trời đã xế chiều, ai cũng cuộn tranh ôm trước ngực vì sợ gãy.",
+                    "Sáng em còn bảo in tranh thì có gì đâu, chiều em ngồi giữ cuộn giấy suốt hai tiếng, chẳng dám ngủ."
+                  ],
+                  [
+                    "Em treo con gà lệch chứ không treo con gà đẹp, để nhớ rằng màu nào cũng phải đợi tới lượt mình.",
+                    "Từ đó, tô bản đồ hay chép bài, hễ muốn làm ào cho xong, em lại ngó lên tường."
+                  ]
+                ]
+              }
+            ]
+          },
+          {
+            "hoi": "Viết bài văn kể lại một chuyến đi cùng gia đình mà em nhớ nhất.",
+            "phe": [
+              {
+                "ten": "Về quê",
+                "mau": [
+                  [
+                    "Mùi rơm mới phơi là mùi em nhớ nhất của mùa hè năm ngoái.",
+                    "Hè ấy, bố đưa em về quê nội một tuần, đúng lúc nhà bác đang gặt.",
+                    "Bố bảo về cho biết hạt gạo ở đâu ra, còn em thì xị mặt, vì ở quê không có mạng để chơi điện tử."
+                  ],
+                  [
+                    "Xe khách lắc lư cả buổi sáng, em ngủ gật trên vai bố.",
+                    "Vừa tới nơi, em thấy cả con đường làng vàng rực, người ta phơi rơm kín mặt đường, xe phải bò từng tí."
+                  ],
+                  [
+                    "Đầu tiên, em ra ao xem vịt, sang nhà bà Tư xin ổi. Rồi trưa hôm sau, em theo bác ra ruộng.",
+                    "Máy gặt nổ giòn, châu chấu bay rào rào, nắng rát cả gáy.",
+                    "Em ôm thử một bó lúa, lá lúa cứa vào tay, ngứa ran, mới đi mấy bước đã phải đặt xuống.",
+                    "Bác lau mồ hôi, bảo: “Một bát cơm là cả buổi còng lưng đấy cháu.”",
+                    "Em nhớ tới bữa trước, em bỏ dở nửa bát rồi chạy đi chơi. Tối ấy, em vét sạch bát, vét tới hạt cuối cùng."
+                  ],
+                  [
+                    "Hôm về, bác vác ra cho nhà em một bao gạo mới, buộc bằng sợi rơm, còn ấm nắng.",
+                    "Lúc tới, em hỏi ở đây có mạng không. Lúc về, em quên béng, chỉ hỏi bố bao giờ lại gặt."
+                  ],
+                  ["Em mang về mấy vết xước trên tay và cái mùi rơm không gói vào đâu được.","Từ đó, bát cơm của em lúc nào cũng sạch, chẳng cần mẹ nhắc."]
+                ]
+              },
+              {
+                "ten": "Ra biển, lên núi",
+                "mau": [
+                  [
+                    "Lần đầu ngắm mặt trời mọc trên biển, em lại chẳng nhìn mặt trời.",
+                    "Đó là chuyến đi biển hè năm em học lớp bảy, có bố mẹ và em Bi.",
+                    "Cả năm bố mẹ mới được nghỉ cùng một đợt nên đưa cả nhà đi, còn em chỉ mong được tắm cho thật đã."
+                  ],
+                  [
+                    "Cả nhà đi từ khuya, đường tối om, em Bi ngủ gục trên đùi em.",
+                    "Vừa tới nơi, em nghe tiếng sóng trước khi nhìn thấy biển, ầm ì như có ai thở rất to trong bóng tối."
+                  ],
+                  [
+                    "Đầu tiên, chúng em tắm, đắp lâu đài cát. Rồi năm giờ sáng hôm sau, bố gọi cả nhà ra bãi đón bình minh.",
+                    "Trên bãi đã có mấy chục người đang kéo một cái lưới dài, vừa kéo vừa hò.",
+                    "Em xin kéo cùng, sợi dây thừng ướt, nặng trịch, rát bỏng cả hai lòng bàn tay.",
+                    "Một cô trong nhóm bảo: “Hôm nào biển động thì cả xóm nhịn cháu ạ.”",
+                    "Em chợt nghĩ tới đĩa cá mình hay gẩy ra vì sợ xương. Lưới lên bờ, chỉ có một rổ cá con, vậy mà em cũng reo to như mọi người."
+                  ],
+                  ["Lúc về, lòng bàn tay em vẫn còn đỏ, em cứ xoè ra khoe với em Bi.","Lúc đi em mong tắm biển, lúc về em chỉ kể chuyện kéo lưới."],
+                  ["Biển trong đầu em giờ không chỉ để tắm, nó có thêm sợi dây thừng ướt và rổ cá con buổi sớm.","Từ đó, tới bữa có cá, em ngồi gỡ xương ăn hết."]
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    }
+  ]
+}

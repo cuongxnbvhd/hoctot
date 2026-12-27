@@ -1,0 +1,1869 @@
+{
+  "id": "vb5",
+  "ten": "Bàn một chuyện đời sống",
+  "lop": 7,
+  "sgk": "Ngữ văn 7, tập hai, Bài 6, Bài 8; Ngữ văn 8, tập một, Bài 5",
+  "mo_ta": "Tán thành mà góp được lí do mới, phản đối mà vẫn lịch sự, bàn thói xấu mà không bêu ai.",
+  "y": [
+    {
+      "id": "a",
+      "ten": "Tán thành: đừng chỉ vỗ tay theo",
+      "giang": [
+        {
+          "xoa": true,
+          "noi": "Cô hỏi: ai đồng ý với bạn Lan? Cả lớp giơ tay rào rào. Cô hỏi tiếp: vì sao? Nam đứng lên: thưa cô, vì bạn Lan nói đúng ạ!",
+          "bang": "Cô: “Vì sao em đồng ý?”\nNam: “Vì bạn nói **đúng** ạ!”",
+          "dang": "chao"
+        },
+        {
+          "xoa": true,
+          "noi": "Nghe Nam nói xong, mình biết thêm được điều gì không?",
+          "bang": "“Đúng, vì nó đúng.”",
+          "doan": true,
+          "chon": ["Không, Nam chỉ nói lại thôi","Có, biết là Nam đồng ý"],
+          "dap": ["Đúng thế. Nam vỗ tay theo, chứ chưa góp được gì.","Ừ, biết được đúng một điều ấy thôi. Còn vì sao thì vẫn trống trơn em ạ."],
+          "dang": "nghi"
+        },
+        {
+          "xoa": true,
+          "noi": "Đề thi hay cho sẵn một ý kiến, rồi bảo em viết bài tán thành. Tán thành không phải vỗ tay. Là góp thêm lí do cho ý kiến ấy đứng vững hơn.",
+          "bang": "Tán thành = **góp thêm lí do** của em"
+        },
+        {
+          "xoa": true,
+          "noi": "Trên đề thi, bài này có cái tên dài lắm: bài văn nghị luận về một vấn đề trong đời sống. Gặp hai chữ nghị luận, em cứ hiểu là bàn, có lí lẽ, có bằng chứng.",
+          "bang": "**Nghị luận** = bàn\ncó **lí lẽ** (Lí, Rõ) và **bằng chứng** (Ví)"
+        },
+        {
+          "xoa": true,
+          "noi": "Việc đầu tiên là hiểu cho đúng ý kiến người ta. Nhất là khi nó là một câu tục ngữ, nói một đằng mà ý một nẻo.",
+          "bang": "“Có công mài sắt, có ngày nên kim.”"
+        },
+        {
+          "xoa": true,
+          "noi": "Có bạn viết ngay: em đồng ý, vì kim khâu rất có ích. Em thấy bạn ấy hiểu câu này đúng chưa?",
+          "bang": "“Có công mài sắt, có ngày nên kim.”\nBạn viết: “Em đồng ý, vì **kim khâu** rất có ích.”",
+          "cho": 5,
+          "dang": "nghi"
+        },
+        {
+          "xoa": true,
+          "noi": "Bạn ấy mới nhìn cái vỏ là cái kim. Cái ruột là chuyện kiên trì cơ. Nên đoạn thân đầu tiên, em nói lại ý kiến bằng lời của mình cho chắc.",
+          "hinh": {
+            "loai": "vo",
+            "dong": [
+              "Thanh sắt to mà mài mãi cũng thành cái kim bé.",
+              "Câu ấy muốn nói: việc khó mấy, kiên trì thì cũng xong.",
+              "Em thấy điều đó đúng với cả việc học, việc chơi."
+            ],
+            "nhan": ["Vỏ","Ruột","Đồng ý"]
+          }
+        },
+        {
+          "xoa": true,
+          "noi": "Hiểu rồi mới tới lí do. Mỗi lí do một đoạn, ba câu quen thuộc: Lí, Rõ, Ví. Cô viết đoạn đầu, em xem câu Ví ổn chưa?",
+          "hinh": {
+            "loai": "vo",
+            "dong": [
+              "Trước hết, kiên trì thì việc khó hoá ra dễ dần.",
+              "Hôm nay làm được một tí, mai thêm một tí, cộng lại là nhiều.",
+              "Có rất nhiều người đã thành công nhờ kiên trì."
+            ],
+            "nhan": ["Lí","Rõ","Ví"],
+            "sang": [2]
+          },
+          "cho": 6
+        },
+        {
+          "xoa": true,
+          "noi": "Rất nhiều người là những ai? Chẳng thấy ai cả. Cô gạch đi, gọi hẳn một người ra làm chứng.",
+          "hinh": {
+            "loai": "vo",
+            "dong": [
+              "Trước hết, kiên trì thì việc khó hoá ra dễ dần.",
+              "Hôm nay làm được một tí, mai thêm một tí, cộng lại là nhiều.",
+              "~~Có rất nhiều người đã thành công.~~ Thầy Nguyễn Ngọc Ký liệt cả hai tay, kiên trì tập viết bằng chân, rồi thành thầy giáo."
+            ],
+            "nhan": ["Lí","Rõ","Ví"]
+          }
+        },
+        {
+          "xoa": true,
+          "noi": "Chuyện kể xong, đừng bỏ đấy. Thêm một câu Thấy: chuyện ấy cho thấy điều gì. Câu này buộc câu Ví vào câu Lí, giống lúc em viết về bài thơ.",
+          "hinh": {
+            "loai": "vo",
+            "dong": [
+              "Trước hết, kiên trì thì việc khó hoá ra dễ dần.",
+              "Hôm nay làm được một tí, mai thêm một tí, cộng lại là nhiều.",
+              "Thầy Nguyễn Ngọc Ký liệt cả hai tay, kiên trì tập viết bằng chân, rồi thành thầy giáo.",
+              "Ngày nào cũng tập một tí, đôi chân làm được việc của đôi tay."
+            ],
+            "nhan": ["Lí","Rõ","Ví","Thấy"],
+            "sang": [3]
+          }
+        },
+        {
+          "xoa": true,
+          "noi": "Bằng chứng có hai loại. Người nổi tiếng thì kể đúng tên, đúng việc. Chuyện em thấy tận mắt thì có lúc, có việc. Bài nào có cả hai loại là chắc nhất.",
+          "bang": "**Người nhiều người biết:** đúng tên, đúng việc\n**Chuyện em thấy tận mắt:** có lúc, có việc"
+        },
+        {
+          "xoa": true,
+          "noi": "Đến lượt em. Ý kiến là: nên tập một môn thể thao. Bạn trước đã nói thể thao làm người khoẻ. Em góp thêm lí do nào?",
+          "bang": "Ý kiến: Nên tập một môn thể thao.\nĐã có: thể thao làm **người khoẻ**.",
+          "chon": [
+            "Em cũng thấy thể thao làm người khoẻ mạnh, dẻo dai",
+            "Có rất nhiều môn thể thao như bơi, cầu lông, bóng đá",
+            "Thua mãi rồi vẫn ra sân, mình quen dần với việc đứng dậy"
+          ],
+          "dung": 2,
+          "khen": "Hay quá! Bạn trước nói cái chân, em góp thêm cái gan. Ý kiến ấy đứng vững hẳn.",
+          "khen_lai": "Ừ, điều ấy bạn trước chưa nói. Tán thành là góp cái mới như thế.",
+          "sua": [
+            "Khoẻ mạnh thì bạn trước nói rồi, thế là vỗ tay theo thôi. Em tìm điều mới xem.",
+            "Kể tên các môn thì chưa thành lí do. Em tìm câu trả lời được vì sao nên tập nhé.",
+            null
+          ]
+        },
+        {
+          "xoa": true,
+          "noi": "Dặn em, đã tán thành thì đứng một bên tới câu cuối. Muốn nhắc điều người ta hay cãi thì được, nhưng nhắc một câu rồi đáp lại ngay, đừng bỏ lửng.",
+          "bang": "~~Em đồng ý… nhưng thật ra cũng không hẳn…~~\nCả bài **một bên**."
+        },
+        {
+          "xoa": true,
+          "noi": "Hiểu ý kiến, góp hai lí do, rồi chốt lại. Bài dạng này đi thi hay gặp lắm đấy. Em chọn đề, rồi chọn hai lí do em có chuyện để kể.",
+          "bang": "**Mở bài → Hiểu → Lí do 1 → Lí do 2 → Kết bài**",
+          "dang": "leo"
+        }
+      ],
+      "ghi_nho": [
+        "**Tán thành** là góp thêm lí do mới, không phải nói lại lời người ta.",
+        "Đoạn thân đầu: nói lại ý kiến **bằng lời của em**. Tục ngữ thì tìm **vỏ** và **ruột**.",
+        "Mỗi lí do một đoạn: **Lí, Rõ, Ví, Thấy**. Bằng chứng phải có tên người, có việc."
+      ],
+      "cau": [
+        {
+          "id": "a1",
+          "dang": "ghep",
+          "muc": 1,
+          "de": "Bài tán thành ý kiến “Nên viết chữ cho rõ ràng”. Nối mỗi tên với câu của nó.",
+          "cap": [
+            ["**Lí**","Trước hết, chữ rõ thì người đọc không hiểu nhầm."],
+            ["**Rõ**","Người chấm chỉ nhìn được nét chữ, đâu nghe được mình giải thích."],
+            ["**Ví**","Hôm thứ Hai, em viết số một giống số bảy, cô gạch cả bài Toán."],
+            ["**Thấy**","Em tính đúng hết, chỉ một nét viết ẩu làm mất cả điểm."]
+          ],
+          "goi_y": ["Câu nào có lúc, có việc? Câu nào nói chuyện ấy cho thấy điều gì?"],
+          "giai": ["“Trước hết” nêu lí do, câu sau nói rõ thêm.","Chuyện hôm thứ Hai là câu Ví, câu nói nó cho thấy gì là câu Thấy."],
+          "khac": [
+            {
+              "de": "Bài tán thành ý kiến “Nên ghi chép ra giấy khi học”. Nối mỗi tên với câu của nó.",
+              "cap": [
+                ["**Lí**","Trước hết, viết ra thì nhớ lâu hơn."],
+                ["**Rõ**","Tay viết một lần, đầu phải nghĩ thêm một lần."],
+                ["**Ví**","Tuần trước, Hà quên vở, hôm sau chẳng nhớ nổi công thức nào."],
+                ["**Thấy**","Cùng ngồi nghe một bài, chỉ thiếu cây bút mà rơi mất cả bài."]
+              ],
+              "goi_y": ["Câu nào có lúc, có việc? Câu nào nói chuyện ấy cho thấy điều gì?"],
+              "giai": ["“Trước hết” nêu lí do, câu sau nói rõ thêm.","Chuyện tuần trước là câu Ví, câu nói nó cho thấy gì là câu Thấy."]
+            }
+          ]
+        },
+        {
+          "id": "a9",
+          "dang": "chon",
+          "muc": 1,
+          "de": "Đề ghi: “Viết bài văn **nghị luận** trình bày ý kiến tán thành của em với câu: Thương người như thể thương thân.”\nĐề bảo em làm gì?",
+          "dung": "Bàn về câu ấy: nêu lí do vì sao đúng, có bằng chứng",
+          "nhieu": [
+            {"c":"Kể lại một lần em giúp người khác, kể kĩ từ đầu tới cuối","vi":"Đấy là bài kể chuyện. Trong bài nghị luận, chuyện chỉ kể gọn để làm bằng chứng."},
+            {"c":"Viết ra cảm xúc của em khi đọc câu ấy, càng tha thiết càng hay","vi":"Đấy là bài biểu cảm. Nghị luận thì cần lí lẽ và bằng chứng."}
+          ],
+          "goi_y": ["Nghị luận là bàn. Bàn thì cần hai thứ gì?"],
+          "giai": ["Nghị luận là bàn: có lí lẽ, có bằng chứng.","Chuyện thật vẫn kể, nhưng kể gọn để làm chứng."],
+          "khac": [
+            {
+              "de": "Đề ghi: “Viết bài văn **nghị luận** trình bày ý kiến tán thành của em về việc đọc truyện cho em bé nghe.”\nBài nào **đúng việc** đề giao?",
+              "dung": "Nêu hai lí do nên đọc truyện, lí do nào cũng có chuyện thật",
+              "nhieu": [
+                {"c":"Kể lại truyện “Tấm Cám” cho thật hay, để em bé nào nghe cũng thích","vi":"Đấy là bài kể lại truyện, chưa bàn vì sao nên đọc."},
+                {"c":"Tả em Bi lúc nằm nghe đọc truyện, hai mắt tròn xoe như hòn bi ve","vi":"Đấy là bài tả. Hình ảnh ấy dễ thương, nhưng chỉ làm bằng chứng được thôi."}
+              ],
+              "goi_y": ["Nghị luận là bàn. Bàn thì cần hai thứ gì?"],
+              "giai": ["Nghị luận là bàn: có lí lẽ, có bằng chứng.","Kể hay tả chỉ giúp một đoạn nhỏ trong bài."]
+            }
+          ]
+        },
+        {
+          "id": "a2",
+          "dang": "chon",
+          "muc": 2,
+          "de": "Ý kiến: **“Gần mực thì đen, gần đèn thì rạng.”**\nCâu nào **hiểu đúng** ý kiến ấy?",
+          "dung": "Chơi với ai lâu ngày thì dễ giống người ấy, cả cái hay lẫn cái dở",
+          "nhieu": [
+            {"c":"Ngồi học thì nên ngồi gần đèn cho sáng","vi":"Đây mới là cái vỏ, chuyện mực với đèn. Câu tục ngữ nói chuyện người cơ."},
+            {"c":"Người xấu thì suốt đời vẫn là người xấu, không thay đổi được","vi":"Câu tục ngữ nói mình bị ảnh hưởng bởi người ở gần, không nói ai là người xấu mãi."}
+          ],
+          "goi_y": ["Mực với đèn là vỏ. Thay chúng bằng hai kiểu bạn bè xem."],
+          "giai": ["Mực là chỗ xấu, đèn là chỗ tốt, “gần” là chơi với, sống cùng.","Hiểu đúng ruột rồi mới góp lí do được."],
+          "khac": [
+            {
+              "de": "Ý kiến: **“Ăn quả nhớ kẻ trồng cây.”**\nCâu nào **hiểu đúng** ý kiến ấy?",
+              "dung": "Được hưởng điều gì thì nhớ ơn người đã làm ra nó",
+              "nhieu": [
+                {"c":"Ăn quả xong thì nên giữ hạt lại mà trồng","vi":"Đây mới là cái vỏ, chuyện quả với cây. Câu tục ngữ nói chuyện ơn nghĩa cơ."},
+                {"c":"Muốn có quả ăn thì mỗi người phải tự trồng lấy cây của mình","vi":"Câu tục ngữ khuyên nhớ ơn người khác, không khuyên tự trồng."}
+              ],
+              "goi_y": ["Quả với cây là vỏ. Thay chúng bằng bát cơm, con chữ xem."],
+              "giai": ["Quả là điều mình được hưởng, kẻ trồng cây là người làm ra nó.","Hiểu đúng ruột rồi mới góp lí do được."]
+            }
+          ]
+        },
+        {
+          "id": "a3",
+          "dang": "chon",
+          "muc": 2,
+          "de": "Ý kiến: “Nên đọc sách mỗi ngày.” Bạn trước đã nói: đọc sách thì **biết thêm nhiều điều**.\nCâu nào **góp được lí do mới**?",
+          "dung": "Đọc sách tập cho mình ngồi yên một chỗ, bớt sốt ruột",
+          "nhieu": [
+            {"c":"Đọc sách giúp mình mở mang hiểu biết về thế giới xung quanh","vi":"Mở mang hiểu biết vẫn là biết thêm nhiều điều, chỉ đổi lời thôi."},
+            {"c":"Em cũng đồng ý với bạn, bạn nói hay lắm","vi":"Đây là vỗ tay theo, chưa góp thêm lí do nào."}
+          ],
+          "goi_y": ["Nói lại mỗi câu bằng hai chữ. Câu nào khác “hiểu biết”?"],
+          "giai": ["Tập ngồi yên, bớt sốt ruột: điều này bạn trước chưa nói.","Tán thành hay là nhờ góp được cái mới."],
+          "khac": [
+            {
+              "de": "Ý kiến: “Nên trồng thêm cây trong thành phố.” Bạn trước đã nói: cây làm **không khí trong lành**.\nCâu nào **góp được lí do mới**?",
+              "dung": "Có bóng cây thì người già, trẻ con mới chịu ra ngoài",
+              "nhieu": [
+                {"c":"Cây xanh hút khói bụi, cho chúng ta bầu không khí sạch sẽ","vi":"Không khí sạch sẽ vẫn là không khí trong lành, chỉ đổi lời thôi."},
+                {"c":"Em rất tán thành, ý kiến này đúng quá","vi":"Đây là vỗ tay theo, chưa góp thêm lí do nào."}
+              ],
+              "goi_y": ["Nói lại mỗi câu bằng hai chữ. Câu nào khác “không khí”?"],
+              "giai": ["Có bóng mát thì người ta ra ngoài, gặp nhau: điều này bạn trước chưa nói.","Tán thành hay là nhờ góp được cái mới."]
+            }
+          ]
+        },
+        {
+          "id": "a4",
+          "dang": "tim-loi",
+          "muc": 2,
+          "khong_kiem": true,
+          "de": "Đoạn thân tán thành ý kiến “Nên học một nhạc cụ”. Câu nào **định làm bằng chứng mà rỗng không**?",
+          "dong": [
+            "Hơn nữa, học đàn thì tập được tính kiên nhẫn.",
+            "Một câu nhạc ngắn cũng phải gảy đi gảy lại cả chục lần.",
+            "Thực tế đã chứng minh điều đó rất rõ ràng.",
+            "Chính vì phải lặp lại nên người học bớt nóng vội."
+          ],
+          "sai": 2,
+          "sua": "Chị em hay cáu, học đàn một năm, giờ gỡ chỉ rối cũng chẳng kêu ca.",
+          "vi": ["Câu này nêu lí do.","Câu này nói rõ thêm vì sao phải kiên nhẫn.",null,"Câu này nói rõ thêm cho lí do ở trên."],
+          "goi_y": ["Tìm câu đứng ở chỗ câu Ví. Trong câu ấy có ai, có việc gì không?"],
+          "giai": ["“Thực tế đã chứng minh”: thực tế nào, của ai?","Thay bằng một người thật, một việc thật."],
+          "khac": [
+            {
+              "de": "Đoạn thân tán thành ý kiến “Nên nói lời cảm ơn”. Câu nào **định làm bằng chứng mà rỗng không**?",
+              "dong": [
+                "Trước hết, một lời cảm ơn làm người ta quên mệt.",
+                "Ai làm việc gì cũng mong có người nhìn thấy.",
+                "Điều này thì ai ai cũng công nhận.",
+                "Được cảm ơn là biết việc mình làm có ích."
+              ],
+              "sai": 2,
+              "sua": "Hôm qua em cảm ơn bác lao công, bác cười mãi, còn quay lại vẫy tay.",
+              "vi": ["Câu này nêu lí do.","Câu này nói rõ thêm vì sao người ta vui.",null,"Câu này nói rõ thêm cho lí do ở trên."],
+              "goi_y": ["Tìm câu đứng ở chỗ câu Ví. Trong câu ấy có ai, có việc gì không?"],
+              "giai": ["“Ai ai cũng công nhận”: ai ai là những ai?","Thay bằng một người thật, một việc thật."]
+            }
+          ]
+        },
+        {
+          "id": "a5",
+          "dang": "sap-xep",
+          "muc": 2,
+          "de": "Xếp thành **dàn ý** bài tán thành ý kiến “Nên học nấu ăn từ nhỏ”.",
+          "buoc": [
+            "Tối qua em nấu bát canh đầu tiên; có ý kiến như thế, em tán thành",
+            "Ý kiến ấy không đòi nấu giỏi, chỉ cần tự lo được một bữa",
+            "Trước hết, bố mẹ về muộn vẫn có cơm",
+            "Quan trọng hơn, mình biết quý bữa cơm mẹ nấu",
+            "Bát canh hơi mặn mà cả nhà ăn hết; mai em nấu tiếp"
+          ],
+          "goi_y": ["Hiểu ý kiến rồi mới nêu lí do.","Hình ảnh ở mở bài quay lại ở kết bài."],
+          "giai": ["Mở bài, Hiểu, hai lí do, rồi kết bài.","Bát canh ở mở bài quay lại ở kết bài, đọc rất khép."],
+          "khac": [
+            {
+              "de": "Xếp thành **dàn ý** bài tán thành ý kiến “Nên biết nói lời xin lỗi”.",
+              "buoc": [
+                "Ba ngày em với Hà không nói chuyện; có ý kiến như thế, em tán thành",
+                "Xin lỗi là nhận phần sai của mình, không phải nhận hết",
+                "Trước hết, chuyện giận nhau dừng lại được",
+                "Quan trọng hơn, nói ra rồi thì lòng mình nhẹ hẳn",
+                "Hai chữ mà gỡ được cả ba ngày; mai em xin lỗi trước"
+              ],
+              "goi_y": ["Hiểu ý kiến rồi mới nêu lí do.","Hình ảnh ở mở bài quay lại ở kết bài."],
+              "giai": ["Mở bài, Hiểu, hai lí do, rồi kết bài.","Ba ngày ở mở bài quay lại ở kết bài, đọc rất khép."]
+            }
+          ]
+        },
+        {
+          "id": "a6",
+          "dang": "chon",
+          "muc": 3,
+          "de": "Bài tán thành ý kiến “Học sinh nên đi bộ tới trường”.\nBằng chứng nào **chắc nhất**?",
+          "dung": "Từ hôm đi bộ, em leo bốn tầng lầu không phải dừng lại thở",
+          "nhieu": [
+            {
+              "c": "Bác sĩ nào cũng bảo đi bộ là môn thể thao tốt cho sức khoẻ",
+              "vi": "“Bác sĩ nào cũng bảo” thì không rõ là ai. Bằng chứng phải chỉ ra được người, được việc."
+            },
+            {"c":"Nam đi xe đạp tới trường, ngày nào cũng đúng giờ, chưa muộn bao giờ","vi":"Có người, có việc, mà là chuyện đi xe đạp, không làm chứng cho đi bộ."},
+            {"c":"Nếu ai cũng đi bộ thì chắc chắn mọi người sẽ sống rất lâu","vi":"Đây là điều đoán, chưa xảy ra, không làm chứng được."}
+          ],
+          "goi_y": ["Soát hai điều: có người có việc thật không, có đúng chuyện đi bộ không?"],
+          "giai": ["Có người là em, có việc leo bốn tầng, và đúng chuyện đi bộ.","Chuyện nhỏ mà thật thì chắc hơn lời to."],
+          "khac": [
+            {
+              "de": "Bài tán thành ý kiến “Học sinh nên tự dọn phòng mình”.\nBằng chứng nào **chắc nhất**?",
+              "dung": "Hôm tự dọn, em tìm lại được cái bút mất từ học kì trước",
+              "nhieu": [
+                {
+                  "c": "Các nhà khoa học đều nói phòng gọn thì đầu óc cũng gọn gàng",
+                  "vi": "“Các nhà khoa học” thì không rõ là ai. Bằng chứng phải chỉ ra được người, được việc."
+                },
+                {"c":"Hà rất chăm, tối nào cũng rửa bát giúp mẹ rồi mới ngồi vào học","vi":"Có người, có việc, mà là chuyện rửa bát, không làm chứng cho dọn phòng."},
+                {"c":"Nếu ai cũng dọn phòng thì chắc chắn cả nước sẽ sạch đẹp","vi":"Đây là điều đoán, chưa xảy ra, không làm chứng được."}
+              ],
+              "goi_y": ["Soát hai điều: có người có việc thật không, có đúng chuyện dọn phòng không?"],
+              "giai": ["Có người là em, có việc tìm lại cái bút, và đúng chuyện dọn phòng.","Chuyện nhỏ mà thật thì chắc hơn lời to."]
+            }
+          ]
+        },
+        {
+          "id": "a7",
+          "dang": "chon",
+          "muc": 3,
+          "de": "Đề: Viết bài **tán thành** ý kiến “Thua keo này, bày keo khác”.\nKết bài của Nam: “Thua thì làm lại là đúng. Nhưng thua nhiều quá thì cũng nên nghỉ cho khoẻ. Tuỳ mỗi người thôi.”\nKết bài ấy **hỏng** ở đâu?",
+          "dung": "Đang tán thành lại rút lui ở phút cuối",
+          "nhieu": [
+            {"c":"Không có chữ “Tóm lại” ở đầu kết bài","vi":"Có “Tóm lại” hay không đều được. Chỗ hỏng nằm ở ý, không phải ở chữ nối."},
+            {"c":"Câu đầu không nhắc lại đúng nguyên văn câu tục ngữ","vi":"Câu Chốt nói bằng lời mới là tốt, không cần chép nguyên văn."},
+            {"c":"Kết bài phải kể thêm một chuyện thật nữa","vi":"Chuyện thật thì nằm ở thân bài. Kết bài chỉ chốt lại."}
+          ],
+          "goi_y": ["Đọc xong câu cuối, em còn biết Nam đứng về bên nào không?"],
+          "giai": ["“Nên nghỉ”, “tuỳ mỗi người” làm cả bài mềm nhũn ra.","Đã tán thành thì đứng một bên tới câu cuối cùng."],
+          "khac": [
+            {
+              "de": "Đề: Viết bài **tán thành** ý kiến “Đói cho sạch, rách cho thơm”.\nKết bài của Hà: “Nghèo mà vẫn thật thà thì đẹp lắm. Nhưng đói quá, lấy tạm của người ta một tí cũng chẳng sao. Ai thích thế nào thì tuỳ.”\nKết bài ấy **hỏng** ở đâu?",
+              "dung": "Đang tán thành lại rút lui ở phút cuối",
+              "nhieu": [
+                {"c":"Không có chữ “Vì vậy” ở đầu kết bài","vi":"Có “Vì vậy” hay không đều được. Chỗ hỏng nằm ở ý, không phải ở chữ nối."},
+                {"c":"Câu đầu không nhắc lại đúng nguyên văn câu tục ngữ","vi":"Câu Chốt nói bằng lời mới là tốt, không cần chép nguyên văn."},
+                {"c":"Kết bài phải nêu thêm một lí do mới nữa","vi":"Lí do mới thì nằm ở thân bài. Kết bài chỉ chốt lại."}
+              ],
+              "goi_y": ["Đọc xong câu cuối, em còn biết Hà đứng về bên nào không?"],
+              "giai": ["“Cũng chẳng sao”, “thì tuỳ” làm cả bài mềm nhũn ra.","Đã tán thành thì đứng một bên tới câu cuối cùng."]
+            }
+          ]
+        },
+        {
+          "id": "a8",
+          "dang": "chon",
+          "muc": 3,
+          "de": "Hai đoạn thân của Minh, bài tán thành “Nên ngủ sớm”:\n“Trước hết, ngủ sớm thì sáng dậy tỉnh táo. …”\n“Hơn nữa, ngủ sớm thì sáng hôm sau đầu óc sáng suốt. …”\nMinh nên sửa thế nào?",
+          "dung": "Đổi đoạn hai sang lí do khác, như đỡ cáu với em",
+          "nhieu": [
+            {"c":"Đổi “Hơn nữa” thành “Quan trọng hơn” cho mạnh mẽ","vi":"Đổi chữ nối thì hai đoạn vẫn nói cùng một điều."},
+            {"c":"Đảo đoạn hai lên trước đoạn một cho lạ","vi":"Đảo chỗ thì hai đoạn vẫn nói cùng một điều."},
+            {"c":"Thêm vào mỗi đoạn một câu Ví thật hay","vi":"Có thêm chuyện thật thì vẫn chỉ có một lí do, nói hai lần."}
+          ],
+          "goi_y": ["Nói lại mỗi đoạn bằng hai chữ. Có khác nhau không?"],
+          "giai": ["“Tỉnh táo” với “đầu óc sáng suốt” là một.","Phải tìm một điều khác hẳn: tâm trạng, sức khoẻ, thời giờ."],
+          "khac": [
+            {
+              "de": "Hai đoạn thân của Lan, bài tán thành “Nên có một người bạn thân”:\n“Trước hết, có bạn thân thì lúc buồn có người nghe mình nói. …”\n“Hơn nữa, có bạn thân thì có người để tâm sự. …”\nLan nên sửa thế nào?",
+              "dung": "Đổi đoạn hai sang lí do khác, như có người dám nói mình sai",
+              "nhieu": [
+                {"c":"Đổi “Hơn nữa” thành “Mặt khác” cho phong phú hơn hẳn","vi":"Đổi chữ nối thì hai đoạn vẫn nói cùng một điều."},
+                {"c":"Đảo đoạn hai lên trước đoạn một cho người đọc thấy lạ mắt","vi":"Đảo chỗ thì hai đoạn vẫn nói cùng một điều."},
+                {"c":"Thêm vào mỗi đoạn một câu Ví có thật, có tên người rõ ràng","vi":"Có thêm chuyện thật thì vẫn chỉ có một lí do, nói hai lần."}
+              ],
+              "goi_y": ["Nói lại mỗi đoạn bằng hai chữ. Có khác nhau không?"],
+              "giai": ["“Có người nghe” với “có người tâm sự” là một.","Phải tìm một điều khác hẳn mà bạn thân đem lại."]
+            }
+          ]
+        }
+      ],
+      "viet": {
+        "hoi": ["","Chọn **hai** lí do em có chuyện thật để kể. Lí do mạnh hơn thì chạm sau."],
+        "chon": 2,
+        "phan": [
+          {
+            "ten": "Mở bài",
+            "nhap": "Câu Gọi: chuyện nhỏ nào dính tới ý kiến này?",
+            "khung": [
+              {"ten":"Gọi","viec":"Một chuyện nhỏ hoặc một câu hỏi, dính ngay tới ý kiến."},
+              {"ten":"Đề","viec":"Chép lại ý kiến, đặt trong ngoặc kép.","dau":"Có ý kiến cho rằng: “…”"},
+              {"ten":"Ý","viec":"Nói rõ em tán thành.","dau":"Em tán thành …"}
+            ],
+            "goi_y": ["Tuần này em có gặp chuyện gì giống thế không? Kể một câu thôi.","Muốn gọn thì nói thẳng, câu Gọi với câu Đề nhập làm một."]
+          },
+          {
+            "ten": "Hiểu",
+            "nhap": "Ý kiến ấy muốn nói điều gì?",
+            "khung": [
+              {"ten":"Vỏ","viec":"Ý kiến nói bằng hình ảnh gì, hoặc nhắc tới việc gì."},
+              {"ten":"Ruột","viec":"Ý kiến ấy muốn khuyên điều gì, nói bằng lời của em.","dau":"Câu ấy muốn nói: …"},
+              {"ten":"Đồng ý","viec":"Em thấy nó đúng ở đâu trong đời."}
+            ],
+            "goi_y": ["Thử giải thích câu ấy cho em Bi bốn tuổi nghe."]
+          },
+          {
+            "ten": "Lí do 1",
+            "y": true,
+            "khung": [
+              {"ten":"Lí","viec":"Lí do thứ nhất, nói thành một câu.","dau":"Trước hết, …"},
+              {"ten":"Rõ","viec":"Nói rõ thêm: vì sao lại thế, nhờ đâu mà thế."},
+              {"ten":"Ví","viec":"Chuyện thật: ai, lúc nào, việc gì."},
+              {"ten":"Thấy","viec":"Chuyện ấy cho thấy điều gì. Một câu, nối về câu Lí."}
+            ],
+            "goi_y": [
+              "Bí câu Rõ thì thử nói “Bởi vì …”, rồi bỏ hai chữ ấy đi.",
+              "Bí câu Ví thì hỏi: ở nhà, ở lớp, ngoài ngõ, em thấy ai như thế chưa?",
+              "Bí câu Thấy thì hỏi: kể chuyện ấy ra để làm gì nhỉ?"
+            ]
+          },
+          {
+            "ten": "Lí do 2",
+            "y": true,
+            "khung": [
+              {"ten":"Lí","viec":"Lí do mạnh hơn, nói thành một câu.","dau":"Quan trọng hơn, …"},
+              {"ten":"Rõ","viec":"Nói rõ thêm: vì sao lại thế, nhờ đâu mà thế."},
+              {"ten":"Ví","viec":"Chuyện thật: ai, lúc nào, việc gì."},
+              {"ten":"Thấy","viec":"Chuyện ấy cho thấy điều gì. Một câu, nối về câu Lí."}
+            ],
+            "goi_y": [
+              "Bí câu Rõ thì thử nói “Bởi vì …”, rồi bỏ hai chữ ấy đi.",
+              "Bí câu Ví thì hỏi: ở nhà, ở lớp, ngoài ngõ, em thấy ai như thế chưa?",
+              "Bí câu Thấy thì hỏi: kể chuyện ấy ra để làm gì nhỉ?"
+            ]
+          },
+          {
+            "ten": "Kết bài",
+            "nhap": "Mai em làm việc gì?",
+            "khung": [
+              {"ten":"Chốt","viec":"Ý cũ, lời mới. Nhặt một hình ảnh ở thân bài bỏ vào."},
+              {"ten":"Rộng","viec":"Nếu ai cũng nghĩ thế, làm thế thì sao?","dau":"Nếu ai cũng … thì …"},
+              {"ten":"Làm","viec":"Một việc bé, em làm được ngay.","dau":"Mai, em sẽ …"}
+            ],
+            "goi_y": ["Đọc lại hai đoạn thân, chuyện nào dễ nhớ nhất thì nhặt làm câu Chốt."]
+          }
+        ],
+        "soat": [
+          "Có đủ năm đoạn, đoạn nào cũng lùi vào một chút.",
+          "Đoạn Hiểu nói đúng cái ruột, không kẹt ở cái vỏ.",
+          "Hai lí do khác hẳn nhau.",
+          "Lí do nào cũng có một chuyện thật, có người, có việc.",
+          "Từ đầu tới cuối đứng về một bên, không “nhưng cũng tuỳ”.",
+          "Đọc to một lượt, chỗ nào hụt hơi thì thêm dấu chấm."
+        ],
+        "uu_tien": [3,2,1,0,4],
+        "muc": [
+          {
+            "ten": "Đủ ba phần",
+            "diem": 0.5,
+            "dat": "có mở bài, thân bài, kết bài; thân bài tách thành vài đoạn.",
+            "chua": "viết liền một khối, hoặc thiếu hẳn mở bài hay kết bài.",
+            "khen": "Bài của con có đủ mở, thân, kết, nhìn là thấy gọn.",
+            "sua": "Con xem lại đã đủ mở, thân, kết chưa, rồi sang lí do mới thì xuống dòng nhé.",
+            "sua_ngan": "xem lại đã đủ mở, thân, kết chưa, sang lí do mới thì xuống dòng"
+          },
+          {
+            "ten": "Hiểu ý kiến",
+            "diem": 1,
+            "dat": "nói lại đúng ý của câu ấy bằng lời của mình, và nói rõ là tán thành.",
+            "chua": "hiểu theo nghĩa đen, hoặc không nói mình tán thành.",
+            "khen": "Con hiểu câu ấy rất đúng, lại nói bằng lời của mình.",
+            "sua": "Con viết lại xem câu ấy thật ra muốn khuyên điều gì nhé.",
+            "sua_ngan": "viết lại xem câu ấy thật ra muốn khuyên điều gì"
+          },
+          {
+            "ten": "Lí do",
+            "diem": 1,
+            "dat": "hai lí do khác hẳn nhau, mỗi lí do một đoạn, có nói rõ thêm.",
+            "chua": "chỉ có một lí do, hoặc hai đoạn nói cùng một điều.",
+            "khen": "Hai lí do của con khác nhau và chắc, đọc là gật đầu.",
+            "sua": "Con đổi lí do ở đoạn thân thứ hai thành một điều khác hẳn nhé.",
+            "sua_ngan": "đổi lí do ở đoạn thân thứ hai thành một điều khác hẳn"
+          },
+          {
+            "ten": "Chuyện thật",
+            "diem": 1,
+            "dat": "mỗi lí do có một chuyện có người, có việc, và một câu nói chuyện ấy cho thấy điều gì.",
+            "chua": "chỉ nói “ai cũng biết”, “rất có ích”; hoặc kể chuyện xong bỏ đấy.",
+            "khen": "Chuyện con kể làm bố mẹ tin ngay.",
+            "sua": "Con thêm một chuyện con thấy tận mắt vào đoạn còn nói chung chung nhé.",
+            "sua_ngan": "thêm một chuyện em thấy tận mắt"
+          },
+          {
+            "ten": "Câu, chữ",
+            "diem": 0.5,
+            "dat": "câu có dấu chấm, sai dưới năm lỗi chính tả, chữ đọc được.",
+            "chua": "viết dài không chấm, hoặc sai nhiều lỗi chính tả.",
+            "khen": "Câu gọn, chữ rõ, bố mẹ đọc rất dễ.",
+            "sua": "Con đọc to lại, chỗ nào ngắt hơi thì đặt dấu chấm.",
+            "sua_ngan": "đọc to lại, chỗ nào ngắt hơi thì đặt dấu chấm"
+          }
+        ],
+        "de": [
+          {
+            "hoi": "Viết bài văn nghị luận trình bày ý kiến tán thành của em với câu: “Một cây làm chẳng nên non, ba cây chụm lại nên hòn núi cao.”",
+            "phe": [
+              {
+                "ten": "Tán thành",
+                "li": [{"c":"Nhiều người góp tay thì việc nặng hoá nhẹ"},{"c":"Người này yếu chỗ nào, người kia bù chỗ ấy"},{"c":"Có bạn bên cạnh thì đỡ nản"}],
+                "thua": [
+                  {"c":"Trồng nhiều cây thì không khí trong lành","vi":"Đây là cái vỏ, chuyện cây với núi. Mình đang tìm lí do cho chuyện chung sức."},
+                  {"c":"Làm một mình thì khỏi phải cãi nhau","vi":"Lí do này cãi lại ý kiến, mà đề bảo em tán thành."}
+                ],
+                "mau": [
+                  [
+                    "Sau cơn bão hồi tháng Chín, sân trường em ngập lá với cành gãy. Một mình em cầm cái chổi, quét mãi mới sạch được một góc.",
+                    "Lúc ấy em nhớ tới câu ca dao bà hay đọc: “Một cây làm chẳng nên non, ba cây chụm lại nên hòn núi cao.”",
+                    "Em tán thành câu ấy, vì chỉ nửa tiếng sau, em đã thấy nó đúng ngay trên cái sân này."
+                  ],
+                  [
+                    "Một cái cây đứng lẻ thì nhỏ bé, nhiều cây chụm lại mới nên hình nên dáng.",
+                    "Câu ấy muốn nói: việc quá sức một người thì nhiều người cùng làm sẽ xong.",
+                    "Em thấy nó đúng từ chuyện quét một cái sân tới chuyện giữ cả đất nước."
+                  ],
+                  [
+                    "Trước hết, nhiều người góp tay thì việc nặng hoá nhẹ.",
+                    "Việc to mấy mà chia ra thì mỗi người chỉ còn một phần nhỏ, không ai phải gánh cả.",
+                    "Hôm ấy, sáu bạn trong tổ thấy em loay hoay liền chạy ra, người quét, người hốt, người khiêng cành. Nửa tiếng là cả sân sạch bong.",
+                    "Vẫn cái sân ấy, vẫn đống lá ấy, chỉ thêm mấy đôi tay mà việc của cả buổi chiều xong trong nửa tiếng."
+                  ],
+                  [
+                    "Quan trọng hơn, người này yếu chỗ nào thì người kia bù chỗ ấy.",
+                    "Không ai giỏi hết mọi việc, nhưng một nhóm thì có đủ người cho mọi việc.",
+                    "Năm 1288, trên sông Bạch Đằng, quân ta người đóng cọc xuống lòng sông, người chèo thuyền nhử giặc, người nấp hai bên bờ đợi sẵn. Nước rút, thuyền quân Nguyên vướng cọc, tan tành cả đoàn.",
+                    "Có cọc mà không ai nhử thuyền giặc vào thì hàng cọc kia cũng chỉ là mấy khúc gỗ ngâm nước."
+                  ],
+                  [
+                    "Một đôi tay thì sạch một góc, bảy đôi tay thì sạch cả sân.",
+                    "Nếu ai cũng chịu góp một tay thì việc lớn mấy cũng có ngày xong.",
+                    "Mai, thấy bạn nào trực nhật một mình, em sẽ cầm chổi ra quét cùng."
+                  ]
+                ]
+              }
+            ]
+          },
+          {
+            "hoi": "Viết bài văn nghị luận trình bày ý kiến tán thành của em với câu: “Lời nói chẳng mất tiền mua, lựa lời mà nói cho vừa lòng nhau.”",
+            "phe": [
+              {
+                "ten": "Tán thành",
+                "li": [{"c":"Nói dễ nghe thì người ta mới chịu nghe"},{"c":"Một lời nặng có khi đau rất lâu"},{"c":"Mình nói dễ nghe, người ta cũng nói lại dễ nghe"}],
+                "thua": [
+                  {"c":"Lời nói không bán được ở chợ","vi":"Đây là cái vỏ của câu ca dao. Mình đang tìm lí do phải lựa lời."},
+                  {"c":"Nên khen cả khi bạn làm sai","vi":"Lựa lời là chọn cách nói, không phải nói dối cho bạn vui."}
+                ],
+                "mau": [
+                  [
+                    "Hôm kia, lớp em có hai bạn cùng đi mượn cục tẩy. Một bạn mượn được, một bạn thì không.",
+                    "Chuyện ấy làm em nhớ câu ca dao: “Lời nói chẳng mất tiền mua, lựa lời mà nói cho vừa lòng nhau.”",
+                    "Em tán thành câu ấy, vì em thấy chỉ đổi cách nói thôi là nhiều chuyện đã đổi theo."
+                  ],
+                  [
+                    "Lời nói không phải mua, ai cũng có sẵn, dùng bao nhiêu cũng được.",
+                    "Câu ấy muốn nói: đã không mất gì, sao mình không chọn cách nói cho người ta dễ nghe. Lựa lời không phải là nói dối, mà là nói điều thật bằng giọng tử tế.",
+                    "Em thấy nó đúng cả với những lúc rất lớn. Ngày 2 tháng 9 năm 1945, đang đọc Tuyên ngôn Độc lập, Bác Hồ dừng lại hỏi: “Tôi nói, đồng bào nghe rõ không?”, thế là cả biển người thấy gần hẳn lại."
+                  ],
+                  [
+                    "Trước hết, nói dễ nghe thì người ta mới chịu nghe mình.",
+                    "Nghe một câu gắt, ai cũng lo cãi lại, chẳng còn nghĩ xem câu ấy đúng hay sai.",
+                    "Hôm kia, Nam chìa tay bảo: “Đưa đây mượn cái!”, bạn bàn trên quay đi luôn. Hà thì hỏi: “Cho tớ mượn một phút nhé?”, thế là được cho cả cục tẩy.",
+                    "Cùng một cục tẩy, chỉ khác câu hỏi mà một bạn được, một bạn không."
+                  ],
+                  [
+                    "Quan trọng hơn, một lời nặng có khi đau rất lâu.",
+                    "Lời nói ra rồi thì không gom lại được, xin lỗi xong, người ta vẫn còn nhớ.",
+                    "Năm lớp ba, có bạn bảo em “hát như vịt”. Tới tận bây giờ, giờ Nhạc nào em cũng chỉ mấp máy môi.",
+                    "Bạn ấy chắc quên rồi, còn em thì mất luôn một điều mình thích."
+                  ],
+                  [
+                    "Một câu nói chẳng tốn đồng nào, mà xin được cả cục tẩy, hay làm mất hẳn một giọng hát.",
+                    "Nếu ai cũng dừng lại một giây trước khi nói thì lớp học sẽ êm hơn nhiều.",
+                    "Mai, em sẽ hỏi mượn bút bằng đúng giọng của Hà."
+                  ]
+                ]
+              }
+            ]
+          },
+          {
+            "hoi": "Viết bài văn nghị luận trình bày ý kiến tán thành của em về việc: “Học sinh nên có một buổi tối trong tuần không dùng điện thoại, máy tính.”",
+            "phe": [
+              {
+                "ten": "Tán thành",
+                "li": [{"c":"Cả nhà nói chuyện với nhau nhiều hơn"},{"c":"Được ngủ sớm, mắt được nghỉ"},{"c":"Tìm lại được những trò mình đã quên"}],
+                "thua": [
+                  {"c":"Điện thoại bây giờ rất đắt tiền","vi":"Đắt hay rẻ thì cũng chưa cho biết vì sao nên cất máy một buổi tối."},
+                  {"c":"Máy tính giúp em học nhiều thứ","vi":"Lí do này khuyên dùng máy, ngược với ý kiến em đang tán thành."}
+                ],
+                "mau": [
+                  [
+                    "Tối thứ Bảy trước, nhà em mất mạng. Em tưởng đó sẽ là buổi tối chán nhất tháng, ai ngờ lại vui nhất.",
+                    "Có ý kiến cho rằng: “Học sinh nên có một buổi tối trong tuần không dùng điện thoại, máy tính.”",
+                    "Em tán thành, vì em vừa được thử một buổi như thế."
+                  ],
+                  [
+                    "Ý kiến ấy không bảo mình vứt máy đi, chỉ xin một buổi trong bảy buổi.",
+                    "Nó muốn nói: thỉnh thoảng phải ngẩng đầu lên khỏi màn hình, để nhìn người ngồi cạnh và cho mình được nghỉ.",
+                    "Em thấy điều ấy vừa sức, và đúng với cả trẻ con lẫn người lớn."
+                  ],
+                  [
+                    "Trước hết, cất máy đi thì cả nhà nói chuyện với nhau nhiều hơn.",
+                    "Mỗi người một màn hình thì ngồi cạnh nhau mà như ở bốn nhà khác nhau.",
+                    "Tối mất mạng ấy, bố kể chuyện hồi bé trốn ngủ trưa đi bắt cá, bị bà cầm roi đuổi quanh ao. Em cười sặc cả nước, mà trước giờ em chưa từng nghe.",
+                    "Chuyện ấy vẫn ở đó từ lâu, chỉ thiếu một tối không ai nhìn máy."
+                  ],
+                  [
+                    "Quan trọng hơn, mắt với đầu mình được nghỉ thật sự.",
+                    "Xem thêm một đoạn, rồi một đoạn nữa, khó mà tự dừng được đúng giờ.",
+                    "Steve Jobs, người cho ra đời chiếc iPhone, từng kể rằng ở nhà ông hạn chế các con dùng đồ công nghệ. Còn em, mọi hôm mười một giờ vẫn trằn trọc, tối ấy chín rưỡi đã ngủ, sáng dậy trước cả chuông.",
+                    "Hoá ra em không khó ngủ, em chỉ khó rời cái màn hình."
+                  ],
+                  [
+                    "Mất mạng một tối, em lại được thêm một ông bố hay kể chuyện và một giấc ngủ ngon.",
+                    "Nếu ai cũng dành ra một tối như thế thì chắc ngõ em sẽ nhiều tiếng cười hơn.",
+                    "Thứ Bảy này, em sẽ tự cất máy vào ngăn kéo, không đợi mất mạng nữa."
+                  ]
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "b",
+      "ten": "Phản đối: bẻ ý kiến, không bẻ người",
+      "giang": [
+        {
+          "xoa": true,
+          "noi": "Minh bảo: đá bóng thì cần gì học Văn. Hà đốp lại: cậu ngốc thế! Hai bạn giận nhau, còn chuyện học Văn thì vẫn chưa ai nói tới.",
+          "bang": "Minh: “Đá bóng thì cần gì học Văn.”\nHà: “Cậu **ngốc** thế!”",
+          "dang": "chao"
+        },
+        {
+          "xoa": true,
+          "noi": "Hà có làm Minh đổi ý được không?",
+          "bang": "Hà bẻ cái gì vậy nhỉ?",
+          "doan": true,
+          "chon": ["Không, Hà chê Minh thôi","Có, Minh bị mắng nên phải nghe"],
+          "dap": [
+            "Đúng rồi. Hà bẻ người, còn cái ý kiến thì vẫn đứng nguyên, chẳng sứt miếng nào.",
+            "Bị mắng thì Minh im thôi, chứ trong bụng vẫn nghĩ thế. Muốn đổi ý thì phải nói vào cái ý ấy cơ."
+          ],
+          "dang": "nghi"
+        },
+        {
+          "xoa": true,
+          "noi": "Viết bài phản đối là bẻ cái ý kiến, không bẻ người nói. Giọng thì lịch sự, còn lí do thì chắc. Càng lịch sự, người ta càng khó cãi.",
+          "bang": "~~Ai nghĩ thế là ngốc.~~\n“Em **không đồng tình** với ý kiến này, vì…”"
+        },
+        {
+          "xoa": true,
+          "noi": "Muốn bẻ cái que thì tìm chỗ nó yếu. Ý kiến sai hay yếu ở ba chỗ: nói quá, quên mất điều quan trọng, hoặc làm theo thì có người chịu hại.",
+          "bang": "**1. Nói quá:** “ai cũng”, “lúc nào cũng”, “chỉ cần”\n**2. Quên mất** một điều quan trọng\n**3. Làm theo thì hại** ai đó"
+        },
+        {
+          "xoa": true,
+          "noi": "Ý kiến là: chỉ cần giỏi Toán là đủ, không cần học Văn. Em tìm xem nó yếu ở chỗ nào. Có khi hơn một chỗ đấy.",
+          "bang": "“**Chỉ cần** giỏi Toán là đủ, không cần học Văn.”",
+          "cho": 7,
+          "dang": "nghi"
+        },
+        {
+          "xoa": true,
+          "noi": "Chữ chỉ cần là nói quá rồi. Nó quên mất đề Toán cũng viết bằng chữ. Mà làm theo thì hại: lớn lên, viết cái đơn xin việc cũng chẳng ai hiểu.",
+          "bang": "Nói quá: **chỉ cần**\nQuên mất: **đề Toán cũng phải đọc**\nLàm theo thì hại: **viết đơn chẳng ai hiểu**"
+        },
+        {
+          "xoa": true,
+          "noi": "Nhưng khoan bẻ vội. Ý kiến nào cũng có một mẩu đúng. Mình nhận cái mẩu ấy trước, người ta thấy mình công bằng thì mới chịu nghe tiếp.",
+          "hinh": {
+            "loai": "vo",
+            "dong": [
+              "Ý kiến ấy cho rằng giỏi Toán rồi thì bỏ Văn cũng được.",
+              "Đúng là Toán rất cần, và có bạn học Văn mãi vẫn thấy khó.",
+              "Nhưng từ chỗ khó mà bảo không cần thì em không đồng tình."
+            ],
+            "nhan": ["Nói lại","Nhận","Nhưng"],
+            "sang": [1]
+          }
+        },
+        {
+          "xoa": true,
+          "noi": "Nhận với Nhưng chính là Khác và Đáp em học ở núi đầu tiên đấy. Giờ tới lượt bẻ. Mỗi chỗ yếu một đoạn, vẫn Lí, Rõ, Ví, Thấy.",
+          "hinh": {
+            "loai": "vo",
+            "dong": [
+              "Trước hết, không hiểu chữ thì Toán cũng không làm được.",
+              "Đề bài nào chẳng viết bằng câu, sai một chữ là sai cả bài.",
+              "Hôm kiểm tra, Minh tính đúng hết mà trượt câu cuối, vì đọc “hơn” thành “gấp”.",
+              "Minh đâu có thua con số, Minh thua một chữ."
+            ],
+            "nhan": ["Lí","Rõ","Ví","Thấy"]
+          }
+        },
+        {
+          "xoa": true,
+          "noi": "Đến lượt em. Ý kiến là: nhặt được thì là của mình. Câu nào bẻ đúng vào ý kiến ấy?",
+          "bang": "“Nhặt được thì là của mình.”",
+          "chon": [
+            "Bạn nào nghĩ thế thì đúng là người tham lam",
+            "Người nhặt thì mừng, còn người đánh rơi đang tìm khắp sân",
+            "Nhặt được tiền thì sướng, mua được bao nhiêu là kem"
+          ],
+          "dung": 1,
+          "khen": "Trúng ngay chỗ yếu! Ý kiến ấy quên mất người đánh rơi, em nhắc hộ họ.",
+          "khen_lai": "Ừ, đồ vẫn là của người đang đi tìm. Em nhớ ra họ là bẻ trúng rồi.",
+          "sua": [
+            "Câu này bẻ người mất rồi, giống Hà lúc nãy. Em tìm câu nói vào chuyện nhặt được xem.",
+            null,
+            "Câu này lại bênh ý kiến mất rồi. Em tìm chỗ ý kiến ấy quên mất nhé."
+          ]
+        },
+        {
+          "xoa": true,
+          "noi": "Lỗi hay gặp là nhận xong rồi quên bẻ, thành ra bài phản đối mà đọc như tán thành. Nhận một câu thôi, còn bẻ thì hai đoạn.",
+          "bang": "**Nhận:** một câu\n**Bẻ:** hai đoạn"
+        },
+        {
+          "xoa": true,
+          "noi": "Lỗi nữa là nói quá để thắng. Người ta bảo không cần Văn, em đừng cãi lại là không cần Toán. Thế thì mình cũng sai y như họ.",
+          "bang": "~~Văn mới quan trọng, Toán chẳng để làm gì.~~"
+        },
+        {
+          "xoa": true,
+          "noi": "Nói lại, nhận, rồi bẻ. Bình tĩnh mà chắc. Người giỏi tranh luận không nói to nhất, mà để người kia tự gật đầu. Em chọn một ý kiến để bẻ nhé.",
+          "bang": "**Mở bài → Nhận → Bẻ 1 → Bẻ 2 → Kết bài**",
+          "dang": "leo"
+        }
+      ],
+      "ghi_nho": [
+        "Phản đối là **bẻ ý kiến, không bẻ người**. Giọng lịch sự, lí do chắc.",
+        "Tìm chỗ yếu: **nói quá**, **quên mất** điều quan trọng, **làm theo thì hại** ai.",
+        "**Nhận** cái mẩu đúng một câu, rồi **Bẻ** hai đoạn, mỗi đoạn Lí, Rõ, Ví, Thấy."
+      ],
+      "cau": [
+        {
+          "id": "b1",
+          "dang": "ghep",
+          "muc": 1,
+          "de": "Bài phản đối ý kiến “Điểm số là tất cả”. Nối mỗi tên với câu của nó.",
+          "cap": [
+            ["**Nói lại**","Ý kiến ấy cho rằng cứ điểm cao là giỏi, là đủ."],
+            ["**Nhận**","Đúng là điểm số cho mình biết mình hiểu bài tới đâu."],
+            ["**Bẻ**","Nhưng điểm không đo được ai tốt bụng, ai giữ lời."],
+            ["**Bẻ người**","Ai nghĩ thế thì chỉ là đồ hám điểm."]
+          ],
+          "goi_y": ["Câu nào cho rằng ý kiến có chỗ đúng? Câu nào chê người nói?"],
+          "giai": ["Nhận cái đúng trước, rồi “Nhưng” là bắt đầu bẻ.","“Đồ hám điểm” là chê người, phải bỏ."],
+          "khac": [
+            {
+              "de": "Bài phản đối ý kiến “Con trai thì không được khóc”. Nối mỗi tên với câu của nó.",
+              "cap": [
+                ["**Nói lại**","Ý kiến ấy cho rằng con trai khóc là yếu đuối."],
+                ["**Nhận**","Đúng là con trai cũng cần tập cứng cỏi."],
+                ["**Bẻ**","Nhưng buồn mà phải nén thì nỗi buồn đâu có mất đi."],
+                ["**Bẻ người**","Người nói câu ấy chắc chẳng biết thương ai."]
+              ],
+              "goi_y": ["Câu nào cho rằng ý kiến có chỗ đúng? Câu nào chê người nói?"],
+              "giai": ["Nhận cái đúng trước, rồi “Nhưng” là bắt đầu bẻ.","“Chẳng biết thương ai” là chê người, phải bỏ."]
+            }
+          ]
+        },
+        {
+          "id": "b2",
+          "dang": "chon",
+          "muc": 1,
+          "de": "Ý kiến: “Có mạng rồi, **chẳng ai** cần tới thư viện nữa.”\nCâu nào bẻ đúng chỗ **nói quá**?",
+          "dung": "Vẫn có người cần: bạn em không có máy, chiều nào cũng tới đó",
+          "nhieu": [
+            {"c":"Thư viện trường em có hai tầng, rất nhiều sách, mở cửa tới năm giờ","vi":"Câu này tả thư viện, chưa trả lời có ai cần nó không."},
+            {"c":"Người nói câu ấy chắc là lười đọc sách nên mới nghĩ như vậy","vi":"Câu này bẻ người, chưa bẻ ý kiến."}
+          ],
+          "goi_y": ["Chữ “chẳng ai” nói quá. Chỉ cần tìm ra một người là đủ bẻ."],
+          "giai": ["Nói “chẳng ai” mà có một người vẫn cần là ý kiến lung lay ngay."],
+          "khac": [
+            {
+              "de": "Ý kiến: “Mưa thì **lúc nào** cũng chán.”\nCâu nào bẻ đúng chỗ **nói quá**?",
+              "dung": "Có hôm mưa vui: cả xóm em ra cống bắt cá rô ngược dòng",
+              "nhieu": [
+                {"c":"Mưa là do hơi nước bốc lên cao, gặp lạnh thì ngưng lại mà thành","vi":"Câu này giải thích mưa, chưa trả lời có lúc nào vui không."},
+                {"c":"Người nói câu ấy chắc là hay buồn nên nhìn đâu cũng thấy chán","vi":"Câu này bẻ người, chưa bẻ ý kiến."}
+              ],
+              "goi_y": ["Chữ “lúc nào” nói quá. Chỉ cần tìm ra một lần là đủ bẻ."],
+              "giai": ["Nói “lúc nào cũng” mà có một hôm vui là ý kiến lung lay ngay."]
+            }
+          ]
+        },
+        {
+          "id": "b3",
+          "dang": "chon",
+          "muc": 2,
+          "de": "Ý kiến: “Trò chơi điện tử chỉ có hại.”\nCâu **Nhận** nào vừa công bằng, vừa **không** làm mình thua luôn?",
+          "dung": "Đúng là chơi tới khuya thì hại mắt thật",
+          "nhieu": [
+            {"c":"Đúng là trò chơi điện tử chẳng có gì tốt cả","vi":"Nhận thế này là đồng ý luôn với ý kiến rồi, còn gì để bẻ nữa."},
+            {"c":"Đúng là ngày xưa có nhiều người nghĩ sai như thế","vi":"Có chữ “Đúng là” mà vẫn là gạt đi: chưa nhận chỗ nào của ý kiến là đúng."}
+          ],
+          "goi_y": ["Nhận một mẩu đúng thôi, đừng nhận cả ý kiến."],
+          "giai": ["“Chơi tới khuya thì hại mắt” là điều có thật, mà chưa hề nói trò chơi chỉ có hại.","Nhận vừa đủ rồi mới bẻ."],
+          "khac": [
+            {
+              "de": "Ý kiến: “Học thêm càng nhiều càng giỏi.”\nCâu **Nhận** nào vừa công bằng, vừa **không** làm mình thua luôn?",
+              "dung": "Đúng là có bạn nhờ học thêm mà theo kịp bài",
+              "nhieu": [
+                {"c":"Đúng là cứ học thêm nhiều thì sẽ giỏi hơn","vi":"Nhận thế này là đồng ý luôn với ý kiến rồi, còn gì để bẻ nữa."},
+                {"c":"Đúng là có nhiều người tin nhầm điều này","vi":"Có chữ “Đúng là” mà vẫn là gạt đi: chưa nhận chỗ nào của ý kiến là đúng."}
+              ],
+              "goi_y": ["Nhận một mẩu đúng thôi, đừng nhận cả ý kiến."],
+              "giai": ["“Có bạn theo kịp bài” là điều có thật, mà chưa hề nói càng nhiều càng tốt.","Nhận vừa đủ rồi mới bẻ."]
+            }
+          ]
+        },
+        {
+          "id": "b4",
+          "dang": "sap-xep",
+          "muc": 2,
+          "de": "Xếp thành đoạn **Nhận rồi Bẻ**, phản đối ý kiến “Trẻ con thì biết gì mà góp ý”.",
+          "buoc": [
+            "Ý kiến ấy cho rằng trẻ con còn nhỏ, nói gì cũng không đáng nghe.",
+            "Đúng là trẻ con chưa biết nhiều bằng người lớn.",
+            "Nhưng có những chỗ thấp, chỉ người thấp mới nhìn thấy.",
+            "Như hôm nọ, em Bi là người đầu tiên thấy cái ổ điện hở ở chân tường."
+          ],
+          "goi_y": ["Nói lại, Nhận, rồi mới tới “Nhưng”.","“Như hôm nọ” là chuyện thật, làm chứng cho câu ngay trước."],
+          "giai": ["Nói lại ý kiến, nhận chỗ đúng, bẻ, rồi đưa bằng chứng."],
+          "khac": [
+            {
+              "de": "Xếp thành đoạn **Nhận rồi Bẻ**, phản đối ý kiến “Đồ cũ thì vứt đi cho rồi”.",
+              "buoc": [
+                "Ý kiến ấy cho rằng đồ đã cũ thì giữ lại chỉ chật nhà.",
+                "Đúng là nhà chất đầy đồ hỏng thì chẳng ai thích.",
+                "Nhưng cũ chưa phải là hỏng, sửa một tí có khi còn dùng được mười năm.",
+                "Như cái xe đạp của em, ông thay cái xích, giờ chạy êm hơn xe mới."
+              ],
+              "goi_y": ["Nói lại, Nhận, rồi mới tới “Nhưng”.","“Như cái xe đạp” là chuyện thật, làm chứng cho câu ngay trước."],
+              "giai": ["Nói lại ý kiến, nhận chỗ đúng, bẻ, rồi đưa bằng chứng."]
+            }
+          ]
+        },
+        {
+          "id": "b5",
+          "dang": "tim-loi",
+          "muc": 2,
+          "khong_kiem": true,
+          "de": "Bài phản đối ý kiến “Thua thì bỏ, chơi tiếp làm gì”. Câu nào **bẻ người**, phải bỏ?",
+          "dong": [
+            "Em không đồng tình với ý kiến này.",
+            "Người nói câu ấy là kẻ hèn nhát.",
+            "Bỏ sau lần thua đầu thì chẳng biết mình có thể thắng hay không.",
+            "Đội lớp em thua ba trận, tới trận thứ tư thì thắng."
+          ],
+          "sai": 1,
+          "sua": "Đúng là thua thì ai cũng nản, em cũng thế.",
+          "vi": ["Câu này nói rõ mình phản đối, rất lịch sự.",null,"Câu này bẻ vào ý kiến: bỏ sớm thì mất gì.","Câu này là chuyện thật làm chứng."],
+          "goi_y": ["Câu nào nói về người, không nói về chuyện thua hay bỏ?"],
+          "giai": ["“Kẻ hèn nhát” chỉ làm người ta giận, ý kiến thì vẫn còn nguyên.","Thay bằng một câu Nhận thì người ta chịu nghe hơn."],
+          "khac": [
+            {
+              "de": "Bài phản đối ý kiến “Đã là bạn thân thì phải cho chép bài”. Câu nào **bẻ người**, phải bỏ?",
+              "dong": [
+                "Đúng là bạn thân thì nên giúp nhau.",
+                "Nhưng cho chép thì bạn được điểm, mà bài thì vẫn không hiểu.",
+                "Chỉ những đứa lười mới nghĩ ra câu ấy.",
+                "Hôm em ngồi giảng cho Nam mười phút, bài sau bạn tự làm được."
+              ],
+              "sai": 2,
+              "sua": "Tới lúc thi, chẳng có ai ngồi cạnh cho mình chép cả.",
+              "vi": ["Câu này nhận cái mẩu đúng của ý kiến.","Câu này bẻ vào ý kiến: cho chép thì bạn được gì, mất gì.",null,"Câu này là chuyện thật làm chứng."],
+              "goi_y": ["Câu nào nói về người, không nói về chuyện chép bài?"],
+              "giai": ["“Những đứa lười” chỉ làm người ta giận, ý kiến thì vẫn còn nguyên.","Thay bằng một lí do nữa thì chắc hơn."]
+            }
+          ]
+        },
+        {
+          "id": "b9",
+          "dang": "chon",
+          "muc": 2,
+          "de": "Ý kiến: “Thấy bạn bị bắt nạt thì cứ lờ đi cho yên.”\nCâu nào bẻ bằng cách chỉ ra **làm theo thì hại**?",
+          "dung": "Cả lớp cùng lờ đi thì người bắt nạt càng làm tới",
+          "nhieu": [
+            {"c":"Đúng là đứng ra can thì ai cũng thấy hơi sợ","vi":"Đây là câu Nhận, chưa bẻ."},
+            {"c":"Người nói câu ấy là người hèn, chẳng biết thương ai","vi":"Câu này bẻ người, chưa bẻ ý kiến."}
+          ],
+          "goi_y": ["Thử tưởng tượng cả lớp làm theo câu ấy. Ai chịu khổ?"],
+          "giai": ["Lờ đi thì mình yên một lúc, còn bạn kia khổ thêm: làm theo là có người chịu hại."],
+          "khac": [
+            {
+              "de": "Ý kiến: “Ốm thì cứ đi học, nghỉ làm gì.”\nCâu nào bẻ bằng cách chỉ ra **làm theo thì hại**?",
+              "dung": "Cả bàn lây nhau, tuần sau có khi nửa lớp phải nghỉ",
+              "nhieu": [
+                {"c":"Đúng là nghỉ một buổi thì phải chép bài bù khá mệt","vi":"Đây là câu Nhận, chưa bẻ."},
+                {"c":"Người nói câu ấy chắc là chưa ốm nặng bao giờ","vi":"Câu này nói về người, chưa bẻ ý kiến."}
+              ],
+              "goi_y": ["Thử tưởng tượng cả lớp làm theo câu ấy. Ai chịu khổ?"],
+              "giai": ["Cố đi học thì mình được một buổi, còn cả bàn ốm theo: làm theo là có người chịu hại."]
+            }
+          ]
+        },
+        {
+          "id": "b6",
+          "dang": "chon",
+          "muc": 3,
+          "de": "Ý kiến: “Không cần đội mũ bảo hiểm khi đi gần.”\nBạn nào bẻ **chắc nhất**?",
+          "dung": "Hà: “Anh trai em ngã ngay đầu ngõ nhà em. Mũ vỡ, đầu thì không.”",
+          "nhieu": [
+            {
+              "c": "Nam: “Đi đâu cũng phải đội mũ, vì đó là quy định, ai cũng phải theo.”",
+              "vi": "Quy định thì đúng, nhưng người kia hỏi vì sao đi gần cũng cần. Nam chưa trả lời chỗ ấy."
+            },
+            {"c":"Lan: “Đi xa thì nguy hiểm lắm, hôm nọ có một vụ tai nạn ở tận tỉnh bên.”","vi":"Ý kiến nói chuyện đi gần, Lan lại đưa chuyện đi xa ra, thế là trượt."},
+            {"c":"Minh: “Không đội mũ là người thiếu hiểu biết, chẳng coi trọng mạng sống.”","vi":"Minh bẻ người, chưa bẻ ý kiến."}
+          ],
+          "goi_y": ["Ý kiến nằm ở hai chữ “đi gần”. Ai bẻ trúng hai chữ ấy?"],
+          "giai": ["Ngã ngay đầu ngõ: gần thế mà vẫn cần mũ.","Bằng chứng đánh đúng chỗ yếu thì một câu là đủ."],
+          "khac": [
+            {
+              "de": "Ý kiến: “Nói dối một lần thôi thì chẳng sao.”\nBạn nào bẻ **chắc nhất**?",
+              "dung": "Lan: “Em nói dối là làm bài rồi. Mẹ bảo đưa xem, thế là phải nói dối thêm lần nữa.”",
+              "nhieu": [
+                {
+                  "c": "Nam: “Nói dối là xấu, từ bé thầy cô đã dạy chúng ta như vậy rồi.”",
+                  "vi": "Đúng là xấu, nhưng người kia hỏi một lần thì có sao. Nam chưa trả lời chỗ ấy."
+                },
+                {
+                  "c": "Hà: “Có người nói dối suốt mười năm, cuối cùng chẳng còn ai tin nữa.”",
+                  "vi": "Ý kiến nói chuyện một lần, Hà lại đưa chuyện mười năm ra, thế là trượt."
+                },
+                {"c":"Minh: “Ai nói câu ấy thì chắc là nói dối quen rồi, chẳng đáng tin.”","vi":"Minh bẻ người, chưa bẻ ý kiến."}
+              ],
+              "goi_y": ["Ý kiến nằm ở hai chữ “một lần”. Ai bẻ trúng hai chữ ấy?"],
+              "giai": ["Một lần kéo theo lần hai: thế thì đâu còn là một lần nữa.","Bằng chứng đánh đúng chỗ yếu thì một câu là đủ."]
+            }
+          ]
+        },
+        {
+          "id": "b7",
+          "dang": "chon",
+          "muc": 3,
+          "de": "Phản đối ý kiến “Chỉ cần thông minh, không cần chăm chỉ”, Nam viết: “Thông minh chẳng để làm gì. Chỉ cần chăm chỉ là việc gì cũng xong.”\nCô bảo Nam **mắc đúng lỗi** của ý kiến kia. Lỗi gì?",
+          "dung": "Nam cũng nói quá: “chẳng để làm gì”, “chỉ cần”",
+          "nhieu": [
+            {"c":"Nam cũng quay sang chê người nói, chưa nói vào ý kiến","vi":"Nam không chê ai cả. Em nhìn kĩ mấy chữ “chỉ cần”, “việc gì cũng” xem."},
+            {"c":"Nam cũng đưa ra một câu chuyện không có thật","vi":"Nam chưa kể chuyện nào. Lỗi nằm ở mấy chữ nói quá cơ."}
+          ],
+          "goi_y": ["Đặt hai ý kiến cạnh nhau, tìm chữ giống nhau."],
+          "giai": ["“Chỉ cần thông minh” với “chỉ cần chăm chỉ” quá như nhau.","Nói vừa thôi: “Thông minh mà không chăm thì cũng dừng giữa đường.”"],
+          "khac": [
+            {
+              "de": "Phản đối ý kiến “Bạn bè trên mạng lúc nào cũng tốt hơn bạn ngoài đời”, Hà viết: “Bạn trên mạng ai cũng xấu. Chỉ bạn ngoài đời mới là bạn thật.”\nCô bảo Hà **mắc đúng lỗi** của ý kiến kia. Lỗi gì?",
+              "dung": "Hà cũng nói quá: “ai cũng xấu”, “chỉ… mới là”",
+              "nhieu": [
+                {"c":"Hà cũng quay sang chê người nói, chưa nói vào ý kiến","vi":"Hà không chê người nói câu ấy. Em nhìn kĩ mấy chữ “ai cũng”, “chỉ” xem."},
+                {"c":"Hà cũng đưa ra một câu chuyện không có thật","vi":"Hà chưa kể chuyện nào. Lỗi nằm ở mấy chữ nói quá cơ."}
+              ],
+              "goi_y": ["Đặt hai ý kiến cạnh nhau, tìm chữ nói quá ở cả hai bên."],
+              "giai": ["“Lúc nào cũng tốt” với “ai cũng xấu” quá như nhau.","Nói vừa thôi: “Bạn trên mạng có người tốt, nhưng mình khó biết ai là ai.”"]
+            }
+          ]
+        },
+        {
+          "id": "b8",
+          "dang": "chon",
+          "muc": 3,
+          "de": "Bài phản đối ý kiến “Chuyện nhà người ta, đừng xen vào”.\n**Kết bài** nào hợp nhất?",
+          "dung": "“Một tiếng gõ cửa hôm ấy đã đưa bà Năm đi viện kịp. Mai, em sẽ hỏi thăm nhà bên một câu.”",
+          "nhieu": [
+            {
+              "c": "“Tóm lại, chuyện nhà ai nấy lo, nhưng thỉnh thoảng thì cũng nên hỏi han một chút cho phải phép.”",
+              "vi": "Câu này quay lại đồng ý với ý kiến mất nửa rồi."
+            },
+            {
+              "c": "“Vì thế, ai còn giữ suy nghĩ ấy thì thật là ích kỉ và đáng bị mọi người xa lánh, phê phán.”",
+              "vi": "Tới kết bài lại bẻ người. Bao nhiêu lịch sự ở trên đổ đi hết."
+            }
+          ],
+          "goi_y": ["Kết bài phải đứng vững một bên, mà vẫn lịch sự."],
+          "giai": ["Chốt bằng hình ảnh ở thân bài, rồi một việc nhỏ làm được ngay.","Không chê ai mà vẫn rõ mình phản đối."],
+          "khac": [
+            {
+              "de": "Bài phản đối ý kiến “Học xong là quên hết, học làm gì”.\n**Kết bài** nào hợp nhất?",
+              "dung": "“Quên bài thơ rồi, em vẫn còn thói quen đọc trước khi ngủ. Tối nay, em mở tiếp trang dở.”",
+              "nhieu": [
+                {
+                  "c": "“Tóm lại, học rồi cũng quên thật, nhưng thôi thì cứ học, vì bố mẹ với thầy cô bảo phải học.”",
+                  "vi": "Câu này quay lại đồng ý với ý kiến mất nửa rồi."
+                },
+                {
+                  "c": "“Vì thế, ai còn nói câu ấy thì chỉ là kẻ lười biếng, sau này chắc chắn sẽ không làm nên việc gì.”",
+                  "vi": "Tới kết bài lại bẻ người. Bao nhiêu lịch sự ở trên đổ đi hết."
+                }
+              ],
+              "goi_y": ["Kết bài phải đứng vững một bên, mà vẫn lịch sự."],
+              "giai": ["Chốt bằng thứ còn lại sau khi quên, rồi một việc nhỏ làm được ngay.","Không chê ai mà vẫn rõ mình phản đối."]
+            }
+          ]
+        }
+      ],
+      "viet": {
+        "hoi": ["","Chọn **hai** chỗ để bẻ. Chỗ nào em có chuyện thật để kể thì chọn."],
+        "chon": 2,
+        "phan": [
+          {
+            "ten": "Mở bài",
+            "nhap": "Câu Gọi: chuyện nhỏ nào dính tới ý kiến này?",
+            "khung": [
+              {"ten":"Gọi","viec":"Một chuyện nhỏ hoặc một câu hỏi, dính ngay tới ý kiến."},
+              {"ten":"Đề","viec":"Chép lại ý kiến, đặt trong ngoặc kép.","dau":"Có ý kiến cho rằng: “…”"},
+              {"ten":"Ý","viec":"Nói rõ em không đồng tình, giọng lịch sự.","dau":"Em không đồng tình …"}
+            ],
+            "goi_y": ["Tuần này em có gặp chuyện gì giống thế không? Kể một câu thôi.","Muốn gọn thì nói thẳng, câu Gọi với câu Đề nhập làm một."]
+          },
+          {
+            "ten": "Nhận",
+            "nhap": "Ý kiến ấy đúng được chỗ nào?",
+            "khung": [
+              {"ten":"Nói lại","viec":"Ý kiến ấy muốn nói gì, bằng lời của em.","dau":"Ý kiến ấy cho rằng …"},
+              {"ten":"Nhận","viec":"Một mẩu đúng của nó. Một câu thôi.","dau":"Đúng là …"},
+              {"ten":"Nhưng","viec":"Quay lại: vì sao thế vẫn chưa ổn.","dau":"Nhưng …"}
+            ],
+            "goi_y": ["Hỏi mình: vì sao có người lại nghĩ thế? Câu trả lời chính là mẩu đúng."]
+          },
+          {
+            "ten": "Bẻ 1",
+            "y": true,
+            "khung": [
+              {"ten":"Lí","viec":"Chỗ yếu thứ nhất, nói thành một câu.","dau":"Trước hết, …"},
+              {"ten":"Rõ","viec":"Nói rõ thêm: vì sao lại thế, nhờ đâu mà thế."},
+              {"ten":"Ví","viec":"Chuyện thật: ai, lúc nào, việc gì."},
+              {"ten":"Thấy","viec":"Chuyện ấy cho thấy điều gì. Một câu, nối về câu Lí."}
+            ],
+            "goi_y": [
+              "Bí câu Rõ thì thử nói “Bởi vì …”, rồi bỏ hai chữ ấy đi.",
+              "Bí câu Ví thì hỏi: ở nhà, ở lớp, ngoài ngõ, em thấy ai như thế chưa?",
+              "Bí câu Thấy thì hỏi: kể chuyện ấy ra để làm gì nhỉ?"
+            ]
+          },
+          {
+            "ten": "Bẻ 2",
+            "y": true,
+            "khung": [
+              {"ten":"Lí","viec":"Chỗ yếu nặng hơn, nói thành một câu.","dau":"Quan trọng hơn, …"},
+              {"ten":"Rõ","viec":"Nói rõ thêm: vì sao lại thế, nhờ đâu mà thế."},
+              {"ten":"Ví","viec":"Chuyện thật: ai, lúc nào, việc gì."},
+              {"ten":"Thấy","viec":"Chuyện ấy cho thấy điều gì. Một câu, nối về câu Lí."}
+            ],
+            "goi_y": [
+              "Bí câu Rõ thì thử nói “Bởi vì …”, rồi bỏ hai chữ ấy đi.",
+              "Bí câu Ví thì hỏi: ở nhà, ở lớp, ngoài ngõ, em thấy ai như thế chưa?",
+              "Bí câu Thấy thì hỏi: kể chuyện ấy ra để làm gì nhỉ?"
+            ]
+          },
+          {
+            "ten": "Kết bài",
+            "nhap": "Mai em làm việc gì?",
+            "khung": [
+              {"ten":"Chốt","viec":"Ý cũ, lời mới. Nhặt một hình ảnh ở thân bài bỏ vào."},
+              {"ten":"Rộng","viec":"Nếu ai cũng nghĩ thế, làm thế thì sao?","dau":"Nếu ai cũng … thì …"},
+              {"ten":"Làm","viec":"Một việc bé, em làm được ngay.","dau":"Mai, em sẽ …"}
+            ],
+            "goi_y": ["Đọc lại hai đoạn thân, chuyện nào dễ nhớ nhất thì nhặt làm câu Chốt."]
+          }
+        ],
+        "soat": [
+          "Có đủ năm đoạn, đoạn nào cũng lùi vào một chút.",
+          "Không có câu nào chê người nói.",
+          "Câu Nhận chỉ một câu, xong là quay lại ngay.",
+          "Hai đoạn bẻ vào hai chỗ khác nhau, đoạn nào cũng có chuyện thật.",
+          "Không cãi lại bằng lời nói quá, kiểu “Toán chẳng để làm gì”.",
+          "Đọc to một lượt, chỗ nào hụt hơi thì thêm dấu chấm."
+        ],
+        "uu_tien": [3,2,1,0,4],
+        "muc": [
+          {
+            "ten": "Đủ ba phần",
+            "diem": 0.5,
+            "dat": "có mở bài, thân bài, kết bài; thân bài tách thành vài đoạn.",
+            "chua": "viết liền một khối, hoặc thiếu hẳn mở bài hay kết bài.",
+            "khen": "Bài của con có đủ mở, thân, kết, nhìn là thấy gọn.",
+            "sua": "Con xem lại đã đủ mở, thân, kết chưa, rồi sang ý khác thì xuống dòng nhé.",
+            "sua_ngan": "xem lại đã đủ mở, thân, kết chưa, sang ý khác thì xuống dòng"
+          },
+          {
+            "ten": "Nhận rồi mới bẻ",
+            "diem": 1,
+            "dat": "nói rõ mình không đồng tình, có nhận một chỗ đúng, giọng lịch sự.",
+            "chua": "chê người nói, hoặc nhận nhiều quá thành ra đồng ý.",
+            "khen": "Con phản đối mà rất lịch sự, nghe là muốn gật đầu.",
+            "sua": "Con bỏ câu chê người nói, chỉ giữ một câu “Đúng là…” rồi “Nhưng…” nhé.",
+            "sua_ngan": "bỏ câu chê người nói, chỉ giữ một câu “Đúng là…” rồi “Nhưng…”"
+          },
+          {
+            "ten": "Lí do",
+            "diem": 1,
+            "dat": "hai lí do khác hẳn nhau, mỗi lí do một đoạn, có nói rõ thêm.",
+            "chua": "chỉ có một lí do, hoặc hai đoạn nói cùng một điều.",
+            "khen": "Hai lí do của con khác nhau và chắc, đọc là gật đầu.",
+            "sua": "Con đổi lí do ở đoạn thân thứ hai thành một điều khác hẳn nhé.",
+            "sua_ngan": "đổi lí do ở đoạn thân thứ hai thành một điều khác hẳn"
+          },
+          {
+            "ten": "Chuyện thật",
+            "diem": 1,
+            "dat": "mỗi lí do có một chuyện có người, có việc, và một câu nói chuyện ấy cho thấy điều gì.",
+            "chua": "chỉ nói “ai cũng biết”, “rất có ích”; hoặc kể chuyện xong bỏ đấy.",
+            "khen": "Chuyện con kể làm bố mẹ tin ngay.",
+            "sua": "Con thêm một chuyện con thấy tận mắt vào đoạn còn nói chung chung nhé.",
+            "sua_ngan": "thêm một chuyện em thấy tận mắt"
+          },
+          {
+            "ten": "Câu, chữ",
+            "diem": 0.5,
+            "dat": "câu có dấu chấm, sai dưới năm lỗi chính tả, chữ đọc được.",
+            "chua": "viết dài không chấm, hoặc sai nhiều lỗi chính tả.",
+            "khen": "Câu gọn, chữ rõ, bố mẹ đọc rất dễ.",
+            "sua": "Con đọc to lại, chỗ nào ngắt hơi thì đặt dấu chấm.",
+            "sua_ngan": "đọc to lại, chỗ nào ngắt hơi thì đặt dấu chấm"
+          }
+        ],
+        "de": [
+          {
+            "hoi": "Viết bài văn nghị luận trình bày ý kiến phản đối của em với quan niệm: “Trêu bạn một tí cho vui thôi, có sao đâu.”",
+            "phe": [
+              {
+                "ten": "Phản đối",
+                "li": [{"c":"Người trêu thấy vui, người bị trêu thì không"},{"c":"Một tí mỗi ngày cộng lại thành nhiều"},{"c":"Người đứng xem cũng bắt chước theo"}],
+                "thua": [
+                  {"c":"Người hay trêu là người xấu","vi":"Đây là bẻ người. Mình cần bẻ vào chuyện “có sao đâu”."},
+                  {"c":"Trêu nhau làm giờ ra chơi vui hơn","vi":"Lí do này lại bênh ý kiến mất rồi."}
+                ],
+                "mau": [
+                  [
+                    "Lớp em có một bạn mà suốt năm lớp sáu chẳng mấy ai gọi bằng tên thật.",
+                    "Hỏi thì các bạn cười: “Trêu bạn một tí cho vui thôi, có sao đâu.”",
+                    "Em không đồng tình với ý kiến ấy, dù chính em cũng từng cười theo."
+                  ],
+                  [
+                    "Ý kiến ấy cho rằng trêu là đùa, mà đùa thì chẳng ai mất gì.",
+                    "Đúng là bạn thân với nhau, thỉnh thoảng trêu một câu, cả hai cùng cười thì vui thật.",
+                    "Nhưng “có sao” hay không thì phải hỏi người bị trêu, chứ không phải hỏi người trêu."
+                  ],
+                  [
+                    "Trước hết, một trò đùa chỉ vui khi cả hai cùng cười.",
+                    "Người trêu nói xong thì quên, còn người bị trêu mang câu ấy về tận nhà.",
+                    "Bạn ấy bị gọi là “Còi”, lúc nào cũng cười theo. Vậy mà hôm chụp ảnh lớp, bạn xin ra đứng hàng cuối cùng, nấp sau lưng người cao nhất.",
+                    "Miệng cười mà chân thì lùi, thế là có sao rồi đấy."
+                  ],
+                  [
+                    "Quan trọng hơn, mỗi người một tí thì cộng lại không còn là một tí nữa.",
+                    "Các bạn cứ nghĩ mình chỉ trêu có một câu, không để ý bạn ấy đã nghe bao nhiêu câu.",
+                    "Chú vịt con xấu xí trong truyện của An-đéc-xen cũng thế, con này chê một câu, con kia mổ một cái, tới lúc chú phải bỏ trốn khỏi sân. Còn ở lớp em, có hôm em ngồi đếm thử, từ đầu giờ tới lúc về, bạn ấy bị gọi là “Còi” mười bốn lần.",
+                    "Không bạn nào thấy mình trêu nhiều, mà người bị trêu thì nghe rất nhiều."
+                  ],
+                  [
+                    "Mười bốn cái “một tí” trong một ngày, cộng lại thì đủ đẩy một người xuống hàng cuối.",
+                    "Nếu ai cũng gọi đúng tên nhau thì tấm ảnh lớp em sẽ chẳng có bạn nào phải nấp.",
+                    "Mai, em sẽ gọi bạn ấy bằng tên thật: “Nam ơi!”"
+                  ]
+                ]
+              }
+            ]
+          },
+          {
+            "hoi": "Viết bài văn nghị luận trình bày ý kiến phản đối của em với quan niệm: “Không thích môn nào thì cứ bỏ môn ấy.”",
+            "phe": [
+              {
+                "ten": "Phản đối",
+                "li": [{"c":"Chưa học tới nơi thì chưa biết mình có thích không"},{"c":"Môn nọ cần tới môn kia"},{"c":"Bỏ một lần, lần sau gặp khó lại bỏ"}],
+                "thua": [
+                  {"c":"Ai nghĩ thế là lười","vi":"Đây là bẻ người. Mình cần bẻ vào chuyện bỏ môn."},
+                  {"c":"Học môn mình thích thì vào nhanh hơn","vi":"Câu này nhận chỗ đúng của ý kiến. Để nó vào đoạn Nhận, đừng dùng để bẻ."}
+                ],
+                "mau": [
+                  [
+                    "Đầu năm lớp sáu, em lấy bút đỏ gạch chéo môn Sử trong thời khoá biểu, coi như không có.",
+                    "Hồi ấy em nghĩ đúng như câu này: “Không thích môn nào thì cứ bỏ môn ấy.”",
+                    "Bây giờ thì em không đồng tình nữa, và em có hai lí do."
+                  ],
+                  [
+                    "Ý kiến ấy cho rằng học môn mình không thích thì chỉ phí thời giờ.",
+                    "Đúng là học môn mình thích thì vào nhanh hơn thật.",
+                    "Nhưng thích hay không, nhiều khi chỉ là chuyện của hôm nay, sang tháng đã khác."
+                  ],
+                  [
+                    "Trước hết, chưa học tới nơi thì chưa biết mình có thích hay không.",
+                    "Môn nào lúc đầu cũng có chỗ khó, mà đang khó thì khó thấy thích.",
+                    "Em ghét Sử cho tới hôm cô kể chuyện Trần Quốc Toản không được vào bàn việc nước, tức quá, bóp nát quả cam trong tay lúc nào không biết. Tối ấy em mượn sách, đọc liền một mạch.",
+                    "Nếu bỏ hẳn từ đầu năm thì em đã chẳng bao giờ gặp được quả cam ấy."
+                  ],
+                  [
+                    "Quan trọng hơn, các môn dựa vào nhau, bỏ môn này là hụt sang môn khác.",
+                    "Giải Toán thì phải đọc được đề, học Khoa học tự nhiên thì phải biết tính.",
+                    "Chú em mê máy tính nên hồi đi học bỏ hẳn tiếng Anh. Tới lúc học lập trình, mở trang hướng dẫn ra thấy toàn tiếng Anh, chú phải học lại từ những chữ đầu tiên.",
+                    "Cái chú tưởng bỏ được lại là cái chú cần nhất."
+                  ],
+                  [
+                    "Gạch một nét chéo thì nhanh lắm, mà suýt nữa em gạch luôn cả môn mình thích.",
+                    "Nếu ai cũng chịu thử thêm vài tuần thì sẽ bớt đi bao nhiêu môn bị bỏ oan.",
+                    "Tối nay, em sẽ mở môn mình ngại nhất ra, đọc trước một trang."
+                  ]
+                ]
+              }
+            ]
+          },
+          {
+            "hoi": "Viết bài văn nghị luận trình bày ý kiến phản đối của em với quan niệm: “Việc nhà là việc của mẹ và con gái.”",
+            "phe": [
+              {
+                "ten": "Phản đối",
+                "li": [{"c":"Nhà của chung thì việc cũng là của chung"},{"c":"Con trai không biết làm thì sau này khổ"},{"c":"Mẹ cũng đi làm, cũng mệt"}],
+                "thua": [
+                  {"c":"Con gái làm việc nhà rất khéo","vi":"Câu này nhận chỗ đúng của ý kiến. Để nó vào đoạn Nhận, đừng dùng để bẻ."},
+                  {"c":"Nhà em có một cái máy rửa bát","vi":"Có máy hay không thì cũng chưa trả lời việc nhà là của ai."}
+                ],
+                "mau": [
+                  [
+                    "Ở quê em, bữa giỗ nào cũng thế: các bác trai ngồi uống nước trên nhà, dưới bếp toàn là các bác gái.",
+                    "Có người còn bảo: “Việc nhà là việc của mẹ và con gái.”",
+                    "Em là con trai, và em không đồng tình với ý kiến ấy."
+                  ],
+                  [
+                    "Ý kiến ấy cho rằng nấu cơm, rửa bát là việc sinh ra đã dành cho phụ nữ.",
+                    "Đúng là ở nhiều nhà, mẹ và chị nấu nướng khéo hơn thật.",
+                    "Nhưng khéo là vì làm nhiều, chứ đâu phải sinh ra đã biết. Ông Gordon Ramsay là đàn ông mà nấu ăn nổi tiếng khắp thế giới đấy thôi."
+                  ],
+                  [
+                    "Trước hết, nhà là của chung thì việc cũng là của chung.",
+                    "Cả nhà cùng ăn cơm, cùng làm bẩn bát, sao lại chỉ một người phải rửa?",
+                    "Tối nào mẹ em rửa bát, lau bếp xong cũng tám giờ rưỡi. Lúc ấy bố con em đã xem hết một tập phim, mà ban ngày mẹ cũng đi làm như bố.",
+                    "Cùng một bữa cơm mà người được nghỉ, người thì chưa, thế đâu phải là của chung."
+                  ],
+                  [
+                    "Quan trọng hơn, con trai không biết việc nhà thì chính con trai thiệt.",
+                    "Lớn lên đi học xa, chẳng có mẹ nào đi theo để nấu cơm.",
+                    "Anh họ em lên thành phố học, tháng đầu ăn mì gói tới đau dạ dày, phải gọi về hỏi mẹ cách nấu nồi cơm.",
+                    "Việc tưởng của con gái hoá ra là việc ai muốn tự lo cho mình cũng cần."
+                  ],
+                  [
+                    "Cái bát không biết ai là con trai, ai là con gái, nó chỉ biết ai cầm miếng rửa.",
+                    "Nếu ai cũng đứng dậy dọn cùng thì mẹ em cũng được xem trọn một tập phim.",
+                    "Tối nay, em rửa bát, còn mẹ ngồi vào chỗ của em."
+                  ]
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "c",
+      "ten": "Bàn về một thói xấu",
+      "giang": [
+        {
+          "xoa": true,
+          "noi": "Nhà có cái vòi rỉ nước. Bố không đứng mắng cái vòi. Bố xem nó rỉ ở đâu, vì sao rỉ, tốn bao nhiêu nước, rồi lấy đồ ra sửa.",
+          "bang": "Tách… tách… tách…",
+          "dang": "chao"
+        },
+        {
+          "xoa": true,
+          "noi": "Bàn về một thói xấu cũng là bài nghị luận, và làm y như thế. Mình không đứng mắng. Mình đi đủ bốn câu hỏi của bố, từ nhìn cho rõ tới sửa cho được.",
+          "bang": "**Trông thế nào?**\n**Vì đâu?**\n**Hại gì?**\n**Sửa thế nào?**"
+        },
+        {
+          "xoa": true,
+          "noi": "Cô chọn thói nước đến chân mới nhảy, tức là việc gì cũng để tới phút cuối. Câu đầu của cô thế này. Em có thấy ai trong đó không?",
+          "hinh": {"loai":"vo","dong":["Trì hoãn là một thói xấu rất tai hại."],"nhan":["Trông thế nào"]},
+          "cho": 5,
+          "dang": "nghi"
+        },
+        {
+          "xoa": true,
+          "noi": "Chẳng thấy ai cả. Cô gạch đi, cho em nhìn tận mắt. Đọc xong khối bạn giật mình: ơ, giống mình thế!",
+          "hinh": {
+            "loai": "vo",
+            "dong": [
+              "~~Trì hoãn là một thói xấu rất tai hại.~~ Thứ Hai cô giao bài, thứ Ba bảo còn sớm, thứ Tư bảo để mai.",
+              "Tới tối Chủ nhật, mười giờ đêm, đèn bàn mới bật, vừa viết vừa ngáp."
+            ],
+            "nhan": ["Trông thế nào","Trông thế nào"]
+          }
+        },
+        {
+          "xoa": true,
+          "noi": "Vì đâu mà người ta hay để tới phút cuối nhỉ?",
+          "bang": "**Vì đâu?**",
+          "doan": true,
+          "chon": ["Vì việc khó, nghĩ tới là ngại","Vì cứ tưởng còn nhiều thời gian"],
+          "dap": ["Đúng đấy. Ngại quá nên lảng đi, mà càng lảng thì việc càng to ra.","Ừ, cái chữ còn sớm ấy lừa được rất nhiều người, cả cô nữa."]
+        },
+        {
+          "xoa": true,
+          "noi": "Hỏi vì đâu không phải để bênh. Hiểu vì đâu rồi thì mới biết sửa chỗ nào. Người mắc thói ấy đọc cũng thấy mình được hiểu.",
+          "bang": "**Vì đâu:** việc khó thì ngại,\nlại tưởng còn nhiều thời gian"
+        },
+        {
+          "xoa": true,
+          "noi": "Hại gì thì nói từ gần ra xa. Trước là hại mình, sau là hại người bên cạnh. Mỗi cái hại kèm một chuyện thật.",
+          "hinh": {
+            "loai": "vo",
+            "dong": ["Hại nhất là chính mình: bài làm vội thì sai, mà ngủ thì thiếu.","Rồi hại sang người khác: hôm thuyết trình, một mình Nam chưa xong mà cả nhóm phải chịu."],
+            "nhan": ["Hại mình","Hại người khác"]
+          }
+        },
+        {
+          "xoa": true,
+          "noi": "Còn sửa thế nào? Đừng viết phải chăm chỉ hơn. Nói việc cụ thể, bé tới mức không ai từ chối được.",
+          "bang": "~~Chúng ta cần chăm chỉ hơn.~~\n**Làm ngay năm phút đầu,** hôm nhận bài.\nĐã bắt đầu rồi thì không ngại nữa."
+        },
+        {
+          "xoa": true,
+          "noi": "Có người sẽ cãi: để phút cuối em mới làm nhanh được. Mình nói hộ câu ấy ra, rồi đáp lại. Vẫn là Khác với Đáp thôi.",
+          "hinh": {
+            "loai": "vo",
+            "dong": ["Có bạn bảo: “Sát giờ em mới có hứng.”","Nhưng cái hứng ấy là do sợ, mà sợ thì làm được một lần, chẳng làm được mãi."],
+            "nhan": ["Khác","Đáp"]
+          }
+        },
+        {
+          "xoa": true,
+          "noi": "Đến lượt em. Bài bàn về thói hay ngắt lời người khác. Câu nào trả lời cho câu hỏi trông thế nào?",
+          "bang": "Thói **hay ngắt lời người khác**: trông thế nào?",
+          "chon": [
+            "Bà mới kể tới đoạn hay, Nam đã chen vào: “Cháu biết rồi!”",
+            "Ngắt lời làm người ta buồn, lần sau không muốn kể nữa",
+            "Hay ngắt lời là một thói quen rất xấu, cần phê phán"
+          ],
+          "dung": 0,
+          "khen": "Nhìn thấy ngay luôn! Có bà, có Nam, có cả câu chen ngang.",
+          "khen_lai": "Ừ, có người, có việc thì người đọc mới giật mình thấy giống mình.",
+          "sua": [
+            null,
+            "Câu này nói ngắt lời thì hại gì. Em tìm câu cho mình nhìn thấy một người đang ngắt lời cơ.",
+            "Câu này mới gọi tên, chưa cho ai nhìn thấy gì. Em tìm câu có người, có lời nói xem."
+          ]
+        },
+        {
+          "xoa": true,
+          "noi": "Dặn em, bàn về thói, đừng bêu tên một bạn trong lớp. Muốn ví dụ thì lấy chính mình, vừa thật, vừa chẳng ai giận.",
+          "bang": "~~Bạn Hùng lớp em rất hay nói dối.~~\n“**Chính em** cũng từng…”"
+        },
+        {
+          "xoa": true,
+          "noi": "Trông thế nào, vì đâu, hại gì, sửa thế nào. Bài này dài nhất từ đầu núi, nhưng mỗi đoạn chỉ trả lời một câu hỏi. Em đi từng đoạn nhé.",
+          "bang": "**Mở bài → Trông thế nào → Vì đâu → Hại gì → Sửa thế nào → Kết bài**",
+          "dang": "leo"
+        }
+      ],
+      "ghi_nho": [
+        "Bàn về thói xấu, trả lời bốn câu: **Trông thế nào, Vì đâu, Hại gì, Sửa thế nào**.",
+        "Bàn về **thói**, không bêu **người**. Ví dụ hay nhất là chính em.",
+        "Cách sửa phải là **việc cụ thể, bé**, không phải “cần chăm chỉ hơn”."
+      ],
+      "cau": [
+        {
+          "id": "c1",
+          "dang": "ghep",
+          "muc": 1,
+          "de": "Bài bàn về thói **quên trả đồ mượn**. Nối mỗi câu hỏi với câu trả lời.",
+          "cap": [
+            ["**Trông thế nào?**","Mượn thì “mai trả nhé”, ba tuần sau vẫn “mai trả nhé”."],
+            ["**Vì đâu?**","Cất lẫn vào đồ mình, lâu dần tưởng là của mình."],
+            ["**Hại gì?**","Người cho mượn phải đi đòi, đòi thì ngại, không đòi thì ấm ức."],
+            ["**Sửa thế nào?**","Mượn xong, dán mẩu giấy ghi tên người cho mượn lên trên."]
+          ],
+          "goi_y": ["Câu nào là việc làm được ngay? Đó là cách sửa."],
+          "giai": ["Nhìn thấy thói ấy, tìm vì đâu, xem hại ai, rồi mới sửa.","Bốn câu hỏi của người thợ sửa vòi nước."],
+          "khac": [
+            {
+              "de": "Bài bàn về thói **vừa ăn vừa xem điện thoại**. Nối mỗi câu hỏi với câu trả lời.",
+              "cap": [
+                ["**Trông thế nào?**","Tay xúc cơm, mắt dán vào máy, mẹ hỏi ba câu mới “dạ” một tiếng."],
+                ["**Vì đâu?**","Ngồi yên ăn thì thấy buồn, tay cứ muốn cầm cái gì đó."],
+                ["**Hại gì?**","Ăn chẳng biết ngon, mà cả bữa cơm nhà im như không có ai."],
+                ["**Sửa thế nào?**","Tới bữa, cả nhà để máy vào cái rổ trên nóc tủ lạnh."]
+              ],
+              "goi_y": ["Câu nào là việc làm được ngay? Đó là cách sửa."],
+              "giai": ["Nhìn thấy thói ấy, tìm vì đâu, xem hại ai, rồi mới sửa.","Bốn câu hỏi của người thợ sửa vòi nước."]
+            }
+          ]
+        },
+        {
+          "id": "c2",
+          "dang": "chon",
+          "muc": 1,
+          "de": "Bài bàn về thói **quên tắt đèn, tắt quạt**.\nCâu nào trả lời cho câu hỏi **vì đâu**?",
+          "dung": "Ra khỏi phòng, ai cũng nghĩ: chắc bạn khác sẽ tắt",
+          "nhieu": [
+            {"c":"Cuối tháng, tiền điện của trường tăng gần gấp đôi","vi":"Đây là hậu quả, trả lời cho câu hỏi hại gì."},
+            {"c":"Cả lớp về hết, bốn cái quạt vẫn quay vù vù trong phòng trống","vi":"Đây là hình ảnh thói ấy, trả lời cho câu hỏi trông thế nào."}
+          ],
+          "goi_y": ["“Vì đâu” là tìm xem trong đầu người ta nghĩ gì mà làm thế."],
+          "giai": ["Nghĩ “chắc bạn khác sẽ tắt” nên mới đi thẳng: đó là chỗ thói ấy bắt đầu."],
+          "khac": [
+            {
+              "de": "Bài bàn về thói **khoe khoang**.\nCâu nào trả lời cho câu hỏi **vì đâu**?",
+              "dung": "Sợ không nói ra thì chẳng ai biết mình giỏi",
+              "nhieu": [
+                {"c":"Bạn bè dần dần tránh đi, chẳng ai muốn ngồi nghe","vi":"Đây là hậu quả, trả lời cho câu hỏi hại gì."},
+                {"c":"Mới được điểm mười, đi qua bàn nào cũng giơ bài ra","vi":"Đây là hình ảnh thói ấy, trả lời cho câu hỏi trông thế nào."}
+              ],
+              "goi_y": ["“Vì đâu” là tìm xem trong đầu người ta nghĩ gì mà làm thế."],
+              "giai": ["Sợ người khác không biết nên mới khoe: đó là chỗ thói ấy bắt đầu."]
+            }
+          ]
+        },
+        {
+          "id": "c3",
+          "dang": "sap-xep",
+          "muc": 2,
+          "de": "Xếp thành **thân bài** bàn về thói **hứa suông**.",
+          "buoc": [
+            "“Mai tớ cho mượn nhé”, rồi mai lại mai, chẳng thấy đâu",
+            "Hứa cho người ta vui, lúc nói ra chưa kịp nghĩ mình có làm được không",
+            "Thất hứa vài lần, tới lúc nói thật cũng chẳng ai tin",
+            "Trước khi hứa, đếm tới ba: làm được thì gật, chưa chắc thì nói “để tớ xem”"
+          ],
+          "goi_y": ["Trông thế nào, vì đâu, hại gì, rồi mới tới cách sửa."],
+          "giai": ["Hình ảnh thói ấy, nguồn gốc, tác hại, rồi cách sửa.","Đi theo đúng bốn câu hỏi."],
+          "khac": [
+            {
+              "de": "Xếp thành **thân bài** bàn về thói **đổ lỗi**.",
+              "buoc": [
+                "Muộn học thì tại đường tắc, điểm kém thì tại đề khó, chưa bao giờ tại mình",
+                "Nhận lỗi thì xấu hổ, nên miệng tìm ngay một người khác",
+                "Không chịu thấy lỗi mình thì lần sau lại vấp đúng chỗ ấy",
+                "Lần tới, thử mở đầu bằng ba chữ: “Tại tớ đấy.”"
+              ],
+              "goi_y": ["Trông thế nào, vì đâu, hại gì, rồi mới tới cách sửa."],
+              "giai": ["Hình ảnh thói ấy, nguồn gốc, tác hại, rồi cách sửa.","Đi theo đúng bốn câu hỏi."]
+            }
+          ]
+        },
+        {
+          "id": "c4",
+          "dang": "tim-loi",
+          "muc": 2,
+          "khong_kiem": true,
+          "de": "Đoạn bàn về thói **chen hàng**. Câu nào **bêu người**, phải viết lại?",
+          "dong": [
+            "Căng tin vừa mở cửa, hàng người đã dài ra tới sân.",
+            "Một cái vai lách vào giữa, miệng bảo: “Cho tớ nhờ tí.”",
+            "Trong lớp, chúa chen hàng là bạn Mai tổ hai.",
+            "Người đứng cuối đợi mãi, tới lượt thì hết bánh."
+          ],
+          "sai": 2,
+          "sua": "Chính em cũng có lần lách vào, mua xong cứ cúi mặt mà đi.",
+          "vi": ["Câu này vẽ ra cảnh xếp hàng, không nêu tên ai.","Câu này cho nhìn thấy thói chen hàng, không nêu tên ai.",null,"Câu này cho thấy cái hại, không nêu tên ai."],
+          "goi_y": ["Câu nào chỉ thẳng vào một người có tên trong lớp?"],
+          "giai": ["Bài bàn về thói, không phải để bêu bạn Mai.","Lấy chính mình ra kể thì thật mà không ai bị đau."],
+          "khac": [
+            {
+              "de": "Đoạn bàn về thói **quay cóp**. Câu nào **bêu người**, phải viết lại?",
+              "dong": [
+                "Bạn Dũng bàn cuối là chuyên gia quay cóp.",
+                "Mẩu giấy bé bằng hai ngón tay, chữ nhỏ như kiến.",
+                "Mắt nhìn cô, tay lần xuống gầm bàn.",
+                "Trống hết giờ, tim vẫn còn đập thình thịch."
+              ],
+              "sai": 0,
+              "sua": "Có một lần, chính em cũng đã giấu một mẩu giấy trong hộp bút.",
+              "vi": [
+                null,
+                "Câu này tả mẩu giấy, nhìn thấy ngay, không nêu tên ai.",
+                "Câu này tả dáng người quay cóp, không nêu tên ai.",
+                "Câu này cho thấy quay cóp cũng chẳng sung sướng gì."
+              ],
+              "goi_y": ["Câu nào chỉ thẳng vào một người có tên trong lớp?"],
+              "giai": ["Bài bàn về thói, không phải để bêu bạn Dũng.","Lấy chính mình ra kể thì thật mà không ai bị đau."]
+            }
+          ]
+        },
+        {
+          "id": "c5",
+          "dang": "ghep-cau",
+          "muc": 2,
+          "de": "Ghép câu **Sửa thế nào** cho thói đi học muộn. Thừa **một** mảnh.",
+          "manh": ["tối hôm trước,","soạn sẵn cặp","để ngay cạnh cửa"],
+          "thua": [{"c":"phải có ý thức hơn","vi":"Mảnh này nghe hay mà chẳng biết phải làm gì. Cách sửa phải là việc cụ thể."}],
+          "cach": ["soạn sẵn cặp | tối hôm trước, | để ngay cạnh cửa"],
+          "goi_y": ["Cách sửa phải là việc bé, làm được ngay."],
+          "giai": ["Soạn cặp từ tối, để cạnh cửa: sáng ra chỉ việc xách đi."],
+          "khac": [
+            {
+              "de": "Ghép câu **Sửa thế nào** cho thói hay cáu với em. Thừa **một** mảnh.",
+              "manh": ["lúc sắp quát,","đi uống một cốc nước","rồi quay lại nói sau"],
+              "thua": [{"c":"cần kiềm chế bản thân","vi":"Mảnh này nghe hay mà chẳng biết phải làm gì. Cách sửa phải là việc cụ thể."}],
+              "cach": ["đi uống một cốc nước | lúc sắp quát, | rồi quay lại nói sau"],
+              "goi_y": ["Cách sửa phải là việc bé, làm được ngay."],
+              "giai": ["Uống xong cốc nước thì cơn cáu cũng nguội đi một nửa."]
+            }
+          ]
+        },
+        {
+          "id": "c6",
+          "dang": "chon",
+          "muc": 3,
+          "de": "Bài bàn về thói **nói tục**. Có người cãi: “Nói cho vui miệng, có chửi ai đâu.”\nCâu **Đáp** nào chắc nhất?",
+          "dung": "Không chửi ai, nhưng em Bi bốn tuổi đứng cạnh nghe, tối về nói lại y nguyên",
+          "nhieu": [
+            {
+              "c": "Nói tục là sai, không được cãi, ai nói thì đều phải xin lỗi mọi người ngay lập tức",
+              "vi": "Câu này át đi, chưa trả lời vì sao nói cho vui cũng không nên."
+            },
+            {"c":"Đúng rồi, nói cho vui miệng thì cũng chẳng sao, miễn là thầy cô không nghe thấy","vi":"Câu này đồng ý luôn với người ta, thế là bài mình đổ."},
+            {
+              "c": "Nói tục thì có thể bị ghi tên vào sổ, bị trừ điểm thi đua, cả tổ cũng bị vạ lây",
+              "vi": "Câu này nói chuyện bị phạt, chưa nói vào chuyện “có chửi ai đâu”."
+            }
+          ],
+          "goi_y": ["Người ta bảo không chửi ai. Vậy còn ai nghe thấy không?"],
+          "giai": ["Không nhằm vào ai, nhưng người nghe thì vẫn có, em bé nghe là học theo.","Đáp vào đúng chỗ người ta cãi thì mới chắc."],
+          "khac": [
+            {
+              "de": "Bài bàn về thói **chép bài của bạn**. Có người cãi: “Bạn cho chép mà, có lấy trộm của ai đâu.”\nCâu **Đáp** nào chắc nhất?",
+              "dung": "Không lấy trộm của bạn, nhưng lấy mất của chính mình một lần được hiểu bài",
+              "nhieu": [
+                {
+                  "c": "Chép bài là sai rồi, không được cãi, thầy cô mà biết thì sẽ phạt cả hai người",
+                  "vi": "Câu này át đi, chưa trả lời vì sao bạn cho rồi mà vẫn không nên."
+                },
+                {"c":"Đúng rồi, bạn đã cho thì cứ chép thôi, miễn là lần sau nhớ tự làm là được","vi":"Câu này đồng ý luôn với người ta, thế là bài mình đổ."},
+                {
+                  "c": "Chép bài thì chữ hay bị xấu, lại dễ chép nhầm dòng, cô nhìn qua là biết ngay",
+                  "vi": "Câu này nói chuyện chữ xấu, chưa nói vào chuyện “có lấy của ai đâu”."
+                }
+              ],
+              "goi_y": ["Người ta bảo không lấy của ai. Vậy có ai mất gì không?"],
+              "giai": ["Người mất chính là mình: mất một lần được hiểu bài.","Đáp vào đúng chỗ người ta cãi thì mới chắc."]
+            }
+          ]
+        },
+        {
+          "id": "c7",
+          "dang": "chon",
+          "muc": 3,
+          "de": "Hà bàn về thói **nghiện mạng xã hội**: 2 câu tả, 14 câu kể hại, rồi kết bài: “Vì vậy phải bỏ ngay.”\nBài đọc như **một trận mắng**. Hà nên thêm gì?",
+          "dung": "Vì đâu người ta mê nó, và cách bớt dần từng tí",
+          "nhieu": [
+            {"c":"Thêm bốn, năm cái hại nữa cho người đọc thật sợ","vi":"Đã mười bốn câu hại rồi. Thêm nữa thì người ta gấp bài lại, không đọc."},
+            {"c":"Thêm mấy dấu chấm than và chữ “phải” cho mạnh","vi":"Càng nhiều chấm than càng giống mắng."},
+            {"c":"Thêm tên các bạn trong lớp đang mắc thói ấy","vi":"Bêu tên thì các bạn chỉ giận, thói thì vẫn còn."}
+          ],
+          "goi_y": ["Bốn câu hỏi: trông thế nào, vì đâu, hại gì, sửa thế nào. Hà thiếu câu nào?"],
+          "giai": ["Hà mới có Trông thế nào và Hại gì.","Hiểu vì đâu và chỉ cách sửa thì bài mới giúp được người ta."],
+          "khac": [
+            {
+              "de": "Nam bàn về thói **ăn vặt vô độ**: 2 câu tả, 12 câu kể hại, rồi kết bài: “Ai ăn vặt thì phải dừng lại.”\nBài đọc như **một trận mắng**. Nam nên thêm gì?",
+              "dung": "Vì đâu tay cứ với vào gói bim bim, và cách giảm dần",
+              "nhieu": [
+                {"c":"Thêm bốn, năm loại bệnh nữa cho người đọc thật sợ","vi":"Đã mười hai câu hại rồi. Thêm nữa thì người ta gấp bài lại, không đọc."},
+                {"c":"Thêm mấy dấu chấm than và chữ “cấm” cho mạnh","vi":"Càng nhiều chấm than càng giống mắng."},
+                {"c":"Thêm giá tiền từng món để người đọc thấy tiếc tiền","vi":"Tiếc tiền cũng là thêm một cái hại, vẫn chưa ai biết phải sửa ra sao."}
+              ],
+              "goi_y": ["Bốn câu hỏi: trông thế nào, vì đâu, hại gì, sửa thế nào. Nam thiếu câu nào?"],
+              "giai": ["Nam mới có Trông thế nào và Hại gì.","Hiểu vì đâu và chỉ cách sửa thì bài mới giúp được người ta."]
+            }
+          ]
+        },
+        {
+          "id": "c8",
+          "dang": "chon",
+          "muc": 3,
+          "de": "**Mở bài** nào hợp nhất cho bài bàn về thói **nói dối vặt**?",
+          "dung": "“Mẹ hỏi ăn cơm chưa, em bảo rồi, mà bụng thì réo ầm ầm. Em muốn bàn về đúng cái câu nói dối bé tí ấy.”",
+          "nhieu": [
+            {
+              "c": "“Trong xã hội hiện nay có rất nhiều thói xấu. Thói xấu nào cũng có hại. Nói dối vặt là một trong số đó.”",
+              "vi": "Hai câu đầu dán vào thói xấu nào cũng vừa, chưa gọi được ai."
+            },
+            {
+              "c": "“Nói dối làm mình lo, làm bạn bè hết tin, làm bố mẹ buồn, rồi quen miệng nói mãi. Em sẽ nói rõ từng điều dưới đây.”",
+              "vi": "Bao nhiêu cái hại kể hết ở cửa rồi, thân bài chẳng còn gì."
+            }
+          ],
+          "goi_y": ["Câu Gọi nào dính ngay tới nói dối, mà không bêu ai?"],
+          "giai": ["Lấy chính mình ra kể, vừa buồn cười vừa thật.","Gọi, Đề đều có, mà cái hại thì để dành."],
+          "khac": [
+            {
+              "de": "**Mở bài** nào hợp nhất cho bài bàn về thói **đổ lỗi**?",
+              "dung": "“Sáng nay em đi học muộn, và câu đầu tiên em nói là: “Tại cái đồng hồ.” Em muốn bàn về đúng cái câu ấy.”",
+              "nhieu": [
+                {
+                  "c": "“Con người ai cũng có những thói xấu khác nhau. Chúng ta cần nhận ra và sửa chữa. Một trong số đó là đổ lỗi.”",
+                  "vi": "Hai câu đầu dán vào thói xấu nào cũng vừa, chưa gọi được ai."
+                },
+                {
+                  "c": "“Đổ lỗi làm bạn bè mất tin, làm mình không tiến bộ, làm lớp mất đoàn kết. Em sẽ nói rõ từng điều dưới đây.”",
+                  "vi": "Bao nhiêu cái hại kể hết ở cửa rồi, thân bài chẳng còn gì."
+                }
+              ],
+              "goi_y": ["Câu Gọi nào dính ngay tới đổ lỗi, mà không bêu ai?"],
+              "giai": ["Lấy chính mình ra kể, vừa buồn cười vừa thật.","Gọi, Đề đều có, mà cái hại thì để dành."]
+            }
+          ]
+        }
+      ],
+      "viet": {
+        "hoi": ["Em bàn về thói nào? Chọn thói em đã thấy tận mắt, hoặc chính em từng mắc."],
+        "phan": [
+          {
+            "ten": "Mở bài",
+            "nhap": "Câu Gọi: lần nào em gặp thói này?",
+            "khung": [
+              {"ten":"Gọi","viec":"Một lần em thấy thói ấy, hoặc chính em mắc."},
+              {"ten":"Đề","viec":"Gọi tên thói ấy.","dau":"Em muốn bàn về …"},
+              {"ten":"Ý","viec":"Em nghĩ sao về nó."}
+            ],
+            "goi_y": ["Kể chính mình thì hay nhất, vừa thật vừa không làm ai giận."]
+          },
+          {
+            "ten": "Trông thế nào",
+            "nhap": "Người mắc thói ấy làm gì, nói câu gì?",
+            "khung": [{"ten":"Việc làm","viec":"Người mắc thói ấy hay làm gì."},{"ten":"Lời nói","viec":"Họ hay nói câu gì. Đặt trong ngoặc kép."}],
+            "goi_y": ["Tả sao cho người đọc giật mình: ơ, giống mình thế!"]
+          },
+          {
+            "ten": "Vì đâu",
+            "nhap": "Trong đầu họ nghĩ gì mà làm thế?",
+            "khung": [{"ten":"Vì đâu","viec":"Vì đâu mà có thói ấy.","dau":"Thói ấy bắt đầu từ …"},{"ten":"Rõ","viec":"Nói rõ thêm một câu."}],
+            "goi_y": ["Hỏi mình: lúc em làm thế, em nghĩ gì trong đầu?"]
+          },
+          {
+            "ten": "Hại gì",
+            "nhap": "Hại mình ra sao? Hại người khác ra sao?",
+            "khung": [
+              {"ten":"Hại mình","viec":"Người có thói ấy thiệt ở đâu.","dau":"Trước hết, …"},
+              {"ten":"Ví","viec":"Một chuyện thật."},
+              {"ten":"Thấy","viec":"Chuyện ấy cho thấy điều gì. Một câu."},
+              {"ten":"Hại người khác","viec":"Người bên cạnh chịu gì.","dau":"Rồi …"}
+            ],
+            "goi_y": ["Đi từ gần ra xa: mình, bạn bè, cả lớp."]
+          },
+          {
+            "ten": "Sửa thế nào",
+            "nhap": "Có ai cãi không? Sửa bằng việc bé nào?",
+            "khung": [
+              {"ten":"Khác","viec":"Người ta hay cãi câu gì.","dau":"Có người bảo: “…”"},
+              {"ten":"Đáp","viec":"Em trả lời câu cãi ấy.","dau":"Nhưng …"},
+              {"ten":"Cách sửa","viec":"Một việc cụ thể, bé, làm được ngay."}
+            ],
+            "goi_y": ["Gạch chữ “cần có ý thức”. Viết việc tay chân làm được."]
+          },
+          {
+            "ten": "Kết bài",
+            "nhap": "Câu Chốt, và việc em làm",
+            "khung": [{"ten":"Chốt","viec":"Ý cũ, lời mới. Nhặt một hình ảnh ở thân bài."},{"ten":"Làm","viec":"Một việc em làm ngay hôm nay."}],
+            "goi_y": ["Đừng hô “tất cả chúng ta hãy”. Nói việc của em thôi."]
+          }
+        ],
+        "soat": [
+          "Có đủ sáu đoạn, đoạn nào cũng lùi vào một chút.",
+          "Trả lời đủ bốn câu: trông thế nào, vì đâu, hại gì, sửa thế nào.",
+          "Không bêu tên một bạn nào.",
+          "Có ít nhất một chuyện thật.",
+          "Cách sửa là việc làm được ngay, không phải “cần có ý thức”.",
+          "Đọc to một lượt, chỗ nào hụt hơi thì thêm dấu chấm."
+        ],
+        "uu_tien": [1,3,2,0,4],
+        "muc": [
+          {
+            "ten": "Đủ ba phần",
+            "diem": 0.5,
+            "dat": "có mở bài, thân bài, kết bài; thân bài tách thành vài đoạn.",
+            "chua": "viết liền một khối, hoặc thiếu hẳn mở bài hay kết bài.",
+            "khen": "Bài của con có đủ mở, thân, kết, nhìn là thấy gọn.",
+            "sua": "Con xem lại đã đủ mở, thân, kết chưa, rồi sang câu hỏi mới thì xuống dòng nhé.",
+            "sua_ngan": "xem lại đã đủ mở, thân, kết chưa, sang câu hỏi mới thì xuống dòng"
+          },
+          {
+            "ten": "Nhìn rõ thói ấy",
+            "diem": 1,
+            "dat": "tả được người mắc thói ấy làm gì, nói gì; không bêu tên ai.",
+            "chua": "chỉ nói “đó là thói xấu”, hoặc đem một bạn trong lớp ra chê.",
+            "khen": "Con tả thói ấy giống quá, bố mẹ cũng giật mình.",
+            "sua": "Con thêm một câu tả người mắc thói ấy hay làm gì, nói gì.",
+            "sua_ngan": "thêm một câu tả người mắc thói ấy hay làm gì, nói gì"
+          },
+          {
+            "ten": "Vì đâu và hại gì",
+            "diem": 1,
+            "dat": "nói được vì đâu có thói ấy, hại mình và hại người khác, có chuyện thật.",
+            "chua": "không nói vì đâu, hoặc chỉ kể hại chung chung, không có chuyện nào.",
+            "khen": "Con hiểu được vì sao người ta mắc thói ấy, điều đó rất quý.",
+            "sua": "Con thêm một chuyện thật để người đọc thấy thói ấy hại ra sao.",
+            "sua_ngan": "thêm một chuyện thật cho thấy thói ấy hại ra sao"
+          },
+          {
+            "ten": "Cách sửa",
+            "diem": 1,
+            "dat": "nêu được một việc cụ thể để sửa, và có trả lời câu người ta hay cãi.",
+            "chua": "chỉ có “cần có ý thức”, “phải cố gắng”.",
+            "khen": "Cách sửa của con bé mà làm được thật, bố mẹ cũng muốn thử.",
+            "sua": "Con đổi “cần có ý thức” thành một việc làm được ngay nhé.",
+            "sua_ngan": "đổi “cần có ý thức” thành một việc làm được ngay"
+          },
+          {
+            "ten": "Câu, chữ",
+            "diem": 0.5,
+            "dat": "câu có dấu chấm, sai dưới năm lỗi chính tả, chữ đọc được.",
+            "chua": "viết dài không chấm, hoặc sai nhiều lỗi chính tả.",
+            "khen": "Câu gọn, chữ rõ, bố mẹ đọc rất dễ.",
+            "sua": "Con đọc to lại, chỗ nào ngắt hơi thì đặt dấu chấm.",
+            "sua_ngan": "đọc to lại, chỗ nào ngắt hơi thì đặt dấu chấm"
+          }
+        ],
+        "de": [
+          {
+            "hoi": "Viết bài văn nghị luận bàn về một thói xấu hay gặp ở học sinh.",
+            "phe": [
+              {
+                "ten": "Để việc tới phút cuối",
+                "mau": [
+                  [
+                    "Bài văn này đáng lẽ em phải viết từ thứ Hai, mà hôm nay đã là Chủ nhật.",
+                    "Em muốn bàn về đúng cái thói ấy: việc gì cũng để tới phút cuối.",
+                    "Em nghĩ nó không ác, nhưng nó lấy mất của mình rất nhiều thứ."
+                  ],
+                  [
+                    "Người mắc thói này nhận bài xong là cất vở, ngày nào cũng thấy mình rảnh. Tới tối Chủ nhật mới cuống lên, vừa viết vừa ngoái nhìn đồng hồ.",
+                    "Hỏi tới thì lúc nào cũng cười: “Còn sớm chán, mai làm.”"
+                  ],
+                  [
+                    "Thói ấy bắt đầu từ chỗ ngại: việc khó quá, nghĩ tới đã mệt.",
+                    "Lảng đi một hôm thì nhẹ cả người, nhưng hôm sau việc vẫn nằm đó, lại nặng thêm một ít. Cứ thế, một bài văn ngắn to dần lên như quả núi."
+                  ],
+                  [
+                    "Trước hết, người thiệt là chính mình, vì làm vội thì vừa sai vừa mất ngủ.",
+                    "Tháng trước, em viết bài Sử lúc mười một giờ đêm, sáng ra đọc lại mới thấy mình cho vua Quang Trung đi đánh quân Nguyên.",
+                    "Quân Thanh mới đúng, điều ấy em thuộc từ lâu, chỉ là em chẳng còn phút nào để soát lại.",
+                    "Rồi người khác cũng phải chịu lây. Đêm ấy mẹ thức theo em, sáng sau đi làm, mẹ uống liền hai cốc trà đặc."
+                  ],
+                  [
+                    "Có người bảo: “Để đấy, kiểu gì chẳng xong.”",
+                    "Nhưng xong với xong cho ra bài là hai chuyện khác nhau.",
+                    "Em đang thử một cách: nhận bài hôm nào, em viết luôn câu đầu tiên hôm ấy. Có một câu rồi thì hôm sau chỉ việc viết tiếp."
+                  ],
+                  [
+                    "Thà viết một câu từ thứ Hai còn hơn để vua Quang Trung đi đánh quân Nguyên lúc mười một giờ đêm.",
+                    "Tối nay, viết xong dòng này, em sẽ mở luôn bài của thứ Hai tới."
+                  ]
+                ]
+              },
+              {
+                "ten": "Nói xấu sau lưng",
+                "mau": [
+                  [
+                    "“Tớ chỉ kể cho mình cậu thôi nhé.” Em từng nói câu ấy, rồi hối hận cả tuần.",
+                    "Em muốn bàn về thói nói xấu sau lưng.",
+                    "Nó nhỏ như một lời thì thầm, mà làm người ta đau rất lâu."
+                  ],
+                  [
+                    "Người mắc thói này hay kéo bạn vào một góc, che miệng, mắt thì liếc quanh.",
+                    "Câu nào cũng mở đầu bằng: “Này, biết chuyện gì chưa?” Kể xong lại dặn: “Đừng nói với ai đấy.”"
+                  ],
+                  [
+                    "Thói ấy bắt đầu từ một điều rất thường: có chuyện để kể thì được nhiều người ngồi nghe.",
+                    "Muốn người ta nghe tiếp, mình thêm vào một ít, rồi một ít nữa. Tới lúc chuyện chẳng còn giống lúc đầu, mình cũng quên mất đã thêm chỗ nào."
+                  ],
+                  [
+                    "Trước hết, người nói tự làm mình mất bạn.",
+                    "Em kể chuyện một bạn khóc trong nhà vệ sinh. Hôm sau, chính người nghe em kể lại nhìn em dè chừng, có chuyện gì cũng im.",
+                    "Chắc bạn ấy sợ: hôm nay nghe chuyện người khác, mai có khi tới lượt chuyện của mình.",
+                    "Rồi người bị nói thì buồn nhất. Cả lớp đều biết, chỉ mình bạn ấy không hiểu vì sao mọi người bỗng im bặt."
+                  ],
+                  [
+                    "Có người bảo: “Em nói đúng sự thật mà.”",
+                    "Nhưng nếu đúng và không sợ bạn buồn, sao mình không nói trước mặt bạn?",
+                    "Giờ em dùng một phép thử: câu nào không dám nói khi bạn đứng đó thì em nuốt lại."
+                  ],
+                  ["Một lời thì thầm bay đi nhanh lắm, mà chẳng ai gọi nó về được.","Mai, em sẽ gặp bạn ấy, nói thẳng một câu: “Tớ xin lỗi.”"]
+                ]
+              }
+            ]
+          },
+          {
+            "hoi": "Viết bài văn nghị luận bàn về một thói xấu trong đời sống quanh em.",
+            "phe": [
+              {
+                "ten": "Vứt rác bừa bãi",
+                "mau": [
+                  [
+                    "Trận mưa tuần trước chỉ kéo dài một tiếng mà ngõ em ngập tới mắt cá chân. Bác tổ trưởng thọc tay xuống cống, lôi lên cả một ôm túi ni lông.",
+                    "Em muốn bàn về thói vứt rác bừa bãi.",
+                    "Thói ấy tưởng là chuyện vặt, mà cả ngõ phải lội nước vì nó."
+                  ],
+                  [
+                    "Nó diễn ra rất nhanh: ăn xong cái bánh, thả tay một cái, vỏ bánh bay theo gió, còn người thì đi thẳng.",
+                    "Nhắc thì người ta cười: “Có mỗi cái vỏ, lát nữa có người quét.”"
+                  ],
+                  ["Thói ấy bắt đầu từ hai chữ “có mỗi”.","Ai cũng thấy phần của mình bé tí, nên nhìn đống rác to, chẳng ai nhận ra có mình trong đó."],
+                  [
+                    "Trước hết, chính người vứt phải sống cạnh đống rác của mình.",
+                    "Hôm ngập, em thấy một chú xắn quần dắt xe, miệng than nước bẩn. Chiều hôm trước, chú vừa quăng túi rác xuống đúng miệng cống ấy.",
+                    "Túi rác tưởng đã vứt đi rồi, hoá ra chỉ đi một vòng là về lại chân mình.",
+                    "Rồi khổ nhất là cô lao công, đêm nào cũng còng lưng quét ngõ khi mọi người đã ngủ."
+                  ],
+                  [
+                    "Có người bảo: “Không thấy thùng rác thì biết vứt vào đâu?”",
+                    "Nhưng túi áo, túi quần lúc nào cũng ở ngay bên mình, cái vỏ kẹo bỏ vào đó đâu có nặng.",
+                    "Em để sẵn một cái túi con ở ngăn ngoài của cặp, chỉ để đựng rác, tới nhà thì đổ."
+                  ],
+                  ["Cống ngõ em tắc vì hàng trăm cái “có mỗi” dồn lại.","Chiều nay đi học về, em sẽ nhặt cái vỏ hộp sữa đang nằm cạnh miệng cống."]
+                ]
+              },
+              {
+                "ten": "Trễ hẹn",
+                "mau": [
+                  [
+                    "Hẹn nhau bảy giờ đi xem phim, bảy giờ hai mươi em mới tới. Bốn bạn đứng co ro ngoài cổng rạp, còn phim đã chiếu được một đoạn dài.",
+                    "Chẳng bạn nào mắng, nhưng từ hôm ấy em cứ muốn bàn về thói trễ hẹn.",
+                    "Nó lấy đi của người khác một thứ không trả lại được."
+                  ],
+                  [
+                    "Người hay trễ hẹn thường vẫn ở nhà vào đúng cái giờ đáng lẽ phải có mặt ở chỗ hẹn.",
+                    "Gọi thì nghe tiếng dép lạch cạch và câu: “Tớ sắp tới nơi rồi đây!”"
+                  ],
+                  [
+                    "Thói ấy bắt đầu từ chỗ mình chỉ tính lúc đi, quên tính lúc tìm chìa khoá, xỏ giày, đợi đèn đỏ.",
+                    "Lần nào cũng thiếu đúng mười phút, mà lần nào cũng tưởng là tại xui."
+                  ],
+                  [
+                    "Trước hết, người trễ hẹn mất dần lòng tin của bạn bè.",
+                    "Sau hôm xem phim, các bạn hẹn em sáu rưỡi. Em tới nơi mới biết bảy giờ phim mới chiếu.",
+                    "Nghe thì buồn cười, mà em ngượng chín mặt: các bạn đã phải tính sẵn cả phần muộn của em.",
+                    "Rồi người đợi còn thiệt hơn. Bốn bạn, mỗi bạn hai mươi phút, cộng lại là hơn một tiếng đứng ngoài trời lạnh."
+                  ],
+                  [
+                    "Có người bảo: “Muộn có tí, làm gì mà căng.”",
+                    "Nhưng một tí của mình nhân với số người đang đợi thì không còn là một tí.",
+                    "Giờ em đặt chuông sớm hơn giờ phải đi mười lăm phút, chuông kêu là xỏ giày."
+                  ],
+                  ["Hơn một tiếng đứng lạnh của bốn người bạn, em không có cách nào trả lại.","Thứ Bảy này hẹn bảy giờ, sáu giờ năm mươi em sẽ đứng ở cổng rạp."]
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    }
+  ]
+}

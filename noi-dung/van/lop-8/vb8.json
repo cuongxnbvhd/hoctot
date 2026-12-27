@@ -1,0 +1,2076 @@
+{
+  "id": "vb8",
+  "ten": "Giới thiệu, tường trình",
+  "lop": 8,
+  "sgk": "Ngữ văn 7, tập một, Bài 5; tập hai, Bài 9; Ngữ văn 8, tập hai, Bài 9",
+  "mo_ta": "Dạy một trò chơi, giải thích một hiện tượng, kể đúng một việc đã xảy ra, đề nghị sửa một điều chưa ổn.",
+  "y": [
+    {
+      "id": "a",
+      "ten": "Nói cho người chưa biết hiểu",
+      "giang": [
+        {
+          "xoa": true,
+          "noi": "Nam dạy bà chơi ô ăn quan: thì bà cứ rải sỏi đi, rồi ăn thôi ạ! Bà bốc một viên sỏi lên, ngắm nghía: ăn thế nào, răng bà yếu lắm.",
+          "bang": "Nam: “Bà cứ **rải**, rồi **ăn** thôi ạ!”\nBà: “Ăn thế nào?”",
+          "dang": "chao"
+        },
+        {
+          "xoa": true,
+          "noi": "Vì sao bà không hiểu lời Nam?",
+          "bang": "“Bà cứ rải, rồi ăn thôi ạ!”",
+          "doan": true,
+          "chon": ["Vì Nam nói tắt, quên bà chưa biết","Vì trò ấy khó quá"],
+          "dap": ["Trúng quá. Mình biết rồi thì hay quên là người nghe chưa biết.","Trò ấy trẻ con vẫn chơi mà. Tại Nam bỏ qua mất mấy bước, bà theo không kịp."],
+          "dang": "nghi"
+        },
+        {
+          "xoa": true,
+          "noi": "Bài dạy một trò chơi, sách gọi là bài thuyết minh: nói cho người chưa biết hiểu. Viết xong, thử hỏi: bà đọc xong, có chơi được không?",
+          "bang": "**Thuyết minh** = nói cho người chưa biết **hiểu**\nPhép thử: bà đọc xong, có chơi được không?"
+        },
+        {
+          "xoa": true,
+          "noi": "Thân bài đi theo đúng thứ tự một buổi chơi. Đầu tiên là chuẩn bị, rồi chơi thế nào, rồi thắng thua ra sao.",
+          "bang": "**1. Chuẩn bị:** mấy người, đồ gì, chỗ nào\n**2. Cách chơi:** từng bước\n**3. Luật:** thế nào là thắng, là phạm lỗi"
+        },
+        {
+          "xoa": true,
+          "noi": "Cô viết phần cách chơi của trò kéo co. Bà đọc câu này xong, có kéo được không?",
+          "hinh": {"loai":"vo","dong":["Hai đội cầm dây rồi kéo."],"nhan":["Cách chơi"]},
+          "cho": 5,
+          "dang": "nghi"
+        },
+        {
+          "xoa": true,
+          "noi": "Chưa đâu. Đứng ở đâu, lúc nào mới được kéo? Cô gạch đi, viết từng bước, mỗi bước một câu, có chữ chỉ thứ tự.",
+          "hinh": {
+            "loai": "vo",
+            "dong": [
+              "~~Hai đội cầm dây rồi kéo.~~ Trước hết, hai đội đứng hai bên vạch, nắm dây, chân trước chân sau.",
+              "Tiếp theo, trọng tài đặt dải lụa giữa dây vào đúng vạch, rồi thổi còi.",
+              "Nghe còi, hai đội mới được ngả người ra sau mà kéo."
+            ],
+            "nhan": ["Bước 1","Bước 2","Bước 3"]
+          }
+        },
+        {
+          "xoa": true,
+          "noi": "Gặp chữ mà bà chưa biết thì phải nói ngay nó là gì. Trong ô ăn quan, chữ quan là một chữ như thế.",
+          "bang": "“Mỗi đầu bàn có một ô **quan**,\ntức là ô to, đựng một viên sỏi lớn.”"
+        },
+        {
+          "xoa": true,
+          "noi": "Bài này không cần kể lòng mình, cũng không khen cho thật kêu. Điều người ta cần là đủ và đúng: mấy người, mấy bước, thế nào thì thua.",
+          "bang": "~~Kéo co là trò chơi tuyệt vời nhất trên đời!~~\nCần: **đủ, đúng, dễ làm theo**"
+        },
+        {
+          "xoa": true,
+          "noi": "Đến lượt em. Trò bịt mắt bắt dê, câu nào là câu nói về luật?",
+          "bang": "Trò **bịt mắt bắt dê**",
+          "chon": [
+            "Trò chơi cần một cái khăn và một khoảng sân rộng",
+            "Tiếng cười của trò này vang khắp sân đình ngày hội",
+            "Ai chạy ra ngoài vòng tròn thì phải vào thay người bịt mắt"
+          ],
+          "dung": 2,
+          "khen": "Đúng luật chơi rồi! Có câu ấy thì khỏi cãi nhau giữa sân.",
+          "khen_lai": "Câu này mới là luật: làm gì thì bị phạt, thế nào thì thắng.",
+          "sua": [
+            "Câu này nói phải có những gì, là phần chuẩn bị. Luật là điều được làm, không được làm em ạ.",
+            "Câu này kể không khí, đọc thích đấy, nhưng bà vẫn chưa biết thế nào thì bị bắt.",
+            null
+          ]
+        },
+        {
+          "xoa": true,
+          "noi": "Dặn em, viết xong thì đưa cho người chưa chơi bao giờ đọc thử. Họ hỏi lại chỗ nào, chỗ đó mình viết thiếu.",
+          "bang": "Người đọc hỏi lại chỗ nào,\n**chỗ đó còn thiếu**"
+        },
+        {
+          "xoa": true,
+          "noi": "Chuẩn bị, cách chơi, luật. Đi đúng thứ tự, nghĩa là bà theo được. Em chọn trò em chơi giỏi nhất rồi dạy lại nhé.",
+          "bang": "**Mở bài → Chuẩn bị → Cách chơi → Luật → Kết bài**",
+          "dang": "leo"
+        }
+      ],
+      "ghi_nho": [
+        "**Thuyết minh** là nói cho người chưa biết hiểu. Phép thử: đọc xong, bà có chơi được không?",
+        "Thân bài: **Chuẩn bị**, **Cách chơi** từng bước, **Luật** thắng thua.",
+        "Mỗi bước một câu, nói rõ **ai, ở đâu, làm gì**. Chữ lạ thì thêm “tức là …”."
+      ],
+      "cau": [
+        {
+          "id": "a1",
+          "dang": "ghep",
+          "muc": 1,
+          "de": "Bài giới thiệu trò **cướp cờ**. Nối mỗi phần với câu của nó.",
+          "cap": [
+            ["**Chuẩn bị**","Cần hai đội bằng nhau, một khoảng sân và một lá cờ nhỏ."],
+            ["**Cách chơi**","Nghe gọi tới số mình thì chạy lên, rình lúc bạn sơ ý để lấy cờ."],
+            ["**Luật**","Cầm cờ mà bị bạn đập trúng người thì mất lượt."],
+            ["Kể không khí","Cả sân trường hò reo, vui như tết."]
+          ],
+          "goi_y": ["Câu nào nói cần gì? Câu nào nói làm gì thì bị phạt?"],
+          "giai": ["Cần gì là chuẩn bị, làm gì là cách chơi, thua thắng là luật.","Câu cuối đọc vui, nhưng không giúp ai biết chơi."],
+          "khac": [
+            {
+              "de": "Bài giới thiệu trò **nhảy dây**. Nối mỗi phần với câu của nó.",
+              "cap": [
+                ["**Chuẩn bị**","Cần ít nhất ba người và một sợi dây dài chừng bốn mét."],
+                ["**Cách chơi**","Hai người quay dây, người thứ ba chạy vào giữa, nhảy theo nhịp."],
+                ["**Luật**","Ai để dây vướng chân thì ra cầm dây thay bạn."],
+                ["Kể không khí","Tiếng đếm vang cả một góc sân, ai cũng cười."]
+              ],
+              "goi_y": ["Câu nào nói cần gì? Câu nào nói làm gì thì phải thay?"],
+              "giai": ["Cần gì là chuẩn bị, làm gì là cách chơi, mất lượt là luật.","Câu cuối đọc vui, nhưng không giúp ai biết chơi."]
+            }
+          ]
+        },
+        {
+          "id": "a9",
+          "dang": "chon",
+          "muc": 1,
+          "de": "Câu nào là câu của bài **thuyết minh**?",
+          "dung": "Kéo co cần hai đội bằng người nhau và một sợi dây thừng to.",
+          "nhieu": [
+            {"c":"Hôm hội làng, em kéo hăng tới mức ngã ngửa, cả sân cười ầm.","vi":"Câu này kể chuyện của em. Người đọc chưa biết thêm gì về cách chơi."},
+            {"c":"Ôi, trò kéo co mới vui làm sao, em yêu kéo co biết mấy!","vi":"Câu này nói lòng mình: của bài biểu cảm. Người đọc vẫn chưa biết chơi."}
+          ],
+          "goi_y": ["Câu nào cho người chưa biết thêm một điều về trò chơi?"],
+          "giai": ["Thuyết minh là nói cho người chưa biết hiểu.","Kể chuyện mình, nói lòng mình là việc của bài khác."],
+          "khac": [
+            {
+              "dung": "Bàn ô ăn quan có mười ô vuông và hai ô nửa tròn ở hai đầu.",
+              "nhieu": [
+                {"c":"Chiều ấy, bà thua em ba ván liền mà bà vẫn cười móm mém.","vi":"Câu này kể chuyện của hai bà cháu. Người đọc chưa biết thêm gì về cách chơi."},
+                {"c":"Nhớ sao những buổi trưa hè ngồi rải sỏi bên bà, thương lắm!","vi":"Câu này nói lòng mình: của bài biểu cảm. Người đọc vẫn chưa biết chơi."}
+              ],
+              "goi_y": ["Câu nào cho người chưa biết thêm một điều về trò chơi?"],
+              "giai": ["Thuyết minh là nói cho người chưa biết hiểu.","Kể chuyện mình, nói lòng mình là việc của bài khác."]
+            }
+          ]
+        },
+        {
+          "id": "a2",
+          "dang": "sap-xep",
+          "muc": 2,
+          "de": "Xếp thành phần **cách chơi** của trò mèo đuổi chuột.",
+          "buoc": [
+            "Trước hết, cả nhóm nắm tay nhau thành vòng tròn, giơ tay lên cao.",
+            "Tiếp theo, chọn một bạn làm mèo, một bạn làm chuột, đứng tựa lưng vào nhau giữa vòng.",
+            "Hát xong một bài, chuột chạy trước, luồn qua những khoảng trống dưới tay.",
+            "Mèo đuổi ngay phía sau, chuột chui lỗ nào thì mèo phải chui đúng lỗ ấy."
+          ],
+          "goi_y": ["“Trước hết”, “tiếp theo” chỉ thứ tự.","Chuột chạy trước thì mèo mới đuổi."],
+          "giai": ["Đứng vòng, chọn người, chuột chạy, mèo đuổi.","Viết đúng thứ tự thì người đọc làm theo được."],
+          "khac": [
+            {
+              "de": "Xếp thành phần **cách chơi** của trò tung bóng vào rổ.",
+              "buoc": [
+                "Trước hết, đặt cái rổ cách vạch đứng ba bước chân.",
+                "Tiếp theo, mỗi người cầm năm quả bóng, đứng sau vạch.",
+                "Nghe hiệu lệnh, từng người tung lần lượt cả năm quả.",
+                "Tung xong, đếm bóng nằm trong rổ, mỗi quả tính một điểm."
+              ],
+              "goi_y": ["“Trước hết”, “tiếp theo” chỉ thứ tự.","Tung xong rồi mới đếm."],
+              "giai": ["Đặt rổ, cầm bóng, tung, rồi đếm.","Viết đúng thứ tự thì người đọc làm theo được."]
+            }
+          ]
+        },
+        {
+          "id": "a3",
+          "dang": "chon",
+          "muc": 2,
+          "de": "Hà dạy trò ô ăn quan: “Mỗi người **rải quân** lần lượt vào các ô.”\nBà chưa biết chữ “quân”. Hà nên viết thế nào?",
+          "dung": "“Rải quân, tức là thả từng viên sỏi nhỏ vào các ô kế nhau.”",
+          "nhieu": [
+            {"c":"“Rải quân theo đúng luật, giống như mọi người vẫn hay chơi.”","vi":"Bà có biết mọi người vẫn chơi thế nào đâu."},
+            {"c":"“Rải quân là một bước rất thú vị, đòi hỏi nhiều khéo léo.”","vi":"Câu này khen, chưa cho bà biết quân là cái gì."}
+          ],
+          "goi_y": ["Câu nào làm bà biết được “quân” là vật gì, và tay phải làm gì?"],
+          "giai": ["“Tức là” đi ngay sau chữ lạ, nói luôn nó là cái gì.","Người chưa biết đọc tới đâu hiểu tới đấy."],
+          "khac": [
+            {
+              "de": "Nam tả trò đá cầu: “Cả nhóm đứng thành vòng, lần lượt **tâng cầu**.”\nEm Bi chưa biết chữ “tâng”. Nam nên viết thế nào?",
+              "dung": "“Tâng cầu, tức là hất cầu lên bằng chân, không cho chạm đất.”",
+              "nhieu": [
+                {"c":"“Tâng cầu là việc ai chơi quen rồi cũng làm được ngay.”","vi":"Em Bi chưa chơi bao giờ, nên vẫn chưa biết tâng là gì."},
+                {"c":"“Tâng cầu rất đẹp mắt, được nhiều bạn trong lớp yêu thích.”","vi":"Câu này khen, chưa cho em Bi biết tâng là làm gì."}
+              ],
+              "goi_y": ["Câu nào làm em Bi biết được chân phải làm gì?"],
+              "giai": ["“Tức là” đi ngay sau chữ lạ, nói luôn nó là gì.","Người chưa biết đọc tới đâu hiểu tới đấy."]
+            }
+          ]
+        },
+        {
+          "id": "a4",
+          "dang": "tim-loi",
+          "muc": 2,
+          "khong_kiem": true,
+          "de": "Phần **luật** của trò trốn tìm. Câu nào **không giúp** ai biết luật?",
+          "dong": [
+            "Người đi tìm phải nhắm mắt, đếm đủ năm mươi mới được mở.",
+            "Tìm thấy ai thì phải gọi đúng tên người ấy.",
+            "Đây là một luật chơi rất công bằng và hấp dẫn.",
+            "Hết giờ, ai chưa bị tìm thấy là người thắng."
+          ],
+          "sai": 2,
+          "sua": "Không được trốn ra ngoài sân đã chọn từ đầu.",
+          "vi": ["Câu này cho biết người đi tìm phải làm gì trước.","Câu này cho biết tìm thấy bạn rồi thì phải làm gì.",null,"Câu này cho biết thế nào là thắng."],
+          "goi_y": ["Bỏ câu nào đi thì người đọc vẫn chơi được y như cũ?"],
+          "giai": ["“Công bằng và hấp dẫn” là lời khen, không phải luật.","Thay bằng một điều được làm hay không được làm."],
+          "khac": [
+            {
+              "de": "Phần **chuẩn bị** của trò ô ăn quan. Câu nào **không giúp** bà chuẩn bị được?",
+              "dong": [
+                "Trò này chơi hai người, ngồi hai bên bàn.",
+                "Ô ăn quan từ lâu đã rất quen thuộc với mọi người.",
+                "Vẽ một hình chữ nhật, chia thành mười ô vuông, hai đầu thêm hai ô nửa hình tròn.",
+                "Mỗi ô vuông để năm viên sỏi nhỏ, mỗi ô nửa tròn để một viên to."
+              ],
+              "sai": 1,
+              "sua": "Vẽ bằng phấn trên sân, hay bằng bút trên tờ giấy to đều được.",
+              "vi": ["Câu này cho biết cần mấy người, ngồi thế nào.",null,"Câu này cho biết vẽ bàn ra sao.","Câu này cho biết để sỏi thế nào."],
+              "goi_y": ["Bỏ câu nào đi thì bà vẫn chuẩn bị được y như cũ?"],
+              "giai": ["“Quen thuộc với mọi người” hợp với mở bài hơn.","Phần chuẩn bị chỉ cần: mấy người, đồ gì, bày ra sao."]
+            }
+          ]
+        },
+        {
+          "id": "a5",
+          "dang": "chon",
+          "muc": 2,
+          "de": "Trò **nhảy bao bố**. Câu nào viết một **bước chơi** mà bà làm theo được ngay?",
+          "dung": "Mỗi đội xếp một hàng dọc, đứng sau vạch xuất phát.",
+          "nhieu": [
+            {"c":"Mọi người đứng vào đúng chỗ của mình rồi bắt đầu.","vi":"Chỗ của mình là chỗ nào? Bà phải hỏi lại rồi."},
+            {"c":"Ai nấy hồi hộp, tim đập rộn ràng chờ tới lượt mình.","vi":"Câu này kể không khí, chưa bảo chân tay phải làm gì."}
+          ],
+          "goi_y": ["Đọc từng câu, thử làm theo xem. Câu nào làm được luôn, không phải hỏi?"],
+          "giai": ["Xếp hàng thế nào, đứng ở đâu, câu ấy nói rõ hết.","Bước nào cũng phải cụ thể: ai, ở đâu, làm gì."],
+          "khac": [
+            {
+              "de": "Trò **nhảy lò cò**. Câu nào viết một **bước chơi** mà bà làm theo được ngay?",
+              "dung": "Đứng sau vạch, ném viên ngói vào ô số một.",
+              "nhieu": [
+                {"c":"Ném viên ngói cho khéo, rồi nhảy sao cho hợp lí.","vi":"Hợp lí là nhảy thế nào? Bà phải hỏi lại rồi."},
+                {"c":"Viên ngói bay một đường cong rất đẹp trong nắng.","vi":"Câu này tả cho hay, chưa bảo chân tay phải làm gì."}
+              ],
+              "goi_y": ["Đọc từng câu, thử làm theo xem. Câu nào làm được luôn, không phải hỏi?"],
+              "giai": ["Đứng ở đâu, ném cái gì, ném vào đâu, câu ấy nói rõ hết.","Bước nào cũng phải cụ thể: ai, ở đâu, làm gì."]
+            }
+          ]
+        },
+        {
+          "id": "a6",
+          "dang": "chon",
+          "muc": 3,
+          "de": "Đọc bài của Lan xong, em Bi hỏi: “Thế bao giờ thì **hết trò** hả chị?”\nLan thiếu phần nào?",
+          "dung": "Luật: thế nào là thắng, chơi mấy lượt",
+          "nhieu": [
+            {"c":"Chuẩn bị: cần mấy người, dùng đồ gì","vi":"Em Bi không hỏi cần gì. Em Bi hỏi bao giờ thì xong."},
+            {"c":"Mở bài: trò này có tên là gì, có từ khi nào","vi":"Biết tên trò rồi thì em Bi vẫn chưa biết bao giờ xong."}
+          ],
+          "goi_y": ["Em Bi đang chơi rồi. Điều chưa biết là lúc kết thúc."],
+          "giai": ["Không nói lúc nào thắng thì chơi tới tối cũng chưa xong.","Người đọc hỏi lại chỗ nào, chỗ đó mình viết thiếu."],
+          "khac": [
+            {
+              "de": "Đọc bài của Minh xong, bố hỏi: “Thế **đứng ở đâu** mà ném hả con?”\nMinh thiếu phần nào?",
+              "dung": "Chuẩn bị: sân thế nào, vạch kẻ ở đâu",
+              "nhieu": [
+                {"c":"Luật: ném trúng thì được mấy điểm","vi":"Bố không hỏi điểm. Bố hỏi chỗ đứng."},
+                {"c":"Kết bài: trò này đem lại điều gì hay","vi":"Biết trò ấy hay rồi thì bố vẫn chưa biết đứng ở đâu."}
+              ],
+              "goi_y": ["Bố chưa ném được quả nào. Điều chưa biết là chỗ đứng."],
+              "giai": ["Chưa bày sân, chưa kẻ vạch thì chưa ai chơi được.","Người đọc hỏi lại chỗ nào, chỗ đó mình viết thiếu."]
+            }
+          ]
+        },
+        {
+          "id": "a7",
+          "dang": "chon",
+          "muc": 3,
+          "de": "**Mở bài** nào hợp nhất cho bài giới thiệu trò ô ăn quan?",
+          "dung": "“Chỉ cần viên phấn và một vốc sỏi là chơi được cả buổi. Trò ấy tên là ô ăn quan, em học từ bà.”",
+          "nhieu": [
+            {
+              "c": "“Đầu tiên vẽ mười ô vuông, hai ô nửa tròn, rồi bỏ mỗi ô vuông năm viên sỏi. Sau đó hai người thay nhau rải quân.”",
+              "vi": "Đây là phần chuẩn bị và cách chơi, vào thẳng thì người đọc chưa biết trò gì."
+            },
+            {
+              "c": "“Cuộc sống hiện đại có rất nhiều trò chơi điện tử. Trẻ em ngày nay ít vận động. Điều đó thật đáng lo ngại.”",
+              "vi": "Ba câu này bàn chuyện trò điện tử, chưa giới thiệu ô ăn quan."
+            }
+          ],
+          "goi_y": ["Mở bài phải gọi được người đọc, và cho biết tên trò."],
+          "giai": ["Có câu gọi, có tên trò, có người dạy em.","Cách chơi thì để dành cho thân bài."],
+          "khac": [
+            {
+              "de": "**Mở bài** nào hợp nhất cho bài giới thiệu trò nhảy bao bố?",
+              "dung": "“Chui cả hai chân vào bao rồi thi chạy, ai không ngã mới lạ. Trò ấy là nhảy bao bố, hội làng em năm nào cũng có.”",
+              "nhieu": [
+                {
+                  "c": "“Mỗi đội xếp một hàng dọc sau vạch. Người đầu hàng xỏ chân vào bao, nhảy tới cột cờ rồi quay về đưa bao cho bạn.”",
+                  "vi": "Đây là phần cách chơi, vào thẳng thì người đọc chưa biết trò gì."
+                },
+                {
+                  "c": "“Lễ hội là nét đẹp lâu đời của dân tộc ta. Nước ta có rất nhiều lễ hội. Ai cũng cần biết giữ gìn lễ hội.”",
+                  "vi": "Ba câu này nói về lễ hội, chưa giới thiệu nhảy bao bố."
+                }
+              ],
+              "goi_y": ["Mở bài phải gọi được người đọc, và cho biết tên trò."],
+              "giai": ["Có câu gọi, có tên trò, có dịp chơi.","Cách chơi thì để dành cho thân bài."]
+            }
+          ]
+        }
+      ],
+      "viet": {
+        "hoi": ["Em dạy trò nào? Chọn trò em chơi giỏi nhất."],
+        "phan": [
+          {
+            "ten": "Mở bài",
+            "nhap": "Tên trò, và câu Gọi",
+            "khung": [{"ten":"Gọi","viec":"Một câu làm người đọc muốn chơi thử."},{"ten":"Đề","viec":"Tên trò, chơi vào dịp nào."}],
+            "goi_y": ["Nói một điều lạ về trò ấy: ít đồ, ồn ào, ai cũng chơi được."]
+          },
+          {
+            "ten": "Chuẩn bị",
+            "nhap": "Mấy người? Đồ gì? Chỗ nào?",
+            "khung": [{"ten":"Người","viec":"Mấy người chơi, chia đội ra sao."},{"ten":"Đồ, chỗ chơi","viec":"Cần đồ gì, sân thế nào, kẻ vạch ở đâu."}],
+            "goi_y": ["Tưởng tượng em đang bày sân. Tay em làm gì trước?"]
+          },
+          {
+            "ten": "Cách chơi",
+            "nhap": "Ba bước, mỗi bước vài chữ",
+            "khung": [
+              {"ten":"Bước 1","viec":"Lúc bắt đầu.","dau":"Trước hết, …"},
+              {"ten":"Bước 2","viec":"Rồi làm gì.","dau":"Tiếp theo, …"},
+              {"ten":"Bước 3","viec":"Rồi sao nữa, tới lúc hết một lượt."}
+            ],
+            "goi_y": ["Có chữ nào người chưa chơi không hiểu? Thêm “tức là …”.","Mỗi câu chỉ một việc."]
+          },
+          {
+            "ten": "Luật",
+            "nhap": "Thế nào thì thắng? Điều gì không được làm?",
+            "khung": [{"ten":"Thắng","viec":"Thế nào thì thắng, chơi mấy lượt."},{"ten":"Không được","viec":"Làm gì thì phạm lỗi, bị sao."}],
+            "goi_y": ["Nhớ lần các em cãi nhau lúc chơi. Cãi vì điều gì? Viết luật cho điều ấy."]
+          },
+          {
+            "ten": "Kết bài",
+            "nhap": "Trò này được gì cho người chơi?",
+            "khung": [{"ten":"Chốt","viec":"Trò này có ích gì cho người chơi, có ý nghĩa gì."},{"ten":"Mời","viec":"Mời người đọc chơi thử."}],
+            "goi_y": ["Đừng khen “tuyệt vời nhất”. Nói một điều cụ thể: khoẻ tay, biết đợi nhau."]
+          }
+        ],
+        "soat": [
+          "Người chưa biết gì đọc xong là chơi được.",
+          "Cách chơi viết đúng thứ tự, có chữ chỉ thứ tự.",
+          "Có nói thế nào là thắng, là phạm lỗi.",
+          "Chữ lạ nào cũng nói ngay nó là gì.",
+          "Đọc to một lượt, chỗ nào hụt hơi thì thêm dấu chấm."
+        ],
+        "uu_tien": [0,1,2,3,4],
+        "muc": [
+          {
+            "ten": "Đủ ba phần",
+            "diem": 0.5,
+            "dat": "có mở bài, thân bài, kết bài; thân bài tách thành vài đoạn.",
+            "chua": "viết liền một khối, hoặc thiếu hẳn mở bài hay kết bài.",
+            "khen": "Bài của con có đủ mở, thân, kết, nhìn là thấy gọn.",
+            "sua": "Con xem lại đã đủ mở, thân, kết chưa, rồi sang phần mới thì xuống dòng nhé.",
+            "sua_ngan": "xem lại đã đủ mở, thân, kết chưa, sang phần mới thì xuống dòng"
+          },
+          {
+            "ten": "Làm theo được",
+            "diem": 1.5,
+            "dat": "các bước đủ và đúng thứ tự, bố mẹ đọc là hình dung ra cách chơi.",
+            "chua": "nhảy bước, đọc xong chưa biết bắt đầu từ đâu.",
+            "khen": "Bố mẹ đọc xong là muốn ra sân chơi ngay.",
+            "sua": "Con thêm bước còn thiếu: đọc tới đó bố mẹ chưa biết làm gì tiếp.",
+            "sua_ngan": "thêm bước còn thiếu, viết đúng thứ tự"
+          },
+          {
+            "ten": "Có luật",
+            "diem": 1,
+            "dat": "nói rõ thế nào là thắng, điều gì không được làm.",
+            "chua": "không biết bao giờ thì hết trò.",
+            "khen": "Luật con viết rõ, khỏi ai cãi nhau.",
+            "sua": "Con thêm một câu: thế nào thì thắng nhé.",
+            "sua_ngan": "thêm một câu: thế nào thì thắng"
+          },
+          {
+            "ten": "Lời rõ, gọn",
+            "diem": 0.5,
+            "dat": "chữ lạ có giải thích; không khen quá lời.",
+            "chua": "nhiều câu khen, ít câu chỉ cách làm.",
+            "khen": "Lời con viết rõ, gọn, không thừa.",
+            "sua": "Con đổi bớt câu khen thành câu chỉ cách làm.",
+            "sua_ngan": "đổi bớt câu khen thành câu chỉ cách làm"
+          },
+          {
+            "ten": "Câu, chữ",
+            "diem": 0.5,
+            "dat": "câu có dấu chấm, sai dưới năm lỗi chính tả, chữ đọc được.",
+            "chua": "viết dài không chấm, hoặc sai nhiều lỗi chính tả.",
+            "khen": "Câu gọn, chữ rõ, bố mẹ đọc rất dễ.",
+            "sua": "Con đọc to lại, chỗ nào ngắt hơi thì đặt dấu chấm.",
+            "sua_ngan": "đọc to lại, chỗ nào ngắt hơi thì đặt dấu chấm"
+          }
+        ],
+        "de": [
+          {
+            "hoi": "Viết bài văn thuyết minh về cách chơi và luật chơi của một trò chơi dân gian, cho người chưa biết chơi.",
+            "phe": [
+              {
+                "ten": "Kéo co",
+                "mau": [
+                  [
+                    "Có một trò mà người thắng thì ngã ngửa ra đất, người thua thì ngã sấp lên phía trước.",
+                    "Đó là kéo co. Hội làng em năm nào cũng có, và ở trường thì hội thao nào cũng chơi."
+                  ],
+                  [
+                    "Kéo co cần hai đội đông bằng nhau, mỗi đội chừng năm tới mười người. Ngoài ra phải có một bạn làm trọng tài, tức là người thổi còi và xem bên nào thắng.",
+                    "Đồ chơi chỉ có một sợi dây thừng to, giữa dây buộc một dải lụa đỏ. Trên sân kẻ một vạch giữa, rồi mỗi bên cách vạch ấy một mét lại kẻ thêm một vạch nữa."
+                  ],
+                  [
+                    "Trước hết, hai đội nắm dây, đứng chân trước chân sau, dải lụa nằm đúng vạch giữa.",
+                    "Tiếp theo, trọng tài thổi còi, hai đội cùng ngả người ra sau mà kéo. Cả đội hô “hai, ba” để mọi người kéo cùng một nhịp.",
+                    "Kéo tới khi dải lụa qua hẳn vạch của một bên thì hết một lượt, hai đội đổi sân cho nhau."
+                  ],
+                  [
+                    "Dải lụa qua vạch bên nào thì bên ấy thắng lượt đó. Đội nào thắng hai trong ba lượt là thắng cả trận.",
+                    "Không được kéo trước tiếng còi, không được ngồi bệt xuống đất, ai phạm thì lượt ấy phải kéo lại. Nhất là đừng quấn dây vào tay, vì dây giật mạnh rất dễ bị đau."
+                  ],
+                  [
+                    "Kéo co làm người khoẻ ra, lại dạy ta một điều: khoẻ mà mỗi người kéo một nhịp thì vẫn thua.",
+                    "Hôm nào đủ mười người, bạn hãy rủ nhau kéo thử một trận xem."
+                  ]
+                ]
+              },
+              {
+                "ten": "Bịt mắt bắt dê",
+                "mau": [
+                  [
+                    "Có một trò mà người đuổi thì chẳng nhìn thấy gì, còn người chạy thì vừa trốn vừa phải nhịn cười.",
+                    "Đó là bịt mắt bắt dê, trò bọn em hay chơi vào những tối trăng sáng."
+                  ],
+                  [
+                    "Trò này cần từ sáu bạn trở lên. Cả nhóm oẳn tù tì để chọn một bạn làm người bắt, các bạn còn lại làm dê.",
+                    "Chỉ cần một cái khăn dày để bịt mắt, và một khoảng sân bằng phẳng, không có bậc thềm hay gốc cây. Trên sân vẽ một vòng tròn to, dê chỉ được chạy ở trong vòng ấy."
+                  ],
+                  [
+                    "Trước hết, người bắt đứng giữa vòng, bịt kín mắt, rồi quay tại chỗ ba vòng cho quên hướng.",
+                    "Tiếp theo, các dê chạy quanh, vỗ tay hoặc kêu “be be” để trêu. Người bắt không nhìn thấy gì, chỉ nghe tiếng mà lần theo.",
+                    "Tóm được một dê thì phải sờ mặt, sờ tóc rồi đoán xem đó là ai. Đoán xong là hết một lượt."
+                  ],
+                  [
+                    "Đoán đúng tên thì con dê ấy phải ra bịt mắt thay. Đoán sai thì thả dê ra, rồi bắt lại từ đầu. Hết buổi, ai chưa bị bắt lần nào là người thắng.",
+                    "Dê không được chạy khỏi vòng tròn, bước ra ngoài thì coi như bị bắt. Người bắt thì không được hé khăn nhìn trộm, hé ra là phải bịt mắt thêm một lượt nữa."
+                  ],
+                  [
+                    "Trò này tập cho chân nhanh, tai thính, và chơi rồi mới thấy đôi tai mình giỏi hơn mình tưởng.",
+                    "Tối nay có trăng, bạn rủ thêm vài người ra sân thử nhé."
+                  ]
+                ]
+              }
+            ]
+          },
+          {
+            "hoi": "Viết bài văn thuyết minh về cách chơi và luật chơi của một trò chơi hay một hoạt động ở sân trường.",
+            "phe": [
+              {
+                "ten": "Cướp cờ",
+                "mau": [
+                  [
+                    "Giờ ra chơi, chỗ nào ồn nhất sân trường em thì chỗ đó đang chơi cướp cờ.",
+                    "Trò này ít đồ, chơi được quanh năm, miễn là sân khô và có đủ người để chia hai đội."
+                  ],
+                  [
+                    "Cướp cờ cần hai đội bằng người nhau, mỗi đội năm hoặc sáu bạn. Thêm một bạn làm quản trò, tức là người đứng ngoài gọi số và tính điểm.",
+                    "Đồ chơi chỉ có một lá cờ, dùng khăn quàng thay cũng được. Cờ đặt trong một vòng tròn nhỏ giữa sân, hai đội đứng sau hai vạch, cách đều vòng tròn chừng mười bước chân."
+                  ],
+                  [
+                    "Trước hết, mỗi đội điểm số từ một tới hết, số của ai người ấy nhớ.",
+                    "Tiếp theo, quản trò gọi to một số. Hai bạn mang số ấy ở hai đội cùng chạy lên, đứng rình quanh vòng tròn.",
+                    "Ai chớp được cờ thì chạy thật nhanh về vạch đội mình, bạn kia đuổi theo để vỗ vào người."
+                  ],
+                  [
+                    "Mang được cờ về qua vạch mà không bị vỗ trúng thì đội được một điểm. Đang cầm cờ mà bị vỗ trúng thì điểm về đội bạn. Đội nào tới năm điểm trước là thắng.",
+                    "Không được vỗ khi bạn chưa cầm cờ, không được kéo áo hay ngáng chân nhau. Ai phạm thì đội bị trừ một điểm."
+                  ],
+                  [
+                    "Cướp cờ không chỉ cần chạy nhanh, mà còn tập cho ta biết đợi đúng lúc.",
+                    "Bạn nào hay sốt ruột thì cứ chơi thử vài lượt là biết. Ra chơi mai, nhớ mang theo một chiếc khăn nhé."
+                  ]
+                ]
+              },
+              {
+                "ten": "Đá cầu",
+                "mau": [
+                  [
+                    "Có một thứ nhẹ như chiếc lông mà giữ được cả lớp em ngoài sân suốt hai mươi phút.",
+                    "Đó là quả cầu, và trò em giới thiệu hôm nay là đá cầu chuyền vòng."
+                  ],
+                  [
+                    "Trò này cần từ bốn tới sáu bạn, không chia đội. Cả nhóm đứng thành vòng tròn, mỗi bạn cách nhau chừng hai bước chân.",
+                    "Chỉ cần một quả cầu lông gà hoặc cầu nhựa. Chỗ chơi là một góc sân bằng phẳng, khuất gió, vì gió to thì cầu bay đi mất."
+                  ],
+                  [
+                    "Trước hết, một bạn tung cầu lên rồi tâng, tức là dùng má trong bàn chân hất cầu lên cho khỏi rơi.",
+                    "Tiếp theo, bạn ấy đá cầu sang cho bất cứ ai trong vòng, vừa đá vừa gọi to tên người nhận.",
+                    "Người được gọi đỡ cầu, tâng một, hai cái cho vững rồi lại chuyền đi. Cứ thế cho tới khi cầu chạm đất thì hết một lượt."
+                  ],
+                  [
+                    "Cả vòng cùng đếm, mỗi lần chuyền trúng là một điểm. Lượt sau mà vượt số điểm của lượt trước thì cả nhóm cùng thắng.",
+                    "Không được dùng tay đỡ cầu, trừ lúc tung quả đầu tiên. Cũng không được đá mà quên gọi tên, vì người nhận không kịp đỡ, lượt ấy phải tính lại từ đầu."
+                  ],
+                  [
+                    "Đá cầu chuyền vòng làm chân khéo, mắt nhanh, mà hay nhất là chẳng ai thua ai.",
+                    "Cả nhóm cùng giữ một quả cầu nên ai cũng phải để ý tới bạn mình. Ra chơi mai, bạn thử đếm xem lớp mình chuyền được bao nhiêu cái."
+                  ]
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "d",
+      "ten": "Vì sao lại có cầu vồng",
+      "giang": [
+        {
+          "xoa": true,
+          "noi": "Mưa vừa tạnh, em Bi chỉ lên trời reo: ai vẽ đẹp thế? Nam bảo: chẳng ai vẽ cả, tự nhiên nó có thôi. Em Bi nhíu mày: tự nhiên là ai?",
+          "bang": "Em Bi: “Ai vẽ thế?”\nNam: “**Tự nhiên** nó có thôi.”\nEm Bi: “Tự nhiên là ai?”",
+          "dang": "chao"
+        },
+        {
+          "xoa": true,
+          "noi": "Nam trả lời rồi mà em Bi vẫn hỏi. Câu của Nam còn thiếu gì nhỉ?",
+          "bang": "“**Tự nhiên** nó có thôi.”",
+          "doan": true,
+          "chon": ["Thiếu vì đâu mà có","Thiếu tên người vẽ"],
+          "dap": ["Cô cũng thấy vậy. Bảo tự nhiên nó có thì cũng như chưa nói gì cả.","Không ai cầm bút vẽ đâu em. Nhưng phải có cái gì làm ra nó chứ, Nam quên mất chỗ ấy."],
+          "dang": "nghi"
+        },
+        {
+          "xoa": true,
+          "noi": "Bài viết trả lời câu hỏi ấy, sách gọi là bài thuyết minh giải thích một hiện tượng tự nhiên. Vẫn là nói cho người chưa biết hiểu thôi.",
+          "bang": "**Thuyết minh giải thích một hiện tượng tự nhiên**\nmưa, sương mù, sấm chớp, cầu vồng…"
+        },
+        {
+          "xoa": true,
+          "noi": "Thân bài trả lời ba câu hỏi. Trông thế nào, vì đâu mà có, rồi nó lợi hại gì cho mình. Ba câu hỏi thành ba đoạn.",
+          "bang": "**1. Trông thế nào?**\n**2. Vì đâu?** đi từng bước\n**3. Lợi, hại gì?**"
+        },
+        {
+          "xoa": true,
+          "noi": "Đoạn một, viết cho người chưa thấy bao giờ cũng hình dung được. Có lúc nào, hình gì, màu gì, đứng đâu mà nhìn.",
+          "hinh": {
+            "loai": "vo",
+            "dong": [
+              "Cầu vồng hiện ra khi mưa vừa tạnh mà trời hửng nắng.",
+              "Đó là một dải cong vắt ngang trời, vòng ngoài màu đỏ, vòng trong màu tím.",
+              "Muốn thấy nó, ta phải đứng quay lưng về phía mặt trời."
+            ],
+            "nhan": ["Lúc nào","Hình, màu","Đứng đâu"]
+          }
+        },
+        {
+          "xoa": true,
+          "noi": "Tới đoạn khó nhất: vì đâu? Có bạn viết thế này. Em thử đoán xem, em Bi đọc xong có hết hỏi không?",
+          "hinh": {"loai":"vo","dong":["Cầu vồng là do hiện tượng tán sắc ánh sáng."],"nhan":["Vì đâu"]},
+          "cho": 5,
+          "dang": "nghi"
+        },
+        {
+          "xoa": true,
+          "noi": "Chưa hết đâu. Em Bi sẽ hỏi: tán sắc là ai nữa ạ? Cô gạch đi, đi từng bước nhỏ, bước trước dắt tay bước sau.",
+          "hinh": {
+            "loai": "vo",
+            "dong": [
+              "~~Cầu vồng là do hiện tượng tán sắc ánh sáng.~~ Mưa tạnh, trong không khí vẫn còn vô vàn hạt nước li ti.",
+              "Nắng chiếu vào hạt nước thì bị bẻ cong, rồi tách ra thành nhiều màu.",
+              "Các màu ấy hắt trở lại mắt ta, thành một dải cong."
+            ],
+            "nhan": ["Bước 1","Bước 2","Bước 3"]
+          }
+        },
+        {
+          "xoa": true,
+          "noi": "Mẹo của cô: viết xong một bước, em hỏi rồi sao nữa. Bước sau trả lời được câu ấy thì người đọc theo được tới cuối.",
+          "bang": "còn hạt nước → nắng bị bẻ cong → tách ra nhiều màu → hắt vào mắt\n**“Rồi sao nữa?”**"
+        },
+        {
+          "xoa": true,
+          "noi": "Chỗ nào khó hình dung, em ví với một thứ quen. Nắng trông trắng, mà trong ấy có sẵn nhiều màu, như sợi dây bện từ nhiều sợi chỉ.",
+          "bang": "“Nắng giống như sợi dây bện từ nhiều sợi chỉ màu,\nhạt nước **gỡ** các sợi chỉ ấy ra.”"
+        },
+        {
+          "xoa": true,
+          "noi": "Đến lượt em. Bài viết về sấm chớp, câu nào trả lời cho vì đâu?",
+          "bang": "Hiện tượng: **sấm chớp**",
+          "chon": [
+            "Mây dông tích nhiều điện, điện phóng ra thành chớp",
+            "Một vệt sáng rạch ngang trời, rồi tiếng nổ đùng đoàng",
+            "Sét đánh có thể làm cháy cây, hỏng đồ điện trong nhà"
+          ],
+          "dung": 0,
+          "khen": "Nhạy thật! Có cái làm ra nó rồi mới có tia chớp, em tìm trúng chỗ ấy.",
+          "khen_lai": "Câu này nói cái gì làm ra tia chớp, nên nó trả lời cho vì đâu.",
+          "sua": [null,"Câu này cho biết trông ra sao, nghe thế nào. Em tìm câu nói cái gì làm ra nó cơ.","Câu này nói cái hại. Em tìm câu trả lời: cái gì làm ra tia chớp ấy?"]
+        },
+        {
+          "xoa": true,
+          "noi": "Đoạn ba nói nó giúp gì, hại gì, mình nên làm gì. Cầu vồng thì chẳng hại ai, lại còn mách ta một điều: phía ấy vẫn đang mưa.",
+          "bang": "Cầu vồng ở phía nào,\n**phía ấy vẫn còn mưa**"
+        },
+        {
+          "xoa": true,
+          "noi": "Dặn em, điều gì không chắc thì tra sách, đừng đoán. Truyện cười kể sai một tí vẫn vui, bài thuyết minh mà sai thì cả nhà cùng sai theo.",
+          "bang": "~~Chắc là…~~ ~~Nghe nói là…~~\n**Tra lại rồi hãy viết**"
+        },
+        {
+          "xoa": true,
+          "noi": "Trông thế nào, vì đâu, lợi hại gì. Lần sau em Bi hỏi tự nhiên là ai, em trả lời được rồi nhé.",
+          "bang": "**Mở bài → Trông thế nào → Vì đâu → Lợi, hại → Kết bài**",
+          "dang": "leo"
+        }
+      ],
+      "ghi_nho": [
+        "Giải thích một hiện tượng, trả lời ba câu: **trông thế nào, vì đâu, lợi hại gì**.",
+        "**Vì đâu** thì đi từng bước nhỏ. Viết xong một bước, hỏi: rồi sao nữa?",
+        "Chữ khó thì nói ngay nó là gì, hoặc **ví với một thứ quen**. Không chắc thì tra lại."
+      ],
+      "cau": [
+        {
+          "id": "d1",
+          "dang": "ghep",
+          "muc": 1,
+          "de": "Bài giải thích vì sao có **mưa**. Nối mỗi phần với câu của nó.",
+          "cap": [
+            ["**Trông thế nào**","Mây đen kéo tới, gió nổi lên, rồi nước rơi lộp bộp."],
+            ["**Vì đâu**","Hơi nước bay lên cao, gặp lạnh, tụ thành hạt rồi rơi xuống."],
+            ["**Lợi, hại**","Mưa làm cây cối xanh tốt, nhưng to quá thì gây ngập."],
+            ["Nói lòng mình","Em yêu những cơn mưa rào mùa hạ biết bao!"]
+          ],
+          "goi_y": ["Câu nào nói cái gì làm ra hạt mưa?","Câu nào nói mưa giúp gì, gây hại gì?"],
+          "giai": ["Ba câu đầu trả lời ba câu hỏi của thân bài.","Câu cuối để dành cho bài biểu cảm."],
+          "khac": [
+            {
+              "de": "Bài giải thích vì sao có **sương mù**. Nối mỗi phần với câu của nó.",
+              "cap": [
+                ["**Trông thế nào**","Sáng ra, con đường trắng xoá, đứng xa mười bước đã mờ."],
+                ["**Vì đâu**","Đêm lạnh, hơi nước gần mặt đất tụ thành những hạt li ti."],
+                ["**Lợi, hại**","Người đi xe khó nhìn đường, phải bật đèn, chạy chậm."],
+                ["Nói lòng mình","Đứng giữa màn sương, em thấy lòng dịu hẳn lại."]
+              ],
+              "goi_y": ["Câu nào nói cái gì làm ra sương mù?","Câu nào nói sương mù gây khó gì cho người?"],
+              "giai": ["Ba câu đầu trả lời ba câu hỏi của thân bài.","Câu cuối để dành cho bài biểu cảm."]
+            }
+          ]
+        },
+        {
+          "id": "d2",
+          "dang": "sap-xep",
+          "muc": 1,
+          "de": "Xếp đúng thứ tự các bước làm ra **cầu vồng**.",
+          "buoc": [
+            "Mưa vừa tạnh, trong không khí còn vô vàn hạt nước li ti.",
+            "Nắng chiếu vào các hạt nước ấy thì bị bẻ cong.",
+            "Bị bẻ cong, nắng tách ra thành nhiều màu.",
+            "Các màu hắt trở lại mắt ta, thành một dải cong."
+          ],
+          "goi_y": ["Phải có hạt nước thì nắng mới có chỗ mà chiếu vào.","Tách ra nhiều màu rồi, mắt mới thấy màu."],
+          "giai": ["Hạt nước, nắng bị bẻ cong, tách màu, tới mắt ta.","Bước nào cũng trả lời câu “rồi sao nữa?” của bước trước."],
+          "khac": [
+            {
+              "de": "Xếp đúng thứ tự các bước làm ra **cơn mưa**.",
+              "buoc": [
+                "Nắng làm nước ở sông, hồ, biển bốc thành hơi.",
+                "Hơi nước bay lên cao thì gặp lạnh.",
+                "Gặp lạnh, hơi nước tụ thành những hạt nhỏ, gộp lại thành mây.",
+                "Các hạt to dần, nặng quá thì rơi xuống."
+              ],
+              "goi_y": ["Nước phải bay lên đã, rồi mới rơi xuống được.","Có hạt nhỏ rồi mới có hạt to."],
+              "giai": ["Bốc hơi, lên cao, tụ thành hạt, rơi xuống.","Bước nào cũng trả lời câu “rồi sao nữa?” của bước trước."]
+            }
+          ]
+        },
+        {
+          "id": "d3",
+          "dang": "chon",
+          "muc": 2,
+          "de": "Nam viết: “Nắng làm nước biển **bốc hơi**.”\nEm Bi chưa biết “bốc hơi”. Nam nên viết thêm thế nào?",
+          "dung": "“Tức là nước hoá thành hơi bay đi, như áo ướt phơi một lúc là khô.”",
+          "nhieu": [
+            {"c":"“Đó là một hiện tượng vật lí rất phổ biến ở trong tự nhiên quanh ta.”","vi":"Câu này lại thêm mấy chữ khó nữa. Em Bi vẫn chưa biết nước đi đâu."},
+            {"c":"“Chuyện bốc hơi thì ai cũng biết rồi, em không cần giải thích nữa.”","vi":"Em Bi chưa biết mà. Bài này viết cho chính người chưa biết."}
+          ],
+          "goi_y": ["Câu nào làm em Bi hình dung ra được nước biến đi đâu?"],
+          "giai": ["“Tức là” nói ngay nó là gì, “như áo ướt” cho em Bi một thứ đã từng thấy.","Hai cách ấy dùng được cho mọi chữ khó."],
+          "khac": [
+            {
+              "de": "Hà viết: “Mây dông **tích điện**.”\nEm Bi chưa biết “tích điện”. Hà nên viết thêm thế nào?",
+              "dung": "“Tức là điện dồn lại trong mây mỗi lúc một nhiều, như nước đầy dần trong chum.”",
+              "nhieu": [
+                {
+                  "c": "“Đó là một quá trình rất phức tạp mà các nhà khoa học đã nghiên cứu từ lâu.”",
+                  "vi": "Phức tạp thì càng phải nói cho dễ. Em Bi vẫn chưa hình dung ra gì."
+                },
+                {"c":"“Mây dông tích điện trông rất hùng vĩ, ai nhìn thấy cũng phải trầm trồ mãi.”","vi":"Câu này khen mây dông, chưa nói tích điện là gì."}
+              ],
+              "goi_y": ["Câu nào làm em Bi hình dung ra được trong mây có chuyện gì?"],
+              "giai": ["“Tức là” nói ngay nó là gì, “như nước trong chum” cho em Bi một thứ đã từng thấy.","Hai cách ấy dùng được cho mọi chữ khó."]
+            }
+          ]
+        },
+        {
+          "id": "d4",
+          "dang": "tim-loi",
+          "muc": 2,
+          "khong_kiem": true,
+          "de": "Đoạn **vì đâu** trong bài của Minh về mưa. Câu nào **không giúp** ai hiểu vì sao có mưa?",
+          "dong": [
+            "Nắng làm nước ở sông, hồ, biển bốc thành hơi.",
+            "Mưa đúng là món quà tuyệt vời của đất trời.",
+            "Lên cao gặp lạnh, hơi nước tụ thành hạt nhỏ.",
+            "Hạt to dần, nặng quá thì rơi xuống thành mưa."
+          ],
+          "sai": 1,
+          "sua": "Hơi nước rất nhẹ, cứ thế bay mãi lên cao.",
+          "vi": ["Câu này là bước đầu tiên: nước bay đi từ đâu.",null,"Câu này là một bước: hơi nước tụ thành hạt.","Câu này là bước cuối: vì sao hạt nước rơi."],
+          "goi_y": ["Bỏ câu nào đi thì các bước vẫn nối được với nhau?"],
+          "giai": ["Câu hai khen mưa, chẳng trả lời câu “rồi sao nữa?”.","Thay bằng một bước thật thì đoạn văn liền mạch."],
+          "khac": [
+            {
+              "de": "Đoạn **vì đâu** trong bài của Lan về ngày và đêm. Câu nào **không giúp** ai hiểu vì sao có ngày, có đêm?",
+              "dong": [
+                "Trái Đất tròn như quả bóng, lúc nào cũng tự quay.",
+                "Mặt Trời chỉ chiếu sáng được một nửa quả bóng ấy.",
+                "Nửa được chiếu là ngày, nửa khuất là đêm.",
+                "Ban ngày bao giờ cũng vui hơn ban đêm."
+              ],
+              "sai": 3,
+              "sua": "Trái Đất cứ quay, nên nơi đang là ngày rồi sẽ sang đêm.",
+              "vi": ["Câu này cho biết Trái Đất thế nào.","Câu này cho biết vì sao có chỗ sáng, chỗ tối.","Câu này gọi tên hai nửa ấy.",null],
+              "goi_y": ["Bỏ câu nào đi thì các bước vẫn nối được với nhau?"],
+              "giai": ["Câu bốn khen ban ngày, chẳng trả lời câu “rồi sao nữa?”.","Thay bằng một bước thật thì đoạn văn liền mạch."]
+            }
+          ]
+        },
+        {
+          "id": "d5",
+          "dang": "ghep",
+          "muc": 2,
+          "de": "Nối mỗi điều **khó hình dung** với một thứ quen để ví.",
+          "cap": [
+            ["Trái Đất tự quay quanh mình nó","Con quay xoay tít trên sân"],
+            ["Hơi nước gặp lạnh thì tụ thành hạt","Cốc nước đá để một lúc, ngoài thành cốc đọng đầy giọt"],
+            ["Mặt Trời chỉ chiếu được một nửa Trái Đất","Đèn pin soi quả bóng, một bên sáng, một bên tối"],
+            ["Nắng trắng mà có sẵn nhiều màu","Sợi dây bện từ nhiều sợi chỉ màu"]
+          ],
+          "goi_y": ["Với mỗi điều, hỏi: trong nhà mình có cái gì cũng xảy ra y như thế?"],
+          "giai": ["Hai thứ ví với nhau phải giống nhau ở đúng điều mình đang giải thích.","Ví trúng thì người đọc hình dung ra ngay."],
+          "khac": [
+            {
+              "cap": [
+                ["Nước bốc hơi rồi bay đi mất","Áo ướt phơi ngoài dây một lúc là khô"],
+                ["Thấy chớp trước, nghe sấm sau","Xem đá bóng từ xa: thấy chân sút rồi mới nghe tiếng bụp"],
+                ["Sương mù là những hạt nước li ti","Hà hơi vào gương, mặt gương mờ trắng"],
+                ["Gió là không khí đang chạy","Bóp quả bóng xì, hơi phả ra mát tay"]
+              ],
+              "goi_y": ["Với mỗi điều, hỏi: trong nhà mình có cái gì cũng xảy ra y như thế?"],
+              "giai": ["Hai thứ ví với nhau phải giống nhau ở đúng điều mình đang giải thích.","Ví trúng thì người đọc hình dung ra ngay."]
+            }
+          ]
+        },
+        {
+          "id": "d8",
+          "dang": "chon",
+          "muc": 2,
+          "de": "Bài viết về **sấm chớp**. Câu nào hợp nhất với đoạn **Lợi, hại**?",
+          "dung": "“Trời đang dông thì vào nhà, đừng trú dưới gốc cây to.”",
+          "nhieu": [
+            {"c":"“Dông sét thật đáng sợ, mọi người hãy luôn cẩn thận nhé.”","vi":"Cẩn thận là làm gì? Người đọc cần một việc làm theo được."},
+            {"c":"“Sét đánh là vì ông trời nổi giận với những người làm ác.”","vi":"Đây là chuyện người xưa kể. Bài thuyết minh chỉ viết điều đã tra lại."}
+          ],
+          "goi_y": ["Đọc câu nào xong thì mình biết phải làm gì lúc trời dông?"],
+          "giai": ["Có việc nên làm, có việc phải tránh, lại đúng sự thật.","Hiểu hiện tượng rồi thì phải giúp được người ta."],
+          "khac": [
+            {
+              "de": "Bài viết về **sương mù**. Câu nào hợp nhất với đoạn **Lợi, hại**?",
+              "dung": "“Gặp sương mù dày, người đi xe phải bật đèn, chạy chậm.”",
+              "nhieu": [
+                {"c":"“Sương mù rất nguy hiểm, mọi người nên chú ý hơn nữa nhé.”","vi":"Chú ý là làm gì? Người đọc cần một việc làm theo được."},
+                {"c":"“Sương mù dày là điềm báo trong làng sắp có chuyện lạ.”","vi":"Đây là lời đồn. Bài thuyết minh chỉ viết điều đã tra lại."}
+              ],
+              "goi_y": ["Đọc câu nào xong thì mình biết phải làm gì lúc có sương mù?"],
+              "giai": ["Có việc nên làm, lại đúng sự thật.","Hiểu hiện tượng rồi thì phải giúp được người ta."]
+            }
+          ]
+        },
+        {
+          "id": "d6",
+          "dang": "chon",
+          "muc": 3,
+          "de": "Đọc bài về cầu vồng của Lan xong, em Bi hỏi: “Sao hôm **nắng chang chang** lại không có cầu vồng ạ?”\nLan viết thiếu bước nào?",
+          "dung": "Bước trong không khí phải còn hạt nước li ti",
+          "nhieu": [
+            {"c":"Bước nắng chiếu xuống rồi bị bẻ cong đi","vi":"Hôm ấy nắng có thừa rồi. Em nghĩ xem hôm ấy thiếu thứ gì."},
+            {"c":"Phần tả cầu vồng có những màu nào","vi":"Biết đủ các màu thì em Bi vẫn chưa hiểu vì sao hôm ấy không có."}
+          ],
+          "goi_y": ["Hôm nắng chang chang có nắng. Vậy thứ gì không có?"],
+          "giai": ["Phải đủ cả hai: có nắng, và có hạt nước cho nắng chiếu vào.","Người đọc hỏi lại chỗ nào, chỗ đó mình viết thiếu."],
+          "khac": [
+            {
+              "de": "Đọc bài về mưa của Nam xong, em Bi hỏi: “Hơi nước nhẹ, **bay lên** rồi thì sao lại rơi xuống được ạ?”\nNam viết thiếu bước nào?",
+              "dung": "Bước hơi nước gặp lạnh, tụ thành hạt nặng dần",
+              "nhieu": [
+                {"c":"Bước nắng làm nước ở sông, hồ, biển bốc hơi","vi":"Bước ấy nói vì sao nước bay lên. Em Bi hỏi vì sao rơi xuống cơ."},
+                {"c":"Phần nói mưa to quá thì làm ngập đường phố","vi":"Đấy là cái hại của mưa. Em Bi đang hỏi vì sao nước rơi."}
+              ],
+              "goi_y": ["Hơi nước thì nhẹ. Nó phải biến thành cái gì mới rơi được?"],
+              "giai": ["Hơi thì bay, hạt thì rơi: thiếu bước tụ thành hạt là đứt mạch.","Người đọc hỏi lại chỗ nào, chỗ đó mình viết thiếu."]
+            }
+          ]
+        },
+        {
+          "id": "d7",
+          "dang": "chon",
+          "muc": 3,
+          "de": "**Mở bài** nào hợp nhất cho bài giải thích vì sao có cầu vồng?",
+          "dung": "“Mưa vừa tạnh, em Bi chỉ lên trời: “Ai vẽ thế?” Không ai vẽ cả. Bài này nói vì đâu có cầu vồng.”",
+          "nhieu": [
+            {
+              "c": "“Nắng đi qua hạt nước thì bị bẻ cong, tách ra thành nhiều màu, hắt vào mắt ta. Đó là cầu vồng.”",
+              "vi": "Đây là phần vì đâu. Nói hết ở cửa rồi thì thân bài chẳng còn gì."
+            },
+            {
+              "c": "“Thiên nhiên quanh ta vô cùng kì diệu. Thiên nhiên cho ta rất nhiều điều. Ta phải yêu thiên nhiên.”",
+              "vi": "Ba câu này dán vào hiện tượng nào cũng vừa, chưa nhắc tới cầu vồng."
+            }
+          ],
+          "goi_y": ["Mở bài phải gọi được người đọc, và cho biết sẽ giải thích điều gì."],
+          "giai": ["Có câu gọi, có tên hiện tượng, có câu hỏi vì đâu.","Câu trả lời thì để dành cho thân bài."],
+          "khac": [
+            {
+              "de": "**Mở bài** nào hợp nhất cho bài giải thích vì sao có sấm chớp?",
+              "dung": "“Trời loé lên, rồi đùng một tiếng! Em Bi chui tọt vào chăn. Vì đâu mà có sấm chớp nhỉ?”",
+              "nhieu": [
+                {
+                  "c": "“Mây dông tích điện, điện phóng ra thành chớp, không khí nóng lên nổ thành tiếng sấm.”",
+                  "vi": "Đây là phần vì đâu. Nói hết ở cửa rồi thì thân bài chẳng còn gì."
+                },
+                {
+                  "c": "“Thiên nhiên có lúc hiền hoà, có lúc dữ dội. Con người phải sống hoà hợp với thiên nhiên.”",
+                  "vi": "Hai câu này dán vào hiện tượng nào cũng vừa, chưa nhắc tới sấm chớp."
+                }
+              ],
+              "goi_y": ["Mở bài phải gọi được người đọc, và cho biết sẽ giải thích điều gì."],
+              "giai": ["Có câu gọi, có tên hiện tượng, có câu hỏi vì đâu.","Câu trả lời thì để dành cho thân bài."]
+            }
+          ]
+        }
+      ],
+      "viet": {
+        "hoi": ["Em giải thích hiện tượng nào? Đọc mấy điều đã tra lại rồi hãy chọn."],
+        "phan": [
+          {
+            "ten": "Mở bài",
+            "nhap": "Hiện tượng gì? Câu nào làm người ta tò mò?",
+            "khung": [{"ten":"Gọi","viec":"Một lúc em gặp hiện tượng ấy, hoặc một câu hỏi."},{"ten":"Đề","viec":"Tên hiện tượng, và nói bài này sẽ giải thích vì đâu."}],
+            "goi_y": ["Nhớ một câu hỏi ngộ nghĩnh của trẻ con về hiện tượng ấy.","Chưa trả lời vội, để dành cho thân bài."]
+          },
+          {
+            "ten": "Trông thế nào",
+            "nhap": "Lúc nào có? Nhìn thấy gì, nghe thấy gì?",
+            "khung": [{"ten":"Lúc nào","viec":"Hiện tượng ấy có lúc nào, ở đâu."},{"ten":"Thấy gì","viec":"Nhìn thấy gì, nghe thấy gì."}],
+            "goi_y": ["Viết cho người chưa gặp bao giờ cũng hình dung ra."]
+          },
+          {
+            "ten": "Vì đâu",
+            "nhap": "Ba bước, mỗi bước vài chữ",
+            "khung": [
+              {"ten":"Bước 1","viec":"Mọi chuyện bắt đầu từ cái gì.","dau":"Trước hết, …"},
+              {"ten":"Bước 2","viec":"Rồi sao nữa.","dau":"Tiếp theo, …"},
+              {"ten":"Bước 3","viec":"Bước cuối, tới lúc ta nhìn thấy, nghe thấy.","dau":"Cuối cùng, …"}
+            ],
+            "goi_y": ["Viết xong một bước, hỏi: rồi sao nữa?","Chữ khó thì thêm “tức là …”. Chỗ khó hình dung thì ví với một thứ quen trong nhà."]
+          },
+          {
+            "ten": "Lợi, hại",
+            "nhap": "Nó giúp gì, hại gì? Ta nên làm gì?",
+            "khung": [{"ten":"Lợi, hại","viec":"Nó giúp gì, gây hại gì cho con người."},{"ten":"Nên làm gì","viec":"Một việc cụ thể, làm theo được.","dau":"Vì thế, …"}],
+            "goi_y": ["Đừng viết “hãy cẩn thận” rồi thôi. Cẩn thận là làm gì?"]
+          },
+          {
+            "ten": "Kết bài",
+            "nhap": "Hiểu rồi, em nhìn nó khác đi thế nào?",
+            "khung": [{"ten":"Chốt","viec":"Nói gọn lại vì đâu có hiện tượng ấy, lời mới."},{"ten":"Nghĩ thêm","viec":"Hiểu rồi thì em nghĩ gì, sẽ làm gì."}],
+            "goi_y": ["Trả lời lại câu hỏi ở mở bài là một cái kết khéo."]
+          }
+        ],
+        "soat": [
+          "Người chưa biết đọc xong trả lời được: vì đâu có hiện tượng ấy.",
+          "Các bước nối nhau, bước nào cũng trả lời câu “rồi sao nữa?”.",
+          "Chữ khó nào cũng nói ngay nó là gì.",
+          "Có nói lợi, hại, và một việc nên làm.",
+          "Không có chỗ nào đoán: “chắc là”, “nghe nói”.",
+          "Đọc to một lượt, chỗ nào hụt hơi thì thêm dấu chấm."
+        ],
+        "uu_tien": [1,3,2,0,4],
+        "muc": [
+          {
+            "ten": "Đủ ba phần",
+            "diem": 0.5,
+            "dat": "có mở bài, thân bài, kết bài; thân bài tách thành vài đoạn.",
+            "chua": "viết liền một khối, hoặc thiếu hẳn mở bài hay kết bài.",
+            "khen": "Bài của con có đủ mở, thân, kết, nhìn là thấy gọn.",
+            "sua": "Con xem lại đã đủ mở, thân, kết chưa, rồi sang câu hỏi mới thì xuống dòng nhé.",
+            "sua_ngan": "xem lại đã đủ mở, thân, kết chưa, sang câu hỏi mới thì xuống dòng"
+          },
+          {
+            "ten": "Giải thích vì đâu",
+            "diem": 1.5,
+            "dat": "các bước đúng, nối nhau, đọc xong là hiểu vì sao có hiện tượng ấy.",
+            "chua": "nhảy bước, nói sai, hoặc chỉ viết “tự nhiên nó có”.",
+            "khen": "Bố mẹ đọc xong là hiểu ngay vì đâu có hiện tượng ấy.",
+            "sua": "Con thêm bước còn thiếu: đọc tới đó bố mẹ chưa hiểu rồi sao nữa.",
+            "sua_ngan": "thêm bước còn thiếu ở đoạn vì đâu"
+          },
+          {
+            "ten": "Trông thế nào, lợi hại gì",
+            "diem": 1,
+            "dat": "nói rõ hiện tượng có lúc nào, trông ra sao, và ta nên làm gì.",
+            "chua": "thiếu một trong hai đoạn ấy, hoặc chỉ dặn “hãy cẩn thận”.",
+            "khen": "Con tả đúng, lại dặn được việc nên làm.",
+            "sua": "Con thêm một việc cụ thể mọi người nên làm nhé.",
+            "sua_ngan": "thêm một việc cụ thể mọi người nên làm"
+          },
+          {
+            "ten": "Lời dễ hiểu",
+            "diem": 0.5,
+            "dat": "chữ khó có giải thích, hoặc ví với một thứ quen.",
+            "chua": "dùng chữ khó rồi bỏ đó, hoặc chép y như sách.",
+            "khen": "Con ví rất dễ hiểu.",
+            "sua": "Con chọn một chữ khó, viết thêm “tức là …” nhé.",
+            "sua_ngan": "chọn một chữ khó, viết thêm “tức là …”"
+          },
+          {
+            "ten": "Câu, chữ",
+            "diem": 0.5,
+            "dat": "câu có dấu chấm, sai dưới năm lỗi chính tả, chữ đọc được.",
+            "chua": "viết dài không chấm, hoặc sai nhiều lỗi chính tả.",
+            "khen": "Câu gọn, chữ rõ, bố mẹ đọc rất dễ.",
+            "sua": "Con đọc to lại, chỗ nào ngắt hơi thì đặt dấu chấm.",
+            "sua_ngan": "đọc to lại, chỗ nào ngắt hơi thì đặt dấu chấm"
+          }
+        ],
+        "de": [
+          {
+            "hoi": "Viết bài văn thuyết minh giải thích một hiện tượng thời tiết: vì sao có mưa, hoặc vì sao có sấm chớp.",
+            "doc": "Mấy điều đã tra lại, em dùng để viết:\n**Mưa.** Nắng làm nước ở sông, hồ, biển bốc hơi. Lên cao gặp lạnh, hơi nước tụ thành hạt rất nhỏ, gộp lại thành mây. Các hạt nhập vào nhau, to dần, không khí không đỡ nổi nữa thì rơi xuống.\n**Sấm chớp.** Trong mây dông, hạt nước và hạt băng cọ vào nhau nên mây tích điện. Điện phóng qua không khí thành chớp. Chỗ chớp đi qua nóng lên rất nhanh, không khí nở bung ra thành tiếng sấm. Chớp đánh xuống đất gọi là sét.",
+            "phe": [
+              {
+                "ten": "Vì sao có mưa",
+                "mau": [
+                  ["Em Bi nhà em hay hỏi: trời lấy đâu ra nhiều nước thế mà đổ mãi không hết?","Câu hỏi ấy có lời đáp hẳn hoi. Bài này em giải thích vì sao có mưa."],
+                  [
+                    "Quê em mưa quanh năm, nhưng nhiều nhất là vào mùa hè.",
+                    "Trước cơn mưa, mây đen kéo tới, trời tối sầm, gió nổi lên mát lạnh. Rồi nước rơi xuống thành hạt, lúc lất phất như bụi, lúc trắng xoá cả sân."
+                  ],
+                  [
+                    "Trước hết, nắng làm nước ở sông, hồ, biển bốc hơi, tức là hoá thành hơi bay lên trời. Vũng nước trên sân gạch, nắng lên một lúc là cạn, cũng vì nước đã bay đi như thế.",
+                    "Tiếp theo, hơi nước lên cao thì gặp lạnh, tụ lại thành những hạt nhỏ li ti. Vô vàn hạt như vậy gộp vào nhau, ta đứng dưới nhìn lên thấy là đám mây.",
+                    "Cuối cùng, các hạt nước nhập vào nhau, to dần, nặng dần. Tới lúc không khí không đỡ nổi nữa thì chúng rơi xuống, thế là mưa."
+                  ],
+                  [
+                    "Mưa đem nước cho ruộng đồng, ao hồ, và cho cả vòi nước nhà mình. Nhưng mưa to quá, lâu quá thì đường ngập, có nơi còn bị lũ.",
+                    "Vì thế, ta nên giữ cho cống luôn thông, đừng vứt rác xuống cống. Mưa có sấm sét thì phải vào nhà, không trú dưới gốc cây to."
+                  ],
+                  [
+                    "Hoá ra nước mưa chẳng ở đâu xa, nó chính là nước sông, nước biển đi một vòng lên trời rồi về.",
+                    "Lần sau trời mưa, em sẽ bảo em Bi: có khi hạt này mấy hôm trước còn ở ngoài biển đấy."
+                  ]
+                ]
+              },
+              {
+                "ten": "Vì sao có sấm chớp",
+                "mau": [
+                  [
+                    "Đang ăn cơm, cả nhà bỗng thấy cửa sổ sáng loà, rồi một tiếng nổ làm bát đũa rung lên.",
+                    "Ngày xưa người ta bảo đó là ông Thiên Lôi vung búa. Bài này em giải thích sấm chớp thật ra từ đâu tới."
+                  ],
+                  [
+                    "Sấm chớp hay có trong những cơn dông mùa hè, khi trên trời có đám mây đen rất dày.",
+                    "Chớp là vệt sáng ngoằn ngoèo rạch ngang trời, chỉ loé lên một thoáng. Sấm là tiếng nổ đùng đoàng vang tới sau đó."
+                  ],
+                  [
+                    "Trước hết, trong mây dông có vô vàn hạt nước và hạt băng nhỏ bị gió cuốn lên cuốn xuống. Chúng cọ vào nhau nên đám mây tích điện, giống như cái lược nhựa chải tóc khô thì hút được mẩu giấy.",
+                    "Tiếp theo, điện trong mây nhiều quá thì phóng ra, tức là nhảy vọt qua không khí. Vệt sáng của nó chính là tia chớp.",
+                    "Cuối cùng, chỗ tia chớp đi qua nóng lên rất nhanh, không khí nở bung ra thành tiếng sấm. Ánh sáng đi nhanh hơn tiếng, nên ta thấy chớp trước rồi mới nghe sấm."
+                  ],
+                  [
+                    "Chớp mà đánh xuống đất thì gọi là sét. Sét có thể làm cháy cây, hỏng đồ điện, và rất nguy hiểm cho người.",
+                    "Vì thế, trời dông thì phải vào nhà, rút phích cắm đồ điện. Đang ở ngoài đồng thì đừng trú dưới gốc cây to, đừng đứng ở chỗ cao và trống."
+                  ],
+                  [
+                    "Vậy là chẳng có ông thần nào nổi giận cả, chỉ có đám mây nhiều điện quá mà thôi.",
+                    "Hiểu rồi, em bớt sợ hẳn. Nhưng nghe tiếng sấm, em vẫn chạy vào nhà trước đã."
+                  ]
+                ]
+              }
+            ]
+          },
+          {
+            "hoi": "Viết bài văn thuyết minh giải thích một hiện tượng tự nhiên: vì sao có ngày và đêm, hoặc vì sao có thuỷ triều.",
+            "doc": "Mấy điều đã tra lại, em dùng để viết:\n**Ngày và đêm.** Trái Đất hình cầu nên lúc nào Mặt Trời cũng chỉ chiếu sáng một nửa. Trái Đất tự quay quanh mình nó, một vòng hết 24 giờ. Nơi đang ở nửa sáng là ngày, nơi đang ở nửa tối là đêm.\n**Thuỷ triều.** Thuỷ triều là nước biển dâng lên rồi rút xuống hằng ngày, chủ yếu do sức hút của Mặt Trăng. Nước dâng cao ở phía biển hướng về Mặt Trăng, và ở cả phía đối diện. Trái Đất quay nên mỗi bờ biển lúc gặp vùng nước cao, lúc gặp vùng nước thấp. Có nơi mỗi ngày nước lên hai lần, có nơi một lần.",
+            "phe": [
+              {
+                "ten": "Vì sao có ngày và đêm",
+                "mau": [
+                  ["Tối nào nhìn ra cửa sổ, em Bi cũng hỏi: Mặt Trời đi ngủ ở đâu thế?","Thật ra Mặt Trời chẳng đi đâu cả. Bài này em giải thích vì sao có ngày và đêm."],
+                  [
+                    "Ngày nào cũng thế, sáng ra Mặt Trời mọc ở phía đông, chiều xuống thì lặn ở phía tây.",
+                    "Có Mặt Trời thì trời sáng, gọi là ngày. Mặt Trời khuất đi thì trời tối, nhìn thấy trăng sao, gọi là đêm."
+                  ],
+                  [
+                    "Trước hết, Trái Đất có hình cầu, tức là tròn như quả bóng, nên Mặt Trời chỉ chiếu sáng được một nửa. Giống như em ngồi bên bếp lửa buổi tối: phía quay vào lửa thì sáng, phía sau lưng thì tối.",
+                    "Tiếp theo, Trái Đất không đứng yên mà tự quay quanh mình nó, giống như cái đu quay ở công viên. Quay trọn một vòng hết hai mươi tư giờ.",
+                    "Cuối cùng, vì Trái Đất quay nên chỗ ta ở lúc thì sang phía sáng, lúc thì sang phía tối. Sang phía sáng là ngày, sang phía tối là đêm."
+                  ],
+                  [
+                    "Nhờ có ngày, cây cối đủ nắng để lớn, người ta nhìn rõ mà làm việc. Nhờ có đêm, mặt đất dịu bớt nóng, người và vật được nghỉ.",
+                    "Vì thế, ta nên sống theo nhịp ấy: ngày vận động, đêm ngủ sớm. Thức khuya nhiều thì sáng ra người mệt, học không vào."
+                  ],
+                  [
+                    "Thì ra Mặt Trời không đi ngủ, chỉ có chỗ mình ở quay lưng lại với nó.",
+                    "Lúc em lên giường thì ở phía bên kia Trái Đất, có bạn đang xách cặp tới trường. Nghĩ thế, em thấy Trái Đất thật rộng mà cũng thật gần."
+                  ]
+                ]
+              },
+              {
+                "ten": "Vì sao có thuỷ triều",
+                "mau": [
+                  [
+                    "Hè năm ngoái, buổi sáng em xây lâu đài cát sát mép nước, chiều quay lại thì chẳng còn gì.",
+                    "Thủ phạm là thuỷ triều, tức là nước biển dâng lên rồi rút xuống hằng ngày. Bài này em giải thích vì đâu có chuyện ấy."
+                  ],
+                  [
+                    "Bờ biển nước ta nơi nào cũng có thuỷ triều, có nơi mỗi ngày nước lên hai lần, có nơi chỉ một lần.",
+                    "Lúc triều lên, nước lấn dần vào bãi cát. Lúc triều xuống, bãi rộng hẳn ra, lộ cả vỏ ốc, hang còng."
+                  ],
+                  [
+                    "Trước hết, Mặt Trăng tuy ở xa nhưng vẫn hút Trái Đất, như nam châm hút cái đinh từ một quãng. Đất đá cứng nên ta không nhận ra, còn nước biển thì bị kéo dâng lên.",
+                    "Tiếp theo, nước dâng cao ở phía biển hướng về Mặt Trăng, và ở cả phía đối diện. Quãng giữa hai phía ấy thì nước thấp hơn.",
+                    "Cuối cùng, vì Trái Đất tự quay, bờ biển chỗ ta đứng lúc thì đi vào vùng nước cao, lúc thì đi vào vùng nước thấp. Thế là ta thấy triều lên, rồi triều xuống."
+                  ],
+                  [
+                    "Triều xuống thì người ta ra bãi bắt được ngao, sò. Triều lên thì tàu thuyền ra vào cảng dễ hơn, nhưng lên cao quá thì nước tràn vào đường phố.",
+                    "Vì thế, người đi biển luôn xem lịch thuỷ triều. Ta ra bãi chơi cũng phải để ý giờ nước lên, đừng đi ra xa quá."
+                  ],
+                  ["Hoá ra lâu đài cát của em đổ là tại một vật ở tít trên trời.","Hè này, em vẫn sẽ xây lâu đài, nhưng xem lịch nước lên trước đã."]
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "b",
+      "ten": "Viết bản tường trình",
+      "giang": [
+        {
+          "xoa": true,
+          "noi": "Choang! Cửa kính lớp vỡ tan. Cô hỏi chuyện gì. Nam bảo: tại Minh. Minh bảo: tại quả bóng. Hà bảo: tại trời hôm nay nhiều gió ạ.",
+          "bang": "Nam: “Tại **Minh**!”\nMinh: “Tại **quả bóng**!”\nHà: “Tại **gió** ạ!”",
+          "dang": "chao"
+        },
+        {
+          "xoa": true,
+          "noi": "Nghe ba bạn nói xong, cô đã biết chuyện gì xảy ra chưa?",
+          "bang": "Cô vẫn chưa biết…",
+          "doan": true,
+          "chon": ["Chưa, ai cũng chỉ lo đổ lỗi","Rồi, có quả bóng bay vào kính"],
+          "dap": [
+            "Đúng thế. Cô cần biết việc xảy ra thế nào trước đã, rồi mới tính ai phải làm gì.",
+            "Em đoán giỏi đấy, nhưng ai đá, đá lúc nào, có ai đau không, thì cô vẫn chưa rõ."
+          ],
+          "dang": "nghi"
+        },
+        {
+          "xoa": true,
+          "noi": "Những lúc ấy, cô sẽ bảo: em viết cho cô bản tường trình. Tức là kể lại đúng việc đã xảy ra, để người khác biết mà giải quyết.",
+          "bang": "**Tường trình** = kể lại **đúng việc đã xảy ra**,\nđể người có trách nhiệm giải quyết"
+        },
+        {
+          "xoa": true,
+          "noi": "Bản tường trình khác bài văn kể. Không cần quay chậm, không cần tiếng tim đập. Cần đúng, đủ, như cái máy ảnh: thấy gì ghi nấy.",
+          "bang": "~~Tim em đập thình thịch, mặt trời như tối sầm…~~\nĐúng, đủ, **như cái máy ảnh**"
+        },
+        {
+          "xoa": true,
+          "noi": "Phần giữa là phần quan trọng nhất, trả lời đủ sáu điều. Em nhìn bảng, tưởng tượng mình đang kể vụ cái kính nhé.",
+          "bang": "**Lúc nào? Ở đâu? Có ai?**\n**Việc gì xảy ra? Vì sao? Hậu quả gì?**"
+        },
+        {
+          "xoa": true,
+          "noi": "Bạn Minh viết thế này. Em đọc, xem còn thiếu những điều nào?",
+          "hinh": {"loai":"vo","dong":["Hôm nay, bọn em đang chơi thì kính bị vỡ.","Em rất buồn và rất ân hận."]},
+          "cho": 6,
+          "dang": "nghi"
+        },
+        {
+          "xoa": true,
+          "noi": "Thiếu giờ, thiếu chỗ, và chữ bị vỡ giấu mất người làm vỡ. Cô gạch đi, viết lại cho rõ từng điều.",
+          "hinh": {
+            "loai": "vo",
+            "dong": [
+              "~~Hôm nay, bọn em đang chơi thì kính bị vỡ.~~ Khoảng chín giờ sáng ngày 12 tháng 10, giờ ra chơi, em và Nam đá bóng ở hành lang.",
+              "Em sút mạnh, bóng bay trúng cửa sổ lớp, làm vỡ một ô kính.",
+              "Không có bạn nào bị thương."
+            ],
+            "nhan": ["Lúc nào, ở đâu, có ai","Việc gì, vì sao","Hậu quả"]
+          }
+        },
+        {
+          "xoa": true,
+          "noi": "Phần đầu có mấy dòng. Quốc hiệu, tiêu ngữ rồi tên bản thì đặt giữa trang. Nơi viết, ngày viết nép sang bên phải. Kính gửi nằm dưới tên bản.",
+          "bang": "**CỘNG HOÀ XÃ HỘI CHỦ NGHĨA VIỆT NAM**\n**Độc lập – Tự do – Hạnh phúc**\n(quốc hiệu, rồi tiêu ngữ)\n(bên phải: nơi viết, ngày tháng năm)\n**BẢN TƯỜNG TRÌNH**\nVề việc …\nKính gửi: …"
+        },
+        {
+          "xoa": true,
+          "noi": "Rồi giới thiệu mình là ai, kể việc. Cuối cùng cam đoan đúng sự thật, nhận phần lỗi của mình nếu có, nói mình sẽ làm gì, và kí tên ở góc dưới bên phải.",
+          "bang": "“Em là …, học sinh lớp …”\n(kể việc)\n“Em xin cam đoan những điều trên là đúng sự thật.”\n(phần của mình, việc sẽ làm)\n(góc dưới bên phải: kí, ghi rõ họ tên)"
+        },
+        {
+          "xoa": true,
+          "noi": "Đến lượt em. Câu nào viết được vào bản tường trình vụ vỡ kính?",
+          "bang": "Bản tường trình về việc **làm vỡ kính**",
+          "chon": ["Quả bóng đáng ghét bay vèo một cái như tên lửa","Bóng trúng ô kính thứ hai, kính vỡ rơi vào trong lớp","Chắc là bạn Nam cố ý chuyền mạnh để hại em"],
+          "dung": 1,
+          "khen": "Chuẩn như máy ảnh! Ô nào, vỡ ra sao, cô đọc là biết ngay.",
+          "khen_lai": "Câu này chỉ ghi điều đã xảy ra, không đoán, không tả thêm.",
+          "sua": [
+            "Câu này viết trong bài văn kể thì vui. Tường trình cần đúng việc, bỏ bớt chữ tả đi em ạ.",
+            null,
+            "Chữ chắc là cho thấy em đang đoán. Tường trình chỉ ghi điều mình nhìn thấy, nghe thấy thôi."
+          ]
+        },
+        {
+          "xoa": true,
+          "noi": "Dặn em, điều gì mình không thấy tận mắt thì ghi rõ là không thấy. Đừng đoán, đừng đổ cho ai, và cũng đừng nhận thay lỗi của bạn.",
+          "bang": "“Lúc ấy em quay lưng lại nên **không nhìn thấy** ai đá.”"
+        },
+        {
+          "xoa": true,
+          "noi": "Phần đầu đủ dòng, giữa đủ sáu điều, cuối có cam đoan. Người dám viết đúng việc mình làm là người lớn lắm rồi đấy.",
+          "bang": "**Phần đầu → Việc xảy ra → Cam đoan, kí tên**",
+          "dang": "leo"
+        }
+      ],
+      "ghi_nho": [
+        "Tường trình là kể lại **đúng việc đã xảy ra**, không tả thêm, không đoán, không đổ lỗi.",
+        "Phần giữa đủ sáu điều: **lúc nào, ở đâu, có ai, việc gì, vì sao, hậu quả**.",
+        "Đầu có **quốc hiệu, tiêu ngữ**, nơi và ngày viết, tên bản, Kính gửi. Cuối có **cam đoan**, kí tên."
+      ],
+      "cau": [
+        {
+          "id": "b1",
+          "dang": "sap-xep",
+          "muc": 1,
+          "de": "Xếp các dòng ở **phần đầu** bản tường trình.",
+          "buoc": [
+            "CỘNG HOÀ XÃ HỘI CHỦ NGHĨA VIỆT NAM, Độc lập – Tự do – Hạnh phúc",
+            "Hà Nội, ngày 12 tháng 10 năm 2026",
+            "BẢN TƯỜNG TRÌNH, Về việc làm vỡ kính cửa sổ",
+            "Kính gửi: Cô giáo chủ nhiệm lớp 8A"
+          ],
+          "goi_y": ["Quốc hiệu, tiêu ngữ luôn trên cùng.","Có tên bản rồi mới tới “Kính gửi”."],
+          "giai": ["Quốc hiệu, tiêu ngữ, nơi viết và ngày viết, tên bản, rồi người nhận.","Đơn từ, giấy tờ ở trường cũng gần giống thế."],
+          "khac": [
+            {
+              "de": "Xếp các phần của **cả bản** tường trình.",
+              "buoc": [
+                "Quốc hiệu, tiêu ngữ, nơi viết, ngày viết, tên bản, Kính gửi",
+                "Em là ai, học lớp nào",
+                "Việc xảy ra: lúc nào, ở đâu, có ai, vì sao, hậu quả",
+                "Lời cam đoan đúng sự thật, chữ kí, họ tên"
+              ],
+              "goi_y": ["Giới thiệu mình rồi mới kể việc.","Cam đoan về điều đã kể, nên phải đứng sau."],
+              "giai": ["Phần đầu, giới thiệu, việc xảy ra, rồi cam đoan và kí.","Kí tên luôn ở cuối cùng."]
+            }
+          ]
+        },
+        {
+          "id": "b9",
+          "dang": "ghep",
+          "muc": 1,
+          "de": "Nối mỗi phần của bản tường trình với **chỗ đặt** trên tờ giấy.",
+          "cap": [
+            ["Quốc hiệu, tiêu ngữ","Trên cùng, giữa trang"],
+            ["Nơi viết, ngày viết","Dưới tiêu ngữ, nép sang bên phải"],
+            ["Kính gửi","Ngay dưới tên bản tường trình"],
+            ["Chữ kí, họ tên","Cuối bản, góc dưới bên phải"]
+          ],
+          "goi_y": ["Nhớ lại tờ giấy cô viết mẫu: dòng nào ở giữa, dòng nào bên phải?"],
+          "giai": ["Giữa trang: quốc hiệu, tiêu ngữ, tên bản.","Bên phải: nơi viết, ngày viết và chữ kí."],
+          "khac": [
+            {
+              "cap": [
+                ["Tên bản","Giữa trang, viết chữ in hoa"],
+                ["“Về việc …”","Giữa trang, ngay dưới tên bản"],
+                ["Ngày tháng năm","Bên phải, phía trên tên bản"],
+                ["Lời cam đoan","Gần cuối, ngay sau phần kể việc"]
+              ],
+              "goi_y": ["Nhớ lại tờ giấy cô viết mẫu: dòng nào ở giữa, dòng nào bên phải?"],
+              "giai": ["Giữa trang: quốc hiệu, tiêu ngữ, tên bản.","Bên phải: nơi viết, ngày viết và chữ kí."]
+            }
+          ]
+        },
+        {
+          "id": "b2",
+          "dang": "ghep",
+          "muc": 2,
+          "de": "Vụ mất chìa khoá tủ sách ở thư viện. Nối mỗi câu hỏi với câu trả lời.",
+          "cap": [
+            ["**Lúc nào, ở đâu?**","Khoảng mười giờ ngày 12 tháng 10, tại thư viện."],
+            ["**Việc gì?**","Em làm mất chìa khoá tủ sách cô giao."],
+            ["**Vì sao?**","Em để chìa khoá trên bàn, rồi ra ngoài rửa tay."],
+            ["**Hậu quả?**","Chiều hôm ấy, lớp 7B không mượn được sách."]
+          ],
+          "goi_y": ["Câu nào có giờ? Câu nào nói điều xảy ra sau đó?"],
+          "giai": ["Đủ lúc nào, việc gì, vì sao, hậu quả thì cô mới giải quyết được."],
+          "khac": [
+            {
+              "de": "Vụ ngã xe ở cổng trường. Nối mỗi câu hỏi với câu trả lời.",
+              "cap": [
+                ["**Lúc nào, ở đâu?**","Mười một giờ rưỡi ngày 21 tháng 9, trước cổng trường."],
+                ["**Việc gì?**","Xe đạp của em va vào xe của bạn Hà."],
+                ["**Vì sao?**","Em ngoái lại gọi bạn nên không nhìn đường."],
+                ["**Hậu quả?**","Hà bị xước đầu gối, xe gãy một bên bàn đạp."]
+              ],
+              "goi_y": ["Câu nào có giờ? Câu nào nói điều xảy ra sau đó?"],
+              "giai": ["Đủ lúc nào, việc gì, vì sao, hậu quả thì thầy cô mới giải quyết được."]
+            }
+          ]
+        },
+        {
+          "id": "b3",
+          "dang": "chon",
+          "muc": 2,
+          "de": "Câu nào hợp với bản tường trình **nhất**?",
+          "dung": "“Khoảng tám giờ, em làm đổ lọ mực lên khăn trải bàn cô, loang một mảng to.”",
+          "nhieu": [
+            {"c":"“Than ôi, lọ mực xanh thẫm như màn đêm đổ ập xuống khăn trải bàn!”","vi":"Câu này để trong bài văn kể thì hay. Tường trình cần đúng việc, bỏ chữ tả."},
+            {
+              "c": "“Khăn trải bàn tự nhiên bị dính mực, em cũng không hiểu tại sao nữa ạ.”",
+              "vi": "“Tự nhiên bị dính mực” giấu mất người làm đổ. Tường trình phải nói rõ ai làm."
+            }
+          ],
+          "goi_y": ["Câu nào có giờ, có người làm, có hậu quả?"],
+          "giai": ["Khoảng tám giờ, em làm đổ, loang một mảng to: rõ như ảnh chụp."],
+          "khac": [
+            {
+              "dung": "“Giờ Thể dục, em ném bóng trúng tay bạn Lan, tay bạn bị sưng.”",
+              "nhieu": [
+                {"c":"“Quả bóng hư hỏng ấy lao đi như điên, làm Lan đau đớn vô cùng!”","vi":"Câu này đổ cho quả bóng, lại nhiều chữ tả. Tường trình cần đúng việc."},
+                {"c":"“Lan bị đau tay, chắc là do bạn ấy đứng không đúng chỗ thầy dặn.”","vi":"“Chắc là” là đoán, mà lại đổ lỗi cho Lan."}
+              ],
+              "goi_y": ["Câu nào có lúc, có người làm, có hậu quả?"],
+              "giai": ["Giờ Thể dục, em ném, tay bạn sưng: rõ như ảnh chụp."]
+            }
+          ]
+        },
+        {
+          "id": "b4",
+          "dang": "tim-loi",
+          "muc": 2,
+          "khong_kiem": true,
+          "de": "Phần giữa bản tường trình của Nam. Câu nào **là đoán**, không phải việc nhìn thấy?",
+          "dong": [
+            "Bảy giờ mười ngày 12 tháng 10, em vào lớp đầu tiên.",
+            "Em thấy tủ đồ của lớp mở, thiếu hai quả bóng.",
+            "Chắc là các bạn lớp bên đã sang lấy trộm.",
+            "Em đã báo ngay với cô trực ban."
+          ],
+          "sai": 2,
+          "sua": "Lúc ấy, trong lớp và ngoài hành lang không có ai khác.",
+          "vi": ["Câu này là việc Nam làm, có giờ rõ ràng.","Câu này là điều Nam nhìn thấy.",null,"Câu này là việc Nam đã làm."],
+          "goi_y": ["Câu nào có chữ cho thấy Nam không chắc?"],
+          "giai": ["Không thấy ai lấy mà viết “lớp bên lấy trộm” thì có khi oan cho người ta.","Chỉ ghi điều mình thấy, để cô tìm hiểu."],
+          "khac": [
+            {
+              "de": "Phần giữa bản tường trình của Hà. Câu nào **là đoán**, không phải việc nhìn thấy?",
+              "dong": [
+                "Bạn Mai ghét em nên cố tình làm hỏng.",
+                "Giờ ra chơi ngày 5 tháng 11, em để bức vẽ trên bàn rồi xuống sân.",
+                "Lúc lên, em thấy bức vẽ bị ướt một góc.",
+                "Trên bàn có cốc nước của tổ em bị đổ."
+              ],
+              "sai": 0,
+              "sua": "Em có một bức vẽ phải nộp cho cô dạy Mĩ thuật.",
+              "vi": [null,"Câu này là việc Hà làm.","Câu này là điều Hà nhìn thấy.","Câu này là điều Hà nhìn thấy."],
+              "goi_y": ["Câu nào nói điều trong đầu người khác, mà Hà không thể nhìn thấy?"],
+              "giai": ["Hà không thấy ai làm đổ nước, viết thế có khi oan cho Mai.","Chỉ ghi điều mình thấy, để cô tìm hiểu."]
+            }
+          ]
+        },
+        {
+          "id": "b5",
+          "dang": "chon",
+          "muc": 2,
+          "de": "Câu cuối bản tường trình của Minh nên viết thế nào?",
+          "dung": "“Em xin cam đoan những điều trên là đúng sự thật, và xin đền ô kính.”",
+          "nhieu": [
+            {"c":"“Đó là một kỉ niệm mà em sẽ nhớ mãi trong suốt cuộc đời học sinh.”","vi":"Đây là câu kết của bài văn kể. Tường trình cần lời cam đoan."},
+            {"c":"“Mong cô hãy phạt cả bạn Nam nữa, vì bạn ấy là người rủ em chơi.”","vi":"Phạt ai là việc của cô. Phần cuối là lời cam đoan và việc của chính mình."}
+          ],
+          "goi_y": ["Phần cuối cần hai điều: lời cam đoan, và việc mình sẽ làm."],
+          "giai": ["Cam đoan đúng sự thật, rồi nhận phần của mình.","Kí tên dưới câu ấy là chịu trách nhiệm."],
+          "khac": [
+            {
+              "de": "Câu cuối bản tường trình của Hà về việc đi học muộn nên viết thế nào?",
+              "dung": "“Em xin cam đoan những điều trên là đúng sự thật, và sẽ đi sớm hơn.”",
+              "nhieu": [
+                {"c":"“Buổi sáng hôm ấy đã dạy cho em một bài học quý giá về thời gian.”","vi":"Đây là câu kết của bài văn kể. Tường trình cần lời cam đoan."},
+                {
+                  "c": "“Nếu bố em không quên đổ xăng thì em đã chẳng bị muộn như thế này.”",
+                  "vi": "Vì sao muộn thì viết ở phần giữa. Phần cuối là lời cam đoan và việc của mình."
+                }
+              ],
+              "goi_y": ["Phần cuối cần hai điều: lời cam đoan, và việc mình sẽ làm."],
+              "giai": ["Cam đoan đúng sự thật, rồi nói việc mình sẽ làm.","Kí tên dưới câu ấy là chịu trách nhiệm."]
+            }
+          ]
+        },
+        {
+          "id": "b6",
+          "dang": "chon",
+          "muc": 3,
+          "de": "Lan đứng cách đó xa, chỉ **nghe** tiếng choang rồi quay lại. Lan viết tường trình thế nào cho đúng?",
+          "dung": "“Em nghe tiếng kính vỡ, quay lại thì thấy Minh và Nam đứng gần cửa sổ.”",
+          "nhieu": [
+            {"c":"“Minh đá bóng làm vỡ kính, còn Nam đứng cạnh thì cười rất to ạ.”","vi":"Lan có nhìn thấy Minh đá đâu. Đó là điều Lan đoán ra."},
+            {
+              "c": "“Em không biết gì cả, vì lúc ấy em đang đứng ở tận cuối hành lang.”",
+              "vi": "Lan có biết đấy chứ: nghe tiếng vỡ, thấy hai bạn. Biết tới đâu thì ghi tới đó."
+            }
+          ],
+          "goi_y": ["Tai Lan nghe gì? Mắt Lan thấy gì? Chỉ ghi đúng hai điều ấy."],
+          "giai": ["Nghe thì ghi là nghe, thấy thì ghi là thấy.","Không thêm điều mình đoán, cũng không giấu điều mình biết."],
+          "khac": [
+            {
+              "de": "Nam vào lớp thì **thấy** cây chậu cảnh đã đổ, còn em mèo đang ngồi bên cạnh. Nam viết tường trình thế nào cho đúng?",
+              "dung": "“Lúc em vào, chậu cây đã đổ, cạnh đó có một con mèo.”",
+              "nhieu": [
+                {"c":"“Con mèo nhảy lên cửa sổ, hất đổ chậu cây xuống đất.”","vi":"Nam đâu có thấy lúc chậu đổ. Đó là điều Nam đoán ra."},
+                {"c":"“Chậu cây của lớp tự nhiên đổ, em không biết gì hơn.”","vi":"Nam còn biết có con mèo ở đó. Biết tới đâu thì ghi tới đó."}
+              ],
+              "goi_y": ["Mắt Nam thấy gì lúc bước vào? Chỉ ghi đúng điều ấy."],
+              "giai": ["Có con mèo thì ghi có con mèo, chứ chưa chắc nó làm đổ.","Không thêm điều mình đoán, cũng không giấu điều mình biết."]
+            }
+          ]
+        },
+        {
+          "id": "b7",
+          "dang": "chon",
+          "muc": 3,
+          "de": "Cùng vụ vỡ kính, câu nào đi vào **bài văn kể**, không đi vào bản tường trình?",
+          "dung": "“Tiếng choang làm cả hành lang nín thở, còn tim tôi thì rơi xuống tận gót chân.”",
+          "nhieu": [
+            {"c":"“Khoảng chín giờ, em sút bóng trúng cửa sổ lớp 8A, vỡ một ô kính ở hàng dưới.”","vi":"Có giờ, có việc, có hậu quả: câu này của bản tường trình."},
+            {"c":"“Lúc đó ở hành lang có em, bạn Nam, và ba bạn lớp 8B đang đứng xem ở gần cầu thang.”","vi":"Ghi rõ có những ai: câu này của bản tường trình."}
+          ],
+          "goi_y": ["Câu nào quay chậm để người đọc thấy hồi hộp?"],
+          "giai": ["Bài văn kể thì quay chậm, tường trình thì chụp ảnh.","Biết mình đang viết loại nào là viết đúng một nửa."],
+          "khac": [
+            {
+              "de": "Cùng vụ ngã xe, câu nào đi vào **bản tường trình**, không đi vào bài văn kể?",
+              "dung": "“Mười một giờ rưỡi, xe em va vào xe bạn Hà, Hà bị xước đầu gối.”",
+              "nhieu": [
+                {"c":"“Mọi thứ quay tròn, em chỉ kịp thấy một khoảng trời xanh ngắt lộn ngược.”","vi":"Câu này quay chậm cho người đọc hồi hộp: của bài văn kể."},
+                {"c":"“Hà ngồi bệt giữa đường, mếu máo, rồi tự nhiên lại phá lên cười, em cũng cười theo.”","vi":"Câu này kể tình cảm hai bạn: của bài văn kể."}
+              ],
+              "goi_y": ["Câu nào chỉ có giờ, việc, hậu quả?"],
+              "giai": ["Bài văn kể thì quay chậm, tường trình thì chụp ảnh.","Biết mình đang viết loại nào là viết đúng một nửa."]
+            }
+          ]
+        }
+      ],
+      "viet": {
+        "hoi": ["Em viết về việc nào?"],
+        "mau_doc": {
+          "ten": "Bản tường trình về việc nộp bài muộn",
+          "doan": [
+            ["giua","**CỘNG HOÀ XÃ HỘI CHỦ NGHĨA VIỆT NAM**"],
+            ["giua","**Độc lập – Tự do – Hạnh phúc**"],
+            ["phai","Hà Nội, ngày 14 tháng 10 năm 2026"],
+            ["giua","**BẢN TƯỜNG TRÌNH**"],
+            ["giua","Về việc nộp muộn bài nhóm môn Lịch sử"],
+            "Kính gửi: Cô giáo dạy môn Lịch sử lớp 8A.",
+            "Em là Vũ Hải Nam, học sinh lớp 8A, nhóm trưởng nhóm 3.",
+            "Nhóm em có bốn bạn: em, Minh, Lan và Hà. Theo lời cô dặn, nhóm phải nộp tranh trước bảy giờ ba mươi sáng ngày 14 tháng 10. Em là người giữ bài.",
+            "Tối ngày 13 tháng 10, em để cuộn tranh trên bàn học ở nhà. Sáng hôm sau, em dậy muộn, đi vội nên quên mang theo. Khoảng bảy giờ hai mươi, tới lớp, em mới nhớ ra và xin cô chủ nhiệm gọi điện nhờ mẹ em mang tới.",
+            "Tám giờ mười lăm, bài mới tới tay cô, muộn bốn mươi lăm phút. Vì thế, nhóm em không kịp trình bày trong tiết một.",
+            "Em xin cam đoan những điều trên là đúng sự thật.",
+            "Việc này là lỗi của em, ba bạn trong nhóm đều làm xong phần mình đúng hạn. Em xin cô cho nhóm trình bày vào tiết sau. Lần tới, em sẽ xếp bài vào cặp từ tối hôm trước.",
+            ["phai","Người viết tường trình"],
+            ["phai","(Kí tên)"],
+            ["phai","Vũ Hải Nam"]
+          ]
+        },
+        "phan": [
+          {
+            "ten": "Phần đầu",
+            "khung": [
+              {"ten":"Quốc hiệu, tiêu ngữ","viec":"Hai dòng, viết giữa trang.","dau":"CỘNG HOÀ XÃ HỘI CHỦ NGHĨA VIỆT NAM"},
+              {"ten":"Nơi, ngày","viec":"Em viết ở đâu, ngày nào. Viết bên phải."},
+              {"ten":"Tên bản","viec":"Viết giữa trang, chữ in hoa, rồi dòng “Về việc …”.","dau":"BẢN TƯỜNG TRÌNH"},
+              {"ten":"Kính gửi","viec":"Gửi cho ai.","dau":"Kính gửi: …"}
+            ],
+            "goi_y": ["Dòng thứ hai gọi là tiêu ngữ: Độc lập – Tự do – Hạnh phúc.","Dưới tên bản mới tới “Kính gửi”."]
+          },
+          {
+            "ten": "Việc xảy ra",
+            "khung": [
+              {"ten":"Em là ai","viec":"Tên, lớp.","dau":"Em là …, học sinh lớp …"},
+              {"ten":"Lúc nào, ở đâu, có ai","viec":"Giờ, chỗ, những người có mặt."},
+              {"ten":"Việc gì, vì sao","viec":"Kể đúng thứ tự, ai làm gì."},
+              {"ten":"Hậu quả","viec":"Hỏng gì, ai bị sao."}
+            ],
+            "goi_y": ["Ghi ngày cụ thể, đừng viết “hôm nay”.","Chỉ ghi điều em thấy, nghe. Bỏ các chữ “chắc là”, “tự nhiên”."]
+          },
+          {
+            "ten": "Phần cuối",
+            "khung": [
+              {"ten":"Cam đoan","viec":"Cam đoan điều kể là đúng.","dau":"Em xin cam đoan những điều trên là đúng sự thật."},
+              {"ten":"Em sẽ làm","viec":"Em nhận phần lỗi nào, xin làm gì."},
+              {"ten":"Kí tên","viec":"Góc dưới bên phải: kí, rồi ghi rõ họ tên."}
+            ],
+            "goi_y": ["Việc sẽ làm phải làm được thật: xin lỗi, đền, sửa lại."]
+          }
+        ],
+        "soat": [
+          "Phần đầu đủ quốc hiệu, tiêu ngữ, nơi và ngày viết, tên bản, Kính gửi.",
+          "Phần giữa có giờ, có chỗ, có người, có hậu quả.",
+          "Không có câu nào đoán, hay đổ lỗi.",
+          "Có lời cam đoan và chữ kí.",
+          "Không có chữ tả cho hay."
+        ],
+        "uu_tien": [1,2,0],
+        "muc": [
+          {
+            "ten": "Đúng thể thức",
+            "dat": "phần đầu và phần cuối đủ các dòng, đúng chỗ.",
+            "chua": "thiếu từ hai dòng trở lên.",
+            "khen": "Con trình bày đúng như một bản tường trình thật.",
+            "sua": "Con xem lại các dòng ở phần đầu và phần cuối, thêm dòng còn thiếu.",
+            "sua_ngan": "thêm dòng còn thiếu ở phần đầu, phần cuối"
+          },
+          {
+            "ten": "Kể đủ việc",
+            "dat": "biết được lúc nào, ở đâu, ai, việc gì, vì sao, hậu quả.",
+            "chua": "đọc xong vẫn phải hỏi lại chuyện gì đã xảy ra.",
+            "khen": "Đọc xong là bố mẹ biết rõ chuyện gì đã xảy ra.",
+            "sua": "Con thêm giờ, chỗ và hậu quả của việc ấy nhé.",
+            "sua_ngan": "thêm giờ, chỗ và hậu quả của việc"
+          },
+          {
+            "ten": "Thật thà",
+            "dat": "nhận đúng phần mình, không đoán, không đổ lỗi.",
+            "chua": "có “chắc là”, “tại bạn”.",
+            "khen": "Con viết rất thật thà, bố mẹ quý điều đó.",
+            "sua": "Con bỏ chỗ đoán đi, chỉ ghi điều con nhìn thấy.",
+            "sua_ngan": "bỏ chỗ đoán, chỉ ghi điều em nhìn thấy"
+          }
+        ],
+        "de": [
+          {
+            "hoi": "Em lỡ làm hỏng một đồ dùng của lớp. Viết bản tường trình gửi cô giáo chủ nhiệm.",
+            "phe": [
+              {
+                "ten": "Làm rách bản đồ",
+                "mau": [
+                  [
+                    "CỘNG HOÀ XÃ HỘI CHỦ NGHĨA VIỆT NAM\nĐộc lập – Tự do – Hạnh phúc",
+                    "Hà Nội, ngày 12 tháng 10 năm 2026",
+                    "BẢN TƯỜNG TRÌNH\nVề việc làm rách bản đồ của lớp",
+                    "Kính gửi: Cô giáo chủ nhiệm lớp 8A."
+                  ],
+                  [
+                    "Em là Nguyễn Văn Minh, học sinh lớp 8A.",
+                    "Khoảng mười giờ kém mười ngày 12 tháng 10, cuối tiết Địa lí, em cuộn tấm bản đồ treo tường để cất, trong lớp còn có bạn Lan.",
+                    "Em kéo mạnh tay khi một góc bản đồ vẫn còn mắc vào đinh.",
+                    "Tấm bản đồ bị rách một đường chừng hai gang tay ở góc dưới, không ai bị sao."
+                  ],
+                  [
+                    "Em xin cam đoan những điều trên là đúng sự thật.",
+                    "Em nhận lỗi vì đã làm vội, xin dán lại chỗ rách, nếu không dùng được nữa thì em xin đền tấm mới.",
+                    "Người viết tường trình\n(Kí tên)\nNguyễn Văn Minh"
+                  ]
+                ]
+              },
+              {
+                "ten": "Làm ướt sổ đầu bài",
+                "mau": [
+                  [
+                    "CỘNG HOÀ XÃ HỘI CHỦ NGHĨA VIỆT NAM\nĐộc lập – Tự do – Hạnh phúc",
+                    "Hà Nội, ngày 5 tháng 11 năm 2026",
+                    "BẢN TƯỜNG TRÌNH\nVề việc làm ướt sổ đầu bài",
+                    "Kính gửi: Cô giáo chủ nhiệm lớp 8A."
+                  ],
+                  [
+                    "Em là Trần Thu Hà, học sinh lớp 8A, trực nhật ngày 5 tháng 11.",
+                    "Khoảng bảy giờ sáng, lúc lau bàn giáo viên, trong lớp có em và bạn Lan.",
+                    "Em để chậu nước ngay cạnh sổ đầu bài, quay người lại thì khuỷu tay chạm vào chậu, nước đổ lên sổ.",
+                    "Sổ bị ướt ba trang của tuần này, chữ nhoè một phần, các trang khác vẫn đọc được."
+                  ],
+                  [
+                    "Em xin cam đoan những điều trên là đúng sự thật.",
+                    "Em xin lỗi cô và cả lớp, em đã phơi khô sổ, và xin chép lại ba trang bị nhoè.",
+                    "Người viết tường trình\n(Kí tên)\nTrần Thu Hà"
+                  ]
+                ]
+              }
+            ]
+          },
+          {
+            "hoi": "Em nhìn thấy một việc xảy ra ở trường. Viết bản tường trình gửi thầy cô.",
+            "phe": [
+              {
+                "ten": "Vòi nước bị hỏng",
+                "mau": [
+                  [
+                    "CỘNG HOÀ XÃ HỘI CHỦ NGHĨA VIỆT NAM\nĐộc lập – Tự do – Hạnh phúc",
+                    "Hà Nội, ngày 21 tháng 9 năm 2026",
+                    "BẢN TƯỜNG TRÌNH\nVề việc vòi nước cạnh nhà xe bị hỏng",
+                    "Kính gửi: Thầy tổng phụ trách."
+                  ],
+                  [
+                    "Em là Lê Hoàng Nam, học sinh lớp 8B.",
+                    "Khoảng bốn giờ chiều ngày 21 tháng 9, lúc tan học, em ngồi đợi mẹ ở ghế đá, cách vòi nước chừng năm mét.",
+                    "Em thấy một bạn nam vặn mạnh, tay vặn rời ra, nước phun lên. Bạn ấy lấy tay bịt lại rồi gọi bác bảo vệ.",
+                    "Nước chảy ướt một khoảng sân, bác bảo vệ đã khoá van, không có ai bị ngã."
+                  ],
+                  [
+                    "Em xin cam đoan những điều trên là đúng những gì em nhìn thấy.",
+                    "Em không biết tên bạn ấy, nếu thầy cần em sẽ nhận mặt giúp.",
+                    "Người viết tường trình\n(Kí tên)\nLê Hoàng Nam"
+                  ]
+                ]
+              },
+              {
+                "ten": "Nhặt được ví",
+                "mau": [
+                  [
+                    "CỘNG HOÀ XÃ HỘI CHỦ NGHĨA VIỆT NAM\nĐộc lập – Tự do – Hạnh phúc",
+                    "Hà Nội, ngày 3 tháng 12 năm 2026",
+                    "BẢN TƯỜNG TRÌNH\nVề việc nhặt được ví ở sân trường",
+                    "Kính gửi: Cô giáo chủ nhiệm lớp 8C."
+                  ],
+                  [
+                    "Em là Phạm Ngọc Lan, học sinh lớp 8C.",
+                    "Khoảng mười giờ ngày 3 tháng 12, sau tiết Thể dục, em đi một mình qua gốc phượng gần sân bóng.",
+                    "Em thấy một chiếc ví màu nâu dưới ghế đá, chung quanh không có ai, nên em nhặt lên và mang tới cô ngay.",
+                    "Trong ví có tiền và một thẻ học sinh, em chỉ mở ra xem thẻ, chưa lấy ra thứ gì."
+                  ],
+                  ["Em xin cam đoan những điều trên là đúng sự thật.","Em nhờ cô tìm và trả lại cho người mất.","Người viết tường trình\n(Kí tên)\nPhạm Ngọc Lan"]
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "c",
+      "ten": "Viết bản kiến nghị",
+      "giang": [
+        {
+          "xoa": true,
+          "noi": "Cái quạt lớp em kêu cọt kẹt cả tháng. Ngày nào cũng có người than: quạt với chả quạt! Than xong, ai lại ngồi vào chỗ nấy. Quạt vẫn kêu.",
+          "bang": "“Quạt với chả quạt!”\nCọt kẹt… cọt kẹt…",
+          "dang": "chao"
+        },
+        {
+          "xoa": true,
+          "noi": "Rồi Hà không than nữa. Bạn ấy lấy tờ giấy, viết cho cô: quạt hỏng thế nào, cả lớp khổ ra sao, và nhờ cô làm việc gì. Hai hôm sau, quạt mới.",
+          "bang": "Than: **quạt vẫn kêu**\nViết: **hai hôm sau, quạt mới**"
+        },
+        {
+          "xoa": true,
+          "noi": "Tờ giấy của Hà gọi là bản kiến nghị. Tức là nêu một việc chưa ổn, rồi đề nghị người có trách nhiệm giải quyết.",
+          "bang": "**Kiến nghị** = nêu việc chưa ổn,\nđề nghị **người có trách nhiệm** giải quyết"
+        },
+        {
+          "xoa": true,
+          "noi": "Nó khác tường trình ở chỗ nào? Tường trình ngoái lại chuyện đã qua. Kiến nghị nhìn tới việc cần làm. Còn mấy dòng đầu, hai bản bày giống hệt nhau.",
+          "bang": "**Tường trình:** chuyện đã xảy ra\n**Kiến nghị:** việc cần làm\nGiữa trang: quốc hiệu, tiêu ngữ, tên bản. Bên phải: nơi viết, ngày viết."
+        },
+        {
+          "xoa": true,
+          "noi": "Phần giữa đi ba bước, giống lúc em xin mẹ một điều gì. Kể việc chưa ổn, nói nó hại ra sao, rồi mới đề nghị.",
+          "bang": "**1. Việc gì chưa ổn?**\n**2. Nó hại ra sao?**\n**3. Đề nghị ai làm gì?**"
+        },
+        {
+          "xoa": true,
+          "noi": "Câu đề nghị là câu quan trọng nhất. Đọc câu này, cô có biết mình phải làm gì không?",
+          "hinh": {"loai":"vo","dong":["Chúng em mong nhà trường quan tâm hơn tới lớp học."]},
+          "cho": 5,
+          "dang": "nghi"
+        },
+        {
+          "xoa": true,
+          "noi": "Quan tâm hơn là làm gì? Cô gạch đi, viết một việc rõ tới mức cô chủ nhiệm cầm lên là làm được.",
+          "hinh": {
+            "loai": "vo",
+            "dong": [
+              "~~Chúng em mong nhà trường quan tâm hơn tới lớp học.~~ Chúng em kiến nghị nhà trường thay chiếc quạt trần giữa lớp 8A trước đợt nóng tuần sau.",
+              "Trong khi chờ, chúng em xin mượn tạm quạt cây ở phòng họp."
+            ],
+            "nhan": ["Đề nghị","Đề nghị"]
+          }
+        },
+        {
+          "xoa": true,
+          "noi": "Đến lượt em. Nhà vệ sinh trường hay hết xà phòng. Câu đề nghị nào tốt nhất?",
+          "bang": "Việc chưa ổn: nhà vệ sinh **hay hết xà phòng**",
+          "chon": [
+            "Kiến nghị nhà trường đặt xà phòng vào sáng thứ Hai hằng tuần",
+            "Kiến nghị nhà trường nâng cao ý thức giữ vệ sinh",
+            "Ai làm hết xà phòng thì phải bị phạt thật nặng"
+          ],
+          "dung": 0,
+          "khen": "Rõ ràng quá! Ai làm, làm gì, lúc nào, đọc xong là làm được ngay.",
+          "khen_lai": "Câu này có việc cụ thể, có lúc hẳn hoi, nên dễ được đồng ý.",
+          "sua": [
+            null,
+            "Nâng cao ý thức thì ngày mai làm gì? Em tìm câu có việc cụ thể xem.",
+            "Câu này đi tìm người để phạt, còn xà phòng thì vẫn hết. Em tìm câu làm cho có xà phòng cơ."
+          ]
+        },
+        {
+          "xoa": true,
+          "noi": "Giọng của kiến nghị là giọng xin đàng hoàng. Không than vãn, không trách móc, cũng không doạ. Mình cần người ta giúp mình mà.",
+          "bang": "~~Trường gì mà quạt hỏng cả tháng không ai sửa!~~\n“Chúng em **kính mong** nhà trường xem xét.”"
+        },
+        {
+          "xoa": true,
+          "noi": "Dặn em, gửi đúng người. Quạt lớp thì gửi cô chủ nhiệm hay thầy hiệu trưởng. Gửi nhầm chỗ thì viết hay mấy cũng nằm trong ngăn kéo.",
+          "bang": "**Kính gửi:** đúng người giải quyết được việc ấy"
+        },
+        {
+          "xoa": true,
+          "noi": "Việc gì, hại ra sao, đề nghị thế nào. Từ nay thấy điều chưa ổn, em có một cách hay hơn là than rồi đấy.",
+          "bang": "**Phần đầu → Việc, hại, đề nghị → Lời mong, kí tên**",
+          "dang": "leo"
+        }
+      ],
+      "ghi_nho": [
+        "**Kiến nghị** nhìn tới việc cần làm. Tường trình ngoái lại chuyện đã qua.",
+        "Phần giữa ba bước: **việc gì chưa ổn, hại ra sao, đề nghị ai làm gì**.",
+        "Câu đề nghị phải có **việc cụ thể**. Giọng đàng hoàng, gửi đúng người."
+      ],
+      "cau": [
+        {
+          "id": "c1",
+          "dang": "chon",
+          "muc": 1,
+          "de": "Việc nào cần viết **kiến nghị**, không phải tường trình?",
+          "dung": "Xin trường lắp thêm vòi nước uống ở tầng ba",
+          "nhieu": [
+            {"c":"Kể lại vụ hai bạn xô nhau ngã ở cầu thang sáng nay","vi":"Chuyện này đã xảy ra, cần kể lại cho đúng: đó là tường trình."},
+            {"c":"Kể lại vì sao hôm qua em làm mất sổ đầu bài của lớp","vi":"Chuyện này đã xảy ra, cần kể lại cho đúng: đó là tường trình."}
+          ],
+          "goi_y": ["Việc nào nhìn tới phía trước, xin làm một điều mới?"],
+          "giai": ["Vòi nước chưa có, mình xin lắp: nhìn tới việc cần làm."],
+          "khac": [
+            {
+              "de": "Việc nào cần viết **tường trình**, không phải kiến nghị?",
+              "dung": "Cho cô biết vì sao cả tổ em nộp bài muộn hôm qua",
+              "nhieu": [
+                {"c":"Xin trường mở cửa thư viện thêm vào giờ ra chơi","vi":"Việc này chưa có, mình xin làm: đó là kiến nghị."},
+                {"c":"Xin phường đặt thùng rác ở đầu ngõ vào trường","vi":"Việc này chưa có, mình xin làm: đó là kiến nghị."}
+              ],
+              "goi_y": ["Việc nào ngoái lại chuyện đã qua?"],
+              "giai": ["Nộp muộn là chuyện hôm qua, cần kể lại cho đúng: đó là tường trình."]
+            }
+          ]
+        },
+        {
+          "id": "c9",
+          "dang": "ghep",
+          "muc": 1,
+          "de": "Bản kiến nghị về **vòi nước hỏng**. Nối mỗi phần với câu của nó.",
+          "cap": [
+            ["**Việc chưa ổn**","Vòi nước ở sân sau rỉ suốt từ đầu tháng."],
+            ["**Hại ra sao**","Nước chảy lênh láng, hai bạn đã trượt ngã."],
+            ["**Đề nghị**","Kiến nghị nhà trường thay vòi mới trong tuần này."],
+            ["**Lời mong**","Chúng em rất mong được thầy cô xem xét."]
+          ],
+          "goi_y": ["Câu nào nói ai bị sao? Câu nào nói phải làm việc gì?"],
+          "giai": ["Việc gì, hại ra sao, đề nghị thế nào, rồi lời mong.","Ba bước đầu là phần giữa của bản kiến nghị."],
+          "khac": [
+            {
+              "de": "Bản kiến nghị về **ổ điện hỏng**. Nối mỗi phần với câu của nó.",
+              "cap": [
+                ["**Việc chưa ổn**","Ổ điện cuối lớp 8C bị lỏng, cắm vào là toé lửa."],
+                ["**Hại ra sao**","Hôm thứ Ba, một bạn giật mình, ngã cả ghế."],
+                ["**Đề nghị**","Kiến nghị nhà trường cho thợ thay ổ điện trước thứ Hai."],
+                ["**Lời mong**","Chúng em kính mong thầy cô quan tâm giải quyết."]
+              ],
+              "goi_y": ["Câu nào nói ai bị sao? Câu nào nói phải làm việc gì?"],
+              "giai": ["Việc gì, hại ra sao, đề nghị thế nào, rồi lời mong.","Ba bước đầu là phần giữa của bản kiến nghị."]
+            }
+          ]
+        },
+        {
+          "id": "c2",
+          "dang": "sap-xep",
+          "muc": 2,
+          "de": "Xếp thành **phần giữa** bản kiến nghị về cổng trường giờ tan học.",
+          "buoc": [
+            "Chúng em là học sinh lớp 8A, tan học hằng ngày ở cổng chính.",
+            "Giờ tan học, xe máy đỗ kín cả lối đi.",
+            "Vì thế, tuần trước đã có hai bạn bị xe quệt vào chân.",
+            "Chúng em kiến nghị nhà trường kẻ vạch, dành một lối riêng cho người đi bộ."
+          ],
+          "goi_y": ["Giới thiệu mình trước.","“Vì thế” nối sang điều hại, đề nghị đứng cuối."],
+          "giai": ["Ai viết, việc gì chưa ổn, hại ra sao, rồi đề nghị.","Người đọc thấy hại rồi thì dễ gật đầu với lời đề nghị."],
+          "khac": [
+            {
+              "de": "Xếp thành **phần giữa** bản kiến nghị về đoạn sân trơn.",
+              "buoc": [
+                "Chúng em là học sinh lớp 8B, học ở dãy nhà cuối sân.",
+                "Đoạn sân trước dãy nhà ấy bong gạch, mưa xuống là đọng rêu.",
+                "Do sân trơn, tuần trước đã có hai bạn trượt ngã, một bạn rách khuỷu tay.",
+                "Chúng em kiến nghị nhà trường lát lại đoạn sân ấy trước mùa mưa."
+              ],
+              "goi_y": ["Giới thiệu mình trước.","“Do sân trơn” nối sang điều hại, đề nghị đứng cuối."],
+              "giai": ["Ai viết, việc gì chưa ổn, hại ra sao, rồi đề nghị.","Người đọc thấy hại rồi thì dễ gật đầu với lời đề nghị."]
+            }
+          ]
+        },
+        {
+          "id": "c3",
+          "dang": "chon",
+          "muc": 2,
+          "de": "Phòng máy tính luôn khoá sau giờ học. Câu **đề nghị** nào tốt nhất?",
+          "dung": "“Kiến nghị nhà trường mở phòng máy sau giờ học các ngày thứ Ba, thứ Năm.”",
+          "nhieu": [
+            {
+              "c": "“Kiến nghị nhà trường chú trọng hơn nữa tới việc học tin của học sinh toàn trường.”",
+              "vi": "“Chú trọng hơn” thì ngày mai làm gì? Câu này chưa có việc cụ thể."
+            },
+            {"c":"“Đề nghị thầy phụ trách giải thích vì sao cứ khoá cửa đúng lúc chúng em rảnh.”","vi":"Câu này trách móc, đọc xong thầy buồn mà cửa vẫn khoá."}
+          ],
+          "goi_y": ["Đọc câu nào xong thì thầy phụ trách biết ngay phải làm gì?"],
+          "giai": ["Mở phòng máy, sau giờ học, hai ngày nào: rõ việc, rõ lúc."],
+          "khac": [
+            {
+              "de": "Sân bóng rổ của trường đọng nước sau mưa. Câu **đề nghị** nào tốt nhất?",
+              "dung": "“Kiến nghị nhà trường khơi rãnh thoát nước ở góc sân phía cổng sau.”",
+              "nhieu": [
+                {
+                  "c": "“Kiến nghị nhà trường tạo điều kiện tốt nhất cho học sinh rèn luyện thể thao.”",
+                  "vi": "“Tạo điều kiện tốt nhất” thì ngày mai làm gì? Câu này chưa có việc cụ thể."
+                },
+                {"c":"“Đề nghị nhà trường xem lại, vì sân thế này thì không ai chơi nổi đâu ạ.”","vi":"Câu này trách móc, mà chưa nói phải làm gì."}
+              ],
+              "goi_y": ["Đọc câu nào xong thì bác bảo vệ biết ngay phải làm gì?"],
+              "giai": ["Khơi rãnh, ở góc nào: rõ việc, rõ chỗ."]
+            }
+          ]
+        },
+        {
+          "id": "c4",
+          "dang": "tim-loi",
+          "muc": 2,
+          "khong_kiem": true,
+          "de": "Bản kiến nghị sửa quạt của Nam. Câu nào **sai giọng**, phải viết lại?",
+          "dong": [
+            "Chiếc quạt trần giữa lớp đã hỏng từ ba tuần nay.",
+            "Mấy bạn ngồi giữa lớp chép bài mà mồ hôi rơi ướt vở.",
+            "Chẳng hiểu nhà trường để tiền làm gì mà không sửa.",
+            "Chúng em kính mong nhà trường cho thay quạt trước thứ Hai."
+          ],
+          "sai": 2,
+          "sua": "Hôm thứ Năm, có một bạn bị lả vì nóng, phải xuống phòng y tế.",
+          "vi": ["Câu này nói rõ việc chưa ổn.","Câu này cho thấy hại ra sao.",null,"Câu này đề nghị rõ việc, giọng đàng hoàng."],
+          "goi_y": ["Câu nào làm người đọc tự ái, chẳng muốn giúp nữa?"],
+          "giai": ["Mình cần người ta giúp, trách móc chỉ làm hỏng việc.","Thay bằng một điều hại có thật thì thuyết phục hơn hẳn."],
+          "khac": [
+            {
+              "de": "Bản kiến nghị xin thêm thùng rác của Hà. Câu nào **sai giọng**, phải viết lại?",
+              "dong": [
+                "Nếu không đặt thùng rác thì chúng em sẽ không trực nhật nữa.",
+                "Sân sau rộng như thế mà chỉ có một thùng rác.",
+                "Chiều nào vỏ sữa cũng bay ra tới tận gốc cây.",
+                "Chúng em kiến nghị đặt thêm hai thùng ở hai đầu sân."
+              ],
+              "sai": 0,
+              "sua": "Chúng em là tổ trực nhật khu sân sau của tháng này.",
+              "vi": [null,"Câu này nói rõ việc chưa ổn.","Câu này cho thấy hại ra sao.","Câu này đề nghị rõ việc, rõ chỗ."],
+              "goi_y": ["Câu nào là lời doạ?"],
+              "giai": ["Kiến nghị là xin giải quyết, không phải doạ.","Giới thiệu mình là ai thì người ta tin hơn."]
+            }
+          ]
+        },
+        {
+          "id": "c5",
+          "dang": "chon",
+          "muc": 3,
+          "de": "Lớp em muốn **bể bơi**, trường thì chưa có đất, chưa có tiền. Câu đề nghị nào dễ được đồng ý nhất?",
+          "dung": "“Kiến nghị trường liên hệ bể bơi phường, cho lớp học mỗi tuần một buổi.”",
+          "nhieu": [
+            {"c":"“Kiến nghị nhà trường xây ngay một bể bơi thật to trong học kì này.”","vi":"Rõ việc đấy, nhưng trường chưa làm được. Đề nghị phải vừa sức người nhận."},
+            {"c":"“Kiến nghị nhà trường luôn quan tâm tới việc học bơi của học sinh.”","vi":"“Luôn quan tâm” chưa có việc nào cụ thể để làm."}
+          ],
+          "goi_y": ["Tìm câu vừa có việc cụ thể, vừa làm được trong lúc này."],
+          "giai": ["Phường đã có bể, mỗi tuần một buổi: đã rõ lại vừa sức.","Người khéo xin là người nghĩ hộ cả chỗ khó của người ta."],
+          "khac": [
+            {
+              "de": "Lớp em muốn **căng tin bán thức ăn lành hơn**. Câu đề nghị nào dễ được đồng ý nhất?",
+              "dung": "“Kiến nghị căng tin bán thêm khoai, ngô luộc, bán thử trong hai tuần.”",
+              "nhieu": [
+                {
+                  "c": "“Kiến nghị căng tin bỏ hết đồ chiên, kẹo, nước ngọt bắt đầu từ ngày mai.”",
+                  "vi": "Rõ việc đấy, nhưng căng tin khó mà làm ngay được. Đề nghị phải vừa sức người nhận."
+                },
+                {"c":"“Kiến nghị căng tin luôn đặt sức khoẻ của học sinh lên trên hết mọi thứ.”","vi":"“Đặt lên trên hết” chưa có việc nào cụ thể để làm."}
+              ],
+              "goi_y": ["Tìm câu vừa có việc cụ thể, vừa làm được trong lúc này."],
+              "giai": ["Thêm hai món, bán thử hai tuần: đã rõ lại vừa sức.","Người khéo xin là người nghĩ hộ cả chỗ khó của người ta."]
+            }
+          ]
+        },
+        {
+          "id": "c6",
+          "dang": "chon",
+          "muc": 3,
+          "de": "Bản của Minh: “Kính gửi: **Bác bảo vệ**. Bàn ghế lớp em gãy ba cái. Kiến nghị mua ba bộ mới.”\nVì sao có khi bản này **không ai giải quyết**?",
+          "dung": "Gửi nhầm người, và chưa nói gãy thế thì hại ra sao",
+          "nhieu": [
+            {"c":"Viết ngắn quá, kiến nghị phải dài ít nhất một trang giấy","vi":"Ngắn mà đủ thì vẫn tốt. Chỗ hỏng là thiếu và nhầm cơ."},
+            {"c":"Không kể lúc ba cái ghế gãy, cả lớp đã cười to thế nào","vi":"Chuyện cười ấy để dành cho bài văn kể, không làm ai muốn mua ghế."}
+          ],
+          "goi_y": ["Bác bảo vệ có quyết được việc mua bàn ghế không? Đọc xong có thấy gấp không?"],
+          "giai": ["Mua bàn ghế là việc của nhà trường, phải gửi thầy hiệu trưởng.","Thêm: “sáu bạn phải ngồi ghép, một bạn đã ngã”."],
+          "khac": [
+            {
+              "de": "Bản của Lan: “Kính gửi: **Cô giáo dạy Nhạc**. Đường trước cổng trường ngập sau mỗi trận mưa. Kiến nghị sửa cống.”\nVì sao có khi bản này **không ai giải quyết**?",
+              "dung": "Gửi nhầm người, và chưa nói ngập thế thì hại ra sao",
+              "nhieu": [
+                {"c":"Viết khô quá, kiến nghị phải có vài câu tả cảnh mưa cho hay","vi":"Tả mưa thì để dành cho bài văn tả. Chỗ hỏng là thiếu và nhầm cơ."},
+                {"c":"Không ghi rõ là mùa mưa năm ngoái có bao nhiêu trận mưa","vi":"Đếm số trận mưa chưa cho thấy vì sao cần sửa gấp."}
+              ],
+              "goi_y": ["Cô dạy Nhạc có sửa được cống không? Đọc xong có thấy gấp không?"],
+              "giai": ["Sửa cống là việc của phường, nên nhờ nhà trường gửi lên phường.","Thêm: “nước ngập tới đầu gối, các em lớp sáu không qua được”."]
+            }
+          ]
+        },
+        {
+          "id": "c7",
+          "dang": "chon",
+          "muc": 3,
+          "de": "Bản kiến nghị nào **nói cái hại** thuyết phục nhất?",
+          "dung": "“Tuần này, ba bạn phải xuống phòng y tế vì lả đi trong giờ học.”",
+          "nhieu": [
+            {"c":"“Nóng như thế thì ai cũng khổ, ai cũng mệt mỏi, chẳng học được gì.”","vi":"“Ai cũng” là nói quá, người đọc khó tin."},
+            {"c":"“Quạt hỏng làm lớp em kém đẹp hơn các lớp khác ở trong trường.”","vi":"Kém đẹp thì chưa phải lí do gấp để sửa quạt."}
+          ],
+          "goi_y": ["Câu nào có số, có việc, kiểm tra lại được?"],
+          "giai": ["Ba bạn, trong một tuần, có sổ y tế ghi lại: khó ai gạt đi được.","Vẫn là Ví em học từ núi đầu tiên."],
+          "khac": [
+            {
+              "de": "Bản kiến nghị xin đèn đường, câu nào **nói cái hại** thuyết phục nhất?",
+              "dung": "“Từ đầu tháng, đã có hai người ngã xe ở đúng đoạn không có đèn.”",
+              "nhieu": [
+                {"c":"“Đường tối om, trông rất đáng sợ, y như trong phim ma vậy.”","vi":"Đáng sợ thì có, nhưng chưa cho thấy ai bị sao."},
+                {"c":"“Không có đèn thì chắc chắn sẽ có người mất mạng ở chỗ này.”","vi":"“Chắc chắn sẽ” là đoán, lại nói quá."}
+              ],
+              "goi_y": ["Câu nào có số, có việc, kiểm tra lại được?"],
+              "giai": ["Hai người, ở đúng đoạn ấy: khó ai gạt đi được.","Vẫn là Ví em học từ núi đầu tiên."]
+            }
+          ]
+        }
+      ],
+      "viet": {
+        "hoi": ["Em viết về việc gì? Chọn việc em thấy có thật ở trường hay ở ngõ nhà em."],
+        "mau_doc": {
+          "ten": "Bản kiến nghị về nhà xe",
+          "doan": [
+            ["giua","**CỘNG HOÀ XÃ HỘI CHỦ NGHĨA VIỆT NAM**"],
+            ["giua","**Độc lập – Tự do – Hạnh phúc**"],
+            ["phai","Hà Nội, ngày 7 tháng 10 năm 2026"],
+            ["giua","**KIẾN NGHỊ**"],
+            ["giua","Về việc đặt thêm giá để xe đạp ở nhà xe"],
+            "Kính gửi: Thầy hiệu trưởng.",
+            "Chúng em là tập thể lớp 8C, phần lớn đi học bằng xe đạp.",
+            "Nhà xe của trường hiện có bốn giá, mỗi giá để được hai mươi xe. Từ đầu năm học, nhiều bạn đi xe đạp hơn, xe không còn chỗ, phải dựng chồng vào nhau.",
+            "Vì thế, giờ tan học, có bạn mất mười lăm phút mới lấy được xe ra. Tuần trước, cả một dãy xe đổ, hai bạn lớp 6 bị xước chân, ba chiếc xe hỏng phanh.",
+            "Chúng em kiến nghị nhà trường đặt thêm hai giá để xe ở khoảng sân trống cạnh cổng sau, trước ngày 20 tháng 10. Trong khi chờ, chúng em xin cử mỗi ngày hai bạn xếp xe giúp bác bảo vệ.",
+            "Chúng em rất mong thầy xem xét, và xin chân thành cảm ơn thầy.",
+            ["phai","Thay mặt tập thể lớp 8C"],
+            ["phai","Lớp trưởng"],
+            ["phai","(Kí tên)"],
+            ["phai","Vũ Thu Lan"]
+          ]
+        },
+        "phan": [
+          {
+            "ten": "Phần đầu",
+            "khung": [
+              {"ten":"Quốc hiệu, tiêu ngữ","viec":"Hai dòng, viết giữa trang.","dau":"CỘNG HOÀ XÃ HỘI CHỦ NGHĨA VIỆT NAM"},
+              {"ten":"Nơi, ngày","viec":"Em viết ở đâu, ngày nào. Viết bên phải."},
+              {"ten":"Tên bản","viec":"Viết giữa trang, chữ in hoa, rồi dòng “Về việc …”.","dau":"KIẾN NGHỊ"},
+              {"ten":"Kính gửi","viec":"Người giải quyết được việc ấy.","dau":"Kính gửi: …"}
+            ],
+            "goi_y": ["Dòng thứ hai gọi là tiêu ngữ: Độc lập – Tự do – Hạnh phúc.","Hỏi: ai có quyền làm việc này? Gửi cho người ấy."]
+          },
+          {
+            "ten": "Việc và đề nghị",
+            "khung": [
+              {"ten":"Em là ai","viec":"Em hay lớp em.","dau":"Chúng em là …"},
+              {"ten":"Việc chưa ổn","viec":"Việc gì, ở đâu, từ bao giờ."},
+              {"ten":"Hại ra sao","viec":"Một chuyện thật, có số càng tốt.","dau":"Vì thế, …"},
+              {"ten":"Đề nghị","viec":"Ai làm gì, lúc nào.","dau":"Chúng em kiến nghị …"}
+            ],
+            "goi_y": ["Câu đề nghị: người đọc cầm lên có làm được ngay không?"]
+          },
+          {
+            "ten": "Phần cuối",
+            "khung": [
+              {"ten":"Lời mong","viec":"Mong được xem xét, giọng đàng hoàng.","dau":"Chúng em rất mong …"},
+              {"ten":"Kí tên","viec":"Góc dưới bên phải: thay mặt ai, kí, ghi rõ họ tên."}
+            ],
+            "goi_y": ["Không trách, không doạ."]
+          }
+        ],
+        "soat": [
+          "Phần đầu đủ quốc hiệu, tiêu ngữ, nơi và ngày viết, tên bản, gửi đúng người.",
+          "Nói rõ việc gì chưa ổn, từ bao giờ.",
+          "Có một chuyện thật cho thấy điều hại.",
+          "Câu đề nghị có việc cụ thể.",
+          "Giọng đàng hoàng, không trách, không doạ."
+        ],
+        "uu_tien": [2,1,0],
+        "muc": [
+          {
+            "ten": "Đúng thể thức",
+            "dat": "phần đầu, phần cuối đủ các dòng, gửi đúng người.",
+            "chua": "thiếu từ hai dòng trở lên, hoặc gửi nhầm người.",
+            "khen": "Con trình bày đúng như một bản kiến nghị thật.",
+            "sua": "Con xem lại các dòng ở phần đầu và phần cuối, thêm dòng còn thiếu.",
+            "sua_ngan": "thêm dòng còn thiếu ở phần đầu, phần cuối"
+          },
+          {
+            "ten": "Việc và điều hại",
+            "dat": "nói rõ việc gì, ở đâu, hại ra sao, có chuyện thật.",
+            "chua": "chỉ than chung chung.",
+            "khen": "Đọc xong là thấy việc này cần làm ngay.",
+            "sua": "Con thêm một chuyện thật cho thấy việc ấy hại ra sao.",
+            "sua_ngan": "thêm một chuyện thật cho thấy việc ấy hại ra sao"
+          },
+          {
+            "ten": "Câu đề nghị",
+            "dat": "có việc cụ thể, vừa sức người nhận, giọng đàng hoàng.",
+            "chua": "chỉ “mong quan tâm hơn”, hoặc trách móc.",
+            "khen": "Câu đề nghị của con rõ, ai đọc cũng biết phải làm gì.",
+            "sua": "Con viết lại câu đề nghị: ai làm gì, lúc nào.",
+            "sua_ngan": "viết lại câu đề nghị: ai làm gì, lúc nào"
+          }
+        ],
+        "de": [
+          {
+            "hoi": "Viết bản kiến nghị về một việc chưa ổn ở lớp hoặc ở trường.",
+            "phe": [
+              {
+                "ten": "Lớp bị nắng chiếu",
+                "mau": [
+                  [
+                    "CỘNG HOÀ XÃ HỘI CHỦ NGHĨA VIỆT NAM\nĐộc lập – Tự do – Hạnh phúc",
+                    "Hà Nội, ngày 11 tháng 5 năm 2026",
+                    "KIẾN NGHỊ\nVề việc lắp rèm cửa lớp 8A",
+                    "Kính gửi: Thầy hiệu trưởng."
+                  ],
+                  [
+                    "Chúng em là tập thể lớp 8A.",
+                    "Ba ô cửa sổ bên phải lớp em không có rèm, từ tháng Tư, nắng chiếu thẳng vào bảng và hai dãy bàn.",
+                    "Vì thế, bốn bạn ngồi cạnh cửa không đọc được chữ trên bảng, tiết nào cũng phải sang ngồi ghép bàn khác.",
+                    "Chúng em kiến nghị nhà trường lắp rèm cho ba ô cửa ấy trước ngày 18 tháng 5. Trong khi chờ, chúng em xin được dán tạm giấy lên kính."
+                  ],
+                  ["Chúng em rất mong nhà trường xem xét, và xin cảm ơn thầy.","Thay mặt tập thể lớp 8A\nLớp trưởng\n(Kí tên)\nTrần Thu Hà"]
+                ]
+              },
+              {
+                "ten": "Thư viện đóng cửa",
+                "mau": [
+                  [
+                    "CỘNG HOÀ XÃ HỘI CHỦ NGHĨA VIỆT NAM\nĐộc lập – Tự do – Hạnh phúc",
+                    "Hà Nội, ngày 6 tháng 10 năm 2026",
+                    "KIẾN NGHỊ\nVề việc mở cửa thư viện giờ ra chơi",
+                    "Kính gửi: Thầy hiệu trưởng và cô phụ trách thư viện."
+                  ],
+                  [
+                    "Chúng em là tập thể lớp 8B.",
+                    "Từ đầu năm học, thư viện chỉ mở cửa trong giờ học và đóng đúng giờ ra chơi.",
+                    "Vì thế, cả lớp em có ba mươi tám bạn mà cả tháng Chín chỉ hai bạn mượn được sách.",
+                    "Chúng em kiến nghị thư viện mở cửa giờ ra chơi các ngày thứ Hai, thứ Tư, thứ Sáu, và chúng em xin cử hai bạn trực giúp cô."
+                  ],
+                  ["Chúng em rất mong được thầy cô xem xét.","Thay mặt tập thể lớp 8B\nLớp trưởng\n(Kí tên)\nLê Hoàng Nam"]
+                ]
+              }
+            ]
+          },
+          {
+            "hoi": "Viết bản kiến nghị về một việc chưa ổn ở khu phố hoặc thôn xóm em.",
+            "phe": [
+              {
+                "ten": "Đèn ngõ hỏng",
+                "mau": [
+                  [
+                    "CỘNG HOÀ XÃ HỘI CHỦ NGHĨA VIỆT NAM\nĐộc lập – Tự do – Hạnh phúc",
+                    "Hà Nội, ngày 2 tháng 11 năm 2026",
+                    "KIẾN NGHỊ\nVề việc thay bóng đèn ngõ 5",
+                    "Kính gửi: Bác tổ trưởng tổ dân phố."
+                  ],
+                  [
+                    "Chúng em là học sinh sống ở ngõ 5.",
+                    "Từ giữa tháng Mười, ba bóng đèn ở cuối ngõ đều hỏng, sau sáu giờ tối là không nhìn thấy đường.",
+                    "Vì thế, tuần trước, bạn Lan đi học thêm về đã vấp ngã, bong gân cổ chân.",
+                    "Chúng em kiến nghị tổ dân phố cho thay ba bóng đèn ấy trong tuần này."
+                  ],
+                  ["Chúng em rất mong bác quan tâm giải quyết, và xin cảm ơn bác.","Thay mặt các bạn ngõ 5\n(Kí tên)\nNguyễn Văn Minh"]
+                ]
+              },
+              {
+                "ten": "Chó thả rông",
+                "mau": [
+                  [
+                    "CỘNG HOÀ XÃ HỘI CHỦ NGHĨA VIỆT NAM\nĐộc lập – Tự do – Hạnh phúc",
+                    "Bắc Ninh, ngày 17 tháng 3 năm 2026",
+                    "KIẾN NGHỊ\nVề việc chó thả rông ở sân nhà văn hoá",
+                    "Kính gửi: Bác trưởng thôn."
+                  ],
+                  [
+                    "Chúng em là học sinh trong thôn, chiều nào cũng chơi ở sân nhà văn hoá.",
+                    "Từ sau Tết, ở sân thường có ba con chó to thả rông, không rọ mõm.",
+                    "Vì thế, hôm Chủ nhật, một em lớp một đã bị cắn vào chân, phải đi tiêm.",
+                    "Chúng em kiến nghị bác nhắc các gia đình đeo rọ mõm cho chó, và đặt biển báo ở cổng sân."
+                  ],
+                  ["Chúng em rất mong bác xem xét sớm để các em nhỏ được chơi yên tâm.","Thay mặt các bạn trong thôn\n(Kí tên)\nPhạm Ngọc Lan"]
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    }
+  ]
+}

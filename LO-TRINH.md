@@ -11,7 +11,7 @@ Cập nhật 27/12/2026. Thứ tự các mạch đã được chủ dự án đ�
 | 5 | Chu vi, diện tích và hình khối | **Xong**, đã đẩy lên 26/12/2026 |
 | 6 | Thống kê và xác suất | **Xong**, đã đẩy lên 26/12/2026 |
 | 7 | Lớp 9 từng bài, rồi luyện đề | Để sau, khi anh yêu cầu (26/12/2026) |
-| Văn | Trọng tâm lớp 6 đến 8, bốn núi (giọng Đoan Trang, xưng cô) | **Núi 1 xong**, đã đẩy lên 27/12/2026. **Núi 2 xong**, đã đẩy lên 27/12/2026. **Núi 3 xong**, đã đẩy lên 27/12/2026. **Núi riêng Đọc cùng sách** mới có 3 chặng, đã đẩy lên 27/12/2026. **Núi 4 xong trên máy**, chưa đẩy lên |
+| Văn | Trọng tâm lớp 6 đến 8, bốn núi (giọng Đoan Trang, xưng cô) | **Núi 1 xong**, đã đẩy lên 27/12/2026. **Núi 2 xong**, đã đẩy lên 27/12/2026. **Núi 3 xong**, đã đẩy lên 27/12/2026. **Núi riêng Đọc cùng sách** mới có 3 chặng, đã đẩy lên 27/12/2026. **Núi 4 xong**, đã đẩy lên 27/12/2026 |
 | Văn 9, Tiếng Anh | Văn 9 đi chi tiết hơn | Để sau |
 
 ## Đã xong
@@ -140,7 +140,7 @@ Khảo sát sách Ngữ văn 6, 7, 8 Kết nối tri thức và đề kiểm tra
 | 1. Từ câu đến đoạn (`cau-doan`) | Viết câu không cụt, đoạn 8 câu có bằng chứng | Câu trả lời tự luận, và là nền của bài viết | **Xong**, đã đẩy lên 27/12/2026 |
 | 2. Tiếng Việt (`tieng-viet`) | Hiểu nghĩa từ, gọi tên biện pháp tu từ và nói được tác dụng | 2 đến 3 câu trong phần đọc hiểu | **Xong**, đã đẩy lên 27/12/2026 |
 | 3. Đọc hiểu (`doc-hieu`) | Đọc một bài lạ, trả lời được trắc nghiệm và tự luận ngắn | Phần đọc hiểu, 5 đến 6 điểm | **Xong**, đã đẩy lên 27/12/2026 |
-| 4. Viết bài (`viet-bai`) | Viết trọn bài văn có mở, thân, kết | Phần viết, 4 đến 5 điểm | **Xong trên máy** 27/12/2026, chưa đẩy lên |
+| 4. Viết bài (`viet-bai`) | Viết trọn bài văn có mở, thân, kết | Phần viết, 4 đến 5 điểm | **Xong**, đã đẩy lên 27/12/2026 |
 
 Cách học của cả bốn núi như núi 1: nghe cô giảng, làm vài câu, viết vào vở theo khung có tên từng câu, tự soát, chụp, bố mẹ chấm. Núi sau dùng lại khung của núi trước, đừng đặt tên mới cho việc cũ: **Ý, Lí, Ví, Kết** (cd1), **mắt, tai, mũi, tay** (cd3), **báo tin, cho thấy** (cd4), **Tên, Chọn, Thấy, Nhớ, Kết** (cd6), **câu chủ đề là cái ô** (cd7), **Khác, Đáp** (cd8), **Tên, Chọn, Thấy** để nêu tác dụng (tv5), **Nói, Ý, Lí** để tìm hàm ý (tv9).
 
@@ -247,7 +247,7 @@ Trọng tâm của Văn lớp 6 đến 8 (anh dặn 27/12/2026). Một bài văn
 | vb8 Giới thiệu, tường trình | Lớp 7 Bài 5, 9; lớp 8 Bài 9 | Trò chơi: **Chuẩn bị, Cách chơi, Luật** (dạy bà ô ăn quan). Hiện tượng tự nhiên (ý d, đứng thứ hai): **Trông thế nào, Vì đâu, Lợi hại gì** (ai vẽ cầu vồng). Tường trình: ghi như máy ảnh (vỡ cửa kính). Kiến nghị: **việc gì, hại ra sao, đề nghị thế nào** (cái quạt cọt kẹt) |
 | vb9 Làm trọn một đề | Khung đề ở dưới | Đọc đề, gạch **Làm gì, Về cái gì, Tới đâu**, chia giờ 40, 45, 5 (nước mắm hoá nước tương). Soát bốn vòng (bà rất hay cắn). Đề kể, tán thành, phân tích nhân vật |
 
-Bài thi `thi-vb`: 20 câu máy chấm như các núi khác, nặng nhất ở vb5. Câu tổng hợp hỏi "đề này đi lối nào". Viết trọn đề thì nằm ở vb9, bố mẹ chấm. Kiểu bài thi này em tự chọn, anh chưa duyệt.
+Bài thi `thi-vb`: 20 câu máy chấm như các núi khác, nặng nhất ở vb5. Câu tổng hợp hỏi "đề này đi lối nào". Viết trọn đề thì nằm ở vb9, bố mẹ chấm. Kiểu bài thi này em tự chọn, anh đã xem app trên máy rồi mới cho đẩy lên (27/12/2026).
 
 So với bản dự kiến: **bỏ biên bản** (lớp 6 Bài 9) vì đề kiểm tra hầu như không ra, thêm ý giải thích hiện tượng tự nhiên vì sách lớp 8 Bài 9 có. Phân tích thơ tự do chưa có bài riêng, đoạn cảm nghĩ đã học ở cd6.
 

@@ -57,6 +57,7 @@ Phiên sau cứ theo, không hỏi lại, không tự đổi. Anh chốt thêm �
 - Kho bài đọc riêng (27/12/2026): bài còn bản quyền học ở núi Đọc cùng sách. Trang sách chỉ nằm trong kho gia đình và trong iPad, không bao giờ vào kho GitHub. Mục Bài học trên máy bố mẹ có khung chọn file PDF.
 - Lời mời đọc (duyệt 27/12/2026): qua chặng nào thì màn kết quả mời đọc bài trong sách hợp với chặng ấy, có nút Đọc luôn và Để sau, mỗi bài mời một lần. Để sau thì ở tấm chọn núi có nhãn "1 bài đợi em". Không đọc vẫn leo tiếp bình thường; máy chưa có trang sách thì không mời.
 - Núi Viết bài là trọng tâm của Văn 6 đến 8: đặc biệt chăm chất lượng bài giảng và bài tập, soạn xong phải cho một Opus mức suy nghĩ cao khác rà độc lập (27/12/2026).
+- Màn viết bài nhiều đoạn, màn chấm thang 4, cháu thấy điểm của mình dưới lời khen: anh xem app trên máy, bảo được rồi đẩy lên (27/12/2026).
 - Không bắt anh mua hay chụp sách. Sách xem bản miễn phí trên mạng (LO-TRINH.md).
 
 **Màn hình**

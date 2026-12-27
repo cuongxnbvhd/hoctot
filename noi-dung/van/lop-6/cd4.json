@@ -1,0 +1,403 @@
+{
+  "id": "cd4", "ten": "Kể một chuyện nhỏ", "lop": 6, "sgk": "Ngữ văn 6, tập một, Bài 1", "mo_ta": "Kể đúng thứ tự, tới chỗ hồi hộp thì cho người đọc thấy tận mắt, nghe tận tai.",
+  "y": [
+    {
+      "id": "a", "ten": "Kể đúng thứ tự",
+      "giang": [
+        { "noi": "Ở lớp em, có bạn nào kể chuyện mà cả bàn phải quay lại nghe không? Hôm nay mình học bí quyết của bạn ấy.", "bang": "**Kể sao cho người ta muốn nghe?**", "dang": "chao" },
+        { "xoa": true, "noi": "Nam kể chuyện mất xe đạp thế này. Em đọc xem có theo kịp không nhé.", "bang": "Cuối cùng xe vẫn ở nhà. Em chạy đi tìm khắp nơi. Em nhớ ra sáng nay mình đi bộ. Tan học em không thấy xe đâu.", "cho": 8 },
+        { "noi": "Em có hiểu đầu đuôi chuyện của Nam không?", "dang": "nghi", "doan": true, "chon": ["Rối tung lên", "Hiểu lờ mờ"], "dap": ["Rối là phải. Nam đem đoạn cuối kể lên đầu, nên mình chẳng biết đâu mà lần.", "Giỏi đấy, em tự xếp lại trong đầu rồi. Nhưng người nghe đâu phải ai cũng chịu khó xếp lại hộ Nam."] },
+        { "xoa": true, "noi": "Cô xếp lại, việc nào xảy ra trước thì kể trước. Giờ em đọc lại đi, buồn cười hẳn.", "hinh": { "loai": "vo", "dong": ["Tan học, em không thấy xe đâu.", "Em chạy đi tìm khắp nơi.", "Rồi em nhớ ra sáng nay mình đi bộ.", "Cuối cùng, xe vẫn nằm ở nhà."] }, "cho": 5 },
+        { "xoa": true, "noi": "Một chuyện nhỏ có bốn phần. Mở đầu là lúc nào, ở đâu. Rồi có chuyện xảy ra. Rồi mình làm gì. Cuối cùng thì sao.", "bang": "**Mở đầu:** lúc nào, ở đâu\n**Có chuyện:** việc gì xảy ra\n**Mình làm gì**\n**Kết thúc:** cuối cùng thì sao" },
+        { "xoa": true, "noi": "Muốn người nghe đi theo mình, em cắm mấy cái biển chỉ đường ở đầu câu. Nhìn biển là biết chuyện đang tới đâu.", "bang": "**Hôm ấy, …**\n**Bỗng nhiên, …**\n**Một lát sau, …**\n**Cuối cùng, …**" },
+        { "xoa": true, "noi": "Cô kể chuyện nồi cá nhé. Mở đầu rồi có chuyện luôn. Tới chữ bỗng nhiên, em có thấy mình ngồi thẳng dậy không?", "hinh": { "loai": "vo", "nhan": ["Mở đầu", "Có chuyện"], "dong": ["Chiều qua, cô trông nồi cá kho.", "Bỗng nhiên, cô ngửi thấy mùi khét."], "sang": [1] } },
+        { "xoa": true, "noi": "Cô viết tiếp phần mình làm gì. Em soi xem trong câu này có chỗ nào thừa không?", "hinh": { "loai": "vo", "nhan": ["Làm gì"], "dong": ["Cô vội tắt bếp, mở toang cửa sổ. Hôm kia cô ăn phở."] }, "dang": "nghi", "cho": 5 },
+        { "xoa": true, "noi": "Bát phở hôm kia có dính gì tới nồi cá đâu, cô gạch ngay. Rồi viết câu cuối cho biết chuyện ra sao.", "hinh": { "loai": "vo", "nhan": ["Mở đầu", "Có chuyện", "Làm gì", "Kết thúc"], "dong": ["Chiều qua, cô trông nồi cá kho.", "Bỗng nhiên, cô ngửi thấy mùi khét.", "Cô vội tắt bếp, mở toang cửa sổ. ~~Hôm kia cô ăn phở.~~", "Cuối cùng, cả nhà ăn cá khét mà cười suốt bữa."] }, "cho": 5 },
+        { "xoa": true, "noi": "Đến lượt em. Chuyện đang yên thì có việc bất ngờ. Chỗ trống này em cắm biển nào?", "bang": "Em đang ngồi học bài. ……, đèn tắt phụt.", "chon": ["Hôm ấy", "Bỗng nhiên", "Cuối cùng"], "dung": 1, "khen": "Giật cả mình! Đang yên mà đèn tắt thì phải là bỗng nhiên, người nghe mới thót tim.", "khen_lai": "Phải rồi em. Việc tới bất ngờ thì cắm biển bỗng nhiên.", "sua": ["Hôm ấy là biển mở đầu chuyện. Ở đây chuyện đã bắt đầu từ câu trước rồi. Em tìm biển báo việc bất ngờ xem.", null, "Cuối cùng là biển khép chuyện lại. Ở đây chuyện mới vừa xảy ra thôi. Em chọn lại nhé."] },
+        { "xoa": true, "noi": "Lỗi hay gặp là kể lan man, rẽ sang chuyện khác rồi quên đường về. Việc nào không giúp chuyện đi tiếp thì bỏ.", "bang": "Việc này có giúp chuyện **đi tiếp** không?\nKhông thì bỏ.", "dang": "nghi" },
+        { "xoa": true, "noi": "Vậy là em có bốn phần của câu chuyện, có mấy cái biển chỉ đường. Cầm chắc hai thứ ấy, em kể chuyện gì người ta cũng theo kịp.", "bang": "**Mở đầu – Có chuyện – Làm gì – Kết thúc**", "dang": "mung" }
+      ],
+      "ghi_nho": [
+        "Việc nào xảy ra trước thì kể trước.",
+        "Chuyện nhỏ có bốn phần: **mở đầu, có chuyện, mình làm gì, kết thúc**.",
+        "Cắm biển chỉ đường ở đầu câu: **hôm ấy, bỗng nhiên, một lát sau, cuối cùng**.",
+        "Việc nào không giúp chuyện đi tiếp thì bỏ."
+      ],
+      "cau": [
+        { "id": "a1", "dang": "sap-xep", "muc": 1, "de": "Xếp các câu theo đúng thứ tự việc xảy ra.",
+          "buoc": ["Sáng Chủ nhật, em theo bố ra hồ câu cá.", "Bỗng nhiên, cái phao chìm nghỉm.", "Em vội giật mạnh cần lên.", "Cuối cùng, em câu được một chiếc dép."],
+          "goi_y": ["Câu nào nói lúc nào, ở đâu? Cho lên đầu.", "Nhìn biển \"bỗng nhiên\", \"cuối cùng\" mà xếp."],
+          "giai": ["Mở đầu: ra hồ câu cá. Có chuyện: phao chìm.", "Mình làm gì: giật cần. Kết thúc: câu được chiếc dép."],
+          "khac": [
+            { "buoc": ["Chiều qua, em với Nam thả diều trên đê.", "Bỗng nhiên, dây diều đứt phựt.", "Hai đứa chạy theo con diều qua mấy thửa ruộng.", "Cuối cùng, con diều nằm gọn trên nóc chuồng bò."],
+              "goi_y": ["Câu nào nói lúc nào, ở đâu? Cho lên đầu.", "Nhìn biển \"bỗng nhiên\", \"cuối cùng\" mà xếp."],
+              "giai": ["Mở đầu: thả diều trên đê. Có chuyện: đứt dây.", "Mình làm gì: chạy theo. Kết thúc: diều nằm trên nóc chuồng bò."] }
+          ] },
+        { "id": "a2", "dang": "chon", "muc": 1, "de": "Câu nào hợp để **mở đầu** một câu chuyện?",
+          "dung": "Tối thứ Bảy, nhà em mất điện.",
+          "nhieu": [{ "c": "Cuối cùng, đèn lại sáng.", "vi": "\"Cuối cùng\" là biển khép chuyện lại." }, { "c": "Một lát sau, bố tìm được cây nến.", "vi": "\"Một lát sau\" nghĩa là trước đó đã có chuyện rồi." }],
+          "goi_y": ["Mở đầu thì cho biết lúc nào, ở đâu, có ai."],
+          "giai": ["\"Tối thứ Bảy\" cho biết lúc nào, \"nhà em\" cho biết ở đâu."],
+          "khac": [
+            { "dung": "Hôm khai giảng, em đi học một mình.",
+              "nhieu": [{ "c": "Cuối cùng, em cũng tìm thấy lớp.", "vi": "\"Cuối cùng\" là biển khép chuyện lại." }, { "c": "Rồi em chạy lại hỏi bác bảo vệ.", "vi": "\"Rồi\" nghĩa là trước đó đã có chuyện rồi." }],
+              "goi_y": ["Mở đầu thì cho biết lúc nào, ở đâu, có ai."],
+              "giai": ["\"Hôm khai giảng\" cho biết lúc nào, \"em đi học một mình\" cho biết có ai."] },
+            { "dung": "Sáng nay, em tự rán trứng trong bếp.",
+              "nhieu": [{ "c": "Thế là cả nhà ăn trứng cháy.", "vi": "\"Thế là\" báo chuyện đã xong." }, { "c": "Bỗng nhiên, dầu bắn tung toé.", "vi": "\"Bỗng nhiên\" là lúc có chuyện, phải có mở đầu trước đã." }],
+              "goi_y": ["Mở đầu thì cho biết lúc nào, ở đâu, có ai."],
+              "giai": ["\"Sáng nay\" cho biết lúc nào, \"trong bếp\" cho biết ở đâu."] }
+          ] },
+        { "id": "a3", "dang": "ghep", "muc": 2, "de": "Nối mỗi câu với đúng **phần** của câu chuyện.",
+          "cap": [["**Mở đầu**", "Giờ ra chơi, em ra sân đá cầu."], ["**Có chuyện**", "Bỗng nhiên, quả cầu bay lên mái nhà."], ["**Làm gì**", "Em với Nam mượn sào dài để khều."], ["**Kết thúc**", "Cuối cùng, rơi xuống tận ba quả cầu cũ."]],
+          "goi_y": ["Nhìn chữ đứng đầu câu trước.", "Câu còn lại kể việc mình làm."],
+          "giai": ["\"Giờ ra chơi\" mở đầu, \"bỗng nhiên\" là có chuyện, \"cuối cùng\" là kết thúc.", "Mượn sào để khều là việc mình làm."],
+          "khac": [
+            { "cap": [["**Mở đầu**", "Trưa hè năm ngoái, em trông em bé cho mẹ."], ["**Có chuyện**", "Bỗng nhiên, em bé biến đâu mất."], ["**Làm gì**", "Em lật cả chăn, ngó cả vào gầm giường."], ["**Kết thúc**", "Cuối cùng, bé nằm ngủ trong chậu quần áo."]],
+              "goi_y": ["Nhìn chữ đứng đầu câu trước.", "Câu còn lại kể việc mình làm."],
+              "giai": ["\"Trưa hè năm ngoái\" mở đầu, \"bỗng nhiên\" là có chuyện, \"cuối cùng\" là kết thúc.", "Lật chăn, ngó gầm giường là việc mình làm."] }
+          ] },
+        { "id": "a4", "dang": "chon", "muc": 2, "de": "Cắm **biển chỉ đường** nào vào chỗ trống?\nEm tìm cái kính khắp nhà. ……, em thấy nó ở ngay trên đầu mình.",
+          "dung": "Cuối cùng",
+          "nhieu": [{ "c": "Hôm ấy", "vi": "\"Hôm ấy\" để mở đầu, mà chuyện đã kể từ câu trước rồi." }, { "c": "Trước đó", "vi": "Nếu thấy kính từ trước thì đâu phải tìm khắp nhà nữa em." }],
+          "goi_y": ["Chuyện đang bắt đầu, đang có việc bất ngờ, hay đã xong?"],
+          "giai": ["Tìm khắp nhà rồi mới thấy, chuyện khép lại ở đó.", "Khép chuyện thì cắm biển \"cuối cùng\"."],
+          "khac": [
+            { "de": "Cắm **biển chỉ đường** nào vào chỗ trống?\nCả lớp đang im phăng phắc. ……, có tiếng gà gáy ngay ngoài cửa.",
+              "dung": "Bỗng nhiên",
+              "nhieu": [{ "c": "Hôm ấy", "vi": "\"Hôm ấy\" để mở đầu, mà chuyện đã kể từ câu trước rồi." }, { "c": "Trước đó", "vi": "Nếu gà gáy từ trước thì cả lớp đâu có đang im." }],
+              "goi_y": ["Chuyện đang bắt đầu, đang có việc bất ngờ, hay đã xong?"],
+              "giai": ["Đang im mà có tiếng gà: việc bất ngờ.", "Việc bất ngờ thì cắm biển \"bỗng nhiên\"."] },
+            { "de": "Cắm **biển chỉ đường** nào vào chỗ trống?\nEm gieo hạt rồi tưới nước. ……, mầm xanh nhú lên.",
+              "dung": "Mấy hôm sau",
+              "nhieu": [{ "c": "Hôm ấy", "vi": "Gieo xong thì hạt đâu nảy mầm ngay trong ngày được em." }, { "c": "Trước đó", "vi": "Chưa gieo thì lấy đâu ra mầm hả em." }],
+              "goi_y": ["Chuyện đang bắt đầu, đang có việc bất ngờ, hay đã xong?"],
+              "giai": ["Gieo hạt trước, phải đợi mấy hôm hạt mới nảy mầm.", "Biển \"mấy hôm sau\" cho biết thời gian đã trôi qua."] }
+          ] },
+        { "id": "a5", "dang": "tim-loi", "muc": 2, "khong_kiem": true, "de": "Câu nào **rẽ sang chuyện khác**, nên bỏ đi?",
+          "dong": ["Chiều qua, em đi học về thì gặp mưa to.", "Em trú dưới mái hiên nhà bác Tư.", "Nhà bác Tư mới mua một cái tủ lạnh.", "Bác cho em mượn chiếc áo mưa.", "Cuối cùng, em về tới nhà mà sách vở vẫn khô."],
+          "sai": 2,
+          "sua": "Bỏ câu này đi. Cái tủ lạnh chẳng dính gì tới chuyện gặp mưa.",
+          "vi": ["Đây là mở đầu, có lúc nào, có chuyện mưa.", "Đây là việc em làm khi gặp mưa.", null, "Có áo mưa thì chuyện mới đi tiếp được.", "Đây là kết thúc, sách vở vẫn khô."],
+          "goi_y": ["Cả đoạn kể chuyện gì? Bỏ thử từng câu, bỏ câu nào mà chuyện vẫn nguyên?"],
+          "giai": ["Cả đoạn kể chuyện đi học về gặp mưa.", "Bỏ câu về cái tủ lạnh, chuyện vẫn nguyên, lại gọn hơn."],
+          "khac": [
+            { "dong": ["Sáng nay, em tập đi xe đạp ở sân đình.", "Sân đình trồng một cây đa rất to.", "Bỗng nhiên, xe lao thẳng xuống dốc.", "Em bóp phanh, chống cả hai chân.", "Cuối cùng, xe dừng ngay sát mép ao."],
+              "sai": 1,
+              "sua": "Bỏ câu này đi. Cây đa chẳng dính gì tới chuyện xe lao dốc.",
+              "vi": ["Đây là mở đầu, có lúc nào, ở đâu.", null, "Đây là lúc có chuyện.", "Đây là việc em làm khi xe lao dốc.", "Đây là kết thúc, xe dừng lại được."],
+              "goi_y": ["Cả đoạn kể chuyện gì? Bỏ thử từng câu, bỏ câu nào mà chuyện vẫn nguyên?"],
+              "giai": ["Cả đoạn kể chuyện tập xe đạp.", "Bỏ câu về cây đa, chuyện vẫn nguyên, lại gọn hơn."] }
+          ] },
+        { "id": "a6", "dang": "ghep-cau", "muc": 2, "de": "Ghép thành một câu có **biển chỉ đường**. Thừa **một** mảnh.",
+          "manh": ["bỗng nhiên,", "con chó", "sủa ầm lên"],
+          "cach": ["con chó | bỗng nhiên | sủa ầm lên"],
+          "thua": [{ "c": "cái cổng sắt", "vi": "Cái cổng không biết sủa đâu em. Tìm mảnh nói con gì sủa." }],
+          "goi_y": ["Mảnh có dấu phẩy là biển chỉ đường, đặt lên đầu.", "Rồi hỏi: ai, con gì? Làm gì?"],
+          "giai": ["Biển chỉ đường: bỗng nhiên. Con gì: con chó. Làm gì: sủa ầm lên."],
+          "khac": [
+            { "manh": ["một lát sau,", "mẹ em", "bưng ra đĩa ổi"],
+              "cach": ["mẹ em | bưng ra đĩa ổi | một lát sau", "mẹ em | một lát sau | bưng ra đĩa ổi"],
+              "thua": [{ "c": "cái bàn gỗ", "vi": "Cái bàn không tự bưng đĩa ổi được em ạ. Tìm mảnh nói ai bưng." }],
+              "goi_y": ["Mảnh có dấu phẩy là biển chỉ đường, đặt lên đầu.", "Rồi hỏi: ai, con gì? Làm gì?"],
+              "giai": ["Biển chỉ đường: một lát sau. Ai: mẹ em. Làm gì: bưng ra đĩa ổi."] },
+            { "manh": ["cuối cùng,", "đội em", "thắng một bàn"],
+              "cach": ["đội em | cuối cùng | thắng một bàn"],
+              "thua": [{ "c": "quả bóng da", "vi": "Quả bóng không tự thắng được em ạ. Tìm mảnh nói ai thắng." }],
+              "goi_y": ["Mảnh có dấu phẩy là biển chỉ đường, đặt lên đầu.", "Rồi hỏi: ai, con gì? Làm gì?"],
+              "giai": ["Biển chỉ đường: cuối cùng. Ai: đội em. Làm gì: thắng một bàn."] }
+          ] },
+        { "id": "a7", "dang": "sap-xep", "muc": 3, "de": "Lần này gần như **không có biển chỉ đường**. Em xếp cả năm câu cho đúng thứ tự.",
+          "buoc": ["Hà mang tới lớp một cái hộp kín mít.", "Cả bàn xúm lại đoán trong hộp có gì.", "Đoán mãi không trúng, ai cũng đòi mở ra xem.", "Hà từ từ nhấc cái nắp lên.", "Một con dế nhảy tót sang vở của Nam."],
+          "goi_y": ["Câu nào phải xảy ra trước thì câu kia mới xảy ra được?", "Mỗi lần xếp xong một câu, hỏi: rồi sao nữa?"],
+          "giai": ["Có hộp rồi mới đoán, đoán không trúng mới đòi mở.", "Mở nắp rồi con dế mới nhảy ra được."],
+          "khac": [
+            { "buoc": ["Bố giao cho em việc tưới chậu cây.", "Tuần đầu em tưới đều, cây xanh tốt.", "Sang tuần sau em mải chơi, quên hẳn.", "Lá cây héo rũ cả xuống.", "Em tưới bù mấy hôm liền, cây mới tươi lại."],
+              "goi_y": ["Câu nào phải xảy ra trước thì câu kia mới xảy ra được?", "Mỗi lần xếp xong một câu, hỏi: rồi sao nữa?"],
+              "giai": ["Được giao việc trước, rồi mới tới tuần đầu, tuần sau.", "Quên tưới thì lá mới héo, tưới bù thì cây mới tươi lại."] }
+          ] },
+        { "id": "a8", "dang": "chon", "muc": 3, "de": "Câu chuyện này đang **thiếu phần nào**?",
+          "hinh": { "loai": "vo", "dong": ["Sáng nay, em tới lớp từ rất sớm.", "Bỗng nhiên, em thấy một chú chim non rơi ở bậc cửa.", "Cuối cùng, chim non lại nằm trong tổ."] },
+          "dung": "Mình làm gì",
+          "nhieu": [{ "c": "Mở đầu", "vi": "Mở đầu có rồi: \"Sáng nay, em tới lớp từ rất sớm.\"" }, { "c": "Có chuyện", "vi": "Phần này có rồi, chính là câu có chữ \"bỗng nhiên\"." }],
+          "goi_y": ["Đặt tên cho từng câu: mở đầu, có chuyện, mình làm gì, kết thúc. Còn tên nào chưa dùng?"],
+          "giai": ["Chim đang ở bậc cửa mà lại nằm trong tổ, ai đưa lên thì chưa kể.", "Phải thêm một câu kể mình đã làm gì."],
+          "khac": [
+            { "hinh": { "loai": "vo", "dong": ["Tối qua, cả nhà em ngồi xem ti vi.", "Em với bố cầm đèn pin chạy ra sân.", "Cuối cùng, hoá ra là con mèo làm đổ chậu cây."] },
+              "dung": "Có chuyện",
+              "nhieu": [{ "c": "Mở đầu", "vi": "Mở đầu có rồi: \"Tối qua, cả nhà em ngồi xem ti vi.\"" }, { "c": "Kết thúc", "vi": "Kết thúc có rồi, chính là câu có chữ \"cuối cùng\"." }],
+              "goi_y": ["Đặt tên cho từng câu: mở đầu, có chuyện, mình làm gì, kết thúc. Còn tên nào chưa dùng?"],
+              "giai": ["Đang xem ti vi mà chạy ra sân, vì sao thì chưa kể.", "Phải thêm một câu, ví dụ: \"Bỗng nhiên, có tiếng loảng xoảng ngoài sân.\""] },
+            { "hinh": { "loai": "vo", "dong": ["Thứ Sáu, lớp em thi kéo co.", "Bỗng nhiên, dây thừng đứt làm đôi.", "Thầy với mấy bạn chạy đi tìm dây khác."] },
+              "dung": "Kết thúc",
+              "nhieu": [{ "c": "Có chuyện", "vi": "Phần này có rồi, chính là câu có chữ \"bỗng nhiên\"." }, { "c": "Mình làm gì", "vi": "Phần này có rồi: chạy đi tìm dây khác." }],
+              "goi_y": ["Đặt tên cho từng câu: mở đầu, có chuyện, mình làm gì, kết thúc. Còn tên nào chưa dùng?"],
+              "giai": ["Tìm được dây không, ai thắng thì chưa kể.", "Phải thêm một câu mở đầu bằng \"Cuối cùng\"."] }
+          ] }
+      ]
+    },
+    {
+      "id": "b", "ten": "Kể cho người ta thấy",
+      "giang": [
+        { "noi": "Hai câu này cùng nói một chuyện. Em đọc xem câu nào làm em sợ lây nhé.", "cot": ["**Câu 1**\nEm rất sợ.", "**Câu 2**\nEm đứng chôn chân, tim đập thình thịch."], "dang": "chao", "doan": true, "chon": ["Câu 1", "Câu 2"], "dap": ["Em dễ đồng cảm thật. Nhưng em thử đọc to câu bên cạnh xem, tim mình cũng đập theo đấy.", "Cô cũng thế! Câu ấy không hề có chữ sợ, vậy mà mình thấy sợ ngay."] },
+        { "xoa": true, "noi": "Câu một chỉ báo tin. Câu hai cho mình thấy. Người kể chuyện giỏi thì cho thấy nhiều, báo tin ít.", "bang": "**Báo tin:** Em rất sợ.\n**Cho thấy:** Em đứng chôn chân, tim đập thình thịch." },
+        { "xoa": true, "noi": "Muốn cho thấy, em hỏi: lúc ấy tay chân mình ra sao, mặt mũi thế nào? Cảm xúc hiện hết ra ở mấy chỗ đó.", "bang": "Lúc ấy **tay, chân, mặt, tim, giọng nói** ra sao?" },
+        { "xoa": true, "noi": "Vui thì chân nhảy cẫng lên. Xấu hổ thì mặt nóng bừng. Còn lúc giận thì em làm gì? Em nhớ thử xem.", "bang": "vui: **nhảy cẫng lên**\nxấu hổ: **mặt nóng bừng**\ngiận: ……", "cho": 5 },
+        { "xoa": true, "noi": "Cách thứ hai là cho nhân vật nói. Có một câu nói thật, chuyện sống hẳn lên. Lời nói đặt sau dấu hai chấm, trong ngoặc kép.", "bang": "Bố nhìn nồi cá rồi hỏi: **\"Món này là cá kho than à con?\"**" },
+        { "xoa": true, "noi": "Giờ cô viết chuyện làm vỡ lọ hoa. Câu thứ hai của cô là báo tin hay là cho thấy, em xem giúp nhé?", "hinh": { "loai": "vo", "dong": ["Hôm ấy, em đá bóng trong nhà, lọ hoa của mẹ rơi vỡ tan.", "Em rất lo."], "sang": [1] }, "dang": "nghi", "cho": 4 },
+        { "xoa": true, "noi": "Báo tin mất rồi. Cô gạch đi, nhớ lại xem lúc ấy tay mình làm gì, tai mình nghe gì.", "hinh": { "loai": "vo", "dong": ["Hôm ấy, em đá bóng trong nhà, lọ hoa của mẹ rơi vỡ tan.", "~~Em rất lo.~~ Tay em run run nhặt từng mảnh, tai nghe ngóng ngoài cổng."], "sang": [1] } },
+        { "xoa": true, "noi": "Rồi mẹ về. Cô cho mẹ nói một câu, đúng câu mẹ đã nói hôm ấy.", "hinh": { "loai": "vo", "dong": ["Hôm ấy, em đá bóng trong nhà, lọ hoa của mẹ rơi vỡ tan.", "Tay em run run nhặt từng mảnh, tai nghe ngóng ngoài cổng.", "Mẹ về, nhìn một lượt rồi hỏi: \"Con có bị đứt tay không?\""], "sang": [2] } },
+        { "xoa": true, "noi": "Em đọc cả chuyện nào. Không có chữ lo, không có chữ thương, mà mình thấy đủ cả lo lẫn thương, phải không em?", "hinh": { "loai": "vo", "dong": ["Hôm ấy, em đá bóng trong nhà, lọ hoa của mẹ rơi vỡ tan.", "Tay em run run nhặt từng mảnh, tai nghe ngóng ngoài cổng.", "Mẹ về, nhìn một lượt rồi hỏi: \"Con có bị đứt tay không?\"", "Em oà khóc, ôm chầm lấy mẹ."] }, "cho": 8 },
+        { "xoa": true, "noi": "Đến lượt em. Nam muốn cho người đọc thấy mình vui. Câu nào làm được?", "bang": "Câu nào **cho thấy** Nam vui?", "chon": ["Em rất vui, vui vô cùng.", "Đó là ngày vui nhất đời em.", "Em nhảy cẫng lên, hét vang cả xóm."], "dung": 2, "khen": "Cả xóm nghe thấy Nam vui rồi! Có nhảy cẫng, có hét vang, chẳng cần tới chữ vui.", "khen_lai": "Bây giờ thì thấy được rồi. Nhảy cẫng với hét vang chính là vui.", "sua": ["Câu này nói vui tới hai lần mà mình chưa thấy Nam vui ra sao. Em tìm câu có tay, có chân xem.", "Câu này báo tin là vui nhất, chứ chưa cho thấy gì. Em tìm câu có việc đang xảy ra nhé.", null] },
+        { "xoa": true, "noi": "Đừng chỗ nào cũng tả kĩ, đọc sẽ mệt. Em chọn đúng lúc hồi hộp nhất mà cho thấy, chỗ khác thì kể lướt qua.", "bang": "Chỗ hồi hộp: **kể kĩ**\nChỗ thường: **kể lướt**", "dang": "nghi" },
+        { "xoa": true, "noi": "Thế là chuyện của em có cả hình, cả tiếng rồi. Giờ em kể một chuyện của mình nhé. Chuyện thật bao giờ cũng hay.", "bang": "**Cho thấy** nhiều, **báo tin** ít", "dang": "mung" }
+      ],
+      "ghi_nho": [
+        "Đừng chỉ báo tin \"em rất sợ\". Hãy **cho thấy**: tay, chân, mặt, tim lúc ấy ra sao.",
+        "Cho nhân vật **nói một câu**, đặt sau dấu hai chấm, trong dấu ngoặc kép.",
+        "Chỗ hồi hộp nhất thì kể kĩ, chỗ khác kể lướt."
+      ],
+      "cau": [
+        { "id": "b1", "dang": "chon", "muc": 1, "de": "Câu nào **cho thấy** bố mệt, chứ không chỉ báo tin?",
+          "dung": "Bố ngồi phịch xuống ghế, chưa cởi giày đã ngủ.",
+          "nhieu": [{ "c": "Hôm ấy bố rất mệt.", "vi": "Câu này báo tin bố mệt, mình chưa thấy bố mệt ra sao." }, { "c": "Bố đi làm từ sáng tới tối.", "vi": "Câu này cho biết vì sao bố mệt, chưa cho thấy bố mệt ra sao." }],
+          "goi_y": ["Câu nào có tay, có chân, có việc đang làm?"],
+          "giai": ["Ngồi phịch, chưa cởi giày đã ngủ: nhìn là biết bố mệt."],
+          "khac": [
+            { "de": "Câu nào **cho thấy** Hà rét, chứ không chỉ báo tin?",
+              "dung": "Hà xuýt xoa, hai tay thọc sâu vào túi áo.",
+              "nhieu": [{ "c": "Hôm ấy Hà rất rét.", "vi": "Câu này báo tin Hà rét, mình chưa thấy Hà rét ra sao." }, { "c": "Sáng nay trời trở gió mùa.", "vi": "Câu này cho biết vì sao Hà rét, chưa cho thấy Hà rét ra sao." }],
+              "goi_y": ["Câu nào có tay, có chân, có việc đang làm?"],
+              "giai": ["Xuýt xoa, tay thọc vào túi: nhìn là biết Hà rét."] },
+            { "de": "Câu nào **cho thấy** Nam sốt ruột, chứ không chỉ báo tin?",
+              "dung": "Nam đi ra cổng, rồi lại đi vào, rồi lại đi ra.",
+              "nhieu": [{ "c": "Lúc ấy Nam rất sốt ruột.", "vi": "Câu này báo tin Nam sốt ruột, mình chưa thấy Nam sốt ruột ra sao." }, { "c": "Nam đợi bố từ lúc bốn giờ.", "vi": "Câu này cho biết vì sao Nam sốt ruột, chưa cho thấy Nam sốt ruột ra sao." }],
+              "goi_y": ["Câu nào có tay, có chân, có việc đang làm?"],
+              "giai": ["Đi ra đi vào mãi: nhìn là biết Nam sốt ruột."] }
+          ] },
+        { "id": "b2", "dang": "ghep", "muc": 1, "de": "Mỗi câu **cho thấy** cảm xúc nào?",
+          "cap": [["Em nhảy chân sáo suốt đường về.", "vui"], ["Mặt em nóng bừng, mắt nhìn xuống đất.", "xấu hổ"], ["Em nép sau lưng bố, bấu chặt vạt áo.", "sợ"], ["Em giậm chân, đóng cửa đánh rầm.", "giận"]],
+          "goi_y": ["Em thử làm theo từng câu xem. Lúc nào thì mình hay làm thế?"],
+          "giai": ["Nhảy chân sáo là vui, mặt nóng bừng là xấu hổ.", "Nép sau lưng bố là sợ, giậm chân là giận."],
+          "khac": [
+            { "cap": [["Em úp mặt xuống gối, chẳng muốn ăn cơm.", "buồn"], ["Tim em đập thình thịch lúc cô đọc điểm.", "hồi hộp"], ["Mắt em díu lại, đầu gật gù.", "buồn ngủ"], ["Em kiễng chân, ghé mắt qua khe cửa.", "tò mò"]],
+              "goi_y": ["Em thử làm theo từng câu xem. Lúc nào thì mình hay làm thế?"],
+              "giai": ["Úp mặt xuống gối là buồn, tim đập thình thịch là hồi hộp.", "Mắt díu lại là buồn ngủ, ghé mắt nhìn trộm là tò mò."] }
+          ] },
+        { "id": "b3", "dang": "chon", "muc": 2, "de": "Lời bà gọi viết thế nào cho **đúng dấu**?",
+          "dung": "Bà gọi: \"Vào ăn cơm thôi cháu!\"",
+          "nhieu": [{ "c": "Bà gọi vào ăn cơm thôi cháu!", "vi": "Lời kể với lời bà dính vào nhau, không biết đâu là lời bà." }, { "c": "\"Bà gọi: vào ăn cơm thôi cháu!\"", "vi": "Ngoặc kép ôm cả hai chữ \"Bà gọi\", mà hai chữ ấy đâu phải lời bà nói." }],
+          "goi_y": ["Lời nói đứng sau dấu gì, nằm trong dấu gì?", "Trong ngoặc chỉ có lời bà nói thôi."],
+          "giai": ["Lời bà là: Vào ăn cơm thôi cháu!", "Lời ấy đặt sau dấu hai chấm, trong ngoặc kép."],
+          "khac": [
+            { "de": "Lời Nam hét viết thế nào cho **đúng dấu**?",
+              "dung": "Nam hét: \"Bóng kìa, bắt lấy!\"",
+              "nhieu": [{ "c": "Nam hét bóng kìa, bắt lấy!", "vi": "Lời kể với lời Nam dính vào nhau, không biết đâu là lời Nam." }, { "c": "\"Nam hét: bóng kìa, bắt lấy!\"", "vi": "Ngoặc kép ôm cả hai chữ \"Nam hét\", mà hai chữ ấy đâu phải lời Nam nói." }],
+              "goi_y": ["Lời nói đứng sau dấu gì, nằm trong dấu gì?", "Trong ngoặc chỉ có lời Nam nói thôi."],
+              "giai": ["Lời Nam là: Bóng kìa, bắt lấy!", "Lời ấy đặt sau dấu hai chấm, trong ngoặc kép."] },
+            { "de": "Lời mẹ dặn viết thế nào cho **đúng dấu**?",
+              "dung": "Mẹ dặn: \"Nhớ khoá cửa nhé con!\"",
+              "nhieu": [{ "c": "Mẹ dặn nhớ khoá cửa nhé con!", "vi": "Lời kể với lời mẹ dính vào nhau, không biết đâu là lời mẹ." }, { "c": "\"Mẹ dặn: nhớ khoá cửa nhé con!\"", "vi": "Ngoặc kép ôm cả hai chữ \"Mẹ dặn\", mà hai chữ ấy đâu phải lời mẹ nói." }],
+              "goi_y": ["Lời nói đứng sau dấu gì, nằm trong dấu gì?", "Trong ngoặc chỉ có lời mẹ nói thôi."],
+              "giai": ["Lời mẹ là: Nhớ khoá cửa nhé con!", "Lời ấy đặt sau dấu hai chấm, trong ngoặc kép."] }
+          ] },
+        { "id": "b4", "dang": "tim-loi", "muc": 2, "khong_kiem": true, "de": "Đoạn này đang hồi hộp, mà có một câu chỉ **báo tin**. Câu nào?",
+          "dong": ["Em cầm tờ giấy thi, tay ướt mồ hôi.", "Cô giáo bước tới gần bàn em.", "Em rất là hồi hộp.", "Tim em như muốn nhảy ra ngoài."],
+          "sai": 2,
+          "sua": "Em cắn đầu bút, mắt dán vào tay cô.",
+          "vi": ["Tay ướt mồ hôi: câu này cho thấy rồi.", "Câu này kể một việc đang xảy ra, chuyện đi tiếp.", null, "Tim như muốn nhảy ra: câu này cho thấy rồi."],
+          "goi_y": ["Câu nào nói thẳng tên cảm xúc ra, chẳng có tay chân mặt mũi gì?"],
+          "giai": ["\"Rất là hồi hộp\" là nói tên cảm xúc.", "Đổi thành việc nhìn thấy được: cắn đầu bút, mắt dán vào tay cô."],
+          "khac": [
+            { "de": "Đoạn này kể chuyện em bé khóc, mà có một câu chỉ **báo tin**. Câu nào?",
+              "dong": ["Em bé rất là buồn.", "Bé ôm con gấu bông rách vào lòng.", "Nước mắt rơi lã chã xuống sàn.", "Bé mếu máo: \"Tay gấu đâu mất rồi?\""],
+              "sai": 0,
+              "sua": "Em bé ngồi thụp ở góc nhà, môi mím chặt.",
+              "vi": [null, "Ôm con gấu vào lòng: câu này cho thấy rồi.", "Nước mắt rơi lã chã: câu này cho thấy rồi.", "Có lời bé nói: câu này sống động rồi."],
+              "goi_y": ["Câu nào nói thẳng tên cảm xúc ra, chẳng có tay chân mặt mũi gì?"],
+              "giai": ["\"Rất là buồn\" là nói tên cảm xúc.", "Đổi thành việc nhìn thấy được: ngồi thụp ở góc nhà, môi mím chặt."] }
+          ] },
+        { "id": "b5", "dang": "ghep-cau", "muc": 2, "de": "Ghép thành một câu **cho thấy**. Bỏ mảnh chỉ báo tin.",
+          "manh": ["em", "nín thở,", "áp tai", "vào cánh cửa"],
+          "cach": ["em | áp tai | vào cánh cửa, | nín thở", "nín thở, | em | áp tai | vào cánh cửa"],
+          "thua": [{ "c": "rất là hồi hộp", "vi": "Mảnh này chỉ báo tin. Nín thở, áp tai vào cửa là đủ thấy hồi hộp rồi." }],
+          "goi_y": ["Mảnh nào nói thẳng tên cảm xúc ra? Bỏ mảnh ấy.", "Còn lại, mảnh nào đi với mảnh nào cho xuôi?"],
+          "giai": ["Nín thở, áp tai vào cánh cửa: không cần chữ \"hồi hộp\" nữa."],
+          "khac": [
+            { "manh": ["mặt Nam", "đỏ bừng,", "hai tai", "nóng ran"],
+              "cach": ["hai tai | đỏ bừng, | mặt Nam | nóng ran", "hai tai | nóng ran, | mặt Nam | đỏ bừng", "mặt Nam | nóng ran, | hai tai | đỏ bừng"],
+              "thua": [{ "c": "rất là xấu hổ", "vi": "Mảnh này chỉ báo tin. Mặt đỏ, tai nóng là đủ thấy xấu hổ rồi." }],
+              "goi_y": ["Mảnh nào nói thẳng tên cảm xúc ra? Bỏ mảnh ấy.", "Còn lại, mảnh nào đi với mảnh nào cho xuôi?"],
+              "giai": ["Mặt đỏ bừng, tai nóng ran: không cần chữ \"xấu hổ\" nữa."] }
+          ] },
+        { "id": "b6", "dang": "chon", "muc": 3, "de": "Câu nào **cho thấy** ông thương cháu mà không cần nói chữ \"thương\"?",
+          "dung": "Ông đi bộ ba cây số, mang cho em gói xôi còn nóng.",
+          "nhieu": [{ "c": "Ông em thương em nhất nhà.", "vi": "Câu này nói thẳng chữ \"thương\", mới là báo tin." }, { "c": "Ông em năm nay bảy mươi tuổi.", "vi": "Câu này cho biết tuổi của ông, chưa cho thấy ông thương cháu." }],
+          "goi_y": ["Tìm câu kể một việc ông đã làm."],
+          "giai": ["Đi bộ ba cây số chỉ để cháu có gói xôi nóng: nhìn là biết ông thương.", "Việc làm nói hộ cảm xúc."],
+          "khac": [
+            { "de": "Câu nào **cho thấy** Nam mê đọc truyện mà không cần nói chữ \"mê\"?",
+              "dung": "Nam vừa đi vừa đọc, suýt đâm vào cột điện.",
+              "nhieu": [{ "c": "Nam mê truyện nhất trên đời.", "vi": "Câu này nói thẳng chữ \"mê\", mới là báo tin." }, { "c": "Nhà Nam có một giá sách gỗ.", "vi": "Câu này tả cái giá sách, chưa cho thấy Nam mê đọc." }],
+              "goi_y": ["Tìm câu kể một việc Nam đã làm."],
+              "giai": ["Vừa đi vừa đọc tới mức suýt đâm vào cột: nhìn là biết Nam mê.", "Việc làm nói hộ cảm xúc."] },
+            { "de": "Câu nào **cho thấy** Hà cẩn thận mà không cần nói chữ \"cẩn thận\"?",
+              "dung": "Hà ra tới cổng còn quay lại xem khoá cửa lần nữa.",
+              "nhieu": [{ "c": "Hà là người rất cẩn thận.", "vi": "Câu này nói thẳng chữ \"cẩn thận\", mới là báo tin." }, { "c": "Hà có chùm chìa khoá màu đỏ.", "vi": "Câu này tả chùm chìa khoá, chưa cho thấy Hà cẩn thận." }],
+              "goi_y": ["Tìm câu kể một việc Hà đã làm."],
+              "giai": ["Ra tới cổng còn quay lại xem khoá: nhìn là biết Hà cẩn thận.", "Việc làm nói hộ tính nết."] }
+          ] },
+        { "id": "b7", "dang": "tim-loi", "muc": 3, "khong_kiem": true, "de": "Cả nhà đang **lo**. Câu nào **không khớp** với cảm xúc của đoạn?",
+          "dong": ["Trời tối mịt mà em trai em chưa về.", "Bố đi ra đầu ngõ ngó tới ba lần.", "Mẹ khe khẽ hát, tay vỗ nhịp lên cửa.", "Điện thoại vừa reo, mẹ đã chộp lấy máy."],
+          "sai": 2,
+          "sua": "Mẹ cứ đứng lên rồi lại ngồi xuống.",
+          "vi": ["Trời tối mà chưa về, đó là lí do cả nhà lo.", "Ra ngó tới ba lần: bố đang lo.", null, "Chộp lấy máy ngay: mẹ đang lo."],
+          "goi_y": ["Người đang lo thì có làm việc ấy không?"],
+          "giai": ["Hát, vỗ nhịp là lúc vui, lúc thảnh thơi.", "Chi tiết cho thấy phải đúng với cảm xúc lúc ấy."],
+          "khac": [
+            { "de": "Cả lớp đang **vui**. Câu nào **không khớp** với cảm xúc của đoạn?",
+              "dong": ["Loa đọc tên lớp em được giải Nhất.", "Mấy đứa ôm chầm lấy nhau.", "Nam tung cả mũ lên trời.", "Minh cúi mặt, lủi thủi đi về."],
+              "sai": 3,
+              "sua": "Minh vỗ tay tới đỏ cả hai bàn tay.",
+              "vi": ["Được giải Nhất, đó là lí do cả lớp vui.", "Ôm chầm lấy nhau: đang vui.", "Tung mũ lên trời: Nam đang vui.", null],
+              "goi_y": ["Người đang lo thì có làm việc ấy không?"],
+              "giai": ["Cúi mặt, lủi thủi là lúc buồn.", "Chi tiết cho thấy phải đúng với cảm xúc lúc ấy."] }
+          ] },
+        { "id": "b8", "dang": "sap-xep", "muc": 3, "de": "Xếp năm câu thành chuyện. Chỗ hồi hộp được **kể kĩ**, có hai câu liền nhau.",
+          "buoc": ["Tối qua, em ở nhà một mình.", "Bỗng nhiên, có tiếng cào sột soạt ngoài cửa.", "Em nín thở, với tay lấy cái chổi.", "Tay cầm chặt chổi, em hé cửa ra thật khẽ.", "Con mèo hàng xóm chui tọt vào, kêu \"meo\" một tiếng."],
+          "goi_y": ["Tìm câu mở đầu, rồi câu có chuyện bất ngờ.", "Hai câu tả tay chân lúc hồi hộp đứng giữa. Việc nào làm trước?"],
+          "giai": ["Mở đầu, rồi có tiếng cào.", "Lấy chổi trước, cầm chổi rồi mới hé cửa. Cửa mở mèo mới vào được."],
+          "khac": [
+            { "buoc": ["Sáng thứ Hai, em ngồi học giờ Văn.", "Bỗng nhiên, cô gọi đúng tên em lên bảng.", "Em đứng dậy, chân cứ như dính xuống sàn.", "Lên tới bảng, em hít một hơi rồi đọc câu đầu tiên.", "Đọc xong, em nghe cô bảo: \"Em học kĩ lắm!\""],
+              "goi_y": ["Tìm câu mở đầu, rồi câu có chuyện bất ngờ.", "Hai câu tả tay chân lúc hồi hộp đứng giữa. Việc nào làm trước?"],
+              "giai": ["Mở đầu, rồi cô gọi tên.", "Đứng dậy trước, lên tới bảng rồi mới đọc. Đọc xong cô mới khen."] }
+          ] }
+      ],
+      "viet": {
+        "ghep": "Em ghép các mảnh thành câu **Cho thấy**. Có **một** mảnh thừa đấy.",
+        "hoi": ["Em kể chuyện nào? Chọn chuyện em nhớ rõ nhất.", "Lúc hồi hộp nhất, em nhớ rõ điều gì?", "Em nhớ rõ điều khác"],
+        "khung": [
+          { "ten": "Mở đầu", "viec": "Lúc nào, ở đâu, có ai.", "dau": "Hôm ấy, … hoặc: Chiều qua, …" },
+          { "ten": "Có chuyện", "viec": "Việc gì xảy ra?", "dau": "Bỗng nhiên, …" },
+          { "ten": "Cho thấy", "viec": "Lúc ấy tay, chân, mặt, tim ra sao? Đừng viết \"em rất sợ\", \"em rất vui\"." },
+          { "ten": "Lời nói", "viec": "Cho một người nói một câu, đặt sau dấu hai chấm, trong ngoặc kép." },
+          { "ten": "Kết thúc", "viec": "Cuối cùng thì sao?", "dau": "Cuối cùng, …" }
+        ],
+        "goi_y": [
+          "Chưa nhớ ra chuyện gì? Nghĩ tới lần bị ngã, lần làm đổ, làm vỡ, hay lần được ai đó cười với mình.",
+          "Bí câu Cho thấy thì chép câu vừa ghép, đổi vài chữ cho đúng chuyện của em.",
+          "Bí câu Lời nói thì nhớ lại: lúc ấy ai nói câu đầu tiên? Nói thế nào thì chép đúng thế."
+        ],
+        "soat": [
+          "Việc xảy ra trước được kể trước.",
+          "Có câu cho thấy tay, chân, mặt hoặc tim lúc ấy.",
+          "Có một câu nói, đặt sau dấu hai chấm, trong ngoặc kép.",
+          "Không có câu nào rẽ sang chuyện khác.",
+          "Đầu câu viết hoa, cuối câu có dấu chấm."
+        ],
+        "hai_bai": {
+          "hoi": "Hai bạn cùng kể một chuyện. Bài của em giống bài nào hơn?",
+          "chung": ["Hôm ấy, em bị ngã xe.", "Em rất đau và rất sợ.", "Mẹ em rất lo.", "Cuối cùng, em không sao."],
+          "that": ["Hôm ấy, em bị ngã xe ngay trước cổng.", "Đầu gối em rướm máu, chân run không đứng lên được.", "Mẹ chạy ra, dép còn chiếc nọ chiếc kia.", "Cuối cùng, mẹ cõng em vào nhà, dù em đã lớp 6."],
+          "khen": "Thế thì tuyệt! Người đọc sẽ thấy đúng cảnh em đã thấy.",
+          "nhac": "Không sao, em gạch chữ \"rất\", rồi viết lúc ấy tay chân mình ra sao. Viết thêm vào vở xong thì mình chụp."
+        },
+        "uu_tien": [1, 0, 2],
+        "muc": [
+          {
+            "ten": "Đúng thứ tự",
+            "dat": "đọc một lượt là hiểu chuyện, việc trước kể trước, có câu kết.",
+            "chua": "kể lộn xộn, hoặc dừng ngang chưa biết cuối cùng ra sao.",
+            "khen": "Con kể rất gọn, bố mẹ đọc một lượt là hiểu cả chuyện.",
+            "sua": "Con đánh số việc nào trước, việc nào sau, rồi kể lại theo số nhé.",
+            "sua_ngan": "đánh số các việc rồi kể lại theo thứ tự"
+          },
+          {
+            "ten": "Cho thấy",
+            "dat": "có chi tiết tay, chân, mặt, tim, hoặc việc làm cho biết cảm xúc.",
+            "chua": "chỉ viết \"rất vui, rất sợ, rất buồn\".",
+            "khen": "Đọc tới đoạn hồi hộp, bố mẹ như thấy con ngay trước mặt.",
+            "sua": "Con đổi chữ \"rất vui, rất sợ\" thành điều nhìn thấy được nhé.",
+            "sua_ngan": "đổi \"rất vui, rất sợ\" thành điều nhìn thấy được"
+          },
+          {
+            "ten": "Lời nói",
+            "dat": "có một câu nói của ai đó, đặt trong ngoặc kép.",
+            "chua": "không có câu nói nào, hoặc quên ngoặc kép.",
+            "khen": "Câu nói con chép lại nghe rất thật.",
+            "sua": "Con thêm một câu ai đó đã nói, để trong ngoặc kép nhé.",
+            "sua_ngan": "thêm một câu nói, để trong ngoặc kép"
+          }
+        ],
+        "de": [
+          {
+            "hoi": "Kể một lần em nhớ mãi ở nhà.",
+            "phe": [
+              {
+                "ten": "Một lần em làm hỏng việc",
+                "mau": [
+                  "Tối thứ Bảy, em rửa bát một mình trong bếp.",
+                  "Bỗng nhiên, cái bát hoa của bà trượt khỏi tay em, vỡ tan.",
+                  "Tay em run run nhặt từng mảnh vỡ.",
+                  "Bà chạy xuống hỏi: \"Cháu có đứt tay không?\"",
+                  "Cuối cùng, hai bà cháu cùng quét sạch gian bếp."
+                ],
+                "li": [
+                  { "c": "Tay run", "manh": ["tay em", "run run", "nhặt từng mảnh vỡ"], "thua": [{ "c": "rất là lo lắng", "vi": "Mảnh này chỉ báo tin. Tay run run là đủ thấy lo rồi em." }] },
+                  { "c": "Tim đập mạnh", "manh": ["tim em", "đập thình thịch", "như đánh trống"], "thua": [{ "c": "rất là sợ hãi", "vi": "Mảnh này chỉ báo tin. Tim đập như đánh trống là đủ thấy sợ rồi em." }] }
+                ]
+              },
+              {
+                "ten": "Một lần em được khen",
+                "mau": [
+                  "Chiều qua, em tự nấu một nồi canh rau.",
+                  "Bỗng nhiên, bố đứng dậy múc thêm một bát nữa.",
+                  "Mặt em nóng bừng tới tận mang tai.",
+                  "Bố bảo: \"Canh này ngon hơn bố nấu rồi!\"",
+                  "Cuối cùng, nồi canh sạch trơn, không còn một cọng rau."
+                ],
+                "li": [
+                  { "c": "Mặt nóng lên", "manh": ["mặt em", "nóng bừng", "tới tận mang tai"], "thua": [{ "c": "rất là ngại", "vi": "Mảnh này chỉ báo tin. Mặt nóng bừng là đủ thấy ngại rồi em." }] },
+                  { "c": "Cười mãi không thôi", "manh": ["em", "cười tủm tỉm", "suốt bữa cơm"], "cach": ["suốt bữa cơm | em | cười tủm tỉm"], "thua": [{ "c": "rất là vui vẻ", "vi": "Mảnh này chỉ báo tin. Cười suốt bữa cơm là đủ thấy vui rồi em." }] }
+                ]
+              }
+            ]
+          },
+          {
+            "hoi": "Kể một chuyện đáng nhớ ở trường.",
+            "phe": [
+              {
+                "ten": "Một chuyện buồn cười",
+                "mau": [
+                  "Sáng nay, cả lớp đang ngồi nghe cô giảng bài.",
+                  "Bỗng nhiên, một con gà đi thẳng vào lớp.",
+                  "Em bịt chặt miệng mà vai cứ rung lên.",
+                  "Cô quay lại hỏi: \"Bạn này học lớp nào đây?\"",
+                  "Cuối cùng, bác bảo vệ phải vào bế con gà ra."
+                ],
+                "li": [
+                  { "c": "Cả lớp cười ầm lên", "manh": ["cả lớp", "cười nghiêng ngả,", "tay đập xuống bàn"], "thua": [{ "c": "rất là buồn cười", "vi": "Mảnh này chỉ báo tin. Cả lớp cười nghiêng ngả là đủ thấy buồn cười rồi em." }] },
+                  { "c": "Em phải nhịn cười", "manh": ["em", "bịt chặt miệng", "mà vai cứ rung lên"], "thua": [{ "c": "rất là vui", "vi": "Mảnh này chỉ báo tin. Bịt miệng mà vai cứ rung là đủ thấy em đang nhịn cười rồi." }] }
+                ]
+              },
+              {
+                "ten": "Một lần giúp nhau",
+                "mau": [
+                  "Giờ ra về, em thấy Hà ngồi một mình cuối lớp.",
+                  "Hoá ra quai cặp của bạn ấy đứt tung.",
+                  "Em lấy kim băng cài lại, loay hoay tới toát mồ hôi.",
+                  "Hà reo lên: \"Đeo được rồi này!\"",
+                  "Cuối cùng, hai đứa khoác cặp đi về cùng nhau."
+                ],
+                "li": [
+                  { "c": "Bạn ấy mừng lắm", "manh": ["bạn ấy", "cười tít mắt,", "vẫy tay mãi"], "cach": ["bạn ấy | vẫy tay mãi, | cười tít mắt"], "thua": [{ "c": "rất là cảm động", "vi": "Mảnh này chỉ báo tin. Cười tít mắt, vẫy tay mãi là đủ thấy bạn mừng rồi em." }] },
+                  { "c": "Em phải cố hết sức", "manh": ["em", "loay hoay mãi,", "toát cả mồ hôi"], "cach": ["em | toát cả mồ hôi, | loay hoay mãi"], "thua": [{ "c": "rất là vất vả", "vi": "Mảnh này chỉ báo tin. Toát cả mồ hôi là đủ thấy vất vả rồi em." }] }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    }
+  ]
+}

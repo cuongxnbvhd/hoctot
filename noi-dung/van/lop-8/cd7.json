@@ -1,0 +1,407 @@
+{
+  "id": "cd7", "ten": "Câu chủ đề của đoạn", "lop": 8, "sgk": "Ngữ văn 8, tập một, Bài 3", "mo_ta": "Tìm cái ô che cả đoạn, đặt nó ở đầu hay ở cuối, rồi viết sáu câu về một người.",
+  "y": [
+    {
+      "id": "a", "ten": "Tìm câu chủ đề",
+      "giang": [
+        { "noi": "Có khi nào em kể xong một hồi mà mẹ hỏi: tóm lại là sao hả con? Mẹ hỏi thế là vì bài nói của em thiếu mất một câu.", "bang": "**\"Tóm lại là sao hả con?\"**", "dang": "chao" },
+        { "xoa": true, "noi": "Đoạn này cũng thiếu câu ấy. Theo em, người viết muốn nói bà là người thế nào?", "hinh": { "loai": "vo", "dong": ["Bà dậy từ bốn giờ nấu nước.", "Sáng, bà ra vườn tưới rau.", "Trưa, bà ngồi vá áo.", "Tối, bà còn gói bánh cho kịp chợ."] }, "dang": "nghi", "doan": true, "chon": ["Bà rất chăm chỉ", "Bà hay thương người"], "dap": ["Cô cũng nghĩ thế. Bốn câu, câu nào cũng thấy bà luôn tay luôn chân.", "Chắc là bà cũng thương người lắm. Nhưng bốn câu này toàn kể việc bà làm, từ sáng tới tối không nghỉ."] },
+        { "xoa": true, "noi": "Đừng bắt người đọc phải đoán. Cô viết hẳn điều ấy thành một câu, đặt lên đầu đoạn. Đọc phát hiểu ngay.", "hinh": { "loai": "vo", "dong": ["Bà em chăm chỉ suốt ngày.", "Bà dậy từ bốn giờ nấu nước.", "Sáng, bà ra vườn tưới rau.", "Tối, bà còn gói bánh cho kịp chợ."], "sang": [0] } },
+        { "xoa": true, "noi": "Câu ấy tên là câu chủ đề. Nó nói ý chính của cả đoạn. Mấy câu còn lại là câu kể, làm cho ý chính rõ ra.", "bang": "**Câu chủ đề:** nói ý chính của cả đoạn\n**Câu kể:** làm cho ý chính rõ ra" },
+        { "xoa": true, "noi": "Em cứ nghĩ câu chủ đề là cái ô, còn mấy câu kể là người đứng trú mưa. Câu nào cũng phải nằm gọn ở dưới ô.", "bang": "**Câu chủ đề** là cái ô.\nMọi câu kể đều đứng **dưới ô**." },
+        { "xoa": true, "noi": "Ô bé quá thì có người bị ướt. Ô to quá, trùm cả chợ, thì chẳng biết che cho ai. Ô tốt là ô vừa.", "bang": "**Bé quá:** Bà em hay tưới rau.\n**To quá:** Nhà em ai cũng tốt.\n**Vừa:** Bà em chăm chỉ suốt ngày.", "cho": 5 },
+        { "xoa": true, "noi": "Cô thử viết cái ô cho ba câu kể về con Vàng. Em soi xem ô này có che được cả ba câu không?", "hinh": { "loai": "vo", "dong": ["Con Vàng rất đẹp.", "Em ốm, nó nằm cạnh giường, bỏ cả ăn.", "Nhà đi vắng, nó giữ cửa cả ngày.", "Em đi học, nó đợi ở đầu ngõ tới trưa."], "sang": [0] }, "dang": "nghi", "cho": 6 },
+        { "xoa": true, "noi": "Có câu nào nói nó đẹp đâu, ướt hết cả ba. Cô nhìn lại xem ba câu có gì chung: lúc nào nó cũng ở bên người nhà.", "hinh": { "loai": "vo", "dong": ["~~Con Vàng rất đẹp.~~ Con Vàng rất trung thành.", "Em ốm, nó nằm cạnh giường, bỏ cả ăn.", "Nhà đi vắng, nó giữ cửa cả ngày.", "Em đi học, nó đợi ở đầu ngõ tới trưa."], "sang": [0] } },
+        { "xoa": true, "noi": "Cách tìm là thế này. Đọc hết các câu kể. Hỏi xem chúng có điểm gì chung. Rồi viết điểm chung ấy thành một câu trọn.", "bang": "1. Đọc hết các **câu kể**\n2. Hỏi: chúng có **điểm gì chung**?\n3. Viết điểm chung thành **một câu**" },
+        { "xoa": true, "noi": "Đến lượt em. Ba câu kể này cần một cái ô vừa. Em chọn câu nào?", "bang": "Cổng trường có hai cây phượng.\nSau lớp em là hàng xà cừ.\nQuanh sân, gốc bàng nào cũng có ghế đá.", "chon": ["Cổng trường em có cây phượng.", "Trường em có nhiều cây xanh.", "Trường em cái gì cũng đẹp."], "dung": 1, "khen": "Ô vừa khít! Phượng, xà cừ, bàng đều là cây xanh, không câu nào bị ướt.", "khen_lai": "Vừa rồi đấy em. Ba câu đều nói về cây, nên ô phải là nhiều cây xanh.", "sua": ["Ô này chỉ che được câu đầu, còn hàng xà cừ với cây bàng thì ướt. Em tìm ô rộng hơn xem.", null, "Ô này rộng quá, che cả lớp học, cả nhà vệ sinh. Ba câu kia chỉ nói về cây thôi. Em chọn lại nhé."] },
+        { "xoa": true, "noi": "Lỗi hay gặp là mở đoạn bằng câu xin kể về bà em. Câu ấy mới báo tên, chưa nói bà là người thế nào.", "bang": "~~Sau đây em xin kể về bà em.~~\nBà em **chăm chỉ suốt ngày**.", "dang": "nghi" },
+        { "xoa": true, "noi": "Viết đoạn nào, em cũng tự hỏi hộ mẹ: tóm lại là sao? Câu trả lời chính là câu chủ đề đấy.", "bang": "**Tóm lại là sao?**\ntrả lời được là có câu chủ đề", "dang": "mung" }
+      ],
+      "ghi_nho": [
+        "**Câu chủ đề** nói ý chính của cả đoạn, như cái ô che mọi câu kể.",
+        "Ô phải vừa: đừng chỉ che một câu, cũng đừng rộng quá.",
+        "Tìm câu chủ đề: đọc hết các câu kể, hỏi chúng có **điểm gì chung**.",
+        "Câu \"Sau đây em xin kể về…\" chưa phải câu chủ đề."
+      ],
+      "cau": [
+        { "id": "a1", "dang": "chon", "muc": 1, "de": "Đâu là **câu chủ đề** của đoạn này?",
+          "hinh": { "loai": "vo", "dong": ["Hà rất hay quên.", "Hôm thứ Hai, bạn ấy quên hộp bút ở nhà.", "Hôm sau, bạn ấy quên áo khoác ở lớp.", "Có lần, bạn ấy đi học mà quên cả cặp."] },
+          "dung": "Hà rất hay quên.",
+          "nhieu": [{ "c": "Có lần, bạn ấy đi học mà quên cả cặp.", "vi": "Đây là một lần quên thôi, không che được hai lần kia." }, { "c": "Hôm sau, bạn ấy quên áo khoác ở lớp.", "vi": "Đây là một lần quên thôi, không che được hai lần kia." }],
+          "goi_y": ["Câu nào che được cả ba câu còn lại?"],
+          "giai": ["Ba câu sau kể ba lần quên.", "Câu \"Hà rất hay quên\" che được cả ba."],
+          "khac": [
+            { "hinh": { "loai": "vo", "dong": ["Mùa nước nổi, quê em vui như hội.", "Trẻ con chèo xuồng đi hái bông điên điển.", "Người lớn giăng lưới, cá linh đầy khoang.", "Chiều về, nhà nào cũng thơm mùi canh chua."] },
+              "dung": "Mùa nước nổi, quê em vui như hội.",
+              "nhieu": [{ "c": "Trẻ con chèo xuồng đi hái bông điên điển.", "vi": "Câu này chỉ kể việc của trẻ con, không che được việc của người lớn." }, { "c": "Chiều về, nhà nào cũng thơm mùi canh chua.", "vi": "Câu này chỉ kể lúc chiều về, không che được cả đoạn." }],
+              "goi_y": ["Câu nào che được cả ba câu còn lại?"],
+              "giai": ["Trẻ con, người lớn, nhà nào cũng rộn ràng.", "Câu \"quê em vui như hội\" che được cả ba."] },
+            { "hinh": { "loai": "vo", "dong": ["Dao thớt treo ngay ngắn một bên tường.", "Lọ mắm, lọ muối xếp thẳng hàng trên giá.", "Củi chẻ sẵn, bó thành từng bó nhỏ.", "Bếp của bà nội lúc nào cũng gọn gàng."] },
+              "dung": "Bếp của bà nội lúc nào cũng gọn gàng.",
+              "nhieu": [{ "c": "Dao thớt treo ngay ngắn một bên tường.", "vi": "Câu này chỉ nói dao thớt, không che được lọ mắm, bó củi. Câu chủ đề đâu cứ phải đứng đầu." }, { "c": "Củi chẻ sẵn, bó thành từng bó nhỏ.", "vi": "Câu này chỉ nói củi, không che được dao thớt, lọ mắm." }],
+              "goi_y": ["Câu nào che được cả ba câu còn lại?"],
+              "giai": ["Dao thớt, lọ mắm, bó củi: thứ nào cũng gọn.", "Câu cuối che được cả ba. Câu chủ đề có khi đứng ở cuối đoạn."] }
+          ] },
+        { "id": "a2", "dang": "ghep", "muc": 1, "de": "Câu kể nào đứng dưới **cái ô** nào?",
+          "cap": [["**Nam rất khoẻ.**", "Cậu ấy vác bao gạo mà chạy băng băng."], ["**Hà rất vui tính.**", "Bạn ấy kể gì cả bàn cũng ôm bụng cười."], ["**Minh rất cẩn thận.**", "Dùng bút xong, bạn ấy đậy nắp rồi mới cất."], ["**Bà rất tiết kiệm.**", "Mẩu chỉ ngắn bà cũng cuốn lại để dành."]],
+          "goi_y": ["Đọc câu kể trước, rồi hỏi: chuyện này cho thấy điều gì?"],
+          "giai": ["Vác gạo mà chạy: khoẻ. Kể gì cũng làm bạn cười: vui tính.", "Đậy nắp rồi mới cất: cẩn thận. Để dành mẩu chỉ: tiết kiệm."],
+          "khac": [
+            { "cap": [["**Chợ quê rất đông.**", "Người chen nhau từ cổng ra tới bờ sông."], ["**Hôm nay rất rét.**", "Ai ra đường cũng quàng khăn kín mặt."], ["**Con đường này rất xấu.**", "Xe đi qua cứ nảy lên bần bật."], ["**Quán phở này rất ngon.**", "Khách nào cũng húp cạn cả nước."]],
+              "goi_y": ["Đọc câu kể trước, rồi hỏi: chuyện này cho thấy điều gì?"],
+              "giai": ["Người chen nhau: đông. Quàng khăn kín mặt: rét.", "Xe nảy bần bật: đường xấu. Húp cạn cả nước: phở ngon."] }
+          ] },
+        { "id": "a3", "dang": "chon", "muc": 2, "de": "Chọn **cái ô vừa** cho ba câu kể này.",
+          "hinh": { "loai": "vo", "dong": ["Bố chữa được cái quạt cháy.", "Bố đóng cho em cái giá sách.", "Ống nước vỡ, bố hàn lại ngon lành."] },
+          "dung": "Bố em rất khéo tay.",
+          "nhieu": [{ "c": "Bố em biết chữa quạt.", "vi": "Ô này bé quá, cái giá sách với ống nước bị ướt." }, { "c": "Nhà em ai cũng giỏi giang.", "vi": "Ô này rộng quá, ba câu chỉ kể về bố thôi." }],
+          "goi_y": ["Ba câu có điểm gì chung?", "Bỏ ô chỉ che được một câu, bỏ ô rộng quá."],
+          "giai": ["Chữa quạt, đóng giá sách, hàn ống nước: việc nào cũng cần khéo tay."],
+          "khac": [
+            { "hinh": { "loai": "vo", "dong": ["Sáng sớm, sông phủ đầy sương trắng.", "Trưa, nước loá lên như dát bạc.", "Chiều xuống, cả khúc sông đỏ rực."] },
+              "dung": "Dòng sông quê em mỗi lúc một màu.",
+              "nhieu": [{ "c": "Buổi sáng, dòng sông trắng sương.", "vi": "Ô này bé quá, buổi trưa với buổi chiều bị ướt." }, { "c": "Quê em có rất nhiều cảnh đẹp.", "vi": "Ô này rộng quá, ba câu chỉ tả dòng sông thôi." }],
+              "goi_y": ["Ba câu có điểm gì chung?", "Bỏ ô chỉ che được một câu, bỏ ô rộng quá."],
+              "giai": ["Trắng, bạc, đỏ: mỗi buổi dòng sông một màu."] },
+            { "hinh": { "loai": "vo", "dong": ["Hà nhường ghế cho một cụ già.", "Hà dắt em bé lạc tới gặp bác bảo vệ.", "Thấy bạn quên áo mưa, Hà rủ đi chung."] },
+              "dung": "Hà rất hay giúp người khác.",
+              "nhieu": [{ "c": "Hà biết nhường ghế trên xe.", "vi": "Ô này bé quá, em bé lạc với bạn quên áo mưa bị ướt." }, { "c": "Lớp em ai cũng ngoan.", "vi": "Ô này rộng quá, ba câu chỉ kể về Hà thôi." }],
+              "goi_y": ["Ba câu có điểm gì chung?", "Bỏ ô chỉ che được một câu, bỏ ô rộng quá."],
+              "giai": ["Nhường ghế, dắt em bé lạc, cho đi chung áo mưa: đều là giúp người khác."] }
+          ] },
+        { "id": "a4", "dang": "tim-loi", "muc": 2, "khong_kiem": true, "de": "Câu nào **đứng ngoài ô**, không làm rõ câu chủ đề?",
+          "dong": ["Em trai em rất nghịch.", "Nó vẽ mực kín cả bức tường.", "Nó nhét dép của bố vào tủ lạnh.", "Nó học lớp mẫu giáo gần nhà."],
+          "sai": 3,
+          "sua": "Có lần, nó đổ cả gói bột giặt vào bể cá.",
+          "vi": ["Đây chính là cái ô, câu chủ đề của đoạn.", "Vẽ kín tường là nghịch, đứng dưới ô rồi.", "Nhét dép vào tủ lạnh là nghịch, đứng dưới ô rồi.", null],
+          "goi_y": ["Tìm câu chủ đề trước.", "Với mỗi câu kể, em hỏi: câu này có làm rõ ý chính không?"],
+          "giai": ["Câu chủ đề nói em trai rất nghịch.", "Học lớp mẫu giáo gần nhà thì chẳng cho thấy nó nghịch."],
+          "khac": [
+            { "dong": ["Mùa đông, nhà bà ấm lạ lùng.", "Nhà bà cách nhà em hai cây số.", "Bếp lúc nào cũng đỏ than hồng.", "Chăn bông dày, chui vào là ngủ."],
+              "sai": 1,
+              "sua": "Cửa sổ bà dán kín, gió không lọt vào được.",
+              "vi": ["Đây chính là cái ô, câu chủ đề của đoạn.", null, "Than hồng làm nhà ấm, đứng dưới ô rồi.", "Chăn dày thì ấm, đứng dưới ô rồi."],
+              "goi_y": ["Tìm câu chủ đề trước.", "Với mỗi câu kể, em hỏi: câu này có làm rõ ý chính không?"],
+              "giai": ["Câu chủ đề nói nhà bà ấm.", "Cách mấy cây số thì chẳng cho thấy nhà ấm hay lạnh."] }
+          ] },
+        { "id": "a5", "dang": "ghep-cau", "muc": 2, "de": "Ghép **câu chủ đề** che vừa ba câu kể. Thừa **một** mảnh.\n\"Nam tới sớm mở cửa lớp. Nam trực nhật thay bạn ốm. Nam ở lại kê bàn ghế.\"",
+          "manh": ["Nam", "rất chăm", "việc của lớp"],
+          "cach": ["việc của lớp, | Nam | rất chăm"],
+          "thua": [{ "c": "hay bỏ dở", "vi": "Mở cửa, trực nhật, kê bàn: việc nào Nam cũng làm, có bỏ dở đâu em." }],
+          "goi_y": ["Ba câu có điểm gì chung?"],
+          "giai": ["Ba câu đều kể Nam làm việc cho lớp.", "Câu chủ đề: \"Nam rất chăm việc của lớp.\""],
+          "khac": [
+            { "de": "Ghép **câu chủ đề** che vừa ba câu kể. Thừa **một** mảnh.\n\"Mẹ pha sữa cho em bé. Mẹ khâu cúc áo cho bố. Mẹ thức chờ em học xong bài.\"",
+              "manh": ["mẹ em", "lo cho", "cả nhà"],
+              "thua": [{ "c": "mỗi em bé", "vi": "Mẹ còn khâu áo cho bố, chờ em học bài. Ô \"mỗi em bé\" bé quá." }],
+              "goi_y": ["Ba câu có điểm gì chung?"],
+              "giai": ["Em bé, bố, em: mẹ lo cho từng người.", "Câu chủ đề: \"Mẹ em lo cho cả nhà.\""] },
+            { "de": "Ghép **câu chủ đề** che vừa ba câu kể. Thừa **một** mảnh.\n\"Sáng, bến sông họp chợ. Trưa, trẻ con ra tắm. Chiều, thuyền về đầy cá.\"",
+              "manh": ["bến sông quê em", "lúc nào cũng", "đông vui"],
+              "thua": [{ "c": "vắng vẻ", "vi": "Có chợ, có trẻ con, có thuyền cá: bến sông có lúc nào vắng đâu em." }],
+              "goi_y": ["Ba câu có điểm gì chung?"],
+              "giai": ["Sáng, trưa, chiều đều có người.", "Câu chủ đề: \"Bến sông quê em lúc nào cũng đông vui.\""] }
+          ] },
+        { "id": "a6", "dang": "chon", "muc": 3, "de": "Câu chủ đề là: \"Chú Ba em rất gan dạ.\"\nCâu nào **không đứng dưới** cái ô này?",
+          "dung": "Chú Ba thích xem phim về người gan dạ.",
+          "nhieu": [{ "c": "Nước xiết, chú vẫn lao ra cứu em bé.", "vi": "Câu này đứng dưới ô: nước xiết mà vẫn lao ra là gan dạ." }, { "c": "Nửa đêm có tiếng động, chú một mình ra xem.", "vi": "Câu này đứng dưới ô: một mình ra xem lúc nửa đêm là gan dạ." }],
+          "goi_y": ["Đừng chỉ nhìn chữ giống nhau. Hỏi: câu này có cho thấy chú gan dạ không?"],
+          "giai": ["Câu này có chữ \"gan dạ\", nhưng là người trong phim.", "Thích xem phim thì chưa cho thấy chú gan dạ."],
+          "khac": [
+            { "de": "Câu chủ đề là: \"Bà ngoại em rất tiết kiệm.\"\nCâu nào **không đứng dưới** cái ô này?",
+              "dung": "Bà bảo cô hàng xóm là người tiết kiệm.",
+              "nhieu": [{ "c": "Túi bóng bà rửa sạch, phơi khô, dùng lại.", "vi": "Câu này đứng dưới ô: túi cũ vẫn dùng lại là tiết kiệm." }, { "c": "Cái áo vá ba chỗ, bà vẫn mặc đi chợ.", "vi": "Câu này đứng dưới ô: áo vá vẫn mặc là tiết kiệm." }],
+              "goi_y": ["Đừng chỉ nhìn chữ giống nhau. Hỏi: câu này có cho thấy bà tiết kiệm không?"],
+              "giai": ["Câu này có chữ \"tiết kiệm\", nhưng là nói cô hàng xóm.", "Nó chưa cho thấy bà ngoại tiết kiệm."] },
+            { "de": "Câu chủ đề là: \"Nam rất mê bóng đá.\"\nCâu nào **không đứng dưới** cái ô này?",
+              "dung": "Anh họ của Nam cũng mê bóng đá.",
+              "nhieu": [{ "c": "Mưa to, Nam vẫn ôm bóng ra sân.", "vi": "Câu này đứng dưới ô: mưa vẫn ra sân là mê thật." }, { "c": "Đang ngủ, Nam còn hô: \"Vào rồi!\"", "vi": "Câu này đứng dưới ô: ngủ cũng mơ thấy bóng là mê thật." }],
+              "goi_y": ["Đừng chỉ nhìn chữ giống nhau. Hỏi: câu này có cho thấy Nam mê bóng đá không?"],
+              "giai": ["Câu này có chữ \"mê bóng đá\", nhưng là nói anh họ.", "Nó chưa cho thấy Nam mê bóng đá."] }
+          ] },
+        { "id": "a7", "dang": "tim-loi", "muc": 3, "khong_kiem": true, "de": "Đây là câu chủ đề của bốn đoạn khác nhau. Câu nào mới **báo tên**, chưa nêu được ý?",
+          "dong": ["Chợ nổi đông vui từ lúc trời chưa sáng.", "Cây đa đầu làng che mát cho mấy đời người.", "Sau đây em xin kể về ông nội em.", "Lớp em thân nhau như anh em một nhà."],
+          "sai": 2,
+          "sua": "Ông nội em sống rất giản dị.",
+          "vi": ["Có ý rồi: chợ nổi đông vui từ rất sớm.", "Có ý rồi: cây đa che mát cho bao nhiêu người.", null, "Có ý rồi: cả lớp thân nhau."],
+          "goi_y": ["Đọc từng câu rồi hỏi: người ấy, vật ấy thế nào? Câu nào không trả lời được?"],
+          "giai": ["\"Xin kể về ông nội\" thì ông là người thế nào? Chưa biết.", "Nói hẳn ra: ông sống rất giản dị."],
+          "khac": [
+            { "dong": ["Đoạn văn này viết về một quyển sách.", "Thư viện là chỗ yên tĩnh nhất trường em.", "Quyển truyện mỏng ấy dạy em biết xin lỗi.", "Đọc sách làm em bớt sợ môn Văn."],
+              "sai": 0,
+              "sua": "Quyển sách ấy làm em thương mẹ hơn.",
+              "vi": [null, "Có ý rồi: thư viện yên tĩnh nhất trường.", "Có ý rồi: quyển truyện dạy em biết xin lỗi.", "Có ý rồi: đọc sách làm em bớt sợ môn Văn."],
+              "goi_y": ["Đọc từng câu rồi hỏi: người ấy, vật ấy thế nào? Câu nào không trả lời được?"],
+              "giai": ["\"Viết về một quyển sách\" thì quyển sách ấy thế nào? Chưa biết.", "Nói hẳn ra: nó làm em thương mẹ hơn."] }
+          ] },
+        { "id": "a8", "dang": "sap-xep", "muc": 3, "de": "Xếp thành đoạn văn có **câu chủ đề đứng đầu**.",
+          "buoc": ["Ngày nào của mẹ em cũng kín việc.", "Trời chưa sáng, mẹ đã ra chợ lấy hàng.", "Trưa về, mẹ ăn vội bát cơm rồi lại đi giao hàng.", "Tối đến, mẹ còn ngồi ghi sổ dưới đèn.", "Ghi xong sổ, mẹ mới được uống chén nước cho nóng người."],
+          "goi_y": ["Câu nào là cái ô che cả đoạn? Cho lên đầu.", "Các câu kể thì xếp theo thời gian."],
+          "giai": ["\"Ngày nào cũng kín việc\" che được cả đoạn.", "Rồi tới lúc chưa sáng, trưa, tối, và cuối cùng là lúc ghi xong sổ."],
+          "khac": [
+            { "buoc": ["Cây bàng trước lớp em mỗi mùa một vẻ.", "Mùa xuân, cây bật ra chi chít lộc xanh.", "Sang hè, tán lá xoè rộng, che kín cả góc sân.", "Hết thu, lá đỏ dần rồi thi nhau rụng.", "Đông về, cây chỉ còn trơ mấy cành khẳng khiu."],
+              "goi_y": ["Câu nào là cái ô che cả đoạn? Cho lên đầu.", "Các câu kể thì xếp theo thời gian."],
+              "giai": ["\"Mỗi mùa một vẻ\" che được cả đoạn.", "Rồi tới xuân, hè, thu, đông."] }
+          ] }
+      ]
+    },
+    {
+      "id": "b", "ten": "Diễn dịch và quy nạp",
+      "giang": [
+        { "noi": "Có tin vui, em hay khoe kiểu nào: nói luôn cho cả nhà biết, hay kể một hồi rồi mới chịu nói?", "bang": "Khoe luôn, hay để dành tới cuối?", "dang": "chao", "doan": true, "chon": ["Nói luôn", "Kể một hồi rồi mới nói"], "dap": ["Thẳng thắn đấy, ai cũng biết ngay để mà mừng. Đoạn văn cũng có một kiểu y như thế.", "Thích làm người ta hồi hộp đây mà. Đoạn văn cũng có một kiểu y như thế."] },
+        { "xoa": true, "noi": "Kiểu thứ nhất: nói luôn ý chính ở câu đầu, rồi mới kể ra cho rõ. Kiểu này tên là diễn dịch.", "hinh": { "loai": "vo", "nhan": ["Chủ đề", "Kể", "Kể", "Kể"], "dong": ["Bà em chăm chỉ suốt ngày.", "Trời chưa sáng, bà đã dậy nấu nước.", "Tưới xong luống rau, bà mới ăn sáng.", "Tối, bà còn ngồi đan rổ."], "sang": [0] } },
+        { "xoa": true, "noi": "Kiểu thứ hai: kể trước đã, tới câu cuối mới chốt ý chính. Kiểu này tên là quy nạp.", "hinh": { "loai": "vo", "nhan": ["Kể", "Kể", "Kể", "Chủ đề"], "dong": ["Trời chưa sáng, bà đã dậy nấu nước.", "Tưới xong luống rau, bà mới ăn sáng.", "Tối, bà còn ngồi đan rổ.", "Cả ngày, chẳng mấy khi em thấy bà ngơi tay."], "sang": [3] } },
+        { "xoa": true, "noi": "Hai cái tên nghe lạ tai, nhưng em chỉ cần nhìn chỗ cái ô. Ô ở đầu là diễn dịch. Ô ở cuối là quy nạp.", "cot": ["**Diễn dịch**\nô ở **đầu** đoạn", "**Quy nạp**\nô ở **cuối** đoạn"], "cho": 4 },
+        { "xoa": true, "noi": "Diễn dịch thì rõ ràng, người đọc nắm ý ngay. Quy nạp thì làm người ta tò mò, đọc tới câu cuối mới vỡ ra.", "bang": "**Diễn dịch:** rõ ngay từ đầu\n**Quy nạp:** tới cuối mới vỡ ra" },
+        { "xoa": true, "noi": "Cô viết một đoạn về đôi bàn tay của bố. Em nhìn xem, cái ô đang ở đâu, đoạn này là kiểu nào?", "hinh": { "loai": "vo", "dong": ["Nhìn bàn tay bố là biết bố vất vả thế nào.", "Lòng bàn tay chai cứng vì cầm cuốc.", "Móng tay lúc nào cũng ám dầu máy.", "Mùa đông, da nứt ra, rớm cả máu."] }, "dang": "nghi", "cho": 6 },
+        { "xoa": true, "noi": "Ô ở đầu, là diễn dịch. Giờ cô muốn đổi sang quy nạp. Cô gạch câu đầu, mang nó xuống cuối đoạn.", "hinh": { "loai": "vo", "dong": ["~~Nhìn bàn tay bố là biết bố vất vả thế nào.~~", "Lòng bàn tay chai cứng vì cầm cuốc.", "Móng tay lúc nào cũng ám dầu máy.", "Mùa đông, da nứt ra, rớm cả máu.", "Chỉ nhìn đôi bàn tay ấy thôi, em biết bố đã vất vả thế nào."], "sang": [4] } },
+        { "xoa": true, "noi": "Em thấy cô sửa vài chữ không? Xuống cuối thì phải có chữ gom lại, để người đọc biết là mình sắp chốt.", "bang": "Chữ **gom ý** ở cuối đoạn:\nNhư vậy, …\nTóm lại, …\nChỉ nhìn chừng ấy thôi, …" },
+        { "xoa": true, "noi": "Đến lượt em. Đọc đoạn này, tìm cái ô, rồi cho cô biết đoạn viết theo kiểu nào.", "bang": "Sân trường vắng hoe. Cổng khoá im ỉm. Phượng rụng đỏ gốc mà chẳng ai nhặt. Thế là mùa hè đã về thật rồi.", "chon": ["Quy nạp", "Diễn dịch", "Không có câu chủ đề"], "dung": 0, "khen": "Tinh mắt lắm! Ba câu đầu chỉ tả cảnh, tới câu cuối mới vỡ ra là hè đã về.", "khen_lai": "Em thấy cái ô rồi. Nó nằm ở câu cuối, vậy là quy nạp.", "sua": [null, "Diễn dịch thì câu đầu phải che được cả đoạn. Sân trường vắng có che được cây phượng không em? Nhìn xuống cuối xem.", "Có đấy em ạ, chỉ là nó không nằm ở đầu. Em đọc lại câu cuối, xem nó gom được mấy câu trên không."] },
+        { "xoa": true, "noi": "Mới tập viết thì em đặt câu chủ đề ở đầu, hoặc ở cuối thôi. Để nó lẫn vào giữa, người đọc tìm mỏi mắt.", "bang": "Câu chủ đề: ở **đầu**, hoặc ở **cuối**.\nĐừng để lẫn vào giữa.", "dang": "nghi" },
+        { "xoa": true, "noi": "Xong rồi, thế là em gọi được tên hai kiểu đoạn mà nhiều anh chị lớp trên còn lẫn. Giờ mình viết thật một đoạn nhé.", "bang": "**Ô ở đầu:** diễn dịch\n**Ô ở cuối:** quy nạp", "dang": "mung" }
+      ],
+      "ghi_nho": [
+        "**Diễn dịch**: câu chủ đề ở **đầu** đoạn, rồi kể ra cho rõ.",
+        "**Quy nạp**: kể trước, câu chủ đề ở **cuối** đoạn.",
+        "Câu gom ý ở cuối hay bắt đầu bằng **như vậy, tóm lại**."
+      ],
+      "cau": [
+        { "id": "b1", "dang": "chon", "muc": 1, "de": "Đoạn này viết theo **kiểu nào**?",
+          "hinh": { "loai": "vo", "dong": ["Con mèo nhà em rất kén ăn.", "Cơm nguội, nó ngửi rồi bỏ đi.", "Cá hôm qua, nó cũng chê.", "Nó chỉ chịu ăn cá vừa rán xong."] },
+          "dung": "Diễn dịch",
+          "nhieu": [{ "c": "Quy nạp", "vi": "Quy nạp thì ô ở cuối. Câu cuối đoạn này chỉ kể thêm một thứ nó chịu ăn." }, { "c": "Không có câu chủ đề", "vi": "Có đấy: câu \"rất kén ăn\" che được cả ba câu sau." }],
+          "goi_y": ["Tìm câu che được cả đoạn. Nó đứng ở đầu hay ở cuối?"],
+          "giai": ["\"Con mèo nhà em rất kén ăn\" che được cả đoạn, đứng ở đầu.", "Ô ở đầu là diễn dịch."],
+          "khac": [
+            { "hinh": { "loai": "vo", "dong": ["Cơm nguội, ông rang lại ăn hết.", "Áo rách, ông vá rồi mặc tiếp.", "Nước vo gạo, ông để dành tưới rau.", "Như vậy, ông em chẳng bỏ phí thứ gì."] },
+              "dung": "Quy nạp",
+              "nhieu": [{ "c": "Diễn dịch", "vi": "Diễn dịch thì ô ở đầu. Câu đầu đoạn này chỉ kể chuyện cơm nguội." }, { "c": "Không có câu chủ đề", "vi": "Có đấy: câu \"chẳng bỏ phí thứ gì\" che được cả ba câu trước." }],
+              "goi_y": ["Tìm câu che được cả đoạn. Nó đứng ở đầu hay ở cuối?"],
+              "giai": ["\"Ông em chẳng bỏ phí thứ gì\" che được cả đoạn, đứng ở cuối.", "Ô ở cuối là quy nạp."] },
+            { "hinh": { "loai": "vo", "dong": ["Gió sớm đã se se lạnh.", "Hàng sấu rụng lá vàng đầy vỉa hè.", "Mấy gánh cốm bắt đầu đi bán.", "Thế là mùa thu đã về trên phố."] },
+              "dung": "Quy nạp",
+              "nhieu": [{ "c": "Diễn dịch", "vi": "Diễn dịch thì ô ở đầu. Câu đầu đoạn này chỉ nói cơn gió." }, { "c": "Không có câu chủ đề", "vi": "Có đấy: câu \"mùa thu đã về\" che được cả gió, lá và cốm." }],
+              "goi_y": ["Tìm câu che được cả đoạn. Nó đứng ở đầu hay ở cuối?"],
+              "giai": ["\"Mùa thu đã về trên phố\" che được cả đoạn, đứng ở cuối.", "Ô ở cuối là quy nạp."] }
+          ] },
+        { "id": "b2", "dang": "ghep", "muc": 1, "de": "Nối mỗi tên gọi với điều nó nói tới.",
+          "cap": [["**Câu chủ đề**", "nói ý chính của cả đoạn"], ["**Câu kể**", "làm cho ý chính rõ ra"], ["**Diễn dịch**", "ý chính nằm ở câu đầu"], ["**Quy nạp**", "ý chính nằm ở câu cuối"]],
+          "goi_y": ["Nhớ cái ô: ô ở đầu tên là gì, ô ở cuối tên là gì?"],
+          "giai": ["Câu chủ đề là cái ô, câu kể đứng dưới ô.", "Ô ở đầu: diễn dịch. Ô ở cuối: quy nạp."],
+          "khac": [
+            { "cap": [["**Diễn dịch**", "nêu ý trước, kể ra sau"], ["**Quy nạp**", "kể ra trước, gom ý sau"], ["**Tóm lại, …**", "chữ báo sắp gom ý"], ["**Câu chủ đề**", "cái ô che cả đoạn"]],
+              "goi_y": ["Nhớ cái ô: ô ở đầu tên là gì, ô ở cuối tên là gì?"],
+              "giai": ["Nêu trước, kể sau: diễn dịch. Kể trước, gom sau: quy nạp.", "\"Tóm lại\" báo sắp gom ý. Cái ô là câu chủ đề."] }
+          ] },
+        { "id": "b3", "dang": "sap-xep", "muc": 2, "de": "Xếp thành đoạn **quy nạp**: câu chủ đề đứng **cuối**.",
+          "buoc": ["Sáng thứ Hai, Nam cho Hà mượn bút.", "Sang thứ Ba, Nam dìu Minh bị bong gân về nhà.", "Tới thứ Sáu, Nam lại quét lớp hộ bạn ốm.", "Như vậy, mới một tuần mà Nam đã giúp được ba bạn."],
+          "goi_y": ["Tìm cái ô trước, cho nó xuống cuối.", "Các câu kể xếp theo ngày trước, ngày sau."],
+          "giai": ["Kể thứ Hai, thứ Ba, thứ Sáu.", "Câu gom \"giúp được ba bạn\" đứng cuối."],
+          "khac": [
+            { "de": "Xếp thành đoạn **diễn dịch**: câu chủ đề đứng **đầu**.",
+              "buoc": ["Buổi sáng ở nhà em lúc nào cũng vội.", "Sáu giờ, chuông reo, cả nhà bật dậy.", "Sáu rưỡi, mẹ vừa chải đầu cho em bé vừa nhai bánh mì.", "Gần bảy giờ, bố còn chạy ngược vào lấy chìa khoá."],
+              "goi_y": ["Tìm cái ô trước, cho nó lên đầu.", "Các câu kể xếp theo giờ."],
+              "giai": ["Câu \"lúc nào cũng vội\" che cả đoạn, đứng đầu.", "Rồi kể sáu giờ, sáu rưỡi, gần bảy giờ."] }
+          ] },
+        { "id": "b4", "dang": "chon", "muc": 2, "de": "Câu cuối nào **gom ý** vừa nhất?",
+          "hinh": { "loai": "vo", "dong": ["Mưa, bác Tư vẫn đi thăm đồng.", "Nắng, bác vẫn ra be bờ.", "Mùng Hai Tết, bác đã vác cuốc ra ruộng.", "……"] },
+          "dung": "Như vậy, quanh năm bác Tư chẳng rời ruộng đồng.",
+          "nhieu": [{ "c": "Mùng Ba Tết, bác lại ra ruộng.", "vi": "Câu này kể thêm một ngày nữa, chưa gom ba câu trên lại." }, { "c": "Tóm lại, nghề nào cũng vất vả.", "vi": "Có chữ \"tóm lại\", nhưng ô rộng quá: đoạn chỉ kể về bác Tư." }],
+          "goi_y": ["Đừng chỉ nhìn chữ \"như vậy\", \"tóm lại\". Câu ấy phải che vừa cả ba câu trên."],
+          "giai": ["Mưa, nắng, Tết: lúc nào bác cũng ở ngoài đồng.", "Câu gom phải che vừa cả ba."],
+          "khac": [
+            { "hinh": { "loai": "vo", "dong": ["Đợi xe, Hà giở sách ra đọc.", "Trông nồi cơm, Hà cũng đọc.", "Ra chơi, Hà lại ôm một cuốn.", "……"] },
+              "dung": "Tóm lại, cứ rảnh lúc nào là Hà đọc sách lúc ấy.",
+              "nhieu": [{ "c": "Tối đến, Hà đọc thêm một cuốn nữa.", "vi": "Câu này kể thêm một lúc nữa, chưa gom ba câu trên lại." }, { "c": "Như vậy, ai cũng nên chăm đọc sách.", "vi": "Có chữ \"như vậy\", nhưng đoạn kể về Hà, đâu có khuyên mọi người." }],
+              "goi_y": ["Đừng chỉ nhìn chữ \"như vậy\", \"tóm lại\". Câu ấy phải che vừa cả ba câu trên."],
+              "giai": ["Đợi xe, trông nồi cơm, ra chơi: đều là lúc rảnh.", "Câu gom phải che vừa cả ba."] },
+            { "hinh": { "loai": "vo", "dong": ["Đầu ngõ là quán bún cá.", "Giữa ngõ có hai hàng bánh mì.", "Cuối ngõ, tối nào cũng có nồi chè khoai.", "……"] },
+              "dung": "Như vậy, cái ngõ bé tí này lắm món ăn ngon.",
+              "nhieu": [{ "c": "Cạnh hàng bánh mì còn có hàng ngô nướng.", "vi": "Câu này kể thêm một hàng nữa, chưa gom ba câu trên lại." }, { "c": "Tóm lại, món ăn nước mình rất nhiều.", "vi": "Có chữ \"tóm lại\", nhưng ô rộng quá: đoạn chỉ kể về cái ngõ." }],
+              "goi_y": ["Đừng chỉ nhìn chữ \"như vậy\", \"tóm lại\". Câu ấy phải che vừa cả ba câu trên."],
+              "giai": ["Bún cá, bánh mì, chè khoai: đều ở trong một cái ngõ.", "Câu gom phải che vừa cả ba."] }
+          ] },
+        { "id": "b5", "dang": "tim-loi", "muc": 2, "khong_kiem": true, "de": "Đây là đoạn **diễn dịch**. Câu nào **không làm rõ** câu chủ đề?",
+          "dong": ["Cô Lan dạy Văn rất cuốn hút.", "Cô kể chuyện Thánh Gióng, cả lớp nín thở nghe.", "Cô đọc thơ, bạn hay ngủ gật cũng ngẩng lên.", "Cô đi dạy bằng chiếc xe đạp màu xanh."],
+          "sai": 3,
+          "sua": "Trống ra chơi rồi mà cả lớp vẫn xin cô đọc nốt.",
+          "vi": ["Đây là câu chủ đề, đứng ở đầu đoạn.", "Cả lớp nín thở: đúng là cuốn hút.", "Bạn hay ngủ gật cũng ngẩng lên: đúng là cuốn hút.", null],
+          "goi_y": ["Diễn dịch thì câu chủ đề ở đâu? Tìm nó trước.", "Rồi xem câu kể nào lạc ra ngoài."],
+          "giai": ["Câu chủ đề nói cô dạy cuốn hút.", "Chiếc xe đạp màu xanh chẳng làm rõ điều ấy."],
+          "khac": [
+            { "de": "Đây là đoạn **quy nạp**. Câu nào **không làm rõ** câu chủ đề?",
+              "dong": ["Sáng sớm, các cụ ra sân đình tập thể dục.", "Mái đình lợp bằng ngói đỏ.", "Chiều, trẻ con kéo tới đá cầu.", "Như vậy, sân đình là chỗ cả làng thích tới."],
+              "sai": 1,
+              "sua": "Trưa, mấy bác thợ cày ngồi nghỉ dưới gốc đa.",
+              "vi": ["Các cụ tới tập: đúng là chỗ nhiều người thích tới.", null, "Trẻ con kéo tới: đúng là chỗ nhiều người thích tới.", "Đây là câu chủ đề, đứng ở cuối đoạn."],
+              "goi_y": ["Quy nạp thì câu chủ đề ở đâu? Tìm nó trước.", "Rồi xem câu kể nào lạc ra ngoài."],
+              "giai": ["Câu chủ đề nói cả làng thích tới sân đình.", "Mái ngói đỏ chẳng cho biết ai tới đó."] }
+          ] },
+        { "id": "b6", "dang": "chon", "muc": 3, "de": "Đoạn này là diễn dịch. Muốn đổi sang **quy nạp** thì làm thế nào?",
+          "hinh": { "loai": "vo", "dong": ["Ngõ nhà em rất yên tĩnh.", "Ban ngày chỉ nghe tiếng chim.", "Buổi tối nghe rõ cả tiếng lá rơi."] },
+          "dung": "Đưa câu đầu xuống cuối, thêm chữ \"Như vậy\".",
+          "nhieu": [{ "c": "Bỏ hẳn câu đầu, giữ hai câu sau.", "vi": "Bỏ đi thì đoạn mất luôn câu chủ đề." }, { "c": "Đổi chỗ hai câu sau cho nhau.", "vi": "Câu chủ đề vẫn đứng đầu, nên vẫn là diễn dịch." }],
+          "goi_y": ["Quy nạp thì cái ô phải nằm ở đâu?", "Dời ô đi rồi thì có cần thêm hay bớt chữ gom ý không?"],
+          "giai": ["Quy nạp thì câu chủ đề ở cuối.", "Thêm \"như vậy\" để người đọc biết mình đang gom ý."],
+          "khac": [
+            { "de": "Đoạn này là quy nạp. Muốn đổi sang **diễn dịch** thì làm thế nào?",
+              "hinh": { "loai": "vo", "dong": ["Áo bố sờn cả hai vai.", "Dép bố đứt quai, buộc lại bằng dây.", "Tóm lại, bố chẳng mua gì cho mình."] },
+              "dung": "Đưa câu cuối lên đầu, bỏ chữ \"Tóm lại\".",
+              "nhieu": [{ "c": "Đưa câu cuối lên đầu, giữ chữ \"Tóm lại\".", "vi": "Chưa kể gì mà đã \"tóm lại\" thì nghe ngang lắm." }, { "c": "Để nguyên chỗ cũ, chỉ bỏ chữ \"Tóm lại\".", "vi": "Câu chủ đề vẫn đứng cuối, nên vẫn là quy nạp." }],
+              "goi_y": ["Diễn dịch thì cái ô phải nằm ở đâu?", "Dời ô đi rồi thì có cần thêm hay bớt chữ gom ý không?"],
+              "giai": ["Diễn dịch thì câu chủ đề ở đầu.", "Lên đầu rồi thì chữ gom ý không còn hợp nữa."] }
+          ] },
+        { "id": "b7", "dang": "ghep-cau", "muc": 3, "de": "Ghép câu **gom ý** để đặt cuối đoạn quy nạp này. Thừa **hai** mảnh.\n\"Ông trồng cây dọc đường xóm. Ông chữa cầu không lấy công. Ông dạy trẻ con tập bơi.\"",
+          "manh": ["như vậy,", "ông", "làm nhiều việc tốt", "cho cả xóm"],
+          "cach": ["như vậy, | cho cả xóm, | ông | làm nhiều việc tốt"],
+          "thua": [{ "c": "chẳng hạn,", "vi": "\"Chẳng hạn\" để đưa ví dụ. Muốn gom ý lại thì dùng \"như vậy\"." }, { "c": "cho riêng mình", "vi": "Việc nào ông cũng làm cho mọi người, có phải cho riêng mình đâu em." }],
+          "goi_y": ["Chữ nào dùng để gom ý?", "Ba việc ông làm có điểm gì chung?"],
+          "giai": ["Chữ gom ý: như vậy.", "Điểm chung: việc tốt, làm cho cả xóm."],
+          "khac": [
+            { "de": "Ghép câu **gom ý** để đặt cuối đoạn quy nạp này. Thừa **hai** mảnh.\n\"Sáng sớm Hà đã ngồi vào đàn. Mất điện, Hà thắp nến tập tiếp. Đầu ngón tay Hà chai cả lại.\"",
+              "manh": ["tóm lại,", "Hà", "tập đàn", "rất kiên trì"],
+              "cach": ["tóm lại, | Hà | rất kiên trì | tập đàn"],
+              "thua": [{ "c": "tuy nhiên,", "vi": "\"Tuy nhiên\" để nói ngược lại. Muốn gom ý thì dùng \"tóm lại\"." }, { "c": "rất qua loa", "vi": "Tập tới mức chai cả tay thì sao gọi là qua loa được em." }],
+              "goi_y": ["Chữ nào dùng để gom ý?", "Ba câu kể cho thấy điều gì ở Hà?"],
+              "giai": ["Chữ gom ý: tóm lại.", "Điểm chung: ba câu đều cho thấy Hà kiên trì."] }
+          ] },
+        { "id": "b8", "dang": "chon", "muc": 3, "de": "Đoạn quy nạp này có câu cuối **chưa ổn**. Vì sao?",
+          "hinh": { "loai": "vo", "dong": ["Em bé tự gấp chăn.", "Em bé tự xúc cơm.", "Em bé tự đi dép, đúng cả trái lẫn phải.", "Như vậy, em bé biết đi dép rồi."] },
+          "dung": "Câu cuối bé quá, chỉ che được chuyện đi dép.",
+          "nhieu": [{ "c": "Câu cuối thiếu chữ gom ý.", "vi": "Có rồi mà em: chữ \"như vậy\" đứng ngay đầu câu." }, { "c": "Câu chủ đề của quy nạp phải ở đầu.", "vi": "Quy nạp thì câu chủ đề ở cuối là đúng chỗ rồi." }],
+          "goi_y": ["Đem câu cuối ra làm ô, xem nó che được mấy câu trên."],
+          "giai": ["Gấp chăn, xúc cơm bị bỏ ra ngoài.", "Sửa lại: \"Như vậy, em bé tự lo được nhiều việc rồi.\""],
+          "khac": [
+            { "hinh": { "loai": "vo", "dong": ["Năm giờ sáng, bác bảo vệ đã mở cổng.", "Trưa, bác đi tưới từng gốc cây.", "Tối, bác xem lại từng cánh cửa.", "Tóm lại, người lớn ai cũng bận rộn."] },
+              "dung": "Câu cuối rộng quá, nói sang cả mọi người lớn.",
+              "nhieu": [{ "c": "Câu cuối thiếu chữ gom ý.", "vi": "Có rồi mà em: chữ \"tóm lại\" đứng ngay đầu câu." }, { "c": "Câu cuối bé quá, chỉ che được một câu.", "vi": "Ngược lại em ạ. \"Người lớn ai cũng bận\" rộng hơn cả đoạn." }],
+              "goi_y": ["Đem câu cuối ra làm ô, xem nó che được mấy câu trên."],
+              "giai": ["Cả đoạn chỉ kể về bác bảo vệ.", "Sửa lại: \"Tóm lại, bác bảo vệ lo cho trường từ sáng tới tối.\""] }
+          ] }
+      ],
+      "viet": {
+        "ghep": "Em ghép các mảnh thành một câu **kể việc**. Có **một** mảnh thừa đấy.",
+        "hoi": ["Em viết theo ý nào? Chọn ý em có nhiều chuyện để kể.", "Việc nào cho thấy rõ nhất điều ấy?", "Em có việc khác"],
+        "khung": [
+          { "ten": "Chủ đề", "viec": "Người ấy là người thế nào? Nói gọn trong một câu." },
+          { "ten": "Việc 1", "viec": "Một việc thật cho thấy điều đó. Chép câu vừa ghép cũng được." },
+          { "ten": "Việc 2", "viec": "Một việc nữa, vào lúc khác hoặc ở chỗ khác." },
+          { "ten": "Việc 3", "viec": "Thêm một việc nữa. Vẫn phải đứng dưới cái ô ấy." },
+          { "ten": "Có lần", "viec": "Lần nào làm em nhớ nhất?", "dau": "Có lần, …" },
+          { "ten": "Cho thấy", "viec": "Lúc ấy tay, mặt người ấy ra sao, hay người ấy nói câu gì?" }
+        ],
+        "goi_y": [
+          "Đây là kiểu diễn dịch. Muốn thử quy nạp thì em để câu Chủ đề xuống cuối, thêm chữ \"Như vậy\".",
+          "Bí câu Việc thì nghĩ tới sáng, trưa, tối: lúc ấy người đó hay làm gì?",
+          "Viết xong mỗi câu, em ngó lên câu Chủ đề xem câu này có đứng dưới ô không."
+        ],
+        "soat": [
+          "Có câu chủ đề nói rõ người ấy là người thế nào.",
+          "Câu chủ đề đứng ở đầu đoạn, hoặc ở cuối đoạn.",
+          "Câu kể nào cũng đứng dưới ô, không câu nào lạc.",
+          "Có ít nhất ba việc thật.",
+          "Đầu câu viết hoa, cuối câu có dấu chấm."
+        ],
+        "uu_tien": [0, 2, 1],
+        "muc": [
+          {
+            "ten": "Câu chủ đề",
+            "dat": "có một câu nói rõ người ấy là người thế nào, ở đầu hoặc ở cuối đoạn.",
+            "chua": "không có câu nào nói ý chính, hoặc chỉ viết \"em xin kể về…\".",
+            "khen": "Đọc câu chủ đề của con là bố mẹ biết ngay cả đoạn nói gì.",
+            "sua": "Con thêm một câu nói rõ người ấy là người thế nào nhé.",
+            "sua_ngan": "thêm một câu nói rõ người ấy là người thế nào"
+          },
+          {
+            "ten": "Không câu nào lạc",
+            "dat": "câu kể nào cũng làm rõ câu chủ đề.",
+            "chua": "có câu kể sang chuyện khác, bỏ đi cũng không sao.",
+            "khen": "Câu nào của con cũng nói đúng một chuyện, không lan man.",
+            "sua": "Con đọc lại từng câu, câu nào không làm rõ ý chính thì bỏ đi nhé.",
+            "sua_ngan": "bỏ câu không làm rõ ý chính"
+          },
+          {
+            "ten": "Việc thật",
+            "dat": "có ít nhất ba việc cụ thể, nhìn thấy được.",
+            "chua": "chỉ khen \"rất chăm, rất tốt\" mà không kể việc nào.",
+            "khen": "Những việc con kể rất thật, bố mẹ đọc mà nhớ ra ngay.",
+            "sua": "Con thêm một việc người ấy đã làm, vào lúc nào, ở đâu nhé.",
+            "sua_ngan": "thêm một việc thật, có lúc nào, ở đâu"
+          }
+        ],
+        "de": [
+          {
+            "hoi": "Viết về một người trong nhà em.",
+            "phe": [
+              {
+                "ten": "Người ấy rất chăm",
+                "mau": [
+                  "Bà ngoại em chăm chỉ suốt cả ngày.",
+                  "Trời chưa sáng, bà đã ra vườn tưới rau.",
+                  "Trưa, bà ngồi vá lại mấy cái bao thóc.",
+                  "Tối, bà còn gói bánh cho kịp phiên chợ.",
+                  "Có lần mất điện, em thấy bà vẫn ngồi gói bánh bên ngọn nến.",
+                  "Bóng bà in trên vách, hai tay thoăn thoắt không nghỉ."
+                ],
+                "li": [
+                  { "c": "Dậy sớm hơn cả nhà", "manh": ["trời chưa sáng,", "người ấy", "đã dậy tưới rau"], "cach": ["người ấy | trời chưa sáng | đã dậy tưới rau"], "thua": [{ "c": "rất là chăm chỉ", "vi": "Mảnh này nhắc lại ý chính. Câu kể việc thì phải có việc nhìn thấy được." }] },
+                  { "c": "Làm việc tới khuya", "manh": ["cả nhà ngủ rồi,", "người ấy", "vẫn ngồi khâu áo"], "cach": ["người ấy | cả nhà ngủ rồi | vẫn ngồi khâu áo"], "thua": [{ "c": "rất là chăm chỉ", "vi": "Mảnh này nhắc lại ý chính. Câu kể việc thì phải có việc nhìn thấy được." }] }
+                ]
+              },
+              {
+                "ten": "Người ấy rất vui tính",
+                "mau": [
+                  "Bố em vui tính nhất nhà.",
+                  "Đang ăn cơm, bố giả giọng phát thanh viên đọc tên từng món.",
+                  "Lúc rửa bát, bố gõ nồi làm trống.",
+                  "Em mếu vì điểm kém, bố bảo: \"Để bố ăn hộ con điểm này nhé!\"",
+                  "Có lần mất điện, bố soi đèn pin làm con thỏ nhảy trên tường.",
+                  "Cả nhà cười chảy nước mắt, quên luôn cả nóng."
+                ],
+                "li": [
+                  { "c": "Pha trò lúc ăn cơm", "manh": ["đang ăn cơm,", "người ấy", "giả giọng phát thanh viên"], "cach": ["người ấy | đang ăn cơm | giả giọng phát thanh viên"], "thua": [{ "c": "rất là vui tính", "vi": "Mảnh này nhắc lại ý chính. Câu kể việc thì phải có việc nhìn thấy được." }] },
+                  { "c": "Kể chuyện buồn cười", "manh": ["người ấy", "kể chuyện", "làm cả nhà cười lăn"], "thua": [{ "c": "rất là vui tính", "vi": "Mảnh này nhắc lại ý chính. Câu kể việc thì phải có việc nhìn thấy được." }] }
+                ]
+              }
+            ]
+          },
+          {
+            "hoi": "Viết về một người bạn em quý.",
+            "phe": [
+              {
+                "ten": "Bạn ấy tốt bụng",
+                "mau": [
+                  "Nam là người bạn tốt bụng nhất em từng gặp.",
+                  "Ai quên bút, Nam cho mượn ngay.",
+                  "Ai bị ngã, Nam chạy lại đỡ trước tiên.",
+                  "Trời mưa, Nam nhường áo mưa cho em bé lớp dưới.",
+                  "Có lần em ốm, Nam chép bài hộ em suốt một tuần.",
+                  "Hôm mang vở tới, tay bạn ấy còn dính mực mà miệng cười toe."
+                ],
+                "li": [
+                  { "c": "Hay cho mượn đồ", "manh": ["ai quên bút,", "bạn ấy", "cho mượn ngay"], "thua": [{ "c": "rất là tốt bụng", "vi": "Mảnh này nhắc lại ý chính. Câu kể việc thì phải có việc nhìn thấy được." }] },
+                  { "c": "Giúp em lúc ốm", "manh": ["em ốm,", "bạn ấy", "chép bài hộ cả tuần"], "thua": [{ "c": "rất là tốt bụng", "vi": "Mảnh này nhắc lại ý chính. Câu kể việc thì phải có việc nhìn thấy được." }] }
+                ]
+              },
+              {
+                "ten": "Bạn ấy khéo tay",
+                "mau": [
+                  "Hà khéo tay nhất lớp em.",
+                  "Giấy gói quà cũ, Hà gấp thành cả đàn hạc.",
+                  "Áo em đứt cúc, Hà đơm lại chỉ trong giờ ra chơi.",
+                  "Vỏ hộp sữa, Hà cắt thành cái ống bút.",
+                  "Có lần lớp em thi làm đèn ông sao, Hà ngồi dán tới tối.",
+                  "Đèn thắp lên, cả lớp \"ồ\" một tiếng, còn Hà thì tủm tỉm cười."
+                ],
+                "li": [
+                  { "c": "Gấp giấy rất đẹp", "manh": ["bạn ấy", "gấp giấy gói quà cũ", "thành đàn hạc"], "thua": [{ "c": "rất là khéo tay", "vi": "Mảnh này nhắc lại ý chính. Câu kể việc thì phải có việc nhìn thấy được." }] },
+                  { "c": "Biết khâu vá", "manh": ["áo em đứt cúc,", "bạn ấy", "đơm lại ngay giờ ra chơi"], "thua": [{ "c": "rất là khéo tay", "vi": "Mảnh này nhắc lại ý chính. Câu kể việc thì phải có việc nhìn thấy được." }] }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    }
+  ]
+}

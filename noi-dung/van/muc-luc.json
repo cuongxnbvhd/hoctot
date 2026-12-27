@@ -1,9 +1,12 @@
-{
-  "mach": [
-    { "id": "cau-doan", "ten": "Từ câu đến đoạn", "dich": "Đỉnh Đoạn văn lớp 8",
-      "chang": [
-        { "id": "cd1", "lop": 6, "ten": "Nêu ý kiến của em", "file": "lop-6/cd1.json" }
-      ]
-    }
-  ]
-}
+{ "mach": [ { "id": "cau-doan", "ten": "Từ câu đến đoạn", "dich": "Đỉnh Đoạn văn lớp 8",
+  "thi": { "id": "thi-cd", "file": "thi/thi-cd.json" },
+  "chang": [
+    { "id": "cd1", "lop": 6, "ten": "Nêu ý kiến của em", "file": "lop-6/cd1.json" },
+    { "id": "cd2", "lop": 6, "ten": "Câu đủ ý, đúng dấu", "file": "lop-6/cd2.json" },
+    { "id": "cd3", "lop": 6, "ten": "Thêm chi tiết cho câu", "file": "lop-6/cd3.json" },
+    { "id": "cd4", "lop": 6, "ten": "Kể một chuyện nhỏ", "file": "lop-6/cd4.json" },
+    { "id": "cd5", "lop": 7, "ten": "Nối câu cho liền mạch", "file": "lop-7/cd5.json" },
+    { "id": "cd6", "lop": 7, "ten": "Cảm nghĩ về bài thơ", "file": "lop-7/cd6.json" },
+    { "id": "cd7", "lop": 8, "ten": "Câu chủ đề của đoạn", "file": "lop-8/cd7.json" },
+    { "id": "cd8", "lop": 8, "ten": "Đoạn văn hoàn chỉnh", "file": "lop-8/cd8.json" }
+  ] } ] }

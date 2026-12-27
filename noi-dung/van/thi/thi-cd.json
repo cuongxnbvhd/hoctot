@@ -1,0 +1,174 @@
+{
+  "id": "thi-cd", "ten": "Bài thi Từ câu đến đoạn",
+  "de": [
+    { "tu": ["cd1"], "cau": [1, 1, 0] },
+    { "tu": ["cd2"], "cau": [1, 1, 0] },
+    { "tu": ["cd3"], "cau": [1, 1, 0] },
+    { "tu": ["cd4"], "cau": [1, 1, 0] },
+    { "tu": ["cd5"], "cau": [1, 2, 0] },
+    { "tu": ["cd6"], "cau": [1, 1, 0] },
+    { "tu": ["cd7"], "cau": [0, 2, 1] },
+    { "tu": ["cd8"], "cau": [0, 1, 1] },
+    { "tu": ["thi-cd"], "cau": [0, 0, 2] }
+  ],
+  "y": [
+    {
+      "id": "a", "ten": "Sửa câu, nối câu",
+      "ghi_nho": [
+        "Hết lặp rồi vẫn phải xem **chữ nối** có hợp không.",
+        "Đang hồi hộp thì **cho thấy** tay, chân, mặt, đừng chỉ báo tin.",
+        "Trong ngoặc kép chỉ có lời người ta nói, hoặc chữ của bài thơ."
+      ],
+      "cau": [
+        { "id": "a1", "dang": "chon", "muc": 3, "de": "Cách viết nào vừa **hết lặp**, vừa **nối đúng**?\n\"Bà trồng rau. Bà trồng rau không phun thuốc. Nhà nào cũng thích mua rau của bà.\"",
+          "dung": "Bà trồng rau không phun thuốc. Vì vậy, nhà nào cũng thích mua.",
+          "nhieu": [{ "c": "Bà trồng rau không phun thuốc. Tuy nhiên, nhà nào cũng thích mua.", "vi": "Hết lặp rồi, nhưng rau sạch thì người ta thích, có gì ngược đâu em." }, { "c": "Bà trồng rau. Bà trồng rau không phun thuốc. Vì vậy, nhà nào cũng thích.", "vi": "Nối đúng rồi, nhưng \"bà trồng rau\" vẫn lặp nguyên hai lần." }],
+          "goi_y": ["Bỏ câu còn lặp trước.", "Hai câu còn lại khác nhau ở chữ nối: câu sau là kết quả hay là điều ngược lại?"],
+          "giai": ["Gộp hai câu đầu làm một là hết lặp.", "Rau sạch nên ai cũng thích mua: kết quả, dùng \"vì vậy\"."],
+          "khac": [
+            { "de": "Cách viết nào vừa **hết lặp**, vừa **nối đúng**?\n\"Nam có quả bóng. Quả bóng đã cũ. Quả bóng vẫn nảy rất tốt.\"",
+              "dung": "Nam có quả bóng đã cũ. Tuy nhiên, nó vẫn nảy rất tốt.",
+              "nhieu": [{ "c": "Nam có quả bóng đã cũ. Vì vậy, nó vẫn nảy rất tốt.", "vi": "Hết lặp rồi, nhưng bóng cũ đâu có làm cho nó nảy tốt." }, { "c": "Nam có quả bóng. Quả bóng đã cũ. Tuy nhiên, quả bóng vẫn nảy rất tốt.", "vi": "Nối đúng rồi, nhưng \"quả bóng\" vẫn lặp tới ba lần." }],
+              "goi_y": ["Bỏ câu còn lặp trước.", "Hai câu còn lại khác nhau ở chữ nối: câu sau là kết quả hay là điều ngược lại?"],
+              "giai": ["Gộp hai câu đầu, rồi thay \"quả bóng\" bằng \"nó\".", "Cũ mà vẫn nảy tốt: ngược nhau, dùng \"tuy nhiên\"."] },
+            { "de": "Cách viết nào vừa **hết lặp**, vừa **nối đúng**?\n\"Hà học đàn. Hà học đàn từ năm sáu tuổi. Hà đàn được nhiều bài khó.\"",
+              "dung": "Hà học đàn từ năm sáu tuổi. Vì vậy, bạn ấy đàn được nhiều bài khó.",
+              "nhieu": [{ "c": "Hà học đàn từ năm sáu tuổi. Tuy nhiên, bạn ấy đàn được nhiều bài khó.", "vi": "Hết lặp rồi, nhưng học lâu thì đàn giỏi, có gì ngược đâu em." }, { "c": "Hà học đàn. Hà học đàn từ năm sáu tuổi. Vì vậy, Hà đàn được nhiều bài khó.", "vi": "Nối đúng rồi, nhưng \"Hà học đàn\" vẫn lặp nguyên hai lần." }],
+              "goi_y": ["Bỏ câu còn lặp trước.", "Hai câu còn lại khác nhau ở chữ nối: câu sau là kết quả hay là điều ngược lại?"],
+              "giai": ["Gộp hai câu đầu, rồi thay \"Hà\" bằng \"bạn ấy\".", "Học lâu nên đàn giỏi: kết quả, dùng \"vì vậy\"."] }
+          ] },
+        { "id": "a2", "dang": "ghep-cau", "muc": 3, "de": "Ghép một câu **cho thấy** Minh lo, có cả phần **lúc nào**. Thừa **hai** mảnh.",
+          "manh": ["lúc cô trả bài,", "Minh", "cúi gằm mặt", "xuống bàn"],
+          "cach": ["Minh | cúi gằm mặt | xuống bàn | lúc cô trả bài", "Minh | lúc cô trả bài | cúi gằm mặt | xuống bàn"],
+          "thua": [{ "c": "rất là lo lắng", "vi": "Mảnh này chỉ báo tin. Cúi gằm mặt là đủ thấy lo rồi em." }, { "c": "cái bảng đen", "vi": "Cái bảng thì làm gì có mặt mà cúi hả em." }],
+          "goi_y": ["Mảnh nào chỉ báo tin thì bỏ.", "Ai cúi mặt? Cúi lúc nào?"],
+          "giai": ["Lúc nào: lúc cô trả bài. Ai: Minh.", "Cúi gằm mặt xuống bàn: không cần chữ \"lo\" nữa."],
+          "khac": [
+            { "de": "Ghép một câu **cho thấy** bà mừng, có cả phần **lúc nào**. Thừa **hai** mảnh.",
+              "manh": ["vừa thấy cháu,", "bà", "chạy ra", "tận cổng"],
+              "cach": ["bà | vừa thấy cháu | chạy ra | tận cổng"],
+              "thua": [{ "c": "rất là vui mừng", "vi": "Mảnh này chỉ báo tin. Chạy ra tận cổng là đủ thấy mừng rồi em." }, { "c": "cái nón lá", "vi": "Cái nón thì làm sao chạy ra cổng được em." }],
+              "goi_y": ["Mảnh nào chỉ báo tin thì bỏ.", "Ai chạy ra? Ra lúc nào?"],
+              "giai": ["Lúc nào: vừa thấy cháu. Ai: bà.", "Chạy ra tận cổng: không cần chữ \"vui mừng\" nữa."] }
+          ] },
+        { "id": "a3", "dang": "tim-loi", "muc": 3, "khong_kiem": true, "de": "Đoạn cảm nghĩ này có một câu **đặt dấu sai**. Câu nào?",
+          "dong": ["Bài Cảnh khuya của Hồ Chí Minh tả một đêm trăng.", "Em thích nhất chữ \"tiếng hát xa\".", "\"Chữ ấy làm em như nghe thấy con suối.\"", "Nó làm em nhớ đêm cắm trại cùng lớp."],
+          "sai": 2,
+          "sua": "Chữ ấy làm em như nghe thấy con suối.",
+          "vi": ["Câu này không có chữ nào chép từ bài thơ, không cần ngoặc kép.", "\"Tiếng hát xa\" là chữ của bài thơ, đặt trong ngoặc kép là đúng.", null, "Câu này kể chuyện của người viết, không cần ngoặc kép."],
+          "goi_y": ["Trong ngoặc kép chỉ được có chữ của bài thơ."],
+          "giai": ["Câu này là lời của người viết, không phải chữ của bài thơ.", "Bỏ ngoặc kép đi là đúng."],
+          "khac": [
+            { "de": "Đoạn kể này có một câu **đặt dấu sai**. Câu nào?",
+              "dong": ["Chiều qua, em làm đổ lọ mực ra bàn.", "Mẹ hỏi con có bị bẩn áo không?", "Em lí nhí: \"Con xin lỗi mẹ.\"", "Cuối cùng, hai mẹ con cùng lau bàn."],
+              "sai": 1,
+              "sua": "Mẹ hỏi: \"Con có bị bẩn áo không?\"",
+              "vi": ["\"Chiều qua\" là lúc nào, sau nó có dấu phẩy, đúng rồi.", null, "Lời em nói đứng sau dấu hai chấm, trong ngoặc kép, đúng rồi.", "\"Cuối cùng\" là biển chỉ đường, sau nó có dấu phẩy, đúng rồi."],
+              "goi_y": ["Câu nào có lời người khác nói mà thiếu dấu?"],
+              "giai": ["\"Con có bị bẩn áo không?\" là lời mẹ nói.", "Lời nói đặt sau dấu hai chấm, trong ngoặc kép."] }
+          ] },
+        { "id": "a4", "dang": "chon", "muc": 3, "de": "Đoạn kể: \"Tối qua, em ở nhà một mình. Bỗng nhiên, đèn tắt phụt.\"\nViết tiếp câu nào hay nhất?",
+          "dung": "Em ngồi im thin thít, hai tay ôm chặt cái gối.",
+          "nhieu": [{ "c": "Em rất là sợ, sợ vô cùng.", "vi": "Đúng chỗ rồi, nhưng câu này chỉ báo tin, chưa cho thấy em sợ ra sao." }, { "c": "Hôm ấy, em vừa ăn cơm xong.", "vi": "Đèn đã tắt rồi mà lại quay về lúc ăn cơm, chuyện không đi tiếp được." }],
+          "goi_y": ["Câu ấy phải đi tiếp chuyện, và cho thấy cảm xúc, chứ không báo tin."],
+          "giai": ["Đang có chuyện thì kể tiếp mình ra sao, làm gì.", "Ngồi im, ôm chặt gối: nhìn là biết đang sợ."],
+          "khac": [
+            { "de": "Đoạn kể: \"Giờ ra chơi, lớp em đá cầu. Bỗng nhiên, quả cầu rơi trúng cặp kính của thầy.\"\nViết tiếp câu nào hay nhất?",
+              "dung": "Cả bọn đứng khựng lại, mặt đứa nào cũng tái đi.",
+              "nhieu": [{ "c": "Cả bọn rất là lo lắng.", "vi": "Đúng chỗ rồi, nhưng câu này chỉ báo tin, chưa cho thấy cả bọn lo ra sao." }, { "c": "Đầu tiên, lớp em chia làm hai đội.", "vi": "Cầu đã rơi rồi mà lại quay về lúc chia đội, chuyện không đi tiếp được." }],
+              "goi_y": ["Câu ấy phải đi tiếp chuyện, và cho thấy cảm xúc, chứ không báo tin."],
+              "giai": ["Đang có chuyện thì kể tiếp mọi người ra sao, làm gì.", "Đứng khựng, mặt tái đi: nhìn là biết đang lo."] },
+            { "de": "Đoạn kể: \"Chiều qua, em với Nam ra sông câu cá. Bỗng nhiên, cần câu của Nam cong vút.\"\nViết tiếp câu nào hay nhất?",
+              "dung": "Nam bặm môi, hai chân ghì chặt xuống bờ.",
+              "nhieu": [{ "c": "Nam cảm thấy vô cùng hồi hộp.", "vi": "Đúng chỗ rồi, nhưng câu này chỉ báo tin, chưa cho thấy Nam hồi hộp ra sao." }, { "c": "Trước đó, hai đứa đào giun ngoài vườn.", "vi": "Cá đã cắn câu mà lại quay về lúc đào giun, chuyện không đi tiếp được." }],
+              "goi_y": ["Câu ấy phải đi tiếp chuyện, và cho thấy cảm xúc, chứ không báo tin."],
+              "giai": ["Đang có chuyện thì kể tiếp Nam ra sao, làm gì.", "Bặm môi, ghì chặt chân: nhìn là biết đang hồi hộp."] }
+          ] }
+      ]
+    },
+    {
+      "id": "b", "ten": "Nhận ra và xây đoạn",
+      "ghi_nho": [
+        "Câu gom ý phải đủ hai điều: **ô vừa** và **chữ nối đúng**.",
+        "Ví dụ phải **khớp** với câu đứng trước nó. Câu Đáp thì bắt đầu bằng **\"Nhưng\"**.",
+        "Câu Kết quay về đúng ý ban đầu."
+      ],
+      "cau": [
+        { "id": "b1", "dang": "chon", "muc": 3, "de": "Đoạn **quy nạp** này thiếu câu cuối. Câu nào vừa **che đủ** cả đoạn, vừa **nối đúng**?",
+          "hinh": { "loai": "vo", "dong": ["Nam nhặt vỏ hộp sữa ở cổng trường.", "Nam lau bảng dù không tới lượt trực nhật.", "Nam còn tưới cây mỗi sáng thứ Hai.", "……"] },
+          "dung": "Như vậy, Nam coi trường như nhà mình.",
+          "nhieu": [{ "c": "Tuy nhiên, Nam coi trường như nhà mình.", "vi": "Ô vừa rồi, nhưng \"tuy nhiên\" là để nói ngược lại, không gom ý được." }, { "c": "Như vậy, Nam rất chăm tưới cây.", "vi": "Chữ nối đúng rồi, nhưng ô bé quá, chỉ che được chuyện tưới cây." }],
+          "goi_y": ["Xét chữ nối trước: gom ý thì dùng chữ nào?", "Rồi xem ô nào che vừa cả ba câu."],
+          "giai": ["Gom ý: \"như vậy\".", "Nhặt rác, lau bảng, tưới cây: Nam lo cho trường như lo cho nhà."],
+          "khac": [
+            { "hinh": { "loai": "vo", "dong": ["Áo mưa của bác Tư dán băng keo chằng chịt.", "Đôi ủng thủng cả hai mũi.", "Chiếc xe đạp thì mất cả phanh lẫn chuông.", "……"] },
+              "dung": "Tóm lại, đồ của bác Tư cái nào cũng cũ mèm.",
+              "nhieu": [{ "c": "Chẳng hạn, đồ của bác Tư cái nào cũng cũ mèm.", "vi": "Ô vừa rồi, nhưng \"chẳng hạn\" là để đưa ví dụ, không gom ý được." }, { "c": "Tóm lại, đôi ủng của bác Tư cũ lắm rồi.", "vi": "Chữ nối đúng rồi, nhưng ô bé quá, chỉ che được đôi ủng." }],
+              "goi_y": ["Xét chữ nối trước: gom ý thì dùng chữ nào?", "Rồi xem ô nào che vừa cả ba câu."],
+              "giai": ["Gom ý: \"tóm lại\".", "Áo mưa, ủng, xe đạp: cái nào cũng cũ."] },
+            { "hinh": { "loai": "vo", "dong": ["Tiếng rao bánh mì vọng vào từ đầu ngõ.", "Chị hàng xóm hát theo cái đài.", "Trên gác, ai đó tập đàn tính tang.", "……"] },
+              "dung": "Như vậy, cái ngõ nhỏ chẳng lúc nào im tiếng.",
+              "nhieu": [{ "c": "Ngoài ra, cái ngõ nhỏ chẳng lúc nào im tiếng.", "vi": "Ô vừa rồi, nhưng \"ngoài ra\" là để thêm ý, không gom ý được." }, { "c": "Như vậy, chị hàng xóm rất hay hát.", "vi": "Chữ nối đúng rồi, nhưng ô bé quá, chỉ che được chị hàng xóm." }],
+              "goi_y": ["Xét chữ nối trước: gom ý thì dùng chữ nào?", "Rồi xem ô nào che vừa cả ba câu."],
+              "giai": ["Gom ý: \"như vậy\".", "Tiếng rao, tiếng hát, tiếng đàn: ngõ lúc nào cũng có tiếng."] }
+          ] },
+        { "id": "b2", "dang": "tim-loi", "muc": 3, "khong_kiem": true, "de": "Đoạn này có một câu **không ăn khớp** với câu đứng ngay trước nó. Câu nào?",
+          "dong": ["Lớp em nên đặt vài chậu cây ở cửa sổ.", "Có cây thì lớp vừa mát vừa đỡ bụi.", "Chẳng hạn, lớp bên đặt hai chậu, trưa đỡ nóng hẳn.", "Có người cho rằng tưới cây thì mất công.", "Vì vậy, mỗi ngày chỉ cần một bạn tưới là xong."],
+          "sai": 4,
+          "sua": "**Nhưng** mỗi ngày chỉ cần một bạn tưới là xong.",
+          "vi": ["Đây là câu Ý, đứng đầu đoạn.", "Đây là câu Lí, nói vì sao nên có cây.", "Lớp bên đỡ nóng: ví dụ này khớp với câu Lí.", "Đây là câu Khác, nói hộ bên kia.", null],
+          "goi_y": ["Đọc từng câu cùng với câu trước nó. Chữ nối có hợp không? Chuyện kể có khớp không?"],
+          "giai": ["Câu trước nói mất công, câu này cãi lại: chẳng mất công mấy.", "Đáp lại thì phải dùng \"nhưng\"."],
+          "khac": [
+            { "dong": ["Em nghĩ học sinh nên ngủ sớm.", "Ngủ sớm thì sáng dậy tỉnh táo.", "Chẳng hạn, nhà em có cái đồng hồ báo thức màu đỏ.", "Có người cho rằng ngủ sớm thì phí thời gian.", "Nhưng dậy sớm hơn thì vẫn đủ giờ học bài."],
+              "sai": 2,
+              "sua": "Chẳng hạn, hôm ngủ từ chín giờ, em dậy trước cả chuông.",
+              "vi": ["Đây là câu Ý, đứng đầu đoạn.", "Đây là câu Lí, nói vì sao nên ngủ sớm.", null, "Đây là câu Khác, nói hộ bên kia.", "Đây là câu Đáp, có chữ \"nhưng\", khớp rồi."],
+              "goi_y": ["Đọc từng câu cùng với câu trước nó. Chữ nối có hợp không? Chuyện kể có khớp không?"],
+              "giai": ["Cái đồng hồ màu đỏ thì chẳng cho thấy ngủ sớm dậy tỉnh táo.", "Ví dụ phải khớp với câu Lí đứng trước."] }
+          ] },
+        { "id": "b3", "dang": "sap-xep", "muc": 3, "de": "Xếp thành đoạn kể theo đúng thứ tự, **ý rút ra** đứng cuối đoạn.",
+          "buoc": ["Hôm ấy, em đi chợ mua trứng cho mẹ.", "Về tới ngõ, em vấp phải hòn gạch, túi trứng rơi bộp xuống đất.", "Em đứng chết lặng, tay chân thừa thãi.", "Mẹ chạy ra, nhìn em trước rồi mới nhìn túi trứng.", "Từ hôm đó, em hiểu mẹ lo cho em hơn mọi thứ."],
+          "goi_y": ["Tìm câu nói lúc nào, ở đâu, đi đâu cho lên đầu.", "Câu nào nói điều mình hiểu ra sau cả chuyện?"],
+          "giai": ["Mở đầu, có chuyện, em ra sao, mẹ làm gì.", "Câu \"em hiểu…\" gom cả chuyện lại nên đứng cuối."],
+          "khac": [
+            { "buoc": ["Đầu năm, bố cho em một con lợn đất.", "Từ hôm ấy, có đồng lẻ nào em cũng nhét vào lợn.", "Có hôm thèm kem quá, em vẫn đi thẳng qua quán.", "Cuối năm đập lợn, em đủ tiền mua đôi giày.", "Như vậy, để dành từng chút một thì rồi cũng được việc lớn."],
+              "goi_y": ["Tìm câu nói lúc nào, ở đâu, đi đâu cho lên đầu.", "Câu nào nói điều mình hiểu ra sau cả chuyện?"],
+              "giai": ["Có lợn, nhét tiền, nhịn kem, rồi mới đập lợn.", "Câu \"Như vậy…\" gom cả chuyện lại nên đứng cuối."] }
+          ] },
+        { "id": "b4", "dang": "chon", "muc": 3, "de": "Đoạn tả này thiếu **câu chủ đề** ở đầu. Câu nào là cái ô vừa?",
+          "hinh": { "loai": "vo", "dong": ["……", "Dao thớt lách cách từ năm giờ sáng.", "Mùi hành phi bay ra tận ngõ.", "Mấy bác tay làm, mắt cay xè vì khói."] },
+          "dung": "Nhà có cỗ, gian bếp bận rộn từ sớm.",
+          "nhieu": [{ "c": "Gian bếp hôm nay thơm mùi hành.", "vi": "Ô bé quá, chỉ che được mùi hành." }, { "c": "Sau đây em xin tả gian bếp nhà em.", "vi": "Câu này mới báo tên, chưa nói gian bếp thế nào." }],
+          "goi_y": ["Bỏ câu mới báo tên, chưa nêu ý.", "Rồi xem ô nào che được cả tiếng, cả mùi, cả hình."],
+          "giai": ["Tiếng dao thớt, mùi hành, khói cay mắt: đều cho thấy bếp đang bận."],
+          "khac": [
+            { "hinh": { "loai": "vo", "dong": ["……", "Quạt chạy ù ù mà áo vẫn ướt đẫm.", "Nhựa đường mềm ra, dính cả vào dép.", "Con mèo nằm thượt trên nền gạch."] },
+              "dung": "Hôm ấy, trời nóng như đổ lửa.",
+              "nhieu": [{ "c": "Hôm ấy, nhựa đường rất mềm.", "vi": "Ô bé quá, chỉ che được chuyện nhựa đường." }, { "c": "Đoạn văn này em tả một ngày hè.", "vi": "Câu này mới báo tên, chưa nói ngày hè ấy thế nào." }],
+              "goi_y": ["Bỏ câu mới báo tên, chưa nêu ý.", "Rồi xem ô nào che được cả tiếng, cả mùi, cả hình."],
+              "giai": ["Áo ướt, nhựa đường mềm, mèo nằm thượt: đều cho thấy trời rất nóng."] },
+            { "hinh": { "loai": "vo", "dong": ["……", "Trống múa lân thùng thùng từ đầu xóm.", "Mùi bánh nướng bay khắp sân đình.", "Đèn ông sao lắc lư, đỏ cả ngõ."] },
+              "dung": "Đêm Trung thu, xóm em rộn ràng quá.",
+              "nhieu": [{ "c": "Đêm Trung thu, xóm em có múa lân.", "vi": "Ô bé quá, chỉ che được tiếng trống lân." }, { "c": "Em xin kể về đêm Trung thu ở xóm em.", "vi": "Câu này mới báo tên, chưa nói đêm ấy thế nào." }],
+              "goi_y": ["Bỏ câu mới báo tên, chưa nêu ý.", "Rồi xem ô nào che được cả tiếng, cả mùi, cả hình."],
+              "giai": ["Tiếng trống, mùi bánh, ánh đèn: đều cho thấy xóm rộn ràng."] }
+          ] },
+        { "id": "b5", "dang": "ghep-cau", "muc": 3, "de": "Ý ban đầu là: \"Nên đọc sách mỗi tối.\"\nGhép câu **Kết** cho đoạn. Thừa **hai** mảnh.",
+          "manh": ["vì vậy,", "mỗi tối", "em", "đọc vài trang sách"],
+          "cach": ["vì vậy, | em | đọc vài trang sách | mỗi tối", "vì vậy, | em | mỗi tối | đọc vài trang sách"],
+          "thua": [{ "c": "tuy nhiên,", "vi": "\"Tuy nhiên\" để nói ngược lại, mà câu Kết thì phải chốt đúng ý ban đầu." }, { "c": "cất hết sách đi", "vi": "Thế là tự cãi mình rồi. Ý ban đầu là nên đọc sách cơ mà." }],
+          "goi_y": ["Câu Kết dùng chữ nối nào?", "Câu Kết phải quay về đúng ý ban đầu."],
+          "giai": ["Chữ chốt lại: vì vậy.", "Quay về đúng ý: tối nào cũng đọc sách."],
+          "khac": [
+            { "de": "Ý ban đầu là: \"Nên đi bộ tới trường.\"\nGhép câu **Kết** cho đoạn. Thừa **hai** mảnh.",
+              "manh": ["vì vậy,", "sáng nào", "em", "cũng đi bộ"],
+              "cach": ["vì vậy, | em | sáng nào | cũng đi bộ"],
+              "thua": [{ "c": "chẳng hạn,", "vi": "\"Chẳng hạn\" để đưa ví dụ, mà câu Kết thì phải chốt lại ý ban đầu." }, { "c": "cũng đòi bố chở", "vi": "Thế là tự cãi mình rồi. Ý ban đầu là nên đi bộ cơ mà." }],
+              "goi_y": ["Câu Kết dùng chữ nối nào?", "Câu Kết phải quay về đúng ý ban đầu."],
+              "giai": ["Chữ chốt lại: vì vậy.", "Quay về đúng ý: sáng nào cũng đi bộ."] }
+          ] }
+      ]
+    }
+  ]
+}

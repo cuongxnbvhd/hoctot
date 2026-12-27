@@ -1,0 +1,377 @@
+{
+  "id": "cd2", "ten": "Câu đủ ý, đúng dấu", "lop": 6, "sgk": "Ngữ văn 6, tập một, Bài 3", "mo_ta": "Viết câu nào cũng đủ ai, làm gì. Chấm phẩy đúng chỗ để người đọc không hụt hơi.",
+  "y": [
+    {
+      "id": "a", "ten": "Câu phải có ai và làm gì",
+      "giang": [
+        { "noi": "Chào em! Sáng nay mẹ Nam thấy trên cửa tủ lạnh một mẩu giấy. Trên giấy có đúng năm chữ, mà mẹ đọc mãi không hiểu.", "bang": "**Con chó nhà bà Tư.**", "dang": "chao" },
+        { "noi": "Theo em, Nam định nói gì với mẹ?", "dang": "nghi", "doan": true, "chon": ["Con chó bị ốm", "Con chó vừa đẻ"], "dap": ["Có thể lắm. Mà cũng có thể là nó vừa đẻ, hay vừa tha mất dép của Nam. Mẹ chịu, không đoán nổi.", "Nghe vui đấy. Nhưng biết đâu là nó ốm, hay nó vừa tha mất dép của Nam. Mẹ chịu, không đoán nổi."] },
+        { "xoa": true, "noi": "Mẩu giấy mới có tên con chó, chưa nói nó làm sao. Nghe xong, ai cũng muốn hỏi lại: con chó nhà bà Tư làm sao?", "hinh": { "loai": "cau", "manh": [["Con chó nhà bà Tư", "con gì"], ["?", "làm sao?"]] } },
+        { "xoa": true, "noi": "Nam viết thêm mấy chữ nữa. Em đọc lại xem, giờ mẹ còn phải hỏi gì không?", "hinh": { "loai": "cau", "manh": [["Con chó nhà bà Tư", "con gì"], ["vừa đẻ năm con", "làm sao"]] }, "cho": 4 },
+        { "xoa": true, "noi": "Câu nào cũng phải có hai phần như thế. Phần nói ai, con gì, cái gì, sách gọi là chủ ngữ. Phần nói làm gì, thế nào, gọi là vị ngữ.", "hinh": { "loai": "cau", "manh": [["Con chó nhà bà Tư", "chủ ngữ"], ["vừa đẻ năm con", "vị ngữ"]] } },
+        { "xoa": true, "noi": "Em nhớ câu thần chú này là đủ: ai, làm gì. Viết xong một câu, em hỏi hai câu ấy. Trả lời được cả hai thì câu mới trọn.", "bang": "**Ai?** (con gì, cái gì)\n**Làm gì?** (làm sao, thế nào)" },
+        { "xoa": true, "noi": "Giờ cô viết thử về buổi sáng. Cô viết: sáng nay, trên đường tới trường. Em hỏi hai câu thần chú giúp cô nào.", "bang": "Sáng nay, trên đường tới trường.", "dang": "nghi", "cho": 5 },
+        { "xoa": true, "noi": "Chết thật, cô mới nói lúc nào, ở đâu. Chưa có ai, cũng chẳng có làm gì. Cô viết tiếp cho trọn câu đây.", "bang": "~~Sáng nay, trên đường tới trường.~~\nSáng nay, trên đường tới trường, **em gặp Nam**." },
+        { "xoa": true, "noi": "Có chữ khi, chữ lúc đứng đầu thì càng dễ mắc. Đọc tới dấu chấm mà vẫn thấy hụt, như đang xem phim thì mất điện.", "bang": "~~Khi em mở cửa ra.~~\nKhi em mở cửa ra, **con mèo vọt vào**." },
+        { "xoa": true, "noi": "Đến lượt em. Trong ba câu này, câu nào đủ cả ai lẫn làm gì?", "bang": "Câu nào **trọn vẹn**?", "chon": ["Những quyển truyện trên giá sách.", "Vào một buổi chiều mưa to.", "Hà cất ô vào góc lớp."], "dung": 2, "khen": "Chuẩn luôn! Ai? Hà. Làm gì? Cất ô vào góc lớp. Hỏi câu nào cũng trả lời được ngay.", "khen_lai": "Em tìm lại đúng rồi. Hà là ai, cất ô là làm gì, đủ cả hai phần.", "sua": ["Mới có những quyển truyện thôi. Chúng làm sao, rơi xuống hay bị rách? Em tìm câu nói trọn hơn xem.", "Câu này mới cho biết lúc nào. Chiều mưa ấy có ai, làm gì đâu em. Em xem lại hai câu kia nhé.", null] },
+        { "xoa": true, "noi": "Còn một lỗi ngược lại: quên mất ai. Nghe câu này, mình biết có chuyện, mà không biết người nào bị mắng.", "bang": "~~Bị mẹ mắng một trận.~~\n**Nam** bị mẹ mắng một trận.", "dang": "nghi" },
+        { "xoa": true, "noi": "Vậy là em có cái để soi mọi câu rồi. Viết xong, hỏi ai, hỏi làm gì. Thiếu bên nào thì thêm bên ấy.", "bang": "**Ai? + Làm gì?**\nđủ cả hai rồi mới chấm câu", "dang": "mung" }
+      ],
+      "ghi_nho": [
+        "Câu trọn vẹn phải trả lời được hai câu hỏi: **ai?** và **làm gì?** (hoặc làm sao, thế nào).",
+        "Phần nói ai, con gì, cái gì là **chủ ngữ**. Phần nói làm gì, thế nào là **vị ngữ**.",
+        "\"Khi em về tới nhà\" mới nói lúc nào, chưa phải một câu."
+      ],
+      "cau": [
+        { "id": "a1", "dang": "chon", "muc": 1, "de": "Câu nào đủ cả **ai** (con gì) và **làm gì**?",
+          "dung": "Bà ngoại rán đậu.",
+          "nhieu": [{ "c": "Cái chảo mới của bà.", "vi": "Mới có tên cái chảo, chưa biết nó làm sao." }, { "c": "Vào bữa cơm tối qua.", "vi": "Câu này chỉ nói lúc nào, chưa có ai, cũng chưa có làm gì." }],
+          "goi_y": ["Với từng câu, em hỏi: ai, cái gì? Rồi hỏi tiếp: làm gì, thế nào?"],
+          "giai": ["Ai? Bà ngoại. Làm gì? Rán đậu.", "Hỏi câu nào cũng trả lời được, nên câu trọn vẹn."],
+          "khac": [
+            { "dung": "Con gà trống nhảy lên mái bếp.",
+              "nhieu": [{ "c": "Con gà trống của ông nội.", "vi": "Mới có tên con gà, chưa biết nó làm gì." }, { "c": "Trên mái bếp nhà ông nội.", "vi": "Câu này chỉ nói ở đâu, chưa có con gì, cũng chưa có làm gì." }],
+              "goi_y": ["Với từng câu, em hỏi: ai, cái gì? Rồi hỏi tiếp: làm gì, thế nào?"],
+              "giai": ["Con gì? Con gà trống. Làm gì? Nhảy lên mái bếp.", "Hỏi câu nào cũng trả lời được, nên câu trọn vẹn."] },
+            { "dung": "Hà đang dán lại bìa sách.",
+              "nhieu": [{ "c": "Quyển sách bìa xanh của Hà.", "vi": "Mới có tên quyển sách, chưa biết nó làm sao." }, { "c": "Trong ngăn bàn của Hà.", "vi": "Câu này chỉ nói ở đâu, chưa có ai, cũng chưa có làm gì." }],
+              "goi_y": ["Với từng câu, em hỏi: ai, cái gì? Rồi hỏi tiếp: làm gì, thế nào?"],
+              "giai": ["Ai? Hà. Làm gì? Đang dán lại bìa sách.", "Hỏi câu nào cũng trả lời được, nên câu trọn vẹn."] }
+          ] },
+        { "id": "a2", "dang": "ghep", "muc": 1, "de": "Nối phần **ai, cái gì** với phần **làm gì, thế nào** cho hợp.",
+          "cap": [["Chiếc quạt cũ", "kêu cọt kẹt suốt đêm."], ["Đàn kiến", "tha hạt cơm về tổ."], ["Bác bảo vệ", "đánh trống vào lớp."], ["Nồi canh chua", "bốc hơi nghi ngút."]],
+          "goi_y": ["Đọc liền cả câu lên. Nghe buồn cười là chưa đúng."],
+          "giai": ["Cái gì kêu cọt kẹt? Chiếc quạt cũ. Cái gì bốc hơi? Nồi canh chua.", "Con gì tha hạt cơm? Đàn kiến. Ai đánh trống? Bác bảo vệ."],
+          "khac": [
+            { "cap": [["Con diều giấy", "mắc trên ngọn cây."], ["Chú thợ điện", "leo lên cột sửa dây."], ["Đôi dép", "đứt mất một quai."], ["Cái ao sau nhà", "cạn trơ cả đáy."]],
+              "goi_y": ["Đọc liền cả câu lên. Nghe buồn cười là chưa đúng."],
+              "giai": ["Cái gì mắc trên ngọn cây? Con diều giấy. Cái gì đứt quai? Đôi dép.", "Ai leo lên cột? Chú thợ điện. Cái gì cạn trơ đáy? Cái ao."] }
+          ] },
+        { "id": "a3", "dang": "chon", "muc": 2, "de": "Câu nào **chưa trọn**, đọc tới dấu chấm vẫn thấy hụt?",
+          "dung": "Khi tiếng trống tan học vang lên.",
+          "nhieu": [{ "c": "Tiếng trống tan học vang lên.", "vi": "Cái gì? Tiếng trống tan học. Làm sao? Vang lên. Câu này trọn rồi." }, { "c": "Cả lớp ùa ra cổng.", "vi": "Ai? Cả lớp. Làm gì? Ùa ra cổng. Câu này trọn rồi." }],
+          "goi_y": ["Với từng câu, em hỏi: ai, cái gì? Rồi hỏi tiếp: làm gì, thế nào?"],
+          "giai": ["Chữ \"khi\" đứng đầu làm cả câu chỉ còn nói lúc nào.", "Phải viết tiếp: \"Khi tiếng trống tan học vang lên, **cả lớp ùa ra cổng**.\""],
+          "khac": [
+            { "dung": "Lúc mẹ đang phơi quần áo.",
+              "nhieu": [{ "c": "Mẹ đang phơi quần áo.", "vi": "Ai? Mẹ. Làm gì? Đang phơi quần áo. Câu này trọn rồi." }, { "c": "Trời bỗng đổ mưa.", "vi": "Cái gì? Trời. Làm sao? Bỗng đổ mưa. Câu này trọn rồi." }],
+              "goi_y": ["Với từng câu, em hỏi: ai, cái gì? Rồi hỏi tiếp: làm gì, thế nào?"],
+              "giai": ["Chữ \"lúc\" đứng đầu làm cả câu chỉ còn nói lúc nào.", "Phải viết tiếp: \"Lúc mẹ đang phơi quần áo, **trời bỗng đổ mưa**.\""] },
+            { "dung": "Trên chiếc xe đạp cũ của bố.",
+              "nhieu": [{ "c": "Bố có một chiếc xe đạp cũ.", "vi": "Ai? Bố. Làm sao? Có một chiếc xe đạp cũ. Câu này trọn rồi." }, { "c": "Chiếc xe đạp của bố đã cũ.", "vi": "Cái gì? Chiếc xe đạp của bố. Thế nào? Đã cũ. Câu này trọn rồi." }],
+              "goi_y": ["Với từng câu, em hỏi: ai, cái gì? Rồi hỏi tiếp: làm gì, thế nào?"],
+              "giai": ["Chữ \"trên\" đứng đầu làm cả câu chỉ còn nói ở đâu.", "Phải viết tiếp: \"Trên chiếc xe đạp cũ của bố, **em ngồi hát suốt đường về**.\""] }
+          ] },
+        { "id": "a4", "dang": "ghep-cau", "muc": 2, "de": "Ghép thành một câu trọn vẹn. Có **một** mảnh thừa.",
+          "manh": ["khi trời tối,", "đàn vịt", "lạch bạch về chuồng"],
+          "cach": ["đàn vịt | lạch bạch về chuồng | khi trời tối", "đàn vịt | khi trời tối | lạch bạch về chuồng"],
+          "thua": [{ "c": "những quả trứng to", "vi": "Quả trứng thì làm sao mà lạch bạch về chuồng được em. Em tìm mảnh nói con gì biết đi." }],
+          "goi_y": ["Mảnh nào nói lúc nào? Mảnh nào nói làm gì?", "Còn lại hai mảnh. Mảnh nào làm được việc ấy?"],
+          "giai": ["Lúc nào: khi trời tối. Con gì: đàn vịt. Làm gì: lạch bạch về chuồng.", "\"Khi trời tối\" chưa đủ, phải có cả con gì và làm gì."],
+          "khac": [
+            { "manh": ["sáng sớm,", "ông nội", "tưới giàn mướp"],
+              "cach": ["ông nội | tưới giàn mướp | sáng sớm", "ông nội | sáng sớm | tưới giàn mướp"],
+              "thua": [{ "c": "cái gáo nhựa", "vi": "Cái gáo không tự tưới cây được em ạ. Em tìm mảnh nói ai tưới." }],
+              "goi_y": ["Mảnh nào nói lúc nào? Mảnh nào nói làm gì?", "Còn lại hai mảnh. Mảnh nào làm được việc ấy?"],
+              "giai": ["Lúc nào: sáng sớm. Ai: ông nội. Làm gì: tưới giàn mướp.", "\"Sáng sớm\" chưa đủ, phải có cả ai và làm gì."] },
+            { "manh": ["giờ ra chơi,", "Minh", "chạy xuống thư viện"],
+              "cach": ["Minh | chạy xuống thư viện | giờ ra chơi", "Minh | giờ ra chơi | chạy xuống thư viện"],
+              "thua": [{ "c": "quyển truyện dày", "vi": "Quyển truyện không tự chạy được em ạ. Em tìm mảnh nói ai chạy." }],
+              "goi_y": ["Mảnh nào nói lúc nào? Mảnh nào nói làm gì?", "Còn lại hai mảnh. Mảnh nào làm được việc ấy?"],
+              "giai": ["Lúc nào: giờ ra chơi. Ai: Minh. Làm gì: chạy xuống thư viện.", "\"Giờ ra chơi\" chưa đủ, phải có cả ai và làm gì."] }
+          ] },
+        { "id": "a5", "dang": "tim-loi", "muc": 2, "khong_kiem": true, "de": "Minh kể chuyện tối qua. Câu nào **chưa trọn**?",
+          "dong": ["Tối qua nhà em mất điện.", "Cả nhà ngồi quanh cây nến.", "Bóng của bố trên tường.", "Em cười tới đau cả bụng."],
+          "sai": 2,
+          "sua": "Bóng của bố trên tường **to như con gấu**.",
+          "vi": ["Cái gì? Nhà em. Làm sao? Mất điện. Câu này trọn rồi.", "Ai? Cả nhà. Làm gì? Ngồi quanh cây nến. Câu này trọn rồi.", null, "Ai? Em. Làm gì? Cười tới đau cả bụng. Câu này trọn rồi."],
+          "goi_y": ["Với từng câu, em hỏi: ai, cái gì? Rồi hỏi tiếp: làm gì, thế nào?"],
+          "giai": ["Cái gì? Bóng của bố trên tường. Nó làm sao thì câu chưa nói.", "Thêm phần làm sao vào là trọn: \"to như con gấu\"."],
+          "khac": [
+            { "de": "Hà kể chuyện đi chợ. Câu nào **chưa trọn**?",
+              "dong": ["Vào sáng Chủ nhật.", "Em theo bà ra chợ.", "Bà mua một mớ rau muống.", "Cô bán hàng cho em quả ổi."],
+              "sai": 0,
+              "sua": "Vào sáng Chủ nhật, **em dậy từ lúc trời còn tối**.",
+              "vi": [null, "Ai? Em. Làm gì? Theo bà ra chợ. Câu này trọn rồi.", "Ai? Bà. Làm gì? Mua một mớ rau muống. Câu này trọn rồi.", "Ai? Cô bán hàng. Làm gì? Cho em quả ổi. Câu này trọn rồi."],
+              "goi_y": ["Với từng câu, em hỏi: ai, cái gì? Rồi hỏi tiếp: làm gì, thế nào?"],
+              "giai": ["\"Vào sáng Chủ nhật\" mới cho biết lúc nào.", "Phải thêm ai, làm gì: \"em dậy từ lúc trời còn tối\"."] }
+          ] },
+        { "id": "a6", "dang": "chon", "muc": 3, "de": "Nam viết: \"Khi bố mở cửa bếp.\"\nViết lại thế nào thì câu mới **trọn vẹn**?",
+          "dung": "Khi bố mở cửa bếp, khói ùa ra mù mịt.",
+          "nhieu": [{ "c": "Khi bố mở cửa bếp vào tối hôm qua.", "vi": "Thêm \"tối hôm qua\" thì vẫn chỉ là lúc nào. Chuyện gì xảy ra lúc ấy, câu chưa nói." }, { "c": "Khi bố mở cái cửa bếp bằng gỗ đã cũ.", "vi": "Câu dài hơn, nhưng mới tả thêm cái cửa. Chuyện gì xảy ra lúc ấy, câu chưa nói." }],
+          "goi_y": ["Câu dài chưa chắc đã trọn. Khi bố mở cửa bếp thì có chuyện gì?"],
+          "giai": ["Cái gì? Khói. Làm gì? Ùa ra mù mịt.", "Hai câu kia dài ra mà vẫn chỉ nói lúc nào."],
+          "khac": [
+            { "de": "Hà viết: \"Lúc em đang ngủ trưa.\"\nViết lại thế nào thì câu mới **trọn vẹn**?",
+              "dung": "Lúc em đang ngủ trưa, chuông cửa reo inh ỏi.",
+              "nhieu": [{ "c": "Lúc em đang ngủ trưa trên chiếc võng ngoài hiên.", "vi": "Thêm chỗ ngủ thì vẫn chỉ là lúc nào. Chuyện gì xảy ra lúc ấy, câu chưa nói." }, { "c": "Lúc em đang ngủ trưa rất ngon và rất say.", "vi": "Câu dài hơn, nhưng mới tả thêm giấc ngủ. Chuyện gì xảy ra lúc ấy, câu chưa nói." }],
+              "goi_y": ["Câu dài chưa chắc đã trọn. Lúc em đang ngủ trưa thì có chuyện gì?"],
+              "giai": ["Cái gì? Chuông cửa. Làm gì? Reo inh ỏi.", "Hai câu kia dài ra mà vẫn chỉ nói lúc nào."] },
+            { "de": "Minh viết: \"Trên nóc tủ sách nhà Hà.\"\nViết lại thế nào thì câu mới **trọn vẹn**?",
+              "dung": "Trên nóc tủ sách nhà Hà, con mèo nằm ngủ khì.",
+              "nhieu": [{ "c": "Trên nóc tủ sách rất cao của nhà Hà.", "vi": "Cái tủ cao thêm thì vẫn chỉ là ở đâu. Trên ấy có gì, câu chưa nói." }, { "c": "Trên nóc cái tủ sách bằng gỗ lim nhà Hà.", "vi": "Câu dài hơn, nhưng mới tả thêm cái tủ. Trên ấy có gì, câu chưa nói." }],
+              "goi_y": ["Câu dài chưa chắc đã trọn. Trên nóc tủ ấy có con gì, cái gì, làm sao?"],
+              "giai": ["Con gì? Con mèo. Làm gì? Nằm ngủ khì.", "Hai câu kia dài ra mà vẫn chỉ nói ở đâu."] }
+          ] },
+        { "id": "a7", "dang": "chon", "muc": 3, "de": "Phần nào trong câu trả lời cho câu hỏi **ai, cái gì**?\nSáng nay, chiếc cặp mới của Nam rơi xuống nước.",
+          "dung": "chiếc cặp mới của Nam",
+          "nhieu": [{ "c": "Nam", "vi": "Nam là chủ chiếc cặp. Nhưng cái rơi xuống nước là chiếc cặp, Nam vẫn đứng trên bờ mà em." }, { "c": "sáng nay", "vi": "\"Sáng nay\" cho biết lúc nào, không phải cái gì rơi." }],
+          "goi_y": ["Tìm phần làm gì, làm sao trước đã.", "Rồi hỏi: cái gì làm việc ấy?"],
+          "giai": ["Làm sao? Rơi xuống nước. Cái gì rơi? Chiếc cặp mới của Nam.", "Chủ ngữ gồm cả cụm \"chiếc cặp mới của Nam\", không phải mỗi chữ \"Nam\"."],
+          "khac": [
+            { "de": "Phần nào trong câu trả lời cho câu hỏi **ai, cái gì**?\nTối qua, tiếng cười của Hà làm em bé thức giấc.",
+              "dung": "tiếng cười của Hà",
+              "nhieu": [{ "c": "Hà", "vi": "Hà là người cười. Nhưng cái làm em bé thức giấc là tiếng cười." }, { "c": "tối qua", "vi": "\"Tối qua\" cho biết lúc nào, không phải cái gì làm em bé thức." }],
+              "goi_y": ["Tìm phần làm gì, làm sao trước đã.", "Rồi hỏi: cái gì làm việc ấy?"],
+              "giai": ["Làm sao? Làm em bé thức giấc. Cái gì làm thế? Tiếng cười của Hà.", "Chủ ngữ gồm cả cụm \"tiếng cười của Hà\", không phải mỗi chữ \"Hà\"."] },
+            { "de": "Phần nào trong câu trả lời cho câu hỏi **ai, cái gì**?\nNgoài hiên, đôi ủng của bố dính đầy bùn.",
+              "dung": "đôi ủng của bố",
+              "nhieu": [{ "c": "bố", "vi": "Bố là chủ đôi ủng. Nhưng cái dính bùn là đôi ủng." }, { "c": "ngoài hiên", "vi": "\"Ngoài hiên\" cho biết ở đâu, không phải cái gì dính bùn." }],
+              "goi_y": ["Tìm phần làm gì, làm sao trước đã.", "Rồi hỏi: cái gì làm việc ấy?"],
+              "giai": ["Làm sao? Dính đầy bùn. Cái gì dính? Đôi ủng của bố.", "Chủ ngữ gồm cả cụm \"đôi ủng của bố\", không phải mỗi chữ \"bố\"."] }
+          ] },
+        { "id": "a8", "dang": "tim-loi", "muc": 3, "khong_kiem": true, "de": "Đoạn này có một câu **quên mất ai, cái gì**. Câu nào?",
+          "dong": ["Chiều qua, Nam và Minh đá bóng ngoài ngõ.", "Nam sút mạnh một cú.", "Bay thẳng vào chậu hoa nhà bác Tư.", "Hai bạn vội sang xin lỗi."],
+          "sai": 2,
+          "sua": "**Quả bóng** bay thẳng vào chậu hoa nhà bác Tư.",
+          "vi": ["Ai? Nam và Minh. Làm gì? Đá bóng ngoài ngõ. Câu này đủ.", "Ai? Nam. Làm gì? Sút mạnh một cú. Câu này đủ.", null, "Ai? Hai bạn. Làm gì? Vội sang xin lỗi. Câu này đủ."],
+          "goi_y": ["Câu nào đọc lên mà em phải hỏi lại: \"Cái gì cơ?\""],
+          "giai": ["Bay thẳng vào chậu hoa là làm gì. Còn cái gì bay thì câu không nói.", "Đọc nhanh, người ta tưởng Nam bay vào chậu hoa đấy."],
+          "khac": [
+            { "dong": ["Hôm qua, cả tổ em làm bánh trôi.", "Nổi lên trắng cả nồi.", "Hà vớt ra từng viên một.", "Minh ăn vụng mất hai viên."],
+              "sai": 1,
+              "sua": "**Bánh chín** nổi lên trắng cả nồi.",
+              "vi": ["Ai? Cả tổ em. Làm gì? Làm bánh trôi. Câu này đủ.", null, "Ai? Hà. Làm gì? Vớt ra từng viên một. Câu này đủ.", "Ai? Minh. Làm gì? Ăn vụng mất hai viên. Câu này đủ."],
+              "goi_y": ["Câu nào đọc lên mà em phải hỏi lại: \"Cái gì cơ?\""],
+              "giai": ["Nổi lên là làm gì. Còn cái gì nổi thì câu không nói.", "Đọc nhanh, người ta tưởng cả tổ nổi trong nồi đấy."] }
+          ] }
+      ]
+    },
+    {
+      "id": "b", "ten": "Dấu chấm, dấu phẩy đúng chỗ",
+      "giang": [
+        { "noi": "Em có hay viết một mạch dài, tới cuối trang mới nhớ ra dấu chấm không? Hôm nay cô với em chữa cho hết tật ấy.", "bang": "**Chấm ở đâu? Phẩy ở đâu?**", "dang": "chao" },
+        { "xoa": true, "noi": "Mời em đọc to đoạn này, đọc một hơi, không được nghỉ nhé. Nào, hít sâu vào!", "bang": "Chiều qua em đi đá bóng với Nam trời đổ mưa hai đứa chạy vào hiên nhà bác Tư bác cho mỗi đứa một bắp ngô", "cho": 8 },
+        { "noi": "Đọc xong, em thấy trong người thế nào?", "dang": "nghi", "doan": true, "chon": ["Hụt cả hơi", "Vẫn đọc được"], "dap": ["Cô cũng hụt hơi. Người chấm bài mà gặp cả trang như thế thì chỉ muốn đi ngủ thôi.", "Phổi em khoẻ thật. Nhưng người khác đọc thì rối, chẳng biết chuyện nào hết, chuyện nào mới bắt đầu."] },
+        { "xoa": true, "noi": "Cô gỡ nó ra nhé. Kể xong một việc thì chấm, rồi viết hoa, kể sang việc khác. Em đếm xem đoạn này có mấy việc?", "hinh": { "loai": "vo", "dong": ["Chiều qua, em đi đá bóng với Nam.", "Trời đổ mưa.", "Hai đứa chạy vào hiên nhà bác Tư.", "Bác cho mỗi đứa một bắp ngô."] }, "cho": 5 },
+        { "xoa": true, "noi": "Bốn việc, bốn dấu chấm. Đọc lại thì thở được rồi, mà nghe như đang xem phim, từng cảnh một.", "bang": "Hết một việc thì **chấm**.\nSau dấu chấm phải **viết hoa**." },
+        { "xoa": true, "noi": "Còn dấu phẩy là để nghỉ nhẹ, lúc câu chưa hết. Nó hay đứng ở ba chỗ. Chỗ thứ nhất: sau phần lúc nào, ở đâu nằm ở đầu câu.", "bang": "**Chiều qua,** em đi đá bóng.\n**Ngoài hiên,** gió thổi lạnh." },
+        { "xoa": true, "noi": "Chỗ thứ hai: giữa các thứ kể ra một loạt. Tới chữ và cuối cùng thì thôi, khỏi phẩy.", "bang": "Mẹ mua **cá, rau, đậu và trứng**." },
+        { "xoa": true, "noi": "Chỗ thứ ba: giữa hai nửa của một câu dài. Nửa trước nói lí do, nửa sau nói kết quả, ở giữa mình nghỉ một nhịp.", "bang": "**Vì trời mưa,** trận bóng phải hoãn." },
+        { "xoa": true, "noi": "Phẩy sai một chỗ là ra chuyện khác hẳn. Chuyện kể rằng có người xin mổ con bò, trên giấy trả lời chỉ có một câu, quên dấu phẩy.", "bang": "**Bò cày không được thịt.**", "dang": "nghi", "cho": 5 },
+        { "xoa": true, "noi": "Đặt dấu phẩy trước chữ thịt thì con bò mất mạng. Đặt sau chữ cày thì con bò được sống. Đúng một cái dấu thôi đấy.", "cot": ["**Mổ bò**\nBò cày không được, thịt.", "**Tha bò**\nBò cày, không được thịt."] },
+        { "xoa": true, "noi": "Đến lượt em. Câu này phải đặt dấu phẩy ở chỗ nào?", "bang": "Sáng sớm bà ra vườn hái rau.", "chon": ["Sau chữ \"sớm\"", "Sau chữ \"bà\"", "Sau chữ \"vườn\""], "dung": 0, "khen": "Tai em nghe tốt lắm! Sáng sớm là lúc nào, đứng ở đầu câu, nghỉ nhẹ một cái rồi mới tới bà.", "khen_lai": "Lần này thì đúng chỗ rồi. Phần lúc nào đứng đầu câu, ngay sau nó là dấu phẩy.", "sua": [null, "Đừng tách bà ra khỏi việc bà làm em ạ. Phần lúc nào ở đầu câu gồm mấy chữ, em xem lại nhé.", "Ra vườn hái rau là một việc liền nhau, ngắt ở đó nghe cụt. Em tìm phần lúc nào ở đầu câu xem."] },
+        { "xoa": true, "noi": "Dặn em lỗi hay gặp nhất: hết việc rồi mà vẫn cứ phẩy. Phẩy tới cuối trang, người đọc chẳng biết bao giờ mới được nghỉ.", "bang": "~~Em về nhà, trời tối rồi, mẹ gọi ăn cơm, em đang tắm.~~\nEm về nhà thì trời đã tối. Mẹ gọi ăn cơm. Lúc ấy, em đang tắm.", "dang": "nghi" },
+        { "xoa": true, "noi": "Nhớ câu này nhé: hết việc thì chấm, nghỉ nhẹ thì phẩy. Viết xong em đọc to lên, miệng nghỉ ở đâu thì dấu đặt ở đó.", "bang": "**Hết việc thì chấm.**\n**Nghỉ nhẹ thì phẩy.**", "dang": "mung" }
+      ],
+      "ghi_nho": [
+        "**Hết một việc thì chấm**, rồi viết hoa chữ đầu câu sau.",
+        "Phẩy ở ba chỗ: sau phần lúc nào, ở đâu nằm đầu câu; giữa các thứ kể một loạt; giữa hai nửa câu.",
+        "Viết xong đọc to lên: miệng nghỉ ở đâu thì dấu đặt ở đó."
+      ],
+      "cau": [
+        { "id": "b1", "dang": "chon", "muc": 1, "de": "Câu nào đặt dấu phẩy **đúng chỗ**?",
+          "dung": "Tối qua, cả nhà em xem đá bóng.",
+          "nhieu": [{ "c": "Tối qua cả nhà, em xem đá bóng.", "vi": "Dấu phẩy này cắt đôi \"cả nhà em\", đọc lên nghe sai hẳn." }, { "c": "Tối qua cả nhà em xem, đá bóng.", "vi": "\"Xem đá bóng\" là một việc liền nhau, không ngắt ở giữa." }],
+          "goi_y": ["Phần lúc nào, ở đâu ở đầu câu gồm những chữ nào? Dấu phẩy đứng ngay sau phần ấy."],
+          "giai": ["\"Tối qua\" là lúc nào, nằm ở đầu câu.", "Dấu phẩy đứng ngay sau nó."],
+          "khac": [
+            { "dung": "Trên cành bưởi, hai con chim đang cãi nhau.",
+              "nhieu": [{ "c": "Trên cành, bưởi hai con chim đang cãi nhau.", "vi": "Dấu phẩy này cắt đôi \"cành bưởi\", đọc lên nghe sai hẳn." }, { "c": "Trên cành bưởi hai con, chim đang cãi nhau.", "vi": "\"Hai con chim\" phải đi liền nhau, không ngắt ở giữa." }],
+              "goi_y": ["Phần lúc nào, ở đâu ở đầu câu gồm những chữ nào? Dấu phẩy đứng ngay sau phần ấy."],
+              "giai": ["\"Trên cành bưởi\" là ở đâu, nằm ở đầu câu.", "Dấu phẩy đứng ngay sau nó."] },
+            { "dung": "Mùa hè, ông em hay ngồi dưới gốc mít.",
+              "nhieu": [{ "c": "Mùa hè ông, em hay ngồi dưới gốc mít.", "vi": "Phẩy thế này thì hoá ra em ngồi gốc mít, còn ông thì bị bỏ rơi giữa câu." }, { "c": "Mùa hè ông em hay ngồi dưới, gốc mít.", "vi": "\"Dưới gốc mít\" phải đi liền nhau, không ngắt ở giữa." }],
+              "goi_y": ["Phần lúc nào, ở đâu ở đầu câu gồm những chữ nào? Dấu phẩy đứng ngay sau phần ấy."],
+              "giai": ["\"Mùa hè\" là lúc nào, nằm ở đầu câu.", "Dấu phẩy đứng ngay sau nó."] }
+          ] },
+        { "id": "b2", "dang": "chon", "muc": 1, "de": "Câu nào kể một loạt đồ vật mà **đúng dấu**?",
+          "dung": "Em bỏ vào cặp vở, bút, thước và hộp màu.",
+          "nhieu": [{ "c": "Em bỏ vào cặp vở bút thước và hộp màu.", "vi": "Vở, bút, thước dính liền vào nhau, thiếu dấu phẩy để tách từng thứ." }, { "c": "Em, bỏ vào cặp vở bút, thước và hộp màu.", "vi": "Dấu phẩy đầu tách em khỏi việc em làm. Còn vở với bút thì lại dính liền." }],
+          "goi_y": ["Giữa hai thứ kể ra phải có một dấu phẩy.", "Tới chữ \"và\" cuối cùng thì sao, em nhớ không?"],
+          "giai": ["Vở, bút, thước là một loạt, giữa hai thứ có dấu phẩy.", "Trước chữ \"và\" cuối cùng thì khỏi phẩy."],
+          "khac": [
+            { "de": "Câu nào kể một loạt cây mà **đúng dấu**?",
+              "dung": "Vườn bà có ổi, mít, na và khế.",
+              "nhieu": [{ "c": "Vườn bà có ổi mít na và khế.", "vi": "Ổi, mít, na dính liền vào nhau, thiếu dấu phẩy để tách từng thứ." }, { "c": "Vườn bà, có ổi mít, na và khế.", "vi": "Dấu phẩy đầu tách vườn khỏi phần nói về nó. Còn ổi với mít thì lại dính liền." }],
+              "goi_y": ["Giữa hai thứ kể ra phải có một dấu phẩy.", "Tới chữ \"và\" cuối cùng thì sao, em nhớ không?"],
+              "giai": ["Ổi, mít, na là một loạt, giữa hai thứ có dấu phẩy.", "Trước chữ \"và\" cuối cùng thì khỏi phẩy."] }
+          ] },
+        { "id": "b3", "dang": "chon", "muc": 2, "de": "Hai câu bị viết dính vào nhau. Tách thế nào cho **đúng**?\ntrời nắng to đàn gà trốn dưới bụi chuối",
+          "dung": "Trời nắng to. Đàn gà trốn dưới bụi chuối.",
+          "nhieu": [{ "c": "Trời nắng to đàn gà. Trốn dưới bụi chuối.", "vi": "Câu sau không biết con gì trốn. Câu trước thì đọc lên rất lạ." }, { "c": "Trời nắng. To đàn gà trốn dưới bụi chuối.", "vi": "\"To\" đi liền với \"nắng\". Cắt ra thì câu sau mở đầu rất lạ." }],
+          "goi_y": ["Có mấy việc? Việc thứ hai do con gì làm?", "Tách xong, câu nào cũng phải đủ ai (con gì) và làm gì."],
+          "giai": ["Việc một: trời nắng to. Việc hai: đàn gà trốn dưới bụi chuối.", "Hết việc một thì chấm, rồi viết hoa."],
+          "khac": [
+            { "de": "Hai câu bị viết dính vào nhau. Tách thế nào cho **đúng**?\nchuông reo vang cả lớp chạy ra sân",
+              "dung": "Chuông reo vang. Cả lớp chạy ra sân.",
+              "nhieu": [{ "c": "Chuông reo vang cả lớp. Chạy ra sân.", "vi": "Câu sau không biết ai chạy ra sân." }, { "c": "Chuông reo. Vang cả lớp chạy ra sân.", "vi": "\"Vang\" đi liền với \"reo\". Cắt ra thì câu sau mở đầu rất lạ." }],
+              "goi_y": ["Có mấy việc? Việc thứ hai do ai làm?", "Tách xong, câu nào cũng phải đủ ai (cái gì) và làm gì."],
+              "giai": ["Việc một: chuông reo vang. Việc hai: cả lớp chạy ra sân.", "Hết việc một thì chấm, rồi viết hoa."] },
+            { "de": "Hai câu bị viết dính vào nhau. Tách thế nào cho **đúng**?\nxe hết xăng bố dắt bộ về nhà",
+              "dung": "Xe hết xăng. Bố dắt bộ về nhà.",
+              "nhieu": [{ "c": "Xe hết xăng bố. Dắt bộ về nhà.", "vi": "Câu sau không biết ai dắt bộ." }, { "c": "Xe hết. Xăng bố dắt bộ về nhà.", "vi": "\"Hết xăng\" phải đi liền nhau. Cắt ra thì câu sau mở đầu rất lạ." }],
+              "goi_y": ["Có mấy việc? Việc thứ hai do ai làm?", "Tách xong, câu nào cũng phải đủ ai (cái gì) và làm gì."],
+              "giai": ["Việc một: xe hết xăng. Việc hai: bố dắt bộ về nhà.", "Hết việc một thì chấm, rồi viết hoa."] }
+          ] },
+        { "id": "b4", "dang": "ghep", "muc": 2, "de": "Dấu phẩy trong mỗi câu đứng ở chỗ nào? Em nối lại.",
+          "cap": [["Sáng nay, trời rất mát.", "sau phần lúc nào"], ["Trên bàn, lọ hoa đã héo.", "sau phần ở đâu"], ["Mẹ mua cam, táo và lê.", "giữa các thứ kể một loạt"], ["Vì trời mưa, em đi muộn.", "giữa hai nửa câu"]],
+          "goi_y": ["Che phần sau dấu phẩy đi. Phần trước nói lúc nào, ở đâu, lí do, hay là một thứ trong loạt?"],
+          "giai": ["\"Sáng nay\" là lúc nào, \"trên bàn\" là ở đâu.", "Cam, táo, lê là một loạt. \"Vì trời mưa\" là nửa câu nói lí do."],
+          "khac": [
+            { "cap": [["Đêm qua, chó sủa mãi.", "sau phần lúc nào"], ["Dưới gầm bàn, con mèo ngủ khì.", "sau phần ở đâu"], ["Nam có bi, quay và diều.", "giữa các thứ kể một loạt"], ["Vì buồn ngủ, Hà gục xuống bàn.", "giữa hai nửa câu"]],
+              "goi_y": ["Che phần sau dấu phẩy đi. Phần trước nói lúc nào, ở đâu, lí do, hay là một thứ trong loạt?"],
+              "giai": ["\"Đêm qua\" là lúc nào, \"dưới gầm bàn\" là ở đâu.", "Bi, quay, diều là một loạt. \"Vì buồn ngủ\" là nửa câu nói lí do."] }
+          ] },
+        { "id": "b5", "dang": "tim-loi", "muc": 2, "khong_kiem": true, "de": "Đoạn này có một câu **viết dính**, hết việc rồi mà chưa có dấu. Câu nào?",
+          "dong": ["Chủ nhật, cả nhà em dọn nhà.", "Bố lau quạt mẹ giặt rèm em quét sân.", "Bà nhặt đồ chơi của em bé.", "Tới trưa, nhà sạch bong."],
+          "sai": 1,
+          "sua": "Bố lau quạt. Mẹ giặt rèm. Em quét sân.",
+          "vi": ["Câu này kể một việc, có dấu phẩy sau \"Chủ nhật\". Đúng rồi.", null, "Câu này kể một việc của bà. Đúng rồi.", "Câu này kể một việc, có dấu phẩy sau \"tới trưa\". Đúng rồi."],
+          "goi_y": ["Đọc to từng câu. Câu nào kể nhiều việc mà miệng không được nghỉ?"],
+          "giai": ["Câu ấy kể ba việc của ba người mà không có dấu nào.", "Hết một việc thì chấm, rồi viết hoa."],
+          "khac": [
+            { "dong": ["Giờ ra chơi, sân trường rất đông.", "Nhóm Nam đá cầu.", "Nhóm Hà nhảy dây.", "Trống vang lên ai cũng chạy vào lớp cô giáo đã đứng đợi."],
+              "sai": 3,
+              "sua": "Trống vang lên. Ai cũng chạy vào lớp. Cô giáo đã đứng đợi.",
+              "vi": ["Câu này kể một việc, có dấu phẩy sau \"giờ ra chơi\". Đúng rồi.", "Câu này kể một việc của nhóm Nam. Đúng rồi.", "Câu này kể một việc của nhóm Hà. Đúng rồi.", null],
+              "goi_y": ["Đọc to từng câu. Câu nào kể nhiều việc mà miệng không được nghỉ?"],
+              "giai": ["Câu ấy kể ba việc: trống vang, học sinh chạy vào, cô giáo đứng đợi.", "Hết một việc thì chấm, rồi viết hoa."] }
+          ] },
+        { "id": "b6", "dang": "ghep-cau", "muc": 2, "de": "Ghép thành câu kể một loạt món đồ. Để ý dấu phẩy, có **một** mảnh thừa.",
+          "manh": ["mẹ mua", "cam,", "táo", "và lê"],
+          "thua": [{ "c": "táo,", "vi": "Tới chữ \"và\" cuối cùng thì khỏi phẩy. Em chọn mảnh \"táo\" không có dấu." }],
+          "goi_y": ["Hai mảnh gần giống nhau, chỉ khác một dấu phẩy. Mảnh nào đứng được trước chữ \"và\"?"],
+          "giai": ["Giữa cam và táo có dấu phẩy.", "Trước chữ \"và\" cuối cùng thì khỏi phẩy: \"Mẹ mua cam, táo và lê.\""],
+          "khac": [
+            { "manh": ["túi Nam có", "bi,", "dây chun", "và kẹo"],
+              "thua": [{ "c": "dây chun,", "vi": "Tới chữ \"và\" cuối cùng thì khỏi phẩy. Em chọn mảnh \"dây chun\" không có dấu." }],
+              "goi_y": ["Hai mảnh gần giống nhau, chỉ khác một dấu phẩy. Mảnh nào đứng được trước chữ \"và\"?"],
+              "giai": ["Giữa bi và dây chun có dấu phẩy.", "Trước chữ \"và\" cuối cùng thì khỏi phẩy: \"Túi Nam có bi, dây chun và kẹo.\""] },
+            { "manh": ["bà trồng", "hành,", "tỏi", "và ớt"],
+              "thua": [{ "c": "tỏi,", "vi": "Tới chữ \"và\" cuối cùng thì khỏi phẩy. Em chọn mảnh \"tỏi\" không có dấu." }],
+              "goi_y": ["Hai mảnh gần giống nhau, chỉ khác một dấu phẩy. Mảnh nào đứng được trước chữ \"và\"?"],
+              "giai": ["Giữa hành và tỏi có dấu phẩy.", "Trước chữ \"và\" cuối cùng thì khỏi phẩy: \"Bà trồng hành, tỏi và ớt.\""] }
+          ] },
+        { "id": "b7", "dang": "chon", "muc": 3, "de": "Bác Tư dặn **đừng bán** con chó. Bác phải viết thế nào?",
+          "dung": "Chó giữ nhà, không được bán.",
+          "nhieu": [{ "c": "Chó giữ nhà không được, bán.", "vi": "Phẩy ở đây thì hoá ra chó giữ nhà kém, nên đem bán đi." }, { "c": "Chó, giữ nhà không được bán.", "vi": "Phẩy ở đây thì nghe như cấm bán nhà, chẳng ai hiểu." }],
+          "goi_y": ["Đọc to từng câu, tới dấu phẩy thì nghỉ hẳn một nhịp.", "Phần sau dấu phẩy phải là lời bác dặn."],
+          "giai": ["Chó giữ nhà: nói con chó được việc. Không được bán: lời dặn.", "Dấu phẩy đứng giữa hai nửa ấy."],
+          "khac": [
+            { "de": "Bà dặn **đừng chặt** cây mít. Bà phải viết thế nào?",
+              "dung": "Mít ra quả, không được chặt.",
+              "nhieu": [{ "c": "Mít ra quả không được, chặt.", "vi": "Phẩy ở đây thì hoá ra mít không ra quả được, nên chặt đi." }, { "c": "Mít, ra quả không được chặt.", "vi": "Phẩy ở đây thì cây mít bị tách khỏi việc ra quả, đọc lên rất khó hiểu." }],
+              "goi_y": ["Đọc to từng câu, tới dấu phẩy thì nghỉ hẳn một nhịp.", "Phần sau dấu phẩy phải là lời bà dặn."],
+              "giai": ["Mít ra quả: nói cây còn được việc. Không được chặt: lời dặn.", "Dấu phẩy đứng giữa hai nửa ấy."] },
+            { "de": "Ông dặn **đừng vứt** cái đồng hồ cũ. Ông phải viết thế nào?",
+              "dung": "Đồng hồ còn chạy, không được vứt.",
+              "nhieu": [{ "c": "Đồng hồ còn chạy không được, vứt.", "vi": "Phẩy ở đây thì hoá ra đồng hồ chạy không được, nên vứt đi." }, { "c": "Đồng hồ còn, chạy không được vứt.", "vi": "Phẩy ở đây cắt đôi \"còn chạy\", đọc lên không ai hiểu." }],
+              "goi_y": ["Đọc to từng câu, tới dấu phẩy thì nghỉ hẳn một nhịp.", "Phần sau dấu phẩy phải là lời ông dặn."],
+              "giai": ["Đồng hồ còn chạy: nói nó còn tốt. Không được vứt: lời dặn.", "Dấu phẩy đứng giữa hai nửa ấy."] }
+          ] },
+        { "id": "b8", "dang": "tim-loi", "muc": 3, "khong_kiem": true, "de": "Đoạn này có một chỗ **chấm quá sớm**, cắt cụt cả ý. Câu nào bị cụt?",
+          "dong": ["Hôm ấy, gió thổi rát cả mặt.", "Vì trời rét.", "Cả xóm đốt một đống lửa to.", "Ai cũng xúm vào hơ tay."],
+          "sai": 1,
+          "sua": "Vì trời rét, cả xóm đốt một đống lửa to.",
+          "vi": ["Cái gì? Gió. Làm sao? Thổi rát cả mặt. Câu này trọn rồi.", null, "Ai? Cả xóm. Làm gì? Đốt một đống lửa to. Câu này tự nó đã trọn.", "Ai? Mọi người. Làm gì? Xúm vào hơ tay. Câu này trọn rồi."],
+          "goi_y": ["Câu nào đọc xong mà em vẫn đợi nghe tiếp?", "Hỏi thử: câu ấy có ai, có làm gì chưa?"],
+          "giai": ["\"Vì trời rét\" mới là nửa câu nói lí do, chưa có kết quả.", "Đổi dấu chấm thành dấu phẩy rồi nối với câu sau."],
+          "khac": [
+            { "dong": ["Khi bố về tới cổng.", "Con chó vẫy đuôi chạy ra.", "Bố xoa đầu nó.", "Nó liếm tay bố."],
+              "sai": 0,
+              "sua": "Khi bố về tới cổng, con chó vẫy đuôi chạy ra.",
+              "vi": [null, "Con gì? Con chó. Làm gì? Vẫy đuôi chạy ra. Câu này tự nó đã trọn.", "Ai? Bố. Làm gì? Xoa đầu nó. Câu này trọn rồi.", "Con gì? Nó. Làm gì? Liếm tay bố. Câu này trọn rồi."],
+              "goi_y": ["Câu nào đọc xong mà em vẫn đợi nghe tiếp?", "Hỏi thử: câu ấy có ai, có làm gì chưa?"],
+              "giai": ["\"Khi bố về tới cổng\" mới cho biết lúc nào.", "Đổi dấu chấm thành dấu phẩy rồi nối với câu sau."] }
+          ] }
+      ],
+      "viet": {
+        "ghep": "Em ghép các mảnh thành câu đầu tiên. Có **một** mảnh thừa đấy.",
+        "hoi": ["Em chọn cái nào? Chọn cái em thấy vui nhất ấy.", "Nghĩ tới lúc ấy, em nhớ ngay ra điều gì?", "Em nhớ ra điều khác"],
+        "khung": [
+          { "ten": "Câu 1", "viec": "Nói lúc nào hoặc ở đâu, rồi đặt dấu **phẩy**. Sau đó mới tới ai, làm gì.", "dau": "Buổi tối, … hoặc: Trên bàn, …" },
+          { "ten": "Câu 2", "viec": "Kể một loạt từ ba thứ, ba người hoặc ba việc trở lên. Nhớ dấu **phẩy** ở giữa." },
+          { "ten": "Câu 3", "viec": "Nói em thấy thế nào, thích điều gì. Hết ý thì **chấm**.", "dau": "Em thích nhất …" }
+        ],
+        "goi_y": [
+          "Chưa ra câu 1? Em chép luôn câu vừa ghép ở trên, rồi đổi vài chữ cho giống nhà em.",
+          "Bí câu 2 thì nhìn quanh trong đầu xem: chỗ ấy có những gì? Kể ra ba thứ là đủ.",
+          "Câu 3 chỉ cần nói thật: em thích điều gì nhất ở đó?"
+        ],
+        "soat": ["Câu nào cũng có ai (cái gì) và làm gì (thế nào).", "Câu 1 có dấu phẩy sau phần lúc nào, ở đâu.", "Câu 2 kể ba thứ trở lên, có dấu phẩy ở giữa.", "Đầu câu viết hoa, cuối câu có dấu chấm."],
+        "uu_tien": [0, 1, 2],
+        "muc": [
+          {
+            "ten": "Câu trọn vẹn",
+            "dat": "câu nào đọc xong cũng biết ai và làm gì.",
+            "chua": "có câu cụt, như \"Vào buổi tối.\" rồi chấm luôn.",
+            "khen": "Câu nào con viết cũng trọn vẹn, đọc rất dễ hiểu.",
+            "sua": "Con đọc lại từng câu, hỏi \"ai?\", \"làm gì?\", thiếu thì thêm vào nhé.",
+            "sua_ngan": "hỏi \"ai?\", \"làm gì?\" ở từng câu, thiếu thì thêm"
+          },
+          {
+            "ten": "Dấu chấm",
+            "dat": "hết một việc thì chấm, sau dấu chấm viết hoa.",
+            "chua": "viết một mạch không chấm, hoặc quên viết hoa.",
+            "khen": "Con chấm câu đúng chỗ, bố mẹ đọc không bị hụt hơi.",
+            "sua": "Hết một việc là con chấm, rồi viết hoa chữ sau nhé.",
+            "sua_ngan": "hết một việc thì chấm, rồi viết hoa"
+          },
+          {
+            "ten": "Dấu phẩy",
+            "dat": "có dấu phẩy sau phần lúc nào, ở đâu và giữa các thứ kể một loạt.",
+            "chua": "quên dấu phẩy ở những chỗ ấy, hoặc phẩy cắt đôi một cụm.",
+            "khen": "Dấu phẩy con đặt rất khéo, đọc lên đúng nhịp nghỉ.",
+            "sua": "Con đọc to lên, miệng nghỉ nhẹ ở đâu thì thêm dấu phẩy ở đó nhé.",
+            "sua_ngan": "đọc to lên, nghỉ nhẹ ở đâu thì thêm dấu phẩy ở đó"
+          }
+        ],
+        "de": [
+          {
+            "hoi": "Trong một ngày ở nhà, lúc nào em thấy vui nhất?",
+            "phe": [
+              {
+                "ten": "Bữa cơm tối",
+                "mau": ["Buổi tối, cả nhà em ngồi quanh mâm cơm.", "Trên mâm có cá kho, rau luộc và bát canh chua.", "Em thích nhất lúc bố kể chuyện ở chỗ làm."],
+                "li": [
+                  { "c": "Cả nhà có đủ mặt", "manh": ["buổi tối,", "cả nhà em", "ngồi quanh mâm cơm"], "cach": ["cả nhà em | ngồi quanh mâm cơm | buổi tối", "cả nhà em | buổi tối | ngồi quanh mâm cơm"], "thua": [{ "c": "cái mâm nhôm", "vi": "Cái mâm không ngồi ăn cơm được em ạ. Em tìm mảnh nói ai ngồi." }] },
+                  { "c": "Được ăn món mình thích", "manh": ["tới bữa tối,", "mẹ em", "nấu món em thích"], "cach": ["mẹ em | nấu món em thích | tới bữa tối"], "thua": [{ "c": "cái nồi gang", "vi": "Cái nồi không tự nấu được em ạ. Em tìm mảnh nói ai nấu." }] }
+                ]
+              },
+              {
+                "ten": "Giờ chơi buổi chiều",
+                "mau": ["Học xong, em chạy ngay ra sân.", "Ở đó có Nam, Minh và Hà đợi sẵn.", "Em thích nhất lúc cả bọn rủ nhau đá cầu."],
+                "li": [
+                  { "c": "Có bạn đợi sẵn", "manh": ["chiều đến,", "các bạn", "đợi em ngoài sân"], "cach": ["các bạn | đợi em ngoài sân | chiều đến", "các bạn | chiều đến | đợi em ngoài sân"], "thua": [{ "c": "quả bóng da", "vi": "Quả bóng không biết đợi ai cả em ạ. Em tìm mảnh nói ai đợi." }] },
+                  { "c": "Được chạy nhảy thoải mái", "manh": ["học xong,", "em", "chạy ngay ra sân"], "cach": ["em | học xong | chạy ngay ra sân"], "thua": [{ "c": "đôi dép của em", "vi": "Đôi dép không tự chạy được em ạ. Em tìm mảnh nói ai chạy." }] }
+                ]
+              }
+            ]
+          },
+          {
+            "hoi": "Góc nào trong nhà em thích nhất?",
+            "phe": [
+              {
+                "ten": "Chỗ em ngồi học",
+                "mau": ["Sát cửa sổ, em có một cái bàn học nhỏ.", "Trên bàn có đèn, sách vở và một chậu cây bé xíu.", "Em thích nhất lúc gió thổi vào mát rượi."],
+                "li": [
+                  { "c": "Để được đồ của riêng mình", "manh": ["trên bàn học,", "em", "bày mấy món đồ nhỏ"], "cach": ["em | bày mấy món đồ nhỏ | trên bàn học"], "thua": [{ "c": "cái đèn bàn", "vi": "Cái đèn không tự bày đồ được em ạ. Em tìm mảnh nói ai bày." }] },
+                  { "c": "Nhìn được ra ngoài", "manh": ["qua cửa sổ,", "em", "nhìn thấy cả con ngõ"], "cach": ["em | nhìn thấy cả con ngõ | qua cửa sổ", "em | qua cửa sổ | nhìn thấy cả con ngõ"], "thua": [{ "c": "tấm rèm xanh", "vi": "Tấm rèm không có mắt để nhìn em ạ. Em tìm mảnh nói ai nhìn." }] }
+                ]
+              },
+              {
+                "ten": "Gian bếp",
+                "mau": ["Cứ năm giờ chiều, mẹ em lại vào bếp nấu cơm.", "Trong bếp có mùi hành, mùi cá và mùi cơm mới.", "Em thích nhất lúc được nếm thử trước cả nhà."],
+                "li": [
+                  { "c": "Có mùi đồ ăn thơm", "manh": ["năm giờ chiều,", "mẹ em", "vào bếp nấu cơm"], "cach": ["mẹ em | vào bếp nấu cơm | năm giờ chiều", "mẹ em | năm giờ chiều | vào bếp nấu cơm"], "thua": [{ "c": "cái nồi cơm", "vi": "Cái nồi không tự vào bếp được em ạ. Em tìm mảnh nói ai nấu." }] },
+                  { "c": "Được nói chuyện với mẹ", "manh": ["trong bếp,", "em", "kể cho mẹ nghe đủ chuyện"], "cach": ["em | kể cho mẹ nghe đủ chuyện | trong bếp", "em | trong bếp | kể cho mẹ nghe đủ chuyện"], "thua": [{ "c": "cái rổ rau", "vi": "Cái rổ không biết kể chuyện đâu em ạ. Em tìm mảnh nói ai kể." }] }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    }
+  ]
+}

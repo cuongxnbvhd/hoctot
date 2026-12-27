@@ -1,0 +1,405 @@
+{
+  "id": "cd6", "ten": "Cảm nghĩ về bài thơ", "lop": 7, "sgk": "Ngữ văn 7, tập một, Bài 2", "mo_ta": "Chọn một câu thơ mình thích, nói mình thấy gì, nhớ ai, rồi viết thành năm câu.",
+  "y": [
+    {
+      "id": "a", "ten": "Chọn một hình ảnh mình thích",
+      "giang": [
+        { "noi": "Nhiều bạn sợ thơ, vì nghĩ mình phải đoán trúng ý nhà thơ. Không phải đâu em. Đọc thơ là xem trong đầu mình hiện ra cái gì.", "bang": "**Đọc thơ: thấy gì, nghe gì, nghĩ tới ai?**", "dang": "chao" },
+        { "xoa": true, "noi": "Bài ca dao này chắc em từng nghe. Em đọc chậm thôi, vừa đọc vừa nhìn trong đầu nhé.", "bang": "Trong đầm gì đẹp bằng sen\nLá xanh bông trắng lại chen nhị vàng\nNhị vàng bông trắng lá xanh\nGần bùn mà chẳng hôi tanh mùi bùn.\n(Ca dao)", "cho": 10 },
+        { "noi": "Trong đầu em, cái gì hiện ra trước?", "dang": "nghi", "doan": true, "chon": ["Màu trắng, màu vàng", "Bùn dưới đầm"], "dap": ["Nhiều người cũng thế. Trắng, vàng, xanh cứ đổi chỗ cho nhau, như mình đang xoay bông hoa mà ngắm.", "Em tinh đấy! Chính nhờ có bùn ở đó mà bông sen thơm mới đáng khen."] },
+        { "xoa": true, "noi": "Thế là em đọc thơ rồi đấy. Bước một: chọn một hình ảnh, hoặc một chữ em thấy rõ nhất. Một thôi, đừng ôm cả bài.", "bang": "**Bước 1.** Chọn **một** hình ảnh, hoặc **một** chữ hay" },
+        { "xoa": true, "noi": "Bước hai: nói xem hình ảnh ấy cho em nghĩ tới điều gì. Sen mọc giữa bùn mà vẫn thơm, giống kiểu người nào em nhỉ?", "bang": "**Bước 2.** Nó cho em **thấy** gì, **nghĩ** tới điều gì?\n\"Gần bùn mà chẳng hôi tanh mùi bùn\"", "dang": "nghi", "cho": 6 },
+        { "xoa": true, "noi": "Giống người sống ở chỗ khó khăn mà vẫn thật thà, vẫn tốt. Bài ca dao nói về hoa, mà cũng là nói về người.", "bang": "hoa sen: gần bùn mà vẫn **thơm**\nngười: khó khăn mà vẫn **tốt**" },
+        { "xoa": true, "noi": "Bước ba: chép đúng chữ của bài thơ, đặt trong ngoặc kép. Có chữ thật của bài, người ta mới tin là em đã đọc.", "bang": "**Bước 3.** Chép **đúng chữ**, trong ngoặc kép:\nEm thích câu **\"Gần bùn mà chẳng hôi tanh mùi bùn\"**." },
+        { "xoa": true, "noi": "Cô làm thử với hai câu của Nguyễn Khuyến. Cô thấy một cái ao, nước lạnh, và một chiếc thuyền bé xíu.", "bang": "Ao thu lạnh lẽo nước trong veo,\nMột chiếc thuyền câu bé tẻo teo.\n(Nguyễn Khuyến, Thu điếu)", "cho": 5 },
+        { "xoa": true, "noi": "Cô viết: câu thơ rất hay. Em soi giúp xem, cô đã nói nó hay ở chỗ nào chưa?", "hinh": { "loai": "vo", "dong": ["Câu thơ rất hay."] }, "dang": "nghi", "cho": 4 },
+        { "xoa": true, "noi": "Chưa nói gì cả. Cô gạch đi, chọn hẳn mấy chữ: bé tẻo teo. Đọc lên nghe nhỏ tí, mà lại ngộ nghĩnh nữa.", "hinh": { "loai": "vo", "dong": ["~~Câu thơ rất hay.~~ Em thích chữ \"bé tẻo teo\", đọc lên thấy chiếc thuyền nhỏ xíu giữa ao thu vắng."] } },
+        { "xoa": true, "noi": "Đến lượt em. Cũng hai câu thơ ấy, câu nào nêu cảm nghĩ mà chỉ rõ được chữ, được hình trong thơ?", "bang": "\"Ao thu lạnh lẽo nước trong veo,\nMột chiếc thuyền câu bé tẻo teo.\"", "chon": ["Em thích chữ \"trong veo\", như nhìn thấy đáy ao.", "Bài thơ rất hay và ý nghĩa.", "Nguyễn Khuyến là nhà thơ lớn."], "dung": 0, "khen": "Đọc thơ thế mới là đọc! Câu ấy chỉ đúng hai chữ trong veo, rồi nói mình thấy gì.", "khen_lai": "Tìm đúng rồi em. Có chữ của bài thơ, lại có điều mình thấy.", "sua": [null, "Khen thế này thì dán vào bài nào cũng vừa. Em tìm câu có chữ lấy từ hai câu thơ nhé.", "Câu này nói về người viết, chưa nói gì tới câu thơ. Em tìm câu có nhắc tới cái ao xem."] },
+        { "xoa": true, "noi": "Nêu cảm nghĩ thì không có đáp số như làm toán. Miễn là em chỉ được vào chữ nào, hình nào trong bài. Cứ mạnh dạn nhé.", "bang": "Mỗi người thích một chỗ khác nhau.\nMiễn là **chỉ ra được** chỗ ấy.", "dang": "dong-vien" },
+        { "xoa": true, "noi": "Nhớ ba bước này là em hết sợ thơ: chọn một hình, nói mình thấy gì, chép đúng chữ vào ngoặc kép.", "bang": "**Chọn một hình**\n**Nói mình thấy gì**\n**Chép đúng chữ**", "dang": "mung" }
+      ],
+      "ghi_nho": [
+        "Chọn **một** hình ảnh hoặc một chữ em thích, đừng khen chung cả bài.",
+        "Nói hình ảnh ấy cho em **thấy** gì, **nghĩ** tới điều gì.",
+        "Chép đúng chữ của bài thơ, đặt trong dấu ngoặc kép."
+      ],
+      "cau": [
+        { "id": "a1", "dang": "chon", "muc": 1, "de": "\"Công cha như núi Thái Sơn\nNghĩa mẹ như nước trong nguồn chảy ra\" (Ca dao)\nCâu nào **chỉ rõ** một hình ảnh trong thơ?",
+          "dung": "Em thích hình ảnh \"nước trong nguồn\", chảy mãi không cạn.",
+          "nhieu": [{ "c": "Bài ca dao rất hay và cảm động.", "vi": "Khen thế này dán vào bài nào cũng vừa." }, { "c": "Ca dao là thơ của người xưa để lại.", "vi": "Câu này nói ca dao là gì, chưa nói tới hình ảnh nào trong bài." }],
+          "goi_y": ["Câu nào có chữ lấy từ chính câu thơ?"],
+          "giai": ["\"Nước trong nguồn\" là chữ của bài thơ, đặt trong ngoặc kép."],
+          "khac": [
+            { "de": "\"Tiếng suối trong như tiếng hát xa,\nTrăng lồng cổ thụ, bóng lồng hoa.\" (Hồ Chí Minh, Cảnh khuya)\nCâu nào **chỉ rõ** một hình ảnh trong thơ?",
+              "dung": "Em thích chỗ ví tiếng suối với \"tiếng hát xa\".",
+              "nhieu": [{ "c": "Câu thơ rất đặc sắc và ý nghĩa.", "vi": "Khen thế này dán vào bài nào cũng vừa." }, { "c": "Bài thơ này được nhiều người thuộc.", "vi": "Câu này nói nhiều người thuộc thơ, chưa nói tới hình ảnh nào trong bài." }],
+              "goi_y": ["Câu nào có chữ lấy từ chính câu thơ?"],
+              "giai": ["\"Tiếng hát xa\" là chữ của bài thơ, đặt trong ngoặc kép."] }
+          ] },
+        { "id": "a2", "dang": "ghep", "muc": 1, "de": "Mỗi câu thơ làm **hiện ra** cảnh gì?",
+          "cap": [["\"Một chiếc thuyền câu bé tẻo teo\"", "thuyền nhỏ xíu trên ao"], ["\"Lá xanh bông trắng lại chen nhị vàng\"", "bông sen nhiều màu"], ["\"Tiếng suối trong như tiếng hát xa\"", "nước chảy nghe như hát"], ["\"Lom khom dưới núi, tiều vài chú\"", "mấy người kiếm củi"]],
+          "goi_y": ["Nhắm mắt lại sau mỗi câu thơ. Em thấy vật gì, nghe tiếng gì?"],
+          "giai": ["Thuyền câu là chiếc thuyền trên ao. Lá xanh, bông trắng, nhị vàng là hoa sen.", "Tiếng suối là nước chảy. \"Tiều\" là người đi kiếm củi trong rừng."],
+          "khac": [
+            { "cap": [["\"Nghĩa mẹ như nước trong nguồn chảy ra\"", "dòng nước chảy mãi"], ["\"Trăng lồng cổ thụ, bóng lồng hoa\"", "ánh trăng đan vào cây"], ["\"Lác đác bên sông, chợ mấy nhà\"", "vài mái nhà thưa thớt"], ["\"Lá vàng trước gió khẽ đưa vèo\"", "chiếc lá rụng rất nhanh"]],
+              "goi_y": ["Nhắm mắt lại sau mỗi câu thơ. Em thấy vật gì, nghe tiếng gì?"],
+              "giai": ["Nước trong nguồn thì chảy mãi. \"Trăng lồng cổ thụ\" là trăng đan vào cây to.", "\"Lác đác\" là thưa thớt. \"Khẽ đưa vèo\" là bay vèo một cái."] }
+          ] },
+        { "id": "a3", "dang": "chon", "muc": 2, "de": "Hà muốn nhắc tới câu cuối bài ca dao hoa sen. Câu nào **chép thơ đúng cách**?",
+          "dung": "Em thích câu \"Gần bùn mà chẳng hôi tanh mùi bùn\".",
+          "nhieu": [{ "c": "Em thích câu gần bùn mà chẳng hôi tanh mùi bùn.", "vi": "Thiếu ngoặc kép, không biết đâu là chữ của bài thơ." }, { "c": "Em thích câu \"Ở gần bùn nhưng không thối\".", "vi": "Có ngoặc kép, nhưng chữ bị đổi mất rồi, không còn là câu thơ nữa." }],
+          "goi_y": ["Chữ của bài thơ phải giữ nguyên và nằm trong dấu gì?"],
+          "giai": ["Chép đúng từng chữ, đặt trong ngoặc kép."],
+          "khac": [
+            { "de": "Nam muốn nhắc tới chữ \"trong veo\" trong bài Thu điếu. Câu nào **chép thơ đúng cách**?",
+              "dung": "Em thích chữ \"trong veo\" tả nước ao thu.",
+              "nhieu": [{ "c": "\"Em thích chữ trong veo tả nước ao thu.\"", "vi": "Ngoặc kép ôm cả lời của Nam. Trong ngoặc chỉ có chữ của bài thơ thôi." }, { "c": "Em thích chữ \"trong suốt\" tả nước ao thu.", "vi": "Có ngoặc kép, nhưng bài thơ viết \"trong veo\", không phải \"trong suốt\"." }],
+              "goi_y": ["Chữ của bài thơ phải giữ nguyên và nằm trong dấu gì?"],
+              "giai": ["Chép đúng từng chữ, đặt trong ngoặc kép.", "Lời của mình thì để ngoài ngoặc."] }
+          ] },
+        { "id": "a4", "dang": "tim-loi", "muc": 2, "khong_kiem": true, "de": "Hà nêu cảm nghĩ về bài ca dao hoa sen. Câu nào **khen suông**, chưa chỉ ra được gì?",
+          "dong": ["Em thích ba màu \"lá xanh\", \"bông trắng\", \"nhị vàng\".", "Đọc lên như thấy bông hoa đang xoay.", "Bài ca dao thật vô cùng đặc sắc.", "Câu cuối làm em nghĩ tới người nghèo mà thật thà."],
+          "sai": 2,
+          "sua": "Chữ \"chẳng\" nghe dứt khoát, như bông sen đang cãi lại.",
+          "vi": ["Câu này chỉ rõ ba màu trong bài.", "Câu này nói ra điều Hà thấy trong đầu.", null, "Câu này nói ra điều Hà nghĩ tới."],
+          "goi_y": ["Đem từng câu sang nói về bài thơ khác. Câu nào vẫn vừa như thường?"],
+          "giai": ["\"Vô cùng đặc sắc\" thì nói về bài nào cũng được.", "Chỉ hẳn vào một chữ, rồi nói chữ ấy cho mình thấy gì."],
+          "khac": [
+            { "de": "Minh nêu cảm nghĩ về bài ca dao \"Công cha như núi Thái Sơn\". Câu nào **khen suông**, chưa chỉ ra được gì?",
+              "dong": ["Bài ca dao này hay tuyệt vời.", "Em nhớ nhất hình ảnh \"núi Thái Sơn\".", "Núi cao như thế thì công của cha chẳng ai đo nổi.", "Đọc xong, em nghĩ tới bố lúc vác bao thóc."],
+              "sai": 0,
+              "sua": "Bài ca dao đem công cha so với cả một ngọn núi lớn.",
+              "vi": [null, "Câu này chỉ rõ một hình ảnh trong bài.", "Câu này nói ra điều Minh hiểu từ hình ảnh ấy.", "Câu này nói ra người Minh nghĩ tới."],
+              "goi_y": ["Đem từng câu sang nói về bài thơ khác. Câu nào vẫn vừa như thường?"],
+              "giai": ["\"Hay tuyệt vời\" thì nói về bài nào cũng được.", "Nói hẳn ra bài thơ có gì: so công cha với ngọn núi."] }
+          ] },
+        { "id": "a5", "dang": "ghep-cau", "muc": 2, "de": "Ghép thành một câu cảm nghĩ có **lí do thật**. Thừa **một** mảnh.",
+          "manh": ["em thích", "hình ảnh \"nước trong nguồn\"", "vì nước ấy chẳng bao giờ cạn"],
+          "thua": [{ "c": "vì hình ảnh ấy rất hay", "vi": "\"Thích vì rất hay\" là đi vòng tròn. Tìm mảnh nói rõ hay ở chỗ nào em nhé." }],
+          "goi_y": ["Hai mảnh cùng nói vì sao. Mảnh nào cho biết thêm một điều thật?"],
+          "giai": ["Chọn hình ảnh: \"nước trong nguồn\".", "Vì sao: nước nguồn chẳng bao giờ cạn, như lòng mẹ."],
+          "khac": [
+            { "manh": ["em nhớ mãi", "chữ \"bé tẻo teo\"", "vì đọc lên thấy nhỏ xíu, ngộ nghĩnh"],
+              "thua": [{ "c": "vì chữ ấy rất đặc sắc", "vi": "\"Đặc sắc\" là khen suông. Tìm mảnh nói rõ đặc sắc ở chỗ nào em nhé." }],
+              "goi_y": ["Hai mảnh cùng nói vì sao. Mảnh nào cho biết thêm một điều thật?"],
+              "giai": ["Chọn chữ: \"bé tẻo teo\".", "Vì sao: đọc lên thấy nhỏ xíu, ngộ nghĩnh."] }
+          ] },
+        { "id": "a6", "dang": "chon", "muc": 3, "de": "\"Những ngôi sao thức ngoài kia\nChẳng bằng mẹ đã thức vì chúng con.\" (Trần Quốc Minh, Mẹ)\nHai câu thơ muốn nói điều gì?",
+          "dung": "Mẹ thức vì con còn nhiều hơn cả sao thức trên trời.",
+          "nhieu": [{ "c": "Đêm nay trên trời có rất nhiều sao.", "vi": "Sao chỉ được đem ra để so sánh. Người được nói tới là mẹ." }, { "c": "Mẹ rất thích thức khuya để ngắm sao.", "vi": "Mẹ thức \"vì chúng con\", đâu phải để ngắm sao." }],
+          "goi_y": ["Ai thức nhiều hơn, sao hay mẹ?", "Câu thơ nhắc tới sao, nhưng để nói về ai?"],
+          "giai": ["\"Chẳng bằng\" là không bằng: sao thức cả đêm mà còn thua mẹ.", "Nói về sao, mà là để nói về mẹ."],
+          "khac": [
+            { "de": "\"Thân em vừa trắng lại vừa tròn\nBảy nổi ba chìm với nước non\" (Hồ Xuân Hương, Bánh trôi nước)\nHai câu thơ muốn nói điều gì?",
+              "dung": "Tả viên bánh, mà cũng là nói người phụ nữ sống vất vả.",
+              "nhieu": [{ "c": "Chỉ để dạy cách nặn bánh trôi cho tròn.", "vi": "Nếu chỉ dạy làm bánh thì đâu cần xưng \"thân em\" như một con người." }, { "c": "Kể chuyện một cô gái rất thích bơi lội.", "vi": "\"Bảy nổi ba chìm\" nói cuộc sống lận đận, không phải chuyện đi bơi." }],
+              "goi_y": ["Chữ \"thân em\" là lời của viên bánh, mà cũng giống lời của ai?", "\"Bảy nổi ba chìm\" người ta hay dùng để nói về cuộc sống thế nào?"],
+              "giai": ["Bánh trôi nổi lên chìm xuống, đời người phụ nữ ngày xưa cũng lận đận như thế.", "Nói về bánh, mà cũng là nói về người, giống bài ca dao hoa sen."] }
+          ] },
+        { "id": "a7", "dang": "chon", "muc": 3, "de": "\"Lom khom dưới núi, tiều vài chú\nLác đác bên sông, chợ mấy nhà.\" (Bà Huyện Thanh Quan, Qua Đèo Ngang)\nCảm nghĩ nào **không khớp** với hai câu thơ?",
+          "dung": "Cảnh ở đây đông vui, tấp nập như ngày hội.",
+          "nhieu": [{ "c": "Cảnh vắng, người bé nhỏ giữa núi rộng.", "vi": "Khớp đấy: \"vài chú\" là chỉ có mấy người, lại ở tít dưới chân núi." }, { "c": "Chữ \"lác đác\" đọc lên nghe buồn buồn.", "vi": "Khớp đấy: \"lác đác\" là thưa thớt, cảnh vắng dễ làm người ta buồn." }],
+          "goi_y": ["\"Vài chú\", \"mấy nhà\", \"lác đác\": nhiều hay ít?"],
+          "giai": ["\"Vài chú\", \"mấy nhà\", \"lác đác\" đều là ít.", "Cảm nghĩ nào cũng được, nhưng phải dựa vào chữ trong bài."],
+          "khac": [
+            { "de": "\"Ao thu lạnh lẽo nước trong veo,\nMột chiếc thuyền câu bé tẻo teo.\" (Nguyễn Khuyến, Thu điếu)\nCảm nghĩ nào **không khớp** với hai câu thơ?",
+              "dung": "Ao thu ồn ào, thuyền bè qua lại như mắc cửi.",
+              "nhieu": [{ "c": "Nước ao lặng và trong tới tận đáy.", "vi": "Khớp đấy: nước có lặng thì mới \"trong veo\"." }, { "c": "Chiếc thuyền nhỏ làm cái ao thêm vắng.", "vi": "Khớp đấy: chỉ có \"một chiếc\", lại \"bé tẻo teo\"." }],
+              "goi_y": ["Nước \"trong veo\" thì mặt ao lặng hay động?", "Trên ao có mấy chiếc thuyền?"],
+              "giai": ["Trong thơ chỉ có một chiếc thuyền nhỏ, nước thì trong veo.", "Cảm nghĩ nào cũng được, nhưng phải dựa vào chữ trong bài."] }
+          ] },
+        { "id": "a8", "dang": "sap-xep", "muc": 3, "de": "Xếp bốn câu thành một đoạn cảm nghĩ.",
+          "buoc": ["Em thích nhất câu \"Gần bùn mà chẳng hôi tanh mùi bùn\".", "Câu ấy cho em thấy bông sen mọc giữa bùn mà vẫn thơm.", "Nó làm em nghĩ tới bác Tư, nhà nghèo mà nhặt được ví vẫn đem trả.", "Từ đó, cứ đi qua đầm sen là em lại nhớ tới bác."],
+          "goi_y": ["Chọn hình ảnh trước, rồi nói mình thấy gì.", "Sau đó mới nói nó làm mình nghĩ tới ai."],
+          "giai": ["Chọn câu thơ, nói mình thấy gì, rồi nghĩ tới bác Tư.", "\"Từ đó\" phải đứng sau câu nhắc tới bác Tư."],
+          "khac": [
+            { "buoc": ["Em thích nhất hình ảnh \"nước trong nguồn\".", "Nước nguồn thì chảy mãi, chẳng bao giờ cạn.", "Mẹ em cũng thế, chưa sáng nào quên dậy nấu cơm cho em.", "Vì vậy, đọc xong, em muốn dậy sớm giúp mẹ một tay."],
+              "goi_y": ["Chọn hình ảnh trước, rồi nói mình thấy gì.", "Sau đó mới nói nó làm mình nghĩ tới ai."],
+              "giai": ["Chọn hình ảnh, nói mình thấy gì, rồi nghĩ tới mẹ.", "\"Vì vậy\" nêu kết quả nên đứng cuối."] }
+          ] }
+      ]
+    },
+    {
+      "id": "b", "ten": "Đoạn cảm nghĩ năm câu",
+      "giang": [
+        { "noi": "Hôm trước em chọn được một hình ảnh trong thơ rồi. Hôm nay mình viết thành một đoạn năm câu, đọc lên là thấy có em ở trong đó.", "bang": "**Đoạn cảm nghĩ năm câu**", "dang": "chao" },
+        { "xoa": true, "noi": "Hai bạn cùng viết về bài ca dao hoa sen. Em đọc cả hai đoạn đã nhé.", "cot": ["**Đoạn 1**\nBài ca dao rất hay. Nó nói về hoa sen. Hoa sen rất đẹp. Em rất thích bài này.", "**Đoạn 2**\nEm thích câu \"Gần bùn mà chẳng hôi tanh mùi bùn\". Đọc tới đó, em nhớ bác Tư nghèo mà nhặt được ví vẫn đem trả."], "cho": 9 },
+        { "noi": "Nếu em là cô giáo, em chấm đoạn nào điểm cao hơn?", "dang": "nghi", "doan": true, "chon": ["Đoạn 1", "Đoạn 2"], "dap": ["Đoạn ấy không sai câu nào. Nhưng đem khen hoa hồng thì cũng viết y như vậy được, nên cô khó cho điểm cao.", "Cô cũng chấm thế. Có chữ của bài thơ, lại có bác Tư ngoài đời, chẳng ai viết giống được."] },
+        { "xoa": true, "noi": "Cô chia đoạn thành năm việc, mỗi việc một câu, cho dễ nhớ: Tên, Chọn, Thấy, Nhớ, Kết.", "hinh": { "loai": "vo", "nhan": ["Tên", "Chọn", "Thấy", "Nhớ", "Kết"], "dong": ["Bài gì, của ai, nói về điều gì?", "Em thích câu nào, chữ nào nhất?", "Nó cho em thấy gì trong đầu?", "Nó làm em nhớ tới ai, chuyện gì?", "Đọc xong, em muốn gì, nghĩ gì?"] } },
+        { "xoa": true, "noi": "Cô viết về bài của Nguyễn Khuyến. Câu Tên giới thiệu bài thơ. Câu Chọn chép chữ của bài, nhớ ngoặc kép.", "hinh": { "loai": "vo", "nhan": ["Tên", "Chọn"], "dong": ["Bài Thu điếu của Nguyễn Khuyến tả một cái ao mùa thu.", "Em thích nhất câu \"Một chiếc thuyền câu bé tẻo teo\"."] } },
+        { "xoa": true, "noi": "Câu Thấy, cô nói hình ảnh ấy hiện ra trong đầu cô ra sao. Tới câu Nhớ, cô viết thế này. Em xem đã nhớ tới ai chưa?", "hinh": { "loai": "vo", "nhan": ["Thấy", "Nhớ"], "dong": ["Chiếc thuyền nhỏ tí, nằm im giữa cái ao trong vắt.", "Em rất là xúc động."], "sang": [1] }, "dang": "nghi", "cho": 5 },
+        { "xoa": true, "noi": "Chưa có ai cả. Cô nhớ ra rồi: ông ngoại hay ngồi câu ở ao sau nhà. Thế là câu thơ có thêm chuyện của mình.", "hinh": { "loai": "vo", "nhan": ["Thấy", "Nhớ"], "dong": ["Chiếc thuyền nhỏ tí, nằm im giữa cái ao trong vắt.", "~~Em rất là xúc động.~~ Nó làm em nhớ ông ngoại hay ngồi câu ở cái ao sau nhà."], "sang": [1] } },
+        { "xoa": true, "noi": "Câu Kết nói điều đọng lại sau khi đọc. Đừng quay lại khen bài thơ rất hay. Em đọc cả năm câu xem nào.", "hinh": { "loai": "vo", "nhan": ["Tên", "Chọn", "Thấy", "Nhớ", "Kết"], "dong": ["Bài Thu điếu của Nguyễn Khuyến tả một cái ao mùa thu.", "Em thích nhất câu \"Một chiếc thuyền câu bé tẻo teo\".", "Chiếc thuyền nhỏ tí, nằm im giữa cái ao trong vắt.", "Nó làm em nhớ ông ngoại hay ngồi câu ở cái ao sau nhà.", "Đọc xong, em chỉ muốn về quê ngồi câu với ông."] }, "cho": 9 },
+        { "xoa": true, "noi": "Đến lượt em. Câu nào là câu Nhớ, tức là nối bài thơ với chuyện của mình?", "bang": "Câu nào là câu **Nhớ**?", "chon": ["Bài Cảnh khuya là của Hồ Chí Minh.", "Em thích nhất chữ \"tiếng hát xa\".", "Nó làm em nhớ đêm nằm nghe suối ở quê."], "dung": 2, "khen": "Có cả một đêm ở quê trong đó rồi! Thơ chạm vào chuyện của mình thì đoạn văn mới có hồn.", "khen_lai": "Đúng câu ấy em ạ. Có một đêm thật ở quê, chỉ người viết mới có.", "sua": ["Câu này cho biết bài gì, của ai, là câu Tên. Em tìm câu có chuyện của chính người viết xem.", "Câu này mới chọn ra một chữ hay thôi, là câu Chọn. Em tìm câu kể một kỉ niệm nhé.", null] },
+        { "xoa": true, "noi": "Bí câu Nhớ thì em hỏi: hình ảnh này giống cái gì mình từng thấy, giống ai mình từng gặp? Nhỏ mấy cũng được.", "bang": "Bí câu **Nhớ**? Em hỏi:\ngiống **cái gì** mình từng thấy?\ngiống **ai** mình từng gặp?", "dang": "dong-vien" },
+        { "xoa": true, "noi": "Tên, Chọn, Thấy, Nhớ, Kết. Mang năm chữ ấy theo, gặp bài thơ nào em cũng có cái để viết.", "bang": "**Tên – Chọn – Thấy – Nhớ – Kết**", "dang": "mung" }
+      ],
+      "ghi_nho": [
+        "Đoạn cảm nghĩ có năm việc: **Tên, Chọn, Thấy, Nhớ, Kết**.",
+        "Câu **Chọn** chép đúng chữ của bài thơ, trong ngoặc kép.",
+        "Câu **Nhớ** phải có một người, một chuyện thật của em, đừng viết \"em rất xúc động\".",
+        "Câu **Kết** nói điều đọng lại, đừng quay lại khen \"bài thơ rất hay\"."
+      ],
+      "cau": [
+        { "id": "b1", "dang": "ghep", "muc": 1, "de": "Mỗi câu trong đoạn cảm nghĩ này là câu gì?",
+          "cap": [["**Tên**", "Bài ca dao nói về công ơn của cha mẹ."], ["**Chọn**", "Em thích nhất hình ảnh \"nước trong nguồn\"."], ["**Nhớ**", "Nó làm em nhớ hôm mẹ đội mưa đón em."], ["**Kết**", "Đọc xong, em muốn về ôm mẹ một cái."]],
+          "goi_y": ["Câu có tên bài, tên tác giả là câu Tên. Câu có \"em thích nhất\" là câu Chọn.", "Câu có \"làm em nhớ\" là câu Nhớ. Câu nói sau khi đọc xong là câu Kết."],
+          "giai": ["\"Bài ca dao nói về…\" giới thiệu bài: câu Tên. \"Em thích nhất…\": câu Chọn.", "\"Nó làm em nhớ…\": câu Nhớ. \"Đọc xong…\": câu Kết."],
+          "khac": [
+            { "cap": [["**Tên**", "Bài Cảnh khuya của Hồ Chí Minh tả đêm trăng."], ["**Chọn**", "Em thích nhất chữ \"tiếng hát xa\"."], ["**Thấy**", "Suối chảy khe khẽ, như có ai hát cuối rừng."], ["**Nhớ**", "Nó làm em nhớ đêm cắm trại cùng lớp."]],
+              "goi_y": ["Câu có tên bài, tên tác giả là câu Tên. Câu có \"em thích nhất\" là câu Chọn.", "Hai câu còn lại, câu nào nói chuyện của chính em?"],
+              "giai": ["Câu có tên bài, tên tác giả là câu Tên. \"Em thích nhất…\" là câu Chọn.", "Tả tiếng suối trong đầu là câu Thấy. Đêm cắm trại là chuyện của em, câu Nhớ."] }
+          ] },
+        { "id": "b2", "dang": "chon", "muc": 1, "de": "Câu nào là câu **Chọn**?",
+          "dung": "Em thích nhất chữ \"lom khom\".",
+          "nhieu": [{ "c": "Bài Qua Đèo Ngang là của Bà Huyện Thanh Quan.", "vi": "Câu này có tên bài, tên tác giả, là câu Tên." }, { "c": "Nó làm em nhớ lần leo núi với bố.", "vi": "Câu này kể chuyện của em, là câu Nhớ." }],
+          "goi_y": ["Câu có tên bài, tên tác giả là câu Tên. Câu có \"em thích nhất\" là câu Chọn.", "Câu có \"làm em nhớ\" là câu Nhớ. Câu nói sau khi đọc xong là câu Kết."],
+          "giai": ["\"Em thích nhất\" rồi tới một chữ trong ngoặc kép: câu Chọn."],
+          "khac": [
+            { "de": "Câu nào là câu **Nhớ**?",
+              "dung": "Nó làm em nhớ bà hay nặn bánh trôi cho cả nhà.",
+              "nhieu": [{ "c": "Em thích nhất chữ \"bảy nổi ba chìm\".", "vi": "Câu này chọn ra một chữ trong bài, là câu Chọn." }, { "c": "Bài Bánh trôi nước là của Hồ Xuân Hương.", "vi": "Câu này có tên bài, tên tác giả, là câu Tên." }],
+              "goi_y": ["Câu có tên bài, tên tác giả là câu Tên. Câu có \"em thích nhất\" là câu Chọn.", "Câu có \"làm em nhớ\" là câu Nhớ. Câu nói sau khi đọc xong là câu Kết."],
+              "giai": ["Có bà, có việc nặn bánh ở nhà em: câu Nhớ."] },
+            { "de": "Câu nào là câu **Thấy**?",
+              "dung": "Trăng, cây và hoa đan vào nhau như một bức tranh.",
+              "nhieu": [{ "c": "Bài Cảnh khuya là của Hồ Chí Minh.", "vi": "Câu này có tên bài, tên tác giả, là câu Tên." }, { "c": "Đọc xong, em muốn ra sân ngắm trăng.", "vi": "Câu này nói điều em muốn sau khi đọc, là câu Kết." }],
+              "goi_y": ["Câu Thấy tả hình ảnh trong thơ hiện ra thế nào trong đầu mình."],
+              "giai": ["Tả trăng, cây, hoa hiện ra trong đầu mình: câu Thấy."] }
+          ] },
+        { "id": "b3", "dang": "sap-xep", "muc": 2, "de": "Xếp năm câu theo thứ tự **Tên, Chọn, Thấy, Nhớ, Kết**.",
+          "buoc": ["Bài Cảnh khuya của Hồ Chí Minh tả một đêm trăng trong rừng.", "Em thích nhất câu \"Tiếng suối trong như tiếng hát xa\".", "Suối chảy khe khẽ, như có ai đang hát ở cuối rừng.", "Nó làm em nhớ đêm nằm nghe suối ở nhà bà.", "Đọc xong, em muốn tắt ti vi đi cho yên."],
+          "goi_y": ["Câu có tên bài, tên tác giả là câu Tên. Câu có \"em thích nhất\" là câu Chọn.", "Câu có \"làm em nhớ\" là câu Nhớ. Câu nói sau khi đọc xong là câu Kết."],
+          "giai": ["Tên: Cảnh khuya. Chọn: câu thơ về tiếng suối. Thấy: suối như tiếng hát.", "Nhớ: đêm ở nhà bà. Kết: muốn tắt ti vi cho yên."],
+          "khac": [
+            { "buoc": ["Bài Bánh trôi nước của Hồ Xuân Hương tả viên bánh mà nói chuyện người.", "Em thích nhất chữ \"bảy nổi ba chìm\".", "Viên bánh cứ chìm xuống rồi lại nổi lên, lận đận lắm.", "Nó làm em nhớ mẹ, hôm đi cấy, hôm lại chạy chợ.", "Đọc xong, em thấy thương mẹ nhiều hơn."],
+              "goi_y": ["Câu có tên bài, tên tác giả là câu Tên. Câu có \"em thích nhất\" là câu Chọn.", "Câu có \"làm em nhớ\" là câu Nhớ. Câu nói sau khi đọc xong là câu Kết."],
+              "giai": ["Tên: Bánh trôi nước. Chọn: \"bảy nổi ba chìm\". Thấy: bánh chìm rồi nổi.", "Nhớ: mẹ vất vả. Kết: thương mẹ hơn."] }
+          ] },
+        { "id": "b4", "dang": "tim-loi", "muc": 2, "khong_kiem": true, "de": "Câu nào **khen suông**, đem sang bài thơ nào cũng dùng được?",
+          "dong": ["Bài Thu điếu của Nguyễn Khuyến tả một cái ao mùa thu.", "Em thích nhất chữ \"trong veo\".", "Câu thơ vô cùng đặc sắc và ý nghĩa.", "Nó làm em nhớ cái ao sau nhà bà.", "Đọc xong, em muốn được ngồi bên ao một lúc."],
+          "sai": 2,
+          "sua": "Nước trong tới mức như nhìn thấy cả đáy ao.",
+          "vi": ["Đây là câu Tên, giới thiệu đúng bài.", "Đây là câu Chọn, có chữ của bài thơ.", null, "Đây là câu Nhớ, có cái ao nhà bà.", "Đây là câu Kết, nói điều em muốn."],
+          "goi_y": ["Câu nào không có chữ của bài thơ, không có hình ảnh, cũng không có chuyện của người viết?"],
+          "giai": ["Chỗ ấy phải là câu Thấy: hình ảnh hiện ra trong đầu thế nào.", "\"Vô cùng đặc sắc và ý nghĩa\" thì chẳng cho ai thấy gì."],
+          "khac": [
+            { "dong": ["Bài ca dao nói về công ơn của cha mẹ.", "Em thích nhất chữ \"núi Thái Sơn\".", "Núi cao như thế thì chẳng ai đo nổi.", "Em rất xúc động và vô cùng yêu thích.", "Đọc xong, em muốn đấm lưng cho bố."],
+              "sai": 3,
+              "sua": "Nó làm em nhớ hôm bố cõng em qua chỗ nước ngập.",
+              "vi": ["Đây là câu Tên, giới thiệu đúng bài.", "Đây là câu Chọn, có chữ của bài thơ.", "Đây là câu Thấy, nói về ngọn núi cao.", null, "Đây là câu Kết, nói điều em muốn."],
+              "goi_y": ["Câu nào không có chữ của bài thơ, không có hình ảnh, cũng không có chuyện của người viết?"],
+              "giai": ["Chỗ ấy phải là câu Nhớ: một người, một chuyện thật.", "\"Rất xúc động\" thì viết về bài nào cũng được."] }
+          ] },
+        { "id": "b5", "dang": "ghep-cau", "muc": 2, "de": "Ghép thành câu **Nhớ**. Có **một** mảnh thừa.",
+          "manh": ["câu thơ ấy", "làm em nhớ", "cái ao", "sau nhà bà"],
+          "cach": ["cái ao | sau nhà bà | làm em nhớ | câu thơ ấy"],
+          "thua": [{ "c": "rất là xúc động", "vi": "\"Rất là xúc động\" không cho biết em nhớ tới ai, nhớ chuyện gì." }],
+          "goi_y": ["Câu Nhớ phải có một người, một chuyện thật."],
+          "giai": ["Nhớ cái gì: cái ao. Ở đâu: sau nhà bà. Thế là có chuyện của mình."],
+          "khac": [
+            { "manh": ["hình ảnh ấy", "làm em nhớ", "hôm bố cõng em", "qua chỗ nước ngập"],
+              "cach": ["hôm bố cõng em | qua chỗ nước ngập | làm em nhớ | hình ảnh ấy"],
+              "thua": [{ "c": "vô cùng sâu sắc", "vi": "\"Vô cùng sâu sắc\" không cho biết em nhớ tới ai, nhớ chuyện gì." }],
+              "goi_y": ["Câu Nhớ phải có một người, một chuyện thật."],
+              "giai": ["Nhớ ai: bố. Chuyện gì: cõng em qua chỗ nước ngập. Thế là có chuyện của mình."] }
+          ] },
+        { "id": "b6", "dang": "chon", "muc": 3, "de": "Đoạn này mới có bốn câu. Còn **thiếu câu nào**?",
+          "hinh": { "loai": "vo", "dong": ["Bài ca dao tả bông sen ở trong đầm.", "Em thích nhất câu \"Gần bùn mà chẳng hôi tanh mùi bùn\".", "Bông sen trắng muốt đứng thẳng giữa đám bùn đen.", "Đọc xong, em muốn mình cũng thẳng thắn như thế."] },
+          "dung": "Câu Nhớ",
+          "nhieu": [{ "c": "Câu Thấy", "vi": "Câu Thấy có rồi: \"Bông sen trắng muốt đứng thẳng giữa đám bùn đen.\"" }, { "c": "Câu Kết", "vi": "Câu Kết có rồi, chính là câu mở đầu bằng \"Đọc xong\"." }],
+          "goi_y": ["Đặt tên cho từng câu: Tên, Chọn, Thấy, Nhớ, Kết. Tên nào chưa dùng?"],
+          "giai": ["Bốn câu là Tên, Chọn, Thấy, Kết.", "Chưa có người nào, chuyện nào của em, nên thiếu câu **Nhớ**."],
+          "khac": [
+            { "hinh": { "loai": "vo", "dong": ["Bài Cảnh khuya của Hồ Chí Minh tả một đêm trăng trong rừng.", "Trăng, cây và hoa đan vào nhau như một bức tranh.", "Nó làm em nhớ đêm Trung thu ở sân đình.", "Đọc xong, em muốn tắt đèn ra ngắm trăng."] },
+              "dung": "Câu Chọn",
+              "nhieu": [{ "c": "Câu Tên", "vi": "Câu Tên có rồi, có cả tên bài lẫn tên tác giả." }, { "c": "Câu Nhớ", "vi": "Câu Nhớ có rồi: đêm Trung thu ở sân đình." }],
+              "goi_y": ["Đặt tên cho từng câu: Tên, Chọn, Thấy, Nhớ, Kết. Tên nào chưa dùng?"],
+              "giai": ["Bốn câu là Tên, Thấy, Nhớ, Kết.", "Chưa có chữ nào chép từ bài thơ, nên thiếu câu **Chọn**."] }
+          ] },
+        { "id": "b7", "dang": "chon", "muc": 3, "de": "Câu Thấy là: \"Chiếc thuyền nhỏ tí, nằm im giữa ao.\"\nCâu Nhớ nào **khớp** nhất?",
+          "dung": "Nó làm em nhớ ông ngồi câu một mình, im phăng phắc.",
+          "nhieu": [{ "c": "Nó làm em nhớ hôm đi tàu thuỷ đông nghịt người.", "vi": "Chuyện có thật, nhưng tàu đông nghịt thì ngược hẳn với chiếc thuyền nằm im." }, { "c": "Nó làm em nhớ biết bao kỉ niệm đẹp.", "vi": "Kỉ niệm nào thì chưa nói, đọc xong không thấy gì." }],
+          "goi_y": ["Chuyện được nhớ tới phải giống hình ảnh ở câu Thấy."],
+          "giai": ["Thuyền nằm im giữa ao, ông ngồi câu im phăng phắc: hai cảnh cùng yên, cùng vắng."],
+          "khac": [
+            { "de": "Câu Thấy là: \"Nước trong nguồn chảy mãi, chẳng bao giờ cạn.\"\nCâu Nhớ nào **khớp** nhất?",
+              "dung": "Nó làm em nhớ mẹ, chưa sáng nào quên nấu cơm cho em.",
+              "nhieu": [{ "c": "Nó làm em nhớ hôm bể nước nhà em cạn khô.", "vi": "Chuyện có thật, nhưng cạn khô thì ngược hẳn với dòng nước chảy mãi." }, { "c": "Nó làm em nhớ bao điều thiêng liêng.", "vi": "Điều gì thì chưa nói, đọc xong không thấy gì." }],
+              "goi_y": ["Chuyện được nhớ tới phải giống hình ảnh ở câu Thấy."],
+              "giai": ["Nước chảy mãi không cạn, mẹ chăm em không nghỉ sáng nào: hai điều giống nhau."] }
+          ] },
+        { "id": "b8", "dang": "tim-loi", "muc": 3, "khong_kiem": true, "de": "Đọc bài ca dao rồi tìm câu **viết sai** về bài.\nTrong đầm gì đẹp bằng sen\nLá xanh bông trắng lại chen nhị vàng\nNhị vàng bông trắng lá xanh\nGần bùn mà chẳng hôi tanh mùi bùn.\n(Ca dao)",
+          "dong": ["Bài ca dao khen sen đẹp nhất trong đầm.", "Bông sen trong bài có màu đỏ rực.", "Nhị của bông sen màu vàng.", "Sen ở gần bùn mà vẫn thơm."],
+          "sai": 1,
+          "sua": "Bông sen trong bài có màu **trắng**.",
+          "vi": ["Đúng: \"gì đẹp bằng sen\" nghĩa là không gì đẹp hơn sen.", null, "Đúng: bài viết \"nhị vàng\", tới hai lần.", "Đúng: \"chẳng hôi tanh mùi bùn\"."],
+          "goi_y": ["Đọc lại bài, dò từng câu: bài có nói thế không?"],
+          "giai": ["Bài viết \"bông trắng\", tới hai lần.", "Nêu cảm nghĩ gì cũng được, nhưng phải đúng với bài."],
+          "khac": [
+            { "de": "Đọc hai câu thơ rồi tìm câu **viết sai** về bài.\nAo thu lạnh lẽo nước trong veo,\nMột chiếc thuyền câu bé tẻo teo.\n(Nguyễn Khuyến, Thu điếu)",
+              "dong": ["Hai câu thơ tả cảnh ao vào mùa thu.", "Nước ao rất trong và lạnh.", "Trên ao có một chiếc thuyền câu.", "Chiếc thuyền ấy to lừng lững."],
+              "sai": 3,
+              "sua": "Chiếc thuyền ấy **bé tẻo teo**.",
+              "vi": ["Đúng: bài viết \"ao thu\".", "Đúng: \"lạnh lẽo\", \"trong veo\".", "Đúng: \"một chiếc thuyền câu\".", null],
+              "goi_y": ["Đọc lại bài, dò từng câu: bài có nói thế không?"],
+              "giai": ["Bài viết \"bé tẻo teo\", nghĩa là rất nhỏ.", "Nêu cảm nghĩ gì cũng được, nhưng phải đúng với bài."] }
+          ] }
+      ],
+      "viet": {
+        "ghep": "Em ghép các mảnh thành câu **Thấy**. Có **một** mảnh thừa đấy.",
+        "hoi": ["Em thích chỗ nào trong bài hơn?", "Đọc tới đó, trong đầu em hiện ra điều gì?", "Em thấy điều khác"],
+        "khung": [
+          { "ten": "Tên", "viec": "Bài gì, của ai, nói về điều gì? Ca dao thì ghi là ca dao.", "dau": "Bài …" },
+          { "ten": "Chọn", "viec": "Em thích câu nào, chữ nào nhất? Chép đúng, đặt trong ngoặc kép.", "dau": "Em thích nhất …" },
+          { "ten": "Thấy", "viec": "Hình ảnh ấy hiện ra trong đầu em thế nào?" },
+          { "ten": "Nhớ", "viec": "Nó làm em nhớ tới ai, chuyện gì của em?", "dau": "Nó làm em nhớ …" },
+          { "ten": "Kết", "viec": "Đọc xong, em muốn làm gì, nghĩ gì?", "dau": "Đọc xong, …" }
+        ],
+        "goi_y": [
+          "Câu Tên cứ nhìn dòng cuối của bài thơ mà ghi.",
+          "Bí câu Nhớ thì hỏi: hình ảnh này giống ai trong nhà mình, giống chỗ nào mình từng tới?",
+          "Bí câu Kết thì nghĩ xem: giờ em muốn gặp ai, muốn làm gì cho người ấy?"
+        ],
+        "soat": [
+          "Có tên bài, hoặc ghi rõ là ca dao.",
+          "Có chữ chép từ bài thơ, đúng từng chữ, trong ngoặc kép.",
+          "Câu Nhớ có một người hoặc một chuyện thật của em.",
+          "Không có câu nào chỉ khen \"rất hay, rất ý nghĩa\".",
+          "Đầu câu viết hoa, cuối câu có dấu chấm."
+        ],
+        "uu_tien": [2, 0, 1],
+        "muc": [
+          {
+            "ten": "Chữ của bài thơ",
+            "dat": "có chép ít nhất một câu hoặc một chữ của bài thơ, đúng, trong ngoặc kép.",
+            "chua": "không nhắc chữ nào của bài, hoặc chép sai.",
+            "khen": "Con chọn chữ trong bài thơ rất tinh.",
+            "sua": "Con chép thêm một câu thơ con thích, đặt trong ngoặc kép nhé.",
+            "sua_ngan": "chép một câu thơ em thích, đặt trong ngoặc kép"
+          },
+          {
+            "ten": "Nói rõ mình thấy gì",
+            "dat": "nói được hình ảnh ấy hiện ra thế nào, cho con nghĩ gì.",
+            "chua": "chỉ khen \"rất hay, rất ý nghĩa\".",
+            "khen": "Con tả điều mình thấy trong câu thơ rất rõ.",
+            "sua": "Con đổi chữ \"rất hay\" thành điều con nhìn thấy trong đầu nhé.",
+            "sua_ngan": "đổi \"rất hay\" thành điều em thấy trong đầu"
+          },
+          {
+            "ten": "Chuyện của con",
+            "dat": "có một người, một việc thật trong đời con.",
+            "chua": "chỉ viết \"em rất xúc động\", không có ai, không có chuyện gì.",
+            "khen": "Bố mẹ đọc tới chỗ con kể chuyện của mình mà thấy rất vui.",
+            "sua": "Con nghĩ xem câu thơ giống ai trong nhà mình, rồi viết thêm nhé.",
+            "sua_ngan": "viết thêm một người, một chuyện thật mà câu thơ làm em nhớ"
+          }
+        ],
+        "de": [
+          {
+            "hoi": "Nêu cảm nghĩ về bài ca dao hoa sen.",
+            "doc": "Trong đầm gì đẹp bằng sen\nLá xanh bông trắng lại chen nhị vàng\nNhị vàng bông trắng lá xanh\nGần bùn mà chẳng hôi tanh mùi bùn.\n(Ca dao)",
+            "phe": [
+              {
+                "ten": "Chỗ tả màu của bông sen",
+                "mau": [
+                  "Bài ca dao tả bông sen đẹp nhất trong đầm.",
+                  "Em thích nhất câu \"Nhị vàng bông trắng lá xanh\".",
+                  "Ba màu cứ đổi chỗ cho nhau, như em đang xoay bông hoa trên tay.",
+                  "Nó làm em nhớ bó sen bà mua cắm trên bàn thờ hôm rằm.",
+                  "Đọc xong, em muốn được đi thuyền ra giữa đầm một lần."
+                ],
+                "li": [
+                  { "c": "Ba màu đan vào nhau", "manh": ["lá xanh, bông trắng, nhị vàng", "đan vào nhau", "như một bức tranh"], "thua": [{ "c": "rất là đặc sắc", "vi": "\"Rất là đặc sắc\" là khen suông. Em tìm mảnh cho thấy ba màu ấy trông thế nào." }] },
+                  { "c": "Bông hoa như đang xoay", "manh": ["bông hoa", "như đang xoay", "trên tay em"], "cach": ["bông hoa | trên tay em | như đang xoay"], "thua": [{ "c": "vô cùng ý nghĩa", "vi": "\"Vô cùng ý nghĩa\" là khen suông. Em tìm mảnh cho thấy bông hoa trông thế nào." }] }
+                ]
+              },
+              {
+                "ten": "Chỗ gần bùn mà vẫn thơm",
+                "mau": [
+                  "Bài ca dao mượn hoa sen để nói về người.",
+                  "Em thích nhất câu \"Gần bùn mà chẳng hôi tanh mùi bùn\".",
+                  "Bông sen trắng tinh đứng thẳng giữa đám bùn đen.",
+                  "Nó làm em nhớ bác Tư cuối xóm, nhà nghèo mà nhặt được ví vẫn đem trả.",
+                  "Đọc xong, em muốn mình cũng sống thật thà như thế."
+                ],
+                "li": [
+                  { "c": "Bông hoa sạch giữa bùn", "manh": ["bông sen trắng tinh", "đứng thẳng", "giữa đám bùn đen"], "cach": ["giữa đám bùn đen | bông sen trắng tinh | đứng thẳng"], "thua": [{ "c": "rất là sâu sắc", "vi": "\"Rất là sâu sắc\" là khen suông. Em tìm mảnh cho thấy bông sen trông thế nào." }] },
+                  { "c": "Người nghèo mà tốt", "manh": ["bông sen", "giống như người nghèo", "mà vẫn thật thà"], "thua": [{ "c": "vô cùng ý nghĩa", "vi": "\"Vô cùng ý nghĩa\" là khen suông. Em tìm mảnh nói rõ bông sen giống ai." }] }
+                ]
+              }
+            ]
+          },
+          {
+            "hoi": "Nêu cảm nghĩ về bài ca dao công cha nghĩa mẹ.",
+            "doc": "Công cha như núi Thái Sơn\nNghĩa mẹ như nước trong nguồn chảy ra\nMột lòng thờ mẹ kính cha\nCho tròn chữ hiếu mới là đạo con.\n(Ca dao)",
+            "phe": [
+              {
+                "ten": "Công cha như núi",
+                "mau": [
+                  "Bài ca dao nói về công ơn của cha mẹ.",
+                  "Em thích nhất câu \"Công cha như núi Thái Sơn\".",
+                  "Ngọn núi cao tới tận mây, đứng dưới nhìn lên mỏi cả cổ.",
+                  "Nó làm em nhớ hôm bố cõng em qua chỗ nước ngập, lưng bố rộng như một quả núi.",
+                  "Đọc xong, em muốn tối nay đấm lưng cho bố."
+                ],
+                "li": [
+                  { "c": "Núi cao không đo nổi", "manh": ["ngọn núi ấy", "cao tới tận mây,", "chẳng ai đo nổi"], "thua": [{ "c": "rất là cảm động", "vi": "\"Rất là cảm động\" là khen suông. Em tìm mảnh cho thấy ngọn núi trông thế nào." }] },
+                  { "c": "Lưng bố rộng, vững", "manh": ["lưng bố", "vững chãi", "như một quả núi"], "thua": [{ "c": "vô cùng ý nghĩa", "vi": "\"Vô cùng ý nghĩa\" là khen suông. Em tìm mảnh cho thấy lưng bố giống cái gì." }] }
+                ]
+              },
+              {
+                "ten": "Nghĩa mẹ như nước trong nguồn",
+                "mau": [
+                  "Bài ca dao nói về công ơn của cha mẹ.",
+                  "Em thích nhất câu \"Nghĩa mẹ như nước trong nguồn chảy ra\".",
+                  "Dòng nước trong vắt cứ chảy mãi, chẳng bao giờ cạn.",
+                  "Nó làm em nhớ mẹ, sáng nào cũng dậy từ lúc trời còn tối để nấu cơm.",
+                  "Đọc xong, em muốn mai dậy sớm nhặt rau giúp mẹ."
+                ],
+                "li": [
+                  { "c": "Nước chảy mãi không cạn", "manh": ["dòng nước trong vắt", "cứ chảy mãi,", "chẳng bao giờ cạn"], "cach": ["dòng nước trong vắt | chẳng bao giờ cạn, | cứ chảy mãi"], "thua": [{ "c": "rất là cảm động", "vi": "\"Rất là cảm động\" là khen suông. Em tìm mảnh cho thấy dòng nước ra sao." }] },
+                  { "c": "Mẹ chăm em không nghỉ", "manh": ["mẹ chăm em", "hết ngày này", "sang ngày khác"], "cach": ["hết ngày này | sang ngày khác, | mẹ chăm em"], "thua": [{ "c": "vô cùng thiêng liêng", "vi": "\"Vô cùng thiêng liêng\" là khen suông. Em tìm mảnh cho thấy mẹ làm gì." }] }
+                ]
+              }
+            ]
+          },
+          {
+            "hoi": "Nêu cảm nghĩ về hai câu thơ trong bài Cảnh khuya.",
+            "doc": "Tiếng suối trong như tiếng hát xa,\nTrăng lồng cổ thụ, bóng lồng hoa.\n(Hồ Chí Minh, Cảnh khuya)",
+            "phe": [
+              {
+                "ten": "Chỗ tả tiếng suối",
+                "mau": [
+                  "Bài Cảnh khuya của Hồ Chí Minh tả một đêm trăng trong rừng.",
+                  "Em thích nhất câu \"Tiếng suối trong như tiếng hát xa\".",
+                  "Suối chảy khe khẽ, như có ai đang hát ở cuối rừng.",
+                  "Nó làm em nhớ tiếng bà hát ru em bé ngoài hiên.",
+                  "Đọc xong, em muốn tắt ti vi đi để nghe xem đêm có tiếng gì."
+                ],
+                "li": [
+                  { "c": "Suối như có người hát", "manh": ["tiếng suối", "nghe như ai hát", "ở cuối rừng"], "thua": [{ "c": "rất là đặc sắc", "vi": "\"Rất là đặc sắc\" là khen suông. Em tìm mảnh cho biết tiếng suối nghe thế nào." }] },
+                  { "c": "Đêm rất yên", "manh": ["đêm yên quá", "nên", "nghe rõ cả tiếng suối"], "thua": [{ "c": "rất là đặc sắc", "vi": "\"Rất là đặc sắc\" là khen suông. Em tìm mảnh cho biết đêm ấy ra sao." }] }
+                ]
+              },
+              {
+                "ten": "Chỗ tả trăng và hoa",
+                "mau": [
+                  "Bài Cảnh khuya của Hồ Chí Minh tả một đêm trăng trong rừng.",
+                  "Em thích nhất câu \"Trăng lồng cổ thụ, bóng lồng hoa\".",
+                  "Ánh trăng lọt qua tán cây, in bóng loang lổ xuống mặt đất như thêu hoa.",
+                  "Nó làm em nhớ đêm Trung thu, sân nhà bà cũng đầy bóng lá.",
+                  "Đọc xong, em muốn tắt đèn ra sân ngắm trăng."
+                ],
+                "li": [
+                  { "c": "Trăng lọt qua tán cây", "manh": ["ánh trăng", "lọt qua tán cây,", "in bóng xuống đất"], "thua": [{ "c": "vô cùng tuyệt vời", "vi": "\"Vô cùng tuyệt vời\" là khen suông. Em tìm mảnh cho thấy ánh trăng trông thế nào." }] },
+                  { "c": "Bóng lá như thêu hoa", "manh": ["bóng lá", "in trên mặt đất", "như thêu hoa"], "thua": [{ "c": "vô cùng tuyệt vời", "vi": "\"Vô cùng tuyệt vời\" là khen suông. Em tìm mảnh cho thấy bóng lá trông thế nào." }] }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    }
+  ]
+}

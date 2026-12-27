@@ -1,0 +1,401 @@
+{
+  "id": "cd3", "ten": "Thêm chi tiết cho câu", "lop": 6, "sgk": "Ngữ văn 6, tập một, Bài 5", "mo_ta": "Biến câu cụt thành câu có hình: hỏi thêm thế nào, ở đâu, gọi cả tai, mũi, tay ra tả.",
+  "y": [
+    {
+      "id": "a", "ten": "Hỏi thêm cho câu rõ hơn",
+      "giang": [
+        { "noi": "Hôm nay cô có một câu đúng mà dở. Đủ ai, đủ làm gì, chẳng sai dấu nào, thế mà đọc xong chẳng thấy gì.", "bang": "**Con mèo ngủ.**", "dang": "chao" },
+        { "noi": "Em nhắm mắt lại, nghĩ tới câu ấy. Con mèo trong đầu em trông thế nào?", "dang": "nghi", "doan": true, "chon": ["Mèo mướp gầy", "Mèo trắng béo", "Mèo tam thể"], "dap": ["Cô thì lại thấy một con mèo đen. Mỗi người thấy một con, tức là câu chưa cho ai thấy con nào cả.", "Bạn ngồi cạnh có khi lại thấy con mèo vàng. Mỗi người một con, tức là câu chưa cho ai thấy con nào cả.", "Nghe là thấy xinh rồi. Nhưng con mèo ấy ở trong đầu em, chứ câu trên bảng có nói đâu."] },
+        { "xoa": true, "noi": "Muốn mọi người cùng thấy một con mèo, em chỉ việc hỏi thêm. Con mèo thế nào? Trả lời xong thì ghép ngay vào câu.", "bang": "Con mèo **mướp béo ú** ngủ." },
+        { "xoa": true, "noi": "Nó ngủ ở đâu? Ngủ thế nào? Ghép tiếp hai câu trả lời ấy vào, con mèo hiện ra trước mắt luôn.", "bang": "Con mèo mướp béo ú ngủ **khì trên nóc tủ lạnh**." },
+        { "xoa": true, "noi": "Em so hai câu xem. Vẫn là chuyện mèo ngủ, mà một câu thì quên ngay, một câu thì muốn bật cười.", "cot": ["**Câu cụt**\nCon mèo ngủ.", "**Câu rõ**\nCon mèo mướp béo ú ngủ khì trên nóc tủ lạnh."], "cho": 4 },
+        { "xoa": true, "noi": "Cô gọi đó là ba câu hỏi thêm: thế nào, ở đâu, lúc nào. Không cần đủ cả ba, hỏi được câu nào thì thêm câu ấy.", "bang": "Ba câu hỏi thêm:\n**thế nào?**\n**ở đâu?**\n**lúc nào?**" },
+        { "xoa": true, "noi": "Cô làm thử với câu này: bà ngồi. Bà ngồi ở đâu, ngồi lúc nào nhỉ? Em nghĩ giúp cô với.", "bang": "Bà ngồi.", "dang": "nghi", "cho": 5 },
+        { "xoa": true, "noi": "Cô viết thế này. Đọc lên là thấy cả buổi trưa hè, có bà, có chõng tre, có cái quạt nan phe phẩy.", "hinh": { "loai": "cau", "manh": [["Trưa hè,", "lúc nào"], ["bà ngồi"], ["trên chõng tre,", "ở đâu"], ["tay phe phẩy quạt nan", "thế nào"]] } },
+        { "xoa": true, "noi": "Phần lúc nào, ở đâu thì để ở đầu câu hay cuối câu đều được. Để ở đầu thì nhớ dấu phẩy em học hôm trước.", "bang": "**Trưa hè,** bà ngồi trên chõng tre.\nBà ngồi trên chõng tre **lúc trưa hè**." },
+        { "xoa": true, "noi": "Đến lượt em. Câu gốc là: Nam chạy. Câu nào cho mình thấy rõ Nam chạy nhất?", "bang": "Nam chạy.", "chon": ["Nam chạy rất là nhanh lắm.", "Nam chạy băng qua sân, dép tuột một chiếc.", "Nam chạy, đúng là Nam đang chạy."], "dung": 1, "khen": "Thấy ngay cả chiếc dép văng ra, đúng không em! Thêm ở đâu, thế nào, là câu có hình liền.", "khen_lai": "Được rồi đấy. Có cái sân, có chiếc dép tuột, đọc là thấy Nam đang chạy.", "sua": ["Rất, rồi lại lắm, toàn chữ để nhấn thôi. Mình vẫn chưa thấy Nam chạy ở đâu, trông ra sao. Em thử câu khác xem.", null, "Câu này nói chạy hai lần, dài ra mà chẳng thêm gì mới. Em tìm câu có chi tiết nhìn thấy được nhé."] },
+        { "xoa": true, "noi": "Dặn em một điều. Thêm không phải là nhét cho dài. Chi tiết nào thêm vào thì phải giúp người ta thấy rõ hơn.", "bang": "~~Con mèo rất rất là đẹp vô cùng.~~\nCon mèo có **vệt trắng trên mũi**.", "dang": "nghi" },
+        { "xoa": true, "noi": "Vậy là gặp câu cụt, em cứ hỏi thế nào, ở đâu, lúc nào, rồi ghép câu trả lời vào. Ai đọc cũng thấy đúng điều em thấy.", "bang": "**Thế nào? Ở đâu? Lúc nào?**\ntrả lời được thì ghép vào câu", "dang": "mung" }
+      ],
+      "ghi_nho": [
+        "Câu cụt thì hỏi thêm: **thế nào? ở đâu? lúc nào?** Trả lời được thì ghép vào câu.",
+        "Thêm để người đọc **thấy rõ hơn**, đừng thêm \"rất, lắm, vô cùng\" cho dài.",
+        "Phần lúc nào, ở đâu đứng đầu câu thì có dấu phẩy sau nó."
+      ],
+      "cau": [
+        { "id": "a1", "dang": "chon", "muc": 1, "de": "Câu gốc: \"Em bé cười.\"\nCâu nào đã thêm chi tiết **thế nào**, **ở đâu**?",
+          "dung": "Em bé cười toe trong lòng mẹ.",
+          "nhieu": [{ "c": "Em bé cười, em bé lại cười.", "vi": "Câu này nói cười hai lần, không thêm gì mới." }, { "c": "Em bé rất là hay cười luôn.", "vi": "\"Rất là, luôn\" chỉ để nhấn. Bé cười ra sao, ở đâu thì chưa biết." }],
+          "goi_y": ["Câu nào đọc xong em thấy được một cảnh?"],
+          "giai": ["Thế nào: cười toe. Ở đâu: trong lòng mẹ."],
+          "khac": [
+            { "de": "Câu gốc: \"Bác Tư ngồi.\"\nCâu nào đã thêm chi tiết **thế nào**, **ở đâu**?",
+              "dung": "Bác Tư ngồi vắt chân trên ghế đá.",
+              "nhieu": [{ "c": "Bác Tư ngồi, đúng là bác đang ngồi.", "vi": "Câu này nói ngồi hai lần, không thêm gì mới." }, { "c": "Bác Tư rất là thích ngồi luôn.", "vi": "\"Rất là, luôn\" chỉ để nhấn. Bác ngồi ra sao, ở đâu thì chưa biết." }],
+              "goi_y": ["Câu nào đọc xong em thấy được một cảnh?"],
+              "giai": ["Thế nào: vắt chân. Ở đâu: trên ghế đá."] },
+            { "de": "Câu gốc: \"Chiếc xe chạy.\"\nCâu nào đã thêm chi tiết **thế nào**, **ở đâu**?",
+              "dung": "Chiếc xe chạy ì ạch lên con dốc.",
+              "nhieu": [{ "c": "Chiếc xe chạy, xe cứ thế chạy.", "vi": "Câu này nói chạy hai lần, không thêm gì mới." }, { "c": "Chiếc xe chạy rất là đặc biệt.", "vi": "\"Đặc biệt\" thế nào thì chưa biết, xe chạy ở đâu cũng chưa biết." }],
+              "goi_y": ["Câu nào đọc xong em thấy được một cảnh?"],
+              "giai": ["Thế nào: ì ạch. Ở đâu: lên con dốc."] }
+          ] },
+        { "id": "a2", "dang": "ghep", "muc": 1, "de": "Phần **in đậm** trả lời cho câu hỏi nào?",
+          "cap": [["**Tối qua,** em đi ngủ sớm.", "lúc nào?"], ["Chim đậu **trên dây điện**.", "ở đâu?"], ["Nam ăn **ngấu nghiến**.", "thế nào?"], ["**Bà ngoại** gọi điện.", "ai?"]],
+          "goi_y": ["Đọc phần in đậm, rồi thử hỏi lần lượt: ai, lúc nào, ở đâu, thế nào."],
+          "giai": ["\"Tối qua\" là lúc nào, \"trên dây điện\" là ở đâu.", "\"Ngấu nghiến\" cho biết ăn thế nào, \"bà ngoại\" cho biết ai gọi."],
+          "khac": [
+            { "cap": [["**Mùa đông,** ao cạn nước.", "lúc nào?"], ["Chìa khoá rơi **dưới gầm giường**.", "ở đâu?"], ["Đồng hồ kêu **tích tắc**.", "thế nào?"], ["**Chú Ba** sửa mái nhà.", "ai?"]],
+              "goi_y": ["Đọc phần in đậm, rồi thử hỏi lần lượt: ai, lúc nào, ở đâu, thế nào."],
+              "giai": ["\"Mùa đông\" là lúc nào, \"dưới gầm giường\" là ở đâu.", "\"Tích tắc\" cho biết kêu thế nào, \"chú Ba\" cho biết ai sửa."] }
+          ] },
+        { "id": "a3", "dang": "chon", "muc": 2, "de": "Thêm gì vào chỗ trống để người đọc **thấy rõ** nhất?\nÔng em có chòm râu ……",
+          "dung": "bạc trắng, dài tới ngực",
+          "nhieu": [{ "c": "rất đẹp", "vi": "Đẹp thế nào thì người đọc chưa thấy được." }, { "c": "ở trên mặt", "vi": "Râu ai chẳng ở trên mặt, thêm vào cũng như không." }],
+          "goi_y": ["Thử vẽ trong đầu. Chi tiết nào vẽ ra được?"],
+          "giai": ["Bạc trắng: thấy màu. Dài tới ngực: thấy hình.", "Chi tiết hay là chi tiết vẽ ra được."],
+          "khac": [
+            { "de": "Thêm gì vào chỗ trống để người đọc **thấy rõ** nhất?\nBà em có đôi bàn tay ……",
+              "dung": "gầy, nổi rõ gân xanh",
+              "nhieu": [{ "c": "rất đặc biệt", "vi": "Đặc biệt thế nào thì người đọc chưa thấy được." }, { "c": "có mười ngón", "vi": "Tay ai chẳng có mười ngón, thêm vào cũng như không." }],
+              "goi_y": ["Thử vẽ trong đầu. Chi tiết nào vẽ ra được?"],
+              "giai": ["Gầy: thấy dáng. Nổi rõ gân xanh: thấy hình, thấy màu.", "Chi tiết hay là chi tiết vẽ ra được."] },
+            { "de": "Thêm gì vào chỗ trống để người đọc **thấy rõ** nhất?\nCon chó nhà em có cái đuôi ……",
+              "dung": "cộc lốc, lúc nào cũng ngoáy tít",
+              "nhieu": [{ "c": "rất là hay", "vi": "Hay thế nào thì người đọc chưa thấy được." }, { "c": "ở phía sau", "vi": "Đuôi con nào chẳng ở phía sau, thêm vào cũng như không." }],
+              "goi_y": ["Thử vẽ trong đầu. Chi tiết nào vẽ ra được?"],
+              "giai": ["Cộc lốc: thấy hình. Ngoáy tít: thấy nó đang làm gì.", "Chi tiết hay là chi tiết vẽ ra được."] }
+          ] },
+        { "id": "a4", "dang": "ghep-cau", "muc": 2, "de": "Ghép thành câu có **lúc nào**, **con gì (ai)**, **làm gì**, **ở đâu**. Thừa **một** mảnh.",
+          "manh": ["nửa đêm,", "con mèo", "nhảy phịch", "xuống mái tôn"],
+          "cach": ["con mèo | nhảy phịch | xuống mái tôn | nửa đêm", "con mèo | nửa đêm | nhảy phịch | xuống mái tôn"],
+          "thua": [{ "c": "rất là hay", "vi": "\"Rất là hay\" chỉ khen chung chung, không cho thấy thêm gì." }],
+          "goi_y": ["Mảnh có dấu phẩy là phần lúc nào, đặt lên đầu cho dễ.", "Mảnh thừa là mảnh không trả lời câu hỏi nào trong bốn câu ấy."],
+          "giai": ["Lúc nào: nửa đêm. Con gì: con mèo.", "Làm gì: nhảy phịch. Ở đâu: xuống mái tôn."],
+          "khac": [
+            { "manh": ["chiều muộn,", "đàn trâu", "lững thững đi", "về chuồng"],
+              "cach": ["đàn trâu | lững thững đi | về chuồng | chiều muộn", "đàn trâu | chiều muộn | lững thững đi | về chuồng"],
+              "thua": [{ "c": "thật là đẹp", "vi": "\"Thật là đẹp\" chỉ khen chung chung, không cho thấy thêm gì." }],
+              "goi_y": ["Mảnh có dấu phẩy là phần lúc nào, đặt lên đầu cho dễ.", "Mảnh thừa là mảnh không trả lời câu hỏi nào trong bốn câu ấy."],
+              "giai": ["Lúc nào: chiều muộn. Con gì: đàn trâu.", "Làm gì: lững thững đi. Ở đâu: về chuồng."] },
+            { "manh": ["tan học,", "Hà", "chạy ào", "ra cổng"],
+              "cach": ["Hà | chạy ào | ra cổng | tan học", "Hà | tan học | chạy ào | ra cổng"],
+              "thua": [{ "c": "vô cùng tuyệt vời", "vi": "\"Vô cùng tuyệt vời\" chỉ khen chung chung, không cho thấy thêm gì." }],
+              "goi_y": ["Mảnh có dấu phẩy là phần lúc nào, đặt lên đầu cho dễ.", "Mảnh thừa là mảnh không trả lời câu hỏi nào trong bốn câu ấy."],
+              "giai": ["Lúc nào: tan học. Ai: Hà.", "Làm gì: chạy ào. Ở đâu: ra cổng."] }
+          ] },
+        { "id": "a5", "dang": "tim-loi", "muc": 2, "khong_kiem": true, "de": "Hà tả căn bếp. Câu nào **khen chung chung**, đọc xong chẳng thấy hình gì?",
+          "dong": ["Bếp nhà em nằm cạnh giếng nước.", "Cái bếp ấy vô cùng đặc biệt.", "Trên tường treo ba cái chảo đen nhẻm.", "Góc bếp có đống củi xếp ngay ngắn."],
+          "sai": 1,
+          "sua": "Cái bếp ấy thấp tới mức bố em phải cúi đầu mới vào được.",
+          "vi": ["Câu này cho biết bếp ở đâu, vẽ ra được.", null, "Câu này có ba cái chảo đen nhẻm, vẽ ra được.", "Câu này có đống củi xếp ngay ngắn, vẽ ra được."],
+          "goi_y": ["Nhắm mắt lại sau mỗi câu. Câu nào em không vẽ ra được gì?"],
+          "giai": ["\"Vô cùng đặc biệt\" thì đặc biệt chỗ nào? Người đọc chịu.", "Thay bằng một chi tiết nhìn thấy được."],
+          "khac": [
+            { "de": "Nam tả con đường tới trường. Câu nào **khen chung chung**, đọc xong chẳng thấy hình gì?",
+              "dong": ["Con đường tới trường có hai hàng xoan.", "Mùa xuân, hoa xoan rụng tím mặt đường.", "Sáng nào cũng có bà cụ ngồi bán xôi.", "Đó là một con đường tuyệt đẹp."],
+              "sai": 3,
+              "sua": "Đi hết con đường ấy là em vừa ăn xong gói xôi.",
+              "vi": ["Câu này có hai hàng xoan, vẽ ra được.", "Câu này có hoa rụng tím mặt đường, vẽ ra được.", "Câu này có bà cụ bán xôi, vẽ ra được.", null],
+              "goi_y": ["Nhắm mắt lại sau mỗi câu. Câu nào em không vẽ ra được gì?"],
+              "giai": ["\"Tuyệt đẹp\" thì đẹp chỗ nào? Người đọc chịu.", "Thay bằng một chi tiết nhìn thấy được."] }
+          ] },
+        { "id": "a6", "dang": "chon", "muc": 3, "de": "Nam muốn người đọc **thấy** được trời nóng. Câu nào làm được?",
+          "dung": "Con chó nằm thè lưỡi, nhựa đường dính cả vào dép.",
+          "nhieu": [{ "c": "Trời hôm ấy rất nóng, nóng vô cùng.", "vi": "Nói nóng hai lần, mà mình vẫn chưa thấy cảnh nào cả." }, { "c": "Thời tiết hôm ấy vô cùng đặc biệt.", "vi": "Đặc biệt là nóng hay rét? Người đọc không biết." }],
+          "goi_y": ["Câu hay có khi chẳng cần nói chữ \"nóng\". Tìm câu vẽ ra được một cảnh."],
+          "giai": ["Chó thè lưỡi, nhựa đường chảy ra: nhìn là biết trời nóng.", "Chi tiết nói hộ mình, khỏi cần \"rất, vô cùng\"."],
+          "khac": [
+            { "de": "Hà muốn người đọc **thấy** được bà đã già. Câu nào làm được?",
+              "dung": "Bà đi từng bước ngắn, một tay vịn vào tường.",
+              "nhieu": [{ "c": "Bà em đã già, già lắm rồi.", "vi": "Nói già hai lần, mà mình vẫn chưa thấy bà trông thế nào." }, { "c": "Bà em là một người rất tuyệt vời.", "vi": "Câu này khen chung chung, không nói gì tới chuyện bà già." }],
+              "goi_y": ["Câu hay có khi chẳng cần nói chữ \"già\". Tìm câu vẽ ra được một cảnh."],
+              "giai": ["Đi từng bước ngắn, vịn vào tường: nhìn là biết bà đã yếu.", "Chi tiết nói hộ mình, khỏi cần \"già lắm\"."] },
+            { "de": "Hà muốn người đọc **thấy** được Minh đang đói. Câu nào làm được?",
+              "dung": "Minh vét sạch cả miếng cháy dưới đáy nồi.",
+              "nhieu": [{ "c": "Lúc ấy Minh đói, đói vô cùng.", "vi": "Nói đói hai lần, mà mình vẫn chưa thấy Minh làm gì." }, { "c": "Minh là người ăn uống rất hay.", "vi": "Hay thế nào thì không biết, chuyện đói cũng chẳng thấy đâu." }],
+              "goi_y": ["Câu hay có khi chẳng cần nói chữ \"đói\". Tìm câu vẽ ra được một cảnh."],
+              "giai": ["Vét sạch cả miếng cháy: nhìn là biết Minh đói.", "Chi tiết nói hộ mình, khỏi cần \"vô cùng\"."] }
+          ] },
+        { "id": "a7", "dang": "ghep-cau", "muc": 3, "de": "Ghép thành một câu cho người đọc thấy rõ cảnh. Thừa **hai** mảnh.",
+          "manh": ["trên bàn học,", "chiếc đèn nhỏ", "toả ánh sáng vàng"],
+          "cach": ["chiếc đèn nhỏ | toả ánh sáng vàng | trên bàn học", "chiếc đèn nhỏ | trên bàn học | toả ánh sáng vàng"],
+          "thua": [{ "c": "vô cùng tuyệt vời", "vi": "Mảnh này khen chung chung, không cho thấy thêm gì." }, { "c": "cái bóng đèn vỡ", "vi": "Bóng đã vỡ thì làm sao toả sáng được nữa em." }],
+          "goi_y": ["Tìm mảnh nói ở đâu trước. Rồi hỏi: ở đó có cái gì, ai, đang làm gì?", "Bỏ mảnh khen chung chung, bỏ mảnh vô lí."],
+          "giai": ["Ở đâu: trên bàn học. Cái gì: chiếc đèn nhỏ.", "Thế nào: toả ánh sáng vàng."],
+          "khac": [
+            { "manh": ["ngoài ngõ,", "bác bán kem", "lắc chuông leng keng"],
+              "cach": ["bác bán kem | lắc chuông leng keng | ngoài ngõ", "bác bán kem | ngoài ngõ | lắc chuông leng keng"],
+              "thua": [{ "c": "rất là đặc biệt", "vi": "Mảnh này khen chung chung, không cho thấy thêm gì." }, { "c": "que kem mát lạnh", "vi": "Que kem không tự lắc chuông được đâu em." }],
+              "goi_y": ["Tìm mảnh nói ở đâu trước. Rồi hỏi: ở đó có cái gì, ai, đang làm gì?", "Bỏ mảnh khen chung chung, bỏ mảnh vô lí."],
+              "giai": ["Ở đâu: ngoài ngõ. Ai: bác bán kem.", "Làm gì: lắc chuông leng keng."] }
+          ] },
+        { "id": "a8", "dang": "tim-loi", "muc": 3, "khong_kiem": true, "de": "Cả đoạn tả **một trưa hè nóng**. Câu nào thêm chi tiết **không khớp**?",
+          "dong": ["Trưa hè, con ngõ vắng tanh.", "Nắng đổ xuống mái tôn chói cả mắt.", "Đàn gà nằm há mỏ dưới gốc chuối.", "Bà cụ co ro trong chiếc áo bông dày."],
+          "sai": 3,
+          "sua": "Bà cụ ngồi ngoài hiên, phe phẩy cái quạt nan.",
+          "vi": ["Trưa nắng thì ngõ vắng, khớp với cảnh.", "Nắng chói mái tôn, khớp với cảnh.", "Gà há mỏ vì nóng, khớp với cảnh.", null],
+          "goi_y": ["Mỗi chi tiết phải giúp người đọc thấy cùng một cảnh. Câu nào kéo mình sang cảnh khác?"],
+          "giai": ["Co ro, áo bông là cảnh mùa đông.", "Chi tiết phải cùng kể một buổi trưa nóng."],
+          "khac": [
+            { "de": "Cả đoạn tả **một đêm khuya yên tĩnh**. Câu nào thêm chi tiết **không khớp**?",
+              "dong": ["Nửa đêm, cả nhà đã ngủ say.", "Ngoài đường, xe cộ bấm còi inh ỏi.", "Trên tường, đồng hồ kêu tích tắc.", "Con mèo rón rén đi qua bậc cửa."],
+              "sai": 1,
+              "sua": "Ngoài đường, không còn một bóng người.",
+              "vi": ["Cả nhà ngủ say, khớp với cảnh.", null, "Yên lắm mới nghe được tiếng đồng hồ, khớp với cảnh.", "Mèo đi rón rén, khớp với cảnh."],
+              "goi_y": ["Mỗi chi tiết phải giúp người đọc thấy cùng một cảnh. Câu nào kéo mình sang cảnh khác?"],
+              "giai": ["Còi xe inh ỏi thì không còn yên tĩnh nữa.", "Chi tiết phải cùng kể một đêm yên."] }
+          ] }
+      ]
+    },
+    {
+      "id": "b", "ten": "Tả bằng mắt, tai, mũi, tay",
+      "giang": [
+        { "noi": "Tan học về, mới tới đầu ngõ, chưa nhìn thấy bếp mà em đã biết tối nay nhà nấu gì. Em biết nhờ đâu?", "bang": "Chưa nhìn thấy mà đã biết!", "dang": "chao", "doan": true, "chon": ["Nhờ cái mũi", "Nhờ cái tai"], "dap": ["Phải rồi, mùi cá kho bay ra tận ngõ cơ mà. Thế mà lúc viết văn tả, nhiều bạn lại quên mất cái mũi.", "Cũng đúng, nghe mỡ xèo xèo là đoán được ngay. Thế mà lúc viết văn tả, nhiều bạn lại quên mất cái tai."] },
+        { "xoa": true, "noi": "Em đọc đoạn tả chợ của Minh nhé. Minh dùng mắt, dùng tai hay dùng mũi?", "bang": "Chợ sáng rất đông. Cá bày trên mẹt. Rau xếp thành đống xanh mướt.", "cho": 5 },
+        { "xoa": true, "noi": "Toàn là mắt thôi. Đọc cứ như xem ti vi tắt tiếng. Chợ gì mà không có một tiếng rao, chẳng có một mùi nào.", "bang": "Chợ của Minh:\n**mắt** có rồi\ntai? mũi? tay?", "dang": "nghi" },
+        { "xoa": true, "noi": "Mình có bốn người thợ: mắt nhìn, tai nghe, mũi ngửi, tay chạm. Tả cái gì thì gọi ít nhất hai người thợ ra làm.", "bang": "**Mắt** thấy gì?\n**Tai** nghe gì?\n**Mũi** ngửi thấy gì?\n**Tay** chạm vào thấy sao?" },
+        { "xoa": true, "noi": "Cô gọi tai, mũi với tay ra giúp Minh. Em đọc lại xem, có thấy như mình đang đứng giữa chợ không?", "bang": "Chợ sáng đông nghịt. Tiếng rao cá lanh lảnh. Mùi hành phi thơm nức. Rau còn ướt sương, chạm vào lạnh cả tay.", "cho": 7 },
+        { "xoa": true, "noi": "Em để ý mấy chữ này. Lanh lảnh, thơm nức, đọc lên là nghe thấy, ngửi thấy liền. Tả hay là nhờ chọn được chữ như thế.", "bang": "tiếng rao **lanh lảnh**\nmùi hành **thơm nức**\nmớ rau **lạnh tay**" },
+        { "xoa": true, "noi": "Giờ cô tả một cơn mưa. Cô viết: mưa rất to. Câu này gọi được người thợ nào ra chưa em?", "hinh": { "loai": "vo", "dong": ["Mưa rất to."] }, "dang": "nghi", "cho": 4 },
+        { "xoa": true, "noi": "Chưa gọi ai cả. Cô gạch đi, gọi tai trước: mưa kêu thế nào trên mái tôn? Rồi gọi mũi: đất ướt có mùi gì?", "hinh": { "loai": "vo", "nhan": ["Tai", "Mũi"], "dong": ["~~Mưa rất to.~~ Mưa nện rầm rầm trên mái tôn.", "Mùi đất ẩm bốc lên ngai ngái."] } },
+        { "xoa": true, "noi": "Thêm mắt với tay nữa là đủ bộ. Em đọc to cả bốn câu, xem có thấy ướt người không nào.", "hinh": { "loai": "vo", "nhan": ["Tai", "Mũi", "Mắt", "Tay"], "dong": ["Mưa nện rầm rầm trên mái tôn.", "Mùi đất ẩm bốc lên ngai ngái.", "Nước chảy thành dòng dọc bờ hiên.", "Em thò tay ra hứng, mát lạnh tới tận khuỷu."] }, "cho": 7 },
+        { "xoa": true, "noi": "Nhà văn Thạch Lam tả một phiên chợ đã tan, trời tối, chẳng còn ai. Ông gọi cái mũi ra. Đọc mà ngửi thấy cả nền chợ.", "bang": "\"Một mùi âm ẩm bốc lên, hơi nóng của ban ngày lẫn mùi cát bụi quen thuộc quá…\"\n(Thạch Lam, Hai đứa trẻ)", "cho": 6 },
+        { "xoa": true, "noi": "Đến lượt em. Câu nào gọi đúng người thợ tai ra làm việc?", "bang": "Câu nào **nghe** được?", "chon": ["Dép cô giáo lộp cộp ngoài hành lang.", "Hành lang lớp em dài và hẹp.", "Hành lang thoang thoảng mùi vôi mới."], "dung": 0, "khen": "Nghe thấy cả bước chân rồi! Lộp cộp là tiếng, mà tiếng thì chỉ có tai mới bắt được.", "khen_lai": "Em nghe ra rồi. Lộp cộp là tiếng dép, đúng việc của cái tai.", "sua": [null, "Dài với hẹp thì phải nhìn mới biết, việc của mắt em ạ. Em tìm câu có tiếng kêu xem.", "Mùi vôi là việc của cái mũi. Em tìm câu nào đọc lên nghe thành tiếng nhé."] },
+        { "xoa": true, "noi": "Đừng bắt một câu gánh cả bốn người thợ. Mỗi câu một người làm cho ra việc, cả đoạn có từ hai người trở lên là hay rồi.", "bang": "Mỗi câu gọi **một người thợ**.\nCả đoạn có từ **hai người** trở lên.", "dang": "dong-vien" },
+        { "xoa": true, "noi": "Từ nay tả cái gì, em nhắm mắt lại nửa phút. Nghe xem có tiếng gì, ngửi xem có mùi gì. Rồi hẵng cầm bút.", "bang": "**Mắt – Tai – Mũi – Tay**", "dang": "mung" }
+      ],
+      "ghi_nho": [
+        "Tả thì gọi bốn người thợ: **mắt** nhìn, **tai** nghe, **mũi** ngửi, **tay** chạm.",
+        "Mỗi câu gọi một người thợ, cả đoạn có từ hai người trở lên.",
+        "Chọn chữ nghe ra tiếng, ngửi ra mùi: **lanh lảnh, thơm nức, mát lạnh**."
+      ],
+      "cau": [
+        { "id": "b1", "dang": "ghep", "muc": 1, "de": "Câu nào do **người thợ** nào làm?",
+          "cap": [["**Mắt**", "Mặt trời đỏ ối sau rặng tre."], ["**Tai**", "Ve kêu ran cả góc sân."], ["**Mũi**", "Hương bưởi thoảng qua cửa sổ."], ["**Tay**", "Vỏ mít gai góc, chạm vào nhói đau."]],
+          "goi_y": ["Tìm chữ chỉ màu, chỉ tiếng, chỉ mùi trong từng câu."],
+          "giai": ["Đỏ ối là màu: mắt. Kêu ran là tiếng: tai.", "Hương bưởi là mùi: mũi. Chạm vào nhói đau: tay."],
+          "khac": [
+            { "cap": [["**Mắt**", "Đèn ông sao nhấp nháy xanh đỏ."], ["**Tai**", "Trống múa lân thùng thùng ngoài ngõ."], ["**Mũi**", "Bánh nướng mới bóc thơm mùi lá chanh."], ["**Tay**", "Quả hồng cầm vào mềm nhũn, lành lạnh."]],
+              "goi_y": ["Tìm chữ chỉ màu, chỉ tiếng, chỉ mùi trong từng câu."],
+              "giai": ["Xanh đỏ là màu: mắt. Thùng thùng là tiếng: tai.", "Mùi lá chanh: mũi. Cầm vào mềm, lạnh: tay."] }
+          ] },
+        { "id": "b2", "dang": "chon", "muc": 1, "de": "Câu nào tả bằng **mũi**?",
+          "dung": "Áo bố còn vương mùi dầu máy.",
+          "nhieu": [{ "c": "Áo bố màu xanh, sờn ở cổ tay.", "vi": "Màu xanh, chỗ sờn thì phải nhìn, việc của mắt." }, { "c": "Áo bố bay phần phật trên dây phơi.", "vi": "\"Phần phật\" là tiếng kêu, việc của tai." }],
+          "goi_y": ["Mỗi câu cho em nhìn thấy, nghe thấy, ngửi thấy hay chạm thấy?"],
+          "giai": ["\"Mùi dầu máy\" thì phải ngửi mới biết, việc của mũi."],
+          "khac": [
+            { "de": "Câu nào tả bằng **tai**?",
+              "dung": "Cánh cửa sổ kẽo kẹt mỗi lần gió lùa.",
+              "nhieu": [{ "c": "Cánh cửa sổ đã tróc hết sơn.", "vi": "Tróc sơn thì phải nhìn, việc của mắt." }, { "c": "Khung cửa thô ráp, sờ vào xước tay.", "vi": "Sờ vào mới biết thô ráp, việc của tay." }],
+              "goi_y": ["Mỗi câu cho em nhìn thấy, nghe thấy, ngửi thấy hay chạm thấy?"],
+              "giai": ["\"Kẽo kẹt\" là tiếng kêu, việc của tai."] },
+            { "de": "Câu nào tả bằng **tay**?",
+              "dung": "Nước giếng lạnh buốt cả ngón.",
+              "nhieu": [{ "c": "Nước giếng trong, nhìn thấy cả đáy.", "vi": "Trong thì phải nhìn, việc của mắt." }, { "c": "Gầu chạm nước giếng kêu tõm một cái.", "vi": "\"Tõm\" là tiếng kêu, việc của tai." }],
+              "goi_y": ["Mỗi câu cho em nhìn thấy, nghe thấy, ngửi thấy hay chạm thấy?"],
+              "giai": ["\"Lạnh buốt cả ngón\" thì phải chạm vào mới biết, việc của tay."] }
+          ] },
+        { "id": "b3", "dang": "chon", "muc": 2, "de": "Chữ nào điền vào thì đọc lên **nghe ra tiếng**?\nMưa rơi …… trên tàu lá chuối.",
+          "dung": "lộp độp",
+          "nhieu": [{ "c": "rất to", "vi": "\"Rất to\" cho biết mưa to, nhưng chưa nghe ra tiếng gì." }, { "c": "trắng xoá", "vi": "\"Trắng xoá\" là màu, việc của mắt." }],
+          "goi_y": ["Đọc to từng chữ. Chữ nào kêu lên giống tiếng thật?"],
+          "giai": ["\"Lộp độp\" đọc lên giống hệt tiếng mưa trên lá."],
+          "khac": [
+            { "de": "Chữ nào điền vào thì đọc lên **nghe ra tiếng**?\nLá khô …… dưới chân em.",
+              "dung": "xào xạc",
+              "nhieu": [{ "c": "rất nhiều", "vi": "\"Rất nhiều\" cho biết lá nhiều, nhưng chưa nghe ra tiếng gì." }, { "c": "vàng ruộm", "vi": "\"Vàng ruộm\" là màu, việc của mắt." }],
+              "goi_y": ["Đọc to từng chữ. Chữ nào kêu lên giống tiếng thật?"],
+              "giai": ["\"Xào xạc\" đọc lên giống hệt tiếng giẫm lên lá khô."] },
+            { "de": "Chữ nào điền vào thì đọc lên **nghe ra tiếng**?\nCon ong bay …… quanh chùm hoa nhãn.",
+              "dung": "vo ve",
+              "nhieu": [{ "c": "rất nhanh", "vi": "\"Rất nhanh\" cho biết ong bay nhanh, nhưng chưa nghe ra tiếng gì." }, { "c": "chấp chới", "vi": "\"Chấp chới\" là dáng bay, việc của mắt." }],
+              "goi_y": ["Đọc to từng chữ. Chữ nào kêu lên giống tiếng thật?"],
+              "giai": ["\"Vo ve\" đọc lên giống hệt tiếng cánh ong."] }
+          ] },
+        { "id": "b4", "dang": "tim-loi", "muc": 2, "khong_kiem": true, "de": "Nam tả quán phở buổi sáng. Câu nào **chẳng gọi người thợ nào** ra làm việc?",
+          "dong": ["Hơi nước bốc lên trắng cả quán.", "Quán phở ấy rất tuyệt vời.", "Dao thái thịt lách cách trên thớt.", "Mùi hành, mùi quế bay ra tận đường."],
+          "sai": 1,
+          "sua": "Bát phở nóng rẫy, bưng một lúc phải đổi tay.",
+          "vi": ["Hơi nước trắng: mắt làm việc rồi.", null, "Lách cách trên thớt: tai làm việc rồi.", "Mùi hành, mùi quế: mũi làm việc rồi."],
+          "goi_y": ["Với từng câu, em hỏi: nhìn thấy gì, nghe thấy gì, ngửi thấy gì, chạm thấy gì?"],
+          "giai": ["\"Rất tuyệt vời\" là khen chung chung, không thấy, không nghe, không ngửi được.", "Gọi thêm tay: \"nóng rẫy, phải đổi tay\"."],
+          "khac": [
+            { "de": "Hà tả vườn nhà bà. Câu nào **chẳng gọi người thợ nào** ra làm việc?",
+              "dong": ["Vườn bà là một nơi rất ý nghĩa.", "Buồng chuối chín vàng, bị chim mổ lỗ chỗ.", "Bụi tre rì rào suốt buổi trưa.", "Vỏ cây khế sần sùi, bám rêu ẩm tay."],
+              "sai": 0,
+              "sua": "Vừa mở cổng vườn, em đã ngửi thấy mùi ổi chín.",
+              "vi": [null, "Chín vàng, lỗ chỗ: mắt làm việc rồi.", "Rì rào: tai làm việc rồi.", "Sần sùi, ẩm tay: tay làm việc rồi."],
+              "goi_y": ["Với từng câu, em hỏi: nhìn thấy gì, nghe thấy gì, ngửi thấy gì, chạm thấy gì?"],
+              "giai": ["\"Rất ý nghĩa\" là khen chung chung, không thấy, không nghe, không ngửi được.", "Gọi thêm mũi: \"ngửi thấy mùi ổi chín\"."] }
+          ] },
+        { "id": "b5", "dang": "ghep-cau", "muc": 2, "de": "Ghép thành một câu tả. Thừa **một** mảnh, vì mảnh ấy **gọi nhầm thợ**.",
+          "manh": ["mùi ngô nướng", "thơm lừng", "cả đầu ngõ"],
+          "cach": ["cả đầu ngõ | thơm lừng | mùi ngô nướng", "thơm lừng | mùi ngô nướng | cả đầu ngõ", "thơm lừng | cả đầu ngõ | mùi ngô nướng"],
+          "thua": [{ "c": "kêu leng keng", "vi": "Mùi thì mũi ngửi, làm gì có tiếng leng keng em." }],
+          "goi_y": ["Vật trong câu thì mình nghe, ngửi hay chạm?", "Mảnh nào là việc của người thợ khác thì bỏ ra."],
+          "giai": ["Mùi ngô nướng là việc của mũi, nên đi với \"thơm lừng\"."],
+          "khac": [
+            { "manh": ["tiếng trống trường", "vang dội", "khắp sân"],
+              "cach": ["khắp sân | vang dội | tiếng trống trường", "vang dội | khắp sân | tiếng trống trường"],
+              "thua": [{ "c": "thơm phức", "vi": "Tiếng trống thì tai nghe, mũi có ngửi được đâu em." }],
+              "goi_y": ["Vật trong câu thì mình nghe, ngửi hay chạm?", "Mảnh nào là việc của người thợ khác thì bỏ ra."],
+              "giai": ["Tiếng trống là việc của tai, nên đi với \"vang dội\"."] },
+            { "manh": ["nước suối", "lạnh buốt", "cả bàn chân"],
+              "thua": [{ "c": "kêu chói tai", "vi": "Nước lạnh thì chân chạm mới biết, tai không nghe được cái lạnh." }],
+              "goi_y": ["Vật trong câu thì mình nghe, ngửi hay chạm?", "Mảnh nào là việc của người thợ khác thì bỏ ra."],
+              "giai": ["Nước lạnh là việc của da mình khi chạm vào, nên đi với \"lạnh buốt\"."] }
+          ] },
+        { "id": "b6", "dang": "chon", "muc": 3, "de": "Đoạn này mới gọi **mắt** và **tai**. Câu nào gọi thêm được **người thợ thứ ba**?",
+          "hinh": { "loai": "vo", "dong": ["Giờ tan học, cổng trường chật kín xe máy.", "Còi xe bíp bíp không ngớt."] },
+          "dung": "Mùi xúc xích rán bay khắp vỉa hè.",
+          "nhieu": [{ "c": "Tiếng gọi nhau í ới khắp cổng.", "vi": "Đây lại là tai, mà đoạn đã có tai rồi." }, { "c": "Áo trắng túa ra đầy đường.", "vi": "Đây lại là mắt, mà đoạn đã có mắt rồi." }],
+          "goi_y": ["Bỏ những câu lại nhìn, lại nghe. Câu còn lại là việc của ai?"],
+          "giai": ["\"Mùi xúc xích rán\" là việc của mũi, người thợ thứ ba."],
+          "khac": [
+            { "de": "Đoạn này mới gọi **mắt** và **mũi**. Câu nào gọi thêm được **người thợ thứ ba**?",
+              "hinh": { "loai": "vo", "dong": ["Bếp lửa cháy đỏ rực trong đêm.", "Khoai nướng thơm lừng."] },
+              "dung": "Củi nổ lách tách trong lò.",
+              "nhieu": [{ "c": "Có cả mùi mía lùi ngòn ngọt.", "vi": "Đây lại là mũi, mà đoạn đã có mũi rồi." }, { "c": "Bóng bà in to trên vách.", "vi": "Đây lại là mắt, mà đoạn đã có mắt rồi." }],
+              "goi_y": ["Bỏ những câu lại nhìn, lại ngửi. Câu còn lại là việc của ai?"],
+              "giai": ["\"Lách tách\" là tiếng, việc của tai, người thợ thứ ba."] }
+          ] },
+        { "id": "b7", "dang": "tim-loi", "muc": 3, "khong_kiem": true, "de": "Câu nào **gọi nhầm thợ**, chữ tả không hợp với vật được tả?",
+          "dong": ["Tiếng sáo diều vi vu trên đê.", "Tiếng sáo ấy thơm ngát cả chiều.", "Gió thổi mát rượi vào mặt.", "Cỏ ven đê cứa nhẹ vào bắp chân."],
+          "sai": 1,
+          "sua": "Tiếng sáo ấy trong vắt, đứng xa vẫn nghe rõ.",
+          "vi": ["Tiếng sáo thì \"vi vu\", đúng việc của tai.", null, "Gió thì da thấy \"mát rượi\", đúng rồi.", "Cỏ \"cứa nhẹ\" vào chân, chạm mới biết, đúng rồi."],
+          "goi_y": ["Trong mỗi câu, vật được tả là tiếng, là mùi, hay là thứ chạm vào?", "Chữ tả đi kèm có đúng việc của người thợ ấy không?"],
+          "giai": ["Tiếng sáo thì nghe bằng tai, mà \"thơm ngát\" là việc của mũi.", "Chữ tả phải hợp với vật được tả."],
+          "khac": [
+            { "dong": ["Chợ Tết đông như nêm.", "Hương trầm thoang thoảng trước cửa đình.", "Mùi lá dong kêu xào xạc.", "Quất vàng xếp kín vỉa hè."],
+              "sai": 2,
+              "sua": "Lá dong cọ vào nhau xào xạc.",
+              "vi": ["Đông như nêm thì nhìn là thấy, đúng việc của mắt.", "Hương trầm \"thoang thoảng\", đúng việc của mũi.", null, "Quất vàng thì nhìn là thấy, đúng việc của mắt."],
+              "goi_y": ["Trong mỗi câu, vật được tả là tiếng, là mùi, hay là thứ chạm vào?", "Chữ tả đi kèm có đúng việc của người thợ ấy không?"],
+              "giai": ["Mùi thì ngửi bằng mũi, mà \"xào xạc\" là việc của tai.", "Chữ tả phải hợp với vật được tả."] }
+          ] },
+        { "id": "b8", "dang": "chon", "muc": 3, "de": "Minh tả **một đêm mất điện**, tối om, không nhìn thấy gì. Câu nào hợp nhất?",
+          "dung": "Em lần theo bức tường mát lạnh, tai nghe muỗi vo ve.",
+          "nhieu": [{ "c": "Em nhìn rõ từng bông hoa trên rèm cửa.", "vi": "Tối om thì sao nhìn rõ hoa trên rèm được em." }, { "c": "Đêm mất điện là một đêm rất đáng nhớ.", "vi": "Câu này khen chung chung, chưa gọi người thợ nào ra cả." }],
+          "goi_y": ["Mắt nghỉ rồi thì gọi người thợ nào ra?"],
+          "giai": ["Mắt không thấy gì thì gọi tay (tường mát lạnh) và tai (muỗi vo ve)."],
+          "khac": [
+            { "de": "Hà tả lúc **đang bịt mắt** chơi bắt dê. Câu nào hợp nhất?",
+              "dung": "Nghe tiếng cười khúc khích, em vội chộp được một vạt áo trơn tuột.",
+              "nhieu": [{ "c": "Em nhìn thấy Nam nấp sau gốc cây bàng.", "vi": "Đang bịt mắt thì sao nhìn thấy Nam được em." }, { "c": "Trò bịt mắt bắt dê thật là vui.", "vi": "Câu này khen chung chung, chưa gọi người thợ nào ra cả." }],
+              "goi_y": ["Mắt nghỉ rồi thì gọi người thợ nào ra?"],
+              "giai": ["Mắt bị bịt thì gọi tai (tiếng cười khúc khích) và tay (vạt áo trơn tuột)."] },
+            { "de": "Nam tả **buổi sáng sương mù dày đặc**, không nhìn thấy đường. Câu nào hợp nhất?",
+              "dung": "Chỉ nghe chổi quét loẹt quẹt, mặt thì ẩm và lạnh.",
+              "nhieu": [{ "c": "Em nhìn rõ từng chiếc lá trên ngọn cây xa.", "vi": "Sương dày đặc thì sao nhìn rõ lá ở xa được em." }, { "c": "Sương mù là một cảnh vô cùng thơ mộng.", "vi": "Câu này khen chung chung, chưa gọi người thợ nào ra cả." }],
+              "goi_y": ["Mắt nghỉ rồi thì gọi người thợ nào ra?"],
+              "giai": ["Mắt không thấy gì thì gọi tai (chổi loẹt quẹt) và da mặt (ẩm, lạnh)."] }
+          ] }
+      ],
+      "viet": {
+        "ghep": "Em ghép các mảnh thành một câu tả. Có **một** mảnh thừa đấy.",
+        "hoi": ["Em chọn tả cảnh nào? Chọn cảnh em nhớ rõ nhất.", "Nhắm mắt lại một lúc. Điều gì hiện ra đầu tiên?", "Em nhớ ra điều khác"],
+        "khung": [
+          { "ten": "Mắt", "viec": "Em nhìn thấy gì? Thêm lúc nào, ở đâu, thế nào cho rõ." },
+          { "ten": "Tai", "viec": "Có tiếng gì? Kêu ra sao? Chọn chữ đọc lên nghe thành tiếng.", "dau": "Tiếng …" },
+          { "ten": "Mũi, tay", "viec": "Có mùi gì, hoặc chạm vào thấy sao? Một trong hai là được." },
+          { "ten": "Em", "viec": "Em thích điều gì nhất ở cảnh ấy?", "dau": "Em thích nhất …" }
+        ],
+        "goi_y": [
+          "Chưa ra câu nào? Em chép câu vừa ghép ở trên vào đúng ô của nó trước.",
+          "Bí câu Tai thì nhớ lại: lúc ấy có ai nói, có gì kêu, có gì rơi không?",
+          "Bí câu Mũi, tay thì nghĩ tới đồ ăn, nắng, gió, nước. Thế nào cũng có một thứ."
+        ],
+        "soat": [
+          "Câu Mắt nói rõ cái gì, ở đâu hoặc thế nào.",
+          "Có ít nhất hai người thợ: mắt, tai, mũi, tay.",
+          "Không có câu nào chỉ viết \"rất đẹp\", \"rất vui\".",
+          "Đầu câu viết hoa, cuối câu có dấu chấm."
+        ],
+        "uu_tien": [1, 0, 2],
+        "muc": [
+          {
+            "ten": "Thấy được cảnh",
+            "dat": "đọc xong hình dung ra cảnh, có chi tiết cụ thể.",
+            "chua": "chỉ khen chung như \"rất đẹp, rất vui\", không có chi tiết nào.",
+            "khen": "Con tả rõ lắm, đọc là thấy ngay cảnh ấy.",
+            "sua": "Con hỏi thêm: thế nào, ở đâu, rồi ghép vào câu cho rõ hơn nhé.",
+            "sua_ngan": "hỏi thêm \"thế nào, ở đâu\" rồi ghép vào câu"
+          },
+          {
+            "ten": "Tai, mũi, tay",
+            "dat": "ngoài điều nhìn thấy, có thêm tiếng, mùi hoặc cái chạm tay.",
+            "chua": "cả bài chỉ có những thứ nhìn thấy.",
+            "khen": "Con không chỉ nhìn mà còn nghe, còn ngửi, bài sống hẳn lên.",
+            "sua": "Con thêm một câu có tiếng kêu, hoặc có mùi nhé.",
+            "sua_ngan": "thêm một câu có tiếng, có mùi hoặc chạm tay"
+          },
+          {
+            "ten": "Câu trọn, đúng dấu",
+            "dat": "câu nào cũng có ai (cái gì), làm gì, chấm và viết hoa đúng.",
+            "chua": "có câu cụt, hoặc viết liền một mạch không chấm.",
+            "khen": "Câu nào của con cũng gọn và trọn vẹn.",
+            "sua": "Con đọc to lên, hết một ý thì chấm rồi viết hoa nhé.",
+            "sua_ngan": "hết một ý thì chấm, rồi viết hoa"
+          }
+        ],
+        "de": [
+          {
+            "hoi": "Tả một cảnh quen thuộc ở nhà em.",
+            "phe": [
+              {
+                "ten": "Bữa cơm tối",
+                "mau": [
+                  "Buổi tối, mâm cơm đặt giữa nhà, bát canh còn bốc khói.",
+                  "Tiếng đũa bát lách cách, tiếng bố cười khà khà.",
+                  "Mùi cá kho thơm tới mức em nuốt nước bọt.",
+                  "Em thích nhất lúc cả nhà cùng ngồi xuống."
+                ],
+                "li": [
+                  { "c": "Tiếng bát đũa", "manh": ["đũa bát", "chạm nhau", "lách cách"], "cach": ["lách cách | đũa bát | chạm nhau"], "thua": [{ "c": "thơm phức", "vi": "Đũa bát chạm nhau thì tai nghe, mũi không ngửi được đâu em." }] },
+                  { "c": "Mùi món ăn", "manh": ["mùi cá kho", "bay ra", "tận đầu ngõ"], "thua": [{ "c": "kêu xèo xèo", "vi": "Mùi thì mũi ngửi, làm gì có tiếng xèo xèo em." }] }
+                ]
+              },
+              {
+                "ten": "Sáng sớm",
+                "mau": ["Sáng sớm, con ngõ trước nhà còn mờ sương.", "Tiếng gà nhà bác Tư gáy te te.", "Nước rửa mặt lạnh buốt cả tay.", "Em thích nhất lúc trời hửng lên sau mái nhà."],
+                "li": [
+                  { "c": "Tiếng quét sân", "manh": ["tiếng chổi", "quét sân", "loẹt quẹt"], "cach": ["loẹt quẹt | tiếng chổi | quét sân", "tiếng chổi | loẹt quẹt | quét sân"], "thua": [{ "c": "ngọt lịm", "vi": "\"Ngọt lịm\" thì phải nếm. Tiếng chổi thì phải nghe em ạ." }] },
+                  { "c": "Nước rửa mặt lạnh", "manh": ["nước rửa mặt", "lạnh buốt", "cả tay"], "thua": [{ "c": "kêu leng keng", "vi": "Nước lạnh thì tay chạm mới biết, tai không nghe được cái lạnh." }] }
+                ]
+              }
+            ]
+          },
+          {
+            "hoi": "Tả một chỗ đông vui mà em hay tới.",
+            "phe": [
+              {
+                "ten": "Sân trường giờ ra chơi",
+                "mau": ["Giờ ra chơi, sân trường đầy áo trắng.", "Tiếng gọi nhau í ới, tiếng cầu đá lạch cạch.", "Nắng chiếu vào lưng nóng ran.", "Em thích nhất góc sân dưới gốc bàng."],
+                "li": [
+                  { "c": "Tiếng gọi nhau", "manh": ["tiếng gọi nhau", "í ới", "khắp sân"], "cach": ["khắp sân | í ới | tiếng gọi nhau", "í ới | khắp sân | tiếng gọi nhau", "í ới | tiếng gọi nhau | khắp sân"], "thua": [{ "c": "thơm ngát", "vi": "Tiếng gọi thì tai nghe, mũi không ngửi được đâu em." }] },
+                  { "c": "Nắng trên lưng", "manh": ["nắng", "chiếu vào lưng", "nóng ran"], "thua": [{ "c": "nghe rất rõ", "vi": "Nắng thì da mình thấy nóng, tai không nghe được nắng em ạ." }] }
+                ]
+              },
+              {
+                "ten": "Chợ gần nhà",
+                "mau": [
+                  "Sáng Chủ nhật, chợ gần nhà em chật kín người.",
+                  "Tiếng mặc cả râm ran từ hàng cá sang hàng rau.",
+                  "Mùi bánh rán thơm nức cả lối đi.",
+                  "Em thích nhất hàng bánh rán của bà cụ đầu chợ."
+                ],
+                "li": [
+                  { "c": "Tiếng mua bán", "manh": ["tiếng mặc cả", "râm ran", "khắp chợ"], "cach": ["khắp chợ | râm ran | tiếng mặc cả", "râm ran | khắp chợ | tiếng mặc cả", "râm ran | tiếng mặc cả | khắp chợ"], "thua": [{ "c": "cay xè", "vi": "\"Cay xè\" thì phải nếm. Tiếng mặc cả thì phải nghe em ạ." }] },
+                  { "c": "Mùi đồ ăn", "manh": ["mùi bánh rán", "thơm nức", "cả lối đi"], "cach": ["cả lối đi | thơm nức | mùi bánh rán", "thơm nức | cả lối đi | mùi bánh rán", "thơm nức | mùi bánh rán | cả lối đi"], "thua": [{ "c": "kêu ầm ĩ", "vi": "Mùi thì mũi ngửi, làm gì kêu ầm ĩ được em." }] }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    }
+  ]
+}

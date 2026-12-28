@@ -18,5 +18,7 @@
     { "id": "nv4", "lop": 6, "ten": "Nhất lớp", "file": "lop-6/nv4.json" },
     { "id": "nv5", "lop": 7, "ten": "Nhiều hay ít?", "file": "lop-7/nv5.json" },
     { "id": "nv6", "lop": 7, "ten": "Ở đâu, lúc nào?", "file": "lop-7/nv6.json" },
-    { "id": "nv7", "lop": 7, "ten": "Giống và khác", "file": "lop-7/nv7.json" }
+    { "id": "nv7", "lop": 7, "ten": "Giống và khác", "file": "lop-7/nv7.json" },
+    { "id": "nv8", "lop": 8, "ten": "A, an, the hay để trống?", "file": "lop-8/nv8.json" },
+    { "id": "nv9", "lop": 8, "ten": "Chạy nhanh hơn", "file": "lop-8/nv9.json" }
   ] } ] }

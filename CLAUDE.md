@@ -65,6 +65,7 @@ Phiên sau cứ theo, không hỏi lại, không tự đổi. Anh chốt thêm �
 - Lớp 6 đến 8 tóm tắt kiến thức cơ bản, lớp 9 đi chi tiết hơn, làm sau (28/12/2026).
 - Anh đã duyệt bản thiết kế (28/12/2026): năm núi, danh sách chặng ở LO-TRINH.md; cách giảng, dạng bài, các màn mới ở SOAN-BAI.md mục 12. Phiên sau bám vào đó mà làm.
 - Anh chỉ nhắn "Làm tiếp Núi 2 Tiếng Anh" (hay núi sau) là phiên ấy làm trọn núi theo NUI-TIENG-ANH.md, không hỏi giữa chừng (28/12/2026).
+- Các núi Tiếng Anh do Opus soạn, soạn xong giao cho Opus khác rà độc lập (28/12/2026).
 - Bài tập phải có dạng luyện được từ mới (28/12/2026).
 - Giọng cô giảng: Ngọc Huyền (28/12/2026). Giọng đọc mẫu tiếng Anh: Heart, vai nam Fenrir, đọc theo phiên âm kiểu Anh của sách (28/12/2026). Đừng tìm giọng khác: anh không muốn gắn thẻ ngân hàng hay đăng ký dịch vụ.
 

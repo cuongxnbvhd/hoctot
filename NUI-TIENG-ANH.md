@@ -2,6 +2,8 @@
 
 Dành cho phiên nhận câu **"Làm tiếp Núi 2 Tiếng Anh"** (hay núi 3, 4, 5). Anh nhắn đúng một câu ấy là đủ, không hỏi lại anh: thiết kế, giọng đọc, danh sách chặng, từ mới đều đã chốt. Làm trọn núi theo sổ này, xong mới báo anh và hỏi một điều duy nhất: có đẩy lên mạng không.
 
+Anh đã chốt: **Opus soạn, Opus khác rà**. Nếu phiên này không chạy bằng Opus thì báo anh một câu để anh đổi, trước khi soạn.
+
 Núi 1 (ca1 đến ca9, `thi-ca`) đã xong, đang chạy trên iPad. App, dạng bài, máy soát, giọng đọc đều có đủ, **phiên sau chỉ soạn nội dung**, gần như không phải sửa mã. Thấy mình đang sửa mã trong `app/` thì dừng lại nghĩ: núi 1 làm được thứ ấy bằng cách nào?
 
 ## 1. Đọc gì trước
@@ -61,7 +63,7 @@ Riêng chặng đầu của núi làm trọn tới cả tiếng và ảnh (bư�
 node cong-cu/thu/ra-de.mjs thi-nv 1 2>/dev/null
 ```
 
-Sau đó xuất cả núi ra chữ và nhờ **ba người rà** (công cụ Agent, loại general-purpose, gọi cùng lúc, mỗi người ba chặng, người cuối thêm bài thi). Lời giao ở mục 5, chép nguyên. Ở núi 1, ba người tìm ra chừng một trăm chỗ mà máy và người soạn đều không thấy, trong đó có câu hai đáp án đúng. **Không được bỏ bước này.** Người rà cũng có lúc sai: chỗ nào họ báo thì tự kiểm lại rồi mới sửa. Sửa xong chạy lại `kiem-tra.js`.
+Sau đó xuất cả núi ra chữ và nhờ **ba người rà, đều là Opus** (công cụ Agent, loại general-purpose, `model: "opus"`, gọi cùng lúc, mỗi người ba chặng, người cuối thêm bài thi). Lời giao ở mục 5, chép nguyên. Ở núi 1, ba người tìm ra chừng một trăm chỗ mà máy và người soạn đều không thấy, trong đó có câu hai đáp án đúng. **Không được bỏ bước này.** Người rà cũng có lúc sai: chỗ nào họ báo thì tự kiểm lại rồi mới sửa. Sửa xong chạy lại `kiem-tra.js`.
 
 ### Bước 4. Tạo tiếng
 

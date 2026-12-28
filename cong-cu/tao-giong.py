@@ -186,22 +186,25 @@ def main():
         # Chữ tiếng Anh trong lời cô kẹp ngoặc vuông: "Đi với [he] thì..."
         def noi(s): return np.asarray(tts.infer(s.replace('[', '<en>').replace(']', '</en>'), voice=mon['giong'], text_overrides=CACH_DOC), dtype=np.float32)
         ti = lambda s, a: len(a) / HZ * 1000 / sum(map(nang, s.split()))
-        ban = {}
-        for i, s in enumerate(can): t = time.time(); ban[s] = noi(s); print(f'  {i + 1}/{len(can)}  {len(ban[s]) / HZ:.1f}s tiếng, mất {time.time() - t:.0f}s  {s[:60]}', flush=True)
-        # Câu dài ngắn bất thường so với nhịp chung thường là đọc sót hoặc đọc thừa: đọc lại, lấy bản gần nhịp chung nhất
-        chung = float(np.median([ti(s, a) for s, a in ban.items()])) if len(ban) >= 8 else ds.get('nhip', 0.62)
-        for s in can:
-            for lan in range(4):
-                r = ti(s, ban[s]) / chung
-                if 0.78 <= r <= 1.28: break
-                a = noi(s); print(f'  đọc lại (nhịp lệch {r:.2f}, bản mới {ti(s, a) / chung:.2f})  {s[:60]}', flush=True)
-                if abs(ti(s, a) / chung - 1) < abs(r - 1): ban[s] = a
-            else: print('  CẦN NGHE LẠI:', s, flush=True)
-            a = gon(ban[s]); b = mp3(a); f = f"{mon['id']}/{hashlib.sha256(s.encode()).hexdigest()[:10]}.mp3"
-            (kho / f).write_bytes(b); moi[s] = {'f': f, 'd': round(len(a) / HZ, 2), 'm': moc(s, a)}; so += 1
-        ghi = lambda mau: ds_file.write_text(json.dumps({'giong': mon['giong'], 'nhip': round(chung, 3), 'loi': moi, **({'mau': mau} if mau else {})}, ensure_ascii=False, indent=0) + '\n', encoding='utf8', newline='\n')
-        mau = ds.get('mau', {}); ghi(mau)
-        if mon.get('giong_mau'): mau, them = cau_mau(mon, chi, lai); so += them; ghi(mau)
+        nhip = ds.get('nhip', 0.62); mau = ds.get('mau', {})
+        ghi = lambda: ds_file.write_text(json.dumps({'giong': mon['giong'], 'nhip': nhip, 'loi': moi, **({'mau': mau} if mau else {})}, ensure_ascii=False, indent=0) + '\n', encoding='utf8', newline='\n')
+        for dau in range(0, len(can), 40):                                                             # xong bốn mươi câu lại ghi sổ một lần, lỡ dừng giữa chừng thì lần sau đọc tiếp
+            lo = can[dau:dau + 40]; ban = {}
+            for i, s in enumerate(lo): t = time.time(); ban[s] = noi(s); print(f'  {dau + i + 1}/{len(can)}  {len(ban[s]) / HZ:.1f}s tiếng, mất {time.time() - t:.0f}s  {s[:60]}', flush=True)
+            # Câu dài ngắn bất thường so với nhịp chung thường là đọc sót hoặc đọc thừa: đọc lại, lấy bản gần nhịp chung nhất
+            if len(ban) >= 8: nhip = round(float(np.median([ti(s, a) for s, a in ban.items()])), 3)
+            for s in lo:
+                for lan in range(4):
+                    r = ti(s, ban[s]) / nhip
+                    if 0.78 <= r <= 1.28: break
+                    a = noi(s); print(f'  đọc lại (nhịp lệch {r:.2f}, bản mới {ti(s, a) / nhip:.2f})  {s[:60]}', flush=True)
+                    if abs(ti(s, a) / nhip - 1) < abs(r - 1): ban[s] = a
+                else: print('  CẦN NGHE LẠI:', s, flush=True)
+                a = gon(ban[s]); b = mp3(a); f = f"{mon['id']}/{hashlib.sha256(s.encode()).hexdigest()[:10]}.mp3"
+                (kho / f).write_bytes(b); moi[s] = {'f': f, 'd': round(len(a) / HZ, 2), 'm': moc(s, a)}; so += 1
+            ghi()
+        ghi()
+        if mon.get('giong_mau'): mau, them = cau_mau(mon, chi, lai); so += them; ghi()
         giu = {v['f'].split('/')[1] for v in moi.values()} | {f.split('/')[1] for f in mau.values()}
         for f in (kho / mon['id']).glob('*.mp3'):
             if re.fullmatch(r'm?[0-9a-f]{10}\.mp3', f.name) and f.name not in giu: f.unlink()      # tiếng của câu đã sửa hoặc đã bỏ

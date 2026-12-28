@@ -1,4 +1,4 @@
-// CHỤP BÀI ĐỂ XEM BẰNG MẮT: mỗi ý một ảnh ghép, gồm mọi nhịp giảng (lúc bảng đã hiện đủ) hoặc mọi câu hỏi (cả câu thay).
+// CHỤP BÀI ĐỂ XEM BẰNG MẮT: mỗi ý vài ảnh ghép, gồm mọi nhịp giảng (lúc bảng đã hiện đủ) hoặc mọi câu hỏi (cả câu thay).
 //   node cong-cu/thu/chup.mjs ps7            mọi ý của chặng ps7
 //   node cong-cu/thu/chup.mjs ps7/b          chỉ ý b
 //   thêm --cau để chụp câu hỏi thay cho bài giảng, --co=768x1024 để đổi cỡ màn
@@ -40,9 +40,12 @@ await Promise.all([0, 1, 2].slice(0, viec.length).map(async (k) => {
   const m = await c.may('m' + k, rong, cao, app.url); await m.mo(); await m.kho({ tieng: false, tocDo: 30 }); await m.mo(); if (cau) await catTrangSach(m, viec.map(([, y]) => y));
   while (viec.length) {
     const [ma, y] = viec.shift(); await m.js(`location.hash='#/'`); await W(300);
-    const anh = await (cau || !y.giang ? hoi : giang)(m, ma, y), cot = rong > cao ? 3 : 5, w = 1560, moi = Math.floor(w / cot) - 4, f = `${ma}${y.id}${cau || !y.giang ? '-cau' : ''}-${rong}.png`;
-    const g = await c.may('ghép', w, Math.ceil(anh.length / cot) * (Math.round((moi * cao) / rong) + 6), 'about:blank'); await g.G('Page.navigate', { url: 'about:blank' }); await W(150);
-    await g.js(`document.body.style.margin=0;document.body.innerHTML=${JSON.stringify(anh.map((a) => `<img style="width:${moi}px;margin:2px;vertical-align:top" src="data:image/png;base64,${a}">`).join(''))}`); await W(500); await g.chup(f); console.log(join(TAM, f));
+    const anh = await (cau || !y.giang ? hoi : giang)(m, ma, y), cot = rong > cao ? 3 : 5, w = 1560, moi = Math.floor(w / cot) - 4, mot = cot * (rong > cao ? 4 : 2);      // mỗi ảnh ghép chừng mười hai màn, dài hơn thì mở ra không đọc được chữ
+    for (let i = 0; i < anh.length; i += mot) {
+      const phan = anh.slice(i, i + mot), f = `${ma}${y.id}${cau || !y.giang ? '-cau' : ''}-${rong}${anh.length > mot ? '-' + (i / mot + 1) : ''}.png`;
+      const g = await c.may('ghép', w, Math.ceil(phan.length / cot) * (Math.round((moi * cao) / rong) + 6), 'about:blank'); await g.G('Page.navigate', { url: 'about:blank' }); await W(150);
+      await g.js(`document.body.style.margin=0;document.body.innerHTML=${JSON.stringify(phan.map((a) => `<img style="width:${moi}px;margin:2px;vertical-align:top" src="data:image/png;base64,${a}">`).join(''))}`); await W(500); await g.chup(f); console.log(join(TAM, f));
+    }
   }
 }));
 await c.dong(); await app.tat(); process.exit();

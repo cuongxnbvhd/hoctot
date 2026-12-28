@@ -9,6 +9,7 @@ App ôn Toán, Văn, Tiếng Anh cấp 2, viết cho học sinh muốn lấy l�
 | CLAUDE.md | Luật, điều anh đã chốt, quy trình, lệnh, chỗ hay vấp | Đầu mỗi phiên |
 | [LO-TRINH.md](LO-TRINH.md) | Đã có bài nào, làm gì tiếp, việc còn treo | Trước khi chọn việc |
 | [SOAN-BAI.md](SOAN-BAI.md) | Chuẩn bài giảng, câu hỏi, cách viết file bài | Trước dòng nội dung đầu tiên |
+| [NUI-TIENG-ANH.md](NUI-TIENG-ANH.md) | Làm một núi Tiếng Anh từng bước, chỗ đã vấp, ghi sẵn cho núi 2 | Khi anh nhắn "Làm tiếp Núi ... Tiếng Anh" |
 | [HUONG-DAN.md](HUONG-DAN.md) | Cho gia đình: cài iPad, đẩy bài, xem từ xa | Khi thay đổi cách dùng app |
 
 Mỗi điều chỉ ghi ở một file. Sửa hay thêm điều gì thì tìm chỗ cũ mà sửa, đừng chép sang file khác.
@@ -63,6 +64,7 @@ Phiên sau cứ theo, không hỏi lại, không tự đổi. Anh chốt thêm �
 **Môn Tiếng Anh**
 - Lớp 6 đến 8 tóm tắt kiến thức cơ bản, lớp 9 đi chi tiết hơn, làm sau (28/12/2026).
 - Anh đã duyệt bản thiết kế (28/12/2026): năm núi, danh sách chặng ở LO-TRINH.md; cách giảng, dạng bài, các màn mới ở SOAN-BAI.md mục 12. Phiên sau bám vào đó mà làm.
+- Anh chỉ nhắn "Làm tiếp Núi 2 Tiếng Anh" (hay núi sau) là phiên ấy làm trọn núi theo NUI-TIENG-ANH.md, không hỏi giữa chừng (28/12/2026).
 - Bài tập phải có dạng luyện được từ mới (28/12/2026).
 - Giọng cô giảng: Ngọc Huyền (28/12/2026). Giọng đọc mẫu tiếng Anh: Heart, vai nam Fenrir, đọc theo phiên âm kiểu Anh của sách (28/12/2026). Đừng tìm giọng khác: anh không muốn gắn thẻ ngân hàng hay đăng ký dịch vụ.
 
@@ -109,8 +111,10 @@ node cong-cu/thu/thi.mjs                    chỉ thử bài thi: ra đề, làm
 node cong-cu/thu/viet.mjs [chinh|dai|tran]  chỉ thử phần viết vở: viết, chụp ảnh giả, nộp, chấm, viết lại; dai là bài nhiều đoạn, tran là chữ có tràn không; một phút rưỡi
 node cong-cu/thu/sach.mjs                   chỉ thử trang sách của nhà mình và lời mời đọc, bằng kho giả và PDF giả; nửa phút
 node cong-cu/thu/chup.mjs pt1/a [--cau]     ảnh ghép mọi nhịp giảng, hoặc mọi câu hỏi kể cả câu thay
-node cong-cu/thu/web-that.mjs [pt1]         thử trang thật sau khi đẩy, tải trọn app như iPad mới nên mất 1 đến 8 phút, chạy nền
+node cong-cu/thu/web-that.mjs [pt1]         thử trang thật sau khi đẩy, tải trọn app như iPad mới nên mất tới 11 phút, chạy nền
 ```
+
+Riêng môn Tiếng Anh có thêm `soan-anh.mjs`, `trang-nghe.mjs`, `thu/ban-doc.mjs`, `thu/ra-de.mjs`, `thu/soat-phien-am.py`: cách gọi ở NUI-TIENG-ANH.md. `ban-doc` và `ra-de` dùng được cho cả Toán, Văn.
 
 Mã bài thi như `thi-pt` dùng được ở `kiem-tra`, `chay`, `cau-hoi`, `chup` như một chặng. Thêm `--co=768x1024` cho `bai-giang`, `cau-hoi`, `chup` để đổi cỡ màn. Ảnh nằm ở thư mục tạm `hoc-tot-thu`, lệnh nào cũng in ra đường dẫn. Cần Node 22 trở lên và Chrome, máy này có đủ.
 
@@ -146,7 +150,7 @@ Cây nội dung: môn → **mạch** (một ngọn núi) → **chặng** (một 
 | `app/man-hinh/` | Bản đồ `ban-do.js`, tấm chọn núi `chon-nui.js`, giảng bài `giang-bai.js`, chọn câu và làm bài `luot-hoc.js`, bài thi `bai-thi.js`, màn kết quả `ket-qua.js`, bài đọc môn Văn `bai-doc.js`, viết vở `viet-vo.js`, bố mẹ chấm `cham-bai.js`, con xem nhận xét `nhan-xet.js`, trang phụ huynh chia mục `phu-huynh.js` (mục Bài viết ở `cham-bai.js`, mục Cài đặt ở `cai-dat.js`, khung trang sách ở `nap-sach.js`), bố mẹ xem `bo-me.js`, danh sách câu con chưa vững và màn xem lại từng câu `xem-cau.js` |
 | `app/giao-dien.css`, `nhan-vat.js`, `canh-nui.js` | Màu sắc và nút, chú sao la, cảnh núi (đã có màu cho lớp 6 đến 9). Màu dịu của trang phụ huynh đặt lại ngay ở `.phu-huynh`, sửa ở đó thì không đụng màn của cháu |
 | `app/dong-bo.js`, `cau-hinh.js` | Gửi tiến độ lên Firebase bằng REST. Khoá web để công khai là bình thường, dữ liệu được giữ bằng luật trong `cong-cu/luat-firestore.txt` |
-| `cong-cu/` | Soát, đóng gói (tạo `sw.js`, file này không nằm trong git), máy chủ thử, tạo tiếng; sổ từ tiếng Anh `tu-anh.json` cùng `phien-am.mjs`, `cau-mau.mjs`, `nghe-tu.ps1`, `kiem-tra-anh.mjs` là phần riêng của môn Tiếng Anh; `thu/` là các bộ thử chạy bằng Chrome ẩn |
+| `cong-cu/` | Soát, đóng gói (tạo `sw.js`, file này không nằm trong git), máy chủ thử, tạo tiếng; sổ từ tiếng Anh `tu-anh.json` cùng `phien-am.mjs`, `cau-mau.mjs`, `nghe-tu.ps1`, `kiem-tra-anh.mjs`, `soan-anh.mjs`, `trang-nghe.mjs`, từ chờ soạn `tu-nui-anh.txt` là phần riêng của môn Tiếng Anh; `thu/` là các bộ thử chạy bằng Chrome ẩn |
 | `.github/workflows/phat-hanh.yml` | Đẩy lên nhánh `main` là GitHub soát lại rồi phát hành |
 
 ## 7. Thêm loại hình hoặc ký hiệu mới

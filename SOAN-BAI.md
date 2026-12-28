@@ -433,9 +433,9 @@ Biết nghĩa lúc nghe cô giảng chưa phải là thuộc. Một từ phải 
 
 ### Từ lạ
 
-Câu nào dùng từ em chưa gặp thì em sai vì không hiểu nghĩa, chứ không phải vì ngữ pháp. Nên lời giảng và câu hỏi chỉ dùng: từ nền trong `cong-cu/tu-anh.json` (gần 400 từ), từ của chính chặng ấy và các chặng trước trong cùng núi. Ngoài ra thì phải ghi nghĩa trong ngoặc tròn ngay cạnh: `the field (cánh đồng)`. `kiem-tra.js` báo từ nào nằm ngoài.
+Câu nào dùng từ em chưa gặp thì em sai vì không hiểu nghĩa, chứ không phải vì ngữ pháp. Nên lời giảng và câu hỏi chỉ dùng: từ nền trong `cong-cu/tu-anh.json` (gần 400 từ), từ của chính chặng ấy và các chặng trước trong cùng núi. Ngoài ra thì phải ghi nghĩa trong ngoặc tròn ngay cạnh: `the field (cánh đồng)`. `kiem-tra.js` báo từ nào nằm ngoài mà chưa có nghĩa (cách ghi ở NUI-TIENG-ANH.md mục 3).
 
-Sổ `tu-anh.json` ghi thẳng tay được: `nen` là từ nền; `bai` là chữ dạy trong phần ngữ pháp, từ chặng ấy mới được dùng; `khac` là từ có ghi nghĩa cạnh, chỉ cần biết cách đọc; `ten` là tên người, tên nơi. Từ mới của chặng thì lấy phiên âm ở thẻ từ, đuôi s, es, ing máy tự suy ra. **Phiên âm tra từng từ, kiểu Anh của sách**: ghi sai là cháu nghe sai.
+Sổ `tu-anh.json` ghi thẳng tay được: `nen` là từ nền; `bai` là chữ dạy trong phần ngữ pháp, từ chặng ấy trở đi, kể cả các núi sau, đều được dùng; `khac` là từ có ghi nghĩa cạnh, chỉ cần biết cách đọc; `ten` là tên người, tên nơi. Từ mới của chặng thì lấy phiên âm ở thẻ từ, đuôi s, es, 's, ing, ed, er, est, ly máy tự suy ra. Số trong câu tiếng Anh viết bằng chữ. **Phiên âm tra từng từ, kiểu Anh của sách**: ghi sai là cháu nghe sai.
 
 ### Đáp án nhiễu lấy ở đâu
 
@@ -472,6 +472,8 @@ Từ lỗi thật của người Việt học tiếng Anh, mỗi lỗi một câ
 
 ### Cách viết trong file
 
+Viết bằng bản gọn rồi để `cong-cu/soan-anh.mjs` dựng ra file (NUI-TIENG-ANH.md mục 2). Trong file thì như thế này:
+
 ```
 nhịp giảng   "tu": [{ "c": "ruler", "am": "/ˈruːlə/", "n": "thước kẻ", "tranh": "📏", "vd": "I have a new **ruler**." }]
              "nghe": ["He play**s** football."], "noi_theo": 4
@@ -488,6 +490,7 @@ mọi nơi      __ea__ gạch chân        ___ chỗ trống        [play] tiế
 - Thẻ từ: mỗi nhịp 2, 3 thẻ, mười thẻ một chặng, đều ở ý a. `vd` là câu ví dụ, in đậm đúng một chỗ, máy lấy luôn làm câu điền. `tranh` là hình có sẵn trong bộ chữ của iPad; từ nào không có hình hợp thì bỏ, đừng ép.
 - `nghe` nhiều nhất 4 dòng một nhịp, không để chung nhịp với `tu`. `noi_theo` là số giây cho em nói theo.
 - `go-chu`: máy coi viết tắt và viết đủ là một (doesn't, does not), nên `dap` ghi một cách là đủ. `vi` là lời nhắc riêng cho lỗi hay gặp. Đề cần mấy từ thì ghi rõ trong `de`.
+- `tim-loi`: `trong_cau` có 3 đến 5 chỗ trong ngoặc vuông, `sai` đếm từ 0, `vi` đủ từng chỗ, chỗ sai để null.
 - `ghep-cau`: tới 8 mảnh, không có hai mảnh giống nhau. `goc` có loa đọc nên cũng cần tiếng.
 - Bản nào ghi `de` riêng thì lời đề chung không hiện nữa, nên `de` ấy phải nói đủ việc cần làm.
 - Lời cô không có chữ số, ký hiệu, nhiều nhất 180 ký tự như các môn khác; chữ tiếng Anh nào cũng kẹp ngoặc vuông.
@@ -498,28 +501,8 @@ mọi nơi      __ea__ gạch chân        ___ chỗ trống        [play] tiế
 
 ### Hay vấp
 
-- **Câu có hai đáp án.** `He ___ football` điền plays hay played đều đúng: phải có chữ chỉ giờ. `dap` ghi đủ mọi cách đúng, kể cả viết tắt: does not, doesn't.
-- `ghep-cau`: chữ chỉ giờ, chỉ chỗ đứng đầu câu hay cuối câu đều được thì đưa cả hai vào `cach`. Xếp xong thử cả với mảnh thừa xem có ra câu đúng nào khác không.
-- **Luật nói quá** là lỗi người rà bắt nhiều nhất: "một câu một cái thẻ", "chữ này chỉ có một chỗ đứng". Lời cô với `vi` chỉ nói đúng cho câu đang làm, trừ khi luật thật sự không có ngoại lệ.
-- Câu tiếng Anh phải là câu người Anh thật sự nói (win first prize, turn off the tap), đừng dịch từ tiếng Việt sang.
-- Câu âm khác: tra phiên âm Anh trong từ điển từng từ một, đừng đoán theo mặt chữ.
+Câu hai đáp án, luật nói quá, tiếng Anh gượng và các chỗ đã vấp khác ghi ở NUI-TIENG-ANH.md mục 3, 4. Ngoài ra:
+
 - **Không chép câu, bài đọc, bài nghe của sách.** Lấy chủ đề và từ, tự viết câu mới. Bài đọc 70 đến 100 từ ở lớp 6, 100 đến 150 ở lớp 7, 8.
 - Người thật, nơi thật nhắc trong bài đọc thì phải tra lại số liệu.
 - **Bố mẹ có thể không giỏi tiếng Anh.** Phần viết phải có bài mẫu, từng ý cần có ghi bằng tiếng Việt, và danh sách lỗi dễ thấy: đầu câu viết hoa chưa, có động từ chưa, he she it có s chưa.
-
-### Bài mẫu: ca3 ý b, "Một khách lạ, đeo thẻ s"
-
-| Bước | Lời cô | Bảng, tiếng Anh |
-|---|---|---|
-| Gợi tò mò | Em có để ý không, khách vào trường mình thì bác bảo vệ đưa cho một cái thẻ đeo ở cổ. Còn học sinh thì khỏi. Động từ tiếng Anh cũng có luật y như thế. | |
-| Tự phát hiện | Em nghe hai câu này nhé. Tai em tinh lắm, xem chữ ở giữa có gì khác nhau. | nghe: I play football. He plays football. (chờ 4 giây) |
-| | Theo em, vì sao câu dưới mọc thêm chữ s? | đoán thử: vì đổi người chơi, hay vì chơi nhiều trận |
-| | Cô đổi người chơi xem sao. Em để ý hai cột nhé. | I, you, we, they **play** đặt cạnh he, she, it **plays** |
-| Gọi tên | Em nhìn cột bên phải nhé. Toàn là một người, hoặc một con vật, đang được nhắc tới. Khách lạ đấy, nên động từ phải đeo thẻ s. | |
-| | Còn [I] với [you] đang đứng nói chuyện với nhau, quen mặt rồi. [We], [they] thì đi cả đoàn. Khỏi đeo thẻ. | |
-| Làm mẫu | Cô thử với chữ [walk]. Cô hỏi ngay: anh trai là mấy người? Một. Có đang nói chuyện với cô không? Không. Vậy thì đeo thẻ. | My brother ~~walk~~ **walks** to school. |
-| Nói theo | Em nghe rồi đọc to theo nhé. Đọc rõ cái đuôi, đừng nuốt mất nó. | nghe: My brother walks to school. (chờ 4 giây) |
-| Làm mẫu | Vài chữ thêm s vào thì vướng miệng, nên ta thêm e s cho dễ đọc. Riêng [have] thì đổi hẳn thành [has]. | watch**es**, go**es**, wash**es**, **has** |
-| Em thử | Đến lượt em. Bạn Hà học môn Tiếng Anh vào thứ Hai. Em chọn chữ nào? | Hà ___ English on Mondays: has, have, haves |
-| Dặn lỗi | Lỗi hay gặp nhất là thấy tên người thì đeo thẻ luôn. [Nam and Hà] là hai người, tức là [they], nên vẫn là [play], không phải [plays]. | Nam and Hà ~~plays~~ **play** chess. |
-| Chốt | Từ giờ gặp động từ, em hỏi một câu thôi: ai làm, có phải một khách lạ không? Nhớ được câu ấy là em khỏi mất điểm oan rồi. | he, she, it: động từ thêm **s** |

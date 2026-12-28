@@ -50,18 +50,35 @@
     "then": "ðen", "wall": "wɔːl", "floor": "flɔː", "dark": "dɑːk"
   },
   "bai": {
-    "ca1": { "isn't": "ˈɪznt", "aren't": "ɑːnt", "i'm": "aɪm", "you're": "jɔː", "he's": "hiːz", "she's": "ʃiːz", "it's": "ɪts", "we're": "wɪə", "they're": "ðeə" },
+    "ca1": {
+      "isn't": "ˈɪznt", "aren't": "ɑːnt", "i'm": "aɪm", "you're": "jɔː", "he's": "hiːz", "she's": "ʃiːz", "it's": "ɪts", "we're": "wɪə",
+      "they're": "ðeə" },
     "ca2": { "under": "ˈʌndə", "behind": "bɪˈhaɪnd", "next": "nekst", "between": "bɪˈtwiːn", "front": "frʌnt", "there's": "ðeəz" },
     "ca4": { "don't": "dəʊnt", "doesn't": "ˈdʌznt" },
     "ca7": { "because": "bɪˈkɒz" },
     "ca8": { "always": "ˈɔːlweɪz", "usually": "ˈjuːʒuəli", "often": "ˈɒfn", "sometimes": "ˈsʌmtaɪmz", "never": "ˈnevə", "once": "wʌns", "twice": "twaɪs" },
-    "ca9": { "enjoy": "ɪnˈdʒɔɪ", "keen": "kiːn", "fond": "fɒnd", "interested": "ˈɪntrəstɪd", "would": "wʊd", "can't": "kɑːnt", "i'd": "aɪd" }
+    "ca9": { "enjoy": "ɪnˈdʒɔɪ", "keen": "kiːn", "fond": "fɒnd", "interested": "ˈɪntrəstɪd", "would": "wʊd", "can't": "kɑːnt", "i'd": "aɪd" },
+    "nv1": { "feet": "fiːt", "tooth": "tuːθ", "teeth": "tiːθ", "mouse": "maʊs", "mice": "maɪs", "any": "ˈeni" },
+    "nv2": { "whose": "huːz", "mine": "maɪn", "yours": "jɔːz", "hers": "hɜːz", "ours": "ˈaʊəz", "theirs": "ðeəz" },
+    "nv3": {
+      "more": "mɔː", "than": "ðæn", "better": "ˈbetə", "longer": "ˈlɒŋɡə", "younger": "ˈjʌŋɡə", "stronger": "ˈstrɒŋɡə", "fast": "fɑːst",
+      "heavy": "ˈhevi", "high": "haɪ", "interesting": "ˈɪntrəstɪŋ", "difficult": "ˈdɪfɪkəlt" },
+    "nv4": { "most": "məʊst", "best": "best", "longest": "ˈlɒŋɡɪst", "youngest": "ˈjʌŋɡɪst", "strongest": "ˈstrɒŋɡɪst" },
+    "nv5": { "few": "fjuː", "bottle": "ˈbɒtl", "glass": "ɡlɑːs", "bowl": "bəʊl", "kilo": "ˈkiːləʊ" },
+    "nv6": {
+      "opposite": "ˈɒpəzɪt", "midnight": "ˈmɪdnaɪt", "noon": "nuːn", "january": "ˈdʒænjuəri", "february": "ˈfebruəri", "april": "ˈeɪprəl",
+      "may": "meɪ", "june": "dʒuːn", "july": "dʒuˈlaɪ", "august": "ˈɔːɡəst", "september": "sepˈtembə", "october": "ɒkˈtəʊbə", "november": "nəʊˈvembə",
+      "december": "dɪˈsembə" },
+    "nv7": { "as": "æz", "different": "ˈdɪfrənt" },
+    "nv9": { "slow": "sləʊ", "hard": "hɑːd", "worse": "wɜːs", "quick": "kwɪk" }
   },
   "khac": {
     "pot": "pɒt", "spot": "spɒt", "top": "tɒp", "tag": "tæɡ", "sign": "saɪn", "pull": "pʊl", "pool": "puːl", "cousin": "ˈkʌzn", "minute": "ˈmɪnɪt",
     "rainy": "ˈreɪni", "fruit": "fruːt", "gold": "ɡəʊld", "coat": "kəʊt", "grow": "ɡrəʊ", "ill": "ɪl", "ethnic": "ˈeθnɪk", "group": "ɡruːp",
     "stilt": "stɪlt", "field": "fiːld", "surfer": "ˈsɜːfə", "bark": "bɑːk", "bath": "bɑːθ", "path": "pɑːθ", "pack": "pæk", "that's": "ðæts",
-    "what's": "wɒts", "where's": "weəz", "who's": "huːz", "says": "sez"
+    "what's": "wɒts", "where's": "weəz", "who's": "huːz", "says": "sez", "shower": "ˈʃaʊə", "forest": "ˈfɒrɪst", "butter": "ˈbʌtə", "worst": "wɜːst"
   },
-  "ten": { "Nam": "nɑːm", "Minh": "mɪn", "Hà": "hɑː", "Ha": "hɑː", "Lan": "lɑːn", "Mai": "maɪ", "Noi": "nɔɪ", "Viet": "vjet", "Tom": "tɒm", "Anna": "ˈænə", "Tet": "tet" }
+  "ten": {
+      "Nam": "nɑːm", "Minh": "mɪn", "Hà": "hɑː", "Ha": "hɑː", "Lan": "lɑːn", "Mai": "maɪ", "Noi": "nɔɪ", "Viet": "vjet", "Tom": "tɒm", "Anna": "ˈænə",
+      "Tet": "tet", "Japan": "dʒəˈpæn", "England": "ˈɪŋɡlənd", "London": "ˈlʌndən", "Hue": "hweɪ" }
 }

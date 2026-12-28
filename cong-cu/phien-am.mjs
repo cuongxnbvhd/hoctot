@@ -1,6 +1,6 @@
 // SỔ TỪ TIẾNG ANH và cách đọc. Sổ ở cong-cu/tu-anh.json, phiên âm viết như trong sách (/ˈruːlə/), dấu nhấn đứng trước âm tiết:
 //   nen: từ nền học từ tiểu học, bài nào cũng dùng được;  bai: chữ được dạy trong phần ngữ pháp của một chặng, từ chặng ấy mới dùng được;
-//   khac: chỉ để biết cách đọc (viết tắt, từ có ghi nghĩa ngay cạnh);  ten: tên người, tên nơi.  Đuôi s, es, ing, 's máy tự suy ra cách đọc, khỏi ghi
+//   khac: chỉ để biết cách đọc (viết tắt, từ có ghi nghĩa ngay cạnh);  ten: tên người, tên nơi.  Đuôi s, es, 's, ing, ed, er, est, ly máy tự suy ra cách đọc, khỏi ghi
 // Từ mới của mỗi chặng lấy phiên âm ngay ở thẻ từ trong bài. phienAm(câu) đổi cả câu ra ký hiệu của bộ giọng Kokoro, chữ nhỏ đọc lướt như người Anh nói.
 import { readFileSync } from 'node:fs';
 import { dirname, join } from 'node:path';
@@ -34,7 +34,8 @@ function ups(am) {
 const NHAN = "[A-Za-zÀ-ỹ]+(?:['’][A-Za-z]+)?";
 export const tachTu = (s) => s.replace(/’/g, "'").match(new RegExp(NHAN, 'g')) || [];
 const BAI = Object.assign({}, ...Object.values(SO.bai));
-// Tra một chữ: { am: phiên âm, goc: chữ có trong sổ }. plays -> play, watches -> watch, studies -> study, making -> make, running -> run, Nam's -> Nam
+// Tra một chữ: { am: phiên âm, goc: chữ có trong sổ }. plays -> play, watches -> watch, studies -> study, making -> make, running -> run, Nam's -> Nam,
+// played -> play, bigger -> big, happiest -> happy, slowly -> slow. Chữ nào đọc khác khuôn (shower, forest, longer) thì phải có sẵn trong sổ
 const co = (t) => SO.ten[t] || SO.nen[t] || THE[t] || BAI[t] || SO.khac[t];
 const duoiS = (am) => (/(s|z|ʃ|ʒ|tʃ|dʒ)$/.test(am) ? 'ɪz' : /[ptkfθ]$/.test(am) ? 's' : 'z');
 export function traTu(tu) {
@@ -43,13 +44,17 @@ export function traTu(tu) {
   if (co(t)) return { am: co(t), goc: t };
   if (/'s$/.test(t)) return thu(tu.slice(0, -2), duoiS) || thu(t.slice(0, -2), duoiS);
   if (/s$/.test(t)) return thu(t.slice(0, -1), duoiS) || (/ies$/.test(t) && thu(t.slice(0, -3) + 'y', duoiS)) || (/es$/.test(t) && thu(t.slice(0, -2), duoiS)) || null;
-  if (/ing$/.test(t)) { const g = t.slice(0, -3), noi = (am) => (/[əɔɑɛɜ]ː?$|eə$|[ɪʊ]ə$/.test(am) && /re?$/.test(g) ? 'r' : '') + 'ɪŋ'; return thu(g, noi) || thu(g + 'e', noi) || (/(.)\1$/.test(g) && thu(g.slice(0, -1), noi)) || null; }
-  return null;
+  const [, g, d] = /^(.+?)(ing|ed|er|est|ly)$/.exec(t) || [];
+  if (!d) return null;
+  if (d === 'ly') { const noi = (am) => (/l$/.test(am) ? 'i' : 'li'); return thu(g, noi) || (/i$/.test(g) && thu(g.slice(0, -1) + 'y', noi)) || null; }
+  const noi = (am) => (d === 'ed' ? (/[td]$/.test(am) ? 'ɪd' : /([pkfθsʃ]|tʃ)$/.test(am) ? 't' : 'd') : (/[əɔɑɛɜ]ː?$/.test(am) && /re?$/.test(g) ? 'r' : '') + { ing: 'ɪŋ', er: 'ə', est: 'ɪst' }[d]);
+  return thu(g, noi) || thu(g + 'e', noi) || (d !== 'ing' && /i$/.test(g) && thu(g.slice(0, -1) + 'y', noi)) || (/([^aeiou])\1$/.test(g) && thu(g.slice(0, -1), noi)) || null;
 }
 const cachDoc = (t) => (traTu(t) || {}).am;
 
 // Đọc cả câu (một vai): am để giọng mẫu đọc, ngu để máy nghe lại. Thiếu từ nào thì báo lỗi, không đoán
 export function phienAm(cau) {
+  if (/\d/.test(cau)) throw new Error(`số phải viết bằng chữ, giọng mẫu bỏ qua chữ số: "${cau.slice(0, 40)}"`);
   if (Object.hasOwn(THE, cau)) { const tu = cau.split(' '), am = THE[cau].split(' '); return { am: am.map((x) => doiKyHieu(x, am.length === 1 || /ˈ/.test(x))).join(' '), ngu: am.map((x, i) => [am.length === tu.length ? tu[i] : i ? '-' : cau, ups(x)]) }; }
   const ngu = [];
   const phan = cau.replace(/’/g, "'").match(new RegExp(`${NHAN}|[.,?!]`, 'g')) || [], ra = [];

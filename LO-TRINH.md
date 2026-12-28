@@ -12,7 +12,7 @@ Cập nhật 28/12/2026. Thứ tự các mạch đã được chủ dự án đ�
 | 6 | Thống kê và xác suất | **Xong**, đã đẩy lên 26/12/2026 |
 | 7 | Lớp 9 từng bài, rồi luyện đề | Để sau, khi anh yêu cầu (26/12/2026) |
 | Văn | Trọng tâm lớp 6 đến 8, bốn núi (giọng Đoan Trang, xưng cô) | **Núi 1 xong**, đã đẩy lên 27/12/2026. **Núi 2 xong**, đã đẩy lên 27/12/2026. **Núi 3 xong**, đã đẩy lên 27/12/2026. **Núi riêng Đọc cùng sách** mới có 3 chặng, đã đẩy lên 27/12/2026. **Núi 4 xong**, đã đẩy lên 27/12/2026 |
-| Tiếng Anh | Trọng tâm lớp 6 đến 8, năm núi | **Núi 1 xong** (28/12/2026), đã lưu trên máy, đợi anh xem rồi mới đẩy lên. Việc tiếp theo là núi 2 |
+| Tiếng Anh | Trọng tâm lớp 6 đến 8, năm núi | **Núi 1 xong**, đã đẩy lên 28/12/2026. Việc tiếp theo là núi 2, cách làm ở [NUI-TIENG-ANH.md](NUI-TIENG-ANH.md) |
 | Văn 9, Tiếng Anh 9 | Đi chi tiết hơn | Để sau, khi anh yêu cầu |
 
 ## Đã xong
@@ -286,13 +286,13 @@ Sách Ngữ văn 6 đến 9 bộ Kết nối tri thức, đủ tám cuốn PDF, 
 
 ## Môn Tiếng Anh, lớp 6 đến 8
 
-**Anh đã duyệt bản thiết kế này ngày 28/12/2026.** Lập từ sách Tiếng Anh 6, 7, 8 Global Success (Kết nối tri thức) và 11 đề kiểm tra. Phiên nào làm núi nào thì theo đúng bảng chặng dưới đây, mở lại sách lấy từ và âm, rồi làm theo CLAUDE.md mục 4 và SOAN-BAI.md mục 12.
+**Anh đã duyệt bản thiết kế này ngày 28/12/2026.** Lập từ sách Tiếng Anh 6, 7, 8 Global Success (Kết nối tri thức) và 11 đề kiểm tra. Phiên nào làm núi nào thì theo đúng bảng chặng dưới đây và làm theo [NUI-TIENG-ANH.md](NUI-TIENG-ANH.md). Từ mới của núi 2, 3, 4 đã chọn sẵn từ bảng từ vựng cuối sách, để ở `cong-cu/tu-nui-anh.txt`, không phải mở lại sách.
 
 Sách có 36 bài, bài nào cũng trộn từ vựng, phát âm, ngữ pháp, bốn kĩ năng. Một điểm ngữ pháp nằm rải rác ba lớp, em mất gốc theo không nổi. Nên gom lại theo việc phải làm được, mỗi núi vẫn đi từ lớp 6 lên lớp 8:
 
 | Núi | Leo xong thì em làm được gì | Lấy điểm ở đâu trong đề | Tình trạng |
 |---|---|---|---|
-| 1. Câu đầu tiên (`cau-anh`) | Nói, viết, hỏi đúng một câu ở hiện tại | Chia động từ, đặt câu hỏi, và là nền của mọi phần khác | **Xong** (28/12/2026), chưa đẩy lên |
+| 1. Câu đầu tiên (`cau-anh`) | Nói, viết, hỏi đúng một câu ở hiện tại | Chia động từ, đặt câu hỏi, và là nền của mọi phần khác | **Xong**, đã đẩy lên 28/12/2026 |
 | 2. Người và vật (`nguoi-vat`) | Nói đúng một hay nhiều, của ai, ở đâu, hơn kém | Trắc nghiệm ngữ pháp, phần so sánh rất hay ra | Chưa làm |
 | 3. Hôm qua, ngày mai (`thoi-gian`) | Kể chuyện đã qua, chuyện sắp tới, khuyên, đặt điều kiện | Chia động từ, câu điều kiện | Chưa làm |
 | 4. Nối câu, đổi câu (`noi-cau`) | Nối hai ý, viết lại câu, dựng câu từ gợi ý | Phần viết, 2 đến 3 điểm | Chưa làm |
@@ -434,9 +434,7 @@ Xem 11 đề (4 đề lớp 6, 4 đề lớp 7, 3 đề lớp 8). Chỉ **một 
 
 **Lớp 9 làm sau**, khi anh yêu cầu, đi kỹ từng bài: 1 từ hỏi đi với to V; 2 so sánh kép; 3 điều kiện loại 1 với can, should; 4 quá khứ tiếp diễn, wish; 5 hiện tại hoàn thành; 6 động từ đi với to V, V-ing; 7 tường thuật câu hỏi có hay không; 8 đại từ quan hệ; 9, 10 mệnh đề quan hệ; 11 suggest, advise, recommend; 12 mệnh đề nhượng bộ, kết quả, lí do. Bài 1 và 2 có thêm cụm động từ.
 
-**Sách để ở đâu.** Thư mục `Sách Tiếng Anh 6-9` nằm cạnh thư mục dự án, không đưa vào kho này. Nhà xuất bản chỉ cho tải bản mẫu, tức **nửa đầu mỗi cuốn**. Nửa sau đọc miễn phí trên taphuan.nxbgd.vn, tìm "Global Success". Từ vựng từng bài có sẵn phiên âm và nghĩa ở bảng Glossary cuối sách.
-
-Việc nền của môn Tiếng Anh (giọng đọc, sổ từ, các màn và dạng bài mới, máy tự ra câu luyện từ, máy soát) đã làm xong cùng núi 1. Cách dùng ở SOAN-BAI.md mục 12.
+**Sách để ở đâu.** Thư mục `Sách Tiếng Anh 6-9` nằm cạnh thư mục dự án, không đưa vào kho này. Nhà xuất bản chỉ cho tải bản mẫu, tức **nửa đầu mỗi cuốn**. Nửa sau đọc miễn phí trên taphuan.nxbgd.vn, tìm "Global Success". Từ vựng từng bài có sẵn phiên âm và nghĩa ở bảng Glossary cuối sách (lớp 6 trang 70, 71 mỗi tập; lớp 7, 8 trang 136 đến 139).
 
 ## Mạch 7. Lớp 9 và luyện đề
 
@@ -450,7 +448,7 @@ Khác lớp 6 đến 8: đi kỹ từng bài, có đề thi thử, có đồng h
 - Nhờ anh nghe thử ở mạch 4: tên điểm và tên đoạn đọc từng chữ như "A B", "M N", "H", "G", "O" (hh1 ý a và b, hh4 ý b, hh5 ý b, hh9 ý c); "Ta lét" ở hh7 ý a, "Pi ta go" ở hh9 ý a, "chữ Dét" ở hh2 ý b.
 - Nhờ anh nghe thử ở mạch 5: "xăng ti mét vuông", "đề xi mét khối" (kh1 ý b, kh5 ý b), "ba phẩy mười bốn" (kh3), "Kê ốp" ở kh9 ý b, tên đoạn "S O", "S M" ở kh8 và kh9.
 - Nhờ anh nghe thử ở mạch 6: "không phẩy bốn lăm", "không phẩy sáu hai" (tk9 ý a), "ba phẩy sáu độ" (tk4 ý b), "oẳn tù tì" (tk3 ý a), "ki lô gam" (tk4 ý a, tk7).
-- Mỗi mạch thêm chừng 10 MB tiếng, nhiều mạch thì lần tải đầu sẽ nặng (sau núi 6: 2282 file, 58 MB; đo sau núi 5, 1939 file, thì máy mới tải mất gần 4 phút; iPad đang dùng chỉ tải phần mới). Có thể chỉ tải mạch đang học và mạch kế tiếp, đổi lại mở mạch chưa tải lúc mất mạng thì không có tiếng. Mới là đề xuất, làm thì phải hỏi anh.
+- Mỗi mạch thêm chừng 10 MB tiếng, nhiều mạch thì lần tải đầu sẽ nặng (28/12/2026, sau núi 1 Tiếng Anh: 4850 file, 113 MB, máy mới tải từ trang thật mất 11 phút; iPad đang dùng chỉ tải phần mới). Có thể chỉ tải mạch đang học và mạch kế tiếp, đổi lại mở mạch chưa tải lúc mất mạng thì không có tiếng. Mới là đề xuất, làm thì phải hỏi anh.
 
 - **Thông báo trên màn hình chờ iPhone khi cháu nộp bài** (anh hỏi 27/12/2026, chưa làm, chờ anh chốt). Làm được bằng thông báo của chính app (Web Push): bố mẹ thêm app vào màn hình chính iPhone, cần iOS 16.4 trở lên, rồi bấm cho phép. Phải có thêm một trạm gửi nhỏ trên mạng vì app không có máy chủ, anh tự tạo tài khoản. Lời báo không ghi tên cháu. Không dùng ntfy.sh được, nơi ấy chặn trang web khác gửi tới.
 - Giọng cô Đoan Trang nói chung anh đã nghe, ổn (27/12/2026). Còn nhờ anh nghe riêng: ở núi 2 mấy chữ miền Trung mô, tê, răng, rứa (tv8 ý c), các từ láy (tv1 ý a, tv8 ý a), câu "ăn những hai bát" (tv8 ý b).

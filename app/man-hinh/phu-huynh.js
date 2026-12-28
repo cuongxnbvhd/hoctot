@@ -63,6 +63,7 @@ async function trang(goc) {
 }
 
 /* Tổng quan */
+const dut = (ten) => (/[?!]$/.test(ten) ? ten : ten + '.');      // tên chặng có khi là câu hỏi
 function bieuDo() {
   const ds = bayNgay().map((d) => ({ ...d, phut: phut(d.giay) }));
   const max = Math.max(20, ...ds.map((d) => d.phut));
@@ -87,23 +88,23 @@ async function theDangHoc() {
   const nuiCua = (mon) => { const ds = mach.filter((m) => m.mon === mon); return ds.find((m) => m.id === ((kho().machMon || {})[mon.id] || kho().mach)) || ds.find((m) => demSao(m) && chuaQua(m)) || ds.find(chuaQua) || ds[0]; };
   const dong = async (mon) => {
     const m = nuiCua(mon), t = await viecTiep(m).catch(() => null), c = t && t.chang;
-    return h('li', {}, tranhNui(m), h('span', {}, h('b', {}, `${mon.ten}: ${m.ten}`), h('span.phu', {}, c ? `Chặng ${m.chang.indexOf(c) + 1} trên ${m.chang.length}: ${c.ten}. Việc tiếp theo: ${t.ten}.` : t ? `Đã qua đủ ${m.chang.length} chặng. Việc tiếp theo: ${t.ten}.` : 'Đã lấy đủ sao của núi này.')));
+    return h('li', {}, tranhNui(m), h('span', {}, h('b', {}, `${mon.ten}: ${m.ten}`), h('span.phu', {}, c ? `Chặng ${m.chang.indexOf(c) + 1} trên ${m.chang.length}: ${dut(c.ten)} Việc tiếp theo: ${t.ten}.` : t ? `Đã qua đủ ${m.chang.length} chặng. Việc tiếp theo: ${t.ten}.` : 'Đã lấy đủ sao của núi này.')));
   };
   return h('section', {}, h('h2', {}, 'Con đang học tới đâu'), h('ul.dang-hoc', {}, await Promise.all(cacMon().map(dong))));
 }
 
-// Ý nào đang yếu: tỉ lệ sai cao trong các câu đã làm
+// Ý nào đang yếu: nhiều câu chưa vững (h = 0: lần gần nhất phải thử lại hay xem gợi ý, sang hôm khác chưa làm đúng ngay được). Đếm theo lúc này nên con tiến bộ là bớt
 async function thePhanYeu(daLam) {
   const theoY = {};
   for (const [ma, c] of Object.entries(kho().cau)) {
     const m = await timCau(ma).catch(() => null);
     if (!m) continue;
-    const k = `${m.chang.id}/${m.y.id}`, t = (theoY[k] = theoY[k] || { ten: m.y.ten, chang: m.chang.ten, d: 0, s: 0 });
-    t.d += c.d; t.s += c.s;
+    const k = `${m.chang.id}/${m.y.id}`, t = (theoY[k] = theoY[k] || { ten: m.y.ten, chang: m.chang.ten, n: 0, chua: 0 });
+    t.n++; if (!c.h) t.chua++;
   }
-  const yeu = Object.values(theoY).filter((t) => t.s >= 2 && t.s / (t.d + t.s) >= 0.35).sort((a, b) => b.s / (b.d + b.s) - a.s / (a.d + a.s)).slice(0, 4);
-  return h('section', {}, h('h2', {}, 'Phần đang yếu'), yeu.length ? h('ul.ds', {}, yeu.map((t) => h('li', {}, h('b', {}, t.ten), h('span.phu', {}, `${t.chang}. Sai ${t.s} trong ${t.d + t.s} lần làm`)))) : null,
-    yeu.length ? h('p.phu', {}, 'Cho cháu nghe lại bài giảng phần này, rồi mới làm bài.') : h('div.chua-co', {}, saoLa('chao'), h('p', {}, daLam ? 'Chưa thấy phần nào yếu rõ rệt.' : 'Cháu làm vài lượt thì mục này mới có số liệu.')));
+  const yeu = Object.values(theoY).filter((t) => t.chua >= 2 && t.chua / t.n >= 0.35).sort((a, b) => b.chua / b.n - a.chua / a.n || b.chua - a.chua).slice(0, 4);
+  return h('section', {}, h('h2', {}, 'Phần đang yếu'), yeu.length ? h('ul.ds', {}, yeu.map((t) => h('li', {}, h('b', {}, t.ten), h('span.phu', {}, `${dut(t.chang)} Chưa vững ${t.chua} trong ${t.n} câu`)))) : null,
+    yeu.length ? h('p.phu', {}, 'Câu chưa vững là câu gần đây con phải thử lại hoặc xem gợi ý mới làm được. Hôm sau app cho gặp lại, con làm đúng ngay thì số này tự bớt. Nên cho con nghe lại bài giảng rồi mới làm bài.') : h('div.chua-co', {}, saoLa('chao'), h('p', {}, daLam ? 'Chưa thấy phần nào yếu rõ rệt.' : 'Cháu làm vài lượt thì mục này mới có số liệu.')));
 }
 
 async function mucTongQuan({ goc, veLai, mo }) {

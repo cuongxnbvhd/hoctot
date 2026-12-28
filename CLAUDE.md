@@ -1,6 +1,6 @@
 # Học Tốt: bàn giao cho phiên làm việc sau
 
-App ôn Toán, Văn cấp 2 (sau này thêm Tiếng Anh), viết cho học sinh muốn lấy lại gốc. Học theo sách **Kết nối tri thức với cuộc sống**. Chạy **không cần mạng** trên một chiếc iPad cũ, bố mẹ xem tiến độ từ xa bằng điện thoại.
+App ôn Toán, Văn cấp 2, sắp thêm Tiếng Anh, viết cho học sinh muốn lấy lại gốc. Học theo sách **Kết nối tri thức với cuộc sống**. Chạy **không cần mạng** trên một chiếc iPad cũ, bố mẹ xem tiến độ từ xa bằng điện thoại.
 
 Đang chạy thật tại https://cuongxnbvhd.github.io/hoctot/. Đẩy gì lên thì vài phút sau app trên iPad tự nhận, nên không đẩy bài làm dở.
 
@@ -61,10 +61,10 @@ Phiên sau cứ theo, không hỏi lại, không tự đổi. Anh chốt thêm �
 - Không bắt anh mua hay chụp sách. Sách xem bản miễn phí trên mạng (LO-TRINH.md).
 
 **Môn Tiếng Anh**
-- Lớp 6 đến 8 tóm tắt kiến thức cơ bản, lớp 9 đi chi tiết hơn, làm sau (28/12/2026). Bản thiết kế ở LO-TRINH.md và SOAN-BAI.md mục 12 còn chờ anh duyệt.
+- Lớp 6 đến 8 tóm tắt kiến thức cơ bản, lớp 9 đi chi tiết hơn, làm sau (28/12/2026).
+- Anh đã duyệt bản thiết kế (28/12/2026): năm núi, danh sách chặng ở LO-TRINH.md; cách giảng, dạng bài, các màn mới ở SOAN-BAI.md mục 12. Phiên sau bám vào đó mà làm.
 - Bài tập phải có dạng luyện được từ mới (28/12/2026).
-- Giọng cô giảng: Ngọc Huyền (28/12/2026). Giọng đọc mẫu tiếng Anh: anh giao em chọn, em chọn Heart, vai nam Fenrir, đọc theo phiên âm kiểu Anh của sách, anh đã nghe mẫu, ổn (28/12/2026).
-- Không gắn thẻ ngân hàng, không đăng ký dịch vụ để lấy giọng đọc (28/12/2026).
+- Giọng cô giảng: Ngọc Huyền (28/12/2026). Giọng đọc mẫu tiếng Anh: Heart, vai nam Fenrir, đọc theo phiên âm kiểu Anh của sách (28/12/2026). Đừng tìm giọng khác: anh không muốn gắn thẻ ngân hàng hay đăng ký dịch vụ.
 
 **Màn hình**
 - Leo từ thấp lên cao (26/12/2026): trong một núi, chặng chỉ mở khi mọi chặng bên dưới đã có ít nhất 1 sao; chặng đã có sao thì luôn mở. Mỗi núi tính riêng, em chọn núi nào trước cũng được. Bố mẹ xem từ xa thấy khoá như con nhưng vẫn xem trước được bài.

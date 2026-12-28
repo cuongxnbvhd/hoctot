@@ -1,6 +1,6 @@
 # Lộ trình nội dung
 
-Cập nhật 28/12/2026. Thứ tự các mạch đã được chủ dự án đồng ý. Danh sách chặng của mạch chưa làm là dự kiến, phiên nào làm mạch đó thì xem lại sách rồi chốt. Tên và số bài theo mục lục sách Kết nối tri thức với cuộc sống.
+Cập nhật 28/12/2026. Thứ tự các mạch đã được chủ dự án đồng ý. Danh sách chặng của mạch chưa làm là dự kiến, phiên nào làm mạch đó thì xem lại sách rồi chốt; riêng năm núi Tiếng Anh lớp 6 đến 8 anh đã duyệt cả danh sách chặng. Tên và số bài theo mục lục sách Kết nối tri thức với cuộc sống.
 
 | Mạch | Nội dung | Tình trạng |
 |---|---|---|
@@ -12,7 +12,7 @@ Cập nhật 28/12/2026. Thứ tự các mạch đã được chủ dự án đ�
 | 6 | Thống kê và xác suất | **Xong**, đã đẩy lên 26/12/2026 |
 | 7 | Lớp 9 từng bài, rồi luyện đề | Để sau, khi anh yêu cầu (26/12/2026) |
 | Văn | Trọng tâm lớp 6 đến 8, bốn núi (giọng Đoan Trang, xưng cô) | **Núi 1 xong**, đã đẩy lên 27/12/2026. **Núi 2 xong**, đã đẩy lên 27/12/2026. **Núi 3 xong**, đã đẩy lên 27/12/2026. **Núi riêng Đọc cùng sách** mới có 3 chặng, đã đẩy lên 27/12/2026. **Núi 4 xong**, đã đẩy lên 27/12/2026 |
-| Tiếng Anh | Trọng tâm lớp 6 đến 8, năm núi | **Bản thiết kế, chờ anh duyệt** (28/12/2026), chưa soạn bài nào |
+| Tiếng Anh | Trọng tâm lớp 6 đến 8, năm núi | **Anh đã duyệt bản thiết kế** (28/12/2026). Chưa soạn bài nào, việc tiếp theo là việc nền rồi núi 1 |
 | Văn 9, Tiếng Anh 9 | Đi chi tiết hơn | Để sau, khi anh yêu cầu |
 
 ## Đã xong
@@ -286,7 +286,7 @@ Sách Ngữ văn 6 đến 9 bộ Kết nối tri thức, đủ tám cuốn PDF, 
 
 ## Môn Tiếng Anh, lớp 6 đến 8
 
-**Bản thiết kế 28/12/2026, chờ anh duyệt, chưa soạn bài nào.** Khảo sát trọn sách Tiếng Anh 6, 7, 8 Global Success (Kết nối tri thức) và 11 đề kiểm tra. Phiên nào làm núi nào thì đọc mục này, mở lại sách, chốt chặng, rồi làm theo CLAUDE.md mục 4 và SOAN-BAI.md mục 12.
+**Anh đã duyệt bản thiết kế này ngày 28/12/2026.** Lập từ sách Tiếng Anh 6, 7, 8 Global Success (Kết nối tri thức) và 11 đề kiểm tra. Phiên nào làm núi nào thì theo đúng bảng chặng dưới đây, mở lại sách lấy từ và âm, rồi làm theo CLAUDE.md mục 4 và SOAN-BAI.md mục 12.
 
 Sách có 36 bài, bài nào cũng trộn từ vựng, phát âm, ngữ pháp, bốn kĩ năng. Một điểm ngữ pháp nằm rải rác ba lớp, em mất gốc theo không nổi. Nên gom lại theo việc phải làm được, mỗi núi vẫn đi từ lớp 6 lên lớp 8:
 
@@ -322,7 +322,7 @@ Sách có 36 bài, bài nào cũng trộn từ vựng, phát âm, ngữ pháp, b
 
 9 chặng, 25 ý. Trọng tâm: ca3, ca4, ca5.
 
-| Chặng | Bài trong sách (chủ đề, âm) | Các ý sau ý a (và chuyện mở bài dự kiến) |
+| Chặng | Bài trong sách (chủ đề, âm) | Các ý sau ý a (và chuyện mở bài) |
 |---|---|---|
 | ca1 Em là ai? | Lớp 6 Unit 3, My Friends, /b/ và /p/ | I am, you are, he is (dịch từng chữ câu "em mệt" sang tiếng Anh thì hụt mất một chữ). Nói không và hỏi với nhà Be: chỉ cần đảo lên (trò đoán bạn cùng lớp) |
 | ca2 Nhà em có gì? | Lớp 6 Unit 2, My House, /s/ và /z/ cuối | A, an, và đuôi s cho nhiều cái, đọc /s/, /z/, /ɪz/ (tìm một chiếc tất hay một đôi). There is, there are, và in, on, under, behind, next to, between (con mèo trốn ở đâu) |
@@ -338,7 +338,7 @@ Sách có 36 bài, bài nào cũng trộn từ vựng, phát âm, ngữ pháp, b
 
 9 chặng, 26 ý. Trọng tâm: nv3, nv8, nv9.
 
-| Chặng | Bài trong sách (chủ đề, âm) | Các ý sau ý a (và chuyện mở bài dự kiến) |
+| Chặng | Bài trong sách (chủ đề, âm) | Các ý sau ý a (và chuyện mở bài) |
 |---|---|---|
 | nv1 Đếm được hay không? | Lớp 6 Unit 5, Natural Wonders, /t/ và /d/ | Đếm được, không đếm được, và men, children, feet (đếm hộ cô hạt nước). Some, any (hỏi mượn đồ đi cắm trại) |
 | nv2 Của ai? | Lớp 6 Unit 9, Cities of the World, /əʊ/ và /aʊ/ | Nam's, my, your, his, her, our, their (ba chiếc áo mưa giống hệt nhau). Mine, yours, hers: khỏi nhắc lại đồ vật (nhận đồ thất lạc) |
@@ -354,7 +354,7 @@ Sách có 36 bài, bài nào cũng trộn từ vựng, phát âm, ngữ pháp, b
 
 9 chặng, 26 ý. Đi ba vòng như sách: vòng lớp 6 làm quen, vòng lớp 7 học đủ, vòng lớp 8 ghép lại. Trọng tâm: tg5, tg8, tg9.
 
-| Chặng | Bài trong sách (chủ đề, âm) | Các ý sau ý a (và chuyện mở bài dự kiến) |
+| Chặng | Bài trong sách (chủ đề, âm) | Các ý sau ý a (và chuyện mở bài) |
 |---|---|---|
 | tg1 Hôm qua | Lớp 6 Unit 8, Sports and Games, /e/ và /æ/ | Was, were (trận bóng hôm qua ai có mặt). Played, went: động từ đổi áo khi về quá khứ (album ảnh cũ) |
 | tg2 Nên và phải | Lớp 6 Unit 6, Our Tet Holiday, /s/ và /ʃ/ | Should, shouldn't để khuyên (lời dặn sáng mùng Một). Must, mustn't để bắt buộc (biển ở viện bảo tàng) |
@@ -370,7 +370,7 @@ Sách có 36 bài, bài nào cũng trộn từ vựng, phát âm, ngữ pháp, b
 
 9 chặng, 24 ý. Trọng tâm: nc4, nc7, nc8.
 
-| Chặng | Bài trong sách (chủ đề, âm) | Các ý sau ý a (và chuyện mở bài dự kiến) |
+| Chặng | Bài trong sách (chủ đề, âm) | Các ý sau ý a (và chuyện mở bài) |
 |---|---|---|
 | nc1 Và, nhưng, nên, vì | Lớp 6 Unit 7, Television, /θ/ và /ð/ | And, but, or (điều khiển tivi cho cả nhà). So, because: một chữ thôi, không dùng cặp vì nên (dán keo hai mặt) |
 | nc2 Dựng câu từ gợi ý | Lớp 7 Unit 2, Healthy Living, /f/ và /v/ | Từ mấy chữ cách nhau bằng gạch chéo thành câu trọn: chia động từ, thêm chữ nhỏ (lắp đồ chơi thiếu ốc) |
@@ -386,7 +386,7 @@ Sách có 36 bài, bài nào cũng trộn từ vựng, phát âm, ngữ pháp, b
 
 9 chặng, 21 ý. Không có ý "Từ và âm". Từ của bốn núi trước gặp lại trong bài đọc, bài nghe. Đây là chỗ lấy nhiều điểm nhất, trọng tâm là kn5, kn7, kn8.
 
-| Chặng | Nối với sách | Các ý: khung (chuyện mở bài dự kiến) |
+| Chặng | Nối với sách | Các ý: khung (chuyện mở bài) |
 |---|---|---|
 | kn1 Nghe lấy ý chính | Lớp 6, Skills 2 | **Đọc câu hỏi, đoán, nghe hai lượt** (loa phường đọc hai lần). Nghe hội thoại: ai nói, nói về ai |
 | kn2 Nghe số, giờ, tên | Lớp 6, Skills 2 | Thirteen hay thirty, giờ, ngày (đặt bánh sinh nhật qua điện thoại). Nghe đánh vần, điền một từ |
@@ -434,13 +434,12 @@ Xem 11 đề (4 đề lớp 6, 4 đề lớp 7, 3 đề lớp 8). Chỉ **một 
 
 ### Việc nền phải làm trước núi 1
 
-1. **Giọng đọc mẫu tiếng Anh: Heart, vai nam Fenrir**, bộ Kokoro (giấy phép Apache 2.0), có sẵn ở `D:\Hoc-Tot-giong-doc\mo-hinh\kokoro`, đọc nhanh gấp đôi thời gian thật. Mã thử ở `D:\Hoc-Tot-giong-doc\kokoro-thu`.
-   - Hai giọng này vốn là giọng Mỹ, nhưng Kokoro đọc theo phiên âm mình đưa vào, nên **đưa phiên âm kiểu Anh của sách** (class /klɑːs/, hot /hɒt/, chữ t đọc rõ). Bộ nghe của Windows chép lại mười câu, đúng: Heart 89%, Fenrir 75%; đưa phiên âm Mỹ thì 95% và 85%. Bộ nghe ấy quen giọng Mỹ, chỉ để tham khảo. Anh đã nghe mẫu, ổn (28/12/2026): file số 9 ở thư mục `Nghe thu giong Anh`, cách làm ở `mau-sach.py`.
-   - Từ lẻ: chỉnh độ to, thêm 0,4 giây lặng ở đầu, đọc bảy kiểu (dấu chấm, dấu than, dấu phẩy, ba tốc độ) rồi lấy bản máy nghe rõ nhất. Heart ra 9 trên 10 từ (trượt uniform), Fenrir 9 trên 10 (trượt class). Từ nào không ra thì báo anh nghe.
-   - Phải có một sổ phiên âm (từ, phiên âm) dùng chung cho giọng đọc, thẻ từ và việc soát câu âm khác. Lấy từ bảng Glossary của sách hay từ điển, soát từng từ: phiên âm sai là cháu nghe sai. Đừng dùng bộ đổi chữ tự động, nó ra kiểu Mỹ và nhấn nhầm mấy chữ nhỏ như my, in, on.
-   - Đã tra và bỏ (28/12/2026): giọng của Microsoft, Google phải gắn thẻ ngân hàng; bốn giọng kiểu Anh của Kokoro (Isabella, Emma, Fable, Daniel) anh nghe thấy chưa chuẩn; tiếng người thật ở Wikimedia Commons thiếu gần nửa số từ; bộ giọng mở nặng hơn cần card đồ hoạ rời, máy này không có.
+1. **Giọng đọc mẫu: Heart, vai nam Fenrir**, bộ Kokoro (giấy phép Apache 2.0) ở `D:\Hoc-Tot-giong-doc\mo-hinh\kokoro`, file giọng `af_heart`, `am_fenrir`. Mẫu anh đã duyệt nằm ở thư mục `Sách Tiếng Anh 6-9\Giong da chot`.
+   - Kokoro đọc theo phiên âm mình đưa vào. Luôn đưa **phiên âm kiểu Anh của sách**: class /klɑːs/, hot /hɒt/, chữ t đọc rõ. Mã đọc và cách viết ký hiệu: `kk.py` ở `D:\Hoc-Tot-giong-doc\kokoro-thu`.
+   - Từ lẻ: chỉnh độ to, thêm 0,4 giây lặng ở đầu, đọc bảy kiểu (dấu chấm, dấu than, dấu phẩy, ba tốc độ) bằng `chon.py`, rồi lấy bản máy nghe rõ nhất bằng `nghe-chon.ps1`. Từ nào máy nghe không ra (đã gặp: uniform với Heart, class với Fenrir) thì đưa anh nghe.
+   - Lập một sổ phiên âm (từ, phiên âm) dùng chung cho giọng đọc, thẻ từ và việc soát câu âm khác. Lấy từ bảng Glossary của sách hay từ điển, soát từng từ: phiên âm sai là cháu nghe sai. Đừng dùng bộ đổi chữ tự động, nó ra kiểu Mỹ và nhấn nhầm mấy chữ nhỏ như my, in, on.
 2. **Giọng cô** Ngọc Huyền: khai ở `"giong"` của môn trong `noi-dung/mon.json` lúc tạo thư mục `noi-dung/anh/`.
-3. **Các màn mới**: thẻ từ, loa trên bảng, câu nghe, nghe chọn hình, xếp chữ cái, gõ chữ, điền từ trong khung, tìm chỗ sai trong câu, viết lại câu. Kèm phần máy tự ra câu luyện từ và lịch ôn cho từng từ. Đã vẽ cho anh xem, **duyệt rồi mới sửa app**. Cầm dọc iPad thì phím chữ phải tự co lại. Danh sách ở SOAN-BAI.md mục 12.
+3. **Các màn mới**: thẻ từ, loa trên bảng, câu nghe, nghe chọn hình, xếp chữ cái, gõ chữ, điền từ trong khung, tìm chỗ sai trong câu, viết lại câu. Kèm phần máy tự ra câu luyện từ và lịch ôn cho từng từ. Anh đã duyệt hình vẽ, cứ theo đó mà sửa app: `Bản vẽ môn Tiếng Anh.html` để xem, `ve-man-tieng-anh.mjs` là mã vẽ, có sẵn kiểu dáng để đưa vào app, cả hai ở thư mục sách. Cầm dọc iPad thì phím chữ phải tự co lại. Danh sách ở SOAN-BAI.md mục 12.
 4. `tao-giong.py` đọc thêm câu mẫu, thẻ từ, câu nghe. Phần chữ kẹp `[...]` bọc trong `<en>...</en>` thì giọng cô mới đọc đúng go, to, do, the, a. Từ hai cách đọc như live, read phải dặn riêng.
 5. `kiem-tra.js` báo từ lạ, soát đáp án gõ, soát câu nghe đã có tiếng.
 

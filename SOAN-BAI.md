@@ -382,12 +382,12 @@ Mẫu: `noi-dung/van/lop-6/cd1.json`, đề có bài thơ thì xem `lop-7/cd6.js
 
 ## 12. Riêng môn Tiếng Anh
 
-**Bản thiết kế 28/12/2026, chờ anh duyệt.** Mọi chuẩn ở trên vẫn giữ. Phần "cách viết trong file" là dự kiến, làm việc nền (LO-TRINH.md) xong thì sửa lại cho đúng với app.
+Anh đã duyệt (28/12/2026). Mọi chuẩn ở trên vẫn giữ. Chỗ nào ghi **mới** là app chưa có, làm ở phần việc nền (LO-TRINH.md); làm xong thì bỏ chữ "mới" và sửa phần "Cách viết trong file" cho khớp với app.
 
 ### Ai đọc gì
 
 - **Cô giảng bằng tiếng Việt**, xưng cô. Giọng cô đọc tiếng Anh bị nặng, nên cô chỉ đọc từng chữ lẻ xen trong lời giảng. Những chữ ấy kẹp trong ngoặc vuông: `Đi với [he], [she] thì [play] thành [plays].`
-- **Câu trọn vẹn và từ mới do giọng Anh đọc mẫu**, để ở trường `nghe`. Cô không đọc hộ. Nghe mẫu xong, để `cho` 3, 4 giây cho em **nói theo thật to**. App không thu, không chấm phát âm, đừng hứa với em là có chấm.
+- **Câu trọn vẹn và từ mới do Heart đọc mẫu**, vai nam trong hội thoại là Fenrir, để ở trường `nghe`. Cô không đọc hộ. Nghe mẫu xong, để `cho` 3, 4 giây cho em **nói theo thật to**. App không thu, không chấm phát âm, đừng hứa với em là có chấm.
 - Chính tả, phiên âm theo tiếng Anh của người Anh như sách: colour, favourite, /ɑː/.
 
 ### Một chặng
@@ -467,12 +467,12 @@ Từ lỗi thật của người Việt học tiếng Anh, mỗi lỗi một câ
 
 Đề bài viết bằng tiếng Việt ở núi 1 đến 4. Núi 5 viết bằng tiếng Anh như đề thật, kèm nghĩa ở lần gặp đầu.
 
-### Cách viết trong file (dự kiến)
+### Cách viết trong file (mới)
 
 ```
 nhịp giảng   "tu": [{ "c": "ruler", "am": "/ˈruːlə/", "n": "thước kẻ", "tranh": "📏" }]     thẻ từ, mỗi nhịp 2, 3 thẻ; máy cũng ra câu luyện từ ở đây
-             "nghe": ["He plays football."]                                               giọng Anh đọc sau lời cô, dòng ấy trên bảng có loa
-câu hỏi      "nghe": "A: Is this your bag?\nB: No, it's Nam's."                           A và B là hai giọng
+             "nghe": ["He plays football."]                                               Heart đọc sau lời cô, dòng ấy trên bảng có loa
+câu hỏi      "nghe": "A: Is this your bag?\nB: No, it's Nam's."                           hai người nói, hai giọng Heart và Fenrir
              { "dang": "go-chu", "cau_go": "My brother ___ TV.", "goc": "watch", "dap": ["watches"] }
              { "dang": "dien-khung", "khung": ["uniform", "lunch", "ruler", "library", "homework"], "doan": "Hà wears her school ___ every day...", "dap": ["uniform", "lunch", "homework"] }
              { "dang": "tim-loi", "trong_cau": ["[Nam and Hà]", "[plays]", "badminton", "[on Sundays]"], "sai": 1, "sua": "play" }

@@ -168,7 +168,7 @@ Máy không bắt được những lỗi này, chỉ có đọc lại mới th�
 - Câu ví dụ của thẻ từ được đọc trọn thành tiếng, nên đừng ghi nghĩa tiếng Việt trong ngoặc ở đó.
 - Từ nào máy nghe chưa chắc thì đừng cho vào câu có `loa`.
 - `chay.mjs` báo hỏng: chạy riêng bộ ấy một lần nữa rồi hãy sửa. Quá hai lệnh cùng lúc thì báo hỏng oan. `cap-nhat.mjs` cần hơn 3 phút, bị cắt giờ thì cũng in như hỏng; cho hẳn 10 phút hoặc chạy nền.
-- Nhịp có hai cột chữ dài, thẻ từ có nghĩa dài là hay tràn. Rút chữ, dùng ✓ ✗ thay cho "đúng", "sai".
+- Nhịp có hai cột chữ dài, thẻ từ có nghĩa dài là hay tràn. Ba thẻ có hình mà một thẻ hai chữ (railway station, musical instrument) lại có `noi_theo` thì lời cô chỉ được một dòng, dưới 70 chữ. Đo ngay khi chưa có tiếng: `node cong-cu/thu/bai-giang.mjs tg1`. Rút chữ, dùng ✓ ✗ thay cho "đúng", "sai".
 - `go-chu` nhiều chữ thì phím dấu cách tụt sát đáy màn: chỉ hai dòng, dòng đầu chừng 65 chữ.
 - Xem ảnh `--cau` đừng lướt: núi 2 có bốn lỗi chỉ ảnh mới lộ (dấu hỏi thừa, mất vạch gạch chân, bàn phím tụt, bảng không khớp lời).
 - Thư mục tạm mất khi khởi động lại máy. Bài đã ghi ra JSON và đã commit thì không mất.

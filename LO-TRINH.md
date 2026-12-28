@@ -437,7 +437,7 @@ Xem 11 đề (4 đề lớp 6, 4 đề lớp 7, 3 đề lớp 8). Chỉ **một 
 1. **Giọng đọc mẫu tiếng Anh: Kokoro** (giấy phép Apache 2.0), đã tải ngày 28/12/2026 về `D:\Hoc-Tot-giong-doc\mo-hinh\kokoro`, đọc nhanh gấp đôi thời gian thật. **Chờ anh chọn một giọng nữ, một giọng nam.** Bộ nghe của Windows chép lại mười câu, đúng: Isabella 90%, Fable 76%, Emma 68%, Daniel 68%; năm giọng Việt chỉ 25 đến 44%. Bộ nghe ấy quen giọng Mỹ, chỉ để tham khảo.
    - Từ lẻ thì giọng này yếu. Chữa được phần lớn: chỉnh độ to, thêm 0,4 giây lặng ở đầu, đọc bảy kiểu (dấu chấm, dấu than, dấu phẩy, ba tốc độ) rồi lấy bản máy nghe rõ nhất: Emma ra 9 trên 10 từ, Fable 8, Isabella 7, Daniel 3. Đọc chậm hẳn hay cắt từ giữa câu thì kém hơn. Từ nào vẫn không ra thì báo anh nghe.
    - Kokoro không đọc chữ mà đọc **phiên âm kiểu Anh**. Phải có một sổ phiên âm (từ, phiên âm) dùng chung cho giọng đọc, thẻ từ và việc soát câu âm khác. Mã thử, cách viết ký hiệu ở `D:\Hoc-Tot-giong-doc\kokoro-thu`.
-2. **Giọng cô** giảng bằng tiếng Việt: chờ anh chọn trong ba giọng Ngọc Huyền, Trúc Ly, Mai Anh.
+2. **Giọng cô** Ngọc Huyền: khai ở `"giong"` của môn trong `noi-dung/mon.json` lúc tạo thư mục `noi-dung/anh/`.
 3. **Các màn mới**: thẻ từ, loa trên bảng, câu nghe, nghe chọn hình, xếp chữ cái, gõ chữ, điền từ trong khung, tìm chỗ sai trong câu, viết lại câu. Kèm phần máy tự ra câu luyện từ và lịch ôn cho từng từ. Đã vẽ cho anh xem, **duyệt rồi mới sửa app**. Cầm dọc iPad thì phím chữ phải tự co lại. Danh sách ở SOAN-BAI.md mục 12.
 4. `tao-giong.py` đọc thêm câu mẫu, thẻ từ, câu nghe. Phần chữ kẹp `[...]` bọc trong `<en>...</en>` thì giọng cô mới đọc đúng go, to, do, the, a. Từ hai cách đọc như live, read phải dặn riêng.
 5. `kiem-tra.js` báo từ lạ, soát đáp án gõ, soát câu nghe đã có tiếng.

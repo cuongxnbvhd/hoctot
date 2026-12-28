@@ -63,6 +63,7 @@ Phiên sau cứ theo, không hỏi lại, không tự đổi. Anh chốt thêm �
 **Môn Tiếng Anh**
 - Lớp 6 đến 8 tóm tắt kiến thức cơ bản, lớp 9 đi chi tiết hơn, làm sau (28/12/2026). Bản thiết kế ở LO-TRINH.md và SOAN-BAI.md mục 12 còn chờ anh duyệt.
 - Bài tập phải có dạng luyện được từ mới (28/12/2026).
+- Giọng cô giảng: Ngọc Huyền (28/12/2026). Giọng Anh đọc mẫu còn chờ anh chọn.
 
 **Màn hình**
 - Leo từ thấp lên cao (26/12/2026): trong một núi, chặng chỉ mở khi mọi chặng bên dưới đã có ít nhất 1 sao; chặng đã có sao thì luôn mở. Mỗi núi tính riêng, em chọn núi nào trước cũng được. Bố mẹ xem từ xa thấy khoá như con nhưng vẫn xem trước được bài.

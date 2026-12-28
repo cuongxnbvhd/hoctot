@@ -1,6 +1,6 @@
 # Soạn bài: chuẩn và cách viết
 
-Đọc trọn file này trước khi viết dòng nội dung đầu tiên. Môn Văn đọc thêm mục 11. Các mạch đã làm đều theo chuẩn này; làm mạch mới thì theo y như vậy, không tự nghĩ ra chuẩn khác.
+Đọc trọn file này trước khi viết dòng nội dung đầu tiên. Môn Văn đọc thêm mục 11, môn Tiếng Anh đọc thêm mục 12. Các mạch đã làm đều theo chuẩn này; làm mạch mới thì theo y như vậy, không tự nghĩ ra chuẩn khác.
 
 Mẫu để bắt chước: `noi-dung/toan/lop-6/ps1.json` ý a (bài mở đầu, anh đã nghe và duyệt; bắt chước giọng giảng, đừng theo số nhịp, bài này hơi dài), `noi-dung/toan/lop-8/ps7.json` ý b (bài lớp 8 nối với lớp 6), `noi-dung/toan/lop-6/pt1.json` (bài mới nhất về cách soạn).
 
@@ -379,3 +379,103 @@ Mẫu: `noi-dung/van/lop-6/cd1.json`, đề có bài thơ thì xem `lop-7/cd6.js
 - `sua` phải chữa đúng cái lỗi ghi ở `chua`, vì app ghép sẵn thành lời dặn gửi cho con.
 - Lời đề, tên kiểu bài viết đúng như sách và đề thi (nghị luận, biểu cảm, thuyết minh, đặc sắc nghệ thuật), rồi giải nghĩa bằng lời dễ. Đối chiếu yêu cầu của kiểu bài trong sách, vì thầy cô chấm theo đó.
 - Xong một núi trọng tâm thì giao một người rà độc lập (Opus, mức suy nghĩ cao), đưa file bài và chuẩn soạn, không nói trước ý mình. Lần đầu với núi 4 bắt được hơn trăm chỗ mà tự rà bỏ sót.
+
+## 12. Riêng môn Tiếng Anh
+
+**Bản thiết kế 28/12/2026, chờ anh duyệt.** Mọi chuẩn ở trên vẫn giữ. Phần "cách viết trong file" là dự kiến, làm việc nền (LO-TRINH.md) xong thì sửa lại cho đúng với app.
+
+### Ai đọc gì
+
+- **Cô giảng bằng tiếng Việt**, xưng cô. Giọng cô đọc tiếng Anh bị nặng, nên cô chỉ đọc từng chữ lẻ xen trong lời giảng. Những chữ ấy kẹp trong ngoặc vuông: `Đi với [he], [she] thì [play] thành [plays].`
+- **Câu trọn vẹn và từ mới do giọng Anh đọc mẫu**, để ở trường `nghe`. Cô không đọc hộ. Nghe mẫu xong, để `cho` 3, 4 giây cho em **nói theo thật to**. App không thu, không chấm phát âm, đừng hứa với em là có chấm.
+- Chính tả, phiên âm theo tiếng Anh của người Anh như sách: colour, favourite, /ɑː/.
+
+### Một chặng
+
+**Ý a, "Từ và âm"**, 10 đến 12 nhịp:
+
+1. Một chuyện nhỏ dẫn vào chủ đề.
+2. Mười từ, chia ba, bốn nhịp, mỗi nhịp hai, ba thẻ: hình, chữ, phiên âm, nghĩa. Em nghe, nói theo, rồi che nghĩa đoán lại.
+3. Cặp âm của bài: nghe hai từ na ná nhau, em đoán khác ở đâu, rồi cô chỉ **miệng làm gì** (mở, chu, cắn lưỡi, rung cổ). Không giảng tên gọi của âm.
+4. Một câu đố nghe, rồi ba, bốn từ của bài ghép thành một câu thật.
+
+**Ý b, ý c, ngữ pháp**: đủ sáu bước ở mục 2. Mỗi ý một luật, một **mẹo có tên** (danh sách ở LO-TRINH.md), một **câu mẫu** cho em thuộc. Bước "tự phát hiện" luôn là đặt hai câu cạnh nhau, đổi đúng một chỗ, hỏi em thấy gì. So với tiếng Việt: tiếng Việt thiếu chữ gì, thừa chữ gì, xếp khác ở đâu.
+
+Tên thì, tên từ loại gọi như sách (hiện tại đơn, tính từ), nhưng chỉ gọi sau khi em đã thấy. Không bắt thuộc công thức S + V + O.
+
+### Từ lạ
+
+Câu nào dùng từ em chưa gặp thì em sai vì không hiểu nghĩa, chứ không phải vì ngữ pháp. Nên lời giảng và câu hỏi chỉ dùng: từ nền trong `noi-dung/anh/tu-nen.json` (chừng 250 từ tiểu học), từ của chính chặng ấy và các chặng trước trong cùng núi. Ngoài ra thì phải ghi nghĩa ngay cạnh. `kiem-tra.js` sẽ báo từ nào nằm ngoài.
+
+### Đáp án nhiễu lấy ở đâu
+
+Từ lỗi thật của người Việt học tiếng Anh, mỗi lỗi một câu `vi`:
+
+- thiếu am, is, are (She happy); dùng cả hai nhà (I am go, Do you are)
+- quên s với he, she, it; giữ s sau does (He doesn't likes)
+- bỏ đuôi số nhiều (two book), thêm s vào thứ không đếm được (waters)
+- xếp chữ theo tiếng Việt (a car red, I yesterday went)
+- dùng cả cặp: because và so, although và but
+- more taller; will sau if, sau when; did đi với went
+
+### Dạng bài tập
+
+Đề kiểm tra hỏi kiểu nào thì app có kiểu ấy, phần lớn dùng lại dạng ở mục 7:
+
+| Đề hỏi | Trong app | Dùng ở đâu |
+|---|---|---|
+| Từ có âm khác, trọng âm khác | `chon`, chữ cần nhìn gạch chân, mỗi đáp án một loa. Vào bài thi thì giấu loa | ý a |
+| Nối từ với nghĩa, nối câu hỏi với câu đáp, nối hai nửa câu | `ghep` | ý a, kn6, núi 4 |
+| Chọn A, B, C, D | `chon` | mọi ý |
+| Nghe rồi chọn, đúng hay sai | `chon` có thêm `nghe`. Nghe lại thoải mái, có nút nghe chậm, làm xong mới hiện lời | ý a, kn1, kn2 |
+| Chia động từ, đổi dạng chữ trong ngoặc, điền một từ, nghe rồi viết từ | **mới: `go-chu`**, bàn phím chữ riêng của app nên máy không tự sửa hộ. Nhiều nhất ba từ | mọi ý |
+| Tìm lỗi trong câu có gạch chân A, B, C, D | **mới: `tim-loi` ngay trong một câu**, chạm vào chỗ sai, xong thì hiện chỗ sửa | núi 1 đến 4 |
+| Sắp chữ thành câu, dựng câu từ gợi ý | `ghep-cau`, cho tới 8 mảnh | núi 1 đến 4 |
+| Viết lại câu giữ nguyên nghĩa | `ghep-cau` **thêm câu gốc và chữ cho sẵn ở đầu** | nc4, nc7, bài thi |
+| Xếp câu thành đoạn hội thoại | `sap-xep` | kn6 |
+| Đọc rồi điền, đọc rồi chọn, trả lời ngắn | `bai` và `doc` như môn Văn, hỏi bằng `chon` hoặc `go-chu` | kn3 đến kn7 |
+| Viết thư, viết đoạn văn | `viet`, viết vào vở, bố mẹ chấm | kn8, kn9 |
+
+**Tám câu của một ý ngữ pháp**: 1 nghe chọn, 1 `chon` nhận ra đúng sai (dễ); 1 `ghep-cau`, 1 `go-chu`, 1 `tim-loi`, 1 `chon` cần nghĩ (vừa); 1 câu ghép với luật đã học ở chặng trước, 1 viết lại câu hoặc đọc đoạn hội thoại ngắn rồi điền (nâng cao). Ý a thay `tim-loi` bằng câu âm khác, thêm một câu `ghep` từ với nghĩa.
+
+Đề bài viết bằng tiếng Việt ở núi 1 đến 4. Núi 5 viết bằng tiếng Anh như đề thật, kèm nghĩa ở lần gặp đầu.
+
+### Cách viết trong file (dự kiến)
+
+```
+nhịp giảng   "tu": [{ "c": "ruler", "am": "/ˈruːlə/", "n": "thước kẻ", "tranh": "📏" }]     thẻ từ, mỗi nhịp 2, 3 thẻ
+             "nghe": ["He plays football."]                                               giọng Anh đọc sau lời cô, dòng ấy trên bảng có loa
+câu hỏi      "nghe": "A: Is this your bag?\nB: No, it's Nam's."                           A và B là hai giọng
+             { "dang": "go-chu", "cau_go": "My brother ___ TV.", "goc": "watch", "dap": ["watches"] }
+             { "dang": "tim-loi", "trong_cau": ["[Nam and Hà]", "[plays]", "badminton", "[on Sundays]"], "sai": 1, "sua": "play" }
+             { "dang": "ghep-cau", "goc": "Nam is taller than Minh.", "san": "Minh", "manh": ["is", "shorter", "than", "Nam"] }
+mọi nơi      __ea__ gạch chân        [play] tiếng Anh trong lời cô
+```
+
+Hình trên thẻ dùng hình có sẵn trong bộ chữ của iPad, không phải tải ảnh. Từ nào không có hình hợp thì bỏ trống, đừng ép.
+
+### Hay vấp
+
+- **Câu có hai đáp án.** `He ___ football` điền plays hay played đều đúng: phải có chữ chỉ giờ. `dap` ghi đủ mọi cách đúng, kể cả viết tắt: does not, doesn't.
+- `ghep-cau`: chữ chỉ giờ, chỉ chỗ đứng đầu câu hay cuối câu đều được thì đưa cả hai vào `cach`.
+- Câu âm khác: tra phiên âm Anh trong từ điển từng từ một, đừng đoán theo mặt chữ.
+- **Không chép câu, bài đọc, bài nghe của sách.** Lấy chủ đề và từ, tự viết câu mới. Bài đọc 70 đến 100 từ ở lớp 6, 100 đến 150 ở lớp 7, 8.
+- Người thật, nơi thật nhắc trong bài đọc thì phải tra lại số liệu.
+- **Bố mẹ có thể không giỏi tiếng Anh.** Phần viết phải có bài mẫu, từng ý cần có ghi bằng tiếng Việt, và danh sách lỗi dễ thấy: đầu câu viết hoa chưa, có động từ chưa, he she it có s chưa.
+
+### Bài mẫu: ca3 ý b, "Một khách lạ, đeo thẻ s"
+
+| Bước | Lời cô | Bảng, tiếng Anh |
+|---|---|---|
+| Gợi tò mò | Em có để ý không, khách vào trường mình thì bác bảo vệ đưa cho một cái thẻ đeo ở cổ. Còn học sinh thì khỏi. Động từ tiếng Anh cũng có luật y như thế. | |
+| Tự phát hiện | Em nghe hai câu này nhé. Tai em tinh lắm, xem chữ ở giữa có gì khác nhau. | nghe: I play football. He plays football. (chờ 4 giây) |
+| | Theo em, vì sao câu dưới mọc thêm chữ s? | đoán thử: vì đổi người chơi, hay vì chơi nhiều trận |
+| | Cô đổi người chơi xem sao. Em để ý hai cột nhé. | I, you, we, they **play** đặt cạnh he, she, it **plays** |
+| Gọi tên | Em nhìn cột bên phải nhé. Toàn là một người, hoặc một con vật, đang được nhắc tới. Khách lạ đấy, nên động từ phải đeo thẻ s. | |
+| | Còn [I] với [you] đang đứng nói chuyện với nhau, quen mặt rồi. [We], [they] thì đi cả đoàn. Khỏi đeo thẻ. | |
+| Làm mẫu | Cô thử với chữ [walk]. Cô hỏi ngay: anh trai là mấy người? Một. Có đang nói chuyện với cô không? Không. Vậy thì đeo thẻ. | My brother ~~walk~~ **walks** to school. |
+| Nói theo | Em nghe rồi đọc to theo nhé. Đọc rõ cái đuôi, đừng nuốt mất nó. | nghe: My brother walks to school. (chờ 4 giây) |
+| Làm mẫu | Vài chữ thêm s vào thì vướng miệng, nên ta thêm e s cho dễ đọc. Riêng [have] thì đổi hẳn thành [has]. | watch**es**, go**es**, wash**es**, **has** |
+| Em thử | Đến lượt em. Bạn Hà học môn Tiếng Anh vào thứ Hai. Em chọn chữ nào? | Hà ___ English on Mondays: has, have, haves |
+| Dặn lỗi | Lỗi hay gặp nhất là thấy tên người thì đeo thẻ luôn. [Nam and Hà] là hai người, tức là [they], nên vẫn là [play], không phải [plays]. | Nam and Hà ~~plays~~ **play** chess. |
+| Chốt | Từ giờ gặp động từ, em hỏi một câu thôi: ai làm, có phải một khách lạ không? Nhớ được câu ấy là em khỏi mất điểm oan rồi. | he, she, it: động từ thêm **s** |

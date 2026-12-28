@@ -9,7 +9,7 @@ App ôn Toán, Văn, Tiếng Anh cấp 2, viết cho học sinh muốn lấy l�
 | CLAUDE.md | Luật, điều anh đã chốt, quy trình, lệnh, chỗ hay vấp | Đầu mỗi phiên |
 | [LO-TRINH.md](LO-TRINH.md) | Đã có bài nào, làm gì tiếp, việc còn treo | Trước khi chọn việc |
 | [SOAN-BAI.md](SOAN-BAI.md) | Chuẩn bài giảng, câu hỏi, cách viết file bài | Trước dòng nội dung đầu tiên |
-| [NUI-TIENG-ANH.md](NUI-TIENG-ANH.md) | Làm một núi Tiếng Anh từng bước, chỗ đã vấp, ghi sẵn cho núi 2 | Khi anh nhắn "Làm tiếp Núi ... Tiếng Anh" |
+| [NUI-TIENG-ANH.md](NUI-TIENG-ANH.md) | Làm một núi Tiếng Anh từng bước, chỗ đã vấp, bẫy ghi sẵn cho núi sau | Khi anh nhắn "Làm tiếp Núi ... Tiếng Anh" |
 | [HUONG-DAN.md](HUONG-DAN.md) | Cho gia đình: cài iPad, đẩy bài, xem từ xa | Khi thay đổi cách dùng app |
 
 Mỗi điều chỉ ghi ở một file. Sửa hay thêm điều gì thì tìm chỗ cũ mà sửa, đừng chép sang file khác.

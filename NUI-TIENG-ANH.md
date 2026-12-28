@@ -166,7 +166,7 @@ Máy không bắt được những lỗi này, chỉ có đọc lại mới th�
 **Tạo tiếng, bộ thử, màn hình**
 
 - Câu ví dụ của thẻ từ được đọc trọn thành tiếng, nên đừng ghi nghĩa tiếng Việt trong ngoặc ở đó.
-- Từ nào máy nghe chưa chắc thì đừng cho vào câu có `loa`.
+- Từ nào máy nghe chưa chắc thì đừng cho vào câu có `loa`. Núi 2 phải thay từ ở 14 câu sau khi đã có tiếng. Các từ nền máy nghe rõ, dùng được ngay: read, clean, speak, teach, great, these, we, pen, pink, six, milk, live, nice, name, table, famous, five, high, box, phone, hot, shop, mother, work, sport, morning, horse, story, cat, ball, tall, water, school, teacher, children, much, girl, orange, juice, child, share, dish, boat, cup, car, cold, song, long, young, strong, drink, doctor, farmer, class, fast, music, English. Máy nghe không chắc: bread, breakfast, eat, big, fish, she, he, me, her, age, cake, chicken, evening, short, bag, gate, thin, thing, easy, bring, sing.
 - `chay.mjs` báo hỏng: chạy riêng bộ ấy một lần nữa rồi hãy sửa. Quá hai lệnh cùng lúc thì báo hỏng oan. `cap-nhat.mjs` cần hơn 3 phút, bị cắt giờ thì cũng in như hỏng; cho hẳn 10 phút hoặc chạy nền.
 - Nhịp có hai cột chữ dài, thẻ từ có nghĩa dài là hay tràn. Ba thẻ có hình mà một thẻ hai chữ (railway station, musical instrument) lại có `noi_theo` thì lời cô chỉ được một dòng, dưới 70 chữ. Đo ngay khi chưa có tiếng: `node cong-cu/thu/bai-giang.mjs tg1`. Rút chữ, dùng ✓ ✗ thay cho "đúng", "sai".
 - `go-chu` nhiều chữ thì phím dấu cách tụt sát đáy màn: chỉ hai dòng, dòng đầu chừng 65 chữ.

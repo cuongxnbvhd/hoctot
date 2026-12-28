@@ -12,7 +12,7 @@ Cập nhật 28/12/2026. Thứ tự các mạch đã được chủ dự án đ�
 | 6 | Thống kê và xác suất | **Xong**, đã đẩy lên 26/12/2026 |
 | 7 | Lớp 9 từng bài, rồi luyện đề | Để sau, khi anh yêu cầu (26/12/2026) |
 | Văn | Trọng tâm lớp 6 đến 8, bốn núi (giọng Đoan Trang, xưng cô) | **Núi 1 xong**, đã đẩy lên 27/12/2026. **Núi 2 xong**, đã đẩy lên 27/12/2026. **Núi 3 xong**, đã đẩy lên 27/12/2026. **Núi riêng Đọc cùng sách** mới có 3 chặng, đã đẩy lên 27/12/2026. **Núi 4 xong**, đã đẩy lên 27/12/2026 |
-| Tiếng Anh | Trọng tâm lớp 6 đến 8, năm núi | **Núi 1 xong**, đã đẩy lên 28/12/2026. Việc tiếp theo là núi 2, cách làm ở [NUI-TIENG-ANH.md](NUI-TIENG-ANH.md) |
+| Tiếng Anh | Trọng tâm lớp 6 đến 8, năm núi | **Núi 1 xong**, đã đẩy lên 28/12/2026. **Núi 2 xong** 28/12/2026, chưa đẩy lên. Việc tiếp theo là núi 3, cách làm ở [NUI-TIENG-ANH.md](NUI-TIENG-ANH.md) |
 | Văn 9, Tiếng Anh 9 | Đi chi tiết hơn | Để sau, khi anh yêu cầu |
 
 ## Đã xong
@@ -286,14 +286,14 @@ Sách Ngữ văn 6 đến 9 bộ Kết nối tri thức, đủ tám cuốn PDF, 
 
 ## Môn Tiếng Anh, lớp 6 đến 8
 
-**Anh đã duyệt bản thiết kế này ngày 28/12/2026.** Lập từ sách Tiếng Anh 6, 7, 8 Global Success (Kết nối tri thức) và 11 đề kiểm tra. Phiên nào làm núi nào thì theo đúng bảng chặng dưới đây và làm theo [NUI-TIENG-ANH.md](NUI-TIENG-ANH.md). Từ mới của núi 2, 3, 4 đã chọn sẵn từ bảng từ vựng cuối sách, để ở `cong-cu/tu-nui-anh.txt`, không phải mở lại sách.
+**Anh đã duyệt bản thiết kế này ngày 28/12/2026.** Lập từ sách Tiếng Anh 6, 7, 8 Global Success (Kết nối tri thức) và 11 đề kiểm tra. Phiên nào làm núi nào thì theo đúng bảng chặng dưới đây và làm theo [NUI-TIENG-ANH.md](NUI-TIENG-ANH.md). Từ mới của núi 3, 4 đã chọn sẵn từ bảng từ vựng cuối sách, để ở `cong-cu/tu-nui-anh.txt`, không phải mở lại sách.
 
 Sách có 36 bài, bài nào cũng trộn từ vựng, phát âm, ngữ pháp, bốn kĩ năng. Một điểm ngữ pháp nằm rải rác ba lớp, em mất gốc theo không nổi. Nên gom lại theo việc phải làm được, mỗi núi vẫn đi từ lớp 6 lên lớp 8:
 
 | Núi | Leo xong thì em làm được gì | Lấy điểm ở đâu trong đề | Tình trạng |
 |---|---|---|---|
 | 1. Câu đầu tiên (`cau-anh`) | Nói, viết, hỏi đúng một câu ở hiện tại | Chia động từ, đặt câu hỏi, và là nền của mọi phần khác | **Xong**, đã đẩy lên 28/12/2026 |
-| 2. Người và vật (`nguoi-vat`) | Nói đúng một hay nhiều, của ai, ở đâu, hơn kém | Trắc nghiệm ngữ pháp, phần so sánh rất hay ra | Chưa làm |
+| 2. Người và vật (`nguoi-vat`) | Nói đúng một hay nhiều, của ai, ở đâu, hơn kém | Trắc nghiệm ngữ pháp, phần so sánh rất hay ra | **Xong** 28/12/2026, chưa đẩy lên |
 | 3. Hôm qua, ngày mai (`thoi-gian`) | Kể chuyện đã qua, chuyện sắp tới, khuyên, đặt điều kiện | Chia động từ, câu điều kiện | Chưa làm |
 | 4. Nối câu, đổi câu (`noi-cau`) | Nối hai ý, viết lại câu, dựng câu từ gợi ý | Phần viết, 2 đến 3 điểm | Chưa làm |
 | 5. Đọc, nghe, viết (`ki-nang-anh`) | Làm trọn một đề kiểm tra | Phần nghe, phần đọc, đoạn văn, khoảng 6 điểm | Chưa làm |
@@ -340,19 +340,23 @@ Mẹo có tên của núi này, núi sau dùng lại: nhà Be, nhà Do; khách l
 
 ### Núi 2. Người và vật (mã `nguoi-vat`)
 
-9 chặng, 26 ý. Trọng tâm: nv3, nv8, nv9.
+9 chặng, 26 ý, 315 nhịp giảng, 173 câu hỏi (mỗi câu ba bản), 90 từ mới, 44 phút lời cô và 16 phút câu mẫu. Trọng tâm: nv3, nv8, nv9. Ba lượt rà độc lập, đã sửa hết.
 
 | Chặng | Bài trong sách (chủ đề, âm) | Các ý sau ý a (và chuyện mở bài) |
 |---|---|---|
 | nv1 Đếm được hay không? | Lớp 6 Unit 5, Natural Wonders, /t/ và /d/ | Đếm được, không đếm được, và men, children, feet (đếm hộ cô hạt nước). Some, any (hỏi mượn đồ đi cắm trại) |
-| nv2 Của ai? | Lớp 6 Unit 9, Cities of the World, /əʊ/ và /aʊ/ | Nam's, my, your, his, her, our, their (ba chiếc áo mưa giống hệt nhau). Mine, yours, hers: khỏi nhắc lại đồ vật (nhận đồ thất lạc) |
-| nv3 To hơn, đẹp hơn | Lớp 6 Unit 4, My Neighbourhood, /ɪ/ và /iː/ | Ngắn mọc đuôi, dài mượn more, good thành better, và than (hai quán nước cạnh nhau) |
-| nv4 Nhất lớp | Lớp 6 Unit 12, Robots, ngữ điệu xuống ở câu kể | The tallest, the best, the most (sổ kỉ lục của lớp). Hơn hay nhất: đếm xem có mấy người (hai đội vào chung kết) |
+| nv2 Của ai? | Lớp 6 Unit 9, Cities of the World, /əʊ/ và /aʊ/ | Nam's, my, your, his, her, our, their (ba chiếc mũ bảo hiểm giống hệt nhau). Mine, yours, hers: khỏi nhắc lại đồ vật (nhận đồ thất lạc) |
+| nv3 To hơn, đẹp hơn | Lớp 6 Unit 4, My Neighbourhood, /ɪ/ và /iː/ | Ngắn mọc đuôi, dài mượn more, good thành better, và than (hai quán trà sát vách cãi nhau) |
+| nv4 Nhất lớp | Lớp 6 Unit 12, Robots, ngữ điệu xuống ở câu kể | The tallest, the best, the most (sổ kỉ lục của lớp). Hơn hay nhất: đếm xem có mấy người (giải vật tay) |
 | nv5 Nhiều hay ít? | Lớp 7 Unit 5, Food and Drink, /ɒ/ và /ɔː/ | Much, many, a lot of, How much, How many (đi chợ hộ bà). A few, a little (tủ lạnh cuối tuần) |
-| nv6 Ở đâu, lúc nào? | Lớp 7 Unit 6, A Visit to a School, /tʃ/ và /dʒ/ | At, in, on chỉ chỗ, thêm in front of, opposite (chỉ đường cho khách). At, on, in chỉ giờ, từ giờ nhỏ tới khoảng lớn, thêm for, by (vé xem phim) |
+| nv6 Ở đâu, lúc nào? | Lớp 7 Unit 6, A Visit to a School, /tʃ/ và /dʒ/ | At, in, on chỉ chỗ, thêm in front of, opposite (tìm mèo lạc hộ cô khách). At, on, in chỉ giờ, từ giờ nhỏ tới khoảng lớn, thêm for, by (vé xem phim) |
 | nv7 Giống và khác | Lớp 7 Unit 4, Music and Arts, /ʃ/ và /ʒ/ | As tall as, not as tall as (đo chiều cao trên khung cửa). Like, different from (hai chị em sinh đôi) |
-| nv8 A, an, the hay để trống? | Lớp 8 Unit 5, Customs and Traditions, /n/ và /ŋ/ | A, an là lần đầu gặp, the là đã biết cái nào (kể chuyện thấy một con chó). Khi nào để trống: bữa ăn, môn học, môn chơi, tên nước, nói chung (lá đơn thừa chữ) |
-| nv9 Chạy nhanh hơn | Lớp 8 Unit 2, Life in the Countryside, /ə/ và /ɪ/ | Tính từ tả người, trạng từ tả việc: slow, slowly, và fast, hard, well (chậm hay làm chậm). Faster, more slowly, better, worse (thi cấy lúa) |
+| nv8 A, an, the hay để trống? | Lớp 8 Unit 5, Customs and Traditions, /n/ và /ŋ/ | A, an là lần đầu gặp, the là đã biết cái nào (con chó đội mũ ở công viên). Khi nào để trống: bữa ăn, môn học, môn chơi, tên nước, nói chung (lá thư rải đầy chữ the) |
+| nv9 Chạy nhanh hơn | Lớp 8 Unit 2, Life in the Countryside, /ə/ và /ɪ/ | Tính từ tả người, trạng từ tả việc: slow, slowly, và fast, hard, well (chuyến xe chậm hơn con vịt). Faster, more slowly, better, worse (thi cấy lúa) |
+
+Bài thi `thi-nv`: 20 câu, 4 câu về từ, nặng hơn ở nv3, nv8, nv9. 10 câu tổng hợp riêng.
+
+Mẹo có tên của núi này, núi sau dùng lại: thử đếm bằng ngón tay; thấy thì some, chưa thấy thì any; nhìn người chủ, đừng nhìn đồ vật; đồ vật về nhà rồi thì chữ của ai thay áo; ngắn mọc đuôi, dài mượn more; huy chương vàng là the, muốn biết hơn hay nhất thì đếm người đã; many đếm được, much không đếm nổi; few thì đếm, little thì đong; at một điểm, on một mặt, in trong lòng; ba cái hộp giờ: in to, on ngày, at nhỏ nhất; cái cân thăng bằng (as ... as); có nhà Be là giống, đeo thẻ s là thích; a gặp lần đầu, the gặp lại; nhóm đi chân đất (để trống) và nhóm đi giày the; tả người để nguyên, tả việc mọc đuôi; mấy chữ bướng (fast, hard, early, late, well); mỗi chữ một đuôi thôi.
 
 ### Núi 3. Hôm qua, ngày mai (mã `thoi-gian`)
 
@@ -448,11 +452,13 @@ Khác lớp 6 đến 8: đi kỹ từng bài, có đề thi thử, có đồng h
 - Nhờ anh nghe thử ở mạch 4: tên điểm và tên đoạn đọc từng chữ như "A B", "M N", "H", "G", "O" (hh1 ý a và b, hh4 ý b, hh5 ý b, hh9 ý c); "Ta lét" ở hh7 ý a, "Pi ta go" ở hh9 ý a, "chữ Dét" ở hh2 ý b.
 - Nhờ anh nghe thử ở mạch 5: "xăng ti mét vuông", "đề xi mét khối" (kh1 ý b, kh5 ý b), "ba phẩy mười bốn" (kh3), "Kê ốp" ở kh9 ý b, tên đoạn "S O", "S M" ở kh8 và kh9.
 - Nhờ anh nghe thử ở mạch 6: "không phẩy bốn lăm", "không phẩy sáu hai" (tk9 ý a), "ba phẩy sáu độ" (tk4 ý b), "oẳn tù tì" (tk3 ý a), "ki lô gam" (tk4 ý a, tk7).
-- Mỗi mạch thêm chừng 10 MB tiếng, nhiều mạch thì lần tải đầu sẽ nặng (28/12/2026, sau núi 1 Tiếng Anh: 4850 file, 113 MB, máy mới tải từ trang thật mất 11 phút; iPad đang dùng chỉ tải phần mới). Có thể chỉ tải mạch đang học và mạch kế tiếp, đổi lại mở mạch chưa tải lúc mất mạng thì không có tiếng. Mới là đề xuất, làm thì phải hỏi anh.
+- Mỗi mạch thêm chừng 10 MB tiếng, nhiều mạch thì lần tải đầu sẽ nặng (28/12/2026, sau núi 2 Tiếng Anh: 5895 file, 126 MB; lúc còn 113 MB thì máy mới tải từ trang thật mất 11 phút; iPad đang dùng chỉ tải phần mới). Có thể chỉ tải mạch đang học và mạch kế tiếp, đổi lại mở mạch chưa tải lúc mất mạng thì không có tiếng. Mới là đề xuất, làm thì phải hỏi anh.
 
 - **Thông báo trên màn hình chờ iPhone khi cháu nộp bài** (anh hỏi 27/12/2026, chưa làm, chờ anh chốt). Làm được bằng thông báo của chính app (Web Push): bố mẹ thêm app vào màn hình chính iPhone, cần iOS 16.4 trở lên, rồi bấm cho phép. Phải có thêm một trạm gửi nhỏ trên mạng vì app không có máy chủ, anh tự tạo tài khoản. Lời báo không ghi tên cháu. Không dùng ntfy.sh được, nơi ấy chặn trang web khác gửi tới.
 - Giọng cô Đoan Trang nói chung anh đã nghe, ổn (27/12/2026). Còn nhờ anh nghe riêng: ở núi 2 mấy chữ miền Trung mô, tê, răng, rứa (tv8 ý c), các từ láy (tv1 ý a, tv8 ý a), câu "ăn những hai bát" (tv8 ý b).
 - Nhờ anh nghe thử ở núi Câu đầu tiên (Tiếng Anh): smart, hand, gardening, coin, learn, surf, bird, turn, under, tap, banana, goat, gong, gold, coat, store, cheap, cash, top, stop, hang out, outdoors, message, cinema, cook, put, good, chair, cupboard, careful, kitchen. Máy nghe không chắc các từ này, không hẳn là đọc sai. Trang bấm nghe để ở thư mục sách Tiếng Anh, ngoài kho.
+- Nhờ anh nghe thử ở núi Người và vật (Tiếng Anh): map, helpful, stall, shell, helmet, peaceful, age, guard, cake, onion, beef, pork, salt, gate, gifted, chicken, musical instrument, portrait, lion dance, thin, thing, orchard, her. Mấy câu: "two children", "have breakfast", "happy, happily", "Let's feed the cattle." và 36 câu nữa trong trang nghe. Trang bấm nghe là "Nghe thử núi 2.html", cùng chỗ với trang của núi 1.
+- Tám câu phân biệt âm ở núi Câu đầu tiên (ca3 đến ca6, ca9) có từ máy nghe chưa chắc: hand, learn, surf, bird, turn, under, kitchen, banana, cook, put, good. Anh nghe thấy rõ thì thôi, chưa rõ thì thay bằng từ trong danh sách ở NUI-TIENG-ANH.md mục 4, núi 2 đã thay.
 - Nhờ anh nghe thử ở núi Viết bài bảy câu hỏi ngắn máy đọc nhanh hơn hẳn các câu khác: vb1 ý b nhịp 3, vb2 ý c nhịp 3, vb3 ý b nhịp 3, vb4 ý b nhịp 2, vb5 ý c nhịp 5, vb6 ý a nhịp 6, vb9 ý a nhịp 5.
 
 ## Còn thiếu, chưa xếp vào mạch nào

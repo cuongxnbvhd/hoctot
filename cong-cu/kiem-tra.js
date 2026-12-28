@@ -282,6 +282,9 @@ export function soat() {
     cachGhep(c).forEach((ds, k) => { if ([...ds].sort((a, b) => a - b).join() !== c.manh.map((_, i) => i).join()) loi.add(`${noi}: cách ghép "${(c.cach || [])[k - 1]}" không dùng đúng các mảnh`); });
     if (new Set(cachGhep(c).map(String)).size < cachGhep(c).length) loi.add(`${noi}: có hai cách ghép giống nhau`);
     cachGhep(c).forEach((_, k) => { const s = cauGhep(c, k); if (/ [,.]|,,|, ?\.$/.test(s)) loi.add(`${noi}: câu ghép xong sai dấu câu: ${s}`); });
+    // Câu thay mượn "cuoi" của câu gốc, nên câu kể đi sau câu hỏi hay bị dính dấu hỏi
+    const hoi = /^(who|whose|what|when|where|which|why|how|is|are|am|do|does|did|can|could|will|would|shall|should|may|must|has|have|was|were)\b/i.test(cauGhep(c));
+    if (c.cuoi === '?' && !hoi) loi.add(`${noi}: câu kể mà kết thúc bằng dấu hỏi: ${cauGhep(c)}`);
   }
   // Phần viết vào vở: đủ khung, mục chấm có đủ lời cho bố mẹ, mỗi phe có đáp án mẫu đúng số câu của khung
   function phanViet(v, noi) {

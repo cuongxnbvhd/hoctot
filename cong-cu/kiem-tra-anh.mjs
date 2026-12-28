@@ -61,7 +61,7 @@ export function soatAnh(cacBai, mau, { loi, xem, nhac }, truoc = []) {
       if (!t.n) loi.add(`${o}: thiếu nghĩa "n"`);
       if (t.tranh && !LA_HINH.test(t.tranh)) loi.add(`${o}: "tranh" phải là một hình`);
       const m = (t.vd || '').match(/\*\*(.+?)\*\*/g) || [], dang = m[0] && m[0].slice(2, -2).toLowerCase();
-      if (m.length !== 1) loi.add(`${o}: "vd" phải có đúng một chỗ in đậm là từ ấy`); else if (dang !== t.c && (traTu(dang) || {}).goc !== t.c && !dang.startsWith(t.c.split(' ')[0])) loi.add(`${o}: chỗ in đậm "${dang}" không phải từ ấy`);
+      if (m.length !== 1) loi.add(`${o}: "vd" phải có đúng một chỗ in đậm là từ ấy`); else if (dang !== t.c.toLowerCase()) loi.add(`${o}: chỗ in đậm "${dang}" phải viết y như trên thẻ, vì máy lấy nó làm đáp án cho em gõ`);
       if (daCo.has(t.c)) loi.add(`${o}: đã dạy ở ${daCo.get(t.c)}`); daCo.set(t.c, f.id); duoc.add(t.c); t.c.split(' ').forEach((x) => duoc.add(x));
     });
     ['n', 'tranh'].forEach((k) => { const g = the.map((t) => t[k]).filter(Boolean); if (new Set(g).size < g.length) loi.add(`${f.id}: hai thẻ từ trùng ${k === 'n' ? 'nghĩa' : 'hình'}`); });

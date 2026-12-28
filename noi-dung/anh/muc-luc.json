@@ -12,5 +12,7 @@
     { "id": "ca9", "lop": 8, "ten": "Thích, muốn, biết làm", "file": "lop-8/ca9.json" }
   ] }, { "id": "nguoi-vat", "ten": "Người và vật", "dich": "Đỉnh So sánh lớp 8",
   "chang": [
-    { "id": "nv1", "lop": 6, "ten": "Đếm được hay không?", "file": "lop-6/nv1.json" }
+    { "id": "nv1", "lop": 6, "ten": "Đếm được hay không?", "file": "lop-6/nv1.json" },
+    { "id": "nv2", "lop": 6, "ten": "Của ai?", "file": "lop-6/nv2.json" },
+    { "id": "nv3", "lop": 6, "ten": "To hơn, đẹp hơn", "file": "lop-6/nv3.json" }
   ] } ] }

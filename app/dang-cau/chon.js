@@ -1,5 +1,8 @@
 // CHỌN MỘT ĐÁP ÁN.  dung: "...", nhieu: ["...", {c:"...", vi:"vì sao sai"}]
+// Môn Tiếng Anh: đáp án chỉ là một hình (📏) thì bày thành hàng hình to; loa: true thì mỗi đáp án một loa, vào bài thi (thi) thì giấu loa
 import { h, chu } from '../dom.js';
+import { LA_HINH } from '../cau-chu.js';
+import { nutLoa } from '../nghe.js';
 import { tron, noiDung } from '../tao-cau.js';
 
 export default {
@@ -16,7 +19,8 @@ export default {
     } }));
     if (ds.length > 2) nut.forEach((n, i) => { n.dataset.chu = 'ABCDEF'[i]; });
     const dai = ds.some((d) => noiDung(d).replace(/\$/g, '').length > 26);
-    khung.append(h('div.cac-lua' + (dai ? '.dai' : ''), {}, nut));
+    const loa = cau.loa && !cau.thi;
+    khung.append(h('div.cac-lua' + (ds.every((d) => LA_HINH.test(noiDung(d))) ? '.cac-hinh' : dai ? '.dai' : ''), {}, loa ? nut.map((n, i) => h('div.co-loa', {}, n, nutLoa(noiDung(ds[i]), '.sang'))) : nut));
     const cua = (d) => nut[ds.indexOf(d)];
     return {
       soLan: ds.length === 2 ? 1 : 2,

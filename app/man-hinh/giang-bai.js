@@ -2,9 +2,12 @@
 // Bài giảng gồm nhiều nhịp: {noi, bang, hinh, cot, xoa, dang, cho, tieng} và câu hỏi giữa giờ:
 //   {chon, dung, khen, khen_lai, sua}: sua là một câu chung, hoặc mỗi lựa chọn một câu gợi ý (khi đó em được chọn lại)
 //   {chon, doan: true, dap}: đoán thử, không chấm đúng sai, mỗi lựa chọn một câu đáp lại
+// Môn Tiếng Anh: tu (thẻ từ), nghe (câu mẫu) được đọc sau lời cô, đọc tới đâu hiện tới đó; giau: chỉ nghe, chưa hiện chữ;
+//   noi_theo: chừng ấy giây cho em nói theo; chữ tiếng Anh cô tự đọc trong lời giảng thì kẹp ngoặc vuông: "Đi với [he] thì..."
 import { h, chu, hinh } from '../dom.js';
 import { kho, luu } from '../kho.js';
-import { doc, coGiong, bao, thuLaiGiong } from '../giong-noi.js';
+import { doc, coGiong, bao, dungMau, phatMau, thuLaiGiong } from '../giong-noi.js';
+import { nutLoa } from '../nghe.js';
 import { veHinh } from '../hinh-ve.js';
 import { saoLa, saoLaSVG } from '../nhan-vat.js';
 
@@ -25,9 +28,15 @@ function tachMau(goc) {
   return mau;
 }
 
+// Lời cô tách thành từng tiếng; chữ nằm trong ngoặc vuông là tiếng Anh, tô khác màu, không hiện dấu ngoặc
+function tachLoi(s) {
+  let anh = false;
+  return s.split(/\s+/).filter(Boolean).map((t) => { if (t.includes('[')) anh = true; const e = h('span' + (anh ? '.en' : ''), {}, t.replace(/[[\]]/g, '') + ' '); if (t.includes(']')) anh = false; return e; });
+}
+
 export function giangBai(goc, y, { xong, thoat }) {
   const nhip = y.giang;
-  let i = 0, dangChay = false, may = null, daHet = false, hen = null;
+  let i = 0, dangChay = false, may = null, daHet = false, hen = null, doi = null;      // doi: đang đợi em (nghĩ, nói theo, trả lời), xong thì gọi lại để đợi tiếp
   const sau = (ms, viec) => { clearTimeout(hen); hen = setTimeout(() => { if (dangChay) viec(); }, ms); };
   const bang = h('div.bang-viet', { 'aria-live': 'off' });
   const loi = h('p.loi-giang');
@@ -58,19 +67,39 @@ export function giangBai(goc, y, { xong, thoat }) {
     if (n.hinh) khoi.push(h('div.dong-bang', {}, veHinh(n.hinh)));
     if (n.cot) khoi.push(h('div.dong-bang.hai-cot', {}, n.cot.map((c) => chu('div', c))));
     if (n.bang) khoi.push(chu('div.dong-bang', n.bang));
+    if (n.tu) khoi.push(h('div.the-tu', {}, n.tu.map((t) => h('div.cho-doc', {}, t.tranh ? h('span.tranh', {}, t.tranh) : null, h('b', {}, t.c), h('span.am', {}, t.am), h('span.nghia', {}, t.n), nutLoa(t.c, '.sang', bamLoa)))));
+    (n.nghe || []).forEach((s, k) => khoi.push(h('div.dong-bang.cau-mau.cho-doc', {}, nutLoa(s, '', bamLoa), n.giau ? h('b', {}, String(k + 1)) : chu('span', s))));
     return khoi;
+  }
+  // Em chạm loa trên bảng: đang đợi em thì đọc xong lại đợi tiếp, còn cô đang nói thì cô dừng
+  function bamLoa(s, { nut }) {
+    clearTimeout(hen);
+    if (!doi) tamDung();
+    phatMau(s, { nut, toc: Math.min(1, kho().tocDo), xong: doi });
+  }
+  // Cô nói xong thì tới lượt đọc mẫu, từng thẻ từ, từng câu một. Giữa hai từ để một quãng cho em nhẩm theo
+  function docMau(n, tiep) {
+    const cho = [...bang.querySelectorAll('.cho-doc')], ds = n.tu ? n.tu.map((t) => t.c) : n.nghe, { tocDo, tieng } = kho();
+    const mot = (k) => {
+      if (k >= ds.length) return tiep();
+      const e = cho[k], het = () => { e.classList.remove('dang-doc'); sau((n.tu ? 1100 : 650) / tocDo, () => mot(k + 1)); };
+      e.classList.remove('cho-doc'); e.classList.add('dang-doc'); bang.scrollTop = bang.scrollHeight;
+      if (tieng) phatMau(ds[k], { toc: tocDo, xong: () => { if (dangChay) het(); } }); else sau(1300 / tocDo, het);
+    };
+    mot(0);
   }
   // Dựng lại bảng như trước nhịp k
   function dungBang(k) {
     let dau = 0;
     for (let j = 0; j <= k; j++) if (nhip[j].xoa) dau = j;
     bang.replaceChildren(...nhip.slice(dau, k).flatMap(vietDong));
+    bang.querySelectorAll('.cho-doc').forEach((e) => e.classList.remove('cho-doc'));
   }
 
   function noi(n, cac, tiep) {
-    const mau = cac.flatMap(tachMau);
+    const mau = cac.filter((e) => !e.matches('.the-tu, .cau-mau')).flatMap(tachMau);
     mau.forEach((m) => m.classList.add('an'));
-    const tu = n.noi.split(/\s+/).filter(Boolean).map((t) => h('span', {}, t + ' '));
+    const tu = tachLoi(n.noi);
     loi.replaceChildren(...tu);
     may = doc(n, {
       tienDo(p) {
@@ -84,8 +113,9 @@ export function giangBai(goc, y, { xong, thoat }) {
 
   function chay() {
     if (may) may.dung();
+    dungMau();
     clearTimeout(hen);
-    dangChay = true; luaChon.replaceChildren();
+    dangChay = true; doi = null; luaChon.replaceChildren();
     const n = nhip[i];
     dungBang(i);
     const cac = vietDong(n);
@@ -94,22 +124,26 @@ export function giangBai(goc, y, { xong, thoat }) {
     veNut();
     const dieu = n.dang || 'noi';
     dang(dieu, true);
-    noi(n, cac, () => { dang(dieu); if (n.chon) hoi(n); else if (n.cho) choNghi(n); else sau(600, qua); });
+    const tiep = () => { if (n.chon) hoi(n); else if (n.cho || n.noi_theo) choNghi(n); else sau(600, qua); };
+    noi(n, cac, () => { dang(dieu); if (n.tu || n.nghe) sau(250, () => docMau(n, tiep)); else tiep(); });
   }
   function qua() {
     if (i < nhip.length - 1) { i++; chay(); return; }
     dangChay = false; daHet = true; dang('mung'); veNut();
   }
-  // Hỏi xong thì im lặng một lúc cho em nghĩ, như thầy cô vẫn làm trên lớp
+  // Hỏi xong thì im lặng một lúc cho em nghĩ, đọc mẫu xong thì im lặng cho em nói theo, như thầy cô vẫn làm trên lớp
   function choNghi(n) {
-    dang('nghi');
-    luaChon.replaceChildren(h('button.nut-phu.nghi', { type: 'button', onclick: () => { clearTimeout(hen); luaChon.replaceChildren(); qua(); } }, 'Em nghĩ xong rồi', h('i', { style: `animation-duration:${n.cho}s` })));
-    sau(n.cho * 1000, () => { luaChon.replaceChildren(); qua(); });
+    const giay = n.cho || n.noi_theo, het = () => { clearTimeout(hen); dungMau(); doi = null; luaChon.replaceChildren(); qua(); };
+    dang(n.noi_theo ? 'noi' : 'nghi');
+    doi = () => { if (dangChay) choNghi(n); };
+    luaChon.replaceChildren(h('button.nut-phu.nghi', { type: 'button', onclick: het }, n.noi_theo ? 'Em nói xong rồi' : 'Em nghĩ xong rồi', h('i', { style: `animation-duration:${giay}s` })));
+    sau(giay * 1000, het);
   }
   function hoi(n) {
     dang('nghi');
     let lanSai = 0;
-    const noiLai = (loiDap, tieng, tiep) => { if (may) may.dung(); noi({ noi: loiDap, tieng }, [], tiep); };
+    const choChon = () => {}, noiLai = (loiDap, tieng, tiep) => { if (may) may.dung(); doi = null; noi({ noi: loiDap, tieng }, [], tiep); };
+    doi = choChon;
     const nut = n.chon.map((c, k) => chu('button.lua', c, { type: 'button', onclick: () => {
       if (n.doan) {
         nut.forEach((e, j) => { e.disabled = true; if (j === k) e.classList.add('da-doan'); });
@@ -122,7 +156,7 @@ export function giangBai(goc, y, { xong, thoat }) {
       // Có gợi ý riêng cho từng lựa chọn: chưa đúng thì nghe gợi ý rồi chọn lại, không lộ đáp án
       if (!dung && Array.isArray(n.sua)) {
         lanSai++; nut[k].disabled = true; nut[k].classList.add('sai');
-        return noiLai(n.sua[k], (n.tieng_sua || [])[k], () => dang('nghi'));
+        return noiLai(n.sua[k], (n.tieng_sua || [])[k], () => { dang('nghi'); doi = choChon; });
       }
       nut.forEach((e, j) => { e.disabled = true; if (j === n.dung) e.classList.add('dung'); else if (j === k) e.classList.add('sai'); });
       const lai = lanSai && n.khen_lai;
@@ -131,7 +165,7 @@ export function giangBai(goc, y, { xong, thoat }) {
     luaChon.replaceChildren(...nut);
     luaChon.scrollIntoView({ block: 'nearest' });
   }
-  function tamDung() { if (may) may.dung(); clearTimeout(hen); dangChay = false; thay.classList.remove('dang-noi'); veNut(); }
+  function tamDung() { if (may) may.dung(); dungMau(); clearTimeout(hen); dangChay = false; thay.classList.remove('dang-noi'); veNut(); }
   const den = (k) => { i = Math.max(0, k); daHet = false; chay(); };
 
   goc.replaceChildren(h('section.lop-hoc', {},

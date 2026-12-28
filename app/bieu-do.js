@@ -89,7 +89,16 @@ export const BIEU_DO = {
     const rong = Math.min(ds.length, hang) * (S + 8) - 8 + 2 * le, cao = Math.ceil(ds.length / hang) * (S + 8) - 8 + 2 * le;
     return khung(rong, cao, (d.kieu === 'bi' ? `<rect class="hop" x="2" y="2" width="${rong - 4}" height="${cao - 4}" rx="18"/>` : '') + ds.map(mot).join(''));
   },
+  // Con mèo ở đâu (môn Tiếng Anh): ds là các chỗ in, on, under, behind, next to, between; an: true thì giấu tên chỗ
+  cho(d) {
+    const R = 178, cao = d.an ? 128 : 156, thung = (x, mo) => `<path class="vien" d="M${x} 70h62v50h-62z" fill="#E0A45C"/>` + (mo ? `<path class="vien" d="M${x} 70l-15 13M${x + 62} 70l15 13"/>` : `<path class="vien" d="M${x + 25} 70v15h12v-15" fill="#F6D9A8"/>`);
+    const meo = (x, y) => `<text class="meo" x="${x}" y="${y}">🐱</text>`;
+    const VE = { in: meo(89, 80) + thung(58, true), on: thung(58) + meo(89, 66), behind: meo(114, 72) + thung(50), 'next to': thung(34) + meo(126, 117), between: thung(6) + meo(89, 117) + thung(110),
+      under: '<path class="vien" d="M34 50h110v13h-110zM44 63v57M134 63v57" fill="#E0A45C"/>' + meo(89, 117) };
+    return khung(R * d.ds.length, cao, d.ds.map((t, i) => `<g transform="translate(${i * R} 0)">${VE[t]}${d.an ? '' : chu(R / 2, 148, t, 'so')}</g>`).join(''), d.cao || (d.an ? 128 : 170));
+  },
 };
+export const CHO_MEO = ['in', 'on', 'under', 'behind', 'next to', 'between'];
 
 // Các con số ghi trong hình, để công cụ soát tính lại đáp số ("so_hinh"): dãy đầu là a, b, c..., dãy hai là A, B, C...
 export function soTrenHinh(d) {

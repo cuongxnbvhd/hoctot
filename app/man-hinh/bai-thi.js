@@ -6,7 +6,9 @@ import { baiDo, boBaiDo, dangXem, homNay, kho, luu, luuBaiDo, ngayISO } from '..
 import { chuDiem, diemThi, mach, taiChang, timCau } from '../hoc-lieu.js';
 import { taoCau, tron } from '../tao-cau.js';
 import { demGio, ghiCau, lanGap } from '../lich-on.js';
-import { MET, cauCua, deBai, deDenKho, layTheoKhung } from './luot-hoc.js';
+import { MET, cauCua, deBai, deDenKho, layTheoKhung, napTieng } from './luot-hoc.js';
+import { dungMau } from '../giong-noi.js';
+import { khungNghe } from '../nghe.js';
 import { kemBai, veBai } from './bai-doc.js';
 import { manKetQua } from './ket-qua.js';
 import DANG from '../dang-cau/index.js';
@@ -37,6 +39,10 @@ export async function chonDe(m) {
 function saiO({ cau, nho }, r) {
   if (r.nhac) return r.nhac;
   if (cau.dang === 'chon') return r.vi;
+  if (cau.dang === 'go-chu') return `Em viết “${nho.trim()}”, còn đáp án là **${cau.dap[0]}**.`;
+  if (cau.dang === 'dien-khung') return `Em điền đúng ${nho.o.filter((x, i) => x === cau.dap[i]).length} trên ${cau.dap.length} chỗ trống.`;
+  if (cau.dang === 'xep-chu') return `Em xếp thành “${nho.xep.map((i) => cau.tu[i]).join('')}”.`;
+  if (cau.trong_cau) return (cau.vi || [])[nho] || `Em chọn chỗ ${'ABCDE'[nho]}, còn chỗ sai là ${'ABCDE'[cau.sai]}.`;
   if (cau.dang === 'tim-loi') return `Em chọn dòng ${nho + 1}, còn dòng sai là dòng ${cau.sai + 1}.`;
   if (cau.dang === 'ghep') return `Em ghép đúng ${Object.keys(nho.noi).filter((t) => nho.noi[t] === +t).length} trên ${cau.cap.length} cặp.`;
   return '';
@@ -55,6 +61,7 @@ export async function manThi(goc, idMach) {
   const m = mach.find((x) => x.id === idMach && x.thi);
   if (!m) throw new Error('Ngọn núi này chưa có bài thi.');
   const cu = await lamTiep(m), hang = cu ? cu.hang : await chonDe(m), n = hang.length, gio = demGio();
+  await napTieng(hang);
   let vt = 0, o = null, diem = null, daLam = !!cu;
   const veNha = () => { location.hash = '#/'; };
   const chuaLam = () => hang.map((x, i) => (x.du ? 0 : i + 1)).filter(Boolean);
@@ -74,14 +81,15 @@ export async function manThi(goc, idMach) {
   }
 
   function mo(i) {
+    dungMau();
     vt = i;
     const x = hang[i], { cau } = x, xem = diem !== null, cuoi = i === n - 1, than = h('div.than-cau'), bai = cau.doc ? veBai(x.y.bai) : null;
-    o = DANG[cau.dang].ve(than, cau, () => { x.nho = o.lay(); x.du = o.san(); daLam = true; veDai(); giu(); }, x.nho);
+    o = DANG[cau.dang].ve(than, xem ? cau : { ...cau, thi: true }, () => { x.nho = o.lay(); x.du = o.san(); daLam = true; veDai(); giu(); }, x.nho);
     x.nho = o.lay();        // nhớ luôn chỗ của từng ô, quay lại thì ô nào vẫn ở chỗ ấy
     if (xem) o.hien(x.dung);
     giua.replaceChildren(h('div.cot-cau.loai-' + cau.dang, {},
       deBai(saoLa(!xem ? 'nghi' : x.dung ? 'mung' : 'dong-vien'), `Câu ${i + 1}${x.cau.muc === 3 ? ', nâng cao' : ''}${xem ? `: ${x.y.ten}` : ''}`, cau),
-      than,
+      cau.nghe ? khungNghe(cau.nghe, { hien: xem }).khung : null, than,
       !xem && cau.toi_gian ? h('p.dan-do', {}, 'Nhớ viết phân số ở dạng tối giản.') : null,
       xem && cau.giai ? h('div.o-loi-giai', {}, h('h2', {}, 'Lời giải'), h('ol.loi-giai', {}, cau.giai.map((g) => chu('li', g)))) : null));
     man.className = 'lam-bai' + (bai ? ' co-bai' : '');
@@ -131,5 +139,5 @@ export async function manThi(goc, idMach) {
 
   goc.replaceChildren(man);
   mo(cu ? cu.vt : 0);
-  return { dung() { gio.dung(); document.querySelectorAll('.nen-mo').forEach((e) => e.remove()); } };
+  return { dung() { gio.dung(); dungMau(); document.querySelectorAll('.nen-mo').forEach((e) => e.remove()); } };
 }

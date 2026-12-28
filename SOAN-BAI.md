@@ -107,12 +107,13 @@ Cách viết:
 | `"cot": ["$3/5$", "$(x + 1)/(x - 2)$"]` | hai cột cạnh nhau để so sánh; nhịp sau viết `$= ...$` thì nối tiếp cột đó |
 | `"hinh": {"loai": "thanh", "ds": [{"tu": 3, "mau": 4, "nhan": "$3/4$"}]}` | thanh chia phần, tô màu 3 trong 4 phần |
 | `"hinh": {"loai": "truc", "tu": -4, "den": 4, "chia": 1, "diem": [{"x": "-3", "nhan": "$-3$"}]}` | trục số từ −4 đến 4; `chia` là số vạch trong một đơn vị; `nhan` chỉ một, hai từ |
-| `"hinh": {"loai": "bang", "hang": [["$x$", "1", "2"], ["$y$", "3", "?"]], "luat": "3x"}` | bảng giá trị; ô đầu mỗi hàng là tên, không ô nào để trống. `luat` để máy soát từng cột |
+| `"hinh": {"loai": "bang", "hang": [["$x$", "1", "2"], ["$y$", "3", "?"]], "luat": "3x"}` | bảng giá trị; ô đầu mỗi hàng là tên, không ô nào để trống. Có, không thì ghi ✓, ✗ cho gọn. `luat` để máy soát từng cột |
 | `"hinh": {"loai": "toado", "x": [-3, 4], "y": [-2, 4], "diem": [...], "duong": [...]}` | mặt phẳng toạ độ, xem dưới bảng này |
 | `"hinh": {"loai": "phang", "diem": {...}, "doan": "ABCA"}` | hình phẳng và hình khối: điểm, đoạn, góc, đa giác, hình tròn, hình hộp, hình chóp, xem dưới bảng này |
 | `"hinh": {"loai": "cot", ...}` | biểu đồ `cot`, `doan`, `quat`, `tranh`, và đồ vật `vat` (bi, thẻ, xúc xắc), xem **Biểu đồ và đồ vật** dưới đây |
 | `"hinh": {"loai": "cau", "manh": [["Con muốn nuôi mèo", "ý kiến"], ["vì"], ["nhà nhiều chuột", "lí do"]]}` | câu tách phần, có tên dưới mỗi phần; mảnh không có tên là chữ nối, tô cam |
 | `"hinh": {"loai": "vo", "dong": ["...", "..."], "nhan": ["Ý", "Lí"], "sang": [1]}` | trang vở kẻ dòng; `nhan` là chữ ở lề (bỏ được), `sang` làm nổi vài dòng, đếm từ 0 |
+| `"hinh": {"loai": "cho", "ds": ["in", "on"]}` | con mèo với cái hộp, cái bàn, dạy chữ chỉ chỗ của môn Tiếng Anh: `in`, `on`, `under`, `behind`, `next to`, `between`; `"an": true` thì không ghi chữ, để hỏi |
 | `"cho": 4` | nói xong thì im lặng 4 giây cho em nghĩ (thường 3 đến 6), có nút "Em nghĩ xong rồi" |
 | `"dang": "mung"` | dáng chú sao la: `chao`, `noi`, `nghi`, `mung`, `dong-vien`, `leo` |
 
@@ -226,7 +227,7 @@ Làm sai một lần thì gợi ý kế tiếp tự hiện. Kiểm tra nhanh và
 
 ### Câu thay: `khac`
 
-- Câu thay chỉ được mượn của câu gốc `id`, `dang`, `muc`, `de`, `kieu`, `toi_gian`, `truoc`, `don_vi`, `khong_kiem`. Mọi trường khác (đáp án, `bang`, `pt`, gợi ý, lời giải, hình) phải viết lại đủ. Câu `chon` thì số đáp án bằng câu gốc.
+- Câu thay chỉ được mượn của câu gốc `id`, `dang`, `muc`, `de`, `kieu`, `toi_gian`, `truoc`, `don_vi`, `khong_kiem`, `loa`, `cuoi`. Mọi trường khác (đáp án, `bang`, `pt`, gợi ý, lời giải, hình) phải viết lại đủ. Câu `chon` thì số đáp án bằng câu gốc.
 - App lần lượt dùng câu gốc, câu thay, rồi quay lại câu gốc.
 
 ### App chọn câu thế nào
@@ -259,7 +260,7 @@ Soạn sau khi cả mạch đã xong. Không soạn lại 20 câu: phần lớn 
 
 **Câu tổng hợp `y`**: 8 đến 10 câu, đều `"muc": 3`, chia hai ý, mỗi ý có `ghi_nho` như một ý thường. Đây là câu chỉ gặp trong bài thi, mỗi câu phải ghép **từ hai bài trở lên** của mạch (rút gọn rồi mới thay số; giải phương trình rồi tính diện tích). Vẫn chỉ dùng điều đã giảng trong mạch. Viết như câu thường ở mục 7: có `tham` hoặc `khac`, có `goi_y` (câu sai vào lịch ôn, lúc ôn em được xem gợi ý), có `giai`. Đáp số là phân số thì chọn số sao cho lời giải dừng ở phân số đã tối giản.
 
-App tự làm phần còn lại, không phải soạn: bốc câu theo khung, ưu tiên câu em ít gặp; thi lại thì đổi thứ tự, đổi câu, đổi số, dời đáp án; câu 1 đến 20 đi từ dễ đến khó; chấm điểm, xếp loại (từ 5 Đạt, 6,5 Khá, 8 Giỏi), giữ điểm cao nhất, đưa câu sai vào lịch ôn. Bài thi không có tiếng, không phải tạo tiếng.
+App tự làm phần còn lại, không phải soạn: bốc câu theo khung, ưu tiên câu em ít gặp; thi lại thì đổi thứ tự, đổi câu, đổi số, dời đáp án; câu 1 đến 20 đi từ dễ đến khó; chấm điểm, xếp loại (từ 5 Đạt, 6,5 Khá, 8 Giỏi), giữ điểm cao nhất, đưa câu sai vào lịch ôn. Bài thi không có tiếng, không phải tạo tiếng; riêng môn Tiếng Anh có câu nghe và câu gốc có loa, nên phải tạo tiếng cả cho mã bài thi.
 
 Soát và thử như một chặng: `kiem-tra.js thi-pt`, `chay.mjs thi-pt`, `chup.mjs thi-pt`, thêm `thu/thi.mjs` để thử ra đề và chấm điểm.
 
@@ -382,7 +383,7 @@ Mẫu: `noi-dung/van/lop-6/cd1.json`, đề có bài thơ thì xem `lop-7/cd6.js
 
 ## 12. Riêng môn Tiếng Anh
 
-Anh đã duyệt (28/12/2026). Mọi chuẩn ở trên vẫn giữ. Chỗ nào ghi **mới** là app chưa có, làm ở phần việc nền (LO-TRINH.md); làm xong thì bỏ chữ "mới" và sửa phần "Cách viết trong file" cho khớp với app.
+Anh đã duyệt (28/12/2026), app đã có đủ. Mọi chuẩn ở trên vẫn giữ. Mẫu để bắt chước: `noi-dung/anh/lop-6/ca3.json`.
 
 ### Ai đọc gì
 
@@ -411,7 +412,7 @@ Biết nghĩa lúc nghe cô giảng chưa phải là thuộc. Một từ phải 
 |---|---|---|
 | 1. Nghe ra | Nghe từ, chạm vào đúng hình | `chon` có `nghe`, đáp án là hình; từ không có hình thì đáp án là nghĩa |
 | 2. Nhận mặt | Nhìn hình hay nghĩa, chọn đúng từ trong bốn từ | `chon` |
-| 3. Nhớ mặt chữ | Xếp các chữ cái xáo trộn thành từ | **mới: `xep-chu`**, từ một tiếng, nhiều nhất 9 chữ cái |
+| 3. Nhớ mặt chữ | Xếp các chữ cái xáo trộn thành từ | `xep-chu`, từ viết liền, 3 đến 9 chữ cái |
 | 4. Tự viết | Nghe, rồi gõ lại cả từ | `go-chu` có `nghe` |
 | 5. Dùng được | Điền từ vào câu | `chon` hoặc `go-chu` |
 
@@ -419,9 +420,9 @@ Biết nghĩa lúc nghe cô giảng chưa phải là thuộc. Một từ phải 
 
 - Dễ: nghe chọn hình, nhìn hình chọn từ, `ghep` bốn từ với nghĩa.
 - Vừa: xếp chữ cái, nghe rồi viết, tìm âm khác, và **từ đi với từ** (play football, do homework, have lunch) hoặc tìm từ khác nhóm.
-- Nâng cao: điền từ vào câu; **điền từ trong khung vào đoạn văn** 30 đến 40 từ (**mới: `dien-khung`**, 5 từ, 3 chỗ trống, đề thật có dạng này); ghép mảnh thành một câu dùng từ mới.
+- Nâng cao: điền từ vào câu; **điền từ trong khung vào đoạn văn** 30 đến 40 từ (`dien-khung`, 5 từ, 3 chỗ trống, đề thật có dạng này); ghép mảnh thành một câu dùng từ mới.
 
-**Máy tự ra câu** cho bốn nấc đầu và câu `ghep`, lấy thẳng từ danh sách từ của chặng, mỗi lượt bốc từ khác. Người soạn chỉ viết tay các câu âm khác, từ đi với từ và nhóm nâng cao.
+**Máy tự ra câu** cho bốn nấc đầu và câu `ghep`, lấy thẳng từ danh sách từ của chặng, mỗi lượt bốc từ khác. Người soạn chỉ viết tay bốn câu: a1 âm khác, a2 từ đi với từ, a3 điền khung, a4 ghép câu.
 
 **Gặp lại nhiều lần mới nhớ.** Mỗi từ là một mục trong lịch ôn sẵn có của app: đúng thì lên một nấc và hẹn 3, 7, 16, 35 ngày sau, sai thì về nấc 1, ngày mai gặp lại. Từ đến hẹn nằm chung ô "câu cần ôn" trên bản đồ, mỗi ngày nhiều nhất 8 từ, không thêm nút mới. Ngoài ra:
 
@@ -432,7 +433,9 @@ Biết nghĩa lúc nghe cô giảng chưa phải là thuộc. Một từ phải 
 
 ### Từ lạ
 
-Câu nào dùng từ em chưa gặp thì em sai vì không hiểu nghĩa, chứ không phải vì ngữ pháp. Nên lời giảng và câu hỏi chỉ dùng: từ nền trong `noi-dung/anh/tu-nen.json` (chừng 250 từ tiểu học), từ của chính chặng ấy và các chặng trước trong cùng núi. Ngoài ra thì phải ghi nghĩa ngay cạnh. `kiem-tra.js` sẽ báo từ nào nằm ngoài.
+Câu nào dùng từ em chưa gặp thì em sai vì không hiểu nghĩa, chứ không phải vì ngữ pháp. Nên lời giảng và câu hỏi chỉ dùng: từ nền trong `cong-cu/tu-anh.json` (gần 400 từ), từ của chính chặng ấy và các chặng trước trong cùng núi. Ngoài ra thì phải ghi nghĩa trong ngoặc tròn ngay cạnh: `the field (cánh đồng)`. `kiem-tra.js` báo từ nào nằm ngoài.
+
+Sổ `tu-anh.json` ghi thẳng tay được: `nen` là từ nền; `bai` là chữ dạy trong phần ngữ pháp, từ chặng ấy mới được dùng; `khac` là từ có ghi nghĩa cạnh, chỉ cần biết cách đọc; `ten` là tên người, tên nơi. Từ mới của chặng thì lấy phiên âm ở thẻ từ, đuôi s, es, ing máy tự suy ra. **Phiên âm tra từng từ, kiểu Anh của sách**: ghi sai là cháu nghe sai.
 
 ### Đáp án nhiễu lấy ở đâu
 
@@ -455,10 +458,10 @@ Từ lỗi thật của người Việt học tiếng Anh, mỗi lỗi một câ
 | Nối từ với nghĩa, nối câu hỏi với câu đáp, nối hai nửa câu | `ghep` | ý a, kn6, núi 4 |
 | Chọn A, B, C, D | `chon` | mọi ý |
 | Nghe rồi chọn, đúng hay sai | `chon` có thêm `nghe`. Nghe lại thoải mái, có nút nghe chậm, làm xong mới hiện lời | ý a, kn1, kn2 |
-| Chia động từ, đổi dạng chữ trong ngoặc, điền một từ, nghe rồi viết từ | **mới: `go-chu`**, bàn phím chữ riêng của app nên máy không tự sửa hộ. Nhiều nhất ba từ | mọi ý |
-| Tìm lỗi trong câu có gạch chân A, B, C, D | **mới: `tim-loi` ngay trong một câu**, chạm vào chỗ sai, xong thì hiện chỗ sửa | núi 1 đến 4 |
+| Chia động từ, đổi dạng chữ trong ngoặc, điền một từ, nghe rồi viết từ | `go-chu`, bàn phím chữ riêng của app nên máy không tự sửa hộ. Nhiều nhất ba từ | mọi ý |
+| Tìm lỗi trong câu có gạch chân A, B, C, D | `tim-loi` có `trong_cau`: chạm vào chỗ sai, xong thì hiện chỗ sửa | núi 1 đến 4 |
 | Sắp chữ thành câu, dựng câu từ gợi ý | `ghep-cau`, cho tới 8 mảnh | núi 1 đến 4 |
-| Viết lại câu giữ nguyên nghĩa | `ghep-cau` **thêm câu gốc và chữ cho sẵn ở đầu** | nc4, nc7, bài thi |
+| Viết lại câu giữ nguyên nghĩa | `ghep-cau` thêm `goc` (câu gốc), `san` (chữ cho sẵn ở đầu); hoặc `go-chu` | nc4, nc7, bài thi |
 | Xếp câu thành đoạn hội thoại | `sap-xep` | kn6 |
 | Đọc rồi điền, đọc rồi chọn, trả lời ngắn | `bai` và `doc` như môn Văn, hỏi bằng `chon` hoặc `go-chu` | kn3 đến kn7 |
 | Viết thư, viết đoạn văn | `viet`, viết vào vở, bố mẹ chấm | kn8, kn9 |
@@ -467,25 +470,38 @@ Từ lỗi thật của người Việt học tiếng Anh, mỗi lỗi một câ
 
 Đề bài viết bằng tiếng Việt ở núi 1 đến 4. Núi 5 viết bằng tiếng Anh như đề thật, kèm nghĩa ở lần gặp đầu.
 
-### Cách viết trong file (mới)
+### Cách viết trong file
 
 ```
-nhịp giảng   "tu": [{ "c": "ruler", "am": "/ˈruːlə/", "n": "thước kẻ", "tranh": "📏" }]     thẻ từ, mỗi nhịp 2, 3 thẻ; máy cũng ra câu luyện từ ở đây
-             "nghe": ["He plays football."]                                               Heart đọc sau lời cô, dòng ấy trên bảng có loa
-câu hỏi      "nghe": "A: Is this your bag?\nB: No, it's Nam's."                           hai người nói, hai giọng Heart và Fenrir
-             { "dang": "go-chu", "cau_go": "My brother ___ TV.", "goc": "watch", "dap": ["watches"] }
-             { "dang": "dien-khung", "khung": ["uniform", "lunch", "ruler", "library", "homework"], "doan": "Hà wears her school ___ every day...", "dap": ["uniform", "lunch", "homework"] }
-             { "dang": "tim-loi", "trong_cau": ["[Nam and Hà]", "[plays]", "badminton", "[on Sundays]"], "sai": 1, "sua": "play" }
-             { "dang": "ghep-cau", "goc": "Nam is taller than Minh.", "san": "Minh", "manh": ["is", "shorter", "than", "Nam"] }
-mọi nơi      __ea__ gạch chân        [play] tiếng Anh trong lời cô
+nhịp giảng   "tu": [{ "c": "ruler", "am": "/ˈruːlə/", "n": "thước kẻ", "tranh": "📏", "vd": "I have a new **ruler**." }]
+             "nghe": ["He play**s** football."], "noi_theo": 4
+             "nghe": ["goat"], "giau": true          giấu chữ, chỉ nghe, đi với câu đoán thử
+câu hỏi      "nghe": "A: Is this your bag?\nB: No, it's Nam's."        A là Heart, B là Fenrir; làm xong mới hiện lời
+             "loa": true                             mỗi đáp án một loa, cho câu âm khác
+             { "dang": "go-chu", "cau_go": "My brother ___ TV.", "goc": "watch", "dap": ["watches"], "vi": { "watchs": "..." } }
+             { "dang": "dien-khung", "khung": ["uniform", "lunch", "ruler", "art", "homework"], "doan": "Hà has a blue ___ ...", "dap": ["uniform", "lunch", "homework"] }
+             { "dang": "tim-loi", "trong_cau": "[Nam and Hà] [plays] badminton [on Sundays].", "sai": 1, "sua": "play", "vi": ["...", null, "..."] }
+             { "dang": "ghep-cau", "goc": "Nam plays chess.", "san": "They", "manh": ["play", "chess"], "thua": [...], "cuoi": "?" }
+mọi nơi      __ea__ gạch chân        ___ chỗ trống        [play] tiếng Anh trong lời cô
 ```
 
-Hình trên thẻ dùng hình có sẵn trong bộ chữ của iPad, không phải tải ảnh. Từ nào không có hình hợp thì bỏ trống, đừng ép.
+- Thẻ từ: mỗi nhịp 2, 3 thẻ, mười thẻ một chặng, đều ở ý a. `vd` là câu ví dụ, in đậm đúng một chỗ, máy lấy luôn làm câu điền. `tranh` là hình có sẵn trong bộ chữ của iPad; từ nào không có hình hợp thì bỏ, đừng ép.
+- `nghe` nhiều nhất 4 dòng một nhịp, không để chung nhịp với `tu`. `noi_theo` là số giây cho em nói theo.
+- `go-chu`: máy coi viết tắt và viết đủ là một (doesn't, does not), nên `dap` ghi một cách là đủ. `vi` là lời nhắc riêng cho lỗi hay gặp. Đề cần mấy từ thì ghi rõ trong `de`.
+- `ghep-cau`: tới 8 mảnh, không có hai mảnh giống nhau. `goc` có loa đọc nên cũng cần tiếng.
+- Bản nào ghi `de` riêng thì lời đề chung không hiện nữa, nên `de` ấy phải nói đủ việc cần làm.
+- Lời cô không có chữ số, ký hiệu, nhiều nhất 180 ký tự như các môn khác; chữ tiếng Anh nào cũng kẹp ngoặc vuông.
+
+### Tạo tiếng tiếng Anh
+
+`tao-giong.py` làm một lượt cả lời cô lẫn câu mẫu, lệnh như cũ (CLAUDE.md mục 5). Bộ giọng Kokoro ở `D:\Hoc-Tot-giong-doc\mo-hinh\kokoro`, đọc theo phiên âm trong sổ từ. Từ lẻ được đọc bảy kiểu, rồi một bộ máy nghe chọn bản rõ nhất; từ nào máy nghe không ra thì in "CẦN NGHE LẠI", gom đưa anh nghe. Bản nào ngắn hơn hẳn bản đọc thẳng là bị cắt cụt chữ đầu, công cụ tự bỏ. Đọc tới đâu lưu tới đó, lỡ dừng thì chạy lại lệnh cũ. Đừng dùng từ như thế trong câu có `loa`. Xem một câu sẽ đọc ra sao: `node cong-cu/cau-mau.mjs "My brother walks to school."`
 
 ### Hay vấp
 
 - **Câu có hai đáp án.** `He ___ football` điền plays hay played đều đúng: phải có chữ chỉ giờ. `dap` ghi đủ mọi cách đúng, kể cả viết tắt: does not, doesn't.
-- `ghep-cau`: chữ chỉ giờ, chỉ chỗ đứng đầu câu hay cuối câu đều được thì đưa cả hai vào `cach`.
+- `ghep-cau`: chữ chỉ giờ, chỉ chỗ đứng đầu câu hay cuối câu đều được thì đưa cả hai vào `cach`. Xếp xong thử cả với mảnh thừa xem có ra câu đúng nào khác không.
+- **Luật nói quá** là lỗi người rà bắt nhiều nhất: "một câu một cái thẻ", "chữ này chỉ có một chỗ đứng". Lời cô với `vi` chỉ nói đúng cho câu đang làm, trừ khi luật thật sự không có ngoại lệ.
+- Câu tiếng Anh phải là câu người Anh thật sự nói (win first prize, turn off the tap), đừng dịch từ tiếng Việt sang.
 - Câu âm khác: tra phiên âm Anh trong từ điển từng từ một, đừng đoán theo mặt chữ.
 - **Không chép câu, bài đọc, bài nghe của sách.** Lấy chủ đề và từ, tự viết câu mới. Bài đọc 70 đến 100 từ ở lớp 6, 100 đến 150 ở lớp 7, 8.
 - Người thật, nơi thật nhắc trong bài đọc thì phải tra lại số liệu.

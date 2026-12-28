@@ -34,7 +34,7 @@ function trungLap(cau) {
 
 // Các bản cùng độ khó của một câu: câu gốc, rồi tới từng câu thay trong "khac".
 // Câu thay chỉ mượn của câu gốc những trường dưới đây, còn lại phải tự có đủ.
-const CHUNG = ['id', 'dang', 'muc', 'de', 'kieu', 'toi_gian', 'truoc', 'don_vi', 'khong_kiem'];
+const CHUNG = ['id', 'dang', 'muc', 'de', 'kieu', 'toi_gian', 'truoc', 'don_vi', 'khong_kiem', 'loa', 'cuoi'];
 export function cacBan({ khac = [], ...goc }) {
   const chung = Object.fromEntries(CHUNG.filter((k) => k in goc).map((k) => [k, goc[k]]));
   return [goc, ...khac.map((k) => ({ ...chung, ...k }))];
@@ -71,5 +71,9 @@ function lamCau(khuon) {
   throw new Error('không tạo được số phù hợp cho câu ' + khuon.id);
 }
 
+// Câu mẫu tiếng Anh: chữ hiện ra có thể in đậm, gạch chân, còn tiếng thì ghi theo chữ trơn
+export const loiMau = (s) => s.replace(/\*\*|__/g, '');
+// Mọi câu mẫu cần tiếng của một nhịp giảng, của một câu hỏi. cong-cu/cau-mau.mjs lấy từ đây để tạo tiếng
+export const mauCua = (x) => [...(x.tu || []).flatMap((t) => (t.c ? [t.c, t.vd] : [])), ...[].concat(x.nghe || []), ...(x.loa ? [x.dung, ...x.nhieu.map(noiDung)] : []), ...(x.dang === 'ghep-cau' && x.goc ? [x.goc] : [])].map(loiMau);
 // Mọi lời nói trong một nhịp giảng (cong-cu/tao-giong.py cũng đọc đúng các mục này)
 export const loiCua = (n) => ['noi', 'dap', 'khen', 'khen_lai', 'sua'].flatMap((k) => (Array.isArray(n[k]) ? n[k] : [n[k]])).filter(Boolean);

@@ -1,4 +1,5 @@
 [
   { "id": "toan", "ten": "Toán", "thu_muc": "toan", "giong": "Hải Đăng" },
-  { "id": "van", "ten": "Văn", "thu_muc": "van", "giong": "Đoan Trang", "mau": "#7A45D6" }
+  { "id": "van", "ten": "Văn", "thu_muc": "van", "giong": "Đoan Trang", "mau": "#7A45D6" },
+  { "id": "anh", "ten": "Tiếng Anh", "thu_muc": "anh", "giong": "Ngọc Huyền", "giong_mau": ["af_heart", "am_fenrir"], "mau": "#0B7D6F" }
 ]

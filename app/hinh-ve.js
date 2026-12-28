@@ -27,7 +27,7 @@ const LOAI = {
       return h('span.hv-vach' + (nguyen ? '.nguyen' : ''), { style: `left:${vt(x)}%` }, nguyen ? h('b', {}, am(Math.round(x))) : null);
     }), d.diem.map((p) => h('span.hv-diem', { style: `left:${vt(so(p.x))}%` }, chu('span', p.nhan))));
   },
-  bang: (d) => h('table.hv-bang', {}, d.hang.map((g) => h('tr', {}, g.map((o, i) => chu(i ? 'td' : 'th', /[$\p{L}]/u.test(o) ? o : `$${o}$`))))),
+  bang: (d) => h('table.hv-bang', {}, d.hang.map((g) => h('tr', {}, g.map((o, i) => chu(i ? 'td' : 'th', /[$\p{L}✓✗]/u.test(o) ? o : `$${o}$`))))),
   phang(d) { const { rong, cao, svg } = vePhang(d); return h('div.hv-phang', { style: `--rong:${rong};--cao:${cao}`, html: svg }); },
   toado(d) {
     const [[x0, x1], [y0, y1]] = [d.x, d.y], [bx, by] = d.buoc || [1, 1], le = 28;      // mỗi ô 40 đơn vị vẽ

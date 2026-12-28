@@ -3,9 +3,11 @@ import { h, chu, hinh, hinhMau, hopHoi, sao } from '../dom.js';
 import { saoLa, saoLaSVG } from '../nhan-vat.js';
 import { kho, luu, homNay } from '../kho.js';
 import { baiDoi, chonNui, mach, monCua, taiChang, timCau, timChang, tinhTrang } from '../hoc-lieu.js';
-import { taoCau, tron, chon1, loiCua } from '../tao-cau.js';
+import { taoCau, tron, chon1, loiCua, mauCua } from '../tao-cau.js';
 import { demGio, ghiCau, denHan, lanGap, themLanGap } from '../lich-on.js';
-import { bao, chuanBi } from '../giong-noi.js';
+import { bao, chuanBi, dungMau, moMau, napMau } from '../giong-noi.js';
+import { cauLuyen, hoiLai, luotTu, tuCuaY } from '../luyen-tu.js';
+import { khungNghe } from '../nghe.js';
 import { veHinh } from '../hinh-ve.js';
 import { giangBai } from './giang-bai.js';
 import { kemBai, quenCho, veBai } from './bai-doc.js';
@@ -29,18 +31,22 @@ function banSao(tu) {
 }
 
 // Mỗi lượt có sẵn khung độ khó: mấy câu dễ, mấy câu vừa, mấy câu nâng cao. Làm lại thì câu đổi, sức nặng vẫn thế
-export const KHUNG = { y: [2, 3, 2], viet: [1, 2, 2], 'kiem-tra': [2, 2, 1], 'thu-thach': [3, 3, 2] };      // viet: ý có phần viết vở thì ít câu hơn
+export const KHUNG = { y: [2, 3, 2], viet: [1, 2, 2], tu: [3, 4, 3], 'kiem-tra': [2, 2, 1], 'thu-thach': [3, 3, 2] };      // viet: ý có phần viết vở thì ít câu hơn; tu: ý "Từ và âm"
+const TAY = [0, 2, 2];                 // ý "Từ và âm": bốn câu soạn tay, còn lại máy ra từ danh sách từ
 export const deDenKho = (ds) => ds.sort((a, b) => a.cau.muc - b.cau.muc);
 // Câu cùng một bài đọc thì đứng liền nhau, sau các câu không cần bài đọc; trong mỗi nhóm vẫn từ dễ đến khó
 const nhom = (m) => (m.cau.doc && !m.on ? 1 + m.chang.y.indexOf(m.y) : 0);
 const theoBai = (ds) => deDenKho(ds).sort((a, b) => nhom(a) - nhom(b));
-export const cauCua = (nd, y) => y.cau.map((c) => ({ ma: `${nd.id}/${c.id}`, cau: c, y, chang: nd }));
+const cauTay = (nd, y) => y.cau.map((c) => ({ ma: `${nd.id}/${c.id}`, cau: c, y, chang: nd }));
+export const cauCua = (nd, y) => [...cauTay(nd, y), ...cauLuyen(nd, y)];
+// Nạp sổ câu mẫu tiếng Anh nếu trong lượt có câu cần nghe
+export const napTieng = async (hang) => { const m = hang.map((x) => timChang(x.chang.id)).find((x) => x && x.mach.mon.giong_mau); if (m) await moMau(m.mach.mon.id); };
 
 // Lấy câu theo khung, rải đều các ý, ưu tiên câu ít gặp nhất
 export function layTheoKhung(tatCa, khung) {
   const dem = new Map(), ds = [];
   khung.forEach((can, i) => {
-    const con = tatCa.filter((m) => m.cau.muc === i + 1);
+    const con = tatCa.filter((m) => m.cau.muc === i + 1 && !ds.some((x) => x.ma === m.ma));      // một từ tiếng Anh có câu ở cả ba mức, chỉ hỏi một lần
     for (let k = 0; k < can && con.length; k++) {
       const m = con.sort((a, b) => (dem.get(a.y) || 0) - (dem.get(b.y) || 0) || lanGap(a.ma) - lanGap(b.ma)).shift();
       dem.set(m.y, (dem.get(m.y) || 0) + 1); ds.push(m);
@@ -60,10 +66,10 @@ export async function chonCau({ loai, nd, y }) {
   if (loai === 'on') return deDenKho(tron((await Promise.all(denHan().slice(0, 8).map(timCau))).filter(Boolean).map((m) => ({ ...m, on: true }))));
   if (loai !== 'y') return theoBai(tron(layTheoKhung(tron(nd.y.flatMap((k) => cauCua(nd, k))), KHUNG[loai])));
   // Lần đầu học thì đi đúng thứ tự đã soạn, học lại thì đảo trong từng nấc
-  const cuaY = cauCua(nd, y), lanDau = !(kho().y[`${nd.id}/${y.id}`] || {}).lan;
-  const ds = layTheoKhung(lanDau ? cuaY : tron(cuaY), y.viet ? KHUNG.viet : KHUNG.y);
-  // Xen hai câu bài cũ cùng môn đã đến hẹn ôn (ý có phần viết vở thì một câu); chưa có câu nào đến hẹn thì hỏi lại một câu của bài ngay trước
-  let cu = (await Promise.all(denHan().filter((ma) => monCua(ma) === timChang(nd.id).mach.mon.id && !cuaY.some((m) => m.ma === ma)).slice(0, y.viet ? 1 : 2).map(timCau))).filter(Boolean);
+  const cuaY = cauCua(nd, y), lan = (kho().y[`${nd.id}/${y.id}`] || {}).lan || 0, lanDau = !lan, tu = tuCuaY(y).length > 0, cuaTay = cauTay(nd, y);
+  const cu1 = layTheoKhung(lanDau ? cuaTay : tron(cuaTay), tu ? TAY : y.viet ? KHUNG.viet : KHUNG.y), ds = tu ? deDenKho(luotTu(nd, y, cu1, lan)) : cu1;
+  // Xen hai câu bài cũ cùng môn đã đến hẹn ôn (ý có phần viết vở, ý "Từ và âm" thì một câu); chưa có câu nào đến hẹn thì hỏi lại một câu của bài ngay trước
+  let cu = (await Promise.all(denHan().filter((ma) => monCua(ma) === timChang(nd.id).mach.mon.id && !cuaY.some((m) => m.ma === ma)).slice(0, y.viet || tu ? 1 : 2).map(timCau))).filter(Boolean);
   if (!cu.length) cu = layTheoKhung(tron(await yTruoc(nd, y)), [0, 1, 0]);
   const moi = lanDau ? ds : deDenKho(tron(ds));
   return theoBai([...moi, ...cu.map((m) => ({ ...m, on: true }))]);
@@ -82,7 +88,7 @@ export async function manHoc(goc, { loai, idChang, idY }) {
   const daDoc = new Set();
   let vt = 0, giang = null, lai = 0;
   const gio = demGio(() => !!giang && (!giang.dangViet || giang.dangViet()));
-  const dung = () => { gio.dung(); if (giang) giang.dung(); document.querySelectorAll('.nen-mo').forEach((e) => e.remove()); };
+  const dung = () => { gio.dung(); dungMau(); if (giang) giang.dung(); document.querySelectorAll('.nen-mo').forEach((e) => e.remove()); };
   const veNha = () => { location.hash = '#/'; };
 
   function hoiThoat() {
@@ -109,12 +115,13 @@ export async function manHoc(goc, { loai, idChang, idY }) {
   const nutThoat = () => h('button.nut-tron', { type: 'button', 'aria-label': 'Thoát', onclick: hoiThoat }, hinh('dong'));
 
   function hoiCau() {
+    dungMau();
     if (vt >= hang.length) return y && y.viet ? vietVo({ dung: kq.dung, cau: kq.cau, metDau, sai: [...new Set(kq.sai.map((m) => m.y))].map((k) => `**${k.ten}:** ${k.ghi_nho[0]}`) }) : tongKet();
     const m = hang[vt];
     if (m.cau.doc && !m.on && !daDoc.has(m.y)) return docBai(m);
     const cau = taoCau(m.cau, lanGap(m.ma), m.ma);
     const goi = cau.goi_y || [];
-    let lan = 0, daGoi = 0, xong = false;
+    let lan = 0, daGoi = 0, xong = false, saiDau = null;      // saiDau: câu ghép từ, lần đầu em ghép sai những từ nào
     const than = h('div.than-cau');
     const cacGoi = h('ul.goi-y', { 'aria-live': 'polite' });
     const phanHoi = h('div.phan-hoi', { 'aria-live': 'polite' }), loiGiai = h('div.o-loi-giai');
@@ -133,9 +140,9 @@ export async function manHoc(goc, { loai, idChang, idY }) {
     function chamBai() {
       const r = o.cham();
       if (r.nhac) return noi('nhac', chu('p', r.nhac));
-      bao(r.dung);
+      dungMau(); bao(r.dung);
       if (r.dung) return ketThuc(true);
-      lan++;
+      lan++; saiDau = saiDau || r.sai;
       if (lan >= soLan) return ketThuc(false, cau.dang === 'chon' ? r.vi : '');
       o.thuLai();
       nutChinh.disabled = true;
@@ -147,11 +154,12 @@ export async function manHoc(goc, { loai, idChang, idY }) {
       xong = true;
       const ngay = dungRoi && lan === 0 && daGoi === 0;
       const met = !dungRoi ? 0 : ngay && !m.lai ? MET.ngay : MET.goi;
-      if (m.lai) themLanGap(m.ma); else { ghiCau(m.ma, ngay); kq.cau++; if (ngay) kq.dung++; else kq.sai.push(m); }
+      if (m.lai) themLanGap(m.ma); else { (m.tu || [m.ma]).forEach((ma, i) => ghiCau(ma, ngay || (!!m.tu && !(saiDau || []).includes(i)), i > 0)); (m.kem || []).forEach((ma) => ghiCau(ma, ngay, true)); kq.cau++; if (ngay) kq.dung++; else kq.sai.push(m); }
       kho().met += met; kq.met += met; homNay().met += met; luu();
       o.hien(dungRoi);
       if (bai) bai.sang(cau.doc);
-      if (!dungRoi && !thi && !m.lai && lai < 3) { lai++; hang.push({ ...m, lai: true }); }
+      if (nghe) nghe.hien();
+      if (!dungRoi && !thi && !m.lai && lai < 3) { lai++; hang.push({ ...hoiLai(m), lai: true }); }
       const giai = (cau.giai || []).map((g) => chu('li', g));
       dang(dungRoi ? 'mung' : 'dong-vien');
       if (dungRoi) { noi('dung', h('strong', {}, chon1(KHEN), h('span.cong-met', {}, `+${met} m`))); banSao(ban); }
@@ -166,14 +174,14 @@ export async function manHoc(goc, { loai, idChang, idY }) {
     }
     const ve = () => { thanh.style.width = `${((vt + (xong ? 1 : 0)) / hang.length) * 100}%`; soMet.textContent = `+${kq.met} m`; };
     const tiep = () => { vt++; hoiCau(); };
-    const thanh = h('span'), soMet = h('b'), bai = cau.doc ? veBai(m.y.bai) : null;
+    const thanh = h('span'), soMet = h('b'), bai = cau.doc ? veBai(m.y.bai) : null, nghe = cau.nghe ? khungNghe(cau.nghe, { tuDoc: true }) : null;
     const chan = h('footer.chan-bai', {}, phanHoi, h('div.hang-chan', {}, nutGoi, thi ? null : h('button.nut-phu', { type: 'button', onclick: () => moGhiNho(m.y) }, hinh('sach'), 'Ghi nhớ'), h('span.day'), nutChinh));
     goc.replaceChildren(h('section.lam-bai' + (bai ? '.co-bai' : ''), {},
       h('header.dau-bai', {}, nutThoat(),
         h('div.thanh', { role: 'img', 'aria-label': `Câu ${vt + 1} trên ${hang.length}` }, thanh), h('span.met', {}, hinhMau('nui'), soMet)),
       kemBai(bai, h('div.giua', {}, h('div.cot-cau.loai-' + cau.dang, {},
         deBai(ban, m.lai ? 'Thử lại với câu cùng kiểu' : m.on ? `Ôn bài cũ: ${m.y.ten}` : `Câu ${vt + 1}${m.cau.muc === 3 ? ', nâng cao' : ''}: ${m.y.ten}`, cau),
-        than, cacGoi, loiGiai))),
+        nghe && nghe.khung, than, cacGoi, loiGiai))),
       chan));
     ve();
   }
@@ -235,7 +243,7 @@ export async function manHoc(goc, { loai, idChang, idY }) {
   if (!hang.length) { goc.replaceChildren(h('div.bao-loi', {}, h('h1', {}, 'Hôm nay chưa có câu nào cần ôn'), h('button.nut', { type: 'button', onclick: veNha }, 'Về bản đồ'))); return { dung }; }
   if (y && y.viet && dangVietDo(`${nd.id}/${y.id}`)) { vietVo(); return { dung }; }
   const coGiang = y && y.giang;      // câu tổng hợp của bài thi không có phần giảng
-  if (coGiang) await chuanBi(timChang(nd.id).mach.mon.id, y.giang.flatMap(loiCua));
+  if (coGiang) { await chuanBi(timChang(nd.id).mach.mon.id, y.giang.flatMap(loiCua)); napMau(y.giang.flatMap(mauCua)); } else await napTieng(hang);
   if (coGiang) giang = giangBai(goc, y, { thoat: veNha, xong: (nghe) => { giang = null; const k = `nghe:${nd.id}/${y.id}`; if (nghe) { kho().y[k] = (kho().y[k] || 0) + 1; luu(); } gio.cham(); hoiCau(); } });
   else hoiCau();
   return { dung };

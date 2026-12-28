@@ -2,8 +2,8 @@
 # Chạy bằng python của bộ giọng đọc (chay.mjs tự gọi). Dòng nào in ra thì nghe lại câu đó, chưa ưng thì Tao-giong.cmd --lai "đoạn chữ"
 import json, numpy as np, soundfile as sf
 from pathlib import Path
-kho = Path(__file__).resolve().parents[2]/'noi-dung'/'am-thanh'; loi = {}; xau = 0; nh = []; to = []
-for f in kho.glob('*.json'): loi.update(json.loads(f.read_text(encoding='utf8'))['loi'])
+kho = Path(__file__).resolve().parents[2]/'noi-dung'/'am-thanh'; loi = {}; mau = {}; xau = 0; nh = []; to = []
+for f in kho.glob('*.json'): s = json.loads(f.read_text(encoding='utf8')); loi.update(s['loi']); mau.update(s.get('mau', {}))
 nang = lambda t: 300 + (480 if t[-1] in '.?!…' else 230 if t[-1] in ',;:' else 0)
 for s, v in loi.items():
     a, hz = sf.read(kho/v['f'], dtype='float32'); k = hz//100; n = len(a)//k; r = np.sqrt((a[:n*k].reshape(n, k)**2).mean(1)); im = r < 0.006
@@ -22,4 +22,11 @@ for v in loi.values():
     e, tl, s = v['_']
     if not .78 <= tl/g <= 1.28: e.append(f'nhịp {tl/g:.2f}')
     if e: xau += 1; print(' -', '; '.join(e), '|', s[:70])
-print(f"{len(nh)} file, có điều cần xem: {xau}; nhịp giữa {g:.2f}, độ to {min(to):.1f} đến {max(to):.1f} dB")
+# Câu mẫu, từ mới tiếng Anh: sổ không ghi độ dài, nên so độ dài với số chữ cái
+for s, f in mau.items():
+    a, hz = sf.read(kho/f, dtype='float32'); k = hz//100; n = len(a)//k; co = np.nonzero(np.sqrt((a[:n*k].reshape(n, k)**2).mean(1)) > 0.006)[0]; dai = (co[-1]-co[0]+1)/100 if len(co) else 0; e = []
+    if not .16+.03*len(s) <= dai <= .9+.13*len(s): e.append(f'dài {dai:.2f}s')
+    if abs(a).max() >= .999: e.append('vỡ tiếng')
+    if len(co) and max(np.diff(co), default=0) > 110: e.append(f'lặng {max(np.diff(co))/100:.2f}s')
+    if e: xau += 1; print(' -', '; '.join(e), '| câu mẫu:', s[:70])
+print(f"{len(nh)} lời giảng, {len(mau)} câu mẫu, có điều cần xem: {xau}; nhịp giữa {g:.2f}, độ to {min(to):.1f} đến {max(to):.1f} dB")

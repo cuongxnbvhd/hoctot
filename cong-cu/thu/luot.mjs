@@ -3,14 +3,14 @@
 import { cacChang, mayTinh, moApp, phieu } from './dk.mjs';
 import { TRA_LOI } from './tra-loi.mjs';
 const p = phieu(), app = await moApp(), c = await mayTinh(), viec = cacChang().map((d) => d.id), tom = { luot: 0, trung: 0, chung: 0, cau: 0, o: [0, 0, 0, 0] };
-const DAU = `const MH=await import('/app/man-hinh/luot-hoc.js'), K=await import('/app/kho.js'), H=await import('/app/hoc-lieu.js'), L=await import('/app/lich-on.js'), TC=await import('/app/tao-cau.js'), D=(await import('/app/dang-cau/index.js')).default, k=K.kho();`;
+const DAU = `const MH=await import('/app/man-hinh/luot-hoc.js'), K=await import('/app/kho.js'), H=await import('/app/hoc-lieu.js'), L=await import('/app/lich-on.js'), LT=await import('/app/luyen-tu.js'), TC=await import('/app/tao-cau.js'), D=(await import('/app/dang-cau/index.js')).default, k=K.kho();`;
 
 // Học đi học lại sáu lượt mỗi loại, ghi như em làm đúng hết
 const mot = (id) => `${DAU}
  const nd=await H.taiChang('${id}'), ra={luot:0,trung:0,chung:0,cau:0,o:[0,0,0,0],hong:[]}, hong=(t)=>ra.hong.push('${id} '+t), bai=(m)=>m.cau.doc&&!m.on?m.y.id:'';
  const noi=(x)=>{ const {cho,goi_y,giai,...r}=x; return JSON.stringify(r); };
  for(const [loai,y] of [['kiem-tra'],['thu-thach'],...nd.y.map(y=>['y',y])]){
-  k.cau={}; k.y={}; let truoc=null; const khung=MH.KHUNG[y&&y.viet?'viet':loai], ten=loai+(y?' '+y.id:'');
+  k.cau={}; k.y={}; let truoc=null; const khung=MH.KHUNG[y&&y.viet?'viet':y&&LT.tuCuaY(y).length?'tu':loai], ten=loai+(y?' '+y.id:'');
   for(let lan=0;lan<6;lan++){
    const ds=await MH.chonCau({loai,nd,y}), t=ten+' lượt '+(lan+1); ra.luot++;
    if(ds.some((m,i)=>i&&bai(m)===bai(ds[i-1])&&m.cau.muc<ds[i-1].cau.muc)) hong(t+': không xếp từ dễ đến khó: '+ds.map(m=>m.cau.muc));
@@ -21,7 +21,7 @@ const mot = (id) => `${DAU}
    if(y&&!lan&&ds.some((m,i)=>i&&bai(m)===bai(ds[i-1])&&m.cau.muc===ds[i-1].cau.muc&&y.cau.indexOf(m.cau)<y.cau.indexOf(ds[i-1].cau))) hong(t+': lần đầu phải theo thứ tự đã soạn');
    const nay=new Map(ds.map(m=>[m.ma,[TC.taoCau(m.cau,L.lanGap(m.ma),m.ma),m.cau]]));
    if(truoc) for(const [ma,[x,q]] of nay) if(truoc.has(ma)){ ra.chung++; if(!q.tham&&noi(x)===noi(truoc.get(ma)[0])){ ra.trung++; hong(t+': '+ma+' y hệt lượt trước'); } }
-   ra.cau+=ds.length; truoc=nay; ds.forEach(m=>L.ghiCau(m.ma,true)); if(y) k.y['${id}/'+y.id]={lan:lan+1};
+   ra.cau+=ds.length; truoc=nay; ds.forEach(m=>(m.tu||[m.ma]).forEach((ma,i)=>L.ghiCau(ma,true,i>0))); if(y&&LT.tuCuaY(y).length){ const gap=new Set(ds.flatMap(m=>m.tu||[m.ma]).concat(ds.flatMap(m=>m.kem||[])).filter(ma=>ma.startsWith('tu:'))); if(gap.size<LT.tuCuaY(y).length) hong(t+': có từ không được gặp, mới '+gap.size); } if(y) k.y['${id}/'+y.id]={lan:lan+1};
   } }
  for(const y of nd.y) for(const q of y.cau) if(q.dang==='chon'){ const ma='${id}/'+q.id, cho=[];
   for(let lan=0;lan<8;lan++){ const x=TC.taoCau(q,lan,ma), g=document.createElement('div'); if(x.nhieu.length<2) break; D.chon.ve(g,x,()=>{}).hien(); cho.push([...g.querySelectorAll('.lua')].findIndex(e=>e.classList.contains('dung'))); if(!lan) ra.o[cho[0]]++; }

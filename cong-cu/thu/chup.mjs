@@ -7,6 +7,7 @@ import { CHON, CO, TAM, cacChang, mayTinh, moApp, W } from './dk.mjs';
 import { TRA_LOI } from './tra-loi.mjs';
 import { catTrangSach } from './sach-that.mjs';
 import { cacBan } from '../../app/tao-cau.js';
+import { tuCuaY } from '../../app/luyen-tu.js';
 const [rong, cao] = CO, cau = process.argv.includes('--cau'), app = await moApp(), c = await mayTinh();
 const viec = CHON.flatMap((x) => { const [ma, y] = x.split('/'); return cacChang([ma], true)[0].y.filter((k) => !y || k.id === y).map((k) => [ma, k]); });
 if (!viec.length) { console.log('Ghi mã chặng, ví dụ: node cong-cu/thu/chup.mjs ps7'); process.exit(1); }
@@ -14,19 +15,22 @@ if (!viec.length) { console.log('Ghi mã chặng, ví dụ: node cong-cu/thu/chu
 async function giang(m, ma, y) {
   const anh = []; await m.js(`location.hash='#/hoc/y/${ma}/${y.id}'`);
   for (const n of y.giang) {
-    await m.doi(`document.querySelector('.loi-giang')?.innerText.trim()===${JSON.stringify(n.noi.trim())}`, 7000);
-    if (n.chon) await m.doi(`document.querySelectorAll('.hoi-lop .lua').length>0`); else await m.doi(`![...document.querySelectorAll('.bang-viet .an')].length`, 5000);
+    await m.doi(`document.querySelector('.loi-giang')?.innerText.trim()===${JSON.stringify(n.noi.replace(/[[\]]/g, '').trim())}`, 7000);
+    if (n.chon) await m.doi(`document.querySelectorAll('.hoi-lop .lua').length>0`); else await m.doi(`![...document.querySelectorAll('.bang-viet .an, .bang-viet .cho-doc')].length`, 5000);
     if (!n.chon) await m.js(`document.querySelector('.nut-tron.chinh').click()`);      // dừng lại để chụp
     anh.push(await m.chup());
     if (n.chon) await m.js(`document.querySelectorAll('.hoi-lop .lua')[${n.dung ?? 0}].click()`);
-    else if (n !== y.giang.at(-1)) { await m.js(`document.querySelector('.nut-tron.chinh').click()`); if (n.cho) { await m.doi(`!!document.querySelector('.nghi')`); await m.nut('Em nghĩ xong rồi'); } }
+    else if (n !== y.giang.at(-1)) { await m.js(`document.querySelector('.nut-tron.chinh').click()`); if (n.cho || n.noi_theo) { await m.doi(`!!document.querySelector('.nghi')`); await m.nut(n.noi_theo ? 'Em nói xong rồi' : 'Em nghĩ xong rồi'); } }
   }
   return anh;
 }
 async function hoi(m, ma, y) {
   const anh = []; let daDoc = false; await m.js(TRA_LOI);
-  for (const [q, so] of y.cau.flatMap((x) => cacBan(x).map((_, i) => [x, i]))) {
-    await m.js(`const nd=await T.H.taiChang('${ma}'), y=nd.y.find(k=>k.id==='${y.id}'), het=y.cau; y.cau=[(await import('/app/tao-cau.js')).cacBan(het.find(c=>c.id==='${q.id}'))[${so}]]; T.K.kho().cau={}; T.K.kho().y={}; window.dang?.dung(); window.dang=await (await import('/app/man-hinh/luot-hoc.js')).manHoc(document.getElementById('man'),{loai:'y',idChang:'${ma}',idY:'${y.id}'}); y.cau=het; if(y.giang) T.nut('Bỏ qua');`);
+  const mo = (cau) => m.js(`const nd=await T.H.taiChang('${ma}'), y=nd.y.find(k=>k.id==='${y.id}'); await T.moCau(nd,y,${cau});`);
+  const cacCau = y.cau.flatMap((x) => cacBan(x).map((_, i) => `(await import('/app/tao-cau.js')).cacBan(y.cau.find(c=>c.id==='${x.id}'))[${i}]`));
+  if (tuCuaY(y).length) cacCau.push(...[0, 8, 16, 24, 32, 40, 48, 70].map((i) => `T.cauMay(nd,y)[${i}]`));      // câu luyện từ máy ra: mỗi nấc chụp một câu
+  for (const q of cacCau) {
+    await mo(q);
     if (!daDoc && await m.js(`return !!document.querySelector('.doc-truoc')`)) { daDoc = true; anh.push(await m.chup()); }      // màn đọc trọn bài, chụp một lần
     await m.js(`T.doc()`); anh.push(await m.chup()); await m.js(`T.tra(true);T.kt()`); await W(900); anh.push(await m.chup());
   }

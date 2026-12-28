@@ -15,19 +15,21 @@ import { dirname, join } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { bang, cacBien, doc, luonBang, ps, raChuoi, raThapPhan, tinh, veCongThuc } from '../app/cong-thuc.js';
 import { cacDiem, cacDoan, cacNet, dai, gocDo, lech, tru as hieu2 } from '../app/hinh-phang.js';
-import { soTrenHinh } from '../app/bieu-do.js';
+import { soTrenHinh, CHO_MEO } from '../app/bieu-do.js';
 import { cacBan, taoCau, noiDung, congThucTrong, loiCua } from '../app/tao-cau.js';
-import { cachGhep, cauGhep } from '../app/dang-cau/ghep-cau.js';
+import { cachGhep, cauGhep } from '../app/cau-chu.js';
+import { tuCuaY } from '../app/luyen-tu.js';
+import { boAnh, dangAnh, soatAnh } from './kiem-tra-anh.mjs';
 
 const goc = join(dirname(fileURLToPath(import.meta.url)), '..');
 const nd = (f) => join(goc, 'noi-dung', f);
 const GIA_TRI = /^Tính giá trị của \$([^$~=]+)\$ (?:khi|tại) \$~[a-z] = [^$=]+\$$/;
-const DANG = ['chon', 'dien', 'sap-xep', 'ghep', 'tim-loi', 'ghep-cau'];
+const DANG = ['chon', 'dien', 'sap-xep', 'ghep', 'tim-loi', 'ghep-cau', 'go-chu', 'dien-khung'];
 const DE_TINH = /^(?:Tính|Rút gọn về tối giản|Tính rồi rút gọn|Rút gọn rồi tính): \$([^$~]+)\$$/;
 const TINH_DUOC = new RegExp(DE_TINH.source + '|\\$~[^$]*\\?[^$]*\\$');      // đề viết kiểu này thì máy tự tính được đáp số
 const TIM_X = /[Tt]ìm \$x\$|[Gg]iải phương trình|nghiệm của phương trình/;      // đề hỏi nghiệm của phương trình ghi trong đề
 const TAI = /(?:khi|tại) \$~([a-z]) = ([^$=]+)\$/;                              // "... khi $~x = -2$": thay số vào rồi tính
-const HINH = ['thanh', 'truc', 'bang', 'toado', 'phang', 'cot', 'doan', 'quat', 'tranh', 'vat', 'cau', 'vo'];
+const HINH = ['thanh', 'truc', 'bang', 'toado', 'phang', 'cot', 'doan', 'quat', 'tranh', 'vat', 'cho', 'cau', 'vo'];
 const TRUC = ['loai', 'ten', 'so', 'so2', 'chu', 'don_vi', 'tu', 'den', 'buoc', 'ghi', 'hoi', 'hoi2', 'giong', 'sang', 'cao'];
 const BIEU_DO = { cot: TRUC, doan: TRUC, quat: ['loai', 'ten', 'so', 'trong', 'mau', 'kim', 'goc', 'hoi', 'sang', 'cao'], tranh: ['loai', 'ten', 'so', 'hinh', 'moi', 'hoi', 'cao'], vat: ['loai', 'kieu', 'ds', 'to', 'hang'] };
 const PHANG = ['loai', 'diem', 'doan', 'dut', 'cam', 'xanh', 'duong', 'to', 'tron', 'cung', 'luoi', 'bang', 'goc', 'vuong', 'song', 'do', 'chu', 'ben', 'cham', 'xoay', 'cao', 'phac'];
@@ -37,13 +39,14 @@ const DIEM = /\(([^();$]+);([^();$]+)\)/;                                       
 const TRUONG = {
   chang: ['id', 'ten', 'lop', 'sgk', 'mo_ta', 'y'], y: ['id', 'ten', 'giang', 'ghi_nho', 'cau', 'viet', 'bai'], bai: ['ten', 'tg', 'nguon', 'tho', 'doan', 'chu'],
   viet: ['theo', 'ghep', 'hoi', 'khung', 'goi_y', 'soat', 'hai_bai', 'uu_tien', 'muc', 'de'], bai_dai: ['theo', 'hoi', 'chon', 'mau_doc', 'phan', 'soat', 'uu_tien', 'muc', 'de'], phan: ['ten', 'y', 'nhap', 'khung', 'goi_y'], khung: ['ten', 'viec', 'dau'], muc: ['ten', 'diem', 'dat', 'chua', 'khen', 'sua', 'sua_ngan'], de: ['hoi', 'doc', 'phan', 'phe'], phe: ['ten', 'mau', 'li', 'thua'], li: ['c', 'manh', 'thua', 'cach'], hai_bai: ['hoi', 'chung', 'that', 'khen', 'nhac'],
-  nhip: ['noi', 'bang', 'cot', 'hinh', 'xoa', 'dang', 'cho', 'nghiem', 'chon', 'doan', 'dap', 'dung', 'khen', 'khen_lai', 'sua', 'toi_gian', 'tieng', 'tieng_dap', 'tieng_khen', 'tieng_khen_lai', 'tieng_sua'],
-  cau: ['id', 'dang', 'muc', 'khac', 'de', 'hinh', 'goi_y', 'giai', 'tham', 'voi', 'pt', 'hoi', 'nghiem', 'ham', 'qua', 'so_hinh', 'doc'],
-  chon: ['dung', 'nhieu', 'bang'], dien: ['dap', 'kieu', 'toi_gian', 'truoc', 'don_vi'], 'sap-xep': ['buoc'], ghep: ['cap'], 'tim-loi': ['dong', 'sai', 'sua', 'vi', 'khong_kiem'], 'ghep-cau': ['manh', 'thua', 'cach'],
+  nhip: ['noi', 'bang', 'cot', 'hinh', 'xoa', 'dang', 'cho', 'nghiem', 'chon', 'doan', 'dap', 'dung', 'khen', 'khen_lai', 'sua', 'toi_gian', 'tieng', 'tieng_dap', 'tieng_khen', 'tieng_khen_lai', 'tieng_sua', 'tu', 'nghe', 'giau', 'noi_theo'],
+  cau: ['id', 'dang', 'muc', 'khac', 'de', 'hinh', 'goi_y', 'giai', 'tham', 'voi', 'pt', 'hoi', 'nghiem', 'ham', 'qua', 'so_hinh', 'doc', 'nghe'],
+  chon: ['dung', 'nhieu', 'bang', 'loa'], 'go-chu': ['cau_go', 'goc', 'dap', 'vi'], 'dien-khung': ['khung', 'doan', 'dap'], dien: ['dap', 'kieu', 'toi_gian', 'truoc', 'don_vi'], 'sap-xep': ['buoc'], ghep: ['cap'], 'tim-loi': ['dong', 'sai', 'sua', 'vi', 'khong_kiem', 'trong_cau'], 'ghep-cau': ['manh', 'thua', 'cach', 'goc', 'san', 'cuoi'],
 };
+const IT_NHAT_TU = [0, 2, 2];   // ý "Từ và âm" của môn Tiếng Anh: máy ra phần còn lại từ danh sách từ
 const IT_NHAT = [2, 3, 2];      // số câu dễ, vừa, nâng cao tối thiểu của một ý; app/man-hinh/luot-hoc.js lấy câu theo khung này
 export const THI = [6, 10, 4];     // số câu dễ, vừa, nâng cao của một bài thi cuối mạch: 20 câu, mỗi câu 0,5 điểm
-const NOI_DUNG_CAU = ['de', 'dung', 'dap', 'buoc', 'cap', 'dong', 'manh', 'hinh', 'tham'];
+const NOI_DUNG_CAU = ['de', 'dung', 'dap', 'buoc', 'cap', 'dong', 'manh', 'hinh', 'tham', 'nghe', 'cau_go', 'trong_cau', 'doan', 'goc'];
 const THAY = ['chao', 'noi', 'nghi', 'mung', 'dong-vien', 'leo'];
 
 // Mọi phương trình một ẩn viết sau dấu ~ trong một chuỗi, kèm nghiệm: [{ p, an, ng }].
@@ -97,7 +100,7 @@ export function soat() {
     if (/[{}]/.test(s)) loi.add(`${noi}: còn dấu { } chưa thay: ${s}`);
     const manh = s.split('$');
     if (manh.length % 2 === 0) loi.add(`${noi}: lẻ dấu $: ${s}`);
-    manh.filter((_, i) => !(i % 2)).join('').split('\n').forEach((d) => { for (const k of ['**', '~~']) if (d.split(k).length % 2 === 0) loi.add(`${noi}: dấu ${k} phải mở và đóng trên cùng một dòng: ${d}`); });
+    manh.filter((_, i) => !(i % 2)).join('').replace(/_{3,}/g, ' ').split('\n').forEach((d) => { for (const k of ['**', '~~', '__']) if (d.split(k).length % 2 === 0) loi.add(`${noi}: dấu ${k} phải mở và đóng trên cùng một dòng: ${d}`); });
     let cuoi = null;
     manh.forEach((p, i) => {
       if (!(i % 2)) return;
@@ -167,7 +170,7 @@ export function soat() {
     if (h.loai === 'thanh' && !(h.ds && h.ds.length)) loi.add(`${noi}: hình thanh thiếu "ds"`);
     if (h.loai === 'bang') {
       if (!Array.isArray(h.hang) || h.hang.length < 2 || h.hang.some((g) => g.length !== h.hang[0].length || g.length < 3)) return loi.add(`${noi}: bảng phải có từ 2 hàng, các hàng dài bằng nhau`);
-      h.hang.flat().forEach((o) => chuoi(/[$\p{L}]/u.test(o) ? o : `$${o}$`, noi + ' bảng'));
+      h.hang.flat().forEach((o) => chuoi(/[$\p{L}✓✗]/u.test(o) ? o : `$${o}$`, noi + ' bảng'));
       if (h.luat) h.hang[0].slice(1).forEach((x, i) => h.hang.slice(1).forEach((g) => { const y = g[i + 1]; if (x !== '?' && y !== '?' && !bang(tai(h.luat, x), tinh(y))) loi.add(`${noi}: bảng ghi x = ${x}, y = ${y}, không đúng với ${h.luat}`); }));
     }
     if (h.loai === 'toado') {
@@ -177,6 +180,7 @@ export function soat() {
       (h.diem || []).forEach((p) => { if (!trong(p.x, h.x) || !trong(p.y, h.y)) loi.add(`${noi}: điểm (${p.x}; ${p.y}) nằm ngoài khung hình`); if (p.nhan) { chuoi(p.nhan, noi + ' hình'); const m = DIEM.exec(p.nhan); if (m && !/[?a-z]/i.test(m[1] + m[2]) && !(bang(tinh(m[1]), tinh(String(p.x))) && bang(tinh(m[2]), tinh(String(p.y))))) loi.add(`${noi}: nhãn ${p.nhan} khác toạ độ (${p.x}; ${p.y})`); } });
       (h.duong || []).forEach((k) => { tai(k.ham, '1'); if (k.nhan) { chuoi(k.nhan, noi + ' hình'); const m = [...k.nhan.matchAll(DINH_NGHIA)][0]; if (m && !luonBang(m[1], k.ham)) loi.add(`${noi}: nhãn ${k.nhan} khác đường vẽ ${k.ham}`); } });
     }
+    if (h.loai === 'cho') { if (!(h.ds || []).length || h.ds.some((t) => !CHO_MEO.includes(t))) loi.add(`${noi}: hình con mèo, "ds" chỉ gồm ${CHO_MEO.join(', ')}`); return; }
     if (BIEU_DO[h.loai]) bieuDo(h, noi);
     if (h.loai === 'phang') phang(h, noi);
     if (h.loai === 'truc' && !(Number.isFinite(h.tu) && h.den > h.tu && h.chia >= 1 && Array.isArray(h.diem))) loi.add(`${noi}: trục số phải có đủ tu, den, chia, diem`);
@@ -217,7 +221,7 @@ export function soat() {
     } else if (c.dang === 'ghep') {
       const g = c.cap.map(([a, b]) => [ptTrong(a, noi)[0], ptTrong(b, noi)[0]]);
       if (g.every((x) => x[0] && x[1] && x[0].an === x[1].an)) { g.forEach((x, i) => g.forEach((z, j) => { if ((x[0].ng === z[1].ng) !== (i === j)) loi.add(`${noi}: ${c.cap[i][0]} và ${c.cap[j][1]} ${i === j ? 'KHÔNG cùng nghiệm' : 'cũng ghép được'}`); })); xong = true; }
-    } else if (c.dang === 'tim-loi') {
+    } else if (c.dang === 'tim-loi' && c.dong) {
       const ds = c.dong.map((s) => ptTrong(s, noi + ' dòng')[0]);
       if (ds.every(Boolean)) {
         const sua = ptTrong(c.sua, noi + ' sửa');
@@ -316,6 +320,12 @@ export function soat() {
   }
 
   function motCau(c, noi) {
+    if (['go-chu', 'dien-khung'].includes(c.dang) || c.trong_cau) {      // dạng riêng của môn Tiếng Anh, không dính tới công thức
+      [['đề', c.de], ['câu', c.cau_go], ['đoạn', c.doan], ['chỗ sửa', c.sua]].forEach(([t, s]) => s && chuoi(s, `${noi} ${t}`)); day(c.goi_y, noi + ' gợi ý'); day(c.giai, noi + ' lời giải');
+      if (!c.giai || !c.giai.length) loi.add(`${noi}: thiếu lời giải`);
+      Object.values(c.vi || {}).forEach((s) => s && chuoi(s, noi + ' vì sao sai')); dangAnh(c, (t) => loi.add(`${noi}: ${t}`));
+      return false;
+    }
     const tren = c.hinh && c.hinh.loai === 'phang' && c.dang === 'dien' ? phang(c.hinh, noi) : {}, doDuoc = tren.g ?? tren.d, dap = c.dang === 'dien' && Number(raThapPhan(tinh(c.dap)).replace(',', '.'));
     if (doDuoc !== undefined && Math.abs(doDuoc - dap) > (tren.g ? 0.6 : 0.012 * dap)) loi.add(`${noi}: đáp số ${c.dap} mà đo trên hình được ${doDuoc.toFixed(2)}`);
     const daSoat = soatHam(c, noi) || doDuoc !== undefined || soatSoHinh(c, noi), laPT = soatNghiem(c, noi), oTai = TAI.exec(c.de), taiSo = oTai && { [oTai[1]]: tinh(oTai[2]) };
@@ -396,7 +406,7 @@ export function soat() {
       if (new Set(giong).size < ban.length) loi.add(`${mq}: câu thay giống hệt câu gốc`);
       if (q.dang === 'chon' && new Set(ban.map((b) => (b.nhieu || []).length)).size > 1) loi.add(`${mq}: câu thay phải có cùng số đáp án với câu gốc`);
       if (new Set(ban.map((b) => !b.doc)).size > 1) loi.add(`${mq}: câu gốc và câu thay phải cùng có hoặc cùng không có "doc"`);
-      if (q.dang === 'tim-loi' && ban.length > 1 && new Set(ban.map((b) => b.sai)).size === 1) xem.push([id, `${mq} (tim-loi): mọi bản đều sai ở dòng ${q.sai + 1}, nên đổi chỗ cho em khỏi nhớ vị trí`]);
+      if (q.dang === 'tim-loi' && !q.trong_cau && ban.length > 1 && new Set(ban.map((b) => b.sai)).size === 1) xem.push([id, `${mq} (tim-loi): mọi bản đều sai ở dòng ${q.sai + 1}, nên đổi chỗ cho em khỏi nhớ vị trí`]);
       for (const [soBan, c] of ban.entries()) {
         const nq = mq + (soBan ? ` bản ${soBan + 1}` : ''), o = `${nq} (${c.dang})`, tay = (t) => xem.push([id, `${o}: ${t}`]);
         if (!c.goi_y || !c.goi_y.length) tay('chưa có gợi ý');
@@ -443,7 +453,7 @@ export function soat() {
         if (!n) return;
         ds.forEach(([t]) => { if (daLay.has(t + k)) loi.add(`${o}: câu mức ${k + 1} của ${t} đã lấy ở hàng khác`); daLay.add(t + k); });
         // Hàng "mot" lấy mọi câu từ một bài đọc nên bài nào cũng phải đủ câu; hàng khác không lấy câu phải nhìn vào bài đọc
-        const co = ([, y]) => y.cau.filter((q) => q.muc === k + 1 && (r.mot || !q.doc)).length, kho = ds.reduce((x, d) => x + co(d), 0);
+        const co = ([, y]) => y.cau.filter((q) => q.muc === k + 1 && (r.mot || !q.doc)).length + tuCuaY(y).length, kho = ds.reduce((x, d) => x + co(d), 0);
         if (r.mot) ds.forEach((d) => { if (co(d) < n) loi.add(`${o}: bài ${d[0]} mới có ${co(d)} câu mức ${k + 1}, cần ${n}`); });
         if (kho < n * 2) loi.add(`${o}: lấy ${n} câu mức ${k + 1} mà chỉ có ${kho} câu, cần ít nhất ${n * 2} để thi lại có câu khác`);
       });
@@ -457,6 +467,8 @@ export function soat() {
   const tieng = { co: 0, thieu: {} };
   for (const mon of doc1('mon.json') || []) {
     const am = mon.giong && existsSync(nd(`am-thanh/${mon.id}.json`)) ? doc1(`am-thanh/${mon.id}.json`).loi : {};
+    const mauDoc = (mon.giong_mau && existsSync(nd(`am-thanh/${mon.id}.json`)) && doc1(`am-thanh/${mon.id}.json`).mau) || {};
+    Object.entries(mauDoc).forEach(([s, f]) => { if (!existsSync(nd('am-thanh/' + f))) loi.add(`thiếu file tiếng ${f} của câu mẫu: ${s.slice(0, 60)}`); });
     Object.entries(am).forEach(([s, v]) => { if (!existsSync(nd('am-thanh/' + v.f))) loi.add(`thiếu file tiếng ${v.f} của câu: ${s.slice(0, 60)}`); });
     const ml = doc1(`${mon.thu_muc}/muc-luc.json`);
     for (const m of (ml && ml.mach) || []) { const oDung = [0, 0, 0], khen = {}; if (!m.id || !m.ten || !m.dich) loi.add(`muc-luc.json: mạch "${m.id || m.ten}" phải có đủ id, ten, dich`); const bai = {}; for (const c of m.chang) {
@@ -482,8 +494,8 @@ export function soat() {
           truong(n, TRUONG.nhip, o);
           if (n.noi && n.noi.length > 180) nhac.push([[f.id], `${o}: lời nói dài ${n.noi.length} ký tự, nên tách làm hai nhịp`]);
           if (n.chon && !n.doan) { oDung[n.dung] = (oDung[n.dung] || 0) + 1; [n.khen, n.khen_lai].forEach((t) => { const k = ('' + t).split(/[.!?,]/)[0]; khen[k] = (khen[k] || 0) + 1; }); }
-          loiCua(n).forEach((s) => { const le = s.match(/(?<![\p{L}])[jklp-tvwz](?![\p{L}])/iu); if (le) xem.push([f.id, `${o}: chữ cái "${le[0]}" đứng một mình, giọng có thể đọc sai: ${s.slice(0, 60)}`]); });
-          const loiNoi = (s, ten) => { if (!s) loi.add(`${o}: thiếu ${ten}`); else if (/[$*=<>^/{}\d]/.test(s)) loi.add(`${o}: lời nói phải viết bằng chữ để máy đọc đúng: ${s}`); };
+          loiCua(n).forEach((s) => { const le = (mon.giong_mau ? s.replace(/\[[^\]]*\]/g, ' ') : s).match(/(?<![\p{L}])[jklp-tvwz](?![\p{L}])/iu); if (le) xem.push([f.id, `${o}: chữ cái "${le[0]}" đứng một mình, giọng có thể đọc sai: ${s.slice(0, 60)}`]); });
+          const loiNoi = (goc, ten) => { const s = goc && mon.giong_mau ? boAnh(goc, (t) => loi.add(`${o}: ${t}`)) : goc; if (!s) loi.add(`${o}: thiếu ${ten}`); else if (/[$*=<>^/{}\d]/.test(s)) loi.add(`${o}: lời nói phải viết bằng chữ để máy đọc đúng: ${s}`); };
           loiNoi(n.noi, 'lời nói');
           if (n.cho !== undefined && !(n.cho > 0 && n.cho <= 10)) loi.add(`${o}: thời gian chờ em nghĩ phải từ 1 đến 10 giây`);
           if (n.dang && !THAY.includes(n.dang)) loi.add(`${o}: không có dáng "${n.dang}"`);
@@ -510,11 +522,11 @@ export function soat() {
           }
           if (n.tieng && !existsSync(nd(n.tieng))) loi.add(`${o}: không có file tiếng ${n.tieng}`);
         });
-        const chuan = (k, t) => k || nhac.push([[f.id], `${noi}: ${t}`]), soDang = new Set(y.cau.map((q) => q.dang)).size;
+        const coTu = tuCuaY(y).length > 0, chuan = (k, t) => k || nhac.push([[f.id], `${noi}: ${t}`]), soDang = new Set(y.cau.map((q) => q.dang)).size;
         chuan(y.giang.length >= 10 && y.giang.length <= 14, `${y.giang.length} nhịp giảng, nên từ 10 đến 14`);
         chuan(y.giang.some((n) => n.cho), 'chưa có chỗ nào dừng cho em nghĩ ("cho")');
         chuan(y.giang.some((n) => n.chon && !n.doan), 'chưa có câu hỏi giữa giờ để em tự làm');
-        chuan(y.cau.length >= 7 && y.cau.length <= 9, `${y.cau.length} câu, nên từ 7 đến 9`);
+        chuan(coTu ? y.cau.length >= 4 && y.cau.length <= 6 : y.cau.length >= 7 && y.cau.length <= 9, `${y.cau.length} câu, nên từ ${coTu ? '4 đến 6' : '7 đến 9'}`);
         chuan(soDang >= 3, `mới có ${soDang} dạng câu, nên trộn ba, bốn dạng`);
         let t = null;
         y.giang.forEach((n, i) => { if (n.xoa) t = null; if (n.bang) nhoHam(n.bang); if (n.bang) t = chuoi(n.bang, `${noi} giảng nhịp ${i + 1}`, t) || t; });
@@ -529,7 +541,7 @@ export function soat() {
         });
         ham = null;
         day(y.ghi_nho, noi + ' ghi nhớ');
-        IT_NHAT.forEach((it, i) => { const co = y.cau.filter((c) => c.muc === i + 1).length; if (co < it) loi.add(`${noi}: mới có ${co} câu mức ${i + 1}, cần ít nhất ${it}`); });
+        (coTu ? IT_NHAT_TU : IT_NHAT).forEach((it, i) => { const co = y.cau.filter((c) => c.muc === i + 1).length; if (co < it) loi.add(`${noi}: mới có ${co} câu mức ${i + 1}, cần ít nhất ${it}`); });
         cacCau(y.cau, noi, f.id, ma, y.bai);
         if (y.viet) { phanViet(y.viet, noi + ' viết vở'); if (!y.bai && y.viet.de.some((d) => d.doc === true)) loi.add(`${noi} viết vở: đề ghi "doc": true mà ý này không có bài đọc`);
           (y.viet.theo || []).forEach((t) => { const [id, k] = t.split('/'), truoc = (id === f.id ? f : bai[id] || { y: [] }).y.find((x) => x.id === k); if (!truoc || !truoc.viet || truoc.viet.de.length !== y.viet.de.length || truoc.viet.de.some((d, i) => d.phe.length !== y.viet.de[i].phe.length)) loi.add(`${noi} viết vở: "theo" phải trỏ tới ý viết vở có cùng số đề, số phe: ${t}`); }); }
@@ -539,6 +551,7 @@ export function soat() {
     }
     const ca = m.chang.map((c) => c.id);
     m.chang.forEach((c) => { if (c.sau && (!c.moi || !ml.mach.some((x) => x.chang.some((k) => k.id === c.sau)))) loi.add(`${c.id}: có "sau" thì phải là mã một chặng cùng môn, kèm lời mời "moi"`); });
+    if (mon.giong_mau) { const thi = m.thi && doc1(`${mon.thu_muc}/${m.thi.file}`); Object.entries(soatAnh([...m.chang.map((c) => bai[c.id]), thi].filter(Boolean), mauDoc, { loi, xem, nhac })).forEach(([k, v]) => { tieng.thieu[k] = (tieng.thieu[k] || 0) + v; }); }
     if (m.thi) baiThi(m, mon, bai); else nhac.push([ca, `mạch ${m.id}: chưa có bài thi cuối mạch`]);
     if (Math.max(...oDung) - Math.min(...oDung) > 3) nhac.push([ca, `mạch ${m.id}: đáp án đúng của câu hỏi giữa giờ nằm ở ô 1, 2, 3: ${oDung.join(', ')} lần, nên rải đều`]);
     Object.entries(khen).forEach(([k, n]) => { if (n > 4) nhac.push([ca, `mạch ${m.id}: ${n} câu khen cùng mở đầu "${k}", nên đổi bớt`]); });

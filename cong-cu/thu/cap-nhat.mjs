@@ -34,5 +34,5 @@ try {
   await ip.js(`const q=HTMLAudioElement.prototype,cu=q.play;q.play=function(){window.loa=this;return cu.call(this)};location.hash='#/hoc/y/${cuoi.id}/${cuoi.y[0].id}'`); p.dung('tắt mạng bài cuối vẫn giảng có tiếng', await ip.doi(`window.loa&&loa.src.startsWith('blob:')&&loa.currentTime>1`));
   app = await moApp(sao, cong); doiTen(' (mới 5)'); goi(); await ip.mo(); p.dung('có mạng lại: tự nhận bản mới', await ip.doi(`document.body.innerText.includes('(mới 5)')`, 15000));
   p.dung('không lỗi JS', !ip.loi.length, ip.loi.slice(0, 2).join(' || '));
-} catch (e) { p.hong('dừng giữa chừng: ' + e.message + ' ' + ip.loi.slice(0, 2).join(' | ')); }
+} catch (e) { p.hong('dừng giữa chừng: ' + e.message + ' ' + (e.stdout || '').slice(-400) + ' ' + ip.loi.slice(0, 2).join(' | ')); }
 await c.dong(); await app.tat(); rmSync(sao, { recursive: true, force: true }); p.xong('Cập nhật và không cần mạng'); process.exit();

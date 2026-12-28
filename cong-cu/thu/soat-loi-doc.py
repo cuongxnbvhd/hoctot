@@ -13,6 +13,8 @@ for f in sorted(goc.glob('*/lop-*/*.json')):
                 v = nh.get(k)
                 for s in (v if isinstance(v, list) else [v]):
                     if not s: continue
+                    s = s.replace('[', '<en>').replace(']', '</en>')          # chữ tiếng Anh trong lời cô, giống tao-giong.py
                     dem += 1; r = n.normalize(s)
-                    if tach(r) != [CACH_DOC.get(t, t) for t in tach(s)]: khac += 1; print(' -', f.stem, '|', s, '->', r)
+                    t = tach(s)
+                    if tach(r) != [x if i and t[i-1] == '<en>' else CACH_DOC.get(x, x) for i, x in enumerate(t)]: khac += 1; print(' -', f.stem, '|', s, '->', r)
 print(dem, 'câu,', khac, 'câu đọc khác chữ viết')

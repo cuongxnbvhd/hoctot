@@ -4,7 +4,8 @@
 import { CO, cacChang, mayTinh, moApp, phieu, W } from './dk.mjs';
 const [rong, cao] = CO, p = phieu(), app = await moApp(), c = await mayTinh();
 const viec = cacChang().flatMap((d) => d.y.map((y) => [d.id, y])).sort((a, b) => b[1].giang.length - a[1].giang.length);
-const tong = viec.length; let nhip = 0, xong = 0; const cuon = new Set();
+const tong = viec.length, hien = (s) => s.replace(/[[\]]/g, '').trim();      // ngoặc vuông quanh chữ tiếng Anh không hiện ra
+let nhip = 0, xong = 0; const cuon = new Set();
 
 await Promise.all([0, 1, 2, 3, 4].slice(0, tong).map(async (k) => {
   const m = await c.may('m' + k, rong, cao, app.url); await m.mo(); await m.kho({ tieng: false, tocDo: 30 }); await m.mo();
@@ -20,20 +21,20 @@ await Promise.all([0, 1, 2, 3, 4].slice(0, tong).map(async (k) => {
       };
       for (let i = 0; i < y.giang.length; i++) {
         const n = y.giang[i], o = i + 1;
-        if (!(await m.doi(`document.querySelector('.loi-giang')?.innerText.trim()===${JSON.stringify(n.noi.trim())}`, 7000))) { p.hong(`${ten}: không tới nhịp ${o}`); break; }
+        if (!(await m.doi(`document.querySelector('.loi-giang')?.innerText.trim()===${JSON.stringify(hien(n.noi))}`, 7000))) { p.hong(`${ten}: không tới nhịp ${o}`); break; }
         nhip++; await do1(o);
         if (n.chon) {
           if (!(await m.doi(`document.querySelectorAll('.hoi-lop .lua').length===${n.chon.length}`, 6000))) { p.hong(`${ten} nhịp ${o}: không hiện lựa chọn`); break; }
           await do1(o + ' (lựa chọn)');
-          if (n.doan) { const j = viec.length % n.chon.length; await lua(j); if ((await loi()) !== n.dap[j]) p.hong(`${ten} nhịp ${o}: sai lời đáp`); await do1(o + ' (đáp)'); continue; }
+          if (n.doan) { const j = viec.length % n.chon.length; await lua(j); if ((await loi()) !== hien(n.dap[j])) p.hong(`${ten} nhịp ${o}: sai lời đáp`); await do1(o + ' (đáp)'); continue; }
           const tung = Array.isArray(n.sua);
           for (let j = 0; tung && j < n.chon.length; j++) if (j !== n.dung) {
-            await lua(j); if ((await loi()) !== n.sua[j]) p.hong(`${ten} nhịp ${o}: sai gợi ý ${j + 1}`);
+            await lua(j); if ((await loi()) !== hien(n.sua[j])) p.hong(`${ten} nhịp ${o}: sai gợi ý ${j + 1}`);
             if (await m.js(`return !!document.querySelector('.hoi-lop .dung')`)) p.hong(`${ten} nhịp ${o}: lộ đáp án`);
             await do1(`${o} (gợi ý ${j + 1})`);
           }
-          await lua(n.dung); if ((await loi()) !== ((tung && n.khen_lai) || n.khen)) p.hong(`${ten} nhịp ${o}: sai lời khen`); await do1(o + ' (khen)');
-        } else if (n.cho) { await m.doi(`!!document.querySelector('.nghi')`, 5000); await do1(o + ' (chờ nghĩ)'); await m.nut('Em nghĩ xong rồi'); }
+          await lua(n.dung); if ((await loi()) !== hien((tung && n.khen_lai) || n.khen)) p.hong(`${ten} nhịp ${o}: sai lời khen`); await do1(o + ' (khen)');
+        } else if (n.cho || n.noi_theo) { await m.doi(`!!document.querySelector('.nghi')`, 5000); await do1(o + ' (chờ em)'); if (await m.js(`return !!document.querySelector('.cho-doc')`)) p.hong(`${ten} nhịp ${o}: còn câu mẫu chưa hiện`); await m.nut(n.noi_theo ? 'Em nói xong rồi' : 'Em nghĩ xong rồi'); }
       }
       if (await m.doi(`document.body.innerText.includes('Vào làm bài')`, 5000)) xong++; else p.hong(ten + ': không hết bài');
     } catch (e) { p.hong(ten + ' ' + e.message); }

@@ -1,0 +1,13 @@
+{ "mach": [ { "id": "cau-anh", "ten": "Câu đầu tiên", "dich": "Đỉnh Câu hiện tại lớp 8",
+  "thi": { "id": "thi-ca", "file": "thi/thi-ca.json" },
+  "chang": [
+    { "id": "ca1", "lop": 6, "ten": "Em là ai?", "file": "lop-6/ca1.json" },
+    { "id": "ca2", "lop": 6, "ten": "Nhà em có gì?", "file": "lop-6/ca2.json" },
+    { "id": "ca3", "lop": 6, "ten": "Ngày nào cũng làm", "file": "lop-6/ca3.json" },
+    { "id": "ca4", "lop": 7, "ten": "Không thích, không làm", "file": "lop-7/ca4.json" },
+    { "id": "ca5", "lop": 7, "ten": "Hỏi có hay không", "file": "lop-7/ca5.json" },
+    { "id": "ca6", "lop": 7, "ten": "Đang làm gì đấy?", "file": "lop-7/ca6.json" },
+    { "id": "ca7", "lop": 8, "ten": "Hỏi cho ra chuyện", "file": "lop-8/ca7.json" },
+    { "id": "ca8", "lop": 8, "ten": "Bao lâu một lần?", "file": "lop-8/ca8.json" },
+    { "id": "ca9", "lop": 8, "ten": "Thích, muốn, biết làm", "file": "lop-8/ca9.json" }
+  ] } ] }

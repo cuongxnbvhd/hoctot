@@ -1,5 +1,6 @@
 // Đọc các file trong noi-dung/. Thêm môn, thêm mạch, thêm chặng chỉ cần thêm file, không sửa mã.
 import { baiDo, kho } from './kho.js';
+import { cauOn } from './luyen-tu.js';
 
 const tai = async (d) => { const r = await fetch('noi-dung/' + d); if (!r.ok) throw new Error('Không mở được ' + d); return r.json(); };
 export let mach = [];      // mọi mạch đang hiện của mọi môn
@@ -32,11 +33,12 @@ function cauChinhTa(ma, [sai, dung]) {
   return { ma, ...CHINH_TA, cau: { id: 'chinh-ta', dang: 'chon', muc: 1, de: 'Cách viết nào đúng?', dung, nhieu: [{ c: sai, vi: `Lần trước em viết "${sai}" trong vở. Viết đúng là "${dung}".` }], giai: [`Viết đúng là **${dung}**. Em viết chữ này ra nháp ba lần cho quen tay.`] } };
 }
 // Môn của một câu, để lượt học môn nào chỉ ôn xen câu của môn ấy
-export const monCua = (ma) => { const id = ma.split('/')[0]; return id === 'chinh-ta' ? 'van' : noi[id] && noi[id].mach.mon.id; };
+export const monCua = (ma) => { const id = ma.split('/')[0].replace('tu:', ''); return id === 'chinh-ta' ? 'van' : noi[id] && noi[id].mach.mon.id; };
 
 export async function timCau(ma) {
   const [id, idCau] = ma.split('/');
   if (id === 'chinh-ta') return cauChinhTa(ma, idCau.split('|'));
+  if (id.startsWith('tu:')) { const c = id.slice(3), k = kho().cau[ma]; return noi[c] ? cauOn(await taiChang(c), idCau, k ? k.h : 0) || null : null; }      // một từ tiếng Anh
   if (!noi[id]) return null;
   const c = await taiChang(id);
   for (const y of c.y) { const cau = y.cau.find((x) => x.id === idCau); if (cau) return { ma, cau, y, chang: c }; }

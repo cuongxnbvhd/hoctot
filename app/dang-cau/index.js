@@ -7,4 +7,7 @@ import sapXep from './sap-xep.js';
 import ghep from './ghep.js';
 import timLoi from './tim-loi.js';
 import ghepCau from './ghep-cau.js';
-export default { chon, dien, 'sap-xep': sapXep, ghep, 'tim-loi': timLoi, 'ghep-cau': ghepCau };
+import goChu from './go-chu.js';
+import xepChu from './xep-chu.js';
+import dienKhung from './dien-khung.js';
+export default { chon, dien, 'sap-xep': sapXep, ghep, 'tim-loi': timLoi, 'ghep-cau': ghepCau, 'go-chu': goChu, 'xep-chu': xepChu, 'dien-khung': dienKhung };

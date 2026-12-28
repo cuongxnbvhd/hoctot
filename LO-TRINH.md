@@ -12,7 +12,7 @@ Cập nhật 28/12/2026. Thứ tự các mạch đã được chủ dự án đ�
 | 6 | Thống kê và xác suất | **Xong**, đã đẩy lên 26/12/2026 |
 | 7 | Lớp 9 từng bài, rồi luyện đề | Để sau, khi anh yêu cầu (26/12/2026) |
 | Văn | Trọng tâm lớp 6 đến 8, bốn núi (giọng Đoan Trang, xưng cô) | **Núi 1 xong**, đã đẩy lên 27/12/2026. **Núi 2 xong**, đã đẩy lên 27/12/2026. **Núi 3 xong**, đã đẩy lên 27/12/2026. **Núi riêng Đọc cùng sách** mới có 3 chặng, đã đẩy lên 27/12/2026. **Núi 4 xong**, đã đẩy lên 27/12/2026 |
-| Tiếng Anh | Trọng tâm lớp 6 đến 8, năm núi | **Anh đã duyệt bản thiết kế** (28/12/2026). Chưa soạn bài nào, việc tiếp theo là việc nền rồi núi 1 |
+| Tiếng Anh | Trọng tâm lớp 6 đến 8, năm núi | **Núi 1 xong** (28/12/2026), đã lưu trên máy, đợi anh xem rồi mới đẩy lên. Việc tiếp theo là núi 2 |
 | Văn 9, Tiếng Anh 9 | Đi chi tiết hơn | Để sau, khi anh yêu cầu |
 
 ## Đã xong
@@ -292,7 +292,7 @@ Sách có 36 bài, bài nào cũng trộn từ vựng, phát âm, ngữ pháp, b
 
 | Núi | Leo xong thì em làm được gì | Lấy điểm ở đâu trong đề | Tình trạng |
 |---|---|---|---|
-| 1. Câu đầu tiên (`cau-anh`) | Nói, viết, hỏi đúng một câu ở hiện tại | Chia động từ, đặt câu hỏi, và là nền của mọi phần khác | Chưa làm |
+| 1. Câu đầu tiên (`cau-anh`) | Nói, viết, hỏi đúng một câu ở hiện tại | Chia động từ, đặt câu hỏi, và là nền của mọi phần khác | **Xong** (28/12/2026), chưa đẩy lên |
 | 2. Người và vật (`nguoi-vat`) | Nói đúng một hay nhiều, của ai, ở đâu, hơn kém | Trắc nghiệm ngữ pháp, phần so sánh rất hay ra | Chưa làm |
 | 3. Hôm qua, ngày mai (`thoi-gian`) | Kể chuyện đã qua, chuyện sắp tới, khuyên, đặt điều kiện | Chia động từ, câu điều kiện | Chưa làm |
 | 4. Nối câu, đổi câu (`noi-cau`) | Nối hai ý, viết lại câu, dựng câu từ gợi ý | Phần viết, 2 đến 3 điểm | Chưa làm |
@@ -320,19 +320,23 @@ Sách có 36 bài, bài nào cũng trộn từ vựng, phát âm, ngữ pháp, b
 
 ### Núi 1. Câu đầu tiên (mã `cau-anh`)
 
-9 chặng, 25 ý. Trọng tâm: ca3, ca4, ca5.
+9 chặng, 25 ý, 306 nhịp giảng, 164 câu hỏi (mỗi câu ba bản), 90 từ mới, 42 phút lời cô và 12 phút câu mẫu. Trọng tâm: ca3, ca4, ca5. Ba lượt rà độc lập, đã sửa hết.
 
-| Chặng | Bài trong sách (chủ đề, âm) | Các ý sau ý a (và chuyện mở bài) |
+| Chặng | Bài trong sách (chủ đề, âm) | Các ý (và chuyện mở bài) |
 |---|---|---|
-| ca1 Em là ai? | Lớp 6 Unit 3, My Friends, /b/ và /p/ | I am, you are, he is (dịch từng chữ câu "em mệt" sang tiếng Anh thì hụt mất một chữ). Nói không và hỏi với nhà Be: chỉ cần đảo lên (trò đoán bạn cùng lớp) |
-| ca2 Nhà em có gì? | Lớp 6 Unit 2, My House, /s/ và /z/ cuối | A, an, và đuôi s cho nhiều cái, đọc /s/, /z/, /ɪz/ (tìm một chiếc tất hay một đôi). There is, there are, và in, on, under, behind, next to, between (con mèo trốn ở đâu) |
-| ca3 Ngày nào cũng làm | Lớp 6 Unit 1, My New School, /ɑː/ và /ʌ/ | I play, he plays (khách vào trường phải đeo thẻ, bài mẫu ở SOAN-BAI.md). Đoàn tàu câu, chữ chỉ giờ nằm ở toa cuối (tin nhắn dịch từng chữ) |
-| ca4 Không thích, không làm | Lớp 7 Unit 1, Hobbies, /ə/ và /ɜː/ | Don't, doesn't, thẻ s nhảy sang does (gửi thẻ ở bàn trực, hai người không đeo một thẻ) |
-| ca5 Hỏi có hay không | Lớp 7 Unit 9, Festivals, trọng âm từ hai âm tiết | Do you, Does she, Are you, trả lời ngắn (hỏi mua vé hội chợ). Nhà Be hay nhà Do: nhìn sau chủ ngữ là việc làm hay là tả (người gác hai cổng) |
-| ca6 Đang làm gì đấy? | Lớp 7 Unit 10, Energy Sources, trọng âm từ ba âm tiết | Am, is, are và V-ing, viết đúng making, running (gọi điện lúc mẹ đang nấu ăn). Đang làm hay thường làm: now với every day (bố là đầu bếp mà đang rửa xe) |
-| ca7 Hỏi cho ra chuyện | Lớp 8 Unit 4, Ethnic Groups, /k/ và /g/ | What, Where, When, Who, Why, How (chú công an hỏi người mất xe). Đặt câu hỏi cho phần gạch chân (đọc câu trả lời, đoán câu hỏi) |
-| ca8 Bao lâu một lần? | Lớp 8 Unit 8, Shopping, /sp/ và /st/ | Always, usually, often, sometimes, never đứng trước động từ, đứng sau nhà Be; How often; giờ mở cửa, giờ tàu chạy (tờ lịch trực nhật) |
-| ca9 Thích, muốn, biết làm | Lớp 8 Unit 1, Leisure Time, /ʊ/ và /uː/ | Enjoy, like và V-ing, keen on, fond of, interested in (danh sách việc thích, việc ghét). Want to, would like to, can (gọi món ở quán) |
+| ca1 Em là ai? | Lớp 6 Unit 3, My Friends, /b/ và /p/ | Từ và âm (rủ thêm một bạn đi dã ngoại). I am, you are, he is (tin nhắn "mình mệt" hụt mất một chữ). Nói không và hỏi với nhà Be (trò đoán bạn cùng lớp) |
+| ca2 Nhà em có gì? | Lớp 6 Unit 2, My House, /s/ và /z/ cuối | Từ và âm (dẫn bạn người Anh đi quanh nhà). A, an và đuôi s (lấy hộ giày mà mang về một chiếc). There is, there are, sáu chữ chỉ chỗ (con mèo trốn ở đâu) |
+| ca3 Ngày nào cũng làm | Lớp 6 Unit 1, My New School, /ɑː/ và /ʌ/ | Từ và âm (Hà quên cặp ở nhà). I play, he plays (khách vào trường phải đeo thẻ). Đoàn tàu câu (tin nhắn dịch từng chữ) |
+| ca4 Không thích, không làm | Lớp 7 Unit 1, Hobbies, /ə/ và /ɜː/ | Từ và âm (giờ ra chơi khoe sở thích). Don't, doesn't (gửi thẻ ở bàn trực để mượn sân bóng) |
+| ca5 Hỏi có hay không | Lớp 7 Unit 9, Festivals, trọng âm từ hai tiếng | Từ và âm (cả làng đi hội). Do you, does she (hỏi mua vé hội chợ). Nhà Be hay nhà Do (hai cổng, hai người gác) |
+| ca6 Đang làm gì đấy? | Lớp 7 Unit 10, Energy Sources, trọng âm từ ba tiếng | Từ và âm (tìm thứ ngốn điện). Am, is, are và V-ing (bà gọi lúc mẹ đang nấu ăn). Đang làm hay thường làm (bố đầu bếp mà đang rửa xe) |
+| ca7 Hỏi cho ra chuyện | Lớp 8 Unit 4, Ethnic Groups, /k/ và /g/ | Từ và âm (lên bản chơi). Sáu chữ hỏi (chú công an hỏi người mất xe). Đặt câu hỏi cho phần gạch chân (nghe lỏm điện thoại trên xe buýt) |
+| ca8 Bao lâu một lần? | Lớp 8 Unit 8, Shopping, /sp/ và /st/ | Từ và âm (đi mua sữa, bánh mì). Always tới never, how often, giờ mở cửa, giờ tàu chạy (tờ lịch trực nhật) |
+| ca9 Thích, muốn, biết làm | Lớp 8 Unit 1, Leisure Time, /ʊ/ và /uː/ | Từ và âm (chiều thứ Bảy rảnh rỗi). Enjoy và đuôi ing, keen on, fond of, interested in (tờ danh sách chia nhóm). Want to, would like to, can (gọi nước cam ở quán) |
+
+Bài thi `thi-ca`: 20 câu, 4 câu về từ, nặng hơn ở ca3 đến ca5. 9 câu tổng hợp riêng.
+
+Mẹo có tên của núi này, núi sau dùng lại: nhà Be, nhà Do; khách lạ đeo thẻ s; bác trực giữ thẻ hộ; hai cái cổng; đoàn tàu năm toa; đôi đũa (am, is, are với đuôi ing); thời khoá biểu và tấm ảnh; ba bước hỏi vào phần gạch chân: chữ hỏi, bác trực, bỏ chỗ gạch; trước Do, sau Be (chỗ đứng của always); đã nếm thì đuôi ing, đang mong thì mũi tên to; cái móc on, of, in.
 
 ### Núi 2. Người và vật (mã `nguoi-vat`)
 
@@ -432,16 +436,7 @@ Xem 11 đề (4 đề lớp 6, 4 đề lớp 7, 3 đề lớp 8). Chỉ **một 
 
 **Sách để ở đâu.** Thư mục `Sách Tiếng Anh 6-9` nằm cạnh thư mục dự án, không đưa vào kho này. Nhà xuất bản chỉ cho tải bản mẫu, tức **nửa đầu mỗi cuốn**. Nửa sau đọc miễn phí trên taphuan.nxbgd.vn, tìm "Global Success". Từ vựng từng bài có sẵn phiên âm và nghĩa ở bảng Glossary cuối sách.
 
-### Việc nền phải làm trước núi 1
-
-1. **Giọng đọc mẫu: Heart, vai nam Fenrir**, bộ Kokoro (giấy phép Apache 2.0) ở `D:\Hoc-Tot-giong-doc\mo-hinh\kokoro`, file giọng `af_heart`, `am_fenrir`. Mẫu anh đã duyệt nằm ở thư mục `Sách Tiếng Anh 6-9\Giong da chot`.
-   - Kokoro đọc theo phiên âm mình đưa vào. Luôn đưa **phiên âm kiểu Anh của sách**: class /klɑːs/, hot /hɒt/, chữ t đọc rõ. Mã đọc và cách viết ký hiệu: `kk.py` ở `D:\Hoc-Tot-giong-doc\kokoro-thu`.
-   - Từ lẻ: chỉnh độ to, thêm 0,4 giây lặng ở đầu, đọc bảy kiểu (dấu chấm, dấu than, dấu phẩy, ba tốc độ) bằng `chon.py`, rồi lấy bản máy nghe rõ nhất bằng `nghe-chon.ps1`. Từ nào máy nghe không ra (đã gặp: uniform với Heart, class với Fenrir) thì đưa anh nghe.
-   - Lập một sổ phiên âm (từ, phiên âm) dùng chung cho giọng đọc, thẻ từ và việc soát câu âm khác. Lấy từ bảng Glossary của sách hay từ điển, soát từng từ: phiên âm sai là cháu nghe sai. Đừng dùng bộ đổi chữ tự động, nó ra kiểu Mỹ và nhấn nhầm mấy chữ nhỏ như my, in, on.
-2. **Giọng cô** Ngọc Huyền: khai ở `"giong"` của môn trong `noi-dung/mon.json` lúc tạo thư mục `noi-dung/anh/`.
-3. **Các màn mới**: thẻ từ, loa trên bảng, câu nghe, nghe chọn hình, xếp chữ cái, gõ chữ, điền từ trong khung, tìm chỗ sai trong câu, viết lại câu. Kèm phần máy tự ra câu luyện từ và lịch ôn cho từng từ. Anh đã duyệt hình vẽ, cứ theo đó mà sửa app: `Bản vẽ môn Tiếng Anh.html` để xem, `ve-man-tieng-anh.mjs` là mã vẽ, có sẵn kiểu dáng để đưa vào app, cả hai ở thư mục sách. Cầm dọc iPad thì phím chữ phải tự co lại. Danh sách ở SOAN-BAI.md mục 12.
-4. `tao-giong.py` đọc thêm câu mẫu, thẻ từ, câu nghe. Phần chữ kẹp `[...]` bọc trong `<en>...</en>` thì giọng cô mới đọc đúng go, to, do, the, a. Từ hai cách đọc như live, read phải dặn riêng.
-5. `kiem-tra.js` báo từ lạ, soát đáp án gõ, soát câu nghe đã có tiếng.
+Việc nền của môn Tiếng Anh (giọng đọc, sổ từ, các màn và dạng bài mới, máy tự ra câu luyện từ, máy soát) đã làm xong cùng núi 1. Cách dùng ở SOAN-BAI.md mục 12.
 
 ## Mạch 7. Lớp 9 và luyện đề
 
@@ -459,6 +454,7 @@ Khác lớp 6 đến 8: đi kỹ từng bài, có đề thi thử, có đồng h
 
 - **Thông báo trên màn hình chờ iPhone khi cháu nộp bài** (anh hỏi 27/12/2026, chưa làm, chờ anh chốt). Làm được bằng thông báo của chính app (Web Push): bố mẹ thêm app vào màn hình chính iPhone, cần iOS 16.4 trở lên, rồi bấm cho phép. Phải có thêm một trạm gửi nhỏ trên mạng vì app không có máy chủ, anh tự tạo tài khoản. Lời báo không ghi tên cháu. Không dùng ntfy.sh được, nơi ấy chặn trang web khác gửi tới.
 - Giọng cô Đoan Trang nói chung anh đã nghe, ổn (27/12/2026). Còn nhờ anh nghe riêng: ở núi 2 mấy chữ miền Trung mô, tê, răng, rứa (tv8 ý c), các từ láy (tv1 ý a, tv8 ý a), câu "ăn những hai bát" (tv8 ý b).
+- Nhờ anh nghe thử ở núi Câu đầu tiên (Tiếng Anh): smart, hand, gardening, coin, learn, surf, bird, turn, under, tap, banana, goat, gong, gold, coat, store, cheap, cash, top, stop, hang out, outdoors, message, cinema, cook, put, good, chair, cupboard, careful, kitchen. Máy nghe không chắc các từ này, không hẳn là đọc sai. Trang bấm nghe để ở thư mục sách Tiếng Anh, ngoài kho.
 - Nhờ anh nghe thử ở núi Viết bài bảy câu hỏi ngắn máy đọc nhanh hơn hẳn các câu khác: vb1 ý b nhịp 3, vb2 ý c nhịp 3, vb3 ý b nhịp 3, vb4 ý b nhịp 2, vb5 ý c nhịp 5, vb6 ý a nhịp 6, vb9 ý a nhịp 5.
 
 ## Còn thiếu, chưa xếp vào mạch nào

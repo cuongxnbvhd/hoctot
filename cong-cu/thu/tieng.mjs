@@ -1,9 +1,10 @@
 // TIẾNG GIẢNG BÀI: nghe hết mọi câu (chạy nhanh 6 lần). Mỗi câu phải phát đúng file của mình, phát hết rồi mới sang câu sau.
 //   node cong-cu/thu/tieng.mjs [mã chặng...]
 import { cacChang, docJSON, mayTinh, moApp, phieu, W } from './dk.mjs';
+import { loiMau } from '../../app/tao-cau.js';
 const p = phieu(), app = await moApp(), c = await mayTinh();
 const so = {}, viec = cacChang().flatMap((d) => d.y.map((y) => [d, y])), tong = viec.length; let cau = 0, xong = 0;
-const am = (mon) => so[mon.id] = so[mon.id] || docJSON(`am-thanh/${mon.id}.json`).loi;
+const am = (mon) => { const j = so[mon.id] = so[mon.id] || docJSON(`am-thanh/${mon.id}.json`); return { ...j.loi, ...Object.fromEntries(Object.entries(j.mau || {}).map(([s, f]) => ['mẫu ' + s, { f }])) }; };
 // Ghi lại file nào vừa được phát và đã phát hết mấy file
 const NGHE = `window.nk=[];window.het=0;window.ten={};const p=HTMLAudioElement.prototype,cu=p.play;p.play=function(){if(!this.dn){this.dn=1;this.addEventListener('ended',()=>{if(this.src.startsWith('blob:'))window.het++;});}if(this.src.startsWith('blob:'))window.nk.push(window.ten[this.src]);return cu.call(this);};const f=URL.createObjectURL,ft=window.fetch;window.fetch=async(u,...r)=>{const x=await ft(u,...r);if(/mp3$/.test(u)){const b=x.blob.bind(x);x.blob=async()=>{const y=await b();y.ten=u;return y;};}return x;};URL.createObjectURL=(b)=>{const u=f(b);window.ten[u]=b.ten;return u;};`;
 await Promise.all([0, 1, 2, 3].slice(0, tong).map(async (k) => {
@@ -23,13 +24,14 @@ await Promise.all([0, 1, 2, 3].slice(0, tong).map(async (k) => {
       const lua = (j) => m.js(`document.querySelectorAll('.hoi-lop .lua')[${j}].click()`);
       for (let i = 0; i < y.giang.length; i++) {
         const n = y.giang[i]; if (!(await cho(n.noi, 'nhịp ' + (i + 1)))) break;
+        for (const s of n.tu ? n.tu.map((t) => t.c) : (n.nghe || []).map(loiMau)) await cho('mẫu ' + s, `nhịp ${i + 1} câu mẫu "${s}"`);
         if (n.chon) {
           await m.doi(`document.querySelectorAll('.hoi-lop .lua').length===${n.chon.length}`, 5000);
           if (n.doan) { await lua(0); await cho(n.dap[0], `nhịp ${i + 1} đáp`); continue; }
           const tung = Array.isArray(n.sua);
           for (let j = 0; tung && j < n.chon.length; j++) if (j !== n.dung) { await lua(j); await cho(n.sua[j], `nhịp ${i + 1} gợi ý ${j + 1}`); }
           await lua(n.dung); await cho((tung && n.khen_lai) || n.khen, `nhịp ${i + 1} khen`);
-        } else if (n.cho) { await m.doi(`!!document.querySelector('.nghi')`, 5000); await m.nut('Em nghĩ xong rồi'); }
+        } else if (n.cho || n.noi_theo) { await m.doi(`!!document.querySelector('.nghi')`, 5000); await m.nut(n.noi_theo ? 'Em nói xong rồi' : 'Em nghĩ xong rồi'); }
       }
       if (await m.doi(`document.body.innerText.includes('Vào làm bài')`, 5000)) xong++; else p.hong(ten + ': không hết bài');
     } catch (e) { p.hong(ten + ' ' + e.message); }

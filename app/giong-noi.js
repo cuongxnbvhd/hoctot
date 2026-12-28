@@ -2,6 +2,7 @@
 //   -> giọng tiếng Việt có sẵn trong máy -> chỉ chạy chữ.
 // Trong lúc nói, gọi tienDo(tỉ lệ 0..1) để chữ hiện theo lời.
 import { kho } from './kho.js';
+import { loiMau } from './tao-cau.js';
 
 // Cách đọc các chữ cái đứng một mình. Nghe máy đọc sai chữ nào thì thêm vào đây.
 const CACH_DOC = { x: 'ích', y: 'y' };
@@ -22,6 +23,7 @@ const loa = new Audio();
 addEventListener('click', () => { if (!loa.src) { loa.src = 'data:audio/wav;base64,UklGRsQAAABXQVZFZm10IBAAAAABAAEAQB8AAEAfAAABAAgAZGF0YaAAAACAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICA'; loa.play().catch(() => {}); } }, { capture: true });
 
 let ds = {}, daTai = {};    // ds: lời giảng -> { f: file, d: số giây, m: [[tiếng thứ mấy, giây]] }
+let mau = {}, monMau = '', dungPhat = null;      // mau: câu mẫu tiếng Anh -> file, do Heart và Fenrir đọc
 async function lay(f) {
   // Lấy cả file rồi mới phát: Safari không phát được tiếng trực tiếp từ bộ nhớ không mạng
   if (!daTai[f]) daTai[f] = fetch('noi-dung/' + f).then((r) => { if (!r.ok) throw new Error(f); return r.blob(); }).then((b) => URL.createObjectURL(b));
@@ -31,8 +33,33 @@ async function lay(f) {
 export async function chuanBi(mon, cacLoi) {
   Object.values(daTai).forEach((p) => p.then((u) => URL.revokeObjectURL(u), () => {}));
   daTai = {}; ds = {};
-  try { const r = await fetch(`noi-dung/am-thanh/${mon}.json`); if (r.ok) ds = (await r.json()).loi; } catch (e) { /* môn này chưa có tiếng */ }
+  try { const r = await fetch(`noi-dung/am-thanh/${mon}.json`); if (r.ok) { const j = await r.json(); ds = j.loi; if (j.mau) { mau = j.mau; monMau = mon; } } } catch (e) { /* môn này chưa có tiếng */ }
   (async () => { const cua = daTai; for (const s of cacLoi) if (ds[s] && cua === daTai) await lay('am-thanh/' + ds[s].f); })();
+}
+
+
+// CÂU MẪU tiếng Anh. Lượt không có phần giảng (ôn, thi) thì chỉ cần nạp sổ câu mẫu; napMau lấy sẵn vài câu sắp dùng
+export async function moMau(mon) {
+  if (monMau === mon) return;
+  try { const r = await fetch(`noi-dung/am-thanh/${mon}.json`); if (r.ok) { mau = (await r.json()).mau || {}; monMau = mon; } } catch (e) { /* chưa có tiếng thì thôi */ }
+}
+export const napMau = (cac) => cac.map(loiMau).forEach((s) => { if (mau[s]) lay('am-thanh/' + mau[s]); });
+export const dungMau = () => { if (dungPhat) dungPhat(); };
+// toc: tốc độ; nut: nút loa sáng lên trong lúc đọc; tuDoc: app tự đọc, nên tắt tiếng thì thôi; xong: đọc hết thì làm gì tiếp
+export async function phatMau(loi, { toc = 1, nut = null, tuDoc = false, xong = null } = {}) {
+  dungMau();
+  let het = false;
+  const ket = (tron) => { if (het) return; het = true; if (dungPhat === dung) dungPhat = null; if (nut) nut.classList.remove('dang-phat'); if (tron && xong) xong(); };
+  const dung = () => { if (!het) { loa.pause(); ket(false); } };
+  dungPhat = dung;
+  if (tuDoc && !kho().tieng) return ket(true);
+  if (nut) nut.classList.add('dang-phat');
+  const f = mau[loiMau(loi)], u = f && await lay('am-thanh/' + f);
+  if (het) return;
+  if (!u) { setTimeout(() => ket(true), 300); return; }
+  loa.onended = loa.onerror = () => ket(true);
+  loa.src = u; loa.defaultPlaybackRate = loa.playbackRate = toc;
+  try { await loa.play(); } catch (e) { ket(true); }
 }
 
 export const thuLaiGiong = () => { hong = 0; };
@@ -45,6 +72,7 @@ const doiChu = (t) => { const m = /^([a-z])([.,;:?!]*)$/i.exec(t); return m && C
 const nang = (t) => 300 + (/[.?!…]$/.test(t) ? 480 : /[,;:]$/.test(t) ? 230 : 0);
 
 export function doc(nhip, { tienDo, xong }) {
+  dungMau();
   const tu = nhip.noi.split(/\s+/).filter(Boolean);
   const tong = tu.reduce((a, t) => a + nang(t), 0), dai = (tong + 300) / kho().tocDo;
   // đã qua p phần thời gian thì đang nói tới tiếng thứ mấy
@@ -71,7 +99,7 @@ export function doc(nhip, { tienDo, xong }) {
   }
   function giongMay() {
     if (!coGiong() || hong >= 2) return chayChu(true);
-    const loi = tu.map(doiChu).join(' ');
+    const loi = tu.map(doiChu).join(' ').replace(/[[\]]/g, '');
     const u = cau = new SpeechSynthesisUtterance(loi);   // giữ tham chiếu để Safari không dọn mất
     let batDau = false;
     const luc = Date.now();

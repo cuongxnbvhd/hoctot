@@ -37,7 +37,7 @@ export default {
     return {
       san: () => Object.keys(noi).length === n,
       lay: () => ({ thuTu, noi: { ...noi } }),
-      cham: () => { const d = dungHet().length; return d === n ? { dung: true } : { dung: false, vi: d ? `Đã đúng ${d} cặp. Em ghép lại những cặp còn lại.` : 'Chưa có cặp nào đúng. Em thử tính từng ô bên trái trước.' }; },
+      cham: () => { const d = dungHet().length; return d === n ? { dung: true } : { dung: false, sai: cau.cap.map((_, i) => i).filter((i) => noi[i] !== i), vi: d ? `Đã đúng ${d} cặp. Em ghép lại những cặp còn lại.` : 'Chưa có cặp nào đúng. Em thử làm từng ô bên trái trước.' }; },
       thuLai() { const d = dungHet(); Object.keys(noi).forEach((t) => { if (!d.includes(t)) delete noi[t]; }); d.forEach((t) => chac.add(+t)); cho = null; ve(); },
       hien() { for (let i = 0; i < n; i++) noi[i] = i; cho = null; ve(true); },
     };

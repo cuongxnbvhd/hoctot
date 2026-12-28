@@ -162,11 +162,11 @@ export function veCongThuc(chuoi) {
   }
 }
 
-// Chữ có xen công thức $...$ và **in đậm**
+// Chữ có xen công thức $...$, **in đậm**, ~~gạch bỏ~~, __gạch chân__; ba gạch dưới liền nhau là chỗ trống
 export function chuHtml(s) {
   return String(s).split('$').map((p, i) => (i % 2
     ? veCongThuc(p)
-    : an(p).replace(/\*\*(.+?)\*\*/g, '<strong>$1</strong>').replace(/~~(.+?)~~/g, '<s>$1</s>').replace(/\n/g, '<br>'))).join('');
+    : an(p).replace(/_{3,}/g, '<span class="cho-dien"></span>').replace(/__(.+?)__/g, '<u>$1</u>').replace(/\*\*(.+?)\*\*/g, '<strong>$1</strong>').replace(/~~(.+?)~~/g, '<s>$1</s>').replace(/\n/g, '<br>'))).join('');
 }
 
 // ---------- Tính (phân số chính xác tuyệt đối, không làm tròn) ----------

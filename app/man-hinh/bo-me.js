@@ -78,7 +78,7 @@ export async function batCheDoXem(veLai) {
   addEventListener('hashchange', veThanh);
   if (con()) xemKho(con().dl);
   veThanh();
-  const hoi = async () => { if (document.hidden) return; const moi = await lamMoi(); if (moi && !location.hash.startsWith('#/hoc') && !document.querySelector('.nen-mo, .cham-bai')) veLai(); };
+  const hoi = async () => { if (document.hidden) return; const moi = await lamMoi(); if (moi && !location.hash.startsWith('#/hoc') && !document.querySelector('.nen-mo, .cham-bai, .xem-cau')) veLai(); };
   document.addEventListener('visibilitychange', hoi); addEventListener('online', hoi); setInterval(hoi, 60000);
   if (con()) hoi(); else await lamMoi();
 }

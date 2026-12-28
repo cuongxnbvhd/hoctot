@@ -5,9 +5,10 @@ import { cacCon, chonCon } from './bo-me.js';
 import { chamTiep, mucBaiViet } from './cham-bai.js';
 import { theSach } from './nap-sach.js';
 import { mucCaiDat } from './cai-dat.js';
+import { theCauChuaVung } from './xem-cau.js';
 import { cacMon, demChang, demSao, tranhNui } from './chon-nui.js';
 import { baiCho } from '../bai-viet.js';
-import { chuDiem, chuaQua, diemThi, mach, moThi, taiChang, tinhTrang, timCau, viecTiep } from '../hoc-lieu.js';
+import { chuDiem, chuaQua, diemThi, mach, moThi, taiChang, tinhTrang, viecTiep } from '../hoc-lieu.js';
 import { bayNgay, chuoiNgay } from '../lich-on.js';
 import { saoLa } from '../nhan-vat.js';
 
@@ -93,27 +94,13 @@ async function theDangHoc() {
   return h('section', {}, h('h2', {}, 'Con đang học tới đâu'), h('ul.dang-hoc', {}, await Promise.all(cacMon().map(dong))));
 }
 
-// Ý nào đang yếu: nhiều câu chưa vững (h = 0: lần gần nhất phải thử lại hay xem gợi ý, sang hôm khác chưa làm đúng ngay được). Đếm theo lúc này nên con tiến bộ là bớt
-async function thePhanYeu(daLam) {
-  const theoY = {};
-  for (const [ma, c] of Object.entries(kho().cau)) {
-    const m = await timCau(ma).catch(() => null);
-    if (!m) continue;
-    const k = `${m.chang.id}/${m.y.id}`, t = (theoY[k] = theoY[k] || { ten: m.y.ten, chang: m.chang.ten, n: 0, chua: 0 });
-    t.n++; if (!c.h) t.chua++;
-  }
-  const yeu = Object.values(theoY).filter((t) => t.chua >= 2 && t.chua / t.n >= 0.35).sort((a, b) => b.chua / b.n - a.chua / a.n || b.chua - a.chua).slice(0, 4);
-  return h('section', {}, h('h2', {}, 'Phần đang yếu'), yeu.length ? h('ul.ds', {}, yeu.map((t) => h('li', {}, h('b', {}, t.ten), h('span.phu', {}, `${dut(t.chang)} Chưa vững ${t.chua} trong ${t.n} câu`)))) : null,
-    yeu.length ? h('p.phu', {}, 'Câu chưa vững là câu gần đây con phải thử lại hoặc xem gợi ý mới làm được. Hôm sau app cho gặp lại, con làm đúng ngay thì số này tự bớt. Nên cho con nghe lại bài giảng rồi mới làm bài.') : h('div.chua-co', {}, saoLa('chao'), h('p', {}, daLam ? 'Chưa thấy phần nào yếu rõ rệt.' : 'Cháu làm vài lượt thì mục này mới có số liệu.')));
-}
-
 async function mucTongQuan({ goc, veLai, mo }) {
   const tong = bayNgay().reduce((a, d) => ({ giay: a.giay + d.giay, cau: a.cau + d.cau, dung: a.dung + d.dung }), { giay: 0, cau: 0, dung: 0 });
   const nghe = Object.entries(kho().y).filter(([k]) => k.startsWith('nghe:')).reduce((a, [, v]) => a + v, 0);
   return [theViecCho(goc, veLai, mo),
     h('section.rong.bay-ngay', {}, h('h2', {}, 'Số phút học 7 ngày qua'),
       h('dl.so-lieu', {}, [['Tổng cộng', `${phut(tong.giay)} phút`], ['Đúng ngay lần đầu', tong.cau ? `${Math.round((tong.dung / tong.cau) * 100)}%` : 'Chưa có'], ['Chuỗi ngày học', `${chuoiNgay()} ngày`], ['Nghe hết bài giảng', `${nghe} lần`]].map(([t, x]) => h('div', {}, h('dt', {}, t), h('dd', {}, x)))), bieuDo()),
-    ...(await Promise.all([theDangHoc(), thePhanYeu(tong.cau)]))];
+    ...(await Promise.all([theDangHoc(), theCauChuaVung(goc)]))];
 }
 
 /* Bài học: mỗi núi một dòng, chạm vào mới hiện các chặng, mỗi lần mở một núi */

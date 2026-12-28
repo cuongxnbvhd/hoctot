@@ -98,7 +98,7 @@ Tao-giong.cmd --lai "Bằng nhau chằn chặn"
 
 Chạm **Phụ huynh** ngay dưới lời chào, đặt mã 4 số ở lần đầu. Trang chia thành các mục:
 
-- **Tổng quan**: việc chờ bố mẹ (bài chưa chấm, quà chưa trao), số phút học 7 ngày, con đang học tới đâu, phần đang yếu (bài còn nhiều câu con phải thử lại hoặc xem gợi ý mới làm được; con làm lại đúng thì tự bớt).
+- **Tổng quan**: việc chờ bố mẹ (bài chưa chấm, quà chưa trao), số phút học 7 ngày, con đang học tới đâu, các câu con chưa vững (câu gần đây con phải thử lại hoặc xem gợi ý mới làm được), chỉ ghi tên bài và số câu. Chạm vào số câu thì hiện câu hỏi như trang của con, kèm đáp án và cách giải. Hôm sau con làm đúng ngay thì câu ấy tự hết khỏi danh sách.
 - **Bài viết**: bài chờ chấm ở trên, bài đã chấm gom theo tháng, chạm vào tháng để mở. Có dòng tóm tắt con hay thiếu mục nào, hay sai chữ nào.
 - **Bài học**: chọn môn, chạm vào núi để xem từng chặng và điểm thi. Trên máy bố mẹ còn có khung nạp trang sách (mục 8).
 - **Quà**: đặt mốc quà, đánh dấu đã trao. Xem từ điện thoại thì chỉ xem được, muốn sửa thì làm trên iPad.

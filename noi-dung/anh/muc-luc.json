@@ -14,5 +14,9 @@
   "chang": [
     { "id": "nv1", "lop": 6, "ten": "Đếm được hay không?", "file": "lop-6/nv1.json" },
     { "id": "nv2", "lop": 6, "ten": "Của ai?", "file": "lop-6/nv2.json" },
-    { "id": "nv3", "lop": 6, "ten": "To hơn, đẹp hơn", "file": "lop-6/nv3.json" }
+    { "id": "nv3", "lop": 6, "ten": "To hơn, đẹp hơn", "file": "lop-6/nv3.json" },
+    { "id": "nv4", "lop": 6, "ten": "Nhất lớp", "file": "lop-6/nv4.json" },
+    { "id": "nv5", "lop": 7, "ten": "Nhiều hay ít?", "file": "lop-7/nv5.json" },
+    { "id": "nv6", "lop": 7, "ten": "Ở đâu, lúc nào?", "file": "lop-7/nv6.json" },
+    { "id": "nv7", "lop": 7, "ten": "Giống và khác", "file": "lop-7/nv7.json" }
   ] } ] }

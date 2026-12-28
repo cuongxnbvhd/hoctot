@@ -60,6 +60,10 @@ Phiên sau cứ theo, không hỏi lại, không tự đổi. Anh chốt thêm �
 - Màn viết bài nhiều đoạn, màn chấm thang 4, cháu thấy điểm của mình dưới lời khen: anh xem app trên máy, bảo được rồi đẩy lên (27/12/2026).
 - Không bắt anh mua hay chụp sách. Sách xem bản miễn phí trên mạng (LO-TRINH.md).
 
+**Môn Tiếng Anh**
+- Lớp 6 đến 8 tóm tắt kiến thức cơ bản, lớp 9 đi chi tiết hơn, làm sau (28/12/2026). Bản thiết kế ở LO-TRINH.md và SOAN-BAI.md mục 12 còn chờ anh duyệt.
+- Bài tập phải có dạng luyện được từ mới (28/12/2026).
+
 **Màn hình**
 - Leo từ thấp lên cao (26/12/2026): trong một núi, chặng chỉ mở khi mọi chặng bên dưới đã có ít nhất 1 sao; chặng đã có sao thì luôn mở. Mỗi núi tính riêng, em chọn núi nào trước cũng được. Bố mẹ xem từ xa thấy khoá như con nhưng vẫn xem trước được bài.
 - Cột bên phải bản đồ (26/12/2026): một khung gồm thẻ môn, núi đang leo, việc tiếp theo; dưới là câu cần ôn, chuỗi ngày, độ cao, quà. Nút mũi tên mở tấm "Chọn núi để leo". Thêm mạch, thêm môn thì cột vẫn cao như cũ, không xếp nút dọc xuống cột nữa.

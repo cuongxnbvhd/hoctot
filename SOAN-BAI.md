@@ -397,11 +397,38 @@ Mẫu: `noi-dung/van/lop-6/cd1.json`, đề có bài thơ thì xem `lop-7/cd6.js
 1. Một chuyện nhỏ dẫn vào chủ đề.
 2. Mười từ, chia ba, bốn nhịp, mỗi nhịp hai, ba thẻ: hình, chữ, phiên âm, nghĩa. Em nghe, nói theo, rồi che nghĩa đoán lại.
 3. Cặp âm của bài: nghe hai từ na ná nhau, em đoán khác ở đâu, rồi cô chỉ **miệng làm gì** (mở, chu, cắn lưỡi, rung cổ). Không giảng tên gọi của âm.
-4. Một câu đố nghe, rồi ba, bốn từ của bài ghép thành một câu thật.
+4. Một câu đố nghe, rồi ba, bốn từ của bài ghép thành một câu thật. Từ nào hay đi chung thì dạy cả cụm: do homework, không dạy riêng homework.
 
 **Ý b, ý c, ngữ pháp**: đủ sáu bước ở mục 2. Mỗi ý một luật, một **mẹo có tên** (danh sách ở LO-TRINH.md), một **câu mẫu** cho em thuộc. Bước "tự phát hiện" luôn là đặt hai câu cạnh nhau, đổi đúng một chỗ, hỏi em thấy gì. So với tiếng Việt: tiếng Việt thiếu chữ gì, thừa chữ gì, xếp khác ở đâu.
 
 Tên thì, tên từ loại gọi như sách (hiện tại đơn, tính từ), nhưng chỉ gọi sau khi em đã thấy. Không bắt thuộc công thức S + V + O.
+
+### Luyện từ mới
+
+Biết nghĩa lúc nghe cô giảng chưa phải là thuộc. Một từ phải leo đủ **năm nấc**, nấc sau khó hơn nấc trước:
+
+| Nấc | Em làm gì | Trong app |
+|---|---|---|
+| 1. Nghe ra | Nghe từ, chạm vào đúng hình | `chon` có `nghe`, đáp án là hình; từ không có hình thì đáp án là nghĩa |
+| 2. Nhận mặt | Nhìn hình hay nghĩa, chọn đúng từ trong bốn từ | `chon` |
+| 3. Nhớ mặt chữ | Xếp các chữ cái xáo trộn thành từ | **mới: `xep-chu`**, từ một tiếng, nhiều nhất 9 chữ cái |
+| 4. Tự viết | Nghe, rồi gõ lại cả từ | `go-chu` có `nghe` |
+| 5. Dùng được | Điền từ vào câu | `chon` hoặc `go-chu` |
+
+**Trong ý a**: mười câu một lượt, 3 dễ, 4 vừa, 3 nâng cao. Mười từ của chặng, từ nào cũng gặp ít nhất một lần.
+
+- Dễ: nghe chọn hình, nhìn hình chọn từ, `ghep` bốn từ với nghĩa.
+- Vừa: xếp chữ cái, nghe rồi viết, tìm âm khác, và **từ đi với từ** (play football, do homework, have lunch) hoặc tìm từ khác nhóm.
+- Nâng cao: điền từ vào câu; **điền từ trong khung vào đoạn văn** 30 đến 40 từ (**mới: `dien-khung`**, 5 từ, 3 chỗ trống, đề thật có dạng này); ghép mảnh thành một câu dùng từ mới.
+
+**Máy tự ra câu** cho bốn nấc đầu và câu `ghep`, lấy thẳng từ danh sách từ của chặng, mỗi lượt bốc từ khác. Người soạn chỉ viết tay các câu âm khác, từ đi với từ và nhóm nâng cao.
+
+**Gặp lại nhiều lần mới nhớ.** Mỗi từ là một mục trong lịch ôn sẵn có của app: đúng thì lên một nấc và hẹn 3, 7, 16, 35 ngày sau, sai thì về nấc 1, ngày mai gặp lại. Từ đến hẹn nằm chung ô "câu cần ôn" trên bản đồ, mỗi ngày nhiều nhất 8 từ, không thêm nút mới. Ngoài ra:
+
+- Ý b, ý c: ít nhất ba câu dùng từ của chính chặng ấy, một câu dùng từ của chặng trước.
+- Bài thi cuối núi: 4 trong 20 câu hỏi về từ.
+
+**Dễ hỏng ở đâu**: hai từ gần nghĩa hoặc cùng hình đứng chung bốn đáp án; câu điền hợp với hai từ trong khung; bốn đáp án mà chỉ một từ là danh từ nên đoán ra. Đáp án nhiễu lấy từ cùng chặng, cùng loại từ.
 
 ### Từ lạ
 
@@ -436,17 +463,18 @@ Từ lỗi thật của người Việt học tiếng Anh, mỗi lỗi một câ
 | Đọc rồi điền, đọc rồi chọn, trả lời ngắn | `bai` và `doc` như môn Văn, hỏi bằng `chon` hoặc `go-chu` | kn3 đến kn7 |
 | Viết thư, viết đoạn văn | `viet`, viết vào vở, bố mẹ chấm | kn8, kn9 |
 
-**Tám câu của một ý ngữ pháp**: 1 nghe chọn, 1 `chon` nhận ra đúng sai (dễ); 1 `ghep-cau`, 1 `go-chu`, 1 `tim-loi`, 1 `chon` cần nghĩ (vừa); 1 câu ghép với luật đã học ở chặng trước, 1 viết lại câu hoặc đọc đoạn hội thoại ngắn rồi điền (nâng cao). Ý a thay `tim-loi` bằng câu âm khác, thêm một câu `ghep` từ với nghĩa.
+**Tám câu của một ý ngữ pháp**: 1 nghe chọn, 1 `chon` nhận ra đúng sai (dễ); 1 `ghep-cau`, 1 `go-chu`, 1 `tim-loi`, 1 `chon` cần nghĩ (vừa); 1 câu ghép với luật đã học ở chặng trước, 1 viết lại câu hoặc đọc đoạn hội thoại ngắn rồi điền (nâng cao). Mười câu của ý a ghi ở phần "Luyện từ mới".
 
 Đề bài viết bằng tiếng Việt ở núi 1 đến 4. Núi 5 viết bằng tiếng Anh như đề thật, kèm nghĩa ở lần gặp đầu.
 
 ### Cách viết trong file (dự kiến)
 
 ```
-nhịp giảng   "tu": [{ "c": "ruler", "am": "/ˈruːlə/", "n": "thước kẻ", "tranh": "📏" }]     thẻ từ, mỗi nhịp 2, 3 thẻ
+nhịp giảng   "tu": [{ "c": "ruler", "am": "/ˈruːlə/", "n": "thước kẻ", "tranh": "📏" }]     thẻ từ, mỗi nhịp 2, 3 thẻ; máy cũng ra câu luyện từ ở đây
              "nghe": ["He plays football."]                                               giọng Anh đọc sau lời cô, dòng ấy trên bảng có loa
 câu hỏi      "nghe": "A: Is this your bag?\nB: No, it's Nam's."                           A và B là hai giọng
              { "dang": "go-chu", "cau_go": "My brother ___ TV.", "goc": "watch", "dap": ["watches"] }
+             { "dang": "dien-khung", "khung": ["uniform", "lunch", "ruler", "library", "homework"], "doan": "Hà wears her school ___ every day...", "dap": ["uniform", "lunch", "homework"] }
              { "dang": "tim-loi", "trong_cau": ["[Nam and Hà]", "[plays]", "badminton", "[on Sundays]"], "sai": 1, "sua": "play" }
              { "dang": "ghep-cau", "goc": "Nam is taller than Minh.", "san": "Minh", "manh": ["is", "shorter", "than", "Nam"] }
 mọi nơi      __ea__ gạch chân        [play] tiếng Anh trong lời cô

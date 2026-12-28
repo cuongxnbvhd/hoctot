@@ -10,4 +10,7 @@
     { "id": "ca7", "lop": 8, "ten": "Hỏi cho ra chuyện", "file": "lop-8/ca7.json" },
     { "id": "ca8", "lop": 8, "ten": "Bao lâu một lần?", "file": "lop-8/ca8.json" },
     { "id": "ca9", "lop": 8, "ten": "Thích, muốn, biết làm", "file": "lop-8/ca9.json" }
+  ] }, { "id": "nguoi-vat", "ten": "Người và vật", "dich": "Đỉnh So sánh lớp 8",
+  "chang": [
+    { "id": "nv1", "lop": 6, "ten": "Đếm được hay không?", "file": "lop-6/nv1.json" }
   ] } ] }

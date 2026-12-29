@@ -10,11 +10,16 @@
 //                             "diem: -x + 6" là câu chọn toạ độ các giao điểm
 //                             câu có m: để trống là hỏi m, hoặc dem, tong, max, min trên các số m nguyên
 // Rồi mọi dòng gợi ý, lời giải, bước giải có Δ, x₁, x₂, x đều được thay số vào mà xét. Câu lời văn dùng "pt" thì phần kiem-tra-bpt.mjs lo đáp số, ở đây chỉ xét thêm các dòng tính Δ.
-import { bang, boQua, cacBien, chia, cong, dau, doc, dungKhong, nhan, ps, raChuoi, soSanh, tinh, tru } from '../app/cong-thuc.js';
+import { bang, boQua, cacBien, chia, cong, dau, doc as docMoi, nhan, ps, raChuoi, soSanh, tinh, tru } from '../app/cong-thuc.js';
 import { congThucTrong, noiDung } from '../app/tao-cau.js';
 
 const KY_HIEU = /delta|x_[12]|phay\(/;
 const HE_SO = /~a = [^$]*\$[^$]*\$~b = /;      // dòng kể hệ số: $~a = 2$, $~b = -5$, ...
+// Một dòng giải có m phải thử với mấy trăm giá trị m, nên công thức nào đọc rồi thì nhớ lại
+const nhoDoc = new Map();
+const doc = (s) => { if (!nhoDoc.has(s)) { if (nhoDoc.size > 2000) nhoDoc.clear(); nhoDoc.set(s, docMoi(s)); } return nhoDoc.get(s); };
+const SO_SANH = { '=': (h) => h === 0, '!=': (h) => h !== 0, '<': (h) => h < 0, '>': (h) => h > 0, '<=': (h) => h <= 0, '>=': (h) => h >= 0 };
+const dungKhong = (q, bien) => { const n = doc(q); if (n.k !== 'qh') throw new Error('điều kiện phải có dấu so sánh'); const g = n.ve.map((x) => tinh(x, bien)); return n.dau.every((d, i) => SO_SANH[d](soSanh(g[i], g[i + 1]))); };
 const so = (n) => ps(n), AN = /^[xtuvyz]$/;
 const thuTinh = (f, neu = null) => { try { return f(); } catch (e) { if (boQua(e) || /có căn|chưa có giá trị|căn chồng|nhiều căn/.test(e.message)) return neu; throw e; } };
 const tachHai = (p) => { const n = doc(p); return n.k === 'qh' && n.dau.length === 1 && n.dau[0] === '=' && n.ve.every(Boolean) ? n.ve : n.k === 'qh' ? null : [n, doc('0')]; };
@@ -91,7 +96,8 @@ function noiDung2(s, e, an) {
 const giaTriChu = (s) => { const t = [...('' + s).split('$')].filter((_, i) => i % 2); const p = t.length ? t[0].replace(/^\s*~/, '') : (/^-?[\d,/]+/.exec(('' + s).trim()) || [])[0]; if (!p || t.length > 1) return null; const n = thuDoc(p); if (!n) return null; const c = n.k === 'qh' ? n.ve[n.ve.length - 1] : n; return cacBien(c).size ? null : thuTinh(() => tinh(c)); };
 
 // ---------- Có tham số m ----------
-const LUOI = (() => { const k = []; for (let d = 1; d <= 6; d++) for (let t = -40 * d; t <= 40 * d; t++) { const x = ps(t, d); if (Number(x.m) === d) k.push(x); } return k; })();
+// Các giá trị m để thử: từ -40 đến 40, mẫu 1 và 2; riêng khoảng từ -10 đến 10 thì dày hơn, mẫu tới 6
+const LUOI = (() => { const k = []; for (let d = 1; d <= 6; d++) const xa = d > 2 ? 10 : 40; for (let t = -xa * d; t <= xa * d; t++) { const x = ps(t, d); if (Number(x.m) === d) k.push(x); } return k; })();
 const nhoM = new Map();
 function giaiM(pt, dks, an) {
   const ma = pt + '|' + dks; if (nhoM.has(ma)) return nhoM.get(ma);

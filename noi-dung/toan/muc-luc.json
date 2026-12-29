@@ -189,6 +189,25 @@
       ]
     },
     {
+      "id": "parabol",
+      "ten": "Parabol, phương trình bậc hai",
+      "dich": "Đỉnh Bậc hai lớp 9",
+      "thi": { "id": "thi-pb", "file": "thi/thi-pb.json" },
+      "chuong": "Chương VI",
+      "ki": 2,
+      "chang": [
+        { "id": "pb1", "lop": 9, "ten": "Hàm số y = ax²", "file": "lop-9/pb1.json" },
+        { "id": "pb2", "lop": 9, "ten": "Vẽ parabol", "file": "lop-9/pb2.json" },
+        { "id": "pb3", "lop": 9, "ten": "Phương trình bậc hai dễ", "file": "lop-9/pb3.json" },
+        { "id": "pb4", "lop": 9, "ten": "Công thức nghiệm", "file": "lop-9/pb4.json" },
+        { "id": "pb5", "lop": 9, "ten": "Định lí Viète, nhẩm nghiệm", "file": "lop-9/pb5.json" },
+        { "id": "pb6", "lop": 9, "ten": "Biểu thức của hai nghiệm", "file": "lop-9/pb6.json" },
+        { "id": "pb7", "lop": 9, "ten": "Hình học, tìm số, lớn nhất", "file": "lop-9/pb7.json" },
+        { "id": "pb8", "lop": 9, "ten": "Bài toán phần trăm, lãi", "file": "lop-9/pb8.json" },
+        { "id": "pb9", "lop": 9, "ten": "Chuyển động, năng suất", "file": "lop-9/pb9.json" }
+      ]
+    },
+    {
       "id": "tan-so",
       "ten": "Tần số và xác suất",
       "dich": "Đỉnh Xác suất lớp 9",

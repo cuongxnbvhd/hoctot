@@ -15,6 +15,7 @@ import { vePhang } from './hinh-phang.js';
 import { BIEU_DO } from './bieu-do.js';
 import { mienTruc } from './truc-so.js';
 import { HINH_TAN_SO } from './hinh-tan-so.js';
+import { laParabol, netParabol } from './hinh-parabol.js';
 
 const so = (s, bien) => { const g = tinh(String(s), bien); return Number(g.t) / Number(g.m); };
 const am = (x) => String(x).replace('-', '−').replace('.', ',');
@@ -46,6 +47,7 @@ const LOAI = {
       + `<path class="mui" d="M${rong} ${Y(0)}l-14 -7v14zM${X(0)} 0l-7 14h14z"/>` + chuSo(rong - 8, Y(0) - 11, 'x', 'ten') + chuSo(X(0) + 14, 15, 'y', 'ten') + chuSo(X(0) - 11, Y(0) + 21, 'O', 'ten');
     // Đường thẳng: tính ở hai đầu rồi cắt cho vừa khung
     (d.duong || []).forEach((k, i) => {
+      if (laParabol(k.ham)) { ve += `<path class="duong d${i}" d="${netParabol((x) => tri(k, x), X, Y, [x0 - bx / 2, x1 + bx / 2], [y0 - by / 2, y1 + by / 2])}"/>`; return; }
       const b = tri(k, 0), a = tri(k, 1) - b;
       let [t, s] = [k.tu ?? x0 - bx / 2, x1 + bx / 2];
       if (a) { const [u, v] = [(y0 - by / 2 - b) / a, (y1 + by / 2 - b) / a].sort((p, q) => p - q); t = Math.max(t, u); s = Math.min(s, v); }
@@ -57,7 +59,7 @@ const LOAI = {
     diem.forEach((p) => { if (p.giong) ve += net('giong', X(p.x), Y(0), X(p.x), Y(p.y)) + net('giong', X(0), Y(p.y), X(p.x), Y(p.y)); });
     diem.forEach((p) => { ve += `<circle cx="${X(p.x)}" cy="${Y(p.y)}" r="7"/>`; });
     const nhan = (x, y, t, ben, lop = '') => t && chu(`span.hv-ten.${ben}${lop}`, t, { style: `left:${X(x) / rong * 100}%;top:${Y(y) / cao * 100}%` });
-    return h('div.hv-toado', { style: `--rong:${rong / 40};--cao:${cao / 40};aspect-ratio:${rong}/${cao}` }, h('div', { html: `<svg viewBox="0 0 ${rong} ${cao}">${ve}</svg>` }),
+    return h('div.hv-toado', { style: `--rong:${rong / 40};--cao:${cao / 40};${d.cao ? `--cao-nhat:${d.cao}px;` : ''}aspect-ratio:${rong}/${cao}` }, h('div', { html: `<svg viewBox="0 0 ${rong} ${cao}">${ve}</svg>` }),
       diem.map((p) => nhan(p.x, p.y, p.nhan, p.ben || 'phai')), (d.duong || []).map((k, i) => nhan(k.tai ?? x1, tri(k, k.tai ?? x1), k.nhan, k.ben || (tri(k, 1) > tri(k, 0) ? 'duoi' : 'phai'), '.d' + i)      /* đường đi lên thì nhãn nằm dưới, khỏi đè lên đường */),
       dung.map((k, i) => nhan(k.x, k.tai ?? y1, k.nhan, k.ben || 'phai', '.d' + ((d.duong || []).length + i))));
   },

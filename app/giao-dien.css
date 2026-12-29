@@ -74,6 +74,7 @@ button:disabled { cursor: default; }
 .ct-dau { margin: 0 .24em; }
 .ct-am { margin-right: .06em; }
 .ct-chu { font-family: var(--chu); font-size: .84em; }
+.ct sub { font-size: .68em; line-height: 0; vertical-align: -.22em; margin-left: .04em; }
 .ct sup { font-size: .68em; line-height: 0; vertical-align: .52em; margin-left: .06em; }
 .ct-ps { display: inline-flex; flex-direction: column; vertical-align: middle; text-align: center; margin: 0 .12em; font-size: .94em; line-height: 1.16; }
 .ct-tu { border-bottom: .075em solid; padding: 0 .22em .06em; } .ct-mau { padding: .08em .22em 0; }

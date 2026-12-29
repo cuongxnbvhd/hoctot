@@ -227,7 +227,7 @@
                 "ten": "Bài giải",
                 "mau": [
                   [
-                    "a) Vì $x - 9 = (sqrt(x) - 3)(sqrt(x) + 3)$ nên mẫu chung là $x - 9$.\n$~A = (sqrt(x) * (sqrt(x) + 3) + 2sqrt(x) * (sqrt(x) - 3) - (3x + 9))/(x - 9)$\nTử là: $x + 3sqrt(x) + 2x - 6sqrt(x) - 3x - 9 = -3sqrt(x) - 9$",
+                    "a) Vì $x - 9 = (sqrt(x) - 3)(sqrt(x) + 3)$ nên mẫu chung là $x - 9$.\nQuy đồng: $sqrt(x) * (sqrt(x) + 3) = x + 3sqrt(x)$ và $2sqrt(x) * (sqrt(x) - 3) = 2x - 6sqrt(x)$.\n$~A = (x + 3sqrt(x) + 2x - 6sqrt(x) - 3x - 9)/(x - 9)$\nTử gom lại là: $-3sqrt(x) - 9$",
                     "Đặt $-3$ làm nhân tử chung: $-3sqrt(x) - 9 = -3(sqrt(x) + 3)$.\n$~A = (-3(sqrt(x) + 3))/((sqrt(x) - 3)(sqrt(x) + 3))$\nVậy $~A = (-3)/(sqrt(x) - 3)$.",
                     "b) Khi $~x = 25$ (thoả mãn điều kiện) thì $sqrt(25) = 5$.\nKhi $~x = 25$ thì $~A = (-3)/(5 - 3) = -3/2$.",
                     "c) $A$ nguyên khi $sqrt(x) - 3$ là ước của 3: $1$; $-1$; $3$; $-3$.\n$sqrt(x)$ bằng $4$; $2$; $6$; $0$, không có số âm nào.\n$x$ bằng 16; 4; 36; 0, đều thoả mãn điều kiện.\nVậy $x$ là 0; 4; 16; 36."

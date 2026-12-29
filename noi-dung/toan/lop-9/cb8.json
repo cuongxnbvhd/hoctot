@@ -153,8 +153,8 @@
           {
             "ten": "Rút gọn đến cùng",
             "diem": 0.5,
-            "dat": "Phân tích tử thành tích, rút gọn ngoặc chung, ra đúng kết quả của bài mẫu. Con làm cách khác mà đúng thì vẫn đạt. Đúng cách mà nhầm một chỗ thì cho một nửa.",
-            "chua": "Dừng ở phân thức chưa rút gọn, hoặc gạch từng số hạng.",
+            "dat": "Phân tích tử thành tích, rút gọn ngoặc chung, ra đúng kết quả của bài mẫu. Con làm cách khác mà đúng thì vẫn đạt. Đúng cách mà nhầm một chỗ, hoặc dừng ở phân thức chưa gọn hết, thì cho một nửa.",
+            "chua": "Gạch từng số hạng khi tử và mẫu còn là tổng, hiệu.",
             "khen": "Con rút gọn đến cùng, kết quả rất gọn.",
             "sua": "Con đặt nhân tử chung ở tử rồi gạch ngoặc giống nhau.",
             "sua_ngan": "bước rút gọn"

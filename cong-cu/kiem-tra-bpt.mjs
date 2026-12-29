@@ -162,7 +162,8 @@ export function soatBpt(c, loi) {
   const g = gocBpt(c);
   if (!g) return null;
   const hoiDk = DKXD.test(c.de), nguoc = /\*\*(?:không|sai)\*\*/i.test(c.de);
-  const soat = (ds, ten) => (ds || []).forEach((s) => { if (typeof s !== 'string') return; s.split('\n').forEach((d) => { const t = dongSai(d, g); if (t) loi(`${ten}: ${t}`); }); });
+  const gLoi = hoiDk && g.k === 'pt' ? { ...g, ds: g.cam, loai: [], mu: false } : g; // đề hỏi điều kiện thì lời giải tìm những số bị loại
+  const soat = (ds, ten) => (ds || []).forEach((s) => { if (typeof s !== 'string') return; s.split('\n').forEach((d) => { const t = dongSai(d, gLoi); if (t) loi(`${ten}: ${t}`); }); });
   soat(c.goi_y, 'gợi ý'); soat(c.giai, 'lời giải');
   if (g.k === 'pt' && !hoiDk && c.dang !== 'sap-xep' && !c.pt && c.giai && dongThieu(c.giai.join(' '), g)) loi(`lời giải chưa kể đủ nghiệm ${chuGoc(g)}`);
   if (c.hinh && c.hinh.mien && g.k === 'bpt' && !g.tuHinh) { const m = bienMien(c.hinh.mien); if (!cungKhoang({ lo: m.loPs, hi: m.hiPs, loLay: m.loLay, hiLay: m.hiLay }, g.kh)) loi(`miền tô trên trục số (${c.hinh.mien}) khác nghiệm ${chuGoc(g)}`); }

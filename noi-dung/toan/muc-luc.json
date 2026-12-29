@@ -127,7 +127,8 @@
       "ki": 1,
       "chang": [
         { "id": "bp1", "lop": 9, "ten": "Phân tích nhân tử", "file": "lop-9/bp1.json" },
-        { "id": "bp2", "lop": 9, "ten": "Phương trình tích", "file": "lop-9/bp2.json" }
+        { "id": "bp2", "lop": 9, "ten": "Phương trình tích", "file": "lop-9/bp2.json" },
+        { "id": "bp3", "lop": 9, "ten": "Phương trình có ẩn ở mẫu", "file": "lop-9/bp3.json" }
       ]
     }
   ]

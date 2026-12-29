@@ -6,6 +6,7 @@
 // - Phương trình (viết có dấu ~) được giải ra nghiệm: đáp số phải là nghiệm, đáp án nhiễu thì không; các dòng của
 //   một bài giải phải cùng nghiệm, trừ dòng ghi là sai. Bài lời văn thì ghi thêm "pt" (xem SOAN-BAI.md).
 // - Hệ phương trình, phương trình hai ẩn: máy giải ra nghiệm rồi soát đáp án, lời giải, từng ý đúng sai, xem kiem-tra-he.mjs.
+// - Căn bậc hai, căn bậc ba: tính chính xác, đọc cả điều kiện của chữ ghi trong đề, xem kiem-tra-can.mjs.
 // - Hàm số: đề có $~y = 2x - 1$ (hoặc ghi "ham") thì máy thay toạ độ điểm, thay x vào hàm số rồi so với đáp án.
 // - Hình phẳng: đo lại trên hình mọi số đo góc, độ dài, dấu bằng nhau, vuông góc, song song. Trên hình có dấu "?" hoặc chữ x
 //   thì đo luôn chỗ ấy rồi so với đáp số của câu điền số.
@@ -14,7 +15,7 @@
 import { readFileSync, existsSync } from 'node:fs';
 import { dirname, join } from 'node:path';
 import { fileURLToPath } from 'node:url';
-import { bang, cacBien, doc, luonBang, ps, raChuoi, raThapPhan, tinh, veCongThuc } from '../app/cong-thuc.js';
+import { bang, cacBien, doc, gan, luonBang, ps, raChuoi, raThapPhan, soSanh, tinh, veCongThuc } from '../app/cong-thuc.js';
 import { cacDiem, cacDoan, cacNet, dai, gocDo, lech, tru as hieu2 } from '../app/hinh-phang.js';
 import { soTrenHinh, CHO_MEO } from '../app/bieu-do.js';
 import { cacBan, taoCau, noiDung, congThucTrong, loiCua } from '../app/tao-cau.js';
@@ -22,6 +23,7 @@ import { cachGhep, cauGhep } from '../app/cau-chu.js';
 import { tuCuaY } from '../app/luyen-tu.js';
 import { boAnh, dangAnh, soatAnh } from './kiem-tra-anh.mjs';
 import { soatBang, soatGhep, soatHe, soatY } from './kiem-tra-he.mjs';
+import { coCan, dieuKien, dkDung, ganDung, soatCan, soatYCan, thieuDk } from './kiem-tra-can.mjs';
 
 const goc = join(dirname(fileURLToPath(import.meta.url)), '..');
 const nd = (f) => join(goc, 'noi-dung', f);
@@ -41,8 +43,8 @@ const DIEM = /\(([^();$]+);([^();$]+)\)/;                                       
 const TRUONG = {
   chang: ['id', 'ten', 'lop', 'sgk', 'mo_ta', 'y'], y: ['id', 'ten', 'giang', 'ghi_nho', 'cau', 'viet', 'bai'], bai: ['ten', 'tg', 'nguon', 'tho', 'doan', 'chu'],
   viet: ['theo', 'ghep', 'hoi', 'khung', 'goi_y', 'soat', 'hai_bai', 'uu_tien', 'muc', 'de'], bai_dai: ['toan', 'theo', 'hoi', 'chon', 'mau_doc', 'phan', 'soat', 'uu_tien', 'muc', 'de'], phan: ['ten', 'y', 'nhap', 'khung', 'goi_y'], khung: ['ten', 'viec', 'dau'], muc: ['ten', 'diem', 'dat', 'chua', 'khen', 'sua', 'sua_ngan'], de: ['hoi', 'doc', 'phan', 'phe', 'pt'], phe: ['ten', 'mau', 'li', 'thua'], li: ['c', 'manh', 'thua', 'cach'], hai_bai: ['hoi', 'chung', 'that', 'khen', 'nhac'],
-  nhip: ['noi', 'bang', 'cot', 'hinh', 'xoa', 'dang', 'cho', 'nghiem', 'chon', 'doan', 'dap', 'dung', 'khen', 'khen_lai', 'sua', 'toi_gian', 'tieng', 'tieng_dap', 'tieng_khen', 'tieng_khen_lai', 'tieng_sua', 'tu', 'nghe', 'giau', 'noi_theo'],
-  cau: ['id', 'dang', 'muc', 'khac', 'de', 'hinh', 'goi_y', 'giai', 'tham', 'voi', 'pt', 'hoi', 'nghiem', 'ham', 'qua', 'so_hinh', 'doc', 'nghe'],
+  nhip: ['noi', 'bang', 'cot', 'hinh', 'xoa', 'dang', 'cho', 'nghiem', 'chon', 'doan', 'dap', 'dung', 'khen', 'khen_lai', 'sua', 'toi_gian', 'tieng', 'tieng_dap', 'tieng_khen', 'tieng_khen_lai', 'tieng_sua', 'tu', 'nghe', 'giau', 'noi_theo', 'dk'],
+  cau: ['id', 'dang', 'muc', 'khac', 'de', 'hinh', 'goi_y', 'giai', 'tham', 'voi', 'pt', 'hoi', 'nghiem', 'ham', 'qua', 'so_hinh', 'doc', 'nghe', 'dk', 'tap'],
   chon: ['dung', 'nhieu', 'bang', 'loa'], 'go-chu': ['cau_go', 'goc', 'dap', 'vi'], 'dien-khung': ['khung', 'doan', 'dap'], dien: ['dap', 'kieu', 'toi_gian', 'truoc', 'don_vi', 'nhan'], 'dung-sai': ['cac_y'], 'sap-xep': ['buoc'], ghep: ['cap'], 'tim-loi': ['dong', 'sai', 'sua', 'vi', 'khong_kiem', 'trong_cau'], 'ghep-cau': ['manh', 'thua', 'cach', 'goc', 'san', 'cuoi'],
 };
 const IT_NHAT_TU = [0, 2, 2];   // ý "Từ và âm" của môn Tiếng Anh: máy ra phần còn lại từ danh sách từ
@@ -94,6 +96,7 @@ export function soat(chi = []) {
 
   // Hàm số đang nói tới: "f(3)" trong công thức được thay bằng giá trị của nó để soát như số thường
   let ham = null;
+  let dk = [];      // điều kiện của chữ đang có hiệu lực, như ["x >= 0", "x != 4"]
   const thayHam = (p) => (ham ? p.replace(/f\(((?:[^()]|\([^()]*\))*)\)/g, (_, a) => `(${ham.replace(/x/g, `(${a})`)})`) : p);
   const nhoHam = (s) => { for (const m of ('' + s).matchAll(DINH_NGHIA)) if (!/[?']/.test(m[1])) ham = m[1]; };
   const tai = (h, x) => tinh(h, { x: typeof x === 'object' ? x : tinh(x) });
@@ -105,6 +108,7 @@ export function soat(chi = []) {
     if (manh.length % 2 === 0) loi.add(`${noi}: lẻ dấu $: ${s}`);
     manh.filter((_, i) => !(i % 2)).join('').replace(/_{3,}/g, ' ').split('\n').forEach((d) => { for (const k of ['**', '~~', '__']) if (d.split(k).length % 2 === 0) loi.add(`${noi}: dấu ${k} phải mở và đóng trên cùng một dòng: ${d}`); });
     let cuoi = null;
+    const dong = (i) => { let v = 0; for (let k = 0; k < i; k += 2) v += manh[k].split('\n').length - 1; return v; }, cacDong = s.split('\n');
     manh.forEach((p, i) => {
       if (!(i % 2)) return;
       soCT++;
@@ -116,16 +120,16 @@ export function soat(chi = []) {
       if (/^\s*~/.test(p) || p.includes('?') || p.includes("'")) return;
       if (/f\(/.test(p)) { if (!ham || p.replace(/f\(/g, '').includes('f')) return; n = doc(thayHam(p)); }
       if (n.k !== 'qh') { cuoi = n; return; }
-      const ve = n.ve[0] === null ? [cuoi || truoc, ...n.ve.slice(1)] : n.ve;
+      const ve = n.ve[0] === null ? [cuoi || truoc, ...n.ve.slice(1)] : n.ve, dkNay = dkDung(dk, cacDong[dong(i)] || '');
       n.dau.forEach((d, k) => {
         if (!ve[k] || !ve[k + 1]) return;
         try {
-          if (d === '=' && !luonBang(ve[k], ve[k + 1])) loi.add(`${noi}: hai vế KHÔNG bằng nhau: ${p}`);
-          if (d === '!=' && luonBang(ve[k], ve[k + 1])) loi.add(`${noi}: hai vế lại bằng nhau: ${p}`);
-          if (d === '~=') { const a = tinh(ve[k]), b = tinh(ve[k + 1]), t = Number(a.t * b.m) / Number(b.t * a.m); if (Math.abs(t - 1) > 0.06) loi.add(`${noi}: hai vế không gần bằng nhau: ${p}`); }
+          if (d === '=' && !luonBang(ve[k], ve[k + 1], dkNay)) loi.add(`${noi}: hai vế KHÔNG bằng nhau: ${p}`);
+          if (d === '!=' && luonBang(ve[k], ve[k + 1], dkNay)) loi.add(`${noi}: hai vế lại bằng nhau: ${p}`);
+          if (d === '~=') { const a = tinh(ve[k]), b = tinh(ve[k + 1]), t = gan(a) / gan(b); if (a.can && !ganDung(a, b, p.split('~=').pop())) loi.add(`${noi}: làm tròn sai: ${p}`); else if (Math.abs(t - 1) > 0.06) loi.add(`${noi}: hai vế không gần bằng nhau: ${p}`); }
           if ('<=>='.includes(d) && d !== '=' ) {
-            const a = tinh(ve[k]), b = tinh(ve[k + 1]), h = a.t * b.m - b.t * a.m;
-            if (!{ '<': h < 0n, '>': h > 0n, '<=': h <= 0n, '>=': h >= 0n }[d]) loi.add(`${noi}: so sánh sai: ${p}`);
+            const h = soSanh(tinh(ve[k]), tinh(ve[k + 1]));
+            if (!{ '<': h < 0, '>': h > 0, '<=': h <= 0, '>=': h >= 0 }[d]) loi.add(`${noi}: so sánh sai: ${p}`);
           }
         } catch (e) { if (!/chưa có giá trị/.test(e.message)) loi.add(`${noi}: "${p}": ${e.message}`); }
       });
@@ -315,7 +319,7 @@ export function soat(chi = []) {
     v.de.forEach((d, i) => {
       const o = `${noi} đề ${i + 1}`, phan = d.phan || v.phan; co(d, 'de', o); if (d.phan) bo(d.phan, o); if (typeof d.doc === 'string') chuoi(d.doc, o + ' bài đọc');
       if (!phan) return loi.add(`${o}: thiếu "phan"`);
-      if (v.toan) { const mau = d.phe[0].mau[0]; mau.forEach((s) => s.split('\n').forEach((x) => chuoi(x, o + ' bài giải mẫu'))); if (soatHe({ dang: '', de: '', pt: d.pt, giai: mau }, (t) => loi.add(`${o}: ${t}`)) === null) xem.push([noi.split('/')[0], `${o}: máy không soát được bài giải mẫu, tự làm lại bằng tay`]); }
+      if (v.toan) { const mau = d.phe[0].mau[0]; dk = dieuKien(d.doc); day(mau.flatMap((s) => s.split('\n')), o + ' bài giải mẫu'); dk = []; if (soatHe({ dang: '', de: '', pt: d.pt, giai: mau }, (t) => loi.add(`${o}: ${t}`)) === null) xem.push([noi.split('/')[0], `${o}: máy không soát được bài giải mẫu, tự làm lại bằng tay`]); }
       if (d.phe.length > 1 && !(v.hoi || [])[0]) loi.add(`${o}: có nhiều phe mà thiếu câu hỏi chọn phe`);
       const nhap = phan.filter((p) => !p.y && p.nhap).length; if (nhap && nhap < phan.filter((p) => !p.y).length) loi.add(`${o}: đoạn thì có câu gợi dàn ý "nhap", đoạn thì không`);
       d.phe.forEach((p) => {
@@ -336,9 +340,11 @@ export function soat(chi = []) {
       Object.values(c.vi || {}).forEach((s) => s && chuoi(s, noi + ' vì sao sai')); dangAnh(c, (t) => loi.add(`${noi}: ${t}`));
       return false;
     }
+    dk = [...dieuKien(c.de), ...(c.dk || '').split(';').map((x) => x.trim()).filter(Boolean)];
+    const can = soatCan(c, dk, (t) => loi.add(`${noi}: ${t}`), (t) => xem.push([noi.split('/')[0], `${noi}: ${t}`]));
     const tren = c.hinh && c.hinh.loai === 'phang' && c.dang === 'dien' ? phang(c.hinh, noi) : {}, doDuoc = tren.g ?? tren.d, dap = c.dang === 'dien' && c.kieu !== 'cap' && Number(raThapPhan(tinh(c.dap)).replace(',', '.'));
     if (doDuoc !== undefined && Math.abs(doDuoc - dap) > (tren.g ? 0.6 : 0.012 * dap)) loi.add(`${noi}: đáp số ${c.dap} mà đo trên hình được ${doDuoc.toFixed(2)}`);
-    const he = soatHe(c, (t) => loi.add(`${noi}: ${t}`)), daSoat = soatHam(c, noi) || doDuoc !== undefined || soatSoHinh(c, noi) || !!he, laPT = he !== null && (c.pt || /he\(/.test(c.de)) ? he : soatNghiem(c, noi) || !!he, oTai = TAI.exec(c.de), taiSo = oTai && { [oTai[1]]: tinh(oTai[2]) };
+    const he = soatHe(c, (t) => loi.add(`${noi}: ${t}`)), daSoat = !!can || soatHam(c, noi) || doDuoc !== undefined || soatSoHinh(c, noi) || !!he, laPT = can !== null ? !!can : he !== null && (c.pt || /he\(/.test(c.de)) ? he : soatNghiem(c, noi) || !!he, oTai = TAI.exec(c.de), taiSo = oTai && { [oTai[1]]: tinh(oTai[2]) };
     chuoi(c.de, noi + ' đề'); hinh(c.hinh, noi);
     day(c.goi_y, noi + ' gợi ý'); day(c.giai, noi + ' lời giải');
     if (!c.giai || !c.giai.length) loi.add(`${noi}: thiếu lời giải`);
@@ -347,12 +353,13 @@ export function soat(chi = []) {
       ds.forEach((x) => chuoi('' + x, noi + ' lựa chọn'));
       c.nhieu.forEach((x) => x.vi && chuoi(x.vi, noi + ' vì sao sai'));
       if (new Set(ds).size < ds.length) loi.add(`${noi}: hai lựa chọn giống nhau`);
-      if (c.bang) ds.forEach((x, i) => { const ct = congThucTrong(x) || (/^-?\d+$/.test(x) ? x : null); if (ct && luonBang(ct, c.bang) !== (i === 0)) loi.add(`${noi}: lựa chọn "${x}" ${i ? 'cũng đúng' : 'KHÔNG đúng'}`); });
+      if (c.bang) ds.forEach((x, i) => { const ct = congThucTrong(x) || (/^-?\d+$/.test(x) ? x : null); if (ct && luonBang(ct, c.bang, dk) !== (i === 0)) loi.add(`${noi}: lựa chọn "${x}" ${i ? 'cũng đúng' : 'KHÔNG đúng'}`); });
     } else if (c.dang === 'dung-sai') {
       if ((c.cac_y || []).length !== 4 || c.cac_y.some((y) => !y.c || !y.vi || typeof y.dung !== 'boolean')) loi.add(`${noi}: "cac_y" phải có bốn ý, ý nào cũng đủ "c", "dung" (true hoặc false) và "vi"`);
       if (new Set(c.cac_y.map((y) => y.dung)).size < 2) loi.add(`${noi}: bốn ý không được cùng đúng hay cùng sai`);
       c.cac_y.forEach((y, i) => { truong(y, ['c', 'dung', 'vi', 'kt'], `${noi} ý ${'abcd'[i]}`); chuoi(y.c, `${noi} ý ${'abcd'[i]}`); chuoi(y.vi, `${noi} ý ${'abcd'[i]} vì sao`); });
       ham = null;
+      if (coCan(c)) return soatYCan(c, dk, (t) => loi.add(`${noi}: ${t}`));
       return he === null ? soatY(c, null, (t) => loi.add(`${noi}: ${t}`)) : he;
     } else if (c.dang === 'dien' && c.kieu === 'cap') {
       const g = c.dap.split(';'); if (g.length !== 2 || g.some((x) => !/^-?(?=(?:,?\d){1,6}$)\d+(,\d+)?$/.test(raThapPhan(tinh(x))))) loi.add(`${noi}: đáp số "${c.dap}" phải là hai số gõ được, cách nhau dấu ;`);
@@ -361,9 +368,9 @@ export function soat(chi = []) {
       const g = tinh(c.dap);
       if (c.kieu !== 'phan-so' && !/^-?(?=(?:,?\d){1,6}$)\d+(,\d+)?$/.test(raThapPhan(g))) loi.add(`${noi}: đáp số ${raThapPhan(g)} không gõ được bằng ô số`);
       const m = /\$~([^$]*\?[^$]*)\$/.exec(c.de);
-      if (m) { const thu = m[1].replace('?', `(${c.dap})`); const n = doc(thu); if (n.k === 'qh' && n.dau[0] === '=' && !luonBang(n.ve[0], n.ve[1])) loi.add(`${noi}: điền ${c.dap} vào thì sai: ${m[1]}`); }
+      if (m) { const thu = m[1].replace('?', `(${c.dap})`); const n = doc(thu); if (n.k === 'qh' && n.dau[0] === '=' && !luonBang(n.ve[0], n.ve[1], dk)) loi.add(`${noi}: điền ${c.dap} vào thì sai: ${m[1]}`); }
       const t = DE_TINH.exec(c.de);
-      if (t && !luonBang(t[1], c.dap)) loi.add(`${noi}: đáp số ${c.dap} khác kết quả của ${t[1]}`);
+      if (t && !luonBang(t[1], c.dap, dk)) loi.add(`${noi}: đáp số ${c.dap} khác kết quả của ${t[1]}`);
       const gt = GIA_TRI.exec(c.de);
       if (gt && !bang(tinh(gt[1], taiSo), g)) loi.add(`${noi}: đáp số ${c.dap} khác giá trị của ${gt[1]}`);
     } else if (c.dang === 'sap-xep') {
@@ -375,14 +382,14 @@ export function soat(chi = []) {
         const x = thayHam(congThucTrong(a) || ''), y = thayHam(congThucTrong(b2) || ''), d = DIEM.exec(b2), h = [...a.matchAll(DINH_NGHIA)][0];
         if (h && d) { if (bang(tai(h[1], d[1]), tinh(d[2])) !== (i === j)) loi.add(`${noi}: ${a} và ${b2} ${i === j ? 'KHÔNG hợp nhau' : 'cũng ghép được'}`); return; }
         if (/[;=]/.test('' + x + y)) return;
-        if (x && y && (taiSo ? bang(tinh(x, taiSo), tinh(y, taiSo)) : luonBang(x, y)) !== (i === j)) loi.add(`${noi}: ${a} và ${b2} ${i === j ? 'KHÔNG bằng nhau' : 'cũng ghép được'}`);
+        if (x && y && (taiSo ? bang(tinh(x, taiSo), tinh(y, taiSo)) : luonBang(x, y, dk)) !== (i === j)) loi.add(`${noi}: ${a} và ${b2} ${i === j ? 'KHÔNG bằng nhau' : 'cũng ghép được'}`);
       }));
     } else if (c.dang === 'tim-loi') {
       c.dong.forEach((d) => { const m = congThucTrong(d); if (m) doc(m); });
       chuoi(c.sua, noi + ' sửa', congThucTrong(c.dong[c.sai - 1]) && doc(congThucTrong(c.dong[c.sai - 1]).replace(/^=\s*/, '')));
       if (!c.khong_kiem && !laPT) for (let i = 1; i < c.dong.length; i++) {
         const [a, b] = [c.dong[i - 1], c.dong[i]].map((d) => congThucTrong(d).replace(/^\s*=\s*/, ''));
-        if (luonBang(a, b) === (i === c.sai)) loi.add(`${noi}: dòng ${i + 1} ${i === c.sai ? 'ghi là sai nhưng lại đúng' : 'cũng sai'}: ${c.dong[i]}`);
+        if (luonBang(a, b, dk) === (i === c.sai)) loi.add(`${noi}: dòng ${i + 1} ${i === c.sai ? 'ghi là sai nhưng lại đúng' : 'cũng sai'}: ${c.dong[i]}`);
       }
       if (c.vi && (c.vi.length !== c.dong.length || c.vi.some((v, i) => !v !== (i === c.sai)))) loi.add(`${noi}: "vi" phải có một lời cho mỗi dòng, riêng dòng sai để null`);
     } else if (c.dang === 'ghep-cau') ghepCau(c, noi);
@@ -509,6 +516,8 @@ export function soat(chi = []) {
         const thieu = ['giang', 'ghi_nho', 'cau'].filter((k) => !Array.isArray(y[k]) || !y[k].length);
         if (thieu.length) { loi.add(`${noi}: thiếu ${thieu.join(', ')}`); continue; }
         const daBang = soatBang(y.giang.map((n, i) => ({ n, o: `${noi} giảng nhịp ${i + 1}` })), (t) => xem.push([f.id, t]), (t) => loi.add(t));
+        const dkO = new Map(); { let d = []; y.giang.forEach((n) => { if (n.xoa) d = []; d = d.concat([n.bang, ...(n.cot || [])].filter(Boolean).flatMap((x) => x.split('\n').length > 1 ? [] : dieuKien(x)), (n.dk || '').split(';').map((x) => x.trim()).filter(Boolean)); dkO.set(n, d); }); }
+        const dkNhip = (n) => dkO.get(n) || [];
         y.giang.forEach((n, i) => {
           soNhip++;
           if (mon.giong) loiCua(n).forEach((s) => { if (am[s] || n.tieng) tieng.co++; else tieng.thieu[f.id] = (tieng.thieu[f.id] || 0) + 1; });
@@ -540,7 +549,7 @@ export function soat(chi = []) {
               else if (daBang.has(n)) { /* đã soát cùng hệ trên bảng */ }
               else if (lc.some(Boolean)) xem.push([f.id, `${o}: lựa chọn là phương trình nhưng máy không biết nghiệm nào đúng`]);
               else if (!de) xem.push([f.id, `${o}: câu hỏi giữa giờ, máy không biết lựa chọn nào đúng`]);
-              if (de) n.chon.forEach((x, k) => { const g = de[2].replace('?', `(${congThucTrong(x) || x})`); if ((luonBang(de[1], g) && !(n.toi_gian && !gon(x))) !== (k === n.dung)) loi.add(`${o}: lựa chọn "${x}" ${k === n.dung ? 'KHÔNG đúng' : 'cũng đúng'}`); });
+              if (de) n.chon.forEach((x, k) => { const g = de[2].replace('?', `(${congThucTrong(x) || x})`); if ((luonBang(de[1], g, dkNhip(n)) && !(n.toi_gian && !gon(x))) !== (k === n.dung)) loi.add(`${o}: lựa chọn "${x}" ${k === n.dung ? 'KHÔNG đúng' : 'cũng đúng'}`); });
             }
           }
           if (n.tieng && !existsSync(nd(n.tieng))) loi.add(`${o}: không có file tiếng ${n.tieng}`);
@@ -552,8 +561,9 @@ export function soat(chi = []) {
         chuan(coTu ? y.cau.length >= 4 && y.cau.length <= 6 : y.cau.length >= 7 && y.cau.length <= 9, `${y.cau.length} câu, nên từ ${coTu ? '4 đến 6' : '7 đến 9'}`);
         chuan(soDang >= 3, `mới có ${soDang} dạng câu, nên trộn ba, bốn dạng`);
         let t = null;
-        y.giang.forEach((n, i) => { if (n.xoa) t = null; if (n.bang) nhoHam(n.bang); if (n.bang) t = chuoi(n.bang, `${noi} giảng nhịp ${i + 1}`, t) || t; });
-        for (const cot of [0, 1]) { t = null; y.giang.forEach((n, i) => { if (n.xoa) t = null; if (n.cot) t = chuoi(n.cot[cot], `${noi} giảng nhịp ${i + 1} cột ${cot + 1}`, t) || t; }); }
+        y.giang.forEach((n, i) => { if (n.xoa) t = null; dk = dkNhip(n); if (n.bang) nhoHam(n.bang); if (n.bang) t = chuoi(n.bang, `${noi} giảng nhịp ${i + 1}`, t) || t; });
+        for (const cot of [0, 1]) { t = null; y.giang.forEach((n, i) => { if (n.xoa) t = null; dk = dkNhip(n); if (n.cot) t = chuoi(n.cot[cot], `${noi} giảng nhịp ${i + 1} cột ${cot + 1}`, t) || t; }); }
+        dk = [];
         // Các phương trình trên cùng một bảng thường là một bài giải: khác nghiệm thì nhắc xem lại
         let truoc = null;
         y.giang.forEach((n, i) => {

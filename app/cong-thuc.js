@@ -7,6 +7,7 @@
 //   0,5   20%           số thập phân dùng dấu phẩy, phần trăm
 //   A(1; 2)             toạ độ của một điểm
 //   ucln(12;18)  bcnn(4;6)  sqrt(5)  |x|
+//   cbrt(8)             căn bậc ba
 //   50°                 số đo góc     goc(ABC)  tên góc có mũ     tg(ABC)  tam giác
 //   //  _|_  ~~         song song, vuông góc, đồng dạng (đặt giữa hai vế như dấu bằng)
 //   AB                  hai chữ hoa liền nhau là một đoạn thẳng, tính như một ẩn
@@ -16,7 +17,7 @@
 //   ~ ở đầu             "đây không phải đẳng thức luôn đúng", công cụ soát lỗi sẽ bỏ qua
 
 const SO_SANH = ['!=', '<=', '>=', '=>', '//', '_|_', '~~', '~=', '=', '<', '>'];
-const HAM = ['ucln', 'bcnn', 'sqrt', 'he'];
+const HAM = ['ucln', 'bcnn', 'sqrt', 'cbrt', 'he'];
 
 function tachTu(s) {
   const kq = [];
@@ -148,8 +149,8 @@ function ve(n) {
       : `<span>(</span>${ve(n.a)}<span>)</span>`;
     case 'tri': return `<span class="ct-tri">${ve(n.a)}</span>`;
     case 'ham': if (n.v === 'he') return `<span class="ct-he"><svg viewBox="0 0 12 60" preserveAspectRatio="none"><path d="M10 2C3 2 8 28 2 30C8 32 3 58 10 58"/></svg><span>${n.ds.map((x) => `<span>${ve(x)}</span>`).join('')}</span></span>`;
-      return n.v === 'sqrt'
-      ? `<span class="ct-can">${ve(n.ds[0])}</span>`
+      return n.v === 'sqrt' || n.v === 'cbrt'
+      ? `<span class="ct-can${n.v === 'cbrt' ? ' ct-ba' : ''}">${n.v === 'cbrt' ? '<b>3</b>' : ''}<svg viewBox="0 0 12 24" preserveAspectRatio="none"><path d="M1 14L3.500 12.500L7 23L11.500 1"/></svg><span>${ve(n.ds[0])}</span></span>`
       : `<span class="ct-chu">${n.v === 'ucln' ? 'ƯCLN' : 'BCNN'}(</span>${n.ds.map(ve).join('<span>;&nbsp;</span>')}<span>)</span>`;
     case 'qh': return n.ve.map((v, i) => (i ? `<span class="ct-dau ct-qh">${DAU[n.dau[i - 1]]}</span>` : '') + ve(v)).join('');
   }
@@ -180,10 +181,92 @@ export function ps(t, m = 1n) {
   const d = uoc(t, m) || 1n;
   return { t: t / d, m: m / d };
 }
-export const bang = (a, b) => a.t === b.t && a.m === b.m;
+// Giá trị có căn: tổng các số hữu tỉ nhân căn, vẫn chính xác tuyệt đối. Mỗi số hạng là một khoá như "2^3 5^2", nghĩa là 2^(3/6) * 5^(2/6),
+// nên căn bậc hai là số mũ 3, căn bậc ba là số mũ 2 hoặc 4. Các khoá khác nhau thì độc lập với nhau, hai giá trị bằng nhau khi từng số hạng bằng nhau.
+// Hết căn thì trả về phân số thường { t, m }. Chỗ nào chỉ biết phân số mà gặp giá trị có căn thì báo lỗi, không tính bừa.
+class CoCan {
+  constructor(can) { this.can = can; }
+  get t() { throw new Error('giá trị có căn'); }
+  get m() { throw new Error('giá trị có căn'); }
+}
+const la0 = (a) => a.t === 0n, cong2 = (a, b) => ps(a.t * b.m + b.t * a.m, a.m * b.m), nhan2 = (a, b) => ps(a.t * b.t, a.m * b.m);
+const hang = (a) => (a.can ? a.can : la0(a) ? new Map() : new Map([['', a]]));
+const gomLai = (can) => { can.forEach((v, k) => { if (la0(v)) can.delete(k); }); return !can.size ? ps(0) : can.size === 1 && can.has('') ? can.get('') : new CoCan(can); };
+const cacMu = (k) => (k ? k.split(' ').map((x) => x.split('^').map(Number)) : []);
+const khoaCua = (mu) => [...mu].filter(([, e]) => e).sort((a, b) => a[0] - b[0]).map((x) => x.join('^')).join(' ');
+// Nhân hai khoá: cộng số mũ, đủ 6 phần thì đưa thừa số ra ngoài
+function nhanKhoa(a, b) {
+  const mu = new Map(cacMu(a)); let ngoai = 1n;
+  cacMu(b).forEach(([p, e]) => { e += mu.get(p) || 0; if (e > 5) { ngoai *= BigInt(p); e -= 6; } mu.set(p, e); });
+  return [khoaCua(mu), ngoai];
+}
+export function cong(a, b) {
+  if (!a.can && !b.can) return cong2(a, b);
+  const kq = new Map(hang(a)); hang(b).forEach((v, k) => kq.set(k, kq.has(k) ? cong2(kq.get(k), v) : v)); return gomLai(kq);
+}
+export function nhan(a, b) {
+  if (!a.can && !b.can) return nhan2(a, b);
+  const kq = new Map();
+  hang(a).forEach((u, i) => hang(b).forEach((v, j) => { const [k, n] = nhanKhoa(i, j), g = nhan2(nhan2(u, v), ps(n)); kq.set(k, kq.has(k) ? cong2(kq.get(k), g) : g); }));
+  return gomLai(kq);
+}
+export const tru = (a, b) => cong(a, nhan(b, ps(-1)));
+// 1 : a. Tìm các hệ số x sao cho a nhân x bằng 1, trên mọi khoá sinh ra từ các khoá của a
+function nghichDao(a) {
+  if (!a.can) return ps(a.m, a.t);
+  const khoa = ['']; for (let i = 0; i < khoa.length; i++) a.can.forEach((_, k) => { const [m] = nhanKhoa(khoa[i], k); if (!khoa.includes(m)) khoa.push(m); });
+  const n = khoa.length; if (n > 64) throw new Error('nhiều căn quá, không chia được');
+  const M = khoa.map((_, i) => khoa.map(() => ps(0)).concat(ps(i ? 0 : 1)));
+  khoa.forEach((k, j) => a.can.forEach((v, i) => { const [m, ngoai] = nhanKhoa(k, i), h = khoa.indexOf(m); M[h][j] = cong2(M[h][j], nhan2(v, ps(ngoai))); }));
+  for (let j = 0; j < n; j++) {
+    const h = M.findIndex((d, i) => i >= j && !la0(d[j])); if (h < 0) throw new Error('chia cho 0');
+    [M[j], M[h]] = [M[h], M[j]]; const d = ps(M[j][j].m, M[j][j].t); M[j] = M[j].map((x) => nhan2(x, d));
+    M.forEach((dong, i) => { if (i !== j && !la0(dong[j])) { const k = ps(-dong[j].t, dong[j].m); M[i] = dong.map((x, c) => (la0(M[j][c]) ? x : cong2(x, nhan2(k, M[j][c])))); } });
+  }
+  return gomLai(new Map(khoa.map((k, i) => [k, M[i][n]])));
+}
+export const chia = (a, b) => (a.can || b.can ? nhan(a, nghichDao(b)) : ps(a.t * b.m, a.m * b.t));
+export const bang = (a, b) => (a.can || b.can ? !!(a.can && b.can) && a.can.size === b.can.size && [...a.can].every(([k, v]) => { const w = b.can.get(k); return !!w && w.t === v.t && w.m === v.m; }) : a.t === b.t && a.m === b.m);
+export const gan = (a) => (a.can ? [...a.can].reduce((s, [k, v]) => s + Number(v.t) / Number(v.m) * cacMu(k).reduce((x, [p, e]) => x * p ** (e / 6), 1), 0) : Number(a.t) / Number(a.m));
+// Dấu của a: -1, 0, 1. Số khác 0 mà quá sát 0 thì tính lại bằng số nguyên lớn cho chắc
+export function dau(a) {
+  if (!a.can) return a.t < 0n ? -1 : a.t > 0n ? 1 : 0;
+  const g = gan(a), lon = [...a.can].reduce((s, [k, v]) => s + Math.abs(gan(new CoCan(new Map([[k, v]])))), 0);
+  if (Math.abs(g) > lon * 1e-9) return g < 0 ? -1 : 1;
+  const D = 10n ** 60n; let tong = 0n;
+  a.can.forEach((v, k) => { const n = cacMu(k).reduce((x, [p, e]) => x * BigInt(p) ** BigInt(e), 1n) * D ** 6n; let x = 1n << BigInt(Math.ceil(n.toString(2).length / 6)); for (;;) { const y = (5n * x + n / x ** 5n) / 6n; if (y >= x) break; x = y; } tong += v.t * x / v.m; });
+  return tong < 0n ? -1 : 1;
+}
+export const soSanh = (a, b) => dau(tru(a, b));
+// Căn bậc hai (bac = 2) hay căn bậc ba (bac = 3) của một giá trị
+function canCua(a, bac) {
+  const am = dau(a) < 0;
+  if (am && bac === 2) throw new Error('căn của số âm');
+  if (a.can) return canLong(a, bac);
+  let n = (am ? -a.t : a.t) * a.m ** BigInt(bac - 1), ngoai = 1n; const mu = [];
+  if (!n) return a;
+  if (n > 10n ** 24n) throw new Error('số dưới căn to quá');
+  for (let p = 2n; p * p <= n; p += p === 2n ? 1n : 2n) {
+    if (p > 200000n) throw new Error('số dưới căn to quá');
+    let e = 0; while (n % p === 0n) { n /= p; e++; }
+    if (e) { ngoai *= p ** BigInt(Math.floor(e / bac)); mu.push([Number(p), e % bac * (6 / bac)]); }
+  }
+  if (n > 1n) mu.push([Number(n), 6 / bac]);
+  return gomLai(new Map([[khoaCua(mu), ps(am ? -ngoai : ngoai, a.m)]]));
+}
+// Căn chồng căn: chỉ gỡ được khi a = p + q√c và p² - q²c là bình phương của một phân số, như √(4 - 2√3) = √3 - 1
+function canLong(a, bac) {
+  const ds = [...a.can], q = ds.find(([k]) => k), p = a.can.get('') || ps(0);
+  if (bac === 2 && !la0(p) && ds.length === 2 && cacMu(q[0]).every(([, e]) => e === 3)) {
+    const le = new CoCan(new Map([q])), d2 = tru(nhan(p, p), nhan(le, le)), d = !d2.can && d2.t >= 0n ? canCua(d2, 2) : null;
+    if (d && !d.can) { const nua = ps(1, 2), u = canCua(nhan(cong(p, d), nua), 2), v = canCua(nhan(tru(p, d), nua), 2); return dau(le) < 0 ? tru(u, v) : cong(u, v); }
+  }
+  throw new Error('căn chồng căn, không gỡ được');
+}
 
 function mu(a, n) {
   if (n.m !== 1n) throw new Error('số mũ phải nguyên');
+  if (a.can) { const goc = n.t < 0n ? nghichDao(a) : a; let kq = ps(1); for (let i = n.t < 0n ? -n.t : n.t; i > 0n; i--) kq = nhan(kq, goc); return kq; }
   const e = n.t < 0n ? -n.t : n.t;
   return n.t < 0n ? ps(a.m ** e, a.t ** e) : ps(a.t ** e, a.m ** e);
 }
@@ -195,22 +278,21 @@ export function tinh(n, bien = {}) {
   const v = (x) => tinh(x, bien);
   switch (n.k) {
     case 'so': { const [a, b = ''] = n.v.split(','); return ps(BigInt(a + b), 10n ** BigInt(b.length)); }
-    case 'bien': if (laTich(n.v, (x) => x in bien)) return [...n.v].map((x) => bien[x]).reduce((a, b) => ps(a.t * b.t, a.m * b.m)); if (!(n.v in bien)) throw new Error('chưa có giá trị của ' + n.v); return bien[n.v];
+    case 'bien': if (laTich(n.v, (x) => x in bien)) return [...n.v].map((x) => bien[x]).reduce(nhan); if (!(n.v in bien)) throw new Error('chưa có giá trị của ' + n.v); return bien[n.v];
     case 'ngoac': case 'duong': case 'do': return v(n.a);
-    case 'am': { const a = v(n.a); return ps(-a.t, a.m); }
-    case 'tri': { const a = v(n.a); return ps(a.t < 0n ? -a.t : a.t, a.m); }
+    case 'am': return nhan(v(n.a), ps(-1));
+    case 'tri': { const a = v(n.a); return dau(a) < 0 ? nhan(a, ps(-1)) : a; }
     case 'mu': return mu(v(n.a), v(n.b));
-    case 'pt': { const a = v(n.a); return ps(a.t, a.m * 100n); }
-    case 'ps': { const a = v(n.a), b = v(n.b); return ps(a.t * b.m, a.m * b.t); }
+    case 'pt': return chia(v(n.a), ps(100));
+    case 'ps': return chia(v(n.a), v(n.b));
     case 'hai': {
       const a = v(n.a), b = v(n.b);
-      if (n.d === '+') return ps(a.t * b.m + b.t * a.m, a.m * b.m);
-      if (n.d === '-') return ps(a.t * b.m - b.t * a.m, a.m * b.m);
-      if (n.d === ':') return ps(a.t * b.m, a.m * b.t);
-      return ps(a.t * b.t, a.m * b.m);
+      return n.d === '+' ? cong(a, b) : n.d === '-' ? tru(a, b) : n.d === ':' ? chia(a, b) : nhan(a, b);
     }
     case 'ham': {
       const [a, b] = n.ds.map(v);
+      if (n.v === 'sqrt') return canCua(a, 2);
+      if (n.v === 'cbrt') return canCua(a, 3);
       if (n.v === 'ucln') return ps(uoc(a.t, b.t));
       if (n.v === 'bcnn') { const x = a.t * b.t; return ps((x < 0n ? -x : x) / uoc(a.t, b.t)); }
     }
@@ -223,14 +305,17 @@ export function dungKhong(dieuKien, bien) {
   if (n.k !== 'qh') throw new Error('điều kiện phải có dấu so sánh');
   const g = n.ve.map((x) => tinh(x, bien));
   return n.dau.every((d, i) => {
-    const h = g[i].t * g[i + 1].m - g[i + 1].t * g[i].m;
-    return { '=': h === 0n, '!=': h !== 0n, '<': h < 0n, '>': h > 0n, '<=': h <= 0n, '>=': h >= 0n }[d];
+    const h = soSanh(g[i], g[i + 1]);
+    return { '=': h === 0, '!=': h !== 0, '<': h < 0, '>': h > 0, '<=': h <= 0, '>=': h >= 0 }[d];
   });
 }
 
-export const raChuoi = (g) => (g.m === 1n ? String(g.t) : `${g.t}/${g.m}`);
+// Một số hạng có căn viết ra như trong file bài: 3sqrt(2), căn bậc ba thì cbrt
+const raHang = (k, v) => { const ds = cacMu(k), hai = ds.filter(([, e]) => e % 3 === 0).reduce((x, [p]) => x * p, 1), ba = ds.filter(([, e]) => e % 2 === 0).reduce((x, [p, e]) => x * p ** (e / 2), 1), can = (hai > 1 ? `sqrt(${hai})` : '') + (ba > 1 ? `cbrt(${ba})` : ''); return !k ? raChuoi(v) : v.m === 1n ? (v.t === 1n ? '' : v.t === -1n ? '-' : v.t) + can : `${v.t}/${v.m} ${can}`; };
+export const raChuoi = (g) => (g.can ? [...g.can].map(([k, v]) => raHang(k, v)).join(' + ').replace(/\+ -/g, '- ') : g.m === 1n ? String(g.t) : `${g.t}/${g.m}`);
 // 1/2 thành "0,5". Số không viết gọn được (như 1/3) thì trả về dạng phân số
 export function raThapPhan(g) {
+  if (g.can) return raChuoi(g);
   let le = 0;
   while (le < 7 && 10n ** BigInt(le) % g.m) le++;
   if (le === 7) return raChuoi(g);
@@ -248,17 +333,22 @@ export function cacBien(n, tap = new Set()) {
   return tap;
 }
 
+// Chỗ biểu thức không xác định: chia cho 0, căn của số âm. Số dưới căn to quá thì bỏ qua, thử số khác
+export const boQua = (e) => /^(chia cho 0|căn của số âm|số dưới căn to quá|căn chồng căn)/.test(e.message);
+const coCan = (n) => !!n && ((n.k === 'ham' && /rt$/.test(n.v)) || [n.a, n.b, ...(n.ve || []), ...(n.ds || [])].some(coCan));
 // Hai biểu thức có luôn bằng nhau không? (thử ở nhiều giá trị ngẫu nhiên)
-export function luonBang(a, b) {
+// dk: các điều kiện như ["x >= 0", "x != 4"], chỉ thử ở những giá trị thoả mãn
+export function luonBang(a, b, dk = []) {
   if (typeof a === 'string') a = doc(a);
   if (typeof b === 'string') b = doc(b);
   const co = cacBien(b, cacBien(a)), ten = [...co].filter((x) => !laTich(x, (c) => co.has(c)));
   let duoc = 0;
-  for (let lan = 0; lan < 80 && duoc < 8; lan++) {
+  const kho = dk.length || coCan(a) || coCan(b);      // có căn, có điều kiện thì nhiều giá trị bị loại, phải thử nhiều lần hơn, thêm cả số nhỏ
+  for (let lan = 0; lan < (kho ? 900 : 80) && duoc < (kho ? 12 : 8); lan++) {
     const bien = {};
-    ten.forEach((x) => { bien[x] = ps(Math.floor(Math.random() * 60) - 30, 1 + Math.floor(Math.random() * 6)); });
+    ten.forEach((x) => { bien[x] = kho && lan % 3 ? ps(Math.floor(Math.random() * 24) - 5, 1 + Math.floor(Math.random() * 6)) : ps(Math.floor(Math.random() * 60) - 30, 1 + Math.floor(Math.random() * 6)); });
     let x, y;
-    try { x = tinh(a, bien); y = tinh(b, bien); } catch (e) { if (e.message === 'chia cho 0') continue; throw e; }
+    try { if (!dk.every((d) => cacBien(doc(d)).size && [...cacBien(doc(d))].every((k) => k in bien) ? dungKhong(d, bien) : true)) continue; x = tinh(a, bien); y = tinh(b, bien); } catch (e) { if (boQua(e)) continue; throw e; }
     if (!bang(x, y)) return false;
     duoc++;
   }

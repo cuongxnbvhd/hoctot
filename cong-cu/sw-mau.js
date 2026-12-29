@@ -38,7 +38,9 @@ self.addEventListener('activate', (e) => {
   e.waitUntil(caches.keys().then((ds) => Promise.all(ds.filter((d) => d.startsWith('hoc-tot-') && d !== KHO).map((d) => caches.delete(d)))).then(() => self.clients.claim()));
 });
 self.addEventListener('message', (e) => { if (e.data === 'dung-ban-moi') self.skipWaiting(); });
+// Tự bỏ phần sau dấu hỏi rồi tra đúng địa chỉ. Đừng dùng ignoreSearch: Chrome sẽ dò hết cả kho cho từng file, 7700 file thì mở app mất 20 giây
 self.addEventListener('fetch', (e) => {
-  if (e.request.method !== 'GET' || new URL(e.request.url).origin !== location.origin) return;
-  e.respondWith(caches.open(KHO).then(async (k) => (await k.match(e.request.mode === 'navigate' ? './' : e.request, { ignoreSearch: true })) || fetch(e.request)));
+  const u = new URL(e.request.url);
+  if (e.request.method !== 'GET' || u.origin !== location.origin) return;
+  e.respondWith(caches.open(KHO).then(async (k) => (await k.match(e.request.mode === 'navigate' ? './' : u.origin + u.pathname)) || fetch(e.request)));
 });

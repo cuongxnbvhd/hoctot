@@ -61,6 +61,9 @@ Cách viết:
 | `$~y = 2x - 1$`, `$~f(3) = 5$` | hàm số và giá trị của nó |
 | `$sqrt(5)$`, `$cbrt(8)$`, `$ucln(12;18)$`, `$bcnn(4;6)$` | căn bậc hai, căn bậc ba, ƯCLN, BCNN |
 | `$50°$`, `$goc(ABC)$`, `$goc(A)$`, `$tg(ABC)$` | số đo góc, tên góc có mũ, tam giác |
+| `$sin(30°)$`, `$cos(alpha)$`, `$tan(B)$`, `$cot(90° - alpha)$`, `$36°52'$` | tỉ số lượng giác, α, β (`beta`), độ phút; góc là một số hay một chữ thì tự bỏ ngoặc |
+| `$25pi$`, `$(25pi)/3$`, `$cung(AB)$`, `$sd cung(AB)$` | số π (máy tính chính xác), cung AB, số đo cung |
+| `$x_1$`, `$x_2^2$`, `$delta$`, `$phay(delta)$`, `$phay(b)$` | x₁, x₂², Δ, Δ′, b′ |
 | `$AB // CD$`, `$AH _|_ BC$`, `$tg(ABC) ~~ tg(DEF)$` | song song, vuông góc, đồng dạng |
 | `$~AB/DE = BC/EF$`, `$~goc(B) = 50°$` | hai chữ hoa liền nhau là một đoạn thẳng; đẳng thức có đoạn, có góc thì phải có `~` |
 | `$1/3 = ?/12$` | ô trống |
@@ -75,10 +78,12 @@ Cách viết:
 - Số âm đứng sau dấu phép tính phải có ngoặc: `$5 - (-3)$`. Số trong `tham` có thể âm thì viết `({a})`.
 - Dòng bắt đầu bằng `$= ...$` nối tiếp dòng ngay trước nó.
 - Đơn vị ngay sau công thức thì nối bằng dấu cách không ngắt `\u00a0` để khỏi rớt dòng.
-- **Chưa viết được trong `$`**: chỉ số dưới, số có dấu cách như 1 000 000. Để ngoài `$` hoặc trong nháy đơn.
+- **Chưa viết được trong `$`**: chỉ số dưới khác `x_1`, `x_2`, tên điểm có dấu phẩy như O' (đặt hai tâm là O và I), số có dấu cách như 1 000 000. Để ngoài `$` hoặc trong nháy đơn.
 - App không tự gọn `1x`, `x + -3`, `({b})` khi b dương: chọn `tham`, `voi` để không ra những số ấy, hoặc tách làm hai câu thay.
 - **Dấu `{ }` không dùng được ở bất kỳ đâu**, kể cả ngoài `$`, vì dành riêng cho `tham`. Tập hợp thì viết bằng lời: "Ước của 16: 1; 2; 4; 8; 16", ở phần xác suất lớp 9 thì viết `tap(...)`.
 - Tích ở tử phải bọc ngoặc: `$(5sqrt(3))/3$`, `$(2(sqrt(x) - 1))/(x - 1)$`. Viết `$5sqrt(3)/3$` thì số 5 đứng ngoài phân số. Tử âm: `$(-2)/(sqrt(x) - 4)$`.
+- Góc ba chữ trong tỉ số viết `$tan(goc(OAB))$`; viết `tan(OAB)` thì mất dấu mũ, dễ lẫn với tên cạnh.
+- Công thức không tự xuống dòng: chuỗi ba dấu bằng thì tách hai dòng, nhất là ở bài giải mẫu vì bố mẹ chấm trên điện thoại (`viet.mjs tran` thử chỗ này).
 - Dấu `<=`, `>=` đứng một mình trong lời thì viết thẳng ≤, ≥, để trong `$` là máy báo công thức cụt.
 - Mạch nào dùng nhiều ký hiệu chưa có thì thêm vào app (CLAUDE.md mục 7).
 
@@ -127,7 +132,7 @@ Một nhịp có nhiều thứ thì bảng luôn xếp hình ở trên, rồi ha
 **Hình toạ độ**: `x`, `y` là khoảng vẽ, phải chứa số 0; số lớn thì thêm `"buoc": [1, 50]`. Khung cao quá 7 ô thì chữ nhỏ và hết chỗ cho dòng khác. `nhan` và `ben` (`phai`, `trai`, `tren`, `duoi`) bỏ được.
 
 - Điểm: `{"x": "-2", "y": "1", "nhan": "$C(-2; 1)$", "giong": true}`; `giong` kẻ đường gióng xuống hai trục.
-- Đường: `{"ham": "2x - 1", "nhan": "$~y = 2x - 1$", "tai": 2}`; `tai` là hoành độ chỗ đặt nhãn, `tu` là chỗ bắt đầu vẽ. Đường đầu màu cam, đường sau màu xanh.
+- Đường: `{"ham": "2x - 1", "nhan": "$~y = 2x - 1$", "tai": 2}`; `tai` là hoành độ chỗ đặt nhãn, `tu` là chỗ bắt đầu vẽ. Đường đầu màu cam, đường sau màu xanh. `ham` có `x^2` thì vẽ parabol (mã ở `app/hinh-parabol.js`); bảng chật thì thêm `"cao": 235` cho hình thấp lại.
 - Đường dựng đứng: `"dung": [{"x": "2", "nhan": "$~x = 2$", "tai": 3}]`; `tai` là tung độ chỗ đặt nhãn.
 - Hai đường trùng nhau: đường viết sau thêm `"dut": true` để vẽ nét đứt, em thấy được cả hai màu.
 - Nhãn hay đè lên trục hoặc lên đường khác: chụp ảnh ra xem, rồi đổi `tai`, `ben`.
@@ -142,13 +147,13 @@ Một nhịp có nhiều thứ thì bảng luôn xếp hình ở trên, rồi ha
 - Vị trí một điểm: `"2 3"` là toạ độ; `"B 50 4"` là từ B đi 4 đơn vị theo hướng 50°; `"B 50 C 60"` là đỉnh tam giác dựng trên BC, góc tại B rồi góc tại C (số âm thì ở phía dưới); `"BC 1/2"` chia đoạn BC; `"A _ BC"` là chân đường vuông góc kẻ từ A; `"AB x CD"` là giao điểm; `"A + BC"` là đi từ A theo đoạn BC, dùng cho đỉnh thứ tư của hình bình hành. Khai điểm nào trước thì điểm sau dùng được.
 - Tên điểm một chữ: chữ hoa có ghi tên trên hình, chữ thường là điểm phụ, không ghi tên. Số thập phân dùng dấu phẩy.
 - Nét: `doan` nét thường, `dut` nét đứt, `cam`, `xanh` nét màu, `duong` kéo dài thành đường thẳng. `"ABCA AM"` là vẽ liền A, B, C, A rồi vẽ AM. `to` là danh sách miền tô màu.
-- Đường cong: `"tron": "OA"` là đường tròn tâm O qua A (nhiều vòng thì cách nhau dấu cách); `"cung": "A(O)B"` là cung tâm O từ A tới B ngược chiều kim đồng hồ, `"A(-O)B"` thì xuôi chiều. Trong `to` cũng viết cung được: `"AB(O)"` là nửa hình tròn. Hai mảnh cách nhau bằng dấu cách thì mảnh sau **khoét** khỏi mảnh trước: `"ABCD (OM)"` là hình chữ nhật khoét hình tròn.
+- Đường cong: `"tron": "OA"` là đường tròn tâm O qua A (nhiều vòng thì cách nhau dấu cách); `"cung": "A(O)B"` là cung tâm O từ A tới B ngược chiều kim đồng hồ, `"A(-O)B"` thì xuôi chiều. Trong `to` cũng viết cung được: `"AB(O)"` là nửa hình tròn. Hai mảnh cách nhau bằng dấu cách thì mảnh sau **khoét** khỏi mảnh trước: `"ABCD (OM)"` là hình chữ nhật khoét hình tròn. `"(OA) (OB)"` là vành khuyên, `"Om(O)n"` là hình quạt, `"AB(-O)"` là hình viên phân. Đổi màu, đổi nét cung: `cung_cam`, `cung_xanh`, `cung_dut`. Ghi số đo cạnh cung: `"do_cung": {"B(O)A": "60°"}`.
 - Lưới ô vuông: `"luoi": "5 3"` là 5 cột, 3 hàng, cạnh ô bằng 1, góc dưới bên trái ở `0 0`.
 - **Hình khối**: viết mọi điểm bằng ba số `"4 0 3"`, là sang phải 4, vào sâu 0, lên cao 3. App tự vẽ chếch, máy vẫn đo được độ dài thật. Nét khuất phải tự đưa vào `dut`; đường cao của khối thì để điểm có tên. Đừng trộn điểm hai số với điểm ba số trong một hình.
 - Chữ ghi số đo tự tránh nét, tên điểm và mép đường tròn, nhưng hình nhỏ quá thì vẫn chật: chụp ảnh ra xem.
 - Dấu: `bang` đánh vạch bằng nhau, mỗi nhóm cách nhau bằng `|`; `vuong` là các góc vuông `"AHB CDE"`; `song` là các đường phải song song (chỉ để máy soát, một nhóm); `cham` là các điểm chấm tròn; `do` ghi số đo đoạn.
-- Góc: `[tên góc, chữ ghi, số cung]`. Cùng số cung nghĩa là bằng nhau, nên góc khác nhau phải khác số cung.
-- `chu` đổi chữ ghi ở một điểm, `ben` đổi phía đặt tên điểm, `xoay` xoay cả hình, `cao` là chiều cao hình, `"phac": true` là hình phác, tắt phần đo.
+- Góc: `[tên góc, chữ ghi, số cung]`. Cùng số cung nghĩa là bằng nhau, nên góc khác nhau phải khác số cung. Hình hẹp (góc dưới 20° hay trên 65°) thì để chữ ghi rỗng `["ABC", "", 1]` và ghi số góc trong đề, kẻo số đè lên nét.
+- `chu` đổi chữ ghi ở một điểm, `ben` đổi phía đặt tên điểm (tám hướng: `tren`, `duoi`, `trai`, `phai`, `tren trai`, `duoi phai`..., dọc trước ngang sau), `xoay` xoay cả hình, `cao` là chiều cao hình, `"phac": true` là hình phác, tắt phần đo.
 - Tham số `{a}` dùng được trong mọi chuỗi của hình, nên đổi số thì hình đổi theo. Phải thử cả số nhỏ nhất và lớn nhất, vì góc quá hẹp thì chữ đè nhau.
 - Cỡ hình khi giảng: hình đứng một mình để 200; có một dòng chữ thì 140 đến 160; có hai dòng thì 120, trong đó có phân số thì 105. Quá thì đầu hình bị đẩy khỏi bảng, bộ thử `bai-giang` báo "bảng thừa dọc".
 - Cỡ hình khi hỏi: câu `dien` để mặc định, đề dài bốn dòng thì 115 đến 140; câu `chon`, `tim-loi` có dòng dài thì 90 đến 105; câu `ghep` không kèm hình, hết chỗ.
@@ -214,7 +219,7 @@ Câu nào cũng có `id` (chữ của ý và số, như `a1`, không trùng tron
 | `dien` điền số | `dap`: số nguyên nhiều nhất 6 chữ số; số thập phân hữu hạn viết `"2,5"` hay `"{,a/b}"`. `kieu`: `"phan-so"` thì có ô tử và ô mẫu. `toi_gian`: bắt rút gọn. `truoc`, `don_vi`: chữ trước và sau ô. `"kieu": "cap"` là hai ô, `dap` viết `"3; -2"`: không có `nhan` thì hiện (x; y), có `nhan` như `["Quyển vở", "Cây bút"]` thì mỗi ô một tên | 3 |
 | `sap-xep` xếp các bước | `buoc`: 3 đến 5 bước, viết đúng thứ tự, app tự xáo | 3 |
 | `ghep` ghép cặp | `cap`: 4 cặp `["trái", "phải"]`, mỗi vế trái chỉ khớp đúng một vế phải | 3 |
-| `tim-loi` bắt lỗi | `dong`: 3 đến 5 dòng, đúng một dòng sai. `sai`: dòng sai, **đếm từ 0**, câu thay thì sai ở dòng khác. `sua`: viết lại cho đúng. `vi`: lời giải thích cho từng dòng không sai, dòng sai để `null` (bỏ được). `khong_kiem`: tắt soát | 2 |
+| `tim-loi` bắt lỗi | `dong`: 3 đến 5 dòng, đúng một dòng sai. Đề viết "Tìm dòng sai **đầu tiên**": dòng dưới hay chép tiếp từ dòng sai, mà bài thi chỉ cho chọn một lần. `sai`: dòng sai, **đếm từ 0**, câu thay thì sai ở dòng khác. `sua`: viết lại cho đúng. `vi`: lời giải thích cho từng dòng không sai, dòng sai để `null` (bỏ được). `khong_kiem`: tắt soát | 2 |
 | `dung-sai` bốn ý đúng, sai, chỉ lớp 9 | `cac_y`: đúng bốn ý `{"c", "dung": true, "vi"}`, không cùng đúng, không cùng sai. `vi` hiện dưới mỗi ý sau khi làm. `kt`: điều kiện viết theo x, y để máy xét ý ấy, như `"2x + y = 7"` | 2 |
 | `ghep-cau` ghép mảnh thành câu | `manh`: 3 đến 5 mảnh, viết đúng thứ tự. `thua`: 1, 2 mảnh thừa, mỗi cái `{"c", "vi"}`. `cach`: mọi cách xếp khác cũng đúng, viết `"vì \| trời mưa, \| em ở nhà"`. App tự viết hoa đầu câu, thêm dấu chấm | 3 |
 
@@ -245,6 +250,7 @@ Làm sai một lần thì gợi ý kế tiếp tự hiện. Kiểm tra nhanh và
 ### Đổi số: `tham` và `voi`
 
 - `"a": "1..5"` là một số từ 1 đến 5, `"b": "3|5|7"` là một trong ba số, `"c": "8-b"` tính từ số đã có ở trên. Trong mọi trường khác viết `{a}`, tính luôn được: `{a*b}`, `{-a}`.
+- Làm tròn: `{,tron(h*sin(g);1)}` là làm tròn tới 1 chữ số thập phân, `sin(g)` hiểu g là độ; góc thì `{tron(goctan(b/a);0)}` (`gocsin`, `goccos`, `goctan`). Mấy hàm này chỉ để tính, không hiện ra. **Đừng quên dấu phẩy đầu** `{,...}`: thiếu nó thì app hiện phân số.
 - `"voi": ["a < b", "ucln(a;b) = 1"]` là điều kiện. Điều kiện quá chặt thì app phải bốc số rất nhiều lần, quá 2000 lần là báo lỗi giữa bài. Chọn khoảng số sao cho vài lần bốc là trúng, và có từ 8 đề khác nhau trở lên. Trong biểu thức, `%` là phần trăm chứ không phải phép lấy số dư. Công thức dài thì thử với số lớn nhất: số hai chữ số từng làm một câu tràn khung mà lượt thử đầu bốc số nhỏ nên không thấy. Chạy `cau-hoi.mjs` vài lần cho chắc.
 
 ### Câu thay: `khac`
@@ -333,6 +339,24 @@ Với `tim-loi`, các dòng phải là một chuỗi biểu thức bằng nhau h
 - Trên bảng, biểu đồ: `"so(2)"` là số thứ hai trên biểu đồ, `"B(2,1)"` một ô, `"S(2)"` tổng một hàng.
 - Phép thử: `{"kg": {"a": "1..6", "b": "1..6"}, "voi": "a != b", "E": "a + b == 7", "hoi": "P(E)"}`. `hoi` là `"n"`, `"N('a == b')"`, `"P(E)"`; lựa chọn là tập hợp thì `"Omega"`, `"tap(E)"`. Câu ghép: `{"cap": [...]}`.
 - Máy cũng soát tần số tương đối bằng tần số chia tổng, phần trăm cộng đủ 100, nhóm dài bằng nhau và liền nhau.
+
+**Tỉ số lượng giác** (`kiem-tra-luong-giac.mjs`): trường `tg` ghi dữ kiện của hình, máy tự dựng hình bằng số rồi thử mọi khẳng định `$~...$` trong đề, gợi ý, lời giải, bảng.
+
+- `"tg": "ABC A; AB = 6; B = 35"` là tam giác ABC vuông tại A; `"tg": "ABC A; sin(B) = 3/5; alpha = B"` chỉ biết tỉ số, máy thử nhiều cỡ hình; `"tg": "diem: A 0 0, B 0 12, C 9 0; x = AC"` là hình nhiều điểm.
+- `"hoi"` là thứ phải tính: `"AB"`, `"goc(B)"`, `"AH + 1,5"`, `doi(B)`, `ke(B)`, `huyen`. Ý đúng sai thì `"kt": "sin(B) = cos(C)"`. Câu chỉ bấm máy thì `"pt": "x = cot(35°)"`.
+- Đề nào cũng ghi làm tròn tới đâu, app chỉ nhận đúng số ấy. Máy nhắc khi làm tròn giữa chừng ra đáp số khác. Đáp số bé hơn 10 hay bị báo "không gần bằng nhau" oan: chọn bộ số cho đáp số lớn hơn.
+
+**Đường tròn** (`kiem-tra-duong-tron.mjs`): trường `dt`.
+
+- `"so <phép tính>"` so với `dap` hoặc `dung`; `"diem <khoảng cách> <bán kính>"` là trong, trên, ngoài; `"duong <khoảng cách> <bán kính>"` là cắt, tiếp xúc, không giao; `"hai-tron R r d"` là vị trí hai đường tròn. Ở từng ý đúng sai viết thẳng đẳng thức; ở câu `ghep` là một dãy, mỗi cặp một phép tính.
+- Đáp số theo π: ô điền chỉ gõ số đứng trước, `"don_vi": "π cm"`, phép tính ở `dt` vẫn có `*pi`.
+- Hình học chứng minh thì máy gần như không soát được, phải tự làm lại hết.
+
+**Parabol, phương trình bậc hai** (`kiem-tra-bac-hai.mjs`): trường `bh`, đặt được ở câu, ở nhịp giảng, ở đề bài vở.
+
+- `"2x^2 - 5x + 3 = 0"` là phương trình gốc; `"nghiem: 2; 5"` là phương trình có hai nghiệm ấy; `"moi: delta < 0"` khi mỗi lựa chọn là một phương trình; `"x^2 - 2mx + 3 = 0 | x_1^2 + x_2^2 = 10"` có tham số m, sau dấu | là điều kiện, máy thử m từ −40 đến 40; `"ham: 3x^2"` là hàm số, chưa biết a thì `"ham: ax^2"`.
+- `hoi` viết theo a, b, c, `delta`, `phay(delta)`, `phay(b)`, `x_1` (nghiệm bé), `x_2`, `S`, `P`, `n` (số nghiệm); `"diem: -x + 6"` là chọn toạ độ giao điểm. Câu có m: để trống là hỏi m, hoặc `dem`, `tong`, `max`, `min` trên các số m nguyên.
+- Một dòng chỉ có một `$~x = ...$`; hai giá trị một nhận một loại thì viết "$x$ là 4 (nhận) hoặc ...".
 
 "Máy mới soát được một phần" nghĩa là câu ấy phải tự làm lại bằng tay như các câu trong danh sách.
 
@@ -567,6 +591,9 @@ Mẫu: `noi-dung/toan/lop-9/he4.json` (có bấm máy, có bài giải vào vở
 - **Máy tính cầm tay**: chỉ dùng để dò lại, và ở câu nào đề ghi rõ là bấm máy. Mỗi đời máy một kiểu phím nên nói tên mục cần chọn, đừng đọc thứ tự phím.
 - **Bài lời văn**: đáp số nào em phải gõ thì nên là số nguyên. Đề hỏi hai thứ thì dùng ô hai số có `nhan`.
 - **Khai núi** thêm `"ki": 1` (học kì) và `"chuong": "Chương I"` để tấm chọn núi xếp vào nhóm Lớp 9.
+- **Chữ cho máy đọc**: "sin", "cô sin", "tang", "cô tang", "an pha", "đen ta", "đen ta phẩy", "Vi ét", "pi". Tên đoạn, tên góc đọc rời từng chữ: "A B", "O H A".
+- **Hình học**: hình ở nhịp đang hỏi không được có sẵn chấm ở đúng chỗ đáp án; điều nào phải nhìn hình mới biết thì đề chữ cũng phải nói.
+- **Câu xếp thứ tự**: bài thi chỉ nhận một thứ tự và không có gợi ý. Thử đổi chỗ từng cặp bước; hai bước không dùng kết quả của nhau thì thêm chữ nối cho chặt ("Với $~m <= 25$, theo Viète: ...", "Thay ... vào bất đẳng thức ấy") hoặc gộp làm một. "Mà", "Khi đó" chưa đủ chặt.
 
 **Giải vào vở.** Ý nào có `viet` với `"toan": true` thì sau 5 câu hỏi em xem một bài giải mẫu của đề khác, giải vào vở, dò lại, chụp ảnh, bố mẹ chấm. Dùng lại lối bài dài của môn Văn (mục 11), gọn hơn:
 

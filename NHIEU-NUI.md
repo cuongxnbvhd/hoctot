@@ -1,8 +1,10 @@
 # Làm nhiều núi cùng lúc
 
-Cho phiên điều hành và ba phiên soạn. Đợt nào làm núi nào: LO-TRINH.md mục "Toán 9", phần "Ba núi cùng lúc". Rút từ đợt 1 (núi 2, 3, 7, ngày 29/12/2026).
+Cho phiên điều hành và ba phiên soạn. Đợt nào làm núi nào: LO-TRINH.md mục "Toán 9", phần "Ba núi cùng lúc". Rút từ đợt 1 (núi 2, 3, 7, ngày 29/12/2026) và đợt 2 (núi 4, 5, 6, đêm 29 sang 30/12/2026).
 
-## 1. Đợt 1 thực tế ra sao
+## 1. Hai đợt thực tế ra sao
+
+**Đợt 1**
 
 | Núi | Giờ làm | Rà | Tìm ra |
 |---|---|---|---|
@@ -13,6 +15,18 @@ Cho phiên điều hành và ba phiên soạn. Đợt nào làm núi nào: LO-TR
 Làm lần lượt thì một núi mất 2 đến 3,5 giờ. Ba núi cùng lúc dùng thêm chừng 30% khung hạn mức 5 giờ và 4% hạn mức tuần, không lần nào hết. Chậm nhất là khâu tạo tiếng: cả máy chỉ có một máy đọc, ba núi phải xếp hàng.
 
 Gộp xong, một Opus khác làm thử như học sinh: ba đề thi khớp đáp án 60/60, sáu chặng 129 câu và 78 bản thay không đáp án sai. Vẫn ra thêm bốn chỗ mà hai vòng rà bỏ qua (đề "ít hơn 30 phút" hiểu được hai cách, lựa chọn nhắc tới hình không có trong đề, vạch trục số đâm vào chữ số, dòng "Sửa lại" khuất dưới thanh xanh). Phiên điều hành gộp, thử, sửa thêm chừng một giờ.
+
+**Đợt 2**
+
+| Núi | Giờ làm | Rà | Tìm ra |
+|---|---|---|---|
+| 4, năm chặng | 23:12 đến 2:00 (soạn xong 23:59, rà xong 1:16) | sáu vòng, 130 câu và 55 bản thay | không đáp án sai, 1 câu hai đáp án, 6 câu thiếu điều kiện, 2 chỗ chưa dạy, chừng 45 chỗ nhẹ hơn |
+| 5, chín chặng | 23:12 đến 2:18 (soạn xong 0:17, rà xong 1:07) | bốn vòng, 188 câu và chừng 102 bản thay | không đáp án sai, 4 câu hai đáp án, 1 thang điểm chấm oan cách làm đúng, 4 lời giải hiện phân số thay vì số thập phân, chừng 75 chỗ nhẹ hơn |
+| 6, chín chặng | 23:12 đến 2:15 (soạn xong 0:15, rà xong 1:08) | bốn vòng, 197 câu và 88 bản thay | không đáp án sai, 2 câu hai đáp án, 1 lời giảng ngược nghĩa, chừng 95 chỗ nhẹ hơn |
+
+Dùng chừng 50% khung hạn mức 5 giờ, 6% hạn mức tuần, không lần nào hết. Vòng ba trở đi chỉ rà những câu vừa đổi. Từ 1:16 tới 2:18 cả ba núi gần như chỉ xếp hàng đợi tạo tiếng và đợi bộ thử: mỗi lượt đợi 20 đến 36 phút.
+
+Gộp từ 2:01 tới 2:23. Người làm thử như học sinh khớp 60/60 câu của ba đề thi, 143 câu và 71 bản thay của sáu chặng, nhưng vẫn ra năm chỗ mà bốn, sáu vòng rà bỏ qua: đề "Tìm dòng sai" không nói "đầu tiên", câu xếp thứ tự có hai cách xếp cùng đúng, lời giải nhảy bước, hình thiếu số đo góc, lời giảng thiếu một ý. Sửa xong lại nhờ hai người khác giải lại 158 câu tìm lỗi và xếp thứ tự, ra thêm một câu có hai cách xếp.
 
 ## 2. Việc của phiên điều hành
 
@@ -29,7 +43,8 @@ Gộp xong, một Opus khác làm thử như học sinh: ba đề thi khớp đ�
 
 - `noi-dung/toan/muc-luc.json`: giữ cả hai bên, xếp đúng thứ tự núi.
 - `noi-dung/am-thanh/toan.json`: `python cong-cu/nhieu-nui/hop-tieng.py <mã commit gốc> HEAD MERGE_HEAD noi-dung/am-thanh/toan.json`, phải báo thiếu file 0. Đừng chọn một bên: `tao-giong.py` xoá mọi file tiếng không có tên trong sổ rồi đọc lại từ đầu. Chỉ chạy `tao-giong.py` khi đã gộp đủ.
-- `cong-cu/kiem-tra.js`: giữ đủ của mọi bên. Phần soát riêng của mỗi núi trả về `null` nghĩa là "không phải câu của tôi", nên xếp cho phần hẹp hỏi trước, phần rộng hỏi sau (đang là: hệ, tần số, bất phương trình, căn).
+- `cong-cu/kiem-tra.js`: giữ đủ của mọi bên. Phần soát riêng của mỗi núi trả về `null` nghĩa là "không phải câu của tôi", nên xếp cho phần hẹp hỏi trước, phần rộng hỏi sau (đang là: hệ, tần số, rồi `hep` gồm lượng giác, đường tròn, bậc hai, sau cùng bất phương trình, căn).
+- Ba bên cùng thêm vào một chỗ thì viết đoạn mã gỡ, thử trên bản nháp trước, `node --check` rồi mới chép vào.
 - Gộp xong thì so danh sách soát của từng chặng trước và sau khi gộp (`kiem-tra.js <chặng>` ở worktree của núi và ở đây), khác chỗ nào phải hiểu vì sao.
 
 **Thử chung**, máy rảnh mới chạy:
@@ -38,6 +53,7 @@ Gộp xong, một Opus khác làm thử như học sinh: ba đề thi khớp đ�
 2. `kiem-tra.js` cả kho **hai lượt**: máy thử bằng số ngẫu nhiên, lỗi lúc có lúc không thì phải tìm tới gốc.
 3. `node cong-cu/nhieu-nui/lam-sai.mjs <chặng mới, bài thi mới>`: cố ý làm sai mọi đáp án ở bản nháp, chỗ nào máy im lặng thì mở ra xem.
 4. `chay.mjs` mọi chặng Toán (cả núi cũ, nếu có sửa mã trong `app/`), `chay.mjs --app`, `viet.mjs toan`, `viet.mjs tran`.
+   Chia nhỏ ra từng bộ, từng núi, từng cỡ màn, gọi qua hàng đợi loại `le`, bốn việc một lúc: cả môn Toán là 128 bộ, hết 31 phút. Riêng `cap-nhat.mjs` để tới khi máy rảnh hẳn rồi chạy một mình, vì nó có bước chỉ đợi 9 giây.
 5. Một Opus chưa đụng tới núi nào làm thử như học sinh: mỗi núi một đề thi trọn vẹn (`ra-de.mjs thi-bp 1 --giau`, tự làm xong mới xem đáp án ở cuối) và hai chặng (`ban-doc.mjs`).
 
 Người làm thử tìm ra gì thì sửa xong, chạy lại bộ thử của đúng chặng ấy. Có sửa mã trong `app/` thì chạy lại cả `chay.mjs --app`.
@@ -73,18 +89,18 @@ Công cụ tự để ảnh của mỗi worktree ra thư mục riêng và ghi gi
 
 **Báo cáo cuối**, ghi ra file ở chỗ phiên điều hành chỉ: (1) nhánh, commit cuối, file đã sửa ngoài `noi-dung/`; (2) giờ của từng khâu, lần hết hạn mức; (3) kết quả rà từng vòng; (4) bảng chặng để chép vào LO-TRINH.md; (5) ký hiệu, loại hình, trường mới để chép vào SOAN-BAI.md; (6) câu nhờ anh nghe; (7) chỗ đã vấp, phím máy tính cầm tay chưa bấm thử; (8) lệnh thử và kết quả thật, điều chưa kiểm được.
 
-## 4. Đợt 2: núi 4, 5, 6
+## 4. Đợt 3 dự kiến: núi 8, núi 9, kiểm tra học kì 1
 
-Anh đã chốt làm (29/12/2026), một phiên Opus mức Xhigh điều hành ba phiên Opus mức High.
+**Chờ anh chốt**, cả việc có làm ba phần cùng lúc nữa không. Danh sách chặng ở LO-TRINH.md mục "Toán 9".
 
-| Núi | File soát riêng | File chung được sửa |
+| Phần | File soát riêng | File chung được sửa |
 |---|---|---|
-| 4. Tỉ số lượng giác | `kiem-tra-luong-giac.mjs` | `tinh`, `ve` trong `cong-thuc.js` (sin, cos, tan, cot, góc α); ô điền nhận đáp số làm tròn |
-| 5. Đường tròn | `kiem-tra-duong-tron.mjs` | `hinh-phang.js` (giao điểm, tiếp điểm, cung). Cần số π, dấu cung thì thêm dòng riêng trong `cong-thuc.js`, đừng đụng `tinh` của núi 4 |
-| 6. Parabol, phương trình bậc hai | `kiem-tra-bac-hai.mjs` | parabol để file riêng `app/hinh-parabol.js`, `hinh-ve.js` chỉ thêm dòng gọi; Δ, x₁, x₂ là dòng riêng trong `cong-thuc.js` |
+| Núi 8. Tứ giác nội tiếp | `kiem-tra-noi-tiep.mjs` | `hinh-phang.js` (đa giác đều, phép quay) |
+| Núi 9. Hình trụ, nón, cầu | `kiem-tra-khoi.mjs` | hình trụ, nón, cầu để file riêng `app/hinh-khoi-tron.js`, `hinh-ve.js` chỉ thêm dòng gọi |
+| Kiểm tra học kì 1 | không cần, dùng câu đã có của núi 1 đến 5 | màn hình trong `app/man-hinh/`, `giao-dien.css`. Màn mới nên phải vẽ cho anh duyệt trước |
 
-- Núi 3 đã làm sẵn phần tính có căn: giá trị trong `cong-thuc.js` nay có thể mang căn (trường `can`), so sánh dùng `soSanh`, `bang`, `gan`, đừng lấy `t`, `m` ra tự so. Xem `kiem-tra-can.mjs`.
-- Phương trình bậc hai: `kiem-tra-bpt.mjs` giải được nghiệm hữu tỉ, nghiệm có căn thì nó không kết luận được. `kiem-tra-can.mjs` nhận câu có căn và `pt` có `^2`. Núi 6 nên đặt phần soát của mình trước hai phần ấy.
+- Số π, cung, hình quạt, vành khuyên đã có từ núi 5; góc ở tâm ở dt4, chưa dạy góc nội tiếp. Núi 8 nối tiếp từ đó.
+- Hình học chứng minh thì máy gần như không soát được (dt9: 24 trong 31 câu phải tự làm lại bằng tay). Núi 8 giao người rà nhiều hơn, đừng chia đều theo số chặng.
 
 ## 5. Hay vấp
 
@@ -92,3 +108,8 @@ Anh đã chốt làm (29/12/2026), một phiên Opus mức Xhigh điều hành b
 - `viet.mjs toan` luôn lấy bài vở đầu tiên (he4). Bài vở của núi mới thì `viet.mjs tran` mới đụng tới.
 - Bộ thử chọn câu ngẫu nhiên nên đạt một lượt chưa chắc đã hết lỗi. Từ Tiếng Anh gặp lại y hệt lúc hỏng lúc đạt: đo hết mọi từ mới ra 64 chỗ, cùng một gốc. Gặp lỗi lúc có lúc không thì viết phép đo đi hết mọi trường hợp, đừng chạy lại tới khi đạt.
 - Chữ thay trong mã Node có dấu `$` thì dùng `replace(a, () => b)`, không thì mất dấu.
+- Nghẽn ở máy, không nghẽn ở người soạn. Tạo tiếng từng hai, ba chặng ngay khi phần lời của chặng ấy đã qua hai vòng rà, đừng để cả núi tới cuối mới tạo một lượt. Giữ trọn nhật ký tạo tiếng ra file: núi 5 chỉ giữ 40 dòng cuối nên phải đo lại nhịp cả núi để tìm câu "CẦN NGHE LẠI".
+- Đăng kí hàng đợi đúng loại: bộ lẻ là `le`. Đăng kí nhầm `chay` thì đợi rất lâu.
+- Câu "tìm dòng sai" dễ có hai dòng cùng sai, câu sắp xếp dễ có hai bước đổi chỗ được cho nhau: hai đợt đều gặp, người rà nào cũng phải thử cách xếp khác.
+- Sửa mã vẽ hình thì so hình cũ với hình mới bằng máy, và đếm xem vẽ được mấy hình: có lần hai bên cùng lỗi nên báo khớp oan.
+- Mức "không quá mấy màn" trong `man-hinh.mjs` là để bắt chỗ phình bất thường. Thêm núi thì mục Bài học dài ra theo số núi, mức ấy đã tính theo số dòng.

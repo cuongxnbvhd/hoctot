@@ -1,0 +1,241 @@
+{
+  "id": "dt7",
+  "ten": "Tiếp tuyến của đường tròn",
+  "lop": 9,
+  "sgk": "Toán 9, Bài 16",
+  "mo_ta": "Tiếp tuyến vuông góc với bán kính. Cách chứng minh tiếp tuyến và hai tiếp tuyến cắt nhau.",
+  "y": [
+    {
+      "id": "a",
+      "ten": "Tiếp tuyến và bán kính",
+      "giang": [
+        { "dang": "chao", "noi": "Chào em! Minh buộc hòn bi vào sợi dây rồi quay tít thành vòng tròn. Bất ngờ dây tuột khỏi hòn bi. Theo em, hòn bi văng đi theo hướng nào?", "hinh": { "loai": "phang", "ne": true, "diem": { "O": "0 0", "A": "O 0 3" }, "tron": "OA", "doan": "OA", "cham": "OA", "chu": { "O": " ", "A": " " }, "cao": 190 }, "cho": 4 },
+        { "xoa": true, "noi": "Nó văng thẳng, chỉ chạm vòng tròn ở đúng chỗ dây tuột. Đường ấy chính là tiếp tuyến em vừa học. Để ý xem, nó tạo với sợi dây một góc bao nhiêu?", "hinh": { "loai": "phang", "ne": true, "diem": { "O": "0 0", "A": "O 0 3", "M": "3 4,5" }, "tron": "OA", "doan": "OA", "cam": "AM", "cham": "OA", "chu": { "M": " " }, "ben": { "A": "phai" }, "cao": 195 } },
+        { "xoa": true, "noi": "Tiếp xúc nghĩa là khoảng cách từ tâm bằng bán kính. Đoạn ngắn nhất từ O tới đường thẳng chính là O A. Mà ngắn nhất thì phải là đoạn vuông góc.", "hinh": { "loai": "phang", "ne": true, "diem": { "O": "0 3", "A": "0 0", "M": "5 0", "p": "-2,6 0", "q": "6 0" }, "tron": "OA", "cham": "OA", "doan": "OA pq", "vuong": "OAM", "chu": { "p": " ", "q": "a", "M": " " }, "ben": { "A": "duoi", "O": "tren" }, "cao": 160 }, "bang": "**Tiếp tuyến vuông góc với bán kính** đi qua tiếp điểm" },
+        { "xoa": true, "noi": "Vậy hễ thấy tiếp tuyến là em nối ngay tâm với tiếp điểm, và có liền một góc vuông. Có góc vuông thì gọi Pi ta go ra được rồi.", "bang": "Thấy **tiếp tuyến** ⟶ nối tâm với tiếp điểm ⟶ có **góc vuông**" },
+        { "xoa": true, "noi": "Ví dụ: bán kính ba, M cách tâm năm, M A là tiếp tuyến, A là tiếp điểm. Tam giác O A M vuông ở A, nên cạnh huyền là O M.", "hinh": { "loai": "phang", "ne": true, "diem": { "O": "0 3", "A": "0 0", "M": "5 0", "p": "-2,6 0", "q": "6 0" }, "tron": "OA", "cham": "OA", "doan": "OA AM OM", "vuong": "OAM", "do": { "OM": "5", "OA": "3" }, "ben": { "A": "duoi", "M": "duoi", "O": "tren" }, "chu": { "p": " ", "q": " " }, "phac": true, "cao": 150 }, "bang": "$~MA = sqrt(5^2 - 3^2) = 4$" },
+        { "noi": "Coi chừng nhé: O M là cạnh dài nhất, vì nó đối diện góc vuông. Nên phải lấy bình phương lớn trừ bình phương nhỏ, đừng cộng vào.", "bang": "Góc vuông ở **tiếp điểm** nên cạnh huyền là $OM$" },
+        { "xoa": true, "noi": "Tới em. M A là tiếp tuyến, A là tiếp điểm. Bán kính năm, M A dài mười hai. O M dài bao nhiêu?", "hinh": { "loai": "phang", "ne": true, "diem": { "O": "0 5", "A": "0 0", "M": "12 0" }, "tron": "OA", "doan": "OA AM OM", "vuong": "OAM", "cham": "O", "do": { "OA": "5", "AM": "12" }, "ben": { "A": "duoi", "M": "duoi", "O": "tren" }, "cao": 150 }, "dt": "so sqrt(5^2+12^2)", "chon": ["17", "13", "7"], "dung": 1, "khen": "Đúng rồi! Lần này tìm cạnh huyền nên cộng hai bình phương, được một trăm sáu mươi chín.", "khen_lai": "Chuẩn, căn của một trăm sáu mươi chín là mười ba.", "sua": ["Em cộng thẳng hai cạnh rồi. Phải bình phương từng cạnh trước đã. Em chọn lại nhé.", null, "O M là cạnh huyền, phải dài hơn mười hai chứ. Em chọn lại nhé."] },
+        { "xoa": true, "noi": "Góc cũng tính được. M A là tiếp tuyến, góc O M A bằng ba mươi độ. Tam giác O A M vuông ở A, nên góc A O M là sáu mươi độ.", "hinh": { "loai": "phang", "diem": { "O": "0 3", "A": "0 0", "M": "5,2 0" }, "doan": "OA AM OM", "vuong": "OAM", "goc": [["OMA", "30°", 1], ["AOM", "60°", 2]], "ben": { "A": "duoi", "M": "duoi", "O": "tren" }, "cao": 150 }, "bang": "Góc $AOM$: $90° - 30° = 60°$" },
+        { "xoa": true, "noi": "Lỗi hay gặp nhất là vẽ góc vuông ở O hay ở M cho tiện. Không được đâu! Góc vuông chỉ nằm ở tiếp điểm, chỗ đường thẳng chạm vào đường tròn.", "bang": "Góc vuông ở **tiếp điểm**, không ở tâm, không ở $M$" },
+        { "dang": "mung", "xoa": true, "noi": "Lần sau thấy bánh xe quay làm bùn văng thẳng ra phía sau, em biết đó là tiếp tuyến rồi nhé. Giờ mình làm bài nào!", "bang": "$MA$ là tiếp tuyến tại $A$ thì $OA$ ⊥ $MA$" }
+      ],
+      "ghi_nho": ["Tiếp tuyến của đường tròn **vuông góc với bán kính** đi qua tiếp điểm.", "Từ $M$ kẻ tiếp tuyến $MA$ ($A$ là tiếp điểm) thì tam giác $OAM$ vuông tại $A$, cạnh huyền là $OM$: $~OM^2 = OA^2 + MA^2$."],
+      "cau": [
+        { "id": "a1", "dang": "chon", "muc": 1, "de": "$MA$ là tiếp tuyến của đường tròn $(O)$, $A$ là tiếp điểm. Góc nào vuông?", "dung": "Góc $OAM$", "nhieu": [{ "c": "Góc $AOM$", "vi": "Đỉnh $O$ là tâm. Góc vuông nằm ở tiếp điểm." }, { "c": "Góc $OMA$", "vi": "Đỉnh $M$ nằm ngoài đường tròn. Góc vuông nằm ở tiếp điểm." }], "goi_y": ["Tiếp tuyến vuông góc với bán kính nào?", "Góc vuông có đỉnh ở tiếp điểm."], "giai": ["$MA$ vuông góc với bán kính $OA$ tại tiếp điểm $A$ nên góc $OAM$ vuông."],
+          "khac": [{ "de": "Tam giác $ODE$ có $D$ nằm trên đường tròn $(O)$ và $DE$ là tiếp tuyến tại $D$. Cạnh nào là cạnh huyền?", "dung": "Cạnh $OE$", "nhieu": [{ "c": "Cạnh $OD$", "vi": "$OD$ là bán kính, là một cạnh góc vuông." }, { "c": "Cạnh $DE$", "vi": "$DE$ là tiếp tuyến, là một cạnh góc vuông." }], "goi_y": ["Góc vuông ở đâu? Cạnh huyền đối diện góc vuông."], "giai": ["$DE$ vuông góc với $OD$ tại $D$. Góc vuông ở $D$ nên cạnh huyền là $OE$."] }] },
+        { "id": "a2", "dang": "dien", "muc": 1, "tham": { "m": "20..70" }, "voi": ["m != 30", "m != 45", "m != 60"], "de": "$MA$ là tiếp tuyến của đường tròn $(O)$, $A$ là tiếp điểm. Góc $OMA$ bằng ${m}°$. Tính góc $AOM$.", "hinh": { "loai": "phang", "ne": true, "diem": { "O": "0 0", "A": "0 -3", "M": "A 0 4,5" }, "tron": "OA", "doan": "OA AM OM", "cham": "O", "ben": { "A": "duoi", "M": "duoi", "O": "tren" }, "phac": true, "cao": 115 }, "dt": "so 90-{m}", "dap": "{90-m}", "don_vi": "°", "goi_y": ["Tam giác $OAM$ vuông ở đâu?", "Hai góc nhọn cộng lại bằng $90°$."], "giai": ["$MA$ là tiếp tuyến tại $A$ nên tam giác $OAM$ vuông tại $A$.", "Góc $AOM$ bằng $90° - {m}° = {90-m}°$."] },
+        { "id": "a3", "dang": "dien", "muc": 2, "tham": { "k": "1..8", "t": "0|1", "s": "0|1", "p": "k*(3+2*t)", "q": "k*(4+8*t)", "h": "p*s+q*(1-s)", "a": "q*s+p*(1-s)", "r": "k*(5+8*t)" }, "voi": ["r <= 40", "r != 5", "r != 13"], "de": "Từ $M$ kẻ tiếp tuyến $MA$ tới đường tròn $(O)$, $A$ là tiếp điểm. Biết $~OM = {r}$ cm, bán kính {h} cm. Tính $MA$.", "hinh": { "loai": "phang", "ne": true, "diem": { "O": "0 {h}", "A": "0 0", "M": "{a} 0" }, "tron": "OA", "doan": "OA AM OM", "vuong": "OAM", "cham": "O", "ben": { "A": "duoi", "M": "duoi", "O": "tren" }, "cao": 115 }, "dt": "so sqrt({r}^2-{h}^2)", "dap": "{a}", "don_vi": "cm", "goi_y": ["Tam giác $OAM$ vuông tại $A$. Cạnh nào là cạnh huyền?", "$~MA^2 = {r}^2 - {h}^2$"], "giai": ["$MA$ là tiếp tuyến nên tam giác $OAM$ vuông tại $A$.", "$~MA^2 = {r}^2 - {h}^2 = {a*a}$ nên $~MA = {a}$ (cm)"] },
+        { "id": "a4", "dang": "dien", "muc": 2, "tham": { "k": "1..8", "t": "0|1", "s": "0|1", "p": "k*(3+2*t)", "q": "k*(4+8*t)", "h": "p*s+q*(1-s)", "a": "q*s+p*(1-s)", "r": "k*(5+8*t)" }, "voi": ["r <= 40", "r != 5", "r != 13"], "de": "$MA$ là tiếp tuyến của đường tròn $(O)$, $A$ là tiếp điểm. Biết $~MA = {a}$ cm, $~OM = {r}$ cm. Tính **đường kính** của đường tròn.", "dt": "so 2*sqrt({r}^2-{a}^2)", "dap": "{2*h}", "don_vi": "cm", "goi_y": ["Tính bán kính $OA$ trước, trong tam giác vuông $OAM$.", "Đề hỏi đường kính, nhớ nhân đôi."], "giai": ["Tam giác $OAM$ vuông tại $A$: $~OA^2 = {r}^2 - {a}^2 = {h*h}$, $~OA = {h}$ (cm)", "Đường kính: $2 * {h} = {2*h}$ (cm)"] },
+        { "id": "a5", "dang": "tim-loi", "muc": 2, "khong_kiem": true, "de": "$MA$ là tiếp tuyến của đường tròn $(O)$ bán kính 8 cm, $A$ là tiếp điểm, $~OM = 10$ cm. Tìm dòng sai khi bạn Hà tính $MA$.", "dong": ["$MA$ là tiếp tuyến nên góc $OAM$ vuông", "$~MA^2 = OM^2 + OA^2 = 164$", "$MA$ bằng căn bậc hai số học của số vừa tính"], "sai": 1, "sua": "$~MA^2 = OM^2 - OA^2 = 36$", "goi_y": ["Góc vuông ở $A$ thì cạnh huyền là cạnh nào?"], "giai": ["Cạnh huyền là $OM$ nên $~MA^2 = 10^2 - 8^2 = 36$, $~MA = 6$ (cm)."],
+          "khac": [{ "de": "$MB$ là tiếp tuyến của đường tròn $(O)$, $B$ là tiếp điểm. Góc $BOM$ bằng $55°$. Tìm dòng sai khi bạn Nam tính góc $OMB$.", "dong": ["$MB$ là tiếp tuyến nên góc $BOM$ vuông", "Tam giác vuông có hai góc nhọn cộng lại bằng $90°$", "Góc $OMB$ bằng $90° - 55° = 35°$"], "sai": 0, "sua": "$MB$ là tiếp tuyến nên góc $OBM$ vuông", "goi_y": ["Góc vuông nằm ở tâm hay ở tiếp điểm?"], "giai": ["Góc vuông ở tiếp điểm $B$. Vì thế góc $OMB$ bằng $90° - 55° = 35°$."] }] },
+        { "id": "a6", "dang": "dien", "muc": 3, "tham": { "m": "15..40" }, "voi": ["m != 30"], "de": "$MA$ là tiếp tuyến của đường tròn $(O)$, $A$ là tiếp điểm. $MO$ cắt đường tròn tại $B$, $B$ nằm giữa $M$ và $O$. Góc $AMO$ bằng ${2*m}°$. Tính góc $OAB$.", "hinh": { "loai": "phang", "ne": true, "diem": { "O": "0 0", "M": "5 0", "A": "O 53,13 3", "B": "O 0 3" }, "tron": "OA", "doan": "OA AM OM AB", "cham": "O", "ben": { "O": "trai", "A": "tren", "B": "duoi phai", "M": "phai" }, "phac": true, "cao": 110 }, "dt": "so (180-(90-{2*m}))/2", "dap": "{45+m}", "don_vi": "°", "goi_y": ["Tính góc $AOM$ trong tam giác vuông $OAM$ trước.", "Tam giác $OAB$ cân tại $O$, vì sao?"], "giai": ["Tam giác $OAM$ vuông tại $A$: góc $AOM$ bằng $90° - {2*m}° = {90-2*m}°$.", "$~OA = OB$ nên tam giác $OAB$ cân tại $O$.", "Góc $OAB$ bằng $(180° - {90-2*m}°) : 2 = {45+m}°$."] },
+        { "id": "a7", "dang": "dien", "muc": 3, "tham": { "k": "1..6", "t": "0|1", "s": "0|1", "p": "k*(3+2*t)", "q": "k*(4+8*t)", "h": "p*s+q*(1-s)", "a": "q*s+p*(1-s)", "r": "k*(5+8*t)", "b": "r-h" }, "voi": ["r != 5", "r != 13"], "de": "Từ $M$ kẻ tiếp tuyến $MA$ tới đường tròn $(O)$ bán kính {h} cm, $A$ là tiếp điểm. $OM$ cắt đường tròn tại $B$, $~MB = {b}$ cm. Tính $MA$.", "hinh": { "loai": "phang", "ne": true, "diem": { "O": "0 0", "M": "{r} 0", "A": "{h*h/r} {h*a/r}", "B": "{h} 0" }, "tron": "OA", "doan": "OA AM OM", "vuong": "OAM", "cham": "OB", "ben": { "O": "trai", "A": "tren", "B": "duoi phai", "M": "phai" }, "cao": 110 }, "dt": "so sqrt(({h}+{b})^2-{h}^2)", "dap": "{a}", "don_vi": "cm", "goi_y": ["$OB$ cũng là bán kính. Vậy $OM$ dài bao nhiêu?", "$~OM = {h} + {b} = {r}$ (cm)"], "giai": ["$~OM = OB + BM = {h} + {b} = {r}$ (cm)", "Tam giác $OAM$ vuông tại $A$: $~MA^2 = {r}^2 - {h}^2 = {a*a}$, $~MA = {a}$ (cm)"] }
+      ]
+    },
+    {
+      "id": "b",
+      "ten": "Nhận biết tiếp tuyến",
+      "giang": [
+        { "dang": "chao", "noi": "Chào em! Ông thợ mộc đặt thước vuông vào mép bàn tròn: một cạnh hướng về tâm, cạnh kia kẻ một đường. Đường ấy có đúng là tiếp tuyến của mép bàn không?", "hinh": { "loai": "phang", "ne": true, "diem": { "O": "0 0", "A": "O 0 3", "p": "3 3", "q": "3 -3" }, "tron": "OA", "doan": "OA", "cam": "pq", "vuong": "OAp", "cham": "O", "chu": { "O": " ", "A": " " }, "cao": 180 }, "cho": 4 },
+        { "xoa": true, "noi": "Xem lại bài trước nào. Khoảng cách từ tâm tới đường thẳng bằng bán kính thì đường thẳng tiếp xúc. Ở đây O A vuông góc với đường kẻ, mà O A lại là bán kính.", "bang": "$OA$ vuông góc với $a$ ⟶ khoảng cách từ $O$ tới $a$ là $OA$\n$OA$ là bán kính ⟶ $a$ là tiếp tuyến" },
+        { "xoa": true, "noi": "Thành ra ông thợ làm đúng. Ta có dấu hiệu này: đường thẳng đi qua một điểm của đường tròn và vuông góc với bán kính tại điểm ấy, thì là tiếp tuyến.", "bang": "**Dấu hiệu**: $a$ đi qua $A$ thuộc $(O)$ và $a$ vuông góc với $OA$\nthì $a$ là **tiếp tuyến** của $(O)$ tại $A$" },
+        { "noi": "Nhớ là phải đủ cả hai điều. Thiếu một điều là hỏng ngay.", "bang": "1. $A$ nằm **trên** đường tròn\n2. $a$ **vuông góc** với $OA$ **tại** $A$" },
+        { "xoa": true, "noi": "Thử một bài. Tam giác A B C có ba cạnh ba, bốn, năm. Vẽ đường tròn tâm B đi qua A. A C có phải tiếp tuyến không?", "hinh": { "loai": "phang", "ne": true, "diem": { "B": "0 3", "A": "0 0", "C": "4 0" }, "tron": "BA", "doan": "ABCA", "cham": "B", "do": { "AB": "3", "AC": "4", "BC": "5" }, "ben": { "A": "duoi", "C": "duoi", "B": "tren" }, "cao": 160 }, "cho": 4 },
+        { "xoa": true, "noi": "Đề chưa nói góc nào vuông cả, nên mình phải tự chứng minh. Chín cộng mười sáu bằng hai mươi lăm. Theo Pi ta go đảo, tam giác vuông ở A.", "bang": "$3^2 + 4^2 = 5^2$ nên $~AB^2 + AC^2 = BC^2$\n⟶ tam giác $ABC$ vuông tại $A$ (Pythagore đảo)" },
+        { "noi": "Giờ thì đủ hai điều: A nằm trên đường tròn tâm B, và A C vuông góc với bán kính B A tại A. Kết luận được rồi.", "bang": "$A$ thuộc đường tròn $(B)$ và $AC$ vuông góc với $BA$ tại $A$\n⟶ $AC$ là tiếp tuyến của đường tròn $(B)$" },
+        { "xoa": true, "noi": "Đến em. M nằm trên đường tròn tâm O. Muốn đường thẳng d đi qua M là tiếp tuyến thì cần thêm điều gì?", "hinh": { "loai": "phang", "ne": true, "diem": { "O": "0 0", "M": "O 0 3", "p": "2 3", "q": "4 -3" }, "tron": "OM", "doan": "OM pq", "cham": "OM", "chu": { "p": "d" }, "ben": { "M": "trai duoi" }, "cao": 150 }, "chon": ["$~d$ vuông góc với $OM$", "$~d$ đi qua $O$", "$~d$ song song với $OM$"], "dung": 0, "khen": "Đúng! Điểm nằm trên đường tròn đã có rồi, chỉ còn thiếu góc vuông.", "khen_lai": "Chuẩn, cần góc vuông ở điểm M.", "sua": [null, "Đi qua O thì nó cắt đường tròn ở hai đầu đường kính mất rồi. Em chọn lại nhé.", "Đường thẳng d đi qua M rồi, làm sao song song với O M được. Em chọn lại nhé."] },
+        { "xoa": true, "noi": "Còn một kiểu nữa, dùng khi chưa biết điểm chạm nằm đâu. Em kẻ vuông góc từ tâm xuống đường thẳng, rồi chứng minh đoạn ấy bằng bán kính.", "bang": "Biết điểm chung $A$ ⟶ chứng minh **vuông góc** với $OA$\nChưa biết ⟶ kẻ $OH$ vuông góc, chứng minh $OH$ **bằng bán kính**" },
+        { "xoa": true, "noi": "Khi viết bài, đừng viết là nhìn hình thấy vuông góc. Hình vẽ chỉ để nghĩ. Mỗi điều viết ra phải kèm lí do: đề cho, định lí, hay vừa chứng minh.", "bang": "Mỗi dòng trả lời câu hỏi \"**vì sao?**\"\nKhông viết \"nhìn hình thấy\"" },
+        { "dang": "mung", "xoa": true, "noi": "Ông thợ mộc có thước vuông, còn em có dấu hiệu nhận biết. Cứ soát đủ hai điều là chắc như đinh đóng cột. Làm thử nhé!", "bang": "**Nằm trên** đường tròn + **vuông góc** với bán kính = tiếp tuyến" }
+      ],
+      "ghi_nho": ["Đường thẳng đi qua một điểm **nằm trên** đường tròn và **vuông góc** với bán kính tại điểm ấy thì là tiếp tuyến.", "Đề cho ba cạnh thì thử **Pythagore đảo** để có góc vuông.", "Chưa biết điểm chạm: kẻ $OH$ vuông góc với đường thẳng rồi chứng minh $OH$ bằng bán kính."],
+      "cau": [
+        { "id": "b1", "dang": "chon", "muc": 1, "de": "Điều nào đủ để kết luận đường thẳng $a$ là tiếp tuyến của đường tròn $(O)$ tại $A$?", "dung": "$A$ thuộc $(O)$ và $a$ vuông góc với $OA$ tại $A$", "nhieu": [{ "c": "$a$ vuông góc với $OA$ tại $A$", "vi": "Chưa biết $A$ có nằm trên đường tròn không." }, { "c": "$A$ thuộc $(O)$ và $a$ đi qua $A$", "vi": "Nhiều đường thẳng đi qua $A$ cắt đường tròn tại hai điểm." }, { "c": "$a$ vuông góc với một bán kính", "vi": "Phải vuông góc ngay tại đầu bán kính nằm trên đường tròn. Đường trung trực của bán kính cũng vuông góc mà lại cắt đường tròn." }], "goi_y": ["Dấu hiệu có hai điều. Câu nào có đủ cả hai?"], "giai": ["Cần đủ hai điều: $A$ nằm trên đường tròn, và $a$ vuông góc với $OA$ tại $A$."],
+          "khac": [{ "de": "Kẻ $OH$ vuông góc với đường thẳng $a$ tại $H$. Cần thêm điều gì để $a$ là tiếp tuyến của đường tròn $(O)$ bán kính $R$?", "dung": "$~OH = R$", "nhieu": [{ "c": "$~OH < R$", "vi": "Khoảng cách bé hơn bán kính thì $a$ cắt đường tròn tại hai điểm." }, { "c": "$~OH > R$", "vi": "Khoảng cách lớn hơn bán kính thì $a$ không chạm tới đường tròn." }, { "c": "$H$ nằm trong đường tròn", "vi": "$H$ nằm trong thì $a$ đi xuyên qua đường tròn." }], "goi_y": ["Tiếp xúc thì khoảng cách từ tâm bằng gì?"], "giai": ["$OH$ là khoảng cách từ $O$ tới $a$. Khoảng cách bằng bán kính thì $a$ là tiếp tuyến."] }] },
+        { "id": "b2", "dang": "chon", "muc": 1, "de": "Tam giác $ABC$ vuông tại $A$. Đường thẳng $AC$ là tiếp tuyến của đường tròn nào?", "dung": "Đường tròn tâm $B$ bán kính $BA$", "nhieu": [{ "c": "Đường tròn tâm $B$ bán kính $BC$", "vi": "Đường tròn này đi qua $C$, mà góc ở $C$ không vuông." }, { "c": "Đường tròn tâm $C$ bán kính $CA$", "vi": "$AC$ đi qua tâm $C$ nên nó cắt đường tròn này." }, { "c": "Đường tròn tâm $A$ bán kính $AB$", "vi": "$AC$ đi qua tâm $A$ nên nó cắt đường tròn này." }], "goi_y": ["$AC$ vuông góc với đoạn nào? Vuông góc tại điểm nào?"], "giai": ["$AC$ vuông góc với $BA$ tại $A$, mà $A$ nằm trên đường tròn tâm $B$ bán kính $BA$."],
+          "khac": [{ "de": "Tam giác $DEF$ vuông tại $E$. Đường thẳng nào là tiếp tuyến của đường tròn tâm $D$ bán kính $DE$?", "dung": "Đường thẳng $EF$", "nhieu": [{ "c": "Đường thẳng $DE$", "vi": "$DE$ đi qua tâm $D$ nên cắt đường tròn." }, { "c": "Đường thẳng $DF$", "vi": "$DF$ đi qua tâm $D$ nên cắt đường tròn." }, { "c": "Không có đường nào", "vi": "Thử xem đường thẳng nào vuông góc với bán kính $DE$ tại $E$." }], "goi_y": ["Bán kính là $DE$. Đường nào vuông góc với $DE$ tại $E$?"], "giai": ["$EF$ vuông góc với $DE$ tại $E$, mà $E$ nằm trên đường tròn $(D)$."] }] },
+        { "id": "b3", "dang": "chon", "muc": 2, "de": "Đường tròn $(O)$ bán kính 6 cm đi qua $A$. Lấy $M$ có $~OM = 10$ cm. $MA$ dài bao nhiêu thì $MA$ là tiếp tuyến?", "dt": "so sqrt(10^2-6^2)", "dung": "8 cm", "nhieu": [{ "c": "4 cm", "vi": "Em lấy 10 trừ 6. Phải bình phương từng cạnh rồi mới trừ." }, { "c": "16 cm", "vi": "$OM$ là cạnh huyền nên $MA$ phải ngắn hơn 10 cm." }, { "c": "6 cm", "vi": "Thử lại: $6^2 + 6^2 = 72$, chưa bằng $10^2$." }], "goi_y": ["Muốn là tiếp tuyến thì góc $OAM$ phải vuông.", "Khi ấy $~OA^2 + MA^2 = OM^2$."], "giai": ["Góc $OAM$ vuông khi $~MA^2 = 10^2 - 6^2 = 64$, tức là $~MA = 8$ (cm)."],
+          "khac": [{ "de": "Đường tròn $(O)$ bán kính 5 cm đi qua $A$. Lấy $M$ có $~OM = 13$ cm. $MA$ dài bao nhiêu thì $MA$ là tiếp tuyến?", "dt": "so sqrt(13^2-5^2)", "dung": "12 cm", "nhieu": [{ "c": "8 cm", "vi": "Em lấy 13 trừ 5. Phải bình phương từng cạnh rồi mới trừ." }, { "c": "18 cm", "vi": "$OM$ là cạnh huyền nên $MA$ phải ngắn hơn 13 cm." }, { "c": "5 cm", "vi": "Thử lại: $5^2 + 5^2 = 50$, chưa bằng $13^2$." }], "goi_y": ["Muốn là tiếp tuyến thì góc $OAM$ phải vuông.", "Khi ấy $~OA^2 + MA^2 = OM^2$."], "giai": ["Góc $OAM$ vuông khi $~MA^2 = 13^2 - 5^2 = 144$, tức là $~MA = 12$ (cm)."] }] },
+        { "id": "b4", "dang": "sap-xep", "muc": 2, "de": "Tam giác $ABC$ có $~AB = 5$ cm, $~AC = 12$ cm, $~BC = 13$ cm. Xếp bài chứng minh $AC$ là tiếp tuyến của đường tròn tâm $B$ bán kính 5 cm", "buoc": ["Ta có $~AB^2 + AC^2 = 5^2 + 12^2 = 169$ và $~BC^2 = 13^2 = 169$", "Suy ra $~AB^2 + AC^2 = BC^2$, tam giác $ABC$ vuông tại $A$ (Pythagore đảo)", "Vậy $AC$ vuông góc với $AB$ tại $A$", "Mà $~BA = 5$ cm nên $A$ thuộc đường tròn $(B)$. Vậy $AC$ là tiếp tuyến"], "goi_y": ["Bắt đầu từ các số đề cho, để chứng minh góc vuông."], "giai": ["Tính bình phương, suy ra góc vuông, rồi dùng dấu hiệu nhận biết tiếp tuyến."],
+          "khac": [{ "de": "Tam giác $ABC$ cân tại $A$, $H$ là trung điểm của $BC$. Xếp bài chứng minh $BC$ là tiếp tuyến của đường tròn tâm $A$ bán kính $AH$", "buoc": ["Tam giác $ABC$ cân tại $A$, $H$ là trung điểm của $BC$ nên $AH$ là đường trung tuyến", "Trong tam giác cân, trung tuyến từ đỉnh cũng là đường cao", "Vậy $BC$ vuông góc với $AH$ tại $H$", "Mà $H$ thuộc đường tròn $(A)$ bán kính $AH$. Vậy $BC$ là tiếp tuyến"], "goi_y": ["Bắt đầu từ điều đề cho: tam giác cân và trung điểm."], "giai": ["Từ tam giác cân suy ra góc vuông, rồi dùng dấu hiệu nhận biết tiếp tuyến."] }] },
+        { "id": "b5", "dang": "tim-loi", "muc": 2, "khong_kiem": true, "de": "Tam giác $OAB$ cân tại $O$, $H$ là trung điểm của $AB$. Bạn Nam chứng minh $AB$ là tiếp tuyến của đường tròn tâm $O$ bán kính $OH$. Tìm dòng sai.", "dong": ["Tam giác $OAB$ cân tại $O$, $H$ là trung điểm nên $OH$ ⊥ $AB$", "$A$ thuộc đường tròn tâm $O$ bán kính $OH$", "$AB$ vuông góc với bán kính tại điểm thuộc đường tròn nên là tiếp tuyến"], "sai": 1, "sua": "$H$ thuộc đường tròn tâm $O$ bán kính $OH$", "goi_y": ["Bán kính là $OH$. Điểm nào cách $O$ đúng bằng $OH$?"], "giai": ["$OA$ dài hơn $OH$ nên $A$ nằm ngoài đường tròn. Điểm thuộc đường tròn là $H$."],
+          "khac": [{ "de": "Tam giác $ABC$ có $~AB = 8$ cm, $~AC = 15$ cm, $~BC = 17$ cm. Bạn Minh chứng minh $AC$ là tiếp tuyến của đường tròn tâm $B$ bán kính 8 cm. Tìm dòng sai.", "dong": ["$8^2 + 15^2 = 17^2$ nên $~AB^2 + AC^2 = BC^2$", "Suy ra tam giác $ABC$ vuông tại $A$", "$AC$ vuông góc với $BC$, vậy $AC$ là tiếp tuyến"], "sai": 2, "sua": "$AC$ vuông góc với $AB$ tại $A$, $A$ thuộc đường tròn, vậy $AC$ là tiếp tuyến", "goi_y": ["Tam giác vuông tại $A$ thì hai cạnh nào vuông góc với nhau?"], "giai": ["Góc vuông ở $A$ là góc giữa $AB$ và $AC$, không phải $AC$ và $BC$."] }] },
+        { "id": "b6", "dang": "ghep", "muc": 2, "de": "Đường tròn tâm $O$ bán kính 6 cm đi qua $A$. Ghép mỗi điều biết thêm với kết luận về đường thẳng $AM$", "cap": [["$~AM = 8$ cm, $~OM = 10$ cm", "Tiếp tuyến, vì $6^2 + 8^2 = 10^2$"], ["$~AM = 8$ cm, $~OM = 9$ cm", "Không là tiếp tuyến, vì $6^2 + 8^2 > 9^2$"], ["Góc $OAM$ bằng $90°$", "Tiếp tuyến, vì vuông góc với $OA$ tại $A$"], ["$M$ trùng với $O$", "Đi qua tâm, cắt tại hai điểm"]], "goi_y": ["Cho ba cạnh thì thử Pythagore đảo.", "Cho sẵn góc thì xem góc ấy có vuông không."], "giai": ["$6^2 + 8^2 = 100 = 10^2$: vuông tại $A$. Còn $9^2 = 81$ khác 100 nên không vuông."],
+          "khac": [{ "de": "Đường tròn tâm $O$ bán kính 9 cm. Ghép mỗi điều biết thêm với kết luận về đường thẳng $a$", "cap": [["$~a$ cách $O$ 9 cm", "Tiếp tuyến, vì khoảng cách bằng bán kính"], ["$~a$ cách $O$ 8 cm", "Cắt đường tròn tại hai điểm"], ["$~a$ cách $O$ 11 cm", "Không giao với đường tròn"], ["$a$ ⊥ $OA$ tại $A$, $A$ thuộc đường tròn", "Tiếp tuyến, vì vuông góc với bán kính"]], "goi_y": ["Cho khoảng cách thì so với bán kính 9 cm."], "giai": ["So khoảng cách với 9: bằng thì tiếp xúc, bé hơn thì cắt, lớn hơn thì không giao.", "Vuông góc với bán kính tại điểm thuộc đường tròn là dấu hiệu nhận biết tiếp tuyến."] }] },
+        { "id": "b7", "dang": "chon", "muc": 3, "de": "Tia phân giác của góc $xOy$ đi qua $I$. Vẽ đường tròn tâm $I$ tiếp xúc với $Ox$. Vì sao đường tròn ấy cũng tiếp xúc với $Oy$?", "dung": "Vì $I$ nằm trên tia phân giác nên cách đều $Ox$ và $Oy$", "nhieu": [{ "c": "Vì nhìn hình thấy đường tròn chạm vào $Oy$", "vi": "Nhìn hình không phải là lí do. Phải so khoảng cách với bán kính." }, { "c": "Vì $OI$ là bán kính của đường tròn", "vi": "$I$ là tâm, còn $O$ không nằm trên đường tròn." }, { "c": "Vì $Oy$ vuông góc với $OI$", "vi": "$OI$ là tia phân giác, không vuông góc với $Oy$." }], "goi_y": ["Muốn tiếp xúc thì khoảng cách từ $I$ tới $Oy$ phải bằng bán kính.", "Điểm nằm trên tia phân giác có tính chất gì?"], "giai": ["$I$ cách đều $Ox$ và $Oy$. Khoảng cách tới $Ox$ bằng bán kính nên khoảng cách tới $Oy$ cũng bằng bán kính.", "Vậy $Oy$ là tiếp tuyến."],
+          "khac": [{ "de": "Tam giác $ABC$ có ba đường phân giác cắt nhau tại $I$. Đường tròn tâm $I$ tiếp xúc với $AB$. Vì sao nó tiếp xúc với cả $BC$ và $CA$?", "dung": "Vì $I$ cách đều ba cạnh của tam giác", "nhieu": [{ "c": "Vì $I$ cách đều ba đỉnh của tam giác", "vi": "Cách đều ba đỉnh là giao điểm của ba đường trung trực." }, { "c": "Vì nhìn hình thấy đường tròn chạm cả ba cạnh", "vi": "Nhìn hình không phải là lí do. Phải so khoảng cách với bán kính." }, { "c": "Vì $IA$ là bán kính của đường tròn", "vi": "Bán kính là khoảng cách từ $I$ tới cạnh, không phải tới đỉnh." }], "goi_y": ["Muốn tiếp xúc thì khoảng cách từ $I$ tới mỗi cạnh phải bằng bán kính.", "Điểm nằm trên tia phân giác có tính chất gì?"], "giai": ["$I$ nằm trên cả ba đường phân giác nên cách đều ba cạnh.", "Khoảng cách tới $AB$ bằng bán kính nên khoảng cách tới $BC$, $CA$ cũng bằng bán kính."] }] },
+        { "id": "b8", "dang": "dien", "muc": 3, "tham": { "k": "1..8", "t": "0|1", "p": "k*(3+2*t)", "q": "k*(4+8*t)", "r": "k*(5+8*t)" }, "voi": ["r != 5", "r != 13", "r <= 65"], "de": "Tam giác $ABC$ có $~AB = {p}$ cm, $~AC = {q}$ cm. Đường thẳng $AC$ là tiếp tuyến của đường tròn tâm $B$ bán kính {p} cm. Tính $BC$.", "dt": "so sqrt({p}^2+{q}^2)", "dap": "{r}", "don_vi": "cm", "goi_y": ["$~BA = {p}$ cm nên $A$ nằm trên đường tròn. Vậy tiếp điểm là điểm nào?", "$AC$ là tiếp tuyến tại $A$ thì góc $BAC$ bằng bao nhiêu?"], "giai": ["$A$ thuộc đường tròn $(B)$ và nằm trên tiếp tuyến $AC$ nên $A$ là tiếp điểm.", "Góc $BAC$ vuông: $~BC^2 = {p}^2 + {q}^2 = {r*r}$, $~BC = {r}$ (cm)"] }
+      ]
+    },
+    {
+      "id": "c",
+      "ten": "Hai tiếp tuyến cắt nhau",
+      "giang": [
+        { "dang": "chao", "noi": "Chào em! Viên kem tròn nằm gọn trong ốc quế. Nhìn ngang, hai mép ốc quế là hai đường thẳng cùng chạm vào viên kem. Hai đoạn từ chóp ốc tới chỗ chạm có bằng nhau không?", "hinh": { "loai": "phang", "ne": true, "diem": { "O": "0 0", "M": "0 -6", "A": "-2,6 -1,5", "B": "2,6 -1,5" }, "tron": "OA", "doan": "MA MB", "cham": "AB", "chu": { "O": " ", "M": " ", "A": " ", "B": " " }, "cao": 195 }, "cho": 4 },
+        { "xoa": true, "noi": "Đặt tên nào. M là chóp ốc, A và B là hai chỗ chạm. M A và M B là hai tiếp tuyến kẻ từ M. Nối thêm O A, O B và O M.", "hinh": { "loai": "phang", "ne": true, "diem": { "O": "0 0", "M": "5 0", "A": "1,8 2,4", "B": "1,8 -2,4" }, "tron": "OA", "doan": "MA MB", "cham": "O", "ben": { "O": "trai", "M": "phai", "A": "tren", "B": "duoi" }, "dut": "OA OB OM", "vuong": "OAM OBM", "cao": 190 } },
+        { "xoa": true, "noi": "Hai tam giác O A M và O B M đều vuông, chung cạnh huyền O M, lại có O A bằng O B. Cạnh huyền và cạnh góc vuông bằng nhau, nên hai tam giác bằng nhau.", "hinh": { "loai": "phang", "ne": true, "diem": { "O": "0 0", "M": "5 0", "A": "1,8 2,4", "B": "1,8 -2,4" }, "tron": "OA", "doan": "MA MB", "cham": "O", "ben": { "O": "trai", "M": "phai", "A": "tren", "B": "duoi" }, "dut": "OA OB OM", "vuong": "OAM OBM", "cao": 135 }, "bang": "$OM$ chung, $~OA = OB$, góc $OAM$ và góc $OBM$ vuông\n⟶ tam giác $OAM$ = tam giác $OBM$" },
+        { "xoa": true, "noi": "Từ hai tam giác bằng nhau, em được cả một rổ kết quả. Hai đoạn tiếp tuyến bằng nhau. M O chia đôi góc A M B. O M chia đôi góc A O B.", "bang": "$~MA = MB$\n$MO$ là tia phân giác của góc $AMB$\n$OM$ là tia phân giác của góc $AOB$" },
+        { "xoa": true, "noi": "Thử tính góc. Góc A M B bằng năm mươi độ. Chia đôi, góc A M O là hai mươi lăm độ. Tam giác vuông ở A, nên góc A O M là sáu mươi lăm độ.", "hinh": { "loai": "phang", "ne": true, "diem": { "O": "0 0", "M": "7,1 0", "A": "O 65 3", "B": "O -65 3" }, "tron": "OA", "doan": "MA MB OA", "dut": "OB OM", "goc": [["OMA", "25°", 1], ["AOM", "65°", 2]], "vuong": "OAM", "cham": "O", "ben": { "O": "trai", "M": "phai", "A": "tren", "B": "duoi" }, "cao": 175 } },
+        { "xoa": true, "noi": "Nhanh hơn nữa: tứ giác O A M B có hai góc vuông ở A và B. Tổng bốn góc là ba trăm sáu mươi độ, nên hai góc còn lại cộng lại bằng một trăm tám mươi.", "bang": "Góc $AMB$ + góc $AOB$ = $180°$\nGóc $AMB$ bằng $50°$ ⟶ góc $AOB$ bằng $130°$" },
+        { "xoa": true, "noi": "Em thử nhé. M A, M B là hai tiếp tuyến, góc A O B bằng một trăm mười độ. Góc A M B bằng bao nhiêu?", "hinh": { "loai": "phang", "ne": true, "diem": { "O": "0 0", "M": "5,23 0", "A": "O 55 3", "B": "O -55 3" }, "tron": "OA", "doan": "MA MB OA OB", "goc": [["AOB", "110°", 1]], "cham": "O", "ben": { "O": "trai", "M": "phai", "A": "tren", "B": "duoi" }, "cao": 165 }, "dt": "so 180-110", "chon": ["$110°$", "$55°$", "$70°$"], "dung": 2, "khen": "Giỏi! Hai góc ấy cộng lại bằng một trăm tám mươi độ.", "khen_lai": "Đúng rồi, một trăm tám mươi trừ một trăm mười.", "sua": ["Hai góc ấy không bằng nhau, chúng cộng lại được một trăm tám mươi độ. Em chọn lại nhé.", "Năm mươi lăm là một nửa góc A O B, chưa phải góc ở M. Em chọn lại nhé.", null] },
+        { "xoa": true, "noi": "Còn một điều đẹp nữa. M A bằng M B, O A bằng O B, nên cả M và O đều nằm trên đường trung trực của A B. Vậy O M vuông góc với A B, tại trung điểm.", "hinh": { "loai": "phang", "ne": true, "diem": { "O": "0 0", "M": "5 0", "A": "1,8 2,4", "B": "1,8 -2,4" }, "tron": "OA", "doan": "MA MB", "cham": "O", "ben": { "O": "trai", "M": "phai", "A": "tren", "B": "duoi" }, "dut": "OA OB", "cam": "OM", "xanh": "AB", "cao": 145 }, "bang": "$OM$ là **đường trung trực** của $AB$" },
+        { "xoa": true, "noi": "Chú ý chỗ này: M A bằng M B chỉ đúng khi cả hai là tiếp tuyến kẻ từ cùng một điểm M. Hai tiếp tuyến không cùng xuất phát thì không có chuyện ấy.", "bang": "Hai tiếp tuyến kẻ từ **cùng một điểm** mới có $~MA = MB$" },
+        { "xoa": true, "noi": "Lát nữa em viết một bài chứng minh tiếp tuyến vào vở. Nhớ khung này: nêu điều đã biết, chỉ ra góc vuông, nói điểm nằm trên đường tròn, rồi kết luận.", "bang": "1. Từ điều đã biết, suy ra **góc vuông**\n2. Chỉ ra điểm **thuộc đường tròn**\n3. Kết luận **tiếp tuyến**, rồi tính tiếp" },
+        { "dang": "mung", "xoa": true, "noi": "Lần tới ăn kem ốc quế, em nhớ nhìn hai mép ốc nhé: hai đoạn tiếp tuyến bằng nhau đấy. Ăn nhanh kẻo chảy! Giờ thì làm bài đã.", "bang": "$~MA = MB$, $OM$ chia đôi hai góc, $OM$ ⊥ $AB$" }
+      ],
+      "ghi_nho": ["Hai tiếp tuyến kẻ từ $M$ tới $(O)$, tiếp điểm $A$ và $B$ thì $~MA = MB$.", "$MO$ là tia phân giác của góc $AMB$, $OM$ là tia phân giác của góc $AOB$.", "$OM$ là đường trung trực của $AB$. Góc $AMB$ và góc $AOB$ cộng lại bằng $180°$."],
+      "cau": [
+        { "id": "c1", "dang": "dien", "muc": 1, "tham": { "n": "30..130" }, "voi": ["n != 50", "n != 70", "n != 90"], "de": "$MA$, $MB$ là hai tiếp tuyến của đường tròn $(O)$, $A$ và $B$ là tiếp điểm. Góc $AMB$ bằng ${n}°$. Tính góc $AOB$.", "hinh": { "loai": "phang", "ne": true, "diem": { "O": "0 0", "M": "5 0", "A": "1,8 2,4", "B": "1,8 -2,4" }, "tron": "OA", "doan": "MA MB OA OB", "cham": "O", "ben": { "O": "trai", "M": "phai", "A": "tren", "B": "duoi" }, "phac": true, "cao": 115 }, "dt": "so 180-{n}", "dap": "{180-n}", "don_vi": "°", "goi_y": ["Tứ giác $OAMB$ có hai góc vuông ở $A$ và $B$.", "Hai góc còn lại cộng lại bằng $180°$."], "giai": ["Góc ở $A$ và $B$ đều vuông nên góc $AOB$ cộng góc $AMB$ bằng $360° - 90° - 90° = 180°$.", "Góc $AOB$ bằng $180° - {n}° = {180-n}°$."] },
+        { "id": "c2", "dang": "chon", "muc": 1, "de": "$MA$, $MB$ là hai tiếp tuyến của đường tròn $(O)$, $A$ và $B$ là tiếp điểm. Điều nào **sai**?", "hinh": { "loai": "phang", "ne": true, "diem": { "O": "0 0", "M": "5 0", "A": "1,8 2,4", "B": "1,8 -2,4" }, "tron": "OA", "doan": "MA MB OA OB", "cham": "O", "ben": { "O": "trai", "M": "phai", "A": "tren", "B": "duoi" }, "dut": "OM", "cao": 95 }, "dung": "$~MA = OA$", "nhieu": [{ "c": "$~MA = MB$", "vi": "Hai tiếp tuyến kẻ từ cùng một điểm thì bằng nhau, điều này đúng." }, { "c": "Góc $AMO$ bằng góc $BMO$", "vi": "$MO$ là tia phân giác của góc $AMB$, điều này đúng." }, { "c": "Góc $OAM$ bằng $90°$", "vi": "Tiếp tuyến vuông góc với bán kính, điều này đúng." }], "goi_y": ["Ba điều là tính chất vừa học. Điều còn lại không phải lúc nào cũng đúng."], "giai": ["$MA$ là đoạn tiếp tuyến, $OA$ là bán kính. Hai đoạn ấy thường không bằng nhau."],
+          "khac": [{ "de": "$PC$, $PD$ là hai tiếp tuyến của đường tròn $(O)$, $C$ và $D$ là tiếp điểm. Điều nào **sai**?", "hinh": { "loai": "phang", "ne": true, "diem": { "O": "0 0", "P": "5 0", "C": "1,8 2,4", "D": "1,8 -2,4" }, "tron": "OC", "doan": "PC PD OC OD", "dut": "OP", "cham": "O", "ben": { "O": "trai", "P": "phai", "C": "tren", "D": "duoi" }, "cao": 95 }, "dung": "Tam giác $PCD$ luôn đều", "nhieu": [{ "c": "Tam giác $PCD$ cân tại $P$", "vi": "$~PC = PD$ nên điều này đúng." }, { "c": "$OP$ vuông góc với $CD$", "vi": "$OP$ là đường trung trực của $CD$, điều này đúng." }, { "c": "Góc $COP$ bằng góc $DOP$", "vi": "$OP$ là tia phân giác của góc $COD$, điều này đúng." }], "goi_y": ["Ba điều là tính chất vừa học. Điều còn lại chỉ đúng khi góc $CPD$ bằng $60°$."], "giai": ["Chỉ biết $~PC = PD$ nên tam giác $PCD$ cân. Muốn đều thì góc $CPD$ phải bằng $60°$."] }] },
+        { "id": "c3", "dang": "dien", "muc": 2, "tham": { "k": "1..8", "t": "0|1", "s": "0|1", "p": "k*(3+2*t)", "q": "k*(4+8*t)", "h": "p*s+q*(1-s)", "a": "q*s+p*(1-s)", "r": "k*(5+8*t)" }, "voi": ["r <= 40", "r != 5", "r != 13"], "de": "$MA$, $MB$ là hai tiếp tuyến của đường tròn $(O)$ bán kính {h} cm, $A$ và $B$ là tiếp điểm. Biết $~OM = {r}$ cm. Tính $MB$.", "hinh": { "loai": "phang", "ne": true, "diem": { "O": "0 0", "M": "{r} 0", "A": "{h*h/r} {h*a/r}", "B": "{h*h/r} {0-h*a/r}" }, "tron": "OA", "doan": "MA MB OB OM", "vuong": "OBM", "cham": "O", "ben": { "O": "trai", "M": "phai", "A": "tren", "B": "duoi" }, "cao": 115 }, "dt": "so sqrt({r}^2-{h}^2)", "dap": "{a}", "don_vi": "cm", "goi_y": ["Tam giác $OBM$ vuông tại tiếp điểm $B$.", "$~MB^2 = OM^2 - OB^2$"], "giai": ["Tam giác $OBM$ vuông tại $B$, $~OB = {h}$ (cm).", "$~MB^2 = {r}^2 - {h}^2 = {a*a}$ nên $~MB = {a}$ (cm)"] },
+        { "id": "c4", "dang": "dien", "muc": 2, "tham": { "n": "15..40" }, "voi": ["n != 25", "n != 35"], "de": "$MA$, $MB$ là hai tiếp tuyến của đường tròn $(O)$, $A$ và $B$ là tiếp điểm. Góc $AMO$ bằng ${n}°$. Tính góc $MAB$.", "hinh": { "loai": "phang", "ne": true, "diem": { "O": "0 0", "M": "5 0", "A": "1,8 2,4", "B": "1,8 -2,4" }, "tron": "OA", "doan": "MA MB AB", "cham": "O", "ben": { "O": "trai", "M": "phai", "A": "tren", "B": "duoi" }, "dut": "OM", "phac": true, "cao": 115 }, "dt": "so (180-2*{n})/2", "dap": "{90-n}", "don_vi": "°", "goi_y": ["$MO$ là tia phân giác của góc $AMB$. Vậy góc $AMB$ bằng bao nhiêu?", "Tam giác $MAB$ cân tại $M$."], "giai": ["Góc $AMB$ bằng $2 * {n}° = {2*n}°$.", "$~MA = MB$ nên tam giác $MAB$ cân tại $M$.", "Góc $MAB$ bằng $(180° - {2*n}°) : 2 = {90-n}°$."] },
+        { "id": "c5", "dang": "ghep", "muc": 2, "de": "$MA$, $MB$ là hai tiếp tuyến của $(O)$, $A$ và $B$ là tiếp điểm. Ghép mỗi điều với lí do của nó", "cap": [["Góc $OAM$ bằng $90°$", "Tiếp tuyến vuông góc với bán kính"], ["$~MA = MB$", "Hai tiếp tuyến cắt nhau tại $M$"], ["$~OA = OB$", "Cùng là bán kính"], ["Góc $AOB$ + góc $AMB$ = $180°$", "Tổng bốn góc của tứ giác $OAMB$"]], "goi_y": ["Bắt đầu từ $~OA = OB$."], "giai": ["Mỗi điều viết ra phải có một lí do: định nghĩa, định lí, hoặc điều vừa chứng minh."],
+          "khac": [{ "de": "$MA$, $MB$ là hai tiếp tuyến của $(O)$, góc $AMB$ bằng $60°$. Ghép mỗi góc với số đo của nó", "cap": [["Góc $AMO$", "$30°$"], ["Góc $AOM$", "$60°$"], ["Góc $OAM$", "$90°$"], ["Góc $AOB$", "$120°$"]], "goi_y": ["$MO$ chia đôi góc $AMB$."], "giai": ["Góc $AMO$ bằng $60° : 2 = 30°$, góc $AOM$ bằng $90° - 30° = 60°$.", "Góc $AOB$ bằng $180° - 60° = 120°$."] }] },
+        { "id": "c6", "dang": "sap-xep", "muc": 2, "de": "$MA$, $MB$ là hai tiếp tuyến của $(O)$, $A$ và $B$ là tiếp điểm. Xếp bài chứng minh $~MA = MB$", "buoc": ["$MA$, $MB$ là tiếp tuyến nên góc $OAM$ và góc $OBM$ đều vuông", "Hai tam giác vuông $OAM$ và $OBM$ có $OM$ chung, $~OA = OB$ (bán kính)", "Suy ra hai tam giác bằng nhau (cạnh huyền, cạnh góc vuông)", "Vậy $~MA = MB$ (hai cạnh tương ứng)"], "goi_y": ["Phải có góc vuông thì mới nói được là tam giác vuông."], "giai": ["Góc vuông, đủ điều kiện, hai tam giác bằng nhau, rồi cạnh tương ứng."],
+          "khac": [{ "de": "$MA$, $MB$ là hai tiếp tuyến của $(O)$, $A$ và $B$ là tiếp điểm. Xếp bài chứng minh $OM$ vuông góc với $AB$", "buoc": ["$MA$, $MB$ là hai tiếp tuyến cắt nhau nên $~MA = MB$", "Vậy $M$ cách đều $A$ và $B$. Lại có $~OA = OB$ (bán kính)", "Cả $M$ và $O$ cách đều $A$, $B$ nên $OM$ là đường trung trực của $AB$", "Suy ra $OM$ vuông góc với $AB$"], "goi_y": ["Bắt đầu từ tính chất hai tiếp tuyến cắt nhau."], "giai": ["Hai điểm cách đều $A$ và $B$ thì cùng nằm trên đường trung trực của $AB$."] }] },
+        { "id": "c7", "dang": "dien", "muc": 3, "tham": { "x": "3..12", "y": "3..12", "z": "3..12" }, "voi": ["x != y", "y != z", "x != z"], "de": "Một đường tròn tiếp xúc với cả ba cạnh của tam giác $ABC$ tại $D$, $E$, $F$ như hình. Biết $~AF = {x}$ cm, $~BD = {y}$ cm, $~CE = {z}$ cm. Tính chu vi tam giác $ABC$.", "hinh": { "loai": "phang", "ne": true, "diem": { "A": "0 0", "B": "14 0", "C": "5 12", "I": "6 4", "D": "I _ BC", "E": "I _ CA", "F": "I _ AB" }, "tron": "IF", "doan": "ABCA", "cham": "DEF", "chu": { "I": " " }, "phac": true, "cao": 105 }, "dt": "so 2*({x}+{y}+{z})", "dap": "{2*(x+y+z)}", "don_vi": "cm", "goi_y": ["Từ $A$ có hai tiếp tuyến $AF$ và $AE$. Chúng thế nào với nhau?", "Tương tự với $B$ và $C$: mỗi đoạn xuất hiện hai lần."], "giai": ["Hai tiếp tuyến cắt nhau: $~AE = AF = {x}$, $~BF = BD = {y}$, $~CD = CE = {z}$ (cm)", "Chu vi: $2 * ({x} + {y} + {z}) = {2*(x+y+z)}$ (cm)"] },
+        { "id": "c8", "dang": "dien", "muc": 3, "tham": { "r": "5..30" }, "voi": ["r != 13"], "de": "$MA$, $MB$ là hai tiếp tuyến của đường tròn $(O)$ bán kính {r} cm, $A$ và $B$ là tiếp điểm. Góc $AMB$ bằng $90°$. Tính chu vi tứ giác $OAMB$.", "dt": "so 4*{r}", "dap": "{4*r}", "don_vi": "cm", "goi_y": ["Tứ giác $OAMB$ có mấy góc vuông?", "Hình chữ nhật có hai cạnh kề $~OA = OB$ thì là hình gì?"], "giai": ["Góc $OAM$, $AMB$, $OBM$ đều vuông nên $OAMB$ là hình chữ nhật.", "Lại có $~OA = OB$ nên $OAMB$ là hình vuông cạnh {r} cm.", "Chu vi: $4 * {r} = {4*r}$ (cm)"] }
+      ],
+      "viet": {
+        "toan": true,
+        "phan": [
+          {
+            "ten": "Lời giải",
+            "khung": [
+              {
+                "ten": "Góc vuông",
+                "viec": "Từ điều đề cho, chứng minh hai đường vuông góc. Ghi rõ vì sao.",
+                "dau": "Ta có ... nên ... (vì ...)"
+              },
+              {
+                "ten": "Tiếp tuyến",
+                "viec": "Chỉ ra điểm nằm trên đường tròn rồi kết luận tiếp tuyến.",
+                "dau": "Mà ... thuộc đường tròn nên ... là tiếp tuyến."
+              },
+              {
+                "ten": "Tính tiếp",
+                "viec": "Dùng tam giác vuông để tính điều đề hỏi.",
+                "dau": "Áp dụng định lí Pythagore: ..."
+              },
+              {
+                "ten": "Kết luận",
+                "viec": "Trả lời đủ hai điều đề hỏi.",
+                "dau": "Vậy ..."
+              }
+            ],
+            "goi_y": [
+              "Vẽ hình trước. Ghi các số đo đề cho lên hình.",
+              "Đề cho ba cạnh thì thử Pythagore đảo.",
+              "Mỗi dòng viết ra, em tự hỏi: vì sao có điều này?"
+            ]
+          }
+        ],
+        "soat": [
+          "Em đã **vẽ hình**, có tâm, bán kính và tiếp tuyến",
+          "Em nói rõ góc vuông ở **điểm nào**, vì sao vuông",
+          "Em nói rõ điểm ấy **nằm trên đường tròn**",
+          "Không có chỗ nào viết \"nhìn hình thấy\""
+        ],
+        "muc": [
+          {
+            "ten": "Chứng minh góc vuông",
+            "diem": 1,
+            "dat": "Nêu đủ điều kiện, có lí do (Pythagore đảo, tam giác cân, đề cho) và chỉ ra góc vuông ở đúng đỉnh. Lập luận cách khác mà đúng vẫn cho đủ. Đúng kết luận mà thiếu lí do thì cho một nửa.",
+            "chua": "Viết ngay là vuông góc mà không có lí do, hoặc chỉ nói nhìn hình thấy.",
+            "khen": "Con chứng minh góc vuông chặt chẽ, có lí do.",
+            "sua": "Con xem lại chỗ góc vuông: ghi thêm vì sao nó vuông.",
+            "sua_ngan": "chỗ chứng minh góc vuông"
+          },
+          {
+            "ten": "Kết luận tiếp tuyến",
+            "diem": 1,
+            "dat": "Nói đủ hai điều: điểm nằm trên đường tròn, và đường thẳng vuông góc với bán kính tại điểm ấy. Thiếu một điều thì cho một nửa. Con làm theo cách khoảng cách từ tâm bằng bán kính cũng đúng.",
+            "chua": "Chỉ ghi là tiếp tuyến mà không nêu điều nào.",
+            "khen": "Con nêu đủ hai điều của dấu hiệu tiếp tuyến.",
+            "sua": "Con nhớ nói đủ hai điều: điểm nằm trên đường tròn, và vuông góc với bán kính tại điểm ấy.",
+            "sua_ngan": "chỗ kết luận tiếp tuyến"
+          },
+          {
+            "ten": "Tính tiếp",
+            "diem": 0.5,
+            "dat": "Dùng đúng tam giác vuông, thay số đúng, ra đúng đáp số có đơn vị.",
+            "chua": "Nhầm cạnh huyền, hoặc tính sai.",
+            "khen": "Con tính đúng độ dài đề hỏi.",
+            "sua": "Con xem lại cạnh nào là cạnh huyền rồi tính lại.",
+            "sua_ngan": "phần tính độ dài"
+          },
+          {
+            "ten": "Hình vẽ và trình bày",
+            "diem": 0.5,
+            "dat": "Có hình vẽ đúng, các dòng nối nhau rõ ràng, có câu \"Vậy\".",
+            "chua": "Không vẽ hình, hoặc viết lộn xộn khó theo.",
+            "khen": "Hình con vẽ rõ, bài viết dễ theo.",
+            "sua": "Con vẽ hình trước khi viết, và mỗi ý xuống một dòng.",
+            "sua_ngan": "hình vẽ và cách trình bày"
+          }
+        ],
+        "uu_tien": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "de": [
+          {
+            "hoi": "Tam giác biết ba cạnh",
+            "doc": "Tam giác $ABC$ có $~AB = 6$ cm, $~AC = 8$ cm, $~BC = 10$ cm. Vẽ đường tròn tâm $B$ bán kính 6 cm. Chứng minh $AC$ là tiếp tuyến của đường tròn. Lấy $D$ thuộc tia đối của tia $AC$ sao cho $~AD = 4,5$ cm. Tính $BD$.",
+            "phe": [
+              {
+                "ten": "Bài giải",
+                "mau": [
+                  [
+                    "Ta có $~AB^2 + AC^2 = 6^2 + 8^2 = 100$ và $~BC^2 = 10^2 = 100$.\nNên $~AB^2 + AC^2 = BC^2$. Theo định lí Pythagore đảo, tam giác $ABC$ vuông tại $A$, tức là $AC$ vuông góc với $BA$ tại $A$.",
+                    "Lại có $~BA = 6$ cm bằng bán kính nên $A$ thuộc đường tròn $(B)$.\nVậy $AC$ là tiếp tuyến của đường tròn $(B)$ tại $A$.",
+                    "$D$ nằm trên đường thẳng $AC$ nên góc $BAD$ vuông. Tam giác $BAD$ vuông tại $A$:\n$~BD^2 = AB^2 + AD^2 = 6^2 + 4,5^2 = 56,25$ nên $~BD = 7,5$ (cm).",
+                    "Vậy $AC$ là tiếp tuyến của đường tròn $(B)$, và $~BD = 7,5$ cm."
+                  ]
+                ]
+              }
+            ]
+          },
+          {
+            "hoi": "Tam giác cân và trung điểm",
+            "doc": "Tam giác $ABC$ cân tại $A$, $~AB = 13$ cm, $~BC = 10$ cm. Gọi $H$ là trung điểm của $BC$. Vẽ đường tròn tâm $A$ bán kính $AH$. Chứng minh $BC$ là tiếp tuyến của đường tròn. Tính bán kính của đường tròn.",
+            "phe": [
+              {
+                "ten": "Bài giải",
+                "mau": [
+                  [
+                    "Tam giác $ABC$ cân tại $A$, $H$ là trung điểm của $BC$ nên $AH$ là đường trung tuyến, cũng là đường cao.\nVậy $BC$ vuông góc với $AH$ tại $H$.",
+                    "$H$ thuộc đường tròn tâm $A$ bán kính $AH$, và $BC$ vuông góc với bán kính $AH$ tại $H$.\nVậy $BC$ là tiếp tuyến của đường tròn $(A)$ tại $H$.",
+                    "$H$ là trung điểm của $BC$ nên $~HB = 10 : 2 = 5$ (cm). Tam giác $AHB$ vuông tại $H$:\n$~AH^2 = AB^2 - HB^2 = 13^2 - 5^2 = 144$ nên $~AH = 12$ (cm).",
+                    "Vậy $BC$ là tiếp tuyến của đường tròn $(A)$, và bán kính đường tròn là 12 cm."
+                  ]
+                ]
+              }
+            ]
+          },
+          {
+            "hoi": "Điểm nằm ngoài đường tròn",
+            "doc": "Cho đường tròn tâm $O$ bán kính 9 cm và điểm $A$ nằm trên đường tròn. Lấy điểm $M$ sao cho $~OM = 15$ cm và $~MA = 12$ cm. Chứng minh $MA$ là tiếp tuyến của đường tròn. Kẻ tiếp tuyến thứ hai $MB$, $B$ là tiếp điểm. Tính chu vi tứ giác $OAMB$.",
+            "phe": [
+              {
+                "ten": "Bài giải",
+                "mau": [
+                  [
+                    "Ta có $~OA^2 + MA^2 = 9^2 + 12^2 = 225$ và $~OM^2 = 15^2 = 225$.\nNên $~OA^2 + MA^2 = OM^2$. Theo định lí Pythagore đảo, tam giác $OAM$ vuông tại $A$, tức là $MA$ vuông góc với $OA$ tại $A$.",
+                    "Mà $A$ thuộc đường tròn $(O)$.\nVậy $MA$ là tiếp tuyến của đường tròn $(O)$ tại $A$.",
+                    "$MA$, $MB$ là hai tiếp tuyến cắt nhau tại $M$ nên $~MB = MA = 12$ (cm). $~OB = OA = 9$ (cm).\nChu vi tứ giác $OAMB$ là $2 * 9 + 2 * 12 = 42$ (cm).",
+                    "Vậy $MA$ là tiếp tuyến của đường tròn $(O)$, và chu vi tứ giác $OAMB$ là 42 cm."
+                  ]
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    }
+  ]
+}

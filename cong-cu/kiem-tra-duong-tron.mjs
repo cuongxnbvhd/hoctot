@@ -60,7 +60,7 @@ export function soatDuongTron(c, loi) {
   if (c.dang === 'chon') { let het = true; [c.dung, ...c.nhieu.map(noiDung)].forEach((s, i) => { const v = f(s); if (v === null) het = false; else if (v !== (i === 0)) loi(`lựa chọn "${s}" ${i ? 'cũng đúng' : 'KHÔNG đúng'} theo ${c.dt}`); }); return het; }
   if (c.dang === 'dien') {
     if (!f.ds) { loi('câu điền số thì "dt" phải viết kiểu "so ..."'); return false; }
-    const dap = c.kieu === 'cap' ? c.dap.split(';').map((x) => tinh(x)) : [tinh(c.dap)], pi = /^\$pi\$/.test((c.don_vi || '').trim());
+    const dap = c.kieu === 'cap' ? c.dap.split(';').map((x) => tinh(x)) : [tinh(c.dap)], pi = /^(\$pi\$|π)/.test((c.don_vi || '').trim());
     if (dap.length !== f.ds.length) loi(`đáp số có ${dap.length} số mà "dt" có ${f.ds.length} số`);
     dap.forEach((x, i) => { const g = pi ? nhan(x, tinh('pi')) : x; if (f.ds[i] && !bang(g, f.ds[i])) loi(`đáp số ${raChuoi(g)} khác ${raChuoi(f.ds[i])} tính từ ${c.dt}`); }); return true;
   }

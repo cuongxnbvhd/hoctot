@@ -163,7 +163,7 @@ export function soatBacHai(c, loi) {
   const dong = [...(c.goi_y || []).map((s) => ['gợi ý', s]), ...(c.giai || []).map((s) => ['lời giải', s])];
   it(dong).forEach(loi);
   if (c.dang === 'dien') {
-    const d = c.dap.split(';').map((x) => tinh(x)), hoi = c.hoi ? c.hoi.split(';').map((h) => thuTinh(() => tinh(h, goc))) : d.length === 2 ? [goc.x_1, goc.x_2] : /nghiệm (?:lớn|dương)/.test(c.de) ? [goc.x_2] : /nghiệm (?:nhỏ|âm)/.test(c.de) ? [goc.x_1] : goc.nghiem.length === 1 ? [goc.x_1] : null;
+    const d = c.dap.split(';').map((x) => tinh(x)), hoi = c.hoi ? c.hoi.split(';').map((h) => thuTinh(() => tinh(h, goc))) : d.length === 2 ? [goc.x_1, goc.x_2] : /nghiệm (?:lớn|dương)/i.test(c.de) ? [goc.x_2] : /nghiệm (?:nhỏ|âm)/i.test(c.de) ? [goc.x_1] : goc.nghiem.length === 1 ? [goc.x_1] : null;
     if (!hoi || hoi.some((h) => !h)) { loi(`đề không nói rõ hỏi gì, ghi thêm "hoi" (nghiệm: ${chu(goc.nghiem)})`); return false; }
     if (hoi.length !== d.length || !hoi.every((h, i) => bang(h, d[i]))) loi(`đáp số ${c.dap} khác ${hoi.map(raChuoi).join('; ')}`);
     return true;

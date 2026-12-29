@@ -83,7 +83,7 @@ const theoDe = (a, hoi, de) => { if (laGoc(hoi)) { const t = tronGoc(de); return
 // ---------- Khẳng định ----------
 // Một công thức có dấu so sánh đúng hay sai ở mọi hình đã dựng. null: có chữ mà hình không có, máy không xét được
 export function dungO(p, hinh) {
-  const goc = p.replace(/^\s*~/, ''); if (/[?']|=>|\/\/|_\|_|~~|he\(/.test(goc)) return null;
+  const goc = p.replace(/^\s*~/, ''); if (/[?']|=>|\/\/|_\|_|~~|he\(/.test(goc.replace(/°\d+'/g, '°'))) return null;
   let n; try { n = sua(doc(goc)); } catch (e) { return null; }
   if (n.k !== 'qh' || !n.ve.every(Boolean)) return null;
   const chu = goc.split(/!=|<=|>=|~=|=|<|>/), bien = [...cacBien(n)];
@@ -122,7 +122,7 @@ export function soatHinhTg(h, tg, loi) {
 
 // ---------- Câu hỏi ----------
 export const coLG = (c) => !!c.tg || (!!c.pt && /^\s*x\s*=/.test(c.pt) && (LG.test(c.pt) || /goc(?:sin|cos|tan)\(/.test(c.pt)));
-const soTran = (s) => { const c = congThucTrong(s); if (c) return c; const m = /^(-?\d+(?:,\d+)?|\d+°(?:\d+')?)\s*(?:°|\u00a0?[\p{L}²]+)?\s*$/u.exec(('' + s).replace(/\$/g, '').trim()); return m && m[1]; };
+const soTran = (s) => { const c = congThucTrong(('' + s).replace(/\$[ \u00a0](?:mm|cm|dm|m|km|°)$/, '$')); if (c) return c; const m = /^(-?\d+(?:,\d+)?|\d+°(?:\d+')?)\s*(?:°|\u00a0?[\p{L}²]+)?\s*$/u.exec(('' + s).replace(/\$/g, '').trim()); return m && m[1]; };
 // Trả về null: không thuộc phần này; true: đã soát được đáp án; false: mới soát được một phần
 export function soatLuongGiac(c, loi, bao) {
   if (!coLG(c)) return null;
@@ -145,6 +145,11 @@ export function soatLuongGiac(c, loi, bao) {
       const g = tinhHoi(hoi), t = g.length && (/làm tròn/.test(c.de) || ds.some((s) => /~=/.test(s))) ? theoDe(ca(hoi), hoi, c.de) : null; let het = true;
       ds.forEach((s, i) => { const v = soTran(s); if (!v) { het = false; return; } const x = hinh.map((b) => { try { return tinh(sua(doc(v)), b); } catch (e) { return null; } }); if (x.some((y) => !y)) { het = false; return; } if (x.every((y, k) => bang(y, t || g[k])) !== (i === 0)) loi(`lựa chọn "${s}" ${i ? 'cũng đúng' : `KHÔNG đúng, đáng lẽ ${raThapPhan(t || g[0])}`}`); });
       return het;
+    }
+    const nhat = /số nào \*\*(lớn|bé) nhất\*\*/i.exec(c.de);
+    if (nhat) {
+      const g = ds.map((s) => gan(tinh(doc(soTran(s))))), d = nhat[1] === 'lớn' ? 1 : -1; if (g.slice(1).some((x) => d * (g[0] - x) < 1e-6)) loi(`"${c.dung}" không phải số ${nhat[1]} nhất: ${g.map((x) => x.toFixed(4)).join('; ')}`);
+      return true;
     }
     const nguoc = /\*\*(?:sai|không)\*\*/i.test(c.de), v = ds.map((s) => { const p = congThuc(s); return p.length ? p.map((q) => dungO(q, hinh)).reduce((a, b) => (a === null || b === null ? null : a && b)) : null; });
     v.forEach((x, i) => { if (x !== null && x !== ((i === 0) !== nguoc)) loi(`lựa chọn "${ds[i]}" là khẳng định ${x ? 'đúng' : 'sai'}`); });

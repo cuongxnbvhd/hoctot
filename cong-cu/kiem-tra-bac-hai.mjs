@@ -113,13 +113,15 @@ function dongSaiM(s, g) {
     const tai = g.moi.filter(([m]) => co(g.M, m)).map(thu).filter((x) => x !== null), chiM = ten.join() === 'm';
     if (!tai.length) { if (nhieu.length && !g.M.length) sai.push(`"${q}" không đúng với mọi m`); continue; }
     if (tai.every(Boolean) || (chiM && tai.some(Boolean)) || (chiM && /loại|thoả|nhận/.test(s))) continue;
+    if (chiM && /hoặc/.test(s) && quanHe(s).some((k) => k !== q && [...cacBien(doc(k))].join() === 'm' && g.M.some((m) => dungKhong(k, { m })))) continue;      // "m = 2 hoặc m = -3", dòng sau mới loại
     if (chiM && g.M.length > 30 && g.moi.every(([m]) => thuTinh(() => dungKhong(q, { m }), true) || co(g.M, m) || true) && /^m\b/.test(q)) { sai.push(`"${q}" không đúng ở mọi m thoả mãn`); continue; }
     sai.push(`"${q}" không đúng với mọi m, cũng không đúng tại m = ${chu(g.M.slice(0, 3))}`);
   }
   return sai;
 }
 function soatM(c, pt, dks, an, loi) {
-  const g = { ...giaiM(pt, dks, an), an }, moiDong = (ds, ten) => (ds || []).forEach((s) => ('' + s).split('\n').forEach((d) => dongSaiM(d, g).forEach((t) => loi(`${ten}: ${t}`))));
+  const g = { ...giaiM(pt, dks, an), an }; dangXet = g.moi.filter(([m, e]) => e && co(g.M, m)).map(([, e]) => e).slice(0, 4);
+  const moiDong = (ds, ten) => (ds || []).forEach((s) => ('' + s).split('\n').forEach((d) => dongSaiM(d, g).forEach((t) => loi(`${ten}: ${t}`))));
   moiDong(c.goi_y, 'gợi ý'); moiDong(c.giai, 'lời giải');
   const nguyen = g.M.filter((m) => m.m === 1n), hoi = { dem: () => so(nguyen.length), tong: () => nguyen.reduce(cong, so(0)), max: () => nguyen[nguyen.length - 1], min: () => nguyen[0] }[c.hoi];
   if (c.dang === 'dien') {
@@ -141,9 +143,22 @@ function gocCua(bh, an) {
   if (ng) { const [u, v = u] = ng[1].split(';').map((x) => tinh(x)); return moiTruong({ a: so(1), b: nhan(cong(u, v), so(-1)), c: nhan(u, v) }); }
   return giaiBac2(bh, an);
 }
+// Dòng biến đổi biểu thức của hai nghiệm, như "= 8^2 - 2*3 = 58" nối sau x_1^2 + x_2^2: thay hai nghiệm vào mà so. null là không dính tới hai nghiệm, để kiem-tra.js so như thường
+let dangXet = [];
+const quenGoc = () => { dangXet = []; };
+export function bangTaiNghiem(u, v) {
+  if (!dangXet.length || ![u, v].some((x) => [...cacBien(x)].some((t) => /^x_/.test(t)))) return null;
+  return thuTinh(() => dangXet.every((e) => [e, dao(e, { dao: true })].some((k) => bang(tinh(u, k), tinh(v, k)))));
+}
+// Khi giảng: phương trình bậc hai gần nhất trên bảng, trừ bảng của câu hỏi giữa giờ. Gọi không có nhịp là quên phương trình cũ
+export function nhoBang(n) {
+  if (!n) return quenGoc(); if (n.chon) return;
+  for (const s of [n.bang, ...(n.cot || [])].filter((x) => x && /\^2/.test(x))) for (const d of s.split('\n')) for (const q of quanHe(d)) { if (/✗/.test(d) || [...cacBien(doc(q))].join() !== 'x') continue; const h = heSo(q, 'x'), e = h && h.bac === 2 && h.chuan && moiTruong(h); if (e) dangXet = e.nghiem && e.nghiem.length ? [e] : []; }
+}
 const anCua = (p) => [...cacBien(doc(p))].find((x) => AN.test(x)) || 'x';
 // Trả về null nếu câu không thuộc phần này, true nếu máy đã soát được đáp án, false nếu mới soát được một phần
 export function soatBacHai(c, loi) {
+  quenGoc();
   if (!c.bh) { if (KY_HIEU.test(JSON.stringify([c.giai, c.goi_y])) && !c.gt) soatLoiGiai(c, loi); return c.dang === 'ghep' && c.cap.some((x) => KY_HIEU.test(x.join())) ? soatGhepBac2(c, loi) : null; }
   if (c.bh === 'ghep') return soatGhepBac2(c, loi);
   const ham = /^\s*ham(?::(.+))?$/.exec(c.bh); if (ham) return soatHam(c, ham[1] && ham[1].trim(), loi);
@@ -158,6 +173,7 @@ export function soatBacHai(c, loi) {
   const goc = gocCua(pt, an);
   if (!goc) { loi(`"bh" không phải phương trình bậc hai: ${pt}`); return false; }
   if (!goc.nghiem) { loi(`máy không tính được nghiệm của ${pt}`); return false; }
+  if (goc.nghiem.length) dangXet = [goc];
   // Bài giải được đặt x₁ là nghiệm nào cũng được: thử cả hai cách, lấy cách ít lỗi hơn
   const chay = (ds, daoLai) => { const tt = { an, goc, nay: goc, dao: daoLai, loai: [] }; return ds.flatMap(([ten, s]) => ('' + s).split('\n').flatMap((d) => dongSai(d, tt).map((t) => `${ten}: ${t}`))); };
   const it = (ds) => { const v = [false, true].map((d) => chay(ds, d)); return v[0].length <= v[1].length ? v[0] : v[1]; };
@@ -177,12 +193,16 @@ export function soatBacHai(c, loi) {
     v.forEach(([s, x], i) => { if (x !== null && x !== ((i === 0) !== nguoc)) loi(`lựa chọn "${s}" ${i ? 'cũng đúng' : 'KHÔNG đúng'}: nghiệm ${chu(goc.nghiem)}${h ? `, đề hỏi ${raChuoi(h)}` : ''}`); });
     return v.every(([, x]) => x !== null);
   }
+  if (c.dang === 'ghep') { const v = c.cap.map(([x]) => tinh(congThucTrong(x), goc)); c.cap.forEach(([x], i) => c.cap.forEach(([, y], j) => { if (bang(v[i], giaTriChu(y)) !== (i === j)) loi(`${x} và ${y} ${i === j ? 'KHÔNG bằng nhau' : 'cũng ghép được'}`); })); return true; }
   if (c.dang === 'sap-xep') { it(c.buoc.map((s) => ['bước', s])).forEach(loi); return false; }
   if (c.dang === 'tim-loi' && c.dong) {
     const truoc = c.dong.slice(0, c.sai).map((s) => ['dòng chưa tới chỗ sai', s]); it(truoc).forEach(loi); it([['câu sửa', c.sua]]).forEach(loi);
     const n = it(truoc).length, sai = c.dong[c.sai]; let hong = it([...truoc, ['', sai]]).length > n;
     // Dòng chỉ có Δ, x₁, x₂, a, b, c mà quan hệ nào cũng đúng thì không thể là dòng sai
     if (!hong && !NOI.some(([m]) => m.test(sai))) { const qs = quanHe(sai); if (qs.length && qs.every((q) => { const n = [...cacBien(doc(q))]; return n.some((x) => x !== an) && n.every((x) => x in goc) && [false, true].some((d) => thuTinh(() => dungKhong(q, dao(goc, { dao: d })), false)); })) { loi(`dòng ${c.sai + 1} ghi là sai nhưng tính ra vẫn đúng: ${sai}`); return true; } }
+    // Dòng biến đổi biểu thức của hai nghiệm: nối các vế lại, dòng trước chỗ sai phải đúng, dòng sai phải lệch
+    let cuoi = null; const lech = c.dong.slice(0, c.sai + 1).map((s) => { let v = false; s.split('$').forEach((p, i) => { if (!(i % 2) || /~/.test(p)) return; const n = thuDoc(p); if (!n || n.k !== 'qh') return; const ve = n.ve[0] ? n.ve : [cuoi, ...n.ve.slice(1)]; if (!ve[0]) return; for (let k = 1; k < ve.length; k++) if (bangTaiNghiem(ve[0], ve[k]) === false) v = true; cuoi = ve[0]; }); return v; });
+    lech.slice(0, -1).forEach((v, i) => { if (v) loi(`dòng ${i + 1} đứng trước dòng sai mà đã sai: ${c.dong[i]}`); }); if (lech[c.sai]) hong = true;
     if (!hong) { const v = noiDung2(sai, goc, an); if (v === false) hong = true; else if (v === true) loi(`dòng ${c.sai + 1} ghi là sai nhưng vẫn hợp với đề: ${sai}`); else return false; }
     return hong;
   }
@@ -229,7 +249,7 @@ function soatGhepBac2(c, loi) {
 }
 // Bài giải mẫu của bài vở: đề có "bh" thì soát trọn, đề có "pt" thì chỉ soát các dòng tính Δ. Trả về true nếu đã lo xong
 export function soatMauBacHai(d, mau, loi) {
-  if (d.bh && d.bh.includes('|')) { const [pt, dk] = d.bh.split('|').map((x) => x.trim()); const g = { ...giaiM(pt, dk.split(';').map((x) => x.trim()).filter(Boolean), 'x'), an: 'x' }; mau.flatMap((s) => s.split('\n')).forEach((x) => dongSaiM(x, g).forEach(loi)); return true; }
+  if (d.bh && d.bh.includes('|')) { const [pt, dk] = d.bh.split('|').map((x) => x.trim()); quenGoc(); const g = { ...giaiM(pt, dk.split(';').map((x) => x.trim()).filter(Boolean), 'x'), an: 'x' }; mau.flatMap((s) => s.split('\n')).forEach((x) => dongSaiM(x, g).forEach(loi)); return true; }
   if (d.bh) { soatBacHai({ dang: '', de: '', bh: d.bh, giai: mau }, loi); return true; }
   if (KY_HIEU.test(mau.join())) soatLoiGiai({ giai: mau }, loi);
   return null;

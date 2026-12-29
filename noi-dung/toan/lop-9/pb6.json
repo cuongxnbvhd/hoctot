@@ -1,0 +1,265 @@
+{
+  "id": "pb6",
+  "ten": "Biểu thức của hai nghiệm",
+  "lop": 9,
+  "sgk": "Toán 9, Bài 20",
+  "mo_ta": "Tính với hai nghiệm mà không cần giải, tìm hai số, và phương trình có chữ m.",
+  "y": [
+    {
+      "id": "a",
+      "ten": "Tính mà không cần giải",
+      "giang": [
+        { "dang": "chao", "noi": "Chào em! Có hai hộp quà dán kín. Muốn biết cả hai nặng bao nhiêu, em có phải mở từng hộp ra cân không?", "cho": 4, "bang": "Hai hộp quà, một cái cân" },
+        { "xoa": true, "noi": "Đặt cả hai lên cân một lượt là xong. Với hai nghiệm cũng vậy: đề hỏi một biểu thức có cả hai, thì không cần tìm riêng từng nghiệm.", "bang": "$~x^2 - 8x + 3 = 0$\nTính $x_1^2 + x_2^2$" },
+        { "noi": "Nếu giải ra thì hai nghiệm là bốn cộng, trừ căn mười ba, bình phương lên khá mệt. Ta chỉ cần tổng và tích từ Vi ét thôi: tám và ba.", "bang": "$~x_1 + x_2 = 8$\n$~x_1*x_2 = 3$" },
+        { "xoa": true, "noi": "Tổng bình phương lấy từ đâu ra? Em nhớ hằng đẳng thức này không: bình phương của tổng dư ra hai lần tích. Bớt phần dư ấy đi là được.", "bang": "$(x_1 + x_2)^2 = x_1^2 + 2x_1x_2 + x_2^2$\n$x_1^2 + x_2^2 = (x_1 + x_2)^2 - 2x_1x_2$" },
+        { "noi": "Thay số vào: tám bình phương trừ hai nhân ba, bằng năm mươi tám. Không đụng tới căn nào cả!", "bang": "$8^2 - 2*3 = 58$" },
+        { "xoa": true, "noi": "Viết vào bài thì đủ ba bước. Một là xét đen ta để chắc có nghiệm. Hai là ghi tổng và tích. Ba là đưa biểu thức về tổng và tích.", "bang": "**1.** $~phay(delta) = 16 - 3 = 13 > 0$: có hai nghiệm\n**2.** $~x_1 + x_2 = 8$, $~x_1*x_2 = 3$\n**3.** Đưa về tổng và tích, thay số" },
+        { "xoa": true, "noi": "Còn tổng hai phân số này? Quy đồng lên: tử thành tổng, mẫu thành tích. Kết quả là tám phần ba.", "bang": "Tổng 8, tích 3\n$1/x_1 + 1/x_2 = (x_1 + x_2)/(x_1x_2) = 8/3$" },
+        { "dang": "nghi", "xoa": true, "noi": "Tới biểu thức này, em nghĩ xem hai số hạng có gì chung để đặt ra ngoài?", "bang": "Tổng 8, tích 3\n$x_1^2x_2 + x_1x_2^2$", "cho": 5 },
+        { "noi": "Chung nhau tích hai nghiệm. Đặt ra ngoài, trong ngoặc còn lại đúng là tổng. Ba nhân tám bằng hai mươi tư.", "bang": "$= x_1x_2(x_1 + x_2) = 3*8 = 24$" },
+        { "xoa": true, "noi": "Tới em nhé. Phương trình này có hai nghiệm. Tổng bình phương hai nghiệm bằng bao nhiêu?", "bang": "$~x^2 - 5x + 2 = 0$", "bh": "x^2 - 5x + 2 = 0", "hoi": "x_1^2 + x_2^2", "chon": ["$21$", "$25$", "$29$"], "dung": 0, "khen": "Hay lắm! Hai mươi lăm trừ bốn, em nhớ bớt hai lần tích.", "khen_lai": "Em sửa đúng chỗ rồi: bình phương của tổng, bớt hai lần tích.", "sua": [null, "Hai mươi lăm là bình phương của tổng, vẫn còn dư hai lần tích. Em bớt đi rồi chọn lại nhé.", "Phải bớt hai lần tích chứ không phải thêm vào. Em chọn lại nhé."] },
+        { "xoa": true, "noi": "Gặp tích hai ngoặc thì cứ nhân ra. Được tích, cộng tổng, cộng một. Với phương trình lúc đầu là ba cộng tám cộng một, bằng mười hai.", "bang": "$(x_1 + 1)(x_2 + 1) = x_1x_2 + (x_1 + x_2) + 1$\n$= 3 + 8 + 1 = 12$" },
+        { "xoa": true, "noi": "Lỗi nhiều bạn mắc nhất: coi tổng các bình phương bằng bình phương của tổng. Hai thứ này khác nhau đúng hai lần tích.", "bang": "$x_1^2 + x_2^2$ và $(x_1 + x_2)^2$ **khác nhau**" },
+        { "dang": "mung", "noi": "Vậy là chỉ với hai con số tổng và tích, em tính được đủ thứ về hai nghiệm mà hộp quà vẫn dán kín. Làm bài thôi!" }
+      ],
+      "ghi_nho": ["$x_1^2 + x_2^2 = (x_1 + x_2)^2 - 2x_1x_2$", "$1/x_1 + 1/x_2 = (x_1 + x_2)/(x_1x_2)$", "Xét $delta$ trước, ghi tổng và tích, rồi mới thay số."],
+      "cau": [
+        { "id": "a1", "dang": "chon", "muc": 1, "de": "Biểu thức $x_1^2 + x_2^2$ bằng biểu thức nào?", "bang": "x_1^2 + x_2^2", "dung": "$(x_1 + x_2)^2 - 2x_1x_2$", "nhieu": [{ "c": "$(x_1 + x_2)^2$", "vi": "Bình phương của tổng còn dư ra $2x_1x_2$." }, { "c": "$(x_1 + x_2)^2 + 2x_1x_2$", "vi": "Phải bớt đi $2x_1x_2$ chứ không thêm vào." }, { "c": "$(x_1 + x_2)^2 - x_1x_2$", "vi": "Phần dư là **hai lần** tích." }], "goi_y": ["Khai triển $(x_1 + x_2)^2$ ra.", "Thử với hai số 1 và 2: tổng bình phương là 5."], "giai": ["$(x_1 + x_2)^2 = x_1^2 + 2x_1x_2 + x_2^2$", "Bớt $2x_1x_2$ thì còn $x_1^2 + x_2^2$."],
+          "khac": [{ "de": "Biểu thức $1/x_1 + 1/x_2$ bằng biểu thức nào?", "bang": "1/x_1 + 1/x_2", "dung": "$(x_1 + x_2)/(x_1x_2)$", "nhieu": [{ "c": "$(x_1x_2)/(x_1 + x_2)$", "vi": "Tử và mẫu bị đổi chỗ cho nhau." }, { "c": "$2/(x_1 + x_2)$", "vi": "Phải quy đồng, không được cộng tử với tử, mẫu với mẫu." }, { "c": "$1/(x_1x_2)$", "vi": "Quy đồng xong, tử là $x_2 + x_1$." }], "goi_y": ["Quy đồng: mẫu chung là $x_1x_2$.", "Thử với hai số 1 và 2: tổng là $3/2$."], "giai": ["$1/x_1 + 1/x_2 = x_2/(x_1x_2) + x_1/(x_1x_2)$", "$= (x_1 + x_2)/(x_1x_2)$"] }] },
+        { "id": "a2", "dang": "dien", "muc": 1, "tham": { "p": "2..4", "t": "3..6" }, "de": "Phương trình $~x^2 - {p*t}x + {p} = 0$ có hai nghiệm $x_1$, $x_2$. Tính $1/x_1 + 1/x_2$", "bh": "x^2 - {p*t}x + {p} = 0", "hoi": "1/x_1 + 1/x_2", "dap": "{t}", "goi_y": ["Tổng là {p*t}, tích là {p}.", "Lấy tổng chia cho tích."], "giai": ["$~x_1 + x_2 = {p*t}$, $~x_1*x_2 = {p}$", "$1/x_1 + 1/x_2 = (x_1 + x_2)/(x_1x_2) = {p*t}/{p} = {t}$"] },
+        { "id": "a3", "dang": "dien", "muc": 2, "tham": { "s": "4..9", "p": "1..7" }, "voi": ["s*s > 4*p", "s*10 + p != 52", "s*10 + p != 83", "s != p + 1"], "de": "Phương trình $~x^2 - {s}x + {p} = 0$ có hai nghiệm $x_1$, $x_2$. Tính $x_1^2 + x_2^2$", "bh": "x^2 - {s}x + {p} = 0", "hoi": "x_1^2 + x_2^2", "dap": "{s*s-2*p}", "goi_y": ["Tổng là {s}, tích là {p}.", "$x_1^2 + x_2^2 = (x_1 + x_2)^2 - 2x_1x_2$"], "giai": ["$~x_1 + x_2 = {s}$, $~x_1*x_2 = {p}$", "$x_1^2 + x_2^2 = (x_1 + x_2)^2 - 2x_1x_2$", "$= {s}^2 - 2*{p} = {s*s-2*p}$"] },
+        { "id": "a4", "dang": "ghep", "muc": 2, "de": "Phương trình $~x^2 - 7x + 4 = 0$ có hai nghiệm $x_1$, $x_2$. Ghép mỗi biểu thức với giá trị của nó", "bh": "x^2 - 7x + 4 = 0", "cap": [["$x_1^2 + x_2^2$", "41"], ["$1/x_1 + 1/x_2$", "$7/4$"], ["$x_1^2x_2 + x_1x_2^2$", "28"], ["$(x_1 + 1)(x_2 + 1)$", "12"]], "goi_y": ["Tổng là 7, tích là 4.", "Đưa từng biểu thức về tổng và tích."], "giai": ["$7^2 - 2*4 = 41$", "Tổng chia tích: $7/4$", "Tích nhân tổng: $4*7 = 28$", "Tích cộng tổng cộng 1: $4 + 7 + 1 = 12$"],
+          "khac": [{ "de": "Phương trình $~x^2 - 6x + 5 = 0$ có hai nghiệm $x_1$, $x_2$. Ghép mỗi biểu thức với giá trị của nó", "bh": "x^2 - 6x + 5 = 0", "cap": [["$x_1^2 + x_2^2$", "26"], ["$1/x_1 + 1/x_2$", "$6/5$"], ["$x_1^2x_2 + x_1x_2^2$", "30"], ["$(x_1 + 1)(x_2 + 1)$", "12"]], "goi_y": ["Tổng là 6, tích là 5.", "Đưa từng biểu thức về tổng và tích."], "giai": ["$6^2 - 2*5 = 26$", "Tổng chia tích: $6/5$", "Tích nhân tổng: $5*6 = 30$", "Tích cộng tổng cộng 1: $5 + 6 + 1 = 12$"] }] },
+        { "id": "a5", "dang": "dien", "muc": 2, "tham": { "s": "3..7", "p": "1..6", "k": "2..3" }, "de": "Phương trình $~x^2 - {s}x - {p} = 0$ có hai nghiệm $x_1$, $x_2$. Tính $(x_1 + {k})(x_2 + {k})$", "bh": "x^2 - {s}x - {p} = 0", "hoi": "(x_1 + {k})*(x_2 + {k})", "dap": "{k*s+k*k-p}", "goi_y": ["Nhân hai ngoặc ra trước: $x_1x_2 + {k}(x_1 + x_2) + {k*k}$", "Tổng là {s}, tích là $-{p}$."], "giai": ["$(x_1 + {k})(x_2 + {k}) = x_1x_2 + {k}(x_1 + x_2) + {k*k}$", "$= -{p} + {k}*{s} + {k*k} = {k*s+k*k-p}$"] },
+        { "id": "a6", "dang": "tim-loi", "muc": 2, "de": "Bạn Minh tính $x_1^2 + x_2^2$, biết $x_1$, $x_2$ là hai nghiệm của $~x^2 + 4x - 3 = 0$. Tìm dòng sai", "bh": "x^2 + 4x - 3 = 0", "dong": ["$~x_1 + x_2 = -4$", "$~x_1*x_2 = -3$", "$x_1^2 + x_2^2 = (x_1 + x_2)^2 - 2x_1x_2$", "$= (-4)^2 - 2*3 = 10$"], "sai": 3, "sua": "$= (-4)^2 - 2*(-3) = 22$", "goi_y": ["Tích hai nghiệm là số âm. Lúc thay số có giữ dấu không?"], "giai": ["Tích là $-3$ nên phải thay cả dấu trừ.", "$(-4)^2 - 2*(-3) = 16 + 6 = 22$"],
+          "khac": [{ "de": "Bạn Hà tính $x_1^2 + x_2^2$, biết $x_1$, $x_2$ là hai nghiệm của $~x^2 - 9x + 6 = 0$. Tìm dòng sai", "bh": "x^2 - 9x + 6 = 0", "dong": ["$~x_1 + x_2 = 9$", "$~x_1*x_2 = 6$", "$x_1^2 + x_2^2 = (x_1 + x_2)^2$", "$= 9^2 = 81$"], "sai": 2, "sua": "$x_1^2 + x_2^2 = (x_1 + x_2)^2 - 2x_1x_2$, rồi $= 81 - 12 = 69$", "goi_y": ["Khai triển $(x_1 + x_2)^2$ xem có dư ra gì không."], "giai": ["$(x_1 + x_2)^2$ còn dư ra $2x_1x_2$.", "$x_1^2 + x_2^2 = 9^2 - 2*6 = 69$"] }] },
+        { "id": "a7", "dang": "dien", "muc": 3, "tham": { "p": "1..2", "k": "3..9" }, "de": "Phương trình $~x^2 - {p*k}x + {p} = 0$ có hai nghiệm $x_1$, $x_2$. Tính $x_1/x_2 + x_2/x_1$", "bh": "x^2 - {p*k}x + {p} = 0", "hoi": "x_1/x_2 + x_2/x_1", "dap": "{p*k*k-2}", "goi_y": ["Quy đồng: mẫu chung là $x_1x_2$. Tử thành gì?", "Tử là $x_1^2 + x_2^2$."], "giai": ["$~x_1 + x_2 = {p*k}$, $~x_1*x_2 = {p}$", "$x_1/x_2 + x_2/x_1 = (x_1^2 + x_2^2)/(x_1x_2)$", "Tử: ${p*k}^2 - 2*{p} = {p*p*k*k-2*p}$", "Kết quả: ${p*p*k*k-2*p}/{p} = {p*k*k-2}$"] },
+        { "id": "a8", "dang": "dien", "muc": 3, "tham": { "s": "3..8", "p": "1..5" }, "voi": ["s*s > 4*p"], "de": "Phương trình $~x^2 - {s}x + {p} = 0$ có hai nghiệm $x_1$, $x_2$. Tính $(x_1 - x_2)^2$", "bh": "x^2 - {s}x + {p} = 0", "hoi": "(x_1 - x_2)^2", "dap": "{s*s-4*p}", "goi_y": ["Khai triển ra: $x_1^2 - 2x_1x_2 + x_2^2$", "Nhóm lại: $(x_1^2 + x_2^2) - 2x_1x_2$, mà em đã biết tính tổng bình phương."], "giai": ["$(x_1 - x_2)^2 = x_1^2 + x_2^2 - 2x_1x_2$", "$= (x_1 + x_2)^2 - 4x_1x_2$", "$= {s}^2 - 4*{p} = {s*s-4*p}$"] }
+      ]
+    },
+    {
+      "id": "b",
+      "ten": "Tìm hai số biết tổng và tích",
+      "giang": [
+        { "dang": "chao", "noi": "Chào em! Chú Tư kể: tấm bạt nhà chú hình chữ nhật, chu vi hai mươi sáu mét, diện tích bốn mươi mét vuông. Vậy dài mấy, rộng mấy?", "bang": "Chu vi 26 m\nDiện tích 40 m²", "cho": 5 },
+        { "noi": "Nửa chu vi là mười ba, tức là dài cộng rộng bằng mười ba. Diện tích là dài nhân rộng, bằng bốn mươi. Lại là trò hai lá bài úp rồi!", "bang": "Dài + rộng = 13\nDài × rộng = 40" },
+        { "xoa": true, "noi": "Số nhỏ thì đoán được, số to hay số lẻ thì đoán mãi không ra. Có một cách chắc chắn: đi ngược định lí Vi ét.", "bang": "Hai số có tổng $S$, tích $P$\nlà hai nghiệm của $~x^2 - Sx + P = 0$" },
+        { "xoa": true, "noi": "Vì sao? Em thử nhân hai ngoặc này ra mà xem. Trước x đúng là tổng hai số, kèm dấu trừ. Số cuối đúng là tích.", "bang": "$(x - u)(x - v) = x^2 - (u + v)x + uv$" },
+        { "xoa": true, "noi": "Thay tổng mười ba, tích bốn mươi, rồi giải. Đen ta bằng chín, hai nghiệm là tám và năm. Bạt dài tám mét, rộng năm mét.", "bang": "$~x^2 - 13x + 40 = 0$\n$~delta = 169 - 160 = 9$\n$~x_1 = 8$, $~x_2 = 5$" },
+        { "dang": "nghi", "xoa": true, "noi": "Có phải tổng nào, tích nào cũng tìm được hai số không? Em thử tìm hai số có tổng bằng bốn, tích bằng năm xem.", "bang": "Tổng 4, tích 5?", "cho": 5 },
+        { "noi": "Tìm mãi không ra, vì không hề có. Lập phương trình thì đen ta phẩy bằng âm một, vô nghiệm. Vậy chẳng có hai số nào như thế.", "bang": "$~x^2 - 4x + 5 = 0$\n$~phay(delta) = 4 - 5 = -1 < 0$: vô nghiệm" },
+        { "xoa": true, "noi": "Muốn có hai số thì đen ta không được âm. Tức là tổng bình phương lên, trừ đi bốn lần tích, phải lớn hơn hoặc bằng không.", "bang": "Có hai số khi $~S^2 - 4P >= 0$" },
+        { "xoa": true, "noi": "Em thử nhé. Hai số có tổng bằng âm ba, tích bằng âm mười là nghiệm của phương trình nào?", "bang": "Tổng $-3$, tích $-10$", "bh": "moi: x_1 + x_2 = -3; x_1*x_2 = -10", "chon": ["$~x^2 - 3x - 10 = 0$", "$~x^2 + 3x - 10 = 0$", "$~x^2 + 3x + 10 = 0$"], "dung": 1, "khen": "Khéo lắm! Trừ của âm ba thành cộng ba, còn tích thì giữ nguyên dấu.", "khen_lai": "Đúng là phải để ý dấu ở cả tổng lẫn tích.", "sua": ["Trước tổng có dấu trừ sẵn rồi. Trừ của âm ba thành gì? Em chọn lại nhé.", null, "Phần tổng đúng rồi. Tích là âm mười, em giữ nguyên dấu nhé."] },
+        { "xoa": true, "noi": "Số không đẹp cũng tìm được. Hai số có tổng sáu, tích bảy là ba cộng căn hai và ba trừ căn hai. Đoán thì biết bao giờ mới ra!", "bang": "$~x^2 - 6x + 7 = 0$, $~phay(delta) = 2$\n$~x_1 = 3 + sqrt(2)$, $~x_2 = 3 - sqrt(2)$" },
+        { "xoa": true, "noi": "Hai chỗ hay sai: quên chia đôi chu vi trước khi lấy tổng, và quên dấu trừ đứng trước tổng.", "bang": "Chu vi 26: tổng là 13, không phải 26\n$~x^2 + 13x + 40 = 0$ ✗" },
+        { "dang": "mung", "noi": "Từ nay ai úp hai lá bài rồi cho em biết tổng và tích, em lật ra được hết, hoặc bảo ngay là không hề có. Làm vài câu nhé!" }
+      ],
+      "ghi_nho": ["Hai số có tổng $S$, tích $P$ là hai nghiệm của $~x^2 - Sx + P = 0$.", "Có hai số như thế khi $~S^2 - 4P >= 0$.", "Hình chữ nhật: dài + rộng là **nửa** chu vi."],
+      "cau": [
+        { "id": "b1", "dang": "chon", "muc": 1, "de": "Hai số có tổng 9 và tích 14 là hai nghiệm của phương trình nào?", "bh": "moi: x_1 + x_2 = 9; x_1*x_2 = 14", "dung": "$~x^2 - 9x + 14 = 0$", "nhieu": [{ "c": "$~x^2 + 9x + 14 = 0$", "vi": "Trước tổng phải có dấu trừ." }, { "c": "$~x^2 - 14x + 9 = 0$", "vi": "Đổi chỗ mất rồi: tổng đứng trước $x$, tích đứng một mình." }, { "c": "$~x^2 - 9x - 14 = 0$", "vi": "Tích là 14, giữ nguyên dấu cộng." }], "goi_y": ["Mẫu là $~x^2 - Sx + P = 0$."], "giai": ["$~S = 9$, $~P = 14$ nên phương trình là $~x^2 - 9x + 14 = 0$."],
+          "khac": [{ "de": "Hai số có tổng $-7$ và tích 12 là hai nghiệm của phương trình nào?", "bh": "moi: x_1 + x_2 = -7; x_1*x_2 = 12", "dung": "$~x^2 + 7x + 12 = 0$", "nhieu": [{ "c": "$~x^2 - 7x + 12 = 0$", "vi": "Tổng là $-7$ nên $-S$ thành cộng 7." }, { "c": "$~x^2 + 12x - 7 = 0$", "vi": "Đổi chỗ mất rồi: tổng đứng trước $x$, tích đứng một mình." }, { "c": "$~x^2 + 7x - 12 = 0$", "vi": "Tích là 12, giữ nguyên dấu cộng." }], "goi_y": ["Mẫu là $~x^2 - Sx + P = 0$, với $~S = -7$."], "giai": ["$~S = -7$, $~P = 12$", "$~x^2 - (-7)x + 12 = 0$, tức là $~x^2 + 7x + 12 = 0$"] }] },
+        { "id": "b2", "dang": "dien", "muc": 1, "kieu": "cap", "nhan": ["Số bé", "Số lớn"], "tham": { "p": "3..7", "q": "8..12" }, "voi": ["p*q != 40"], "de": "Tìm hai số có tổng {p+q} và tích {p*q}", "bh": "x^2 - {p+q}x + {p*q} = 0", "dap": "{p}; {q}", "goi_y": ["Hai số ấy là nghiệm của $~x^2 - {p+q}x + {p*q} = 0$."], "giai": ["$~x^2 - {p+q}x + {p*q} = 0$", "$~delta = {(p+q)*(p+q)} - {4*p*q} = {(q-p)*(q-p)}$", "Hai số là {p} và {q}."] },
+        { "id": "b3", "dang": "dien", "muc": 2, "kieu": "cap", "nhan": ["Số bé", "Số lớn"], "tham": { "p": "6..12", "q": "3..5" }, "de": "Tìm hai số có tổng $-{p-q}$ và tích $-{p*q}$", "bh": "x^2 + {p-q}x - {p*q} = 0", "dap": "-{p}; {q}", "goi_y": ["$~S = -{p-q}$ nên $-S$ thành cộng {p-q}: $~x^2 + {p-q}x - {p*q} = 0$", "$~delta = {(p-q)*(p-q)} + {4*p*q} = {(p+q)*(p+q)}$"], "giai": ["$~x^2 + {p-q}x - {p*q} = 0$", "$~delta = {(p-q)*(p-q)} + {4*p*q} = {(p+q)*(p+q)}$, $~sqrt(delta) = {p+q}$", "Hai số là $-{p}$ và {q}."] },
+        { "id": "b4", "dang": "dien", "muc": 2, "tham": { "r": "6..12", "d": "3..8" }, "de": "Mảnh sân hình chữ nhật có chu vi {4*r+2*d} m và diện tích {r*(r+d)} m². Chiều dài của sân là bao nhiêu mét?", "bh": "x^2 - {2*r+d}x + {r*(r+d)} = 0", "hoi": "x_2", "dap": "{r+d}", "don_vi": "m", "goi_y": ["Dài cộng rộng là nửa chu vi: {2*r+d} m.", "Hai kích thước là nghiệm của $~x^2 - {2*r+d}x + {r*(r+d)} = 0$."], "giai": ["Nửa chu vi: ${4*r+2*d} : 2 = {2*r+d}$ (m)", "$~x^2 - {2*r+d}x + {r*(r+d)} = 0$, $~delta = {(2*r+d)*(2*r+d)} - {4*r*(r+d)} = {d*d}$", "Hai nghiệm là {r+d} và {r}. Chiều dài là {r+d} m."] },
+        { "id": "b5", "dang": "chon", "muc": 2, "de": "Không có hai số nào thoả mãn điều kiện nào sau đây?", "dung": "Tổng 6, tích 10", "nhieu": [{ "c": "Tổng 6, tích 9", "vi": "$6^2 - 4*9 = 0$: hai số cùng bằng 3." }, { "c": "Tổng 6, tích $-10$", "vi": "$6^2 - 4*(-10) = 76$, là số dương nên có hai số." }, { "c": "Tổng 6, tích 8", "vi": "$6^2 - 4*8 = 4$, là số dương: đó là 2 và 4." }], "goi_y": ["Tính $S^2 - 4P$ cho từng trường hợp.", "Cặp nào cho số âm thì không có hai số."], "giai": ["$6^2 - 4*10 = -4$, là số âm nên không có hai số nào."],
+          "khac": [{ "de": "Không có hai số nào thoả mãn điều kiện nào sau đây?", "dung": "Tổng $-5$, tích 7", "nhieu": [{ "c": "Tổng $-5$, tích 6", "vi": "$(-5)^2 - 4*6 = 1$, là số dương: đó là $-2$ và $-3$." }, { "c": "Tổng $-5$, tích $-7$", "vi": "$(-5)^2 - 4*(-7) = 53$, là số dương nên có hai số." }, { "c": "Tổng 0, tích $-4$", "vi": "$0^2 - 4*(-4) = 16$, là số dương: đó là 2 và $-2$." }], "goi_y": ["Tính $S^2 - 4P$ cho từng trường hợp.", "Cặp nào cho số âm thì không có hai số."], "giai": ["$(-5)^2 - 4*7 = -3$, là số âm nên không có hai số nào."] }] },
+        { "id": "b6", "dang": "tim-loi", "muc": 2, "de": "Khung tranh hình chữ nhật có chu vi 20 dm, diện tích 21 dm². Bạn Nam tìm hai kích thước. Tìm dòng sai", "khong_kiem": true, "dong": ["Tổng hai kích thước là 20, tích là 21", "Hai kích thước là nghiệm của $~x^2 - 20x + 21 = 0$", "$~phay(delta) = 100 - 21 = 79$, hai nghiệm là $10 + sqrt(79)$ và $10 - sqrt(79)$"], "sai": 0, "sua": "Tổng hai kích thước là nửa chu vi: 10", "goi_y": ["Chu vi hình chữ nhật có mấy cạnh dài, mấy cạnh rộng?"], "giai": ["Tổng hai kích thước là $20 : 2 = 10$ (dm)", "$~x^2 - 10x + 21 = 0$, $~phay(delta) = 25 - 21 = 4$", "Hai kích thước là 7 dm và 3 dm."],
+          "khac": [{ "de": "Bạn Hà tìm hai số có tổng 11, tích 24. Tìm dòng sai", "bh": "x^2 - 11x + 24 = 0", "dong": ["$~S = 11$, $~P = 24$", "Hai số là nghiệm của $~x^2 + 11x + 24 = 0$", "$~delta = 121 - 96 = 25$", "Hai số là $-3$ và $-8$"], "sai": 1, "sua": "$~x^2 - 11x + 24 = 0$", "goi_y": ["Mẫu là $~x^2 - Sx + P = 0$. Dấu trước $S$ là gì?"], "giai": ["$~x^2 - 11x + 24 = 0$, $~delta = 121 - 96 = 25$", "Hai số là 3 và 8. Thử lại: $3 + 8 = 11$, $3*8 = 24$."] }] },
+        { "id": "b7", "dang": "dien", "muc": 3, "kieu": "cap", "nhan": ["Số bé", "Số lớn"], "tham": { "p": "2..5", "q": "6..9" }, "de": "Tìm hai số có tổng {p+q} và tổng các bình phương {p*p+q*q}", "bh": "nghiem: {p}; {q}", "dap": "{p}; {q}", "goi_y": ["Cần tích của hai số. Tích lấy từ $(u + v)^2 = u^2 + v^2 + 2uv$.", "Hai lần tích: ${(p+q)*(p+q)} - {p*p+q*q} = {2*p*q}$"], "giai": ["Hai lần tích: ${p+q}^2 - {p*p+q*q} = {2*p*q}$, nên tích là {p*q}", "$~x^2 - {p+q}x + {p*q} = 0$, $~delta = {(q-p)*(q-p)}$", "Hai số là {p} và {q}."] },
+        { "id": "b8", "dang": "dien", "muc": 3, "tham": { "h": "3..12" }, "voi": ["h != 4"], "de": "Hai số có tổng bằng {2*h}. Tích của chúng **lớn nhất** là bao nhiêu?", "pt": "P = {h}*{h}", "dap": "{h*h}", "goi_y": ["Có hai số thì $~S^2 - 4P >= 0$. Thay $~S = {2*h}$ vào."], "giai": ["Muốn có hai số thì ${2*h}^2 - 4P$ không âm.", "$4P$ lớn nhất là {4*h*h}, nên $P$ lớn nhất là {h*h}.", "Lúc ấy hai số cùng bằng {h}."] }
+      ]
+    },
+    {
+      "id": "c",
+      "ten": "Phương trình có chữ m",
+      "giang": [
+        { "dang": "chao", "noi": "Chào em! Chiếc quạt có cái nút vặn, vặn tới đâu gió đổi tới đó. Phương trình này cũng có một cái nút vặn, là chữ m.", "bang": "$~x^2 - 6x + m = 0$" },
+        { "dang": "nghi", "xoa": true, "noi": "Vặn m bằng năm thì có hai nghiệm. Vặn m bằng chín thì nghiệm kép. Vặn m bằng mười thì vô nghiệm. Vậy vặn tới đâu là hết nghiệm?", "bang": "$m$ là 5: hai nghiệm 1 và 5\n$m$ là 9: nghiệm kép 3\n$m$ là 10: vô nghiệm", "cho": 5 },
+        { "xoa": true, "noi": "Cứ coi m như một số đã biết rồi tính đen ta phẩy: chín trừ m. Muốn có nghiệm thì nó không âm, tức là m nhỏ hơn hoặc bằng chín.", "bang": "$~a = 1$, $~phay(b) = -3$, $~c = m$\n$~phay(delta) = 9 - m$\nCó nghiệm khi $~9 - m >= 0$, tức là $~m <= 9$" },
+        { "xoa": true, "noi": "Đọc đề phải kĩ. Đề nói có hai nghiệm phân biệt thì đen ta dương. Đề chỉ nói có nghiệm, hay có hai nghiệm, thì đen ta lớn hơn hoặc bằng không.", "bang": "Hai nghiệm **phân biệt**: $~delta > 0$\nCó nghiệm: $~delta >= 0$\nNghiệm **kép**: $~delta = 0$" },
+        { "xoa": true, "noi": "Em thử nhé. Phương trình này có hai nghiệm phân biệt khi nào?", "bang": "$~x^2 + 4x + m = 0$", "chon": ["$~m > 4$", "$~m <= 4$", "$~m < 4$"], "dung": 2, "khen": "Giỏi! Bốn trừ m phải dương, nên m nhỏ hơn bốn.", "khen_lai": "Phân biệt thì đen ta phẩy phải dương hẳn, em nắm được rồi.", "sua": ["Bốn trừ m phải dương. Vậy m lớn hơn hay nhỏ hơn bốn? Em chọn lại nhé.", "Khi m bằng bốn thì đen ta phẩy bằng không, chỉ có nghiệm kép thôi. Em chọn lại nhé.", null] },
+        { "xoa": true, "noi": "Giờ tới bài hay gặp trong đề thi vào mười. Tìm m để tổng bình phương hai nghiệm bằng hai mươi. Việc đầu tiên: xét điều kiện có nghiệm.", "bang": "$~x^2 - 6x + m = 0$, tìm $m$ để $~x_1^2 + x_2^2 = 20$\n**1.** Có hai nghiệm khi $~m <= 9$" },
+        { "noi": "Việc thứ hai: ghi tổng và tích theo Vi ét. Việc thứ ba: đưa điều kiện về tổng và tích, được một phương trình của m, giải ra tám.", "bang": "**2.** $~x_1 + x_2 = 6$, $~x_1*x_2 = m$\n**3.** $~6^2 - 2m = 20$, suy ra $~m = 8$" },
+        { "noi": "Việc cuối: đối chiếu. Tám nhỏ hơn chín, nhận. Thử lại cho chắc: hai nghiệm là hai và bốn, bốn cộng mười sáu đúng bằng hai mươi.", "bang": "**4.** $~m = 8$ thoả mãn $~m <= 9$: nhận" },
+        { "xoa": true, "noi": "Có khi ra hai giá trị của m mà chỉ nhận được một. Bài này có điều kiện là m lớn hơn hoặc bằng một.", "bang": "$~x^2 - 2(m + 1)x + m^2 + 3 = 0$\n$~phay(delta) = (m + 1)^2 - (m^2 + 3) = 2m - 2$\nCó hai nghiệm khi $~m >= 1$" },
+        { "noi": "Cần tổng bình phương bằng hai mươi hai. Thu gọn được phương trình của m, giải ra hai và âm sáu. Âm sáu không đạt điều kiện nên phải loại.", "bang": "$~4(m + 1)^2 - 2(m^2 + 3) = 22$\n$~m^2 + 4m - 12 = 0$\n$~m = 2$ (nhận) hoặc $~m = -6$ (loại)" },
+        { "xoa": true, "noi": "Cũng có phương trình mà vặn nút kiểu gì vẫn có nghiệm. Bài này đen ta là m bình phương cộng mười hai, lúc nào cũng dương.", "bang": "$~x^2 - mx - 3 = 0$\n$~delta = m^2 + 12 > 0$ với mọi $m$" },
+        { "xoa": true, "noi": "Lỗi mất điểm nhiều nhất là tìm được m rồi quên đối chiếu điều kiện. Với âm sáu lúc nãy, phương trình làm gì có nghiệm mà tính.", "bang": "$~m = -6$: $~phay(delta) = 2*(-6) - 2 = -14 < 0$ ✗" },
+        { "dang": "mung", "xoa": true, "noi": "Bốn việc, em nhớ cho thầy: điều kiện, Vi ét, tìm m, đối chiếu. Làm vài câu rồi viết trọn một bài vào vở nhé!", "bang": "**1.** Điều kiện có nghiệm\n**2.** Tổng và tích\n**3.** Tìm $m$\n**4.** Đối chiếu" }
+      ],
+      "ghi_nho": ["Coi $m$ như số đã biết, tính $delta$ rồi xét dấu.", "Hai nghiệm phân biệt: $~delta > 0$. Có nghiệm: $~delta >= 0$.", "Tìm được $m$ rồi phải **đối chiếu điều kiện**."],
+      "cau": [
+        { "id": "c1", "dang": "chon", "muc": 1, "de": "Phương trình $~x^2 - 8x + m = 0$ có hai nghiệm phân biệt khi nào?", "bh": "x^2 - 8x + m = 0 | delta > 0", "dung": "$~m < 16$", "nhieu": [{ "c": "$~m <= 16$", "vi": "Khi $~m = 16$ thì phương trình có nghiệm kép." }, { "c": "$~m > 16$", "vi": "Khi ấy $~phay(delta) = 16 - m$ là số âm." }, { "c": "$~m < 64$", "vi": "$~phay(b) = -4$, bình phương là 16." }], "goi_y": ["$~phay(delta) = (-4)^2 - m$", "\"Phân biệt\" nghĩa là $~phay(delta) > 0$."], "giai": ["$~phay(delta) = 16 - m$", "$~16 - m > 0$ khi $~m < 16$"],
+          "khac": [{ "de": "Phương trình $~x^2 + 10x + m = 0$ có nghiệm khi nào?", "bh": "x^2 + 10x + m = 0 | delta >= 0", "dung": "$~m <= 25$", "nhieu": [{ "c": "$~m < 25$", "vi": "Khi $~m = 25$ có nghiệm kép, vẫn là có nghiệm." }, { "c": "$~m >= 25$", "vi": "Khi $~m > 25$ thì $~phay(delta) = 25 - m$ là số âm." }, { "c": "$~m <= 100$", "vi": "$~phay(b) = 5$, bình phương là 25." }], "goi_y": ["$~phay(delta) = 5^2 - m$", "\"Có nghiệm\" nghĩa là $~phay(delta) >= 0$."], "giai": ["$~phay(delta) = 25 - m$", "$~25 - m >= 0$ khi $~m <= 25$"] }] },
+        { "id": "c2", "dang": "dien", "muc": 1, "tham": { "h": "1..6", "d": "1..3" }, "voi": ["h*h > d", "h != 3"], "de": "Tìm số nguyên $m$ **lớn nhất** để phương trình $~x^2 + {2*h}x + m + {d} = 0$ có nghiệm", "bh": "x^2 + {2*h}x + m + {d} = 0 | delta >= 0", "hoi": "max", "dap": "{h*h-d}", "truoc": "m =", "goi_y": ["$~phay(delta) = {h*h} - (m + {d})$", "\"Có nghiệm\" thì $phay(delta)$ được phép bằng 0."], "giai": ["$~phay(delta) = {h*h} - (m + {d}) = {h*h-d} - m$", "Có nghiệm khi $~{h*h-d} - m >= 0$, tức là $~m <= {h*h-d}$", "Số nguyên lớn nhất là {h*h-d}."] },
+        { "id": "c3", "dang": "dien", "muc": 2, "tham": { "p": "1..5", "q": "3..8" }, "voi": ["q > p", "p + q != 6"], "de": "Phương trình $~x^2 - {p+q}x + m = 0$ có hai nghiệm $x_1$, $x_2$ thoả mãn $~x_1^2 + x_2^2 = {p*p+q*q}$. Tìm $m$", "bh": "x^2 - {p+q}x + m = 0 | x_1^2 + x_2^2 = {p*p+q*q}", "dap": "{p*q}", "truoc": "m =", "goi_y": ["Tổng hai nghiệm là {p+q}, tích là $m$.", "$~{p+q}^2 - 2m = {p*p+q*q}$"], "giai": ["Có hai nghiệm khi $~{(p+q)*(p+q)} - 4m >= 0$", "$~x_1 + x_2 = {p+q}$, $~x_1*x_2 = m$", "$~{p+q}^2 - 2m = {p*p+q*q}$, suy ra $~m = {p*q}$", "${(p+q)*(p+q)} - 4*{p*q} = {(q-p)*(q-p)}$, không âm nên nhận."] },
+        { "id": "c4", "dang": "sap-xep", "muc": 2, "de": "Xếp các bước tìm $m$ để phương trình $~x^2 - 10x + m = 0$ có hai nghiệm thoả mãn $~x_1^2 + x_2^2 = 58$", "buoc": ["$~phay(delta) = 25 - m >= 0$ khi $~m <= 25$", "Theo Viète: $~x_1 + x_2 = 10$, $~x_1*x_2 = m$", "$~10^2 - 2m = 58$", "$~m = 21$", "$~21 <= 25$ nên nhận $~m = 21$"], "goi_y": ["Phải chắc có nghiệm rồi mới dùng Viète.", "Đối chiếu là việc cuối cùng."], "giai": ["Bốn việc: điều kiện, Viète, tìm $m$, đối chiếu."],
+          "khac": [{ "de": "Xếp các bước tìm $m$ để phương trình $~x^2 + 4x + m = 0$ có hai nghiệm thoả mãn $~x_1^2 + x_2^2 = 26$", "buoc": ["$~phay(delta) = 4 - m >= 0$ khi $~m <= 4$", "Theo Viète: $~x_1 + x_2 = -4$, $~x_1*x_2 = m$", "$~(-4)^2 - 2m = 26$", "$~m = -5$", "$~-5 <= 4$ nên nhận $~m = -5$"], "goi_y": ["Phải chắc có nghiệm rồi mới dùng Viète.", "Đối chiếu là việc cuối cùng."], "giai": ["Bốn việc: điều kiện, Viète, tìm $m$, đối chiếu."] }] },
+        { "id": "c5", "dang": "tim-loi", "muc": 2, "de": "Bạn Hà tìm $m$ để $~x^2 - mx + 4 = 0$ có hai nghiệm thoả mãn $~x_1^2 + x_2^2 = 1$. Tìm dòng sai", "khong_kiem": true, "dong": ["Có hai nghiệm khi $~m^2 - 16 >= 0$", "$~x_1 + x_2 = m$, $~x_1*x_2 = 4$", "$~m^2 - 8 = 1$, suy ra $~m = 3$ hoặc $~m = -3$", "Vậy $m$ là 3 hoặc $-3$"], "sai": 3, "sua": "$~m^2 - 16 = 9 - 16 < 0$ nên loại cả hai, không có $m$ nào", "goi_y": ["Bạn Hà đã đối chiếu với điều kiện ở dòng đầu chưa?"], "giai": ["Khi $m$ là 3 hoặc $-3$ thì $m^2 - 16$ bằng $9 - 16 = -7$, là số âm.", "Phương trình vô nghiệm, nên không có $m$ nào thoả mãn."],
+          "khac": [{ "de": "Bạn Nam tìm $m$ để $~x^2 - 2x + m = 0$ có hai nghiệm phân biệt thoả mãn $~x_1^2 + x_2^2 = 10$. Tìm dòng sai", "bh": "x^2 - 2x + m = 0 | delta > 0; x_1^2 + x_2^2 = 10", "dong": ["$~phay(delta) = 1 - m > 0$ khi $~m > 1$", "$~x_1 + x_2 = 2$, $~x_1*x_2 = m$", "$~4 - 2m = 10$, suy ra $~m = -3$"], "sai": 0, "sua": "$~phay(delta) = 1 - m > 0$ khi $~m < 1$", "goi_y": ["Thử thay $m$ bằng 5 vào $1 - m$ xem có dương không."], "giai": ["$~1 - m > 0$ khi $~m < 1$", "$~m = -3$ thoả mãn $~m < 1$ nên nhận."] }] },
+        { "id": "c6", "dang": "dien", "muc": 2, "tham": { "t": "2|3|4|5", "k": "1..4" }, "voi": ["t*t*k > 4", "t*k != 6"], "de": "Phương trình $~x^2 - {t*k}x + m = 0$ có hai nghiệm $x_1$, $x_2$ thoả mãn $~1/x_1 + 1/x_2 = {t}$. Tìm $m$", "bh": "x^2 - {t*k}x + m = 0 | 1/x_1 + 1/x_2 = {t}", "dap": "{k}", "truoc": "m =", "goi_y": ["Tổng chia cho tích bằng {t}.", "$~{t*k}/m = {t}$"], "giai": ["$~x_1 + x_2 = {t*k}$, $~x_1*x_2 = m$", "$~{t*k}/m = {t}$, suy ra $~m = {k}$", "$~delta = {t*t*k*k} - 4*{k} = {t*t*k*k-4*k}$, dương nên nhận."] },
+        { "id": "c7", "dang": "dien", "muc": 3, "tham": { "d": "1..4", "h": "2..6" }, "voi": ["h > d"], "de": "Phương trình $~x^2 - 2mx + m^2 - m + {d} = 0$ có hai nghiệm $x_1$, $x_2$ thoả mãn $~x_1^2 + x_2^2 = {2*h*h+2*h-2*d}$. Tìm $m$", "bh": "x^2 - 2mx + m^2 - m + {d} = 0 | x_1^2 + x_2^2 = {2*h*h+2*h-2*d}", "dap": "{h}", "truoc": "m =", "goi_y": ["$~phay(delta) = m^2 - (m^2 - m + {d}) = m - {d}$, nên $~m >= {d}$.", "Tổng là $2m$, tích là $m^2 - m + {d}$. Thu gọn được $~m^2 + m - {h*h+h} = 0$."], "giai": ["$~phay(delta) = m - {d}$, có hai nghiệm khi $~m >= {d}$", "$~(2m)^2 - 2(m^2 - m + {d}) = {2*h*h+2*h-2*d}$", "$~2m^2 + 2m - {2*d} = {2*h*h+2*h-2*d}$, tức là $~m^2 + m - {h*h+h} = 0$", "$~m = {h}$ (nhận) hoặc $~m = -{h+1}$ (loại)"] },
+        { "id": "c8", "dang": "dien", "muc": 3, "tham": { "k": "1..5", "p": "1..6" }, "voi": ["k*10 + p != 13"], "de": "Phương trình $~x^2 - mx - {p} = 0$ luôn có hai nghiệm $x_1$, $x_2$. Tìm số $m$ **dương** để $~x_1^2 + x_2^2 = {k*k+2*p}$", "bh": "x^2 - mx - {p} = 0 | x_1^2 + x_2^2 = {k*k+2*p}; a*x_1 + a*x_2 > 0", "dap": "{k}", "truoc": "m =", "goi_y": ["Tổng là $m$, tích là $-{p}$.", "$~m^2 - 2*(-{p}) = {k*k+2*p}$"], "giai": ["$~delta = m^2 + {4*p} > 0$ với mọi $m$", "$~m^2 + {2*p} = {k*k+2*p}$, tức là $~m^2 = {k*k}$", "$m$ dương nên $~m = {k}$"] }
+      ],
+      "viet": {
+        "toan": true,
+        "phan": [
+          {
+            "ten": "Lời giải",
+            "khung": [
+              {
+                "ten": "Điều kiện có nghiệm",
+                "viec": "Tính $phay(delta)$ hoặc $delta$ theo $m$, tìm $m$ để nó không âm.",
+                "dau": "Ta có $~phay(delta) = ...$. Phương trình có hai nghiệm khi ..."
+              },
+              {
+                "ten": "Tổng và tích",
+                "viec": "Viết tổng và tích hai nghiệm theo $m$.",
+                "dau": "Theo định lí Viète, ta có ..."
+              },
+              {
+                "ten": "Tìm m",
+                "viec": "Đưa điều kiện của đề về tổng và tích, rồi giải phương trình ẩn $m$.",
+                "dau": "Ta có $~x_1^2 + x_2^2 = (x_1 + x_2)^2 - 2x_1x_2$ nên ..."
+              },
+              {
+                "ten": "Đối chiếu, kết luận",
+                "viec": "So từng giá trị của $m$ với điều kiện, nhận hay loại.",
+                "dau": "Đối chiếu điều kiện, ... Vậy ..."
+              }
+            ],
+            "goi_y": [
+              "Coi $m$ như một số đã biết, đọc $a$, $b$, $c$ trước.",
+              "Tổng thì đổi dấu $b$, tích thì giữ dấu $c$.",
+              "Thay $m$ tìm được vào phương trình đầu, giải ra thử lại."
+            ]
+          }
+        ],
+        "soat": [
+          "Em đã xét điều kiện có nghiệm **trước** khi dùng Viète",
+          "Em đã đối chiếu từng giá trị của $m$ với điều kiện",
+          "Em đã thay $m$ vào phương trình, thử lại thấy đúng"
+        ],
+        "muc": [
+          {
+            "ten": "Điều kiện có nghiệm",
+            "diem": 0.5,
+            "dat": "Tính đúng delta hoặc delta phẩy theo $m$ và ra đúng điều kiện. Dùng delta thường thì số gấp 4 lần bài mẫu, vẫn đúng. Tính đúng mà giải sai dấu thì cho một nửa.",
+            "chua": "Dùng Viète luôn mà không xét điều kiện.",
+            "khen": "Con nhớ xét điều kiện có nghiệm trước.",
+            "sua": "Con tính delta theo m trước, chắc có nghiệm rồi mới dùng Viète.",
+            "sua_ngan": "bước xét điều kiện"
+          },
+          {
+            "ten": "Tổng và tích",
+            "diem": 0.5,
+            "dat": "Viết đúng cả tổng và tích. Đúng một trong hai thì cho một nửa.",
+            "chua": "Sai cả tổng lẫn tích, hoặc không ghi.",
+            "khen": "Con ghi đúng tổng và tích hai nghiệm.",
+            "sua": "Con nhớ tổng là trừ b chia a, tích là c chia a, rồi viết lại.",
+            "sua_ngan": "chỗ ghi tổng và tích"
+          },
+          {
+            "ten": "Tìm ra m",
+            "diem": 1,
+            "dat": "Biến đổi điều kiện về tổng và tích, thay vào và giải ra đúng giá trị của $m$. Đúng cách mà tính nhầm thì cho một nửa. Tổng, tích ở trên sai nhưng làm đúng cách cũng cho một nửa.",
+            "chua": "Coi tổng bình phương bằng bình phương của tổng, hoặc bỏ dở.",
+            "khen": "Con biến đổi biểu thức của hai nghiệm rất chắc.",
+            "sua": "Con nhớ tổng bình phương bằng bình phương của tổng trừ hai lần tích.",
+            "sua_ngan": "bước tìm m"
+          },
+          {
+            "ten": "Đối chiếu, kết luận",
+            "diem": 1,
+            "dat": "Có so từng giá trị của $m$ với điều kiện, nhận loại đúng, có câu \"Vậy\". Kết luận đúng mà không viết đối chiếu thì cho một nửa.",
+            "chua": "Tìm ra $m$ rồi dừng, không đối chiếu và không kết luận.",
+            "khen": "Con đối chiếu điều kiện cẩn thận.",
+            "sua": "Tìm được m rồi, con so với điều kiện ở bước đầu và viết câu \"Vậy\".",
+            "sua_ngan": "bước đối chiếu điều kiện"
+          }
+        ],
+        "uu_tien": [
+          2,
+          3,
+          0,
+          1
+        ],
+        "de": [
+          {
+            "hoi": "Bài thứ nhất",
+            "doc": "Cho phương trình $~x^2 - 4x + m - 1 = 0$ (với $x$ là ẩn, $m$ là số cho trước). Tìm $m$ để phương trình có hai nghiệm $x_1$, $x_2$ thoả mãn $~x_1^2 + x_2^2 = 10$.",
+            "bh": "x^2 - 4x + m - 1 = 0 | x_1^2 + x_2^2 = 10",
+            "phe": [
+              {
+                "ten": "Bài giải",
+                "mau": [
+                  [
+                    "Ta có $~phay(delta) = (-2)^2 - (m - 1) = 5 - m$.\nPhương trình có hai nghiệm khi $~5 - m >= 0$, tức là $~m <= 5$.",
+                    "Theo định lí Viète, ta có $~x_1 + x_2 = 4$ và $~x_1x_2 = m - 1$.",
+                    "Ta có $~x_1^2 + x_2^2 = (x_1 + x_2)^2 - 2x_1x_2$ nên $~4^2 - 2(m - 1) = 10$\n$~18 - 2m = 10$\n$~m = 4$.",
+                    "Đối chiếu điều kiện $~m <= 5$, giá trị $~m = 4$ thoả mãn.\nVậy $~m = 4$."
+                  ]
+                ]
+              }
+            ]
+          },
+          {
+            "hoi": "Bài thứ hai",
+            "doc": "Cho phương trình $~x^2 - 2(m - 1)x + m^2 - 3 = 0$ (với $x$ là ẩn, $m$ là số cho trước). Tìm $m$ để phương trình có hai nghiệm $x_1$, $x_2$ thoả mãn $~x_1^2 + x_2^2 = 34$.",
+            "bh": "x^2 - 2(m - 1)x + m^2 - 3 = 0 | x_1^2 + x_2^2 = 34",
+            "phe": [
+              {
+                "ten": "Bài giải",
+                "mau": [
+                  [
+                    "Ta có $~phay(delta) = (m - 1)^2 - (m^2 - 3) = 4 - 2m$.\nPhương trình có hai nghiệm khi $~4 - 2m >= 0$, tức là $~m <= 2$.",
+                    "Theo định lí Viète, ta có $~x_1 + x_2 = 2(m - 1)$ và $~x_1x_2 = m^2 - 3$.",
+                    "Ta có $~x_1^2 + x_2^2 = (x_1 + x_2)^2 - 2x_1x_2$ nên $~4(m - 1)^2 - 2(m^2 - 3) = 34$\n$~2m^2 - 8m + 10 = 34$\n$~m^2 - 4m - 12 = 0$\nSuy ra $~m = 6$ hoặc $~m = -2$.",
+                    "Đối chiếu điều kiện $~m <= 2$, giá trị $~m = -2$ thoả mãn, $~m = 6$ bị loại.\nVậy $~m = -2$."
+                  ]
+                ]
+              }
+            ]
+          },
+          {
+            "hoi": "Bài thứ ba",
+            "doc": "Cho phương trình $~x^2 + 6x + 2m + 1 = 0$ (với $x$ là ẩn, $m$ là số cho trước). Tìm $m$ để phương trình có hai nghiệm $x_1$, $x_2$ thoả mãn $~x_1^2 + x_2^2 = 26$.",
+            "bh": "x^2 + 6x + 2m + 1 = 0 | x_1^2 + x_2^2 = 26",
+            "phe": [
+              {
+                "ten": "Bài giải",
+                "mau": [
+                  [
+                    "Ta có $~phay(delta) = 3^2 - (2m + 1) = 8 - 2m$.\nPhương trình có hai nghiệm khi $~8 - 2m >= 0$, tức là $~m <= 4$.",
+                    "Theo định lí Viète, ta có $~x_1 + x_2 = -6$ và $~x_1x_2 = 2m + 1$.",
+                    "Ta có $~x_1^2 + x_2^2 = (x_1 + x_2)^2 - 2x_1x_2$ nên $~(-6)^2 - 2(2m + 1) = 26$\n$~34 - 4m = 26$\n$~m = 2$.",
+                    "Đối chiếu điều kiện $~m <= 4$, giá trị $~m = 2$ thoả mãn.\nVậy $~m = 2$."
+                  ]
+                ]
+              }
+            ]
+          },
+          {
+            "hoi": "Bài thứ tư",
+            "doc": "Cho phương trình $~x^2 - 2mx + m^2 - m + 1 = 0$ (với $x$ là ẩn, $m$ là số cho trước). Tìm $m$ để phương trình có hai nghiệm $x_1$, $x_2$ thoả mãn $~x_1^2 + x_2^2 = 10$.",
+            "bh": "x^2 - 2mx + m^2 - m + 1 = 0 | x_1^2 + x_2^2 = 10",
+            "phe": [
+              {
+                "ten": "Bài giải",
+                "mau": [
+                  [
+                    "Ta có $~phay(delta) = (-m)^2 - (m^2 - m + 1) = m - 1$.\nPhương trình có hai nghiệm khi $~m - 1 >= 0$, tức là $~m >= 1$.",
+                    "Theo định lí Viète, ta có $~x_1 + x_2 = 2m$ và $~x_1x_2 = m^2 - m + 1$.",
+                    "Ta có $~x_1^2 + x_2^2 = (x_1 + x_2)^2 - 2x_1x_2$ nên $~(2m)^2 - 2(m^2 - m + 1) = 10$\n$~2m^2 + 2m - 2 = 10$\n$~m^2 + m - 6 = 0$\nSuy ra $~m = 2$ hoặc $~m = -3$.",
+                    "Đối chiếu điều kiện $~m >= 1$, giá trị $~m = 2$ thoả mãn, $~m = -3$ bị loại.\nVậy $~m = 2$."
+                  ]
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    }
+  ]
+}

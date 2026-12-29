@@ -28,7 +28,7 @@ import { soatBang, soatGhep, soatHe, soatY } from './kiem-tra-he.mjs';
 import { soatBangBpt, soatBpt } from './kiem-tra-bpt.mjs';
 import { bienMien } from '../app/khoang.js';
 import { coCan, dieuKien, dkDung, ganDung, soatCan, soatRutGon, soatYCan, thieuDk } from './kiem-tra-can.mjs';
-import { soatBacHai, soatBangBacHai, soatMauBacHai } from './kiem-tra-bac-hai.mjs';
+import { bangTaiNghiem, nhoBang, soatBacHai, soatBangBacHai, soatMauBacHai } from './kiem-tra-bac-hai.mjs';
 import { HINH_TS, soatHinhTS, soatKS, soatMauKS, soatNhipKS } from './kiem-tra-tan-so.mjs';
 
 const goc = join(dirname(fileURLToPath(import.meta.url)), '..');
@@ -134,7 +134,7 @@ export function soat(chi = []) {
       n.dau.forEach((d, k) => {
         if (!ve[k] || !ve[k + 1]) return;
         try {
-          if (d === '=' && !luonBang(ve[k], ve[k + 1], dkNay)) loi.add(`${noi}: hai vế KHÔNG bằng nhau: ${p}`);
+          if (d === '=' && !(bangTaiNghiem(ve[k], ve[k + 1]) ?? luonBang(ve[k], ve[k + 1], dkNay))) loi.add(`${noi}: hai vế KHÔNG bằng nhau: ${p}`);
           if (d === '!=' && luonBang(ve[k], ve[k + 1], dkNay)) loi.add(`${noi}: hai vế lại bằng nhau: ${p}`);
           if (d === '~=') { const a = tinh(ve[k]), b = tinh(ve[k + 1]), t = gan(a) / gan(b); if (a.can && !ganDung(a, b, p.split('~=').pop())) loi.add(`${noi}: làm tròn sai: ${p}`); else if (Math.abs(t - 1) > 0.06) loi.add(`${noi}: hai vế không gần bằng nhau: ${p}`); }
           if ('<=>='.includes(d) && d !== '=' ) {
@@ -405,7 +405,7 @@ export function soat(chi = []) {
       }));
     } else if (c.dang === 'tim-loi') {
       c.dong.forEach((d) => { const m = congThucTrong(d); if (m) doc(m); });
-      chuoi(c.sua, noi + ' sửa', congThucTrong(c.dong[c.sai - 1]) && doc(congThucTrong(c.dong[c.sai - 1]).replace(/^=\s*/, '')));
+      chuoi(c.sua, noi + ' sửa', congThucTrong(c.dong[c.sai - 1]) && ((n) => (n.k === 'qh' ? n.ve[n.ve.length - 1] : n))(doc(congThucTrong(c.dong[c.sai - 1]).replace(/^=\s*/, ''))));
       if (!c.khong_kiem && !laPT) for (let i = 1; i < c.dong.length; i++) {
         const [a, b] = [c.dong[i - 1], c.dong[i]].map((d) => congThucTrong(d).replace(/^\s*=\s*/, ''));
         if (luonBang(a, b, dk) === (i === c.sai)) loi.add(`${noi}: dòng ${i + 1} ${i === c.sai ? 'ghi là sai nhưng lại đúng' : 'cũng sai'}: ${c.dong[i]}`);
@@ -539,8 +539,9 @@ export function soat(chi = []) {
         const bangBpt = soatBangBpt(y.giang.map((n, i) => ({ n, o: `${noi} giảng nhịp ${i + 1}` })), (t) => xem.push([f.id, t]), (t) => loi.add(t)); bangBpt.xong.forEach((n) => daBang.add(n));
         soatBangBacHai(y.giang.map((n, i) => ({ n, o: `${noi} giảng nhịp ${i + 1}` })), (t) => loi.add(t)).forEach((n) => daBang.add(n));
         const dkO = new Map(); { let d = []; y.giang.forEach((n) => { if (n.xoa) d = []; d = d.concat([n.bang, ...(n.cot || [])].filter(Boolean).flatMap((x) => x.split('\n').length > 1 ? [] : dieuKien(x)), (n.dk || '').split(';').map((x) => x.trim()).filter(Boolean)); dkO.set(n, d); }); }
-        const dkNhip = (n) => dkO.get(n) || [];
+        const dkNhip = (n) => dkO.get(n) || []; nhoBang();
         y.giang.forEach((n, i) => {
+          nhoBang(n);
           soNhip++;
           if (mon.giong) loiCua(n).forEach((s) => { if (am[s] || n.tieng) tieng.co++; else tieng.thieu[f.id] = (tieng.thieu[f.id] || 0) + 1; });
           const o = `${noi} giảng nhịp ${i + 1}`;

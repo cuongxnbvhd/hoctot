@@ -44,7 +44,7 @@
     { "id": "nc8", "lop": 8, "ten": "Kể lại lời người khác", "file": "lop-8/nc8.json" },
     { "id": "nc9", "lop": 8, "ten": "Kể lại câu hỏi", "file": "lop-8/nc9.json" }
   ] },
-  { "id": "ki-nang-anh", "ten": "Đọc, nghe, viết", "dich": "Đỉnh Đề kiểm tra lớp 8",
+  { "id": "ki-nang-anh", "ten": "Đọc, nghe, viết", "dich": "Đỉnh Đề kiểm tra lớp 8", "thi": { "id": "thi-kn", "file": "thi/thi-kn.json" },
   "chang": [
     { "id": "kn1", "lop": 6, "ten": "Nghe lấy ý chính", "file": "lop-6/kn1.json" },
     { "id": "kn2", "lop": 6, "ten": "Nghe số, giờ, tên", "file": "lop-6/kn2.json" },

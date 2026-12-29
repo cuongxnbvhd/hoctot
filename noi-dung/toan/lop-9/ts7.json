@@ -1,0 +1,295 @@
+{
+  "id": "ts7",
+  "ten": "Phép thử có hai bước",
+  "lop": 9,
+  "sgk": "Toán 9, Bài 26",
+  "mo_ta": "Hai con xúc xắc, gia đình hai con, rút hai lần có trả lại hay không. Cuối chặng có một bài viết vào vở.",
+  "y": [
+    {
+      "id": "a",
+      "ten": "Hai con xúc xắc",
+      "giang": [
+        { "dang": "chao", "noi": "Chào em! Chơi cờ tỉ phú, mỗi lượt gieo hai con xúc xắc rồi cộng số chấm. Em cần đúng bảy bước để tới ô quà. Hay là mình cần mười hai bước thì dễ hơn?", "bang": "Gieo hai xúc xắc, cộng số chấm\nTổng bằng 7 hay tổng bằng 12 dễ ra hơn?" },
+        { "noi": "Em đoán đi, tổng nào dễ ra hơn?", "doan": true, "chon": ["Tổng bằng 7", "Tổng bằng 12", "Như nhau"], "dap": ["Nghe như dân chơi cờ lâu năm! Mình kiểm lại nhé.", "Mười hai nghe oai thật. Kẻ bảng ra xem nó có dễ không.", "Nhiều bạn cũng nghĩ thế. Mình kẻ bảng xem sao."] },
+        { "xoa": true, "noi": "Mỗi con có sáu mặt, nên bảng có sáu hàng, sáu cột. Hàng là con thứ nhất, cột là con thứ hai. Trong ô, thầy ghi luôn tổng.", "hinh": { "loai": "haichieu", "doc": ["1", "2", "3", "4", "5", "6"], "ngang": ["1", "2", "3", "4", "5", "6"], "chu": ["Con 1", "Con 2"], "o": "a + b", "cao": 185 } },
+        { "xoa": true, "noi": "Sáu nhân sáu là ba mươi sáu kết quả. Xúc xắc cân đối nên ba mươi sáu ô này đồng khả năng.", "bang": "$~n(Omega) = 6 * 6 = 36$\nCác kết quả **đồng khả năng**" },
+        { "xoa": true, "noi": "Những ô nào có tổng bằng bảy? Em đếm thử trên bảng xem.", "hinh": { "loai": "haichieu", "doc": ["1", "2", "3", "4", "5", "6"], "ngang": ["1", "2", "3", "4", "5", "6"], "chu": ["Con 1", "Con 2"], "o": "a + b", "cao": 185 }, "cho": 5 },
+        { "xoa": true, "noi": "Cả một đường chéo, sáu ô liền. Xác suất là sáu phần ba mươi sáu, tức là một phần sáu.", "hinh": { "loai": "haichieu", "doc": ["1", "2", "3", "4", "5", "6"], "ngang": ["1", "2", "3", "4", "5", "6"], "chu": ["Con 1", "Con 2"], "o": "a + b", "sang": ["a + b = 7"], "cao": 150 }, "bang": "Tổng bằng 7: $6/36 = 1/6$" },
+        { "xoa": true, "noi": "Còn tổng bằng mười hai thì chỉ có một ô ở góc, cả hai con đều ra sáu. Một phần ba mươi sáu, khó gấp sáu lần!", "hinh": { "loai": "haichieu", "doc": ["1", "2", "3", "4", "5", "6"], "ngang": ["1", "2", "3", "4", "5", "6"], "chu": ["Con 1", "Con 2"], "o": "a + b", "sang": ["a + b = 12"], "cao": 150 }, "bang": "Tổng bằng 12: $1/36$" },
+        { "xoa": true, "noi": "Có bạn nghĩ: tổng chạy từ hai đến mười hai, là mười một khả năng, nên tổng nào cũng một phần mười một. Bạn ấy sai ở đâu?", "bang": "Tổng: 2; 3; 4; …; 12\nCó 11 tổng nên mỗi tổng $1/11$?", "cho": 5 },
+        { "noi": "Sai vì mười một tổng ấy không đồng khả năng: tổng bảy có sáu ô, tổng mười hai có mỗi một ô. Phải đếm theo ô.", "bang": "Các tổng **không** đồng khả năng\nPhải đếm theo **36 ô**" },
+        { "xoa": true, "noi": "Còn chuyện trước sau nữa. Con thứ nhất ra ba, con thứ hai ra bốn, khác với con thứ nhất ra bốn, con thứ hai ra ba. Hai ô riêng nhé.", "bang": "$(3, 4)$ và $(4, 3)$ là **hai** kết quả\nNhưng $(3, 3)$ chỉ là một" },
+        { "xoa": true, "noi": "Đến lượt em. Gieo hai con xúc xắc. Xác suất hai con ra số chấm bằng nhau là bao nhiêu?", "bang": "E: \"Hai con ra số chấm **bằng nhau**\"", "ks": { "kg": { "a": "1..6", "b": "1..6" }, "E": "a == b", "hoi": "P(E)" }, "chon": ["$1/36$", "$1/6$", "$1/2$"], "dung": 1, "khen": "Mắt tinh thật! Sáu ô nằm trên đường chéo, từ hai con một tới hai con sáu.", "khen_lai": "Có sáu ô như vậy, từ hai con một tới hai con sáu. Sáu phần ba mươi sáu là một phần sáu.", "sua": ["Đấy mới là một ô thôi. Cùng ra một, cùng ra hai, còn những ô nào nữa?", null, "Bằng nhau hay khác nhau không đồng khả năng đâu. Em đếm trong ba mươi sáu ô nhé."] },
+        { "xoa": true, "noi": "Gặp hai con xúc xắc thì kẻ bảng ba mươi sáu ô, tô ô thuận lợi, đếm rồi chia. Đi tiếp nào, tới lượt em gieo!", "bang": "Hai xúc xắc: $~n(Omega) = 36$\nTô ô thuận lợi, đếm, rồi chia cho 36" }
+      ],
+      "ghi_nho": ["Gieo hai xúc xắc có $6 * 6 = 36$ kết quả đồng khả năng.", "Kẻ bảng 6 hàng, 6 cột rồi đếm ô thuận lợi.", "Các tổng 2; 3; …; 12 không đồng khả năng, đừng chia cho 11."],
+      "cau": [
+        { "id": "a1", "dang": "dien", "muc": 1, "de": "Hai hộp, mỗi hộp có 4 thẻ ghi số 1; 2; 3; 4. Rút ở mỗi hộp một thẻ. Bảng ghi tổng hai số. Tính xác suất tổng bằng **5**.", "hinh": { "loai": "haichieu", "doc": ["1", "2", "3", "4"], "ngang": ["1", "2", "3", "4"], "chu": ["Hộp 1", "Hộp 2"], "o": "a + b", "cao": 110 }, "kieu": "phan-so", "ks": { "kg": { "a": "1..4", "b": "1..4" }, "E": "a + b == 5", "hoi": "P(E)" }, "dap": "4/16", "goi_y": ["Bảng có tất cả bao nhiêu ô?", "Đếm số ô ghi số 5."], "giai": ["Có $4 * 4 = 16$ ô, các kết quả đồng khả năng.", "Có 4 ô ghi số 5: $~P(E) = 4/16 = 1/4$"],
+          "khac": [{ "de": "Hai hộp, mỗi hộp có 4 thẻ ghi số 1; 2; 3; 4. Rút ở mỗi hộp một thẻ. Bảng ghi tổng hai số. Tính xác suất tổng bằng **6**.", "hinh": { "loai": "haichieu", "doc": ["1", "2", "3", "4"], "ngang": ["1", "2", "3", "4"], "chu": ["Hộp 1", "Hộp 2"], "o": "a + b", "cao": 110 }, "ks": { "kg": { "a": "1..4", "b": "1..4" }, "E": "a + b == 6", "hoi": "P(E)" }, "dap": "3/16", "goi_y": ["Bảng có tất cả bao nhiêu ô?", "Đếm số ô ghi số 6."], "giai": ["Có $4 * 4 = 16$ ô, các kết quả đồng khả năng.", "Có 3 ô ghi số 6: $~P(E) = 3/16$"] }] },
+        { "id": "a2", "dang": "chon", "muc": 1, "de": "Gieo hai xúc xắc cân đối. Xác suất **cả hai** con đều ra 1 chấm là", "ks": { "kg": { "a": "1..6", "b": "1..6" }, "E": "a == 1 && b == 1", "hoi": "P(E)" }, "dung": "$1/36$", "nhieu": [{ "c": "$2/36$", "vi": "Cả hai ra 1 chấm chỉ là một ô: $(1, 1)$. Đổi chỗ vẫn là chính nó." }, { "c": "$1/12$", "vi": "Số kết quả là $6 * 6 = 36$, không phải $6 + 6 = 12$." }, { "c": "$1/6$", "vi": "Đó là xác suất một con ra 1 chấm." }], "goi_y": ["Bảng của hai xúc xắc có bao nhiêu ô?", "Có mấy ô mà cả hai con ra 1 chấm?"], "giai": ["Có 36 kết quả đồng khả năng, chỉ một kết quả thuận lợi là $(1, 1)$.", "Xác suất là $1/36$."],
+          "khac": [{ "de": "Gieo hai xúc xắc cân đối. Xác suất con thứ nhất ra 2 chấm **và** con thứ hai ra 5 chấm là", "ks": { "kg": { "a": "1..6", "b": "1..6" }, "E": "a == 2 && b == 5", "hoi": "P(E)" }, "dung": "$1/36$", "nhieu": [{ "c": "$2/36$", "vi": "Kết quả $(5, 2)$ không hợp, vì đề nói rõ con nào ra mấy chấm." }, { "c": "$1/12$", "vi": "Số kết quả là $6 * 6 = 36$, không phải $6 + 6 = 12$." }, { "c": "$1/6$", "vi": "Đó mới là xác suất của một con." }], "goi_y": ["Bảng của hai xúc xắc có bao nhiêu ô?", "Có mấy ô đúng như đề nói?"], "giai": ["Có 36 kết quả đồng khả năng, chỉ một kết quả thuận lợi là $(2, 5)$.", "Xác suất là $1/36$."] }] },
+        { "id": "a3", "dang": "dien", "muc": 2, "tham": { "k": "2..11", "n": "1..5" }, "voi": ["(n-k+1)*(n-13+k) = 0"], "de": "Gieo hai xúc xắc cân đối. Tính xác suất tổng số chấm bằng **{k}**.", "kieu": "phan-so", "ks": { "kg": { "a": "1..6", "b": "1..6" }, "E": "a + b == {k}", "hoi": "P(E)" }, "dap": "{n}/36", "goi_y": ["Kẻ bảng 6 hàng, 6 cột, mỗi ô ghi tổng.", "Đếm các ô ghi số {k}. Nhớ $(1, 2)$ và $(2, 1)$ là hai ô."], "giai": ["$~n(Omega) = 6 * 6 = 36$, các kết quả đồng khả năng.", "Trong bảng có {n} ô ghi tổng {k}: $~n(E) = {n}$", "$~P(E) = {n}/36$"] },
+        { "id": "a4", "dang": "ghep", "muc": 2, "de": "Gieo hai xúc xắc cân đối. Ghép mỗi biến cố với xác suất của nó", "ks": { "kg": { "a": "1..6", "b": "1..6" }, "cap": ["P('a + b == 2')", "P('a + b == 4')", "P('a + b == 5')", "P('a + b == 7')"] }, "cap": [["Tổng bằng 2", "$1/36$"], ["Tổng bằng 4", "$1/12$"], ["Tổng bằng 5", "$1/9$"], ["Tổng bằng 7", "$1/6$"]], "goi_y": ["Tổng bằng 4 có $(1, 3)$; $(2, 2)$; $(3, 1)$. Các tổng kia em làm tương tự.", "Chia cho 36 rồi rút gọn."], "giai": ["Số ô thuận lợi lần lượt là 1; 3; 4; 6.", "$3/36 = 1/12$; $4/36 = 1/9$; $6/36 = 1/6$"],
+          "khac": [{ "de": "Gieo hai xúc xắc cân đối. Ghép mỗi biến cố với xác suất của nó", "ks": { "kg": { "a": "1..6", "b": "1..6" }, "cap": ["P('a + b == 12')", "P('a + b == 11')", "P('a + b == 10')", "P('a + b == 9')"] }, "cap": [["Tổng bằng 12", "$1/36$"], ["Tổng bằng 11", "$1/18$"], ["Tổng bằng 10", "$1/12$"], ["Tổng bằng 9", "$1/9$"]], "goi_y": ["Tổng bằng 11 có $(5, 6)$; $(6, 5)$. Các tổng kia em làm tương tự.", "Chia cho 36 rồi rút gọn."], "giai": ["Số ô thuận lợi lần lượt là 1; 2; 3; 4.", "$2/36 = 1/18$; $3/36 = 1/12$; $4/36 = 1/9$"] }] },
+        { "id": "a5", "dang": "tim-loi", "muc": 2, "khong_kiem": true, "de": "Gieo hai xúc xắc cân đối. Nam tính xác suất để tổng số chấm bằng 4. Tìm dòng sai.", "dong": ["Có $6 * 6 = 36$ kết quả đồng khả năng", "Tổng bằng 4 chỉ có hai kết quả: $(1, 3)$; $(2, 2)$", "Lấy số kết quả thuận lợi chia cho 36"], "sai": 1, "sua": "Tổng bằng 4 có ba kết quả: $(1, 3)$; $(2, 2)$; $(3, 1)$", "goi_y": ["Kể lại các ô có tổng bằng 4 xem có đủ không."], "giai": ["Nam quên $(3, 1)$, khác với $(1, 3)$.", "Đúng phải là $3/36 = 1/12$"],
+          "khac": [{ "de": "Gieo hai xúc xắc cân đối. Hà tính xác suất để tổng số chấm bằng 11. Tìm dòng sai.", "dong": ["Có $6 + 6 = 12$ kết quả đồng khả năng", "Tổng bằng 11 có hai kết quả: $(5, 6)$; $(6, 5)$", "Lấy số kết quả thuận lợi chia cho tổng số kết quả"], "sai": 0, "sua": "Có $6 * 6 = 36$ kết quả đồng khả năng", "goi_y": ["Bảng 6 hàng, 6 cột thì có bao nhiêu ô?"], "giai": ["Mỗi mặt của con thứ nhất đi được với 6 mặt của con thứ hai, nên phải nhân.", "Đúng phải là $2/36 = 1/18$"] }] },
+        { "id": "a6", "dang": "chon", "muc": 2, "de": "Gieo hai xúc xắc cân đối. Tổng số chấm nào **dễ** xảy ra nhất trong bốn tổng sau?", "dung": "Tổng bằng 6", "nhieu": [{ "c": "Tổng bằng 3", "vi": "Chỉ có 2 ô. Tổng bằng 6 có 5 ô." }, { "c": "Tổng bằng 9", "vi": "Có 4 ô. Tổng bằng 6 có 5 ô." }, { "c": "Tổng bằng 11", "vi": "Tổng lớn không phải là dễ ra. Tổng này chỉ có 2 ô." }], "goi_y": ["Đếm số ô của từng tổng trong bảng 36 ô."], "giai": ["Số ô của tổng 3; 6; 9; 11 lần lượt là 2; 5; 4; 2.", "Nhiều ô nhất là tổng bằng 6."],
+          "khac": [{ "de": "Gieo hai xúc xắc cân đối. Tổng số chấm nào **khó** xảy ra nhất trong bốn tổng sau?", "dung": "Tổng bằng 3", "nhieu": [{ "c": "Tổng bằng 5", "vi": "Có 4 ô. Tổng bằng 3 chỉ có 2 ô." }, { "c": "Tổng bằng 8", "vi": "Có 5 ô. Tổng bằng 3 chỉ có 2 ô." }, { "c": "Tổng bằng 10", "vi": "Tổng lớn chưa chắc khó ra. Tổng này có 3 ô." }], "goi_y": ["Đếm số ô của từng tổng trong bảng 36 ô."], "giai": ["Số ô của tổng 3; 5; 8; 10 lần lượt là 2; 4; 5; 3.", "Ít ô nhất là tổng bằng 3."] }] },
+        { "id": "a7", "dang": "dien", "muc": 3, "de": "Gieo hai xúc xắc cân đối. Tính xác suất tổng số chấm **không nhỏ hơn 10**.", "kieu": "phan-so", "ks": { "kg": { "a": "1..6", "b": "1..6" }, "E": "a + b >= 10", "hoi": "P(E)" }, "dap": "6/36", "goi_y": ["Không nhỏ hơn 10 là những tổng nào?", "Đếm số ô của tổng 10; 11; 12 rồi cộng lại."], "giai": ["Không nhỏ hơn 10 nghĩa là tổng bằng 10; 11 hoặc 12.", "Số ô: $3 + 2 + 1 = 6$", "$~P(E) = 6/36 = 1/6$"],
+          "khac": [{ "de": "Gieo hai xúc xắc cân đối. Tính xác suất **tích** số chấm bằng 12.", "ks": { "kg": { "a": "1..6", "b": "1..6" }, "E": "a * b == 12", "hoi": "P(E)" }, "dap": "4/36", "goi_y": ["Hai số nào từ 1 đến 6 nhân với nhau được 12?", "Đổi chỗ thì được thêm kết quả khác."], "giai": ["$12 = 2 * 6 = 3 * 4$", "Thuận lợi: $(2, 6)$; $(6, 2)$; $(3, 4)$; $(4, 3)$", "$~P(E) = 4/36 = 1/9$"] },
+            { "de": "Gieo hai xúc xắc cân đối. Tính xác suất hai con có số chấm **hơn kém nhau đúng 1**.", "ks": { "kg": { "a": "1..6", "b": "1..6" }, "E": "a - b == 1 || b - a == 1", "hoi": "P(E)" }, "dap": "10/36", "goi_y": ["Kể $(1, 2)$; $(2, 3)$; … rồi đổi chỗ từng cặp."], "giai": ["Các cặp $(1, 2)$; $(2, 3)$; $(3, 4)$; $(4, 5)$; $(5, 6)$ có 5 kết quả, đổi chỗ được thêm 5.", "$~P(E) = 10/36 = 5/18$"] }] },
+        { "id": "a8", "dang": "dung-sai", "muc": 3, "de": "Gieo hai xúc xắc cân đối. Mỗi ý sau đúng hay sai?", "ks": { "kg": { "a": "1..6", "b": "1..6" } }, "cac_y": [{ "c": "$(2, 5)$ và $(5, 2)$ là cùng một kết quả.", "dung": false, "vi": "Con thứ nhất ra khác nhau, nên là hai kết quả.", "ks": "N('a == 2 && b == 5 || a == 5 && b == 2') == 1" }, { "c": "Xác suất tổng số chấm bằng 13 là 0.", "dung": true, "vi": "Tổng lớn nhất là 12.", "ks": "N('a + b == 13') == 0" }, { "c": "Có 9 kết quả mà cả hai con ra số chẵn.", "dung": true, "vi": "Mỗi con có 3 số chẵn, $3 * 3 = 9$.", "ks": "N('a % 2 == 0 && b % 2 == 0') == 9" }, { "c": "Có 12 kết quả mà ít nhất một con ra 6 chấm.", "dung": false, "vi": "Hàng 6 có 6 ô, cột 6 có 6 ô, nhưng ô $(6, 6)$ bị đếm hai lần. Chỉ có 11.", "ks": "N('a == 6 || b == 6') == 12" }], "goi_y": ["Kẻ bảng 6 hàng, 6 cột rồi tô các ô của từng ý."], "giai": ["Đổi chỗ thì ra kết quả khác, còn ô nằm ở cả hàng lẫn cột chỉ đếm một lần."],
+          "khac": [{ "de": "Gieo hai xúc xắc cân đối. Mỗi ý sau đúng hay sai?", "ks": { "kg": { "a": "1..6", "b": "1..6" } }, "cac_y": [{ "c": "Có 6 kết quả mà con thứ nhất ra 3 chấm.", "dung": true, "vi": "Đó là cả một hàng của bảng, có 6 ô.", "ks": "N('a == 3') == 6" }, { "c": "Tổng bằng 7 và tổng bằng 8 có xác suất như nhau.", "dung": false, "vi": "Tổng 7 có 6 ô, tổng 8 chỉ có 5 ô.", "ks": "N('a + b == 7') == N('a + b == 8')" }, { "c": "Xác suất tổng số chấm bằng 1 là $1/36$.", "dung": false, "vi": "Tổng nhỏ nhất là 2, nên xác suất là 0.", "ks": "N('a + b == 1') == 1" }, { "c": "Có 30 kết quả mà hai con ra số chấm khác nhau.", "dung": true, "vi": "Bỏ 6 ô bằng nhau: $36 - 6 = 30$.", "ks": "N('a != b') == 30" }], "goi_y": ["Kẻ bảng 6 hàng, 6 cột rồi tô các ô của từng ý."], "giai": ["Đếm số ô trong bảng 36 ô cho từng ý, đừng đoán."] }] }
+      ]
+    },
+    {
+      "id": "b",
+      "ten": "Vẽ cây để đếm cho đủ",
+      "giang": [
+        { "dang": "chao", "noi": "Chào em! Khu phố mở hội thi cho các nhà có đúng hai con. Người ta chọn ngẫu nhiên một nhà. Nhà ấy có đủ cả trai lẫn gái không nhỉ?", "bang": "Chọn một nhà có **hai con**\nE: \"Có cả con trai và con gái\"" },
+        { "noi": "Coi như sinh con trai và sinh con gái đồng khả năng. Em đoán xác suất ấy là bao nhiêu?", "doan": true, "chon": ["$1/3$", "$1/2$"], "dap": ["Nhiều người lớn cũng trả lời y như em. Mình vẽ cây ra xem.", "Em có lí do chưa? Vẽ cây ra cho chắc nhé."] },
+        { "xoa": true, "noi": "Con đầu là trai hoặc gái. Từ mỗi nhánh ấy, con thứ hai lại là trai hoặc gái. Thầy ghi tê là trai, giê là gái.", "hinh": { "loai": "cay", "chu": ["Con đầu", "Con thứ hai"], "nhanh": [["T", ["T", "G"]], ["G", ["T", "G"]]], "cao": 185 } },
+        { "xoa": true, "noi": "Bốn đường đi, bốn kết quả, đồng khả năng.", "bang": "T là trai, G là gái\n$~Omega = tap((T, T); (T, G); (G, T); (G, G))$\n$~n(Omega) = 4$" },
+        { "noi": "Đường nào có cả trai lẫn gái? Trai trước gái sau, và gái trước trai sau. Hai trên bốn, là một phần hai.", "bang": "Thuận lợi: $(T, G)$; $(G, T)$\n$~P(E) = 2/4 = 1/2$" },
+        { "xoa": true, "noi": "Thế sao nhiều người nói một phần ba? Vì họ kể: hai trai, hai gái, một trai một gái. Ba kiểu nhà ấy có đồng khả năng không em?", "bang": "Hai trai; hai gái; một trai một gái\nMỗi kiểu $1/3$?", "cho": 5 },
+        { "noi": "Không! Một trai một gái gồm tới hai đường, dễ gặp gấp đôi. Cứ đếm theo đường đi trên cây là không bao giờ lầm.", "bang": "Một trai một gái: **hai** đường trên cây" },
+        { "xoa": true, "noi": "Giờ là chữ hay làm ta vấp: ít nhất một con trai. Nghĩa là một trai cũng được, hai trai cũng được, miễn là có.", "bang": "**Ít nhất một** con trai:\n1 trai hoặc 2 trai" },
+        { "xoa": true, "noi": "Trên cây, những đường nào có trai? Em đếm thử nhé.", "hinh": { "loai": "cay", "chu": ["Con đầu", "Con thứ hai"], "nhanh": [["T", ["T", "G"]], ["G", ["T", "G"]]], "cao": 185 }, "cho": 5 },
+        { "xoa": true, "noi": "Ba đường. Có cách nhanh hơn: chỉ đường gái, gái là không có trai, nên lấy bốn trừ một, còn ba. Xác suất là ba phần tư.", "hinh": { "loai": "cay", "chu": ["Con đầu", "Con thứ hai"], "nhanh": [["T", ["T", "G"]], ["G", ["T", "G"]]], "sang": [0, 1, 2], "cao": 140 }, "bang": "$4 - 1 = 3$, xác suất là $3/4$" },
+        { "xoa": true, "noi": "Đến lượt em. Tung một đồng xu, rồi rút một trong ba thẻ ghi số một, hai, ba. Xác suất để đồng xu sấp và thẻ ghi số lẻ là bao nhiêu?", "bang": "E: \"Đồng xu **sấp** và thẻ ghi số **lẻ**\"", "ks": { "kg": { "a": "S|N", "b": "1..3" }, "E": "a == 'S' && b % 2 == 1", "hoi": "P(E)" }, "chon": ["$1/2$", "$1/6$", "$1/3$"], "dung": 2, "khen": "Đi đúng đường rồi! Sáu kết quả, thuận lợi là sấp với một, sấp với ba.", "khen_lai": "Có sáu kết quả, hai kết quả thuận lợi là sấp với một, sấp với ba. Rút gọn được một phần ba.", "sua": ["Một phần hai mới là đồng xu sấp thôi, còn thẻ phải ghi số lẻ nữa.", "Em tính thiếu rồi. Trong ba thẻ, có mấy thẻ ghi số lẻ?", null] },
+        { "xoa": true, "noi": "Vẽ cây, đi hết từng đường, tô đường thuận lợi. Gặp chữ ít nhất thì thử đếm cái ngược lại xem có nhanh hơn không. Làm thôi em!", "bang": "Mỗi **đường đi** trên cây là một kết quả\n\"Ít nhất một\": thử lấy tất cả trừ đi \"không có\"" }
+      ],
+      "ghi_nho": ["Mỗi đường đi từ gốc tới ngọn của cây là một kết quả.", "\"Ít nhất một\" nghĩa là một hoặc nhiều hơn.", "Muốn đếm \"ít nhất một\" cho nhanh: lấy tất cả trừ đi số kết quả \"không có\"."],
+      "cau": [
+        { "id": "b1", "dang": "chon", "muc": 1, "de": "Chọn ngẫu nhiên một nhà có hai con. T là trai, G là gái, viết con đầu trước. Kết quả thuận lợi cho \"Con đầu là trai\" là", "ks": { "kg": { "a": "T|G", "b": "T|G" }, "E": "a == 'T'", "hoi": "tap(E)" }, "dung": "$tap((T, T); (T, G))$", "nhieu": [{ "c": "$tap((T, G))$", "vi": "Con đầu là trai thì con thứ hai trai hay gái đều được, nên còn $(T, T)$." }, { "c": "$tap((T, G); (G, T))$", "vi": "$(G, T)$ là con đầu gái." }, { "c": "$tap((T, T); (T, G); (G, T))$", "vi": "Đó là ít nhất một con trai. $(G, T)$ có con đầu là gái." }], "goi_y": ["Chữ viết trước là con đầu.", "Đề có nói gì về con thứ hai không?"], "giai": ["Con đầu là T, con thứ hai là T hay G đều được: $(T, T)$; $(T, G)$"],
+          "khac": [{ "de": "Chọn ngẫu nhiên một nhà có hai con. T là trai, G là gái, viết con đầu trước. Kết quả thuận lợi cho \"Con thứ hai là gái\" là", "ks": { "kg": { "a": "T|G", "b": "T|G" }, "E": "b == 'G'", "hoi": "tap(E)" }, "dung": "$tap((T, G); (G, G))$", "nhieu": [{ "c": "$tap((T, G))$", "vi": "Con đầu trai hay gái đều được, nên còn $(G, G)$." }, { "c": "$tap((G, T); (G, G))$", "vi": "Đó là con đầu là gái." }, { "c": "$tap((T, G); (G, T); (G, G))$", "vi": "Đó là ít nhất một con gái. $(G, T)$ có con thứ hai là trai." }], "goi_y": ["Chữ viết sau là con thứ hai.", "Đề có nói gì về con đầu không?"], "giai": ["Con thứ hai là G, con đầu là T hay G đều được: $(T, G)$; $(G, G)$"] }] },
+        { "id": "b2", "dang": "dien", "muc": 1, "tham": { "n": "4..9", "k": "1..9" }, "voi": ["k <= n"], "de": "Tung một đồng xu cân đối, rồi rút một trong {n} thẻ ghi số từ 1 đến {n}. Tính xác suất đồng xu **sấp** và thẻ ghi số **{k}**.", "kieu": "phan-so", "ks": { "kg": { "a": "S|N", "b": "1..{n}" }, "E": "a == 'S' && b == {k}", "hoi": "P(E)" }, "dap": "1/{2*n}", "goi_y": ["Đồng xu có 2 mặt, mỗi mặt đi được với {n} thẻ.", "Có mấy kết quả đúng như đề nói?"], "giai": ["$~n(Omega) = 2 * {n} = {2*n}$, các kết quả đồng khả năng.", "Chỉ có một kết quả thuận lợi: $(S, {k})$", "$~P(E) = 1/{2*n}$"] },
+        { "id": "b3", "dang": "ghep", "muc": 2, "de": "Tung một đồng xu cân đối hai lần. Ghép mỗi biến cố với xác suất của nó", "ks": { "kg": { "a": "S|N", "b": "S|N" }, "cap": ["P(\"a == 'S' && b == 'S'\")", "P(\"a != b\")", "P(\"a == 'S' || b == 'S'\")", "P(\"a == 'S' && b == 'S' && a != b\")"] }, "cap": [["Cả hai lần đều sấp", "$1/4$"], ["Đúng một lần sấp", "$1/2$"], ["Ít nhất một lần sấp", "$3/4$"], ["Có ba lần sấp", "$0$"]], "goi_y": ["Viết ra bốn kết quả rồi đếm cho từng biến cố.", "Chỉ tung hai lần thì có ba lần sấp được không?"], "giai": ["Bốn kết quả: $(S, S)$; $(S, N)$; $(N, S)$; $(N, N)$", "Số kết quả thuận lợi lần lượt là 1; 2; 3; 0."],
+          "khac": [{ "de": "Chọn một nhà có hai con, sinh trai và sinh gái đồng khả năng. Ghép mỗi biến cố với xác suất của nó", "ks": { "kg": { "a": "T|G", "b": "T|G" }, "cap": ["P(\"a == 'G' && b == 'G'\")", "P('a == b')", "P(\"a == 'G' || b == 'G'\")", "1"] }, "cap": [["Cả hai con là gái", "$1/4$"], ["Hai con cùng trai hoặc cùng gái", "$1/2$"], ["Ít nhất một con gái", "$3/4$"], ["Có không quá hai con gái", "$1$"]], "goi_y": ["Viết ra bốn kết quả rồi đếm cho từng biến cố.", "Nhà hai con thì có thể có tới ba con gái không?"], "giai": ["Bốn kết quả: $(T, T)$; $(T, G)$; $(G, T)$; $(G, G)$", "Số kết quả thuận lợi lần lượt là 1; 2; 3; 4."] }] },
+        { "id": "b4", "dang": "dien", "muc": 2, "tham": { "a": "1..3", "b": "1..4", "c": "1..3", "d": "1..4" }, "voi": ["a*c >= 2", "a+b <= 5", "c+d <= 5", "(a-c)*(a-c)+(b-d)*(b-d) != 0"], "de": "Túi A có {a} bóng đỏ, {b} bóng xanh. Túi B có {c} bóng đỏ, {d} bóng xanh. Các bóng cùng cỡ. Lấy ở mỗi túi một quả. Tính xác suất **cả hai** quả đều đỏ.", "kieu": "phan-so", "ks": { "kg": { "a": "1..{a+b}", "b": "1..{c+d}" }, "E": "a <= {a} && b <= {c}", "hoi": "P(E)" }, "dap": "{a*c}/{(a+b)*(c+d)}", "goi_y": ["Túi A có {a+b} quả, túi B có {c+d} quả. Nhân lại để có tất cả.", "Mỗi bóng đỏ túi A đi được với mấy bóng đỏ túi B?"], "giai": ["$~n(Omega) = {a+b} * {c+d} = {(a+b)*(c+d)}$, các kết quả đồng khả năng.", "Hai quả đều đỏ: $~n(E) = {a} * {c} = {a*c}$", "$~P(E) = {a*c}/{(a+b)*(c+d)}$"] },
+        { "id": "b5", "dang": "tim-loi", "muc": 2, "khong_kiem": true, "de": "Tung một đồng xu cân đối hai lần. Nam nói về xác suất để có một lần sấp, một lần ngửa. Tìm dòng sai.", "dong": ["Có thể chia làm ba trường hợp: hai lần sấp; hai lần ngửa; một sấp một ngửa", "Ba trường hợp ấy đồng khả năng", "Trường hợp một sấp một ngửa gồm $(S, N)$ và $(N, S)$"], "sai": 1, "sua": "Ba trường hợp ấy không đồng khả năng: một sấp một ngửa dễ ra gấp đôi", "goi_y": ["Mỗi trường hợp gồm mấy đường đi trên cây?"], "giai": ["Hai sấp có 1 kết quả, một sấp một ngửa có 2 kết quả, nên không đồng khả năng.", "Xác suất đúng là $2/4 = 1/2$"],
+          "khac": [{ "de": "Tung một đồng xu cân đối hai lần. Hà tính xác suất có **ít nhất một** lần ngửa. Tìm dòng sai.", "dong": ["Có 4 kết quả: $(S, S)$; $(S, N)$; $(N, S)$; $(N, N)$", "Bốn kết quả ấy đồng khả năng", "Chỉ có $(S, N)$; $(N, S)$ là có ít nhất một lần ngửa", "Lấy số kết quả thuận lợi chia cho 4"], "sai": 2, "sua": "Có $(S, N)$; $(N, S)$; $(N, N)$ là có ít nhất một lần ngửa", "goi_y": ["Hai lần ngửa có được tính là ít nhất một lần ngửa không?"], "giai": ["Ít nhất một là một hoặc hai, nên phải tính cả $(N, N)$.", "Xác suất đúng là $3/4$"] }] },
+        { "id": "b6", "dang": "sap-xep", "muc": 2, "de": "Tung một đồng xu, rồi rút một trong hai thẻ ghi số 1; 2. E là \"Đồng xu ngửa\". Xếp các bước giải.", "ks": { "kg": { "a": "S|N", "b": "1..2" }, "E": "a == 'N'" }, "buoc": ["$~Omega = tap((S, 1); (S, 2); (N, 1); (N, 2))$, $~n(Omega) = 4$", "Đồng xu cân đối, thẻ cùng loại nên các kết quả đồng khả năng", "Có 2 kết quả thuận lợi: $(N, 1)$; $(N, 2)$", "$~P(E) = 2/4 = 1/2$"], "goi_y": ["Bốn bước như ở chặng trước: bước nào kể hết mọi kết quả?"], "giai": ["Không gian mẫu, đồng khả năng, kết quả thuận lợi, rồi tính xác suất."],
+          "khac": [{ "de": "Tung một đồng xu cân đối hai lần. E là \"Hai lần ra hai mặt khác nhau\". Xếp các bước giải.", "ks": { "kg": { "a": "S|N", "b": "S|N" }, "E": "a != b" }, "buoc": ["$~Omega = tap((S, S); (S, N); (N, S); (N, N))$, $~n(Omega) = 4$", "Đồng xu cân đối nên các kết quả đồng khả năng", "Có 2 kết quả thuận lợi: $(S, N)$; $(N, S)$", "$~P(E) = 2/4 = 1/2$"], "goi_y": ["Bốn bước như ở chặng trước: bước nào kể hết mọi kết quả?"], "giai": ["Không gian mẫu, đồng khả năng, kết quả thuận lợi, rồi tính xác suất."] }] },
+        { "id": "b7", "dang": "dien", "muc": 3, "tham": { "a": "1..3", "b": "1..3", "c": "1..3", "d": "1..3" }, "voi": ["a+b <= 5", "c+d <= 5", "a*c+b*d >= 4", "a != b", "(a-c)*(a-c)+(b-d)*(b-d) != 0"], "de": "Túi A có {a} bóng đỏ, {b} bóng xanh. Túi B có {c} bóng đỏ, {d} bóng xanh. Các bóng cùng cỡ. Lấy ở mỗi túi một quả. Tính xác suất hai quả **cùng màu**.", "kieu": "phan-so", "ks": { "kg": { "a": "1..{a+b}", "b": "1..{c+d}" }, "E": "(a <= {a}) == (b <= {c})", "hoi": "P(E)" }, "dap": "{a*c+b*d}/{(a+b)*(c+d)}", "goi_y": ["Cùng màu là cùng đỏ hoặc cùng xanh.", "Đếm số cặp đỏ, đỏ, rồi số cặp xanh, xanh."], "giai": ["$~n(Omega) = {a+b} * {c+d} = {(a+b)*(c+d)}$, các kết quả đồng khả năng.", "Cùng đỏ: ${a} * {c} = {a*c}$. Cùng xanh: ${b} * {d} = {b*d}$", "$~n(E) = {a*c} + {b*d} = {a*c+b*d}$, $~P(E) = {a*c+b*d}/{(a+b)*(c+d)}$"] },
+        { "id": "b8", "dang": "dien", "muc": 3, "tham": { "a": "3..6", "b": "3..7", "k": "1..3" }, "voi": ["a != b"], "de": "Hộp A có {a} thẻ ghi số từ 1 đến {a}, hộp B có {b} thẻ ghi số từ 1 đến {b}. Rút ở mỗi hộp một thẻ. Tính xác suất có **ít nhất một** thẻ ghi số {k}.", "kieu": "phan-so", "ks": { "kg": { "a": "1..{a}", "b": "1..{b}" }, "E": "a == {k} || b == {k}", "hoi": "P(E)" }, "dap": "{a+b-1}/{a*b}", "goi_y": ["Đếm cái ngược lại: không thẻ nào ghi số {k}.", "Bỏ thẻ {k} đi thì hộp A còn {a-1} thẻ, hộp B còn {b-1} thẻ."], "giai": ["$~n(Omega) = {a} * {b} = {a*b}$", "Không thẻ nào ghi số {k}: ${a-1} * {b-1} = {(a-1)*(b-1)}$ kết quả.", "$~n(E) = {a*b} - {(a-1)*(b-1)} = {a+b-1}$, $~P(E) = {a+b-1}/{a*b}$"] }
+      ]
+    },
+    {
+      "id": "c",
+      "ten": "Trả lại hay không trả lại?",
+      "giang": [
+        { "dang": "chao", "noi": "Chào em! Cô bỏ bốn phiếu tên vào hộp, rút hai lần để chọn người trực nhật. Phiếu đầu lau bảng, phiếu sau quét lớp. Hồi hộp quá, đừng trúng tên mình!", "bang": "Phiếu: An, Bình, Chi, Dũng\nPhiếu đầu lau bảng, phiếu sau quét lớp" },
+        { "noi": "Rút phiếu đầu xong, theo em cô nên trả lại hộp, hay để hẳn ra ngoài?", "doan": true, "chon": ["Trả lại hộp", "Để ra ngoài"], "dap": ["Trả lại thì có bạn có thể bị trúng cả hai việc đấy. Xem thử nhé.", "Để ra ngoài thì chắc chắn được hai bạn khác nhau. Mình so hai cách nhé."] },
+        { "xoa": true, "noi": "Nếu trả lại hộp, lần hai vẫn đủ bốn phiếu. Bốn hàng, bốn cột, mười sáu kết quả, có cả ô An rồi lại An.", "hinh": { "loai": "haichieu", "doc": ["An", "Bình", "Chi", "Dũng"], "ngang": ["An", "Bình", "Chi", "Dũng"], "chu": ["Lần 1", "Lần 2"], "cao": 150 }, "bang": "Có trả lại: $4 * 4 = 16$ kết quả" },
+        { "xoa": true, "noi": "Nếu để ra ngoài, lần hai chỉ còn ba phiếu. Bốn ô trên đường chéo không thể xảy ra, gạch đi, còn mười hai.", "hinh": { "loai": "haichieu", "doc": ["An", "Bình", "Chi", "Dũng"], "ngang": ["An", "Bình", "Chi", "Dũng"], "chu": ["Lần 1", "Lần 2"], "bo": ["1 1", "2 2", "3 3", "4 4"], "cao": 150 }, "bang": "Không trả lại: $4 * 3 = 12$ kết quả" },
+        { "xoa": true, "noi": "Vì thế đọc đề phải tìm bằng được mấy chữ này: có trả lại hay không trả lại. Bỏ qua một chữ là sai cả bài.", "bang": "**Trả lại** rồi rút tiếp: có thể trùng\n**Không trả lại**: không thể trùng" },
+        { "xoa": true, "noi": "Giờ cô chọn cách không trả lại. Biến cố E là An phải trực, việc nào cũng tính. Trên bảng mười hai ô, An có mặt ở mấy ô?", "hinh": { "loai": "haichieu", "doc": ["An", "Bình", "Chi", "Dũng"], "ngang": ["An", "Bình", "Chi", "Dũng"], "chu": ["Lần 1", "Lần 2"], "bo": ["1 1", "2 2", "3 3", "4 4"], "cao": 150 }, "bang": "E: \"An phải trực nhật\"", "cho": 5 },
+        { "xoa": true, "noi": "Hàng của An ba ô, cột của An ba ô, tất cả sáu. Sáu phần mười hai là một nửa. An lo là phải!", "hinh": { "loai": "haichieu", "doc": ["An", "Bình", "Chi", "Dũng"], "ngang": ["An", "Bình", "Chi", "Dũng"], "chu": ["Lần 1", "Lần 2"], "bo": ["1 1", "2 2", "3 3", "4 4"], "sang": ["1 2", "1 3", "1 4", "2 1", "3 1", "4 1"], "cao": 150 }, "bang": "$~P(E) = 6/12 = 1/2$" },
+        { "xoa": true, "noi": "Đến lượt em. Hộp có ba thẻ ghi số một, hai, ba. Rút một thẻ, không trả lại, rồi rút thẻ nữa. Có bao nhiêu kết quả có thể xảy ra?", "bang": "Thẻ: 1; 2; 3\nRút hai lần, **không trả lại**", "ks": { "kg": { "a": "1..3", "b": "1..3" }, "voi": "a != b", "hoi": "n" }, "chon": ["$9$", "$6$", "$3$"], "dung": 1, "khen": "Không mắc bẫy chút nào! Lần đầu ba cách, lần sau còn hai cách, nhân lại là sáu.", "khen_lai": "Lần đầu có ba thẻ, lần sau chỉ còn hai thẻ, nhân lại là sáu.", "sua": ["Chín là khi có trả lại. Ở đây lần hai chỉ còn mấy thẻ trong hộp?", null, "Em kể thiếu rồi. Một rồi hai, với hai rồi một, là hai kết quả khác nhau."] },
+        { "xoa": true, "noi": "Bây giờ tập viết vào vở. Khi giảng, thầy nói ô với đường cho dễ hình dung. Còn viết thì phải ghi là kết quả, là không gian mẫu, như trong sách.", "bang": "Nói: ô, đường đi. Viết: **kết quả**\nNói: tất cả các ô. Viết: **không gian mẫu**" },
+        { "xoa": true, "noi": "Bài mẫu đây: rút hai lần từ ba thẻ, không trả lại, tính xác suất để thẻ đầu ghi số một. Hai câu mở đầu viết thế này.", "bang": "Không gian mẫu là\n$~Omega = tap((1, 2); (1, 3); (2, 1); (2, 3); (3, 1); (3, 2))$, $~n(Omega) = 6$.\nVì rút ngẫu nhiên nên các kết quả này là đồng khả năng." },
+        { "noi": "Rồi viết các kết quả thuận lợi, đếm, và chia. Đủ bốn bước, người chấm muốn trừ điểm cũng khó.", "bang": "Có 2 kết quả thuận lợi cho E là $(1, 2)$; $(1, 3)$ nên $~n(E) = 2$.\nVậy $~P(E) = 2/6 = 1/3$.", "ks": { "kg": { "a": "1..3", "b": "1..3" }, "voi": "a != b", "E": "a == 1" } },
+        { "xoa": true, "noi": "Tìm chữ trả lại, kể kết quả, đếm rồi chia. Em làm mấy câu cho quen tay, rồi viết trọn một bài vào vở nhé. Thầy tin em làm được!", "bang": "Có trả lại: $n * n$ kết quả\nKhông trả lại: $n * (n - 1)$ kết quả" }
+      ],
+      "ghi_nho": ["Có trả lại thì lần sau vẫn đủ như lần đầu, có thể trùng.", "Không trả lại thì lần sau ít đi một, không thể trùng.", "Có $n$ thẻ, rút hai lần: có trả lại thì $n * n$ kết quả, không trả lại thì $n * (n - 1)$ kết quả."],
+      "cau": [
+        { "id": "c1", "dang": "dien", "muc": 1, "tham": { "n": "5..14" }, "de": "Hộp có {n} thẻ ghi số từ 1 đến {n}. Rút một thẻ, **không trả lại**, rồi rút tiếp một thẻ. Không gian mẫu có bao nhiêu phần tử?", "ks": { "kg": { "a": "1..{n}", "b": "1..{n}" }, "voi": "a != b", "hoi": "n" }, "dap": "{n*(n-1)}", "goi_y": ["Lần đầu có {n} thẻ để rút. Lần sau còn mấy thẻ?"], "giai": ["Lần đầu có {n} cách, lần sau còn {n-1} cách.", "$~n(Omega) = {n} * {n-1} = {n*(n-1)}$"] },
+        { "id": "c2", "dang": "chon", "muc": 1, "de": "Hộp có 5 thẻ ghi số từ 1 đến 5. Cách rút nào có thể ra kết quả $(3, 3)$?", "dung": "Rút một thẻ, trả lại hộp, rồi rút tiếp", "nhieu": [{ "c": "Rút một thẻ, không trả lại, rồi rút tiếp", "vi": "Thẻ 3 đã ra khỏi hộp thì lần sau không thể ra thẻ 3 nữa." }, { "c": "Rút một thẻ, cất vào túi, rồi rút tiếp", "vi": "Cất vào túi tức là không trả lại hộp." }, { "c": "Rút một thẻ, đưa bạn giữ, rồi rút tiếp", "vi": "Bạn giữ thẻ thì trong hộp không còn thẻ 3." }], "goi_y": ["Muốn ra thẻ 3 lần nữa thì thẻ 3 phải ở đâu?"], "giai": ["Phải trả thẻ 3 lại hộp thì lần sau mới có thể rút trúng nó lần nữa."],
+          "khac": [{ "de": "Hộp có 3 thẻ ghi số 1; 2; 3. Rút một thẻ, không trả lại, rồi rút tiếp một thẻ. Kết quả nào **không thể** xảy ra?", "dung": "$(2, 2)$", "nhieu": [{ "c": "$(2, 1)$", "vi": "Lần đầu ra thẻ 2, lần sau ra thẻ 1 thì được." }, { "c": "$(1, 2)$", "vi": "Lần đầu ra thẻ 1, lần sau ra thẻ 2 thì được." }, { "c": "$(3, 1)$", "vi": "Lần đầu ra thẻ 3, lần sau ra thẻ 1 thì được." }], "goi_y": ["Thẻ rút ra rồi có còn trong hộp không?"], "giai": ["Thẻ 2 đã rút ra, không trả lại, nên lần sau không thể ra thẻ 2."] }] },
+        { "id": "c3", "dang": "dien", "muc": 2, "tham": { "n": "4..9", "k": "1..4" }, "de": "Hộp có {n} thẻ ghi số từ 1 đến {n}. Rút một thẻ, **trả lại hộp**, rồi rút tiếp một thẻ. Tính xác suất **cả hai lần** đều ra thẻ ghi số lớn hơn {k}.", "voi": ["k <= n-2"], "kieu": "phan-so", "ks": { "kg": { "a": "1..{n}", "b": "1..{n}" }, "E": "a > {k} && b > {k}", "hoi": "P(E)" }, "dap": "{(n-k)*(n-k)}/{n*n}", "goi_y": ["Có trả lại nên lần nào cũng đủ {n} thẻ.", "Có {n-k} thẻ ghi số lớn hơn {k}."], "giai": ["$~n(Omega) = {n} * {n} = {n*n}$, các kết quả đồng khả năng.", "Lần nào cũng có {n-k} thẻ hợp: $~n(E) = {n-k} * {n-k} = {(n-k)*(n-k)}$", "$~P(E) = {(n-k)*(n-k)}/{n*n}$"] },
+        { "id": "c4", "dang": "dien", "muc": 2, "tham": { "n": "4..8", "k": "1..4" }, "de": "Có {n} thẻ ghi số từ 1 đến {n}. Rút một thẻ, **không trả lại**, rồi rút tiếp một thẻ. Tính xác suất thẻ ghi số **{k}** được rút ra (lần đầu hoặc lần sau).", "kieu": "phan-so", "ks": { "kg": { "a": "1..{n}", "b": "1..{n}" }, "voi": "a != b", "E": "a == {k} || b == {k}", "hoi": "P(E)" }, "dap": "{2*(n-1)}/{n*(n-1)}", "goi_y": ["Không trả lại thì có ${n} * {n-1}$ kết quả.", "Thẻ {k} ra lần đầu có {n-1} kết quả. Ra lần sau thì sao?"], "giai": ["$~n(Omega) = {n} * {n-1} = {n*(n-1)}$, các kết quả đồng khả năng.", "Thẻ {k} ra lần đầu: {n-1} kết quả. Ra lần sau: {n-1} kết quả. $~n(E) = {2*(n-1)}$", "$~P(E) = {2*(n-1)}/{n*(n-1)}$"] },
+        { "id": "c5", "dang": "tim-loi", "muc": 2, "khong_kiem": true, "de": "Hộp có 5 thẻ ghi số từ 1 đến 5. Rút một thẻ, **không trả lại**, rồi rút tiếp. Hà mô tả không gian mẫu. Tìm dòng sai.", "dong": ["Mỗi kết quả viết thành một cặp: số rút trước, số rút sau", "Lần đầu có 5 thẻ, lần sau cũng có 5 thẻ", "$(1, 4)$ và $(4, 1)$ là hai kết quả khác nhau"], "sai": 1, "sua": "Lần đầu có 5 thẻ, lần sau còn 4 thẻ", "goi_y": ["Thẻ rút lần đầu có nằm trong hộp lúc rút lần sau không?"], "giai": ["Không trả lại nên lần sau còn 4 thẻ. Không gian mẫu có $5 * 4 = 20$ phần tử."],
+          "khac": [{ "de": "Hộp có 3 thẻ ghi số 1; 2; 3. Rút một thẻ, **trả lại hộp**, rồi rút tiếp. Nam tính xác suất tổng hai số bằng 4. Tìm dòng sai.", "dong": ["Không gian mẫu có $3 * 3 = 9$ phần tử", "Các kết quả đồng khả năng", "Chỉ có 2 kết quả thuận lợi: $(1, 3)$; $(3, 1)$", "Lấy số kết quả thuận lợi chia cho 9"], "sai": 2, "sua": "Có 3 kết quả thuận lợi: $(1, 3)$; $(2, 2)$; $(3, 1)$", "goi_y": ["Có trả lại thì hai lần có thể ra cùng một số không?"], "giai": ["Có trả lại nên $(2, 2)$ xảy ra được, và $2 + 2 = 4$.", "Xác suất đúng là $3/9 = 1/3$"] }] },
+        { "id": "c6", "dang": "ghep", "muc": 2, "de": "Ghép mỗi phép thử với số phần tử của không gian mẫu", "ks": { "cap": ["6*6", "6*5", "6*2", "6*4"] }, "cap": [["Rút hai lần từ 6 thẻ, có trả lại", "$36$"], ["Rút hai lần từ 6 thẻ, không trả lại", "$30$"], ["Rút một trong 6 thẻ, rồi tung đồng xu", "$12$"], ["Rút một trong 6 thẻ, rồi rút một trong 4 phiếu", "$24$"]], "goi_y": ["Bước đầu mấy cách, bước sau mấy cách? Nhân lại."], "giai": ["$6 * 6 = 36$; $6 * 5 = 30$", "$6 * 2 = 12$; $6 * 4 = 24$"],
+          "khac": [{ "de": "Ghép mỗi phép thử với số phần tử của không gian mẫu", "ks": { "cap": ["7*7", "7*6", "7*2", "7*3"] }, "cap": [["Rút hai lần từ 7 thẻ, có trả lại", "$49$"], ["Rút hai lần từ 7 thẻ, không trả lại", "$42$"], ["Rút một trong 7 thẻ, rồi tung đồng xu", "$14$"], ["Rút một trong 7 thẻ, rồi rút một trong 3 phiếu", "$21$"]], "goi_y": ["Bước đầu mấy cách, bước sau mấy cách? Nhân lại."], "giai": ["$7 * 7 = 49$; $7 * 6 = 42$", "$7 * 2 = 14$; $7 * 3 = 21$"] }] },
+        { "id": "c7", "dang": "dien", "muc": 3, "tham": { "a": "1..5", "b": "2..5" }, "voi": ["a+b <= 8", "a+b >= 4"], "de": "Nhóm có {a} bạn nam và {b} bạn nữ. Chọn ngẫu nhiên một bạn làm nhóm trưởng, rồi chọn ngẫu nhiên một bạn **khác** làm nhóm phó. Tính xác suất **cả hai** đều là nữ.", "kieu": "phan-so", "ks": { "kg": { "a": "1..{a+b}", "b": "1..{a+b}" }, "voi": "a != b", "E": "a <= {b} && b <= {b}", "hoi": "P(E)" }, "dap": "{b*(b-1)}/{(a+b)*(a+b-1)}", "goi_y": ["Chọn một bạn khác, tức là không trả lại.", "Nhóm trưởng là nữ có {b} cách. Nhóm phó cũng là nữ thì còn mấy cách?"], "giai": ["$~n(Omega) = {a+b} * {a+b-1} = {(a+b)*(a+b-1)}$, các kết quả đồng khả năng.", "Cả hai là nữ: $~n(E) = {b} * {b-1} = {b*(b-1)}$", "$~P(E) = {b*(b-1)}/{(a+b)*(a+b-1)}$"] },
+        { "id": "c8", "dang": "dien", "muc": 3, "tham": { "n": "4..9", "h": "2..4" }, "voi": ["2*h <= n+1"], "de": "Hộp có {n} thẻ ghi số từ 1 đến {n}. Rút một thẻ, **không trả lại**, rồi rút tiếp một thẻ. Tính xác suất tổng hai số bằng **{2*h}**.", "kieu": "phan-so", "ks": { "kg": { "a": "1..{n}", "b": "1..{n}" }, "voi": "a != b", "E": "a + b == {2*h}", "hoi": "P(E)" }, "dap": "{2*h-2}/{n*(n-1)}", "goi_y": ["Lần đầu ra 1 thì lần sau phải ra mấy? Kể tiếp tới hết.", "Có rút được hai thẻ cùng ghi số {h} không?"], "giai": ["$~n(Omega) = {n} * {n-1} = {n*(n-1)}$, các kết quả đồng khả năng.", "Lần đầu có thể ra từ 1 đến {2*h-1}, trừ số {h} vì $({h}, {h})$ không xảy ra: $~n(E) = {2*h-1} - 1 = {2*h-2}$", "$~P(E) = {2*h-2}/{n*(n-1)}$"] }
+      ],
+      "viet": {
+        "toan": true,
+        "phan": [
+          {
+            "ten": "Lời giải",
+            "khung": [
+              {
+                "ten": "Không gian mẫu",
+                "viec": "Kể hết các kết quả có thể xảy ra, rồi đếm.",
+                "dau": "Không gian mẫu là ... Vậy không gian mẫu có ... phần tử."
+              },
+              {
+                "ten": "Đồng khả năng",
+                "viec": "Nói rõ vì sao các kết quả dễ xảy ra như nhau.",
+                "dau": "Vì ... nên các kết quả này là đồng khả năng."
+              },
+              {
+                "ten": "Kết quả thuận lợi",
+                "viec": "Kể các kết quả làm cho biến cố E xảy ra, rồi đếm.",
+                "dau": "Có ... kết quả thuận lợi cho E là ..."
+              },
+              {
+                "ten": "Xác suất",
+                "viec": "Lấy số kết quả thuận lợi chia cho tất cả, rút gọn nếu được.",
+                "dau": "Vậy xác suất của biến cố E là ..."
+              }
+            ],
+            "goi_y": [
+              "Đọc xem lần sau có rút lại được cái đã rút không.",
+              "Kể theo thứ tự: lần đầu ra gì trước, rồi tới lần sau.",
+              "Đổi chỗ hai lần thì ra kết quả khác."
+            ]
+          }
+        ],
+        "soat": [
+          "Em đã kể **đủ** kết quả, không sót, không lặp",
+          "Em đã viết câu có chữ \"đồng khả năng\"",
+          "Xác suất của em nằm từ 0 đến 1"
+        ],
+        "muc": [
+          {
+            "ten": "Không gian mẫu",
+            "diem": 1,
+            "dat": "Kể đủ các kết quả như bài mẫu và ghi đúng số phần tử. Kẻ bảng hoặc vẽ cây mà đủ thì vẫn đạt, viết theo thứ tự khác cũng được. Chỉ ghi đúng số phần tử mà không kể ra, hoặc kể sót, lặp một kết quả, thì cho một nửa.",
+            "chua": "Kể sót hoặc lặp từ hai kết quả trở lên, hoặc bỏ hẳn bước này.",
+            "khen": "Con kể đủ mọi kết quả, không sót cái nào.",
+            "sua": "Con kể lại không gian mẫu theo thứ tự, lần đầu ra gì trước, rồi tới lần sau.",
+            "sua_ngan": "bước kể không gian mẫu"
+          },
+          {
+            "ten": "Câu đồng khả năng",
+            "diem": 0.5,
+            "dat": "Có câu nói rõ các kết quả đồng khả năng. Quên lí do như \"vì rút ngẫu nhiên\" vẫn được điểm.",
+            "chua": "Không có câu nào nói tới đồng khả năng.",
+            "khen": "Con nhớ nói rõ các kết quả đồng khả năng.",
+            "sua": "Con viết thêm câu nói các kết quả là đồng khả năng trước khi tính.",
+            "sua_ngan": "câu đồng khả năng"
+          },
+          {
+            "ten": "Kết quả thuận lợi",
+            "diem": 1,
+            "dat": "Kể đúng và đủ các kết quả thuận lợi như bài mẫu, ghi đúng số lượng. Đúng số lượng mà không kể ra, hoặc quên một kết quả, thì cho một nửa.",
+            "chua": "Kể sai, hoặc lấy cả những kết quả không hợp với biến cố.",
+            "khen": "Con chọn đúng các kết quả thuận lợi.",
+            "sua": "Con đọc lại biến cố, rồi xét từng kết quả xem cái nào hợp.",
+            "sua_ngan": "chỗ chọn kết quả thuận lợi"
+          },
+          {
+            "ten": "Tính xác suất",
+            "diem": 0.5,
+            "dat": "Lấy số kết quả thuận lợi chia cho số phần tử của không gian mẫu. Hai số ở trên có đếm sai mà con chia đúng cách thì phần này vẫn được điểm. Không rút gọn vẫn được điểm.",
+            "chua": "Chia ngược, chia sai, hoặc không có đáp số.",
+            "khen": "Con tính xác suất đúng cách.",
+            "sua": "Con nhớ số kết quả thuận lợi ở trên, số phần tử của không gian mẫu ở dưới.",
+            "sua_ngan": "phép chia cuối bài"
+          }
+        ],
+        "uu_tien": [
+          0,
+          2,
+          1,
+          3
+        ],
+        "de": [
+          {
+            "hoi": "Bài thứ nhất",
+            "doc": "Hộp có ba thẻ cùng loại ghi các số 1; 2; 3. Rút ngẫu nhiên một thẻ, **không trả lại**, rồi rút ngẫu nhiên tiếp một thẻ. Mô tả không gian mẫu và tính xác suất của biến cố E: \"Tổng hai số trên hai thẻ bằng 4\".",
+            "ks": {
+              "kg": {
+                "a": "1..3",
+                "b": "1..3"
+              },
+              "voi": "a != b",
+              "E": "a + b == 4"
+            },
+            "phe": [
+              {
+                "ten": "Bài giải",
+                "mau": [
+                  [
+                    "Không gian mẫu là $~Omega = tap((1, 2); (1, 3); (2, 1); (2, 3); (3, 1); (3, 2))$.\nVậy $~n(Omega) = 6$.",
+                    "Vì các thẻ cùng loại và rút ngẫu nhiên nên các kết quả này là đồng khả năng.",
+                    "Có 2 kết quả thuận lợi cho E là $(1, 3)$; $(3, 1)$.\nVậy $~n(E) = 2$.",
+                    "Xác suất của biến cố E là $~P(E) = 2/6 = 1/3$."
+                  ]
+                ]
+              }
+            ]
+          },
+          {
+            "hoi": "Bài thứ hai",
+            "doc": "Hộp có ba thẻ cùng loại ghi các số 1; 2; 3. Rút ngẫu nhiên một thẻ, ghi số rồi **trả lại hộp**, sau đó rút ngẫu nhiên tiếp một thẻ. Mô tả không gian mẫu và tính xác suất của biến cố E: \"Hai lần rút được hai số khác nhau\".",
+            "ks": {
+              "kg": {
+                "a": "1..3",
+                "b": "1..3"
+              },
+              "E": "a != b"
+            },
+            "phe": [
+              {
+                "ten": "Bài giải",
+                "mau": [
+                  [
+                    "Không gian mẫu là $~Omega = tap((1, 1); (1, 2); (1, 3); (2, 1); (2, 2); (2, 3); (3, 1); (3, 2); (3, 3))$.\nVậy $~n(Omega) = 9$.",
+                    "Vì các thẻ cùng loại và rút ngẫu nhiên nên các kết quả này là đồng khả năng.",
+                    "Có 6 kết quả thuận lợi cho E là $(1, 2)$; $(1, 3)$; $(2, 1)$; $(2, 3)$; $(3, 1)$; $(3, 2)$.\nVậy $~n(E) = 6$.",
+                    "Xác suất của biến cố E là $~P(E) = 6/9 = 2/3$."
+                  ]
+                ]
+              }
+            ]
+          },
+          {
+            "hoi": "Bài thứ ba",
+            "doc": "Tung một đồng xu cân đối, rồi gieo một con xúc xắc cân đối. Kí hiệu S là mặt sấp, N là mặt ngửa. Mô tả không gian mẫu và tính xác suất của biến cố E: \"Đồng xu ra mặt sấp và xúc xắc ra số chấm lớn hơn 4\".",
+            "ks": {
+              "kg": {
+                "a": "S|N",
+                "b": "1..6"
+              },
+              "E": "a == 'S' && b > 4"
+            },
+            "phe": [
+              {
+                "ten": "Bài giải",
+                "mau": [
+                  [
+                    "Không gian mẫu là $~Omega = tap((S, 1); (S, 2); (S, 3); (S, 4); (S, 5); (S, 6); (N, 1); (N, 2); (N, 3); (N, 4); (N, 5); (N, 6))$.\nVậy $~n(Omega) = 12$.",
+                    "Vì đồng xu và xúc xắc cân đối nên các kết quả này là đồng khả năng.",
+                    "Có 2 kết quả thuận lợi cho E là $(S, 5)$; $(S, 6)$.\nVậy $~n(E) = 2$.",
+                    "Xác suất của biến cố E là $~P(E) = 2/12 = 1/6$."
+                  ]
+                ]
+              }
+            ]
+          },
+          {
+            "hoi": "Bài thứ tư",
+            "doc": "Tổ có hai bạn nam là Minh, Nam và hai bạn nữ là Hà, Lan, viết tắt là M, N, H, L. Cô chọn ngẫu nhiên một bạn kể chuyện, rồi chọn ngẫu nhiên **một bạn khác** để hát. Mô tả không gian mẫu và tính xác suất của biến cố E: \"Cả hai bạn được chọn đều là nữ\".",
+            "ks": {
+              "kg": {
+                "a": "M|N|H|L",
+                "b": "M|N|H|L"
+              },
+              "voi": "a != b",
+              "E": "'HL'.includes(a) && 'HL'.includes(b)"
+            },
+            "phe": [
+              {
+                "ten": "Bài giải",
+                "mau": [
+                  [
+                    "Mỗi kết quả là một cặp: bạn kể chuyện viết trước, bạn hát viết sau.\nKhông gian mẫu là $~Omega = tap((M, N); (M, H); (M, L); (N, M); (N, H); (N, L); (H, M); (H, N); (H, L); (L, M); (L, N); (L, H))$.\nVậy $~n(Omega) = 12$.",
+                    "Vì cô chọn ngẫu nhiên nên các kết quả này là đồng khả năng.",
+                    "Có 2 kết quả thuận lợi cho E là $(H, L)$; $(L, H)$.\nVậy $~n(E) = 2$.",
+                    "Xác suất của biến cố E là $~P(E) = 2/12 = 1/6$."
+                  ]
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    }
+  ]
+}

@@ -21,4 +21,7 @@
     { "id": "nv7", "lop": 7, "ten": "Giống và khác", "file": "lop-7/nv7.json" },
     { "id": "nv8", "lop": 8, "ten": "A, an, the hay để trống?", "file": "lop-8/nv8.json" },
     { "id": "nv9", "lop": 8, "ten": "Chạy nhanh hơn", "file": "lop-8/nv9.json" }
+  ] }, { "id": "thoi-gian", "ten": "Hôm qua, ngày mai", "dich": "Đỉnh Các thì lớp 8",
+  "chang": [
+    { "id": "tg1", "lop": 6, "ten": "Hôm qua", "file": "lop-6/tg1.json" }
   ] } ] }

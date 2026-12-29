@@ -70,7 +70,15 @@
       "may": "meɪ", "june": "dʒuːn", "july": "dʒuˈlaɪ", "august": "ˈɔːɡəst", "september": "sepˈtembə", "october": "ɒkˈtəʊbə", "november": "nəʊˈvembə",
       "december": "dɪˈsembə" },
     "nv7": { "as": "æz", "different": "ˈdɪfrənt" },
-    "nv9": { "slow": "sləʊ", "hard": "hɑːd", "worse": "wɜːs", "quick": "kwɪk" }
+    "nv9": { "slow": "sləʊ", "hard": "hɑːd", "worse": "wɜːs", "quick": "kwɪk" },
+    "tg1": { "was": "wɒz", "were": "wɜː", "wasn't": "ˈwɒznt", "weren't": "wɜːnt", "yesterday": "ˈjestədeɪ", "ago": "əˈɡəʊ", "went": "went", "had": "hæd", "did": "dɪd", "saw": "sɔː" },
+    "tg2": { "should": "ʃʊd", "shouldn't": "ˈʃʊdnt", "must": "mʌst", "mustn't": "ˈmʌsnt" },
+    "tg3": { "will": "wɪl", "won't": "wəʊnt", "might": "maɪt", "tomorrow": "təˈmɒrəʊ", "maybe": "ˈmeɪbi", "sure": "ʃɔː", "think": "θɪŋk", "i'll": "aɪl", "he'll": "hiːl", "she'll": "ʃiːl", "it'll": "ˈɪtl", "we'll": "wiːl", "they'll": "ðeɪl", "you'll": "juːl" },
+    "tg4": { "if": "ɪf" },
+    "tg5": { "bought": "bɔːt", "brought": "brɔːt", "taught": "tɔːt", "came": "keɪm", "gave": "ɡeɪv", "made": "meɪd", "sang": "sæŋ", "swam": "swæm", "ran": "ræn", "wrote": "rəʊt", "rode": "rəʊd", "spoke": "spəʊk", "didn't": "ˈdɪdnt" },
+    "tg6": { "far": "fɑː", "straight": "streɪt", "left": "left", "cross": "krɒs", "metre": "ˈmiːtə", "kilometre": "ˈkɪləmiːtə" },
+    "tg7": { "soon": "suːn", "tonight": "təˈnaɪt" },
+    "tg8": { "while": "waɪl" }
   },
   "khac": {
     "pot": "pɒt", "drop": "drɒp", "railway": "ˈreɪlweɪ", "station": "ˈsteɪʃn", "gallery": "ˈɡæləri", "space": "speɪs", "person": "ˈpɜːsn", "question": "ˈkwestʃən", "ready": "ˈredi", "runner": "ˈrʌnə", "swimmer": "ˈswɪmə", "grass": "ɡrɑːs", "thin": "θɪn", "thing": "θɪŋ", "pagoda": "pəˈɡəʊdə", "uk": "ˌjuːˈkeɪ", "usa": "ˌjuːesˈeɪ", "lion": "ˈlaɪən", "bamboo": "ˌbæmˈbuː", "pole": "pəʊl", "paddy": "ˈpædi", "basketball": "ˈbɑːskɪtbɔːl", "test": "test", "musical": "ˈmjuːzɪkl", "instrument": "ˈɪnstrəmənt", "television": "ˈtelɪvɪʒn", "pound": "paʊnd", "spot": "spɒt", "top": "tɒp", "tag": "tæɡ", "sign": "saɪn", "pull": "pʊl", "pool": "puːl", "cousin": "ˈkʌzn", "minute": "ˈmɪnɪt",

@@ -23,7 +23,7 @@ import { cachGhep, cauGhep } from '../app/cau-chu.js';
 import { tuCuaY } from '../app/luyen-tu.js';
 import { boAnh, dangAnh, soatAnh } from './kiem-tra-anh.mjs';
 import { soatBang, soatGhep, soatHe, soatY } from './kiem-tra-he.mjs';
-import { coCan, dieuKien, dkDung, ganDung, soatCan, soatYCan, thieuDk } from './kiem-tra-can.mjs';
+import { coCan, dieuKien, dkDung, ganDung, soatCan, soatRutGon, soatYCan, thieuDk } from './kiem-tra-can.mjs';
 
 const goc = join(dirname(fileURLToPath(import.meta.url)), '..');
 const nd = (f) => join(goc, 'noi-dung', f);
@@ -319,7 +319,7 @@ export function soat(chi = []) {
     v.de.forEach((d, i) => {
       const o = `${noi} đề ${i + 1}`, phan = d.phan || v.phan; co(d, 'de', o); if (d.phan) bo(d.phan, o); if (typeof d.doc === 'string') chuoi(d.doc, o + ' bài đọc');
       if (!phan) return loi.add(`${o}: thiếu "phan"`);
-      if (v.toan) { const mau = d.phe[0].mau[0]; dk = dieuKien(d.doc); day(mau.flatMap((s) => s.split('\n')), o + ' bài giải mẫu'); dk = []; if (soatHe({ dang: '', de: '', pt: d.pt, giai: mau }, (t) => loi.add(`${o}: ${t}`)) === null) xem.push([noi.split('/')[0], `${o}: máy không soát được bài giải mẫu, tự làm lại bằng tay`]); }
+      if (v.toan) { const mau = d.phe[0].mau[0]; dk = dieuKien(d.doc); day(mau.flatMap((s) => s.split('\n')), o + ' bài giải mẫu'); dk = []; const keu = (t) => loi.add(`${o}: ${t}`); if (soatHe({ dang: '', de: '', pt: d.pt, giai: mau }, keu) === null && soatRutGon(d.doc, mau, keu) === null) xem.push([noi.split('/')[0], `${o}: máy không soát được bài giải mẫu, tự làm lại bằng tay`]); }
       if (d.phe.length > 1 && !(v.hoi || [])[0]) loi.add(`${o}: có nhiều phe mà thiếu câu hỏi chọn phe`);
       const nhap = phan.filter((p) => !p.y && p.nhap).length; if (nhap && nhap < phan.filter((p) => !p.y).length) loi.add(`${o}: đoạn thì có câu gợi dàn ý "nhap", đoạn thì không`);
       d.phe.forEach((p) => {

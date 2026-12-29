@@ -9,7 +9,7 @@
       "id": "a",
       "ten": "Nhân hai căn, tách căn của tích",
       "giang": [
-        { "dang": "chao", "noi": "Phòng khách hình vuông trải vừa kín bốn tấm thảm vuông như nhau, mỗi tấm rộng chín mét vuông. Đố em, cạnh phòng dài mấy mét?", "hinh": { "loai": "phang", "luoi": "2 2", "diem": { "A": "0 0", "B": "2 0", "C": "2 2", "D": "0 2" }, "doan": "ABCDA", "cao": 130 }, "bang": "4 tấm thảm, mỗi tấm 9 m²", "cho": 6 },
+        { "dang": "chao", "noi": "Phòng khách hình vuông trải vừa kín bốn tấm thảm vuông như nhau, mỗi tấm rộng chín mét vuông. Đố em, cạnh phòng dài mấy mét?", "hinh": { "loai": "phang", "diem": { "a": "0 0", "b": "2 0", "c": "2 2", "d": "0 2", "e": "1 0", "f": "1 2", "g": "0 1", "h": "2 1" }, "doan": "abcda ef gh", "cao": 130 }, "bang": "4 tấm thảm, mỗi tấm 9 m²", "cho": 6 },
         { "xoa": true, "noi": "Có hai cách. Cả phòng ba mươi sáu mét vuông, lấy căn được sáu. Hoặc mỗi tấm cạnh ba mét, một hàng hai tấm, cũng là sáu.", "bang": "$sqrt(4 * 9) = sqrt(36) = 6$\n$sqrt(4) * sqrt(9) = 2 * 3 = 6$" },
         { "noi": "Hai cách ra một kết quả, và lúc nào cũng thế. Căn của một tích bằng tích các căn. Các số dưới căn phải không âm.", "bang": "$sqrt(A * B) = sqrt(A) * sqrt(B)$ với $~A >= 0$, $~B >= 0$" },
         { "xoa": true, "noi": "Dùng xuôi: gặp tích của những số quen thì tách ra cho dễ nhẩm. Khỏi phải nhân ra số to rồi ngồi mò.", "bang": "$sqrt(25 * 49) = sqrt(25) * sqrt(49) = 5 * 7 = 35$" },

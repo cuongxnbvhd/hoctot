@@ -130,7 +130,8 @@
         { "id": "cb2", "lop": 9, "ten": "Căn thức và điều kiện", "file": "lop-9/cb2.json" },
         { "id": "cb3", "lop": 9, "ten": "Căn của tích, thương", "file": "lop-9/cb3.json" },
         { "id": "cb4", "lop": 9, "ten": "Đưa ra, đưa vào dấu căn", "file": "lop-9/cb4.json" },
-        { "id": "cb5", "lop": 9, "ten": "Trục căn thức ở mẫu", "file": "lop-9/cb5.json" }
+        { "id": "cb5", "lop": 9, "ten": "Trục căn thức ở mẫu", "file": "lop-9/cb5.json" },
+        { "id": "cb6", "lop": 9, "ten": "Rút gọn biểu thức có căn", "file": "lop-9/cb6.json" }
       ]
     }
   ]

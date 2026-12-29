@@ -178,3 +178,17 @@ export function soatYCan(c, dk, loi) {
   });
   return het;
 }
+// Bài giải mẫu dạng "Cho biểu thức $~A = ...$": mọi dòng $~A = ...$ phải luôn bằng đề (có "$~x = 9$" cùng dòng thì so giá trị tại đó), điều kiện tìm ra phải đúng là điều kiện xác định
+export function soatRutGon(doc_, mau, loi) {
+  const lay = (s) => s.split('$').filter((p, i) => i % 2 && /^\s*~\s*A\s*=/.test(p)).map((p) => doc(p).ve.slice(1)), de = lay(doc_)[0]; if (!de) return null;
+  const goc = de[0], dk = dieuKien(doc_), [an] = cacBien(goc); let co = 0;
+  mau.flatMap((s) => s.split('\n')).forEach((s) => {
+    const tai = /\$~\s*([a-z])\s*=\s*([\d/,]+)\$/.exec(s), tim = /điều kiện là (.+)/.exec(s);
+    if (tim) { const m = menhDe(tim[1].replace(/\.$/, ''), an), k = khacO((x) => xacDinh(goc, { [an]: x }), m, luoiCua([doc_, s]), theoDk(dk, an)); if (k !== undefined) loi(`điều kiện sai ở ${an} = ${raChuoi(k)}: ${s}`); }
+    lay(s).forEach((ve) => ve.forEach((v) => {
+      if (cacBien(v).size) { co++; if (!luonBang(goc, v, dk)) loi(`không bằng biểu thức trong đề: ${s}`); }
+      else if (tai) { co++; if (!bang(tinh(goc, { [an]: tinh(tai[2]) }), tinh(v))) loi(`sai giá trị: ${s}`); }
+    }));
+  });
+  return co ? true : null;
+}

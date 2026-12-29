@@ -158,6 +158,7 @@
       "id": "luong-giac",
       "ten": "Tỉ số lượng giác",
       "dich": "Đỉnh Lượng giác lớp 9",
+      "thi": { "id": "thi-lg", "file": "thi/thi-lg.json" },
       "chuong": "Chương IV",
       "ki": 1,
       "chang": [

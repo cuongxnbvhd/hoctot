@@ -23,7 +23,7 @@ export function cauTu(w, ds, nac, lan = 0) {
     const dap = /\*\*(.+?)\*\*/.exec(w.vd)[1], cau = w.vd.replace(/\*\*.+?\*\*/, '___');
     return { ...chung, dang: 'go-chu', cau_go: cau, dap: [dap], goi_y: [mo], ...(lan % 2 ? { nghe: loiMau(w.vd), de: 'Nghe cả câu rồi điền từ còn thiếu' } : { goc: w.n, de: 'Điền từ còn thiếu vào câu' }) };
   }
-  return lan % 4 < 2 ? { ...chung, dang: 'go-chu', de: 'Nghe rồi viết lại từ em nghe được', nghe: w.c, dap: [w.c], goi_y: [`Nghĩa của từ ấy là **${w.n}**.`, mo] }
+  return (xepDuoc(w) ? lan % 4 < 2 : lan % 2 === 0) ? { ...chung, dang: 'go-chu', de: 'Nghe rồi viết lại từ em nghe được', nghe: w.c, dap: [w.c], goi_y: [`Nghĩa của từ ấy là **${w.n}**.`, mo] }
     : { ...chung, dang: 'go-chu', de: `Viết từ tiếng Anh nghĩa là **${w.n}** ${w.tranh || ''}`.trim(), tranh: w.tranh, dap: [w.c], goi_y: [mo] };
 }
 

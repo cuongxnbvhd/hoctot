@@ -23,6 +23,8 @@ const mot = (id) => `${DAU}
    if(truoc) for(const [ma,[x,q]] of nay) if(truoc.has(ma)){ ra.chung++; if(!q.tham&&noi(x)===noi(truoc.get(ma)[0])){ ra.trung++; hong(t+': '+ma+' y hệt lượt trước'); } }
    ra.cau+=ds.length; truoc=nay; ds.forEach(m=>(m.tu||[m.ma]).forEach((ma,i)=>L.ghiCau(ma,true,i>0))); if(y&&LT.tuCuaY(y).length){ const gap=new Set(ds.flatMap(m=>m.tu||[m.ma]).concat(ds.flatMap(m=>m.kem||[])).filter(ma=>ma.startsWith('tu:'))); if(gap.size<LT.tuCuaY(y).length) hong(t+': có từ không được gặp, mới '+gap.size); } if(y) k.y['${id}/'+y.id]={lan:lan+1};
   } }
+ for(const y of nd.y){ const ds=LT.tuCuaY(y); if(!ds.length) continue; k.cau={}; let cu=null;      // mọi từ, mọi mức: gặp lần kế không được ra đúng câu ấy
+  for(let lan=0;lan<9;lan++){ const nay=LT.cauLuyen(nd,y).map(m=>[m.ma+' mức '+m.cau.muc,noi({...m.cau,nhieu:0})]); if(cu) nay.forEach(([t,x],i)=>{ if(x===cu[i][1]) hong(t+' lần '+(lan+1)+' ra đúng câu lần trước'); }); cu=nay; ds.forEach(w=>L.ghiCau('tu:${id}/'+w.c,true)); } }
  for(const y of nd.y) for(const q of y.cau) if(q.dang==='chon'){ const ma='${id}/'+q.id, cho=[];
   for(let lan=0;lan<8;lan++){ const x=TC.taoCau(q,lan,ma), g=document.createElement('div'); if(x.nhieu.length<2) break; D.chon.ve(g,x,()=>{}).hien(); cho.push([...g.querySelectorAll('.lua')].findIndex(e=>e.classList.contains('dung'))); if(!lan) ra.o[cho[0]]++; }
   if(cho.some((v,i)=>i&&v===cho[i-1])) hong(ma+': đáp án đúng đứng yên một ô: '+cho); }

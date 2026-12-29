@@ -170,7 +170,8 @@ export async function manHoc(goc, { loai, idChang, idY }) {
       if (nutGoi) nutGoi.remove();
       nutChinh.disabled = false; nutChinh.textContent = vt + 1 < hang.length ? 'Câu tiếp' : y && y.viet ? (y.viet.toan ? 'Làm bài vào vở' : 'Viết vào vở') : 'Xem kết quả';
       ve();
-      if (loiGiai.firstChild) loiGiai.scrollIntoView({ block: 'nearest' });
+      const hienRa = loiGiai.firstChild ? loiGiai : than.querySelector('.sua-lai');      // lời giải, dòng sửa lại không được khuất dưới thanh xanh
+      if (hienRa) hienRa.scrollIntoView({ block: 'nearest' });
     }
     const ve = () => { thanh.style.width = `${((vt + (xong ? 1 : 0)) / hang.length) * 100}%`; soMet.textContent = `+${kq.met} m`; };
     const tiep = () => { vt++; hoiCau(); };

@@ -32,12 +32,15 @@
     { "id": "tg7", "lop": 7, "ten": "Chuyện tương lai", "file": "lop-7/tg7.json" },
     { "id": "tg8", "lop": 8, "ten": "Lúc ấy đang làm gì?", "file": "lop-8/tg8.json" },
     { "id": "tg9", "lop": 8, "ten": "Nhìn chữ, chọn thì", "file": "lop-8/tg9.json" }
-  ] }, { "id": "noi-cau", "ten": "Nối câu, đổi câu", "dich": "Đỉnh Viết lại câu lớp 8",
+  ] }, { "id": "noi-cau", "ten": "Nối câu, đổi câu", "dich": "Đỉnh Viết lại câu lớp 8", "thi": { "id": "thi-nc", "file": "thi/thi-nc.json" },
   "chang": [
     { "id": "nc1", "lop": 6, "ten": "Và, nhưng, nên, vì", "file": "lop-6/nc1.json" },
     { "id": "nc2", "lop": 7, "ten": "Dựng câu từ gợi ý", "file": "lop-7/nc2.json" },
     { "id": "nc3", "lop": 7, "ten": "Tuy nhưng", "file": "lop-7/nc3.json" },
     { "id": "nc4", "lop": 7, "ten": "Viết lại câu, lượt một", "file": "lop-7/nc4.json" },
     { "id": "nc5", "lop": 8, "ten": "Do đó, nếu không", "file": "lop-8/nc5.json" },
-    { "id": "nc6", "lop": 8, "ten": "Trước, sau, trong lúc", "file": "lop-8/nc6.json" }
+    { "id": "nc6", "lop": 8, "ten": "Trước, sau, trong lúc", "file": "lop-8/nc6.json" },
+    { "id": "nc7", "lop": 8, "ten": "Viết lại câu, lượt hai", "file": "lop-8/nc7.json" },
+    { "id": "nc8", "lop": 8, "ten": "Kể lại lời người khác", "file": "lop-8/nc8.json" },
+    { "id": "nc9", "lop": 8, "ten": "Kể lại câu hỏi", "file": "lop-8/nc9.json" }
   ] } ] }

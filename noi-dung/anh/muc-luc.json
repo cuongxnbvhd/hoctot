@@ -21,7 +21,7 @@
     { "id": "nv7", "lop": 7, "ten": "Giống và khác", "file": "lop-7/nv7.json" },
     { "id": "nv8", "lop": 8, "ten": "A, an, the hay để trống?", "file": "lop-8/nv8.json" },
     { "id": "nv9", "lop": 8, "ten": "Chạy nhanh hơn", "file": "lop-8/nv9.json" }
-  ] }, { "id": "thoi-gian", "ten": "Hôm qua, ngày mai", "dich": "Đỉnh Các thì lớp 8",
+  ] }, { "id": "thoi-gian", "ten": "Hôm qua, ngày mai", "dich": "Đỉnh Các thì lớp 8", "thi": { "id": "thi-tg", "file": "thi/thi-tg.json" },
   "chang": [
     { "id": "tg1", "lop": 6, "ten": "Hôm qua", "file": "lop-6/tg1.json" },
     { "id": "tg2", "lop": 6, "ten": "Nên và phải", "file": "lop-6/tg2.json" },
@@ -30,5 +30,6 @@
     { "id": "tg5", "lop": 7, "ten": "Kể chuyện đã qua", "file": "lop-7/tg5.json" },
     { "id": "tg6", "lop": 7, "ten": "Đi đường", "file": "lop-7/tg6.json" },
     { "id": "tg7", "lop": 7, "ten": "Chuyện tương lai", "file": "lop-7/tg7.json" },
-    { "id": "tg8", "lop": 8, "ten": "Lúc ấy đang làm gì?", "file": "lop-8/tg8.json" }
+    { "id": "tg8", "lop": 8, "ten": "Lúc ấy đang làm gì?", "file": "lop-8/tg8.json" },
+    { "id": "tg9", "lop": 8, "ten": "Nhìn chữ, chọn thì", "file": "lop-8/tg9.json" }
   ] } ] }

@@ -13,6 +13,7 @@
 //   40°54'              góc có phút
 //   tron(x; 1)  gocsin(x)  goccos(x)  goctan(x)   chỉ để máy tính số cho câu đổi số, không hiện ra: làm tròn tới 1 chữ số thập phân, góc nhọn (độ) có tỉ số bằng x
 //   50°                 số đo góc     goc(ABC)  tên góc có mũ     tg(ABC)  tam giác
+//   cung(AB)  sd cung(AB)   cung AB có mũ cong, số đo của cung ấy
 //   //  _|_  ~~         song song, vuông góc, đồng dạng (đặt giữa hai vế như dấu bằng)
 //   AB                  hai chữ hoa liền nhau là một đoạn thẳng, tính như một ẩn
 //   ~=                  gần bằng (đặt giữa hai vế)
@@ -53,6 +54,8 @@ function tachTu(s) {
     }
     const hinh = /^(goc|tg)\(([A-Za-z]+)\)/.exec(con);
     if (hinh) { kq.push({ k: 'bien', v: hinh[1] + ' ' + hinh[2] }); i += hinh[0].length; continue; }
+    const cung = /^(sd )?cung\(([A-Za-z]+)\)/.exec(con);
+    if (cung) { kq.push({ k: 'bien', v: (cung[1] ? 'sdcung ' : 'cung ') + cung[2] }); i += cung[0].length; continue; }
     const ham = HAM.find((t) => con.startsWith(t + '('));
     if (ham) { kq.push({ k: 'ham', v: ham }); i += ham.length; continue; }
     if (con.startsWith('_|_')) { kq.push({ k: 'dau', v: '_|_' }); i += 3; continue; }
@@ -149,6 +152,7 @@ const coPhanSo = (n) => !!n && (n.k === 'ps' || ['a', 'b'].some((x) => coPhanSo(
 // Mỗi thành phần là một thẻ nằm phẳng cạnh nhau, để lúc giảng bài hiện dần từng mẩu.
 function ve(n) {
   if (!n) return '';
+  if (n.k === 'bien' && /cung /.test(n.v)) return `${n.v[0] === 's' ? '<span class="ct-chu">sđ&nbsp;</span>' : ''}<span class="ct-goc"><i>${n.v.split(' ')[1]}</i><svg viewBox="0 0 20 6" preserveAspectRatio="none"><path d="M1 6Q10 -4 19 6"/></svg></span>`;
   switch (n.k) {
     case 'so': return `<span>${n.v}</span>`;
     case 'bien': { const [loai, ten] = n.v.split(' '); return !ten ? `<i>${n.v}</i>` : loai === 'tg' ? `<span>Δ</span><i>${ten}</i>` : `<span class="ct-goc"><i>${ten}</i><svg viewBox="0 0 20 6" preserveAspectRatio="none"><path d="M1 6L10 1L19 6"/></svg></span>`; }

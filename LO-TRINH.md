@@ -10,7 +10,7 @@ Cập nhật 29/12/2026. Thứ tự các mạch đã được chủ dự án đ�
 | 4 | Hình học: Góc đến Tam giác đồng dạng | **Xong**, đã đẩy lên 26/12/2026 |
 | 5 | Chu vi, diện tích và hình khối | **Xong**, đã đẩy lên 26/12/2026 |
 | 6 | Thống kê và xác suất | **Xong**, đã đẩy lên 26/12/2026 |
-| Toán 9 | Chín núi theo chương sách, ba bài kiểm tra (học kì 1, học kì 2, cuối năm), rồi luyện đề | Anh duyệt phương án 29/12/2026. **Núi 1 xong**, đã đẩy lên 29/12/2026 |
+| Toán 9 | Chín núi theo chương sách, ba bài kiểm tra (học kì 1, học kì 2, cuối năm), rồi luyện đề | Anh duyệt phương án 29/12/2026. **Núi 1 xong**, đã đẩy lên 29/12/2026. **Núi 2, 3 và 7 xong**, đã đẩy lên 29/12/2026. Đợt kế: núi 4, 5, 6 |
 | Văn | Trọng tâm lớp 6 đến 8, bốn núi (giọng Đoan Trang, xưng cô) | **Núi 1 xong**, đã đẩy lên 27/12/2026. **Núi 2 xong**, đã đẩy lên 27/12/2026. **Núi 3 xong**, đã đẩy lên 27/12/2026. **Núi riêng Đọc cùng sách** mới có 3 chặng, đã đẩy lên 27/12/2026. **Núi 4 xong**, đã đẩy lên 27/12/2026 |
 | Tiếng Anh | Trọng tâm lớp 6 đến 8, năm núi | **Núi 1 xong**, đã đẩy lên 28/12/2026. **Núi 2 xong**, đã đẩy lên 28/12/2026. **Núi 3 xong**, đã đẩy lên 29/12/2026. **Núi 4 xong**, đã đẩy lên 29/12/2026. **Núi 5 xong**, đã đẩy lên 29/12/2026. Vậy là đủ năm núi lớp 6 đến 8 |
 | Văn 9, Tiếng Anh 9 | Đi chi tiết hơn | Để sau, khi anh yêu cầu |
@@ -507,36 +507,14 @@ Anh duyệt phương án ngày 29/12/2026, sau khi một Opus khác rà độc l
 | Núi 9 | Vẽ hình trụ, hình nón, hình cầu |
 | Kiểm tra học kì 2 và cuối năm | Dùng lại màn của học kì 1, khung đề cuối năm riêng |
 
-**Ba núi cùng lúc.** Chỉ bắt đầu khi núi 1 đã xong hết: soạn, rà, đủ tiếng, anh xem, đẩy lên, `web-that.mjs` báo đạt.
+**Ba núi cùng lúc.** Một phiên điều hành, ba phiên soạn. Cách làm, lời dặn cho từng phiên, chỗ hay vấp: **đọc trọn NHIEU-NUI.md**. Đợt trước phải gộp xong, đẩy lên xong rồi mới mở đợt sau.
 
-| Đợt | Làm cùng lúc | Vì sao xếp vậy |
-|---|---|---|
-| 1 | Núi 2, núi 3, núi 7 | Gần như không dính nhau |
-| 2 | Núi 4, núi 5, núi 6 | Cần phần tính căn của núi 3 |
-| 3 | Núi 8, núi 9, kiểm tra học kì 1 | Cần đường tròn và số π của núi 5; bài kiểm tra cần đủ núi 1 đến 5 |
-| 4 | Kiểm tra học kì 2, kiểm tra cuối năm | Cần đủ các núi, dùng lại màn kiểm tra học kì 1 |
-
-Anh mới chốt làm thử đợt 1. Ba đợt sau là dự kiến: xong đợt 1 thì báo anh thực tế nhanh được bao nhiêu, hạn mức Claude có đủ không, rồi hỏi anh có làm tiếp kiểu này không.
-
-Việc của phiên điều hành:
-
-1. Trước khi mở phiên nào: `git status` phải sạch, núi 1 đã nằm trong `main`. Bản sao chỉ có những gì đã commit, và tạo từ `main` trên máy này chứ không lấy từ GitHub, vì sổ trên máy có thể mới hơn. Mở xong thì xem bản sao có đúng commit mới nhất của `main` không.
-2. Mở ba phiên, mỗi phiên một núi, một worktree riêng tạo từ `main`. Chia sẵn chuyện mở bài cho từng núi, kẻo ba núi kể trùng nhau.
-3. Trong lúc ba phiên làm, phiên điều hành không soạn bài, không sửa mã. Ghi giờ bắt đầu, giờ xong của từng núi, giờ gộp, lần nào hết hạn mức, để so với làm lần lượt (bốn núi Tiếng Anh gần nhất: 2 đến 3,5 giờ một núi).
-4. Núi nào chưa rà đủ hai vòng như dưới đây, hoặc báo cáo chưa kể kết quả rà, thì trả lại phiên ấy, chưa gộp. Gộp từng núi một, lần lượt 2, 3, 7. Gộp xong núi nào thì `kiem-tra.js` hết lỗi rồi mới gộp núi kế. Chỗ hay vướng: `muc-luc.json` (xếp đúng thứ tự núi), `kiem-tra.js`, `cong-thuc.js`, `hinh-ve.js`, `giao-dien.css`, và sổ tiếng `am-thanh/toan.json`. Sổ tiếng thì lấy đủ phần `loi` của cả hai bên, đừng chọn một bên: `tao-giong.py` xoá mọi file tiếng không có tên trong sổ rồi đọc lại từ đầu.
-5. Gộp đủ thì thử chung: `tao-giong.py` cho các chặng mới (phải báo cần đọc 0 câu), `kiem-tra.js`, `chay.mjs` mọi chặng và bài thi của ba núi, `chay.mjs --app`, `thi.mjs`. Rồi giao cho một Opus chưa đụng tới núi nào trong đợt làm thử như học sinh: mỗi núi một đề thi trọn vẹn và hai chặng bất kì. Ghi sổ, commit, mời anh xem, anh đồng ý mới đẩy lên, một lần cho cả đợt.
-
-Lời dặn cho mỗi phiên soạn:
-
-- Làm bước 1 đến 8 ở CLAUDE.md mục 4 cho đúng núi của mình. Chỉ làm trong worktree của mình, commit trên nhánh của mình, không gộp, không đẩy lên, không sửa gì ở thư mục chính.
-- **Rà độc lập hai vòng, không được bỏ, không được rút ngắn cho kịp phiên khác.** Rà khi đã đủ mọi chặng, bài viết vở và bài thi, trước khi tạo tiếng. Người rà là Opus, mức suy nghĩ cao, chưa tham gia soạn, chỉ đọc và báo, không sửa file.
-  - Vòng 1: xuất cả núi ra chữ bằng `ban-doc.mjs` và `ra-de.mjs`, giao cho ba người cùng lúc, chia đều các chặng, người cuối thêm bài thi. Lời giao theo mẫu ở NUI-TIENG-ANH.md mục 5, đổi phần Tiếng Anh thành Toán. Mỗi người tự giải từng câu, từng bản thay trước khi nhìn đáp án, rồi tìm: đáp án sai, câu có hai đáp án đúng, thiếu điều kiện, thiếu nghiệm, lời giải nhảy bước, hỏi thứ chưa dạy, số không hợp đời thật, lời giảng nói sai kiến thức hay khác sách. Bài viết vở thì giải lại cả đề, soát bài giải mẫu và thang điểm.
-  - Phiên soạn tự kiểm từng chỗ được báo rồi sửa, vì người rà cũng có lúc sai.
-  - Vòng 2: giao cho một Opus mới, không cho xem báo cáo vòng 1, rà lại mọi chỗ đã sửa, các chặng trọng tâm và bài thi. Còn đáp án sai hay câu hai đáp án thì sửa rồi rà lại chặng ấy, tới khi hết.
-  - Báo cáo cuối kể: mỗi vòng rà bao nhiêu câu, tìm ra bao nhiêu lỗi theo từng mức, đã sửa gì, chỗ nào không sửa và vì sao.
-- Không sửa các file sổ `.md`. Điều cần ghi (chuyện đã dùng, ký hiệu và loại hình mới viết thế nào, chỗ nhờ anh nghe, chỗ đã vấp) thì viết trong báo cáo cuối, phiên điều hành ghi vào sổ.
-- Mã soát riêng của núi để ở một file riêng như `cong-cu/kiem-tra-he.mjs` của núi 1, `kiem-tra.js` chỉ gọi vào, cho dễ gộp. Hàm `tinh` trong `cong-thuc.js` để riêng núi 3 sửa.
-- Máy có 15 GB bộ nhớ, ba phiên dùng chung: cả máy nhiều nhất hai lệnh `chay.mjs` và một lệnh `tao-giong.py` cùng lúc. Trước khi chạy thì xem phiên khác có đang chạy không, có thì đợi.
+| Đợt | Làm cùng lúc | Vì sao xếp vậy | Tình trạng |
+|---|---|---|---|
+| 1 | Núi 2, núi 3, núi 7 | Gần như không dính nhau | **Xong** 29/12/2026: cả ba núi soạn và rà trong hơn hai giờ |
+| 2 | Núi 4, núi 5, núi 6 | Cần phần tính căn của núi 3 | Anh đã chốt làm (29/12/2026), phân công ở NHIEU-NUI.md mục 4 |
+| 3 | Núi 8, núi 9, kiểm tra học kì 1 | Cần đường tròn và số π của núi 5; bài kiểm tra cần đủ núi 1 đến 5 | Dự kiến, hỏi anh sau đợt 2 |
+| 4 | Kiểm tra học kì 2, kiểm tra cuối năm | Cần đủ các núi, dùng lại màn kiểm tra học kì 1 | Dự kiến |
 
 **Bám đề vào 10** của các nơi chủ dự án đã chọn (danh sách nằm trong ghi nhớ riêng, không ghi ở kho công khai này). Luyện đề từng nơi là phần riêng, làm sau khi xong chín núi, và phải lấy đề chính thức mới nhất vì cấu trúc đổi theo năm. Điều đã tra ngày 29/12/2026: trong ba đề, một đề tự luận toàn bộ, một đề trắc nghiệm toàn bộ, một đề trắc nghiệm 2 điểm tự luận 8 điểm; hệ phương trình và Viète có trong cả ba. Bài tìm lớn nhất, nhỏ nhất đề thi có hỏi nhưng sách không thấy, chỉ dạy cách làm cơ bản. Khung đề học kì bốn phần lấy theo phụ lục Công văn 7991 của Bộ, vốn viết cho cấp 3; đề lớp 9 mỗi nơi ra một kiểu, có nơi tự luận toàn bộ.
 
@@ -559,6 +537,56 @@ Lời dặn cho mỗi phiên soạn:
 
 Bài thi `thi-he`: trọng tâm là he4 và he6 đến he8. 8 câu tổng hợp riêng, bài lời văn đã dùng số có hai chữ số chia có dư, ô tô và xe máy, nho và lê, chu vi mảnh đất.
 
+### Núi 2. Phương trình, bất phương trình (mã `bat-phuong-trinh`)
+
+7 chặng, 20 ý, 255 nhịp giảng, 162 câu hỏi (thêm 99 bản thay), 2 bài giải vào vở, khoảng 34 phút tiếng (8,9 MB).
+
+| Chặng | Sách | Các ý (và chuyện mở bài) |
+|---|---|---|
+| bp1 Phân tích nhân tử | Ôn Toán 8, thêm hằng đẳng thức bậc ba | Nhóm lại, tách ra (bốn bạn hai xe đạp, ghép ai với ai); Lập phương của tổng, của hiệu (cưa khối gỗ cạnh 11 cm); Tổng và hiệu hai lập phương (ba số cuối biển xe là 973) |
+| bp2 Phương trình tích | Toán 9, Bài 4 | Tích bằng 0 thì sao? (hai cầu dao, một bóng đèn); Chuyển vế, đừng chia cho x (phong bì Tết vứt mà chưa mở); Có x bình phương cũng giải được (đạp xe 5 km từ cột số 0, về bên nào?) |
+| bp3 Phương trình có ẩn ở mẫu | Toán 9, Bài 4 | Điều kiện xác định (chú soát vé rạp xiếc); Khử mẫu rồi đối chiếu (vé ghi ngày hôm qua); Mẫu to thì tách ra trước (tờ 20 nghìn đổi hai tờ 10 nghìn). **Bài vở số 1**: giải phương trình có ẩn ở mẫu, 4 đề, 3 điểm |
+| bp4 Bài toán có ẩn ở mẫu | Toán 9, Bài 4 | Thêm người, bớt tiền (chia tiền thuê xe); Nhanh hơn thì đến sớm (hai chú giao hoa); Làm nhanh hơn thì xong sớm (may túi vải, hai bác thợ sơn). **Bài vở số 2**: giải toán lập phương trình, 4 đề, 3 điểm |
+| bp5 Bất đẳng thức | Toán 9, Bài 5 | Tối đa, ít nhất, bắc cầu (biển tốc độ 50); Cộng, nhân vào hai vế (tuổi anh Nam, em Hà); Tìm số lớn nhất, nhỏ nhất (bà quây vườn rau bằng 20 m lưới) |
+| bp6 Bất phương trình | Toán 9, Bài 6 | Nghiệm và trục số (vạch chiều cao trò tàu lượn); Giải như phương trình, khác một chỗ (nước Anh lái xe bên trái); Có ngoặc, có mẫu số (bà đi chợ đổi hết ra lạng) |
+| bp7 Bất phương trình đời thật | Toán 9, Bài 6 | Không quá, ít nhất thì viết sao? (đò chở thóc, cô Hoa bán bánh hội chợ); Gói nào lợi hơn, bao giờ thì đủ? (gói cước điện thoại, để dành mua xe đạp, thẻ thư viện, gửi tiết kiệm) |
+
+Bài thi `thi-bp`: trọng tâm là bp2, bp3 và bp6. 8 câu tổng hợp riêng, bài lời văn đã dùng mua vở giá rẻ đi rồi hỏi mua được mấy cuốn, dây đèn viền sân khấu, xe máy đi quãng đường trong thời gian cho trước.
+
+### Núi 3. Căn bậc hai, căn bậc ba (mã `can-thuc`)
+
+8 chặng, 21 ý, 233 nhịp giảng, 172 câu hỏi, 2 bài giải vào vở, khoảng 32 phút tiếng.
+
+| Chặng | Sách | Các ý (và chuyện mở bài) |
+|---|---|---|
+| cb1 Căn bậc hai, làm tròn số | Toán 9, Bài 7 | Căn bậc hai của một số (dây đèn sân vuông); Bấm máy và làm tròn (thả sỏi xuống giếng); Căn của một số bình phương (hai bạn nghĩ số 6 và −6) |
+| cb2 Căn thức và điều kiện | Toán 9, Bài 7 | Căn thức xác định khi nào (vết phanh xe); Căn của biểu thức bình phương (hai đồng hồ nhanh, chậm 5 phút); Điều kiện khi căn nằm ở mẫu (cửa kho hai chốt) |
+| cb3 Căn của tích, thương | Toán 9, Bài 8 | Nhân hai căn, tách căn của tích (bốn tấm thảm vuông); Chia hai căn, tách căn của thương (đồng hồ quả lắc) |
+| cb4 Đưa ra, đưa vào dấu căn | Toán 9, Bài 9 | Đưa thừa số ra ngoài (đôi bạn ra cổng trường); Đưa vào trong, so sánh (hai sợi dây); Cộng, trừ các căn (hai luống hoa vuông) |
+| cb5 Trục căn thức ở mẫu | Toán 9, Bài 9 | Mẫu có một dấu căn (bác thợ mộc chia cho 1,414); Mẫu là tổng, hiệu có căn (đôi dép trái phải) |
+| cb6 Rút gọn biểu thức có căn | Toán 9, Bài 9 | Rút gọn biểu thức số (chú thợ sửa đồng hồ); Phân tích biểu thức có căn (cưa góc tấm ván vuông); Rút gọn biểu thức có chữ (xem nền trước khi xây nhà). **Bài vở số 1**: tìm điều kiện, rút gọn, 4 đề, 3 điểm |
+| cb7 Căn bậc ba | Toán 9, Bài 10 | Căn bậc ba của một số (khối đá lạnh); Căn thức bậc ba, bấm máy (bệ thờ Hy Lạp gấp đôi thể tích) |
+| cb8 Câu hỏi sau khi rút gọn | Toán 9, luyện tập chung | Tính giá trị, tìm x (đứng cao nhìn xa); Tìm x để lớn hơn, bé hơn (vòi nước ở đáy thùng); Tìm x để giá trị là số nguyên (xếp 12 viên gạch). **Bài vở số 2**: rút gọn, tính giá trị, tìm số nguyên, 4 đề, 3 điểm |
+
+Bài thi `thi-cb`: 20 câu (6 dễ, 10 vừa, 4 khó). Trọng tâm cb6, cb8, mỗi chặng 3 đến 4 câu; các chặng khác 1 đến 2 câu; 9 câu tổng hợp chỉ có trong bài thi, mỗi đề lấy 2.
+Chuyện đã dùng trong câu hỏi và bài thi: vết phanh, đèn biển, nền nhà lát gạch, thùng loa, sơn khối gỗ, tấm bìa vuông dán kín hộp lập phương.
+
+### Núi 7. Tần số và xác suất (mã `tan-so`)
+
+7 chặng, 16 ý, 197 nhịp giảng, 128 câu hỏi, 1 bài giải vào vở, khoảng 27 phút tiếng.
+
+| Chặng | Sách | Các ý (và chuyện mở bài) |
+|---|---|---|
+| ts1 Bảng, biểu đồ tần số | Toán 9, Bài 22 | Mỗi giá trị gặp mấy lần (số bàn thắng 20 trận); Vẽ và đọc biểu đồ tần số (đặt giày hội thao) |
+| ts2 Tần số tương đối | Toán 9, Bài 23 | So sao cho công bằng (lớp nào mê bóng rổ hơn); Làm tròn và tính ngược (bác nấu bếp căng tin); Biểu đồ tần số tương đối (giờ ra chơi thích làm gì) |
+| ts3 Bảng ghép nhóm | Toán 9, Bài 24 | Số này vào nhóm nào (đêm qua ngủ mấy tiếng); Tự lập bảng ghép nhóm (bấm giờ chạy một vòng sân) |
+| ts4 Biểu đồ ghép nhóm | Toán 9, Bài 24 | Cột đứng sát nhau (đo chiều cao cả khối); Vẽ thành đường gấp khúc (thi nhảy xa) |
+| ts5 Phép thử và không gian mẫu | Toán 9, Bài 25 | Kể hết mọi kết quả (rút thẻ xem tổ nào diễn trước); Hai bước thì viết thành cặp (quán cơm bốc phiếu món) |
+| ts6 Xác suất của biến cố | Toán 9, Bài 26 | Khả năng xảy ra bao nhiêu (lô tô 20 quả cầu); Trình bày bài xác suất (ba bạn đứng chụp ảnh) |
+| ts7 Phép thử có hai bước | Toán 9, Bài 26 | Hai con xúc xắc (cờ tỉ phú); Vẽ cây để đếm cho đủ (nhà có hai con); Trả lại hay không trả lại (phiếu trực nhật). **Bài vở**: mô tả không gian mẫu và tính xác suất, 4 đề, 3 điểm |
+
+Bài thi `thi-ts`: 6 dễ, 10 vừa, 4 nâng cao; trọng tâm ts6, ts7, rồi ts2. 10 câu tổng hợp riêng, đã dùng: số sách đã đọc, thời gian tập thể dục, hai khối biết bơi, thời gian làm bài và số trang sách, cân nặng và đứng một chân, đi xem phim, thời gian đi học, bánh dừa bánh cốm, cho thêm bóng đỏ, Minh và Nam gieo xúc xắc.
+
 ## Việc còn treo
 
 - Nhờ anh nghe thử cách đọc "không phẩy hai x", "không phẩy tám x" ở pt8 ý b; tên số "b", "f của x", "điểm C", "điểm D" ở hs6 và hs7.
@@ -567,7 +595,11 @@ Bài thi `thi-he`: trọng tâm là he4 và he6 đến he8. 8 câu tổng hợp 
 - Nhờ anh nghe thử ở mạch 6: "không phẩy bốn lăm", "không phẩy sáu hai" (tk9 ý a), "ba phẩy sáu độ" (tk4 ý b), "oẳn tù tì" (tk3 ý a), "ki lô gam" (tk4 ý a, tk7).
 - Nhờ anh nghe thử ở núi Hệ phương trình: cặp số đọc liền như "cặp mười, hai" (he3 ý a), chữ a, b, x, y đọc một mình (he5 ý b), "một phần mười lăm" (he8 ý a), "không phẩy không năm x" (he8 ý b), phím bấm máy tính (he4 ý c).
 - Phím máy tính cầm tay dạy ở he4 ý c chưa được bấm thử trên máy thật: 570VN PLUS (MODE, 5, 1), 580VN X (MENU, 9, 1, 2), và dòng tiếng Anh máy hiện khi hệ vô nghiệm, vô số nghiệm. Nhờ anh bấm thử trên máy của cháu, đời khác thì phím có thể khác.
-- Mỗi mạch thêm chừng 10 MB tiếng, nhiều mạch thì lần tải đầu sẽ nặng (29/12/2026, sau núi 1 Toán 9: 8672 file, 173 MB; máy mới tải từ trang thật mất 24 phút, lúc còn 164 MB là 18 phút, 151 MB là 16 phút, 113 MB là 11 phút; iPad đang dùng chỉ tải phần mới). Có thể chỉ tải mạch đang học và mạch kế tiếp, đổi lại mở mạch chưa tải lúc mất mạng thì không có tiếng. Mới là đề xuất, làm thì phải hỏi anh.
+- Nhờ anh nghe thử ở núi Phương trình, bất phương trình: "hai x mà lập phương thì ra tám x lập phương" (bp1 ý b), "hiệu hai lập phương" (bp1 ý c), "hai x nhân x cộng ba" (bp4 ý b), "âm bốn a lớn hơn âm bốn b" (bp5 ý b), "hai phẩy chín" (bp6 ý a), "tám phẩy tám" (bp7 ý a).
+- Nhờ anh nghe thử ở núi Căn bậc hai, căn bậc ba: "giá trị tuyệt đối của x trừ ba" (cb2 ý b), "căn ba trừ một phải đi đôi với căn ba cộng một" (cb5 ý b, dễ nghe nhầm thành căn của ba trừ một), "căn x trừ hai nhân căn x cộng hai" (cb6 ý b), "căn bậc ba của x trừ hai, tất cả mũ ba" và "phím síp" (cb7 ý b), "ba phẩy sáu nhân căn h ki lô mét" (cb8 ý a).
+- Nhờ anh nghe thử ở núi Tần số và xác suất: "ô mê ga" (ts5 ý a), chữ E đọc một mình (ts6 ý a, ts7 ý c), "tê là trai, giê là gái" (ts7 ý b), "ba mươi sáu phẩy sáu sáu sáu" (ts2 ý b), "bốn lăm, năm mươi, năm lăm" (ts3 ý b).
+- Phím máy tính cầm tay dạy ở núi Căn bậc hai, căn bậc ba chưa được bấm thử trên máy thật: phím S⇔D (có đời máy là FORMAT) để đổi căn ra số thập phân ở cb1 ý b, SHIFT rồi phím dấu căn để tính căn bậc ba ở cb7 ý b.
+- Mỗi mạch thêm chừng 10 MB tiếng, nhiều mạch thì lần tải đầu sẽ nặng (29/12/2026, sau núi 1, 2, 3, 7 Toán 9: 9648 file, 197 MB; máy mới tải từ trang thật lúc 173 MB mất 24 phút, lúc còn 164 MB là 18 phút, 151 MB là 16 phút, 113 MB là 11 phút; iPad đang dùng chỉ tải phần mới). Có thể chỉ tải mạch đang học và mạch kế tiếp, đổi lại mở mạch chưa tải lúc mất mạng thì không có tiếng. Mới là đề xuất, làm thì phải hỏi anh.
 
 - **Thông báo trên màn hình chờ iPhone khi cháu nộp bài** (anh hỏi 27/12/2026, chưa làm, chờ anh chốt). Làm được bằng thông báo của chính app (Web Push): bố mẹ thêm app vào màn hình chính iPhone, cần iOS 16.4 trở lên, rồi bấm cho phép. Phải có thêm một trạm gửi nhỏ trên mạng vì app không có máy chủ, anh tự tạo tài khoản. Lời báo không ghi tên cháu. Không dùng ntfy.sh được, nơi ấy chặn trang web khác gửi tới.
 - Giọng cô Đoan Trang nói chung anh đã nghe, ổn (27/12/2026). Còn nhờ anh nghe riêng: ở núi 2 mấy chữ miền Trung mô, tê, răng, rứa (tv8 ý c), các từ láy (tv1 ý a, tv8 ý a), câu "ăn những hai bát" (tv8 ý b).
@@ -576,7 +608,6 @@ Bài thi `thi-he`: trọng tâm là he4 và he6 đến he8. 8 câu tổng hợp 
 - Nhờ anh nghe thử ở núi Hôm qua, ngày mai (Tiếng Anh): goggles, marathon, tournament, man, men, throw, family gathering, behave, sell, outside, ocean, helicopter, reuse, board game, helped, flood, warn, habit, experience, bring, và 28 câu trong trang "Nghe thử núi 3.html", cùng chỗ với hai trang trước. Các từ này không nằm trong câu bắt em phân biệt âm.
 - Nhờ anh nghe thử ở núi Nối câu, đổi câu (Tiếng Anh): channel, cute, theatre, three, healthy, avoid, affect, acting, dull, here, hair, culture, bully, habitat, charge, language barrier, experiment, astronaut, galaxy, và 16 câu trong trang "Nghe thử núi 4.html", cùng chỗ với ba trang trước. Các từ này không nằm trong câu bắt em phân biệt âm. Nghe thêm ba chỗ dạy bằng tai: lên giọng, xuống giọng cuối câu hỏi (nc4 ý a, nc9 ý a), chữ nhấn cuối như Japanese, trainee (nc7 ý a), tour, tourist (nc5 ý a).
 - Nhờ anh nghe thử ở núi Đọc, nghe, viết (Tiếng Anh): tên chữ cái A, E, I, H, R; thirteen với thirty; các đoạn đánh vần tên ở kn2 ý b, và các câu trong trang "Nghe thử núi 5.html", cùng chỗ với bốn trang trước. Phần thirteen, thirty và đánh vần là bài học bằng tai, nên nghe trước.
-- `luot.mjs` báo vài từ luyện lặp y hệt lượt trước, mỗi lần chạy một khác: moving (nc3), function, speed (tg7), elderly (tg5). Cháu làm lại thì gặp đúng câu xếp chữ cũ, không sai bài. Chỗ chọn từ nằm ở `luotTu` trong `app/luyen-tu.js`, sửa thì cả môn Tiếng Anh đổi theo nên phải chạy lại mọi chặng (29/12/2026).
 - Tám câu phân biệt âm ở núi Câu đầu tiên (ca3 đến ca6, ca9) có từ máy nghe chưa chắc: hand, learn, surf, bird, turn, under, kitchen, banana, cook, put, good. Anh nghe thấy rõ thì thôi, chưa rõ thì thay bằng từ trong danh sách ở NUI-TIENG-ANH.md mục 4, núi 2 đã thay.
 - Nhờ anh nghe thử ở núi Viết bài bảy câu hỏi ngắn máy đọc nhanh hơn hẳn các câu khác: vb1 ý b nhịp 3, vb2 ý c nhịp 3, vb3 ý b nhịp 3, vb4 ý b nhịp 2, vb5 ý c nhịp 5, vb6 ý a nhịp 6, vb9 ý a nhịp 5.
 

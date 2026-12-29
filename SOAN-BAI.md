@@ -59,13 +59,15 @@ Cách viết:
 | `$20%$`, `$80 * 20% = 16$` | phần trăm, máy tính được |
 | `$A(1; -2)$`, `$(0; b)$` | toạ độ của điểm |
 | `$~y = 2x - 1$`, `$~f(3) = 5$` | hàm số và giá trị của nó |
-| `$sqrt(5)$`, `$ucln(12;18)$`, `$bcnn(4;6)$` | căn, ƯCLN, BCNN |
+| `$sqrt(5)$`, `$cbrt(8)$`, `$ucln(12;18)$`, `$bcnn(4;6)$` | căn bậc hai, căn bậc ba, ƯCLN, BCNN |
 | `$50°$`, `$goc(ABC)$`, `$goc(A)$`, `$tg(ABC)$` | số đo góc, tên góc có mũ, tam giác |
 | `$AB // CD$`, `$AH _|_ BC$`, `$tg(ABC) ~~ tg(DEF)$` | song song, vuông góc, đồng dạng |
 | `$~AB/DE = BC/EF$`, `$~goc(B) = 50°$` | hai chữ hoa liền nhau là một đoạn thẳng; đẳng thức có đoạn, có góc thì phải có `~` |
 | `$1/3 = ?/12$` | ô trống |
 | `$310/500 ~= 0,6$` | gần bằng, hiện dấu ≈; máy báo nếu lệch quá 6% |
 | `$~he(x + y = 5; x - y = 1)$` | hệ phương trình, mỗi dòng cách nhau dấu `;`; luôn có `~` |
+| `$~Omega = tap(1; 2; 3)$`, `$tap((S, N); (N, S))$` | Ω = {1; 2; 3}, tập các kết quả hai bước |
+| `$[150; 155)$`, `$...$` | nhóm nửa khoảng, dấu ba chấm |
 | `$'chữ'$` | chữ thường nằm trong công thức |
 | `$~x = 3$` | dấu `~` báo "không phải đẳng thức luôn đúng"; phương trình và bất phương trình nào cũng phải có |
 
@@ -75,7 +77,9 @@ Cách viết:
 - Đơn vị ngay sau công thức thì nối bằng dấu cách không ngắt `\u00a0` để khỏi rớt dòng.
 - **Chưa viết được trong `$`**: chỉ số dưới, số có dấu cách như 1 000 000. Để ngoài `$` hoặc trong nháy đơn.
 - App không tự gọn `1x`, `x + -3`, `({b})` khi b dương: chọn `tham`, `voi` để không ra những số ấy, hoặc tách làm hai câu thay.
-- **Dấu `{ }` không dùng được ở bất kỳ đâu**, kể cả ngoài `$`, vì dành riêng cho `tham`. Tập hợp thì viết bằng lời: "Ước của 16: 1; 2; 4; 8; 16".
+- **Dấu `{ }` không dùng được ở bất kỳ đâu**, kể cả ngoài `$`, vì dành riêng cho `tham`. Tập hợp thì viết bằng lời: "Ước của 16: 1; 2; 4; 8; 16", ở phần xác suất lớp 9 thì viết `tap(...)`.
+- Tích ở tử phải bọc ngoặc: `$(5sqrt(3))/3$`, `$(2(sqrt(x) - 1))/(x - 1)$`. Viết `$5sqrt(3)/3$` thì số 5 đứng ngoài phân số. Tử âm: `$(-2)/(sqrt(x) - 4)$`.
+- Dấu `<=`, `>=` đứng một mình trong lời thì viết thẳng ≤, ≥, để trong `$` là máy báo công thức cụt.
 - Mạch nào dùng nhiều ký hiệu chưa có thì thêm vào app (CLAUDE.md mục 7).
 
 ## 5. Một file chặng
@@ -107,7 +111,7 @@ Cách viết:
 | `"xoa": true` | xoá bảng trước khi viết |
 | `"cot": ["$3/5$", "$(x + 1)/(x - 2)$"]` | hai cột cạnh nhau để so sánh; nhịp sau viết `$= ...$` thì nối tiếp cột đó |
 | `"hinh": {"loai": "thanh", "ds": [{"tu": 3, "mau": 4, "nhan": "$3/4$"}]}` | thanh chia phần, tô màu 3 trong 4 phần |
-| `"hinh": {"loai": "truc", "tu": -4, "den": 4, "chia": 1, "diem": [{"x": "-3", "nhan": "$-3$"}]}` | trục số từ −4 đến 4; `chia` là số vạch trong một đơn vị; `nhan` chỉ một, hai từ |
+| `"hinh": {"loai": "truc", "tu": -4, "den": 4, "chia": 1, "diem": [{"x": "-3", "nhan": "$-3$"}]}` | trục số từ −4 đến 4; `chia` là số vạch trong một đơn vị; `nhan` chỉ một, hai từ. Tô miền nghiệm: thêm `"mien": "x > -2"` hay `"-1 <= x < 2"`, phần lấy tô cam, phần bỏ gạch chéo, `diem` không có thì để `[]`. Số lớn: `"tu": 0, "den": 60, "buoc": 10` |
 | `"hinh": {"loai": "bang", "hang": [["$x$", "1", "2"], ["$y$", "3", "?"]], "luat": "3x"}` | bảng giá trị; ô đầu mỗi hàng là tên, không ô nào để trống. Có, không thì ghi ✓, ✗ cho gọn. `luat` để máy soát từng cột |
 | `"hinh": {"loai": "toado", "x": [-3, 4], "y": [-2, 4], "diem": [...], "duong": [...]}` | mặt phẳng toạ độ, xem dưới bảng này |
 | `"hinh": {"loai": "phang", "diem": {...}, "doan": "ABCA"}` | hình phẳng và hình khối: điểm, đoạn, góc, đa giác, hình tròn, hình hộp, hình chóp, xem dưới bảng này |
@@ -166,6 +170,20 @@ Một nhịp có nhiều thứ thì bảng luôn xếp hình ở trên, rồi ha
 - `tranh`: `hinh` là `sach`, `cay` hoặc `bong`; mỗi hàng tới 9 hình, lẻ thì chỉ lẻ nửa hình.
 - `vat`: `bi` có đỏ, xanh, vàng, trắng, tím (trắng và tím cùng hiện chữ T, đừng để chung hộp); `the`, `xucxac` thì `to` là những cái làm nổi.
 - Cỡ khi giảng (`cao`): biểu đồ cột, đoạn thẳng đứng một mình 170 đến 190, kèm một dòng chữ 110 đến 125, hai dòng 85 đến 90; hình quạt 165 đến 200. Khi hỏi: câu `dien` để mặc định, đề bốn dòng thì 135 đến 150, có ô phân số thì đề ba dòng, bỏ `don_vi` và 80; câu `chon`, `tim-loi` 80 đến 110, hình quạt 112 đến 140.
+
+**Hình của phần tần số, xác suất lớp 9** (mã ở `app/hinh-tan-so.js`):
+
+```json
+{ "loai": "solieu", "so": ["3", "4", "2", "5"], "hang": 2 }
+{ "loai": "nhom", "kieu": "cot", "moc": ["150", "155", "160"], "so": ["40", "60"], "den": 60, "buoc": 10, "don_vi": "%", "truc": "Chiều cao (cm)", "cao": 90 }
+{ "loai": "haichieu", "doc": ["1", "2"], "ngang": ["1", "2"], "chu": ["Lần 1", "Lần 2"], "o": "a + b", "bo": ["a = b"], "sang": ["a + b = 3"] }
+{ "loai": "cay", "chu": ["Con đầu", "Con thứ hai"], "nhanh": [["T", ["T", "G"]], ["G", ["T", "G"]]], "sang": [0, 1] }
+```
+
+- `solieu` là dãy số liệu thô, `hang` là mấy số một hàng, phải lấp đủ hàng.
+- `nhom` là biểu đồ ghép nhóm: `kieu` là `cot`, `doan` hay `ca` (vẽ cả hai); `ghi`, `sang` như biểu đồ cột, `hoi` là cột hiện dấu hỏi.
+- `haichieu` là bảng kết quả hai bước: `o` là số ghi trong ô, `bo` là ô gạch bỏ, `sang` là ô làm nổi. Đầu hàng là chữ thì `bo`, `sang` ghi ô "hàng cột", như `"1 2"`.
+- Bảng có nhóm nửa khoảng rất rộng, hay tràn ở iPad cầm dọc: thử đủ ba cỡ màn.
 
 **Đoán thử, không chấm**: mỗi lựa chọn một câu đáp.
 
@@ -290,7 +308,33 @@ Máy tự soát mọi đẳng thức và phép so sánh, các đáp án của c�
 
 Với `tim-loi`, các dòng phải là một chuỗi biểu thức bằng nhau hoặc một chuỗi phương trình cùng nghiệm; không phải hai kiểu đó thì đặt `"khong_kiem": true`. Khi đó máy bỏ qua cả những dòng ghi là đúng, phải tự soát hết.
 
-**Máy không biết**: phương trình có dịch đúng lời văn không; ba cạnh cho trong đề có thành tam giác thật không, đề có hai đáp án không (từng ra tam giác cân có cạnh 4 và 7); thứ tự các bước `sap-xep` có hợp lý không; lời trong gợi ý và lời giải có đúng không; câu hỏi có nằm trong bài giảng không; phương trình bậc hai, bất phương trình, hàm số bậc hai. Phần soát hệ nằm ở `cong-cu/kiem-tra-he.mjs`.
+**Máy không biết**: phương trình có dịch đúng lời văn không; ba cạnh cho trong đề có thành tam giác thật không, đề có hai đáp án không (từng ra tam giác cân có cạnh 4 và 7); thứ tự các bước `sap-xep` có hợp lý không; lời trong gợi ý và lời giải có đúng không; câu hỏi có nằm trong bài giảng không; phương trình bậc hai có nghiệm chứa căn, hàm số bậc hai. Phần soát hệ nằm ở `cong-cu/kiem-tra-he.mjs`.
+
+### Toán 9: máy soát thêm gì
+
+**Phương trình tích, phương trình có ẩn ở mẫu, bất phương trình, bất đẳng thức** (`kiem-tra-bpt.mjs`). Máy lấy phương trình trong đề ra giải, tự loại nghiệm làm mẫu bằng 0, rồi so đáp án, từng lựa chọn, từng dòng giải. Câu lời văn thì thêm:
+
+- `"pt": "900/x - 900/(x + 3) = 50"`, `"dk": "x > 0"`, và `"hoi": "x; x + 5"` khi đề không hỏi thẳng x. `pt` của bất phương trình chỉ một bất phương trình, không kèm "; x >= 0".
+- `"gt": "a > b; c < 0"` là giả thiết của câu bất đẳng thức. `"cuc": "nho x^2 - 4x + 7"` hay `"lon 12 - x^2"` là câu tìm nhỏ nhất, lớn nhất.
+- Ô điền của bất phương trình: đề phải có chữ "số nguyên lớn nhất, nhỏ nhất", "nhiều nhất, ít nhất" hay "có bao nhiêu số tự nhiên, số nguyên dương".
+- Dòng có chữ Điều kiện, Thử, loại, thoả mãn thì máy không so nghiệm.
+
+**Căn bậc hai, căn bậc ba** (`kiem-tra-can.mjs`):
+
+- Đề viết "với `$~x >= 0$`, `$~x != 4$`" thì máy tự đọc điều kiện. Đề không nói thẳng thì thêm `"dk": "x >= 0; x != 4"`, dùng được ở cả nhịp giảng. Câu "Tìm x để ..." có cả `$~x < 9$` và `$~0 <= x < 9$` thì đừng ghi `dk`, kẻo máy coi hai cái là một.
+- `"pt": "x = sqrt(50)"`: đáp số là số làm tròn, máy tự làm tròn theo đề. `$sqrt(2) ~= 1,41$` cũng phải đúng là số làm tròn.
+- `"tap": "nguyen:5/(sqrt(x) - 2)"` (x nguyên để biểu thức nguyên) hay `"tap": "sqrt(x) < 3"`, kèm `"hoi"`: `dem` (mặc định), `tong`, `max`, `min`.
+- Ý đúng sai: `"kt": "xd: sqrt(x - 1) | x >= 1"` là hỏi điều kiện xác định. `sap-xep` "từ bé đến lớn" máy tự so.
+- Bài giải mẫu của bài vở: chuỗi `$~A = ... = ...$` máy soát từng vế theo điều kiện của đề.
+- App in cả "1√2" và ngoặc quanh số dương khi thay số: dùng `voi` để bỏ những bộ số ấy.
+
+**Tần số, xác suất** (`kiem-tra-tan-so.mjs`): trường `ks` để máy tự đếm, dùng ở câu hỏi, nhịp có `chon`, từng ý của câu bốn ý và đề viết vở.
+
+- Trên bảng, biểu đồ: `"so(2)"` là số thứ hai trên biểu đồ, `"B(2,1)"` một ô, `"S(2)"` tổng một hàng.
+- Phép thử: `{"kg": {"a": "1..6", "b": "1..6"}, "voi": "a != b", "E": "a + b == 7", "hoi": "P(E)"}`. `hoi` là `"n"`, `"N('a == b')"`, `"P(E)"`; lựa chọn là tập hợp thì `"Omega"`, `"tap(E)"`. Câu ghép: `{"cap": [...]}`.
+- Máy cũng soát tần số tương đối bằng tần số chia tổng, phần trăm cộng đủ 100, nhóm dài bằng nhau và liền nhau.
+
+"Máy mới soát được một phần" nghĩa là câu ấy phải tự làm lại bằng tay như các câu trong danh sách.
 
 ## 10. Tự rà trước khi báo xong
 

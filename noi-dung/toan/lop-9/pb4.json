@@ -1,0 +1,270 @@
+{
+  "id": "pb4",
+  "ten": "Công thức nghiệm",
+  "lop": 9,
+  "sgk": "Toán 9, Bài 19",
+  "mo_ta": "Chiếc chìa khoá delta mở được mọi phương trình bậc hai, và chỗ parabol gặp đường thẳng.",
+  "y": [
+    {
+      "id": "a",
+      "ten": "Delta, chìa khoá mở mọi ổ",
+      "giang": [
+        { "dang": "chao", "noi": "Chào em! Còn nhớ tấm bìa viền ảnh của Hà không? Phương trình ấy mình để dành, vì chưa có chìa khoá. Hôm nay thầy đưa em một chìa mở được mọi ổ.", "bang": "$~2x^2 + 25x - 75 = 0$" },
+        { "xoa": true, "noi": "Người ta đem chiêu thêm cho đủ bình phương, làm một lần với ba chữ a, b, c, để dùng mãi mãi. Dòng này em chỉ cần ngó qua, không phải thuộc.", "bang": "$~ax^2 + bx + c = 0$\n$~(x + b/(2a))^2 = (b^2 - 4ac)/(4a^2)$" },
+        { "xoa": true, "noi": "Có nghiệm hay không là do cụm ở trên quyết định: b bình phương trừ bốn a c. Người ta đặt cho nó cái tên đen ta, viết như hình tam giác nhỏ.", "bang": "$~delta = b^2 - 4ac$" },
+        { "xoa": true, "noi": "Đen ta giống đèn giao thông. Dương là đèn xanh: có hai nghiệm phân biệt. Bằng không là đèn vàng: hai nghiệm chập làm một. Âm là đèn đỏ: vô nghiệm.", "bang": "$~delta > 0$: hai nghiệm phân biệt\n$~delta = 0$: nghiệm kép\n$~delta < 0$: vô nghiệm" },
+        { "xoa": true, "noi": "Đèn xanh thì dùng công thức này. Trừ b, cộng hoặc trừ căn đen ta, tất cả chia cho hai a. Đèn vàng thì căn bằng không, chỉ còn trừ b chia hai a.", "bang": "$~x_1 = (-b + sqrt(delta))/(2a)$, $~x_2 = (-b - sqrt(delta))/(2a)$\nKhi $~delta = 0$: $~x_1 = x_2 = -b/(2a)$" },
+        { "xoa": true, "noi": "Làm mẫu nhé. Việc đầu tiên là điểm danh a, b, c. b là âm năm, nên khi bình phương phải cho nó vào ngoặc. Đen ta bằng một, đèn xanh!", "bang": "$~2x^2 - 5x + 3 = 0$\n$~a = 2$, $~b = -5$, $~c = 3$\n$~delta = (-5)^2 - 4*2*3 = 25 - 24 = 1 > 0$" },
+        { "noi": "Căn đen ta bằng một. Trừ b là trừ của âm năm, thành năm. Hai nghiệm là ba phần hai và một.", "bang": "$~x_1 = (5 + 1)/(2*2) = 3/2$\n$~x_2 = (5 - 1)/(2*2) = 1$" },
+        { "xoa": true, "noi": "Tới lượt em. Đen ta của phương trình này bằng bao nhiêu?", "bang": "$~3x^2 + 4x - 2 = 0$", "bh": "3x^2 + 4x - 2 = 0", "hoi": "delta", "chon": ["$-8$", "$40$", "$10$"], "dung": 1, "khen": "Xuất sắc! Số c âm nên trừ của âm thành cộng, mười sáu cộng hai mươi bốn.", "khen_lai": "Em nhận ra chỗ đổi dấu rồi. Chỗ này nhiều bạn trượt lắm đấy.", "sua": ["c là âm hai, nên trừ bốn nhân ba nhân âm hai sẽ thành cộng hay trừ? Em chọn lại nhé.", null, "Em quên bình phương số b hay quên số bốn rồi? Tính chậm lại từng phần rồi chọn nhé."] },
+        { "xoa": true, "noi": "Giờ mở chiếc ổ khoá của Hà. Đen ta bằng một nghìn hai trăm hai mươi lăm, đúng bằng ba mươi lăm bình phương. Viền phải dương, nên rộng hai phẩy năm.", "bang": "$~2x^2 + 25x - 75 = 0$\n$~delta = 25^2 - 4*2*(-75) = 1225 = 35^2$\n$~x_1 = (-25 + 35)/4 = 2,5$ (nhận)\n$~x_2 = (-25 - 35)/4 = -15$ (loại)" },
+        { "xoa": true, "noi": "Xem thêm đèn vàng và đèn đỏ. Phương trình trên có nghiệm kép là ba. Phương trình dưới, đen ta âm, viết ngay vô nghiệm, đừng cố tính căn.", "bang": "$~x^2 - 6x + 9 = 0$: $~delta = 36 - 36 = 0$, $~x_1 = x_2 = 3$\n$~x^2 + x + 1 = 0$: $~delta = 1 - 4 = -3 < 0$, vô nghiệm" },
+        { "dang": "nghi", "xoa": true, "noi": "Có trường hợp chẳng cần tính cũng biết đèn xanh. Khi a và c trái dấu, thì trừ bốn a c là số dương. Em nghĩ xem vì sao đen ta chắc chắn dương?", "bang": "$~a$ và $c$ trái dấu thì $~-4ac > 0$\n$~delta = b^2 - 4ac > 0$", "cho": 4 },
+        { "xoa": true, "noi": "Ba lỗi hay gặp: b âm mà quên đổi dấu ở trừ b, quên ngoặc khi bình phương số âm, và chỉ chia hai a cho căn mà quên chia cả trừ b.", "bang": "$~2x^2 - 5x + 3 = 0$\n$~x_1 = (-5 + 1)/4$ ✗ vì $~-b = 5$\n$~x_1 = 5 + 1/4$ ✗ phải chia cả tử" },
+        { "xoa": true, "noi": "Máy tính cầm tay có mục giải phương trình bậc hai, em nhập a, b, c là ra nghiệm. Nhưng chỉ dùng để dò lại, vì bài thi chấm cả các bước tính đen ta.", "bang": "Tay viết đủ bước, máy **dò lại**" },
+        { "dang": "mung", "xoa": true, "noi": "Từ giờ không phương trình bậc hai nào khoá được em nữa. Điểm danh, tính đen ta, nhìn đèn, rồi mới tính nghiệm. Bắt đầu nhé!", "bang": "**1.** Đọc $a$, $b$, $c$\n**2.** Tính $~delta = b^2 - 4ac$\n**3.** Nhìn dấu của $delta$\n**4.** Tính nghiệm" }
+      ],
+      "ghi_nho": ["$~delta = b^2 - 4ac$. Dương: hai nghiệm phân biệt; bằng 0: nghiệm kép; âm: vô nghiệm.", "$~x_1 = (-b + sqrt(delta))/(2a)$, $~x_2 = (-b - sqrt(delta))/(2a)$", "$a$ và $c$ **trái dấu** thì chắc chắn có hai nghiệm phân biệt."],
+      "cau": [
+        { "id": "a1", "dang": "dien", "muc": 1, "tham": { "a": "2..4", "b": "3|5|6|7|8|9", "c": "1..5" }, "voi": ["a*100 + b*10 + c != 253"], "de": "Tính $delta$ của phương trình $~{a}x^2 - {b}x + {c} = 0$", "bh": "{a}x^2 - {b}x + {c} = 0", "hoi": "delta", "dap": "{b*b-4*a*c}", "truoc": "$delta$ bằng", "goi_y": ["$~a = {a}$, $~b = -{b}$, $~c = {c}$", "$~delta = b^2 - 4ac$, nhớ $(-{b})^2 = {b*b}$."], "giai": ["$~delta = (-{b})^2 - 4*{a}*{c} = {b*b} - {4*a*c} = {b*b-4*a*c}$"] },
+        { "id": "a2", "dang": "chon", "muc": 1, "de": "Một phương trình bậc hai có $~delta = 0$. Phương trình ấy có mấy nghiệm?", "dung": "Có nghiệm kép", "nhieu": [{ "c": "Vô nghiệm", "vi": "Vô nghiệm là khi $~delta < 0$." }, { "c": "Có hai nghiệm phân biệt", "vi": "Hai nghiệm phân biệt là khi $~delta > 0$." }, { "c": "Có nghiệm $~x = 0$", "vi": "$delta$ bằng 0 chứ không phải $x$ bằng 0." }], "goi_y": ["Nhớ ba màu đèn: xanh, vàng, đỏ.", "$~sqrt(delta) = 0$ thì hai nghiệm trong công thức thế nào với nhau?"], "giai": ["$~delta = 0$ thì $~x_1 = x_2 = -b/(2a)$: nghiệm kép."],
+          "khac": [{ "de": "Một phương trình bậc hai có $~delta = -7$. Phương trình ấy có mấy nghiệm?", "dung": "Vô nghiệm", "nhieu": [{ "c": "Có nghiệm kép", "vi": "Nghiệm kép là khi $~delta = 0$." }, { "c": "Có hai nghiệm phân biệt", "vi": "Hai nghiệm phân biệt là khi $~delta > 0$." }, { "c": "Có một nghiệm âm", "vi": "Số âm ở đây là $delta$, không phải nghiệm." }], "goi_y": ["Nhớ ba màu đèn: xanh, vàng, đỏ.", "Có tính được căn bậc hai của $-7$ không?"], "giai": ["$~delta < 0$ thì không có căn bậc hai, phương trình vô nghiệm."] }] },
+        { "id": "a3", "dang": "chon", "muc": 2, "de": "Giải phương trình $~2x^2 + 3x - 5 = 0$", "bh": "2x^2 + 3x - 5 = 0", "dung": "$~x_1 = 1$, $~x_2 = -5/2$", "nhieu": [{ "c": "$~x_1 = 5/2$, $~x_2 = -1$", "vi": "$~b = 3$ nên $~-b = -3$. Bạn quên đổi dấu $b$." }, { "c": "$~x_1 = 2$, $~x_2 = -5$", "vi": "Phải chia cho $~2a = 4$, không phải chia cho 2." }, { "c": "Vô nghiệm", "vi": "$c$ âm nên $~delta = 9 + 40 = 49$, là số dương." }], "goi_y": ["$~a = 2$, $~b = 3$, $~c = -5$. Tính $delta$ trước.", "$~delta = 49$, $~sqrt(delta) = 7$, mẫu là $2*2 = 4$."], "giai": ["$~delta = 3^2 - 4*2*(-5) = 49 > 0$, $~sqrt(delta) = 7$", "$~x_1 = (-3 + 7)/4 = 1$", "$~x_2 = (-3 - 7)/4 = -5/2$"],
+          "khac": [{ "de": "Giải phương trình $~3x^2 - 4x - 7 = 0$", "bh": "3x^2 - 4x - 7 = 0", "dung": "$~x_1 = 7/3$, $~x_2 = -1$", "nhieu": [{ "c": "$~x_1 = 1$, $~x_2 = -7/3$", "vi": "$~b = -4$ nên $~-b = 4$. Bạn quên đổi dấu $b$." }, { "c": "$~x_1 = 14/3$, $~x_2 = -2$", "vi": "Phải chia cho $~2a = 6$, không phải chia cho 3." }, { "c": "Vô nghiệm", "vi": "$c$ âm nên $~delta = 16 + 84 = 100$, là số dương." }], "goi_y": ["$~a = 3$, $~b = -4$, $~c = -7$. Tính $delta$ trước.", "$~delta = 100$, $~sqrt(delta) = 10$, mẫu là $2*3 = 6$."], "giai": ["$~delta = (-4)^2 - 4*3*(-7) = 100 > 0$, $~sqrt(delta) = 10$", "$~x_1 = (4 + 10)/6 = 7/3$", "$~x_2 = (4 - 10)/6 = -1$"] }] },
+        { "id": "a4", "dang": "dien", "muc": 2, "kieu": "cap", "nhan": ["Nghiệm nhỏ", "Nghiệm lớn"], "tham": { "a": "2|3", "p": "1..4", "q": "3..8" }, "voi": ["q > p + 1", "q*p < 25"], "de": "Tìm hai nghiệm của phương trình $~{a}x^2 - {a*(q-p)}x - {a*p*q} = 0$", "bh": "{a}x^2 - {a*(q-p)}x - {a*p*q} = 0", "dap": "-{p}; {q}", "goi_y": ["Cả ba số cùng chia hết cho {a}. Chia trước cho nhẹ: $~x^2 - {q-p}x - {p*q} = 0$", "$~delta = {(q-p)*(q-p)} + {4*p*q} = {(p+q)*(p+q)}$"], "giai": ["Chia hai vế cho {a}: $~x^2 - {q-p}x - {p*q} = 0$", "$~delta = (-{q-p})^2 - 4*1*(-{p*q}) = {(p+q)*(p+q)}$, $~sqrt(delta) = {p+q}$", "$~x_1 = ({q-p} + {p+q})/2 = {q}$", "$~x_2 = ({q-p} - {p+q})/2 = -{p}$"] },
+        { "id": "a5", "dang": "ghep", "muc": 2, "de": "Ghép mỗi phương trình với kết luận đúng", "bh": "ghep", "cap": [["$~x^2 + 3x - 4 = 0$", "$~delta = 25$, hai nghiệm phân biệt"], ["$~x^2 - 4x + 4 = 0$", "$~delta = 0$, nghiệm kép"], ["$~x^2 + 2x + 3 = 0$", "$~delta = -8$, vô nghiệm"], ["$~x^2 - 3x + 1 = 0$", "$~delta = 5$, hai nghiệm phân biệt"]], "goi_y": ["Tính $delta$ của từng phương trình.", "Phương trình có $c$ âm thì $delta$ chắc chắn dương."], "giai": ["$3^2 - 4*1*(-4) = 25$", "$(-4)^2 - 4*1*4 = 0$", "$2^2 - 4*1*3 = -8$", "$(-3)^2 - 4*1*1 = 5$"],
+          "khac": [{ "bh": "ghep", "cap": [["$~x^2 - x - 6 = 0$", "$~delta = 25$, hai nghiệm phân biệt"], ["$~x^2 + 10x + 25 = 0$", "$~delta = 0$, nghiệm kép"], ["$~x^2 - 3x + 4 = 0$", "$~delta = -7$, vô nghiệm"], ["$~x^2 + 5x + 3 = 0$", "$~delta = 13$, hai nghiệm phân biệt"]], "goi_y": ["Tính $delta$ của từng phương trình.", "Phương trình có $c$ âm thì $delta$ chắc chắn dương."], "giai": ["$(-1)^2 - 4*1*(-6) = 25$", "$10^2 - 4*1*25 = 0$", "$(-3)^2 - 4*1*4 = -7$", "$5^2 - 4*1*3 = 13$"] }] },
+        { "id": "a6", "dang": "tim-loi", "muc": 2, "de": "Bạn Nam giải phương trình $~3x^2 - 8x + 4 = 0$. Tìm dòng sai", "bh": "3x^2 - 8x + 4 = 0", "dong": ["$~a = 3$, $~b = -8$, $~c = 4$", "$~delta = (-8)^2 - 4*3*4 = 16$, $~sqrt(delta) = 4$", "$~x_1 = (-8 + 4)/6 = -2/3$", "$~x_2 = (-8 - 4)/6 = -2$"], "sai": 2, "sua": "$~x_1 = (8 + 4)/6 = 2$, rồi $~x_2 = (8 - 4)/6 = 2/3$", "goi_y": ["Công thức bắt đầu bằng $-b$. Ở đây $b$ là số âm."], "giai": ["$~b = -8$ nên $~-b = 8$", "$~x_1 = (8 + 4)/6 = 2$, $~x_2 = (8 - 4)/6 = 2/3$"],
+          "khac": [{ "de": "Bạn Hà giải phương trình $~2x^2 + 7x - 4 = 0$. Tìm dòng sai", "bh": "2x^2 + 7x - 4 = 0", "dong": ["$~a = 2$, $~b = 7$, $~c = -4$", "$~delta = 7^2 - 4*2*4 = 17$", "$~x_1 = (-7 + sqrt(17))/4$, $~x_2 = (-7 - sqrt(17))/4$"], "sai": 1, "sua": "$~delta = 7^2 - 4*2*(-4) = 81$, rồi $~x_1 = 1/2$, $~x_2 = -4$", "goi_y": ["Dòng đầu đọc $c$ là số nào? Dòng sau thay vào có đúng số ấy không?"], "giai": ["$~c = -4$ nên $~delta = 49 + 32 = 81$, $~sqrt(delta) = 9$", "$~x_1 = (-7 + 9)/4 = 1/2$, $~x_2 = (-7 - 9)/4 = -4$"] }] },
+        { "id": "a7", "dang": "dung-sai", "muc": 2, "de": "Cho phương trình $~3x^2 - 7x + 2 = 0$. Mỗi ý sau đúng hay sai?", "bh": "3x^2 - 7x + 2 = 0", "cac_y": [{ "c": "Số $b$ của phương trình là 7", "dung": false, "vi": "Số đứng trước $x$ là $-7$, phải mang theo dấu trừ.", "kt": "b = 7" }, { "c": "$~delta = 25$", "dung": true, "vi": "$(-7)^2 - 4*3*2 = 49 - 24 = 25$" }, { "c": "Phương trình có nghiệm kép", "dung": false, "vi": "$~delta = 25 > 0$ nên có hai nghiệm phân biệt." }, { "c": "Có một nghiệm là số nguyên, một nghiệm là phân số", "dung": true, "vi": "$~x_1 = (7 + 5)/6 = 2$, $~x_2 = (7 - 5)/6 = 1/3$", "kt": "x_2 = 2" }], "goi_y": ["Đọc $a$, $b$, $c$ kèm cả dấu.", "Ý cuối phải tính ra cả hai nghiệm."], "giai": ["$~a = 3$, $~b = -7$, $~c = 2$", "$~delta = 49 - 24 = 25$, $~sqrt(delta) = 5$", "$~x_1 = 12/6 = 2$, $~x_2 = 2/6 = 1/3$"],
+          "khac": [{ "de": "Cho phương trình $~2x^2 + x - 6 = 0$. Mỗi ý sau đúng hay sai?", "bh": "2x^2 + x - 6 = 0", "cac_y": [{ "c": "Số $b$ của phương trình là 1", "dung": true, "vi": "Trước $x$ không ghi gì nghĩa là số 1.", "kt": "b = 1" }, { "c": "$~delta = -47$", "dung": false, "vi": "$~c = -6$ nên $~delta = 1 + 48 = 49$." }, { "c": "Phương trình có hai nghiệm phân biệt", "dung": true, "vi": "$~delta = 49 > 0$" }, { "c": "Cả hai nghiệm đều là số dương", "dung": false, "vi": "$~x_1 = 3/2$ nhưng $~x_2 = -2$.", "kt": "x_1*x_2 > 0" }], "goi_y": ["Đọc $a$, $b$, $c$ kèm cả dấu.", "Ý cuối phải tính ra cả hai nghiệm."], "giai": ["$~a = 2$, $~b = 1$, $~c = -6$", "$~delta = 1 + 48 = 49$, $~sqrt(delta) = 7$", "$~x_1 = 6/4 = 3/2$, $~x_2 = -8/4 = -2$"] }] },
+        { "id": "a8", "dang": "dien", "muc": 3, "tham": { "k": "2..6", "d": "1..5" }, "de": "Tìm $m$ để phương trình $~x^2 - {2*k}x + m + {d} = 0$ có nghiệm kép", "bh": "x^2 - {2*k}x + m + {d} = 0 | delta = 0", "dap": "{k*k-d}", "truoc": "m =", "goi_y": ["Nghiệm kép khi $~delta = 0$.", "Số $c$ ở đây là cả cụm $m + {d}$."], "giai": ["$~delta = (-{2*k})^2 - 4(m + {d}) = {4*k*k-4*d} - 4m$", "Nghiệm kép khi $~delta = 0$: $~4m = {4*k*k-4*d}$", "$~m = {k*k-d}$"] },
+        { "id": "a9", "dang": "dien", "muc": 3, "tham": { "p": "8|10|12|16", "t": "1..4" }, "de": "Bức ảnh rộng {p} cm, dài {p+2} cm, chừa viền đều $x$ cm quanh bốn phía. Cả ảnh và viền có diện tích {(p+2*t)*(p+2+2*t)} cm². Viền rộng bao nhiêu xăng-ti-mét?", "pt": "({p} + 2x)({p+2} + 2x) = {(p+2*t)*(p+2+2*t)}", "dk": "x > 0", "dap": "{t}", "don_vi": "cm", "goi_y": ["Mỗi chiều tăng thêm $2x$: $~({p} + 2x)({p+2} + 2x) = {(p+2*t)*(p+2+2*t)}$", "Nhân ra, chuyển vế rồi chia cho 4: $~x^2 + {p+1}x - {t*(t+p+1)} = 0$"], "giai": ["$~({p} + 2x)({p+2} + 2x) = {(p+2*t)*(p+2+2*t)}$", "$~4x^2 + {4*p+4}x - {4*t*(t+p+1)} = 0$, chia cho 4: $~x^2 + {p+1}x - {t*(t+p+1)} = 0$", "$~delta = {p+1}^2 + 4*{t*(t+p+1)} = {(p+1+2*t)*(p+1+2*t)} = {p+1+2*t}^2$", "$~x = (-{p+1} + {p+1+2*t})/2 = {t}$ (nhận), nghiệm kia âm (loại)", "Viền rộng {t} cm."] }
+      ]
+    },
+    {
+      "id": "b",
+      "ten": "b chẵn thì gấp đôi cho gọn",
+      "giang": [
+        { "dang": "chao", "noi": "Chào em! Va li thì bé, áo thì to. Gấp đôi chiếc áo lại là vừa khít. Phương trình có số b chẵn cũng gấp đôi được như thế, tính nhẹ hẳn đi.", "bang": "$~3x^2 - 28x + 9 = 0$\n$~delta = (-28)^2 - 4*3*9 = 784 - 108 = 676$" },
+        { "xoa": true, "noi": "Hai mươi tám bình phương, rồi căn của sáu trăm bảy mươi sáu, nặng quá phải không? Giờ gấp đôi số b: một nửa của âm hai mươi tám là âm mười bốn.", "bang": "$~b = -28$\n$~phay(b) = -28/2 = -14$ (đọc là b phẩy)" },
+        { "xoa": true, "noi": "Dùng nửa ấy thay cho b thì có đen ta phẩy: b phẩy bình phương trừ a c. Em để ý, số bốn biến mất rồi.", "bang": "$~phay(delta) = phay(b)^2 - ac$" },
+        { "noi": "Công thức nghiệm cũng gọn theo. Trừ b phẩy, cộng hoặc trừ căn đen ta phẩy, rồi chỉ chia cho a, không phải hai a.", "bang": "$~x_1 = (-phay(b) + sqrt(phay(delta)))/a$, $~x_2 = (-phay(b) - sqrt(phay(delta)))/a$" },
+        { "xoa": true, "noi": "Làm lại bài trên nhé. Mười bốn bình phương trừ hai mươi bảy, còn một trăm sáu mươi chín, là mười ba bình phương. Số nhỏ, dễ tính hơn nhiều.", "bang": "$~3x^2 - 28x + 9 = 0$, $~phay(b) = -14$\n$~phay(delta) = (-14)^2 - 3*9 = 169 = 13^2$\n$~x_1 = (14 + 13)/3 = 9$\n$~x_2 = (14 - 13)/3 = 1/3$" },
+        { "xoa": true, "noi": "Đen ta phẩy chỉ bằng một phần tư đen ta, nên hai số luôn cùng dấu. Ba màu đèn giữ nguyên: dương hai nghiệm, bằng không nghiệm kép, âm vô nghiệm.", "bang": "$~delta = 4phay(delta)$\n$~676 = 4*169$" },
+        { "xoa": true, "noi": "Em thử nhé. Đen ta phẩy của phương trình này bằng bao nhiêu?", "bang": "$~x^2 - 10x + 7 = 0$", "bh": "x^2 - 10x + 7 = 0", "hoi": "phay(delta)", "chon": ["$72$", "$93$", "$18$"], "dung": 2, "khen": "Nhanh quá! Một nửa của mười là năm, hai mươi lăm trừ bảy còn mười tám.", "khen_lai": "Đúng rồi, gấp đôi số b trước đã. Em làm lại rất gọn.", "sua": ["Bảy mươi hai là đen ta thường rồi. Đề hỏi đen ta phẩy cơ mà. Em chọn lại nhé.", "Em chưa gấp đôi số b đấy. Một nửa của mười là mấy? Em chọn lại nhé.", null] },
+        { "noi": "Mười tám không phải số chính phương thì đưa thừa số ra ngoài dấu căn. Căn mười tám bằng ba căn hai. Hai nghiệm là năm cộng, trừ ba căn hai.", "bang": "$~sqrt(phay(delta)) = sqrt(18) = 3sqrt(2)$\n$~x_1 = 5 + 3sqrt(2)$, $~x_2 = 5 - 3sqrt(2)$" },
+        { "dang": "nghi", "xoa": true, "noi": "Còn khi b lẻ, như ba hay năm, thì một nửa ra số lẻ thập phân, tính lại càng rối. Vậy hai phương trình này, em dùng đen ta nào?", "bang": "$~x^2 + 5x - 3 = 0$\n$~x^2 + 6x - 3 = 0$", "cho": 4 },
+        { "noi": "Phương trình trên có b lẻ, dùng đen ta thường. Phương trình dưới có b chẵn, dùng đen ta phẩy với b phẩy bằng ba.", "bang": "$b$ lẻ: dùng $delta$. $b$ chẵn: dùng $phay(delta)$" },
+        { "xoa": true, "noi": "Lỗi hay gặp là trộn hai bộ công thức vào nhau. Đen ta phẩy thì không có số bốn, và mẫu chỉ là a. Em chép bảng này vào góc vở nhé.", "hinh": { "loai": "bang", "hang": [["Dùng", "$delta$", "$phay(delta)$"], ["Tính", "$b^2 - 4ac$", "$phay(b)^2 - ac$"], ["Chia cho", "$2a$", "$a$"]] } },
+        { "dang": "mung", "noi": "Gấp đôi số b, bỏ số bốn, mẫu còn mỗi a. Gọn như áo xếp trong va li. Đi thi mà tính được số nhỏ là đỡ sai lắm đấy. Làm bài thôi!" }
+      ],
+      "ghi_nho": ["$b$ chẵn thì dùng $~phay(b) = b/2$ và $~phay(delta) = phay(b)^2 - ac$.", "Nghiệm: $~x_1 = (-phay(b) + sqrt(phay(delta)))/a$, $~x_2 = (-phay(b) - sqrt(phay(delta)))/a$, mẫu chỉ là $a$.", "$b$ lẻ thì dùng $delta$ thường."],
+      "cau": [
+        { "id": "b1", "dang": "dien", "muc": 1, "tham": { "a": "2..5", "k": "3..9", "c": "1..6" }, "voi": ["k != 5", "a != k"], "de": "Phương trình $~{a}x^2 - {2*k}x + {c} = 0$ có $phay(b)$ bằng bao nhiêu?", "bh": "{a}x^2 - {2*k}x + {c} = 0", "hoi": "phay(b)", "dap": "-{k}", "goi_y": ["Đọc số $b$ kèm cả dấu.", "$phay(b)$ là một nửa của $b$."], "giai": ["$~b = -{2*k}$ nên $~phay(b) = -{2*k}/2 = -{k}$"] },
+        { "id": "b2", "dang": "dien", "muc": 1, "tham": { "a": "2..5", "k": "2..7", "c": "1..6" }, "de": "Tính $phay(delta)$ của phương trình $~{a}x^2 + {2*k}x - {c} = 0$", "bh": "{a}x^2 + {2*k}x - {c} = 0", "hoi": "phay(delta)", "dap": "{k*k+a*c}", "goi_y": ["$~phay(b) = {2*k}/2 = {k}$", "$~phay(delta) = phay(b)^2 - ac$, ở đây $~c = -{c}$."], "giai": ["$~phay(delta) = {k}^2 - {a}*(-{c}) = {k*k} + {a*c} = {k*k+a*c}$"] },
+        { "id": "b3", "dang": "chon", "muc": 2, "de": "Giải phương trình $~x^2 - 6x - 1 = 0$", "bh": "x^2 - 6x - 1 = 0", "dung": "$~x_1 = 3 + sqrt(10)$, $~x_2 = 3 - sqrt(10)$", "nhieu": [{ "c": "$~x_1 = -3 + sqrt(10)$, $~x_2 = -3 - sqrt(10)$", "vi": "$~phay(b) = -3$ nên $~-phay(b) = 3$." }, { "c": "$~x_1 = 3 + 2sqrt(2)$, $~x_2 = 3 - 2sqrt(2)$", "vi": "$~c = -1$ nên $~phay(delta) = 9 + 1 = 10$, không phải 8." }, { "c": "$~x_1 = 13$, $~x_2 = -7$", "vi": "Còn phải lấy căn của 10 đã." }], "goi_y": ["$~phay(b) = -3$. Tính $phay(delta)$.", "$~phay(delta) = 10$, mẫu là 1."], "giai": ["$~phay(delta) = (-3)^2 - 1*(-1) = 10 > 0$", "$~x_1 = 3 + sqrt(10)$, $~x_2 = 3 - sqrt(10)$"],
+          "khac": [{ "de": "Giải phương trình $~x^2 + 4x - 3 = 0$", "bh": "x^2 + 4x - 3 = 0", "dung": "$~x_1 = -2 + sqrt(7)$, $~x_2 = -2 - sqrt(7)$", "nhieu": [{ "c": "$~x_1 = 2 + sqrt(7)$, $~x_2 = 2 - sqrt(7)$", "vi": "$~phay(b) = 2$ nên $~-phay(b) = -2$." }, { "c": "$~x_1 = -1$, $~x_2 = -3$", "vi": "$~c = -3$ nên $~phay(delta) = 4 + 3 = 7$, không phải 1." }, { "c": "$~x_1 = 5$, $~x_2 = -9$", "vi": "Còn phải lấy căn của 7 đã." }], "goi_y": ["$~phay(b) = 2$. Tính $phay(delta)$.", "$~phay(delta) = 7$, mẫu là 1."], "giai": ["$~phay(delta) = 2^2 - 1*(-3) = 7 > 0$", "$~x_1 = -2 + sqrt(7)$, $~x_2 = -2 - sqrt(7)$"] }] },
+        { "id": "b4", "dang": "tim-loi", "muc": 2, "de": "Bạn Minh giải phương trình $~5x^2 - 14x + 8 = 0$. Tìm dòng sai", "bh": "5x^2 - 14x + 8 = 0", "dong": ["$~phay(b) = -7$", "$~phay(delta) = (-7)^2 - 5*8 = 9$, $~sqrt(phay(delta)) = 3$", "$~x_1 = (7 + 3)/(2*5) = 1$", "$~x_2 = (7 - 3)/(2*5) = 2/5$"], "sai": 2, "sua": "$~x_1 = (7 + 3)/5 = 2$, rồi $~x_2 = (7 - 3)/5 = 4/5$", "goi_y": ["Đã dùng $phay(delta)$ thì mẫu là $a$ hay $2a$?"], "giai": ["Dùng $phay(delta)$ thì mẫu chỉ là $~a = 5$.", "$~x_1 = 10/5 = 2$, $~x_2 = 4/5$"],
+          "khac": [{ "de": "Bạn Nam giải phương trình $~3x^2 + 10x + 3 = 0$. Tìm dòng sai", "bh": "3x^2 + 10x + 3 = 0", "dong": ["$~phay(b) = 5$", "$~phay(delta) = 5^2 - 4*3*3 = -11$", "$~phay(delta) < 0$ nên phương trình vô nghiệm"], "sai": 1, "sua": "$~phay(delta) = 5^2 - 3*3 = 16$, rồi $~x_1 = -1/3$, $~x_2 = -3$", "goi_y": ["Công thức $phay(delta)$ có số 4 không?"], "giai": ["$~phay(delta) = phay(b)^2 - ac = 25 - 9 = 16$", "$~x_1 = (-5 + 4)/3 = -1/3$, $~x_2 = (-5 - 4)/3 = -3$"] }] },
+        { "id": "b5", "dang": "ghep", "muc": 2, "de": "Ghép mỗi phương trình với $phay(delta)$ của nó", "bh": "ghep", "cap": [["$~x^2 + 8x + 7 = 0$", "$~phay(delta) = 9$"], ["$~2x^2 - 6x + 5 = 0$", "$~phay(delta) = -1$"], ["$~4x^2 + 4x + 1 = 0$", "$~phay(delta) = 0$"], ["$~x^2 - 2x - 15 = 0$", "$~phay(delta) = 16$"]], "goi_y": ["Lấy một nửa của $b$ rồi bình phương.", "Trừ đi $ac$, không có số 4."], "giai": ["$4^2 - 1*7 = 9$", "$(-3)^2 - 2*5 = -1$", "$2^2 - 4*1 = 0$", "$(-1)^2 - 1*(-15) = 16$"],
+          "khac": [{ "bh": "ghep", "cap": [["$~x^2 - 12x + 11 = 0$", "$~phay(delta) = 25$"], ["$~3x^2 + 2x + 1 = 0$", "$~phay(delta) = -2$"], ["$~9x^2 - 6x + 1 = 0$", "$~phay(delta) = 0$"], ["$~x^2 + 4x - 5 = 0$", "$~phay(delta) = 9$"]], "goi_y": ["Lấy một nửa của $b$ rồi bình phương.", "Trừ đi $ac$, không có số 4."], "giai": ["$(-6)^2 - 1*11 = 25$", "$1^2 - 3*1 = -2$", "$(-3)^2 - 9*1 = 0$", "$2^2 - 1*(-5) = 9$"] }] },
+        { "id": "b6", "dang": "dien", "muc": 2, "kieu": "cap", "nhan": ["Nghiệm nhỏ", "Nghiệm lớn"], "tham": { "p": "10..16", "t": "3|5|7|9" }, "voi": ["p > t + 1", "p*10 + t != 143"], "de": "Tìm hai nghiệm của phương trình $~x^2 - {2*p}x + {p*p-t*t} = 0$", "bh": "x^2 - {2*p}x + {p*p-t*t} = 0", "dap": "{p-t}; {p+t}", "goi_y": ["Số $b$ chẵn và khá to: dùng $~phay(b) = -{p}$.", "$~phay(delta) = {p*p} - {p*p-t*t} = {t*t}$"], "giai": ["$~phay(delta) = (-{p})^2 - 1*{p*p-t*t} = {t*t}$, $~sqrt(phay(delta)) = {t}$", "$~x_1 = {p} + {t} = {p+t}$", "$~x_2 = {p} - {t} = {p-t}$"] },
+        { "id": "b7", "dang": "chon", "muc": 3, "de": "Tính và thu gọn $phay(delta)$ của phương trình $~x^2 - 2(m + 1)x + m^2 = 0$", "bang": "(m + 1)^2 - m^2", "dung": "$2m + 1$", "nhieu": [{ "c": "$1$", "vi": "$(m + 1)^2 = m^2 + 2m + 1$, bạn quên $2m$." }, { "c": "$8m + 4$", "vi": "Đây là $delta$ thường, gấp 4 lần $phay(delta)$." }, { "c": "$2m^2 + 2m + 1$", "vi": "$phay(delta)$ là $phay(b)^2$ **trừ** $ac$." }], "goi_y": ["$~phay(b) = -(m + 1)$, còn $~c = m^2$.", "$~phay(delta) = (m + 1)^2 - m^2$. Khai triển rồi thu gọn."], "giai": ["$~phay(b) = -(m + 1)$", "$(m + 1)^2 - m^2 = m^2 + 2m + 1 - m^2$", "$= 2m + 1$"],
+          "khac": [{ "de": "Tính và thu gọn $phay(delta)$ của phương trình $~x^2 + 2(m - 3)x + m^2 = 0$", "bang": "(m - 3)^2 - m^2", "dung": "$9 - 6m$", "nhieu": [{ "c": "$-9$", "vi": "$(m - 3)^2 = m^2 - 6m + 9$, bạn quên $-6m$." }, { "c": "$36 - 24m$", "vi": "Đây là $delta$ thường, gấp 4 lần $phay(delta)$." }, { "c": "$2m^2 - 6m + 9$", "vi": "$phay(delta)$ là $phay(b)^2$ **trừ** $ac$." }], "goi_y": ["$~phay(b) = m - 3$, còn $~c = m^2$.", "$~phay(delta) = (m - 3)^2 - m^2$. Khai triển rồi thu gọn."], "giai": ["$~phay(b) = m - 3$", "$(m - 3)^2 - m^2 = m^2 - 6m + 9 - m^2$", "$= 9 - 6m$"] }] },
+        { "id": "b8", "dang": "dien", "muc": 3, "tham": { "k": "2..6", "d": "1..5" }, "voi": ["k*k - d > 1"], "de": "Tìm số nguyên $m$ **lớn nhất** để phương trình $~x^2 - {2*k}x + m + {d} = 0$ có hai nghiệm phân biệt", "bh": "x^2 - {2*k}x + m + {d} = 0 | delta > 0", "hoi": "max", "dap": "{k*k-d-1}", "truoc": "m =", "goi_y": ["$~phay(b) = -{k}$, còn $c$ là cả cụm $m + {d}$.", "Cần $~phay(delta) > 0$, tức là $~{k*k} - (m + {d}) > 0$."], "giai": ["$~phay(delta) = {k*k} - (m + {d}) = {k*k-d} - m$", "Có hai nghiệm phân biệt khi $~{k*k-d} - m > 0$, tức là $~m < {k*k-d}$", "Số nguyên lớn nhất bé hơn {k*k-d} là {k*k-d-1}."] }
+      ]
+    },
+    {
+      "id": "c",
+      "ten": "Parabol gặp đường thẳng",
+      "giang": [
+        { "dang": "chao", "noi": "Chào em! Con sông uốn cong hình parabol, con đường thì thẳng tắp chạy qua. Theo em, phải xây mấy cây cầu?", "cho": 4, "hinh": { "loai": "toado", "x": [-3, 3], "y": [0, 5], "duong": [{ "ham": "x^2", "nhan": "$~y = x^2$", "tai": -2, "ben": "trai" }, { "ham": "x + 2", "nhan": "$~y = x + 2$", "tai": 3, "ben": "phai" }] } },
+        { "xoa": true, "noi": "Hai cây cầu, ở hai chỗ đường cắt sông. Nhưng nếu không có hình vẽ, hoặc chỗ cắt không rơi vào mắt lưới, thì làm sao biết?", "hinh": { "loai": "toado", "x": [-3, 3], "y": [0, 5], "diem": [{ "x": "-1", "y": "1" }, { "x": "2", "y": "4" }], "duong": [{ "ham": "x^2", "nhan": "$~y = x^2$", "tai": -2, "ben": "trai" }, { "ham": "x + 2", "nhan": "$~y = x + 2$", "tai": 3, "ben": "phai" }] } },
+        { "xoa": true, "noi": "Ở chỗ gặp nhau, hai đường có cùng x và cùng y. Vậy hai biểu thức của y phải bằng nhau. Ta gọi đó là phương trình hoành độ giao điểm.", "bang": "$~x^2 = x + 2$\n$~x^2 - x - 2 = 0$" },
+        { "noi": "Phương trình bậc hai rồi, có chìa khoá đen ta trong tay. Đen ta bằng chín, hai nghiệm là hai và âm một.", "bang": "$~delta = (-1)^2 - 4*1*(-2) = 9$\n$~x_1 = (1 + 3)/2 = 2$, $~x_2 = (1 - 3)/2 = -1$" },
+        { "xoa": true, "noi": "Mới có hoành độ thôi, phải tính nốt tung độ. Thay vào đường thẳng cho nhẹ: hai cộng hai bằng bốn, âm một cộng hai bằng một.", "bang": "$~x = 2$ thì $~y = 2 + 2 = 4$\n$~x = -1$ thì $~y = -1 + 2 = 1$\nHai giao điểm: $(2; 4)$ và $(-1; 1)$" },
+        { "dang": "nghi", "xoa": true, "noi": "Vậy số cây cầu chính là số nghiệm. Em thử nghĩ xem: khi đen ta bằng không thì hai đường gặp nhau kiểu gì?", "bang": "$~delta = 0$: một nghiệm\nHình vẽ trông thế nào?", "cho": 4 },
+        { "xoa": true, "noi": "Chúng chạm nhẹ vào nhau tại đúng một điểm, rồi mỗi đường đi một hướng. Người ta nói đường thẳng tiếp xúc với parabol.", "hinh": { "loai": "toado", "x": [-3, 3], "y": [-1, 4], "diem": [{ "x": "1", "y": "1" }], "duong": [{ "ham": "x^2", "nhan": "$~y = x^2$", "tai": -2, "ben": "trai" }, { "ham": "2x - 1", "nhan": "$~y = 2x - 1$", "tai": 2, "ben": "phai" }] } },
+        { "xoa": true, "noi": "Ba màu đèn lại dùng được ở đây. Xanh thì cắt tại hai điểm, vàng thì tiếp xúc, đỏ thì không gặp nhau, khỏi xây cầu.", "bang": "$~delta > 0$: hai điểm chung\n$~delta = 0$: tiếp xúc, một điểm chung\n$~delta < 0$: không có điểm chung" },
+        { "xoa": true, "noi": "Tới lượt em. Hai đường này có mấy điểm chung?", "bang": "$~y = x^2$ và $~y = 4x - 4$", "bh": "x^2 = 4x - 4", "chon": ["Hai điểm chung", "Một điểm chung", "Không có điểm chung"], "dung": 1, "khen": "Chính xác! Đen ta bằng không, đường thẳng chỉ chạm nhẹ vào parabol.", "khen_lai": "Em lập lại phương trình rồi tính đen ta, vậy là đi đúng đường.", "sua": ["Em lập phương trình rồi tính đen ta xem, có dương thật không? Em chọn lại nhé.", null, "Bốn bình phương là mười sáu, trừ đi mười sáu nữa. Đen ta âm hay bằng không? Em chọn lại nhé."] },
+        { "xoa": true, "noi": "Viết vào vở thì nêu rõ tên phương trình. Parabol thường kí hiệu là chữ pê hoa trong ngoặc, đường thẳng là chữ đê trong ngoặc.", "bang": "Phương trình hoành độ giao điểm của (P) và (d):\n$~x^2 = x + 2$" },
+        { "xoa": true, "noi": "Lỗi hay mất điểm nhất: tìm được x rồi dừng bút. Đề hỏi toạ độ giao điểm thì phải có cả x lẫn y, và viết thành cặp.", "bang": "$~x_1 = 2$, $~x_2 = -1$ ✗ chưa xong\n$(2; 4)$ và $(-1; 1)$ ✓" },
+        { "dang": "mung", "noi": "Bài này gần như năm nào đề thi vào lớp mười cũng hỏi. Làm vài câu cho quen, rồi thầy đưa một bài để em viết trọn vẹn vào vở nhé!" }
+      ],
+      "ghi_nho": ["Giao điểm của parabol và đường thẳng: cho hai vế $y$ **bằng nhau**, giải phương trình bậc hai.", "$~delta > 0$: hai điểm chung; $~delta = 0$: tiếp xúc; $~delta < 0$: không có điểm chung.", "Có $x$ rồi phải tính **cả $y$**, thay vào đường thẳng cho nhẹ."],
+      "cau": [
+        { "id": "c1", "dang": "chon", "muc": 1, "de": "Phương trình hoành độ giao điểm của parabol $~y = 2x^2$ và đường thẳng $~y = 3x + 5$ là phương trình nào?", "bh": "2x^2 = 3x + 5", "dung": "$~2x^2 - 3x - 5 = 0$", "nhieu": [{ "c": "$~2x^2 + 3x + 5 = 0$", "vi": "Chuyển vế thì $3x$ và 5 đều phải đổi dấu." }, { "c": "$~2x^2 - 3x + 5 = 0$", "vi": "Số 5 chuyển vế cũng phải đổi dấu." }, { "c": "$~2x^2 + 3x - 5 = 0$", "vi": "$3x$ chuyển vế cũng phải đổi dấu." }], "goi_y": ["Cho hai biểu thức của $y$ bằng nhau.", "Chuyển hết sang vế trái, nhớ đổi dấu."], "giai": ["$~2x^2 = 3x + 5$", "$~2x^2 - 3x - 5 = 0$"],
+          "khac": [{ "de": "Phương trình hoành độ giao điểm của parabol $~y = -x^2$ và đường thẳng $~y = 4x - 1$ là phương trình nào?", "bh": "-x^2 = 4x - 1", "dung": "$~x^2 + 4x - 1 = 0$", "nhieu": [{ "c": "$~x^2 - 4x + 1 = 0$", "vi": "Chuyển $-x^2$ sang vế phải được $x^2 + 4x - 1$, không đổi dấu $4x$." }, { "c": "$~x^2 + 4x + 1 = 0$", "vi": "Số $-1$ đứng yên ở vế phải nên giữ nguyên dấu." }, { "c": "$~x^2 - 4x - 1 = 0$", "vi": "$4x$ đứng yên ở vế phải nên giữ nguyên dấu." }], "goi_y": ["Cho hai biểu thức của $y$ bằng nhau.", "Chuyển $-x^2$ sang vế phải thì thành $x^2$."], "giai": ["$~-x^2 = 4x - 1$", "$~0 = x^2 + 4x - 1$, tức là $~x^2 + 4x - 1 = 0$"] }] },
+        { "id": "c2", "dang": "dien", "muc": 1, "tham": { "b": "2..5", "c": "1..9", "x": "2..6" }, "voi": ["b != c"], "de": "Đường thẳng $~y = {b}x + {c}$ cắt một parabol tại điểm có hoành độ {x}. Tung độ của điểm ấy là số nào?", "pt": "x = {b}*{x} + {c}", "dap": "{b*x+c}", "goi_y": ["Giao điểm nằm trên cả hai đường. Thay hoành độ vào đường thẳng là xong."], "giai": ["Thay hoành độ {x} vào đường thẳng: ${b}*{x} + {c} = {b*x+c}$"] },
+        { "id": "c3", "dang": "dien", "muc": 2, "kieu": "cap", "nhan": ["Hoành độ nhỏ", "Hoành độ lớn"], "tham": { "p": "1..4", "q": "3..7" }, "voi": ["q - p > 1"], "de": "Parabol $~y = x^2$ cắt đường thẳng $~y = {q-p}x + {p*q}$ tại hai điểm. Tìm hoành độ của hai điểm ấy", "bh": "x^2 = {q-p}x + {p*q}", "dap": "-{p}; {q}", "goi_y": ["$~x^2 = {q-p}x + {p*q}$, chuyển hết về vế trái.", "$~delta = {(q-p)*(q-p)} + {4*p*q} = {(p+q)*(p+q)}$"], "giai": ["$~x^2 - {q-p}x - {p*q} = 0$", "$~delta = (-{q-p})^2 - 4*1*(-{p*q}) = {(p+q)*(p+q)}$, $~sqrt(delta) = {p+q}$", "$~x_1 = ({q-p} + {p+q})/2 = {q}$, $~x_2 = ({q-p} - {p+q})/2 = -{p}$"] },
+        { "id": "c4", "dang": "chon", "muc": 2, "de": "Tìm toạ độ giao điểm của parabol $~y = x^2$ và đường thẳng $~y = -x + 6$", "bh": "x^2 = -x + 6", "hoi": "diem: -x + 6", "dung": "$(2; 4)$ và $(-3; 9)$", "nhieu": [{ "c": "$(-2; 4)$ và $(3; 9)$", "vi": "Thử $~x = 3$ vào đường thẳng: $-3 + 6 = 3$, không phải 9." }, { "c": "$(2; -3)$", "vi": "2 và $-3$ là hai hoành độ của hai điểm khác nhau." }, { "c": "$(2; 4)$ và $(-3; 3)$", "vi": "Khi $~x = -3$ thì $~y = -(-3) + 6 = 9$." }], "goi_y": ["$~x^2 = -x + 6$, tức là $~x^2 + x - 6 = 0$", "Tìm hai số $x$ rồi thay vào đường thẳng để có $y$."], "giai": ["$~x^2 + x - 6 = 0$, $~delta = 1 + 24 = 25$", "$~x_1 = 2$, $~x_2 = -3$", "Khi $x$ bằng 2: $-2 + 6 = 4$. Khi $x$ bằng $-3$: $3 + 6 = 9$.", "Hai giao điểm: $(2; 4)$ và $(-3; 9)$"],
+          "khac": [{ "de": "Tìm toạ độ giao điểm của parabol $~y = x^2$ và đường thẳng $~y = 3x + 4$", "bh": "x^2 = 3x + 4", "hoi": "diem: 3x + 4", "dung": "$(4; 16)$ và $(-1; 1)$", "nhieu": [{ "c": "$(-4; 16)$ và $(1; 1)$", "vi": "Thử $~x = 1$ vào đường thẳng: $3 + 4 = 7$, không phải 1." }, { "c": "$(4; -1)$", "vi": "4 và $-1$ là hai hoành độ của hai điểm khác nhau." }, { "c": "$(4; 16)$ và $(-1; 7)$", "vi": "Khi $~x = -1$ thì $~y = 3*(-1) + 4 = 1$." }], "goi_y": ["$~x^2 = 3x + 4$, tức là $~x^2 - 3x - 4 = 0$", "Tìm hai số $x$ rồi thay vào đường thẳng để có $y$."], "giai": ["$~x^2 - 3x - 4 = 0$, $~delta = 9 + 16 = 25$", "$~x_1 = 4$, $~x_2 = -1$", "Khi $x$ bằng 4: $3*4 + 4 = 16$. Khi $x$ bằng $-1$: $3*(-1) + 4 = 1$.", "Hai giao điểm: $(4; 16)$ và $(-1; 1)$"] }] },
+        { "id": "c5", "dang": "chon", "muc": 2, "de": "Parabol $~y = x^2$ và đường thẳng $~y = 2x - 3$ có mấy điểm chung?", "bh": "x^2 = 2x - 3", "dung": "Không có điểm chung", "nhieu": [{ "c": "Một điểm chung", "vi": "$phay(delta)$ khác 0 nên không tiếp xúc." }, { "c": "Hai điểm chung", "vi": "$~phay(delta) = 1 - 3 = -2$, là số âm." }], "goi_y": ["Lập phương trình $~x^2 - 2x + 3 = 0$.", "Tính $phay(delta)$ rồi nhìn dấu."], "giai": ["$~x^2 - 2x + 3 = 0$", "$~phay(delta) = (-1)^2 - 1*3 = -2 < 0$: vô nghiệm", "Hai đường không có điểm chung."],
+          "khac": [{ "de": "Parabol $~y = -x^2$ và đường thẳng $~y = 6x + 9$ có mấy điểm chung?", "bh": "-x^2 = 6x + 9", "dung": "Một điểm chung", "nhieu": [{ "c": "Không có điểm chung", "vi": "$~phay(delta) = 9 - 9 = 0$, phương trình vẫn có nghiệm kép." }, { "c": "Hai điểm chung", "vi": "$~phay(delta) = 0$ nên chỉ có một nghiệm." }], "goi_y": ["Lập phương trình $~x^2 + 6x + 9 = 0$.", "Tính $phay(delta)$ rồi nhìn dấu."], "giai": ["$~x^2 + 6x + 9 = 0$", "$~phay(delta) = 3^2 - 1*9 = 0$: nghiệm kép", "Đường thẳng tiếp xúc với parabol, chỉ có một điểm chung."] }] },
+        { "id": "c6", "dang": "sap-xep", "muc": 2, "de": "Xếp các bước tìm toạ độ giao điểm của parabol $~y = x^2$ và đường thẳng $~y = 5x - 6$", "bh": "x^2 = 5x - 6", "buoc": ["Phương trình hoành độ giao điểm: $~x^2 = 5x - 6$", "$~x^2 - 5x + 6 = 0$, $~delta = 25 - 24 = 1$", "$~x_1 = 3$, $~x_2 = 2$", "Thay vào đường thẳng, hai tung độ là 9 và 4", "Hai giao điểm là $(3; 9)$ và $(2; 4)$"], "goi_y": ["Bắt đầu bằng việc cho hai biểu thức của $y$ bằng nhau.", "Có hoành độ rồi mới tính được tung độ."], "giai": ["Lập phương trình, giải ra $x$, thay vào tìm $y$, rồi viết thành cặp."],
+          "khac": [{ "de": "Xếp các bước tìm toạ độ giao điểm của parabol $~y = x^2$ và đường thẳng $~y = 4x + 5$", "bh": "x^2 = 4x + 5", "buoc": ["Phương trình hoành độ giao điểm: $~x^2 = 4x + 5$", "$~x^2 - 4x - 5 = 0$, $~phay(delta) = 4 + 5 = 9$", "$~x_1 = 5$, $~x_2 = -1$", "Thay vào đường thẳng, hai tung độ là 25 và 1", "Hai giao điểm là $(5; 25)$ và $(-1; 1)$"], "goi_y": ["Bắt đầu bằng việc cho hai biểu thức của $y$ bằng nhau.", "Có hoành độ rồi mới tính được tung độ."], "giai": ["Lập phương trình, giải ra $x$, thay vào tìm $y$, rồi viết thành cặp."] }] },
+        { "id": "c7", "dang": "dien", "muc": 3, "tham": { "a": "2..5", "k": "1..4" }, "voi": ["a*k*k <= 40"], "de": "Tìm $m$ để đường thẳng $~y = {2*a*k}x + m$ tiếp xúc với parabol $~y = {a}x^2$", "bh": "{a}x^2 - {2*a*k}x - m = 0 | delta = 0", "dap": "-{a*k*k}", "truoc": "m =", "goi_y": ["Phương trình hoành độ giao điểm: $~{a}x^2 - {2*a*k}x - m = 0$", "Tiếp xúc khi $~phay(delta) = 0$. Chú ý $~c = -m$."], "giai": ["$~{a}x^2 - {2*a*k}x - m = 0$", "$~phay(delta) = (-{a*k})^2 - {a}*(-m) = {a*a*k*k} + {a}m$", "Tiếp xúc khi $~phay(delta) = 0$: $~{a}m = -{a*a*k*k}$, nên $~m = -{a*k*k}$"] },
+        { "id": "c8", "dang": "dien", "muc": 3, "tham": { "p": "1..4", "q": "3..7" }, "voi": ["q - p > 1"], "de": "Parabol $~y = x^2$ cắt đường thẳng $~y = {q-p}x + {p*q}$ tại hai điểm $A$ và $B$. Tính tổng hai tung độ của $A$ và $B$", "bh": "x^2 = {q-p}x + {p*q}", "hoi": "x_1^2 + x_2^2", "dap": "{p*p+q*q}", "goi_y": ["Tìm hai hoành độ trước: $~x^2 - {q-p}x - {p*q} = 0$", "Hai điểm nằm trên $~y = x^2$, nên tung độ là bình phương của hoành độ."], "giai": ["$~x^2 - {q-p}x - {p*q} = 0$, $~delta = {(p+q)*(p+q)}$", "$~x_1 = {q}$, $~x_2 = -{p}$", "Hai tung độ là ${q}^2 = {q*q}$ và $(-{p})^2 = {p*p}$", "Tổng: ${q*q} + {p*p} = {p*p+q*q}$"] }
+      ],
+      "viet": {
+        "toan": true,
+        "phan": [
+          {
+            "ten": "Lời giải",
+            "khung": [
+              {
+                "ten": "Phương trình hoành độ giao điểm",
+                "viec": "Cho hai biểu thức của $y$ bằng nhau, rồi chuyển hết về một vế.",
+                "dau": "Phương trình hoành độ giao điểm của (P) và (d) là ..."
+              },
+              {
+                "ten": "Giải phương trình",
+                "viec": "Tính $delta$ hoặc $phay(delta)$, nhìn dấu, rồi tính hai nghiệm.",
+                "dau": "Ta có $~delta = ...$. Phương trình có hai nghiệm phân biệt ..."
+              },
+              {
+                "ten": "Tìm tung độ",
+                "viec": "Thay từng hoành độ vào (d) hoặc (P).",
+                "dau": "Với $~x = ...$ thì $~y = ...$"
+              },
+              {
+                "ten": "Kết luận",
+                "viec": "Viết mỗi giao điểm thành một cặp số.",
+                "dau": "Vậy (P) và (d) cắt nhau tại hai điểm ..."
+              }
+            ],
+            "goi_y": [
+              "Chuyển vế nhớ đổi dấu, rồi đọc $a$, $b$, $c$ kèm cả dấu.",
+              "Số $b$ chẵn thì dùng $phay(delta)$ cho số nhỏ.",
+              "Thay hoành độ vào đường thẳng thường nhẹ hơn thay vào parabol."
+            ]
+          }
+        ],
+        "soat": [
+          "Em đã thử từng điểm vào **cả hai** hàm số, thấy đều đúng",
+          "Em đã viết đủ **hai điểm**, mỗi điểm có hoành độ trước, tung độ sau",
+          "Bài có câu \"Vậy ...\" ở cuối"
+        ],
+        "muc": [
+          {
+            "ten": "Lập phương trình",
+            "diem": 0.5,
+            "dat": "Viết đúng phương trình cho hai biểu thức của $y$ bằng nhau và chuyển vế đúng dấu. Đúng dòng đầu mà chuyển vế sai dấu thì cho một nửa.",
+            "chua": "Chưa cho hai biểu thức của $y$ bằng nhau.",
+            "khen": "Con lập đúng phương trình hoành độ giao điểm.",
+            "sua": "Con cho hai biểu thức của y bằng nhau, rồi chuyển từng số, nhớ đổi dấu.",
+            "sua_ngan": "bước lập phương trình"
+          },
+          {
+            "ten": "Giải phương trình",
+            "diem": 1,
+            "dat": "Có tính delta (hoặc delta phẩy) và ra đúng hai nghiệm. Con giải bằng cách khác, như đưa về tích, mà đúng thì vẫn đạt. Đúng cách mà tính nhầm một chỗ, hoặc phương trình ở trên sai nhưng giải đúng cách, thì cho một nửa.",
+            "chua": "Chỉ ghi nghiệm bấm từ máy, hoặc dùng sai công thức.",
+            "khen": "Con tính delta và hai nghiệm rất cẩn thận.",
+            "sua": "Con viết rõ a, b, c kèm dấu rồi tính lại delta từng bước.",
+            "sua_ngan": "chỗ tính delta và nghiệm"
+          },
+          {
+            "ten": "Tìm tung độ",
+            "diem": 0.5,
+            "dat": "Có thay cả hai hoành độ và tính đúng hai tung độ. Đúng một điểm thì cho một nửa.",
+            "chua": "Dừng ở hoành độ, không tính tung độ.",
+            "khen": "Con không quên tính tung độ của cả hai điểm.",
+            "sua": "Tìm được x rồi, con thay vào đường thẳng để tính nốt y.",
+            "sua_ngan": "bước tính tung độ"
+          },
+          {
+            "ten": "Kết luận, trình bày",
+            "diem": 0.5,
+            "dat": "Có câu kết luận nêu hai điểm, viết hoành độ trước. Mỗi bước một dòng, dễ đọc. Số ở trên có tính sai thì phần này vẫn được điểm.",
+            "chua": "Quên câu kết luận, hoặc viết hai hoành độ thành một điểm.",
+            "khen": "Con kết luận rõ ràng, trình bày gọn.",
+            "sua": "Con viết thêm câu \"Vậy\" nêu đủ hai điểm, mỗi điểm là một cặp số.",
+            "sua_ngan": "câu kết luận"
+          }
+        ],
+        "uu_tien": [
+          1,
+          0,
+          2,
+          3
+        ],
+        "de": [
+          {
+            "hoi": "Bài thứ nhất",
+            "doc": "Tìm toạ độ giao điểm của parabol (P): $~y = x^2$ và đường thẳng (d): $~y = 2x + 3$.",
+            "bh": "x^2 = 2x + 3",
+            "phe": [
+              {
+                "ten": "Bài giải",
+                "mau": [
+                  [
+                    "Phương trình hoành độ giao điểm của (P) và (d) là $~x^2 = 2x + 3$ hay $~x^2 - 2x - 3 = 0$.",
+                    "Ta có $~phay(delta) = (-1)^2 - 1*(-3) = 4 > 0$.\nPhương trình có hai nghiệm phân biệt $~x_1 = 1 + 2 = 3$, $~x_2 = 1 - 2 = -1$.",
+                    "Với $~x = 3$ thì $y$ bằng $2*3 + 3 = 9$.\nVới $~x = -1$ thì $y$ bằng $2*(-1) + 3 = 1$.",
+                    "Vậy (P) và (d) cắt nhau tại hai điểm $(3; 9)$ và $(-1; 1)$."
+                  ]
+                ]
+              }
+            ]
+          },
+          {
+            "hoi": "Bài thứ hai",
+            "doc": "Tìm toạ độ giao điểm của parabol (P): $~y = 2x^2$ và đường thẳng (d): $~y = 3x + 2$.",
+            "bh": "2x^2 = 3x + 2",
+            "phe": [
+              {
+                "ten": "Bài giải",
+                "mau": [
+                  [
+                    "Phương trình hoành độ giao điểm của (P) và (d) là $~2x^2 = 3x + 2$ hay $~2x^2 - 3x - 2 = 0$.",
+                    "Ta có $~delta = (-3)^2 - 4*2*(-2) = 25 > 0$.\nPhương trình có hai nghiệm phân biệt $~x_1 = (3 + 5)/4 = 2$, $~x_2 = (3 - 5)/4 = -1/2$.",
+                    "Với $~x = 2$ thì $y$ bằng $3*2 + 2 = 8$.\nVới $~x = -1/2$ thì $y$ bằng $3*(-1/2) + 2 = 1/2$.",
+                    "Vậy (P) và (d) cắt nhau tại hai điểm $(2; 8)$ và $(-1/2; 1/2)$."
+                  ]
+                ]
+              }
+            ]
+          },
+          {
+            "hoi": "Bài thứ ba",
+            "doc": "Tìm toạ độ giao điểm của parabol (P): $~y = -x^2$ và đường thẳng (d): $~y = x - 6$.",
+            "bh": "-x^2 = x - 6",
+            "phe": [
+              {
+                "ten": "Bài giải",
+                "mau": [
+                  [
+                    "Phương trình hoành độ giao điểm của (P) và (d) là $~-x^2 = x - 6$ hay $~x^2 + x - 6 = 0$.",
+                    "Ta có $~delta = 1^2 - 4*1*(-6) = 25 > 0$.\nPhương trình có hai nghiệm phân biệt $~x_1 = (-1 + 5)/2 = 2$, $~x_2 = (-1 - 5)/2 = -3$.",
+                    "Với $~x = 2$ thì $y$ bằng $2 - 6 = -4$.\nVới $~x = -3$ thì $y$ bằng $-3 - 6 = -9$.",
+                    "Vậy (P) và (d) cắt nhau tại hai điểm $(2; -4)$ và $(-3; -9)$."
+                  ]
+                ]
+              }
+            ]
+          },
+          {
+            "hoi": "Bài thứ tư",
+            "doc": "Tìm toạ độ giao điểm của parabol (P): $~y = x^2/2$ và đường thẳng (d): $~y = x + 4$.",
+            "bh": "x^2/2 = x + 4",
+            "phe": [
+              {
+                "ten": "Bài giải",
+                "mau": [
+                  [
+                    "Phương trình hoành độ giao điểm của (P) và (d) là $~x^2/2 = x + 4$ hay $~x^2 - 2x - 8 = 0$.",
+                    "Ta có $~phay(delta) = (-1)^2 - 1*(-8) = 9 > 0$.\nPhương trình có hai nghiệm phân biệt $~x_1 = 1 + 3 = 4$, $~x_2 = 1 - 3 = -2$.",
+                    "Với $~x = 4$ thì $y$ bằng $4 + 4 = 8$.\nVới $~x = -2$ thì $y$ bằng $-2 + 4 = 2$.",
+                    "Vậy (P) và (d) cắt nhau tại hai điểm $(4; 8)$ và $(-2; 2)$."
+                  ]
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    }
+  ]
+}

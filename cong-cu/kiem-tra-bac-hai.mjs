@@ -7,6 +7,7 @@
 //   "bh": "ham: 3x^2"                            hàm số y = ax²: máy xét "Khi x = 2 thì y = 12", điểm A(1; 3) thuộc hay không thuộc đồ thị; "ham: ax^2" là chưa biết a
 //   "bh": "ham"                                  câu ghép hàm số với giá trị của y (đề có x = -2), hay câu chọn hàm số có dạng y = ax²
 //   "hoi": "x_1^2 + x_2^2"    điều đề hỏi, viết theo a, b, c, delta, phay(delta), phay(b), x_1 (nghiệm nhỏ), x_2 (nghiệm lớn), S, P, n (số nghiệm)
+//                             "diem: -x + 6" là câu chọn toạ độ các giao điểm
 //                             câu có m: để trống là hỏi m, hoặc dem, tong, max, min trên các số m nguyên
 // Rồi mọi dòng gợi ý, lời giải, bước giải có Δ, x₁, x₂, x đều được thay số vào mà xét. Câu lời văn dùng "pt" thì phần kiem-tra-bpt.mjs lo đáp số, ở đây chỉ xét thêm các dòng tính Δ.
 import { bang, boQua, cacBien, chia, cong, dau, doc, dungKhong, nhan, ps, raChuoi, soSanh, tinh, tru } from '../app/cong-thuc.js';
@@ -70,7 +71,7 @@ function dongSai(s, tt) {
 const dao = (e, tt) => (tt.dao && e.x_1 ? { ...e, x_1: e.x_2, x_2: e.x_1 } : e);
 
 // Một lựa chọn, một vế ghép, một ý có nói đúng về phương trình e không. null là không xét được
-const NOI = [[/vô nghiệm|không có nghiệm|không có số nào|không có số \$x\$ nào/i, (e) => !e.nghiem.length], [/nghiệm kép|một nghiệm duy nhất|đúng một nghiệm/i, (e) => e.nghiem.length === 1], [/hai nghiệm phân biệt|có hai nghiệm|hai nghiệm trái dấu/i, (e) => e.nghiem.length === 2], [/trái dấu/i, (e) => e.nghiem.length === 2 && dau(e.P) < 0], [/cùng dấu/i, (e) => e.nghiem.length > 0 && dau(e.P) > 0], [/cùng (?:là số )?dương|đều dương/i, (e) => e.nghiem.length > 0 && dau(e.P) > 0 && dau(e.S) > 0], [/cùng (?:là số )?âm|đều âm/i, (e) => e.nghiem.length > 0 && dau(e.P) > 0 && dau(e.S) < 0]];
+const NOI = [[/không có điểm chung|không có điểm nào|vô nghiệm|không có nghiệm|không có số nào|không có số \$x\$ nào/i, (e) => !e.nghiem.length], [/một điểm chung|tiếp xúc|nghiệm kép|một nghiệm duy nhất|đúng một nghiệm/i, (e) => e.nghiem.length === 1], [/hai điểm chung|hai nghiệm phân biệt|có hai nghiệm|hai nghiệm trái dấu/i, (e) => e.nghiem.length === 2], [/trái dấu/i, (e) => e.nghiem.length === 2 && dau(e.P) < 0], [/cùng dấu/i, (e) => e.nghiem.length > 0 && dau(e.P) > 0], [/cùng (?:là số )?dương|đều dương/i, (e) => e.nghiem.length > 0 && dau(e.P) > 0 && dau(e.S) > 0], [/cùng (?:là số )?âm|đều âm/i, (e) => e.nghiem.length > 0 && dau(e.P) > 0 && dau(e.S) < 0]];
 function noiDung2(s, e, an) {
   const kq = [], v = [];
   if (!e.nghiem) return null;
@@ -168,6 +169,8 @@ export function soatBacHai(c, loi) {
     if (hoi.length !== d.length || !hoi.every((h, i) => bang(h, d[i]))) loi(`đáp số ${c.dap} khác ${hoi.map(raChuoi).join('; ')}`);
     return true;
   }
+  const diem = /^diem:(.+)$/.exec(c.hoi || '');      // toạ độ các giao điểm, y tính theo biểu thức ghi sau "diem:"
+  if (diem && c.dang === 'chon') { [c.dung, ...c.nhieu.map(noiDung)].forEach((s, i) => { const d = [...s.matchAll(DIEM)].map((m) => [tinh(m[1]), tinh(m[2])]), v = d.length === goc.nghiem.length && cung(d.map(([u]) => u), goc.nghiem) && d.every(([u, y]) => bang(tinh(diem[1], { [an]: u }), y)); if (v !== (i === 0)) loi(`lựa chọn "${s}" ${i ? 'cũng đúng' : 'KHÔNG đúng'}, hoành độ là ${chu(goc.nghiem)}`); }); return true; }
   if (c.dang === 'chon') {
     const nguoc = /\*\*(?:không|sai)\*\*/i.test(c.de), h = c.hoi && tinh(c.hoi, goc), v = [c.dung, ...c.nhieu.map(noiDung)].map((s) => [s, h ? ((x) => x && bang(x, h))(giaTriChu(s)) : noiDung2(s, goc, an)]);
     if (v[0][1] === null) return false;

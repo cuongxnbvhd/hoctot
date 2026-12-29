@@ -159,7 +159,7 @@
           {
             "ten": "Giải phương trình",
             "diem": 1,
-            "dat": "Có tính delta (hoặc delta phẩy) và ra đúng hai nghiệm. Delta gấp bốn lần delta phẩy nên số có thể khác bài mẫu. Đổi chỗ hai nghiệm, viết $-0,5$ thay cho $-1/2$, hay đưa về tích mà đúng thì vẫn đạt. Đúng cách mà tính nhầm một chỗ, hoặc phương trình ở trên sai nhưng giải đúng cách, thì cho một nửa.",
+            "dat": "Có tính delta (hoặc delta phẩy) và ra đúng hai nghiệm. Delta gấp bốn lần delta phẩy nên số có thể khác bài mẫu. Đổi chỗ hai nghiệm, viết $-0,5$ thay cho $-1/2$, nhẩm nghiệm có viết lí do, hay đưa về tích mà đúng thì vẫn đạt. Đúng cách mà tính nhầm một chỗ, hoặc phương trình ở trên sai nhưng giải đúng cách, thì cho một nửa.",
             "chua": "Chỉ ghi nghiệm bấm từ máy, hoặc dùng sai công thức.",
             "khen": "Con tính delta và hai nghiệm rất cẩn thận.",
             "sua": "Con viết rõ a, b, c kèm dấu rồi tính lại delta từng bước.",

@@ -150,7 +150,7 @@
           {
             "ten": "Lập phương trình",
             "diem": 0.5,
-            "dat": "Viết đúng phương trình cho hai biểu thức của $y$ bằng nhau và chuyển vế đúng dấu. Đúng dòng đầu mà chuyển vế sai dấu thì cho một nửa.",
+            "dat": "Viết đúng phương trình cho hai biểu thức của $y$ bằng nhau và chuyển vế đúng dấu. Đúng dòng đầu mà chuyển vế sai dấu thì cho một nửa. Con viết khác bài mẫu, như đổi dấu cả phương trình hay chưa nhân bỏ mẫu, vẫn được: thay hai hoành độ ở bài mẫu vào, hai vế bằng nhau là đúng.",
             "chua": "Chưa cho hai biểu thức của $y$ bằng nhau.",
             "khen": "Con lập đúng phương trình hoành độ giao điểm.",
             "sua": "Con cho hai biểu thức của y bằng nhau, rồi chuyển từng số, nhớ đổi dấu.",

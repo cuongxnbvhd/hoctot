@@ -112,7 +112,7 @@
           {
             "ten": "Gọi ẩn, điều kiện",
             "diem": 0.5,
-            "dat": "Nói rõ $x$ là gì, có đơn vị và điều kiện. Con gọi ẩn khác bài mẫu mà đúng thì vẫn đạt. Bài gói quà, viết $x > 0$ cũng đạt. Bài đi rồi về, gọi vận tốc lúc đi là $x$ thì phải có $x > 4$, chỉ viết $x > 0$ thì cho một nửa; gọi lúc về là $x$ thì $x > 0$ là đủ. Bài làm chung, gọi đội một là $x$ thì $x > 0$ hay $x > 12$ đều đạt; gọi đội hai là $x$ thì phải có $x > 10$ hay $x > 12$. Quên điều kiện thì cho một nửa.",
+            "dat": "Nói rõ $x$ là gì, có đơn vị và điều kiện. Con gọi ẩn khác bài mẫu mà đúng thì vẫn đạt. Bài hai xe, gọi xe nhanh là $x$ thì phải có $x > 15$. Bài gói quà, viết $x > 0$ cũng đạt. Bài đi rồi về, gọi vận tốc lúc đi là $x$ thì phải có $x > 4$, chỉ viết $x > 0$ thì cho một nửa; gọi lúc về là $x$ thì $x > 0$ là đủ. Bài làm chung, gọi đội một là $x$ thì $x > 0$ hay $x > 12$ đều đạt; gọi đội hai là $x$ thì phải có $x > 10$ hay $x > 12$. Quên điều kiện thì cho một nửa.",
             "chua": "Chỉ viết \"gọi x\" mà không nói là gì.",
             "khen": "Con gọi ẩn rõ ràng, có cả điều kiện.",
             "sua": "Con ghi rõ ẩn là gì, đơn vị gì và điều kiện của nó.",
@@ -121,8 +121,8 @@
           {
             "ten": "Lập đúng phương trình",
             "diem": 1,
-            "dat": "Viết được các đại lượng theo $x$ và ra đúng phương trình, có vài chữ giải thích. Đúng mà không giải thích, hoặc mới viết đúng một, hai đại lượng, thì cho một nửa. Con gọi ẩn khác thì phương trình khác bài mẫu, thử đáp số thấy khớp là đạt.",
-            "chua": "Phương trình sai, hoặc chưa viết được.",
+            "dat": "Viết được các đại lượng theo $x$ và ra đúng phương trình, có vài chữ giải thích. Đúng mà không giải thích, hoặc viết đúng các đại lượng mà phương trình trừ ngược, quên đổi phút ra giờ, thì cho một nửa. Con gọi ẩn khác thì phương trình khác bài mẫu, thử đáp số thấy khớp là đạt.",
+            "chua": "Chưa viết đúng đại lượng nào theo x, hoặc bỏ trống.",
             "khen": "Con dịch đề thành phương trình rất đúng.",
             "sua": "Con kẻ bảng ba dòng: tổng, mỗi giờ, số giờ, rồi lập lại phương trình.",
             "sua_ngan": "bước lập phương trình"
@@ -130,7 +130,7 @@
           {
             "ten": "Giải đúng phương trình",
             "diem": 1,
-            "dat": "Khử mẫu, thu gọn, tính delta và tìm ra đủ hai số. Con dùng delta phẩy, nhẩm nghiệm, đưa về tích hay cách khác mà đúng thì vẫn đạt. Thu gọn đúng rồi chỉ ghi nghiệm bấm máy thì cho một nửa. Đúng cách mà tính nhầm, hoặc phương trình lập sai nhưng giải đúng cách, thì cho một nửa.",
+            "dat": "Khử mẫu, thu gọn, tính delta và tìm ra đủ hai số (con gọi ẩn khác thì hai số cũng khác bài mẫu). Con dùng delta phẩy, nhẩm nghiệm, đưa về tích hay cách khác mà đúng thì vẫn đạt. Thu gọn đúng rồi chỉ ghi nghiệm bấm máy thì cho một nửa. Đúng cách mà tính nhầm, hoặc phương trình lập sai nhưng giải đúng cách, thì cho một nửa.",
             "chua": "Chỉ ghi đáp số mà không có bước nào, hoặc làm sai cách.",
             "khen": "Con giải phương trình đủ bước, tính cẩn thận.",
             "sua": "Con viết lại từng bước khử mẫu, thu gọn rồi tính delta.",

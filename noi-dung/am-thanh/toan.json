@@ -1,6 +1,6 @@
 {
 "giong": "Hải Đăng",
-"nhip": 0.613,
+"nhip": 0.607,
 "loi": {
 "Bằng nhau chằn chặn! Ba phần tư với sáu phần tám, nhìn thì khác, mà hoá ra vẫn là từng ấy bánh.": {
 "f": "toan/54bd8271e8.mp3",
@@ -42565,16 +42565,6 @@
 ]
 ]
 },
-"Tìm được a là có trọn hàm số, rồi muốn tính y của số nào cũng được. Ba số a, x, y, biết hai số là tìm ra số còn lại.": {
-"f": "toan/a7270c647e.mp3",
-"d": 7.43,
-"m": [
-[
-17,
-4.28
-]
-]
-},
 "Tìm x thì nhớ đủ hai số, đọc lại đề xem có phải loại số âm không. Chắc hai điều ấy là em vững rồi. Làm bài thôi!": {
 "f": "toan/ef9b817eb4.mp3",
 "d": 6.54,
@@ -43339,30 +43329,6 @@
 ]
 ]
 },
-"Coi chừng bậc hai giả. Hai vế đều có x bình phương, chuyển vế là triệt tiêu hết. Chỉ còn lại phương trình bậc nhất.": {
-"f": "toan/31022d0982.mp3",
-"d": 6.16,
-"m": [
-[
-18,
-4.89
-]
-]
-},
-"Còn tấm bìa của Hà thì sao? Phương trình ấy cần một chiếc chìa khoá, hai chặng nữa mình sẽ có. Giờ em tập điểm danh a, b, c cho thật quen nhé!": {
-"f": "toan/6d0b712f0c.mp3",
-"d": 8.84,
-"m": [
-[
-7,
-1.58
-],
-[
-21,
-5.51
-]
-]
-},
 "Chào em! Hà dán ba miếng dán hình vuông bằng nhau, phủ vừa kín một ô có diện tích bảy mươi lăm xăng-ti-mét vuông. Mỗi miếng có cạnh dài bao nhiêu?": {
 "f": "toan/eb5eeacbec.mp3",
 "d": 8.0,
@@ -43750,6 +43716,1594 @@
 [
 25,
 7.04
+]
+]
+},
+"Chào em! Còn nhớ tấm bìa viền ảnh của Hà không? Phương trình ấy mình để dành, vì chưa có chìa khoá. Hôm nay thầy đưa em một chìa mở được mọi ổ.": {
+"f": "toan/ae45747ffe.mp3",
+"d": 8.27,
+"m": [
+[
+2,
+1.11
+],
+[
+11,
+3.15
+],
+[
+22,
+6.38
+]
+]
+},
+"Người ta đem chiêu thêm cho đủ bình phương, làm một lần với ba chữ a, b, c, để dùng mãi mãi. Dòng này em chỉ cần ngó qua, không phải thuộc.": {
+"f": "toan/58db1937bc.mp3",
+"d": 8.41,
+"m": [
+[
+22,
+6.37
+]
+]
+},
+"Có nghiệm hay không là do cụm ở trên quyết định: b bình phương trừ bốn a c. Người ta đặt cho nó cái tên đen ta, viết như hình tam giác nhỏ.": {
+"f": "toan/153519bef9.mp3",
+"d": 7.82,
+"m": [
+[
+18,
+4.44
+]
+]
+},
+"Đen ta giống đèn giao thông. Dương là đèn xanh: có hai nghiệm phân biệt. Bằng không là đèn vàng: hai nghiệm chập làm một. Âm là đèn đỏ: vô nghiệm.": {
+"f": "toan/ae2b960cce.mp3",
+"d": 8.11,
+"m": [
+[
+6,
+1.57
+],
+[
+15,
+4.39
+],
+[
+25,
+6.85
+]
+]
+},
+"Đèn xanh thì dùng công thức này. Trừ b, cộng hoặc trừ căn đen ta, tất cả chia cho hai a. Đèn vàng thì căn bằng không, chỉ còn trừ b chia hai a.": {
+"f": "toan/6bf50f9eab.mp3",
+"d": 8.37,
+"m": [
+[
+7,
+1.93
+],
+[
+21,
+5.32
+]
+]
+},
+"Làm mẫu nhé. Việc đầu tiên là điểm danh a, b, c. b là âm năm, nên khi bình phương phải cho nó vào ngoặc. Đen ta bằng một, đèn xanh!": {
+"f": "toan/df8b2e13ee.mp3",
+"d": 8.94,
+"m": [
+[
+3,
+1.26
+],
+[
+12,
+3.92
+],
+[
+25,
+7.5
+]
+]
+},
+"Căn đen ta bằng một. Trừ b là trừ của âm năm, thành năm. Hai nghiệm là ba phần hai và một.": {
+"f": "toan/542d70c8aa.mp3",
+"d": 5.15,
+"m": [
+[
+5,
+1.41
+],
+[
+14,
+3.72
+]
+]
+},
+"Tới lượt em. Đen ta của phương trình này bằng bao nhiêu?": {
+"f": "toan/bc09b9ca38.mp3",
+"d": 2.87,
+"m": [
+[
+3,
+1.14
+]
+]
+},
+"Xuất sắc! Số c âm nên trừ của âm thành cộng, mười sáu cộng hai mươi bốn.": {
+"f": "toan/95a8227712.mp3",
+"d": 4.52,
+"m": [
+[
+2,
+1.04
+]
+]
+},
+"Em nhận ra chỗ đổi dấu rồi. Chỗ này nhiều bạn trượt lắm đấy.": {
+"f": "toan/e307cb2306.mp3",
+"d": 3.28,
+"m": [
+[
+7,
+1.92
+]
+]
+},
+"c là âm hai, nên trừ bốn nhân ba nhân âm hai sẽ thành cộng hay trừ? Em chọn lại nhé.": {
+"f": "toan/5b2471f592.mp3",
+"d": 4.86,
+"m": [
+[
+17,
+4.08
+]
+]
+},
+"Em quên số bốn trong công thức rồi. Trừ bốn a c cơ mà. Tính lại rồi chọn nhé.": {
+"f": "toan/c247d03eee.mp3",
+"d": 4.89,
+"m": [
+[
+8,
+2.22
+],
+[
+14,
+3.92
+]
+]
+},
+"Giờ mở chiếc ổ khoá của Hà. Đen ta bằng một nghìn hai trăm hai mươi lăm, đúng bằng ba mươi lăm bình phương. Viền phải dương, nên rộng hai phẩy năm.": {
+"f": "toan/a7993bca03.mp3",
+"d": 8.32,
+"m": [
+[
+7,
+1.85
+],
+[
+24,
+6.22
+]
+]
+},
+"Xem thêm đèn vàng và đèn đỏ. Phương trình trên có nghiệm kép là ba. Phương trình dưới, đen ta âm, viết ngay vô nghiệm, đừng cố tính căn.": {
+"f": "toan/f714c4400e.mp3",
+"d": 8.29,
+"m": [
+[
+7,
+2.02
+],
+[
+15,
+3.97
+]
+]
+},
+"Có trường hợp chẳng cần tính cũng biết đèn xanh. Khi a và c trái dấu, thì trừ bốn a c là số dương. Em nghĩ xem vì sao đen ta chắc chắn dương?": {
+"f": "toan/aad7d71e6d.mp3",
+"d": 8.86,
+"m": [
+[
+10,
+3.11
+],
+[
+24,
+6.95
+]
+]
+},
+"Có khi trong phương trình lẫn thêm chữ m. Em cứ coi m như một con số đã biết, xếp vào a, b, c như thường. Ở đây c là cả cụm m cộng hai.": {
+"f": "toan/a29aca4bb3.mp3",
+"d": 7.82,
+"m": [
+[
+9,
+2.26
+],
+[
+26,
+6.1
+]
+]
+},
+"Ba lỗi hay gặp: b âm mà quên đổi dấu ở trừ b, quên ngoặc khi bình phương số âm, và chỉ chia hai a cho căn mà quên chia cả trừ b.": {
+"f": "toan/d525e945b5.mp3",
+"d": 9.13,
+"m": []
+},
+"Đủ bốn bước thì mở được mọi ổ khoá. Máy tính cầm tay cũng giải được phương trình bậc hai, nhưng chỉ để dò lại, vì bài thi chấm cả các bước. Bắt đầu nhé!": {
+"f": "toan/4fbccfc0ab.mp3",
+"d": 8.73,
+"m": [
+[
+9,
+2.32
+],
+[
+32,
+8.05
+]
+]
+},
+"Chào em! Va li thì bé, áo thì to. Gấp đôi chiếc áo lại là vừa khít. Phương trình có số b chẵn cũng làm gọn được: chỉ lấy một nửa số b, tính nhẹ hẳn đi.": {
+"f": "toan/fa3dd8be48.mp3",
+"d": 9.47,
+"m": [
+[
+2,
+1.06
+],
+[
+9,
+3.12
+],
+[
+17,
+4.97
+]
+]
+},
+"Hai mươi tám bình phương, rồi căn của sáu trăm bảy mươi sáu, nặng quá phải không? Giờ chỉ lấy một nửa số b: nửa của âm hai mươi tám là âm mười bốn.": {
+"f": "toan/f3511e9d75.mp3",
+"d": 8.64,
+"m": [
+[
+17,
+5.03
+]
+]
+},
+"Dùng nửa ấy thay cho b thì có đen ta phẩy: b phẩy bình phương trừ a c. Em để ý, số bốn biến mất rồi.": {
+"f": "toan/629ba164ef.mp3",
+"d": 6.55,
+"m": [
+[
+18,
+4.41
+]
+]
+},
+"Công thức nghiệm cũng gọn theo. Trừ b phẩy, cộng hoặc trừ căn đen ta phẩy, rồi chỉ chia cho a, không phải hai a.": {
+"f": "toan/ef8c4ff9fa.mp3",
+"d": 6.25,
+"m": [
+[
+6,
+1.61
+]
+]
+},
+"Làm lại bài trên nhé. Mười bốn bình phương trừ hai mươi bảy, còn một trăm sáu mươi chín, là mười ba bình phương. Số nhỏ, dễ tính hơn nhiều.": {
+"f": "toan/1582c22d87.mp3",
+"d": 7.63,
+"m": [
+[
+5,
+1.43
+],
+[
+24,
+6.72
+]
+]
+},
+"Đen ta phẩy chỉ bằng một phần tư đen ta, nên hai số luôn cùng dấu. Ba màu đèn giữ nguyên: dương hai nghiệm, bằng không nghiệm kép, âm vô nghiệm.": {
+"f": "toan/d67179c521.mp3",
+"d": 7.6,
+"m": [
+[
+16,
+4.14
+]
+]
+},
+"Em thử nhé. Đen ta phẩy của phương trình này bằng bao nhiêu?": {
+"f": "toan/4c30a5a093.mp3",
+"d": 3.3,
+"m": [
+[
+3,
+1.19
+]
+]
+},
+"Nhanh quá! Một nửa của mười là năm, hai mươi lăm trừ bảy còn mười tám.": {
+"f": "toan/7975c7b208.mp3",
+"d": 3.5,
+"m": [
+[
+2,
+0.97
+]
+]
+},
+"Đúng rồi, lấy một nửa số b trước đã. Em làm lại rất gọn.": {
+"f": "toan/7a863a79d7.mp3",
+"d": 3.66,
+"m": [
+[
+9,
+2.67
+]
+]
+},
+"Bảy mươi hai là đen ta thường rồi. Đề hỏi đen ta phẩy cơ mà. Em chọn lại nhé.": {
+"f": "toan/4dbbfe90f2.mp3",
+"d": 4.62,
+"m": [
+[
+8,
+2.12
+],
+[
+15,
+3.84
+]
+]
+},
+"Em chưa lấy một nửa số b đấy. Một nửa của mười là mấy? Em chọn lại nhé.": {
+"f": "toan/58d3bbb007.mp3",
+"d": 4.1,
+"m": [
+[
+8,
+1.89
+],
+[
+14,
+3.39
+]
+]
+},
+"Mười tám không phải số chính phương thì đưa thừa số ra ngoài dấu căn. Căn mười tám bằng ba căn hai. Hai nghiệm là năm cộng, trừ ba căn hai.": {
+"f": "toan/4fefa67ae3.mp3",
+"d": 7.84,
+"m": [
+[
+15,
+3.56
+],
+[
+22,
+5.55
+]
+]
+},
+"Còn khi b lẻ, như ba hay năm, thì một nửa ra số lẻ thập phân, tính lại càng rối. Vậy hai phương trình này, em dùng đen ta nào?": {
+"f": "toan/3ed032d2a5.mp3",
+"d": 8.17,
+"m": [
+[
+20,
+5.82
+]
+]
+},
+"Phương trình trên có b lẻ, dùng đen ta thường. Phương trình dưới có b chẵn, dùng đen ta phẩy. Có chữ m cũng vậy: b là hai nhân với một cụm thì b phẩy là cụm ấy.": {
+"f": "toan/cc552d6ccc.mp3",
+"d": 9.27,
+"m": [
+[
+10,
+2.69
+],
+[
+20,
+5.4
+]
+]
+},
+"Lỗi hay gặp là trộn hai bộ công thức vào nhau. Đen ta phẩy thì không có số bốn, và mẫu chỉ là a. Em chép bảng này vào góc vở nhé.": {
+"f": "toan/83f0bde6ed.mp3",
+"d": 7.42,
+"m": [
+[
+11,
+2.59
+],
+[
+24,
+5.77
+]
+]
+},
+"Lấy nửa số b, bỏ số bốn, mẫu còn mỗi a. Gọn như áo xếp trong va li. Đi thi mà tính được số nhỏ là đỡ sai lắm đấy. Làm bài thôi!": {
+"f": "toan/7b39bd4177.mp3",
+"d": 8.2,
+"m": [
+[
+11,
+2.71
+],
+[
+18,
+4.63
+],
+[
+30,
+7.55
+]
+]
+},
+"Chào em! Con sông uốn cong hình parabol, con đường thì thẳng tắp chạy qua. Theo em, phải xây mấy cây cầu?": {
+"f": "toan/e2bdce02fd.mp3",
+"d": 6.5,
+"m": [
+[
+2,
+0.99
+],
+[
+15,
+4.78
+]
+]
+},
+"Hai cây cầu, ở hai chỗ đường cắt sông. Nhưng nếu không có hình vẽ, hoặc chỗ cắt không rơi vào mắt lưới, thì làm sao biết?": {
+"f": "toan/54f222d0c0.mp3",
+"d": 7.51,
+"m": [
+[
+9,
+3.06
+]
+]
+},
+"Ở chỗ gặp nhau, hai đường có cùng x và cùng y. Vậy hai biểu thức của y phải bằng nhau. Ta gọi đó là phương trình hoành độ giao điểm.": {
+"f": "toan/66f89c8fbe.mp3",
+"d": 7.38,
+"m": [
+[
+12,
+3.41
+],
+[
+21,
+5.69
+]
+]
+},
+"Phương trình bậc hai rồi, có chìa khoá đen ta trong tay. Đen ta bằng chín, hai nghiệm là hai và âm một.": {
+"f": "toan/bf0eeb484d.mp3",
+"d": 5.63,
+"m": [
+[
+12,
+3.29
+]
+]
+},
+"Mới có hoành độ thôi, phải tính nốt tung độ. Thay vào đường thẳng cho nhẹ: hai cộng hai bằng bốn, âm một cộng hai bằng một.": {
+"f": "toan/4053eae3f9.mp3",
+"d": 7.19,
+"m": [
+[
+10,
+2.64
+]
+]
+},
+"Vậy số cây cầu chính là số nghiệm. Em thử nghĩ xem: khi đen ta bằng không thì hai đường gặp nhau kiểu gì?": {
+"f": "toan/88b0e68764.mp3",
+"d": 5.81,
+"m": [
+[
+8,
+2.21
+]
+]
+},
+"Chúng chạm nhẹ vào nhau tại đúng một điểm, rồi mỗi đường đi một hướng. Người ta nói đường thẳng tiếp xúc với parabol.": {
+"f": "toan/9336ca0b2a.mp3",
+"d": 6.1,
+"m": [
+[
+15,
+4.0
+]
+]
+},
+"Ba màu đèn lại dùng được ở đây. Xanh thì cắt tại hai điểm, vàng thì tiếp xúc, đỏ thì không gặp nhau, khỏi xây cầu.": {
+"f": "toan/b07668970b.mp3",
+"d": 6.67,
+"m": [
+[
+8,
+2.11
+]
+]
+},
+"Tới lượt em. Hai đường này có mấy điểm chung?": {
+"f": "toan/6bbe63bf54.mp3",
+"d": 2.5,
+"m": [
+[
+3,
+1.2
+]
+]
+},
+"Chính xác! Đen ta bằng không, đường thẳng chỉ chạm nhẹ vào parabol.": {
+"f": "toan/66aaf5dc41.mp3",
+"d": 3.81,
+"m": [
+[
+2,
+1.12
+]
+]
+},
+"Em lập lại phương trình rồi tính đen ta, vậy là đi đúng đường.": {
+"f": "toan/8a6ac29119.mp3",
+"d": 3.28,
+"m": []
+},
+"Em lập phương trình rồi tính đen ta xem, có dương thật không? Em chọn lại nhé.": {
+"f": "toan/8009c95fc5.mp3",
+"d": 4.56,
+"m": [
+[
+13,
+3.77
+]
+]
+},
+"Bốn bình phương là mười sáu, trừ đi mười sáu nữa. Đen ta âm hay bằng không? Em chọn lại nhé.": {
+"f": "toan/3ef2bd4bb9.mp3",
+"d": 5.7,
+"m": [
+[
+11,
+3.08
+],
+[
+17,
+4.76
+]
+]
+},
+"Viết vào vở thì nêu rõ tên phương trình. Parabol thường kí hiệu là chữ pê hoa trong ngoặc, đường thẳng là chữ đê trong ngoặc.": {
+"f": "toan/f24c01c515.mp3",
+"d": 6.73,
+"m": [
+[
+9,
+2.68
+]
+]
+},
+"Lỗi hay mất điểm nhất: tìm được x rồi dừng bút. Đề hỏi toạ độ giao điểm thì phải có cả x lẫn y, và viết thành cặp.": {
+"f": "toan/aa222fb6be.mp3",
+"d": 6.61,
+"m": [
+[
+11,
+3.28
+]
+]
+},
+"Bài này gần như năm nào đề thi vào lớp mười cũng hỏi. Làm vài câu cho quen, rồi thầy đưa một bài để em viết trọn vẹn vào vở nhé!": {
+"f": "toan/e971b153ff.mp3",
+"d": 6.89,
+"m": [
+[
+13,
+2.85
+]
+]
+},
+"Chào em! Thầy úp hai lá bài. Thầy chỉ mách: cộng lại được bảy, nhân lại được mười hai. Em đoán được hai lá ấy là mấy không?": {
+"f": "toan/c9484629a3.mp3",
+"d": 6.37,
+"m": [
+[
+7,
+1.97
+],
+[
+19,
+4.73
+]
+]
+},
+"Ba và bốn! Em vừa làm đúng việc mà ông Vi ét, một nhà toán học người Pháp, đã nghĩ ra từ hơn bốn trăm năm trước.": {
+"f": "toan/e506f51ee7.mp3",
+"d": 6.62,
+"m": [
+[
+3,
+1.24
+]
+]
+},
+"Giờ nhìn phương trình này. Hai nghiệm của nó chính là ba và bốn. Em so tổng và tích của chúng với các số trong phương trình xem có gì lạ?": {
+"f": "toan/73f501c7c5.mp3",
+"d": 7.2,
+"m": [
+[
+5,
+1.57
+],
+[
+14,
+3.96
+]
+]
+},
+"Tổng là bảy, chính là số b đổi dấu. Tích là mười hai, chính là số c. Các số của phương trình đã mách sẵn hai nghiệm cho ta.": {
+"f": "toan/75ee30a971.mp3",
+"d": 7.41,
+"m": [
+[
+9,
+2.93
+],
+[
+17,
+5.07
+]
+]
+},
+"Khi số a khác một thì chia thêm cho a. Tổng bằng trừ b chia a, tích bằng c chia a. Đó là định lí Vi ét, nhớ kĩ em nhé.": {
+"f": "toan/1f4edef42d.mp3",
+"d": 7.38,
+"m": [
+[
+10,
+2.27
+],
+[
+21,
+5.57
+]
+]
+},
+"Vì sao vậy? Trong công thức nghiệm, một bên cộng căn đen ta, một bên trừ. Cộng hai nghiệm lại thì hai căn ấy triệt tiêu, chỉ còn trừ b chia a.": {
+"f": "toan/c10be669cf.mp3",
+"d": 8.13,
+"m": [
+[
+3,
+1.19
+],
+[
+16,
+3.92
+]
+]
+},
+"Nhưng có một điều kiện: phương trình phải có nghiệm đã. Không có nghiệm thì lấy đâu ra tổng với tích. Vì vậy, luôn xét đen ta trước.": {
+"f": "toan/2833c00c17.mp3",
+"d": 7.26,
+"m": [
+[
+11,
+2.81
+],
+[
+21,
+5.33
+]
+]
+},
+"Làm mẫu nhé. Phương trình này có a và c trái dấu, nên chắc chắn có hai nghiệm. Tổng là năm phần hai, tích là âm ba.": {
+"f": "toan/addf5ba767.mp3",
+"d": 6.97,
+"m": [
+[
+3,
+1.24
+],
+[
+18,
+5.16
+]
+]
+},
+"Em thử nhé. Phương trình này có hai nghiệm. Tổng hai nghiệm bằng bao nhiêu?": {
+"f": "toan/5e72cb21c6.mp3",
+"d": 4.33,
+"m": [
+[
+3,
+1.3
+],
+[
+9,
+3.11
+]
+]
+},
+"Tuyệt lắm! Em nhớ cả đổi dấu lẫn chia cho ba.": {
+"f": "toan/744cabb806.mp3",
+"d": 2.32,
+"m": []
+},
+"Lần này đủ cả hai việc: đổi dấu và chia cho a.": {
+"f": "toan/b22f1fb407.mp3",
+"d": 2.49,
+"m": []
+},
+"Mười hai mới là số b thôi. Em còn hai việc nữa: đổi dấu và chia cho a. Chọn lại nhé.": {
+"f": "toan/d953ca5c27.mp3",
+"d": 4.92,
+"m": [
+[
+7,
+1.82
+],
+[
+18,
+4.34
+]
+]
+},
+"Em chia cho ba rồi, còn quên một việc. Tổng là trừ b chia a cơ mà. Chọn lại nhé.": {
+"f": "toan/b7e4043df0.mp3",
+"d": 4.92,
+"m": [
+[
+9,
+2.13
+],
+[
+17,
+4.23
+]
+]
+},
+"Tích còn mách dấu của hai nghiệm. Tích âm thì hai nghiệm trái dấu. Tích dương thì cùng dấu, khi ấy nhìn tổng là biết cùng dương hay cùng âm.": {
+"f": "toan/bb42259f06.mp3",
+"d": 7.07,
+"m": [
+[
+7,
+1.79
+],
+[
+14,
+3.5
+]
+]
+},
+"Cẩn thận với phương trình này. Nhìn thì tưởng tổng hai nghiệm là hai. Nhưng đen ta phẩy âm, làm gì có nghiệm nào mà cộng!": {
+"f": "toan/432f2a9205.mp3",
+"d": 6.75,
+"m": [
+[
+6,
+1.63
+],
+[
+14,
+3.76
+]
+]
+},
+"Vi ét còn giúp tìm nghiệm thứ hai. Biết một nghiệm là hai, tích là sáu phần hai bằng ba, vậy nghiệm kia là ba chia hai.": {
+"f": "toan/b788e3847f.mp3",
+"d": 6.57,
+"m": [
+[
+8,
+2.08
+]
+]
+},
+"Nhớ nhé: tổng thì đổi dấu b, tích thì giữ nguyên dấu c, cả hai đều chia cho a. Và phải chắc có nghiệm rồi mới dùng.": {
+"f": "toan/f3d33939d2.mp3",
+"d": 7.22,
+"m": [
+[
+19,
+5.7
+]
+]
+},
+"Không giải mà vẫn biết tổng và tích hai nghiệm, giống như đọc được lá bài đang úp vậy. Em thử tài nhé!": {
+"f": "toan/b6db2b1024.mp3",
+"d": 5.95,
+"m": [
+[
+19,
+4.47
+]
+]
+},
+"Chào em! Bạn Minh nhìn phương trình này đúng một giây rồi đọc luôn hai nghiệm, không cần giấy bút. Bạn ấy có phép thuật gì vậy?": {
+"f": "toan/a3ee6f36ac.mp3",
+"d": 6.72,
+"m": [
+[
+2,
+1.17
+],
+[
+20,
+5.46
+]
+]
+},
+"Bí mật là cộng ba số a, b, c. Năm trừ tám cộng ba bằng không! Mà cộng a, b, c chính là thay x bằng một. Vậy một là nghiệm.": {
+"f": "toan/9e5933fa77.mp3",
+"d": 8.47,
+"m": [
+[
+9,
+2.99
+],
+[
+16,
+4.87
+],
+[
+27,
+7.64
+]
+]
+},
+"Có một nghiệm là một rồi, nghiệm kia nhờ Vi ét. Tích hai nghiệm là c chia a, nên nghiệm kia đúng bằng c chia a.": {
+"f": "toan/3c227152b2.mp3",
+"d": 6.0,
+"m": [
+[
+11,
+2.71
+]
+]
+},
+"Chiêu thứ nhất là thế này. Cứ thấy a cộng b cộng c bằng không, thì đọc luôn: một nghiệm là một, nghiệm kia là c chia a.": {
+"f": "toan/1da92a4433.mp3",
+"d": 7.67,
+"m": [
+[
+6,
+1.74
+]
+]
+},
+"Còn phương trình này thì cộng lại không ra không. Nhưng thử thay x bằng âm một: hai trừ bảy cộng năm bằng không. Âm một là nghiệm!": {
+"f": "toan/a97c917dbd.mp3",
+"d": 7.6,
+"m": [
+[
+10,
+2.5
+],
+[
+24,
+6.78
+]
+]
+},
+"Chiêu thứ hai: a trừ b cộng c bằng không, thì một nghiệm là âm một, nghiệm kia là trừ c chia a. Em để ý công thức nào cũng có dấu trừ: c mà âm thì trừ c chia a lại dương.": {
+"f": "toan/db4cad5f82.mp3",
+"d": 10.62,
+"m": [
+[
+23,
+6.58
+]
+]
+},
+"Em thử ngay nhé. Hai nghiệm của phương trình này là gì?": {
+"f": "toan/b1cf5a4297.mp3",
+"d": 2.88,
+"m": [
+[
+4,
+1.39
+]
+]
+},
+"Đỉnh quá! Cộng ba số được không, thế là đọc ra ngay.": {
+"f": "toan/3846f2ae41.mp3",
+"d": 3.05,
+"m": [
+[
+2,
+1.18
+]
+]
+},
+"Em cộng lại ba số là thấy liền, phải không nào.": {
+"f": "toan/49ff9fa7bb.mp3",
+"d": 2.31,
+"m": []
+},
+"Bốn cộng ba trừ bảy bằng không, là chiêu thứ nhất hay thứ hai? Em chọn lại nhé.": {
+"f": "toan/8752ddaf10.mp3",
+"d": 4.99,
+"m": [
+[
+14,
+4.15
+]
+]
+},
+"Đúng được một nửa rồi. Số c ở đây là âm bảy, dấu trừ đi đâu mất? Em chọn lại nhé.": {
+"f": "toan/ea2629d906.mp3",
+"d": 4.78,
+"m": [
+[
+5,
+1.32
+],
+[
+17,
+3.92
+]
+]
+},
+"Cả hai chiêu đều không được thì sao? Nếu a bằng một, em chơi trò lá bài úp: tìm hai số có tích là c, tổng là số b đổi dấu.": {
+"f": "toan/e830650b2f.mp3",
+"d": 8.05,
+"m": [
+[
+8,
+2.04
+]
+]
+},
+"Hai mươi là một nhân hai mươi, hai nhân mười, bốn nhân năm. Cặp bốn và năm có tổng là chín. Đó là hai nghiệm.": {
+"f": "toan/ff0c538d0e.mp3",
+"d": 5.71,
+"m": [
+[
+13,
+2.98
+],
+[
+21,
+4.98
+]
+]
+},
+"Dấu cũng đoán được. Tích âm thì hai số trái dấu. Tích dương thì cùng dấu, và cùng dấu với tổng.": {
+"f": "toan/8c0571b7c2.mp3",
+"d": 5.34,
+"m": [
+[
+4,
+1.5
+],
+[
+11,
+3.32
+]
+]
+},
+"Lỗi hay gặp: gặp a trừ b cộng c bằng không mà lại đọc nghiệm là một. Em thay số vào thử một lần là lộ ra ngay.": {
+"f": "toan/7a558e53d9.mp3",
+"d": 6.95,
+"m": [
+[
+17,
+4.86
+]
+]
+},
+"Vậy gặp phương trình bậc hai, em nhẩm trước, mất có vài giây. Không nhẩm được thì mới dùng đen ta. Tới lượt em làm phép thuật!": {
+"f": "toan/4b35632c16.mp3",
+"d": 6.98,
+"m": [
+[
+13,
+3.59
+],
+[
+21,
+5.85
+]
+]
+},
+"Chào em! Có hai hộp quà dán kín. Muốn biết cả hai nặng bao nhiêu, em có phải mở từng hộp ra cân không?": {
+"f": "toan/07765521d0.mp3",
+"d": 6.39,
+"m": [
+[
+2,
+0.97
+],
+[
+8,
+2.68
+]
+]
+},
+"Đặt cả hai lên cân một lượt là xong. Với hai nghiệm cũng vậy: đề hỏi một biểu thức có cả hai, thì không cần tìm riêng từng nghiệm.": {
+"f": "toan/150a401679.mp3",
+"d": 7.46,
+"m": [
+[
+9,
+2.27
+]
+]
+},
+"Nếu giải ra thì hai nghiệm là bốn cộng, trừ căn mười ba, bình phương lên khá mệt. Ta chỉ cần tổng và tích từ Vi ét thôi: tám và ba.": {
+"f": "toan/fffebbf022.mp3",
+"d": 7.88,
+"m": [
+[
+18,
+4.94
+]
+]
+},
+"Tổng bình phương lấy từ đâu ra? Em nhớ hằng đẳng thức này không: bình phương của tổng dư ra hai lần tích. Bớt phần dư ấy đi là được.": {
+"f": "toan/7a1861db68.mp3",
+"d": 6.37,
+"m": [
+[
+7,
+1.72
+],
+[
+23,
+5.17
+]
+]
+},
+"Thay số vào: tám bình phương trừ hai nhân ba, bằng năm mươi tám. Không đụng tới căn nào cả!": {
+"f": "toan/1dbf6a55ee.mp3",
+"d": 4.6,
+"m": [
+[
+14,
+3.42
+]
+]
+},
+"Viết vào bài thì đủ ba bước. Một là xét đen ta để chắc có nghiệm. Hai là ghi tổng và tích. Ba là đưa biểu thức về tổng và tích.": {
+"f": "toan/a6451e8f74.mp3",
+"d": 7.69,
+"m": [
+[
+7,
+1.83
+],
+[
+16,
+4.15
+],
+[
+22,
+6.01
+]
+]
+},
+"Còn tổng hai phân số này? Quy đồng lên: tử thành tổng, mẫu thành tích. Kết quả là tám phần ba.": {
+"f": "toan/3d26228097.mp3",
+"d": 5.95,
+"m": [
+[
+6,
+1.59
+],
+[
+15,
+4.45
+]
+]
+},
+"Tới biểu thức này, em nghĩ xem hai số hạng có gì chung để đặt ra ngoài?": {
+"f": "toan/734a501060.mp3",
+"d": 3.72,
+"m": []
+},
+"Chung nhau tích hai nghiệm. Đặt ra ngoài, trong ngoặc còn lại đúng là tổng. Ba nhân tám bằng hai mươi tư.": {
+"f": "toan/a90b028bea.mp3",
+"d": 5.91,
+"m": [
+[
+5,
+1.57
+],
+[
+15,
+4.51
+]
+]
+},
+"Tới em nhé. Phương trình này có hai nghiệm. Tổng bình phương hai nghiệm bằng bao nhiêu?": {
+"f": "toan/c08c4416c7.mp3",
+"d": 4.47,
+"m": [
+[
+3,
+1.13
+],
+[
+9,
+2.8
+]
+]
+},
+"Hay lắm! Hai mươi lăm trừ bốn, em nhớ bớt hai lần tích.": {
+"f": "toan/e348a06e91.mp3",
+"d": 3.16,
+"m": [
+[
+2,
+1.23
+]
+]
+},
+"Em sửa đúng chỗ rồi: bình phương của tổng, bớt hai lần tích.": {
+"f": "toan/55a238eca0.mp3",
+"d": 3.19,
+"m": []
+},
+"Hai mươi lăm là bình phương của tổng, vẫn còn dư hai lần tích. Em bớt đi rồi chọn lại nhé.": {
+"f": "toan/3008c9648f.mp3",
+"d": 5.2,
+"m": [
+[
+14,
+3.84
+]
+]
+},
+"Phải bớt hai lần tích chứ không phải thêm vào. Em chọn lại nhé.": {
+"f": "toan/eb97e9d5ad.mp3",
+"d": 3.34,
+"m": [
+[
+10,
+2.58
+]
+]
+},
+"Gặp tích hai ngoặc thì cứ nhân ra. Được tích, cộng tổng, cộng một. Với phương trình lúc đầu là ba cộng tám cộng một, bằng mười hai.": {
+"f": "toan/43e256afe3.mp3",
+"d": 6.84,
+"m": [
+[
+8,
+2.19
+],
+[
+14,
+4.08
+]
+]
+},
+"Lỗi nhiều bạn mắc nhất: coi tổng các bình phương bằng bình phương của tổng. Hai thứ này khác nhau đúng hai lần tích.": {
+"f": "toan/ad9fdecb0d.mp3",
+"d": 5.7,
+"m": [
+[
+15,
+3.96
+]
+]
+},
+"Vậy là chỉ với hai con số tổng và tích, em tính được đủ thứ về hai nghiệm mà hộp quà vẫn dán kín. Làm bài thôi!": {
+"f": "toan/0d96a22507.mp3",
+"d": 6.48,
+"m": [
+[
+24,
+5.73
+]
+]
+},
+"Chào em! Chú Tư kể: tấm bạt nhà chú hình chữ nhật, chu vi hai mươi sáu mét, diện tích bốn mươi mét vuông. Vậy dài mấy, rộng mấy?": {
+"f": "toan/711d913694.mp3",
+"d": 7.57,
+"m": [
+[
+2,
+1.81
+],
+[
+24,
+6.2
+]
+]
+},
+"Nửa chu vi là mười ba, tức là dài cộng rộng bằng mười ba. Diện tích là dài nhân rộng, bằng bốn mươi. Lại là trò hai lá bài úp rồi!": {
+"f": "toan/35d6b2a288.mp3",
+"d": 7.71,
+"m": [
+[
+14,
+3.68
+],
+[
+23,
+6.1
+]
+]
+},
+"Số nhỏ thì đoán được, số to hay số lẻ thì đoán mãi không ra. Có một cách chắc chắn: đi ngược định lí Vi ét.": {
+"f": "toan/d97cbc8e69.mp3",
+"d": 6.07,
+"m": [
+[
+15,
+3.9
+]
+]
+},
+"Vì sao? Em thử nhân hai ngoặc này ra mà xem. Trước x đúng là tổng hai số, kèm dấu trừ. Số cuối đúng là tích.": {
+"f": "toan/6ee2c693da.mp3",
+"d": 6.69,
+"m": [
+[
+2,
+1.01
+],
+[
+11,
+3.21
+],
+[
+21,
+5.77
+]
+]
+},
+"Thay tổng mười ba, tích bốn mươi, rồi giải. Đen ta bằng chín, hai nghiệm là tám và năm. Bạt dài tám mét, rộng năm mét.": {
+"f": "toan/58f85b8383.mp3",
+"d": 6.98,
+"m": [
+[
+9,
+2.46
+],
+[
+19,
+5.02
+]
+]
+},
+"Có phải tổng nào, tích nào cũng tìm được hai số không? Em thử tìm hai số có tổng bằng bốn, tích bằng năm xem.": {
+"f": "toan/bdad7310b8.mp3",
+"d": 7.03,
+"m": [
+[
+12,
+3.67
+]
+]
+},
+"Tìm mãi không ra, vì không hề có. Lập phương trình thì đen ta phẩy bằng âm một, vô nghiệm. Vậy chẳng có hai số nào như thế.": {
+"f": "toan/4731f5e442.mp3",
+"d": 6.98,
+"m": [
+[
+8,
+2.21
+],
+[
+20,
+5.47
+]
+]
+},
+"Muốn có hai số thì đen ta không được âm. Tức là tổng bình phương lên, trừ đi bốn lần tích, phải lớn hơn hoặc bằng không.": {
+"f": "toan/51b8028eed.mp3",
+"d": 7.13,
+"m": [
+[
+10,
+2.89
+]
+]
+},
+"Em thử nhé. Hai số có tổng bằng âm ba, tích bằng âm mười là nghiệm của phương trình nào?": {
+"f": "toan/513454bc48.mp3",
+"d": 4.69,
+"m": [
+[
+3,
+1.33
+]
+]
+},
+"Khéo lắm! Trừ của âm ba thành cộng ba, còn tích thì giữ nguyên dấu.": {
+"f": "toan/9c444ea081.mp3",
+"d": 3.96,
+"m": [
+[
+2,
+1.02
+]
+]
+},
+"Đúng là phải để ý dấu ở cả tổng lẫn tích.": {
+"f": "toan/fbfbdc6d7b.mp3",
+"d": 2.03,
+"m": []
+},
+"Trước tổng có dấu trừ sẵn rồi. Trừ của âm ba thành gì? Em chọn lại nhé.": {
+"f": "toan/d8032dc452.mp3",
+"d": 4.04,
+"m": [
+[
+7,
+1.95
+]
+]
+},
+"Phần tổng đúng rồi. Tích là âm mười, em giữ nguyên dấu nhé.": {
+"f": "toan/64bbad4955.mp3",
+"d": 3.14,
+"m": [
+[
+4,
+1.25
+]
+]
+},
+"Số không đẹp cũng tìm được. Hai số có tổng sáu, tích bảy là ba cộng căn hai và ba trừ căn hai. Đoán thì biết bao giờ mới ra!": {
+"f": "toan/546720a0ae.mp3",
+"d": 7.92,
+"m": [
+[
+6,
+1.96
+],
+[
+23,
+6.51
+]
+]
+},
+"Hai chỗ hay sai: quên chia đôi chu vi trước khi lấy tổng, và quên dấu trừ đứng trước tổng.": {
+"f": "toan/adbb1ddba8.mp3",
+"d": 5.14,
+"m": []
+},
+"Từ nay ai úp hai lá bài rồi cho em biết tổng và tích, em lật ra được hết, hoặc bảo ngay là không hề có. Làm vài câu nhé!": {
+"f": "toan/2bb23974f1.mp3",
+"d": 6.8,
+"m": [
+[
+26,
+5.96
+]
+]
+},
+"Chào em! Chiếc quạt có cái nút vặn, vặn tới đâu gió đổi tới đó. Phương trình này cũng có một cái nút vặn, là chữ m.": {
+"f": "toan/a517f63c30.mp3",
+"d": 6.68,
+"m": [
+[
+2,
+1.12
+],
+[
+15,
+4.28
+]
+]
+},
+"Vặn m bằng năm thì có hai nghiệm. Vặn m bằng chín thì nghiệm kép. Vặn m bằng mười thì vô nghiệm. Vậy vặn tới đâu là hết nghiệm?": {
+"f": "toan/75ad80daa2.mp3",
+"d": 7.25,
+"m": [
+[
+8,
+2.12
+],
+[
+15,
+3.99
+],
+[
+22,
+5.9
+]
+]
+},
+"Đề thi gọi m là tham số. Em cứ coi m như số đã biết rồi tính đen ta phẩy: chín trừ m. Muốn có nghiệm thì nó không âm, tức là m nhỏ hơn hoặc bằng chín.": {
+"f": "toan/517bde8a77.mp3",
+"d": 9.36,
+"m": [
+[
+7,
+1.99
+],
+[
+23,
+5.9
+]
+]
+},
+"Đọc đề phải kĩ. Đề nói có hai nghiệm phân biệt thì đen ta dương. Đề chỉ nói có nghiệm, hay có hai nghiệm, thì đen ta lớn hơn hoặc bằng không.": {
+"f": "toan/05826e3128.mp3",
+"d": 8.05,
+"m": [
+[
+4,
+1.43
+],
+[
+15,
+3.94
+]
+]
+},
+"Em thử nhé. Phương trình này có hai nghiệm phân biệt khi nào?": {
+"f": "toan/1de6831a64.mp3",
+"d": 2.95,
+"m": [
+[
+3,
+1.2
+]
+]
+},
+"Giỏi! Bốn trừ m phải dương, nên m nhỏ hơn bốn.": {
+"f": "toan/bc20dfc10a.mp3",
+"d": 3.1,
+"m": [
+[
+1,
+0.99
+]
+]
+},
+"Phân biệt thì đen ta phẩy phải dương hẳn, em nắm được rồi.": {
+"f": "toan/087c6a541a.mp3",
+"d": 2.97,
+"m": []
+},
+"Bốn trừ m phải dương. Vậy m lớn hơn hay nhỏ hơn bốn? Em chọn lại nhé.": {
+"f": "toan/63da0f992d.mp3",
+"d": 4.11,
+"m": [
+[
+5,
+1.58
+],
+[
+13,
+3.38
+]
+]
+},
+"Khi m bằng bốn thì đen ta phẩy bằng không, chỉ có nghiệm kép thôi. Em chọn lại nhé.": {
+"f": "toan/9d4ac232c1.mp3",
+"d": 4.85,
+"m": [
+[
+15,
+3.93
+]
+]
+},
+"Giờ tới bài hay gặp trong đề thi vào mười. Tìm m để tổng bình phương hai nghiệm bằng hai mươi. Việc đầu tiên: xét điều kiện có nghiệm.": {
+"f": "toan/e48fa0ecf2.mp3",
+"d": 6.7,
+"m": [
+[
+10,
+2.43
+],
+[
+21,
+5.13
+]
+]
+},
+"Việc thứ hai: ghi tổng và tích theo Vi ét. Việc thứ ba: đưa điều kiện về tổng và tích, được một phương trình của m, giải ra tám.": {
+"f": "toan/3d3053e942.mp3",
+"d": 6.94,
+"m": [
+[
+10,
+2.61
+]
+]
+},
+"Việc cuối: đối chiếu. Tám nhỏ hơn chín, nhận. Thử lại cho chắc: hai nghiệm là hai và bốn, bốn cộng mười sáu đúng bằng hai mươi.": {
+"f": "toan/f22b10a495.mp3",
+"d": 6.42,
+"m": [
+[
+4,
+1.6
+],
+[
+9,
+3.06
+]
+]
+},
+"Có khi ra hai giá trị của m mà chỉ nhận được một. Bài này cần tổng bình phương bằng hai mươi hai. Điều kiện là m lớn hơn hoặc bằng một.": {
+"f": "toan/dbb1b3d8e9.mp3",
+"d": 7.95,
+"m": [
+[
+13,
+3.04
+],
+[
+23,
+5.62
+]
+]
+},
+"Ghi tổng và tích theo Vi ét. Rồi thay vào: bình phương của tổng, trừ đi hai lần tích, bằng hai mươi hai.": {
+"f": "toan/998d33e469.mp3",
+"d": 5.59,
+"m": [
+[
+7,
+1.92
+]
+]
+},
+"Nhân ra rồi thu gọn, được phương trình của m. Giải ra hai và âm sáu. Âm sáu không đạt điều kiện nên phải loại.": {
+"f": "toan/eb2d92736c.mp3",
+"d": 6.17,
+"m": [
+[
+10,
+2.45
+],
+[
+16,
+4.4
+]
+]
+},
+"Cũng có phương trình mà vặn nút kiểu gì vẫn có nghiệm. Bài này đen ta là m bình phương cộng mười hai, lúc nào cũng dương.": {
+"f": "toan/01dd5b8ff4.mp3",
+"d": 6.31,
+"m": [
+[
+12,
+2.79
+]
+]
+},
+"Lỗi mất điểm nhiều nhất là tìm được m rồi quên đối chiếu điều kiện. Với âm sáu lúc nãy, phương trình làm gì có nghiệm mà tính.": {
+"f": "toan/bb48e6a37e.mp3",
+"d": 6.58,
+"m": [
+[
+15,
+3.34
+]
+]
+},
+"Bốn việc, em nhớ cho thầy: điều kiện, Vi ét, tìm m, đối chiếu. Làm vài câu rồi viết trọn một bài vào vở nhé!": {
+"f": "toan/2882fb6172.mp3",
+"d": 6.29,
+"m": [
+[
+14,
+4.28
 ]
 ]
 }

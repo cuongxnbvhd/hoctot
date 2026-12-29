@@ -1,6 +1,6 @@
 {
 "giong": "Hải Đăng",
-"nhip": 0.629,
+"nhip": 0.623,
 "loi": {
 "Bằng nhau chằn chặn! Ba phần tư với sáu phần tám, nhìn thì khác, mà hoá ra vẫn là từng ấy bánh.": {
 "f": "toan/54bd8271e8.mp3",
@@ -31436,6 +31436,116 @@
 [
 11,
 3.34
+]
+]
+},
+"Âm! Vì căn năm bé hơn ba. Âm thì phải đổi dấu: ba trừ căn năm. Em đừng bỏ gạch đứng vội, hỏi âm hay dương trước đã.": {
+"f": "toan/365a4cef00.mp3",
+"d": 7.6,
+"m": [
+[
+1,
+0.8
+],
+[
+7,
+2.66
+],
+[
+16,
+5.17
+]
+]
+},
+"Đến lượt em. Căn của một trừ căn hai, tất cả bình phương, thì bằng gì?": {
+"f": "toan/ae7387a1e9.mp3",
+"d": 3.54,
+"m": [
+[
+3,
+1.16
+]
+]
+},
+"Chính xác! Một bé hơn căn hai nên trong ngoặc âm, phải đổi dấu. Kết quả là số dương, hợp lí.": {
+"f": "toan/be2cfd2e6f.mp3",
+"d": 5.94,
+"m": [
+[
+2,
+0.98
+],
+[
+14,
+4.35
+]
+]
+},
+"Em gỡ được rồi! Trong ngoặc âm thì lấy số đối, thành căn hai trừ một.": {
+"f": "toan/5438bc88d7.mp3",
+"d": 3.98,
+"m": [
+[
+4,
+1.32
+]
+]
+},
+"Căn hai chừng một phẩy bốn, nên số này âm mất rồi. Dấu căn có cho ra số âm bao giờ đâu. Em chọn lại nhé.": {
+"f": "toan/d0fbc8f48a.mp3",
+"d": 6.57,
+"m": [
+[
+12,
+3.16
+],
+[
+22,
+5.68
+]
+]
+},
+"Đổi dấu là lấy số đối của cả hiệu, chứ không phải biến trừ thành cộng. Em chọn lại nhé.": {
+"f": "toan/047cce7a1e.mp3",
+"d": 4.98,
+"m": [
+[
+16,
+4.1
+]
+]
+},
+"Còn làm ngược lại, lấy căn trước, bình phương sau, thì về đúng số trong căn. Có dấu trừ đứng trước cũng vậy, vì bình phương nuốt dấu trừ.": {
+"f": "toan/57e149377e.mp3",
+"d": 8.15,
+"m": [
+[
+16,
+5.11
+]
+]
+},
+"Lỗi hay gặp nhất: thấy căn với bình phương là gạch cả hai đi, không thèm nhìn dấu. Số dương thì may mà đúng, số âm thì sai ngay.": {
+"f": "toan/6910059c87.mp3",
+"d": 7.81,
+"m": [
+[
+18,
+5.11
+]
+]
+},
+"Từ nay gặp căn của một bình phương, em viết gạch đứng trước, xét dấu sau. Chậm một nhịp mà chắc. Vào luyện tay thôi!": {
+"f": "toan/e60fd0b323.mp3",
+"d": 6.08,
+"m": [
+[
+16,
+3.73
+],
+[
+21,
+5.28
 ]
 ]
 }

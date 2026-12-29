@@ -1,6 +1,6 @@
 {
 "giong": "Hải Đăng",
-"nhip": 0.628,
+"nhip": 0.624,
 "loi": {
 "Bằng nhau chằn chặn! Ba phần tư với sáu phần tám, nhìn thì khác, mà hoá ra vẫn là từng ấy bánh.": {
 "f": "toan/54bd8271e8.mp3",
@@ -30928,6 +30928,443 @@
 [
 21,
 5.33
+]
+]
+},
+"Chào em! Cả mùa giải, đội bóng của Nam đá hai mươi trận. Trận nào Nam cũng ghi lại số bàn thắng của đội mình. Nhìn dãy số này mà hoa cả mắt!": {
+"f": "toan/7be55839e9.mp3",
+"d": 8.6,
+"m": [
+[
+2,
+1.11
+],
+[
+13,
+4.31
+],
+[
+25,
+7.06
+]
+]
+},
+"Đố em đoán nhanh, đừng đếm vội: đội của Nam hay ghi được mấy bàn nhất?": {
+"f": "toan/34e58fceeb.mp3",
+"d": 3.57,
+"m": []
+},
+"Mắt em tinh đấy. Nhưng nhìn áng chừng thì chưa chắc, mình đếm cho rõ nhé.": {
+"f": "toan/ae3f8b8367.mp3",
+"d": 3.76,
+"m": [
+[
+4,
+1.46
+]
+]
+},
+"Số hai cũng gặp nhiều thật. Muốn biết có nhiều nhất không thì phải đếm thôi.": {
+"f": "toan/3440dd042e.mp3",
+"d": 3.93,
+"m": [
+[
+6,
+1.95
+]
+]
+},
+"Thầy đếm rồi đây. Có ba trận không bàn nào, tám trận một bàn, sáu trận hai bàn, hai trận ba bàn, và một trận bốn bàn.": {
+"f": "toan/39ebf4f878.mp3",
+"d": 7.03,
+"m": [
+[
+4,
+1.45
+]
+]
+},
+"Số lần một giá trị xuất hiện gọi là tần số của giá trị ấy. Ở đây giá trị một xuất hiện tám lần, nên tần số của nó là tám.": {
+"f": "toan/7867bde3ee.mp3",
+"d": 7.12,
+"m": [
+[
+15,
+3.4
+]
+]
+},
+"Còn cả cái bảng này gọi là bảng tần số. Hàng trên ghi các giá trị khác nhau, hàng dưới ghi tần số của từng giá trị.": {
+"f": "toan/ab39f4d830.mp3",
+"d": 6.23,
+"m": [
+[
+10,
+2.37
+]
+]
+},
+"Làm sao biết mình đếm không sót trận nào? Em thử cộng hết hàng dưới xem được bao nhiêu.": {
+"f": "toan/8e1d767ac9.mp3",
+"d": 4.34,
+"m": [
+[
+9,
+2.51
+]
+]
+},
+"Được hai mươi, vừa đúng hai mươi trận. Các tần số cộng lại phải bằng số các số liệu. Lệch một thôi là đếm nhầm rồi.": {
+"f": "toan/8dcd0babe4.mp3",
+"d": 6.21,
+"m": [
+[
+8,
+2.16
+],
+[
+19,
+4.73
+]
+]
+},
+"Mẹo đếm cho khỏi sót: đi lần lượt từng số trong dãy, gặp số nào thì gạch một nét vào ô của số ấy. Đừng nhảy cóc.": {
+"f": "toan/b52d1afde9.mp3",
+"d": 7.05,
+"m": [
+[
+24,
+6.3
+]
+]
+},
+"Có bảng rồi thì hỏi gì cũng đáp được. Có mấy trận đội ghi từ hai bàn trở lên? Em cộng những ô nào?": {
+"f": "toan/a22218ad87.mp3",
+"d": 5.77,
+"m": [
+[
+9,
+2.41
+],
+[
+19,
+4.72
+]
+]
+},
+"Từ hai trở lên là hai, ba, bốn. Cộng ba tần số ấy: sáu, hai, một, vậy là chín trận.": {
+"f": "toan/ba48416cf3.mp3",
+"d": 5.24,
+"m": [
+[
+8,
+2.46
+]
+]
+},
+"Thế cả mùa đội ghi bao nhiêu bàn? Không phải hai mươi đâu, đó là số trận. Mình nhân số bàn với số trận, rồi cộng lại.": {
+"f": "toan/51469174e2.mp3",
+"d": 6.62,
+"m": [
+[
+8,
+2.08
+],
+[
+17,
+4.59
+]
+]
+},
+"Đến lượt em. Hà hỏi mỗi bạn trong lớp có mấy anh chị em ruột, rồi lập bảng này. Giá trị hai có tần số là bao nhiêu?": {
+"f": "toan/3770b74be8.mp3",
+"d": 6.93,
+"m": [
+[
+3,
+1.35
+],
+[
+19,
+5.31
+]
+]
+},
+"Chuẩn rồi! Dò giá trị hai ở hàng trên, nhìn xuống ngay dưới là sáu. Có sáu bạn như thế.": {
+"f": "toan/56f04d0e5e.mp3",
+"d": 5.62,
+"m": [
+[
+2,
+1.05
+],
+[
+15,
+4.69
+]
+]
+},
+"Em tìm ra rồi đó. Giá trị ở trên, tần số ở ngay bên dưới.": {
+"f": "toan/e7402cd954.mp3",
+"d": 4.08,
+"m": [
+[
+5,
+1.49
+]
+]
+},
+"Hai là giá trị, tức là có hai anh chị em. Thầy hỏi có mấy bạn như vậy cơ. Em nhìn xuống hàng dưới xem.": {
+"f": "toan/9e517f1125.mp3",
+"d": 6.42,
+"m": [
+[
+11,
+3.28
+],
+[
+19,
+5.13
+]
+]
+},
+"Mười tám nằm dưới số một. Em dò lại đúng cột có số hai nhé.": {
+"f": "toan/56972d2b14.mp3",
+"d": 3.47,
+"m": [
+[
+6,
+1.65
+]
+]
+},
+"Nhớ nhé: hàng trên là giá trị, hàng dưới là gặp mấy lần. Đếm xong thì cộng lại cho chắc. Giờ em làm người ghi sổ của đội nào!": {
+"f": "toan/690539e01f.mp3",
+"d": 7.24,
+"m": [
+[
+13,
+3.46
+],
+[
+20,
+5.46
+]
+]
+},
+"Chào em! Sắp hội thao, lớp Hà đặt giày cho cả lớp. Hà hỏi cỡ giày từng bạn, rồi lập bảng tần số gửi cho cửa hàng.": {
+"f": "toan/0d96f732ab.mp3",
+"d": 7.2,
+"m": [
+[
+2,
+0.97
+],
+[
+12,
+3.67
+]
+]
+},
+"Cô bán hàng bảo: cháu vẽ ra cho cô, cô liếc một cái là hiểu. Theo em, nên vẽ biểu đồ nào?": {
+"f": "toan/cb06a45bb9.mp3",
+"d": 5.98,
+"m": [
+[
+15,
+4.46
+]
+]
+},
+"Vẽ cột được đấy. Mà vẽ đoạn thẳng cũng được, thầy cho em xem cả hai.": {
+"f": "toan/9203337f0a.mp3",
+"d": 4.28,
+"m": [
+[
+4,
+1.4
+]
+]
+},
+"Vẽ đoạn thẳng được đấy. Mà vẽ cột cũng được, thầy cho em xem cả hai.": {
+"f": "toan/b119a268fc.mp3",
+"d": 3.88,
+"m": [
+[
+5,
+1.63
+]
+]
+},
+"Vẽ cột trước. Trục ngang ghi các giá trị, ở đây là cỡ giày. Trục đứng ghi tần số. Mỗi cột cao đúng bằng tần số của nó.": {
+"f": "toan/e428a1a8cf.mp3",
+"d": 7.5,
+"m": [
+[
+3,
+1.44
+],
+[
+14,
+3.85
+],
+[
+19,
+5.54
+]
+]
+},
+"Liếc một cái là thấy: cột ba mươi tám cao nhất. Cỡ ấy nhiều bạn đi nhất, tới mười hai bạn.": {
+"f": "toan/f787e405e9.mp3",
+"d": 5.06,
+"m": [
+[
+11,
+3.34
+]
+]
+},
+"Giờ vẽ đoạn thẳng. Trên mỗi cỡ giày, chấm một điểm cao bằng tần số. Rồi nối các điểm liền nhau lại.": {
+"f": "toan/c82169ab67.mp3",
+"d": 5.97,
+"m": [
+[
+4,
+1.53
+],
+[
+15,
+4.72
+]
+]
+},
+"Cả hai hình đều gọi là biểu đồ tần số, một cái dạng cột, một cái dạng đoạn thẳng. Hai trục thì y như nhau.": {
+"f": "toan/70b7f796d1.mp3",
+"d": 5.96,
+"m": [
+[
+19,
+4.78
+]
+]
+},
+"Muốn so cái nào nhiều, cái nào ít thì nhìn cột. Muốn thấy tần số lên xuống ra sao thì nhìn đường gấp khúc.": {
+"f": "toan/257b084569.mp3",
+"d": 5.75,
+"m": [
+[
+11,
+3.2
+]
+]
+},
+"Hình này không ghi số lên đầu cột. Vậy cỡ ba mươi bảy có mấy bạn? Em nhìn trục đứng xem mỗi vạch cách nhau bao nhiêu.": {
+"f": "toan/fdcd8b31e6.mp3",
+"d": 6.38,
+"m": [
+[
+8,
+1.94
+],
+[
+16,
+4.15
+]
+]
+},
+"Mỗi vạch cách nhau hai. Đỉnh cột nằm chính giữa vạch tám và vạch mười, vậy là chín bạn.": {
+"f": "toan/88014ae2ba.mp3",
+"d": 4.49,
+"m": [
+[
+5,
+1.64
+]
+]
+},
+"Lỗi hay gặp là đọc nhầm trục. Cột bốn mươi không cao bốn mươi đâu nhé. Bốn mươi là cỡ giày, còn tần số của nó là năm.": {
+"f": "toan/3effd2b44d.mp3",
+"d": 6.96,
+"m": [
+[
+7,
+1.99
+],
+[
+16,
+4.11
+]
+]
+},
+"Đến lượt em. Đây là số lần thắng của các bạn trong câu lạc bộ cờ vua. Có bao nhiêu bạn thắng đúng ba trận?": {
+"f": "toan/db58c23fa8.mp3",
+"d": 5.7,
+"m": [
+[
+3,
+1.24
+],
+[
+17,
+4.29
+]
+]
+},
+"Tuyệt! Từ số ba dóng lên gặp điểm, rồi dóng ngang sang trái gặp vạch sáu. Có sáu bạn.": {
+"f": "toan/548695b9d1.mp3",
+"d": 5.31,
+"m": [
+[
+1,
+0.73
+],
+[
+16,
+4.69
+]
+]
+},
+"Đúng là sáu bạn. Dóng lên rồi dóng ngang, thế là không nhầm trục nữa.": {
+"f": "toan/8792c9b015.mp3",
+"d": 3.57,
+"m": [
+[
+4,
+1.37
+]
+]
+},
+"Ba là số trận thắng, nằm ở trục ngang. Em dóng từ số ba lên, rồi nhìn sang trục đứng xem.": {
+"f": "toan/7dc2fd1392.mp3",
+"d": 5.41,
+"m": [
+[
+9,
+2.47
+]
+]
+},
+"Tám là điểm cao nhất, nhưng điểm ấy nằm trên số hai cơ. Em tìm điểm nằm trên số ba nhé.": {
+"f": "toan/7e18661018.mp3",
+"d": 5.59,
+"m": [
+[
+13,
+4.04
+]
+]
+},
+"Ngang là giá trị, đứng là tần số. Nhìn trục trước, đọc số sau. Cô bán giày hiểu rồi, giờ đến lượt em luyện mắt!": {
+"f": "toan/709ff1a2f7.mp3",
+"d": 7.58,
+"m": [
+[
+8,
+2.5
+],
+[
+14,
+4.8
 ]
 ]
 }

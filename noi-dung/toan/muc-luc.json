@@ -126,7 +126,8 @@
       "chuong": "Chương VII, VIII",
       "ki": 2,
       "chang": [
-        { "id": "ts1", "lop": 9, "ten": "Bảng, biểu đồ tần số", "file": "lop-9/ts1.json" }
+        { "id": "ts1", "lop": 9, "ten": "Bảng, biểu đồ tần số", "file": "lop-9/ts1.json" },
+        { "id": "ts2", "lop": 9, "ten": "Tần số tương đối", "file": "lop-9/ts2.json" }
       ]
     }
   ]

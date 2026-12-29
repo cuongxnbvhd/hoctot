@@ -49,8 +49,8 @@
         { "noi": "Vì sao? Vì x bằng âm năm cũng bé hơn chín, mà căn của âm năm thì không có. Phải kèm theo x không âm.", "bang": "$~sqrt(x) < 3$: $~0 <= x < 9$ ✓" },
         { "xoa": true, "noi": "Giờ tới phân thức. Tìm x để nó âm. Mẫu là căn x cộng một, luôn dương. Vậy chỉ cần tử âm.", "bang": "$~(sqrt(x) - 2)/(sqrt(x) + 1) < 0$ với $~x >= 0$\n$~sqrt(x) - 2 < 0$, tức là $~sqrt(x) < 2$\n$~0 <= x < 4$" },
         { "xoa": true, "noi": "Em thử nhé. Với x không âm, tìm x để phân thức này dương.", "bang": "$~(sqrt(x) - 5)/(sqrt(x) + 2) > 0$", "dk": "x >= 0", "chon": ["$~x > 5$", "$~x > 25$", "$~0 <= x < 25$"], "dung": 1, "khen": "Quá chuẩn! Mẫu luôn dương, tử dương khi căn x lớn hơn năm.", "khen_lai": "Đã ra, x lớn hơn hai mươi lăm. Mẫu dương sẵn nên chỉ xét tử.", "sua": ["Căn x lớn hơn năm thì x lớn hơn bao nhiêu? Bình phương lên rồi em chọn lại nhé.", null, "Thử x bằng không xem: tử ra âm năm, phân thức âm mất rồi. Em chọn lại nhé."] },
-        { "xoa": true, "noi": "Muốn so với một số khác không thì chuyển hết sang một vế, quy đồng, rồi xét dấu. Đừng nhân chéo khi chưa biết mẫu âm hay dương.", "bang": "$~sqrt(x)/(sqrt(x) + 3) < 1/2$ với $~x >= 0$\n$~sqrt(x)/(sqrt(x) + 3) - 1/2 < 0$, tức là $~(sqrt(x) - 3)/(2(sqrt(x) + 3)) < 0$" },
-        { "noi": "Mẫu luôn dương, nên tử phải âm: căn x bé hơn ba. Vậy x từ không đến dưới chín. Lại đúng dạng em vừa làm.", "bang": "$~sqrt(x) - 3 < 0$, nên $~0 <= x < 9$" },
+        { "xoa": true, "noi": "Muốn so với một số khác không thì chuyển hết sang một vế, quy đồng, rồi xét dấu. Đừng nhân chéo khi chưa biết mẫu âm hay dương.", "bang": "$~sqrt(x)/(sqrt(x) + 3) < 1/2$ với $~x >= 0$\n$~sqrt(x)/(sqrt(x) + 3) - 1/2 < 0$\n$~(2sqrt(x) - (sqrt(x) + 3))/(2(sqrt(x) + 3)) < 0$" },
+        { "xoa": true, "noi": "Mẫu luôn dương, nên tử phải âm: căn x bé hơn ba. Vậy x từ không đến dưới chín. Lại đúng dạng em vừa làm.", "bang": "Tử: $2sqrt(x) - (sqrt(x) + 3) = sqrt(x) - 3$\n$~(sqrt(x) - 3)/(2(sqrt(x) + 3)) < 0$ khi $~sqrt(x) < 3$\nVậy $~0 <= x < 9$" },
         { "xoa": true, "noi": "So sánh A với một cũng thế: lấy A trừ một rồi xem dấu của hiệu. Hiệu âm thì A bé hơn một.", "bang": "Với $~A = (sqrt(x) - 1)/(sqrt(x) + 2)$, $~x >= 0$:\n$~A - 1 = (sqrt(x) - 1 - sqrt(x) - 2)/(sqrt(x) + 2) = (-3)/(sqrt(x) + 2) < 0$\nVậy $~A < 1$" },
         { "dang": "mung", "xoa": true, "noi": "Chuyển về một vế, xét dấu tử, dấu mẫu, rồi nhớ x không âm. Em cứ chậm mà chắc, từng dòng một. Bắt tay vào nào!", "bang": "1. Chuyển về một vế, quy đồng\n2. Mẫu dương hay âm? Vậy tử phải thế nào?\n3. Kết hợp **điều kiện** của $x$" }
       ],
@@ -153,8 +153,8 @@
           {
             "ten": "Rút gọn đến cùng",
             "diem": 0.5,
-            "dat": "Phân tích tử thành tích, rút gọn ngoặc chung, ra đúng kết quả của bài mẫu. Con làm cách khác mà đúng thì vẫn đạt. Đúng cách mà nhầm một chỗ, hoặc dừng ở phân thức chưa gọn hết, thì cho một nửa.",
-            "chua": "Gạch từng số hạng khi tử và mẫu còn là tổng, hiệu.",
+            "dat": "Phân tích tử thành tích, rút gọn ngoặc chung, ra đúng kết quả của bài mẫu. Con làm cách khác mà đúng thì vẫn đạt. Đã đặt được nhân tử chung mà chưa gạch ngoặc giống nhau, nhầm một chỗ, hoặc gom tử sai từ bước trước mà làm tiếp đúng cách, thì cho một nửa.",
+            "chua": "Dừng ngay sau khi gom tử, hoặc gạch từng số hạng khi tử và mẫu còn là tổng, hiệu.",
             "khen": "Con rút gọn đến cùng, kết quả rất gọn.",
             "sua": "Con đặt nhân tử chung ở tử rồi gạch ngoặc giống nhau.",
             "sua_ngan": "bước rút gọn"

@@ -167,8 +167,8 @@
           {
             "ten": "Rút gọn, kết luận",
             "diem": 1,
-            "dat": "Phân tích tử thành tích, rút gọn ngoặc chung và ra đúng kết quả của bài mẫu. Con làm cách khác mà đúng, hoặc quên nhắc lại điều kiện ở câu cuối, thì vẫn đạt. Con dừng ở phân thức chưa gọn hết, hoặc bước trước sai số nhưng cách làm đúng, thì cho một nửa.",
-            "chua": "Gạch từng số hạng khi tử và mẫu còn là tổng, hiệu.",
+            "dat": "Phân tích tử thành tích, rút gọn ngoặc chung và ra đúng kết quả của bài mẫu. Con làm cách khác mà đúng, hoặc quên nhắc lại điều kiện ở câu cuối, thì vẫn đạt. Đã đặt được nhân tử chung mà chưa gạch ngoặc giống nhau, hoặc bước trước sai số mà làm tiếp đúng cách, thì cho một nửa.",
+            "chua": "Dừng ngay sau khi gom tử, hoặc gạch từng số hạng khi tử và mẫu còn là tổng, hiệu.",
             "khen": "Con rút gọn đến cùng và kết quả rất gọn.",
             "sua": "Con đặt nhân tử chung ở tử rồi mới gạch ngoặc giống nhau.",
             "sua_ngan": "bước rút gọn"

@@ -37,8 +37,9 @@ async function nhieuThang([rong, cao, xa]) {
   await m.mo(); await m.kho(k); await m.mo(); if (xa) { await m.js(`const K=await import('/app/kho.js');K.xemKho({...K.kho()});location.hash='#/phu-huynh'`); await m.doi(`!!document.querySelector('.luoi section')`); } else await vaoPH(m);
   const dung = (ten, dk, ct) => p.dung(`${m.ten}: ${ten}`, dk, ct), cot = rong < 500 ? 'dt' : 'ip';
   let d = await m.js(`return [...document.querySelectorAll('.viec-cho .nut')].map(e=>{const b=e.getBoundingClientRect();return Math.round(b.width)+'x'+Math.round(b.height)}).join()`); dung('hai nút việc chờ bằng nhau', d.includes(',') && new Set(d.split(',')).size === 1, d);
-  for (const [t, toiDa] of [['Tổng quan', 2.6], ['Bài viết', 3.6], ['Bài học', 2.8], ['Quà', 1.3], ...(xa ? [] : [['Cài đặt', 1.6]])]) {
-    await sangMuc(m, t); const man = (await m.js(`return document.querySelector('.phu-huynh').scrollHeight`)) / cao, x = await m.tran() || await lechCao(m); dung(`${t} dài ${man.toFixed(1)} màn, không quá ${toiDa}`, man <= toiDa); if (x) p.hong(`${m.ten}, ${t}: ${x}`);
+  // Mục Bài học: một núi đang mở chừng 1,2 màn, mỗi dòng núi chừng 0,13 màn. Tính theo số núi, thêm núi thì khỏi sửa
+  for (const [t, muc] of [['Tổng quan', 2.6], ['Bài viết', 3.6], ['Bài học', 0], ['Quà', 1.3], ...(xa ? [] : [['Cài đặt', 1.6]])]) {
+    await sangMuc(m, t); const toiDa = muc || +(1.2 + 0.13 * (await m.js(`return document.querySelectorAll('.hang-nui').length`))).toFixed(1), man = (await m.js(`return document.querySelector('.phu-huynh').scrollHeight`)) / cao, x = await m.tran() || await lechCao(m); dung(`${t} dài ${man.toFixed(1)} màn, không quá ${toiDa}`, man <= toiDa); if (x) p.hong(`${m.ten}, ${t}: ${x}`);
     await m.chup(`ph-${cot}-${t.normalize('NFD').replace(/[^a-zA-Z]/g, '').toLowerCase()}.png`);
   }
   await sangMuc(m, 'Bài viết'); d = await m.js(`return [document.querySelectorAll('.bai-cho li').length,document.querySelector('.muc-ph .so-cho').textContent,document.querySelectorAll('.cac-thang > .mo').length,document.querySelectorAll('.cac-thang > li').length>2].join()`); dung('đủ 9 bài chờ, chỉ mở một tháng', d === '9,9,1,true', d); d = await m.js(`return document.querySelector('.tom-tat').innerText`); dung('tóm tắt mục hay thiếu, chữ hay sai', /Con hay thiếu: mục .+, 4 trong 8 bài/.test(d) && d.includes('trò chơi'), d);

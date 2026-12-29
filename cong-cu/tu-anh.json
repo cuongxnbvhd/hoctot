@@ -78,7 +78,8 @@
     "tg5": { "bought": "bɔːt", "brought": "brɔːt", "taught": "tɔːt", "came": "keɪm", "gave": "ɡeɪv", "made": "meɪd", "sang": "sæŋ", "swam": "swæm", "ran": "ræn", "wrote": "rəʊt", "rode": "rəʊd", "spoke": "spəʊk", "didn't": "ˈdɪdnt" },
     "tg6": { "far": "fɑː", "straight": "streɪt", "left": "left", "cross": "krɒs", "metre": "ˈmiːtə", "kilometre": "ˈkɪləmiːtə" },
     "tg7": { "soon": "suːn", "tonight": "təˈnaɪt" },
-    "tg8": { "while": "waɪl" }
+    "tg8": { "while": "waɪl" },
+    "nc3": { "although": "ɔːlˈðəʊ", "though": "ðəʊ", "even": "ˈiːvn", "however": "haʊˈevə" }
   },
   "khac": {
     "pot": "pɒt", "drop": "drɒp", "railway": "ˈreɪlweɪ", "station": "ˈsteɪʃn", "gallery": "ˈɡæləri", "space": "speɪs", "person": "ˈpɜːsn", "question": "ˈkwestʃən", "ready": "ˈredi", "runner": "ˈrʌnə", "swimmer": "ˈswɪmə", "grass": "ɡrɑːs", "thin": "θɪn", "thing": "θɪŋ", "pagoda": "pəˈɡəʊdə", "uk": "ˌjuːˈkeɪ", "usa": "ˌjuːesˈeɪ", "lion": "ˈlaɪən", "bamboo": "ˌbæmˈbuː", "pole": "pəʊl", "paddy": "ˈpædi", "basketball": "ˈbɑːskɪtbɔːl", "test": "test", "musical": "ˈmjuːzɪkl", "instrument": "ˈɪnstrəmənt", "television": "ˈtelɪvɪʒn", "pound": "paʊnd", "spot": "spɒt", "top": "tɒp", "tag": "tæɡ", "sign": "saɪn", "pull": "pʊl", "pool": "puːl", "cousin": "ˈkʌzn", "minute": "ˈmɪnɪt",
@@ -97,7 +98,10 @@
     "nature": "ˈneɪtʃə",
     "heard": "hɜːd", "ate": "et", "restaurant": "ˈrestrɒnt", "pass": "pɑːs", "lend": "lend", "tell": "tel", "break": "breɪk", "miss": "mɪs", "health": "helθ", "chopsticks": "ˈtʃɒpstɪks", "dish": "dɪʃ", "present": "ˈpreznt", "factory": "ˈfæktri", "invite": "ɪnˈvaɪt", "customer": "ˈkʌstəmə",
     "broke": "brəʊk", "laugh": "lɑːf", "able": "ˈeɪbl",
-    "tap": "tæp", "bridge": "brɪdʒ"
+    "tap": "tæp", "bridge": "brɪdʒ",
+    "talent": "ˈtælənt", "horror": "ˈhɒrə", "carbon": "ˈkɑːbən", "footprint": "ˈfʊtprɪnt", "endangered": "ɪnˈdeɪndʒəd", "species": "ˈspiːʃiːz", "language": "ˈlæŋɡwɪdʒ", "barrier": "ˈbæriə", "social": "ˈsəʊʃl", "network": "ˈnetwɜːk", "video": "ˈvɪdiəʊ",
+    "cola": "ˈkəʊlə", "beach": "biːtʃ", "without": "wɪˈðaʊt", "salt": "sɔːlt", "meat": "miːt", "believe": "bɪˈliːv", "poor": "pɔː", "find": "faɪnd", "life": "laɪf", "part": "pɑːt", "noisy": "ˈnɔɪzi", "try": "traɪ", "slept": "slept", "sat": "sæt", "glue": "ɡluː",
+    "drops": "drɒps", "eighty": "ˈeɪti"
   },
   "ten": {
       "Nam": "nɑːm", "Minh": "mɪn", "Hà": "hɑː", "Ha": "hɑː", "Lan": "lɑːn", "Mai": "maɪ", "Noi": "nɔɪ", "Viet": "vjet", "Tom": "tɒm", "Anna": "ˈænə",

@@ -32,4 +32,9 @@
     { "id": "tg7", "lop": 7, "ten": "Chuyện tương lai", "file": "lop-7/tg7.json" },
     { "id": "tg8", "lop": 8, "ten": "Lúc ấy đang làm gì?", "file": "lop-8/tg8.json" },
     { "id": "tg9", "lop": 8, "ten": "Nhìn chữ, chọn thì", "file": "lop-8/tg9.json" }
+  ] }, { "id": "noi-cau", "ten": "Nối câu, đổi câu", "dich": "Đỉnh Viết lại câu lớp 8",
+  "chang": [
+    { "id": "nc1", "lop": 6, "ten": "Và, nhưng, nên, vì", "file": "lop-6/nc1.json" },
+    { "id": "nc2", "lop": 7, "ten": "Dựng câu từ gợi ý", "file": "lop-7/nc2.json" },
+    { "id": "nc3", "lop": 7, "ten": "Tuy nhưng", "file": "lop-7/nc3.json" }
   ] } ] }

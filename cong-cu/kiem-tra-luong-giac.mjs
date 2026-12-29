@@ -24,12 +24,12 @@ function giaTriHinh(P, dinh, ten = {}) {
   Object.entries(ten).forEach(([t, g]) => { b[t] = b[g] || b['goc ' + g] || tinh(sua(doc(g)), b); });
   return b;
 }
-// sin(B), tan(C): chữ hoa đứng một mình sau tên tỉ số là góc
+// sin(B), tan(OAB): chữ hoa đứng một mình hay ba chữ sau tên tỉ số là góc
 function sua(n) {
   if (!n || typeof n !== 'object') return n;
   if (Array.isArray(n)) return n.map(sua);
   const kq = Object.fromEntries(Object.entries(n).map(([k, v]) => [k, typeof v === 'object' ? sua(v) : v]));
-  if (n.k === 'ham' && /^(sin|cos|tan|cot)$/.test(n.v) && n.ds[0].k === 'bien' && /^[A-Z]$/.test(n.ds[0].v)) kq.ds = [{ k: 'bien', v: 'goc ' + n.ds[0].v }];
+  if (n.k === 'ham' && /^(sin|cos|tan|cot)$/.test(n.v) && n.ds[0].k === 'bien' && /^[A-Z]([A-Z]{2})?$/.test(n.ds[0].v)) kq.ds = [{ k: 'bien', v: 'goc ' + n.ds[0].v }];
   return kq;
 }
 const DINH = /^([A-Z]{3}) ([A-Z])$/;
@@ -90,7 +90,7 @@ export function dungO(p, hinh) {
   if (hinh.some((b) => bien.some((x) => !(x in b)))) return null;
   return hinh.every((b) => {
     const g = n.ve.map((v) => tinh(v, b));
-    return n.dau.every((d, i) => (d === '~=' ? dungTron(g[i], chu[i + 1]) ?? Math.abs(gan(g[i]) / gan(g[i + 1]) - 1) < 0.02 : d === '=' && !cacBien(n.ve[i]).size && !cacBien(n.ve[i + 1]).size ? bang(g[i], g[i + 1]) : { '=': bang(g[i], g[i + 1]), '!=': !bang(g[i], g[i + 1]), '<': gan(g[i]) < gan(g[i + 1]), '>': gan(g[i]) > gan(g[i + 1]), '<=': gan(g[i]) <= gan(g[i + 1]) + 1e-9, '>=': gan(g[i]) >= gan(g[i + 1]) - 1e-9 }[d]));
+    return n.dau.every((d, i) => (d === '~=' ? dungTron(g[i], n.dau.slice(i + 1).every((x) => x === '=') ? chu[chu.length - 1] : chu[i + 1]) ?? Math.abs(gan(g[i]) / gan(g[i + 1]) - 1) < 0.02 : d === '=' && !cacBien(n.ve[i]).size && !cacBien(n.ve[i + 1]).size ? bang(g[i], g[i + 1]) : { '=': bang(g[i], g[i + 1]), '!=': !bang(g[i], g[i + 1]), '<': gan(g[i]) < gan(g[i + 1]), '>': gan(g[i]) > gan(g[i + 1]), '<=': gan(g[i]) <= gan(g[i + 1]) + 1e-9, '>=': gan(g[i]) >= gan(g[i + 1]) - 1e-9 }[d]));
   });
 }
 const congThuc = (s) => ('' + s).split('$').filter((_, i) => i % 2);
@@ -98,7 +98,7 @@ const congThuc = (s) => ('' + s).split('$').filter((_, i) => i % 2);
 const tronTiSo = (n) => { if (!n || typeof n !== 'object') return n; if (Array.isArray(n)) return n.map(tronTiSo); if (n.k === 'ham' && /^(sin|cos|tan|cot)$/.test(n.v) && !cacBien(n).size) { const g = tinh(n); if (g.can === true) return { k: 'so', v: raThapPhan(lamTronSo(g, 3)) }; } return Object.fromEntries(Object.entries(n).map(([k, v]) => [k, typeof v === 'object' ? tronTiSo(v) : v])); };
 function tronSom(p) {
   const m = p.replace(/^\s*~/, '').split('~='); if (m.length !== 2) return null; const ve = m[0].split('=').pop(); if (!LG.test(ve)) return null;
-  try { const n = doc(ve); return cacBien(n).size ? null : dungTron(tinh(tronTiSo(n)), m[1]) === false ? `làm tròn tỉ số trước (3 chữ số) thì ra khác ${m[1].trim()}: ${p}` : null; } catch (e) { return null; }
+  try { const n = doc(ve); return cacBien(n).size ? null : dungTron(tinh(tronTiSo(n)), m[1]) === false ? 'có bộ số mà làm tròn tỉ số trước (3 chữ số) thì ra đáp số khác, bài giảng phải dặn chỉ làm tròn ở cuối' : null; } catch (e) { return null; }
 }
 
 // Mọi khẳng định $~...$ trong các dòng phải đúng với hình. Dòng nói về chỗ sai (có ✗) thì phải sai

@@ -162,7 +162,9 @@
       "ki": 1,
       "chang": [
         { "id": "lg1", "lop": 9, "ten": "sin, cos, tan, cot", "file": "lop-9/lg1.json" },
-        { "id": "lg2", "lop": 9, "ten": "Góc đặc biệt, góc phụ nhau", "file": "lop-9/lg2.json" }
+        { "id": "lg2", "lop": 9, "ten": "Góc đặc biệt, góc phụ nhau", "file": "lop-9/lg2.json" },
+        { "id": "lg3", "lop": 9, "ten": "Tính cạnh khi biết góc", "file": "lop-9/lg3.json" },
+        { "id": "lg4", "lop": 9, "ten": "Giải tam giác vuông", "file": "lop-9/lg4.json" }
       ]
     },
     {

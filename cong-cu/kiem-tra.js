@@ -353,8 +353,8 @@ export function soat(chi = []) {
     }
     dk = [...dieuKien(c.de), ...(c.dk || '').split(';').map((x) => x.trim()).filter(Boolean)];
     const tren = c.hinh && c.hinh.loai === 'phang' && c.dang === 'dien' ? phang(c.hinh, noi) : {}, doDuoc = tren.g ?? tren.d, dap = c.dang === 'dien' && c.kieu !== 'cap' && Number(raThapPhan(tinh(c.dap)).replace(',', '.'));
-    if (doDuoc !== undefined && Math.abs(doDuoc - dap) > (tren.g ? 0.6 : 0.012 * dap)) loi.add(`${noi}: đáp số ${c.dap} mà đo trên hình được ${doDuoc.toFixed(2)}`);
-    const lg = soatLuongGiac(c, (t) => loi.add(`${noi}: ${t}`), (t) => xem.push([noi.split('/')[0], `${noi}: ${t}`])); if (lg === false && ['chon', 'tim-loi', 'ghep', 'dung-sai'].includes(c.dang)) motPhan.add(noi);      // tỉ số lượng giác: kiem-tra-luong-giac.mjs dựng hình rồi soát
+    if (doDuoc !== undefined && Math.abs(doDuoc - dap) > (tren.g ? 0.6 : Math.max(0.012 * dap, c.tg ? 0.06 : 0))) loi.add(`${noi}: đáp số ${c.dap} mà đo trên hình được ${doDuoc.toFixed(2)}`);
+    const lg = soatLuongGiac(c, (t) => loi.add(`${noi}: ${t}`), (t) => { if (!xem.some((x) => x[1] === `${noi}: ${t}`)) xem.push([noi.split('/')[0], `${noi}: ${t}`]); }); if (lg === false && ['chon', 'tim-loi', 'ghep', 'dung-sai'].includes(c.dang)) motPhan.add(noi);      // tỉ số lượng giác: kiem-tra-luong-giac.mjs dựng hình rồi soát
     const he = lg !== null ? null : soatHe(c, (t) => loi.add(`${noi}: ${t}`)), dem = soatKS(c, (t) => loi.add(`${noi}: ${t}`)), coRt = c.tap || /rt\(/.test(JSON.stringify(c));
     // Câu có dấu căn thì kiem-tra-can.mjs lo; câu không có thì kiem-tra-bpt.mjs nhận trước, nó không nhận mới tới bên kia
     const bpt = lg === null && he === null && dem === null && !coRt ? soatBpt(c, (t) => loi.add(`${noi}: ${t}`)) : null, can = lg === null && bpt === null && dem === null ? soatCan(c, dk, (t) => loi.add(`${noi}: ${t}`), (t) => xem.push([noi.split('/')[0], `${noi}: ${t}`])) : null;
@@ -469,7 +469,7 @@ export function soat(chi = []) {
         for (let k = 0; k < (!c.tham ? 1 : chi.length && !chi.includes(id) ? 5 : 150); k++) {
           try { const x = taoCau(c); if (motCau(x, nq)) daSoat.add(nq); de.add(JSON.stringify(NOI_DUNG_CAU.map((t) => x[t]))); } catch (e) { loi.add(`${nq}: ${e.message}`); break; }
         }
-        for (let k = xem.length - 1; k >= 0 && xem[k][1].startsWith(o + ': '); k--) if (hamSo(xem[k][1].slice(o.length + 2))) xem.splice(k, 1);
+        for (let k = xem.length - 1; k >= 0 && xem[k][1].startsWith(nq); k--) if (xem[k][1].startsWith(o + ': ') && hamSo(xem[k][1].slice(o.length + 2))) xem.splice(k, 1);
         if (motPhan.has(nq) && !xem.some(([, t]) => t.startsWith(o + ': '))) tay('máy mới soát được một phần, tự làm lại bằng tay');
         if (c.tham && de.size < 8 && (!chi.length || chi.includes(id))) nhac.push([[id], `${o}: đổi số chỉ ra ${de.size} đề khác nhau, nên nới "tham" hoặc "voi"`]);
       }

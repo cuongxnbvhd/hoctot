@@ -1,6 +1,6 @@
 {
 "giong": "Hải Đăng",
-"nhip": 0.615,
+"nhip": 0.632,
 "loi": {
 "Bằng nhau chằn chặn! Ba phần tư với sáu phần tám, nhìn thì khác, mà hoá ra vẫn là từng ấy bánh.": {
 "f": "toan/54bd8271e8.mp3",
@@ -42130,6 +42130,618 @@
 [
 25,
 6.54
+]
+]
+},
+"Chào em! Công viên có hai cái cầu trượt cao bằng nhau. Cái bên trái trượt êm ru, cái bên phải vèo một phát đã tới đất. Vì sao lại khác nhau thế nhỉ?": {
+"f": "toan/6b392aed47.mp3",
+"d": 8.94,
+"m": [
+[
+2,
+1.12
+],
+[
+12,
+3.65
+],
+[
+27,
+7.67
+]
+]
+},
+"Tại cái góc ở chân cầu. Góc bé thì thoải, góc to thì dốc. Cao bằng nhau mà trượt khác hẳn, chỉ vì cái góc ấy.": {
+"f": "toan/c47798494c.mp3",
+"d": 6.86,
+"m": [
+[
+6,
+1.72
+],
+[
+14,
+4.57
+]
+]
+},
+"Không có thước đo góc thì nói dốc cỡ nào bằng cách gì? Người ta lấy độ dài các cạnh ra so. Muốn so thì phải gọi đúng tên từng cạnh đã.": {
+"f": "toan/3b0c628d1a.mp3",
+"d": 7.85,
+"m": [
+[
+13,
+3.49
+],
+[
+22,
+5.81
+]
+]
+},
+"Cạnh huyền thì em quen rồi. Nó nằm đối diện góc vuông và dài nhất. Đứng ở góc nào nhìn, nó cũng vẫn là cạnh huyền.": {
+"f": "toan/b699b781be.mp3",
+"d": 6.2,
+"m": [
+[
+6,
+1.78
+],
+[
+15,
+4.09
+]
+]
+},
+"Bây giờ em tưởng tượng mình đứng ở góc B. Cạnh nào nằm tít phía bên kia, không chạm vào chỗ em đứng?": {
+"f": "toan/ac2fb29be2.mp3",
+"d": 5.1,
+"m": [
+[
+10,
+2.42
+]
+]
+},
+"Cạnh A C! Nó nằm đối diện góc B nên gọi là cạnh đối. Còn A B dính ngay vào góc B thì gọi là cạnh kề.": {
+"f": "toan/0d229ea825.mp3",
+"d": 5.88,
+"m": [
+[
+3,
+1.18
+],
+[
+14,
+3.55
+]
+]
+},
+"Thầy đổi chỗ, sang đứng ở góc C nhé. Tam giác vẫn y nguyên, mà hai cái tên đổi cho nhau. A B thành cạnh đối, A C thành cạnh kề.": {
+"f": "toan/4814b27ebe.mp3",
+"d": 8.18,
+"m": [
+[
+9,
+2.9
+],
+[
+21,
+5.83
+]
+]
+},
+"Có bạn hỏi: cạnh huyền cũng chạm vào góc C, sao không gọi là cạnh kề? Vì nó có tên riêng rồi. Cạnh kề luôn luôn là một cạnh góc vuông.": {
+"f": "toan/69dbbd3bf4.mp3",
+"d": 7.91,
+"m": [
+[
+16,
+4.38
+],
+[
+22,
+6.08
+]
+]
+},
+"Sách hay vẽ tam giác xoay nghiêng đủ kiểu. Em đừng nhớ theo trên dưới, trái phải. Tìm góc vuông trước, rồi cạnh huyền, sau cùng mới tới đối và kề.": {
+"f": "toan/b5350c689b.mp3",
+"d": 7.96,
+"m": [
+[
+9,
+2.35
+],
+[
+17,
+4.46
+]
+]
+},
+"Thử luôn với hình này. Tam giác vuông tại D. Cạnh đối của góc F là cạnh nào?": {
+"f": "toan/41db24fef4.mp3",
+"d": 4.49,
+"m": [
+[
+5,
+1.64
+],
+[
+10,
+3.01
+]
+]
+},
+"Tinh lắm! Hình nằm nghiêng mà em vẫn tìm ra cạnh không chạm vào góc F.": {
+"f": "toan/93f22fb923.mp3",
+"d": 3.54,
+"m": [
+[
+2,
+1.14
+]
+]
+},
+"Đúng rồi, D E không chạm vào góc F, nên nó là cạnh đối.": {
+"f": "toan/8be2cbd6d4.mp3",
+"d": 3.43,
+"m": []
+},
+"D F dính vào góc F mất rồi. Cạnh đối thì không chạm vào góc đang xét. Em chọn lại nhé.": {
+"f": "toan/b86845eed4.mp3",
+"d": 5.38,
+"m": [
+[
+8,
+2.3
+],
+[
+17,
+4.52
+]
+]
+},
+"E F nằm đối diện góc vuông, nó tên là gì em nhớ không? Em chọn lại nhé.": {
+"f": "toan/ea20d51927.mp3",
+"d": 4.61,
+"m": [
+[
+14,
+3.78
+]
+]
+},
+"Nhiều khi người ta đặt tên luôn cho góc bằng chữ Hi Lạp: an pha, bê ta. Nghe lạ tai thôi, nó vẫn chỉ là tên của một góc.": {
+"f": "toan/c53b603481.mp3",
+"d": 7.4,
+"m": [
+[
+17,
+3.82
+]
+]
+},
+"Em nhớ giùm thầy: đổi góc là đổi tên, riêng cạnh huyền thì không đổi. Giờ làm mấy câu cho quen mắt nhé!": {
+"f": "toan/033db93977.mp3",
+"d": 5.99,
+"m": [
+[
+15,
+4.61
+]
+]
+},
+"Cổng bệnh viện có cái dốc cho xe lăn. Quy định là cứ lên cao một mét thì dốc phải chạy ngang ít nhất mười hai mét. Sao họ không ghi số đo góc nhỉ?": {
+"f": "toan/d83222390f.mp3",
+"d": 7.89,
+"m": [
+[
+9,
+2.17
+],
+[
+27,
+6.25
+]
+]
+},
+"Vì thợ xây chỉ cần thước dây: lấy chiều cao chia cho chiều ngang. Thế nếu dốc cao gấp đôi, dài cũng gấp đôi, thì phép chia ấy có ra khác không?": {
+"f": "toan/c4bbff81ac.mp3",
+"d": 8.45,
+"m": [
+[
+14,
+4.09
+]
+]
+},
+"Không khác! Góc giữ nguyên thì hai tam giác đồng dạng, tỉ số giữa hai cạnh giữ nguyên theo. Tỉ số chỉ phụ thuộc vào góc, không phụ thuộc hình to hay nhỏ.": {
+"f": "toan/e3a34b628a.mp3",
+"d": 8.27,
+"m": [
+[
+2,
+1.06
+],
+[
+19,
+5.3
+]
+]
+},
+"Thế là mỗi góc nhọn có mấy con số của riêng nó. Lấy cạnh đối chia cho cạnh huyền thì gọi là sin. Lấy cạnh kề chia cho cạnh huyền thì gọi là cô sin.": {
+"f": "toan/eefd312d8a.mp3",
+"d": 8.31,
+"m": [
+[
+12,
+2.8
+],
+[
+23,
+5.97
+]
+]
+},
+"Còn đối chia cho kề thì gọi là tang, viết là tan. Lật ngược lại, kề chia cho đối, thì gọi là cô tang, viết là cot.": {
+"f": "toan/73ca9c8852.mp3",
+"d": 7.4,
+"m": [
+[
+12,
+3.36
+]
+]
+},
+"Bốn cái một lúc thì dễ lẫn, nên học sinh truyền nhau câu vè này: sin đi học, cô sin không hư, tang đoàn kết, cô tang kết đoàn.": {
+"f": "toan/e53a7568a3.mp3",
+"d": 7.36,
+"m": []
+},
+"Làm mẫu nhé. Thầy đứng ở góc B. Cạnh đối là A C dài bốn, cạnh kề là A B dài ba, cạnh huyền dài năm. Gọi tên xong mới tính.": {
+"f": "toan/4bfd32465a.mp3",
+"d": 8.74,
+"m": [
+[
+3,
+1.23
+],
+[
+8,
+2.78
+],
+[
+26,
+7.8
+]
+]
+},
+"Ghép vào câu vè là xong. Sin B là đối chia huyền, bốn phần năm. Cô sin B ba phần năm. Tang B bốn phần ba. Lật lại, cô tang B ba phần tư.": {
+"f": "toan/36f53975b3.mp3",
+"d": 8.71,
+"m": [
+[
+6,
+1.74
+],
+[
+15,
+4.15
+],
+[
+21,
+5.72
+],
+[
+26,
+7.18
+]
+]
+},
+"Tới em. Vẫn tam giác ấy, nhưng em sang đứng ở góc C. Sin C bằng bao nhiêu?": {
+"f": "toan/fa5d1fb86b.mp3",
+"d": 5.2,
+"m": [
+[
+2,
+0.94
+],
+[
+13,
+4.01
+]
+]
+},
+"Chuẩn! Đổi sang góc C thì cạnh đối là A B dài ba, chia cho cạnh huyền năm.": {
+"f": "toan/8807b4d06c.mp3",
+"d": 4.7,
+"m": [
+[
+1,
+0.9
+]
+]
+},
+"Ra rồi đấy. Đứng ở góc C thì cạnh đối dài ba, cạnh huyền dài năm.": {
+"f": "toan/ec7f79b243.mp3",
+"d": 4.61,
+"m": [
+[
+3,
+1.29
+]
+]
+},
+"Bốn là cạnh dính vào góc C, mà sin cần cạnh đối cơ. Em chọn lại nhé.": {
+"f": "toan/e0a8dffeb0.mp3",
+"d": 4.3,
+"m": [
+[
+13,
+3.43
+]
+]
+},
+"Ba phần tư là đối chia kề. Sin thì chia cho cạnh nào, em đọc lại câu vè xem. Em chọn lại nhé.": {
+"f": "toan/6db3c3d03d.mp3",
+"d": 6.16,
+"m": [
+[
+7,
+1.98
+],
+[
+19,
+5.39
+]
+]
+},
+"Có bạn tính ra sin của một góc nhọn bằng năm phần tư. Thầy chưa cần xem bài đã biết là sai. Em đoán xem vì sao?": {
+"f": "toan/e7017d5b53.mp3",
+"d": 6.78,
+"m": [
+[
+13,
+3.19
+],
+[
+22,
+5.69
+]
+]
+},
+"Cạnh huyền dài nhất mà. Đối hay kề đem chia cho nó đều ra số bé hơn một. Còn tang với cô tang thì lớn hơn một cũng được.": {
+"f": "toan/53c8fd709d.mp3",
+"d": 6.65,
+"m": [
+[
+5,
+1.64
+],
+[
+18,
+4.56
+]
+]
+},
+"Tang và cô tang là hai số lật ngược của nhau, nhân lại bằng một. Biết số này là có ngay số kia.": {
+"f": "toan/e45ca29e0c.mp3",
+"d": 5.4,
+"m": [
+[
+15,
+3.9
+]
+]
+},
+"Vậy cái dốc ở cổng bệnh viện có tang bằng một phần mười hai. Một con số mà thợ nào cũng xây đúng. Lấy nháp ra, mình tính thử nhé!": {
+"f": "toan/1e0d5515c9.mp3",
+"d": 7.11,
+"m": [
+[
+14,
+2.91
+],
+[
+23,
+5.37
+]
+]
+},
+"Nam quên thước đo góc ở nhà, mà bài lại bắt vẽ góc có tang bằng ba phần tư. Trong cặp chỉ có quyển vở kẻ ô. Em cứu Nam được không?": {
+"f": "toan/c0cb2a5fb4.mp3",
+"d": 8.36,
+"m": [
+[
+19,
+5.35
+],
+[
+27,
+7.37
+]
+]
+},
+"Tang là đối chia kề. Vậy đếm bốn ô ngang làm cạnh kề, ba ô dọc làm cạnh đối, nối lại là được góc cần vẽ. Chẳng cần thước đo góc!": {
+"f": "toan/7443af7378.mp3",
+"d": 8.11,
+"m": [
+[
+5,
+1.51
+],
+[
+26,
+7.05
+]
+]
+},
+"Đố em: nếu Nam đếm tám ô ngang, sáu ô dọc thì góc có khác đi không?": {
+"f": "toan/e5bcc1348c.mp3",
+"d": 3.61,
+"m": []
+},
+"Vẫn là góc ấy, vì sáu phần tám cũng là ba phần tư. Tỉ số chỉ cho biết dáng tam giác, chứ không cho biết nó to hay nhỏ.": {
+"f": "toan/2052cb53d7.mp3",
+"d": 7.42,
+"m": [
+[
+13,
+3.74
+]
+]
+},
+"Có hình rồi thì hỏi gì cũng trả lời được. Bây giờ cần sin an pha. Sin thì phải có cạnh huyền, mà cạnh huyền chưa biết. Tính sao đây em?": {
+"f": "toan/cde006163a.mp3",
+"d": 7.94,
+"m": [
+[
+10,
+2.29
+],
+[
+16,
+3.97
+],
+[
+27,
+7.15
+]
+]
+},
+"Gọi Pi ta go ra! Chín cộng mười sáu là hai mươi lăm, cạnh huyền dài năm. Vậy sin an pha bằng ba phần năm, cô sin an pha bằng bốn phần năm.": {
+"f": "toan/48e9ef4d16.mp3",
+"d": 8.6,
+"m": [
+[
+5,
+1.47
+],
+[
+17,
+4.96
+]
+]
+},
+"Em bình phương hai số ấy rồi cộng lại xem: đúng bằng một. Góc nhọn nào cũng thế, vì đó chính là định lí Pi ta go.": {
+"f": "toan/622a919387.mp3",
+"d": 7.18,
+"m": [
+[
+13,
+3.96
+]
+]
+},
+"Sang việc thứ hai: tìm cạnh. Tang B bằng hai phần ba, cạnh kề A B dài mười hai. Cạnh đối A C dài mấy?": {
+"f": "toan/b657fd1c15.mp3",
+"d": 6.01,
+"m": [
+[
+6,
+2.01
+],
+[
+19,
+4.8
+]
+]
+},
+"Viết tỉ số bằng tên cạnh trước, rồi mới điền số. A C chia mười hai bằng hai phần ba, vậy A C bằng mười hai nhân hai phần ba, là tám.": {
+"f": "toan/6bb5e4bacb.mp3",
+"d": 8.04,
+"m": [
+[
+11,
+1.9
+]
+]
+},
+"Có lúc cạnh cần tìm nằm dưới mẫu. Sin C bằng ba phần năm, cạnh đối dài chín. Lúc ấy cạnh huyền bằng chín chia cho ba phần năm, được mười lăm.": {
+"f": "toan/1d775de977.mp3",
+"d": 8.8,
+"m": [
+[
+8,
+2.13
+],
+[
+18,
+5.49
+]
+]
+},
+"Em thử nhé. Cô sin B bằng hai phần bảy, cạnh huyền B C dài hai mươi mốt. Cạnh kề A B dài bao nhiêu?": {
+"f": "toan/64dfa346f0.mp3",
+"d": 6.3,
+"m": [
+[
+3,
+1.2
+],
+[
+18,
+4.98
+]
+]
+},
+"Gọn quá! Kề chia huyền bằng hai phần bảy, nên kề bằng hai mươi mốt nhân hai phần bảy.": {
+"f": "toan/dbcda18116.mp3",
+"d": 5.0,
+"m": [
+[
+2,
+1.38
+]
+]
+},
+"Được rồi, sáu chia hai mươi mốt đúng là hai phần bảy.": {
+"f": "toan/14fababa58.mp3",
+"d": 2.3,
+"m": []
+},
+"Hai chỉ là con số ở tử của tỉ số thôi. Cạnh huyền ở đây dài hai mươi mốt cơ mà. Em chọn lại nhé.": {
+"f": "toan/925b2194b1.mp3",
+"d": 5.78,
+"m": [
+[
+11,
+2.62
+],
+[
+21,
+4.95
+]
+]
+},
+"Cạnh góc vuông mà dài hơn cả cạnh huyền thì có vẽ được không? Em chọn lại nhé.": {
+"f": "toan/7f0bc60c8e.mp3",
+"d": 4.14,
+"m": [
+[
+14,
+3.12
+]
+]
+},
+"Lỗi hay gặp nhất: thấy sin bằng ba phần năm là tưởng cạnh đối phải dài ba, huyền phải dài năm. Có thể là sáu và mười, chín và mười lăm nữa.": {
+"f": "toan/73f594cc01.mp3",
+"d": 8.49,
+"m": [
+[
+21,
+5.65
+]
+]
+},
+"Bài của Nam xong rồi, góc đẹp như in. Nhớ nhé: một tỉ số cho biết dáng tam giác, thêm một cạnh nữa là tính được hết.": {
+"f": "toan/bf009209a1.mp3",
+"d": 7.48,
+"m": [
+[
+9,
+2.96
 ]
 ]
 }

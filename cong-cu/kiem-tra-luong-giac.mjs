@@ -117,7 +117,8 @@ export function soatHinhTg(h, tg, loi) {
   if (!h || h.loai !== 'phang' || h.phac) return;
   const b = cacHinh(tg), co = Object.keys(h.diem).filter((t) => /[A-Z]/.test(t)), P = cacDiem(h.diem), tu = new RegExp(`^(?:goc )?[${co.join('')}]+$`);
   const goc = Object.keys(b[0]).filter((k) => /^goc [A-Z]{3}$/.test(k) && tu.test(k)); if (b.length > 1 && Math.abs(gan(b[0][goc[0]] || ps(0)) - gan(b[1][goc[0]] || ps(0))) + (goc[1] ? Math.abs(gan(b[0][goc[1]]) - gan(b[1][goc[1]])) : 0) > 1e-6) return;      // hình bất kì thì không so
-  goc.forEach((k) => { const a = gocDo(P, k.slice(4)), t = gan(b[0][k]); if (Math.abs(a - t) > 0.7) loi(`trên hình góc ${k.slice(4)} là ${a.toFixed(1)}°, theo dữ kiện là ${t.toFixed(1)}°`); });
+  const lech = goc.find((k) => Math.abs(gocDo(P, k.slice(4)) - gan(b[0][k])) > 0.7);      // một góc lệch là đủ biết
+  if (lech) [lech].forEach((k) => { const a = gocDo(P, k.slice(4)), t = gan(b[0][k]); loi(`trên hình góc ${k.slice(4)} là ${a.toFixed(1)}°, theo dữ kiện là ${t.toFixed(1)}°`); });
 }
 
 // ---------- Câu hỏi ----------

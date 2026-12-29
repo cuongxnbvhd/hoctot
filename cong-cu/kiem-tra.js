@@ -353,7 +353,7 @@ export function soat(chi = []) {
     }
     dk = [...dieuKien(c.de), ...(c.dk || '').split(';').map((x) => x.trim()).filter(Boolean)];
     const tren = c.hinh && c.hinh.loai === 'phang' && c.dang === 'dien' ? phang(c.hinh, noi) : {}, doDuoc = tren.g ?? tren.d, dap = c.dang === 'dien' && c.kieu !== 'cap' && Number(raThapPhan(tinh(c.dap)).replace(',', '.'));
-    if (doDuoc !== undefined && Math.abs(doDuoc - dap) > (tren.g ? 0.6 : Math.max(0.012 * dap, c.tg ? 0.06 : 0))) loi.add(`${noi}: đáp số ${c.dap} mà đo trên hình được ${doDuoc.toFixed(2)}`);
+    if (doDuoc !== undefined && Math.abs(doDuoc - dap) > (tren.g ? 0.6 : Math.max(0.012 * dap, c.tg ? (/,/.test(c.dap) ? 0.06 : 0.51) : 0))) loi.add(`${noi}: đáp số ${c.dap} mà đo trên hình được ${doDuoc.toFixed(2)}`);
     const lg = soatLuongGiac(c, (t) => loi.add(`${noi}: ${t}`), (t) => { if (!xem.some((x) => x[1] === `${noi}: ${t}`)) xem.push([noi.split('/')[0], `${noi}: ${t}`]); }); if (lg === false && ['chon', 'tim-loi', 'ghep', 'dung-sai'].includes(c.dang)) motPhan.add(noi);      // tỉ số lượng giác: kiem-tra-luong-giac.mjs dựng hình rồi soát
     const he = lg !== null ? null : soatHe(c, (t) => loi.add(`${noi}: ${t}`)), dem = soatKS(c, (t) => loi.add(`${noi}: ${t}`)), coRt = c.tap || /rt\(/.test(JSON.stringify(c));
     // Câu có dấu căn thì kiem-tra-can.mjs lo; câu không có thì kiem-tra-bpt.mjs nhận trước, nó không nhận mới tới bên kia

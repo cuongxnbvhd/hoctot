@@ -12,7 +12,7 @@ Cập nhật 28/12/2026. Thứ tự các mạch đã được chủ dự án đ�
 | 6 | Thống kê và xác suất | **Xong**, đã đẩy lên 26/12/2026 |
 | 7 | Lớp 9 từng bài, rồi luyện đề | Để sau, khi anh yêu cầu (26/12/2026) |
 | Văn | Trọng tâm lớp 6 đến 8, bốn núi (giọng Đoan Trang, xưng cô) | **Núi 1 xong**, đã đẩy lên 27/12/2026. **Núi 2 xong**, đã đẩy lên 27/12/2026. **Núi 3 xong**, đã đẩy lên 27/12/2026. **Núi riêng Đọc cùng sách** mới có 3 chặng, đã đẩy lên 27/12/2026. **Núi 4 xong**, đã đẩy lên 27/12/2026 |
-| Tiếng Anh | Trọng tâm lớp 6 đến 8, năm núi | **Núi 1 xong**, đã đẩy lên 28/12/2026. **Núi 2 xong**, đã đẩy lên 28/12/2026. Việc tiếp theo là núi 3, cách làm ở [NUI-TIENG-ANH.md](NUI-TIENG-ANH.md) |
+| Tiếng Anh | Trọng tâm lớp 6 đến 8, năm núi | **Núi 1 xong**, đã đẩy lên 28/12/2026. **Núi 2 xong**, đã đẩy lên 28/12/2026. **Núi 3 xong** 29/12/2026, chưa đẩy lên. Việc tiếp theo là núi 4, cách làm ở [NUI-TIENG-ANH.md](NUI-TIENG-ANH.md) |
 | Văn 9, Tiếng Anh 9 | Đi chi tiết hơn | Để sau, khi anh yêu cầu |
 
 ## Đã xong
@@ -294,7 +294,7 @@ Sách có 36 bài, bài nào cũng trộn từ vựng, phát âm, ngữ pháp, b
 |---|---|---|---|
 | 1. Câu đầu tiên (`cau-anh`) | Nói, viết, hỏi đúng một câu ở hiện tại | Chia động từ, đặt câu hỏi, và là nền của mọi phần khác | **Xong**, đã đẩy lên 28/12/2026 |
 | 2. Người và vật (`nguoi-vat`) | Nói đúng một hay nhiều, của ai, ở đâu, hơn kém | Trắc nghiệm ngữ pháp, phần so sánh rất hay ra | **Xong**, đã đẩy lên 28/12/2026 |
-| 3. Hôm qua, ngày mai (`thoi-gian`) | Kể chuyện đã qua, chuyện sắp tới, khuyên, đặt điều kiện | Chia động từ, câu điều kiện | Chưa làm |
+| 3. Hôm qua, ngày mai (`thoi-gian`) | Kể chuyện đã qua, chuyện sắp tới, khuyên, đặt điều kiện | Chia động từ, câu điều kiện | **Xong** 29/12/2026, chưa đẩy lên |
 | 4. Nối câu, đổi câu (`noi-cau`) | Nối hai ý, viết lại câu, dựng câu từ gợi ý | Phần viết, 2 đến 3 điểm | Chưa làm |
 | 5. Đọc, nghe, viết (`ki-nang-anh`) | Làm trọn một đề kiểm tra | Phần nghe, phần đọc, đoạn văn, khoảng 6 điểm | Chưa làm |
 
@@ -371,8 +371,14 @@ Mẹo có tên của núi này, núi sau dùng lại: thử đếm bằng ngón 
 | tg5 Kể chuyện đã qua | Lớp 7 Unit 3, Community Service, đuôi ed đọc /t/, /d/, /ɪd/ | Động từ bất quy tắc, xếp theo vần cho dễ thuộc (đội văn nghệ tập vè). Didn't, Did you: áo cũ cởi trả did (phỏng vấn sau trận đấu) |
 | tg6 Đi đường | Lớp 7 Unit 7, Traffic, /aɪ/ và /eɪ/ | Biển báo và câu ra lệnh: Turn left, Don't park here, chọn must hay should (một mình ở ngã tư). It is two kilometres from, How far (hỏi còn bao xa) |
 | tg7 Chuyện tương lai | Lớp 7 Unit 11, Travelling in the Future, trọng âm câu | Hỏi và đoán với Will (vé tàu lên Mặt Trăng). Thường, đang, sẽ: chọn ba thì (ba khung giờ trong một ngày) |
-| tg8 Lúc ấy đang làm gì? | Lớp 8 Unit 9, Natural Disasters, trọng âm đuôi al, ous | Was, were và V-ing (mất điện lúc tám giờ tối). When, while: việc dài bị việc ngắn cắt ngang (chuông cửa kêu lúc đang tắm) |
-| tg9 Nhìn chữ, chọn thì | Lớp 8 Unit 6, Lifestyles, /br/ và /pr/ | If vòng hai: câu hỏi, câu phủ định, đảo hai vế (giao kèo trong nhà). Sáu thì đặt cạnh nhau, nhìn chữ chỉ giờ mà chọn (thám tử tìm dấu) |
+| tg8 Lúc ấy đang làm gì? | Lớp 8 Unit 9, Natural Disasters, trọng âm đuôi al, ous | Was, were và V-ing (mất điện lúc tám giờ tối). When, while: việc dài bị việc ngắn cắt ngang (chuông cửa kêu lúc đang gội đầu) |
+| tg9 Nhìn chữ, chọn thì | Lớp 8 Unit 6, Lifestyles, /br/ và /pr/ | If vòng hai: câu hỏi, câu phủ định, đảo hai vế (giao kèo trong nhà). Năm thì đặt cạnh nhau, nhìn chữ chỉ giờ mà chọn (thám tử tìm dấu). Sách lớp 6 đến 8 chỉ dạy năm thì, bản thiết kế cũ ghi sáu là đếm nhầm |
+
+Bài thi `thi-tg`: 20 câu, 4 câu về từ, nặng hơn ở tg5, tg8, tg9. 9 câu tổng hợp riêng.
+
+Chuyện mở bài của các ý a: tg1 hội thể thao của trường; tg2 mấy ngày trước Tết; tg3 vẽ ngôi nhà tương lai; tg4 gian hàng đổi rác lấy cây; tg5 thăm viện dưỡng lão; tg6 dắt bà qua phố; tg7 ngồi thử xe không người lái; tg8 buổi tập trú ẩn; tg9 bạn Tom ở nhờ một tuần.
+
+Mẹo có tên của núi này, núi sau dùng lại: áo cũ (quá khứ), nhà Be có hai áo cũ, động từ chỉ có một; áo may sẵn (ed) và áo may riêng (went, saw); bàn tay đặt lên vai (should), tấm biển đỏ (must), gạch chéo (mustn't); chiếc vé đi tương lai (will); đồng xu đang xoay (might); công tắc và bóng đèn (if); câu nói có bước to, bước nhỏ (nhịp câu); bốn câu vè bought, brought, taught / came, gave, made / sang, swam, ran / wrote, rode, spoke; áo cũ cởi trả did; sợi dây hai đầu from ... to; ba khung giờ thường, đang, sẽ; đôi đũa mặc áo cũ (was, were với đuôi ing); sợi dây dài và cái kéo (while, when); thám tử tìm dấu: dấu, áo, người.
 
 ### Núi 4. Nối câu, đổi câu (mã `noi-cau`)
 

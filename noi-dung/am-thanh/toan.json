@@ -1,6 +1,6 @@
 {
 "giong": "Hải Đăng",
-"nhip": 0.632,
+"nhip": 0.618,
 "loi": {
 "Bằng nhau chằn chặn! Ba phần tư với sáu phần tám, nhìn thì khác, mà hoá ra vẫn là từng ấy bánh.": {
 "f": "toan/54bd8271e8.mp3",
@@ -42742,6 +42742,495 @@
 [
 9,
 2.96
+]
+]
+},
+"Nhà em có chiếc khăn vuông. Gấp chéo một cái là thành khăn quàng cổ. Đố em: hai góc nhọn của chiếc khăn đã gấp là bao nhiêu độ?": {
+"f": "toan/0a6f3745a7.mp3",
+"d": 7.7,
+"m": [
+[
+6,
+1.88
+],
+[
+15,
+4.3
+]
+]
+},
+"Bốn mươi lăm độ! Góc vuông bị gấp làm đôi mà. Cho cạnh khăn dài một đơn vị, mép gấp B D sẽ dài căn hai.": {
+"f": "toan/3369f9a186.mp3",
+"d": 6.61,
+"m": [
+[
+4,
+1.34
+],
+[
+11,
+3.21
+]
+]
+},
+"Đứng ở góc bốn mươi lăm độ: đối dài một, kề dài một, huyền là căn hai. Nên sin với cô sin bằng nhau, còn tang đúng bằng một.": {
+"f": "toan/7b7c74848d.mp3",
+"d": 7.37,
+"m": [
+[
+17,
+4.91
+]
+]
+},
+"Còn ba mươi với sáu mươi độ? Thầy lấy một tam giác đều cạnh dài hai rồi kẻ đường cao. Em thấy hai góc ấy nằm ở đâu chưa?": {
+"f": "toan/a334399623.mp3",
+"d": 6.34,
+"m": [
+[
+7,
+1.77
+],
+[
+20,
+4.78
+]
+]
+},
+"Góc B sáu mươi độ. Đường cao chia đôi góc trên đỉnh, còn ba mươi độ, chia đôi cả cạnh đáy, còn một. Vậy đường cao dài căn ba.": {
+"f": "toan/961cb82f39.mp3",
+"d": 7.02,
+"m": [
+[
+5,
+1.45
+],
+[
+23,
+5.86
+]
+]
+},
+"Đứng ở góc ba mươi độ nhé: đối dài một, huyền dài hai. Thế là sin ba mươi độ đúng bằng một nửa, con số dễ nhớ nhất hôm nay.": {
+"f": "toan/dc9b3153c5.mp3",
+"d": 6.89,
+"m": [
+[
+13,
+3.18
+]
+]
+},
+"Sang góc sáu mươi độ thì đối và kề đổi chỗ. Sin sáu mươi độ là căn ba phần hai, còn cô sin sáu mươi độ lại là một nửa.": {
+"f": "toan/d6c6283ce1.mp3",
+"d": 6.71,
+"m": [
+[
+11,
+2.68
+]
+]
+},
+"Gom lại thành bảng. Dòng sin đọc là căn một, căn hai, căn ba, tất cả chia hai. Dòng cô sin y hệt, chỉ viết ngược lại.": {
+"f": "toan/b221cbfe9e.mp3",
+"d": 7.5,
+"m": [
+[
+4,
+1.34
+],
+[
+18,
+5.76
+]
+]
+},
+"Tang thì lấy đối chia kề: căn ba phần ba, một, rồi căn ba. Cô tang lại viết ngược từ phải sang trái.": {
+"f": "toan/51982abb10.mp3",
+"d": 5.87,
+"m": [
+[
+14,
+3.98
+]
+]
+},
+"Có hình ở đây, em khỏi cần nhìn bảng. Tang ba mươi độ bằng bao nhiêu?": {
+"f": "toan/b92f7d3837.mp3",
+"d": 3.66,
+"m": [
+[
+9,
+2.42
+]
+]
+},
+"Tuyệt! Một chia căn ba, trục căn ở mẫu thì ra căn ba phần ba.": {
+"f": "toan/e374edd679.mp3",
+"d": 4.0,
+"m": [
+[
+1,
+0.93
+]
+]
+},
+"Đúng rồi, đối dài một, kề dài căn ba, lấy một chia căn ba.": {
+"f": "toan/2a8e80bf88.mp3",
+"d": 3.83,
+"m": []
+},
+"Căn ba là kề chia đối rồi. Tang thì cạnh nào ở trên em nhỉ? Em chọn lại nhé.": {
+"f": "toan/fafee0a8c4.mp3",
+"d": 4.34,
+"m": [
+[
+7,
+1.87
+],
+[
+15,
+3.48
+]
+]
+},
+"Một nửa là đối chia huyền, đó là sin. Tang chia cho cạnh kề cơ. Em chọn lại nhé.": {
+"f": "toan/c7b30d5371.mp3",
+"d": 5.31,
+"m": [
+[
+9,
+2.56
+],
+[
+15,
+4.42
+]
+]
+},
+"Thuộc bảng rồi thì tính nhanh lắm. Góc C ba mươi độ, cạnh huyền dài mười. Cạnh đối bằng mười nhân một nửa, là năm.": {
+"f": "toan/9eeadfd963.mp3",
+"d": 6.44,
+"m": [
+[
+7,
+2.09
+],
+[
+16,
+4.67
+]
+]
+},
+"Coi chừng nhé: sáu mươi gấp đôi ba mươi, nhưng sin sáu mươi độ không gấp đôi sin ba mươi độ. Gấp đôi một nửa là thành một mất rồi.": {
+"f": "toan/9948b2e457.mp3",
+"d": 7.09,
+"m": [
+[
+21,
+5.36
+]
+]
+},
+"Lỡ quên bảng thì vẽ lại chiếc khăn vuông với tam giác đều, một phút là có đủ. Giờ mình đem bảng ra dùng nhé!": {
+"f": "toan/6e85f160ff.mp3",
+"d": 5.76,
+"m": [
+[
+18,
+4.32
+]
+]
+},
+"Cái thang dựa vào tường. Minh đứng ở chân thang nhìn lên thấy một góc, chú thợ trên đỉnh nhìn xuống thấy góc khác. Hai góc ấy có dây mơ rễ má gì không?": {
+"f": "toan/c71eb889da.mp3",
+"d": 8.38,
+"m": [
+[
+5,
+1.63
+],
+[
+24,
+6.4
+]
+]
+},
+"Có đấy! Ba góc cộng lại một trăm tám mươi độ, góc vuông chiếm chín mươi rồi. Hai góc nhọn cộng lại đúng chín mươi độ, gọi là hai góc phụ nhau.": {
+"f": "toan/dffb7a6488.mp3",
+"d": 8.51,
+"m": [
+[
+2,
+1.13
+],
+[
+17,
+5.18
+]
+]
+},
+"Với Minh, bức tường A B là cạnh đối. Với chú thợ, bức tường ấy lại là cạnh kề. Còn cái thang thì chỉ có một. Em thấy điều gì hay chưa?": {
+"f": "toan/15ec0bfd59.mp3",
+"d": 8.02,
+"m": [
+[
+9,
+2.52
+],
+[
+19,
+5.03
+],
+[
+26,
+6.92
+]
+]
+},
+"Hai phép chia giống hệt nhau! Sin của góc này chính là cô sin của góc kia. Đổi chỗ hai người cho nhau thì cũng vậy.": {
+"f": "toan/f4c27b0391.mp3",
+"d": 6.57,
+"m": [
+[
+6,
+2.0
+],
+[
+17,
+4.82
+]
+]
+},
+"Tang cũng thế. Tường chia cho mặt đất, Minh gọi là tang, chú thợ lại gọi là cô tang.": {
+"f": "toan/941a7bc344.mp3",
+"d": 4.52,
+"m": [
+[
+3,
+1.34
+]
+]
+},
+"Sách ghi thế này: hai góc phụ nhau thì sin góc này bằng cô sin góc kia, tang góc này bằng cô tang góc kia.": {
+"f": "toan/774e94d507.mp3",
+"d": 6.02,
+"m": []
+},
+"Giờ em hiểu chữ cô rồi chứ? Cô sin là sin của góc phụ, cô tang là tang của góc phụ. Nhớ một chữ mà được cả hai.": {
+"f": "toan/04ee117b56.mp3",
+"d": 6.64,
+"m": [
+[
+7,
+2.05
+],
+[
+21,
+5.3
+]
+]
+},
+"Làm thử nhé. Phụ với bốn mươi độ là năm mươi độ, nên sin bốn mươi bằng cô sin năm mươi. Phụ với hai mươi lăm độ là sáu mươi lăm độ.": {
+"f": "toan/b0fdc45669.mp3",
+"d": 7.68,
+"m": [
+[
+3,
+1.36
+],
+[
+21,
+5.63
+]
+]
+},
+"Tới lượt em. Cô sin bảy mươi hai độ bằng sin của góc nào?": {
+"f": "toan/03ccb84b4e.mp3",
+"d": 3.14,
+"m": [
+[
+3,
+1.15
+]
+]
+},
+"Nhanh thật! Chín mươi trừ bảy mươi hai là mười tám.": {
+"f": "toan/35c5f9500b.mp3",
+"d": 2.62,
+"m": [
+[
+2,
+1.03
+]
+]
+},
+"Đúng, mười tám với bảy mươi hai cộng lại vừa tròn chín mươi.": {
+"f": "toan/bb58d5b81d.mp3",
+"d": 2.6,
+"m": []
+},
+"Đổi tên từ cô sin sang sin thì góc cũng phải đổi sang góc phụ. Em chọn lại nhé.": {
+"f": "toan/d37c194015.mp3",
+"d": 4.3,
+"m": [
+[
+15,
+3.39
+]
+]
+},
+"Em lấy một trăm tám mươi mà trừ, phải không? Phụ nhau thì cộng lại bằng bao nhiêu? Em chọn lại nhé.": {
+"f": "toan/f098426959.mp3",
+"d": 5.71,
+"m": [
+[
+10,
+2.83
+],
+[
+18,
+4.9
+]
+]
+},
+"Nhờ thế mà so sánh được. Cùng một cái thang, dựng càng đứng thì càng với được cao. Góc lớn hơn thì sin và tang lớn hơn, còn cô sin và cô tang lại bé hơn.": {
+"f": "toan/32e8fd5e57.mp3",
+"d": 9.68,
+"m": [
+[
+6,
+1.73
+],
+[
+18,
+5.04
+]
+]
+},
+"Sin ba mươi lăm với cô sin bốn mươi, số nào lớn hơn? Khác tên thì khó so. Đổi cô sin bốn mươi thành sin năm mươi là thấy ngay.": {
+"f": "toan/56cc9cd4df.mp3",
+"d": 7.51,
+"m": [
+[
+13,
+3.66
+],
+[
+18,
+5.27
+]
+]
+},
+"Có bạn đổi sin hai mươi độ thành cô sin một trăm sáu mươi. Bạn ấy nhầm sang hai góc bù nhau. Phụ nhau chỉ có chín mươi thôi.": {
+"f": "toan/90d47db90a.mp3",
+"d": 6.66,
+"m": [
+[
+14,
+3.03
+],
+[
+22,
+5.25
+]
+]
+},
+"Vậy là Minh đo góc ở chân thang, chú thợ khỏi phải đo nữa. Biết tỉ số của góc này là có luôn của góc kia. Vào bài thôi em!": {
+"f": "toan/0b47c147ec.mp3",
+"d": 7.32,
+"m": [
+[
+14,
+3.49
+],
+[
+26,
+6.42
+]
+]
+},
+"Hà và Nam cùng bấm sin ba mươi độ. Máy của Hà ra không phẩy năm, máy của Nam ra âm không phẩy chín tám tám. Máy ai đúng đây?": {
+"f": "toan/fe29bd5c18.mp3",
+"d": 7.45,
+"m": [
+[
+9,
+2.44
+],
+[
+26,
+6.64
+]
+]
+},
+"Máy của Nam sai rồi. Sin của góc nhọn phải nằm giữa không và một, làm sao mà âm được. Vậy cái máy bị làm sao?": {
+"f": "toan/bc033b827a.mp3",
+"d": 6.38,
+"m": [
+[
+5,
+1.67
+],
+[
+20,
+5.16
+]
+]
+},
+"Nó không hỏng. Đo góc có mấy đơn vị khác nhau, và máy đang để nhầm đơn vị. Em vào phần cài đặt, tìm mục đơn vị góc, rồi chọn độ.": {
+"f": "toan/4b331ac397.mp3",
+"d": 8.57,
+"m": [
+[
+3,
+1.24
+],
+[
+18,
+5.14
+]
+]
+},
+"Trước khi làm bài, em cứ bấm thử sin ba mươi độ. Ra đúng một nửa là máy sẵn sàng. Ba giây thôi mà cứu được cả bài.": {
+"f": "toan/024f61adc4.mp3",
+"d": 6.65,
+"m": [
+[
+12,
+3.1
+],
+[
+20,
+5.08
+]
+]
+},
+"Giờ tới sin ba mươi lăm độ. Máy hiện ra một dãy dài. Đề bảo lấy ba chữ số sau dấu phẩy, vậy ghi không phẩy năm bảy bốn.": {
+"f": "toan/ea452a6256.mp3",
+"d": 7.07,
+"m": [
+[
+7,
+1.88
+],
+[
+13,
+3.61
+]
+]
+},
+"Tìm mỏi mắt cũng không thấy phím cô tang. Chẳng sao, cô tang là tang lật ngược. Lấy một chia cho tang là xong.": {
+"f": "toan/dc0298388a.mp3",
+"d": 5.88,
+"m": [
+[
+9,
+2.29
+],
+[
+17,
+4.4
 ]
 ]
 }

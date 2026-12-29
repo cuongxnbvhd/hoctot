@@ -191,9 +191,9 @@
                 "ten": "Bài giải",
                 "mau": [
                   [
-                    "Ta có $~AB^2 + AC^2 = 6^2 + 8^2 = 100$ và $~BC^2 = 10^2 = 100$.\nNên $~AB^2 + AC^2 = BC^2$. Theo định lí Pythagore đảo, tam giác $ABC$ vuông tại $A$, tức là $AC$ vuông góc với $BA$ tại $A$.",
+                    "Ta có $~AB^2 + AC^2 = 6^2 + 8^2 = 100$\nvà $~BC^2 = 10^2 = 100$.\nNên $~AB^2 + AC^2 = BC^2$. Theo định lí Pythagore đảo, tam giác $ABC$ vuông tại $A$, tức là $AC$ vuông góc với $BA$ tại $A$.",
                     "Lại có $~BA = 6$ cm bằng bán kính nên $A$ thuộc đường tròn $(B)$.\nVậy $AC$ là tiếp tuyến của đường tròn $(B)$ tại $A$.",
-                    "$D$ nằm trên đường thẳng $AC$ nên góc $BAD$ vuông. Tam giác $BAD$ vuông tại $A$:\n$~BD^2 = AB^2 + AD^2 = 6^2 + 4,5^2 = 56,25$ nên $~BD = 7,5$ (cm).",
+                    "$D$ nằm trên đường thẳng $AC$ nên góc $BAD$ vuông. Tam giác $BAD$ vuông tại $A$:\n$~BD^2 = AB^2 + AD^2$\n$~BD^2 = 6^2 + 4,5^2 = 56,25$ nên $~BD = 7,5$ (cm).",
                     "Vậy $AC$ là tiếp tuyến của đường tròn $(B)$, và $~BD = 7,5$ cm."
                   ]
                 ]
@@ -210,7 +210,7 @@
                   [
                     "Tam giác $ABC$ cân tại $A$, $H$ là trung điểm của $BC$ nên $AH$ là đường trung tuyến, cũng là đường cao.\nVậy $BC$ vuông góc với $AH$ tại $H$.",
                     "$H$ thuộc đường tròn tâm $A$ bán kính $AH$, và $BC$ vuông góc với bán kính $AH$ tại $H$.\nVậy $BC$ là tiếp tuyến của đường tròn $(A)$ tại $H$.",
-                    "$H$ là trung điểm của $BC$ nên $~HB = 10 : 2 = 5$ (cm). Tam giác $AHB$ vuông tại $H$:\n$~AH^2 = AB^2 - HB^2 = 13^2 - 5^2 = 144$ nên $~AH = 12$ (cm).",
+                    "$H$ là trung điểm của $BC$ nên $~HB = 10 : 2 = 5$ (cm). Tam giác $AHB$ vuông tại $H$:\n$~AH^2 = AB^2 - HB^2$\n$~AH^2 = 13^2 - 5^2 = 144$ nên $~AH = 12$ (cm).",
                     "Vậy $BC$ là tiếp tuyến của đường tròn $(A)$, và bán kính đường tròn là 12 cm."
                   ]
                 ]
@@ -225,7 +225,7 @@
                 "ten": "Bài giải",
                 "mau": [
                   [
-                    "Ta có $~OA^2 + MA^2 = 9^2 + 12^2 = 225$ và $~OM^2 = 15^2 = 225$.\nNên $~OA^2 + MA^2 = OM^2$. Theo định lí Pythagore đảo, tam giác $OAM$ vuông tại $A$, tức là $MA$ vuông góc với $OA$ tại $A$.",
+                    "Ta có $~OA^2 + MA^2 = 9^2 + 12^2 = 225$\nvà $~OM^2 = 15^2 = 225$.\nNên $~OA^2 + MA^2 = OM^2$. Theo định lí Pythagore đảo, tam giác $OAM$ vuông tại $A$, tức là $MA$ vuông góc với $OA$ tại $A$.",
                     "Mà $A$ thuộc đường tròn $(O)$.\nVậy $MA$ là tiếp tuyến của đường tròn $(O)$ tại $A$.",
                     "$MA$, $MB$ là hai tiếp tuyến cắt nhau tại $M$ nên $~MB = MA = 12$ (cm). $~OB = OA = 9$ (cm).\nChu vi tứ giác $OAMB$ là $2 * 9 + 2 * 12 = 42$ (cm).",
                     "Vậy $MA$ là tiếp tuyến của đường tròn $(O)$, và chu vi tứ giác $OAMB$ là 42 cm."

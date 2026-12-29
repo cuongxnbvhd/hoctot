@@ -203,7 +203,7 @@
                 "mau": [
                   [
                     "Đầu cần vạch ra cung $140°$, bán kính 45 cm, dài\n$~l = 140/180 * pi * 45 = 35pi ~= 110$ (cm).",
-                    "Phần kính được quét là hình quạt $140°$, bán kính 45 cm, có diện tích là\n$~S = 140/360 * pi * 45^2 = 787,5pi ~= 2474$ (cm²).",
+                    "Phần kính được quét là hình quạt $140°$, bán kính 45 cm, có diện tích là\n$~S = 140/360 * pi * 45^2$\n$~S = 787,5pi ~= 2474$ (cm²).",
                     "Vậy đầu cần đi được khoảng 110 cm, phần kính được quét rộng khoảng 2474 cm²."
                   ]
                 ]

@@ -164,7 +164,8 @@
         { "id": "pb1", "lop": 9, "ten": "Hàm số y = ax²", "file": "lop-9/pb1.json" },
         { "id": "pb2", "lop": 9, "ten": "Vẽ parabol", "file": "lop-9/pb2.json" },
         { "id": "pb3", "lop": 9, "ten": "Phương trình bậc hai dễ", "file": "lop-9/pb3.json" },
-        { "id": "pb4", "lop": 9, "ten": "Công thức nghiệm", "file": "lop-9/pb4.json" }
+        { "id": "pb4", "lop": 9, "ten": "Công thức nghiệm", "file": "lop-9/pb4.json" },
+        { "id": "pb5", "lop": 9, "ten": "Định lí Viète, nhẩm nghiệm", "file": "lop-9/pb5.json" }
       ]
     },
     {

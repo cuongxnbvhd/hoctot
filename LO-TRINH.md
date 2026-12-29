@@ -507,6 +507,32 @@ Anh duyệt phương án ngày 29/12/2026, sau khi một Opus khác rà độc l
 | Núi 9 | Vẽ hình trụ, hình nón, hình cầu |
 | Kiểm tra học kì 2 và cuối năm | Dùng lại màn của học kì 1, khung đề cuối năm riêng |
 
+**Ba núi cùng lúc.** Chỉ bắt đầu khi núi 1 đã xong hết: soạn, rà, đủ tiếng, anh xem, đẩy lên, `web-that.mjs` báo đạt.
+
+| Đợt | Làm cùng lúc | Vì sao xếp vậy |
+|---|---|---|
+| 1 | Núi 2, núi 3, núi 7 | Gần như không dính nhau |
+| 2 | Núi 4, núi 5, núi 6 | Cần phần tính căn của núi 3 |
+| 3 | Núi 8, núi 9, kiểm tra học kì 1 | Cần đường tròn và số π của núi 5; bài kiểm tra cần đủ núi 1 đến 5 |
+| 4 | Kiểm tra học kì 2, kiểm tra cuối năm | Cần đủ các núi, dùng lại màn kiểm tra học kì 1 |
+
+Anh mới chốt làm thử đợt 1. Ba đợt sau là dự kiến: xong đợt 1 thì báo anh thực tế nhanh được bao nhiêu, hạn mức Claude có đủ không, rồi hỏi anh có làm tiếp kiểu này không.
+
+Việc của phiên điều hành:
+
+1. Trước khi mở phiên nào: `git status` phải sạch, `main` trên máy bằng bản trên GitHub. Bản sao chỉ có những gì đã commit.
+2. Mở ba phiên, mỗi phiên một núi, một worktree riêng tạo từ `main`. Chia sẵn chuyện mở bài cho từng núi, kẻo ba núi kể trùng nhau.
+3. Trong lúc ba phiên làm, phiên điều hành không soạn bài, không sửa mã. Ghi giờ bắt đầu, giờ xong của từng núi, giờ gộp, lần nào hết hạn mức, để so với làm lần lượt (bốn núi Tiếng Anh gần nhất: 2 đến 3,5 giờ một núi).
+4. Gộp từng núi một, lần lượt 2, 3, 7. Gộp xong núi nào thì `kiem-tra.js` hết lỗi rồi mới gộp núi kế. Chỗ hay vướng: `muc-luc.json` (xếp đúng thứ tự núi), `kiem-tra.js`, `cong-thuc.js`, `hinh-ve.js`, `giao-dien.css`, và sổ tiếng `am-thanh/toan.json`. Sổ tiếng thì lấy đủ phần `loi` của cả hai bên, đừng chọn một bên: `tao-giong.py` xoá mọi file tiếng không có tên trong sổ rồi đọc lại từ đầu.
+5. Gộp đủ thì thử chung: `tao-giong.py` cho các chặng mới (phải báo cần đọc 0 câu), `kiem-tra.js`, `chay.mjs` mọi chặng và bài thi của ba núi, `chay.mjs --app`, `thi.mjs`. Ghi sổ, commit, mời anh xem, anh đồng ý mới đẩy lên, một lần cho cả đợt.
+
+Lời dặn cho mỗi phiên soạn:
+
+- Làm bước 1 đến 8 ở CLAUDE.md mục 4 cho đúng núi của mình, kể cả giao cho một Opus khác rà. Chỉ làm trong worktree của mình, commit trên nhánh của mình, không gộp, không đẩy lên, không sửa gì ở thư mục chính.
+- Không sửa các file sổ `.md`. Điều cần ghi (chuyện đã dùng, ký hiệu và loại hình mới viết thế nào, chỗ nhờ anh nghe, chỗ đã vấp) thì viết trong báo cáo cuối, phiên điều hành ghi vào sổ.
+- Mã soát riêng của núi để ở một file riêng như `cong-cu/kiem-tra-he.mjs` của núi 1, `kiem-tra.js` chỉ gọi vào, cho dễ gộp. Hàm `tinh` trong `cong-thuc.js` để riêng núi 3 sửa.
+- Máy có 15 GB bộ nhớ, ba phiên dùng chung: cả máy nhiều nhất hai lệnh `chay.mjs` và một lệnh `tao-giong.py` cùng lúc. Trước khi chạy thì xem phiên khác có đang chạy không, có thì đợi.
+
 **Bám đề vào 10** của các nơi chủ dự án đã chọn (danh sách nằm trong ghi nhớ riêng, không ghi ở kho công khai này). Luyện đề từng nơi là phần riêng, làm sau khi xong chín núi, và phải lấy đề chính thức mới nhất vì cấu trúc đổi theo năm. Điều đã tra ngày 29/12/2026: trong ba đề, một đề tự luận toàn bộ, một đề trắc nghiệm toàn bộ, một đề trắc nghiệm 2 điểm tự luận 8 điểm; hệ phương trình và Viète có trong cả ba. Bài tìm lớn nhất, nhỏ nhất đề thi có hỏi nhưng sách không thấy, chỉ dạy cách làm cơ bản. Khung đề học kì bốn phần lấy theo phụ lục Công văn 7991 của Bộ, vốn viết cho cấp 3; đề lớp 9 mỗi nơi ra một kiểu, có nơi tự luận toàn bộ.
 
 **Sách không có**: chiều ngược của tính chất tứ giác nội tiếp (chứng minh nội tiếp bằng hai tam giác vuông chung cạnh huyền), góc tạo bởi tiếp tuyến và dây cung, hình nón cụt.

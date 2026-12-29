@@ -48,7 +48,8 @@ Phiên sau cứ theo, không hỏi lại, không tự đổi. Anh chốt thêm �
 - Cuối mỗi núi có một bài thi (26/12/2026): tổng hợp mọi chặng, bài trọng tâm nhiều câu hơn, dùng lại được câu trong bài, có câu khó để lấy điểm 10, có chấm điểm. Thi lại thì đổi thứ tự hoặc đổi sang câu tương đương. Mạch mới nào cũng phải có.
 
 **Toán lớp 9**
-- Anh duyệt phương án (29/12/2026): chín núi, 65 chặng, ba bài kiểm tra, ghi ở LO-TRINH.md mục "Toán 9". Phiên sau bám vào đó, làm lần lượt từ núi 1.
+- Anh duyệt phương án (29/12/2026): chín núi, 65 chặng, ba bài kiểm tra, ghi ở LO-TRINH.md mục "Toán 9". Phiên sau bám vào đó.
+- Đợi núi 1 xong hết rồi thử ba phiên làm ba núi cùng lúc: núi 2, 3 và 7. Anh mở một phiên mới để điều hành ba phiên ấy (29/12/2026). Cách làm ở LO-TRINH.md mục "Toán 9", phần "Ba núi cùng lúc".
 - Phần tự luận: cháu viết vở, bố mẹ chấm theo đáp án và thang điểm soạn sẵn, cả năm 29 bài (29/12/2026).
 - Bố mẹ có nút Mở sớm bài kiểm tra; tấm chọn núi chia "Lớp 6 đến 8" và "Lớp 9"; cháu dùng máy tính cầm tay thật (29/12/2026).
 - Soạn xong một núi thì giao cho một Opus khác rà độc lập (29/12/2026).
@@ -90,7 +91,7 @@ Phiên sau cứ theo, không hỏi lại, không tự đổi. Anh chốt thêm �
 
 ## 4. Làm một mạch mới, từng bước
 
-Làm thẳng trong thư mục này, git giữ được bản cũ.
+Làm thẳng trong thư mục này, git giữ được bản cũ. Riêng khi làm ba núi cùng lúc thì mỗi phiên một bản sao, theo LO-TRINH.md mục "Toán 9".
 
 1. Đọc SOAN-BAI.md và phần của mạch đó trong LO-TRINH.md. Tra sách, **chốt danh sách chặng**.
 2. Làm hết **việc nền** ghi ở mạch đó trước (loại hình, ký hiệu mới: xem mục 7), thử cho chạy, rồi mới soạn bài.

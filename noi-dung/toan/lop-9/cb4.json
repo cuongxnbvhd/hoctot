@@ -73,7 +73,7 @@
       "id": "c",
       "ten": "Cộng, trừ các căn",
       "giang": [
-        { "dang": "chao", "noi": "Bác Hà có hai luống hoa hình vuông, tám mét vuông và mười tám mét vuông, đặt sát nhau dọc hàng rào. Hàng rào phải dài bao nhiêu mét thì vừa hai luống?", "hinh": { "loai": "phang", "diem": { "a": "0 0", "b": "2 0", "c": "2 2", "d": "0 2", "e": "5 0", "f": "5 3", "g": "2 3" }, "doan": "abcda befgb", "to": ["abcd", "befg"], "do": { "ab": "√8 m", "be": "√18 m" }, "cao": 130 }, "bang": "Hàng rào: $sqrt(8) + sqrt(18)$ (m)" },
+        { "dang": "chao", "noi": "Bác Hà có hai luống hoa hình vuông, tám mét vuông và mười tám mét vuông, đặt sát nhau dọc hàng rào. Hàng rào phải dài bao nhiêu mét thì vừa hai luống?", "hinh": { "loai": "phang", "diem": { "a": "0 0", "b": "2 0", "c": "2 2", "d": "0 2", "e": "5 0", "f": "5 3", "g": "2 3" }, "doan": "abcda befgb", "to": ["abcd", "befg"], "do": { "ab": "√8 m", "be": "√18 m" }, "cao": 108 }, "bang": "Hàng rào: $sqrt(8) + sqrt(18)$ (m)" },
         { "dang": "nghi", "noi": "Bạn Minh nhanh tay viết ngay căn hai mươi sáu. Em nhớ chặng trước rồi chứ: cộng hai căn mà gộp như thế có được không?", "bang": "Bạn Minh: $sqrt(26)$ ✗", "cho": 4 },
         { "xoa": true, "noi": "Không được! Nhưng đưa thừa số ra ngoài thử xem: căn tám là hai căn hai, căn mười tám là ba căn hai. Hai số cùng có căn hai.", "bang": "$sqrt(8) = 2sqrt(2)$\n$sqrt(18) = 3sqrt(2)$" },
         { "noi": "Hai cái căn hai, thêm ba cái căn hai, được năm cái căn hai. Y như hai x cộng ba x bằng năm x thôi mà!", "bang": "$2sqrt(2) + 3sqrt(2) = 5sqrt(2)$\nGiống $2x + 3x = 5x$" },

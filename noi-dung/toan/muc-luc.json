@@ -168,7 +168,8 @@
         { "id": "dt5", "lop": 9, "ten": "Cung, quạt, vành khuyên", "file": "lop-9/dt5.json" },
         { "id": "dt6", "lop": 9, "ten": "Đường thẳng và đường tròn", "file": "lop-9/dt6.json" },
         { "id": "dt7", "lop": 9, "ten": "Tiếp tuyến của đường tròn", "file": "lop-9/dt7.json" },
-        { "id": "dt8", "lop": 9, "ten": "Hai đường tròn", "file": "lop-9/dt8.json" }
+        { "id": "dt8", "lop": 9, "ten": "Hai đường tròn", "file": "lop-9/dt8.json" },
+        { "id": "dt9", "lop": 9, "ten": "Chứng minh với đường tròn", "file": "lop-9/dt9.json" }
       ]
     },
     {

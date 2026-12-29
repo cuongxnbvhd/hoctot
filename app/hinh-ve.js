@@ -1,6 +1,7 @@
 // HÌNH MINH HOẠ vẽ từ dữ liệu, không cần file ảnh.
 //   {loai:"thanh", ds:[{tu:3, mau:4, nhan:"$3/4$"}]}
 //   {loai:"truc", tu:-2, den:2, chia:4, diem:[{x:"-3/4", nhan:"$-3/4$"}]}
+//       mien:"x > -2" tô miền nghiệm, buoc:10 mỗi vạch số cách nhau 10, xem truc-so.js
 //   {loai:"bang", hang:[["$x$","1","2"],["$y$","3","?"]]}
 //   {loai:"toado", x:[-3,3], y:[-2,4], diem:[{x:"1", y:"2", nhan:"$A$", giong:true}], duong:[{ham:"2x - 1", nhan:"$y = 2x - 1$", tai:2}]}
 //   {loai:"phang", diem:{...}, doan:"ABCA"}    hình phẳng: điểm, đoạn, góc, xem hinh-phang.js
@@ -12,6 +13,7 @@ import { h, chu } from './dom.js';
 import { tinh } from './cong-thuc.js';
 import { vePhang } from './hinh-phang.js';
 import { BIEU_DO } from './bieu-do.js';
+import { mienTruc } from './truc-so.js';
 
 const so = (s, bien) => { const g = tinh(String(s), bien); return Number(g.t) / Number(g.m); };
 const am = (x) => String(x).replace('-', '−').replace('.', ',');
@@ -22,11 +24,11 @@ const LOAI = {
     b.nhan ? chu('div.hv-nhan', b.nhan) : null))),
   truc(d) {
     const vt = (x) => ((x - d.tu) / (d.den - d.tu)) * 100;
-    const vach = Array.from({ length: (d.den - d.tu) * d.chia + 1 }, (_, i) => d.tu + i / d.chia);
+    const vach = Array.from({ length: Math.round((d.den - d.tu) * d.chia / (d.buoc || 1)) + 1 }, (_, i) => d.tu + i * (d.buoc || 1) / d.chia);
     return h('div.hv-truc', {}, h('div.hv-ke'), vach.map((x) => {
       const nguyen = Math.abs(x - Math.round(x)) < 1e-9;
       return h('span.hv-vach' + (nguyen ? '.nguyen' : ''), { style: `left:${vt(x)}%` }, nguyen ? h('b', {}, am(Math.round(x))) : null);
-    }), d.diem.map((p) => h('span.hv-diem', { style: `left:${vt(so(p.x))}%` }, chu('span', p.nhan))));
+    }), d.diem.map((p) => h('span.hv-diem', { style: `left:${vt(so(p.x))}%` }, chu('span', p.nhan))), d.mien ? mienTruc(d) : null);
   },
   bang: (d) => h('table.hv-bang', {}, d.hang.map((g) => h('tr', {}, g.map((o, i) => chu(i ? 'td' : 'th', /[$\p{L}✓✗]/u.test(o) ? o : `$${o}$`))))),
   phang(d) { const { rong, cao, svg } = vePhang(d); return h('div.hv-phang', { style: `--rong:${rong};--cao:${cao}`, html: svg }); },

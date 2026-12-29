@@ -1,0 +1,41 @@
+{
+  "id": "thi-bp",
+  "ten": "Bài thi Phương trình, bất phương trình",
+  "de": [
+    { "tu": ["bp1"], "cau": [1, 1, 0] },
+    { "tu": ["bp2"], "cau": [1, 2, 0] },
+    { "tu": ["bp3"], "cau": [1, 2, 0] },
+    { "tu": ["bp4"], "cau": [1, 1, 0] },
+    { "tu": ["bp5"], "cau": [1, 1, 0] },
+    { "tu": ["bp6"], "cau": [1, 2, 0] },
+    { "tu": ["bp6/a"], "cau": [0, 0, 1] },
+    { "tu": ["bp7"], "cau": [0, 1, 1] },
+    { "tu": ["thi-bp/a"], "cau": [0, 0, 1] },
+    { "tu": ["thi-bp/b"], "cau": [0, 0, 1] }
+  ],
+  "y": [
+    {
+      "id": "a",
+      "ten": "Tổng hợp phương trình",
+      "ghi_nho": ["Ẩn ở mẫu: điều kiện trước, khử mẫu, giải, rồi **đối chiếu điều kiện**.", "Có $x^2$ thì đưa hết về một vế, phân tích thành tích."],
+      "cau": [
+        { "id": "a1", "dang": "dien", "muc": 3, "tham": { "a": "2..9" }, "de": "Tìm nghiệm của phương trình $~(x^3 + {a*a*a})/(x + {a}) = {3*a*a}$", "dap": "{2*a}", "goi_y": ["Mẫu là $x + {a}$ nên $x$ phải khác số nào?", "$x^3 + {a*a*a}$ là tổng hai lập phương, tách ra rồi rút gọn với mẫu."], "giai": ["Điều kiện: $x != -{a}$", "Rút gọn vế trái: $~x^2 - {a}x + {a*a} = {3*a*a}$", "$~x^2 - {a}x - {2*a*a} = 0$, tức là $~(x + {a})(x - {2*a}) = 0$", "Loại $-{a}$ vì làm mẫu bằng 0. Nhận nghiệm $~x = {2*a}$"] },
+        { "id": "a2", "dang": "dien", "muc": 3, "kieu": "cap", "nhan": ["Nghiệm nhỏ", "Nghiệm lớn"], "tham": { "a": "1..2", "r": "4..6", "s": "7..9" }, "de": "Giải phương trình $~x/(x - {a}) + {r*s-a*(r+s)}/(x(x - {a})) = {r+s}/x$", "dap": "{r}; {s}", "goi_y": ["Mẫu chung là $x(x - {a})$.", "Khử mẫu xong, đưa hết về một vế rồi tìm hai số có tích {r*s} và tổng {r+s}."], "giai": ["Điều kiện: $x != 0$ và $x != {a}$", "$~x^2 + {r*s-a*(r+s)} = {r+s}(x - {a})$", "$~x^2 - {r+s}x + {r*s} = 0$", "$~(x - {r})(x - {s}) = 0$", "$~x = {r}$ hoặc $~x = {s}$, đều thoả mãn điều kiện."] },
+        { "id": "a3", "dang": "dien", "muc": 3, "tham": { "x": "8|10|12|15|20", "g": "1|2|3", "d": "2|4|5", "p": "x*g/d+g", "n": "5..9", "r": "1..2" }, "voi": ["ucln(x*g;d) = d", "p > 3", "p < 17", "n != x"], "de": "Với {x*p} nghìn đồng, nếu mỗi cuốn vở rẻ đi {g} nghìn thì mua thêm được {d} cuốn so với giá lúc đầu. Hỏi với giá lúc đầu, có {p*n+r} nghìn đồng thì mua được nhiều nhất mấy cuốn?", "dap": "{n}", "don_vi": "cuốn", "goi_y": ["Gọi số cuốn mua được với giá lúc đầu là $x$: $~{x*p}/x - {x*p}/(x + {d}) = {g}$", "Tìm giá lúc đầu trước, rồi mới xét {p*n+r} nghìn đồng."], "giai": ["Gọi số cuốn mua được với giá lúc đầu là $x$: $~{x*p}/x - {x*p}/(x + {d}) = {g}$", "Khử mẫu, thu gọn: $~x^2 + {d}x - {x*(x+d)} = 0$", "$~(x - {x})(x + {x+d}) = 0$. Nhận nghiệm $~x = {x}$, loại nghiệm $-{x+d}$ vì số cuốn không âm.", "Giá lúc đầu: ${x*p} : {x} = {p}$ nghìn đồng một cuốn.", "{n} cuốn hết ${p} * {n} = {p*n}$ nghìn, {n+1} cuốn hết ${p} * {n+1} = {p*n+p}$ nghìn. Vậy mua được nhiều nhất {n} cuốn."] },
+        { "id": "a4", "dang": "dung-sai", "muc": 3, "de": "Cho phương trình $~(x^2 - 5x + 6)/(x - 2) = 0$. Mỗi ý sau đúng hay sai?", "cac_y": [{ "c": "Điều kiện xác định là $x != 2$", "dung": true, "vi": "Mẫu $x - 2$ phải khác 0." }, { "c": "$x^2 - 5x + 6 = (x - 2)(x - 3)$", "dung": true, "vi": "Hai số có tích 6, tổng $-5$ là $-2$ và $-3$." }, { "c": "Phương trình có hai nghiệm là 2 và 3.", "dung": false, "vi": "Số 2 làm mẫu bằng 0 nên phải loại." }, { "c": "Nghiệm của phương trình cũng là một nghiệm của $~2x - 1 > 5$", "dung": false, "vi": "Nghiệm là 3, mà $2 * 3 - 1 = 5$, không lớn hơn 5." }], "goi_y": ["Tử bằng 0 mà mẫu khác 0 thì phân thức mới bằng 0."], "giai": ["Tử bằng 0 khi $x$ là 2 hoặc 3. Loại 2 vì mẫu bằng 0.", "Phương trình chỉ có một nghiệm là 3."],
+          "khac": [{ "de": "Cho phương trình $~(x^2 - x - 12)/(x + 3) = 0$. Mỗi ý sau đúng hay sai?", "cac_y": [{ "c": "Điều kiện xác định là $x != 3$", "dung": false, "vi": "Mẫu $x + 3$ khác 0 khi $x != -3$" }, { "c": "$x^2 - x - 12 = (x + 3)(x - 4)$", "dung": true, "vi": "Hai số có tích $-12$, tổng $-1$ là 3 và $-4$." }, { "c": "Phương trình chỉ có một nghiệm.", "dung": true, "vi": "Số $-3$ bị loại, chỉ còn 4." }, { "c": "Nghiệm của phương trình cũng là một nghiệm của $~10 - 3x > 0$", "dung": false, "vi": "Nghiệm là 4, mà $10 - 3 * 4 = -2$, không lớn hơn 0." }], "goi_y": ["Tử bằng 0 mà mẫu khác 0 thì phân thức mới bằng 0."], "giai": ["Tử bằng 0 khi $x$ là $-3$ hoặc 4. Loại $-3$ vì mẫu bằng 0.", "Phương trình chỉ có một nghiệm là 4."] }] }
+      ]
+    },
+    {
+      "id": "b",
+      "ten": "Tổng hợp bất phương trình",
+      "ghi_nho": ["**Chia hai vế cho số âm thì đổi chiều** bất phương trình.", "Đếm đồ vật, đếm giờ thì tìm số tự nhiên thoả mãn, đừng làm tròn."],
+      "cau": [
+        { "id": "b1", "dang": "dien", "muc": 3, "tham": { "a": "2..5", "b": "2..5", "t": "6..12", "c": "2*b*t-a*a-b*b" }, "voi": ["a != b", "c > 0"], "de": "Có bao nhiêu số nguyên dương thoả mãn $~(x - {a})(x + {a}) < (x - {b})^2 + {c}$?", "dap": "{t-1}", "don_vi": "số", "goi_y": ["$(x - {a})(x + {a}) = x^2 - {a*a}$ và $(x - {b})^2 = x^2 - {2*b}x + {b*b}$", "Hai vế cùng có $x^2$, bớt đi là hết."], "giai": ["$~x^2 - {a*a} < x^2 - {2*b}x + {b*b} + {c}$", "$~{2*b}x < {b*b+c+a*a}$", "$~x < {t}$", "Các số nguyên dương từ 1 đến {t-1}: có {t-1} số."] },
+        { "id": "b2", "dang": "dien", "muc": 3, "tham": { "n": "5..14", "d": "2..5", "r": "1..3" }, "de": "Bác Tư có {4*n+2*d+r} m dây đèn để viền kín quanh một sân khấu hình chữ nhật. Chiều dài hơn chiều rộng {d} m, số đo hai cạnh (mét) là số tự nhiên. Diện tích sân khấu lớn nhất là bao nhiêu mét vuông?", "dap": "{n*n+n*d}", "don_vi": "m²", "goi_y": ["Chiều rộng $x$ thì chiều dài $x + {d}$, chu vi không được vượt quá {4*n+2*d+r}.", "Tìm chiều rộng lớn nhất trước, rồi tính diện tích."], "giai": ["Gọi chiều rộng là $x$ (m): $~2(x + x + {d}) <= {4*n+2*d+r}$", "$~4x <= {4*n+r}$, mà $x$ là số tự nhiên nên lớn nhất là {n}.", "Diện tích lớn nhất: ${n} * ({n} + {d}) = {n*n+n*d}$ (m²)"] },
+        { "id": "b3", "dang": "dien", "muc": 3, "tham": { "k": "2..5", "t": "3..12" }, "de": "Biết $~a > b$ và $~({k}m - {k*t})a < ({k}m - {k*t})b$. Số nguyên $m$ lớn nhất là số nào?", "dap": "{t-1}", "goi_y": ["Hai vế của $~a > b$ đã nhân với cùng một số, mà chiều lại đổi. Số ấy dương hay âm?", "Giải $~{k}m - {k*t} < 0$"], "giai": ["Chiều bị đổi nên số nhân vào phải âm: $~{k}m - {k*t} < 0$", "$~{k}m < {k*t}$, nên $~m < {t}$", "Số nguyên lớn nhất nhỏ hơn {t} là {t-1}."] },
+        { "id": "b4", "dang": "dien", "muc": 3, "tham": { "h": "2..3", "t": "30|35|40|45|50", "d": "5|10|15" }, "de": "Quãng đường dài {2*t+h*t+h*d} km. Hai giờ đầu xe máy chạy $x$ (km/h), sau đó chạy nhanh hơn trước {d} km/h. Muốn đi hết quãng đường trong không quá {h+2} giờ thì $x$ ít nhất là bao nhiêu?", "pt": "2x + {h}(x + {d}) >= {2*t+h*t+h*d}", "dap": "{t}", "don_vi": "km/h", "goi_y": ["Trong {h+2} giờ, xe đi 2 giờ với vận tốc $x$ và {h} giờ với vận tốc $x + {d}$.", "Quãng đường đi được phải từ {2*t+h*t+h*d} km trở lên."], "giai": ["Trong {h+2} giờ xe đi được: $2x + {h}(x + {d})$ (km)", "$~2x + {h}(x + {d}) >= {2*t+h*t+h*d}$", "$~{h+2}x >= {2*t+h*t}$, nên $~x >= {t}$", "Vậy $x$ ít nhất là {t} km/h."] }
+      ]
+    }
+  ]
+}

@@ -118,6 +118,23 @@
         { "id": "he7", "lop": 9, "ten": "Lập hệ: chuyển động", "file": "lop-9/he7.json" },
         { "id": "he8", "lop": 9, "ten": "Làm chung việc, phần trăm", "file": "lop-9/he8.json" }
       ]
+    },
+    {
+      "id": "bat-phuong-trinh",
+      "ten": "Phương trình, bất phương trình",
+      "dich": "Đỉnh Bất phương trình lớp 9",
+      "thi": { "id": "thi-bp", "file": "thi/thi-bp.json" },
+      "chuong": "Chương II",
+      "ki": 1,
+      "chang": [
+        { "id": "bp1", "lop": 9, "ten": "Phân tích nhân tử", "file": "lop-9/bp1.json" },
+        { "id": "bp2", "lop": 9, "ten": "Phương trình tích", "file": "lop-9/bp2.json" },
+        { "id": "bp3", "lop": 9, "ten": "Phương trình có ẩn ở mẫu", "file": "lop-9/bp3.json" },
+        { "id": "bp4", "lop": 9, "ten": "Bài toán có ẩn ở mẫu", "file": "lop-9/bp4.json" },
+        { "id": "bp5", "lop": 9, "ten": "Bất đẳng thức", "file": "lop-9/bp5.json" },
+        { "id": "bp6", "lop": 9, "ten": "Bất phương trình", "file": "lop-9/bp6.json" },
+        { "id": "bp7", "lop": 9, "ten": "Bất phương trình đời thật", "file": "lop-9/bp7.json" }
+      ]
     }
   ]
 }

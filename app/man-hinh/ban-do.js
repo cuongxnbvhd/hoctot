@@ -36,6 +36,9 @@ function veBanDo(khung, m, tiep, mo, vaoThi) {
   const bien = !m.thi ? h('span.dich', viTri, m.dich) : h('button.dich' + (moThi(m) ? '' : '.khoa') + (cho ? '.cho' : ''), { ...viTri, type: 'button', onclick: vaoThi }, m.dich,
     h('span.bien-thi', {}, moThi(m) ? null : hinh('khoa'), baiDo(m.id) ? 'Bài thi đang làm dở' : t ? `Bài thi: ${chuDiem(t.cao)} điểm` : moThi(m) ? 'Vào bài thi' : 'Bài thi chưa mở'));
   khung.replaceChildren(h('div.dia-hinh', { style: `height:${H}px` }, nen, nhanLop, bien, tram, ban));
+  // Đỉnh nằm lệch mà tên núi dài thì nhích biển vào cho khỏi lòi mép màn điện thoại
+  const nua = bien.offsetWidth / 2 + 8;
+  bien.style.left = `${Math.min(W - nua, Math.max(nua, canh.dinh[0]))}px`;
   // Màn hẹp thì tên chặng xuống nhiều dòng: đẩy nhãn lớp xuống dưới tên cho khỏi đè
   const o = (e) => e.getBoundingClientRect(), ten = [...khung.querySelectorAll('.ten-tram')].map(o);
   nhanLop.forEach((e) => { const a = o(e), b = ten.find((t) => t.top < a.top && t.bottom + 3 > a.top && t.left < a.right && t.right > a.left); if (b) e.style.marginTop = `${Math.ceil(b.bottom + 3 - a.top)}px`; });

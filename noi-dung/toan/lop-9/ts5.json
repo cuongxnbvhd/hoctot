@@ -15,7 +15,7 @@
         { "xoa": true, "noi": "Còn đun nước tới một trăm độ thì sôi, hôm nào cũng vậy. Biết trước rồi thì không phải ngẫu nhiên.", "bang": "Rút một thẻ, gieo xúc xắc: ngẫu nhiên ✓\nĐun nước tới 100 độ thì sôi: ngẫu nhiên ✗" },
         { "xoa": true, "noi": "Gom hết mọi kết quả có thể xảy ra lại một chỗ, ta được không gian mẫu. Người ta viết tắt bằng chữ này, đọc là ô mê ga.", "bang": "Không gian mẫu:\n$~Omega = tap(1; 2; 3; 4; 5; 6)$" },
         { "noi": "Đếm xem trong ấy có mấy kết quả: sáu. Ta nói không gian mẫu có sáu phần tử, và viết như thế này.", "bang": "Số phần tử: $~n(Omega) = 6$" },
-        { "xoa": true, "noi": "Giờ tung một đồng xu. Có những kết quả nào? Mặt sấp ghi tắt là chữ ét, mặt ngửa ghi tắt là chữ en nờ. Em thử kể ra xem.", "bang": "Sấp: S        Ngửa: N", "cho": 4 },
+        { "xoa": true, "noi": "Giờ tung một đồng xu. Có những kết quả nào? Mặt sấp ghi tắt là chữ ét, mặt ngửa ghi tắt là chữ en nờ. Em thử kể ra xem.", "bang": "Sấp viết là S, ngửa viết là N", "cho": 4 },
         { "noi": "Chỉ có hai kết quả thôi: sấp hoặc ngửa. Kể đủ rồi thì viết vào trong hai dấu móc.", "bang": "$~Omega = tap(S; N)$, $~n(Omega) = 2$" },
         { "xoa": true, "noi": "Thử món khó hơn. Hộp có các thẻ ghi số từ mười đến hai mươi, rút một thẻ. Không gian mẫu có mấy phần tử?", "bang": "$~Omega = tap(10; 11; 12; ...; 20)$", "cho": 5 },
         { "noi": "Nhiều bạn lấy hai mươi trừ mười, ra mười. Thiếu mất một rồi! Đếm cả hai đầu thì phải cộng thêm một, được mười một.", "bang": "$20 - 10 + 1 = 11$ (thẻ)" },

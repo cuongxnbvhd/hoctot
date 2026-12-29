@@ -6,10 +6,10 @@
     { "tu": ["cb2"], "cau": [1, 1, 0] },
     { "tu": ["cb3"], "cau": [1, 1, 0] },
     { "tu": ["cb4"], "cau": [1, 1, 0] },
-    { "tu": ["cb5"], "cau": [0, 2, 0] },
+    { "tu": ["cb5"], "cau": [0, 1, 0] },
     { "tu": ["cb6"], "cau": [1, 2, 1] },
     { "tu": ["cb7"], "cau": [1, 1, 0] },
-    { "tu": ["cb8"], "cau": [0, 1, 1] },
+    { "tu": ["cb8"], "cau": [0, 2, 1] },
     { "tu": ["thi-cb/a"], "cau": [0, 0, 1] },
     { "tu": ["thi-cb/b"], "cau": [0, 0, 1] }
   ],
@@ -23,7 +23,7 @@
         "Muốn so sánh thì đưa hết về cùng một kiểu căn."
       ],
       "cau": [
-        { "id": "a1", "dang": "dien", "muc": 3, "tham": { "a": "2|3|5|6|7", "k": "3..6", "m": "1|2", "h": "2..5" }, "de": "Tính: $(sqrt({a*k^2}) - {m*a}/sqrt({a})) * sqrt({a}) + cbrt(-{h^3})$", "dap": "{(k-m)*a-h}", "goi_y": ["Làm gọn trong ngoặc: $sqrt({a*k^2}) = {k}sqrt({a})$, rồi trục căn số còn lại.", "Nhân với $sqrt({a})$ thì hết căn. $cbrt(-{h^3})$ là một số âm."], "giai": ["Trong ngoặc: ${k}sqrt({a}) - {m}sqrt({a}) = {k-m}sqrt({a})$", "${k-m}sqrt({a}) * sqrt({a}) = {(k-m)*a}$", "${(k-m)*a} - {h} = {(k-m)*a-h}$"] },
+        { "id": "a1", "dang": "dien", "muc": 3, "tham": { "a": "2|3|5|6|7", "k": "5..8", "m": "2|3", "h": "2..5" }, "de": "Tính: $(sqrt({a*k^2}) - {m*a}/sqrt({a})) * sqrt({a}) + cbrt(-{h^3})$", "dap": "{(k-m)*a-h}", "goi_y": ["Làm gọn trong ngoặc: $sqrt({a*k^2}) = {k}sqrt({a})$, rồi trục căn số còn lại.", "Nhân với $sqrt({a})$ thì hết căn. $cbrt(-{h^3})$ là một số âm."], "giai": ["Trong ngoặc: ${k}sqrt({a}) - {m}sqrt({a}) = {k-m}sqrt({a})$", "${k-m}sqrt({a}) * sqrt({a}) = {(k-m)*a}$", "${(k-m)*a} - {h} = {(k-m)*a-h}$"] },
         { "id": "a2", "dang": "dien", "muc": 3, "tham": { "a": "2..8", "k": "1..9" }, "voi": ["a != k"], "de": "Với $~x < {a}$, tìm $x$ biết $~sqrt(x^2 - {2*a}x + {a^2}) = {k}$", "dap": "{a-k}", "goi_y": ["Dưới dấu căn là bình phương của một hiệu.", "$|x - {a}|$ với $~x < {a}$ thì bỏ gạch đứng thế nào?"], "giai": ["$~|x - {a}| = {k}$", "Với $~x < {a}$ thì $|x - {a}| = {a} - x$", "$~{a} - x = {k}$, nên $~x = {a} - {k} = {a-k}$"] },
         { "id": "a3", "dang": "dien", "muc": 3, "tham": { "k": "3..10" }, "de": "Một tấm bìa hình vuông cắt ra dán vừa kín sáu mặt của hộp hình lập phương có thể tích {k^3} cm³, không thừa, không thiếu. Cạnh tấm bìa dài $~?sqrt(6)$ cm. Điền số vào ô trống", "pt": "x = sqrt(6 * (cbrt({k^3}))^2)/sqrt(6)", "dap": "{k}", "goi_y": ["Tìm cạnh hộp trước: cạnh mũ ba bằng {k^3}.", "Tính diện tích sáu mặt. Tấm bìa có diện tích đúng bằng chừng ấy."], "giai": ["Cạnh hộp: $cbrt({k^3}) = {k}$ (cm)", "Diện tích tấm bìa: $6 * {k}^2 = {6*k*k}$ (cm²)", "Cạnh tấm bìa: $sqrt({6*k*k}) = sqrt({k^2} * 6) = {k}sqrt(6)$ (cm)"] },
         { "id": "a4", "dang": "sap-xep", "muc": 3, "de": "Xếp các số sau từ bé đến lớn", "buoc": ["$cbrt(27)$", "$sqrt(10)$", "$2sqrt(3)$", "$sqrt((-4)^2)$"], "goi_y": ["Tính những số tính được ngay: $cbrt(27)$ và $sqrt((-4)^2)$.", "Rồi viết cả bốn số thành căn bậc hai."], "giai": ["$cbrt(27) = 3 = sqrt(9)$, $2sqrt(3) = sqrt(12)$, $sqrt((-4)^2) = 4 = sqrt(16)$", "$9 < 10 < 12 < 16$"], "khac": [{ "buoc": ["$cbrt(64)$", "$3sqrt(2)$", "$sqrt(20)$", "$sqrt((-5)^2)$"], "goi_y": ["Tính những số tính được ngay: $cbrt(64)$ và $sqrt((-5)^2)$.", "Rồi viết cả bốn số thành căn bậc hai."], "giai": ["$cbrt(64) = 4 = sqrt(16)$, $3sqrt(2) = sqrt(18)$, $sqrt((-5)^2) = 5 = sqrt(25)$", "$16 < 18 < 20 < 25$"] }] }

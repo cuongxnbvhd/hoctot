@@ -35,7 +35,7 @@ Mỗi điều chỉ ghi ở một file. Sửa hay thêm điều gì thì tìm ch
 Phiên sau cứ theo, không hỏi lại, không tự đổi. Anh chốt thêm điều gì thì ghi tiếp vào đây, kèm ngày.
 
 **Cách làm**
-- Xong Toán lớp 6 đến 8 thì sang Văn, cũng ôn trọng tâm lớp 6 đến 8. Toán 9 và Văn 9 đi chi tiết hơn, chỉ làm khi anh yêu cầu (26/12/2026).
+- Xong Toán lớp 6 đến 8 thì sang Văn, cũng ôn trọng tâm lớp 6 đến 8. Toán 9 và Văn 9 đi chi tiết hơn, chỉ làm khi anh yêu cầu (26/12/2026). Anh đã bảo làm Toán 9 (29/12/2026).
 - Thứ tự các mạch như bảng trong LO-TRINH.md (25/12/2026). Chèn "Chu vi, diện tích và hình khối" thành mạch 5, trước Thống kê (26/12/2026).
 - Đổi bố cục màn hình thì vẽ cho anh xem trước, anh duyệt mới sửa app (26/12/2026).
 - Xong việc thì dọn mã thừa, lưu thành một commit riêng, không làm đổi giao diện hay cách chạy (26/12/2026).
@@ -46,6 +46,12 @@ Phiên sau cứ theo, không hỏi lại, không tự đổi. Anh chốt thêm �
 - Làm lại thì gặp câu khác cùng độ khó, đáp án đúng dời sang ô khác, lượt nào cũng từ dễ đến khó (26/12/2026).
 - Được ôn bài cũ nhưng ít thôi: mỗi lượt xen nhiều nhất hai câu bài trước, câu ghép bài cũ với bài mới để ở nhóm nâng cao (26/12/2026).
 - Cuối mỗi núi có một bài thi (26/12/2026): tổng hợp mọi chặng, bài trọng tâm nhiều câu hơn, dùng lại được câu trong bài, có câu khó để lấy điểm 10, có chấm điểm. Thi lại thì đổi thứ tự hoặc đổi sang câu tương đương. Mạch mới nào cũng phải có.
+
+**Toán lớp 9**
+- Anh duyệt phương án (29/12/2026): chín núi, 65 chặng, ba bài kiểm tra, ghi ở LO-TRINH.md mục "Toán 9". Phiên sau bám vào đó, làm lần lượt từ núi 1.
+- Phần tự luận: cháu viết vở, bố mẹ chấm theo đáp án và thang điểm soạn sẵn, cả năm 29 bài (29/12/2026).
+- Bố mẹ có nút Mở sớm bài kiểm tra; tấm chọn núi chia "Lớp 6 đến 8" và "Lớp 9"; cháu dùng máy tính cầm tay thật (29/12/2026).
+- Soạn xong một núi thì giao cho một Opus khác rà độc lập (29/12/2026).
 
 **Môn Văn**
 - App chỉ cho cháu trong nhà học, không chia sẻ. Dùng cả bài của tác giả còn bản quyền, ghi rõ tên bài, tên tác giả, để cháu gặp được nhiều tác giả (26/12/2026).

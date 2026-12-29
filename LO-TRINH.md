@@ -10,7 +10,7 @@ Cập nhật 29/12/2026. Thứ tự các mạch đã được chủ dự án đ�
 | 4 | Hình học: Góc đến Tam giác đồng dạng | **Xong**, đã đẩy lên 26/12/2026 |
 | 5 | Chu vi, diện tích và hình khối | **Xong**, đã đẩy lên 26/12/2026 |
 | 6 | Thống kê và xác suất | **Xong**, đã đẩy lên 26/12/2026 |
-| 7 | Lớp 9 từng bài, rồi luyện đề | Để sau, khi anh yêu cầu (26/12/2026) |
+| Toán 9 | Chín núi theo chương sách, ba bài kiểm tra (học kì 1, học kì 2, cuối năm), rồi luyện đề | Anh duyệt phương án 29/12/2026. Đang làm núi 1 |
 | Văn | Trọng tâm lớp 6 đến 8, bốn núi (giọng Đoan Trang, xưng cô) | **Núi 1 xong**, đã đẩy lên 27/12/2026. **Núi 2 xong**, đã đẩy lên 27/12/2026. **Núi 3 xong**, đã đẩy lên 27/12/2026. **Núi riêng Đọc cùng sách** mới có 3 chặng, đã đẩy lên 27/12/2026. **Núi 4 xong**, đã đẩy lên 27/12/2026 |
 | Tiếng Anh | Trọng tâm lớp 6 đến 8, năm núi | **Núi 1 xong**, đã đẩy lên 28/12/2026. **Núi 2 xong**, đã đẩy lên 28/12/2026. **Núi 3 xong**, đã đẩy lên 29/12/2026. **Núi 4 xong**, đã đẩy lên 29/12/2026. **Núi 5 xong**, đã đẩy lên 29/12/2026. Vậy là đủ năm núi lớp 6 đến 8 |
 | Văn 9, Tiếng Anh 9 | Đi chi tiết hơn | Để sau, khi anh yêu cầu |
@@ -456,11 +456,60 @@ Xem 11 đề (4 đề lớp 6, 4 đề lớp 7, 3 đề lớp 8). Chỉ **một 
 
 **Sách để ở đâu.** Thư mục `Sách Tiếng Anh 6-9` nằm cạnh thư mục dự án, không đưa vào kho này. Nhà xuất bản chỉ cho tải bản mẫu, tức **nửa đầu mỗi cuốn**. Nửa sau đọc miễn phí trên taphuan.nxbgd.vn, tìm "Global Success". Từ vựng từng bài có sẵn phiên âm và nghĩa ở bảng Glossary cuối sách (lớp 6 trang 70, 71 mỗi tập; lớp 7, 8 trang 136 đến 139).
 
-## Mạch 7. Lớp 9 và luyện đề
+## Toán 9
 
-Theo đúng thứ tự 32 bài của Toán 9: hệ phương trình (Bài 1 đến 3), bất phương trình (4 đến 6), căn bậc hai (7 đến 10), hệ thức lượng (11, 12), đường tròn (13 đến 17), phương trình bậc hai và Viète (18 đến 21), thống kê, xác suất (22 đến 26), góc nội tiếp, tứ giác nội tiếp (27 đến 30), hình khối (31, 32).
+Anh duyệt phương án ngày 29/12/2026, sau khi một Opus khác rà độc lập. Mỗi núi là một chương sách, đúng thứ tự trên lớp, riêng hai chương tần số và xác suất gộp làm một. Chín núi, 65 chặng, mỗi núi một bài thi cuối núi như lớp 6 đến 8. Số trong ngoặc là bài trong sách.
 
-Khác lớp 6 đến 8: đi kỹ từng bài, có đề thi thử, có đồng hồ, có câu đúng/sai bốn ý nếu đề của tỉnh có. Bám đề vào 10 của các tỉnh phía Bắc mà chủ dự án đã chọn (danh sách nằm trong ghi nhớ riêng, không ghi ở kho công khai này). Trước khi soạn phải lấy đề chính thức mới nhất của từng nơi, vì cấu trúc đề đổi theo năm.
+| Núi, mã | Chặng |
+|---|---|
+| 1. Hệ phương trình, `he-phuong-trinh`, he1 đến he8, 2 bài viết vở | Phương trình hai ẩn (1); Hệ và nghiệm của hệ (1); Phương pháp thế (2); Phương pháp cộng, bấm máy (2); Vô nghiệm, vô số nghiệm, kèm tìm a và b (2); Lập hệ: tìm số, mua bán (3); Lập hệ: chuyển động (3); Làm chung việc, phần trăm (3) |
+| 2. Phương trình, bất phương trình, `bat-phuong-trinh`, bp1 đến bp7, 2 bài viết vở | Ôn phân tích nhân tử, thêm hằng đẳng thức bậc ba (lớp 8); Phương trình tích (4); Phương trình có ẩn ở mẫu (4); Bài toán có ẩn ở mẫu (4); Bất đẳng thức, thêm ý tìm lớn nhất, nhỏ nhất (5); Bất phương trình (6); Bất phương trình đời thật (6) |
+| 3. Căn bậc hai, căn bậc ba, `can-thuc`, cb1 đến cb8, 2 bài viết vở | Căn bậc hai, làm tròn số (7); Căn thức và điều kiện (7); Căn của tích, thương (8); Đưa ra, đưa vào dấu căn (9); Trục căn thức ở mẫu (9); Rút gọn biểu thức có căn (9); Căn bậc ba (10); Câu hỏi sau khi rút gọn, nhắc lại ước của một số (luyện tập chung) |
+| 4. Tỉ số lượng giác, `luong-giac`, lg1 đến lg5, 1 bài viết vở | sin, cos, tan, cot (11); Góc đặc biệt, góc phụ nhau (11); Tính cạnh khi biết góc (12); Giải tam giác vuông (12); Đo chiều cao, khoảng cách (luyện tập chung) |
+| 5. Đường tròn, `duong-tron`, dt1 đến dt9, 3 bài viết vở | Đường tròn và đối xứng (13); Cùng nằm trên đường tròn (13); Dây và đường kính (14); Góc ở tâm, số đo cung (14); Độ dài cung, hình quạt, vành khuyên (15); Đường thẳng và đường tròn (16); Tiếp tuyến, hai tiếp tuyến cắt nhau (16); Hai đường tròn (17); Chứng minh với đường tròn (luyện tập chung) |
+| **Kiểm tra học kì 1**, `kt-hk1` | Núi 1 đến 5, 90 phút |
+| 6. Parabol, phương trình bậc hai, `parabol`, pb1 đến pb9, 3 bài viết vở | Hàm số y = ax² (18); Vẽ parabol (18); Phương trình bậc hai dễ (19); Công thức nghiệm, gồm công thức thu gọn (19); Định lí Viète, nhẩm nghiệm (20); Biểu thức của hai nghiệm, tìm hai số (20); Bài toán hình học, tìm số, thêm ý lớn nhất, nhỏ nhất (21); Bài toán phần trăm, lãi (21); Chuyển động, năng suất (21) |
+| 7. Tần số và xác suất, `tan-so`, ts1 đến ts7, 1 bài viết vở | Bảng, biểu đồ tần số (22); Tần số tương đối (23); Bảng ghép nhóm (24); Biểu đồ ghép nhóm (24); Phép thử, không gian mẫu (25); Xác suất của biến cố (26); Phép thử có hai bước (26) |
+| 8. Tứ giác nội tiếp, `noi-tiep`, nt1 đến nt8, 3 bài viết vở | Góc nội tiếp (27); Góc bằng nhau nhờ cung (27); Đường tròn ngoại tiếp (28); Đường tròn nội tiếp (28); Tứ giác nội tiếp (29); Chứng minh nội tiếp (29); Đa giác đều, phép quay (30); Bài hình nhiều ý (ôn tập chương) |
+| 9. Hình trụ, nón, cầu, `tru-non-cau`, tn1 đến tn4, 1 bài viết vở | Hình trụ (31); Hình nón (31); Hình cầu (32); Khối ghép, thực tế (luyện tập chung) |
+| **Kiểm tra học kì 2**, `kt-hk2`; **Kiểm tra cuối năm**, `kt-nam` | Núi 6 đến 9, 90 phút; cả chín núi, 120 phút |
+
+**Khác lớp 6 đến 8**: đi kỹ từng bài; có câu đúng, sai bốn ý; có bài trình bày ra vở để bố mẹ chấm theo thang điểm; cháu dùng máy tính cầm tay ở chặng nào sách có dạy bấm máy, app nhắc trước.
+
+**Ba bài kiểm tra.** Có đồng hồ, chia bốn phần:
+
+| | Học kì 1, học kì 2 | Cuối năm |
+|---|---|---|
+| Chọn đáp án, máy chấm | 12 câu, 3 điểm | 8 câu, 2 điểm |
+| Đúng, sai bốn ý, máy chấm (đúng 1 ý 0,1 điểm, 2 ý 0,25, 3 ý 0,5, cả 4 ý 1) | 2 câu, 2 điểm | 1 câu, 1 điểm |
+| Trả lời ngắn, máy chấm | 4 câu, 2 điểm | 2 câu, 1 điểm |
+| Tự luận viết vở, bố mẹ chấm | 3 bài, 3 điểm | 5 bài, 6 điểm |
+
+- Mở khi mọi chặng của các núi trong phần ấy có ít nhất 1 sao, hoặc bố mẹ bấm "Mở sớm" ở trang Phụ huynh trên iPad.
+- Lần đầu em chọn làm hai buổi (máy chấm một buổi, tự luận một buổi) hoặc một mạch như thi thật. Thi thật thì hết giờ app tự nộp, cho thêm 5 phút chụp trang vở. Đồng hồ tính theo giờ kết thúc đã lưu, vì iPad tắt màn khi em viết vở lâu.
+- Nộp xong hiện điểm tạm, kiểu "5,25 trên 7, còn 3 điểm đợi bố mẹ". Thi lại thì mặc định chỉ làm lại phần máy chấm.
+- Bài kiểm tra đang làm dở phải có chỗ lưu riêng, đừng dùng chung với bài thi cuối núi (`KHOA_THI` trong `app/kho.js` chỉ giữ một bài). Khung đề để thành dữ liệu, sau này dùng lại cho luyện đề. `kiem-tra.js` đang bắt khung đề lấy câu trong cùng một núi, phải mở ra cho nhiều núi.
+- Màn tự luận, màn điểm, màn bố mẹ chấm của bài kiểm tra: vẽ cho anh xem trước.
+
+**Thứ tự làm và việc app phải thêm**
+
+| Phần | App phải thêm |
+|---|---|
+| Nền và núi 1 | Dấu ngoặc của hệ, câu đúng sai bốn ý, ô điền hai số, viết vở và chấm bài cho Toán, tấm chọn núi chia theo lớp, máy soát nghiệm của hệ |
+| Núi 2 | Tô miền nghiệm trên trục số; máy soát phương trình tích, có ẩn ở mẫu, bất phương trình |
+| Núi 3 | Dấu căn bậc ba; máy tính được giá trị có căn (`tinh` đang chỉ tính phân số, việc này nặng) |
+| Núi 4 | sin, cos, tan, cot, góc α; ô điền chấp nhận đáp số làm tròn |
+| Núi 5 | Số π, dấu cung; dựng giao điểm của đường thẳng với đường tròn, tiếp điểm trong `hinh-phang.js` |
+| Kiểm tra học kì 1 | Màn kiểm tra có đồng hồ, đề lấy câu từ nhiều núi, chấm theo phần, nút Mở sớm, điểm hiện ở trang Phụ huynh và ở việc tiếp theo |
+| Núi 6 | Vẽ parabol, Δ, x₁, x₂; máy soát phương trình bậc hai |
+| Núi 7 | Bảng và biểu đồ ghép nhóm, nửa khoảng, không gian mẫu |
+| Núi 8 | Hình tứ giác nội tiếp, đa giác đều, phép quay |
+| Núi 9 | Vẽ hình trụ, hình nón, hình cầu |
+| Kiểm tra học kì 2 và cuối năm | Dùng lại màn của học kì 1, khung đề cuối năm riêng |
+
+**Bám đề vào 10** của các nơi chủ dự án đã chọn (danh sách nằm trong ghi nhớ riêng, không ghi ở kho công khai này). Luyện đề từng nơi là phần riêng, làm sau khi xong chín núi, và phải lấy đề chính thức mới nhất vì cấu trúc đổi theo năm. Điều đã tra ngày 29/12/2026: trong ba đề, một đề tự luận toàn bộ, một đề trắc nghiệm toàn bộ, một đề trắc nghiệm 2 điểm tự luận 8 điểm; hệ phương trình và Viète có trong cả ba. Bài tìm lớn nhất, nhỏ nhất đề thi có hỏi nhưng sách không thấy, chỉ dạy cách làm cơ bản. Khung đề học kì bốn phần lấy theo phụ lục Công văn 7991 của Bộ, vốn viết cho cấp 3; đề lớp 9 mỗi nơi ra một kiểu, có nơi tự luận toàn bộ.
+
+**Sách không có**: chiều ngược của tính chất tứ giác nội tiếp (chứng minh nội tiếp bằng hai tam giác vuông chung cạnh huyền), góc tạo bởi tiếp tuyến và dây cung, hình nón cụt.
 
 ## Việc còn treo
 

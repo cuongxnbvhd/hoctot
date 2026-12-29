@@ -1,6 +1,6 @@
 {
 "giong": "Ngọc Huyền",
-"nhip": 0.667,
+"nhip": 0.677,
 "loi": {
 "Chào em! Tuần này cô rủ cả lớp đi dã ngoại, mỗi bạn được mời thêm một người. Em sẽ kể gì về bạn ấy để cô gật đầu?": {
 "f": "anh/79ad158355.mp3",
@@ -10370,6 +10370,596 @@
 2.32
 ]
 ]
+},
+"Chào em! Tuần này trường mở ngày hội thể thao. Đội lớp Hà thiếu đúng một người, mà Hà thì đang nhìn em chằm chằm kìa.": {
+"f": "anh/75238e06c0.mp3",
+"d": 6.99,
+"m": [
+[
+2,
+1.21
+],
+[
+10,
+3.22
+]
+]
+},
+"Đồ của đội có đủ trong túi. Xuống bể bơi thì đeo thứ đầu, ra sân cầu lông thì cầm thứ hai. Còn thích đấm đá thì tập môn thứ ba.": {
+"f": "anh/cb2d0e680e.mp3",
+"d": 7.78,
+"m": [
+[
+7,
+2.03
+],
+[
+22,
+6.09
+]
+]
+},
+"Ai khoẻ chân thì có cuộc chạy hơn bốn mươi cây số! Chữ thứ hai là cả một giải đấu, đấu nhiều trận mới tìm ra đội nhất.": {
+"f": "anh/700792fb42.mp3",
+"d": 6.6,
+"m": [
+[
+12,
+3.07
+]
+]
+},
+"Đưa bóng vào lưới là ghi bàn. Chữ sau nghĩa rộng hơn: thi hát, thi vẽ, thi chạy đều gọi là cuộc thi được cả.": {
+"f": "anh/13f2cffc33.mp3",
+"d": 6.64,
+"m": [
+[
+7,
+1.99
+]
+]
+},
+"Còn đây là ba chữ để khen. Một chữ khen trận đấu hay, hai chữ sau khen người khoẻ và người mê thể thao.": {
+"f": "anh/7d35911a91.mp3",
+"d": 5.83,
+"m": [
+[
+7,
+1.96
+]
+]
+},
+"Mỗi môn đi với một chữ riêng. Môn có bóng, có cầu, có cờ thì [play]. Võ thì [do]. Môn nào có sẵn đuôi [ing] thì [go].": {
+"f": "anh/8eae1eb553.mp3",
+"d": 7.2,
+"m": [
+[
+7,
+1.81
+],
+[
+16,
+4.44
+],
+[
+19,
+5.64
+]
+]
+},
+"Tan học, Hà rủ em lên sàn võ tập vài đường. Em ghép chữ nào vào lời rủ của Hà?": {
+"f": "anh/2bb84c1012.mp3",
+"d": 5.0,
+"m": [
+[
+11,
+3.36
+]
+]
+},
+"Hây a! [Do karate], đứng tấn vững như bàn thạch.": {
+"f": "anh/691596490b.mp3",
+"d": 3.36,
+"m": [
+[
+2,
+0.97
+]
+]
+},
+"Vào đúng thế rồi đấy. Võ thì đi với [do], em nhớ cả cụm nhé.": {
+"f": "anh/3fc80b02d2.mp3",
+"d": 4.21,
+"m": [
+[
+5,
+1.76
+]
+]
+},
+"Chữ này dành cho môn có bóng, có cầu, có cờ. Võ thì có gì để đá đâu em. Chọn lại xem.": {
+"f": "anh/fa786d2422.mp3",
+"d": 6.13,
+"m": [
+[
+11,
+3.37
+],
+[
+19,
+5.36
+]
+]
+},
+"Chữ này đi với môn có sẵn đuôi [ing], như [swimming]. Em chọn lại nhé.": {
+"f": "anh/5c766054f7.mp3",
+"d": 4.47,
+"m": [
+[
+11,
+3.57
+]
+]
+},
+"Giờ thử tai. Hai chữ này khác nhau đúng một chữ cái ở giữa. Em nghe xem chữ nào phải há miệng rộng hơn.": {
+"f": "anh/9f7a738693.mp3",
+"d": 6.27,
+"m": [
+[
+3,
+1.32
+],
+[
+14,
+4.25
+]
+]
+},
+"Chữ trước, miệng há thật rộng, cằm hạ hẳn xuống. Chữ sau, miệng chỉ mở vừa thôi, bật ra thật gọn.": {
+"f": "anh/04b9d2476a.mp3",
+"d": 6.44,
+"m": [
+[
+10,
+3.86
+]
+]
+},
+"Hàng một há rộng, hàng hai mở vừa. Hàng ba là chỗ lừa nhau: viết chữ [a] hẳn hoi mà miệng chỉ mở vừa như hàng hai.": {
+"f": "anh/d352923ece.mp3",
+"d": 6.65,
+"m": [
+[
+8,
+2.7
+]
+]
+},
+"Tới giờ giới thiệu đội rồi. Em nghe Hà nói vào loa, rồi nói theo cho cả sân nghe thấy.": {
+"f": "anh/8b024a58db.mp3",
+"d": 4.89,
+"m": [
+[
+6,
+1.77
+]
+]
+},
+"Đội đủ người rồi, Hà nhảy cẫng lên. Mười chữ này em cất vào túi, lát nữa kể chuyện trận đấu là lấy ra dùng.": {
+"f": "anh/9ce0fd7919.mp3",
+"d": 6.58,
+"m": [
+[
+8,
+2.7
+]
+]
+},
+"Chào em! Chiều qua lớp Hà đá trận cuối, thắng sát nút. Sáng nay ai cũng khoe mình có mặt ở sân. Có thật không nhỉ?": {
+"f": "anh/1b38286eca.mp3",
+"d": 7.4,
+"m": [
+[
+2,
+1.03
+],
+[
+12,
+4.03
+],
+[
+22,
+6.61
+]
+]
+},
+"Em nghe hai câu về Nam. Đổi từ bây giờ sang hôm qua thì chữ nào ở giữa câu phải đổi theo?": {
+"f": "anh/ecc60ff872.mp3",
+"d": 4.71,
+"m": [
+[
+6,
+1.8
+]
+]
+},
+"Vẫn là Nam, vẫn cái công viên ấy. Vì sao [is] lại đổi thành [was]?": {
+"f": "anh/7c0d6cb394.mp3",
+"d": 4.25,
+"m": [
+[
+8,
+2.76
+]
+]
+},
+"Chỗ thì vẫn thế thôi em. Em nhìn chữ cuối câu xem, lúc nào nhỉ?": {
+"f": "anh/79d5d91ee6.mp3",
+"d": 4.17,
+"m": [
+[
+6,
+1.84
+]
+]
+},
+"Trúng rồi! Chuyện đã qua thì nhà Be phải thay áo.": {
+"f": "anh/31615e9a85.mp3",
+"d": 2.96,
+"m": [
+[
+2,
+1.1
+]
+]
+},
+"Bây giờ nhà Be có ba áo. Chuyện đã qua thì chỉ còn hai: [am] với [is] mặc chung một áo, [are] mặc một áo.": {
+"f": "anh/9cd3d61739.mp3",
+"d": 6.5,
+"m": [
+[
+7,
+1.88
+]
+]
+},
+"Cô gọi đây là áo cũ của nhà Be. Một người thì [was], nhiều người thì [were]. Riêng [you] thì lúc nào cũng [were], dù chỉ có một mình.": {
+"f": "anh/862ac15560.mp3",
+"d": 7.43,
+"m": [
+[
+9,
+2.32
+],
+[
+17,
+4.52
+]
+]
+},
+"Làm sao biết là chuyện đã qua? Nhìn chữ chỉ giờ. [Last] là vừa rồi, đứng trước. [Ago] là cách đây, đứng tận sau cùng.": {
+"f": "anh/fba3513b89.mp3",
+"d": 7.63,
+"m": [
+[
+7,
+1.92
+],
+[
+11,
+3.34
+],
+[
+17,
+5.72
+]
+]
+},
+"Thay áo rồi, nhà Be vẫn tự làm lấy mọi việc. Nói không thì thêm [not], hỏi thì đảo lên đầu, chẳng phải nhờ ai.": {
+"f": "anh/178dade2d4.mp3",
+"d": 6.95,
+"m": [
+[
+11,
+3.27
+]
+]
+},
+"Cô làm thử nhé. Thấy [last night], chuyện đã qua, lấy áo cũ ra. [My parents] là hai người. Vậy cô chọn [were].": {
+"f": "anh/d8a2851330.mp3",
+"d": 7.26,
+"m": [
+[
+4,
+1.41
+],
+[
+14,
+4.44
+],
+[
+19,
+6.31
+]
+]
+},
+"Hai chữ kể ra ở đâu có gì cũng thay áo y như thế. Một giải đấu thì [was], bao nhiêu là người thì [were].": {
+"f": "anh/aeb0014eab.mp3",
+"d": 5.84,
+"m": [
+[
+14,
+3.16
+]
+]
+},
+"Minh khoe hôm qua đứng ngay cạnh sân. Hà lắc đầu: Minh với Lan ở nhà cơ mà! Em nói hộ Hà nào.": {
+"f": "anh/6e12d88353.mp3",
+"d": 6.22,
+"m": [
+[
+8,
+2.07
+],
+[
+18,
+5.26
+]
+]
+},
+"Minh đỏ mặt luôn! Hai bạn, lại là chuyện hôm qua, nên phải là [were].": {
+"f": "anh/80f3393d84.mp3",
+"d": 4.28,
+"m": [
+[
+4,
+1.43
+]
+]
+},
+"Đếm lại đủ hai bạn rồi. Minh cười trừ, bảo tại hôm qua trời nóng quá.": {
+"f": "anh/496cb18984.mp3",
+"d": 4.41,
+"m": [
+[
+6,
+1.84
+]
+]
+},
+"Đúng áo cũ rồi, nhưng áo này cho một người. Em đếm lại xem mấy bạn nhé.": {
+"f": "anh/531d10515f.mp3",
+"d": 4.54,
+"m": [
+[
+10,
+3.16
+]
+]
+},
+"Đây là áo mặc lúc này. Em nhìn chữ cuối câu rồi chọn lại xem.": {
+"f": "anh/c807f536aa.mp3",
+"d": 3.59,
+"m": [
+[
+6,
+1.76
+]
+]
+},
+"Tiếng Việt nói hôm qua mình mệt là đủ, nên mình hay bỏ rơi nhà Be. Lỗi thứ hai là nhiều người mà vẫn để [was].": {
+"f": "anh/660a6d96f5.mp3",
+"d": 6.14,
+"m": [
+[
+16,
+4.27
+]
+]
+},
+"Trận nào rồi cũng thành chuyện hôm qua. Trước khi viết, em hỏi hai câu: lúc nào, và mấy người. Thế là chọn đúng áo.": {
+"f": "anh/4a5ec0284b.mp3",
+"d": 7.04,
+"m": [
+[
+8,
+2.1
+],
+[
+20,
+6.0
+]
+]
+},
+"Chào em! Trời mưa, Hà với bà giở cuốn ảnh cũ ra xem. Có tấm bà hồi trẻ cầm vợt đứng giữa sân, trông oai ơi là oai!": {
+"f": "anh/2a011aa1bc.mp3",
+"d": 7.87,
+"m": [
+[
+2,
+1.06
+],
+[
+13,
+4.48
+]
+]
+},
+"Bà kể chuyện đánh cầu lông, kể luôn bằng hai câu tiếng Anh. Em nghe xem chữ chơi ở hai câu có gì khác.": {
+"f": "anh/c2b9f848ae.mp3",
+"d": 5.81,
+"m": [
+[
+13,
+3.76
+]
+]
+},
+"Câu dưới mọc thêm đuôi [ed]. Theo em, cái đuôi ấy muốn báo tin gì?": {
+"f": "anh/fa6db87ee2.mp3",
+"d": 4.11,
+"m": [
+[
+6,
+1.77
+]
+]
+},
+"Trúng ý bà rồi! Thấy đuôi [ed] là biết ngay chuyện đã xong.": {
+"f": "anh/cbbca5346f.mp3",
+"d": 3.51,
+"m": [
+[
+4,
+1.57
+]
+]
+},
+"Có mỗi mình bà thôi mà em. Em nhìn chữ chỉ giờ ở cuối hai câu xem.": {
+"f": "anh/5d56e04e00.mp3",
+"d": 4.01,
+"m": [
+[
+7,
+2.1
+]
+]
+},
+"Giờ em nhìn cột bên phải, tìm hộ cô cái thẻ [s] của khách lạ xem nó đi đâu mất rồi.": {
+"f": "anh/ef81e2570d.mp3",
+"d": 4.58,
+"m": []
+},
+"Chuyện qua rồi thì động từ cũng mặc áo cũ, như nhà Be. Mà đã mặc áo cũ thì ai cũng như ai, khách lạ khỏi đeo thẻ.": {
+"f": "anh/3466f68202.mp3",
+"d": 6.96,
+"m": [
+[
+13,
+3.54
+]
+]
+},
+"Phần lớn mặc áo may sẵn là đuôi [ed]. Có [e] thì chỉ thêm [d]. [Study] là học, đổi [y] thành [i]. [Stop] thì gấp đôi chữ cuối.": {
+"f": "anh/d18af440a1.mp3",
+"d": 8.04,
+"m": [
+[
+9,
+2.29
+],
+[
+15,
+3.89
+],
+[
+22,
+6.67
+]
+]
+},
+"Lại có mấy chữ khó tính, chê áo may sẵn, đòi may riêng. Hôm nay mình làm quen bốn chữ gặp nhiều nhất.": {
+"f": "anh/51576c3be2.mp3",
+"d": 6.34,
+"m": [
+[
+13,
+4.38
+]
+]
+},
+"Bà lật sang trang khác, kể tiếp ba chuyện. Em nghe rồi kể lại theo bà, để ý mấy cái áo may riêng nhé.": {
+"f": "anh/23d2c97f8c.mp3",
+"d": 6.09,
+"m": [
+[
+9,
+2.98
+]
+]
+},
+"Cô làm thử nhé. Thấy [last summer], chuyện đã qua, phải mặc áo cũ. [Go] là chữ khó tính, áo riêng là [went]. [She] cũng khỏi thẻ.": {
+"f": "anh/6814a9d4a2.mp3",
+"d": 8.57,
+"m": [
+[
+4,
+1.34
+],
+[
+14,
+4.93
+],
+[
+23,
+7.66
+]
+]
+},
+"Tấm cuối cùng mới tinh: tối qua Hà ngồi học, bà chụp trộm. Em viết hộ một dòng dưới ảnh nào.": {
+"f": "anh/34e6fc9242.mp3",
+"d": 5.64,
+"m": [
+[
+13,
+4.15
+]
+]
+},
+"Bà gật gù khen giỏi! Đổi [y] thành [i] rồi mới khoác áo vào.": {
+"f": "anh/87d258cdf4.mp3",
+"d": 3.93,
+"m": [
+[
+5,
+1.96
+]
+]
+},
+"Áo vừa vặn rồi đấy. Bà dán ngay tấm ảnh vào trang cuối.": {
+"f": "anh/f201b005be.mp3",
+"d": 3.42,
+"m": [
+[
+5,
+1.69
+]
+]
+},
+"Có đuôi là đúng rồi, nhưng chữ [y] ở cuối phải đổi trước đã. Em chọn lại xem.": {
+"f": "anh/9e8049d374.mp3",
+"d": 5.02,
+"m": [
+[
+14,
+4.09
+]
+]
+},
+"Đây là đeo thẻ, dành cho việc ngày nào cũng làm. Em nhìn chữ chỉ giờ rồi chọn lại nhé.": {
+"f": "anh/63cb8ba0ce.mp3",
+"d": 5.11,
+"m": [
+[
+11,
+3.41
+]
+]
+},
+"Ba lỗi hay gặp: bắt chữ khó tính mặc áo may sẵn, gọi thêm nhà Be, và để nguyên vì tiếng Việt không đổi gì.": {
+"f": "anh/6640305092.mp3",
+"d": 6.44,
+"m": []
+},
+"Khép cuốn ảnh lại thôi, bà buồn ngủ rồi. Tối nay em thử kể một chuyện hôm qua bằng tiếng Anh, nhớ thay áo cho động từ.": {
+"f": "anh/904c600dd0.mp3",
+"d": 6.97,
+"m": [
+[
+9,
+3.19
+]
+]
 }
 },
 "mau": {
@@ -10989,11 +11579,15 @@
 "nice": "anh/ma36b56350d.mp3",
 "The square is wide and noisy.": "anh/mb9719c11c5.mp3",
 "This street is narrow but peaceful.": "anh/m75c2f1b944.mp3",
+"great": "anh/m6a9ace881d.mp3",
 "read": "anh/me6390451d2.mp3",
+"clean": "anh/m47ae3136fb.mp3",
+"speak": "anh/me7fd32e540.mp3",
 "pink": "anh/m6bc6ed7c59.mp3",
 "six": "anh/mb87ed4bbb4.mp3",
 "milk": "anh/m3e0631db25.mp3",
 "pen": "anh/mcf6aca48c7.mp3",
+"these": "anh/m1891a5eaaf.mp3",
 "we": "anh/mbc6106546c.mp3",
 "My tea is cold.": "anh/mfbcd1da0f1.mp3",
 "My tea is colder than her tea.": "anh/mcac0903fe9.mp3",
@@ -11114,6 +11708,7 @@
 "Can I have some water, please?": "anh/mdb63a9afc2.mp3",
 "hot": "anh/m2a92418d5b.mp3",
 "shop": "anh/maed362688f.mp3",
+"morning": "anh/m4abdcf9769.mp3",
 "horse": "anh/m6db107602c.mp3",
 "ball": "anh/m05dedcbf37.mp3",
 "tall": "anh/m7c555cb880.mp3",
@@ -11254,6 +11849,7 @@
 "Let's go to a concert together!": "anh/m44a7a3b792.mp3",
 "music": "anh/m60d42e4f21.mp3",
 "visit": "anh/mfd5f0fbbd5.mp3",
+"cup": "anh/m8c20e71800.mp3",
 "Nam is as tall as Minh.": "anh/m39116c9246.mp3",
 "as beautiful as": "anh/mc84c809f7c.mp3",
 "as interesting as": "anh/m7abb94f81f.mp3",
@@ -11314,6 +11910,7 @@
 "drink": "anh/m6520c42dfb.mp3",
 "long": "anh/m1ac06eda2f.mp3",
 "young": "anh/mb888567bd7.mp3",
+"strong": "anh/mb3b3f69dda.mp3",
 "There is a dog in the park.": "anh/mc9fe5b1de3.mp3",
 "The dog is wearing a hat!": "anh/m0db6fd1ac4.mp3",
 "a monk, an old monk": "anh/mf4b09b5d12.mp3",
@@ -11410,12 +12007,65 @@
 "Hà's backpack is heavier than mine.": "anh/mead260c1dd.mp3",
 "Nam runs faster than the other boys and girls in my class.": "anh/m95b5a1a36b.mp3",
 "That big orchard is theirs.": "anh/mf1f53f7627.mp3",
-"great": "anh/m6a9ace881d.mp3",
-"clean": "anh/m47ae3136fb.mp3",
-"speak": "anh/me7fd32e540.mp3",
-"these": "anh/m1891a5eaaf.mp3",
-"morning": "anh/m4abdcf9769.mp3",
-"cup": "anh/m8c20e71800.mp3",
-"strong": "anh/mb3b3f69dda.mp3"
+"goggles": "anh/m3f24e3cd41.mp3",
+"racket": "anh/mcd7eb79c09.mp3",
+"karate": "anh/mb6ee070a35.mp3",
+"marathon": "anh/mda61dc1957.mp3",
+"tournament": "anh/m623825e228.mp3",
+"score": "anh/mda5ae4c946.mp3",
+"competition": "anh/m32f5429dd7.mp3",
+"fantastic": "anh/m12181c2941.mp3",
+"fit": "anh/m999d86b22a.mp3",
+"sporty": "anh/m7d09e2b169.mp3",
+"man": "anh/m3ac70b7fd3.mp3",
+"men": "anh/m95cd09ee73.mp3",
+"many": "anh/m250acbad65.mp3",
+"black": "anh/m6b1a024b1e.mp3",
+"any": "anh/m2489aee64a.mp3",
+"ten": "anh/m49f8fba1e1.mp3",
+"yesterday": "anh/m0978133830.mp3",
+"I wear goggles when I swim.": "anh/m27012dab2f.mp3",
+"I need a new racket to play badminton.": "anh/mf16a58146a.mp3",
+"My brother does karate on Sundays.": "anh/mdc7e28d15a.mp3",
+"My uncle runs a marathon every year.": "anh/me52fb4e01a.mp3",
+"Nam plays five games in this chess tournament.": "anh/m3c1e18c066.mp3",
+"Nam can score in every game.": "anh/m99181d5752.mp3",
+"She sings in a music competition every summer.": "anh/mf42521d57b.mp3",
+"Your new bike is fantastic!": "anh/m00bb14b10a.mp3",
+"My grandfather swims every day, so he is very fit.": "anh/m38fa65d2c3.mp3",
+"My sister is very sporty. She plays three sports.": "anh/mb135e934bd.mp3",
+"racket, marathon, cat": "anh/m2a8fdb2f73.mp3",
+"pen, ten, red": "anh/m57888c44fb.mp3",
+"many, any": "anh/mf530cf47d2.mp3",
+"We love sports and games!": "anh/mf86179b920.mp3",
+"Nam is very fit, and Lan is sporty, too.": "anh/md08f08b1b2.mp3",
+"Nam is at the park now.": "anh/m2a54abb952.mp3",
+"Nam was at the park yesterday.": "anh/m358e7083c2.mp3",
+"last night, last week": "anh/m035e3b449c.mp3",
+"two days ago": "anh/m7931ed2208.mp3",
+"Lan wasn't at the park.": "anh/md3f6200234.mp3",
+"A: Were you at home?\nB: Yes, I was.": "anh/md03143377b.mp3",
+"There was a tournament last week.": "anh/m633ba24de9.mp3",
+"There were a lot of people.": "anh/md01849e702.mp3",
+"Nam was at home last night.": "anh/me29c51a713.mp3",
+"We weren't late yesterday.": "anh/mc5fbbbf29a.mp3",
+"The children are in the garden now.": "anh/m290501629a.mp3",
+"Is your uncle at the tournament today?": "anh/m9093dfaa18.mp3",
+"My grandmother isn't busy today.": "anh/m0f0faa3304.mp3",
+"I play badminton every day.": "anh/m30b754e2bf.mp3",
+"I played badminton yesterday.": "anh/m02cfa239db.mp3",
+"go, went": "anh/me8237fd07b.mp3",
+"have, had": "anh/m913aeff5e9.mp3",
+"do, did": "anh/m08860bd8d6.mp3",
+"see, saw": "anh/mc9dad54e65.mp3",
+"I went to the sea last summer.": "anh/mc3cf0ffcfa.mp3",
+"We had dinner on a boat.": "anh/m14f1267a14.mp3",
+"We saw a lot of stars.": "anh/m7071951934.mp3",
+"We saw a film last night.": "anh/m8f953b4269.mp3",
+"Lan went to school by bike yesterday.": "anh/m13f7cef62d.mp3",
+"Minh played chess with his father last Sunday.": "anh/m23e7fda09c.mp3",
+"Hà goes to school by bike every day.": "anh/m0a3cd4d1f6.mp3",
+"We have English on Mondays.": "anh/mde9a3a4ced.mp3",
+"My sister does karate in the afternoon.": "anh/m812bb30d9a.mp3"
 }
 }

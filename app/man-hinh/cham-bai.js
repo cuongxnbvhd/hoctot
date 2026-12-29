@@ -19,7 +19,7 @@ export const chamTiep = (goc, veLai) => (baiCho().length ? manCham(goc, baiCho()
 // MỤC "BÀI VIẾT" của trang phụ huynh: bài chờ chấm nằm trên, bài cũ trước; bài đã chấm gom theo tháng, chạm vào tháng mới mở
 export async function mucBaiViet({ goc, veLai }) {
   const ds = (await Promise.all(kho().viet.bai.map(async (b) => ({ b, d: new Date(b.luc), nx: nhanXet(b), ...(await deCua(b).catch(() => ({}))) })))).filter((x) => x.de);
-  if (!ds.length) return [h('section.rong', {}, h('div.chua-co', {}, saoLa('chao'), h('p', {}, 'Con chưa nộp bài viết nào. Bài viết tay nằm trong môn Văn, con nộp là bố mẹ thấy ở đây.')))];
+  if (!ds.length) return [h('section.rong', {}, h('div.chua-co', {}, saoLa('chao'), h('p', {}, 'Con chưa nộp bài viết nào. Bài viết tay nằm trong môn Văn và môn Tiếng Anh, con nộp là bố mẹ thấy ở đây.')))];
   const cho = ds.filter((x) => !x.nx), xong = ds.filter((x) => x.nx).reverse(), thang = [...new Set(xong.map((x) => chuThang(x.d)))];
   const hang = (x, phu, nut) => h('li', {}, h('span', {}, h('b', {}, x.de.hoi), h('span.phu', {}, phu)), nut);
   const theCho = h('section.rong.bai-cho', {}, h('h2', {}, cho.length ? `Chờ chấm: ${cho.length} bài` : 'Không còn bài nào chờ chấm'), cho.length ? h('ul.ds-bai', {}, cho.map((x) => hang(x, `${x.b.lai ? 'Bài viết lại, nộp' : 'Nộp'} ${cachDay(x.b.luc)}`, h('button.nut.diu', { type: 'button', onclick: () => manCham(goc, x.b, veLai) }, 'Chấm')))) : h('p.phu', {}, 'Con nộp bài mới thì bài hiện ở đây.'));

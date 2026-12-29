@@ -12,7 +12,9 @@ const [ma, lan = 0] = CHON, tat = cacChang([], true), thi = tat.find((c) => c.id
 if (!thi) { console.log(`Không có bài thi "${ma}"`); process.exit(1); }
 for (const h of thi.de) {
   const nguon = h.tu.flatMap((t) => { const [id, y0] = t.split('/'), c = tat.find((x) => x.id === id); return c.y.filter((y) => !y0 || y.id === y0).flatMap((y) => cauCua(c, y)); });
-  ds.push(...layTheoKhung(tron(nguon), h.cau));
+  const y1 = h.mot && tron([...new Set(nguon.map((x) => x.y))])[0], cua = nguon.filter((x) => (h.mot ? x.y === y1 : !x.cau.doc));      // hàng "mot": mọi câu hỏi về cùng một bài đọc
+  if (h.mot) console.log(`BÀI ĐỌC: ${y1.bai.ten}\n${y1.bai.doan.map((d, i) => `  (${i + 1}) ${d}`).join('\n')}`);
+  ds.push(...layTheoKhung(tron(cua), h.cau));
 }
 const bo = ['id', 'dang', 'muc', 'de', 'goi_y', 'giai', 'khac'];
 deDenKho(tron(ds)).forEach((x, i) => {

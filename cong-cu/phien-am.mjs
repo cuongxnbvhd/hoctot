@@ -60,7 +60,7 @@ export function phienAm(cau) {
   const phan = cau.replace(/’/g, "'").match(new RegExp(`${NHAN}|[.,?!]`, 'g')) || [], ra = [];
   phan.forEach((t, i) => {
     if (/^[.,?!]$/.test(t)) { ra.push(t); return; }
-    const am = cachDoc(t), sau = phan[i + 1], truoc = phan[i - 1], cuoi = !sau || /[.,?!]/.test(sau), nho = t.toLowerCase();
+    const sau = phan[i + 1], truoc = phan[i - 1], cuoi = !sau || /[.,?!]/.test(sau), nho = t.toLowerCase(), am = nho === 'a' && cuoi ? 'eɪ' : cachDoc(t);      // a đứng trước dấu phẩy là đang đánh vần
     if (!am) throw new Error(`chưa có phiên âm của "${t}"`);
     const luot = LUOT[nho] && !cuoi && !(nho === 'have' && /^(I|you|we|they|to|always|usually|often|sometimes|never|don't)$/i.test(truoc || '')) && !(nho === 'has') && !(nho === 'do' && truoc && !/^[.,?!]$|^(what|where|when|who|why|how|often)$/i.test(truoc));
     const s = luot ? doiKyHieu(LUOT[nho], false) : doiKyHieu(bo(am), !LUOT[nho] || cuoi);

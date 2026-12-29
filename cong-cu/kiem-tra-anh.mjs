@@ -48,7 +48,7 @@ export function soatAnh(cacBai, mau, { loi, xem, nhac }, truoc = []) {
   for (const f of cacBai) {
     const the = f.y.flatMap(tuCuaY);
     Object.keys(SO.bai[f.id] || {}).forEach((t) => duoc.add(t));
-    if (f.de === undefined) {
+    if (f.de === undefined && (the.length || /^Từ và âm/.test(f.y[0].ten))) {      // núi Đọc, nghe, viết không có từ mới
       if (the.length !== 10) loi.add(`${f.id}: có ${the.length} thẻ từ, phải đúng 10`);
       if (tuCuaY(f.y[0]).length !== the.length) loi.add(`${f.id}: thẻ từ phải nằm hết ở ý đầu tiên`);
       if (the.filter((t) => t.tranh).length < 4) loi.add(`${f.id}: phải có ít nhất 4 từ có "tranh" để ra câu nghe chọn hình`);
@@ -74,6 +74,7 @@ export function soatAnh(cacBai, mau, { loi, xem, nhac }, truoc = []) {
       if (typeof s !== 'string' || s === 'Ai' || CO_DAU.test(s.replace(/\bHà\b/g, ''))) return;
       tachTu(loiMau(s).replace(/^([AB]): /gm, '').replace(/~~.+?~~/g, '')).forEach((t) => {
         const k = traTu(t), g = k && k.goc;
+        if (!k && daGiai.has(t.toLowerCase())) return;      // chữ khó đã giải nghĩa dưới bài đọc, không cần biết cách đọc
         if (!k) { if (chac) loi.add(`${o}: "${t}" chưa có trong cong-cu/tu-anh.json`); return; }
         if (!duoc.has(g) && !daGiai.has(g)) nhac.push([[f.id], `${o}: từ lạ "${t}" chưa có nghĩa ngay cạnh: ${s.slice(0, 60)}`]);
       });
@@ -83,6 +84,12 @@ export function soatAnh(cacBai, mau, { loi, xem, nhac }, truoc = []) {
       mauCua(x).forEach((s) => { if (LA_HINH.test(s)) return loi.add(`${o}: đáp án là hình thì không có loa`); try { cacVai(s).forEach(({ c }) => phienAm(c)); } catch (e) { loi.add(`${o}: ${e.message}${/số phải/.test(e.message) ? '' : ', thêm vào cong-cu/tu-anh.json'}`); } if (!mau[s]) thieu[f.id] = (thieu[f.id] || 0) + 1; });
     };
     for (const y of f.y) {
+      // Bài đọc, bài mẫu viết: chỉ để nhìn nên không cần phiên âm, nhưng từ lạ phải có nghĩa ở "chu", trừ từ mà câu hỏi bắt đoán nghĩa
+      const goc = (t) => (traTu(t) || { goc: t.toLowerCase() }).goc, khoDuoiBai = new Set(((y.bai || {}).chu || []).flatMap(([c]) => tachTu(c)).flatMap((t) => [goc(t), t.toLowerCase()]));
+      const doan = new Set((y.bai ? y.cau.flatMap(cacBan) : []).flatMap((c) => [...c.de.matchAll(/\*\*(.+?)\*\*/g)].flatMap((m) => tachTu(m[1]).map(goc))));
+      const laTrong = (s, o, da) => { const la = [...new Set(tachTu(s.replace(/ \([^)]*\)/g, '')).filter((t) => !CO_DAU.test(t) || t === 'Hà'))].filter((t) => ![goc(t), t.toLowerCase()].some((g) => duoc.has(g) || da.has(g))); if (la.length) nhac.push([[f.id], `${o}: từ lạ chưa có nghĩa: ${la.join(', ')}`]); };
+      if (y.bai) laTrong([y.bai.ten, ...y.bai.doan].join(' '), `${f.id}/${y.id} bài đọc`, new Set([...khoDuoiBai, ...doan]));
+      if (y.viet) laTrong([...((y.viet.mau_doc || {}).doan || []).map((x) => [].concat(x).pop()), ...y.viet.de.flatMap((d) => d.phe.flatMap((p) => p.mau.flat()))].join(' '), `${f.id}/${y.id} bài mẫu`, new Set());
       daGiai = new Set();
       (y.giang || []).forEach((n, i) => {
         const o = `${f.id}/${y.id} giảng nhịp ${i + 1}`; coNghia(n).concat(n.nghe && n.cot ? n.nghe.flatMap((s) => tachTu(loiMau(s))) : []).forEach((t) => daGiai.add(t));      // nhịp thử tai: nghĩa nằm ở hai cột
@@ -97,7 +104,7 @@ export function soatAnh(cacBai, mau, { loi, xem, nhac }, truoc = []) {
       const trongY = daGiai;
       for (const q of y.cau) cacBan(q).forEach((c, i) => {
         const o = `${f.id}/${y.id}/${q.id}${i ? ` bản ${i + 1}` : ''}`;
-        daGiai = new Set([...coNghia({ ...c, goi_y: 0, giai: 0 }), ...(c.loa ? trongY : [])]); soatMau(c, o); (c.dap && Array.isArray(c.dap) ? c.dap : []).concat(c.nghe || [], c.goc && c.dang === 'ghep-cau' ? c.goc : [], c.manh || [], c.san || [], c.khung || [], (c.doan || '').replace(/_+/g, ' '), (c.cau_go || '').replace(/_+/g, ' '), c.trong_cau ? cauSua(c) : [], (c.cap || []).flat(), c.dung || []).forEach((s) => tuLa(s, o));
+        daGiai = new Set([...coNghia({ ...c, goi_y: 0, giai: 0 }), ...(c.loa ? trongY : []), ...(c.doc ? khoDuoiBai : [])]); soatMau(c, o); c.de.split('\n').forEach((s) => tuLa(s, o, false)); (c.dap && Array.isArray(c.dap) ? c.dap : []).concat(c.nghe || [], c.goc && c.dang === 'ghep-cau' ? c.goc : [], c.manh || [], c.san || [], c.khung || [], (c.doan || '').replace(/_+/g, ' '), (c.cau_go || '').replace(/_+/g, ' '), c.trong_cau ? cauSua(c) : [], (c.cap || []).flat(), c.dung || []).forEach((s) => tuLa(s, o));
         (c.nhieu || []).map(noiDung).concat((c.thua || []).map((t) => t.c)).forEach((s) => tuLa(s, o, false));
       });
       if (y.giang && !y.giang.some((n) => n.noi_theo)) nhac.push([[f.id], `${f.id}/${y.id}: chưa có chỗ nào cho em nói theo ("noi_theo")`]);

@@ -43,4 +43,11 @@
     { "id": "nc7", "lop": 8, "ten": "Viết lại câu, lượt hai", "file": "lop-8/nc7.json" },
     { "id": "nc8", "lop": 8, "ten": "Kể lại lời người khác", "file": "lop-8/nc8.json" },
     { "id": "nc9", "lop": 8, "ten": "Kể lại câu hỏi", "file": "lop-8/nc9.json" }
+  ] },
+  { "id": "ki-nang-anh", "ten": "Đọc, nghe, viết", "dich": "Đỉnh Đề kiểm tra lớp 8",
+  "chang": [
+    { "id": "kn1", "lop": 6, "ten": "Nghe lấy ý chính", "file": "lop-6/kn1.json" },
+    { "id": "kn2", "lop": 6, "ten": "Nghe số, giờ, tên", "file": "lop-6/kn2.json" },
+    { "id": "kn3", "lop": 6, "ten": "Biển báo, tin nhắn", "file": "lop-6/kn3.json" },
+    { "id": "kn4", "lop": 7, "ten": "Đúng hay sai theo bài", "file": "lop-7/kn4.json" }
   ] } ] }

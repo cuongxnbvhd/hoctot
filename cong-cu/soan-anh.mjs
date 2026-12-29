@@ -13,6 +13,8 @@
 //   tim-loi      L('[Nam and Hà] [plays] chess [on Sundays].', 1, 'play', ['...', null, '...'], 'gợi ý', 'giải')      3 đến 5 chỗ trong ngoặc, đếm từ 0; mỗi chỗ một lời vì sao đúng, chỗ sai để null
 //   dien-khung   D('năm, từ, trong, khung, đây', 'đoạn có ba chỗ ___', 'ba, đáp, án', 'gợi ý', 'giải')
 //   ghep         P(['trái|phải', x4], 'gợi ý', 'giải')
+//   sap-xep      { buoc: [các dòng đúng thứ tự], goi_y: [...], giai: [...] }      viết thẳng, không có hàm riêng
+// Ý có bài đọc hay phần viết vở thì gắn thêm: { ...y(...), bai: { ten, doan: [...], chu: [['từ', 'nghĩa']] }, viet: { ... } }, khuôn như môn Văn
 import { mkdirSync, readFileSync, writeFileSync } from 'node:fs';
 import { dirname, join } from 'node:path';
 import { fileURLToPath } from 'node:url';
@@ -34,7 +36,8 @@ export const chang = (id, ten, lop, sgk, mo_ta, ...cacY) => ghi(`lop-${lop}/${id
 // Ghi JSON: mỗi nhịp, mỗi câu, mỗi bản thay một dòng cho dễ đọc
 const mot = (x) => (Array.isArray(x) ? (x.length ? `[${x.map(mot).join(', ')}]` : '[]') : x && typeof x === 'object' ? `{ ${Object.entries(x).map(([k, v]) => `"${k}": ${mot(v)}`).join(', ')} }` : JSON.stringify(x));
 const cauDong = ({ khac, ...c }) => { const s = mot(c); return khac ? `${s.slice(0, -2)}, "khac": [\n          ${khac.map(mot).join(',\n          ')}] }` : s; };
-const yDong = (k) => `    { "id": "${k.id}", "ten": ${JSON.stringify(k.ten)},\n${k.giang ? `      "giang": [\n        ${k.giang.map(mot).join(',\n        ')}\n      ],\n` : ''}      "ghi_nho": [\n        ${k.ghi_nho.map(mot).join(',\n        ')}\n      ],\n      "cau": [\n        ${k.cau.map(cauDong).join(',\n        ')}\n      ] }`;
+const viet = ({ phan = [], soat = [], muc = [], de = [], ...v }) => `{ ${Object.entries({ ...v }).map(([k, x]) => `"${k}": ${mot(x)}`).join(', ')}${Object.entries({ phan, soat, muc, de }).filter(([, x]) => x.length).map(([k, x]) => `,\n        "${k}": [\n          ${x.map(mot).join(',\n          ')}]`).join('')} }`;
+const yDong = (k) => `    { "id": "${k.id}", "ten": ${JSON.stringify(k.ten)},\n${k.bai ? `      "bai": ${mot(k.bai)},\n` : ''}${k.giang ? `      "giang": [\n        ${k.giang.map(mot).join(',\n        ')}\n      ],\n` : ''}      "ghi_nho": [\n        ${k.ghi_nho.map(mot).join(',\n        ')}\n      ],\n      "cau": [\n        ${k.cau.map(cauDong).join(',\n        ')}\n      ]${k.viet ? `,\n      "viet": ${viet(k.viet)}` : ''} }`;
 export function ghi(file, { y: cacY, ...dau }) {
   const s = `{\n  ${Object.entries(dau).map(([k, v]) => (k === 'de' ? `"de": [\n    ${v.map(mot).join(',\n    ')}\n  ]` : `"${k}": ${mot(v)}`)).join(', ')},\n  "y": [\n${cacY.map(yDong).join(',\n')}\n  ]\n}\n`;
   JSON.parse(s); mkdirSync(dirname(join(KHO, file)), { recursive: true }); writeFileSync(join(KHO, file), s); console.log(`đã ghi ${file}, ${Math.round(s.length / 1024)} KB`);
@@ -58,7 +61,7 @@ function gonLai(d, file) {
   const the = ({ c, am, n, vd, tranh }) => `T(${[c, am.slice(1, -1), n, vd, ...(tranh ? [tranh] : [])].map(chu).join(', ')})`;
   const nhip = ({ tu, ...n }) => (tu ? vat({ ...n, tu: '@' }).replace("tu: '@'", () => `tu: [\n    ${tu.map(the).join(', ')}]`) : vat(n));
   const cauHoi = ({ id, dang, muc, de, loa, cuoi, khac = [], ...dau }) => `  cau(${chu(id)}, ${chu(dang)}, ${muc}, ${loa || cuoi ? vat({ de, ...(loa ? { loa } : {}), ...(cuoi ? { cuoi } : {}) }) : chu(de)},\n    ${[dau, ...khac].map((b) => ban(dang, b)).join(',\n    ')})`;
-  const phan = (k) => `y(${chu(k.id)}, ${chu(k.ten)}, ${k.giang ? `[\n  ${k.giang.map(nhip).join(',\n  ')}]` : 'null'},\n${chu(k.ghi_nho.join('\n'))},\n[\n${k.cau.map(cauHoi).join(',\n')},\n])`;
+  const phan = ({ bai, viet, ...k }) => `${bai || viet ? '{ ...' : ''}y(${chu(k.id)}, ${chu(k.ten)}, ${k.giang ? `[\n  ${k.giang.map(nhip).join(',\n  ')}]` : 'null'},\n${chu(k.ghi_nho.join('\n'))},\n[\n${k.cau.map(cauHoi).join(',\n')},\n])${bai ? `, bai: ${vat(bai)}` : ''}${viet ? `, viet: ${vat(viet)}` : ''}${bai || viet ? ' }' : ''}`;
   const { y: cacY, ...dau } = d, mo = `import { C, D, G, L, M, P, T, cau, chang, ghi, y } from '${import.meta.url}';\n`;
   return mo + (d.de ? `ghi(${chu(file)}, { ${Object.entries(dau).map(([k, v]) => (k === 'de' ? `de: [\n  ${v.map(vat).join(',\n  ')}]` : `${k}: ${vat(v)}`)).join(', ')}, y: [\n${cacY.map(phan).join(',\n')}] });\n`
     : `chang(${chu(d.id)}, ${chu(d.ten)}, ${d.lop}, ${chu(d.sgk)}, ${chu(d.mo_ta)},\n${cacY.map(phan).join(',\n')});\n`);

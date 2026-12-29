@@ -47,7 +47,8 @@
     "country": "ˈkʌntri", "right": "raɪt", "let's": "lets", "together": "təˈɡeðə", "well": "wel", "again": "əˈɡen", "colour": "ˈkʌlə", "hair": "heə",
     "face": "feɪs", "ice": "aɪs", "cream": "kriːm", "bedtime": "ˈbedtaɪm", "hour": "ˈaʊə", "little": "ˈlɪtl", "lot": "lɒt", "much": "mʌtʃ",
     "back": "bæk", "foot": "fʊt", "hand": "hænd", "eye": "aɪ", "nose": "nəʊz", "cow": "kaʊ", "goodbye": "ˌɡʊdˈbaɪ", "ok": "ˌəʊˈkeɪ", "world": "wɜːld",
-    "then": "ðen", "wall": "wɔːl", "floor": "flɔː", "dark": "dɑːk"
+    "then": "ðen", "wall": "wɔːl", "floor": "flɔː", "dark": "dɑːk", "grandma": "ˈɡrænmɑː", "grandpa": "ˈɡrænpɑː", "mr": "ˈmɪstə", "mrs": "ˈmɪsɪz",
+    "feel": "fiːl", "say": "seɪ"
   },
   "bai": {
     "ca1": {
@@ -85,43 +86,56 @@
     "nc6": { "until": "ənˈtɪl" },
     "nc7": { "fluent": "ˈfluːənt", "fluently": "ˈfluːəntli", "into": "ˈɪntə", "careful": "ˈkeəfl", "carefully": "ˈkeəfəli", "driver": "ˈdraɪvə", "japanese": "ˌdʒæpəˈniːz", "chinese": "ˌtʃaɪˈniːz" },
     "nc8": { "said": "sed", "tell": "tel", "told": "təʊld", "could": "kʊd", "would": "wʊd", "couldn't": "ˈkʊdnt", "then": "ðen", "following": "ˈfɒləʊɪŋ" },
-    "nc9": { "asked": "ɑːskt" }
+    "nc9": { "asked": "ɑːskt" },
+    "kn1": { "choose": "tʃuːz", "correct": "kəˈrekt", "conversation": "ˌkɒnvəˈseɪʃn", "fill": "fɪl", "gap": "ɡæp", "question": "ˈkwestʃən", "that's": "ðæts",
+      "lunch": "lʌntʃ", "homework": "ˈhəʊmwɜːk", "bedroom": "ˈbedruːm", "kitchen": "ˈkɪtʃɪn", "each": "iːtʃ", "party": "ˈpɑːti", "what's": "wɒts",
+      "match": "mætʃ" },
+    "kn2": { "b": "biː", "c": "siː", "d": "diː", "e": "iː", "f": "ef", "g": "dʒiː", "h": "eɪtʃ", "j": "dʒeɪ", "k": "keɪ", "l": "el", "m": "em", "n": "en",
+      "o": "əʊ", "p": "piː", "q": "kjuː", "r": "ɑː", "s": "es", "t": "tiː", "u": "juː", "v": "viː", "w": "ˈdʌbljuː", "x": "eks", "y": "waɪ", "z": "zed",
+      "double": "ˈdʌbl", "spell": "spel", "fourteen": "ˌfɔːˈtiːn", "fifteen": "ˌfɪfˈtiːn", "sixteen": "ˌsɪksˈtiːn", "seventeen": "ˌsevnˈtiːn",
+      "eighteen": "ˌeɪˈtiːn", "nineteen": "ˌnaɪnˈtiːn", "forty": "ˈfɔːti", "sixty": "ˈsɪksti", "seventy": "ˈsevnti", "eighty": "ˈeɪti", "ninety": "ˈnaɪnti",
+      "half": "hɑːf", "past": "pɑːst", "quarter": "ˈkwɔːtə", "third": "θɜːd", "fourth": "fɔːθ", "fifth": "fɪfθ", "sixth": "sɪksθ", "seventh": "ˈsevnθ",
+      "eighth": "eɪtθ", "ninth": "naɪnθ", "tenth": "tenθ", "eleventh": "ɪˈlevnθ", "twelfth": "twelfθ", "thirteenth": "ˌθɜːˈtiːnθ", "fourteenth": "ˌfɔːˈtiːnθ",
+      "fifteenth": "ˌfɪfˈtiːnθ", "sixteenth": "ˌsɪksˈtiːnθ", "twentieth": "ˈtwentiəθ", "thirtieth": "ˈθɜːtiəθ", "pound": "paʊnd", "minute": "ˈmɪnɪt",
+      "oh": "əʊ", "zero": "ˈzɪərəʊ" },
+    "kn3": { "sign": "saɪn", "message": "ˈmesɪdʒ", "notice": "ˈnəʊtɪs", "dear": "dɪə", "invite": "ɪnˈvaɪt" },
+    "kn4": { "true": "truː", "false": "fɔːls", "passage": "ˈpæsɪdʒ", "none": "nʌn" }
   },
   "khac": {
-    "pot": "pɒt", "drop": "drɒp", "railway": "ˈreɪlweɪ", "station": "ˈsteɪʃn", "gallery": "ˈɡæləri", "space": "speɪs", "person": "ˈpɜːsn", "question": "ˈkwestʃən", "ready": "ˈredi", "runner": "ˈrʌnə", "swimmer": "ˈswɪmə", "grass": "ɡrɑːs", "thin": "θɪn", "thing": "θɪŋ", "pagoda": "pəˈɡəʊdə", "uk": "ˌjuːˈkeɪ", "usa": "ˌjuːesˈeɪ", "lion": "ˈlaɪən", "bamboo": "ˌbæmˈbuː", "pole": "pəʊl", "paddy": "ˈpædi", "basketball": "ˈbɑːskɪtbɔːl", "test": "test", "musical": "ˈmjuːzɪkl", "instrument": "ˈɪnstrəmənt", "television": "ˈtelɪvɪʒn", "pound": "paʊnd", "spot": "spɒt", "top": "tɒp", "tag": "tæɡ", "sign": "saɪn", "pull": "pʊl", "pool": "puːl", "cousin": "ˈkʌzn", "minute": "ˈmɪnɪt",
-    "rainy": "ˈreɪni", "fruit": "fruːt", "gold": "ɡəʊld", "coat": "kəʊt", "grow": "ɡrəʊ", "ill": "ɪl", "ethnic": "ˈeθnɪk", "group": "ɡruːp",
-    "stilt": "stɪlt", "field": "fiːld", "surfer": "ˈsɜːfə", "bark": "bɑːk", "bath": "bɑːθ", "path": "pɑːθ", "pack": "pæk", "that's": "ðæts",
-    "what's": "wɒts", "where's": "weəz", "who's": "huːz", "says": "sez", "shower": "ˈʃaʊə", "forest": "ˈfɒrɪst", "butter": "ˈbʌtə", "worst": "wɜːst", "popular": "ˈpɒpjələ",
+    "pot": "pɒt", "drop": "drɒp", "railway": "ˈreɪlweɪ", "station": "ˈsteɪʃn", "gallery": "ˈɡæləri", "space": "speɪs", "person": "ˈpɜːsn", "ready": "ˈredi", "runner": "ˈrʌnə", "swimmer": "ˈswɪmə", "grass": "ɡrɑːs", "thin": "θɪn", "thing": "θɪŋ", "pagoda": "pəˈɡəʊdə", "uk": "ˌjuːˈkeɪ", "usa": "ˌjuːesˈeɪ", "lion": "ˈlaɪən", "bamboo": "ˌbæmˈbuː", "pole": "pəʊl", "paddy": "ˈpædi", "basketball": "ˈbɑːskɪtbɔːl", "test": "test", "musical": "ˈmjuːzɪkl", "instrument": "ˈɪnstrəmənt", "television": "ˈtelɪvɪʒn", "spot": "spɒt", "top": "tɒp", "tag": "tæɡ", "pull": "pʊl", "pool": "puːl", "cousin": "ˈkʌzn",     "rainy": "ˈreɪni", "fruit": "fruːt", "gold": "ɡəʊld", "coat": "kəʊt", "grow": "ɡrəʊ", "ill": "ɪl", "ethnic": "ˈeθnɪk", "group": "ɡruːp",
+    "stilt": "stɪlt", "field": "fiːld", "surfer": "ˈsɜːfə", "bark": "bɑːk", "bath": "bɑːθ", "path": "pɑːθ", "pack": "pæk",     "where's": "weəz", "who's": "huːz", "says": "sez", "shower": "ˈʃaʊə", "forest": "ˈfɒrɪst", "butter": "ˈbʌtə", "worst": "wɜːst", "popular": "ˈpɒpjələ",
     "sell": "sel", "museum": "mjuˈziːəm", "touch": "tʌtʃ", "rule": "ruːl",
     "gathering": "ˈɡæðərɪŋ", "lucky": "ˈlʌki", "scary": "ˈskeəri", "board": "bɔːd", "nursing": "ˈnɜːsɪŋ", "road": "rəʊd", "traffic": "ˈtræfɪk", "jam": "dʒæm", "pick": "pɪk",
     "future": "ˈfjuːtʃə",
-    "sunny": "ˈsʌni", "weather": "ˈweðə", "dry": "draɪ", "dirty": "ˈdɜːti", "party": "ˈpɑːti", "wet": "wet", "hurry": "ˈhʌri", "catch": "kætʃ", "still": "stɪl",
+    "sunny": "ˈsʌni", "weather": "ˈweðə", "dry": "draɪ", "dirty": "ˈdɜːti", "wet": "wet", "hurry": "ˈhʌri", "catch": "kætʃ", "still": "stɪl",
     "team": "tiːm", "pop": "pɒp", "won": "wʌn",
     "broken": "ˈbrəʊkən", "win": "wɪn",
     "driver": "ˈdraɪvə",
     "travel": "ˈtrævl", "hurt": "hɜːt", "sky": "skaɪ", "less": "les", "someone": "ˈsʌmwʌn", "moment": "ˈməʊmənt", "nobody": "ˈnəʊbədi", "electric": "ɪˈlektrɪk", "own": "əʊn", "into": "ˈɪntuː",
     "danger": "ˈdeɪndʒə", "natural": "ˈnætʃrəl", "traditional": "trəˈdɪʃənl", "electrical": "ɪˈlektrɪkl", "enormous": "ɪˈnɔːməs", "rang": "ræŋ", "ring": "rɪŋ", "knew": "njuː", "dropped": "drɒpt", "happen": "ˈhæpən", "sent": "sent", "could": "kʊd",
     "nature": "ˈneɪtʃə",
-    "heard": "hɜːd", "ate": "et", "restaurant": "ˈrestrɒnt", "pass": "pɑːs", "lend": "lend", "tell": "tel", "break": "breɪk", "miss": "mɪs", "health": "helθ", "chopsticks": "ˈtʃɒpstɪks", "dish": "dɪʃ", "present": "ˈpreznt", "factory": "ˈfæktri", "invite": "ɪnˈvaɪt", "customer": "ˈkʌstəmə",
+    "heard": "hɜːd", "ate": "et", "restaurant": "ˈrestrɒnt", "pass": "pɑːs", "lend": "lend", "tell": "tel", "break": "breɪk", "miss": "mɪs", "health": "helθ", "chopsticks": "ˈtʃɒpstɪks", "dish": "dɪʃ", "present": "ˈpreznt", "factory": "ˈfæktri", "customer": "ˈkʌstəmə",
     "broke": "brəʊk", "laugh": "lɑːf", "able": "ˈeɪbl",
     "tap": "tæp", "bridge": "brɪdʒ",
     "talent": "ˈtælənt", "horror": "ˈhɒrə", "carbon": "ˈkɑːbən", "footprint": "ˈfʊtprɪnt", "endangered": "ɪnˈdeɪndʒəd", "species": "ˈspiːʃiːz", "language": "ˈlæŋɡwɪdʒ", "barrier": "ˈbæriə", "social": "ˈsəʊʃl", "network": "ˈnetwɜːk", "video": "ˈvɪdiəʊ",
     "cola": "ˈkəʊlə", "beach": "biːtʃ", "without": "wɪˈðaʊt", "salt": "sɔːlt", "meat": "miːt", "believe": "bɪˈliːv", "poor": "pɔː", "find": "faɪnd", "life": "laɪf", "part": "pɑːt", "noisy": "ˈnɔɪzi", "try": "traɪ", "slept": "slept", "sat": "sæt", "glue": "ɡluː",
-    "drops": "drɒps", "eighty": "ˈeɪti",
-    "speaker": "ˈspiːkə", "area": "ˈeəriə", "thick": "θɪk", "everybody": "ˈevribɒdi", "bear": "beə",
+    "drops": "drɒps", "speaker": "ˈspiːkə", "area": "ˈeəriə", "thick": "θɪk", "everybody": "ˈevribɒdi", "bear": "beə",
     "mistake": "mɪˈsteɪk", "tour": "tʊə", "tourist": "ˈtʊərɪst", "outside": "ˌaʊtˈsaɪd", "until": "ənˈtɪl",
     "block": "blɒk", "blow": "bləʊ", "fewer": "ˈfjuːə",
     "japanese": "ˌdʒæpəˈniːz", "chinese": "ˌtʃaɪˈniːz", "china": "ˈtʃaɪnə", "referee": "ˌrefəˈriː", "trainee": "ˌtreɪˈniː", "tonight": "təˈnaɪt", "forgot": "fəˈɡɒt",
     "airport": "ˈeəpɔːt", "clear": "klɪə", "coffee": "ˈkɒfi", "problem": "ˈprɒbləm", "screen": "skriːn", "soup": "suːp",
     "holiday": "ˈhɒlədeɪ",
-    "engineer": "ˌendʒɪˈnɪə", "finger": "ˈfɪŋɡə", "key": "kiː", "everywhere": "ˈevriweə", "zero": "ˈzɪərəʊ", "almost": "ˈɔːlməʊst", "around": "əˈraʊnd", "flew": "fluː",
+    "engineer": "ˌendʒɪˈnɪə", "finger": "ˈfɪŋɡə", "key": "kiː", "everywhere": "ˈevriweə", "almost": "ˈɔːlməʊst", "around": "əˈraʊnd", "flew": "fluː",
     "angry": "ˈæŋɡri", "drove": "drəʊv", "safe": "seɪf",
     "below": "bɪˈləʊ", "low": "ləʊ", "puppies": "ˈpʌpiz", "stuck": "stʌk",
     "warm": "wɔːm",
     "deer": "dɪə", "blind": "blaɪnd",
-    "mouth": "maʊθ"
+    "mouth": "maʊθ", "climb": "klaɪm", "away": "əˈweɪ", "grade": "ɡreɪd", "farm": "fɑːm", "cheap": "tʃiːp", "begin": "bɪˈɡɪn", "begins": "bɪˈɡɪnz",
+    "took": "tʊk", "tomato": "təˈmɑːtəʊ", "tomatoes": "təˈmɑːtəʊz"
   },
   "ten": {
       "Nam": "nɑːm", "Minh": "mɪn", "Hà": "hɑː", "Ha": "hɑː", "Lan": "lɑːn", "Mai": "maɪ", "Noi": "nɔɪ", "Viet": "vjet", "Tom": "tɒm", "Anna": "ˈænə",
-      "Na": "nɑː", "Europe": "ˈjʊərəp", "Yuki": "ˈjuːki", "Tet": "tet", "Japan": "dʒəˈpæn", "England": "ˈɪŋɡlənd", "London": "ˈlʌndən", "Hue": "hweɪ" }
+      "Na": "nɑː", "Europe": "ˈjʊərəp", "Yuki": "ˈjuːki", "Tet": "tet", "Japan": "dʒəˈpæn", "England": "ˈɪŋɡlənd", "London": "ˈlʌndən", "Hue": "hweɪ",
+    "Jane": "dʒeɪn", "Gina": "ˈdʒiːnə", "Kira": "ˈkɪərə", "Peter": "ˈpiːtə", "Alice": "ˈælɪs", "Mike": "maɪk", "Emily": "ˈeməli", "Ben": "ben",
+    "Lucy": "ˈluːsi", "Jenny": "ˈdʒeni", "Kate": "keɪt", "Jack": "dʒæk", "Emi": "ˈemi" }
 }

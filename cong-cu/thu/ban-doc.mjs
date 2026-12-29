@@ -14,8 +14,10 @@ for (const c of cacChang(CHON, true)) {
   for (const y of c.y) {
     ra.push(`\n## ý ${y.id}: ${y.ten}`);
     (y.giang || []).forEach(({ noi, ...n }, i) => { ra.push(`[nhịp ${i + 1}] LỜI: ${noi}`); Object.entries(n).forEach(([k, v]) => { if (!['xoa', 'dang', 'noi_theo', 'cho'].includes(k)) ra.push(`   ${k}: ${chu(v)}`); }); });
+    if (y.bai) ra.push(`\nBÀI ĐỌC: ${y.bai.ten}`, ...y.bai.doan.map((d, i) => `   (đoạn ${i + 1}) ${chu(d)}`), `   chữ khó: ${chu((y.bai.chu || []).map((c) => c.join(': ')).join('; '))}`);
     ra.push('ghi nhớ: ' + y.ghi_nho.join(' ⏎ '));
     y.cau.forEach((q) => { ra.push(`\n(${q.id}) ${q.dang} mức ${q.muc}\n   ${ban(q)}`); (q.khac || []).forEach((b, i) => ra.push(`  -- bản ${i + 2}:\n   ${ban(b)}`)); });
+    if (y.viet) ra.push(`\nPHẦN VIẾT VỞ:\n${JSON.stringify(y.viet, null, 1).replace(/^\s*[\]}{[],?\n/gm, '')}`);
   }
   writeFileSync(join(cho, c.id + '.txt'), ra.join('\n')); console.log(join(cho, c.id + '.txt'), Math.round(ra.join('\n').length / 1024) + ' KB');
 }

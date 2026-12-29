@@ -118,6 +118,16 @@
         { "id": "he7", "lop": 9, "ten": "Lập hệ: chuyển động", "file": "lop-9/he7.json" },
         { "id": "he8", "lop": 9, "ten": "Làm chung việc, phần trăm", "file": "lop-9/he8.json" }
       ]
+    },
+    {
+      "id": "tan-so",
+      "ten": "Tần số và xác suất",
+      "dich": "Đỉnh Xác suất lớp 9",
+      "chuong": "Chương VII, VIII",
+      "ki": 2,
+      "chang": [
+        { "id": "ts1", "lop": 9, "ten": "Bảng, biểu đồ tần số", "file": "lop-9/ts1.json" }
+      ]
     }
   ]
 }

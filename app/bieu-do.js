@@ -98,6 +98,7 @@ export const BIEU_DO = {
     return khung(R * d.ds.length, cao, d.ds.map((t, i) => `<g transform="translate(${i * R} 0)">${VE[t]}${d.an ? '' : chu(R / 2, 148, t, 'so')}</g>`).join(''), d.cao || (d.an ? 128 : 170));
   },
 };
+export { chu, dai, khung, r1, so, viet };      // hinh-tan-so.js dùng chung
 export const CHO_MEO = ['in', 'on', 'under', 'behind', 'next to', 'between'];
 
 // Các con số ghi trong hình, để công cụ soát tính lại đáp số ("so_hinh"): dãy đầu là a, b, c..., dãy hai là A, B, C...

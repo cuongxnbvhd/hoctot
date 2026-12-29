@@ -12,6 +12,7 @@ import { h, chu } from './dom.js';
 import { tinh } from './cong-thuc.js';
 import { vePhang } from './hinh-phang.js';
 import { BIEU_DO } from './bieu-do.js';
+import { HINH_TAN_SO } from './hinh-tan-so.js';
 
 const so = (s, bien) => { const g = tinh(String(s), bien); return Number(g.t) / Number(g.m); };
 const am = (x) => String(x).replace('-', '−').replace('.', ',');
@@ -65,4 +66,7 @@ LOAI.cau = (d) => h('div.hv-cau', {}, d.manh.map(([c, ten]) => h('span' + (ten ?
 LOAI.vo = (d) => h('div.hv-vo' + (d.nhan ? '.co-nhan' : '') + ((d.nhan || []).some((n) => n.length > 5) ? '.nhan-dai' : ''), {}, d.ten ? h('p.ten-vo', {}, d.ten) : null, d.dong.map((c, i) => h('p' + ((d.sang || []).includes(i) ? '.sang' : ''), {}, d.nhan ? h('b', {}, d.nhan[i]) : null, chu('span', c))));
 // Biểu đồ và đồ vật
 for (const [ten, ve] of Object.entries(BIEU_DO)) LOAI[ten] = (d) => { const { rong, cao, svg } = ve(d); return h('div.hv-bd', { style: `--rong:${rong};--cao:${cao}`, html: svg }); };
+// Thống kê, xác suất lớp 9
+for (const [ten, ve] of Object.entries(HINH_TAN_SO)) LOAI[ten] = (d) => { const { rong, cao, svg } = ve(d); return h('div.hv-bd.hv-' + ten, { style: `--rong:${rong};--cao:${cao}`, html: svg }); };
+LOAI.solieu = (d) => h('table.hv-bang.hv-solieu', {}, Array.from({ length: Math.ceil(d.so.length / (d.hang || 10)) }, (_, i) => h('tr', {}, d.so.slice(i * (d.hang || 10), (i + 1) * (d.hang || 10)).map((t) => h('td', {}, t)))));
 export const veHinh = (d) => LOAI[d.loai](d);

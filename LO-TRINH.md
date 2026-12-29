@@ -360,7 +360,7 @@ Mẹo có tên của núi này, núi sau dùng lại: thử đếm bằng ngón 
 
 ### Núi 3. Hôm qua, ngày mai (mã `thoi-gian`)
 
-9 chặng, 26 ý. Đi ba vòng như sách: vòng lớp 6 làm quen, vòng lớp 7 học đủ, vòng lớp 8 ghép lại. Trọng tâm: tg5, tg8, tg9.
+9 chặng, 26 ý, 312 nhịp giảng, 172 câu hỏi (mỗi câu ba bản), 90 từ mới, 41 phút lời cô và 16 phút câu mẫu. Đi ba vòng như sách: vòng lớp 6 làm quen, vòng lớp 7 học đủ, vòng lớp 8 ghép lại. Trọng tâm: tg5, tg8, tg9. Ba lượt rà độc lập, đã sửa.
 
 | Chặng | Bài trong sách (chủ đề, âm) | Các ý sau ý a (và chuyện mở bài) |
 |---|---|---|
@@ -458,12 +458,13 @@ Khác lớp 6 đến 8: đi kỹ từng bài, có đề thi thử, có đồng h
 - Nhờ anh nghe thử ở mạch 4: tên điểm và tên đoạn đọc từng chữ như "A B", "M N", "H", "G", "O" (hh1 ý a và b, hh4 ý b, hh5 ý b, hh9 ý c); "Ta lét" ở hh7 ý a, "Pi ta go" ở hh9 ý a, "chữ Dét" ở hh2 ý b.
 - Nhờ anh nghe thử ở mạch 5: "xăng ti mét vuông", "đề xi mét khối" (kh1 ý b, kh5 ý b), "ba phẩy mười bốn" (kh3), "Kê ốp" ở kh9 ý b, tên đoạn "S O", "S M" ở kh8 và kh9.
 - Nhờ anh nghe thử ở mạch 6: "không phẩy bốn lăm", "không phẩy sáu hai" (tk9 ý a), "ba phẩy sáu độ" (tk4 ý b), "oẳn tù tì" (tk3 ý a), "ki lô gam" (tk4 ý a, tk7).
-- Mỗi mạch thêm chừng 10 MB tiếng, nhiều mạch thì lần tải đầu sẽ nặng (28/12/2026, sau núi 2 Tiếng Anh: 5895 file, 126 MB; lúc còn 113 MB thì máy mới tải từ trang thật mất 11 phút; iPad đang dùng chỉ tải phần mới). Có thể chỉ tải mạch đang học và mạch kế tiếp, đổi lại mở mạch chưa tải lúc mất mạng thì không có tiếng. Mới là đề xuất, làm thì phải hỏi anh.
+- Mỗi mạch thêm chừng 10 MB tiếng, nhiều mạch thì lần tải đầu sẽ nặng (29/12/2026, sau núi 3 Tiếng Anh: 6864 file, 138 MB; lúc còn 113 MB thì máy mới tải từ trang thật mất 11 phút; iPad đang dùng chỉ tải phần mới). Có thể chỉ tải mạch đang học và mạch kế tiếp, đổi lại mở mạch chưa tải lúc mất mạng thì không có tiếng. Mới là đề xuất, làm thì phải hỏi anh.
 
 - **Thông báo trên màn hình chờ iPhone khi cháu nộp bài** (anh hỏi 27/12/2026, chưa làm, chờ anh chốt). Làm được bằng thông báo của chính app (Web Push): bố mẹ thêm app vào màn hình chính iPhone, cần iOS 16.4 trở lên, rồi bấm cho phép. Phải có thêm một trạm gửi nhỏ trên mạng vì app không có máy chủ, anh tự tạo tài khoản. Lời báo không ghi tên cháu. Không dùng ntfy.sh được, nơi ấy chặn trang web khác gửi tới.
 - Giọng cô Đoan Trang nói chung anh đã nghe, ổn (27/12/2026). Còn nhờ anh nghe riêng: ở núi 2 mấy chữ miền Trung mô, tê, răng, rứa (tv8 ý c), các từ láy (tv1 ý a, tv8 ý a), câu "ăn những hai bát" (tv8 ý b).
 - Nhờ anh nghe thử ở núi Câu đầu tiên (Tiếng Anh): smart, hand, gardening, coin, learn, surf, bird, turn, under, tap, banana, goat, gong, gold, coat, store, cheap, cash, top, stop, hang out, outdoors, message, cinema, cook, put, good, chair, cupboard, careful, kitchen. Máy nghe không chắc các từ này, không hẳn là đọc sai. Trang bấm nghe để ở thư mục sách Tiếng Anh, ngoài kho.
 - Nhờ anh nghe thử ở núi Người và vật (Tiếng Anh): map, helpful, stall, shell, helmet, peaceful, age, guard, cake, onion, beef, pork, salt, gate, gifted, chicken, musical instrument, portrait, lion dance, thin, thing, orchard, her. Mấy câu: "two children", "have breakfast", "happy, happily", "Let's feed the cattle." và 36 câu nữa trong trang nghe. Trang bấm nghe là "Nghe thử núi 2.html", cùng chỗ với trang của núi 1.
+- Nhờ anh nghe thử ở núi Hôm qua, ngày mai (Tiếng Anh): goggles, marathon, tournament, man, men, throw, family gathering, behave, sell, outside, ocean, helicopter, reuse, board game, helped, flood, warn, habit, experience, bring, và 28 câu trong trang "Nghe thử núi 3.html", cùng chỗ với hai trang trước. Các từ này không nằm trong câu bắt em phân biệt âm.
 - Tám câu phân biệt âm ở núi Câu đầu tiên (ca3 đến ca6, ca9) có từ máy nghe chưa chắc: hand, learn, surf, bird, turn, under, kitchen, banana, cook, put, good. Anh nghe thấy rõ thì thôi, chưa rõ thì thay bằng từ trong danh sách ở NUI-TIENG-ANH.md mục 4, núi 2 đã thay.
 - Nhờ anh nghe thử ở núi Viết bài bảy câu hỏi ngắn máy đọc nhanh hơn hẳn các câu khác: vb1 ý b nhịp 3, vb2 ý c nhịp 3, vb3 ý b nhịp 3, vb4 ý b nhịp 2, vb5 ý c nhịp 5, vb6 ý a nhịp 6, vb9 ý a nhịp 5.
 

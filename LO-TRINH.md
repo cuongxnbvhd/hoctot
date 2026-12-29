@@ -12,7 +12,7 @@ Cập nhật 29/12/2026. Thứ tự các mạch đã được chủ dự án đ�
 | 6 | Thống kê và xác suất | **Xong**, đã đẩy lên 26/12/2026 |
 | 7 | Lớp 9 từng bài, rồi luyện đề | Để sau, khi anh yêu cầu (26/12/2026) |
 | Văn | Trọng tâm lớp 6 đến 8, bốn núi (giọng Đoan Trang, xưng cô) | **Núi 1 xong**, đã đẩy lên 27/12/2026. **Núi 2 xong**, đã đẩy lên 27/12/2026. **Núi 3 xong**, đã đẩy lên 27/12/2026. **Núi riêng Đọc cùng sách** mới có 3 chặng, đã đẩy lên 27/12/2026. **Núi 4 xong**, đã đẩy lên 27/12/2026 |
-| Tiếng Anh | Trọng tâm lớp 6 đến 8, năm núi | **Núi 1 xong**, đã đẩy lên 28/12/2026. **Núi 2 xong**, đã đẩy lên 28/12/2026. **Núi 3 xong**, đã đẩy lên 29/12/2026. **Núi 4 xong**, đã đẩy lên 29/12/2026. Việc tiếp theo là núi 5, cách làm ở [NUI-TIENG-ANH.md](NUI-TIENG-ANH.md) |
+| Tiếng Anh | Trọng tâm lớp 6 đến 8, năm núi | **Núi 1 xong**, đã đẩy lên 28/12/2026. **Núi 2 xong**, đã đẩy lên 28/12/2026. **Núi 3 xong**, đã đẩy lên 29/12/2026. **Núi 4 xong**, đã đẩy lên 29/12/2026. **Núi 5 xong** trên máy ngày 29/12/2026, chưa đẩy lên. Vậy là đủ năm núi lớp 6 đến 8 |
 | Văn 9, Tiếng Anh 9 | Đi chi tiết hơn | Để sau, khi anh yêu cầu |
 
 ## Đã xong
@@ -296,7 +296,7 @@ Sách có 36 bài, bài nào cũng trộn từ vựng, phát âm, ngữ pháp, b
 | 2. Người và vật (`nguoi-vat`) | Nói đúng một hay nhiều, của ai, ở đâu, hơn kém | Trắc nghiệm ngữ pháp, phần so sánh rất hay ra | **Xong**, đã đẩy lên 28/12/2026 |
 | 3. Hôm qua, ngày mai (`thoi-gian`) | Kể chuyện đã qua, chuyện sắp tới, khuyên, đặt điều kiện | Chia động từ, câu điều kiện | **Xong**, đã đẩy lên 29/12/2026 |
 | 4. Nối câu, đổi câu (`noi-cau`) | Nối hai ý, viết lại câu, dựng câu từ gợi ý | Phần viết, 2 đến 3 điểm | **Xong**, đã đẩy lên 29/12/2026 |
-| 5. Đọc, nghe, viết (`ki-nang-anh`) | Làm trọn một đề kiểm tra | Phần nghe, phần đọc, đoạn văn, khoảng 6 điểm | Chưa làm |
+| 5. Đọc, nghe, viết (`ki-nang-anh`) | Làm trọn một đề kiểm tra | Phần nghe, phần đọc, đoạn văn, khoảng 6 điểm | **Xong** trên máy ngày 29/12/2026, chưa đẩy lên |
 
 45 chặng, 122 ý, 5 bài thi cuối núi. Mỗi phiên một núi, theo đúng thứ tự trên: núi 4 cần so sánh của núi 2 và các thì của núi 3.
 
@@ -404,19 +404,23 @@ Mẹo có tên của núi này, núi sau dùng lại: ba tấm biển cộng th�
 
 ### Núi 5. Đọc, nghe, viết (mã `ki-nang-anh`)
 
-9 chặng, 21 ý. Không có ý "Từ và âm". Từ của bốn núi trước gặp lại trong bài đọc, bài nghe. Đây là chỗ lấy nhiều điểm nhất, trọng tâm là kn5, kn7, kn8.
+9 chặng, 21 ý, 267 nhịp giảng, 168 câu hỏi (mỗi câu ba bản), 7 bài đọc, 4 phần viết vở với 10 đề, 39 phút lời cô và chừng 14 phút câu mẫu. Không có ý "Từ và âm", không có từ mới: từ của bốn núi trước gặp lại trong bài đọc, bài nghe. Đây là chỗ lấy nhiều điểm nhất, trọng tâm là kn5, kn7, kn8. Ba lượt rà độc lập, đã sửa.
 
 | Chặng | Nối với sách | Các ý: khung (chuyện mở bài) |
 |---|---|---|
-| kn1 Nghe lấy ý chính | Lớp 6, Skills 2 | **Đọc câu hỏi, đoán, nghe hai lượt** (loa phường đọc hai lần). Nghe hội thoại: ai nói, nói về ai |
-| kn2 Nghe số, giờ, tên | Lớp 6, Skills 2 | Thirteen hay thirty, giờ, ngày (đặt bánh sinh nhật qua điện thoại). Nghe đánh vần, điền một từ |
-| kn3 Biển báo, tin nhắn | Lớp 6, Communication | Biển báo, thông báo ngắn: ai được, ai không. Tin nhắn, thư: ai gửi, nhờ việc gì |
-| kn4 Đúng hay sai theo bài | Lớp 7, Skills 1 | **Hỏi gì, tìm chữ, đọc quanh** (tìm bạn trong ảnh cả trường). Chữ bẫy: all, only, never |
-| kn5 Điền chữ vào bài | Lớp 7, Skills 1 | Nhìn trước, nhìn sau, đoán cần loại chữ nào. Đổi loại chữ: decorate, decoration, decorative. Điền ngữ pháp trong đoạn văn |
-| kn6 Nói chuyện hằng ngày | Mục Everyday English cả ba lớp | Giới thiệu, cảm ơn, khen, xin lỗi: câu nào đáp câu nào. Rủ, nhờ, khuyên, nhắc nhở, tỏ ý chưa chắc |
-| kn7 Đọc hiểu cả bài | Lớp 8, Skills 1 | Ý chính, chữ they chỉ ai. Câu nào không đúng, trả lời ngắn. Đoán nghĩa từ lạ, từ gần nghĩa, từ trái nghĩa |
-| kn8 Viết thư, viết đoạn | Lớp 8, Skills 2 | Thư gửi bạn: chào, hỏi thăm, kể, hẹn. Đoạn 60 chữ kể thói quen, sở thích. Đoạn 80 chữ nói lợi và hại, theo **Ý, Lí, Ví, Kết**. Ý nào cũng viết vào vở |
-| kn9 Làm trọn một đề | Khung đề ở dưới | Chia giờ, phần nào làm trước. Soát bốn chỗ hay mất điểm: đuôi s, thì, a hay the, chính tả |
+| kn1 Nghe lấy ý chính | Lớp 6, Skills 2 | **Đọc câu hỏi, đoán, nghe hai lượt** (loa phường đọc hai lần). Nghe hội thoại: ai nói, nói về ai (chị khoe cún) |
+| kn2 Nghe số, giờ, tên | Lớp 6, Skills 2 | Thirteen hay thirty, giờ, ngày (bánh sinh nhật cắm ba mươi cây nến). Nghe đánh vần, điền một từ (thầy ghi Men, bạn tên Minh ngồi đợi) |
+| kn3 Biển báo, tin nhắn | Lớp 6, Communication | Biển báo, thông báo ngắn: ai được, ai không (No running ở bể bơi). Tin nhắn, thư: ai gửi, nhờ việc gì (Nam ăn mất cá của mèo). Bài đọc: Four messages for Nam |
+| kn4 Đúng hay sai theo bài | Lớp 7, Skills 1 | **Hỏi gì, tìm chữ, đọc quanh** (tìm bạn đeo nơ đỏ trong ảnh cả trường). Chữ bẫy: all, only, never (Nam xin điện thoại vì "cả lớp ai cũng có"). Bài đọc: A garden on the roof, Free time in class 7B |
+| kn5 Điền chữ vào bài | Lớp 7, Skills 1 | Nhìn trước, nhìn sau, đoán cần loại chữ nào (nhét bánh quy vào tranh xếp hình). Đổi loại chữ: decorate, decoration, decorative (I am decoration). Điền ngữ pháp trong đoạn văn (chuột gặm truyện, thủng chín lỗ). Bài đọc: Our school fair |
+| kn6 Nói chuyện hằng ngày | Mục Everyday English cả ba lớp | Giới thiệu, cảm ơn, khen, xin lỗi: câu nào đáp câu nào (giẫm chân khách mà nói You're welcome). Rủ, nhờ, khuyên, nhắc nhở, tỏ ý chưa chắc (hỏi Can you swim? thì Tom kể chuyện ăn kem) |
+| kn7 Đọc hiểu cả bài | Lớp 8, Skills 1 | Ý chính, chữ they chỉ ai (chó đuổi mèo, "nó" trèo lên cây). Câu nào không đúng, trả lời ngắn (sầu riêng, đứa nào KHÔNG ăn được). Đoán nghĩa từ lạ, từ gần nghĩa, từ trái nghĩa (Nam đọc trinh thám, câu nào cũng tra). Bài đọc: Mr Nam's library, Three days in the country, The night of the storm |
+| kn8 Viết thư, viết đoạn | Lớp 8, Skills 2 | Thư gửi bạn: chào, hỏi thăm, kể, hẹn (thư chỉ có một câu đòi ảnh mèo). Đoạn 60 chữ kể thói quen, sở thích (con vẹt I like cooking). Đoạn 80 chữ nói lợi và hại, theo **Ý, Lí, Ví, Kết** (Nam viết đơn xin mua điện thoại). Ý nào cũng viết vào vở: 3, 3 và 2 đề |
+| kn9 Làm trọn một đề | Khung đề ở dưới | Chia giờ, phần nào làm trước (ăn cỗ no canh rồi mới có gà rán). Soát bốn chỗ hay mất điểm: đuôi s, thì, a hay the, chính tả (một chân giày một chân dép), viết vở 2 đề |
+
+Bài thi `thi-kn`: 20 câu, 3 câu nâng cao, nặng hơn ở kn5, kn7. Có tiếng nghe như bốn bài thi trước.
+
+Mẹo có tên của núi này, lớp 9 dùng lại: đọc câu hỏi, đoán, nghe hai lượt; đợi chữ sau chữ No (người nói hay sửa lời); đuôi teen ngân dài, đuôi ty cụt; hỏi gì, tìm chữ, đọc quanh; ba chữ bẫy all, only, never; nhìn trước, nhìn sau, chọn mảnh ghép đúng loại; đổi cái đuôi; câu nói có đôi như đôi dép; cái ô che mọi đoạn (ý chính); thư đủ năm ngón tay; bốn câu hỏi What, When, Who with, Why; Ý, Lí, Ví, Kết, chỗ quay đầu dùng However; làm đề ba lượt, câu khó đánh dấu sao; bốn trạm soát bài.
 
 ### Khung đề kiểm tra Tiếng Anh
 
@@ -464,7 +468,7 @@ Khác lớp 6 đến 8: đi kỹ từng bài, có đề thi thử, có đồng h
 - Nhờ anh nghe thử ở mạch 4: tên điểm và tên đoạn đọc từng chữ như "A B", "M N", "H", "G", "O" (hh1 ý a và b, hh4 ý b, hh5 ý b, hh9 ý c); "Ta lét" ở hh7 ý a, "Pi ta go" ở hh9 ý a, "chữ Dét" ở hh2 ý b.
 - Nhờ anh nghe thử ở mạch 5: "xăng ti mét vuông", "đề xi mét khối" (kh1 ý b, kh5 ý b), "ba phẩy mười bốn" (kh3), "Kê ốp" ở kh9 ý b, tên đoạn "S O", "S M" ở kh8 và kh9.
 - Nhờ anh nghe thử ở mạch 6: "không phẩy bốn lăm", "không phẩy sáu hai" (tk9 ý a), "ba phẩy sáu độ" (tk4 ý b), "oẳn tù tì" (tk3 ý a), "ki lô gam" (tk4 ý a, tk7).
-- Mỗi mạch thêm chừng 10 MB tiếng, nhiều mạch thì lần tải đầu sẽ nặng (29/12/2026, sau núi 4 Tiếng Anh: 7703 file, 151 MB; máy mới tải từ trang thật mất 16 phút, lúc còn 113 MB là 11 phút; iPad đang dùng chỉ tải phần mới). Có thể chỉ tải mạch đang học và mạch kế tiếp, đổi lại mở mạch chưa tải lúc mất mạng thì không có tiếng. Mới là đề xuất, làm thì phải hỏi anh.
+- Mỗi mạch thêm chừng 10 MB tiếng, nhiều mạch thì lần tải đầu sẽ nặng (29/12/2026, sau núi 5 Tiếng Anh: 8366 file, 164 MB; máy mới tải từ trang thật mất 16 phút lúc còn 151 MB, 11 phút lúc còn 113 MB; iPad đang dùng chỉ tải phần mới). Có thể chỉ tải mạch đang học và mạch kế tiếp, đổi lại mở mạch chưa tải lúc mất mạng thì không có tiếng. Mới là đề xuất, làm thì phải hỏi anh.
 
 - **Thông báo trên màn hình chờ iPhone khi cháu nộp bài** (anh hỏi 27/12/2026, chưa làm, chờ anh chốt). Làm được bằng thông báo của chính app (Web Push): bố mẹ thêm app vào màn hình chính iPhone, cần iOS 16.4 trở lên, rồi bấm cho phép. Phải có thêm một trạm gửi nhỏ trên mạng vì app không có máy chủ, anh tự tạo tài khoản. Lời báo không ghi tên cháu. Không dùng ntfy.sh được, nơi ấy chặn trang web khác gửi tới.
 - Giọng cô Đoan Trang nói chung anh đã nghe, ổn (27/12/2026). Còn nhờ anh nghe riêng: ở núi 2 mấy chữ miền Trung mô, tê, răng, rứa (tv8 ý c), các từ láy (tv1 ý a, tv8 ý a), câu "ăn những hai bát" (tv8 ý b).
@@ -472,7 +476,8 @@ Khác lớp 6 đến 8: đi kỹ từng bài, có đề thi thử, có đồng h
 - Nhờ anh nghe thử ở núi Người và vật (Tiếng Anh): map, helpful, stall, shell, helmet, peaceful, age, guard, cake, onion, beef, pork, salt, gate, gifted, chicken, musical instrument, portrait, lion dance, thin, thing, orchard, her. Mấy câu: "two children", "have breakfast", "happy, happily", "Let's feed the cattle." và 36 câu nữa trong trang nghe. Trang bấm nghe là "Nghe thử núi 2.html", cùng chỗ với trang của núi 1.
 - Nhờ anh nghe thử ở núi Hôm qua, ngày mai (Tiếng Anh): goggles, marathon, tournament, man, men, throw, family gathering, behave, sell, outside, ocean, helicopter, reuse, board game, helped, flood, warn, habit, experience, bring, và 28 câu trong trang "Nghe thử núi 3.html", cùng chỗ với hai trang trước. Các từ này không nằm trong câu bắt em phân biệt âm.
 - Nhờ anh nghe thử ở núi Nối câu, đổi câu (Tiếng Anh): channel, cute, theatre, three, healthy, avoid, affect, acting, dull, here, hair, culture, bully, habitat, charge, language barrier, experiment, astronaut, galaxy, và 16 câu trong trang "Nghe thử núi 4.html", cùng chỗ với ba trang trước. Các từ này không nằm trong câu bắt em phân biệt âm. Nghe thêm ba chỗ dạy bằng tai: lên giọng, xuống giọng cuối câu hỏi (nc4 ý a, nc9 ý a), chữ nhấn cuối như Japanese, trainee (nc7 ý a), tour, tourist (nc5 ý a).
-- `luot.mjs` báo hai từ luyện lặp y hệt lượt trước: moving (nc3), function (tg7). Cháu làm lại thì gặp đúng câu xếp chữ cũ, không sai bài. Chỗ chọn từ nằm ở `luotTu` trong `app/luyen-tu.js`, sửa thì cả môn Tiếng Anh đổi theo nên phải chạy lại mọi chặng (29/12/2026).
+- Nhờ anh nghe thử ở núi Đọc, nghe, viết (Tiếng Anh): tên chữ cái A, E, I, H, R; thirteen với thirty; các đoạn đánh vần tên ở kn2 ý b, và các câu trong trang "Nghe thử núi 5.html", cùng chỗ với bốn trang trước. Phần thirteen, thirty và đánh vần là bài học bằng tai, nên nghe trước.
+- `luot.mjs` báo vài từ luyện lặp y hệt lượt trước, mỗi lần chạy một khác: moving (nc3), function, speed (tg7), elderly (tg5). Cháu làm lại thì gặp đúng câu xếp chữ cũ, không sai bài. Chỗ chọn từ nằm ở `luotTu` trong `app/luyen-tu.js`, sửa thì cả môn Tiếng Anh đổi theo nên phải chạy lại mọi chặng (29/12/2026).
 - Tám câu phân biệt âm ở núi Câu đầu tiên (ca3 đến ca6, ca9) có từ máy nghe chưa chắc: hand, learn, surf, bird, turn, under, kitchen, banana, cook, put, good. Anh nghe thấy rõ thì thôi, chưa rõ thì thay bằng từ trong danh sách ở NUI-TIENG-ANH.md mục 4, núi 2 đã thay.
 - Nhờ anh nghe thử ở núi Viết bài bảy câu hỏi ngắn máy đọc nhanh hơn hẳn các câu khác: vb1 ý b nhịp 3, vb2 ý c nhịp 3, vb3 ý b nhịp 3, vb4 ý b nhịp 2, vb5 ý c nhịp 5, vb6 ý a nhịp 6, vb9 ý a nhịp 5.
 

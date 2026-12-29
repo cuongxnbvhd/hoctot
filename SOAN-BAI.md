@@ -256,7 +256,7 @@ Soạn sau khi cả mạch đã xong. Không soạn lại 20 câu: phần lớn 
 - Chặng nào cũng có ít nhất một câu. Chặng trọng tâm, sát đích của mạch, thì nhiều câu hơn: mạch 2 cho pt7 bốn câu, pt8 ba câu, pt1 một câu.
 - 4 câu nâng cao: hai câu lấy của các chặng cuối, hai câu lấy của phần tổng hợp.
 - Mỗi hàng lấy `n` câu ở mức nào thì nguồn phải có ít nhất `2n` câu mức ấy, để thi lại còn câu khác mà đổi.
-- Môn Văn có bài đọc: hàng thêm `"mot": true` thì mỗi lần thi bốc **một** ý trong `tu` rồi lấy mọi câu của hàng từ ý ấy, để các câu cùng hỏi một bài. Hàng không có `mot` thì bỏ qua câu có `doc`, vì hỏi lẻ một câu mà bắt đọc cả bài. Mẫu: `noi-dung/van/thi/thi-dh.json`.
+- Môn Văn, Tiếng Anh có bài đọc: hàng thêm `"mot": true` thì mỗi lần thi bốc **một** ý trong `tu` rồi lấy mọi câu của hàng từ ý ấy, để các câu cùng hỏi một bài. Hàng không có `mot` thì bỏ qua câu có `doc`, vì hỏi lẻ một câu mà bắt đọc cả bài. Trong hàng `mot`, mức nào đủ câu có `doc` thì máy chỉ lấy câu ấy; thiếu mới lấy câu không cần bài đọc và xếp nó lên phần đầu đề. Mẫu: `noi-dung/van/thi/thi-dh.json`.
 
 **Câu tổng hợp `y`**: 8 đến 10 câu, đều `"muc": 3`, chia hai ý, mỗi ý có `ghi_nho` như một ý thường. Đây là câu chỉ gặp trong bài thi, mỗi câu phải ghép **từ hai bài trở lên** của mạch (rút gọn rồi mới thay số; giải phương trình rồi tính diện tích). Vẫn chỉ dùng điều đã giảng trong mạch. Viết như câu thường ở mục 7: có `tham` hoặc `khac`, có `goi_y` (câu sai vào lịch ôn, lúc ôn em được xem gợi ý), có `giai`. Đáp số là phân số thì chọn số sao cho lời giải dừng ở phân số đã tối giản.
 

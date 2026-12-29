@@ -21,8 +21,11 @@ const LOAI = [
   [0, 'Lần này chưa đạt, mình ôn thêm nhé', 'Bài thi chỉ cho em biết cần ôn phần nào. Học lại những phần dưới đây rồi thi lại, em sẽ gặp câu khác.'],
 ];
 
+// Các câu của một bài đọc trong đề: mức nào đủ câu nhìn vào bài thì chỉ lấy câu ấy
+export const layMotBai = (bai, khung) => layTheoKhung(tron(bai.filter(({ cau }) => cau.doc || bai.filter((x) => x.cau.doc && x.cau.muc === cau.muc).length < khung[cau.muc - 1])), khung);
+
 // Ra đề theo khung "de" trong file bài thi. Câu ít gặp được lấy trước, câu gặp lại thì đổi số hoặc đổi đề.
-// Hàng có "mot": chọn một ý trong "tu" (một bài đọc) rồi hỏi mấy câu liền về bài ấy; các hàng khác không lấy câu phải nhìn vào bài đọc
+// Hàng có "mot": chọn một ý trong "tu" (một bài đọc) rồi hỏi mấy câu liền về bài ấy, mức nào thiếu mới lấy câu không cần bài đọc và xếp nó vào phần đầu đề; các hàng khác không lấy câu phải nhìn vào bài đọc
 export async function chonDe(m) {
   const ds = [], baiDoc = [];
   for (const r of (await taiChang(m.thi.id)).de) {
@@ -30,7 +33,8 @@ export async function chonDe(m) {
     for (const t of r.tu) { const [id, idY] = t.split('/'), c = await taiChang(id); c.y.filter((y) => !idY || y.id === idY).forEach((y) => nguon.push(...cauCua(c, y))); }
     if (!r.mot) { ds.push(...layTheoKhung(tron(nguon.filter((x) => !x.cau.doc)), r.cau)); continue; }
     const gap = (y) => nguon.reduce((t, x) => t + (x.y === y ? lanGap(x.ma) : 0), 0), y = tron([...new Set(nguon.map((x) => x.y))]).sort((a, b) => gap(a) - gap(b))[0];
-    baiDoc.push(...deDenKho(tron(layTheoKhung(tron(nguon.filter((x) => x.y === y)), r.cau))));
+    const lay = layMotBai(nguon.filter((x) => x.y === y), r.cau);
+    ds.push(...lay.filter((x) => !x.cau.doc)); baiDoc.push(...deDenKho(tron(lay.filter((x) => x.cau.doc))));
   }
   return [...deDenKho(tron(ds)), ...baiDoc].map((x) => ({ ...x, cau: taoCau(x.cau, lanGap(x.ma), x.ma) }));
 }

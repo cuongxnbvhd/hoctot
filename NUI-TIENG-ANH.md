@@ -1,19 +1,19 @@
 # Làm một núi Tiếng Anh
 
-Dành cho phiên nhận câu **"Làm tiếp Núi 5 Tiếng Anh"**. Anh nhắn đúng một câu ấy là đủ, không hỏi lại anh: thiết kế, giọng đọc, danh sách chặng đều đã chốt. Làm trọn núi theo sổ này, xong mới báo anh và hỏi một điều duy nhất: có đẩy lên mạng không.
+Cả năm núi lớp 6 đến 8 đã xong (29/12/2026). Sổ này giữ lại cho hai việc: **sửa bài đã có** (bước 2, bước 4, bước 5 và mục 4) và **làm tiếp lớp 9** khi anh yêu cầu. Lớp 9 chưa có danh sách chặng: lập bản thiết kế cho anh duyệt trước, chốt rồi thì làm trọn núi theo sổ này, xong mới báo anh và hỏi một điều duy nhất: có đẩy lên mạng không.
 
 Anh đã chốt: **Opus soạn, Opus khác rà**. Nếu phiên này không chạy bằng Opus thì báo anh một câu để anh đổi, trước khi soạn.
 
-Núi 1 (ca1 đến ca9, `thi-ca`), núi 2 (nv1 đến nv9, `thi-nv`), núi 3 (tg1 đến tg9, `thi-tg`), núi 4 (nc1 đến nc9, `thi-nc`) đã xong. Các lệnh dưới đây lấy mã núi 4 làm ví dụ, làm núi 5 thì đổi `nc` thành `kn`. App, dạng bài, máy soát, giọng đọc đều có đủ, **phiên sau chỉ soạn nội dung**, gần như không phải sửa mã. Thấy mình đang sửa mã trong `app/` thì dừng lại nghĩ: núi 1 làm được thứ ấy bằng cách nào?
+Núi 1 (ca1 đến ca9, `thi-ca`), núi 2 (nv1 đến nv9, `thi-nv`), núi 3 (tg1 đến tg9, `thi-tg`), núi 4 (nc1 đến nc9, `thi-nc`), núi 5 (kn1 đến kn9, `thi-kn`) đã xong. Các lệnh dưới đây lấy mã núi 4 làm ví dụ, làm núi khác thì đổi `nc` thành mã của núi ấy. App, dạng bài, máy soát, giọng đọc đều có đủ, **phiên sau chỉ soạn nội dung**, gần như không phải sửa mã. Thấy mình đang sửa mã trong `app/` thì dừng lại nghĩ: núi 1 làm được thứ ấy bằng cách nào?
 
 ## 1. Đọc gì trước
 
 Theo thứ tự này. Lấy đúng phần cần, đừng mở cả file:
 
-1. Sổ này, trừ phần ghi sẵn của núi khác ở mục 6.
+1. Sổ này.
 2. Chuẩn soạn bài: `sed -n '/^## 1\./,/^## 4\./p;/^## 8\./,/^## 9\./p;/^## 10\./,/^## 11\./p;/^## 12\./,$p' SOAN-BAI.md`. Mục 6, 7 tra khi cần, các mục khác là của Toán, Văn.
-3. Bảng chặng, các ý, chuyện mở bài: `sed -n '/^## Môn Tiếng Anh/,/^### Núi 5/p' LO-TRINH.md` (làm núi 5 thì đổi chữ cuối thành `^### Khung đề`).
-4. Chặng mẫu ở dạng viết gọn, ghi ra file rồi mở đọc trọn ý a và ý b. Đây là thứ phải bắt chước, cả giọng nói lẫn cách ra câu: `node cong-cu/soan-anh.mjs ca3 2>/dev/null > T/ca3.mjs`
+3. Bảng chặng, các ý, chuyện mở bài: `sed -n '/^## Môn Tiếng Anh/,/^### Khung đề/p' LO-TRINH.md`.
+4. Chặng mẫu ở dạng viết gọn, ghi ra file rồi mở đọc trọn ý a và ý b. Đây là thứ phải bắt chước, cả giọng nói lẫn cách ra câu: `node cong-cu/soan-anh.mjs ca3 2>/dev/null > T/ca3.mjs`. Chặng có bài đọc thì xem `kn7`, có viết vở thì xem `kn8`.
 5. Mười lăm dòng đầu của `cong-cu/soan-anh.mjs`: cách gọi `T`, `C`, `G`, `M`, `L`, `D`, `P` trong bản viết gọn.
 
 Phiên trước có thể đứt giữa chừng. Xem `git log --oneline -8`, `git status --short` và mạch của núi trong `noi-dung/anh/muc-luc.json`: chặng nào có rồi thì làm tiếp từ chặng sau, đừng soạn lại.
@@ -30,7 +30,7 @@ node cong-cu/soan-anh.mjs --khung nc1 2>/dev/null > T/nc1.mjs
 
 Khung có sẵn: danh sách chữ được dùng, tên chặng, số bài trong sách, mười thẻ từ kèm phiên âm và nghĩa, chỗ cho từng nhịp, từng câu. Điền vào, rồi chạy `node T/nc1.mjs`, máy ghi thẳng ra file JSON. Đừng viết JSON bằng tay. Bản gọn mất thì lấy lại từ bài đã ghi: `node cong-cu/soan-anh.mjs nc1`.
 
-**Ghi ra file rồi mới khai.** Thêm mạch vào `noi-dung/anh/muc-luc.json`, sau mạch trước nó, mới có chặng nào thì khai chặng ấy: khai một chặng chưa có file là mọi công cụ đều dừng. `thi` thêm sau cùng, ngay sau `dich`.
+**Ghi ra file rồi mới khai.** Thêm mạch vào `noi-dung/anh/muc-luc.json`, sau mạch trước nó, mới có chặng nào thì khai chặng ấy: khai một chặng chưa có file là mọi công cụ đều dừng. `thi` thêm sau cùng, ngay sau `dich`. Chặng không có từ mới thì `--khung` không dùng được, lấy bản gọn của một chặng cũ làm khung.
 
 ```json
 { "id": "noi-cau", "ten": "Nối câu, đổi câu", "dich": "Đỉnh Viết lại câu lớp 8",
@@ -98,7 +98,7 @@ Mở từng ảnh ra xem: chữ có tràn, thẻ từ có bị cắt, bảng có
 
 1. `node cong-cu/dong-goi.js` phải xong, không báo thiếu tiếng.
 2. `LO-TRINH.md`: tình trạng của núi (hai bảng), số nhịp, số câu, số phút, mẹo có tên của núi, danh sách nhờ anh nghe.
-3. Sổ này: xoá phần ghi sẵn của núi vừa xong ở mục 6, thêm chỗ vấp mới vào mục 3, 4. Xoá các dòng của núi ấy trong `cong-cu/tu-nui-anh.txt`.
+3. Sổ này: thêm chỗ vấp mới vào mục 3, 4. Xoá các dòng của núi ấy trong `cong-cu/tu-nui-anh.txt`.
 4. Số MB ở `HUONG-DAN.md` mục 2. Commit trên máy.
 5. Báo anh bằng lời thường: có gì mới, đã thử gì, chưa kiểm được gì (em không nghe được tiếng), trang nghe thử ở đâu. Rồi hỏi có đẩy lên mạng không. **Chưa có lời đồng ý của lần này thì không `git push`.** Đẩy xong làm tiếp CLAUDE.md mục 4 bước 10.
 
@@ -125,7 +125,7 @@ Thêm phiên âm nào vào sổ thì đối chiếu ngay, vì **ghi sai là chá
 PYTHONUTF8=1 D:/Hoc-Tot-giong-doc/moi-truong/Scripts/python.exe cong-cu/thu/soat-phien-am.py nc1
 ```
 
-## 4. Chỗ đã vấp ở núi 1 đến núi 4
+## 4. Chỗ đã vấp ở núi 1 đến núi 5
 
 Máy không bắt được những lỗi này, chỉ có đọc lại mới thấy. Xếp theo mức hay gặp.
 
@@ -140,8 +140,11 @@ Máy không bắt được những lỗi này, chỉ có đọc lại mới th�
 - Câu nối hai ý: thử cả although, because, so, but vào chỗ trống. "Bơi kém ___ ngày nào cũng tập" chữ nào cũng xuôi. Hai ý phải ngược nhau thật: phim ngắn mà vẫn thích thì chẳng có gì ngược.
 - `go-chu`: ghi đủ mọi cách đúng vào `dap`. Viết tắt và viết đủ thì máy tự hiểu là một.
 - `dien-khung`: thử cả năm từ vào từng chỗ trống. Một từ hợp hai chỗ là hỏng.
-- `tim-loi`: sửa được ở hai chỗ là hỏng. `[Nam] [play] chess` sửa Nam thành They cũng đúng, nên câu trước phải giữ chắc chủ ngữ. `Lan [dances] [more beautiful]` sửa dances thành is cũng đúng, nên để động từ ngoài ngoặc. Chữ chỉ giờ cũng để ngoài ngoặc: `[every]` sửa thành this là câu lại đúng.
+- `tim-loi`: sửa được ở hai chỗ là hỏng. `[Nam] [play] chess` sửa Nam thành They cũng đúng, nên câu trước phải giữ chắc chủ ngữ. `Lan [dances] [more beautiful]` sửa dances thành is cũng đúng, nên để động từ ngoài ngoặc. Chữ chỉ giờ cũng để ngoài ngoặc: `[every]` sửa thành this là câu lại đúng. Lỗi đuôi s của động từ thì chủ ngữ phải ở ngoài ngoặc: `his [students] [loves him]` bớt s ở students cũng đúng.
+- `go-chu` điền chữ nối: because, so, and, but hay cùng xuôi. Đề nói luôn quan hệ hai vế: "Vế sau nói **vì sao**".
 - Chú nghĩa trong ngoặc chỉ nằm ở đáp án đúng là lộ đáp án. Đưa chú nghĩa lên đề.
+- True, False, Doesn't say giữ nguyên thứ tự trong bản gọn thì ba bản cùng ra một đáp án. Trộn cho ba bản khác đáp án nhau.
+- Câu hỏi trùng y ví dụ cô vừa viết trên bảng là em chép lại, không phải làm. Đổi người, đổi số.
 
 **Luật nói quá**
 
@@ -170,13 +173,20 @@ Máy không bắt được những lỗi này, chỉ có đọc lại mới th�
 - "Đọc như tên chữ cái" là tên chữ cái tiếng Anh, em lại nghĩ theo tiếng Việt nên hiểu ngược. Tả miệng: mở rồi khép dần, hay bật gọn.
 - Lời đọc lên dễ nghe nhầm: "là quần áo" (ủi), "chú em".
 
+**Bài đọc, bài viết** (núi 5)
+
+- Câu hỏi theo bài đọc thì phải có một chỗ trong bài trả lời được, và chỉ một chỗ. Ghi đủ số đoạn vào `doc`, làm xong đoạn ấy mới sáng lên.
+- Bài mẫu của thư phải đủ lời chào, lời kết rồi mới tới tên; xuống dòng bằng `\n`. Hai đề khác loại chung một phần viết thì mỗi đề ghi `phan` riêng.
+- Bài mẫu chỉ dùng thì và từ nối em đã học, đếm đủ số chữ đề đòi.
+
 **Tạo tiếng, bộ thử, màn hình**
 
 - Câu ví dụ của thẻ từ được đọc trọn thành tiếng, nên đừng ghi nghĩa tiếng Việt trong ngoặc ở đó.
 - Từ nào máy nghe chưa chắc thì đừng cho vào câu có `loa`. Núi 2 phải thay từ ở 14 câu, núi 3 ở 7 câu, núi 4 ở 5 câu, sau khi đã có tiếng. Muốn khỏi phải thay thì cho máy đọc thử từ trước khi soạn câu âm. Các từ nền máy nghe rõ, dùng được ngay: read, clean, speak, teach, great, these, we, pen, pink, six, milk, live, nice, name, table, famous, five, high, box, phone, hot, shop, mother, work, sport, morning, horse, story, cat, ball, tall, water, school, teacher, children, much, girl, orange, juice, child, share, dish, boat, cup, car, cold, song, long, young, strong, drink, doctor, farmer, class, fast, music, English, racket, family, today, enjoy, again, temple, cottage, price, bridge, plane, train, light, drive, played, cleaned, rained, cooked, washed, watched, planted, needed, birthday, month, mouth, path, fourth, then, brother, very, virus, vitamin, vegetable, flower, year, deer, engineer, careful, wear, airport, toy, boy, tourist, block, blind, clock, club, clothes, Japanese, Vietnamese, Chinese, trainee, holiday, hospital, elephant. Máy nghe không chắc: hat, happy, before, outside, called, loved, helped, opened, black, many, man, men, bread, breakfast, eat, big, fish, she, he, me, her, age, cake, chicken, evening, short, bag, gate, thin, thing, easy, bring, sing, teeth, tooth, three, thirty, thank, maths, health, north, south, both, they, together, clear, near, here, hear, ear, hair, where, blue, blow, blood, blanket, blog, animal, referee, avoid.
 - `chay.mjs` báo hỏng: chạy riêng bộ ấy một lần nữa rồi hãy sửa. Quá hai lệnh cùng lúc thì báo hỏng oan. `cap-nhat.mjs` cần hơn 3 phút, bị cắt giờ thì cũng in như hỏng; cho hẳn 10 phút hoặc chạy nền.
 - Nhịp có hai cột chữ dài, thẻ từ có nghĩa dài là hay tràn. Ba thẻ có hình mà một thẻ hai chữ (railway station, musical instrument) lại có `noi_theo` thì lời cô chỉ được một dòng, dưới 70 chữ. Đo ngay khi chưa có tiếng: `node cong-cu/thu/bai-giang.mjs nc1`. Rút chữ, dùng ✓ ✗ thay cho "đúng", "sai".
-- `go-chu` nhiều chữ thì phím dấu cách tụt sát đáy màn: chỉ hai dòng, dòng đầu chừng 65 chữ.
+- `go-chu` nhiều chữ thì phím dấu cách tụt sát đáy màn: chỉ hai dòng, dòng đầu chừng 65 chữ. Câu có bài đọc thì đề chỉ rộng nửa màn, mỗi dòng chừng 30 chữ, cả đề bốn dòng là hết chỗ: "Correct this **false** sentence.", "(Câu sai. Em thay chữ gạch bỏ.)".
+- Bảng hai cột mà dòng bên trái dài quá 24 chữ thì tự xuống dòng, lệch hàng với cột bên phải. Bảng hai cột ba dòng kèm ba câu `nghe` là cao quá màn: bớt một dòng.
 - Xem ảnh `--cau` đừng lướt: núi 2 có bốn lỗi chỉ ảnh mới lộ (dấu hỏi thừa, mất vạch gạch chân, bàn phím tụt, bảng không khớp lời).
 - Thư mục tạm mất khi khởi động lại máy. Bài đã ghi ra JSON và đã commit thì không mất.
 - Đường dẫn trên máy này có tên riêng. Đừng để đường dẫn đầy đủ lọt vào file nào trong kho.
@@ -187,7 +197,7 @@ Máy không bắt được những lỗi này, chỉ có đọc lại mới th�
 
 > Bạn là người rà độc lập nội dung môn Tiếng Anh cho app ôn tập của học sinh Việt Nam cấp 2 bị mất gốc (lớp 6 đến 8, sách Global Success, tiếng Anh kiểu Anh). Người học rất yếu, bố mẹ có thể không biết tiếng Anh, nên một câu sai là học sai luôn, không ai phát hiện. Việc của bạn là tìm lỗi THẬT, chỉ đọc và báo lại, KHÔNG sửa file nào.
 >
-> ĐỌC: (1) `SOAN-BAI.md` mục 1, 2, 3, 7, 8, 10, 12 và `NUI-TIENG-ANH.md` mục 4 trong thư mục dự án. (2) Bài cần rà đã xuất ra chữ: `<đường dẫn>/nc1.txt`, `nc2.txt`, `nc3.txt`. Đọc TRỌN từng dòng, kể cả mọi "bản 2, bản 3" của mỗi câu. Núi 1 học sinh đã học: am, is, are; there is, there are; hiện tại đơn, hiện tại tiếp diễn; câu hỏi; always, never; enjoy V-ing, want to, can. Núi 2 đã học: đếm được hay không, some, any; my, mine, Nam's; so sánh hơn, nhất, as ... as; much, many, a few, a little; at, on, in; a, an, the; tính từ và trạng từ. Núi 3 đã học: quá khứ đơn, động từ bất quy tắc; should, must; will, might; if loại 1; câu ra lệnh; How far is it; was, were với V-ing; when, while. Núi 4 đã học: and, but, or, so, because; although, however, therefore, otherwise; before, after, until, as soon as; viết lại câu; kể lại lời nói, kể lại câu hỏi.
+> ĐỌC: (1) `SOAN-BAI.md` mục 1, 2, 3, 7, 8, 10, 12 và `NUI-TIENG-ANH.md` mục 4 trong thư mục dự án. (2) Bài cần rà đã xuất ra chữ: `<đường dẫn>/nc1.txt`, `nc2.txt`, `nc3.txt`. Đọc TRỌN từng dòng, kể cả mọi "bản 2, bản 3" của mỗi câu. Núi 1 học sinh đã học: am, is, are; there is, there are; hiện tại đơn, hiện tại tiếp diễn; câu hỏi; always, never; enjoy V-ing, want to, can. Núi 2 đã học: đếm được hay không, some, any; my, mine, Nam's; so sánh hơn, nhất, as ... as; much, many, a few, a little; at, on, in; a, an, the; tính từ và trạng từ. Núi 3 đã học: quá khứ đơn, động từ bất quy tắc; should, must; will, might; if loại 1; câu ra lệnh; How far is it; was, were với V-ing; when, while. Núi 4 đã học: and, but, or, so, because; although, however, therefore, otherwise; before, after, until, as soon as; viết lại câu; kể lại lời nói, kể lại câu hỏi. Núi 5 đã học: nghe, đọc biển báo và tin nhắn, True, False, Doesn't say, đuôi chữ (danh từ, tính từ, trạng từ), câu nói hằng ngày, ý chính, đoán nghĩa từ, viết thư, viết đoạn.
 >
 > KÝ HIỆU: `[play]` trong lời cô là tiếng Anh; `__ea__` gạch chân; `___` chỗ trống; `(nghĩa)` cạnh từ lạ là chú nghĩa; `~~x~~` là viết sai có chủ ý. `ghep-cau` xếp các mảnh thành câu, `thua` là mảnh thừa, `cach` là cách xếp khác cũng được nhận. `tim-loi`: các chỗ trong [ ] đánh số từ 0, `sai` là số chỗ sai, `sua` là chữ sửa lại. `go-chu`: ĐÁP ÁN ngăn bằng `|` là mọi cách được nhận, máy coi viết tắt và viết đủ là một, không phân biệt hoa thường. `dien-khung`: khung có 2 từ thừa. `doan: true` là câu đoán thử, không chấm.
 >
@@ -196,9 +206,3 @@ Máy không bắt được những lỗi này, chỉ có đọc lại mới th�
 > ĐỪNG báo chuyện gu văn. Điều nghi thì ghi rõ là nghi. Câu đúng thì khỏi nhắc.
 >
 > TRẢ VỀ mỗi lỗi một dòng: `mã (ví dụ nc2/b/b4 bản 3) | mức: SAI / HAI ĐÁP ÁN / KHÔNG TỰ NHIÊN / CHƯA DẠY / LỜI KHÔNG KHỚP / NHỎ | trích chỗ sai | vì sao | đề nghị sửa cụ thể`. Xếp nặng trước. Cuối cùng ghi đã đọc hết bao nhiêu câu, chỗ nào chưa đọc kịp.
-
-## 6. Ghi sẵn cho từng núi
-
-Các ý và chuyện mở bài đã có ở LO-TRINH.md.
-
-Núi 5 không có từ mới nên `soan-anh.mjs --khung` không dùng được: lấy bản gọn của một chặng cũ làm khung. Núi này có bài đọc, bài nghe, bài viết vào vở. Xem lại SOAN-BAI.md mục 11 phần `doc`, `viet` và một chặng của núi Viết bài môn Văn trước khi soạn.

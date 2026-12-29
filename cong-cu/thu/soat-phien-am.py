@@ -31,7 +31,7 @@ def gon(s):
     k = s.find('ˈ'); nhan = len(re.findall('[%sAIU]+' % NGUYEN, s[:k])) if k >= 0 else 0                # dấu nhấn ở âm tiết thứ mấy
     return s.replace('ˈ', ''), nhan
 
-DA_TRA = set('''subject, mooncake, expensive, online, free time, hang out, you're, because, enjoy, interested, than, interesting, january, february, your, a, an, what, run, live, close, grandmother, grandfather, hang, grandparent, vietnam, use, thirteen, weekend, from, of, what's, laboratory, library, midterm, portrait, musical instrument, marathon, welcome, container, environment, pick up, volunteer, experience, hurry, vitamin, ancient, kangaroo, carbon footprint, endangered species, social network, translate, experiment'''.split(', '))      # khác kiểu Anh với kiểu Mỹ, hay chữ có hai cách đọc
+DA_TRA = set('''subject, mooncake, expensive, online, free time, hang out, you're, because, enjoy, interested, than, interesting, january, february, your, a, an, what, run, live, close, grandmother, grandfather, hang, grandparent, vietnam, use, thirteen, weekend, from, of, what's, laboratory, library, midterm, portrait, musical instrument, marathon, welcome, container, environment, pick up, volunteer, experience, hurry, vitamin, ancient, kangaroo, carbon footprint, endangered species, social network, translate, experiment, z, fourteen, fifteen, sixteen, seventeen, eighteen, nineteen, thirteenth, fourteenth, fifteenth, sixteenth, congratulations, except, example'''.split(', '))      # khác kiểu Anh với kiểu Mỹ, hay chữ có hai cách đọc
 g = G2P(); la = 0
 for t, (a, o) in tu.items():
     b = g.convert(f'<en>{t}</en>').strip(); (x, n), (y, m) = gon(a), gon(b)

@@ -1,6 +1,6 @@
 {
 "giong": "Ngọc Huyền",
-"nhip": 0.655,
+"nhip": 0.663,
 "loi": {
 "Chào em! Tuần này cô rủ cả lớp đi dã ngoại, mỗi bạn được mời thêm một người. Em sẽ kể gì về bạn ấy để cô gật đầu?": {
 "f": "anh/79ad158355.mp3",
@@ -20236,26 +20236,6 @@
 ]
 ]
 },
-"Thính tai lắm! Bạn ấy gọi một tiếng [Mum] là lộ hết rồi.": {
-"f": "anh/a7f333efd4.mp3",
-"d": 3.05,
-"m": [
-[
-3,
-1.17
-]
-]
-},
-"Ra rồi! Có tiếng [Mum] thì chỉ có con gọi mẹ thôi.": {
-"f": "anh/352fc88309.mp3",
-"d": 3.19,
-"m": [
-[
-2,
-1.12
-]
-]
-},
 "Hai bạn thì chẳng ai gọi nhau ra ăn cơm tối. Em nghe xem bạn ấy gọi người kia là gì.": {
 "f": "anh/1862207a5f.mp3",
 "d": 4.6,
@@ -20283,16 +20263,6 @@
 [
 12,
 3.08
-]
-]
-},
-"Không có tiếng gọi thì đã có câu quen miệng. Nghe câu nào, em đoán được hai người ấy đang ở đâu.": {
-"f": "anh/218b720e2e.mp3",
-"d": 5.54,
-"m": [
-[
-10,
-2.75
 ]
 ]
 },
@@ -20551,20 +20521,6 @@
 ]
 ]
 },
-"Số mười mấy có đuôi [teen], kéo dài ra như đang ngân. Số tròn chục có đuôi [ty], ngắn cụt, nói xong là tắt. Em nghe rồi nói theo nhé.": {
-"f": "anh/d19d90fac2.mp3",
-"d": 8.15,
-"m": [
-[
-12,
-3.48
-],
-[
-24,
-7.04
-]
-]
-},
 "Thử tai nào. Trong phòng có mấy cái bàn?": {
 "f": "anh/72f546bfc0.mp3",
 "d": 2.49,
@@ -20673,30 +20629,10 @@
 ]
 ]
 },
-"[To] là chưa tới hay đã qua? Đi giờ này là tan phim mất.": {
-"f": "anh/ad784a05a4.mp3",
-"d": 3.22,
-"m": [
-[
-7,
-1.98
-]
-]
-},
 "Chưa tới chín giờ cơ mà, sao kim giờ lại chạy qua số chín?": {
 "f": "anh/866f8152f7.mp3",
 "d": 3.54,
 "m": []
-},
-"Còn ngày thì đọc bằng số thứ tự. Ba ngày đầu đọc khác hẳn, từ ngày bốn trở đi thì thêm đuôi [th].": {
-"f": "anh/5b9cf4c2b9.mp3",
-"d": 5.53,
-"m": [
-[
-8,
-2.21
-]
-]
 },
 "Tới em. Sinh nhật bạn Lan là ngày nào?": {
 "f": "anh/5aabb5d579.mp3",
@@ -20781,20 +20717,6 @@
 ]
 ]
 },
-"Oan cho thầy quá. Chữ cái tiếng Anh đọc khác tiếng mình. Lạ nhất là ba chữ này, em nghe rồi nhìn sang cột bên cạnh.": {
-"f": "anh/18b7ee302e.mp3",
-"d": 6.94,
-"m": [
-[
-4,
-1.6
-],
-[
-12,
-3.76
-]
-]
-},
 "Vậy người Anh nghe tiếng i thì viết ra chữ nào?": {
 "f": "anh/034dd40900.mp3",
 "d": 2.28,
@@ -20849,11 +20771,6 @@
 2.77
 ]
 ]
-},
-"Gặp hai chữ giống nhau đứng liền, người Anh không đọc hai lần, mà nói [double], tức là gấp đôi.": {
-"f": "anh/8837cd9abd.mp3",
-"d": 5.58,
-"m": []
 },
 "Em cầm bút ghi thử tên bạn này nhé.": {
 "f": "anh/fd177717d4.mp3",
@@ -21114,20 +21031,6 @@
 ]
 ]
 },
-"Có mấy chữ nhỏ mà quan trọng. [Under] là dưới, [over] là trên. Sau [a.m.] là buổi sáng, sau [p.m.] là chiều tối.": {
-"f": "anh/97b4cb8813.mp3",
-"d": 8.19,
-"m": [
-[
-7,
-1.97
-],
-[
-13,
-4.06
-]
-]
-},
 "Minh mười hai tuổi, sáng thứ Hai một mình ra bể bơi. Minh có được bơi không?": {
 "f": "anh/4c83cb4f4e.mp3",
 "d": 4.45,
@@ -21249,11 +21152,6 @@
 4.4
 ]
 ]
-},
-"Đúng rồi, người viết bao giờ cũng kí tên ở cuối.": {
-"f": "anh/fded0c6a22.mp3",
-"d": 2.84,
-"m": []
 },
 "Tên ở đầu là người nhận, tên ở cuối là người gửi. Thư dài mấy cũng thế, nhìn hai chỗ ấy trước đã.": {
 "f": "anh/c78a6d61c4.mp3",
@@ -21614,16 +21512,6 @@
 ]
 ]
 },
-"Chuẩn. Không câu nào nói mẹ làm nghề gì, vậy là bài không nói.": {
-"f": "anh/b2be8775dd.mp3",
-"d": 3.91,
-"m": [
-[
-1,
-0.81
-]
-]
-},
 "Câu nào trong bài nói mẹ là cô giáo? Em chỉ ra được không?": {
 "f": "anh/bd529f37c6.mp3",
 "d": 3.58,
@@ -21762,16 +21650,6 @@
 ]
 ]
 },
-"Ra rồi. Có hôm đi xe buýt thì không còn là [always] nữa.": {
-"f": "anh/00ca402c5e.mp3",
-"d": 3.28,
-"m": [
-[
-2,
-1.05
-]
-]
-},
 "Thế những hôm trời mưa thì Hà đi bằng gì?": {
 "f": "anh/ff79091b48.mp3",
 "d": 1.98,
@@ -21884,6 +21762,3109 @@
 [
 13,
 4.54
+]
+]
+},
+"Chào em! Bộ xếp hình của em Bi thiếu một mảnh. Bi lấy miếng bánh quy nhét vào, vừa khít! Tranh xong rồi, chỉ có đàn kiến là kéo tới mỗi lúc một đông.": {
+"f": "anh/189f5c7008.mp3",
+"d": 9.51,
+"m": [
+[
+2,
+1.04
+],
+[
+11,
+3.37
+],
+[
+20,
+6.28
+]
+]
+},
+"Chỗ trống trong câu cũng thế, phải nhét đúng loại mảnh. Em thử nhét từng chữ này vào xem chữ nào vừa.": {
+"f": "anh/0e836b78a5.mp3",
+"d": 5.86,
+"m": [
+[
+11,
+3.52
+]
+]
+},
+"Theo em, chữ nào vừa chỗ ấy?": {
+"f": "anh/5732d531d2.mp3",
+"d": 1.98,
+"m": []
+},
+"Vừa khít! [A very small dog], một con chó rất nhỏ.": {
+"f": "anh/ecf27a4be1.mp3",
+"d": 3.58,
+"m": [
+[
+2,
+1.13
+]
+]
+},
+"Con chó rất cái bàn à? Nghe buồn cười quá. Phải là [small], rất nhỏ, thì mới xuôi.": {
+"f": "anh/c73172d61a.mp3",
+"d": 5.29,
+"m": [
+[
+6,
+1.63
+],
+[
+10,
+2.94
+]
+]
+},
+"Bí quyết là nhìn trước, nhìn sau. Trước nó là [very], sau nó là [dog]. Vậy ở giữa phải là một chữ để tả con chó.": {
+"f": "anh/9d1a8c8e5a.mp3",
+"d": 7.14,
+"m": [
+[
+7,
+2.41
+],
+[
+15,
+5.0
+]
+]
+},
+"Trong tiếng Anh, chữ hay bị khoét có bốn loại. Em xem mỗi loại dùng để nói cái gì.": {
+"f": "anh/c8ddc7e32a.mp3",
+"d": 4.96,
+"m": [
+[
+10,
+3.22
+]
+]
+},
+"Giờ tới phần quý nhất: nhìn chữ đứng trước là đoán ra loại. Em đọc từng dòng nhé.": {
+"f": "anh/978d3623c4.mp3",
+"d": 4.76,
+"m": [
+[
+13,
+3.75
+]
+]
+},
+"Cô làm mẫu. Trước chỗ trống là [can]. Sau [can] phải là một việc, để nguyên, không thêm gì. Vậy cô điền [swim].": {
+"f": "anh/6e8769aa2a.mp3",
+"d": 7.59,
+"m": [
+[
+3,
+1.28
+],
+[
+8,
+2.94
+],
+[
+19,
+6.66
+]
+]
+},
+"Cùng một chuyện hát hay, mà chỗ đứng khác thì chữ khác. Em nghe rồi nói theo.": {
+"f": "anh/b21157ec6c.mp3",
+"d": 4.8,
+"m": [
+[
+12,
+3.64
+]
+]
+},
+"Tới em. Nhìn trước, nhìn sau rồi chọn.": {
+"f": "anh/683c94d747.mp3",
+"d": 2.76,
+"m": [
+[
+2,
+0.89
+]
+]
+},
+"Mảnh này không phải bánh quy đâu nhé! Có chữ [a big] đứng trước thì sau là tên một vật.": {
+"f": "anh/e586b87108.mp3",
+"d": 4.93,
+"m": [
+[
+8,
+2.21
+]
+]
+},
+"Khớp rồi. Sau [a big] phải là tên một vật, [house] là vừa.": {
+"f": "anh/0309d01751.mp3",
+"d": 3.78,
+"m": [
+[
+2,
+1.02
+]
+]
+},
+"Vui vẻ là chữ để tả. Nhưng [big] đã tả rồi, còn thiếu cái được tả là gì?": {
+"f": "anh/f87400923c.mp3",
+"d": 4.54,
+"m": [
+[
+6,
+1.74
+]
+]
+},
+"Ngủ là một việc. Sau chữ [a] thì cần tên một vật cơ em.": {
+"f": "anh/06b5839852.mp3",
+"d": 3.21,
+"m": [
+[
+4,
+1.28
+]
+]
+},
+"Đúng loại rồi vẫn chưa xong đâu, còn phải xuôi nghĩa. Trời mưa thì cầm ô, chứ ai lại cầm đàn ghi ta.": {
+"f": "anh/4738b684cd.mp3",
+"d": 6.33,
+"m": [
+[
+11,
+3.53
+]
+]
+},
+"Em thử câu này. Lọc loại chữ trước, rồi mới xét nghĩa.": {
+"f": "anh/e99c3c6fae.mp3",
+"d": 3.6,
+"m": [
+[
+4,
+1.39
+]
+]
+},
+"Qua đủ hai cửa! [Can't] đòi một việc, mà với trà thì việc ấy là uống.": {
+"f": "anh/871f8b02ff.mp3",
+"d": 4.29,
+"m": [
+[
+4,
+1.53
+]
+]
+},
+"Đúng loại, lại xuôi nghĩa. Trà nguội một chút rồi uống nhé.": {
+"f": "anh/ef9bd6ffa3.mp3",
+"d": 3.6,
+"m": [
+[
+5,
+2.22
+]
+]
+},
+"Nóng là chữ để tả. Sau [can't] thì cần một việc cơ em.": {
+"f": "anh/70978afd06.mp3",
+"d": 3.19,
+"m": [
+[
+5,
+1.6
+]
+]
+},
+"Đúng loại rồi đấy, đọc là một việc. Nhưng có ai đọc cốc trà không?": {
+"f": "anh/94af24412f.mp3",
+"d": 4.05,
+"m": [
+[
+8,
+2.66
+]
+]
+},
+"Lỗi hay gặp: đúng chữ rồi mà quên cái đuôi. Có hai con thì thêm [s]. Còn [he], [she] làm việc gì hằng ngày thì việc ấy cũng đeo [s].": {
+"f": "anh/27b7b5a695.mp3",
+"d": 7.72,
+"m": [
+[
+10,
+3.2
+],
+[
+16,
+4.96
+]
+]
+},
+"Còn em Bi, cuối cùng tìm ra mảnh thật ở dưới gầm ghế, kiến thì được bữa no. Em nhớ ba bước này nhé.": {
+"f": "anh/1b1dc8d517.mp3",
+"d": 6.36,
+"m": [
+[
+18,
+5.22
+]
+]
+},
+"Chào em! Nam khoe với thầy: [I am decoration]. Ý Nam là em đang trang trí lớp. Thầy nghe thành: em là đồ trang trí! Thế là thầy treo lên cổ Nam cái đèn lồng.": {
+"f": "anh/1dee77e6fd.mp3",
+"d": 10.33,
+"m": [
+[
+2,
+0.99
+],
+[
+9,
+2.35
+],
+[
+17,
+6.15
+],
+[
+25,
+8.49
+]
+]
+},
+"Ba chữ này cùng một gốc, chỉ khác cái đuôi. Em nhìn xem mỗi chữ đứng ở chỗ nào trong câu.": {
+"f": "anh/c75dbab932.mp3",
+"d": 5.35,
+"m": [
+[
+10,
+3.2
+]
+]
+},
+"Vì sao cái đuôi phải đổi?": {
+"f": "anh/8d90fe6ff3.mp3",
+"d": 1.23,
+"m": []
+},
+"Trúng phóc! Đứng chỗ của việc làm thì mặc áo việc làm, đứng chỗ của đồ vật thì thay áo khác.": {
+"f": "anh/88a3699991.mp3",
+"d": 5.16,
+"m": [
+[
+2,
+1.09
+]
+]
+},
+"Không phải cho hay đâu em. Mỗi chỗ đứng đòi một loại chữ, nên đuôi phải đổi theo.": {
+"f": "anh/c07517d7d3.mp3",
+"d": 4.83,
+"m": [
+[
+6,
+1.83
+]
+]
+},
+"Cái đuôi như đồng phục. Nhìn đồng phục là biết chữ ấy thuộc loại nào. Mấy đuôi này là của danh từ.": {
+"f": "anh/624f884bdc.mp3",
+"d": 5.44,
+"m": [
+[
+5,
+1.56
+],
+[
+15,
+4.04
+]
+]
+},
+"Còn mấy đuôi này là của tính từ, chữ để tả.": {
+"f": "anh/4e00c44cbd.mp3",
+"d": 2.7,
+"m": []
+},
+"Trạng từ thì dễ nhất, lấy tính từ rồi thêm [ly]. Chữ nào tận cùng là [y] thì đổi thành [i] trước đã.": {
+"f": "anh/5151fba11a.mp3",
+"d": 5.97,
+"m": [
+[
+11,
+3.53
+]
+]
+},
+"Em nghe rồi nói theo. Một câu tả người, một câu nói cách làm.": {
+"f": "anh/21ff55b51e.mp3",
+"d": 3.93,
+"m": [
+[
+5,
+1.7
+]
+]
+},
+"Trong đề, người ta cho sẵn chữ gốc, em đổi đuôi cho hợp. Trước chỗ trống là [is], vậy cần tính từ. Cô thay đuôi thành [dangerous].": {
+"f": "anh/7b7ea5d231.mp3",
+"d": 8.4,
+"m": [
+[
+13,
+4.14
+],
+[
+22,
+7.02
+]
+]
+},
+"Tới em. Lan là một cô bé thế nào?": {
+"f": "anh/7f96bebb46.mp3",
+"d": 2.22,
+"m": [
+[
+2,
+0.96
+]
+]
+},
+"Mặc đúng đồng phục rồi! Đứng trước [girl] thì phải là chữ để tả, đuôi [ful].": {
+"f": "anh/1581e00162.mp3",
+"d": 4.48,
+"m": [
+[
+5,
+1.61
+]
+]
+},
+"Đúng đuôi rồi. [Helpful] là hay giúp đỡ người khác.": {
+"f": "anh/f359a4fc38.mp3",
+"d": 2.84,
+"m": [
+[
+3,
+1.28
+]
+]
+},
+"Chữ này là việc làm. Sau [very] thì cần chữ để tả cơ em.": {
+"f": "anh/3587892198.mp3",
+"d": 3.58,
+"m": [
+[
+5,
+1.61
+]
+]
+},
+"Có câu lại đòi nghĩa ngược. Thêm [un] ở đầu, hay đuôi [less] ở cuối, là thành trái hẳn.": {
+"f": "anh/4c684b274a.mp3",
+"d": 5.33,
+"m": [
+[
+6,
+1.7
+]
+]
+},
+"Lỗi hay gặp nhất: chép y nguyên chữ trong ngoặc. Người ta đã cho trong ngoặc thì gần như lúc nào cũng phải đổi.": {
+"f": "anh/19c0b98797.mp3",
+"d": 6.11,
+"m": [
+[
+10,
+3.4
+]
+]
+},
+"Em thử một câu nữa. Bọn trẻ đang hát thế nào?": {
+"f": "anh/56bf931e34.mp3",
+"d": 2.79,
+"m": [
+[
+5,
+1.57
+]
+]
+},
+"Nghe là thấy vui lây rồi! Hát thế nào thì cần đuôi [ly], mà [y] phải đổi thành [i].": {
+"f": "anh/860a6b6ed4.mp3",
+"d": 4.95,
+"m": [
+[
+6,
+1.77
+]
+]
+},
+"Chuẩn cả đuôi lẫn chính tả. Hát một cách vui vẻ là [happily].": {
+"f": "anh/99c9500853.mp3",
+"d": 3.59,
+"m": [
+[
+6,
+1.91
+]
+]
+},
+"Chép y nguyên thì mắc bẫy đấy. Hát thế nào thì cần đuôi gì?": {
+"f": "anh/016a4ca8be.mp3",
+"d": 3.48,
+"m": [
+[
+7,
+2.08
+]
+]
+},
+"Đuôi [ness] là niềm vui, tên một điều. Ở đây hỏi hát thế nào cơ.": {
+"f": "anh/48d042eb9c.mp3",
+"d": 4.21,
+"m": [
+[
+8,
+2.81
+]
+]
+},
+"Nam gỡ cái đèn lồng ra, sửa lại câu cho đúng. Còn em, gặp chữ trong ngoặc thì làm hai bước này.": {
+"f": "anh/7ec1b457f8.mp3",
+"d": 6.22,
+"m": [
+[
+11,
+3.48
+]
+]
+},
+"Chào em! Chuột gặm quyển truyện của Hà, thủng chín lỗ. Hà ngồi đoán từng chữ mà vá. Con chuột này chắc học giỏi, toàn gặm trúng chỗ ngữ pháp!": {
+"f": "anh/9cea38cd7d.mp3",
+"d": 8.83,
+"m": [
+[
+2,
+1.09
+],
+[
+11,
+4.05
+],
+[
+18,
+5.9
+]
+]
+},
+"Bài điền từ trong đề kiểm tra y như thế. Lỗ này là một việc đã biết, [go], nhưng phải mặc áo nào? Em tìm chữ mách mình trong câu nhé.": {
+"f": "anh/47b9932d25.mp3",
+"d": 8.31,
+"m": [
+[
+10,
+2.64
+],
+[
+23,
+6.81
+]
+]
+},
+"Chữ nào mách em?": {
+"f": "anh/e6b665a80f.mp3",
+"d": 1.0,
+"m": []
+},
+"Chính nó. Chủ nhật trước là chuyện đã qua, nên [go] phải mặc áo cũ: [went].": {
+"f": "anh/7af57cca4c.mp3",
+"d": 4.62,
+"m": []
+},
+"Sở thú thì hôm nào đi cũng được. Chữ mách mình là [Last Sunday]: chuyện đã qua, nên là [went].": {
+"f": "anh/00f2ca993e.mp3",
+"d": 5.78,
+"m": [
+[
+8,
+2.26
+]
+]
+},
+"Lỗ thứ nhất là lỗ động từ. Thấy một việc thì đi tìm mốc giờ.": {
+"f": "anh/88964846f8.mp3",
+"d": 3.64,
+"m": [
+[
+7,
+2.06
+]
+]
+},
+"Lỗ thứ hai là chữ nhỏ đứng trước giờ, ngày, chỗ, hay xe cộ. Cái này học cả cụm là nhanh nhất.": {
+"f": "anh/4704956459.mp3",
+"d": 6.45,
+"m": [
+[
+14,
+3.91
+]
+]
+},
+"Lỗ thứ ba là chữ nối hai vế. Đọc cả hai vế xem chúng nó cùng chiều, ngược nhau, hay cái này sinh ra cái kia.": {
+"f": "anh/df048a6061.mp3",
+"d": 6.67,
+"m": [
+[
+8,
+2.11
+]
+]
+},
+"Lỗ thứ tư là chữ nhỏ đứng trước tên một vật. Nhìn sau xem vật ấy đếm được không, một hay nhiều.": {
+"f": "anh/b621c8d906.mp3",
+"d": 5.59,
+"m": [
+[
+11,
+2.78
+]
+]
+},
+"Em nghe rồi nói theo hai câu đã vá xong này.": {
+"f": "anh/43b443d01a.mp3",
+"d": 2.32,
+"m": []
+},
+"Tới em. Hai vế này cùng chiều hay ngược nhau?": {
+"f": "anh/0e42f66186.mp3",
+"d": 2.77,
+"m": [
+[
+2,
+1.15
+]
+]
+},
+"Đúng chữ nối rồi. Hai vế ngược nhau thì gọi [but].": {
+"f": "anh/bfec6c76cb.mp3",
+"d": 2.96,
+"m": [
+[
+4,
+1.54
+]
+]
+},
+"Lỗi hay gặp nhất là chỉ nhìn đúng một câu. Mốc giờ có khi nằm ở câu đứng trước, em nhớ ngó sang.": {
+"f": "anh/63cfc3ccc3.mp3",
+"d": 6.01,
+"m": [
+[
+10,
+3.06
+]
+]
+},
+"Em thử lỗ này nhé. Nhìn chữ đứng sau.": {
+"f": "anh/f7e616efb6.mp3",
+"d": 2.36,
+"m": [
+[
+5,
+1.48
+]
+]
+},
+"Đếm được từng quả trứng thì [many] là vừa. Chuột cũng phải phục em.": {
+"f": "anh/a06adcb7e8.mp3",
+"d": 3.6,
+"m": [
+[
+9,
+2.57
+]
+]
+},
+"Vừa khít rồi. Trứng đếm được, lại có [s], nên là [many].": {
+"f": "anh/09039440c5.mp3",
+"d": 3.74,
+"m": [
+[
+3,
+1.25
+]
+]
+},
+"Chữ này đi với thứ không đếm được, như nước. Trứng thì đếm được chứ.": {
+"f": "anh/a76375d610.mp3",
+"d": 3.91,
+"m": [
+[
+10,
+2.89
+]
+]
+},
+"Chữ này chỉ một cái thôi. [Eggs] có đuôi [s] cơ mà.": {
+"f": "anh/a5ef3284b5.mp3",
+"d": 3.17,
+"m": [
+[
+6,
+1.88
+]
+]
+},
+"Vá xong hết thì đọc lại cả đoạn một lượt từ đầu. Chỗ nào đọc lên thấy vấp thì sửa.": {
+"f": "anh/e006f8845c.mp3",
+"d": 4.69,
+"m": [
+[
+12,
+3.1
+]
+]
+},
+"Hà vá xong chín lỗ, đọc cho chuột nghe. Chuột không nói gì, đi tìm quyển khác. Giờ em vá thử một bài thật nhé.": {
+"f": "anh/aba5a9d8e0.mp3",
+"d": 6.87,
+"m": [
+[
+9,
+2.87
+],
+[
+17,
+5.31
+]
+]
+},
+"Chào em! Trên xe buýt, Nam giẫm phải chân ông khách người Anh, cuống quá nói ngay: [You're welcome]! Nghĩa là: không có chi ạ. Ông khách ôm chân, ngẩn cả người.": {
+"f": "anh/f3bd126670.mp3",
+"d": 9.66,
+"m": [
+[
+2,
+0.97
+],
+[
+19,
+5.1
+],
+[
+25,
+8.05
+]
+]
+},
+"Câu nói cũng đi có đôi như đôi dép, lấy nhầm chiếc là đi cà nhắc ngay. Em nghe hai đôi này nhé.": {
+"f": "anh/62ef14e4eb.mp3",
+"d": 5.73,
+"m": [
+[
+17,
+4.57
+]
+]
+},
+"Vậy lúc giẫm phải chân người ta, Nam phải nói câu nào?": {
+"f": "anh/f4d0ce7442.mp3",
+"d": 3.04,
+"m": []
+},
+"Đúng rồi, xin lỗi trước đã. Còn [That's all right] là câu của ông khách, nghĩa là không sao đâu.": {
+"f": "anh/bd5f948ce1.mp3",
+"d": 5.75,
+"m": [
+[
+6,
+2.46
+]
+]
+},
+"Khoan, câu ấy nghĩa là không sao đâu. Để ông khách nói mới phải! Nam thì nói [I'm so sorry].": {
+"f": "anh/4776d1bc0a.mp3",
+"d": 5.85,
+"m": [
+[
+8,
+2.74
+],
+[
+14,
+4.42
+]
+]
+},
+"Hai đôi dép đầu tiên: cảm ơn và xin lỗi. Mỗi bên có vài câu đáp, em thuộc một câu là đủ dùng.": {
+"f": "anh/1c012f4013.mp3",
+"d": 6.09,
+"m": [
+[
+10,
+3.05
+]
+]
+},
+"Đôi thứ ba là khen. Người mình được khen thì hay chối: đâu có, cũ rồi mà! Người Anh thì cứ cảm ơn, rồi kể thêm một câu cho vui.": {
+"f": "anh/5e82dbb242.mp3",
+"d": 7.39,
+"m": [
+[
+5,
+1.47
+],
+[
+17,
+4.92
+]
+]
+},
+"Đôi thứ tư là giới thiệu. Đang chỉ vào bạn mình thì mở bằng [This is], đừng nói [He is] hay [She is].": {
+"f": "anh/c612dbdf1e.mp3",
+"d": 5.41,
+"m": [
+[
+6,
+1.86
+]
+]
+},
+"Duyên quá! Cảm ơn rồi kể thêm một câu, thế là có chuyện để nói tiếp.": {
+"f": "anh/20a4f074d3.mp3",
+"d": 4.46,
+"m": [
+[
+2,
+1.27
+]
+]
+},
+"Đủ đôi rồi. Được khen thì cứ cảm ơn, khỏi chối.": {
+"f": "anh/bdad49168a.mp3",
+"d": 3.0,
+"m": [
+[
+3,
+1.26
+]
+]
+},
+"Câu này đáp lại lời cảm ơn cơ. Lan đang khen em mà.": {
+"f": "anh/07ace43d2f.mp3",
+"d": 3.12,
+"m": [
+[
+8,
+2.09
+]
+]
+},
+"Chối thế thì Lan ngượng mất. Được khen thì người Anh nói gì trước?": {
+"f": "anh/325454eef2.mp3",
+"d": 3.43,
+"m": [
+[
+6,
+1.93
+]
+]
+},
+"Có tin vui thì chúc mừng, có tin buồn thì chia buồn. Chữ [sorry] ở đây không phải xin lỗi đâu, mà là tiếc cho bạn.": {
+"f": "anh/4b3a992624.mp3",
+"d": 6.64,
+"m": [
+[
+12,
+3.42
+]
+]
+},
+"Bạn em báo tin này. Em nói gì cho phải?": {
+"f": "anh/86d58c9410.mp3",
+"d": 2.64,
+"m": [
+[
+5,
+1.65
+]
+]
+},
+"Tom nghe xong chắc ấm lòng lắm. Bạn có tin buồn thì mình tiếc cùng bạn.": {
+"f": "anh/daa995c24d.mp3",
+"d": 3.94,
+"m": [
+[
+7,
+2.19
+]
+]
+},
+"Đúng câu rồi. [Sorry] ở đây là chia buồn, không phải nhận lỗi.": {
+"f": "anh/e4e105efa6.mp3",
+"d": 3.84,
+"m": [
+[
+3,
+1.21
+]
+]
+},
+"Chó ốm mà chúc mừng thì Tom giận mất. Tin này vui hay buồn?": {
+"f": "anh/fab7a739f6.mp3",
+"d": 3.57,
+"m": [
+[
+9,
+2.53
+]
+]
+},
+"Câu này đáp lại lời cảm ơn cơ. Tom có cảm ơn em đâu.": {
+"f": "anh/0cb7980cf3.mp3",
+"d": 3.23,
+"m": [
+[
+8,
+2.06
+]
+]
+},
+"Mẹo làm bài thi: đừng chỉ nhìn câu đứng trước. Câu đứng sau chỗ trống mách nhiều hơn đấy.": {
+"f": "anh/0aa8a2c5f1.mp3",
+"d": 5.05,
+"m": [
+[
+10,
+3.27
+]
+]
+},
+"Lần sau xe phanh gấp, Nam lại giẫm trúng ông khách ấy. Lần này Nam nói đúng, ông cười: [That's all right], chân tôi quen rồi!": {
+"f": "anh/720af5abd2.mp3",
+"d": 7.61,
+"m": [
+[
+12,
+3.6
+]
+]
+},
+"Chào em! Ở bể bơi, Nam muốn rủ Tom xuống nước, bèn hỏi: [Can you swim]? Tom gật đầu: [Yes, I can]! Rồi Tom ngồi ăn kem tiếp.": {
+"f": "anh/ad274827be.mp3",
+"d": 8.21,
+"m": [
+[
+2,
+1.05
+],
+[
+16,
+4.95
+],
+[
+22,
+6.98
+]
+]
+},
+"Tom có lỗi gì đâu, Nam hỏi gì thì Tom đáp nấy. Em nghe hai câu này, câu nào mới là rủ?": {
+"f": "anh/bde15ccd07.mp3",
+"d": 5.86,
+"m": [
+[
+12,
+3.58
+]
+]
+},
+"Theo em, câu nào là câu rủ?": {
+"f": "anh/fb497f384f.mp3",
+"d": 1.91,
+"m": []
+},
+"Câu này chỉ hỏi bạn có biết bơi không thôi. Câu rủ phải có chữ [we], hai đứa mình.": {
+"f": "anh/8bb362a8fe.mp3",
+"d": 4.89,
+"m": [
+[
+10,
+2.55
+]
+]
+},
+"Đúng rồi! Có chữ [we], hai đứa mình cùng đi thì mới là rủ.": {
+"f": "anh/3a79e2c1d2.mp3",
+"d": 3.38,
+"m": [
+[
+2,
+1.05
+]
+]
+},
+"Muốn rủ thì có ba câu này. Nhìn cho kĩ: sau [shall we] và [let's] thì việc để nguyên, còn sau [how about] thì thêm đuôi [ing].": {
+"f": "anh/9860ee83af.mp3",
+"d": 7.11,
+"m": [
+[
+7,
+2.07
+]
+]
+},
+"Bạn rủ mà mình thích thì khen ý hay. Bận thì xin lỗi rồi nói lí do. Em nghe rồi nói theo.": {
+"f": "anh/93df316fb4.mp3",
+"d": 5.49,
+"m": [
+[
+9,
+2.4
+],
+[
+17,
+4.45
+]
+]
+},
+"Tiếp theo là nhờ và xin phép. Khác nhau đúng một chữ thôi: [you] là nhờ bạn làm, [I] là xin cho mình làm.": {
+"f": "anh/cbcd52189b.mp3",
+"d": 6.38,
+"m": [
+[
+7,
+2.16
+]
+]
+},
+"Mời ăn, mời uống thì dùng [Would you like]. Đáp lại chỉ cần hai câu ngắn, đừng nói [Yes, I do].": {
+"f": "anh/cc6fcd3d96.mp3",
+"d": 5.65,
+"m": [
+[
+9,
+2.99
+]
+]
+},
+"Tới em. Mẹ của bạn mời nước cam, mà em vừa uống no rồi.": {
+"f": "anh/367adca42b.mp3",
+"d": 3.79,
+"m": [
+[
+2,
+0.9
+]
+]
+},
+"Lịch sự ghê! Từ chối mà vẫn cảm ơn, bác ấy chẳng giận đâu.": {
+"f": "anh/f46f63f91c.mp3",
+"d": 3.84,
+"m": [
+[
+3,
+1.21
+]
+]
+},
+"Câu mời mở bằng [Would], chứ có phải [Do you] đâu. Mà em no rồi cơ mà?": {
+"f": "anh/6516efe147.mp3",
+"d": 4.27,
+"m": [
+[
+11,
+3.17
+]
+]
+},
+"Câu này đáp lại lời cảm ơn cơ. Bác ấy đang mời mà.": {
+"f": "anh/bbf5db2ad1.mp3",
+"d": 3.12,
+"m": [
+[
+8,
+2.1
+]
+]
+},
+"Khuyên bạn thì dùng [You should], hoặc [Why don't you]. Đổi [you] thành [we] là lại hoá ra rủ đấy.": {
+"f": "anh/98715c9385.mp3",
+"d": 4.88,
+"m": [
+[
+10,
+3.04
+]
+]
+},
+"Nhắc nhở thì ngắn gọn. Còn khi chưa chắc thì đừng gật bừa, cứ nói là mình chưa chắc.": {
+"f": "anh/fa778046fe.mp3",
+"d": 4.79,
+"m": [
+[
+5,
+1.7
+]
+]
+},
+"Trúng rồi. [You should] mở đầu một lời khuyên.": {
+"f": "anh/e739361ad7.mp3",
+"d": 2.44,
+"m": [
+[
+2,
+0.99
+]
+]
+},
+"Lỗi hay gặp là quên đuôi sau [how about], với lại thêm chữ [to] sau [let's]. Hai chỗ này đề hay hỏi lắm.": {
+"f": "anh/c2a12d4e0d.mp3",
+"d": 6.0,
+"m": [
+[
+16,
+4.6
+]
+]
+},
+"Nam hỏi lại: [Shall we go swimming]? Tom bỏ que kem xuống, nhảy ùm một cái. Đấy, nói đúng câu là có bạn chơi ngay.": {
+"f": "anh/0c8ab2acd7.mp3",
+"d": 7.33,
+"m": [
+[
+7,
+2.64
+],
+[
+16,
+5.19
+]
+]
+},
+"Chào em! Bà kể: con chó đuổi con mèo, rồi nó trèo tót lên cây. Nam trố mắt: chó nhà mình biết trèo cây từ bao giờ hả bà?": {
+"f": "anh/590ebdeb9b.mp3",
+"d": 8.39,
+"m": [
+[
+2,
+1.01
+],
+[
+15,
+5.25
+]
+]
+},
+"Tiếng Anh cũng có những chữ như thế. Đề hay gạch dưới một chữ rồi hỏi nó chỉ ai. Em đọc câu này nhé.": {
+"f": "anh/3dc02d0ae1.mp3",
+"d": 6.05,
+"m": [
+[
+8,
+2.16
+],
+[
+19,
+5.1
+]
+]
+},
+"Theo em, [it] ở đây là con nào?": {
+"f": "anh/bca25e5965.mp3",
+"d": 1.99,
+"m": []
+},
+"Đứng đầu câu thật, nhưng thử nhét vào xem: con chó trèo cây. Nam cũng nghĩ thế, và bà cười mãi.": {
+"f": "anh/4ccc591640.mp3",
+"d": 6.71,
+"m": [
+[
+13,
+4.53
+]
+]
+},
+"Đúng rồi, con mèo mới trèo cây. Em vừa nhét thử vào xem có xuôi không đấy.": {
+"f": "anh/9ca257a824.mp3",
+"d": 4.6,
+"m": [
+[
+7,
+2.65
+]
+]
+},
+"Muốn biết nó chỉ ai, em nhìn ngược lên phía trước, chọn chữ hợp số lượng, rồi nhét vào chỗ ấy đọc thử.": {
+"f": "anh/4a45d63bdd.mp3",
+"d": 6.11,
+"m": []
+},
+"Tới em. [Them] ở đây là cái gì? Nhét thử từng thứ vào nhé.": {
+"f": "anh/34cabc5890.mp3",
+"d": 3.68,
+"m": [
+[
+2,
+0.9
+],
+[
+8,
+2.51
+]
+]
+},
+"Không nhầm nhé! Đem tặng thư viện thì tặng sách, ai lại đem học sinh đi tặng.": {
+"f": "anh/947f6f37ca.mp3",
+"d": 4.52,
+"m": [
+[
+3,
+1.34
+]
+]
+},
+"Nhét vào là thấy xuôi ngay: tặng sách cho thư viện.": {
+"f": "anh/6f875b6a5e.mp3",
+"d": 2.83,
+"m": []
+},
+"Đem học sinh đi tặng thư viện à? Em nhét thử chữ khác xem.": {
+"f": "anh/13feaf5d0e.mp3",
+"d": 3.38,
+"m": [
+[
+8,
+2.08
+]
+]
+},
+"Trong câu chỉ có một thầy giáo thôi, mà [them] là nhiều. Em nhìn lại câu trước nhé.": {
+"f": "anh/ee07505cf3.mp3",
+"d": 4.77,
+"m": [
+[
+12,
+3.5
+]
+]
+},
+"Giờ sang kiểu hỏi thứ hai: cả bài nói về chuyện gì. Ý chính như cái ô to, phải che được hết mọi câu, không để câu nào ướt.": {
+"f": "anh/2afef1d2f6.mp3",
+"d": 7.36,
+"m": [
+[
+12,
+3.59
+]
+]
+},
+"Đáp án nhiễu hay có hai kiểu: ô bé quá, chỉ che được một câu, hoặc ô rộng quá, che sang cả nhà hàng xóm.": {
+"f": "anh/11bbb92e34.mp3",
+"d": 6.67,
+"m": []
+},
+"Trong đề, câu hỏi ý chính viết thế này. Em nghe rồi nói theo cho quen mặt.": {
+"f": "anh/6f2ec78a18.mp3",
+"d": 4.55,
+"m": [
+[
+9,
+3.01
+]
+]
+},
+"Em chọn tên cho đoạn này nhé. Cái ô nào che được cả ba câu?": {
+"f": "anh/fd834cff28.mp3",
+"d": 3.74,
+"m": [
+[
+7,
+2.17
+]
+]
+},
+"Ô vừa đẹp! Chạy, bơi, đá bóng đều chui lọt vào dưới một cái tên.": {
+"f": "anh/872a5bd118.mp3",
+"d": 4.29,
+"m": [
+[
+3,
+1.25
+]
+]
+},
+"Che được cả ba câu rồi. [Sporty] là mê thể thao.": {
+"f": "anh/ea90b92845.mp3",
+"d": 3.27,
+"m": [
+[
+6,
+1.9
+]
+]
+},
+"Ô này che được câu cuối thôi, còn chạy với bơi thì ướt hết.": {
+"f": "anh/f7c643a1dc.mp3",
+"d": 3.23,
+"m": []
+},
+"Ô này rộng quá, che sang tất cả người già trên đời rồi.": {
+"f": "anh/7d585cd91e.mp3",
+"d": 3.22,
+"m": []
+},
+"Tìm ý chính ở đâu cho nhanh? Em đọc câu đầu mỗi đoạn, rồi để ý chữ nào được nhắc đi nhắc lại nhiều nhất.": {
+"f": "anh/bab417263e.mp3",
+"d": 6.43,
+"m": [
+[
+7,
+2.3
+]
+]
+},
+"Từ đó bà kể chuyện, cứ tới chữ nó là bà dừng lại chỉ tay vào từng con. Còn em, vào bài thì làm thế này nhé.": {
+"f": "anh/a5be84b04c.mp3",
+"d": 6.63,
+"m": [
+[
+18,
+4.55
+]
+]
+},
+"Chào em! Bà bổ sầu riêng, hỏi: đứa nào không ăn thì giơ tay. Nam nghe hụt chữ không, giơ tay nhanh nhất nhà! Thế là Nam ngồi nhìn cả nhà ăn.": {
+"f": "anh/27af793291.mp3",
+"d": 8.7,
+"m": [
+[
+2,
+0.98
+],
+[
+14,
+4.43
+],
+[
+24,
+7.23
+]
+]
+},
+"Đề đọc hiểu cũng có câu hỏi như bà. Chữ [NOT] được viết hoa đấy, thế mà vẫn khối bạn đọc hụt.": {
+"f": "anh/e6883354af.mp3",
+"d": 5.52,
+"m": [
+[
+9,
+2.47
+]
+]
+},
+"Em chọn con nào?": {
+"f": "anh/2718e55c53.mp3",
+"d": 0.95,
+"m": []
+},
+"Ôi, Mai có chó mà. Em cũng vừa giơ tay như Nam rồi! Câu hỏi là Mai không có con gì.": {
+"f": "anh/a540b72c6b.mp3",
+"d": 5.82,
+"m": [
+[
+5,
+2.25
+],
+[
+13,
+4.35
+]
+]
+},
+"Không bị hụt chữ nào. Mai có mèo, chó, chim, còn ngựa thì không.": {
+"f": "anh/84f862a222.mp3",
+"d": 3.89,
+"m": [
+[
+5,
+1.58
+]
+]
+},
+"Cách làm: đi tìm từng đáp án trong bài. Có trong bài thì gạch đi. Còn lại một cái không gạch được, chính là nó.": {
+"f": "anh/678fb0a330.mp3",
+"d": 7.25,
+"m": [
+[
+9,
+3.01
+],
+[
+15,
+4.81
+]
+]
+},
+"Có đề không viết [NOT] mà viết [EXCEPT], nghĩa là trừ ra. Cách làm vẫn y như thế.": {
+"f": "anh/c04d6713ee.mp3",
+"d": 5.24,
+"m": [
+[
+12,
+3.97
+]
+]
+},
+"Tới em. Nhớ gạch dần nhé, đừng vội giơ tay.": {
+"f": "anh/4a5eddb23f.mp3",
+"d": 2.68,
+"m": [
+[
+2,
+0.94
+]
+]
+},
+"Đáng được thưởng một múi sầu riêng! Gạch hết hai việc có trong bài, còn lại là nấu cơm.": {
+"f": "anh/0f22a625cc.mp3",
+"d": 5.04,
+"m": [
+[
+7,
+2.12
+]
+]
+},
+"Gạch dần là ra. Trong bài chẳng câu nào nói Tom nấu ăn.": {
+"f": "anh/02b8f10b84.mp3",
+"d": 3.25,
+"m": [
+[
+4,
+1.48
+]
+]
+},
+"Đá bóng có trong bài mà, phải gạch đi chứ. Câu hỏi có chữ [NOT] đấy.": {
+"f": "anh/3c336010d2.mp3",
+"d": 4.46,
+"m": [
+[
+10,
+3.26
+]
+]
+},
+"Giúp bố có trong bài mà, phải gạch đi chứ. Câu hỏi có chữ [NOT] đấy.": {
+"f": "anh/2e31082695.mp3",
+"d": 4.7,
+"m": [
+[
+10,
+3.4
+]
+]
+},
+"Giờ tới câu trả lời ngắn. Hỏi có hay không thì hỏi bằng chữ nào, đáp lại bằng chữ ấy.": {
+"f": "anh/5cbe02fd22.mp3",
+"d": 5.07,
+"m": [
+[
+6,
+1.75
+]
+]
+},
+"Còn hỏi ai, ở đâu, khi nào thì chỉ cần đưa đúng mảnh người ta hỏi, khỏi chép cả câu.": {
+"f": "anh/49551c3073.mp3",
+"d": 5.38,
+"m": []
+},
+"Em nghe hai người hỏi đáp, rồi nói theo câu đáp thôi nhé.": {
+"f": "anh/5a74cfc72f.mp3",
+"d": 3.13,
+"m": []
+},
+"Chỗ này nhiều bạn mất điểm oan. Bài kể bằng [I], [my], nhưng mình trả lời về bạn ấy, nên phải đổi thành [she], [her].": {
+"f": "anh/1276610a9c.mp3",
+"d": 6.6,
+"m": [
+[
+7,
+1.98
+]
+]
+},
+"Em trả lời giúp cô câu này.": {
+"f": "anh/ac5fe69772.mp3",
+"d": 1.39,
+"m": []
+},
+"Đổi ngôi khéo quá! Chú của Ben chứ có phải chú của em đâu.": {
+"f": "anh/da2f68d7f8.mp3",
+"d": 3.46,
+"m": [
+[
+4,
+1.59
+]
+]
+},
+"Đúng người rồi. [My] trong lời Ben thì ra ngoài thành [his].": {
+"f": "anh/650a1316bf.mp3",
+"d": 3.03,
+"m": [
+[
+3,
+1.31
+]
+]
+},
+"[My uncle] là chú của ai? Em trả lời thế, cô lại tưởng là chú của em.": {
+"f": "anh/a5745be417.mp3",
+"d": 3.96,
+"m": [
+[
+6,
+1.92
+]
+]
+},
+"Câu hỏi mở bằng [Who], hỏi ai cơ. Đáp có hay không là lạc rồi.": {
+"f": "anh/e5bf3fb9ee.mp3",
+"d": 3.92,
+"m": [
+[
+8,
+2.56
+]
+]
+},
+"Lần sau bà hỏi, Nam đợi nghe hết câu, đếm đủ từng chữ, rồi mới giơ tay. Được hẳn hai múi! Em cũng thế nhé.": {
+"f": "anh/fd4dd40c71.mp3",
+"d": 7.02,
+"m": [
+[
+17,
+4.94
+],
+[
+21,
+6.3
+]
+]
+},
+"Chào em! Nam đọc truyện trinh thám, gặp chữ lạ nào cũng dừng lại tra. Tới lúc biết ai là trộm thì Nam quên mất nhà ai bị mất đồ!": {
+"f": "anh/ecd308d496.mp3",
+"d": 7.67,
+"m": [
+[
+2,
+1.07
+],
+[
+15,
+4.84
+]
+]
+},
+"Gặp chữ lạ đừng dừng vội, nhìn quanh nó đã. Chữ in đậm này em chưa học, nhưng cứ đọc hết câu xem.": {
+"f": "anh/e8542dcdc7.mp3",
+"d": 6.22,
+"m": [
+[
+10,
+3.18
+]
+]
+},
+"Đoán xem, cậu bé ấy đang thế nào?": {
+"f": "anh/505ecca3f3.mp3",
+"d": 2.38,
+"m": []
+},
+"Đúng rồi đấy! Bốn bát mì mách em chứ có từ điển nào đâu.": {
+"f": "anh/6506ffcee7.mp3",
+"d": 3.45,
+"m": [
+[
+3,
+1.25
+]
+]
+},
+"Buồn ngủ thì đi ngủ, ai lại ăn tận bốn bát mì. Cậu ấy đói cồn cào đấy.": {
+"f": "anh/1f8dd55a67.mp3",
+"d": 4.47,
+"m": [
+[
+12,
+3.28
+]
+]
+},
+"Manh mối thứ nhất là [so] và [because]. Cái này sinh ra cái kia, biết một bên là đoán được bên còn lại.": {
+"f": "anh/410762bd03.mp3",
+"d": 6.15,
+"m": [
+[
+8,
+2.64
+]
+]
+},
+"Manh mối thứ hai là [but]. Hai bên ngược nhau, nên chữ lạ trái nghĩa với bên kia.": {
+"f": "anh/701cb3aabc.mp3",
+"d": 4.78,
+"m": [
+[
+6,
+1.87
+]
+]
+},
+"Có lúc người viết giảng luôn cho mình, ngay sau dấu phẩy. Có lúc chữ lạ lại mang cái đuôi quen, như [less] là không có.": {
+"f": "anh/ff0ae9b12b.mp3",
+"d": 6.87,
+"m": [
+[
+12,
+3.56
+]
+]
+},
+"Em nghe rồi nói theo hai câu này, vừa nói vừa nhớ manh mối nằm ở chữ nào.": {
+"f": "anh/1de617815c.mp3",
+"d": 4.14,
+"m": []
+},
+"Tới em. Chữ in đậm gần nghĩa nhất với chữ nào?": {
+"f": "anh/23c71422dd.mp3",
+"d": 2.74,
+"m": [
+[
+2,
+0.93
+]
+]
+},
+"Thám tử giỏi! Bốn người khiêng một con cá thì phải to cỡ nào chứ.": {
+"f": "anh/d5dd735db4.mp3",
+"d": 3.56,
+"m": [
+[
+3,
+1.19
+]
+]
+},
+"Bốn người khiêng mách hết rồi. [Huge] là to khổng lồ.": {
+"f": "anh/a1a3e45271.mp3",
+"d": 3.08,
+"m": [
+[
+6,
+1.89
+]
+]
+},
+"Cá già thì sao phải bốn người khiêng? Manh mối nằm ở con số ấy.": {
+"f": "anh/b810f6b033.mp3",
+"d": 3.71,
+"m": [
+[
+8,
+2.38
+]
+]
+},
+"Cá bé tí thì một ngón tay cũng xách được, cần gì bốn người.": {
+"f": "anh/04ca67208a.mp3",
+"d": 3.42,
+"m": []
+},
+"Đề hay hỏi hai kiểu, chỉ khác nhau đúng một chữ viết hoa. Đọc hụt chữ ấy là chọn ngược.": {
+"f": "anh/6023952a38.mp3",
+"d": 5.01,
+"m": [
+[
+13,
+3.71
+]
+]
+},
+"Câu này hỏi trái nghĩa nhé. Đoán nghĩa trước, rồi mới lật ngược lại.": {
+"f": "anh/d7431c702f.mp3",
+"d": 3.94,
+"m": [
+[
+6,
+1.86
+]
+]
+},
+"Lật ngược rất gọn! Không nghe thấy là vì giọng nhỏ quá, trái lại là to.": {
+"f": "anh/929a942a01.mp3",
+"d": 4.02,
+"m": [
+[
+4,
+1.44
+]
+]
+},
+"Đúng chiều rồi. Giọng nhỏ thì trái nghĩa là giọng to.": {
+"f": "anh/217d0d23c6.mp3",
+"d": 3.05,
+"m": [
+[
+3,
+1.33
+]
+]
+},
+"Khẽ là gần nghĩa đấy. Nhưng đề viết hoa chữ gì nhỉ?": {
+"f": "anh/56498461a1.mp3",
+"d": 3.0,
+"m": [
+[
+5,
+1.63
+]
+]
+},
+"Hay hay dở thì liên quan gì tới chuyện không nghe thấy?": {
+"f": "anh/85b3d7ab2c.mp3",
+"d": 2.41,
+"m": []
+},
+"Lỗi hay gặp: chọn chữ hay đi cùng, chứ không phải chữ cùng nghĩa. Bác sĩ với bệnh viện đi cùng nhau, mà có phải là một đâu.": {
+"f": "anh/6a3e816bf8.mp3",
+"d": 7.49,
+"m": [
+[
+14,
+4.36
+]
+]
+},
+"Chào em! Nam gửi cho Tom lá thư đúng một câu: chụp ảnh con mèo gửi ngay! Tom hoảng quá, tưởng có kẻ định bắt mèo, đem giấu nó xuống gầm giường.": {
+"f": "anh/44f26f6b42.mp3",
+"d": 9.06,
+"m": [
+[
+2,
+1.05
+],
+[
+17,
+5.0
+]
+]
+},
+"Thật ra Nam chỉ nhớ con mèo thôi. Em đọc lá thư Nam viết lại, xem khác lá cũ ở đâu nhé.": {
+"f": "anh/b2db336aa1.mp3",
+"d": 5.97,
+"m": [
+[
+8,
+2.55
+]
+]
+},
+"Theo em, lá sau hơn lá trước ở chỗ nào?": {
+"f": "anh/7d0d00925d.mp3",
+"d": 2.81,
+"m": []
+},
+"Đúng rồi. Vẫn là xin ảnh mèo, mà có chào hỏi thì Tom biết ngay là bạn mình.": {
+"f": "anh/0b6488bd60.mp3",
+"d": 4.6,
+"m": [
+[
+2,
+0.98
+]
+]
+},
+"Em nhìn kĩ mà xem, toàn chữ dễ thôi. Cái hơn là có chào, có hỏi thăm, có kí tên.": {
+"f": "anh/6734856ebf.mp3",
+"d": 5.37,
+"m": [
+[
+9,
+3.04
+]
+]
+},
+"Thư gửi bạn có năm phần, em đếm trên năm ngón tay cho dễ nhớ: chào, hỏi thăm, kể, hẹn, kí tên. Gập hết năm ngón là đủ một lá thư.": {
+"f": "anh/7afc2b9e85.mp3",
+"d": 8.36,
+"m": [
+[
+22,
+5.57
+]
+]
+},
+"Ngón đầu và ngón cuối viết theo khuôn. Hai chỗ này đều có dấu phẩy, rồi xuống dòng.": {
+"f": "anh/bb44590710.mp3",
+"d": 5.16,
+"m": [
+[
+8,
+2.54
+]
+]
+},
+"Hỏi thăm và hẹn thì có mấy câu dùng được cho mọi lá thư. Thuộc sẵn là khỏi bí.": {
+"f": "anh/ce23f06227.mp3",
+"d": 4.57,
+"m": [
+[
+14,
+3.48
+]
+]
+},
+"Em nghe rồi nói theo, câu đầu để hỏi thăm, câu sau để hẹn.": {
+"f": "anh/4b26d9cd9f.mp3",
+"d": 3.73,
+"m": []
+},
+"Ngón dài nhất là phần kể. Em chọn đúng một chuyện, viết ba, bốn câu. Chuyện đã qua thì động từ phải mặc áo cũ.": {
+"f": "anh/495e76f462.mp3",
+"d": 6.61,
+"m": [
+[
+6,
+1.86
+],
+[
+15,
+4.63
+]
+]
+},
+"Tới em. Lan đã kể xong chuyện, sắp kí tên. Câu nào hợp vào chỗ trống?": {
+"f": "anh/51cb57db12.mp3",
+"d": 5.14,
+"m": [
+[
+2,
+1.0
+],
+[
+10,
+3.89
+]
+]
+},
+"Gập đủ năm ngón rồi! Trước khi kí tên thì hẹn bạn một câu, thế là có thư sau.": {
+"f": "anh/90f9ceec16.mp3",
+"d": 4.69,
+"m": [
+[
+5,
+1.53
+]
+]
+},
+"Đúng chỗ của phần hẹn. Rủ bạn đến chơi là một lời hẹn rất vui.": {
+"f": "anh/1643fc20f3.mp3",
+"d": 3.79,
+"m": [
+[
+5,
+1.78
+]
+]
+},
+"Ngón đầu tiên cơ mà! Kể xong rồi mới chào thì bạn cười mất.": {
+"f": "anh/2f8f572d5b.mp3",
+"d": 3.28,
+"m": [
+[
+5,
+1.53
+]
+]
+},
+"Câu hỏi thăm nằm ngay sau lời chào cơ. Giờ sắp hết thư rồi, em hẹn bạn đi.": {
+"f": "anh/a3c23f97f9.mp3",
+"d": 4.49,
+"m": [
+[
+9,
+2.34
+]
+]
+},
+"Lỗi hay gặp: xếp chữ theo tiếng mình. Mình nói rất nhớ bạn, còn tiếng Anh để cái rất ấy xuống cuối câu.": {
+"f": "anh/97e3726254.mp3",
+"d": 6.26,
+"m": [
+[
+8,
+2.91
+]
+]
+},
+"Em điền giúp Lan chữ này. Nhớ nhìn mốc giờ.": {
+"f": "anh/d264969f84.mp3",
+"d": 2.76,
+"m": [
+[
+6,
+1.84
+]
+]
+},
+"Áo cũ mặc vừa in! Có [yesterday] thì [get] đổi thành [got].": {
+"f": "anh/973d5b3250.mp3",
+"d": 3.11,
+"m": [
+[
+5,
+1.49
+]
+]
+},
+"Đúng áo rồi. Chuyện hôm qua thì là [got].": {
+"f": "anh/9d01155494.mp3",
+"d": 2.49,
+"m": [
+[
+3,
+1.32
+]
+]
+},
+"Mốc giờ là [yesterday]. Chữ này đang mặc áo của chuyện hằng ngày đấy.": {
+"f": "anh/c603a6da3a.mp3",
+"d": 3.7,
+"m": [
+[
+4,
+1.83
+]
+]
+},
+"Đuôi [s] là để cho [he], [she] và chuyện hằng ngày. Còn đây là chuyện hôm qua của [I].": {
+"f": "anh/da870f253a.mp3",
+"d": 5.08,
+"m": [
+[
+11,
+3.57
+]
+]
+},
+"Đừng kể tám chuyện một lúc, Tom sẽ chẳng nhớ chuyện nào. Một chuyện thôi, nhưng có ai, ở đâu, làm gì, vui thế nào.": {
+"f": "anh/7e58eeb1d9.mp3",
+"d": 6.84,
+"m": [
+[
+12,
+3.57
+]
+]
+},
+"Nhận lá thư mới, Tom gửi liền ba tấm ảnh, tấm nào con mèo cũng lườm Nam. Giờ tới lượt em viết một lá thật nhé.": {
+"f": "anh/5d9e8349a1.mp3",
+"d": 6.67,
+"m": [
+[
+17,
+4.99
+]
+]
+},
+"Chào em! Đề bảo viết về sở thích. Lan viết: tôi thích nấu ăn, tôi rất thích nấu ăn, tôi thích nấu ăn lắm. Con vẹt nhà Lan nghe xong thuộc luôn!": {
+"f": "anh/b686d64bc8.mp3",
+"d": 8.53,
+"m": [
+[
+2,
+1.06
+],
+[
+8,
+2.9
+],
+[
+24,
+6.9
+]
+]
+},
+"Hai bên đều có ba câu. Em đọc thử, xem bên nào cho mình biết nhiều chuyện hơn.": {
+"f": "anh/21074cead1.mp3",
+"d": 4.77,
+"m": [
+[
+6,
+1.86
+]
+]
+},
+"Bên nào kể được nhiều hơn?": {
+"f": "anh/8c6b4d5ffa.mp3",
+"d": 1.27,
+"m": []
+},
+"Bên trái nói đi nói lại một điều, y như con vẹt. Bên phải mới có thêm ai, lúc nào, nấu món gì.": {
+"f": "anh/1ff20166d2.mp3",
+"d": 5.77,
+"m": [
+[
+12,
+3.28
+]
+]
+},
+"Đúng rồi. Mỗi câu thêm một điều mới: với ai, lúc nào, nấu món gì.": {
+"f": "anh/1bc5e1a49d.mp3",
+"d": 4.47,
+"m": [
+[
+2,
+0.99
+]
+]
+},
+"Bí thì em tự hỏi mình bốn câu. Trả lời hết bốn câu là gần xong cả đoạn văn rồi.": {
+"f": "anh/7c63b50dca.mp3",
+"d": 4.58,
+"m": [
+[
+8,
+2.21
+]
+]
+},
+"Câu mở đầu thì dễ nhất: mượn luôn chữ trong đề. Đề có chữ gì, mình dùng lại chữ ấy.": {
+"f": "anh/de66a62355.mp3",
+"d": 5.53,
+"m": [
+[
+11,
+3.27
+]
+]
+},
+"Kể thói quen thì dùng hiện tại đơn, thêm mấy chữ chỉ bao lâu một lần. Nhắc tới mẹ, tới bạn thì động từ nhớ đeo [s].": {
+"f": "anh/44c214888c.mp3",
+"d": 6.92,
+"m": [
+[
+16,
+4.3
+]
+]
+},
+"Em nghe rồi nói theo. Câu sau có chữ [because], chính là câu trả lời cho [Why].": {
+"f": "anh/400111d1d8.mp3",
+"d": 4.9,
+"m": [
+[
+5,
+1.8
+]
+]
+},
+"Đoạn này còn thiếu câu trả lời cho [Why]. Em chọn giúp Lan nhé.": {
+"f": "anh/a81801997f.mp3",
+"d": 3.39,
+"m": [
+[
+9,
+2.4
+]
+]
+},
+"Có lí do hẳn hoi rồi, không còn là con vẹt nữa nhé!": {
+"f": "anh/7ae9cc720d.mp3",
+"d": 2.98,
+"m": []
+},
+"Đúng câu trả lời cho [Why]. Chữ [because] mách mình đấy.": {
+"f": "anh/6215cc9daf.mp3",
+"d": 3.12,
+"m": [
+[
+6,
+1.78
+]
+]
+},
+"Câu này trả lời lúc nào, tức là [When]. Còn vì sao thích thì chưa thấy.": {
+"f": "anh/9e8cbc8f6d.mp3",
+"d": 4.34,
+"m": [
+[
+9,
+2.81
+]
+]
+},
+"Tên của chị thì ai cũng muốn biết, nhưng có phải lí do Lan thích múa không?": {
+"f": "anh/a94ec5e1eb.mp3",
+"d": 3.9,
+"m": []
+},
+"Đề đòi sáu mươi chữ thì đừng ngồi đếm từng chữ. Mỗi câu chừng mười chữ, vậy viết sáu, bảy câu là vừa.": {
+"f": "anh/d6101bc535.mp3",
+"d": 5.89,
+"m": [
+[
+11,
+2.84
+]
+]
+},
+"Lỗi hay gặp là đang kể chuyện này lại nhảy sang chuyện khác. Câu nào không nói về sở thích của mình thì bỏ đi.": {
+"f": "anh/6fb58fca10.mp3",
+"d": 5.93,
+"m": [
+[
+13,
+3.68
+]
+]
+},
+"Em bắt giúp cô câu đi lạc trong đoạn này.": {
+"f": "anh/a6afa589c3.mp3",
+"d": 1.98,
+"m": []
+},
+"Tóm gọn! Đang câu cá bên sông mà cái điện thoại rơi ở đâu xuống thế này.": {
+"f": "anh/24c9c1b57a.mp3",
+"d": 3.88,
+"m": [
+[
+2,
+1.05
+]
+]
+},
+"Đúng câu lạc rồi. Bỏ nó đi, đoạn văn liền mạch ngay.": {
+"f": "anh/12499e78c6.mp3",
+"d": 3.79,
+"m": [
+[
+4,
+1.6
+]
+]
+},
+"Câu này kể đi câu ở đâu, vẫn đúng chuyện mà.": {
+"f": "anh/fa89f1780c.mp3",
+"d": 2.71,
+"m": []
+},
+"Câu này kể mang cá về, vẫn đúng chuyện mà.": {
+"f": "anh/575fafc319.mp3",
+"d": 2.54,
+"m": []
+},
+"Câu cuối đừng bỏ lửng. Nói nó làm em thấy thế nào, hoặc sắp tới em muốn làm gì với nó.": {
+"f": "anh/0215a2ac76.mp3",
+"d": 5.21,
+"m": [
+[
+5,
+1.64
+]
+]
+},
+"Lan viết lại, có bà dì, có món canh cá, có cả lần cháy nồi. Con vẹt nghe xong im luôn, dài quá nó chưa thuộc! Tới em nhé.": {
+"f": "anh/0355e0cc81.mp3",
+"d": 8.73,
+"m": [
+[
+15,
+5.12
+],
+[
+26,
+8.14
+]
+]
+},
+"Chào em! Nam xin bố mua điện thoại, viết hẳn một bài: điện thoại tốt, điện thoại xấu, hết. Bố đọc xong hỏi: thế là con muốn mua, hay không muốn mua?": {
+"f": "anh/c32b00dbca.mp3",
+"d": 9.59,
+"m": [
+[
+2,
+1.06
+],
+[
+19,
+6.18
+]
+]
+},
+"Bài của Nam chưa có lí lẽ nào cả. Em đọc bốn câu này, xem mỗi câu đang làm việc gì.": {
+"f": "anh/b4861d5541.mp3",
+"d": 5.15,
+"m": [
+[
+9,
+2.4
+]
+]
+},
+"Câu có chữ [For example] làm việc gì?": {
+"f": "anh/9613fc6ce4.mp3",
+"d": 2.1,
+"m": []
+},
+"Đúng rồi. Nói suông thì khó tin, có con chó thật sủa thật thì người ta tin ngay.": {
+"f": "anh/9508c30a88.mp3",
+"d": 4.8,
+"m": [
+[
+2,
+1.08
+]
+]
+},
+"Chốt lại là việc của câu cuối, có chữ [So]. Còn câu này kể một ví dụ thật cho người ta tin.": {
+"f": "anh/fee262594c.mp3",
+"d": 5.37,
+"m": [
+[
+10,
+3.16
+]
+]
+},
+"Bốn việc ấy gọi là Ý, Lí, Ví, Kết. Mỗi việc có một chữ mở đầu, em cứ thế mà bám.": {
+"f": "anh/b57839b8ee.mp3",
+"d": 5.46,
+"m": [
+[
+9,
+2.61
+]
+]
+},
+"Đề hỏi cả lợi lẫn hại thì đi hai vòng: một vòng lợi, một vòng hại. Muốn quay đầu thì dùng chữ [However], tức là tuy nhiên.": {
+"f": "anh/948cb85a6a.mp3",
+"d": 7.58,
+"m": [
+[
+16,
+4.69
+]
+]
+},
+"Đừng viết ngay. Kẻ hai cột, mỗi cột ghi vài chữ đã. Có cái này trước mặt thì viết không sợ bí.": {
+"f": "anh/f8684c980f.mp3",
+"d": 6.03,
+"m": [
+[
+3,
+1.29
+],
+[
+12,
+4.09
+]
+]
+},
+"Em nghe rồi nói theo hai câu này. Nhớ nghỉ một chút ở dấu phẩy.": {
+"f": "anh/639c2716ac.mp3",
+"d": 3.54,
+"m": [
+[
+8,
+2.14
+]
+]
+},
+"Tới em. Hai câu này cùng khen, hay một khen một chê?": {
+"f": "anh/8c19ec4cc0.mp3",
+"d": 3.45,
+"m": [
+[
+2,
+0.99
+]
+]
+},
+"Quay đầu rất ngọt! Đang khen rẻ mà chuyển sang chê chậm thì phải có [However].": {
+"f": "anh/426535cbe7.mp3",
+"d": 4.7,
+"m": [
+[
+4,
+1.41
+]
+]
+},
+"Đúng chữ rồi. Hai câu ngược chiều thì nối bằng [However].": {
+"f": "anh/ba639ef32d.mp3",
+"d": 3.17,
+"m": [
+[
+3,
+1.35
+]
+]
+},
+"Xe chậm có phải là ví dụ của chuyện xe rẻ không?": {
+"f": "anh/da1038ec03.mp3",
+"d": 2.56,
+"m": []
+},
+"Xe rẻ nên xe chậm à? Hai câu này ngược chiều nhau cơ.": {
+"f": "anh/1550e175cd.mp3",
+"d": 3.39,
+"m": [
+[
+6,
+1.92
+]
+]
+},
+"Lỗi thứ nhất: ví dụ chẳng dính gì tới lí do. Lí nói chó là bạn tốt, mà ví dụ lại kể màu lông.": {
+"f": "anh/a12cdf06ea.mp3",
+"d": 6.24,
+"m": [
+[
+11,
+3.25
+]
+]
+},
+"Em chọn ví dụ khớp với lí này nhé.": {
+"f": "anh/4fb3ecd952.mp3",
+"d": 1.74,
+"m": []
+},
+"Ông mà đọc được chắc cười tít mắt. Ví dụ nói đúng chuyện sức khoẻ.": {
+"f": "anh/9fd817fdfc.mp3",
+"d": 3.71,
+"m": [
+[
+8,
+2.23
+]
+]
+},
+"Khớp rồi. Lí nói sức khoẻ, ví dụ cũng phải có người khoẻ.": {
+"f": "anh/3bccc986ce.mp3",
+"d": 3.84,
+"m": [
+[
+2,
+1.01
+]
+]
+},
+"Giày đỏ thì đẹp đấy, nhưng có nói gì tới sức khoẻ đâu.": {
+"f": "anh/2d614ef642.mp3",
+"d": 3.19,
+"m": []
+},
+"Xe buýt đông là chuyện khác rồi. Lí đang nói sức khoẻ cơ mà.": {
+"f": "anh/ec6de37e43.mp3",
+"d": 3.54,
+"m": [
+[
+7,
+2.12
+]
+]
+},
+"Lỗi thứ hai: để [because] đứng một mình một câu. Nó phải bám vào câu trước, không có dấu chấm ở giữa.": {
+"f": "anh/f43a809f96.mp3",
+"d": 6.04,
+"m": [
+[
+10,
+3.22
+]
+]
+},
+"Câu kết đừng nói nước đôi như Nam. Phải cho người ta biết rốt cuộc nên làm gì.": {
+"f": "anh/c44b46194b.mp3",
+"d": 4.24,
+"m": [
+[
+8,
+2.26
+]
+]
+},
+"Nam viết lại đủ hai vòng, có ví dụ, có câu chốt. Bố gật gù: có lí, bố mua, nhưng mỗi ngày một tiếng nhé! Tới lượt em thuyết phục.": {
+"f": "anh/315ffc3b48.mp3",
+"d": 8.61,
+"m": [
+[
+12,
+3.75
+],
+[
+25,
+7.7
+]
+]
+},
+"Chào em! Nhà có cỗ, Nam ngồi ngay cạnh nồi canh, chén liền bốn bát, no căng bụng. Đúng lúc ấy mẹ bưng đĩa gà rán ra!": {
+"f": "anh/2f41a1599d.mp3",
+"d": 7.77,
+"m": [
+[
+2,
+1.09
+],
+[
+18,
+5.95
+]
+]
+},
+"Làm bài kiểm tra cũng như ăn cỗ, phải ngó hết mâm rồi mới gắp. Em xem tình huống này: chỉ còn từng ấy phút, mà còn hai việc chưa làm.": {
+"f": "anh/db2bb42fa2.mp3",
+"d": 8.27,
+"m": [
+[
+15,
+4.13
+]
+]
+},
+"Em làm việc nào trước?": {
+"f": "anh/0e491c4b32.mp3",
+"d": 1.04,
+"m": []
+},
+"Đúng rồi, gà rán trước đã! Đoạn văn nhiều điểm gấp mười lần câu kia.": {
+"f": "anh/3f58ae06b8.mp3",
+"d": 4.36,
+"m": [
+[
+6,
+2.46
+]
+]
+},
+"Khoan, đấy là bát canh đấy! Đoạn văn nhiều điểm gấp mười lần, phải để giờ cho nó trước.": {
+"f": "anh/378e65adc7.mp3",
+"d": 5.73,
+"m": [
+[
+6,
+2.56
+]
+]
+},
+"Vậy phút đầu tiên đừng đặt bút vội. Lật xem đề có mấy phần, phần nào nhiều điểm, rồi ghi giờ ra lề. Đề một tiếng thì chia chừng thế này.": {
+"f": "anh/71867f2a73.mp3",
+"d": 8.02,
+"m": [
+[
+8,
+2.3
+],
+[
+23,
+6.44
+]
+]
+},
+"Rồi em đi ba lượt. Lượt một làm câu chắc ăn, câu nào nghĩ quá một phút thì đánh dấu sao, đi tiếp. Lượt hai quay lại chỗ có sao. Lượt ba soát.": {
+"f": "anh/75935c7e8e.mp3",
+"d": 8.94,
+"m": [
+[
+5,
+1.68
+],
+[
+23,
+6.17
+],
+[
+30,
+8.18
+]
+]
+},
+"Giờ tới lệnh của đề. Lệnh viết bằng tiếng Anh, hiểu nhầm lệnh thì giỏi mấy cũng mất điểm. Mấy chữ này đề nào cũng có.": {
+"f": "anh/269907cac2.mp3",
+"d": 6.9,
+"m": [
+[
+5,
+1.68
+],
+[
+19,
+5.51
+]
+]
+},
+"Em nghe rồi nói theo hai câu lệnh. Câu sau hay làm nhiều bạn mất điểm oan nhất.": {
+"f": "anh/c54932de49.mp3",
+"d": 4.15,
+"m": [
+[
+8,
+2.21
+]
+]
+},
+"Câu ấy nghĩa là viết nhiều nhất hai từ. Viết hẳn một câu đầy đủ, đúng ngữ pháp, vẫn không được điểm.": {
+"f": "anh/921c33edd4.mp3",
+"d": 5.9,
+"m": [
+[
+9,
+2.4
+]
+]
+},
+"Em thử nhé. Nhớ đếm từ trước khi chọn.": {
+"f": "anh/b6ab3ce087.mp3",
+"d": 2.44,
+"m": [
+[
+3,
+1.25
+]
+]
+},
+"Vừa khít hai từ! Đề bảo ngắn thì mình ngắn, đỡ cả mỏi tay.": {
+"f": "anh/d37d42a5da.mp3",
+"d": 3.82,
+"m": [
+[
+4,
+1.42
+]
+]
+},
+"Đúng lệnh rồi. Hai từ, đủ ý, thế là ăn điểm.": {
+"f": "anh/dcf3b9e807.mp3",
+"d": 2.93,
+"m": [
+[
+3,
+1.18
+]
+]
+},
+"Câu này đúng ngữ pháp, nhưng đếm thử xem mấy từ? Lệnh cho nhiều nhất là hai thôi.": {
+"f": "anh/8a4bbb167b.mp3",
+"d": 4.71,
+"m": [
+[
+11,
+3.33
+]
+]
+},
+"Đếm thử xem mấy từ? Lệnh cho nhiều nhất là hai thôi.": {
+"f": "anh/03db3e3c3c.mp3",
+"d": 3.07,
+"m": [
+[
+5,
+1.66
+]
+]
+},
+"Còn lệnh viết lại câu thì nhớ hai điều: nghĩa phải y như câu cũ, và chữ người ta cho sẵn thì để nguyên, không được đổi.": {
+"f": "anh/b8067a02f7.mp3",
+"d": 6.9,
+"m": []
+},
+"Lỗi đáng tiếc nhất là để trống câu chọn đáp án. Bí thì gạch cái chắc chắn sai đi, rồi chọn một trong mấy cái còn lại.": {
+"f": "anh/0a59eee594.mp3",
+"d": 6.41,
+"m": [
+[
+11,
+2.83
+]
+]
+},
+"Tới em. Đang ở lượt một, có một câu nghĩ mãi hơn một phút vẫn chưa ra. Em làm gì?": {
+"f": "anh/b4fe3ddf15.mp3",
+"d": 5.51,
+"m": [
+[
+2,
+0.98
+],
+[
+17,
+4.84
+]
+]
+},
+"Khôn như người ngó hết mâm cỗ! Gà rán vẫn đang đợi ở mấy câu sau.": {
+"f": "anh/f32c795d62.mp3",
+"d": 3.62,
+"m": [
+[
+7,
+1.93
+]
+]
+},
+"Đúng cách rồi. Có dấu sao thì lát nữa tìm lại rất nhanh.": {
+"f": "anh/b65176c2c1.mp3",
+"d": 3.3,
+"m": [
+[
+3,
+1.29
+]
+]
+},
+"Coi chừng, no canh rồi đấy! Ngồi nghĩ mãi thì mấy câu dễ phía sau ai làm?": {
+"f": "anh/0e2bcc7686.mp3",
+"d": 4.43,
+"m": [
+[
+6,
+2.31
+]
+]
+},
+"Bỏ trống là chắc chắn không có điểm. Còn giờ thì phải quay lại chứ.": {
+"f": "anh/d261ad79de.mp3",
+"d": 3.71,
+"m": [
+[
+8,
+2.3
+]
+]
+},
+"Bữa cỗ sau, Nam đi một vòng quanh mâm, ngó hết các món, rồi mới ngồi xuống cạnh đĩa gà. Em cũng làm bài như thế nhé.": {
+"f": "anh/024a6da80d.mp3",
+"d": 7.39,
+"m": [
+[
+20,
+6.1
+]
+]
+},
+"Chào em! Sáng nào ra cửa mẹ cũng soát Nam: mũ, áo, cặp, giày. Hôm mẹ bận, Nam tự đi. Tới lớp cúi xuống mới thấy: một chân giày, một chân dép!": {
+"f": "anh/d47d96b77d.mp3",
+"d": 11.05,
+"m": [
+[
+2,
+1.08
+],
+[
+14,
+4.74
+],
+[
+20,
+6.83
+]
+]
+},
+"Bài viết cũng phải soát trước khi ra khỏi cửa. Đoạn này có đúng bốn lỗi, em đọc một lượt xem bắt được mấy lỗi.": {
+"f": "anh/553691dc0f.mp3",
+"d": 6.11,
+"m": [
+[
+10,
+2.74
+]
+]
+},
+"Em bắt được đủ bốn chưa?": {
+"f": "anh/4188ac6f27.mp3",
+"d": 1.24,
+"m": []
+},
+"Mắt tinh thật! Nhưng bài dài thì đọc một lượt dễ sót lắm, nên mình cứ soát từng thứ một cho chắc.": {
+"f": "anh/784d2d1ac6.mp3",
+"d": 5.69,
+"m": [
+[
+3,
+1.3
+]
+]
+},
+"Ai đọc một lượt cũng sót thế thôi. Vì vậy mình soát từng thứ một, mỗi lượt chỉ tìm một kiểu lỗi.": {
+"f": "anh/3a6f7a9ae3.mp3",
+"d": 5.63,
+"m": [
+[
+8,
+2.28
+]
+]
+},
+"Bốn lỗi ấy nằm ở bốn trạm. Bài nào cũng hay hỏng ở đúng bốn chỗ này, nên mình đi qua từng trạm.": {
+"f": "anh/2d3186342e.mp3",
+"d": 5.73,
+"m": [
+[
+7,
+2.05
+]
+]
+},
+"Trạm một là đuôi [s]. Chỉ nhìn hai chỗ thôi: động từ đi sau một người, và tên vật mà có nhiều cái.": {
+"f": "anh/8a80297759.mp3",
+"d": 6.38,
+"m": [
+[
+5,
+1.66
+]
+]
+},
+"Trạm hai là thì. Em khoanh mốc giờ trước, rồi mới nhìn sang động từ.": {
+"f": "anh/a36b913119.mp3",
+"d": 4.29,
+"m": [
+[
+4,
+1.49
+]
+]
+},
+"Tới em. Câu này sai ở trạm nào?": {
+"f": "anh/f75ed5b9b3.mp3",
+"d": 2.06,
+"m": [
+[
+2,
+0.89
+]
+]
+},
+"Chặn đúng cửa! Có [last week] thì phải là [visited]. Đuôi [s] ở đây chỉ là cái bẫy.": {
+"f": "anh/c67e753e4d.mp3",
+"d": 5.09,
+"m": [
+[
+3,
+1.21
+],
+[
+10,
+3.48
+]
+]
+},
+"Đúng trạm rồi. Khoanh [last week] là thấy ngay động từ mặc nhầm áo.": {
+"f": "anh/2972ce2153.mp3",
+"d": 3.83,
+"m": [
+[
+3,
+1.51
+]
+]
+},
+"Đuôi [s] có rồi đấy, mà vẫn sai. Em khoanh thử hai chữ đầu câu xem.": {
+"f": "anh/9044ec2192.mp3",
+"d": 4.62,
+"m": [
+[
+8,
+2.93
+]
+]
+},
+"Trước [uncle] đã có [his] rồi, trạm này qua được. Em khoanh mốc giờ xem.": {
+"f": "anh/6c3667307d.mp3",
+"d": 4.52,
+"m": [
+[
+10,
+3.45
+]
+]
+},
+"Mẹo nhỏ: soát chính tả thì đọc ngược, từ câu cuối lên câu đầu. Đọc xuôi thì mắt cứ lướt theo chuyện, không nhìn thấy chữ sai.": {
+"f": "anh/5ac9e8b020.mp3",
+"d": 7.23,
+"m": [
+[
+14,
+4.51
+]
+]
+},
+"Em bắt nốt câu này. Sai ở trạm nào?": {
+"f": "anh/ef5eff06ff.mp3",
+"d": 2.48,
+"m": [
+[
+5,
+1.52
+]
+]
+},
+"Không lọt qua mắt em được! Một học sinh thì phải là [a student].": {
+"f": "anh/95f9ed95ab.mp3",
+"d": 3.52,
+"m": [
+[
+6,
+1.76
+]
+]
+},
+"Đúng trạm rồi. Nói ai làm nghề gì, là gì, thì nhớ chữ [a].": {
+"f": "anh/e5df4cba70.mp3",
+"d": 3.76,
+"m": [
+[
+3,
+1.32
+]
+]
+},
+"Trong câu có mốc giờ nào đâu, [is] là đúng rồi. Em nhìn chữ đứng trước [student] xem.": {
+"f": "anh/2ca2a3f68f.mp3",
+"d": 5.18,
+"m": [
+[
+11,
+3.43
+]
+]
+},
+"Chữ nào cũng viết đúng cả. Em nhìn chữ đứng trước [student] xem.": {
+"f": "anh/677e5305bc.mp3",
+"d": 3.61,
+"m": [
+[
+6,
+1.85
+]
+]
+},
+"Còn một điều: chỉ sửa khi em nói được vì sao nó sai. Ngờ ngợ mà sửa bừa thì hay biến đúng thành sai.": {
+"f": "anh/230644d695.mp3",
+"d": 5.77,
+"m": [
+[
+13,
+3.59
+]
+]
+},
+"Giờ thì sáng nào Nam cũng đứng ở cửa đọc to: mũ, áo, cặp, giày, đủ! Em viết bài xong cũng đọc bốn trạm của mình nhé.": {
+"f": "anh/27031a922e.mp3",
+"d": 7.7,
+"m": [
+[
+16,
+4.66
+]
+]
+},
+"Bắt trúng rồi! Bạn ấy gọi một tiếng [Mum] là lộ hết rồi.": {
+"f": "anh/eae99e9e70.mp3",
+"d": 3.22,
+"m": [
+[
+3,
+1.24
+]
+]
+},
+"Phải rồi đấy! Có tiếng [Mum] thì chỉ có con gọi mẹ thôi.": {
+"f": "anh/f602f4085f.mp3",
+"d": 3.26,
+"m": [
+[
+3,
+1.2
+]
+]
+},
+"Không có tiếng gọi thì đã có câu quen miệng. Nghe câu nào, em đoán được hai người ấy là ai.": {
+"f": "anh/53e7fa477a.mp3",
+"d": 5.22,
+"m": [
+[
+10,
+2.56
+]
+]
+},
+"[To] là chưa tới hay đã qua? Đi giờ này là lỡ mất nửa tiếng phim.": {
+"f": "anh/0f448274a8.mp3",
+"d": 3.71,
+"m": [
+[
+7,
+1.96
+]
+]
+},
+"Còn ngày thì đọc bằng số thứ tự. Ba ngày đầu đọc khác hẳn, từ ngày bốn tới ngày hai mươi thì thêm đuôi [th].": {
+"f": "anh/a834a208bd.mp3",
+"d": 6.64,
+"m": [
+[
+8,
+2.26
+]
+]
+},
+"Gặp hai chữ giống nhau đứng liền, người Anh ít khi đọc hai lần, mà hay nói [double], tức là gấp đôi.": {
+"f": "anh/bc810b1b89.mp3",
+"d": 6.07,
+"m": []
+},
+"Có mấy chữ nhỏ mà quan trọng. [Under] là dưới, [over] là trên. Có [a.m.] là buổi sáng, có [p.m.] là chiều, là tối.": {
+"f": "anh/822df5301b.mp3",
+"d": 9.02,
+"m": [
+[
+7,
+1.95
+],
+[
+13,
+4.91
+]
+]
+},
+"Đúng rồi, người viết thường kí tên ở cuối.": {
+"f": "anh/c81822efee.mp3",
+"d": 2.42,
+"m": []
+},
+"Đúng thế. Không câu nào nói mẹ làm nghề gì, vậy là bài không nói.": {
+"f": "anh/175dd2853f.mp3",
+"d": 4.0,
+"m": [
+[
+2,
+1.08
+]
+]
+},
+"Phải đấy. Có hôm đi xe buýt thì không còn là [always] nữa.": {
+"f": "anh/c9ef37b534.mp3",
+"d": 3.17,
+"m": [
+[
+2,
+0.97
+]
+]
+},
+"Còn nếu sau chỗ trống đã có sẵn tên vật rồi, thì chỗ trống là chữ để tả vật ấy.": {
+"f": "anh/5104262b4a.mp3",
+"d": 4.68,
+"m": []
+},
+"Chữ này chỉ người giúp một tay. Đứng trước [girl] thì cần chữ để tả cơ.": {
+"f": "anh/32ab2a620f.mp3",
+"d": 3.84,
+"m": [
+[
+7,
+1.96
+]
+]
+},
+"Vá khéo quá! Mưa mà vẫn ra đá bóng, hai vế chống nhau thì là [but].": {
+"f": "anh/a9b551fe75.mp3",
+"d": 4.17,
+"m": [
+[
+3,
+1.26
+]
+]
+},
+"Trời mưa vì Nam đá bóng à? Trời có nghe lời Nam đâu!": {
+"f": "anh/44174856f9.mp3",
+"d": 3.02,
+"m": [
+[
+7,
+1.9
+]
+]
+},
+"Mưa thì phải ở trong nhà chứ. Hai vế này có thuận chiều đâu.": {
+"f": "anh/ddbffc9bd5.mp3",
+"d": 3.61,
+"m": [
+[
+7,
+2.16
+]
+]
+},
+"Em đóng vai người giới thiệu, rồi đóng luôn vai người vừa làm quen với Anna nhé. Nghe rồi nói theo.": {
+"f": "anh/b92b95e89f.mp3",
+"d": 5.41,
+"m": [
+[
+17,
+4.51
+]
+]
+},
+"Tới em. Lan khen cái váy của em, em đáp thế nào?": {
+"f": "anh/4a48616bb7.mp3",
+"d": 3.36,
+"m": [
+[
+2,
+1.0
+]
+]
+},
+"Đúng phép rồi. Không uống thì nói [No, thanks] là vừa.": {
+"f": "anh/5f5ec3768b.mp3",
+"d": 3.34,
+"m": [
+[
+3,
+1.39
+]
+]
+},
+"Em thử nhé. Bạn em than đau chân, em khuyên thế nào?": {
+"f": "anh/64a65cc539.mp3",
+"d": 3.45,
+"m": [
+[
+3,
+1.22
+]
+]
+},
+"Bạn tốt là đây! Đau chân thì khuyên đi khám, chứ không rủ đá bóng.": {
+"f": "anh/8a81316d75.mp3",
+"d": 4.27,
+"m": [
+[
+4,
+1.4
+]
+]
+},
+"Đau chân mà khen ý hay thì Mai khóc mất.": {
+"f": "anh/df9de4db5f.mp3",
+"d": 2.05,
+"m": []
+},
+"Đang đau chân mà rủ đá bóng à? Em khuyên bạn một câu xem.": {
+"f": "anh/3de44b6ba4.mp3",
+"d": 3.48,
+"m": [
+[
+8,
+2.22
+]
+]
+},
+"Lỗi hay gặp: thấy đáp án có một chữ y như trong bài là khoanh. Đáp án bé quá cũng hay có chữ y như trong bài đấy.": {
+"f": "anh/2ee2b20b47.mp3",
+"d": 6.51,
+"m": [
+[
+15,
+3.98
+]
+]
+},
+"Nam đọc lại truyện từ đầu, lần này chữ nào không cần thì bỏ qua. Mất một buổi chiều là tóm được tên trộm. Tới lượt em phá án!": {
+"f": "anh/d628ae800b.mp3",
+"d": 7.74,
+"m": [
+[
+15,
+4.36
+],
+[
+24,
+6.71
+]
+]
+},
+"Trạm ba là chữ nhỏ đứng trước tên vật. Một cái, đếm được, thì không đứng một mình. Riêng mấy cụm quen, với sữa, với cơm, thì khỏi cần.": {
+"f": "anh/001d109a53.mp3",
+"d": 8.29,
+"m": [
+[
+9,
+2.33
+],
+[
+18,
+5.06
+]
+]
+},
+"Trạm bốn là chính tả. Ba chữ này nhiều bạn viết sai nhất. Em nghe rồi nói theo, vừa nói vừa nhìn mặt chữ.": {
+"f": "anh/ad28a7b664.mp3",
+"d": 6.47,
+"m": [
+[
+5,
+1.69
+],
+[
+13,
+3.76
+]
+]
+},
+"Số mười mấy có đuôi [teen], kéo dài như đang ngân. Số tròn chục có đuôi [ty], ngắn cụt. Em nghe rồi nói theo.": {
+"f": "anh/e4f054c6f8.mp3",
+"d": 6.76,
+"m": [
+[
+11,
+3.29
+],
+[
+19,
+5.72
+]
+]
+},
+"Oan cho thầy quá. Chữ cái tiếng Anh đọc khác tiếng mình. Lạ nhất là ba chữ này, em nghe nhé.": {
+"f": "anh/c85f765703.mp3",
+"d": 5.81,
+"m": [
+[
+4,
+1.51
+],
+[
+12,
+3.6
 ]
 ]
 }
@@ -23859,7 +26840,7 @@
 "Minh has dinner at seven. He does his homework at eight, and he goes to bed at nine.": "anh/m1f072a89f5.mp3",
 "Lan's mother works on Saturday. Lan stays at home and plays chess with her grandmother.": "anh/m731e1d5dec.mp3",
 "Nam goes to the shop near his school. He has many pencils, but he doesn't have a pen. He wants to buy one.": "anh/mb21772d60b.mp3",
-"We often visit Grandma on Sunday. We don't have a car, so we go by bus. There, I ride her old bike.": "anh/m8e71ddd807.mp3",
+"We often visit Grandma on Sundays. We don't have a car, so we go by bus. There, I ride her old bike.": "anh/mf115b72846.mp3",
 "It was hot yesterday, and we swam in the river. But it is very cold today, so we are staying at home.": "anh/m3d0bd10f51.mp3",
 "My name is Lan. My brother likes dogs, but my favourite animal is the cat.": "anh/m680e0ed19e.mp3",
 "We go to the park every week. Today we want to go to the zoo.": "anh/mde1dab3df9.mp3",
@@ -23868,7 +26849,7 @@
 "Tom isn't watching TV this evening. He is going to bed early because he is very tired.": "anh/me30fd0c766.mp3",
 "Mai's old house was near the school. But she likes her house now because it has a big garden.": "anh/mb4b7c27340.mp3",
 "B: On Saturday I play football in the park, and I help Mum in the garden. On Sunday I don't go to school, so I watch films with my sister. I love those two days!": "anh/mf56efd8fb8.mp3",
-"Na is tall, and she has long black hair. We sit together in our classroom. She has a little dog, and we often walk with it after school. I like her very much.": "anh/mfda6406ca0.mp3",
+"Na is tall, and she has long black hair. We sit together in our classroom. She has a little dog, and we often take it for a walk after school. I like her very much.": "anh/m276c8d687f.mp3",
 "It isn't big, but I love it. There is a bed near the window, and there are many books on my desk. My cat sleeps there with me every night.": "anh/m139aeaff6f.mp3",
 "Minh likes sport. He plays football on Monday after school, and he plays badminton with his dad on Friday.": "anh/mc4d78db1d0.mp3",
 "There are six people in Mai's family: her parents, her two brothers, her little sister and Mai.": "anh/m1f0d3c345c.mp3",
@@ -23889,10 +26870,10 @@
 "A: Is your brother a doctor, Mai?\nB: No, he isn't. My dad is a doctor. My brother is a teacher.": "anh/mf857153e27.mp3",
 "A: Do you like dancing, Tom?\nB: No, I don't. My sister likes dancing. I like singing.": "anh/m685f0f3a09.mp3",
 "A: Does your grandmother live with you, Nam?\nB: No, she doesn't. We live in the city, and she lives in the country.": "anh/m2765c1cbaf.mp3",
-"B: I'm going to play football this afternoon. What about you, Hà?\nA: I'm going to play badminton with my sister.": "anh/m78de911337.mp3",
+"B: I want to play football this afternoon. What about you, Hà?\nA: I'll play badminton with my sister.": "anh/ma9a76f39ec.mp3",
 "B: There aren't any eggs today. I want some fish. And you, Hà?\nA: Chicken and rice, please. I don't like fish.": "anh/m1b673a6e24.mp3",
 "B: I ride my bike to school every day. Do you walk to school, Hà?\nA: No, I don't. My house is far from school, so I go by bus.": "anh/m2fb0374bcd.mp3",
-"A: Let's go to the zoo on Friday.\nB: I'm busy on Friday. What about Saturday?\nA: I visit my grandma on Saturday. Can we go on Sunday?\nB: OK. See you on Sunday!": "anh/m1fbf5ee0ca.mp3",
+"A: Let's go to the zoo on Friday.\nB: I'm busy on Friday. What about Saturday?\nA: I'm visiting my grandma on Saturday. Can we go on Sunday?\nB: OK. See you on Sunday!": "anh/m5656643c32.mp3",
 "A: Let's meet at eight tomorrow morning.\nB: That's too early! What about nine?\nA: I have a piano class at nine. Can we meet at ten?\nB: OK, ten o'clock.": "anh/m32c40d0930.mp3",
 "A: What can we buy for him? A ball?\nB: He has a ball. What about a book?\nA: He's only two. He can't read! Let's get a toy car.\nB: OK, a toy car. He loves cars.": "anh/m9fa3096b89.mp3",
 "A: Let's play chess, Nam!\nB: Sorry, I can't.\nA: Why? Are you helping your sister?\nB: No. My mother is cooking for ten people, so I'm helping her.": "anh/m081cf3b767.mp3",
@@ -23919,17 +26900,17 @@
 "B: I get up at half past five.": "anh/mc93ca0a1be.mp3",
 "The bus comes at quarter past four.": "anh/m771361977d.mp3",
 "I have breakfast at quarter to seven.": "anh/ma1d9533a56.mp3",
-"My birthday is on the third of March, and my sister's birthday is in April.": "anh/m7273ac5f85.mp3",
+"B: My birthday is on the third of March, and my sister's birthday is in April.": "anh/me39f52db86.mp3",
 "There is no school in July. We go back to school on the first of September.": "anh/m76abe5347e.mp3",
-"Our school festival is on the twelfth of April. We are going to sing and dance!": "anh/m3829ede5a8.mp3",
+"Our school festival is on the twelfth of April. We will sing and dance!": "anh/mb86103dc64.mp3",
 "There are fifteen children in the park.": "anh/md760a5c9f2.mp3",
 "My uncle has forty ducks.": "anh/m607e906e69.mp3",
-"This book has thirteen songs.": "anh/m6f324829cf.mp3",
+"This book has thirteen stories.": "anh/mea406fc2b9.mp3",
 "A: How much is this hat?\nB: It's twelve pounds.\nA: And the shirt?\nB: The shirt is twenty pounds.": "anh/m4ddae109fc.mp3",
 "A: I'd like this ball and that doll, please.\nB: The ball is eight pounds, and the doll is fifteen pounds.": "anh/m20061ee043.mp3",
 "A: Is this bag nine pounds?\nB: No, the cup is nine pounds. The bag is forty pounds.": "anh/m380e327f06.mp3",
 "A: My name is Hà. In my class, there are thirteen boys and fourteen girls.": "anh/m6624d5801d.mp3",
-"B: I'm Tom. My dad and I are going to see a football game. Dad pays fifteen pounds, and I pay five pounds.": "anh/m1d46f680bf.mp3",
+"B: I'm Tom. My dad and I want to see a football match. Dad pays fifteen pounds, and I pay five pounds.": "anh/md72bbb159e.mp3",
 "Look at our teacher's desk! There are sixteen red pens and ten blue pens on it.": "anh/mce6391dfb1.mp3",
 "A: Does your birthday party start at quarter past six, Tom?\nB: No, half past six. Don't be late!": "anh/mf78ea0170b.mp3",
 "A: Does the bus leave at quarter past nine?\nB: No, quarter to nine! We have to go now.": "anh/m4305b5221f.mp3",
@@ -23940,10 +26921,8 @@
 "A, E, I, O, U.": "anh/m3a540bac52.mp3",
 "G.": "anh/mba63887ca4.mp3",
 "J.": "anh/m503b84a0b7.mp3",
-"H.": "anh/md7820e76c2.mp3",
-"R.": "anh/md9879ebd90.mp3",
-"W.": "anh/mca4cb361da.mp3",
-"Y.": "anh/m0e59ef5b49.mp3",
+"H, R.": "anh/ma9c385efbc.mp3",
+"W, Y.": "anh/m4cc193af57.mp3",
 "B: How do you spell your name?\nA: A, double N, A.": "anh/mdb61200a58.mp3",
 "My name is Jenny. That's J, E, double N, Y.": "anh/m76560a27b4.mp3",
 "A: What's your name, please?\nB: It's Tom Green. That's G, R, double E, N.\nA: How old are you?\nB: I'm thirteen.": "anh/m8338e2482a.mp3",
@@ -23957,17 +26936,17 @@
 "I have my swimming class on Monday, and I play badminton on Tuesday.": "anh/m61de992038.mp3",
 "I visit my grandparents on Thursday, and I clean my room on Saturday.": "anh/m718f20455e.mp3",
 "A: Is your piano class on Tuesday, Tom?\nB: No, it's on Wednesday.": "anh/m63db537225.mp3",
-"Hello! I'm Kate. That's K, A, T, E. I'm twelve years old, and I live in London.": "anh/mf8798a89a0.mp3",
+"Hello! I'm Kate. That's K, A, T, E. I'm twelve years old, and I'm from London.": "anh/m19734570ab.mp3",
 "B: Hi! My name is Jack. That's J, A, C, K. I'm from England, and I'm fourteen years old.": "anh/mecbfeabb2a.mp3",
 "Hello! I'm from Japan. I'm thirteen years old. How do you spell my name? E, M, I.": "anh/mbb4f351f7a.mp3",
 "A: I'd like an apple, please.\nB: Only one?\nA: No, three! And a banana for my brother.": "anh/m89fa4d7eaf.mp3",
-"A: Look at that bird! Oh, no. It's flying away.\nB: But I can see a monkey. No, wait! Two monkeys, a mother and her baby.": "anh/m862cdc7829.mp3",
+"A: Look at that bird! Oh, no. It's flying away.\nB: But I can see a monkey in the tree. No, wait! Two monkeys, a mother and her baby.": "anh/mfee444fd72.mp3",
 "B: What do you need for the picnic, Mai? Some oranges?\nA: No, I have oranges. I need an egg for each of us. That's four eggs.": "anh/mb3199c4d99.mp3",
 "My name is Jane, and I'm thirteen. I get up at half past six and have breakfast at seven. My school is far from my house, so I take the bus.": "anh/md5d8a904f3.mp3",
 "B: I'm Ben, and I'm fifteen. My birthday is on the first of March, and my sister's birthday is on the third. My favourite sport is badminton.": "anh/ma06ce916f5.mp3",
 "My name is Lucy, and I live at forty Park Street. On Saturday, I leave home at half past eight and ride my bike to my art class. It starts at quarter past nine.": "anh/ma9706e2f31.mp3",
 "You mustn't use your phone here.": "anh/m2cf62b8932.mp3",
-"Please turn off the lights.": "anh/m2ae8ad6354.mp3",
+"Please be quiet.": "anh/m9eade9fa02.mp3",
 "Only students can come in.": "anh/m78f5cae559.mp3",
 "Can you buy some milk, please?": "anh/m2433e5f9dd.mp3",
 "Please come home early.": "anh/mcd1bc23464.mp3",
@@ -23975,7 +26954,49 @@
 "Mai goes to school on foot.": "anh/mee270b02db.mp3",
 "Mai walks to school.": "anh/m843de72977.mp3",
 "All of my friends like music.": "anh/m5e5171307c.mp3",
-"Some of my friends play chess.": "anh/m040f35dff2.mp3",
-"None of them are late.": "anh/m71d4318ef0.mp3"
+"None of them are late.": "anh/m71d4318ef0.mp3",
+"It's a beautiful song.": "anh/m5bde69c9ca.mp3",
+"She sings beautifully.": "anh/mb53e36fcfc.mp3",
+"He is a careful driver.": "anh/m0253714cae.mp3",
+"He drives carefully.": "anh/m403cb18aca.mp3",
+"Last Sunday, we went to the zoo.": "anh/m1a354fcb75.mp3",
+"We went by bus because it was far.": "anh/mb520d54827.mp3",
+"A: Thank you for your help!\nB: You're welcome.": "anh/mab05ef0468.mp3",
+"A: I'm so sorry!\nB: That's all right.": "anh/mfb2efe4720.mp3",
+"A: What a lovely hat!\nB: Thank you! My grandma made it.": "anh/mafeef2d873.mp3",
+"This is my friend, Anna.": "anh/m78126d0f92.mp3",
+"Nice to meet you, Anna.": "anh/mfa902ae0c8.mp3",
+"Thank you for the flowers!": "anh/m5dd9b072ad.mp3",
+"I'm sorry I'm late.": "anh/m05fb7be970.mp3",
+"This is my friend, Peter.": "anh/mad349b9ef8.mp3",
+"Can you swim?": "anh/m9117dd89de.mp3",
+"Shall we go swimming?": "anh/m363f9e8029.mp3",
+"Great idea! Let's go.": "anh/mdeb9a8afed.mp3",
+"I'd love to, but I'm busy.": "anh/m8bd33aba90.mp3",
+"Shall we play badminton after school?": "anh/m8d23590669.mp3",
+"Would you like some chicken?": "anh/m8601e7dac6.mp3",
+"Can I use your pencil, please?": "anh/me9ccbd1238.mp3",
+"What is the passage mainly about?": "anh/macdb577d64.mp3",
+"What is the best title?": "anh/m7d15c8c84e.mp3",
+"A: Did they go by bus?\nB: Yes, they did.": "anh/m461ac17725.mp3",
+"A: Where did they go?\nB: To the zoo.": "anh/m3fccec5dea.mp3",
+"I was starving, so I ate a lot.": "anh/mfdd4b74b2b.mp3",
+"He is lazy, but his sister works hard.": "anh/mdc16c29300.mp3",
+"How are you? I hope you are well.": "anh/m387a11984b.mp3",
+"Write to me soon!": "anh/m19c11059cd.mp3",
+"I usually cook with my aunt on Sunday.": "anh/mcd1c9c9f4b.mp3",
+"I love it because it makes me happy.": "anh/m6da0610b00.mp3",
+"For example, I learn English words from games.": "anh/m2c36b8350c.mp3",
+"However, too many games are bad for our eyes.": "anh/md5bb20f2bf.mp3",
+"Choose the best answer.": "anh/mf9d5757451.mp3",
+"Write no more than two words.": "anh/m73127c884a.mp3",
+"My friend has a beautiful garden.": "anh/m0a0ac4b034.mp3",
+"I went home because it was late.": "anh/m8deaac8c41.mp3",
+"A: Shall we meet at quarter past two?\nB: Sorry, I have a piano lesson until three.\nA: OK. How about half past three, then?\nB: Great. See you at the park!": "anh/m332e231d52.mp3",
+"B: How much is this hat, please?\nA: It was twenty pounds, but today it's only fourteen.\nB: Great! I'll take it.": "anh/m01da9a06aa.mp3",
+"B: Can you go swimming with me on Tuesday?\nA: I'd love to, but I'm visiting my grandma. How about Thursday?\nB: Thursday is fine. And don't forget our film on Saturday!": "anh/mb6c297a46d.mp3",
+"B: Welcome to the chess club! What's your name?\nA: Jane. That's J, A, N, E.\nB: Thanks. And how old are you, Jane?\nA: I'm thirteen.": "anh/m36ddbca5e8.mp3",
+"A: Excuse me. Where can I take the bus to the zoo?\nB: The bus stop is on this street. It's next to the bank, not the school.\nA: Thank you!": "anh/ma0c0c675b5.mp3",
+"A: Hi, Tom. How is your dog?\nB: It was very ill last week, but it's better now. It ate all its dinner!\nA: Oh, that's great.": "anh/me6ff45e2dc.mp3"
 }
 }

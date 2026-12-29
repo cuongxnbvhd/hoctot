@@ -48,5 +48,5 @@ export function kemBai(bai, giua) {
   if (!bai) return giua;
   const { khung } = bai, cu = cho.get(bai.bai) || 0;
   queueMicrotask(() => { khung.scrollTop = cu; khung.addEventListener('scroll', () => cho.set(bai.bai, khung.scrollTop), { passive: true }); });
-  return h('div.hai-nua' + (laAnh(bai.bai) ? '.bai-rong' : ''), {}, khung, giua);
+  return h('div.hai-nua' + (laAnh(bai.bai) ? '.bai-rong' : giua.querySelector('.phim-chu') ? '.co-phim' : ''), {}, khung, giua);
 }

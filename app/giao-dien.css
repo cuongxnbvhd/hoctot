@@ -407,6 +407,7 @@ u { font-variant-ligatures: none; text-decoration-thickness: 3px; text-underline
   .man-chao { grid-template-columns: 1fr; align-content: end; gap: 0; padding-bottom: 9vh; } .man-chao .nhan-vat { width: 210px; margin-bottom: -8px; }
   .bang-viet { padding: 24px 28px; font-size: 1.68em; }
   .hai-nua, .hai-nua.bai-rong { grid-template-columns: minmax(0, 1fr); grid-template-rows: minmax(0, 43%) minmax(0, 1fr); gap: 16px; }
+  .hai-nua.co-phim { grid-template-rows: minmax(0, 33%) minmax(0, 1fr); }
   .luoi .bay-ngay { grid-template-columns: minmax(0, 1fr); } .so-lieu { grid-template-columns: repeat(4, minmax(0, 1fr)); } .so-lieu > div { padding: 10px; } .so-lieu dt { font-size: .8em; } .tt-chang { gap: 2px 4px; } .tt-chang .phu { font-size: .8em; }
 }
 @media (max-width: 760px) {

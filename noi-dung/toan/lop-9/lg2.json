@@ -79,7 +79,7 @@
       "id": "c",
       "ten": "Bấm máy tìm tỉ số, tìm góc",
       "giang": [
-        { "dang": "chao", "noi": "Hà và Nam cùng bấm sin ba mươi độ. Máy của Hà ra không phẩy năm, máy của Nam ra âm không phẩy chín tám tám. Máy ai đúng đây?", "bang": "Cùng bấm $sin(30°)$", "cot": ["Hà: $0,5$", "Nam: $-0,988$"], "cho": 5 },
+        { "dang": "chao", "noi": "Hà và Nam cùng bấm sin ba mươi độ. Máy của Hà ra không phẩy năm, máy của Nam ra âm không phẩy chín tám tám. Máy ai đúng đây?", "bang": "Cùng bấm $sin(30°)$\nMáy của Hà: $0,5$\nMáy của Nam: $-0,988$", "cho": 5 },
         { "noi": "Máy của Nam sai rồi. Sin của góc nhọn phải nằm giữa không và một, làm sao mà âm được. Vậy cái máy bị làm sao?", "bang": "$~0 < sin(alpha) < 1$", "tg": "ABC A; alpha = B", "cho": 3 },
         { "xoa": true, "noi": "Nó không hỏng. Đo góc có mấy đơn vị khác nhau, và máy đang để nhầm đơn vị. Em vào phần cài đặt, tìm mục đơn vị góc, rồi chọn độ.", "bang": "Cài đặt máy → đơn vị góc → chọn **độ**" },
         { "noi": "Trước khi làm bài, em cứ bấm thử sin ba mươi độ. Ra đúng một nửa là máy sẵn sàng. Ba giây thôi mà cứu được cả bài.", "bang": "Bấm thử $sin(30°)$, ra $0,5$ hay $1/2$ là máy đã để đúng" },

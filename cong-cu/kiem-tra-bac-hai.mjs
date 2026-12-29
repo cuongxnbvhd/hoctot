@@ -97,7 +97,7 @@ const giaTriChu = (s) => { const t = [...('' + s).split('$')].filter((_, i) => i
 
 // ---------- Có tham số m ----------
 // Các giá trị m để thử: từ -40 đến 40, mẫu 1 và 2; riêng khoảng từ -10 đến 10 thì dày hơn, mẫu tới 6
-const LUOI = (() => { const k = []; for (let d = 1; d <= 6; d++) const xa = d > 2 ? 10 : 40; for (let t = -xa * d; t <= xa * d; t++) { const x = ps(t, d); if (Number(x.m) === d) k.push(x); } return k; })();
+const LUOI = (() => { const k = []; for (let d = 1; d <= 6; d++) { const xa = d > 2 ? 10 : 40; for (let t = -xa * d; t <= xa * d; t++) { const x = ps(t, d); if (Number(x.m) === d) k.push(x); } } return k; })();
 const nhoM = new Map();
 function giaiM(pt, dks, an) {
   const ma = pt + '|' + dks; if (nhoM.has(ma)) return nhoM.get(ma);

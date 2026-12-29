@@ -162,7 +162,7 @@ export function soatBpt(c, loi) {
   const g = gocBpt(c);
   if (!g) return null;
   const hoiDk = DKXD.test(c.de), nguoc = /\*\*(?:không|sai)\*\*/i.test(c.de);
-  const gLoi = hoiDk && g.k === 'pt' ? { ...g, ds: g.cam, loai: [], mu: false } : g; // đề hỏi điều kiện thì lời giải tìm những số bị loại
+  const gLoi = hoiDk && !c.pt && g.k === 'pt' ? { ...g, ds: g.cam, loai: [], mu: false } : g; // đề hỏi điều kiện thì lời giải tìm những số bị loại
   const soat = (ds, ten) => (ds || []).forEach((s) => { if (typeof s !== 'string') return; s.split('\n').forEach((d) => { const t = dongSai(d, gLoi); if (t) loi(`${ten}: ${t}`); }); });
   soat(c.goi_y, 'gợi ý'); soat(c.giai, 'lời giải');
   if (g.k === 'pt' && !hoiDk && c.dang !== 'sap-xep' && !c.pt && c.giai && dongThieu(c.giai.join(' '), g)) loi(`lời giải chưa kể đủ nghiệm ${chuGoc(g)}`);

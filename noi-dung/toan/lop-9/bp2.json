@@ -44,8 +44,8 @@
       "id": "b",
       "ten": "Chuyển vế, đừng chia cho x",
       "giang": [
-        { "dang": "chao", "noi": "Chào em! Tết, Minh được hai phong bì. Cái thứ nhất có năm mươi nghìn. Cái thứ hai mỏng dính, Minh tưởng rỗng nên vứt luôn, chẳng mở. Em thấy sao?", "cho": 3 },
-        { "dang": "nghi", "noi": "Tiếc quá, nhỡ trong ấy có tờ tiền thì sao! Làm toán cũng có bạn vứt nghiệm như thế. Nam chia hai vế cho x, ra x bằng năm. Theo em đã đủ chưa?", "bang": "$~x^2 = 5x$\nNam chia hai vế cho $x$, được $~x = 5$", "cho": 5 },
+        { "dang": "chao", "noi": "Chào em! Tết, Minh được hai phong bì. Cái thứ nhất có năm mươi nghìn. Cái thứ hai mỏng dính, Minh tưởng rỗng nên vứt luôn, chẳng mở. Em thấy sao?", "bang": "Phong bì thứ nhất: 50 nghìn đồng\nPhong bì thứ hai: chưa mở đã vứt", "cho": 3 },
+        { "dang": "nghi", "xoa": true, "noi": "Tiếc quá, nhỡ trong ấy có tờ tiền thì sao! Làm toán cũng có bạn vứt nghiệm như thế. Nam chia hai vế cho x, ra x bằng năm. Theo em đã đủ chưa?", "bang": "$~x^2 = 5x$\nNam chia hai vế cho $x$, được $~x = 5$", "cho": 5 },
         { "noi": "Thử x bằng không xem. Vế trái là không, vế phải cũng là không. Khớp! Vậy không cũng là nghiệm, mà Nam vứt mất rồi.", "bang": "Khi $~x = 0$: $0^2 = 5 * 0$ ✓" },
         { "noi": "Vì không ai được chia cho không. Chia cho x là đã lỡ coi như x khác không. Nên em nhớ luật này: đừng chia hai vế cho thứ có chứa x.", "bang": "**Không** chia hai vế cho biểu thức chứa $x$" },
         { "xoa": true, "noi": "Làm thế này mới giữ đủ. Chuyển hết sang vế trái, cho vế phải bằng không, rồi đặt nhân tử chung. Hai phong bì đều được mở.", "bang": "$~x^2 = 5x$\n$~x^2 - 5x = 0$\n$~x(x - 5) = 0$\n$~x = 0$ hoặc $~x = 5$" },

@@ -122,7 +122,7 @@
     {
       "id": "bat-phuong-trinh",
       "ten": "Phương trình, bất phương trình",
-      "dich": "Đỉnh Bất phương trình",
+      "dich": "Đỉnh Bất phương trình lớp 9",
       "thi": { "id": "thi-bp", "file": "thi/thi-bp.json" },
       "chuong": "Chương II",
       "ki": 1,

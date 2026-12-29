@@ -347,6 +347,7 @@ Với `tim-loi`, các dòng phải là một chuỗi biểu thức bằng nhau h
 - [ ] Đáp án nhiễu có cái nào vô tình cũng đúng, hoặc chẳng ai nghĩ nhầm như thế không?
 - [ ] Đọc lướt mọi câu mở đầu, câu mời làm bài, câu khen trong cả mạch: có lặp nhau, có lặp mạch trước không?
 - [ ] Bài lời văn: số có hợp đời thật không, đơn vị có đủ không? Thử cả số nhỏ nhất và lớn nhất của `tham` (từng ra nến còn 0 cm, pin 111%, về quê hết 18 giờ).
+- [ ] So sánh phải nói rõ hơn cái gì: "đi hết ít hơn Nam 30 phút", đừng viết "đi ít hơn 30 phút", em dễ hiểu thành chưa tới 30 phút. Lựa chọn đừng nhắc tới hình, bảng không có trong đề.
 - [ ] Bài thi: tự làm trọn một đề trên app như em học sinh, có câu nào vượt bài giảng, có hết trong khoảng 25 phút không?
 - [ ] Danh sách "chưa theo chuẩn soạn bài" của `kiem-tra.js` đã hết chưa?
 - [ ] Đã mở ảnh chụp ra xem bằng mắt cả bảng lẫn câu hỏi chưa?

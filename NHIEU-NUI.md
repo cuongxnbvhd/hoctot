@@ -12,6 +12,8 @@ Cho phiên điều hành và ba phiên soạn. Đợt nào làm núi nào: LO-TR
 
 Làm lần lượt thì một núi mất 2 đến 3,5 giờ. Ba núi cùng lúc dùng thêm chừng 30% khung hạn mức 5 giờ và 4% hạn mức tuần, không lần nào hết. Chậm nhất là khâu tạo tiếng: cả máy chỉ có một máy đọc, ba núi phải xếp hàng.
 
+Gộp xong, một Opus khác làm thử như học sinh: ba đề thi khớp đáp án 60/60, sáu chặng 129 câu và 78 bản thay không đáp án sai. Vẫn ra thêm bốn chỗ mà hai vòng rà bỏ qua (đề "ít hơn 30 phút" hiểu được hai cách, lựa chọn nhắc tới hình không có trong đề, vạch trục số đâm vào chữ số, dòng "Sửa lại" khuất dưới thanh xanh). Phiên điều hành gộp, thử, sửa thêm chừng một giờ.
+
 ## 2. Việc của phiên điều hành
 
 **Trước khi mở.** `git status` sạch, đợt trước đã nằm trong `main`. Tra giờ, tra hạn mức. Ghi sổ điều hành ra thư mục nháp ngay từ đầu (nhánh, mã phiên, mã commit gốc, giờ), vì phiên dài sẽ bị tóm tắt giữa chừng.
@@ -37,6 +39,8 @@ Làm lần lượt thì một núi mất 2 đến 3,5 giờ. Ba núi cùng lúc 
 3. `node cong-cu/nhieu-nui/lam-sai.mjs <chặng mới, bài thi mới>`: cố ý làm sai mọi đáp án ở bản nháp, chỗ nào máy im lặng thì mở ra xem.
 4. `chay.mjs` mọi chặng Toán (cả núi cũ, nếu có sửa mã trong `app/`), `chay.mjs --app`, `viet.mjs toan`, `viet.mjs tran`.
 5. Một Opus chưa đụng tới núi nào làm thử như học sinh: mỗi núi một đề thi trọn vẹn (`ra-de.mjs thi-bp 1 --giau`, tự làm xong mới xem đáp án ở cuối) và hai chặng (`ban-doc.mjs`).
+
+Người làm thử tìm ra gì thì sửa xong, chạy lại bộ thử của đúng chặng ấy. Có sửa mã trong `app/` thì chạy lại cả `chay.mjs --app`.
 
 Rồi ghi sổ, `dong-goi.js`, commit, báo anh, anh đồng ý mới đẩy lên, một lần cho cả đợt.
 
@@ -86,4 +90,5 @@ Anh đã chốt làm (29/12/2026), một phiên Opus mức Xhigh điều hành b
 
 - Máy đang nặng (chạy `chay.mjs` cùng lúc nhiều lượt `kiem-tra.js`) thì phần giảng báo "không tới nhịp" oan, bộ "Cập nhật và không cần mạng" quá giờ oan. Chạy riêng lại bộ ấy lúc máy rảnh rồi hẵng kết luận.
 - `viet.mjs toan` luôn lấy bài vở đầu tiên (he4). Bài vở của núi mới thì `viet.mjs tran` mới đụng tới.
+- Bộ thử chọn câu ngẫu nhiên nên đạt một lượt chưa chắc đã hết lỗi. Từ Tiếng Anh gặp lại y hệt lúc hỏng lúc đạt: đo hết mọi từ mới ra 64 chỗ, cùng một gốc. Gặp lỗi lúc có lúc không thì viết phép đo đi hết mọi trường hợp, đừng chạy lại tới khi đạt.
 - Chữ thay trong mã Node có dấu `$` thì dùng `replace(a, () => b)`, không thì mất dấu.

@@ -1,6 +1,6 @@
 {
 "giong": "Hải Đăng",
-"nhip": 0.624,
+"nhip": 0.628,
 "loi": {
 "Bằng nhau chằn chặn! Ba phần tư với sáu phần tám, nhìn thì khác, mà hoá ra vẫn là từng ấy bánh.": {
 "f": "toan/54bd8271e8.mp3",
@@ -31365,6 +31365,603 @@
 [
 14,
 4.8
+]
+]
+},
+"Chào em! Trường định mở câu lạc bộ bóng rổ, chọn lớp nào mê môn này hơn để tập thử. Lớp A có mười bốn bạn thích, lớp B có mười hai bạn.": {
+"f": "toan/02c476619d.mp3",
+"d": 8.31,
+"m": [
+[
+2,
+1.01
+],
+[
+20,
+5.31
+]
+]
+},
+"Theo em, lớp nào mê bóng rổ hơn?": {
+"f": "toan/34c4a8936f.mp3",
+"d": 2.26,
+"m": []
+},
+"Lớp A nhiều người thích hơn thật. Nhưng lớp A cũng đông hơn, so vậy đã công bằng chưa nhỉ?": {
+"f": "toan/4ff0423cf5.mp3",
+"d": 4.58,
+"m": [
+[
+7,
+2.03
+]
+]
+},
+"Em để ý đến sĩ số rồi phải không? Mình tính cho chắc nhé.": {
+"f": "toan/61edf210bb.mp3",
+"d": 3.55,
+"m": [
+[
+9,
+2.46
+]
+]
+},
+"Lớp A đông hơn lớp B tám bạn cơ mà. Muốn công bằng, đừng so số người. Hãy so xem người thích chiếm bao nhiêu phần của lớp mình.": {
+"f": "toan/a83b2390b6.mp3",
+"d": 7.03,
+"m": [
+[
+10,
+2.43
+],
+[
+17,
+4.67
+]
+]
+},
+"Lớp A có mười bốn trên bốn mươi, là ba mươi lăm phần trăm. Còn lớp B, em lấy số nào chia cho số nào?": {
+"f": "toan/d31f888503.mp3",
+"d": 6.32,
+"m": [
+[
+14,
+3.61
+]
+]
+},
+"Mười hai chia ba mươi hai, được ba mươi bảy phẩy năm phần trăm. Bất ngờ chưa, lớp B mới là lớp mê bóng rổ hơn!": {
+"f": "toan/6798d657a1.mp3",
+"d": 5.98,
+"m": [
+[
+14,
+3.49
+]
+]
+},
+"Con số phần trăm ấy gọi là tần số tương đối. Lấy tần số của giá trị, chia cho tổng số các số liệu, rồi viết ra phần trăm.": {
+"f": "toan/33d7f3d520.mp3",
+"d": 7.8,
+"m": [
+[
+11,
+2.95
+]
+]
+},
+"Tính cho mọi môn của lớp A thì được bảng tần số tương đối. Mười bạn cầu lông trên bốn mươi, là hai mươi lăm phần trăm.": {
+"f": "toan/fa503ae5ab.mp3",
+"d": 6.32,
+"m": [
+[
+14,
+3.67
+]
+]
+},
+"Em thử cộng hết hàng phần trăm xem được bao nhiêu.": {
+"f": "toan/b584610700.mp3",
+"d": 2.58,
+"m": []
+},
+"Đúng một trăm phần trăm! Tất nhiên rồi, cộng mọi phần lại thì được cả lớp. Đây là cách kiểm tra nhanh nhất.": {
+"f": "toan/a2e929ced2.mp3",
+"d": 6.37,
+"m": [
+[
+5,
+1.67
+],
+[
+16,
+4.99
+]
+]
+},
+"Hay sai nhất là chọn nhầm số để chia. Phải chia cho tổng số bạn được hỏi, đừng chia cho số môn, cũng đừng chia cho số bạn của lớp khác.": {
+"f": "toan/7ee96d232c.mp3",
+"d": 7.73,
+"m": [
+[
+9,
+2.5
+]
+]
+},
+"Đến lượt em. Hỏi năm mươi bạn, có chín bạn chọn nhảy xa. Tần số tương đối của nhảy xa là bao nhiêu?": {
+"f": "toan/cb6721b218.mp3",
+"d": 5.81,
+"m": [
+[
+3,
+1.22
+],
+[
+13,
+3.81
+]
+]
+},
+"Mười tám phần trăm, tính gọn gàng lắm! Chín phần năm mươi, nhân đôi cả trên cả dưới là ra.": {
+"f": "toan/b8b09ebad7.mp3",
+"d": 5.0,
+"m": [
+[
+8,
+2.15
+]
+]
+},
+"Ra rồi! Chín chia cho năm mươi, viết ra phần trăm là mười tám.": {
+"f": "toan/ffa0b1ba5f.mp3",
+"d": 3.61,
+"m": [
+[
+2,
+0.99
+]
+]
+},
+"Chín là số bạn, chưa phải phần trăm. Em chia nó cho tổng số bạn được hỏi xem.": {
+"f": "toan/3cdb401e92.mp3",
+"d": 4.97,
+"m": [
+[
+8,
+3.04
+]
+]
+},
+"Hình như em lấy chín nhân năm. Em viết chín phần năm mươi ra, rồi đổi mẫu thành một trăm nhé.": {
+"f": "toan/de8df9c406.mp3",
+"d": 4.91,
+"m": [
+[
+7,
+1.86
+]
+]
+},
+"Hai nhóm không đông bằng nhau thì so bằng tần số tương đối. Chia cho tổng của chính nhóm ấy. Giờ em làm trọng tài công bằng nhé!": {
+"f": "toan/2b9f5197c4.mp3",
+"d": 6.7,
+"m": [
+[
+13,
+3.26
+],
+[
+20,
+5.13
+]
+]
+},
+"Chào em! Bác nấu bếp căng tin hỏi ba mươi bạn: trưa mai muốn ăn món gì? Bác cần tỉ lệ từng món để đi chợ cho khéo.": {
+"f": "toan/cc934fcc61.mp3",
+"d": 7.05,
+"m": [
+[
+2,
+1.14
+],
+[
+17,
+4.75
+]
+]
+},
+"Phở có mười một bạn trên ba mươi. Bấm máy thì ra ba mươi sáu phẩy sáu sáu sáu, kéo dài mãi không hết. Viết vào bảng thế nào đây?": {
+"f": "toan/edacf08e14.mp3",
+"d": 7.78,
+"m": [
+[
+8,
+2.02
+],
+[
+24,
+6.64
+]
+]
+},
+"Thì làm tròn. Muốn giữ một chữ số sau dấu phẩy, em nhìn chữ số thứ hai. Từ năm trở lên thì chữ số trước nó tăng thêm một.": {
+"f": "toan/08712fccc4.mp3",
+"d": 7.03,
+"m": [
+[
+3,
+1.23
+],
+[
+17,
+4.85
+]
+]
+},
+"Làm tròn cả bốn món thì được bảng này. Bây giờ em cộng thử hàng phần trăm xem.": {
+"f": "toan/cd76420d9b.mp3",
+"d": 4.26,
+"m": [
+[
+9,
+2.47
+]
+]
+},
+"Ra một trăm phẩy một phần trăm! Lạ chưa. Theo em, có ai tính sai không?": {
+"f": "toan/792ba518ea.mp3",
+"d": 4.37,
+"m": [
+[
+7,
+1.77
+],
+[
+9,
+2.91
+]
+]
+},
+"Em cẩn thận lắm. Nhưng dò lại thì từng số đều đúng. Thủ phạm là việc làm tròn.": {
+"f": "toan/2256c1521c.mp3",
+"d": 4.3,
+"m": [
+[
+12,
+3.0
+]
+]
+},
+"Phải đấy. Từng số đều đúng, thủ phạm chỉ là việc làm tròn.": {
+"f": "toan/66fafff91d.mp3",
+"d": 3.27,
+"m": [
+[
+2,
+1.62
+]
+]
+},
+"Ba số đều được làm tròn lên một chút, nên cộng lại dư không phẩy một. Làm tròn thì có thể lệch chút xíu như vậy. Muốn chắc từng số đúng, em vẫn phải tính lại.": {
+"f": "toan/5c879357d7.mp3",
+"d": 9.71,
+"m": [
+[
+16,
+4.45
+],
+[
+26,
+6.96
+]
+]
+},
+"Giờ đi ngược. Hỏi bốn mươi bạn, món bún chiếm hai mươi hai phẩy năm phần trăm. Có mấy bạn chọn bún?": {
+"f": "toan/90d82c1176.mp3",
+"d": 5.51,
+"m": [
+[
+3,
+1.3
+],
+[
+17,
+4.46
+]
+]
+},
+"Tìm một phần của bốn mươi thì nhân. Bốn mươi nhân hai mươi hai phẩy năm phần trăm, được chín bạn.": {
+"f": "toan/5f20d077d5.mp3",
+"d": 5.17,
+"m": [
+[
+8,
+1.87
+]
+]
+},
+"Ngược kiểu nữa: mười tám bạn chọn cơm, chiếm bốn mươi lăm phần trăm. Tất cả có mấy bạn? Lần này thì chia.": {
+"f": "toan/4609aac743.mp3",
+"d": 6.05,
+"m": [
+[
+14,
+3.85
+],
+[
+19,
+5.16
+]
+]
+},
+"Bác đầu bếp còn đoán được cho cả trường. Hai mươi phần trăm bạn được hỏi chọn mì, thì trong sáu trăm bạn, có khoảng một trăm hai mươi bạn chọn mì.": {
+"f": "toan/606105b721.mp3",
+"d": 7.2,
+"m": [
+[
+9,
+2.28
+]
+]
+},
+"Em thử nhé. Hỏi sáu mươi bạn, tần số tương đối của món cháo là ba mươi lăm phần trăm. Có mấy bạn chọn cháo?": {
+"f": "toan/e78e08571b.mp3",
+"d": 6.73,
+"m": [
+[
+3,
+1.14
+],
+[
+20,
+5.68
+]
+]
+},
+"Hai mươi mốt bạn, khớp luôn! Biết tổng rồi thì nhân với phần trăm.": {
+"f": "toan/e7eb180fff.mp3",
+"d": 3.34,
+"m": [
+[
+6,
+1.8
+]
+]
+},
+"Vậy là ra hai mươi mốt. Sáu mươi nhân ba mươi lăm phần trăm.": {
+"f": "toan/85b4bfa261.mp3",
+"d": 3.14,
+"m": [
+[
+6,
+1.59
+]
+]
+},
+"Ba mươi lăm là số phần trăm, không phải số bạn. Em tìm ba mươi lăm phần trăm của sáu mươi xem.": {
+"f": "toan/ea03a00f21.mp3",
+"d": 5.48,
+"m": [
+[
+11,
+3.37
+]
+]
+},
+"Ba mươi chín là số bạn không chọn cháo. Em tính số bạn chọn cháo cơ mà.": {
+"f": "toan/b7f6aa2590.mp3",
+"d": 3.9,
+"m": [
+[
+9,
+2.29
+]
+]
+},
+"Biết tổng thì nhân, chưa biết tổng thì chia. Làm tròn thì cộng lại lệch chút xíu là chuyện thường. Vào bếp cùng bác thôi!": {
+"f": "toan/66e60aff43.mp3",
+"d": 6.64,
+"m": [
+[
+9,
+2.59
+],
+[
+20,
+5.61
+]
+]
+},
+"Chào em! Giờ ra chơi, Hà đi hỏi bốn mươi bạn trong khối đang thích làm gì nhất. Hà muốn dán kết quả lên bảng tin cho thật bắt mắt.": {
+"f": "toan/49e01bd77f.mp3",
+"d": 7.79,
+"m": [
+[
+2,
+1.15
+],
+[
+18,
+5.6
+]
+]
+},
+"Cách thứ nhất, vẽ cột như bài trước. Chỉ khác một chỗ: trục đứng bây giờ ghi phần trăm, không ghi số bạn nữa.": {
+"f": "toan/437221f9ca.mp3",
+"d": 7.16,
+"m": [
+[
+8,
+2.97
+]
+]
+},
+"Cách thứ hai, vẽ hình quạt tròn. Cả hình tròn là một trăm phần trăm, tức là tất cả các bạn. Miếng nào to thì nhiều bạn chọn.": {
+"f": "toan/2f2b6f68cc.mp3",
+"d": 6.64,
+"m": [
+[
+7,
+1.89
+],
+[
+21,
+5.17
+]
+]
+},
+"Đẹp đấy. Nhưng muốn vẽ cho đúng thì miếng đá cầu phải mở góc bao nhiêu độ? Nhớ rằng cả vòng tròn là ba trăm sáu mươi độ.": {
+"f": "toan/0fde457af6.mp3",
+"d": 6.5,
+"m": [
+[
+2,
+1.07
+],
+[
+17,
+4.41
+]
+]
+},
+"Lấy ba trăm sáu mươi độ nhân với tần số tương đối. Nhân bốn mươi phần trăm, được một trăm bốn mươi tư độ.": {
+"f": "toan/99b8edd6a5.mp3",
+"d": 5.7,
+"m": [
+[
+12,
+3.07
+]
+]
+},
+"Các miếng khác cũng vậy. Tính xong thì cộng lại, phải đủ ba trăm sáu mươi độ. Thế là yên tâm đặt thước đo góc.": {
+"f": "toan/a121430d9b.mp3",
+"d": 6.57,
+"m": [
+[
+5,
+1.56
+],
+[
+17,
+4.87
+]
+]
+},
+"Vậy vẽ hình quạt có ba bước: tính số đo từng góc, chia hình tròn theo các góc ấy, rồi ghi phần trăm và chú thích.": {
+"f": "toan/fcf5f8cf84.mp3",
+"d": 6.91,
+"m": []
+},
+"Khi nào dùng hình nào? Muốn so các loại với nhau thì cột dễ nhìn. Muốn thấy mỗi loại chiếm bao nhiêu phần của tất cả thì dùng hình quạt.": {
+"f": "toan/a4ce3906ed.mp3",
+"d": 7.41,
+"m": [
+[
+5,
+1.57
+],
+[
+15,
+3.89
+]
+]
+},
+"Đọc hình quạt phải cẩn thận. Hai trường cùng có bốn mươi phần trăm bạn thích đá cầu. Vậy số bạn thích đá cầu có bằng nhau không?": {
+"f": "toan/a5c9799bd2.mp3",
+"d": 6.86,
+"m": [
+[
+6,
+1.97
+],
+[
+18,
+4.84
+]
+]
+},
+"Không hề! Một bên hai trăm bạn, một bên tám mươi bạn. Phần trăm bằng nhau, nhưng tổng khác nhau thì số bạn khác nhau.": {
+"f": "toan/467e089c01.mp3",
+"d": 6.92,
+"m": [
+[
+2,
+1.06
+],
+[
+12,
+3.88
+]
+]
+},
+"Đến lượt em. Trong hình quạt, một món chiếm ba mươi lăm phần trăm. Phần của nó phải mở góc bao nhiêu độ?": {
+"f": "toan/8af3ccf0ab.mp3",
+"d": 5.85,
+"m": [
+[
+3,
+1.29
+],
+[
+14,
+4.15
+]
+]
+},
+"Một trăm hai mươi sáu độ, quá ổn! Em nhân với cả vòng tròn ba trăm sáu mươi độ.": {
+"f": "toan/efd3f9910f.mp3",
+"d": 4.28,
+"m": [
+[
+8,
+2.33
+]
+]
+},
+"Chốt một trăm hai mươi sáu độ nhé. Cả vòng là ba trăm sáu mươi độ, mình lấy ba mươi lăm phần trăm của nó.": {
+"f": "toan/aa6724abf9.mp3",
+"d": 6.06,
+"m": [
+[
+8,
+2.28
+]
+]
+},
+"Ba mươi lăm là phần trăm, chưa phải độ. Cả vòng tròn bao nhiêu độ em nhỉ?": {
+"f": "toan/dbc73fa408.mp3",
+"d": 3.99,
+"m": [
+[
+9,
+1.63
+]
+]
+},
+"Sáu mươi ba độ là khi lấy một trăm tám mươi độ, tức nửa vòng thôi. Cả vòng thì bao nhiêu?": {
+"f": "toan/b87fcbd3c8.mp3",
+"d": 5.02,
+"m": [
+[
+16,
+4.06
+]
+]
+},
+"Cột để so, quạt để chia phần. Ba trăm sáu mươi độ nhân phần trăm là ra góc. Bảng tin của lớp em giờ đẹp phải biết!": {
+"f": "toan/a2c5fa868a.mp3",
+"d": 6.67,
+"m": [
+[
+7,
+2.41
+],
+[
+18,
+5.07
 ]
 ]
 }

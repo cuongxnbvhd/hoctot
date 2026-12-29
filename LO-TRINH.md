@@ -12,7 +12,7 @@ Cập nhật 29/12/2026. Thứ tự các mạch đã được chủ dự án đ�
 | 6 | Thống kê và xác suất | **Xong**, đã đẩy lên 26/12/2026 |
 | 7 | Lớp 9 từng bài, rồi luyện đề | Để sau, khi anh yêu cầu (26/12/2026) |
 | Văn | Trọng tâm lớp 6 đến 8, bốn núi (giọng Đoan Trang, xưng cô) | **Núi 1 xong**, đã đẩy lên 27/12/2026. **Núi 2 xong**, đã đẩy lên 27/12/2026. **Núi 3 xong**, đã đẩy lên 27/12/2026. **Núi riêng Đọc cùng sách** mới có 3 chặng, đã đẩy lên 27/12/2026. **Núi 4 xong**, đã đẩy lên 27/12/2026 |
-| Tiếng Anh | Trọng tâm lớp 6 đến 8, năm núi | **Núi 1 xong**, đã đẩy lên 28/12/2026. **Núi 2 xong**, đã đẩy lên 28/12/2026. **Núi 3 xong**, đã đẩy lên 29/12/2026. **Núi 4 xong**, đã đẩy lên 29/12/2026. **Núi 5 xong** trên máy ngày 29/12/2026, chưa đẩy lên. Vậy là đủ năm núi lớp 6 đến 8 |
+| Tiếng Anh | Trọng tâm lớp 6 đến 8, năm núi | **Núi 1 xong**, đã đẩy lên 28/12/2026. **Núi 2 xong**, đã đẩy lên 28/12/2026. **Núi 3 xong**, đã đẩy lên 29/12/2026. **Núi 4 xong**, đã đẩy lên 29/12/2026. **Núi 5 xong**, đã đẩy lên 29/12/2026. Vậy là đủ năm núi lớp 6 đến 8 |
 | Văn 9, Tiếng Anh 9 | Đi chi tiết hơn | Để sau, khi anh yêu cầu |
 
 ## Đã xong
@@ -296,7 +296,7 @@ Sách có 36 bài, bài nào cũng trộn từ vựng, phát âm, ngữ pháp, b
 | 2. Người và vật (`nguoi-vat`) | Nói đúng một hay nhiều, của ai, ở đâu, hơn kém | Trắc nghiệm ngữ pháp, phần so sánh rất hay ra | **Xong**, đã đẩy lên 28/12/2026 |
 | 3. Hôm qua, ngày mai (`thoi-gian`) | Kể chuyện đã qua, chuyện sắp tới, khuyên, đặt điều kiện | Chia động từ, câu điều kiện | **Xong**, đã đẩy lên 29/12/2026 |
 | 4. Nối câu, đổi câu (`noi-cau`) | Nối hai ý, viết lại câu, dựng câu từ gợi ý | Phần viết, 2 đến 3 điểm | **Xong**, đã đẩy lên 29/12/2026 |
-| 5. Đọc, nghe, viết (`ki-nang-anh`) | Làm trọn một đề kiểm tra | Phần nghe, phần đọc, đoạn văn, khoảng 6 điểm | **Xong** trên máy ngày 29/12/2026, chưa đẩy lên |
+| 5. Đọc, nghe, viết (`ki-nang-anh`) | Làm trọn một đề kiểm tra | Phần nghe, phần đọc, đoạn văn, khoảng 6 điểm | **Xong**, đã đẩy lên 29/12/2026 |
 
 45 chặng, 122 ý, 5 bài thi cuối núi. Mỗi phiên một núi, theo đúng thứ tự trên: núi 4 cần so sánh của núi 2 và các thì của núi 3.
 

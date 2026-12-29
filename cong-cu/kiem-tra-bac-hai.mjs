@@ -25,7 +25,7 @@ const thuTinh = (f, neu = null) => { try { return f(); } catch (e) { if (boQua(e
 const tachHai = (p) => { const n = doc(p); return n.k === 'qh' && n.dau.length === 1 && n.dau[0] === '=' && n.ve.every(Boolean) ? n.ve : n.k === 'qh' ? null : [n, doc('0')]; };
 
 // Phương trình thành ba hệ số a, b, c (chuyển hết về vế trái). bac: bậc thật; null nếu không phải đa thức bậc hai trở xuống theo chữ an
-export function heSo(p, an, bien = {}) {
+function heSo(p, an, bien = {}) {
   const ve = tachHai(p); if (!ve) return null;
   return thuTinh(() => {
     const f = (x) => tru(tinh(ve[0], { ...bien, [an]: so(x) }), tinh(ve[1], { ...bien, [an]: so(x) }));
@@ -42,7 +42,7 @@ function moiTruong({ a, b, c }, dao = false, them = {}) {
   if (d >= 0) { const can = thuTinh(() => tinh('sqrt(D)', { D })); if (can) { const hai = nhan(so(2), a), r = [tru(nhan(b, so(-1)), can), cong(nhan(b, so(-1)), can)].map((x) => chia(x, hai)).sort(soSanh); if (dao) r.reverse(); [e.x_1, e.x_2] = r; e.nghiem = d ? r : [r[0]]; } } else e.nghiem = [];
   return e;
 }
-export function giaiBac2(p, an = 'x', bien = {}) { const h = heSo(p, an, bien); return h && h.bac === 2 ? moiTruong(h, false, bien) : null; }
+function giaiBac2(p, an = 'x', bien = {}) { const h = heSo(p, an, bien); return h && h.bac === 2 ? moiTruong(h, false, bien) : null; }
 const co = (ds, x) => ds.some((y) => bang(x, y)), cung = (u, v) => u.every((x) => co(v, x)) && v.every((x) => co(u, x));
 const chu = (ds) => (!ds ? '?' : ds.length ? ds.map(raChuoi).join('; ') : 'vô nghiệm');
 const nghiemCua = (p, an, bien) => { const h = heSo(p, an, bien); if (!h) return null; if (h.bac === 2) return moiTruong(h).nghiem; return h.bac ? [chia(nhan(h.c, so(-1)), h.b)] : null; };

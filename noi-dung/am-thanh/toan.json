@@ -1,6 +1,6 @@
 {
 "giong": "Hải Đăng",
-"nhip": 0.623,
+"nhip": 0.63,
 "loi": {
 "Bằng nhau chằn chặn! Ba phần tư với sáu phần tám, nhìn thì khác, mà hoá ra vẫn là từng ấy bánh.": {
 "f": "toan/54bd8271e8.mp3",
@@ -31546,6 +31546,544 @@
 [
 21,
 5.28
+]
+]
+},
+"Chào em! Đo vết phanh trên mặt đường khô, người ta đoán được xe chạy nhanh cỡ nào. Vết phanh mười tám mét thì xe chạy chừng sáu mươi ki lô mét một giờ.": {
+"f": "toan/f372acccc8.mp3",
+"d": 8.46,
+"m": [
+[
+2,
+1.03
+],
+[
+18,
+5.45
+]
+]
+},
+"Trong dấu căn giờ có cả chữ. Muốn tính thì thay số vào chữ, rồi lấy căn. Vết phanh dài tám mét thì sao, em tính thử xem.": {
+"f": "toan/2e18b43cde.mp3",
+"d": 7.05,
+"m": [
+[
+7,
+2.0
+],
+[
+17,
+4.76
+]
+]
+},
+"Căn của một nghìn sáu trăm là bốn mươi. Dấu căn mà bên trong là một biểu thức như thế gọi là căn thức bậc hai.": {
+"f": "toan/e8f06cfac7.mp3",
+"d": 5.8,
+"m": [
+[
+9,
+2.36
+]
+]
+},
+"Lấy căn của x trừ ba nhé. Thay x bằng bảy thì được căn bốn, là hai. Còn thay x bằng một thì sao?": {
+"f": "toan/6cc45bd268.mp3",
+"d": 5.57,
+"m": [
+[
+7,
+1.81
+],
+[
+17,
+4.26
+]
+]
+},
+"Thành căn của âm hai, không có! Bấm máy thì máy báo lỗi ngay. Vậy trước khi làm gì, phải hỏi: x là những số nào thì căn thức mới tính được?": {
+"f": "toan/1cbca598f0.mp3",
+"d": 9.23,
+"m": [
+[
+7,
+2.92
+],
+[
+14,
+4.74
+]
+]
+},
+"Luật chỉ có một: biểu thức dưới dấu căn phải không âm, tức là lớn hơn hoặc bằng không. Sách gọi đó là điều kiện xác định.": {
+"f": "toan/c08cc16cba.mp3",
+"d": 7.26,
+"m": [
+[
+19,
+5.65
+]
+]
+},
+"Áp vào đây: x trừ ba lớn hơn hoặc bằng không, tức là x lớn hơn hoặc bằng ba. Bằng ba cũng được nhé, vì căn không vẫn là không.": {
+"f": "toan/bcd4ed79fb.mp3",
+"d": 7.56,
+"m": [
+[
+19,
+5.31
+]
+]
+},
+"Bài này có trừ hai x. Chuyển năm sang phải, rồi chia hai vế cho âm hai. Chia cho số âm thì bất phương trình phải đổi chiều.": {
+"f": "toan/398a185566.mp3",
+"d": 7.0,
+"m": [
+[
+6,
+1.57
+],
+[
+17,
+4.9
+]
+]
+},
+"Em làm thử nhé. Căn của tám trừ x xác định khi nào?": {
+"f": "toan/a6304db11d.mp3",
+"d": 3.09,
+"m": [
+[
+4,
+1.54
+]
+]
+},
+"Tuyệt! Tám trừ x không âm thì x không vượt quá tám, và bằng tám vẫn được.": {
+"f": "toan/3ef8670627.mp3",
+"d": 3.78,
+"m": [
+[
+1,
+0.95
+]
+]
+},
+"Đúng rồi đấy, x bé hơn hoặc bằng tám. Em nhớ thử một số cho chắc.": {
+"f": "toan/5a643e5279.mp3",
+"d": 4.52,
+"m": [
+[
+9,
+3.17
+]
+]
+},
+"Thử x bằng mười xem: tám trừ mười ra âm hai mất rồi. Em chọn lại nhé.": {
+"f": "toan/907ad7c77e.mp3",
+"d": 4.04,
+"m": [
+[
+13,
+3.28
+]
+]
+},
+"Gần đúng rồi. Thử x đúng bằng tám xem, căn không có tính được không? Em chọn lại nhé.": {
+"f": "toan/62e9b66a19.mp3",
+"d": 5.33,
+"m": [
+[
+3,
+1.26
+],
+[
+15,
+4.49
+]
+]
+},
+"Cũng có căn thức lúc nào cũng tính được. Như ở đây, x bình phương không bao giờ âm, cộng thêm một thì chắc chắn dương.": {
+"f": "toan/e4e73a7812.mp3",
+"d": 6.11,
+"m": [
+[
+9,
+2.33
+]
+]
+},
+"Thấy dấu căn có chữ, việc đầu tiên là nhìn xuống dưới dấu căn và hỏi: có không âm không? Hỏi xong rồi mới tính. Mình luyện nhé!": {
+"f": "toan/3eca5efe2e.mp3",
+"d": 7.37,
+"m": [
+[
+20,
+4.99
+],
+[
+25,
+6.63
+]
+]
+},
+"Đồng hồ nhà Nam chạy nhanh năm phút, đồng hồ nhà Hà chạy chậm năm phút. Theo em, đồng hồ nhà ai lệch nhiều hơn?": {
+"f": "toan/d1f06a3b8f.mp3",
+"d": 5.83,
+"m": [
+[
+16,
+3.91
+]
+]
+},
+"Nhanh thì cũng là lệch thôi em ạ. Mình xem lại số phút lệch nhé.": {
+"f": "toan/1228fd2574.mp3",
+"d": 3.28,
+"m": [
+[
+8,
+1.89
+]
+]
+},
+"Chậm thì cũng là lệch thôi em ạ. Mình xem lại số phút lệch nhé.": {
+"f": "toan/ec0931dcc6.mp3",
+"d": 3.63,
+"m": [
+[
+8,
+2.03
+]
+]
+},
+"Đúng ý thầy rồi! Nhanh hay chậm thì cũng lệch năm phút.": {
+"f": "toan/0c35882c01.mp3",
+"d": 2.94,
+"m": [
+[
+4,
+1.32
+]
+]
+},
+"Độ lệch là giá trị tuyệt đối: của năm hay của âm năm đều là năm. Dấu căn của một bình phương cũng tính kiểu ấy.": {
+"f": "toan/644fa2c59e.mp3",
+"d": 5.78,
+"m": [
+[
+16,
+3.95
+]
+]
+},
+"Chặng trước dưới dấu căn là bình phương của số. Giờ là bình phương của cả một biểu thức, thì luật vẫn thế.": {
+"f": "toan/dfe49443d4.mp3",
+"d": 5.63,
+"m": [
+[
+10,
+2.73
+]
+]
+},
+"Khác ở chỗ: x là chữ, chưa biết âm hay dương. Nên đề thường cho thêm điều kiện. Cho x bé hơn không, thì căn của x bình phương là gì?": {
+"f": "toan/3c741b846b.mp3",
+"d": 8.33,
+"m": [
+[
+11,
+3.45
+],
+[
+18,
+5.26
+]
+]
+},
+"Là trừ x. Nghe như số âm, nhưng x đang âm sẵn, nên trừ x lại là số dương. Em thử x bằng âm ba là thấy ngay.": {
+"f": "toan/5d685142fd.mp3",
+"d": 7.21,
+"m": [
+[
+3,
+1.24
+],
+[
+19,
+5.45
+]
+]
+},
+"Làm mẫu nhé. Căn của x trừ bốn bình phương, biết x lớn hơn hoặc bằng bốn. Thầy viết gạch đứng trước, rồi xét: x trừ bốn không âm, giữ nguyên.": {
+"f": "toan/109805d760.mp3",
+"d": 8.08,
+"m": [
+[
+3,
+1.22
+],
+[
+17,
+4.71
+]
+]
+},
+"Vẫn biểu thức ấy, nhưng x bé hơn bốn thì x trừ bốn là số âm, phải lấy số đối: bốn trừ x.": {
+"f": "toan/eab7a60ed2.mp3",
+"d": 5.62,
+"m": []
+},
+"Giờ tới em. Biết x bé hơn bảy, thì căn của x trừ bảy bình phương bằng gì?": {
+"f": "toan/a76add98de.mp3",
+"d": 4.59,
+"m": [
+[
+3,
+1.45
+]
+]
+},
+"Giỏi quá! Em đã xét dấu trước: x trừ bảy âm nên lấy số đối, bảy trừ x.": {
+"f": "toan/619ee2304e.mp3",
+"d": 4.89,
+"m": [
+[
+2,
+1.43
+]
+]
+},
+"Ổn rồi! Số đối của x trừ bảy là bảy trừ x, đổi dấu cả hai.": {
+"f": "toan/f03ddd186d.mp3",
+"d": 3.82,
+"m": [
+[
+2,
+1.16
+]
+]
+},
+"Thử x bằng một xem: x trừ bảy ra âm sáu, mà dấu căn không cho ra số âm. Em chọn lại nhé.": {
+"f": "toan/0cb8031a54.mp3",
+"d": 5.7,
+"m": [
+[
+19,
+4.91
+]
+]
+},
+"Lấy số đối thì phải đổi dấu cả hai số: x thành trừ x, còn trừ bảy thành gì? Em chọn lại nhé.": {
+"f": "toan/9c15ef265a.mp3",
+"d": 5.35,
+"m": [
+[
+19,
+4.57
+]
+]
+},
+"Có khi bình phương trốn trong một hằng đẳng thức lớp tám. Thấy ba số hạng, có x bình phương, thì thử gom lại xem.": {
+"f": "toan/978ecd72ef.mp3",
+"d": 6.54,
+"m": [
+[
+12,
+2.94
+]
+]
+},
+"Còn căn trước, bình phương sau thì về đúng biểu thức dưới dấu căn, không cần gạch đứng. Vì đã viết được căn thì bên dưới không âm sẵn rồi.": {
+"f": "toan/c99554ba22.mp3",
+"d": 6.87,
+"m": [
+[
+18,
+4.57
+]
+]
+},
+"Ba bước thôi nhé: viết gạch đứng, đọc điều kiện của đề, rồi mới bỏ gạch. Bỏ qua gạch đứng là mất điểm oan nhất đấy. Vào làm nào!": {
+"f": "toan/243c244e02.mp3",
+"d": 7.38,
+"m": [
+[
+16,
+4.46
+],
+[
+26,
+6.73
+]
+]
+},
+"Cửa kho nhà ông có hai cái chốt, muốn vào thì phải mở được cả hai. Biểu thức vừa có căn vừa có mẫu cũng cài hai chốt như thế.": {
+"f": "toan/e68197763d.mp3",
+"d": 6.24,
+"m": [
+[
+16,
+3.69
+]
+]
+},
+"Chốt thứ nhất là dấu căn: x phải không âm. Chốt thứ hai là mẫu: mẫu phải khác không, như hồi em học phân thức lớp tám.": {
+"f": "toan/f205cdc2db.mp3",
+"d": 6.87,
+"m": [
+[
+10,
+3.09
+]
+]
+},
+"Căn x khác hai. Muốn biết x phải khác số nào, em trả lời câu này đã: căn x bằng hai khi x bằng mấy?": {
+"f": "toan/d0124dc5ae.mp3",
+"d": 6.19,
+"m": [
+[
+4,
+1.57
+]
+]
+},
+"Khi x bằng bốn, vì hai bình phương là bốn. Vậy x phải khác bốn, chứ không phải khác hai. Gộp hai chốt lại, em ghi cả hai điều kiện.": {
+"f": "toan/32695bb84f.mp3",
+"d": 7.94,
+"m": [
+[
+10,
+2.94
+],
+[
+20,
+5.57
+]
+]
+},
+"Còn khi dấu căn nằm trọn dưới mẫu thì sao? Dưới căn phải không âm, mà mẫu lại khác không. Gộp lại: dưới căn phải dương hẳn.": {
+"f": "toan/cb08b5a482.mp3",
+"d": 7.51,
+"m": [
+[
+10,
+2.5
+],
+[
+20,
+5.59
+]
+]
+},
+"Mẫu này lại khác nhé: căn x cộng ba. Có số x nào làm cho nó bằng không được không?": {
+"f": "toan/8a0b4e0425.mp3",
+"d": 4.9,
+"m": [
+[
+9,
+2.77
+]
+]
+},
+"Không bao giờ! Căn x không âm, cộng thêm ba thì ít nhất cũng là ba. Chốt thứ hai tự mở, chỉ còn điều kiện x không âm.": {
+"f": "toan/2eec892481.mp3",
+"d": 6.78,
+"m": [
+[
+3,
+1.23
+],
+[
+16,
+4.64
+]
+]
+},
+"Thử mở khoá nhé. Biểu thức này cần điều kiện gì?": {
+"f": "toan/1a2df5f636.mp3",
+"d": 2.79,
+"m": [
+[
+4,
+1.33
+]
+]
+},
+"Mở được cả hai chốt! Căn x bằng ba khi x bằng chín, nên phải bỏ số chín.": {
+"f": "toan/bbf37510c2.mp3",
+"d": 4.66,
+"m": [
+[
+5,
+1.49
+]
+]
+},
+"Đủ hai điều kiện rồi đấy: x không âm, và x khác chín.": {
+"f": "toan/e8358ad6df.mp3",
+"d": 3.24,
+"m": []
+},
+"Thay x bằng ba xem: mẫu là căn ba trừ ba, có bằng không đâu. Căn x bằng ba khi x bằng mấy? Em chọn lại nhé.": {
+"f": "toan/a5e7ae832d.mp3",
+"d": 6.97,
+"m": [
+[
+15,
+4.01
+],
+[
+23,
+6.21
+]
+]
+},
+"Mới mở được chốt mẫu thôi. Còn chốt dấu căn nữa. Em chọn lại nhé.": {
+"f": "toan/31e822a47a.mp3",
+"d": 4.01,
+"m": [
+[
+6,
+1.74
+],
+[
+11,
+3.17
+]
+]
+},
+"Trong đề thi, ba mẫu này hay đi chung một bài. Cả ba chỉ cần một điều kiện chung: x không âm và x khác chín.": {
+"f": "toan/8509298f39.mp3",
+"d": 6.17,
+"m": [
+[
+11,
+2.69
+]
+]
+},
+"Hai lỗi mất điểm nhiều nhất: quên ghi x không âm, và ghi x khác ba thay vì khác chín. Thử lại một số là em phát hiện ra liền.": {
+"f": "toan/9045c8e3e3.mp3",
+"d": 7.53,
+"m": [
+[
+20,
+5.67
+]
+]
+},
+"Từ giờ gặp biểu thức nào em cũng đi kiểm tra chốt trước: chốt căn, rồi chốt mẫu. Xong hết mới bước vào trong. Đi thôi em!": {
+"f": "toan/feca3c23b8.mp3",
+"d": 7.04,
+"m": [
+[
+18,
+4.54
+],
+[
+24,
+6.48
 ]
 ]
 }

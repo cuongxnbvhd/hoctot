@@ -23,5 +23,6 @@
     { "id": "nv9", "lop": 8, "ten": "Chạy nhanh hơn", "file": "lop-8/nv9.json" }
   ] }, { "id": "thoi-gian", "ten": "Hôm qua, ngày mai", "dich": "Đỉnh Các thì lớp 8",
   "chang": [
-    { "id": "tg1", "lop": 6, "ten": "Hôm qua", "file": "lop-6/tg1.json" }
+    { "id": "tg1", "lop": 6, "ten": "Hôm qua", "file": "lop-6/tg1.json" },
+    { "id": "tg2", "lop": 6, "ten": "Nên và phải", "file": "lop-6/tg2.json" }
   ] } ] }

@@ -44,7 +44,7 @@
       "id": "b",
       "ten": "Khử mẫu rồi đối chiếu",
       "giang": [
-        { "dang": "chao", "noi": "Chào em! Minh cầm vé tới rạp xiếc, xếp hàng mãi mới đến lượt. Chú soát vé nhìn kĩ rồi bảo: vé này ghi ngày hôm qua. Minh có được vào không?", "cho": 3 },
+        { "dang": "chao", "noi": "Chào em! Minh cầm vé tới rạp xiếc, xếp hàng mãi mới đến lượt. Chú soát vé nhìn kĩ rồi bảo: vé này ghi ngày hôm qua. Minh có được vào không?", "bang": "Vé xem xiếc: ghi ngày hôm qua", "cho": 3 },
         { "noi": "Không rồi! Có vé trong tay vẫn chưa chắc được vào. Phương trình có ẩn ở mẫu cũng thế: tính ra x rồi, vẫn phải đem ra cổng soát lại.", "bang": "Tìm ra $x$ → soát điều kiện → mới là nghiệm" },
         { "xoa": true, "noi": "Mình làm một bài nhé. Bước một: tìm điều kiện xác định, như em vừa học.", "bang": "$~4/(x - 1) = 6/(x + 1)$\n**1.** Điều kiện xác định: $x != 1$ và $x != -1$" },
         { "noi": "Bước hai: khử mẫu. Nhân cả hai vế với tích hai mẫu. Mẫu của mình thì gọn mất, còn lại mẫu của bạn. Bốn nhân x cộng một, sáu nhân x trừ một.", "bang": "**2.** $~4(x + 1) = 6(x - 1)$" },

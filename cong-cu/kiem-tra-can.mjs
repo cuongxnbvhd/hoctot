@@ -144,6 +144,8 @@ export function soatCan(c, dk, loi, bao) {
       return true;
     }
   }
+  // Xếp các số từ bé đến lớn
+  if (c.dang === 'sap-xep' && /từ bé đến lớn/.test(c.de)) { const g = c.buoc.map((s) => tinh(congThucTrong(s))); g.slice(1).forEach((x, i) => { if (soSanh(g[i], x) >= 0) loi(`${c.buoc[i]} không bé hơn ${c.buoc[i + 1]}`); }); return true; }
   // Các dòng của một bài giải là phương trình cùng một chữ: dòng đúng thì cùng nghiệm, dòng sai thì khác
   if (['tim-loi', 'sap-xep'].includes(c.dang) && !c.khong_kiem) {
     const dong = c.dong || c.buoc, m = dong.map((s) => { const p = congThucTrong(s); const n = p && /^\s*~/.test(p) && laQH(p); return n && cacBien(n).size === 1 ? [...cacBien(n)][0] : null; });

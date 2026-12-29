@@ -442,7 +442,7 @@ export function soat(chi = []) {
         if (c.dang === 'dien' && c.pt) tay(`máy đã giải "pt", còn đề bằng lời có đúng với ${c.pt} không thì phải tự đọc`);
         else if (c.dang === 'dien' && !TINH_DUOC.test(c.de) && !GIA_TRI.test(c.de) && !(TIM_X.test(c.de) && /\$~/.test(c.de))) tay('đề bằng lời, máy không tính được đáp số');
         if (c.dang === 'dung-sai') tay('có ý máy không xét được, tự làm lại từng ý');
-        if (c.dang === 'sap-xep') tay('máy không biết thứ tự các bước có hợp lý không');
+        if (c.dang === 'sap-xep' && !/từ bé đến lớn/.test(c.de)) tay('máy không biết thứ tự các bước có hợp lý không');
         if (c.dang === 'tim-loi' && c.khong_kiem) tay('đã tắt soát dòng sai');
         if (c.dang === 'ghep-cau') tay(`có mảnh thừa hay cách xếp nào khác cũng ra câu đúng không: ${[...c.manh, ...(c.thua || []).map((t) => `(${t.c})`)].join(' / ')}`);
         if (c.dang === 'ghep' && c.cap.some((x) => !x.every((s) => congThucTrong(s) && !/[;=]/.test(s)))) tay('ghép bằng lời, máy không soát được cặp');

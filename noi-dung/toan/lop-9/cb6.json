@@ -1,0 +1,256 @@
+{
+  "id": "cb6",
+  "ten": "Rút gọn biểu thức có căn",
+  "lop": 9,
+  "sgk": "Toán 9, Bài 9",
+  "mo_ta": "Ghép mọi miếng đã học lại: đưa ra ngoài, trục căn, phân tích thành nhân tử. Dạng này hay gặp trong đề thi vào 10.",
+  "y": [
+    {
+      "id": "a",
+      "ten": "Rút gọn biểu thức số",
+      "giang": [
+        { "dang": "chao", "noi": "Chú thợ sửa đồng hồ có thói quen hay lắm: tháo ra từng cụm, lau sạch từng cụm, rồi mới lắp lại. Chẳng bao giờ chú ôm cả cái đồng hồ mà lau.", "bang": "Tháo từng cụm → làm sạch → lắp lại" },
+        { "xoa": true, "noi": "Biểu thức dài cũng làm vậy. Em tách ra từng số hạng, làm gọn từng cái, rồi mới cộng trừ. Nhìn dài thế thôi, chỉ có ba cụm.", "bang": "$sqrt(20) - 10/sqrt(5) + sqrt((1 - sqrt(5))^2)$" },
+        { "dang": "nghi", "noi": "Cụm một: căn hai mươi là hai căn năm. Cụm hai: mười chia căn năm cũng là hai căn năm. Cụm ba mới khó. Em thử xem nó bằng gì?", "bang": "$sqrt(20) = 2sqrt(5)$, $10/sqrt(5) = 2sqrt(5)$\n$sqrt((1 - sqrt(5))^2) = ?$", "cho": 6 },
+        { "xoa": true, "noi": "Căn của một bình phương thì ra giá trị tuyệt đối. Một bé hơn căn năm, trong ngoặc âm, nên lấy số đối: căn năm trừ một.", "bang": "$sqrt((1 - sqrt(5))^2) = |1 - sqrt(5)| = sqrt(5) - 1$\nvì $1 < sqrt(5)$" },
+        { "noi": "Sạch cả ba cụm rồi, giờ lắp lại. Hai căn năm trừ hai căn năm là hết, chỉ còn căn năm trừ một. Gọn chưa!", "bang": "$2sqrt(5) - 2sqrt(5) + sqrt(5) - 1 = sqrt(5) - 1$" },
+        { "xoa": true, "noi": "Hỏi nhanh em một cụm nhé. Căn của ba trừ căn mười, tất cả bình phương, thì bằng gì?", "bang": "$sqrt((3 - sqrt(10))^2)$", "chon": ["$3 - sqrt(10)$", "$sqrt(10) - 3$", "$sqrt(10) + 3$"], "dung": 1, "khen": "Mắt tinh ghê! Ba là căn chín, bé hơn căn mười, nên phải đổi chỗ.", "khen_lai": "Được rồi đấy, căn mười trừ ba. Kết quả của dấu căn phải không âm.", "sua": ["Em so ba với căn mười xem số nào lớn hơn. Kết quả có bị âm không? Em chọn lại nhé.", null, "Trong ngoặc là phép trừ, bỏ dấu căn đi vẫn là phép trừ. Em chọn lại nhé."] },
+        { "xoa": true, "noi": "Có lúc bình phương giấu kĩ. Bốn cộng hai căn ba, em thấy có số hai đứng trước căn không? Đấy là dấu vết của hai lần tích.", "bang": "$sqrt(4 + 2sqrt(3))$\n$(A + B)^2 = A^2 + 2AB + B^2$" },
+        { "noi": "Tích là căn ba, thì hai số là căn ba và một. Thử lại: ba cộng một đúng bằng bốn. Vậy bên trong là bình phương của căn ba cộng một.", "bang": "$4 + 2sqrt(3) = 3 + 2sqrt(3) + 1 = (sqrt(3) + 1)^2$\n$sqrt(4 + 2sqrt(3)) = |sqrt(3) + 1| = sqrt(3) + 1$" },
+        { "xoa": true, "noi": "Gặp phân số thì ngó tử trước đã. Tử có nhân tử chung mà giống mẫu thì rút gọn luôn, khỏi cần trục căn.", "bang": "$(sqrt(6) - sqrt(3))/(sqrt(2) - 1) = (sqrt(3) * (sqrt(2) - 1))/(sqrt(2) - 1) = sqrt(3)$" },
+        { "dang": "mung", "xoa": true, "noi": "Tháo từng cụm, lau từng cụm, lắp lại. Biểu thức dài mấy thì em cũng đi được từng bước. Mang đồ nghề ra nào, mình bắt đầu!", "bang": "1. Tách từng số hạng\n2. Làm gọn: đưa ra ngoài, trục căn, bỏ gạch đứng\n3. Gom các căn giống nhau" }
+      ],
+      "ghi_nho": [
+        "Làm gọn **từng số hạng** rồi mới cộng, trừ.",
+        "Gặp $sqrt((a - sqrt(b))^2)$ thì so $a$ với $sqrt(b)$ trước, để kết quả không âm.",
+        "Tử có nhân tử giống mẫu thì rút gọn ngay, khỏi trục căn."
+      ],
+      "cau": [
+        { "id": "a1", "dang": "dien", "muc": 1, "tham": { "b": "2|3|7", "k": "2..6", "m": "2..4" }, "voi": ["k - m > 1"], "de": "Điền số vào ô trống: $~sqrt({k*k*b}) - {m*b}/sqrt({b}) = ?sqrt({b})$", "dap": "{k-m}", "goi_y": ["$sqrt({k*k*b}) = {k}sqrt({b})$", "${m*b}/sqrt({b}) = {m}sqrt({b})$. Rồi trừ."], "giai": ["${k}sqrt({b}) - {m}sqrt({b}) = {k-m}sqrt({b})$"] },
+        { "id": "a2", "dang": "chon", "muc": 1, "de": "Rút gọn $sqrt((2 - sqrt(3))^2) + sqrt(3)$", "bang": "sqrt((2 - sqrt(3))^2) + sqrt(3)", "dung": "$2$", "nhieu": [{ "c": "$2sqrt(3) - 2$", "vi": "$2 > sqrt(3)$ nên $2 - sqrt(3)$ dương, giữ nguyên." }, { "c": "$2 + 2sqrt(3)$", "vi": "Trong ngoặc là phép trừ, bỏ căn đi vẫn là trừ." }, { "c": "$2 - 2sqrt(3)$", "vi": "Phía sau là cộng $sqrt(3)$, không phải trừ." }], "goi_y": ["So 2 với $sqrt(3)$: 2 là căn của số nào?", "$2 - sqrt(3) + sqrt(3)$"], "giai": ["$2 > sqrt(3)$ nên $sqrt((2 - sqrt(3))^2) = 2 - sqrt(3)$", "$2 - sqrt(3) + sqrt(3) = 2$"], "khac": [{ "de": "Rút gọn $sqrt((sqrt(7) - 3)^2) + sqrt(7)$", "bang": "sqrt((sqrt(7) - 3)^2) + sqrt(7)", "dung": "$3$", "nhieu": [{ "c": "$2sqrt(7) - 3$", "vi": "$sqrt(7) < 3$ nên $sqrt(7) - 3$ âm, phải lấy số đối." }, { "c": "$3 + 2sqrt(7)$", "vi": "Trong ngoặc là phép trừ, bỏ căn đi vẫn là trừ." }, { "c": "$3 - 2sqrt(7)$", "vi": "Phía sau là cộng $sqrt(7)$, không phải trừ." }], "goi_y": ["So $sqrt(7)$ với 3: 3 là căn của số nào?", "$3 - sqrt(7) + sqrt(7)$"], "giai": ["$sqrt(7) < 3$ nên $sqrt((sqrt(7) - 3)^2) = 3 - sqrt(7)$", "$3 - sqrt(7) + sqrt(7) = 3$"] }] },
+        { "id": "a3", "dang": "chon", "muc": 2, "de": "Rút gọn $2sqrt(27) - 9/sqrt(3) + sqrt(12)$", "bang": "2sqrt(27) - 9/sqrt(3) + sqrt(12)", "dung": "$5sqrt(3)$", "nhieu": [{ "c": "$11sqrt(3)$", "vi": "$9/sqrt(3) = 3sqrt(3)$ phải trừ đi, không cộng." }, { "c": "$8sqrt(3) - 3$", "vi": "$9/sqrt(3) = (9sqrt(3))/3$, tử còn $sqrt(3)$." }, { "c": "$2sqrt(3)$", "vi": "$2sqrt(27) = 2 * 3sqrt(3)$, đừng quên số 2." }], "goi_y": ["Làm gọn từng cụm: $2sqrt(27) = 2 * 3sqrt(3)$.", "$9/sqrt(3) = 3sqrt(3)$ và $sqrt(12) = 2sqrt(3)$"], "giai": ["$6sqrt(3) - 3sqrt(3) + 2sqrt(3) = 5sqrt(3)$"], "khac": [{ "de": "Rút gọn $3sqrt(8) - 10/sqrt(2) + sqrt(18)$", "bang": "3sqrt(8) - 10/sqrt(2) + sqrt(18)", "dung": "$4sqrt(2)$", "nhieu": [{ "c": "$14sqrt(2)$", "vi": "$10/sqrt(2) = 5sqrt(2)$ phải trừ đi, không cộng." }, { "c": "$9sqrt(2) - 5$", "vi": "$10/sqrt(2) = (10sqrt(2))/2$, tử còn $sqrt(2)$." }, { "c": "$0$", "vi": "$3sqrt(8) = 3 * 2sqrt(2)$, đừng quên số 3." }], "goi_y": ["Làm gọn từng cụm: $3sqrt(8) = 3 * 2sqrt(2)$.", "$10/sqrt(2) = 5sqrt(2)$ và $sqrt(18) = 3sqrt(2)$"], "giai": ["$6sqrt(2) - 5sqrt(2) + 3sqrt(2) = 4sqrt(2)$"] }] },
+        { "id": "a4", "dang": "chon", "muc": 2, "de": "Rút gọn $1/(sqrt(3) - 1) - 1/(sqrt(3) + 1)$", "bang": "1/(sqrt(3) - 1) - 1/(sqrt(3) + 1)", "dung": "$1$", "nhieu": [{ "c": "$sqrt(3)$", "vi": "Đây là khi cộng hai phân số. Đề bài là phép trừ." }, { "c": "$0$", "vi": "Hai mẫu khác nhau: một bên trừ 1, một bên cộng 1." }, { "c": "$2$", "vi": "Mẫu chung là $3 - 1 = 2$, tử cũng là 2." }], "goi_y": ["Hai mẫu là liên hợp, mẫu chung là $3 - 1$.", "Tử: $(sqrt(3) + 1) - (sqrt(3) - 1)$, cẩn thận dấu trừ trước ngoặc."], "giai": ["$((sqrt(3) + 1) - (sqrt(3) - 1))/(3 - 1)$", "$= 2/2 = 1$"], "khac": [{ "de": "Rút gọn $1/(sqrt(5) - 2) - 1/(sqrt(5) + 2)$", "bang": "1/(sqrt(5) - 2) - 1/(sqrt(5) + 2)", "dung": "$4$", "nhieu": [{ "c": "$2sqrt(5)$", "vi": "Đây là khi cộng hai phân số. Đề bài là phép trừ." }, { "c": "$0$", "vi": "Hai mẫu khác nhau: một bên trừ 2, một bên cộng 2." }, { "c": "$4/3$", "vi": "Mẫu chung là $5 - 4 = 1$, không phải $5 - 2$." }], "goi_y": ["Hai mẫu là liên hợp, mẫu chung là $5 - 4$.", "Tử: $(sqrt(5) + 2) - (sqrt(5) - 2)$, cẩn thận dấu trừ trước ngoặc."], "giai": ["$((sqrt(5) + 2) - (sqrt(5) - 2))/(5 - 4)$", "$= 4/1 = 4$"] }] },
+        { "id": "a5", "dang": "tim-loi", "muc": 2, "de": "Tìm dòng sai đầu tiên trong bài rút gọn sau", "dong": ["$sqrt((sqrt(2) - 3)^2) + sqrt(8)$", "$= sqrt(2) - 3 + 2sqrt(2)$", "$= 3sqrt(2) - 3$"], "sai": 1, "sua": "$= 3 - sqrt(2) + 2sqrt(2) = 3 + sqrt(2)$", "goi_y": ["$sqrt(2) - 3$ là số âm hay dương?"], "giai": ["$sqrt(2) < 3$ nên $sqrt((sqrt(2) - 3)^2) = 3 - sqrt(2)$", "$3 - sqrt(2) + 2sqrt(2) = 3 + sqrt(2)$"], "khac": [{ "dong": ["$sqrt(45) - (sqrt(10) - sqrt(5))/(sqrt(2) - 1)$", "$= 3sqrt(5) - (sqrt(5) * (sqrt(2) - 1))/(sqrt(2) - 1)$", "$= 3sqrt(5) - sqrt(5)$", "$= 3$"], "sai": 3, "sua": "$= 2sqrt(5)$", "goi_y": ["Ba quả cam bớt một quả cam thì còn mấy quả cam?"], "giai": ["$3sqrt(5) - sqrt(5) = 2sqrt(5)$, phần $sqrt(5)$ không mất đi được."] }] },
+        { "id": "a6", "dang": "chon", "muc": 3, "de": "Rút gọn $sqrt(6 + 2sqrt(5)) - sqrt(5)$", "bang": "sqrt(6 + 2sqrt(5)) - sqrt(5)", "dung": "$1$", "nhieu": [{ "c": "$sqrt(6) + sqrt(5)$", "vi": "Căn của tổng không tách ra được." }, { "c": "$5$", "vi": "$6 + 2sqrt(5) = (sqrt(5) + 1)^2$, số đi cùng $sqrt(5)$ là 1." }, { "c": "$2sqrt(5) + 1$", "vi": "Phía sau là trừ $sqrt(5)$, không phải cộng." }], "goi_y": ["Tìm hai số có tích là $sqrt(5)$, tổng hai bình phương là 6.", "Hai số ấy là $sqrt(5)$ và 1."], "giai": ["$6 + 2sqrt(5) = 5 + 2sqrt(5) + 1 = (sqrt(5) + 1)^2$", "$sqrt(5) + 1$ dương nên $|sqrt(5) + 1| = sqrt(5) + 1$", "$sqrt(5) + 1 - sqrt(5) = 1$"], "khac": [{ "de": "Rút gọn $sqrt(8 - 2sqrt(7)) + 1$", "bang": "sqrt(8 - 2sqrt(7)) + 1", "dung": "$sqrt(7)$", "nhieu": [{ "c": "$sqrt(8) - sqrt(7) + 1$", "vi": "Căn của hiệu không tách ra được." }, { "c": "$2 - sqrt(7)$", "vi": "$sqrt(7) > 1$ nên bỏ gạch đứng phải ra $sqrt(7) - 1$." }, { "c": "$sqrt(7) + 2$", "vi": "Trước căn 7 là dấu trừ, nên là bình phương của $sqrt(7) - 1$." }], "goi_y": ["Tìm hai số có tích là $sqrt(7)$, tổng hai bình phương là 8.", "Hai số ấy là $sqrt(7)$ và 1. Số nào lớn hơn?"], "giai": ["$8 - 2sqrt(7) = 7 - 2sqrt(7) + 1 = (sqrt(7) - 1)^2$", "$sqrt(7) > 1$ nên $|sqrt(7) - 1| = sqrt(7) - 1$", "$sqrt(7) - 1 + 1 = sqrt(7)$"] }] },
+        { "id": "a7", "dang": "chon", "muc": 3, "de": "Rút gọn $(sqrt(15) - sqrt(5))/(sqrt(3) - 1) - 4/(sqrt(5) - 1)$", "bang": "(sqrt(15) - sqrt(5))/(sqrt(3) - 1) - 4/(sqrt(5) - 1)", "dung": "$-1$", "nhieu": [{ "c": "$1$", "vi": "Trừ cả ngoặc: $sqrt(5) - (sqrt(5) + 1)$, dấu trừ áp vào cả số 1." }, { "c": "$2sqrt(5) + 1$", "vi": "Ở giữa là phép trừ, không phải cộng." }, { "c": "$sqrt(3) - sqrt(5) - 1$", "vi": "Phân số đầu: đặt $sqrt(5)$ làm nhân tử chung thì còn $sqrt(5)$." }], "goi_y": ["$sqrt(15) - sqrt(5) = sqrt(5) * (sqrt(3) - 1)$", "Trục căn: $4/(sqrt(5) - 1) = (4(sqrt(5) + 1))/4$"], "giai": ["Phân số đầu bằng $sqrt(5)$, phân số sau bằng $sqrt(5) + 1$.", "$sqrt(5) - (sqrt(5) + 1) = -1$"], "khac": [{ "de": "Rút gọn $(sqrt(14) - sqrt(7))/(sqrt(2) - 1) - 3/(sqrt(7) - 2)$", "bang": "(sqrt(14) - sqrt(7))/(sqrt(2) - 1) - 3/(sqrt(7) - 2)", "dung": "$-2$", "nhieu": [{ "c": "$2$", "vi": "Trừ cả ngoặc: $sqrt(7) - (sqrt(7) + 2)$, dấu trừ áp vào cả số 2." }, { "c": "$2sqrt(7) + 2$", "vi": "Ở giữa là phép trừ, không phải cộng." }, { "c": "$sqrt(2) - sqrt(7) - 2$", "vi": "Phân số đầu: đặt $sqrt(7)$ làm nhân tử chung thì còn $sqrt(7)$." }], "goi_y": ["$sqrt(14) - sqrt(7) = sqrt(7) * (sqrt(2) - 1)$", "Trục căn: $3/(sqrt(7) - 2) = (3(sqrt(7) + 2))/3$"], "giai": ["Phân số đầu bằng $sqrt(7)$, phân số sau bằng $sqrt(7) + 2$.", "$sqrt(7) - (sqrt(7) + 2) = -2$"] }] }
+      ]
+    },
+    {
+      "id": "b",
+      "ten": "Phân tích biểu thức có căn",
+      "giang": [
+        { "dang": "chao", "noi": "Bố Nam có tấm ván vuông rộng x mét vuông, cưa bỏ ở góc một miếng vuông cạnh hai mét. Phần còn lại xẻ đôi rồi ghép, được một tấm hình chữ nhật. Tấm ấy rộng, dài bao nhiêu nhỉ?", "hinh": { "loai": "phang", "diem": { "a": "0 0", "b": "5 0", "c": "5 3", "d": "3 3", "e": "3 5", "f": "0 5", "h": "5 5" }, "doan": "abcdefa", "dut": "che", "to": ["abcdef"], "do": { "ab": "√x m", "hc": "2 m" }, "cao": 150 }, "bang": "Cả tấm: $x$ m². Phần còn lại: $x - 4$ (m²)" },
+        { "noi": "Tấm ván vuông rộng x thì cạnh là căn x. Ghép xong, một chiều là căn x trừ hai, chiều kia là căn x cộng hai. Nhân lại đúng bằng x trừ bốn.", "bang": "$x - 4 = (sqrt(x) - 2)(sqrt(x) + 2)$ với $~x >= 0$" },
+        { "xoa": true, "noi": "Bí quyết là nhìn x thành căn x bình phương. Thế thì x trừ bốn chính là hiệu hai bình phương, em gặp ở lớp tám rồi.", "bang": "Với $~x >= 0$: $x = (sqrt(x))^2$\n$x - 4 = (sqrt(x))^2 - 2^2$" },
+        { "dang": "nghi", "xoa": true, "noi": "Em thử với x trừ hai mươi lăm nhé. Hai mươi lăm là bình phương của số nào? Rồi viết ra hai ngoặc.", "bang": "$x - 25$ với $~x >= 0$", "cho": 5 },
+        { "noi": "Là căn x trừ năm nhân căn x cộng năm. Dạng này gặp suốt trong bài rút gọn, em nên thuộc như thuộc bảng nhân.", "bang": "$x - 25 = (sqrt(x) - 5)(sqrt(x) + 5)$" },
+        { "xoa": true, "noi": "Kiểu thứ hai: đặt nhân tử chung. Ba căn x và x đều có căn x, vì x là căn x nhân căn x. Lấy căn x ra ngoài ngoặc là xong.", "bang": "$x + 3sqrt(x) = sqrt(x) * sqrt(x) + 3sqrt(x)$\n$= sqrt(x) * (sqrt(x) + 3)$" },
+        { "xoa": true, "noi": "Kiểu thứ ba: bình phương của tổng hay hiệu. Thấy đủ x, một số lần căn x và một số bình phương, thì thử gom lại.", "bang": "$x + 6sqrt(x) + 9 = (sqrt(x))^2 + 2 * sqrt(x) * 3 + 3^2$\n$= (sqrt(x) + 3)^2$" },
+        { "xoa": true, "noi": "Tới em đây. Với x không âm, x trừ năm căn x phân tích thành gì?", "bang": "$x - 5sqrt(x)$", "chon": ["$(sqrt(x) - 5)(sqrt(x) + 5)$", "$sqrt(x) * (x - 5)$", "$sqrt(x) * (sqrt(x) - 5)$"], "dung": 2, "khen": "Lấy nhân tử chung gọn ghẽ! Nhân thử lại thì ra đúng x trừ năm căn x.", "khen_lai": "Đúng rồi. Lấy căn x ra ngoài, trong ngoặc còn căn x trừ năm.", "sua": ["Nhân lại thì ra x trừ hai mươi lăm. Hai số hạng ở đây có chung cái gì? Em chọn lại nhé.", "Nhân lại xem: căn x nhân x đâu có bằng x. Em chọn lại nhé.", null] },
+        { "xoa": true, "noi": "Phân tích để làm gì? Để rút gọn phân thức. Tử và mẫu có chung một ngoặc thì gạch đi, y như hồi lớp tám.", "bang": "Với $~x >= 0$, $~x != 4$:\n$(x - 4)/(sqrt(x) - 2) = ((sqrt(x) - 2)(sqrt(x) + 2))/(sqrt(x) - 2) = sqrt(x) + 2$" },
+        { "xoa": true, "noi": "Chỉ gạch được khi cả tử, cả mẫu đã thành tích. Đang cộng, đang trừ mà gạch là sai to đấy nhé.", "bang": "Với $~x > 0$:\n$~(x - 4)/(x + 2sqrt(x)) = (-4)/(2sqrt(x))$ ✗\n$(x - 4)/(x + 2sqrt(x)) = ((sqrt(x) - 2)(sqrt(x) + 2))/(sqrt(x) * (sqrt(x) + 2)) = (sqrt(x) - 2)/sqrt(x)$ ✓", "dk": "x > 0; x != 4" },
+        { "dang": "mung", "xoa": true, "noi": "Có ba kiểu: hiệu hai bình phương, nhân tử chung, bình phương của tổng. Em nhận mặt được cả ba thì bài rút gọn đã xong một nửa. Luyện mắt nào!", "bang": "$x - 9$: hiệu hai bình phương\n$x - 3sqrt(x)$: nhân tử chung\n$x - 6sqrt(x) + 9$: bình phương một hiệu" }
+      ],
+      "ghi_nho": [
+        "Với $~x >= 0$ thì $x = (sqrt(x))^2$, nên $x - 9 = (sqrt(x) - 3)(sqrt(x) + 3)$.",
+        "Nhân tử chung: $x - 3sqrt(x) = sqrt(x) * (sqrt(x) - 3)$.",
+        "Tử và mẫu đã thành **tích** thì mới được rút gọn ngoặc chung."
+      ],
+      "cau": [
+        { "id": "b1", "dang": "chon", "muc": 1, "de": "Với $~x >= 0$, phân tích $x - 16$ thành nhân tử", "bang": "x - 16", "dung": "$(sqrt(x) - 4)(sqrt(x) + 4)$", "nhieu": [{ "c": "$(sqrt(x) - 4)^2$", "vi": "Khai triển ra $x - 8sqrt(x) + 16$." }, { "c": "$(sqrt(x) - 8)(sqrt(x) + 8)$", "vi": "Nhân lại ra $x - 64$. 16 là bình phương của 4." }, { "c": "$(x - 4)(x + 4)$", "vi": "Nhân lại ra $x^2 - 16$." }], "goi_y": ["Viết $x = (sqrt(x))^2$ và $16 = 4^2$."], "giai": ["$x - 16 = (sqrt(x))^2 - 4^2 = (sqrt(x) - 4)(sqrt(x) + 4)$"], "khac": [{ "de": "Với $~x >= 0$, phân tích $x - 36$ thành nhân tử", "bang": "x - 36", "dung": "$(sqrt(x) - 6)(sqrt(x) + 6)$", "nhieu": [{ "c": "$(sqrt(x) - 6)^2$", "vi": "Khai triển ra $x - 12sqrt(x) + 36$." }, { "c": "$(sqrt(x) - 18)(sqrt(x) + 18)$", "vi": "Nhân lại ra $x - 324$. 36 là bình phương của 6." }, { "c": "$(x - 6)(x + 6)$", "vi": "Nhân lại ra $x^2 - 36$." }], "goi_y": ["Viết $x = (sqrt(x))^2$ và $36 = 6^2$."], "giai": ["$x - 36 = (sqrt(x))^2 - 6^2 = (sqrt(x) - 6)(sqrt(x) + 6)$"] }] },
+        { "id": "b2", "dang": "dien", "muc": 1, "tham": { "a": "2|4|6|7|8|9|10|11|12" }, "dk": "x >= 0", "de": "Với $~x >= 0$, điền số vào ô trống: $~x + {a}sqrt(x) = sqrt(x) * (sqrt(x) + ?)$", "dap": "{a}", "goi_y": ["$x = sqrt(x) * sqrt(x)$", "Lấy $sqrt(x)$ ra khỏi ${a}sqrt(x)$ thì còn lại số mấy?"], "giai": ["$x + {a}sqrt(x) = sqrt(x) * sqrt(x) + {a}sqrt(x) = sqrt(x) * (sqrt(x) + {a})$"] },
+        { "id": "b3", "dang": "ghep", "muc": 2, "dk": "x >= 0", "de": "Với $~x >= 0$, ghép mỗi biểu thức với dạng tích của nó", "cap": [["$x - 1$", "$(sqrt(x) - 1)(sqrt(x) + 1)$"], ["$x - sqrt(x)$", "$sqrt(x) * (sqrt(x) - 1)$"], ["$x - 2sqrt(x) + 1$", "$(sqrt(x) - 1)^2$"], ["$x + 2sqrt(x) + 1$", "$(sqrt(x) + 1)^2$"]], "goi_y": ["Ba số hạng thì nghĩ tới bình phương của tổng hay hiệu.", "Hai số hạng: có $sqrt(x)$ chung không, hay là hiệu hai bình phương?"], "giai": ["$x - 1 = (sqrt(x))^2 - 1^2$", "$x - sqrt(x)$ có nhân tử chung $sqrt(x)$", "$x - 2sqrt(x) + 1$ và $x + 2sqrt(x) + 1$ là bình phương của hiệu, của tổng"], "khac": [{ "cap": [["$x - 49$", "$(sqrt(x) - 7)(sqrt(x) + 7)$"], ["$x + 7sqrt(x)$", "$sqrt(x) * (sqrt(x) + 7)$"], ["$x + 14sqrt(x) + 49$", "$(sqrt(x) + 7)^2$"], ["$x - 14sqrt(x) + 49$", "$(sqrt(x) - 7)^2$"]], "goi_y": ["Ba số hạng thì nghĩ tới bình phương của tổng hay hiệu.", "Hai số hạng: có $sqrt(x)$ chung không, hay là hiệu hai bình phương?"], "giai": ["$x - 49 = (sqrt(x))^2 - 7^2$", "$x + 7sqrt(x)$ có nhân tử chung $sqrt(x)$", "$x + 14sqrt(x) + 49$ và $x - 14sqrt(x) + 49$ là bình phương của tổng, của hiệu"] }] },
+        { "id": "b4", "dang": "chon", "muc": 2, "de": "Rút gọn $(x - 9)/(sqrt(x) + 3)$ với $~x >= 0$", "bang": "(x - 9)/(sqrt(x) + 3)", "dung": "$sqrt(x) - 3$", "nhieu": [{ "c": "$sqrt(x) + 3$", "vi": "Gạch ngoặc $sqrt(x) + 3$ đi thì ngoặc còn lại là $sqrt(x) - 3$." }, { "c": "$x - 3$", "vi": "$x - 9 = (sqrt(x) - 3)(sqrt(x) + 3)$, trong ngoặc là $sqrt(x)$." }, { "c": "$sqrt(x) - 9$", "vi": "9 là bình phương của 3, nên trong ngoặc là số 3." }], "goi_y": ["Phân tích tử: $x - 9$ là hiệu hai bình phương.", "Tử và mẫu có chung ngoặc nào?"], "giai": ["$x - 9 = (sqrt(x) - 3)(sqrt(x) + 3)$", "Rút gọn ngoặc $sqrt(x) + 3$, còn $sqrt(x) - 3$."], "khac": [{ "de": "Rút gọn $(x + 5sqrt(x))/(sqrt(x) + 5)$ với $~x >= 0$", "bang": "(x + 5sqrt(x))/(sqrt(x) + 5)", "dung": "$sqrt(x)$", "nhieu": [{ "c": "$x$", "vi": "Đặt $sqrt(x)$ làm nhân tử chung, nên còn $sqrt(x)$." }, { "c": "$sqrt(x) + 5$", "vi": "Ngoặc này đã rút gọn với mẫu rồi." }, { "c": "$x + sqrt(x)$", "vi": "Tử đang là tổng, phải phân tích thành tích rồi mới gạch." }], "goi_y": ["Phân tích tử: đặt $sqrt(x)$ làm nhân tử chung.", "Tử và mẫu có chung ngoặc nào?"], "giai": ["$x + 5sqrt(x) = sqrt(x) * (sqrt(x) + 5)$", "Rút gọn ngoặc $sqrt(x) + 5$, còn $sqrt(x)$."] }] },
+        { "id": "b5", "dang": "tim-loi", "muc": 2, "dk": "x >= 0; x != 4", "de": "Tìm dòng sai đầu tiên khi rút gọn biểu thức với $~x >= 0$, $~x != 4$", "dong": ["$(x - 4sqrt(x) + 4)/(x - 4)$", "$= (sqrt(x) - 2)^2/((sqrt(x) - 2)(sqrt(x) + 2))$", "$= (sqrt(x) - 2)/(sqrt(x) + 2)$", "$= (-2)/2$"], "sai": 3, "sua": "Dừng ở $(sqrt(x) - 2)/(sqrt(x) + 2)$", "goi_y": ["Bạn gạch $sqrt(x)$ ở tử và mẫu. Lúc ấy tử, mẫu là tích hay là tổng, hiệu?"], "giai": ["Tử là hiệu, mẫu là tổng, không gạch $sqrt(x)$ được.", "Kết quả dừng ở $(sqrt(x) - 2)/(sqrt(x) + 2)$."], "khac": [{ "dk": "x > 0", "de": "Tìm dòng sai đầu tiên khi rút gọn biểu thức với $~x > 0$", "dong": ["$(x - 1)/(x + sqrt(x))$", "$= ((sqrt(x) - 1)(sqrt(x) + 1))/(sqrt(x) * (x + 1))$", "$= (x - 1)/(sqrt(x) * (x + 1))$"], "sai": 1, "sua": "$= ((sqrt(x) - 1)(sqrt(x) + 1))/(sqrt(x) * (sqrt(x) + 1)) = (sqrt(x) - 1)/sqrt(x)$", "goi_y": ["Nhân lại mẫu xem có đúng $x + sqrt(x)$ không."], "giai": ["$x + sqrt(x) = sqrt(x) * (sqrt(x) + 1)$", "Rút gọn ngoặc $sqrt(x) + 1$, còn $(sqrt(x) - 1)/sqrt(x)$."] }] },
+        { "id": "b6", "dang": "chon", "muc": 3, "de": "Rút gọn $(x - 2sqrt(x))/(x - 4)$ với $~x >= 0$, $~x != 4$", "bang": "(x - 2sqrt(x))/(x - 4)", "dung": "$sqrt(x)/(sqrt(x) + 2)$", "nhieu": [{ "c": "$sqrt(x)/(sqrt(x) - 2)$", "vi": "Ngoặc $sqrt(x) - 2$ đã rút gọn rồi, ở mẫu còn $sqrt(x) + 2$." }, { "c": "$(2sqrt(x))/4$", "vi": "Tử và mẫu đang là hiệu, không gạch $x$ được." }, { "c": "$1/(sqrt(x) + 2)$", "vi": "Tử còn nhân tử $sqrt(x)$." }], "goi_y": ["Phân tích cả tử lẫn mẫu.", "Tử có nhân tử chung $sqrt(x)$, mẫu là hiệu hai bình phương."], "giai": ["$(sqrt(x) * (sqrt(x) - 2))/((sqrt(x) - 2)(sqrt(x) + 2)) = sqrt(x)/(sqrt(x) + 2)$"], "khac": [{ "de": "Rút gọn $(x + 6sqrt(x) + 9)/(x - 9)$ với $~x >= 0$, $~x != 9$", "bang": "(x + 6sqrt(x) + 9)/(x - 9)", "dung": "$(sqrt(x) + 3)/(sqrt(x) - 3)$", "nhieu": [{ "c": "$(sqrt(x) - 3)/(sqrt(x) + 3)$", "vi": "Tử là bình phương của $sqrt(x) + 3$." }, { "c": "$-6sqrt(x)$", "vi": "Tử và mẫu đang là tổng, hiệu, không gạch $x$ và 9 được." }, { "c": "$1/(sqrt(x) - 3)$", "vi": "Tử là $(sqrt(x) + 3)^2$, gạch một ngoặc thì vẫn còn một ngoặc." }], "goi_y": ["Phân tích cả tử lẫn mẫu.", "Tử là bình phương một tổng, mẫu là hiệu hai bình phương."], "giai": ["$(sqrt(x) + 3)^2/((sqrt(x) - 3)(sqrt(x) + 3)) = (sqrt(x) + 3)/(sqrt(x) - 3)$"] }] },
+        { "id": "b7", "dang": "dien", "muc": 3, "tham": { "a": "2..5", "k": "3..9" }, "voi": ["k != a"], "de": "Tính giá trị của $(x - {a^2})/(sqrt(x) + {a}) + {2*a}$ khi $~x = {k^2}$", "dk": "x >= 0", "dap": "{k+a}", "goi_y": ["Rút gọn trước cho dễ: tử là hiệu hai bình phương, còn $sqrt(x) - {a}$.", "Cộng thêm {2*a} rồi mới thay $~x = {k^2}$."], "giai": ["$(x - {a^2})/(sqrt(x) + {a}) + {2*a} = sqrt(x) - {a} + {2*a} = sqrt(x) + {a}$", "Khi $~x = {k^2}$: $sqrt({k^2}) + {a} = {k} + {a} = {k+a}$"] }
+      ]
+    },
+    {
+      "id": "c",
+      "ten": "Rút gọn biểu thức có chữ",
+      "giang": [
+        { "dang": "chao", "noi": "Trước khi xây nhà, thợ phải đi xem nền đất đã, rồi mới đào móng, xây tường, lợp mái. Bài rút gọn có chữ cũng có thứ tự như thế, không đảo được.", "bang": "Điều kiện → mẫu chung → gom tử → rút gọn" },
+        { "noi": "Làm một bài cho quen nhé. Ba phân thức, ba mẫu. Bước một, xem nền đất: tìm điều kiện để mọi căn, mọi mẫu đều ổn.", "bang": "$~A = 1/(sqrt(x) - 2) + 1/(sqrt(x) + 2) - 4/(x - 4)$", "dk": "x >= 0; x != 4" },
+        { "dang": "nghi", "noi": "Em đọc lại chặng hai giùm thầy: điều kiện của bài này là gì?", "bang": "Điều kiện: ...", "cho": 5 },
+        { "noi": "x không âm và x khác bốn. Bước hai, tìm mẫu chung. Mẫu thứ ba phân tích ra thì chứa luôn hai mẫu kia.", "bang": "$~x >= 0$, $~x != 4$\n$x - 4 = (sqrt(x) - 2)(sqrt(x) + 2)$" },
+        { "xoa": true, "noi": "Phân thức nào thiếu ngoặc nào thì nhân thêm ngoặc ấy. Cái đầu thiếu căn x cộng hai, cái giữa thiếu căn x trừ hai, cái cuối đủ rồi.", "bang": "$~A = ((sqrt(x) + 2) + (sqrt(x) - 2) - 4)/((sqrt(x) - 2)(sqrt(x) + 2))$", "dk": "x >= 0; x != 4" },
+        { "noi": "Bước ba, gom tử. Căn x cộng căn x là hai căn x. Hai trừ hai hết, còn trừ bốn. Rồi đặt hai ra ngoài.", "bang": "Tử: $2sqrt(x) - 4 = 2(sqrt(x) - 2)$", "dk": "x >= 0; x != 4" },
+        { "noi": "Bước bốn, rút gọn ngoặc chung. Còn hai chia căn x cộng hai. Từ ba phân thức thành một, đẹp chưa em!", "bang": "$~A = (2(sqrt(x) - 2))/((sqrt(x) - 2)(sqrt(x) + 2)) = 2/(sqrt(x) + 2)$" },
+        { "xoa": true, "noi": "Kiểm tra em một chút. Quy đồng hai phân thức này thì mẫu chung là gì?", "bang": "$1/(sqrt(x) - 3) + 5/(x - 9)$", "dk": "x >= 0; x != 9", "chon": ["$sqrt(x) - 3$", "$x - 9$", "$x + 9$"], "dung": 1, "khen": "Vững đấy! x trừ chín đã chứa sẵn căn x trừ ba, nên lấy nó làm mẫu chung.", "khen_lai": "Ừ, là x trừ chín. Nó tách ra thành căn x trừ ba nhân căn x cộng ba.", "sua": ["Mẫu thứ hai to hơn thế. Em phân tích x trừ chín xem nó chứa những ngoặc nào, rồi chọn lại nhé.", null, "Hiệu hai bình phương thì phải là dấu trừ. Em chọn lại nhé."] },
+        { "xoa": true, "noi": "Chỗ dễ ngã nhất là dấu trừ đứng trước phân thức. Tử phía sau phải cho vào ngoặc, rồi đổi dấu từng số hạng.", "bang": "Tử: $3sqrt(x) - (sqrt(x) - 1) = 3sqrt(x) - sqrt(x) + 1$ ✓\n$~3sqrt(x) - (sqrt(x) - 1) = 3sqrt(x) - sqrt(x) - 1$ ✗", "dk": "x >= 0" },
+        { "xoa": true, "noi": "Xong rồi thì thử lại. Lấy một số dễ như x bằng một, thay vào đề và vào kết quả. Hai bên bằng nhau là yên tâm.", "bang": "$~x = 1$, đề: $1/(1 - 2) + 1/(1 + 2) - 4/(1 - 4) = 2/3$\nKết quả: $2/(1 + 2) = 2/3$ ✓" },
+        { "dang": "mung", "xoa": true, "noi": "Xem nền, dựng khung, gom tử, rút gọn, rồi thử lại. Câu này đề thi vào mười hay hỏi lắm, em làm chắc tay là có điểm. Xây thôi!", "bang": "1. Điều kiện\n2. Phân tích mẫu, quy đồng\n3. Bỏ ngoặc, gom tử\n4. Phân tích tử, rút gọn\n5. Thử lại bằng một số" }
+      ],
+      "ghi_nho": [
+        "Thứ tự: điều kiện, mẫu chung, gom tử, rút gọn.",
+        "Trước phân thức có dấu trừ thì cho tử vào **ngoặc** rồi mới đổi dấu.",
+        "Thử lại: thay một số vào đề và vào kết quả, phải ra bằng nhau."
+      ],
+      "cau": [
+        { "id": "c1", "dang": "chon", "muc": 1, "de": "Mẫu chung gọn nhất của $3/(sqrt(x) - 5)$, $1/(sqrt(x) + 5)$ và $x/(x - 25)$ với $~x >= 0$, $~x != 25$ là", "dung": "$x - 25$", "nhieu": [{ "c": "$sqrt(x) - 5$", "vi": "Mẫu $sqrt(x) + 5$ không nằm trong đó." }, { "c": "$(x - 25)^2$", "vi": "Vẫn chung được, nhưng chưa gọn nhất." }, { "c": "$x + 25$", "vi": "Tích của hai liên hợp là hiệu hai bình phương, dấu trừ." }], "goi_y": ["$(sqrt(x) - 5)(sqrt(x) + 5)$ bằng gì?"], "giai": ["$x - 25 = (sqrt(x) - 5)(sqrt(x) + 5)$, chứa cả hai mẫu kia."], "khac": [{ "de": "Mẫu chung gọn nhất của $2/sqrt(x)$, $1/(sqrt(x) - 4)$ và $3/(x - 4sqrt(x))$ với $~x > 0$, $~x != 16$ là", "dung": "$x - 4sqrt(x)$", "nhieu": [{ "c": "$sqrt(x) - 4$", "vi": "Mẫu $sqrt(x)$ không nằm trong đó." }, { "c": "$x - 16$", "vi": "$sqrt(x) * (sqrt(x) - 4)$ nhân ra không phải $x - 16$." }, { "c": "$sqrt(x) * (x - 4sqrt(x))$", "vi": "Vẫn chung được, nhưng chưa gọn nhất." }], "goi_y": ["Phân tích $x - 4sqrt(x)$ bằng cách đặt nhân tử chung."], "giai": ["$x - 4sqrt(x) = sqrt(x) * (sqrt(x) - 4)$, chứa cả hai mẫu kia."] }] },
+        { "id": "c2", "dang": "chon", "muc": 1, "de": "Rút gọn $(x + sqrt(x))/sqrt(x) - 1$ với $~x > 0$", "bang": "(x + sqrt(x))/sqrt(x) - 1", "dung": "$sqrt(x)$", "nhieu": [{ "c": "$x - 1$", "vi": "Đặt $sqrt(x)$ làm nhân tử chung ở tử rồi mới rút gọn." }, { "c": "$sqrt(x) + 1$", "vi": "Còn phải trừ 1 nữa." }, { "c": "$sqrt(x) - 1$", "vi": "$sqrt(x)/sqrt(x) = 1$, không phải bằng 0." }], "goi_y": ["$x + sqrt(x) = sqrt(x) * (sqrt(x) + 1)$", "Rút gọn rồi trừ 1."], "giai": ["$(sqrt(x) * (sqrt(x) + 1))/sqrt(x) - 1 = sqrt(x) + 1 - 1 = sqrt(x)$"], "khac": [{ "de": "Rút gọn $(x - 3sqrt(x))/sqrt(x) + 3$ với $~x > 0$", "bang": "(x - 3sqrt(x))/sqrt(x) + 3", "dung": "$sqrt(x)$", "nhieu": [{ "c": "$x$", "vi": "Đặt $sqrt(x)$ làm nhân tử chung ở tử rồi mới rút gọn." }, { "c": "$sqrt(x) - 3$", "vi": "Còn phải cộng 3 nữa." }, { "c": "$sqrt(x) + 3$", "vi": "$(3sqrt(x))/sqrt(x) = 3$, không phải bằng 0." }], "goi_y": ["$x - 3sqrt(x) = sqrt(x) * (sqrt(x) - 3)$", "Rút gọn rồi cộng 3."], "giai": ["$(sqrt(x) * (sqrt(x) - 3))/sqrt(x) + 3 = sqrt(x) - 3 + 3 = sqrt(x)$"] }] },
+        { "id": "c3", "dang": "chon", "muc": 2, "de": "Rút gọn $1/(sqrt(x) - 1) + 1/(sqrt(x) + 1)$ với $~x >= 0$, $~x != 1$", "bang": "1/(sqrt(x) - 1) + 1/(sqrt(x) + 1)", "dung": "$(2sqrt(x))/(x - 1)$", "nhieu": [{ "c": "$2/(x - 1)$", "vi": "Đây là khi trừ hai phân thức. Đề bài là phép cộng." }, { "c": "$1/sqrt(x)$", "vi": "Phải quy đồng, không cộng mẫu với mẫu." }, { "c": "$(2sqrt(x))/(x + 1)$", "vi": "Mẫu chung là hiệu hai bình phương: $x - 1$." }], "goi_y": ["Mẫu chung là $(sqrt(x) - 1)(sqrt(x) + 1) = x - 1$.", "Tử: $(sqrt(x) + 1) + (sqrt(x) - 1)$"], "giai": ["$((sqrt(x) + 1) + (sqrt(x) - 1))/(x - 1) = (2sqrt(x))/(x - 1)$"], "khac": [{ "de": "Rút gọn $1/(sqrt(x) - 3) - 1/(sqrt(x) + 3)$ với $~x >= 0$, $~x != 9$", "bang": "1/(sqrt(x) - 3) - 1/(sqrt(x) + 3)", "dung": "$6/(x - 9)$", "nhieu": [{ "c": "$(2sqrt(x))/(x - 9)$", "vi": "Đây là khi cộng hai phân thức. Đề bài là phép trừ." }, { "c": "$0$", "vi": "Bỏ ngoặc sau dấu trừ thì $-3$ thành $+3$." }, { "c": "$6/(x + 9)$", "vi": "Mẫu chung là hiệu hai bình phương: $x - 9$." }], "goi_y": ["Mẫu chung là $(sqrt(x) - 3)(sqrt(x) + 3) = x - 9$.", "Tử: $(sqrt(x) + 3) - (sqrt(x) - 3)$, nhớ đổi dấu."], "giai": ["$((sqrt(x) + 3) - (sqrt(x) - 3))/(x - 9) = 6/(x - 9)$"] }] },
+        { "id": "c4", "dang": "tim-loi", "muc": 2, "dk": "x >= 0; x != 1", "de": "Tìm dòng sai đầu tiên khi rút gọn biểu thức với $~x >= 0$, $~x != 1$", "dong": ["$sqrt(x)/(sqrt(x) - 1) - 1/(sqrt(x) + 1)$", "$= (sqrt(x) * (sqrt(x) + 1) - (sqrt(x) - 1))/(x - 1)$", "$= (x + sqrt(x) - sqrt(x) - 1)/(x - 1)$", "$= 1$"], "sai": 2, "sua": "$= (x + sqrt(x) - sqrt(x) + 1)/(x - 1) = (x + 1)/(x - 1)$", "goi_y": ["Trước ngoặc $sqrt(x) - 1$ có dấu trừ. Bỏ ngoặc thì sao?"], "giai": ["$-(sqrt(x) - 1) = -sqrt(x) + 1$", "Tử là $x + 1$, nên kết quả là $(x + 1)/(x - 1)$."], "khac": [{ "dk": "x >= 0; x != 4", "de": "Tìm dòng sai đầu tiên khi rút gọn biểu thức với $~x >= 0$, $~x != 4$", "dong": ["$1/(sqrt(x) + 2) + 4/(x - 4)$", "$= (sqrt(x) + 2 + 4)/(x - 4)$", "$= (sqrt(x) + 6)/(x - 4)$"], "sai": 1, "sua": "$= (sqrt(x) - 2 + 4)/(x - 4)$", "goi_y": ["Mẫu $sqrt(x) + 2$ còn thiếu ngoặc nào thì mới thành $x - 4$?"], "giai": ["Phân thức đầu thiếu ngoặc $sqrt(x) - 2$, nên tử nhân với $sqrt(x) - 2$.", "$(sqrt(x) + 2)/((sqrt(x) - 2)(sqrt(x) + 2)) = 1/(sqrt(x) - 2)$"] }] },
+        { "id": "c5", "dang": "chon", "muc": 2, "de": "Rút gọn $sqrt(x)/(sqrt(x) - 2) - 4/(x - 2sqrt(x))$ với $~x > 0$, $~x != 4$", "bang": "sqrt(x)/(sqrt(x) - 2) - 4/(x - 2sqrt(x))", "dung": "$(sqrt(x) + 2)/sqrt(x)$", "nhieu": [{ "c": "$(sqrt(x) - 4)/(x - 2sqrt(x))$", "vi": "Phân thức đầu thiếu $sqrt(x)$ ở mẫu, nên tử phải nhân thêm $sqrt(x)$." }, { "c": "$(sqrt(x) - 2)/sqrt(x)$", "vi": "Rút gọn ngoặc $sqrt(x) - 2$ rồi thì tử còn $sqrt(x) + 2$." }, { "c": "$2$", "vi": "Tử còn là tổng, không gạch $sqrt(x)$ ở tử với $sqrt(x)$ ở mẫu được." }], "goi_y": ["$x - 2sqrt(x) = sqrt(x) * (sqrt(x) - 2)$, đó là mẫu chung.", "Tử là $x - 4$, phân tích tiếp được."], "giai": ["$(x - 4)/(sqrt(x) * (sqrt(x) - 2)) = ((sqrt(x) - 2)(sqrt(x) + 2))/(sqrt(x) * (sqrt(x) - 2))$", "$= (sqrt(x) + 2)/sqrt(x)$"], "khac": [{ "de": "Rút gọn $sqrt(x)/(sqrt(x) + 3) - 9/(x + 3sqrt(x))$ với $~x > 0$", "bang": "sqrt(x)/(sqrt(x) + 3) - 9/(x + 3sqrt(x))", "dung": "$(sqrt(x) - 3)/sqrt(x)$", "nhieu": [{ "c": "$(sqrt(x) - 9)/(x + 3sqrt(x))$", "vi": "Phân thức đầu thiếu $sqrt(x)$ ở mẫu, nên tử phải nhân thêm $sqrt(x)$." }, { "c": "$(sqrt(x) + 3)/sqrt(x)$", "vi": "Rút gọn ngoặc $sqrt(x) + 3$ rồi thì tử còn $sqrt(x) - 3$." }, { "c": "$-3$", "vi": "Tử còn là hiệu, không gạch $sqrt(x)$ ở tử với $sqrt(x)$ ở mẫu được." }], "goi_y": ["$x + 3sqrt(x) = sqrt(x) * (sqrt(x) + 3)$, đó là mẫu chung.", "Tử là $x - 9$, phân tích tiếp được."], "giai": ["$(x - 9)/(sqrt(x) * (sqrt(x) + 3)) = ((sqrt(x) - 3)(sqrt(x) + 3))/(sqrt(x) * (sqrt(x) + 3))$", "$= (sqrt(x) - 3)/sqrt(x)$"] }] },
+        { "id": "c6", "dang": "sap-xep", "muc": 2, "dk": "x >= 0; x != 16", "de": "Xếp các bước rút gọn biểu thức với $~x >= 0$, $~x != 16$ cho đúng thứ tự", "buoc": ["$2/(sqrt(x) - 4) - 16/(x - 16)$", "$= (2(sqrt(x) + 4) - 16)/((sqrt(x) - 4)(sqrt(x) + 4))$", "$= (2sqrt(x) - 8)/((sqrt(x) - 4)(sqrt(x) + 4))$", "$= (2(sqrt(x) - 4))/((sqrt(x) - 4)(sqrt(x) + 4))$", "$= 2/(sqrt(x) + 4)$"], "goi_y": ["Quy đồng trước, gom tử sau.", "Phân tích tử xong mới rút gọn."], "giai": ["Quy đồng, nhân 2 vào ngoặc rồi gom tử, đặt 2 làm nhân tử chung, rút gọn."], "khac": [{ "dk": "x >= 0; x != 25", "de": "Xếp các bước rút gọn biểu thức với $~x >= 0$, $~x != 25$ cho đúng thứ tự", "buoc": ["$3/(sqrt(x) + 5) + 30/(x - 25)$", "$= (3(sqrt(x) - 5) + 30)/((sqrt(x) - 5)(sqrt(x) + 5))$", "$= (3sqrt(x) + 15)/((sqrt(x) - 5)(sqrt(x) + 5))$", "$= (3(sqrt(x) + 5))/((sqrt(x) - 5)(sqrt(x) + 5))$", "$= 3/(sqrt(x) - 5)$"], "goi_y": ["Quy đồng trước, gom tử sau.", "Phân tích tử xong mới rút gọn."], "giai": ["Quy đồng, nhân 3 vào ngoặc rồi gom tử, đặt 3 làm nhân tử chung, rút gọn."] }] },
+        { "id": "c7", "dang": "chon", "muc": 3, "de": "Rút gọn $(1/(sqrt(x) - 2) + 1/(sqrt(x) + 2)) * (sqrt(x) - 2)/sqrt(x)$ với $~x > 0$, $~x != 4$", "bang": "(1/(sqrt(x) - 2) + 1/(sqrt(x) + 2)) * (sqrt(x) - 2)/sqrt(x)", "dung": "$2/(sqrt(x) + 2)$", "nhieu": [{ "c": "$2/(sqrt(x) - 2)$", "vi": "Ngoặc $sqrt(x) - 2$ đã rút gọn với phân thức sau rồi." }, { "c": "$(2sqrt(x))/(sqrt(x) + 2)$", "vi": "$sqrt(x)$ ở tử rút gọn với $sqrt(x)$ ở mẫu." }, { "c": "$4/(sqrt(x) + 2)$", "vi": "Tử trong ngoặc là $2sqrt(x)$: $2$ và $-2$ triệt tiêu nhau." }], "goi_y": ["Làm trong ngoặc trước: mẫu chung là $x - 4$, tử là $2sqrt(x)$.", "Nhân hai phân thức rồi rút gọn $sqrt(x)$ và $sqrt(x) - 2$."], "giai": ["Trong ngoặc: $(2sqrt(x))/((sqrt(x) - 2)(sqrt(x) + 2))$", "Nhân với $(sqrt(x) - 2)/sqrt(x)$ rồi rút gọn, còn $2/(sqrt(x) + 2)$."], "khac": [{ "de": "Rút gọn $(1/(sqrt(x) - 3) - 1/(sqrt(x) + 3)) * (x - 3sqrt(x))/6$ với $~x >= 0$, $~x != 9$", "bang": "(1/(sqrt(x) - 3) - 1/(sqrt(x) + 3)) * (x - 3sqrt(x))/6", "dung": "$sqrt(x)/(sqrt(x) + 3)$", "nhieu": [{ "c": "$sqrt(x)/(sqrt(x) - 3)$", "vi": "Ngoặc $sqrt(x) - 3$ đã rút gọn với tử của phân thức sau rồi." }, { "c": "$1/(sqrt(x) + 3)$", "vi": "$x - 3sqrt(x)$ tách ra còn nhân tử $sqrt(x)$ nữa." }, { "c": "$(6sqrt(x))/(sqrt(x) + 3)$", "vi": "6 ở tử rút gọn với 6 ở mẫu." }], "goi_y": ["Làm trong ngoặc trước: mẫu chung là $x - 9$, tử là 6.", "$x - 3sqrt(x) = sqrt(x) * (sqrt(x) - 3)$"], "giai": ["Trong ngoặc: $6/((sqrt(x) - 3)(sqrt(x) + 3))$", "Nhân với $(sqrt(x) * (sqrt(x) - 3))/6$ rồi rút gọn, còn $sqrt(x)/(sqrt(x) + 3)$."] }] },
+        { "id": "c8", "dang": "dien", "muc": 3, "tham": { "a": "2..10" }, "dk": "x > 0", "de": "Với $~x > 0$, biểu thức sau luôn bằng một số. Tìm số đó: $~((sqrt(x) + {a})^2 - (sqrt(x) - {a})^2)/sqrt(x) = ?$", "dap": "{4*a}", "goi_y": ["Khai triển hai bình phương, nhớ dấu trừ trước ngoặc thứ hai.", "$(x + {2*a}sqrt(x) + {a^2}) - (x - {2*a}sqrt(x) + {a^2})$ còn lại gì?"], "giai": ["Tử: $x + {2*a}sqrt(x) + {a^2} - x + {2*a}sqrt(x) - {a^2} = {4*a}sqrt(x)$", "$({4*a}sqrt(x))/sqrt(x) = {4*a}$"] }
+      ],
+      "viet": {
+        "toan": true,
+        "phan": [
+          {
+            "ten": "Lời giải",
+            "khung": [
+              {
+                "ten": "Điều kiện",
+                "viec": "Xét dấu căn và từng mẫu, rồi ghi đủ điều kiện của $x$.",
+                "dau": "a) Dấu căn cần ... Các mẫu khác 0 khi ..."
+              },
+              {
+                "ten": "Quy đồng",
+                "viec": "Phân tích mẫu thành tích, tìm mẫu chung, viết thành một phân thức.",
+                "dau": "b) Vì ... nên mẫu chung là ..."
+              },
+              {
+                "ten": "Gom tử",
+                "viec": "Nhân vào ngoặc, cẩn thận dấu trừ, rồi gom các căn giống nhau.",
+                "dau": "Tử là: ..."
+              },
+              {
+                "ten": "Rút gọn",
+                "viec": "Phân tích tử thành tích, rút gọn ngoặc chung, kết luận kèm điều kiện.",
+                "dau": "Đặt ... làm nhân tử chung ... Vậy với ... thì ..."
+              }
+            ],
+            "goi_y": [
+              "Mẫu cuối cùng là tích của hai mẫu đầu.",
+              "Phân thức nào thiếu ngoặc nào thì nhân tử với ngoặc ấy.",
+              "Tử gom xong thường có nhân tử chung là một số."
+            ]
+          }
+        ],
+        "soat": [
+          "Em đã ghi đủ hai điều kiện: của **dấu căn** và của **mẫu**",
+          "Em đã xem lại dấu của từng số hạng khi bỏ ngoặc",
+          "Em đã thay thử một số vào đề và vào kết quả, thấy bằng nhau"
+        ],
+        "muc": [
+          {
+            "ten": "Điều kiện xác định",
+            "diem": 0.5,
+            "dat": "Ghi đủ hai điều kiện, đúng như bài mẫu. Con chỉ ghi điều kiện, không giải thích, thì vẫn đạt. Thiếu một trong hai, hoặc nhầm số phải bỏ (chẳng hạn ghi $~x != 3$ thay vì $~x != 9$) thì cho một nửa.",
+            "chua": "Không ghi điều kiện, hoặc sai cả hai.",
+            "khen": "Con ghi đủ điều kiện của căn và của mẫu.",
+            "sua": "Con ghi đủ hai điều kiện: dưới dấu căn không âm và mẫu khác 0.",
+            "sua_ngan": "phần điều kiện"
+          },
+          {
+            "ten": "Quy đồng đúng",
+            "diem": 1,
+            "dat": "Phân tích được mẫu thành tích hai ngoặc và tử của từng phân thức nhân đúng ngoặc còn thiếu. Con làm cách khác mà đúng thì vẫn đạt. Mẫu chung đúng mà tử nhân nhầm thì cho một nửa.",
+            "chua": "Cộng tử với tử, mẫu với mẫu, hoặc chưa tìm được mẫu chung.",
+            "khen": "Con tìm mẫu chung và quy đồng rất đúng.",
+            "sua": "Con phân tích mẫu cuối thành hai ngoặc, rồi xem mỗi phân thức còn thiếu ngoặc nào.",
+            "sua_ngan": "bước quy đồng"
+          },
+          {
+            "ten": "Gom tử đúng",
+            "diem": 0.5,
+            "dat": "Bỏ ngoặc đúng dấu, gom đúng như bài mẫu. Con làm cách khác mà ra đúng kết quả cuối thì vẫn đạt. Sai một dấu thì cho một nửa.",
+            "chua": "Sai từ hai chỗ trở lên.",
+            "khen": "Con bỏ ngoặc cẩn thận, không sai dấu.",
+            "sua": "Con nhân lại từng số vào ngoặc rồi gom các căn với nhau, số với số.",
+            "sua_ngan": "bước gom tử"
+          },
+          {
+            "ten": "Rút gọn, kết luận",
+            "diem": 1,
+            "dat": "Phân tích tử thành tích, rút gọn ngoặc chung và ra đúng kết quả của bài mẫu. Con làm cách khác mà đúng, hoặc quên nhắc lại điều kiện ở câu cuối, thì vẫn đạt. Đã đặt được nhân tử chung mà chưa gạch ngoặc giống nhau, hoặc bước trước sai số mà làm tiếp đúng cách, thì cho một nửa.",
+            "chua": "Dừng ngay sau khi gom tử, hoặc gạch từng số hạng khi tử và mẫu còn là tổng, hiệu.",
+            "khen": "Con rút gọn đến cùng và kết quả rất gọn.",
+            "sua": "Con đặt nhân tử chung ở tử rồi mới gạch ngoặc giống nhau.",
+            "sua_ngan": "bước rút gọn"
+          }
+        ],
+        "uu_tien": [
+          1,
+          3,
+          2,
+          0
+        ],
+        "de": [
+          {
+            "hoi": "Bài có mẫu x trừ 4",
+            "doc": "Cho biểu thức $~A = 2/(sqrt(x) - 2) + 1/(sqrt(x) + 2) - 8/(x - 4)$.\na) Tìm điều kiện xác định của $A$.\nb) Rút gọn $A$.",
+            "phe": [
+              {
+                "ten": "Bài giải",
+                "mau": [
+                  [
+                    "a) Dấu căn cần $~x >= 0$.\nMẫu $sqrt(x) - 2$ và $x - 4$ khác 0 khi $~x != 4$. Mẫu $sqrt(x) + 2$ luôn khác 0.\nVậy điều kiện là $~x >= 0$ và $~x != 4$.",
+                    "b) Vì $x - 4 = (sqrt(x) - 2)(sqrt(x) + 2)$ nên mẫu chung là $x - 4$.\n$~A = (2(sqrt(x) + 2) + (sqrt(x) - 2) - 8)/(x - 4)$",
+                    "Tử là: $2(sqrt(x) + 2) + (sqrt(x) - 2) - 8$\n$= 2sqrt(x) + 4 + sqrt(x) - 2 - 8$\n$= 3sqrt(x) - 6$",
+                    "Đặt 3 làm nhân tử chung: $3sqrt(x) - 6 = 3(sqrt(x) - 2)$.\n$~A = (3(sqrt(x) - 2))/((sqrt(x) - 2)(sqrt(x) + 2))$\nRút gọn ngoặc $sqrt(x) - 2$ ở tử và mẫu.\nVậy với $~x >= 0$, $~x != 4$ thì $~A = 3/(sqrt(x) + 2)$."
+                  ]
+                ]
+              }
+            ]
+          },
+          {
+            "hoi": "Bài có mẫu x trừ 9",
+            "doc": "Cho biểu thức $~A = 3/(sqrt(x) - 3) + 1/(sqrt(x) + 3) - 18/(x - 9)$.\na) Tìm điều kiện xác định của $A$.\nb) Rút gọn $A$.",
+            "phe": [
+              {
+                "ten": "Bài giải",
+                "mau": [
+                  [
+                    "a) Dấu căn cần $~x >= 0$.\nMẫu $sqrt(x) - 3$ và $x - 9$ khác 0 khi $~x != 9$. Mẫu $sqrt(x) + 3$ luôn khác 0.\nVậy điều kiện là $~x >= 0$ và $~x != 9$.",
+                    "b) Vì $x - 9 = (sqrt(x) - 3)(sqrt(x) + 3)$ nên mẫu chung là $x - 9$.\n$~A = (3(sqrt(x) + 3) + (sqrt(x) - 3) - 18)/(x - 9)$",
+                    "Tử là: $3(sqrt(x) + 3) + (sqrt(x) - 3) - 18$\n$= 3sqrt(x) + 9 + sqrt(x) - 3 - 18$\n$= 4sqrt(x) - 12$",
+                    "Đặt 4 làm nhân tử chung: $4sqrt(x) - 12 = 4(sqrt(x) - 3)$.\n$~A = (4(sqrt(x) - 3))/((sqrt(x) - 3)(sqrt(x) + 3))$\nRút gọn ngoặc $sqrt(x) - 3$ ở tử và mẫu.\nVậy với $~x >= 0$, $~x != 9$ thì $~A = 4/(sqrt(x) + 3)$."
+                  ]
+                ]
+              }
+            ]
+          },
+          {
+            "hoi": "Bài có mẫu x trừ 25",
+            "doc": "Cho biểu thức $~A = 1/(sqrt(x) - 5) + 1/(sqrt(x) + 5) - 10/(x - 25)$.\na) Tìm điều kiện xác định của $A$.\nb) Rút gọn $A$.",
+            "phe": [
+              {
+                "ten": "Bài giải",
+                "mau": [
+                  [
+                    "a) Dấu căn cần $~x >= 0$.\nMẫu $sqrt(x) - 5$ và $x - 25$ khác 0 khi $~x != 25$. Mẫu $sqrt(x) + 5$ luôn khác 0.\nVậy điều kiện là $~x >= 0$ và $~x != 25$.",
+                    "b) Vì $x - 25 = (sqrt(x) - 5)(sqrt(x) + 5)$ nên mẫu chung là $x - 25$.\n$~A = ((sqrt(x) + 5) + (sqrt(x) - 5) - 10)/(x - 25)$",
+                    "Tử là: $(sqrt(x) + 5) + (sqrt(x) - 5) - 10$\n$= sqrt(x) + 5 + sqrt(x) - 5 - 10$\n$= 2sqrt(x) - 10$",
+                    "Đặt 2 làm nhân tử chung: $2sqrt(x) - 10 = 2(sqrt(x) - 5)$.\n$~A = (2(sqrt(x) - 5))/((sqrt(x) - 5)(sqrt(x) + 5))$\nRút gọn ngoặc $sqrt(x) - 5$ ở tử và mẫu.\nVậy với $~x >= 0$, $~x != 25$ thì $~A = 2/(sqrt(x) + 5)$."
+                  ]
+                ]
+              }
+            ]
+          },
+          {
+            "hoi": "Bài có mẫu x trừ 1",
+            "doc": "Cho biểu thức $~A = 3/(sqrt(x) - 1) + 2/(sqrt(x) + 1) - 6/(x - 1)$.\na) Tìm điều kiện xác định của $A$.\nb) Rút gọn $A$.",
+            "phe": [
+              {
+                "ten": "Bài giải",
+                "mau": [
+                  [
+                    "a) Dấu căn cần $~x >= 0$.\nMẫu $sqrt(x) - 1$ và $x - 1$ khác 0 khi $~x != 1$. Mẫu $sqrt(x) + 1$ luôn khác 0.\nVậy điều kiện là $~x >= 0$ và $~x != 1$.",
+                    "b) Vì $x - 1 = (sqrt(x) - 1)(sqrt(x) + 1)$ nên mẫu chung là $x - 1$.\n$~A = (3(sqrt(x) + 1) + 2(sqrt(x) - 1) - 6)/(x - 1)$",
+                    "Tử là: $3(sqrt(x) + 1) + 2(sqrt(x) - 1) - 6$\n$= 3sqrt(x) + 3 + 2sqrt(x) - 2 - 6$\n$= 5sqrt(x) - 5$",
+                    "Đặt 5 làm nhân tử chung: $5sqrt(x) - 5 = 5(sqrt(x) - 1)$.\n$~A = (5(sqrt(x) - 1))/((sqrt(x) - 1)(sqrt(x) + 1))$\nRút gọn ngoặc $sqrt(x) - 1$ ở tử và mẫu.\nVậy với $~x >= 0$, $~x != 1$ thì $~A = 5/(sqrt(x) + 1)$."
+                  ]
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    }
+  ]
+}

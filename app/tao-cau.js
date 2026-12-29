@@ -29,7 +29,7 @@ function trungLap(cau) {
   const ds = [cau.dung, ...cau.nhieu.map(noiDung)];
   if (new Set(ds).size < ds.length) return true;
   if (!cau.bang) return false;
-  return ds.slice(1).some((x) => { const c = congThucTrong(x); return c && luonBang(c, cau.bang); });
+  return ds.slice(1).some((x) => { const c = congThucTrong(x); return c && luonBang(c, cau.bang, cau.dk ? cau.dk.split(';') : []); });
 }
 
 // Các bản cùng độ khó của một câu: câu gốc, rồi tới từng câu thay trong "khac".

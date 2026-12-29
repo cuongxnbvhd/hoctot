@@ -1,6 +1,6 @@
 {
 "giong": "Hải Đăng",
-"nhip": 0.628,
+"nhip": 0.629,
 "loi": {
 "Bằng nhau chằn chặn! Ba phần tư với sáu phần tám, nhìn thì khác, mà hoá ra vẫn là từng ấy bánh.": {
 "f": "toan/54bd8271e8.mp3",
@@ -30928,6 +30928,514 @@
 [
 21,
 5.33
+]
+]
+},
+"Chào em! Sân nhà Hà hình vuông, rộng bốn mươi chín mét vuông. Mẹ muốn căng dây đèn dọc một cạnh. Không cần thước, em có tính được cạnh sân không?": {
+"f": "toan/1fe05ff117.mp3",
+"d": 8.91,
+"m": [
+[
+2,
+1.27
+],
+[
+13,
+4.05
+],
+[
+21,
+6.32
+]
+]
+},
+"Bảy mét! Vì bảy nhân bảy là bốn mươi chín. Em vừa đi ngược phép bình phương đấy: biết bình phương rồi, tìm lại số ban đầu.": {
+"f": "toan/bd60702395.mp3",
+"d": 6.74,
+"m": [
+[
+2,
+1.15
+],
+[
+10,
+3.21
+]
+]
+},
+"Đi ngược như thế có một dấu riêng, em gặp ở lớp bảy rồi: dấu căn. Căn bốn mươi chín bằng bảy, vì bảy không âm và bảy bình phương bằng bốn mươi chín.": {
+"f": "toan/2d291b3cc7.mp3",
+"d": 8.99,
+"m": [
+[
+16,
+4.74
+]
+]
+},
+"Giờ quên cái sân đi. Đố em: những số nào bình phương lên thì bằng chín? Không phải chỉ có một số đâu nhé.": {
+"f": "toan/9067c9a703.mp3",
+"d": 5.64,
+"m": [
+[
+5,
+1.52
+],
+[
+16,
+4.18
+]
+]
+},
+"Có ba, và có cả âm ba, vì âm nhân âm ra dương. Thế nên số chín có hai căn bậc hai, một dương, một âm, đối nhau.": {
+"f": "toan/c78ae3c806.mp3",
+"d": 6.93,
+"m": [
+[
+13,
+3.78
+]
+]
+},
+"Nhưng dấu căn thì chỉ nhận một số thôi: số không âm. Căn chín là ba, không phải âm ba. Muốn số âm thì phải viết thêm dấu trừ ở trước.": {
+"f": "toan/1b82d02ca4.mp3",
+"d": 8.58,
+"m": [
+[
+12,
+3.72
+],
+[
+20,
+5.06
+]
+]
+},
+"Em thử nhé. Các căn bậc hai của mười sáu là những số nào?": {
+"f": "toan/a98edd9d08.mp3",
+"d": 3.22,
+"m": [
+[
+3,
+1.27
+]
+]
+},
+"Đủ cả hai rồi! Hỏi các căn bậc hai của một số dương thì phải kể cả số dương lẫn số âm.": {
+"f": "toan/34707086b5.mp3",
+"d": 5.14,
+"m": [
+[
+4,
+1.44
+]
+]
+},
+"Được rồi, bốn và âm bốn. Hai số đối nhau, bình phương lên đều ra mười sáu.": {
+"f": "toan/519e811fae.mp3",
+"d": 4.26,
+"m": [
+[
+6,
+1.59
+]
+]
+},
+"Bốn thì đúng, nhưng còn một số nữa cũng bình phương ra mười sáu. Em nghĩ tới số âm xem. Em chọn lại nhé.": {
+"f": "toan/bdaf04cecc.mp3",
+"d": 5.92,
+"m": [
+[
+14,
+3.47
+],
+[
+20,
+5.13
+]
+]
+},
+"Tám là mười sáu chia đôi. Em thử lấy tám nhân tám xem có ra mười sáu không? Em chọn lại nhé.": {
+"f": "toan/c1bcb5ac94.mp3",
+"d": 5.58,
+"m": [
+[
+6,
+1.9
+],
+[
+18,
+4.93
+]
+]
+},
+"Thế âm bốn có căn bậc hai không? Em thử tìm một số nhân với chính nó mà ra số âm xem.": {
+"f": "toan/41ad68e3ab.mp3",
+"d": 4.87,
+"m": [
+[
+8,
+2.07
+]
+]
+},
+"Chịu thôi! Dương nhân dương ra dương, âm nhân âm cũng ra dương. Số âm không có căn bậc hai. Còn số không thì có đúng một căn, là không.": {
+"f": "toan/2706fc17f6.mp3",
+"d": 8.0,
+"m": [
+[
+2,
+1.2
+],
+[
+13,
+4.35
+],
+[
+20,
+6.16
+]
+]
+},
+"Phân số, số thập phân cũng làm y như vậy. Cứ hỏi: số không âm nào nhân với chính nó thì ra số trong căn?": {
+"f": "toan/2fa9d54137.mp3",
+"d": 6.46,
+"m": [
+[
+10,
+3.51
+]
+]
+},
+"Hai câu này rất dễ lẫn, em đọc thật kĩ nhé. Các căn bậc hai của hai mươi lăm thì có hai số. Còn căn hai mươi lăm thì chỉ là năm.": {
+"f": "toan/625a683b71.mp3",
+"d": 8.17,
+"m": [
+[
+11,
+3.33
+],
+[
+23,
+6.59
+]
+]
+},
+"Em nhớ giùm thầy một câu: dấu căn không bao giờ cho ra số âm. Câu ấy sẽ cứu em nhiều lần ở núi này đấy. Mình vào làm bài nào!": {
+"f": "toan/33f4c778b1.mp3",
+"d": 7.55,
+"m": [
+[
+15,
+3.99
+],
+[
+26,
+6.55
+]
+]
+},
+"Em từng thả viên sỏi xuống giếng rồi đếm giây chưa? Đếm giây là đoán được giếng sâu bao nhiêu. Giếng sâu hai mươi mét thì sỏi rơi mất hai giây.": {
+"f": "toan/c0e377e181.mp3",
+"d": 7.2,
+"m": [
+[
+11,
+2.85
+],
+[
+20,
+5.08
+]
+]
+},
+"Còn giếng nhà ông sâu mười mét, thì phải tính căn hai. Số nào nhân với chính nó ra hai nhỉ? Em thử một phẩy tư, rồi một phẩy năm xem.": {
+"f": "toan/7df61432f7.mp3",
+"d": 7.89,
+"m": [
+[
+12,
+3.34
+],
+[
+21,
+5.47
+]
+]
+},
+"Một phẩy tư thì hơi thiếu, một phẩy năm lại thừa. Vậy căn hai bị kẹp giữa hai số ấy. Không máy tính mà em vẫn ước lượng được rồi.": {
+"f": "toan/5745b56219.mp3",
+"d": 7.44,
+"m": [
+[
+11,
+3.21
+],
+[
+20,
+5.55
+]
+]
+},
+"Muốn sát hơn thì lấy máy tính ra. Bấm phím dấu căn, số hai, rồi phím bằng. Máy chỉ hiện lại căn hai thì bấm thêm phím đổi sang số thập phân.": {
+"f": "toan/a75caba7fc.mp3",
+"d": 8.79,
+"m": [
+[
+8,
+2.21
+],
+[
+17,
+4.64
+]
+]
+},
+"Máy hiện một dãy số kín màn hình. Thật ra dãy ấy dài vô tận và không lặp lại, vì căn hai là số vô tỉ. Viết hết sao nổi, nên ta làm tròn.": {
+"f": "toan/6822bce087.mp3",
+"d": 7.94,
+"m": [
+[
+8,
+2.07
+],
+[
+26,
+6.28
+]
+]
+},
+"Làm tròn đến chữ số thập phân thứ hai thì giữ hai chữ số sau dấu phẩy, rồi liếc chữ số liền sau. Đây là số bốn, bé hơn năm, nên bỏ đi hết.": {
+"f": "toan/ce8ffe3b55.mp3",
+"d": 9.07,
+"m": [
+[
+23,
+5.98
+]
+]
+},
+"Căn bảy thì khác. Chữ số liền sau là năm. Từ năm trở lên, chữ số đứng trước phải tăng thêm một.": {
+"f": "toan/fee7920fbd.mp3",
+"d": 6.15,
+"m": [
+[
+4,
+1.46
+],
+[
+10,
+3.29
+]
+]
+},
+"Tới em nào. Máy hiện căn mười một như trên bảng. Làm tròn đến chữ số thập phân thứ nhất thì được số nào?": {
+"f": "toan/603e235bc1.mp3",
+"d": 5.84,
+"m": [
+[
+3,
+1.12
+],
+[
+11,
+3.26
+]
+]
+},
+"Gọn gàng! Giữ một chữ số sau dấu phẩy, liếc sang thấy số một thì bỏ.": {
+"f": "toan/b66874a5e7.mp3",
+"d": 4.4,
+"m": [
+[
+2,
+1.18
+]
+]
+},
+"Thế là được rồi, ba phẩy ba. Giữ một chữ số, nhìn chữ số liền sau rồi mới quyết.": {
+"f": "toan/3523e65870.mp3",
+"d": 5.08,
+"m": [
+[
+7,
+2.52
+]
+]
+},
+"Em giữ tới hai chữ số sau dấu phẩy rồi. Đề chỉ xin một thôi. Em chọn lại nhé.": {
+"f": "toan/785f3b0279.mp3",
+"d": 4.75,
+"m": [
+[
+10,
+2.59
+],
+[
+15,
+4.0
+]
+]
+},
+"Em liếc chữ số liền sau xem: nó đã tới năm chưa mà tăng? Em chọn lại nhé.": {
+"f": "toan/34bc4bc1f7.mp3",
+"d": 4.86,
+"m": [
+[
+14,
+3.96
+]
+]
+},
+"Sách còn có cách nói khác: làm tròn với độ chính xác không phẩy không không năm. Nghĩa là lệch nhiều nhất chừng ấy, tức là làm tròn đến chữ số thập phân thứ hai.": {
+"f": "toan/19b9ea7784.mp3",
+"d": 8.37,
+"m": [
+[
+17,
+4.49
+]
+]
+},
+"Lỗi hay gặp là làm tròn quá sớm. Tính năm lần căn hai mà làm tròn căn hai trước thì ra bảy, lệch mất rồi. Cứ bấm liền một mạch, làm tròn sau cùng.": {
+"f": "toan/308b278fff.mp3",
+"d": 8.95,
+"m": [
+[
+8,
+2.53
+],
+[
+25,
+6.51
+]
+]
+},
+"Vậy sỏi rơi xuống giếng nhà ông mất chừng một phẩy tư giây. Bấm máy, nhìn chữ số liền sau, rồi mới làm tròn. Em lấy máy tính để cạnh nhé!": {
+"f": "toan/ca15ad4fd2.mp3",
+"d": 8.27,
+"m": [
+[
+13,
+3.64
+],
+[
+24,
+7.12
+]
+]
+},
+"Trò chơi nhỏ nhé! Hà nghĩ số sáu, Nam nghĩ số âm sáu. Mỗi bạn bình phương số của mình, rồi lấy căn. Đoán xem, ai nhận lại đúng số lúc đầu?": {
+"f": "toan/92bedd14e3.mp3",
+"d": 9.33,
+"m": [
+[
+4,
+1.37
+],
+[
+13,
+4.44
+],
+[
+23,
+7.02
+]
+]
+},
+"Em đoán trúng rồi! Mình tính ra cho rõ vì sao nhé.": {
+"f": "toan/2435dc39f8.mp3",
+"d": 2.73,
+"m": [
+[
+4,
+1.25
+]
+]
+},
+"Nghe cũng lạ nhỉ. Mình tính từng bước xem Nam nhận được số nào.": {
+"f": "toan/5283245891.mp3",
+"d": 3.54,
+"m": [
+[
+4,
+1.48
+]
+]
+},
+"Nhiều bạn cũng nghĩ thế lắm. Mình tính từng bước xem sao nhé.": {
+"f": "toan/6c368e098b.mp3",
+"d": 3.08,
+"m": [
+[
+6,
+1.67
+]
+]
+},
+"Bình phương xong, bạn nào cũng được ba mươi sáu. Lấy căn, bạn nào cũng ra sáu. Bình phương đã nuốt mất dấu trừ của Nam rồi.": {
+"f": "toan/a67021274b.mp3",
+"d": 6.88,
+"m": [
+[
+10,
+2.81
+],
+[
+17,
+4.93
+]
+]
+},
+"Số không âm thì về đúng chính nó, số âm thì về số đối. Em thấy quen không? Đấy chính là giá trị tuyệt đối.": {
+"f": "toan/c018c804dc.mp3",
+"d": 7.12,
+"m": [
+[
+14,
+4.0
+],
+[
+18,
+5.52
+]
+]
+},
+"Nhắc lại một chút: không âm thì giữ nguyên, âm thì đổi dấu. Đổi dấu một số âm, ta được số dương.": {
+"f": "toan/e85902313e.mp3",
+"d": 6.64,
+"m": [
+[
+13,
+4.34
+]
+]
+},
+"Trước khi gặp số khó hơn, em cần biết so hai căn. Dễ lắm: số trong căn lớn hơn thì căn lớn hơn. Căn năm bé hơn căn chín, tức là bé hơn ba.": {
+"f": "toan/28654a33f1.mp3",
+"d": 8.89,
+"m": [
+[
+12,
+3.29
+],
+[
+23,
+6.72
+]
+]
+},
+"Giờ thử bài này. Trong ngoặc là căn năm trừ ba. Em nhìn xem, số ấy âm hay dương?": {
+"f": "toan/018a496812.mp3",
+"d": 4.82,
+"m": [
+[
+4,
+1.29
+],
+[
+11,
+3.34
 ]
 ]
 }

@@ -100,7 +100,7 @@ function tapNguyen(tap, dk) {
 export function soatCan(c, dk, loi, bao) {
   if (!coCan(c)) return null;
   const hoiDk = /xác định|có nghĩa/.test(c.de), tim = /[Tt]ìm (?:\p{L}+ )*\$[a-z]\$|[Gg]iải phương trình|[Gg]iải bất phương trình|nghiệm|[Bb]iết/u.test(c.de), ds = c.dang === 'chon' ? [c.dung, ...c.nhieu.map(noiDung)] : [];
-  if (!hoiDk && !tim && !c.tap) { const t = thieuDk([c.de, c.bang], dk); if (t) loi(t); }
+  if (!hoiDk && !tim && !c.tap && !/(?:khi|tại) \$~[a-z] = /.test(c.de)) { const t = thieuDk([c.de, c.bang], dk); if (t) loi(t); }
   if (c.dang === 'chon' && /Rút gọn|[Đđ]ưa thừa số ra|[Tt]rục căn|[Kk]hử mẫu/.test(c.de)) for (const m of ('' + c.dung).matchAll(/sqrt\((\d+)\)/g)) for (let k = 2; k * k <= +m[1]; k++) if (+m[1] % (k * k) === 0) bao(`đáp án còn đưa được thừa số ra ngoài căn: ${c.dung}`);
   if (c.dang === 'dung-sai') return null;
   // Tập các số nguyên: đếm, tính tổng, tìm lớn nhất, nhỏ nhất, hoặc kể ra
@@ -135,7 +135,7 @@ export function soatCan(c, dk, loi, bao) {
     }
     if (c.dang === 'dien') {
       const d = tinh(c.dap), bien = /nhỏ nhất/.test(c.de) ? -1 : /lớn nhất/.test(c.de) ? 1 : 0;
-      if (bien) { const nguyen = /số nguyên|số tự nhiên/.test(c.de), sai = luoi.filter((x) => (!nguyen || (!x.can && x.m === 1n)) && ca(loc, x) && f(x) === true && soSanh(x, d) === bien); if (!f(d) || !ca(loc, d) || sai.length) loi(`đáp số ${c.dap} không phải số ${bien < 0 ? 'nhỏ' : 'lớn'} nhất${sai.length ? `, còn ${raChuoi(sai[0])}` : ''}`); return true; }
+      if (bien) { const nguyen = /số nguyên|số tự nhiên/i.test(c.de), sai = luoi.filter((x) => (!nguyen || (!x.can && x.m === 1n)) && ca(loc, x) && f(x) === true && soSanh(x, d) === bien); if (!f(d) || !ca(loc, d) || sai.length) loi(`đáp số ${c.dap} không phải số ${bien < 0 ? 'nhỏ' : 'lớn'} nhất${sai.length ? `, còn ${raChuoi(sai[0])}` : ''}`); return true; }
       const ng = luoi.filter((x) => ca(loc, x) && f(x) === true).filter((x, i, a) => a.findIndex((y) => bang(x, y)) === i);
       if (ng.length !== 1) loi(`đề có ${ng.length} giá trị thoả mãn (${ng.slice(0, 4).map(raChuoi).join('; ')}), đáp số chỉ có một`);
       else if (!bang(c.hoi ? tinh(c.hoi, { [x0]: ng[0] }) : ng[0], d)) loi(`đáp số ${c.dap} khác ${raChuoi(c.hoi ? tinh(c.hoi, { [x0]: ng[0] }) : ng[0])}`);

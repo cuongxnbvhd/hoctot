@@ -117,7 +117,7 @@ export function doc(chuoi) {
       return { k: 'ham', v: n.v, ds };
     }
     if (n.v === '[') { const a = tong(); can(';'); const b = tong(); can(')'); return { k: 'khoang', ds: [a, b] }; }
-    if (n.v === '(' && capChu()) { const a = tong(); can(','); const b = tong(); can(')'); return { k: 'capkq', ds: [a, b] }; }
+    if (n.v === '(' && capChu()) { const ds = [tong()]; do { can(','); ds.push(tong()); } while (la(',')); can(')'); return { k: 'capkq', ds }; }
     if (n.v === '(') { const giu = trongTri; trongTri = 0; const a = quanHe(), ds = [a]; while (la(';')) { i++; ds.push(tong()); } trongTri = giu; can(')'); return ds.length > 1 ? { k: 'toado', ds } : { k: 'ngoac', a }; }
     if (n.v === '?') return { k: 'trong' };
     if (n.v === '|') { trongTri++; const a = tong(); trongTri--; can('|'); return { k: 'tri', a }; }

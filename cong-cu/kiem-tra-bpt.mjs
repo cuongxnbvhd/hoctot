@@ -116,7 +116,7 @@ export function gocBpt(c) {
 }
 
 // ---------- So một mẩu chữ với gốc ----------
-const demNghiem = (s) => (/vô số nghiệm|mọi số|số nào cũng|với mọi/i.test(s) ? 'moi' : /vô nghiệm|không có nghiệm|không có số nào|không số nào/i.test(s) ? 0 : /(?:hai|2) nghiệm/i.test(s) ? 2 : /(?:ba|3) nghiệm/i.test(s) ? 3 : /nghiệm duy nhất|(?:một|1) nghiệm/i.test(s) ? 1 : null);
+const demNghiem = (s) => (/tổng|tích của|cùng d|cùng â|trái dấu/i.test(s) ? null : /vô số nghiệm|mọi số|số nào cũng|với mọi/i.test(s) ? 'moi' : /vô nghiệm|không có nghiệm|không có số nào|không số nào/i.test(s) ? 0 : /hai nghiệm/i.test(s) ? 2 : /ba nghiệm/i.test(s) ? 3 : /nghiệm duy nhất|(?<!là )một nghiệm/i.test(s) ? 1 : (/(\d) nghiệm/.exec(s) || [0, null])[1] && +/(\d) nghiệm/.exec(s)[1]);
 const demGoc = (g) => (g.k === 'bpt' ? (!g.kh ? 0 : g.kh.lo === null && g.kh.hi === null ? 'moi' : null) : g.moi ? 'moi' : g.ds.length);
 const DKXD = /[Đđ]iều kiện xác định|ĐKXĐ/;
 // Lựa chọn, vế ghép: mẩu này có nói đúng tập nghiệm của gốc không. null là máy không xét được
@@ -138,7 +138,8 @@ function dongSai(s, g) {
     if (m.k === 'khac') { if (g.k === 'pt' && g.cam.length) { const la = m.ds.filter((x) => !g.cam.some((y) => bang(x, y))); if (la.length) return `"${m.p}" không phải điều kiện của ${g.p}`; } continue; }
     if (g.k === 'bpt') { if (m.k === 'bpt' && !/[Đđ]iều kiện|[Tt]hử|đề cho|không phải|[Ll]oại|thoả mãn/.test(s) && !cungKhoang(m.kh, g.kh)) return `"${m.p}" cho ${chuKhoang(m.kh)}, đáng lẽ ${chuGoc(g)}`; continue; }
     if (m.k === 'bpt') continue;
-    if (g.mu || m.mu || (/[Tt]hử|[Kk]hi /.test(s) && m.thuong)) continue;
+    if (m.mu && !g.mu) return `"${m.p}" còn nghiệm vô tỉ, còn đề có ${chuGoc(g)}`;
+    if (g.mu || (/[Tt]hử|[Kk]hi /.test(s) && m.thuong)) continue;
     const la = m.ds.filter((x) => ![...g.ds, ...g.loai].some((y) => bang(x, y)));
     if (la.length) return `"${m.p}" có nghiệm ${chuTap(la)}, còn đề có ${chuGoc(g)}`;
     if (m.moi !== g.moi) return `"${m.p}" ${m.moi ? 'đúng với mọi số' : 'không đúng với mọi số'}, còn đề có ${chuGoc(g)}`;
@@ -213,7 +214,7 @@ function soatDien(c, g, loi) {
     if (!g.ds.length) { loi('phương trình vô nghiệm mà đề hỏi số'); return true; }
     if (g.ds.length === 1) return so(d, thu(g.ds[0]));
     if (/nghiệm (?:lớn|dương)/.test(c.de)) return so(d, thu(g.ds[g.ds.length - 1])); if (/nghiệm (?:nhỏ|âm)/.test(c.de)) return so(d, thu(g.ds[0]));
-    const khac = /[Nn]ghiệm còn lại|[Nn]ghiệm kia|nghiệm khác 0/.test(c.de); if (khac) { if (!g.ds.some((x) => bang(x, d))) loi(`đáp số ${c.dap} không phải nghiệm, đề có ${chuGoc(g)}`); return false; }
+    const cho = /nghiệm là \$?(-?\d+)/.exec(c.de), con = cho && /còn lại|kia/.test(c.de) && g.ds.filter((x) => !bang(x, tinh(cho[1]))); if (con && con.length === 1 && g.ds.length === 2) return so(d, con[0]);
     loi(`đề có các nghiệm ${chuGoc(g)} mà chỉ có một ô điền`); return true;
   }
   const { kh } = g; if (!kh) { loi('bất phương trình vô nghiệm mà đề hỏi số'); return true; }

@@ -1,6 +1,6 @@
 {
 "giong": "Hải Đăng",
-"nhip": 0.628,
+"nhip": 0.623,
 "loi": {
 "Bằng nhau chằn chặn! Ba phần tư với sáu phần tám, nhìn thì khác, mà hoá ra vẫn là từng ấy bánh.": {
 "f": "toan/54bd8271e8.mp3",
@@ -30928,6 +30928,675 @@
 [
 21,
 5.33
+]
+]
+},
+"Chào em! Tan học, bốn bạn mà chỉ có hai chiếc xe đạp. Nam với Hà ở xóm Đông, Minh với Lan ở xóm Tây. Ghép ai với ai cho tiện đường?": {
+"f": "toan/c8cc04850f.mp3",
+"d": 8.14,
+"m": [
+[
+2,
+0.96
+],
+[
+13,
+3.9
+],
+[
+25,
+6.87
+]
+]
+},
+"Cùng xóm thì đèo nhau, đúng không? Toán cũng vậy. Bốn số hạng chẳng có gì chung cho cả bốn, thì mình ghép từng đôi cùng xóm.": {
+"f": "toan/daa99cbe68.mp3",
+"d": 7.45,
+"m": [
+[
+7,
+2.54
+],
+[
+10,
+3.65
+]
+]
+},
+"Em nhìn bốn số hạng này. Hai bạn đầu cùng có x. Hai bạn sau cùng có số ba. Thầy đặt nhân tử chung cho từng nhóm.": {
+"f": "toan/128954a73c.mp3",
+"d": 6.6,
+"m": [
+[
+6,
+1.5
+],
+[
+12,
+2.98
+],
+[
+19,
+4.87
+]
+]
+},
+"Ô kìa, cả hai nhóm đều hiện ra cụm x cộng y. Cụm ấy thành nhân tử chung mới. Mời nó ra ngoài là xong.": {
+"f": "toan/983bace5d2.mp3",
+"d": 6.6,
+"m": [
+[
+12,
+3.4
+],
+[
+19,
+5.26
+]
+]
+},
+"Bài này khó nhìn hơn, chỉ có ba số hạng. Chẳng có gì chung, cũng không phải bình phương của tổng. Có ba bạn thì ghép đôi kiểu gì?": {
+"f": "toan/a06c293b7c.mp3",
+"d": 6.94,
+"m": [
+[
+10,
+2.77
+],
+[
+21,
+5.31
+]
+]
+},
+"Tách số hạng ở giữa ra làm hai! Năm x là hai x cộng ba x. Thế là đủ bốn bạn, lại ghép đôi như lúc nãy.": {
+"f": "toan/fa41eff0e8.mp3",
+"d": 6.51,
+"m": [
+[
+8,
+1.99
+],
+[
+16,
+3.97
+]
+]
+},
+"Sao thầy biết phải tách thành hai và ba? Có mẹo đấy. Tìm hai số nhân với nhau ra số cuối, còn cộng lại thì ra số đứng trước x.": {
+"f": "toan/cea4e5c6d9.mp3",
+"d": 7.51,
+"m": [
+[
+9,
+2.31
+],
+[
+12,
+3.4
+]
+]
+},
+"Có dấu trừ thì cẩn thận hơn. Tích là âm mười hai, nên hai số phải khác dấu. Sáu và âm hai: nhân ra âm mười hai, cộng ra bốn. Khớp cả hai.": {
+"f": "toan/9a59be1404.mp3",
+"d": 9.09,
+"m": [
+[
+7,
+1.95
+],
+[
+18,
+4.98
+],
+[
+30,
+8.41
+]
+]
+},
+"Vậy viết được luôn hai ngoặc. Muốn chắc thì nhân ngược lại xem có ra đề bài không, chỉ mất mười giây.": {
+"f": "toan/dc667001b3.mp3",
+"d": 5.4,
+"m": [
+[
+6,
+1.68
+]
+]
+},
+"Đến lượt em. Tìm hai số nhân ra mười, cộng ra âm bảy, rồi chọn nhé.": {
+"f": "toan/0e1371bc62.mp3",
+"d": 4.16,
+"m": [
+[
+3,
+1.17
+]
+]
+},
+"Đẹp lắm! Âm hai với âm năm, nhân ra mười, cộng ra âm bảy. Hai số cùng âm mà tích vẫn dương.": {
+"f": "toan/9382c42cbc.mp3",
+"d": 6.54,
+"m": [
+[
+2,
+1.01
+],
+[
+14,
+4.71
+]
+]
+},
+"Ổn thoả rồi! Tổng âm mà tích dương thì cả hai số đều âm.": {
+"f": "toan/b46c9ae5dd.mp3",
+"d": 3.17,
+"m": [
+[
+3,
+1.23
+]
+]
+},
+"Hai số này cộng lại ra bảy, mà đề là âm bảy cơ. Em xem lại dấu rồi chọn lại nhé.": {
+"f": "toan/71604b4dc2.mp3",
+"d": 4.86,
+"m": [
+[
+13,
+3.34
+]
+]
+},
+"Nhân thì ra mười thật, nhưng cộng lại ra âm mười một mất rồi. Em chọn lại nhé.": {
+"f": "toan/b31cff4169.mp3",
+"d": 4.39,
+"m": [
+[
+14,
+3.61
+]
+]
+},
+"Lỗi hay gặp nhất khi nhóm là quên đổi dấu. Đưa dấu trừ ra trước ngoặc, thì số hạng ở trong ngoặc phải đổi dấu theo.": {
+"f": "toan/b32a579341.mp3",
+"d": 6.84,
+"m": [
+[
+10,
+3.14
+]
+]
+},
+"Gặp bài phân tích thì hỏi lần lượt: có nhân tử chung không, có giống hằng đẳng thức không, rồi mới tới nhóm hay tách.": {
+"f": "toan/9ded18926d.mp3",
+"d": 6.29,
+"m": []
+},
+"Ôn lại để làm gì? Chặng sau gặp phương trình có x bình phương, em chỉ cần biến nó thành tích là giải được ngay. Mình luyện tay nhé!": {
+"f": "toan/918ede5783.mp3",
+"d": 7.06,
+"m": [
+[
+5,
+1.52
+],
+[
+25,
+6.23
+]
+]
+},
+"Chào em! Đây là khối gỗ hình lập phương, cạnh mười một xăng ti mét. Không đặt bút, em tính nhẩm thể tích của nó được không? Thầy thì nhẩm được đấy.": {
+"f": "toan/f14c896e13.mp3",
+"d": 8.91,
+"m": [
+[
+2,
+1.15
+],
+[
+15,
+4.84
+],
+[
+27,
+7.81
+]
+]
+},
+"Thầy cưa ba nhát, mỗi nhát cách mép một xăng ti mét. Khối gỗ rời ra tám miếng: một khối to, ba tấm mỏng, ba thanh dài và một khối tí xíu.": {
+"f": "toan/909fd41033.mp3",
+"d": 9.24,
+"m": [
+[
+12,
+3.43
+]
+]
+},
+"Khối to một nghìn. Mỗi tấm một trăm. Mỗi thanh mười. Khối tí xíu là một. Cộng lại, một nghìn ba trăm ba mươi mốt. Nhẩm xong rồi!": {
+"f": "toan/e26627c314.mp3",
+"d": 7.11,
+"m": [
+[
+4,
+1.15
+],
+[
+8,
+2.38
+],
+[
+16,
+4.38
+],
+[
+25,
+6.35
+]
+]
+},
+"Cạnh nào cũng cưa được như thế. Thay mười bằng số thứ nhất, một bằng số thứ hai, ta có hằng đẳng thức lập phương của một tổng.": {
+"f": "toan/1ae0ad7497.mp3",
+"d": 6.97,
+"m": [
+[
+7,
+1.99
+]
+]
+},
+"Dễ nhớ lắm. Các hệ số là một, ba, ba, một. Số mũ của số thứ nhất tụt dần từ ba về không, còn của số thứ hai thì leo dần lên.": {
+"f": "toan/e57cbd0d08.mp3",
+"d": 8.03,
+"m": [
+[
+3,
+1.33
+],
+[
+11,
+3.74
+]
+]
+},
+"Làm thử với x cộng hai. Viết đủ bốn miếng ra đã, rồi mới tính từng miếng. Đừng vội nhảy bước.": {
+"f": "toan/2c572598ad.mp3",
+"d": 5.66,
+"m": [
+[
+6,
+1.66
+],
+[
+17,
+4.78
+]
+]
+},
+"Còn lập phương của một hiệu? Vẫn bốn miếng ấy, chỉ khác là dấu xen kẽ: cộng, trừ, cộng, trừ.": {
+"f": "toan/dc3776c01d.mp3",
+"d": 5.23,
+"m": [
+[
+6,
+1.6
+]
+]
+},
+"Số thứ nhất có khi là cả một cụm, như hai x. Lúc ấy phải mũ cả số hai lẫn chữ x. Hai x mà lập phương thì ra tám x lập phương.": {
+"f": "toan/255ba46459.mp3",
+"d": 8.24,
+"m": [
+[
+12,
+3.46
+],
+[
+22,
+6.07
+]
+]
+},
+"Em thử nhé. Khai triển lập phương của x trừ một.": {
+"f": "toan/c921f47889.mp3",
+"d": 2.85,
+"m": [
+[
+3,
+1.33
+]
+]
+},
+"Đủ cả bốn miếng! Một, ba, ba, một, dấu lại xen kẽ rất ngay ngắn.": {
+"f": "toan/5cb005464b.mp3",
+"d": 4.26,
+"m": [
+[
+4,
+1.31
+]
+]
+},
+"Xong rồi đấy! Dấu phải xen kẽ: cộng, trừ, cộng, trừ.": {
+"f": "toan/176b3f630c.mp3",
+"d": 3.54,
+"m": [
+[
+3,
+1.07
+]
+]
+},
+"Em mới có khối to với khối nhỏ. Ba tấm và ba thanh đi đâu mất rồi? Em chọn lại nhé.": {
+"f": "toan/3eb15ca7f6.mp3",
+"d": 4.86,
+"m": [
+[
+8,
+2.07
+],
+[
+17,
+4.13
+]
+]
+},
+"Bốn miếng thì đủ, nhưng dấu đã xen kẽ chưa? Em nhìn miếng thứ ba xem. Em chọn lại nhé.": {
+"f": "toan/f7e781ebd2.mp3",
+"d": 4.87,
+"m": [
+[
+10,
+2.52
+],
+[
+16,
+4.08
+]
+]
+},
+"Giờ đi ngược lại. Bốn số hạng này gói lại thành lập phương của cái gì? Em nhìn hai đầu trước nhé.": {
+"f": "toan/170296c954.mp3",
+"d": 5.06,
+"m": [
+[
+4,
+1.39
+],
+[
+16,
+3.92
+]
+]
+},
+"Đầu là x lập phương, cuối là ba lập phương. Soi lại hai số ở giữa: ba nhân ba là chín, ba nhân chín là hai mươi bảy. Khớp! Đó là lập phương của x trừ ba.": {
+"f": "toan/b095baa933.mp3",
+"d": 8.79,
+"m": [
+[
+10,
+2.45
+],
+[
+28,
+6.24
+],
+[
+29,
+7.28
+]
+]
+},
+"Lỗi hay gặp nhất: lập phương từng số rồi cộng lại. Thử x bằng một là thấy ngay: ba lập phương là hai mươi bảy, còn một cộng tám chỉ có chín.": {
+"f": "toan/df53e94c07.mp3",
+"d": 8.22,
+"m": [
+[
+11,
+3.23
+]
+]
+},
+"Một, ba, ba, một. Nhớ khối gỗ tám miếng là nhớ được công thức. Vào khai triển vài khối nào!": {
+"f": "toan/32ab2709fa.mp3",
+"d": 5.44,
+"m": [
+[
+4,
+1.63
+],
+[
+14,
+4.16
+]
+]
+},
+"Chào em! Xe nhà Hà mang biển số chín trăm bảy mươi ba. Thầy liếc qua, biết ngay nó bằng bảy nhân một trăm ba mươi chín. Thầy làm cách nào nhỉ?": {
+"f": "toan/cefd5fa6e5.mp3",
+"d": 8.19,
+"m": [
+[
+2,
+1.05
+],
+[
+13,
+3.83
+],
+[
+27,
+7.21
+]
+]
+},
+"Chín trăm bảy mươi ba là một nghìn bớt hai mươi bảy. Một nghìn là mười lập phương, hai mươi bảy là ba lập phương. Lập phương trừ lập phương thì tách được!": {
+"f": "toan/b84993cc39.mp3",
+"d": 7.06,
+"m": [
+[
+12,
+2.7
+],
+[
+25,
+5.57
+]
+]
+},
+"Đây là công thức hiệu hai lập phương. Ngoặc ngắn là hiệu hai số. Ngoặc dài là bình phương số thứ nhất, cộng tích hai số, cộng bình phương số thứ hai.": {
+"f": "toan/80d6f3f8dd.mp3",
+"d": 8.21,
+"m": [
+[
+8,
+1.89
+],
+[
+14,
+3.94
+]
+]
+},
+"Vì sao đúng? Cứ nhân ra là thấy. Bốn số hạng ở giữa đối nhau từng đôi nên mất sạch, chỉ còn hai đầu.": {
+"f": "toan/6e5c4ff5b5.mp3",
+"d": 5.56,
+"m": [
+[
+3,
+1.21
+],
+[
+8,
+2.67
+]
+]
+},
+"Làm với chữ x nhé. Tám là hai lập phương. Ngoặc ngắn là x trừ hai. Ngoặc dài là x bình phương, cộng hai x, cộng bốn.": {
+"f": "toan/d177f5aa1d.mp3",
+"d": 7.25,
+"m": [
+[
+5,
+1.62
+],
+[
+10,
+3.12
+],
+[
+16,
+4.74
+]
+]
+},
+"Còn x lập phương cộng hai mươi bảy? Em thử đoán xem các dấu trong hai ngoặc sẽ thay đổi thế nào.": {
+"f": "toan/d6a5458bc4.mp3",
+"d": 4.77,
+"m": [
+[
+8,
+2.08
+]
+]
+},
+"Ngoặc ngắn thành dấu cộng, còn dấu ở giữa ngoặc dài thành dấu trừ. Số cuối vẫn là cộng chín, vì bình phương thì luôn dương.": {
+"f": "toan/aa03d846a4.mp3",
+"d": 7.0,
+"m": [
+[
+14,
+4.01
+]
+]
+},
+"Mẹo nhớ dấu đây. Ngoặc ngắn cùng dấu với đề bài. Số giữa ngoặc dài thì ngược dấu. Số cuối lúc nào cũng cộng.": {
+"f": "toan/e9a8627a27.mp3",
+"d": 6.47,
+"m": [
+[
+4,
+1.34
+],
+[
+11,
+3.19
+],
+[
+18,
+5.29
+]
+]
+},
+"Em thử xem. Một trăm hai mươi lăm là lập phương của năm. Vậy x lập phương trừ một trăm hai mươi lăm bằng tích nào?": {
+"f": "toan/7bfefe6f50.mp3",
+"d": 6.18,
+"m": [
+[
+3,
+1.28
+],
+[
+13,
+3.8
+]
+]
+},
+"Trúng phóc! Ngoặc ngắn trừ, số giữa cộng, số cuối cộng. Cùng, ngược, cộng.": {
+"f": "toan/52b092308f.mp3",
+"d": 4.25,
+"m": [
+[
+2,
+1.03
+],
+[
+11,
+3.27
+]
+]
+},
+"Dấu đã đúng chỗ rồi đấy. Đề là trừ thì số giữa phải là cộng.": {
+"f": "toan/d3b941bffc.mp3",
+"d": 3.56,
+"m": [
+[
+6,
+1.78
+]
+]
+},
+"Đó là lập phương của một hiệu, khai triển ra có tới bốn số hạng cơ. Em chọn lại nhé.": {
+"f": "toan/c6a49d409c.mp3",
+"d": 4.97,
+"m": [
+[
+16,
+4.17
+]
+]
+},
+"Ngoặc ngắn đúng rồi. Nhưng số giữa của ngoặc dài phải ngược dấu với đề. Em chọn lại nhé.": {
+"f": "toan/3fac8ae5ee.mp3",
+"d": 5.06,
+"m": [
+[
+4,
+1.47
+],
+[
+15,
+4.19
+]
+]
+},
+"Số thứ nhất cũng có thể là một cụm. Tám x lập phương chính là hai x, tất cả lập phương. Ngoặc dài mở đầu bằng bốn x bình phương.": {
+"f": "toan/5b20e3e318.mp3",
+"d": 6.69,
+"m": [
+[
+9,
+2.05
+],
+[
+21,
+4.86
+]
+]
+},
+"Lỗi hay gặp: viết số giữa thành hai lần tích, vì nhớ lẫn sang bình phương của tổng. Ở đây chỉ một lần tích thôi, em nhé.": {
+"f": "toan/ed72b29407.mp3",
+"d": 7.47,
+"m": [
+[
+18,
+5.47
+]
+]
+},
+"Và luôn tìm nhân tử chung trước. Hai x lập phương trừ mười sáu, đưa số hai ra ngoài là hiện ngay hiệu hai lập phương.": {
+"f": "toan/e98eb3db28.mp3",
+"d": 6.02,
+"m": [
+[
+7,
+1.91
+]
+]
+},
+"Thế là em đủ bộ bảy hằng đẳng thức đáng nhớ. Từ nay gặp bình phương hay lập phương, em đều có đồ nghề trong tay. Luyện thôi!": {
+"f": "toan/4f6a1f3fbe.mp3",
+"d": 7.2,
+"m": [
+[
+11,
+2.66
+],
+[
+26,
+6.64
 ]
 ]
 }

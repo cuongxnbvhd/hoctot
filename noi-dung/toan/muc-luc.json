@@ -118,6 +118,16 @@
         { "id": "he7", "lop": 9, "ten": "Lập hệ: chuyển động", "file": "lop-9/he7.json" },
         { "id": "he8", "lop": 9, "ten": "Làm chung việc, phần trăm", "file": "lop-9/he8.json" }
       ]
+    },
+    {
+      "id": "can-thuc",
+      "ten": "Căn bậc hai, căn bậc ba",
+      "dich": "Đỉnh Căn bậc hai lớp 9",
+      "chuong": "Chương III",
+      "ki": 1,
+      "chang": [
+        { "id": "cb1", "lop": 9, "ten": "Căn bậc hai, làm tròn số", "file": "lop-9/cb1.json" }
+      ]
     }
   ]
 }

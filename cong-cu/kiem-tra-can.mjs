@@ -6,7 +6,7 @@ import { bang, boQua, cacBien, dau, doc, dungKhong, gan, luonBang, ps, raChuoi, 
 import { congThucTrong, noiDung } from '../app/tao-cau.js';
 
 const CO_CAN = /(?:sqrt|cbrt)\(/, HE = /he\(/;
-export const coCan = (c) => { const s = JSON.stringify(c); return !HE.test(s) && (CO_CAN.test(s) || !!c.dk || !!c.tap); };
+export const coCan = (c) => { const s = JSON.stringify(c); return !HE.test(s) && (CO_CAN.test(s) || !!c.dk || !!c.tap || /\^2/.test(c.pt)); };
 const laQH = (p) => { try { const n = doc(p); return n.k === 'qh' && n.ve.every(Boolean) && !/[?']/.test(p) ? n : null; } catch (e) { return null; } };
 const tachDk = (s) => (s ? s.split(';').map((x) => x.trim()).filter(Boolean) : []);
 
@@ -119,6 +119,8 @@ export function soatCan(c, dk, loi, bao) {
   }
   // Hai ô trống trong một đẳng thức: $~(1 + sqrt(3))^2 = ? + ?sqrt(3)$
   if (c.dang === 'dien' && c.kieu === 'cap') { const m = /\$~([^$]*\?[^$]*\?[^$]*)\$/.exec(c.de); if (!m) return false; const o = c.dap.split(';'); let k = 0; const n = doc(m[1].replace(/\?/g, () => `(${o[k++]})`)); if (!luonBang(n.ve[0], n.ve[1], dk)) loi(`điền ${c.dap} vào thì sai: ${m[1]}`); return true; }
+  // Chọn khẳng định đúng (hay sai): lựa chọn nào cũng là một phép so sánh giữa các số, không có chữ
+  if (c.dang === 'chon' && !c.pt) { const m = ds.map((s) => { const p = congThucTrong(s), n = p && laQH(p); return n && !cacBien(n).size ? dungTai(p, {}) : null; }), nguoc = /\*\*sai\*\*/i.test(c.de); if (m.every((x) => x !== null)) { m.forEach((v, i) => { if (v !== ((i === 0) !== nguoc)) loi(`lựa chọn "${ds[i]}" là khẳng định ${v ? 'đúng' : 'sai'}`); }); return true; } }
   // Mệnh đề gốc của câu: "pt", phương trình trong đề, hoặc điều kiện xác định của biểu thức trong đề
   const trongDe = ('' + c.de).split('$').filter((_, i) => i % 2), chuan = trongDe.filter((p) => /^\s*~/.test(p) && laQH(p) && cacBien(doc(p)).size && !dk.includes(p.replace(/^\s*~/, '').trim()));
   const goc = c.pt || (tim && chuan.length === 1 ? chuan[0] : null), bt = !c.pt && hoiDk && trongDe.filter((p) => !/~|=/.test(p) && /rt\(|\//.test(p));
@@ -153,7 +155,7 @@ export function soatCan(c, dk, loi, bao) {
   // Ghép biểu thức với điều kiện xác định, ghép phương trình với nghiệm
   if (c.dang === 'ghep') {
     const an2 = [...new Set(c.cap.flat().flatMap((s) => ('' + s).split('$').filter((_, i) => i % 2).flatMap((p) => [...cacBien(doc(p))])))];
-    if (an2.length !== 1 || !c.cap.every(([, b]) => /\$~|mọi|không/.test(b))) return null;
+    if (an2.length !== 1 || !c.cap.every(([, b]) => /\$~|mọi|không/i.test(b))) return null;
     const [x0] = an2, luoi = luoiCua(chuCua), loc = theoDk(dk, x0), trai = c.cap.map(([a]) => { const p = congThucTrong(a); return !p ? null : /^\s*~/.test(p) ? menhDe(a, x0) : (x) => xacDinh(doc(p), { [x0]: x }); }), phai = c.cap.map(([, b]) => menhDe(b, x0));
     if (trai.concat(phai).some((x) => !x)) return false;
     trai.forEach((f, i) => phai.forEach((g, j) => { if ((khacO(f, g, luoi, loc) === undefined) !== (i === j)) loi(`${c.cap[i][0]} và ${c.cap[j][1]} ${i === j ? 'KHÔNG hợp nhau' : 'cũng ghép được'}`); }));

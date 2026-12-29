@@ -1,6 +1,6 @@
 # Lộ trình nội dung
 
-Cập nhật 28/12/2026. Thứ tự các mạch đã được chủ dự án đồng ý. Danh sách chặng của mạch chưa làm là dự kiến, phiên nào làm mạch đó thì xem lại sách rồi chốt; riêng năm núi Tiếng Anh lớp 6 đến 8 anh đã duyệt cả danh sách chặng. Tên và số bài theo mục lục sách Kết nối tri thức với cuộc sống.
+Cập nhật 29/12/2026. Thứ tự các mạch đã được chủ dự án đồng ý. Danh sách chặng của mạch chưa làm là dự kiến, phiên nào làm mạch đó thì xem lại sách rồi chốt; riêng năm núi Tiếng Anh lớp 6 đến 8 anh đã duyệt cả danh sách chặng. Tên và số bài theo mục lục sách Kết nối tri thức với cuộc sống.
 
 | Mạch | Nội dung | Tình trạng |
 |---|---|---|
@@ -12,7 +12,7 @@ Cập nhật 28/12/2026. Thứ tự các mạch đã được chủ dự án đ�
 | 6 | Thống kê và xác suất | **Xong**, đã đẩy lên 26/12/2026 |
 | 7 | Lớp 9 từng bài, rồi luyện đề | Để sau, khi anh yêu cầu (26/12/2026) |
 | Văn | Trọng tâm lớp 6 đến 8, bốn núi (giọng Đoan Trang, xưng cô) | **Núi 1 xong**, đã đẩy lên 27/12/2026. **Núi 2 xong**, đã đẩy lên 27/12/2026. **Núi 3 xong**, đã đẩy lên 27/12/2026. **Núi riêng Đọc cùng sách** mới có 3 chặng, đã đẩy lên 27/12/2026. **Núi 4 xong**, đã đẩy lên 27/12/2026 |
-| Tiếng Anh | Trọng tâm lớp 6 đến 8, năm núi | **Núi 1 xong**, đã đẩy lên 28/12/2026. **Núi 2 xong**, đã đẩy lên 28/12/2026. **Núi 3 xong**, đã đẩy lên 29/12/2026. Việc tiếp theo là núi 4, cách làm ở [NUI-TIENG-ANH.md](NUI-TIENG-ANH.md) |
+| Tiếng Anh | Trọng tâm lớp 6 đến 8, năm núi | **Núi 1 xong**, đã đẩy lên 28/12/2026. **Núi 2 xong**, đã đẩy lên 28/12/2026. **Núi 3 xong**, đã đẩy lên 29/12/2026. **Núi 4 xong** 29/12/2026, chưa đẩy lên. Việc tiếp theo là núi 5, cách làm ở [NUI-TIENG-ANH.md](NUI-TIENG-ANH.md) |
 | Văn 9, Tiếng Anh 9 | Đi chi tiết hơn | Để sau, khi anh yêu cầu |
 
 ## Đã xong
@@ -286,7 +286,7 @@ Sách Ngữ văn 6 đến 9 bộ Kết nối tri thức, đủ tám cuốn PDF, 
 
 ## Môn Tiếng Anh, lớp 6 đến 8
 
-**Anh đã duyệt bản thiết kế này ngày 28/12/2026.** Lập từ sách Tiếng Anh 6, 7, 8 Global Success (Kết nối tri thức) và 11 đề kiểm tra. Phiên nào làm núi nào thì theo đúng bảng chặng dưới đây và làm theo [NUI-TIENG-ANH.md](NUI-TIENG-ANH.md). Từ mới của núi 3, 4 đã chọn sẵn từ bảng từ vựng cuối sách, để ở `cong-cu/tu-nui-anh.txt`, không phải mở lại sách.
+**Anh đã duyệt bản thiết kế này ngày 28/12/2026.** Lập từ sách Tiếng Anh 6, 7, 8 Global Success (Kết nối tri thức) và 11 đề kiểm tra. Phiên nào làm núi nào thì theo đúng bảng chặng dưới đây và làm theo [NUI-TIENG-ANH.md](NUI-TIENG-ANH.md). Núi 5 không có từ mới.
 
 Sách có 36 bài, bài nào cũng trộn từ vựng, phát âm, ngữ pháp, bốn kĩ năng. Một điểm ngữ pháp nằm rải rác ba lớp, em mất gốc theo không nổi. Nên gom lại theo việc phải làm được, mỗi núi vẫn đi từ lớp 6 lên lớp 8:
 
@@ -295,7 +295,7 @@ Sách có 36 bài, bài nào cũng trộn từ vựng, phát âm, ngữ pháp, b
 | 1. Câu đầu tiên (`cau-anh`) | Nói, viết, hỏi đúng một câu ở hiện tại | Chia động từ, đặt câu hỏi, và là nền của mọi phần khác | **Xong**, đã đẩy lên 28/12/2026 |
 | 2. Người và vật (`nguoi-vat`) | Nói đúng một hay nhiều, của ai, ở đâu, hơn kém | Trắc nghiệm ngữ pháp, phần so sánh rất hay ra | **Xong**, đã đẩy lên 28/12/2026 |
 | 3. Hôm qua, ngày mai (`thoi-gian`) | Kể chuyện đã qua, chuyện sắp tới, khuyên, đặt điều kiện | Chia động từ, câu điều kiện | **Xong**, đã đẩy lên 29/12/2026 |
-| 4. Nối câu, đổi câu (`noi-cau`) | Nối hai ý, viết lại câu, dựng câu từ gợi ý | Phần viết, 2 đến 3 điểm | Chưa làm |
+| 4. Nối câu, đổi câu (`noi-cau`) | Nối hai ý, viết lại câu, dựng câu từ gợi ý | Phần viết, 2 đến 3 điểm | **Xong** 29/12/2026, chưa đẩy lên |
 | 5. Đọc, nghe, viết (`ki-nang-anh`) | Làm trọn một đề kiểm tra | Phần nghe, phần đọc, đoạn văn, khoảng 6 điểm | Chưa làm |
 
 45 chặng, 122 ý, 5 bài thi cuối núi. Mỗi phiên một núi, theo đúng thứ tự trên: núi 4 cần so sánh của núi 2 và các thì của núi 3.
@@ -382,11 +382,11 @@ Mẹo có tên của núi này, núi sau dùng lại: áo cũ (quá khứ), nhà
 
 ### Núi 4. Nối câu, đổi câu (mã `noi-cau`)
 
-9 chặng, 24 ý. Trọng tâm: nc4, nc7, nc8.
+9 chặng, 24 ý, 294 nhịp giảng, 156 câu hỏi (mỗi câu ba bản), 90 từ mới, 38 phút lời cô và 17 phút câu mẫu. Trọng tâm: nc4, nc7, nc8. Ba lượt rà độc lập, đã sửa.
 
 | Chặng | Bài trong sách (chủ đề, âm) | Các ý sau ý a (và chuyện mở bài) |
 |---|---|---|
-| nc1 Và, nhưng, nên, vì | Lớp 6 Unit 7, Television, /θ/ và /ð/ | And, but, or (điều khiển tivi cho cả nhà). So, because: một chữ thôi, không dùng cặp vì nên (dán keo hai mặt) |
+| nc1 Và, nhưng, nên, vì | Lớp 6 Unit 7, Television, /θ/ và /ð/ | And, but, or, có cả or nghĩa là không thì (giành điều khiển ti vi). So, because: một chữ thôi, không dùng cặp vì nên (dán hai lớp keo) |
 | nc2 Dựng câu từ gợi ý | Lớp 7 Unit 2, Healthy Living, /f/ và /v/ | Từ mấy chữ cách nhau bằng gạch chéo thành câu trọn: chia động từ, thêm chữ nhỏ (lắp đồ chơi thiếu ốc) |
 | nc3 Tuy nhưng | Lớp 7 Unit 8, Films, /ɪə/ và /eə/ | Although, though: có tuy thì thôi nhưng (phim dở mà vẫn xem hết). However và chỗ đặt dấu (khen một câu, chê một câu) |
 | nc4 Viết lại câu, lượt một | Lớp 7 Unit 12, English-speaking Countries, ngữ điệu câu hỏi | So sánh đổi chiều: taller, shorter, as tall as, the tallest (cân đòn hai đầu). There are đổi với have, my đổi với mine, How much đổi với the price (một món đồ hai cách gói) |
@@ -395,6 +395,12 @@ Mẹo có tên của núi này, núi sau dùng lại: áo cũ (quá khứ), nhà
 | nc7 Viết lại câu, lượt hai | Lớp 8 Unit 10, Communication in the Future, trọng âm đuôi ese, ee | Enjoy đổi với keen on, fluent đổi với fluently (dịch cho bà nghe). So đổi với because, although với but, should với Why don't you (bẻ lái mà không lạc đường) |
 | nc8 Kể lại lời người khác | Lớp 8 Unit 11, Science and Technology, trọng âm câu | Lùi một thì (trò truyền tin). Đổi I, now, here, tomorrow (tin nhắn chuyển tiếp hôm sau) |
 | nc9 Kể lại câu hỏi | Lớp 8 Unit 12, Life on Other Planets, ngữ điệu liệt kê | Hỏi lại mà hết đảo: She asked me where I lived (mẹ hỏi bố nói gì). Chỉ câu có What, Where, When, How; câu hỏi có hay không để lớp 9 dạy |
+
+Bài thi `thi-nc`: 20 câu, 4 câu về từ, nặng hơn ở nc4, nc7, nc8. 10 câu tổng hợp riêng.
+
+Chuyện mở bài của các ý a: nc1 đài truyền hình bằng thùng giấy; nc2 kế hoạch sống khoẻ; nc3 rạp phim khăn trải giường; nc4 quay quả địa cầu; nc5 ngày hội câu lạc bộ; nc6 rùa con mắc vòng ni lông; nc7 cuộc gọi đứng hình với lớp bên Nhật; nc8 rô bốt lau bàn ở ngày hội khoa học; nc9 con nhện trên ống kính tưởng là quái vật.
+
+Mẹo có tên của núi này, núi sau dùng lại: ba tấm biển cộng thêm (and), quay đầu (but), rẽ một lối (or); một miếng keo thôi (có because thì không so, có although thì không but); xếp khung, mặc áo, siết ốc (dựng câu từ gợi ý); hòn đá trên đường (although) với cơn gió đẩy (because); chữ dài có lính gác (However, Therefore, Otherwise: chấm trước, phẩy sau); chấm phẩy là hai câu chung một ghế; cái bập bênh (so sánh đổi chiều); giữ nghĩa, đổi khung, soát thì, đếm trên ba ngón tay; một món quà hai cách gói; đánh số hai việc (after đi với số một, before với số hai); until là vạch dừng, as soon as là tiếng còi; nhóm chữ không vé (if, when, before, after, until, as soon as không đi với will); nam châm đuôi ese, ee; bẻ lái không lạc đường; chữ đáng tiền đọc to; lùi một bước; said, told hai anh em; ba ngón tay kể lại (đổi người, lùi thì, dời giờ); câu hỏi đã nguội (bỏ đảo, bỏ do, bỏ dấu hỏi).
 
 ### Núi 5. Đọc, nghe, viết (mã `ki-nang-anh`)
 
@@ -458,13 +464,14 @@ Khác lớp 6 đến 8: đi kỹ từng bài, có đề thi thử, có đồng h
 - Nhờ anh nghe thử ở mạch 4: tên điểm và tên đoạn đọc từng chữ như "A B", "M N", "H", "G", "O" (hh1 ý a và b, hh4 ý b, hh5 ý b, hh9 ý c); "Ta lét" ở hh7 ý a, "Pi ta go" ở hh9 ý a, "chữ Dét" ở hh2 ý b.
 - Nhờ anh nghe thử ở mạch 5: "xăng ti mét vuông", "đề xi mét khối" (kh1 ý b, kh5 ý b), "ba phẩy mười bốn" (kh3), "Kê ốp" ở kh9 ý b, tên đoạn "S O", "S M" ở kh8 và kh9.
 - Nhờ anh nghe thử ở mạch 6: "không phẩy bốn lăm", "không phẩy sáu hai" (tk9 ý a), "ba phẩy sáu độ" (tk4 ý b), "oẳn tù tì" (tk3 ý a), "ki lô gam" (tk4 ý a, tk7).
-- Mỗi mạch thêm chừng 10 MB tiếng, nhiều mạch thì lần tải đầu sẽ nặng (29/12/2026, sau núi 3 Tiếng Anh: 6864 file, 138 MB; máy mới tải từ trang thật mất 16 phút, lúc còn 113 MB là 11 phút; iPad đang dùng chỉ tải phần mới). Có thể chỉ tải mạch đang học và mạch kế tiếp, đổi lại mở mạch chưa tải lúc mất mạng thì không có tiếng. Mới là đề xuất, làm thì phải hỏi anh.
+- Mỗi mạch thêm chừng 10 MB tiếng, nhiều mạch thì lần tải đầu sẽ nặng (29/12/2026, sau núi 4 Tiếng Anh: 7703 file, 151 MB; máy mới tải từ trang thật mất 16 phút, lúc còn 113 MB là 11 phút; iPad đang dùng chỉ tải phần mới). Có thể chỉ tải mạch đang học và mạch kế tiếp, đổi lại mở mạch chưa tải lúc mất mạng thì không có tiếng. Mới là đề xuất, làm thì phải hỏi anh.
 
 - **Thông báo trên màn hình chờ iPhone khi cháu nộp bài** (anh hỏi 27/12/2026, chưa làm, chờ anh chốt). Làm được bằng thông báo của chính app (Web Push): bố mẹ thêm app vào màn hình chính iPhone, cần iOS 16.4 trở lên, rồi bấm cho phép. Phải có thêm một trạm gửi nhỏ trên mạng vì app không có máy chủ, anh tự tạo tài khoản. Lời báo không ghi tên cháu. Không dùng ntfy.sh được, nơi ấy chặn trang web khác gửi tới.
 - Giọng cô Đoan Trang nói chung anh đã nghe, ổn (27/12/2026). Còn nhờ anh nghe riêng: ở núi 2 mấy chữ miền Trung mô, tê, răng, rứa (tv8 ý c), các từ láy (tv1 ý a, tv8 ý a), câu "ăn những hai bát" (tv8 ý b).
 - Nhờ anh nghe thử ở núi Câu đầu tiên (Tiếng Anh): smart, hand, gardening, coin, learn, surf, bird, turn, under, tap, banana, goat, gong, gold, coat, store, cheap, cash, top, stop, hang out, outdoors, message, cinema, cook, put, good, chair, cupboard, careful, kitchen. Máy nghe không chắc các từ này, không hẳn là đọc sai. Trang bấm nghe để ở thư mục sách Tiếng Anh, ngoài kho.
 - Nhờ anh nghe thử ở núi Người và vật (Tiếng Anh): map, helpful, stall, shell, helmet, peaceful, age, guard, cake, onion, beef, pork, salt, gate, gifted, chicken, musical instrument, portrait, lion dance, thin, thing, orchard, her. Mấy câu: "two children", "have breakfast", "happy, happily", "Let's feed the cattle." và 36 câu nữa trong trang nghe. Trang bấm nghe là "Nghe thử núi 2.html", cùng chỗ với trang của núi 1.
 - Nhờ anh nghe thử ở núi Hôm qua, ngày mai (Tiếng Anh): goggles, marathon, tournament, man, men, throw, family gathering, behave, sell, outside, ocean, helicopter, reuse, board game, helped, flood, warn, habit, experience, bring, và 28 câu trong trang "Nghe thử núi 3.html", cùng chỗ với hai trang trước. Các từ này không nằm trong câu bắt em phân biệt âm.
+- Nhờ anh nghe thử ở núi Nối câu, đổi câu (Tiếng Anh): channel, cute, theatre, three, healthy, avoid, affect, acting, dull, here, hair, culture, bully, habitat, charge, language barrier, experiment, astronaut, galaxy, và 16 câu trong trang "Nghe thử núi 4.html", cùng chỗ với ba trang trước. Các từ này không nằm trong câu bắt em phân biệt âm. Nghe thêm ba chỗ dạy bằng tai: lên giọng, xuống giọng cuối câu hỏi (nc4 ý a, nc9 ý a), chữ nhấn cuối như Japanese, trainee (nc7 ý a), tour, tourist (nc5 ý a).
 - Tám câu phân biệt âm ở núi Câu đầu tiên (ca3 đến ca6, ca9) có từ máy nghe chưa chắc: hand, learn, surf, bird, turn, under, kitchen, banana, cook, put, good. Anh nghe thấy rõ thì thôi, chưa rõ thì thay bằng từ trong danh sách ở NUI-TIENG-ANH.md mục 4, núi 2 đã thay.
 - Nhờ anh nghe thử ở núi Viết bài bảy câu hỏi ngắn máy đọc nhanh hơn hẳn các câu khác: vb1 ý b nhịp 3, vb2 ý c nhịp 3, vb3 ý b nhịp 3, vb4 ý b nhịp 2, vb5 ý c nhịp 5, vb6 ý a nhịp 6, vb9 ý a nhịp 5.
 

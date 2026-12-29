@@ -155,6 +155,21 @@
       ]
     },
     {
+      "id": "luong-giac",
+      "ten": "Tỉ số lượng giác",
+      "dich": "Đỉnh Lượng giác lớp 9",
+      "thi": { "id": "thi-lg", "file": "thi/thi-lg.json" },
+      "chuong": "Chương IV",
+      "ki": 1,
+      "chang": [
+        { "id": "lg1", "lop": 9, "ten": "sin, cos, tan, cot", "file": "lop-9/lg1.json" },
+        { "id": "lg2", "lop": 9, "ten": "Góc đặc biệt, góc phụ nhau", "file": "lop-9/lg2.json" },
+        { "id": "lg3", "lop": 9, "ten": "Tính cạnh khi biết góc", "file": "lop-9/lg3.json" },
+        { "id": "lg4", "lop": 9, "ten": "Giải tam giác vuông", "file": "lop-9/lg4.json" },
+        { "id": "lg5", "lop": 9, "ten": "Đo chiều cao, khoảng cách", "file": "lop-9/lg5.json" }
+      ]
+    },
+    {
       "id": "tan-so",
       "ten": "Tần số và xác suất",
       "dich": "Đỉnh Xác suất lớp 9",

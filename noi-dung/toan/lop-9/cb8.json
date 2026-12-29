@@ -1,0 +1,260 @@
+{
+  "id": "cb8",
+  "ten": "Câu hỏi sau khi rút gọn",
+  "lop": 9,
+  "sgk": "Toán 9, Luyện tập chung",
+  "mo_ta": "Rút gọn xong, đề còn hỏi thêm: tính giá trị, tìm x, tìm số nguyên. Mỗi kiểu có một cách làm.",
+  "y": [
+    {
+      "id": "a",
+      "ten": "Tính giá trị, tìm x",
+      "giang": [
+        { "dang": "chao", "noi": "Leo lên cao thì nhìn được xa hơn, em có thấy thế không? Đứng ở độ cao h mét trên mặt biển, ta nhìn xa được chừng ba phẩy sáu nhân căn h ki lô mét.", "bang": "Cao $h$ mét thì nhìn xa chừng $3,6 * sqrt(h)$ km\n$~h = 100$: $3,6 * sqrt(100) = 36$ (km)" },
+        { "dang": "nghi", "noi": "Giờ hỏi ngược lại: muốn nhìn xa năm mươi bốn ki lô mét thì phải đứng cao bao nhiêu mét? Em nghĩ xem.", "bang": "$~3,6 * sqrt(h) = 54$", "dk": "h >= 0", "cho": 7 },
+        { "noi": "Căn h bằng năm mươi tư chia ba phẩy sáu, là mười lăm. Vậy h bằng hai trăm hai mươi lăm. Biết h thì tính được tầm nhìn, biết tầm nhìn thì tìm được h.", "bang": "$~sqrt(h) = 54 : 3,6 = 15$\n$~h = 15^2 = 225$ (m)" },
+        { "xoa": true, "noi": "Bài thi cũng hỏi đúng hai chiều ấy. Rút gọn xong thì cho x, bắt tính giá trị; hoặc cho giá trị, bắt tìm x.", "bang": "$~A = (sqrt(x) + 1)/(sqrt(x) - 2)$ với $~x >= 0$, $~x != 4$" },
+        { "noi": "Cho x bằng chín. Nhìn điều kiện trước: chín không âm, khác bốn, được phép. Tính căn chín là ba, rồi thay vào chỗ có căn x.", "bang": "$~x = 9$ (thoả mãn điều kiện): $sqrt(9) = 3$\n$~A = (3 + 1)/(3 - 2) = 4$", "dk": "x >= 0; x != 4" },
+        { "xoa": true, "noi": "Vẫn biểu thức ấy, em thay x bằng hai mươi lăm xem được bao nhiêu?", "bang": "$~A = (sqrt(x) + 1)/(sqrt(x) - 2)$ với $~x >= 0$, $~x != 4$\n$~x = 25$", "chon": ["$2$", "$26/23$", "$3$"], "dung": 0, "khen": "Khéo lắm! Năm cộng một là sáu, năm trừ hai là ba, sáu chia ba được hai.", "khen_lai": "Ra hai rồi. Lấy căn của x trước, rồi mới thay vào.", "sua": [null, "Em thay hai mươi lăm vào chỗ căn x mất rồi. Phải lấy căn đã. Em chọn lại nhé.", "Tử là sáu, mẫu là ba. Chia lại xem được mấy, rồi em chọn lại nhé."] },
+        { "xoa": true, "noi": "Chiều ngược lại: tìm x để biểu thức này bằng một phần hai. Coi căn x là ẩn, nhân chéo, rồi giải như phương trình bậc nhất.", "bang": "$~sqrt(x)/(sqrt(x) + 3) = 1/2$ với $~x >= 0$\n$~2sqrt(x) = sqrt(x) + 3$\n$~sqrt(x) = 3$" },
+        { "noi": "Căn x bằng ba, chưa xong đâu! Đề hỏi x cơ mà. Bình phương lên được chín, rồi đối chiếu điều kiện.", "bang": "$~x = 3^2 = 9$ (thoả mãn điều kiện)" },
+        { "dang": "nghi", "xoa": true, "noi": "Có hai trường hợp phải dừng tay. Một là ra căn x bằng số âm. Em nghĩ xem, khi ấy tìm được x nào không?", "bang": "$~sqrt(x) = -4$", "cho": 4 },
+        { "noi": "Không có x nào cả, vì căn x không bao giờ âm. Hai là ra đúng số đã bị điều kiện loại, như số bốn lúc nãy. Khi ấy cũng phải bỏ đi.", "bang": "$~sqrt(x) = -4$: không có $x$ nào\n$~x = 4$ mà điều kiện là $~x != 4$: **loại**" },
+        { "xoa": true, "noi": "Có đề cho x hơi lạ, như ba cộng hai căn hai. Đừng hoảng, nó là một bình phương giấu mặt. Em gặp ở chặng sáu rồi đấy.", "bang": "$~x = 3 + 2sqrt(2) = (sqrt(2) + 1)^2$\n$~sqrt(x) = sqrt(2) + 1$" },
+        { "dang": "mung", "xoa": true, "noi": "Tính căn x trước, tìm được căn x thì nhớ bình phương lên, cuối cùng ngó lại điều kiện. Ba nếp ấy giữ trọn điểm cho em. Làm nào!", "bang": "Cho $x$: tính $sqrt(x)$ rồi thay vào\nCho $A$: tìm $sqrt(x)$, rồi **bình phương**\nLuôn đối chiếu điều kiện", "dk": "x >= 0" }
+      ],
+      "ghi_nho": [
+        "Cho $x$: xem điều kiện, tính $sqrt(x)$, rồi thay vào.",
+        "Tìm được $sqrt(x)$ thì phải **bình phương lên** mới ra $x$.",
+        "$sqrt(x)$ bằng số âm thì không có $x$. Ra số bị điều kiện loại thì bỏ."
+      ],
+      "cau": [
+        { "id": "a1", "dang": "dien", "muc": 1, "tham": { "a": "1..4", "d": "1|2|3", "m": "2..5", "k": "a+d" }, "de": "Tính giá trị của ${m*d}/(sqrt(x) - {a})$ khi $~x = {k^2}$", "dap": "{m}", "goi_y": ["Tính $sqrt({k^2})$ trước.", "Mẫu là ${k} - {a} = {d}$."], "giai": ["$sqrt({k^2}) = {k}$", "${m*d}/({k} - {a}) = {m*d}/{d} = {m}$"] },
+        { "id": "a2", "dang": "dien", "muc": 1, "don_vi": "km", "tham": { "k": "4|5|6|7|8|9|11|12" }, "de": "Đứng ở độ cao $h$ mét trên mặt biển thì nhìn xa được chừng $3,6 * sqrt(h)$ km. Ngọn đèn biển cao {k^2} m thì nhìn xa được bao nhiêu?", "dk": "h >= 0", "pt": "x = 3,6 * sqrt({k^2})", "dap": "{,k*36/10}", "goi_y": ["Thay $h$ bằng {k^2}, tính căn trước.", "$3,6 * {k}$ bằng mấy?"], "giai": ["$3,6 * sqrt({k^2}) = 3,6 * {k} = {,k*36/10}$ (km)"] },
+        { "id": "a3", "dang": "dien", "muc": 2, "tham": { "a": "1..5", "k": "2..7", "m": "2..4" }, "de": "Tìm $x$ biết $~{m*(k+a)}/(sqrt(x) + {a}) = {m}$", "dk": "x >= 0", "dap": "{k^2}", "goi_y": ["Mẫu bằng ${m*(k+a)} : {m} = {k+a}$.", "Tìm được $sqrt(x)$ rồi thì bình phương lên."], "giai": ["$~sqrt(x) + {a} = {m*(k+a)} : {m} = {k+a}$", "$~sqrt(x) = {k}$, nên $~x = {k^2}$ (thoả mãn $~x >= 0$)"] },
+        { "id": "a4", "dang": "chon", "muc": 2, "de": "Tìm $x$ biết $~sqrt(x)/(sqrt(x) + 2) = 2$", "dung": "Không có $x$ nào", "nhieu": [{ "c": "$~x = 16$", "vi": "Nhân chéo ra $~sqrt(x) = -4$, mà căn không bao giờ âm." }, { "c": "$~x = 4$", "vi": "Thay vào: $2/(2 + 2) = 1/2$, không phải 2." }, { "c": "$~x = -4$", "vi": "Số âm không có căn bậc hai." }], "goi_y": ["Nhân chéo: $~sqrt(x) = 2sqrt(x) + 4$", "Tìm $sqrt(x)$ xong thì xem nó âm hay không âm."], "giai": ["$~sqrt(x) = 2(sqrt(x) + 2)$, tức là $~sqrt(x) = 2sqrt(x) + 4$", "$~-sqrt(x) = 4$, nên $~sqrt(x) = -4$: không có $x$ nào."], "khac": [{ "de": "Tìm $x$ biết $~(sqrt(x) - 1)/(sqrt(x) + 1) = 2$", "dung": "Không có $x$ nào", "nhieu": [{ "c": "$~x = 9$", "vi": "Nhân chéo ra $~sqrt(x) = -3$, mà căn không bao giờ âm." }, { "c": "$~x = 3$", "vi": "Nhân chéo lại: $~sqrt(x) - 1 = 2sqrt(x) + 2$" }, { "c": "$~x = -3$", "vi": "Số âm không có căn bậc hai." }], "goi_y": ["Nhân chéo: $~sqrt(x) - 1 = 2sqrt(x) + 2$", "Tìm $sqrt(x)$ xong thì xem nó âm hay không âm."], "giai": ["$~sqrt(x) - 1 = 2(sqrt(x) + 1)$, tức là $~sqrt(x) - 1 = 2sqrt(x) + 2$", "$~-sqrt(x) = 3$, nên $~sqrt(x) = -3$: không có $x$ nào."] }] },
+        { "id": "a5", "dang": "tim-loi", "muc": 2, "de": "Bạn Hà tìm $x$ như sau. Tìm dòng sai đầu tiên", "dong": ["$~(sqrt(x) + 1)/(sqrt(x) - 2) = 4$", "$~sqrt(x) + 1 = 4sqrt(x) - 2$", "$~3sqrt(x) = 3$", "$~x = 1$"], "sai": 1, "sua": "$~sqrt(x) + 1 = 4sqrt(x) - 8$", "goi_y": ["Nhân chéo thì số 4 nhân với cả mẫu, hay chỉ nhân với $sqrt(x)$?"], "giai": ["$~sqrt(x) + 1 = 4(sqrt(x) - 2) = 4sqrt(x) - 8$", "$~3sqrt(x) = 9$, nên $~sqrt(x) = 3$ và $~x = 9$."], "khac": [{ "de": "Bạn Minh tìm $x$ như sau. Tìm dòng sai đầu tiên", "dong": ["$~4sqrt(x)/(sqrt(x) + 6) = 2$", "$~4sqrt(x) = 2sqrt(x) + 12$", "$~sqrt(x) = 6$", "$~x = 12$"], "sai": 3, "sua": "$~x = 6^2 = 36$", "goi_y": ["Từ $sqrt(x)$ về $x$ thì nhân đôi hay bình phương?"], "giai": ["$~sqrt(x) = 6$ thì $~x = 6^2 = 36$.", "Thử lại: $4 * 6/(6 + 6) = 24/12 = 2$, đúng."] }] },
+        { "id": "a6", "dang": "chon", "muc": 2, "de": "Tính giá trị của $2/(sqrt(x) - 1)$ khi $~x = 3$", "bang": "2/(sqrt(3) - 1)", "dung": "$sqrt(3) + 1$", "nhieu": [{ "c": "$1$", "vi": "Thay $sqrt(x)$ bằng $sqrt(3)$, không phải bằng 3." }, { "c": "$sqrt(3) - 1$", "vi": "Trục căn thì tử nhân với liên hợp của mẫu, là $sqrt(3) + 1$." }, { "c": "$2sqrt(3) + 2$", "vi": "Còn phải chia cho mẫu, mẫu là $3 - 1 = 2$." }], "goi_y": ["Thay vào được $2/(sqrt(3) - 1)$, rồi trục căn thức ở mẫu."], "giai": ["$2/(sqrt(3) - 1) = 2(sqrt(3) + 1)/(3 - 1) = sqrt(3) + 1$"], "khac": [{ "de": "Tính giá trị của $3/(sqrt(x) - 2)$ khi $~x = 7$", "bang": "3/(sqrt(7) - 2)", "dung": "$sqrt(7) + 2$", "nhieu": [{ "c": "$3/5$", "vi": "Thay $sqrt(x)$ bằng $sqrt(7)$, không phải bằng 7." }, { "c": "$sqrt(7) - 2$", "vi": "Trục căn thì tử nhân với liên hợp của mẫu, là $sqrt(7) + 2$." }, { "c": "$3sqrt(7) + 6$", "vi": "Còn phải chia cho mẫu, mẫu là $7 - 4 = 3$." }], "goi_y": ["Thay vào được $3/(sqrt(7) - 2)$, rồi trục căn thức ở mẫu."], "giai": ["$3/(sqrt(7) - 2) = 3(sqrt(7) + 2)/(7 - 4) = sqrt(7) + 2$"] }] },
+        { "id": "a7", "dang": "chon", "muc": 3, "de": "Tính giá trị của $2/(sqrt(x) - 1)$ khi $~x = 3 + 2sqrt(2)$", "bang": "2/(sqrt(3 + 2sqrt(2)) - 1)", "dung": "$sqrt(2)$", "nhieu": [{ "c": "$1$", "vi": "Thay $~sqrt(x) = sqrt(2) + 1$, mẫu là $sqrt(2)$." }, { "c": "$2$", "vi": "Mẫu là $sqrt(2)$, còn phải tính $2/sqrt(2)$." }, { "c": "$2sqrt(2)$", "vi": "$2/sqrt(2) = 2sqrt(2)/2$, rút gọn số 2." }], "goi_y": ["$3 + 2sqrt(2)$ là bình phương của tổng hai số nào?", "$~sqrt(x) = sqrt(2) + 1$"], "giai": ["$3 + 2sqrt(2) = (sqrt(2) + 1)^2$ nên $~sqrt(x) = sqrt(2) + 1$", "$2/(sqrt(2) + 1 - 1) = 2/sqrt(2) = sqrt(2)$"], "khac": [{ "de": "Tính giá trị của $6/(sqrt(x) - 1)$ khi $~x = 4 + 2sqrt(3)$", "bang": "6/(sqrt(4 + 2sqrt(3)) - 1)", "dung": "$2sqrt(3)$", "nhieu": [{ "c": "$2$", "vi": "Mẫu là $sqrt(3)$, không phải 3." }, { "c": "$6$", "vi": "Thay $~sqrt(x) = sqrt(3) + 1$, mẫu là $sqrt(3)$." }, { "c": "$6sqrt(3)$", "vi": "$6/sqrt(3) = 6sqrt(3)/3$, còn phải chia cho 3." }], "goi_y": ["$4 + 2sqrt(3)$ là bình phương của tổng hai số nào?", "$~sqrt(x) = sqrt(3) + 1$"], "giai": ["$4 + 2sqrt(3) = (sqrt(3) + 1)^2$ nên $~sqrt(x) = sqrt(3) + 1$", "$6/(sqrt(3) + 1 - 1) = 6/sqrt(3) = 2sqrt(3)$"] }] },
+        { "id": "a8", "dang": "dien", "muc": 3, "tham": { "a": "2..6", "k": "1..6" }, "de": "Cho $~A = (x - {a^2})/(sqrt(x) + {a})$ với $~x >= 0$. Tìm $x$ để $~A = {k}$", "pt": "(x - {a^2})/(sqrt(x) + {a}) = {k}", "dap": "{(k+a)^2}", "goi_y": ["Rút gọn $A$ trước: tử là hiệu hai bình phương.", "$~sqrt(x) - {a} = {k}$"], "giai": ["$~A = sqrt(x) - {a}$", "$~sqrt(x) - {a} = {k}$, nên $~sqrt(x) = {k+a}$", "$~x = {k+a}^2 = {(k+a)^2}$ (thoả mãn điều kiện)"] }
+      ]
+    },
+    {
+      "id": "b",
+      "ten": "Tìm x để lớn hơn, bé hơn",
+      "giang": [
+        { "dang": "chao", "noi": "Thùng nước có cái vòi sát đáy. Nước trong thùng càng cao thì vòi chảy càng mạnh, vận tốc tính theo mét trên giây chừng căn của hai mươi h.", "bang": "Mực nước cao $h$ mét: vận tốc chừng $sqrt(20h)$ m/s\n$~h = 0,2$: $sqrt(20 * 0,2) = sqrt(4) = 2$" },
+        { "dang": "nghi", "noi": "Muốn nước chảy nhanh hơn bốn mét trên giây thì mực nước phải cao hơn bao nhiêu? Lần này là dấu lớn hơn, không phải dấu bằng nữa.", "bang": "$~sqrt(20h) > 4$", "dk": "h >= 0", "cho": 6 },
+        { "noi": "Bốn là căn của mười sáu. Hai mươi h lớn hơn mười sáu, vậy h lớn hơn không phẩy tám mét. Đổi số thành căn, rồi so hai số trong căn.", "bang": "$~sqrt(20h) > sqrt(16)$\n$~20h > 16$, nên $~h > 0,8$" },
+        { "xoa": true, "noi": "Căn x lớn hơn ba thì x lớn hơn chín. Còn căn x bé hơn ba? Nhiều bạn viết ngay x bé hơn chín, và mất điểm.", "bang": "$~sqrt(x) > 3$: $~x > 9$\n$~sqrt(x) < 3$: $~x < 9$ ✗" },
+        { "noi": "Vì sao? Vì x bằng âm năm cũng bé hơn chín, mà căn của âm năm thì không có. Phải kèm theo x không âm.", "bang": "$~sqrt(x) < 3$: $~0 <= x < 9$ ✓" },
+        { "xoa": true, "noi": "Giờ tới phân thức. Tìm x để nó âm. Mẫu là căn x cộng một, luôn dương. Vậy chỉ cần tử âm.", "bang": "$~(sqrt(x) - 2)/(sqrt(x) + 1) < 0$ với $~x >= 0$\n$~sqrt(x) - 2 < 0$, tức là $~sqrt(x) < 2$\n$~0 <= x < 4$" },
+        { "xoa": true, "noi": "Em thử nhé. Với x không âm, tìm x để phân thức này dương.", "bang": "$~(sqrt(x) - 5)/(sqrt(x) + 2) > 0$", "dk": "x >= 0", "chon": ["$~x > 5$", "$~x > 25$", "$~0 <= x < 25$"], "dung": 1, "khen": "Quá chuẩn! Mẫu luôn dương, tử dương khi căn x lớn hơn năm.", "khen_lai": "Đã ra, x lớn hơn hai mươi lăm. Mẫu dương sẵn nên chỉ xét tử.", "sua": ["Căn x lớn hơn năm thì x lớn hơn bao nhiêu? Bình phương lên rồi em chọn lại nhé.", null, "Thử x bằng không xem: tử ra âm năm, phân thức âm mất rồi. Em chọn lại nhé."] },
+        { "xoa": true, "noi": "Muốn so với một số khác không thì chuyển hết sang một vế, quy đồng, rồi xét dấu. Đừng nhân chéo khi chưa biết mẫu âm hay dương.", "bang": "$~sqrt(x)/(sqrt(x) + 3) < 1/2$ với $~x >= 0$\n$~sqrt(x)/(sqrt(x) + 3) - 1/2 < 0$\n$~(sqrt(x) - 3)/(2(sqrt(x) + 3)) < 0$" },
+        { "noi": "Mẫu luôn dương, nên tử phải âm: căn x bé hơn ba. Vậy x từ không đến dưới chín. Lại đúng dạng em vừa làm.", "bang": "$~sqrt(x) - 3 < 0$, nên $~0 <= x < 9$" },
+        { "xoa": true, "noi": "So sánh A với một cũng thế: lấy A trừ một rồi xem dấu của hiệu. Hiệu âm thì A bé hơn một.", "bang": "Với $~A = (sqrt(x) - 1)/(sqrt(x) + 2)$, $~x >= 0$:\n$~A - 1 = (sqrt(x) - 1 - sqrt(x) - 2)/(sqrt(x) + 2) = (-3)/(sqrt(x) + 2) < 0$\nVậy $~A < 1$" },
+        { "dang": "mung", "xoa": true, "noi": "Chuyển về một vế, xét dấu tử, dấu mẫu, rồi nhớ x không âm. Em cứ chậm mà chắc, từng dòng một. Bắt tay vào nào!", "bang": "1. Chuyển về một vế, quy đồng\n2. Mẫu dương hay âm? Vậy tử phải thế nào?\n3. Kết hợp **điều kiện** của $x$" }
+      ],
+      "ghi_nho": [
+        "$~sqrt(x) > 3$ thì $~x > 9$. Còn $~sqrt(x) < 3$ thì $~0 <= x < 9$, đừng quên số 0.",
+        "Mẫu luôn dương thì dấu của phân thức là dấu của **tử**.",
+        "So $A$ với một số: xét hiệu, hiệu âm thì $A$ bé hơn."
+      ],
+      "cau": [
+        { "id": "b1", "dang": "chon", "muc": 1, "de": "Tìm $x$ biết $~sqrt(x) > 5$", "dung": "$~x > 25$", "nhieu": [{ "c": "$~x > 5$", "vi": "Thử $~x = 9$: $sqrt(9) = 3$, bé hơn 5." }, { "c": "$~0 <= x < 25$", "vi": "Đây là khi $~sqrt(x) < 5$." }, { "c": "$~x > 10$", "vi": "Bình phương 5 lên, không phải nhân đôi." }], "goi_y": ["5 là căn của số nào?"], "giai": ["$~sqrt(x) > sqrt(25)$, nên $~x > 25$"], "khac": [{ "de": "Tìm $x$ biết $~sqrt(x) < 4$", "dung": "$~0 <= x < 16$", "nhieu": [{ "c": "$~x < 16$", "vi": "Số âm cũng bé hơn 16, mà số âm không có căn." }, { "c": "$~x > 16$", "vi": "Đây là khi $~sqrt(x) > 4$." }, { "c": "$~0 <= x < 4$", "vi": "Thử $~x = 9$: $sqrt(9) = 3$, vẫn bé hơn 4." }], "goi_y": ["4 là căn của số nào? Đừng quên điều kiện của dấu căn."], "giai": ["$~sqrt(x) < sqrt(16)$, kèm $~x >= 0$, nên $~0 <= x < 16$"] }] },
+        { "id": "b2", "dang": "dien", "muc": 1, "tham": { "k": "4..12" }, "de": "Số nguyên $x$ lớn nhất để $~sqrt(x) < {k}$ là số nào?", "tap": "sqrt(x) < {k}", "hoi": "max", "dap": "{k^2-1}", "goi_y": ["{k} là căn của {k^2}.", "$x$ bé hơn {k^2}, bằng {k^2} thì không được."], "giai": ["$~sqrt(x) < sqrt({k^2})$ nên $~0 <= x < {k^2}$", "Số nguyên lớn nhất là {k^2-1}."] },
+        { "id": "b3", "dang": "chon", "muc": 2, "de": "Tìm $x$ để $~(sqrt(x) - 3)/(sqrt(x) + 4) > 0$", "dk": "x >= 0", "dung": "$~x > 9$", "nhieu": [{ "c": "$~x > 3$", "vi": "Thử $~x = 4$: tử là $2 - 3 = -1$, âm." }, { "c": "$~0 <= x < 9$", "vi": "Khi ấy tử âm, phân thức âm." }, { "c": "$~x > 16$", "vi": "Mẫu luôn dương, chỉ cần xét tử." }], "goi_y": ["Mẫu $sqrt(x) + 4$ âm hay dương?", "Vậy tử phải dương."], "giai": ["Mẫu luôn dương, nên $~sqrt(x) - 3 > 0$", "$~sqrt(x) > 3$, tức là $~x > 9$"], "khac": [{ "de": "Tìm $x$ để $~(sqrt(x) - 6)/(sqrt(x) + 1) < 0$", "dung": "$~0 <= x < 36$", "nhieu": [{ "c": "$~0 <= x < 6$", "vi": "Thử $~x = 25$: tử là $5 - 6 = -1$, vẫn âm." }, { "c": "$~x > 36$", "vi": "Khi ấy tử dương, phân thức dương." }, { "c": "$~0 <= x < 1$", "vi": "Mẫu luôn dương, chỉ cần xét tử." }], "goi_y": ["Mẫu $sqrt(x) + 1$ âm hay dương?", "Vậy tử phải âm."], "giai": ["Mẫu luôn dương, nên $~sqrt(x) - 6 < 0$", "$~sqrt(x) < 6$, kèm $~x >= 0$, được $~0 <= x < 36$"] }] },
+        { "id": "b4", "dang": "chon", "muc": 2, "de": "Tìm $x$ để $~4/(sqrt(x) - 3) < 0$", "dung": "$~0 <= x < 9$", "nhieu": [{ "c": "$~x > 9$", "vi": "Khi ấy mẫu dương, mà tử cũng dương." }, { "c": "$~x < 9$", "vi": "Thiếu điều kiện: $x$ không được âm." }, { "c": "$~0 <= x < 3$", "vi": "Thử $~x = 4$: mẫu là $2 - 3 = -1$, vẫn âm." }], "goi_y": ["Tử là 4, luôn dương. Vậy mẫu phải thế nào?", "$~sqrt(x) < 3$"], "giai": ["Tử dương nên mẫu phải âm: $~sqrt(x) - 3 < 0$", "$~sqrt(x) < 3$, kèm $~x >= 0$, được $~0 <= x < 9$"], "khac": [{ "de": "Tìm $x$ để $~-2/(sqrt(x) - 4) > 0$", "dung": "$~0 <= x < 16$", "nhieu": [{ "c": "$~x > 16$", "vi": "Khi ấy mẫu dương, mà tử âm, phân thức âm." }, { "c": "$~x < 16$", "vi": "Thiếu điều kiện: $x$ không được âm." }, { "c": "$~0 <= x < 4$", "vi": "Thử $~x = 9$: mẫu là $3 - 4 = -1$, phân thức vẫn dương." }], "goi_y": ["Tử là $-2$, luôn âm. Vậy mẫu phải thế nào?", "$~sqrt(x) < 4$"], "giai": ["Tử âm nên mẫu phải âm: $~sqrt(x) - 4 < 0$", "$~sqrt(x) < 4$, kèm $~x >= 0$, được $~0 <= x < 16$"] }] },
+        { "id": "b5", "dang": "tim-loi", "muc": 2, "de": "Bạn Nam tìm $x$ như sau. Tìm dòng sai đầu tiên", "dong": ["$~(sqrt(x) - 7)/(sqrt(x) + 2) < 0$", "$~sqrt(x) - 7 < 0$", "$~sqrt(x) < 7$", "$~x < 49$"], "sai": 3, "sua": "$~0 <= x < 49$", "goi_y": ["Thử $~x = -1$ vào đề xem có tính được không."], "giai": ["Dấu căn cần $~x >= 0$, nên phải viết $~0 <= x < 49$."], "khac": [{ "de": "Bạn Hà tìm $x$ như sau. Tìm dòng sai đầu tiên", "dong": ["$~sqrt(x)/(sqrt(x) + 4) > 1/2$", "$~sqrt(x)/(sqrt(x) + 4) - 1/2 > 0$", "$~(2sqrt(x) - sqrt(x) + 4)/(2(sqrt(x) + 4)) > 0$", "$~x >= 0$"], "sai": 2, "sua": "$~(2sqrt(x) - sqrt(x) - 4)/(2(sqrt(x) + 4)) > 0$", "goi_y": ["Trừ cả $sqrt(x) + 4$ thì dấu của số 4 phải thế nào?"], "giai": ["$2sqrt(x) - (sqrt(x) + 4) = sqrt(x) - 4$", "$~sqrt(x) - 4 > 0$, nên $~x > 16$."] }] },
+        { "id": "b6", "dang": "chon", "muc": 2, "de": "Với $~x >= 0$, so sánh $~A = (sqrt(x) + 1)/(sqrt(x) + 3)$ với 1", "dung": "$~A < 1$", "nhieu": [{ "c": "$~A > 1$", "vi": "Hiệu $~A - 1 = (-2)/(sqrt(x) + 3)$ là số âm." }, { "c": "$~A = 1$", "vi": "Tử và mẫu khác nhau nên $A$ không thể bằng 1." }, { "c": "Tuỳ theo $x$", "vi": "Hiệu $A - 1$ luôn âm, với $x$ nào cũng vậy." }], "goi_y": ["Tính $A - 1$, quy đồng rồi gom tử.", "Tử là $-2$, mẫu luôn dương."], "giai": ["$~A - 1 = (sqrt(x) + 1 - sqrt(x) - 3)/(sqrt(x) + 3) = (-2)/(sqrt(x) + 3)$", "Hiệu âm nên $~A < 1$."], "khac": [{ "de": "Với $~x >= 0$, so sánh $~A = (sqrt(x) + 5)/(sqrt(x) + 2)$ với 1", "dung": "$~A > 1$", "nhieu": [{ "c": "$~A < 1$", "vi": "Hiệu $~A - 1 = 3/(sqrt(x) + 2)$ là số dương." }, { "c": "$~A = 1$", "vi": "Tử và mẫu khác nhau nên $A$ không thể bằng 1." }, { "c": "Tuỳ theo $x$", "vi": "Hiệu $A - 1$ luôn dương, với $x$ nào cũng vậy." }], "goi_y": ["Tính $A - 1$, quy đồng rồi gom tử.", "Tử là 3, mẫu luôn dương."], "giai": ["$~A - 1 = (sqrt(x) + 5 - sqrt(x) - 2)/(sqrt(x) + 2) = 3/(sqrt(x) + 2)$", "Hiệu dương nên $~A > 1$."] }] },
+        { "id": "b7", "dang": "chon", "muc": 3, "de": "Tìm $x$ để $~sqrt(x)/(sqrt(x) + 2) < 1/2$", "dung": "$~0 <= x < 4$", "nhieu": [{ "c": "$~x < 4$", "vi": "Thiếu điều kiện: $x$ không được âm." }, { "c": "$~x > 4$", "vi": "Thử $~x = 9$: $3/5$ lớn hơn $1/2$." }, { "c": "$~0 <= x < 2$", "vi": "$~sqrt(x) < 2$ thì còn phải bình phương lên." }], "goi_y": ["Chuyển $1/2$ sang vế trái rồi quy đồng.", "Tử gom lại là $sqrt(x) - 2$."], "giai": ["$~(2sqrt(x) - sqrt(x) - 2)/(2(sqrt(x) + 2)) < 0$, tức là $~(sqrt(x) - 2)/(2(sqrt(x) + 2)) < 0$", "Mẫu dương nên $~sqrt(x) < 2$, được $~0 <= x < 4$"], "khac": [{ "de": "Tìm $x$ để $~(sqrt(x) + 7)/(sqrt(x) + 2) > 2$", "dung": "$~0 <= x < 9$", "nhieu": [{ "c": "$~x < 9$", "vi": "Thiếu điều kiện: $x$ không được âm." }, { "c": "$~x > 9$", "vi": "Thử $~x = 16$: $11/6$ bé hơn 2." }, { "c": "$~0 <= x < 3$", "vi": "$~sqrt(x) < 3$ thì còn phải bình phương lên." }], "goi_y": ["Chuyển 2 sang vế trái rồi quy đồng.", "Tử gom lại là $3 - sqrt(x)$."], "giai": ["$~(sqrt(x) + 7 - 2sqrt(x) - 4)/(sqrt(x) + 2) > 0$, tức là $~(3 - sqrt(x))/(sqrt(x) + 2) > 0$", "Mẫu dương nên $~sqrt(x) < 3$, được $~0 <= x < 9$"] }] },
+        { "id": "b8", "dang": "dien", "muc": 3, "tham": { "k": "2..6", "b": "1..3", "a": "k+2*b" }, "de": "Có bao nhiêu số nguyên $x$ để $~(sqrt(x) + {b})/(sqrt(x) + {a}) < 1/2$?", "dk": "x >= 0", "tap": "(sqrt(x) + {b})/(sqrt(x) + {a}) < 1/2", "dap": "{k*k}", "goi_y": ["Chuyển vế, quy đồng: tử là $2(sqrt(x) + {b}) - (sqrt(x) + {a})$.", "$~sqrt(x) < {k}$. Đừng quên đếm cả số 0."], "giai": ["Tử gom lại là $sqrt(x) - {k}$, mẫu dương nên $~sqrt(x) < {k}$.", "$~0 <= x < {k^2}$: từ 0 đến {k^2-1} có {k^2} số nguyên."] }
+      ]
+    },
+    {
+      "id": "c",
+      "ten": "Tìm x để giá trị là số nguyên",
+      "giang": [
+        { "dang": "chao", "noi": "Có mười hai viên gạch vuông, xếp kín thành một hình chữ nhật. Ba hàng thì mỗi hàng bốn viên. Năm hàng thì không được. Những số hàng nào xếp được nhỉ?", "bang": "12 viên, 3 hàng: $12 : 3 = 4$\n12 viên, 5 hàng: không chia hết", "cho": 6 },
+        { "noi": "Một, hai, ba, bốn, sáu, mười hai. Đó là các ước của mười hai, em học từ lớp sáu. Tính cả số âm thì mỗi ước có thêm một số đối.", "bang": "Ước của 12: 1; 2; 3; 4; 6; 12\nvà $-1$; $-2$; $-3$; $-4$; $-6$; $-12$" },
+        { "dang": "nghi", "xoa": true, "noi": "Câu cuối của bài rút gọn hay hỏi thế này: tìm số nguyên x để A là số nguyên. Theo em, căn x trừ hai phải là những số nào?", "bang": "$~A = 3/(sqrt(x) - 2)$ với $~x >= 0$, $~x != 4$", "cho": 6 },
+        { "noi": "Phải là ước của ba, có cả ước âm: một, âm một, ba, âm ba. Ba chia cho số khác thì không ra số nguyên.", "bang": "$sqrt(x) - 2$ là ước của 3: $1$; $-1$; $3$; $-3$", "dk": "x >= 0; x != 4" },
+        { "noi": "Thế lỡ căn x là số lẻ dài vô hạn thì sao? Khi ấy mẫu cũng là số vô tỉ, ba chia cho nó không thể ra số nguyên. Nên chỉ cần xét các ước.", "bang": "$~x = 5$: mẫu $sqrt(5) - 2$ bằng 0,236… → loại" },
+        { "xoa": true, "noi": "Cộng hai vào từng ước thì ra căn x: ba, một, năm, âm một. Căn không âm nên bỏ âm một.", "bang": "$sqrt(x) - 2$ bằng $1$; $-1$; $3$; $-3$\n$sqrt(x)$ bằng $3$; $1$; $5$; $-1$ (**loại** $-1$)", "dk": "x >= 0" },
+        { "noi": "Bình phương lên là xong: x bằng chín, một, hai mươi lăm. Ngó lại điều kiện: không số nào là bốn. Nhận cả ba.", "bang": "$x$ bằng 9; 1; 25 (thoả mãn điều kiện)" },
+        { "xoa": true, "noi": "Tới em nhé. Để phân thức này là số nguyên thì căn x cộng một có thể bằng những số nào?", "bang": "$5/(sqrt(x) + 1)$ với $~x >= 0$", "chon": ["$1$; $-1$; $5$; $-5$", "$5$", "$1$; $5$"], "dung": 2, "khen": "Sáng dạ quá! Căn x cộng một ít nhất là một, nên các ước âm tự rơi hết.", "khen_lai": "Một và năm, đúng rồi. Ước âm thì căn x cộng một không bao giờ bằng được.", "sua": ["Đấy là mọi ước của năm. Nhưng căn x cộng một có âm được không? Em chọn lại nhé.", "Còn sót một ước nữa. Căn x cộng một bằng một khi x bằng không, vẫn được. Em chọn lại nhé.", null] },
+        { "xoa": true, "noi": "Nếu tử cũng có căn x thì tách tử theo mẫu trước. Căn x cộng một bằng căn x trừ hai, thêm ba nữa.", "bang": "$(sqrt(x) + 1)/(sqrt(x) - 2) = (sqrt(x) - 2 + 3)/(sqrt(x) - 2) = 1 + 3/(sqrt(x) - 2)$", "dk": "x >= 0; x != 4" },
+        { "noi": "Một là số nguyên rồi, chỉ còn ba chia căn x trừ hai phải nguyên. Lại về đúng bài vừa làm.", "bang": "Chỉ cần $3/(sqrt(x) - 2)$ là số nguyên", "dk": "x >= 0; x != 4" },
+        { "dang": "mung", "xoa": true, "noi": "Kể ước, tìm căn x, bỏ số âm, bình phương, đối chiếu điều kiện. Qua chặng này là em đứng sát đỉnh núi rồi đấy. Cố lên em!", "bang": "1. Tách để tử chỉ còn một số\n2. Mẫu là **ước** của số ấy, kể cả ước âm\n3. Tìm $sqrt(x)$, bỏ số âm\n4. Bình phương, đối chiếu điều kiện", "dk": "x >= 0" }
+      ],
+      "ghi_nho": [
+        "$3/(sqrt(x) - 2)$ nguyên khi $sqrt(x) - 2$ là **ước** của 3: $1$; $-1$; $3$; $-3$.",
+        "Tìm được $sqrt(x)$ thì bỏ số âm, bình phương lên, rồi đối chiếu điều kiện.",
+        "Tử có $sqrt(x)$ thì tách: $(sqrt(x) + 1)/(sqrt(x) - 2) = 1 + 3/(sqrt(x) - 2)$."
+      ],
+      "cau": [
+        { "id": "c1", "dang": "chon", "muc": 1, "de": "Tất cả các ước nguyên của 7 là", "dung": "$1$; $-1$; $7$; $-7$", "nhieu": [{ "c": "$1$; $7$", "vi": "Còn các ước âm nữa." }, { "c": "$7$; $-7$", "vi": "Còn thiếu 1 và $-1$." }, { "c": "$0$; $7$; $14$", "vi": "Đây là bội của 7." }], "goi_y": ["7 chia hết cho những số nào? Kể cả số âm."], "giai": ["7 chia hết cho 1; $-1$; 7; $-7$."], "khac": [{ "de": "Tất cả các ước nguyên của 4 là", "dung": "$1$; $-1$; $2$; $-2$; $4$; $-4$", "nhieu": [{ "c": "$1$; $2$; $4$", "vi": "Còn các ước âm nữa." }, { "c": "$2$; $-2$; $4$; $-4$", "vi": "Còn thiếu 1 và $-1$." }, { "c": "$0$; $4$; $8$", "vi": "Đây là bội của 4." }], "goi_y": ["4 chia hết cho những số nào? Kể cả số âm."], "giai": ["4 chia hết cho 1; $-1$; 2; $-2$; 4; $-4$."] }] },
+        { "id": "c2", "dang": "dien", "muc": 1, "tham": { "a": "1..5", "p": "2|3|5|7" }, "de": "Để ${p}/(sqrt(x) - {a})$ là số nguyên thì $sqrt(x) - {a}$ phải là ước của số nào?", "dk": "x > {a^2}", "dap": "{p}", "goi_y": ["Phép chia hết: số bị chia là số nào?"], "giai": ["${p} : (sqrt(x) - {a})$ phải chia hết, nên $sqrt(x) - {a}$ là ước của {p}."] },
+        { "id": "c3", "dang": "dien", "muc": 2, "de": "Có bao nhiêu số nguyên $x$ để $6/(sqrt(x) + 1)$ là số nguyên?", "dk": "x >= 0", "tap": "nguyen:6/(sqrt(x) + 1)", "dap": "4", "goi_y": ["$sqrt(x) + 1$ ít nhất là 1, nên chỉ xét ước dương của 6.", "Ước dương của 6: 1; 2; 3; 6. Trừ 1 thì ra $sqrt(x)$."], "giai": ["$sqrt(x) + 1$ bằng 1; 2; 3; 6 nên $sqrt(x)$ bằng 0; 1; 2; 5.", "$x$ bằng 0; 1; 4; 25: có 4 số."], "khac": [{ "de": "Có bao nhiêu số nguyên $x$ để $10/(sqrt(x) + 2)$ là số nguyên?", "dk": "x >= 0", "tap": "nguyen:10/(sqrt(x) + 2)", "dap": "3", "goi_y": ["$sqrt(x) + 2$ ít nhất là 2, nên bỏ các ước bé hơn 2.", "Các ước còn lại của 10: 2; 5; 10. Trừ 2 thì ra $sqrt(x)$."], "giai": ["$sqrt(x) + 2$ bằng 2; 5; 10 nên $sqrt(x)$ bằng 0; 3; 8.", "$x$ bằng 0; 9; 64: có 3 số."] }] },
+        { "id": "c4", "dang": "chon", "muc": 2, "de": "Các số nguyên $x$ để $5/(sqrt(x) - 2)$ là số nguyên là", "dk": "x >= 0; x != 4", "tap": "nguyen:5/(sqrt(x) - 2)", "dung": "1; 9; 49", "nhieu": [{ "c": "9; 49", "vi": "Còn ước âm: $~sqrt(x) - 2 = -1$ cũng được." }, { "c": "1; 3; 7", "vi": "Đây là $sqrt(x)$, còn phải bình phương lên." }, { "c": "1; 4; 9; 49", "vi": "$~x = 4$ làm mẫu bằng 0." }], "goi_y": ["Ước của 5: $1$; $-1$; $5$; $-5$. Cộng 2 thì ra $sqrt(x)$.", "Bỏ $sqrt(x)$ âm rồi bình phương."], "giai": ["$sqrt(x)$ bằng 3; 1; 7; $-3$, bỏ $-3$.", "$x$ bằng 9; 1; 49."], "khac": [{ "de": "Các số nguyên $x$ để $2/(sqrt(x) - 3)$ là số nguyên là", "dk": "x >= 0; x != 9", "tap": "nguyen:2/(sqrt(x) - 3)", "dung": "1; 4; 16; 25", "nhieu": [{ "c": "16; 25", "vi": "Còn ước âm: $~sqrt(x) - 3 = -1$ cũng được." }, { "c": "1; 2; 4; 5", "vi": "Đây là $sqrt(x)$, còn phải bình phương lên." }, { "c": "1; 4; 9; 16; 25", "vi": "$~x = 9$ làm mẫu bằng 0." }], "goi_y": ["Ước của 2: $1$; $-1$; $2$; $-2$. Cộng 3 thì ra $sqrt(x)$.", "Bình phương từng số, rồi đối chiếu điều kiện."], "giai": ["$sqrt(x)$ bằng 4; 2; 5; 1.", "$x$ bằng 16; 4; 25; 1."] }] },
+        { "id": "c5", "dang": "dien", "muc": 2, "tham": { "a": "1..5", "p": "2|3|5|7" }, "de": "Tìm số nguyên $x$ lớn nhất để ${p}/(sqrt(x) - {a})$ là số nguyên", "dk": "x >= 0; x != {a^2}", "tap": "nguyen:{p}/(sqrt(x) - {a})", "hoi": "max", "dap": "{(a+p)^2}", "goi_y": ["Muốn $x$ lớn nhất thì $sqrt(x) - {a}$ phải là ước lớn nhất của {p}.", "$~sqrt(x) - {a} = {p}$"], "giai": ["$~sqrt(x) - {a} = {p}$, nên $~sqrt(x) = {a+p}$", "$~x = {a+p}^2 = {(a+p)^2}$"] },
+        { "id": "c6", "dang": "tim-loi", "muc": 2, "khong_kiem": true, "dk": "x >= 0; x != 1", "de": "Bạn Nam tìm số nguyên $x$ để $4/(sqrt(x) - 1)$ là số nguyên. Tìm dòng sai đầu tiên", "dong": ["$sqrt(x) - 1$ là ước của 4: $1$; $-1$; $2$; $-2$; $4$; $-4$", "$sqrt(x)$ bằng $2$; $0$; $3$; $-1$; $5$; $-3$", "Bỏ các số âm, $sqrt(x)$ còn $2$; $0$; $3$; $5$", "Vậy $x$ bằng $2$; $0$; $3$; $5$"], "sai": 3, "sua": "Vậy $x$ bằng $4$; $0$; $9$; $25$", "goi_y": ["Bạn đang có $sqrt(x)$. Đề hỏi gì?"], "giai": ["Phải bình phương lên: $2^2 = 4$, $0^2 = 0$, $3^2 = 9$, $5^2 = 25$."], "khac": [{ "dk": "x >= 0", "de": "Bạn Minh tìm số nguyên $x$ để $8/(sqrt(x) + 3)$ là số nguyên. Tìm dòng sai đầu tiên", "dong": ["$sqrt(x) + 3$ là ước của 8 và không bé hơn 3: $4$; $8$", "$sqrt(x)$ bằng $7$; $11$", "Vậy $x$ bằng $49$; $121$"], "sai": 1, "sua": "$sqrt(x)$ bằng $1$; $5$", "goi_y": ["$~sqrt(x) + 3 = 4$ thì $sqrt(x)$ bằng mấy?"], "giai": ["$4 - 3 = 1$ và $8 - 3 = 5$, bạn đem cộng mất rồi.", "Vậy $x$ bằng 1; 25."] }] },
+        { "id": "c7", "dang": "chon", "muc": 3, "de": "Các số nguyên $x$ để $(sqrt(x) + 4)/(sqrt(x) - 1)$ là số nguyên là", "dk": "x >= 0; x != 1", "tap": "nguyen:(sqrt(x) + 4)/(sqrt(x) - 1)", "dung": "0; 4; 36", "nhieu": [{ "c": "4; 36", "vi": "Còn ước âm: $~sqrt(x) - 1 = -1$ cũng được." }, { "c": "0; 2; 6", "vi": "Đây là $sqrt(x)$, còn phải bình phương lên." }, { "c": "0; 1; 4; 36", "vi": "$~x = 1$ làm mẫu bằng 0." }], "goi_y": ["Tách: $(sqrt(x) + 4)/(sqrt(x) - 1) = 1 + 5/(sqrt(x) - 1)$.", "$sqrt(x) - 1$ là ước của 5."], "giai": ["$sqrt(x) - 1$ bằng $1$; $-1$; $5$; $-5$ nên $sqrt(x)$ bằng $2$; $0$; $6$; $-4$, bỏ $-4$.", "$x$ bằng 4; 0; 36."], "khac": [{ "de": "Các số nguyên $x$ để $(sqrt(x) + 2)/(sqrt(x) - 1)$ là số nguyên là", "dk": "x >= 0; x != 1", "tap": "nguyen:(sqrt(x) + 2)/(sqrt(x) - 1)", "dung": "0; 4; 16", "nhieu": [{ "c": "4; 16", "vi": "Còn ước âm: $~sqrt(x) - 1 = -1$ cũng được." }, { "c": "0; 2; 4", "vi": "Đây là $sqrt(x)$, còn phải bình phương lên." }, { "c": "0; 1; 4; 16", "vi": "$~x = 1$ làm mẫu bằng 0." }], "goi_y": ["Tách: $(sqrt(x) + 2)/(sqrt(x) - 1) = 1 + 3/(sqrt(x) - 1)$.", "$sqrt(x) - 1$ là ước của 3."], "giai": ["$sqrt(x) - 1$ bằng $1$; $-1$; $3$; $-3$ nên $sqrt(x)$ bằng $2$; $0$; $4$; $-2$, bỏ $-2$.", "$x$ bằng 4; 0; 16."] }] },
+        { "id": "c8", "dang": "dien", "muc": 3, "de": "Tính tổng tất cả các số nguyên $x$ để $(sqrt(x) + 7)/(sqrt(x) + 1)$ là số nguyên", "dk": "x >= 0", "tap": "nguyen:(sqrt(x) + 7)/(sqrt(x) + 1)", "hoi": "tong", "dap": "30", "goi_y": ["Tách: $(sqrt(x) + 7)/(sqrt(x) + 1) = 1 + 6/(sqrt(x) + 1)$.", "$sqrt(x) + 1$ là ước dương của 6: 1; 2; 3; 6."], "giai": ["$sqrt(x)$ bằng 0; 1; 2; 5 nên $x$ bằng 0; 1; 4; 25.", "$0 + 1 + 4 + 25 = 30$"], "khac": [{ "de": "Tính tổng tất cả các số nguyên $x$ để $(sqrt(x) + 10)/(sqrt(x) + 2)$ là số nguyên", "dk": "x >= 0", "tap": "nguyen:(sqrt(x) + 10)/(sqrt(x) + 2)", "hoi": "tong", "dap": "40", "goi_y": ["Tách: $(sqrt(x) + 10)/(sqrt(x) + 2) = 1 + 8/(sqrt(x) + 2)$.", "$sqrt(x) + 2$ là ước của 8 và không bé hơn 2: 2; 4; 8."], "giai": ["$sqrt(x)$ bằng 0; 2; 6 nên $x$ bằng 0; 4; 36.", "$0 + 4 + 36 = 40$"] }] }
+      ],
+      "viet": {
+        "toan": true,
+        "phan": [
+          {
+            "ten": "Lời giải",
+            "khung": [
+              {
+                "ten": "Quy đồng",
+                "viec": "Phân tích mẫu, tìm mẫu chung, viết thành một phân thức rồi gom tử.",
+                "dau": "a) Vì ... nên mẫu chung là ..."
+              },
+              {
+                "ten": "Rút gọn",
+                "viec": "Phân tích tử thành tích, rút gọn ngoặc chung, viết kết quả.",
+                "dau": "Đặt ... làm nhân tử chung ... Vậy ..."
+              },
+              {
+                "ten": "Tính giá trị",
+                "viec": "Xem số đã cho có thoả mãn điều kiện không, tính căn, rồi thay vào.",
+                "dau": "b) Khi ... (thoả mãn điều kiện) thì ..."
+              },
+              {
+                "ten": "Tìm số nguyên",
+                "viec": "Kể đủ các ước, tìm căn của $x$, bỏ số âm, bình phương, đối chiếu điều kiện.",
+                "dau": "c) $A$ nguyên khi ... là ước của ..."
+              }
+            ],
+            "goi_y": [
+              "Câu b, câu c dùng kết quả đã rút gọn, đừng dùng biểu thức dài của đề.",
+              "Kể ước thì kể cả ước âm.",
+              "Tìm được căn của $x$ rồi thì còn phải bình phương lên."
+            ]
+          }
+        ],
+        "soat": [
+          "Em đã thay thử một số vào đề và vào kết quả rút gọn, thấy bằng nhau",
+          "Em đã kể đủ **ước âm** và bỏ các giá trị âm của $sqrt(x)$",
+          "Em đã đối chiếu điều kiện ở câu b và câu c"
+        ],
+        "muc": [
+          {
+            "ten": "Quy đồng, gom tử",
+            "diem": 1,
+            "dat": "Tìm đúng mẫu chung, tử nhân đúng ngoặc còn thiếu và gom đúng như bài mẫu. Con làm cách khác mà đúng thì vẫn đạt. Sai một dấu hoặc một số khi gom tử thì cho một nửa.",
+            "chua": "Cộng tử với tử, mẫu với mẫu, hoặc chưa tìm được mẫu chung.",
+            "khen": "Con quy đồng và gom tử rất cẩn thận.",
+            "sua": "Con phân tích mẫu thành tích, xem mỗi phân thức còn thiếu ngoặc nào rồi mới gom tử.",
+            "sua_ngan": "bước quy đồng"
+          },
+          {
+            "ten": "Rút gọn đến cùng",
+            "diem": 0.5,
+            "dat": "Phân tích tử thành tích, rút gọn ngoặc chung, ra đúng kết quả của bài mẫu. Đúng cách mà nhầm một chỗ thì cho một nửa.",
+            "chua": "Dừng ở phân thức chưa rút gọn, hoặc gạch từng số hạng.",
+            "khen": "Con rút gọn đến cùng, kết quả rất gọn.",
+            "sua": "Con đặt nhân tử chung ở tử rồi gạch ngoặc giống nhau.",
+            "sua_ngan": "bước rút gọn"
+          },
+          {
+            "ten": "Tính giá trị",
+            "diem": 0.5,
+            "dat": "Thay đúng căn của số đã cho vào kết quả rút gọn, ra đúng số. Con thay thẳng vào biểu thức ban đầu mà ra đúng thì vẫn đạt. Rút gọn sai nhưng thay đúng cách thì cho một nửa.",
+            "chua": "Thay số vào chỗ có căn mà quên lấy căn.",
+            "khen": "Con thay số và tính giá trị đúng.",
+            "sua": "Con lấy căn của số đã cho trước, rồi mới thay vào.",
+            "sua_ngan": "câu tính giá trị"
+          },
+          {
+            "ten": "Tìm số nguyên x",
+            "diem": 1,
+            "dat": "Kể đủ các ước, tìm căn, bỏ số âm, bình phương, đối chiếu điều kiện và ra đủ các số như bài mẫu. Thiếu ước âm, quên loại hoặc quên bình phương thì cho một nửa.",
+            "chua": "Chỉ thử vài số rồi kết luận, hoặc bỏ trống.",
+            "khen": "Con tìm đủ các số nguyên, không sót số nào.",
+            "sua": "Con kể lại đủ ước, cả ước âm, rồi bình phương và đối chiếu điều kiện.",
+            "sua_ngan": "câu tìm số nguyên"
+          }
+        ],
+        "uu_tien": [
+          0,
+          3,
+          1,
+          2
+        ],
+        "de": [
+          {
+            "hoi": "Bài có mẫu x trừ 1",
+            "doc": "Cho biểu thức $~A = 1/(sqrt(x) - 1) + 2/(sqrt(x) + 1) + 4/(x - 1)$ với $~x >= 0$, $~x != 1$.\na) Rút gọn $A$.\nb) Tính giá trị của $A$ khi $~x = 25$.\nc) Tìm các số nguyên $x$ để $A$ có giá trị là số nguyên.",
+            "phe": [
+              {
+                "ten": "Bài giải",
+                "mau": [
+                  [
+                    "a) Vì $x - 1 = (sqrt(x) - 1)(sqrt(x) + 1)$ nên mẫu chung là $x - 1$.\n$~A = (sqrt(x) + 1 + 2(sqrt(x) - 1) + 4)/(x - 1)$\nTử là: $sqrt(x) + 1 + 2sqrt(x) - 2 + 4 = 3sqrt(x) + 3$",
+                    "Đặt 3 làm nhân tử chung: $3sqrt(x) + 3 = 3(sqrt(x) + 1)$.\n$~A = 3(sqrt(x) + 1)/((sqrt(x) - 1)(sqrt(x) + 1))$\nVậy $~A = 3/(sqrt(x) - 1)$.",
+                    "b) Khi $~x = 25$ (thoả mãn điều kiện) thì $sqrt(25) = 5$.\nKhi $~x = 25$ thì $~A = 3/(5 - 1) = 3/4$.",
+                    "c) $A$ nguyên khi $sqrt(x) - 1$ là ước của 3: $1$; $-1$; $3$; $-3$.\n$sqrt(x)$ bằng $2$; $0$; $4$; $-2$. Bỏ $-2$ vì căn không âm.\n$x$ bằng 4; 0; 16, đều thoả mãn điều kiện.\nVậy $x$ là 0; 4; 16."
+                  ]
+                ]
+              }
+            ]
+          },
+          {
+            "hoi": "Bài có mẫu x trừ 4",
+            "doc": "Cho biểu thức $~A = 4/(sqrt(x) - 2) + 1/(sqrt(x) + 2) + 4/(x - 4)$ với $~x >= 0$, $~x != 4$.\na) Rút gọn $A$.\nb) Tính giá trị của $A$ khi $~x = 81$.\nc) Tìm các số nguyên $x$ để $A$ có giá trị là số nguyên.",
+            "phe": [
+              {
+                "ten": "Bài giải",
+                "mau": [
+                  [
+                    "a) Vì $x - 4 = (sqrt(x) - 2)(sqrt(x) + 2)$ nên mẫu chung là $x - 4$.\n$~A = (4(sqrt(x) + 2) + sqrt(x) - 2 + 4)/(x - 4)$\nTử là: $4sqrt(x) + 8 + sqrt(x) - 2 + 4 = 5sqrt(x) + 10$",
+                    "Đặt 5 làm nhân tử chung: $5sqrt(x) + 10 = 5(sqrt(x) + 2)$.\n$~A = 5(sqrt(x) + 2)/((sqrt(x) - 2)(sqrt(x) + 2))$\nVậy $~A = 5/(sqrt(x) - 2)$.",
+                    "b) Khi $~x = 81$ (thoả mãn điều kiện) thì $sqrt(81) = 9$.\nKhi $~x = 81$ thì $~A = 5/(9 - 2) = 5/7$.",
+                    "c) $A$ nguyên khi $sqrt(x) - 2$ là ước của 5: $1$; $-1$; $5$; $-5$.\n$sqrt(x)$ bằng $3$; $1$; $7$; $-3$. Bỏ $-3$ vì căn không âm.\n$x$ bằng 9; 1; 49, đều thoả mãn điều kiện.\nVậy $x$ là 1; 9; 49."
+                  ]
+                ]
+              }
+            ]
+          },
+          {
+            "hoi": "Bài có mẫu x trừ 9",
+            "doc": "Cho biểu thức $~A = sqrt(x)/(sqrt(x) - 3) + 2sqrt(x)/(sqrt(x) + 3) - (3x + 9)/(x - 9)$ với $~x >= 0$, $~x != 9$.\na) Rút gọn $A$.\nb) Tính giá trị của $A$ khi $~x = 25$.\nc) Tìm các số nguyên $x$ để $A$ có giá trị là số nguyên.",
+            "phe": [
+              {
+                "ten": "Bài giải",
+                "mau": [
+                  [
+                    "a) Vì $x - 9 = (sqrt(x) - 3)(sqrt(x) + 3)$ nên mẫu chung là $x - 9$.\n$~A = (sqrt(x) * (sqrt(x) + 3) + 2sqrt(x) * (sqrt(x) - 3) - (3x + 9))/(x - 9)$\nTử là: $x + 3sqrt(x) + 2x - 6sqrt(x) - 3x - 9 = -3sqrt(x) - 9$",
+                    "Đặt $-3$ làm nhân tử chung: $-3sqrt(x) - 9 = -3(sqrt(x) + 3)$.\n$~A = (-3(sqrt(x) + 3))/((sqrt(x) - 3)(sqrt(x) + 3))$\nVậy $~A = (-3)/(sqrt(x) - 3)$.",
+                    "b) Khi $~x = 25$ (thoả mãn điều kiện) thì $sqrt(25) = 5$.\nKhi $~x = 25$ thì $~A = (-3)/(5 - 3) = -3/2$.",
+                    "c) $A$ nguyên khi $sqrt(x) - 3$ là ước của 3: $1$; $-1$; $3$; $-3$.\n$sqrt(x)$ bằng $4$; $2$; $6$; $0$, không có số âm nào.\n$x$ bằng 16; 4; 36; 0, đều thoả mãn điều kiện.\nVậy $x$ là 0; 4; 16; 36."
+                  ]
+                ]
+              }
+            ]
+          },
+          {
+            "hoi": "Bài có mẫu x trừ 16",
+            "doc": "Cho biểu thức $~A = 3/(sqrt(x) - 4) - 1/(sqrt(x) + 4) - 8/(x - 16)$ với $~x >= 0$, $~x != 16$.\na) Rút gọn $A$.\nb) Tính giá trị của $A$ khi $~x = 49$.\nc) Tìm các số nguyên $x$ để $A$ có giá trị là số nguyên.",
+            "phe": [
+              {
+                "ten": "Bài giải",
+                "mau": [
+                  [
+                    "a) Vì $x - 16 = (sqrt(x) - 4)(sqrt(x) + 4)$ nên mẫu chung là $x - 16$.\n$~A = (3(sqrt(x) + 4) - (sqrt(x) - 4) - 8)/(x - 16)$\nTử là: $3sqrt(x) + 12 - sqrt(x) + 4 - 8 = 2sqrt(x) + 8$",
+                    "Đặt 2 làm nhân tử chung: $2sqrt(x) + 8 = 2(sqrt(x) + 4)$.\n$~A = 2(sqrt(x) + 4)/((sqrt(x) - 4)(sqrt(x) + 4))$\nVậy $~A = 2/(sqrt(x) - 4)$.",
+                    "b) Khi $~x = 49$ (thoả mãn điều kiện) thì $sqrt(49) = 7$.\nKhi $~x = 49$ thì $~A = 2/(7 - 4) = 2/3$.",
+                    "c) $A$ nguyên khi $sqrt(x) - 4$ là ước của 2: $1$; $-1$; $2$; $-2$.\n$sqrt(x)$ bằng $5$; $3$; $6$; $2$, không có số âm nào.\n$x$ bằng 25; 9; 36; 4, đều thoả mãn điều kiện.\nVậy $x$ là 4; 9; 25; 36."
+                  ]
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    }
+  ]
+}

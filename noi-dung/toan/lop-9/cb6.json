@@ -190,9 +190,9 @@
                 "mau": [
                   [
                     "a) Dấu căn cần $~x >= 0$.\nMẫu $sqrt(x) - 2$ và $x - 4$ khác 0 khi $~x != 4$. Mẫu $sqrt(x) + 2$ luôn khác 0.\nVậy điều kiện là $~x >= 0$ và $~x != 4$.",
-                    "b) Vì $x - 4 = (sqrt(x) - 2)(sqrt(x) + 2)$ nên mẫu chung là $x - 4$.\n$~A = (2(sqrt(x) + 2) + (sqrt(x) - 2) - 8)/((sqrt(x) - 2)(sqrt(x) + 2))$",
+                    "b) Vì $x - 4 = (sqrt(x) - 2)(sqrt(x) + 2)$ nên mẫu chung là $x - 4$.\n$~A = (2(sqrt(x) + 2) + (sqrt(x) - 2) - 8)/(x - 4)$",
                     "Tử là: $2(sqrt(x) + 2) + (sqrt(x) - 2) - 8$\n$= 2sqrt(x) + 4 + sqrt(x) - 2 - 8$\n$= 3sqrt(x) - 6$",
-                    "Đặt 3 làm nhân tử chung: $3sqrt(x) - 6 = 3(sqrt(x) - 2)$.\n$~A = 3(sqrt(x) - 2)/((sqrt(x) - 2)(sqrt(x) + 2)) = 3/(sqrt(x) + 2)$.\nVậy với $~x >= 0$, $~x != 4$ thì $~A = 3/(sqrt(x) + 2)$."
+                    "Đặt 3 làm nhân tử chung: $3sqrt(x) - 6 = 3(sqrt(x) - 2)$.\n$~A = 3(sqrt(x) - 2)/((sqrt(x) - 2)(sqrt(x) + 2))$\nRút gọn ngoặc $sqrt(x) - 2$ ở tử và mẫu.\nVậy với $~x >= 0$, $~x != 4$ thì $~A = 3/(sqrt(x) + 2)$."
                   ]
                 ]
               }
@@ -207,9 +207,9 @@
                 "mau": [
                   [
                     "a) Dấu căn cần $~x >= 0$.\nMẫu $sqrt(x) - 3$ và $x - 9$ khác 0 khi $~x != 9$. Mẫu $sqrt(x) + 3$ luôn khác 0.\nVậy điều kiện là $~x >= 0$ và $~x != 9$.",
-                    "b) Vì $x - 9 = (sqrt(x) - 3)(sqrt(x) + 3)$ nên mẫu chung là $x - 9$.\n$~A = (3(sqrt(x) + 3) + (sqrt(x) - 3) - 18)/((sqrt(x) - 3)(sqrt(x) + 3))$",
+                    "b) Vì $x - 9 = (sqrt(x) - 3)(sqrt(x) + 3)$ nên mẫu chung là $x - 9$.\n$~A = (3(sqrt(x) + 3) + (sqrt(x) - 3) - 18)/(x - 9)$",
                     "Tử là: $3(sqrt(x) + 3) + (sqrt(x) - 3) - 18$\n$= 3sqrt(x) + 9 + sqrt(x) - 3 - 18$\n$= 4sqrt(x) - 12$",
-                    "Đặt 4 làm nhân tử chung: $4sqrt(x) - 12 = 4(sqrt(x) - 3)$.\n$~A = 4(sqrt(x) - 3)/((sqrt(x) - 3)(sqrt(x) + 3)) = 4/(sqrt(x) + 3)$.\nVậy với $~x >= 0$, $~x != 9$ thì $~A = 4/(sqrt(x) + 3)$."
+                    "Đặt 4 làm nhân tử chung: $4sqrt(x) - 12 = 4(sqrt(x) - 3)$.\n$~A = 4(sqrt(x) - 3)/((sqrt(x) - 3)(sqrt(x) + 3))$\nRút gọn ngoặc $sqrt(x) - 3$ ở tử và mẫu.\nVậy với $~x >= 0$, $~x != 9$ thì $~A = 4/(sqrt(x) + 3)$."
                   ]
                 ]
               }
@@ -224,9 +224,9 @@
                 "mau": [
                   [
                     "a) Dấu căn cần $~x >= 0$.\nMẫu $sqrt(x) - 5$ và $x - 25$ khác 0 khi $~x != 25$. Mẫu $sqrt(x) + 5$ luôn khác 0.\nVậy điều kiện là $~x >= 0$ và $~x != 25$.",
-                    "b) Vì $x - 25 = (sqrt(x) - 5)(sqrt(x) + 5)$ nên mẫu chung là $x - 25$.\n$~A = ((sqrt(x) + 5) + (sqrt(x) - 5) - 10)/((sqrt(x) - 5)(sqrt(x) + 5))$",
+                    "b) Vì $x - 25 = (sqrt(x) - 5)(sqrt(x) + 5)$ nên mẫu chung là $x - 25$.\n$~A = ((sqrt(x) + 5) + (sqrt(x) - 5) - 10)/(x - 25)$",
                     "Tử là: $(sqrt(x) + 5) + (sqrt(x) - 5) - 10$\n$= sqrt(x) + 5 + sqrt(x) - 5 - 10$\n$= 2sqrt(x) - 10$",
-                    "Đặt 2 làm nhân tử chung: $2sqrt(x) - 10 = 2(sqrt(x) - 5)$.\n$~A = 2(sqrt(x) - 5)/((sqrt(x) - 5)(sqrt(x) + 5)) = 2/(sqrt(x) + 5)$.\nVậy với $~x >= 0$, $~x != 25$ thì $~A = 2/(sqrt(x) + 5)$."
+                    "Đặt 2 làm nhân tử chung: $2sqrt(x) - 10 = 2(sqrt(x) - 5)$.\n$~A = 2(sqrt(x) - 5)/((sqrt(x) - 5)(sqrt(x) + 5))$\nRút gọn ngoặc $sqrt(x) - 5$ ở tử và mẫu.\nVậy với $~x >= 0$, $~x != 25$ thì $~A = 2/(sqrt(x) + 5)$."
                   ]
                 ]
               }
@@ -241,9 +241,9 @@
                 "mau": [
                   [
                     "a) Dấu căn cần $~x >= 0$.\nMẫu $sqrt(x) - 1$ và $x - 1$ khác 0 khi $~x != 1$. Mẫu $sqrt(x) + 1$ luôn khác 0.\nVậy điều kiện là $~x >= 0$ và $~x != 1$.",
-                    "b) Vì $x - 1 = (sqrt(x) - 1)(sqrt(x) + 1)$ nên mẫu chung là $x - 1$.\n$~A = (3(sqrt(x) + 1) + 2(sqrt(x) - 1) - 6)/((sqrt(x) - 1)(sqrt(x) + 1))$",
+                    "b) Vì $x - 1 = (sqrt(x) - 1)(sqrt(x) + 1)$ nên mẫu chung là $x - 1$.\n$~A = (3(sqrt(x) + 1) + 2(sqrt(x) - 1) - 6)/(x - 1)$",
                     "Tử là: $3(sqrt(x) + 1) + 2(sqrt(x) - 1) - 6$\n$= 3sqrt(x) + 3 + 2sqrt(x) - 2 - 6$\n$= 5sqrt(x) - 5$",
-                    "Đặt 5 làm nhân tử chung: $5sqrt(x) - 5 = 5(sqrt(x) - 1)$.\n$~A = 5(sqrt(x) - 1)/((sqrt(x) - 1)(sqrt(x) + 1)) = 5/(sqrt(x) + 1)$.\nVậy với $~x >= 0$, $~x != 1$ thì $~A = 5/(sqrt(x) + 1)$."
+                    "Đặt 5 làm nhân tử chung: $5sqrt(x) - 5 = 5(sqrt(x) - 1)$.\n$~A = 5(sqrt(x) - 1)/((sqrt(x) - 1)(sqrt(x) + 1))$\nRút gọn ngoặc $sqrt(x) - 1$ ở tử và mẫu.\nVậy với $~x >= 0$, $~x != 1$ thì $~A = 5/(sqrt(x) + 1)$."
                   ]
                 ]
               }

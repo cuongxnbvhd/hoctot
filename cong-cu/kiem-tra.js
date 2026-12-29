@@ -156,6 +156,7 @@ export function soat(chi = []) {
       const cong = [...(h.tron || '').split(/\s+/).filter(Boolean).map((s) => `(${s})`), h.cung || '', h.cung_cam || '', h.cung_xanh || '', h.cung_dut || ''].flatMap((s) => cacNet(s)).concat((h.to || []).flatMap((s) => cacNet(s, true))).flat();
       cong.forEach(([a, b, t]) => { const o = t.slice(-1); [a, b, ...o].forEach((x) => { if (!P[x]) throw new Error(`hình: chưa có điểm ${x}`); }); if (o && Math.abs(d(o + a) / d(o + b) - 1) > 0.004) loi.add(`${noi}: cung ${a}${b} mà ${a}, ${b} không cách đều tâm ${o}`); });
       [...(h.cham || ''), ...Object.keys(h.chu || {}), ...Object.keys(h.ben || {})].forEach((t) => { if (!P[t]) loi.add(`${noi}: hình không có điểm ${t}`); });
+      Object.values(h.ben || {}).forEach((x) => { if (!/^((tren|duoi)( (trai|phai))?|trai|phai)$/.test(x)) loi.add(`${noi}: tên điểm đặt ở phía "${x}" thì máy không hiểu`); });
       if (h.phac) return {};
       (h.bang || '').split('|').forEach((n) => { const ds = tach(n); ds.forEach((s) => { if (Math.abs(d(s) / d(ds[0]) - 1) > 0.004) loi.add(`${noi}: trên hình ${s} không bằng ${ds[0]}`); }); });
       tach(h.vuong).forEach((g) => { if (Math.abs(gocDo(P, g) - 90) > 0.3) loi.add(`${noi}: góc ${g} trên hình là ${gocDo(P, g).toFixed(1)}, không vuông`); });

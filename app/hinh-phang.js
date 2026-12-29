@@ -91,8 +91,9 @@ export function vePhang(d) {
   const cacP = Object.values(P), ten = Object.keys(P).filter((t) => /[A-Z]/.test(t)), tam = [0, 1].map((i) => cacP.reduce((s, p) => s + p[i], 0) / cacP.length);
   const net1 = (n) => {
     if (!n[2]) return `L${P[n[1]].map(r1).join(' ')}`;
-    const c = quetCung(n), r = r1(c.r), toi = (x, y, lon) => `A${r} ${r} 0 ${lon} ${c.nguoc ? 0 : 1} ${r1(x)} ${r1(y)}`, [x, y] = P[n[1]];
-    return n[0] === n[1] ? toi(2 * c.o[0] - x, 2 * c.o[1] - y, 1) + toi(x, y, 1) : toi(x, y, c.q > Math.PI ? 1 : 0);
+    // Cả vòng là hai nửa: khai bán kính hụt một chút thì trình duyệt tự nới cho vừa khít, khai dư dù rất ít là hai nửa lệch tâm
+    const c = quetCung(n), vong = n[0] === n[1], r = r1(vong ? c.r - 0.3 : c.r), toi = (x, y, lon) => `A${r} ${r} 0 ${lon} ${c.nguoc ? 0 : 1} ${r1(x)} ${r1(y)}`, [x, y] = P[n[1]];
+    return vong ? toi(2 * c.o[0] - x, 2 * c.o[1] - y, 1) + toi(x, y, 1) : toi(x, y, c.q > Math.PI ? 1 : 0);
   };
   const mieng = (net, kin) => `M${P[net[0][0]].map(r1).join(' ')}${net.map(net1).join('')}${kin ? 'z' : ''}`;
   let ve = mang.map((ms, i) => `<path class="to${i % 2}" fill-rule="evenodd" d="${ms.map((m) => mieng(m, true)).join('')}"/>`).join('');
@@ -119,7 +120,7 @@ export function vePhang(d) {
     for (let j = 0; j <= i; j++) { const c = di(g, u, (j - i / 2) * 6); ve += ke(di(c, n, -9), di(c, n, 9), 'dau'); }
   }));
   // Tên điểm nằm ở phía không có nét nào đi ra
-  const tatCa = [...thang.flatMap((s) => [s, s[1] + s[0]]), ...net.flatMap(([, s]) => [s, s[1] + s[0]])], phia = { phai: [1, 0], trai: [-1, 0], tren: [0, -1], duoi: [0, 1] };
+  const tatCa = [...thang.flatMap((s) => [s, s[1] + s[0]]), ...net.flatMap(([, s]) => [s, s[1] + s[0]])], phia = { phai: [1, 0], trai: [-1, 0], tren: [0, -1], duoi: [0, 1], 'tren trai': [-1, -1], 'tren phai': [1, -1], 'duoi trai': [-1, 1], 'duoi phai': [1, 1] };
   const chamTron = [...ten.filter((t) => !tatCa.some((s) => s[0] === t)), ...(d.cham || '')];
   let tenDiem = '';
   [...ten, ...Object.keys(d.chu || {}).filter((t) => !ten.includes(t))].forEach((t) => {

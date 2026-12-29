@@ -45,7 +45,7 @@
       "ten": "Giải như phương trình, khác một chỗ",
       "giang": [
         { "dang": "chao", "noi": "Chào em! Ở nước ta, xe đi bên phải đường. Sang nước Anh thì xe lại đi bên trái. Lái xe vẫn thế, chỉ khác đúng một chỗ, mà quên là nguy to!", "bang": "Việt Nam: đi bên phải\nNước Anh: đi bên trái" },
-        { "xoa": true, "noi": "Giải bất phương trình cũng giống hệt giải phương trình, chỉ khác một chỗ. Bài đầu: chuyển năm sang vế phải, đổi dấu, như em vẫn làm.", "bang": "$~2x + 5 < 11$\n$~2x < 11 - 5$\n$~2x < 6$" },
+        { "xoa": true, "noi": "Loại này sách gọi là bất phương trình bậc nhất một ẩn. Giải nó giống hệt giải phương trình, chỉ khác một chỗ. Đầu tiên, chuyển năm sang vế phải, đổi dấu, như em vẫn làm.", "bang": "$~2x + 5 < 11$\n$~2x < 11 - 5$\n$~2x < 6$" },
         { "noi": "Chia hai vế cho hai. Hai là số dương nên giữ nguyên chiều. x nhỏ hơn ba. Thế là xong, chưa khác gì cả.", "bang": "$~x < 3$ (chia cho 2)\nVậy nghiệm của bất phương trình là $~x < 3$." },
         { "dang": "nghi", "xoa": true, "noi": "Bài này có số âm đứng trước x. Chuyển vế xong, còn âm ba x nhỏ hơn mười hai. Bước cuối em làm thế nào?", "bang": "$~7 - 3x < 19$\n$~-3x < 12$", "cho": 5 },
         { "noi": "Đây rồi, chỗ phải đổi bên! Chia hai vế cho âm ba, nhỏ hơn đổi thành lớn hơn. x lớn hơn âm bốn.", "bang": "$~x > -4$ (chia cho $-3$, **đổi chiều**)" },

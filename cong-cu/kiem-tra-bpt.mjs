@@ -180,6 +180,7 @@ export function soatBpt(c, loi) {
   if (c.dang === 'sap-xep') { soat(c.buoc, 'bước'); return false; }
   if (c.dang === 'tim-loi' && c.dong) {
     soat(c.dong.slice(0, c.sai), 'dòng chưa tới chỗ sai'); soat([c.sua], 'câu sửa');
+    c.dong.slice(0, c.sai).forEach((d, i) => { if (dongThieu(d, g)) loi(`dòng ${i + 1} đã thiếu nghiệm trước chỗ sai: ${d}`); });
     const d = c.dong[c.sai], coGi = cacMenhDe(d).some((m) => m.an === g.an);
     const sai = dongSai(d, g) || dongThieu(d, g) || (demNghiem(d) !== null && demNghiem(d) !== demGoc(g)) || (cacMenhDe(d).some((m) => m.k === 'pt' && m.thuong && m.ds.concat(m.loai).some((x) => g.loai.some((y) => bang(x, y)))));
     if (coGi && !sai) loi(`dòng ${c.sai + 1} ghi là sai nhưng vẫn hợp với đề: ${d}`);

@@ -158,6 +158,7 @@
       "id": "duong-tron",
       "ten": "Đường tròn",
       "dich": "Đỉnh Đường tròn lớp 9",
+      "thi": { "id": "thi-dt", "file": "thi/thi-dt.json" },
       "chuong": "Chương V",
       "ki": 1,
       "chang": [

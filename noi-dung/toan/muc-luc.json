@@ -123,6 +123,7 @@
       "id": "can-thuc",
       "ten": "Căn bậc hai, căn bậc ba",
       "dich": "Đỉnh Căn bậc hai lớp 9",
+      "thi": { "id": "thi-cb", "file": "thi/thi-cb.json" },
       "chuong": "Chương III",
       "ki": 1,
       "chang": [

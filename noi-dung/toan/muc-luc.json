@@ -155,6 +155,16 @@
       ]
     },
     {
+      "id": "parabol",
+      "ten": "Parabol, phương trình bậc hai",
+      "dich": "Đỉnh Bậc hai lớp 9",
+      "chuong": "Chương VI",
+      "ki": 2,
+      "chang": [
+        { "id": "pb1", "lop": 9, "ten": "Hàm số y = ax²", "file": "lop-9/pb1.json" }
+      ]
+    },
+    {
       "id": "tan-so",
       "ten": "Tần số và xác suất",
       "dich": "Đỉnh Xác suất lớp 9",

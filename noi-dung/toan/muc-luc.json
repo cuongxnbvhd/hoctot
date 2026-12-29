@@ -118,6 +118,16 @@
         { "id": "he7", "lop": 9, "ten": "Lập hệ: chuyển động", "file": "lop-9/he7.json" },
         { "id": "he8", "lop": 9, "ten": "Làm chung việc, phần trăm", "file": "lop-9/he8.json" }
       ]
+    },
+    {
+      "id": "bat-phuong-trinh",
+      "ten": "Phương trình, bất phương trình",
+      "dich": "Đỉnh Bất phương trình lớp 9",
+      "chuong": "Chương II",
+      "ki": 1,
+      "chang": [
+        { "id": "bp1", "lop": 9, "ten": "Phân tích nhân tử", "file": "lop-9/bp1.json" }
+      ]
     }
   ]
 }

@@ -355,10 +355,10 @@ export function luonBang(a, b, dk = []) {
   if (typeof b === 'string') b = doc(b);
   const co = cacBien(b, cacBien(a)), ten = [...co].filter((x) => !laTich(x, (c) => co.has(c)));
   let duoc = 0, lech = 0;      // lech: số lần chỉ một bên tính được
-  const kho = dk.length || coCan(a) || coCan(b);      // có căn, có điều kiện thì nhiều giá trị bị loại, phải thử nhiều lần hơn, thêm cả số nhỏ
-  for (let lan = 0; lan < (kho ? 900 : 80) && duoc < (kho ? 12 : 8); lan++) {
+  const kho = dk.length || coCan(a) || coCan(b);      // có căn, có điều kiện thì nhiều giá trị bị loại, phải thử nhiều lần hơn, thêm cả số nhỏ. Âm dương ngang nhau, không thì x với |x| có lúc trông như bằng nhau
+  for (let lan = 0; lan < (kho ? 900 : 80) && duoc < (kho ? 24 : 16); lan++) {
     const bien = {};
-    ten.forEach((x) => { bien[x] = kho && lan % 3 ? ps(Math.floor(Math.random() * 24) - 5, 1 + Math.floor(Math.random() * 6)) : ps(Math.floor(Math.random() * 60) - 30, 1 + Math.floor(Math.random() * 6)); });
+    ten.forEach((x) => { bien[x] = kho && lan % 3 ? ps(Math.floor(Math.random() * 24) - (Math.random() < 0.5 ? 5 : 18), 1 + Math.floor(Math.random() * 6)) : ps(Math.floor(Math.random() * 60) - 30, 1 + Math.floor(Math.random() * 6)); });
     let x, y;
     try { if (!dk.every((d) => cacBien(doc(d)).size && [...cacBien(doc(d))].every((k) => k in bien) ? dungKhong(d, bien) : true)) continue; x = tinh(a, bien); } catch (e) { if (!boQua(e)) throw e; }
     try { y = tinh(b, bien); } catch (e) { if (!boQua(e)) throw e; }

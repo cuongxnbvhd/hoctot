@@ -158,6 +158,7 @@
       "id": "parabol",
       "ten": "Parabol, phương trình bậc hai",
       "dich": "Đỉnh Bậc hai lớp 9",
+      "thi": { "id": "thi-pb", "file": "thi/thi-pb.json" },
       "chuong": "Chương VI",
       "ki": 2,
       "chang": [

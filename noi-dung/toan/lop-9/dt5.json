@@ -1,0 +1,233 @@
+{
+  "id": "dt5",
+  "ten": "Cung, quạt, vành khuyên",
+  "lop": 9,
+  "sgk": "Toán 9, Bài 15",
+  "mo_ta": "Tính độ dài một cung tròn, diện tích hình quạt và diện tích hình vành khuyên.",
+  "y": [
+    {
+      "id": "a",
+      "ten": "Độ dài cung tròn",
+      "giang": [
+        { "dang": "chao", "noi": "Chào em! Trời mưa, cần gạt nước trên kính ô tô quét qua quét lại. Cần dài sáu mươi xăng ti mét, mỗi lượt quay một trăm hai mươi độ. Mỗi lượt, đầu cần đi được bao xa?", "hinh": { "loai": "phang", "ne": true, "diem": { "O": "0 0", "A": "O 150 3", "B": "O 30 3" }, "ben": { "O": "duoi" }, "cham": "O", "cung_cam": "B(O)A", "doan": "OA", "dut": "OB", "do": { "OA": "60 cm" }, "goc": [["AOB", "120°", 1]], "chu": { "O": " ", "A": " ", "B": " " }, "phac": true, "cao": 160 }, "cho": 4 },
+        { "xoa": true, "noi": "Đầu cần vẽ ra một cung tròn. Nếu quay trọn một vòng thì đơn giản rồi: em lấy hai nhân pi nhân bán kính, đúng công thức chu vi đường tròn.", "hinh": { "loai": "phang", "ne": true, "diem": { "O": "0 0", "A": "O 30 3" }, "cung_cam": "(OA)", "doan": "OA", "cham": "O", "cao": 150 }, "bang": "Cả đường tròn: $~C = 2pi R$" },
+        { "noi": "Cả vòng là ba trăm sáu mươi độ. Vậy một độ thì được một phần ba trăm sáu mươi của cả vòng. Rút gọn lại còn pi nhân bán kính chia một trăm tám mươi.", "bang": "Cung $1°$: $(2pi R)/360 = (pi R)/180$" },
+        { "xoa": true, "noi": "Một độ được chừng ấy, thì bao nhiêu độ cứ nhân lên bấy nhiêu lần. Thế là có công thức độ dài cung.", "bang": "Cung $n°$, bán kính $R$:\n$~l = n/180 * pi R$" },
+        { "xoa": true, "noi": "Quay lại cần gạt nước. Thay một trăm hai mươi độ và sáu mươi xăng ti mét vào. Rút gọn phân số trước cho nhẹ, được bốn mươi pi.", "bang": "$~l = 120/180 * pi * 60 = 40pi$ (cm)" },
+        { "noi": "Bốn mươi pi là đáp số đúng tuyệt đối. Muốn biết chừng bao nhiêu thì bấm phím pi trên máy tính, ra khoảng một trăm hai mươi lăm phẩy bảy xăng ti mét.", "bang": "$40pi ~= 125,7$ (cm)" },
+        { "xoa": true, "noi": "Vì thế phải đọc kĩ câu cuối của đề. Đề bảo viết theo pi thì để nguyên pi. Đề bảo làm tròn thì mới bấm máy, và làm tròn đúng chỗ đề yêu cầu.", "bang": "\"Viết đáp số theo $pi$\": để nguyên $40pi$\n\"Làm tròn đến chữ số thập phân thứ nhất\": 125,7" },
+        { "xoa": true, "noi": "Tới lượt em. Cung tám mươi độ trên đường tròn bán kính chín xăng ti mét. Tính độ dài, viết theo pi.", "bang": "Cung $80°$, đường tròn $(O; 9' cm')$", "dt": "so 80/180*pi*9", "chon": ["$2pi$ cm", "$4pi$ cm", "$36pi$ cm"], "dung": 1, "khen": "Chuẩn! Rút gọn chín với một trăm tám mươi trước, còn lại tám mươi chia hai mươi, bằng bốn.", "khen_lai": "Đúng rồi, chia cho một trăm tám mươi là chỗ mấu chốt.", "sua": ["Hình như em chia cho ba trăm sáu mươi. Công thức độ dài chia cho một trăm tám mươi cơ, vì số hai đã rút gọn rồi. Em chọn lại nhé.", null, "Số này còn dài hơn cả đường tròn. Cả vòng mới có mười tám pi thôi. Em chọn lại nhé."] },
+        { "xoa": true, "noi": "Đi ngược cũng được. Biết cung dài năm pi, bán kính mười lăm, tìm số đo cung. Thay vào công thức thì thành một phương trình ẩn n.", "bang": "$~n/180 * pi * 15 = 5pi$\n$~n = 5 * 180 : 15 = 60$. Cung đo $60°$" },
+        { "xoa": true, "noi": "Hai lỗi cần tránh. Một là đề cho đường kính mà quên chia đôi. Hai là đề hỏi cung lớn mà thay số đo cung nhỏ vào. Thấy cung lớn thì lấy ba trăm sáu mươi trừ đi trước đã.", "bang": "Cho đường kính ⟶ chia đôi\nHỏi **cung lớn** ⟶ dùng $360° - n°$" },
+        { "dang": "mung", "xoa": true, "noi": "Nhớ gọn thôi: cung là một phần của cả vòng, bao nhiêu độ thì lấy bấy nhiêu phần. Quên công thức thì cứ nghĩ lại từ cả vòng là ra. Làm thử nào!", "bang": "$~l = n/180 * pi R$" }
+      ],
+      "ghi_nho": ["Độ dài cung $n°$ của đường tròn bán kính $R$: $~l = n/180 * pi R$", "Đề bảo viết theo $pi$ thì giữ nguyên $pi$. Đề bảo làm tròn thì bấm phím $pi$ trên máy, **làm tròn ở bước cuối**.", "Đề cho đường kính thì chia đôi. Đề hỏi cung lớn thì dùng số đo $360° - n°$."],
+      "cau": [
+        { "id": "a1", "dang": "dien", "muc": 1, "tham": { "i": "2|3|4|5", "j": "1..5" }, "voi": ["i*j != 1"], "de": "Tính độ dài cung ${30*i}°$ của đường tròn bán kính {6*j} cm. Viết đáp số theo $pi$.", "dt": "so {30*i}/180*pi*{6*j}", "dap": "{i*j}", "don_vi": "$pi$ cm", "goi_y": ["Thay vào $~l = n/180 * pi R$.", "Rút gọn $~{30*i}/180$ trước."], "giai": ["$~l = {30*i}/180 * pi * {6*j} = {i*j}pi$ (cm)"] },
+        { "id": "a2", "dang": "chon", "muc": 1, "de": "Công thức nào tính độ dài cung $n°$ của đường tròn bán kính $R$?", "dung": "$~l = n/180 * pi R$", "nhieu": [{ "c": "$~l = n/360 * pi R$", "vi": "Cả vòng thì $~n = 360$, công thức này chỉ cho $pi R$, mới bằng nửa đường tròn." }, { "c": "$~l = n/360 * pi R^2$", "vi": "Có $R^2$ là đang tính diện tích, không phải độ dài." }, { "c": "$~l = 180/n * pi R$", "vi": "Góc càng lớn thì cung phải càng dài, còn ở đây $n$ lại nằm dưới mẫu." }], "goi_y": ["Thử với cả đường tròn: $~n = 360$ thì phải ra $2pi R$."], "giai": ["Thay $~n = 360$: $360/180 * pi R = 2pi R$, đúng bằng chu vi đường tròn."],
+          "khac": [{ "de": "Cung $90°$ của đường tròn bán kính $R$ dài bao nhiêu?", "dung": "$(pi R)/2$", "nhieu": [{ "c": "$(pi R)/4$", "vi": "Cả vòng là $2pi R$, chia 4 phải được bao nhiêu?" }, { "c": "$2pi R$", "vi": "Đó là cả đường tròn." }, { "c": "$(pi R^2)/4$", "vi": "Có $R^2$ là đang tính diện tích." }], "goi_y": ["Cung $90°$ là một phần tư đường tròn."], "giai": ["Một phần tư của $2pi R$ là $(2pi R)/4 = (pi R)/2$."] }] },
+        { "id": "a3", "dang": "dien", "muc": 2, "tham": { "R": "5..30", "n": "25..170" }, "voi": ["R != 9", "R != 15"], "de": "Tính độ dài cung ${n}°$ của đường tròn bán kính {R} cm. Dùng phím $pi$ trên máy tính, làm tròn đến chữ số thập phân thứ nhất.", "dt": "so {n}/180*pi*{R}", "dap": "{tron(n/180*pi*R; 1)}", "don_vi": "cm", "goi_y": ["Thay vào $~l = n/180 * pi R$ rồi bấm máy một lượt.", "Nhìn chữ số thập phân thứ hai để làm tròn."], "giai": ["$~l = {n}/180 * pi * {R} ~= {tron(n/180*pi*R; 1)}$ (cm)"] },
+        { "id": "a4", "dang": "dien", "muc": 2, "tham": { "i": "1..5", "j": "1..5" }, "voi": ["i*j != 1", "j != 5"], "de": "Một cung của đường tròn bán kính {6*j} cm dài ${i*j}pi$ cm. Tính số đo cung ấy.", "dt": "so {i*j}*180/{6*j}", "dap": "{30*i}", "don_vi": "°", "goi_y": ["Gọi số đo cung là $n°$, thay vào công thức độ dài cung.", "$~n/180 * pi * {6*j} = {i*j}pi$. Hai vế cùng chia cho $pi$."], "giai": ["$~n/180 * pi * {6*j} = {i*j}pi$", "$~n = {i*j} * 180 : {6*j} = {30*i}$", "Cung đo ${30*i}°$."] },
+        { "id": "a5", "dang": "ghep", "muc": 2, "de": "Đường tròn bán kính 12 cm. Ghép số đo cung với độ dài cung", "dt": ["so 30/180*pi*12", "so 60/180*pi*12", "so 90/180*pi*12", "so 150/180*pi*12"], "cap": [["$30°$", "$2pi$ cm"], ["$60°$", "$4pi$ cm"], ["$90°$", "$6pi$ cm"], ["$150°$", "$10pi$ cm"]], "goi_y": ["Tính cung $30°$ trước, các cung khác gấp mấy lần nó?"], "giai": ["Cung $30°$: $30/180 * pi * 12 = 2pi$ (cm)", "Cung $60°$, $90°$, $150°$ gấp 2, 3, 5 lần nên dài $4pi$, $6pi$, $10pi$ (cm)."],
+          "khac": [{ "de": "Đường tròn bán kính 18 cm. Ghép số đo cung với độ dài cung", "dt": ["so 20/180*pi*18", "so 40/180*pi*18", "so 100/180*pi*18", "so 180/180*pi*18"], "cap": [["$20°$", "$2pi$ cm"], ["$40°$", "$4pi$ cm"], ["$100°$", "$10pi$ cm"], ["$180°$", "$18pi$ cm"]], "goi_y": ["Tính cung $20°$ trước, các cung khác gấp mấy lần nó?"], "giai": ["Cung $20°$: $20/180 * pi * 18 = 2pi$ (cm)", "Cung $40°$, $100°$, $180°$ gấp 2, 5, 9 lần nên dài $4pi$, $10pi$, $18pi$ (cm)."] }] },
+        { "id": "a6", "dang": "tim-loi", "muc": 2, "khong_kiem": true, "de": "Tính độ dài cung $60°$ của đường tròn **đường kính** 12 cm. Tìm dòng sai trong bài của bạn Hà.", "dong": ["Công thức: $~l = n/180 * pi R$", "Thay $~n = 60$, $~R = 12$", "Được $~l = 60/180 * pi * 12$"], "sai": 1, "sua": "Thay $~n = 60$, $~R = 6$", "goi_y": ["12 cm là bán kính hay đường kính?"], "giai": ["Bán kính là $12 : 2 = 6$ (cm).", "$~l = 60/180 * pi * 6 = 2pi$ (cm)"],
+          "khac": [{ "de": "Góc ở tâm $AOB$ bằng $100°$, bán kính 9 cm. Bạn Nam tính độ dài **cung lớn** $AB$. Tìm dòng sai.", "dong": ["Cung lớn $AB$ đo $100°$", "Công thức: $~l = n/180 * pi R$, với $~R = 9$", "Thay số đo cung lớn vào chỗ $n$ rồi tính"], "sai": 0, "sua": "Cung lớn $AB$ đo $360° - 100° = 260°$", "goi_y": ["$100°$ là số đo cung nhỏ hay cung lớn?"], "giai": ["Cung lớn đo $260°$ nên dài $260/180 * pi * 9 = 13pi$ (cm)."] }] },
+        { "id": "a7", "dang": "dien", "muc": 3, "tham": { "i": "1..5", "j": "1..4" }, "de": "Đường tròn $(O)$ bán kính {6*j} cm có góc ở tâm $AOB$ bằng ${30*i}°$. Tính độ dài **cung lớn** $AB$, viết đáp số theo $pi$.", "dt": "so (360-{30*i})/180*pi*{6*j}", "dap": "{(12-i)*j}", "don_vi": "$pi$ cm", "goi_y": ["Cung lớn $AB$ đo bao nhiêu độ?", "Lấy $360°$ trừ ${30*i}°$ rồi mới thay vào công thức."], "giai": ["Cung lớn $AB$ đo $360° - {30*i}° = {360-30*i}°$.", "$~l = {360-30*i}/180 * pi * {6*j} = {(12-i)*j}pi$ (cm)"] },
+        { "id": "a8", "dang": "dien", "muc": 3, "tham": { "d": "40|45|50|55|60|65|70|75|80|85|90", "r": "15..36" }, "de": "Một đường chạy khép kín gồm hai đoạn thẳng, mỗi đoạn dài {d} m, và hai nửa đường tròn bán kính {r} m. Chạy hết một vòng thì được bao nhiêu mét? Dùng phím $pi$, làm tròn đến hàng đơn vị.", "hinh": { "loai": "phang", "ne": true, "diem": { "a": "-4 -2", "b": "4 -2", "c": "4 2", "d": "-4 2", "e": "4 0", "f": "-4 0" }, "doan": "ab cd", "cung": "b(e)c d(f)a", "do": { "cd": "{d} m" }, "phac": true, "cao": 90 }, "dt": "so 2*{d} + 2*pi*{r}", "dap": "{tron(2*d + 2*pi*r; 0)}", "don_vi": "m", "goi_y": ["Hai nửa đường tròn bằng nhau ghép lại thành hình gì?", "Cộng hai đoạn thẳng với chu vi đường tròn bán kính {r} m."], "giai": ["Hai nửa đường tròn ghép lại thành cả đường tròn: $2pi * {r} = {2*r}pi$ (m)", "Một vòng: $2 * {d} + {2*r}pi ~= {tron(2*d + 2*pi*r; 0)}$ (m)"] }
+      ]
+    },
+    {
+      "id": "b",
+      "ten": "Diện tích hình quạt tròn",
+      "giang": [
+        { "dang": "chao", "noi": "Chào em! Ông nội đặt một vòi tưới cây xoay qua xoay lại. Nước phun xa sáu mét, vòi xoay một góc một trăm hai mươi độ. Mảnh đất được tưới có hình gì, rộng bao nhiêu?", "hinh": { "loai": "phang", "ne": true, "diem": { "O": "0 0", "A": "O 150 3", "B": "O 30 3" }, "ben": { "O": "duoi" }, "cham": "O", "to": ["OB(O)A"], "doan": "OA OB", "cung": "B(O)A", "do": { "OA": "6 m" }, "goc": [["AOB", "120°", 1]], "chu": { "O": " ", "A": " ", "B": " " }, "phac": true, "cao": 160 }, "cho": 4 },
+        { "xoa": true, "noi": "Trông như cái quạt xoè ra, nên gọi là hình quạt tròn. Nó được bao bởi hai bán kính và một cung.", "hinh": { "loai": "phang", "ne": true, "diem": { "O": "0 0", "A": "O 140 3", "B": "O 40 3" }, "ben": { "O": "duoi" }, "cham": "O", "to": ["OB(O)A"], "doan": "OA OB", "cung": "B(O)A", "cao": 145 }, "bang": "**Hình quạt tròn** $OAB$: hai bán kính $OA$, $OB$ và cung $AB$" },
+        { "xoa": true, "noi": "Đoán nhé. Cả hình tròn ba trăm sáu mươi độ, còn quạt này một trăm hai mươi độ. Vậy quạt chiếm mấy phần hình tròn?", "hinh": { "loai": "phang", "ne": true, "diem": { "O": "0 0", "A": "O 150 3", "B": "O 30 3" }, "tron": "OA", "to": ["OB(O)A"], "doan": "OA OB", "goc": [["AOB", "120°", 1]], "ben": { "O": "duoi" }, "cham": "O", "cao": 180 }, "doan": true, "chon": ["Một nửa", "Một phần ba", "Một phần tư"], "dap": ["Một nửa thì góc phải bẹt ra thành một trăm tám mươi độ cơ. Mình tính thử xem.", "Đúng rồi, ba cái quạt như thế ghép lại vừa kín hình tròn.", "Một phần tư là góc vuông. Quạt này rộng hơn góc vuông một chút."] },
+        { "xoa": true, "noi": "Lấy một trăm hai mươi chia ba trăm sáu mươi là một phần ba. Vậy cứ lấy diện tích cả hình tròn nhân với phần nó chiếm là ra diện tích quạt.", "bang": "Cả hình tròn: $pi R^2$\nHình quạt $n°$: $~S = n/360 * pi R^2$" },
+        { "xoa": true, "noi": "Tính cho ông nội nào. Bán kính sáu mét, bình phương được ba mươi sáu. Một phần ba của ba mươi sáu pi là mười hai pi, khoảng ba mươi bảy phẩy bảy mét vuông.", "bang": "$~S = 120/360 * pi * 6^2 = 12pi ~= 37,7$ (m²)" },
+        { "xoa": true, "noi": "Còn một công thức nữa rất tiện khi đã biết độ dài cung. Diện tích quạt bằng nửa tích của độ dài cung với bán kính, nghe giống diện tích tam giác nhỉ?", "bang": "$~S = (l R)/2$\nvì $~n/360 * pi R^2 = (n/180 * pi R) * R/2$" },
+        { "noi": "Thử lại với mảnh vườn: cung dài bốn pi, bán kính sáu, nhân lại chia đôi cũng ra mười hai pi. Hai đường cùng về một đích.", "bang": "$~l = 120/180 * pi * 6 = 4pi$ ⟶ $~S = (4pi * 6)/2 = 12pi$ (m²)" },
+        { "xoa": true, "noi": "Em thử nhé. Hình quạt bốn mươi lăm độ, bán kính tám xăng ti mét. Diện tích bao nhiêu, viết theo pi?", "bang": "Quạt $45°$, bán kính 8 cm", "dt": "so 45/360*pi*8^2", "chon": ["$16pi$ cm²", "$2pi$ cm²", "$8pi$ cm²"], "dung": 2, "khen": "Giỏi! Bốn mươi lăm độ là một phần tám hình tròn, lấy sáu mươi tư pi chia tám.", "khen_lai": "Đúng rồi. Diện tích thì chia ba trăm sáu mươi và nhớ bình phương bán kính.", "sua": ["Em chia cho một trăm tám mươi rồi. Một trăm tám mươi là của độ dài cung. Diện tích thì chia ba trăm sáu mươi. Em chọn lại nhé.", "Hai pi là độ dài cung đấy. Đề hỏi diện tích, phải có bán kính bình phương. Em chọn lại nhé.", null] },
+        { "xoa": true, "noi": "Hai công thức dễ lẫn nhất chương là đây. Độ dài thì chia một trăm tám mươi, bán kính để nguyên. Diện tích thì chia ba trăm sáu mươi, bán kính bình phương.", "bang": "Độ dài (cm): $~l = n/180 * pi R$\nDiện tích (cm²): $~S = n/360 * pi R^2$" },
+        { "noi": "Mẹo để khỏi nhầm: thử với cả vòng. Thay n bằng ba trăm sáu mươi mà ra đúng chu vi, đúng diện tích hình tròn thì công thức em nhớ là đúng.", "bang": "$~n = 360$: $~l = 2pi R$, $~S = pi R^2$" },
+        { "dang": "mung", "xoa": true, "noi": "Quạt là một phần của hình tròn, bao nhiêu độ lấy bấy nhiêu phần. Có sẵn độ dài cung thì dùng công thức nửa tích cho nhanh. Vào làm thôi!", "bang": "$~S = n/360 * pi R^2 = (l R)/2$" }
+      ],
+      "ghi_nho": ["Diện tích hình quạt tròn $n°$, bán kính $R$: $~S = n/360 * pi R^2$", "Biết độ dài cung $l$ thì $~S = (l R)/2$.", "Độ dài cung chia **180**, diện tích quạt chia **360** và có $R^2$."],
+      "cau": [
+        { "id": "b1", "dang": "dien", "muc": 1, "tham": { "i": "2|3|4|5|6|8|9|10|15", "j": "1..3" }, "voi": ["10*i != 120"], "de": "Tính diện tích hình quạt tròn ${10*i}°$, bán kính {6*j} cm. Viết đáp số theo $pi$.", "dt": "so {10*i}/360*pi*{6*j}^2", "dap": "{i*j*j}", "don_vi": "$pi$ cm²", "goi_y": ["Thay vào $~S = n/360 * pi R^2$.", "Bình phương bán kính trước: ${6*j}^2 = {36*j*j}$."], "giai": ["$~S = {10*i}/360 * pi * {6*j}^2 = {i*j*j}pi$ (cm²)"] },
+        { "id": "b2", "dang": "chon", "muc": 1, "de": "Một hình quạt tròn có góc ở tâm $90°$. Diện tích của nó bằng mấy phần diện tích hình tròn cùng bán kính?", "dt": "so 90/360", "dung": "$1/4$", "nhieu": [{ "c": "$1/2$", "vi": "Nửa hình tròn thì góc ở tâm là $180°$." }, { "c": "$1/3$", "vi": "Một phần ba hình tròn thì góc ở tâm là $120°$." }, { "c": "$1/9$", "vi": "Lấy 90 chia cho 360, không phải lấy bớt chữ số 0." }], "goi_y": ["Cả hình tròn là $360°$."], "giai": ["$90/360 = 1/4$"],
+          "khac": [{ "de": "Một hình quạt tròn có góc ở tâm $60°$. Diện tích của nó bằng mấy phần diện tích hình tròn cùng bán kính?", "dt": "so 60/360", "dung": "$1/6$", "nhieu": [{ "c": "$1/3$", "vi": "Một phần ba hình tròn thì góc ở tâm là $120°$. Em chia cho 360 nhé." }, { "c": "$1/4$", "vi": "Một phần tư hình tròn thì góc ở tâm là $90°$." }, { "c": "$1/60$", "vi": "$60°$ là 60 phần trong 360 phần." }], "goi_y": ["Cả hình tròn là $360°$."], "giai": ["$60/360 = 1/6$"] }] },
+        { "id": "b3", "dang": "dien", "muc": 2, "tham": { "a": "2..12", "R": "4|6|8|10|12|14|16|18|20" }, "voi": ["a < 2*R", "a != 4"], "de": "Hình quạt tròn bán kính {R} cm có cung dài ${a}pi$ cm. Tính diện tích hình quạt, viết đáp số theo $pi$.", "dt": "so {a}*pi*{R}/2", "dap": "{a*R/2}", "don_vi": "$pi$ cm²", "goi_y": ["Biết sẵn độ dài cung $l$ thì dùng công thức nào cho nhanh?", "$~S = (l R)/2$"], "giai": ["$~S = (l R)/2 = ({a}pi * {R})/2 = {a*R/2}pi$ (cm²)"] },
+        { "id": "b4", "dang": "dien", "muc": 2, "tham": { "R": "3..15", "n": "40|50|65|70|75|100|110|130|140|160|170" }, "voi": ["R != 6", "R != 8"], "de": "Vòi tưới phun xa {R} m và xoay được một góc ${n}°$. Tính diện tích mảnh đất được tưới. Dùng phím $pi$, làm tròn đến chữ số thập phân thứ nhất.", "dt": "so {n}/360*pi*{R}^2", "dap": "{tron(n/360*pi*R*R; 1)}", "don_vi": "m²", "goi_y": ["Mảnh đất có hình quạt, bán kính là tầm phun xa.", "$~S = {n}/360 * pi * {R}^2$"], "giai": ["Mảnh đất là hình quạt ${n}°$, bán kính {R} m.", "$~S = {n}/360 * pi * {R}^2 ~= {tron(n/360*pi*R*R; 1)}$ (m²)"] },
+        { "id": "b5", "dang": "ghep", "muc": 2, "de": "Hình quạt $n°$ của đường tròn bán kính $R$, cung dài $l$. Ghép mỗi thứ với công thức tính", "cap": [["Độ dài cung $l$", "$n/180 * pi R$"], ["Diện tích hình quạt", "$(l R)/2$"], ["Diện tích cả hình tròn", "$pi R^2$"], ["Chu vi cả đường tròn", "$2pi R$"]], "goi_y": ["Có $R^2$ là diện tích. Còn $l$ nhân $R$ cũng là độ dài nhân độ dài."], "giai": ["Độ dài cung chia cho 180. Diện tích quạt bằng $n/360 * pi R^2$, cũng bằng $(l R)/2$."],
+          "khac": [{ "de": "Hình quạt $120°$ có bán kính 3 cm. Ghép mỗi thứ với giá trị của nó", "dt": ["so 120/180*pi*3", "so 120/360*pi*3^2", "so pi*3^2", "so 2*pi*3"], "cap": [["Độ dài cung của quạt", "$2pi$ cm"], ["Diện tích hình quạt", "$3pi$ cm²"], ["Diện tích cả hình tròn", "$9pi$ cm²"], ["Chu vi cả đường tròn", "$6pi$ cm"]], "goi_y": ["Độ dài chia 180, diện tích chia 360."], "giai": ["Cung: $120/180 * pi * 3 = 2pi$ (cm). Quạt: $120/360 * pi * 9 = 3pi$ (cm²).", "Hình tròn: $pi * 3^2 = 9pi$ (cm²). Đường tròn: $2pi * 3 = 6pi$ (cm)."] }] },
+        { "id": "b6", "dang": "tim-loi", "muc": 2, "khong_kiem": true, "de": "Tính diện tích hình quạt $80°$, bán kính 3 cm. Tìm dòng sai trong bài của bạn Minh.", "dong": ["Diện tích cả hình tròn: $pi * 3^2 = 9pi$ (cm²)", "Hình quạt chiếm $80/180$ hình tròn", "Diện tích hình quạt bằng diện tích hình tròn nhân với phần nó chiếm"], "sai": 1, "sua": "Hình quạt chiếm $80/360$ hình tròn", "goi_y": ["Cả hình tròn là bao nhiêu độ?"], "giai": ["Cả hình tròn là $360°$ nên hình quạt chiếm $80/360$.", "$~S = 80/360 * 9pi = 2pi$ (cm²)"],
+          "khac": [{ "khong_kiem": true, "de": "Tính diện tích hình quạt bán kính 10 cm, cung dài $3pi$ cm. Tìm dòng sai trong bài của bạn Nam.", "dong": ["Dùng công thức $~S = (l R)/2$", "Thay số: $~l = 3pi$, $~R = 10$", "$~S = (3pi * 10)/2 = 30pi$ (cm²)"], "sai": 2, "sua": "$~S = (3pi * 10)/2 = 15pi$ (cm²)", "goi_y": ["Tính lại phép chia ở dòng cuối."], "giai": ["$3pi * 10 = 30pi$, chia đôi được $15pi$ (cm²)."] }] },
+        { "id": "b7", "dang": "dien", "muc": 3, "tham": { "R": "4..20" }, "voi": ["R != 6", "R != 8"], "de": "Đường tròn $(O)$ bán kính {R} cm có góc $AOB$ bằng $90°$. Tính diện tích phần tô màu, nằm giữa dây $AB$ và cung nhỏ $AB$. Dùng phím $pi$, làm tròn đến chữ số thập phân thứ nhất.", "hinh": { "loai": "phang", "ne": true, "diem": { "O": "0 0", "A": "O 90 3", "B": "O 0 3" }, "tron": "OA", "to": ["AB(O)"], "doan": "AOB AB", "vuong": "AOB", "ben": { "O": "trai" }, "cao": 110 }, "dt": "so 90/360*pi*{R}^2 - {R}^2/2", "dap": "{tron(pi*R*R/4 - R*R/2; 1)}", "don_vi": "cm²", "goi_y": ["Phần tô màu là hình quạt $OAB$ bỏ đi tam giác $OAB$.", "Tam giác $OAB$ vuông tại $O$, hai cạnh góc vuông đều dài {R} cm."], "giai": ["Hình quạt: $90/360 * pi * {R}^2 = ({R*R}pi)/4$ (cm²)", "Tam giác: $~({R} * {R})/2 = {R*R/2}$ (cm²)", "Phần tô màu: $({R*R}pi)/4 - {R*R/2} ~= {tron(pi*R*R/4 - R*R/2; 1)}$ (cm²)"] },
+        { "id": "b8", "dang": "dien", "muc": 3, "tham": { "r": "2..12" }, "voi": ["r != 3"], "de": "Cún bị buộc vào góc ngoài của một cái chuồng hình vuông. Dây dài {2*r} m, ngắn hơn cạnh chuồng. Tính diện tích phần đất quanh chuồng mà cún đi tới được, viết đáp số theo $pi$.", "hinh": { "loai": "phang", "ne": true, "diem": { "O": "0 0", "a": "3 0", "b": "3 -3", "c": "0 -3", "A": "2,2 0", "B": "0 -2,2" }, "doan": "OabcO", "to": ["OA(O)B"], "cung": "A(O)B", "chu": { "O": " ", "A": " ", "B": " " }, "cham": "O", "cao": 110 }, "dt": "so 270/360*pi*{2*r}^2", "dap": "{3*r*r}", "don_vi": "$pi$ m²", "goi_y": ["Góc chuồng chiếm mất $90°$. Cún còn đi được trong một góc bao nhiêu độ?", "Phần đất là hình quạt $270°$, bán kính {2*r} m."], "giai": ["Cún đi được trong góc $360° - 90° = 270°$.", "$~S = 270/360 * pi * {2*r}^2 = 3/4 * {4*r*r}pi = {3*r*r}pi$ (m²)"] }
+      ]
+    },
+    {
+      "id": "c",
+      "ten": "Hình vành khuyên",
+      "giang": [
+        { "dang": "chao", "noi": "Chào em! Hè này em có định đi bơi không? Nhìn cái phao từ trên xuống: một hình tròn to, ở giữa khoét một lỗ tròn. Phần phao còn lại rộng bao nhiêu nhỉ?", "hinh": { "loai": "phang", "ne": true, "diem": { "O": "0 0", "A": "O 0 5", "B": "O 60 3" }, "tron": "OA OB", "to": ["(OA) (OB)"], "chu": { "O": " ", "A": " ", "B": " " }, "cao": 180 }, "cho": 4 },
+        { "xoa": true, "noi": "Hai đường tròn cùng tâm như thế gọi là đồng tâm. Phần nằm giữa hai đường tròn ấy có tên là hình vành khuyên.", "hinh": { "loai": "phang", "ne": true, "diem": { "O": "0 0", "A": "O 0 5", "B": "O 60 3" }, "tron": "OA OB", "to": ["(OA) (OB)"], "cham": "O", "doan": "OA OB", "cao": 160 }, "bang": "**Hình vành khuyên**: nằm giữa hai đường tròn **đồng tâm**" },
+        { "xoa": true, "noi": "Tính diện tích thì dễ thôi: lấy cả hình tròn to rồi bỏ đi cái lỗ. Đặt nhân tử chung là pi thì gọn hẳn.", "bang": "$~S = pi R^2 - pi r^2 = pi(R^2 - r^2)$\n$~R$: bán kính lớn, $~r$: bán kính nhỏ" },
+        { "xoa": true, "noi": "Thử với vành khuyên bán kính năm và ba. Hai mươi lăm trừ chín còn mười sáu. Vậy diện tích là mười sáu pi.", "hinh": { "loai": "phang", "ne": true, "diem": { "O": "0 0", "A": "O 0 5", "B": "O 60 3" }, "tron": "OA OB", "to": ["(OA) (OB)"], "cham": "O", "doan": "OA OB", "do": { "OA": "5", "OB": "3" }, "ben": { "O": "trai" }, "cao": 145 }, "bang": "$~S = pi(5^2 - 3^2) = 16pi$" },
+        { "xoa": true, "noi": "Bạn Nam làm nhanh hơn: năm trừ ba còn hai, bình phương lên được bốn pi. Nhanh thật, nhưng đúng không em?", "bang": "$~S = pi(5 - 3)^2 = 4pi$?", "cho": 4 },
+        { "noi": "Sai mất rồi! Bốn pi là diện tích một hình tròn bán kính hai, có phải cái vành đâu. Phải bình phương từng bán kính trước rồi mới trừ.", "bang": "Đúng: $5^2 - 3^2 = 16$\nSai: $(5 - 3)^2 = 4$" },
+        { "xoa": true, "noi": "Em thử nhé. Vành khuyên có bán kính lớn bảy, bán kính nhỏ bốn. Diện tích viết theo pi là bao nhiêu?", "bang": "$~R = 7$ cm, $~r = 4$ cm", "dt": "so pi*(7^2-4^2)", "chon": ["$33pi$ cm²", "$9pi$ cm²", "$3pi$ cm²"], "dung": 0, "khen": "Đúng rồi! Bốn mươi chín trừ mười sáu, ba mươi ba pi.", "khen_lai": "Chuẩn, bình phương trước, trừ sau.", "sua": [null, "Em trừ trước rồi mới bình phương. Phải bình phương từng bán kính trước cơ. Em chọn lại nhé.", "Em mới lấy hiệu hai bán kính thôi. Diện tích thì phải có bình phương. Em chọn lại nhé."] },
+        { "xoa": true, "noi": "Lưỡi gạt nước thật thì không gắn ngay từ trục, nên nó quét được một phần của vành khuyên thôi. Quay bao nhiêu độ thì lấy bấy nhiêu phần, y như hình quạt.", "hinh": { "loai": "phang", "ne": true, "diem": { "O": "0 0", "A": "O 150 5", "B": "O 30 5", "C": "O 30 2", "D": "O 150 2" }, "to": ["B(O)AD(-O)C"], "doan": "OA OB", "cung": "B(O)A C(O)D", "goc": [["AOB", "120°", 1]], "ben": { "O": "duoi" }, "chu": { "C": " ", "D": " " }, "cao": 140 }, "bang": "Phần quét được: $n/360 * pi(R^2 - r^2)$" },
+        { "xoa": true, "noi": "Chương này hay ra bài tự luận, nên thầy chỉ cách viết cho đủ điểm. Viết công thức trước, thay số sau, rồi mới bấm máy. Cuối cùng ghi đơn vị và câu trả lời.", "bang": "1. Viết công thức\n2. Thay số\n3. Tính, làm tròn đúng yêu cầu\n4. Kết luận, có đơn vị" },
+        { "xoa": true, "noi": "Lỗi mất điểm oan: làm tròn sớm quá. Tròn ở giữa chừng rồi nhân tiếp thì sai số phình ra. Cứ giữ pi tới bước cuối cùng hãy bấm.", "bang": "Giữ $pi$ tới **bước cuối** mới làm tròn\nĐộ dài: cm. Diện tích: cm²" },
+        { "dang": "mung", "xoa": true, "noi": "Vậy là em có đủ ba món: cung, quạt, vành khuyên. Cả ba đều từ hình tròn mà ra. Làm câu hỏi xong thì mình viết một bài thật đẹp vào vở nhé!", "bang": "Vành khuyên = hình tròn to **trừ** hình tròn nhỏ" }
+      ],
+      "ghi_nho": ["Diện tích hình vành khuyên: $~S = pi(R^2 - r^2)$, với $R$ là bán kính lớn, $r$ là bán kính nhỏ.", "**Bình phương trước, trừ sau**. $R^2 - r^2$ khác $(R - r)^2$.", "Giữ $pi$ tới bước cuối mới bấm máy và làm tròn. Diện tích thì đơn vị là cm², m²."],
+      "cau": [
+        { "id": "c1", "dang": "dien", "muc": 1, "tham": { "r": "1..9", "w": "1..6" }, "voi": ["r != 3", "r != 4", "w != r"], "de": "Tính diện tích hình vành khuyên có bán kính lớn {r+w} cm, bán kính nhỏ {r} cm. Viết đáp số theo $pi$.", "dt": "so pi*({r+w}^2-{r}^2)", "dap": "{(r+w)*(r+w)-r*r}", "don_vi": "$pi$ cm²", "goi_y": ["Lấy hình tròn to trừ hình tròn nhỏ.", "${r+w}^2 - {r}^2$ bằng bao nhiêu?"], "giai": ["$~S = pi({r+w}^2 - {r}^2) = pi({(r+w)*(r+w)} - {r*r}) = {(r+w)*(r+w)-r*r}pi$ (cm²)"] },
+        { "id": "c2", "dang": "chon", "muc": 1, "de": "Công thức nào tính diện tích hình vành khuyên có bán kính lớn $R$, bán kính nhỏ $r$?", "dung": "$~S = pi(R^2 - r^2)$", "nhieu": [{ "c": "$~S = pi(R - r)^2$", "vi": "Đó là diện tích hình tròn có bán kính $~R - r$." }, { "c": "$~S = 2pi(R - r)$", "vi": "Không có bình phương thì chỉ ra độ dài, không ra diện tích." }, { "c": "$~S = pi(R^2 + r^2)$", "vi": "Cái lỗ ở giữa phải bỏ đi, không phải cộng vào." }], "goi_y": ["Hình tròn to có diện tích $pi R^2$, cái lỗ có diện tích $pi r^2$."], "giai": ["$~S = pi R^2 - pi r^2 = pi(R^2 - r^2)$"],
+          "khac": [{ "de": "Hình nào có diện tích bằng $pi * 9^2 - pi * 5^2$?", "dung": "Hình vành khuyên có hai bán kính 9 và 5", "nhieu": [{ "c": "Hình tròn bán kính 4", "vi": "Hình tròn bán kính 4 có diện tích $16pi$, còn đây là $56pi$." }, { "c": "Hình vành khuyên có hai đường kính 9 và 5", "vi": "9 và 5 đứng ở chỗ bán kính trong công thức." }, { "c": "Hình vành khuyên có hai bán kính 81 và 25", "vi": "81 và 25 là bình phương của hai bán kính rồi." }], "goi_y": ["Hình tròn to bán kính 9 bỏ đi hình tròn nhỏ bán kính 5 thì còn hình gì?"], "giai": ["Lấy hình tròn bán kính 9 bỏ đi hình tròn đồng tâm bán kính 5 thì còn hình vành khuyên."] }] },
+        { "id": "c3", "dang": "dien", "muc": 2, "tham": { "a": "4|6|8|10|12", "b": "14|16|18|20|22|24|26|28|30" }, "voi": ["b - a > 5"], "de": "Một cái đĩa quay hình vành khuyên có đường kính ngoài {b} cm, đường kính lỗ giữa {a} cm. Tính diện tích mặt đĩa. Dùng phím $pi$, làm tròn đến hàng đơn vị.", "dt": "so pi*(({b}/2)^2-({a}/2)^2)", "dap": "{tron(pi*(b*b-a*a)/4; 0)}", "don_vi": "cm²", "goi_y": ["Đề cho đường kính. Chia đôi cả hai trước.", "$~S = pi({b/2}^2 - {a/2}^2)$"], "giai": ["Hai bán kính: ${b} : 2 = {b/2}$ (cm) và ${a} : 2 = {a/2}$ (cm)", "$~S = pi({b/2}^2 - {a/2}^2) = {(b*b-a*a)/4}pi ~= {tron(pi*(b*b-a*a)/4; 0)}$ (cm²)"] },
+        { "id": "c4", "dang": "ghep", "muc": 2, "de": "Ghép hai bán kính của hình vành khuyên với diện tích của nó", "dt": ["so pi*(3^2-1^2)", "so pi*(4^2-3^2)", "so pi*(5^2-4^2)", "so pi*(6^2-5^2)"], "cap": [["3 cm và 1 cm", "$8pi$ cm²"], ["4 cm và 3 cm", "$7pi$ cm²"], ["5 cm và 4 cm", "$9pi$ cm²"], ["6 cm và 5 cm", "$11pi$ cm²"]], "goi_y": ["Bình phương từng bán kính rồi mới trừ."], "giai": ["$3^2 - 1^2 = 8$, $4^2 - 3^2 = 7$, $5^2 - 4^2 = 9$, $6^2 - 5^2 = 11$"],
+          "khac": [{ "dt": ["so pi*(5^2-2^2)", "so pi*(6^2-3^2)", "so pi*(7^2-6^2)", "so pi*(8^2-7^2)"], "cap": [["5 cm và 2 cm", "$21pi$ cm²"], ["6 cm và 3 cm", "$27pi$ cm²"], ["7 cm và 6 cm", "$13pi$ cm²"], ["8 cm và 7 cm", "$15pi$ cm²"]], "goi_y": ["Bình phương từng bán kính rồi mới trừ."], "giai": ["$5^2 - 2^2 = 21$, $6^2 - 3^2 = 27$, $7^2 - 6^2 = 13$, $8^2 - 7^2 = 15$"] }] },
+        { "id": "c5", "dang": "tim-loi", "muc": 2, "khong_kiem": true, "de": "Tính diện tích hình vành khuyên có hai bán kính 9 cm và 6 cm. Tìm dòng sai trong bài của bạn Nam.", "dong": ["$~S = pi(9^2 - 6^2)$", "$~S = pi(9 - 6)^2 = 9pi$ (cm²)", "Đơn vị của diện tích là cm²"], "sai": 1, "sua": "$~S = pi(81 - 36) = 45pi$ (cm²)", "goi_y": ["$9^2 - 6^2$ có bằng $(9 - 6)^2$ không? Tính thử cả hai."], "giai": ["$9^2 - 6^2 = 81 - 36 = 45$, còn $(9 - 6)^2 = 9$. Hai số khác nhau.", "$~S = 45pi$ (cm²)"],
+          "khac": [{ "de": "Hình vành khuyên có hai **đường kính** 20 cm và 12 cm. Bạn Hà tính diện tích. Tìm dòng sai.", "dong": ["Hai bán kính là 20 cm và 12 cm", "Dùng công thức $~S = pi(R^2 - r^2)$", "Bình phương từng bán kính rồi mới trừ"], "sai": 0, "sua": "Hai bán kính là 10 cm và 6 cm", "goi_y": ["Đề cho bán kính hay đường kính?"], "giai": ["Chia đôi đường kính: hai bán kính là 10 cm và 6 cm.", "$~S = pi(10^2 - 6^2) = 64pi$ (cm²)"] }] },
+        { "id": "c6", "dang": "dien", "muc": 2, "tham": { "r": "2..12", "w": "1..3" }, "voi": ["r > 2*w", "r != 3", "r != 4"], "de": "Một bồn hoa tròn bán kính {r} m. Quanh bồn có lối đi rộng {w} m. Tính diện tích lối đi, viết đáp số theo $pi$.", "hinh": { "loai": "phang", "ne": true, "diem": { "O": "0 0", "A": "O 0 {r}", "B": "O 0 {r+w}" }, "tron": "OA OB", "to": ["(OB) (OA)"], "cham": "O", "dut": "OA", "doan": "AB", "do": { "OA": "{r} m" }, "chu": { "A": " ", "B": " ", "O": " " }, "cao": 115 }, "dt": "so pi*(({r}+{w})^2-{r}^2)", "dap": "{(r+w)*(r+w)-r*r}", "don_vi": "$pi$ m²", "goi_y": ["Lối đi là hình vành khuyên. Bán kính lớn bằng bao nhiêu?", "Bán kính lớn là ${r} + {w} = {r+w}$ (m)."], "giai": ["Bán kính lớn: ${r} + {w} = {r+w}$ (m)", "$~S = pi({r+w}^2 - {r}^2) = {(r+w)*(r+w)-r*r}pi$ (m²)"] },
+        { "id": "c7", "dang": "dien", "muc": 3, "tham": { "R": "45|50|55|60|65", "r": "10|15|20|25", "n": "100|110|130|140|150" }, "de": "Lưỡi gạt nước quét được phần kính tô màu: cách trục từ {r} cm tới {R} cm, góc quay ${n}°$. Tính diện tích phần kính ấy. Dùng phím $pi$, làm tròn đến hàng đơn vị.", "hinh": { "loai": "phang", "ne": true, "diem": { "O": "0 0", "A": "O 150 5", "B": "O 30 5", "C": "O 30 2", "D": "O 150 2" }, "to": ["B(O)AD(-O)C"], "dut": "OD OC", "doan": "DA CB", "cung": "B(O)A C(O)D", "chu": { "A": " ", "B": " ", "C": " ", "D": " ", "O": " " }, "cham": "O", "cao": 95 }, "dt": "so {n}/360*pi*({R}^2-{r}^2)", "dap": "{tron(n/360*pi*(R*R-r*r); 0)}", "don_vi": "cm²", "goi_y": ["Cả vành khuyên có diện tích $pi({R}^2 - {r}^2)$. Lưỡi gạt chỉ quét ${n}°$ thôi.", "Lấy diện tích vành khuyên nhân với $~{n}/360$."], "giai": ["Cả vành khuyên: $pi({R}^2 - {r}^2) = {R*R-r*r}pi$ (cm²)", "Phần quét được: ${n}/360 * {R*R-r*r}pi ~= {tron(n/360*pi*(R*R-r*r); 0)}$ (cm²)"] },
+        { "id": "c8", "dang": "chon", "muc": 3, "de": "Hai đường tròn đồng tâm, bán kính lớn gấp **đôi** bán kính nhỏ. Diện tích hình vành khuyên gấp mấy lần diện tích hình tròn nhỏ?", "dung": "3 lần", "nhieu": [{ "c": "2 lần", "vi": "Bán kính gấp đôi thì diện tích không chỉ gấp đôi, vì có bình phương." }, { "c": "4 lần", "vi": "Cả hình tròn lớn mới gấp 4 lần. Vành khuyên còn phải bỏ hình tròn nhỏ đi." }, { "c": "1 lần", "vi": "Em lấy hiệu hai bán kính. Phải bình phương từng bán kính rồi mới trừ." }], "goi_y": ["Gọi bán kính nhỏ là $r$ thì bán kính lớn là $2r$.", "$(2r)^2 = 4r^2$"], "giai": ["Bán kính nhỏ $r$, bán kính lớn $2r$.", "Vành khuyên: $pi((2r)^2 - r^2) = 3pi r^2$, gấp 3 lần $pi r^2$."],
+          "khac": [{ "de": "Hai đường tròn đồng tâm, bán kính lớn gấp **ba** bán kính nhỏ. Diện tích hình vành khuyên gấp mấy lần diện tích hình tròn nhỏ?", "dung": "8 lần", "nhieu": [{ "c": "3 lần", "vi": "Bán kính gấp ba thì diện tích không chỉ gấp ba, vì có bình phương." }, { "c": "9 lần", "vi": "Cả hình tròn lớn mới gấp 9 lần. Vành khuyên còn phải bỏ hình tròn nhỏ đi." }, { "c": "4 lần", "vi": "Em trừ hai bán kính rồi bình phương. Phải bình phương trước, trừ sau." }], "goi_y": ["Gọi bán kính nhỏ là $r$ thì bán kính lớn là $3r$.", "$(3r)^2 = 9r^2$"], "giai": ["Bán kính nhỏ $r$, bán kính lớn $3r$.", "Vành khuyên: $pi((3r)^2 - r^2) = 8pi r^2$, gấp 8 lần $pi r^2$."] }] }
+      ],
+      "viet": {
+        "toan": true,
+        "phan": [
+          {
+            "ten": "Lời giải",
+            "khung": [
+              {
+                "ten": "Độ dài cung",
+                "viec": "Viết công thức, thay số, giữ $pi$ rồi mới bấm máy.",
+                "dau": "Độ dài cung là $~l = n/180 * pi R = ...$"
+              },
+              {
+                "ten": "Diện tích",
+                "viec": "Viết công thức, thay số, giữ $pi$ rồi mới bấm máy.",
+                "dau": "Diện tích là $~S = n/360 * pi R^2 = ...$"
+              },
+              {
+                "ten": "Kết luận",
+                "viec": "Trả lời cả hai câu hỏi của đề, có đơn vị.",
+                "dau": "Vậy ..."
+              }
+            ],
+            "goi_y": [
+              "Tìm trong đề: đâu là $n$, đâu là $R$.",
+              "Độ dài chia 180, diện tích chia 360.",
+              "Làm tròn đúng chỗ đề bảo, ở bước cuối."
+            ]
+          }
+        ],
+        "soat": [
+          "Em đã viết **công thức** trước khi thay số",
+          "Độ dài ghi m hoặc cm, diện tích ghi m² hoặc cm²",
+          "Em đã làm tròn đúng yêu cầu của đề",
+          "Bài có câu \"Vậy ...\" ở cuối"
+        ],
+        "muc": [
+          {
+            "ten": "Độ dài cung",
+            "diem": 1,
+            "dat": "Có công thức, thay số đúng và ra đúng kết quả theo $pi$. Con không ghi dòng công thức mà thay số thẳng, đúng cả, vẫn cho đủ. Đúng cách mà nhầm một phép tính thì cho một nửa.",
+            "chua": "Dùng sai công thức, hoặc chỉ ghi đáp số.",
+            "khen": "Con tính đúng độ dài cung.",
+            "sua": "Con xem lại công thức độ dài cung, nhớ chia cho 180 và dùng bán kính.",
+            "sua_ngan": "phần độ dài cung"
+          },
+          {
+            "ten": "Diện tích",
+            "diem": 1,
+            "dat": "Có công thức, thay số đúng và ra đúng kết quả theo $pi$. Con dùng cách lấy độ dài cung nhân bán kính rồi chia đôi cũng đúng. Đúng cách mà nhầm một phép tính thì cho một nửa.",
+            "chua": "Dùng sai công thức, hoặc chỉ ghi đáp số.",
+            "khen": "Con tính đúng diện tích.",
+            "sua": "Con xem lại công thức diện tích, nhớ chia cho 360 và bình phương bán kính.",
+            "sua_ngan": "phần diện tích"
+          },
+          {
+            "ten": "Làm tròn và đơn vị",
+            "diem": 0.5,
+            "dat": "Làm tròn đúng chỗ đề bảo, độ dài và diện tích đều ghi đúng đơn vị. Phần trên tính sai mà làm tròn đúng số của con thì vẫn được điểm.",
+            "chua": "Quên làm tròn, làm tròn sai, hoặc ghi nhầm đơn vị độ dài với diện tích.",
+            "khen": "Con làm tròn và ghi đơn vị cẩn thận.",
+            "sua": "Con xem lại đề bảo làm tròn tới đâu, và ghi đúng đơn vị cho từng câu.",
+            "sua_ngan": "chỗ làm tròn và đơn vị"
+          },
+          {
+            "ten": "Trình bày",
+            "diem": 0.5,
+            "dat": "Mỗi bước một dòng, có câu \"Vậy\" trả lời đủ hai câu hỏi.",
+            "chua": "Viết dồn một dòng, hoặc không có câu trả lời.",
+            "khen": "Bài con trình bày gọn gàng, có câu trả lời.",
+            "sua": "Con viết mỗi bước xuống một dòng và thêm câu \"Vậy\" ở cuối.",
+            "sua_ngan": "cách trình bày"
+          }
+        ],
+        "uu_tien": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "de": [
+          {
+            "hoi": "Vòi tưới cây",
+            "doc": "Một vòi tưới phun xa 9 m và xoay được góc $80°$. Tính độ dài cung mà tia nước vạch ra ở mép ngoài, và diện tích mảnh đất được tưới. Dùng phím $pi$, làm tròn đến chữ số thập phân thứ nhất.",
+            "phe": [
+              {
+                "ten": "Bài giải",
+                "mau": [
+                  [
+                    "Độ dài cung là\n$~l = 80/180 * pi * 9 = 4pi ~= 12,6$ (m).",
+                    "Mảnh đất là hình quạt $80°$, bán kính 9 m, có diện tích là\n$~S = 80/360 * pi * 9^2 = 18pi ~= 56,5$ (m²).",
+                    "Vậy cung ở mép ngoài dài khoảng 12,6 m, mảnh đất rộng khoảng 56,5 m²."
+                  ]
+                ]
+              }
+            ]
+          },
+          {
+            "hoi": "Cần gạt nước",
+            "doc": "Một cần gạt nước dài 45 cm, mỗi lượt quay góc $140°$. Coi lưỡi gạt dài bằng cả cần. Tính độ dài đường đi của đầu cần trong một lượt, và diện tích phần kính được quét. Dùng phím $pi$, làm tròn đến hàng đơn vị.",
+            "phe": [
+              {
+                "ten": "Bài giải",
+                "mau": [
+                  [
+                    "Đầu cần vạch ra cung $140°$, bán kính 45 cm, dài\n$~l = 140/180 * pi * 45 = 35pi ~= 110$ (cm).",
+                    "Phần kính được quét là hình quạt $140°$, bán kính 45 cm, có diện tích là\n$~S = 140/360 * pi * 45^2 = 787,5pi ~= 2474$ (cm²).",
+                    "Vậy đầu cần đi được khoảng 110 cm, phần kính được quét rộng khoảng 2474 cm²."
+                  ]
+                ]
+              }
+            ]
+          },
+          {
+            "hoi": "Miếng bìa làm nón",
+            "doc": "Bạn Hà cắt một miếng bìa hình quạt có góc $150°$, bán kính 24 cm để làm nón giấy. Tính độ dài cung của miếng bìa và diện tích miếng bìa. Dùng phím $pi$, làm tròn đến chữ số thập phân thứ nhất.",
+            "phe": [
+              {
+                "ten": "Bài giải",
+                "mau": [
+                  [
+                    "Độ dài cung là\n$~l = 150/180 * pi * 24 = 20pi ~= 62,8$ (cm).",
+                    "Diện tích miếng bìa là\n$~S = 150/360 * pi * 24^2 = 240pi ~= 754,0$ (cm²).",
+                    "Vậy cung dài khoảng 62,8 cm, miếng bìa có diện tích khoảng 754,0 cm²."
+                  ]
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    }
+  ]
+}

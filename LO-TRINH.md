@@ -520,15 +520,20 @@ Anh mới chốt làm thử đợt 1. Ba đợt sau là dự kiến: xong đợt
 
 Việc của phiên điều hành:
 
-1. Trước khi mở phiên nào: `git status` phải sạch, `main` trên máy bằng bản trên GitHub. Bản sao chỉ có những gì đã commit.
+1. Trước khi mở phiên nào: `git status` phải sạch, núi 1 đã nằm trong `main`. Bản sao chỉ có những gì đã commit, và tạo từ `main` trên máy này chứ không lấy từ GitHub, vì sổ trên máy có thể mới hơn. Mở xong thì xem bản sao có đúng commit mới nhất của `main` không.
 2. Mở ba phiên, mỗi phiên một núi, một worktree riêng tạo từ `main`. Chia sẵn chuyện mở bài cho từng núi, kẻo ba núi kể trùng nhau.
 3. Trong lúc ba phiên làm, phiên điều hành không soạn bài, không sửa mã. Ghi giờ bắt đầu, giờ xong của từng núi, giờ gộp, lần nào hết hạn mức, để so với làm lần lượt (bốn núi Tiếng Anh gần nhất: 2 đến 3,5 giờ một núi).
-4. Gộp từng núi một, lần lượt 2, 3, 7. Gộp xong núi nào thì `kiem-tra.js` hết lỗi rồi mới gộp núi kế. Chỗ hay vướng: `muc-luc.json` (xếp đúng thứ tự núi), `kiem-tra.js`, `cong-thuc.js`, `hinh-ve.js`, `giao-dien.css`, và sổ tiếng `am-thanh/toan.json`. Sổ tiếng thì lấy đủ phần `loi` của cả hai bên, đừng chọn một bên: `tao-giong.py` xoá mọi file tiếng không có tên trong sổ rồi đọc lại từ đầu.
-5. Gộp đủ thì thử chung: `tao-giong.py` cho các chặng mới (phải báo cần đọc 0 câu), `kiem-tra.js`, `chay.mjs` mọi chặng và bài thi của ba núi, `chay.mjs --app`, `thi.mjs`. Ghi sổ, commit, mời anh xem, anh đồng ý mới đẩy lên, một lần cho cả đợt.
+4. Núi nào chưa rà đủ hai vòng như dưới đây, hoặc báo cáo chưa kể kết quả rà, thì trả lại phiên ấy, chưa gộp. Gộp từng núi một, lần lượt 2, 3, 7. Gộp xong núi nào thì `kiem-tra.js` hết lỗi rồi mới gộp núi kế. Chỗ hay vướng: `muc-luc.json` (xếp đúng thứ tự núi), `kiem-tra.js`, `cong-thuc.js`, `hinh-ve.js`, `giao-dien.css`, và sổ tiếng `am-thanh/toan.json`. Sổ tiếng thì lấy đủ phần `loi` của cả hai bên, đừng chọn một bên: `tao-giong.py` xoá mọi file tiếng không có tên trong sổ rồi đọc lại từ đầu.
+5. Gộp đủ thì thử chung: `tao-giong.py` cho các chặng mới (phải báo cần đọc 0 câu), `kiem-tra.js`, `chay.mjs` mọi chặng và bài thi của ba núi, `chay.mjs --app`, `thi.mjs`. Rồi giao cho một Opus chưa đụng tới núi nào trong đợt làm thử như học sinh: mỗi núi một đề thi trọn vẹn và hai chặng bất kì. Ghi sổ, commit, mời anh xem, anh đồng ý mới đẩy lên, một lần cho cả đợt.
 
 Lời dặn cho mỗi phiên soạn:
 
-- Làm bước 1 đến 8 ở CLAUDE.md mục 4 cho đúng núi của mình, kể cả giao cho một Opus khác rà. Chỉ làm trong worktree của mình, commit trên nhánh của mình, không gộp, không đẩy lên, không sửa gì ở thư mục chính.
+- Làm bước 1 đến 8 ở CLAUDE.md mục 4 cho đúng núi của mình. Chỉ làm trong worktree của mình, commit trên nhánh của mình, không gộp, không đẩy lên, không sửa gì ở thư mục chính.
+- **Rà độc lập hai vòng, không được bỏ, không được rút ngắn cho kịp phiên khác.** Rà khi đã đủ mọi chặng, bài viết vở và bài thi, trước khi tạo tiếng. Người rà là Opus, mức suy nghĩ cao, chưa tham gia soạn, chỉ đọc và báo, không sửa file.
+  - Vòng 1: xuất cả núi ra chữ bằng `ban-doc.mjs` và `ra-de.mjs`, giao cho ba người cùng lúc, chia đều các chặng, người cuối thêm bài thi. Lời giao theo mẫu ở NUI-TIENG-ANH.md mục 5, đổi phần Tiếng Anh thành Toán. Mỗi người tự giải từng câu, từng bản thay trước khi nhìn đáp án, rồi tìm: đáp án sai, câu có hai đáp án đúng, thiếu điều kiện, thiếu nghiệm, lời giải nhảy bước, hỏi thứ chưa dạy, số không hợp đời thật, lời giảng nói sai kiến thức hay khác sách. Bài viết vở thì giải lại cả đề, soát bài giải mẫu và thang điểm.
+  - Phiên soạn tự kiểm từng chỗ được báo rồi sửa, vì người rà cũng có lúc sai.
+  - Vòng 2: giao cho một Opus mới, không cho xem báo cáo vòng 1, rà lại mọi chỗ đã sửa, các chặng trọng tâm và bài thi. Còn đáp án sai hay câu hai đáp án thì sửa rồi rà lại chặng ấy, tới khi hết.
+  - Báo cáo cuối kể: mỗi vòng rà bao nhiêu câu, tìm ra bao nhiêu lỗi theo từng mức, đã sửa gì, chỗ nào không sửa và vì sao.
 - Không sửa các file sổ `.md`. Điều cần ghi (chuyện đã dùng, ký hiệu và loại hình mới viết thế nào, chỗ nhờ anh nghe, chỗ đã vấp) thì viết trong báo cáo cuối, phiên điều hành ghi vào sổ.
 - Mã soát riêng của núi để ở một file riêng như `cong-cu/kiem-tra-he.mjs` của núi 1, `kiem-tra.js` chỉ gọi vào, cho dễ gộp. Hàm `tinh` trong `cong-thuc.js` để riêng núi 3 sửa.
 - Máy có 15 GB bộ nhớ, ba phiên dùng chung: cả máy nhiều nhất hai lệnh `chay.mjs` và một lệnh `tao-giong.py` cùng lúc. Trước khi chạy thì xem phiên khác có đang chạy không, có thì đợi.

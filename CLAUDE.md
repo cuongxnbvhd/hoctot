@@ -52,7 +52,7 @@ Phiên sau cứ theo, không hỏi lại, không tự đổi. Anh chốt thêm �
 - Đợi núi 1 xong hết rồi thử ba phiên làm ba núi cùng lúc: núi 2, 3 và 7. Anh mở một phiên mới để điều hành ba phiên ấy (29/12/2026). Cách làm ở LO-TRINH.md mục "Toán 9", phần "Ba núi cùng lúc".
 - Phần tự luận: cháu viết vở, bố mẹ chấm theo đáp án và thang điểm soạn sẵn, cả năm 29 bài (29/12/2026).
 - Bố mẹ có nút Mở sớm bài kiểm tra; tấm chọn núi chia "Lớp 6 đến 8" và "Lớp 9"; cháu dùng máy tính cầm tay thật (29/12/2026).
-- Soạn xong một núi thì giao cho một Opus khác rà độc lập (29/12/2026).
+- Soạn xong một núi thì giao cho một Opus khác rà độc lập. Làm nhiều núi cùng lúc thì núi nào cũng vẫn phải rà độc lập thật kỹ: làm nhiều hơn, nhanh hơn nhưng chất lượng phải đảm bảo (29/12/2026).
 
 **Môn Văn**
 - App chỉ cho cháu trong nhà học, không chia sẻ. Dùng cả bài của tác giả còn bản quyền, ghi rõ tên bài, tên tác giả, để cháu gặp được nhiều tác giả (26/12/2026).

@@ -1,6 +1,6 @@
 {
 "giong": "Hải Đăng",
-"nhip": 0.624,
+"nhip": 0.628,
 "loi": {
 "Bằng nhau chằn chặn! Ba phần tư với sáu phần tám, nhìn thì khác, mà hoá ra vẫn là từng ấy bánh.": {
 "f": "toan/54bd8271e8.mp3",
@@ -27053,6 +27053,3881 @@
 [
 18,
 4.77
+]
+]
+},
+"Chào em! Giờ ra chơi, Nam ném bóng rổ. Ném gần được hai điểm, ném xa được ba điểm. Nam khoe được mười ba điểm. Đố em, Nam ném trúng mấy quả mỗi loại?": {
+"f": "toan/61a7f14deb.mp3",
+"d": 9.38,
+"m": [
+[
+2,
+1.05
+],
+[
+9,
+3.01
+],
+[
+19,
+4.56
+],
+[
+25,
+6.16
+]
+]
+},
+"Có bạn đoán năm quả gần, một quả xa. Mười cộng ba, đúng mười ba. Bạn khác đoán hai quả gần, ba quả xa. Bốn cộng chín, cũng đúng luôn!": {
+"f": "toan/4416eb31cc.mp3",
+"d": 7.68,
+"m": [
+[
+9,
+2.46
+],
+[
+15,
+4.36
+]
+]
+},
+"Lạ chưa, một câu đố mà hai đáp án. Tại vì có tới hai điều mình chưa biết. Thế thì đặt hai chữ: x quả ném gần, y quả ném xa.": {
+"f": "toan/f5a07ac121.mp3",
+"d": 7.01,
+"m": [
+[
+9,
+2.38
+],
+[
+18,
+4.37
+]
+]
+},
+"Dịch câu đố ra: hai x cộng ba y bằng mười ba. Có hai ẩn, ẩn nào cũng đứng riêng, không có mũ, nên gọi là phương trình bậc nhất hai ẩn.": {
+"f": "toan/08c6c1def4.mp3",
+"d": 8.06,
+"m": [
+[
+12,
+2.78
+]
+]
+},
+"Dạng chung là a x cộng b y bằng c. Một trong hai số a, b có thể bằng không, nhưng cả hai cùng bằng không thì chẳng còn ẩn nào nữa.": {
+"f": "toan/8afde805ac.mp3",
+"d": 8.76,
+"m": [
+[
+10,
+2.77
+]
+]
+},
+"Em nhận mặt thử xem. Trong ba phương trình này, đâu là phương trình bậc nhất hai ẩn?": {
+"f": "toan/bd3fd7e763.mp3",
+"d": 4.24,
+"m": [
+[
+5,
+1.74
+]
+]
+},
+"Đúng rồi! Mỗi ẩn đứng riêng một chỗ, gọn gàng. Số b ở đây là âm hai, số âm cũng được em nhé.": {
+"f": "toan/656869d542.mp3",
+"d": 5.78,
+"m": [
+[
+2,
+0.99
+],
+[
+10,
+2.96
+]
+]
+},
+"Phải rồi, chính là phương trình ở giữa. Mỗi ẩn đứng riêng, không mũ, không nhân với nhau.": {
+"f": "toan/b6d361be62.mp3",
+"d": 4.19,
+"m": [
+[
+8,
+2.13
+]
+]
+},
+"Em nhìn kỹ chữ x xem, trên đầu nó có mũ hai kìa. Đã có mũ hai thì không còn là bậc nhất nữa. Em chọn lại nhé.": {
+"f": "toan/dcb84ade26.mp3",
+"d": 7.0,
+"m": [
+[
+13,
+3.61
+],
+[
+24,
+6.16
+]
+]
+},
+"Ở đây x và y lại nhân với nhau. Bậc nhất thì mỗi ẩn phải đứng riêng một chỗ. Em chọn lại nhé.": {
+"f": "toan/764ba129f3.mp3",
+"d": 5.42,
+"m": [
+[
+9,
+2.22
+],
+[
+19,
+4.5
+]
+]
+},
+"Giờ nói về nghiệm. Một ẩn thì nghiệm là một số. Hai ẩn thì nghiệm phải là một cặp số: x viết trước, y viết sau, nằm trong ngoặc.": {
+"f": "toan/44d988c813.mp3",
+"d": 6.9,
+"m": [
+[
+4,
+1.32
+],
+[
+11,
+2.96
+]
+]
+},
+"Muốn biết một cặp số có phải nghiệm không, em thay số đứng trước vào x, số đứng sau vào y. Hai vế bằng nhau là đúng. Ta thử tám và âm một.": {
+"f": "toan/8bf8592217.mp3",
+"d": 8.8,
+"m": [
+[
+21,
+5.66
+],
+[
+27,
+7.61
+]
+]
+},
+"Đúng là nghiệm rồi! Còn cặp một, năm thì sao? Hai cộng mười lăm bằng mười bảy, không phải mười ba. Đổi chỗ hai số là hỏng ngay, nên em để ý thứ tự.": {
+"f": "toan/ae32d17963.mp3",
+"d": 8.88,
+"m": [
+[
+4,
+1.29
+],
+[
+10,
+3.55
+],
+[
+21,
+6.25
+]
+]
+},
+"Đến lượt em. Cặp số nào là nghiệm của phương trình x trừ hai y bằng bốn? Em thay từng cặp vào mà thử.": {
+"f": "toan/9f8e7a1c07.mp3",
+"d": 5.47,
+"m": [
+[
+3,
+1.17
+],
+[
+17,
+4.16
+]
+]
+},
+"Chuẩn! Sáu trừ hai bằng bốn. Em thử bằng số thật, thế là không lo nhầm.": {
+"f": "toan/da6cf0d0de.mp3",
+"d": 4.76,
+"m": [
+[
+1,
+0.78
+],
+[
+6,
+2.35
+]
+]
+},
+"Được rồi, sáu và một! Cứ thay số vào là biết ngay, khỏi phải đoán.": {
+"f": "toan/7a741512c3.mp3",
+"d": 3.89,
+"m": [
+[
+5,
+1.71
+]
+]
+},
+"Em gần tới rồi, nhưng hai số đang ngược chỗ. Số đứng trước phải thay vào x cơ. Em chọn lại nhé.": {
+"f": "toan/1b3d9610f9.mp3",
+"d": 5.8,
+"m": [
+[
+10,
+3.16
+],
+[
+18,
+5.06
+]
+]
+},
+"Em thay thử xem: bốn trừ hai nhân một, còn có hai thôi, chưa tới bốn. Em chọn lại nhé.": {
+"f": "toan/a4ccc9f48d.mp3",
+"d": 5.25,
+"m": [
+[
+16,
+4.4
+]
+]
+},
+"Thêm một mẹo nữa: biết x là tìm ra y. Cho x bằng mười, thì mười trừ hai y bằng bốn. Hai y bằng sáu, y bằng ba. Lại thêm một nghiệm.": {
+"f": "toan/9c958b4f57.mp3",
+"d": 7.82,
+"m": [
+[
+10,
+2.68
+],
+[
+21,
+5.26
+],
+[
+28,
+7.06
+]
+]
+},
+"Cứ cho x một số, là có ngay y đi kèm. Vậy phương trình bậc nhất hai ẩn có vô số nghiệm. Kể sao cho hết? Bài sau có cách, giờ mình làm vài câu đã nhé!": {
+"f": "toan/c7f59c43a0.mp3",
+"d": 9.98,
+"m": [
+[
+11,
+3.17
+],
+[
+22,
+5.91
+],
+[
+26,
+7.21
+]
+]
+},
+"Chào em! Thầy có sợi dây dài năm mét, muốn cắt làm hai khúc. Khúc đầu x mét, khúc sau y mét. Khúc đầu hai mét, thì khúc sau mấy mét?": {
+"f": "toan/8e0b374a43.mp3",
+"d": 9.33,
+"m": [
+[
+2,
+1.19
+],
+[
+14,
+4.66
+],
+[
+22,
+7.04
+]
+]
+},
+"Ba mét. Cắt chỗ khác lại ra cặp số khác, lẻ nửa mét cũng được. Cứ ngồi kể từng cặp một, thì kể đến mai cũng chưa hết.": {
+"f": "toan/a0f3953c59.mp3",
+"d": 7.61,
+"m": [
+[
+2,
+1.13
+],
+[
+15,
+4.65
+]
+]
+},
+"Vậy thầy không kể nữa, thầy viết công thức. Khúc sau bằng năm trừ khúc đầu. Có x là có ngay y.": {
+"f": "toan/178a469878.mp3",
+"d": 5.3,
+"m": [
+[
+9,
+2.3
+],
+[
+16,
+4.2
+]
+]
+},
+"Thế là mọi nghiệm nằm gọn trong một dòng. Số đứng trước là x, tuỳ em chọn. Số đứng sau là năm trừ x.": {
+"f": "toan/71fd8c087c.mp3",
+"d": 6.24,
+"m": [
+[
+9,
+2.22
+],
+[
+17,
+4.91
+]
+]
+},
+"Bài khác cũng làm vậy: để y đứng một mình. Hai x trừ y bằng một. Chuyển y sang phải, chuyển một sang trái, là xong.": {
+"f": "toan/de909644b9.mp3",
+"d": 5.96,
+"m": [
+[
+10,
+2.45
+],
+[
+16,
+3.87
+]
+]
+},
+"Em nhìn dòng này có thấy quen không? y bằng hai x trừ một. Hồi lớp tám em gặp nó ở bài nào nhỉ?": {
+"f": "toan/de3cc43571.mp3",
+"d": 5.47,
+"m": [
+[
+8,
+1.96
+],
+[
+14,
+3.79
+]
+]
+},
+"Hàm số bậc nhất, và đồ thị của nó là một đường thẳng! Mỗi nghiệm là một điểm trên đường này. Vô số nghiệm, mà vẽ ra chỉ là một nét thước.": {
+"f": "toan/c9fc4b6c8a.mp3",
+"d": 8.6,
+"m": [
+[
+13,
+3.73
+],
+[
+21,
+5.83
+]
+]
+},
+"Vẽ thì chỉ cần hai nghiệm. Dễ nhất là cho x bằng không, rồi cho y bằng không. Với x cộng hai y bằng bốn, em được hai điểm này.": {
+"f": "toan/4b1002a7e4.mp3",
+"d": 8.17,
+"m": [
+[
+6,
+1.92
+],
+[
+18,
+5.4
+]
+]
+},
+"Chấm hai điểm, đặt thước, kẻ một đường qua chúng. Muốn chắc ăn thì thử thêm một điểm: x bằng hai, y bằng một, nằm đúng trên đường kẻ.": {
+"f": "toan/b533e83b77.mp3",
+"d": 7.34,
+"m": [
+[
+10,
+3.3
+]
+]
+},
+"Có hai trường hợp trông lạ mắt. Số trước x bằng không, thì chỉ còn y bằng ba, x tuỳ ý. Đường này nằm ngang.": {
+"f": "toan/9b92098a35.mp3",
+"d": 6.05,
+"m": [
+[
+7,
+1.79
+],
+[
+21,
+4.33
+]
+]
+},
+"Còn khi số trước y bằng không, thì chỉ còn hai x bằng bốn. x luôn bằng hai, y tuỳ ý. Đường này dựng đứng như cái cột.": {
+"f": "toan/f60ad033a2.mp3",
+"d": 6.93,
+"m": [
+[
+14,
+3.52
+],
+[
+21,
+5.51
+]
+]
+},
+"Đến lượt em. Phương trình ba x cộng y bằng bảy, viết gọn mọi nghiệm thế nào? Em để y đứng một mình trước đã.": {
+"f": "toan/c34efe2a1b.mp3",
+"d": 6.25,
+"m": [
+[
+3,
+1.18
+],
+[
+17,
+4.66
+]
+]
+},
+"Chính xác! Chuyển ba x sang phải thì đổi dấu. Một dòng của em gói được vô số nghiệm đấy.": {
+"f": "toan/a3da81e979.mp3",
+"d": 5.05,
+"m": [
+[
+2,
+1.09
+],
+[
+10,
+3.24
+]
+]
+},
+"Ra rồi, bảy trừ ba x! Cứ chuyển vế là đổi dấu, nhớ thế là không sai.": {
+"f": "toan/fefe592ce0.mp3",
+"d": 4.03,
+"m": [
+[
+6,
+1.78
+]
+]
+},
+"Em đổi dấu cả hai số mất rồi. Số bảy đang ở vế phải, nó có phải chuyển đi đâu. Em chọn lại nhé.": {
+"f": "toan/812a5d4dc0.mp3",
+"d": 5.56,
+"m": [
+[
+8,
+2.08
+],
+[
+20,
+4.76
+]
+]
+},
+"Ba x chuyển từ trái sang phải, thì dấu của nó phải thế nào? Em chọn lại nhé.": {
+"f": "toan/7378451f13.mp3",
+"d": 4.74,
+"m": [
+[
+14,
+3.9
+]
+]
+},
+"Từ kể từng cặp số, giờ em viết được hết, còn vẽ được cả ra giấy. Em giỏi lắm! Mình vào làm bài nhé.": {
+"f": "toan/a3e0a0c26e.mp3",
+"d": 5.53,
+"m": [
+[
+16,
+3.4
+],
+[
+19,
+4.43
+]
+]
+},
+"Chào em! Minh quên mã ổ khoá xe đạp. Mã chỉ có hai số. Minh nhớ mỗi một điều: số đầu cộng số sau bằng chín. Đố em, mã là gì?": {
+"f": "toan/6f6f630997.mp3",
+"d": 8.31,
+"m": [
+[
+2,
+1.03
+],
+[
+9,
+3.03
+],
+[
+14,
+4.77
+]
+]
+},
+"Nhiều quá phải không? Một và tám, hai và bảy, ba và sáu. Chỉ một manh mối thì cả chục mã đều hợp, Minh bấm mỏi cả tay.": {
+"f": "toan/d1a6308520.mp3",
+"d": 7.13,
+"m": [
+[
+13,
+3.73
+]
+]
+},
+"May quá, Minh nhớ thêm: số đầu lớn hơn số sau năm đơn vị. Giờ có hai manh mối, mã đúng phải hợp với cả hai.": {
+"f": "toan/febfebd221.mp3",
+"d": 6.39,
+"m": [
+[
+14,
+4.22
+]
+]
+},
+"Bảy và hai! Bảy cộng hai bằng chín, bảy trừ hai bằng năm. Cả hai manh mối đều khớp. Tách một cái, khoá mở.": {
+"f": "toan/14fcb21e1e.mp3",
+"d": 6.24,
+"m": [
+[
+3,
+1.22
+],
+[
+13,
+3.75
+],
+[
+19,
+5.2
+]
+]
+},
+"Hai phương trình phải đúng cùng một lúc, nên mình viết chung trong một dấu ngoặc nhọn. Đó là hệ hai phương trình bậc nhất hai ẩn.": {
+"f": "toan/ca0c59ff5b.mp3",
+"d": 6.59,
+"m": [
+[
+17,
+4.59
+]
+]
+},
+"Nghiệm của hệ là cặp số chung: nó là nghiệm của dòng trên, và cũng là nghiệm của dòng dưới. Thiếu một dòng là không được.": {
+"f": "toan/9959bafa00.mp3",
+"d": 6.75,
+"m": [
+[
+20,
+5.61
+]
+]
+},
+"Thầy thử một hệ khác, với cặp một, hai. Dòng trên: hai cộng hai bằng bốn, đúng rồi. Theo em, thầy kết luận luôn được chưa?": {
+"f": "toan/4d6bfcc485.mp3",
+"d": 7.1,
+"m": [
+[
+9,
+2.66
+],
+[
+18,
+5.55
+]
+]
+},
+"Chưa được đâu! Còn phải thử dòng dưới. Một trừ hai bằng âm một, không phải một. Hỏng một dòng là không phải nghiệm của hệ.": {
+"f": "toan/d26adefefd.mp3",
+"d": 6.93,
+"m": [
+[
+3,
+1.11
+],
+[
+8,
+2.72
+],
+[
+17,
+5.21
+]
+]
+},
+"Đến lượt em. Cặp số nào là nghiệm của hệ này? Nhớ thử đủ hai dòng nhé.": {
+"f": "toan/dce9203286.mp3",
+"d": 4.32,
+"m": [
+[
+3,
+1.36
+],
+[
+11,
+3.18
+]
+]
+},
+"Đúng rồi! Ba cộng bốn bằng bảy, chín trừ hai cũng bằng bảy. Em thử đủ cả hai dòng, rất cẩn thận.": {
+"f": "toan/9d582ab8aa.mp3",
+"d": 5.59,
+"m": [
+[
+2,
+1.12
+],
+[
+13,
+3.8
+]
+]
+},
+"Ra rồi, ba và hai! Lần này cả hai dòng đều khớp.": {
+"f": "toan/ffe7aa5c2e.mp3",
+"d": 3.05,
+"m": [
+[
+5,
+1.82
+]
+]
+},
+"Dòng trên thì khớp thật. Nhưng em thử nốt dòng dưới xem: ba nhân một, trừ ba, có ra bảy không? Em chọn lại nhé.": {
+"f": "toan/b247b37642.mp3",
+"d": 7.45,
+"m": [
+[
+5,
+1.62
+],
+[
+21,
+6.63
+]
+]
+},
+"Dòng dưới khớp rồi đấy. Còn dòng trên, hai cộng hai lần âm một bằng mấy? Em chọn lại nhé.": {
+"f": "toan/d46e4ef0f7.mp3",
+"d": 5.34,
+"m": [
+[
+5,
+1.53
+],
+[
+16,
+4.39
+]
+]
+},
+"Thầy dặn này: thử hệ là thử hai lần. Nhiều bạn thấy dòng đầu đúng là khoanh luôn, rồi mất điểm oan. Còn dòng đầu đã sai thì loại ngay, khỏi thử tiếp.": {
+"f": "toan/7441c71276.mp3",
+"d": 8.76,
+"m": [
+[
+9,
+2.38
+],
+[
+22,
+6.11
+]
+]
+},
+"Vậy là đưa cặp số nào, em cũng biết nó có phải nghiệm của hệ không. Kĩ năng này để dò lại bài suốt cả năm đấy. Mình vào làm bài nhé!": {
+"f": "toan/adba590c0a.mp3",
+"d": 7.57,
+"m": [
+[
+16,
+4.05
+],
+[
+27,
+6.67
+]
+]
+},
+"Chào em! Nam đi trên con đường màu cam, Hà đi trên con đường màu xanh. Hai bạn hẹn gặp ở chỗ nào, để chẳng ai phải rời đường của mình?": {
+"f": "toan/89c08a8575.mp3",
+"d": 7.64,
+"m": [
+[
+16,
+4.39
+]
+]
+},
+"Đúng ngay chỗ hai con đường cắt nhau. Cả mặt phẳng rộng thế, mà chỉ một điểm ấy nằm trên cả hai đường.": {
+"f": "toan/1a3676d7f9.mp3",
+"d": 5.5,
+"m": [
+[
+8,
+2.13
+]
+]
+},
+"Giờ nhớ lại nhé: mỗi phương trình hai ẩn là một đường thẳng. Hệ có hai phương trình, vậy là có hai đường thẳng.": {
+"f": "toan/c6596d2684.mp3",
+"d": 6.23,
+"m": [
+[
+13,
+3.79
+]
+]
+},
+"Nghiệm của hệ phải đúng cả hai dòng, nghĩa là điểm ấy nằm trên cả hai đường. Chính là chỗ gặp nhau lúc nãy! Nhìn hình, thầy đọc được ba và hai.": {
+"f": "toan/46cf6a556d.mp3",
+"d": 8.44,
+"m": [
+[
+17,
+4.35
+],
+[
+24,
+6.29
+]
+]
+},
+"Mắt nhìn hình có khi lệch, nên thầy thử lại cho chắc. Ba trừ hai bằng một, ba cộng hai bằng năm. Khớp cả hai dòng.": {
+"f": "toan/46e61f971c.mp3",
+"d": 6.98,
+"m": [
+[
+12,
+3.2
+],
+[
+22,
+6.08
+]
+]
+},
+"Nhưng hai đường thẳng đâu phải lúc nào cũng cắt nhau. Em nghĩ xem, chúng còn có thể nằm với nhau kiểu gì nữa?": {
+"f": "toan/c986edc108.mp3",
+"d": 5.69,
+"m": [
+[
+11,
+2.79
+]
+]
+},
+"Kiểu thứ hai là song song. Hai đường chạy mãi mà không gặp nhau. Không có điểm chung, thì hệ vô nghiệm.": {
+"f": "toan/974e99c2da.mp3",
+"d": 5.58,
+"m": [
+[
+6,
+1.85
+],
+[
+14,
+3.99
+]
+]
+},
+"Kiểu thứ ba là trùng nhau, hai đường nằm khít lên nhau. Điểm nào của đường này cũng là của đường kia, nên hệ có vô số nghiệm.": {
+"f": "toan/0094855529.mp3",
+"d": 7.01,
+"m": [
+[
+12,
+3.33
+]
+]
+},
+"Không cần vẽ cũng biết. Để y đứng một mình ở hai dòng, rồi so số đi với x, tức là hệ số góc hồi lớp tám. Khác nhau là cắt nhau. Ở đây cùng là hai.": {
+"f": "toan/00957684db.mp3",
+"d": 9.18,
+"m": [
+[
+5,
+1.5
+],
+[
+27,
+6.53
+],
+[
+32,
+8.16
+]
+]
+},
+"Giống nhau thì so tiếp số đứng riêng. Số ấy khác nhau là song song. Số ấy cũng giống nốt thì là trùng nhau.": {
+"f": "toan/6036b567e6.mp3",
+"d": 5.82,
+"m": [
+[
+8,
+2.12
+],
+[
+15,
+3.99
+]
+]
+},
+"Em thử nhé. Hệ này có mấy nghiệm? Để y đứng một mình ở hai dòng đã.": {
+"f": "toan/fe736e4477.mp3",
+"d": 4.41,
+"m": [
+[
+3,
+1.15
+],
+[
+8,
+2.71
+]
+]
+},
+"Nhìn tinh đấy! Cả hai dòng đều có ba x, còn số đứng riêng là âm hai và âm năm. Song song nên không gặp nhau.": {
+"f": "toan/f8ae5deef6.mp3",
+"d": 6.23,
+"m": [
+[
+3,
+1.11
+],
+[
+20,
+4.94
+]
+]
+},
+"Vô nghiệm, chuẩn rồi. Em đã nhìn ra hai đường song song.": {
+"f": "toan/422e2d34ce.mp3",
+"d": 3.23,
+"m": [
+[
+4,
+1.63
+]
+]
+},
+"Em để y đứng một mình ở dòng dưới xem. Chia cho hai xong, số đi với x là mấy, có khác dòng trên không? Em chọn lại nhé.": {
+"f": "toan/92ebbcb10f.mp3",
+"d": 7.81,
+"m": [
+[
+10,
+2.48
+],
+[
+25,
+6.96
+]
+]
+},
+"Số đi với x đúng là giống nhau. Còn số đứng riêng, âm hai với âm năm có giống nhau không? Em chọn lại nhé.": {
+"f": "toan/26dd810ad5.mp3",
+"d": 6.55,
+"m": [
+[
+8,
+1.99
+],
+[
+21,
+5.7
+]
+]
+},
+"Hình vẽ cho em nhìn thấy nghiệm. Nhưng nghiệm lẻ như hai phần bảy thì mắt đành chịu. Vì thế còn phải biết tính, và chặng sau thầy chỉ cho em.": {
+"f": "toan/f0cffcbc74.mp3",
+"d": 7.37,
+"m": [
+[
+7,
+1.83
+],
+[
+18,
+4.76
+]
+]
+},
+"Từ hôm nay, thấy một hệ phương trình là em hình dung ra ngay hai đường thẳng. Toán có hình có dáng hẳn hoi nhé. Vào làm bài nào!": {
+"f": "toan/f1e55adbaa.mp3",
+"d": 7.01,
+"m": [
+[
+17,
+4.28
+],
+[
+25,
+6.26
+]
+]
+},
+"Chào em! Mẹ mua một quả dưa và hai quả cam, cả túi nặng mười bốn lạng. Cô bán hàng bảo quả dưa nặng bằng năm quả cam. Một quả cam nặng mấy lạng?": {
+"f": "toan/abf97a0ede.mp3",
+"d": 8.96,
+"m": [
+[
+2,
+1.09
+],
+[
+17,
+4.98
+],
+[
+28,
+7.82
+]
+]
+},
+"Có một mẹo hay: nhấc quả dưa ra, đặt năm quả cam vào chỗ ấy. Cân nặng đâu có đổi! Giờ trong túi toàn là cam, bảy quả, mười bốn lạng.": {
+"f": "toan/bb38269fe4.mp3",
+"d": 8.4,
+"m": [
+[
+20,
+4.86
+]
+]
+},
+"Vậy mỗi quả cam hai lạng, quả dưa mười lạng. Em vừa giải một hệ phương trình đấy, chỉ bằng cách thay cái này bằng cái kia.": {
+"f": "toan/e856b31b4c.mp3",
+"d": 6.56,
+"m": [
+[
+10,
+3.0
+]
+]
+},
+"Viết thành toán nhé. Dưa nặng x lạng, cam nặng y lạng. Dòng trên nói x bằng năm y. Dòng dưới là cả túi.": {
+"f": "toan/4c460dae56.mp3",
+"d": 6.43,
+"m": [
+[
+4,
+1.33
+],
+[
+12,
+3.68
+],
+[
+19,
+5.34
+]
+]
+},
+"Nhìn dòng dưới. Thầy nhấc x ra, đặt năm y vào đúng chỗ ấy. Chỉ còn một ẩn thôi, bài này lớp tám em làm rồi.": {
+"f": "toan/51da7766fa.mp3",
+"d": 6.22,
+"m": [
+[
+3,
+1.31
+],
+[
+14,
+3.84
+]
+]
+},
+"Có y rồi, quay lại tìm x: năm nhân hai bằng mười. Nghiệm của hệ là cặp mười, hai. Cách làm này tên là phương pháp thế.": {
+"f": "toan/de7ccbef35.mp3",
+"d": 6.53,
+"m": [
+[
+12,
+3.1
+],
+[
+19,
+5.14
+]
+]
+},
+"Thường thì đề không cho sẵn x bằng gì, mình phải tự rút. Hệ này, nhìn dòng trên: chuyển hai y sang phải là x đứng một mình.": {
+"f": "toan/4d455212d5.mp3",
+"d": 6.89,
+"m": [
+[
+13,
+3.56
+]
+]
+},
+"Giờ thế vào dòng dưới. Nhớ cho cả cụm một cộng hai y vào ngoặc, vì số ba nhân với cả cụm, chứ không riêng số một.": {
+"f": "toan/4ebc5651e8.mp3",
+"d": 6.75,
+"m": [
+[
+5,
+1.54
+]
+]
+},
+"Phá ngoặc rồi gom lại: ba cộng bảy y bằng mười, y bằng một. Thay lại vào chỗ vừa rút, x bằng ba.": {
+"f": "toan/663b30fc48.mp3",
+"d": 6.02,
+"m": [
+[
+14,
+3.93
+]
+]
+},
+"Ba việc theo đúng thứ tự: rút, thế, thay lại. Xong thì thử cặp số vào hệ, đúng cả hai dòng là yên tâm.": {
+"f": "toan/cf31c11b6e.mp3",
+"d": 5.25,
+"m": [
+[
+10,
+2.58
+]
+]
+},
+"Em thử nhé. Hệ này đã có sẵn y bằng x trừ ba. Thế vào dòng dưới thì được phương trình nào?": {
+"f": "toan/a2c32a077a.mp3",
+"d": 5.18,
+"m": [
+[
+3,
+1.15
+],
+[
+13,
+3.6
+]
+]
+},
+"Cẩn thận lắm! Em đặt cả cụm x trừ ba vào ngoặc rồi mới nhân. Làm được thế này là qua chỗ khó nhất rồi.": {
+"f": "toan/e7a656ab31.mp3",
+"d": 5.74,
+"m": [
+[
+3,
+1.12
+],
+[
+15,
+3.83
+]
+]
+},
+"Ra rồi, phải có ngoặc! Số ba nhân với cả cụm, không bỏ sót số nào.": {
+"f": "toan/b47d97a9db.mp3",
+"d": 4.43,
+"m": [
+[
+5,
+1.67
+]
+]
+},
+"Gần đúng rồi. Nhưng số ba phải nhân với cả x trừ ba, mà em mới nhân có x thôi. Em chọn lại nhé.": {
+"f": "toan/4464f28554.mp3",
+"d": 5.87,
+"m": [
+[
+3,
+1.09
+],
+[
+20,
+5.05
+]
+]
+},
+"Trước y có số ba cơ mà, số ba ấy đi đâu mất rồi? Em chọn lại nhé.": {
+"f": "toan/14d01387c3.mp3",
+"d": 4.3,
+"m": [
+[
+14,
+3.43
+]
+]
+},
+"Một lời dặn: rút ở dòng nào thì thế vào dòng kia. Thế lại vào chính dòng vừa rút thì cả hai ẩn mất sạch, chẳng tìm được gì, đi một vòng lại về chỗ cũ.": {
+"f": "toan/59abf9fdf2.mp3",
+"d": 9.14,
+"m": [
+[
+12,
+3.22
+]
+]
+},
+"Nhấc dưa ra, đặt cam vào. Nhớ được hình ảnh ấy là em nhớ cả phương pháp thế. Giờ mình thử tay nhé!": {
+"f": "toan/04f4e1e3d8.mp3",
+"d": 5.58,
+"m": [
+[
+6,
+2.04
+],
+[
+18,
+4.63
+]
+]
+},
+"Chào em! Rút rồi thế thì em biết rồi. Nhưng khoan làm vội. Hệ này có tới bốn chỗ để rút. Em chọn chỗ nào cho nhàn nhất?": {
+"f": "toan/3f51f41a1a.mp3",
+"d": 7.82,
+"m": [
+[
+2,
+1.05
+],
+[
+9,
+3.06
+],
+[
+13,
+4.47
+],
+[
+21,
+6.47
+]
+]
+},
+"Chữ y ở dòng trên! Trước nó không có số nào, nên rút ra gọn gàng. Còn rút x thì phải chia cho ba, phân số lằng nhằng.": {
+"f": "toan/dd2de596de.mp3",
+"d": 7.95,
+"m": [
+[
+5,
+1.7
+],
+[
+16,
+5.19
+]
+]
+},
+"Thế xuống dòng dưới. Trước y là trừ năm, nên trừ năm nhân với cả cụm trong ngoặc. Chỗ này em đi thật chậm nhé.": {
+"f": "toan/a2b364ea56.mp3",
+"d": 6.44,
+"m": [
+[
+4,
+1.43
+],
+[
+18,
+5.12
+]
+]
+},
+"Trừ năm nhân năm là trừ hai mươi lăm. Trừ năm nhân trừ ba x thì thành cộng mười lăm x. Trừ nhân trừ ra cộng.": {
+"f": "toan/71b3aa40cb.mp3",
+"d": 6.4,
+"m": [
+[
+9,
+2.47
+],
+[
+21,
+5.42
+]
+]
+},
+"Gom lại: mười bảy x bằng ba mươi tư, x bằng hai. Thay lại, y bằng năm trừ sáu, là âm một.": {
+"f": "toan/4d38b79ca5.mp3",
+"d": 5.22,
+"m": [
+[
+12,
+2.91
+]
+]
+},
+"Còn hệ này, ẩn nào cũng có số đứng trước. Trước khi rút, em nhìn kĩ dòng trên xem có làm nó gọn lại được không?": {
+"f": "toan/e64da3cc77.mp3",
+"d": 6.45,
+"m": [
+[
+10,
+2.94
+]
+]
+},
+"Dòng trên số nào cũng chẵn. Chia cả hai vế cho hai, x đứng một mình ngay. Làm gọn trước, rồi hãy rút.": {
+"f": "toan/814709af9d.mp3",
+"d": 6.07,
+"m": [
+[
+6,
+1.96
+],
+[
+17,
+4.72
+]
+]
+},
+"Phần còn lại y như cũ. Thế vào, phá ngoặc, được chín trừ mười một y bằng âm hai. y bằng một, x cũng bằng một.": {
+"f": "toan/1e97c3bb8b.mp3",
+"d": 6.6,
+"m": [
+[
+6,
+1.59
+],
+[
+19,
+4.96
+]
+]
+},
+"Có hệ còn giấu ẩn trong ngoặc. Đừng sợ, em phá ngoặc, gom lại cho quen mắt đã, rồi mới rút.": {
+"f": "toan/4d132daa9f.mp3",
+"d": 5.03,
+"m": [
+[
+7,
+1.91
+]
+]
+},
+"Đến em. Hệ này nên rút ẩn nào cho nhàn?": {
+"f": "toan/cbe4290960.mp3",
+"d": 2.45,
+"m": [
+[
+2,
+0.97
+]
+]
+},
+"Tinh mắt lắm! Chữ y ở dòng dưới không kèm số nào, rút ra là gọn ngay.": {
+"f": "toan/ee21a034ab.mp3",
+"d": 4.36,
+"m": [
+[
+3,
+1.05
+]
+]
+},
+"Đúng chỗ ấy rồi. Cứ tìm ẩn nào không có số đứng trước là được.": {
+"f": "toan/e1e722acac.mp3",
+"d": 3.27,
+"m": [
+[
+4,
+1.39
+]
+]
+},
+"Rút chỗ ấy thì phải chia cho năm, ra phân số đấy. Em tìm ẩn nào không có số đứng trước nhé.": {
+"f": "toan/0cdd2dc08b.mp3",
+"d": 5.1,
+"m": [
+[
+12,
+3.2
+]
+]
+},
+"Trước y ở dòng trên còn có trừ hai. Có chỗ nào y đứng một mình không? Em chọn lại nhé.": {
+"f": "toan/ba9c403029.mp3",
+"d": 4.97,
+"m": [
+[
+9,
+2.39
+],
+[
+17,
+4.2
+]
+]
+},
+"Lời dặn cuối. Trước ẩn có dấu trừ, thì rút xong nhớ đổi dấu cả dòng. Trừ y bằng bốn trừ x, thì y bằng x trừ bốn.": {
+"f": "toan/286561ccbc.mp3",
+"d": 7.5,
+"m": [
+[
+3,
+1.21
+],
+[
+16,
+4.65
+]
+]
+},
+"Nhìn trước rồi mới làm, đó là cách của người giỏi toán. Chọn đúng chỗ rút, bài dài thành bài ngắn. Mình luyện tay nhé!": {
+"f": "toan/45482ab5f7.mp3",
+"d": 6.88,
+"m": [
+[
+12,
+3.81
+],
+[
+21,
+6.01
+]
+]
+},
+"Chào em! Hà mua hai bánh mì, một hộp sữa, hết bốn mươi hai nghìn. Nam mua hai bánh mì, ba hộp sữa, hết sáu mươi sáu nghìn. Đố em, một hộp sữa giá bao nhiêu?": {
+"f": "toan/c877469480.mp3",
+"d": 8.82,
+"m": [
+[
+2,
+1.08
+],
+[
+15,
+3.19
+],
+[
+28,
+7.39
+]
+]
+},
+"Số bánh mì như nhau. Nam trả nhiều hơn hai mươi tư nghìn, chỉ vì mua hơn hai hộp sữa. Vậy mỗi hộp mười hai nghìn. Chẳng cần rút thế gì cả!": {
+"f": "toan/12d84e4902.mp3",
+"d": 8.21,
+"m": [
+[
+5,
+1.55
+],
+[
+20,
+5.52
+],
+[
+26,
+7.08
+]
+]
+},
+"Viết thành hệ nhé. Bánh mì x nghìn, sữa y nghìn. Lấy dòng dưới trừ dòng trên, trừ từng vế. Hai x trừ hai x là hết sạch.": {
+"f": "toan/9adf12a8b4.mp3",
+"d": 7.24,
+"m": [
+[
+4,
+1.55
+],
+[
+11,
+3.46
+],
+[
+20,
+5.86
+]
+]
+},
+"Thay y bằng mười hai vào một dòng, dòng nào cũng được. Hai x cộng mười hai bằng bốn mươi hai, x bằng mười lăm.": {
+"f": "toan/edbefd5775.mp3",
+"d": 6.3,
+"m": [
+[
+12,
+3.4
+]
+]
+},
+"Còn hệ này, thầy muốn y biến mất. Theo em nên cộng hay trừ hai dòng? Em nhìn kĩ dấu đứng trước y nhé.": {
+"f": "toan/79e656e793.mp3",
+"d": 6.31,
+"m": [
+[
+8,
+2.65
+],
+[
+16,
+4.85
+]
+]
+},
+"Cộng! Hai y cộng với trừ hai y là hết. Còn lại bốn x bằng mười sáu, x bằng bốn. Thay vào dòng dưới, y bằng hai.": {
+"f": "toan/27c1e2e1fc.mp3",
+"d": 7.06,
+"m": [
+[
+1,
+0.96
+],
+[
+10,
+2.97
+],
+[
+20,
+5.46
+]
+]
+},
+"Thế là có quy tắc. Hai số đứng trước cùng một ẩn mà đối nhau thì cộng, bằng nhau thì trừ. Mục đích chỉ có một: cho ẩn ấy biến mất.": {
+"f": "toan/cf148e3578.mp3",
+"d": 7.71,
+"m": [
+[
+5,
+1.46
+],
+[
+21,
+5.56
+]
+]
+},
+"Em thử nhé. Hệ này làm gì thì mất được một ẩn?": {
+"f": "toan/f57abcae2e.mp3",
+"d": 2.71,
+"m": [
+[
+3,
+1.13
+]
+]
+},
+"Hay lắm! Trừ ba y với ba y là hai số đối nhau, cộng lại là hết. Còn bảy x bằng mười bốn thôi.": {
+"f": "toan/4fe741c9b0.mp3",
+"d": 6.23,
+"m": [
+[
+2,
+1.08
+],
+[
+17,
+4.88
+]
+]
+},
+"Được rồi, cộng hai dòng! Em đã để ý đến dấu trước y.": {
+"f": "toan/dec0b9190e.mp3",
+"d": 3.37,
+"m": [
+[
+5,
+1.75
+]
+]
+},
+"Trừ ba y mà trừ tiếp ba y nữa thì thành trừ sáu y, chữ y vẫn còn nguyên. Em chọn lại nhé.": {
+"f": "toan/f566f224ba.mp3",
+"d": 5.57,
+"m": [
+[
+19,
+4.67
+]
+]
+},
+"Đổi chỗ thì hai dòng vẫn y như cũ, có mất ẩn nào đâu. Em nhìn dấu trước y xem. Em chọn lại nhé.": {
+"f": "toan/d36619e4ac.mp3",
+"d": 6.17,
+"m": [
+[
+14,
+3.67
+],
+[
+20,
+5.41
+]
+]
+},
+"Trừ hai dòng là chỗ hay sai dấu nhất, vì trừ đi một số âm thì thành cộng. Em nhìn thầy làm chậm từng số nhé.": {
+"f": "toan/3ac4b603c8.mp3",
+"d": 5.62,
+"m": [
+[
+18,
+3.91
+]
+]
+},
+"Vế phải cũng phải trừ: sáu trừ mười bốn bằng âm tám. Bốn y bằng âm tám, y bằng âm hai. Thay vào dòng dưới, x bằng ba.": {
+"f": "toan/0dfd56440e.mp3",
+"d": 6.82,
+"m": [
+[
+12,
+2.96
+],
+[
+21,
+5.26
+]
+]
+},
+"Đối nhau thì cộng, bằng nhau thì trừ. Nhìn dấu trước, tính sau, thế là không sợ nhầm nữa. Mình vào làm vài câu nhé!": {
+"f": "toan/61a38af495.mp3",
+"d": 6.08,
+"m": [
+[
+8,
+2.29
+],
+[
+19,
+4.89
+]
+]
+},
+"Chào em! Nam leo cầu thang, mỗi bước hai bậc. Hà mỗi bước ba bậc. Cùng đi từ dưới lên, bậc nào cả hai bạn cùng đặt chân tới đầu tiên?": {
+"f": "toan/b058a5be8c.mp3",
+"d": 8.28,
+"m": [
+[
+2,
+1.16
+],
+[
+10,
+2.57
+],
+[
+15,
+3.81
+]
+]
+},
+"Bậc thứ sáu! Nam đi ba bước, Hà đi hai bước. Chuyện cầu thang này giúp em giải những hệ mà cộng hay trừ đều chưa mất ẩn.": {
+"f": "toan/10a9742f48.mp3",
+"d": 7.42,
+"m": [
+[
+3,
+1.53
+],
+[
+11,
+2.89
+]
+]
+},
+"Như hệ này. Trước x là hai với ba, không bằng nhau, cũng chẳng đối nhau. Cộng hay trừ thì x vẫn còn. Làm sao bây giờ?": {
+"f": "toan/040e0157ab.mp3",
+"d": 7.79,
+"m": [
+[
+3,
+1.25
+],
+[
+16,
+5.06
+],
+[
+23,
+6.96
+]
+]
+},
+"Cho cả hai cùng lên bậc sáu! Dòng trên nhân ba, dòng dưới nhân hai. Đã nhân là nhân hết mọi số trong dòng, kể cả vế phải.": {
+"f": "toan/bbcc8bdb68.mp3",
+"d": 6.97,
+"m": [
+[
+7,
+1.87
+],
+[
+15,
+4.11
+]
+]
+},
+"Sáu x bằng nhau rồi, trừ là xong. Bảy y bằng âm bảy, y bằng âm một. Thay vào dòng trên lúc đầu, x bằng ba.": {
+"f": "toan/711077680b.mp3",
+"d": 7.03,
+"m": [
+[
+8,
+1.62
+],
+[
+17,
+5.33
+]
+]
+},
+"Có khi chỉ cần nhân một dòng. Nhìn y nhé: trên là trừ y, dưới là ba y. Nhân dòng trên với ba thì được hai số đối nhau.": {
+"f": "toan/65935c82aa.mp3",
+"d": 7.32,
+"m": [
+[
+7,
+1.81
+],
+[
+18,
+5.06
+]
+]
+},
+"Cộng hai dòng, y biến mất. Mười bảy x bằng ba mươi tư, x bằng hai, rồi y bằng ba. Nhân một dòng là đủ thì đừng nhân cả hai.": {
+"f": "toan/f1f2fa78f8.mp3",
+"d": 7.56,
+"m": [
+[
+6,
+2.0
+],
+[
+20,
+5.73
+]
+]
+},
+"Đến lượt em. Muốn mất y ở hệ này thì nhân thế nào?": {
+"f": "toan/fd29f999b3.mp3",
+"d": 3.0,
+"m": [
+[
+3,
+1.26
+]
+]
+},
+"Chuẩn luôn! Sáu y với trừ sáu y, cộng lại là hết. Em đã cho hai bạn gặp nhau ở bậc sáu.": {
+"f": "toan/29e002c4cc.mp3",
+"d": 5.74,
+"m": [
+[
+12,
+3.85
+]
+]
+},
+"Khớp rồi, nhân chéo nhau: dòng trên lấy số ba, dòng dưới lấy số hai.": {
+"f": "toan/14a7bb6b0e.mp3",
+"d": 4.26,
+"m": []
+},
+"Nhân thế thì hai số trước x bằng nhau, mất x mất rồi. Thầy đang muốn mất y cơ. Em chọn lại nhé.": {
+"f": "toan/4eba43d6af.mp3",
+"d": 6.19,
+"m": [
+[
+13,
+3.68
+],
+[
+19,
+5.36
+]
+]
+},
+"Em nhân thử xem: trên thành bốn y, dưới thành trừ chín y. Chưa đối nhau đâu. Em chọn lại nhé.": {
+"f": "toan/21e76908d8.mp3",
+"d": 5.31,
+"m": [
+[
+17,
+4.48
+]
+]
+},
+"Lỗi hay gặp nhất là nhân vế trái mà quên vế phải. Đã nhân ba thì ba số trong dòng đều phải nhân ba, không chừa số nào.": {
+"f": "toan/54c1a8cb8c.mp3",
+"d": 6.99,
+"m": [
+[
+12,
+2.98
+]
+]
+},
+"Vậy lúc nào thế, lúc nào cộng? Có ẩn không kèm số đứng trước thì thế cũng nhàn. Còn lại thì cộng cho gọn. Cách nào cũng ra cùng một nghiệm.": {
+"f": "toan/281c887972.mp3",
+"d": 8.63,
+"m": [
+[
+7,
+2.24
+],
+[
+18,
+5.33
+],
+[
+24,
+7.16
+]
+]
+},
+"Từ giờ, không hệ nào làm khó được em nữa. Chưa bằng nhau thì mình làm cho bằng nhau. Vào luyện tay thôi!": {
+"f": "toan/54a4efc96b.mp3",
+"d": 5.55,
+"m": [
+[
+10,
+2.55
+],
+[
+19,
+4.65
+]
+]
+},
+"Chào em! Giải xong một hệ dài, em có muốn có một bạn ngồi cạnh, lặng lẽ dò lại giùm không? Bạn ấy nằm sẵn trong cặp em đấy: cái máy tính cầm tay.": {
+"f": "toan/27af98963b.mp3",
+"d": 9.22,
+"m": [
+[
+2,
+1.14
+],
+[
+21,
+6.59
+]
+]
+},
+"Lấy máy ra để cạnh, mình bấm cùng nhau. Trước hết vào mục giải hệ hai ẩn. Máy của em loại nào thì bấm theo dòng ấy.": {
+"f": "toan/68f6cdc9dd.mp3",
+"d": 6.68,
+"m": [
+[
+9,
+3.05
+],
+[
+17,
+4.91
+]
+]
+},
+"Máy hiện một bảng trống, chờ em nhập. Mỗi dòng ba số: số trước x, số trước y, rồi vế phải. Thiếu một dấu trừ là ra nghiệm khác ngay.": {
+"f": "toan/30cd2f2b3d.mp3",
+"d": 8.18,
+"m": [
+[
+8,
+2.16
+],
+[
+21,
+6.47
+]
+]
+},
+"Nhập mỗi số xong thì bấm phím bằng. Đủ sáu số, bấm bằng lần nữa, máy hiện x, bấm tiếp, máy hiện y. Một và âm hai, đúng chưa?": {
+"f": "toan/e728271a09.mp3",
+"d": 8.62,
+"m": [
+[
+8,
+2.15
+],
+[
+23,
+7.25
+]
+]
+},
+"Nhưng máy khó tính lắm: x phải đứng trước, y đứng giữa, số đứng riêng ở vế phải. Hệ này thì nhập luôn được không?": {
+"f": "toan/d43120b58f.mp3",
+"d": 6.43,
+"m": [
+[
+18,
+5.03
+]
+]
+},
+"Chưa được. Chuyển ba x về vế trái đã, rồi nhập âm ba, một, âm năm. Dòng nào thiếu một ẩn, thì chỗ ấy em nhập số không.": {
+"f": "toan/ac0d1ba2eb.mp3",
+"d": 8.12,
+"m": [
+[
+16,
+5.3
+]
+]
+},
+"Em thử nhé. Phương trình bốn x bằng y cộng bảy, thì nhập ba số nào?": {
+"f": "toan/a4a1a88d3d.mp3",
+"d": 4.38,
+"m": [
+[
+3,
+1.25
+]
+]
+},
+"Tốt lắm! Chỉ y phải chuyển vế nên chỉ y đổi dấu. Số bảy đứng yên một chỗ.": {
+"f": "toan/bebc023e3e.mp3",
+"d": 4.68,
+"m": [
+[
+2,
+1.02
+],
+[
+12,
+3.47
+]
+]
+},
+"Được rồi đấy! Chuyển y sang trái thì thành trừ y, bảy vẫn giữ nguyên.": {
+"f": "toan/ffee5ce5fe.mp3",
+"d": 3.98,
+"m": [
+[
+3,
+1.16
+]
+]
+},
+"Số y đang ở vế phải, chuyển sang trái thì dấu của nó thế nào? Em chọn lại nhé.": {
+"f": "toan/046dca6ff1.mp3",
+"d": 4.64,
+"m": [
+[
+15,
+3.78
+]
+]
+},
+"Số bảy vốn ở vế phải rồi, nó có phải chuyển đâu mà đổi dấu. Em chọn lại nhé.": {
+"f": "toan/ae97f6319d.mp3",
+"d": 4.95,
+"m": [
+[
+15,
+4.08
+]
+]
+},
+"Có lúc máy không hiện số, mà hiện một dòng tiếng Anh. Em nhớ hai dòng này. Vì sao lại có chuyện ấy, chặng sau thầy kể kĩ.": {
+"f": "toan/98ad7a261c.mp3",
+"d": 7.01,
+"m": [
+[
+12,
+2.92
+],
+[
+17,
+4.58
+]
+]
+},
+"Nhưng máy chỉ để dò lại thôi. Bài tự luận mà chỉ ghi mỗi đáp số thì mất gần hết điểm, vì người chấm cần thấy từng bước của em.": {
+"f": "toan/d87280a648.mp3",
+"d": 6.86,
+"m": [
+[
+7,
+1.79
+]
+]
+},
+"Khi giảng, thầy nói dòng trên, dòng dưới cho nhanh. Còn viết vào vở, em phải ghi là phương trình thứ nhất, phương trình thứ hai, như trong sách.": {
+"f": "toan/0835f9e36b.mp3",
+"d": 7.07,
+"m": [
+[
+10,
+2.87
+]
+]
+},
+"Viết thế nào cho đủ điểm? Trước hết nói rõ em làm gì với hai phương trình, rồi viết phương trình còn một ẩn và số tìm được.": {
+"f": "toan/7cad2e8517.mp3",
+"d": 6.6,
+"m": [
+[
+6,
+1.55
+]
+]
+},
+"Rồi thế y vào một phương trình để tìm x. Sau cùng là câu hay bị quên nhất: vậy hệ phương trình có nghiệm là cặp một, hai.": {
+"f": "toan/70e8a17866.mp3",
+"d": 6.28,
+"m": [
+[
+10,
+2.52
+]
+]
+},
+"Đến lượt em cầm bút! Làm vài câu, rồi thầy đưa một hệ để em giải trọn vẹn vào vở. Bố mẹ sẽ chấm từng bước cho em đấy.": {
+"f": "toan/cbad54e207.mp3",
+"d": 6.66,
+"m": [
+[
+5,
+1.71
+],
+[
+20,
+5.01
+]
+]
+},
+"Chào em! Quán chè có hai hoá đơn. Bàn một: một chè, hai trà, bốn mươi nghìn. Bàn hai: hai chè, bốn trà, chín mươi nghìn. Em thấy có gì lạ không?": {
+"f": "toan/d14469e062.mp3",
+"d": 8.92,
+"m": [
+[
+2,
+1.03
+],
+[
+8,
+2.61
+],
+[
+17,
+5.2
+],
+[
+26,
+7.81
+]
+]
+},
+"Bàn hai gọi gấp đôi bàn một, nên chỉ phải trả tám mươi nghìn. Ghi chín mươi là tính nhầm rồi! Chẳng có giá nào khớp được cả hai tờ.": {
+"f": "toan/d8f938a328.mp3",
+"d": 6.46,
+"m": [
+[
+14,
+3.06
+],
+[
+21,
+4.9
+]
+]
+},
+"Giờ xem phép tính nói gì nhé. Chè x nghìn, trà y nghìn. Nhân dòng trên với hai để hai số trước x bằng nhau.": {
+"f": "toan/d651038b4d.mp3",
+"d": 6.65,
+"m": [
+[
+7,
+2.09
+],
+[
+13,
+3.25
+]
+]
+},
+"Lấy dưới trừ trên. x mất, mà y cũng mất theo! Vế trái còn không, vế phải còn mười. Không mà lại bằng mười, em có tin nổi không?": {
+"f": "toan/8f359b9a89.mp3",
+"d": 8.15,
+"m": [
+[
+4,
+1.53
+],
+[
+11,
+3.25
+],
+[
+19,
+5.76
+]
+]
+},
+"Không đời nào! x với y là số gì đi nữa thì vế trái vẫn bằng không. Vậy chẳng cặp số nào khớp. Hệ này vô nghiệm.": {
+"f": "toan/7597fdf3de.mp3",
+"d": 6.95,
+"m": [
+[
+3,
+1.19
+],
+[
+17,
+4.3
+],
+[
+23,
+6.12
+]
+]
+},
+"Chủ quán sửa lại thành tám mươi nghìn, hết vô lí. Thế bây giờ em đã tính được giá một cốc chè chưa?": {
+"f": "toan/cb55e4b3b0.mp3",
+"d": 5.28,
+"m": [
+[
+11,
+3.13
+]
+]
+},
+"Vẫn chưa! Nhân đôi dòng trên là ra y hệt dòng dưới. Trừ đi, còn không bằng không. Câu này lúc nào cũng đúng, nên chẳng giúp mình tìm ra gì.": {
+"f": "toan/b4cfc42990.mp3",
+"d": 8.29,
+"m": [
+[
+2,
+1.01
+],
+[
+12,
+3.49
+],
+[
+18,
+5.27
+]
+]
+},
+"Hoá đơn thứ hai chỉ nhắc lại hoá đơn thứ nhất. Cặp nào khớp dòng trên thì khớp luôn dòng dưới, mà cặp như thế thì vô số. Hệ có vô số nghiệm.": {
+"f": "toan/3fb69cd8ce.mp3",
+"d": 8.49,
+"m": [
+[
+11,
+2.42
+],
+[
+28,
+7.54
+]
+]
+},
+"Viết hết nghiệm thì em học ở chặng một rồi: cho một ẩn đứng một mình. Ở đây x bằng bốn mươi trừ hai y, còn y tuỳ ý.": {
+"f": "toan/7e9383dab8.mp3",
+"d": 6.37,
+"m": [
+[
+16,
+4.04
+]
+]
+},
+"Em thử nhé. Nhân dòng trên với ba rồi trừ, xem hệ này có mấy nghiệm?": {
+"f": "toan/82a897e722.mp3",
+"d": 4.21,
+"m": [
+[
+3,
+1.07
+]
+]
+},
+"Giỏi! Dòng trên nhân ba thì vế phải là ba, trừ đi còn hai. Không bằng hai là chuyện vô lí, nên hệ vô nghiệm.": {
+"f": "toan/68addcafcd.mp3",
+"d": 6.38,
+"m": [
+[
+1,
+0.99
+],
+[
+14,
+3.82
+]
+]
+},
+"Ổn rồi, vô nghiệm! Em đã nhớ nhân cả vế phải rồi mới trừ.": {
+"f": "toan/e232ea7198.mp3",
+"d": 3.28,
+"m": [
+[
+4,
+1.38
+]
+]
+},
+"Hai ẩn mất thật, nhưng vế phải còn mấy? Em nhớ nhân một với ba rồi hãy trừ. Em chọn lại nhé.": {
+"f": "toan/5b5944af64.mp3",
+"d": 5.48,
+"m": [
+[
+9,
+2.46
+],
+[
+18,
+4.65
+]
+]
+},
+"Nhân dòng trên với ba xem, trước x và trước y có giống hệt dòng dưới không? Em chọn lại nhé.": {
+"f": "toan/dc221a7995.mp3",
+"d": 5.58,
+"m": [
+[
+17,
+4.76
+]
+]
+},
+"Em nhớ hai con đường cam và xanh chứ? Song song thì chẳng gặp nhau. Trùng nhau thì chỗ nào cũng gặp. Phép tính với hình vẽ nói cùng một chuyện.": {
+"f": "toan/5f4db54d06.mp3",
+"d": 7.98,
+"m": [
+[
+9,
+2.38
+],
+[
+15,
+4.2
+],
+[
+22,
+6.23
+]
+]
+},
+"Lỗi hay gặp: thấy không bằng không, liền ghi nghiệm là cặp không, không. Sai mất! Câu ấy chỉ báo hai dòng nói cùng một điều, chứ đâu bảo x bằng không.": {
+"f": "toan/277e41d008.mp3",
+"d": 8.4,
+"m": [
+[
+16,
+5.11
+]
+]
+},
+"Vậy là hai ẩn có rủ nhau trốn mất, em cũng không hoảng nữa. Nhìn câu còn lại là biết ngay. Mình vào làm bài nhé!": {
+"f": "toan/738d9cd7f3.mp3",
+"d": 6.4,
+"m": [
+[
+14,
+3.73
+],
+[
+21,
+5.45
+]
+]
+},
+"Chào em! Hà làm đổ mực lên vở, che mất hai con số trong đề. May là đáp số vẫn còn: x bằng một, y bằng hai. Em cứu được đề bài không?": {
+"f": "toan/52189d8cff.mp3",
+"d": 9.71,
+"m": [
+[
+2,
+1.04
+],
+[
+15,
+4.52
+],
+[
+27,
+8.51
+]
+]
+},
+"Hai số bị che, thầy gọi là a và b. Đã là nghiệm thì phải khớp cả hai dòng. Cứ thay x bằng một, y bằng hai vào xem.": {
+"f": "toan/3353020110.mp3",
+"d": 7.58,
+"m": [
+[
+10,
+3.13
+],
+[
+19,
+5.33
+]
+]
+},
+"Dòng trên chỉ còn a, dòng dưới chỉ còn b. Toàn phương trình lớp tám! a bằng ba, b bằng bốn. Cứu được rồi nhé.": {
+"f": "toan/9ded4ba012.mp3",
+"d": 7.76,
+"m": [
+[
+10,
+3.38
+],
+[
+15,
+4.82
+],
+[
+21,
+6.96
+]
+]
+},
+"Lần này khó hơn: hai chữ cùng có mặt ở cả hai dòng. Nghiệm là hai và một. Giờ làm sao đây?": {
+"f": "toan/fe950a1a8a.mp3",
+"d": 5.9,
+"m": [
+[
+13,
+3.47
+],
+[
+18,
+5.13
+]
+]
+},
+"Vẫn thay số vào thôi. Lại được một hệ, chỉ khác là hai ẩn bây giờ mang tên a và b. Đổi tên ẩn thì cách giải vẫn thế.": {
+"f": "toan/05b9e1d6e3.mp3",
+"d": 7.19,
+"m": [
+[
+5,
+1.48
+],
+[
+21,
+5.69
+]
+]
+},
+"Nhân dòng dưới với hai rồi cộng. Năm b bằng mười lăm, b bằng ba. Thay lại, a bằng hai. Xong!": {
+"f": "toan/2d6541854d.mp3",
+"d": 5.16,
+"m": [
+[
+7,
+1.89
+],
+[
+15,
+3.68
+]
+]
+},
+"Có một bài y như vậy, đề thi rất hay hỏi: tìm đường thẳng đi qua hai điểm. Điểm nằm trên đường thẳng, thì toạ độ của nó phải khớp phương trình.": {
+"f": "toan/d6d0c3fc1c.mp3",
+"d": 8.47,
+"m": [
+[
+18,
+5.19
+]
+]
+},
+"Thay điểm thứ nhất: a cộng b bằng một. Thay điểm thứ hai: hai a cộng b bằng ba. Trừ đi, a bằng hai, rồi b bằng âm một.": {
+"f": "toan/f985d3d26e.mp3",
+"d": 7.88,
+"m": [
+[
+9,
+2.82
+],
+[
+19,
+5.6
+]
+]
+},
+"Đến lượt em. Đường thẳng này đi qua điểm hai, năm. Thay vào thì được phương trình nào?": {
+"f": "toan/b552183927.mp3",
+"d": 4.42,
+"m": [
+[
+3,
+1.09
+],
+[
+11,
+3.17
+]
+]
+},
+"Khéo lắm! x bằng hai đi với a, y bằng năm đứng một mình bên kia.": {
+"f": "toan/c76e518bc6.mp3",
+"d": 4.3,
+"m": [
+[
+2,
+0.93
+]
+]
+},
+"Thế chứ! Số đứng trước thay vào x, số đứng sau thay vào y.": {
+"f": "toan/a4de2f505b.mp3",
+"d": 3.96,
+"m": [
+[
+2,
+1.12
+]
+]
+},
+"Trong cặp số, số nào là x, số nào là y nhỉ? Em thay nhầm chỗ hai số rồi. Em chọn lại nhé.": {
+"f": "toan/1affe92831.mp3",
+"d": 5.55,
+"m": [
+[
+12,
+2.89
+],
+[
+19,
+4.78
+]
+]
+},
+"Số năm là y, đứng một mình ở vế trái, đâu có đi với b. Em chọn lại nhé.": {
+"f": "toan/695011ac41.mp3",
+"d": 4.49,
+"m": [
+[
+15,
+3.67
+]
+]
+},
+"Lỗi hay gặp nhất chính là thay ngược hai số. Em cứ viết nhỏ ra lề: x bằng mấy, y bằng mấy, rồi hãy thay. Mất ba giây thôi.": {
+"f": "toan/d5d0509d51.mp3",
+"d": 7.58,
+"m": [
+[
+10,
+2.46
+],
+[
+25,
+6.66
+]
+]
+},
+"Em thấy không, đã biết nghiệm, đã biết điểm thì cứ thay vào. Còn lại là cái hệ quen thuộc em giải thạo rồi. Làm thử nhé em!": {
+"f": "toan/374df435b1.mp3",
+"d": 6.64,
+"m": [
+[
+13,
+3.08
+],
+[
+24,
+5.71
+]
+]
+},
+"Chào em! Hội trại, lớp Hà bán nước mía với nước dừa. Bán bốn mươi cốc, thu bốn trăm tám mươi nghìn, mà quên ghi mỗi loại mấy cốc. Tính lại được không?": {
+"f": "toan/a9b243ad02.mp3",
+"d": 9.33,
+"m": [
+[
+2,
+1.26
+],
+[
+12,
+4.25
+],
+[
+29,
+8.65
+]
+]
+},
+"Lớp tám em chỉ gọi một ẩn, số kia phải tự suy ra. Giờ có hai điều chưa biết thì gọi luôn hai ẩn, nhàn hơn hẳn. Nhớ ghi điều kiện cho ẩn nhé.": {
+"f": "toan/ff32c551a9.mp3",
+"d": 8.27,
+"m": [
+[
+13,
+3.55
+],
+[
+27,
+6.96
+]
+]
+},
+"Giờ dịch từng câu trong đề. Bán bốn mươi cốc: x cộng y bằng bốn mươi. Xong một phương trình.": {
+"f": "toan/ee1dabe1c7.mp3",
+"d": 5.28,
+"m": [
+[
+6,
+1.92
+],
+[
+16,
+4.48
+]
+]
+},
+"Thu bốn trăm tám mươi nghìn: tiền mía là mười x, tiền dừa là mười lăm y. Cộng lại, thế là xong phương trình thứ hai.": {
+"f": "toan/03ecda2659.mp3",
+"d": 6.75,
+"m": [
+[
+17,
+4.45
+]
+]
+},
+"Có hệ rồi thì em giải như mọi khi. Thế x bằng bốn mươi trừ y, tìm được y bằng mười sáu, x bằng hai mươi tư.": {
+"f": "toan/d69fa38247.mp3",
+"d": 6.15,
+"m": [
+[
+9,
+2.11
+]
+]
+},
+"Khoan, chưa xong! Nhìn lại điều kiện: hai số đều là số tự nhiên, nhận được. Rồi trả lời bằng lời cho người ta hiểu.": {
+"f": "toan/bb307bcee3.mp3",
+"d": 6.39,
+"m": [
+[
+3,
+1.36
+],
+[
+16,
+4.87
+]
+]
+},
+"Vậy là có ba bước. Lập hệ, giải hệ, rồi đối chiếu và trả lời. Bước một khó nhất, làm được nó là coi như xong bài.": {
+"f": "toan/f6b0a9f14f.mp3",
+"d": 7.74,
+"m": [
+[
+5,
+1.62
+],
+[
+15,
+4.91
+]
+]
+},
+"Đề dài quá, rối quá thì kẻ bảng. Một hàng ghi số cốc, một hàng ghi tiền. Đọc ngang mỗi hàng là ra một phương trình.": {
+"f": "toan/a0abff371c.mp3",
+"d": 7.13,
+"m": [
+[
+8,
+2.49
+],
+[
+17,
+5.27
+]
+]
+},
+"Em thử nhé. Vé xiếc người lớn bốn mươi nghìn, trẻ em hai mươi nghìn. Cả nhà mua hết hai trăm nghìn. Phương trình về tiền là gì?": {
+"f": "toan/605e631350.mp3",
+"d": 7.53,
+"m": [
+[
+3,
+1.19
+],
+[
+15,
+4.69
+],
+[
+22,
+6.51
+]
+]
+},
+"Ngon lành! Giá vé nhân số vé ra tiền, hai loại tiền cộng lại là hai trăm nghìn.": {
+"f": "toan/d4989b263e.mp3",
+"d": 4.73,
+"m": [
+[
+2,
+1.09
+]
+]
+},
+"Có thế chứ! Mỗi loại vé phải nhân với đúng giá của nó.": {
+"f": "toan/cc3483d0e3.mp3",
+"d": 3.34,
+"m": [
+[
+3,
+1.29
+]
+]
+},
+"x cộng y là số vé hay số tiền em nhỉ? Số vé sao lại bằng hai trăm nghìn được. Em chọn lại nhé.": {
+"f": "toan/8488476af6.mp3",
+"d": 5.86,
+"m": [
+[
+11,
+2.63
+],
+[
+20,
+5.04
+]
+]
+},
+"Vé người lớn giá bao nhiêu? Em gắn nhầm giá của trẻ em cho người lớn rồi. Em chọn lại nhé.": {
+"f": "toan/a99ca87d91.mp3",
+"d": 5.17,
+"m": [
+[
+6,
+1.73
+],
+[
+17,
+4.39
+]
+]
+},
+"Lỗi hay gặp là trộn hai thứ khác nhau vào một dòng. Cốc thì cộng với cốc, tiền thì cộng với tiền. Hai vế phải cùng nói về một thứ.": {
+"f": "toan/95e5ad2ccb.mp3",
+"d": 7.73,
+"m": [
+[
+12,
+3.14
+],
+[
+22,
+6.24
+]
+]
+},
+"Còn nếu giải ra mười hai cốc rưỡi thì sao? Không bán nửa cốc bao giờ, nên chắc chắn có chỗ nhầm. Điều kiện chính là người gác cổng cho em đấy.": {
+"f": "toan/0ee8d6d76d.mp3",
+"d": 8.16,
+"m": [
+[
+10,
+2.64
+],
+[
+22,
+6.24
+]
+]
+},
+"Từ hôm nay, đề dài mấy cũng chỉ là hai câu chờ em dịch. Tìm đủ hai câu là thắng. Mình bắt tay vào làm nhé!": {
+"f": "toan/44019c5753.mp3",
+"d": 6.2,
+"m": [
+[
+14,
+3.49
+],
+[
+20,
+5.13
+]
+]
+},
+"Chào em! Sơn lại cổng, bác thợ gắn ngược hai chữ số của số nhà Hà. Số mới lớn hơn số thật hai mươi bảy, thư toàn đi lạc. Số nhà thật là bao nhiêu?": {
+"f": "toan/83e03deb0c.mp3",
+"d": 9.58,
+"m": [
+[
+2,
+1.19
+],
+[
+16,
+4.71
+],
+[
+29,
+8.33
+]
+]
+},
+"Trước khi gọi ẩn, em nhìn số năm mươi tám. Chữ số năm ở đây có phải là năm đơn vị không? Không, nó đáng giá năm chục.": {
+"f": "toan/ddfd5e7dbc.mp3",
+"d": 7.57,
+"m": [
+[
+10,
+3.05
+],
+[
+22,
+5.62
+]
+]
+},
+"Vậy chữ số hàng chục là x, hàng đơn vị là y, thì số ấy bằng mười x cộng y. Gắn ngược lại thì thành mười y cộng x.": {
+"f": "toan/c111c9f9df.mp3",
+"d": 6.91,
+"m": [
+[
+20,
+5.41
+]
+]
+},
+"Dịch đề thôi. Tổng hai chữ số bằng chín. Số gắn ngược trừ số thật bằng hai mươi bảy. Hai câu, hai phương trình.": {
+"f": "toan/4f8022a845.mp3",
+"d": 6.12,
+"m": [
+[
+3,
+1.1
+],
+[
+9,
+2.84
+],
+[
+19,
+5.18
+]
+]
+},
+"Dòng dưới gọn lại là chín y trừ chín x bằng hai mươi bảy. Chia cho chín, y trừ x bằng ba. Cộng với dòng trên là ra ngay.": {
+"f": "toan/0373b37442.mp3",
+"d": 7.31,
+"m": [
+[
+14,
+3.62
+],
+[
+22,
+6.0
+]
+]
+},
+"Thử lại cho chắc: ba mươi sáu gắn ngược là sáu mươi ba, hơn đúng hai mươi bảy. Khớp rồi! Hà lại nhận được thư.": {
+"f": "toan/f202e9fab0.mp3",
+"d": 5.91,
+"m": [
+[
+18,
+4.03
+],
+[
+20,
+5.05
+]
+]
+},
+"Còn một kiểu đố nữa: chia có dư. Em nhớ phép chia hồi tiểu học không? Số bị chia bằng số chia nhân thương, rồi cộng số dư.": {
+"f": "toan/cd71de2cd9.mp3",
+"d": 6.81,
+"m": [
+[
+8,
+2.41
+],
+[
+16,
+4.49
+]
+]
+},
+"Tổng hai số là tám mươi. Lấy số lớn chia số nhỏ thì được ba, dư bốn. Số lớn bằng ba lần số nhỏ, cộng thêm bốn.": {
+"f": "toan/488674aff9.mp3",
+"d": 6.91,
+"m": [
+[
+6,
+1.82
+],
+[
+17,
+3.86
+]
+]
+},
+"Đã có sẵn x đứng một mình, thế luôn. Bốn y cộng bốn bằng tám mươi, y bằng mười chín, x bằng sáu mươi mốt. Dư bốn nhỏ hơn mười chín, hợp lí.": {
+"f": "toan/9c5ea97333.mp3",
+"d": 9.01,
+"m": [
+[
+9,
+2.51
+],
+[
+25,
+7.21
+]
+]
+},
+"Đến lượt em. Số lớn x chia cho số nhỏ y được năm, dư hai. Viết thành phương trình nào?": {
+"f": "toan/940c9e3dca.mp3",
+"d": 5.6,
+"m": [
+[
+3,
+1.32
+],
+[
+15,
+4.54
+]
+]
+},
+"Quá chuẩn! Năm lần số nhỏ, thêm hai là bằng số lớn.": {
+"f": "toan/a0463a2cd2.mp3",
+"d": 3.11,
+"m": [
+[
+2,
+1.01
+]
+]
+},
+"Ừ, phải thế! Số lớn bằng thương nhân số chia, cộng số dư.": {
+"f": "toan/431b455a18.mp3",
+"d": 3.1,
+"m": []
+},
+"Thử nghĩ xem, y là số nhỏ, sao lại bằng năm lần số lớn được? Em chọn lại nhé.": {
+"f": "toan/e104256da1.mp3",
+"d": 5.38,
+"m": [
+[
+15,
+4.61
+]
+]
+},
+"Còn dư thì số lớn phải nhỉnh hơn năm lần số nhỏ, chứ sao lại hụt đi? Em chọn lại nhé.": {
+"f": "toan/d79a2af0a4.mp3",
+"d": 5.11,
+"m": [
+[
+17,
+4.19
+]
+]
+},
+"Lỗi hay gặp nhất: viết số có hai chữ số thành x cộng y, hoặc x nhân y. Em nhớ, hàng chục phải nhân mười. Giải ra chữ số lớn hơn chín thì chắc chắn sai.": {
+"f": "toan/aadc7358cb.mp3",
+"d": 9.11,
+"m": [
+[
+18,
+4.84
+],
+[
+25,
+6.83
+]
+]
+},
+"Câu đố mẹo ngày xưa phải ngồi mò từng số, giờ em viết hai dòng là xong. Đố lại bố mẹ một câu xem sao! Vào làm bài nào.": {
+"f": "toan/94f47f8eac.mp3",
+"d": 7.06,
+"m": [
+[
+17,
+4.21
+],
+[
+25,
+6.24
+]
+]
+},
+"Chào em! Nhà Nam cách nhà Hà sáu cây số. Hai bạn cùng lúc đạp xe lại phía nhau để trả truyện. Mỗi giờ, hai bạn gần nhau thêm bao nhiêu?": {
+"f": "toan/d64f0169a5.mp3",
+"d": 8.52,
+"m": [
+[
+2,
+0.93
+],
+[
+10,
+3.04
+],
+[
+22,
+6.14
+]
+]
+},
+"Nam đi được mười bốn, Hà đi được mười, nên gần thêm hai mươi tư cây số. Mà chỉ cách nhau sáu cây, thế thì một phần tư giờ là gặp.": {
+"f": "toan/38b66c3dbb.mp3",
+"d": 7.85,
+"m": [
+[
+17,
+5.0
+]
+]
+},
+"Mọi bài chuyển động đều dựa vào một câu: quãng đường bằng vận tốc nhân thời gian. Đi ngược chiều mà gặp nhau, thì hai quãng đường ghép lại vừa đủ cả đoạn.": {
+"f": "toan/7e4ca687a0.mp3",
+"d": 8.21,
+"m": [
+[
+17,
+4.63
+]
+]
+},
+"Làm một bài thật nhé. Ô tô và xe máy cùng lúc đi lại phía nhau, hai giờ thì gặp. Mỗi giờ ô tô đi hơn xe máy ba mươi cây số.": {
+"f": "toan/3ec7f0b44c.mp3",
+"d": 8.03,
+"m": [
+[
+5,
+1.83
+],
+[
+20,
+5.71
+]
+]
+},
+"Vận tốc ô tô là x, xe máy là y. Hai giờ ô tô đi hai x, xe máy đi hai y, cộng lại là cả đoạn đường. Còn câu nhanh hơn thì dịch thẳng.": {
+"f": "toan/253edb6758.mp3",
+"d": 8.55,
+"m": [
+[
+10,
+2.8
+],
+[
+28,
+7.27
+]
+]
+},
+"Chia dòng trên cho hai cho gọn, rồi cộng. Ô tô bảy mươi, xe máy bốn mươi cây số một giờ. Nghe như ngoài đường thật, đúng không em?": {
+"f": "toan/1ab1aa69ac.mp3",
+"d": 7.34,
+"m": [
+[
+9,
+2.75
+],
+[
+21,
+5.73
+]
+]
+},
+"Giờ thêm một chút rắc rối. Xe máy đi trước một giờ. Rồi ô tô mới đi, thêm hai giờ nữa thì gặp nhau. Thế xe máy đã đi mấy giờ?": {
+"f": "toan/fa50e8bad9.mp3",
+"d": 8.27,
+"m": [
+[
+6,
+1.72
+],
+[
+12,
+3.67
+],
+[
+24,
+7.0
+]
+]
+},
+"Ba giờ! Một giờ đi trước, cộng hai giờ nữa. Gặp nhau cùng một lúc, nhưng ai đi trước thì đi lâu hơn. Tính giờ cho từng xe riêng nhé.": {
+"f": "toan/c67d2884d5.mp3",
+"d": 7.47,
+"m": [
+[
+2,
+1.09
+],
+[
+10,
+3.18
+],
+[
+23,
+6.07
+]
+]
+},
+"Đến lượt em. Hai nơi cách nhau trăm rưỡi cây số. Xe tải đi trước nửa giờ, rồi xe khách mới đi, một giờ sau thì gặp. Phương trình nào đúng?": {
+"f": "toan/4aaa0ee41a.mp3",
+"d": 7.84,
+"m": [
+[
+3,
+1.32
+],
+[
+27,
+7.02
+]
+]
+},
+"Sắc sảo đấy! Xe tải đi trước nửa giờ nên đi tất cả một giờ rưỡi, còn xe khách chỉ một giờ.": {
+"f": "toan/51e3fced90.mp3",
+"d": 5.03,
+"m": [
+[
+3,
+1.33
+]
+]
+},
+"Đã khớp! Mỗi xe một thời gian riêng, xe đi trước thì đi lâu hơn.": {
+"f": "toan/2f4b95122c.mp3",
+"d": 3.92,
+"m": [
+[
+2,
+1.03
+]
+]
+},
+"Hai xe có đi lâu bằng nhau không? Xe tải đi trước nửa giờ cơ mà. Em chọn lại nhé.": {
+"f": "toan/36f9261efd.mp3",
+"d": 5.01,
+"m": [
+[
+8,
+2.03
+],
+[
+16,
+4.19
+]
+]
+},
+"Xe nào đi trước, xe nào đi lâu hơn nhỉ? Em xem lại chữ x là của xe nào. Em chọn lại nhé.": {
+"f": "toan/5f43b9298e.mp3",
+"d": 5.89,
+"m": [
+[
+10,
+2.86
+],
+[
+19,
+5.02
+]
+]
+},
+"Thêm một kiểu nữa: hai xe cùng xuất phát từ một chỗ. Chạy cùng chiều, thì khoảng cách là quãng xe nhanh trừ quãng xe chậm. Chạy về hai phía, thì hai quãng cộng lại.": {
+"f": "toan/97f84d41fa.mp3",
+"d": 9.73,
+"m": [
+[
+12,
+3.76
+],
+[
+26,
+7.41
+]
+]
+},
+"Lỗi hay gặp nhất là đổi phút ra giờ. Ba mươi phút là nửa giờ, không phải không phẩy ba giờ. Cứ lấy số phút chia cho sáu mươi.": {
+"f": "toan/f7b28cbaf4.mp3",
+"d": 7.6,
+"m": [
+[
+9,
+2.54
+],
+[
+21,
+5.99
+]
+]
+},
+"Xe nào đi mấy giờ, đi được bao xa, rồi ghép lại thành cả đoạn. Chỉ có thế thôi. Lên xe nào, mình vào làm bài!": {
+"f": "toan/4f0626730b.mp3",
+"d": 6.93,
+"m": [
+[
+15,
+4.03
+],
+[
+19,
+5.39
+]
+]
+},
+"Chào em! Bố chở cả nhà về quê ăn giỗ. Bố nhẩm: chạy bốn mươi cây số một giờ thì muộn một giờ, chạy sáu mươi thì sớm một giờ. Quê cách nhà bao xa?": {
+"f": "toan/5020266861.mp3",
+"d": 8.7,
+"m": [
+[
+2,
+0.93
+],
+[
+10,
+3.13
+],
+[
+30,
+7.74
+]
+]
+},
+"Vận tốc thay đổi, thời gian cũng thay đổi. Vậy trong chuyện này có thứ gì nằm im, không đổi không em?": {
+"f": "toan/d78431c128.mp3",
+"d": 5.86,
+"m": [
+[
+9,
+2.8
+]
+]
+},
+"Quãng đường! Bố chạy nhanh hay chạy chậm thì quê vẫn ở chỗ cũ. Chìa khoá của mọi bài đến sớm, đến muộn nằm ở đúng chỗ này.": {
+"f": "toan/8dc88383d8.mp3",
+"d": 7.34,
+"m": [
+[
+2,
+1.06
+],
+[
+14,
+4.54
+]
+]
+},
+"Gọi quãng đường là x cây số, thời gian dự định là y giờ. Muộn một giờ thì đi mất y cộng một giờ. Sớm một giờ thì chỉ đi y trừ một.": {
+"f": "toan/87dfcaa025.mp3",
+"d": 7.47,
+"m": [
+[
+14,
+3.42
+],
+[
+24,
+5.94
+]
+]
+},
+"Vận tốc nhân thời gian, hàng nào cũng phải ra quãng đường x. Thế là có hai phương trình.": {
+"f": "toan/3dc5d7f7c0.mp3",
+"d": 4.96,
+"m": [
+[
+13,
+3.89
+]
+]
+},
+"Hai vế phải cùng bằng x, vậy chúng bằng nhau. Giải ra y bằng năm, x bằng hai trăm bốn mươi. Quê cách nhà hai trăm bốn mươi cây số.": {
+"f": "toan/39d4e433ea.mp3",
+"d": 7.53,
+"m": [
+[
+10,
+2.87
+],
+[
+21,
+5.91
+]
+]
+},
+"Kiểu thứ hai giấu luôn vận tốc. Chỉ nói: mỗi giờ chạy thêm mười cây số thì sớm một giờ, bớt mười cây số thì muộn hai giờ.": {
+"f": "toan/7936327d11.mp3",
+"d": 6.73,
+"m": [
+[
+7,
+2.19
+]
+]
+},
+"Giờ vận tốc là x, thời gian là y, nên quãng đường là x nhân y. Đi cách nào thì quãng đường cũng vẫn là x nhân y ấy.": {
+"f": "toan/a6605442d1.mp3",
+"d": 6.67,
+"m": [
+[
+16,
+4.31
+]
+]
+},
+"Trông đáng sợ, mà nhân ra thì x nhân y ở hai vế mất sạch. Còn lại một hệ bậc nhất hiền khô. x bằng ba mươi, y bằng bốn.": {
+"f": "toan/20c0a9ba48.mp3",
+"d": 7.58,
+"m": [
+[
+15,
+3.98
+],
+[
+23,
+5.87
+]
+]
+},
+"Đến lượt em. Dự định đi x cây số một giờ, hết y giờ. Thực tế mỗi giờ nhanh hơn năm cây số nên đến sớm hai giờ. Phương trình nào đúng?": {
+"f": "toan/a582a4b40f.mp3",
+"d": 7.71,
+"m": [
+[
+3,
+1.29
+],
+[
+14,
+3.08
+]
+]
+},
+"Tuyệt! Nhanh hơn thì cộng vào vận tốc, sớm hơn thì trừ bớt thời gian.": {
+"f": "toan/9cee40e5a3.mp3",
+"d": 3.78,
+"m": [
+[
+1,
+0.97
+]
+]
+},
+"Trúng rồi! Đi nhanh lên thì phải tốn ít giờ hơn.": {
+"f": "toan/f97ff296e6.mp3",
+"d": 2.85,
+"m": [
+[
+2,
+1.07
+]
+]
+},
+"Đến sớm thì đi lâu hơn hay ít giờ hơn? Em xem lại ngoặc thứ hai. Em chọn lại nhé.": {
+"f": "toan/176e69e208.mp3",
+"d": 4.68,
+"m": [
+[
+10,
+2.33
+],
+[
+16,
+3.89
+]
+]
+},
+"Đi nhanh hơn mà vận tốc lại bị trừ đi à? Em xem lại ngoặc thứ nhất. Em chọn lại nhé.": {
+"f": "toan/3266dd5d62.mp3",
+"d": 5.14,
+"m": [
+[
+11,
+2.76
+],
+[
+17,
+4.38
+]
+]
+},
+"Lỗi hay gặp: nghe chữ sớm là cộng, nghe chữ muộn là trừ. Ngược mất rồi. Đến sớm là đi ít giờ hơn, đến muộn là đi nhiều giờ hơn.": {
+"f": "toan/1a8858cc7d.mp3",
+"d": 7.86,
+"m": [
+[
+13,
+3.52
+],
+[
+16,
+4.65
+]
+]
+},
+"Còn một kiểu nữa: đề cho vận tốc với thời gian, hỏi quãng đường. Lấy quãng đường chia vận tốc là ra thời gian. Đoạn dốc x cây số, mỗi giờ đạp mười cây, thì hết x phần mười giờ.": {
+"f": "toan/b7f0588881.mp3",
+"d": 10.71,
+"m": [
+[
+14,
+4.15
+],
+[
+24,
+6.68
+]
+]
+},
+"Nhanh hay chậm, sớm hay muộn, quãng đường vẫn đứng yên. Bám vào thứ đứng yên ấy là em ra phương trình. Mình làm bài thôi!": {
+"f": "toan/993c059b4f.mp3",
+"d": 7.32,
+"m": [
+[
+11,
+3.86
+],
+[
+22,
+6.46
+]
+]
+},
+"Chào em! Ở siêu thị có thang cuốn. Đứng đúng chiều thì vèo cái tới nơi. Có bạn nghịch đi ngược chiều, bước hoài chẳng tới. Em nghĩ vì sao?": {
+"f": "toan/dc5595bc9a.mp3",
+"d": 8.05,
+"m": [
+[
+2,
+1.09
+],
+[
+8,
+2.73
+],
+[
+16,
+4.67
+],
+[
+26,
+7.19
+]
+]
+},
+"Đi cùng chiều, thang đẩy thêm cho mình. Đi ngược chiều, thang kéo mình lùi lại. Dòng sông với chiếc ca nô cũng y như thế.": {
+"f": "toan/ffc103da9b.mp3",
+"d": 6.46,
+"m": [
+[
+8,
+1.91
+],
+[
+16,
+4.64
+]
+]
+},
+"Lúc nước đứng yên, ca nô chạy x cây số một giờ, gọi là vận tốc riêng. Nước chảy y cây số một giờ. Xuôi dòng thì cộng, ngược dòng thì trừ.": {
+"f": "toan/6aafe28306.mp3",
+"d": 8.66,
+"m": [
+[
+17,
+4.31
+],
+[
+24,
+6.34
+]
+]
+},
+"Ca nô chạy xuôi sáu mươi cây số hết hai giờ, quay về hết ba giờ. Em tính xem, xuôi thì mỗi giờ mấy cây số, ngược thì mỗi giờ mấy cây số?": {
+"f": "toan/c155e82d1e.mp3",
+"d": 7.88,
+"m": [
+[
+16,
+4.05
+]
+]
+},
+"Xuôi mỗi giờ ba mươi, ngược mỗi giờ hai mươi. Đặt vào hai công thức vừa rồi là có hệ ngay.": {
+"f": "toan/6513cf4038.mp3",
+"d": 4.85,
+"m": [
+[
+10,
+2.94
+]
+]
+},
+"Cộng hai dòng, hai x bằng năm mươi. Vận tốc riêng hai mươi lăm, nước chảy năm cây số một giờ. Xong một bài đề thi hay hỏi đấy!": {
+"f": "toan/e50b521b3d.mp3",
+"d": 7.17,
+"m": [
+[
+8,
+2.36
+],
+[
+21,
+5.73
+]
+]
+},
+"Kiểu thứ hai: đề cho hai chuyến. Mỗi chuyến, quãng xuôi cộng quãng ngược bằng tổng số cây số đã chạy.": {
+"f": "toan/7827640049.mp3",
+"d": 5.82,
+"m": [
+[
+7,
+2.56
+]
+]
+},
+"Nhìn chuyến sáng. Xuôi hai giờ được hai lần x cộng y, ngược một giờ được x trừ y. Chuyến chiều làm y như vậy.": {
+"f": "toan/43cb4612df.mp3",
+"d": 6.47,
+"m": [
+[
+3,
+1.29
+],
+[
+19,
+5.31
+]
+]
+},
+"Bỏ ngoặc, thu gọn, còn lại một hệ rất hiền. Trừ hai dòng, y bằng bốn, rồi x bằng ba mươi hai.": {
+"f": "toan/b7c8835fec.mp3",
+"d": 6.39,
+"m": [
+[
+10,
+3.32
+]
+]
+},
+"Em thử nhé. Thuyền xuôi dòng mỗi giờ mười tám cây số, ngược dòng mỗi giờ mười hai. Nước chảy mỗi giờ mấy cây số?": {
+"f": "toan/e6f04d689e.mp3",
+"d": 6.47,
+"m": [
+[
+3,
+1.18
+],
+[
+18,
+5.12
+]
+]
+},
+"Tinh lắm! Hai vận tốc hơn nhau sáu, đó là hai lần dòng nước, nên nước chảy ba cây số.": {
+"f": "toan/b499130533.mp3",
+"d": 4.79,
+"m": [
+[
+2,
+1.03
+]
+]
+},
+"Gỡ được rồi! Hơn nhau sáu là gồm một lần cộng, một lần trừ, nên phải chia đôi.": {
+"f": "toan/72a42d786f.mp3",
+"d": 4.66,
+"m": [
+[
+3,
+1.28
+]
+]
+},
+"Sáu là chỗ hơn nhau giữa xuôi và ngược. Nước đẩy thêm một lần, lại kéo lùi một lần. Vậy sáu gồm mấy lần dòng nước? Em chọn lại nhé.": {
+"f": "toan/390d8d0524.mp3",
+"d": 8.16,
+"m": [
+[
+9,
+2.53
+],
+[
+19,
+5.4
+],
+[
+26,
+7.32
+]
+]
+},
+"Mười lăm là vận tốc riêng của thuyền rồi. Thầy hỏi dòng nước cơ. Em chọn lại nhé.": {
+"f": "toan/0971eb2020.mp3",
+"d": 4.66,
+"m": [
+[
+9,
+2.34
+],
+[
+14,
+3.88
+]
+]
+},
+"Lỗi hay gặp là quên ngoặc: xuôi hai giờ mà viết hai x cộng y. Dòng nước cũng đẩy suốt hai giờ, nên phải nhân cả ngoặc.": {
+"f": "toan/bfc0926c49.mp3",
+"d": 6.3,
+"m": [
+[
+15,
+3.77
+]
+]
+},
+"Máy bay gặp gió cũng tính y hệt: gió xuôi thì cộng, gió ngược thì trừ. Học một chuyện mà dùng được bao nhiêu chuyện! Mình làm bài nhé.": {
+"f": "toan/407426f264.mp3",
+"d": 7.76,
+"m": [
+[
+16,
+4.29
+],
+[
+25,
+6.81
+]
+]
+},
+"Chào em! Gói hết thúng bánh chưng, mẹ làm một mình mất ba giờ, Nam làm một mình mất sáu giờ. Hai mẹ con cùng gói thì mấy giờ xong? Đoán thử nhé.": {
+"f": "toan/db45b746d6.mp3",
+"d": 9.25,
+"m": [
+[
+2,
+0.91
+],
+[
+21,
+6.35
+],
+[
+30,
+8.5
+]
+]
+},
+"Ơ, mẹ làm một mình có ba giờ, thêm Nam giúp mà lại lâu hơn à? Mình cùng tính lại xem.": {
+"f": "toan/a053d721af.mp3",
+"d": 5.28,
+"m": [
+[
+16,
+4.23
+]
+]
+},
+"Em đoán hay đấy! Giờ mình tìm xem vì sao lại đúng là hai giờ.": {
+"f": "toan/15a3a09c97.mp3",
+"d": 3.1,
+"m": [
+[
+4,
+1.17
+]
+]
+},
+"Mỗi giờ mẹ xong một phần ba thúng, Nam xong một phần sáu. Cộng lại là nửa thúng. Một giờ được nửa thúng, vậy hai giờ là hết.": {
+"f": "toan/0c0d661148.mp3",
+"d": 6.63,
+"m": [
+[
+13,
+3.18
+],
+[
+18,
+4.85
+]
+]
+},
+"Bí quyết đây: đừng cộng số giờ, hãy cộng phần việc làm được trong một giờ. Còn cả công việc, dù to hay nhỏ, mình coi là một.": {
+"f": "toan/470e13e2c4.mp3",
+"d": 7.24,
+"m": [
+[
+16,
+4.17
+]
+]
+},
+"Giờ hỏi ngược lại. Hai đội cùng sơn trường, sáu ngày thì xong. Còn nếu đội một làm bốn ngày, đội hai làm chín ngày, thì cũng vừa xong.": {
+"f": "toan/47ebe3b8e0.mp3",
+"d": 7.73,
+"m": [
+[
+4,
+1.5
+],
+[
+13,
+4.03
+]
+]
+},
+"Gọi x là phần việc đội một làm trong một ngày, y là của đội hai. Cộng phần việc của hai đội lại thì được cả công việc, là một.": {
+"f": "toan/62a31acd12.mp3",
+"d": 7.32,
+"m": [
+[
+16,
+4.43
+]
+]
+},
+"Trên nhân ba, dưới nhân hai rồi trừ: mười x bằng một. Vậy mỗi ngày đội một xong một phần mười việc, đội hai xong một phần mười lăm. Bấm máy dò cũng ra thế.": {
+"f": "toan/6aa4f065bb.mp3",
+"d": 9.12,
+"m": [
+[
+12,
+3.75
+],
+[
+29,
+7.92
+]
+]
+},
+"Đề hỏi số ngày, nên lật ngược phân số. Mỗi ngày một phần mười thì mười ngày xong. Mỗi ngày một phần mười lăm thì mười lăm ngày xong.": {
+"f": "toan/2eb29bf16e.mp3",
+"d": 7.43,
+"m": [
+[
+9,
+3.12
+],
+[
+18,
+5.39
+]
+]
+},
+"Có đề đổi kiểu một chút: hai đội cùng làm hai ngày, rồi đội một nghỉ, đội hai làm thêm mười ngày nữa thì xong. Đội hai làm tất cả mấy ngày?": {
+"f": "toan/548f7027b3.mp3",
+"d": 7.93,
+"m": [
+[
+25,
+6.68
+]
+]
+},
+"Mười hai ngày! Đừng quên hai ngày làm chung lúc đầu. Đội một thì chỉ làm có hai ngày thôi.": {
+"f": "toan/f1199b2692.mp3",
+"d": 5.27,
+"m": [
+[
+3,
+1.6
+],
+[
+11,
+3.52
+]
+]
+},
+"Đến lượt em. Hai máy in cùng chạy bốn giờ thì xong. Gọi x, y là phần việc mỗi giờ của từng máy. Phương trình nào đúng?": {
+"f": "toan/11b841b1e5.mp3",
+"d": 7.08,
+"m": [
+[
+3,
+1.32
+],
+[
+12,
+3.59
+],
+[
+23,
+6.33
+]
+]
+},
+"Vững lắm! Bốn giờ của máy một cộng bốn giờ của máy hai là trọn một công việc.": {
+"f": "toan/e1306dc390.mp3",
+"d": 4.58,
+"m": [
+[
+2,
+1.08
+]
+]
+},
+"Gọn rồi! Cả công việc luôn là một, em nhớ kĩ nhé.": {
+"f": "toan/3b8d85b0e5.mp3",
+"d": 3.44,
+"m": [
+[
+2,
+1.16
+]
+]
+},
+"x, y là phần việc, không phải số giờ. Cộng phần việc sao ra được số giờ? Em chọn lại nhé.": {
+"f": "toan/0d8e03ea9d.mp3",
+"d": 5.44,
+"m": [
+[
+9,
+2.97
+]
+]
+},
+"Vế trái đúng rồi. Còn cả công việc thì mình coi là mấy nhỉ? Em chọn lại nhé.": {
+"f": "toan/4785746dd9.mp3",
+"d": 4.61,
+"m": [
+[
+4,
+1.32
+],
+[
+14,
+3.79
+]
+]
+},
+"Lỗi buồn cười nhất là cộng số ngày: mười cộng mười lăm bằng hai mươi lăm ngày. Hai đội cùng làm mà lại lâu hơn một đội, có vô lí không?": {
+"f": "toan/9f37e06fb0.mp3",
+"d": 7.49,
+"m": [
+[
+17,
+4.02
+]
+]
+},
+"Cộng phần việc, đừng cộng giờ. Ra phân số thì lật ngược. Có sách gọi thẳng số ngày là x rồi viết một phần x, cũng ra như nhau. Làm bài thôi em!": {
+"f": "toan/d9c1b938c0.mp3",
+"d": 8.27,
+"m": [
+[
+6,
+1.84
+],
+[
+12,
+3.61
+],
+[
+29,
+7.35
+]
+]
+},
+"Chào em! Cửa hàng treo biển: áo giảm hai mươi phần trăm, quần giảm mười. Giá trên thẻ cộng lại năm trăm nghìn, Hà chỉ trả bốn trăm hai mươi. Mỗi món giá bao nhiêu?": {
+"f": "toan/56dee9deac.mp3",
+"d": 8.82,
+"m": [
+[
+2,
+0.89
+],
+[
+15,
+4.43
+],
+[
+30,
+7.8
+]
+]
+},
+"Hỏi nhỏ trước đã: giảm hai mươi phần trăm thì mình còn phải trả mấy phần trăm?": {
+"f": "toan/5aadfac75b.mp3",
+"d": 4.59,
+"m": []
+},
+"Tám mươi phần trăm! Tức là không phẩy tám lần giá cũ. Còn quần giảm mười phần trăm thì phải trả không phẩy chín lần.": {
+"f": "toan/f2bcd1cbca.mp3",
+"d": 6.42,
+"m": [
+[
+4,
+1.43
+],
+[
+12,
+3.66
+]
+]
+},
+"Một phương trình cho giá trên thẻ, một phương trình cho số tiền phải trả. Có hệ rồi.": {
+"f": "toan/3ea96d4c47.mp3",
+"d": 4.54,
+"m": [
+[
+15,
+3.92
+]
+]
+},
+"Thế x bằng năm trăm trừ y vào dòng dưới. Quần hai trăm nghìn, áo ba trăm nghìn. Bấm máy dò lại cũng ra thế.": {
+"f": "toan/c4f874dee1.mp3",
+"d": 6.3,
+"m": [
+[
+10,
+2.73
+],
+[
+18,
+4.91
+]
+]
+},
+"Còn tăng thì ngược lại. Tăng mười lăm phần trăm là một trăm mười lăm phần trăm, tức là một phẩy mười lăm lần số cũ.": {
+"f": "toan/c8c65ec746.mp3",
+"d": 5.96,
+"m": [
+[
+5,
+1.67
+]
+]
+},
+"Tháng trước hai tổ đóng được tám trăm cái ghế. Tháng này tổ một tăng mười lăm phần trăm, tổ hai tăng mười phần trăm, nên được tám trăm chín mươi lăm cái.": {
+"f": "toan/ea2f3be850.mp3",
+"d": 8.18,
+"m": [
+[
+10,
+2.72
+]
+]
+},
+"Gọi x, y là số ghế tháng trước của hai tổ. Dòng trên là tháng trước, dòng dưới là tháng này. Giải ra ba trăm và năm trăm.": {
+"f": "toan/b4a5f8a425.mp3",
+"d": 7.44,
+"m": [
+[
+11,
+3.25
+],
+[
+21,
+6.09
+]
+]
+},
+"Tiền gửi ngân hàng cũng thế. Gửi x triệu, lãi sáu phần trăm một năm, thì sau một năm được thêm không phẩy không sáu x triệu tiền lãi.": {
+"f": "toan/593ad74b3a.mp3",
+"d": 7.39,
+"m": [
+[
+6,
+1.83
+]
+]
+},
+"Em thử nhé. Năm ngoái thửa ruộng thu được y tạ thóc, năm nay giảm năm phần trăm. Năm nay thu được bao nhiêu?": {
+"f": "toan/88679f148d.mp3",
+"d": 6.33,
+"m": [
+[
+3,
+1.21
+],
+[
+18,
+5.24
+]
+]
+},
+"Cừ lắm! Bớt năm phần trăm thì còn chín mươi lăm phần trăm.": {
+"f": "toan/810f6955e5.mp3",
+"d": 3.31,
+"m": [
+[
+2,
+1.11
+]
+]
+},
+"Ngon rồi! Một trăm trừ năm là chín mươi lăm phần trăm.": {
+"f": "toan/f8d8faf9e4.mp3",
+"d": 3.22,
+"m": [
+[
+2,
+1.16
+]
+]
+},
+"Không phẩy năm là một nửa rồi, mất mùa nặng thế cơ à? Em chọn lại nhé.": {
+"f": "toan/b37a134745.mp3",
+"d": 3.97,
+"m": [
+[
+13,
+3.11
+]
+]
+},
+"Giảm mà lại nhiều hơn năm ngoái sao? Em chọn lại nhé.": {
+"f": "toan/6d699a39af.mp3",
+"d": 2.74,
+"m": [
+[
+8,
+1.97
+]
+]
+},
+"Lỗi hay gặp là không đọc kĩ câu hỏi. x là số ghế tháng trước. Đề hỏi tháng này, thì phải nhân thêm một bước nữa.": {
+"f": "toan/b5719ed373.mp3",
+"d": 6.75,
+"m": [
+[
+9,
+2.4
+],
+[
+15,
+3.99
+]
+]
+},
+"Vậy là em đủ đồ nghề rồi: ba bước, bảng, và mấy mẹo dịch đề. Làm vài câu, rồi em tự tay viết trọn một bài giải vào vở nhé!": {
+"f": "toan/9e60cabd80.mp3",
+"d": 6.91,
+"m": [
+[
+15,
+4.2
+]
+]
+},
+"Nước muối cũng tính y như tiền lãi. Loại năm phần trăm thì cứ một trăm gam có năm gam muối. Vậy x gam nước muối có không phẩy không năm x gam muối.": {
+"f": "toan/74fe143903.mp3",
+"d": 7.92,
+"m": [
+[
+8,
+2.19
+],
+[
+21,
+5.33
 ]
 ]
 }

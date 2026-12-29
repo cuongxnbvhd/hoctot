@@ -10,7 +10,7 @@ Cập nhật 29/12/2026. Thứ tự các mạch đã được chủ dự án đ�
 | 4 | Hình học: Góc đến Tam giác đồng dạng | **Xong**, đã đẩy lên 26/12/2026 |
 | 5 | Chu vi, diện tích và hình khối | **Xong**, đã đẩy lên 26/12/2026 |
 | 6 | Thống kê và xác suất | **Xong**, đã đẩy lên 26/12/2026 |
-| Toán 9 | Chín núi theo chương sách, ba bài kiểm tra (học kì 1, học kì 2, cuối năm), rồi luyện đề | Anh duyệt phương án 29/12/2026. Đang làm núi 1 |
+| Toán 9 | Chín núi theo chương sách, ba bài kiểm tra (học kì 1, học kì 2, cuối năm), rồi luyện đề | Anh duyệt phương án 29/12/2026. **Núi 1 xong**, đợi anh xem rồi đẩy lên |
 | Văn | Trọng tâm lớp 6 đến 8, bốn núi (giọng Đoan Trang, xưng cô) | **Núi 1 xong**, đã đẩy lên 27/12/2026. **Núi 2 xong**, đã đẩy lên 27/12/2026. **Núi 3 xong**, đã đẩy lên 27/12/2026. **Núi riêng Đọc cùng sách** mới có 3 chặng, đã đẩy lên 27/12/2026. **Núi 4 xong**, đã đẩy lên 27/12/2026 |
 | Tiếng Anh | Trọng tâm lớp 6 đến 8, năm núi | **Núi 1 xong**, đã đẩy lên 28/12/2026. **Núi 2 xong**, đã đẩy lên 28/12/2026. **Núi 3 xong**, đã đẩy lên 29/12/2026. **Núi 4 xong**, đã đẩy lên 29/12/2026. **Núi 5 xong**, đã đẩy lên 29/12/2026. Vậy là đủ năm núi lớp 6 đến 8 |
 | Văn 9, Tiếng Anh 9 | Đi chi tiết hơn | Để sau, khi anh yêu cầu |
@@ -537,13 +537,32 @@ Lời dặn cho mỗi phiên soạn:
 
 **Sách không có**: chiều ngược của tính chất tứ giác nội tiếp (chứng minh nội tiếp bằng hai tam giác vuông chung cạnh huyền), góc tạo bởi tiếp tuyến và dây cung, hình nón cụt.
 
+### Núi 1. Hệ phương trình (mã `he-phuong-trinh`)
+
+8 chặng, 18 ý, 219 nhịp giảng, 157 câu hỏi, 2 bài giải vào vở, khoảng 32 phút tiếng.
+
+| Chặng | Sách | Các ý (và chuyện mở bài) |
+|---|---|---|
+| he1 Phương trình hai ẩn | Toán 9, Bài 1 | Nghiệm là một cặp số (ném bóng rổ hai điểm, ba điểm); Vẽ hết nghiệm thành đường thẳng (cắt sợi dây 5 mét) |
+| he2 Hệ và nghiệm của hệ | Toán 9, Bài 1 | Nghiệm chung (mã ổ khoá xe đạp); Hai đường thẳng gặp nhau (hai con đường cam, xanh) |
+| he3 Phương pháp thế | Toán 9, Bài 2 | Rút rồi thế (quả dưa bằng năm quả cam); Chọn ẩn nào cho nhàn |
+| he4 Cộng đại số và bấm máy | Toán 9, Bài 2 | Cộng, trừ cho mất một ẩn (bánh mì và sữa); Nhân trước rồi mới cộng (cầu thang bước hai bậc, ba bậc); Bấm máy dò lại, viết bài đủ điểm (máy tính trong cặp). **Bài vở số 1**: giải hệ, 4 đề, 3 điểm |
+| he5 Vô nghiệm, vô số nghiệm | Toán 9, Bài 2 | Khi cả hai ẩn cùng biến mất (hai hoá đơn quán chè); Biết nghiệm rồi, tìm a và b (mực đổ lên vở) |
+| he6 Lập hệ: tìm số, mua bán | Toán 9, Bài 3 | Ba bước lập hệ (hội trại bán nước mía, nước dừa); Đố về số và chữ số (gắn ngược số nhà) |
+| he7 Lập hệ: chuyển động | Toán 9, Bài 3 | Đi lại phía nhau (đạp xe trả truyện); Đến sớm và đến muộn (về quê ăn giỗ); Xuôi dòng, ngược dòng (thang cuốn siêu thị) |
+| he8 Làm chung việc, phần trăm | Toán 9, Bài 3 | Làm chung một việc (gói bánh chưng); Tăng, giảm theo phần trăm (giảm giá áo, quần). **Bài vở số 2**: giải toán lập hệ, 4 đề, 3 điểm |
+
+Bài thi `thi-he`: trọng tâm là he4 và he6 đến he8. 8 câu tổng hợp riêng, bài lời văn đã dùng số có hai chữ số chia có dư, ô tô và xe máy, nho và lê, chu vi mảnh đất.
+
 ## Việc còn treo
 
 - Nhờ anh nghe thử cách đọc "không phẩy hai x", "không phẩy tám x" ở pt8 ý b; tên số "b", "f của x", "điểm C", "điểm D" ở hs6 và hs7.
 - Nhờ anh nghe thử ở mạch 4: tên điểm và tên đoạn đọc từng chữ như "A B", "M N", "H", "G", "O" (hh1 ý a và b, hh4 ý b, hh5 ý b, hh9 ý c); "Ta lét" ở hh7 ý a, "Pi ta go" ở hh9 ý a, "chữ Dét" ở hh2 ý b.
 - Nhờ anh nghe thử ở mạch 5: "xăng ti mét vuông", "đề xi mét khối" (kh1 ý b, kh5 ý b), "ba phẩy mười bốn" (kh3), "Kê ốp" ở kh9 ý b, tên đoạn "S O", "S M" ở kh8 và kh9.
 - Nhờ anh nghe thử ở mạch 6: "không phẩy bốn lăm", "không phẩy sáu hai" (tk9 ý a), "ba phẩy sáu độ" (tk4 ý b), "oẳn tù tì" (tk3 ý a), "ki lô gam" (tk4 ý a, tk7).
-- Mỗi mạch thêm chừng 10 MB tiếng, nhiều mạch thì lần tải đầu sẽ nặng (29/12/2026, sau núi 5 Tiếng Anh: 8366 file, 164 MB; máy mới tải từ trang thật mất 18 phút, lúc còn 151 MB là 16 phút, 113 MB là 11 phút; iPad đang dùng chỉ tải phần mới). Có thể chỉ tải mạch đang học và mạch kế tiếp, đổi lại mở mạch chưa tải lúc mất mạng thì không có tiếng. Mới là đề xuất, làm thì phải hỏi anh.
+- Nhờ anh nghe thử ở núi Hệ phương trình: cặp số đọc liền như "cặp mười, hai" (he3 ý a), chữ a, b, x, y đọc một mình (he5 ý b), "một phần mười lăm" (he8 ý a), "không phẩy không năm x" (he8 ý b), phím bấm máy tính (he4 ý c).
+- Phím máy tính cầm tay dạy ở he4 ý c chưa được bấm thử trên máy thật: 570VN PLUS (MODE, 5, 1), 580VN X (MENU, 9, 1, 2), và dòng tiếng Anh máy hiện khi hệ vô nghiệm, vô số nghiệm. Nhờ anh bấm thử trên máy của cháu, đời khác thì phím có thể khác.
+- Mỗi mạch thêm chừng 10 MB tiếng, nhiều mạch thì lần tải đầu sẽ nặng (29/12/2026, sau núi 1 Toán 9: 8672 file, 173 MB; máy mới tải từ trang thật mất 18 phút lúc 164 MB, lúc còn 151 MB là 16 phút, 113 MB là 11 phút; iPad đang dùng chỉ tải phần mới). Có thể chỉ tải mạch đang học và mạch kế tiếp, đổi lại mở mạch chưa tải lúc mất mạng thì không có tiếng. Mới là đề xuất, làm thì phải hỏi anh.
 
 - **Thông báo trên màn hình chờ iPhone khi cháu nộp bài** (anh hỏi 27/12/2026, chưa làm, chờ anh chốt). Làm được bằng thông báo của chính app (Web Push): bố mẹ thêm app vào màn hình chính iPhone, cần iOS 16.4 trở lên, rồi bấm cho phép. Phải có thêm một trạm gửi nhỏ trên mạng vì app không có máy chủ, anh tự tạo tài khoản. Lời báo không ghi tên cháu. Không dùng ntfy.sh được, nơi ấy chặn trang web khác gửi tới.
 - Giọng cô Đoan Trang nói chung anh đã nghe, ổn (27/12/2026). Còn nhờ anh nghe riêng: ở núi 2 mấy chữ miền Trung mô, tê, răng, rứa (tv8 ý c), các từ láy (tv1 ý a, tv8 ý a), câu "ăn những hai bát" (tv8 ý b).

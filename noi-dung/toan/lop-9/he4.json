@@ -1,0 +1,242 @@
+{
+  "id": "he4",
+  "ten": "Cộng đại số và bấm máy",
+  "lop": 9,
+  "sgk": "Toán 9, Bài 2",
+  "mo_ta": "Cộng hai dòng cho một ẩn biến mất, bấm máy để dò lại, rồi giải trọn một hệ vào vở.",
+  "y": [
+    {
+      "id": "a",
+      "ten": "Cộng, trừ cho mất một ẩn",
+      "giang": [
+        { "dang": "chao", "noi": "Chào em! Hà mua hai bánh mì, một hộp sữa, hết bốn mươi hai nghìn. Nam mua hai bánh mì, ba hộp sữa, hết sáu mươi sáu nghìn. Đố em, một hộp sữa giá bao nhiêu?", "bang": "Hà: 2 bánh mì, 1 hộp sữa: 42 nghìn\nNam: 2 bánh mì, 3 hộp sữa: 66 nghìn", "cho": 5 },
+        { "noi": "Số bánh mì như nhau. Nam trả nhiều hơn hai mươi tư nghìn, chỉ vì mua hơn hai hộp sữa. Vậy mỗi hộp mười hai nghìn. Chẳng cần rút thế gì cả!", "bang": "Hơn 2 hộp sữa: hơn 24 nghìn\nMột hộp sữa: 12 nghìn" },
+        { "xoa": true, "noi": "Viết thành hệ nhé. Bánh mì x nghìn, sữa y nghìn. Lấy dòng dưới trừ dòng trên, trừ từng vế. Hai x trừ hai x là hết sạch.", "bang": "$~he(2x + y = 42; 2x + 3y = 66)$\nDưới trừ trên: $~2y = 24 => y = 12$" },
+        { "noi": "Thay y bằng mười hai vào một dòng, dòng nào cũng được. Hai x cộng mười hai bằng bốn mươi hai, x bằng mười lăm.", "bang": "$~2x + 12 = 42 => x = 15$\nNghiệm: $(15; 12)$" },
+        { "dang": "nghi", "xoa": true, "noi": "Còn hệ này, thầy muốn y biến mất. Theo em nên cộng hay trừ hai dòng? Em nhìn kĩ dấu đứng trước y nhé.", "bang": "$~he(3x + 2y = 16; x - 2y = 0)$", "cho": 5 },
+        { "noi": "Cộng! Hai y cộng với trừ hai y là hết. Còn lại bốn x bằng mười sáu, x bằng bốn. Thay vào dòng dưới, y bằng hai.", "bang": "Cộng hai dòng: $~4x = 16 => x = 4$\n$~4 - 2y = 0 => y = 2$\nNghiệm: $(4; 2)$" },
+        { "xoa": true, "noi": "Thế là có quy tắc. Hai số đứng trước cùng một ẩn mà đối nhau thì cộng, bằng nhau thì trừ. Mục đích chỉ có một: cho ẩn ấy biến mất.", "bang": "$2y$ và $-2y$, đối nhau: **cộng**\n$2x$ và $2x$, bằng nhau: **trừ**\nTên gọi: phương pháp **cộng đại số**" },
+        { "xoa": true, "noi": "Em thử nhé. Hệ này làm gì thì mất được một ẩn?", "bang": "$~he(5x - 3y = 1; 2x + 3y = 13)$", "chon": ["Cộng hai dòng", "Trừ hai dòng", "Đổi chỗ hai dòng"], "dung": 0, "khen": "Hay lắm! Trừ ba y với ba y là hai số đối nhau, cộng lại là hết. Còn bảy x bằng mười bốn thôi.", "khen_lai": "Được rồi, cộng hai dòng! Em đã để ý đến dấu trước y.", "sua": [null, "Trừ ba y mà trừ tiếp ba y nữa thì thành trừ sáu y, chữ y vẫn còn nguyên. Em chọn lại nhé.", "Đổi chỗ thì hai dòng vẫn y như cũ, có mất ẩn nào đâu. Em nhìn dấu trước y xem. Em chọn lại nhé."] },
+        { "xoa": true, "noi": "Trừ hai dòng là chỗ hay sai dấu nhất, vì trừ đi một số âm thì thành cộng. Em nhìn thầy làm chậm từng số nhé.", "bang": "$~he(4x + 3y = 6; 4x - y = 14)$\nTrên trừ dưới: $3y - (-y) = 4y$" },
+        { "noi": "Vế phải cũng phải trừ: sáu trừ mười bốn bằng âm tám. Bốn y bằng âm tám, y bằng âm hai. Thay vào dòng dưới, x bằng ba.", "bang": "$~4y = 6 - 14 = -8 => y = -2$\n$~4x - (-2) = 14 => 4x = 12 => x = 3$\nNghiệm: $(3; -2)$" },
+        { "dang": "mung", "xoa": true, "noi": "Đối nhau thì cộng, bằng nhau thì trừ. Nhìn dấu trước, tính sau, thế là không sợ nhầm nữa. Mình vào làm vài câu nhé!", "bang": "Đối nhau: **cộng**\nBằng nhau: **trừ**" }
+      ],
+      "ghi_nho": ["Hai số trước cùng một ẩn **đối nhau thì cộng**, **bằng nhau thì trừ** hai phương trình.", "Trừ hai dòng: trừ đi số âm thì thành cộng, và nhớ trừ **cả vế phải**.", "Tìm được một số rồi thì thay vào một dòng để tìm số kia."],
+      "cau": [
+        { "id": "a1", "dang": "chon", "muc": 1, "de": "Hệ $~he(3x + 4y = 10; 5x - 4y = 6)$: làm gì để mất một ẩn?", "dung": "Cộng hai dòng, mất $y$", "nhieu": [{ "c": "Trừ hai dòng, mất $y$", "vi": "$4y$ trừ đi $-4y$ thành $8y$, vẫn còn $y$." }, { "c": "Cộng hai dòng, mất $x$", "vi": "$3x$ cộng $5x$ thành $8x$, vẫn còn $x$." }, { "c": "Trừ hai dòng, mất $x$", "vi": "$3x$ trừ $5x$ thành $-2x$, vẫn còn $x$." }], "goi_y": ["Tìm ẩn có hai số đứng trước bằng nhau hoặc đối nhau.", "Đối nhau thì cộng, bằng nhau thì trừ."], "giai": ["$4y$ và $-4y$ đối nhau nên cộng hai dòng thì mất $y$, còn $~8x = 16$"],
+          "khac": [{ "de": "Hệ $~he(7x + 2y = 9; 7x - 3y = 4)$: làm gì để mất một ẩn?", "dung": "Trừ hai dòng, mất $x$", "nhieu": [{ "c": "Cộng hai dòng, mất $x$", "vi": "$7x$ cộng $7x$ thành $14x$, vẫn còn $x$." }, { "c": "Cộng hai dòng, mất $y$", "vi": "$2y$ cộng $-3y$ thành $-y$, vẫn còn $y$." }, { "c": "Trừ hai dòng, mất $y$", "vi": "$2y$ trừ $-3y$ thành $5y$, vẫn còn $y$." }], "goi_y": ["Tìm ẩn có hai số đứng trước bằng nhau hoặc đối nhau.", "Đối nhau thì cộng, bằng nhau thì trừ."], "giai": ["$7x$ và $7x$ bằng nhau nên trừ hai dòng thì mất $x$, còn $~5y = 5$"] }] },
+        { "id": "a2", "dang": "dien", "muc": 1, "tham": { "a": "2..6", "d": "2..5", "b": "2..5", "m": "1..3", "n": "1..3" }, "voi": ["a != d", "d*m - b*n > 0"], "de": "Cộng từng vế hai phương trình của hệ $~he({a}x + {b}y = {a*m+b*n}; {d}x - {b}y = {d*m-b*n})$ thì mất $y$. Khi đó, số đứng trước $x$ là số nào?", "dap": "{a+d}", "goi_y": ["${b}y$ và $-{b}y$ cộng lại là hết.", "Còn lại ${a}x$ cộng ${d}x$."], "giai": ["${a}x + {d}x = {a+d}x$"] },
+        { "id": "a3", "dang": "dien", "muc": 1, "kieu": "cap", "tham": { "m": "4..12", "n": "1..6" }, "voi": ["m > n"], "de": "Giải hệ phương trình $~he(x + y = {m+n}; x - y = {m-n})$", "dap": "{m}; {n}", "goi_y": ["$y$ và $-y$ đối nhau, cộng hai dòng là mất $y$.", "$~2x = {2*m}$. Tìm $x$ rồi thay vào dòng trên."], "giai": ["Cộng hai dòng: $~2x = {2*m}$, nên $~x = {m}$", "Thay vào dòng trên: $~{m} + y = {m+n}$, nên $~y = {n}$"] },
+        { "id": "a4", "dang": "dien", "muc": 2, "kieu": "cap", "tham": { "a": "2..5", "b": "2..4", "d": "2..4", "m": "1..5", "n": "1..4" }, "voi": ["m != n", "a != d", "d*m - b*n != 0"], "de": "Giải hệ phương trình $~he({a}x + {b}y = {a*m+b*n}; {d}x - {b}y = {d*m-b*n})$", "dap": "{m}; {n}", "goi_y": ["Hai số đứng trước $y$ là {b} và $-{b}$: đối nhau.", "Cộng hai dòng rồi tìm $x$, sau đó thay vào dòng trên."], "giai": ["Cộng hai dòng: $~{a+d}x = {(a+d)*m}$, nên $~x = {m}$", "Thay vào dòng trên: $~{a*m} + {b}y = {a*m+b*n}$, nên $~y = {n}$"] },
+        { "id": "a5", "dang": "dien", "muc": 2, "kieu": "cap", "tham": { "a": "2..5", "b": "4..7", "d": "2|3", "m": "1..5", "n": "-3..4" }, "voi": ["b - d != 1", "n != 0", "m != n", "a*m + b*n != 0", "a*m + d*n != 0"], "de": "Giải hệ phương trình $~he({a}x + {b}y = {a*m+b*n}; {a}x + {d}y = {a*m+d*n})$", "dap": "{m}; {n}", "goi_y": ["Hai số đứng trước $x$ cùng là {a}: bằng nhau.", "Lấy dòng trên trừ dòng dưới, nhớ trừ cả vế phải."], "giai": ["Trên trừ dưới: $~{b-d}y = {(b-d)*n}$, nên $~y = {n}$", "Thay vào dòng dưới rồi chuyển vế: $~{a}x = {a*m}$, nên $~x = {m}$"] },
+        { "id": "a6", "dang": "tim-loi", "muc": 2, "de": "Bạn Minh giải hệ $~he(3x + 5y = 1; 3x - 2y = 8)$, lấy dòng trên trừ dòng dưới. Tìm dòng sai", "dong": ["$~5y - 2y = 1 - 8$", "$~3y = -7$", "$~y = -7/3$"], "sai": 0, "sua": "$~5y - (-2y) = 1 - 8$, tức là $~7y = -7$", "goi_y": ["Dòng dưới có $-2y$. Trừ đi $-2y$ thì thành gì?", "Trừ đi số âm là cộng với số đối."], "giai": ["$5y - (-2y) = 5y + 2y$, được $~7y = -7$", "Vậy $~y = -1$, và $~x = 2$"],
+          "khac": [{ "de": "Bạn Nam giải hệ $~he(2x + 7y = 11; 2x + 3y = 7)$, lấy dòng trên trừ dòng dưới. Tìm dòng sai", "dong": ["$~7y - 3y = 11 - 7$", "$~4y = 18$", "$~y = 9/2$"], "sai": 1, "sua": "$~4y = 4$, rồi $~y = 1$", "goi_y": ["Từng dòng một: vế trái trước, vế phải sau.", "$11 - 7$ bằng mấy?"], "giai": ["$11 - 7 = 4$, bạn Nam lại đem cộng thành 18.", "Vậy $~4y = 4$, nên $~y = 1$ và $~x = 2$"] }] },
+        { "id": "a7", "dang": "ghep", "muc": 2, "de": "Cộng hoặc trừ hai dòng cho mất một ẩn. Ghép mỗi hệ với phương trình nhận được", "cap": [["$~he(2x + y = 7; 3x - y = 8)$", "$~5x = 15$"], ["$~he(x + 4y = 9; x + y = 3)$", "$~3y = 6$"], ["$~he(x - 3y = 2; 2x + 3y = 13)$", "$~3x = 15$"], ["$~he(3x + 2y = 8; x + 2y = 4)$", "$~2x = 4$"]], "goi_y": ["Đối nhau thì cộng, bằng nhau thì trừ.", "Có một hệ mất $x$: hệ ấy có hai số trước $x$ bằng nhau. Ba hệ kia mất $y$."], "giai": ["$2x + 3x = 5x$ và $7 + 8 = 15$", "$4y - y = 3y$ và $9 - 3 = 6$", "$x + 2x = 3x$ và $2 + 13 = 15$", "$3x - x = 2x$ và $8 - 4 = 4$"],
+          "khac": [{ "cap": [["$~he(4x - y = 5; 2x + y = 7)$", "$~6x = 12$"], ["$~he(x + 5y = 8; x - y = 2)$", "$~6y = 6$"], ["$~he(x + 2y = 9; x - 2y = 1)$", "$~2x = 10$"], ["$~he(2x + 3y = 0; 2x - y = 8)$", "$~4y = -8$"]], "goi_y": ["Đối nhau thì cộng, bằng nhau thì trừ.", "Trừ đi $-y$ thì thành cộng $y$."], "giai": ["$4x + 2x = 6x$ và $5 + 7 = 12$", "$5y - (-y) = 6y$ và $8 - 2 = 6$", "$x + x = 2x$ và $9 + 1 = 10$", "$3y - (-y) = 4y$ và $0 - 8 = -8$"] }] },
+        { "id": "a8", "dang": "dien", "muc": 3, "kieu": "cap", "nhan": ["Quyển vở", "Cây bút"], "don_vi": "nghìn", "tham": { "p": "7..12", "q": "3..6", "a": "2..5", "b": "1..3", "d": "4..6" }, "voi": ["a != b", "d - b != 1"], "de": "Hà mua {a} quyển vở và {b} cây bút hết {a*p+b*q} nghìn. Nam mua {a} quyển vở và {d} cây bút cùng loại hết {a*p+d*q} nghìn. Mỗi thứ giá bao nhiêu nghìn đồng?", "pt": "he({a}x + {b}y = {a*p+b*q}; {a}x + {d}y = {a*p+d*q})", "dap": "{p}; {q}", "goi_y": ["Hai bạn mua số vở bằng nhau. Nam trả hơn vì mua nhiều bút hơn.", "Lấy dòng của Nam trừ dòng của Hà: $~{d-b}y = {(d-b)*q}$"], "giai": ["Gọi giá quyển vở là $x$, cây bút là $y$ (nghìn đồng).", "Dòng của Nam trừ dòng của Hà: $~{d-b}y = {(d-b)*q}$, nên $~y = {q}$", "Thay lại: $~{a}x + {b*q} = {a*p+b*q}$, nên $~x = {p}$"] },
+        { "id": "a9", "dang": "dien", "muc": 3, "hoi": "x + y", "tham": { "a": "2..5", "b": "2..5", "m": "1..6", "n": "1..6" }, "voi": ["a > b", "m != n"], "de": "Biết $~he({a}x + {b}y = {a*m+b*n}; {b}x + {a}y = {b*m+a*n})$. Tính tổng $x + y$", "dap": "{m+n}", "goi_y": ["Đề chỉ hỏi tổng. Thử cộng hai dòng xem được gì.", "${a}x + {b}x$ và ${b}y + {a}y$ cùng có số {a+b}."], "giai": ["Cộng hai dòng: $~{a+b}x + {a+b}y = {(a+b)*(m+n)}$", "Chia cả hai vế cho {a+b}: $~x + y = {m+n}$"] }
+      ]
+    },
+    {
+      "id": "b",
+      "ten": "Nhân trước rồi mới cộng",
+      "giang": [
+        { "dang": "chao", "noi": "Chào em! Nam leo cầu thang, mỗi bước hai bậc. Hà mỗi bước ba bậc. Cùng đi từ dưới lên, bậc nào cả hai bạn cùng đặt chân tới đầu tiên?", "bang": "Nam: mỗi bước 2 bậc\nHà: mỗi bước 3 bậc", "cho": 4 },
+        { "noi": "Bậc thứ sáu! Nam đi ba bước, Hà đi hai bước. Chuyện cầu thang này giúp em giải những hệ mà cộng hay trừ đều chưa mất ẩn.", "bang": "$2 * 3 = 3 * 2 = 6$" },
+        { "xoa": true, "noi": "Như hệ này. Trước x là hai với ba, không bằng nhau, cũng chẳng đối nhau. Cộng hay trừ thì x vẫn còn. Làm sao bây giờ?", "bang": "$~he(2x + 5y = 1; 3x + 4y = 5)$", "cho": 4 },
+        { "noi": "Cho cả hai cùng lên bậc sáu! Dòng trên nhân ba, dòng dưới nhân hai. Đã nhân là nhân hết mọi số trong dòng, kể cả vế phải.", "bang": "Trên nhân 3, dưới nhân 2:\n$~he(6x + 15y = 3; 6x + 8y = 10)$" },
+        { "xoa": true, "noi": "Sáu x bằng nhau rồi, trừ là xong. Bảy y bằng âm bảy, y bằng âm một. Thay vào dòng trên lúc đầu, x bằng ba.", "bang": "$~he(6x + 15y = 3; 6x + 8y = 10)$\nTrừ: $~7y = -7 => y = -1$\n$~2x - 5 = 1 => x = 3$. Nghiệm: $(3; -1)$" },
+        { "xoa": true, "noi": "Có khi chỉ cần nhân một dòng. Nhìn y nhé: trên là trừ y, dưới là ba y. Nhân dòng trên với ba thì được hai số đối nhau.", "bang": "$~he(4x - y = 5; 5x + 3y = 19)$\nTrên nhân 3: $~he(12x - 3y = 15; 5x + 3y = 19)$" },
+        { "noi": "Cộng hai dòng, y biến mất. Mười bảy x bằng ba mươi tư, x bằng hai, rồi y bằng ba. Nhân một dòng là đủ thì đừng nhân cả hai.", "bang": "Cộng: $~17x = 34 => x = 2$\n$~8 - y = 5 => y = 3$" },
+        { "xoa": true, "noi": "Đến lượt em. Muốn mất y ở hệ này thì nhân thế nào?", "bang": "$~he(3x + 2y = 7; 5x - 3y = -1)$", "chon": ["Trên nhân 5, dưới nhân 3", "Trên nhân 2, dưới nhân 3", "Trên nhân 3, dưới nhân 2"], "dung": 2, "khen": "Chuẩn luôn! Sáu y với trừ sáu y, cộng lại là hết. Em đã cho hai bạn gặp nhau ở bậc sáu.", "khen_lai": "Khớp rồi, nhân chéo nhau: dòng trên lấy số ba, dòng dưới lấy số hai.", "sua": ["Nhân thế thì hai số trước x bằng nhau, mất x mất rồi. Thầy đang muốn mất y cơ. Em chọn lại nhé.", "Em nhân thử xem: trên thành bốn y, dưới thành trừ chín y. Chưa đối nhau đâu. Em chọn lại nhé.", null] },
+        { "xoa": true, "noi": "Lỗi hay gặp nhất là nhân vế trái mà quên vế phải. Đã nhân ba thì ba số trong dòng đều phải nhân ba, không chừa số nào.", "bang": "$~4x - y = 5$, nhân 3:\n$~12x - 3y = 5$ ✗\n$~12x - 3y = 15$ ✓" },
+        { "xoa": true, "noi": "Vậy lúc nào thế, lúc nào cộng? Có ẩn không kèm số đứng trước thì thế cũng nhàn. Còn lại thì cộng cho gọn. Cách nào cũng ra cùng một nghiệm.", "bang": "Có ẩn không kèm số đứng trước: **thế** hay **cộng** đều được\nẨn nào cũng có số đứng trước: **nhân** rồi **cộng**" },
+        { "dang": "mung", "xoa": true, "noi": "Từ giờ, không hệ nào làm khó được em nữa. Chưa bằng nhau thì mình làm cho bằng nhau. Vào luyện tay thôi!", "bang": "**Nhân** cho bằng nhau hoặc đối nhau\nRồi **cộng** hoặc **trừ**" }
+      ],
+      "ghi_nho": ["Chưa bằng nhau, chưa đối nhau thì **nhân** từng dòng với số thích hợp rồi mới cộng hoặc trừ.", "Đã nhân thì nhân **cả ba số** trong dòng, kể cả vế phải.", "Có ẩn không kèm số đứng trước thì dùng phương pháp thế cũng nhanh."],
+      "cau": [
+        { "id": "b1", "dang": "dien", "muc": 1, "tham": { "a": "2..6", "b": "2..6", "c": "4..9", "k": "2..5" }, "voi": ["a != b", "c != 5"], "de": "Nhân hai vế của phương trình $~{a}x - {b}y = {c}$ với {k} thì vế phải thành số nào?", "dap": "{k*c}", "goi_y": ["Vế trái nhân {k} thì vế phải cũng nhân {k}."], "giai": ["${c} * {k} = {k*c}$"] },
+        { "id": "b2", "dang": "chon", "muc": 1, "de": "Hệ $~he(5x + 2y = 9; 3x - 4y = -5)$: làm gì trước để khi cộng hai dòng thì mất $y$?", "dung": "Nhân dòng trên với 2", "nhieu": [{ "c": "Nhân dòng dưới với 2", "vi": "Khi đó là $2y$ và $-8y$, chưa đối nhau." }, { "c": "Nhân dòng trên với 4", "vi": "Khi đó là $8y$ và $-4y$, chưa đối nhau." }, { "c": "Nhân dòng trên với 3", "vi": "Khi đó là $6y$ và $-4y$, chưa đối nhau." }], "goi_y": ["Cần hai số trước $y$ đối nhau.", "Dòng dưới đang có $-4y$. Làm sao để dòng trên có $4y$?"], "giai": ["Nhân dòng trên với 2: $~10x + 4y = 18$", "$4y$ và $-4y$ đối nhau, cộng lại là hết."],
+          "khac": [{ "de": "Hệ $~he(7x - 3y = 11; 2x + y = 5)$: làm gì trước để khi cộng hai dòng thì mất $y$?", "dung": "Nhân dòng dưới với 3", "nhieu": [{ "c": "Nhân dòng trên với 3", "vi": "Khi đó là $-9y$ và $y$, chưa đối nhau." }, { "c": "Nhân dòng dưới với 7", "vi": "Khi đó là $-3y$ và $7y$, chưa đối nhau." }, { "c": "Nhân dòng dưới với 2", "vi": "Khi đó là $-3y$ và $2y$, chưa đối nhau." }], "goi_y": ["Cần hai số trước $y$ đối nhau.", "Dòng trên đang có $-3y$. Làm sao để dòng dưới có $3y$?"], "giai": ["Nhân dòng dưới với 3: $~6x + 3y = 15$", "$-3y$ và $3y$ đối nhau, cộng lại là hết."] }] },
+        { "id": "b3", "dang": "dien", "muc": 2, "kieu": "cap", "tham": { "a": "2..5", "b": "2..5", "k": "2..4", "m": "1..4", "n": "1..5" }, "voi": ["m != n", "a*m - n > 0", "a != 4"], "de": "Giải hệ phương trình $~he({a}x - y = {a*m-n}; {b}x + {k}y = {b*m+k*n})$", "dap": "{m}; {n}", "goi_y": ["Nhân dòng trên với {k} để có $-{k}y$.", "Rồi cộng hai dòng, $y$ sẽ mất."], "giai": ["Trên nhân {k}: $~{a*k}x - {k}y = {k*(a*m-n)}$", "Cộng hai dòng: $~{a*k+b}x = {(a*k+b)*m}$, nên $~x = {m}$", "Thay vào dòng trên: $~{a*m} - y = {a*m-n}$, nên $~y = {n}$"] },
+        { "id": "b4", "dang": "chon", "muc": 2, "de": "Nhân dòng trên với 2, dòng dưới với 3 thì hệ $~he(3x - 2y = 4; 2x + 5y = 9)$ trở thành", "dung": "$~he(6x - 4y = 8; 6x + 15y = 27)$", "nhieu": [{ "c": "$~he(6x - 4y = 4; 6x + 15y = 9)$", "vi": "Quên nhân vế phải." }, { "c": "$~he(6x - 2y = 8; 6x + 5y = 27)$", "vi": "Quên nhân số đứng trước $y$." }, { "c": "$~he(6x - 4y = 8; 6x + 10y = 27)$", "vi": "Dòng dưới nhân 3, nên $5y$ thành $15y$." }], "goi_y": ["Nhân cả ba số trong mỗi dòng.", "Dòng dưới: $5y$ nhân 3 và 9 nhân 3."], "giai": ["Trên nhân 2: $~6x - 4y = 8$", "Dưới nhân 3: $~6x + 15y = 27$"],
+          "khac": [{ "de": "Nhân dòng trên với 3, dòng dưới với 4 thì hệ $~he(4x + 3y = 5; 3x - 5y = 11)$ trở thành", "dung": "$~he(12x + 9y = 15; 12x - 20y = 44)$", "nhieu": [{ "c": "$~he(12x + 9y = 5; 12x - 20y = 11)$", "vi": "Quên nhân vế phải." }, { "c": "$~he(12x + 3y = 15; 12x - 5y = 44)$", "vi": "Quên nhân số đứng trước $y$." }, { "c": "$~he(12x + 9y = 15; 12x + 20y = 44)$", "vi": "Dòng dưới có $-5y$, nhân 4 phải ra $-20y$." }], "goi_y": ["Nhân cả ba số trong mỗi dòng.", "Dòng dưới: $-5y$ nhân 4 và 11 nhân 4."], "giai": ["Trên nhân 3: $~12x + 9y = 15$", "Dưới nhân 4: $~12x - 20y = 44$"] }] },
+        { "id": "b5", "dang": "dien", "muc": 2, "kieu": "cap", "tham": { "a": "2..5", "b": "2..4", "c": "2..5", "d": "3|5", "m": "1..4", "n": "-3..4", "e": "a*m+b*n", "f": "c*m-d*n" }, "voi": ["n != 0", "m != n", "a != c", "b != d", "e != 0", "f != 0", "100*a + 10*b + c != 325"], "de": "Giải hệ phương trình $~he({a}x + {b}y = {e}; {c}x - {d}y = {f})$", "dap": "{m}; {n}", "goi_y": ["Hai số trước $y$ là {b} và $-{d}$. Cho cùng lên ${b*d}y$.", "Trên nhân {d}, dưới nhân {b}, rồi cộng."], "giai": ["Trên nhân {d}: $~{a*d}x + {b*d}y = {d*e}$", "Dưới nhân {b}: $~{b*c}x - {b*d}y = {b*f}$", "Cộng: $~{a*d+b*c}x = {d*e+b*f}$, nên $~x = {m}$. Thay vào dòng trên được $~y = {n}$"] },
+        { "id": "b6", "dang": "sap-xep", "muc": 2, "de": "Xếp các bước giải hệ phương trình $~he(2x + 3y = 8; 5x - 2y = 1)$", "buoc": ["Nhân dòng trên với 2, dòng dưới với 3", "Được hệ $~he(4x + 6y = 16; 15x - 6y = 3)$", "Cộng hai dòng: $~19x = 19$, nên $~x = 1$", "Thay vào dòng trên: $~2 + 3y = 8$, nên $~y = 2$", "Vậy nghiệm của hệ là $(1; 2)$"], "goi_y": ["Phải nhân trước thì hai số trước $y$ mới đối nhau.", "Mất $y$ thì tìm được $x$ trước."], "giai": ["Nhân, viết hệ mới, cộng, tìm $x$, thay lại tìm $y$, kết luận."],
+          "khac": [{ "de": "Xếp các bước giải hệ phương trình $~he(3x - 4y = 2; 4x + 3y = 11)$", "buoc": ["Nhân dòng trên với 3, dòng dưới với 4", "Được hệ $~he(9x - 12y = 6; 16x + 12y = 44)$", "Cộng hai dòng: $~25x = 50$, nên $~x = 2$", "Thay vào dòng dưới: $~8 + 3y = 11$, nên $~y = 1$", "Vậy nghiệm của hệ là $(2; 1)$"], "goi_y": ["Phải nhân trước thì hai số trước $y$ mới đối nhau.", "Mất $y$ thì tìm được $x$ trước."], "giai": ["Nhân, viết hệ mới, cộng, tìm $x$, thay lại tìm $y$, kết luận."] }] },
+        { "id": "b7", "dang": "tim-loi", "muc": 2, "de": "Bạn Nam giải hệ $~he(2x + 3y = 4; 3x - y = -5)$. Tìm dòng sai", "dong": ["Dưới nhân 3: $~9x - 3y = -5$", "Cộng với dòng trên: $~11x = -1$", "$~x = -1/11$"], "sai": 0, "sua": "$~9x - 3y = -15$, cộng lại được $~x = -1$", "goi_y": ["Nhân 3 thì những số nào phải nhân?", "Xem lại vế phải của dòng 1."], "giai": ["Vế phải cũng nhân 3: $~9x - 3y = -15$", "Cộng với dòng trên: $~11x = -11$, nên $~x = -1$ và $~y = 2$"],
+          "khac": [{ "de": "Bạn Hà giải hệ $~he(3x + 2y = 5; 5x + 4y = 7)$. Tìm dòng sai", "dong": ["Trên nhân 2: $~6x + 4y = 10$", "Cộng với dòng dưới, mất $y$: $~11x = 17$", "$~x = 17/11$"], "sai": 1, "sua": "$4y$ và $4y$ bằng nhau nên phải **trừ**: $~x = 3$", "goi_y": ["Hai số trước $y$ bây giờ bằng nhau hay đối nhau?", "Bằng nhau thì cộng hay trừ?"], "giai": ["$4y$ và $4y$ bằng nhau, phải trừ thì mới mất $y$.", "$~6x - 5x = 10 - 7$, nên $~x = 3$ và $~y = -2$"] }] },
+        { "id": "b8", "dang": "dien", "muc": 3, "kieu": "cap", "de": "Giải hệ phương trình $~he(0,2x + 0,5y = 1,6; 0,3x - 0,4y = 0,1)$", "dap": "3; 2", "goi_y": ["Nhân cả hai dòng với 10 cho hết dấu phẩy.", "$~he(2x + 5y = 16; 3x - 4y = 1)$. Cho $x$ cùng lên $6x$."], "giai": ["Nhân hai dòng với 10: $~he(2x + 5y = 16; 3x - 4y = 1)$", "Trên nhân 3, dưới nhân 2: $~he(6x + 15y = 48; 6x - 8y = 2)$", "Trừ: $~23y = 46$, nên $~y = 2$. Thay lại: $~x = 3$"],
+          "khac": [{ "de": "Giải hệ phương trình $~he(0,3x - 0,2y = 1; 0,4x + 0,5y = 2,1)$", "dap": "4; 1", "goi_y": ["Nhân cả hai dòng với 10 cho hết dấu phẩy.", "$~he(3x - 2y = 10; 4x + 5y = 21)$. Cho $x$ cùng lên $12x$."], "giai": ["Nhân hai dòng với 10: $~he(3x - 2y = 10; 4x + 5y = 21)$", "Trên nhân 4, dưới nhân 3: $~he(12x - 8y = 40; 12x + 15y = 63)$", "Trừ: $~-23y = -23$, nên $~y = 1$. Thay lại: $~x = 4$"] }] },
+        { "id": "b9", "dang": "dien", "muc": 3, "kieu": "cap", "pt": "he(2x + 3y = 7; 3x - 2y = 4)", "de": "Hai đường thẳng biểu diễn nghiệm của $~2x + 3y = 7$ và $~3x - 2y = 4$ gặp nhau ở điểm nào?", "dap": "2; 1", "goi_y": ["Điểm chung của hai đường thẳng là nghiệm của hệ.", "Trên nhân 2, dưới nhân 3 rồi cộng."], "giai": ["Điểm chung là nghiệm của hệ $~he(2x + 3y = 7; 3x - 2y = 4)$", "$~he(4x + 6y = 14; 9x - 6y = 12)$, cộng: $~13x = 26$, nên $~x = 2$", "Thay lại: $~4 + 3y = 7$, nên $~y = 1$"],
+          "khac": [{ "pt": "he(3x + 5y = 1; 4x - 3y = 11)", "de": "Hai đường thẳng biểu diễn nghiệm của $~3x + 5y = 1$ và $~4x - 3y = 11$ gặp nhau ở điểm nào?", "dap": "2; -1", "goi_y": ["Điểm chung của hai đường thẳng là nghiệm của hệ.", "Trên nhân 3, dưới nhân 5 rồi cộng."], "giai": ["Điểm chung là nghiệm của hệ $~he(3x + 5y = 1; 4x - 3y = 11)$", "$~he(9x + 15y = 3; 20x - 15y = 55)$, cộng: $~29x = 58$, nên $~x = 2$", "Thay lại: $~6 + 5y = 1$, nên $~y = -1$"] }] }
+      ]
+    },
+    {
+      "id": "c",
+      "ten": "Bấm máy dò lại, viết bài đủ điểm",
+      "giang": [
+        { "dang": "chao", "noi": "Chào em! Giải xong một hệ dài, em có muốn có một bạn ngồi cạnh, lặng lẽ dò lại giùm không? Bạn ấy nằm sẵn trong cặp em đấy: cái máy tính cầm tay.", "bang": "$~he(2x - 3y = 8; 5x + 2y = 1)$" },
+        { "xoa": true, "noi": "Lấy máy ra để cạnh, mình bấm cùng nhau. Trước hết vào mục giải hệ hai ẩn. Máy của em loại nào thì bấm theo dòng ấy.", "bang": "fx-570VN PLUS: bấm **MODE**, **5**, **1**\nfx-580VN X: bấm **MENU**, **9**, **1**, **2**", "cho": 6 },
+        { "xoa": true, "noi": "Máy hiện một bảng trống, chờ em nhập. Mỗi dòng ba số: số trước x, số trước y, rồi vế phải. Thiếu một dấu trừ là ra nghiệm khác ngay.", "hinh": { "loai": "bang", "hang": [["Dòng trên", "2", "-3", "8"], ["Dòng dưới", "5", "2", "1"]] }, "bang": "$~he(2x - 3y = 8; 5x + 2y = 1)$", "cho": 6 },
+        { "noi": "Nhập mỗi số xong thì bấm phím bằng. Đủ sáu số, bấm bằng lần nữa, máy hiện x, bấm tiếp, máy hiện y. Một và âm hai, đúng chưa?", "bang": "Máy báo $~x = 1$, $~y = -2$" },
+        { "dang": "nghi", "xoa": true, "noi": "Nhưng máy khó tính lắm: x phải đứng trước, y đứng giữa, số đứng riêng ở vế phải. Hệ này thì nhập luôn được không?", "bang": "$~he(y = 3x - 5; 2x + y = 5)$", "cho": 4 },
+        { "noi": "Chưa được. Chuyển ba x về vế trái đã, rồi nhập âm ba, một, âm năm. Dòng nào thiếu một ẩn, thì chỗ ấy em nhập số không.", "bang": "Viết lại: $~he(-3x + y = -5; 2x + y = 5)$\nDòng trên nhập: $-3$, 1, $-5$" },
+        { "xoa": true, "noi": "Em thử nhé. Phương trình bốn x bằng y cộng bảy, thì nhập ba số nào?", "bang": "$~4x = y + 7$", "chon": ["4; 1; 7", "4; $-1$; 7", "4; $-1$; $-7$"], "dung": 1, "khen": "Tốt lắm! Chỉ y phải chuyển vế nên chỉ y đổi dấu. Số bảy đứng yên một chỗ.", "khen_lai": "Được rồi đấy! Chuyển y sang trái thì thành trừ y, bảy vẫn giữ nguyên.", "sua": ["Số y đang ở vế phải, chuyển sang trái thì dấu của nó thế nào? Em chọn lại nhé.", null, "Số bảy vốn ở vế phải rồi, nó có phải chuyển đâu mà đổi dấu. Em chọn lại nhé."] },
+        { "xoa": true, "noi": "Có lúc máy không hiện số, mà hiện một dòng tiếng Anh. Em nhớ hai dòng này. Vì sao lại có chuyện ấy, chặng sau thầy kể kĩ.", "bang": "No Solution: hệ **vô nghiệm**\nInfinite Solution: hệ có **vô số nghiệm**\nCó máy ghi tắt là Infinite Sol" },
+        { "xoa": true, "noi": "Nhưng máy chỉ để dò lại thôi. Bài tự luận mà chỉ ghi mỗi đáp số thì mất gần hết điểm, vì người chấm cần thấy từng bước của em.", "bang": "Trắc nghiệm: bấm máy cho nhanh\nTự luận: **viết đủ các bước**, bấm máy để dò" },
+        { "xoa": true, "noi": "Khi giảng, thầy nói dòng trên, dòng dưới cho nhanh. Còn viết vào vở, em phải ghi là phương trình thứ nhất, phương trình thứ hai, như trong sách.", "bang": "Nói: dòng trên. Viết: **phương trình thứ nhất**\nNói: dòng dưới. Viết: **phương trình thứ hai**" },
+        { "xoa": true, "noi": "Viết thế nào cho đủ điểm? Trước hết nói rõ em làm gì với hai phương trình, rồi viết phương trình còn một ẩn và số tìm được.", "bang": "$~he(5x + 2y = 9; 5x - y = 3)$\nTrừ từng vế hai phương trình, ta được $~3y = 6$, suy ra $~y = 2$." },
+        { "noi": "Rồi thế y vào một phương trình để tìm x. Sau cùng là câu hay bị quên nhất: vậy hệ phương trình có nghiệm là cặp một, hai.", "bang": "Thế $~y = 2$ vào phương trình thứ hai: $~5x - 2 = 3$, suy ra $~x = 1$.\nVậy hệ phương trình có nghiệm là $(1; 2)$." },
+        { "dang": "mung", "xoa": true, "noi": "Đến lượt em cầm bút! Làm vài câu, rồi thầy đưa một hệ để em giải trọn vẹn vào vở. Bố mẹ sẽ chấm từng bước cho em đấy.", "bang": "Tay viết **đủ bước**, máy **dò lại**" }
+      ],
+      "ghi_nho": ["Bài tự luận phải viết **đủ các bước**, máy tính chỉ để dò lại.", "Trước khi nhập: đưa về đúng khuôn $~ax + by = c$, nhớ cả dấu trừ. Thiếu ẩn nào thì nhập 0.", "Câu cuối luôn là: \"Vậy hệ phương trình có nghiệm là ...\""],
+      "cau": [
+        { "id": "c1", "dang": "chon", "muc": 1, "de": "Bấm máy giải hệ $~he(3x - y = 7; x + 4y = 11)$, dòng trên phải nhập ba số nào?", "dung": "3; $-1$; 7", "nhieu": [{ "c": "3; 1; 7", "vi": "Trước $y$ là dấu trừ, nên phải nhập $-1$." }, { "c": "3; 0; 7", "vi": "Vẫn có $y$ ở dòng trên, nhập 0 là bỏ mất $y$." }, { "c": "7; 3; $-1$", "vi": "Thứ tự là: số trước $x$, số trước $y$, rồi vế phải." }], "goi_y": ["Thứ tự nhập: số trước $x$, số trước $y$, vế phải.", "$-y$ nghĩa là mấy nhân $y$?"], "giai": ["$~3x - y = 7$ là $~3x + (-1)y = 7$, nhập 3; $-1$; 7"],
+          "khac": [{ "de": "Bấm máy giải hệ $~he(-x + 5y = 3; 2x + 3y = 7)$, dòng trên phải nhập ba số nào?", "dung": "$-1$; 5; 3", "nhieu": [{ "c": "1; 5; 3", "vi": "Trước $x$ là dấu trừ, nên phải nhập $-1$." }, { "c": "0; 5; 3", "vi": "Vẫn có $x$ ở dòng trên, nhập 0 là bỏ mất $x$." }, { "c": "5; $-1$; 3", "vi": "Thứ tự là: số trước $x$, số trước $y$, rồi vế phải." }], "goi_y": ["Thứ tự nhập: số trước $x$, số trước $y$, vế phải.", "$-x$ nghĩa là mấy nhân $x$?"], "giai": ["$~-x + 5y = 3$ là $~(-1)x + 5y = 3$, nhập $-1$; 5; 3"] }] },
+        { "id": "c2", "dang": "chon", "muc": 1, "de": "Giải hệ trên máy, máy hiện **No Solution**. Điều đó nghĩa là gì?", "dung": "Hệ vô nghiệm", "nhieu": [{ "c": "Hệ có vô số nghiệm", "vi": "Vô số nghiệm thì máy hiện Infinite Solution." }, { "c": "Nghiệm của hệ là $(0; 0)$", "vi": "Nghiệm là $(0; 0)$ thì máy hiện hai số 0." }, { "c": "Em nhập thiếu số", "vi": "Thiếu số thì máy chưa giải. Đây là câu trả lời của máy, bằng tiếng Anh." }], "goi_y": ["Solution là nghiệm, No là không."], "giai": ["No Solution: không có nghiệm, tức là hệ vô nghiệm."],
+          "khac": [{ "de": "Giải hệ trên máy, máy hiện **Infinite Solution**. Điều đó nghĩa là gì?", "dung": "Hệ có vô số nghiệm", "nhieu": [{ "c": "Hệ vô nghiệm", "vi": "Vô nghiệm thì máy hiện No Solution." }, { "c": "Nghiệm của hệ là $(0; 0)$", "vi": "Nghiệm là $(0; 0)$ thì máy hiện hai số 0." }, { "c": "Em nhập thiếu số", "vi": "Thiếu số thì máy chưa giải. Đây là câu trả lời của máy, bằng tiếng Anh." }], "goi_y": ["Solution là nghiệm, Infinite là nhiều vô kể."], "giai": ["Infinite Solution: nhiều nghiệm không kể hết, tức là vô số nghiệm."] }] },
+        { "id": "c3", "dang": "dien", "muc": 2, "kieu": "cap", "tham": { "a": "6..9", "b": "4..7", "c": "3..8", "d": "5..9", "m": "-6..9", "n": "-7..8", "e": "a*m-b*n", "f": "c*m+d*n" }, "voi": ["m != 0", "n != 0", "m != n", "e != 0", "f != 0"], "de": "Lấy máy tính cầm tay ra và giải hệ phương trình $~he({a}x - {b}y = {e}; {c}x + {d}y = {f})$", "dap": "{m}; {n}", "goi_y": ["Dòng trên nhập: {a}; $-{b}$; ${e}$", "Dòng dưới nhập: {c}; {d}; ${f}$"], "giai": ["Nhập {a}; $-{b}$; ${e}$ rồi {c}; {d}; ${f}$", "Máy hiện $~x = {m}$, $~y = {n}$"] },
+        { "id": "c4", "dang": "chon", "muc": 2, "de": "Viết $~2y = 5 - 3x$ về đúng khuôn để nhập vào máy", "dung": "$~3x + 2y = 5$", "nhieu": [{ "c": "$~-3x + 2y = 5$", "vi": "Chuyển $-3x$ sang vế trái thì phải đổi thành $3x$." }, { "c": "$~3x - 2y = 5$", "vi": "$2y$ đang ở vế trái, không phải chuyển nên giữ nguyên dấu." }, { "c": "$~2x + 3y = 5$", "vi": "Đổi nhầm chỗ rồi: 3 đi với $x$, 2 đi với $y$." }], "goi_y": ["Khuôn là: $x$ trước, $y$ sau, số đứng riêng ở vế phải.", "Chỉ số hạng nào chuyển vế mới đổi dấu."], "giai": ["Chuyển $-3x$ sang vế trái: $~3x + 2y = 5$"],
+          "khac": [{ "de": "Viết $~x = 4y - 6$ về đúng khuôn để nhập vào máy", "dung": "$~x - 4y = -6$", "nhieu": [{ "c": "$~x + 4y = -6$", "vi": "Chuyển $4y$ sang vế trái thì phải đổi thành $-4y$." }, { "c": "$~x - 4y = 6$", "vi": "$-6$ đang ở vế phải, không phải chuyển nên giữ nguyên dấu." }, { "c": "$~4x - y = -6$", "vi": "Đổi nhầm chỗ rồi: số 4 đi với $y$." }], "goi_y": ["Khuôn là: $x$ trước, $y$ sau, số đứng riêng ở vế phải.", "Chỉ số hạng nào chuyển vế mới đổi dấu."], "giai": ["Chuyển $4y$ sang vế trái: $~x - 4y = -6$"] }] },
+        { "id": "c5", "dang": "sap-xep", "muc": 2, "de": "Xếp thành lời giải đủ điểm cho hệ $~he(4x + y = 7; 2x - y = 5)$", "buoc": ["Cộng từng vế hai phương trình, ta được $~6x = 12$", "Suy ra $~x = 2$", "Thế $~x = 2$ vào phương trình thứ nhất: $~8 + y = 7$", "Suy ra $~y = -1$", "Vậy hệ phương trình có nghiệm là $(2; -1)$"], "goi_y": ["Mở đầu: nói rõ em làm gì với hai phương trình.", "Câu cuối là câu kết luận."], "giai": ["Làm mất một ẩn, tìm số thứ nhất, thế vào tìm số thứ hai, kết luận."],
+          "khac": [{ "de": "Xếp thành lời giải đủ điểm cho hệ $~he(3x + 2y = 0; 3x - y = 9)$", "buoc": ["Trừ từng vế hai phương trình, ta được $~3y = -9$", "Suy ra $~y = -3$", "Thế $~y = -3$ vào phương trình thứ hai: $~3x + 3 = 9$", "Suy ra $~x = 2$", "Vậy hệ phương trình có nghiệm là $(2; -3)$"], "goi_y": ["Mở đầu: nói rõ em làm gì với hai phương trình.", "Câu cuối là câu kết luận."], "giai": ["Làm mất một ẩn, tìm số thứ nhất, thế vào tìm số thứ hai, kết luận."] }] },
+        { "id": "c6", "dang": "dien", "muc": 2, "kieu": "cap", "tham": { "a": "2..4", "b": "1..6", "c": "3..6", "m": "2..6", "n": "a*m-b", "d": "c*m-n" }, "voi": ["a != c", "n != 0", "m != n", "d > 0", "a*b != 15"], "de": "Viết hệ về đúng khuôn rồi bấm máy: $~he(y = {a}x - {b}; {c}x = y + {d})$", "dap": "{m}; {n}", "goi_y": ["Dòng trên thành $~-{a}x + y = -{b}$", "Dòng dưới thành $~{c}x - y = {d}$"], "giai": ["Viết lại: $~he(-{a}x + y = -{b}; {c}x - y = {d})$", "Máy hiện $~x = {m}$, $~y = {n}$"] },
+        { "id": "c7", "dang": "chon", "muc": 3, "de": "Nam giải hệ $~he(2x - 3y = 9; x + 2y = 1)$ ra $(3; -1)$, nhưng bấm máy lại ra $(15; -7)$. Chuyện gì đã xảy ra?", "dung": "Nam nhập máy thiếu dấu trừ trước số 3", "nhieu": [{ "c": "Nam giải sai, máy mới đúng", "vi": "Thử $(15; -7)$ vào dòng trên: $2 * 15 - 3 * (-7) = 51$, khác 9." }, { "c": "Hệ này có hai nghiệm", "vi": "Hai đường thẳng khác nhau có nhiều nhất một điểm chung." }, { "c": "Cả hai đều sai", "vi": "Thử $(3; -1)$: $2 * 3 - 3 * (-1) = 9$ và $3 + 2 * (-1) = 1$, khớp cả hai." }], "goi_y": ["Thử cả hai cặp số vào hệ xem cặp nào khớp.", "Cặp máy báo là nghiệm của hệ nào? Thử đổi một dấu xem."], "giai": ["$(3; -1)$ khớp cả hai dòng, nên Nam giải đúng.", "$2 * 15 + 3 * (-7) = 9$: máy đang giải hệ có $2x + 3y$, tức là thiếu dấu trừ."],
+          "khac": [{ "de": "Hà giải hệ $~he(3x - y = 8; 2x + 3y = 9)$ ra $(3; 1)$, nhưng bấm máy lại ra $(15/7; 11/7)$. Chuyện gì đã xảy ra?", "dung": "Hà nhập máy thiếu dấu trừ trước $y$", "nhieu": [{ "c": "Hà giải sai, máy mới đúng", "vi": "Thử cặp máy báo vào dòng trên: $3 * 15/7 - 11/7 = 34/7$, khác 8." }, { "c": "Hệ này có hai nghiệm", "vi": "Hai đường thẳng khác nhau có nhiều nhất một điểm chung." }, { "c": "Cả hai đều sai", "vi": "Thử $(3; 1)$: $3 * 3 - 1 = 8$ và $2 * 3 + 3 * 1 = 9$, khớp cả hai." }], "goi_y": ["Thử cả hai cặp số vào hệ xem cặp nào khớp.", "Cặp máy báo là nghiệm của hệ nào? Thử đổi một dấu xem."], "giai": ["$(3; 1)$ khớp cả hai dòng, nên Hà giải đúng.", "$3 * 15/7 + 11/7 = 8$: máy đang giải hệ có $3x + y$, tức là thiếu dấu trừ."] }] },
+        { "id": "c8", "dang": "dung-sai", "muc": 3, "de": "Minh giải hệ $~he(x + 4y = 6; 3x - 2y = 4)$. Mỗi ý sau đúng hay sai?", "cac_y": [{ "c": "Nhân dòng dưới với 2 rồi cộng hai dòng thì mất $y$.", "dung": true, "vi": "$4y$ và $-4y$ đối nhau." }, { "c": "Khi đó được $~7x = 10$", "dung": false, "vi": "Vế phải cũng nhân 2: $6 + 8 = 14$, nên $~7x = 14$" }, { "c": "Nghiệm của hệ là $(2; 1)$.", "dung": true, "vi": "$2 + 4 * 1 = 6$ và $3 * 2 - 2 * 1 = 4$" }, { "c": "Trong bài tự luận, Minh chỉ cần ghi đáp số máy báo.", "dung": false, "vi": "Tự luận chấm theo từng bước, phải viết đủ lời giải." }], "goi_y": ["Làm từng bước ra nháp, rồi bấm máy dò lại.", "Nhân 2 thì vế phải của dòng dưới thành mấy?"], "giai": ["Dưới nhân 2: $~6x - 4y = 8$. Cộng với dòng trên: $~7x = 14$", "Vậy $~x = 2$, thế vào dòng trên được $~y = 1$"],
+          "khac": [{ "de": "Hà giải hệ $~he(5x + y = 3; 2x + 3y = -4)$. Mỗi ý sau đúng hay sai?", "cac_y": [{ "c": "Nhân dòng trên với 3 rồi trừ hai dòng thì mất $y$.", "dung": true, "vi": "$3y$ và $3y$ bằng nhau." }, { "c": "Khi đó được $~13x = 13$", "dung": true, "vi": "$15x - 2x = 13x$ và $9 - (-4) = 13$" }, { "c": "Nghiệm của hệ là $(-2; 1)$.", "dung": false, "vi": "Đổi nhầm chỗ hai số. Nghiệm là $(1; -2)$." }, { "c": "Nhập dòng dưới vào máy là 2; 3; 4.", "dung": false, "vi": "Vế phải là $-4$, không được bỏ dấu trừ." }], "goi_y": ["Làm từng bước ra nháp, rồi bấm máy dò lại.", "Trừ đi $-4$ thì thành cộng 4."], "giai": ["Trên nhân 3: $~15x + 3y = 9$. Trừ dòng dưới: $~13x = 13$", "Vậy $~x = 1$, thế vào dòng trên được $~y = -2$"] }] }
+      ],
+      "viet": {
+        "toan": true,
+        "phan": [
+          {
+            "ten": "Lời giải",
+            "khung": [
+              {
+                "ten": "Mất một ẩn",
+                "viec": "Nói rõ em nhân, cộng, trừ hay thế thế nào, rồi viết phương trình chỉ còn một ẩn.",
+                "dau": "Nhân hai vế của phương trình thứ ... với ..., ta được ... (hoặc: Từ phương trình thứ ..., ta có ...)"
+              },
+              {
+                "ten": "Số thứ nhất",
+                "viec": "Giải phương trình ấy, tìm ra một số.",
+                "dau": "Suy ra ..."
+              },
+              {
+                "ten": "Số thứ hai",
+                "viec": "Thế số vừa tìm vào một phương trình của hệ để tìm số còn lại.",
+                "dau": "Thế ... vào phương trình thứ ..., ta được ..."
+              },
+              {
+                "ten": "Kết luận",
+                "viec": "Viết nghiệm thành một cặp số.",
+                "dau": "Vậy hệ phương trình có nghiệm là ..."
+              }
+            ],
+            "goi_y": ["Nhìn xem ẩn nào dễ làm cho mất hơn.", "Đã nhân một dòng thì nhân cả vế phải.", "Cặp số viết $x$ trước, $y$ sau."]
+          }
+        ],
+        "soat": ["Em đã thử cặp số vào **cả hai** phương trình", "Em đã bấm máy dò lại", "Bài có đủ bốn phần, có câu \"Vậy ...\" ở cuối"],
+        "muc": [
+          {
+            "ten": "Làm mất một ẩn",
+            "diem": 1,
+            "dat": "Có nói cách làm và ra đúng phương trình còn một ẩn. Con làm khác bài mẫu vẫn được: thay số đúng ở bài mẫu vào phương trình của con, hai vế bằng nhau là đúng. Đúng cách mà nhầm một phép tính, hoặc đúng mà không nói cách làm, thì cho một nửa.",
+            "chua": "Làm sai cách nên ẩn không mất, hoặc bỏ hẳn bước này.",
+            "khen": "Con biết làm mất một ẩn và nói rõ mình làm gì.",
+            "sua": "Con xem lại bước nhân rồi cộng hoặc trừ hai phương trình, nhân thì nhân cả vế phải.",
+            "sua_ngan": "bước làm mất một ẩn"
+          },
+          {
+            "ten": "Tìm đúng hai số",
+            "diem": 1,
+            "dat": "Cả $x$ và $y$ đều đúng, có viết phép tính. Đúng một số thì cho một nửa.",
+            "chua": "Sai cả hai số, hoặc chỉ ghi đáp số.",
+            "khen": "Con tính đúng cả hai số.",
+            "sua": "Con thế số vừa tìm vào phương trình rồi tính lại số còn lại.",
+            "sua_ngan": "chỗ tính hai số"
+          },
+          {
+            "ten": "Câu kết luận",
+            "diem": 0.5,
+            "dat": "Có câu \"Vậy hệ phương trình có nghiệm là\" và cặp số viết $x$ trước, $y$ sau. Hai số ở trên có tính sai thì phần này vẫn được điểm.",
+            "chua": "Quên câu kết luận, hoặc viết $y$ trước $x$.",
+            "khen": "Con nhớ viết câu kết luận.",
+            "sua": "Con viết thêm câu \"Vậy hệ phương trình có nghiệm là\" ở cuối bài.",
+            "sua_ngan": "câu kết luận"
+          },
+          {
+            "ten": "Trình bày",
+            "diem": 0.5,
+            "dat": "Mỗi bước một dòng, người khác đọc hiểu ngay.",
+            "chua": "Viết dồn một dòng, tẩy xoá khó đọc, hoặc các bước không nối nhau.",
+            "khen": "Bài con trình bày gọn gàng, dễ theo dõi.",
+            "sua": "Con viết mỗi bước xuống một dòng cho dễ đọc.",
+            "sua_ngan": "cách trình bày"
+          }
+        ],
+        "uu_tien": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "de": [
+          {
+            "hoi": "Hệ thứ nhất",
+            "doc": "Giải hệ phương trình $~he(3x + 2y = 8; 5x - 4y = 6)$",
+            "pt": "he(3x + 2y = 8; 5x - 4y = 6)",
+            "phe": [
+              {
+                "ten": "Bài giải",
+                "mau": [
+                  ["Nhân hai vế của phương trình thứ nhất với 2, ta được $~6x + 4y = 16$.\nCộng từng vế với phương trình thứ hai, ta được $~11x = 22$.", "Suy ra $~x = 2$.", "Thế $~x = 2$ vào phương trình thứ nhất, ta được $~6 + 2y = 8$, suy ra $~y = 1$.", "Vậy hệ phương trình có nghiệm là $(2; 1)$."]
+                ]
+              }
+            ]
+          },
+          {
+            "hoi": "Hệ thứ hai",
+            "doc": "Giải hệ phương trình $~he(2x - 3y = 7; 4x + y = 7)$",
+            "pt": "he(2x - 3y = 7; 4x + y = 7)",
+            "phe": [
+              {
+                "ten": "Bài giải",
+                "mau": [
+                  ["Nhân hai vế của phương trình thứ nhất với 2, ta được $~4x - 6y = 14$.\nLấy phương trình thứ hai trừ phương trình này, ta được $~7y = -7$.", "Suy ra $~y = -1$.", "Thế $~y = -1$ vào phương trình thứ hai, ta được $~4x - 1 = 7$, suy ra $~x = 2$.", "Vậy hệ phương trình có nghiệm là $(2; -1)$."]
+                ]
+              }
+            ]
+          },
+          {
+            "hoi": "Hệ thứ ba",
+            "doc": "Giải hệ phương trình $~he(5x + 2y = 4; 3x - y = 9)$",
+            "pt": "he(5x + 2y = 4; 3x - y = 9)",
+            "phe": [
+              {
+                "ten": "Bài giải",
+                "mau": [
+                  ["Nhân hai vế của phương trình thứ hai với 2, ta được $~6x - 2y = 18$.\nCộng từng vế với phương trình thứ nhất, ta được $~11x = 22$.", "Suy ra $~x = 2$.", "Thế $~x = 2$ vào phương trình thứ hai, ta được $~6 - y = 9$, suy ra $~y = -3$.", "Vậy hệ phương trình có nghiệm là $(2; -3)$."]
+                ]
+              }
+            ]
+          },
+          {
+            "hoi": "Hệ thứ tư",
+            "doc": "Giải hệ phương trình $~he(x + 3y = 5; 2x - 5y = -12)$",
+            "pt": "he(x + 3y = 5; 2x - 5y = -12)",
+            "phe": [
+              {
+                "ten": "Bài giải",
+                "mau": [
+                  ["Từ phương trình thứ nhất, ta có $~x = 5 - 3y$.\nThế vào phương trình thứ hai, ta được $~2(5 - 3y) - 5y = -12$ hay $~10 - 11y = -12$.", "Suy ra $~y = 2$.", "Từ $~x = 5 - 3y$, ta được $~x = 5 - 3 * 2 = -1$.", "Vậy hệ phương trình có nghiệm là $(-1; 2)$."]
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    }
+  ]
+}

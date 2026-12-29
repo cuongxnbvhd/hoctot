@@ -100,6 +100,24 @@
         { "id": "tk8", "lop": 8, "ten": "Tính xác suất bằng tỉ số", "file": "lop-8/tk8.json" },
         { "id": "tk9", "lop": 8, "ten": "Xác suất trong đời thật", "file": "lop-8/tk9.json" }
       ]
+    },
+    {
+      "id": "he-phuong-trinh",
+      "ten": "Hệ phương trình",
+      "dich": "Đỉnh Hệ phương trình lớp 9",
+      "thi": { "id": "thi-he", "file": "thi/thi-he.json" },
+      "chuong": "Chương I",
+      "ki": 1,
+      "chang": [
+        { "id": "he1", "lop": 9, "ten": "Phương trình hai ẩn", "file": "lop-9/he1.json" },
+        { "id": "he2", "lop": 9, "ten": "Hệ và nghiệm của hệ", "file": "lop-9/he2.json" },
+        { "id": "he3", "lop": 9, "ten": "Phương pháp thế", "file": "lop-9/he3.json" },
+        { "id": "he4", "lop": 9, "ten": "Cộng đại số và bấm máy", "file": "lop-9/he4.json" },
+        { "id": "he5", "lop": 9, "ten": "Vô nghiệm, vô số nghiệm", "file": "lop-9/he5.json" },
+        { "id": "he6", "lop": 9, "ten": "Lập hệ: tìm số, mua bán", "file": "lop-9/he6.json" },
+        { "id": "he7", "lop": 9, "ten": "Lập hệ: chuyển động", "file": "lop-9/he7.json" },
+        { "id": "he8", "lop": 9, "ten": "Làm chung việc, phần trăm", "file": "lop-9/he8.json" }
+      ]
     }
   ]
 }

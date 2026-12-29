@@ -1,0 +1,42 @@
+{
+  "id": "thi-he",
+  "ten": "Bài thi Hệ phương trình",
+  "de": [
+    { "tu": ["he1"], "cau": [1, 0, 0] },
+    { "tu": ["he2"], "cau": [1, 1, 0] },
+    { "tu": ["he3"], "cau": [1, 1, 0] },
+    { "tu": ["he4"], "cau": [1, 2, 0] },
+    { "tu": ["he5"], "cau": [1, 1, 0] },
+    { "tu": ["he6"], "cau": [1, 2, 0] },
+    { "tu": ["he7"], "cau": [0, 2, 1] },
+    { "tu": ["he8"], "cau": [0, 1, 1] },
+    { "tu": ["thi-he/a"], "cau": [0, 0, 1] },
+    { "tu": ["thi-he/b"], "cau": [0, 0, 1] }
+  ],
+  "y": [
+    {
+      "id": "a",
+      "ten": "Tổng hợp hệ phương trình",
+      "ghi_nho": ["Chưa biết $m$ thì tìm $x$, $y$ từ những điều đã biết trước, rồi thay vào chỗ có $m$.", "Biết điểm, biết nghiệm thì thay vào phương trình.", "Hai ẩn cùng mất: câu vô lí thì vô nghiệm, câu luôn đúng thì vô số nghiệm."],
+      "cau": [
+        { "id": "a1", "dang": "dien", "muc": 3, "tham": { "k": "2|3", "n": "1..5", "a": "2..4" }, "de": "Tìm số $m$ để hệ $~he(x + y = m; {a}x - y = {a*k*n-n})$ có nghiệm mà $x$ gấp {k} lần $y$", "pt": "he({a}x - y = {a*k*n-n}; x = {k}y)", "hoi": "x + y", "dap": "{k*n+n}", "goi_y": ["$x$ gấp {k} lần $y$ thì viết được phương trình nào?", "Ghép $~x = {k}y$ với dòng dưới để tìm $x$, $y$ trước, rồi mới tìm $m$."], "giai": ["Giải hệ $~he({a}x - y = {a*k*n-n}; x = {k}y)$", "Thế: $~{a*k}y - y = {a*k*n-n}$, nên $~y = {n}$, $~x = {k*n}$", "Thay vào dòng trên: $~m = {k*n} + {n} = {k*n+n}$"] },
+        { "id": "a2", "dang": "dien", "muc": 3, "kieu": "cap", "nhan": ["Số $a$", "Số $b$"], "tham": { "x": "1..4", "p": "-3..4", "c": "-4..5", "y": "p*x+c" }, "voi": ["p != 0", "c != 0", "x + y != 0", "x != y", "y != 0"], "de": "Đường thẳng $~y = ax + b$ đi qua điểm $A(0; {c})$ và đi qua điểm chung của hai đường thẳng $~x + y = {x+y}$, $~x - y = {x-y}$. Tìm $a$ và $b$", "pt": "he(x + y = {x+y}; x - y = {x-y})", "hoi": "(y - ({c})):x; {c}", "dap": "{p}; {c}", "goi_y": ["Giải hệ để tìm điểm chung của hai đường thẳng trước.", "Rồi thay toạ độ của $A$ và của điểm chung vào $~y = ax + b$."], "giai": ["Giải hệ $~he(x + y = {x+y}; x - y = {x-y})$, điểm chung là $({x}; {y})$", "Thay toạ độ $A(0; {c})$: $b$ bằng ${c}$", "Điểm chung có $~x = {x}$, $~y = {y}$, nên $~a * {x} = {y-c}$, $a$ bằng ${p}$"] },
+        { "id": "a3", "dang": "dung-sai", "muc": 3, "de": "Cho hệ $~he(mx + y = 3; 2x + y = 5)$. Mỗi ý sau đúng hay sai?", "cac_y": [{ "c": "Khi $~m = 1$, hệ có nghiệm là $(2; 1)$.", "dung": true, "vi": "$2 + 1 = 3$ và $2 * 2 + 1 = 5$" }, { "c": "Khi $~m = 2$, hệ vô nghiệm.", "dung": true, "vi": "Trừ hai dòng thì còn $~0x + 0y = 2$, vô lí." }, { "c": "Khi $~m = 4$, hệ có nghiệm là $(1; 3)$.", "dung": false, "vi": "Thử dòng trên: $4 * 1 + 3 = 7$, khác 3." }, { "c": "Có một số $m$ làm cho hệ có vô số nghiệm.", "dung": false, "vi": "Muốn $x$ cũng mất thì $~m = 2$, nhưng khi đó hệ vô nghiệm." }], "goi_y": ["Với mỗi số $m$, thay vào rồi xét như hệ bình thường.", "Vô số nghiệm thì hai dòng phải nói cùng một điều."], "giai": ["Dưới trừ trên: $~2x - mx = 2$", "Khi $~m = 2$ thì $x$ mất, còn lại câu vô lí. Khi $m$ khác 2 thì hệ có một nghiệm."],
+          "khac": [{ "de": "Cho hệ $~he(x + y = 4; 3x + my = 12)$. Mỗi ý sau đúng hay sai?", "cac_y": [{ "c": "Khi $~m = 3$, hệ có vô số nghiệm.", "dung": true, "vi": "Trên nhân 3 thì ra đúng dòng dưới." }, { "c": "Khi $~m = 1$, hệ có nghiệm là $(4; 0)$.", "dung": true, "vi": "$4 + 0 = 4$ và $3 * 4 + 0 = 12$" }, { "c": "Khi $~m = -1$, hệ có nghiệm là $(2; 2)$.", "dung": false, "vi": "Thử dòng dưới: $3 * 2 - 2 = 4$, khác 12." }, { "c": "Có một số $m$ làm cho hệ vô nghiệm.", "dung": false, "vi": "Cặp $(4; 0)$ lúc nào cũng khớp cả hai dòng, $m$ là số nào cũng vậy." }], "goi_y": ["Với mỗi số $m$, thay vào rồi xét như hệ bình thường.", "Thử cặp $(4; 0)$ vào hệ xem $m$ có ảnh hưởng gì không."], "giai": ["Cặp $(4; 0)$ khớp $~x + y = 4$, và $3 * 4 + m * 0 = 12$ với mọi $m$.", "Vậy hệ luôn có ít nhất một nghiệm, và khi $~m = 3$ thì có vô số nghiệm."] }] },
+        { "id": "a4", "dang": "dien", "muc": 3, "kieu": "cap", "tham": { "a": "2..4", "b": "3|5", "c": "2..4", "k": "1..3", "h": "1..3", "m": "1..5", "n": "2..6", "e": "a*(m+k)-b*n", "f": "m+c*(n-h)" }, "voi": ["m != n", "e != 0", "f != 0"], "de": "Giải hệ phương trình $~he({a}(x + {k}) - {b}y = {e}; x + {c}(y - {h}) = {f})$", "dap": "{m}; {n}", "goi_y": ["Bỏ ngoặc, chuyển số đứng riêng sang vế phải để có hệ gọn.", "Ở dòng dưới, trước $x$ không có số nào: rút $x$ rồi thế."], "giai": ["Bỏ ngoặc rồi chuyển vế: $~he({a}x - {b}y = {e-a*k}; x + {c}y = {f+c*h})$", "Rút $~x = {f+c*h} - {c}y$, thế vào dòng trên, được $~y = {n}$", "Từ đó $~x = {m}$"] }
+      ]
+    },
+    {
+      "id": "b",
+      "ten": "Tổng hợp giải toán lập hệ",
+      "ghi_nho": ["Hai điều chưa biết là hai ẩn, hai câu trong đề là hai phương trình.", "Số có hai chữ số là $10x + y$. Tăng 10% là $1,1x$, giảm 10% là $0,9x$.", "Tìm được $x$, $y$ rồi thì đọc lại xem đề hỏi gì."],
+      "cau": [
+        { "id": "b1", "dang": "dien", "muc": 3, "tham": { "d": "1..4" }, "de": "Số có hai chữ số, hàng đơn vị hơn hàng chục {d}. Lấy số ấy chia cho tổng hai chữ số của nó thì được 4, dư 3. Tìm số đó", "pt": "he(y - x = {d}; 10x + y = 4(x + y) + 3)", "hoi": "10*x + y", "dap": "{10*(d+1)+2*d+1}", "goi_y": ["Số đó là $10x + y$, tổng hai chữ số là $x + y$.", "Số bị chia bằng số chia nhân thương, cộng số dư: $~10x + y = 4(x + y) + 3$"], "giai": ["$~he(y - x = {d}; 10x + y = 4(x + y) + 3)$", "Dòng dưới gọn lại: $~6x - 3y = 3$, tức là $~y = 2x - 1$", "Thế vào dòng trên: $~x - 1 = {d}$, nên $~x = {d+1}$, $~y = {2*d+1}$. Số đó là {10*(d+1)+2*d+1}."],
+          "khac": [{ "tham": { "d": "2..5" }, "de": "Số có hai chữ số, hàng chục hơn hàng đơn vị {d}. Lấy số ấy chia cho tổng hai chữ số của nó thì được 7, dư 3. Tìm số đó", "pt": "he(x - y = {d}; 10x + y = 7(x + y) + 3)", "hoi": "10*x + y", "dap": "{10*(2*d-1)+d-1}", "goi_y": ["Số đó là $10x + y$, tổng hai chữ số là $x + y$.", "Số bị chia bằng số chia nhân thương, cộng số dư: $~10x + y = 7(x + y) + 3$"], "giai": ["$~he(x - y = {d}; 10x + y = 7(x + y) + 3)$", "Dòng dưới gọn lại: $~3x - 6y = 3$, tức là $~x = 2y + 1$", "Thế vào dòng trên: $~y + 1 = {d}$, nên $~y = {d-1}$, $~x = {2*d-1}$. Số đó là {10*(2*d-1)+d-1}."] }] },
+        { "id": "b2", "dang": "dien", "muc": 3, "kieu": "cap", "nhan": ["Ô tô", "Xe máy"], "don_vi": "km/h", "tham": { "x": "50|60|70|80", "y": "30|40|50", "g": "10|20", "h": "10|20", "u": "(100+g):100", "v": "(100+h):100" }, "voi": ["g != h", "x > y"], "de": "Ô tô và xe máy đi lại phía nhau, mỗi giờ gần nhau thêm {x+y} km. Nếu ô tô tăng vận tốc {g}%, xe máy tăng vận tốc {h}% thì mỗi giờ gần nhau thêm {u*x+v*y} km. Tìm vận tốc lúc đầu của mỗi xe", "pt": "he(x + y = {x+y}; {,u}x + {,v}y = {u*x+v*y})", "dap": "{x}; {y}", "goi_y": ["Đi lại phía nhau thì mỗi giờ gần thêm $x + y$ km.", "Tăng {g}% là ${,u}x$, tăng {h}% là ${,v}y$."], "giai": ["Gọi vận tốc lúc đầu của ô tô là $x$, xe máy là $y$ (km/h).", "$~he(x + y = {x+y}; {,u}x + {,v}y = {u*x+v*y})$", "Giải hệ: $~x = {x}$, $~y = {y}$"] },
+        { "id": "b3", "dang": "dien", "muc": 3, "kieu": "cap", "nhan": ["1 kg nho", "1 kg lê"], "don_vi": "nghìn", "tham": { "x": "80|90|100|120", "y": "40|50|60", "a": "1..3", "b": "2..4" }, "voi": ["a != b"], "de": "Mua {a} kg nho và {b} kg lê hết {a*x+b*y} nghìn. Hôm sau nho giảm giá 20%, lê giảm giá 10% nên cũng mua chừng ấy chỉ hết {(8*a*x+9*b*y):10} nghìn. Lúc chưa giảm, mỗi kg từng loại giá bao nhiêu nghìn đồng?", "pt": "he({a}*x + {b}*y = {a*x+b*y}; 0,8*{a}*x + 0,9*{b}*y = {(8*a*x+9*b*y):10})", "dap": "{x}; {y}", "goi_y": ["Hôm sau 1 kg nho giá $0,8x$, 1 kg lê giá $0,9y$.", "Hôm sau mua {a} kg nho hết $0,8 * {a} * x = {,8*a/10}x$ nghìn."], "giai": ["Gọi giá 1 kg nho là $x$, 1 kg lê là $y$ (nghìn đồng).", "Hôm trước: $~{a} * x + {b} * y = {a*x+b*y}$. Hôm sau: $~{,8*a/10}x + {,9*b/10}y = {(8*a*x+9*b*y):10}$", "Giải hệ: $~x = {x}$, $~y = {y}$"] },
+        { "id": "b4", "dang": "dien", "muc": 3, "don_vi": "m²", "tham": { "x": "20|30|40|50", "y": "10|15|20|25" }, "voi": ["x > y"], "de": "Mảnh đất hình chữ nhật có chu vi {2*(x+y)} m. Nếu tăng chiều dài thêm 10% và chiều rộng thêm 20% thì chu vi là {(22*x+24*y):10} m. Tính diện tích mảnh đất lúc đầu", "pt": "he(2(x + y) = {2*(x+y)}; 2(1,1x + 1,2y) = {(22*x+24*y):10})", "hoi": "x*y", "dap": "{x*y}", "goi_y": ["Gọi chiều dài là $x$, chiều rộng là $y$. Chu vi bằng $2(x + y)$.", "Lúc sau chiều dài là $1,1x$, chiều rộng là $1,2y$."], "giai": ["$~he(2(x + y) = {2*(x+y)}; 2(1,1x + 1,2y) = {(22*x+24*y):10})$", "Giải hệ: $~x = {x}$, $~y = {y}$", "Diện tích lúc đầu: ${x} * {y} = {x*y}$ (m²)"] }
+      ]
+    }
+  ]
+}

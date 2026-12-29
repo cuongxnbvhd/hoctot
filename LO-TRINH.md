@@ -12,7 +12,7 @@ Cập nhật 29/12/2026. Thứ tự các mạch đã được chủ dự án đ�
 | 6 | Thống kê và xác suất | **Xong**, đã đẩy lên 26/12/2026 |
 | 7 | Lớp 9 từng bài, rồi luyện đề | Để sau, khi anh yêu cầu (26/12/2026) |
 | Văn | Trọng tâm lớp 6 đến 8, bốn núi (giọng Đoan Trang, xưng cô) | **Núi 1 xong**, đã đẩy lên 27/12/2026. **Núi 2 xong**, đã đẩy lên 27/12/2026. **Núi 3 xong**, đã đẩy lên 27/12/2026. **Núi riêng Đọc cùng sách** mới có 3 chặng, đã đẩy lên 27/12/2026. **Núi 4 xong**, đã đẩy lên 27/12/2026 |
-| Tiếng Anh | Trọng tâm lớp 6 đến 8, năm núi | **Núi 1 xong**, đã đẩy lên 28/12/2026. **Núi 2 xong**, đã đẩy lên 28/12/2026. **Núi 3 xong**, đã đẩy lên 29/12/2026. **Núi 4 xong** 29/12/2026, chưa đẩy lên. Việc tiếp theo là núi 5, cách làm ở [NUI-TIENG-ANH.md](NUI-TIENG-ANH.md) |
+| Tiếng Anh | Trọng tâm lớp 6 đến 8, năm núi | **Núi 1 xong**, đã đẩy lên 28/12/2026. **Núi 2 xong**, đã đẩy lên 28/12/2026. **Núi 3 xong**, đã đẩy lên 29/12/2026. **Núi 4 xong**, đã đẩy lên 29/12/2026. Việc tiếp theo là núi 5, cách làm ở [NUI-TIENG-ANH.md](NUI-TIENG-ANH.md) |
 | Văn 9, Tiếng Anh 9 | Đi chi tiết hơn | Để sau, khi anh yêu cầu |
 
 ## Đã xong
@@ -295,7 +295,7 @@ Sách có 36 bài, bài nào cũng trộn từ vựng, phát âm, ngữ pháp, b
 | 1. Câu đầu tiên (`cau-anh`) | Nói, viết, hỏi đúng một câu ở hiện tại | Chia động từ, đặt câu hỏi, và là nền của mọi phần khác | **Xong**, đã đẩy lên 28/12/2026 |
 | 2. Người và vật (`nguoi-vat`) | Nói đúng một hay nhiều, của ai, ở đâu, hơn kém | Trắc nghiệm ngữ pháp, phần so sánh rất hay ra | **Xong**, đã đẩy lên 28/12/2026 |
 | 3. Hôm qua, ngày mai (`thoi-gian`) | Kể chuyện đã qua, chuyện sắp tới, khuyên, đặt điều kiện | Chia động từ, câu điều kiện | **Xong**, đã đẩy lên 29/12/2026 |
-| 4. Nối câu, đổi câu (`noi-cau`) | Nối hai ý, viết lại câu, dựng câu từ gợi ý | Phần viết, 2 đến 3 điểm | **Xong** 29/12/2026, chưa đẩy lên |
+| 4. Nối câu, đổi câu (`noi-cau`) | Nối hai ý, viết lại câu, dựng câu từ gợi ý | Phần viết, 2 đến 3 điểm | **Xong**, đã đẩy lên 29/12/2026 |
 | 5. Đọc, nghe, viết (`ki-nang-anh`) | Làm trọn một đề kiểm tra | Phần nghe, phần đọc, đoạn văn, khoảng 6 điểm | Chưa làm |
 
 45 chặng, 122 ý, 5 bài thi cuối núi. Mỗi phiên một núi, theo đúng thứ tự trên: núi 4 cần so sánh của núi 2 và các thì của núi 3.
@@ -472,6 +472,7 @@ Khác lớp 6 đến 8: đi kỹ từng bài, có đề thi thử, có đồng h
 - Nhờ anh nghe thử ở núi Người và vật (Tiếng Anh): map, helpful, stall, shell, helmet, peaceful, age, guard, cake, onion, beef, pork, salt, gate, gifted, chicken, musical instrument, portrait, lion dance, thin, thing, orchard, her. Mấy câu: "two children", "have breakfast", "happy, happily", "Let's feed the cattle." và 36 câu nữa trong trang nghe. Trang bấm nghe là "Nghe thử núi 2.html", cùng chỗ với trang của núi 1.
 - Nhờ anh nghe thử ở núi Hôm qua, ngày mai (Tiếng Anh): goggles, marathon, tournament, man, men, throw, family gathering, behave, sell, outside, ocean, helicopter, reuse, board game, helped, flood, warn, habit, experience, bring, và 28 câu trong trang "Nghe thử núi 3.html", cùng chỗ với hai trang trước. Các từ này không nằm trong câu bắt em phân biệt âm.
 - Nhờ anh nghe thử ở núi Nối câu, đổi câu (Tiếng Anh): channel, cute, theatre, three, healthy, avoid, affect, acting, dull, here, hair, culture, bully, habitat, charge, language barrier, experiment, astronaut, galaxy, và 16 câu trong trang "Nghe thử núi 4.html", cùng chỗ với ba trang trước. Các từ này không nằm trong câu bắt em phân biệt âm. Nghe thêm ba chỗ dạy bằng tai: lên giọng, xuống giọng cuối câu hỏi (nc4 ý a, nc9 ý a), chữ nhấn cuối như Japanese, trainee (nc7 ý a), tour, tourist (nc5 ý a).
+- `luot.mjs` báo hai từ luyện lặp y hệt lượt trước: moving (nc3), function (tg7). Cháu làm lại thì gặp đúng câu xếp chữ cũ, không sai bài. Chỗ chọn từ nằm ở `luotTu` trong `app/luyen-tu.js`, sửa thì cả môn Tiếng Anh đổi theo nên phải chạy lại mọi chặng (29/12/2026).
 - Tám câu phân biệt âm ở núi Câu đầu tiên (ca3 đến ca6, ca9) có từ máy nghe chưa chắc: hand, learn, surf, bird, turn, under, kitchen, banana, cook, put, good. Anh nghe thấy rõ thì thôi, chưa rõ thì thay bằng từ trong danh sách ở NUI-TIENG-ANH.md mục 4, núi 2 đã thay.
 - Nhờ anh nghe thử ở núi Viết bài bảy câu hỏi ngắn máy đọc nhanh hơn hẳn các câu khác: vb1 ý b nhịp 3, vb2 ý c nhịp 3, vb3 ý b nhịp 3, vb4 ý b nhịp 2, vb5 ý c nhịp 5, vb6 ý a nhịp 6, vb9 ý a nhịp 5.
 

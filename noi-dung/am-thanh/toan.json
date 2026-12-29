@@ -1,6 +1,6 @@
 {
 "giong": "Hải Đăng",
-"nhip": 0.622,
+"nhip": 0.625,
 "loi": {
 "Bằng nhau chằn chặn! Ba phần tư với sáu phần tám, nhìn thì khác, mà hoá ra vẫn là từng ấy bánh.": {
 "f": "toan/54bd8271e8.mp3",
@@ -43920,6 +43920,1143 @@
 [
 20,
 5.15
+]
+]
+},
+"Chú thợ lợp mái tôn che cái hiên. Hiên rộng bốn mét, mái dốc mười lăm độ. Chú phải cắt tôn dài bao nhiêu, dựng cột cao chênh bao nhiêu? Em giúp chú nhé.": {
+"f": "toan/d34a6fbd21.mp3",
+"d": 9.32,
+"m": [
+[
+8,
+2.35
+],
+[
+17,
+5.31
+],
+[
+30,
+8.5
+]
+]
+},
+"Tam giác vuông có ba cạnh với hai góc nhọn. Biết vài thứ, đi tìm cho hết những thứ còn lại, người ta gọi là giải tam giác vuông.": {
+"f": "toan/3d481fa403.mp3",
+"d": 7.43,
+"m": [
+[
+10,
+2.61
+]
+]
+},
+"Bắt đầu từ thứ dễ nhất là góc. Hai góc nhọn phụ nhau mà. Góc C mười lăm độ, vậy góc B là bao nhiêu?": {
+"f": "toan/cf177b0f16.mp3",
+"d": 6.12,
+"m": [
+[
+8,
+2.01
+],
+[
+14,
+3.74
+]
+]
+},
+"Bảy mươi lăm độ. Tới cạnh A B, chỗ cột cao chênh: biết kề, tìm đối, gọi tang. Bốn nhân tang mười lăm độ, khoảng một phẩy không bảy mét.": {
+"f": "toan/2aa70f6705.mp3",
+"d": 7.94,
+"m": [
+[
+4,
+1.21
+],
+[
+18,
+5.18
+]
+]
+},
+"Rồi tấm tôn B C là cạnh huyền. Biết kề, tìm huyền, lấy bốn chia cô sin mười lăm độ, được khoảng bốn phẩy mười bốn mét.": {
+"f": "toan/574e105cb7.mp3",
+"d": 7.01,
+"m": [
+[
+8,
+2.22
+]
+]
+},
+"Sao thầy không lấy một phẩy không bảy vừa tìm được mà tính tiếp? Vì nó làm tròn rồi. Dùng nó thì tấm tôn ra bốn phẩy mười ba, lệch mất.": {
+"f": "toan/4b66bf1ce6.mp3",
+"d": 7.77,
+"m": [
+[
+14,
+3.43
+],
+[
+19,
+5.06
+]
+]
+},
+"Thầy làm trọn một bài. Cạnh huyền B C mười, góc B ba mươi lăm độ. Tìm góc trước, rồi hai cạnh, cạnh nào cũng tính từ số mười đề cho.": {
+"f": "toan/dfa3c15f43.mp3",
+"d": 8.24,
+"m": [
+[
+5,
+1.51
+],
+[
+16,
+4.42
+]
+]
+},
+"Tới phiên em. A C dài sáu, góc C năm mươi độ. Cạnh huyền B C tính bằng phép nào?": {
+"f": "toan/7c134e8d4c.mp3",
+"d": 5.38,
+"m": [
+[
+3,
+1.09
+],
+[
+12,
+3.64
+]
+]
+},
+"Khéo tay ghê! Kề với huyền là cô sin, huyền ở dưới mẫu nên chia.": {
+"f": "toan/a1f4f51a19.mp3",
+"d": 3.81,
+"m": [
+[
+3,
+1.44
+]
+]
+},
+"Chính là nó. Sáu chia cô sin năm mươi độ, dài hơn sáu.": {
+"f": "toan/b56c84679b.mp3",
+"d": 3.3,
+"m": [
+[
+3,
+1.08
+]
+]
+},
+"Nhân thì ngắn đi, mà cạnh huyền phải dài hơn sáu cơ. Em chọn lại nhé.": {
+"f": "toan/a5601ec436.mp3",
+"d": 4.5,
+"m": [
+[
+12,
+3.72
+]
+]
+},
+"Sin thì đi với cạnh đối. A C dính vào góc C thì là cạnh gì? Em chọn lại nhé.": {
+"f": "toan/f3977847bb.mp3",
+"d": 4.88,
+"m": [
+[
+6,
+1.73
+],
+[
+16,
+4.09
+]
+]
+},
+"Xong rồi thì soát bằng mắt: góc lớn hơn nhìn sang cạnh dài hơn, cạnh huyền dài nhất. Bài mẫu lúc nãy, năm mươi lăm độ nhìn sang tám phẩy hai, đẹp.": {
+"f": "toan/cf6a5b1fcf.mp3",
+"d": 7.87,
+"m": [
+[
+18,
+3.85
+]
+]
+},
+"Đố em: chỉ biết hai góc nhọn, không biết cạnh nào, thì có giải được tam giác không?": {
+"f": "toan/a6de96fa21.mp3",
+"d": 4.82,
+"m": []
+},
+"Không đâu. Tam giác to, tam giác nhỏ đều có thể mang hai góc ấy. Phải biết thêm một cạnh thì mới rõ là tam giác nào.": {
+"f": "toan/0d1d7bfd30.mp3",
+"d": 7.09,
+"m": [
+[
+2,
+0.98
+],
+[
+15,
+4.87
+]
+]
+},
+"Chú thợ cắt tôn dài bốn mét mười bốn, dựng cột chênh một mét linh bảy, lắp vào khít rịt. Giờ em lợp vài cái mái nhé!": {
+"f": "toan/b945ab00e7.mp3",
+"d": 7.07,
+"m": [
+[
+20,
+5.74
+]
+]
+},
+"Gió lớn làm cây tre gãy ngang, ngọn chúi xuống chạm đất. Chỗ gãy cách mặt đất ba mét, ngọn cách gốc năm mét. Lúc chưa gãy, cây tre cao bao nhiêu?": {
+"f": "toan/02444d1d2f.mp3",
+"d": 8.6,
+"m": [
+[
+12,
+3.68
+],
+[
+24,
+7.02
+]
+]
+},
+"Lần này không có góc nào, chỉ có hai cạnh. Không sao! Đoạn gãy B C là cạnh huyền, mà biết hai cạnh góc vuông thì đã có Pi ta go.": {
+"f": "toan/6b8c31c87f.mp3",
+"d": 7.79,
+"m": [
+[
+10,
+2.97
+],
+[
+12,
+4.18
+]
+]
+},
+"Phần còn đứng ba mét, phần gãy năm phẩy tám mét. Cộng lại, cây tre cao chừng tám phẩy tám mét.": {
+"f": "toan/e3a087e14a.mp3",
+"d": 5.14,
+"m": [
+[
+11,
+2.65
+]
+]
+},
+"Thế thân tre gãy nghiêng bao nhiêu độ so với mặt đất? Nhìn từ góc C: đối là ba, kề là năm. Em nhớ phím nào đi ngược từ tỉ số về góc chứ?": {
+"f": "toan/8af8ce072b.mp3",
+"d": 8.2,
+"m": [
+[
+12,
+2.69
+],
+[
+22,
+5.99
+]
+]
+},
+"Phím tang có số âm một bé xíu. Bấm với ba phần năm, được khoảng ba mươi mốt độ. Còn góc B thì lấy chín mươi trừ đi, năm mươi chín độ.": {
+"f": "toan/2b3d6803dd.mp3",
+"d": 8.09,
+"m": [
+[
+8,
+2.27
+],
+[
+19,
+5.42
+]
+]
+},
+"Vậy là có hai kiểu bài. Biết một cạnh với một góc như lúc nãy. Còn biết hai cạnh thì đi đường này.": {
+"f": "toan/a559856d8e.mp3",
+"d": 5.49,
+"m": [
+[
+6,
+1.85
+],
+[
+15,
+4.04
+]
+]
+},
+"Bài này biết cạnh huyền chín, cạnh A B dài năm. A B là kề của góc B, vậy lập cô sin: năm phần chín, góc B khoảng năm mươi sáu độ.": {
+"f": "toan/535ee97737.mp3",
+"d": 7.87,
+"m": [
+[
+11,
+2.9
+]
+]
+},
+"Cạnh thứ ba lấy bình phương cạnh huyền trừ đi. Nhớ là trừ nhé, vì mình đang tìm cạnh góc vuông.": {
+"f": "toan/3a14ff200d.mp3",
+"d": 4.68,
+"m": [
+[
+10,
+2.35
+]
+]
+},
+"Em làm nhé. Tam giác vuông tại A, A C dài bảy, B C dài mười. Muốn tìm góc B thì dùng dòng nào?": {
+"f": "toan/a5beffa7de.mp3",
+"d": 5.66,
+"m": [
+[
+3,
+1.05
+],
+[
+16,
+4.1
+]
+]
+},
+"Nhìn chuẩn quá! A C là đối của góc B, B C là huyền, nên là sin.": {
+"f": "toan/283405b3aa.mp3",
+"d": 4.34,
+"m": [
+[
+3,
+1.24
+]
+]
+},
+"Phải rồi, đối trên huyền là sin.": {
+"f": "toan/a7bb4b2095.mp3",
+"d": 2.17,
+"m": []
+},
+"Tang cần hai cạnh góc vuông. Mười là cạnh góc vuông hay cạnh huyền? Em chọn lại nhé.": {
+"f": "toan/63357cdbb5.mp3",
+"d": 4.52,
+"m": [
+[
+6,
+1.73
+],
+[
+14,
+3.65
+]
+]
+},
+"Cô sin cần cạnh kề. A C có chạm vào góc B không? Em chọn lại nhé.": {
+"f": "toan/16c0cc7213.mp3",
+"d": 4.55,
+"m": [
+[
+5,
+1.68
+],
+[
+13,
+3.73
+]
+]
+},
+"Tìm góc thì nên lập tỉ số từ hai số đề cho. Lấy cạnh vừa làm tròn mà lập, có khi góc lệch đi một độ.": {
+"f": "toan/814cde9183.mp3",
+"d": 6.1,
+"m": [
+[
+12,
+2.94
+]
+]
+},
+"Cây tre tám phẩy tám mét, cao hơn cả ngôi nhà hai tầng rồi. Gió có quật ngã thì mình vẫn đo được. Em làm vài bài cho chắc tay nhé!": {
+"f": "toan/b5c827154e.mp3",
+"d": 7.58,
+"m": [
+[
+14,
+3.85
+],
+[
+23,
+6.11
+]
+]
+},
+"Mặt cắt con đê là một hình thang. Mặt đê rộng sáu mét, đê cao bốn mét, hai bên dốc ba mươi lăm độ. Muốn biết chân đê rộng bao nhiêu thì làm sao?": {
+"f": "toan/8b0941a7de.mp3",
+"d": 8.71,
+"m": [
+[
+8,
+2.13
+],
+[
+24,
+6.84
+]
+]
+},
+"Khổ nỗi hình này chẳng có tam giác vuông nào. Không có thì mình tạo ra! Kẻ hai đường cao từ mặt đê xuống, hai bên hiện ra hai tam giác vuông.": {
+"f": "toan/476339b442.mp3",
+"d": 7.56,
+"m": [
+[
+10,
+2.38
+],
+[
+16,
+4.09
+]
+]
+},
+"Tam giác A H D vuông tại H. Biết đối là bốn, tìm kề D H: lấy bốn nhân cô tang ba mươi lăm độ, được khoảng năm phẩy bảy mét.": {
+"f": "toan/b9a06fd954.mp3",
+"d": 7.72,
+"m": [
+[
+8,
+2.14
+]
+]
+},
+"Bên kia cũng y như thế. Khúc giữa thì bằng đúng mặt đê, sáu mét. Cộng cả ba khúc lại là ra chân đê, khoảng mười bảy phẩy bốn mét.": {
+"f": "toan/bdab40d918.mp3",
+"d": 7.34,
+"m": [
+[
+6,
+1.73
+],
+[
+15,
+4.08
+]
+]
+},
+"Nhớ câu này: không có góc vuông thì kẻ đường cao. Sin, cô sin, tang chỉ dùng được trong tam giác vuông thôi.": {
+"f": "toan/4ad8bd2141.mp3",
+"d": 6.5,
+"m": [
+[
+11,
+3.28
+]
+]
+},
+"Thử với tam giác thường. A B dài tám, B C dài mười, góc B năm mươi độ. Thầy kẻ đường cao A H. Trong tam giác A H B, em tính được những gì?": {
+"f": "toan/03403752bd.mp3",
+"d": 9.07,
+"m": [
+[
+5,
+1.48
+],
+[
+18,
+4.99
+],
+[
+24,
+6.62
+]
+]
+},
+"Tính được cả A H lẫn B H. Có đường cao là có diện tích: nửa đáy mười nhân với tám sin năm mươi độ, khoảng ba mươi phẩy sáu.": {
+"f": "toan/7c32fa6c62.mp3",
+"d": 7.03,
+"m": [
+[
+8,
+2.05
+]
+]
+},
+"Nên kẻ từ đỉnh nào? Kẻ sao cho góc đã biết còn nguyên, và cạnh đã biết thành cạnh huyền. Kẻ từ B thì góc năm mươi độ bị cắt thành hai mảnh, hỏng.": {
+"f": "toan/a301b07952.mp3",
+"d": 8.03,
+"m": [
+[
+5,
+1.52
+],
+[
+20,
+5.53
+]
+]
+},
+"Em chọn giúp nhé. Tam giác A B C có A B dài sáu, góc B bảy mươi độ. Kẻ đường nào để dùng được cả hai số ấy?": {
+"f": "toan/ee6d57a9f3.mp3",
+"d": 6.9,
+"m": [
+[
+4,
+1.28
+],
+[
+19,
+5.1
+]
+]
+},
+"Đường kẻ rất đắt! Góc B còn nguyên, A B thành cạnh huyền của tam giác A H B.": {
+"f": "toan/21054000f7.mp3",
+"d": 4.3,
+"m": [
+[
+4,
+1.45
+]
+]
+},
+"Đẹp rồi, kẻ từ A xuống thì góc bảy mươi độ còn nguyên vẹn.": {
+"f": "toan/fac8bafe9e.mp3",
+"d": 2.85,
+"m": []
+},
+"Kẻ từ B thì góc bảy mươi độ bị cắt làm hai mảnh, không biết mỗi mảnh bao nhiêu. Em chọn lại nhé.": {
+"f": "toan/9bd3c6feb9.mp3",
+"d": 5.64,
+"m": [
+[
+19,
+4.83
+]
+]
+},
+"Tam giác này không có góc vuông, sin với cô sin chưa dùng được đâu. Em chọn lại nhé.": {
+"f": "toan/3d45fe0d33.mp3",
+"d": 4.44,
+"m": [
+[
+15,
+3.56
+]
+]
+},
+"Lỗi nặng nhất của bài này: thấy sin là áp vào luôn, dù tam giác không vuông. Trước khi viết sin, em chỉ tay vào góc vuông đã nhé.": {
+"f": "toan/6049a101b5.mp3",
+"d": 7.64,
+"m": [
+[
+17,
+4.93
+]
+]
+},
+"Kẻ một đường mà bài khó hoá thành hai bài dễ. Bác thợ đắp đê tính đất cũng làm y như vậy. Mời em xắn tay áo vào!": {
+"f": "toan/8f136d8ffe.mp3",
+"d": 6.85,
+"m": [
+[
+11,
+2.74
+],
+[
+22,
+5.47
+]
+]
+},
+"Không thang, không dây dài, mà hôm nay thầy trò mình đo được cả toà nhà. Đồ nghề chỉ có cái thước đo độ, cái ống hút với sợi chỉ buộc hòn sỏi thôi.": {
+"f": "toan/9761b4186b.mp3",
+"d": 8.29,
+"m": [
+[
+16,
+4.57
+]
+]
+},
+"Dán ống hút dọc cạnh thẳng của thước, nhìn qua ống tới nóc nhà. Sợi chỉ rủ xuống số năm mươi thì góc ngắm lên là chín mươi trừ năm mươi, bốn mươi độ.": {
+"f": "toan/ff9f713c4e.mp3",
+"d": 8.42,
+"m": [
+[
+14,
+4.06
+]
+]
+},
+"Nam đứng cách toà nhà hai mươi mét, ngắm nóc nhà thì được bốn mươi độ so với phương ngang. Em tìm xem tam giác vuông nằm ở đâu?": {
+"f": "toan/327e68bcf7.mp3",
+"d": 6.56,
+"m": [
+[
+20,
+4.75
+]
+]
+},
+"Nó bắt đầu từ mắt Nam trở lên, vuông ở B. Nhìn từ M: hai mươi mét là cạnh kề, khúc nhà cao hơn mắt là cạnh đối. Vậy gọi tang.": {
+"f": "toan/8cbb650cae.mp3",
+"d": 8.23,
+"m": [
+[
+11,
+3.2
+],
+[
+28,
+7.55
+]
+]
+},
+"Khoan, mười sáu phẩy tám mét đã là toà nhà chưa? Chưa đâu. Đó mới là khúc cao hơn mắt. Còn khúc từ ngang mắt xuống tới đất nữa chứ.": {
+"f": "toan/4397ba1956.mp3",
+"d": 7.68,
+"m": [
+[
+11,
+2.78
+],
+[
+13,
+3.85
+],
+[
+20,
+5.8
+]
+]
+},
+"Mắt Nam cách mặt đất một mét rưỡi. Cộng thêm vào, toà nhà cao khoảng mười tám phẩy ba mét. Chừng năm, sáu tầng đấy.": {
+"f": "toan/dd85b64410.mp3",
+"d": 6.6,
+"m": [
+[
+8,
+1.99
+],
+[
+20,
+5.36
+]
+]
+},
+"Ghi nhớ nhé: chiều cao bằng khúc từ mắt trở lên cộng với chiều cao của mắt. Đề nói ngắm từ sát mặt đất thì khỏi cộng.": {
+"f": "toan/13fcd1b6e9.mp3",
+"d": 7.01,
+"m": [
+[
+17,
+5.0
+]
+]
+},
+"Đọc đề phải soi kĩ một chữ: góc so với phương nào? So với phương ngang thì dùng luôn. So với phương thẳng đứng thì lấy chín mươi trừ đi đã.": {
+"f": "toan/52878672a8.mp3",
+"d": 7.72,
+"m": [
+[
+12,
+3.72
+],
+[
+19,
+5.55
+]
+]
+},
+"Đố em bài nhẩm được. Em đứng cách cái cây mười mét, mắt cao một phẩy bốn mét, ngắm ngọn cây đúng bốn mươi lăm độ. Cây cao bao nhiêu?": {
+"f": "toan/8fbd7b05de.mp3",
+"d": 7.21,
+"m": [
+[
+5,
+1.68
+],
+[
+26,
+6.42
+]
+]
+},
+"Tính nhẩm siêu ghê! Tang bốn mươi lăm độ bằng một, nên mười cộng một phẩy bốn.": {
+"f": "toan/1ef4d25c4a.mp3",
+"d": 4.3,
+"m": [
+[
+4,
+1.48
+]
+]
+},
+"Ổn rồi. Mười mét từ mắt trở lên, cộng thêm một phẩy bốn mét.": {
+"f": "toan/687284ae33.mp3",
+"d": 3.71,
+"m": [
+[
+2,
+1.02
+]
+]
+},
+"Mười mét mới tính từ mắt trở lên thôi. Còn khúc dưới mắt thì sao? Em chọn lại nhé.": {
+"f": "toan/0215dadc07.mp3",
+"d": 5.23,
+"m": [
+[
+9,
+2.52
+],
+[
+15,
+4.43
+]
+]
+},
+"Em lấy trừ mất rồi. Ngọn cây cao hơn mắt, vậy phải cộng hay trừ? Em chọn lại nhé.": {
+"f": "toan/9166e00705.mp3",
+"d": 5.06,
+"m": [
+[
+5,
+1.51
+],
+[
+15,
+4.21
+]
+]
+},
+"Biết chiều cao rồi thì tìm ngược khoảng cách. Tháp cao ba mươi mét, ngắm từ sát đất được năm mươi độ, vậy mình đứng cách tháp chừng hai mươi lăm mét.": {
+"f": "toan/25451b45f7.mp3",
+"d": 7.32,
+"m": [
+[
+9,
+2.45
+]
+]
+},
+"Bấm ra số kì cục, có khi là âm, thì coi chừng máy đang để đơn vị góc khác. Bấm thử tang bốn mươi lăm độ, phải ra đúng một mới yên tâm.": {
+"f": "toan/516d07bbbf.mp3",
+"d": 7.97,
+"m": [
+[
+19,
+5.14
+]
+]
+},
+"Viết vào vở thì cần đủ bốn việc: vẽ hình, nói rõ tam giác nào vuông rồi viết hệ thức, thay số, cuối cùng cộng chiều cao mắt và trả lời.": {
+"f": "toan/8827804a50.mp3",
+"d": 7.32,
+"m": []
+},
+"Một cái ống hút mà đo được cả toà nhà, oách chưa! Hôm nào trời đẹp em làm thử một cái nhé. Giờ mình đo trên giấy trước đã.": {
+"f": "toan/f1257eba5c.mp3",
+"d": 6.6,
+"m": [
+[
+12,
+3.02
+],
+[
+22,
+5.25
+]
+]
+},
+"Trên ngọn hải đăng cao sáu mươi mét, bác gác đèn thấy một con thuyền đang vào. Bác phải cúi xuống hai mươi lăm độ. Thuyền còn cách chân đèn bao xa?": {
+"f": "toan/b2a0ff71a2.mp3",
+"d": 8.27,
+"m": [
+[
+17,
+4.67
+],
+[
+25,
+6.79
+]
+]
+},
+"Góc hai mươi lăm độ này nằm giữa đường ngang với hướng nhìn, tức là ở ngoài tam giác. Có cách nào đưa nó vào trong không nhỉ?": {
+"f": "toan/66136e3474.mp3",
+"d": 6.14,
+"m": [
+[
+19,
+4.65
+]
+]
+},
+"Đường ngang tầm mắt song song với mặt biển. Hai góc so le trong thì bằng nhau! Thế nên góc ở chỗ con thuyền cũng là hai mươi lăm độ.": {
+"f": "toan/546c10208c.mp3",
+"d": 7.07,
+"m": [
+[
+9,
+2.56
+],
+[
+17,
+4.68
+]
+]
+},
+"Còn lại là việc quen tay. Biết cạnh đối sáu mươi, tìm cạnh kề, vậy lấy sáu mươi chia tang hai mươi lăm độ. Thuyền còn cách khoảng một trăm hai chín mét.": {
+"f": "toan/356dabfb69.mp3",
+"d": 9.15,
+"m": [
+[
+6,
+1.82
+],
+[
+24,
+7.31
+]
+]
+},
+"Nói gọn cho dễ nhớ: trên nhìn xuống bao nhiêu độ thì dưới nhìn lên cũng bấy nhiêu độ. Hai người nhìn nhau mà.": {
+"f": "toan/3be8b6dc86.mp3",
+"d": 5.28,
+"m": [
+[
+19,
+4.41
+]
+]
+},
+"Ai không thích so le thì làm cách khác. Góc giữa hướng nhìn với thân đèn là chín mươi trừ hai mươi lăm, bằng sáu mươi lăm độ. Kết quả y hệt.": {
+"f": "toan/13c7d2a68c.mp3",
+"d": 8.16,
+"m": [
+[
+9,
+2.43
+],
+[
+28,
+7.37
+]
+]
+},
+"Nhưng đề mà cho góc với phương thẳng đứng thì góc ấy có sẵn trong tam giác, nằm ngay chỗ mắt. Khi đó khoảng cách là cạnh đối, nhân tang luôn.": {
+"f": "toan/e5a52893b6.mp3",
+"d": 7.58,
+"m": [
+[
+21,
+5.14
+]
+]
+},
+"Em thử nhé. Máy bay chụp ảnh bay cao ba mươi mét, nhìn xuống em dưới góc ba mươi lăm độ so với phương ngang. Em cách chỗ ngay dưới máy bay bao xa?": {
+"f": "toan/8b1c38a95b.mp3",
+"d": 8.17,
+"m": [
+[
+3,
+1.24
+],
+[
+25,
+6.47
+]
+]
+},
+"Tầm nhìn xa đấy! Góc ở chỗ em cũng ba mươi lăm độ, ba mươi mét là cạnh đối, nên chia tang.": {
+"f": "toan/39c6dfe618.mp3",
+"d": 5.41,
+"m": [
+[
+4,
+1.46
+]
+]
+},
+"Trúng rồi. Đối là ba mươi, tìm kề thì chia tang.": {
+"f": "toan/d89a9d84c7.mp3",
+"d": 2.44,
+"m": []
+},
+"Nhân tang là khi góc ba mươi lăm độ nằm trên máy bay, trong tam giác. Góc này nằm ngoài cơ. Em chọn lại nhé.": {
+"f": "toan/f118b339a9.mp3",
+"d": 6.25,
+"m": [
+[
+16,
+3.67
+],
+[
+21,
+5.41
+]
+]
+},
+"Chia sin thì ra đoạn nhìn xiên từ máy bay tới em. Đề hỏi đoạn dưới mặt đất. Em chọn lại nhé.": {
+"f": "toan/5d7919c4f0.mp3",
+"d": 5.63,
+"m": [
+[
+12,
+3.06
+],
+[
+18,
+4.89
+]
+]
+},
+"Giờ có hai con thuyền cùng một hướng. Chiếc gần phải cúi bốn mươi độ, chiếc xa cúi hai mươi lăm độ. Hai chiếc cách nhau bao xa? Lấy xa trừ gần.": {
+"f": "toan/f9f363ed10.mp3",
+"d": 8.18,
+"m": [
+[
+8,
+2.09
+],
+[
+22,
+5.57
+],
+[
+28,
+7.18
+]
+]
+},
+"Lỗi hay gặp: đặt luôn hai mươi lăm độ lên đỉnh đèn, trong tam giác. Làm vậy thì thuyền chỉ còn cách hai mươi tám mét, bác gác đèn hết hồn!": {
+"f": "toan/430d5bc782.mp3",
+"d": 7.84,
+"m": [
+[
+15,
+4.17
+]
+]
+},
+"Tự kiểm bằng lẽ thường: vật càng xa thì càng ít phải cúi. Cúi có hai mươi lăm độ thì thuyền phải xa hơn chiều cao của đèn mới phải.": {
+"f": "toan/cf13139ba1.mp3",
+"d": 6.86,
+"m": [
+[
+13,
+3.72
+]
+]
+},
+"Bác gác đèn bật đèn báo, thuyền còn hơn trăm mét, vào bờ an toàn. Em lên đỉnh đèn thay ca cho bác mấy bài nhé!": {
+"f": "toan/3d2f2b33a0.mp3",
+"d": 6.65,
+"m": [
+[
+15,
+3.29
+]
+]
+},
+"Khúc sông nước xiết, không ai lội qua được. Bờ bên kia có một cái cây. Đứng yên bên này mà đo được bề rộng con sông, em có tin không?": {
+"f": "toan/43bd395508.mp3",
+"d": 8.34,
+"m": [
+[
+9,
+2.84
+],
+[
+16,
+4.77
+]
+]
+},
+"Đóng hai cái cọc A với C ở bờ bên này, cách nhau ba mươi mét. Đứng ở mỗi cọc ngắm cái cây, đo góc: một bên sáu mươi độ, một bên bốn mươi lăm độ.": {
+"f": "toan/1098bb252e.mp3",
+"d": 8.86,
+"m": [
+[
+16,
+4.1
+]
+]
+},
+"Bề rộng sông là đường cao B H. Khổ nỗi, biết A H dài bao nhiêu đâu, C H cũng thế. Tam giác nào cũng thiếu một cạnh. Em có kế gì không?": {
+"f": "toan/9011446820.mp3",
+"d": 9.31,
+"m": [
+[
+8,
+2.21
+],
+[
+21,
+6.34
+],
+[
+28,
+8.3
+]
+]
+},
+"Chưa biết thì gọi nó là x, trò này mình quen lắm rồi. Từ x mà tính ra hai khúc dưới: khúc nào cũng là cạnh kề, nên nhân cô tang.": {
+"f": "toan/316a52b9ba.mp3",
+"d": 6.94,
+"m": [
+[
+13,
+3.2
+]
+]
+},
+"Hai khúc ấy ghép lại vừa đúng ba mươi mét giữa hai cọc. Thế là có phương trình.": {
+"f": "toan/7c2210d508.mp3",
+"d": 4.25,
+"m": [
+[
+13,
+3.27
+]
+]
+},
+"Đặt x ra ngoài, rồi chia. Ba mươi chia cho tổng hai cô tang, được khoảng mười chín. Con sông rộng chừng mười chín mét!": {
+"f": "toan/3380c088dc.mp3",
+"d": 6.61,
+"m": [
+[
+6,
+1.72
+],
+[
+18,
+5.17
+]
+]
+},
+"Cách làm chỉ có ba bước. Đo hai lần, gọi đường cao là x, rồi nối hai lần đo bằng một phương trình.": {
+"f": "toan/db8fcb95e6.mp3",
+"d": 5.82,
+"m": [
+[
+6,
+1.98
+]
+]
+},
+"Đổi cảnh nhé. Cái tháp có hàng rào, không tới chân được. Đo sát mặt đất, ở C được năm mươi độ, lùi ra hai mươi mét tới D thì còn ba mươi lăm độ.": {
+"f": "toan/958471e465.mp3",
+"d": 8.32,
+"m": [
+[
+3,
+1.33
+],
+[
+12,
+3.72
+]
+]
+},
+"Lần này C với D cùng một phía của tháp, em nhìn hình nhé. Hai mươi mét bằng khúc nào so với D H và C H?": {
+"f": "toan/baca26cd48.mp3",
+"d": 6.14,
+"m": [
+[
+14,
+3.8
+]
+]
+},
+"Mắt tinh như thợ đo đạc! Khúc dài trừ khúc ngắn còn đúng hai mươi mét.": {
+"f": "toan/9e18c0a463.mp3",
+"d": 3.81,
+"m": [
+[
+6,
+1.85
+]
+]
+},
+"Khớp rồi. Cùng một phía thì lấy khúc dài trừ khúc ngắn.": {
+"f": "toan/9c22ec3753.mp3",
+"d": 3.04,
+"m": [
+[
+2,
+1.12
+]
+]
+},
+"Cộng là khi hai chỗ đứng ở hai bên. Ở đây C nằm giữa D và H. Em chọn lại nhé.": {
+"f": "toan/2fa55767cb.mp3",
+"d": 5.15,
+"m": [
+[
+9,
+2.26
+],
+[
+17,
+4.31
+]
+]
+},
+"C H là khúc từ C tới chân tháp, không ai vào đo được. Em chọn lại nhé.": {
+"f": "toan/a096c4464e.mp3",
+"d": 4.66,
+"m": [
+[
+14,
+3.82
+]
+]
+},
+"Vậy phương trình có dấu trừ. Góc bé hơn thì cô tang lớn hơn, nên để cô tang ba mươi lăm độ đứng trước. Tháp cao khoảng ba mươi tư mét.": {
+"f": "toan/23be873e13.mp3",
+"d": 7.62,
+"m": [
+[
+6,
+1.83
+],
+[
+24,
+6.24
+]
+]
+},
+"Bấm máy nhớ hai điều. Cô tang thì bấm một chia tang. Cả cụm dưới dấu chia phải nằm trong ngoặc, thiếu ngoặc là sai liền.": {
+"f": "toan/837f8344f4.mp3",
+"d": 6.85,
+"m": [
+[
+5,
+1.54
+],
+[
+12,
+3.38
+]
+]
+},
+"Sông không lội được, tháp không vào được, mà mình vẫn đo xong cả. Leo tới đây là em thành người đo đạc rồi đó. Làm nốt mấy bài nhé!": {
+"f": "toan/a3035b044d.mp3",
+"d": 7.86,
+"m": [
+[
+14,
+4.06
+],
+[
+25,
+6.72
 ]
 ]
 }

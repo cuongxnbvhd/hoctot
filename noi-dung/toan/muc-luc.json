@@ -153,6 +153,23 @@
         { "id": "cb7", "lop": 9, "ten": "Căn bậc ba", "file": "lop-9/cb7.json" },
         { "id": "cb8", "lop": 9, "ten": "Câu hỏi sau khi rút gọn", "file": "lop-9/cb8.json" }
       ]
+    },
+    {
+      "id": "tan-so",
+      "ten": "Tần số và xác suất",
+      "dich": "Đỉnh Xác suất lớp 9",
+      "thi": { "id": "thi-ts", "file": "thi/thi-ts.json" },
+      "chuong": "Chương VII, VIII",
+      "ki": 2,
+      "chang": [
+        { "id": "ts1", "lop": 9, "ten": "Bảng, biểu đồ tần số", "file": "lop-9/ts1.json" },
+        { "id": "ts2", "lop": 9, "ten": "Tần số tương đối", "file": "lop-9/ts2.json" },
+        { "id": "ts3", "lop": 9, "ten": "Bảng ghép nhóm", "file": "lop-9/ts3.json" },
+        { "id": "ts4", "lop": 9, "ten": "Biểu đồ ghép nhóm", "file": "lop-9/ts4.json" },
+        { "id": "ts5", "lop": 9, "ten": "Phép thử và không gian mẫu", "file": "lop-9/ts5.json" },
+        { "id": "ts6", "lop": 9, "ten": "Xác suất của biến cố", "file": "lop-9/ts6.json" },
+        { "id": "ts7", "lop": 9, "ten": "Phép thử có hai bước", "file": "lop-9/ts7.json" }
+      ]
     }
   ]
 }

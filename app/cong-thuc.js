@@ -13,11 +13,13 @@
 //   AB                  hai chữ hoa liền nhau là một đoạn thẳng, tính như một ẩn
 //   ~=                  gần bằng (đặt giữa hai vế)
 //   he(x + y = 5; x - y = 1)   hệ phương trình, có dấu ngoặc nhọn; luôn viết ~ ở đầu
+//   Omega  tap(1; 2; ...)  không gian mẫu Ω, tập hợp { 1; 2; … }     [150; 155)  nửa khoảng     (1, S)  kết quả của phép thử hai bước
 //   ?                   ô trống        'chữ'  chữ thường trong công thức
 //   ~ ở đầu             "đây không phải đẳng thức luôn đúng", công cụ soát lỗi sẽ bỏ qua
 
 const SO_SANH = ['!=', '<=', '>=', '=>', '//', '_|_', '~~', '~=', '=', '<', '>'];
 const HAM = ['ucln', 'bcnn', 'sqrt', 'cbrt', 'he'];
+HAM.push('tap');
 
 function tachTu(s) {
   const kq = [];
@@ -25,6 +27,9 @@ function tachTu(s) {
   while (i < s.length) {
     const c = s[i];
     const con = s.slice(i);
+    if (con.startsWith('Omega')) { kq.push({ k: 'bien', v: 'Ω' }); i += 5; continue; }
+    if (con.startsWith('...')) { kq.push({ k: 'chu', v: '…' }); i += 3; continue; }
+    if ('[,'.includes(c)) { kq.push({ k: 'dau', v: c }); i++; continue; }
     if (/\s/.test(c)) { i++; continue; }
     if (/\d/.test(c)) {
       const v = /^\d+(,\d+)?/.exec(con)[0];
@@ -99,6 +104,8 @@ export function doc(chuoi) {
     i++;
     return { k: 'mu', a, b: boNgoac(nguyenTu()) };
   }
+  // Sau dấu ( vừa đọc có phải là một kết quả (a, b) không: có dấu phẩy trước dấu ) đầu tiên
+  const capChu = () => { for (let k = i; k < t.length && t[k].v !== ')'; k++) if (t[k].k === 'dau' && t[k].v === ',') return true; return false; };
   function nguyenTu() {
     const n = t[i++];
     if (!n) throw new Error('biểu thức bị cụt');
@@ -110,6 +117,8 @@ export function doc(chuoi) {
       can(')');
       return { k: 'ham', v: n.v, ds };
     }
+    if (n.v === '[') { const a = tong(); can(';'); const b = tong(); can(')'); return { k: 'khoang', ds: [a, b] }; }
+    if (n.v === '(' && capChu()) { const ds = [tong()]; do { can(','); ds.push(tong()); } while (la(',')); can(')'); return { k: 'capkq', ds }; }
     if (n.v === '(') { const giu = trongTri; trongTri = 0; const a = quanHe(), ds = [a]; while (la(';')) { i++; ds.push(tong()); } trongTri = giu; can(')'); return ds.length > 1 ? { k: 'toado', ds } : { k: 'ngoac', a }; }
     if (n.v === '?') return { k: 'trong' };
     if (n.v === '|') { trongTri++; const a = tong(); trongTri--; can('|'); return { k: 'tri', a }; }
@@ -132,6 +141,8 @@ function ve(n) {
   switch (n.k) {
     case 'so': return `<span>${n.v}</span>`;
     case 'bien': { const [loai, ten] = n.v.split(' '); return !ten ? `<i>${n.v}</i>` : loai === 'tg' ? `<span>Δ</span><i>${ten}</i>` : `<span class="ct-goc"><i>${ten}</i><svg viewBox="0 0 20 6" preserveAspectRatio="none"><path d="M1 6L10 1L19 6"/></svg></span>`; }
+    case 'khoang': return `<span>[</span>${n.ds.map(ve).join('<span>;&nbsp;</span>')}<span>)</span>`;
+    case 'capkq': return `<span class="ct-capkq">(${n.ds.map(ve).join('<span>,&nbsp;</span>')})</span>`;
     case 'chu': return `<span class="ct-chu">${an(n.v)}</span>`;
     case 'trong': return '<span class="ct-trong">?</span>';
     case 'pt': return `${ve(n.a)}<span>%</span>`;
@@ -148,7 +159,8 @@ function ve(n) {
       ? `<span class="ct-ngoac">${ve(n.a)}</span>`
       : `<span>(</span>${ve(n.a)}<span>)</span>`;
     case 'tri': return `<span class="ct-tri">${ve(n.a)}</span>`;
-    case 'ham': if (n.v === 'he') return `<span class="ct-he"><svg viewBox="0 0 12 60" preserveAspectRatio="none"><path d="M10 2C3 2 8 28 2 30C8 32 3 58 10 58"/></svg><span>${n.ds.map((x) => `<span>${ve(x)}</span>`).join('')}</span></span>`;
+    case 'ham': if (n.v === 'tap') return `<span class="ct-tap">{${n.ds.map((x) => `<span>${ve(x)}</span>`).join('; ')}}</span>`;
+      if (n.v === 'he') return `<span class="ct-he"><svg viewBox="0 0 12 60" preserveAspectRatio="none"><path d="M10 2C3 2 8 28 2 30C8 32 3 58 10 58"/></svg><span>${n.ds.map((x) => `<span>${ve(x)}</span>`).join('')}</span></span>`;
       return n.v === 'sqrt' || n.v === 'cbrt'
       ? `<span class="ct-can${n.v === 'cbrt' ? ' ct-ba' : ''}">${n.v === 'cbrt' ? '<b>3</b>' : ''}<svg viewBox="0 0 12 24" preserveAspectRatio="none"><path d="M1 14L3.500 12.500L7 23L11.500 1"/></svg><span>${ve(n.ds[0])}</span></span>`
       : `<span class="ct-chu">${n.v === 'ucln' ? 'ƯCLN' : 'BCNN'}(</span>${n.ds.map(ve).join('<span>;&nbsp;</span>')}<span>)</span>`;

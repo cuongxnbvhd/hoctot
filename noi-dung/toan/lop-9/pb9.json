@@ -1,0 +1,236 @@
+{
+  "id": "pb9",
+  "ten": "Chuyển động, năng suất",
+  "lop": 9,
+  "sgk": "Toán 9, Bài 21",
+  "mo_ta": "Xe nhanh xe chậm, làm nhanh hơn dự định, cùng làm chung: hai dạng hay gặp nhất khi thi.",
+  "y": [
+    {
+      "id": "a",
+      "ten": "Xe nhanh, xe chậm",
+      "giang": [
+        { "dang": "chao", "noi": "Chào em! Hai xe khách cùng chạy tuyến một trăm năm mươi cây số. Xe nhanh mỗi giờ đi hơn mười cây, nên tới sớm hơn ba mươi phút. Mỗi xe chạy nhanh bao nhiêu?", "bang": "Quãng đường: 150 km\nHơn 10 km/h, sớm hơn 30 phút", "cho": 4 },
+        { "xoa": true, "noi": "Em đã biết kẻ bảng từ núi trước. Gọi vận tốc xe chậm là x. Thời gian thì lấy quãng đường chia cho vận tốc.", "hinh": { "loai": "bang", "hang": [["Hai xe", "Xe chậm", "Xe nhanh"], ["Quãng đường (km)", "150", "150"], ["Vận tốc (km/h)", "$x$", "$x + 10$"], ["Thời gian (giờ)", "$150/x$", "$150/(x + 10)$"]] } },
+        { "xoa": true, "noi": "Xe chậm đi lâu hơn, nên lấy thời gian xe chậm trừ thời gian xe nhanh. Ba mươi phút phải đổi thành nửa giờ trước đã.", "bang": "$~150/x - 150/(x + 10) = 1/2$" },
+        { "noi": "Khử mẫu: nhân hai vế với hai lần tích hai mẫu. Vế trái thu gọn còn ba nghìn, thế là có phương trình bậc hai.", "bang": "$~300(x + 10) - 300x = x(x + 10)$\n$~x^2 + 10x - 3000 = 0$" },
+        { "xoa": true, "noi": "Núi trước em phải mò hai số có tích ba nghìn. Giờ có đen ta phẩy rồi: ba nghìn không trăm hai mươi lăm, là năm mươi lăm bình phương.", "bang": "$~phay(delta) = 5^2 + 3000 = 3025 = 55^2$\n$~x_1 = 50$ (nhận), $~x_2 = -60$ (loại)" },
+        { "xoa": true, "noi": "Vận tốc không âm nên loại âm sáu mươi. Xe chậm chạy năm mươi, xe nhanh chạy sáu mươi cây số một giờ. Thử lại: ba giờ với hai giờ rưỡi, đúng là lệch nửa giờ.", "bang": "$150 : 50 = 3$ (giờ)\n$150 : 60 = 2,5$ (giờ)" },
+        { "xoa": true, "noi": "Tới em. Quãng đường tám mươi cây số. Lúc về đi nhanh hơn mười cây số một giờ nên bớt được hai mươi tư phút. Gọi vận tốc lúc đi là x, phương trình nào đúng?", "chon": ["$~80/x - 80/(x + 10) = 24$", "$~80/(x + 10) - 80/x = 2/5$", "$~80/x - 80/(x + 10) = 2/5$"], "dung": 2, "khen": "Chắc như đinh đóng cột! Đổi phút ra giờ, và lấy lâu hơn trừ nhanh hơn.", "khen_lai": "Giờ thì đủ cả hai điều: đổi đơn vị và đúng thứ tự trừ.", "sua": ["Vế trái tính bằng giờ, còn vế phải đang là phút. Em đổi ra giờ rồi chọn lại nhé.", "Đi nhanh hơn thì tốn ít giờ hơn. Lấy số bé trừ số lớn sẽ ra âm. Em chọn lại nhé.", null] },
+        { "xoa": true, "noi": "Dạng khó hơn: một xe định đi sáu mươi cây số. Đi được nửa đường thì dừng nghỉ mười lăm phút. Nửa sau chạy nhanh thêm mười cây số một giờ, tới vừa đúng giờ.", "bang": "Nửa đầu: 30 km, vận tốc $x$\nNghỉ 15 phút\nNửa sau: 30 km, vận tốc $x + 10$" },
+        { "dang": "nghi", "noi": "Em nghĩ xem: nửa đầu đi đúng như dự định, vậy có cần đưa vào phương trình không?", "cho": 5 },
+        { "xoa": true, "noi": "Không cần! Chênh lệch chỉ nằm ở nửa sau: đi nhanh hơn nên bớt được đúng mười lăm phút đã nghỉ, tức là một phần tư giờ.", "bang": "$~30/x - 30/(x + 10) = 1/4$\n$~x^2 + 10x - 1200 = 0$, $~phay(delta) = 1225 = 35^2$\n$~x_1 = 30$ (nhận), $~x_2 = -40$ (loại)" },
+        { "xoa": true, "noi": "Ba lỗi hay gặp: quên đổi phút ra giờ, trừ ngược thứ tự, và trả lời thiếu một xe. Viết xong phương trình, em ngó lại ba chỗ ấy.", "bang": "**1.** Đổi phút ra giờ\n**2.** Lâu hơn trừ nhanh hơn\n**3.** Trả lời đủ điều đề hỏi" },
+        { "dang": "mung", "noi": "Kẻ bảng, lập phương trình, bấm đen ta. Xe nào cũng không chạy thoát em đâu! Làm bài nhé!" }
+      ],
+      "ghi_nho": ["Thời gian = quãng đường : vận tốc. Phút phải đổi ra giờ.", "Thời gian lâu hơn − thời gian nhanh hơn = phần chênh.", "Nghỉ giữa đường: chỉ so **nửa đường sau**."],
+      "cau": [
+        { "id": "a1", "dang": "chon", "muc": 1, "de": "Xe buýt đi 36 km với vận tốc $x$ (km/h). Lúc về vận tốc tăng thêm 5 km/h. Thời gian lúc về là bao nhiêu giờ?", "bang": "36/(x + 5)", "dung": "$36/(x + 5)$", "nhieu": [{ "c": "$36/x + 5$", "vi": "5 là vận tốc tăng thêm, phải cộng vào $x$ dưới mẫu." }, { "c": "$36(x + 5)$", "vi": "Thời gian là quãng đường **chia** vận tốc." }, { "c": "$36/(x - 5)$", "vi": "Vận tốc tăng thêm nên là $x + 5$." }], "goi_y": ["Viết vận tốc lúc về trước.", "Thời gian bằng quãng đường chia vận tốc."], "giai": ["Vận tốc lúc về là $x + 5$ (km/h).", "Thời gian lúc về là $36/(x + 5)$ giờ."],
+          "khac": [{ "de": "Bạn Nam đạp xe 12 km với vận tốc $x$ (km/h). Hôm sau trời ngược gió, vận tốc giảm 3 km/h. Hôm sau đi mất bao nhiêu giờ?", "bang": "12/(x - 3)", "dung": "$12/(x - 3)$", "nhieu": [{ "c": "$12/x - 3$", "vi": "3 là vận tốc giảm đi, phải trừ vào $x$ dưới mẫu." }, { "c": "$12(x - 3)$", "vi": "Thời gian là quãng đường **chia** vận tốc." }, { "c": "$12/(x + 3)$", "vi": "Vận tốc giảm nên là $x - 3$." }], "goi_y": ["Viết vận tốc hôm sau trước.", "Thời gian bằng quãng đường chia vận tốc."], "giai": ["Vận tốc hôm sau là $x - 3$ (km/h).", "Thời gian hôm sau là $12/(x - 3)$ giờ."] }] },
+        { "id": "a2", "dang": "chon", "muc": 1, "de": "Đường dài 90 km. Xe thứ hai mỗi giờ đi nhanh hơn xe thứ nhất 15 km nên đến sớm hơn 30 phút. Gọi vận tốc xe thứ nhất là $x$ (km/h). Phương trình nào đúng?", "pt": "90/x - 90/(x + 15) = 1/2", "dk": "x > 0", "dung": "$~90/x - 90/(x + 15) = 1/2$", "nhieu": [{ "c": "$~90/x - 90/(x + 15) = 30$", "vi": "30 phút phải đổi ra $1/2$ giờ." }, { "c": "$~90/(x + 15) - 90/x = 1/2$", "vi": "Xe thứ nhất đi lâu hơn nên $90/x$ phải đứng trước." }, { "c": "$~90/x - 90/(x - 15) = 1/2$", "vi": "Xe thứ hai nhanh hơn nên vận tốc là $x + 15$." }], "goi_y": ["Xe nào đi lâu hơn?", "30 phút là mấy phần của một giờ?"], "giai": ["Xe thứ nhất đi $90/x$ giờ, xe thứ hai đi $90/(x + 15)$ giờ.", "Lâu hơn trừ nhanh hơn: $~90/x - 90/(x + 15) = 1/2$"],
+          "khac": [{ "de": "Hà đi bộ 6 km. Lúc về mỗi giờ đi chậm hơn 1 km nên lâu hơn 18 phút. Gọi vận tốc lúc đi là $x$ (km/h). Phương trình nào đúng?", "pt": "6/(x - 1) - 6/x = 3/10", "dk": "x > 1", "dung": "$~6/(x - 1) - 6/x = 3/10$", "nhieu": [{ "c": "$~6/(x - 1) - 6/x = 18$", "vi": "18 phút phải đổi ra $3/10$ giờ." }, { "c": "$~6/x - 6/(x - 1) = 3/10$", "vi": "Lúc về lâu hơn nên $6/(x - 1)$ phải đứng trước." }, { "c": "$~6/(x + 1) - 6/x = 3/10$", "vi": "Lúc về đi chậm hơn nên vận tốc là $x - 1$." }], "goi_y": ["Lúc nào đi lâu hơn?", "18 phút là mấy phần của một giờ?"], "giai": ["Lúc đi hết $6/x$ giờ, lúc về hết $6/(x - 1)$ giờ.", "Lâu hơn trừ nhanh hơn: $~6/(x - 1) - 6/x = 3/10$"] }] },
+        { "id": "a3", "dang": "dien", "muc": 2, "tham": { "v": "20|30|40|50|60", "h": "1|2" }, "voi": ["v*10 + h != 501", "v*10 + h != 401"], "de": "Quãng đường dài {h*v*(v+10)/20} km. Xe tải nhỏ mỗi giờ đi nhanh hơn xe tải lớn 10 km nên đến sớm hơn {30*h} phút. Tính vận tốc của xe tải **lớn**", "pt": "{h*v*(v+10)/20}/x - {h*v*(v+10)/20}/(x + 10) = {h}/2", "dk": "x > 0", "dap": "{v}", "don_vi": "km/h", "goi_y": ["{30*h} phút là ${h}/2$ giờ. Lập phương trình: lâu hơn trừ nhanh hơn.", "Khử mẫu được $~x^2 + 10x - {v*(v+10)} = 0$."], "giai": ["Gọi vận tốc xe tải lớn là $x$ (km/h), $~x > 0$. Đổi {30*h} phút là ${h}/2$ giờ.", "$~{h*v*(v+10)/20}/x - {h*v*(v+10)/20}/(x + 10) = {h}/2$", "Khử mẫu: $~x^2 + 10x - {v*(v+10)} = 0$, $~phay(delta) = {25 + v*(v+10)} = {v+5}^2$", "$~x = {v}$ (nhận) hoặc $~x = -{v+10}$ (loại). Xe tải lớn đi {v} km/h."] },
+        { "id": "a4", "dang": "dien", "muc": 2, "tham": { "v": "20|25|35|40|45|50", "h": "1|2" }, "voi": ["v*10 + h != 501"], "de": "Một người đi xe máy từ nhà lên tỉnh, đường dài {h*v*(v-5)/10} km. Lúc về mỗi giờ đi chậm hơn 5 km nên lâu hơn {30*h} phút. Tính vận tốc lúc **đi**", "pt": "{h*v*(v-5)/10}/(x - 5) - {h*v*(v-5)/10}/x = {h}/2", "dk": "x > 5", "dap": "{v}", "don_vi": "km/h", "goi_y": ["Lúc về đi với vận tốc $x - 5$, lâu hơn {30*h} phút, tức là ${h}/2$ giờ.", "Khử mẫu được $~x^2 - 5x - {v*(v-5)} = 0$."], "giai": ["Gọi vận tốc lúc đi là $x$ (km/h), $~x > 5$. Đổi {30*h} phút là ${h}/2$ giờ.", "$~{h*v*(v-5)/10}/(x - 5) - {h*v*(v-5)/10}/x = {h}/2$", "Khử mẫu: $~x^2 - 5x - {v*(v-5)} = 0$, $~delta = {25 + 4*v*(v-5)} = {2*v-5}^2$", "$~x = {v}$ (nhận) hoặc $~x = -{v-5}$ (loại). Lúc đi: {v} km/h."] },
+        { "id": "a5", "dang": "tim-loi", "muc": 2, "de": "Đường dài 120 km. Xe con mỗi giờ đi hơn xe khách 20 km nên đến sớm hơn 1 giờ. Tính vận tốc mỗi xe. Tìm dòng sai", "khong_kiem": true, "dong": ["Gọi vận tốc xe khách là $x$ (km/h), $~x > 0$", "$~120/x - 120/(x + 20) = 1$", "$~x^2 + 20x + 2400 = 0$", "$~phay(delta) = 100 - 2400 = -2300 < 0$: vô nghiệm"], "sai": 2, "sua": "$~x^2 + 20x - 2400 = 0$, rồi $~x = 40$", "goi_y": ["Khử mẫu được $~2400 = x^2 + 20x$. Chuyển 2400 sang thì dấu thế nào?"], "giai": ["$~120(x + 20) - 120x = x(x + 20)$, tức là $~x^2 + 20x - 2400 = 0$", "$~phay(delta) = 100 + 2400 = 2500 = 50^2$, $~x = 40$ (nhận)", "Xe khách đi 40 km/h, xe con đi 60 km/h."],
+          "khac": [{ "de": "Đường dài 45 km. Xe máy điện mỗi giờ đi hơn xe đạp 15 km nên đến sớm hơn 1 giờ 30 phút. Tính vận tốc xe đạp. Tìm dòng sai", "khong_kiem": true, "dong": ["Gọi vận tốc xe đạp là $x$ (km/h), $~x > 0$", "Đổi: 1 giờ 30 phút là 1,3 giờ", "$~45/x - 45/(x + 15) = 1,3$"], "sai": 1, "sua": "1 giờ 30 phút là 1,5 giờ", "goi_y": ["Một giờ có 60 phút, không phải 100 phút."], "giai": ["30 phút là nửa giờ, nên 1 giờ 30 phút là 1,5 giờ.", "$~45/x - 45/(x + 15) = 1,5$, tức là $~x^2 + 15x - 450 = 0$", "$~x = 15$ (nhận). Xe đạp đi 15 km/h."] }] },
+        { "id": "a6", "dang": "sap-xep", "muc": 2, "de": "Hai xe cùng đi 210 km. Xe thứ nhất mỗi giờ đi hơn 10 km nên đến sớm hơn 30 phút. Xếp các bước giải", "buoc": ["Gọi vận tốc xe thứ hai là $x$ (km/h), $~x > 0$", "$~210/x - 210/(x + 10) = 1/2$", "$~x^2 + 10x - 4200 = 0$", "$x$ là 60 (nhận) hoặc $-70$ (loại)", "Xe thứ hai đi 60 km/h, xe thứ nhất đi 70 km/h"], "goi_y": ["Gọi ẩn trước, trả lời sau cùng."], "giai": ["Gọi ẩn, lập phương trình, khử mẫu, giải và đối chiếu, trả lời."],
+          "khac": [{ "de": "Lúc đi 60 km xe chạy chậm hơn lúc về 10 km/h nên lâu hơn 30 phút. Xếp các bước tính vận tốc lúc đi", "buoc": ["Gọi vận tốc lúc đi là $x$ (km/h), $~x > 0$", "$~60/x - 60/(x + 10) = 1/2$", "$~x^2 + 10x - 1200 = 0$", "$x$ là 30 (nhận) hoặc $-40$ (loại)", "Vận tốc lúc đi là 30 km/h"], "goi_y": ["Gọi ẩn trước, trả lời sau cùng."], "giai": ["Gọi ẩn, lập phương trình, khử mẫu, giải và đối chiếu, trả lời."] }] },
+        { "id": "a7", "dang": "dien", "muc": 3, "tham": { "v": "20|30|40|50|60", "h": "1|2" }, "voi": ["v*10 + h != 301"], "de": "Một xe dự định đi {h*v*(v+10)/20} km với vận tốc không đổi. Đi được **nửa quãng đường**, xe nghỉ {15*h} phút. Nửa sau xe đi nhanh hơn dự định 10 km/h nên đến đúng giờ. Tính vận tốc dự định", "pt": "{h*v*(v+10)/40}/x - {h*v*(v+10)/40}/(x + 10) = {h}/4", "dk": "x > 0", "dap": "{v}", "don_vi": "km/h", "goi_y": ["Nửa đầu đi đúng dự định. Chỉ so nửa sau, dài {h*v*(v+10)/40} km.", "Nửa sau phải bớt được {15*h} phút, tức là ${h}/4$ giờ."], "giai": ["Gọi vận tốc dự định là $x$ (km/h), $~x > 0$. Nửa sau dài {h*v*(v+10)/40} km, đi nhanh hơn dự định ${h}/4$ giờ.", "$~{h*v*(v+10)/40}/x - {h*v*(v+10)/40}/(x + 10) = {h}/4$", "Khử mẫu: $~x^2 + 10x - {v*(v+10)} = 0$", "$~x = {v}$ (nhận) hoặc $~x = -{v+10}$ (loại). Vận tốc dự định là {v} km/h."] },
+        { "id": "a8", "dang": "dien", "muc": 3, "tham": { "k": "2..5", "t": "2..3" }, "de": "Hai tàu cùng rời cảng, một tàu đi về hướng đông, một tàu đi về hướng nam. Tàu thứ hai mỗi giờ đi nhanh hơn {k} km. Sau {t} giờ hai tàu cách nhau {5*k*t} km. Tính vận tốc của tàu **chậm hơn**", "pt": "({t}x)^2 + ({t}(x + {k}))^2 = {25*k*k*t*t}", "dk": "x > 0", "dap": "{3*k}", "don_vi": "km/h", "goi_y": ["Hướng đông và hướng nam vuông góc với nhau: vẽ tam giác vuông.", "Hai cạnh góc vuông là ${t}x$ và ${t}(x + {k})$, cạnh huyền là {5*k*t}."], "giai": ["Gọi vận tốc tàu chậm là $x$ (km/h). Sau {t} giờ hai tàu đi được ${t}x$ và ${t}(x + {k})$ km.", "Theo định lí Pythagore: $~({t}x)^2 + ({t}(x + {k}))^2 = {5*k*t}^2$", "Chia cho {2*t*t}: $~x^2 + {k}x - {12*k*k} = 0$", "$~x = {3*k}$ (nhận) hoặc $~x = -{4*k}$ (loại). Tàu chậm đi {3*k} km/h."] }
+      ]
+    },
+    {
+      "id": "b",
+      "ten": "Làm nhanh hơn, làm chung",
+      "giang": [
+        { "dang": "chao", "noi": "Chào em! Tổ của Minh phải trồng hai trăm bốn mươi cây. Mỗi giờ các bạn trồng hơn dự định mười cây, nên xong sớm hai giờ. Dự định mỗi giờ trồng mấy cây?", "bang": "Tất cả: 240 cây\nMỗi giờ hơn 10 cây, sớm 2 giờ", "cho": 4 },
+        { "xoa": true, "noi": "Nhìn có quen không? Tổng số cây giống quãng đường. Số cây mỗi giờ giống vận tốc. Vậy cũng kẻ bảng ba dòng y như bài xe cộ.", "hinh": { "loai": "bang", "hang": [["Trồng cây", "Dự định", "Thực tế"], ["Tổng số cây", "240", "240"], ["Mỗi giờ (cây)", "$x$", "$x + 10$"], ["Số giờ", "$240/x$", "$240/(x + 10)$"]] } },
+        { "xoa": true, "noi": "Dự định thì lâu hơn hai giờ. Lập phương trình, khử mẫu, rồi tính đen ta phẩy, là ba mươi lăm bình phương.", "bang": "$~240/x - 240/(x + 10) = 2$\n$~x^2 + 10x - 1200 = 0$\n$~phay(delta) = 25 + 1200 = 1225 = 35^2$" },
+        { "xoa": true, "noi": "Loại số âm, còn lại ba mươi. Dự định mỗi giờ trồng ba mươi cây. Thử lại: tám giờ với sáu giờ, đúng là sớm hai giờ.", "bang": "$~x_1 = 30$ (nhận), $~x_2 = -40$ (loại)\n$240 : 30 = 8$, $240 : 40 = 6$" },
+        { "xoa": true, "noi": "Bây giờ sang bài làm chung. Hai đội cùng sửa một con đường thì sáu ngày xong. Làm riêng, đội một xong nhanh hơn đội hai năm ngày.", "bang": "Làm chung: 6 ngày\nLàm riêng: đội một nhanh hơn 5 ngày" },
+        { "dang": "nghi", "noi": "Em nghĩ thử: có được lấy số ngày của hai đội cộng lại bằng sáu không?", "bang": "Số ngày đội một + số ngày đội hai = 6 ?", "cho": 5 },
+        { "xoa": true, "noi": "Không được! Phải cộng phần việc làm trong một ngày. Coi cả con đường là một, đội nào làm x ngày xong thì mỗi ngày làm một phần x.", "bang": "Đội một: $x$ ngày, mỗi ngày làm $1/x$\nĐội hai: $x + 5$ ngày, mỗi ngày làm $1/(x + 5)$" },
+        { "noi": "Một ngày cả hai đội làm được một phần sáu con đường. Khử mẫu rồi giải, đội một mười ngày, đội hai mười lăm ngày.", "bang": "$~1/x + 1/(x + 5) = 1/6$\n$~x^2 - 7x - 30 = 0$, $~delta = 49 + 120 = 169$\n$~x_1 = 10$ (nhận), $~x_2 = -3$ (loại)" },
+        { "xoa": true, "noi": "Em thử nhé. Hai vòi cùng chảy bốn giờ thì đầy bể. Chảy riêng, vòi một đầy bể nhanh hơn vòi hai sáu giờ. Gọi x là số giờ vòi một chảy riêng, phương trình nào đúng?", "chon": ["$~x + (x + 6) = 4$", "$~1/x + 1/(x + 6) = 1/4$", "$~1/x + 1/(x + 6) = 4$"], "dung": 1, "khen": "Tay nghề cao đấy! Cộng phần bể chảy được trong một giờ.", "khen_lai": "Em nhớ ra rồi: một giờ cả hai vòi chảy được một phần tư bể.", "sua": ["Không cộng số giờ được. Phải cộng phần bể chảy trong một giờ. Em chọn lại nhé.", null, "Bốn giờ mới đầy bể, vậy một giờ được mấy phần bể? Em chọn lại nhé."] },
+        { "xoa": true, "noi": "Có một cách thử nhanh: làm chung luôn xong sớm hơn làm riêng. Làm chung sáu ngày mà đội một ra bốn ngày thì chắc chắn sai.", "bang": "Làm riêng phải **lâu hơn** làm chung\n$10 > 6$ ✓\n$15 > 6$ ✓" },
+        { "xoa": true, "noi": "Vậy em nhớ: làm nhanh hơn dự định thì trừ hai số giờ; làm chung thì cộng phần việc của mỗi giờ.", "bang": "**Nhanh hơn dự định:** số giờ dự định − số giờ thực tế = phần sớm\n**Làm chung:** cộng phần việc của mỗi giờ" },
+        { "dang": "mung", "noi": "Tới đỉnh núi rồi! Làm vài câu, sau đó thầy đưa một bài để em viết lời giải trọn vẹn vào vở, đúng như khi đi thi." }
+      ],
+      "ghi_nho": ["Số giờ = tổng việc : việc mỗi giờ, giống quãng đường chia vận tốc.", "Làm chung: cộng **phần việc trong một giờ**, không cộng số giờ.", "Thử nhanh: làm riêng phải lâu hơn làm chung."],
+      "cau": [
+        { "id": "b1", "dang": "chon", "muc": 1, "de": "Tổ may phải may 200 chiếc khẩu trang. Mỗi giờ may được nhiều hơn dự định 10 chiếc nên xong sớm 1 giờ. Gọi số khẩu trang dự định may mỗi giờ là $x$. Phương trình nào đúng?", "pt": "200/x - 200/(x + 10) = 1", "dk": "x > 0", "dung": "$~200/x - 200/(x + 10) = 1$", "nhieu": [{ "c": "$~200/(x + 10) - 200/x = 1$", "vi": "Dự định lâu hơn nên $200/x$ phải đứng trước." }, { "c": "$~200/x - 200/(x + 1) = 10$", "vi": "Thêm 10 chiếc, sớm 1 giờ, đừng đổi chỗ hai số." }, { "c": "$~200/x + 200/(x + 10) = 1$", "vi": "Đề so sánh hai thời gian nên phải trừ." }], "goi_y": ["Dự định may mấy giờ? Thực tế may mấy giờ?", "Lấy bên lâu hơn trừ bên nhanh hơn."], "giai": ["Dự định $200/x$ giờ, thực tế $200/(x + 10)$ giờ.", "Sớm 1 giờ nên $~200/x - 200/(x + 10) = 1$."],
+          "khac": [{ "de": "Hai máy cày cùng làm thì 2 giờ xong thửa ruộng. Làm riêng, máy một xong nhanh hơn máy hai 3 giờ. Gọi số giờ máy một làm riêng là $x$. Phương trình nào đúng?", "pt": "1/x + 1/(x + 3) = 1/2", "dk": "x > 0", "dung": "$~1/x + 1/(x + 3) = 1/2$", "nhieu": [{ "c": "$~x + (x + 3) = 2$", "vi": "Không cộng số giờ, phải cộng phần việc trong một giờ." }, { "c": "$~1/x + 1/(x + 3) = 2$", "vi": "2 giờ xong thì mỗi giờ làm được $1/2$ thửa ruộng." }, { "c": "$~1/x - 1/(x + 3) = 1/2$", "vi": "Hai máy cùng làm nên phần việc cộng lại." }], "goi_y": ["Mỗi giờ mỗi máy làm được mấy phần thửa ruộng?"], "giai": ["Mỗi giờ máy một làm $1/x$, máy hai làm $1/(x + 3)$ thửa ruộng.", "Cả hai làm $1/2$ thửa ruộng nên $~1/x + 1/(x + 3) = 1/2$."] }] },
+        { "id": "b2", "dang": "dien", "muc": 1, "tham": { "x": "20|25|30|40", "n": "4..8", "d": "5|10" }, "de": "Tổ gấp hộp giấy dự định mỗi giờ làm {x} hộp. Thực tế mỗi giờ tổ làm thêm {d} hộp. Hỏi trong {n} giờ, tổ làm **nhiều hơn** dự định bao nhiêu hộp?", "pt": "x = {n}*({x} + {d}) - {n}*{x}", "dap": "{n*d}", "don_vi": "hộp", "goi_y": ["Mỗi giờ hơn {d} hộp. {n} giờ thì hơn mấy hộp?"], "giai": ["Thực tế làm được ${n}*{x+d} = {n*(x+d)}$ (hộp), dự định ${n}*{x} = {n*x}$ (hộp).", "Nhiều hơn dự định ${n*(x+d)} - {n*x} = {n*d}$ (hộp)"] },
+        { "id": "b3", "dang": "dien", "muc": 2, "tham": { "v": "15|20|25|35|40", "t": "1|2" }, "de": "Xưởng mộc phải làm {t*v*(v+5)/5} cái khay. Mỗi ngày làm được nhiều hơn dự định 5 cái nên xong sớm {t} ngày. Hỏi dự định mỗi ngày làm bao nhiêu cái?", "pt": "{t*v*(v+5)/5}/x - {t*v*(v+5)/5}/(x + 5) = {t}", "dk": "x > 0", "dap": "{v}", "don_vi": "cái", "goi_y": ["Số ngày dự định trừ số ngày thực tế bằng {t}.", "Khử mẫu được $~x^2 + 5x - {v*(v+5)} = 0$."], "giai": ["Gọi số khay dự định làm mỗi ngày là $x$, $~x > 0$.", "$~{t*v*(v+5)/5}/x - {t*v*(v+5)/5}/(x + 5) = {t}$", "Khử mẫu: $~x^2 + 5x - {v*(v+5)} = 0$, $~delta = {25 + 4*v*(v+5)} = {2*v+5}^2$", "$~x = {v}$ (nhận) hoặc $~x = -{v+5}$ (loại). Dự định mỗi ngày làm {v} cái."] },
+        { "id": "b4", "dang": "dien", "muc": 2, "tham": { "k": "3..10" }, "de": "Hai đội cùng đào một con mương thì {2*k} ngày xong. Làm riêng, đội một xong nhanh hơn đội hai {3*k} ngày. Hỏi làm riêng thì đội **một** mất bao nhiêu ngày?", "pt": "1/x + 1/(x + {3*k}) = 1/{2*k}", "dk": "x > 0", "dap": "{3*k}", "don_vi": "ngày", "goi_y": ["Mỗi ngày đội một làm $1/x$, đội hai làm $1/(x + {3*k})$, cả hai làm $1/{2*k}$ con mương.", "Khử mẫu được $~x^2 - {k}x - {6*k*k} = 0$."], "giai": ["Gọi số ngày đội một làm riêng là $x$, $~x > 0$.", "$~1/x + 1/(x + {3*k}) = 1/{2*k}$", "Khử mẫu: $~x^2 - {k}x - {6*k*k} = 0$, $~delta = {k*k} + {24*k*k} = {5*k}^2$", "$~x = {3*k}$ (nhận) hoặc $~x = -{2*k}$ (loại). Đội một mất {3*k} ngày."] },
+        { "id": "b5", "dang": "tim-loi", "muc": 2, "de": "Hai vòi cùng chảy 3 giờ thì đầy bể. Chảy riêng, vòi một nhanh hơn vòi hai 8 giờ. Tính thời gian vòi một chảy riêng. Tìm dòng sai", "khong_kiem": true, "dong": ["Gọi số giờ vòi một chảy riêng là $x$, $~x > 0$", "Mỗi giờ vòi một chảy $1/x$ bể, vòi hai chảy $1/(x + 8)$ bể", "$~1/x + 1/(x + 8) = 3$"], "sai": 2, "sua": "$~1/x + 1/(x + 8) = 1/3$, rồi $~x = 4$", "goi_y": ["3 giờ mới đầy bể, vậy một giờ được mấy phần bể?"], "giai": ["Một giờ cả hai vòi chảy được $1/3$ bể.", "$~1/x + 1/(x + 8) = 1/3$, tức là $~x^2 + 2x - 24 = 0$", "Vậy $x$ là 4 (nhận) hoặc $-6$ (loại). Vòi một chảy riêng 4 giờ."],
+          "khac": [{ "de": "Hai người cùng dọn kho thì 4 giờ xong. Làm riêng, người thứ nhất nhanh hơn người thứ hai 15 giờ. Tính thời gian người thứ **hai** làm riêng. Tìm dòng sai", "khong_kiem": true, "dong": ["Gọi số giờ người thứ nhất làm riêng là $x$, $~x > 0$", "$~1/x + 1/(x + 15) = 1/4$", "$~x^2 + 7x - 60 = 0$, $~delta = 49 + 240 = 289 = 17^2$", "Vậy $~x = 5$, người thứ hai làm riêng mất 5 giờ"], "sai": 3, "sua": "Người thứ nhất mất 5 giờ, người thứ hai mất $5 + 15 = 20$ (giờ)", "goi_y": ["$x$ là số giờ của ai?"], "giai": ["$x$ là số giờ của người thứ nhất.", "Người thứ hai mất $5 + 15 = 20$ (giờ)."] }] },
+        { "id": "b6", "dang": "dung-sai", "muc": 2, "de": "Hai bạn cùng làm báo tường thì 6 giờ xong. Làm riêng, Hà xong nhanh hơn Nam 9 giờ. Gọi $x$ là số giờ Hà làm riêng. Mỗi ý sau đúng hay sai?", "bh": "x^2 - 3x - 54 = 0", "cac_y": [{ "c": "Mỗi giờ cả hai bạn làm được $1/6$ tờ báo", "dung": true, "vi": "6 giờ xong nên mỗi giờ được $1/6$.", "kt": "6*(1/6) = 1" }, { "c": "Phương trình là $~1/x + 1/(x - 9) = 1/6$", "dung": false, "vi": "Nam làm lâu hơn nên là $x + 9$ giờ.", "kt": "1/x_2 + 1/(x_2 - 8) = 1/6" }, { "c": "Hà làm riêng thì mất 9 giờ", "dung": true, "vi": "$~x^2 - 3x - 54 = 0$ có nghiệm 9 và $-6$.", "kt": "x_2 = 9" }, { "c": "Nam làm riêng thì mất 15 giờ", "dung": false, "vi": "Nam mất $9 + 9 = 18$ (giờ).", "kt": "x_2 + 9 = 15" }], "goi_y": ["Ai làm nhanh hơn thì số giờ ít hơn.", "Khử mẫu được $~x^2 - 3x - 54 = 0$."], "giai": ["Hà làm $x$ giờ, Nam làm $x + 9$ giờ. Mỗi giờ cả hai làm $1/x + 1/(x + 9)$, bằng $1/6$ tờ báo.", "$~x^2 - 3x - 54 = 0$, $~delta = 9 + 216 = 225 = 15^2$", "$~x_1 = 9$ (nhận), $~x_2 = -6$ (loại). Hà 9 giờ, Nam 18 giờ."],
+          "khac": [{ "de": "Tổ dự định gói 90 chiếc bánh. Mỗi giờ gói được hơn dự định 15 chiếc nên xong sớm 1 giờ. Gọi $x$ là số bánh dự định gói mỗi giờ. Mỗi ý sau đúng hay sai?", "bh": "x^2 + 15x - 1350 = 0", "cac_y": [{ "c": "Thực tế làm hết $90/(x + 15)$ giờ", "dung": true, "vi": "Thực tế mỗi giờ gói $x + 15$ chiếc.", "kt": "90/(x_2 + 15) = 2" }, { "c": "Phương trình là $~90/(x + 15) - 90/x = 1$", "dung": false, "vi": "Dự định lâu hơn nên $90/x$ phải đứng trước.", "kt": "90/(x_2 + 15) - 90/x_2 = 1" }, { "c": "Dự định mỗi giờ gói 30 chiếc", "dung": true, "vi": "$~x^2 + 15x - 1350 = 0$ có nghiệm 30 và $-45$.", "kt": "x_2 = 30" }, { "c": "Thực tế làm hết 3 giờ", "dung": false, "vi": "$90 : 45 = 2$ (giờ), còn 3 giờ là dự định.", "kt": "90/(x_2 + 15) = 3" }], "goi_y": ["Dự định và thực tế, bên nào lâu hơn?", "Khử mẫu được $~x^2 + 15x - 1350 = 0$."], "giai": ["$~90/x - 90/(x + 15) = 1$, tức là $~x^2 + 15x - 1350 = 0$", "$~delta = 225 + 5400 = 5625 = 75^2$", "$~x_1 = 30$ (nhận), $~x_2 = -45$ (loại)", "Dự định 3 giờ, thực tế 2 giờ."] }] },
+        { "id": "b7", "dang": "dien", "muc": 3, "tham": { "k": "4..12" }, "voi": ["k != 8"], "de": "Lớp định chia đều {2*k*(k-1)} quyển vở cho một nhóm bạn. Hôm phát có 2 bạn vắng nên mỗi bạn có mặt được thêm 1 quyển. Hỏi lúc đầu nhóm có bao nhiêu bạn?", "pt": "{2*k*(k-1)}/(x - 2) - {2*k*(k-1)}/x = 1", "dk": "x > 2", "dap": "{2*k}", "don_vi": "bạn", "goi_y": ["Lúc đầu mỗi bạn được ${2*k*(k-1)}/x$ quyển, lúc sau ${2*k*(k-1)}/(x - 2)$ quyển.", "Khử mẫu được $~x^2 - 2x - {4*k*(k-1)} = 0$."], "giai": ["Gọi số bạn lúc đầu là $x$, $~x > 2$.", "$~{2*k*(k-1)}/(x - 2) - {2*k*(k-1)}/x = 1$", "Khử mẫu: $~x^2 - 2x - {4*k*(k-1)} = 0$, $~phay(delta) = 1 + {4*k*(k-1)} = {2*k-1}^2$", "$~x = {2*k}$ (nhận) hoặc $~x = -{2*k-2}$ (loại). Nhóm có {2*k} bạn."] },
+        { "id": "b8", "dang": "dien", "muc": 3, "tham": { "v": "10|15|20|25|30|35|40|45" }, "de": "Tổ phải làm {v*(v+5)/5 + 2*v} chiếc đèn lồng. Làm được **2 giờ** đúng như dự định thì có thêm máy, mỗi giờ làm hơn 5 chiếc, nên xong sớm 1 giờ. Hỏi dự định mỗi giờ làm bao nhiêu chiếc?", "pt": "({v*(v+5)/5 + 2*v} - 2x)/x - ({v*(v+5)/5 + 2*v} - 2x)/(x + 5) = 1", "dk": "x > 0", "dap": "{v}", "don_vi": "chiếc", "goi_y": ["Sau 2 giờ còn lại ${v*(v+5)/5 + 2*v} - 2x$ chiếc. Chỉ so phần còn lại này.", "Khử mẫu: $~5({v*(v+5)/5 + 2*v} - 2x) = x(x + 5)$"], "giai": ["Gọi số đèn dự định làm mỗi giờ là $x$. Sau 2 giờ còn ${v*(v+5)/5 + 2*v} - 2x$ chiếc.", "Phần còn lại xong sớm 1 giờ: $~({v*(v+5)/5 + 2*v} - 2x)/x - ({v*(v+5)/5 + 2*v} - 2x)/(x + 5) = 1$", "Khử mẫu: $~5({v*(v+5)/5 + 2*v} - 2x) = x(x + 5)$, tức là $~x^2 + 15x - {v*(v+15)} = 0$", "$~x = {v}$ (nhận) hoặc $~x = -{v+15}$ (loại). Dự định mỗi giờ làm {v} chiếc."] }
+      ],
+      "viet": {
+        "toan": true,
+        "phan": [
+          {
+            "ten": "Lời giải",
+            "khung": [
+              {
+                "ten": "Gọi ẩn",
+                "viec": "Nói rõ $x$ là gì, kèm đơn vị và điều kiện.",
+                "dau": "Gọi ... là $x$ (...). Điều kiện: ..."
+              },
+              {
+                "ten": "Lập phương trình",
+                "viec": "Viết các đại lượng theo $x$, rồi lập phương trình.",
+                "dau": "Vì ... nên ta có phương trình ..."
+              },
+              {
+                "ten": "Giải phương trình",
+                "viec": "Khử mẫu, đưa về phương trình bậc hai, tính $delta$ hoặc $phay(delta)$.",
+                "dau": "Khử mẫu hai vế, ta được ..."
+              },
+              {
+                "ten": "Trả lời",
+                "viec": "Loại số không hợp điều kiện, rồi trả lời đúng điều đề hỏi.",
+                "dau": "Đối chiếu điều kiện, ... Vậy ..."
+              }
+            ],
+            "goi_y": [
+              "Kẻ bảng ra nháp: tổng, mỗi giờ, số giờ.",
+              "Phút thì đổi ra giờ trước khi lập phương trình.",
+              "Làm chung thì cộng phần việc trong một ngày, đừng cộng số ngày."
+            ]
+          }
+        ],
+        "soat": [
+          "Em đã ghi **đơn vị** và **điều kiện** của $x$",
+          "Em đã thử đáp số vào lời văn của đề, thấy khớp",
+          "Em đã loại nghiệm âm và trả lời đủ điều đề hỏi"
+        ],
+        "muc": [
+          {
+            "ten": "Gọi ẩn, điều kiện",
+            "diem": 0.5,
+            "dat": "Nói rõ $x$ là gì, có đơn vị và điều kiện. Con gọi ẩn khác bài mẫu mà đúng thì vẫn đạt. Quên điều kiện thì cho một nửa.",
+            "chua": "Chỉ viết \"gọi x\" mà không nói là gì.",
+            "khen": "Con gọi ẩn rõ ràng, có cả điều kiện.",
+            "sua": "Con ghi rõ ẩn là gì, đơn vị gì và điều kiện của nó.",
+            "sua_ngan": "bước gọi ẩn"
+          },
+          {
+            "ten": "Lập đúng phương trình",
+            "diem": 1,
+            "dat": "Viết được các đại lượng theo $x$ và ra đúng phương trình, có vài chữ giải thích. Đúng mà không giải thích, hoặc mới viết đúng một, hai đại lượng, thì cho một nửa. Con gọi ẩn khác thì phương trình khác bài mẫu, thử đáp số thấy khớp là đạt.",
+            "chua": "Phương trình sai, hoặc chưa viết được.",
+            "khen": "Con dịch đề thành phương trình rất đúng.",
+            "sua": "Con kẻ bảng ba dòng: tổng, mỗi giờ, số giờ, rồi lập lại phương trình.",
+            "sua_ngan": "bước lập phương trình"
+          },
+          {
+            "ten": "Giải đúng phương trình",
+            "diem": 1,
+            "dat": "Khử mẫu, thu gọn, tính delta và tìm ra đủ hai số. Đúng cách mà tính nhầm, hoặc phương trình lập sai nhưng giải đúng cách, thì cho một nửa.",
+            "chua": "Chỉ ghi đáp số bấm từ máy, hoặc làm sai cách.",
+            "khen": "Con giải phương trình đủ bước, tính cẩn thận.",
+            "sua": "Con viết lại từng bước khử mẫu, thu gọn rồi tính delta.",
+            "sua_ngan": "bước giải phương trình"
+          },
+          {
+            "ten": "Đối chiếu, trả lời",
+            "diem": 0.5,
+            "dat": "Có loại nghiệm không hợp điều kiện và trả lời đúng điều đề hỏi, có đơn vị. Thiếu một trong hai thì cho một nửa.",
+            "chua": "Dừng ở $x$ mà không trả lời, hoặc nhận cả số âm.",
+            "khen": "Con đối chiếu điều kiện và trả lời đủ ý.",
+            "sua": "Con viết thêm câu loại số không hợp điều kiện và câu \"Vậy\" trả lời đề bài.",
+            "sua_ngan": "câu trả lời cuối bài"
+          }
+        ],
+        "uu_tien": [
+          1,
+          2,
+          0,
+          3
+        ],
+        "de": [
+          {
+            "hoi": "Bài hai xe",
+            "doc": "Hai ô tô cùng khởi hành từ A đến B, đường dài 180 km. Mỗi giờ ô tô thứ nhất đi nhanh hơn ô tô thứ hai 15 km nên đến B sớm hơn 1 giờ. Tính vận tốc của mỗi ô tô.",
+            "pt": "180/x - 180/(x + 15) = 1",
+            "dk": "x > 0",
+            "phe": [
+              {
+                "ten": "Bài giải",
+                "mau": [
+                  [
+                    "Gọi vận tốc của ô tô thứ hai là $x$ (km/h). Điều kiện: $~x > 0$.",
+                    "Vận tốc của ô tô thứ nhất là $x + 15$ (km/h).\nThời gian đi của ô tô thứ hai là $180/x$ giờ, của ô tô thứ nhất là $180/(x + 15)$ giờ.\nVì ô tô thứ nhất đến sớm hơn 1 giờ nên ta có phương trình $~180/x - 180/(x + 15) = 1$.",
+                    "Khử mẫu hai vế, ta được $~180(x + 15) - 180x = x(x + 15)$\n$~x^2 + 15x - 2700 = 0$\n$~delta = 15^2 + 4*2700 = 11025 = 105^2$\nPhương trình có hai nghiệm $~x_1 = (-15 + 105)/2 = 45$, $~x_2 = (-15 - 105)/2 = -60$.",
+                    "Đối chiếu điều kiện, $~x_1 = 45$ thoả mãn, $~x_2 = -60$ bị loại.\nVậy ô tô thứ hai đi 45 km/h, ô tô thứ nhất đi $45 + 15 = 60$ (km/h)."
+                  ]
+                ]
+              }
+            ]
+          },
+          {
+            "hoi": "Bài gói quà",
+            "doc": "Một tổ phải gói 300 túi quà trong một thời gian nhất định. Thực tế, mỗi giờ tổ gói được nhiều hơn dự định 10 túi nên xong sớm hơn 1 giờ. Hỏi theo dự định, mỗi giờ tổ phải gói bao nhiêu túi quà?",
+            "pt": "300/x - 300/(x + 10) = 1",
+            "dk": "x > 0",
+            "phe": [
+              {
+                "ten": "Bài giải",
+                "mau": [
+                  [
+                    "Gọi số túi quà tổ dự định gói mỗi giờ là $x$ (túi). Điều kiện: $x$ là số tự nhiên khác 0.",
+                    "Thực tế mỗi giờ tổ gói được $x + 10$ túi.\nThời gian dự định là $300/x$ giờ, thời gian thực tế là $300/(x + 10)$ giờ.\nVì tổ xong sớm hơn 1 giờ nên ta có phương trình $~300/x - 300/(x + 10) = 1$.",
+                    "Khử mẫu hai vế, ta được $~300(x + 10) - 300x = x(x + 10)$\n$~x^2 + 10x - 3000 = 0$\n$~phay(delta) = 5^2 + 3000 = 3025 = 55^2$\nPhương trình có hai nghiệm $~x_1 = -5 + 55 = 50$, $~x_2 = -5 - 55 = -60$.",
+                    "Đối chiếu điều kiện, $~x_1 = 50$ thoả mãn, $~x_2 = -60$ bị loại.\nVậy theo dự định, mỗi giờ tổ phải gói 50 túi quà."
+                  ]
+                ]
+              }
+            ]
+          },
+          {
+            "hoi": "Bài đi rồi về",
+            "doc": "Bạn Hà đạp xe từ nhà lên thị trấn, đường dài 24 km. Lúc về ngược gió, mỗi giờ Hà đi chậm hơn lúc đi 4 km nên lâu hơn lúc đi 30 phút. Tính vận tốc của Hà lúc đi.",
+            "pt": "24/(x - 4) - 24/x = 1/2",
+            "dk": "x > 4",
+            "phe": [
+              {
+                "ten": "Bài giải",
+                "mau": [
+                  [
+                    "Gọi vận tốc của Hà lúc đi là $x$ (km/h). Điều kiện: $~x > 4$.",
+                    "Vận tốc lúc về là $x - 4$ (km/h).\nThời gian lúc đi là $24/x$ giờ, lúc về là $24/(x - 4)$ giờ.\nVì lúc về lâu hơn 30 phút, tức là $1/2$ giờ, nên ta có phương trình $~24/(x - 4) - 24/x = 1/2$.",
+                    "Khử mẫu hai vế, ta được $~48x - 48(x - 4) = x(x - 4)$\n$~x^2 - 4x - 192 = 0$\n$~phay(delta) = (-2)^2 + 192 = 196 = 14^2$\nPhương trình có hai nghiệm $~x_1 = 2 + 14 = 16$, $~x_2 = 2 - 14 = -12$.",
+                    "Đối chiếu điều kiện, $~x_1 = 16$ thoả mãn, $~x_2 = -12$ bị loại.\nVậy vận tốc của Hà lúc đi là 16 km/h."
+                  ]
+                ]
+              }
+            ]
+          },
+          {
+            "hoi": "Bài làm chung",
+            "doc": "Hai đội công nhân cùng lát một vỉa hè thì sau 12 ngày xong. Nếu làm riêng thì đội một xong nhanh hơn đội hai 10 ngày. Hỏi nếu làm riêng, mỗi đội mất bao nhiêu ngày?",
+            "pt": "1/x + 1/(x + 10) = 1/12",
+            "dk": "x > 0",
+            "phe": [
+              {
+                "ten": "Bài giải",
+                "mau": [
+                  [
+                    "Gọi số ngày đội một làm riêng xong việc là $x$ (ngày). Điều kiện: $~x > 12$.",
+                    "Đội hai làm riêng thì mất $x + 10$ ngày.\nMỗi ngày đội một làm được $1/x$ công việc, đội hai làm được $1/(x + 10)$ công việc, cả hai đội làm được $1/12$ công việc.\nTa có phương trình $~1/x + 1/(x + 10) = 1/12$.",
+                    "Khử mẫu hai vế, ta được $~12(x + 10) + 12x = x(x + 10)$\n$~x^2 - 14x - 120 = 0$\n$~phay(delta) = (-7)^2 + 120 = 169 = 13^2$\nPhương trình có hai nghiệm $~x_1 = 7 + 13 = 20$, $~x_2 = 7 - 13 = -6$.",
+                    "Đối chiếu điều kiện, $~x_1 = 20$ thoả mãn, $~x_2 = -6$ bị loại.\nVậy làm riêng thì đội một mất 20 ngày, đội hai mất $20 + 10 = 30$ (ngày)."
+                  ]
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    }
+  ]
+}

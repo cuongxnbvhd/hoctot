@@ -162,7 +162,8 @@
       "ki": 1,
       "chang": [
         { "id": "dt1", "lop": 9, "ten": "Đường tròn và đối xứng", "file": "lop-9/dt1.json" },
-        { "id": "dt2", "lop": 9, "ten": "Cùng nằm trên đường tròn", "file": "lop-9/dt2.json" }
+        { "id": "dt2", "lop": 9, "ten": "Cùng nằm trên đường tròn", "file": "lop-9/dt2.json" },
+        { "id": "dt3", "lop": 9, "ten": "Dây và đường kính", "file": "lop-9/dt3.json" }
       ]
     },
     {

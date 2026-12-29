@@ -10,6 +10,7 @@
 //               luoi:"5 3" lưới ô vuông 5 cột 3 hàng, cạnh ô bằng 1, góc dưới bên trái ở gốc 0 0
 //               to:["AB(O)", "ABCD (OM)"] miền tô có cạnh là cung; hai mảnh cách nhau bằng dấu cách thì mảnh sau khoét khỏi mảnh trước
 //               cung_cam, cung_xanh, cung_dut:"A(O)B (OC)" cung hay cả đường tròn nét cam, xanh, đứt | do_cung:{"A(O)B":"60°"} chữ ghi cạnh cung, phía ngoài
+//               ne:true tên điểm tránh cả đường cong, chữ khác và chấm tròn; hình có đường tròn của Toán 9 hình nào cũng ghi
 //               tiep:"AB(OC)" AB phải tiếp xúc với đường tròn tâm O qua C (chỉ để máy soát)
 // Chữ hoa là điểm có ghi tên, chữ thường là điểm phụ không ghi tên. Còn lại: xem SOAN-BAI.md mục 6.
 import { tinh } from './cong-thuc.js';
@@ -74,7 +75,7 @@ export function vePhang(d) {
   const cong = [...(d.tron || '').split(/\s+/).filter(Boolean).map((s) => `(${s})`), ...(d.cung ? [d.cung] : [])], cungMau = [['cam', d.cung_cam], ['xanh', d.cung_xanh], ['dut', d.cung_dut]].filter(([, s]) => s), mang = (d.to || []).map((s) => cacNet(s, true));
   // Góc quét của một cung, theo chiều đã ghi
   const quetCung = ([a, b, t]) => { const o = P[t.slice(-1)], g = (x) => Math.atan2(P[x][1] - o[1], P[x][0] - o[0]), nguoc = t[0] !== '-', q = nguoc ? g(a) - g(b) : g(b) - g(a); return { o, r: dai(tru(P[a], o)), nguoc, tu: g(a), q: a === b ? 2 * Math.PI : (q % (2 * Math.PI) + 2 * Math.PI) % (2 * Math.PI) }; };
-  const mep = [...cong.flatMap((s) => cacNet(s)), ...cungMau.flatMap(([, s]) => cacNet(s)), ...mang.flat()].flat().filter((n) => n[2]).flatMap((n) => { const c = quetCung(n); return Array.from({ length: 49 }, (_, i) => { const g = c.tu + (c.nguoc ? -1 : 1) * c.q * i / 48; return [c.o[0] + c.r * Math.cos(g), c.o[1] + c.r * Math.sin(g)]; }); });
+  const mep = [...cong.flatMap((s) => cacNet(s)), ...cungMau.flatMap(([, s]) => cacNet(s)), ...mang.flat()].flat().filter((n) => n[2]).flatMap((n) => { const c = quetCung(n), N = d.ne ? 192 : 48; return Array.from({ length: N + 1 }, (_, i) => { const g = c.tu + (c.nguoc ? -1 : 1) * c.q * i / N; return [c.o[0] + c.r * Math.cos(g), c.o[1] + c.r * Math.sin(g)]; }); });
   const thang = cacDoan(d.duong), ds = [...Object.values(P), ...mep], kep = (i) => [Math.min(...ds.map((p) => p[i])), Math.max(...ds.map((p) => p[i]))];
   const [x0, x1] = kep(0), [y0, y1] = kep(1), k = Math.min(440 / (x1 - x0 || 1), (d.cao || 220) / (y1 - y0 || 1));
   Object.keys(P).forEach((t) => { P[t] = [(P[t][0] - x0) * k, (P[t][1] - y0) * k]; });
@@ -119,15 +120,18 @@ export function vePhang(d) {
   }));
   // Tên điểm nằm ở phía không có nét nào đi ra
   const tatCa = [...thang.flatMap((s) => [s, s[1] + s[0]]), ...net.flatMap(([, s]) => [s, s[1] + s[0]])], phia = { phai: [1, 0], trai: [-1, 0], tren: [0, -1], duoi: [0, 1] };
+  const chamTron = [...ten.filter((t) => !tatCa.some((s) => s[0] === t)), ...(d.cham || '')];
   let tenDiem = '';
   [...ten, ...Object.keys(d.chu || {}).filter((t) => !ten.includes(t))].forEach((t) => {
     const huong = tatCa.filter((s) => s[0] === t).flatMap((s) => [dv(tru(P[s[1]], P[t])), ...(thang.includes(s) || thang.includes(s[1] + s[0]) ? [dv(tru(P[t], P[s[1]]))] : [])]);
     const tren = net.concat(thang.map((s) => ['', s])).filter(([, s]) => !s.includes(t) && Math.abs(cheo(tru(P[t], P[s[0]]), dv(tru(P[s[1]], P[s[0]])))) < 0.5 && vo(tru(P[t], P[s[0]]), tru(P[t], P[s[1]])) < 0);
     tren.forEach(([, s]) => huong.push(dv(tru(P[s[1]], P[t])), dv(tru(P[s[0]], P[t]))));
     // Trong 16 hướng, chọn hướng cách xa mọi nét nhất, hơi thiên về phía ngoài hình
-    let nhat = null, diemNhat = -9; const ra = dv(tru(P[t], tam));
-    for (let i = 0; i < 16; i++) { const v = [Math.cos((i * Math.PI) / 8), Math.sin((i * Math.PI) / 8)], gan = Math.min(Math.PI, ...huong.map((u) => Math.acos(Math.max(-1, Math.min(1, vo(u, v)))))), diem = Math.min(gan, 1.6) + 0.35 * vo(v, ra) - 0.05 * Math.abs(v[0] * v[1]); if (diem > diemNhat) { diemNhat = diem; nhat = v; } }
-    tenDiem += chu(P[t], (d.ben && phia[d.ben[t]]) || nhat, 17, (d.chu && d.chu[t]) || t, 'ten');
+    // Tên đặt theo hướng v thì đè lên bao nhiêu đường cong, chữ, chấm tròn
+    const vuong = !d.ne ? () => 0 : (v, xa) => { const r = [...((d.chu && d.chu[t]) || t)].length * 5.7 + 1, x = P[t][0] + v[0] * (xa + r - 6), y = P[t][1] + v[1] * xa, de = (a, b, p = 0, q = 0) => Math.abs(a - x) < r + p && Math.abs(b - y) < 11 + q; return (mep.some(([a, b]) => de((a - x0) * k, (b - y0) * k)) ? 1.1 : 0) + (o.some(([a, b, p]) => de(a, b, p, 9)) ? 1.6 : 0) + (net.some(([, e]) => cat(P[e[0]], P[e[1]], x, y, r - 2, 8)) ? 1.1 : 0) + ([...chamTron].some((e) => e !== t && de(...P[e], 6, 6)) ? 1.1 : 0); };
+    let nhat = null, diemNhat = -9, xaNhat = 17; const ra = dv(tru(P[t], tam));
+    for (const xa of d.ne ? [17, 23, 29] : [17]) for (let i = 0; i < 16; i++) { const v = [Math.cos((i * Math.PI) / 8), Math.sin((i * Math.PI) / 8)], gan = Math.min(Math.PI, ...huong.map((u) => Math.acos(Math.max(-1, Math.min(1, vo(u, v)))))), diem = Math.min(gan, 1.6) + 0.35 * vo(v, ra) - 0.05 * Math.abs(v[0] * v[1]) - vuong(v, xa) - (xa - 17) * 0.04; if (diem > diemNhat) { diemNhat = diem; nhat = v; xaNhat = xa; } }
+    tenDiem += chu(P[t], (d.ben && phia[d.ben[t]]) || nhat, d.ben && d.ben[t] ? 17 : xaNhat, (d.chu && d.chu[t]) || t, 'ten');
   });
   let so = '';
   Object.entries(d.do || {}).forEach(([s, t]) => {
@@ -149,7 +153,7 @@ export function vePhang(d) {
     const [v, p] = cho([0, 0.08, -0.08, 0.16, -0.16, 0.24, -0.24, 0.32, -0.32].find((m) => !dung(m)) || 0); so += chu(p, v, 18, t, 'so');
   });
   ve += so + tenDiem;
-  [...ten.filter((t) => !tatCa.some((s) => s[0] === t)), ...(d.cham || '')].forEach((t) => { ve += `<circle cx="${r1(P[t][0])}" cy="${r1(P[t][1])}" r="5.5"/>`; });
+  chamTron.forEach((t) => { ve += `<circle cx="${r1(P[t][0])}" cy="${r1(P[t][1])}" r="5.5"/>`; });
   const [a, b, c, e] = [bien[0] - 6, bien[1] + 6, bien[2] - 6, bien[3] + 6].map(Math.round);
   return { rong: b - a, cao: e - c, svg: `<svg viewBox="${a} ${c} ${b - a} ${e - c}">${ve}</svg>` };
 }

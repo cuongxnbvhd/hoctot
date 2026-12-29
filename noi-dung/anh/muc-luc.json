@@ -36,5 +36,8 @@
   "chang": [
     { "id": "nc1", "lop": 6, "ten": "Và, nhưng, nên, vì", "file": "lop-6/nc1.json" },
     { "id": "nc2", "lop": 7, "ten": "Dựng câu từ gợi ý", "file": "lop-7/nc2.json" },
-    { "id": "nc3", "lop": 7, "ten": "Tuy nhưng", "file": "lop-7/nc3.json" }
+    { "id": "nc3", "lop": 7, "ten": "Tuy nhưng", "file": "lop-7/nc3.json" },
+    { "id": "nc4", "lop": 7, "ten": "Viết lại câu, lượt một", "file": "lop-7/nc4.json" },
+    { "id": "nc5", "lop": 8, "ten": "Do đó, nếu không", "file": "lop-8/nc5.json" },
+    { "id": "nc6", "lop": 8, "ten": "Trước, sau, trong lúc", "file": "lop-8/nc6.json" }
   ] } ] }

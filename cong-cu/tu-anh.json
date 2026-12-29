@@ -79,7 +79,10 @@
     "tg6": { "far": "fɑː", "straight": "streɪt", "left": "left", "cross": "krɒs", "metre": "ˈmiːtə", "kilometre": "ˈkɪləmiːtə" },
     "tg7": { "soon": "suːn", "tonight": "təˈnaɪt" },
     "tg8": { "while": "waɪl" },
-    "nc3": { "although": "ɔːlˈðəʊ", "though": "ðəʊ", "even": "ˈiːvn", "however": "haʊˈevə" }
+    "nc3": { "although": "ɔːlˈðəʊ", "though": "ðəʊ", "even": "ˈiːvn", "however": "haʊˈevə" },
+    "nc4": { "nobody": "ˈnəʊbədi", "speaker": "ˈspiːkə" },
+    "nc5": { "therefore": "ˈðeəfɔː", "otherwise": "ˈʌðəwaɪz" },
+    "nc6": { "until": "ənˈtɪl" }
   },
   "khac": {
     "pot": "pɒt", "drop": "drɒp", "railway": "ˈreɪlweɪ", "station": "ˈsteɪʃn", "gallery": "ˈɡæləri", "space": "speɪs", "person": "ˈpɜːsn", "question": "ˈkwestʃən", "ready": "ˈredi", "runner": "ˈrʌnə", "swimmer": "ˈswɪmə", "grass": "ɡrɑːs", "thin": "θɪn", "thing": "θɪŋ", "pagoda": "pəˈɡəʊdə", "uk": "ˌjuːˈkeɪ", "usa": "ˌjuːesˈeɪ", "lion": "ˈlaɪən", "bamboo": "ˌbæmˈbuː", "pole": "pəʊl", "paddy": "ˈpædi", "basketball": "ˈbɑːskɪtbɔːl", "test": "test", "musical": "ˈmjuːzɪkl", "instrument": "ˈɪnstrəmənt", "television": "ˈtelɪvɪʒn", "pound": "paʊnd", "spot": "spɒt", "top": "tɒp", "tag": "tæɡ", "sign": "saɪn", "pull": "pʊl", "pool": "puːl", "cousin": "ˈkʌzn", "minute": "ˈmɪnɪt",
@@ -101,9 +104,12 @@
     "tap": "tæp", "bridge": "brɪdʒ",
     "talent": "ˈtælənt", "horror": "ˈhɒrə", "carbon": "ˈkɑːbən", "footprint": "ˈfʊtprɪnt", "endangered": "ɪnˈdeɪndʒəd", "species": "ˈspiːʃiːz", "language": "ˈlæŋɡwɪdʒ", "barrier": "ˈbæriə", "social": "ˈsəʊʃl", "network": "ˈnetwɜːk", "video": "ˈvɪdiəʊ",
     "cola": "ˈkəʊlə", "beach": "biːtʃ", "without": "wɪˈðaʊt", "salt": "sɔːlt", "meat": "miːt", "believe": "bɪˈliːv", "poor": "pɔː", "find": "faɪnd", "life": "laɪf", "part": "pɑːt", "noisy": "ˈnɔɪzi", "try": "traɪ", "slept": "slept", "sat": "sæt", "glue": "ɡluː",
-    "drops": "drɒps", "eighty": "ˈeɪti"
+    "drops": "drɒps", "eighty": "ˈeɪti",
+    "speaker": "ˈspiːkə", "area": "ˈeəriə", "thick": "θɪk", "everybody": "ˈevribɒdi", "bear": "beə",
+    "mistake": "mɪˈsteɪk", "tour": "tʊə", "tourist": "ˈtʊərɪst", "outside": "ˌaʊtˈsaɪd", "until": "ənˈtɪl",
+    "block": "blɒk", "blow": "bləʊ", "fewer": "ˈfjuːə"
   },
   "ten": {
       "Nam": "nɑːm", "Minh": "mɪn", "Hà": "hɑː", "Ha": "hɑː", "Lan": "lɑːn", "Mai": "maɪ", "Noi": "nɔɪ", "Viet": "vjet", "Tom": "tɒm", "Anna": "ˈænə",
-      "Tet": "tet", "Japan": "dʒəˈpæn", "England": "ˈɪŋɡlənd", "London": "ˈlʌndən", "Hue": "hweɪ" }
+      "Na": "nɑː", "Europe": "ˈjʊərəp", "Tet": "tet", "Japan": "dʒəˈpæn", "England": "ˈɪŋɡlənd", "London": "ˈlʌndən", "Hue": "hweɪ" }
 }

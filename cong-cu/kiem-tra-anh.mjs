@@ -89,7 +89,7 @@ export function soatAnh(cacBai, mau, { loi, xem, nhac }, truoc = []) {
       const doan = new Set((y.bai ? y.cau.flatMap(cacBan) : []).flatMap((c) => [...c.de.matchAll(/\*\*(.+?)\*\*/g)].flatMap((m) => tachTu(m[1]).map(goc))));
       const laTrong = (s, o, da) => { const la = [...new Set(tachTu(s.replace(/ \([^)]*\)/g, '')).filter((t) => !CO_DAU.test(t) || t === 'Hà'))].filter((t) => ![goc(t), t.toLowerCase()].some((g) => duoc.has(g) || da.has(g))); if (la.length) nhac.push([[f.id], `${o}: từ lạ chưa có nghĩa: ${la.join(', ')}`]); };
       if (y.bai) laTrong([y.bai.ten, ...y.bai.doan].join(' '), `${f.id}/${y.id} bài đọc`, new Set([...khoDuoiBai, ...doan]));
-      if (y.viet) laTrong([...((y.viet.mau_doc || {}).doan || []).map((x) => [].concat(x).pop()), ...y.viet.de.flatMap((d) => d.phe.flatMap((p) => p.mau.flat()))].join(' '), `${f.id}/${y.id} bài mẫu`, new Set());
+      if (y.viet) [((y.viet.mau_doc || {}).doan || []).map((x) => [].concat(x).pop()), ...y.viet.de.flatMap((d) => d.phe.map((p) => p.mau.flat()))].forEach((m, i) => laTrong(m.join(' '), `${f.id}/${y.id} bài mẫu ${i || 'cho em đọc'}`, new Set(coNghia(m.join(' ')))));
       daGiai = new Set();
       (y.giang || []).forEach((n, i) => {
         const o = `${f.id}/${y.id} giảng nhịp ${i + 1}`; coNghia(n).concat(n.nghe && n.cot ? n.nghe.flatMap((s) => tachTu(loiMau(s))) : []).forEach((t) => daGiai.add(t));      // nhịp thử tai: nghĩa nằm ở hai cột

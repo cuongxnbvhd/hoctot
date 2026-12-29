@@ -49,5 +49,10 @@
     { "id": "kn1", "lop": 6, "ten": "Nghe lấy ý chính", "file": "lop-6/kn1.json" },
     { "id": "kn2", "lop": 6, "ten": "Nghe số, giờ, tên", "file": "lop-6/kn2.json" },
     { "id": "kn3", "lop": 6, "ten": "Biển báo, tin nhắn", "file": "lop-6/kn3.json" },
-    { "id": "kn4", "lop": 7, "ten": "Đúng hay sai theo bài", "file": "lop-7/kn4.json" }
+    { "id": "kn4", "lop": 7, "ten": "Đúng hay sai theo bài", "file": "lop-7/kn4.json" },
+    { "id": "kn5", "lop": 7, "ten": "Điền chữ vào bài", "file": "lop-7/kn5.json" },
+    { "id": "kn6", "lop": 7, "ten": "Nói chuyện hằng ngày", "file": "lop-7/kn6.json" },
+    { "id": "kn7", "lop": 8, "ten": "Đọc hiểu cả bài", "file": "lop-8/kn7.json" },
+    { "id": "kn8", "lop": 8, "ten": "Viết thư, viết đoạn", "file": "lop-8/kn8.json" },
+    { "id": "kn9", "lop": 8, "ten": "Làm trọn một đề", "file": "lop-8/kn9.json" }
   ] } ] }

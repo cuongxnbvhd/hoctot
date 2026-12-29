@@ -5,7 +5,7 @@
 //   "tg": "ABC A"                           tam giác vuông bất kì: thử nhiều hình
 //   "tg": "diem: A 0 0, B 0 12, C 9 0; alpha = ACB; x = AC"   hình nhiều điểm, viết như "diem" của hình phẳng; mỗi điểm sau dấu phẩy có dấu cách
 // Trong "hoi": doi(B), ke(B), huyen là cạnh đối, cạnh kề của góc B, cạnh huyền.
-import { bang, cacBien, doc, dungKhong, gan, lamTronSo, ps, raChuoi, raThapPhan, tinh } from '../app/cong-thuc.js';
+import { bang, cacBien, doc, gan, lamTronSo, ps, raChuoi, raThapPhan, tinh } from '../app/cong-thuc.js';
 import { cacDiem, dai, gocDo, tru as hieu2 } from '../app/hinh-phang.js';
 import { congThucTrong, noiDung } from '../app/tao-cau.js';
 import { lamTron } from './kiem-tra-can.mjs';
@@ -33,7 +33,7 @@ function sua(n) {
   return kq;
 }
 const DINH = /^([A-Z]{3}) ([A-Z])$/;
-export function cacHinh(tg) {
+function cacHinh(tg) {
   const [dau, ...them] = tg.split(';').map((x) => x.trim()).filter(Boolean), ten = {}, biet = [];
   const chu = (t) => ({ alpha: 'α', beta: 'β' }[t] || t);
   if (dau.startsWith('diem:')) {
@@ -69,11 +69,11 @@ function tenCanh(s, tg) {
 
 // ---------- Làm tròn ----------
 // Đề bắt làm tròn góc tới đâu: 'phut', 'do' hay null; độ dài thì theo lamTron và các chữ "đến mét", "đến xăng-ti-mét"
-export const tronGoc = (de) => (/làm tròn[^.]*?(?:đến|tới) phút/i.test(de) ? 'phut' : /làm tròn[^.]*?(?:đến|tới) độ/i.test(de) ? 'do' : null);
+const tronGoc = (de) => (/làm tròn[^.]*?(?:đến|tới) phút/i.test(de) ? 'phut' : /làm tròn[^.]*?(?:đến|tới) độ/i.test(de) ? 'do' : null);
 const tronDai = (de) => { const s = de.replace(/góc (?:làm tròn )?(?:đến|tới) (?:độ|phút)/gi, ''), n = lamTron(s); return n !== null ? n : /làm tròn[^.]*?(?:đến|tới) (?:mét|xăng-ti-mét|đề-xi-mét|ki-lô-mét|độ|phút)/i.test(s) && !/(?:đến|tới) (?:độ|phút)/.test(s) ? 0 : null; };
 const laGoc = (h) => /^(goc\([A-Z]+\)|alpha|beta|goc(?:sin|cos|tan)\(.*\)|90°? - .*)$/.test(h.trim());
 // Số viết sau dấu ≈ có đúng là a làm tròn tới chừng ấy chữ số không: "5,7"  "35°"  "36°52'"
-export function dungTron(a, chuB) {
+function dungTron(a, chuB) {
   const s = chuB.trim(), p = /^(\d+)°(\d+)'$/.exec(s); if (p) return Math.abs(gan(a) - (+p[1] + +p[2] / 60)) <= 1 / 120 + 1e-9;
   const m = /^(-?\d+(?:,(\d+))?)°?$/.exec(s); return m ? bang(lamTronSo(a, (m[2] || '').length), tinh(m[1])) : null;
 }
@@ -82,7 +82,7 @@ const theoDe = (a, hoi, de) => { if (laGoc(hoi)) { const t = tronGoc(de); return
 
 // ---------- Khẳng định ----------
 // Một công thức có dấu so sánh đúng hay sai ở mọi hình đã dựng. null: có chữ mà hình không có, máy không xét được
-export function dungO(p, hinh) {
+function dungO(p, hinh) {
   const goc = p.replace(/^\s*~/, ''); if (/[?']|=>|\/\/|_\|_|~~|he\(/.test(goc.replace(/°\d+'/g, '°'))) return null;
   let n; try { n = sua(doc(goc)); } catch (e) { return null; }
   if (n.k !== 'qh' || !n.ve.every(Boolean)) return null;
@@ -113,16 +113,16 @@ export function soatDong(ds, tg, loi, bao) {
 }
 
 // Hình vẽ kèm câu có đúng tỉ lệ với dữ kiện không
-export function soatHinhTg(h, tg, loi) {
+function soatHinhTg(h, tg, loi) {
   if (!h || h.loai !== 'phang' || h.phac) return;
   const b = cacHinh(tg), co = Object.keys(h.diem).filter((t) => /[A-Z]/.test(t)), P = cacDiem(h.diem), tu = new RegExp(`^(?:goc )?[${co.join('')}]+$`);
   const goc = Object.keys(b[0]).filter((k) => /^goc [A-Z]{3}$/.test(k) && tu.test(k)); if (b.length > 1 && Math.abs(gan(b[0][goc[0]] || ps(0)) - gan(b[1][goc[0]] || ps(0))) + (goc[1] ? Math.abs(gan(b[0][goc[1]]) - gan(b[1][goc[1]])) : 0) > 1e-6) return;      // hình bất kì thì không so
   const lech = goc.find((k) => Math.abs(gocDo(P, k.slice(4)) - gan(b[0][k])) > 0.7);      // một góc lệch là đủ biết
-  if (lech) [lech].forEach((k) => { const a = gocDo(P, k.slice(4)), t = gan(b[0][k]); loi(`trên hình góc ${k.slice(4)} là ${a.toFixed(1)}°, theo dữ kiện là ${t.toFixed(1)}°`); });
+  if (lech) loi(`trên hình góc ${lech.slice(4)} là ${gocDo(P, lech.slice(4)).toFixed(1)}°, theo dữ kiện là ${gan(b[0][lech]).toFixed(1)}°`);
 }
 
 // ---------- Câu hỏi ----------
-export const coLG = (c) => !!c.tg || (!!c.pt && /^\s*x\s*=/.test(c.pt) && (LG.test(c.pt) || /goc(?:sin|cos|tan)\(/.test(c.pt)));
+const coLG = (c) => !!c.tg || (!!c.pt && /^\s*x\s*=/.test(c.pt) && (LG.test(c.pt) || /goc(?:sin|cos|tan)\(/.test(c.pt)));
 const soTran = (s) => { const c = congThucTrong(('' + s).replace(/\$[ \u00a0](?:mm|cm|dm|m|km|°)$/, '$')); if (c) return c; const m = /^(-?\d+(?:,\d+)?|\d+°(?:\d+')?)\s*(?:°|\u00a0?[\p{L}²]+)?\s*$/u.exec(('' + s).replace(/\$/g, '').trim()); return m && m[1]; };
 // Trả về null: không thuộc phần này; true: đã soát được đáp án; false: mới soát được một phần
 export function soatLuongGiac(c, loi, bao) {

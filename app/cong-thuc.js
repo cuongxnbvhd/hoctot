@@ -9,6 +9,7 @@
 //   ucln(12;18)  bcnn(4;6)  sqrt(5)  |x|
 //   cbrt(8)             căn bậc ba
 //   50°                 số đo góc     goc(ABC)  tên góc có mũ     tg(ABC)  tam giác
+//   cung(AB)  sd cung(AB)   cung AB có mũ cong, số đo của cung ấy
 //   //  _|_  ~~         song song, vuông góc, đồng dạng (đặt giữa hai vế như dấu bằng)
 //   AB                  hai chữ hoa liền nhau là một đoạn thẳng, tính như một ẩn
 //   ~=                  gần bằng (đặt giữa hai vế)
@@ -42,6 +43,8 @@ function tachTu(s) {
     }
     const hinh = /^(goc|tg)\(([A-Za-z]+)\)/.exec(con);
     if (hinh) { kq.push({ k: 'bien', v: hinh[1] + ' ' + hinh[2] }); i += hinh[0].length; continue; }
+    const cung = /^(sd )?cung\(([A-Za-z]+)\)/.exec(con);
+    if (cung) { kq.push({ k: 'bien', v: (cung[1] ? 'sdcung ' : 'cung ') + cung[2] }); i += cung[0].length; continue; }
     const ham = HAM.find((t) => con.startsWith(t + '('));
     if (ham) { kq.push({ k: 'ham', v: ham }); i += ham.length; continue; }
     if (con.startsWith('_|_')) { kq.push({ k: 'dau', v: '_|_' }); i += 3; continue; }
@@ -140,7 +143,7 @@ function ve(n) {
   if (!n) return '';
   switch (n.k) {
     case 'so': return `<span>${n.v}</span>`;
-    case 'bien': { const [loai, ten] = n.v.split(' '); return !ten ? `<i>${n.v}</i>` : loai === 'tg' ? `<span>Δ</span><i>${ten}</i>` : `<span class="ct-goc"><i>${ten}</i><svg viewBox="0 0 20 6" preserveAspectRatio="none"><path d="M1 6L10 1L19 6"/></svg></span>`; }
+    case 'bien': if (/cung /.test(n.v)) return `${n.v[0] === 's' ? '<span class="ct-chu">sđ&nbsp;</span>' : ''}<span class="ct-goc"><i>${n.v.split(' ')[1]}</i><svg viewBox="0 0 20 6" preserveAspectRatio="none"><path d="M1 6Q10 -4 19 6"/></svg></span>`; { const [loai, ten] = n.v.split(' '); return !ten ? `<i>${n.v}</i>` : loai === 'tg' ? `<span>Δ</span><i>${ten}</i>` : `<span class="ct-goc"><i>${ten}</i><svg viewBox="0 0 20 6" preserveAspectRatio="none"><path d="M1 6L10 1L19 6"/></svg></span>`; }
     case 'khoang': return `<span>[</span>${n.ds.map(ve).join('<span>;&nbsp;</span>')}<span>)</span>`;
     case 'capkq': return `<span class="ct-capkq">(${n.ds.map(ve).join('<span>,&nbsp;</span>')})</span>`;
     case 'chu': return `<span class="ct-chu">${an(n.v)}</span>`;

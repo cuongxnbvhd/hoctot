@@ -250,7 +250,7 @@
                 "ten": "Bài giải",
                 "mau": [
                   [
-                    "Ta có $~phay(delta) = (-m)^2 - (m^2 - m + 1) = m - 1$.\nPhương trình có hai nghiệm khi $~m - 1 >= 0$, tức là $~m >= 1$.",
+                    "Ta có $~phay(delta) = (-m)^2 - (m^2 - m + 1)$\nhay $~phay(delta) = m - 1$.\nPhương trình có hai nghiệm khi $~m - 1 >= 0$, tức là $~m >= 1$.",
                     "Theo định lí Viète, ta có $~x_1 + x_2 = 2m$ và $~x_1x_2 = m^2 - m + 1$.",
                     "Ta có $~x_1^2 + x_2^2 = (x_1 + x_2)^2 - 2x_1x_2$ nên $~(2m)^2 - 2(m^2 - m + 1) = 10$\n$~2m^2 + 2m - 2 = 10$\n$~m^2 + m - 6 = 0$\nPhương trình ẩn $m$ này có $delta$ bằng $1^2 + 4*6 = 25$, căn bằng 5.\nSuy ra $~m = 2$ hoặc $~m = -3$.",
                     "Đối chiếu điều kiện $~m >= 1$, giá trị $~m = 2$ thoả mãn, $~m = -3$ bị loại.\nVậy $~m = 2$."

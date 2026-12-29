@@ -165,7 +165,7 @@
                   [
                     "Gọi vận tốc của ô tô thứ hai là $x$ (km/h). Điều kiện: $~x > 0$.",
                     "Vận tốc của ô tô thứ nhất là $x + 15$ (km/h).\nThời gian đi của ô tô thứ hai là $180/x$ giờ, của ô tô thứ nhất là $180/(x + 15)$ giờ.\nVì ô tô thứ nhất đến sớm hơn 1 giờ nên ta có phương trình $~180/x - 180/(x + 15) = 1$.",
-                    "Khử mẫu hai vế, ta được $~180(x + 15) - 180x = x(x + 15)$\n$~x^2 + 15x - 2700 = 0$\n$~delta = 15^2 + 4*2700 = 11025 = 105^2$\nPhương trình có hai nghiệm $~x_1 = (-15 + 105)/2 = 45$, $~x_2 = (-15 - 105)/2 = -60$.",
+                    "Khử mẫu hai vế, ta được $~180(x + 15) - 180x = x(x + 15)$\n$~x^2 + 15x - 2700 = 0$\n$~delta = 15^2 + 4*2700 = 11025$, căn bằng 105\nPhương trình có hai nghiệm:\n$~x_1 = (-15 + 105)/2 = 45$\n$~x_2 = (-15 - 105)/2 = -60$",
                     "Đối chiếu điều kiện, $~x_1 = 45$ thoả mãn, $~x_2 = -60$ bị loại.\nVậy ô tô thứ hai đi 45 km/h, ô tô thứ nhất đi $45 + 15 = 60$ (km/h)."
                   ]
                 ]

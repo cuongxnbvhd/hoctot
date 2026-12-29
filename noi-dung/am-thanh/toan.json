@@ -1,6 +1,6 @@
 {
 "giong": "Hải Đăng",
-"nhip": 0.63,
+"nhip": 0.614,
 "loi": {
 "Bằng nhau chằn chặn! Ba phần tư với sáu phần tám, nhìn thì khác, mà hoá ra vẫn là từng ấy bánh.": {
 "f": "toan/54bd8271e8.mp3",
@@ -32084,6 +32084,2590 @@
 [
 24,
 6.48
+]
+]
+},
+"Phòng khách hình vuông trải vừa kín bốn tấm thảm vuông như nhau, mỗi tấm rộng chín mét vuông. Đố em, cạnh phòng dài mấy mét?": {
+"f": "toan/5624608913.mp3",
+"d": 6.78,
+"m": [
+[
+19,
+4.89
+]
+]
+},
+"Có hai cách. Cả phòng ba mươi sáu mét vuông, lấy căn được sáu. Hoặc mỗi tấm cạnh ba mét, một hàng hai tấm, cũng là sáu.": {
+"f": "toan/9066fe94da.mp3",
+"d": 7.17,
+"m": [
+[
+3,
+1.17
+],
+[
+14,
+3.93
+]
+]
+},
+"Hai cách ra một kết quả, và lúc nào cũng thế. Căn của một tích bằng tích các căn. Các số dưới căn phải không âm.": {
+"f": "toan/47e6d18082.mp3",
+"d": 6.06,
+"m": [
+[
+11,
+2.81
+],
+[
+19,
+4.67
+]
+]
+},
+"Dùng xuôi: gặp tích của những số quen thì tách ra cho dễ nhẩm. Khỏi phải nhân ra số to rồi ngồi mò.": {
+"f": "toan/aba4f62187.mp3",
+"d": 5.63,
+"m": [
+[
+14,
+3.68
+]
+]
+},
+"Còn hai căn này, căn nào đứng riêng cũng ra số lẻ. Vậy mà nhân với nhau lại đẹp lắm. Em thử gộp xem.": {
+"f": "toan/b7849b26e6.mp3",
+"d": 5.85,
+"m": [
+[
+12,
+2.93
+],
+[
+20,
+5.03
+]
+]
+},
+"Gộp lại thành căn ba mươi sáu, bằng sáu. Đấy là dùng ngược: hai căn xấu gộp thành một căn đẹp.": {
+"f": "toan/545c069eae.mp3",
+"d": 5.24,
+"m": [
+[
+9,
+2.39
+]
+]
+},
+"Em gộp thử nhé. Căn ba nhân căn hai mươi bảy bằng bao nhiêu?": {
+"f": "toan/c59a031887.mp3",
+"d": 3.24,
+"m": [
+[
+4,
+1.33
+]
+]
+},
+"Gộp khéo lắm! Ba nhân hai mươi bảy là tám mươi mốt, căn của nó là chín.": {
+"f": "toan/ae676669d1.mp3",
+"d": 4.26,
+"m": [
+[
+3,
+1.44
+]
+]
+},
+"Ra chín rồi! Nhân hai số dưới căn trước, xong mới lấy căn.": {
+"f": "toan/218d285440.mp3",
+"d": 3.42,
+"m": [
+[
+3,
+1.33
+]
+]
+},
+"Em cộng hai số dưới căn mất rồi. Nhân hai căn thì nhân hai số ấy với nhau. Em chọn lại nhé.": {
+"f": "toan/883b94de62.mp3",
+"d": 5.36,
+"m": [
+[
+8,
+2.14
+],
+[
+18,
+4.51
+]
+]
+},
+"Tám mươi mốt vẫn còn nằm dưới dấu căn đấy. Em lấy căn nốt rồi chọn lại nhé.": {
+"f": "toan/7c5edc5754.mp3",
+"d": 4.09,
+"m": [
+[
+10,
+2.63
+]
+]
+},
+"Có chữ thì cũng làm y như số. Đề cho a không âm, nên lấy căn của a bình phương thì được đúng a.": {
+"f": "toan/da94ee8d6a.mp3",
+"d": 5.82,
+"m": [
+[
+8,
+2.3
+]
+]
+},
+"Tích thì tách được. Thế tổng có tách được không? Em tính cả hai bên rồi so xem.": {
+"f": "toan/c8828a7acc.mp3",
+"d": 4.72,
+"m": [
+[
+4,
+1.38
+],
+[
+10,
+3.1
+]
+]
+},
+"Một bên là năm, một bên là bảy. Không bằng nhau! Nhớ kĩ nhé: căn của tổng thì không tách được, phải cộng xong rồi mới lấy căn.": {
+"f": "toan/89a4ed134f.mp3",
+"d": 6.58,
+"m": [
+[
+8,
+2.14
+]
+]
+},
+"Gặp căn nhân với cả một ngoặc thì nhân vào từng số, y như em đã học ở lớp dưới.": {
+"f": "toan/0c3de2b678.mp3",
+"d": 4.16,
+"m": []
+},
+"Nhân thì gộp hay tách đều được, cộng thì đừng đụng vào. Em nắm được chỗ ấy là hơn khối bạn rồi. Vào làm bài thôi!": {
+"f": "toan/25354bca9f.mp3",
+"d": 6.48,
+"m": [
+[
+12,
+3.44
+],
+[
+22,
+5.64
+]
+]
+},
+"Em nhìn đồng hồ quả lắc bao giờ chưa? Dây treo càng dài thì quả lắc đưa càng chậm. Dây dài một mét, mỗi lượt đi về mất chừng hai giây.": {
+"f": "toan/3eefc14d1a.mp3",
+"d": 7.89,
+"m": [
+[
+9,
+2.33
+],
+[
+19,
+5.0
+]
+]
+},
+"Nếu dây dài gấp bốn lần thì mỗi lượt có lâu gấp bốn lần không? Em tính thử rồi so nhé.": {
+"f": "toan/0b9ccc148b.mp3",
+"d": 4.73,
+"m": [
+[
+15,
+3.52
+]
+]
+},
+"Chỉ lâu gấp hai thôi, vì dấu căn đã biến gấp bốn thành gấp hai. Chia hai căn cho nhau cũng giống như chia trước rồi mới lấy căn.": {
+"f": "toan/5e8d6ed04a.mp3",
+"d": 6.57,
+"m": [
+[
+15,
+4.03
+]
+]
+},
+"Thử với số khác cho chắc: ba mươi sáu chia bốn. Lấy căn trước hay chia trước thì vẫn ra ba.": {
+"f": "toan/9fac8debc7.mp3",
+"d": 5.42,
+"m": [
+[
+11,
+3.2
+]
+]
+},
+"Vậy căn của một thương bằng thương hai căn. Số bị chia không âm. Còn số chia nằm ở mẫu nên phải dương hẳn.": {
+"f": "toan/5003069418.mp3",
+"d": 5.78,
+"m": [
+[
+9,
+2.15
+],
+[
+14,
+3.69
+]
+]
+},
+"Dùng xuôi để lấy căn của phân số: căn của tử, trên căn của mẫu. Số thập phân thì đổi ra phân số, làm y như thế.": {
+"f": "toan/36cf59642e.mp3",
+"d": 7.14,
+"m": [
+[
+15,
+4.42
+]
+]
+},
+"Dùng ngược khi từng căn không đẹp: căn bảy mươi lăm chia căn ba. Gộp lại, chia xong còn căn hai mươi lăm, là năm.": {
+"f": "toan/604cac70a7.mp3",
+"d": 6.75,
+"m": [
+[
+14,
+3.77
+]
+]
+},
+"Phần em đây. Căn bảy mươi hai chia căn hai bằng bao nhiêu?": {
+"f": "toan/996f61a578.mp3",
+"d": 3.05,
+"m": [
+[
+3,
+1.2
+]
+]
+},
+"Nhanh thật! Bảy mươi hai chia hai là ba mươi sáu, lấy căn được sáu.": {
+"f": "toan/8a01e8b69a.mp3",
+"d": 4.17,
+"m": [
+[
+2,
+1.13
+]
+]
+},
+"Ra sáu rồi nhé. Chia dưới dấu căn trước, xong nhớ lấy căn.": {
+"f": "toan/1f38702492.mp3",
+"d": 3.89,
+"m": [
+[
+4,
+1.55
+]
+]
+},
+"Em chia đúng rồi, nhưng ba mươi sáu vẫn còn nằm dưới dấu căn. Lấy căn nốt rồi chọn lại nhé.": {
+"f": "toan/db892d3186.mp3",
+"d": 4.97,
+"m": [
+[
+14,
+3.63
+]
+]
+},
+"Đây là phép chia, em lại đem trừ mất rồi. Bảy mươi hai chia hai được mấy? Em chọn lại nhé.": {
+"f": "toan/b8d8b4fdad.mp3",
+"d": 5.46,
+"m": [
+[
+10,
+2.78
+],
+[
+17,
+4.65
+]
+]
+},
+"Có chữ cũng vậy. Chia dưới dấu căn: năm mươi chia hai, a mũ ba chia a. Đề cho a dương, nên bỏ dấu căn được năm a.": {
+"f": "toan/4ff6735f53.mp3",
+"d": 7.4,
+"m": [
+[
+4,
+1.35
+],
+[
+17,
+4.82
+]
+]
+},
+"Còn phép trừ thì cũng như phép cộng, không tách được. Em xem hai bên khác nhau này: phải trừ xong rồi mới lấy căn.": {
+"f": "toan/19df730f72.mp3",
+"d": 5.95,
+"m": [
+[
+11,
+3.01
+]
+]
+},
+"Nhân, chia thì dấu căn dễ tính, cho gộp, cho tách. Cộng, trừ thì nó khó tính, không cho. Em nhớ tính nết nó rồi thì làm bài thôi!": {
+"f": "toan/fe7096dbba.mp3",
+"d": 7.64,
+"m": [
+[
+11,
+3.09
+],
+[
+19,
+5.96
+]
+]
+},
+"Cổng trường có luật vui: bạn nào có đôi thì được ra, ra khỏi cổng thì cả đôi nhập làm một. Ai lẻ thì ở lại. Dấu căn cũng có luật y như vậy đấy.": {
+"f": "toan/b900d566ce.mp3",
+"d": 9.25,
+"m": [
+[
+21,
+5.96
+],
+[
+26,
+7.59
+]
+]
+},
+"Trong căn có hai số ba đi thành đôi, còn số năm lẻ. Đôi ba bước ra ngoài thành một số ba, số năm ở lại trong căn.": {
+"f": "toan/7c50a1c2a3.mp3",
+"d": 6.72,
+"m": [
+[
+13,
+3.65
+]
+]
+},
+"Vì sao đúng? Căn của tích thì tách được, mà căn của ba bình phương là ba. Ba căn năm nghĩa là ba nhân với căn năm.": {
+"f": "toan/ea5f9fb140.mp3",
+"d": 6.99,
+"m": [
+[
+3,
+1.36
+],
+[
+17,
+5.12
+]
+]
+},
+"Đề thì ít khi viết sẵn bình phương cho em. Như căn năm mươi đây. Em tìm xem năm mươi có chứa số nào là bình phương không?": {
+"f": "toan/c70c648a5f.mp3",
+"d": 6.84,
+"m": [
+[
+10,
+3.15
+],
+[
+15,
+4.49
+]
+]
+},
+"Có hai mươi lăm! Năm mươi là hai mươi lăm nhân hai. Hai mươi lăm ra ngoài thành năm, số hai ở lại.": {
+"f": "toan/2b3505481b.mp3",
+"d": 5.38,
+"m": [
+[
+4,
+1.37
+],
+[
+12,
+3.4
+]
+]
+},
+"Mẹo nhỏ: lấy số bình phương lớn nhất thì làm một lần là xong. Lấy số nhỏ thì vẫn đúng, nhưng phải đưa ra thêm lần nữa.": {
+"f": "toan/d52634e144.mp3",
+"d": 6.64,
+"m": [
+[
+14,
+3.71
+]
+]
+},
+"Em đưa thử một số ra ngoài nhé. Căn mười hai viết gọn thành gì?": {
+"f": "toan/dc1f87c9fc.mp3",
+"d": 3.26,
+"m": [
+[
+8,
+2.0
+]
+]
+},
+"Chuẩn luôn! Mười hai là bốn nhân ba, bốn ra ngoài thì thành hai.": {
+"f": "toan/869f7290e7.mp3",
+"d": 3.69,
+"m": [
+[
+2,
+1.31
+]
+]
+},
+"Đúng rồi, hai căn ba. Số bốn đã được lấy căn thành số hai.": {
+"f": "toan/c0281706ec.mp3",
+"d": 3.33,
+"m": [
+[
+5,
+1.61
+]
+]
+},
+"Số bốn ra khỏi cổng thì cả đôi nhập làm một, tức là phải lấy căn của bốn. Em chọn lại nhé.": {
+"f": "toan/ca26c3d518.mp3",
+"d": 5.39,
+"m": [
+[
+18,
+4.5
+]
+]
+},
+"Em tách mười hai thành bốn nhân ba xem. Số nào là bình phương thì số ấy ra ngoài. Em chọn lại nhé.": {
+"f": "toan/4994628b6e.mp3",
+"d": 5.53,
+"m": [
+[
+9,
+2.17
+],
+[
+19,
+4.65
+]
+]
+},
+"Với chữ thì phải cẩn thận hơn: đưa a bình phương ra ngoài thì được giá trị tuyệt đối của a.": {
+"f": "toan/719443d14c.mp3",
+"d": 5.04,
+"m": []
+},
+"Nên nhìn điều kiện trước khi bỏ gạch đứng. Với a bé hơn không thì căn của năm a bình phương bằng gì, em nói thử xem?": {
+"f": "toan/a946bb766c.mp3",
+"d": 6.5,
+"m": [
+[
+9,
+2.54
+]
+]
+},
+"Là trừ a căn năm. Vì a đang âm, giá trị tuyệt đối của nó là trừ a. Đề cho a không âm thì mới được viết thẳng là a căn năm.": {
+"f": "toan/1bc96bbad2.mp3",
+"d": 7.18,
+"m": [
+[
+5,
+1.48
+],
+[
+18,
+4.7
+]
+]
+},
+"Nhớ chuyện cái cổng nhé: có đôi thì ra, ra thì chỉ còn một, ai lẻ ở lại. Giờ em làm người gác cổng xem nào!": {
+"f": "toan/3858b4a3d8.mp3",
+"d": 6.98,
+"m": [
+[
+18,
+5.31
+]
+]
+},
+"Hai anh em Nam mỗi người một sợi dây. Dây anh dài ba căn hai mét, dây em dài hai căn năm mét. Không có máy tính trong tay, làm sao biết dây ai dài hơn?": {
+"f": "toan/8f4bcafc4d.mp3",
+"d": 9.43,
+"m": [
+[
+9,
+2.58
+],
+[
+23,
+6.35
+]
+]
+},
+"Khó so, vì ngoài thì ba lớn hơn hai, trong thì hai lại bé hơn năm. Phải đưa hết vào dấu căn thì mới so được.": {
+"f": "toan/e974605e38.mp3",
+"d": 6.66,
+"m": [
+[
+16,
+5.0
+]
+]
+},
+"Đi ngược chuyện cái cổng thôi. Số ba muốn vào trong thì phải tìm lại đủ đôi, tức là bình phương lên thành chín.": {
+"f": "toan/c36cd34254.mp3",
+"d": 5.72,
+"m": [
+[
+6,
+1.66
+]
+]
+},
+"Hai căn năm cũng thế: hai vào trong thành bốn, nhân năm được hai mươi. Giờ so mười tám với hai mươi là xong. Dây em dài hơn!": {
+"f": "toan/24c57756e2.mp3",
+"d": 7.74,
+"m": [
+[
+15,
+4.39
+],
+[
+24,
+6.7
+]
+]
+},
+"So được thế là nhờ luật này: hai số không âm, số nào lớn hơn thì căn cũng lớn hơn.": {
+"f": "toan/a6e6f0f3fc.mp3",
+"d": 5.53,
+"m": []
+},
+"Một số nguyên cũng đưa vào căn được. Muốn so sáu với căn ba mươi lăm thì viết sáu thành căn ba mươi sáu.": {
+"f": "toan/ee637382df.mp3",
+"d": 5.52,
+"m": [
+[
+8,
+2.15
+]
+]
+},
+"Tới em nhé. Bốn căn ba bằng căn của số nào?": {
+"f": "toan/cd89e5477b.mp3",
+"d": 2.32,
+"m": []
+},
+"Vào đúng cửa rồi! Bốn bình phương là mười sáu, nhân ba được bốn mươi tám.": {
+"f": "toan/21f0260b12.mp3",
+"d": 3.95,
+"m": [
+[
+4,
+1.32
+]
+]
+},
+"Đúng rồi em, căn bốn mươi tám. Số ở ngoài phải bình phương rồi mới vào.": {
+"f": "toan/b1e18a712d.mp3",
+"d": 4.17,
+"m": [
+[
+7,
+2.54
+]
+]
+},
+"Em cho số bốn đi vào một mình mất rồi. Nó phải bình phương lên đã. Em chọn lại nhé.": {
+"f": "toan/8a0705437b.mp3",
+"d": 4.48,
+"m": [
+[
+10,
+2.29
+],
+[
+16,
+3.73
+]
+]
+},
+"Chỉ bình phương số bốn ở ngoài thôi. Số ba vốn ở trong căn rồi. Em chọn lại nhé.": {
+"f": "toan/470efbb966.mp3",
+"d": 5.11,
+"m": [
+[
+8,
+2.24
+],
+[
+15,
+4.34
+]
+]
+},
+"Có số âm ở ngoài thì phải coi chừng. Trừ hai căn ba, nếu em đưa cả trừ hai vào trong thì được căn mười hai. Có ổn không nhỉ?": {
+"f": "toan/aa4bd7eb5a.mp3",
+"d": 7.07,
+"m": [
+[
+9,
+2.08
+],
+[
+26,
+6.23
+]
+]
+},
+"Hỏng rồi! Một bên là số âm, một bên là số dương. Dấu trừ phải đứng lại ở ngoài, chỉ số hai được vào thôi.": {
+"f": "toan/c2008afe28.mp3",
+"d": 6.39,
+"m": [
+[
+2,
+1.09
+],
+[
+12,
+2.54
+]
+]
+},
+"So hai số âm thì chiều ngược lại, như em học ở lớp sáu. Căn mười hai bé hơn căn mười lăm, nên trừ căn mười hai lại lớn hơn.": {
+"f": "toan/38fbb55cc4.mp3",
+"d": 7.42,
+"m": [
+[
+14,
+3.74
+]
+]
+},
+"Muốn vào thì phải bình phương, dấu trừ thì đứng ngoài. Nhớ hai câu ấy là em so được mọi cặp căn mà chẳng cần bấm máy. Thử đi em!": {
+"f": "toan/51aa68bd13.mp3",
+"d": 7.08,
+"m": [
+[
+11,
+3.2
+],
+[
+27,
+6.54
+]
+]
+},
+"Bác Hà có hai luống hoa hình vuông, tám mét vuông và mười tám mét vuông, đặt sát nhau dọc hàng rào. Hàng rào phải dài bao nhiêu mét thì vừa hai luống?": {
+"f": "toan/8b921858fe.mp3",
+"d": 8.04,
+"m": [
+[
+22,
+5.92
+]
+]
+},
+"Bạn Minh nhanh tay viết ngay căn hai mươi sáu. Em nhớ chặng trước rồi chứ: cộng hai căn mà gộp như thế có được không?": {
+"f": "toan/904bc87842.mp3",
+"d": 5.82,
+"m": [
+[
+10,
+2.73
+]
+]
+},
+"Không được! Nhưng đưa thừa số ra ngoài thử xem: căn tám là hai căn hai, căn mười tám là ba căn hai. Hai số cùng có căn hai.": {
+"f": "toan/f5095dac44.mp3",
+"d": 6.91,
+"m": [
+[
+2,
+1.01
+],
+[
+23,
+5.72
+]
+]
+},
+"Hai cái căn hai, thêm ba cái căn hai, được năm cái căn hai. Y như hai x cộng ba x bằng năm x thôi mà!": {
+"f": "toan/b640207f1d.mp3",
+"d": 6.18,
+"m": [
+[
+14,
+4.19
+]
+]
+},
+"Các căn có số dưới căn giống nhau gọi là căn thức đồng dạng. Đồng dạng thì cộng, trừ các số đứng trước, giữ nguyên căn.": {
+"f": "toan/4be9a0ad3f.mp3",
+"d": 6.11,
+"m": [
+[
+14,
+3.11
+]
+]
+},
+"Còn không đồng dạng thì đành để yên. Căn hai với căn ba như quả cam với quả táo, không gộp thành một thứ được.": {
+"f": "toan/03b7b75a8e.mp3",
+"d": 5.79,
+"m": [
+[
+8,
+2.15
+]
+]
+},
+"Thử nhé. Năm căn hai trừ căn hai bằng bao nhiêu?": {
+"f": "toan/93659277c9.mp3",
+"d": 2.79,
+"m": [
+[
+2,
+1.08
+]
+]
+},
+"Tinh lắm! Căn hai đứng một mình là một cái căn hai, năm bớt một còn bốn.": {
+"f": "toan/b66f65b498.mp3",
+"d": 4.27,
+"m": [
+[
+2,
+1.16
+]
+]
+},
+"Ổn rồi, bốn căn hai. Bớt đi một cái, phần còn lại vẫn là căn hai.": {
+"f": "toan/c4be5e2754.mp3",
+"d": 3.66,
+"m": [
+[
+5,
+1.65
+]
+]
+},
+"Như năm quả cam bớt một quả cam, đâu có mất hết cam. Em chọn lại nhé.": {
+"f": "toan/acf9bbbedc.mp3",
+"d": 4.26,
+"m": [
+[
+13,
+3.51
+]
+]
+},
+"Đúng là còn bốn, nhưng bốn cái gì? Em chọn lại nhé.": {
+"f": "toan/d213fdd86f.mp3",
+"d": 3.12,
+"m": [
+[
+8,
+2.3
+]
+]
+},
+"Bài thi hay cho cả dãy trông rất ngán. Đừng sợ, em đưa hết ra ngoài đã, rồi các căn tự hiện ra giống nhau.": {
+"f": "toan/60972c0798.mp3",
+"d": 6.9,
+"m": [
+[
+9,
+2.58
+]
+]
+},
+"Với chữ cũng vậy. Đưa bốn và chín ra ngoài, còn lại đều là căn x cả, thế là cộng được.": {
+"f": "toan/3684883e39.mp3",
+"d": 5.43,
+"m": [
+[
+4,
+1.27
+]
+]
+},
+"Có hai loại căn thì em gom từng loại một, căn hai theo căn hai, căn năm theo căn năm.": {
+"f": "toan/dfb15b9db3.mp3",
+"d": 4.49,
+"m": []
+},
+"Trình tự là đưa ra ngoài trước, rồi mới gom. Nhiều bạn vội cộng số dưới căn nên mất điểm oan, còn em thì không đâu nhỉ. Làm bài thôi!": {
+"f": "toan/d3b3431eb4.mp3",
+"d": 7.63,
+"m": [
+[
+10,
+2.52
+],
+[
+27,
+6.89
+]
+]
+},
+"Ngày xưa thợ mộc không có máy tính cầm tay. Muốn tính một chia căn hai, bác thợ phải đặt phép chia cho một phẩy bốn một bốn. Nghĩ thôi đã thấy mệt!": {
+"f": "toan/af158d7e0d.mp3",
+"d": 7.72,
+"m": [
+[
+10,
+2.57
+],
+[
+28,
+6.62
+]
+]
+},
+"Rồi có người nghĩ ra mẹo hay: nhân cả tử và mẫu với căn hai. Mẫu thành hai, chỉ việc lấy một phẩy bốn một bốn chia đôi, nhẩm cũng ra.": {
+"f": "toan/ec6a365e66.mp3",
+"d": 8.32,
+"m": [
+[
+15,
+3.84
+]
+]
+},
+"Nhân cả tử lẫn mẫu với cùng một số khác không thì giá trị không đổi, em biết từ hồi học phân số rồi. Việc dọn dấu căn khỏi mẫu gọi là trục căn thức ở mẫu.": {
+"f": "toan/b6698d9874.mp3",
+"d": 8.59,
+"m": [
+[
+24,
+6.02
+]
+]
+},
+"Thử năm chia căn ba nhé. Em nghĩ xem nên nhân tử và mẫu với số nào để dấu căn ở mẫu biến mất?": {
+"f": "toan/3d00cb04c7.mp3",
+"d": 5.4,
+"m": [
+[
+6,
+1.96
+]
+]
+},
+"Với căn ba, vì căn ba nhân căn ba là ba. Tử thành năm căn ba, mẫu còn ba.": {
+"f": "toan/1ef995a005.mp3",
+"d": 4.39,
+"m": [
+[
+11,
+2.65
+]
+]
+},
+"Ra kết quả rồi thì liếc xem có rút gọn được nữa không. Ở đây sáu chia hai là ba, vậy còn ba căn hai.": {
+"f": "toan/00e317012b.mp3",
+"d": 6.26,
+"m": [
+[
+13,
+3.26
+]
+]
+},
+"Em làm thử nhé. Mười chia căn năm bằng gì?": {
+"f": "toan/b7a7570ee8.mp3",
+"d": 2.4,
+"m": [
+[
+4,
+1.26
+]
+]
+},
+"Sạch dấu căn ở mẫu rồi! Mười căn năm chia năm là hai căn năm.": {
+"f": "toan/25f5b40cd3.mp3",
+"d": 3.67,
+"m": [
+[
+6,
+1.86
+]
+]
+},
+"Đúng rồi, hai căn năm. Nhân cả tử lẫn mẫu, rồi rút gọn là xong.": {
+"f": "toan/2f4a6325f2.mp3",
+"d": 4.2,
+"m": [
+[
+5,
+1.56
+]
+]
+},
+"Em nhân tử với căn năm rồi, còn mẫu lúc này là năm. Chia nốt cho năm rồi chọn lại nhé.": {
+"f": "toan/1263fb6916.mp3",
+"d": 4.79,
+"m": [
+[
+13,
+3.35
+]
+]
+},
+"Số mười không nằm trong dấu căn, nên không chia thẳng cho năm ở trong căn được. Em chọn lại nhé.": {
+"f": "toan/7a9cc6d306.mp3",
+"d": 5.26,
+"m": [
+[
+17,
+4.34
+]
+]
+},
+"Mẫu có thêm một số đứng trước căn thì chỉ cần nhân với phần căn thôi. Mẫu thành hai nhân ba.": {
+"f": "toan/a19c4a2a62.mp3",
+"d": 4.7,
+"m": [
+[
+16,
+3.69
+]
+]
+},
+"Còn khi cả phân số nằm trong dấu căn, ta khử mẫu: nhân tử và mẫu với hai, mẫu thành bình phương, rồi đưa ra ngoài.": {
+"f": "toan/4c8ee1f63c.mp3",
+"d": 6.06,
+"m": []
+},
+"Có chữ thì cũng làm y như thế, miễn là chữ ấy dương, để dưới dấu căn không âm và mẫu khác không.": {
+"f": "toan/f84883a344.mp3",
+"d": 5.8,
+"m": []
+},
+"Mẫu có căn nào thì nhân cả tử lẫn mẫu với căn ấy. Đừng quên phần tử nhé, nhân mỗi mẫu là giá trị đổi mất. Ta vào dọn mẫu nào!": {
+"f": "toan/3bd21f12ff.mp3",
+"d": 7.52,
+"m": [
+[
+13,
+3.16
+],
+[
+26,
+6.57
+]
+]
+},
+"Một chiếc dép trái thì chẳng đi đâu được, phải có chiếc phải đi cùng mới thành đôi. Ở mẫu cũng có những biểu thức lẻ đôi như thế.": {
+"f": "toan/894efc8a84.mp3",
+"d": 6.74,
+"m": [
+[
+18,
+4.55
+]
+]
+},
+"Nhân thử với căn ba như bài trước xem sao. Mẫu thành ba trừ căn ba. Em thấy dấu căn đã hết chưa?": {
+"f": "toan/cafb436174.mp3",
+"d": 5.54,
+"m": [
+[
+10,
+2.45
+],
+[
+16,
+4.24
+]
+]
+},
+"Vẫn còn! Phải tìm đúng chiếc dép kia. Em nhớ hằng đẳng thức này không: hiệu nhân tổng thì ra hiệu hai bình phương.": {
+"f": "toan/939877e2d2.mp3",
+"d": 6.35,
+"m": [
+[
+2,
+1.02
+],
+[
+8,
+2.86
+]
+]
+},
+"Có bình phương thì dấu căn mất. Vậy căn ba trừ một phải đi đôi với căn ba cộng một. Nhân vào còn ba trừ một, bằng hai.": {
+"f": "toan/5bc12f140e.mp3",
+"d": 6.75,
+"m": [
+[
+7,
+2.04
+],
+[
+20,
+5.03
+]
+]
+},
+"Hai biểu thức đi đôi như thế gọi là liên hợp của nhau. Chúng giống hệt nhau, chỉ khác dấu ở giữa.": {
+"f": "toan/ada16377a3.mp3",
+"d": 5.19,
+"m": [
+[
+13,
+2.92
+]
+]
+},
+"Giờ trục căn nhé. Nhân cả tử lẫn mẫu với căn ba cộng một. Mẫu còn hai, rút gọn với hai ở tử, thế là xong.": {
+"f": "toan/51fcd8ec90.mp3",
+"d": 6.41,
+"m": [
+[
+4,
+1.41
+],
+[
+14,
+3.69
+]
+]
+},
+"Tìm giúp thầy chiếc dép còn lại nào. Biểu thức liên hợp của ba cộng căn hai là gì?": {
+"f": "toan/2ad3262aa6.mp3",
+"d": 4.2,
+"m": [
+[
+8,
+2.21
+]
+]
+},
+"Đủ đôi rồi! Chỉ đổi dấu ở giữa, còn hai số giữ nguyên.": {
+"f": "toan/be2cbf2dbf.mp3",
+"d": 3.21,
+"m": [
+[
+3,
+1.2
+]
+]
+},
+"Đúng chiếc dép ấy rồi, ba trừ căn hai. Dấu ở giữa đổi, còn lại giữ nguyên.": {
+"f": "toan/11fd70109f.mp3",
+"d": 4.18,
+"m": [
+[
+9,
+2.4
+]
+]
+},
+"Em đổi dấu cả hai số mất rồi. Chỉ đổi dấu ở giữa thôi. Em chọn lại nhé.": {
+"f": "toan/cf5c1bb8c1.mp3",
+"d": 4.7,
+"m": [
+[
+8,
+2.13
+],
+[
+14,
+3.92
+]
+]
+},
+"Liên hợp chỉ khác nhau ở dấu cộng hay trừ ở giữa, không đổi thành nhân. Em chọn lại nhé.": {
+"f": "toan/237bff4e62.mp3",
+"d": 5.19,
+"m": [
+[
+16,
+4.44
+]
+]
+},
+"Mẫu có hai căn cũng thế. Căn năm cộng căn hai thì nhân với căn năm trừ căn hai, mẫu còn năm trừ hai là ba.": {
+"f": "toan/2d6b8f24a1.mp3",
+"d": 6.09,
+"m": [
+[
+6,
+1.61
+]
+]
+},
+"Có chữ thì trước hết nhìn điều kiện. Mẫu là căn x trừ hai, nên x không âm và x khác bốn. Rồi vẫn nhân với liên hợp như trên.": {
+"f": "toan/5f2de92897.mp3",
+"d": 7.07,
+"m": [
+[
+8,
+2.38
+],
+[
+22,
+5.66
+]
+]
+},
+"Lỗi hay gặp là bình phương từng số rồi lại để dấu cộng. Em nhớ: hiệu hai bình phương, lúc nào cũng là dấu trừ.": {
+"f": "toan/7e6fd84920.mp3",
+"d": 6.47,
+"m": [
+[
+13,
+3.41
+]
+]
+},
+"Mẫu một căn thì nhân với chính nó. Mẫu có cộng, có trừ thì tìm chiếc dép kia. Tìm đúng đôi rồi, mình đi tiếp thôi em!": {
+"f": "toan/c310a5c043.mp3",
+"d": 7.21,
+"m": [
+[
+8,
+2.13
+],
+[
+18,
+5.39
+]
+]
+},
+"Chú thợ sửa đồng hồ có thói quen hay lắm: tháo ra từng cụm, lau sạch từng cụm, rồi mới lắp lại. Chẳng bao giờ chú ôm cả cái đồng hồ mà lau.": {
+"f": "toan/a97cce355e.mp3",
+"d": 8.66,
+"m": [
+[
+22,
+5.3
+]
+]
+},
+"Biểu thức dài cũng làm vậy. Em tách ra từng số hạng, làm gọn từng cái, rồi mới cộng trừ. Nhìn dài thế thôi, chỉ có ba cụm.": {
+"f": "toan/0d9b805992.mp3",
+"d": 7.68,
+"m": [
+[
+6,
+1.84
+],
+[
+20,
+6.0
+]
+]
+},
+"Cụm một: căn hai mươi là hai căn năm. Cụm hai: mười chia căn năm cũng là hai căn năm. Cụm ba mới khó. Em thử xem nó bằng gì?": {
+"f": "toan/afe615ba63.mp3",
+"d": 7.55,
+"m": [
+[
+9,
+2.36
+],
+[
+20,
+4.98
+],
+[
+24,
+6.4
+]
+]
+},
+"Căn của một bình phương thì ra giá trị tuyệt đối. Một bé hơn căn năm, trong ngoặc âm, nên lấy số đối: căn năm trừ một.": {
+"f": "toan/7596cca44f.mp3",
+"d": 7.26,
+"m": [
+[
+11,
+2.79
+]
+]
+},
+"Sạch cả ba cụm rồi, giờ lắp lại. Hai căn năm trừ hai căn năm là hết, chỉ còn căn năm trừ một. Gọn chưa!": {
+"f": "toan/a41d230957.mp3",
+"d": 6.8,
+"m": [
+[
+8,
+2.24
+],
+[
+23,
+6.12
+]
+]
+},
+"Hỏi nhanh em một cụm nhé. Căn của ba trừ căn mười, tất cả bình phương, thì bằng gì?": {
+"f": "toan/765c98d350.mp3",
+"d": 4.79,
+"m": [
+[
+6,
+1.67
+]
+]
+},
+"Mắt tinh ghê! Ba là căn chín, bé hơn căn mười, nên phải đổi chỗ.": {
+"f": "toan/f1b2856f1c.mp3",
+"d": 4.2,
+"m": [
+[
+3,
+1.18
+]
+]
+},
+"Được rồi đấy, căn mười trừ ba. Kết quả của dấu căn phải không âm.": {
+"f": "toan/0063672237.mp3",
+"d": 4.02,
+"m": [
+[
+7,
+2.41
+]
+]
+},
+"Em so ba với căn mười xem số nào lớn hơn. Kết quả có bị âm không? Em chọn lại nhé.": {
+"f": "toan/8e4c82f1f9.mp3",
+"d": 5.14,
+"m": [
+[
+11,
+2.85
+],
+[
+17,
+4.38
+]
+]
+},
+"Trong ngoặc là phép trừ, bỏ dấu căn đi vẫn là phép trừ. Em chọn lại nhé.": {
+"f": "toan/45bc97e24e.mp3",
+"d": 4.37,
+"m": [
+[
+13,
+3.4
+]
+]
+},
+"Có lúc bình phương giấu kĩ. Bốn cộng hai căn ba, em thấy có số hai đứng trước căn không? Đấy là dấu vết của hai lần tích.": {
+"f": "toan/5a242008d4.mp3",
+"d": 7.16,
+"m": [
+[
+6,
+1.82
+],
+[
+20,
+5.56
+]
+]
+},
+"Tích là căn ba, thì hai số là căn ba và một. Thử lại: ba cộng một đúng bằng bốn. Vậy bên trong là bình phương của căn ba cộng một.": {
+"f": "toan/04b39affb1.mp3",
+"d": 8.01,
+"m": [
+[
+12,
+3.47
+],
+[
+20,
+6.19
+]
+]
+},
+"Gặp phân số thì ngó tử trước đã. Tử có nhân tử chung mà giống mẫu thì rút gọn luôn, khỏi cần trục căn.": {
+"f": "toan/535f058962.mp3",
+"d": 5.3,
+"m": [
+[
+8,
+2.18
+]
+]
+},
+"Tháo từng cụm, lau từng cụm, lắp lại. Biểu thức dài mấy thì em cũng đi được từng bước. Mang đồ nghề ra nào, mình bắt đầu!": {
+"f": "toan/b024ff7b5b.mp3",
+"d": 6.51,
+"m": [
+[
+8,
+2.42
+],
+[
+19,
+4.91
+]
+]
+},
+"Bố Nam có tấm ván vuông rộng x mét vuông, cưa bỏ ở góc một miếng vuông cạnh hai mét. Phần còn lại xẻ đôi rồi ghép, được một tấm hình chữ nhật. Tấm ấy rộng, dài bao nhiêu nhỉ?": {
+"f": "toan/74819cd97a.mp3",
+"d": 10.59,
+"m": [
+[
+20,
+5.05
+],
+[
+33,
+8.76
+]
+]
+},
+"Tấm ván vuông rộng x thì cạnh là căn x. Ghép xong, một chiều là căn x trừ hai, chiều kia là căn x cộng hai. Nhân lại đúng bằng x trừ bốn.": {
+"f": "toan/3f210064c3.mp3",
+"d": 8.2,
+"m": [
+[
+10,
+2.47
+],
+[
+26,
+6.84
+]
+]
+},
+"Bí quyết là nhìn x thành căn x bình phương. Thế thì x trừ bốn chính là hiệu hai bình phương, em gặp ở lớp tám rồi.": {
+"f": "toan/77cc568762.mp3",
+"d": 6.45,
+"m": [
+[
+10,
+2.58
+]
+]
+},
+"Em thử với x trừ hai mươi lăm nhé. Hai mươi lăm là bình phương của số nào? Rồi viết ra hai ngoặc.": {
+"f": "toan/eff05ef216.mp3",
+"d": 5.58,
+"m": [
+[
+9,
+2.26
+],
+[
+18,
+4.52
+]
+]
+},
+"Là căn x trừ năm nhân căn x cộng năm. Dạng này gặp suốt trong bài rút gọn, em nên thuộc như thuộc bảng nhân.": {
+"f": "toan/c6bf7c2ba1.mp3",
+"d": 6.21,
+"m": [
+[
+10,
+2.7
+]
+]
+},
+"Kiểu thứ hai: đặt nhân tử chung. Ba căn x và x đều có căn x, vì x là căn x nhân căn x. Lấy căn x ra ngoài ngoặc là xong.": {
+"f": "toan/88ae4105ba.mp3",
+"d": 8.49,
+"m": [
+[
+7,
+2.69
+],
+[
+24,
+6.76
+]
+]
+},
+"Kiểu thứ ba: bình phương của tổng hay hiệu. Thấy đủ x, một số lần căn x và một số bình phương, thì thử gom lại.": {
+"f": "toan/efa42c656d.mp3",
+"d": 6.41,
+"m": [
+[
+9,
+2.94
+]
+]
+},
+"Tới em đây. Với x không âm, x trừ năm căn x phân tích thành gì?": {
+"f": "toan/a093842ef8.mp3",
+"d": 4.17,
+"m": [
+[
+3,
+1.14
+]
+]
+},
+"Lấy nhân tử chung gọn ghẽ! Nhân thử lại thì ra đúng x trừ năm căn x.": {
+"f": "toan/5f406492a1.mp3",
+"d": 3.96,
+"m": [
+[
+6,
+1.94
+]
+]
+},
+"Đúng rồi. Lấy căn x ra ngoài, trong ngoặc còn căn x trừ năm.": {
+"f": "toan/24360afb9a.mp3",
+"d": 3.72,
+"m": []
+},
+"Nhân lại thì ra x trừ hai mươi lăm. Hai số hạng ở đây có chung cái gì? Em chọn lại nhé.": {
+"f": "toan/9a858b4084.mp3",
+"d": 4.88,
+"m": [
+[
+9,
+1.88
+],
+[
+18,
+3.95
+]
+]
+},
+"Nhân lại xem: căn x nhân x đâu có bằng x. Em chọn lại nhé.": {
+"f": "toan/02622b8f1b.mp3",
+"d": 4.27,
+"m": [
+[
+11,
+3.38
+]
+]
+},
+"Phân tích để làm gì? Để rút gọn phân thức. Tử và mẫu có chung một ngoặc thì gạch đi, y như hồi lớp tám.": {
+"f": "toan/c7c9b4a3cf.mp3",
+"d": 5.91,
+"m": [
+[
+5,
+1.48
+],
+[
+10,
+3.07
+]
+]
+},
+"Chỉ gạch được khi cả tử, cả mẫu đã thành tích. Đang cộng, đang trừ mà gạch là sai to đấy nhé.": {
+"f": "toan/a557a0a649.mp3",
+"d": 5.27,
+"m": [
+[
+11,
+3.0
+]
+]
+},
+"Có ba kiểu: hiệu hai bình phương, nhân tử chung, bình phương của tổng. Em nhận mặt được cả ba thì bài rút gọn đã xong một nửa. Luyện mắt nào!": {
+"f": "toan/4a092c15de.mp3",
+"d": 7.94,
+"m": [
+[
+14,
+3.9
+],
+[
+28,
+7.11
+]
+]
+},
+"Trước khi xây nhà, thợ phải đi xem nền đất đã, rồi mới đào móng, xây tường, lợp mái. Bài rút gọn có chữ cũng có thứ tự như thế, không đảo được.": {
+"f": "toan/311b4d74b7.mp3",
+"d": 8.32,
+"m": [
+[
+19,
+5.38
+]
+]
+},
+"Làm một bài cho quen nhé. Ba phân thức, ba mẫu. Bước một, xem nền đất: tìm điều kiện để mọi căn, mọi mẫu đều ổn.": {
+"f": "toan/06f510c1ae.mp3",
+"d": 6.58,
+"m": [
+[
+6,
+1.69
+],
+[
+11,
+3.22
+]
+]
+},
+"Em đọc lại chặng hai giùm thầy: điều kiện của bài này là gì?": {
+"f": "toan/c6eac28ff5.mp3",
+"d": 3.18,
+"m": []
+},
+"x không âm và x khác bốn. Bước hai, tìm mẫu chung. Mẫu thứ ba phân tích ra thì chứa luôn hai mẫu kia.": {
+"f": "toan/aa659b4039.mp3",
+"d": 5.65,
+"m": [
+[
+7,
+1.73
+],
+[
+12,
+3.44
+]
+]
+},
+"Phân thức nào thiếu ngoặc nào thì nhân thêm ngoặc ấy. Cái đầu thiếu căn x cộng hai, cái giữa thiếu căn x trừ hai, cái cuối đủ rồi.": {
+"f": "toan/ab1f918628.mp3",
+"d": 6.89,
+"m": [
+[
+11,
+2.65
+]
+]
+},
+"Bước ba, gom tử. Căn x cộng căn x là hai căn x. Hai trừ hai hết, còn trừ bốn. Rồi đặt hai ra ngoài.": {
+"f": "toan/8469158ff6.mp3",
+"d": 6.83,
+"m": [
+[
+4,
+1.65
+],
+[
+13,
+3.56
+],
+[
+20,
+5.77
+]
+]
+},
+"Bước bốn, rút gọn ngoặc chung. Còn hai chia căn x cộng hai. Từ ba phân thức thành một, đẹp chưa em!": {
+"f": "toan/f26e65af03.mp3",
+"d": 5.74,
+"m": [
+[
+6,
+2.19
+],
+[
+13,
+4.04
+]
+]
+},
+"Kiểm tra em một chút. Quy đồng hai phân thức này thì mẫu chung là gì?": {
+"f": "toan/028b4760bb.mp3",
+"d": 3.34,
+"m": [
+[
+5,
+1.44
+]
+]
+},
+"Vững đấy! x trừ chín đã chứa sẵn căn x trừ ba, nên lấy nó làm mẫu chung.": {
+"f": "toan/72525871de.mp3",
+"d": 4.64,
+"m": [
+[
+2,
+1.15
+]
+]
+},
+"Ừ, là x trừ chín. Nó tách ra thành căn x trừ ba nhân căn x cộng ba.": {
+"f": "toan/64336ea141.mp3",
+"d": 4.39,
+"m": [
+[
+5,
+1.72
+]
+]
+},
+"Mẫu thứ hai to hơn thế. Em phân tích x trừ chín xem nó chứa những ngoặc nào, rồi chọn lại nhé.": {
+"f": "toan/96b2b6c02f.mp3",
+"d": 5.23,
+"m": [
+[
+6,
+1.65
+]
+]
+},
+"Hiệu hai bình phương thì phải là dấu trừ. Em chọn lại nhé.": {
+"f": "toan/4e06799b1e.mp3",
+"d": 3.26,
+"m": [
+[
+9,
+2.44
+]
+]
+},
+"Chỗ dễ ngã nhất là dấu trừ đứng trước phân thức. Tử phía sau phải cho vào ngoặc, rồi đổi dấu từng số hạng.": {
+"f": "toan/0475429e8d.mp3",
+"d": 5.73,
+"m": [
+[
+11,
+2.77
+]
+]
+},
+"Xong rồi thì thử lại. Lấy một số dễ như x bằng một, thay vào đề và vào kết quả. Hai bên bằng nhau là yên tâm.": {
+"f": "toan/8798b9ba48.mp3",
+"d": 6.6,
+"m": [
+[
+5,
+1.6
+],
+[
+20,
+5.29
+]
+]
+},
+"Xem nền, dựng khung, gom tử, rút gọn, rồi thử lại. Câu này đề thi vào mười hay hỏi lắm, em làm chắc tay là có điểm. Xây thôi!": {
+"f": "toan/3f8b66798f.mp3",
+"d": 7.34,
+"m": [
+[
+11,
+3.51
+],
+[
+27,
+5.64
+]
+]
+},
+"Chú bán cá đặt một khối đá lạnh hình lập phương, thể tích hai mươi bảy đề xi mét khối. Muốn vừa khít cái thùng xốp thì cạnh khối đá dài mấy đề xi mét nhỉ?": {
+"f": "toan/3481c6bcdb.mp3",
+"d": 8.9,
+"m": [
+[
+20,
+6.01
+]
+]
+},
+"Ba đề xi mét, vì ba nhân ba nhân ba bằng hai mươi bảy. Lần này em đi ngược phép lập phương. Phép tính ấy gọi là lấy căn bậc ba.": {
+"f": "toan/b2bfaebee9.mp3",
+"d": 7.7,
+"m": [
+[
+14,
+3.7
+],
+[
+22,
+5.94
+]
+]
+},
+"Căn bậc ba của số a là số x mà x mũ ba bằng a. Dấu của nó giống dấu căn, thêm số ba nhỏ ở góc. Quên số ba ấy là thành căn bậc hai đấy.": {
+"f": "toan/d77338c2d4.mp3",
+"d": 8.39,
+"m": [
+[
+15,
+3.52
+],
+[
+27,
+6.73
+]
+]
+},
+"Số âm không có căn bậc hai. Thế có căn bậc ba không? Em tìm thử một số mà mũ ba lên bằng âm tám xem.": {
+"f": "toan/d28b50ff45.mp3",
+"d": 6.13,
+"m": [
+[
+7,
+1.84
+],
+[
+13,
+3.61
+]
+]
+},
+"Có chứ! Âm hai mũ ba là âm tám, vì ba dấu trừ nhân nhau vẫn ra âm. Vậy căn bậc ba của âm tám là âm hai.": {
+"f": "toan/19ba20699b.mp3",
+"d": 6.42,
+"m": [
+[
+2,
+1.06
+],
+[
+18,
+4.65
+]
+]
+},
+"Số nào cũng có đúng một căn bậc ba. Số dương thì căn dương, số âm thì căn âm, còn không thì vẫn là không. Dễ chịu hơn căn bậc hai nhiều.": {
+"f": "toan/18e1950111.mp3",
+"d": 8.32,
+"m": [
+[
+9,
+2.37
+],
+[
+25,
+6.76
+]
+]
+},
+"Đến em nhé. Căn bậc ba của âm sáu mươi tư bằng bao nhiêu?": {
+"f": "toan/f9d5198daf.mp3",
+"d": 3.34,
+"m": [
+[
+3,
+1.35
+]
+]
+},
+"Xuất sắc! Âm bốn mũ ba đúng là âm sáu mươi tư.": {
+"f": "toan/cddaf3e812.mp3",
+"d": 2.92,
+"m": [
+[
+2,
+1.12
+]
+]
+},
+"Chính nó, âm bốn. Căn bậc ba của số âm là một số âm.": {
+"f": "toan/cca6256823.mp3",
+"d": 3.0,
+"m": [
+[
+4,
+1.31
+]
+]
+},
+"Tám nhân tám mới là sáu mươi tư, đó là bình phương. Đây là mũ ba cơ. Em chọn lại nhé.": {
+"f": "toan/bfd60cb843.mp3",
+"d": 5.44,
+"m": [
+[
+12,
+3.29
+],
+[
+17,
+4.63
+]
+]
+},
+"Đấy là chuyện của căn bậc hai. Căn bậc ba thì số âm vẫn có. Em chọn lại nhé.": {
+"f": "toan/a08c55d7a5.mp3",
+"d": 4.82,
+"m": [
+[
+7,
+1.92
+],
+[
+15,
+3.94
+]
+]
+},
+"Lập phương rồi lấy căn bậc ba thì về đúng số cũ, âm hay dương đều giữ nguyên, không cần gạch đứng.": {
+"f": "toan/67498a2216.mp3",
+"d": 4.73,
+"m": []
+},
+"Phân số, số thập phân cũng làm vậy. Nhớ là không phẩy hai mũ ba ra không phẩy không không tám, tới ba chữ số sau dấu phẩy.": {
+"f": "toan/a326e410e0.mp3",
+"d": 7.27,
+"m": [
+[
+8,
+2.82
+]
+]
+},
+"Thuộc vài lập phương thì tính nhanh như gió. Em chép mấy số này vào góc vở, mai kia dùng nhiều lắm.": {
+"f": "toan/f43123448b.mp3",
+"d": 5.02,
+"m": [
+[
+9,
+2.21
+]
+]
+},
+"Căn bậc ba hiền hơn căn bậc hai: số nào cũng nhận, chỉ cho đúng một kết quả. Em chỉ cần nhớ là mũ ba, đừng lẫn với bình phương. Vào bài nào!": {
+"f": "toan/37e6b2964f.mp3",
+"d": 8.29,
+"m": [
+[
+18,
+4.67
+],
+[
+30,
+7.58
+]
+]
+},
+"Chuyện cổ Hy Lạp kể rằng, thần bắt dân đảo xây lại bệ thờ hình lập phương sao cho thể tích gấp đôi. Họ bèn làm cạnh dài gấp đôi. Em nghĩ họ làm đúng chưa?": {
+"f": "toan/1a26240399.mp3",
+"d": 8.84,
+"m": [
+[
+23,
+5.54
+],
+[
+30,
+7.67
+]
+]
+},
+"Chưa đúng! Cạnh gấp đôi thì thể tích gấp tám lần. Muốn gấp đúng hai lần thì cạnh chỉ nhân với căn bậc ba của hai thôi.": {
+"f": "toan/f662cc50bb.mp3",
+"d": 6.29,
+"m": [
+[
+2,
+1.0
+],
+[
+11,
+3.2
+]
+]
+},
+"Căn bậc ba của hai là bao nhiêu? Bấm máy nhé: phím síp rồi phím căn, hoặc phím có căn với số ba nhỏ, rồi bấm hai. Làm tròn thì được một phẩy hai sáu.": {
+"f": "toan/38d55df760.mp3",
+"d": 8.97,
+"m": [
+[
+8,
+1.9
+],
+[
+27,
+7.2
+]
+]
+},
+"Giờ cho chữ vào trong căn, ta có căn thức bậc ba. Điều kiện là gì? Chẳng cần điều kiện gì cả, vì số âm cũng lấy căn bậc ba được.": {
+"f": "toan/68788e3b13.mp3",
+"d": 8.2,
+"m": [
+[
+12,
+3.37
+],
+[
+16,
+4.67
+]
+]
+},
+"Nhưng nếu bên trong có mẫu thì mẫu vẫn phải khác không, em nhé. Mẫu thì ở đâu cũng khó tính như nhau.": {
+"f": "toan/17e82a3470.mp3",
+"d": 5.26,
+"m": [
+[
+14,
+3.59
+]
+]
+},
+"Tính giá trị thì thay số vào như mọi khi. Thay x bằng âm ba, bên trong thành âm tám, căn bậc ba là âm hai.": {
+"f": "toan/d0a51fe3ef.mp3",
+"d": 5.59,
+"m": [
+[
+10,
+2.36
+]
+]
+},
+"Em trả lời nhanh nào. Rút gọn căn bậc ba của x trừ hai, tất cả mũ ba, được gì?": {
+"f": "toan/80105ef83f.mp3",
+"d": 4.9,
+"m": [
+[
+5,
+1.54
+]
+]
+},
+"Đúng bài! Căn bậc ba giữ nguyên dấu, nên không cần gạch đứng, cũng không cần điều kiện.": {
+"f": "toan/e1aeb6f607.mp3",
+"d": 4.17,
+"m": [
+[
+2,
+1.17
+]
+]
+},
+"Vậy là đúng rồi, x trừ hai. Gạch đứng chỉ dành cho căn bậc hai.": {
+"f": "toan/e2489d8809.mp3",
+"d": 4.07,
+"m": [
+[
+7,
+2.53
+]
+]
+},
+"Gạch đứng là của căn bậc hai. Thử x bằng một xem: căn bậc ba của âm một là mấy? Em chọn lại nhé.": {
+"f": "toan/d92498005e.mp3",
+"d": 6.38,
+"m": [
+[
+7,
+1.89
+],
+[
+20,
+5.51
+]
+]
+},
+"Thử x bằng ba xem: bên trong là một, căn bậc ba của một là mấy? Em chọn lại nhé.": {
+"f": "toan/08f9b86de0.mp3",
+"d": 5.14,
+"m": [
+[
+16,
+4.35
+]
+]
+},
+"Còn biểu thức dài này thì sao? Bốn số hạng, có x mũ ba. Em nhớ hằng đẳng thức lập phương của một hiệu không?": {
+"f": "toan/a4aa37f6b5.mp3",
+"d": 5.83,
+"m": [
+[
+7,
+1.63
+],
+[
+14,
+3.76
+]
+]
+},
+"Chính là x trừ một, tất cả mũ ba. Lấy căn bậc ba thì còn x trừ một, nhẹ hẳn đi.": {
+"f": "toan/fc39a60c51.mp3",
+"d": 5.23,
+"m": [
+[
+9,
+2.8
+]
+]
+},
+"Tìm x khi biết căn bậc ba của nó thì mũ ba hai vế lên. Ra số âm cũng nhận, không phải loại như căn bậc hai.": {
+"f": "toan/bd0491d3ba.mp3",
+"d": 6.07,
+"m": [
+[
+15,
+3.3
+]
+]
+},
+"Căn bậc hai: xét điều kiện, nhớ gạch đứng. Căn bậc ba: không cần cả hai. Phân biệt rõ như thế thì chẳng đề nào gài được em. Làm thôi!": {
+"f": "toan/97cbf6586b.mp3",
+"d": 8.09,
+"m": [
+[
+9,
+2.72
+],
+[
+16,
+4.73
+],
+[
+28,
+7.41
+]
+]
+},
+"Leo lên cao thì nhìn được xa hơn, em có thấy thế không? Đứng ở độ cao h mét trên mặt biển, ta nhìn xa được chừng ba phẩy sáu nhân căn h ki lô mét.": {
+"f": "toan/35f0c35b29.mp3",
+"d": 8.57,
+"m": [
+[
+13,
+3.53
+]
+]
+},
+"Giờ hỏi ngược lại: muốn nhìn xa năm mươi bốn ki lô mét thì phải đứng cao bao nhiêu mét? Em nghĩ xem.": {
+"f": "toan/fd5d658e68.mp3",
+"d": 4.57,
+"m": [
+[
+20,
+3.32
+]
+]
+},
+"Căn h bằng năm mươi tư chia ba phẩy sáu, là mười lăm. Vậy h bằng hai trăm hai mươi lăm. Biết h thì tính được tầm nhìn, biết tầm nhìn thì tìm được h.": {
+"f": "toan/ee79d7c68b.mp3",
+"d": 8.29,
+"m": [
+[
+13,
+3.36
+],
+[
+21,
+5.34
+]
+]
+},
+"Bài thi cũng hỏi đúng hai chiều ấy. Rút gọn xong thì cho x, bắt tính giá trị; hoặc cho giá trị, bắt tìm x.": {
+"f": "toan/ceeda55353.mp3",
+"d": 6.55,
+"m": [
+[
+8,
+2.27
+]
+]
+},
+"Cho x bằng chín. Nhìn điều kiện trước: chín không âm, khác bốn, được phép. Tính căn chín là ba, rồi thay vào chỗ có căn x.": {
+"f": "toan/51d23378e6.mp3",
+"d": 7.13,
+"m": [
+[
+4,
+1.34
+],
+[
+15,
+4.73
+]
+]
+},
+"Vẫn biểu thức ấy, em thay x bằng hai mươi lăm xem được bao nhiêu?": {
+"f": "toan/fb09190c40.mp3",
+"d": 3.48,
+"m": []
+},
+"Khéo lắm! Năm cộng một là sáu, năm trừ hai là ba, sáu chia ba được hai.": {
+"f": "toan/479b11f105.mp3",
+"d": 4.57,
+"m": [
+[
+2,
+0.97
+]
+]
+},
+"Ra hai rồi. Lấy căn của x trước, rồi mới thay vào.": {
+"f": "toan/a1b80798fb.mp3",
+"d": 3.3,
+"m": [
+[
+3,
+1.2
+]
+]
+},
+"Em thay hai mươi lăm vào chỗ căn x mất rồi. Phải lấy căn đã. Em chọn lại nhé.": {
+"f": "toan/52aa5c8440.mp3",
+"d": 4.58,
+"m": [
+[
+11,
+2.52
+],
+[
+15,
+3.75
+]
+]
+},
+"Tử là sáu, mẫu là ba. Chia lại xem được mấy, rồi em chọn lại nhé.": {
+"f": "toan/60be1b47f1.mp3",
+"d": 3.53,
+"m": [
+[
+6,
+1.57
+]
+]
+},
+"Chiều ngược lại: tìm x để biểu thức này bằng một phần hai. Coi căn x là ẩn, nhân chéo, rồi giải như phương trình bậc nhất.": {
+"f": "toan/7dca456388.mp3",
+"d": 6.1,
+"m": [
+[
+13,
+3.31
+]
+]
+},
+"Căn x bằng ba, chưa xong đâu! Đề hỏi x cơ mà. Bình phương lên được chín, rồi đối chiếu điều kiện.": {
+"f": "toan/21de9911ff.mp3",
+"d": 5.76,
+"m": [
+[
+7,
+1.98
+],
+[
+12,
+3.66
+]
+]
+},
+"Có hai trường hợp phải dừng tay. Một là ra căn x bằng số âm. Em nghĩ xem, khi ấy tìm được x nào không?": {
+"f": "toan/4897218865.mp3",
+"d": 6.23,
+"m": [
+[
+7,
+1.82
+],
+[
+15,
+3.78
+]
+]
+},
+"Không có x nào cả, vì căn x không bao giờ âm. Hai là ra đúng số đã bị điều kiện loại, như số bốn lúc nãy. Khi ấy cũng phải bỏ đi.": {
+"f": "toan/82af95300f.mp3",
+"d": 8.8,
+"m": [
+[
+12,
+3.47
+],
+[
+27,
+7.68
+]
+]
+},
+"Có đề cho x hơi lạ, như ba cộng hai căn hai. Đừng hoảng, nó là một bình phương giấu mặt. Em gặp ở chặng sáu rồi đấy.": {
+"f": "toan/0d09be8195.mp3",
+"d": 6.65,
+"m": [
+[
+12,
+2.82
+],
+[
+21,
+5.25
+]
+]
+},
+"Tính căn x trước, tìm được căn x thì nhớ bình phương lên, cuối cùng ngó lại điều kiện. Ba nếp ấy giữ trọn điểm cho em. Làm nào!": {
+"f": "toan/dda0edfdaa.mp3",
+"d": 7.66,
+"m": [
+[
+19,
+5.12
+],
+[
+27,
+7.08
+]
+]
+},
+"Thùng nước có cái vòi sát đáy. Nước trong thùng càng cao thì vòi chảy càng mạnh, vận tốc tính theo mét trên giây chừng căn của hai mươi h.": {
+"f": "toan/c791d65c05.mp3",
+"d": 7.06,
+"m": [
+[
+7,
+1.87
+]
+]
+},
+"Muốn nước chảy nhanh hơn bốn mét trên giây thì mực nước phải cao hơn bao nhiêu? Lần này là dấu lớn hơn, không phải dấu bằng nữa.": {
+"f": "toan/afffda63f2.mp3",
+"d": 6.66,
+"m": [
+[
+17,
+4.1
+]
+]
+},
+"Bốn là căn của mười sáu. Hai mươi h lớn hơn mười sáu, vậy h lớn hơn không phẩy tám mét. Đổi số thành căn, rồi so hai số trong căn.": {
+"f": "toan/6e90b47b66.mp3",
+"d": 8.21,
+"m": [
+[
+6,
+1.83
+],
+[
+21,
+5.67
+]
+]
+},
+"Căn x lớn hơn ba thì x lớn hơn chín. Còn căn x bé hơn ba? Nhiều bạn viết ngay x bé hơn chín, và mất điểm.": {
+"f": "toan/a10a1c42f4.mp3",
+"d": 6.4,
+"m": [
+[
+10,
+2.58
+],
+[
+16,
+4.27
+]
+]
+},
+"Vì sao? Vì x bằng âm năm cũng bé hơn chín, mà căn của âm năm thì không có. Phải kèm theo x không âm.": {
+"f": "toan/e5e08f7400.mp3",
+"d": 6.4,
+"m": [
+[
+2,
+1.0
+],
+[
+19,
+5.33
+]
+]
+},
+"Giờ tới phân thức. Tìm x để nó âm. Mẫu là căn x cộng một, luôn dương. Vậy chỉ cần tử âm.": {
+"f": "toan/0c2c87d424.mp3",
+"d": 6.0,
+"m": [
+[
+4,
+1.34
+],
+[
+9,
+2.79
+],
+[
+17,
+4.96
+]
+]
+},
+"Em thử nhé. Với x không âm, tìm x để phân thức này dương.": {
+"f": "toan/6f2e50fc6e.mp3",
+"d": 3.6,
+"m": [
+[
+3,
+1.17
+]
+]
+},
+"Quá chuẩn! Mẫu luôn dương, tử dương khi căn x lớn hơn năm.": {
+"f": "toan/602490cc5a.mp3",
+"d": 3.64,
+"m": [
+[
+2,
+0.97
+]
+]
+},
+"Đã ra, x lớn hơn hai mươi lăm. Mẫu dương sẵn nên chỉ xét tử.": {
+"f": "toan/d8f00b5cf4.mp3",
+"d": 3.7,
+"m": [
+[
+8,
+2.26
+]
+]
+},
+"Căn x lớn hơn năm thì x lớn hơn bao nhiêu? Bình phương lên rồi em chọn lại nhé.": {
+"f": "toan/99c98f4042.mp3",
+"d": 4.49,
+"m": [
+[
+11,
+2.86
+]
+]
+},
+"Thử x bằng không xem: tử ra âm năm, phân thức âm mất rồi. Em chọn lại nhé.": {
+"f": "toan/89916ef2ba.mp3",
+"d": 5.18,
+"m": [
+[
+14,
+4.35
+]
+]
+},
+"Muốn so với một số khác không thì chuyển hết sang một vế, quy đồng, rồi xét dấu. Đừng nhân chéo khi chưa biết mẫu âm hay dương.": {
+"f": "toan/b143854de3.mp3",
+"d": 6.06,
+"m": [
+[
+18,
+4.07
+]
+]
+},
+"Mẫu luôn dương, nên tử phải âm: căn x bé hơn ba. Vậy x từ không đến dưới chín. Lại đúng dạng em vừa làm.": {
+"f": "toan/1457daa57e.mp3",
+"d": 7.06,
+"m": [
+[
+12,
+3.96
+],
+[
+19,
+5.87
+]
+]
+},
+"So sánh A với một cũng thế: lấy A trừ một rồi xem dấu của hiệu. Hiệu âm thì A bé hơn một.": {
+"f": "toan/f4b2251789.mp3",
+"d": 5.8,
+"m": [
+[
+16,
+4.41
+]
+]
+},
+"Chuyển về một vế, xét dấu tử, dấu mẫu, rồi nhớ x không âm. Em cứ chậm mà chắc, từng dòng một. Bắt tay vào nào!": {
+"f": "toan/1170ff7f20.mp3",
+"d": 6.96,
+"m": [
+[
+14,
+3.7
+],
+[
+22,
+6.16
+]
+]
+},
+"Có mười hai viên gạch vuông, xếp kín thành một hình chữ nhật. Ba hàng thì mỗi hàng bốn viên. Năm hàng thì không được. Những số hàng nào xếp được nhỉ?": {
+"f": "toan/0d13214add.mp3",
+"d": 8.32,
+"m": [
+[
+13,
+3.67
+],
+[
+20,
+5.53
+],
+[
+25,
+7.01
+]
+]
+},
+"Một, hai, ba, bốn, sáu, mười hai. Đó là các ước của mười hai, em học từ lớp sáu. Tính cả số âm thì mỗi ước có thêm một số đối.": {
+"f": "toan/4d563d318a.mp3",
+"d": 7.54,
+"m": [
+[
+7,
+2.84
+],
+[
+19,
+5.49
+]
+]
+},
+"Câu cuối của bài rút gọn hay hỏi thế này: tìm số nguyên x để A là số nguyên. Theo em, căn x trừ hai phải là những số nào?": {
+"f": "toan/4cd13f2574.mp3",
+"d": 6.91,
+"m": [
+[
+19,
+4.64
+]
+]
+},
+"Phải là ước của ba, có cả ước âm: một, âm một, ba, âm ba. Ba chia cho số khác thì không ra số nguyên.": {
+"f": "toan/fa003d1374.mp3",
+"d": 7.41,
+"m": [
+[
+15,
+4.41
+]
+]
+},
+"Thế lỡ căn x là số vô tỉ, như căn năm, thì sao? Khi ấy mẫu cũng là số vô tỉ, ba chia cho nó không thể ra số nguyên. Nên chỉ cần xét các ước.": {
+"f": "toan/60009e4d5c.mp3",
+"d": 8.52,
+"m": [
+[
+13,
+3.58
+],
+[
+30,
+7.42
+]
+]
+},
+"Cộng hai vào từng ước thì ra căn x: ba, một, năm, âm một. Căn không âm nên bỏ âm một.": {
+"f": "toan/f4748dbe9e.mp3",
+"d": 5.31,
+"m": [
+[
+14,
+4.09
+]
+]
+},
+"Bình phương lên là xong: x bằng chín, một, hai mươi lăm. Ngó lại điều kiện: không số nào là bốn. Nhận cả ba.": {
+"f": "toan/ec79887e1e.mp3",
+"d": 6.22,
+"m": [
+[
+12,
+3.44
+],
+[
+21,
+5.5
+]
+]
+},
+"Tới em nhé. Để phân thức này là số nguyên thì căn x cộng một có thể bằng những số nào?": {
+"f": "toan/3a34eab6f7.mp3",
+"d": 4.37,
+"m": []
+},
+"Sáng dạ quá! Căn x cộng một ít nhất là một, nên các ước âm tự rơi hết.": {
+"f": "toan/ecb4cd0665.mp3",
+"d": 4.55,
+"m": [
+[
+3,
+1.42
+]
+]
+},
+"Một và năm, đúng rồi. Ước âm thì căn x cộng một không bao giờ bằng được.": {
+"f": "toan/096c682471.mp3",
+"d": 3.9,
+"m": [
+[
+5,
+1.85
+]
+]
+},
+"Đấy là mọi ước của năm. Nhưng căn x cộng một có âm được không? Em chọn lại nhé.": {
+"f": "toan/5531f7d688.mp3",
+"d": 4.63,
+"m": [
+[
+6,
+1.67
+],
+[
+15,
+3.62
+]
+]
+},
+"Còn sót một ước nữa. Căn x cộng một bằng một khi x bằng không, vẫn được. Em chọn lại nhé.": {
+"f": "toan/0b3bfa966e.mp3",
+"d": 5.26,
+"m": [
+[
+5,
+1.56
+],
+[
+17,
+4.36
+]
+]
+},
+"Nếu tử cũng có căn x thì tách tử theo mẫu trước. Căn x cộng một bằng căn x trừ hai, thêm ba nữa.": {
+"f": "toan/1cb65d2523.mp3",
+"d": 5.05,
+"m": [
+[
+12,
+2.69
+]
+]
+},
+"Một là số nguyên rồi, chỉ còn ba chia căn x trừ hai phải nguyên. Lại về đúng bài vừa làm.": {
+"f": "toan/cd54c52d78.mp3",
+"d": 5.01,
+"m": [
+[
+15,
+3.81
+]
+]
+},
+"Kể ước, tìm căn x, bỏ số âm, bình phương, đối chiếu điều kiện. Qua chặng này là em đứng sát đỉnh núi rồi đấy. Cố lên em!": {
+"f": "toan/aa8c67a651.mp3",
+"d": 7.74,
+"m": [
+[
+14,
+4.86
+],
+[
+25,
+7.14
 ]
 ]
 }

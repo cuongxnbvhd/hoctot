@@ -123,6 +123,7 @@
       "id": "tan-so",
       "ten": "Tần số và xác suất",
       "dich": "Đỉnh Xác suất lớp 9",
+      "thi": { "id": "thi-ts", "file": "thi/thi-ts.json" },
       "chuong": "Chương VII, VIII",
       "ki": 2,
       "chang": [

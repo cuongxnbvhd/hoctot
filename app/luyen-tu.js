@@ -35,12 +35,15 @@ export const cauLuyen = (nd, y) => tuCuaY(y).flatMap((w) => [1, 2, 3].map((muc) 
 
 // Một lượt của ý "Từ và âm": sáu câu máy ra cùng bốn câu soạn tay. Từ nào cũng gặp một lần, lượt sau đổi sang nấc khác
 export function luotTu(nd, y, tay, lan) {
-  const ds = tuCuaY(y), con = ds.map((_, i) => ds[(i + lan * 3) % ds.length]), lay = (dk = () => true) => con.splice(Math.max(0, con.findIndex(dk)), 1)[0];
+  const ds = tuCuaY(y), con = ds.map((_, i) => ds[(i + lan * 3) % ds.length]), lay = () => con.shift();
+  // Kiểu chạm hình và kiểu xếp chữ chỉ hợp với ít từ, nên đi vòng riêng: lượt sau không trúng lại từ lượt trước. Hai kiểu trùng nhau thì lấy hình của hai lượt trước
+  const vong = (dk, l) => { const e = ds.filter(dk); return e[(l + 2 * e.length) % e.length]; }, bo = (w = con[0]) => con.splice(con.indexOf(w), 1)[0];
+  const xep = bo(vong(xepDuoc, lan)), hinh = bo([lan, lan - 2, lan - 3].map((l) => vong((w) => w.tranh, l)).find((w) => w && w !== xep));
   // Từ đã có mặt trong câu soạn tay của lượt này thì khỏi ra thêm câu, chỉ ghi kèm vào lịch ôn
   const trong = (m) => { const b = cacBan(m.cau); return JSON.stringify({ ...b[lanGap(m.ma) % b.length], giai: 0, goi_y: 0 }).toLowerCase(); };
   const san = [...con].reverse().find((w) => tay.some((m) => trong(m).includes(w.c))), cho = san && tay.find((m) => trong(m).includes(san.c));
   if (san) con.splice(con.indexOf(san), 1);
-  const hinh = lay((w) => w.tranh), xep = lay(xepDuoc), viet = lay(), cau = lay(), mat = lay(), bon = con.slice(0, 4), luyen = (w, nac) => ({ ma: ma(nd, w), cau: cauTu(w, ds, nac, lan), y, chang: nd });
+  const viet = lay(), cau = lay(), mat = lay(), bon = con.slice(0, 4), luyen = (w, nac) => ({ ma: ma(nd, w), cau: cauTu(w, ds, nac, lan), y, chang: nd });
   return [luyen(hinh, 1), luyen(mat, 2),
     { ma: `tu:${nd.id}/ghép`, y, chang: nd, tu: bon.map((w) => ma(nd, w)), cau: { id: 'ghép', dang: 'ghep', muc: 1, de: 'Ghép từ với nghĩa', cap: bon.map((w) => [w.c, w.n]), goi_y: ['Từ nào em chắc nhất thì ghép trước.'], giai: bon.map((w) => `**${w.c}** ${w.am}: ${w.n}`) } },
     luyen(xep, 3), luyen(viet, 4), luyen(cau, 5), ...tay.map((m) => (m === cho ? { ...m, kem: [ma(nd, san)] } : m))];

@@ -14,7 +14,7 @@
         { "xoa": true, "noi": "Phép so sánh có chứa x như thế gọi là bất phương trình. Thay ba vào bài này: bảy nhỏ hơn chín, đúng. Vậy ba là một nghiệm. Thay bốn thì sai.", "bang": "$~2x + 1 < 9$\nThay 3: $2 * 3 + 1 = 7$, mà $7 < 9$ ✓\nThay 4: $2 * 4 + 1 = 9$, không nhỏ hơn 9 ✗" },
         { "noi": "Hai, một, không, âm năm thay vào cũng đúng cả. Bất phương trình thường có vô số nghiệm, kể từng số thì chẳng bao giờ hết." },
         { "xoa": true, "noi": "Kể không hết thì mình vẽ. x lớn hơn âm hai là mọi số nằm bên phải âm hai. Thầy tô cam phần ấy. Tô cam nghĩa là lấy.", "hinh": { "loai": "truc", "tu": -5, "den": 5, "chia": 1, "diem": [], "mien": "x > -2" }, "bang": "$~x > -2$" },
-        { "noi": "Phần gạch chéo là phần bỏ đi. Ngay chỗ âm hai thầy để chấm rỗng, vì âm hai không lớn hơn chính nó, nên không lấy.", "bang": "Tô cam: lấy. Gạch chéo: bỏ. Chấm rỗng: không lấy số ấy." },
+        { "noi": "Phần gạch chéo là phần bỏ đi. Ngay chỗ âm hai thầy để chấm rỗng, vì âm hai không lớn hơn chính nó, nên không lấy.", "bang": "Tô cam: lấy. Gạch chéo: bỏ.\nChấm rỗng: không lấy số ấy." },
         { "xoa": true, "noi": "Nếu dấu có thêm phần bằng, thì chính số ấy cũng được lấy, nên chấm phải tô đặc. Đây là x nhỏ hơn hoặc bằng một.", "hinh": { "loai": "truc", "tu": -5, "den": 5, "chia": 1, "diem": [], "mien": "x <= 1" }, "bang": "$~x <= 1$\nChấm đặc: lấy cả số 1" },
         { "dang": "nghi", "xoa": true, "noi": "Giờ đi ngược lại. Nhìn hình này, em đọc xem x thế nào so với số ba?", "hinh": { "loai": "truc", "tu": -5, "den": 5, "chia": 1, "diem": [], "mien": "x < 3" }, "cho": 5 },
         { "noi": "Phần tô cam nằm bên trái số ba, mà chấm lại rỗng. Vậy là x nhỏ hơn ba. Nghiệm không chỉ là số nguyên: hai phẩy chín cũng là nghiệm đấy.", "bang": "$~x < 3$" },

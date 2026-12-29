@@ -49,7 +49,7 @@
         { "xoa": true, "noi": "Mình làm một bài nhé. Bước một: tìm điều kiện xác định, như em vừa học.", "bang": "$~4/(x - 1) = 6/(x + 1)$\n**1.** Điều kiện xác định: $x != 1$ và $x != -1$" },
         { "noi": "Bước hai: khử mẫu. Nhân cả hai vế với tích hai mẫu. Mẫu của mình thì gọn mất, còn lại mẫu của bạn. Bốn nhân x cộng một, sáu nhân x trừ một.", "bang": "**2.** $~4(x + 1) = 6(x - 1)$" },
         { "noi": "Bước ba: giải phương trình vừa nhận được. Hết mẫu rồi, nó chỉ còn là bài lớp tám. x bằng năm.", "bang": "**3.** $~4x + 4 = 6x - 6$, nên $~x = 5$" },
-        { "noi": "Bước bốn: ra cổng soát vé. Năm khác một, năm khác âm một. Mời vào! Lúc này mới được viết câu kết luận.", "bang": "**4.** $~x = 5$ thoả mãn điều kiện xác định.\nVậy nghiệm của phương trình là $~x = 5$." },
+        { "noi": "Bước bốn: ra cổng soát vé. Năm khác một, năm khác âm một. Mời vào! Lúc này mới được viết câu kết luận.", "bang": "**4.** Thoả mãn điều kiện. Vậy nghiệm là $~x = 5$." },
         { "dang": "nghi", "xoa": true, "noi": "Bài thứ hai. Mẫu nào cũng là x trừ ba, nên nhân hai vế với x trừ ba. Nhớ nhân cả số hai đứng một mình. Em giải tiếp xem ra mấy?", "bang": "$~x/(x - 3) = 3/(x - 3) + 2$\nĐiều kiện xác định: $x != 3$\n$~x = 3 + 2(x - 3)$", "cho": 6 },
         { "noi": "x bằng hai x trừ ba, vậy x bằng ba. Khoan đã! Ba đúng là số bị chặn ngoài cổng. Thay vào thì mẫu bằng không mất rồi.", "bang": "$~x = 2x - 3$, nên $~x = 3$ (loại)" },
         { "noi": "Có mỗi một số mà bị loại, thế là chẳng còn nghiệm nào. Ta kết luận phương trình vô nghiệm. Ai quên soát cổng là mất điểm oan.", "bang": "Vậy phương trình **vô nghiệm**." },

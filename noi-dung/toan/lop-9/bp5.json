@@ -84,7 +84,7 @@
       "id": "c",
       "ten": "Tìm số lớn nhất, nhỏ nhất",
       "giang": [
-        { "dang": "chao", "noi": "Chào em! Bà có cuộn lưới dài hai mươi mét, muốn quây một vườn rau hình chữ nhật. Em đoán xem, quây thế nào thì vườn rộng nhất?", "bang": "Lưới dài 20 m, nên chiều rộng cộng chiều dài bằng 10 m", "cho": 5 },
+        { "dang": "chao", "noi": "Chào em! Bà có cuộn lưới dài hai mươi mét, muốn quây một vườn rau hình chữ nhật. Em đoán xem, quây thế nào thì vườn rộng nhất?", "bang": "Lưới dài 20 m\nChiều rộng cộng chiều dài bằng 10 m", "cho": 5 },
         { "noi": "Thử vài kiểu xem. Rộng một, dài chín, được chín mét vuông. Rộng ba, dài bảy, được hai mươi mốt. Rộng năm, dài năm, được hai mươi lăm.", "hinh": { "loai": "bang", "hang": [["Rộng (m)", "1", "3", "5"], ["Dài (m)", "9", "7", "5"], ["Diện tích (m²)", "9", "21", "25"]] } },
         { "xoa": true, "noi": "Có vẻ hình vuông là rộng nhất, nhưng thử vài kiểu thì chưa chắc. Muốn chắc chắn, mình dựa vào điều này: bình phương không bao giờ âm.", "bang": "$~x^2 >= 0$ với mọi số $x$\nBằng 0 khi $~x = 0$" },
         { "xoa": true, "noi": "Bình phương của một cụm cũng vậy. Cụm này nhỏ nhất bằng không, khi x bằng hai. Cộng thêm ba, thì cả biểu thức nhỏ nhất bằng ba.", "bang": "$~(x - 2)^2 >= 0$\n$~(x - 2)^2 + 3 >= 3$\nGiá trị nhỏ nhất là 3, khi $~x = 2$" },

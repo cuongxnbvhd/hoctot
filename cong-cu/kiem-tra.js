@@ -102,6 +102,7 @@ export function soat(chi = []) {
 
   // Hàm số đang nói tới: "f(3)" trong công thức được thay bằng giá trị của nó để soát như số thường
   let ham = null;
+  const motPhan = new Set();      // câu mà máy mới soát được một phần
   let dk = [];      // điều kiện của chữ đang có hiệu lực, như ["x >= 0", "x != 4"]
   const thayHam = (p) => (ham ? p.replace(/f\(((?:[^()]|\([^()]*\))*)\)/g, (_, a) => `(${ham.replace(/x/g, `(${a})`)})`) : p);
   const nhoHam = (s) => { for (const m of ('' + s).matchAll(DINH_NGHIA)) if (!/[?']/.test(m[1])) ham = m[1]; };
@@ -354,6 +355,7 @@ export function soat(chi = []) {
     const he = soatHe(c, (t) => loi.add(`${noi}: ${t}`)), dem = soatKS(c, (t) => loi.add(`${noi}: ${t}`)), coRt = c.tap || /rt\(/.test(JSON.stringify(c));
     // Câu có dấu căn thì kiem-tra-can.mjs lo; câu không có thì kiem-tra-bpt.mjs nhận trước, nó không nhận mới tới bên kia
     const bpt = he === null && dem === null && !coRt ? soatBpt(c, (t) => loi.add(`${noi}: ${t}`)) : null, can = bpt === null && dem === null ? soatCan(c, dk, (t) => loi.add(`${noi}: ${t}`), (t) => xem.push([noi.split('/')[0], `${noi}: ${t}`])) : null;
+    if ((bpt === false || can === false) && ['chon', 'tim-loi', 'ghep'].includes(c.dang)) motPhan.add(noi);
     const daSoat = !!can || soatHam(c, noi) || doDuoc !== undefined || soatSoHinh(c, noi) || !!he || !!bpt, laPT = can !== null ? !!can : he !== null && (c.pt || /he\(/.test(c.de)) ? he : bpt !== null ? true : soatNghiem(c, noi) || !!he, oTai = TAI.exec(c.de), taiSo = oTai && { [oTai[1]]: tinh(oTai[2]) };
     chuoi(c.de, noi + ' đề'); hinh(c.hinh, noi);
     day(c.goi_y, noi + ' gợi ý'); day(c.giai, noi + ' lời giải');
@@ -464,6 +466,7 @@ export function soat(chi = []) {
           try { const x = taoCau(c); if (motCau(x, nq)) daSoat.add(nq); de.add(JSON.stringify(NOI_DUNG_CAU.map((t) => x[t]))); } catch (e) { loi.add(`${nq}: ${e.message}`); break; }
         }
         for (let k = xem.length - 1; k >= 0 && xem[k][1].startsWith(o + ': '); k--) if (hamSo(xem[k][1].slice(o.length + 2))) xem.splice(k, 1);
+        if (motPhan.has(nq) && !xem.some(([, t]) => t.startsWith(o + ': '))) tay('máy mới soát được một phần, tự làm lại bằng tay');
         if (c.tham && de.size < 8 && (!chi.length || chi.includes(id))) nhac.push([[id], `${o}: đổi số chỉ ra ${de.size} đề khác nhau, nên nới "tham" hoặc "voi"`]);
       }
     }

@@ -99,6 +99,7 @@ function tapNguyen(tap, dk) {
 // Trả về null nếu câu không thuộc phần này, true nếu máy đã soát được đáp án, false nếu mới soát được một phần
 export function soatCan(c, dk, loi, bao) {
   if (!coCan(c)) return null;
+  const biet = /[Tt]ìm \$[a-z]\$,? biết \$~([^$]+)\$/.exec(c.de); if (biet) dk = dk.filter((d) => d !== biet[1].trim());      // "Tìm x biết ..." là đề, không phải điều kiện
   const hoiDk = /xác định|có nghĩa/.test(c.de), tim = /[Tt]ìm (?:\p{L}+ )*\$[a-z]\$|[Gg]iải phương trình|[Gg]iải bất phương trình|nghiệm|[Bb]iết/u.test(c.de), ds = c.dang === 'chon' ? [c.dung, ...c.nhieu.map(noiDung)] : [];
   if (!hoiDk && !tim && !c.tap && !/(?:khi|tại) \$~[a-z] = /.test(c.de)) { const t = thieuDk([c.de, c.bang], dk); if (t) loi(t); }
   if (c.dang === 'chon' && /Rút gọn|[Đđ]ưa thừa số ra|[Tt]rục căn|[Kk]hử mẫu/.test(c.de)) for (const m of ('' + c.dung).matchAll(/sqrt\((\d+)\)/g)) for (let k = 2; k * k <= +m[1]; k++) if (+m[1] % (k * k) === 0) bao(`đáp án còn đưa được thừa số ra ngoài căn: ${c.dung}`);

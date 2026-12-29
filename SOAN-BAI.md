@@ -1,6 +1,6 @@
 # Soạn bài: chuẩn và cách viết
 
-Đọc trọn file này trước khi viết dòng nội dung đầu tiên. Môn Văn đọc thêm mục 11, môn Tiếng Anh đọc thêm mục 12. Các mạch đã làm đều theo chuẩn này; làm mạch mới thì theo y như vậy, không tự nghĩ ra chuẩn khác.
+Đọc trọn file này trước khi viết dòng nội dung đầu tiên. Môn Văn đọc thêm mục 11, môn Tiếng Anh đọc thêm mục 12, Toán lớp 9 đọc thêm mục 13. Các mạch đã làm đều theo chuẩn này; làm mạch mới thì theo y như vậy, không tự nghĩ ra chuẩn khác.
 
 Mẫu để bắt chước: `noi-dung/toan/lop-6/ps1.json` ý a (bài mở đầu, anh đã nghe và duyệt; bắt chước giọng giảng, đừng theo số nhịp, bài này hơi dài), `noi-dung/toan/lop-8/ps7.json` ý b (bài lớp 8 nối với lớp 6), `noi-dung/toan/lop-6/pt1.json` (bài mới nhất về cách soạn).
 
@@ -8,7 +8,7 @@ Mẫu để bắt chước: `noi-dung/toan/lop-6/ps1.json` ý a (bài mở đầ
 
 - Tra từng bài trên vietjack.com hoặc loigiaihay.com (bộ Kết nối tri thức) để biết sách dạy tới đâu, gọi tên thế nào. Chỉ lấy thứ tự và từ ngữ chung, không chép lời văn hay bài tập của họ.
 - Chỉ giữ thứ cần cho đích của mạch, bỏ phần rườm rà.
-- Lớp 6 đến 8 là để lấy lại gốc: phần lớn dễ hiểu, dễ làm, em thấy mình làm được. Không đồng hồ, không câu đúng/sai bốn ý, không bám đề vào 10: những thứ đó để dành cho lớp 9. Cuối mỗi mạch có một bài thi tổng hợp, soạn theo mục 8.
+- Lớp 6 đến 8 là để lấy lại gốc: phần lớn dễ hiểu, dễ làm, em thấy mình làm được. Không đồng hồ, không câu đúng/sai bốn ý, không bám đề vào 10: những thứ đó để dành cho lớp 9 (mục 13). Cuối mỗi mạch có một bài thi tổng hợp, soạn theo mục 8.
 - Mỗi chặng 2 đến 3 ý. Mỗi ý học chừng 10 đến 15 phút: một bài giảng 10 đến 14 nhịp, 2 đến 3 điều ghi nhớ, 7 đến 9 câu hỏi.
 - Trong bài dùng tên chung như Minh, Nam, Hà.
 
@@ -65,6 +65,7 @@ Cách viết:
 | `$~AB/DE = BC/EF$`, `$~goc(B) = 50°$` | hai chữ hoa liền nhau là một đoạn thẳng; đẳng thức có đoạn, có góc thì phải có `~` |
 | `$1/3 = ?/12$` | ô trống |
 | `$310/500 ~= 0,6$` | gần bằng, hiện dấu ≈; máy báo nếu lệch quá 6% |
+| `$~he(x + y = 5; x - y = 1)$` | hệ phương trình, mỗi dòng cách nhau dấu `;`; luôn có `~` |
 | `$'chữ'$` | chữ thường nằm trong công thức |
 | `$~x = 3$` | dấu `~` báo "không phải đẳng thức luôn đúng"; phương trình và bất phương trình nào cũng phải có |
 
@@ -123,6 +124,8 @@ Một nhịp có nhiều thứ thì bảng luôn xếp hình ở trên, rồi ha
 
 - Điểm: `{"x": "-2", "y": "1", "nhan": "$C(-2; 1)$", "giong": true}`; `giong` kẻ đường gióng xuống hai trục.
 - Đường: `{"ham": "2x - 1", "nhan": "$~y = 2x - 1$", "tai": 2}`; `tai` là hoành độ chỗ đặt nhãn, `tu` là chỗ bắt đầu vẽ. Đường đầu màu cam, đường sau màu xanh.
+- Đường dựng đứng: `"dung": [{"x": "2", "nhan": "$~x = 2$", "tai": 3}]`; `tai` là tung độ chỗ đặt nhãn.
+- Hai đường trùng nhau: đường viết sau thêm `"dut": true` để vẽ nét đứt, em thấy được cả hai màu.
 - Nhãn hay đè lên trục hoặc lên đường khác: chụp ảnh ra xem, rồi đổi `tai`, `ben`.
 
 **Hình phẳng** (đoạn thẳng, góc, tam giác, tứ giác) vẽ đúng tỉ lệ thật, nên máy đo lại được mọi số ghi trên hình:
@@ -183,17 +186,18 @@ Máy chỉ soát được đáp án khi `bang` của nhịp ấy là **đúng m�
 
 Lựa chọn là phương trình mà trên bảng không có phương trình gốc thì ghi thêm `"nghiem": "3"`. Câu hỏi rút gọn thì ghi `"toi_gian": true`, để lựa chọn đúng giá trị mà chưa gọn hết vẫn tính là chưa đúng.
 
-## 7. Sáu dạng câu hỏi
+## 7. Bảy dạng câu hỏi
 
 Câu nào cũng có `id` (chữ của ý và số, như `a1`, không trùng trong chặng), `dang`, `muc`, `de`, `goi_y`, `giai`, thêm `hinh` nếu cần. Gõ sai tên trường thì công cụ soát báo ngay.
 
 | `dang` | Trường riêng | Số lần làm |
 |---|---|---|
 | `chon` chọn đáp án | `dung`: **chữ** của đáp án đúng. `nhieu`: 3 đáp án sai, mỗi cái `{"c", "vi"}`. `bang`: biểu thức gốc, không có `$`, để máy soát | 2 (có hai lựa chọn thì 1) |
-| `dien` điền số | `dap`: số nguyên nhiều nhất 6 chữ số; số thập phân hữu hạn viết `"2,5"` hay `"{,a/b}"`. `kieu`: `"phan-so"` thì có ô tử và ô mẫu. `toi_gian`: bắt rút gọn. `truoc`, `don_vi`: chữ trước và sau ô | 3 |
+| `dien` điền số | `dap`: số nguyên nhiều nhất 6 chữ số; số thập phân hữu hạn viết `"2,5"` hay `"{,a/b}"`. `kieu`: `"phan-so"` thì có ô tử và ô mẫu. `toi_gian`: bắt rút gọn. `truoc`, `don_vi`: chữ trước và sau ô. `"kieu": "cap"` là hai ô, `dap` viết `"3; -2"`: không có `nhan` thì hiện (x; y), có `nhan` như `["Quyển vở", "Cây bút"]` thì mỗi ô một tên | 3 |
 | `sap-xep` xếp các bước | `buoc`: 3 đến 5 bước, viết đúng thứ tự, app tự xáo | 3 |
 | `ghep` ghép cặp | `cap`: 4 cặp `["trái", "phải"]`, mỗi vế trái chỉ khớp đúng một vế phải | 3 |
 | `tim-loi` bắt lỗi | `dong`: 3 đến 5 dòng, đúng một dòng sai. `sai`: dòng sai, **đếm từ 0**, câu thay thì sai ở dòng khác. `sua`: viết lại cho đúng. `vi`: lời giải thích cho từng dòng không sai, dòng sai để `null` (bỏ được). `khong_kiem`: tắt soát | 2 |
+| `dung-sai` bốn ý đúng, sai, chỉ lớp 9 | `cac_y`: đúng bốn ý `{"c", "dung": true, "vi"}`, không cùng đúng, không cùng sai. `vi` hiện dưới mỗi ý sau khi làm. `kt`: điều kiện viết theo x, y để máy xét ý ấy, như `"2x + y = 7"` | 2 |
 | `ghep-cau` ghép mảnh thành câu | `manh`: 3 đến 5 mảnh, viết đúng thứ tự. `thua`: 1, 2 mảnh thừa, mỗi cái `{"c", "vi"}`. `cach`: mọi cách xếp khác cũng đúng, viết `"vì \| trời mưa, \| em ở nhà"`. App tự viết hoa đầu câu, thêm dấu chấm | 3 |
 
 Làm sai một lần thì gợi ý kế tiếp tự hiện. Kiểm tra nhanh và Thử thách chỉ được làm một lần, không có gợi ý.
@@ -280,12 +284,13 @@ Máy tự soát mọi đẳng thức và phép so sánh, các đáp án của c�
 | Câu `chon` có đáp án là hàm số, thêm `"qua": ["(1; 4)", "(2; 7)"]` | đáp án đúng phải đi qua đủ các điểm, đáp án nhiễu thì không |
 | Câu có hình là bảng hoặc biểu đồ, thêm `"so_hinh": "b/(a+b+c)*100"`: các số của dãy đầu là a, b, c... theo thứ tự, dãy hai là A, B, C...; với hộp bi là số viên mỗi màu | lấy số trên hình tính ra rồi so với đáp số |
 | Hình `phang` | đo lại góc, đoạn (cả hình khối), hai đầu cung có cách đều tâm, dấu bằng nhau, vuông góc, song song đã ghi; câu `dien` có `?` trên hình thì đo chỗ ấy rồi so với đáp số |
+| Đề có hệ `$~he(...)$` hoặc một phương trình hai ẩn; bài lời văn thì ghi hệ ở `"pt": "he(x + y = 9; 2x + 3y = 23)"` | giải ra nghiệm rồi so với đáp số, từng lựa chọn, từng ý đúng sai, từng vế ghép, từng phương trình trong gợi ý, lời giải, bài giải mẫu. Đề hỏi thứ khác x, y thì thêm `"hoi": "10x + y"`, hỏi hai số thì `"hoi": "1/x; 1/y"` |
 | `sap-xep`, `tim-loi` gồm các dòng phương trình | dòng đúng phải cùng nghiệm, dòng sai phải khác nghiệm |
 | Đáp án đúng của câu `chon` là một phương trình, có `"nghiem": "3"` | so nghiệm |
 
 Với `tim-loi`, các dòng phải là một chuỗi biểu thức bằng nhau hoặc một chuỗi phương trình cùng nghiệm; không phải hai kiểu đó thì đặt `"khong_kiem": true`. Khi đó máy bỏ qua cả những dòng ghi là đúng, phải tự soát hết.
 
-**Máy không biết**: phương trình có dịch đúng lời văn không; ba cạnh cho trong đề có thành tam giác thật không, đề có hai đáp án không (từng ra tam giác cân có cạnh 4 và 7); thứ tự các bước `sap-xep` có hợp lý không; lời trong gợi ý và lời giải có đúng không; câu hỏi có nằm trong bài giảng không; phương trình bậc hai, hệ phương trình, bất phương trình, hàm số bậc hai.
+**Máy không biết**: phương trình có dịch đúng lời văn không; ba cạnh cho trong đề có thành tam giác thật không, đề có hai đáp án không (từng ra tam giác cân có cạnh 4 và 7); thứ tự các bước `sap-xep` có hợp lý không; lời trong gợi ý và lời giải có đúng không; câu hỏi có nằm trong bài giảng không; phương trình bậc hai, bất phương trình, hàm số bậc hai. Phần soát hệ nằm ở `cong-cu/kiem-tra-he.mjs`.
 
 ## 10. Tự rà trước khi báo xong
 
@@ -506,3 +511,32 @@ Câu hai đáp án, luật nói quá, tiếng Anh gượng và các chỗ đã v
 - **Không chép câu, bài đọc, bài nghe của sách.** Lấy chủ đề và từ, tự viết câu mới. Bài đọc 70 đến 100 từ ở lớp 6, 100 đến 150 ở lớp 7, 8.
 - Người thật, nơi thật nhắc trong bài đọc thì phải tra lại số liệu.
 - **Bố mẹ có thể không giỏi tiếng Anh.** Phần viết phải có bài mẫu, từng ý cần có ghi bằng tiếng Việt, và danh sách lỗi dễ thấy: đầu câu viết hoa chưa, có động từ chưa, he she it có s chưa.
+
+## 13. Riêng Toán lớp 9
+
+Mẫu: `noi-dung/toan/lop-9/he4.json` (có bấm máy, có bài giải vào vở), `he7.json` (bài lời văn). Mọi chuẩn ở mục 1 đến 10 vẫn giữ, khác ở mấy điểm sau.
+
+- **Đi kỹ từng bài của sách**: một bài sách thành hai, ba chặng, dạng nào đề thi hay hỏi thì có riêng một ý. Vẫn giảng từ chỗ dễ, nhắc lại bài lớp dưới khi cần.
+- **Trong lời giảng và gợi ý thì gọi thân mật** (dòng trên, dòng dưới, số đứng trước x), nhưng bài viết vào vở phải đúng lời của sách và đề thi (phương trình thứ nhất, cộng từng vế, vậy hệ phương trình có nghiệm là). Phải có một nhịp nói rõ hai cách gọi ấy.
+- **Câu đúng, sai bốn ý**: nhiều nhất một câu mỗi ý bài học. Bốn ý hỏi bốn việc khác nhau, đi từ dễ đến khó, ý sau không lộ đáp án ý trước.
+- **Máy tính cầm tay**: chỉ dùng để dò lại, và ở câu nào đề ghi rõ là bấm máy. Mỗi đời máy một kiểu phím nên nói tên mục cần chọn, đừng đọc thứ tự phím.
+- **Bài lời văn**: đáp số nào em phải gõ thì nên là số nguyên. Đề hỏi hai thứ thì dùng ô hai số có `nhan`.
+- **Khai núi** thêm `"ki": 1` (học kì) và `"chuong": "Chương I"` để tấm chọn núi xếp vào nhóm Lớp 9.
+
+**Giải vào vở.** Ý nào có `viet` với `"toan": true` thì sau 5 câu hỏi em xem một bài giải mẫu của đề khác, giải vào vở, dò lại, chụp ảnh, bố mẹ chấm. Dùng lại lối bài dài của môn Văn (mục 11), gọn hơn:
+
+```json
+"viet": {
+  "toan": true,
+  "phan": [{ "ten": "Lời giải", "khung": [{ "ten": "Mất một ẩn", "viec": "việc phải làm", "dau": "Nhân hai vế của ..." }], "goi_y": ["hiện từng câu khi em bí"] }],
+  "soat": ["Em đã thử cặp số vào **cả hai** phương trình"],
+  "muc": [{ "ten": "Tìm đúng hai số", "diem": 1, "dat": "", "chua": "", "khen": "", "sua": "", "sua_ngan": "" }], "uu_tien": [0],
+  "de": [{ "hoi": "Hệ thứ nhất", "doc": "Giải hệ phương trình $~he(3x + 2y = 8; 5x - 4y = 6)$", "pt": "he(3x + 2y = 8; 5x - 4y = 6)",
+           "phe": [{ "ten": "Bài giải", "mau": [["bước 1\nxuống dòng", "bước 2"]] }] }]
+}
+```
+
+- Đúng một `phan`, mỗi đề một `phe`, `mau` có số bước bằng số dòng của `khung`. Ba, bốn đề cùng độ khó: đề này làm mẫu cho đề kia, làm lại thì gặp đề khác.
+- `pt` để máy soát từng dòng của bài giải mẫu.
+- Điểm cộng lại bằng số điểm một câu như thế trong đề thi (chừng 3 điểm), mỗi mục từ 0,5 trở lên vì bố mẹ còn chấm được một nửa.
+- `dat` phải ghi cả "con làm cách khác mà đúng thì vẫn đạt". `khen`, `sua`, `sua_ngan` thành lời nhắn gửi cho con nên viết bằng lời, không dùng `$`.

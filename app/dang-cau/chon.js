@@ -5,6 +5,9 @@ import { LA_HINH } from '../cau-chu.js';
 import { nutLoa } from '../nghe.js';
 import { tron, noiDung } from '../tao-cau.js';
 
+// Đáp án là hệ phương trình thì đo dòng dài nhất, để bốn hệ vẫn xếp hai cột vừa một màn
+const rong = (s) => Math.max(...(s.includes('~he(') ? s.split(';') : [s]).map((x) => x.replace(/[$~]|he\(/g, '').trim().length));
+
 export default {
   ve(khung, cau, doi, nho) {
     const goc = [{ c: cau.dung, dung: true }, ...cau.nhieu.map((n) => (typeof n === 'string' ? { c: n } : n))];
@@ -18,7 +21,7 @@ export default {
       chon = d; nut.forEach((n, i) => n.setAttribute('aria-pressed', String(ds[i] === d))); doi();
     } }));
     if (ds.length > 2) nut.forEach((n, i) => { n.dataset.chu = 'ABCDEF'[i]; });
-    const dai = ds.some((d) => noiDung(d).replace(/\$/g, '').length > 26);
+    const dai = ds.some((d) => rong(noiDung(d)) > 26);
     const loa = cau.loa && !cau.thi;
     khung.append(h('div.cac-lua' + (ds.every((d) => LA_HINH.test(noiDung(d))) ? '.cac-hinh' : dai ? '.dai' : ''), {}, loa ? nut.map((n, i) => h('div.co-loa', {}, n, nutLoa(noiDung(ds[i]), '.sang'))) : nut));
     const cua = (d) => nut[ds.indexOf(d)];

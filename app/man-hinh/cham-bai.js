@@ -6,7 +6,7 @@ import { dangXem, kho } from '../kho.js';
 import { veHinh } from '../hinh-ve.js';
 import { cachDay } from '../dong-bo.js';
 import { chuDiem } from '../hoc-lieu.js';
-import { baiCho, diemBai, guiNhanXet, layAnh, nhanXet, soTrang, soanLoi } from '../bai-viet.js';
+import { baiCho, diemBai, guiNhanXet, layAnh, nhanXet, soTrang, soanLoi, tongDiem } from '../bai-viet.js';
 import { chuBai } from './bai-doc.js';
 import { deCua, moAnh, moNhanXet } from './nhan-xet.js';
 
@@ -19,7 +19,7 @@ export const chamTiep = (goc, veLai) => (baiCho().length ? manCham(goc, baiCho()
 // MỤC "BÀI VIẾT" của trang phụ huynh: bài chờ chấm nằm trên, bài cũ trước; bài đã chấm gom theo tháng, chạm vào tháng mới mở
 export async function mucBaiViet({ goc, veLai }) {
   const ds = (await Promise.all(kho().viet.bai.map(async (b) => ({ b, d: new Date(b.luc), nx: nhanXet(b), ...(await deCua(b).catch(() => ({}))) })))).filter((x) => x.de);
-  if (!ds.length) return [h('section.rong', {}, h('div.chua-co', {}, saoLa('chao'), h('p', {}, 'Con chưa nộp bài viết nào. Bài viết tay nằm trong môn Văn và môn Tiếng Anh, con nộp là bố mẹ thấy ở đây.')))];
+  if (!ds.length) return [h('section.rong', {}, h('div.chua-co', {}, saoLa('chao'), h('p', {}, 'Con chưa nộp bài viết nào. Bài viết tay nằm trong môn Văn, môn Tiếng Anh và Toán lớp 9, con nộp là bố mẹ thấy ở đây.')))];
   const cho = ds.filter((x) => !x.nx), xong = ds.filter((x) => x.nx).reverse(), thang = [...new Set(xong.map((x) => chuThang(x.d)))];
   const hang = (x, phu, nut) => h('li', {}, h('span', {}, h('b', {}, x.de.hoi), h('span.phu', {}, phu)), nut);
   const theCho = h('section.rong.bai-cho', {}, h('h2', {}, cho.length ? `Chờ chấm: ${cho.length} bài` : 'Không còn bài nào chờ chấm'), cho.length ? h('ul.ds-bai', {}, cho.map((x) => hang(x, `${x.b.lai ? 'Bài viết lại, nộp' : 'Nộp'} ${cachDay(x.b.luc)}`, h('button.nut.diu', { type: 'button', onclick: () => manCham(goc, x.b, veLai) }, 'Chấm')))) : h('p.phu', {}, 'Con nộp bài mới thì bài hiện ở đây.'));
@@ -28,7 +28,7 @@ export async function mucBaiViet({ goc, veLai }) {
   const cacThang = h('ul.cac-thang'), ve = () => cacThang.replaceChildren(...thang.map((t) => {
     const cua = xong.filter((x) => chuThang(x.d) === t), mo = t === thangMo;
     return h('li' + (mo ? '.mo' : ''), {}, h('button.hang-thang', { type: 'button', 'aria-expanded': String(mo), onclick: () => { thangMo = mo ? '' : t; ve(); } }, h('b', {}, t), h('span.phu', {}, `${cua.length} bài`), hinh('xuong')),
-      mo ? h('ul.ds-bai', {}, cua.map((x) => { const dat = x.nx.dat.filter(Boolean).length, tong = x.nx.dat.length, diem = diemBai(x.viet, x.nx.dat); return hang(x, `Ngày ${chuNgay(x.d)}, ${x.nx.lai ? 'đã bảo viết lại' : diem !== null ? `${chuDiem(diem)} trên 4 điểm` : dat === tong ? 'đạt đủ các mục' : `đạt ${dat} trên ${tong} mục`}`, h('button.nut-phu', { type: 'button', onclick: () => moNhanXet(x.b, false) }, 'Xem lại')); })) : null);
+      mo ? h('ul.ds-bai', {}, cua.map((x) => { const dat = x.nx.dat.filter(Boolean).length, tong = x.nx.dat.length, diem = diemBai(x.viet, x.nx.dat); return hang(x, `Ngày ${chuNgay(x.d)}, ${x.nx.lai ? 'đã bảo viết lại' : diem !== null ? `${chuDiem(diem)} trên ${chuDiem(tongDiem(x.viet))} điểm` : dat === tong ? 'đạt đủ các mục' : `đạt ${dat} trên ${tong} mục`}`, h('button.nut-phu', { type: 'button', onclick: () => moNhanXet(x.b, false) }, 'Xem lại')); })) : null);
   }));
   ve();
   return [theCho, h('section.rong', {}, h('h2', {}, `Đã chấm: ${xong.length} bài`), tomTat(xong), cacThang)];
@@ -43,11 +43,12 @@ function tomTat(xong) {
 
 async function manCham(goc, b, veLai, vuaXong = false) {
   const { y, viet, de, phe, phan } = await deCua(b), dat = viet.muc.map(() => null), xa = dangXem(), con = baiCho().length;
-  let soChu = null, tuSua = false, lai = false;
+  const toan = viet.toan;      // bài Toán không chấm chữ viết
+  let soChu = toan ? 1 : null, tuSua = false, lai = false;
   const loi = h('textarea', { id: 'loi-nx', rows: '4', oninput: () => { tuSua = true; } }), bao = h('p.bao-loi-dn', { role: 'alert' });
   const nutGui = h('button.nut.lon', { type: 'button', disabled: true, onclick: gui });
   const oDiem = h('b'), coDiem = diemBai(viet, dat) !== null;
-  const doi = () => { oDiem.textContent = `${chuDiem(diemBai(viet, dat) || 0)} / 4`; const du = dat.every((x) => x !== null) && soChu !== null; nutGui.disabled = !du && !lai; nutGui.textContent = lai ? (xa ? 'Gửi, bảo con viết lại' : 'Lưu, bảo con viết lại') : xa ? 'Gửi cho con' : 'Lưu nhận xét'; if (!tuSua) loi.value = lai || dat.some((x) => x !== null) ? soanLoi(viet, dat, soChu, lai) : ''; };
+  const doi = () => { oDiem.textContent = `${chuDiem(diemBai(viet, dat) || 0)} / ${chuDiem(tongDiem(viet))}`; const du = dat.every((x) => x !== null) && soChu !== null; nutGui.disabled = !du && !lai; nutGui.textContent = lai ? `${xa ? 'Gửi' : 'Lưu'}, bảo con ${toan ? 'làm' : 'viết'} lại` : xa ? 'Gửi cho con' : 'Lưu nhận xét'; if (!tuSua) loi.value = lai || dat.some((x) => x !== null) ? soanLoi(viet, dat, soChu, lai) : ''; };
   // Hàng nút chọn một
   const chonMot = (ds, chon, san) => h('div.chon-mot', {}, ds.map((t, i) => h('button.nut-phu', { type: 'button', 'aria-pressed': String(i === san), onclick: (e) => { e.currentTarget.parentNode.querySelectorAll('button').forEach((x) => x.setAttribute('aria-pressed', String(x === e.currentTarget))); chon(i); doi(); } }, t)));
   const cacChu = h('div.cac-chu'), themChu = () => { const o = (ten) => h('input', { type: 'text', maxlength: '30', 'aria-label': ten, placeholder: ten, autocapitalize: 'none', autocomplete: 'off' }); if (cacChu.children.length < 5) cacChu.append(h('div', {}, o('Con viết'), o('Viết đúng'))); };
@@ -74,16 +75,16 @@ async function manCham(goc, b, veLai, vuaXong = false) {
   veAnh(); doi();
   const cu = b.lai && kho().viet.bai.find((x) => x.id === b.lai), dan = cu && nhanXet(cu);
   goc.replaceChildren(h('section.phu-huynh.cham-bai', {},
-    h('header', {}, h('button.nut-tron', { type: 'button', 'aria-label': 'Quay lại', onclick: veLai }, hinh('lui')), h('div', {}, h('h1', {}, `Bài viết của ${kho().ten}`), h('p.phu', { role: 'status' }, `${vuaXong ? (xa ? 'Đã gửi bài trước. ' : 'Đã lưu bài trước. ') : ''}${con > 1 ? `Còn ${con} bài chờ chấm.` : vuaXong ? 'Đây là bài cuối.' : ''}`))),
+    h('header', {}, h('button.nut-tron', { type: 'button', 'aria-label': 'Quay lại', onclick: veLai }, hinh('lui')), h('div', {}, h('h1', {}, `${toan ? 'Bài làm' : 'Bài viết'} của ${kho().ten}`), h('p.phu', { role: 'status' }, `${vuaXong ? (xa ? 'Đã gửi bài trước. ' : 'Đã lưu bài trước. ') : ''}${con > 1 ? `Còn ${con} bài chờ chấm.` : vuaXong ? 'Đây là bài cuối.' : ''}`))),
     h('div.hai-cham', {},
-      h('div', {}, h('section', {}, h('p.phu', {}, 'Đề bài'), h('h2', {}, de.hoi), de.doc ? (phan ? h('details.doc-lai', {}, h('summary', {}, 'Đọc bài trong đề'), chu('p.bai-tho', chuBai(y, de))) : chu('p.bai-tho', chuBai(y, de))) : null, de.phe.length > 1 ? h('p', {}, 'Con chọn: ', h('b', {}, phe.ten)) : null, phan && b.li && b.li.length ? h('p', {}, 'Hai ý con định viết: ', h('b', {}, b.li.map((i) => phe.li[i].c).join('; '))) : null, dan ? h('p.phu', {}, `Đây là bài viết lại. Lần trước bố mẹ dặn: ${dan.loi}`) : null, khungAnh)),
+      h('div', {}, h('section', {}, h('p.phu', {}, 'Đề bài'), h('h2', {}, de.hoi), toan ? chu('p.de-toan', de.doc) : de.doc ? (phan ? h('details.doc-lai', {}, h('summary', {}, 'Đọc bài trong đề'), chu('p.bai-tho', chuBai(y, de))) : chu('p.bai-tho', chuBai(y, de))) : null, de.phe.length > 1 ? h('p', {}, 'Con chọn: ', h('b', {}, phe.ten)) : null, phan && b.li && b.li.length ? h('p', {}, 'Hai ý con định viết: ', h('b', {}, b.li.map((i) => phe.li[i].c).join('; '))) : null, dan ? h('p.phu', {}, `Đây là bài ${toan ? 'làm' : 'viết'} lại. Lần trước bố mẹ dặn: ${dan.loi}`) : null, khungAnh)),
       h('div', {},
-        coDiem ? h('section', {}, h('div.tong-diem', {}, h('span', {}, 'Điểm bài viết'), oDiem), h('p.phu', {}, 'App tự cộng theo các ô bên dưới, thang 4 điểm như phần viết trong đề kiểm tra.')) : null,
-        h('section', {}, h('h2', {}, phan ? 'Bài mẫu' : 'Đáp án mẫu'), phan ? h('div.cac-mau', {}, phan.map((p, i) => h('details.doan-mau', { open: phan.length === 1 }, h('summary', {}, p.ten), veHinh({ loai: 'vo', dong: phe.mau[i], nhan: p.khung.map((x) => x.ten) })))) : veHinh({ loai: 'vo', dong: phe.mau, nhan: viet.khung.map((x) => x.ten) }), h('p.phu', {}, 'Đây chỉ là một cách viết. Con viết chuyện khác, lời khác vẫn đúng, miễn là đủ các mục dưới đây.')),
-        h('section', {}, h('h2', {}, 'Bài của con đã có chưa?'), h('ul.muc-cham', {}, viet.muc.map((m, i) => h('li', {}, h('div', {}, h('b', {}, `${m.ten}${m.diem ? ` (${chuDiem(m.diem)} điểm)` : ''}: `), m.dat, h('p.phu', {}, `Chưa đạt là: ${m.chua}`)), m.diem ? chonMot(['Đạt', 'Một nửa', 'Chưa'], (k) => { dat[i] = [true, 0.5, false][k]; }) : chonMot(['Đạt', 'Chưa'], (k) => { dat[i] = k === 0; }))))),
-        h('section', {}, h('h2', {}, 'Chữ viết'), h('p', {}, 'Bố mẹ đọc cả bài một lượt, phải đoán mấy chữ?'), chonMot(['Không chữ nào', '1 đến 3 chữ', 'Nhiều hơn'], (k) => { soChu = k; }),
+        coDiem ? h('section', {}, h('div.tong-diem', {}, h('span', {}, toan ? 'Điểm bài làm' : 'Điểm bài viết'), oDiem), h('p.phu', {}, toan ? 'App tự cộng theo các ô bên dưới. Mỗi bước chấm riêng, như thầy cô chấm bài thi.' : 'App tự cộng theo các ô bên dưới, thang 4 điểm như phần viết trong đề kiểm tra.')) : null,
+        h('section', {}, h('h2', {}, phan && !toan ? 'Bài mẫu' : 'Đáp án mẫu'), phan ? h('div.cac-mau', {}, phan.map((p, i) => h('details.doan-mau', { open: phan.length === 1 }, h('summary', {}, p.ten), veHinh({ loai: 'vo', dong: phe.mau[i], nhan: p.khung.map((x) => x.ten) })))) : veHinh({ loai: 'vo', dong: phe.mau, nhan: viet.khung.map((x) => x.ten) }), h('p.phu', {}, toan ? 'Con làm cách khác mà đúng thì vẫn được đủ điểm. Lỡ tính nhầm một chỗ thì chỉ trừ ở bước ấy, bước sau làm đúng cách vẫn có điểm.' : 'Đây chỉ là một cách viết. Con viết chuyện khác, lời khác vẫn đúng, miễn là đủ các mục dưới đây.')),
+        h('section', {}, h('h2', {}, 'Bài của con đã có chưa?'), h('ul.muc-cham', {}, viet.muc.map((m, i) => h('li', {}, h('div', {}, h('b', {}, `${m.ten}${m.diem ? ` (${chuDiem(m.diem)} điểm)` : ''}: `), chu('span', m.dat), chu('p.phu', `Chưa đạt là: ${m.chua}`)), m.diem ? chonMot(['Đạt', 'Một nửa', 'Chưa'], (k) => { dat[i] = [true, 0.5, false][k]; }) : chonMot(['Đạt', 'Chưa'], (k) => { dat[i] = k === 0; }))))),
+        toan ? null : h('section', {}, h('h2', {}, 'Chữ viết'), h('p', {}, 'Bố mẹ đọc cả bài một lượt, phải đoán mấy chữ?'), chonMot(['Không chữ nào', '1 đến 3 chữ', 'Nhiều hơn'], (k) => { soChu = k; }),
           h('p.phu', {}, 'Có chữ sai chính tả thì ghi vào đây, hôm sau app hỏi lại con. Không có thì bỏ trống.'), cacChu, h('button.nut-chu', { type: 'button', onclick: themChu }, 'Thêm một chữ')),
-        h('section', {}, h('h2', {}, 'Con làm gì tiếp?'), chonMot(['Sửa vài chỗ', 'Viết lại cả bài'], (k) => { lai = k === 1; }, 0),
-          h('p.phu', {}, 'Viết lại cả bài thì con làm lại từ đầu, vẫn đề này, rồi chụp nộp bài mới. Không cần chấm hết các ô trên, và bài cũ vẫn được giữ.')),
+        h('section', {}, h('h2', {}, 'Con làm gì tiếp?'), chonMot(['Sửa vài chỗ', toan ? 'Làm lại cả bài' : 'Viết lại cả bài'], (k) => { lai = k === 1; }, 0),
+          h('p.phu', {}, toan ? 'Làm lại cả bài thì con làm từ đầu, vẫn đề này, rồi chụp nộp bài mới. Bài cũ vẫn được giữ.' : 'Viết lại cả bài thì con làm lại từ đầu, vẫn đề này, rồi chụp nộp bài mới. Không cần chấm hết các ô trên, và bài cũ vẫn được giữ.')),
         h('section', {}, h('h2', {}, h('label', { for: 'loi-nx' }, 'Lời nhận xét cho con')), h('p.phu', {}, 'App soạn sẵn theo các ô trên. Bố mẹ sửa lại cho giống lời mình nói với con.'), loi, bao, nutGui)))));
 }

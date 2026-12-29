@@ -30,7 +30,7 @@ async function phuHuynh() {
 
 // Phụ huynh sau nhiều tháng: 9 bài chờ chấm, 24 bài đã chấm, học qua hơn ba núi. Mục nào cũng phải gọn, không sót bài nào
 async function nhieuThang([rong, cao, xa]) {
-  const m = await c.may(`nhiều tháng ${rong}x${cao}`, rong, cao, app.url), so = xa ? 34 : 33, coViet = ds.find((d) => d.y.some((y) => y.viet)), yv = coViet.y.filter((y) => y.viet), ngay = (i) => { const d = new Date(Date.now() - i * 864e5); return `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, '0')}-${String(d.getDate()).padStart(2, '0')}`; };
+  const m = await c.may(`nhiều tháng ${rong}x${cao}`, rong, cao, app.url), so = xa ? 34 : 33, coViet = ds.find((d) => d.y.every((y) => y.viet)), yv = coViet.y.filter((y) => y.viet), ngay = (i) => { const d = new Date(Date.now() - i * 864e5); return `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, '0')}-${String(d.getDate()).padStart(2, '0')}`; };
   const bai = Array.from({ length: so }, (_, i) => { const y = yv[i % yv.length], cho = i >= so - 9; return { id: 'b' + i, y: `${coViet.id}/${y.id}`, luc: new Date(Date.now() - (so - i) * 3 * 864e5).toISOString(), de: i % y.viet.de.length, phe: 0, li: 0, anh: false, ...(cho ? {} : { nx: { luc: '', dat: y.viet.muc.map((_, k) => k !== 1 || i % 2 > 0), chu: 0, sai: i % 5 ? [] : [['chò chơi', 'trò chơi']], loi: 'Tốt lắm.' }, xem: 'xong' }) }; });
   const toan = ds.filter((d) => d !== coViet), qua = toan.slice(0, 34), k = { met: 8200, tieng: false, ma: '2580', mach: 'hinh-hoc', viet: { bai, do: null }, chang: Object.fromEntries(qua.map((d, i) => [d.id, { sao: 1 + (i % 3) }])), y: {}, thi: { 'phan-so': { cao: 8.5, ds: [{ ngay: ngay(40), diem: 8.5 }] } },
     cau: Object.fromEntries(toan.slice(0, 2).flatMap((d) => d.y[0].cau.slice(0, 4).map((x, i) => [`${d.id}/${x.id}`, { h: i ? 0 : 1, den: ngay(-3), d: 2, s: 3 }]))), ngay: Object.fromEntries([0, 1, 2, 3, 5, 6].map((i) => [ngay(i), { giay: 60 * (15 + (i * 7) % 20), cau: 30, dung: 22, met: 120, luot: 2 }])), thuong: [{ met: 5000, qua: 'Mua sách', nhan: true }, { met: 8000, qua: 'Đi xem phim', nhan: false }, { met: 9000, qua: 'Giày đá bóng', nhan: false }] };
@@ -66,6 +66,17 @@ async function khoaChang() {
   p.dung('khoá chặng không lỗi JS', !m.loi.length, m.loi[0]);
 }
 
+// Tấm chọn núi: môn có cả núi lớp 9 thì chia hai nhóm, mở ra đúng nhóm đang leo; chọn núi lớp 9 thì bản đồ sang núi ấy, đủ mọi núi, không tràn
+async function chonNui([rong, cao]) {
+  const m = await c.may(`chọn núi ${rong}`, rong, cao, app.url), mach = docJSON(`${docJSON('mon.json')[0].thu_muc}/muc-luc.json`).mach, la9 = (x) => ds.find((d) => d.id === x.chang[0].id).lop > 8, n9 = mach.filter(la9), n8 = mach.filter((x) => !la9(x));
+  await m.mo(); await m.kho({ ma: '2580', tieng: false }); await m.mo(); await m.js(`document.querySelector('.nui-dang').click()`); await W(300);
+  const xem = () => m.js(`return {bat:(document.querySelector('.nhom-lop [aria-pressed=true]')||{}).textContent,ten:[...document.querySelectorAll('.the-nui > b')].map(e=>e.textContent)}`), sang = async (t) => { await m.js(`[...document.querySelectorAll('.nhom-lop button')].find(b=>b.textContent===${JSON.stringify(t)}).click()`); await W(150); };
+  let d = await xem(); p.dung(`${m.ten}: mở ra thấy nhóm Lớp 6 đến 8, đủ núi`, d.bat === 'Lớp 6 đến 8' && d.ten.join() === n8.map((x) => x.ten).join(), JSON.stringify(d)); let x = await m.tran(); if (x) p.hong(`${m.ten}: ${x}`); await m.chup(`chon-nui-${rong}-8.png`);
+  await sang('Lớp 9'); d = await xem(); p.dung(`${m.ten}: sang nhóm Lớp 9, đủ núi`, d.bat === 'Lớp 9' && d.ten.join() === n9.map((x) => x.ten).join(), JSON.stringify(d)); x = await m.tran(); if (x) p.hong(`${m.ten}: ${x}`); await m.chup(`chon-nui-${rong}-9.png`);
+  await m.js(`document.querySelector('.the-nui').click()`); await W(900); p.dung(`${m.ten}: chọn núi lớp 9 thì bản đồ sang núi ấy`, (await m.js(`return document.querySelector('.nui-dang').innerText`)).includes(n9[0].ten)); await m.chup(`chon-nui-${rong}-ban-do.png`);
+  await m.js(`document.querySelector('.nui-dang').click()`); await W(300); d = await xem(); p.dung(`${m.ten}: mở lại thì đúng nhóm Lớp 9`, d.bat === 'Lớp 9', JSON.stringify(d)); p.dung(`${m.ten}: không lỗi JS`, !m.loi.length, m.loi[0]);
+}
+
 // Giả làm iPad (cảm ứng, không chuột): chọn từng ô và từng nút, không được có khung bao quanh. Máy tính đi bằng phím Tab thì vẫn phải thấy.
 async function khung() {
   const m = await c.may('chạm', 1024, 768, app.url), tab = async () => { for (const type of ['keyDown', 'keyUp']) await m.G('Input.dispatchKeyEvent', { type, key: 'Tab', code: 'Tab', windowsVirtualKeyCode: 9 }); };
@@ -74,5 +85,5 @@ async function khung() {
   await m.mo(); await soat('màn chào'); await m.kho(nhieuCau); await m.mo(); await soat('bản đồ'); await vaoPH(m); await soat('phụ huynh'); await m.mo(cacMan[1]); await soat('nghe giảng'); await m.nut('làm bài luôn'); await W(700); await soat('làm bài');
   await m.G('Emulation.setTouchEmulationEnabled', { enabled: false }); await kieu('hover', 'fine'); await tab(); p.dung('máy tính đi bằng phím Tab vẫn thấy nút đang chọn', (await m.js(`const b=[...document.querySelectorAll('button')].find(x=>x.getBoundingClientRect().width&&!x.disabled);b.focus();return getComputedStyle(b).outlineStyle`)) === 'solid');
 }
-await Promise.all([[1024, 768], [768, 1024], [390, 844], [1440, 900]].map(tran).concat(phuHuynh(), nhieuThang([390, 844, true]), nhieuThang([1024, 768, false]), khoaChang(), khung()).map((v) => v.catch((e) => p.hong(e.message))));
+await Promise.all([[1024, 768], [768, 1024], [390, 844], [1440, 900]].map(tran).concat(phuHuynh(), nhieuThang([390, 844, true]), nhieuThang([1024, 768, false]), khoaChang(), khung(), chonNui([1024, 768]), chonNui([390, 844])).map((v) => v.catch((e) => p.hong(e.message))));
 await c.dong(); await app.tat(); p.xong('Các màn hình'); process.exit();

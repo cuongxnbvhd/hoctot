@@ -116,7 +116,7 @@ node cong-cu/thu/chay.mjs pt1 pt2           thử các chặng này (giảng, c�
 node cong-cu/thu/chay.mjs --app             thử khung: lượt học, bài thi, viết vở, màn hình, cập nhật, tắt mạng, xem từ xa, trang sách, 2 đến 5 phút
 node cong-cu/thu/bai-giang.mjs pt1          chỉ thử phần giảng (cau-hoi.mjs: câu hỏi, tieng.mjs: tiếng, luot.mjs: học đi học lại sáu lượt)
 node cong-cu/thu/thi.mjs                    chỉ thử bài thi: ra đề, làm, nộp, chấm, thi lại, biển trên bản đồ; hai phút
-node cong-cu/thu/viet.mjs [chinh|dai|tran]  chỉ thử phần viết vở: viết, chụp ảnh giả, nộp, chấm, viết lại; dai là bài nhiều đoạn, tran là chữ có tràn không; một phút rưỡi
+node cong-cu/thu/viet.mjs [chinh|dai|toan|tran]  chỉ thử phần viết vở: viết, chụp ảnh giả, nộp, chấm, viết lại; dai là bài nhiều đoạn, toan là bài giải Toán, tran là chữ có tràn không; hai phút
 node cong-cu/thu/sach.mjs                   chỉ thử trang sách của nhà mình và lời mời đọc, bằng kho giả và PDF giả; nửa phút
 node cong-cu/thu/chup.mjs pt1/a [--cau]     ảnh ghép mọi nhịp giảng, hoặc mọi câu hỏi kể cả câu thay
 node cong-cu/thu/web-that.mjs [pt1]         thử trang thật sau khi đẩy, tải trọn app như iPad mới nên mất tới 18 phút, chạy nền
@@ -151,14 +151,14 @@ Cây nội dung: môn → **mạch** (một ngọn núi) → **chặng** (một 
 | `app/cong-thuc.js` | Đọc, vẽ và **tính** công thức. Nhờ tính được nên máy soát được đáp án |
 | `app/tao-cau.js`, `lich-on.js` | Đổi số, lấy câu thay, chọn ô cho đáp án đúng; hẹn ngày gặp lại câu cũ |
 | `app/hinh-ve.js` | Hình vẽ từ dữ liệu. Đã có `thanh` (thanh chia phần), `truc` (trục số), `bang` (bảng giá trị), `toado` (mặt phẳng toạ độ), `phang` (hình phẳng, hình tròn, hình khối vẽ chếch; mã nằm ở `app/hinh-phang.js`), biểu đồ `cot`, `doan`, `quat`, `tranh`, đồ vật `vat`, chữ chỉ chỗ `cho` (mã nằm ở `app/bieu-do.js`), câu tách phần `cau`, trang vở `vo` |
-| `app/bai-viet.js` | Bài viết tay môn Văn: ảnh trang vở cất trong máy (IndexedDB), gửi lên kho gia đình, lấy nhận xét về, chữ sai thành câu ôn |
+| `app/bai-viet.js` | Bài viết tay môn Văn và bài giải Toán 9: ảnh trang vở cất trong máy (IndexedDB), gửi lên kho gia đình, lấy nhận xét về, chữ sai thành câu ôn |
 | `app/trang-sach.js`, `doc-pdf.js` | Trang sách của nhà mình: lấy ảnh trang từ file PDF, gửi lên kho gia đình, iPad tải về, đủ trang thì chặng mới hiện (`locNui` trong `hoc-lieu.js`) |
-| `app/dang-cau/` | Chín dạng câu hỏi, ba dạng cuối chỉ môn Tiếng Anh dùng: `go-chu`, `xep-chu`, `dien-khung` |
+| `app/dang-cau/` | Mười dạng câu hỏi. `dung-sai` (bốn ý) chỉ Toán 9 dùng; `go-chu`, `xep-chu`, `dien-khung` chỉ môn Tiếng Anh dùng |
 | `app/luyen-tu.js`, `nghe.js`, `cau-chu.js` | Môn Tiếng Anh: máy tự ra câu luyện từ theo năm nấc; loa đọc mẫu; so chữ em gõ, em ghép với đáp án |
 | `app/man-hinh/` | Bản đồ `ban-do.js`, tấm chọn núi `chon-nui.js`, giảng bài `giang-bai.js`, chọn câu và làm bài `luot-hoc.js`, bài thi `bai-thi.js`, màn kết quả `ket-qua.js`, bài đọc môn Văn `bai-doc.js`, viết vở `viet-vo.js`, bố mẹ chấm `cham-bai.js`, con xem nhận xét `nhan-xet.js`, trang phụ huynh chia mục `phu-huynh.js` (mục Bài viết ở `cham-bai.js`, mục Cài đặt ở `cai-dat.js`, khung trang sách ở `nap-sach.js`), bố mẹ xem `bo-me.js`, danh sách câu con chưa vững và màn xem lại từng câu `xem-cau.js` |
 | `app/giao-dien.css`, `nhan-vat.js`, `canh-nui.js` | Màu sắc và nút, chú sao la, cảnh núi (đã có màu cho lớp 6 đến 9). Màu dịu của trang phụ huynh đặt lại ngay ở `.phu-huynh`, sửa ở đó thì không đụng màn của cháu |
 | `app/dong-bo.js`, `cau-hinh.js` | Gửi tiến độ lên Firebase bằng REST. Khoá web để công khai là bình thường, dữ liệu được giữ bằng luật trong `cong-cu/luat-firestore.txt` |
-| `cong-cu/` | Soát, đóng gói (tạo `sw.js`, file này không nằm trong git), máy chủ thử, tạo tiếng; sổ từ tiếng Anh `tu-anh.json` cùng `phien-am.mjs`, `cau-mau.mjs`, `nghe-tu.ps1`, `kiem-tra-anh.mjs`, `soan-anh.mjs`, `trang-nghe.mjs`, từ chờ soạn `tu-nui-anh.txt` là phần riêng của môn Tiếng Anh; `thu/` là các bộ thử chạy bằng Chrome ẩn |
+| `cong-cu/` | Soát (`kiem-tra-he.mjs` là phần soát hệ phương trình), đóng gói (tạo `sw.js`, file này không nằm trong git), máy chủ thử, tạo tiếng; sổ từ tiếng Anh `tu-anh.json` cùng `phien-am.mjs`, `cau-mau.mjs`, `nghe-tu.ps1`, `kiem-tra-anh.mjs`, `soan-anh.mjs`, `trang-nghe.mjs`, từ chờ soạn `tu-nui-anh.txt` là phần riêng của môn Tiếng Anh; `thu/` là các bộ thử chạy bằng Chrome ẩn |
 | `.github/workflows/phat-hanh.yml` | Đẩy lên nhánh `main` là GitHub soát lại rồi phát hành |
 
 ## 7. Thêm loại hình hoặc ký hiệu mới
@@ -169,7 +169,7 @@ Cây nội dung: môn → **mạch** (một ngọn núi) → **chặng** (một 
 2. `app/giao-dien.css`: kiểu dáng, cạnh các dòng `.hv-`. Hình nằm trên bảng tối khi giảng và trên nền sáng khi hỏi, nên dùng màu nét theo chữ (`currentColor`).
 3. `cong-cu/kiem-tra.js`: thêm tên vào `HINH` và soát đủ trường trong hàm `hinh`.
 
-**Ký hiệu mới**: sửa `tachTu`, `doc`, `ve`, `tinh` trong `app/cong-thuc.js`. Máy phải tính được thì mới soát được đáp án. Kiểu câu mới mà máy chưa soát được (hàm số, hệ phương trình) thì dạy nó trong `soatNghiem` hoặc `motCau` của `kiem-tra.js` trước khi soạn hàng loạt câu.
+**Ký hiệu mới**: sửa `tachTu`, `doc`, `ve`, `tinh` trong `app/cong-thuc.js`. Máy phải tính được thì mới soát được đáp án. Kiểu câu mới mà máy chưa soát được (bất phương trình, phương trình bậc hai) thì dạy nó trong `soatNghiem` hoặc `motCau` của `kiem-tra.js` trước khi soạn hàng loạt câu.
 
 Xong thì ghi cách viết vào SOAN-BAI.md mục 4 hoặc mục 6, chạy `kiem-tra.js` và `chay.mjs --app` để chắc bài cũ không đổi.
 

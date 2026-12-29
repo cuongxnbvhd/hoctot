@@ -1,7 +1,8 @@
 // VIẾT VÀO VỞ: em viết, chụp (ảnh giả), nộp trên iPad giả; bố mẹ chấm trên điện thoại; nhận xét về lại iPad, chữ sai vào lịch ôn.
 // Kèm: bố mẹ bảo viết lại cả bài, app bị tắt lúc chụp, mất mạng, không chụp được, chấm ngay trên iPad, bố mẹ làm thử, đo tràn mọi bước ở ba cỡ màn. Dùng kho giả.
 // Phần dai: bài nhiều đoạn (chọn ý, dàn ý, viết từng đoạn, để mai viết tiếp, nhiều trang ảnh, chấm điểm thang 4).
-//   node cong-cu/thu/viet.mjs [chinh | dai | tran]
+// Phần toan: bài giải Toán (xem bài mẫu, giải, dò lại, chụp, chấm từng bước, làm lại cả bài).
+//   node cong-cu/thu/viet.mjs [chinh | dai | toan | tran]
 import { cacChang, phieu, W } from './dk.mjs';
 import { moNhaGia } from './kho-gia.mjs';
 import { TRA_LOI } from './tra-loi.mjs';
@@ -125,6 +126,33 @@ async function baiDai() {
   for (const m of [ip, dt]) dung(`${m.ten}: không lỗi JS`, !m.loi.length, m.loi.slice(0, 2).join(' || '));
 }
 
+// Bài giải Toán: app tự đưa đề ít gặp nhất, lần sau là đề khác; chấm từng bước theo thang điểm của bài, không hỏi chữ viết
+async function baiToan() {
+  const ip = await c.may('iPad toán', 1024, 768, url), nd = coViet.find((x) => x.y.some((y) => y.viet && y.viet.toan)), y = nd.y.find((x) => x.viet), v = y.viet, tong = v.muc.reduce((x, m) => x + m.diem, 0), so = (x) => x.toLocaleString('vi-VN');
+  const chuDe = (i) => ip.js(`const g=document.querySelector('.viet-vo .giua'), n=document.createElement('p');n.innerHTML=(await import('/app/cong-thuc.js')).chuHtml(${JSON.stringify(v.de[i].doc)});return !!g&&g.textContent.replace(/\\s/g,'').includes(n.textContent.replace(/\\s/g,''))`);
+  await ip.mo(); await ip.kho({ tieng: false, ma: MA, chang: Object.fromEntries(cacChang([]).map((x) => [x.id, { sao: 1 }])) }); await ip.mo();
+  await ip.js(TRA_LOI); await ip.js(`location.hash='#/hoc/y/${nd.id}/${y.id}'`); await W(800); await ip.js(`T.nut('Bỏ qua')`); await W(300); await lamCau(ip);
+  dung('Toán: làm xong câu hỏi thì xem bài mẫu của đề khác', (await buoc(ip)) === 'Xem bài mẫu' && (await chuDe(1)) && !(await chuDe(0)), (await ip.chu()).slice(0, 300)); await tran(ip, 'bài mẫu Toán'); await ip.chup('toan-1-mau.png');
+  await ip.nut('Em xem xong rồi'); await W(150); dung('Toán: tới bước giải vào vở, đúng đề, không cho đổi đề', (await buoc(ip)) === 'Giải vào vở' && (await chuDe(0)) && !(await ip.chu()).includes('Chọn lại'), (await ip.chu()).slice(0, 300)); await ip.nut('Em bí quá'); await tran(ip, 'giải vào vở'); await ip.chup('toan-2-giai.png');
+  await ip.nut('Em làm xong rồi'); await W(150); await ip.js(`document.querySelectorAll('.o-soat').forEach(e=>e.click())`); await tran(ip, 'dò lại'); await ip.chup('toan-3-do.png'); await ip.nut('Soát xong'); await W(200);
+  await chupGia(ip, 1200, 1600); await ip.doi(`!!document.querySelector('.cac-trang img,.anh-vo')`, 15000); await ip.chup('toan-4-chup.png'); await ip.nut('Nộp bài'); dung('Toán: nộp được bài', await ip.doi(`document.body.innerText.includes('bài rồi')`), (await ip.chu()).slice(0, 300)); await ip.chup('toan-5-nop.png'); await tran(ip, 'nộp bài Toán');
+  // Chấm trên điện thoại, dùng chính bài vừa nộp
+  await vaoPH(ip, 'cai-dat'); await dangNhap(ip, 'Bật xem từ xa'); await ip.doi(`document.body.innerText.includes('vừa xong')`); await ip.js(`location.hash='#/'`); await ip.js(`(await import('/app/bai-viet.js')).guiBai()`); await W(1500);
+  const dt = await c.may('điện thoại toán', 390, 844, url); await dt.mo('#/dang-nhap'); await dangNhap(dt, 'Đăng nhập'); await dt.doi(`!!document.querySelector('.thanh-xem')`); await W(800); await dt.mo('#/phu-huynh/bai-viet'); await dt.doi(`!!document.querySelector('.bai-cho .nut')`); await dt.js(`document.querySelector('.bai-cho .nut').click()`); await dt.doi(`!!document.querySelector('.khung-anh img')`);
+  const chamChu = await dt.chu(); dung('Toán: màn chấm nói bài làm, có đáp án mẫu, không hỏi chữ viết', chamChu.includes('Bài làm của') && chamChu.includes('Đáp án mẫu') && !chamChu.includes('phải đoán mấy chữ'), chamChu.slice(0, 300)); await tran(dt, 'chấm Toán'); await dt.chup('toan-6-cham.png');
+  const cham1 = (ds) => dt.js(`const h=[...document.querySelectorAll('.muc-cham .chon-mot')];${JSON.stringify(ds)}.forEach((k,i)=>h[i].children[k].click())`), chon = v.muc.map((_, i) => [0, 1, 2][i % 3]), diem = v.muc.reduce((x, m, i) => x + m.diem * [1, 0.5, 0][chon[i]], 0);
+  await dt.js(`document.querySelector('.muc-cham').scrollIntoView()`); await W(200); await dt.chup('toan-6-thang.png'); dung('Toán: chưa chấm đủ thì chưa gửi được', await dt.js(`return document.querySelector('.hai-cham .nut.lon').disabled`)); await cham1(chon); dung('Toán: cộng đúng điểm, đúng thang của bài', (await dt.js(`return document.querySelector('.tong-diem b').textContent`)) === `${so(diem)} / ${so(tong)}`, await dt.js(`return document.querySelector('.tong-diem').textContent`)); await dt.js(`document.querySelector('.tong-diem').scrollIntoView()`); await dt.chup('toan-7-diem.png');
+  const loi = await dt.js(`return document.querySelector('#loi-nx').value`); dung('Toán: lời nhận xét có khen, có dặn, không nhắc chữ viết', loi.includes(v.muc[0].khen) && v.muc.some((m) => loi.includes(m.sua)) && !loi.includes('Chữ con'), loi);
+  await dt.nut('Gửi cho con'); await W(700); await ip.js(`dispatchEvent(new Event('online'))`); dung('Toán: iPad hiện lời nhận xét và điểm', await ip.doi(`(document.querySelector('.diem-nx')||{innerText:''}).innerText.includes(${JSON.stringify(`${so(diem)} / ${so(tong)}`)})`)); await W(500); await tran(ip, 'nhận xét Toán'); await ip.chup('toan-8-nhan-xet.png'); await ip.nut('Em sửa trong vở rồi'); await W(300);
+  // Làm lần hai thì gặp đề khác; bố mẹ bảo làm lại thì giữ đúng đề ấy
+  await ip.js(TRA_LOI); await ip.js(`location.hash='#/hoc/y/${nd.id}/${y.id}'`); await W(800); await ip.js(`T.nut('Bỏ qua')`); await W(300); await lamCau(ip); await ip.nut('Em xem xong rồi'); await W(150); dung('Toán: lần sau gặp đề khác', (await chuDe(1)) && !(await chuDe(0)), (await ip.chu()).slice(0, 300));
+  await ip.nut('Em làm xong rồi'); await W(150); await ip.js(`document.querySelectorAll('.o-soat').forEach(e=>e.click())`); await ip.nut('Soát xong'); await W(200); await ip.nut('Không chụp được'); await W(200); await ip.nut('Nộp không có ảnh'); await W(600); await ip.js(`location.hash='#/'`); await ip.js(`(await import('/app/bai-viet.js')).guiBai()`); await W(2600);
+  await dt.mo('#/phu-huynh/bai-viet'); await dt.doi(`!!document.querySelector('.bai-cho .nut')`); await dt.js(`document.querySelector('.bai-cho .nut').click()`); await dt.doi(`!!document.querySelector('.cham-bai')`); await dt.nut('Làm lại cả bài'); await dt.nut('Gửi, bảo con làm lại'); await W(700);
+  await ip.js(`dispatchEvent(new Event('online'))`); dung('Toán: iPad báo bố mẹ muốn em làm lại', await ip.doi(`(document.querySelector('.tam-nx')||{innerText:''}).innerText.includes('Bố mẹ muốn em làm lại bài này')`), (await ip.chu()).slice(0, 300)); await W(300); await ip.chup('toan-9-lam-lai.png'); await ip.nut('Làm lại'); await ip.doi(`!!document.querySelector('.viet-vo')`); await W(200); if ((await buoc(ip)) === 'Xem bài mẫu') await ip.nut('Em xem xong rồi'); await W(150);
+  dung('Toán: làm lại đúng đề cũ', (await buoc(ip)) === 'Giải vào vở' && (await chuDe(1)), (await ip.chu()).slice(0, 300)); await ip.chup('toan-10-de-cu.png');
+  for (const m of [ip, dt]) dung(`${m.ten}: không lỗi JS`, !m.loi.length, m.loi.slice(0, 2).join(' || '));
+}
+
 // Mọi đề, mọi phe, mọi lí do: đi hết các bước, đo tràn ở từng cỡ màn
 async function doTran([rong, cao]) {
   const m = await c.may(`${rong}x${cao}`, rong, cao, url); await m.mo(); await m.kho({ tieng: false }); await m.mo(); await m.js(TRA_LOI); let so = 0;
@@ -134,7 +162,7 @@ async function doTran([rong, cao]) {
       const con=(i)=>document.querySelectorAll('.cac-lua .lua')[i].click();
       const nut=(s)=>[...document.querySelectorAll('.chan-bai button')].find(x=>x.textContent===s);
       if(${dai(y)}) for(const [a,d] of y.viet.de.entries()) for(const [b,f] of d.phe.entries()){ const t='${nd.id}/${y.id} đề '+(a+1)+'/'+(b+1), cac=d.phan||y.viet.phan; T.K.kho().viet={bai:[],do:{y:'${nd.id}/${y.id}',buoc:'chon',soat:[],de:a,kq:{}}}; manViet(goc,{nd,y,kqCau:{},thoat(){},xong(){}}); if(d.phe.length>1){ xet(t+' phe'); con(b); }
-        if(nut('Em đọc xong rồi')){ xet(t+' bài mẫu'); nut('Em đọc xong rồi').click(); } xet(t+' dàn ý'); for(let i=0;i<(f.li?y.viet.chon:0);i++){ [...document.querySelectorAll('.kho-y .lua')].find(x=>x.textContent===f.li[i].c).click(); xet(t+' chọn ý'); } if(nut('Xong dàn ý')) nut('Xong dàn ý').click();
+        const mau=nut('Em đọc xong rồi')||nut('Em xem xong rồi'); if(mau){ xet(t+' bài mẫu'); mau.click(); } xet(t+' dàn ý'); for(let i=0;i<(f.li?y.viet.chon:0);i++){ [...document.querySelectorAll('.kho-y .lua')].find(x=>x.textContent===f.li[i].c).click(); xet(t+' chọn ý'); } if(nut('Xong dàn ý')) nut('Xong dàn ý').click();
         for(const [i] of cac.entries()){ xet(t+' đoạn '+(i+1)); if(!document.querySelector('.khung-viet')){ hong.push(t+' không tới đoạn '+(i+1)); break; } document.querySelectorAll('.doc-lai').forEach(x=>{x.open=true}); while(nut('Em bí quá')&&!nut('Em bí quá').disabled) nut('Em bí quá').click(); xet(t+' đoạn mở hết '+(i+1)); document.querySelector('.chan-bai .nut.lon').click(); }
         if(!document.querySelector('.cac-soat')) hong.push(t+' không tới tự soát'); xet(t+' soát'); }
       else for(const [a,d] of y.viet.de.entries()) for(const [b,f] of d.phe.entries()) for(const [e] of f.li.entries()){ const t='${nd.id}/${y.id} đề '+(a+1)+'/'+(b+1)+'/'+(e+1); T.K.kho().viet={bai:[],do:null}; manViet(goc,{nd,y,kqCau:{},thoat(){},xong(){}}); xet(t+' đề'); con(a); xet(t+' phe'); con(b); xet(t+' lí do'); con(e); xet(t+' ghép'); T.tra(true); xet(t+' ghép đủ'); T.kt(); xet(t+' ghép xong'); if(!document.querySelector('.chan-bai.dung')) hong.push(t+' ghép đúng mà không được chấm đúng'); T.kt(); xet(t+' viết'); }
@@ -148,9 +176,9 @@ async function doTran([rong, cao]) {
   dung(`${m.ten}: ${ch.so} đề mở được màn chấm`, !ch.hong.length);
   dung(`${m.ten}: ${so} màn viết vở, không lỗi JS`, !m.loi.length, m.loi[0]);
 }
-const phan = process.argv[2];      // 'chinh', 'dai' hoặc 'tran': chỉ chạy một phần, để mở hai lệnh cùng lúc
+const phan = process.argv[2];      // 'chinh', 'dai', 'toan' hoặc 'tran': chỉ chạy một phần, để mở hai lệnh cùng lúc
 const chay = (v) => v().catch((e) => p.hong('dừng giữa chừng: ' + e.message));
-// chinh với dai chung một kho giả và có lúc giả mất mạng, nên phải chạy lần lượt, giữa hai phần dọn kho
-const hai = async () => { if (!phan || phan === 'dai') await chay(baiDai); K.docs.clear(); if (!phan || phan === 'chinh') await chay(chinh); };
+// Ba phần đầu chung một kho giả và có lúc giả mất mạng, nên phải chạy lần lượt, xong phần nào dọn kho phần ấy
+const hai = async () => { if (!phan || phan === 'dai') await chay(baiDai); K.docs.clear(); if (!phan || phan === 'toan') await chay(baiToan); K.docs.clear(); if (!phan || phan === 'chinh') await chay(chinh); };
 await Promise.all([hai(), ...(!phan || phan === 'tran' ? [[768, 1024], [390, 844], [1024, 768]].map((o) => chay(() => doTran(o))) : [])]);
 await dong(); p.xong('Viết vào vở'); process.exit();

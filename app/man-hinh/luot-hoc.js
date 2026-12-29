@@ -168,7 +168,7 @@ export async function manHoc(goc, { loai, idChang, idY }) {
         if (giai.length) loiGiai.replaceChildren(h('h2', {}, 'Lời giải'), h('ol.loi-giai', {}, giai));
       }
       if (nutGoi) nutGoi.remove();
-      nutChinh.disabled = false; nutChinh.textContent = vt + 1 < hang.length ? 'Câu tiếp' : y && y.viet ? 'Viết vào vở' : 'Xem kết quả';
+      nutChinh.disabled = false; nutChinh.textContent = vt + 1 < hang.length ? 'Câu tiếp' : y && y.viet ? (y.viet.toan ? 'Làm bài vào vở' : 'Viết vào vở') : 'Xem kết quả';
       ve();
       if (loiGiai.firstChild) loiGiai.scrollIntoView({ block: 'nearest' });
     }
@@ -191,7 +191,7 @@ export async function manHoc(goc, { loai, idChang, idY }) {
     giang = manViet(goc, { nd, y, kqCau, thoat: veNha, xong: (d, coAnh) => {
       giang = null; ghiXongY();
       const c = d.kq;
-      manKetQua(goc, { metDau: c.metDau, tieuDe: 'Em viết xong bài rồi', loiNhan: coAnh ? 'Bài đã nộp. Bố mẹ xem xong, lời nhận xét sẽ hiện ngay ở bản đồ.' : 'Em đưa vở cho bố mẹ xem nhé. Lời nhận xét sẽ hiện ngay ở bản đồ.',
+      manKetQua(goc, { metDau: c.metDau, tieuDe: `Em ${y.viet.toan ? 'làm' : 'viết'} xong bài rồi`, loiNhan: coAnh ? 'Bài đã nộp. Bố mẹ xem xong, lời nhận xét sẽ hiện ngay ở bản đồ.' : 'Em đưa vở cho bố mẹ xem nhé. Lời nhận xét sẽ hiện ngay ở bản đồ.',
         dung: c.cau ? [c.dung, c.cau, 'đúng ngay lần đầu'] : null, xemLai: c.sai, nut: h('button.nut.lon', { type: 'button', onclick: veNha }, 'Về bản đồ') });
     } });
   }

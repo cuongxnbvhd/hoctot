@@ -11,11 +11,12 @@
 //   //  _|_  ~~         song song, vuông góc, đồng dạng (đặt giữa hai vế như dấu bằng)
 //   AB                  hai chữ hoa liền nhau là một đoạn thẳng, tính như một ẩn
 //   ~=                  gần bằng (đặt giữa hai vế)
+//   he(x + y = 5; x - y = 1)   hệ phương trình, có dấu ngoặc nhọn; luôn viết ~ ở đầu
 //   ?                   ô trống        'chữ'  chữ thường trong công thức
 //   ~ ở đầu             "đây không phải đẳng thức luôn đúng", công cụ soát lỗi sẽ bỏ qua
 
 const SO_SANH = ['!=', '<=', '>=', '=>', '//', '_|_', '~~', '~=', '=', '<', '>'];
-const HAM = ['ucln', 'bcnn', 'sqrt'];
+const HAM = ['ucln', 'bcnn', 'sqrt', 'he'];
 
 function tachTu(s) {
   const kq = [];
@@ -103,8 +104,8 @@ export function doc(chuoi) {
     if (n.k === 'so' || n.k === 'bien' || n.k === 'chu') return n;
     if (n.k === 'ham') {
       can('(');
-      const ds = [tong()];
-      while (la(';')) { i++; ds.push(tong()); }
+      const mot = n.v === 'he' ? quanHe : tong, ds = [mot()];
+      while (la(';')) { i++; ds.push(mot()); }
       can(')');
       return { k: 'ham', v: n.v, ds };
     }
@@ -146,7 +147,8 @@ function ve(n) {
       ? `<span class="ct-ngoac">${ve(n.a)}</span>`
       : `<span>(</span>${ve(n.a)}<span>)</span>`;
     case 'tri': return `<span class="ct-tri">${ve(n.a)}</span>`;
-    case 'ham': return n.v === 'sqrt'
+    case 'ham': if (n.v === 'he') return `<span class="ct-he"><svg viewBox="0 0 12 60" preserveAspectRatio="none"><path d="M10 2C3 2 8 28 2 30C8 32 3 58 10 58"/></svg><span>${n.ds.map((x) => `<span>${ve(x)}</span>`).join('')}</span></span>`;
+      return n.v === 'sqrt'
       ? `<span class="ct-can">${ve(n.ds[0])}</span>`
       : `<span class="ct-chu">${n.v === 'ucln' ? 'ƯCLN' : 'BCNN'}(</span>${n.ds.map(ve).join('<span>;&nbsp;</span>')}<span>)</span>`;
     case 'qh': return n.ve.map((v, i) => (i ? `<span class="ct-dau ct-qh">${DAU[n.dau[i - 1]]}</span>` : '') + ve(v)).join('');

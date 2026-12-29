@@ -1,6 +1,7 @@
 // VIẾT VÀO VỞ, sau các câu hỏi của một ý có "viet".
 //   Một đoạn:    chọn phe -> ghép câu mở đầu -> viết tay -> tự soát -> chụp trang vở.
 //   Bài dài (viet.phan): chọn đề -> đọc bài mẫu của đề khác -> chọn ý, ghi dàn ý -> viết từng đoạn -> tự soát -> chụp các trang.
+//   Bài Toán (viet.toan): như bài dài một đoạn, app tự đưa đề em ít gặp nhất, không chọn ý, không dàn ý.
 // Đang ở bước nào đều được lưu lại, vì iPad cũ có thể tắt app lúc mở máy ảnh, và em có thể nghỉ giữa chừng.
 import { h, chu, hinh, hopHoi } from '../dom.js';
 import { saoLa } from '../nhan-vat.js';
@@ -14,7 +15,7 @@ import { moAnh } from './nhan-xet.js';
 import GHEP from '../dang-cau/ghep-cau.js';
 import { cauGhep } from '../cau-chu.js';
 
-const BUOC = { chon: 'Chọn ý', ghep: 'Ghép câu', vo: 'Viết vào vở', soat: 'Tự soát bài', chup: 'Chụp trang vở' }, BUOC_DAI = { chon: 'Chọn đề', doc: 'Đọc bài mẫu', dany: 'Dàn ý', doan: 'Viết từng đoạn', soat: 'Tự soát bài', chup: 'Chụp trang vở' };
+const BUOC = { chon: 'Chọn ý', ghep: 'Ghép câu', vo: 'Viết vào vở', soat: 'Tự soát bài', chup: 'Chụp trang vở' }, BUOC_DAI = { chon: 'Chọn đề', doc: 'Đọc bài mẫu', dany: 'Dàn ý', doan: 'Viết từng đoạn', soat: 'Tự soát bài', chup: 'Chụp trang vở' }, BUOC_TOAN = { doc: 'Xem bài mẫu', doan: 'Giải vào vở', soat: 'Dò lại bài', chup: 'Chụp trang vở' };
 const TRANG = 6;      // bài dài chụp được nhiều nhất chừng này trang
 // Ba câu hỏi lúc chọn ý, bài nào không phải nêu ý kiến thì ghi lại ở "hoi"
 const HOI = ['Em chọn ý nào? Chọn ý nào cũng được, miễn là nói được vì sao.', 'Vì sao em nghĩ thế? Em nói to lí do lên, rồi chọn.', 'Em có lí do khác'];
@@ -35,7 +36,7 @@ function moBai(ma, v, kq) {
 export function manViet(goc, { nd, y, kqCau, thoat, xong }) {
   const v = y.viet, hoi = v.hoi || HOI, ma = `${nd.id}/${y.id}`;
   moBai(ma, v, kqCau);
-  const dai = !!phanCua(v), BC = dai ? BUOC_DAI : BUOC, tenBuoc = Object.keys(BC);
+  const dai = !!phanCua(v), BC = v.toan ? BUOC_TOAN : dai ? BUOC_DAI : BUOC, tenBuoc = Object.keys(BC);
   const d = kho().viet.do, de = () => v.de[d.de], phe = () => de().phe[d.phe], li = () => phe().li[d.li], phan = () => phanCua(v, de());
   let luc = 0, nhac, chan;
   luu();
@@ -44,9 +45,9 @@ export function manViet(goc, { nd, y, kqCau, thoat, xong }) {
   const noi = (lop, ...con) => { nhac.className = 'phan-hoi ' + lop; chan.className = 'chan-bai ' + lop; nhac.replaceChildren(...con); };
   const nut = (ten, lam, tt) => h('button.nut.lon', { type: 'button', onclick: lam, ...tt }, ten);
   const phu = (ten, lam, h1) => h('button.nut-phu', { type: 'button', onclick: lam }, h1 ? hinh(h1) : null, ten);
-  const baiTho = () => (!de().doc ? null : dai ? h('details.doc-lai', {}, h('summary', {}, 'Đọc lại bài'), chu('p.bai-tho', chuBai(y, de()))) : chu('p.bai-tho', chuBai(y, de())));
+  const baiTho = () => (!de().doc ? null : v.toan ? chu('p.de-toan', de().doc) : dai ? h('details.doc-lai', {}, h('summary', {}, 'Đọc lại bài'), chu('p.bai-tho', chuBai(y, de()))) : chu('p.bai-tho', chuBai(y, de())));
   const moVo = () => (d.tiep ? h('p.cau-mo', {}, 'Em viết tiếp bài hôm trước. Mở lại trang vở ấy, để bên cạnh mà nhìn.') : null);
-  const nghi = () => hopHoi('Nghỉ một lát?', 'Bài đang viết được giữ nguyên. Lần sau em vào là làm tiếp từ đúng chỗ này.', [['Nghỉ', thoat, true], ['Viết tiếp']]);
+  const nghi = () => hopHoi('Nghỉ một lát?', 'Bài đang làm được giữ nguyên. Lần sau em vào là làm tiếp từ đúng chỗ này.', [['Nghỉ', thoat, true], ['Làm tiếp']]);
   // Khung chung của năm bước: sao la hỏi ở trên, việc phải làm ở giữa, nút ở chân
   function man(hoi, than, { dang = 'noi', dong, cacNut }) {
     const i = tenBuoc.indexOf(d.buoc);
@@ -63,11 +64,12 @@ export function manViet(goc, { nd, y, kqCau, thoat, xong }) {
     if (v.mau_doc) return { ten: v.mau_doc.ten, doan: v.mau_doc.doan.map((x) => (Array.isArray(x) ? chu(`p.${x[0]}`, x[1]) : chu('p', x))) };
     const i = (d.de + 1) % v.de.length, k = v.de[i], p = k.phe[i === d.de ? (d.phe + 1) % k.phe.length : 0];
     if (p === phe()) return null;
+    if (v.toan) return { ten: k.hoi, doan: [chu('p.de-toan', k.doc), veHinh({ loai: 'vo', dong: p.mau[0], nhan: phanCua(v, k)[0].khung.map((q) => q.ten) })] };
     const lien = !!v.muc[0].diem;      // bài văn thì nối thành đoạn; dàn ý, văn bản thì để từng dòng
     return { ten: k.hoi, doan: phanCua(v, k).map((q, a) => h('div', {}, lien ? h('span.phu', {}, q.ten) : null, lien ? chu('p', p.mau[a].join(' ')) : p.mau[a].map((x, b) => chu('p', phanCua(v, k).length === 1 ? `**${q.khung[b].ten}:** ${x}` : x)))) };
   }
   const sauDoc = () => ((phe().li || []).length || phan().some((p) => p.nhap) ? 'dany' : 'doan');
-  const doiDuoc = () => !d.lai || de().phe.length > 1;
+  const doiDuoc = () => !v.toan && (!d.lai || de().phe.length > 1);
   const chonLai = () => { delete d.li; delete d.xong; delete d.doan; if (de().phe.length > 1) delete d.phe; else if (!d.lai) { delete d.phe; delete d.de; } di('chon'); };
   function moMau() {
     const m = mau(), dong = () => nen.remove(), nen = h('div.nen-mo', { onclick: (e) => { if (e.target === nen) dong(); } }, h('section.tam', { role: 'dialog', 'aria-label': 'Bài mẫu' }, h('header', {}, h('div', {}, h('p.phu', {}, 'Bài mẫu, đề khác'), h('h2', {}, m.ten)), h('button.nut-tron', { type: 'button', 'aria-label': 'Đóng', onclick: dong }, hinh('dong'))), h('div.bai-doc-mau', {}, m.doan)));
@@ -80,6 +82,7 @@ export function manViet(goc, { nd, y, kqCau, thoat, xong }) {
       const chon = (de1, ds, k, lui) => man(de1, [lui ? baiTho() : null, h('div.cac-lua.dai', {}, ds.map(([ten, i]) => h('button.lua', { type: 'button', onclick: () => { d[k] = i; luu(); buoc.chon(); } }, ten)))],
         { dang: 'nghi', dong: k !== 'de' ? de().hoi : dai ? 'Hôm nay em viết một bài dài, từng đoạn một' : `Hôm nay em viết ${v.khung.length} câu`, cacNut: lui && !(d.lai && lui === 'de') ? [phu('Chọn lại', () => { delete d[lui]; luu(); buoc.chon(); }, 'lui')] : [] });
       const lan = (i) => kho().viet.bai.filter((b) => b.y === ma && b.de === i).length;
+      if (v.toan && d.de === undefined) d.de = [...v.de.keys()].sort((a, b) => lan(a) - lan(b))[0];
       if (d.de === undefined) return chon('Em muốn viết về chuyện gì?', v.de.map((x, i) => [x.hoi, i]).sort((a, b) => lan(a[1]) - lan(b[1])), 'de');
       if (d.phe === undefined && de().phe.length === 1) d.phe = 0;
       if (d.phe === undefined) return chon(hoi[0], de().phe.map((x, i) => [x.ten, i]), 'phe', 'de');
@@ -106,8 +109,8 @@ export function manViet(goc, { nd, y, kqCau, thoat, xong }) {
     // Đọc trọn một bài mẫu, đề khác đề em chọn, rồi mới viết
     doc() {
       luc = Date.now();
-      man('Trước khi viết, em đọc trọn một bài mẫu nhé.', [h('p.cau-mo', {}, h('span.phu', {}, 'Bài mẫu này làm đề khác:'), h('b', {}, mau().ten)), h('div.bai-doc-mau', {}, mau().doan)],
-        { dong: de().hoi, cacNut: [doiDuoc() ? phu('Chọn lại', chonLai, 'lui') : null, h('span.day'), nut('Em đọc xong rồi', () => di(sauDoc()))] });
+      man(v.toan ? 'Trước khi làm, em xem kĩ một bài giải mẫu nhé. Bài mẫu trình bày thế nào thì lát nữa em trình bày như thế.' : 'Trước khi viết, em đọc trọn một bài mẫu nhé.', [h('p.cau-mo', {}, h('span.phu', {}, 'Bài mẫu này làm đề khác:'), h('b', {}, mau().ten)), h('div.bai-doc-mau', {}, mau().doan)],
+        { dong: de().hoi, cacNut: [doiDuoc() ? phu('Chọn lại', chonLai, 'lui') : null, h('span.day'), nut(v.toan ? 'Em xem xong rồi' : 'Em đọc xong rồi', () => di(sauDoc()))] });
     },
     // Dàn ý: chọn ý trong kho (có ý lạc) trước, đủ ý rồi mới hiện cả dàn ý để ghi ra nháp
     dany() {
@@ -129,12 +132,12 @@ export function manViet(goc, { nd, y, kqCau, thoat, xong }) {
       let k = 0; luc = Date.now();
       const bi = goi.length ? phu('Em bí quá', () => { cacGoi.append(chu('li', goi[k++])); if (k >= goi.length) bi.disabled = true; cacGoi.lastChild.scrollIntoView({ block: 'nearest' }); }, 'den') : null;
       const sang = (i) => { d.doan = i; luu(); buoc.doan(); };
-      man(cac.length > 1 ? `${p.ten}${y1 ? `: ${y1.c}` : ''}` : 'Em viết vào vở nhé. Xong thì quay lại đây.', [
+      man(cac.length > 1 ? `${p.ten}${y1 ? `: ${y1.c}` : ''}` : v.toan ? 'Em giải bài này vào vở nhé. Xong thì quay lại đây.' : 'Em viết vào vở nhé. Xong thì quay lại đây.', [
         cu ? h('p.cau-mo', {}, h('span.phu', {}, 'Bố mẹ dặn:'), h('b', {}, cu.nx.loi)) : moVo(),
         cac.length > 1 ? h('div.cac-phan' + (cac.length > 5 ? '.ba' : ''), {}, cac.map((x, i) => h('button' + (i === n ? '.dang' : xongRoi[i] ? '.xong' : ''), { type: 'button', 'aria-current': i === n ? 'step' : null, onclick: () => sang(i) }, h('span.o', {}, xongRoi[i] ? hinh('tich') : String(i + 1)), x.ten))) : null,
         cac.length === 1 && d.li && d.li.length ? h('p.cau-mo', {}, h('span.phu', {}, 'Ý em chọn:'), h('b', {}, d.li.map((i) => phe().li[i].c).join('; '))) : null,
-        baiTho(), h('ol.khung-viet', {}, p.khung.map((x) => h('li', {}, h('b.nhan-y', {}, x.ten), h('div', {}, chu('p', x.viec), x.dau ? h('p.phu', {}, `Mở đầu bằng: ${x.dau}`) : null)))), cacGoi],
-      { dong: de().hoi, cacNut: [bi, nutMau(), phu('Để mai viết tiếp', thoat), h('span.day'), nut(cac.length > 1 ? 'Xong đoạn này' : 'Em viết xong rồi', () => {
+        baiTho(), h('ol.khung-viet', {}, p.khung.map((x) => h('li', {}, h('b.nhan-y', {}, x.ten), h('div', {}, chu('p', x.viec), x.dau ? chu('p.phu', `Mở đầu bằng: ${x.dau}`) : null)))), cacGoi],
+      { dong: de().hoi, cacNut: [bi, nutMau(), phu(v.toan ? 'Để mai làm tiếp' : 'Để mai viết tiếp', thoat), h('span.day'), nut(cac.length > 1 ? 'Xong đoạn này' : v.toan ? 'Em làm xong rồi' : 'Em viết xong rồi', () => {
         xongRoi[n] = true; luc = 0;
         const con = [...cac.keys()].map((i) => (n + 1 + i) % cac.length).find((i) => !xongRoi[i]);
         if (con === undefined) di('soat'); else sang(con);
@@ -148,7 +151,7 @@ export function manViet(goc, { nd, y, kqCau, thoat, xong }) {
       const cu = d.lai && kho().viet.bai.find((b) => b.id === d.lai);
       man('Em viết vào vở nhé. Xong thì quay lại đây.', [
         baiTho(), moVo(), cu ? h('p.cau-mo', {}, h('span.phu', {}, 'Bố mẹ dặn:'), h('b', {}, cu.nx.loi)) : null, d.cau ? h('p.cau-mo', {}, h('span.phu', {}, 'Câu em vừa ghép, chép vào vở được luôn:'), h('b', {}, d.cau)) : null,
-        h('ol.khung-viet', {}, v.khung.map((x) => h('li', {}, h('b.nhan-y', {}, x.ten), h('div', {}, chu('p', x.viec), x.dau ? h('p.phu', {}, `Mở đầu bằng: ${x.dau}`) : null)))), cacGoi],
+        h('ol.khung-viet', {}, v.khung.map((x) => h('li', {}, h('b.nhan-y', {}, x.ten), h('div', {}, chu('p', x.viec), x.dau ? chu('p.phu', `Mở đầu bằng: ${x.dau}`) : null)))), cacGoi],
       { dong: de().hoi, cacNut: [bi, h('span.day'), nut('Em viết xong rồi', () => { luc = 0; di('soat'); })] });
     },
     soat() {
@@ -156,7 +159,7 @@ export function manViet(goc, { nd, y, kqCau, thoat, xong }) {
       if (d.soatXong) return di('chup');
       let daNhac = false;
       const o = (x, i) => { const e = h('button.o-soat', { type: 'button', 'aria-pressed': String(!!d.soat[i]), onclick: () => { d.soat[i] = !d.soat[i]; luu(); e.setAttribute('aria-pressed', String(d.soat[i])); } }, h('span.o-tich', {}, hinh('tich')), chu('span', x)); return e; };
-      man('Em đọc to cả bài lên một lượt, rồi chạm vào dòng nào em đã làm được.', h('div.cac-soat', {}, v.soat.map(o)), { dang: 'nghi', dong: 'Người viết giỏi nào cũng đọc lại bài mình', cacNut: [h('span.day'), nut('Soát xong', () => {
+      man(v.toan ? 'Em dò lại từng dòng trong vở, rồi chạm vào việc nào em đã làm.' : 'Em đọc to cả bài lên một lượt, rồi chạm vào dòng nào em đã làm được.', h('div.cac-soat', {}, v.soat.map(o)), { dang: 'nghi', dong: v.toan ? 'Dò lại một lượt là giữ được nhiều điểm nhất' : 'Người viết giỏi nào cũng đọc lại bài mình', cacNut: [h('span.day'), nut('Soát xong', () => {
         if (!daNhac && v.soat.some((_, i) => !d.soat[i])) { daNhac = true; return noi('nhac', h('p', {}, 'Còn dòng chưa đánh dấu. Em sửa ngay trong vở đi, gạch rồi viết lại cũng được. Sửa xong thì chạm "Soát xong" lần nữa.')); }
         d.soatXong = true; luu(); buoc.soat();
       })] });

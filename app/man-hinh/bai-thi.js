@@ -45,6 +45,7 @@ function saiO({ cau, nho }, r) {
   if (cau.dang === 'chon') return r.vi;
   if (cau.dang === 'go-chu') return `Em viết “${nho.trim()}”, còn đáp án là **${cau.dap[0]}**.`;
   if (cau.dang === 'dien-khung') return `Em điền đúng ${nho.o.filter((x, i) => x === cau.dap[i]).length} trên ${cau.dap.length} chỗ trống.`;
+  if (cau.dang === 'dung-sai') return `Em làm đúng ${nho.filter((x, i) => x === cau.cac_y[i].dung).length} trên ${cau.cac_y.length} ý, câu này phải đúng cả ${cau.cac_y.length} ý mới có điểm.`;
   if (cau.dang === 'xep-chu') return `Em xếp thành “${nho.xep.map((i) => cau.tu[i]).join('')}”.`;
   if (cau.trong_cau) return (cau.vi || [])[nho] || `Em chọn chỗ ${'ABCDE'[nho]}, còn chỗ sai là ${'ABCDE'[cau.sai]}.`;
   if (cau.dang === 'tim-loi') return `Em chọn dòng ${nho + 1}, còn dòng sai là dòng ${cau.sai + 1}.`;

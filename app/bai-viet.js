@@ -47,6 +47,7 @@ const maTrang = (b, i) => (i ? `${b.id}-${i}` : b.id);
 export const khoaDo = (d) => (d && (d.anh === true ? ['do'] : d.anh)) || [];      // ảnh của bài đang viết dở
 // Điểm của bài dài, null nếu bài không chấm điểm
 export const diemBai = (viet, dat) => (viet.muc[0].diem ? viet.muc.reduce((x, m, i) => x + m.diem * Number(dat[i] || 0), 0) : null);
+export const tongDiem = (viet) => viet.muc.reduce((x, m) => x + (m.diem || 0), 0);      // bài văn 4 điểm, bài Toán tuỳ bài
 export const nhanXet = (b) => b.nx || cham[b.id] || null;
 export const baiCua = (y) => kho().viet.bai.filter((b) => b.y === y).reverse();
 export const baiCho = () => kho().viet.bai.filter((b) => !nhanXet(b));
@@ -110,8 +111,8 @@ export function suaXong(b) { b.xem = 'xong'; kho().met += MET_VIET.sua; homNay()
 //   dat: [true, false, ...] theo từng mục chấm;  chu: 0 đọc được hết, 1 phải đoán vài chữ, 2 phải đoán nhiều;  lai: bảo viết lại cả bài, chưa chấm mục nào cũng được
 export function soanLoi(viet, dat, chu, lai) {
   const uu = viet.uu_tien || viet.muc.map((_, i) => i), tim = (...ds) => ds.map((x) => uu.find((i) => dat[i] === x)).find((i) => i !== undefined), k = tim(true, 0.5), s = tim(false, 0.5);
-  return [k === undefined ? (lai ? '' : 'Con đã chịu khó viết, thế là tốt rồi.') : viet.muc[k].khen, s === undefined ? (lai ? '' : 'Bài này đủ ý rồi, lần sau con viết như thế nhé.') : viet.muc[s].sua,
-    chu === 2 ? (lai ? 'Chữ bài này khó đọc quá.' : 'Con chép lại hai dòng khó đọc nhất cho rõ.') : chu === 0 ? 'Chữ con dễ đọc.' : '', lai ? `Con viết lại cả bài này nhé, viết chậm thôi, đủ từng ${viet.khung ? 'câu' : 'phần'} trong khung.` : ''].filter(Boolean).join(' ');
+  return [k === undefined ? (lai ? '' : `Con đã chịu khó ${viet.toan ? 'làm' : 'viết'}, thế là tốt rồi.`) : viet.muc[k].khen, s === undefined ? (lai ? '' : viet.toan ? 'Bài này làm trọn vẹn rồi, lần sau con cứ trình bày như thế nhé.' : 'Bài này đủ ý rồi, lần sau con viết như thế nhé.') : viet.muc[s].sua,
+    chu === 2 ? (lai ? 'Chữ bài này khó đọc quá.' : 'Con chép lại hai dòng khó đọc nhất cho rõ.') : chu === 0 ? 'Chữ con dễ đọc.' : '', lai && viet.toan ? 'Con làm lại cả bài này vào vở nhé, đừng nhìn bài cũ, viết đủ từng bước.' : lai ? `Con viết lại cả bài này nhé, viết chậm thôi, đủ từng ${viet.khung ? 'câu' : 'phần'} trong khung.` : ''].filter(Boolean).join(' ');
 }
 
 export function khoiDongBaiViet() {

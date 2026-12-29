@@ -13,8 +13,12 @@ export const tranhNui = (m, dang = false) => h('span.tranh-nui', { html: nuiNho(
 // Hàng thẻ môn. Mới có một môn thì vẫn hiện một thẻ, thêm môn thì thêm thẻ
 export const theMon = (dang, chon) => h('div.the-mon', {}, cacMon().map((x) => h('button', { type: 'button', 'aria-pressed': String(x === dang), onclick: () => chon(x) }, x.ten)));
 
+// Môn nào có cả núi lớp 9 thì chia hai nhóm, mỗi nhóm một nút. Mở tấm ra là đúng nhóm của núi đang leo
+const laLop9 = (x) => x.chang[0].lop > 8;
+const NHOM = [['Lớp 6 đến 8', false], ['Lớp 9', true]];
+
 export function moChonNui(m, chon) {
-  let mon = m.mon;
+  let mon = m.mon, lop9 = laLop9(m);
   const dong = () => nen.remove();
   const than = h('div.day-nui', {});
   const tam = h('section.tam.tam-nui', { role: 'dialog', 'aria-label': 'Chọn núi để leo' });
@@ -24,13 +28,16 @@ export function moChonNui(m, chon) {
     const nhan = x === m ? ['dang', 'Đang leo'] : xong === n ? ['xong', 'Đã xong'] : baiDoi(x).length ? ['doi', `${baiDoi(x).length} bài đợi em`] : null;
     return h('button.the-nui' + (x === m ? '.dang' : ''), { type: 'button', onclick: () => { dong(); chon(x); } },
       tranhNui(x, x === m),
-      h('b', {}, x.ten), h('span.lop-nui', {}, h('span.phu', {}, dau === cuoi ? `Lớp ${dau}` : `Lớp ${dau} đến ${cuoi}`), nhan ? h('span.nhan-nui.' + nhan[0], {}, nhan[1]) : null),
+      h('b', {}, x.ten), h('span.lop-nui', {}, h('span.phu', {}, x.chuong || (dau === cuoi ? `Lớp ${dau}` : `Lớp ${dau} đến ${cuoi}`)), nhan ? h('span.nhan-nui.' + nhan[0], {}, nhan[1]) : null),
       h('span.so-nui', {}, h('span', {}, `${xong}/${n} chặng`), h('span', {}, hinhMau('sao'), `${demSao(x)}/${n * 3}`)));
   };
   const ve = () => {
+    const cua = mach.filter((x) => x.mon === mon), hai = cua.some(laLop9) && !cua.every(laLop9), ds = hai ? cua.filter((x) => laLop9(x) === lop9) : cua;
+    let ki = 0;
     tam.replaceChildren(h('header', {}, h('h2', {}, 'Chọn núi để leo'), h('button.nut-tron', { type: 'button', 'aria-label': 'Đóng', onclick: dong }, hinh('dong'))),
-      ...(cacMon().length > 1 ? [theMon(mon, (x) => { mon = x; ve(); })] : []), than);
-    than.replaceChildren(...mach.filter((x) => x.mon === mon).map(the)); than.scrollTop = 0;
+      ...(cacMon().length > 1 ? [theMon(mon, (x) => { mon = x; lop9 = x === m.mon && laLop9(m); ve(); })] : []),
+      ...(hai ? [h('div.nhom-lop', { role: 'group', 'aria-label': 'Chọn lớp' }, NHOM.map(([ten, k]) => h('button', { type: 'button', 'aria-pressed': String(k === lop9), onclick: () => { lop9 = k; ve(); } }, ten)))] : []), than);
+    than.replaceChildren(...ds.flatMap((x) => (x.ki && x.ki !== ki ? [h('h3.hoc-ki', {}, `Học kì ${ki = x.ki}`), the(x)] : [the(x)]))); than.scrollTop = 0;
     tam.classList.toggle('it', cacMon().length < 2 && mach.length < 3);
   };
   ve();

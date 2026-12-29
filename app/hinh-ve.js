@@ -6,6 +6,7 @@
 //   {loai:"phang", diem:{...}, doan:"ABCA"}    hình phẳng: điểm, đoạn, góc, xem hinh-phang.js
 //   {loai:"cot", ten:["Tổ 1","Tổ 2"], so:["12","9"], den:15, buoc:3}    biểu đồ cột; còn doan, quat, tranh, vat, xem bieu-do.js
 //   {loai:"vo", dong:["Em nghĩ...","Lí do là..."], nhan:["Ý","Lí"], sang:[1]}    trang vở;  {loai:"cau", manh:[["Em ở nhà","ý kiến"],["vì"]]}    câu tách phần
+//       dung:[{x:"2", nhan:"$~x = 2$"}]: đường thẳng dựng đứng
 //       buoc:[1,10]: mỗi ô là mấy đơn vị trên hai trục; ben: nhãn nằm phía nào (tren, duoi, trai, phai)
 import { h, chu } from './dom.js';
 import { tinh } from './cong-thuc.js';
@@ -45,14 +46,17 @@ const LOAI = {
       const b = tri(k, 0), a = tri(k, 1) - b;
       let [t, s] = [k.tu ?? x0 - bx / 2, x1 + bx / 2];
       if (a) { const [u, v] = [(y0 - by / 2 - b) / a, (y1 + by / 2 - b) / a].sort((p, q) => p - q); t = Math.max(t, u); s = Math.min(s, v); }
-      ve += net('duong d' + i, X(t), Y(a * t + b), X(s), Y(a * s + b));
+      ve += net('duong d' + i + (k.dut ? ' dut' : ''), X(t), Y(a * t + b), X(s), Y(a * s + b));
     });
+    const dung = (d.dung || []).map((k) => ({ ...k, x: so(k.x) }));
+    dung.forEach((k, i) => { ve += net('duong d' + ((d.duong || []).length + i), X(k.x), Y(y0) + 14, X(k.x), Y(y1) - 14); });
     const diem = (d.diem || []).map((p) => ({ ...p, x: so(p.x), y: so(p.y) }));
     diem.forEach((p) => { if (p.giong) ve += net('giong', X(p.x), Y(0), X(p.x), Y(p.y)) + net('giong', X(0), Y(p.y), X(p.x), Y(p.y)); });
     diem.forEach((p) => { ve += `<circle cx="${X(p.x)}" cy="${Y(p.y)}" r="7"/>`; });
     const nhan = (x, y, t, ben, lop = '') => t && chu(`span.hv-ten.${ben}${lop}`, t, { style: `left:${X(x) / rong * 100}%;top:${Y(y) / cao * 100}%` });
     return h('div.hv-toado', { style: `--rong:${rong / 40};--cao:${cao / 40};aspect-ratio:${rong}/${cao}` }, h('div', { html: `<svg viewBox="0 0 ${rong} ${cao}">${ve}</svg>` }),
-      diem.map((p) => nhan(p.x, p.y, p.nhan, p.ben || 'phai')), (d.duong || []).map((k, i) => nhan(k.tai ?? x1, tri(k, k.tai ?? x1), k.nhan, k.ben || (tri(k, 1) > tri(k, 0) ? 'duoi' : 'phai'), '.d' + i)      /* đường đi lên thì nhãn nằm dưới, khỏi đè lên đường */));
+      diem.map((p) => nhan(p.x, p.y, p.nhan, p.ben || 'phai')), (d.duong || []).map((k, i) => nhan(k.tai ?? x1, tri(k, k.tai ?? x1), k.nhan, k.ben || (tri(k, 1) > tri(k, 0) ? 'duoi' : 'phai'), '.d' + i)      /* đường đi lên thì nhãn nằm dưới, khỏi đè lên đường */),
+      dung.map((k, i) => nhan(k.x, k.tai ?? y1, k.nhan, k.ben || 'phai', '.d' + ((d.duong || []).length + i))));
   },
 };
 // Môn Văn. cau: một câu tách ra từng phần, phần nào có tên thì ghi tên ở dưới, phần không tên là chữ nối

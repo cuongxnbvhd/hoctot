@@ -72,9 +72,9 @@ export const phanCua = (viet, de = viet.de[0]) => de.phan || viet.phan || null;
 // Việc nên làm tiếp trong một mạch
 export async function viecTiep(m) {
   const { do: dangDo, gac } = kho().viet, dang = [dangDo, ...Object.values(gac || {})].find((d) => d && m.chang.some((c) => c.id === d.y.split('/')[0])), cd = dang && m.chang.find((c) => c.id === dang.y.split('/')[0]);
-  if (cd) { const y = (await taiChang(cd.id)).y.find((k) => k.id === dang.y.split('/')[1]); if (y) return { loai: 'y', chang: cd, y, ten: 'Viết tiếp bài đang dở', phut: 8, viec: 'Làm tiếp từ chỗ vừa nghỉ' }; }
+  if (cd) { const y = (await taiChang(cd.id)).y.find((k) => k.id === dang.y.split('/')[1]); if (y) return { loai: 'y', chang: cd, y, ten: `${y.viet.toan ? 'Làm' : 'Viết'} tiếp bài đang dở`, phut: 8, viec: 'Làm tiếp từ chỗ vừa nghỉ' }; }
   const lai = kho().viet.bai.find((b) => b.nx && b.nx.lai && b.xem !== 'xong' && m.chang.some((c) => c.id === b.y.split('/')[0]));
-  if (lai) { const [id, k] = lai.y.split('/'), chang = m.chang.find((c) => c.id === id), y = (await taiChang(id)).y.find((x) => x.id === k); if (y) return { loai: 'y', chang, y, lai, ten: 'Viết lại bài bố mẹ dặn', phut: 10, viec: y.viet.de[lai.de].hoi.replace(/[.?]$/, '') }; }
+  if (lai) { const [id, k] = lai.y.split('/'), chang = m.chang.find((c) => c.id === id), y = (await taiChang(id)).y.find((x) => x.id === k); if (y) return { loai: 'y', chang, y, lai, ten: `${y.viet.toan ? 'Làm' : 'Viết'} lại bài bố mẹ dặn`, phut: 10, viec: y.viet.de[lai.de].hoi.replace(/[.?]$/, '') }; }
   for (const c of m.chang) {
     const t = tinhTrang(c.id);
     if (t.sao > 0) continue;

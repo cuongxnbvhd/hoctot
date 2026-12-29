@@ -14,6 +14,7 @@
 //   ~=                  gần bằng (đặt giữa hai vế)
 //   he(x + y = 5; x - y = 1)   hệ phương trình, có dấu ngoặc nhọn; luôn viết ~ ở đầu
 //   Omega  tap(1; 2; ...)  không gian mẫu Ω, tập hợp { 1; 2; … }     [150; 155)  nửa khoảng     (1, S)  kết quả của phép thử hai bước
+//   x_1  x_2            chữ có số nhỏ ở dưới, như hai nghiệm x₁, x₂     delta  phay(delta)  phay(b)   Δ, Δ′, b′
 //   ?                   ô trống        'chữ'  chữ thường trong công thức
 //   ~ ở đầu             "đây không phải đẳng thức luôn đúng", công cụ soát lỗi sẽ bỏ qua
 
@@ -28,6 +29,8 @@ function tachTu(s) {
     const c = s[i];
     const con = s.slice(i);
     if (con.startsWith('Omega')) { kq.push({ k: 'bien', v: 'Ω' }); i += 5; continue; }
+    const bacHai = /^(?:([a-z])_(\d)|delta|phay\((b|delta)\))/.exec(con);
+    if (bacHai) { const [het, chu, so, p] = bacHai; kq.push({ k: 'bien', v: chu ? `${chu}_${so}` : p === 'b' ? 'b′' : p ? 'Δ′' : 'Δ' }); i += het.length; continue; }
     if (con.startsWith('...')) { kq.push({ k: 'chu', v: '…' }); i += 3; continue; }
     if ('[,'.includes(c)) { kq.push({ k: 'dau', v: c }); i++; continue; }
     if (/\s/.test(c)) { i++; continue; }
@@ -138,6 +141,7 @@ const coPhanSo = (n) => !!n && (n.k === 'ps' || ['a', 'b'].some((x) => coPhanSo(
 // Mỗi thành phần là một thẻ nằm phẳng cạnh nhau, để lúc giảng bài hiện dần từng mẩu.
 function ve(n) {
   if (!n) return '';
+  if (n.k === 'bien' && /[_Δ′]/.test(n.v)) { const [t, so] = n.v.split('_'); return t[0] === 'Δ' ? `<span>${t}</span>` : so ? `<span class="ct-lien"><i>${t}</i><sub>${so}</sub></span>` : `<span><i>${t[0]}</i>′</span>`; }
   switch (n.k) {
     case 'so': return `<span>${n.v}</span>`;
     case 'bien': { const [loai, ten] = n.v.split(' '); return !ten ? `<i>${n.v}</i>` : loai === 'tg' ? `<span>Δ</span><i>${ten}</i>` : `<span class="ct-goc"><i>${ten}</i><svg viewBox="0 0 20 6" preserveAspectRatio="none"><path d="M1 6L10 1L19 6"/></svg></span>`; }

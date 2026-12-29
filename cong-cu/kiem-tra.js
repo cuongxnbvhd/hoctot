@@ -447,6 +447,8 @@ export function soat(chi = []) {
       ma.add(q.id);
       if (![1, 2, 3].includes(q.muc)) loi.add(`${mq}: "muc" phải là 1 (dễ), 2 (vừa) hoặc 3 (nâng cao)`);
       if (!q.tham && !(q.khac || []).length) loi.add(`${mq}: chưa có "khac" (câu thay cùng độ khó) mà cũng không đổi số được`);
+      const phay = /\{tron\([^{}]*;\s*[1-9]\d*\)\}/.exec(JSON.stringify([q, ...(q.khac || [])].map((k) => [k.de, k.goi_y, k.giai])));
+      if (phay) loi.add(`${mq}: ${phay[0]} hiện ra dạng phân số, muốn ra số thập phân thì viết {,${phay[0].slice(1)}`);
       (q.khac || []).forEach((k, i) => truong(k, TRUONG.cau.filter((t) => !['id', 'dang', 'muc', 'khac'].includes(t)).concat(TRUONG[q.dang] || []), `${mq} bản ${i + 2}`));
       truong(q, TRUONG.cau.concat(TRUONG[q.dang] || []), mq);
       const ban = cacBan(q), giong = ban.map((b) => JSON.stringify(NOI_DUNG_CAU.map((t) => b[t])));

@@ -119,7 +119,7 @@ node cong-cu/thu/thi.mjs                    chỉ thử bài thi: ra đề, làm
 node cong-cu/thu/viet.mjs [chinh|dai|toan|tran]  chỉ thử phần viết vở: viết, chụp ảnh giả, nộp, chấm, viết lại; dai là bài nhiều đoạn, toan là bài giải Toán, tran là chữ có tràn không; hai phút
 node cong-cu/thu/sach.mjs                   chỉ thử trang sách của nhà mình và lời mời đọc, bằng kho giả và PDF giả; nửa phút
 node cong-cu/thu/chup.mjs pt1/a [--cau]     ảnh ghép mọi nhịp giảng, hoặc mọi câu hỏi kể cả câu thay
-node cong-cu/thu/web-that.mjs [pt1]         thử trang thật sau khi đẩy, tải trọn app như iPad mới nên mất tới 18 phút, chạy nền
+node cong-cu/thu/web-that.mjs [pt1]         thử trang thật sau khi đẩy, tải trọn app như iPad mới nên mất chừng 25 phút, chạy nền
 ```
 
 Riêng môn Tiếng Anh có thêm `soan-anh.mjs`, `trang-nghe.mjs`, `thu/ban-doc.mjs`, `thu/ra-de.mjs`, `thu/soat-phien-am.py`: cách gọi ở NUI-TIENG-ANH.md. `ban-doc` và `ra-de` dùng được cho cả Toán, Văn.

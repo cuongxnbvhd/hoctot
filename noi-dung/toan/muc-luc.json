@@ -223,6 +223,17 @@
         { "id": "ts6", "lop": 9, "ten": "Xác suất của biến cố", "file": "lop-9/ts6.json" },
         { "id": "ts7", "lop": 9, "ten": "Phép thử có hai bước", "file": "lop-9/ts7.json" }
       ]
+    },
+    {
+      "id": "noi-tiep",
+      "ten": "Tứ giác nội tiếp",
+      "dich": "Đỉnh Tứ giác nội tiếp",
+      "chuong": "Chương IX",
+      "ki": 2,
+      "chang": [
+        { "id": "nt1", "lop": 9, "ten": "Góc nội tiếp", "file": "lop-9/nt1.json" },
+        { "id": "nt2", "lop": 9, "ten": "Góc bằng nhau nhờ cung", "file": "lop-9/nt2.json" }
+      ]
     }
   ]
 }

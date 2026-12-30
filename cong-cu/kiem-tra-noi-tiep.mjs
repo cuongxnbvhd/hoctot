@@ -170,7 +170,7 @@ export function soatNoiTiep(c, loi) {
   }
   if (c.dang === 'chon') {
     const ds = [c.dung, ...c.nhieu.map(noiDung)];
-    if (c.hoi) { let g; try { g = tinhHoi(c.hoi); } catch (e) { loi(`"hoi": ${e.message}`); return false; } let du = true; ds.forEach((s, i) => { let v; try { v = hs.map((H) => bieuThuc(soCua(s), H)); } catch (e) { du = false; return; } if (v.every((x) => gan(x, g)) !== (i === 0)) loi(`lựa chọn "${s}" ${i ? 'cũng đúng' : `KHÔNG đúng, đáng lẽ ${g.toFixed(3)}`}`); }); return du; }
+    if (c.hoi) { let g; try { g = hs.map((H) => bieuThuc(c.hoi, H)); } catch (e) { loi(`"hoi": ${e.message}`); return false; } let du = true; ds.forEach((s, i) => { let v; try { v = hs.map((H) => bieuThuc(soCua(s), H)); } catch (e) { du = false; return; } if (v.every((x, k) => gan(x, g[k])) !== (i === 0)) loi(`lựa chọn "${s}" ${i ? 'cũng đúng' : `KHÔNG đúng, đáng lẽ ${g[0].toFixed(3)}`}`); }); return du; }
     const nguoc = /\*\*(?:sai|không)\*\*/i.test(c.de), liDo = /[Vv]ì sao|bằng chứng|[Cc]ần thêm|lí do|dựa vào|[Nn]hờ|nên (?:tìm|chứng minh)|nên nghĩ/.test(c.de);
     const v = ds.map((s) => { const k = khangDinh(s, hs); return k.length && !PHU_DINH.test(s.replace(/\$[^$]*\$/g, '')) ? k.map((x) => x[1]).reduce((a, b) => (a === null || b === null ? null : a && b)) : null; });
     v.forEach((x, i) => { if (x === null || (liDo && i)) return; if (x !== ((i === 0) !== nguoc)) loi(`lựa chọn "${ds[i]}" là khẳng định ${x ? 'đúng' : 'sai'}`); });

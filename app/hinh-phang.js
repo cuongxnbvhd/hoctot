@@ -6,11 +6,16 @@
 //               "AB @ OC" chỗ đường thẳng AB gặp đường tròn tâm O qua C, lấy điểm ở phía B; "BA @ OC" là điểm kia, ở phía A
 //               "OA o IB" chỗ hai đường tròn gặp nhau, đứng ở O nhìn sang I thì ở bên trái; "IB o OA" là điểm kia
 //               "M t OA" tiếp điểm kẻ từ M tới đường tròn tâm O qua A, đứng ở M nhìn sang O thì ở bên trái; "M -t OA" là tiếp điểm bên phải
+//               "ngoai ABC" tâm đường tròn ngoại tiếp tam giác ABC | "noi ABC" tâm đường tròn nội tiếp; tiếp điểm trên BC thì viết "I _ BC"
+//               "A quay O 60" quay điểm A quanh O một góc 60° ngược chiều kim đồng hồ, số âm thì thuận chiều
+//               "ABCDEF": "deu O 90 3" sáu đỉnh của lục giác đều tâm O, đỉnh đầu ở hướng 90°, cách tâm 3, đi ngược chiều kim đồng hồ; "-deu O 90 3" đi thuận chiều
 // Đường cong:   tron:"OA" đường tròn tâm O qua A | cung:"A(O)B" cung tâm O từ A tới B ngược chiều kim đồng hồ, "A(-O)B" thì xuôi chiều
 //               luoi:"5 3" lưới ô vuông 5 cột 3 hàng, cạnh ô bằng 1, góc dưới bên trái ở gốc 0 0
 //               to:["AB(O)", "ABCD (OM)"] miền tô có cạnh là cung; hai mảnh cách nhau bằng dấu cách thì mảnh sau khoét khỏi mảnh trước
 //               cung_cam, cung_xanh, cung_dut:"A(O)B (OC)" cung hay cả đường tròn nét cam, xanh, đứt | do_cung:{"A(O)B":"60°"} chữ ghi cạnh cung, phía ngoài
 //               ne:true tên điểm tránh cả đường cong, chữ khác và chấm tròn; hình có đường tròn của Toán 9 hình nào cũng ghi
+//               mui:"A(-O)B" cung cam có mũi tên ở B, chỉ chiều quay
+//               noi:"ABCD(O)" bốn đỉnh theo đúng thứ tự ấy phải cùng nằm trên đường tròn tâm O (chỉ để máy soát)
 //               tiep:"AB(OC)" AB phải tiếp xúc với đường tròn tâm O qua C (chỉ để máy soát)
 // Chữ hoa là điểm có ghi tên, chữ thường là điểm phụ không ghi tên. Còn lại: xem SOAN-BAI.md mục 6.
 import { tinh } from './cong-thuc.js';
@@ -32,7 +37,10 @@ export function cacDiem(diem) {
   const chu = (s) => /^[A-Za-z]+$/.test(s);
   for (const [ten, viet] of Object.entries(diem)) {
     const [a, b, c, d] = viet.trim().split(/\s+/);
-    if (b === '_') { const v = ve(c); P[ten] = di(lay(c[0]), v, vo(tru(lay(a), lay(c[0])), v) / vo(v, v)); }
+    if (a === 'ngoai' || a === 'noi') { const [A, B, C] = [...b].map(lay), [x, y, z] = [dai(tru(C, B)), dai(tru(A, C)), dai(tru(B, A))].map((t) => t * t), h = a === 'noi' ? [x, y, z].map(Math.sqrt) : [x * (y + z - x), y * (z + x - y), z * (x + y - z)], t = h[0] + h[1] + h[2]; P[ten] = [0, 1].map((i) => (h[0] * A[i] + h[1] * B[i] + h[2] * C[i]) / t); }
+    else if (/^-?deu$/.test(a)) { [...ten].forEach((t, i) => { const g = rad(so(c) + (a === 'deu' ? 360 : -360) * i / ten.length); P[t] = di(lay(b), [Math.cos(g), Math.sin(g)], so(d)); if (!P[t].every(Number.isFinite)) throw new Error(`hình: không dựng được điểm ${t}`); }); continue; }
+    else if (b === 'quay') { const v = tru(lay(a), lay(c)), g = rad(so(d)); P[ten] = [lay(c)[0] + v[0] * Math.cos(g) - v[1] * Math.sin(g), lay(c)[1] + v[0] * Math.sin(g) + v[1] * Math.cos(g)]; }
+    else if (b === '_') { const v = ve(c); P[ten] = di(lay(c[0]), v, vo(tru(lay(a), lay(c[0])), v) / vo(v, v)); }
     else if (b === 'x') { const u = ve(a), v = ve(c), w = tru(lay(c[0]), lay(a[0])); P[ten] = di(lay(a[0]), u, (vo(w, u) * vo(v, v) - vo(w, v) * vo(u, v)) / lech(u, v) ** 2); }
     else if (b === '@') { const u = dv(ve(a)), r = dai(ve(c)), g = vo(tru(lay(c[0]), lay(a[0])), u), H = di(lay(a[0]), u, g), h2 = r * r - dai(tru(H, lay(c[0]))) ** 2; if (h2 < -1e-9 * r * r) throw new Error(`hình: đường thẳng ${a} không gặp đường tròn ${c}`); P[ten] = di(H, u, Math.sqrt(Math.max(0, h2))); }
     else if (b === 'o') P[ten] = gapTron(lay(a[0]), dai(ve(a)), lay(c[0]), dai(ve(c)), `hai đường tròn ${a}, ${c}`);
@@ -72,7 +80,7 @@ export function vePhang(d) {
   const chieu = (p) => (p.length > 2 ? [p[0] + p[1] * 0.42, p[2] + p[1] * 0.32] : p);      // hình khối: nhìn chếch từ bên phải và từ trên xuống
   Object.keys(P).forEach((k) => { P[k] = xoay(chieu(P[k])); });
   const net = [['', d.doan], ['dut', d.dut], ['xanh', d.xanh], ['cam', d.cam]].flatMap(([lop, s]) => cacDoan(s).map((x) => [lop, x]));
-  const cong = [...(d.tron || '').split(/\s+/).filter(Boolean).map((s) => `(${s})`), ...(d.cung ? [d.cung] : [])], cungMau = [['cam', d.cung_cam], ['xanh', d.cung_xanh], ['dut', d.cung_dut]].filter(([, s]) => s), mang = (d.to || []).map((s) => cacNet(s, true));
+  const cong = [...(d.tron || '').split(/\s+/).filter(Boolean).map((s) => `(${s})`), ...(d.cung ? [d.cung] : [])], cungMau = [['cam', d.cung_cam], ['xanh', d.cung_xanh], ['dut', d.cung_dut], ['cam', d.mui]].filter(([, s]) => s), mang = (d.to || []).map((s) => cacNet(s, true));
   // Góc quét của một cung, theo chiều đã ghi
   const quetCung = ([a, b, t]) => { const o = P[t.slice(-1)], g = (x) => Math.atan2(P[x][1] - o[1], P[x][0] - o[0]), nguoc = t[0] !== '-', q = nguoc ? g(a) - g(b) : g(b) - g(a); return { o, r: dai(tru(P[a], o)), nguoc, tu: g(a), q: a === b ? 2 * Math.PI : (q % (2 * Math.PI) + 2 * Math.PI) % (2 * Math.PI) }; };
   const mep = [...cong.flatMap((s) => cacNet(s)), ...cungMau.flatMap(([, s]) => cacNet(s)), ...mang.flat()].flat().filter((n) => n[2]).flatMap((n) => { const c = quetCung(n), N = d.ne ? 192 : 48; return Array.from({ length: N + 1 }, (_, i) => { const g = c.tu + (c.nguoc ? -1 : 1) * c.q * i / N; return [c.o[0] + c.r * Math.cos(g), c.o[1] + c.r * Math.sin(g)]; }); });
@@ -115,6 +123,8 @@ export function vePhang(d) {
   net.forEach(([lop, s]) => { ve += ke(P[s[0]], P[s[1]], 'net ' + lop); });
   cong.flatMap((s) => cacNet(s)).forEach((m) => { ve += `<path class="net" d="${mieng(m)}"/>`; });
   cungMau.forEach(([lop, s]) => cacNet(s).forEach((m) => { ve += `<path class="net ${lop}" d="${mieng(m)}"/>`; }));
+  // Đầu mũi tên ở cuối cung: hai nét ngắn xoè ra từ điểm cuối, ngả theo độ cong của cung
+  cacNet(d.mui).flat().forEach((n) => { const c = quetCung(n), b = P[n[1]], v = dv(tru(b, c.o)), t = c.nguoc ? [v[1], -v[0]] : [-v[1], v[0]], nga = Math.min(0.5, 8 / c.r) * (c.nguoc ? 1 : -1); [0.5, -0.5].forEach((g) => { const q = Math.PI + g + nga; ve += ke(b, di(b, [t[0] * Math.cos(q) - t[1] * Math.sin(q), t[0] * Math.sin(q) + t[1] * Math.cos(q)], 15), 'net cam'); }); });
   (d.bang || '').split('|').forEach((nhom, i) => nhom.trim().split(/\s+/).filter(Boolean).forEach((s) => {
     const [a, b] = [P[s[0]], P[s[1]]], u = dv(tru(b, a)), g = di(a, tru(b, a), 0.5), n = [-u[1], u[0]];
     for (let j = 0; j <= i; j++) { const c = di(g, u, (j - i / 2) * 6); ve += ke(di(c, n, -9), di(c, n, 9), 'dau'); }

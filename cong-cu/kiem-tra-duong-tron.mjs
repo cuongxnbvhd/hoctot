@@ -10,6 +10,7 @@ import { bang, doc, dungKhong, gan, lamTronSo, nhan, raChuoi, soSanh, tinh } fro
 import { dai, doCung, lech, tru } from '../app/hinh-phang.js';
 import { noiDung } from '../app/tao-cau.js';
 import { lamTron } from './kiem-tra-can.mjs';
+import { soatNoiTiep } from './kiem-tra-noi-tiep.mjs';
 
 // Tên các vị trí, và số điểm chung của mỗi vị trí
 const CHUNG = { cat: 2, tiep: 1, ngoai_tiep: 1, trong_tiep: 1, khong: 0, ngoai: 0, dung: 0, dong_tam: 0 };
@@ -49,6 +50,7 @@ function hieu(dt, de) {
 
 // Trả về null nếu câu không có "dt", true nếu máy đã soát được đáp án, false nếu mới soát được một phần
 export function soatDuongTron(c, loi) {
+  if (c.nt) return soatNoiTiep(c, loi);      // góc nội tiếp, tứ giác nội tiếp, đa giác đều
   if (c.dang === 'dung-sai') { if (!c.cac_y.some((y) => y.dt)) return null; let het = true; c.cac_y.forEach((y, i) => { if (!y.dt) { het = false; return; } const v = /^(diem|duong|hai-tron|so) /.test(y.dt) ? hieu(y.dt, y.c)(y.c) : dungKhong(y.dt, {}); if (v === null) loi(`ý ${'abcd'[i]}: máy không hiểu lời của ý này theo "dt"`); else if (v !== y.dung) loi(`ý ${'abcd'[i]} ghi ${y.dung ? 'đúng' : 'sai'} mà máy tính ra ${v ? 'đúng' : 'sai'}: ${y.c}`); }); return het; }
   if (!c.dt) return null;
   if (c.dang === 'ghep') {

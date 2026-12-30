@@ -116,7 +116,7 @@
             "chua": "Chỉ viết \"gọi x\" mà không nói là gì.",
             "khen": "Con gọi ẩn rõ ràng, có cả điều kiện.",
             "sua": "Con ghi rõ ẩn là gì, đơn vị gì và điều kiện của nó.",
-            "sua_ngan": "bước gọi ẩn"
+            "sua_ngan": "viết lại ẩn là gì, đơn vị gì và điều kiện của nó"
           },
           {
             "ten": "Lập đúng phương trình",
@@ -125,7 +125,7 @@
             "chua": "Chưa viết đúng đại lượng nào theo x, hoặc bỏ trống.",
             "khen": "Con dịch đề thành phương trình rất đúng.",
             "sua": "Con kẻ bảng ba dòng: tổng, mỗi giờ, số giờ, rồi lập lại phương trình.",
-            "sua_ngan": "bước lập phương trình"
+            "sua_ngan": "viết từng đại lượng theo x kèm vài chữ giải thích, có phút thì đổi ra giờ, rồi lập lại phương trình"
           },
           {
             "ten": "Giải đúng phương trình",
@@ -134,7 +134,7 @@
             "chua": "Chỉ ghi đáp số mà không có bước nào, hoặc làm sai cách.",
             "khen": "Con giải phương trình đủ bước, tính cẩn thận.",
             "sua": "Con viết lại từng bước khử mẫu, thu gọn rồi tính delta.",
-            "sua_ngan": "bước giải phương trình"
+            "sua_ngan": "khử mẫu, thu gọn lại từng bước rồi tính lại delta và hai nghiệm"
           },
           {
             "ten": "Đối chiếu, trả lời",
@@ -143,7 +143,7 @@
             "chua": "Không loại số nào mà cũng không trả lời, hoặc nhận cả số phải loại.",
             "khen": "Con đối chiếu điều kiện và trả lời đủ ý.",
             "sua": "Con viết thêm câu loại số không hợp điều kiện và câu \"Vậy\" trả lời đề bài.",
-            "sua_ngan": "câu trả lời cuối bài"
+            "sua_ngan": "loại số không hợp điều kiện rồi viết câu \"Vậy\" trả lời đề bài"
           }
         ],
         "uu_tien": [

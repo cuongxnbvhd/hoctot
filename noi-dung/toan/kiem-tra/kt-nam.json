@@ -1,0 +1,346 @@
+{
+  "id": "kt-nam",
+  "ten": "Kiểm tra cuối năm",
+  "phut": 120,
+  "buoi": [40, 80],
+  "chup": 5,
+  "phan": [
+    {
+      "ten": "Chọn đáp án", "dang": "chon", "diem": 0.25,
+      "lay": [
+        { "tu": ["he1", "he2", "he3", "he4", "he5", "he6", "he7", "he8"], "cau": [0, 1, 0] },
+        { "tu": ["bp1", "bp2", "bp3", "bp4", "bp5", "bp6", "bp7"], "cau": [0, 1, 0] },
+        { "tu": ["cb1", "cb2", "cb3", "cb4", "cb5", "cb6", "cb7", "cb8"], "cau": [0, 1, 0] },
+        { "tu": ["lg1", "lg2", "lg3", "lg4", "lg5"], "cau": [1, 0, 0] },
+        { "tu": ["dt1", "dt2", "dt3", "dt4", "dt5", "dt6", "dt7", "dt8", "dt9"], "cau": [1, 0, 0] },
+        { "tu": ["pb1", "pb2", "pb3", "pb4", "pb5", "pb6", "pb7", "pb8", "pb9"], "cau": [1, 0, 0] },
+        { "tu": ["ts1", "ts2", "ts3", "ts4", "ts5", "ts6", "ts7"], "cau": [1, 0, 0] },
+        { "tu": ["nt1", "nt2", "nt3", "nt4", "nt5", "nt6", "nt7", "nt8"], "cau": [1, 0, 0] }
+      ]
+    },
+    {
+      "ten": "Đúng, sai", "dang": "dung-sai", "bac": [0, 0.1, 0.25, 0.5, 1],
+      "lay": [
+        { "tu": ["thi-he", "thi-bp", "dt6", "thi-dt", "thi-ts", "thi-nt", "kt-nam/a", "kt-nam/b"], "cau": [0, 0, 1] }
+      ]
+    },
+    {
+      "ten": "Trả lời ngắn", "dang": "dien", "diem": 0.5,
+      "lay": [
+        { "tu": ["tn1", "tn2", "tn3", "tn4"], "cau": [0, 1, 0] },
+        { "tu": ["thi-he", "thi-bp", "thi-cb", "thi-lg", "thi-dt", "thi-pb", "thi-ts", "nt8", "thi-nt", "kt-nam/a", "kt-nam/b"], "cau": [0, 0, 1] }
+      ]
+    },
+    {
+      "ten": "Tự luận",
+      "bai": [
+        {
+          "ten": "Bài 1", "diem": 1,
+          "muc": [
+            { "ten": "Câu a, rút gọn", "diem": 0.5, "dat": "Quy đồng, gom tử và rút gọn ra đúng kết quả của bài giải. Làm cách khác mà đúng vẫn đạt. Kết quả viết khác bài giải thì bấm máy, thay $~x = 100$ vào cả hai, ra bằng nhau là đúng, miễn là đã rút gọn hết, mẫu không còn như trong đề.", "nua": "Đã quy đồng theo đúng mẫu chung mà nhầm một chỗ, hay gặp nhất là quên đổi dấu khi bỏ ngoặc sau dấu trừ; hoặc quy đồng đúng rồi dừng, chưa rút gọn hết.", "chua": "Chưa quy đồng được: không tìm ra mẫu chung, hoặc có mẫu chung mà không nhân tử của phân thức thứ nhất. Bỏ mất mẫu, hay lấy tử trừ tử, mẫu trừ mẫu. Nhầm từ hai chỗ trở lên, hoặc vừa nhầm vừa bỏ dở khi còn rút gọn được. Chỉ ghi kết quả.", "khen": "Bài 1, con quy đồng và rút gọn rất chắc tay.", "sua": "Bài 1 câu a, con phân tích mẫu thành tích, quy đồng, bỏ ngoặc sau dấu trừ nhớ đổi dấu, rồi đặt nhân tử chung ở tử để rút gọn.", "sua_ngan": "quy đồng, đổi dấu khi bỏ ngoặc sau dấu trừ, đặt nhân tử chung ở tử rồi rút gọn" },
+            { "ten": "Câu b, tìm x", "diem": 0.5, "dat": "Từ kết quả câu a tìm ra căn của $x$ bé hơn số nào, bình phương lên, rồi kết hợp với cả hai điều kiện của đề. Nhân chéo (mẫu đều dương) hay chuyển vế, xét dấu hiệu đều được. Quên nói mẫu dương vẫn đạt. Câu a chưa rút gọn hết mà câu b ra đúng, có bước làm, cũng đạt.", "nua": "Chỉ hụt một chỗ: quên một hay cả hai điều kiện; đổi nhầm chiều một lần; quên bình phương; nhân chéo với mẫu chưa chắc dương; tính nhầm một phép tính. Câu a sai thì câu b làm đúng cách theo kết quả ấy, hay chỉ hụt một chỗ, đều được một nửa; nếu không ra được căn của $x$ bé hơn một số thì chỉ cần viết đúng bất phương trình và khử được mẫu.", "chua": "Chỉ ghi đáp số hoặc chỉ thử vài số; đổi dấu lớn hơn thành dấu bằng rồi trả lời một số; câu a đúng mà chưa đưa được về căn của $x$ so với một số; hoặc hụt từ hai chỗ trở lên, không kể lỗi của câu a.", "khen": "Bài 1, con tìm x đúng và nhớ kết hợp điều kiện.", "sua": "Bài 1 câu b, con tìm xem căn của x bé hơn số nào, bình phương lên, rồi kết hợp với điều kiện của đề.", "sua_ngan": "tìm xem căn của x bé hơn số nào, bình phương lên, rồi kết hợp điều kiện của đề" }
+          ],
+          "de": [
+            {
+              "hoi": "Rút gọn, mẫu x trừ 4",
+              "cham": ["", "Chuyển vế, xét dấu hiệu thì $~3/(sqrt(x) + 2) - 1/2 = (4 - sqrt(x))/(2(sqrt(x) + 2))$, cũng ra $~sqrt(x) < 4$."],
+              "doc": "Cho biểu thức $~A = 5/(sqrt(x) - 2) - (2sqrt(x) + 16)/(x - 4)$ với $~x >= 0$, $~x != 4$.\na) Rút gọn $A$.\nb) Tìm $x$ để $~A > 1/2$.",
+              "mau": [
+                "a) Vì $x - 4 = (sqrt(x) - 2)(sqrt(x) + 2)$ nên mẫu chung là $x - 4$.\n$~A = (5(sqrt(x) + 2) - (2sqrt(x) + 16))/(x - 4)$\nTử là: $5(sqrt(x) + 2) - (2sqrt(x) + 16) = 3sqrt(x) - 6$\nĐặt nhân tử chung: $3sqrt(x) - 6 = 3(sqrt(x) - 2)$\n$~A = (3(sqrt(x) - 2))/((sqrt(x) - 2)(sqrt(x) + 2))$\nVậy $~A = 3/(sqrt(x) + 2)$.",
+                "b) $~A > 1/2$ khi $~3/(sqrt(x) + 2) > 1/2$.\nVì $sqrt(x) + 2$ luôn dương nên nhân chéo được $~6 > sqrt(x) + 2$, tức là $~sqrt(x) < 4$.\nBình phương lên, kết hợp $~x >= 0$ được $~0 <= x < 16$.\nKết hợp cả điều kiện $~x != 4$, vậy $~0 <= x < 16$ và $~x != 4$."
+              ]
+            },
+            {
+              "hoi": "Rút gọn, mẫu x trừ 9",
+              "cham": ["", "Chuyển vế, xét dấu hiệu thì $~2/(sqrt(x) + 3) - 1/4 = (5 - sqrt(x))/(4(sqrt(x) + 3))$, cũng ra $~sqrt(x) < 5$."],
+              "doc": "Cho biểu thức $~A = 3/(sqrt(x) - 3) - (sqrt(x) + 15)/(x - 9)$ với $~x >= 0$, $~x != 9$.\na) Rút gọn $A$.\nb) Tìm $x$ để $~A > 1/4$.",
+              "mau": [
+                "a) Vì $x - 9 = (sqrt(x) - 3)(sqrt(x) + 3)$ nên mẫu chung là $x - 9$.\n$~A = (3(sqrt(x) + 3) - (sqrt(x) + 15))/(x - 9)$\nTử là: $3(sqrt(x) + 3) - (sqrt(x) + 15) = 2sqrt(x) - 6$\nĐặt nhân tử chung: $2sqrt(x) - 6 = 2(sqrt(x) - 3)$\n$~A = (2(sqrt(x) - 3))/((sqrt(x) - 3)(sqrt(x) + 3))$\nVậy $~A = 2/(sqrt(x) + 3)$.",
+                "b) $~A > 1/4$ khi $~2/(sqrt(x) + 3) > 1/4$.\nVì $sqrt(x) + 3$ luôn dương nên nhân chéo được $~8 > sqrt(x) + 3$, tức là $~sqrt(x) < 5$.\nBình phương lên, kết hợp $~x >= 0$ được $~0 <= x < 25$.\nKết hợp cả điều kiện $~x != 9$, vậy $~0 <= x < 25$ và $~x != 9$."
+              ]
+            },
+            {
+              "hoi": "Rút gọn, mẫu x trừ 1",
+              "cham": ["", "Chuyển vế, xét dấu hiệu thì $~4/(sqrt(x) + 1) - 1/2 = (7 - sqrt(x))/(2(sqrt(x) + 1))$, cũng ra $~sqrt(x) < 7$."],
+              "doc": "Cho biểu thức $~A = 7/(sqrt(x) - 1) - (3sqrt(x) + 11)/(x - 1)$ với $~x >= 0$, $~x != 1$.\na) Rút gọn $A$.\nb) Tìm $x$ để $~A > 1/2$.",
+              "mau": [
+                "a) Vì $x - 1 = (sqrt(x) - 1)(sqrt(x) + 1)$ nên mẫu chung là $x - 1$.\n$~A = (7(sqrt(x) + 1) - (3sqrt(x) + 11))/(x - 1)$\nTử là: $7(sqrt(x) + 1) - (3sqrt(x) + 11) = 4sqrt(x) - 4$\nĐặt nhân tử chung: $4sqrt(x) - 4 = 4(sqrt(x) - 1)$\n$~A = (4(sqrt(x) - 1))/((sqrt(x) - 1)(sqrt(x) + 1))$\nVậy $~A = 4/(sqrt(x) + 1)$.",
+                "b) $~A > 1/2$ khi $~4/(sqrt(x) + 1) > 1/2$.\nVì $sqrt(x) + 1$ luôn dương nên nhân chéo được $~8 > sqrt(x) + 1$, tức là $~sqrt(x) < 7$.\nBình phương lên, kết hợp $~x >= 0$ được $~0 <= x < 49$.\nKết hợp cả điều kiện $~x != 1$, vậy $~0 <= x < 49$ và $~x != 1$."
+              ]
+            }
+          ]
+        },
+        {
+          "ten": "Bài 2", "diem": 1,
+          "muc": [
+            { "ten": "Gọi ẩn, lập phương trình", "diem": 0.5, "dat": "Nói rõ ẩn là gì, có điều kiện (chỉ ghi lớn hơn 0 cũng được), viết đúng cả hai phương trình. Chỉ dùng một ẩn với một phương trình đúng cũng đạt, xem dòng \"Riêng đề này\". Phương trình viết khác bài giải thì xem con gọi ẩn là gì, thay đúng số của thứ ấy vào, hai vế bằng nhau là đúng.", "nua": "Chỉ đúng một phương trình của hệ, dù quên gọi ẩn; hoặc hệ, hay phương trình một ẩn, đúng mà quên nói ẩn là gì, quên điều kiện, hay quên cả hai; hoặc dùng một ẩn, mới viết đúng một vế của phương trình.", "chua": "Chưa tới mức một nửa, hoặc không lập phương trình nào.", "khen": "Bài 2, con đổi hai điều đề cho thành phương trình rất đúng.", "sua": "Bài 2, con ghi rõ mỗi ẩn là gì, kèm điều kiện, rồi viết mỗi câu \"Nếu ...\" trong đề thành một phương trình.", "sua_ngan": "ghi rõ mỗi ẩn là gì, kèm điều kiện, rồi viết mỗi câu \"Nếu ...\" trong đề thành một phương trình" },
+            { "ten": "Giải, trả lời", "diem": 0.5, "dat": "Có viết các bước giải, ra đúng và trả lời đủ hai điều đề hỏi. Thế hay cộng đại số đều được. Quên ghi câu thoả mãn điều kiện vẫn đạt.", "nua": "Đúng cách mà tính nhầm một chỗ; mới tìm đúng một trong hai số, có bước giải; quên câu trả lời; lập được hệ rồi chỉ ghi hai số bấm máy; hoặc lập sai mà giải đúng cái đã lập. Ra số vô lí, như số âm hay số không nguyên, thì con phải ghi là vô lí mới được một nửa.", "chua": "Chưa giải ra, giải sai cách, tính nhầm từ hai chỗ trở lên, ra số vô lí mà vẫn trả lời như thường, hoặc ra hai số mà không lập phương trình nào.", "khen": "Bài 2, con giải đủ bước và trả lời đủ hai điều đề hỏi.", "sua": "Bài 2, con viết đủ các bước giải, thử lại hai số vào đề rồi trả lời đủ hai điều đề hỏi.", "sua_ngan": "viết đủ các bước giải, thử hai số vào đề, rồi trả lời đủ hai điều đề hỏi" }
+          ],
+          "de": [
+            {
+              "hoi": "Xếp phòng ở trại hè",
+              "cham": ["Dùng một ẩn thì phương trình là $~6x + 8 = 8(x - 2)$, với $x$ là số phòng. Viết $8x - 2$ thay cho $8(x - 2)$ là sai phương trình ấy. Gọi $x$ là số phòng có người ở khi xếp mỗi phòng 8 em thì phương trình là $~8x = 6(x + 2) + 8$, ra 10, cũng đúng.", ""],
+              "doc": "Giải bài toán sau bằng cách lập phương trình hoặc hệ phương trình.\nMột đoàn học sinh dự trại hè được xếp vào các phòng của khu nghỉ. Nếu xếp mỗi phòng 6 em thì còn 8 em chưa có phòng. Nếu xếp mỗi phòng 8 em thì phòng nào có người cũng đủ 8 em, và còn trống 2 phòng. Hỏi khu nghỉ có bao nhiêu phòng, đoàn có bao nhiêu học sinh?",
+              "pt": "he(6x + 8 = y; 8(x - 2) = y)",
+              "mau": [
+                "Gọi số phòng là $x$ (phòng), số học sinh là $y$ (em). Điều kiện: $x$, $y$ là số tự nhiên, $~x > 2$, $~y > 0$.\nMỗi phòng 6 em thì còn 8 em chưa có phòng nên $~y = 6x + 8$.\nMỗi phòng 8 em thì vừa đủ $x - 2$ phòng nên $~y = 8(x - 2)$.\nTa có hệ phương trình $~he(y = 6x + 8; y = 8(x - 2))$",
+                "Từ hai phương trình ta có $~6x + 8 = 8(x - 2)$\n$~6x + 8 = 8x - 16$, tức là $~2x = 24$, suy ra $~x = 12$.\nTừ đó $~y = 6 * 12 + 8 = 80$.\nHai số này thoả mãn điều kiện. Vậy khu nghỉ có 12 phòng, đoàn có 80 học sinh."
+              ]
+            },
+            {
+              "hoi": "Trồng hoa theo luống",
+              "cham": ["Dùng một ẩn thì phương trình là $~15x + 30 = 20(x - 1)$, với $x$ là số luống. Viết $20x - 1$ thay cho $20(x - 1)$ là sai phương trình ấy. Gọi $x$ là số luống được trồng khi mỗi luống 20 cây thì phương trình là $~20x = 15(x + 1) + 30$, ra 9, cũng đúng.", ""],
+              "doc": "Giải bài toán sau bằng cách lập phương trình hoặc hệ phương trình.\nMột nhóm bạn trồng số cây hoa đã mua vào các luống đất đã cuốc sẵn. Nếu mỗi luống trồng 15 cây thì còn thừa 30 cây. Nếu mỗi luống trồng 20 cây thì vừa hết số cây, lại còn trống 1 luống. Hỏi có bao nhiêu luống đất, bao nhiêu cây hoa?",
+              "pt": "he(15x + 30 = y; 20(x - 1) = y)",
+              "mau": [
+                "Gọi số luống đất là $x$ (luống), số cây hoa là $y$ (cây). Điều kiện: $x$, $y$ là số tự nhiên, $~x > 1$, $~y > 0$.\nMỗi luống 15 cây thì còn thừa 30 cây nên $~y = 15x + 30$.\nMỗi luống 20 cây thì vừa hết ở $x - 1$ luống nên $~y = 20(x - 1)$.\nTa có hệ phương trình $~he(y = 15x + 30; y = 20(x - 1))$",
+                "Từ hai phương trình ta có $~15x + 30 = 20(x - 1)$\n$~15x + 30 = 20x - 20$, tức là $~5x = 50$, suy ra $~x = 10$.\nTừ đó $~y = 15 * 10 + 30 = 180$.\nHai số này thoả mãn điều kiện. Vậy có 10 luống đất và 180 cây hoa."
+              ]
+            },
+            {
+              "hoi": "Đóng thùng cam",
+              "cham": ["Dùng một ẩn thì phương trình là $~30x + 24 = 36(x - 2)$, với $x$ là số thùng. Viết $36x - 2$ thay cho $36(x - 2)$ là sai phương trình ấy. Gọi $x$ là số thùng được dùng khi đóng mỗi thùng 36 quả thì phương trình là $~36x = 30(x + 2) + 24$, ra 14, cũng đúng.", ""],
+              "doc": "Giải bài toán sau bằng cách lập phương trình hoặc hệ phương trình.\nMột nhà vườn đóng cam vào các thùng đã chuẩn bị. Nếu đóng mỗi thùng 30 quả thì còn thừa 24 quả. Nếu đóng mỗi thùng 36 quả thì vừa hết số cam, lại còn thừa 2 thùng. Hỏi nhà vườn đã chuẩn bị bao nhiêu thùng, có bao nhiêu quả cam?",
+              "pt": "he(30x + 24 = y; 36(x - 2) = y)",
+              "mau": [
+                "Gọi số thùng là $x$ (thùng), số quả cam là $y$ (quả). Điều kiện: $x$, $y$ là số tự nhiên, $~x > 2$, $~y > 0$.\nMỗi thùng 30 quả thì còn thừa 24 quả nên $~y = 30x + 24$.\nMỗi thùng 36 quả thì vừa đủ $x - 2$ thùng nên $~y = 36(x - 2)$.\nTa có hệ phương trình $~he(y = 30x + 24; y = 36(x - 2))$",
+                "Từ hai phương trình ta có $~30x + 24 = 36(x - 2)$\n$~30x + 24 = 36x - 72$, tức là $~6x = 96$, suy ra $~x = 16$.\nTừ đó $~y = 30 * 16 + 24 = 504$.\nHai số này thoả mãn điều kiện. Vậy nhà vườn có 16 thùng và 504 quả cam."
+              ]
+            }
+          ]
+        },
+        {
+          "ten": "Bài 3", "diem": 1,
+          "muc": [
+            { "ten": "Câu a, giải phương trình", "diem": 0.5, "dat": "Thay đúng $m$, giải có bước (tính delta, delta phẩy, nhẩm nghiệm hay đưa về tích đều được), ra đúng hai nghiệm.", "nua": "Chỉ hụt một chỗ: thay nhầm $m$, tính nhầm một phép tính, kể cả khi vì thế mà ra vô nghiệm, nhầm dấu của nghiệm, thiếu một nghiệm; hoặc thay đúng $m$ rồi chỉ ghi nghiệm bấm máy.", "chua": "Giải sai cách, bỏ dở giữa chừng, hụt từ hai chỗ trở lên, hoặc chỉ ghi nghiệm mà không viết phương trình đã thay $m$.", "khen": "Bài 3, con giải phương trình bậc hai rất gọn.", "sua": "Bài 3 câu a, con thay m vào trước, viết lại phương trình rồi mới tính delta và tìm nghiệm.", "sua_ngan": "thay m vào, viết lại phương trình, rồi tính delta để tìm hai nghiệm" },
+            { "ten": "Câu b, tìm m", "diem": 0.5, "dat": "Viết đúng tổng, tích hai nghiệm, đưa điều kiện của đề về tổng và tích, ra đúng $m$, có xét điều kiện để phương trình có nghiệm (tính delta theo $m$ ở đầu bài, hay cuối bài thay $m$ vào thử, đều được). Làm cách khác mà đúng vẫn đạt.", "nua": "Chỉ hụt một chỗ: quên xét điều kiện có nghiệm; tính nhầm một phép tính; nhầm dấu của tổng hay tích; quên bớt hai lần tích khi đổi tổng hai bình phương. Sai trước kéo theo sai sau thì tính là một chỗ. Viết đúng tổng, tích rồi dừng cũng được một nửa nếu đã biến đổi xong điều kiện của đề, hoặc đã xét điều kiện có nghiệm.", "chua": "Hụt từ hai chỗ trở lên; mới viết tổng và tích rồi dừng, chưa làm thêm việc nào; hoặc chỉ ghi đáp số.", "khen": "Bài 3, con dùng tổng và tích hai nghiệm rất khéo.", "sua": "Bài 3 câu b, con xét điều kiện có nghiệm, viết tổng và tích theo m, rồi đổi tổng hai bình phương thành bình phương của tổng trừ hai lần tích.", "sua_ngan": "xét điều kiện có nghiệm, viết tổng và tích theo m, rồi đưa điều kiện của đề về tổng và tích" }
+          ],
+          "de": [
+            {
+              "hoi": "Phương trình có tổng hai nghiệm bằng 6",
+              "cham": ["", "Dùng delta thường thì $~delta = 32 - 4m$, vẫn ra $~m <= 8$. Viết $~m < 8$ cũng không trừ."],
+              "doc": "Cho phương trình $~x^2 - 6x + m + 1 = 0$ (với $x$ là ẩn, $m$ là tham số).\na) Giải phương trình khi $~m = 4$.\nb) Tìm $m$ để phương trình có hai nghiệm $x_1$, $x_2$ thoả mãn $~x_1^2 + x_2^2 - x_1x_2 = 15$.",
+              "bh": ["x^2 - 6x + 5 = 0", "x^2 - 6x + m + 1 = 0 | x_1^2 + x_2^2 - x_1x_2 = 15"],
+              "mau": [
+                "a) Khi $m$ bằng 4, phương trình là $~x^2 - 6x + 5 = 0$.\n$~phay(delta) = (-3)^2 - 5 = 4$, $~sqrt(phay(delta)) = 2$\nPhương trình có hai nghiệm $~x_1 = 3 + 2 = 5$, $~x_2 = 3 - 2 = 1$.",
+                "b) Ta có $~phay(delta) = 9 - (m + 1) = 8 - m$. Phương trình có hai nghiệm khi $~8 - m >= 0$, tức là $~m <= 8$.\nTheo định lí Viète, ta có $~x_1 + x_2 = 6$ và $~x_1x_2 = m + 1$.\nVì $~x_1^2 + x_2^2 = (x_1 + x_2)^2 - 2x_1x_2$ nên điều kiện của đề là\n$~(x_1 + x_2)^2 - 3x_1x_2 = 15$\n$~36 - 3(m + 1) = 15$\nSuy ra $~m + 1 = 7$, tức là $~m = 6$ (thoả mãn điều kiện).\nVậy $~m = 6$."
+              ]
+            },
+            {
+              "hoi": "Phương trình có tổng hai nghiệm bằng -8",
+              "cham": ["", "Dùng delta thường thì $~delta = 72 - 4m$, vẫn ra $~m <= 18$. Viết $~m < 18$ cũng không trừ."],
+              "doc": "Cho phương trình $~x^2 + 8x + m - 2 = 0$ (với $x$ là ẩn, $m$ là tham số).\na) Giải phương trình khi $~m = 17$.\nb) Tìm $m$ để phương trình có hai nghiệm $x_1$, $x_2$ thoả mãn $~x_1^2 + x_2^2 - x_1x_2 = 25$.",
+              "bh": ["x^2 + 8x + 15 = 0", "x^2 + 8x + m - 2 = 0 | x_1^2 + x_2^2 - x_1x_2 = 25"],
+              "mau": [
+                "a) Khi $m$ bằng 17, phương trình là $~x^2 + 8x + 15 = 0$.\n$~phay(delta) = 4^2 - 15 = 1$, $~sqrt(phay(delta)) = 1$\nPhương trình có hai nghiệm $~x_1 = -4 + 1 = -3$, $~x_2 = -4 - 1 = -5$.",
+                "b) Ta có $~phay(delta) = 16 - (m - 2) = 18 - m$. Phương trình có hai nghiệm khi $~18 - m >= 0$, tức là $~m <= 18$.\nTheo định lí Viète, ta có $~x_1 + x_2 = -8$ và $~x_1x_2 = m - 2$.\nVì $~x_1^2 + x_2^2 = (x_1 + x_2)^2 - 2x_1x_2$ nên điều kiện của đề là\n$~(x_1 + x_2)^2 - 3x_1x_2 = 25$\n$~64 - 3(m - 2) = 25$\nSuy ra $~m - 2 = 13$, tức là $~m = 15$ (thoả mãn điều kiện).\nVậy $~m = 15$."
+              ]
+            },
+            {
+              "hoi": "Phương trình có tổng hai nghiệm bằng 10",
+              "cham": ["", "Dùng delta thường thì $~delta = 88 - 4m$, vẫn ra $~m <= 22$. Viết $~m < 22$ cũng không trừ."],
+              "doc": "Cho phương trình $~x^2 - 10x + m + 3 = 0$ (với $x$ là ẩn, $m$ là tham số).\na) Giải phương trình khi $~m = 18$.\nb) Tìm $m$ để phương trình có hai nghiệm $x_1$, $x_2$ thoả mãn $~x_1^2 + x_2^2 - x_1x_2 = 34$.",
+              "bh": ["x^2 - 10x + 21 = 0", "x^2 - 10x + m + 3 = 0 | x_1^2 + x_2^2 - x_1x_2 = 34"],
+              "mau": [
+                "a) Khi $m$ bằng 18, phương trình là $~x^2 - 10x + 21 = 0$.\n$~phay(delta) = (-5)^2 - 21 = 4$, $~sqrt(phay(delta)) = 2$\nPhương trình có hai nghiệm $~x_1 = 5 + 2 = 7$, $~x_2 = 5 - 2 = 3$.",
+                "b) Ta có $~phay(delta) = 25 - (m + 3) = 22 - m$. Phương trình có hai nghiệm khi $~22 - m >= 0$, tức là $~m <= 22$.\nTheo định lí Viète, ta có $~x_1 + x_2 = 10$ và $~x_1x_2 = m + 3$.\nVì $~x_1^2 + x_2^2 = (x_1 + x_2)^2 - 2x_1x_2$ nên điều kiện của đề là\n$~(x_1 + x_2)^2 - 3x_1x_2 = 34$\n$~100 - 3(m + 3) = 34$\nSuy ra $~m + 3 = 22$, tức là $~m = 19$ (thoả mãn điều kiện).\nVậy $~m = 19$."
+              ]
+            }
+          ]
+        },
+        {
+          "ten": "Bài 4", "diem": 2,
+          "muc": [
+            { "ten": "Vẽ hình", "diem": 0.5, "dat": "Đủ mọi điểm trong đề, điểm nào cũng đúng chỗ, có ghi tên. Hình lật ngược, xoay, hơi méo, quên ký hiệu góc vuông vẫn đạt.", "nua": "Vẽ được phần đầu của đề, chỉ thiếu hoặc sai một điểm hay một đường. Điểm sau sai chỉ vì điểm trước đặt sai thì tính là một chỗ.", "chua": "Không vẽ, hoặc thiếu, sai từ hai chỗ trở lên.", "khen": "Bài 4, con vẽ hình đủ và rõ.", "sua": "Bài 4, con đọc đề tới đâu vẽ tới đó, vẽ xong mỗi điểm thì ghi tên ngay.", "sua_ngan": "vẽ lại hình, đọc đề tới đâu vẽ tới đó, ghi đủ tên điểm" },
+            { "ten": "Câu a, nội tiếp", "diem": 0.5, "dat": "Chỉ ra hai góc vuông, nói vuông nhờ đâu (góc vuông đề cho sẵn thì không cần), nói hai tam giác vuông ấy chung cạnh huyền nào, rồi kết luận nội tiếp. Câu kết luận viết gọn vẫn đạt, như \"cách đều trung điểm\", \"thuộc đường tròn đường kính là cạnh ấy\", \"cùng nhìn cạnh ấy dưới góc vuông\" (lối này dặn con hỏi thầy cô có cho dùng không).", "nua": "Đã chỉ ra đủ hai góc vuông mà còn thiếu một hay cả hai điều: vuông nhờ đâu, hai góc ấy cùng nhìn cạnh nào; hoặc viết hai góc vuông ấy là hai góc đối.", "chua": "Không chỉ ra đủ hai góc vuông, hoặc chỉ nói nhìn hình thấy thế.", "khen": "Bài 4, con chứng minh nội tiếp đủ bước.", "sua": "Bài 4 câu a, con tìm hai góc vuông cùng nhìn một cạnh, ghi vì sao vuông, rồi lấy trung điểm cạnh ấy làm tâm.", "sua_ngan": "tìm hai góc vuông cùng nhìn một cạnh, ghi vì sao vuông, rồi lấy trung điểm cạnh ấy làm tâm" },
+            { "ten": "Câu b, hai tích bằng nhau", "diem": 0.5, "dat": "Chứng minh hai tam giác đồng dạng (đủ hai cặp góc bằng nhau), viết tỉ số rồi suy ra điều phải chứng minh. Hoặc dùng luôn công thức cạnh góc vuông bình phương bằng hình chiếu nhân cạnh huyền, nói rõ tam giác nào vuông, đường nào là đường cao. Cách khác mà đúng, như so cos của cùng một góc, vẫn đạt. Góc vuông đề cho sẵn, đã nhắc hay đã bị trừ điểm ở câu a thì không cần nói vì sao; góc vuông khác thì phải nói.", "nua": "Có đúng hai tam giác đồng dạng, đúng công thức, hay cách khác đúng hướng, mà chỉ hụt một chỗ: thiếu một cặp góc, quên nói vì sao vuông, viết nhầm tỉ số, quên nói tam giác nào vuông hay đường nào là đường cao. Chứng minh đồng dạng xong rồi dừng cũng được một nửa.", "chua": "Chưa có hai tam giác đồng dạng, cũng chưa có cách nào khác đi được tới đích; hụt từ hai chỗ trở lên; hoặc chỉ chép lại điều phải chứng minh.", "khen": "Bài 4, con tìm đúng hai tam giác đồng dạng.", "sua": "Bài 4 câu b, con đổi tích thành tỉ số để biết cần hai tam giác nào, rồi chỉ ra góc chung và góc vuông.", "sua_ngan": "đổi tích thành tỉ số để tìm hai tam giác, rồi chỉ ra góc chung và góc vuông" },
+            { "ten": "Câu c, góc", "diem": 0.5, "dat": "Đi đủ các bước, bước nào cũng có lí do. Ghi \"vì tứ giác nội tiếp\" hay \"cùng chắn một cung\" là đủ lí do. Đi đường khác mà đúng, hay chưa làm được câu a mà ghi \"theo câu a\" rồi làm đúng, vẫn đạt.", "nua": "Mới xong một trong hai bước ghi ở dòng \"Riêng đề này\", có lí do; hoặc đủ cả hai bước mà thiếu lí do (đẳng thức đề đã ghi sẵn, chép lại mà không nói vì sao thì chưa tính là một bước). Đi đường khác, đúng và có lí do, mới được chừng nửa đường, cũng được một nửa.", "chua": "Mới xong một bước mà không có lí do, chưa bước nào đúng, hoặc chỉ nói nhìn hình thấy thế.", "khen": "Bài 4, con làm được cả câu góc, câu khó nhất của bài.", "sua": "Bài 4 câu c, con dùng tứ giác nội tiếp ở câu a để đổi một góc của đề sang góc khác, rồi chứng minh góc ấy bằng góc còn lại.", "sua_ngan": "dùng tứ giác nội tiếp ở câu a để đổi một góc của đề sang góc khác, rồi chứng minh góc ấy bằng góc còn lại" }
+          ],
+          "de": [
+            {
+              "hoi": "Tiếp tuyến ở đầu đường kính",
+              "cham": ["Các điểm cần có: $O$, $A$, $B$, $M$, $D$, $E$. $E$ nằm giữa $O$ và $M$, $D$ nằm giữa $M$ và $B$.", "Hai góc vuông là $goc(ADM)$ và $goc(AEM)$, cùng nhìn cạnh $AM$.", "Cách dùng công thức: tam giác $MAB$ vuông tại $A$, đường cao $AD$. Con phải ghi $goc(MAB)$ vuông vì $MA$ là tiếp tuyến.", "Hai bước là: $goc(MED)$ bằng $goc(MAD)$ nhờ câu a, và $goc(MAD)$ bằng $goc(ABM)$ vì cùng cộng với $goc(DAB)$ được $90°$. Cách khác: $~ME * MO = MA^2 = MD * MB$ nên hai tam giác $MED$ và $MBO$ đồng dạng; mới tới hai tích bằng nhau rồi dừng thì được một nửa."],
+              "doc": "Cho đường tròn $(O)$ đường kính $AB$. Trên tiếp tuyến tại $A$ của đường tròn lấy điểm $M$ ($M$ khác $A$). Đoạn thẳng $MB$ cắt đường tròn tại điểm thứ hai $D$. Kẻ $AE$ vuông góc với $OM$ tại $E$. Vẽ hình (0,5 điểm) rồi làm ba câu sau.\na) Chứng minh tứ giác $AMDE$ nội tiếp đường tròn.\nb) Chứng minh $~MA^2 = MD * MB$.\nc) Chứng minh $~goc(MED) = goc(ABM)$.",
+              "nt": "A 0 0; B 8 0; O AB 1/2; M 0 4..9; D A _ MB; E A _ OM; I AM 1/2",
+              "hinh": { "loai": "phang", "diem": { "A": "0 0", "B": "8 0", "O": "AB 1/2", "M": "0 6,4", "D": "A _ MB", "E": "A _ OM" }, "tron": "OA", "doan": "AB AM MB OM AE AD", "dut": "DE", "vuong": "MAB ADB AEM", "ben": { "A": "duoi trai", "B": "phai", "O": "duoi", "M": "tren", "D": "tren phai", "E": "phai" }, "cao": 200 },
+              "mau": [
+                "Vẽ đường tròn $(O)$ đường kính $AB$, kẻ tiếp tuyến tại $A$ rồi lấy điểm $M$ trên đó. Nối $MB$, được điểm $D$. Nối $OM$, kẻ $AE$ ⊥ $OM$ tại $E$.",
+                "a) $D$ thuộc đường tròn đường kính $AB$ nên $~goc(ADB) = 90°$, suy ra tam giác $ADM$ vuông tại $D$.\n$AE$ ⊥ $OM$ tại $E$ nên tam giác $AEM$ vuông tại $E$.\nGọi $I$ là trung điểm của $AM$, cạnh huyền chung của hai tam giác ấy.\nTrung tuyến ứng với cạnh huyền bằng nửa cạnh huyền nên $~ID = IA = IM$ và $~IE = IA = IM$.\nBốn điểm $A$, $M$, $D$, $E$ cách đều $I$ nên tứ giác $AMDE$ nội tiếp đường tròn tâm $I$.",
+                "b) $MA$ là tiếp tuyến tại $A$ nên $~goc(MAB) = 90°$.\nHai tam giác $MAD$ và $MBA$ có góc tại $M$ chung và $~goc(MDA) = goc(MAB) = 90°$ nên $tg(MAD) ~~ tg(MBA)$.\nSuy ra $~MA/MB = MD/MA$, do đó $~MA^2 = MD * MB$.",
+                "c) Tứ giác $AMDE$ nội tiếp (câu a) nên $~goc(MED) = goc(MAD)$ (hai góc nội tiếp cùng chắn cung $MD$).\nTa có $~goc(MAD) + goc(DAB) = 90°$ (vì $AM$ ⊥ $AB$).\nTam giác $ADB$ vuông tại $D$ nên $~goc(ABM) + goc(DAB) = 90°$.\nSuy ra $~goc(MAD) = goc(ABM)$. Vậy $~goc(MED) = goc(ABM)$."
+              ]
+            },
+            {
+              "hoi": "Đường cao và đường kính",
+              "cham": ["Các điểm cần có: $O$, $A$, $B$, $C$, $D$, $K$, $E$. Vẽ $AB$ không ngắn hơn $AC$, hay vẽ tam giác có góc tù, là trái đề, tính là sai một chỗ. Các câu sau vẫn chấm theo lời chứng minh.", "Hai góc vuông là $goc(ADB)$ và $goc(AEB)$, cùng nhìn cạnh $AB$. Dùng $goc(ADC)$ thay cho $goc(ADB)$ thì mới có một góc vuông đúng, là Chưa.", "Cách dùng công thức: tam giác $ABK$ vuông tại $B$, đường cao $BE$. Con phải ghi $goc(ABK)$ vuông vì chắn nửa đường tròn.", "Hai bước là: $goc(EDC)$ bằng $goc(BAK)$ nhờ câu a, và $goc(BAK)$ bằng $goc(BCK)$ vì cùng chắn cung $BK$ của $(O)$. Viết thẳng \"góc ngoài bằng góc trong ở đỉnh đối\" vẫn đủ lí do."],
+              "doc": "Cho tam giác nhọn $ABC$ ($~AB < AC$) nội tiếp đường tròn $(O)$. Kẻ đường cao $AD$ của tam giác và đường kính $AK$ của đường tròn. Kẻ $BE$ vuông góc với $AK$ tại $E$. Vẽ hình (0,5 điểm) rồi làm ba câu sau.\na) Chứng minh tứ giác $ABDE$ nội tiếp đường tròn.\nb) Chứng minh $~AB^2 = AE * AK$.\nc) Chứng minh $~goc(EDC) = goc(BAK)$, rồi suy ra $~goc(EDC) = goc(BCK)$.",
+              "nt": "O 0 0; A O 105..118 5; B O 200..212 5; C O 328..338 5; D A _ BC; K AO 2; E B _ AK; I AB 1/2",
+              "hinh": { "loai": "phang", "diem": { "O": "0 0", "A": "O 110 5", "B": "O 209 5", "C": "O 331 5", "D": "A _ BC", "K": "AO 2", "E": "B _ AK" }, "tron": "OA", "doan": "ABCA AD AK BE CK BK", "dut": "DE", "vuong": "ADB AEB", "ben": { "O": "tren phai", "A": "tren", "B": "trai", "C": "phai", "D": "duoi phai", "K": "duoi", "E": "phai" }, "cao": 210 },
+              "mau": [
+                "Vẽ đường tròn $(O)$ và tam giác nhọn $ABC$ có ba đỉnh nằm trên đường tròn. Kẻ đường cao $AD$, đường kính $AK$, rồi kẻ $BE$ ⊥ $AK$ tại $E$.",
+                "a) $AD$ là đường cao nên tam giác $ADB$ vuông tại $D$.\n$BE$ ⊥ $AK$ tại $E$ nên tam giác $AEB$ vuông tại $E$.\nGọi $I$ là trung điểm của $AB$, cạnh huyền chung của hai tam giác ấy.\nTrung tuyến ứng với cạnh huyền bằng nửa cạnh huyền nên $~ID = IA = IB$ và $~IE = IA = IB$.\nBốn điểm $A$, $B$, $D$, $E$ cách đều $I$ nên tứ giác $ABDE$ nội tiếp đường tròn tâm $I$.",
+                "b) $AK$ là đường kính nên $~goc(ABK) = 90°$ (góc nội tiếp chắn nửa đường tròn).\nHai tam giác $ABE$ và $AKB$ có góc $BAK$ chung và $~goc(AEB) = goc(ABK) = 90°$ nên $tg(ABE) ~~ tg(AKB)$.\nSuy ra $~AB/AK = AE/AB$, do đó $~AB^2 = AE * AK$.",
+                "c) Tứ giác $ABDE$ nội tiếp (câu a) nên $~goc(BAE) + goc(BDE) = 180°$.\nHai góc $EDC$ và $BDE$ kề bù nên $~goc(EDC) + goc(BDE) = 180°$.\nSuy ra $~goc(EDC) = goc(BAE)$, tức là $~goc(EDC) = goc(BAK)$.\nMà $~goc(BAK) = goc(BCK)$ (hai góc nội tiếp cùng chắn cung $BK$).\nVậy $~goc(EDC) = goc(BCK)$."
+              ]
+            },
+            {
+              "hoi": "Tam giác vuông và điểm đối xứng",
+              "cham": ["Các điểm cần có: $A$, $B$, $C$, $H$, $D$, $E$. $D$ nằm giữa $H$ và $C$, $E$ nằm trên tia $AD$, bên kia $BC$.", "Hai góc vuông là $goc(AHC)$ và $goc(AEC)$, cùng nhìn cạnh $AC$.", "Cách dùng công thức: tam giác $ABC$ vuông tại $A$, đường cao $AH$. Hai góc vuông này đều do đề cho.", "Hai bước là: $goc(HAD)$ bằng $goc(ACB)$, vì cùng bằng $goc(BAH)$; và $goc(HCE)$ bằng $goc(HAE)$ nhờ câu a. Bước đầu có hai đẳng thức, mới xong một thì coi như chưa xong bước ấy. Quên nói tia $CB$ nằm giữa vẫn đạt. Chứng minh thẳng được tia phân giác mà không qua $goc(HAD)$ vẫn đạt."],
+              "doc": "Cho tam giác $ABC$ vuông tại $A$ ($~AB < AC$), đường cao $AH$. Trên tia $HC$ lấy điểm $D$ sao cho $~HD = HB$. Kẻ $CE$ vuông góc với đường thẳng $AD$ tại $E$. Vẽ hình (0,5 điểm) rồi làm ba câu sau.\na) Chứng minh tứ giác $AHEC$ nội tiếp đường tròn.\nb) Chứng minh $~AB^2 = BH * BC$.\nc) Chứng minh $~goc(HAD) = goc(ACB)$, rồi suy ra $CB$ là tia phân giác của góc $ACE$.",
+              "nt": "B 0 0; C 10 0; O BC 1/2; A O 105..130 5; H A _ BC; D BH 2; E C _ AD; I AC 1/2",
+              "hinh": { "loai": "phang", "diem": { "B": "0 0", "C": "10 0", "o": "BC 1/2", "A": "o 113 5", "H": "A _ BC", "D": "BH 2", "E": "C _ AD" }, "doan": "ABCA AH AE CE", "dut": "HE", "vuong": "BAC AHC AEC", "bang": "BH HD", "ben": { "A": "tren", "B": "trai", "C": "phai", "H": "duoi trai", "D": "tren phai", "E": "duoi" }, "cao": 200 },
+              "mau": [
+                "Vẽ tam giác $ABC$ vuông tại $A$, cạnh $AB$ ngắn hơn $AC$, kẻ đường cao $AH$. Lấy $D$ trên tia $HC$ sao cho $HD$ bằng $HB$. Kéo dài $AD$, kẻ $CE$ ⊥ $AD$ tại $E$.",
+                "a) $AH$ là đường cao nên tam giác $AHC$ vuông tại $H$.\n$CE$ ⊥ $AD$ tại $E$ nên tam giác $AEC$ vuông tại $E$.\nGọi $I$ là trung điểm của $AC$, cạnh huyền chung của hai tam giác ấy.\nTrung tuyến ứng với cạnh huyền bằng nửa cạnh huyền nên $~IH = IA = IC$ và $~IE = IA = IC$.\nBốn điểm $A$, $H$, $E$, $C$ cách đều $I$ nên tứ giác $AHEC$ nội tiếp đường tròn tâm $I$.",
+                "b) Hai tam giác $ABH$ và $CBA$ có góc tại $B$ chung và $~goc(AHB) = goc(BAC) = 90°$ nên $tg(ABH) ~~ tg(CBA)$.\nSuy ra $~AB/BC = BH/AB$, do đó $~AB^2 = BH * BC$.",
+                "c) Tam giác $ABD$ có $AH$ vừa là đường cao vừa là đường trung tuyến nên cân tại $A$, suy ra $~goc(HAD) = goc(BAH)$.\nLại có $~goc(BAH) = goc(ACB)$ (cùng cộng với góc $ABC$ được $90°$). Vậy $~goc(HAD) = goc(ACB)$.\nTứ giác $AHEC$ nội tiếp (câu a) nên $~goc(HCE) = goc(HAE)$ (hai góc nội tiếp cùng chắn cung $HE$).\nGóc $HAE$ cũng là góc $HAD$ nên $~goc(HCE) = goc(ACB)$, tức là $~goc(BCE) = goc(ACB)$.\n$D$ nằm giữa $A$ và $E$ nên tia $CB$ nằm giữa hai tia $CA$ và $CE$.\nVậy $CB$ là tia phân giác của góc $ACE$."
+              ]
+            }
+          ]
+        },
+        {
+          "ten": "Bài 5", "diem": 1,
+          "muc": [
+            { "ten": "Câu a, chiều cao", "diem": 0.5, "dat": "Chỉ ra tam giác vuông (trên hình hay bằng lời), viết đúng hệ thức lượng giác (sin, cos, tan hay cot đều được), ra đúng số của bài giải. Chưa làm tròn, làm tròn tới số khác hay quên đơn vị vẫn đạt.", "nua": "Hệ thức đúng mà bấm máy sai, hay viết xong rồi dừng; lấy nhầm một số đo, như đường kính thay cho bán kính; hoặc chỉ ghi phép tính đúng, không nói tam giác nào vuông và cũng không vẽ hình.", "chua": "Chọn sai tỉ số, kể cả khi vì đặt góc nhầm chỗ trên hình; mới vẽ hình; hoặc chỉ ghi đáp số.", "khen": "Bài 5, con tìm đúng tam giác vuông để tính chiều cao.", "sua": "Bài 5 câu a, con vẽ tam giác vuông, ghi số đo lên, xem cạnh nào là đối, kề, huyền rồi mới chọn tỉ số lượng giác cho hợp.", "sua_ngan": "vẽ tam giác vuông, ghi số đo lên, xem cạnh đối, kề, huyền rồi mới chọn tỉ số lượng giác cho hợp" },
+            { "ten": "Câu b, hình tròn xoay", "diem": 0.5, "dat": "Đúng công thức, thay đúng bán kính và chiều cao, ra đúng số của bài giải. Chưa làm tròn, làm tròn tới số khác, lệch một chút vì làm tròn sớm hay vì lấy 3,14 đều vẫn đạt, xem dòng \"Riêng đề này\". Câu a sai mà câu b làm đúng cách theo chiều cao ấy, hay quên đơn vị, cũng vẫn đạt.", "nua": "Chỉ hụt một chỗ, như lấy đường kính thay cho bán kính hay bấm máy sai. Chưa tính được chiều cao mà đã viết đúng công thức, thay đúng bán kính, cũng được một nửa.", "chua": "Sai công thức, hụt từ hai chỗ trở lên, không kể lỗi của câu a, hoặc chỉ ghi đáp số.", "khen": "Bài 5, con nhớ đúng công thức và thay số cẩn thận.", "sua": "Bài 5 câu b, con viết công thức trước, đổi đường kính ra bán kính, rồi mới thay số và bấm máy.", "sua_ngan": "viết công thức trước, đổi đường kính ra bán kính, rồi mới thay số và bấm máy" }
+          ],
+          "de": [
+            {
+              "hoi": "Đống muối hình nón",
+              "cham": ["Chưa làm tròn thì chiều cao là 1,8746 m. Ra 1,8 m vì lấy $~tan(32°) ~= 0,6$ thì vẫn đạt, nhắc con giữ nguyên số trong máy.", "Chưa làm tròn thì thể tích là 17,67 m³. Làm tròn sớm nên ra 17 m³ hay 19 m³ vẫn đạt. Đã trừ ở câu a vì lấy 6 m làm bán kính thì ở đây không trừ nữa. Quên chia 3 (ra 53 m³) là sai công thức."],
+              "doc": "Trên cánh đồng muối có một đống muối dạng hình nón, đường kính đáy 6 m. Đường sinh của hình nón tạo với mặt đất một góc 32°. Vẽ tam giác vuông cần dùng, rồi tính.\na) Tính chiều cao của đống muối, làm tròn đến chữ số thập phân thứ nhất.\nb) Tính thể tích của đống muối. Dùng phím $pi$, chỉ làm tròn ở kết quả cuối, đến hàng đơn vị.",
+              "kh": "non d=6 h=3*tan(32°); V",
+              "tg": "diem: A 0 0, O 3 0, S 3 (3*tan(32°)), B 6 0",
+              "hinh": { "loai": "phang", "diem": { "A": "0 0", "B": "6 0", "S": "A 32 B 32", "O": "AB 1/2" }, "doan": "ABSA", "dut": "SO", "vuong": "SOA", "goc": [["SAO", "32°", 1]], "do": { "AB": "6 m" }, "ben": { "A": "trai", "B": "phai", "S": "tren", "O": "duoi phai" }, "cao": 130 },
+              "mau": [
+                "a) Gọi $S$ là đỉnh, $O$ là tâm đáy, $A$ là một điểm trên mép đáy của đống muối. Bán kính đáy là $~OA = 6 : 2 = 3$ (m).\nTam giác $SOA$ vuông tại $O$ có $~goc(SAO) = 32°$ nên\n$~SO = OA * tan(SAO)$\n$~SO = 3 * tan(32°) ~= 1,9$ (m)\nVậy đống muối cao khoảng 1,9 m.",
+                "b) Thể tích đống muối là $~V = 1/3 pi * OA^2 * SO$\n$~V = 1/3 pi * 3^2 * 3 * tan(32°) ~= 18$ (m³)\nVậy thể tích đống muối khoảng 18 m³."
+              ]
+            },
+            {
+              "hoi": "Ống khói nhà máy",
+              "cham": ["Chưa làm tròn thì chiều cao là 31,5141 m. Cộng thêm bán kính vào bóng (ra 32,9 m) là lấy nhầm một số đo, được một nửa.", "Chưa làm tròn thì diện tích là 297,01 m². Viết $~pi * 3 * AB$, tức pi nhân đường kính nhân chiều cao, là đúng. Tính thêm hai đáy (ra 311 m²) là hụt một chỗ. Quên nhân 2 (ra 149 m²) hay nhân với bán kính bình phương là sai công thức."],
+              "doc": "Một ống khói hình trụ dựng thẳng đứng trên mặt đất phẳng, đường kính đáy 3 m. Lúc tia nắng tạo với mặt đất một góc 42° thì bóng của ống khói dài 35 m, đo từ mép chân ống khói ở phía có bóng. Vẽ tam giác vuông cần dùng, rồi tính.\na) Tính chiều cao của ống khói, làm tròn đến chữ số thập phân thứ nhất.\nb) Người ta chỉ sơn mặt xung quanh của ống khói. Tính diện tích phải sơn. Dùng phím $pi$, chỉ làm tròn ở kết quả cuối, đến hàng đơn vị.",
+              "kh": "tru d=3 h=35*tan(42°); xq",
+              "tg": "diem: A 0 0, C 35 0, B 0 (35*tan(42°))",
+              "hinh": { "loai": "phang", "diem": { "A": "0 0", "C": "35 0", "B": "A 90 C 42" }, "doan": "ABCA", "vuong": "BAC", "goc": [["ACB", "42°", 1]], "do": { "AC": "35 m" }, "ben": { "A": "duoi trai", "B": "tren", "C": "phai" }, "cao": 160 },
+              "mau": [
+                "a) Gọi $A$ là điểm trên mép chân ống khói, ở phía có bóng, $B$ là điểm trên miệng ống ở ngay trên $A$, $AC$ là bóng trên mặt đất.\nTam giác $ABC$ vuông tại $A$ có $~AC = 35$ (m), $~goc(ACB) = 42°$ nên\n$~AB = AC * tan(ACB)$\n$~AB = 35 * tan(42°) ~= 31,5$ (m)\nVậy ống khói cao khoảng 31,5 m.",
+                "b) Bán kính đáy là $3 : 2 = 1,5$ (m). Diện tích xung quanh của ống khói là\n$~S_xq = 2pi * 1,5 * AB$\n$~S_xq = 2pi * 1,5 * 35 * tan(42°) ~= 297$ (m²)\nVậy diện tích phải sơn khoảng 297 m²."
+              ]
+            },
+            {
+              "hoi": "Bể nước và cái thang",
+              "cham": ["Chưa làm tròn thì chiều cao là 4,6985 m. Ra 4,5 m vì lấy $~sin(70°) ~= 0,9$ thì vẫn đạt, nhắc con giữ nguyên số trong máy.", "Chưa làm tròn thì thể tích là 59,04 m³. Làm tròn sớm nên ra 57 m³ hay 63 m³ vẫn đạt. Nhân thêm $1/3$ là nhầm sang hình nón, sai công thức."],
+              "doc": "Một bể nước hình trụ đặt trên mặt đất phẳng, đường kính đáy 4 m, thành và đáy bể mỏng không đáng kể. Một cái thang dài 5 m dựa vào bể, đầu trên vừa chạm mép bể, thang tạo với mặt đất một góc 70°. Vẽ tam giác vuông cần dùng, rồi tính.\na) Tính chiều cao của bể, làm tròn đến chữ số thập phân thứ nhất.\nb) Bể chứa được nhiều nhất bao nhiêu mét khối nước? Dùng phím $pi$, chỉ làm tròn ở kết quả cuối, đến hàng đơn vị.",
+              "kh": "tru d=4 h=5*sin(70°); V",
+              "tg": "diem: A 0 0, H (5*cos(70°)) 0, B (5*cos(70°)) (5*sin(70°))",
+              "hinh": { "loai": "phang", "diem": { "A": "0 0", "B": "A 70 5", "x": "9 0", "H": "B _ Ax" }, "doan": "AHBA", "vuong": "AHB", "goc": [["BAH", "70°", 1]], "do": { "AB": "5 m" }, "ben": { "A": "trai", "B": "tren", "H": "phai" }, "cao": 230 },
+              "mau": [
+                "a) Gọi $A$ là chân thang, $B$ là chỗ thang chạm mép bể, $H$ là chân thành bể ở ngay dưới $B$.\nTam giác $ABH$ vuông tại $H$ có $~AB = 5$ (m), $~goc(BAH) = 70°$ nên\n$~BH = AB * sin(BAH)$\n$~BH = 5 * sin(70°) ~= 4,7$ (m)\nVậy bể cao khoảng 4,7 m.",
+                "b) Bán kính đáy là $4 : 2 = 2$ (m). Thể tích của bể là $~V = pi * 2^2 * BH$\n$~V = pi * 2^2 * 5 * sin(70°) ~= 59$ (m³)\nVậy bể chứa được nhiều nhất khoảng 59 m³ nước."
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "bo": ["dt1/a2", "dt2/b4", "dt3/a2", "dt4/a2", "dt4/b2", "dt6/a1", "dt6/b2", "dt7/a1", "pb4/c5", "dt6/b7", "he4/c4", "bp6/a3", "cb6/b4", "cb6/c3", "cb8/b3", "cb8/b4", "lg2/c2", "lg5/a1", "dt9/a1", "dt9/c1", "pb6/a1", "pb6/c1", "ts6/b2", "nt2/c1", "nt6/a1", "nt6/c1", "nt8/c1", "tn1/c3", "tn2/c5", "nt8/b1", "nt8/a8", "nt8/b8", "nt8/c8", "nt1/c2", "nt3/b2", "nt4/b2", "thi-nt/a5", "dt2/b2", "pb9/a2", "pb9/b1", "thi-pb/a2", "thi-pb/a5", "thi-pb/b1"],
+  "y": [
+    {
+      "id": "a",
+      "ten": "Tổng hợp đại số cuối năm",
+      "ghi_nho": [
+        "Biết tổng và tích hai nghiệm dương thì bình phương $sqrt(x_1) + sqrt(x_2)$ lên là tính được.",
+        "Xác suất là số kết quả thuận lợi chia cho số kết quả có thể xảy ra."
+      ],
+      "cau": [
+        {
+          "id": "a1", "dang": "dung-sai", "muc": 3,
+          "de": "Phương trình $~x^2 - 9x + 4 = 0$ có hai nghiệm $x_1$, $x_2$. Mỗi ý sau đúng hay sai?",
+          "bh": "x^2 - 9x + 4 = 0",
+          "cac_y": [
+            { "c": "Cả hai nghiệm đều là số dương.", "dung": true, "vi": "$delta$ bằng 65, là số dương. Tổng bằng 9, tích bằng 4 đều dương nên hai nghiệm cùng dương." },
+            { "c": "$~x_1^2 + x_2^2 = 81$", "dung": false, "vi": "81 là $(x_1 + x_2)^2$, còn phải bớt $2x_1x_2$: $81 - 2 * 4 = 73$." },
+            { "c": "$~sqrt(x_1) * sqrt(x_2) = 2$", "dung": true, "vi": "Hai nghiệm dương nên $~sqrt(x_1) * sqrt(x_2) = sqrt(x_1x_2)$, là căn của 4." },
+            { "c": "$~sqrt(x_1) + sqrt(x_2) = 3$", "dung": false, "vi": "Bình phương tổng ấy được $9 + 2 * 2 = 13$, nên tổng bằng $sqrt(13)$. Căn của một tổng khác tổng hai căn." }
+          ],
+          "goi_y": ["Tính tổng và tích hai nghiệm trước, chưa cần giải.", "Muốn biết $sqrt(x_1) + sqrt(x_2)$ thì bình phương nó lên."],
+          "giai": ["Tổng hai nghiệm bằng 9, tích bằng 4 nên hai nghiệm cùng dương, tổng các bình phương là $81 - 8 = 73$.", "Tích hai căn là $sqrt(4) = 2$. Bình phương của tổng hai căn là $9 + 2 * 2 = 13$ nên tổng hai căn bằng $sqrt(13)$."],
+          "khac": [
+            {
+              "de": "Phương trình $~x^2 - 13x + 25 = 0$ có hai nghiệm $x_1$, $x_2$. Mỗi ý sau đúng hay sai?",
+              "bh": "x^2 - 13x + 25 = 0",
+              "cac_y": [
+                { "c": "Tích hai nghiệm bằng 13.", "dung": false, "vi": "13 là tổng. Tích hai nghiệm bằng $c/a$, là 25." },
+                { "c": "$~1/x_1 + 1/x_2 = 13/25$", "dung": true, "vi": "Quy đồng được tổng chia cho tích." },
+                { "c": "$~sqrt(x_1) * sqrt(x_2) = 5$", "dung": true, "vi": "Hai nghiệm dương nên $~sqrt(x_1) * sqrt(x_2) = sqrt(x_1x_2)$, là căn của 25." },
+                { "c": "$~sqrt(x_1) + sqrt(x_2) = sqrt(13)$", "dung": false, "vi": "Bình phương tổng ấy được $13 + 2 * 5 = 23$, nên tổng bằng $sqrt(23)$." }
+              ],
+              "goi_y": ["Tính tổng và tích hai nghiệm trước, chưa cần giải.", "Muốn biết $sqrt(x_1) + sqrt(x_2)$ thì bình phương nó lên."],
+              "giai": ["Tổng hai nghiệm bằng 13, tích bằng 25 nên tổng hai nghịch đảo là $13/25$.", "Tích hai căn là $sqrt(25) = 5$. Bình phương của tổng hai căn là $13 + 2 * 5 = 23$ nên tổng hai căn bằng $sqrt(23)$."]
+            }
+          ]
+        },
+        {
+          "id": "a2", "dang": "dien", "muc": 3, "kieu": "phan-so",
+          "tham": { "c": "2..4", "g": "2..4", "k": "5..12", "d": "1..6", "n": "20..40" },
+          "voi": ["g*k - d != d", "ucln(n;k) = 1"],
+          "de": "Chọn ngẫu nhiên một số tự nhiên từ 1 đến {n}. Tính xác suất để số được chọn là nghiệm của bất phương trình $~{c+g}x - {g*k-d} > {c}x + {d}$.",
+          "ks": { "kg": { "x": "1..{n}" }, "E": "{c+g}*x - {g*k-d} > {c}*x + {d}", "hoi": "P(E)" },
+          "dap": "{n-k}/{n}",
+          "goi_y": ["Giải bất phương trình trước: chuyển các hạng tử chứa $x$ về một vế.", "$~x > {k}$. Từ 1 đến {n} có bao nhiêu số như thế?"],
+          "giai": ["$~{c+g}x - {c}x > {d} + {g*k-d}$, tức là $~{g}x > {g*k}$, suy ra $~x > {k}$.", "Từ 1 đến {n} có ${n} - {k} = {n-k}$ số lớn hơn {k}.", "Số nào cũng dễ được chọn như nhau nên xác suất là ${n-k}/{n}$."]
+        }
+      ]
+    },
+    {
+      "id": "b",
+      "ten": "Tổng hợp hình học cuối năm",
+      "ghi_nho": [
+        "Bán kính đường tròn ngoại tiếp tam giác đều cạnh $a$ là $(a sqrt(3))/3$, của hình vuông cạnh $a$ là $(a sqrt(2))/2$.",
+        "Quay hình chữ nhật quanh một cạnh thì cạnh ấy là chiều cao, cạnh kia là bán kính đáy của hình trụ."
+      ],
+      "cau": [
+        {
+          "id": "b1", "dang": "dung-sai", "muc": 3,
+          "de": "Tam giác đều $ABC$ cạnh 6 cm nội tiếp đường tròn $(O)$. Điểm $M$ thuộc cung nhỏ $BC$ ($M$ khác $B$ và $C$). Mỗi ý sau đúng hay sai?",
+          "nt": "B 0 0; C 6 0; A B 60 C 60; O ngoai ABC; M O 225..315 3,4641016",
+          "cac_y": [
+            { "c": "Đường tròn $(O)$ có bán kính $2sqrt(3)$ cm.", "dung": true, "vi": "$~R = (6sqrt(3))/3 = 2sqrt(3)$ (cm)", "dt": "6*sqrt(3)/3 = 2sqrt(3)" },
+            { "c": "$~goc(BMC) = 60°$", "dung": false, "vi": "$ABMC$ là tứ giác nội tiếp nên $~goc(BMC) = 180° - 60° = 120°$." },
+            { "c": "Hình quạt ứng với cung nhỏ $BC$ có diện tích $4pi$ cm².", "dung": true, "vi": "$~goc(BOC) = 120°$ nên $~S = 120/360 * pi * (2sqrt(3))^2 = 4pi$ (cm²).", "dt": "120/360*pi*(2sqrt(3))^2 = 4pi" },
+            { "c": "Khoảng cách từ $O$ đến $BC$ bằng 3 cm.", "dung": false, "vi": "Khoảng cách ấy bằng nửa bán kính, tức là $sqrt(3)$ cm. 3 cm là nửa cạnh $BC$.", "dt": "sqrt((2sqrt(3))^2 - 3^2) = 3" }
+          ],
+          "goi_y": ["Tính bán kính trước, theo cạnh của tam giác đều.", "Góc $BAC$ và góc $BMC$ là hai góc đối của một tứ giác nội tiếp."],
+          "giai": ["$~R = 2sqrt(3)$ (cm), khoảng cách từ $O$ đến $BC$ là $sqrt(12 - 9) = sqrt(3)$ (cm).", "$~goc(BMC) = 180° - 60° = 120°$. Góc ở tâm $BOC$ bằng $120°$ nên hình quạt có diện tích $120/360 * pi * 12 = 4pi$ (cm²)."],
+          "khac": [
+            {
+              "de": "Hình vuông $ABCD$ cạnh 8 cm nội tiếp đường tròn $(O)$. Điểm $M$ thuộc cung nhỏ $AB$ ($M$ khác $A$ và $B$). Mỗi ý sau đúng hay sai?",
+              "nt": "A 0 0; B 8 0; C 8 8; D 0 8; O AC 1/2; M O 235..305 5,6568542",
+              "cac_y": [
+                { "c": "Đường tròn $(O)$ có bán kính 8 cm.", "dung": false, "vi": "Đường chéo $AC$ là đường kính, $~AC = 8sqrt(2)$ (cm) nên $~R = 4sqrt(2)$ (cm).", "dt": "8*sqrt(2)/2 = 8" },
+                { "c": "$~goc(AMB) = 135°$", "dung": true, "vi": "$AMBC$ là tứ giác nội tiếp, $~goc(ACB) = 45°$ nên $~goc(AMB) = 180° - 45° = 135°$." },
+                { "c": "Cung nhỏ $AB$ dài $2sqrt(2) pi$ cm.", "dung": true, "vi": "Cung nhỏ $AB$ có số đo $90°$ nên dài $90/180 * pi * 4sqrt(2) = 2sqrt(2) pi$ (cm).", "dt": "90/180*pi*4sqrt(2) = 2sqrt(2)*pi" },
+                { "c": "Khoảng cách từ $O$ đến $AB$ bằng 4 cm.", "dung": true, "vi": "$O$ là tâm hình vuông nên cách mỗi cạnh một đoạn bằng nửa cạnh.", "dt": "sqrt((4sqrt(2))^2 - 4^2) = 4" }
+              ],
+              "goi_y": ["Đường chéo của hình vuông là đường kính của $(O)$.", "Góc $ACB$ và góc $AMB$ là hai góc đối của một tứ giác nội tiếp."],
+              "giai": ["$~AC = 8sqrt(2)$ (cm) nên $~R = 4sqrt(2)$ (cm), khoảng cách từ $O$ đến $AB$ là $8 : 2 = 4$ (cm).", "$~goc(AMB) = 180° - 45° = 135°$. Cung nhỏ $AB$ dài $90/180 * pi * 4sqrt(2) = 2sqrt(2) pi$ (cm)."]
+            }
+          ]
+        },
+        {
+          "id": "b2", "dang": "dien", "muc": 3,
+          "tham": { "p": "2..6", "q": "5..12" },
+          "voi": ["q - p >= 2"],
+          "de": "Hình chữ nhật có chu vi {2*p+2*q} cm và diện tích {p*q} cm². Quay hình chữ nhật ấy một vòng quanh cạnh **dài** thì được một hình trụ. Tính thể tích hình trụ, viết đáp số theo $pi$.",
+          "kh": "tru r={p} h={q}; V",
+          "dap": "{p*p*q}", "don_vi": "π cm³",
+          "goi_y": ["Hai cạnh có tổng {p+q} và tích {p*q}. Đó là hai nghiệm của phương trình bậc hai nào?", "Quay quanh cạnh dài thì cạnh dài là chiều cao, cạnh ngắn là bán kính đáy."],
+          "giai": ["Hai cạnh là hai nghiệm của $~x^2 - {p+q}x + {p*q} = 0$, tức là {p} cm và {q} cm.", "Hình trụ có $~R = {p}$ (cm), $~h = {q}$ (cm).", "$~V = pi * {p}^2 * {q} = {p*p*q}pi$ (cm³)"]
+        }
+      ]
+    }
+  ]
+}

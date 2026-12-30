@@ -146,7 +146,7 @@
             "chua": "Làm sai cách nên ẩn không mất, hoặc bỏ hẳn bước này.",
             "khen": "Con biết làm mất một ẩn và nói rõ mình làm gì.",
             "sua": "Con xem lại bước nhân rồi cộng hoặc trừ hai phương trình, nhân thì nhân cả vế phải.",
-            "sua_ngan": "bước làm mất một ẩn"
+            "sua_ngan": "ghi rõ cách làm, thế hay nhân rồi cộng trừ, và tính lại từng số, nhân thì nhân cả vế phải"
           },
           {
             "ten": "Tìm đúng hai số",
@@ -155,7 +155,7 @@
             "chua": "Sai cả hai số, hoặc chỉ ghi đáp số.",
             "khen": "Con tính đúng cả hai số.",
             "sua": "Con thế số vừa tìm vào phương trình rồi tính lại số còn lại.",
-            "sua_ngan": "chỗ tính hai số"
+            "sua_ngan": "tính lại số thứ nhất rồi thế vào một phương trình để tìm số còn lại"
           },
           {
             "ten": "Câu kết luận",
@@ -164,7 +164,7 @@
             "chua": "Quên câu kết luận, hoặc viết $y$ trước $x$.",
             "khen": "Con nhớ viết câu kết luận.",
             "sua": "Con viết thêm câu \"Vậy hệ phương trình có nghiệm là\" ở cuối bài.",
-            "sua_ngan": "câu kết luận"
+            "sua_ngan": "viết câu \"Vậy\" nêu nghiệm của hệ ở cuối bài, x trước, y sau"
           },
           {
             "ten": "Trình bày",
@@ -173,7 +173,7 @@
             "chua": "Viết dồn một dòng, tẩy xoá khó đọc, hoặc các bước không nối nhau.",
             "khen": "Bài con trình bày gọn gàng, dễ theo dõi.",
             "sua": "Con viết mỗi bước xuống một dòng cho dễ đọc.",
-            "sua_ngan": "cách trình bày"
+            "sua_ngan": "viết lại cho mỗi bước một dòng"
           }
         ],
         "uu_tien": [

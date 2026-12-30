@@ -154,7 +154,7 @@
             "chua": "Chưa cho hai biểu thức của $y$ bằng nhau.",
             "khen": "Con lập đúng phương trình hoành độ giao điểm.",
             "sua": "Con cho hai biểu thức của y bằng nhau, rồi chuyển từng số, nhớ đổi dấu.",
-            "sua_ngan": "bước lập phương trình"
+            "sua_ngan": "cho hai biểu thức của y bằng nhau rồi chuyển vế lại, nhớ đổi dấu"
           },
           {
             "ten": "Giải phương trình",
@@ -163,7 +163,7 @@
             "chua": "Chỉ ghi nghiệm bấm từ máy, hoặc dùng sai công thức.",
             "khen": "Con tính delta và hai nghiệm rất cẩn thận.",
             "sua": "Con viết rõ a, b, c kèm dấu rồi tính lại delta từng bước.",
-            "sua_ngan": "chỗ tính delta và nghiệm"
+            "sua_ngan": "viết rõ a, b, c kèm dấu rồi tính lại delta và hai nghiệm"
           },
           {
             "ten": "Tìm tung độ",
@@ -172,7 +172,7 @@
             "chua": "Dừng ở hoành độ, không tính tung độ.",
             "khen": "Con không quên tính tung độ của cả hai điểm.",
             "sua": "Tìm được x rồi, con thay vào đường thẳng để tính nốt y.",
-            "sua_ngan": "bước tính tung độ"
+            "sua_ngan": "thay từng số x vào đường thẳng để tính y"
           },
           {
             "ten": "Kết luận, trình bày",
@@ -181,7 +181,7 @@
             "chua": "Quên câu kết luận, hoặc viết hai hoành độ thành một điểm.",
             "khen": "Con kết luận rõ ràng, trình bày gọn.",
             "sua": "Con viết thêm câu \"Vậy\" nêu đủ hai điểm, mỗi điểm là một cặp số.",
-            "sua_ngan": "câu kết luận"
+            "sua_ngan": "viết câu \"Vậy\" nêu đủ hai điểm, mỗi điểm là một cặp số"
           }
         ],
         "uu_tien": [

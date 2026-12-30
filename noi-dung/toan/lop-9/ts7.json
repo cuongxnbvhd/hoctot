@@ -153,7 +153,7 @@
             "chua": "Sót hoặc lặp từ hai kết quả trở lên; hoặc viết thêm kết quả không thể xảy ra, như rút không trả lại mà có (2, 2); hoặc bỏ hẳn bước này.",
             "khen": "Con kể đủ mọi kết quả, không sót cái nào.",
             "sua": "Con kể lại không gian mẫu theo thứ tự: giữ nguyên bước đầu, kể hết bước sau, rồi mới đổi bước đầu.",
-            "sua_ngan": "bước kể không gian mẫu"
+            "sua_ngan": "giữ nguyên bước đầu, kể hết bước sau, bỏ kết quả không thể xảy ra, rồi đếm lại"
           },
           {
             "ten": "Câu đồng khả năng",
@@ -162,7 +162,7 @@
             "chua": "Không có câu nào nói tới đồng khả năng.",
             "khen": "Con nhớ nói rõ các kết quả đồng khả năng.",
             "sua": "Con viết thêm câu nói các kết quả là đồng khả năng trước khi tính.",
-            "sua_ngan": "câu đồng khả năng"
+            "sua_ngan": "viết thêm câu nói các kết quả là đồng khả năng trước khi tính"
           },
           {
             "ten": "Kết quả thuận lợi",
@@ -171,7 +171,7 @@
             "chua": "Quên hoặc thừa từ hai kết quả trở lên.",
             "khen": "Con chọn đúng các kết quả thuận lợi.",
             "sua": "Con đọc lại biến cố, rồi xét từng kết quả xem cái nào hợp.",
-            "sua_ngan": "chỗ chọn kết quả thuận lợi"
+            "sua_ngan": "đọc lại biến cố, kể ra từng kết quả hợp rồi đếm lại"
           },
           {
             "ten": "Tính xác suất",
@@ -180,7 +180,7 @@
             "chua": "Chia ngược, lấy nhầm số để chia, hoặc không có đáp số.",
             "khen": "Con tính xác suất đúng cách.",
             "sua": "Con nhớ số kết quả thuận lợi ở trên, số phần tử của không gian mẫu ở dưới.",
-            "sua_ngan": "phép chia cuối bài"
+            "sua_ngan": "viết phép chia số kết quả thuận lợi cho số phần tử của không gian mẫu, rồi rút gọn lại"
           }
         ],
         "uu_tien": [

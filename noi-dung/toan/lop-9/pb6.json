@@ -150,7 +150,7 @@
             "chua": "Dùng Viète luôn mà không xét điều kiện.",
             "khen": "Con nhớ xét điều kiện có nghiệm trước.",
             "sua": "Con tính delta theo m trước, chắc có nghiệm rồi mới dùng Viète.",
-            "sua_ngan": "bước xét điều kiện"
+            "sua_ngan": "tính delta theo m, cho delta lớn hơn hoặc bằng 0 rồi giải ra điều kiện của m"
           },
           {
             "ten": "Tổng và tích",
@@ -159,7 +159,7 @@
             "chua": "Sai cả tổng lẫn tích, hoặc không ghi.",
             "khen": "Con ghi đúng tổng và tích hai nghiệm.",
             "sua": "Con nhớ tổng là trừ b chia a, tích là c chia a, rồi viết lại.",
-            "sua_ngan": "chỗ ghi tổng và tích"
+            "sua_ngan": "viết lại tổng là trừ b chia a, tích là c chia a"
           },
           {
             "ten": "Tìm ra m",
@@ -168,7 +168,7 @@
             "chua": "Coi tổng bình phương bằng bình phương của tổng, hoặc bỏ dở.",
             "khen": "Con biến đổi biểu thức của hai nghiệm rất chắc.",
             "sua": "Con nhớ tổng bình phương bằng bình phương của tổng trừ hai lần tích.",
-            "sua_ngan": "bước tìm m"
+            "sua_ngan": "thay tổng bình phương bằng bình phương của tổng trừ hai lần tích rồi tìm lại m"
           },
           {
             "ten": "Đối chiếu, kết luận",
@@ -177,7 +177,7 @@
             "chua": "Tìm ra $m$ rồi dừng, không đối chiếu và không kết luận.",
             "khen": "Con đối chiếu điều kiện cẩn thận.",
             "sua": "Tìm được m rồi, con so với điều kiện ở bước đầu và viết câu \"Vậy\".",
-            "sua_ngan": "bước đối chiếu điều kiện"
+            "sua_ngan": "so số m tìm được với điều kiện ở bước đầu rồi viết câu \"Vậy\""
           }
         ],
         "uu_tien": [

@@ -141,7 +141,7 @@
             "chua": "Dùng sai công thức, hoặc chỉ ghi đáp số.",
             "khen": "Con tính đúng độ dài cung.",
             "sua": "Con xem lại công thức độ dài cung, nhớ chia cho 180 và dùng bán kính.",
-            "sua_ngan": "phần độ dài cung"
+            "sua_ngan": "tính lại độ dài cung, nhớ chia cho 180 và dùng bán kính"
           },
           {
             "ten": "Diện tích",
@@ -150,7 +150,7 @@
             "chua": "Dùng sai công thức, hoặc chỉ ghi đáp số.",
             "khen": "Con tính đúng diện tích.",
             "sua": "Con xem lại công thức diện tích, nhớ chia cho 360 và bình phương bán kính.",
-            "sua_ngan": "phần diện tích"
+            "sua_ngan": "tính lại diện tích, nhớ chia cho 360 và bình phương bán kính"
           },
           {
             "ten": "Làm tròn và đơn vị",
@@ -159,7 +159,7 @@
             "chua": "Quên làm tròn, làm tròn sai, hoặc ghi nhầm đơn vị độ dài với diện tích.",
             "khen": "Con làm tròn và ghi đơn vị cẩn thận.",
             "sua": "Con xem lại đề bảo làm tròn tới đâu, và ghi đúng đơn vị cho từng câu.",
-            "sua_ngan": "chỗ làm tròn và đơn vị"
+            "sua_ngan": "bấm phím số pi, chỉ làm tròn ở bước cuối đúng như đề bảo, ghi đơn vị cho từng câu"
           },
           {
             "ten": "Trình bày",
@@ -168,7 +168,7 @@
             "chua": "Viết dồn một dòng, hoặc không có câu trả lời.",
             "khen": "Bài con trình bày gọn gàng, có câu trả lời.",
             "sua": "Con viết mỗi bước xuống một dòng và thêm câu \"Vậy\" ở cuối.",
-            "sua_ngan": "cách trình bày"
+            "sua_ngan": "viết mỗi bước một dòng, cuối bài viết câu \"Vậy\" trả lời đủ hai câu hỏi"
           }
         ],
         "uu_tien": [

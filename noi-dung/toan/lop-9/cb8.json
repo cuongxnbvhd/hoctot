@@ -148,7 +148,7 @@
             "chua": "Cộng tử với tử, mẫu với mẫu, hoặc chưa tìm được mẫu chung.",
             "khen": "Con quy đồng và gom tử rất cẩn thận.",
             "sua": "Con phân tích mẫu thành tích, xem mỗi phân thức còn thiếu ngoặc nào rồi mới gom tử.",
-            "sua_ngan": "bước quy đồng"
+            "sua_ngan": "phân tích mẫu thành tích, nhân thêm ngoặc còn thiếu rồi mới gom tử"
           },
           {
             "ten": "Rút gọn đến cùng",
@@ -157,7 +157,7 @@
             "chua": "Dừng ngay sau khi gom tử, hoặc gạch từng số hạng khi tử và mẫu còn là tổng, hiệu.",
             "khen": "Con rút gọn đến cùng, kết quả rất gọn.",
             "sua": "Con đặt nhân tử chung ở tử rồi gạch ngoặc giống nhau.",
-            "sua_ngan": "bước rút gọn"
+            "sua_ngan": "đặt nhân tử chung ở tử rồi gạch ngoặc giống nhau"
           },
           {
             "ten": "Tính giá trị",
@@ -166,7 +166,7 @@
             "chua": "Thay số vào chỗ có căn mà quên lấy căn.",
             "khen": "Con thay số và tính giá trị đúng.",
             "sua": "Con lấy căn của số đã cho trước, rồi mới thay vào.",
-            "sua_ngan": "câu tính giá trị"
+            "sua_ngan": "lấy căn của số đã cho, rồi thay vào kết quả rút gọn đúng"
           },
           {
             "ten": "Tìm số nguyên x",
@@ -175,7 +175,7 @@
             "chua": "Chỉ thử vài số rồi kết luận, hoặc bỏ trống.",
             "khen": "Con tìm đủ các số nguyên, không sót số nào.",
             "sua": "Con kể lại đủ ước, cả ước âm, rồi bình phương và đối chiếu điều kiện.",
-            "sua_ngan": "câu tìm số nguyên"
+            "sua_ngan": "kể đủ các ước của số ở tử, cả ước âm, tìm căn của x, bỏ số âm, rồi bình phương và đối chiếu điều kiện"
           }
         ],
         "uu_tien": [

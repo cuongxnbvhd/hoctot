@@ -155,7 +155,7 @@
             "chua": "Không có đủ hai góc vuông: bỏ trống, chỉ nói nhìn hình thấy, hay lấy luôn góc cùng chắn cung, hai góc đối cộng lại 180 độ như thể đã nội tiếp rồi.",
             "khen": "Con chứng minh nội tiếp đủ bước, có lí do rõ ràng.",
             "sua": "Con viết lại phần chứng minh nội tiếp: hai góc vuông, trung điểm cạnh huyền chung, bốn đoạn bằng nhau.",
-            "sua_ngan": "phần chứng minh nội tiếp"
+            "sua_ngan": "viết đủ các ý: hai góc vuông và vì sao vuông, trung điểm cạnh huyền chung, bốn đoạn bằng nhau"
           },
           {
             "ten": "Suy ra góc bằng nhau",
@@ -164,7 +164,7 @@
             "chua": "Viết luôn hai góc bằng nhau, thiếu cả hai điều ấy. Ghi lí do sai, như \"hai góc đối thì bằng nhau\", thì dù có nói nội tiếp cũng là chưa.",
             "khen": "Con biết lấy câu a làm bàn đạp cho câu b.",
             "sua": "Con ghi thêm vì sao hai góc bằng nhau: cùng chắn cung nào của đường tròn ở câu a.",
-            "sua_ngan": "lí do hai góc bằng nhau ở câu b"
+            "sua_ngan": "viết thêm hai góc ấy cùng chắn cung nào của đường tròn ở câu a"
           },
           {
             "ten": "Hình vẽ và trình bày",
@@ -173,7 +173,7 @@
             "chua": "Không có hình, hình vẽ sai đề, hay thiếu từ ba chữ, nét trở lên. Hụt cả hai bên, hình thiếu một, hai chỗ mà bài cũng viết dồn hay quên ghi câu a, câu b, cũng là chưa.",
             "khen": "Hình con vẽ rõ, bài viết mạch lạc.",
             "sua": "Con vẽ hình to hơn, ghi đủ chữ, và mỗi ý xuống một dòng.",
-            "sua_ngan": "hình vẽ và cách trình bày"
+            "sua_ngan": "vẽ hình to, ghi đủ chữ, ghi rõ câu a, câu b, mỗi ý xuống một dòng"
           }
         ],
         "uu_tien": [

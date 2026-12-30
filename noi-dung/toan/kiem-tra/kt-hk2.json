@@ -1,0 +1,507 @@
+{
+  "id": "kt-hk2",
+  "ten": "Kiểm tra học kì 2",
+  "phut": 90,
+  "buoi": [60, 30],
+  "chup": 5,
+  "phan": [
+    {
+      "ten": "Chọn đáp án", "dang": "chon", "diem": 0.25,
+      "lay": [
+        { "tu": ["pb1", "pb2", "pb3", "pb4", "pb5", "pb6", "pb7", "pb8", "pb9"], "cau": [1, 1, 1] },
+        { "tu": ["ts1", "ts2", "ts3", "ts4", "ts5", "ts6", "ts7"], "cau": [2, 1, 0] },
+        { "tu": ["nt1", "nt2", "nt3", "nt4", "nt5", "nt6", "nt7", "nt8"], "cau": [1, 0, 0] },
+        { "tu": ["nt1", "nt2", "nt3", "nt4", "nt5", "nt6", "nt7", "nt8", "kt-hk2/c"], "cau": [0, 1, 0] },
+        { "tu": ["nt1", "nt2", "nt3", "nt4", "nt5", "nt6", "nt7", "nt8", "kt-hk2/b"], "cau": [0, 0, 1] },
+        { "tu": ["tn1", "tn2", "tn3", "tn4"], "cau": [2, 0, 0] },
+        { "tu": ["tn1", "tn2", "tn3", "tn4", "kt-hk2/d"], "cau": [0, 1, 0] }
+      ]
+    },
+    {
+      "ten": "Đúng, sai", "dang": "dung-sai", "bac": [0, 0.1, 0.25, 0.5, 1],
+      "lay": [
+        { "tu": ["pb1", "pb2", "pb4", "pb5", "pb7", "pb8", "pb9", "ts1", "ts2", "ts3", "ts5", "ts6", "ts7", "thi-pb", "thi-ts", "kt-hk2/a"], "cau": 1 },
+        { "tu": ["nt1", "nt2", "nt3", "nt4", "nt5", "nt6", "nt7", "nt8", "tn1", "tn2", "tn3", "tn4", "thi-nt", "kt-hk2/b"], "cau": 1 }
+      ]
+    },
+    {
+      "ten": "Trả lời ngắn", "dang": "dien", "diem": 0.5,
+      "lay": [
+        { "tu": ["pb2", "pb3", "pb4", "pb5", "pb6", "pb7", "pb8", "pb9"], "cau": [0, 1, 0] },
+        { "tu": ["tn1", "tn2", "tn3", "tn4"], "cau": [0, 1, 0] },
+        { "tu": ["ts1", "ts2", "ts3", "ts4", "ts5", "ts6", "ts7", "thi-ts", "kt-hk2/a"], "cau": [0, 0, 1] },
+        { "tu": ["nt1", "nt2", "nt3", "nt4", "nt5", "nt6", "nt7", "nt8", "thi-nt", "kt-hk2/b"], "cau": [0, 0, 1] }
+      ]
+    },
+    {
+      "ten": "Tự luận",
+      "bai": [
+        {
+          "ten": "Bài 1", "diem": 1,
+          "muc": [
+            { "ten": "Câu a, tìm a", "diem": 0.5, "dat": "Có thay toạ độ của $M$ vào công thức của parabol và ra đúng $a$. Quên viết lại câu \"parabol là ...\" vẫn đạt. Quên ngoặc ở số âm mà vẫn ra đúng $a$ cũng đạt.", "nua": "Thay đúng mà tính nhầm một chỗ, như quên bình phương hoành độ hay sai dấu; hoặc thay nhầm chỗ $x$ với $y$ rồi tính tiếp đúng; hoặc chỉ ghi $a$ rồi thử lại thấy đúng.", "chua": "Không thay toạ độ điểm $M$, nhầm từ hai chỗ trở lên, hoặc chỉ ghi đáp số.", "khen": "Bài 1, con thay toạ độ điểm và tìm hệ số a rất chắc.", "sua": "Bài 1 câu a, con thay hoành độ vào x, tung độ vào y, nhớ bình phương hoành độ rồi mới nhân với a.", "sua_ngan": "thay hoành độ vào x, tung độ vào y, bình phương hoành độ rồi mới tìm a" },
+            { "ten": "Câu b, giao điểm", "diem": 0.5, "dat": "Cho hai biểu thức của $y$ bằng nhau, giải có bước (tính delta, đưa về tích, hay nhẩm nghiệm có ghi lí do như $~a + b + c = 0$, đều được), tìm đúng cả $x$ lẫn $y$ của hai điểm. Quên câu kết luận vẫn đạt.", "nua": "Lập đúng phương trình mà chỉ hụt một chỗ: tính nhầm một phép tính, kể cả khi vì thế mà ra vô nghiệm; bỏ sót một giao điểm; dừng ở hai hoành độ, hay tính sai tung độ; ghi ngược $x$ với $y$; chỉ ghi hai nghiệm, không nói tìm bằng cách nào. Sai trước kéo theo sai sau thì tính là một chỗ. Câu a sai thì câu b làm đúng cách theo $a$ ấy, hay chỉ hụt một chỗ, đều được một nửa.", "chua": "Chưa cho hai biểu thức của $y$ bằng nhau; bỏ dở giữa chừng, chưa nói gì về nghiệm; hụt từ hai chỗ trở lên, không kể lỗi của câu a; hoặc chỉ ghi đáp số.", "khen": "Bài 1, con tìm giao điểm đủ cả hoành độ lẫn tung độ.", "sua": "Bài 1 câu b, con cho hai biểu thức của y bằng nhau, giải tìm x, rồi thay từng x vào đường thẳng để tính y.", "sua_ngan": "cho hai biểu thức của y bằng nhau, giải tìm x, rồi thay từng x vào để tính y" }
+          ],
+          "de": [
+            {
+              "hoi": "Parabol qua điểm (-3; 18)",
+              "cham": ["", "Để nguyên $~2x^2 - 2x - 4 = 0$ mà giải thì $~delta = 36$, vẫn đúng. Câu a ra $-6$ hay $-2$ thì phương trình vô nghiệm, (P) và (d) không cắt nhau."],
+              "doc": "Cho parabol (P): $~y = ax^2$ ($~a != 0$) đi qua điểm $M(-3; 18)$.\na) Tìm $a$.\nb) Với $a$ vừa tìm được, tìm toạ độ các giao điểm của (P) và đường thẳng (d): $~y = 2x + 4$.",
+              "bh": ["ham: 2x^2", "x^2 - x - 2 = 0"],
+              "mau": [
+                "a) Điểm $M(-3; 18)$ thuộc (P) nên $~18 = a * (-3)^2$, tức là $~9a = 18$.\nSuy ra $~a = 2$. Vậy (P) là parabol $~y = 2x^2$.",
+                "b) Phương trình hoành độ giao điểm của (P) và (d) là\n$~2x^2 = 2x + 4$ hay $~x^2 - x - 2 = 0$\n$~delta = (-1)^2 - 4 * 1 * (-2) = 9$, $~sqrt(delta) = 3$\nPhương trình có hai nghiệm $~x_1 = (1 + 3)/2 = 2$, $~x_2 = (1 - 3)/2 = -1$.\nVới $x$ bằng 2 thì $~y = 2 * 2 + 4 = 8$.\nVới $x$ bằng $-1$ thì $~y = 2 * (-1) + 4 = 2$.\nVậy (P) cắt (d) tại hai điểm $(2; 8)$ và $(-1; 2)$."
+              ]
+            },
+            {
+              "hoi": "Parabol qua điểm (-2; -12)",
+              "cham": ["", "Để nguyên $~-3x^2 - 6x + 9 = 0$ hay $~3x^2 + 6x - 9 = 0$ mà giải thì $~delta = 144$, vẫn đúng. Câu a ra 6 hay 3 thì phương trình vô nghiệm, (P) và (d) không cắt nhau."],
+              "doc": "Cho parabol (P): $~y = ax^2$ ($~a != 0$) đi qua điểm $M(-2; -12)$.\na) Tìm $a$.\nb) Với $a$ vừa tìm được, tìm toạ độ các giao điểm của (P) và đường thẳng (d): $~y = 6x - 9$.",
+              "bh": ["ham: -3x^2", "x^2 + 2x - 3 = 0"],
+              "mau": [
+                "a) Điểm $M(-2; -12)$ thuộc (P) nên $~-12 = a * (-2)^2$, tức là $~4a = -12$.\nSuy ra $~a = -3$. Vậy (P) là parabol $~y = -3x^2$.",
+                "b) Phương trình hoành độ giao điểm của (P) và (d) là\n$~-3x^2 = 6x - 9$ hay $~x^2 + 2x - 3 = 0$\n$~delta = 2^2 - 4 * 1 * (-3) = 16$, $~sqrt(delta) = 4$\nPhương trình có hai nghiệm $~x_1 = (-2 + 4)/2 = 1$, $~x_2 = (-2 - 4)/2 = -3$.\nVới $x$ bằng 1 thì $~y = 6 * 1 - 9 = -3$.\nVới $x$ bằng $-3$ thì $~y = 6 * (-3) - 9 = -27$.\nVậy (P) cắt (d) tại hai điểm $(1; -3)$ và $(-3; -27)$."
+              ]
+            },
+            {
+              "hoi": "Parabol qua điểm (-2; 16)",
+              "cham": ["", "Để nguyên $~4x^2 - 16x + 12 = 0$ mà giải thì $~delta = 64$, vẫn đúng. Câu a ra $-8$ thì hai nghiệm là $(-2 + sqrt(10))/2$ và $(-2 - sqrt(10))/2$; ra $-4$ thì là $-2 + sqrt(7)$ và $-2 - sqrt(7)$."],
+              "doc": "Cho parabol (P): $~y = ax^2$ ($~a != 0$) đi qua điểm $M(-2; 16)$.\na) Tìm $a$.\nb) Với $a$ vừa tìm được, tìm toạ độ các giao điểm của (P) và đường thẳng (d): $~y = 16x - 12$.",
+              "bh": ["ham: 4x^2", "x^2 - 4x + 3 = 0"],
+              "mau": [
+                "a) Điểm $M(-2; 16)$ thuộc (P) nên $~16 = a * (-2)^2$, tức là $~4a = 16$.\nSuy ra $~a = 4$. Vậy (P) là parabol $~y = 4x^2$.",
+                "b) Phương trình hoành độ giao điểm của (P) và (d) là\n$~4x^2 = 16x - 12$ hay $~x^2 - 4x + 3 = 0$\n$~delta = (-4)^2 - 4 * 1 * 3 = 4$, $~sqrt(delta) = 2$\nPhương trình có hai nghiệm $~x_1 = (4 + 2)/2 = 3$, $~x_2 = (4 - 2)/2 = 1$.\nVới $x$ bằng 3 thì $~y = 16 * 3 - 12 = 36$.\nVới $x$ bằng 1 thì $~y = 16 * 1 - 12 = 4$.\nVậy (P) cắt (d) tại hai điểm $(3; 36)$ và $(1; 4)$."
+              ]
+            }
+          ]
+        },
+        {
+          "ten": "Bài 2", "diem": 1,
+          "muc": [
+            { "ten": "Gọi ẩn, lập phương trình", "diem": 0.5, "dat": "Nói rõ $x$ là gì, có điều kiện (chỉ ghi lớn hơn 0 cũng được), ra đúng phương trình. Gọi ẩn khác, hoặc dùng hai ẩn với hai phương trình, mà đúng vẫn đạt. Phương trình viết khác bài giải thì thay giá trị đúng của ẩn mà con đã gọi vào, hai vế bằng nhau là đúng.", "nua": "Phương trình đúng mà quên nói ẩn là gì, quên điều kiện, hay quên cả hai; hoặc viết đúng cả hai đại lượng theo $x$, xem dòng \"Riêng đề này\", mà phương trình sai.", "chua": "Chưa tới mức một nửa; gọi ngược vai, xem dòng \"Riêng đề này\", dù phương trình trông giống bài giải; hoặc không lập phương trình nào.", "khen": "Bài 2, con dịch đề thành phương trình rất đúng.", "sua": "Bài 2, con ghi rõ ẩn là gì, kèm điều kiện, kẻ bảng viết từng đại lượng theo x rồi mới lập phương trình.", "sua_ngan": "ghi rõ x là gì, kèm điều kiện, viết từng đại lượng theo x rồi mới lập phương trình" },
+            { "ten": "Giải, trả lời", "diem": 0.5, "dat": "Có viết các bước khử mẫu, thu gọn, tìm hai nghiệm (tính delta, delta phẩy, nhẩm hay đưa về tích đều được), loại số không hợp điều kiện và trả lời đúng điều đề hỏi.", "nua": "Chỉ hụt một chỗ: tính nhầm một phép tính, kể cả khi khử mẫu; không viết câu loại nghiệm âm; quên câu trả lời hay trả lời thiếu; chỉ ghi nghiệm bấm máy. Phương trình lập sai mà giải đúng cách, hay chỉ hụt một chỗ như trên, cũng được một nửa. Ra số vô lí hay vô nghiệm thì con phải nói ra điều ấy mới được một nửa.", "chua": "Bỏ dở giữa chừng, sai cách, hụt từ hai chỗ trở lên (không kể lỗi lập phương trình), nhận cả số âm, ra số vô lí mà vẫn trả lời như thường, hoặc ra đáp số mà không lập phương trình nào.", "khen": "Bài 2, con giải phương trình đủ bước, loại nghiệm và trả lời đúng.", "sua": "Bài 2, con khử mẫu, thu gọn, tính delta từng bước, loại số không hợp điều kiện rồi viết câu trả lời.", "sua_ngan": "khử mẫu, thu gọn, tính delta từng bước, loại nghiệm không hợp rồi mới trả lời" }
+          ],
+          "de": [
+            {
+              "hoi": "Giải chạy",
+              "cham": ["Hai đại lượng là hai thời gian $15/x$ và $15/(x + 2)$ giờ. Gọi $x$ là vận tốc của Minh thì phương trình là $~15/(x - 2) - 15/x = 1/4$. Gọi $x$ là số giờ Nam chạy thì phương trình là $~15/(x - 1/4) - 15/x = 2$. Gọi Minh là $x$ mà viết Nam là $x + 2$ là ngược vai.", "Phải trả lời đủ vận tốc của cả hai bạn. Gọi $x$ là vận tốc của Minh thì hai nghiệm là 12 và $-10$. Gọi $x$ là số giờ Nam chạy thì hai nghiệm là 1,5 và $-1,25$, còn phải tính $15 : 1,5 = 10$ (km/h). Trừ ngược hai thời gian thì phương trình vô nghiệm; quên đổi 15 phút ra giờ thì ra khoảng 0,73 km/h, là số vô lí."],
+              "doc": "Giải bài toán sau bằng cách lập phương trình.\nTrong một giải chạy, Minh và Nam cùng xuất phát, chạy quãng đường dài 15 km. Mỗi giờ Minh chạy nhanh hơn Nam 2 km nên về đích sớm hơn Nam 15 phút. Tính vận tốc chạy của mỗi bạn.",
+              "pt": "15/x - 15/(x + 2) = 1/4", "dk": "x > 0",
+              "mau": [
+                "Gọi vận tốc chạy của Nam là $x$ (km/h). Điều kiện: $~x > 0$.\nVận tốc của Minh là $x + 2$ (km/h).\nNam chạy hết $15/x$ giờ, Minh chạy hết $15/(x + 2)$ giờ.\nĐổi 15 phút ra $1/4$ giờ. Minh về sớm hơn 15 phút nên ta có phương trình\n$~15/x - 15/(x + 2) = 1/4$",
+                "Khử mẫu: $~60(x + 2) - 60x = x(x + 2)$ hay $~x^2 + 2x - 120 = 0$.\n$~phay(delta) = 1^2 + 120 = 121$, $~sqrt(phay(delta)) = 11$\nPhương trình có hai nghiệm $~x_1 = -1 + 11 = 10$, $~x_2 = -1 - 11 = -12$.\nNghiệm 10 thoả mãn điều kiện, nghiệm $-12$ bị loại.\nVậy Nam chạy với vận tốc 10 km/h, Minh chạy với vận tốc 12 km/h."
+              ]
+            },
+            {
+              "hoi": "Đặt ống nước",
+              "cham": ["Hai đại lượng là hai số ngày $900/x$ và $900/(x + 15)$. Gọi $x$ là số ngày dự định thì phương trình là $~900/(x - 3) - 900/x = 15$. Gọi thực tế là $x$ mà viết dự định là $x + 15$ là ngược vai.", "Gọi $x$ là số ngày dự định thì hai nghiệm là 15 và $-12$, còn phải tính $900 : 15 = 60$ (m). Trừ ngược hai số ngày thì phương trình vô nghiệm."],
+              "doc": "Giải bài toán sau bằng cách lập phương trình.\nMột đội công nhân phải đặt 900 m đường ống nước sạch cho một xã. Thực tế, mỗi ngày đội đặt được nhiều hơn dự định 15 m nên xong sớm hơn dự định 3 ngày. Hỏi theo dự định, mỗi ngày đội phải đặt bao nhiêu mét ống?",
+              "pt": "900/x - 900/(x + 15) = 3", "dk": "x > 0",
+              "mau": [
+                "Gọi số mét ống đội dự định đặt mỗi ngày là $x$ (m). Điều kiện: $~x > 0$.\nThực tế mỗi ngày đội đặt được $x + 15$ (m).\nThời gian dự định là $900/x$ ngày, thời gian thực tế là $900/(x + 15)$ ngày.\nĐội xong sớm hơn 3 ngày nên ta có phương trình\n$~900/x - 900/(x + 15) = 3$",
+                "Khử mẫu: $~900(x + 15) - 900x = 3x(x + 15)$ hay $~x^2 + 15x - 4500 = 0$.\n$~delta = 15^2 + 4 * 4500 = 18225$, $~sqrt(delta) = 135$\nPhương trình có hai nghiệm $~x_1 = (-15 + 135)/2 = 60$, $~x_2 = (-15 - 135)/2 = -75$.\nNghiệm 60 thoả mãn điều kiện, nghiệm $-75$ bị loại.\nVậy theo dự định, mỗi ngày đội phải đặt 60 m ống."
+              ]
+            },
+            {
+              "hoi": "Xếp ghế hội trường",
+              "cham": ["Hai đại lượng là hai số ghế mỗi dãy $300/x$ và $300/(x - 3)$. Gọi $x$ là số ghế mỗi dãy lúc đầu thì phương trình là $~300/x - 300/(x + 5) = 3$. Gọi số dãy lúc sau là $x$ mà viết lúc đầu là $x - 3$ là ngược vai.", "Gọi $x$ là số ghế mỗi dãy lúc đầu thì hai nghiệm là 20 và $-25$, còn phải tính $300 : 20 = 15$ (dãy). Trừ ngược hai số ghế thì phương trình vô nghiệm."],
+              "doc": "Giải bài toán sau bằng cách lập phương trình.\nMột hội trường có 300 ghế, xếp thành các dãy, số ghế ở mỗi dãy bằng nhau. Để có chỗ làm sân khấu, người ta bớt đi 3 dãy và xếp thêm 5 ghế vào mỗi dãy còn lại thì vẫn vừa đủ 300 ghế. Hỏi lúc đầu hội trường có bao nhiêu dãy ghế?",
+              "pt": "300/(x - 3) - 300/x = 5", "dk": "x > 3",
+              "mau": [
+                "Gọi số dãy ghế lúc đầu là $x$ (dãy). Điều kiện: $x$ là số tự nhiên, $~x > 3$.\nSố dãy lúc sau là $x - 3$.\nLúc đầu mỗi dãy có $300/x$ ghế, lúc sau mỗi dãy có $300/(x - 3)$ ghế.\nLúc sau mỗi dãy nhiều hơn 5 ghế nên ta có phương trình\n$~300/(x - 3) - 300/x = 5$",
+                "Khử mẫu: $~300x - 300(x - 3) = 5x(x - 3)$ hay $~x^2 - 3x - 180 = 0$.\n$~delta = (-3)^2 + 4 * 180 = 729$, $~sqrt(delta) = 27$\nPhương trình có hai nghiệm $~x_1 = (3 + 27)/2 = 15$, $~x_2 = (3 - 27)/2 = -12$.\nNghiệm 15 thoả mãn điều kiện, nghiệm $-12$ bị loại.\nVậy lúc đầu hội trường có 15 dãy ghế."
+              ]
+            }
+          ]
+        },
+        {
+          "ten": "Bài 3", "diem": 1,
+          "muc": [
+            { "ten": "Vẽ hình, câu a", "diem": 0.5, "dat": "Hình đúng đề, đủ chữ. Nói hai tam giác nào vuông, vuông nhờ đâu (góc vuông đề cho sẵn thì không cần), chung cạnh huyền nào, rồi kết luận nội tiếp. Câu kết luận viết gọn vẫn đạt, như \"cách đều trung điểm\", \"thuộc đường tròn đường kính là cạnh ấy\", \"cùng nhìn cạnh ấy dưới góc vuông\" (lối này dặn con hỏi thầy cô có cho dùng không). Hình xoay, lật, hơi méo, thiếu nét đứt hay quên dấu góc vuông vẫn đúng.", "nua": "Mới được một bên. Hình vẽ đúng, đủ điểm, mà chứng minh bỏ trống hay còn thiếu: chưa đủ hai góc vuông, quên nói vuông nhờ đâu, chưa nói hai góc ấy cùng nhìn cạnh nào, hay viết hai góc vuông ấy là hai góc đối. Hoặc chứng minh đủ mà hình thiếu, sai hay không vẽ.", "chua": "Hỏng cả hai bên: hình thiếu, sai hay không vẽ, mà chứng minh cũng còn thiếu.", "khen": "Bài 3, hình con vẽ rõ, chứng minh nội tiếp đủ bước.", "sua": "Bài 3 câu a, con vẽ hình đủ chữ, tìm hai góc vuông cùng nhìn một cạnh, rồi lấy trung điểm cạnh ấy làm tâm.", "sua_ngan": "vẽ hình đủ chữ, tìm hai góc vuông cùng nhìn một cạnh rồi lấy trung điểm cạnh ấy làm tâm" },
+            { "ten": "Câu b, góc và độ dài", "diem": 0.5, "dat": "Hai góc bằng nhau có lí do: cùng chắn cung nào, đúng tên cung. Quên nhắc lại tứ giác nội tiếp ở câu a vẫn đạt. Tính ra đúng độ dài, có cách tính. Cách khác mà đúng, như tam giác đồng dạng hay diện tích, vẫn đạt. Lệch không quá 0,1 vì làm tròn, quên đơn vị, hay chưa làm được câu a mà ghi \"theo câu a\" cũng vẫn đạt.", "nua": "Xong trọn một trong hai việc: chứng minh hai góc bằng nhau, hoặc tính đúng độ dài có cách tính. Làm cả hai mà mỗi việc hụt một chỗ nhỏ (quên nói cung nào, tính nhầm một phép tính) cũng được một nửa.", "chua": "Chưa tới mức một nửa, hoặc chỉ ghi đáp số. Viết hai góc bằng nhau mà không có lí do hay lí do sai thì không phải là hụt nhỏ.", "khen": "Bài 3, con chứng minh hai góc bằng nhau và tính độ dài rất chắc.", "sua": "Bài 3 câu b, con ghi rõ hai góc cùng chắn cung nào, rồi tính độ dài bằng cos, tam giác đồng dạng hay diện tích.", "sua_ngan": "ghi rõ hai góc cùng chắn cung nào, rồi tính độ dài bằng cos, tam giác đồng dạng hay diện tích" }
+          ],
+          "de": [
+            {
+              "hoi": "Tam giác vuông và đường vuông góc",
+              "cham": ["Hai góc vuông là góc $BAC$ (đề cho) và góc $BKC$, cùng nhìn cạnh $BC$.", "Tính theo hai tam giác đồng dạng $MAB$ và $MKC$: $~CK/BA = MC/MB$ nên $~CK = 8 * 5/10 = 4$ (cm)."],
+              "doc": "Cho tam giác $ABC$ vuông tại $A$ có $~AB = 8$ cm. Điểm $M$ thuộc cạnh $AC$ sao cho $~AM = 6$ cm, $~MC = 5$ cm. Kẻ $CK$ vuông góc với đường thẳng $BM$ tại $K$ ($K$ nằm trên phần kéo dài của đoạn $BM$ về phía $M$). Vẽ hình (0,25 điểm, không cần đúng số đo) rồi làm hai câu sau.\na) Chứng minh tứ giác $ABCK$ nội tiếp đường tròn.\nb) Chứng minh $~goc(ABK) = goc(ACK)$ rồi tính độ dài $CK$.",
+              "nt": "A 0 0; B 0 8; M 6 0; C 11 0; K C _ BM; I BC 1/2",
+              "tg": "diem: A 0 0, B 0 8, M 6 0, C 11 0, K 7,8 -2,4, I 5,5 4",
+              "hinh": { "loai": "phang", "diem": { "A": "0 0", "B": "0 8", "M": "6 0", "C": "11 0", "K": "7,8 -2,4" }, "doan": "ABCA BK KC", "dut": "AK", "vuong": "BAC BKC", "ben": { "A": "trai", "B": "trai", "M": "tren phai", "C": "phai", "K": "duoi" }, "do": { "AB": "8 cm", "AM": "6 cm", "MC": "5 cm" }, "cao": 300 },
+              "mau": [
+                "a) Tam giác $ABC$ vuông tại $A$ (đề cho).\n$CK$ ⊥ $BM$ tại $K$ nên tam giác $KBC$ vuông tại $K$.\nGọi $I$ là trung điểm của $BC$, cạnh huyền chung của hai tam giác ấy.\nTrung tuyến ứng với cạnh huyền bằng nửa cạnh huyền nên $~IA = IB = IC$ và $~IK = IB = IC$.\nBốn điểm $A$, $B$, $C$, $K$ cách đều $I$ nên tứ giác $ABCK$ nội tiếp đường tròn tâm $I$.",
+                "b) Tứ giác $ABCK$ nội tiếp (câu a) nên $~goc(ABK) = goc(ACK)$ (hai góc nội tiếp cùng chắn cung $AK$).\nTam giác $ABM$ vuông tại $A$ nên $~BM = sqrt(8^2 + 6^2) = 10$ (cm).\nDo đó $~cos(ABM) = AB/BM = 4/5$. Mà góc $MCK$ bằng góc $ABM$ (vì $M$ nằm trên $AC$ và trên $BK$) nên $~cos(MCK) = 4/5$.\nTam giác $MKC$ vuông tại $K$ nên $~CK = MC * cos(MCK) = 5 * 4/5 = 4$ (cm)."
+              ]
+            },
+            {
+              "hoi": "Hình chữ nhật và đường vuông góc",
+              "cham": ["Hai góc vuông là góc $BCD$ (góc của hình chữ nhật, coi như đề cho) và góc $BHD$, cùng nhìn đoạn $BD$.", "Tính theo hai tam giác đồng dạng $ECD$ và $EHB$: $~BH/DC = EB/ED$ nên $~BH = 12 * 6,5/13 = 6$ (cm)."],
+              "doc": "Cho hình chữ nhật $ABCD$ có $~AB = 12$ cm. Điểm $E$ thuộc cạnh $BC$ sao cho $~BE = 6,5$ cm, $~EC = 5$ cm. Kẻ $BH$ vuông góc với đường thẳng $DE$ tại $H$ ($H$ nằm trên phần kéo dài của đoạn $DE$ về phía $E$). Vẽ hình (0,25 điểm, không cần đúng số đo) rồi làm hai câu sau.\na) Chứng minh tứ giác $BHCD$ nội tiếp đường tròn.\nb) Chứng minh $~goc(HBC) = goc(HDC)$ rồi tính độ dài $BH$.",
+              "nt": "B 0 0; C 11,5 0; D 11,5 12; A 0 12; E 6,5 0; H B _ DE; I BD 1/2",
+              "tg": "diem: B 0 0, C 11,5 0, D 11,5 12, A 0 12, E 6,5 0, H (6,5-2,5*5/13) (0-2,5*12/13), I 5,75 6",
+              "hinh": { "loai": "phang", "diem": { "A": "0 12", "B": "0 0", "C": "11,5 0", "D": "11,5 12", "E": "6,5 0", "H": "B _ DE" }, "doan": "ABCDA DH BH", "dut": "HC BD", "vuong": "BCD BHD", "ben": { "A": "tren trai", "B": "trai", "C": "phai", "D": "tren phai", "E": "duoi phai", "H": "duoi" }, "do": { "AB": "12 cm", "BE": "6,5 cm", "EC": "5 cm" }, "cao": 280 },
+              "mau": [
+                "a) $ABCD$ là hình chữ nhật nên tam giác $BCD$ vuông tại $C$.\n$BH$ ⊥ $DE$ tại $H$ nên tam giác $BHD$ vuông tại $H$.\nGọi $I$ là trung điểm của $BD$, cạnh huyền chung của hai tam giác ấy.\nTrung tuyến ứng với cạnh huyền bằng nửa cạnh huyền nên $~IC = IB = ID$ và $~IH = IB = ID$.\nBốn điểm $B$, $H$, $C$, $D$ cách đều $I$ nên tứ giác $BHCD$ nội tiếp đường tròn tâm $I$.",
+                "b) Tứ giác $BHCD$ nội tiếp (câu a) nên $~goc(HBC) = goc(HDC)$ (hai góc nội tiếp cùng chắn cung $HC$).\nTa có $~CD = AB = 12$ (cm). Tam giác $ECD$ vuông tại $C$ nên $~DE = sqrt(5^2 + 12^2) = 13$ (cm).\nDo đó $~cos(EDC) = CD/DE = 12/13$. Mà góc $HBE$ bằng góc $EDC$ (vì $E$ nằm trên $BC$ và trên $HD$) nên $~cos(HBE) = 12/13$.\nTam giác $BHE$ vuông tại $H$ nên $~BH = BE * cos(HBE) = 6,5 * 12/13 = 6$ (cm)."
+              ]
+            },
+            {
+              "hoi": "Hình thoi và đường cao",
+              "cham": ["Hai góc vuông là góc $BOC$ (hai đường chéo hình thoi vuông góc, con phải ghi) và góc $BHC$, cùng nhìn cạnh $BC$.", "Tính theo diện tích: hình thoi có diện tích $16 * 12 : 2 = 96$ (cm²), cạnh $CD$ dài 10 cm nên $~BH = 96 : 10 = 9,6$ (cm)."],
+              "doc": "Cho hình thoi $ABCD$ có hai đường chéo cắt nhau tại $O$, $~AC = 16$ cm, $~BD = 12$ cm. Kẻ $BH$ vuông góc với $CD$ tại $H$. Vẽ hình (0,25 điểm, không cần đúng số đo) rồi làm hai câu sau.\na) Chứng minh tứ giác $BOHC$ nội tiếp đường tròn.\nb) Chứng minh $~goc(OBH) = goc(OCH)$ rồi tính độ dài $BH$.",
+              "nt": "O 0 0; A -8 0; C 8 0; B 0 6; D 0 -6; H B _ CD; I BC 1/2",
+              "tg": "diem: O 0 0, A -8 0, C 8 0, B 0 6, D 0 -6, H 5,76 -1,68, I 4 3",
+              "hinh": { "loai": "phang", "diem": { "O": "0 0", "A": "-8 0", "C": "8 0", "B": "0 6", "D": "0 -6", "H": "5,76 -1,68" }, "doan": "ABCDA AC BD BH", "dut": "OH", "vuong": "BOC BHC", "ben": { "O": "duoi trai", "A": "trai", "B": "tren", "C": "phai", "D": "duoi", "H": "duoi phai" }, "cao": 180 },
+              "mau": [
+                "a) Hình thoi có hai đường chéo vuông góc nên tam giác $BOC$ vuông tại $O$.\n$BH$ ⊥ $CD$ tại $H$ nên tam giác $BHC$ vuông tại $H$.\nGọi $I$ là trung điểm của $BC$, cạnh huyền chung của hai tam giác ấy.\nTrung tuyến ứng với cạnh huyền bằng nửa cạnh huyền nên $~IO = IB = IC$ và $~IH = IB = IC$.\nBốn điểm $B$, $O$, $H$, $C$ cách đều $I$ nên tứ giác $BOHC$ nội tiếp đường tròn tâm $I$.",
+                "b) Tứ giác $BOHC$ nội tiếp (câu a) nên $~goc(OBH) = goc(OCH)$ (hai góc nội tiếp cùng chắn cung $OH$).\nTa có $~OC = 16 : 2 = 8$ (cm), $~OD = 12 : 2 = 6$ (cm).\nTam giác $OCD$ vuông tại $O$ nên $~CD = sqrt(8^2 + 6^2) = 10$ (cm) và $~cos(OCD) = OC/CD = 4/5$.\nMà góc $DBH$ bằng góc $OCD$ (vì $O$ nằm trên $BD$, $H$ nằm trên $CD$) nên $~cos(DBH) = 4/5$.\nTam giác $BHD$ vuông tại $H$ nên $~BH = BD * cos(DBH) = 12 * 4/5 = 9,6$ (cm)."
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "bo": ["pb4/c5", "pb2/b3", "pb4/c1", "pb4/c3", "pb4/c4", "pb9/a2", "pb9/a3", "pb9/a4", "pb9/b1", "pb9/b3", "pb9/b6", "nt6/a1", "nt6/a4", "nt6/c1", "nt6/c5", "nt8/c1", "ts6/b2", "nt7/c1", "tn2/a2", "tn3/a2", "nt6/a7", "nt8/a6", "nt3/b5", "pb9/a1", "nt2/b2", "nt2/c1"],
+  "y": [
+    {
+      "id": "a",
+      "ten": "Tổng hợp đại số và xác suất học kì 2",
+      "ghi_nho": ["Số giao điểm của parabol và đường thẳng là số nghiệm của phương trình hoành độ giao điểm. Xét **delta** là biết.", "Tần số tương đối là tần số chia cho tổng. Chọn ngẫu nhiên một phần tử thì xác suất cũng tính như vậy."],
+      "cau": [
+        {
+          "id": "a1", "dang": "dung-sai", "muc": 3,
+          "de": "Cho parabol (P): $~y = 3x^2$ và đường thẳng (d): $~y = 6x + m$, với $m$ là một số. Mỗi ý sau đúng hay sai?",
+          "cac_y": [
+            { "c": "(P) nhận trục tung làm trục đối xứng.", "dung": true, "vi": "Đồ thị của hàm số $~y = ax^2$ nào cũng nhận trục tung làm trục đối xứng." },
+            { "c": "Điểm $(-1; -3)$ thuộc (P).", "dung": false, "vi": "$3 * (-1)^2 = 3$, không phải $-3$." },
+            { "c": "Khi $~m = 24$, hai giao điểm của (P) và (d) có hoành độ là $-2$ và 4.", "dung": true, "vi": "$~3x^2 = 6x + 24$ hay $~x^2 - 2x - 8 = 0$, thử $-2$ và 4 đều đúng." },
+            { "c": "(P) và (d) chỉ có một điểm chung khi $~m = 3$.", "dung": false, "vi": "$~3x^2 - 6x - m = 0$ có $~phay(delta) = 9 + 3m$, bằng 0 khi $~m = -3$." }
+          ],
+          "goi_y": ["Muốn biết một điểm có thuộc (P) không thì thay hoành độ vào, so với tung độ.", "Lập phương trình hoành độ giao điểm rồi tính $phay(delta)$ theo $m$."],
+          "giai": ["Phương trình hoành độ giao điểm là $~3x^2 - 6x - m = 0$.", "Với $m$ bằng 24, hai nghiệm là $-2$ và 4. $phay(delta)$ bằng $9 + 3m$ nên chỉ có một điểm chung khi $~m = -3$."],
+          "khac": [
+            {
+              "de": "Cho parabol (P): $~y = -x^2$ và đường thẳng (d): $~y = 2x + m$, với $m$ là một số. Mỗi ý sau đúng hay sai?",
+              "cac_y": [
+                { "c": "Trừ gốc toạ độ, (P) nằm phía trên trục hoành.", "dung": false, "vi": "Hệ số $a$ bằng $-1$, là số âm, nên (P) nằm phía dưới trục hoành." },
+                { "c": "Điểm $(-5; 25)$ thuộc (P).", "dung": false, "vi": "$-(-5)^2 = -25$, không phải 25." },
+                { "c": "Khi $~m = -8$, hai giao điểm của (P) và (d) có hoành độ là $-4$ và 2.", "dung": true, "vi": "$~-x^2 = 2x - 8$ hay $~x^2 + 2x - 8 = 0$, thử $-4$ và 2 đều đúng." },
+                { "c": "(P) và (d) chỉ có một điểm chung khi $~m = 1$.", "dung": true, "vi": "$~x^2 + 2x + m = 0$ có $~phay(delta) = 1 - m$, bằng 0 khi $~m = 1$." }
+              ],
+              "goi_y": ["Muốn biết một điểm có thuộc (P) không thì thay hoành độ vào, so với tung độ.", "Lập phương trình hoành độ giao điểm rồi tính $phay(delta)$ theo $m$."],
+              "giai": ["Phương trình hoành độ giao điểm là $~x^2 + 2x + m = 0$.", "Với $m$ bằng $-8$, hai nghiệm là $-4$ và 2. $phay(delta)$ bằng $1 - m$ nên chỉ có một điểm chung khi $~m = 1$."]
+            }
+          ]
+        },
+        {
+          "id": "a2", "dang": "dung-sai", "muc": 3,
+          "de": "Bảng ghi số con mèo mà mỗi nhà trong ngõ Đông nuôi. Mỗi ý sau đúng hay sai?",
+          "hinh": { "loai": "bang", "hang": [["Số con mèo", "0", "1", "2", "3"], ["Tần số", "4", "8", "6", "2"]] },
+          "cac_y": [
+            { "c": "Tần số tương đối của số nhà nuôi 1 con là 40%.", "dung": true, "vi": "Có 20 nhà, $8/20 = 40%$", "ks": "100*B(2,2) == 40*S(2)" },
+            { "c": "Trên biểu đồ hình quạt tròn, phần nuôi 2 con có góc ở tâm $108°$.", "dung": true, "vi": "$6/20 * 360° = 108°$", "ks": "360*B(2,3) == 108*S(2)" },
+            { "c": "Cả ngõ nuôi 20 con mèo.", "dung": false, "vi": "20 là số nhà. Số mèo là $4 * 0 + 8 * 1 + 6 * 2 + 2 * 3 = 26$.", "ks": "4*0 + 8*1 + 6*2 + 2*3 == 20" },
+            { "c": "Chọn ngẫu nhiên một nhà, xác suất để nhà ấy nuôi ít nhất 2 con là $3/10$.", "dung": false, "vi": "Ít nhất 2 con là 2 con hoặc 3 con: $(6 + 2)/20 = 2/5$.", "ks": "10*(B(2,3) + B(2,4)) == 3*S(2)" }
+          ],
+          "goi_y": ["Cộng các tần số để biết ngõ có bao nhiêu nhà.", "Ít nhất 2 con thì tính cả những nhà nuôi 3 con."],
+          "giai": ["Ngõ có $4 + 8 + 6 + 2 = 20$ nhà, nuôi $8 + 12 + 6 = 26$ con.", "Nuôi ít nhất 2 con: $6 + 2 = 8$ nhà, xác suất là $8/20 = 2/5$."],
+          "khac": [
+            {
+              "de": "Bảng ghi số con mèo mà mỗi nhà trong ngõ Tây nuôi. Mỗi ý sau đúng hay sai?",
+              "hinh": { "loai": "bang", "hang": [["Số con mèo", "0", "1", "2", "3"], ["Tần số", "4", "14", "12", "10"]] },
+              "cac_y": [
+                { "c": "Tần số tương đối của số nhà nuôi 3 con là 10%.", "dung": false, "vi": "Có 40 nhà, $10/40 = 25%$. Số 10 là tần số.", "ks": "100*B(2,4) == 10*S(2)" },
+                { "c": "Trên biểu đồ hình quạt tròn, phần không nuôi con nào có góc ở tâm $36°$.", "dung": true, "vi": "$4/40 * 360° = 36°$", "ks": "360*B(2,1) == 36*S(2)" },
+                { "c": "Cả ngõ nuôi 68 con mèo.", "dung": true, "vi": "$4 * 0 + 14 * 1 + 12 * 2 + 10 * 3 = 68$", "ks": "4*0 + 14*1 + 12*2 + 10*3 == 68" },
+                { "c": "Chọn ngẫu nhiên một nhà, xác suất để nhà ấy nuôi không quá 1 con là $7/20$.", "dung": false, "vi": "Không quá 1 con là 0 con hoặc 1 con: $(4 + 14)/40 = 9/20$.", "ks": "20*(B(2,1) + B(2,2)) == 7*S(2)" }
+              ],
+              "goi_y": ["Cộng các tần số để biết ngõ có bao nhiêu nhà.", "Không quá 1 con thì tính cả những nhà không nuôi con nào."],
+              "giai": ["Ngõ có $4 + 14 + 12 + 10 = 40$ nhà, nuôi $14 + 24 + 30 = 68$ con.", "Nuôi không quá 1 con: $4 + 14 = 18$ nhà, xác suất là $18/40 = 9/20$."]
+            }
+          ]
+        },
+        {
+          "id": "a3", "dang": "dien", "muc": 3, "kieu": "phan-so",
+          "tham": { "k": "3..5", "n": "20..40" }, "voi": ["k*k < n"],
+          "de": "Có {n} thẻ cùng loại, ghi các số từ 1 đến {n}. Rút ngẫu nhiên một thẻ, gọi số trên thẻ là $m$. Tính xác suất để phương trình $~x^2 - {2*k}x + m = 0$ có **hai nghiệm phân biệt**.",
+          "ks": { "kg": { "m": "1..{n}" }, "E": "{4*k*k} - 4*m > 0", "hoi": "P(E)" },
+          "dap": "{k*k-1}/{n}",
+          "goi_y": ["Tính $phay(delta)$ theo $m$. Phương trình có hai nghiệm phân biệt khi nào?", "$~phay(delta) = {k*k} - m > 0$. Đếm xem từ 1 đến {n} có mấy số $m$ như thế."],
+          "giai": ["$~phay(delta) = {k*k} - m$. Phương trình có hai nghiệm phân biệt khi $~m < {k*k}$.", "Các số từ 1 đến {k*k-1} thoả mãn, có {k*k-1} số trong {n} số.", "Các thẻ cùng loại nên xác suất là ${k*k-1}/{n}$."]
+        }
+      ]
+    },
+    {
+      "id": "b",
+      "ten": "Tổng hợp hình học học kì 2",
+      "ghi_nho": ["Tam giác vuông nội tiếp đường tròn thì cạnh huyền là đường kính. Các góc nội tiếp cùng chắn một cung thì bằng nhau.", "Tam giác đều cạnh $a$ có bán kính đường tròn ngoại tiếp là $(a sqrt(3))/3$.", "Bán kính đáy, chiều cao và đường sinh của hình nón là ba cạnh của một tam giác vuông."],
+      "cau": [
+        {
+          "id": "b1", "dang": "dung-sai", "muc": 3,
+          "de": "Tam giác $ABC$ vuông tại $A$ nội tiếp đường tròn $(O)$, $~AB = 8$ cm, $~AC = 15$ cm. Tia phân giác của góc $BAC$ cắt $(O)$ tại điểm thứ hai $D$. Mỗi ý sau đúng hay sai?",
+          "nt": "A 0 0; B 8 0; C 0 15; O BC 1/2; D 11,5 11,5",
+          "cac_y": [
+            { "c": "Đường tròn $(O)$ có bán kính 8,5 cm.", "dung": true, "vi": "$BC$ là đường kính, $~BC = sqrt(8^2 + 15^2) = 17$ (cm)." },
+            { "c": "$~goc(BOD) = 90°$", "dung": true, "vi": "$~goc(BAD) = 45°$, góc ở tâm $BOD$ gấp đôi góc nội tiếp cùng chắn cung nhỏ $BD$." },
+            { "c": "$BD$ dài 8,5 cm.", "dung": false, "vi": "Tam giác $BOD$ vuông tại $O$ nên $~BD = 8,5sqrt(2)$ (cm).", "dt": "sqrt(8.5^2+8.5^2) = 8.5" },
+            { "c": "Đường tròn nội tiếp tam giác $ABC$ có bán kính 3 cm.", "dung": true, "vi": "Diện tích 60 cm², nửa chu vi 20 cm nên $~r = 60 : 20 = 3$ (cm).", "dt": "(8*15/2)/((8+15+17)/2) = 3" }
+          ],
+          "goi_y": ["Tam giác vuông nội tiếp đường tròn thì cạnh nào là đường kính?", "Góc $BAD$ bằng bao nhiêu độ? Góc ở tâm cùng chắn cung ấy thì sao?"],
+          "giai": ["$~BC = 17$ (cm) là đường kính nên bán kính là 8,5 cm. $~goc(BAD) = 45°$ nên $~goc(BOD) = 90°$.", "Tam giác $BOD$ vuông cân tại $O$ nên $~BD = 8,5sqrt(2)$ (cm). Đường tròn nội tiếp có $~r = 60 : 20 = 3$ (cm)."],
+          "khac": [
+            {
+              "de": "Tam giác $ABC$ vuông tại $A$ nội tiếp đường tròn $(O)$, $~AB = 10$ cm, $~AC = 24$ cm. Tia phân giác của góc $BAC$ cắt $(O)$ tại điểm thứ hai $D$. Mỗi ý sau đúng hay sai?",
+              "nt": "A 0 0; B 10 0; C 0 24; O BC 1/2; D 17 17",
+              "cac_y": [
+                { "c": "Đường tròn $(O)$ có đường kính 13 cm.", "dung": false, "vi": "$BC$ là đường kính, $~BC = sqrt(10^2 + 24^2) = 26$ (cm). 13 cm là bán kính.", "dt": "sqrt(10^2+24^2) = 13" },
+                { "c": "$~goc(CBD) = 45°$", "dung": true, "vi": "$~goc(CBD) = goc(CAD)$ (cùng chắn cung $CD$), mà $~goc(CAD) = 45°$." },
+                { "c": "$CD$ dài $13sqrt(2)$ cm.", "dung": true, "vi": "$~goc(COD) = 90°$ nên $~CD = sqrt(13^2 + 13^2) = 13sqrt(2)$ (cm).", "dt": "sqrt(13^2+13^2) = 13sqrt(2)" },
+                { "c": "Đường tròn nội tiếp tam giác $ABC$ có bán kính 5 cm.", "dung": false, "vi": "Diện tích 120 cm², nửa chu vi 30 cm nên $~r = 120 : 30 = 4$ (cm).", "dt": "(10*24/2)/((10+24+26)/2) = 5" }
+              ],
+              "goi_y": ["Tam giác vuông nội tiếp đường tròn thì cạnh nào là đường kính?", "Góc $CAD$ bằng bao nhiêu độ? Góc nào cùng chắn cung $CD$ với nó?"],
+              "giai": ["$~BC = 26$ (cm) là đường kính, bán kính là 13 cm. $~goc(CBD) = goc(CAD) = 45°$.", "Tam giác $COD$ vuông cân tại $O$ nên $~CD = 13sqrt(2)$ (cm). Đường tròn nội tiếp có $~r = 120 : 30 = 4$ (cm)."]
+            }
+          ]
+        },
+        {
+          "id": "b2", "dang": "dung-sai", "muc": 3,
+          "de": "Hình nón có bán kính đáy 6 cm, đường sinh 12 cm. Mỗi ý sau đúng hay sai?",
+          "kh": "non r=6 l=12",
+          "cac_y": [
+            { "c": "Chiều cao hình nón là $6sqrt(3)$ cm.", "dung": true, "vi": "$~h = sqrt(12^2 - 6^2) = 6sqrt(3)$ (cm)", "dt": "h = 6sqrt(3)" },
+            { "c": "Diện tích xung quanh là $72pi$ cm².", "dung": true, "vi": "$~S_xq = pi * 6 * 12 = 72pi$ (cm²)", "dt": "xq = 72pi" },
+            { "c": "Đường sinh tạo với bán kính đáy một góc $30°$.", "dung": false, "vi": "Cos của góc ấy là $6/12 = 1/2$ nên góc ấy bằng $60°$.", "dt": "6/12 = sqrt(3)/2" },
+            { "c": "Trải phẳng mặt xung quanh thì được nửa hình tròn.", "dung": true, "vi": "Góc hình quạt là $360° * 6/12 = 180°$, đúng nửa hình tròn.", "dt": "n = 180" }
+          ],
+          "goi_y": ["Vẽ tam giác vuông có ba cạnh là bán kính đáy, chiều cao, đường sinh.", "Độ dài cung của hình quạt bằng chu vi đáy hình nón."],
+          "giai": ["$~h = sqrt(12^2 - 6^2) = 6sqrt(3)$ (cm), $~S_xq = pi * 6 * 12 = 72pi$ (cm²).", "Góc giữa đường sinh và bán kính đáy có cos bằng $1/2$ nên bằng $60°$. Góc hình quạt là $360° * 6/12 = 180°$."],
+          "khac": [
+            {
+              "de": "Quay một tam giác vuông cân có cạnh góc vuông dài 8 cm một vòng quanh một cạnh góc vuông thì được một hình nón. Mỗi ý sau đúng hay sai?",
+              "kh": "non r=8 h=8 | nuacau r=8",
+              "cac_y": [
+                { "c": "Bán kính đáy hình nón là 8 cm.", "dung": true, "vi": "Tam giác vuông cân có hai cạnh góc vuông bằng nhau, một cạnh là chiều cao, cạnh kia là bán kính đáy.", "dt": "r1 = 8" },
+                { "c": "Đường sinh dài 16 cm.", "dung": false, "vi": "$~l = sqrt(8^2 + 8^2) = 8sqrt(2)$ (cm), không cộng thẳng.", "dt": "l1 = 16" },
+                { "c": "Thể tích hình nón là $512/3 pi$ cm³.", "dung": true, "vi": "$~V = 1/3 pi * 8^2 * 8 = 512/3 pi$ (cm³)", "dt": "V1 = 512/3*pi" },
+                { "c": "Hình nón ấy có cùng thể tích với nửa hình cầu bán kính 8 cm.", "dung": false, "vi": "Nửa hình cầu: $2/3 pi * 8^3 = 1024/3 pi$ (cm³), gấp đôi hình nón.", "dt": "V1 = V2" }
+              ],
+              "goi_y": ["Vẽ tam giác vuông có ba cạnh là bán kính đáy, chiều cao, đường sinh.", "Tam giác vuông cân thì hai cạnh góc vuông thế nào với nhau?"],
+              "giai": ["Hai cạnh góc vuông bằng nhau nên $~r = 8$ (cm), $~h = 8$ (cm), $~l = 8sqrt(2)$ (cm).", "Hình nón: $~V = 512/3 pi$ (cm³). Nửa hình cầu: $1024/3 pi$ (cm³), gấp đôi."]
+            }
+          ]
+        },
+        {
+          "id": "b3", "dang": "dien", "muc": 3,
+          "tham": { "k": "1..6", "t": "0|1", "p": "k*(3+2*t)", "q": "k*(4+8*t)", "d": "k*(5+8*t)" }, "voi": ["d <= 40"],
+          "de": "Tam giác $ABC$ vuông tại $A$ nội tiếp đường tròn $(O)$, $~AB = {p}$ cm, $~AC = {q}$ cm. Quay nửa hình tròn đường kính $BC$ một vòng quanh $BC$ thì được một hình cầu. Tính diện tích mặt cầu ấy, viết đáp số theo $pi$.",
+          "kh": "cau d={d}; S",
+          "dap": "{d*d}", "don_vi": "π cm²",
+          "goi_y": ["Tam giác vuông nội tiếp đường tròn thì cạnh huyền là đường kính. Tính $BC$ trước.", "Diện tích mặt cầu là $4pi R^2$, với $R$ bằng nửa $BC$."],
+          "giai": ["$~BC = sqrt({p}^2 + {q}^2) = sqrt({d*d}) = {d}$ (cm), là đường kính của $(O)$, cũng là đường kính hình cầu.", "$~S = 4pi R^2$, tức là $pi * {d}^2 = {d*d}pi$ (cm²)"]
+        },
+        {
+          "id": "b4", "dang": "chon", "muc": 3,
+          "de": "Lục giác đều $ABCDEF$ nội tiếp đường tròn bán kính 6 cm. Tam giác $ACE$ có diện tích bằng bao nhiêu?",
+          "dt": "so (6*sqrt(3))^2*sqrt(3)/4",
+          "dung": "$27sqrt(3)$ cm²",
+          "nhieu": [
+            { "c": "$9sqrt(3)$ cm²", "vi": "Đó là diện tích tam giác đều cạnh 6 cm. Cạnh $AC$ dài hơn cạnh lục giác." },
+            { "c": "$54sqrt(3)$ cm²", "vi": "Đó là diện tích cả lục giác." },
+            { "c": "$18sqrt(3)$ cm²", "vi": "$18sqrt(3)$ là chu vi tam giác $ACE$, tính bằng cm." }
+          ],
+          "goi_y": ["$ACE$ là tam giác gì? Nó cũng nội tiếp đường tròn bán kính 6 cm.", "Bán kính đường tròn ngoại tiếp tam giác đều cạnh $a$ là $(a sqrt(3))/3$. Tìm $a$ trước."],
+          "giai": ["$ACE$ là tam giác đều nội tiếp đường tròn bán kính 6 cm nên cạnh của nó là $6sqrt(3)$ cm.", "Đường cao của tam giác là $(6sqrt(3) * sqrt(3))/2 = 9$ (cm). Diện tích là $(6sqrt(3) * 9)/2 = 27sqrt(3)$ (cm²)."],
+          "khac": [
+            {
+              "de": "Lục giác đều $ABCDEF$ nội tiếp đường tròn bán kính 8 cm. Tam giác $BDF$ có diện tích bằng bao nhiêu?",
+              "dt": "so (8*sqrt(3))^2*sqrt(3)/4",
+              "dung": "$48sqrt(3)$ cm²",
+              "nhieu": [
+                { "c": "$16sqrt(3)$ cm²", "vi": "Đó là diện tích tam giác đều cạnh 8 cm. Cạnh $BD$ dài hơn cạnh lục giác." },
+                { "c": "$96sqrt(3)$ cm²", "vi": "Đó là diện tích cả lục giác." },
+                { "c": "$24sqrt(3)$ cm²", "vi": "$24sqrt(3)$ là chu vi tam giác $BDF$, tính bằng cm." }
+              ],
+              "goi_y": ["$BDF$ là tam giác gì? Nó cũng nội tiếp đường tròn bán kính 8 cm.", "Bán kính đường tròn ngoại tiếp tam giác đều cạnh $a$ là $(a sqrt(3))/3$. Tìm $a$ trước."],
+              "giai": ["$BDF$ là tam giác đều nội tiếp đường tròn bán kính 8 cm nên cạnh của nó là $8sqrt(3)$ cm.", "Đường cao của tam giác là $(8sqrt(3) * sqrt(3))/2 = 12$ (cm). Diện tích là $(8sqrt(3) * 12)/2 = 48sqrt(3)$ (cm²)."]
+            }
+          ]
+        },
+        {
+          "id": "b5", "dang": "chon", "muc": 3,
+          "de": "Ngũ giác đều $ABCDE$ nội tiếp đường tròn $(O)$, hai đường chéo $AC$ và $BD$ cắt nhau tại $I$. Số đo $goc(AIB)$ là bao nhiêu?",
+          "nt": "O 0 0; A O 90 3; B O 162 3; C O 234 3; D O 306 3; E O 18 3; I AC x BD", "hoi": "goc(AIB)",
+          "dung": "$72°$",
+          "nhieu": [
+            { "c": "$108°$", "vi": "Đó là $goc(BIC)$, kề bù với $goc(AIB)$." },
+            { "c": "$36°$", "vi": "Đó là $goc(ACB)$, góc nội tiếp chắn cung $AB$." },
+            { "c": "$90°$", "vi": "Hai đường chéo này không vuông góc với nhau." }
+          ],
+          "goi_y": ["Năm đỉnh chia đường tròn thành 5 cung bằng nhau, mỗi cung $72°$. Tính $goc(ACB)$ và $goc(DBC)$.", "Xét tam giác $IBC$, tính $goc(BIC)$ rồi lấy góc kề bù."],
+          "giai": ["$~goc(ACB) = 36°$ (chắn cung $AB$), $~goc(DBC) = 36°$ (chắn cung $CD$).", "Tam giác $IBC$ có $~goc(BIC) = 180° - 2 * 36° = 108°$ nên $~goc(AIB) = 180° - 108° = 72°$."],
+          "khac": [
+            {
+              "de": "Lục giác đều $ABCDEF$ nội tiếp đường tròn $(O)$, hai đường chéo $AC$ và $BD$ cắt nhau tại $I$. Số đo $goc(AIB)$ là bao nhiêu?",
+              "nt": "O 0 0; A O 90 3; B O 150 3; C O 210 3; D O 270 3; E O 330 3; F O 30 3; I AC x BD", "hoi": "goc(AIB)",
+              "dung": "$60°$",
+              "nhieu": [
+                { "c": "$120°$", "vi": "Đó là $goc(BIC)$, kề bù với $goc(AIB)$." },
+                { "c": "$30°$", "vi": "Đó là $goc(ACB)$, góc nội tiếp chắn cung $AB$." },
+                { "c": "$90°$", "vi": "Hai đường chéo này không vuông góc với nhau." }
+              ],
+              "goi_y": ["Sáu đỉnh chia đường tròn thành 6 cung bằng nhau, mỗi cung $60°$. Tính $goc(ACB)$ và $goc(DBC)$.", "Xét tam giác $IBC$, tính $goc(BIC)$ rồi lấy góc kề bù."],
+              "giai": ["$~goc(ACB) = 30°$ (chắn cung $AB$), $~goc(DBC) = 30°$ (chắn cung $CD$).", "Tam giác $IBC$ có $~goc(BIC) = 180° - 2 * 30° = 120°$ nên $~goc(AIB) = 180° - 120° = 60°$."]
+            }
+          ]
+        },
+        {
+          "id": "b6", "dang": "chon", "muc": 3,
+          "de": "Tam giác nhọn $ABC$ nội tiếp đường tròn $(O)$, $~goc(ABC) = 50°$, $~goc(ACB) = 60°$. Hai tiếp tuyến của đường tròn tại $B$ và $C$ cắt nhau tại $M$. Số đo $goc(BMC)$ là bao nhiêu?",
+          "nt": "O 0 0; A O 90 3; B O 210 3; C O -10 3; M O 280 8,77141", "hoi": "goc(BMC)",
+          "dung": "$40°$",
+          "nhieu": [
+            { "c": "$70°$", "vi": "Đó là $goc(BAC)$." },
+            { "c": "$110°$", "vi": "Lấy $180°$ trừ $goc(BAC)$ là nhầm, phải trừ góc ở tâm $BOC$." },
+            { "c": "$140°$", "vi": "Đó là góc ở tâm $BOC$." }
+          ],
+          "goi_y": ["Tính $goc(BAC)$ trước, rồi tính góc ở tâm $BOC$ cùng chắn cung nhỏ $BC$.", "Tứ giác $OBMC$ có hai góc vuông ở $B$ và $C$."],
+          "giai": ["$~goc(BAC) = 180° - 50° - 60° = 70°$ nên $~goc(BOC) = 2 * 70° = 140°$ (góc nội tiếp bằng nửa góc ở tâm cùng chắn một cung).", "$MB$, $MC$ là tiếp tuyến nên $goc(OBM)$ và $goc(OCM)$ vuông. Bốn góc của tứ giác $OBMC$ cộng lại bằng $360°$ nên $~goc(BMC) = 360° - 90° - 90° - 140° = 40°$."],
+          "khac": [
+            {
+              "de": "Tam giác nhọn $DEF$ nội tiếp đường tròn $(O)$, $~goc(DEF) = 65°$, $~goc(DFE) = 60°$. Hai tiếp tuyến của đường tròn tại $E$ và $F$ cắt nhau tại $K$. Số đo $goc(EKF)$ là bao nhiêu?",
+              "nt": "O 0 0; D O 90 3; E O 210 3; F O -40 3; K O 265 5,23034", "hoi": "goc(EKF)",
+              "dung": "$70°$",
+              "nhieu": [
+                { "c": "$55°$", "vi": "Đó là $goc(EDF)$." },
+                { "c": "$125°$", "vi": "Lấy $180°$ trừ $goc(EDF)$ là nhầm, phải trừ góc ở tâm $EOF$." },
+                { "c": "$110°$", "vi": "Đó là góc ở tâm $EOF$." }
+              ],
+              "goi_y": ["Tính $goc(EDF)$ trước, rồi tính góc ở tâm $EOF$ cùng chắn cung nhỏ $EF$.", "Tứ giác $OEKF$ có hai góc vuông ở $E$ và $F$."],
+              "giai": ["$~goc(EDF) = 180° - 65° - 60° = 55°$ nên $~goc(EOF) = 2 * 55° = 110°$ (góc nội tiếp bằng nửa góc ở tâm cùng chắn một cung).", "$KE$, $KF$ là tiếp tuyến nên $goc(OEK)$ và $goc(OFK)$ vuông. Bốn góc của tứ giác $OEKF$ cộng lại bằng $360°$ nên $~goc(EKF) = 360° - 90° - 90° - 110° = 70°$."]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "c", "ten": "Góc và cung học kì 2",
+      "ghi_nho": ["Các góc nội tiếp cùng chắn một cung thì bằng nhau. Góc ở tâm **gấp đôi** góc nội tiếp cùng chắn một cung nhỏ."],
+      "cau": [
+        {
+          "id": "c1", "dang": "chon", "muc": 2,
+          "de": "Hai dây $AB$ và $CD$ của đường tròn $(O)$ cắt nhau tại $I$. Biết $~goc(CAB) = 40°$, $~goc(AIC) = 75°$. Số đo $goc(ABD)$ là bao nhiêu?",
+          "nt": "O 0 0; A O 90 3; B O 300 3; C O 20 3; D O 220 3; I AB x CD", "hoi": "goc(ABD)",
+          "dung": "$65°$",
+          "nhieu": [
+            { "c": "$40°$", "vi": "Đó là $goc(CDB)$, cùng chắn cung $BC$ với $goc(CAB)$." },
+            { "c": "$75°$", "vi": "Đó là $goc(BID)$, đối đỉnh với $goc(AIC)$." },
+            { "c": "$105°$", "vi": "Đó là $goc(AID)$, kề bù với $goc(AIC)$." }
+          ],
+          "goi_y": ["$goc(ABD)$ chắn cung $AD$. Còn góc nào cũng chắn cung ấy?", "Tính $goc(ACI)$ trong tam giác $AIC$."],
+          "giai": ["$I$ nằm trên dây $AB$ nên $~goc(CAI) = goc(CAB) = 40°$. Tam giác $AIC$ có $~goc(ACI) = 180° - 40° - 75° = 65°$.", "$I$ nằm trên dây $CD$ nên $goc(ACD)$ chính là $goc(ACI)$, bằng $65°$.", "$goc(ABD)$ và $goc(ACD)$ cùng chắn cung $AD$ nên $~goc(ABD) = goc(ACD) = 65°$."],
+          "khac": [
+            {
+              "de": "Hai dây $MN$ và $PQ$ của đường tròn $(O)$ cắt nhau tại $K$. Biết $~goc(PMN) = 35°$, $~goc(MKP) = 70°$. Số đo $goc(MNQ)$ là bao nhiêu?",
+              "nt": "O 0 0; M O 90 3; N O 320 3; P O 30 3; Q O 240 3; K MN x PQ", "hoi": "goc(MNQ)",
+              "dung": "$75°$",
+              "nhieu": [
+                { "c": "$35°$", "vi": "Đó là $goc(PQN)$, cùng chắn cung $NP$ với $goc(PMN)$." },
+                { "c": "$70°$", "vi": "Đó là $goc(NKQ)$, đối đỉnh với $goc(MKP)$." },
+                { "c": "$110°$", "vi": "Đó là $goc(MKQ)$, kề bù với $goc(MKP)$." }
+              ],
+              "goi_y": ["$goc(MNQ)$ chắn cung $MQ$. Còn góc nào cũng chắn cung ấy?", "Tính $goc(MPK)$ trong tam giác $MKP$."],
+              "giai": ["$K$ nằm trên dây $MN$ nên $~goc(PMK) = goc(PMN) = 35°$. Tam giác $MKP$ có $~goc(MPK) = 180° - 35° - 70° = 75°$.", "$K$ nằm trên dây $PQ$ nên $goc(MPQ)$ chính là $goc(MPK)$, bằng $75°$.", "$goc(MNQ)$ và $goc(MPQ)$ cùng chắn cung $MQ$ nên $~goc(MNQ) = goc(MPQ) = 75°$."]
+            }
+          ]
+        },
+        {
+          "id": "c2", "dang": "chon", "muc": 2,
+          "de": "Tam giác $ABC$ cân tại $A$, nội tiếp đường tròn $(O)$, $~goc(BAC) = 30°$. Số đo $goc(AOB)$ là bao nhiêu?",
+          "nt": "O 0 0; A O 90 3; B O 240 3; C O 300 3", "hoi": "goc(AOB)",
+          "dung": "$150°$",
+          "nhieu": [
+            { "c": "$75°$", "vi": "Đó là $goc(ACB)$, góc nội tiếp. Góc ở tâm cùng chắn cung ấy thì gấp đôi." },
+            { "c": "$60°$", "vi": "Đó là $goc(BOC)$, góc ở tâm chắn cung nhỏ $BC$." },
+            { "c": "$105°$", "vi": "Lấy $180°$ trừ $goc(ACB)$ là nhầm. Góc ở tâm gấp đôi góc nội tiếp cùng chắn một cung." }
+          ],
+          "goi_y": ["Tam giác cân nên hai góc ở đáy bằng nhau. Tính $goc(ACB)$ trước.", "$goc(AOB)$ và $goc(ACB)$ cùng chắn cung nhỏ $AB$."],
+          "giai": ["Tam giác $ABC$ cân tại $A$ nên $~goc(ACB) = (180° - 30°) : 2 = 75°$.", "$goc(ACB)$ là góc nhọn nên chắn cung nhỏ $AB$, cùng cung với góc ở tâm $goc(AOB)$. Vậy $~goc(AOB) = 2 * 75° = 150°$."],
+          "khac": [
+            {
+              "de": "Tam giác $MNP$ cân tại $M$, nội tiếp đường tròn $(O)$, $~goc(NMP) = 50°$. Số đo $goc(MON)$ là bao nhiêu?",
+              "nt": "O 0 0; M O 90 3; N O 220 3; P O 320 3", "hoi": "goc(MON)",
+              "dung": "$130°$",
+              "nhieu": [
+                { "c": "$65°$", "vi": "Đó là $goc(MPN)$, góc nội tiếp. Góc ở tâm cùng chắn cung ấy thì gấp đôi." },
+                { "c": "$100°$", "vi": "Đó là $goc(NOP)$, góc ở tâm chắn cung nhỏ $NP$." },
+                { "c": "$115°$", "vi": "Lấy $180°$ trừ $goc(MPN)$ là nhầm. Góc ở tâm gấp đôi góc nội tiếp cùng chắn một cung." }
+              ],
+              "goi_y": ["Tam giác cân nên hai góc ở đáy bằng nhau. Tính $goc(MPN)$ trước.", "$goc(MON)$ và $goc(MPN)$ cùng chắn cung nhỏ $MN$."],
+              "giai": ["Tam giác $MNP$ cân tại $M$ nên $~goc(MPN) = (180° - 50°) : 2 = 65°$.", "$goc(MPN)$ là góc nhọn nên chắn cung nhỏ $MN$, cùng cung với góc ở tâm $goc(MON)$. Vậy $~goc(MON) = 2 * 65° = 130°$."]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "d", "ten": "Hình trụ, hình nón, hình cầu học kì 2",
+      "ghi_nho": ["Hai khối có cùng thể tích, hay có hai diện tích bằng nhau, thì tính ở khối đã biết đủ số trước, rồi cho khối kia bằng số vừa tìm. Hình trụ: $~V = pi R^2 h$, $~S_xq = 2pi R h$. Hình nón: $~V = 1/3 pi r^2 h$. Mặt cầu: $~S = 4pi R^2$."],
+      "cau": [
+        {
+          "id": "d1", "dang": "chon", "muc": 2,
+          "de": "Một hình trụ và một hình nón có cùng bán kính đáy 4 cm và cùng thể tích. Hình trụ cao 6 cm. Hình nón cao bao nhiêu?",
+          "kh": "tru r=4 h=6 | non r=4 V=96pi; h2",
+          "dung": "18 cm",
+          "nhieu": [
+            { "c": "6 cm", "vi": "Cùng đáy, cùng chiều cao thì hình nón chỉ bằng một phần ba hình trụ." },
+            { "c": "2 cm", "vi": "Chia cho 3 là ngược chiều. Hình nón phải cao hơn mới có cùng thể tích." },
+            { "c": "12 cm", "vi": "Trong công thức hình nón là $1/3$, không phải $1/2$." }
+          ],
+          "goi_y": ["Tính thể tích hình trụ trước, để nguyên $pi$.", "Thể tích hình nón là $1/3 pi * r^2 * h$. Cho bằng số vừa tìm rồi tính $h$."],
+          "giai": ["Thể tích hình trụ: $~pi * 4^2 * 6 = 96pi$ (cm³).", "Hình nón cũng có thể tích $96pi$ cm³ nên $~1/3 pi * 4^2 * h = 96pi$. Nhân hai vế với 3 rồi bỏ $pi$: $~16h = 288$. Vậy $~h = 288 : 16 = 18$ (cm)."],
+          "khac": [
+            {
+              "de": "Một hình nón và một hình trụ có cùng bán kính đáy 7 cm và cùng thể tích. Hình nón cao 15 cm. Hình trụ cao bao nhiêu?",
+              "kh": "non r=7 h=15 | tru r=7 V=245pi; h2",
+              "dung": "5 cm",
+              "nhieu": [
+                { "c": "15 cm", "vi": "Cùng đáy, cùng chiều cao thì hình trụ gấp ba hình nón." },
+                { "c": "45 cm", "vi": "Nhân với 3 là ngược chiều. Hình trụ phải thấp hơn mới có cùng thể tích." },
+                { "c": "7,5 cm", "vi": "Trong công thức hình nón là $1/3$, không phải $1/2$." }
+              ],
+              "goi_y": ["Tính thể tích hình nón trước, để nguyên $pi$.", "Thể tích hình trụ là $pi * r^2 * h$. Cho bằng số vừa tìm rồi tính $h$."],
+              "giai": ["Thể tích hình nón: $~1/3 pi * 7^2 * 15 = 245pi$ (cm³).", "Hình trụ cũng có thể tích $245pi$ cm³ nên $~pi * 7^2 * h = 245pi$. Bỏ $pi$ ở hai vế: $~49h = 245$. Vậy $~h = 245 : 49 = 5$ (cm)."]
+            }
+          ]
+        },
+        {
+          "id": "d2", "dang": "chon", "muc": 2,
+          "de": "Một mặt cầu có bán kính 6 cm. Một hình trụ có bán kính đáy 6 cm và diện tích xung quanh bằng diện tích mặt cầu ấy. Hình trụ cao bao nhiêu?",
+          "kh": "cau r=6 | tru r=6 xq=144pi; h2",
+          "dung": "12 cm",
+          "nhieu": [
+            { "c": "24 cm", "vi": "Quên nhân 2. Diện tích xung quanh hình trụ là $2pi * r * h$." },
+            { "c": "3 cm", "vi": "Quên nhân 4. Diện tích mặt cầu là $4pi * R^2$." },
+            { "c": "4 cm", "vi": "Lấy $pi * r^2 * h$ là nhầm sang công thức thể tích hình trụ." }
+          ],
+          "goi_y": ["Tính diện tích mặt cầu trước, để nguyên $pi$.", "Diện tích xung quanh hình trụ là $2pi * 6 * h$. Cho bằng số vừa tìm rồi tính $h$."],
+          "giai": ["Diện tích mặt cầu: $~4pi * 6^2 = 144pi$ (cm²).", "Hình trụ có $~2pi * 6 * h = 144pi$. Bỏ $pi$ ở hai vế: $~12h = 144$. Vậy $~h = 144 : 12 = 12$ (cm)."],
+          "khac": [
+            {
+              "de": "Một mặt cầu có bán kính 10 cm. Một hình trụ có bán kính đáy 5 cm và diện tích xung quanh bằng diện tích mặt cầu ấy. Hình trụ cao bao nhiêu?",
+              "kh": "cau r=10 | tru r=5 xq=400pi; h2",
+              "dung": "40 cm",
+              "nhieu": [
+                { "c": "80 cm", "vi": "Quên nhân 2. Diện tích xung quanh hình trụ là $2pi * r * h$." },
+                { "c": "10 cm", "vi": "Quên nhân 4. Diện tích mặt cầu là $4pi * R^2$." },
+                { "c": "16 cm", "vi": "Lấy $pi * r^2 * h$ là nhầm sang công thức thể tích hình trụ." }
+              ],
+              "goi_y": ["Tính diện tích mặt cầu trước, để nguyên $pi$.", "Diện tích xung quanh hình trụ là $2pi * 5 * h$. Cho bằng số vừa tìm rồi tính $h$."],
+              "giai": ["Diện tích mặt cầu: $~4pi * 10^2 = 400pi$ (cm²).", "Hình trụ có $~2pi * 5 * h = 400pi$. Bỏ $pi$ ở hai vế: $~10h = 400$. Vậy $~h = 400 : 10 = 40$ (cm)."]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

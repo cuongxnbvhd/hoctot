@@ -146,7 +146,7 @@
             "chua": "Viết ngay là vuông góc mà không có lí do, hoặc chỉ nói nhìn hình thấy.",
             "khen": "Con chứng minh góc vuông chặt chẽ, có lí do.",
             "sua": "Con xem lại chỗ góc vuông: ghi thêm vì sao nó vuông.",
-            "sua_ngan": "chỗ chứng minh góc vuông"
+            "sua_ngan": "viết thêm vì sao góc ấy vuông, như dùng Pythagore đảo hay tam giác cân"
           },
           {
             "ten": "Kết luận tiếp tuyến",
@@ -155,7 +155,7 @@
             "chua": "Chỉ ghi là tiếp tuyến mà không nêu điều nào.",
             "khen": "Con nêu đủ hai điều của dấu hiệu tiếp tuyến.",
             "sua": "Con nhớ nói đủ hai điều: điểm nằm trên đường tròn, và vuông góc với bán kính tại điểm ấy.",
-            "sua_ngan": "chỗ kết luận tiếp tuyến"
+            "sua_ngan": "viết đủ hai điều: điểm nằm trên đường tròn, đường thẳng vuông góc với bán kính tại điểm ấy"
           },
           {
             "ten": "Tính tiếp",
@@ -164,7 +164,7 @@
             "chua": "Dùng sai tính chất, hoặc chỉ ghi đáp số.",
             "khen": "Con tính đúng độ dài đề hỏi.",
             "sua": "Con xem lại phần tính: dựa vào điều gì, thay số đã đúng chưa.",
-            "sua_ngan": "phần tính độ dài"
+            "sua_ngan": "viết rõ phần tính dựa vào điều gì rồi thay số lại"
           },
           {
             "ten": "Hình vẽ và trình bày",
@@ -173,7 +173,7 @@
             "chua": "Không vẽ hình, hoặc viết lộn xộn khó theo.",
             "khen": "Hình con vẽ rõ, bài viết dễ theo.",
             "sua": "Con vẽ hình trước khi viết, và mỗi ý xuống một dòng.",
-            "sua_ngan": "hình vẽ và cách trình bày"
+            "sua_ngan": "vẽ hình trước khi viết, mỗi ý xuống một dòng, cuối bài có câu \"Vậy\""
           }
         ],
         "uu_tien": [

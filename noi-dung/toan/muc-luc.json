@@ -1,6 +1,8 @@
 {
   "kiem_tra": [
-    { "id": "kt-hk1", "ten": "Kiểm tra học kì 1", "file": "kiem-tra/kt-hk1.json", "ki": 1, "phut": 90, "nui": ["he-phuong-trinh", "bat-phuong-trinh", "can-thuc", "luong-giac", "duong-tron"] }
+    { "id": "kt-hk1", "ten": "Kiểm tra học kì 1", "file": "kiem-tra/kt-hk1.json", "ki": 1, "phut": 90, "nui": ["he-phuong-trinh", "bat-phuong-trinh", "can-thuc", "luong-giac", "duong-tron"] },
+    { "id": "kt-hk2", "ten": "Kiểm tra học kì 2", "file": "kiem-tra/kt-hk2.json", "ki": 2, "phut": 90, "nui": ["parabol", "tan-so", "noi-tiep", "tru-non-cau"] },
+    { "id": "kt-nam", "ten": "Kiểm tra cuối năm", "file": "kiem-tra/kt-nam.json", "ki": 2, "phut": 120, "nui": ["he-phuong-trinh", "bat-phuong-trinh", "can-thuc", "luong-giac", "duong-tron", "parabol", "tan-so", "noi-tiep", "tru-non-cau"] }
   ],
   "mach": [
     {

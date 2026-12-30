@@ -101,7 +101,7 @@
         { "id": "c7", "dang": "dien", "muc": 3, "de": "Trên đường tròn $(O)$ lấy ba điểm $A$, $B$, $C$ sao cho $AB$ là một cạnh của hình vuông, $BC$ là một cạnh của lục giác đều cùng nội tiếp $(O)$, điểm $B$ nằm trên cung nhỏ $AC$. Tính $goc(ABC)$.", "nt": "O 0 0; A O 165 3; B O 75 3; C O 15 3", "hoi": "goc(ABC)", "dap": "105", "don_vi": "°", "goi_y": ["Tính số đo hai cung $AB$, $BC$, rồi cung nhỏ $AC$.", "Góc $ABC$ nội tiếp chắn cung nào, cung nhỏ hay cung lớn $AC$?"], "giai": ["Cung $AB$ có số đo $360° : 4 = 90°$, cung $BC$ có số đo $360° : 6 = 60°$.", "Cung nhỏ $AC$ có số đo $90° + 60° = 150°$, cung lớn $AC$ có số đo $360° - 150° = 210°$.", "Góc $ABC$ chắn cung lớn $AC$ nên $~goc(ABC) = 210° : 2 = 105°$."],
           "khac": [{ "de": "Trên đường tròn $(O)$ lấy ba điểm $A$, $B$, $C$ sao cho $AB$ là một cạnh của ngũ giác đều, $BC$ là một cạnh của lục giác đều cùng nội tiếp $(O)$, điểm $B$ nằm trên cung nhỏ $AC$. Tính $goc(ABC)$.", "nt": "O 0 0; A O 156 3; B O 84 3; C O 24 3", "hoi": "goc(ABC)", "dap": "114", "goi_y": ["Tính số đo hai cung $AB$, $BC$, rồi cung nhỏ $AC$.", "Góc $ABC$ nội tiếp chắn cung nào, cung nhỏ hay cung lớn $AC$?"], "giai": ["Cung $AB$ có số đo $360° : 5 = 72°$, cung $BC$ có số đo $360° : 6 = 60°$.", "Cung nhỏ $AC$ có số đo $72° + 60° = 132°$, cung lớn $AC$ có số đo $360° - 132° = 228°$.", "Góc $ABC$ chắn cung lớn $AC$ nên $~goc(ABC) = 228° : 2 = 114°$."] },
             { "de": "Trên đường tròn $(O)$ lấy ba điểm $A$, $B$, $C$ sao cho $AB$ là một cạnh của hình vuông, $BC$ là một cạnh của đa giác đều 10 cạnh cùng nội tiếp $(O)$, điểm $B$ nằm trên cung nhỏ $AC$. Tính $goc(ABC)$.", "nt": "O 0 0; A O 153 3; B O 63 3; C O 27 3", "hoi": "goc(ABC)", "dap": "117", "goi_y": ["Tính số đo hai cung $AB$, $BC$, rồi cung nhỏ $AC$.", "Góc $ABC$ nội tiếp chắn cung nào, cung nhỏ hay cung lớn $AC$?"], "giai": ["Cung $AB$ có số đo $360° : 4 = 90°$, cung $BC$ có số đo $360° : 10 = 36°$.", "Cung nhỏ $AC$ có số đo $90° + 36° = 126°$, cung lớn $AC$ có số đo $360° - 126° = 234°$.", "Góc $ABC$ chắn cung lớn $AC$ nên $~goc(ABC) = 234° : 2 = 117°$."] }] },
-        { "id": "c8", "dang": "dien", "muc": 3, "tham": { "k": "2..15" }, "voi": ["k != 6", "k != 10"], "de": "Tam giác đều và hình vuông cùng nội tiếp một đường tròn. Cạnh hình vuông bằng ${k}sqrt(2)$ cm. Tính cạnh của tam giác đều, viết đáp số có $sqrt(3)$.", "dt": "so ({k}*sqrt(2)*sqrt(2)/2)*sqrt(3)/sqrt(3)", "dap": "{k}", "don_vi": "√3 cm", "goi_y": ["Từ cạnh hình vuông tính bán kính đường tròn.", "Cạnh tam giác đều bằng $R sqrt(3)$."], "giai": ["Đường chéo hình vuông bằng ${k}sqrt(2) * sqrt(2) = {2*k}$ (cm) nên $~R = {k}$ (cm).", "Cạnh tam giác đều bằng $R sqrt(3)$, tức là ${k}sqrt(3)$ (cm)."] }
+        { "id": "c8", "dang": "dien", "muc": 3, "tham": { "k": "2..15" }, "voi": ["k != 6", "k != 10"], "de": "Tam giác đều và hình vuông cùng nội tiếp một đường tròn. Cạnh hình vuông bằng ${k}sqrt(2)$ cm. Tính cạnh của tam giác đều, điền số đứng trước $sqrt(3)$.", "dt": "so ({k}*sqrt(2)*sqrt(2)/2)*sqrt(3)/sqrt(3)", "dap": "{k}", "don_vi": "√3 cm", "goi_y": ["Từ cạnh hình vuông tính bán kính đường tròn.", "Cạnh tam giác đều bằng $R sqrt(3)$."], "giai": ["Đường chéo hình vuông bằng ${k}sqrt(2) * sqrt(2) = {2*k}$ (cm) nên $~R = {k}$ (cm).", "Cạnh tam giác đều bằng $R sqrt(3)$, tức là ${k}sqrt(3)$ (cm)."] }
       ],
       "viet": {
         "toan": true,
@@ -151,7 +151,7 @@
             "chua": "Không có đủ hai góc vuông: bỏ trống, chỉ nói nhìn hình thấy, hay lấy luôn góc cùng chắn cung, hai góc đối cộng lại 180 độ như thể đã nội tiếp rồi.",
             "khen": "Con chứng minh nội tiếp chắc chắn, đủ bước.",
             "sua": "Con viết lại câu a: hai góc vuông, trung điểm cạnh huyền chung, bốn đoạn bằng nhau.",
-            "sua_ngan": "câu a, chứng minh nội tiếp"
+            "sua_ngan": "viết lại câu a đủ các ý: hai góc vuông và vì sao vuông, trung điểm cạnh huyền chung, bốn đoạn bằng nhau"
           },
           {
             "ten": "Câu b, đồng dạng",
@@ -160,7 +160,7 @@
             "chua": "Không có cặp góc nào đúng, hoặc viết luôn hai tam giác đồng dạng.",
             "khen": "Con tìm đủ hai cặp góc, lí do rõ ràng.",
             "sua": "Con xem lại câu b: cần hai cặp góc bằng nhau, mỗi cặp ghi một lí do.",
-            "sua_ngan": "hai cặp góc ở câu b"
+            "sua_ngan": "tìm đủ hai cặp góc bằng nhau, mỗi cặp ghi một lí do"
           },
           {
             "ten": "Câu c, tích bằng nhau",
@@ -169,7 +169,7 @@
             "chua": "Không có tỉ số nào: viết luôn hai tích bằng nhau, hay bỏ trống.",
             "khen": "Con lập tỉ số và nhân chéo rất gọn.",
             "sua": "Con lập lại tỉ số theo đúng tên hai tam giác, rồi nhân chéo.",
-            "sua_ngan": "tỉ số ở câu c"
+            "sua_ngan": "lập lại tỉ số theo đúng tên hai tam giác rồi nhân chéo"
           },
           {
             "ten": "Hình vẽ và trình bày",
@@ -178,7 +178,7 @@
             "chua": "Không có hình, hình vẽ sai đề, hay thiếu từ ba chữ, nét trở lên. Hụt cả hai bên, hình thiếu một, hai chỗ mà bài cũng viết dồn hay quên ghi câu a, b, c, cũng là chưa.",
             "khen": "Hình con vẽ rõ, bài viết mạch lạc.",
             "sua": "Con vẽ hình to hơn, ghi đủ chữ, và mỗi ý xuống một dòng.",
-            "sua_ngan": "hình vẽ và cách trình bày"
+            "sua_ngan": "vẽ hình to, ghi đủ chữ, ghi rõ câu a, câu b, câu c, mỗi ý xuống một dòng"
           }
         ],
         "uu_tien": [

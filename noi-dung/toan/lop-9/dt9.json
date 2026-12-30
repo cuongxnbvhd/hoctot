@@ -151,7 +151,7 @@
             "chua": "Viết ngay là vuông góc, hoặc chỉ nói nhìn hình thấy.",
             "khen": "Con chứng minh câu a có bằng chứng rõ ràng.",
             "sua": "Con xem lại câu a: ghi thêm vì sao cho từng ý.",
-            "sua_ngan": "câu a, chỗ góc vuông thứ nhất"
+            "sua_ngan": "chỉ ra hai điểm cách đều hai đầu dây, hoặc tam giác cân, kèm vì sao, rồi mới viết vuông góc"
           },
           {
             "ten": "Góc vuông thứ hai",
@@ -160,7 +160,7 @@
             "chua": "Viết ngay là vuông góc mà không có lí do nào.",
             "khen": "Con tìm ra góc vuông từ đường kính rất tốt.",
             "sua": "Con viết thêm hai tam giác cân ở tâm và tổng ba góc, rồi mới kết luận góc vuông.",
-            "sua_ngan": "chỗ góc vuông từ đường kính"
+            "sua_ngan": "viết thêm hai tam giác cân tại O và tổng ba góc rồi mới kết luận góc vuông"
           },
           {
             "ten": "Ghép lại và kết luận",
@@ -169,7 +169,7 @@
             "chua": "Kết luận song song mà không nói vì sao, hoặc quên kết luận.",
             "khen": "Con ghép hai phần lại rất gọn.",
             "sua": "Con nhớ nói rõ hai đường cùng vuông góc với đường nào rồi mới kết luận song song.",
-            "sua_ngan": "chỗ ghép lại để kết luận"
+            "sua_ngan": "viết rõ hai đường cùng vuông góc với đường nào rồi mới kết luận song song"
           },
           {
             "ten": "Hình vẽ và trình bày",
@@ -178,7 +178,7 @@
             "chua": "Không có hình, hình thiếu chữ, hoặc viết dồn khó theo.",
             "khen": "Hình con vẽ rõ, bài viết mạch lạc.",
             "sua": "Con vẽ hình to hơn, ghi đủ chữ, và mỗi ý xuống một dòng.",
-            "sua_ngan": "hình vẽ và cách trình bày"
+            "sua_ngan": "vẽ hình to, ghi đủ chữ, mỗi ý xuống một dòng"
           }
         ],
         "uu_tien": [

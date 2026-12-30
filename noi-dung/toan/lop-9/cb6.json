@@ -144,7 +144,7 @@
             "chua": "Không ghi điều kiện, hoặc sai cả hai.",
             "khen": "Con ghi đủ điều kiện của căn và của mẫu.",
             "sua": "Con ghi đủ hai điều kiện: dưới dấu căn không âm và mẫu khác 0.",
-            "sua_ngan": "phần điều kiện"
+            "sua_ngan": "viết đủ hai điều kiện: số dưới dấu căn không âm và mẫu khác 0"
           },
           {
             "ten": "Quy đồng đúng",
@@ -153,7 +153,7 @@
             "chua": "Cộng tử với tử, mẫu với mẫu, hoặc chưa tìm được mẫu chung.",
             "khen": "Con tìm mẫu chung và quy đồng rất đúng.",
             "sua": "Con phân tích mẫu cuối thành hai ngoặc, rồi xem mỗi phân thức còn thiếu ngoặc nào.",
-            "sua_ngan": "bước quy đồng"
+            "sua_ngan": "phân tích mẫu cuối thành hai ngoặc rồi nhân thêm ngoặc còn thiếu cho từng tử"
           },
           {
             "ten": "Gom tử đúng",
@@ -162,7 +162,7 @@
             "chua": "Sai từ hai chỗ trở lên.",
             "khen": "Con bỏ ngoặc cẩn thận, không sai dấu.",
             "sua": "Con nhân lại từng số vào ngoặc rồi gom các căn với nhau, số với số.",
-            "sua_ngan": "bước gom tử"
+            "sua_ngan": "bỏ ngoặc lại cho đúng rồi gom căn với căn, số với số"
           },
           {
             "ten": "Rút gọn, kết luận",
@@ -171,7 +171,7 @@
             "chua": "Dừng ngay sau khi gom tử, hoặc gạch từng số hạng khi tử và mẫu còn là tổng, hiệu.",
             "khen": "Con rút gọn đến cùng và kết quả rất gọn.",
             "sua": "Con đặt nhân tử chung ở tử rồi mới gạch ngoặc giống nhau.",
-            "sua_ngan": "bước rút gọn"
+            "sua_ngan": "đặt nhân tử chung ở tử rồi mới gạch ngoặc giống nhau"
           }
         ],
         "uu_tien": [

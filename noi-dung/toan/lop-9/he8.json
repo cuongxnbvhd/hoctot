@@ -111,7 +111,7 @@
             "chua": "Chỉ viết \"gọi x, y\" mà không nói là gì.",
             "khen": "Con gọi ẩn rõ ràng, có cả điều kiện.",
             "sua": "Con ghi rõ mỗi ẩn là gì, đơn vị gì và điều kiện của chúng.",
-            "sua_ngan": "bước gọi ẩn"
+            "sua_ngan": "viết lại mỗi ẩn là gì, kèm điều kiện, có đơn vị thì ghi cả đơn vị"
           },
           {
             "ten": "Lập đúng hệ",
@@ -120,7 +120,7 @@
             "chua": "Sai cả hai phương trình, hoặc chưa viết được hệ.",
             "khen": "Con dịch đề thành hai phương trình rất đúng.",
             "sua": "Con đọc lại từng câu trong đề, mỗi câu viết một phương trình và nói vì sao.",
-            "sua_ngan": "bước lập hệ"
+            "sua_ngan": "tìm trong đề hai điều cho biết, mỗi điều viết thành một phương trình, kèm vài chữ vì sao"
           },
           {
             "ten": "Giải đúng hệ",
@@ -129,7 +129,7 @@
             "chua": "Chỉ ghi đáp số bấm máy, hoặc làm sai cách.",
             "khen": "Con giải hệ đủ bước và ra đúng cả hai số.",
             "sua": "Con viết lại các bước giải hệ rồi bấm máy dò từng số.",
-            "sua_ngan": "bước giải hệ"
+            "sua_ngan": "giải lại hệ từng bước rồi bấm máy dò từng số"
           },
           {
             "ten": "Đối chiếu, trả lời",
@@ -138,7 +138,7 @@
             "chua": "Dừng ở $x$, $y$ mà không trả lời.",
             "khen": "Con đối chiếu điều kiện và trả lời đủ ý.",
             "sua": "Con viết thêm câu đối chiếu điều kiện và câu \"Vậy\" trả lời đề bài.",
-            "sua_ngan": "câu trả lời cuối bài"
+            "sua_ngan": "đối chiếu với điều kiện rồi viết câu \"Vậy\" trả lời đề bài"
           }
         ],
         "uu_tien": [

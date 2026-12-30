@@ -228,6 +228,7 @@
       "id": "noi-tiep",
       "ten": "Tứ giác nội tiếp",
       "dich": "Đỉnh Tứ giác nội tiếp",
+      "thi": { "id": "thi-nt", "file": "thi/thi-nt.json" },
       "chuong": "Chương IX",
       "ki": 2,
       "chang": [
@@ -237,7 +238,8 @@
         { "id": "nt4", "lop": 9, "ten": "Đường tròn nội tiếp", "file": "lop-9/nt4.json" },
         { "id": "nt5", "lop": 9, "ten": "Tứ giác nội tiếp", "file": "lop-9/nt5.json" },
         { "id": "nt6", "lop": 9, "ten": "Chứng minh nội tiếp", "file": "lop-9/nt6.json" },
-        { "id": "nt7", "lop": 9, "ten": "Đa giác đều, phép quay", "file": "lop-9/nt7.json" }
+        { "id": "nt7", "lop": 9, "ten": "Đa giác đều, phép quay", "file": "lop-9/nt7.json" },
+        { "id": "nt8", "lop": 9, "ten": "Bài hình nhiều ý", "file": "lop-9/nt8.json" }
       ]
     }
   ]

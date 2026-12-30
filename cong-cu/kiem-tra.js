@@ -32,6 +32,7 @@ import { coCan, dieuKien, dkDung, ganDung, soatCan, soatRutGon, soatYCan, thieuD
 import { soatBangLG, soatDong, soatLuongGiac } from './kiem-tra-luong-giac.mjs';
 import { soatDuongTron, soatHinhTron, soatNhipTron } from './kiem-tra-duong-tron.mjs';
 import { bangTaiNghiem, nhoBang, soatBacHai, soatBangBacHai, soatMauBacHai } from './kiem-tra-bac-hai.mjs';
+import { doiKhoi, soatGiangKhoi, soatHinhKhoi, soatVoKhoi } from './kiem-tra-khoi.mjs';
 import { HINH_TS, soatHinhTS, soatKS, soatMauKS, soatNhipKS } from './kiem-tra-tan-so.mjs';
 
 const goc = join(dirname(fileURLToPath(import.meta.url)), '..');
@@ -59,6 +60,7 @@ const TRUONG = {
 HINH.push(...HINH_TS); [TRUONG.cau, TRUONG.nhip, TRUONG.de].forEach((t) => t.push('ks')); TRUONG.cau.push('tg'); TRUONG.nhip.push('tg', 'hoi'); TRUONG.de.push('tg');      // phần tần số, xác suất, xem kiem-tra-tan-so.mjs
 PHANG.push('cung_cam', 'cung_xanh', 'cung_dut', 'do_cung', 'tiep', 'ne'); [TRUONG.cau, TRUONG.nhip].forEach((t) => t.push('dt'));      // phần đường tròn, xem kiem-tra-duong-tron.mjs
 [TRUONG.cau, TRUONG.nhip, TRUONG.de].forEach((t) => t.push('bh'));      // phương trình bậc hai, xem kiem-tra-bac-hai.mjs
+HINH.push('khoi'); [TRUONG.cau, TRUONG.nhip].forEach((t) => t.push('kh'));      // hình trụ, hình nón, hình cầu, xem kiem-tra-khoi.mjs
 const IT_NHAT_TU = [0, 2, 2];   // ý "Từ và âm" của môn Tiếng Anh: máy ra phần còn lại từ danh sách từ
 const IT_NHAT = [2, 3, 2];      // số câu dễ, vừa, nâng cao tối thiểu của một ý; app/man-hinh/luot-hoc.js lấy câu theo khung này
 export const THI = [6, 10, 4];     // số câu dễ, vừa, nâng cao của một bài thi cuối mạch: 20 câu, mỗi câu 0,5 điểm
@@ -209,6 +211,7 @@ export function soat(chi = []) {
     if (BIEU_DO[h.loai]) bieuDo(h, noi);
     soatHinhTS(h, (t) => loi.add(`${noi}: ${t}`), (t) => xem.push([noi.split('/')[0], `${noi}: ${t}`]));
     if (h.loai === 'phang') phang(h, noi);
+    soatHinhKhoi(h, (t) => loi.add(`${noi}: ${t}`));
     if (h.loai === 'truc' && !(Number.isFinite(h.tu) && h.den > h.tu && h.chia >= 1 && Array.isArray(h.diem))) loi.add(`${noi}: trục số phải có đủ tu, den, chia, diem`);
     if (h.loai === 'cau' && !((h.manh || []).length > 1 && h.manh.every((m) => m[0]) && h.manh.some((m) => m[1]))) loi.add(`${noi}: hình câu phải có "manh" là các cặp [chữ, tên phần]`);
     if (h.loai === 'vo' && (!(h.dong || []).length || (h.nhan && h.nhan.length !== h.dong.length) || (h.sang || []).some((i) => !h.dong[i]))) loi.add(`${noi}: trang vở phải có "dong", mỗi dòng một "nhan", "sang" là số thứ tự dòng`);
@@ -326,6 +329,7 @@ export function soat(chi = []) {
 
   // Bài viết nhiều đoạn: mỗi "phan" là một đoạn có khung riêng, bài mẫu xếp theo từng đoạn. Cách viết ở SOAN-BAI.md mục 11
   function baiDai(v, noi, co) {
+    if (v.toan) v.de.forEach((d, i) => soatVoKhoi(d, (t) => loi.add(`${noi} đề ${i + 1}: ${t}`)));
     truong(v, TRUONG.bai_dai, noi); ['soat', 'muc', 'de'].forEach((k) => { if (!v[k] || !v[k].length) loi.add(`${noi}: thiếu "${k}"`); });
     const bo = (ds, o) => ds.forEach((p, i) => { const q = `${o} đoạn ${i + 1}`; truong(p, TRUONG.phan, q); if (!p.ten || !(p.khung || []).length) loi.add(`${q}: thiếu "ten" hoặc "khung"`); (p.khung || []).forEach((k, j) => co(k, 'khung', `${q} khung ${j + 1}`)); day(p.goi_y || [], q + ' gợi ý'); });
     if (v.phan) bo(v.phan, noi);
@@ -352,6 +356,7 @@ export function soat(chi = []) {
   }
 
   function motCau(c, noi) {
+    if (c.kh) c = doiKhoi(c, (t) => loi.add(`${noi}: ${t}`), (t) => loi.add(`${noi}: ${t}`));      // hình trụ, nón, cầu: đổi ra "dt" rồi soát như thường
     if (['go-chu', 'dien-khung'].includes(c.dang) || c.trong_cau) {      // dạng riêng của môn Tiếng Anh, không dính tới công thức
       [['đề', c.de], ['câu', c.cau_go], ['đoạn', c.doan], ['chỗ sửa', c.sua]].forEach(([t, s]) => s && chuoi(s, `${noi} ${t}`)); day(c.goi_y, noi + ' gợi ý'); day(c.giai, noi + ' lời giải');
       if (!c.giai || !c.giai.length) loi.add(`${noi}: thiếu lời giải`);
@@ -548,6 +553,7 @@ export function soat(chi = []) {
         const bangBpt = soatBangBpt(y.giang.map((n, i) => ({ n, o: `${noi} giảng nhịp ${i + 1}` })), (t) => xem.push([f.id, t]), (t) => loi.add(t)); bangBpt.xong.forEach((n) => daBang.add(n));
         soatBangLG(y.giang.map((n, i) => ({ n, o: `${noi} giảng nhịp ${i + 1}` })), (t) => xem.push([f.id, t]), (t) => loi.add(t)).forEach((n) => daBang.add(n));
         soatBangBacHai(y.giang.map((n, i) => ({ n, o: `${noi} giảng nhịp ${i + 1}` })), (t) => loi.add(t)).forEach((n) => daBang.add(n));
+        soatGiangKhoi(y.giang, (i, t) => loi.add(`${noi} giảng nhịp ${i + 1}: ${t}`));
         const dkO = new Map(); { let d = []; y.giang.forEach((n) => { if (n.xoa) d = []; d = d.concat([n.bang, ...(n.cot || [])].filter(Boolean).flatMap((x) => x.split('\n').length > 1 ? [] : dieuKien(x)), (n.dk || '').split(';').map((x) => x.trim()).filter(Boolean)); dkO.set(n, d); }); }
         const dkNhip = (n) => dkO.get(n) || []; nhoBang();
         y.giang.forEach((n, i) => {

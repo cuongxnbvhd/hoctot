@@ -40,7 +40,7 @@ export async function chonDe(m) {
 }
 
 // Câu sai thì nói rõ sai ở đâu, để lúc xem lại em biết mình đã trả lời gì
-function saiO({ cau, nho }, r) {
+export function saiO({ cau, nho }, r) {
   if (r.nhac) return r.nhac;
   if (cau.dang === 'chon') return r.vi;
   if (cau.dang === 'go-chu') return `Em viết “${nho.trim()}”, còn đáp án là **${cau.dap[0]}**.`;

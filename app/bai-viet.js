@@ -53,10 +53,12 @@ export const baiCua = (y) => kho().viet.bai.filter((b) => b.y === y).reverse();
 export const baiCho = () => kho().viet.bai.filter((b) => !nhanXet(b));
 
 // Nộp bài: cất ảnh xong mới tính là đã nộp. Bố mẹ làm thử thì không cất, không gửi
-export async function nop(b, anh) {
+// rieng: phần tự luận của bài kiểm tra, không đụng bài đang viết dở; việc trong ấy được ghi vào kho cùng một lúc với bài nộp
+export async function nop(b, anh, rieng) {
   b.id = Date.now().toString(36) + Math.random().toString(36).slice(2, 6); b.luc = new Date().toISOString(); b.anh = anh.length;
-  if (!dangXem()) { for (const [i, a] of anh.entries()) await cat(maTrang(b, i), a); khoaDo(kho().viet.do).forEach(xoaAnh); }
-  kho().viet.bai.push(b); kho().viet.do = null; if (kho().viet.gac) delete kho().viet.gac[b.y];
+  if (!dangXem()) { try { for (const [i, a] of anh.entries()) await cat(maTrang(b, i), a); } catch (e) { anh.forEach((a, i) => xoaAnh(maTrang(b, i))); throw e; } if (!rieng) khoaDo(kho().viet.do).forEach(xoaAnh); }
+  kho().viet.bai.push(b);
+  if (rieng) rieng(); else { kho().viet.do = null; if (kho().viet.gac) delete kho().viet.gac[b.y]; }
   const cu = b.lai && kho().viet.bai.find((x) => x.id === b.lai), met = cu ? MET_VIET.sua : MET_VIET.nop;      // viết lại thì tính như sửa bài
   if (cu) cu.xem = 'xong';
   kho().met += met; homNay().met += met; luu();
@@ -108,9 +110,9 @@ export function vietLai(b) { b.xem = 'sau'; kho().viet.do = { y: b.y, buoc: 'cho
 export function suaXong(b) { b.xem = 'xong'; kho().met += MET_VIET.sua; homNay().met += MET_VIET.sua; luu(); }
 
 // Lời nhận xét app soạn sẵn: khen một điều, dặn sửa một điều, thêm một câu về chữ viết.
-//   dat: [true, false, ...] theo từng mục chấm;  chu: 0 đọc được hết, 1 phải đoán vài chữ, 2 phải đoán nhiều;  lai: bảo viết lại cả bài, chưa chấm mục nào cũng được
+//   dat: [true, false, ...] theo từng mục chấm, bài kiểm tra (có viet.bai) thì chỉ khen mục đạt hẳn;  chu: 0 đọc được hết, 1 phải đoán vài chữ, 2 phải đoán nhiều;  lai: bảo viết lại cả bài, chưa chấm mục nào cũng được
 export function soanLoi(viet, dat, chu, lai) {
-  const uu = viet.uu_tien || viet.muc.map((_, i) => i), tim = (...ds) => ds.map((x) => uu.find((i) => dat[i] === x)).find((i) => i !== undefined), k = tim(true, 0.5), s = tim(false, 0.5);
+  const uu = viet.uu_tien || viet.muc.map((_, i) => i), tim = (...ds) => ds.map((x) => uu.find((i) => dat[i] === x)).find((i) => i !== undefined), k = viet.bai ? tim(true) : tim(true, 0.5), s = tim(false, 0.5);
   return [k === undefined ? (lai ? '' : `Con đã chịu khó ${viet.toan ? 'làm' : 'viết'}, thế là tốt rồi.`) : viet.muc[k].khen, s === undefined ? (lai ? '' : viet.toan ? 'Bài này làm trọn vẹn rồi, lần sau con cứ trình bày như thế nhé.' : 'Bài này đủ ý rồi, lần sau con viết như thế nhé.') : viet.muc[s].sua,
     chu === 2 ? (lai ? 'Chữ bài này khó đọc quá.' : 'Con chép lại hai dòng khó đọc nhất cho rõ.') : chu === 0 ? 'Chữ con dễ đọc.' : '', lai && viet.toan ? 'Con làm lại cả bài này vào vở nhé, đừng nhìn bài cũ, viết đủ từng bước.' : lai ? `Con viết lại cả bài này nhé, viết chậm thôi, đủ từng ${viet.khung ? 'câu' : 'phần'} trong khung.` : ''].filter(Boolean).join(' ');
 }

@@ -1,4 +1,7 @@
 {
+  "kiem_tra": [
+    { "id": "kt-hk1", "ten": "Kiểm tra học kì 1", "file": "kiem-tra/kt-hk1.json", "ki": 1, "phut": 90, "nui": ["he-phuong-trinh", "bat-phuong-trinh", "can-thuc", "luong-giac", "duong-tron"] }
+  ],
   "mach": [
     {
       "id": "phan-so",

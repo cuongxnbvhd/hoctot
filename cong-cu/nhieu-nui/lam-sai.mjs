@@ -18,7 +18,8 @@ const lamSai = (o, d) => {
   else if (d === 'ghep' && o.cap) [o.cap[0][1], o.cap[1][1]] = [o.cap[1][1], o.cap[0][1]];
   else return false; return true;
 };
-for (const x of docJ(join(T, 'muc-luc.json')).mach.flatMap((m) => [...m.chang, ...(m.thi ? [m.thi] : [])])) {
+const ml = docJ(join(T, 'muc-luc.json'));
+for (const x of [...ml.mach.flatMap((m) => [...m.chang, ...(m.thi ? [m.thi] : [])]), ...(ml.kiem_tra || [])]) {
   if (!chi.includes(x.id)) continue;
   const p = join(T, x.file), f = docJ(p);
   for (const y of f.y) for (const c of y.cau) [c, ...(c.khac || [])].forEach((o, i) => { if (lamSai(o, c.dang)) ds.push([x.id, `${x.id}/${y.id}/${c.id}${i ? ` bản ${i + 1}` : ''}`, c.dang]); });

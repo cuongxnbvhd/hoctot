@@ -2,7 +2,7 @@
 import { h } from './dom.js';
 import { canhNen } from './canh-nui.js';
 import { saoLa } from './nhan-vat.js';
-import { khoiTao, locNui } from './hoc-lieu.js';
+import { khoiTao, kiemTra, locNui } from './hoc-lieu.js';
 import { dangXem, kho, luu, veBanGoc } from './kho.js';
 import { coKho, khoiDongGui, taiKhoan } from './dong-bo.js';
 import { khoiDongBaiViet } from './bai-viet.js';
@@ -11,6 +11,8 @@ import { batCheDoXem, coCon, manChuaCo, manDangNhap } from './man-hinh/bo-me.js'
 import { manBanDo } from './man-hinh/ban-do.js';
 import { manHoc } from './man-hinh/luot-hoc.js';
 import { manThi } from './man-hinh/bai-thi.js';
+import { manKt, quaGio } from './man-hinh/kiem-tra.js';
+import { manDiemKt } from './man-hinh/tam-kt.js';
 import { manPhuHuynh } from './man-hinh/phu-huynh.js';
 
 const goc = document.getElementById('man');
@@ -29,7 +31,11 @@ async function chuyen() {
     } else if (man === 'dang-nhap' && coKho()) return manDangNhap(goc, chuyen);
     locNui();
     if (!kho().ten) return chao();
-    if (man === 'hoc') dangMo = await (ts[0] === 'thi' ? manThi(goc, ts[1]) : manHoc(goc, { loai: ts[0], idChang: ts[1], idY: ts[2] }));
+    const treo = man !== 'hoc' && quaGio(!man);      // bài kiểm tra hết giờ lúc app đang tắt: nộp luôn
+    if (treo) { location.hash = `#/hoc/kt/${treo.id}`; return; }
+    if (man === 'hoc' && ts[0] === 'kt') dangMo = await manKt(goc, ts[1], ts[2]);
+    else if (man === 'hoc' && ts[0] === 'kt-diem') dangMo = await manDiemKt(goc, kiemTra.find((k) => k.id === ts[1]));
+    else if (man === 'hoc') dangMo = await (ts[0] === 'thi' ? manThi(goc, ts[1]) : manHoc(goc, { loai: ts[0], idChang: ts[1], idY: ts[2] }));
     else if (man === 'phu-huynh') dangMo = manPhuHuynh(goc);
     else dangMo = await manBanDo(goc);
   } catch (e) {
@@ -79,5 +85,8 @@ if (navigator.storage && navigator.storage.persist) navigator.storage.persist().
 addEventListener('hashchange', chuyen);
 khoiDongGui();
 addEventListener('nhan-xet', () => { if (!dangXem() && ranh()) chuyen(); });      // bố mẹ vừa chấm bài: đang ở bản đồ thì hiện lời nhận xét ngay
+// Bài kiểm tra hết giờ lúc em đang đứng ở bản đồ: đưa em vào chụp trang vở hoặc nộp bài
+const xemGio = () => { if (!document.hidden && !dangXem() && ranh() && quaGio(true)) chuyen(); };
+setInterval(xemGio, 20000); document.addEventListener('visibilitychange', xemGio);
 addEventListener('them-bai', () => { baoNho('Vừa tải xong bài mới trong sách', 6); if (ranh()) chuyen(); });
 khoiTao().then(chuyen).then(khoiDongBaiViet).then(khoiDongSach).catch((e) => { goc.replaceChildren(h('div.bao-loi', {}, h('h1', {}, 'Chưa mở được bài học'), h('p', {}, 'Lần đầu mở app cần có mạng. ' + e.message))); });

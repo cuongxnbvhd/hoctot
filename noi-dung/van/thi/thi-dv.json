@@ -1,0 +1,79 @@
+{
+  "id": "thi-dv", "ten": "Bài thi Câu trả lời và đoạn văn",
+  "de": [
+    {"tu":["dv1"],"cau":[1,1,0]},
+    {"tu":["dv2"],"cau":[1,0,0]},
+    {"tu":["dv3"],"cau":[1,1,0]},
+    {"tu":["dv4"],"cau":[1,1,0]},
+    {"tu":["dv5"],"cau":[0,1,0]},
+    {"tu":["dv6"],"cau":[0,1,0]},
+    {"tu":["dv7"],"cau":[0,1,0]},
+    {"tu":["dv8"],"cau":[1,1,1]},
+    {"tu":["dv9"],"cau":[1,1,1]},
+    {"tu":["thi-dv/a","thi-dv/b"],"cau":[0,2,2],"mot":true}
+  ],
+  "y": [
+    {
+      "id": "a", "ten": "Bài thơ lạ: Tiếng trống ông Hai",
+      "bai": {"ten":"Tiếng trống ông Hai","nguon":"Thơ viết riêng cho app","tho":true,"doan":["Ba mươi năm, trống gọi ban mai","Tay ông Hai gõ, chẳng sai ngày","Trống giòn như thể còn trai trẻ","Chỉ mái đầu ông trắng tựa mây.","","Học trò ùa tới, rồi đi mãi","Đứa thành thầy thuốc, đứa đi xa","Ông đứng bên thềm nghe trống lặng","Đếm từng khoá học, lá vàng sa.","","Hôm nay ông nghỉ, trống thay người","Tiếng đầu ngập ngừng, tiếng sau rơi","Em bỗng quay nhìn ra gốc phượng","Thấy tay ông gõ giữa khoảng trời."]},
+      "ghi_nho": [
+        "Câu ngắn phải đủ **hai phần**: trả lời thẳng, và chữ nào trong bài cho biết thế.",
+        "Phân tích cả bài: chọn **một chỗ ở đầu, một chỗ ở cuối**, chỗ nào cũng nói cho thấy điều gì.",
+        "Che tên bài đi mà câu văn vẫn vừa với bài khác thì đó là **câu sáo**."
+      ],
+      "cau": [
+        {"id":"a1","dang":"chon","muc":2,"de":"Đề: “Bài thơ viết theo thể thơ nào? Chỉ ra một dấu hiệu.” Câu trả lời nào được **trọn điểm**?","dung":"Thơ bảy chữ, vì dòng nào cũng có bảy tiếng.","nhieu":[{"c":"Bài thơ viết theo thể thơ bảy chữ.","vi":"Đúng tên, nhưng thiếu dấu hiệu nên mới được một nửa."},{"c":"Thơ tự do, vì bài thơ có ba khổ.","vi":"Dòng nào cũng đều bảy tiếng thì không phải tự do."}],"goi_y":["Đề hỏi mấy điều?","Đếm số tiếng của dòng 1."],"giai":["Đủ cả tên lẫn dấu hiệu."],"doc":[1,2],
+          "khac": [
+            {"de":"Đề: “Nêu tác dụng của phép so sánh ở dòng 3.” Câu trả lời nào được **trọn điểm**?","dung":"“Như thể còn trai trẻ” cho thấy ông già rồi mà vẫn đánh trống rất khoẻ, rất say việc.","nhieu":[{"c":"Phép so sánh làm câu thơ sinh động, hấp dẫn.","vi":"Câu này lắp vào bài nào cũng được, chưa nói thấy gì."},{"c":"Dòng thơ so sánh tiếng trống với trai trẻ.","vi":"Mới chỉ ra phép so sánh, chưa nói tác dụng."}],"goi_y":["Nhờ phép so sánh, em thấy ông Hai là người thế nào?"],"giai":["Có chữ trong bài, có điều chữ ấy cho thấy về ông Hai."],"doc":[3,4]}
+          ] },
+        {"id":"a2","dang":"ghep","muc":2,"de":"Nối chữ trong bài với điều chữ ấy cho thấy.","cap":[["“chẳng sai ngày”","ông Hai rất tận tuỵ với việc"],["“trắng tựa mây”","ông đã già đi bên cái trống"],["“ngập ngừng”","người mới đánh trống chưa quen tay"]],"goi_y":["Chữ nào tả mái tóc? Chữ nào tả tiếng trống hôm ông nghỉ?"],"giai":["Ba mươi năm không sai ngày nào là tận tuỵ.","Tóc trắng là già. Tiếng trống ngập ngừng là tay lạ."],"doc":[2,4,10],
+          "khac": [
+            {"de":"Nối chữ trong bài với điều chữ ấy cho thấy.","cap":[["“ùa tới”","học trò đông vui, ồn ào"],["“nghe trống lặng”","ông một mình khi trường đã vắng"],["“Đếm từng khoá học”","ông nhớ từng lớp học trò"]],"goi_y":["Chữ nào tả lúc đông? Chữ nào tả lúc vắng?"],"giai":["Ùa tới là đông vui. Trống lặng là trường vắng.","Đếm từng khoá là không quên khoá nào."],"doc":[5,7,8]}
+          ] },
+        {"id":"a3","dang":"chon","muc":3,"de":"Em hiểu hai dòng cuối thế nào? Chọn câu trả lời **đủ cả ý lẫn chữ làm chứng**.","dung":"Em nhớ ông Hai: ông nghỉ rồi mà em vẫn “thấy tay ông gõ” giữa khoảng trời.","nhieu":[{"c":"Hai dòng thơ nói về tình cảm thầy trò rất đẹp, rất cảm động.","vi":"Còn chung chung, không có chữ nào trong bài."},{"c":"Hai dòng thơ kể em quay nhìn ra gốc phượng ở sân trường.","vi":"Mới kể lại việc, chưa nói điều muốn gửi."}],"goi_y":["Ông Hai có còn đứng đó đánh trống không?","Vậy vì sao em vẫn thấy?"],"giai":["Không còn mà vẫn thấy: ấy là nhớ."],"doc":[9,11,12],
+          "khac": [
+            {"de":"Em hiểu dòng **“Ông đứng bên thềm nghe trống lặng”** thế nào? Chọn câu trả lời **đủ cả ý lẫn chữ làm chứng**.","dung":"Ông buồn vì học trò đi hết: trống đã “lặng” mà ông vẫn đứng “nghe”.","nhieu":[{"c":"Dòng thơ kể ông Hai đứng ở bên thềm.","vi":"Mới kể lại việc, chưa nói điều muốn gửi."},{"c":"Dòng thơ cho thấy ông là người rất tốt bụng.","vi":"Tốt bụng thì không sai với ông, nhưng không có chữ nào ở dòng này nói thế."}],"goi_y":["Trống lặng rồi thì còn nghe gì?","Đọc lại hai dòng trước đó."],"giai":["“Nghe” và “lặng” trái nhau: ông nghe cái vắng của sân trường."],"doc":[5,6,7]}
+          ] },
+        {"id":"a4","dang":"chon","muc":3,"de":"Đề: “Phân tích bài thơ trên.” Đã có câu Tên: **ông Hai gắn bó cả đời với trường.** Chọn hai chỗ nào để đỡ câu ấy?","dung":"“Ba mươi năm”; “thấy tay ông gõ giữa khoảng trời”","nhieu":[{"c":"“Ba mươi năm”; “chẳng sai ngày”","vi":"Đều ở khổ đầu, bỏ trống cả phần sau của bài."},{"c":"“lá vàng sa”; “gốc phượng”","vi":"Hai chỗ này tả cảnh, chưa nói ông gắn bó thế nào."}],"goi_y":["Một chỗ ở đầu, một chỗ ở cuối.","Chỗ nào nói về ông Hai?"],"giai":["Đầu bài là ba mươi năm, cuối bài ông nghỉ mà bóng ông vẫn còn."],"doc":[1,11,12],
+          "khac": [
+            {"de":"Đề: “Ghi lại **cảm nghĩ** của em về bài thơ trên.” Câu Tên nào hợp nhất?","dung":"Đọc “Tiếng trống ông Hai”, em thấy chạnh lòng: mình nghe trống mỗi ngày mà chưa hề nhìn người đánh.","nhieu":[{"c":"Bài “Tiếng trống ông Hai” kể về một người đánh trống trường.","vi":"Đúng với bài, nhưng chưa có cảm nghĩ nào của em."},{"c":"Ôi, bài “Tiếng trống ông Hai” mới hay và cảm động biết bao!","vi":"Than thì to mà chưa cho biết cảm động vì đâu."}],"goi_y":["Đề hỏi cảm nghĩ: trong câu phải có em.","Gọi tên được tình cảm, và nói vì đâu."],"giai":["Có tên bài, có tên cảm nghĩ là chạnh lòng, có lí do rất riêng."],"doc":[2,11,12]}
+          ] },
+        {"id":"a5","dang":"tim-loi","muc":3,"khong_kiem":true,"de":"Nam soát đoạn phân tích của mình. Câu nào là **câu sáo**?","dong":["Bài “Tiếng trống ông Hai” kể về một đời người gửi vào tiếng trống.","“Ba mươi năm” mà “chẳng sai ngày”, đủ biết ông tận tuỵ chừng nào.","Hình ảnh thơ gần gũi, ngôn từ giản dị, giàu sức gợi.","Tới khổ cuối, ông nghỉ rồi mà tay ông vẫn “gõ giữa khoảng trời”."],"sai":2,"sua":"Chữ **“lặng”** gợi cả một sân trường vừa tan học.","vi":["Có tên bài, có điều cả bài nói lên.","Có chữ, có điều chữ ấy cho thấy.",null,"Có chữ, đúng chỗ đắt của bài."],"goi_y":["Che tên bài đi, câu nào vẫn vừa với bài khác?"],"giai":["Phải chỉ ra chữ nào giản dị, gợi được gì, thì mới có điểm."],"doc":[1,2,7,12],
+          "khac": [
+            {"de":"Hà soát đoạn phân tích của mình. Câu nào **chép sai chữ** trong bài?","dong":["Tóc ông “trắng tựa mây”, còn tiếng trống vẫn “giòn”.","Học trò “ùa tới” rồi “đi mãi”, chỉ mình ông ở lại.","Ông đứng “đếm từng học trò” giữa lá vàng rơi.","Người mới gõ còn “ngập ngừng”, làm em nhớ tay ông."],"sai":2,"sua":"Ông đứng **“đếm từng khoá học”** giữa lá vàng rơi.","vi":["Chép đúng, lại chỉ ra hai điều trái nhau.","Chép đúng, có điều chữ ấy cho thấy.",null,"Chép đúng, có cảm nghĩ."],"goi_y":["Dò từng chữ trong ngoặc kép với bài thơ."],"giai":["Bài viết “Đếm từng khoá học”. Soát ngoặc kép là soát chỗ này."],"doc":[3,4,5,8,10]}
+          ] }
+      ]
+    },
+    {
+      "id": "b", "ten": "Truyện lạ: Đôi găng thủ môn",
+      "bai": {"ten":"Đôi găng thủ môn","nguon":"Truyện viết riêng cho app","doan":["Trận chung kết, phút cuối, bóng lọt qua tay Tín. Đội thua một bàn. Không ai trách Tín. Chính vì không ai trách, Tín càng cúi đầu.","Về tới nhà, Tín ném đôi găng vào góc bếp:\n– Con nghỉ bóng đá. Con có thích gì đâu.\nBố đang nhặt rau, chỉ “ừ” một tiếng.","Đêm, bố thấy ngoài giếng có ánh đèn. Tín ngồi xổm giặt đôi găng, kì từng ngón một. Giặt xong, nó phơi găng lên cửa sổ, chỗ đón nắng sớm nhất. Bố quay vào, không bật đèn, cũng không ho.","Sáng ra, việc đầu tiên Tín làm là sờ xem găng khô chưa. Găng khô rồi. Chỗ ngón cái rách từ tháng trước, ai đã khâu lại bằng chỉ xanh, mũi to mũi nhỏ.","Nhà Tín chỉ có hai bố con."]},
+      "ghi_nho": [
+        "Đề hỏi **tính cách, tâm trạng** hay **tình cảm** thì trả lời đúng điều ấy.",
+        "Chi tiết phải hỏi đủ ba câu: **Nói, Ý, Lí**. Lời nói một đằng, việc làm một nẻo là chỗ đáng viết.",
+        "Dấu hiệu nào cũng phải viết tiếp **“cho thấy”**, đừng chỉ kể lại."
+      ],
+      "cau": [
+        {"id":"b1","dang":"chon","muc":2,"de":"Đề hỏi: “**Tâm trạng** của Tín sau trận đấu?” Câu nào trả lời đúng điều đề hỏi, có chữ làm chứng?","dung":"Tín day dứt: không ai trách mà em “càng cúi đầu”.","nhieu":[{"c":"Tín là thủ môn của đội bóng, để lọt một bàn.","vi":"Đây là việc đã xảy ra, chưa phải tâm trạng."},{"c":"Tín là một cậu bé có trách nhiệm.","vi":"Đây là tính cách, đề hỏi tâm trạng."}],"goi_y":["Tâm trạng là lòng Tín lúc ấy. Đọc đoạn 1."],"giai":["Có tên tâm trạng là day dứt, có chữ “càng cúi đầu”."],"doc":[1],
+          "khac": [
+            {"de":"Đề hỏi: “**Tính cách** của người bố?” Câu nào trả lời đúng điều đề hỏi, có chữ làm chứng?","dung":"Bố ít lời mà tinh ý: thấy con giặt găng, bố “không bật đèn, cũng không ho”.","nhieu":[{"c":"Bố đang nhặt rau trong bếp thì Tín về.","vi":"Đây là việc bố làm lúc ấy, chưa phải tính cách."},{"c":"Bố đang rất lo con sẽ bỏ học.","vi":"Truyện không nói thế, mà đây lại là tâm trạng."}],"goi_y":["Tính cách là bố là người thế nào. Đọc đoạn 3."],"giai":["Có tính cách là ít lời, tinh ý, có việc làm chứng."],"doc":[3]}
+          ] },
+        {"id":"b2","dang":"ghep","muc":2,"de":"Nối dấu hiệu với điều nó cho thấy.","cap":[["“kì từng ngón một”","Tín vẫn quý đôi găng lắm"],["“chỉ “ừ” một tiếng”","bố không gặng hỏi, để con yên"],["“mũi to mũi nhỏ”","người khâu không quen việc kim chỉ"]],"goi_y":["Dấu hiệu nào là việc của Tín? Dấu hiệu nào là của bố?"],"giai":["Giặt kĩ từng ngón là quý. “Ừ” rồi thôi là không gặng hỏi.","Mũi khâu không đều là tay không quen khâu."],"doc":[2,3,4],
+          "khac": [
+            {"de":"Nối dấu hiệu với tên của nó: lời, việc, nghĩ hay dáng.","cap":[["“Con có thích gì đâu.”","lời"],["“phơi găng lên cửa sổ”","việc"],["“cúi đầu”","dáng"]],"goi_y":["Cái nào nghe được? Cái nào nhìn dáng mà thấy?"],"giai":["Câu Tín nói với bố là lời. Phơi găng là việc.","Cúi đầu là dáng."],"doc":[1,2,3]}
+          ] },
+        {"id":"b3","dang":"chon","muc":3,"de":"Tín bảo “Con có thích gì đâu” mà đêm lại **giặt găng, phơi chỗ đón nắng sớm nhất**. Chi tiết ấy nói điều gì?","dung":"Tín vẫn yêu bóng đá, lời kia chỉ là lúc buồn quá mà nói","nhieu":[{"c":"Tín muốn găng sạch để đem cho bạn khác","vi":"Sáng ra, việc đầu tiên Tín làm là sờ xem găng khô chưa."},{"c":"Tín sợ bố mắng vì vứt găng bừa bãi","vi":"Bố chỉ “ừ” một tiếng, không hề mắng."}],"goi_y":["Lời nói một đằng, việc làm một nẻo. Cái nào thật hơn?","Vì sao phải là chỗ nắng sớm nhất?"],"giai":["Mong găng khô sớm là mong được ra sân."],"doc":[2,3,4],
+          "khac": [
+            {"de":"Chỗ găng rách **“ai đã khâu lại bằng chỉ xanh, mũi to mũi nhỏ”**. Vì sao tác giả không nói thẳng là ai khâu?","dung":"Để người đọc tự hiểu là bố, như cách bố thương con mà không nói","nhieu":[{"c":"Vì tác giả cũng không biết là ai","vi":"Câu cuối “Nhà Tín chỉ có hai bố con” đã cho biết rồi."},{"c":"Vì người khâu là một bạn trong đội","vi":"Đêm ấy ở nhà chỉ có hai bố con."}],"goi_y":["Đọc câu cuối truyện.","Đêm qua bố đã nhìn thấy gì?"],"giai":["Bố giúp thầm, truyện cũng kể thầm."],"doc":[3,4,5]}
+          ] },
+        {"id":"b4","dang":"chon","muc":3,"de":"Đề: “Phân tích **chi tiết đôi găng**.” Câu Tên nào hay nhất?","dung":"Đôi găng nói hộ điều hai bố con không nói: con còn yêu bóng, bố hiểu con.","nhieu":[{"c":"Đôi găng là đồ dùng của thủ môn, bị rách ở ngón cái.","vi":"Mới tả đôi găng, chưa nói nó cho thấy điều gì."},{"c":"Đôi găng là một chi tiết đặc sắc, để lại nhiều ấn tượng.","vi":"Hay ở đâu thì chưa nói. Đây là câu sáo."}],"goi_y":["Câu Tên phải trả lời: chi tiết ấy nói điều gì lớn hơn nó?"],"giai":["Từ một đôi găng, câu ấy nói được lòng của cả hai người."],"doc":[2,3,4],
+          "khac": [
+            {"de":"Đề: “Phân tích **nhân vật người bố**.” Chọn hai dấu hiệu nào?","dung":"“không bật đèn, cũng không ho”; “khâu lại bằng chỉ xanh”","nhieu":[{"c":"“kì từng ngón một”; “khâu lại bằng chỉ xanh”","vi":"Kì từng ngón là việc của Tín, đề hỏi người bố."},{"c":"“nhặt rau”; “chỉ có hai bố con”","vi":"Hai chỗ này cho biết hoàn cảnh, chưa cho thấy bố là người thế nào."}],"goi_y":["Dấu hiệu nào là việc của bố?","Việc ấy cho thấy bố là người thế nào?"],"giai":["Cả hai đều là việc bố làm thầm, đủ thấy bố tinh ý và thương con."],"doc":[3,4]}
+          ] },
+        {"id":"b5","dang":"tim-loi","muc":3,"khong_kiem":true,"de":"Hà viết đoạn phân tích nhân vật Tín. Câu nào **chỉ kể lại**, chưa cho thấy gì?","dong":["Tín là người yêu bóng đá hơn cả lời em nói ra.","“Kì từng ngón một” cho thấy em nâng niu đôi găng.","Trận ấy đội thua, rồi Tín về nhà, rồi tới đêm.","Em sờ găng trước mọi việc, hẳn đã muốn ra sân lắm."],"sai":2,"sua":"Không ai trách mà Tín “càng cúi đầu”, **cho thấy em tự trách mình**.","vi":["Câu Tên, trả lời thẳng đề.","Có chữ, có “cho thấy”.",null,"Có dấu hiệu, có điều hiểu ra."],"goi_y":["Câu nào không có “cho thấy”, cũng không có điều hiểu ra?"],"giai":["Kể nối việc này sang việc kia thì người chấm đọc truyện cũng biết rồi."],"doc":[1,3,4],
+          "khac": [
+            {"de":"Nam viết đoạn phân tích nhân vật người bố. Câu nào **hiểu trái** với truyện?","dong":["Bố của Tín thương con theo cách không thành lời.","Bố “ừ” một tiếng vì bố chẳng để ý con đang buồn.","Thấy con giặt găng, bố lặng lẽ “quay vào”.","Đường khâu “mũi to mũi nhỏ” là của người ít cầm kim."],"sai":1,"sua":"Bố “ừ” một tiếng vì **bố biết lúc ấy con chưa muốn nói**.","vi":["Câu Tên, trả lời thẳng đề.",null,"Có chữ, đúng với truyện.","Có dấu hiệu, có điều hiểu ra."],"goi_y":["Đọc tiếp xem đêm ấy và sáng hôm sau bố làm gì."],"giai":["Bố khâu găng cho con ngay trong đêm, đâu phải không để ý."],"doc":[2,3,4]}
+          ] }
+      ]
+    }
+  ]
+}

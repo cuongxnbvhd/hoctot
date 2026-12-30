@@ -1,6 +1,6 @@
 # Soạn bài: chuẩn và cách viết
 
-Đọc trọn file này trước khi viết dòng nội dung đầu tiên. Môn Văn đọc thêm mục 11, môn Tiếng Anh đọc thêm mục 12, Toán lớp 9 đọc thêm mục 13. Các mạch đã làm đều theo chuẩn này; làm mạch mới thì theo y như vậy, không tự nghĩ ra chuẩn khác.
+Đọc trọn file này trước khi viết dòng nội dung đầu tiên. Môn Văn đọc thêm mục 11, môn Tiếng Anh đọc thêm mục 12, Toán lớp 9 đọc thêm mục 13, Văn lớp 9 đọc cả mục 11 và mục 14. Các mạch đã làm đều theo chuẩn này; làm mạch mới thì theo y như vậy, không tự nghĩ ra chuẩn khác.
 
 Mẫu để bắt chước: `noi-dung/toan/lop-6/ps1.json` ý a (bài mở đầu, anh đã nghe và duyệt; bắt chước giọng giảng, đừng theo số nhịp, bài này hơi dài), `noi-dung/toan/lop-8/ps7.json` ý b (bài lớp 8 nối với lớp 6), `noi-dung/toan/lop-6/pt1.json` (bài mới nhất về cách soạn).
 
@@ -654,3 +654,27 @@ Mẫu: `noi-dung/toan/lop-9/he4.json` (có bấm máy, có bài giải vào vở
 - Điểm cộng lại bằng số điểm một câu như thế trong đề thi (chừng 3 điểm), mỗi mục từ 0,5 trở lên vì bố mẹ còn chấm được một nửa.
 - `dat` phải ghi cả "con làm cách khác mà đúng thì vẫn đạt". `khen`, `sua`, `sua_ngan` thành lời nhắn gửi cho con nên viết bằng lời, không dùng `$`. `sua_ngan` ghi việc em phải làm, không ghi tên mục, viết thường, mở đầu bằng động từ (app ghép thành "Em cần ..."); đọc lại với cả hai em, em được một nửa và em chưa được, xem lời ấy có trúng chỗ mất điểm không, và có khớp mọi đề không.
 - `dat` và `chua` không được chồng nhau, và phải nói rõ: con viết gọn, thiếu lí do, đúng một nửa, sai số ở mục trên mà mục dưới đúng cách, thì cho mức nào. Bài mẫu mỗi dòng nhiều nhất hai dấu bằng, dài hơn là tràn điện thoại.
+
+## 14. Riêng Văn lớp 9
+
+Mọi chuẩn ở mục 1 đến 11 vẫn giữ, khác ở mấy điểm sau. Chia núi, bài đọc nào dùng được, đề thi hỏi gì: LO-TRINH.md mục "Văn 9".
+
+- **Đi kỹ từng bài của sách, nhưng vẫn từ dễ lên khó**: em mất gốc nên ý đầu của chặng nào cũng nối từ điều đã học ở lớp 6 đến 8, gọi đúng tên khung cũ, không đặt tên mới cho việc cũ. Việc mới thì dùng tên của sách và đề thi, giải nghĩa bằng lời dễ.
+- **Bài đọc phải lạ với em**: trước khi chọn thì dò mục "Bài đọc đã dùng" ở LO-TRINH.md. Bài của tác giả thì chép từ bản in đáng tin, dò lại từng chữ với ít nhất hai nguồn.
+- **Lời đề viết đúng như đề thi** ("Viết đoạn văn khoảng 200 chữ, phân tích...", "Chỉ ra và nêu tác dụng của..."), rồi cô giải nghĩa.
+
+**Thang điểm.** Bố mẹ không dạy Văn cũng phải chấm được, nên mục nào cũng hỏi một việc nhìn thấy được.
+
+| | Câu trả lời ngắn, 1 điểm | Câu 5 đến 7 dòng, 1 điểm | Đoạn 200 chữ, 2 điểm | Bài nghị luận xã hội, 4 điểm | Bài nghị luận văn học, 4 điểm |
+|---|---|---|---|---|---|
+| Hình thức | | | Một đoạn liền, 160 đến 240 chữ: 0,25 | Đủ mở, thân, kết, đủ dài: 0,5 | Đủ mở, thân, kết, đủ dài: 0,5 |
+| Đúng đề | Trả lời đúng ý chính: 0,5 | Trả lời thẳng câu hỏi: 0,5 | Câu đầu nói đúng đề: 0,25 | Mở bài nói đúng vấn đề: 0,25 | Mở bài có tên bài, tác giả, nhận định chung: 0,25 |
+| Nội dung | Chỉ ra chữ nào trong bài, nói tác dụng: 0,5 | Có lí do, có chuyện thật: 0,5 | Bài nói điều gì: 0,5; hay ở chỗ nào: 0,5 | Giải thích vấn đề: 0,25; Trông thế nào, Vì đâu, Hại gì: 0,5; bằng chứng thật: 0,5; đáp ý trái chiều: 0,25; giải pháp có người làm, cách làm, kết quả: 1 | Bài gửi gắm điều gì: 1; hay ở chỗ nào, gọi tên và nói tác dụng: 1; chép đúng chữ trong ngoặc kép, không kể lại: 0,5 |
+| Câu và chữ | | | Đọc trọn ý, sai không quá 3 lỗi: 0,25 | Sai không quá 5 lỗi: 0,25 | Sai không quá 5 lỗi: 0,25 |
+| Nét riêng | | | Một câu chỉ con mới viết được: 0,25 | Có chuyện, có cách nói của riêng con: 0,5 | Có cảm nhận của riêng con: 0,5 |
+
+- Cột đoạn văn và cột nghị luận xã hội theo hướng dẫn chấm chính thức năm 2026 của một nơi. Ba cột kia, số lỗi và khoảng số chữ là tự đặt, có hướng dẫn chính thức thì sửa lại.
+- Đoạn bàn chuyện đời sống: hai ô nội dung đổi thành ý kiến kèm lí do, và bằng chứng.
+- Mục 0,25 điểm chỉ có Đạt hay Chưa; mục khác có thêm Một nửa, phải nói rõ lúc nào thì một nửa.
+- Đáp ý trái chiều ít điểm nhưng sách bắt buộc: chặng dạy nó chấm riêng việc này, các bài sau đặt lên đầu `uu_tien`.
+- Hai nhịp giờ phải tập: bài học kì 7, 18, 40 phút cho câu ngắn, đoạn, bài; đề vào 10 thì 20 phút cho ba câu tự luận của phần đọc hiểu, đoạn 25, bài 50, soát 10.

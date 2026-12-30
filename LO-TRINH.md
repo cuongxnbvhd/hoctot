@@ -13,7 +13,8 @@ Cập nhật 30/12/2026. Thứ tự các mạch đã được chủ dự án đ�
 | Toán 9 | Chín núi theo chương sách, ba bài kiểm tra (học kì 1, học kì 2, cuối năm), rồi luyện đề | Anh duyệt phương án 29/12/2026. **Núi 1 xong**, đã đẩy lên 29/12/2026. **Núi 2, 3 và 7 xong**, đã đẩy lên 29/12/2026. **Núi 4, 5 và 6 xong**, đã đẩy lên 30/12/2026. **Núi 8, 9 và Kiểm tra học kì 1 xong**, đã đẩy lên 30/12/2026. **Kiểm tra học kì 2 và cuối năm xong**, đã đẩy lên 30/12/2026. Sau đó là luyện đề |
 | Văn | Trọng tâm lớp 6 đến 8, bốn núi (giọng Đoan Trang, xưng cô) | **Núi 1 xong**, đã đẩy lên 27/12/2026. **Núi 2 xong**, đã đẩy lên 27/12/2026. **Núi 3 xong**, đã đẩy lên 27/12/2026. **Núi riêng Đọc cùng sách** mới có 3 chặng, đã đẩy lên 27/12/2026. **Núi 4 xong**, đã đẩy lên 27/12/2026 |
 | Tiếng Anh | Trọng tâm lớp 6 đến 8, năm núi | **Núi 1 xong**, đã đẩy lên 28/12/2026. **Núi 2 xong**, đã đẩy lên 28/12/2026. **Núi 3 xong**, đã đẩy lên 29/12/2026. **Núi 4 xong**, đã đẩy lên 29/12/2026. **Núi 5 xong**, đã đẩy lên 29/12/2026. Vậy là đủ năm núi lớp 6 đến 8 |
-| Văn 9, Tiếng Anh 9 | Đi chi tiết hơn | Để sau, khi anh yêu cầu |
+| Văn 9 | Bảy núi, ba bài kiểm tra, núi riêng Đọc cùng sách lớp 9, rồi luyện đề | Anh duyệt phương án 30/12/2026. Đang làm núi 1 |
+| Tiếng Anh 9 | Đi chi tiết hơn | Để sau, khi anh yêu cầu |
 
 ## Đã xong
 
@@ -690,6 +691,67 @@ Cả chín núi, 65 chặng, 120 phút chia 40 và 80, máy chấm 4 điểm, t�
 - Bài 5 (1 điểm): bài thực tế ghép tỉ số lượng giác với hình trụ, hình nón. Chuyện đã dùng: đống muối, ống khói, bể nước và cái thang.
 
 Câu máy chấm làm lộ bài tự luận thì ghi ở `bo` của mỗi file đề: học kì 2 bỏ 26 câu, cuối năm bỏ 43 câu. Thêm đề tự luận thì phải lọc lại.
+
+## Văn 9
+
+Anh duyệt phương án ngày 30/12/2026, sau khi một Opus khác rà độc lập với sách, đề thi và mã app. Đã đọc từng trang hai cuốn Ngữ văn 9 (T1, T2 là tập một, tập hai, số sau là trang). **Bản ghi từng trang sách, cấu trúc đề thi từng nơi và ba màn mẫu nằm ngoài kho**: `Sách Ngữ văn 6-9/Khảo sát Văn 9/` cạnh thư mục dự án. Soạn núi nào thì đọc phần bài ấy trong bản khảo sát trước, rồi mở lại sách. Chuẩn soạn riêng và thang điểm: SOAN-BAI.md mục 14.
+
+**Đề vào 10 của các nơi anh đã chọn hỏi gì** (năm 2026): 120 phút, tự luận hết. Đọc hiểu một bài ngoài sách 4 điểm, đoạn văn khoảng 200 chữ 2 điểm, bài văn khoảng 400 chữ 4 điểm. Bài đọc năm 2026 đều là thơ, năm 2025 có nơi ra truyện ngắn, có nơi ra văn bản thông tin. Bài văn là nghị luận xã hội, phải đề xuất giải pháp; đoạn văn viết về chính bài vừa đọc. Có nơi báo trước là đổi chiều được (đoạn nghị luận xã hội, bài phân tích tác phẩm) nên học cả hai chiều. Đề học kì tham khảo trên mạng phần lớn cũng chia 4, 2, 4 trong 90 phút; chưa có đề của trường nào cụ thể. Từ kì tuyển sinh năm học 2028-2029 thi vào 10 chỉ còn Toán và Văn (Thông tư 113/2026/TT-BGDĐT), chưa có đề minh hoạ.
+
+**Kịch và trinh thám để đợi** (anh chốt 30/12/2026). Bộ đang dự thảo bỏ yêu cầu đọc truyện trinh thám và bi kịch ở THCS, mới đọc qua báo, chưa thấy văn bản gốc. Ba chặng nl6, vh6, tt9 chưa soạn: có bản chính thức mà vẫn giữ hai phần này thì soạn thêm vào cuối núi, bỏ thật thì thôi.
+
+Ba núi viết (1, 2, 5) lấy 6 điểm phần viết. Bốn núi theo sách (3, 4, 6, 7) đi đúng thứ tự Bài 1 đến Bài 10, lấy 4 điểm đọc hiểu và bài kiểm tra trên lớp; chặng cuối mỗi núi ấy là "Làm trọn phần đọc hiểu" với bài lạ.
+
+| Núi, mã | Leo xong thì em làm được gì | Chặng |
+|---|---|---|
+| 1. Câu trả lời và đoạn văn, `doan-van`, dv1 đến dv9 | Trả lời đủ ý câu đọc hiểu; viết một đoạn 200 chữ đúng đề | Câu trả lời ngắn: dấu hiệu thể thơ, tác dụng của phép tu từ, ý nghĩa dòng thơ; Trả lời 5 đến 7 dòng: thông điệp, lựa chọn, điều em nghĩ khác đi sau khi đọc; Từ tám câu lên 200 chữ; Phân tích bốn dòng thơ; Phân tích cả bài thơ; Ghi lại cảm nghĩ về một bài thơ; Nhân vật, chi tiết trong truyện; Đoạn bàn một chuyện đời sống; Làm câu đoạn văn đúng giờ |
+| 2. Bài nghị luận xã hội, `nghi-luan-xa-hoi`, xh1 đến xh8. Bài 1 (T1 27-33), Bài 3 (T1 77-81), Bài 8 (T2 79-83) | Viết trọn bài 400 chữ, có bằng chứng, có đáp ý trái chiều, có giải pháp làm được | Đọc đề, tìm ý bằng bốn câu hỏi của sách; Nêu vấn đề, giải thích vấn đề; Trông thế nào, Vì đâu, Hại gì, bằng chứng tin được; Ý trái chiều: Nói lại, Nhận, Nhưng; Giải pháp làm được thật, nâng từ "Sửa thế nào"; Trọn bài: con người với tự nhiên; Trọn bài: chuyện của học sinh; Trọn bài: chuyện của xã hội, nâng dần tới 600 chữ, canh giờ |
+| 3. Truyện và thơ xưa, `van-xua`, vx1 đến vx11. Bài 1, 2, 3 | Đọc được truyện truyền kì, thơ song thất lục bát, truyện thơ Nôm dù nhiều chữ khó | Chuyện người con gái Nam Xương: chuyện và người (T1 10-16); Nam Xương: cái bóng, chi tiết kì ảo, lời người kể và lời nhân vật; Điển tích, điển cố, Hán Việt dễ nhầm (17-18, 22-24); Sơn Tinh – Thuỷ Tinh (24-27); Nỗi niềm chinh phụ, thể song thất lục bát, chơi chữ (40-45); Tiếng đàn mưa, điệp thanh, điệp vần (46-48); Kim – Kiều gặp gỡ, Truyện Kiều, mô hình gặp gỡ, chia li, đoàn tụ (64-70); Kiều ở lầu Ngưng Bích, tả cảnh ngụ tình, độc thoại nội tâm (85-86); Lục Vân Tiên đánh cướp (71-74); Tự tình bài 2, bài mở đầu "Tiếng gà văng vẳng gáy trên bom", chữ Nôm, chữ quốc ngữ (65, 70, 74-75); Làm trọn phần đọc hiểu: Nỗi sầu oán của người cung nữ (60-62), Khóc Dương Khuê (143) |
+| 4. Truyện và nghị luận văn học, `truyen-nghi-luan`, nl1 đến nl5. Bài 4, 5 | Đọc được bài bàn về văn chương, biết trích dẫn | Đọc bài nghị luận về một tác phẩm, vai trò người đọc và bối cảnh tiếp nhận (T1 87-100); Dẫn trực tiếp, gián tiếp, ghi nguồn tài liệu (93-94, 100-101); Lão Hạc (128-129); Câu rút gọn, câu đặc biệt (121-123, 130-131); Làm trọn phần đọc hiểu: truyện ngắn lạ, bài nghị luận lạ. *Đợi*: nl6 Đọc bi kịch (117-127) |
+| 5. Bài nghị luận văn học, `nghi-luan-van-hoc`, vh1 đến vh5. Bài 2 (T1 52-58), Bài 4 (103-108) | Viết trọn bài phân tích thơ, truyện mà không kể lại | Từ đoạn lên bài: đọc đề, dàn ý, mở bài, kết bài; Phân tích thơ song thất lục bát; Phân tích bài thơ lạ: lục bát, tám chữ, tự do; Phân tích truyện; Làm trọn một đề đúng giờ. *Đợi*: vh6 Phân tích kịch (132-136) |
+| **Kiểm tra học kì 1**, `kt-van-hk1` | Núi 1 đến 5 | |
+| 6. Thơ và truyện hiện đại, `tho-truyen`, tt1 đến tt8. Bài 6, 7, một bài thơ của Bài 9 | Đọc một bài thơ lạ như đề thi; viết truyện, làm thơ | Câu ghép (T2 15-16); Câu đơn hay câu ghép (28-29, 76-77); Viết truyện kể sáng tạo (30-35); Thơ sáu, bảy, tám chữ, Mưa xuân (45, 51-53); Thơ tự do, Tình sông núi: kết cấu, mạch cảm xúc, cảm hứng chủ đạo, căn cứ tìm chủ đề, nhan đề (44-45, 102-104); Nghĩa mới, từ mới, ôn nghĩa của từ và phép tu từ (50-51, 54-55); Tập làm thơ tám chữ, đoạn cảm nghĩ về thơ tám chữ (58-62); Làm trọn phần đọc hiểu: bài thơ lạ. *Đợi*: tt9 Truyện trinh thám (5-14) |
+| 7. Nghị luận, thông tin và sách, `thong-tin-sach`, tb1 đến tb8. Bài 8, 9, 10 | Đọc bài nghị luận, bài giới thiệu danh lam; viết bài thuyết minh | Đọc nghị luận xã hội: khách quan, chủ quan, đánh giá đúng sai, liên hệ bối cảnh (T2 66-75); Bài ca chúc Tết thanh niên (77-78), tên viết tắt tổ chức quốc tế (71); Đọc bài giới thiệu danh lam, di tích: cách trình bày thông tin, hình ảnh, số liệu (89-99); Biến đổi câu, mở rộng câu (91, 95-96, 100-101); Viết bài thuyết minh danh lam, di tích (104-108); Văn học nước ta qua các thời, bài phỏng vấn (113-125); Viết bài quảng cáo sách (125-128); Làm trọn phần đọc hiểu: văn bản thông tin, nghị luận |
+| **Kiểm tra học kì 2**, `kt-van-hk2`; **Kiểm tra cuối năm**, `kt-van-nam` | Núi 6, 7; cả bảy núi | |
+| Núi riêng. Đọc cùng sách lớp 9, `doc-sach-9`, sn1 đến sn8 | Hiểu bài đang học trên lớp | 8 bài đọc chính, ở dưới |
+
+- Mỗi núi một bài thi cuối núi 20 câu như lớp 6 đến 8 (núi riêng thì chưa). Bốn núi theo sách thì đề có một bài đọc chưa gặp, dùng `"mot": true` như `thi-dh`.
+- Không làm: phần Nói và nghe; Củng cố, mở rộng; Đọc mở rộng; các việc của dự án Bài 10 ngoài ba bài đọc và bài quảng cáo sách.
+
+**So với bốn núi lớp 6 đến 8.** Đã dạy thì chỉ nhắc một hai nhịp rồi dùng, đúng tên cũ. Phải nâng lên: đoạn 8 câu lên 200 chữ (10 đến 12 câu), có cả nội dung lẫn nghệ thuật; câu trả lời 3 đến 5 câu lên 5 đến 7 dòng; bài 260 đến 340 chữ lên 400 rồi 600; "Sửa thế nào" lên thành giải pháp có người làm, cách làm, kết quả; phân tích thơ tự do.
+
+**Bài đọc.** Hai cuốn sách có 43 bài đọc.
+
+- **14 bài để nguyên văn trong app được** (tác giả, người dịch mất đã quá 50 năm): Chuyện người con gái Nam Xương (bản dịch Trúc Khê, mất 1947), Sơn Tinh – Thuỷ Tinh, Nỗi niềm chinh phụ, Tiếng đàn mưa, Nỗi sầu oán của người cung nữ, Kim – Kiều gặp gỡ, Kiều ở lầu Ngưng Bích, Lục Vân Tiên đánh cướp, Tự tình bài 2, Lão Hạc, Khóc Dương Khuê, Mưa xuân, Bài ca chúc Tết thanh niên, Tình sông núi.
+- **8 bài đọc chính học trên trang sách của nhà mình**, mỗi bài một chặng hai ý ở núi Đọc cùng sách lớp 9: Dế chọi (sau vx2); "Người con gái Nam Xương" – một bi kịch của con người, Từ "Thằng quỷ nhỏ"… (sau nl1); Tiếng Việt (sau tt4); Đấu tranh cho một thế giới hoà bình, Biến đổi khí hậu (sau tb1); Yên Tử, núi thiêng, Văn hoá hoa – cây cảnh (sau tb3).
+- **Đợi cùng kịch và trinh thám**, 4 bài: Rô-mê-ô và Giu-li-ét, Lơ Xít, Ba chàng sinh viên, Bài hát đồng sáu xu.
+- **Để sau, 17 bài đọc thêm**, vì đề thi không lấy bài trong sách.
+- **Bài lạ để luyện đọc hiểu**: thơ Nguyễn Bính, Hàn Mặc Tử, Bích Khê, Thâm Tâm, Hồng Nguyên, Thôi Hữu, Hoàng Lộc, Trần Mai Ninh, Lê Anh Xuân; truyện Nam Cao, Thạch Lam, Vũ Trọng Phụng, Ngô Tất Tố, Trần Đăng, Nguyễn Thi (đều mất đã quá 50 năm). Thêm bài tự viết, ghi "viết riêng cho app". Bài nào dùng rồi thì ghi vào mục "Bài đọc đã dùng" ở cuối phần này, để bài kiểm tra luôn là bài chưa gặp.
+
+**Ba bài kiểm tra** (anh duyệt cách chia điểm và ba màn mẫu 30/12/2026)
+
+| | Học kì 1, học kì 2 | Cuối năm |
+|---|---|---|
+| Thời gian | 90 phút, chia hai buổi 25 và 65 | 120 phút, chia hai buổi 15 và 105 |
+| Đọc hiểu, bài chưa gặp | 6 câu máy chấm, 3 điểm; 1 câu 5 đến 7 dòng, 1 điểm | Đúng như đề vào 10: 2 câu máy chấm, 1 điểm; 3 câu viết vở, 3 điểm |
+| Đoạn văn, viết vở | 2 điểm | 2 điểm |
+| Bài văn, viết vở | 4 điểm | 4 điểm |
+
+- Buổi một chỉ có câu máy chấm, mọi câu viết nằm ở buổi hai. Mỗi bài kiểm tra ít nhất ba bộ đề, mỗi bộ một bài đọc riêng, có cả hai chiều: đoạn về bài đọc rồi bài nghị luận xã hội, hoặc đoạn nghị luận xã hội rồi bài phân tích tác phẩm.
+- Thi lại vẫn chỉ làm phần máy chấm; riêng cuối năm máy chỉ chấm 1 điểm nên nút chính là làm lại cả bài.
+- Dùng lại nguyên của Toán 9: ô trong tấm Chọn núi, Mở sớm, hai buổi hay một mạch, đồng hồ, tự nộp, chụp trang vở, làm dở, máy hết chỗ, giữ điểm cao, khung ở trang Phụ huynh, chấm từng câu có nhớ phần chấm dở.
+- App phải thêm: "bộ đề" gồm một bài đọc kèm câu máy chấm, câu viết, đoạn, bài văn (nay `raDe` bỏ mọi câu có `doc`, tự luận bốc riêng từng bài, buổi hai bốc lại từ đầu; phải nhớ bộ đề giữa hai buổi). Bài đọc nằm bên trái cả lúc làm câu máy chấm lẫn lúc viết vở. Màn bố mẹ chấm có bài đọc, bài mẫu đủ điểm, bài mẫu một nửa, chữ sai thành câu ôn (`gopTuLuan` đang đặt `toan: true`, `cham-kt.js` đang gửi `chu: 1, sai: []`). Lời theo môn ở `tam-kt.js`, `hoc-lieu.js` (thước, compa, "Cả bốn phần"). Máy soát khung đề Văn: không đòi chặng nào cũng có câu, không đòi tên "Bài 1", không soi bài mẫu như bài giải Toán. Xem lại mức tối đa 6 trang vở.
+
+**Thứ tự làm**
+
+| Đợt | Làm | Vì sao | App phải thêm | Tình trạng |
+|---|---|---|---|---|
+| 1 | Núi 1, một phiên | Nền của mọi phần viết, đặt thang điểm và lối chấm cho các núi sau | Thang điểm 1 và 2 điểm, mục 0,25 không có Một nửa, dòng "Riêng đề này", bài mẫu một nửa, ô ghi số chữ, màn chấm nhớ phần chấm dở | Đang làm |
+| 2 | Núi 2, 3, 4 cùng lúc | Gần như không dính nhau | Núi 3: truyện dài chia nhiều phần đọc | Chưa |
+| 3 | Núi 5, 6, 7 cùng lúc | Núi 5 cần thơ xưa của núi 3, cách trích dẫn của núi 4 | Núi 6: bài thơ em tự làm, không chấm điểm | Chưa |
+| 4 | Ba bài kiểm tra, một phiên | Cần đủ bảy núi | Các việc ở trên | Chưa |
+| 5 | Đọc cùng sách lớp 9, 8 chặng | Không núi nào chờ, chen vào lúc nào cũng được | Không | Chưa |
+| Sau đó | Ba chặng và bốn bài đang đợi; luyện đề vào 10 | Đợi bản chính thức của chương trình, đợi đề minh hoạ | | |
 
 ## Việc còn treo
 

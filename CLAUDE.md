@@ -36,7 +36,7 @@ Mỗi điều chỉ ghi ở một file. Sửa hay thêm điều gì thì tìm ch
 Phiên sau cứ theo, không hỏi lại, không tự đổi. Anh chốt thêm điều gì thì ghi tiếp vào đây, kèm ngày.
 
 **Cách làm**
-- Xong Toán lớp 6 đến 8 thì sang Văn, cũng ôn trọng tâm lớp 6 đến 8. Toán 9 và Văn 9 đi chi tiết hơn, chỉ làm khi anh yêu cầu (26/12/2026). Anh đã bảo làm Toán 9 (29/12/2026).
+- Xong Toán lớp 6 đến 8 thì sang Văn, cũng ôn trọng tâm lớp 6 đến 8. Toán 9 và Văn 9 đi chi tiết hơn, chỉ làm khi anh yêu cầu (26/12/2026). Anh đã bảo làm Toán 9 (29/12/2026), Văn 9 (30/12/2026).
 - Thứ tự các mạch như bảng trong LO-TRINH.md (25/12/2026). Chèn "Chu vi, diện tích và hình khối" thành mạch 5, trước Thống kê (26/12/2026).
 - Đổi bố cục màn hình thì vẽ cho anh xem trước, anh duyệt mới sửa app (26/12/2026).
 - Xong việc thì dọn mã thừa, lưu thành một commit riêng, không làm đổi giao diện hay cách chạy (26/12/2026).
@@ -75,6 +75,12 @@ Phiên sau cứ theo, không hỏi lại, không tự đổi. Anh chốt thêm �
 - Núi Viết bài là trọng tâm của Văn 6 đến 8: đặc biệt chăm chất lượng bài giảng và bài tập, soạn xong phải cho một Opus mức suy nghĩ cao khác rà độc lập (27/12/2026).
 - Màn viết bài nhiều đoạn, màn chấm thang 4, cháu thấy điểm của mình dưới lời khen: anh xem app trên máy, bảo được rồi đẩy lên (27/12/2026).
 - Không bắt anh mua hay chụp sách. Sách xem bản miễn phí trên mạng (LO-TRINH.md).
+
+**Môn Văn lớp 9**
+- Anh duyệt phương án và ba màn mẫu (30/12/2026): bảy núi, ba bài kiểm tra, ghi ở LO-TRINH.md mục "Văn 9"; thang điểm và chuẩn soạn riêng ở SOAN-BAI.md mục 14. Phiên sau bám vào đó: anh chỉ nhắn "Làm Núi 2 Văn 9" (hay "đợt 2") là làm được, không hỏi giữa chừng.
+- Kịch và trinh thám chưa soạn, đợi bản chính thức của chương trình (30/12/2026).
+- Bài kiểm tra học kì máy chấm 3 điểm, bố mẹ chấm 7; cuối năm làm đúng như đề thật, máy chấm 1, bố mẹ chấm 9 (30/12/2026).
+- Bài còn bản quyền trong sách: làm trước 8 bài đọc chính, 17 bài đọc thêm để sau (30/12/2026).
 
 **Môn Tiếng Anh**
 - Lớp 6 đến 8 tóm tắt kiến thức cơ bản, lớp 9 đi chi tiết hơn, làm sau (28/12/2026).

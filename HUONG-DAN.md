@@ -16,7 +16,7 @@ Cài lên iPad, làm một lần:
 
 1. Bật Wi-Fi, mở địa chỉ của app bằng **Safari** (không dùng Chrome).
 2. Chạm nút **Chia sẻ**, chọn **Thêm vào MH chính**, rồi **Thêm**.
-3. Mở app từ biểu tượng Học Tốt khi còn mạng, gõ tên của cháu, rồi để yên tới khi hiện dòng **Đã tải đủ bài. Giờ tắt mạng vẫn học được.** Lần đầu tải khoảng 223 MB, có khi mất hơn nửa giờ, nhớ để màn hình sáng. Lỡ tắt giữa chừng thì lần mở sau tải tiếp.
+3. Mở app từ biểu tượng Học Tốt khi còn mạng, gõ tên của cháu, rồi để yên tới khi hiện dòng **Đã tải đủ bài. Giờ tắt mạng vẫn học được.** Lần đầu tải khoảng 241 MB, có khi mất hơn nửa giờ, nhớ để màn hình sáng. Lỡ tắt giữa chừng thì lần mở sau tải tiếp.
 4. Tắt Wi-Fi, mở lại app, vào nghe thử một bài. Có tiếng là đã xong. Bật lại Wi-Fi.
 
 Tên và kết quả học chỉ nằm trong iPad này, trừ khi bật "Bố mẹ xem từ xa" (mục 4).
@@ -105,6 +105,7 @@ Chạm **Phụ huynh** ngay dưới lời chào, đặt mã 4 số ở lần đ�
 - **Bài học**: chọn môn, chạm vào núi để xem từng chặng và điểm thi. Trên máy bố mẹ còn có khung nạp trang sách (mục 8).
 - **Quà**: đặt mốc quà, đánh dấu đã trao. Xem từ điện thoại thì chỉ xem được, muốn sửa thì làm trên iPad.
 - **Cài đặt**: bật xem từ xa, sao lưu, giọng đọc. Chỉ có trên iPad.
+- **Bài kiểm tra Toán 9**: ở mục **Bài học**, chọn môn Toán. Bài tự mở khi con đã qua hết các chặng của những núi trong bài. Muốn cho con làm trước thì bấm **Mở sớm** ngay trên iPad (xem từ xa thì không bấm được). Con chọn chia hai buổi hoặc làm một mạch như thi thật. Máy chấm 7 điểm; ba bài tự luận 3 điểm con viết vào vở, chụp lại, bố mẹ chấm ở mục **Bài viết**: chạm vào bài, mở từng bài một, mỗi mục chọn Đạt, Một nửa hoặc Chưa theo lời dặn ghi sẵn, app tự cộng điểm rồi báo cho con. Nhìn dòng **Riêng đề này** trước khi chấm. Con thi lại thì chỉ làm phần máy chấm, điểm tự luận bố mẹ đã chấm vẫn giữ.
 
 Cần nhớ:
 

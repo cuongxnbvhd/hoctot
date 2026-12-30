@@ -10,7 +10,7 @@ App ôn Toán, Văn, Tiếng Anh cấp 2, viết cho học sinh muốn lấy l�
 | [LO-TRINH.md](LO-TRINH.md) | Đã có bài nào, làm gì tiếp, việc còn treo | Trước khi chọn việc |
 | [SOAN-BAI.md](SOAN-BAI.md) | Chuẩn bài giảng, câu hỏi, cách viết file bài | Trước dòng nội dung đầu tiên |
 | [NUI-TIENG-ANH.md](NUI-TIENG-ANH.md) | Làm một núi Tiếng Anh từng bước, chỗ đã vấp. Năm núi lớp 6 đến 8 đã xong | Khi sửa bài Tiếng Anh, hoặc khi anh bảo làm Tiếng Anh 9 |
-| [NHIEU-NUI.md](NHIEU-NUI.md) | Làm ba núi cùng lúc: việc của phiên điều hành, lời dặn phiên soạn, kết quả các đợt, phân công đợt 3 | Khi anh bảo làm nhiều núi cùng lúc |
+| [NHIEU-NUI.md](NHIEU-NUI.md) | Làm ba núi cùng lúc: việc của phiên điều hành, lời dặn phiên soạn, kết quả các đợt, phân công đợt 4 | Khi anh bảo làm nhiều núi cùng lúc |
 | [HUONG-DAN.md](HUONG-DAN.md) | Cho gia đình: cài iPad, đẩy bài, xem từ xa | Khi thay đổi cách dùng app |
 
 Mỗi điều chỉ ghi ở một file. Sửa hay thêm điều gì thì tìm chỗ cũ mà sửa, đừng chép sang file khác.
@@ -51,9 +51,15 @@ Phiên sau cứ theo, không hỏi lại, không tự đổi. Anh chốt thêm �
 
 **Toán lớp 9**
 - Anh duyệt phương án (29/12/2026): chín núi, 65 chặng, ba bài kiểm tra, ghi ở LO-TRINH.md mục "Toán 9". Phiên sau bám vào đó.
-- Làm ba núi cùng lúc, mỗi đợt anh mở một phiên mới để điều hành ba phiên soạn (29/12/2026). Đợt 1 (núi 2, 3, 7) và đợt 2 (núi 4, 5, 6) đã xong: phiên điều hành Opus mức Xhigh, ba phiên soạn Opus mức High. Đợt 3 (núi 8, núi 9, kiểm tra học kì 1) anh chốt làm ba phần cùng lúc (30/12/2026); kiểm tra học kì 2 và cuối năm để đợt 4. Cách làm ở NHIEU-NUI.md.
+- Làm ba núi cùng lúc, mỗi đợt anh mở một phiên mới để điều hành ba phiên soạn (29/12/2026). Đợt 1 (núi 2, 3, 7), đợt 2 (núi 4, 5, 6) và đợt 3 (núi 8, núi 9, kiểm tra học kì 1) đã xong: phiên điều hành Opus mức Xhigh, ba phiên soạn Opus mức High. Kiểm tra học kì 2 và cuối năm để đợt 4 (30/12/2026). Cách làm ở NHIEU-NUI.md.
 - Phần tự luận: cháu viết vở, bố mẹ chấm theo đáp án và thang điểm soạn sẵn, cả năm 29 bài (29/12/2026).
 - Bố mẹ có nút Mở sớm bài kiểm tra; tấm chọn núi chia "Lớp 6 đến 8" và "Lớp 9"; cháu dùng máy tính cầm tay thật (29/12/2026).
+- Màn bài kiểm tra (duyệt mẫu 30/12/2026), hai bài sau dùng lại:
+  - Chia hai buổi: phần trên máy 60 phút, tự luận 30 phút, hết giờ chỉ nhắc, em vẫn làm nốt được. Làm một mạch: 90 phút, hết giờ tự nộp, thêm 5 phút chụp trang vở.
+  - Bài kiểm tra là một ô trong tấm Chọn núi, đứng ngay sau các núi của nó. Bản đồ giữ nguyên.
+  - Thi lại chỉ làm phần máy chấm, đề khác. Điểm cả bài là điểm máy chấm cao nhất cộng điểm tự luận bố mẹ đã chấm. Có nút chọn làm lại cả tự luận.
+  - Đồng hồ hiện số phút, 5 phút cuối đếm từng giây.
+  - Khung "Bài kiểm tra Toán 9" ở trang Phụ huynh chỉ hiện khi chọn thẻ Toán.
 - Soạn xong một núi thì giao cho một Opus khác rà độc lập. Làm nhiều núi cùng lúc thì núi nào cũng vẫn phải rà độc lập thật kỹ: làm nhiều hơn, nhanh hơn nhưng chất lượng phải đảm bảo (29/12/2026).
 
 **Môn Văn**
@@ -119,6 +125,7 @@ node cong-cu/thu/chay.mjs --app             thử khung: lượt học, bài thi
 node cong-cu/thu/bai-giang.mjs pt1          chỉ thử phần giảng (cau-hoi.mjs: câu hỏi, tieng.mjs: tiếng, luot.mjs: học đi học lại sáu lượt)
 node cong-cu/thu/bi.mjs pt1                 cháu bí: xem gợi ý vẫn sai, để trống, sai mãi, thì có sang được câu sau và hẹn đúng hôm sau không
 node cong-cu/thu/thi.mjs                    chỉ thử bài thi: ra đề, làm, nộp, chấm, thi lại, biển trên bản đồ; hai phút
+node cong-cu/thu/kiem-tra-hk.mjs             chỉ thử bài kiểm tra học kì: hai buổi, một mạch, hết giờ, tắt giữa chừng, thi lại, mở sớm, bố mẹ chấm, cộng điểm; một phút
 node cong-cu/thu/viet.mjs [chinh|dai|toan|tran]  chỉ thử phần viết vở: viết, chụp ảnh giả, nộp, chấm, viết lại; dai là bài nhiều đoạn, toan là bài giải Toán, tran là chữ có tràn không; hai phút
 node cong-cu/thu/sach.mjs                   chỉ thử trang sách của nhà mình và lời mời đọc, bằng kho giả và PDF giả; nửa phút
 node cong-cu/thu/chup.mjs pt1/a [--cau]     ảnh ghép mọi nhịp giảng, hoặc mọi câu hỏi kể cả câu thay
@@ -127,7 +134,7 @@ node cong-cu/thu/web-that.mjs [pt1]         thử trang thật sau khi đẩy, t
 
 Riêng môn Tiếng Anh có thêm `soan-anh.mjs`, `trang-nghe.mjs`, `thu/ban-doc.mjs`, `thu/ra-de.mjs`, `thu/soat-phien-am.py`: cách gọi ở NUI-TIENG-ANH.md. `ban-doc` và `ra-de` dùng được cho cả Toán, Văn; `ra-de.mjs thi-bp 1 --giau` in đề không đáp án để tự làm trước, đáp án để cuối.
 
-Mã bài thi như `thi-pt` dùng được ở `kiem-tra`, `chay`, `cau-hoi`, `chup` như một chặng. Thêm `--co=768x1024` cho `bai-giang`, `cau-hoi`, `chup` để đổi cỡ màn. Ảnh nằm ở thư mục tạm `hoc-tot-thu`, lệnh nào cũng in ra đường dẫn. Cần Node 22 trở lên và Chrome, máy này có đủ.
+Mã bài thi như `thi-pt`, mã bài kiểm tra như `kt-hk1` dùng được ở `kiem-tra`, `chay`, `cau-hoi`, `chup` như một chặng. Thêm `--co=768x1024` cho `bai-giang`, `cau-hoi`, `chup` để đổi cỡ màn. Ảnh nằm ở thư mục tạm `hoc-tot-thu`, lệnh nào cũng in ra đường dẫn. Cần Node 22 trở lên và Chrome, máy này có đủ.
 
 Tạo tiếng: chủ dự án bấm đúp `Tao-giong.cmd`. Trong phiên làm việc thì gọi bằng Bash, mỗi câu mất vài giây nên chạy nền; dòng nào in "CẦN NGHE LẠI" thì báo anh:
 
@@ -150,20 +157,22 @@ Cây nội dung: môn → **mạch** (một ngọn núi) → **chặng** (một 
 | `noi-dung/` | Toàn bộ bài học, dạng JSON. Thêm mạch, thêm chặng, thêm môn chỉ sửa ở đây |
 | `noi-dung/toan/muc-luc.json` | Danh sách mạch và chặng của môn Toán, đúng thứ tự trên bản đồ |
 | `noi-dung/toan/thi/` | Bài thi cuối mỗi mạch: khung đề và các câu tổng hợp |
+| `noi-dung/toan/kiem-tra/` | Bài kiểm tra học kì Toán 9, khai ở `kiem_tra` đầu `muc-luc.json` |
 | `noi-dung/van/`, `noi-dung/anh/` | Môn Văn, môn Tiếng Anh, cùng cách xếp như `toan/` |
 | `noi-dung/am-thanh/` | Tiếng giảng và sổ `toan.json`, `van.json`, `anh.json`, do công cụ tạo, không sửa tay |
-| `app/khoi-dong.js`, `hoc-lieu.js`, `kho.js` | Mở app, chuyển màn; nạp bài, luật khoá chặng (`daMo`), khoá bài thi (`moThi`), việc tiếp theo; lưu kết quả vào máy. Bài thi đang làm dở để riêng, không gửi cho bố mẹ |
+| `app/khoi-dong.js`, `hoc-lieu.js`, `kho.js` | Mở app, chuyển màn; nạp bài, luật khoá chặng (`daMo`), khoá bài thi (`moThi`), việc tiếp theo; lưu kết quả vào máy. Bài thi đang làm dở để riêng, không gửi cho bố mẹ. Nộp bài nào cũng ghi qua `gomLuu`: lưu một lần, máy hết chỗ thì mọi thứ như chưa nộp |
 | `app/cong-thuc.js` | Đọc, vẽ và **tính** công thức, kể cả giá trị có căn. Nhờ tính được nên máy soát được đáp án |
 | `app/tao-cau.js`, `lich-on.js` | Đổi số, lấy câu thay, chọn ô cho đáp án đúng; hẹn ngày gặp lại câu cũ |
-| `app/hinh-ve.js` | Hình vẽ từ dữ liệu. Đã có `thanh` (thanh chia phần), `truc` (trục số), `bang` (bảng giá trị), `toado` (mặt phẳng toạ độ), `phang` (hình phẳng, hình tròn, hình khối vẽ chếch; mã nằm ở `app/hinh-phang.js`), biểu đồ `cot`, `doan`, `quat`, `tranh`, đồ vật `vat`, chữ chỉ chỗ `cho` (mã nằm ở `app/bieu-do.js`), câu tách phần `cau`, trang vở `vo`, hình của phần tần số, xác suất lớp 9 `solieu`, `nhom`, `haichieu`, `cay` (mã nằm ở `app/hinh-tan-so.js`). Parabol trong `toado` vẽ ở `app/hinh-parabol.js`. Tô miền nghiệm trên trục số ở `app/truc-so.js`, đọc miền ấy ở `app/khoang.js` |
+| `app/hinh-ve.js` | Hình vẽ từ dữ liệu. Đã có `thanh` (thanh chia phần), `truc` (trục số), `bang` (bảng giá trị), `toado` (mặt phẳng toạ độ), `phang` (hình phẳng, hình tròn, hình khối vẽ chếch; mã nằm ở `app/hinh-phang.js`), biểu đồ `cot`, `doan`, `quat`, `tranh`, đồ vật `vat`, chữ chỉ chỗ `cho` (mã nằm ở `app/bieu-do.js`), câu tách phần `cau`, trang vở `vo`, hình của phần tần số, xác suất lớp 9 `solieu`, `nhom`, `haichieu`, `cay` (mã nằm ở `app/hinh-tan-so.js`), hình trụ, nón, cầu `khoi` (mã nằm ở `app/hinh-khoi-tron.js`). Parabol trong `toado` vẽ ở `app/hinh-parabol.js`. Tô miền nghiệm trên trục số ở `app/truc-so.js`, đọc miền ấy ở `app/khoang.js` |
+| `app/de-kiem-tra.js` | Bài kiểm tra học kì: ra đề từ nhiều núi, cộng điểm, đồng hồ theo giờ kết thúc. Bài đang làm dở nằm ở chỗ riêng (`hoctot.kt`), không dùng chung với bài thi cuối núi |
 | `app/bai-viet.js` | Bài viết tay môn Văn và bài giải Toán 9: ảnh trang vở cất trong máy (IndexedDB), gửi lên kho gia đình, lấy nhận xét về, chữ sai thành câu ôn |
 | `app/trang-sach.js`, `doc-pdf.js` | Trang sách của nhà mình: lấy ảnh trang từ file PDF, gửi lên kho gia đình, iPad tải về, đủ trang thì chặng mới hiện (`locNui` trong `hoc-lieu.js`) |
 | `app/dang-cau/` | Mười dạng câu hỏi. `dung-sai` (bốn ý) chỉ Toán 9 dùng; `go-chu`, `xep-chu`, `dien-khung` chỉ môn Tiếng Anh dùng |
 | `app/luyen-tu.js`, `nghe.js`, `cau-chu.js` | Môn Tiếng Anh: máy tự ra câu luyện từ theo năm nấc; loa đọc mẫu; so chữ em gõ, em ghép với đáp án |
-| `app/man-hinh/` | Bản đồ `ban-do.js`, tấm chọn núi `chon-nui.js`, giảng bài `giang-bai.js`, chọn câu và làm bài `luot-hoc.js`, bài thi `bai-thi.js`, màn kết quả `ket-qua.js`, bài đọc môn Văn `bai-doc.js`, viết vở `viet-vo.js`, bố mẹ chấm `cham-bai.js`, con xem nhận xét `nhan-xet.js`, trang phụ huynh chia mục `phu-huynh.js` (mục Bài viết ở `cham-bai.js`, mục Cài đặt ở `cai-dat.js`, khung trang sách ở `nap-sach.js`), bố mẹ xem `bo-me.js`, danh sách câu con chưa vững và màn xem lại từng câu `xem-cau.js` |
+| `app/man-hinh/` | Bản đồ `ban-do.js`, tấm chọn núi `chon-nui.js`, giảng bài `giang-bai.js`, chọn câu và làm bài `luot-hoc.js`, bài thi `bai-thi.js`, bài kiểm tra học kì `kiem-tra.js` (ô chọn cách làm `tam-kt.js`, bố mẹ chấm `cham-kt.js`), màn kết quả `ket-qua.js`, bài đọc môn Văn `bai-doc.js`, viết vở `viet-vo.js`, bố mẹ chấm `cham-bai.js`, con xem nhận xét `nhan-xet.js`, trang phụ huynh chia mục `phu-huynh.js` (mục Bài viết ở `cham-bai.js`, mục Cài đặt ở `cai-dat.js`, khung trang sách ở `nap-sach.js`), bố mẹ xem `bo-me.js`, danh sách câu con chưa vững và màn xem lại từng câu `xem-cau.js` |
 | `app/giao-dien.css`, `nhan-vat.js`, `canh-nui.js` | Màu sắc và nút, chú sao la, cảnh núi (đã có màu cho lớp 6 đến 9). Màu dịu của trang phụ huynh đặt lại ngay ở `.phu-huynh`, sửa ở đó thì không đụng màn của cháu |
 | `app/dong-bo.js`, `cau-hinh.js` | Gửi tiến độ lên Firebase bằng REST. Khoá web để công khai là bình thường, dữ liệu được giữ bằng luật trong `cong-cu/luat-firestore.txt` |
-| `cong-cu/` | Soát (Toán 9 có phần soát riêng: `kiem-tra-he.mjs` hệ phương trình, `kiem-tra-bpt.mjs` phương trình tích, ẩn ở mẫu, bất phương trình, `kiem-tra-can.mjs` căn, `kiem-tra-luong-giac.mjs` tỉ số lượng giác, `kiem-tra-duong-tron.mjs` đường tròn, `kiem-tra-bac-hai.mjs` parabol và phương trình bậc hai, `kiem-tra-tan-so.mjs` tần số, xác suất), đóng gói (tạo `sw.js`, file này không nằm trong git), máy chủ thử, tạo tiếng; sổ từ tiếng Anh `tu-anh.json` cùng `phien-am.mjs`, `cau-mau.mjs`, `nghe-tu.ps1`, `kiem-tra-anh.mjs`, `soan-anh.mjs`, `trang-nghe.mjs`, từ chờ soạn `tu-nui-anh.txt` là phần riêng của môn Tiếng Anh; `thu/` là các bộ thử chạy bằng Chrome ẩn; `nhieu-nui/` là công cụ khi làm nhiều núi cùng lúc: xếp hàng dùng máy, hợp sổ tiếng, thử máy soát bằng đáp án cố ý sai |
+| `cong-cu/` | Soát (Toán 9 có phần soát riêng: `kiem-tra-he.mjs` hệ phương trình, `kiem-tra-bpt.mjs` phương trình tích, ẩn ở mẫu, bất phương trình, `kiem-tra-can.mjs` căn, `kiem-tra-luong-giac.mjs` tỉ số lượng giác, `kiem-tra-duong-tron.mjs` đường tròn, `kiem-tra-bac-hai.mjs` parabol và phương trình bậc hai, `kiem-tra-tan-so.mjs` tần số, xác suất, `kiem-tra-noi-tiep.mjs` góc nội tiếp, tứ giác nội tiếp, `kiem-tra-khoi.mjs` hình trụ, nón, cầu), đóng gói (tạo `sw.js`, file này không nằm trong git), máy chủ thử, tạo tiếng; sổ từ tiếng Anh `tu-anh.json` cùng `phien-am.mjs`, `cau-mau.mjs`, `nghe-tu.ps1`, `kiem-tra-anh.mjs`, `soan-anh.mjs`, `trang-nghe.mjs`, từ chờ soạn `tu-nui-anh.txt` là phần riêng của môn Tiếng Anh; `thu/` là các bộ thử chạy bằng Chrome ẩn; `nhieu-nui/` là công cụ khi làm nhiều núi cùng lúc: xếp hàng dùng máy, hợp sổ tiếng, thử máy soát bằng đáp án cố ý sai |
 | `.github/workflows/phat-hanh.yml` | Đẩy lên nhánh `main` là GitHub soát lại rồi phát hành |
 
 ## 7. Thêm loại hình hoặc ký hiệu mới

@@ -1,8 +1,8 @@
 # Làm nhiều núi cùng lúc
 
-Cho phiên điều hành và ba phiên soạn. Đợt nào làm núi nào: LO-TRINH.md mục "Toán 9", phần "Ba núi cùng lúc". Rút từ đợt 1 (núi 2, 3, 7, ngày 29/12/2026) và đợt 2 (núi 4, 5, 6, đêm 29 sang 30/12/2026).
+Cho phiên điều hành và ba phiên soạn. Đợt nào làm núi nào: LO-TRINH.md mục "Toán 9", phần "Ba núi cùng lúc". Rút từ đợt 1 (núi 2, 3, 7, ngày 29/12/2026), đợt 2 (núi 4, 5, 6, đêm 29 sang 30/12/2026) và đợt 3 (núi 8, 9, kiểm tra học kì 1, ngày 30/12/2026).
 
-## 1. Hai đợt thực tế ra sao
+## 1. Ba đợt thực tế ra sao
 
 **Đợt 1**
 
@@ -28,6 +28,26 @@ Dùng chừng 50% khung hạn mức 5 giờ, 6% hạn mức tuần, không lần
 
 Gộp từ 2:01 tới 2:23. Người làm thử như học sinh khớp 60/60 câu của ba đề thi, 143 câu và 71 bản thay của sáu chặng, nhưng vẫn ra năm chỗ mà bốn, sáu vòng rà bỏ qua: đề "Tìm dòng sai" không nói "đầu tiên", câu xếp thứ tự có hai cách xếp cùng đúng, lời giải nhảy bước, hình thiếu số đo góc, lời giảng thiếu một ý. Sửa xong lại nhờ hai người khác giải lại 158 câu tìm lỗi và xếp thứ tự, ra thêm một câu có hai cách xếp.
 
+**Đợt 3**
+
+| Phần | Giờ làm | Rà | Tìm ra |
+|---|---|---|---|
+| Núi 8, tám chặng | 9:44 đến 12:33 (soạn xong 10:33, rà xong 11:31, đủ tiếng 12:08) | năm vòng, 11 lượt người | không đáp án sai, 4 câu xếp thứ tự có hai cách xếp, 1 hình bài thi tô nhầm, 1 câu thiếu điều kiện, 1 chỗ chưa dạy, chừng 140 chỗ nhẹ hơn |
+| Núi 9, bốn chặng | 9:44 đến 12:39 (soạn xong 10:28, rà xong 11:08, đủ tiếng 12:10) | bốn vòng, 7 lượt người | không đáp án sai, quên trừ miệng lỗ ở câu diện tích, thiếu dặn làm tròn, thang chấm mâu thuẫn, cả thảy chừng 100 chỗ |
+| Kiểm tra học kì 1 | 9:44 đến 12:39 (mẫu màn 9:53, đề 10:20, màn 10:43, rà xong 11:58) | ba vòng, 6 lượt người | không đáp án sai, thang điểm có chỗ hở, 14 lỗi của app (mất đồng hồ khi quay lại từ màn chụp, nộp lúc ảnh đang xử lý thì mất trang), cả thảy chừng 100 chỗ |
+
+Từ 9:44 tới 13:00 khung hạn mức 5 giờ đi từ 6% lên 59%, khung sau (mới từ 13:30) tới 15:47 là 13%; cả đợt dùng chừng 10% hạn mức tuần, không lần nào hết. Núi 9 chỉ có bốn chặng nhưng xong cùng lúc với núi 8: hai phần cuối vẫn là đợi tạo tiếng và đợi bộ thử.
+
+Gộp từ 12:37 tới 12:50, sớm hơn dự tính; phần mất công nằm ở sau đó, từ 12:52 tới 15:48. Hai Opus làm thử cùng lúc, một người làm bài, một người chỉ thử app:
+
+- Người làm bài: ba đề khớp đáp án hết, không đáp án sai, nhưng ra một câu bài thi núi 8 làm tròn sớm thì bị chấm oan và thang chấm bài vở núi 8 chấm oan cách viết gọn mà chính app khen.
+- Người thử app: 12 lỗi mà ba vòng rà của phiên soạn bỏ qua, nặng nhất là hai đường mất bài khi máy đầy. Sửa xong rà lại thì lần nào cũng ra lỗi mới do chính lần sửa ấy sinh ra: hai màn cùng sống nên nộp hai bài, một ảnh hỏng chặn mọi bài gửi sau. Người rà vòng ba còn tìm ra hai lỗi có sẵn ở bài viết vở môn Văn đang chạy thật.
+
+Rút ra:
+- Phần nào có viết mã lưu bài, nộp bài thì cho người thử app vào **trước** khi báo xong, và mỗi lần sửa đoạn ấy phải có người khác đọc lại, kể cả lần sửa cuối.
+- Câu có hình dựng ngẫu nhiên (`nt`) mà đề có so sánh lớn bé thì dựng thử hàng nghìn lần: bản thay của nt1/c5 sai hình 2% số lần, mở vài lần không gặp.
+- Thang chấm bài vở phải chấm thử bằng một bài viết gọn mà đúng, đừng chỉ thử bài sai.
+
 ## 2. Việc của phiên điều hành
 
 **Trước khi mở.** `git status` sạch, đợt trước đã nằm trong `main`. Tra giờ, tra hạn mức. Ghi sổ điều hành ra thư mục nháp ngay từ đầu (nhánh, mã phiên, mã commit gốc, giờ), vì phiên dài sẽ bị tóm tắt giữa chừng.
@@ -37,12 +57,12 @@ Gộp từ 2:01 tới 2:23. Người làm thử như học sinh khớp 60/60 câ
 - Lời giao mỗi phiên: tên núi, mục 3 của file này, chuyện mở bài đã chia sẵn để ba núi khỏi kể trùng, file soát riêng tên gì, cổng thử riêng, file chung nào được sửa.
 - Đừng `cd` vào worktree của phiên con: thư mục làm việc của phiên điều hành sẽ nhảy theo. Xem ở đó thì dùng `git -C <đường dẫn>`.
 
-**Trong lúc làm.** Không soạn bài, không sửa mã. Đọc thẳng file rà, đừng chỉ tin báo cáo: mỗi vòng mấy câu, mấy lỗi, sửa gì, bỏ gì và vì sao. Thiếu thì trả lại. Câu nào phiên soạn đổi đề, đổi đáp án sau vòng rà cuối thì phải có người khác giải lại.
+**Trong lúc làm.** Không soạn bài, không sửa mã. Đọc thẳng file rà, đừng chỉ tin báo cáo: mỗi vòng mấy câu, mấy lỗi, sửa gì, bỏ gì và vì sao. Thiếu thì trả lại. Câu nào phiên soạn đổi đề, đổi đáp án sau vòng rà cuối thì phải có người khác giải lại. Lời duyệt của anh thì ghi ra file ở thư mục nháp rồi mới nhắn phiên con đường dẫn: đợt 3 có hai tin nhắn rơi mất vì phiên con vừa bị tóm tắt, chậm chừng 20 phút.
 
 **Gộp**, từng núi một theo số núi: `git merge --no-ff --no-commit <nhánh>`, gỡ chỗ vướng, `kiem-tra.js` hết lỗi, commit, rồi mới tới núi kế.
 
 - `noi-dung/toan/muc-luc.json`: giữ cả hai bên, xếp đúng thứ tự núi.
-- `noi-dung/am-thanh/toan.json`: `python cong-cu/nhieu-nui/hop-tieng.py <mã commit gốc> HEAD MERGE_HEAD noi-dung/am-thanh/toan.json`, phải báo thiếu file 0. Đừng chọn một bên: `tao-giong.py` xoá mọi file tiếng không có tên trong sổ rồi đọc lại từ đầu. Chỉ chạy `tao-giong.py` khi đã gộp đủ.
+- `noi-dung/am-thanh/toan.json`: `PYTHONUTF8=1 python cong-cu/nhieu-nui/hop-tieng.py <mã commit gốc> HEAD MERGE_HEAD noi-dung/am-thanh/toan.json`, phải báo thiếu file 0. Đừng chọn một bên: `tao-giong.py` xoá mọi file tiếng không có tên trong sổ rồi đọc lại từ đầu. Chỉ chạy `tao-giong.py` khi đã gộp đủ.
 - `cong-cu/kiem-tra.js`: giữ đủ của mọi bên. Phần soát riêng của mỗi núi trả về `null` nghĩa là "không phải câu của tôi", nên xếp cho phần hẹp hỏi trước, phần rộng hỏi sau (đang là: hệ, tần số, rồi `hep` gồm lượng giác, đường tròn, bậc hai, sau cùng bất phương trình, căn).
 - Ba bên cùng thêm vào một chỗ thì viết đoạn mã gỡ, thử trên bản nháp trước, `node --check` rồi mới chép vào.
 - Gộp xong thì so danh sách soát của từng chặng trước và sau khi gộp (`kiem-tra.js <chặng>` ở worktree của núi và ở đây), khác chỗ nào phải hiểu vì sao.
@@ -53,7 +73,7 @@ Gộp từ 2:01 tới 2:23. Người làm thử như học sinh khớp 60/60 câ
 2. `kiem-tra.js` cả kho **hai lượt**: máy thử bằng số ngẫu nhiên, lỗi lúc có lúc không thì phải tìm tới gốc.
 3. `node cong-cu/nhieu-nui/lam-sai.mjs <chặng mới, bài thi mới>`: cố ý làm sai mọi đáp án ở bản nháp, chỗ nào máy im lặng thì mở ra xem.
 4. `chay.mjs` mọi chặng Toán (cả núi cũ, nếu có sửa mã trong `app/`), `chay.mjs --app`, `viet.mjs toan`, `viet.mjs tran`.
-   Chia nhỏ ra từng bộ, từng núi, từng cỡ màn, gọi qua hàng đợi loại `le`, bốn việc một lúc: cả môn Toán là 128 bộ, hết 31 phút. Riêng `cap-nhat.mjs` để tới khi máy rảnh hẳn rồi chạy một mình, vì nó có bước chỉ đợi 9 giây.
+   Chia nhỏ ra từng bộ, từng núi, từng cỡ màn, gọi qua hàng đợi loại `le`, bốn việc một lúc: cả môn Toán là 128 bộ, hết 31 phút. Riêng `cap-nhat.mjs` để tới khi máy rảnh hẳn rồi chạy một mình.
 5. Một Opus chưa đụng tới núi nào làm thử như học sinh: mỗi núi một đề thi trọn vẹn (`ra-de.mjs thi-bp 1 --giau`, tự làm xong mới xem đáp án ở cuối) và hai chặng (`ban-doc.mjs`).
 
 Người làm thử tìm ra gì thì sửa xong, chạy lại bộ thử của đúng chặng ấy. Có sửa mã trong `app/` thì chạy lại cả `chay.mjs --app`.
@@ -89,32 +109,21 @@ Công cụ tự để ảnh của mỗi worktree ra thư mục riêng và ghi gi
 
 **Báo cáo cuối**, ghi ra file ở chỗ phiên điều hành chỉ: (1) nhánh, commit cuối, file đã sửa ngoài `noi-dung/`; (2) giờ của từng khâu, lần hết hạn mức; (3) kết quả rà từng vòng; (4) bảng chặng để chép vào LO-TRINH.md; (5) ký hiệu, loại hình, trường mới để chép vào SOAN-BAI.md; (6) câu nhờ anh nghe; (7) chỗ đã vấp, phím máy tính cầm tay chưa bấm thử; (8) lệnh thử và kết quả thật, điều chưa kiểm được.
 
-## 4. Đợt 3: núi 8, núi 9, kiểm tra học kì 1
+## 4. Đợt 4: kiểm tra học kì 2, kiểm tra cuối năm
 
-Anh chốt làm ba phần cùng lúc (30/12/2026). Danh sách chặng và khung đề ở LO-TRINH.md mục "Toán 9".
+Dự kiến, chưa có lệnh làm của anh. Mỗi bài một file đề và một dòng trong `muc-luc.json`, không có màn mới, không có tiếng. Cách viết ở SOAN-BAI.md mục 8, phần "Bài kiểm tra học kì"; khung điểm ở LO-TRINH.md.
 
-| Phần | File soát riêng | File chung chỉ phiên ấy được sửa |
-|---|---|---|
-| Núi 8. Tứ giác nội tiếp | `kiem-tra-noi-tiep.mjs` | `app/hinh-phang.js` (đa giác đều, phép quay) |
-| Núi 9. Hình trụ, nón, cầu | `kiem-tra-khoi.mjs` | `app/hinh-ve.js` (chỉ dòng gọi file mới `app/hinh-khoi-tron.js`), hàm `tinh` trong `cong-thuc.js` |
-| Kiểm tra học kì 1 | không cần, dùng câu đã có của núi 1 đến 5 | `app/man-hinh/`, `kho.js`, `hoc-lieu.js`, `giao-dien.css`, phần soát khung đề trong `kiem-tra.js` |
-
-Chuyện mở bài đã chia:
-
-- **Núi 8**: hai chú quay phim giữa sân và mép sân; tìm tâm nắp vung bằng góc tờ bìa; hàng ghế vòng cung xem múa rối nước; mảnh đĩa sứ cổ vỡ; hộp tròn đựng kẻng tam giác; cắt huy hiệu tròn từ miếng da tam giác; vòng chun căng qua bốn cái đinh; xẻ cây gỗ tròn thành thanh vuông; bác sĩ nhìn dấu hiệu mà kết luận; hai đội đào hầm từ hai đầu núi; tổ ong; chong chóng giấy; hàng domino.
-- **Núi 9**: bóc nhãn lon sữa; bồn nước trên mái nhà; cửa xoay; nón lá; phễu rót dầu; mũ sinh nhật cắt từ hình quạt; bóc vỏ cam; thả hòn bi vào cốc đong; bút chì chuốt nhọn; viên thuốc con nhộng.
-- **Kiểm tra học kì 1** không có bài giảng. Bài lời văn trong đề tự luận: chuyến xe đi biển, cửa hàng đồ điện, tủ sách của lớp.
-
-Để ý riêng:
-
-- Số π, cung, hình quạt, vành khuyên đã có từ núi 5; góc ở tâm ở dt4, chưa dạy góc nội tiếp. Núi 8 nối tiếp từ đó.
-- Hình học chứng minh thì máy gần như không soát được (dt9: 24 trong 31 câu phải tự làm lại bằng tay). Núi 8 giao người rà nhiều hơn, người rà tự chứng minh lại từng bài.
-- Màn mới của bài kiểm tra: vẽ mẫu cho anh duyệt trước, chưa duyệt thì chưa viết mã các màn ấy. Đề kiểm tra cũng rà hai vòng, cả thang điểm và cách cộng điểm. Khung đề là dữ liệu, học kì 2 và cuối năm chỉ thêm dữ liệu.
-- Phần nào xong trước gộp trước, hai núi không đợi bài kiểm tra.
+- **Một phiên làm cả hai, học kì 2 trước rồi cuối năm**, không cần phiên điều hành và ba phiên. Hai bài lấy chung kho câu của núi 6 đến 9, một phiên thì tự tránh trùng được bài tự luận.
+- `kt-hk2`: núi 6 đến 9, 90 phút, chia buổi 60 và 30 như học kì 1.
+- `kt-nam`: cả chín núi, 120 phút, năm bài tự luận 6 điểm. `ki` là 2 để đứng cuối nhóm học kì 2. Chia hai buổi thành bao nhiêu phút thì hỏi anh.
+- Chuyện đã dùng ở tự luận học kì 1: vé xe đi biển, cửa hàng đồ điện, tủ sách của lớp. Bài lời văn mới tránh ba chuyện ấy và tránh chuyện mở bài của núi 6.
+- Phần tốn công là tự luận: mỗi bài ít nhất ba đề, thang điểm chấm thử bằng năm bài làm sai hay gặp. Vẫn rà độc lập đủ hai vòng: giải lại trọn đề, soát thang điểm.
+- Trước khi làm, hỏi anh cháu làm thật bài học kì 1 thấy thế nào: phần tự luận có kịp 30 phút không, bố mẹ chấm có vướng chỗ nào không.
 
 ## 5. Hay vấp
 
 - Máy đang nặng (chạy `chay.mjs` cùng lúc nhiều lượt `kiem-tra.js`) thì phần giảng báo "không tới nhịp" oan, bộ "Cập nhật và không cần mạng" quá giờ oan. Chạy riêng lại bộ ấy lúc máy rảnh rồi hẵng kết luận.
+- Ba phiên cùng chạy `chay.mjs --app` thì có lúc báo nút bấm không ăn, trang tải quá giờ: đợt 3 gặp vài lần, chạy riêng lại đều đạt.
 - `viet.mjs toan` luôn lấy bài vở đầu tiên (he4). Bài vở của núi mới thì `viet.mjs tran` mới đụng tới.
 - Bộ thử chọn câu ngẫu nhiên nên đạt một lượt chưa chắc đã hết lỗi. Từ Tiếng Anh gặp lại y hệt lúc hỏng lúc đạt: đo hết mọi từ mới ra 64 chỗ, cùng một gốc. Gặp lỗi lúc có lúc không thì viết phép đo đi hết mọi trường hợp, đừng chạy lại tới khi đạt.
 - Chữ thay trong mã Node có dấu `$` thì dùng `replace(a, () => b)`, không thì mất dấu.

@@ -16,6 +16,7 @@ import { BIEU_DO } from './bieu-do.js';
 import { mienTruc } from './truc-so.js';
 import { HINH_TAN_SO } from './hinh-tan-so.js';
 import { laParabol, netParabol } from './hinh-parabol.js';
+import { veKhoi } from './hinh-khoi-tron.js';
 
 const so = (s, bien) => { const g = tinh(String(s), bien); return Number(g.t) / Number(g.m); };
 const am = (x) => String(x).replace('-', '−').replace('.', ',');
@@ -73,4 +74,5 @@ for (const [ten, ve] of Object.entries(BIEU_DO)) LOAI[ten] = (d) => { const { ro
 // Thống kê, xác suất lớp 9
 for (const [ten, ve] of Object.entries(HINH_TAN_SO)) LOAI[ten] = (d) => { const { rong, cao, svg } = ve(d); return h('div.hv-bd.hv-' + ten, { style: `--rong:${rong};--cao:${cao}`, html: svg }); };
 LOAI.solieu = (d) => h('table.hv-bang.hv-solieu', {}, Array.from({ length: Math.ceil(d.so.length / (d.hang || 10)) }, (_, i) => h('tr', {}, d.so.slice(i * (d.hang || 10), (i + 1) * (d.hang || 10)).map((t) => h('td', {}, t)))));
+LOAI.khoi = (d) => { const { rong, cao, svg } = veKhoi(d); return h('div.hv-phang.hv-khoi', { style: `--rong:${rong};--cao:${cao}`, html: svg }); };      // hình trụ, hình nón, hình cầu
 export const veHinh = (d) => LOAI[d.loai](d);

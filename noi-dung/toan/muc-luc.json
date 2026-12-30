@@ -241,6 +241,20 @@
         { "id": "nt7", "lop": 9, "ten": "Đa giác đều, phép quay", "file": "lop-9/nt7.json" },
         { "id": "nt8", "lop": 9, "ten": "Bài hình nhiều ý", "file": "lop-9/nt8.json" }
       ]
+    },
+    {
+      "id": "tru-non-cau",
+      "ten": "Hình trụ, nón, cầu",
+      "dich": "Đỉnh Hình cầu lớp 9",
+      "thi": { "id": "thi-tn", "file": "thi/thi-tn.json" },
+      "chuong": "Chương X",
+      "ki": 2,
+      "chang": [
+        { "id": "tn1", "lop": 9, "ten": "Hình trụ", "file": "lop-9/tn1.json" },
+        { "id": "tn2", "lop": 9, "ten": "Hình nón", "file": "lop-9/tn2.json" },
+        { "id": "tn3", "lop": 9, "ten": "Hình cầu", "file": "lop-9/tn3.json" },
+        { "id": "tn4", "lop": 9, "ten": "Khối ghép trong đời thật", "file": "lop-9/tn4.json" }
+      ]
     }
   ]
 }

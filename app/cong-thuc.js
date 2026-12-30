@@ -20,6 +20,7 @@
 //   he(x + y = 5; x - y = 1)   hệ phương trình, có dấu ngoặc nhọn; luôn viết ~ ở đầu
 //   Omega  tap(1; 2; ...)  không gian mẫu Ω, tập hợp { 1; 2; … }     [150; 155)  nửa khoảng     (1, S)  kết quả của phép thử hai bước
 //   x_1  x_2            chữ có số nhỏ ở dưới, như hai nghiệm x₁, x₂     delta  phay(delta)  phay(b)   Δ, Δ′, b′
+//   S_xq  S_tp  S_đ  V_1   diện tích xung quanh, toàn phần, đáy của hình trụ, hình nón; thể tích thứ nhất
 //   ?                   ô trống        'chữ'  chữ thường trong công thức
 //   ~ ở đầu             "đây không phải đẳng thức luôn đúng", công cụ soát lỗi sẽ bỏ qua
 
@@ -43,6 +44,8 @@ function tachTu(s) {
     if (phut) { kq.push({ k: 'dau', v: '°', phut: phut[1] }); i += phut[0].length; continue; }
     const bacHai = /^(?:([a-z])_(\d)|delta|phay\((b|delta)\))/.exec(con);
     if (bacHai) { const [het, chu, so, p] = bacHai; kq.push({ k: 'bien', v: chu ? `${chu}_${so}` : p === 'b' ? 'b′' : p ? 'Δ′' : 'Δ' }); i += het.length; continue; }
+    const coSo = /^(?:S_(?:xq|tp|đ)\d?|[SVR]_\d)/.exec(con);
+    if (coSo) { kq.push({ k: 'bien', v: coSo[0] }); i += coSo[0].length; continue; }
     if (con.startsWith('...')) { kq.push({ k: 'chu', v: '…' }); i += 3; continue; }
     if ('[,'.includes(c)) { kq.push({ k: 'dau', v: c }); i++; continue; }
     if (/\s/.test(c)) { i++; continue; }

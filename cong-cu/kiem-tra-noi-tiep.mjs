@@ -83,7 +83,7 @@ const VUONG = (H, g) => Math.abs(goc(H, g) - 90) < 1e-3;
 
 // ---------- Khẳng định viết bằng lời ----------
 const DA = (t) => `\\$([A-Z]{${t}})\\$`, LOI = [
-  [`${DA(2)}(?: vuông góc với| ⊥) ${DA(2)}`, (H, a, b) => { const [u, v] = [doan(H, a), doan(H, b)]; return Math.abs(u[0] * v[0] + u[1] * v[1]) < 1e-5 * dai(u) * dai(v); }],
+  [`(?<!\\$, )${DA(2)}(?: vuông góc với| ⊥) ${DA(2)}(?!,)`, (H, a, b) => { const [u, v] = [doan(H, a), doan(H, b)]; return Math.abs(u[0] * v[0] + u[1] * v[1]) < 1e-5 * dai(u) * dai(v); }],
   [`${DA(2)} song song với ${DA(2)}`, (H, a, b) => lech(doan(H, a), doan(H, b)) < 1e-5 * xa(H, a) * xa(H, b)],
   [`[Gg]óc ${DA(3)} (?:là góc )?vuông`, VUONG],
   [`[Gg]óc ${DA(3)} (?:bằng|là) \\$(\\d+(?:,\\d+)?)°\\$`, (H, g, x) => gan(goc(H, g), +x.replace(',', '.'))],
@@ -103,7 +103,7 @@ const DA = (t) => `\\$([A-Z]{${t}})\\$`, LOI = [
   [`phép quay (thuận|ngược) chiều \\$(\\d+)°\\$ tâm ${DA(1)} biến (?:điểm )?${DA(1)} thành (?:điểm )?${DA(1)}`, (H, c, d, o, a, b) => { diem(H, a); const B = cacDiem({ O: diem(H, o).map(thap9).join(' '), A: diem(H, a).map(thap9).join(' '), B: `A quay O ${c === 'thuận' ? -d : d}` }).B; return dai(tru(B, diem(H, b))) < 1e-4 * dai(tru(B, diem(H, o))); }],
 ].filter(([, f]) => f).map(([r, f, bo]) => [new RegExp(r, 'g'), f, bo]);
 const NHIEU_DIEM = /((?:\$[A-Z]\$(?:, | và )){2,}\$[A-Z]\$) (cùng (?:nằm trên|thuộc)|thẳng hàng)/g;
-const PHU_DINH = /không|chưa|✗|đừng|[Ss]ai|chẳng|nếu|Nếu|muốn|Muốn|hay không/;
+const PHU_DINH = /không|chưa|✗|đừng|[Ss]ai|chẳng|nếu|Nếu|[Cc]hỉ khi|muốn|Muốn|hay không/;
 
 // Một công thức hay một câu bằng lời: đúng ở mọi hình là true, có hình sai là false, máy không đọc được là null
 const moiHinh = (hs, f) => { try { return hs.every(f); } catch (e) { if (e instanceof ChuaBiet || /chưa có điểm|không phải một đoạn/.test(e.message)) return null; throw e; } };

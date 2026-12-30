@@ -1,16 +1,16 @@
 // BÀI VIẾT TAY: danh sách bài em đã nộp, ảnh trang vở, nhận xét của bố mẹ, gửi ảnh đi và lấy nhận xét về.
-//   kho().viet.bai: [{ id, y: "cd1/a", luc, de, phe, li, anh: số trang, gui: đã gửi đủ ảnh, khoa: mã ảnh cất sẵn (bài kiểm tra), nx: nhận xét, xem: "sau" | "xong" }]
+//   kho().viet.bai: [{ id, y: "cd1/a", luc, de, phe, li, anh: số trang, gui: đã gửi đủ ảnh, khoa: mã ảnh cất sẵn (bài kiểm tra), dem: số chữ em đếm được (Văn 9), nx: nhận xét, xem: "sau" | "xong" }]
 //   nx.lai: bố mẹ bảo viết lại cả bài. Bài viết lại là một bài mới, có lai: mã bài cũ
 //   kho().viet.do:  bài đang viết dở (xem man-hinh/viet-vo.js);  viet.gac: { mã ý: bài dở để lại lúc em sang viết bài khác }
 //   Bài dài có điểm thì nx.dat là true, 0.5 (một nửa) hoặc false theo từng mục
 // Ảnh nặng nên để riêng trong IndexedDB, không nằm chung với tiến độ.
 import { dangXem, gomLuu, kho, luu, homNay, ngayISO } from './kho.js';
 import { docTep, docNhieu, ghiTep, taiKhoan } from './dong-bo.js';
+import { KHOA_CHAM_DO } from './cham-do.js';
 
 export const HET_CHO = 'Máy hết chỗ.';
 export const MET_VIET = { nop: 20, sua: 10 };
 const KHOA_CHAM = 'hoctot.cham';
-export const KHOA_CHAM_DO = 'hoctot.cham-do';      // bài kiểm tra bố mẹ đang chấm dở, xem man-hinh/cham-kt.js
 let cham = {};             // máy bố mẹ: nhận xét đã gửi mà máy của con chưa kịp nhận
 try { cham = JSON.parse(localStorage.getItem(KHOA_CHAM) || '{}'); } catch (e) { /* lấy lại từ kho */ }
 

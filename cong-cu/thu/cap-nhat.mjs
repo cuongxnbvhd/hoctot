@@ -25,7 +25,7 @@ try {
   p.dung('đang ở bản đồ: tự đổi sang bài mới', await ip.doi(`!window.dau&&document.body.innerText.includes('(mới 2)')`, 60000)); p.dung('có báo Vừa cập nhật bài mới', (await ip.chu()).includes('Vừa cập nhật bài mới'));
   await ip.doi(`(await caches.keys()).join()==='hoc-tot-${b2}'`); p.dung('dọn bản cũ, giữ nguyên tên và tiến độ', (await ban()) === 'hoc-tot-' + b2 && (await ip.chu()).includes('Minh'));
 
-  const bai = `#/hoc/y/${dau.id}/a`; await ip.js(`location.hash='${bai}'`); await W(900); await ip.js(`window.dau=1`); doiTen(' (mới 3)'); const b3 = goi(); await goiLai(); await ip.doi(`(await caches.keys()).length===2`, 60000); await W(2500);
+  const bai = `#/hoc/y/${dau.id}/a`; await ip.js(`location.hash='${bai}'`); await W(900); await ip.js(`window.dau=1`); doiTen(' (mới 3)'); const b3 = goi(); await goiLai(); await ip.doi(`!!(await navigator.serviceWorker.getRegistration()).waiting`, 60000); await W(500);
   p.dung('đang nghe giảng: tải ngầm, không cắt ngang', await ip.js(`return window.dau===1&&location.hash==='${bai}'`) && (await ban()).includes(b3)); await ip.js(`location.hash='#/'`); p.dung('về bản đồ thì đổi sang bài mới', await ip.doi(`!window.dau&&document.body.innerText.includes('(mới 3)')`));
 
   await W(500); await ip.js(`window.dau=1`); doiTen(' (mới 4)'); goi(); const tot = readFileSync(ml, 'utf8'); writeFileSync(ml, tot + ' '); await goiLai(); await W(3000);

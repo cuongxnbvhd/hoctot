@@ -13,7 +13,7 @@ Cập nhật 30/12/2026. Thứ tự các mạch đã được chủ dự án đ�
 | Toán 9 | Chín núi theo chương sách, ba bài kiểm tra (học kì 1, học kì 2, cuối năm), rồi luyện đề | Anh duyệt phương án 29/12/2026. **Núi 1 xong**, đã đẩy lên 29/12/2026. **Núi 2, 3 và 7 xong**, đã đẩy lên 29/12/2026. **Núi 4, 5 và 6 xong**, đã đẩy lên 30/12/2026. **Núi 8, 9 và Kiểm tra học kì 1 xong**, đã đẩy lên 30/12/2026. **Kiểm tra học kì 2 và cuối năm xong**, đã đẩy lên 30/12/2026. Sau đó là luyện đề |
 | Văn | Trọng tâm lớp 6 đến 8, bốn núi (giọng Đoan Trang, xưng cô) | **Núi 1 xong**, đã đẩy lên 27/12/2026. **Núi 2 xong**, đã đẩy lên 27/12/2026. **Núi 3 xong**, đã đẩy lên 27/12/2026. **Núi riêng Đọc cùng sách** mới có 3 chặng, đã đẩy lên 27/12/2026. **Núi 4 xong**, đã đẩy lên 27/12/2026 |
 | Tiếng Anh | Trọng tâm lớp 6 đến 8, năm núi | **Núi 1 xong**, đã đẩy lên 28/12/2026. **Núi 2 xong**, đã đẩy lên 28/12/2026. **Núi 3 xong**, đã đẩy lên 29/12/2026. **Núi 4 xong**, đã đẩy lên 29/12/2026. **Núi 5 xong**, đã đẩy lên 29/12/2026. Vậy là đủ năm núi lớp 6 đến 8 |
-| Văn 9 | Bảy núi, ba bài kiểm tra, núi riêng Đọc cùng sách lớp 9, rồi luyện đề | Anh duyệt phương án 30/12/2026. Đang làm núi 1 |
+| Văn 9 | Bảy núi, ba bài kiểm tra, núi riêng Đọc cùng sách lớp 9, rồi luyện đề | Anh duyệt phương án 30/12/2026. Núi 1 xong, chưa đẩy lên mạng |
 | Tiếng Anh 9 | Đi chi tiết hơn | Để sau, khi anh yêu cầu |
 
 ## Đã xong
@@ -746,15 +746,49 @@ Ba núi viết (1, 2, 5) lấy 6 điểm phần viết. Bốn núi theo sách (3
 
 | Đợt | Làm | Vì sao | App phải thêm | Tình trạng |
 |---|---|---|---|---|
-| 1 | Núi 1, một phiên | Nền của mọi phần viết, đặt thang điểm và lối chấm cho các núi sau | Thang điểm 1 và 2 điểm, mục 0,25 không có Một nửa, dòng "Riêng đề này", bài mẫu một nửa, ô ghi số chữ, màn chấm nhớ phần chấm dở | Đang làm |
+| 1 | Núi 1, một phiên | Nền của mọi phần viết, đặt thang điểm và lối chấm cho các núi sau | Thang điểm 1 và 2 điểm, mục 0,25 không có Một nửa, dòng "Riêng đề này", bài mẫu một nửa, ô ghi số chữ, màn chấm nhớ phần chấm dở | Xong 30/12/2026, chưa đẩy |
 | 2 | Núi 2, 3, 4 cùng lúc | Gần như không dính nhau | Núi 3: truyện dài chia nhiều phần đọc | Chưa |
 | 3 | Núi 5, 6, 7 cùng lúc | Núi 5 cần thơ xưa của núi 3, cách trích dẫn của núi 4 | Núi 6: bài thơ em tự làm, không chấm điểm | Chưa |
 | 4 | Ba bài kiểm tra, một phiên | Cần đủ bảy núi | Các việc ở trên | Chưa |
 | 5 | Đọc cùng sách lớp 9, 8 chặng | Không núi nào chờ, chen vào lúc nào cũng được | Không | Chưa |
 | Sau đó | Ba chặng và bốn bài đang đợi; luyện đề vào 10 | Đợi bản chính thức của chương trình, đợi đề minh hoạ | | |
 
+### Núi 1. Câu trả lời và đoạn văn (mã `doan-van`)
+
+9 chặng, 20 ý, 237 nhịp giảng, 161 câu hỏi, 11 phần viết vở với 32 đề, khoảng 36 phút tiếng (7,9 MB).
+
+Đi từ câu trả lời nửa điểm tới đoạn 200 chữ hai điểm. Khung giữ nguyên của lớp 6 đến 8 (Ý, Lí, Ví, Kết; Tên, Chọn, Thấy, Nhớ, Kết; Khác, Đáp; Nói, Ý, Lí; dáng, lời, việc, nghĩ), chỉ dài ra và thêm chỗ. Mỗi đề viết có bài mẫu đủ điểm và một bài chưa đủ điểm chấm sẵn từng ô.
+
+| Chặng | Các ý: điều mới (chuyện mở bài) |
+|---|---|
+| dv1 Câu trả lời ngắn | Thể thơ, từ ngữ: gạch đề **Mấy? Gì? Đâu?**, trả lời đủ tên và dấu hiệu (chú giữ xe hỏi xe nào). Phép tu từ: **tên, chữ, tác dụng** (thuốc này có tác dụng rất tốt). Ý nghĩa dòng thơ: **Nói, Ý, Lí** (tối nào bố cũng gọi hỏi nhà ăn gì) |
+| dv2 Trả lời năm đến bảy dòng | Thông điệp: nói rõ, có chuyện thật (cắt cho đẹp). Đồng ý không, em nghĩ khác đi gì: **chọn hẳn một bên; trước đây, bây giờ** (uống thế nào cũng được) |
+| dv3 Từ tám câu lên 200 chữ | Đếm chữ bằng số dòng nhân chữ một dòng (mua rèm bằng mắt). Viết dày mà không độn: **che thử một câu, hỏi tiếp** (hộp quà nhét giấy báo) |
+| dv4 Phân tích bốn dòng thơ | Tìm **chữ đắt**, đổi thử một chữ, dò ba chỗ (lát gừng trong nồi chè). Dựng thành đoạn, đừng **diễn xuôi** (hộp mảnh ghép con tàu) |
+| dv5 Phân tích cả bài thơ | Đề hỏi nội dung hay nghệ thuật (hỏi đường ra bưu điện). Chọn hai, ba chỗ, **một đầu, một cuối** (đi sở thú một tiếng) |
+| dv6 Cảm nghĩ về một bài thơ | Cảm nghĩ khác phân tích: **em đứng giữa, gọi tên tình cảm, vì chữ nào** (xem phim cảm động lắm). Không than ôi, cho xem cái ghế (kể chuyện ma) |
+| dv7 Nhân vật, chi tiết trong truyện | Đề hỏi **tính cách, tâm trạng hay tình cảm**; nhân vật vừa, vừa (tìm chó lạc rất đáng yêu). Chi tiết: **nhắc lại, ở cuối, hay lạ**; kể xong phải có "cho thấy" (đôi dép ướt ngoài cửa) |
+| dv8 Bàn một chuyện đời sống | Khoanh hai chỗ: **chuyện gì, hỏi gì** (cọ cái nồi cháy). Bằng chứng thật, đừng bịa con số; **Khác, Đáp** hai câu ngắn (góp tiền mua bóng) |
+| dv9 Làm câu đoạn văn đúng giờ | Chia giờ 3, 13, 2 hoặc 5, 18, 2 (thi vẽ chỉ kịp tô mây). Soát hai phút, tự chấm sáu ô (thư quên ghi địa chỉ). Làm trọn một bài thơ lạ, bốn câu hỏi như đề thật (bộ cờ chưa đọc luật) |
+
+Bài thi `thi-dv`: 16 câu lấy từ chín chặng, 4 câu cuối về một bài đọc chưa gặp, mỗi lần thi bốc một trong hai bài.
+
+Đề đời sống đã ra viết vở: cảm ơn người nhà, lắng nghe, thử việc chưa từng làm, không nản khi điểm kém, giúp người không quen, biết chờ đợi. Đề nhỏ trong câu hỏi: thức khuya, nụ cười với người lạ, xếp hàng, đi xe chậm qua cổng trường, lớp bớt rác, đọc sách cho em nhỏ, nói xấu sau lưng, khen bạn bè, túi ni lông, sửa đồ trong nhà, thư tay.
+
+### Bài đọc đã dùng ở Văn 9
+
+Bài kiểm tra và núi sau không ra lại những bài này.
+
+- Của tác giả: Sông Lấp (Trần Tế Xương), Xuân về (Nguyễn Bính), Bài học quét nhà (trích, Nam Cao).
+- Viết riêng cho app, thơ: Nồi cơm ủ, Đòn gánh của bà, Hạt thóc giống, Trú mưa, Chiếc bình lệch, Bác gác chắn tàu, Chuyện cái ao, Nhà bên, Cốc nước cam, Đường sạch, Tay cha, Lớp học trên đảo, Chợ sớm, Đêm trải chiếu, Cô thủ thư, Nửa áo mưa, Cầu của bố, Tiếng rao đêm, Vạch chì, Tiếng trống ông Hai, Bạn cùng bàn.
+- Viết riêng cho app, truyện: Chiếc đồng hồ chậm, Chiếc áo để quên, Đôi găng thủ môn, Đàn vịt nghe thơ.
+- Định để dành cho núi sau và bài kiểm tra: Hàn Mặc Tử (Mùa xuân chín), Nguyễn Bính (Chân quê, Thư gửi thầy mẹ), Hoàng Lộc (Viếng bạn), Hồng Nguyên (Nhớ), Tản Đà (Thề non nước).
+
 ## Việc còn treo
 
+- Nhờ anh nghe thử ở Núi 1 Văn 9: "không phẩy hai lăm" (dv9 ý b nhịp 8), "Trần Tế Xương, thường gọi là Tú Xương" (dv4 ý a nhịp 11), "Bảy tiếng thì là bảy chữ, tám tiếng thì là tám chữ" (dv1 ý a nhịp 5).
+- Núi 1 Văn 9 chưa có thầy cô dạy Văn đọc, chưa thử trên iPad thật: thang điểm soạn theo đáp án các đề đã khảo sát, trường của cháu có thể chấm khác đôi chút.
+- Bài "Xuân về" (dv5): có bản in ghi "trời quang", có bản "giời quang". App đang dùng "trời quang", chưa dò sách in.
 - Nhờ anh nghe thử cách đọc "không phẩy hai x", "không phẩy tám x" ở pt8 ý b; tên số "b", "f của x", "điểm C", "điểm D" ở hs6 và hs7.
 - Nhờ anh nghe thử ở mạch 4: tên điểm và tên đoạn đọc từng chữ như "A B", "M N", "H", "G", "O" (hh1 ý a và b, hh4 ý b, hh5 ý b, hh9 ý c); "Ta lét" ở hh7 ý a, "Pi ta go" ở hh9 ý a, "chữ Dét" ở hh2 ý b.
 - Nhờ anh nghe thử ở mạch 5: "xăng ti mét vuông", "đề xi mét khối" (kh1 ý b, kh5 ý b), "ba phẩy mười bốn" (kh3), "Kê ốp" ở kh9 ý b, tên đoạn "S O", "S M" ở kh8 và kh9.
@@ -775,14 +809,13 @@ Ba núi viết (1, 2, 5) lấy 6 điểm phần viết. Bốn núi theo sách (3
 - Kiểm tra học kì 2: người làm thử ước học sinh yếu cần 45 phút cho phần tự luận, giờ định là 30 (học sinh khá 27); phần máy chấm cần 48 trên 60 phút. Chia hai buổi thì hết giờ chỉ nhắc nên cháu vẫn làm nốt được; làm một mạch thì 88 trên 90 phút, rất sát. Đề nghị đổi thành 50 và 40, cả học kì 1 cũng nên xét, chờ anh quyết. Kiểm tra cuối năm thì đủ giờ: 28 trên 40 và 69 trên 80.
 - Kiểm tra học kì 2 và cuối năm chưa thử trên iPad thật, chưa có bố mẹ thật chấm thử. Bài cuối năm có năm bài tự luận, chừng 5 đến 6 trang vở, đúng mức tối đa 6 trang của app.
 - Bài kiểm tra làm một mạch mà em nghỉ giữa chừng sang làm bài khác: hết giờ thì app không nhắc, quá 5 phút mới về bản đồ thì app tự nộp, em mất lượt chụp trang vở (người thử app thấy 30/12/2026). Trước khi nghỉ app có nói đồng hồ vẫn chạy nên để lại.
-- Màn bố mẹ chấm bài kiểm tra đã nhớ phần chấm dở. Màn chấm bài viết vở (Văn, Toán) thì chưa: thoát ra giữa chừng là mất phần đã chấm, nhưng mỗi bài chỉ có vài mục.
 - Chứng minh tứ giác nội tiếp bằng lối viết gọn "hai góc vuông cùng nhìn một cạnh": thang điểm cho đủ điểm. Thầy cô của cháu có cho không thì nhờ anh hỏi.
 - Hai chỗ của app người rà thấy mà để lại (30/12/2026): mạng chập chờn thì màn bố mẹ chấm đợi mỗi trang tới 60 giây mới báo không mở được ảnh (`cham-bai.js`); nếu lần nộp nào cũng hỏng vì lý do khác hết chỗ thì cháu bị giữ ở bài kiểm tra, chưa thấy tình huống thật nào dẫn tới.
 - Bài thi núi Tứ giác nội tiếp và núi Hình trụ, nón, cầu: người làm thử ước học sinh yếu cần 35 đến 45 phút, app ghi 25 phút. Bài thi không đếm giờ nên chưa sửa, xem cháu làm thật rồi tính.
 - Phím máy tính cầm tay dạy ở núi Tỉ số lượng giác (lg2 ý c) và núi Đường tròn (dt5 ý a) chưa được bấm thử trên máy thật: đưa máy về chế độ độ (Deg), SHIFT rồi sin, cos, tan để tìm góc, phím °'" để ra độ, phút, giây, phím π.
 - Phím máy tính cầm tay dạy ở núi Căn bậc hai, căn bậc ba chưa được bấm thử trên máy thật: phím S⇔D (có đời máy là FORMAT) để đổi căn ra số thập phân ở cb1 ý b, SHIFT rồi phím dấu căn để tính căn bậc ba ở cb7 ý b.
 - Trang Phụ huynh, mục Bài học, môn Toán nay có 13 dòng núi, dài gần ba màn điện thoại. Có thể chia "Lớp 6 đến 8" và "Lớp 9" như tấm chọn núi. Là đổi bố cục nên phải vẽ cho anh xem trước.
-- Mỗi mạch thêm chừng 10 MB tiếng, nhiều mạch thì lần tải đầu sẽ nặng (30/12/2026, sau chín núi Toán 9 và ba bài kiểm tra: 11274 file, 241 MB, máy mới tải từ trang thật mất 28 phút, trước đó vài giờ là 25 phút; lúc 223 MB mất 22 phút, 197 MB là 20 phút, 173 MB là 24 phút, lúc còn 164 MB là 18 phút, 151 MB là 16 phút, 113 MB là 11 phút; iPad đang dùng chỉ tải phần mới). Có thể chỉ tải mạch đang học và mạch kế tiếp, đổi lại mở mạch chưa tải lúc mất mạng thì không có tiếng. Mới là đề xuất, làm thì phải hỏi anh.
+- Mỗi mạch thêm chừng 10 MB tiếng, nhiều mạch thì lần tải đầu sẽ nặng (thêm Núi 1 Văn 9 là 11612 file, 249 MB; 30/12/2026, sau chín núi Toán 9 và ba bài kiểm tra: 11274 file, 241 MB, máy mới tải từ trang thật mất 28 phút, trước đó vài giờ là 25 phút; lúc 223 MB mất 22 phút, 197 MB là 20 phút, 173 MB là 24 phút, lúc còn 164 MB là 18 phút, 151 MB là 16 phút, 113 MB là 11 phút; iPad đang dùng chỉ tải phần mới). Có thể chỉ tải mạch đang học và mạch kế tiếp, đổi lại mở mạch chưa tải lúc mất mạng thì không có tiếng. Mới là đề xuất, làm thì phải hỏi anh.
 
 - **Thông báo trên màn hình chờ iPhone khi cháu nộp bài** (anh hỏi 27/12/2026, chưa làm, chờ anh chốt). Làm được bằng thông báo của chính app (Web Push): bố mẹ thêm app vào màn hình chính iPhone, cần iOS 16.4 trở lên, rồi bấm cho phép. Phải có thêm một trạm gửi nhỏ trên mạng vì app không có máy chủ, anh tự tạo tài khoản. Lời báo không ghi tên cháu. Không dùng ntfy.sh được, nơi ấy chặn trang web khác gửi tới.
 - Giọng cô Đoan Trang nói chung anh đã nghe, ổn (27/12/2026). Còn nhờ anh nghe riêng: ở núi 2 mấy chữ miền Trung mô, tê, răng, rứa (tv8 ý c), các từ láy (tv1 ý a, tv8 ý a), câu "ăn những hai bát" (tv8 ý b).

@@ -43,7 +43,7 @@ Cách viết:
 - Câu nâng cao dùng đúng kiến thức của ý, chỉ thêm một bước nghĩ (đi ngược, ghép hai bước, đọc lời văn), hoặc ghép với một bài đã học. Mỗi ý không quá hai câu ghép.
 - Câu nào cũng phải đổi được khi em làm lại: bài tính toán thì dùng `tham` để đổi số; bài chữ nhiều, đổi số ra kết quả xấu thì viết câu thay trong `khac`, cùng kiểu, cùng độ khó.
 - Không trùng số với ví dụ trên bảng. Câu có `tham` thì loại số của ví dụ bằng `voi`, ví dụ `"a != 3"`. Máy không nhắc chỗ này.
-- Đáp án nhiễu nào cũng là một lỗi thật hay gặp, có `vi` giải thích.
+- Đáp án nhiễu nào cũng là một lỗi thật hay gặp, có `vi` giải thích. Câu chọn bằng lời thì có đáp án nhiễu dài ngang đáp án đúng: đáp án đúng mà luôn dài nhất thì em đoán được, khỏi cần đọc.
 - Có `goi_y` từng bước (gợi hướng nghĩ, không lộ đáp án) và `giai` đủ để em tự hiểu. Lời giải dài thì tách dòng, vì màn điện thoại hẹp.
 
 ## 4. Viết công thức
@@ -678,3 +678,23 @@ Mọi chuẩn ở mục 1 đến 11 vẫn giữ, khác ở mấy điểm sau. Ch
 - Mục 0,25 điểm chỉ có Đạt hay Chưa; mục khác có thêm Một nửa, phải nói rõ lúc nào thì một nửa.
 - Đáp ý trái chiều ít điểm nhưng sách bắt buộc: chặng dạy nó chấm riêng việc này, các bài sau đặt lên đầu `uu_tien`.
 - Hai nhịp giờ phải tập: bài học kì 7, 18, 40 phút cho câu ngắn, đoạn, bài; đề vào 10 thì 20 phút cho ba câu tự luận của phần đọc hiểu, đoạn 25, bài 50, soát 10.
+
+**Cách viết `viet` của lớp 9.** Như bài nhiều đoạn ở mục 11 (`phan`, `khung`, `mau` chia theo đoạn), thêm mấy trường. Mẫu: `lop-9/dv1.json` ý b (câu trả lời ngắn), `dv5.json` ý b (đoạn 200 chữ), `dv9.json` ý c (bốn câu hỏi về một bài thơ).
+
+```json
+"viet": {
+  "dem": [160, 240, 200],
+  "phan": [{ "ten": "Đoạn văn", "khung": [], "goi_y": [] }],
+  "muc": [{ "ten": "Hay ở chỗ nào", "diem": 0.5, "dat": "", "nua": "lúc nào thì được một nửa", "chua": "", "khen": "", "sua": "", "sua_ngan": "" }],
+  "de": [{ "hoi": "", "doc": "", "cham": ["dòng Riêng đề này cho từng mục chấm, để trống được"],
+           "yeu": { "diem": 1.25, "bai": ["bài mẫu chưa đủ điểm"], "vi": ["vì sao được từng ấy điểm"] },
+           "phe": [{ "ten": "Bài mẫu", "mau": [["mỗi dòng của khung một câu"]] }] }]
+}
+```
+
+- `dem` là [ít nhất, nhiều nhất, số chữ đề cần]: có thì em được chỉ cách đếm chữ, máy bắt bài mẫu nằm trong khoảng ấy. Câu trả lời ngắn không cần.
+- Tổng `diem` của `muc` là 1, 2, 3 hay 4. Mục 0,25 không có `nua`, mục khác phải có.
+- `yeu` đặt cạnh bài mẫu trên màn bố mẹ chấm: viết như một bạn học trung bình viết thật, cộng điểm trong `vi` phải ra đúng `diem`. Cho 0,25 điểm hình thức thì bài ấy phải đủ 160 chữ.
+- `de[].cau`: đề có nhiều câu hỏi về một bài đọc thì mỗi `phan` một câu hỏi; `dem` khi ấy chỉ đếm phần cuối cùng, là đoạn văn.
+- Câu hỏi phép tu từ 1 điểm chia 0,5 cho gọi đúng phép và chỉ đúng chữ, 0,5 cho tác dụng nói đủ cảnh và lòng.
+- Bài mẫu và bài chưa đủ điểm viết xong thì **tự chấm theo đúng sáu ô**, đừng ước.

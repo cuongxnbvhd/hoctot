@@ -132,7 +132,7 @@ node cong-cu/thu/bai-giang.mjs pt1          chỉ thử phần giảng (cau-hoi.
 node cong-cu/thu/bi.mjs pt1                 cháu bí: xem gợi ý vẫn sai, để trống, sai mãi, thì có sang được câu sau và hẹn đúng hôm sau không
 node cong-cu/thu/thi.mjs                    chỉ thử bài thi: ra đề, làm, nộp, chấm, thi lại, biển trên bản đồ; hai phút
 node cong-cu/thu/kiem-tra-hk.mjs             chỉ thử bài kiểm tra học kì: hai buổi, một mạch, hết giờ, tắt giữa chừng, thi lại, mở sớm, bố mẹ chấm, cộng điểm; một phút
-node cong-cu/thu/viet.mjs [chinh|dai|toan|tran]  chỉ thử phần viết vở: viết, chụp ảnh giả, nộp, chấm, viết lại; dai là bài nhiều đoạn, toan là bài giải Toán, tran là chữ có tràn không; hai phút
+node cong-cu/thu/viet.mjs [chinh|dai|toan|van9|tran]  chỉ thử phần viết vở: viết, chụp ảnh giả, nộp, chấm, viết lại; dai là bài nhiều đoạn, toan là bài giải Toán, van9 là bài chấm điểm của Văn 9, tran là chữ có tràn không; hai phút
 node cong-cu/thu/sach.mjs                   chỉ thử trang sách của nhà mình và lời mời đọc, bằng kho giả và PDF giả; nửa phút
 node cong-cu/thu/chup.mjs pt1/a [--cau]     ảnh ghép mọi nhịp giảng, hoặc mọi câu hỏi kể cả câu thay
 node cong-cu/thu/web-that.mjs [pt1]         thử trang thật sau khi đẩy, tải trọn app như iPad mới nên mất chừng 25 phút, chạy nền
@@ -172,6 +172,7 @@ Cây nội dung: môn → **mạch** (một ngọn núi) → **chặng** (một 
 | `app/hinh-ve.js` | Hình vẽ từ dữ liệu. Đã có `thanh` (thanh chia phần), `truc` (trục số), `bang` (bảng giá trị), `toado` (mặt phẳng toạ độ), `phang` (hình phẳng, hình tròn, hình khối vẽ chếch; mã nằm ở `app/hinh-phang.js`), biểu đồ `cot`, `doan`, `quat`, `tranh`, đồ vật `vat`, chữ chỉ chỗ `cho` (mã nằm ở `app/bieu-do.js`), câu tách phần `cau`, trang vở `vo`, hình của phần tần số, xác suất lớp 9 `solieu`, `nhom`, `haichieu`, `cay` (mã nằm ở `app/hinh-tan-so.js`), hình trụ, nón, cầu `khoi` (mã nằm ở `app/hinh-khoi-tron.js`). Parabol trong `toado` vẽ ở `app/hinh-parabol.js`. Tô miền nghiệm trên trục số ở `app/truc-so.js`, đọc miền ấy ở `app/khoang.js` |
 | `app/de-kiem-tra.js` | Bài kiểm tra học kì: ra đề từ nhiều núi, cộng điểm, đồng hồ theo giờ kết thúc. Bài đang làm dở nằm ở chỗ riêng (`hoctot.kt`), không dùng chung với bài thi cuối núi |
 | `app/bai-viet.js` | Bài viết tay môn Văn và bài giải Toán 9: ảnh trang vở cất trong máy (IndexedDB), gửi lên kho gia đình, lấy nhận xét về, chữ sai thành câu ôn |
+| `app/cham-do.js` | Phần bố mẹ đang chấm dở, dùng chung cho bài viết vở và bài kiểm tra, chỉ nhớ trên máy đang chấm |
 | `app/trang-sach.js`, `doc-pdf.js` | Trang sách của nhà mình: lấy ảnh trang từ file PDF, gửi lên kho gia đình, iPad tải về, đủ trang thì chặng mới hiện (`locNui` trong `hoc-lieu.js`) |
 | `app/dang-cau/` | Mười dạng câu hỏi. `dung-sai` (bốn ý) chỉ Toán 9 dùng; `go-chu`, `xep-chu`, `dien-khung` chỉ môn Tiếng Anh dùng |
 | `app/luyen-tu.js`, `nghe.js`, `cau-chu.js` | Môn Tiếng Anh: máy tự ra câu luyện từ theo năm nấc; loa đọc mẫu; so chữ em gõ, em ghép với đáp án |

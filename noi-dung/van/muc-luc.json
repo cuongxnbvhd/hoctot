@@ -47,6 +47,11 @@
     { "id": "vb8", "lop": 8, "ten": "Giới thiệu, tường trình", "file": "lop-8/vb8.json" },
     { "id": "vb9", "lop": 8, "ten": "Làm trọn một đề", "file": "lop-8/vb9.json" }
   ] },
+  { "id": "doan-van", "ten": "Câu trả lời và đoạn văn", "dich": "Đỉnh Đoạn văn lớp 9", "ki": 1,
+  "chang": [
+    { "id": "dv1", "lop": 9, "ten": "Câu trả lời ngắn", "file": "lop-9/dv1.json" },
+    { "id": "dv2", "lop": 9, "ten": "Trả lời năm đến bảy dòng", "file": "lop-9/dv2.json" }
+  ] },
   { "id": "doc-sach", "ten": "Đọc cùng sách", "dich": "Đỉnh Đọc cùng sách",
   "chang": [
     { "id": "sg1", "lop": 6, "ten": "Bài học đường đời đầu tiên", "file": "lop-6/sg1.json", "sau": "dh1", "moi": "Em đọc được truyện rồi. Thử với truyện trong sách nhé?", "sach": { "v6t1": [12, 13, 14, 15, 16, 17, 18] } },

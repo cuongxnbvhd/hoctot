@@ -81,10 +81,10 @@ export function manViet(goc, { nd, y, kqCau, thoat, xong }) {
   const buoc = {
     chon() {
       const chon = (de1, ds, k, lui) => man(de1, [lui ? baiTho() : null, h('div.cac-lua.dai', {}, ds.map(([ten, i]) => h('button.lua', { type: 'button', onclick: () => { d[k] = i; luu(); buoc.chon(); } }, ten)))],
-        { dang: 'nghi', dong: k !== 'de' ? de().hoi : v.de[0].cau ? 'Hôm nay em trả lời mấy câu hỏi, viết vào vở' : ngan ? 'Hôm nay em viết một đoạn văn vào vở' : dai ? 'Hôm nay em viết một bài dài, từng đoạn một' : `Hôm nay em viết ${v.khung.length} câu`, cacNut: lui && !(d.lai && lui === 'de') ? [phu('Chọn lại', () => { delete d[lui]; luu(); buoc.chon(); }, 'lui')] : [] });
+        { dang: 'nghi', dong: k !== 'de' ? de().hoi : v.de[0].cau ? 'Hôm nay em trả lời mấy câu hỏi, viết vào vở' : ngan ? `Hôm nay em viết một ${v.dem ? 'đoạn văn' : 'câu trả lời'} vào vở` : dai ? 'Hôm nay em viết một bài dài, từng đoạn một' : `Hôm nay em viết ${v.khung.length} câu`, cacNut: lui && !(d.lai && lui === 'de') ? [phu('Chọn lại', () => { delete d[lui]; luu(); buoc.chon(); }, 'lui')] : [] });
       const lan = (i) => kho().viet.bai.filter((b) => b.y === ma && b.de === i).length;
       if (v.toan && d.de === undefined) d.de = [...v.de.keys()].sort((a, b) => lan(a) - lan(b))[0];
-      if (d.de === undefined) return chon('Em muốn viết về chuyện gì?', v.de.map((x, i) => [x.hoi, i]).sort((a, b) => lan(a[1]) - lan(b[1])), 'de');
+      if (d.de === undefined) return chon(ngan ? 'Em chọn một đề nhé. Đề nào cũng vừa sức em.' : 'Em muốn viết về chuyện gì?', v.de.map((x, i) => [x.hoi, i]).sort((a, b) => lan(a[1]) - lan(b[1])), 'de');
       if (d.phe === undefined && de().phe.length === 1) d.phe = 0;
       if (d.phe === undefined) return chon(hoi[0], de().phe.map((x, i) => [x.ten, i]), 'phe', 'de');
       if (dai) return di(mau() && !d.lai ? 'doc' : sauDoc());

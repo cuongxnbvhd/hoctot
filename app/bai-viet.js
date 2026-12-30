@@ -69,14 +69,15 @@ export async function nop(b, anh, kt) {
   b.id = Date.now().toString(36) + Math.random().toString(36).slice(2, 6); b.luc = new Date().toISOString(); b.anh = anh.length;
   const dang = kho().viet.do, nhap = kt || dangXem() ? [] : khoaDo(dang), boAnh = () => { if (!kt && !dangXem()) anh.forEach((a, i) => xoaAnh(maTrang(b, i))); };
   if (kt) b.khoa = anh; else if (!dangXem()) try { for (const [i, a] of anh.entries()) await cat(maTrang(b, i), a); } catch (e) { boAnh(); throw e; }
+  const nay = kho().viet.do;      // chép ảnh mất một lúc, em có thể đã mở bài khác: bài ấy thì để yên
   const duoc = gomLuu(() => {
     kho().viet.bai.push(b);
-    if (kt) kt.ghi(); else { kho().viet.do = null; if (kho().viet.gac) delete kho().viet.gac[b.y]; }
+    if (kt) kt.ghi(); else { if (nay === dang) kho().viet.do = null; if (kho().viet.gac) delete kho().viet.gac[b.y]; }
     const cu = b.lai && kho().viet.bai.find((x) => x.id === b.lai), met = cu ? MET_VIET.sua : MET_VIET.nop;      // viết lại thì tính như sửa bài
     if (cu) cu.xem = 'xong';
     kho().met += met; homNay().met += met;
   }, kt && kt.id);
-  if (!duoc) { b.anh = 0; boAnh(); if (!kt) kho().viet.do = dang; throw new Error(HET_CHO); }
+  if (!duoc) { b.anh = 0; boAnh(); if (!kt) kho().viet.do = nay; throw new Error(HET_CHO); }
   nhap.forEach(xoaAnh);
   guiBai();
 }

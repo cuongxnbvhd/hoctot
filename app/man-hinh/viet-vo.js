@@ -32,13 +32,13 @@ function moBai(ma, v, kq) {
   k.do = { y: ma, buoc: 'chon', kq, soat: [], ...(truoc ? { de: truoc.de, phe: truoc.phe, tiep: true } : {}) };
 }
 
-// kqCau: kết quả các câu hỏi vừa làm, giữ lại để hiện ở màn cuối.  xong(d, có ảnh hay không)
+// kqCau: kết quả các câu hỏi vừa làm, giữ lại để hiện ở màn cuối.  xong(d, có ảnh hay không, em đã rời màn chưa)
 export function manViet(goc, { nd, y, kqCau, thoat, xong }) {
   const v = y.viet, hoi = v.hoi || HOI, ma = `${nd.id}/${y.id}`;
   moBai(ma, v, kqCau);
   const dai = !!phanCua(v), BC = v.toan ? BUOC_TOAN : dai ? BUOC_DAI : BUOC, tenBuoc = Object.keys(BC);
   const d = kho().viet.do, de = () => v.de[d.de], phe = () => de().phe[d.phe], li = () => phe().li[d.li], phan = () => phanCua(v, de());
-  let luc = 0, nhac, chan, roi = false;      // roi: em đã rời màn, đừng vẽ gì nữa
+  let luc = 0, nhac, chan, roi = false, dangChep = false;      // roi: em đã rời màn, đừng vẽ gì nữa;  dangChep: đang nộp, đợi một chút chứ đừng thoát
   luu();
 
   const di = (buoc) => { d.buoc = buoc; luu(); ve(); };
@@ -47,7 +47,7 @@ export function manViet(goc, { nd, y, kqCau, thoat, xong }) {
   const phu = (ten, lam, h1) => h('button.nut-phu', { type: 'button', onclick: lam }, h1 ? hinh(h1) : null, ten);
   const baiTho = () => (!de().doc ? null : v.toan ? chu('p.de-toan', de().doc) : dai ? h('details.doc-lai', {}, h('summary', {}, 'Đọc lại bài'), chu('p.bai-tho', chuBai(y, de()))) : chu('p.bai-tho', chuBai(y, de())));
   const moVo = () => (d.tiep ? h('p.cau-mo', {}, 'Em viết tiếp bài hôm trước. Mở lại trang vở ấy, để bên cạnh mà nhìn.') : null);
-  const nghi = () => hopHoi('Nghỉ một lát?', 'Bài đang làm được giữ nguyên. Lần sau em vào là làm tiếp từ đúng chỗ này.', [['Nghỉ', thoat, true], ['Làm tiếp']]);
+  const nghi = () => dangChep || hopHoi('Nghỉ một lát?', 'Bài đang làm được giữ nguyên. Lần sau em vào là làm tiếp từ đúng chỗ này.', [['Nghỉ', () => dangChep || thoat(), true], ['Làm tiếp']]);
   // Khung chung của năm bước: sao la hỏi ở trên, việc phải làm ở giữa, nút ở chân
   function man(hoi, than, { dang = 'noi', dong, cacNut }) {
     const i = tenBuoc.indexOf(d.buoc);
@@ -195,16 +195,17 @@ export function manViet(goc, { nd, y, kqCau, thoat, xong }) {
       const gui = async (coAnh) => {
         if (dangNop) return;
         dangNop = nutNop.disabled = true;
-        const hong = (loi) => { dangNop = nutNop.disabled = false; bao1.textContent = loi; veAnh(); };
+        const hong = (loi) => { dangChep = dangNop = nutNop.disabled = false; if (roi) return; bao1.textContent = loi; veAnh(); };
         // Đang xử lý ảnh thì đợi, kể cả lượt chụp thêm lúc đang đợi. Em rời màn rồi thì thôi, bài dở còn đó
         let loiAnh = '';
         while (choAnh) loiAnh = await choAnh;
         if (roi) return;
         if (coAnh && loiAnh) return hong(loiAnh);
+        dangChep = true;
         const co = coAnh || anh.length > 0;      // bấm nộp không ảnh lúc ảnh còn đang xử lý, nay ảnh đã xong thì nộp kèm luôn
         for (const [i, a] of anh.entries()) if (!a.s && !(a.s = await docAnh(a.k).catch(() => ''))) return hong(`Máy chưa mở được ảnh trang ${i + 1}. Em chờ một lát rồi nộp lại, hoặc bỏ trang ấy và chụp lại.`);
         try { await nop({ y: ma, de: d.de, phe: d.phe, li: d.li, ...(d.lai ? { lai: d.lai } : {}) }, co ? anh.map((a) => a.s) : []); } catch (x) { return hong(x.message === HET_CHO ? 'Máy hết chỗ nên chưa nộp được. Em đừng tắt app, gọi bố mẹ xoá bớt ảnh, video trên iPad rồi nộp lại nhé.' : 'Máy chưa lưu được ảnh. Em thử chụp lại, hoặc nộp không có ảnh.'); }
-        xong(d, co);
+        xong(d, co, roi);
       };
       const khong = h('button.nut-chu', { type: 'button', onclick: () => hopHoi('Không chụp được ảnh?', 'Không sao, em cứ nộp. Rồi em đưa vở cho bố mẹ xem trực tiếp nhé.', [[anh.length ? 'Chụp tiếp' : 'Chụp lại', null, true], ['Nộp không có ảnh', () => gui(false)]]) }, 'Không chụp được');
       const them = () => h('div.hang-nut', {}, h('button.nut.lon', { type: 'button', onclick: () => mayAnh.click() }, hinh('anh'), 'Chụp trang vở'), phu('Chọn ảnh có sẵn', () => coSan.click()));

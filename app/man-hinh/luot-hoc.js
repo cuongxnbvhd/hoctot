@@ -197,8 +197,9 @@ export async function manHoc(goc, { loai, idChang, idY }) {
 
   // Ý có phần viết vở: viết xong, nộp bài rồi mới tính là học xong ý này. Đang viết dở thì lần sau vào thẳng đây
   function vietVo(kqCau) {
-    giang = manViet(goc, { nd, y, kqCau, thoat: veNha, xong: (d, coAnh) => {
+    giang = manViet(goc, { nd, y, kqCau, thoat: veNha, xong: (d, coAnh, roi) => {
       giang = null; ghiXongY();
+      if (roi) return;
       const c = d.kq;
       manKetQua(goc, { metDau: c.metDau, tieuDe: `Em ${y.viet.toan ? 'làm' : 'viết'} xong bài rồi`, loiNhan: coAnh ? 'Bài đã nộp. Bố mẹ xem xong, lời nhận xét sẽ hiện ngay ở bản đồ.' : 'Em đưa vở cho bố mẹ xem nhé. Lời nhận xét sẽ hiện ngay ở bản đồ.',
         dung: c.cau ? [c.dung, c.cau, 'đúng ngay lần đầu'] : null, xemLai: c.sai, nut: h('button.nut.lon', { type: 'button', onclick: veNha }, 'Về bản đồ') });

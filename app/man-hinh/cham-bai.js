@@ -50,10 +50,11 @@ export function khungAnh(b) {
   async function veAnh() {
     if (!b.anh) return khung.replaceChildren(h('p', {}, 'Bài này không có ảnh. Con viết trong vở, bố mẹ mở vở ra xem nhé.'));
     khung.replaceChildren(h('p.phu', { role: 'status' }, 'Đang mở ảnh trang vở…'));
-    let a = null, vi = '';
-    const cac = [];
-    try { for (let i = 0; i < soTrang(b); i++) { a = await layAnh(b, i); if (!a) break; cac.push(a); } } catch (e) { a = null; vi = e.message; }
-    if (a && cac.length > 1) khung.replaceChildren(h('div.hang-anh', {}, cac.map((s, i) => h('button', { type: 'button', 'aria-label': `Phóng to trang ${i + 1}`, onclick: () => moAnh(s) }, h('img', { src: s, alt: `Trang ${i + 1}` })))), h('p.phu', {}, `${cac.length} trang. Chạm vào trang nào để xem to.`));
+    let vi = '';
+    const cac = [], thieu = [];      // trang nào chưa mở được thì nói, vẫn hiện các trang còn lại
+    for (let i = 0; i < soTrang(b); i++) try { const s = await layAnh(b, i); if (s) cac.push(s); else thieu.push(i + 1); } catch (e) { thieu.push(i + 1); vi = e.message; }
+    const a = cac[0];
+    if (soTrang(b) > 1 && a) khung.replaceChildren(h('div.hang-anh', {}, cac.map((s, i) => h('button', { type: 'button', 'aria-label': `Phóng to trang ${i + 1}`, onclick: () => moAnh(s) }, h('img', { src: s, alt: `Trang ${i + 1}` })))), h('p.phu', {}, thieu.length ? `Trang ${thieu.join(', ')} chưa mở được. Bố mẹ xem trong vở của con, hoặc lát nữa thử lại.` : `${cac.length} trang. Chạm vào trang nào để xem to.`), thieu.length ? h('button.nut-phu', { type: 'button', onclick: veAnh }, 'Thử lại') : '');
     else if (a) khung.replaceChildren(h('button.anh-vo', { type: 'button', 'aria-label': 'Phóng to trang vở', onclick: () => moAnh(a) }, h('img', { src: a, alt: 'Trang vở của con' })), h('p.phu', {}, 'Chạm vào ảnh để xem to.'));
     else khung.replaceChildren(h('p', {}, `Chưa mở được ảnh. ${b.gui || !xa ? vi : 'iPad của con chưa gửi ảnh lên, có thể đang mất mạng.'}`), h('button.nut-phu', { type: 'button', onclick: veAnh }, 'Thử lại'));
   }

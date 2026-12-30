@@ -91,9 +91,10 @@ export async function viecTiep(m) {
   if (cd) { const y = (await taiChang(cd.id)).y.find((k) => k.id === dang.y.split('/')[1]); if (y) return { loai: 'y', chang: cd, y, ten: `${y.viet.toan ? 'Làm' : 'Viết'} tiếp bài đang dở`, phut: 8, viec: 'Làm tiếp từ chỗ vừa nghỉ' }; }
   const lai = kho().viet.bai.find((b) => b.nx && b.nx.lai && b.xem !== 'xong' && m.chang.some((c) => c.id === b.y.split('/')[0]));
   if (lai) { const [id, k] = lai.y.split('/'), chang = m.chang.find((c) => c.id === id), y = (await taiChang(id)).y.find((x) => x.id === k); if (y) return { loai: 'y', chang, y, lai, ten: `${y.viet.toan ? 'Làm' : 'Viết'} lại bài bố mẹ dặn`, phut: 10, viec: y.viet.de[lai.de].hoi.replace(/[.?]$/, '') }; }
+  const thi = (ten) => ({ loai: 'thi', mach: m, ten, phut: THI.phut }), t = diemThi(m);
+  if (m.thi && baiDo(m.id)) return thi('Làm tiếp bài thi');
   const kt2 = cacKt.find((k) => cuaKt(k).buoi), kt1 = cacKt.find((k) => moKt(k) && !cuaKt(k).lan);
   if (kt2) { const { buoi, phan } = await taiChang(kt2.id), so = phan[phan.length - 1].bai.length; return viecKt(kt2, 'Làm phần tự luận', `${so} bài viết vào vở`, buoi[1]); }
-  if (kt1) return viecKt(kt1, kt1.ten, 'Bốn phần, thang điểm 10', kt1.phut);
   for (const c of m.chang) {
     const t = tinhTrang(c.id);
     if (t.sao > 0) continue;
@@ -104,9 +105,8 @@ export async function viecTiep(m) {
     if (y) return { loai: 'y', chang: c, y, ten: y.ten, phut: !y.viet ? 12 : (phanCua(y.viet) || []).length > 1 ? 40 : 20, viec: y.viet ? 'Nghe giảng, viết vở' : 'Nghe giảng, làm bài' };
     return { loai: 'thu-thach', chang: c, ten: 'Thử thách lên đỉnh chặng', phut: 8 };
   }
-  const thi = (ten) => ({ loai: 'thi', mach: m, ten, phut: THI.phut }), t = diemThi(m);
-  if (m.thi && baiDo(m.id)) return thi('Làm tiếp bài thi');
   if (m.thi && !t) return thi('Bài thi lên đỉnh núi');
+  if (kt1) return viecKt(kt1, kt1.ten, 'Bốn phần, thang điểm 10', kt1.phut);      // xong cả chặng lẫn bài thi của núi đang leo mới mời
   const c = m.chang.find((x) => tinhTrang(x.id).sao < 3);
   if (c) return { loai: 'thu-thach', chang: c, ten: 'Thử thách lấy đủ 3 sao', phut: 8 };
   return m.thi && t.cao < 10 ? thi('Thi lại lấy điểm 10') : null;

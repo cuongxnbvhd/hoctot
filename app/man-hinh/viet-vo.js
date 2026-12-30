@@ -8,7 +8,7 @@ import { saoLa } from '../nhan-vat.js';
 import { dangXem, kho, luu } from '../kho.js';
 import { bao } from '../giong-noi.js';
 import { veHinh } from '../hinh-ve.js';
-import { anhTrongMay, cat, khoaDo, nop, thuAnh, xoaAnh } from '../bai-viet.js';
+import { HET_CHO, catTrang, docAnh, khoaDo, luotCat, nop, xoaAnh } from '../bai-viet.js';
 import { phanCua } from '../hoc-lieu.js';
 import { chuBai } from './bai-doc.js';
 import { moAnh } from './nhan-xet.js';
@@ -38,7 +38,7 @@ export function manViet(goc, { nd, y, kqCau, thoat, xong }) {
   moBai(ma, v, kqCau);
   const dai = !!phanCua(v), BC = v.toan ? BUOC_TOAN : dai ? BUOC_DAI : BUOC, tenBuoc = Object.keys(BC);
   const d = kho().viet.do, de = () => v.de[d.de], phe = () => de().phe[d.phe], li = () => phe().li[d.li], phan = () => phanCua(v, de());
-  let luc = 0, nhac, chan;
+  let luc = 0, nhac, chan, roi = false;      // roi: em đã rời màn, đừng vẽ gì nữa
   luu();
 
   const di = (buoc) => { d.buoc = buoc; luu(); ve(); };
@@ -168,26 +168,50 @@ export function manViet(goc, { nd, y, kqCau, thoat, xong }) {
       })] });
     },
     async chup() {
-      const anh = []; for (const k of khoaDo(d)) { const s = await anhTrongMay(k); if (s) anh.push({ k, s }); }
+      if (luotCat.nay) { man('Đang cất nốt ảnh trang vở…', null, { cacNut: [] }); await luotCat.nay; }
+      // Kho ảnh lỗi một lúc thì vẫn giữ mã trang (s: ''), lúc nộp đọc lại. Trang không còn trong máy thì mới bỏ
+      const anh = []; for (const k of khoaDo(d)) { const s = await docAnh(k).catch(() => ''); if (s !== undefined) anh.push({ k, s }); }
+      if (roi) return;
       const toiDa = dai ? TRANG : 1;
-      const bao1 = h('p.phu', { role: 'status' });
+      const bao1 = h('p.phu', { role: 'status' }, anh.some((a) => !a.s) ? 'Có trang máy chưa mở ra được, nhưng ảnh vẫn còn. Em cứ làm tiếp.' : '');
+      let choAnh = null, dangNop = false;
       const nhanAnh = async (e) => {
         const f = e.target.files[0]; e.target.value = '';
         if (!f) return;
         bao1.textContent = 'Đang xử lý ảnh…';
-        try { const a = { k: `do/${ma}/${Date.now()}`, s: await thuAnh(f) }; if (!dangXem()) await cat(a.k, a.s); anh.push(a); giu(); bao1.textContent = ''; } catch (x) { bao1.textContent = `${x.message || 'Chưa lưu được ảnh.'} Em chụp lại nhé.`; }
-        veAnh();
+        const truoc = choAnh, nay = (async () => {
+          const loi = truoc ? await truoc : '';
+          if (anh.length >= toiDa) return dai ? `Đủ ${toiDa} trang rồi nên ảnh vừa chụp chưa được lấy.` : 'App giữ ảnh chụp trước. Muốn đổi thì em bấm Chụp lại.';
+          try { anh.push(await catTrang(`do/${ma}/${Date.now()}-${anh.length}`, f)); giu(); return loi; } catch (x) { return `${x.message || 'Chưa lưu được ảnh.'} Em chụp lại nhé.`; }
+        })();
+        choAnh = luotCat.nay = nay; const loi = await nay;
+        if (choAnh !== nay) return;      // còn lượt chụp sau, đợi xong rồi vẽ lại một thể
+        choAnh = luotCat.nay = null;
+        if (!roi && !dangNop) { bao1.textContent = loi; veAnh(); }
       };
       const giu = () => { if (!dangXem()) { d.anh = anh.map((a) => a.k); luu(); } }, bo = (a) => { anh.splice(anh.indexOf(a), 1); giu(); xoaAnh(a.k); veAnh(); };
       const mayAnh = h('input', { type: 'file', accept: 'image/*', capture: 'environment', hidden: true, onchange: nhanAnh }), coSan = h('input', { type: 'file', accept: 'image/*', hidden: true, onchange: nhanAnh });
       const nutNop = nut('Nộp bài', () => gui(true));
-      const gui = async (coAnh) => { nutNop.disabled = true; try { await nop({ y: ma, de: d.de, phe: d.phe, li: d.li, ...(d.lai ? { lai: d.lai } : {}) }, coAnh ? anh.map((a) => a.s) : []); xong(d, coAnh); } catch (x) { nutNop.disabled = false; bao1.textContent = 'Máy chưa lưu được ảnh. Em thử chụp lại, hoặc nộp không có ảnh.'; } };
+      const gui = async (coAnh) => {
+        if (dangNop) return;
+        dangNop = nutNop.disabled = true;
+        const hong = (loi) => { dangNop = nutNop.disabled = false; bao1.textContent = loi; veAnh(); };
+        // Đang xử lý ảnh thì đợi, kể cả lượt chụp thêm lúc đang đợi. Em rời màn rồi thì thôi, bài dở còn đó
+        let loiAnh = '';
+        while (choAnh) loiAnh = await choAnh;
+        if (roi) return;
+        if (coAnh && loiAnh) return hong(loiAnh);
+        const co = coAnh || anh.length > 0;      // bấm nộp không ảnh lúc ảnh còn đang xử lý, nay ảnh đã xong thì nộp kèm luôn
+        for (const [i, a] of anh.entries()) if (!a.s && !(a.s = await docAnh(a.k).catch(() => ''))) return hong(`Máy chưa mở được ảnh trang ${i + 1}. Em chờ một lát rồi nộp lại, hoặc bỏ trang ấy và chụp lại.`);
+        try { await nop({ y: ma, de: d.de, phe: d.phe, li: d.li, ...(d.lai ? { lai: d.lai } : {}) }, co ? anh.map((a) => a.s) : []); } catch (x) { return hong(x.message === HET_CHO ? 'Máy hết chỗ nên chưa nộp được. Em đừng tắt app, gọi bố mẹ xoá bớt ảnh, video trên iPad rồi nộp lại nhé.' : 'Máy chưa lưu được ảnh. Em thử chụp lại, hoặc nộp không có ảnh.'); }
+        xong(d, co);
+      };
       const khong = h('button.nut-chu', { type: 'button', onclick: () => hopHoi('Không chụp được ảnh?', 'Không sao, em cứ nộp. Rồi em đưa vở cho bố mẹ xem trực tiếp nhé.', [[anh.length ? 'Chụp tiếp' : 'Chụp lại', null, true], ['Nộp không có ảnh', () => gui(false)]]) }, 'Không chụp được');
       const them = () => h('div.hang-nut', {}, h('button.nut.lon', { type: 'button', onclick: () => mayAnh.click() }, hinh('anh'), 'Chụp trang vở'), phu('Chọn ảnh có sẵn', () => coSan.click()));
       const veAnh = () => (dai && anh.length
-        ? man(anh.length < toiDa ? 'Đủ các trang chưa? Đủ rồi thì em nộp nhé.' : 'Đủ sáu trang rồi, em nộp nhé.', h('div.chup-vo', {}, h('div.cac-trang', {}, anh.map((a, i) => h('figure', {}, h('img.anh-vo', { src: a.s, alt: `Trang ${i + 1}`, onclick: () => moAnh(a.s) }), h('button.nut-tron.bo', { type: 'button', 'aria-label': `Bỏ trang ${i + 1}`, onclick: () => bo(a) }, hinh('dong')), h('figcaption', {}, `Trang ${i + 1}`))),
-          anh.length < toiDa ? h('figure', {}, h('button.them', { type: 'button', onclick: () => mayAnh.click() }, hinh('anh'), `Chụp trang ${anh.length + 1}`), h('button.nut-chu', { type: 'button', onclick: () => coSan.click() }, 'Chọn ảnh có sẵn')) : null), bao1, mayAnh, coSan), { dang: 'mung', dong: de().hoi, cacNut: [h('span.day'), nutNop] })
-        : anh.length ? man('Ảnh có rõ chữ, đủ cả bài chưa? Được rồi thì em nộp nhé.', h('div.chup-vo', {}, h('img.anh-vo', { src: anh[0].s, alt: 'Ảnh trang vở của em' }), bao1), { dang: 'mung', dong: de().hoi, cacNut: [phu('Chụp lại', () => bo(anh[0]), 'anh'), h('span.day'), nutNop] })
+        ? man(anh.length < toiDa ? 'Đủ các trang chưa? Đủ rồi thì em nộp nhé.' : 'Đủ sáu trang rồi, em nộp nhé.', h('div.chup-vo', {}, bao1, h('div.cac-trang', {}, anh.map((a, i) => h('figure', {}, h('img.anh-vo', { src: a.s, alt: a.s ? `Trang ${i + 1}` : 'Chưa mở', onclick: () => a.s && moAnh(a.s) }), h('button.nut-tron.bo', { type: 'button', 'aria-label': `Bỏ trang ${i + 1}`, onclick: () => bo(a) }, hinh('dong')), h('figcaption', {}, `Trang ${i + 1}`))),
+          anh.length < toiDa ? h('figure', {}, h('button.them', { type: 'button', onclick: () => mayAnh.click() }, hinh('anh'), `Chụp trang ${anh.length + 1}`), h('button.nut-chu', { type: 'button', onclick: () => coSan.click() }, 'Chọn ảnh có sẵn')) : null), mayAnh, coSan), { dang: 'mung', dong: de().hoi, cacNut: [h('span.day'), nutNop] })
+        : anh.length ? man('Ảnh có rõ chữ, đủ cả bài chưa? Được rồi thì em nộp nhé.', h('div.chup-vo', {}, bao1, h('img.anh-vo', { src: anh[0].s, alt: 'Ảnh trang vở của em' })), { dang: 'mung', dong: de().hoi, cacNut: [phu('Chụp lại', () => bo(anh[0]), 'anh'), h('span.day'), nutNop] })
         : man(dai ? 'Giờ em chụp từng trang vở để bố mẹ xem.' : 'Giờ em chụp trang vở để bố mẹ xem.', h('div.chup-vo', {}, h('ul.ghi-nho', {}, ['Để vở ở chỗ sáng, đừng để bóng tay che chữ.', dai ? 'Mỗi trang chụp một ảnh, lần lượt từ trang đầu.' : 'Cầm máy thẳng phía trên trang vở, thấy đủ cả bài.', ...(dai && d.tiep ? ['Chụp cả trang em viết hôm trước cho đủ bài.'] : [])].map((t) => h('li', {}, t))), bao1,
           them(), mayAnh, coSan), { dang: 'mung', dong: de().hoi, cacNut: [khong] }));
       veAnh();
@@ -206,5 +230,5 @@ export function manViet(goc, { nd, y, kqCau, thoat, xong }) {
   const ve = () => buoc[d.buoc]();
   ve();
   // Lúc em cúi xuống viết vở thì màn hình không có ai chạm, vẫn tính là đang học, tối đa 20 phút
-  return { dung() { luc = 0; }, dangViet: () => luc > 0 && Date.now() - luc < 1200000 };
+  return { dung() { luc = 0; roi = true; }, dangViet: () => luc > 0 && Date.now() - luc < 1200000 };
 }

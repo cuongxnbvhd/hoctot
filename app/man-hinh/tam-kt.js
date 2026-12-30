@@ -46,9 +46,9 @@ export function theKt(k, chon) {
 export async function moTamKt(k) {
   const [xong, n] = demKt(k), f = await taiChang(k.id), d = diemKt(k), kt = cuaKt(k);
   if (ktDo(k.id)) { location.hash = `#/hoc/kt/${k.id}`; return; }
-  if (!moKt(k)) {
-    const m = nuiCuaKt(k).find(chuaQua), xem = dangXem();
-    hopHoi('Bài kiểm tra chưa mở', xem ? `Con đã qua ${xong} trên ${n} chặng. Qua đủ thì bài tự mở. Bố mẹ vẫn xem trước được một đề.` : `Em đã qua ${xong} trên ${n} chặng. Qua đủ ${n} chặng thì bài mở ra. Núi còn chặng chưa qua là ${m ? m.ten : ''}.`, [['Đóng', null, xem], ...(xem ? [['Xem trước', () => chonCach(k, f)]] : [])]);
+  if (!moKt(k) && !kt.buoi) {      // đã làm buổi đầu thì làm nốt được, dù sau đó núi có thêm chặng mới
+    const con = nuiCuaKt(k).filter(chuaQua).map((m) => m.ten), xem = dangXem();
+    hopHoi('Bài kiểm tra chưa mở', xem ? `Con đã qua ${xong} trên ${n} chặng. Qua đủ thì bài tự mở. Bố mẹ vẫn xem trước được một đề.` : `Em đã qua ${xong} trên ${n} chặng. Qua đủ ${n} chặng thì bài mở ra. ${con.length > 1 ? 'Các núi' : 'Núi'} còn chặng chưa qua: ${con.join('; ')}.`, [['Đóng', null, xem], ...(xem ? [['Xem trước', () => chonCach(k, f)]] : [])]);
     return;
   }
   if (kt.buoi) tamBuoiSau(k, f, d, kt); else if (d.may) tamThiLai(k, f, d, kt); else chonCach(k, f);
@@ -70,11 +70,13 @@ export function chonCach(k, f) {
     h('p.phu', {}, 'Chuẩn bị sẵn giấy nháp, vở, bút, thước, compa và máy tính cầm tay. Bấm chọn là đồng hồ chạy ngay, thoát ra ngoài đồng hồ vẫn chạy.')]);
 }
 
+// Bố mẹ chấm tự luận rồi thì lúc nào cũng mở lại được lời dặn và bài giải mẫu
+const xemTl = (d) => (d.bai ? h('button.nut-chu', { type: 'button', onclick: () => moNhanXet(d.bai, true) }, 'Xem lại tự luận') : null);
 // Đã làm buổi đầu, còn phần tự luận
 function tamBuoiSau(k, f, d, kt) {
   const vo = phanVo(f), so = phanMay(f).reduce((t, p) => t + soCau(p), 0), hang = (lop, icon, ten, phu, diem) => h('li' + lop, {}, h('span.o-y' + lop, {}, hinh(icon)), h('span', {}, h('b', {}, ten), h('span.phu', {}, phu)), h('b', {}, diem));
   moTam(k, 'Buổi thứ hai', (dong) => [
-    h('ul.hai-buoi', {}, hang('.xong', 'tich', `Buổi 1: ${so} câu trên máy`, `Nộp ngày ${chuNgay(kt.buoi)}`, `${chuDiem(kt.vua.diem)} / ${chuDiem(tongMay(f))}`), hang('', 'but', `Buổi 2: ${vo.bai.length} bài tự luận`, `Viết vào vở, ${f.buoi[1]} phút`, `… / ${chuDiem(diemToiDa(vo))}`)),
+    h('ul.hai-buoi', {}, hang('.xong', 'tich', `Buổi 1: ${so} câu trên máy`, `Nộp ngày ${chuNgay(kt.buoi)}`, `${chuDiem(kt.vua.diem)} / ${chuDiem(tongMay(f))}`), hang('', 'but', `Buổi 2: ${vo.bai.length} bài tự luận`, `Viết vào vở, ${f.buoi[1]} phút`, `… / ${chuDiem(diemToiDa(vo))}`)), xemTl(d),
     h('p', {}, 'Chuẩn bị sẵn vở, bút, thước, compa và máy tính cầm tay. Hết giờ app chỉ nhắc, em vẫn làm nốt được.'),
     // Làm lại cả bài mà đổi ý thì bỏ được buổi 2, điểm tự luận lần trước vẫn giữ
     h('footer', {}, d.tong === null ? null : h('button.nut-chu', { type: 'button', onclick: () => { dong(); delete kho().kt[k.id].buoi; luu(); moTamKt(k); } }, 'Bỏ buổi 2, giữ điểm cũ'), d.tong === null ? null : h('span.day'), h('button.nut.vien', { type: 'button', onclick: dong }, 'Để sau'), h('button.nut', { type: 'button', onclick: () => { dong(); di(k, 'vo'); } }, 'Vào làm, tính giờ'))]);
@@ -83,7 +85,7 @@ function tamThiLai(k, f, d, kt) {
   const so = phanMay(f).reduce((t, p) => t + soCau(p), 0), cuoi = kt.ds[kt.ds.length - 1];
   moTam(k, `Em đã thi ${kt.lan} lần, lần gần nhất ngày ${chuNgay(cuoi.ngay)}`, (dong) => [
     h('div.diem-kt', {}, h('p.diem-thi', {}, h('b', {}, chuDiem(d.tong === null ? d.may.diem : d.tong)), h('span', {}, `trên ${d.tong === null ? chuDiem(tongMay(f)) : 10} điểm`))),
-    bangDiem(f, d.may.ct, d.tl === null ? ['bố mẹ chưa chấm', null] : ['bố mẹ đã chấm', d.tl]),
+    bangDiem(f, d.may.ct, d.tl === null ? ['bố mẹ chưa chấm', null] : ['bố mẹ đã chấm', d.tl]), xemTl(d),
     h('p', {}, h('b', {}, 'Thi lại thì gặp đề khác. '), 'Điểm cả bài lấy lần máy chấm cao nhất, cộng điểm tự luận bố mẹ đã chấm. Làm lại thấp hơn cũng không mất điểm cũ.'),
     h('footer', {}, h('button.nut-chu', { type: 'button', onclick: () => { dong(); chonCach(k, f); } }, 'Làm lại cả tự luận'), h('span.day'), h('button.nut', { type: 'button', onclick: () => { dong(); di(k, 'lai'); } }, `Thi lại ${so} câu trên máy`))]);
 }
@@ -109,18 +111,19 @@ const LOAI = [
   [5, 'Em đã đạt!', 'Nền đã có rồi, ôn lại những câu sai rồi thi lại nhé.'], [0, 'Lần này chưa đạt.', 'Bài kiểm tra chỉ cho em biết cần ôn phần nào. Ôn xong mình thi lại nhé.'],
 ];
 // Vừa nộp xong:  vua: điểm lần này của phần máy chấm;  vo: vừa nộp tự luận;  truoc: kết quả các lần trước.   Không có gì vừa nộp thì là lúc bố mẹ chấm xong
-export function manDiem(goc, k, f, { metDau = kho().met, truoc = {}, vua = null, vo = false, tuDong = false, matAnh = false, xemLai = null } = {}) {
+export function manDiem(goc, k, f, { metDau = kho().met, truoc = {}, vua = null, vo = false, tuDong = false, matTrang = false, xemLai = null } = {}) {
   const d = diemKt(k), kt = cuaKt(k), veNha = () => { location.hash = '#/'; }, moi = !!vua || vo, may = vua || d.may, tMay = tongMay(f), con = chuDiem(cong([10, -tMay])), du = !moi && d.tong !== null;
   const nhan = (lop, icon, chu1) => h('span.doi-diem' + lop, {}, icon, chu1), loai = du && LOAI.find(([x]) => d.tong >= x);
   const the = du ? nhan('.du', hinh('tich'), 'Đã đủ điểm cả bài') : kt.buoi && d.tong === null ? nhan('', dongHo(), `Còn ${con} điểm ở buổi sau`) : d.cho && d.tong === null ? nhan('', dongHo(), `Còn ${con} điểm đợi bố mẹ`) : d.tong !== null ? nhan('.du', hinh('tich'), `Cả bài${kt.buoi || d.cho ? ' đang giữ' : ''}: ${chuDiem(d.tong)} điểm`) : null;
   const tl = du || (!kt.buoi && !d.cho && d.tl !== null) ? ['bố mẹ đã chấm', d.tl] : [kt.buoi ? 'làm ở buổi sau' : 'bố mẹ chưa chấm', null];
   // Bố mẹ vừa chấm bài nào thì đọc lời của bài ấy, dù điểm cả bài vẫn lấy lần tự luận cao nhất
-  const bai = du && (kho().viet.bai.filter((b) => b.y === `${k.id}/tl` && nhanXet(b) && !b.xem).pop() || d.bai), nx = du && nhanXet(bai), thap = du && nx.diem < d.tl ? `Lần này phần tự luận được ${chuDiem(nx.diem)} điểm, app giữ lần cao hơn là ${chuDiem(d.tl)} điểm. ` : '', cao = vua && truoc.may && vua.diem > truoc.may.diem;
+  const bai = du && (kho().viet.bai.filter((b) => b.y === `${k.id}/tl` && nhanXet(b) && !b.xem).pop() || d.bai), nx = du && nhanXet(bai), thap = du && nx.diem < d.tl ? `Lần này phần tự luận được ${chuDiem(nx.diem)} điểm, app giữ lần cao hơn là ${chuDiem(d.tl)} điểm. ` : '', cao = vua && truoc.may && vua.diem > truoc.may.diem, yeu = vua && !cao && vua.diem < tMay / 2;
   if (du) { bai.xem = 'xong'; luu(); }
   manKetQua(goc, { metDau, vui: du && d.tong >= 5, dung: null, xemLai: [], gon: true,
     dau: h('div.diem-kt', {}, h('p.diem-thi', {}, h('b', {}, chuDiem(du ? d.tong : may.diem)), h('span', {}, `trên ${du ? 10 : chuDiem(tMay)} điểm`)), the),
-    tieuDe: du ? `Bố mẹ chấm xong rồi. ${loai[1]}` : tuDong ? 'Hết giờ, app nộp bài giúp em rồi' : cao ? 'Cao hơn lần trước rồi!' : 'Nộp bài xong rồi, giỏi lắm!',
-    loiNhan: matAnh ? 'Ảnh trang vở chưa lưu được vì máy hết chỗ. Em đưa vở cho bố mẹ xem trực tiếp nhé.' : du ? thap + (nx.loi ? `Bố mẹ dặn: ${nx.loi}` : loai[2]) : kt.buoi ? 'Đây mới là điểm phần máy chấm. Hôm nào sẵn vở bút thì em làm nốt phần tự luận nhé.' : d.cho ? 'Đây mới là điểm phần máy chấm. Bố mẹ chấm xong phần tự luận thì điểm cả bài hiện ở đây.' : 'Điểm cả bài lấy lần máy chấm cao nhất, cộng điểm tự luận bố mẹ đã chấm.',
+    // Điểm thấp thì không khen giỏi, chỉ động viên
+    tieuDe: du ? `Bố mẹ chấm xong rồi. ${loai[1]}` : tuDong ? 'Hết giờ, app nộp bài giúp em rồi' : cao ? 'Cao hơn lần trước rồi!' : yeu ? 'Nộp bài xong rồi!' : 'Nộp bài xong rồi, giỏi lắm!',
+    loiNhan: (matTrang ? 'Có trang vở chưa cất được, em đưa vở cho bố mẹ xem trực tiếp nhé. ' : '') + (yeu ? 'Câu nào chưa làm được thì mình ôn lại rồi thi lại nhé. ' : '') + (du ? thap + (nx.loi ? `Bố mẹ dặn: ${nx.loi}` : loai[2]) : kt.buoi ? 'Đây mới là điểm phần máy chấm. Hôm nào sẵn vở bút thì em làm nốt phần tự luận nhé.' : d.cho ? 'Đây mới là điểm phần máy chấm. Bố mẹ chấm xong phần tự luận thì điểm cả bài hiện ở đây.' : 'Điểm cả bài lấy lần máy chấm cao nhất, cộng điểm tự luận bố mẹ đã chấm.'),
     moi: bangDiem(f, may.ct, tl),
     nut: [xemLai ? h('button.nut.lon', { type: 'button', onclick: xemLai }, 'Xem lại bài') : du ? h('button.nut.lon', { type: 'button', onclick: () => moNhanXet(bai, true) }, 'Xem lại bài') : null, h('button.nut.lon' + (xemLai || du ? '.vien' : ''), { type: 'button', onclick: veNha }, 'Về bản đồ')] });
 }

@@ -5,14 +5,14 @@ import { dangXem, kho } from '../kho.js';
 import { cachDay } from '../dong-bo.js';
 import { chuDiem, cuaKt } from '../hoc-lieu.js';
 import { cong, diemVo } from '../de-kiem-tra.js';
-import { baiCho, guiNhanXet, soanLoi } from '../bai-viet.js';
+import { baiCho, guiNhanXet, nhanXet, soanLoi } from '../bai-viet.js';
 import { baiGiai } from './nhan-xet.js';
 import { chonMot, khungAnh } from './cham-bai.js';
 
 const LUA = [['Đạt', true], ['Một nửa', 0.5], ['Chưa', false]];
 
 export function manChamKt(goc, b, { kt, viet }, veLai, chamTiep, vuaXong) {
-  const { muc, bai } = viet, dat = muc.map(() => null), xa = dangXem(), con = baiCho().length, { may } = cuaKt(kt), tren = cong(bai.map((x) => x.diem));
+  const { muc, bai } = viet, dat = muc.map(() => null), xa = dangXem(), con = baiCho().length, { may } = cuaKt(kt), cu = Math.max(-1, ...kho().viet.bai.filter((x) => x.y === b.y && x.id !== b.id && nhanXet(x)).map((x) => nhanXet(x).diem)), tren = cong(bai.map((x) => x.diem));
   let tuSua = false, dang = 0;
   const loi = h('textarea', { id: 'loi-nx', rows: '3', oninput: () => { tuSua = true; } }), bao = h('p.bao-loi-dn', { role: 'alert' }), nutGui = h('button.nut.lon', { type: 'button', onclick: gui });
   const oDiem = h('b'), dongTong = h('p.phu', { role: 'status' }), the = h('div.chon-mon.chon-bai'), khung = h('div.mot-bai');
@@ -22,7 +22,7 @@ export function manChamKt(goc, b, { kt, viet }, veLai, chamTiep, vuaXong) {
   function doi() {
     const tung = diemVo(viet, dat), tong = cong(tung), thieu = dat.filter((x) => x === null).length;
     oDiem.textContent = `${chuDiem(tong)} / ${chuDiem(tren)}`;
-    dongTong.textContent = may ? `Máy đã chấm ${chuDiem(may.diem)} trên ${chuDiem(cong([10, -tren]))}. Cả bài đang là ${chuDiem(cong([may.diem, tong]))} điểm.` : '';
+    dongTong.textContent = may ? `Máy đã chấm ${chuDiem(may.diem)} trên ${chuDiem(cong([10, -tren]))}. ${cu >= 0 && thieu ? `Lần trước phần tự luận được ${chuDiem(cu)} điểm. Lần này thấp hơn thì app giữ lần cao.` : cu > tong ? `Lần trước phần tự luận được ${chuDiem(cu)} điểm, app giữ lần cao hơn, cả bài vẫn là ${chuDiem(cong([may.diem, cu]))} điểm.` : `Cả bài đang là ${chuDiem(cong([may.diem, tong]))} điểm.`}` : '';
     the.replaceChildren(...bai.map((x, i) => h('button.nut-phu', { type: 'button', 'aria-pressed': String(i === dang), onclick: () => { dang = i; veMot(); } }, x.ten, h('small', {}, cua(i).some(([, j]) => dat[j] === null) ? 'chưa xong' : `${chuDiem(tung[i])} / ${chuDiem(x.diem)}`))));
     nutGui.disabled = !!thieu; nutGui.textContent = thieu ? `Còn ${thieu} mục chưa chấm` : xa ? 'Gửi cho con' : 'Lưu nhận xét';
     if (!tuSua) loi.value = dat.some((x) => x !== null) ? soanLoi(viet, dat, 1) : '';

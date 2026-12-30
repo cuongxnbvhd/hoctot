@@ -16,9 +16,10 @@ import { manDiemKt } from './man-hinh/tam-kt.js';
 import { manPhuHuynh } from './man-hinh/phu-huynh.js';
 
 const goc = document.getElementById('man');
-let dangMo = null;
+let dangMo = null, luotMo = 0;
 
 async function chuyen() {
+  const nay = ++luotMo;
   if (dangMo && dangMo.dung) dangMo.dung();
   dangMo = null;
   const [, man, ...ts] = location.hash.split('/');
@@ -31,9 +32,9 @@ async function chuyen() {
     } else if (man === 'dang-nhap' && coKho()) return manDangNhap(goc, chuyen);
     locNui();
     if (!kho().ten) return chao();
-    const treo = man !== 'hoc' && quaGio(!man);      // bài kiểm tra hết giờ lúc app đang tắt: nộp luôn
+    const treo = man !== 'hoc' && man !== 'phu-huynh' && quaGio(!man);      // bài kiểm tra hết giờ lúc app đang tắt: nộp luôn. Bố mẹ vẫn vào được trang của mình
     if (treo) { location.hash = `#/hoc/kt/${treo.id}`; return; }
-    if (man === 'hoc' && ts[0] === 'kt') dangMo = await manKt(goc, ts[1], ts[2]);
+    if (man === 'hoc' && ts[0] === 'kt') { const moi = await manKt(goc, ts[1], ts[2], () => nay === luotMo); if (nay === luotMo) dangMo = moi; }
     else if (man === 'hoc' && ts[0] === 'kt-diem') dangMo = await manDiemKt(goc, kiemTra.find((k) => k.id === ts[1]));
     else if (man === 'hoc') dangMo = await (ts[0] === 'thi' ? manThi(goc, ts[1]) : manHoc(goc, { loai: ts[0], idChang: ts[1], idY: ts[2] }));
     else if (man === 'phu-huynh') dangMo = manPhuHuynh(goc);

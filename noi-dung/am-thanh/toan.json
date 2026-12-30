@@ -1,6 +1,6 @@
 {
 "giong": "Hải Đăng",
-"nhip": 0.625,
+"nhip": 0.623,
 "loi": {
 "Bằng nhau chằn chặn! Ba phần tư với sáu phần tám, nhìn thì khác, mà hoá ra vẫn là từng ấy bánh.": {
 "f": "toan/54bd8271e8.mp3",
@@ -53991,6 +53991,481 @@
 [
 29,
 8.46
+]
+]
+},
+"Chào em! Toà nhà lớn hay có cửa xoay. Cánh cửa là hình chữ nhật, quay quanh cái trục đứng. Quay hết một vòng, em hình dung nó quét ra khối gì?": {
+"f": "toan/17a167a8ce.mp3",
+"d": 8.98,
+"m": [
+[
+9,
+2.61
+],
+[
+20,
+6.11
+]
+]
+},
+"Nó quét ra một hình trụ, thẳng và tròn đều như lon sữa. Cạnh nằm trên trục thì đứng yên, cạnh đối diện chạy vòng quanh thành mặt cong.": {
+"f": "toan/f7db75e5bc.mp3",
+"d": 7.08,
+"m": [
+[
+13,
+3.37
+]
+]
+},
+"Còn hai cạnh trên và dưới thì sao? Chúng quét ra hai hình tròn bằng nhau, một ở trên, một ở dưới. Đó là hai đáy của hình trụ.": {
+"f": "toan/77723a40b6.mp3",
+"d": 8.16,
+"m": [
+[
+8,
+2.12
+],
+[
+22,
+6.84
+]
+]
+},
+"Gọi tên cho quen nhé. Nét cam là bán kính đáy. Nét xanh là chiều cao, tức khoảng cách giữa hai đáy. Biết hai số này là biết hết hình trụ.": {
+"f": "toan/a80a967209.mp3",
+"d": 8.58,
+"m": [
+[
+5,
+1.68
+],
+[
+11,
+3.48
+],
+[
+22,
+6.86
+]
+]
+},
+"Một đoạn thẳng đứng trên mặt cong, nối hai đáy, gọi là đường sinh. Các đường sinh đều dài bằng nhau, và bằng luôn chiều cao.": {
+"f": "toan/2a3ad707ae.mp3",
+"d": 6.87,
+"m": [
+[
+14,
+4.03
+]
+]
+},
+"Lấy tấm bìa dài năm, rộng ba xăng ti mét, quay quanh cạnh dài. Cạnh nằm trên trục là chiều cao, vậy cao năm. Cạnh kia là bán kính, vậy bán kính ba.": {
+"f": "toan/e4b25dad39.mp3",
+"d": 8.02,
+"m": [
+[
+14,
+4.08
+],
+[
+24,
+6.77
+]
+]
+},
+"Đến lượt em. Vẫn tấm bìa ấy, bây giờ quay quanh cạnh ngắn ba xăng ti mét. Ta được hình trụ nào?": {
+"f": "toan/44aa1a2857.mp3",
+"d": 5.74,
+"m": [
+[
+3,
+1.29
+],
+[
+17,
+4.84
+]
+]
+},
+"Chính xác! Đổi trục là hai số đổi vai cho nhau, khối thành ra thấp và bè.": {
+"f": "toan/40798ec09b.mp3",
+"d": 4.4,
+"m": [
+[
+2,
+1.02
+]
+]
+},
+"Đúng rồi. Cứ tìm cạnh nằm trên trục trước, đó là chiều cao.": {
+"f": "toan/d7808ca7d8.mp3",
+"d": 3.22,
+"m": []
+},
+"Đấy là lúc quay quanh cạnh dài. Giờ cạnh ngắn mới nằm trên trục. Em chọn lại nhé.": {
+"f": "toan/9faa019b85.mp3",
+"d": 4.63,
+"m": [
+[
+7,
+1.93
+],
+[
+14,
+3.84
+]
+]
+},
+"Cạnh năm xăng ti mét đi từ trục ra tới mép, nên nó là bán kính hay đường kính? Em chọn lại nhé.": {
+"f": "toan/3561cffe11.mp3",
+"d": 5.46,
+"m": [
+[
+19,
+4.66
+]
+]
+},
+"Đáy là hình tròn, nên hai công thức của hình tròn mang sang dùng được ngay: chu vi là hai pi nhân bán kính, diện tích là pi nhân bán kính bình phương.": {
+"f": "toan/aacb8d455e.mp3",
+"d": 8.0,
+"m": []
+},
+"Lon sữa đặc có đường kính đáy tám xăng ti mét. Việc đầu tiên là chia đôi: bán kính bốn. Chu vi đáy tám pi, diện tích đáy mười sáu pi.": {
+"f": "toan/913bf55e26.mp3",
+"d": 8.44,
+"m": [
+[
+11,
+2.83
+],
+[
+20,
+5.48
+]
+]
+},
+"Cột đình to thế kia, làm sao đo bán kính? Lấy thước dây quấn quanh cột, được chu vi chín mươi xăng ti mét. Chia cho hai pi là ra bán kính.": {
+"f": "toan/4a0e3f4e1d.mp3",
+"d": 8.77,
+"m": [
+[
+10,
+3.3
+],
+[
+24,
+7.01
+]
+]
+},
+"Coi chừng khúc gỗ nằm ngang! Nó vẫn là hình trụ. Chiều cao là khoảng cách giữa hai đáy, chứ không phải độ cao tính từ mặt đất.": {
+"f": "toan/fc0ab1a257.mp3",
+"d": 6.69,
+"m": [
+[
+6,
+1.93
+],
+[
+11,
+3.57
+]
+]
+},
+"Thử với khúc gỗ này: dài hai mươi, đường kính đáy sáu xăng ti mét. Chiều cao của hình trụ ấy là bao nhiêu?": {
+"f": "toan/42a156d3c5.mp3",
+"d": 6.52,
+"m": [
+[
+15,
+4.98
+]
+]
+},
+"Tinh mắt lắm! Khối nằm hay đứng thì chiều cao vẫn nối hai đáy.": {
+"f": "toan/3e5774780f.mp3",
+"d": 3.32,
+"m": [
+[
+3,
+1.14
+]
+]
+},
+"Phải rồi, tìm hai đáy tròn trước rồi đo khoảng cách giữa chúng.": {
+"f": "toan/07ad80e026.mp3",
+"d": 3.11,
+"m": []
+},
+"Sáu là bề ngang của đáy tròn. Hai đáy cách nhau bao xa? Em chọn lại nhé.": {
+"f": "toan/e206a3c024.mp3",
+"d": 4.37,
+"m": [
+[
+7,
+1.99
+],
+[
+13,
+3.6
+]
+]
+},
+"Ba là bán kính đáy. Chiều cao phải nối từ đáy này sang đáy kia. Em chọn lại nhé.": {
+"f": "toan/14b6921632.mp3",
+"d": 4.66,
+"m": [
+[
+5,
+1.49
+],
+[
+15,
+3.82
+]
+]
+},
+"Vậy là gặp hình trụ nào em cũng làm hai việc: tìm hai đáy tròn, rồi ghi bán kính và chiều cao. Đề cho đường kính thì chia đôi ngay. Làm thử nào!": {
+"f": "toan/f2940990a5.mp3",
+"d": 8.5,
+"m": [
+[
+22,
+5.75
+],
+[
+30,
+7.8
+]
+]
+},
+"Chào em! Lấy một lon sữa, rạch nhãn giấy theo đường thẳng đứng, bóc ra rồi trải phẳng lên bàn. Miếng giấy ấy có hình gì?": {
+"f": "toan/7ea4720d24.mp3",
+"d": 7.15,
+"m": [
+[
+2,
+1.07
+],
+[
+20,
+6.03
+]
+]
+},
+"Một hình chữ nhật! Cạnh đứng của nó vốn chạy dọc theo lon, nên bằng chiều cao của lon.": {
+"f": "toan/bdc335654f.mp3",
+"d": 5.1,
+"m": [
+[
+4,
+1.24
+]
+]
+},
+"Thế còn cạnh nằm ngang? Nhớ lại lúc chưa bóc, cạnh ấy quấn vừa đúng một vòng quanh đáy lon. Vậy nó dài bằng gì?": {
+"f": "toan/1e89cca09f.mp3",
+"d": 6.34,
+"m": [
+[
+5,
+1.6
+],
+[
+20,
+5.31
+]
+]
+},
+"Bằng chu vi đáy, tức hai pi nhân bán kính. Nhân với chiều cao là ra diện tích miếng giấy. Đó chính là diện tích xung quanh của hình trụ.": {
+"f": "toan/cf53108485.mp3",
+"d": 7.22,
+"m": [
+[
+10,
+3.08
+],
+[
+20,
+5.49
+]
+]
+},
+"Tính cho lon này: bán kính đáy bốn, cao mười một xăng ti mét. Hai nhân bốn nhân mười một được tám mươi tám pi, khoảng hai trăm bảy mươi sáu phẩy năm.": {
+"f": "toan/7366405283.mp3",
+"d": 7.99,
+"m": [
+[
+14,
+4.0
+]
+]
+},
+"Em thử nhé. Hộp trà bán kính đáy năm, cao sáu xăng ti mét. Diện tích xung quanh là bao nhiêu, viết theo pi?": {
+"f": "toan/20cb76485b.mp3",
+"d": 6.35,
+"m": [
+[
+3,
+1.19
+],
+[
+14,
+4.39
+]
+]
+},
+"Gọn gàng! Chu vi đáy mười pi, nhân sáu là sáu mươi pi.": {
+"f": "toan/68822dd332.mp3",
+"d": 3.25,
+"m": [
+[
+2,
+1.0
+]
+]
+},
+"Đúng là phải có cả số hai, vì chu vi mới quấn trọn một vòng.": {
+"f": "toan/65934f8b7f.mp3",
+"d": 3.43,
+"m": []
+},
+"Em lấy năm nhân sáu thôi. Cạnh ngang của tờ nhãn là cả chu vi, còn thiếu một số nữa. Em chọn lại nhé.": {
+"f": "toan/b72c2180bb.mp3",
+"d": 6.3,
+"m": [
+[
+6,
+1.76
+],
+[
+20,
+5.49
+]
+]
+},
+"Em bình phương bán kính rồi. Bình phương là của diện tích hình tròn, ở đây cần chu vi. Em chọn lại nhé.": {
+"f": "toan/e7e9b48bd6.mp3",
+"d": 6.04,
+"m": [
+[
+6,
+1.79
+],
+[
+19,
+5.29
+]
+]
+},
+"Giờ muốn làm cả cái lon kín bằng sắt thì chừng ấy chưa đủ, còn hai miếng tròn ở hai đầu. Cộng thêm hai đáy, ta được diện tích toàn phần.": {
+"f": "toan/1a89bec62d.mp3",
+"d": 8.12,
+"m": [
+[
+21,
+5.54
+]
+]
+},
+"Vẫn cái lon lúc nãy. Hai đáy ba mươi hai pi, cộng tám mươi tám pi được một trăm hai mươi pi. Cứ giữ pi tới cuối cùng rồi mới bấm máy, làm tròn sớm là lệch đáp số.": {
+"f": "toan/e91424e584.mp3",
+"d": 9.47,
+"m": [
+[
+5,
+1.61
+],
+[
+22,
+5.64
+]
+]
+},
+"Khoan! Đừng thấy hình trụ là cộng hai đáy. Cái xô không nắp chỉ có một đáy. Ống nước thì hở cả hai đầu. Đọc đề, đếm đáy đã rồi mới tính.": {
+"f": "toan/37f59d14a1.mp3",
+"d": 8.16,
+"m": [
+[
+1,
+0.81
+],
+[
+9,
+2.8
+],
+[
+17,
+4.68
+],
+[
+24,
+6.65
+]
+]
+},
+"Bác thợ gò một cái xô tôn hình trụ, không có nắp. Bác phải tính những phần nào?": {
+"f": "toan/654b68ffe6.mp3",
+"d": 4.16,
+"m": [
+[
+12,
+3.03
+]
+]
+},
+"Rất thực tế! Xô phải có đáy mới đựng được nước, còn phía trên thì để hở.": {
+"f": "toan/57ffe85f20.mp3",
+"d": 3.8,
+"m": [
+[
+3,
+1.21
+]
+]
+},
+"Đúng thế, cứ tưởng tượng cái xô thật ở trước mặt là khỏi nhầm.": {
+"f": "toan/b7cb4630d8.mp3",
+"d": 2.89,
+"m": []
+},
+"Xô không nắp thì phía trên có miếng tròn nào không? Em chọn lại nhé.": {
+"f": "toan/a6e475d159.mp3",
+"d": 3.34,
+"m": [
+[
+11,
+2.57
+]
+]
+},
+"Thế thì xô thủng đáy mất rồi! Nước chảy hết. Em chọn lại nhé.": {
+"f": "toan/88cc1d6646.mp3",
+"d": 3.96,
+"m": [
+[
+7,
+1.84
+],
+[
+10,
+3.05
+]
+]
+},
+"Có khi đề đi ngược. Biết diện tích xung quanh tám mươi tư pi, bán kính sáu, tìm chiều cao. Thay vào công thức rồi chia cho mười hai pi, được bảy.": {
+"f": "toan/87bfaca513.mp3",
+"d": 8.66,
+"m": [
+[
+5,
+1.42
+],
+[
+20,
+6.11
 ]
 ]
 }

@@ -89,18 +89,28 @@ Công cụ tự để ảnh của mỗi worktree ra thư mục riêng và ghi gi
 
 **Báo cáo cuối**, ghi ra file ở chỗ phiên điều hành chỉ: (1) nhánh, commit cuối, file đã sửa ngoài `noi-dung/`; (2) giờ của từng khâu, lần hết hạn mức; (3) kết quả rà từng vòng; (4) bảng chặng để chép vào LO-TRINH.md; (5) ký hiệu, loại hình, trường mới để chép vào SOAN-BAI.md; (6) câu nhờ anh nghe; (7) chỗ đã vấp, phím máy tính cầm tay chưa bấm thử; (8) lệnh thử và kết quả thật, điều chưa kiểm được.
 
-## 4. Đợt 3 dự kiến: núi 8, núi 9, kiểm tra học kì 1
+## 4. Đợt 3: núi 8, núi 9, kiểm tra học kì 1
 
-**Chờ anh chốt**, cả việc có làm ba phần cùng lúc nữa không. Danh sách chặng ở LO-TRINH.md mục "Toán 9".
+Anh chốt làm ba phần cùng lúc (30/12/2026). Danh sách chặng và khung đề ở LO-TRINH.md mục "Toán 9".
 
-| Phần | File soát riêng | File chung được sửa |
+| Phần | File soát riêng | File chung chỉ phiên ấy được sửa |
 |---|---|---|
-| Núi 8. Tứ giác nội tiếp | `kiem-tra-noi-tiep.mjs` | `hinh-phang.js` (đa giác đều, phép quay) |
-| Núi 9. Hình trụ, nón, cầu | `kiem-tra-khoi.mjs` | hình trụ, nón, cầu để file riêng `app/hinh-khoi-tron.js`, `hinh-ve.js` chỉ thêm dòng gọi |
-| Kiểm tra học kì 1 | không cần, dùng câu đã có của núi 1 đến 5 | màn hình trong `app/man-hinh/`, `giao-dien.css`. Màn mới nên phải vẽ cho anh duyệt trước |
+| Núi 8. Tứ giác nội tiếp | `kiem-tra-noi-tiep.mjs` | `app/hinh-phang.js` (đa giác đều, phép quay) |
+| Núi 9. Hình trụ, nón, cầu | `kiem-tra-khoi.mjs` | `app/hinh-ve.js` (chỉ dòng gọi file mới `app/hinh-khoi-tron.js`), hàm `tinh` trong `cong-thuc.js` |
+| Kiểm tra học kì 1 | không cần, dùng câu đã có của núi 1 đến 5 | `app/man-hinh/`, `kho.js`, `hoc-lieu.js`, `giao-dien.css`, phần soát khung đề trong `kiem-tra.js` |
+
+Chuyện mở bài đã chia:
+
+- **Núi 8**: hai chú quay phim giữa sân và mép sân; tìm tâm nắp vung bằng góc tờ bìa; hàng ghế vòng cung xem múa rối nước; mảnh đĩa sứ cổ vỡ; hộp tròn đựng kẻng tam giác; cắt huy hiệu tròn từ miếng da tam giác; vòng chun căng qua bốn cái đinh; xẻ cây gỗ tròn thành thanh vuông; bác sĩ nhìn dấu hiệu mà kết luận; hai đội đào hầm từ hai đầu núi; tổ ong; chong chóng giấy; hàng domino.
+- **Núi 9**: bóc nhãn lon sữa; bồn nước trên mái nhà; cửa xoay; nón lá; phễu rót dầu; mũ sinh nhật cắt từ hình quạt; bóc vỏ cam; thả hòn bi vào cốc đong; bút chì chuốt nhọn; viên thuốc con nhộng.
+- **Kiểm tra học kì 1** không có bài giảng. Bài lời văn trong đề tự luận: chuyến xe đi biển, cửa hàng đồ điện, tủ sách của lớp.
+
+Để ý riêng:
 
 - Số π, cung, hình quạt, vành khuyên đã có từ núi 5; góc ở tâm ở dt4, chưa dạy góc nội tiếp. Núi 8 nối tiếp từ đó.
-- Hình học chứng minh thì máy gần như không soát được (dt9: 24 trong 31 câu phải tự làm lại bằng tay). Núi 8 giao người rà nhiều hơn, đừng chia đều theo số chặng.
+- Hình học chứng minh thì máy gần như không soát được (dt9: 24 trong 31 câu phải tự làm lại bằng tay). Núi 8 giao người rà nhiều hơn, người rà tự chứng minh lại từng bài.
+- Màn mới của bài kiểm tra: vẽ mẫu cho anh duyệt trước, chưa duyệt thì chưa viết mã các màn ấy. Đề kiểm tra cũng rà hai vòng, cả thang điểm và cách cộng điểm. Khung đề là dữ liệu, học kì 2 và cuối năm chỉ thêm dữ liệu.
+- Phần nào xong trước gộp trước, hai núi không đợi bài kiểm tra.
 
 ## 5. Hay vấp
 

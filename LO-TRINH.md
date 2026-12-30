@@ -513,7 +513,7 @@ Anh duyệt phương án ngày 29/12/2026, sau khi một Opus khác rà độc l
 |---|---|---|---|
 | 1 | Núi 2, núi 3, núi 7 | Gần như không dính nhau | **Xong** 29/12/2026: cả ba núi soạn và rà trong hơn hai giờ |
 | 2 | Núi 4, núi 5, núi 6 | Cần phần tính căn của núi 3 | **Xong** 30/12/2026: cả ba núi soạn, rà và tạo tiếng trong ba giờ |
-| 3 | Núi 8, núi 9, kiểm tra học kì 1 | Cần đường tròn và số π của núi 5; bài kiểm tra cần đủ núi 1 đến 5 | Chờ anh chốt, phân công dự kiến ở NHIEU-NUI.md mục 4 |
+| 3 | Núi 8, núi 9, kiểm tra học kì 1 | Cần đường tròn và số π của núi 5; bài kiểm tra cần đủ núi 1 đến 5 | **Đang làm** từ 30/12/2026, phân công ở NHIEU-NUI.md mục 4 |
 | 4 | Kiểm tra học kì 2, kiểm tra cuối năm | Cần đủ các núi, dùng lại màn kiểm tra học kì 1 | Dự kiến |
 
 **Bám đề vào 10** của các nơi chủ dự án đã chọn (danh sách nằm trong ghi nhớ riêng, không ghi ở kho công khai này). Luyện đề từng nơi là phần riêng, làm sau khi xong chín núi, và phải lấy đề chính thức mới nhất vì cấu trúc đổi theo năm. Điều đã tra ngày 29/12/2026: trong ba đề, một đề tự luận toàn bộ, một đề trắc nghiệm toàn bộ, một đề trắc nghiệm 2 điểm tự luận 8 điểm; hệ phương trình và Viète có trong cả ba. Bài tìm lớn nhất, nhỏ nhất đề thi có hỏi nhưng sách không thấy, chỉ dạy cách làm cơ bản. Khung đề học kì bốn phần lấy theo phụ lục Công văn 7991 của Bộ, vốn viết cho cấp 3; đề lớp 9 mỗi nơi ra một kiểu, có nơi tự luận toàn bộ.

@@ -51,7 +51,7 @@ Phiên sau cứ theo, không hỏi lại, không tự đổi. Anh chốt thêm �
 
 **Toán lớp 9**
 - Anh duyệt phương án (29/12/2026): chín núi, 65 chặng, ba bài kiểm tra, ghi ở LO-TRINH.md mục "Toán 9". Phiên sau bám vào đó.
-- Làm ba núi cùng lúc, mỗi đợt anh mở một phiên mới để điều hành ba phiên soạn (29/12/2026). Đợt 1 (núi 2, 3, 7) và đợt 2 (núi 4, 5, 6) đã xong: phiên điều hành Opus mức Xhigh, ba phiên soạn Opus mức High. Đợt 3 chờ anh chốt. Cách làm ở NHIEU-NUI.md.
+- Làm ba núi cùng lúc, mỗi đợt anh mở một phiên mới để điều hành ba phiên soạn (29/12/2026). Đợt 1 (núi 2, 3, 7) và đợt 2 (núi 4, 5, 6) đã xong: phiên điều hành Opus mức Xhigh, ba phiên soạn Opus mức High. Đợt 3 (núi 8, núi 9, kiểm tra học kì 1) anh chốt làm ba phần cùng lúc (30/12/2026); kiểm tra học kì 2 và cuối năm để đợt 4. Cách làm ở NHIEU-NUI.md.
 - Phần tự luận: cháu viết vở, bố mẹ chấm theo đáp án và thang điểm soạn sẵn, cả năm 29 bài (29/12/2026).
 - Bố mẹ có nút Mở sớm bài kiểm tra; tấm chọn núi chia "Lớp 6 đến 8" và "Lớp 9"; cháu dùng máy tính cầm tay thật (29/12/2026).
 - Soạn xong một núi thì giao cho một Opus khác rà độc lập. Làm nhiều núi cùng lúc thì núi nào cũng vẫn phải rà độc lập thật kỹ: làm nhiều hơn, nhanh hơn nhưng chất lượng phải đảm bảo (29/12/2026).

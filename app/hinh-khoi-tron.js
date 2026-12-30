@@ -7,7 +7,8 @@
 // do:   chữ ghi số đo: r bán kính, d đường kính, h chiều cao, l đường sinh; khối ghép thì thêm số thứ tự của phần (r2, h1), H là chiều cao cả khối
 //       trai-tru còn có dai (cạnh dài); trai-non còn có cung (độ dài cung), goc (góc ở tâm)
 // ten:  tên điểm: {S:"S", O:"O", A:"A"}. S đỉnh, O tâm đáy dưới (tâm hình cầu), I tâm đáy trên, A và B hai đầu đường kính đáy dưới (bên phải, bên trái), C và D ở đáy trên,
-//       H và M: tâm và một điểm của mặt cắt; phần thứ hai trở đi thì thêm số: O2, A2
+//       H, M và N: tâm và hai điểm đối nhau của mặt cắt; phần thứ hai trở đi thì thêm số: O2, A2
+// ben:  đổi hướng chữ của tên điểm: {S:[-1,-0.2]}, thêm số thứ ba là quãng cách: {O:[0,-1,28]}
 // doan, dut, cam, xanh: "SA SO" nối hai điểm có trong danh sách trên;   vuong:"SOA" dấu góc vuông;   cham:"O"
 // to:   phần tô cam: xq (mặt xung quanh), day (đáy dưới), tren (đáy trên), cat (mặt cắt); khối ghép thêm số: xq2
 // quay: true thì tô nửa mặt cắt bên phải, vẽ trục và mũi tên quay tròn;   nam: true thì khối nằm ngang;   ho: true thì miệng hở (không có đáy trên)
@@ -59,8 +60,9 @@ function vePhan(p, tren, duoi, ho) {
     vien = k === 'cau' ? cung(...O, r, r, 0, 2 * PI, 72) : k === 'vom' ? [...cung(...O, r, r, 0, PI, 72), ...vanh(O[1], PI, 2 * PI)] : [...cung(...O, r, r, PI, 2 * PI, 72), ...nap(O[1])];
     Object.assign(P, { O, A: [r, O[1]], B: [-r, O[1]], S: [0, k === 'to' ? y : O[1] + r], T: [0, O[1] - r] }); day.push(['day', vanh(O[1])]);
   }
-  if (ho) day.splice(1);
-  return { net, dut, vien, day, P };
+  const mieng = day.at(-1)[1]; if (ho) day.splice(1);
+  const than = k === 'tru' && !tren ? [...vanh(y, PI, 2 * PI), ...vanh(y + h, 2 * PI, PI)] : null;      // tô riêng mặt xung quanh thì chừa đáy trên
+  return { net, dut, vien, day, P, than, mieng };
 }
 // Nửa mặt cắt bên phải trục: hình quay quanh trục thì ra khối
 const nuaCat = ({ k, r, h, y }) => (k === 'tru' ? [[0, y], [r, y], [r, y + h], [0, y + h]] : k === 'non' ? [[0, y], [r, y], [0, y + h]] : k === 'pheu' ? [[0, y], [r, y + h], [0, y + h]] : cung(0, k === 'vom' ? y : y + r, r, r, k === 'vom' ? 0 : -PI / 2, k === 'to' ? 0 : PI / 2).concat([[0, k === 'vom' ? y : y + r]]));
@@ -89,7 +91,8 @@ function duLieu(d) {
   ds.forEach((p, i) => {
     const v = vePhan(p, ds[i + 1], ds[i - 1], d.ho && i === ds.length - 1), s = p.so;
     ra.net.push(...v.net); ra.dut.push(...v.dut); Object.entries(v.P).forEach(([t, q]) => { ra.P[t + s] = q; });
-    if (!d.quay) ra.mien.push([cung1('xq' + s) ? 0 : 1, v.vien]);
+    if (!d.quay) ra.mien.push([cung1('xq' + s) ? 0 : 1, (cung1('xq' + s) && v.than) || v.vien]);
+    if (d.ho && i === ds.length - 1 && !d.nuoc) ra.mien.push([3, v.mieng]);
     v.day.forEach(([t, q]) => { if (cung1(t + s)) ra.mien.push([0, q]); });
     if (d.quay) ra.mien.push([0, nuaCat(p)]);
     if (d.nuoc && p.k === 'tru') { const y = p.y + so(d.nuoc), m = cung(0, y, p.r, E * p.r, 0, PI); ra.mien.push([2, [...cung(0, p.y, p.r, E * p.r, PI, 2 * PI), ...m]]); ra.nuoc = cung(0, y, p.r, E * p.r, 0, 2 * PI); ra.P.N = [p.r, y]; }
@@ -102,7 +105,7 @@ function duLieu(d) {
   (d.bi || []).forEach(([x, y, r]) => { const [a, b, c] = [x, y, r].map(so); ra.bi = ra.bi || []; ra.bi.push([a, b, c]); });
   if (d.cat !== undefined && ds[0].k === 'cau') {
     const c = so(d.cat), m = Math.sqrt(ds[0].r ** 2 - c * c), [, y0] = ra.P.O, v = (a, b) => cung(0, y0 + c, m, E * m, a, b);
-    ra.net.push(v(PI, 2 * PI)); ra.dut.push(v(0, PI)); ra.mien.push([0, v(0, 2 * PI)]); ra.P.H = [0, y0 + c]; ra.P.M = [m, y0 + c];
+    ra.net.push(v(PI, 2 * PI)); ra.dut.push(v(0, PI)); ra.mien.push([0, v(0, 2 * PI)]); ra.P.H = [0, y0 + c]; ra.P.M = [m, y0 + c]; ra.P.N = [-m, y0 + c];
   }
   // Số đo: bán kính, đường kính kẻ cam ngay trên đáy; chiều cao kẻ xanh ở ngoài; đường sinh ghi cạnh nét
   Object.entries(D).forEach(([t, chu]) => {
@@ -123,7 +126,7 @@ function duLieu(d) {
   const lay = (t) => { if (!ra.P[t]) throw new Error(`hình khối: không có điểm ${t}`); return ra.P[t]; }, tachD = (s) => (s || '').split(/\s+/).filter(Boolean).map((x) => x.match(/[A-Z]\d?t?/g).map(lay));
   tachD(d.doan).forEach((x) => ra.net.push(x)); tachD(d.dut).forEach((x) => ra.dut.push(x)); tachD(d.cam).forEach((x) => ra.cam.push(x)); tachD(d.xanh).forEach((x) => ra.xanh.push(x)); tachD(d.vuong).forEach((x) => ra.vuong.push(x)); tachD(d.cham).forEach((x) => ra.cham.push(x[0]));
   const PHIA = { S: [0, 1], T: [0, -1], O: [-1, 0.15], I: [-1, 0.15], A: [1, 0], B: [-1, 0], C: [1, 0.3], D: [-1, 0.3], H: [-1, 0.3], M: [1, 0.3] };
-  Object.entries(d.ten || {}).forEach(([t, chu]) => { const huong = d.ben && d.ben[t] ? d.ben[t] : PHIA[t[0]]; ra.chu.push([chu, lay(t), huong, 17, 'ten']); if (/^[OIH]/.test(t)) ra.cham.push(ra.P[t]); });
+  Object.entries(d.ten || {}).forEach(([t, chu]) => { const huong = d.ben && d.ben[t] ? d.ben[t] : PHIA[t[0]]; ra.chu.push([chu, lay(t), huong, huong[2] || 17, 'ten']); if (/^[OIH]/.test(t)) ra.cham.push(ra.P[t]); });
   if (d.quay) { const y0 = Math.min(0, -E * Rm), v = 0.16 * H + 0.2 * Rm; ra.truc = [[0, y0 - v * 0.55], [0, H + v * 1.5]]; ra.mui = [H + v * 0.95, Rm * 0.42]; }
   return ra;
 }
@@ -134,7 +137,7 @@ function veMot(d, k) {
   const duong = (ds, kin) => { const p = ds.map(S); p.forEach(noi); return 'M' + p.map((q) => q.map(r1).join(' ')).join('L') + (kin ? 'z' : ''); };
   const net = (ds, lop) => ds.map((n) => `<path class="${lop}" d="${duong(n)}"/>`).join('');
   const viet = (p, v, xa, t, lop) => { const u = dv(huong(v)), rong = [...t].length * 11.5, cheo = Math.min(...u.map(Math.abs)) > 0.35, q = xa - 8 + rong / 2 * Math.abs(u[0]) + 10 * Math.abs(u[1]), x = p[0] + u[0] * (cheo ? q : xa + rong / 2 - 5), y = p[1] + u[1] * (cheo ? q : xa); noi([x - rong / 2, y - 13]); noi([x + rong / 2, y + 13]); return `<text class="${lop}"${lop === 'so' && /^[\dπ]*[a-zR]$/.test(t) ? ' style="font-style:italic"' : ''} x="${r1(x)}" y="${r1(y + 8)}">${t}</text>`; };
-  let ve = g.mien.map(([m, n]) => `<path class="to${m === 0 ? 0 : 1}"${m === 1 ? ' style="opacity:.13"' : m === 2 ? ' style="opacity:.5"' : ''} d="${duong(n, true)}"/>`).join('');
+  let ve = g.mien.map(([m, n]) => `<path class="to${m === 0 ? 0 : 1}"${m === 1 ? ' style="opacity:.13"' : m === 2 ? ' style="opacity:.5"' : m === 3 ? ' style="opacity:.3"' : ''} d="${duong(n, true)}"/>`).join('');
   (g.bi || []).forEach(([x, y, r]) => { const [a, b] = S([x, y]), R = r * k; ve += `<path d="M${r1(a - R)} ${r1(b)}a${r1(R)} ${r1(R)} 0 1 0 ${r1(2 * R)} 0a${r1(R)} ${r1(R)} 0 1 0 ${r1(-2 * R)} 0z" style="fill:#FF9A3D"/>`; });
   ve += net(g.dut, 'dut') + net(g.net, 'net') + (g.nuoc ? `<path class="net" style="stroke:#4AA3FF" d="${duong(g.nuoc)}"/>` : '') + net(g.xanh, 'net xanh') + net(g.cam, 'net cam');
   if (g.cungGoc) ve += `<path class="cung" d="${duong(cung(0, 0, 30 / k, 30 / k, -PI / 2 - g.cungGoc, -PI / 2 + g.cungGoc))}"/>`;
@@ -161,9 +164,9 @@ function coHinh(d) { const g = duLieu({ ...d, do: undefined, ten: undefined }), 
 export function veKhoi(d) {
   const ds = d.ds || [d], co = ds.map(coHinh), cach = 46;
   const k = Math.min((430 - (ds.length - 1) * cach) / co.reduce((s, [[a, b]]) => s + b - a, 0), (d.cao || 190) / Math.max(...co.map(([, [a, b]]) => b - a)));
-  let ve = '', x = 0; const bien = [0, 0, 1e9, -1e9], day = Math.max(...co.map(([, [a]]) => -a * k));      // các hình cùng đứng trên một mặt bàn
+  let ve = '', x = 0; const bien = [0, 0, 1e9, -1e9], day = Math.max(...co.map(([, [a]]) => -a * k));      // các hình cùng đứng trên một mặt bàn: tâm đáy ngang nhau, cao bằng nhau thì nhìn cũng bằng nhau
   ds.forEach((h, i) => {
-    const m = veMot(h, k), lech = x - m.bien[0], y = -co[i][1][0] * k, xuong = day - y, rong = h.chu ? [...h.chu].length * 11 : 0, b = m.bien[1] - m.bien[0], them = h.nam ? Math.max(0, (rong - b) / 2) : Math.max(0, rong / 2 + m.bien[0]);
+    const m = veMot(h, k), lech = x - m.bien[0], y = -co[i][1][0] * k, xuong = d.ds && !h.nam ? 0 : day - y, rong = h.chu ? [...h.chu].length * 11 : 0, b = m.bien[1] - m.bien[0], them = h.nam ? Math.max(0, (rong - b) / 2) : Math.max(0, rong / 2 + m.bien[0]);
     ve += `<g transform="translate(${r1(lech + them)} ${r1(xuong)})">${m.ve}</g>`;
     bien[2] = Math.min(bien[2], m.bien[2] + xuong); bien[3] = Math.max(bien[3], m.bien[3] + xuong); h.giua = h.nam ? x + them + b / 2 : lech + them; x = Math.max(x + b + them, h.giua + rong / 2); bien[1] = x; if (d.dau && i < ds.length - 1) h.noi = x + cach / 2; x += cach;
   });

@@ -228,6 +228,7 @@
       "id": "tru-non-cau",
       "ten": "Hình trụ, nón, cầu",
       "dich": "Đỉnh Hình cầu lớp 9",
+      "thi": { "id": "thi-tn", "file": "thi/thi-tn.json" },
       "chuong": "Chương X",
       "ki": 2,
       "chang": [

@@ -92,7 +92,7 @@ function chuoiSai(chu, k, soTen = true, chat = false) {
 }
 // Số đo viết bằng lời trong đề phải là số đo của một khối
 const LOI_DO = [[/bán kính(?:(?! và | cao | đường )[^.,;$\d]){0,30}(?:\$~?(?:[rR] = )?)?(\d+(?:,\d+)?)/g, 'r'], [/đường kính(?:(?! và | cao | đường )[^.,;$\d]){0,30}(?:\$~?(?:d = )?)?(\d+(?:,\d+)?)/g, 'd'], [/(?:chiều cao|(?<!chiều )\bcao)(?:(?! và | bán | đường )[^.,;$\d]){0,20}(?:\$~?(?:h = )?)?(\d+(?:,\d+)?)/g, 'h'], [/đường sinh(?:(?! và | cao | bán )[^.,;$\d]){0,20}(?:\$~?(?:l = )?)?(\d+(?:,\d+)?)/g, 'l']];
-function soatLoi(de, k, bao) { LOI_DO.forEach(([r, t]) => { for (const m of de.matchAll(r)) { const g = tinh(m[1]); if (!k.khoi.some((x) => x.v[t] && (hopDonVi(x.v[t], g) || gan(x.v[t]) === gan(g)))) bao(`đề viết "${m[0].trim()}" mà khối trong "kh" không có số đo ấy`); } }); }
+function soatLoi(de, k, bao) { LOI_DO.forEach(([r, t]) => { for (const m of de.matchAll(r)) { const g = tinh(m[1]); if (!k.khoi.some((x) => (t === 'r' && x.v.n && de.includes('hình quạt') && gan(x.v.l) === gan(g)) || (x.v[t] && (hopDonVi(x.v[t], g) || gan(x.v[t]) === gan(g))))) bao(`đề viết "${m[0].trim()}" mà khối trong "kh" không có số đo ấy`); } }); }
 
 // Đổi "kh" của một câu ra "dt", soát lời đề, lời giải, câu tìm dòng sai. Trả về câu đã đổi
 export function doiKhoi(c, loi, bao) {

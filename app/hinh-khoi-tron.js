@@ -113,7 +113,7 @@ function duLieu(d) {
     const kieu = p ? p.k : d.trong[0].k, trenMat = kieu === 'tru' && (p ? p === cuoi : true), o = trenMat ? q('I') : q('O'), rr = p ? p.r : so(d.trong[0].r);
     if (loai === 'r' || loai === 'd') {
       const len = trenMat || kieu === 'pheu' || (kieu === 'to' && p === cuoi) || (kieu === 'vom' && ds[ds.indexOf(p) - 1] && ds[ds.indexOf(p) - 1].k === 'pheu') || (d.nam && p && p !== ds[0]), a = loai === 'd' ? [-rr, o[1]] : o; ra.cam.push([a, [rr, o[1]]]); if (loai === 'r') ra.cham.push(o);
-      ra.chu.push([chu, [loai === 'd' ? 0 : rr * (kieu === 'cau' ? 0.3 : 0.5), o[1] + (len ? 1 : -1) * E * rr * (loai === 'd' ? 1 : 0.87)], [0, len ? 1 : -1], 15, 'so']);
+      ra.chu.push([chu, [loai === 'd' ? 0 : rr * (kieu === 'cau' || (len && kieu === 'vom') ? 0.3 : 0.5), o[1] + (len ? 1 : -1) * E * rr * (loai === 'd' ? 1 : 0.87)], [0, len ? 1 : -1], 15, 'so']);
     } else if (loai === 'h') {
       const nhon = kieu === 'non' || kieu === 'pheu', y0 = nhon ? Math.min(q('S')[1], q('O')[1]) : p.y, y1 = nhon ? Math.max(q('S')[1], q('O')[1]) : p.y + caoPhan(p);
       if (nhon) ra.dut.push([q('S'), q('O')]);

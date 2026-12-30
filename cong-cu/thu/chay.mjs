@@ -6,7 +6,7 @@ import { spawn } from 'node:child_process';
 import { existsSync } from 'node:fs';
 import { join } from 'node:path';
 import { CHON, GOC, TAM, cacChang } from './dk.mjs';
-const o = (a) => process.argv.includes(a), het = o('--het'), ds = cacChang(CHON, true), cau = ds.map((c) => c.id), chang = ds.filter((c) => !c.de).map((c) => c.id), viec = [];
+const o = (a) => process.argv.includes(a), het = o('--het'), ds = cacChang(CHON, true), cau = ds.map((c) => c.id), chang = ds.filter((c) => !c.de && !c.phan).map((c) => c.id), viec = [];
 const them = (ten, ...ts) => viec.push([ten, process.execPath, [join(GOC, 'cong-cu', 'thu', ten + '.mjs'), ...ts]]);
 if (het || CHON.length) {
   for (const co of ['1024x768', '768x1024', '390x844']) { if (chang.length) them('bai-giang', '--co=' + co, ...chang); them('cau-hoi', '--co=' + co, ...cau); }

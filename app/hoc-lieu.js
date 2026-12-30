@@ -5,16 +5,18 @@ import { cauOn } from './luyen-tu.js';
 const tai = async (d) => { const r = await fetch('noi-dung/' + d); if (!r.ok) throw new Error('Không mở được ' + d); return r.json(); };
 export let mach = [];      // mọi mạch đang hiện của mọi môn
 export let nui = [];
-const noi = {};            // mã chặng, mã bài thi -> { chang, mach }
+export let kiemTra = [];   // các bài kiểm tra học kì, mỗi bài lấy câu từ nhiều mạch
+const noi = {};            // mã chặng, mã bài thi, mã bài kiểm tra -> { chang, mach }
 const daTai = {};
 let tatCa = [];            // [mạch, mọi chặng của mạch], kể cả chặng cần trang sách riêng mà máy chưa có
 
 export async function khoiTao() {
   nui = await tai('moc-nui.json');
-  tatCa = [];
+  tatCa = []; kiemTra = [];
   for (const m of await tai('mon.json')) {
     const ml = await tai(`${m.thu_muc}/muc-luc.json`);
     ml.mach.forEach((x) => { const y = { ...x, mon: m }; tatCa.push([y, y.chang]); [...y.chang, ...(y.thi ? [y.thi] : [])].forEach((c) => { noi[c.id] = { chang: c, mach: y }; }); });
+    (ml.kiem_tra || []).forEach((k) => { const x = { ...k, mon: m, chang: [] }; kiemTra.push(x); noi[k.id] = { chang: k, mach: x }; });
   }
   locNui();
 }
@@ -64,6 +66,16 @@ export const THI = { cau: 20, phut: 25 };
 export const moThi = (m) => !!m.thi && !chuaQua(m);
 export const diemThi = (m) => kho().thi[m.id] || null;
 export const chuDiem = (x) => x.toLocaleString('vi-VN');
+
+// Bài kiểm tra học kì: mở khi mọi chặng của các núi trong bài đã có sao, hoặc bố mẹ bấm Mở sớm
+// kho().kt[mã]: { som: bố mẹ mở sớm, cao: điểm phần máy chấm cao nhất, ds: [{ ngay, diem, cau: mã các câu, tl: mã bài tự luận trong viet.bai }] }
+export const nuiCuaKt = (k) => k.nui.map((id) => mach.find((m) => m.id === id)).filter(Boolean);
+export const moKt = (k) => { const ds = nuiCuaKt(k); return !!(kho().kt[k.id] || {}).som || (ds.length === k.nui.length && ds.every((m) => !chuaQua(m))); };
+// Mọi câu dùng để ra đề: của các chặng, của bài thi cuối núi và câu soạn riêng
+export async function nguonKt(k) {
+  const file = await Promise.all([...nuiCuaKt(k).flatMap((m) => [...m.chang, ...(m.thi ? [m.thi] : [])]), k].map((c) => taiChang(c.id)));
+  return file.flatMap((c) => c.y.flatMap((y) => y.cau.map((cau) => ({ ma: `${c.id}/${cau.id}`, cau, y, chang: c }))));
+}
 
 // Chặng có phần viết vở thì phải viết mới qua được, nên không mời "Kiểm tra nhanh"
 export const coViet = (nd) => nd.y.some((y) => y.viet);

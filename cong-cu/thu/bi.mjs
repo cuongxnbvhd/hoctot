@@ -42,7 +42,7 @@ const di = (id, loai, y) => `${DAU} const MH=await import('/app/man-hinh/luot-ho
  const h=await MH.manHoc(document.getElementById('man'),{loai:'${loai}',idChang:'${id}'${y ? `,idY:'${y}'` : ''}}); if(${!!y}) T.nut('Bỏ qua'); let n=0, het=0;
  for(;n<40&&document.querySelector('.lam-bai:not(.viet-vo) .chan-bai');){ T.doc(); if(!document.querySelector('.than-cau')) break; for(let i=0;i<9&&nut().textContent==='Kiểm tra';i++){ if(bo()) bo().click(); else await T.w(0); } if(nut().textContent==='Kiểm tra'){ het=1; break; } nut().click(); n++; }
  const den=Object.values(k.cau).map(c=>c.den), r={n,het,luu:den.length,mai:den.filter(d=>d===T.K.ngayISO(1)).length,lai:/cùng kiểu/.test(document.body.innerText)}; h.dung(); return r;`;
-const m = may[0], mau = CHON.length ? ds.filter((d) => !d.de).slice(0, 3) : ['toan', 'van', 'anh'].map((k) => ds.find((d) => d.mon.id === k && !d.de)).filter(Boolean);
+const m = may[0], mau = CHON.length ? ds.filter((d) => !d.de && !d.phan).slice(0, 3) : ['toan', 'van', 'anh'].map((k) => ds.find((d) => d.mon.id === k && !d.de && !d.phan)).filter(Boolean);
 for (const d of mau) for (const [loai, y] of [['kiem-tra'], ['thu-thach'], ...d.y.map((x) => ['y', x.id])]) {
   const r = await m.js(di(d.id, loai, y)).catch((e) => ({ loi: e.message }));
   p.dung(`${d.id} ${loai}${y ? ' ' + y : ''}: bí cả lượt vẫn đi hết ${r.n} câu, ${r.mai} mục hẹn ngày mai`, !r.loi && !r.het && r.n >= 5 && r.luu >= r.n && r.mai === r.luu, JSON.stringify(r));

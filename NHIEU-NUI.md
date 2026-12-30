@@ -1,8 +1,8 @@
 # Làm nhiều núi cùng lúc
 
-Cho phiên điều hành và ba phiên soạn. Đợt nào làm núi nào: LO-TRINH.md mục "Toán 9", phần "Ba núi cùng lúc". Rút từ đợt 1 (núi 2, 3, 7, ngày 29/12/2026), đợt 2 (núi 4, 5, 6, đêm 29 sang 30/12/2026) và đợt 3 (núi 8, 9, kiểm tra học kì 1, ngày 30/12/2026).
+Cho phiên điều hành và ba phiên soạn. Đợt nào làm núi nào: LO-TRINH.md mục "Toán 9", phần "Ba núi cùng lúc". Rút từ đợt 1 (núi 2, 3, 7, ngày 29/12/2026), đợt 2 (núi 4, 5, 6, đêm 29 sang 30/12/2026) đợt 3 (núi 8, 9, kiểm tra học kì 1, ngày 30/12/2026) và đợt 4 (kiểm tra học kì 2, cuối năm, chiều tối 30/12/2026, một phiên làm cả hai).
 
-## 1. Ba đợt thực tế ra sao
+## 1. Bốn đợt thực tế ra sao
 
 **Đợt 1**
 
@@ -47,6 +47,19 @@ Rút ra:
 - Phần nào có viết mã lưu bài, nộp bài thì cho người thử app vào **trước** khi báo xong, và mỗi lần sửa đoạn ấy phải có người khác đọc lại, kể cả lần sửa cuối.
 - Câu có hình dựng ngẫu nhiên (`nt`) mà đề có so sánh lớn bé thì dựng thử hàng nghìn lần: bản thay của nt1/c5 sai hình 2% số lần, mở vài lần không gặp.
 - Thang chấm bài vở phải chấm thử bằng một bài viết gọn mà đúng, đừng chỉ thử bài sai.
+
+**Đợt 4**, một phiên làm cả hai bài, từ 17:36 tới 20:15, người rà và người thử là các Opus khác, chạy song song:
+
+| Phần | Rà | Tìm ra |
+|---|---|---|
+| Kiểm tra học kì 2 | hai vòng trọn đề, 125 câu và bản thay, rồi bốn lượt chỉ giải lại câu vừa đổi, vừa thêm | không đáp án sai; 3 chỗ nặng ở thang điểm và đề, cả thảy chừng 60 chỗ |
+| Kiểm tra cuối năm | hai vòng trọn đề, hai lượt giải lại câu vừa đổi, hơn 1000 lượt câu, hình Bài 4 dựng 20.000 lần mỗi đề | không đáp án sai; 2 chỗ nặng (thang điểm chấm oan cách làm đúng), cả thảy chừng 50 chỗ |
+| Lời "con cần sửa" ở 18 bài viết vở, mã soát | hai vòng | 1 chỗ nặng, cả thảy chừng 50 chỗ |
+| Thử trên app | một lượt, mười mục | không lỗi nặng, 11 lỗi, phần lớn có sẵn từ học kì 1: bố mẹ chấm dở mà thoát thì mất hết, câu bốn ý trên điện thoại bị nút đè lên chữ |
+| Làm thử như học sinh | trọn một đề mỗi bài | 10/10 cả hai; phần tự luận học kì 2 thiếu giờ với học sinh yếu |
+| Đọc lại mã vừa sửa | người khác đọc, chạy thử lại, hai lượt | 1 chỗ nặng do chính lần sửa ấy gây ra: phần chấm dở ghi đè sổ nhận xét đã gửi, có thể gửi sai điểm; bộ thử vẫn báo đạt. 6 chỗ nhỏ |
+
+Bản đầu của hai bài chỉ mất 26 phút, còn lại là rà và sửa. Thang điểm là chỗ ra nhiều lỗi nhất: sáu kiểu hở ghi ở SOAN-BAI.md mục 8.
 
 ## 2. Việc của phiên điều hành
 
@@ -109,16 +122,14 @@ Công cụ tự để ảnh của mỗi worktree ra thư mục riêng và ghi gi
 
 **Báo cáo cuối**, ghi ra file ở chỗ phiên điều hành chỉ: (1) nhánh, commit cuối, file đã sửa ngoài `noi-dung/`; (2) giờ của từng khâu, lần hết hạn mức; (3) kết quả rà từng vòng; (4) bảng chặng để chép vào LO-TRINH.md; (5) ký hiệu, loại hình, trường mới để chép vào SOAN-BAI.md; (6) câu nhờ anh nghe; (7) chỗ đã vấp, phím máy tính cầm tay chưa bấm thử; (8) lệnh thử và kết quả thật, điều chưa kiểm được.
 
-## 4. Đợt 4: kiểm tra học kì 2, kiểm tra cuối năm
+## 4. Làm thêm bài kiểm tra hay đề luyện
 
-Dự kiến, chưa có lệnh làm của anh. Mỗi bài một file đề và một dòng trong `muc-luc.json`, không có màn mới, không có tiếng. Cách viết ở SOAN-BAI.md mục 8, phần "Bài kiểm tra học kì"; khung điểm ở LO-TRINH.md.
+Rút từ đợt 4. Mỗi bài một file đề và một dòng trong `muc-luc.json`, không có màn mới, không có tiếng, nên một phiên làm được hai bài, không cần phiên điều hành. Cách viết ở SOAN-BAI.md mục 8, phần "Bài kiểm tra học kì"; khung điểm ở LO-TRINH.md.
 
-- **Một phiên làm cả hai, học kì 2 trước rồi cuối năm**, không cần phiên điều hành và ba phiên. Hai bài lấy chung kho câu của núi 6 đến 9, một phiên thì tự tránh trùng được bài tự luận.
-- `kt-hk2`: núi 6 đến 9, 90 phút, chia buổi 60 và 30 như học kì 1.
-- `kt-nam`: cả chín núi, 120 phút, năm bài tự luận 6 điểm. `ki` là 2 để đứng cuối nhóm học kì 2. Chia hai buổi thành bao nhiêu phút thì hỏi anh.
-- Chuyện đã dùng ở tự luận học kì 1: vé xe đi biển, cửa hàng đồ điện, tủ sách của lớp. Bài lời văn mới tránh ba chuyện ấy và tránh chuyện mở bài của núi 6.
-- Phần tốn công là tự luận: mỗi bài ít nhất ba đề, thang điểm chấm thử bằng năm bài làm sai hay gặp. Vẫn rà độc lập đủ hai vòng: giải lại trọn đề, soát thang điểm.
-- Trước khi làm, hỏi anh cháu làm thật bài học kì 1 thấy thế nào: phần tự luận có kịp 30 phút không, bố mẹ chấm có vướng chỗ nào không.
+- Thứ tự: tự luận trước, rồi mới lọc câu máy chấm làm lộ (`bo`), rồi mới soạn câu riêng cho những hàng còn ít câu. Hàng nào còn dưới bốn câu cho mỗi câu lấy ra thì thi lần thứ ba đã gặp câu cũ.
+- Bài lời văn mới tránh các chuyện đã dùng, ghi ở mục của từng bài trong LO-TRINH.md.
+- Đổi thang điểm hay lời đề sau vòng hai thì nhờ người khác giải lại chỗ ấy: lần nào cũng còn ra thêm vài chỗ.
+- Hỏi anh cháu làm thật bài học kì 1 thấy thế nào: phần tự luận có kịp 30 phút không, bố mẹ chấm có vướng chỗ nào không.
 
 ## 5. Hay vấp
 

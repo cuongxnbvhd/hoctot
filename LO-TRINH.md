@@ -10,7 +10,7 @@ Cập nhật 30/12/2026. Thứ tự các mạch đã được chủ dự án đ�
 | 4 | Hình học: Góc đến Tam giác đồng dạng | **Xong**, đã đẩy lên 26/12/2026 |
 | 5 | Chu vi, diện tích và hình khối | **Xong**, đã đẩy lên 26/12/2026 |
 | 6 | Thống kê và xác suất | **Xong**, đã đẩy lên 26/12/2026 |
-| Toán 9 | Chín núi theo chương sách, ba bài kiểm tra (học kì 1, học kì 2, cuối năm), rồi luyện đề | Anh duyệt phương án 29/12/2026. **Núi 1 xong**, đã đẩy lên 29/12/2026. **Núi 2, 3 và 7 xong**, đã đẩy lên 29/12/2026. **Núi 4, 5 và 6 xong**, đã đẩy lên 30/12/2026. **Núi 8, 9 và Kiểm tra học kì 1 xong**, đã đẩy lên 30/12/2026. Còn kiểm tra học kì 2 và cuối năm |
+| Toán 9 | Chín núi theo chương sách, ba bài kiểm tra (học kì 1, học kì 2, cuối năm), rồi luyện đề | Anh duyệt phương án 29/12/2026. **Núi 1 xong**, đã đẩy lên 29/12/2026. **Núi 2, 3 và 7 xong**, đã đẩy lên 29/12/2026. **Núi 4, 5 và 6 xong**, đã đẩy lên 30/12/2026. **Núi 8, 9 và Kiểm tra học kì 1 xong**, đã đẩy lên 30/12/2026. **Kiểm tra học kì 2 và cuối năm xong** 30/12/2026, chờ anh xem rồi mới đẩy lên. Sau đó là luyện đề |
 | Văn | Trọng tâm lớp 6 đến 8, bốn núi (giọng Đoan Trang, xưng cô) | **Núi 1 xong**, đã đẩy lên 27/12/2026. **Núi 2 xong**, đã đẩy lên 27/12/2026. **Núi 3 xong**, đã đẩy lên 27/12/2026. **Núi riêng Đọc cùng sách** mới có 3 chặng, đã đẩy lên 27/12/2026. **Núi 4 xong**, đã đẩy lên 27/12/2026 |
 | Tiếng Anh | Trọng tâm lớp 6 đến 8, năm núi | **Núi 1 xong**, đã đẩy lên 28/12/2026. **Núi 2 xong**, đã đẩy lên 28/12/2026. **Núi 3 xong**, đã đẩy lên 29/12/2026. **Núi 4 xong**, đã đẩy lên 29/12/2026. **Núi 5 xong**, đã đẩy lên 29/12/2026. Vậy là đủ năm núi lớp 6 đến 8 |
 | Văn 9, Tiếng Anh 9 | Đi chi tiết hơn | Để sau, khi anh yêu cầu |
@@ -488,7 +488,7 @@ Anh duyệt phương án ngày 29/12/2026, sau khi một Opus khác rà độc l
 - Mở khi mọi chặng của các núi trong phần ấy có ít nhất 1 sao, hoặc bố mẹ bấm "Mở sớm" ở trang Phụ huynh trên iPad.
 - Lần đầu em chọn làm hai buổi (máy chấm một buổi, tự luận một buổi) hoặc một mạch như thi thật. Thi thật thì hết giờ app tự nộp, cho thêm 5 phút chụp trang vở. Đồng hồ tính theo giờ kết thúc đã lưu, vì iPad tắt màn khi em viết vở lâu.
 - Nộp xong hiện điểm tạm, kiểu "5,25 trên 7, còn 3 điểm đợi bố mẹ". Thi lại thì mặc định chỉ làm lại phần máy chấm.
-- Khung đề là dữ liệu, dùng lại được cho hai bài sau và cho luyện đề. Cách viết: SOAN-BAI.md mục 8. Các màn đã có đủ, anh duyệt 30/12/2026, hai bài sau không phải vẽ màn mới.
+- Khung đề là dữ liệu, dùng lại được cho hai bài sau và cho luyện đề. Cách viết: SOAN-BAI.md mục 8. Các màn đã có đủ, anh duyệt 30/12/2026, cả ba bài dùng chung.
 
 **Thứ tự làm và việc app phải thêm**
 
@@ -513,7 +513,7 @@ Anh duyệt phương án ngày 29/12/2026, sau khi một Opus khác rà độc l
 | 1 | Núi 2, núi 3, núi 7 | Gần như không dính nhau | **Xong** 29/12/2026: cả ba núi soạn và rà trong hơn hai giờ |
 | 2 | Núi 4, núi 5, núi 6 | Cần phần tính căn của núi 3 | **Xong** 30/12/2026: cả ba núi soạn, rà và tạo tiếng trong ba giờ |
 | 3 | Núi 8, núi 9, kiểm tra học kì 1 | Cần đường tròn và số π của núi 5; bài kiểm tra cần đủ núi 1 đến 5 | **Xong** 30/12/2026: cả ba phần soạn, rà và thử trong ba giờ |
-| 4 | Kiểm tra học kì 2, kiểm tra cuối năm | Cần đủ các núi, dùng lại màn kiểm tra học kì 1 | Dự kiến, phân công ở NHIEU-NUI.md mục 4 |
+| 4 | Kiểm tra học kì 2, kiểm tra cuối năm | Cần đủ các núi, dùng lại màn kiểm tra học kì 1 | **Xong** 30/12/2026: một phiên làm cả hai bài, kể lại ở NHIEU-NUI.md mục 1 |
 
 **Bám đề vào 10** của các nơi chủ dự án đã chọn (danh sách nằm trong ghi nhớ riêng, không ghi ở kho công khai này). Luyện đề từng nơi là phần riêng, làm sau khi xong chín núi, và phải lấy đề chính thức mới nhất vì cấu trúc đổi theo năm. Điều đã tra ngày 29/12/2026: trong ba đề, một đề tự luận toàn bộ, một đề trắc nghiệm toàn bộ, một đề trắc nghiệm 2 điểm tự luận 8 điểm; hệ phương trình và Viète có trong cả ba. Bài tìm lớn nhất, nhỏ nhất đề thi có hỏi nhưng sách không thấy, chỉ dạy cách làm cơ bản. Khung đề học kì bốn phần lấy theo phụ lục Công văn 7991 của Bộ, vốn viết cho cấp 3; đề lớp 9 mỗi nơi ra một kiểu, có nơi tự luận toàn bộ.
 
@@ -671,6 +671,26 @@ Bài thi `thi-tn`: 9 câu tổng hợp chỉ có trong bài thi, mỗi đề l�
 
 Năm núi đầu, 37 chặng, 90 phút, 10 điểm, khung đề như bảng "Ba bài kiểm tra" ở trên. Mỗi lần thi app bốc đề khác từ câu của năm núi, thêm sáu câu soạn riêng. Tự luận: Bài 1 rút gọn biểu thức có căn rồi tìm x (bốn đề), Bài 2 giải bài toán bằng cách lập hệ (ba đề), Bài 3 đường tròn, chứng minh rồi tính góc và độ dài (ba đề). Chuyện đã dùng ở tự luận: vé xe đi biển, cửa hàng đồ điện, tủ sách của lớp. Luật thi anh đã chốt ở CLAUDE.md mục 3.
 
+### Kiểm tra học kì 2 (mã `kt-hk2`)
+
+Núi 6 đến 9, 28 chặng, 90 phút chia 60 và 30, khung đề như học kì 1. Mười ba câu soạn riêng: parabol với đường thẳng, bảng tần số, xác suất ghép với phương trình bậc hai, góc nội tiếp, đa giác đều, hai tiếp tuyến, hình trụ, hình nón, hình cầu. Tự luận, bài nào cũng ba đề:
+
+- Bài 1: parabol đi qua một điểm thì tìm a, rồi tìm giao điểm với một đường thẳng.
+- Bài 2: lập phương trình bậc hai. Chuyện đã dùng: giải chạy, đặt ống nước, xếp ghế hội trường.
+- Bài 3: chứng minh nội tiếp, suy ra hai góc bằng nhau rồi tính độ dài, trên tam giác vuông, hình chữ nhật, hình thoi.
+
+### Kiểm tra cuối năm (mã `kt-nam`)
+
+Cả chín núi, 65 chặng, 120 phút chia 40 và 80, máy chấm 4 điểm, tự luận 6 điểm. Bốn câu soạn riêng. Tự luận, bài nào cũng ba đề:
+
+- Bài 1 (1 điểm): rút gọn biểu thức có căn rồi tìm x.
+- Bài 2 (1 điểm): lập phương trình hoặc hệ, kiểu thừa, thiếu. Chuyện đã dùng: xếp phòng trại hè, trồng hoa vào luống, đóng thùng cam.
+- Bài 3 (1 điểm): phương trình bậc hai có m, giải khi biết m rồi tìm m theo điều kiện của hai nghiệm.
+- Bài 4 (2 điểm): bài hình ba câu với đường tròn, bốn mục chấm.
+- Bài 5 (1 điểm): bài thực tế ghép tỉ số lượng giác với hình trụ, hình nón. Chuyện đã dùng: đống muối, ống khói, bể nước và cái thang.
+
+Câu máy chấm làm lộ bài tự luận thì ghi ở `bo` của mỗi file đề: học kì 2 bỏ 26 câu, cuối năm bỏ 43 câu. Thêm đề tự luận thì phải lọc lại.
+
 ## Việc còn treo
 
 - Nhờ anh nghe thử cách đọc "không phẩy hai x", "không phẩy tám x" ở pt8 ý b; tên số "b", "f của x", "điểm C", "điểm D" ở hs6 và hs7.
@@ -690,7 +710,11 @@ Năm núi đầu, 37 chặng, 90 phút, 10 điểm, khung đề như bảng "Ba 
 - Phím máy tính cầm tay ở núi Hình trụ, nón, cầu chưa được bấm thử trên máy thật: phím π, căn bậc ba, đóng ngoặc cả mẫu ở `300 : (4π)`, giữ kết quả trong máy (Ans) rồi tính tiếp.
 - Bài kiểm tra học kì 1 chưa thử trên iPad thật: máy ảnh thật lúc chụp trang vở, iPad tự tắt app giữa chừng, máy hết chỗ chứa ảnh. Phần tự luận người rà ước 34 phút với học sinh yếu, giờ định là 30: chia hai buổi thì hết giờ chỉ nhắc nên chưa sửa, xem cháu làm thật rồi tính.
 - Lời mời bài kiểm tra học kì đứng sau mọi chặng và bài thi đỉnh núi của núi đang leo, trước việc lấy đủ 3 sao. Thứ tự này phiên soạn đặt, anh chưa chốt.
-- Bài viết vở Toán 9: khi bố mẹ chấm chưa đạt, dòng "con cần sửa" (`sua_ngan`) ở 18 bài mới ghi tên mục chứ chưa nói việc phải sửa: he4/c, he8/b, bp3/c, bp4/c, cb6/c, cb8/c, lg5/a, dt5/c, dt7/c, dt9/c, pb4/c, pb6/c, pb9/b, ts7/c, nt2/c, nt6/c, nt8/c, tn4/c. Kiểm tra học kì 1 và môn Văn đã viết đúng.
+- Kiểm tra học kì 2: người làm thử ước học sinh yếu cần 45 phút cho phần tự luận, giờ định là 30 (học sinh khá 27); phần máy chấm cần 48 trên 60 phút. Chia hai buổi thì hết giờ chỉ nhắc nên cháu vẫn làm nốt được; làm một mạch thì 88 trên 90 phút, rất sát. Đề nghị đổi thành 50 và 40, cả học kì 1 cũng nên xét, chờ anh quyết. Kiểm tra cuối năm thì đủ giờ: 28 trên 40 và 69 trên 80.
+- Kiểm tra học kì 2 và cuối năm chưa thử trên iPad thật, chưa có bố mẹ thật chấm thử. Bài cuối năm có năm bài tự luận, chừng 5 đến 6 trang vở, đúng mức tối đa 6 trang của app.
+- Bài kiểm tra làm một mạch mà em nghỉ giữa chừng sang làm bài khác: hết giờ thì app không nhắc, quá 5 phút mới về bản đồ thì app tự nộp, em mất lượt chụp trang vở (người thử app thấy 30/12/2026). Trước khi nghỉ app có nói đồng hồ vẫn chạy nên để lại.
+- Màn bố mẹ chấm bài kiểm tra đã nhớ phần chấm dở. Màn chấm bài viết vở (Văn, Toán) thì chưa: thoát ra giữa chừng là mất phần đã chấm, nhưng mỗi bài chỉ có vài mục.
+- Chứng minh tứ giác nội tiếp bằng lối viết gọn "hai góc vuông cùng nhìn một cạnh": thang điểm cho đủ điểm. Thầy cô của cháu có cho không thì nhờ anh hỏi.
 - Hai chỗ của app người rà thấy mà để lại (30/12/2026): mạng chập chờn thì màn bố mẹ chấm đợi mỗi trang tới 60 giây mới báo không mở được ảnh (`cham-bai.js`); nếu lần nộp nào cũng hỏng vì lý do khác hết chỗ thì cháu bị giữ ở bài kiểm tra, chưa thấy tình huống thật nào dẫn tới.
 - Bài thi núi Tứ giác nội tiếp và núi Hình trụ, nón, cầu: người làm thử ước học sinh yếu cần 35 đến 45 phút, app ghi 25 phút. Bài thi không đếm giờ nên chưa sửa, xem cháu làm thật rồi tính.
 - Phím máy tính cầm tay dạy ở núi Tỉ số lượng giác (lg2 ý c) và núi Đường tròn (dt5 ý a) chưa được bấm thử trên máy thật: đưa máy về chế độ độ (Deg), SHIFT rồi sin, cos, tan để tìm góc, phím °'" để ra độ, phút, giây, phím π.

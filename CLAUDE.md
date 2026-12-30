@@ -10,7 +10,7 @@ App ôn Toán, Văn, Tiếng Anh cấp 2, viết cho học sinh muốn lấy l�
 | [LO-TRINH.md](LO-TRINH.md) | Đã có bài nào, làm gì tiếp, việc còn treo | Trước khi chọn việc |
 | [SOAN-BAI.md](SOAN-BAI.md) | Chuẩn bài giảng, câu hỏi, cách viết file bài | Trước dòng nội dung đầu tiên |
 | [NUI-TIENG-ANH.md](NUI-TIENG-ANH.md) | Làm một núi Tiếng Anh từng bước, chỗ đã vấp. Năm núi lớp 6 đến 8 đã xong | Khi sửa bài Tiếng Anh, hoặc khi anh bảo làm Tiếng Anh 9 |
-| [NHIEU-NUI.md](NHIEU-NUI.md) | Làm ba núi cùng lúc: việc của phiên điều hành, lời dặn phiên soạn, kết quả các đợt, phân công đợt 4 | Khi anh bảo làm nhiều núi cùng lúc |
+| [NHIEU-NUI.md](NHIEU-NUI.md) | Làm ba núi cùng lúc: việc của phiên điều hành, lời dặn phiên soạn, kết quả bốn đợt | Khi anh bảo làm nhiều núi cùng lúc |
 | [HUONG-DAN.md](HUONG-DAN.md) | Cho gia đình: cài iPad, đẩy bài, xem từ xa | Khi thay đổi cách dùng app |
 
 Mỗi điều chỉ ghi ở một file. Sửa hay thêm điều gì thì tìm chỗ cũ mà sửa, đừng chép sang file khác.
@@ -51,11 +51,11 @@ Phiên sau cứ theo, không hỏi lại, không tự đổi. Anh chốt thêm �
 
 **Toán lớp 9**
 - Anh duyệt phương án (29/12/2026): chín núi, 65 chặng, ba bài kiểm tra, ghi ở LO-TRINH.md mục "Toán 9". Phiên sau bám vào đó.
-- Làm ba núi cùng lúc, mỗi đợt anh mở một phiên mới để điều hành ba phiên soạn (29/12/2026). Đợt 1 (núi 2, 3, 7), đợt 2 (núi 4, 5, 6) và đợt 3 (núi 8, núi 9, kiểm tra học kì 1) đã xong: phiên điều hành Opus mức Xhigh, ba phiên soạn Opus mức High. Kiểm tra học kì 2 và cuối năm để đợt 4 (30/12/2026). Cách làm ở NHIEU-NUI.md.
+- Làm ba núi cùng lúc, mỗi đợt anh mở một phiên mới để điều hành ba phiên soạn (29/12/2026). Đợt 1 (núi 2, 3, 7), đợt 2 (núi 4, 5, 6) và đợt 3 (núi 8, núi 9, kiểm tra học kì 1) đã xong: phiên điều hành Opus mức Xhigh, ba phiên soạn Opus mức High. Đợt 4 (kiểm tra học kì 2, cuối năm) một phiên làm cả hai (30/12/2026). Cách làm ở NHIEU-NUI.md.
 - Phần tự luận: cháu viết vở, bố mẹ chấm theo đáp án và thang điểm soạn sẵn, cả năm 29 bài (29/12/2026).
 - Bố mẹ có nút Mở sớm bài kiểm tra; tấm chọn núi chia "Lớp 6 đến 8" và "Lớp 9"; cháu dùng máy tính cầm tay thật (29/12/2026).
-- Màn bài kiểm tra (duyệt mẫu 30/12/2026), hai bài sau dùng lại:
-  - Chia hai buổi: phần trên máy 60 phút, tự luận 30 phút, hết giờ chỉ nhắc, em vẫn làm nốt được. Làm một mạch: 90 phút, hết giờ tự nộp, thêm 5 phút chụp trang vở.
+- Màn bài kiểm tra (duyệt mẫu 30/12/2026), cả ba bài dùng chung:
+  - Chia hai buổi: phần trên máy 60 phút, tự luận 30 phút (cuối năm 40 và 80 phút, chốt 30/12/2026), hết giờ chỉ nhắc, em vẫn làm nốt được. Làm một mạch: 90 phút (cuối năm 120), hết giờ tự nộp, thêm 5 phút chụp trang vở.
   - Bài kiểm tra là một ô trong tấm Chọn núi, đứng ngay sau các núi của nó. Bản đồ giữ nguyên.
   - Thi lại chỉ làm phần máy chấm, đề khác. Điểm cả bài là điểm máy chấm cao nhất cộng điểm tự luận bố mẹ đã chấm. Có nút chọn làm lại cả tự luận.
   - Đồng hồ hiện số phút, 5 phút cuối đếm từng giây.
@@ -194,6 +194,7 @@ Xong thì ghi cách viết vào SOAN-BAI.md mục 4 hoặc mục 6, chạy `kiem
 - **GitHub phát hành hỏng** ở bước cuối với câu "No artifacts named github-pages" hoặc "Deployment failed, try again later" là trục trặc phía GitHub, không phải lỗi bài. Chạy lại bằng `gh workflow run phat-hanh.yml`, đừng đẩy thêm commit.
 - **Trình duyệt chỉ cho mỗi lượt tải ngầm chừng 5 phút** (đo trên Chrome 27/12/2026), quá giờ thì cắt. Bài nhiều mà mạng chậm thì máy mới cài vướng ngay. App tự tải tiếp phần thiếu sau 20 giây (`theo`, `bat`, `hoi` trong `app/khoi-dong.js`), đừng bỏ đoạn ấy.
 - `soat-tieng` in vài dòng "mốc 1/2 câu" là bình thường: chữ sáng lên lệch lời một chút ở câu đó. Đáng lo là "vỡ tiếng", "dài khác sổ", "nhịp".
+- **Cất thêm thứ gì vào `localStorage`** thì tìm chữ `hoctot.` trong cả `app/` trước để khỏi trùng tên. Đợt 4 Toán 9 lấy trùng tên với sổ nhận xét đã gửi, suýt gửi sai điểm cho cháu, mà bộ thử vẫn báo đạt.
 - Trong ảnh chụp, nút tốc độ không có chữ là do bộ thử chạy nhanh, không phải lỗi.
 - Địa chỉ kiểu `#/hoc/y/pt1/a` không bị khoá chặng, để còn thử bài.
 - Máy này không có `python` trong đường dẫn lệnh. Sửa nhiều file một lượt thì viết đoạn mã Node trong thư mục tạm, đừng để lại trong dự án. `cong-cu/tao-bieu-tuong.js` đọc thẳng chữ trong `app/nhan-vat.js`, sửa file đó thì thử lại công cụ này.

@@ -233,7 +233,7 @@ export function manViet(goc, { nd, y, kqCau, thoat, xong }) {
   const soChu = () => (v.dem && d.dem ? Math.round((d.dem[0] || 0) * (d.dem[1] || 0) / 10) * 10 : 0);
   function demChu() {
     const kq = h('p', { role: 'status' }), [it, nhieu] = v.dem;
-    const noi1 = () => { const n = soChu(); kq.replaceChildren(chu('span', !n ? `Đề cần khoảng ${v.dem[2]} chữ. Em đếm số dòng, rồi đếm chữ của một dòng dài vừa.` : `Khoảng **${n} chữ**. ${n < it ? 'Còn ngắn. Em xem chỗ nào nói vội thì viết thêm một, hai câu.' : n > nhieu ? 'Hơi dài. Em gạch bớt câu nào nói lại ý cũ.' : 'Vừa đủ rồi đấy.'}`)); };
+    const noi1 = () => { const n = soChu(); kq.replaceChildren(chu('span', !n ? `${de().cau ? 'Đoạn văn' : 'Đề'} cần khoảng ${v.dem[2]} chữ. Em đếm số dòng${de().cau ? ' của riêng đoạn ấy' : ''}, rồi đếm chữ của một dòng dài vừa.` : `Khoảng **${n} chữ**. ${n < it ? 'Còn ngắn. Em xem chỗ nào nói vội thì viết thêm một, hai câu.' : n > nhieu ? 'Hơi dài. Em gạch bớt câu nào nói lại ý cũ.' : 'Vừa đủ rồi đấy.'}`)); };
     const o = (ten, i, max) => h('label', {}, ten, h('input', { type: 'number', inputmode: 'numeric', min: '0', max: String(max), value: (d.dem || [])[i] || '', oninput: (e) => { d.dem = d.dem || [0, 0]; d.dem[i] = Math.max(0, Math.min(max, Math.floor(Number(e.target.value) || 0))); luu(); noi1(); } }));
     noi1();
     return h('div.dem-chu', {}, h('div', {}, o('Số dòng', 0, 80), h('b', { 'aria-hidden': 'true' }, '×'), o('Chữ trong một dòng', 1, 30)), kq);

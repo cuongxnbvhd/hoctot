@@ -50,7 +50,13 @@
   { "id": "doan-van", "ten": "Câu trả lời và đoạn văn", "dich": "Đỉnh Đoạn văn lớp 9", "ki": 1,
   "chang": [
     { "id": "dv1", "lop": 9, "ten": "Câu trả lời ngắn", "file": "lop-9/dv1.json" },
-    { "id": "dv2", "lop": 9, "ten": "Trả lời năm đến bảy dòng", "file": "lop-9/dv2.json" }
+    { "id": "dv2", "lop": 9, "ten": "Trả lời năm đến bảy dòng", "file": "lop-9/dv2.json" },
+    { "id": "dv3", "lop": 9, "ten": "Từ tám câu lên 200 chữ", "file": "lop-9/dv3.json" },
+    { "id": "dv4", "lop": 9, "ten": "Phân tích bốn dòng thơ", "file": "lop-9/dv4.json" },
+    { "id": "dv5", "lop": 9, "ten": "Phân tích cả bài thơ", "file": "lop-9/dv5.json" },
+    { "id": "dv6", "lop": 9, "ten": "Cảm nghĩ về một bài thơ", "file": "lop-9/dv6.json" },
+    { "id": "dv7", "lop": 9, "ten": "Nhân vật, chi tiết trong truyện", "file": "lop-9/dv7.json" },
+    { "id": "dv8", "lop": 9, "ten": "Bàn một chuyện đời sống", "file": "lop-9/dv8.json" }
   ] },
   { "id": "doc-sach", "ten": "Đọc cùng sách", "dich": "Đỉnh Đọc cùng sách",
   "chang": [

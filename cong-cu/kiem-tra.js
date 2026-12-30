@@ -350,7 +350,7 @@ export function soat(chi = []) {
       if (!d.yeu) return loi.add(`${o}: thiếu "yeu", bài mẫu chưa đủ điểm`);
       truong(d.yeu, TRUONG.yeu, `${o} bài chưa đủ điểm`); day([...(d.yeu.bai || []), ...(d.yeu.vi || [])], `${o} bài chưa đủ điểm`);
       if (!(d.yeu.diem < tong) || d.yeu.diem * 4 % 1 || !(d.yeu.bai || []).length || !(d.yeu.vi || []).length) loi.add(`${o}: "yeu" phải có "bai", "vi" và "diem" thấp hơn ${tong}`);
-      if (v.dem) d.phe.forEach((p) => { const n = dem(p.mau.flat()); if (n < v.dem[0] || n > v.dem[1]) loi.add(`${o} "${p.ten}": bài mẫu có ${n} chữ, ngoài khoảng ${v.dem[0]} đến ${v.dem[1]}`); });
+      if (v.dem) d.phe.forEach((p) => { const n = dem(d.cau ? p.mau[p.mau.length - 1] : p.mau.flat()); if (n < v.dem[0] || n > v.dem[1]) loi.add(`${o} "${p.ten}": bài mẫu có ${n} chữ, ngoài khoảng ${v.dem[0]} đến ${v.dem[1]}`); });
     });
   }
   function baiDai(v, noi, co, lop9) {

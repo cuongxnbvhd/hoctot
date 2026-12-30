@@ -12,8 +12,10 @@ const doiTen = (them) => { for (const x of ['muc-luc.json', dau.file]) { const f
 const cong = await congTrong(); let app = await moApp(sao, cong); const c = await mayTinh({ them: ['--autoplay-policy=no-user-gesture-required'] }), ip = await c.may('iPad', 1024, 768, app.url + '?offline');
 const goiLai = () => ip.js(`dispatchEvent(new Event('online'));document.dispatchEvent(new Event('visibilitychange'))`), ban = () => ip.js(`return (await caches.keys()).join(',')`);
 try {
+  // Lần đóng gói đầu soát trọn kho bài. Các lần sau chỉ khác tên một chặng nên bản sao này khỏi soát lại, nhanh hơn nhiều
+  const b1 = goi(); writeFileSync(join(sao, 'cong-cu', 'kiem-tra.js'), `export const soat = () => ({ loi: [], tom: '', thieuTieng: [] });\n`);
   // Máy mới cài, vướng một file chưa khớp quá lâu nên hỏng cả lượt tải đầu: cứ để app mở, nó phải tự tải tiếp
-  const b1 = goi(), ml = join(sao, 'noi-dung', mon.thu_muc, 'muc-luc.json'), dung = readFileSync(ml, 'utf8'); writeFileSync(ml, dung + ' '); await ip.mo();
+  const ml = join(sao, 'noi-dung', mon.thu_muc, 'muc-luc.json'), dung = readFileSync(ml, 'utf8'); writeFileSync(ml, dung + ' '); await ip.mo();
   p.dung('lượt tải đầu hỏng thật', await ip.doi(`!(await navigator.serviceWorker.getRegistration())&&(await caches.keys()).length===1`, 40000)); writeFileSync(ml, dung);
   p.dung('lần đầu mở không tự tải lại trang', await ip.doi(`!!navigator.serviceWorker.controller`, 40000) && !(await ip.chu()).includes('Vừa cập nhật'));
   p.dung('tải xong thì báo Đã tải đủ bài', await ip.doi(`document.querySelector('.bao-nho')?.innerText.includes('Đã tải đủ bài')`, 40000));

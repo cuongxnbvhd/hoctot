@@ -1,7 +1,8 @@
 // CHỌN NÚI: mỗi mạch là một ngọn núi. Tấm này mở ra khi chạm tên mạch ở bảng bên; thêm bao nhiêu mạch thì bảng bên vẫn thế.
 import { h, hinh, hinhMau } from '../dom.js';
 import { nuiNho } from '../canh-nui.js';
-import { baiDoi, mach, tinhTrang } from '../hoc-lieu.js';
+import { baiDoi, kiemTra, mach, tinhTrang } from '../hoc-lieu.js';
+import { moTamKt, theKt } from './tam-kt.js';
 
 export const cacMon = () => [...new Set(mach.map((m) => m.mon))];
 export const mauMon = (mon) => mon.mau || '#1B6BE8';
@@ -37,7 +38,9 @@ export function moChonNui(m, chon) {
     tam.replaceChildren(h('header', {}, h('h2', {}, 'Chọn núi để leo'), h('button.nut-tron', { type: 'button', 'aria-label': 'Đóng', onclick: dong }, hinh('dong'))),
       ...(cacMon().length > 1 ? [theMon(mon, (x) => { mon = x; lop9 = x === m.mon && laLop9(m); ve(); })] : []),
       ...(hai ? [h('div.nhom-lop', { role: 'group', 'aria-label': 'Chọn lớp' }, NHOM.map(([ten, k]) => h('button', { type: 'button', 'aria-pressed': String(k === lop9), onclick: () => { lop9 = k; ve(); } }, ten)))] : []), than);
-    than.replaceChildren(...ds.flatMap((x) => (x.ki && x.ki !== ki ? [h('h3.hoc-ki', {}, `Học kì ${ki = x.ki}`), the(x)] : [the(x)]))); than.scrollTop = 0;
+    // Bài kiểm tra đứng ngay sau ngọn núi cuối cùng của nó
+    const sau = (x) => kiemTra.filter((k) => k.mon === mon && ds.filter((m1) => k.nui.includes(m1.id)).pop() === x).map((k) => theKt(k, () => { dong(); moTamKt(k); }));
+    than.replaceChildren(...ds.flatMap((x) => [...(x.ki && x.ki !== ki ? [h('h3.hoc-ki', {}, `Học kì ${ki = x.ki}`)] : []), the(x), ...sau(x)])); than.scrollTop = 0;
     tam.classList.toggle('it', cacMon().length < 2 && mach.length < 3);
   };
   ve();

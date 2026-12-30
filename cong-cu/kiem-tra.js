@@ -545,18 +545,25 @@ export function soat(chi = []) {
     }
     const nguon = [...nui.flatMap((m) => [...m.chang, ...(m.thi ? [m.thi] : [])]).map((c) => doc1(`${mon.thu_muc}/${c.file}`)), f].filter(Boolean).flatMap((c) => c.y.flatMap((y) => y.cau.map((cau) => ({ ma: `${c.id}/${cau.id}`, cau, y, chang: c }))));
     (f.bo || []).forEach((t) => { if (!nguon.some((x) => x.ma === t)) loi.add(`${f.id}: "bo" có câu không tồn tại: ${t}`); });
-    const co = new Set(); let du = true;
+    const co = new Set(), nuiCo = new Set(); let du = true;
+    if (new Set(k.nui).size < k.nui.length) loi.add(`${f.id}: "nui" có mã mạch ghi hai lần`);
+    if (!k.ki) loi.add(`${f.id}: thiếu "ki" trong muc-luc.json`);
+    f.phan.forEach((p, i) => { if (!p.dang === !p.bai || !!p.bai !== (i === f.phan.length - 1)) loi.add(`${f.id} phần "${p.ten}": các phần đầu có "dang", phần cuối cùng và chỉ phần ấy có "bai"`); });
     phanMay(f).forEach((p) => {
       const o = `${f.id} phần "${p.ten}"`; truong(p, ['ten', 'dang', 'diem', 'bac', 'lay'], o);
-      if (p.bac ? p.dang !== 'dung-sai' || p.bac.length !== 5 || p.bac[0] !== 0 || p.bac.some((x, i) => i && x <= p.bac[i - 1]) : p.dang === 'dung-sai' || !(p.diem > 0)) loi.add(`${o}: câu đúng sai bốn ý thì có "bac" năm số tăng dần từ 0, dạng khác thì có "diem"`);
+      if (p.bac ? p.dang !== 'dung-sai' || p.bac.join() !== '0,0.1,0.25,0.5,1' : p.dang === 'dung-sai' || !(p.diem > 0)) loi.add(`${o}: câu đúng sai bốn ý thì có "bac" là 0; 0,1; 0,25; 0,5; 1, dạng khác thì có "diem"`);
       p.lay.forEach((r, i) => {
         truong(r, ['tu', 'cau'], `${o} hàng ${i + 1}`);
-        r.tu.forEach((t) => { co.add(t.split('/')[0]); if (!nguonHang({}, p, { tu: [t] }, nguon).length) loi.add(`${o} hàng ${i + 1}: "${t}" không có câu dạng ${p.dang} nào`); });
+        const lay = [].concat(r.cau), ra = nguonHang(f, p, r, nguon).filter((x) => (Array.isArray(r.cau) ? lay[x.cau.muc - 1] : r.cau) > 0);
+        ra.forEach((x) => co.add(x.chang.id));
+        nui.filter((m) => lay.some((n) => n > 0) && ra.every((x) => m.chang.some((c) => c.id === x.chang.id) || (m.thi && x.chang.id === m.thi.id))).forEach((m) => nuiCo.add(m));
+        r.tu.forEach((t) => { if (!nguonHang({}, p, { tu: [t] }, nguon).length) loi.add(`${o} hàng ${i + 1}: "${t}" không có câu dạng ${p.dang} nào`); });
         if (p.dang === 'chon') nguonHang(f, p, r, nguon).forEach((x) => { if (x.cau.nhieu.length !== 3) loi.add(`${o} hàng ${i + 1}: ${x.ma} không đủ bốn đáp án như đề thi, cho vào "bo"`); });
         [].concat(r.cau).forEach((n, m) => { const kho = nguonHang(f, p, r, nguon).filter((x) => !Array.isArray(r.cau) || x.cau.muc === m + 1).length; if (kho < n * 2) { du = false; loi.add(`${o} hàng ${i + 1}: lấy ${n} câu${Array.isArray(r.cau) ? ` mức ${m + 1}` : ''} mà chỉ có ${kho} câu, cần ít nhất ${n * 2} để thi lại có câu khác`); } });
       });
     });
-    nui.forEach((m) => m.chang.forEach((c) => { if (!co.has(c.id)) loi.add(`${f.id}: khung đề chưa có câu nào của chặng ${c.id}`); }));
+    nui.forEach((m) => m.chang.forEach((c) => { if (!co.has(c.id)) loi.add(`${f.id}: khung đề không bao giờ ra câu nào của chặng ${c.id}`); }));
+    nui.forEach((m) => { if (!nuiCo.has(m)) loi.add(`${f.id}: núi ${m.id} chưa có hàng nào của riêng nó, có đề sẽ vắng hẳn núi ấy`); });
     // Bốc thử nhiều đề: đủ câu, không trùng, đề sau không gặp lại câu của đề trước, làm đúng hết thì đủ điểm
     let truoc = [];
     for (let k2 = 0; du && k2 < 60; k2++) try {
@@ -571,10 +578,10 @@ export function soat(chi = []) {
     vo.bai.forEach((b, i) => {
       const o = `${f.id} ${b.ten}`; truong(b, ['ten', 'diem', 'muc', 'de'], o);
       if (b.ten !== `Bài ${i + 1}`) loi.add(`${o}: tên bài phải là "Bài ${i + 1}"`);
-      b.muc.forEach((m, j) => { const q = `${o} mục chấm ${j + 1}`; truong(m, TRUONG.muc, q); TRUONG.muc.forEach((t) => { if (!m[t]) loi.add(`${q}: thiếu "${t}"`); }); ['dat', 'chua'].forEach((t) => chuoi(m[t], q)); if (/[$*]/.test(m.khen + m.sua + m.sua_ngan)) loi.add(`${q}: "khen", "sua", "sua_ngan" đi thẳng vào lời nhận xét, viết bằng lời, không dùng ký hiệu`); if ((m.diem * 4) % 1) loi.add(`${q}: điểm phải là 0,25 hoặc bội của nó`); });
+      b.muc.forEach((m, j) => { const q = `${o} mục chấm ${j + 1}`; truong(m, [...TRUONG.muc, 'nua'], q); TRUONG.muc.forEach((t) => { if (!m[t]) loi.add(`${q}: thiếu "${t}"`); }); if (!m.nua !== !!((m.diem * 2) % 1)) loi.add(`${q}: mục 0,5 điểm hay bội của 0,5 thì phải có "nua", mục 0,25 thì không chấm nửa được nên bỏ "nua"`); ['dat', 'nua', 'chua'].forEach((t) => chuoi(m[t] || '', q)); if (/[$*]/.test(m.khen + m.sua + m.sua_ngan)) loi.add(`${q}: "khen", "sua", "sua_ngan" đi thẳng vào lời nhận xét, viết bằng lời, không dùng ký hiệu`); if ((m.diem * 4) % 1) loi.add(`${q}: điểm phải là 0,25 hoặc bội của nó`); });
       if (cong(b.muc.map((m) => m.diem)) !== b.diem) loi.add(`${o}: các mục chấm cộng lại không bằng ${b.diem} điểm`);
       if (b.de.length < 3) loi.add(`${o}: cần ít nhất ba đề tương đương`);
-      b.de.forEach((d, j) => { const q = `${o} đề ${j + 1}`; truong(d, ['hoi', 'doc', 'hinh', 'mau', 'pt', 'dk', 'ks', 'tg', 'bh'], q); if (!d.hoi || !d.doc) loi.add(`${q}: thiếu "hoi" hoặc "doc"`); chuoi(d.doc, q); if (d.hinh) hinh(d.hinh, q); if (d.mau.length !== b.muc.length) loi.add(`${q}: bài giải mẫu phải có ${b.muc.length} bước, mỗi mục chấm một bước`); mauVo(d, d.mau, f.id, q); });
+      b.de.forEach((d, j) => { const q = `${o} đề ${j + 1}`; truong(d, ['hoi', 'doc', 'hinh', 'mau', 'cham', 'pt', 'dk', 'ks', 'tg', 'bh'], q); if (d.cham && d.cham.length !== b.muc.length) loi.add(`${q}: "cham" phải có ${b.muc.length} dòng, mỗi mục chấm một dòng, không dặn gì thì để trống`); (d.cham || []).forEach((x) => chuoi(x, q)); if (!d.hoi || !d.doc) loi.add(`${q}: thiếu "hoi" hoặc "doc"`); chuoi(d.doc, q); if (d.hinh) hinh(d.hinh, q); if (d.mau.length !== b.muc.length) loi.add(`${q}: bài giải mẫu phải có ${b.muc.length} bước, mỗi mục chấm một bước`); mauVo(d, d.mau, f.id, q); });
     });
     const gop = gopTuLuan(f, chonTuLuan(f)), het = diemMay(f, raDeDung());
     function raDeDung() { return !du ? [] : raDe(f, nguon).map((x) => ({ phan: x.phan, dung: true, diem: f.phan[x.phan].bac ? f.phan[x.phan].bac[4] : f.phan[x.phan].diem })); }

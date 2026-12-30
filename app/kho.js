@@ -28,9 +28,9 @@ export function boBaiDo() { if (banGoc === null) localStorage.removeItem(KHOA_TH
 // Bài kiểm tra học kì đang làm dở, chỗ riêng nên không đụng bài thi cuối núi: { mã bài kiểm tra: bài dở }. Không ghi mã thì bỏ hết
 const KHOA_KT = 'hoctot.kt';
 const cacKtDo = () => { try { return JSON.parse(localStorage.getItem(KHOA_KT) || '{}') || {}; } catch (e) { return {}; } };
-const ghiKtDo = (ds) => { try { if (Object.keys(ds).length) localStorage.setItem(KHOA_KT, JSON.stringify(ds)); else localStorage.removeItem(KHOA_KT); } catch (e) { /* hết chỗ thì thôi, bài vẫn làm tiếp được */ } };
-export const ktDo = (id) => (banGoc === null && cacKtDo()[id]) || null;
-export function luuKtDo(id, b) { if (banGoc === null) ghiKtDo({ ...cacKtDo(), [id]: b }); }
+const ghiKtDo = (ds) => { try { if (Object.keys(ds).length) localStorage.setItem(KHOA_KT, JSON.stringify(ds)); else localStorage.removeItem(KHOA_KT); return true; } catch (e) { return false; } };      // hết chỗ thì trả false, bài vẫn làm tiếp được
+export const ktDo = (id) => { const b = banGoc === null && cacKtDo()[id]; return b && b.het > 0 && b.phut > 0 && Array.isArray(b.hang) && Array.isArray(b.anh) ? b : null; };
+export const luuKtDo = (id, b) => banGoc !== null || ghiKtDo({ ...cacKtDo(), [id]: b });
 export function boKtDo(id) { if (banGoc !== null) return; const ds = id ? cacKtDo() : {}; delete ds[id]; ghiKtDo(ds); }
 
 const hai = (n) => String(n).padStart(2, '0');

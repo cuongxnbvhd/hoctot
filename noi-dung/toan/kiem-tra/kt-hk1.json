@@ -37,15 +37,15 @@
         {
           "ten": "Bài 1", "diem": 1,
           "muc": [
-            { "ten": "Câu a, rút gọn", "diem": 0.5, "dat": "Quy đồng đúng, gom tử đúng và rút gọn ra đúng kết quả của bài giải. Con làm cách khác mà đúng thì vẫn đạt. Quy đồng đúng mà gom tử nhầm một dấu, hoặc dừng lại khi còn rút gọn được nữa, thì cho một nửa.", "chua": "Chưa tìm được mẫu chung, hoặc lấy tử trừ tử, mẫu trừ mẫu.", "khen": "Bài 1, con rút gọn biểu thức rất gọn gàng.", "sua": "Bài 1 câu a, con phân tích mẫu thành tích, quy đồng, rồi đặt nhân tử chung ở tử mới rút gọn.", "sua_ngan": "câu rút gọn của Bài 1" },
-            { "ten": "Câu b, tìm x", "diem": 0.5, "dat": "Cho kết quả câu a bằng số đề hỏi, tìm đúng $x$ và đối chiếu điều kiện. Con làm cách khác mà đúng thì vẫn đạt. Tìm được căn của $x$ mà quên bình phương, tìm đúng $x$ mà quên đối chiếu điều kiện, hoặc câu a sai nhưng câu b làm đúng cách, thì cho một nửa.", "chua": "Chỉ ghi đáp số mà không có cách làm, hoặc bỏ trống.", "khen": "Bài 1, con tìm x đúng và đủ bước.", "sua": "Bài 1 câu b, con dùng kết quả đã rút gọn, tìm căn của x trước, bình phương lên rồi đối chiếu điều kiện.", "sua_ngan": "câu tìm x của Bài 1" }
+            { "ten": "Câu a, rút gọn", "diem": 0.5, "dat": "Quy đồng, gom tử và rút gọn ra đúng kết quả của bài giải. Làm cách khác mà đúng vẫn đạt. Kết quả viết khác bài giải thì thay $~x = 1$ vào cả hai, ra bằng nhau là đúng.", "nua": "Tìm đúng mẫu chung mà nhầm một chỗ khi nhân, gom tử hay rút gọn; hoặc dừng lại khi còn rút gọn được nữa.", "chua": "Chưa tìm được mẫu chung, lấy tử trừ tử và mẫu trừ mẫu, hoặc chỉ ghi kết quả.", "khen": "Bài 1, con rút gọn biểu thức rất gọn gàng.", "sua": "Bài 1 câu a, con phân tích mẫu thành tích, quy đồng, rồi đặt nhân tử chung ở tử mới rút gọn.", "sua_ngan": "câu rút gọn của Bài 1" },
+            { "ten": "Câu b, tìm x", "diem": 0.5, "dat": "Cho kết quả câu a bằng số đề hỏi, tìm đúng $x$ và đối chiếu điều kiện. Làm cách khác mà đúng vẫn đạt.", "nua": "Quên đối chiếu điều kiện, quên bình phương căn của $x$, tính nhầm một chỗ, hoặc chỉ thử một số thấy đúng. Câu a sai mà câu b làm đúng cách theo kết quả ấy cũng được một nửa, không cho hơn dù ra đúng số.", "chua": "Chỉ ghi đáp số, hoặc ra căn của $x$ là số âm mà vẫn bình phương lên.", "khen": "Bài 1, con tìm x đúng và đủ bước.", "sua": "Bài 1 câu b, con dùng kết quả đã rút gọn, tìm căn của x trước, bình phương lên rồi đối chiếu điều kiện.", "sua_ngan": "câu tìm x của Bài 1" }
           ],
           "de": [
             {
               "hoi": "Rút gọn, mẫu x trừ 16",
               "doc": "Cho biểu thức $~A = sqrt(x)/(sqrt(x) - 4) - (8sqrt(x))/(x - 16)$ với $~x >= 0$, $~x != 16$.\na) Rút gọn $A$.\nb) Tìm $x$ để $~A = 1/3$.",
               "mau": [
-                "a) Vì $x - 16 = (sqrt(x) - 4)(sqrt(x) + 4)$ nên mẫu chung là $x - 16$.\n$~A = (sqrt(x)(sqrt(x) + 4) - 8sqrt(x))/(x - 16)$\nTử là: $sqrt(x)(sqrt(x) + 4) - 8sqrt(x) = x - 4sqrt(x) = sqrt(x)(sqrt(x) - 4)$\n$~A = (sqrt(x)(sqrt(x) - 4))/((sqrt(x) - 4)(sqrt(x) + 4))$\nVậy $~A = sqrt(x)/(sqrt(x) + 4)$.",
+                "a) Vì $x - 16 = (sqrt(x) - 4)(sqrt(x) + 4)$ nên mẫu chung là $x - 16$.\n$~A = (sqrt(x)(sqrt(x) + 4) - 8sqrt(x))/(x - 16)$\nTử là: $sqrt(x)(sqrt(x) + 4) - 8sqrt(x) = x - 4sqrt(x)$\nĐặt nhân tử chung: $x - 4sqrt(x) = sqrt(x)(sqrt(x) - 4)$\n$~A = (sqrt(x)(sqrt(x) - 4))/((sqrt(x) - 4)(sqrt(x) + 4))$\nVậy $~A = sqrt(x)/(sqrt(x) + 4)$.",
                 "b) $~A = 1/3$ khi $~sqrt(x)/(sqrt(x) + 4) = 1/3$, suy ra $~3sqrt(x) = sqrt(x) + 4$.\nTừ đó $~2sqrt(x) = 4$ nên $~sqrt(x) = 2$, suy ra $~x = 4$ (thoả mãn điều kiện).\nVậy $~x = 4$."
               ]
             },
@@ -53,7 +53,7 @@
               "hoi": "Rút gọn, mẫu x trừ 36",
               "doc": "Cho biểu thức $~A = sqrt(x)/(sqrt(x) - 6) - (12sqrt(x))/(x - 36)$ với $~x >= 0$, $~x != 36$.\na) Rút gọn $A$.\nb) Tìm $x$ để $~A = 2/5$.",
               "mau": [
-                "a) Vì $x - 36 = (sqrt(x) - 6)(sqrt(x) + 6)$ nên mẫu chung là $x - 36$.\n$~A = (sqrt(x)(sqrt(x) + 6) - 12sqrt(x))/(x - 36)$\nTử là: $sqrt(x)(sqrt(x) + 6) - 12sqrt(x) = x - 6sqrt(x) = sqrt(x)(sqrt(x) - 6)$\n$~A = (sqrt(x)(sqrt(x) - 6))/((sqrt(x) - 6)(sqrt(x) + 6))$\nVậy $~A = sqrt(x)/(sqrt(x) + 6)$.",
+                "a) Vì $x - 36 = (sqrt(x) - 6)(sqrt(x) + 6)$ nên mẫu chung là $x - 36$.\n$~A = (sqrt(x)(sqrt(x) + 6) - 12sqrt(x))/(x - 36)$\nTử là: $sqrt(x)(sqrt(x) + 6) - 12sqrt(x) = x - 6sqrt(x)$\nĐặt nhân tử chung: $x - 6sqrt(x) = sqrt(x)(sqrt(x) - 6)$\n$~A = (sqrt(x)(sqrt(x) - 6))/((sqrt(x) - 6)(sqrt(x) + 6))$\nVậy $~A = sqrt(x)/(sqrt(x) + 6)$.",
                 "b) $~A = 2/5$ khi $~sqrt(x)/(sqrt(x) + 6) = 2/5$, suy ra $~5sqrt(x) = 2sqrt(x) + 12$.\nTừ đó $~3sqrt(x) = 12$ nên $~sqrt(x) = 4$, suy ra $~x = 16$ (thoả mãn điều kiện).\nVậy $~x = 16$."
               ]
             },
@@ -61,7 +61,7 @@
               "hoi": "Rút gọn, mẫu x trừ 9",
               "doc": "Cho biểu thức $~A = sqrt(x)/(sqrt(x) - 3) - (6sqrt(x))/(x - 9)$ với $~x >= 0$, $~x != 9$.\na) Rút gọn $A$.\nb) Tìm $x$ để $~A = 5/8$.",
               "mau": [
-                "a) Vì $x - 9 = (sqrt(x) - 3)(sqrt(x) + 3)$ nên mẫu chung là $x - 9$.\n$~A = (sqrt(x)(sqrt(x) + 3) - 6sqrt(x))/(x - 9)$\nTử là: $sqrt(x)(sqrt(x) + 3) - 6sqrt(x) = x - 3sqrt(x) = sqrt(x)(sqrt(x) - 3)$\n$~A = (sqrt(x)(sqrt(x) - 3))/((sqrt(x) - 3)(sqrt(x) + 3))$\nVậy $~A = sqrt(x)/(sqrt(x) + 3)$.",
+                "a) Vì $x - 9 = (sqrt(x) - 3)(sqrt(x) + 3)$ nên mẫu chung là $x - 9$.\n$~A = (sqrt(x)(sqrt(x) + 3) - 6sqrt(x))/(x - 9)$\nTử là: $sqrt(x)(sqrt(x) + 3) - 6sqrt(x) = x - 3sqrt(x)$\nĐặt nhân tử chung: $x - 3sqrt(x) = sqrt(x)(sqrt(x) - 3)$\n$~A = (sqrt(x)(sqrt(x) - 3))/((sqrt(x) - 3)(sqrt(x) + 3))$\nVậy $~A = sqrt(x)/(sqrt(x) + 3)$.",
                 "b) $~A = 5/8$ khi $~sqrt(x)/(sqrt(x) + 3) = 5/8$, suy ra $~8sqrt(x) = 5sqrt(x) + 15$.\nTừ đó $~3sqrt(x) = 15$ nên $~sqrt(x) = 5$, suy ra $~x = 25$ (thoả mãn điều kiện).\nVậy $~x = 25$."
               ]
             },
@@ -69,7 +69,7 @@
               "hoi": "Rút gọn, mẫu x trừ 25",
               "doc": "Cho biểu thức $~A = sqrt(x)/(sqrt(x) - 5) - (10sqrt(x))/(x - 25)$ với $~x >= 0$, $~x != 25$.\na) Rút gọn $A$.\nb) Tìm $x$ để $~A = 3/8$.",
               "mau": [
-                "a) Vì $x - 25 = (sqrt(x) - 5)(sqrt(x) + 5)$ nên mẫu chung là $x - 25$.\n$~A = (sqrt(x)(sqrt(x) + 5) - 10sqrt(x))/(x - 25)$\nTử là: $sqrt(x)(sqrt(x) + 5) - 10sqrt(x) = x - 5sqrt(x) = sqrt(x)(sqrt(x) - 5)$\n$~A = (sqrt(x)(sqrt(x) - 5))/((sqrt(x) - 5)(sqrt(x) + 5))$\nVậy $~A = sqrt(x)/(sqrt(x) + 5)$.",
+                "a) Vì $x - 25 = (sqrt(x) - 5)(sqrt(x) + 5)$ nên mẫu chung là $x - 25$.\n$~A = (sqrt(x)(sqrt(x) + 5) - 10sqrt(x))/(x - 25)$\nTử là: $sqrt(x)(sqrt(x) + 5) - 10sqrt(x) = x - 5sqrt(x)$\nĐặt nhân tử chung: $x - 5sqrt(x) = sqrt(x)(sqrt(x) - 5)$\n$~A = (sqrt(x)(sqrt(x) - 5))/((sqrt(x) - 5)(sqrt(x) + 5))$\nVậy $~A = sqrt(x)/(sqrt(x) + 5)$.",
                 "b) $~A = 3/8$ khi $~sqrt(x)/(sqrt(x) + 5) = 3/8$, suy ra $~8sqrt(x) = 3sqrt(x) + 15$.\nTừ đó $~5sqrt(x) = 15$ nên $~sqrt(x) = 3$, suy ra $~x = 9$ (thoả mãn điều kiện).\nVậy $~x = 9$."
               ]
             }
@@ -78,13 +78,13 @@
         {
           "ten": "Bài 2", "diem": 1,
           "muc": [
-            { "ten": "Gọi ẩn, lập hệ", "diem": 0.5, "dat": "Nói rõ $x$, $y$ là gì, có điều kiện, và viết đúng cả hai phương trình. Con gọi ẩn khác, hoặc chỉ dùng một ẩn rồi lập một phương trình, mà đúng thì vẫn đạt. Đúng một phương trình, hoặc hệ đúng mà không nói $x$, $y$ là gì hay quên điều kiện, thì cho một nửa.", "chua": "Chưa viết đúng phương trình nào.", "khen": "Bài 2, con dịch đề thành hệ phương trình rất đúng.", "sua": "Bài 2, con ghi rõ mỗi ẩn là gì, kèm điều kiện, rồi mỗi câu có số trong đề viết thành một phương trình.", "sua_ngan": "bước lập hệ của Bài 2" },
-            { "ten": "Giải hệ, trả lời", "diem": 0.5, "dat": "Có viết các bước giải, ra đúng hai số và trả lời đúng điều đề hỏi. Giải bằng thế hay cộng đại số đều được. Ra đúng hai số mà không ghi bước giải nào, hoặc quên câu trả lời, thì cho một nửa. Hệ lập sai nhưng giải đúng hệ ấy và có trả lời thì cũng cho một nửa.", "chua": "Chưa giải ra, hoặc giải sai cách.", "khen": "Bài 2, con giải hệ đủ bước và trả lời đúng câu hỏi.", "sua": "Bài 2, con viết đủ các bước giải hệ, thử lại hai số vào đề rồi mới viết câu trả lời.", "sua_ngan": "bước giải hệ và trả lời của Bài 2" }
+            { "ten": "Gọi ẩn, lập hệ", "diem": 0.5, "dat": "Nói rõ $x$, $y$ là gì, có điều kiện, viết đúng cả hai phương trình. Gọi ẩn khác, hoặc chỉ dùng một ẩn với một phương trình, mà đúng vẫn đạt. Phương trình viết khác bài giải thì thay hai đáp số vào, hai vế bằng nhau là đúng.", "nua": "Đúng một phương trình, hoặc hệ đúng mà không nói $x$, $y$ là gì hay quên điều kiện.", "chua": "Chưa viết đúng phương trình nào.", "khen": "Bài 2, con dịch đề thành hệ phương trình rất đúng.", "sua": "Bài 2, con ghi rõ mỗi ẩn là gì, kèm điều kiện, rồi tìm hai điều đề cho biết, mỗi điều viết thành một phương trình.", "sua_ngan": "bước lập hệ của Bài 2" },
+            { "ten": "Giải hệ, trả lời", "diem": 0.5, "dat": "Có viết các bước giải, ra đúng hai số và trả lời đúng điều đề hỏi. Thế hay cộng đại số đều được. Quên ghi câu thoả mãn điều kiện vẫn đạt.", "nua": "Đúng cách mà tính nhầm một chỗ; quên câu trả lời; hoặc lập được hệ rồi bấm máy ra đúng hai số mà không ghi bước giải. Hệ lập sai mà giải đúng hệ ấy cũng được một nửa, kể cả khi ra số vô lí mà con có nhận ra.", "chua": "Chưa giải ra, giải sai cách, hoặc chỉ ghi hai số mà không có phương trình nào.", "khen": "Bài 2, con giải hệ đủ bước và trả lời đúng câu hỏi.", "sua": "Bài 2, con viết đủ các bước giải hệ, thử lại hai số vào đề rồi mới viết câu trả lời.", "sua_ngan": "bước giải hệ và trả lời của Bài 2" }
           ],
           "de": [
             {
               "hoi": "Vé xe đi biển",
-              "doc": "Một nhóm 40 người, gồm người lớn và trẻ em, đi xe khách ra biển chơi. Vé xe của mỗi người lớn là 150 nghìn đồng, vé trẻ em được giảm 40% so với vé người lớn. Tiền vé của cả nhóm hết 5100 nghìn đồng. Hỏi nhóm có bao nhiêu người lớn, bao nhiêu trẻ em?",
+              "doc": "Giải bài toán sau bằng cách lập phương trình hoặc hệ phương trình.\nMột nhóm 40 người, gồm người lớn và trẻ em, đi xe khách ra biển chơi. Vé xe của mỗi người lớn là 150 nghìn đồng, vé trẻ em được giảm 40% so với vé người lớn. Tiền vé của cả nhóm hết 5100 nghìn đồng. Hỏi nhóm có bao nhiêu người lớn, bao nhiêu trẻ em?",
               "pt": "he(x + y = 40; 150x + 90y = 5100)",
               "mau": [
                 "Gọi số người lớn là $x$, số trẻ em là $y$ (người). Điều kiện: $x$, $y$ là số tự nhiên khác 0.\nNhóm có 40 người nên $~x + y = 40$.\nVé trẻ em có giá là $150 * (100 - 40)/100 = 90$ (nghìn đồng).\nTiền vé hết 5100 nghìn đồng nên $~150x + 90y = 5100$.\nTa có hệ phương trình $~he(x + y = 40; 150x + 90y = 5100)$",
@@ -93,7 +93,7 @@
             },
             {
               "hoi": "Cửa hàng đồ điện",
-              "doc": "Ở một cửa hàng đồ điện, giá niêm yết của một chiếc quạt và một nồi cơm điện cộng lại là 1500 nghìn đồng. Dịp khuyến mãi, quạt được giảm 10%, nồi cơm điện được giảm 20% nên mua cả hai món chỉ phải trả 1260 nghìn đồng. Tính giá niêm yết của mỗi món.",
+              "doc": "Giải bài toán sau bằng cách lập phương trình hoặc hệ phương trình.\nỞ một cửa hàng đồ điện, giá niêm yết của một chiếc quạt và một nồi cơm điện cộng lại là 1500 nghìn đồng. Dịp khuyến mãi, quạt được giảm 10%, nồi cơm điện được giảm 20% nên mua cả hai món chỉ phải trả 1260 nghìn đồng. Tính giá niêm yết của mỗi món.",
               "pt": "he(x + y = 1500; 0,9x + 0,8y = 1260)",
               "mau": [
                 "Gọi giá niêm yết của chiếc quạt là $x$, của nồi cơm điện là $y$ (nghìn đồng). Điều kiện: $~x > 0$, $~y > 0$.\nGiá niêm yết cộng lại là 1500 nghìn đồng nên $~x + y = 1500$.\nSau khi giảm, quạt còn $0,9x$, nồi cơm điện còn $0,8y$ nên $~0,9x + 0,8y = 1260$.\nTa có hệ phương trình $~he(x + y = 1500; 0,9x + 0,8y = 1260)$",
@@ -102,7 +102,7 @@
             },
             {
               "hoi": "Tủ sách của lớp",
-              "doc": "Tủ sách của lớp 9A có 120 quyển, gồm truyện và sách tham khảo. Sau đợt góp sách, số quyển truyện tăng 20%, số quyển sách tham khảo tăng 10% nên tủ có 139 quyển. Hỏi trước đợt góp sách, tủ có bao nhiêu quyển truyện, bao nhiêu quyển sách tham khảo?",
+              "doc": "Giải bài toán sau bằng cách lập phương trình hoặc hệ phương trình.\nTủ sách của lớp 9A có 120 quyển, gồm truyện và sách tham khảo. Sau đợt góp sách, số quyển truyện tăng 20%, số quyển sách tham khảo tăng 10% nên tủ có 139 quyển. Hỏi trước đợt góp sách, tủ có bao nhiêu quyển truyện, bao nhiêu quyển sách tham khảo?",
               "pt": "he(x + y = 120; 1,2x + 1,1y = 139)",
               "mau": [
                 "Gọi số quyển truyện lúc đầu là $x$, số quyển sách tham khảo lúc đầu là $y$ (quyển). Điều kiện: $x$, $y$ là số tự nhiên khác 0.\nLúc đầu tủ có 120 quyển nên $~x + y = 120$.\nSau đợt góp sách có $1,2x$ quyển truyện và $1,1y$ quyển sách tham khảo nên $~1,2x + 1,1y = 139$.\nTa có hệ phương trình $~he(x + y = 120; 1,2x + 1,1y = 139)$",
@@ -114,38 +114,41 @@
         {
           "ten": "Bài 3", "diem": 1,
           "muc": [
-            { "ten": "Vẽ hình, câu a", "diem": 0.5, "dat": "Có hình đúng đề và chứng minh đủ các bước như bài giải, bước nào cũng nói vì sao. Con làm cách khác mà đúng thì vẫn đạt. Hình đúng và chứng minh được chừng một nửa, hoặc chứng minh đủ mà không có hình, thì cho một nửa.", "chua": "Hình sai đề, hoặc chỉ nói nhìn hình thấy thế mà không chứng minh.", "khen": "Bài 3, hình con vẽ rõ, chứng minh có lí do từng bước.", "sua": "Bài 3 câu a, con vẽ hình đủ chữ, rồi mỗi bước viết thêm vì sao.", "sua_ngan": "phần chứng minh của Bài 3" },
-            { "ten": "Câu b, tính", "diem": 0.5, "dat": "Có viết cách tính, ra đúng cả góc và độ dài. Con tính theo thứ tự khác mà đúng thì vẫn đạt. Số cuối lệch chút ít vì con làm tròn sớm thì vẫn đạt. Chưa làm được câu a mà câu b đúng cũng vẫn đạt. Đúng một trong hai số thì cho một nửa.", "chua": "Chỉ ghi đáp số mà không có cách tính, hoặc sai cả hai số.", "khen": "Bài 3, con tính góc và độ dài đều đúng.", "sua": "Bài 3 câu b, con tìm tam giác vuông có sẵn hai số đã biết, rồi chọn sin, cos hoặc tan cho hợp.", "sua_ngan": "phần tính toán của Bài 3" }
+            { "ten": "Vẽ hình, câu a", "diem": 0.5, "dat": "Có hình đúng đề, chứng minh đủ các bước, bước nào cũng có lí do. Hình lật ngược, xoay, hơi méo vẫn đúng. Làm cách khác mà đúng, hoặc thiếu một lí do nhỏ, vẫn đạt.", "nua": "Chứng minh đủ mà hình thiếu hoặc sai; thiếu từ hai lí do trở lên; hoặc mới làm được nửa bài, xem dòng \"Riêng đề này\".", "chua": "Không chứng minh được bước nào, hoặc chỉ nói nhìn hình thấy thế.", "khen": "Bài 3, hình con vẽ rõ, chứng minh có lí do từng bước.", "sua": "Bài 3 câu a, con vẽ hình đủ chữ, rồi mỗi bước viết thêm vì sao.", "sua_ngan": "phần chứng minh của Bài 3" },
+            { "ten": "Câu b, tính", "diem": 0.5, "dat": "Có viết cách tính, ra đúng cả góc và độ dài. Tính theo thứ tự khác mà đúng vẫn đạt. Độ dài lệch không quá 0,1 vì làm tròn sớm, quên đơn vị, hay chưa làm được câu a cũng vẫn đạt.", "nua": "Đúng một trong hai số. Góc sai mà tính độ dài đúng cách theo góc ấy, hoặc đúng cách mà bấm nhầm một phép tính, cũng được một nửa.", "chua": "Chỉ ghi đáp số mà không có cách tính, hoặc chọn sai cạnh, sai tỉ số ở cả hai phần.", "khen": "Bài 3, con tính góc và độ dài đều đúng.", "sua": "Bài 3 câu b, con tìm tam giác vuông có sẵn hai số đã biết, rồi chọn sin, cos hoặc tan cho hợp.", "sua_ngan": "phần tính toán của Bài 3" }
           ],
           "de": [
             {
               "hoi": "Kẻ dây vuông góc với OM",
-              "doc": "Cho đường tròn $(O)$ bán kính 6 cm và điểm $M$ có $~OM = 12$ cm. Kẻ tiếp tuyến $MA$ của đường tròn, $A$ là tiếp điểm. Đường thẳng qua $A$ vuông góc với $OM$ cắt $OM$ tại $H$ và cắt đường tròn tại điểm thứ hai $B$.\na) Chứng minh $MB$ là tiếp tuyến của đường tròn.\nb) Tính số đo góc $AMO$ và độ dài $AB$. Độ dài làm tròn đến chữ số thập phân thứ nhất.",
-              "tg": "diem: O 0 0, M 12 0, A 3 3sqrt(3), B 3 -3sqrt(3), H 3 0",
-              "hinh": { "loai": "phang", "diem": { "O": "0 0", "M": "12 0", "A": "O 60 6", "B": "O 300 6", "H": "3 0" }, "tron": "OA", "doan": "OM MA MB OA OB AB", "vuong": "OAM AHO", "cham": "O", "ben": { "O": "trai", "M": "phai", "A": "tren", "B": "duoi", "H": "duoi phai" }, "do": { "OA": "6 cm" }, "cao": 170 },
+              "cham": ["Chứng minh được hai tam giác $OAM$ và $OBM$ bằng nhau là được một nửa. Viết $~MA = MB$ vì hai tiếp tuyến cắt nhau là dùng luôn điều phải chứng minh, nên chưa đạt; viết $~MA = MB$ vì $M$ thuộc đường trung trực của $AB$ thì đúng.",""],
+              "doc": "Cho đường tròn $(O)$ bán kính 9 cm và điểm $M$ có $~OM = 15$ cm. Kẻ tiếp tuyến $MA$ của đường tròn, $A$ là tiếp điểm. Đường thẳng qua $A$ vuông góc với $OM$ cắt $OM$ tại $H$ và cắt đường tròn tại điểm thứ hai $B$.\na) Chứng minh $MB$ là tiếp tuyến của đường tròn.\nb) Tính số đo góc $AMO$, làm tròn đến độ, và độ dài $AB$.",
+              "tg": "diem: O 0 0, M 15 0, A 5,4 7,2, B 5,4 -7,2, H 5,4 0",
+              "hinh": { "loai": "phang", "diem": { "O": "0 0", "M": "15 0", "A": "5,4 7,2", "B": "5,4 -7,2", "H": "5,4 0" }, "tron": "OA", "doan": "OM MA MB OA OB AB", "vuong": "OAM AHO", "cham": "O", "ben": { "O": "trai", "M": "phai", "A": "tren", "B": "duoi", "H": "duoi phai" }, "do": { "OA": "9 cm" }, "cao": 170 },
               "mau": [
                 "a) Vì $~OA = OB$ (bán kính) nên tam giác $OAB$ cân tại $O$, đường cao $OH$ cũng là đường phân giác. Vậy góc $AOM$ bằng góc $BOM$.\nHai tam giác $OAM$ và $OBM$ có $~OA = OB$, góc $AOM$ bằng góc $BOM$, $OM$ là cạnh chung nên bằng nhau (c.g.c).\n$MA$ là tiếp tuyến nên góc $OAM$ bằng $90°$, suy ra góc $OBM$ cũng bằng $90°$.\n$B$ thuộc đường tròn và $MB$ ⊥ $OB$ nên $MB$ là tiếp tuyến của đường tròn.",
-                "b) Tam giác $OAM$ vuông tại $A$ nên sin của góc $AMO$ bằng $OA/OM$, tức là $6/12 = 1/2$. Vậy góc $AMO$ bằng $30°$.\nSuy ra góc $AOH$ bằng $90° - 30° = 60°$.\nTam giác $OAH$ vuông tại $H$ nên $~AH = OA * sin(60°) = 6 * sin(60°) = 3sqrt(3)$ (cm).\nTam giác $OAB$ cân tại $O$ nên $H$ là trung điểm của $AB$. Vậy $~AB = 2 * 3sqrt(3) = 6sqrt(3) ~= 10,4$ (cm)."
+                "b) Tam giác $OAM$ vuông tại $A$ nên $~sin(AMO) = OA/OM = 9/15 = 3/5$. Vậy góc $AMO$ xấp xỉ $37°$.\nTheo định lí Pythagore, $~MA = sqrt(15^2 - 9^2) = 12$ (cm).\nTam giác $AMH$ vuông tại $H$ nên $~AH = MA * sin(AMO) = 12 * 3/5 = 7,2$ (cm).\nTam giác $OAB$ cân tại $O$ nên $H$ là trung điểm của $AB$. Vậy $~AB = 2 * 7,2 = 14,4$ (cm)."
               ]
             },
             {
               "hoi": "Đường kính và tiếp tuyến",
-              "doc": "Cho đường tròn $(O)$ có đường kính $~AB = 10$ cm. Lấy điểm $C$ thuộc đường tròn sao cho $~AC = 6$ cm. Tiếp tuyến tại $A$ của đường tròn cắt đường thẳng $BC$ tại $D$.\na) Chứng minh tam giác $ABC$ vuông tại $C$ và góc $CAD$ bằng góc $ABC$.\nb) Tính số đo góc $ABC$, làm tròn đến độ, và độ dài $AD$.",
-              "tg": "diem: O 0 0, A -5 0, B 5 0, C -1,4 4,8, D -5 7,5; B = ABC",
-              "hinh": { "loai": "phang", "diem": { "O": "0 0", "A": "-5 0", "B": "5 0", "C": "-1,4 4,8", "D": "-5 7,5" }, "tron": "OA", "doan": "AB BD AC AD", "vuong": "BAD ACB", "cham": "O", "ben": { "O": "duoi", "A": "trai", "B": "phai", "C": "tren phai", "D": "tren" }, "do": { "AC": "6 cm" }, "cao": 190 },
+              "cham": ["Làm được một trong hai điều, vuông tại $C$ hoặc hai góc bằng nhau, là được một nửa. Viết vuông tại $C$ ngay vì $AB$ là đường kính, không giải thích thêm, phần còn lại đúng, cũng được một nửa. Dùng đường trung tuyến $OC$ bằng nửa $AB$ thì đủ điểm.",""],
+              "doc": "Cho đường tròn $(O)$ có đường kính $~AB = 20$ cm. Lấy điểm $C$ thuộc đường tròn sao cho $~AC = 12$ cm. Tiếp tuyến tại $A$ của đường tròn cắt đường thẳng $BC$ tại $D$.\na) Chứng minh tam giác $ABC$ vuông tại $C$ và góc $CAD$ bằng góc $ABC$.\nb) Tính số đo góc $ABC$, làm tròn đến độ, và độ dài $AD$.",
+              "tg": "diem: O 0 0, A -10 0, B 10 0, C -2,8 9,6, D -10 15",
+              "hinh": { "loai": "phang", "diem": { "O": "0 0", "A": "-10 0", "B": "10 0", "C": "-2,8 9,6", "D": "-10 15" }, "tron": "OA", "doan": "AB BD AC AD", "vuong": "BAD ACB", "cham": "O", "ben": { "O": "duoi", "A": "trai", "B": "phai", "C": "tren phai", "D": "tren" }, "do": { "AC": "12 cm" }, "cao": 190 },
               "mau": [
                 "a) Vì $~OA = OB = OC$ (bán kính) nên tam giác $OAC$ và tam giác $OBC$ cân tại $O$.\nSuy ra góc $OCA$ bằng góc $OAC$, góc $OCB$ bằng góc $OBC$. Cộng lại, góc $ACB$ bằng tổng góc $BAC$ và góc $ABC$.\nMà tổng ba góc của tam giác $ABC$ bằng $180°$ nên góc $ACB$ bằng $180° : 2 = 90°$. Vậy tam giác $ABC$ vuông tại $C$.\nTừ đó góc $ABC$ cộng góc $BAC$ bằng $90°$. (1)\n$AD$ là tiếp tuyến tại $A$ nên $AD$ ⊥ $AB$, suy ra góc $CAD$ cộng góc $BAC$ bằng $90°$. (2)\nTừ (1) và (2) suy ra góc $CAD$ bằng góc $ABC$.",
-                "b) Tam giác $ABC$ vuông tại $C$ nên sin của góc $ABC$ bằng $AC/AB$, tức là $6/10 = 3/5$. Vậy góc $ABC$ xấp xỉ $37°$.\nTheo định lí Pythagore, $~BC = sqrt(10^2 - 6^2) = 8$ (cm).\nTang của góc $ABC$ bằng $AC/BC$, tức là $6/8 = 3/4$.\nTam giác $ABD$ vuông tại $A$ nên $~AD = AB * tan(B) = 10 * 3/4 = 7,5$ (cm)."
+                "b) Tam giác $ABC$ vuông tại $C$ nên $~sin(ABC) = AC/AB = 12/20 = 3/5$. Vậy góc $ABC$ xấp xỉ $37°$.\nTheo định lí Pythagore, $~BC = sqrt(20^2 - 12^2) = 16$ (cm), nên $~tan(ABC) = AC/BC = 12/16 = 3/4$.\nTam giác $ABD$ vuông tại $A$ nên $~AD = AB * tan(ABC) = 20 * 3/4 = 15$ (cm)."
               ]
             },
             {
               "hoi": "Trung điểm của dây và tiếp tuyến",
+              "cham": ["Chứng minh được hai tam giác $OAM$ và $OBM$ bằng nhau là được một nửa. Viết $~MA = MB$ vì hai tiếp tuyến cắt nhau là dùng luôn điều phải chứng minh, nên chưa đạt; viết $~MA = MB$ vì $M$ thuộc đường trung trực của $AB$ thì đúng.",""],
               "doc": "Cho đường tròn $(O)$ bán kính 5 cm và dây $~AB = 8$ cm. Gọi $H$ là trung điểm của $AB$. Tiếp tuyến tại $A$ của đường tròn cắt đường thẳng $OH$ tại $M$.\na) Chứng minh $MB$ là tiếp tuyến của đường tròn.\nb) Tính số đo góc $AOM$, làm tròn đến độ, và độ dài $MA$, làm tròn đến chữ số thập phân thứ nhất.",
               "tg": "diem: O 0 0, H 3 0, A 3 4, B 3 -4, M 25/3 0; O = AOM",
               "hinh": { "loai": "phang", "diem": { "O": "0 0", "H": "3 0", "A": "3 4", "B": "3 -4", "M": "25/3 0" }, "tron": "OA", "doan": "OM MA MB OA OB AB", "bang": "AH HB", "vuong": "OAM", "cham": "O", "ben": { "O": "trai", "M": "phai", "A": "tren", "B": "duoi", "H": "duoi phai" }, "do": { "OA": "5 cm" }, "cao": 180 },
               "mau": [
                 "a) Vì $~OA = OB$ (bán kính) nên tam giác $OAB$ cân tại $O$, đường trung tuyến $OH$ cũng là đường phân giác. Vậy góc $AOM$ bằng góc $BOM$.\nHai tam giác $OAM$ và $OBM$ có $~OA = OB$, góc $AOM$ bằng góc $BOM$, $OM$ là cạnh chung nên bằng nhau (c.g.c).\n$MA$ là tiếp tuyến nên góc $OAM$ bằng $90°$, suy ra góc $OBM$ cũng bằng $90°$.\n$B$ thuộc đường tròn và $MB$ ⊥ $OB$ nên $MB$ là tiếp tuyến của đường tròn.",
-                "b) Tam giác $OAB$ cân tại $O$ nên đường trung tuyến $OH$ cũng là đường cao, và $~AH = 8 : 2 = 4$ (cm).\nTam giác $OAH$ vuông tại $H$ nên sin của góc $AOM$ bằng $AH/OA$, tức là $4/5$. Vậy góc $AOM$ xấp xỉ $53°$.\nTheo định lí Pythagore, $~OH = sqrt(5^2 - 4^2) = 3$ (cm). Tang của góc $AOM$ bằng $AH/OH$, tức là $4/3$.\nTam giác $OAM$ vuông tại $A$ nên $~MA = OA * tan(O) = 5 * 4/3 = 20/3 ~= 6,7$ (cm)."
+                "b) Tam giác $OAB$ cân tại $O$ nên đường trung tuyến $OH$ cũng là đường cao, và $~AH = 8 : 2 = 4$ (cm).\nTam giác $OAH$ vuông tại $H$ nên $~sin(AOM) = AH/OA = 4/5$. Vậy góc $AOM$ xấp xỉ $53°$.\nTheo định lí Pythagore, $~OH = sqrt(5^2 - 4^2) = 3$ (cm), nên $~tan(AOM) = AH/OH = 4/3$.\nTam giác $OAM$ vuông tại $A$ nên $~MA = OA * tan(AOM) = 5 * 4/3 = 20/3 ~= 6,7$ (cm)."
               ]
             }
           ]
@@ -153,7 +156,7 @@
       ]
     }
   ],
-  "bo": ["he3/b1", "he4/a1", "he4/b2", "he4/c1", "he4/c2", "he4/c3", "he4/c4", "he4/c6", "he7/a2", "bp6/a3", "cb8/c1", "lg2/c2", "lg2/c6", "dt9/a1", "dt9/a3", "dt9/a8", "dt9/c1", "dt9/c6", "dt1/a2", "dt2/b4", "dt3/a2", "dt4/a2", "dt4/b2", "dt6/a1", "dt6/b2", "dt6/b7", "dt7/a1"],
+  "bo": ["he3/b1", "he4/a1", "he4/b2", "he4/c1", "he4/c2", "he4/c3", "he4/c4", "he4/c6", "he7/a2", "bp6/a3", "cb8/c1", "lg2/c2", "lg2/c6", "dt9/a1", "dt9/a3", "dt9/a8", "dt9/c1", "dt9/c6", "dt1/a2", "dt2/b4", "dt3/a2", "dt4/a2", "dt4/b2", "dt6/a1", "dt6/b2", "dt6/b7", "dt7/a1", "he4/c8", "dt7/b3", "dt7/b7", "cb1/b1", "cb6/b1", "cb6/c1", "bp4/c7", "bp5/a9", "lg5/c3", "lg5/c5", "thi-bp/a3", "thi-dt/a1"],
   "y": [
     {
       "id": "a",
@@ -162,15 +165,15 @@
       "cau": [
         {
           "id": "a1", "dang": "dung-sai", "muc": 3, "dk": "x >= 3",
-          "de": "Gọi $A$ là căn thức $sqrt(2x - 6)$, $B$ là căn thức $sqrt(x^2 - 10x + 25)$. Mỗi ý sau đúng hay sai?",
+          "de": "Gọi $A$ là căn thức $sqrt(2x - 6)$, $B$ là căn thức $sqrt(x^2 - 12x + 36)$. Mỗi ý sau đúng hay sai?",
           "cac_y": [
             { "c": "Điều kiện xác định của $A$ là $~x >= 3$.", "dung": true, "kt": "xd: sqrt(2x - 6) | x >= 3", "vi": "$~2x - 6 >= 0$ khi $~x >= 3$." },
-            { "c": "$B$ xác định với mọi số thực $x$.", "dung": true, "vi": "$x^2 - 10x + 25 = (x - 5)^2$, số nào bình phương lên cũng không âm." },
-            { "c": "Khi $~x < 5$ thì $~B = x - 5$.", "dung": false, "vi": "Khi $~x < 5$ thì $x - 5$ là số âm, nên $~B = 5 - x$." },
+            { "c": "$B$ xác định với mọi số thực $x$.", "dung": true, "vi": "$x^2 - 12x + 36 = (x - 6)^2$, số nào bình phương lên cũng không âm." },
+            { "c": "Khi $~x < 6$ thì $~B = x - 6$.", "dung": false, "vi": "Khi $~x < 6$ thì $x - 6$ là số âm, nên $~B = 6 - x$." },
             { "c": "Có năm số nguyên $x$ để $~A <= 2$.", "dung": false, "vi": "$~2x - 6 <= 4$ khi $~x <= 5$. Cùng với $~x >= 3$ thì chỉ có 3; 4; 5, tức là ba số." }
           ],
           "goi_y": ["Căn thức xác định khi biểu thức dưới dấu căn không âm.", "Biểu thức dưới dấu căn của $B$ là bình phương của một hiệu."],
-          "giai": ["$A$ xác định khi $~2x - 6 >= 0$, tức là $~x >= 3$. $~B = sqrt((x - 5)^2)$ nên luôn xác định, và bằng $5 - x$ khi $~x < 5$.", "$~A <= 2$ khi $~2x - 6 <= 4$, tức là $~x <= 5$. Các số nguyên thoả mãn là 3; 4; 5."],
+          "giai": ["$A$ xác định khi $~2x - 6 >= 0$, tức là $~x >= 3$. $~B = sqrt((x - 6)^2)$ nên luôn xác định, và bằng $6 - x$ khi $~x < 6$.", "$~A <= 2$ khi $~2x - 6 <= 4$, tức là $~x <= 5$. Các số nguyên thoả mãn là 3; 4; 5."],
           "khac": [
             {
               "dk": "x >= 4", "de": "Gọi $A$ là căn thức $sqrt(3x - 12)$, $B$ là căn thức $sqrt(x^2 - 14x + 49)$. Mỗi ý sau đúng hay sai?",
@@ -212,7 +215,7 @@
         },
         {
           "id": "a3", "dang": "dien", "muc": 3,
-          "tham": { "a": "2..4", "b": "1..3", "d": "4..6", "p": "15..28", "q": "8..14", "n": "4..12", "r": "2..7" },
+          "tham": { "a": "2..4", "b": "1..3", "d": "4..6", "p": "15..28", "q": "8..14", "n": "4..12", "r": "2..7" }, "voi": ["d - b > 1"],
           "de": "Mua {a} chậu sen đá và {b} chậu xương rồng hết {a*p+b*q} nghìn đồng. Mua {a} chậu sen đá và {d} chậu xương rồng cùng loại hết {a*p+d*q} nghìn đồng. Có {p*n+r} nghìn đồng thì mua được nhiều nhất mấy chậu sen đá?",
           "dap": "{n}", "don_vi": "chậu",
           "goi_y": ["Hai lần mua cùng số chậu sen đá, chỉ khác số chậu xương rồng. Tìm giá một chậu xương rồng trước.", "Biết giá một chậu sen đá rồi thì viết: tiền mua không vượt quá số tiền đang có."],
@@ -254,23 +257,23 @@
           "id": "b2", "dang": "dung-sai", "muc": 3,
           "de": "Đường tròn $(O)$ có đường kính $~AB = 10$ cm. Điểm $C$ thuộc đường tròn và $~AC = 6$ cm. Mỗi ý sau đúng hay sai?",
           "cac_y": [
-            { "c": "Tam giác $ABC$ vuông tại $C$.", "dung": true, "vi": "$C$ thuộc đường tròn đường kính $AB$." },
+            { "c": "Dây $BC$ dài 8 cm.", "dung": true, "vi": "$C$ thuộc đường tròn đường kính $AB$ nên góc $ACB$ vuông, $~BC = sqrt(10^2 - 6^2) = 8$ (cm).", "dt": "sqrt(10^2-6^2) = 8" },
             { "c": "Trong tam giác $ABC$, $~cos(A) = 4/5$.", "dung": false, "vi": "$~cos(A) = AC/AB$, tức là $6/10 = 3/5$." },
             { "c": "Khoảng cách từ $O$ đến dây $BC$ bằng 3 cm.", "dung": true, "vi": "$~BC = 8$ cm nên khoảng cách ấy là $sqrt(5^2 - 4^2) = 3$ (cm).", "dt": "sqrt(5^2-4^2) = 3" },
             { "c": "Đường tròn tâm $A$ bán kính 6 cm tiếp xúc với đường thẳng $BC$.", "dung": true, "vi": "$AC$ vuông góc với $BC$ và $~AC = 6$ cm, nên khoảng cách từ $A$ đến $BC$ đúng bằng bán kính." }
           ],
-          "goi_y": ["Vẽ hình. $AB$ là đường kính thì góc $ACB$ thế nào?", "Tính $BC$ trước rồi mới xét ý c."],
+          "goi_y": ["Vẽ hình. $AB$ là đường kính thì góc $ACB$ thế nào?", "Tính $BC$ trước thì xét được ý a và ý c."],
           "giai": ["Tam giác $ABC$ vuông tại $C$, $~BC = sqrt(10^2 - 6^2) = 8$ (cm), $~cos(A) = 6/10 = 3/5$.", "Khoảng cách từ $O$ đến $BC$ là $sqrt(5^2 - 4^2) = 3$ (cm). Khoảng cách từ $A$ đến $BC$ là $~AC = 6$ cm, bằng bán kính nên tiếp xúc."],
           "khac": [
             {
               "de": "Đường tròn $(O)$ có đường kính $~AB = 26$ cm. Điểm $C$ thuộc đường tròn và $~BC = 10$ cm. Mỗi ý sau đúng hay sai?",
               "cac_y": [
-                { "c": "Tam giác $ABC$ vuông tại $B$.", "dung": false, "vi": "$C$ thuộc đường tròn đường kính $AB$ nên góc vuông ở $C$." },
+                { "c": "Dây $AC$ dài 16 cm.", "dung": false, "vi": "$C$ thuộc đường tròn đường kính $AB$ nên góc $ACB$ vuông, $~AC = sqrt(26^2 - 10^2) = 24$ (cm).", "dt": "sqrt(26^2-10^2) = 16" },
                 { "c": "Trong tam giác $ABC$, $~tan(B) = 12/5$.", "dung": true, "vi": "$~AC = sqrt(26^2 - 10^2) = 24$ (cm) nên $~tan(B) = 24/10 = 12/5$." },
                 { "c": "Khoảng cách từ $O$ đến dây $AC$ bằng 12 cm.", "dung": false, "vi": "Khoảng cách ấy là $sqrt(13^2 - 12^2) = 5$ (cm).", "dt": "sqrt(13^2-12^2) = 12" },
                 { "c": "Đường thẳng $AC$ là tiếp tuyến của đường tròn tâm $B$ bán kính 10 cm.", "dung": true, "vi": "$AC$ vuông góc với $BC$ tại $C$, mà $C$ thuộc đường tròn ấy." }
               ],
-              "goi_y": ["Vẽ hình. $AB$ là đường kính thì góc $ACB$ thế nào?", "Tính $AC$ trước rồi mới xét ý b và ý c."],
+              "goi_y": ["Vẽ hình. $AB$ là đường kính thì góc $ACB$ thế nào?", "Tính $AC$ trước thì xét được ba ý đầu."],
               "giai": ["Tam giác $ABC$ vuông tại $C$, $~AC = sqrt(26^2 - 10^2) = 24$ (cm), $~tan(B) = 24/10 = 12/5$.", "Khoảng cách từ $O$ đến $AC$ là $sqrt(13^2 - 12^2) = 5$ (cm). $AC$ ⊥ $BC$ tại $C$ và $~BC = 10$ cm nên $AC$ là tiếp tuyến của đường tròn tâm $B$ bán kính 10 cm."]
             }
           ]

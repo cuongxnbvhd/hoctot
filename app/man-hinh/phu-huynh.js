@@ -6,6 +6,7 @@ import { chamTiep, mucBaiViet } from './cham-bai.js';
 import { theSach } from './nap-sach.js';
 import { mucCaiDat } from './cai-dat.js';
 import { theCauChuaVung } from './xem-cau.js';
+import { theKtPh } from './tam-kt.js';
 import { cacMon, demChang, demSao, tranhNui } from './chon-nui.js';
 import { baiCho } from '../bai-viet.js';
 import { chuDiem, chuaQua, diemThi, mach, moThi, taiChang, tinhTrang, viecTiep } from '../hoc-lieu.js';
@@ -118,7 +119,9 @@ async function cacChang(m) {
   }), m.thi ? dongThi(m) : null);
 }
 async function mucBaiHoc() {
-  const dangLeo = mach.find((m) => m.id === kho().mach) || mach[0], the = h('section.rong');
+  const dangLeo = mach.find((m) => m.id === kho().mach) || mach[0], the = h('section.rong'), oKt = h('div.rong.o-kt');
+  // Bài kiểm tra học kì của môn đang chọn; môn nào chưa có thì không hiện
+  const veKt = async () => { const x = monXem, nd = await theKtPh(x, veKt); if (x === monXem) { oKt.replaceChildren(...(nd ? [nd] : [])); oKt.hidden = !nd; } };
   if (!monXem) { monXem = dangLeo.mon; nuiMo = dangLeo; }
   const hang = async (m) => {
     const mo = m === nuiMo, xong = demChang(m), n = m.chang.length, t = diemThi(m);
@@ -130,11 +133,11 @@ async function mucBaiHoc() {
     const dong = () => the.querySelector(`[data-nui="${cham && cham.id}"]`), khung = the.closest('.phu-huynh'), y = cham && dong().getBoundingClientRect().top;
     if (cham) nuiMo = nuiMo === cham ? null : cham;
     const ds = await Promise.all(mach.filter((m) => m.mon === monXem).map(hang));
-    the.replaceChildren(h('div.chon-mon', {}, cacMon().map((x) => h('button.nut-phu', { type: 'button', 'aria-pressed': String(x === monXem), onclick: () => { if (x === monXem) return; monXem = x; const cua = mach.filter((m) => m.mon === x); nuiMo = cua.length === 1 ? cua[0] : cua.find((m) => m.id === (kho().machMon || {})[x.id]) || null; ve(); } }, x.ten))), h('ul.cac-nui', {}, ds));
+    the.replaceChildren(h('div.chon-mon', {}, cacMon().map((x) => h('button.nut-phu', { type: 'button', 'aria-pressed': String(x === monXem), onclick: () => { if (x === monXem) return; monXem = x; const cua = mach.filter((m) => m.mon === x); nuiMo = cua.length === 1 ? cua[0] : cua.find((m) => m.id === (kho().machMon || {})[x.id]) || null; ve(); veKt(); } }, x.ten))), h('ul.cac-nui', {}, ds));
     if (cham) khung.scrollTop += dong().getBoundingClientRect().top - y;
   }
-  await ve();
-  return [the, dangXem() ? theSach() : null];
+  await Promise.all([ve(), veKt()]);
+  return [oKt, the, dangXem() ? theSach() : null];
 }
 
 /* Quà */

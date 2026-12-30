@@ -1,12 +1,16 @@
 // CON XEM NHẬN XÉT của bố mẹ: tấm tự mở ở bản đồ khi có nhận xét mới, và danh sách bài đã viết trong tấm của chặng.
 import { h, chu, hinh } from '../dom.js';
 import { dangXem, kho, luu } from '../kho.js';
-import { chuDiem, phanCua, taiChang } from '../hoc-lieu.js';
+import { chuDiem, kiemTra, phanCua, taiChang } from '../hoc-lieu.js';
+import { diemVo, gopTuLuan } from '../de-kiem-tra.js';
+import { veHinh } from '../hinh-ve.js';
 import { cachDay } from '../dong-bo.js';
 import { MET_VIET, baiCua, diemBai, layAnh, nhanXet, soTrang, suaXong, tongDiem, vietLai } from '../bai-viet.js';
 
-// Bài viết thuộc ý nào, đề nào
+// Bài viết thuộc ý nào, đề nào. Phần tự luận của bài kiểm tra thì có thêm kt: bài kiểm tra ấy
 export async function deCua(b) {
+  const kt = kiemTra.find((k) => b.y === `${k.id}/tl`);
+  if (kt) return { kt, viet: gopTuLuan(await taiChang(kt.id), b.de), de: { hoi: `Phần tự luận, ${kt.ten}` } };
   const [id, k] = b.y.split('/'), y = (await taiChang(id)).y.find((x) => x.id === k), de = y.viet.de[b.de];
   return { y, viet: y.viet, de, phe: de.phe[b.phe], phan: phanCua(y.viet, de) };
 }
@@ -17,9 +21,29 @@ export function moAnh(anh, ten = 'Trang vở') {
   document.body.append(nen);
 }
 
+// Bài giải mẫu của một bài tự luận, gập sẵn
+export const baiGiai = ({ de }) => h('details.doan-mau', {}, h('summary', {}, 'Xem bài giải mẫu'), de.hinh ? veHinh(de.hinh) : null, veHinh({ loai: 'vo', dong: de.mau.flatMap((d) => d.split('\n')) }));
+// Con xem lại phần tự luận đã chấm: từng bài được mấy điểm, mục nào cần sửa, kèm bài giải mẫu
+function moTuLuan(b, { kt, viet }, nx) {
+  const dong = () => nen.remove(), anh = h('div'), tung = diemVo(viet, nx.dat);
+  const nen = h('div.nen-mo', {}, h('section.tam.tam-nx', { role: 'dialog', 'aria-label': 'Phần tự luận' },
+    h('header', {}, h('div', {}, h('p.phu', {}, kt.ten), h('h2', {}, `Tự luận: ${chuDiem(nx.diem)} điểm`)), h('button.nut-tron', { type: 'button', 'aria-label': 'Đóng', onclick: dong }, hinh('dong'))),
+    nx.loi ? h('p.loi-nx', {}, nx.loi) : null, anh,
+    viet.bai.map((x, i) => h('div.mot-bai', {}, h('h3', {}, `${x.ten}: ${chuDiem(tung[i])} trên ${chuDiem(x.diem)} điểm`), h('div.de-toan', {}, x.de.doc.split('\n').map((d) => chu('p', d))),
+      h('ul.cac-nx', {}, viet.muc.map((m, j) => m.bai === i && mucNx(m, nx.dat[j]))), baiGiai(x)))));
+  document.body.append(nen); hienAnh(b, anh);
+}
+const mucNx = (m, d) => h('li' + (d === true ? '.dat' : ''), {}, hinh(d === true ? 'tich' : 'but'), h('span', {}, h('b', {}, `${m.ten}: `), d === true ? 'được rồi' : `${d ? 'được một nửa, ' : ''}${m.sua_ngan}`));
+async function hienAnh(b, cho) {
+  const cac = (await Promise.all(Array.from({ length: soTrang(b) }, (_, i) => layAnh(b, i).catch(() => null)))).filter(Boolean);
+  if (cac.length) cho.replaceWith(h('div.cac-nho', {}, cac.map((a) => h('button.anh-nho', { type: 'button', 'aria-label': 'Xem trang vở', onclick: () => moAnh(a) }, h('img', { src: a, alt: '' })))));
+}
+
 const veVo = (b) => { location.hash = `#/hoc/y/${b.y}`; };
 export async function moNhanXet(b, laCon) {
-  const { viet, de } = await deCua(b), nx = nhanXet(b), diem = nx.lai ? null : diemBai(viet, nx.dat), can = nx.dat.includes(false) || nx.dat.includes(0.5) || nx.chu === 2 || !!(nx.sai || []).length, dang = kho().viet.do;
+  const cua = await deCua(b);
+  if (cua.kt) return moTuLuan(b, cua, nhanXet(b));
+  const { viet, de } = cua, nx = nhanXet(b), diem = nx.lai ? null : diemBai(viet, nx.dat), can = nx.dat.includes(false) || nx.dat.includes(0.5) || nx.chu === 2 || !!(nx.sai || []).length, dang = kho().viet.do;
   const dong = () => nen.remove(), anh = h('div');
   const deSau = (ten) => h('button.nut.vien', { type: 'button', onclick: () => { b.xem = 'sau'; luu(); dong(); } }, ten);
   // Đang dở một bài khác thì viết nốt bài ấy đã, bản đồ sẽ mời viết lại sau
@@ -28,17 +52,16 @@ export async function moNhanXet(b, laCon) {
   const nen = h('div.nen-mo', {}, h('section.tam.tam-nx', { role: 'dialog', 'aria-label': 'Nhận xét của bố mẹ' },
     h('header', {}, h('div', {}, h('p.phu', {}, de.hoi), h('h2', {}, laCon ? (nx.lai ? `Bố mẹ muốn em ${viet.toan ? 'làm' : 'viết'} lại bài này` : 'Bố mẹ đã xem bài của em') : `Nhận xét cho ${kho().ten}`)), laCon && !b.xem ? null : h('button.nut-tron', { type: 'button', 'aria-label': 'Đóng', onclick: dong }, hinh('dong'))),
     h('p.loi-nx', {}, nx.loi), diem === null ? null : h('p.diem-nx', {}, viet.toan ? 'Điểm bài làm ' : 'Điểm bài viết ', h('b', {}, `${chuDiem(diem)} / ${chuDiem(tongDiem(viet))}`)), anh,
-    h('ul.cac-nx', {}, viet.muc.map((m, i) => nx.dat[i] !== null && h('li' + (nx.dat[i] === true ? '.dat' : ''), {}, hinh(nx.dat[i] === true ? 'tich' : 'but'), h('span', {}, h('b', {}, `${m.ten}: `), nx.dat[i] === true ? 'được rồi' : `${nx.dat[i] ? 'được một nửa, ' : ''}${m.sua_ngan}`)))),
+    h('ul.cac-nx', {}, viet.muc.map((m, i) => nx.dat[i] !== null && mucNx(m, nx.dat[i]))),
     (nx.sai || []).length ? h('p', {}, h('b', {}, 'Chính tả: '), nx.sai.map(([x, y], i) => [i ? ', ' : '', h('s', {}, x), ' ', h('b', {}, y)]), '. Mai app sẽ hỏi lại các chữ này.') : null,
     laCon && b.xem !== 'xong' ? h('footer', {}, nx.lai ? chanLai() : [can ? deSau('Để sau') : null,
       h('button.nut', { type: 'button', onclick: () => { suaXong(b); dong(); dispatchEvent(new Event('hashchange')); } }, `${can ? 'Em sửa trong vở rồi' : 'Em xem rồi'}, +${MET_VIET.sua} m`)]) : null));
-  document.body.append(nen);
-  const cac = (await Promise.all(Array.from({ length: soTrang(b) }, (_, i) => layAnh(b, i).catch(() => null)))).filter(Boolean);
-  if (cac.length) anh.replaceWith(h('div.cac-nho', {}, cac.map((a) => h('button.anh-nho', { type: 'button', 'aria-label': 'Xem trang vở', onclick: () => moAnh(a) }, h('img', { src: a, alt: '' })))));
+  document.body.append(nen); await hienAnh(b, anh);
 }
 export async function moNhanXetMoi() {
   const b = kho().viet.bai.find((x) => x.nx && !x.xem);
-  if (b && !document.querySelector('.nen-mo')) await moNhanXet(b, true);
+  if (!b || document.querySelector('.nen-mo')) return;
+  if (b.y.endsWith('/tl')) location.hash = `#/hoc/kt-diem/${b.y.slice(0, -3)}`; else await moNhanXet(b, true);      // bài kiểm tra thì mở màn đủ điểm
 }
 export function cacBaiDaViet(nd) {
   const ds = nd.y.flatMap((y) => (y.viet ? baiCua(`${nd.id}/${y.id}`) : [])).sort((a, b) => (a.luc < b.luc ? 1 : -1)).slice(0, 4);

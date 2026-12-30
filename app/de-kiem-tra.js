@@ -26,14 +26,14 @@ export function raDe(kt, nguon, gap = () => 0, truoc = []) {
       const x = tron(nguonHang(kt, p, r, nguon).filter((c) => !co.has(c.ma) && (!Array.isArray(r.cau) || c.cau.muc === i + 1)))
         .map((c) => [hang(c), c]).sort(([a], [b]) => { const j = a.findIndex((v, t) => v !== b[t]); return j < 0 ? 0 : a[j] - b[j]; })[0];
       if (!x) throw new Error(`${kt.id}: phần "${p.ten}" thiếu câu ở ${r.tu.join(', ')}`);
-      const c = x[1]; co.add(c.ma); ds.push(c); dem.set(c.chang.id, so(c.chang.id) + 1); dem.set(c.y, so(c.y) + 1);
+      const c = x[1]; co.add(c.ma); ds.push(c); if (c.chang.id !== kt.id) dem.set(c.chang.id, so(c.chang.id) + 1);      // câu soạn riêng không thuộc chặng nào dem.set(c.y, so(c.y) + 1);
     }
     ds.sort((a, b) => a.cau.muc - b.cau.muc).forEach((x) => de.push({ ...x, phan: kt.phan.indexOf(p), cau: taoCau(x.cau, gap(x.ma), x.ma) }));
   });
   return de;
 }
 // Mỗi bài tự luận lấy một đề; đề nào em làm ít lần nhất thì lấy trước. daLam: các lần trước, mỗi lần [số đề của bài 1, bài 2, ...]
-export const chonTuLuan = (kt, daLam = []) => phanVo(kt).bai.map((b, i) => { const lan = (d) => daLam.filter((x) => x[i] === d).length; return tron([...b.de.keys()]).sort((x, y) => lan(x) - lan(y))[0]; });
+export const chonTuLuan = (kt, daLam = []) => phanVo(kt).bai.map((b, i) => { const lan = (d) => daLam.filter((x) => x && x[i] === d).length; return tron([...b.de.keys()]).sort((x, y) => lan(x) - lan(y))[0]; });
 
 // Phần tự luận của một lần thi, xếp lại như một bài viết vở để dùng chung phần chấm: mục của các bài nối nhau, mỗi mục nhớ mình thuộc bài nào
 //   Bài: { ten, diem, muc: [như "muc" của viết vở], de: [{ hoi, doc, hinh, mau }] }, mau có một bước cho mỗi mục nên chấm mục nào thì nhìn đúng bước ấy

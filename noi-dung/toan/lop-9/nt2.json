@@ -149,8 +149,8 @@
           {
             "ten": "Hai cặp góc bằng nhau",
             "diem": 1.5,
-            "dat": "Chỉ ra đủ hai cặp góc bằng nhau, cặp nào cũng có lí do (góc chung, đối đỉnh, cùng chắn cung nào, tam giác cân, phân giác). Con dùng cặp góc khác mà đúng vẫn cho đủ. Đúng một cặp, hoặc đủ hai cặp mà thiếu lí do, thì cho một nửa.",
-            "chua": "Không chỉ ra được cặp góc nào, hoặc chỉ nói nhìn hình thấy bằng nhau.",
+            "dat": "Có đủ hai cặp góc bằng nhau, cặp nào cũng có lí do (góc chung, đối đỉnh, cùng chắn cung nào, tam giác cân, phân giác).\n**Vẫn đủ điểm:** dùng cặp góc khác hay cách khác mà đúng.\n**Một nửa:** chỉ đúng một cặp góc, hoặc đủ hai cặp mà có cặp thiếu hay sai lí do.",
+            "chua": "Không có cặp góc nào đúng, hoặc chỉ nói chung chung là nhìn hình thấy mà không kể ra cặp nào.",
             "khen": "Con tìm được đủ hai cặp góc bằng nhau, có lí do rõ ràng.",
             "sua": "Con xem lại hai cặp góc: ghi rõ vì sao chúng bằng nhau, ví dụ cùng chắn cung nào.",
             "sua_ngan": "hai cặp góc bằng nhau"
@@ -158,8 +158,8 @@
           {
             "ten": "Đồng dạng và hai tích",
             "diem": 1,
-            "dat": "Kết luận hai tam giác đồng dạng, lập đúng tỉ số và nhân chéo ra điều đề hỏi. Con chia tỉ số theo cách khác mà nhân chéo ra đúng thì vẫn đạt. Viết tên hai tam giác lộn thứ tự đỉnh mà tỉ số đúng thì vẫn cho đủ, nhắc con sửa. Dừng ở hai tam giác đồng dạng, hoặc lập tỉ số sai, thì cho một nửa.",
-            "chua": "Viết luôn hai tích bằng nhau mà không qua hai tam giác đồng dạng.",
+            "dat": "Kết luận hai tam giác đồng dạng, lập đúng tỉ số rồi nhân chéo ra điều đề hỏi.\n**Vẫn đủ điểm:** lập tỉ số theo cách khác mà nhân chéo ra đúng. Viết tên tam giác lộn thứ tự đỉnh, hay quên câu kết luận đồng dạng mà tỉ số và tích đều đúng, thì cũng đủ, nhắc con sửa.\n**Một nửa:** có tam giác đồng dạng mà không lập tỉ số, có tỉ số mà chưa ra tích, hoặc lập tỉ số sai.",
+            "chua": "Không có tam giác đồng dạng, cũng không có tỉ số: viết luôn hai tích bằng nhau, hay bỏ trống.",
             "khen": "Con đi từ đồng dạng ra tỉ số rồi ra tích rất gọn.",
             "sua": "Con lập lại tỉ số theo đúng tên hai tam giác, rồi nhân chéo.",
             "sua_ngan": "chỗ lập tỉ số"
@@ -167,8 +167,8 @@
           {
             "ten": "Hình vẽ và trình bày",
             "diem": 0.5,
-            "dat": "Có hình đủ chữ như đề, hơi méo vẫn được. Có ghi câu a, câu b, mỗi ý một dòng.",
-            "chua": "Không có hình, hình thiếu chữ, hoặc viết dồn khó theo.",
+            "dat": "Có hình đủ chữ, đủ nét như đề. Ghi rõ câu a, câu b, mỗi ý một dòng.\n**Vẫn đủ điểm:** hình hơi méo, hình xoay hay lật ngược so với đề.\n**Một nửa:** chỉ hụt một bên. Hình thiếu một, hai chữ hay nét mà bài trình bày rõ, hoặc hình đủ mà quên ghi câu a, câu b, hay viết dồn các ý.",
+            "chua": "Không có hình, hình vẽ sai đề, hay thiếu từ ba chữ, nét trở lên. Hụt cả hai bên, hình thiếu một, hai chỗ mà bài cũng viết dồn hay quên ghi câu a, câu b, cũng là chưa.",
             "khen": "Hình con vẽ rõ, bài viết mạch lạc.",
             "sua": "Con vẽ hình to hơn, ghi đủ chữ, và mỗi ý xuống một dòng.",
             "sua_ngan": "hình vẽ và cách trình bày"

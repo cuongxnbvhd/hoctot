@@ -253,8 +253,38 @@ function soatGhepBac2(c, loi) {
   e.forEach((goc, i) => c.cap.forEach(([, b], j) => { const v = noiDung2(b, goc, 'x'); if (v === null) het = false; else if (v !== (i === j)) loi(`${c.cap[i][0]} và ${b} ${i === j ? 'KHÔNG hợp nhau' : 'cũng ghép được'}`); }));
   return het;
 }
+// Bài parabol và đường thẳng: điểm trong đề phải thuộc parabol, mọi dòng tìm a phải đúng, tung độ và giao điểm phải hợp cả parabol lẫn đường thẳng của đề.
+// Dòng cuối của bài mẫu là câu kết luận nêu hai giao điểm. Thiếu dòng nào cần có, hay viết khác khuôn nên không đọc được, thì báo lỗi
+function soatParabol(de, ham, mau, loi) {
+  const f = (x) => tinh(ham, { x }), a = f(so(1)), diem = (s) => [...s.matchAll(DIEM)].map((m) => [tinh(m[1]), tinh(m[2])]), bangDiem = (p, q) => bang(p[0], q[0]) && bang(p[1], q[1]);
+  const thang = /đường thẳng[^$]*\$~y = ([^$]+)\$/.exec(de), cho = diem(de), dong = mau.flatMap((s) => s.split('\n')), hoanh = [], thay = { a: 0, ham: 0 };
+  if (!thang) return loi('đề phải có "đường thẳng ... $~y = ...$" thì máy mới soát được giao điểm');
+  const ca = ([x, y]) => bang(f(x), y) && bang(tinh(thang[1], { x }), y);
+  if (cho.length !== 1 || !bang(f(cho[0][0]), cho[0][1])) loi(`đề phải cho đúng một điểm thuộc parabol y = ${ham}`);
+  dong.forEach((s, i) => {
+    quanHe(s).forEach((q) => {
+      if ([...cacBien(doc(q))].join() === 'a') { if (/^a = [^=]+$/.test(q)) thay.a++; if (!dungKhong(q, { a })) loi(`không đúng với y = ${ham}: ${s}`); }
+      else if (/parabol/.test(s) && /^y = /.test(q)) { thay.ham++; if (![1, 2, -3].every((x) => bang(tinh(q.slice(4), { x: so(x) }), f(so(x))))) loi(`khác parabol y = ${ham}: ${s}`); }
+    });
+    const tung = /\$~?x(?: = |\$ bằng \$?)(-?[\d,/]+)\$? thì \$~y = ([^$]+)\$/.exec(s);
+    if (tung) { const x = tinh(tung[1]); hoanh.push(x); if (!tung[2].split(' = ').every((v) => ca([x, tinh(v)]))) loi(`tung độ sai: ${s}`); }
+    if (i < dong.length - 1 && !diem(s).every((p) => bangDiem(p, cho[0]))) loi(`điểm không phải điểm đề cho: ${s}`);
+  });
+  if (!thay.a || !thay.ham) loi('bài mẫu phải có dòng "a = số" và câu nêu lại công thức của parabol');
+  const giao = diem(dong[dong.length - 1]), hai = (x) => x.length === 2 && !bang(x[0], x[1]);
+  if (!hai(hoanh)) loi('bài mẫu phải tính tung độ cho đủ hai hoành độ khác nhau, viết kiểu "Với $x$ bằng 2 thì $~y = ... = 8$"');
+  if (!hai(giao.map((p) => p[0])) || !giao.every(ca)) loi('câu kết luận phải nêu đủ hai giao điểm, điểm nào cũng thuộc cả parabol lẫn đường thẳng');
+}
+// Phương trình có m: đề phải chép đúng phương trình và điều kiện ở "bh", thay m của câu a vào phải ra phương trình của mục trước
+function soatDeM(de, bh, loi) {
+  const co = bh.find((x) => x && x.includes('|')); if (!co) return;
+  const [pt, dk] = co.split('|').map((x) => x.trim()), m = /khi \$~m = ([^$]+)\$/.exec(de); [pt, ...dk.split(';').map((x) => x.trim())].filter((x) => x && !de.includes(x)).forEach((x) => loi(`đề không có "${x}" như ở "bh"`));
+  const u = m && heSo(pt, 'x', { m: tinh(m[1]) }), v = heSo(bh[0], 'x'); if (!u || !['a', 'b', 'c'].every((k) => bang(u[k], v[k]))) loi(`thay m của câu a vào đề không ra ${bh[0]}`);
+}
 // Bài giải mẫu của bài vở: đề có "bh" thì soát trọn, đề có "pt" thì chỉ soát các dòng tính Δ. Trả về true nếu đã lo xong
 export function soatMauBacHai(d, mau, loi) {
+  // Bài kiểm tra: mỗi mục chấm một phương trình riêng, mục tìm a của parabol thì ghi "ham: 2x^2"
+  if (Array.isArray(d.bh)) { if (d.bh.length !== mau.length) loi(`"bh" phải có ${mau.length} mục, mỗi mục chấm một mục`); soatDeM(d.doc, d.bh, loi); d.bh.forEach((bh, i) => { const ham = /^\s*ham:(.+)$/.exec(bh || ''); if (ham) soatParabol(d.doc, ham[1].trim(), mau, loi); else if (bh && mau[i]) soatMauBacHai({ bh }, [mau[i]], loi); }); return true; }
   if (d.bh && d.bh.includes('|')) { const [pt, dk] = d.bh.split('|').map((x) => x.trim()); quenGoc(); const g = { ...giaiM(pt, dk.split(';').map((x) => x.trim()).filter(Boolean), 'x'), an: 'x' }; mau.flatMap((s) => s.split('\n')).forEach((x) => dongSaiM(x, g).forEach(loi)); return true; }
   if (d.bh) { soatBacHai({ dang: '', de: '', bh: d.bh, giai: mau }, loi); return true; }
   if (KY_HIEU.test(mau.join())) soatLoiGiai({ giai: mau }, loi);

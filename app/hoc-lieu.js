@@ -85,7 +85,7 @@ export const coViet = (nd) => nd.y.some((y) => y.viet);
 export const phanCua = (viet, de = viet.de[0]) => de.phan || viet.phan || null;
 // Việc nên làm tiếp trong một mạch
 export async function viecTiep(m) {
-  const cacKt = kiemTra.filter((k) => k.nui.includes(m.id)), viecKt = (kt, ten, viec, phut) => ({ loai: 'kt', kt, ten, viec, phut, chang: chuaQua(m) }), dangKt = cacKt.find((k) => ktDo(k.id));
+  const cacKt = kiemTra.filter((k) => k.nui.includes(m.id)), viecKt = (kt, ten, viec, phut) => ({ loai: 'kt', kt, ten, viec, phut, chang: chuaQua(m) }), gap = (k) => { const b = ktDo(k.id); return b.het - (b.tuNop ? 1e13 : 0); }, dangKt = kiemTra.filter((k) => { const b = ktDo(k.id); return b && (cacKt.includes(k) || (b.tuNop && k.mon === m.mon)); }).sort((x, y) => gap(x) - gap(y))[0];      // nhiều bài cùng dở thì mời bài sắp tự nộp trước, kể cả bài của núi khác
   if (dangKt) return viecKt(dangKt, 'Làm tiếp bài kiểm tra', 'Đồng hồ vẫn đang chạy', dangKt.phut);
   const { do: dangDo, gac } = kho().viet, dang = [dangDo, ...Object.values(gac || {})].find((d) => d && m.chang.some((c) => c.id === d.y.split('/')[0])), cd = dang && m.chang.find((c) => c.id === dang.y.split('/')[0]);
   if (cd) { const y = (await taiChang(cd.id)).y.find((k) => k.id === dang.y.split('/')[1]); if (y) return { loai: 'y', chang: cd, y, ten: `${y.viet.toan ? 'Làm' : 'Viết'} tiếp bài đang dở`, phut: 8, viec: 'Làm tiếp từ chỗ vừa nghỉ' }; }

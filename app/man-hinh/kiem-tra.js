@@ -14,6 +14,7 @@ import { moAnh } from './nhan-xet.js';
 import { dongHo, manDiem } from './tam-kt.js';
 import DANG from '../dang-cau/index.js';
 
+const cacBai = (ten) => (ten.length > 3 ? `là bài mấy, từ ${ten[0]} đến ${ten[ten.length - 1]}` : ten.join(', '));      // nhiều bài thì chỉ kể bài đầu, bài cuối
 const TRANG = 6, PHUT = 60000;      // chụp được nhiều nhất chừng này trang vở
 const CACH = { hai: (f) => ({ may: true, phut: f.buoi[0] }), vo: (f) => ({ vo: true, phut: f.buoi[1] }), mach: (f) => ({ may: true, vo: true, phut: f.phut, tuNop: true }), lai: (f) => ({ may: true, phut: f.buoi[0] }) };
 
@@ -94,7 +95,7 @@ export async function manKt(goc, id, cach, con = () => true) {
 
   function veVo() {
     b.o = 'vo'; luc = Date.now();
-    giua.replaceChildren(h('div.cot-cau', {}, h('p.dan-tl', {}, hinhMau('vo'), h('span', {}, h('b', {}, 'Làm vào vở. '), `Bài nào trước cũng được, đầu mỗi bài ghi rõ ${vo.bai.map((x) => x.ten).join(', ')}.`)),
+    giua.replaceChildren(h('div.cot-cau', {}, h('p.dan-tl', {}, hinhMau('vo'), h('span', {}, h('b', {}, 'Làm vào vở. '), `Bài nào trước cũng được, đầu mỗi bài ghi rõ ${cacBai(vo.bai.map((x) => x.ten.replace(' ', '\u00a0')))}. App nhận nhiều nhất sáu trang vở.`)),
       h('div.to-de', {}, vo.bai.map((x) => h('article.bai-tl', {}, h('header', {}, h('b', {}, x.ten), h('span', {}, `${chuDiem(x.diem)} điểm`)), h('div.de-tl', {}, x.de.doc.split('\n').map((d) => chu('p', d))))))));
     chan.className = 'chan-bai';
     veChan(hang.length ? phu('Về phần trước', () => mo(hang.length - 1)) : '', nut('Làm xong, chụp trang vở', veChup));
@@ -125,7 +126,7 @@ export async function manKt(goc, id, cach, con = () => true) {
     const may = h('input', { type: 'file', accept: 'image/*', capture: 'environment', hidden: true, onchange: nhan }), san = h('input', { type: 'file', accept: 'image/*', multiple: true, hidden: true, onchange: nhan });
     const chup = (o) => { moMay = Date.now(); o.click(); }, bo = (a) => { anh.splice(anh.indexOf(a), 1); xoaAnh(a.k); veChup(); };
     const them = h('figure', {}, h('button.them', { type: 'button', onclick: () => chup(may) }, hinh('anh'), `Chụp trang ${anh.length + 1}`), h('button.nut-chu', { type: 'button', onclick: () => chup(san) }, 'Chọn ảnh có sẵn'));
-    giua.replaceChildren(h('div.cot-cau', {}, h('div.hoi', {}, saoLa('mung'), h('div.bong-noi', {}, h('p.phu', {}, het ? 'Hết giờ làm bài rồi, em đặt bút xuống nhé' : 'Phần tự luận'), chu('h1.de', anh.length >= TRANG ? 'Đủ sáu trang rồi, em nộp nhé.' : anh.length ? 'Đủ các trang chưa? Đủ rồi thì em nộp nhé.' : 'Em chụp hết các trang vừa làm rồi nộp.'))),
+    giua.replaceChildren(h('div.cot-cau', {}, h('div.hoi', {}, saoLa('mung'), h('div.bong-noi', {}, h('p.phu', {}, het ? 'Hết giờ làm bài rồi, em đặt bút xuống nhé' : 'Phần tự luận'), chu('h1.de', anh.length >= TRANG ? 'Đủ sáu trang rồi, em nộp nhé.' : anh.length ? 'Đủ các trang chưa? Đủ rồi thì em nộp nhé.' : 'Em chụp hết các trang vừa làm rồi nộp, nhiều nhất sáu trang.'))),
       h('div.chup-vo', {}, bao, h('div.cac-trang', {}, anh.map((a, i) => h('figure', {}, h('img.anh-vo', { src: a.s, alt: `Trang ${i + 1}`, onclick: () => moAnh(a.s) }), h('button.nut-tron.bo', { type: 'button', 'aria-label': `Bỏ trang ${i + 1}`, onclick: () => bo(a) }, hinh('dong')), h('figcaption', {}, `Trang ${i + 1}`))), anh.length < TRANG ? them : null), may, san)));
     chan.className = 'chan-bai';
     const khong = h('button.nut-chu', { type: 'button', onclick: () => hopHoi('Không chụp được ảnh?', 'Không sao, em cứ nộp. Rồi em đưa vở cho bố mẹ xem trực tiếp nhé.', [['Chụp lại', null, true], ['Nộp không có ảnh', () => nop()]]) }, 'Không chụp được');

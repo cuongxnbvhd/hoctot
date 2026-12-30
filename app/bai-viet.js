@@ -10,6 +10,7 @@ import { docTep, docNhieu, ghiTep, taiKhoan } from './dong-bo.js';
 export const HET_CHO = 'Máy hết chỗ.';
 export const MET_VIET = { nop: 20, sua: 10 };
 const KHOA_CHAM = 'hoctot.cham';
+export const KHOA_CHAM_DO = 'hoctot.cham-do';      // bài kiểm tra bố mẹ đang chấm dở, xem man-hinh/cham-kt.js
 let cham = {};             // máy bố mẹ: nhận xét đã gửi mà máy của con chưa kịp nhận
 try { cham = JSON.parse(localStorage.getItem(KHOA_CHAM) || '{}'); } catch (e) { /* lấy lại từ kho */ }
 
@@ -106,7 +107,7 @@ export async function layNhanXet() {
   if (moi) dispatchEvent(new Event('nhan-xet'));
 }
 const giuCham = () => localStorage.setItem(KHOA_CHAM, JSON.stringify(cham));
-export function boCham() { cham = {}; localStorage.removeItem(KHOA_CHAM); }
+export function boCham() { cham = {}; localStorage.removeItem(KHOA_CHAM); localStorage.removeItem(KHOA_CHAM_DO); }
 
 const sach = (s) => String(s).replace(/[$*~{}|/\\<>]/g, ' ').replace(/\s+/g, ' ').trim();
 // Chữ hay viết sai thành câu ôn, hôm sau app hỏi lại
@@ -117,7 +118,7 @@ function nhan(b, nx) {
 }
 // Bố mẹ chấm xong: ở máy khác thì gửi lên kho, ngay trên máy của con thì cất luôn
 export async function guiNhanXet(b, nx) {
-  if (!dangXem()) return nhan(b, nx);
+  if (!dangXem()) { if (!gomLuu(() => nhan(kho().viet.bai.find((x) => x.id === b.id), nx))) throw new Error(HET_CHO); return; }      // tìm lại theo mã: lưu hỏng thì gomLuu dựng lại kho, b không còn là bài trong kho nữa
   await ghiTep('cham', b.id, JSON.stringify(nx));
   cham[b.id] = nx; giuCham();
 }
@@ -130,7 +131,7 @@ export function suaXong(b) { b.xem = 'xong'; kho().met += MET_VIET.sua; homNay()
 //   dat: [true, false, ...] theo từng mục chấm, bài kiểm tra (có viet.bai) thì chỉ khen mục đạt hẳn;  chu: 0 đọc được hết, 1 phải đoán vài chữ, 2 phải đoán nhiều;  lai: bảo viết lại cả bài, chưa chấm mục nào cũng được
 export function soanLoi(viet, dat, chu, lai) {
   const uu = viet.uu_tien || viet.muc.map((_, i) => i), tim = (...ds) => ds.map((x) => uu.find((i) => dat[i] === x)).find((i) => i !== undefined), k = viet.bai ? tim(true) : tim(true, 0.5), s = tim(false, 0.5);
-  return [k === undefined ? (lai ? '' : `Con đã chịu khó ${viet.toan ? 'làm' : 'viết'}, thế là tốt rồi.`) : viet.muc[k].khen, s === undefined ? (lai ? '' : viet.toan ? 'Bài này làm trọn vẹn rồi, lần sau con cứ trình bày như thế nhé.' : 'Bài này đủ ý rồi, lần sau con viết như thế nhé.') : viet.muc[s].sua,
+  return [k === undefined ? (lai ? '' : `Con đã chịu khó ${viet.toan ? 'làm' : 'viết'}, thế là tốt rồi.`) : viet.muc[k].khen, s === undefined ? (lai || (viet.bai && dat.includes(null)) ? '' : viet.toan ? `${viet.bai ? 'Cả phần tự luận con' : 'Bài này'} làm trọn vẹn rồi, lần sau con cứ trình bày như thế nhé.` : 'Bài này đủ ý rồi, lần sau con viết như thế nhé.') : viet.muc[s].sua,
     chu === 2 ? (lai ? 'Chữ bài này khó đọc quá.' : 'Con chép lại hai dòng khó đọc nhất cho rõ.') : chu === 0 ? 'Chữ con dễ đọc.' : '', lai && viet.toan ? 'Con làm lại cả bài này vào vở nhé, đừng nhìn bài cũ, viết đủ từng bước.' : lai ? `Con viết lại cả bài này nhé, viết chậm thôi, đủ từng ${viet.khung ? 'câu' : 'phần'} trong khung.` : ''].filter(Boolean).join(' ');
 }
 

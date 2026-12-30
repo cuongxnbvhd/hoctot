@@ -5,18 +5,22 @@ import { dangXem, kho } from '../kho.js';
 import { cachDay } from '../dong-bo.js';
 import { chuDiem, cuaKt } from '../hoc-lieu.js';
 import { cong, diemVo } from '../de-kiem-tra.js';
-import { baiCho, guiNhanXet, nhanXet, soanLoi } from '../bai-viet.js';
+import { KHOA_CHAM_DO as KHOA, baiCho, guiNhanXet, nhanXet, soanLoi } from '../bai-viet.js';
 import { baiGiai } from './nhan-xet.js';
 import { chonMot, khungAnh } from './cham-bai.js';
 
 const LUA = [['Đạt', true], ['Một nửa', 0.5], ['Chưa', false]];
+// Chấm dở rồi thoát, hay điện thoại tự tải lại trang: mục đã chấm và lời tự viết còn nguyên. Chỉ nhớ bài chấm gần nhất, ngay trên máy đang chấm
+const chamDo = (b, so) => { try { const d = JSON.parse(localStorage.getItem(KHOA)); return d.id === b.id && d.dat.length === so ? d : null; } catch (e) { return null; } };
 
 export function manChamKt(goc, b, { kt, viet }, veLai, chamTiep, vuaXong) {
-  const { muc, bai } = viet, dat = muc.map(() => null), xa = dangXem(), con = baiCho().length, { may } = cuaKt(kt), cu = Math.max(-1, ...kho().viet.bai.filter((x) => x.y === b.y && x.id !== b.id && nhanXet(x)).map((x) => nhanXet(x).diem)), tren = cong(bai.map((x) => x.diem));
-  let tuSua = false, dang = 0;
-  const loi = h('textarea', { id: 'loi-nx', rows: '3', oninput: () => { tuSua = true; } }), bao = h('p.bao-loi-dn', { role: 'alert' }), nutGui = h('button.nut.lon', { type: 'button', onclick: gui });
+  const { muc, bai } = viet, nho = chamDo(b, muc.length), dat = nho ? nho.dat : muc.map(() => null), xa = dangXem(), con = baiCho().length, { may } = cuaKt(kt), cu = Math.max(-1, ...kho().viet.bai.filter((x) => x.y === b.y && x.id !== b.id && nhanXet(x)).map((x) => nhanXet(x).diem)), tren = cong(bai.map((x) => x.diem));
+  let tuSua = !!nho && typeof nho.loi === 'string', dang = (muc.find((_, j) => dat[j] === null) || muc[0]).bai;
+  const loi = h('textarea', { id: 'loi-nx', rows: '3', oninput: () => { tuSua = true; giu(); } }), bao = h('p.bao-loi-dn', { role: 'alert' }), nutGui = h('button.nut.lon', { type: 'button', onclick: gui });
   const oDiem = h('b'), dongTong = h('p.phu', { role: 'status' }), the = h('div.chon-mon.chon-bai'), khung = h('div.mot-bai');
-  const nutCham = (m, j) => { const ds = m.nua ? LUA : LUA.filter(([, v]) => v !== 0.5); return chonMot(ds.map(([t]) => t), (n) => { dat[j] = ds[n][1]; doi(); }, ds.findIndex(([, v]) => v === dat[j])); };      // mục 0,25 điểm không chia đôi được
+  const giu = () => { try { localStorage.setItem(KHOA, JSON.stringify({ id: b.id, dat, loi: tuSua ? loi.value : null })); } catch (e) { /* máy hết chỗ thì thôi nhớ */ } };
+  if (tuSua) loi.value = nho.loi;
+  const nutCham = (m, j) => { const ds = m.nua ? LUA : LUA.filter(([, v]) => v !== 0.5); return chonMot(ds.map(([t]) => t), (n) => { dat[j] = ds[n][1]; giu(); doi(); }, ds.findIndex(([, v]) => v === dat[j])); };      // mục 0,25 điểm không chia đôi được
   const cua = (i) => muc.map((m, j) => [m, j]).filter(([m]) => m.bai === i);
 
   function doi() {
@@ -34,12 +38,13 @@ export function manChamKt(goc, b, { kt, viet }, veLai, chamTiep, vuaXong) {
       h('section', {}, h('h2', {}, `${x.ten} của con đã có chưa?`),
         h('ul.muc-cham', {}, cac.map(([m, j]) => h('li', {}, h('div', {}, h('b', {}, `${m.ten} (${chuDiem(m.diem)} điểm)`), dan('Đạt', m.dat), dan('Một nửa', m.nua), dan('Chưa', m.chua), dan('Riêng đề này', (x.de.cham || [])[m.buoc])),
           nutCham(m, j)))),
-        h('div.hang-nut', {}, h('button.nut-chu', { type: 'button', onclick: () => { cac.forEach(([, j]) => { dat[j] = false; }); veMot(); } }, 'Con bỏ trống bài này'), dang < bai.length - 1 ? h('button.nut-phu', { type: 'button', onclick: () => { dang++; veMot(); the.scrollIntoView({ block: 'center' }); } }, `Sang ${bai[dang + 1].ten.toLowerCase()}`) : null)));
+        h('div.hang-nut', {}, h('button.nut-chu', { type: 'button', onclick: () => { cac.forEach(([, j]) => { dat[j] = false; }); giu(); veMot(); } }, 'Con bỏ trống bài này'), dang < bai.length - 1 ? h('button.nut-phu', { type: 'button', onclick: () => { dang++; veMot(); the.scrollIntoView({ block: 'center' }); } }, `Sang ${bai[dang + 1].ten.toLowerCase()}`) : null)));
     doi();
   }
   async function gui() {
     nutGui.disabled = true; bao.textContent = '';
-    try { await guiNhanXet(b, { luc: new Date().toISOString(), dat, chu: 1, sai: [], diem: cong(diemVo(viet, dat)), loi: loi.value.trim() || soanLoi(viet, dat, 1) }); } catch (e) { bao.textContent = `Chưa gửi được. ${e.message}`; nutGui.disabled = false; return; }
+    try { await guiNhanXet(b, { luc: new Date().toISOString(), dat, chu: 1, sai: [], diem: cong(diemVo(viet, dat)), loi: loi.value.trim() || soanLoi(viet, dat, 1) }); } catch (e) { bao.textContent = `Chưa ${xa ? 'gửi' : 'lưu'} được. ${e.message}`; nutGui.disabled = false; return; }
+    if (chamDo(b, muc.length)) localStorage.removeItem(KHOA);      // mạng chậm thì có khi bố mẹ đã sang chấm bài khác, phần của bài ấy phải còn
     chamTiep();
   }
   goc.replaceChildren(h('section.phu-huynh.cham-bai', {},

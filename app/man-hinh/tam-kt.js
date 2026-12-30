@@ -23,7 +23,7 @@ const tongMay = (f) => cong(phanMay(f).map(diemToiDa));
 // Bảng điểm từng phần. ct: điểm các phần máy chấm;  tl: [chữ nhỏ, điểm hay "…"]
 export function bangDiem(f, ct, tl) {
   const dong = (ten, phu, d, tren, doi) => h('li' + (doi ? '.doi' : ''), {}, h('span', {}, h('b', {}, ten), h('span.phu', {}, phu)), h('b', {}, `${d === null ? '…' : chuDiem(d)} / ${chuDiem(tren)}`));
-  return h('ul.bang-diem', {}, phanMay(f).map((p, i) => dong(p.ten, !p.bac ? `đúng ${ct[i].dung} trên ${soCau(p)} câu` : ct[i].y.map((y, j) => `câu ${j + 1} đúng ${y} ý`).join(', '), ct[i].diem, diemToiDa(p))),
+  return h('ul.bang-diem', {}, phanMay(f).map((p, i) => dong(p.ten, !p.bac ? `đúng ${ct[i].dung} trên ${soCau(p)} câu` : ct[i].y.length === 1 ? `đúng ${ct[i].y[0]} trên ${p.bac.length - 1} ý` : ct[i].y.map((y, j) => `câu ${j + 1} đúng ${y} ý`).join(', '), ct[i].diem, diemToiDa(p))),
     dong(phanVo(f).ten, tl[0], tl[1], diemToiDa(phanVo(f)), tl[1] === null));
 }
 
@@ -120,7 +120,7 @@ export function manDiem(goc, k, f, { metDau = kho().met, truoc = {}, vua = null,
   const bai = du && (kho().viet.bai.filter((b) => b.y === `${k.id}/tl` && nhanXet(b) && !b.xem).pop() || d.bai), nx = du && nhanXet(bai), thap = du && nx.diem < d.tl ? `Lần này phần tự luận được ${chuDiem(nx.diem)} điểm, app giữ lần cao hơn là ${chuDiem(d.tl)} điểm. ` : '', cao = vua && truoc.may && vua.diem > truoc.may.diem, yeu = vua && !cao && vua.diem < tMay / 2;
   if (du) { bai.xem = 'xong'; luu(); }
   manKetQua(goc, { metDau, vui: du && d.tong >= 5, dung: null, xemLai: [], gon: true,
-    dau: h('div.diem-kt', {}, h('p.diem-thi', {}, h('b', {}, chuDiem(du ? d.tong : may.diem)), h('span', {}, `trên ${du ? 10 : chuDiem(tMay)} điểm`)), the),
+    dau: h('div.diem-kt', {}, h('p.phu', {}, k.ten), h('p.diem-thi', {}, h('b', {}, chuDiem(du ? d.tong : may.diem)), h('span', {}, `trên ${du ? 10 : chuDiem(tMay)} điểm`)), the),
     // Điểm thấp thì không khen giỏi, chỉ động viên
     tieuDe: du ? `Bố mẹ chấm xong rồi. ${loai[1]}` : tuDong ? 'Hết giờ, app nộp bài giúp em rồi' : cao ? 'Cao hơn lần trước rồi!' : yeu ? 'Nộp bài xong rồi!' : 'Nộp bài xong rồi, giỏi lắm!',
     loiNhan: (matTrang ? 'Có trang vở chưa cất được, em đưa vở cho bố mẹ xem trực tiếp nhé. ' : '') + (yeu ? 'Câu nào chưa làm được thì mình ôn lại rồi thi lại nhé. ' : '') + (du ? thap + (nx.loi ? `Bố mẹ dặn: ${nx.loi}` : loai[2]) : kt.buoi ? 'Đây mới là điểm phần máy chấm. Hôm nào sẵn vở bút thì em làm nốt phần tự luận nhé.' : d.cho ? 'Đây mới là điểm phần máy chấm. Bố mẹ chấm xong phần tự luận thì điểm cả bài hiện ở đây.' : 'Điểm cả bài lấy lần máy chấm cao nhất, cộng điểm tự luận bố mẹ đã chấm.'),

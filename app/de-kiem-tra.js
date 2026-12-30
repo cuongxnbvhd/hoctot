@@ -33,8 +33,8 @@ export function raDe(kt, nguon, gap = () => 0, truoc = []) {
   });
   return de;
 }
-// Mỗi bài tự luận lấy một đề; đề nào em làm ít lần nhất thì lấy trước. daLam: các lần trước, mỗi lần [số đề của bài 1, bài 2, ...]
-export const chonTuLuan = (kt, daLam = []) => phanVo(kt).bai.map((b, i) => { const lan = (d) => daLam.filter((x) => x && x[i] === d).length; return tron([...b.de.keys()]).sort((x, y) => lan(x) - lan(y))[0]; });
+// Mỗi bài tự luận lấy một đề; đề nào em làm ít lần nhất thì lấy trước, bằng nhau thì lấy đề làm lâu nhất rồi, để không gặp lại ngay đề vừa làm. daLam: các lần trước, mỗi lần [số đề của bài 1, bài 2, ...]
+export const chonTuLuan = (kt, daLam = []) => phanVo(kt).bai.map((b, i) => { const da = daLam.map((x) => x && x[i]), lan = (d) => da.filter((x) => x === d).length; return tron([...b.de.keys()]).sort((x, y) => lan(x) - lan(y) || da.lastIndexOf(x) - da.lastIndexOf(y))[0]; });
 
 // Phần tự luận của một lần thi, xếp lại như một bài viết vở để dùng chung phần chấm: mục của các bài nối nhau, mỗi mục nhớ mình thuộc bài nào
 //   Bài: { ten, diem, muc: [như "muc" của viết vở], de: [{ hoi, doc, hinh, mau }] }, mau có một bước cho mỗi mục nên chấm mục nào thì nhìn đúng bước ấy

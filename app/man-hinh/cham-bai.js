@@ -78,7 +78,7 @@ async function manCham(goc, b, veLai, vuaXong = false) {
   async function gui() {
     nutGui.disabled = true; bao.textContent = '';
     const sai = [...cacChu.children].map((d) => [...d.querySelectorAll('input')].map((x) => x.value.trim())).filter(([x, y]) => x && y);
-    try { await guiNhanXet(b, { luc: new Date().toISOString(), dat, chu: soChu, sai, loi: loi.value.trim() || soanLoi(viet, dat, soChu, lai), ...(lai ? { lai } : {}) }); } catch (e) { bao.textContent = `Chưa gửi được. ${e.message}`; nutGui.disabled = false; return; }
+    try { await guiNhanXet(b, { luc: new Date().toISOString(), dat, chu: soChu, sai, loi: loi.value.trim() || soanLoi(viet, dat, soChu, lai), ...(lai ? { lai } : {}) }); } catch (e) { bao.textContent = `Chưa ${xa ? 'gửi' : 'lưu'} được. ${e.message}`; nutGui.disabled = false; return; }
     tiepTheo();
   }
   doi();

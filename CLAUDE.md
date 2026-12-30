@@ -45,6 +45,7 @@ Phiên sau cứ theo, không hỏi lại, không tự đổi. Anh chốt thêm �
 - Kiểu truyện tranh, chú sao la, giọng Hải Đăng cho Toán, lối giảng sáu bước (25/12/2026). Thêm bài thì giữ nguyên.
 - Chất lượng câu hỏi quan trọng hơn vẻ đẹp: chỉ hỏi trong phạm vi bài vừa giảng, hai, ba câu cuối mỗi ý khó hơn (26/12/2026).
 - Làm lại thì gặp câu khác cùng độ khó, đáp án đúng dời sang ô khác, lượt nào cũng từ dễ đến khó (26/12/2026).
+- Không bắt cháu làm đúng mới cho qua (30/12/2026): đã xem gợi ý mà vẫn sai thì hiện lời giải, sang câu tiếp ngay, câu ấy hôm sau app hỏi lại. Áp dụng cho cả ba môn.
 - Được ôn bài cũ nhưng ít thôi: mỗi lượt xen nhiều nhất hai câu bài trước, câu ghép bài cũ với bài mới để ở nhóm nâng cao (26/12/2026).
 - Cuối mỗi núi có một bài thi (26/12/2026): tổng hợp mọi chặng, bài trọng tâm nhiều câu hơn, dùng lại được câu trong bài, có câu khó để lấy điểm 10, có chấm điểm. Thi lại thì đổi thứ tự hoặc đổi sang câu tương đương. Mạch mới nào cũng phải có.
 
@@ -116,6 +117,7 @@ node cong-cu/may-chu.js                     mở thử ở http://localhost:8123
 node cong-cu/thu/chay.mjs pt1 pt2           thử các chặng này (giảng, câu hỏi, tiếng): hai chặng khoảng 1 phút, sáu chặng khoảng 3 phút
 node cong-cu/thu/chay.mjs --app             thử khung: lượt học, bài thi, viết vở, màn hình, cập nhật, tắt mạng, xem từ xa, trang sách, 2 đến 5 phút
 node cong-cu/thu/bai-giang.mjs pt1          chỉ thử phần giảng (cau-hoi.mjs: câu hỏi, tieng.mjs: tiếng, luot.mjs: học đi học lại sáu lượt)
+node cong-cu/thu/bi.mjs pt1                 cháu bí: xem gợi ý vẫn sai, để trống, sai mãi, thì có sang được câu sau và hẹn đúng hôm sau không
 node cong-cu/thu/thi.mjs                    chỉ thử bài thi: ra đề, làm, nộp, chấm, thi lại, biển trên bản đồ; hai phút
 node cong-cu/thu/viet.mjs [chinh|dai|toan|tran]  chỉ thử phần viết vở: viết, chụp ảnh giả, nộp, chấm, viết lại; dai là bài nhiều đoạn, toan là bài giải Toán, tran là chữ có tràn không; hai phút
 node cong-cu/thu/sach.mjs                   chỉ thử trang sách của nhà mình và lời mời đọc, bằng kho giả và PDF giả; nửa phút

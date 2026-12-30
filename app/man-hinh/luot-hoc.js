@@ -4,9 +4,9 @@ import { saoLa, saoLaSVG } from '../nhan-vat.js';
 import { kho, luu, homNay } from '../kho.js';
 import { baiDoi, chonNui, mach, monCua, taiChang, timCau, timChang, tinhTrang } from '../hoc-lieu.js';
 import { taoCau, tron, chon1, loiCua, mauCua } from '../tao-cau.js';
-import { demGio, ghiCau, denHan, lanGap, themLanGap } from '../lich-on.js';
+import { demGio, ghiCau, denHan, lanGap } from '../lich-on.js';
 import { bao, chuanBi, dungMau, moMau, napMau } from '../giong-noi.js';
-import { cauLuyen, hoiLai, luotTu, tuCuaY } from '../luyen-tu.js';
+import { cauLuyen, luotTu, tuCuaY } from '../luyen-tu.js';
 import { khungNghe } from '../nghe.js';
 import { veHinh } from '../hinh-ve.js';
 import { giangBai } from './giang-bai.js';
@@ -86,7 +86,7 @@ export async function manHoc(goc, { loai, idChang, idY }) {
   const kq = { dung: 0, cau: 0, met: 0, sai: [] };
   const metDau = kho().met;
   const daDoc = new Set();
-  let vt = 0, giang = null, lai = 0;
+  let vt = 0, giang = null;
   const gio = demGio(() => !!giang && (!giang.dangViet || giang.dangViet()));
   const dung = () => { gio.dung(); dungMau(); if (giang) giang.dung(); document.querySelectorAll('.nen-mo').forEach((e) => e.remove()); };
   const veNha = () => { location.hash = '#/'; };
@@ -121,7 +121,7 @@ export async function manHoc(goc, { loai, idChang, idY }) {
     if (m.cau.doc && !m.on && !daDoc.has(m.y)) return docBai(m);
     const cau = taoCau(m.cau, lanGap(m.ma), m.ma);
     const goi = cau.goi_y || [];
-    let lan = 0, daGoi = 0, xong = false, saiDau = null;      // saiDau: câu ghép từ, lần đầu em ghép sai những từ nào
+    let lan = 0, daGoi = 0, soNhac = 0, xong = false, saiDau = null;      // saiDau: câu ghép từ, lần đầu em ghép sai những từ nào
     const than = h('div.than-cau');
     const cacGoi = h('ul.goi-y', { 'aria-live': 'polite' });
     const phanHoi = h('div.phan-hoi', { 'aria-live': 'polite' }), loiGiai = h('div.o-loi-giai');
@@ -129,21 +129,27 @@ export async function manHoc(goc, { loai, idChang, idY }) {
     const dang = (kieu) => { ban.innerHTML = saoLaSVG(kieu); ban.classList.remove('nay'); void ban.offsetWidth; ban.classList.add('nay'); };
     const nutChinh = h('button.nut.lon', { type: 'button', disabled: true, onclick: () => (xong ? tiep() : chamBai()) }, 'Kiểm tra');
     const o = DANG[cau.dang].ve(than, cau, () => { nutChinh.disabled = !xong && !o.san(); if (!xong) noi(''); });
-    const soLan = thi ? 1 : o.soLan || 3;
-    const nutGoi = !thi && goi.length ? h('button.nut-phu', { type: 'button', onclick: () => themGoi() }, hinh('den'), 'Gợi ý') : null;
+    const soLan = thi ? 1 : o.soLan || 2;
+    // Hết gợi ý mà vẫn bí thì chính nút ấy mở lời giải; lượt kiểm tra không có gợi ý thì là nút bỏ qua. Không câu nào giữ em lại
+    const nutGoi = h('button.nut-phu', { type: 'button', onclick: () => (conGoi() ? themGoi() : chiuThua()) }), conGoi = () => !thi && daGoi < goi.length;
+    const veGoi = () => nutGoi.replaceChildren(...(conGoi() ? [hinh('den'), 'Gợi ý'] : [thi ? 'Bỏ qua' : 'Lời giải']));
+    veGoi();
 
     function themGoi() {
-      if (daGoi < goi.length) { cacGoi.append(chu('li', goi[daGoi++])); cacGoi.lastChild.scrollIntoView({ block: 'nearest' }); }
-      if (daGoi >= goi.length && nutGoi) nutGoi.disabled = true;
+      if (conGoi()) { cacGoi.append(chu('li', goi[daGoi++])); cacGoi.lastChild.scrollIntoView({ block: 'nearest' }); }
+      veGoi();
+      if (!conGoi()) { nutGoi.disabled = true; setTimeout(() => { nutGoi.disabled = false; }, 600); }      // lỡ chạm hai lần thì không lộ lời giải
     }
+    function chiuThua() { dungMau(); saiDau = saiDau || (m.tu || []).map((_, i) => i); ketThuc(false); }
     function noi(lop, ...con) { phanHoi.className = 'phan-hoi ' + lop; chan.className = 'chan-bai ' + lop; phanHoi.replaceChildren(...con.filter(Boolean)); }
     function chamBai() {
       const r = o.cham();
-      if (r.nhac) return noi('nhac', chu('p', r.nhac));
+      if (r.nhac && ++soNhac < 3) return noi('nhac', chu('p', r.nhac));
       dungMau(); bao(r.dung);
       if (r.dung) return ketThuc(true);
       lan++; saiDau = saiDau || r.sai;
-      if (lan >= soLan) return ketThuc(false, cau.dang === 'chon' ? r.vi : '');
+      // Đã xem gợi ý mà vẫn sai thì xem lời giải rồi sang câu khác, mai gặp lại. Sai lần đầu thì gợi ý tự hiện, nên không câu nào phải làm quá hai lần
+      if (daGoi || lan >= soLan || r.nhac) return ketThuc(false, r.nhac || (cau.dang === 'chon' ? r.vi : ''));
       o.thuLai();
       nutChinh.disabled = true;
       dang('dong-vien');
@@ -153,21 +159,21 @@ export async function manHoc(goc, { loai, idChang, idY }) {
     function ketThuc(dungRoi, vi) {
       xong = true;
       const ngay = dungRoi && lan === 0 && daGoi === 0;
-      const met = !dungRoi ? 0 : ngay && !m.lai ? MET.ngay : MET.goi;
-      if (m.lai) themLanGap(m.ma); else { (m.tu || [m.ma]).forEach((ma, i) => ghiCau(ma, ngay || (!!m.tu && !(saiDau || []).includes(i)), i > 0)); (m.kem || []).forEach((ma) => ghiCau(ma, ngay, true)); kq.cau++; if (ngay) kq.dung++; else kq.sai.push(m); }
+      const met = !dungRoi ? 0 : ngay ? MET.ngay : MET.goi;
+      (m.tu || [m.ma]).forEach((ma, i) => ghiCau(ma, ngay || (!!m.tu && !(saiDau || []).includes(i)), i > 0)); (m.kem || []).forEach((ma) => ghiCau(ma, ngay, true));
+      kq.cau++; if (ngay) kq.dung++; else kq.sai.push(m);
       kho().met += met; kq.met += met; homNay().met += met; luu();
       o.hien(dungRoi);
       if (bai) bai.sang(cau.doc);
       if (nghe) nghe.hien();
-      if (!dungRoi && !thi && !m.lai && lai < 3) { lai++; hang.push({ ...hoiLai(m), lai: true }); }
       const giai = (cau.giai || []).map((g) => chu('li', g));
       dang(dungRoi ? 'mung' : 'dong-vien');
       if (dungRoi) { noi('dung', h('strong', {}, chon1(KHEN), h('span.cong-met', {}, `+${met} m`))); banSao(ban); }
       else {
-        noi('chua', h('strong', {}, giai.length ? 'Mình cùng xem lời giải nhé' : 'Chưa đúng'), vi ? chu('p', vi) : null);
+        noi('chua', h('strong', {}, giai.length ? 'Mình cùng xem lời giải nhé' : 'Chưa đúng'), chu('p', `${vi ? vi + ' ' : ''}Câu này mai mình làm lại.`));
         if (giai.length) loiGiai.replaceChildren(h('h2', {}, 'Lời giải'), h('ol.loi-giai', {}, giai));
       }
-      if (nutGoi) nutGoi.remove();
+      nutGoi.remove();
       nutChinh.disabled = false; nutChinh.textContent = vt + 1 < hang.length ? 'Câu tiếp' : y && y.viet ? (y.viet.toan ? 'Làm bài vào vở' : 'Viết vào vở') : 'Xem kết quả';
       ve();
       const hienRa = loiGiai.firstChild ? loiGiai : than.querySelector('.sua-lai');      // lời giải, dòng sửa lại không được khuất dưới thanh xanh
@@ -181,7 +187,7 @@ export async function manHoc(goc, { loai, idChang, idY }) {
       h('header.dau-bai', {}, nutThoat(),
         h('div.thanh', { role: 'img', 'aria-label': `Câu ${vt + 1} trên ${hang.length}` }, thanh), h('span.met', {}, hinhMau('nui'), soMet)),
       kemBai(bai, h('div.giua', {}, h('div.cot-cau.loai-' + cau.dang, {},
-        deBai(ban, m.lai ? 'Thử lại với câu cùng kiểu' : m.on ? `Ôn bài cũ: ${m.y.ten}` : `Câu ${vt + 1}${m.cau.muc === 3 ? ', nâng cao' : ''}: ${m.y.ten}`, cau),
+        deBai(ban, m.on ? `Ôn bài cũ: ${m.y.ten}` : `Câu ${vt + 1}${m.cau.muc === 3 ? ', nâng cao' : ''}: ${m.y.ten}`, cau),
         nghe && nghe.khung, than, cacGoi, loiGiai))),
       chan));
     ve();

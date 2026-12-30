@@ -4,10 +4,9 @@ const KHOANG = [1, 3, 7, 16, 35];
 const TU_MOI_NGAY = 8;                    // mỗi ngày ôn nhiều nhất chừng này từ tiếng Anh
 const laTu = (ma) => ma.startsWith('tu:');      // từ tiếng Anh, xem luyen-tu.js. Từ mới đúng lần đầu thì 3 ngày sau gặp lại, còn câu thường thì 7 ngày
 
-// Đã gặp câu này mấy lần, tính cả lần làm lại trong lượt. Dữ liệu cũ chưa đếm riêng thì lấy số lần đúng cộng số lần sai.
+// Đã gặp câu này mấy lần. Dữ liệu cũ chưa đếm riêng thì lấy số lần đúng cộng số lần sai.
 const soGap = (c) => (c ? c.v ?? c.d + c.s : 0);
 export const lanGap = (ma) => soGap(kho().cau[ma]);
-export function themLanGap(ma) { const c = kho().cau[ma]; if (c) c.v = soGap(c) + 1; }
 
 // kem: ghi thêm cho một từ nằm trong câu vừa làm, không tính là một câu nữa
 export function ghiCau(ma, dungNgay, kem = false) {

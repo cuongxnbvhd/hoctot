@@ -48,7 +48,5 @@ export function luotTu(nd, y, tay, lan) {
     { ma: `tu:${nd.id}/ghép`, y, chang: nd, tu: bon.map((w) => ma(nd, w)), cau: { id: 'ghép', dang: 'ghep', muc: 1, de: 'Ghép từ với nghĩa', cap: bon.map((w) => [w.c, w.n]), goi_y: ['Từ nào em chắc nhất thì ghép trước.'], giai: bon.map((w) => `**${w.c}** ${w.am}: ${w.n}`) } },
     luyen(xep, 3), luyen(viet, 4), luyen(cau, 5), ...tay.map((m) => (m === cho ? { ...m, kem: [ma(nd, san)] } : m))];
 }
-// Làm sai thì cuối lượt gặp lại đúng từ ấy, đáp án nhiễu đổi khác
-export const hoiLai = (m) => (m.ma.startsWith('tu:') && !m.tu ? { ...m, cau: cauTu(timTu(m.chang, m.cau.id).w, cacTu(m.chang), m.cau.muc === 3 ? 5 : m.cau.dang === 'xep-chu' ? 3 : m.cau.muc === 2 ? 4 : m.cau.nghe ? 1 : 2, lanGap(m.ma)) } : m);
 // Câu ôn: từ càng thuộc thì hỏi nấc càng cao
 export const cauOn = (nd, c, bac) => { const t = timTu(nd, c); return t && { ma: `tu:${nd.id}/${c}`, cau: cauTu(t.w, cacTu(nd), bac + 1, lanGap(`tu:${nd.id}/${c}`)), y: t.y, chang: nd }; };

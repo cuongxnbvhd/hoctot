@@ -1,5 +1,5 @@
 // CHẠY CÁC BỘ THỬ, mỗi lúc hai bộ cho nhẹ máy, cuối cùng in bảng tóm tắt.
-//   node cong-cu/thu/chay.mjs st1 st2     thử nội dung các chặng này (giảng, câu hỏi ở ba cỡ màn; tiếng)
+//   node cong-cu/thu/chay.mjs st1 st2     thử nội dung các chặng này (giảng, câu hỏi ở ba cỡ màn; cháu bí; tiếng)
 //   node cong-cu/thu/chay.mjs --app       thử phần khung: các lượt học, bài thi, cập nhật, không cần mạng, xem từ xa, viết vở, các màn hình
 //   node cong-cu/thu/chay.mjs --het       tất cả, mọi chặng (vài phút)
 import { spawn } from 'node:child_process';
@@ -10,12 +10,14 @@ const o = (a) => process.argv.includes(a), het = o('--het'), ds = cacChang(CHON,
 const them = (ten, ...ts) => viec.push([ten, process.execPath, [join(GOC, 'cong-cu', 'thu', ten + '.mjs'), ...ts]]);
 if (het || CHON.length) {
   for (const co of ['1024x768', '768x1024', '390x844']) { if (chang.length) them('bai-giang', '--co=' + co, ...chang); them('cau-hoi', '--co=' + co, ...cau); }
+  them('bi', ...cau);
   // Tiếng phải nghe thật nên lâu: chia ba chặng một lượt
   for (let i = 0; i < chang.length; i += 3) them('tieng', ...chang.slice(i, i + 3));
   const py = join(process.env.GIONG_DOC || 'D:/Hoc-Tot-giong-doc', 'moi-truong', 'Scripts', 'python.exe');
   if (existsSync(py)) for (const f of ['soat-tieng', 'soat-loi-doc']) viec.push([f, py, [join(GOC, 'cong-cu', 'thu', f + '.py')]]); else console.log('Không thấy bộ giọng đọc nên bỏ qua hai bộ soát tiếng.');
 }
 if (het || o('--app')) for (const t of ['luot', 'thi', 'man-hinh', 'cap-nhat', 'xem-xa', 'viet', 'sach']) them(t);
+if (!het && o('--app')) them('bi', 'ps4', 'cd2', 'ca1');
 if (!viec.length) { console.log('Ghi mã chặng, hoặc --app, hoặc --het.'); process.exit(1); }
 
 const kq = [], dau = Date.now();

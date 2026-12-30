@@ -197,7 +197,7 @@ Một nhịp có nhiều thứ thì bảng luôn xếp hình ở trên, rồi ha
   "dap": ["Miếng của Nam to hơn thật. Mình kiểm tra xem sao nhé.", "Em đoán hay đấy! Mình phải chỉ ra cho hai bạn ấy thấy."] }
 ```
 
-**Câu hỏi giữa giờ, có chấm**: ba lựa chọn, `dung` là **số thứ tự đếm từ 0**. Trong cả mạch, đáp án đúng rải đều ba ô, vì app giữ nguyên thứ tự đã viết. `sua` là danh sách gợi ý cho từng lựa chọn sai, ô của lựa chọn đúng để `null`; `khen_lai` là câu khen khi em tự sửa được.
+**Câu hỏi giữa giờ, có chấm**: ba lựa chọn, `dung` là **số thứ tự đếm từ 0**. Trong cả mạch, đáp án đúng rải đều ba ô, vì app giữ nguyên thứ tự đã viết. `sua` là danh sách gợi ý cho từng lựa chọn sai, ô của lựa chọn đúng để `null`; `khen_lai` là câu khen khi em tự sửa được. Sai lần thứ hai thì nghe xong gợi ý, app tô đáp án đúng rồi giảng tiếp.
 
 ```json
 { "xoa": true, "noi": "Đến lượt em. Một phần ba bằng mấy phần mười hai?", "bang": "$~1/3 = ?/12$", "chon": ["3", "4", "10"], "dung": 1,
@@ -223,7 +223,7 @@ Câu nào cũng có `id` (chữ của ý và số, như `a1`, không trùng tron
 | `dung-sai` bốn ý đúng, sai, chỉ lớp 9 | `cac_y`: đúng bốn ý `{"c", "dung": true, "vi"}`, không cùng đúng, không cùng sai. `vi` hiện dưới mỗi ý sau khi làm. `kt`: điều kiện viết theo x, y để máy xét ý ấy, như `"2x + y = 7"` | 2 |
 | `ghep-cau` ghép mảnh thành câu | `manh`: 3 đến 5 mảnh, viết đúng thứ tự. `thua`: 1, 2 mảnh thừa, mỗi cái `{"c", "vi"}`. `cach`: mọi cách xếp khác cũng đúng, viết `"vì \| trời mưa, \| em ở nhà"`. App tự viết hoa đầu câu, thêm dấu chấm | 3 |
 
-Làm sai một lần thì gợi ý kế tiếp tự hiện. Kiểm tra nhanh và Thử thách chỉ được làm một lần, không có gợi ý.
+Làm sai một lần thì gợi ý kế tiếp tự hiện. Đã xem gợi ý mà vẫn sai thì hiện lời giải, sang câu khác, hôm sau gặp lại; xem hết gợi ý mà vẫn bí thì nút Gợi ý thành nút Lời giải. Vậy sau lần sai đầu em chỉ còn một lần làm lại: gợi ý đầu phải đủ để làm tiếp được, gợi ý sau thì em tự bấm xem thêm. Kiểm tra nhanh và Thử thách chỉ được làm một lần, không có gợi ý, có nút Bỏ qua.
 
 ```json
 [

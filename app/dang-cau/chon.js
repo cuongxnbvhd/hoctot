@@ -26,7 +26,7 @@ export default {
     khung.append(h('div.cac-lua' + (ds.every((d) => LA_HINH.test(noiDung(d))) ? '.cac-hinh' : dai ? '.dai' : ''), {}, loa ? nut.map((n, i) => h('div.co-loa', {}, n, nutLoa(noiDung(ds[i]), '.sang'))) : nut));
     const cua = (d) => nut[ds.indexOf(d)];
     return {
-      soLan: ds.length === 2 ? 1 : 2,
+      soLan: ds.length === 2 ? 1 : 2,      // hai đáp án mà sai một thì hết cái để chọn
       san: () => !!chon,
       lay: () => ({ ds: ds.map((d) => goc.indexOf(d)), chon: goc.indexOf(chon) }),
       cham: () => ({ dung: !!chon.dung, vi: chon.vi }),

@@ -1,7 +1,7 @@
-// BÀI GIẢNG: đi hết mọi nhịp của mọi ý, bấm hết phương án sai rồi mới bấm đúng.
+// BÀI GIẢNG: đi hết mọi nhịp của mọi ý. Câu hỏi giữa giờ làm hai lần: sai cả hai lần thì app phải tự hiện đáp án, rồi sai một lần xong bấm đúng.
 // Đo ở từng nhịp: bảng có bị cuộn không, bong bóng lời và nút có đè nhau không, lời đáp có khớp không.
 //   node cong-cu/thu/bai-giang.mjs [--co=1024x768] [mã chặng...]
-import { CO, cacChang, mayTinh, moApp, phieu, W } from './dk.mjs';
+import { CO, NGHE_LAI, SAI_HET, cacChang, mayTinh, moApp, phieu, W } from './dk.mjs';
 const [rong, cao] = CO, p = phieu(), app = await moApp(), c = await mayTinh();
 const viec = cacChang().flatMap((d) => d.y.map((y) => [d.id, y])).sort((a, b) => b[1].giang.length - a[1].giang.length);
 const tong = viec.length, hien = (s) => s.replace(/[[\]]/g, '').trim();      // ngoặc vuông quanh chữ tiếng Anh không hiện ra
@@ -27,11 +27,15 @@ await Promise.all([0, 1, 2, 3, 4].slice(0, tong).map(async (k) => {
           if (!(await m.doi(`document.querySelectorAll('.hoi-lop .lua').length===${n.chon.length}`, 6000))) { p.hong(`${ten} nhịp ${o}: không hiện lựa chọn`); break; }
           await do1(o + ' (lựa chọn)');
           if (n.doan) { const j = viec.length % n.chon.length; await lua(j); if ((await loi()) !== hien(n.dap[j])) p.hong(`${ten} nhịp ${o}: sai lời đáp`); await do1(o + ' (đáp)'); continue; }
-          const tung = Array.isArray(n.sua);
-          for (let j = 0; tung && j < n.chon.length; j++) if (j !== n.dung) {
-            await lua(j); if ((await loi()) !== hien(n.sua[j])) p.hong(`${ten} nhịp ${o}: sai gợi ý ${j + 1}`);
-            if (await m.js(`return !!document.querySelector('.hoi-lop .dung')`)) p.hong(`${ten} nhịp ${o}: lộ đáp án`);
+          const tung = Array.isArray(n.sua), oSai = tung ? n.chon.map((_, j) => j).filter((j) => j !== n.dung) : [];
+          for (const [k, j] of oSai.entries()) {
+            if (!k) await lua(j); else if (!(await m.js(SAI_HET(j)))) p.hong(`${ten} nhịp ${o}: sai hai lần mà không hiện đáp án`);
+            if ((await loi()) !== hien(n.sua[j])) p.hong(`${ten} nhịp ${o}: sai gợi ý ${j + 1}`);
+            if (!k && (await m.js(`return !!document.querySelector('.hoi-lop .dung')`))) p.hong(`${ten} nhịp ${o}: lộ đáp án`);
             await do1(`${o} (gợi ý ${j + 1})`);
+          }
+          if (oSai.length > 1) {
+            await m.js(NGHE_LAI); await m.doi(`document.querySelectorAll('.hoi-lop .lua:not(:disabled)').length===${n.chon.length}`, 7000); await lua(oSai[0]); await loi();
           }
           await lua(n.dung); if ((await loi()) !== hien((tung && n.khen_lai) || n.khen)) p.hong(`${ten} nhịp ${o}: sai lời khen`); await do1(o + ' (khen)');
         } else if (n.cho || n.noi_theo) { await m.doi(`!!document.querySelector('.nghi')`, 5000); await do1(o + ' (chờ em)'); if (await m.js(`return !!document.querySelector('.cho-doc')`)) p.hong(`${ten} nhịp ${o}: còn câu mẫu chưa hiện`); await m.nut(n.noi_theo ? 'Em nói xong rồi' : 'Em nghĩ xong rồi'); }

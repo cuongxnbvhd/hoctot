@@ -11,7 +11,6 @@ export default {
     khung.append(h('div.bon-y', {}, hang));
     const soDung = () => o.filter((x, i) => x === cau.cac_y[i].dung).length;
     return {
-      soLan: 2,
       san: () => o.every((x) => x !== null),
       lay: () => o.slice(),
       cham: () => (soDung() === o.length ? { dung: true } : { dung: false, vi: `Em làm đúng ${soDung()} trên ${o.length} ý. Em đọc lại từng ý, ý nào chưa chắc thì thử tính ra nháp.` }),

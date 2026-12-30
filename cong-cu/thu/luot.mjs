@@ -30,16 +30,18 @@ const mot = (id) => `${DAU}
   if(cho.some((v,i)=>i&&v===cho[i-1])) hong(ma+': đáp án đúng đứng yên một ô: '+cho); }
  return ra;`;
 
-// Làm thật trên màn hình: sai thì cuối lượt gặp câu cùng kiểu, lần sau nữa lại đổi; dữ liệu cũ chưa có số lần gặp vẫn chạy
+// Làm thật trên màn hình: sai thì sang câu khác luôn, mai gặp lại một câu cùng kiểu đề khác; dữ liệu cũ chưa có số lần gặp vẫn chạy
 async function lamLai(m) {
   const r = await m.js(`${DAU}
    const dom=await import('/app/dom.js'), goc=document.getElementById('man'), nd=await H.taiChang('ps1'), y=nd.y[0], het=y.cau, chu=()=>document.querySelector('.bong-noi').innerText, ra={};
    y.cau=[het.find(c=>c.id==='a2')]; k.y={}; k.cau={'ps1/a2':{h:1,den:'2020-01-01',d:2,s:1}}; ra.cu=L.lanGap('ps1/a2');
    let h=await MH.manHoc(goc,{loai:'y',idChang:'ps1',idY:'a'}); T.nut('Bỏ qua'); ra.dau=chu(); T.tra(false); T.kt(); [...document.querySelectorAll('.lua')].find(e=>!e.disabled&&!e.innerHTML.includes(dom.chu('span',window.cauNay.dung).innerHTML)).click(); T.kt();
-   ra.sau1={...k.cau['ps1/a2']}; T.kt(); ra.lai=chu(); T.tra(true); T.kt(); ra.sau2={...k.cau['ps1/a2']}; h.dung(); y.cau=het; return ra;`);
+   ra.sau1={...k.cau['ps1/a2']}; ra.mai=K.ngayISO(1); T.kt(); ra.het=!document.querySelector('.than-cau'); h.dung();
+   k.cau['ps1/a2'].den=K.ngayISO(); h=await MH.manHoc(goc,{loai:'on'}); ra.lai=chu(); T.tra(true); T.kt(); ra.sau2={...k.cau['ps1/a2']}; h.dung(); y.cau=het; return ra;`);
   p.dung('dữ liệu cũ: số lần gặp bằng số lần đúng cộng số lần sai', r.cu === 3, r.cu);
-  p.dung('làm sai thì cuối lượt gặp câu cùng kiểu, đề khác', /Thử lại với câu cùng kiểu/i.test(r.lai) && r.lai.split('\n').slice(1).join() !== r.dau.split('\n').slice(1).join(), JSON.stringify([r.dau, r.lai]));
-  p.dung('mỗi lần gặp đều được đếm, lịch ôn vẫn đúng', r.sau1.v === 4 && r.sau1.s === 2 && r.sau1.h === 0 && r.sau2.v === 5 && r.sau2.d === 2 && r.sau2.s === 2, JSON.stringify([r.sau1, r.sau2]));
+  p.dung('sai hai lần là sang câu khác, trong lượt không bị hỏi lại', r.het && r.sau1.den === r.mai, JSON.stringify(r));
+  p.dung('hôm sau gặp lại câu cùng kiểu, đề khác', /Ôn bài cũ/i.test(r.lai) && r.lai.split('\n').slice(1).join() !== r.dau.split('\n').slice(1).join(), JSON.stringify([r.dau, r.lai]));
+  p.dung('mỗi lần gặp đều được đếm, lịch ôn vẫn đúng', r.sau1.v === 4 && r.sau1.s === 2 && r.sau1.h === 0 && r.sau2.v === 5 && r.sau2.d === 3 && r.sau2.s === 2, JSON.stringify([r.sau1, r.sau2]));
 }
 async function baiCu(m) {
   const r = await m.js(`${DAU}

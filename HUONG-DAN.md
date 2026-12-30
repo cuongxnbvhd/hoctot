@@ -62,6 +62,7 @@ Mở địa chỉ của app, chạm **Bố mẹ đăng nhập để xem app củ
 - Thấy đúng bản đồ của con, con đang học bài nào, mở được bài giảng và bài tập. Bấm **Số liệu** để mở trang Phụ huynh (mục 7).
 - Bấm làm thử thoải mái, không tính vào tiến độ của con.
 - Con phải leo lần lượt: chặng dưới có ít nhất 1 sao thì chặng trên mới mở. Có 1 sao khi đúng ngay lần đầu 5 trên 8 câu Thử thách, hoặc 4 trên 5 câu Kiểm tra nhanh. Chặng còn khoá thì bố mẹ chạm vào, chọn **Xem trước** là mở được.
+- Gặp câu khó, con bấm **Gợi ý**. Xem gợi ý rồi mà vẫn sai thì app hiện lời giải và cho sang câu tiếp, hôm sau câu ấy nằm trong ô **câu cần ôn** trên bản đồ. Bí hẳn thì bấm hết gợi ý, nút ấy thành **Lời giải**.
 - Qua hết các chặng thì bài thi trên đỉnh núi mở ra: 20 câu, thang điểm 10, chừng 25 phút, không có gợi ý. Đang làm mà nghỉ thì lần sau làm tiếp. Thi lại bao nhiêu lần cũng được, app giữ điểm cao nhất. Bố mẹ xem điểm ở **Số liệu**, mục **Bài học**.
 - **Môn Văn, bài viết tay**: con viết vào vở, chụp trang vở rồi nộp. Thanh trên cùng báo "Có 1 bài viết chờ bố mẹ xem", chạm vào là tới danh sách bài, bấm **Chấm**. Có sẵn đáp án mẫu và cách chấm: bố mẹ chọn Đạt hay Chưa ở từng mục, ghi chữ sai chính tả nếu có, sửa lời nhận xét cho giống lời mình rồi bấm **Gửi cho con**. Bài văn dài thì mỗi mục chọn Đạt, Một nửa hay Chưa, app tự cộng điểm theo thang 4 như phần viết trong đề kiểm tra; con chụp mấy trang thì bố mẹ thấy đủ mấy trang, và có bài mẫu từng đoạn để so. Còn bài chờ thì app mở luôn bài kế tiếp. Lời nhận xét tự hiện trên iPad, chữ sai thì hôm sau app hỏi lại con.
 - **Môn Toán lớp 9, bài giải vào vở**: con giải vào vở như làm bài kiểm tra, chụp ảnh rồi nộp, bố mẹ chấm ở cùng chỗ ấy. Có sẵn bài giải mẫu và thang điểm, mỗi mục chọn Đạt, Một nửa hay Chưa, app tự cộng điểm. Con làm cách khác bài mẫu mà đúng thì vẫn cho đạt. Muốn con làm lại thì chọn **Làm lại cả bài**.
@@ -99,7 +100,7 @@ Tao-giong.cmd --lai "Bằng nhau chằn chặn"
 
 Chạm **Phụ huynh** ngay dưới lời chào, đặt mã 4 số ở lần đầu. Trang chia thành các mục:
 
-- **Tổng quan**: việc chờ bố mẹ (bài chưa chấm, quà chưa trao), số phút học 7 ngày, con đang học tới đâu, các câu con chưa vững (câu gần đây con phải thử lại hoặc xem gợi ý mới làm được), chỉ ghi tên bài và số câu. Chạm vào số câu thì hiện câu hỏi như trang của con, kèm đáp án và cách giải. Hôm sau con làm đúng ngay thì câu ấy tự hết khỏi danh sách.
+- **Tổng quan**: việc chờ bố mẹ (bài chưa chấm, quà chưa trao), số phút học 7 ngày, con đang học tới đâu, các câu con chưa vững (câu gần đây con chưa làm được, hoặc phải thử lại, xem gợi ý mới làm được), chỉ ghi tên bài và số câu. Chạm vào số câu thì hiện câu hỏi như trang của con, kèm đáp án và cách giải. Hôm sau con làm đúng ngay thì câu ấy tự hết khỏi danh sách.
 - **Bài viết**: bài chờ chấm ở trên, bài đã chấm gom theo tháng, chạm vào tháng để mở. Có dòng tóm tắt con hay thiếu mục nào, hay sai chữ nào.
 - **Bài học**: chọn môn, chạm vào núi để xem từng chặng và điểm thi. Trên máy bố mẹ còn có khung nạp trang sách (mục 8).
 - **Quà**: đặt mốc quà, đánh dấu đã trao. Xem từ điện thoại thì chỉ xem được, muốn sửa thì làm trên iPad.

@@ -30,7 +30,7 @@ export async function theCauChuaVung(goc) {
   if (!ds.length) return h('section', {}, h('h2', {}, 'Câu con chưa vững'), h('div.chua-co', {}, saoLa('chao'), h('p', {}, Object.keys(kho().cau).length ? 'Lúc này không có câu nào chưa vững.' : 'Con làm vài lượt thì mục này mới có số liệu.')));
   const ul = h('ul.ds', {}, nhom.slice(0, HIEN).map(dong));
   const them = nhom.length > HIEN ? h('button.nut-phu', { type: 'button', onclick: () => { ul.append(...nhom.slice(HIEN).map(dong)); them.remove(); } }, `Xem thêm ${nhom.length - HIEN} bài`) : null;
-  return h('section', {}, h('h2', {}, `${ds.length} câu con chưa vững`), h('p.phu', {}, 'Là câu gần đây con phải thử lại hoặc xem gợi ý mới làm được. Chạm vào để xem câu ấy và cách giải. Hôm sau con làm đúng ngay thì câu ấy tự hết.'), ul, them);
+  return h('section', {}, h('h2', {}, `${ds.length} câu con chưa vững`), h('p.phu', {}, 'Là câu gần đây con chưa làm được, hoặc phải thử lại, xem gợi ý mới làm được. Chạm vào để xem câu ấy và cách giải. Hôm sau con làm đúng ngay thì câu ấy tự hết.'), ul, them);
 }
 
 async function xemCau(goc, ds, dau) {

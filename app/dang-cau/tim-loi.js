@@ -14,7 +14,6 @@ function trongCau(khung, cau, doi, nho = null) {
   }));
   khung.append(dong);
   return {
-    soLan: 2,
     san: () => chon !== null,
     lay: () => chon,
     cham: () => ({ dung: chon === cau.sai, vi: (cau.vi || [])[chon] }),
@@ -32,7 +31,6 @@ export default {
     } }));
     khung.append(h('ol.bai-giai', {}, nut.map((n) => h('li', {}, n))));
     return {
-      soLan: 2,
       san: () => chon !== null,
       lay: () => chon,
       cham: () => ({ dung: chon === cau.sai, vi: cau.vi ? cau.vi[chon] : 'Dòng này được suy ra đúng từ dòng trên. Em so từng dòng với dòng ngay trước nó nhé.' }),

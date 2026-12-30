@@ -11,6 +11,9 @@ import { fileURLToPath } from 'node:url';
 export const GOC = join(dirname(fileURLToPath(import.meta.url)), '..', '..');
 export const TAM = join(tmpdir(), 'hoc-tot-thu');
 mkdirSync(TAM, { recursive: true });
+// Câu hỏi giữa giờ: chọn sai lần thứ hai, đợi app hiện đáp án rồi bấm dừng ngay kẻo nó giảng tiếp. Bấm NGHE_LAI thì nhịp ấy nói lại từ đầu
+export const SAI_HET = (j) => `document.querySelectorAll('.hoi-lop .lua')[${j}].click(); const co=()=>!!document.querySelector('.hoi-lop .dung'); for(let i=0;i<600&&!co();i++) await new Promise(r=>setTimeout(r,25)); document.querySelector('.dieu-khien .nut-tron.chinh').click(); return co();`;
+export const NGHE_LAI = `document.querySelector('.dieu-khien .nut-tron.chinh').click();`;
 export const W = (ms) => new Promise((r) => setTimeout(r, ms));
 export const congTrong = () => new Promise((r) => { const s = createServer().listen(0, '127.0.0.1', () => { const { port } = s.address(); s.close(() => r(port)); }); });
 

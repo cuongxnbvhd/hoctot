@@ -92,19 +92,22 @@ export function manViet(goc, { nd, y, kqCau, thoat, xong }) {
     },
     ghep() {
       const cau = li(), than = h('div.than-cau');
-      let lan = 0, xongCau = false;
+      let lan = 0, soNhac = 0, xongCau = false;
       const chinh = nut('Kiểm tra', () => {
         if (xongCau) return di('vo');
         const r = o.cham();
-        if (r.nhac) return noi('nhac', chu('p', r.nhac));
+        if (r.nhac && ++soNhac < 3) return noi('nhac', chu('p', r.nhac));
         bao(r.dung);
-        if (!r.dung && ++lan < 3) { o.thuLai(); chinh.disabled = true; return noi('chua', h('strong', {}, 'Chưa đúng, thử lại nhé'), chu('p', r.vi)); }
-        xongCau = true; o.hien(); d.cau = than.querySelector('.dong-ghep').textContent; luu();
-        chinh.textContent = 'Mở vở ra viết';
-        noi(r.dung ? 'dung' : 'nhac', h('strong', {}, r.dung ? 'Câu này đọc xuôi tai rồi!' : 'Câu ghép xong là thế này'), h('p', {}, 'Em đọc to câu ấy một lần. Lát nữa chép vào vở được luôn.'));
+        if (!r.dung && !r.nhac && ++lan < 2) { o.thuLai(); chinh.disabled = true; return noi('chua', h('strong', {}, 'Chưa đúng, thử lại nhé'), chu('p', r.vi)); }
+        hienCau(r.dung);
       }, { disabled: true });
+      const hienCau = (dung) => {
+        xongCau = true; xemCau.remove(); chinh.disabled = false; o.hien(); d.cau = than.querySelector('.dong-ghep').textContent; luu();
+        chinh.textContent = 'Mở vở ra viết';
+        noi(dung ? 'dung' : 'nhac', h('strong', {}, dung ? 'Câu này đọc xuôi tai rồi!' : 'Câu ghép xong là thế này'), h('p', {}, 'Em đọc to câu ấy một lần. Lát nữa chép vào vở được luôn.'));
+      }, xemCau = phu('Lời giải', () => hienCau(false));
       const o = GHEP.ve(than, cau, () => { if (!xongCau) { chinh.disabled = !o.san(); noi(''); } });
-      man(v.ghep, than, { dang: 'nghi', dong: de().hoi, cacNut: [phu('Chọn lại', () => { delete d.li; delete d.cau; di('chon'); }, 'lui'), h('span.day'), chinh] });
+      man(v.ghep, than, { dang: 'nghi', dong: de().hoi, cacNut: [phu('Chọn lại', () => { delete d.li; delete d.cau; di('chon'); }, 'lui'), xemCau, h('span.day'), chinh] });
     },
     // Đọc trọn một bài mẫu, đề khác đề em chọn, rồi mới viết
     doc() {

@@ -153,15 +153,16 @@ export function giangBai(goc, y, { xong, thoat }) {
       const dung = k === n.dung;
       bao(dung);
       dang(dung ? 'mung' : 'dong-vien');
-      // Có gợi ý riêng cho từng lựa chọn: chưa đúng thì nghe gợi ý rồi chọn lại, không lộ đáp án
+      // Có gợi ý riêng cho từng lựa chọn: chưa đúng thì nghe gợi ý rồi chọn lại, không lộ đáp án. Sai lần nữa thì hiện đáp án, giảng tiếp
       if (!dung && Array.isArray(n.sua)) {
         lanSai++; nut[k].disabled = true; nut[k].classList.add('sai');
-        return noiLai(n.sua[k], (n.tieng_sua || [])[k], () => { dang('nghi'); doi = choChon; });
+        return noiLai(n.sua[k], (n.tieng_sua || [])[k], () => { dang('nghi'); if (lanSai < 2) { doi = choChon; return; } hienDung(); sau(2000, qua); });
       }
-      nut.forEach((e, j) => { e.disabled = true; if (j === n.dung) e.classList.add('dung'); else if (j === k) e.classList.add('sai'); });
+      hienDung(k);
       const lai = lanSai && n.khen_lai;
       noiLai(dung ? (lai ? n.khen_lai : n.khen) : n.sua, dung ? (lai ? n.tieng_khen_lai : n.tieng_khen) : n.tieng_sua, () => sau(700, qua));
     } }));
+    const hienDung = (k) => nut.forEach((e, j) => { e.disabled = true; if (j === n.dung) e.classList.add('dung'); else if (j === k) e.classList.add('sai'); });
     luaChon.replaceChildren(...nut);
     luaChon.scrollIntoView({ block: 'nearest' });
   }

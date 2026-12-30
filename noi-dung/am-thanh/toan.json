@@ -1,6 +1,6 @@
 {
 "giong": "Hải Đăng",
-"nhip": 0.623,
+"nhip": 0.634,
 "loi": {
 "Bằng nhau chằn chặn! Ba phần tư với sáu phần tám, nhìn thì khác, mà hoá ra vẫn là từng ấy bánh.": {
 "f": "toan/54bd8271e8.mp3",
@@ -54466,6 +54466,2495 @@
 [
 20,
 6.11
+]
+]
+},
+"Quên công thức thì cứ nhớ tờ nhãn: ngang là chu vi đáy, dọc là chiều cao. Rồi đếm xem vật thật có mấy đáy. Bắt tay vào làm nào!": {
+"f": "toan/2b36274e49.mp3",
+"d": 7.48,
+"m": [
+[
+17,
+4.55
+],
+[
+25,
+6.57
+]
+]
+},
+"Chào em! Trên mái nhà có bồn nước hình trụ, đường kính đáy một mét, cao một mét ba. Nó chứa được chừng bao nhiêu lít nước? Đâu thể đổ từng can vào mà đếm!": {
+"f": "toan/c3e4797f28.mp3",
+"d": 9.37,
+"m": [
+[
+2,
+0.91
+],
+[
+19,
+5.72
+],
+[
+27,
+7.8
+]
+]
+},
+"Lấy đồng xu mà nghĩ. Xếp chồng các đồng xu lên, ta được một hình trụ. Lớp nào cũng to bằng đáy, càng chồng cao thì càng nhiều lớp.": {
+"f": "toan/32722fcbe0.mp3",
+"d": 7.45,
+"m": [
+[
+5,
+1.78
+],
+[
+16,
+4.72
+]
+]
+},
+"Vậy thể tích bằng diện tích đáy nhân chiều cao, y như hình lăng trụ lớp dưới. Đáy là hình tròn nên thành pi nhân bán kính bình phương nhân chiều cao.": {
+"f": "toan/b1bfb98679.mp3",
+"d": 7.36,
+"m": [
+[
+17,
+4.62
+]
+]
+},
+"Áp dụng cho bồn nước. Đường kính một mét thì bán kính không phẩy năm. Bấm máy một lượt, được khoảng một phẩy không hai một mét khối.": {
+"f": "toan/9d1af7dea3.mp3",
+"d": 7.35,
+"m": [
+[
+5,
+1.59
+],
+[
+15,
+4.2
+]
+]
+},
+"Đề hỏi lít cơ mà. Một mét khối là một nghìn lít. Đừng xoá số trên máy, nhân tiếp một nghìn rồi mới làm tròn: khoảng một nghìn không trăm hai mươi mốt lít.": {
+"f": "toan/76cbe09ed4.mp3",
+"d": 8.28,
+"m": [
+[
+5,
+1.45
+],
+[
+12,
+3.4
+]
+]
+},
+"Với vật nhỏ thì dùng hai cái này: một đề xi mét khối đúng bằng một lít, còn một xăng ti mét khối đúng bằng một mi li lít.": {
+"f": "toan/589386c2e1.mp3",
+"d": 6.18,
+"m": []
+},
+"Em thử nhé. Cái ca hình trụ bán kính đáy bốn, cao mười xăng ti mét. Thể tích bao nhiêu, viết theo pi?": {
+"f": "toan/95801b289c.mp3",
+"d": 5.69,
+"m": [
+[
+3,
+1.19
+],
+[
+16,
+4.45
+]
+]
+},
+"Quá chuẩn! Bình phương bốn trước được mười sáu, nhân mười là một trăm sáu mươi.": {
+"f": "toan/90050f4db2.mp3",
+"d": 4.23,
+"m": [
+[
+2,
+1.01
+]
+]
+},
+"Đúng rồi đó. Bình phương nằm ở bán kính, làm nó trước tiên.": {
+"f": "toan/51cbb96db8.mp3",
+"d": 3.46,
+"m": [
+[
+3,
+1.25
+]
+]
+},
+"Tám mươi pi là diện tích xung quanh. Đựng được bao nhiêu thì phải lấy diện tích đáy nhân chiều cao. Em chọn lại nhé.": {
+"f": "toan/377aed17e9.mp3",
+"d": 6.27,
+"m": [
+[
+8,
+2.22
+],
+[
+21,
+5.43
+]
+]
+},
+"Em quên bình phương bán kính rồi. Diện tích đáy là pi nhân bốn bình phương. Em chọn lại nhé.": {
+"f": "toan/5477709666.mp3",
+"d": 5.1,
+"m": [
+[
+7,
+1.91
+],
+[
+16,
+4.39
+]
+]
+},
+"Đi ngược nào. Đổ năm trăm mi li lít nước vào cốc có bán kính đáy bốn. Nước cao bao nhiêu? Lấy thể tích chia cho diện tích đáy.": {
+"f": "toan/58b808a0e5.mp3",
+"d": 7.32,
+"m": [
+[
+3,
+1.36
+],
+[
+17,
+4.58
+],
+[
+21,
+5.9
+]
+]
+},
+"Còn tìm bán kính thì thêm một bước khai căn. Thể tích bảy mươi lăm pi, cao ba: bán kính bình phương bằng hai mươi lăm, vậy bán kính là năm.": {
+"f": "toan/1f2dcadcf9.mp3",
+"d": 7.54,
+"m": [
+[
+10,
+2.39
+]
+]
+},
+"Câu này hay bị lừa. Hai cốc cao bằng nhau, cốc to có bán kính gấp đôi cốc nhỏ. Cốc to đựng gấp mấy lần?": {
+"f": "toan/4391f1f5fa.mp3",
+"d": 6.5,
+"m": [
+[
+5,
+1.48
+],
+[
+19,
+5.23
+]
+]
+},
+"Không lừa được em! Bán kính nhân hai thì diện tích đáy nhân bốn, chiều cao giữ nguyên.": {
+"f": "toan/40c928c1e4.mp3",
+"d": 4.25,
+"m": [
+[
+4,
+1.37
+]
+]
+},
+"Ừ, vì bán kính được bình phương nên hai thành bốn.": {
+"f": "toan/75fbe2b9ae.mp3",
+"d": 2.47,
+"m": []
+},
+"Bán kính gấp đôi, nhưng trong công thức nó còn được bình phương nữa. Em chọn lại nhé.": {
+"f": "toan/68ba294041.mp3",
+"d": 4.63,
+"m": [
+[
+14,
+3.76
+]
+]
+},
+"Tám lần là khi cả chiều cao cũng gấp đôi. Hai cốc này cao bằng nhau mà. Em chọn lại nhé.": {
+"f": "toan/f475d338ea.mp3",
+"d": 5.18,
+"m": [
+[
+10,
+2.47
+],
+[
+17,
+4.41
+]
+]
+},
+"Lỗi mất điểm nhiều nhất là đơn vị. Bán kính tính bằng xăng ti mét mà chiều dài tính bằng mét thì chưa nhân được. Đổi về một loại đã.": {
+"f": "toan/27fb9ffe62.mp3",
+"d": 7.27,
+"m": [
+[
+8,
+2.1
+],
+[
+25,
+6.22
+]
+]
+},
+"Chốt lại: đổi cùng đơn vị, lấy diện tích đáy nhân chiều cao, rồi xem đề hỏi lít hay mét khối. Giờ thì em tính được mọi cái bồn, cái xô trong nhà!": {
+"f": "toan/707b183fb6.mp3",
+"d": 8.36,
+"m": [
+[
+21,
+5.92
+]
+]
+},
+"Chào em! Chiếc nón lá treo trên vách, nhìn ngang chỉ là một hình tam giác. Cầm lên thì vành nón tròn vo. Em nghĩ xem, quay hình gì thì ra được cái nón ấy?": {
+"f": "toan/be72be148e.mp3",
+"d": 9.07,
+"m": [
+[
+2,
+1.04
+],
+[
+16,
+4.59
+],
+[
+23,
+6.51
+]
+]
+},
+"Quay một tam giác vuông! Dựng đứng nó lên, cho quay quanh một cạnh góc vuông. Đủ một vòng thì được hình nón.": {
+"f": "toan/0e351148e1.mp3",
+"d": 5.83,
+"m": [
+[
+5,
+1.6
+],
+[
+16,
+4.59
+]
+]
+},
+"Cạnh nằm trên trục, từ đỉnh thả thẳng xuống tâm đáy, là chiều cao. Cạnh góc vuông kia quay thành hình tròn đáy, nó chính là bán kính đáy.": {
+"f": "toan/661d3ca7b3.mp3",
+"d": 7.48,
+"m": [
+[
+14,
+4.35
+]
+]
+},
+"Cạnh huyền thì quét ra mặt cong bên ngoài. Nó tên là đường sinh, chạy từ đỉnh xuống mép đáy, giống như những nan tre dọc thân nón.": {
+"f": "toan/c946a49866.mp3",
+"d": 7.15,
+"m": [
+[
+9,
+2.38
+]
+]
+},
+"Chiều cao đứng thẳng ở bên trong, đường sinh nằm nghiêng ở bên ngoài. Trong cùng một hình nón, cái nào dài hơn?": {
+"f": "toan/20d5763cb3.mp3",
+"d": 6.18,
+"m": [
+[
+14,
+3.94
+]
+]
+},
+"Đúng thế! Đường sinh là cạnh huyền, mà cạnh huyền lúc nào cũng dài nhất.": {
+"f": "toan/b385902b23.mp3",
+"d": 4.15,
+"m": [
+[
+2,
+1.07
+]
+]
+},
+"Phải rồi, nhìn vào góc vuông là biết ngay cạnh nào dài nhất.": {
+"f": "toan/ec04054303.mp3",
+"d": 2.69,
+"m": []
+},
+"Nhìn tam giác vuông trong hình đi em. Chiều cao là cạnh góc vuông, đường sinh là cạnh huyền. Em chọn lại nhé.": {
+"f": "toan/0dd7217d83.mp3",
+"d": 5.81,
+"m": [
+[
+8,
+2.13
+],
+[
+19,
+5.01
+]
+]
+},
+"Ở hình trụ thì bằng nhau, còn hình nón có một cạnh nghiêng. Em chọn lại nhé.": {
+"f": "toan/9d33825550.mp3",
+"d": 4.38,
+"m": [
+[
+13,
+3.51
+]
+]
+},
+"Ba đoạn ấy làm thành một tam giác vuông, nên định lí Pythagore dùng được luôn. Đường sinh bình phương bằng chiều cao bình phương cộng bán kính bình phương.": {
+"f": "toan/1a5f768f1b.mp3",
+"d": 7.66,
+"m": [
+[
+16,
+4.72
+]
+]
+},
+"Tính thử cho nón lá. Đường kính vành bốn mươi, vậy bán kính hai mươi. Nón cao hai mươi mốt. Cộng hai bình phương rồi khai căn, đường sinh dài hai mươi chín.": {
+"f": "toan/8cb0c41bb8.mp3",
+"d": 9.28,
+"m": [
+[
+5,
+1.62
+],
+[
+15,
+4.76
+],
+[
+20,
+5.9
+]
+]
+},
+"Em làm nhé. Hình nón có bán kính đáy sáu, chiều cao tám xăng ti mét. Đường sinh dài bao nhiêu?": {
+"f": "toan/b874f94d79.mp3",
+"d": 6.04,
+"m": [
+[
+3,
+1.1
+],
+[
+16,
+4.96
+]
+]
+},
+"Tốt lắm! Ba mươi sáu cộng sáu mươi tư là một trăm, khai căn ra mười.": {
+"f": "toan/f97df04e55.mp3",
+"d": 4.26,
+"m": [
+[
+2,
+0.97
+]
+]
+},
+"Ra rồi! Bình phương, cộng lại, xong nhớ khai căn.": {
+"f": "toan/d088392453.mp3",
+"d": 3.09,
+"m": [
+[
+2,
+1.31
+]
+]
+},
+"Em cộng thẳng hai số rồi. Phải bình phương từng số trước đã. Em chọn lại nhé.": {
+"f": "toan/e2d70d537c.mp3",
+"d": 4.48,
+"m": [
+[
+6,
+1.76
+],
+[
+13,
+3.69
+]
+]
+},
+"Một trăm mới là đường sinh bình phương. Còn thiếu bước cuối. Em chọn lại nhé.": {
+"f": "toan/55a50b9d67.mp3",
+"d": 4.22,
+"m": [
+[
+8,
+2.08
+],
+[
+12,
+3.43
+]
+]
+},
+"Khi đề cho đường sinh, hỏi chiều cao thì phải trừ. Đường sinh mười ba, bán kính năm: lấy một trăm sáu mươi chín trừ hai mươi lăm, khai căn được mười hai.": {
+"f": "toan/6dbb974264.mp3",
+"d": 8.08,
+"m": [
+[
+11,
+2.81
+]
+]
+},
+"Câu này có bẫy, em đọc cho kĩ. Hình nón có đường kính đáy mười sáu, đường sinh mười bảy xăng ti mét. Chiều cao là bao nhiêu?": {
+"f": "toan/f1faefb33e.mp3",
+"d": 7.1,
+"m": [
+[
+8,
+2.28
+],
+[
+23,
+6.02
+]
+]
+},
+"Né được bẫy rồi! Bán kính là tám, hai trăm tám mươi chín trừ sáu mươi tư còn hai trăm hai mươi lăm.": {
+"f": "toan/5de35aea54.mp3",
+"d": 5.06,
+"m": [
+[
+4,
+1.4
+]
+]
+},
+"Được rồi, chia đôi đường kính xong mới dùng Pythagore.": {
+"f": "toan/fdfe584373.mp3",
+"d": 3.0,
+"m": []
+},
+"Em lấy mười sáu làm bán kính rồi. Đề cho đường kính cơ mà. Em chọn lại nhé.": {
+"f": "toan/c6c52a4cd0.mp3",
+"d": 4.68,
+"m": [
+[
+8,
+2.14
+],
+[
+14,
+3.83
+]
+]
+},
+"Đường sinh là cạnh huyền, tìm cạnh góc vuông thì cộng hay trừ? Em chọn lại nhé.": {
+"f": "toan/8b2aabe969.mp3",
+"d": 3.95,
+"m": [
+[
+13,
+3.06
+]
+]
+},
+"Không phải lúc nào cũng ra số đẹp. Bán kính bảy, cao mười thì đường sinh là căn của một trăm bốn mươi chín, bấm máy được khoảng mười hai phẩy hai.": {
+"f": "toan/bfaa420385.mp3",
+"d": 7.71,
+"m": [
+[
+8,
+2.02
+]
+]
+},
+"Tóm lại, gặp hình nón thì vẽ ngay tam giác vuông bên trong. Đường sinh là cạnh huyền: tìm nó thì cộng, tìm hai cạnh kia thì trừ. Làm bài thôi!": {
+"f": "toan/07c2a7e933.mp3",
+"d": 8.97,
+"m": [
+[
+13,
+3.95
+],
+[
+28,
+8.05
+]
+]
+},
+"Chào em! Cái mũ sinh nhật bằng bìa có hình nón. Gỡ chỗ dán ra, trải phẳng lên bàn, em đoán xem miếng bìa ấy có hình gì?": {
+"f": "toan/aa75efea4f.mp3",
+"d": 6.94,
+"m": [
+[
+2,
+0.99
+],
+[
+11,
+3.07
+]
+]
+},
+"Một hình quạt tròn! Đỉnh mũ là tâm quạt. Từ đỉnh tới mép chỗ nào cũng dài bằng đường sinh, nên bán kính của quạt chính là đường sinh.": {
+"f": "toan/078b6de72c.mp3",
+"d": 7.26,
+"m": [
+[
+4,
+1.42
+],
+[
+9,
+3.0
+]
+]
+},
+"Còn cung tròn bên dưới? Lúc cuộn lại, nó ôm vừa khít một vòng vành mũ. Vậy cung ấy dài bằng gì của hình tròn đáy?": {
+"f": "toan/7adc08688c.mp3",
+"d": 6.72,
+"m": [
+[
+5,
+1.78
+],
+[
+16,
+4.95
+]
+]
+},
+"Bằng chu vi đáy, hai pi nhân bán kính đáy. Tờ nhãn lon sữa là hình chữ nhật, miếng bìa làm mũ là hình quạt, nhưng cách nghĩ y hệt nhau.": {
+"f": "toan/c056a77316.mp3",
+"d": 7.6,
+"m": [
+[
+10,
+2.53
+]
+]
+},
+"Diện tích quạt bằng nửa tích của độ dài cung với bán kính, em đã gặp ở núi Đường tròn. Thay vào, số hai mất đi, còn pi nhân bán kính đáy nhân đường sinh.": {
+"f": "toan/e825b94621.mp3",
+"d": 7.83,
+"m": [
+[
+20,
+4.19
+]
+]
+},
+"Thử với cái mũ bán kính tám, đường sinh hai mươi xăng ti mét. Tám nhân hai mươi được một trăm sáu mươi pi, khoảng năm trăm linh hai phẩy bảy.": {
+"f": "toan/136db264db.mp3",
+"d": 7.63,
+"m": [
+[
+14,
+3.9
+]
+]
+},
+"Đến em. Hình nón có bán kính đáy năm, đường sinh mười hai xăng ti mét. Diện tích xung quanh theo pi là bao nhiêu?": {
+"f": "toan/2659ff02e4.mp3",
+"d": 6.62,
+"m": [
+[
+2,
+1.03
+],
+[
+16,
+4.65
+]
+]
+},
+"Nhanh thật! Pi nhân năm nhân mười hai, thế là xong.": {
+"f": "toan/3afc5a0e5d.mp3",
+"d": 2.66,
+"m": [
+[
+2,
+1.05
+]
+]
+},
+"Chính nó, hình nón không còn số hai, mà cũng không có bình phương.": {
+"f": "toan/a5d1f79b78.mp3",
+"d": 3.54,
+"m": []
+},
+"Có số hai là công thức của hình trụ. Hình nón thì đã chia đôi mất rồi. Em chọn lại nhé.": {
+"f": "toan/e1dd0f6229.mp3",
+"d": 4.99,
+"m": [
+[
+9,
+2.19
+],
+[
+17,
+4.12
+]
+]
+},
+"Em bình phương bán kính mất rồi. Công thức chỉ có bán kính nhân đường sinh. Em chọn lại nhé.": {
+"f": "toan/ad1703ee0d.mp3",
+"d": 4.97,
+"m": [
+[
+7,
+2.11
+],
+[
+16,
+4.22
+]
+]
+},
+"Đề hay giấu đường sinh, chỉ cho chiều cao. Bán kính chín, cao mười hai: tìm đường sinh trước, được mười lăm, rồi mới nhân. Đừng lấy chiều cao thế vào chỗ đường sinh!": {
+"f": "toan/6fa262947f.mp3",
+"d": 9.86,
+"m": [
+[
+9,
+2.66
+],
+[
+25,
+6.95
+]
+]
+},
+"Cần cả đáy thì cộng thêm một hình tròn, vì hình nón chỉ có một đáy thôi. Còn nón lá, mũ sinh nhật, cái phễu thì không có đáy nào cả.": {
+"f": "toan/a119503c5b.mp3",
+"d": 7.94,
+"m": [
+[
+17,
+4.52
+]
+]
+},
+"Khối gỗ hình nón đặc, bán kính đáy ba, đường sinh bảy xăng ti mét. Sơn kín mọi mặt thì diện tích phải sơn là bao nhiêu?": {
+"f": "toan/28afcbecb2.mp3",
+"d": 6.99,
+"m": [
+[
+15,
+4.46
+]
+]
+},
+"Đủ rồi đấy! Hai mươi mốt pi xung quanh, thêm chín pi của đáy.": {
+"f": "toan/e9c81c5966.mp3",
+"d": 3.74,
+"m": [
+[
+3,
+1.21
+]
+]
+},
+"Trúng rồi, sơn kín thì phải sơn cả mặt đáy nữa.": {
+"f": "toan/0bfbbcb354.mp3",
+"d": 3.01,
+"m": []
+},
+"Đấy mới là mặt xung quanh. Khối gỗ đặc còn mặt nào chưa sơn? Em chọn lại nhé.": {
+"f": "toan/ba9f3d5fb3.mp3",
+"d": 4.71,
+"m": [
+[
+6,
+1.76
+],
+[
+14,
+3.82
+]
+]
+},
+"Em cộng hai đáy rồi. Hình nón có đỉnh nhọn ở trên, vậy còn mấy đáy? Em chọn lại nhé.": {
+"f": "toan/ba6e4b843b.mp3",
+"d": 5.48,
+"m": [
+[
+5,
+1.6
+],
+[
+16,
+4.67
+]
+]
+},
+"Muốn tự cắt mũ thì cần biết góc của hình quạt. Cung bằng chu vi đáy, giải ra được góc bằng ba trăm sáu mươi nhân bán kính đáy chia đường sinh.": {
+"f": "toan/cb711490d0.mp3",
+"d": 7.66,
+"m": [
+[
+11,
+2.87
+]
+]
+},
+"Ghi nhớ nhé: hình nón chỉ cần pi, bán kính, đường sinh. Thấy đề cho chiều cao thì dừng lại một nhịp, tính đường sinh đã. Bắt đầu nào!": {
+"f": "toan/76a9adc659.mp3",
+"d": 8.18,
+"m": [
+[
+12,
+3.19
+],
+[
+26,
+7.47
+]
+]
+},
+"Chào em! Bố có cái phễu và cái ống, miệng to bằng nhau, cao bằng nhau. Bịt đầu phễu lại, múc đầy dầu rồi rót sang ống. Đoán thử mấy phễu thì ống đầy?": {
+"f": "toan/f9130f7414.mp3",
+"d": 9.8,
+"m": [
+[
+2,
+1.19
+],
+[
+16,
+5.31
+],
+[
+27,
+8.37
+]
+]
+},
+"Phễu nhọn dần nên đựng ít hơn em tưởng đấy. Mình rót thử xem.": {
+"f": "toan/7afe464a2c.mp3",
+"d": 3.4,
+"m": [
+[
+10,
+2.5
+]
+]
+},
+"Đoán hay lắm! Mình rót thử để kiểm tra nhé.": {
+"f": "toan/601694f0ca.mp3",
+"d": 2.6,
+"m": [
+[
+3,
+1.22
+]
+]
+},
+"Hơi nhiều rồi, nhưng đúng là phễu đựng ít hơn ống nhiều. Mình rót thử xem.": {
+"f": "toan/9c7d6c4261.mp3",
+"d": 3.5,
+"m": [
+[
+12,
+2.56
+]
+]
+},
+"Phễu thứ nhất, dầu dâng một phần ba ống. Phễu thứ hai, hai phần ba. Phễu thứ ba thì vừa đầy tới miệng, không thừa giọt nào.": {
+"f": "toan/e0bdea7e83.mp3",
+"d": 6.93,
+"m": [
+[
+9,
+2.75
+],
+[
+15,
+4.43
+]
+]
+},
+"Vậy thể tích hình nón bằng một phần ba thể tích hình trụ cùng đáy, cùng chiều cao.": {
+"f": "toan/014eaaa29c.mp3",
+"d": 4.39,
+"m": []
+},
+"Nghe quen không? Hình chóp ở lớp tám cũng có một phần ba. Hình chóp, hình nón đều thu nhọn về một đỉnh, nên đựng ít hơn hẳn khối thẳng đứng.": {
+"f": "toan/ad0cb38d1a.mp3",
+"d": 7.2,
+"m": [
+[
+3,
+1.17
+],
+[
+13,
+3.46
+]
+]
+},
+"Tính cái phễu này: bán kính miệng sáu, sâu mười xăng ti mét. Ba mươi sáu nhân mười, chia ba, được một trăm hai mươi pi, chừng ba trăm bảy mươi bảy xăng ti mét khối.": {
+"f": "toan/607ebc13d4.mp3",
+"d": 9.25,
+"m": [
+[
+13,
+4.07
+]
+]
+},
+"Em tính thử. Hình nón bán kính đáy ba, chiều cao tám xăng ti mét, thể tích là bao nhiêu?": {
+"f": "toan/6714fef4fb.mp3",
+"d": 5.03,
+"m": [
+[
+3,
+1.16
+]
+]
+},
+"Hoàn hảo! Chín nhân tám là bảy mươi hai, chia ba còn hai mươi tư.": {
+"f": "toan/9a675956e8.mp3",
+"d": 3.79,
+"m": [
+[
+2,
+1.04
+]
+]
+},
+"Được đấy, bình phương bán kính, và đừng quên chia ba.": {
+"f": "toan/327e8cdbde.mp3",
+"d": 2.86,
+"m": []
+},
+"Đấy là cả cái ống. Phễu thì chỉ bằng một phần mấy của ống nhỉ? Em chọn lại nhé.": {
+"f": "toan/9a2836e3aa.mp3",
+"d": 4.5,
+"m": [
+[
+5,
+1.36
+],
+[
+15,
+3.63
+]
+]
+},
+"Em quên bình phương bán kính rồi. Ba bình phương là chín cơ. Em chọn lại nhé.": {
+"f": "toan/b0854b31af.mp3",
+"d": 4.68,
+"m": [
+[
+7,
+2.14
+],
+[
+13,
+3.91
+]
+]
+},
+"Đề cho đường sinh thì sao? Thể tích cần chiều cao, nên phải đi tìm chiều cao trước. Bán kính bảy, đường sinh hai mươi lăm thì chiều cao hai mươi tư.": {
+"f": "toan/76ae0d1886.mp3",
+"d": 8.23,
+"m": [
+[
+6,
+1.81
+],
+[
+18,
+5.19
+]
+]
+},
+"Dễ lẫn lắm nên thầy viết thành hai dòng cho em so. Diện tích xung quanh dùng đường sinh. Thể tích dùng chiều cao.": {
+"f": "toan/aec8539491.mp3",
+"d": 6.02,
+"m": [
+[
+12,
+3.03
+],
+[
+19,
+5.03
+]
+]
+},
+"Đi ngược thì nhớ nhân ba trước. Thể tích một trăm pi, bán kính năm: ba trăm pi chia cho hai mươi lăm pi, chiều cao bằng mười hai.": {
+"f": "toan/862c37a6ab.mp3",
+"d": 7.45,
+"m": [
+[
+7,
+1.94
+]
+]
+},
+"Em thử đi ngược nhé. Hình nón có thể tích ba mươi hai pi xăng ti mét khối, bán kính đáy bốn xăng ti mét. Chiều cao là bao nhiêu?": {
+"f": "toan/035916d376.mp3",
+"d": 7.42,
+"m": [
+[
+5,
+1.62
+],
+[
+25,
+6.23
+]
+]
+},
+"Vững rồi! Nhân ba được chín mươi sáu, chia mười sáu ra sáu.": {
+"f": "toan/bec7f7bc77.mp3",
+"d": 3.76,
+"m": [
+[
+2,
+1.07
+]
+]
+},
+"Phải thế chứ, nhân ba lên rồi mới chia cho bán kính bình phương.": {
+"f": "toan/7d865b05e0.mp3",
+"d": 3.43,
+"m": []
+},
+"Em chia luôn mà chưa nhân ba. Ba mươi hai mới là một phần ba thôi. Em chọn lại nhé.": {
+"f": "toan/5a6934b926.mp3",
+"d": 4.34,
+"m": [
+[
+7,
+1.7
+],
+[
+16,
+3.6
+]
+]
+},
+"Chín mươi sáu phải chia cho bán kính bình phương, tức là mười sáu. Em chọn lại nhé.": {
+"f": "toan/74a2a7c6c1.mp3",
+"d": 4.81,
+"m": [
+[
+14,
+3.85
+]
+]
+},
+"Ngoài công trường, cát đổ xuống tự thành hình nón. Đống cát đường kính đáy bốn mét, cao một mét rưỡi thì được hai pi, khoảng sáu phẩy ba mét khối.": {
+"f": "toan/571ebf55cb.mp3",
+"d": 7.8,
+"m": [
+[
+10,
+2.63
+]
+]
+},
+"Quên một phần ba là lỗi hay gặp nhất của bài này. Mỗi lần viết công thức, em cứ nhớ ba phễu đầy một ống. Vào làm bài nhé!": {
+"f": "toan/616ad66f53.mp3",
+"d": 6.89,
+"m": [
+[
+12,
+2.69
+],
+[
+25,
+6.07
+]
+]
+},
+"Chào em! Có quả dưa hấu tròn xoe, chỉ được bổ một nhát thẳng. Muốn mặt cắt to nhất thì đặt dao ở đâu? Đoán đi rồi mình xem.": {
+"f": "toan/42cd2e4831.mp3",
+"d": 8.15,
+"m": [
+[
+2,
+1.12
+],
+[
+14,
+4.75
+],
+[
+24,
+7.07
+]
+]
+},
+"Tay dao khéo đấy! Mình tìm lí do cho chắc nhé.": {
+"f": "toan/7b9a373d35.mp3",
+"d": 2.16,
+"m": []
+},
+"Gần núm thì được lát bé xíu thôi. Mình xem vì sao nhé.": {
+"f": "toan/0fca23a6e8.mp3",
+"d": 3.05,
+"m": [
+[
+8,
+2.02
+]
+]
+},
+"Quả tròn đều, nhưng các lát cắt thì không đều đâu. Mình xem nhé.": {
+"f": "toan/c4fc7e78d4.mp3",
+"d": 3.58,
+"m": [
+[
+11,
+2.94
+]
+]
+},
+"Trước hết xem hình cầu từ đâu ra. Lấy nửa hình tròn, cho quay một vòng quanh đường kính của nó. Nửa hình tròn ấy quét thành hình cầu.": {
+"f": "toan/aec7b9401a.mp3",
+"d": 7.29,
+"m": [
+[
+8,
+2.06
+],
+[
+21,
+5.69
+]
+]
+},
+"Tâm của nửa hình tròn cũng là tâm hình cầu. Mặt ngoài gọi là mặt cầu. Mọi điểm trên mặt cầu đều cách tâm một khoảng bằng nhau, đó là bán kính.": {
+"f": "toan/6dcd3ba2e8.mp3",
+"d": 7.81,
+"m": [
+[
+10,
+2.34
+],
+[
+16,
+4.17
+]
+]
+},
+"Bổ dưa thẳng đứng, nằm ngang hay xiên, mặt cắt lúc nào cũng là hình tròn. Nhát dao đi qua tâm thì lát cắt có bán kính bằng đúng quả dưa. Còn nếu dao lệch ra ngoài?": {
+"f": "toan/0f77c33f67.mp3",
+"d": 9.85,
+"m": [
+[
+16,
+5.03
+],
+[
+31,
+8.62
+]
+]
+},
+"Càng xa tâm, mặt cắt càng nhỏ. Tâm quả dưa, tâm lát cắt và một điểm trên mép làm thành tam giác vuông, bán kính quả dưa là cạnh huyền.": {
+"f": "toan/d273011602.mp3",
+"d": 8.24,
+"m": [
+[
+7,
+2.62
+]
+]
+},
+"Tính thử. Quả dưa bán kính mười ba, dao cách tâm năm xăng ti mét. Một trăm sáu mươi chín trừ hai mươi lăm, khai căn được mười hai. Lát cắt có bán kính mười hai.": {
+"f": "toan/cb8cde3e5b.mp3",
+"d": 9.6,
+"m": [
+[
+2,
+0.99
+],
+[
+15,
+4.37
+],
+[
+29,
+8.26
+]
+]
+},
+"Em làm nhé. Hình cầu bán kính mười, mặt phẳng cắt cách tâm sáu xăng ti mét. Mặt cắt là hình tròn có bán kính bao nhiêu?": {
+"f": "toan/e33b99f0ae.mp3",
+"d": 7.45,
+"m": [
+[
+3,
+1.32
+],
+[
+17,
+5.55
+]
+]
+},
+"Lát cắt chuẩn đẹp! Một trăm trừ ba mươi sáu còn sáu mươi tư, khai căn ra tám.": {
+"f": "toan/7ee74f15bd.mp3",
+"d": 4.59,
+"m": [
+[
+4,
+1.31
+]
+]
+},
+"Ra rồi, bán kính hình cầu là cạnh huyền nên phải trừ bình phương.": {
+"f": "toan/2017f973b2.mp3",
+"d": 3.55,
+"m": []
+},
+"Em trừ thẳng hai số rồi. Trong tam giác vuông thì phải bình phương trước. Em chọn lại nhé.": {
+"f": "toan/d8d09d9f8f.mp3",
+"d": 5.03,
+"m": [
+[
+6,
+1.95
+],
+[
+15,
+4.19
+]
+]
+},
+"Mười là khi cắt đúng qua tâm. Ở đây dao đã lệch ra sáu xăng ti mét. Em chọn lại nhé.": {
+"f": "toan/b435b359e3.mp3",
+"d": 5.28,
+"m": [
+[
+7,
+1.96
+],
+[
+17,
+4.48
+]
+]
+},
+"Nhát cắt qua tâm chia đôi hình cầu, mỗi phần là một nửa hình cầu. Cái bát, mái vòm, chỏm mũ bảo hiểm đều gần giống dạng này.": {
+"f": "toan/4eb6634b20.mp3",
+"d": 7.0,
+"m": [
+[
+15,
+4.18
+]
+]
+},
+"Đường tròn nằm trên mặt cầu, đi vòng qua chỗ to nhất, gọi là đường tròn lớn. Quấn thước dây quanh chỗ to nhất của quả bóng là đo được chu vi của nó.": {
+"f": "toan/c5b75da101.mp3",
+"d": 8.23,
+"m": [
+[
+17,
+4.97
+]
+]
+},
+"Quả bóng đá cỡ năm quấn được sáu mươi chín xăng ti mét. Chia cho hai pi, bán kính gần mười một. Thế là biết bán kính mà không phải cắt quả bóng.": {
+"f": "toan/3d085aef1b.mp3",
+"d": 8.21,
+"m": [
+[
+13,
+3.07
+],
+[
+22,
+6.13
+]
+]
+},
+"Quả bóng khác có chu vi đường tròn lớn hai mươi tư pi xăng ti mét. Bán kính quả bóng là bao nhiêu?": {
+"f": "toan/9eb51ab545.mp3",
+"d": 5.16,
+"m": [
+[
+16,
+3.71
+]
+]
+},
+"Sạch sẽ, gọn gàng! Chia hai vế cho hai pi, còn mười hai.": {
+"f": "toan/8f94435e56.mp3",
+"d": 3.31,
+"m": [
+[
+4,
+1.6
+]
+]
+},
+"Vậy là ổn, chu vi là hai pi nhân bán kính nên phải chia cho hai pi.": {
+"f": "toan/bfab5d5344.mp3",
+"d": 4.04,
+"m": []
+},
+"Em mới bỏ pi đi thôi, còn số hai nữa. Em chọn lại nhé.": {
+"f": "toan/cfc0bde11f.mp3",
+"d": 3.44,
+"m": [
+[
+10,
+2.41
+]
+]
+},
+"Em chia cho hai những hai lần. Chỉ cần chia cho hai pi một lần. Em chọn lại nhé.": {
+"f": "toan/6868dc6ad2.mp3",
+"d": 4.7,
+"m": [
+[
+7,
+1.89
+],
+[
+15,
+3.74
+]
+]
+},
+"Vậy bổ dưa phải bổ qua tâm thì lát mới to nhất. Gặp mặt cắt lệch tâm thì vẽ tam giác vuông, cạnh huyền là bán kính. Vào bài thôi!": {
+"f": "toan/4a0f32e0da.mp3",
+"d": 7.08,
+"m": [
+[
+12,
+2.78
+],
+[
+27,
+6.4
+]
+]
+},
+"Chào em! Bổ đôi quả cam, úp xuống giấy, tô theo mép được một hình tròn. Giờ bóc hết vỏ cả quả, xé nhỏ, xếp kín vào những hình tròn như thế. Đủ mấy hình?": {
+"f": "toan/008b859e9b.mp3",
+"d": 9.03,
+"m": [
+[
+2,
+1.11
+],
+[
+16,
+4.82
+],
+[
+32,
+8.35
+]
+]
+},
+"Vỏ cam nhiều hơn em tưởng đấy. Mình xếp thử xem.": {
+"f": "toan/9e3c194708.mp3",
+"d": 2.94,
+"m": [
+[
+7,
+1.97
+]
+]
+},
+"Gần đúng rồi. Mình xếp thử cho chắc nhé.": {
+"f": "toan/2b22420817.mp3",
+"d": 2.64,
+"m": [
+[
+3,
+1.29
+]
+]
+},
+"Con mắt tinh thật! Mình xếp thử xem có đúng không.": {
+"f": "toan/3677d21d4a.mp3",
+"d": 2.88,
+"m": [
+[
+4,
+1.34
+]
+]
+},
+"Vừa kín bốn hình tròn! Ăn cam thì em thử được luôn ở nhà. Vậy diện tích mặt cầu bằng bốn lần diện tích hình tròn đi qua tâm.": {
+"f": "toan/90b39b589b.mp3",
+"d": 6.68,
+"m": [
+[
+5,
+1.66
+],
+[
+14,
+3.9
+]
+]
+},
+"Quả cam bán kính bốn xăng ti mét. Bốn bình phương là mười sáu, nhân bốn thành sáu mươi tư pi, khoảng hai trăm linh một phẩy một.": {
+"f": "toan/d283615f9c.mp3",
+"d": 6.86,
+"m": [
+[
+8,
+2.05
+]
+]
+},
+"Đến em nhé. Quả cầu gỗ có bán kính ba xăng ti mét. Diện tích mặt cầu của nó là bao nhiêu?": {
+"f": "toan/26100eb59e.mp3",
+"d": 5.37,
+"m": [
+[
+3,
+1.17
+],
+[
+13,
+3.66
+]
+]
+},
+"Tròn trịa như quả cam! Ba bình phương là chín, nhân bốn thành ba mươi sáu.": {
+"f": "toan/b8d6ca30fc.mp3",
+"d": 4.11,
+"m": [
+[
+5,
+1.53
+]
+]
+},
+"Được rồi, bình phương bán kính trước rồi mới nhân bốn.": {
+"f": "toan/d1817b9455.mp3",
+"d": 3.0,
+"m": []
+},
+"Chín pi mới là một hình tròn thôi. Vỏ cam phủ kín mấy hình nhỉ? Em chọn lại nhé.": {
+"f": "toan/1d19c313f6.mp3",
+"d": 4.87,
+"m": [
+[
+8,
+2.1
+],
+[
+15,
+4.04
+]
+]
+},
+"Em quên bình phương bán kính rồi. Ba bình phương là chín. Em chọn lại nhé.": {
+"f": "toan/f8747c5696.mp3",
+"d": 4.26,
+"m": [
+[
+7,
+1.9
+],
+[
+12,
+3.44
+]
+]
+},
+"Bóng đá thì người ta hay nói đường kính, hai mươi hai xăng ti mét. Chia đôi ra mười một, rồi mới bình phương. Da bóng cần khoảng một nghìn năm trăm hai mươi mốt.": {
+"f": "toan/2a7f4efb3f.mp3",
+"d": 8.63,
+"m": [
+[
+15,
+3.82
+],
+[
+24,
+6.61
+]
+]
+},
+"Giờ bổ đôi quả cam, chỉ bóc vỏ của một nửa thôi. Từng ấy vỏ thì phủ kín mấy hình tròn?": {
+"f": "toan/9f2f8af0c2.mp3",
+"d": 5.05,
+"m": [
+[
+12,
+3.4
+]
+]
+},
+"Một nửa vỏ thì hai hình tròn, đó là mặt cong của nửa hình cầu. Còn khối gỗ đặc thì có thêm mặt phẳng ở đáy, một hình tròn nữa là ba.": {
+"f": "toan/3825b0f2ee.mp3",
+"d": 7.49,
+"m": [
+[
+15,
+3.88
+]
+]
+},
+"Mái vòm sân khấu là nửa hình cầu bán kính năm mét. Bác thợ sơn mặt cong bên ngoài. Diện tích phải sơn là bao nhiêu?": {
+"f": "toan/f610c4cc4d.mp3",
+"d": 6.13,
+"m": [
+[
+12,
+2.92
+],
+[
+19,
+4.81
+]
+]
+},
+"Bác thợ mua sơn vừa đủ rồi! Hai nhân hai mươi lăm là năm mươi.": {
+"f": "toan/5acbde3284.mp3",
+"d": 3.43,
+"m": [
+[
+7,
+1.95
+]
+]
+},
+"Chính xác, mái vòm chỉ là nửa mặt cầu, không có mặt đáy.": {
+"f": "toan/db9a3671b9.mp3",
+"d": 3.77,
+"m": []
+},
+"Đó là cả quả cầu. Mái vòm chỉ có một nửa thôi. Em chọn lại nhé.": {
+"f": "toan/4eda1dcad0.mp3",
+"d": 4.29,
+"m": [
+[
+5,
+1.57
+],
+[
+12,
+3.41
+]
+]
+},
+"Em sơn cả mặt đáy rồi. Bác thợ chỉ sơn mặt cong ngoài thôi mà. Em chọn lại nhé.": {
+"f": "toan/4bf7214dcd.mp3",
+"d": 4.51,
+"m": [
+[
+6,
+1.62
+],
+[
+15,
+3.67
+]
+]
+},
+"Đi ngược nào. Diện tích mặt cầu một trăm bốn mươi tư pi. Chia cho bốn pi còn ba mươi sáu, đó là bán kính bình phương. Khai căn ra sáu.": {
+"f": "toan/c370c373b5.mp3",
+"d": 7.45,
+"m": [
+[
+3,
+1.23
+],
+[
+13,
+3.34
+],
+[
+27,
+6.58
+]
+]
+},
+"Đề không cho pi thì bấm máy. Diện tích ba trăm xăng ti mét vuông, chia cho bốn pi rồi khai căn. Nhớ đóng ngoặc bốn pi, và bấm liền một mạch rồi mới làm tròn.": {
+"f": "toan/815c9f86bc.mp3",
+"d": 8.89,
+"m": [
+[
+7,
+1.92
+],
+[
+22,
+5.66
+]
+]
+},
+"Câu này nghĩ chút nhé. Quả bóng to có bán kính gấp ba quả nhỏ. Da bọc quả to gấp mấy lần da bọc quả nhỏ?": {
+"f": "toan/1b35254bcc.mp3",
+"d": 6.2,
+"m": [
+[
+5,
+1.53
+],
+[
+15,
+4.08
+]
+]
+},
+"Hiểu tới gốc luôn! Bán kính được bình phương nên gấp ba thành gấp chín.": {
+"f": "toan/244922a04d.mp3",
+"d": 3.61,
+"m": [
+[
+4,
+1.37
+]
+]
+},
+"Phải rồi, có bình phương nên phải lấy ba nhân ba.": {
+"f": "toan/d05604c88a.mp3",
+"d": 2.78,
+"m": []
+},
+"Bán kính gấp ba, mà công thức lại bình phương bán kính. Em chọn lại nhé.": {
+"f": "toan/4939ce2c42.mp3",
+"d": 3.79,
+"m": [
+[
+12,
+3.0
+]
+]
+},
+"Không cộng hay nhân đôi đâu, công thức có bình phương cơ. Em chọn lại nhé.": {
+"f": "toan/8094134f64.mp3",
+"d": 4.05,
+"m": [
+[
+12,
+3.3
+]
+]
+},
+"Quên công thức thì nhớ quả cam: bốn hình tròn. Nửa quả thì hai hình, thêm mặt cắt là ba. Mình bắt đầu nhé!": {
+"f": "toan/675d7bed94.mp3",
+"d": 6.23,
+"m": [
+[
+10,
+2.56
+],
+[
+20,
+5.42
+]
+]
+},
+"Chào em! Thả hòn bi sắt vào cốc nước. Bi chìm xuống, nước dâng lên một đoạn. Phần nước dâng lên ấy cho em biết điều gì?": {
+"f": "toan/41725393ba.mp3",
+"d": 7.17,
+"m": [
+[
+2,
+1.19
+],
+[
+9,
+3.03
+],
+[
+17,
+5.48
+]
+]
+},
+"Nó bằng đúng thể tích hòn bi! Bi chiếm chỗ bao nhiêu thì đẩy nước lên bấy nhiêu. Cục đá sần sùi, không có công thức, người ta cũng đo như vậy.": {
+"f": "toan/76cd979929.mp3",
+"d": 8.1,
+"m": [
+[
+18,
+4.47
+]
+]
+},
+"Còn hình cầu thì có công thức. Đặt quả cầu vừa khít trong hộp hình trụ, cao bằng đường kính. Đong nước thử, quả cầu chiếm đúng hai phần ba cái hộp.": {
+"f": "toan/245070788d.mp3",
+"d": 7.73,
+"m": [
+[
+7,
+1.87
+],
+[
+20,
+5.47
+]
+]
+},
+"Hộp có thể tích pi nhân bán kính bình phương nhân hai lần bán kính. Lấy hai phần ba của nó, ta được bốn phần ba pi nhân bán kính lập phương.": {
+"f": "toan/825b370fe5.mp3",
+"d": 7.26,
+"m": [
+[
+15,
+3.38
+]
+]
+},
+"Hòn bi lúc nãy bán kính ba xăng ti mét. Ba lập phương là hai mươi bảy, nhân bốn, chia ba, được ba mươi sáu pi, khoảng một trăm mười ba phẩy một.": {
+"f": "toan/3921ae1444.mp3",
+"d": 8.15,
+"m": [
+[
+10,
+2.39
+]
+]
+},
+"Em thử nhé. Quả cầu bán kính sáu xăng ti mét thì thể tích bao nhiêu?": {
+"f": "toan/7ac42625b9.mp3",
+"d": 3.81,
+"m": [
+[
+3,
+1.21
+]
+]
+},
+"Thể tích chuẩn rồi! Hai trăm mười sáu nhân bốn, chia ba, ra hai trăm tám mươi tám.": {
+"f": "toan/8e16760cdc.mp3",
+"d": 4.43,
+"m": [
+[
+4,
+1.46
+]
+]
+},
+"Trúng rồi, lập phương trước, rồi nhân bốn chia ba.": {
+"f": "toan/11028d8f31.mp3",
+"d": 2.82,
+"m": []
+},
+"Đấy là diện tích mặt cầu. Thể tích thì bán kính mũ mấy nhỉ? Em chọn lại nhé.": {
+"f": "toan/0e9a614271.mp3",
+"d": 4.67,
+"m": [
+[
+6,
+1.61
+],
+[
+14,
+3.74
+]
+]
+},
+"Em nhân bốn rồi mà quên chia ba. Em chọn lại nhé.": {
+"f": "toan/368d284f2d.mp3",
+"d": 2.77,
+"m": [
+[
+8,
+1.99
+]
+]
+},
+"Hai công thức này dễ lẫn. Nhìn đơn vị mà nhớ: diện tích là xăng ti mét vuông thì mũ hai, thể tích là xăng ti mét khối thì mũ ba.": {
+"f": "toan/e82214edfb.mp3",
+"d": 7.17,
+"m": [
+[
+6,
+1.8
+]
+]
+},
+"Cái bát tô mỏng hình nửa hình cầu, miệng rộng mười tám, vậy bán kính chín xăng ti mét. Lấy nửa thể tích hình cầu. Bát đựng chừng một lít rưỡi canh.": {
+"f": "toan/a6c17f2066.mp3",
+"d": 8.09,
+"m": [
+[
+19,
+5.19
+],
+[
+25,
+6.84
+]
+]
+},
+"Đi ngược nhé. Thể tích năm trăm phần ba pi. Nhân ba, bỏ pi, còn bốn lần bán kính lập phương là năm trăm. Chia bốn ra một trăm hai mươi lăm, khai căn bậc ba được năm.": {
+"f": "toan/ec0c9845e9.mp3",
+"d": 10.32,
+"m": [
+[
+3,
+1.13
+],
+[
+10,
+3.04
+],
+[
+24,
+7.11
+]
+]
+},
+"Quay lại cốc nước. Hòn bi ba mươi sáu pi, đáy cốc bán kính sáu nên cũng ba mươi sáu pi. Chia cho nhau, nước dâng lên đúng một xăng ti mét.": {
+"f": "toan/92b7cf1b73.mp3",
+"d": 7.82,
+"m": [
+[
+4,
+1.37
+],
+[
+21,
+5.3
+]
+]
+},
+"Thả một cục đá chìm hẳn trong cốc hình trụ bán kính đáy bốn, nước dâng thêm hai xăng ti mét, không tràn. Thể tích cục đá là bao nhiêu?": {
+"f": "toan/62bdc25aac.mp3",
+"d": 7.92,
+"m": [
+[
+23,
+6.62
+]
+]
+},
+"Nhà khoa học nhí đây rồi! Phần nước dâng là hình trụ cao hai, thể tích ba mươi hai pi.": {
+"f": "toan/15941f5475.mp3",
+"d": 4.79,
+"m": [
+[
+6,
+1.61
+]
+]
+},
+"Đúng, phần nước dâng là một hình trụ dẹt, tính thể tích của nó là xong.": {
+"f": "toan/0ce5a03541.mp3",
+"d": 3.73,
+"m": []
+},
+"Đó mới là diện tích đáy cốc. Còn nhân với đoạn nước dâng nữa. Em chọn lại nhé.": {
+"f": "toan/a3a96077af.mp3",
+"d": 4.37,
+"m": [
+[
+7,
+2.01
+]
+]
+},
+"Phần nước dâng chỉ cao hai xăng ti mét thôi. Em chọn lại nhé.": {
+"f": "toan/233433c1b1.mp3",
+"d": 3.59,
+"m": [
+[
+10,
+2.76
+]
+]
+},
+"Nhớ nhé: bốn phần ba pi nhân bán kính lập phương. Nấu chảy quả cầu rồi đúc lại thành hình khác, không hao hụt, thì thể tích vẫn y nguyên. Giờ em làm bài nào!": {
+"f": "toan/fbf725eb10.mp3",
+"d": 8.44,
+"m": [
+[
+11,
+2.75
+],
+[
+30,
+7.39
+]
+]
+},
+"Chào em! Đây là viên thuốc con nhộng, hai đầu tròn, ở giữa thẳng. Sách không có công thức nào cho hình con nhộng cả. Vậy tính thể tích của nó kiểu gì đây?": {
+"f": "toan/2db456fbf5.mp3",
+"d": 9.34,
+"m": [
+[
+2,
+1.05
+],
+[
+14,
+3.81
+],
+[
+25,
+7.61
+]
+]
+},
+"Tách ra! Khúc giữa là một hình trụ. Hai đầu là hai nửa hình cầu có cùng bán kính với hình trụ. Toàn khối em đã quen mặt.": {
+"f": "toan/361b60d1be.mp3",
+"d": 6.65,
+"m": [
+[
+2,
+1.03
+],
+[
+8,
+2.63
+],
+[
+22,
+5.57
+]
+]
+},
+"Còn mẹo này nữa. Hai nửa hình cầu bằng nhau chập lại thì thành trọn một hình cầu. Thế là chỉ cần tính hai khối rồi cộng.": {
+"f": "toan/ed28903eeb.mp3",
+"d": 6.68,
+"m": [
+[
+4,
+1.3
+],
+[
+18,
+4.99
+]
+]
+},
+"Viên thuốc có bán kính ba, khúc giữa dài mười hai mi li mét. Hình trụ một trăm linh tám pi, hình cầu ba mươi sáu pi. Cộng lại một trăm bốn mươi tư pi, khoảng bốn trăm năm mươi hai.": {
+"f": "toan/98edf8fdf3.mp3",
+"d": 10.04,
+"m": [
+[
+14,
+3.73
+],
+[
+27,
+6.99
+]
+]
+},
+"Đề hay gài chỗ này: chỉ cho chiều dài cả viên, mười tám mi li mét. Hai đầu mỗi bên ăn mất một bán kính, nên khúc giữa bằng mười tám trừ sáu, còn mười hai.": {
+"f": "toan/7415630a1a.mp3",
+"d": 8.52,
+"m": [
+[
+16,
+4.33
+]
+]
+},
+"Em thử nhé. Viên thuốc khác dài hai mươi hai, đường kính tám mi li mét. Khúc hình trụ ở giữa dài bao nhiêu?": {
+"f": "toan/48624cd435.mp3",
+"d": 6.46,
+"m": [
+[
+3,
+1.3
+],
+[
+16,
+5.01
+]
+]
+},
+"Bóc tách gọn gàng! Hai đầu mỗi bên bốn, hai mươi hai trừ tám còn mười bốn.": {
+"f": "toan/817f36f344.mp3",
+"d": 4.42,
+"m": [
+[
+4,
+1.44
+]
+]
+},
+"Vậy là chuẩn, hai đầu gộp lại đúng bằng một đường kính.": {
+"f": "toan/fbe91098fa.mp3",
+"d": 2.82,
+"m": []
+},
+"Em mới bớt có một đầu. Còn đầu bên kia nữa. Em chọn lại nhé.": {
+"f": "toan/a32dd5839d.mp3",
+"d": 3.37,
+"m": [
+[
+11,
+2.48
+]
+]
+},
+"Em bớt mỗi đầu một đường kính rồi. Nửa hình cầu chỉ dày bằng bán kính thôi. Em chọn lại nhé.": {
+"f": "toan/0a24ec01c9.mp3",
+"d": 5.11,
+"m": [
+[
+8,
+2.11
+],
+[
+17,
+4.28
+]
+]
+},
+"Quả dọi của bác thợ xây thì sao? Dưới là hình nón chúc đầu, trên là nửa hình cầu. Nón mười hai pi, nửa cầu mười tám pi, cộng lại ba mươi pi.": {
+"f": "toan/3c2f632047.mp3",
+"d": 8.04,
+"m": [
+[
+8,
+2.07
+],
+[
+19,
+5.18
+]
+]
+},
+"Đến lượt em. Cái lều có thân hình trụ bán kính ba, cao hai mét. Mái là hình nón cùng bán kính, cũng cao hai mét. Bên trong lều rộng bao nhiêu mét khối?": {
+"f": "toan/ce758a3490.mp3",
+"d": 9.21,
+"m": [
+[
+3,
+1.17
+],
+[
+15,
+3.96
+],
+[
+26,
+7.41
+]
+]
+},
+"Dựng lều thành công! Thân mười tám pi, mái sáu pi.": {
+"f": "toan/594ae9d966.mp3",
+"d": 2.97,
+"m": [
+[
+4,
+1.57
+]
+]
+},
+"Ổn rồi, mái nhọn thì nhớ chia ba trước khi cộng.": {
+"f": "toan/353ca00eb4.mp3",
+"d": 2.82,
+"m": []
+},
+"Cái mái là hình nón, em quên một phần ba rồi. Em chọn lại nhé.": {
+"f": "toan/4cf8470a41.mp3",
+"d": 3.33,
+"m": [
+[
+11,
+2.62
+]
+]
+},
+"Đó mới là phần thân. Khoảng trống dưới mái cũng tính nữa chứ. Em chọn lại nhé.": {
+"f": "toan/cb636d4509.mp3",
+"d": 4.54,
+"m": [
+[
+5,
+1.5
+],
+[
+13,
+3.68
+]
+]
+},
+"Nếu đề cho thể tích cả khối thì làm ngược: trừ phần đã biết. Tổng sáu mươi ba pi, nửa cầu mười tám pi, hình trụ còn bốn mươi lăm pi. Chia cho đáy chín pi, cao năm.": {
+"f": "toan/a2f0aad85b.mp3",
+"d": 9.59,
+"m": [
+[
+14,
+3.79
+],
+[
+31,
+8.17
+]
+]
+},
+"Còn một điều nhỏ mà đáng giá: giữ nguyên pi tới tận cuối rồi mới bấm máy. Làm tròn từng phần rồi cộng thì đáp số lệch đi đấy.": {
+"f": "toan/26dc072a51.mp3",
+"d": 6.9,
+"m": [
+[
+17,
+4.39
+]
+]
+},
+"Khối nào lạ mắt cũng chỉ là vài khối quen dính vào nhau. Tách ra, tính từng phần, cộng lại. Em bắt tay vào thử nhé!": {
+"f": "toan/b568172a8d.mp3",
+"d": 6.91,
+"m": [
+[
+13,
+3.15
+],
+[
+20,
+5.82
+]
+]
+},
+"Chào em! Cây bút chì tròn vừa chuốt nhọn, nhúng cả cây vào sơn. Sơn bám ở những mặt nào? Em nhìn kĩ rồi đếm thử xem.": {
+"f": "toan/f475ca287d.mp3",
+"d": 6.94,
+"m": [
+[
+2,
+1.09
+],
+[
+14,
+3.8
+],
+[
+20,
+5.51
+]
+]
+},
+"Có ba mặt: mặt quanh thân, mặt quanh chóp nhọn, và một hình tròn ở đuôi. Còn chỗ thân dính với chóp thì nằm lẩn bên trong, sơn đâu có tới.": {
+"f": "toan/61536cc7b0.mp3",
+"d": 8.45,
+"m": [
+[
+16,
+4.65
+]
+]
+},
+"Luật chỉ có một câu: mặt nào sờ được từ bên ngoài thì tính. Vì thế đừng cộng diện tích toàn phần của từng khối, em sẽ tính thừa chỗ dán.": {
+"f": "toan/1f23b10d10.mp3",
+"d": 7.76,
+"m": [
+[
+14,
+3.86
+]
+]
+},
+"Bút chì loại to có bán kính năm, thân dài một trăm sáu mươi, chóp cao mười hai mi li mét. Chóp là hình nón nên tìm đường sinh trước, được mười ba.": {
+"f": "toan/0af6ade210.mp3",
+"d": 8.46,
+"m": [
+[
+21,
+5.85
+]
+]
+},
+"Quanh chóp sáu mươi lăm pi, đuôi bút hai mươi lăm pi. Cộng cả ba được một nghìn sáu trăm chín mươi pi, khoảng năm nghìn ba trăm linh chín mi li mét vuông.": {
+"f": "toan/04a257796b.mp3",
+"d": 8.45,
+"m": [
+[
+12,
+3.43
+]
+]
+},
+"Quay lại viên thuốc con nhộng. Muốn tính diện tích vỏ thuốc thì cộng những mặt nào?": {
+"f": "toan/aea12d567c.mp3",
+"d": 4.05,
+"m": [
+[
+6,
+1.74
+]
+]
+},
+"Mắt tinh lắm! Hai đáy trụ nằm khuất bên trong nên không tính.": {
+"f": "toan/490978ca1f.mp3",
+"d": 3.49,
+"m": [
+[
+3,
+1.32
+]
+]
+},
+"Phải thế, hai nửa mặt cầu gộp lại là một mặt cầu.": {
+"f": "toan/11a04eae47.mp3",
+"d": 3.14,
+"m": []
+},
+"Hai đáy trụ bị hai nửa hình cầu che kín rồi, có sờ được đâu. Em chọn lại nhé.": {
+"f": "toan/ee53f88dcf.mp3",
+"d": 4.55,
+"m": [
+[
+15,
+3.71
+]
+]
+},
+"Còn hai đầu tròn nữa, đó cũng là vỏ thuốc mà. Em chọn lại nhé.": {
+"f": "toan/2e536cf29a.mp3",
+"d": 4.04,
+"m": [
+[
+11,
+3.23
+]
+]
+},
+"Thay số vào: bán kính ba, khúc giữa mười hai. Quanh trụ bảy mươi hai pi, mặt cầu ba mươi sáu pi. Cả vỏ một trăm linh tám pi, chừng ba trăm ba mươi chín.": {
+"f": "toan/3fd486ca05.mp3",
+"d": 8.7,
+"m": [
+[
+10,
+3.41
+],
+[
+22,
+6.15
+]
+]
+},
+"Lều bạt thì không may nền. Thân trụ bán kính sáu, cao ba mét, mái nón cao hai mét rưỡi. Đường sinh sáu mét rưỡi. Chỉ cộng hai mặt xung quanh, được bảy mươi lăm pi.": {
+"f": "toan/75b9b5f8be.mp3",
+"d": 9.97,
+"m": [
+[
+6,
+1.99
+],
+[
+20,
+6.1
+],
+[
+25,
+7.8
+]
+]
+},
+"Bánh kem hai tầng, phủ kem mặt quanh và mặt trên. Nhìn thẳng từ trên xuống, hình tròn trên cùng với vòng kem bên dưới ghép lại vừa bằng mặt tròn tầng dưới. Khỏi phải trừ!": {
+"f": "toan/76021d139e.mp3",
+"d": 9.65,
+"m": [
+[
+11,
+3.24
+],
+[
+33,
+8.99
+]
+]
+},
+"Cột đá hình trụ bán kính hai, cao năm đề xi mét, trên đội nửa hình cầu cùng bán kính. Đáy chôn xuống đất. Sơn hết phần lộ ra thì diện tích là bao nhiêu?": {
+"f": "toan/39845267eb.mp3",
+"d": 8.68,
+"m": [
+[
+20,
+5.45
+],
+[
+24,
+6.64
+]
+]
+},
+"Tay thợ sơn cừ khôi! Hai mươi pi quanh cột, tám pi trên chóp.": {
+"f": "toan/fad782c07e.mp3",
+"d": 3.9,
+"m": [
+[
+5,
+1.63
+]
+]
+},
+"Trọn vẹn rồi, quanh cột cộng với nửa mặt cầu.": {
+"f": "toan/ebe5225b9d.mp3",
+"d": 2.3,
+"m": []
+},
+"Em tính cả đáy cột rồi. Đáy ấy chôn dưới đất cơ mà. Em chọn lại nhé.": {
+"f": "toan/a977ecb8ce.mp3",
+"d": 4.32,
+"m": [
+[
+6,
+1.66
+],
+[
+13,
+3.51
+]
+]
+},
+"Trên đầu cột chỉ có nửa mặt cầu thôi. Em chọn lại nhé.": {
+"f": "toan/f59a99165d.mp3",
+"d": 3.16,
+"m": [
+[
+9,
+2.3
+]
+]
+},
+"Trước khi tính, lấy ngón tay sờ một vòng quanh vật, chạm mặt nào thì ghi mặt đó ra giấy. Ghi xong là gần xong bài rồi!": {
+"f": "toan/8baf1c0819.mp3",
+"d": 6.55,
+"m": [
+[
+20,
+5.32
+]
+]
+},
+"Chào em! Cuộn băng dính nhìn ngoài là hình trụ, nhưng giữa ruột lại trống không. Muốn biết phần băng chiếm bao nhiêu thể tích thì em làm thế nào?": {
+"f": "toan/d4b8356d2a.mp3",
+"d": 7.5,
+"m": [
+[
+2,
+1.14
+],
+[
+16,
+5.02
+]
+]
+},
+"Coi như cuộn đặc, rồi bỏ cái lõi đi. Lấy hình trụ to trừ hình trụ nhỏ, hai hình cao bằng nhau.": {
+"f": "toan/d4854bfae2.mp3",
+"d": 5.18,
+"m": [
+[
+9,
+2.83
+]
+]
+},
+"Bán kính ngoài năm, bán kính lõi bốn, cao hai xăng ti mét. Hai mươi lăm trừ mười sáu còn chín, nhân hai thành mười tám pi, khoảng năm mươi bảy.": {
+"f": "toan/7ac8ed9752.mp3",
+"d": 8.2,
+"m": [
+[
+13,
+4.21
+]
+]
+},
+"Em làm cuộn này nhé. Bán kính ngoài sáu, bán kính lõi bốn, cao ba xăng ti mét. Phần băng có thể tích bao nhiêu?": {
+"f": "toan/7a1bc67771.mp3",
+"d": 6.53,
+"m": [
+[
+5,
+1.76
+],
+[
+18,
+5.19
+]
+]
+},
+"Bóc trúng phần băng rồi! Ba mươi sáu trừ mười sáu là hai mươi, nhân ba.": {
+"f": "toan/0efd63d53d.mp3",
+"d": 3.98,
+"m": [
+[
+5,
+1.59
+]
+]
+},
+"Thế là đúng, bình phương từng bán kính trước rồi mới trừ.": {
+"f": "toan/6d769d2ed5.mp3",
+"d": 3.02,
+"m": []
+},
+"Em trừ hai bán kính trước rồi mới bình phương. Phải bình phương từng cái đã. Em chọn lại nhé.": {
+"f": "toan/4c5efbdd4c.mp3",
+"d": 4.88,
+"m": [
+[
+10,
+2.39
+],
+[
+16,
+4.07
+]
+]
+},
+"Đó là cuộn đặc, chưa bỏ lõi. Em chọn lại nhé.": {
+"f": "toan/9548676877.mp3",
+"d": 2.76,
+"m": [
+[
+7,
+1.19
+]
+]
+},
+"Khoét kiểu khác: khúc gỗ hình trụ, đục một lỗ hình nón cùng đáy, sâu suốt chiều cao. Trụ ba phần, nón lấy mất một phần, gỗ còn hai phần ba.": {
+"f": "toan/bb508891b0.mp3",
+"d": 8.22,
+"m": [
+[
+18,
+5.19
+]
+]
+},
+"Thể tích thì trừ, nhưng diện tích lại khác. Miệng lỗ trống rồi thì bỏ đi. Đổi lại có thêm mặt bên trong lỗ, tay vẫn sờ vào được, nên phải cộng mặt ấy.": {
+"f": "toan/bf6a5da50e.mp3",
+"d": 9.24,
+"m": [
+[
+9,
+2.94
+],
+[
+16,
+4.93
+]
+]
+},
+"Giờ thả vật vào nước. Cốc bán kính bốn, còn hai xăng ti mét nữa thì đầy, chỗ trống ba mươi hai pi. Thả bi bán kính ba, chìm hẳn, chiếm ba mươi sáu pi. Vậy tràn bốn pi.": {
+"f": "toan/d335a2a944.mp3",
+"d": 9.8,
+"m": [
+[
+5,
+1.59
+],
+[
+23,
+6.0
+],
+[
+35,
+8.84
+]
+]
+},
+"Ống đựng ba quả bóng tennis, bóng vừa khít thành ống, khít cả đáy lẫn nắp. Ba quả bóng chiếm mấy phần của ống? Nhớ lại quả cầu nằm trong hộp nhé.": {
+"f": "toan/5c7db97883.mp3",
+"d": 8.68,
+"m": [
+[
+16,
+5.04
+],
+[
+24,
+7.14
+]
+]
+},
+"Liên hệ hay quá! Mỗi quả chiếm hai phần ba khúc ống của nó, ba quả cũng vậy.": {
+"f": "toan/3c7e4fb9a7.mp3",
+"d": 4.47,
+"m": [
+[
+4,
+1.73
+]
+]
+},
+"Ngon lành, bao nhiêu quả thì vẫn là hai phần ba.": {
+"f": "toan/f2c48d6d8c.mp3",
+"d": 2.53,
+"m": []
+},
+"Nhiều hơn một nửa đấy. Nhớ lại quả cầu nằm khít trong hộp hình trụ xem. Em chọn lại nhé.": {
+"f": "toan/080bf2523e.mp3",
+"d": 5.13,
+"m": [
+[
+5,
+1.48
+],
+[
+16,
+4.17
+]
+]
+},
+"Chưa tới mức ấy đâu. Thử tính với bán kính bằng một xem. Em chọn lại nhé.": {
+"f": "toan/b3eef45e12.mp3",
+"d": 4.36,
+"m": [
+[
+5,
+1.54
+],
+[
+13,
+3.56
+]
+]
+},
+"Cuối ý này em sẽ viết trọn một bài vào vở. Thầy chia sẵn thành bốn việc, xong việc nào xuống dòng việc ấy, người chấm nhìn là thấy điểm ngay.": {
+"f": "toan/7cf98a120a.mp3",
+"d": 7.72,
+"m": [
+[
+11,
+2.73
+]
+]
+},
+"Chặng cuối của núi này rồi đấy! Ghép thì cộng, khoét thì trừ, diện tích thì sờ quanh vật mà đếm mặt. Lên đỉnh thôi em!": {
+"f": "toan/9b2ac86fc9.mp3",
+"d": 7.03,
+"m": [
+[
+7,
+2.13
+],
+[
+22,
+6.17
 ]
 ]
 }

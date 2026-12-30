@@ -73,7 +73,7 @@ function duLieu(d) {
     if (d.day !== false) [h + r, -r].forEach((y) => { const v = cung(0, y, r, r, 0, 2 * PI, 72); ra.net.push(v); ra.mien.push([(d.to || '').includes('day') ? 0 : 1, v]); });
     if (D.r) { ra.cam.push([[0, h + r], [r, h + r]]); ra.cham.push([0, h + r]); ra.chu.push(D.r.length > 1 ? [D.r, [r, h + r], [1, 0], 12, 'so'] : [D.r, [r / 2, h + r], [0, 1], 15, 'so']); }
     if (D.h) ra.chu.push([D.h, [a, h / 2], [1, 0], 12, 'so']);
-    if (D.dai) ra.chu.push([D.dai, [-a / 2 - r / 2, 0], [0, -1], 19, 'so']);
+    if (D.dai) ra.chu.push([D.dai, [d.day === false ? 0 : -a / 2 - r / 2, 0], [0, -1], 19, 'so']);
     return ra;
   }
   if (d.k === 'trai-non') {
@@ -112,8 +112,8 @@ function duLieu(d) {
     const p = s.endsWith('t') ? null : ds[(s || 1) - 1], q = (x) => ra.P[x + s]; if (!q('O')) throw new Error(`hình khối: không có số đo "${t}"`);
     const kieu = p ? p.k : d.trong[0].k, trenMat = kieu === 'tru' && (p ? p === cuoi : true), o = trenMat ? q('I') : q('O'), rr = p ? p.r : so(d.trong[0].r);
     if (loai === 'r' || loai === 'd') {
-      const len = trenMat || kieu === 'pheu' || (kieu === 'to' && p === cuoi) || (d.nam && p && p !== ds[0]), a = loai === 'd' ? [-rr, o[1]] : o; ra.cam.push([a, [rr, o[1]]]); if (loai === 'r') ra.cham.push(o);
-      ra.chu.push([chu, [loai === 'd' ? 0 : rr / 2, o[1] + (len ? 1 : -1) * E * rr * (loai === 'd' ? 1 : 0.87)], [0, len ? 1 : -1], 15, 'so']);
+      const len = trenMat || kieu === 'pheu' || (kieu === 'to' && p === cuoi) || (kieu === 'vom' && ds[ds.indexOf(p) - 1] && ds[ds.indexOf(p) - 1].k === 'pheu') || (d.nam && p && p !== ds[0]), a = loai === 'd' ? [-rr, o[1]] : o; ra.cam.push([a, [rr, o[1]]]); if (loai === 'r') ra.cham.push(o);
+      ra.chu.push([chu, [loai === 'd' ? 0 : rr * (kieu === 'cau' ? 0.3 : 0.5), o[1] + (len ? 1 : -1) * E * rr * (loai === 'd' ? 1 : 0.87)], [0, len ? 1 : -1], 15, 'so']);
     } else if (loai === 'h') {
       const nhon = kieu === 'non' || kieu === 'pheu', y0 = nhon ? Math.min(q('S')[1], q('O')[1]) : p.y, y1 = nhon ? Math.max(q('S')[1], q('O')[1]) : p.y + caoPhan(p);
       if (nhon) ra.dut.push([q('S'), q('O')]);

@@ -1,8 +1,9 @@
 // SOÁT CÂU VỀ HÌNH TRỤ, HÌNH NÓN, HÌNH CẦU, phần riêng của kiem-tra.js. Trường "kh" ở câu hỏi, ở nhịp giảng, ở đề bài viết vở:
 //   "tru r=5 h=9; V"                    khối gì, cho gì; sau dấu ; là số phải ra. Khối: tru, non, cau, nuacau
-//   "non d=10 l=13; xq"                 cho thiếu thì máy tự giải: r, d, h, l, S (cầu), V, xq, tp, day (diện tích đáy), C (chu vi đáy), n (góc hình quạt trải ra của hình nón)
+//   "non d=10 l=13; xq"                 cho thiếu thì máy tự giải: r, d, h, l, S (cầu), V, xq, tp, day (diện tích đáy), C (chu vi đáy, hay chu vi đường tròn lớn của hình cầu), n (góc hình quạt trải ra của hình nón)
 //   "tru V=45pi r=3; h"                 đi ngược cũng được
 //   "tru r=5 h=9 | nuacau r=5; V1 + V2" nhiều khối thì đánh số theo thứ tự; tên không số là của khối đầu
+//   "tru r=5 h=8 | nuacau r=5; S_1 = xq1 + day1"  dặn trước tên S_1 trong lời giải là số nào (dùng cho câu tìm dòng sai)
 //   câu ghép thì "kh" là danh sách, mỗi cặp một mục; câu bốn ý thì "kh" ở câu chỉ kể khối, từng ý ghi "dt": "xq = 90pi"
 // Máy đổi "kh" ra "dt" rồi nhờ kiem-tra-duong-tron.mjs so đáp án. Ngoài ra còn soát: số đo trong đề có đúng của khối không, chuỗi tính viết sau dấu ~
 // như $~V = pi*3^2*5 = 45pi ~= 141,4$ (vế nào thay số được cũng phải bằng nhau, làm tròn phải đúng), số ghi trên hình, câu tìm dòng sai.
@@ -11,7 +12,7 @@ import { cacPhan } from '../app/hinh-khoi-tron.js';
 import { noiDung } from '../app/tao-cau.js';
 import { ganDung } from './kiem-tra-can.mjs';
 
-const TEN = { tru: ['r', 'd', 'h', 'V', 'xq', 'tp', 'day', 'C'], non: ['r', 'd', 'h', 'l', 'V', 'xq', 'tp', 'day', 'C', 'n'], cau: ['r', 'd', 'S', 'V'], nuacau: ['r', 'd', 'xq', 'tp', 'V'] };
+const TEN = { tru: ['r', 'd', 'h', 'V', 'xq', 'tp', 'day', 'C'], non: ['r', 'd', 'h', 'l', 'V', 'xq', 'tp', 'day', 'C', 'n'], cau: ['r', 'd', 'C', 'S', 'V'], nuacau: ['r', 'd', 'day', 'xq', 'tp', 'V'] };
 const s = (x) => tinh(x), ch = (a, b) => chia(a, b), nh = (...ds) => ds.reduce(nhan), can = (a, n = 2) => { const e = 1 / n, g = doc(n === 2 ? 'sqrt(x)' : 'cbrt(x)'); try { return tinh(g, { x: a }); } catch (_) { return tinh(`tron(${(gan(a) ** e).toFixed(12).replace('.', ',')}; 12)`); } };
 const PI = tinh('pi');
 // Giải một khối từ những số đã cho. k: { r, h, l, V, ... }, trả về đủ mọi số
@@ -28,13 +29,14 @@ export function giaiKhoi(loai, cho) {
   } else {
     const m = loai === 'cau' ? s('1') : s('1/2'); if (!co('r') && co('S')) dat('r', () => can(ch(k.S, nh(s('4'), PI)))); if (!co('r') && co('xq')) dat('r', () => can(ch(k.xq, nh(s('2'), PI)))); if (!co('r') && co('V')) dat('r', () => can(ch(nh(s('3'), k.V), nh(s('4'), m, PI)), 3));
   }
+  if (loai === 'tru' && co('r') && !co('h') && Object.keys(cho).length === 1) return { r: k.r, d: nh(s('2'), k.r), day: nh(PI, k.r, k.r), C: nh(s('2'), PI, k.r) };      // chỉ hỏi về đáy
   const thieu = ['tru', 'non'].includes(loai) ? ['r', 'h'] : ['r']; if (!co(...thieu)) throw new Error(`"kh": khối ${loai} cho chưa đủ để tính`);
   const { r, h, l } = k; if ([r, h, l].some((x) => x && soSanh(x, s('0')) <= 0)) throw new Error('"kh": khối có số đo không dương');
   const v = { ...k, d: nh(s('2'), r) }, day = nh(PI, r, r);
   if (loai === 'tru') Object.assign(v, { day, C: nh(s('2'), PI, r), V: nh(day, h), xq: nh(s('2'), PI, r, h) }, { tp: nh(s('2'), PI, r, cong(r, h)) });
   else if (loai === 'non') { if (gan(l) <= gan(r) || Math.abs(gan(l) ** 2 - gan(r) ** 2 - gan(h) ** 2) > 1e-6 * gan(l) ** 2) throw new Error('"kh": r, h, l không phải của một hình nón'); Object.assign(v, { day, C: nh(s('2'), PI, r), V: nh(s('1/3'), day, h), xq: nh(PI, r, l), tp: nh(PI, r, cong(r, l)), n: ch(nh(s('360'), r), l) }); }
-  else if (loai === 'cau') Object.assign(v, { S: nh(s('4'), day), V: nh(s('4/3'), day, r) });
-  else Object.assign(v, { xq: nh(s('2'), day), tp: nh(s('3'), day), V: nh(s('2/3'), day, r) });
+  else if (loai === 'cau') Object.assign(v, { C: nh(s('2'), PI, r), S: nh(s('4'), day), V: nh(s('4/3'), day, r) });
+  else Object.assign(v, { day, xq: nh(s('2'), day), tp: nh(s('3'), day), V: nh(s('2/3'), day, r) });
   Object.keys(cho).forEach((t) => { if (Math.abs(gan(cho[t]) / gan(v[t]) - 1) > 1e-6) throw new Error(`"kh": ${t} cho không khớp các số khác`); });
   return v;
 }
@@ -47,7 +49,7 @@ export function docKh(kh) {
     return { loai, v: giaiKhoi(loai, Object.fromEntries(ds.map((x) => { const m = /^([A-Za-z]+)=(.+)$/.exec(x); if (!m || !TEN[loai].includes(m[1])) throw new Error(`"kh": không hiểu "${x}"`); return [m[1], tinh(m[2])]; }))) };
   });
   const bien = {}; khoi.forEach(({ v }, i) => Object.entries(v).forEach(([t, g]) => { bien[t + (i + 1)] = g; if (!i) bien[t] = g; }));
-  const kq = { khoi, hoi: hoi.filter(Boolean), bien }; if (nho.size > 5000) nho.clear(); nho.set(kh, kq); return kq;
+  const kq = { khoi, hoi: hoi.filter((x) => x && !x.includes('=')), dat: hoi.filter((x) => x.includes('=')).map((x) => x.split('=').map((t) => t.trim())), bien }; if (nho.size > 5000) nho.clear(); nho.set(kh, kq); return kq;
 }
 // Biểu thức viết bằng tên (V1 + V2, xq/r) thành biểu thức toàn số
 const thaySo = (bt, bien) => bt.replace(/[A-Za-z]+\d?/g, (t) => { if (/^(pi|sqrt|cbrt|tron)$/.test(t)) return t; if (!bien[t]) throw new Error(`"kh": không có số đo "${t}"`); return `(${raChuoi(bien[t])})`; });
@@ -56,19 +58,21 @@ const doiDt = (kh) => { const { hoi, bien } = docKh(kh); return hoi.length ? 'so
 // ---------- Chuỗi tính viết sau dấu ~ ----------
 // Tên viết trong công thức ứng với số nào của khối
 const HIEN = { S_xq: 'xq', S_tp: 'tp', S_đ: 'day', S: 'S', V: 'V', l: 'l', h: 'h', r: 'r', R: 'r', d: 'd', C: 'C', n: 'n' };
-function bienHien({ khoi, hoi, bien }) {
+function bienHien({ khoi, hoi, dat, bien }) {
   const ra = {}, tong = {};
   Object.entries(HIEN).forEach(([t, k]) => {
     khoi.forEach((x, i) => { if (x.v[k]) ra[t.includes('_') ? `${t}${i + 1}` : `${t}_${i + 1}`] = [x.v[k]]; });
-    const ds = khoi.map((x) => x.v[k]).filter(Boolean); if (ds.length) { if (ds.every((g) => Math.abs(gan(g) / gan(ds[0]) - 1) < 1e-9)) ra[t] = [ds[0]]; else tong[t] = ds; }
+    const ds = khoi.map((x) => x.v[k]).filter(Boolean); if (ds.length) { if (!(khoi.length > 1 && /^[SV]$/.test(t)) && ds.every((g) => Math.abs(gan(g) / gan(ds[0]) - 1) < 1e-9)) ra[t] = [ds[0]]; else tong[t] = ds; }
   });
-  hoi.forEach((x) => { const g = tinh(thaySo(x, bien)); Object.keys(HIEN).forEach((t) => { if (khoi.length > 1 && /^[SV]/.test(t)) (tong[t] ||= []).push(g); }); });
-  if (khoi.length > 1) (tong.V ||= []).push(khoi.map((x) => x.v.V).reduce(cong));
+  hoi.forEach((x) => { const g = tinh(thaySo(x, bien)); Object.keys(HIEN).forEach((t) => { if (/^[SV]$/.test(t) && !(khoi.length === 1 && ra[t])) (tong[t] ||= []).push(g); }); });
+  // Khối ghép: V là tổng, hay hiệu khi khoét; S là tổng các mặt cong, có thể thêm một đáy
+  if (khoi.length > 1) { const v = khoi.map((x) => x.v.V), sx = khoi.map((x) => x.v.S || x.v.xq).reduce(cong); (tong.V ||= []).push(v.reduce(cong), v.reduce(tru)); (tong.S ||= []).push(sx, ...(khoi[0].v.day ? [cong(sx, khoi[0].v.day)] : [])); }
+  dat.forEach(([t, x]) => { ra[t] = [tinh(thaySo(x, bien))]; delete tong[t]; });
   return { ra, tong };
 }
 const hopDonVi = (a, b) => { const t = Math.log10(Math.abs(gan(a) / gan(b))); return Math.abs(t - Math.round(t)) < 1e-9 && Math.abs(t) < 6.5; };      // chỉ khác nhau ở đơn vị đo
 // Soát mọi chuỗi $~A = B = C ~= D$ trong s. cach: có khối thì so cả tên ở vế đầu. Trả về lời báo sai đầu tiên, hoặc null
-function chuoiSai(chu, k, soTen = true) {
+function chuoiSai(chu, k, soTen = true, chat = false) {
   const m = k && bienHien(k), bien = m ? Object.fromEntries(Object.entries(m.ra).map(([t, [g]]) => [t, g])) : {};
   for (const [, p] of chu.matchAll(/\$\s*(~[^$]+)\$/g)) {
     if (/[?']|=>|he\(/.test(p)) continue;
@@ -82,7 +86,7 @@ function chuoiSai(chu, k, soTen = true) {
     const ten = n.ve[0].k === 'bien' && n.ve[0].v, cuoi = g.find((x) => x); if (!soTen || !m || !ten || !cuoi) continue;
     const dung = m.ra[ten] || m.tong[ten]; if (!dung) continue;
     const lam = n.dau[g.indexOf(cuoi) - 1] === '~=';      // vế có số đầu tiên đã là số làm tròn
-    if (!dung.some((x) => (lam ? ganDung(x, cuoi, vePhai[g.indexOf(cuoi)]) : bang(x, cuoi) || Math.abs(gan(x) / gan(cuoi) - 1) < 1e-9 || hopDonVi(x, cuoi)))) return `${ten} của khối là ${dung.map(raChuoi).join(' hoặc ')}, không phải ${raChuoi(cuoi)}: ${p}`;
+    if (!dung.some((x) => (lam ? ganDung(x, cuoi, vePhai[g.indexOf(cuoi)]) : bang(x, cuoi) || Math.abs(gan(x) / gan(cuoi) - 1) < 1e-9 || (!chat && hopDonVi(x, cuoi))))) return `${ten} của khối là ${dung.map(raChuoi).join(' hoặc ')}, không phải ${raChuoi(cuoi)}: ${p}`;
   }
   return null;
 }
@@ -97,8 +101,8 @@ export function doiKhoi(c, loi, bao) {
     const k = docKh(c.kh); soatLoi(c.de, k, bao); if (c.hinh && c.hinh.loai === 'khoi') soatHinhDe(c.hinh, k, loi);
     [...(c.goi_y || []), ...(c.giai || [])].forEach((t) => { const x = chuoiSai(t, k); if (x) loi(x); });
     if (c.dang === 'tim-loi') {
-      c.dong.forEach((d, i) => { if (i > c.sai) { const x = chuoiSai(d, k, false); if (x) loi(`dòng ${i + 1} cũng sai: ${x}`); return; } const x = chuoiSai(d, k); if (!x === (i === c.sai)) loi(i === c.sai ? `dòng ${i + 1} ghi là sai mà máy thấy đúng: ${d}` : `dòng ${i + 1} cũng sai: ${x}`); });
-      const x = chuoiSai(c.sua, k); if (x) loi(`câu sửa: ${x}`); return c;
+      c.dong.forEach((d, i) => { if (i > c.sai) { const x = chuoiSai(d, k, false); if (x) loi(`dòng ${i + 1} cũng sai: ${x}`); return; } const x = chuoiSai(d, k, true, true); if (!x === (i === c.sai)) loi(i === c.sai ? `dòng ${i + 1} ghi là sai mà máy thấy đúng: ${d}` : `dòng ${i + 1} cũng sai: ${x}`); });
+      const x = chuoiSai(c.sua, k, true, true); if (x) loi(`câu sửa: ${x}`); return { ...c, dt: 'so 0' };      // có "dt" thì phần soát phương trình không đọc nhầm các dòng này
     }
     if (c.dang === 'dung-sai') return { ...c, cac_y: c.cac_y.map((y) => { const x = y.dung && chuoiSai(y.c, k), z = chuoiSai(y.vi, k); if (x || z) loi(x || z); return y.dt && !/^(diem|duong|hai-tron|so) /.test(y.dt) ? { ...y, dt: thaySo(y.dt, k.bien) } : y; }) };
     if (c.dang === 'sap-xep') { c.buoc.forEach((d) => { const x = chuoiSai(d, k); if (x) loi(x); }); return c; }

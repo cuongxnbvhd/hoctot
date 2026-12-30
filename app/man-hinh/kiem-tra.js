@@ -3,12 +3,12 @@
 // Đang làm tới đâu lưu tới đó, tắt app thì đồng hồ vẫn chạy. Phần tính toán ở de-kiem-tra.js, tấm mở đầu và bảng điểm ở tam-kt.js.
 import { h, chu, hinh, hinhMau, hopHoi } from '../dom.js';
 import { saoLa } from '../nhan-vat.js';
-import { boKtDo, dangXem, homNay, kho, ktDo, luu, luuKtDo, ngayISO } from '../kho.js';
+import { dangXem, gomLuu, homNay, kho, ktDo, luuKtDo, ngayISO } from '../kho.js';
 import { chuDiem, chuaQua, cuaKt, kiemTra, moKt, nguonKt, nuiCuaKt, taiChang, timCau, tinhTrang } from '../hoc-lieu.js';
 import { SAP_HET, chonTuLuan, chuGio, conLai, diemCau, diemMay, gopTuLuan, hetLuc, phanMay, raDe, soYDung, trangThai } from '../de-kiem-tra.js';
-import { anhTrongMay, cat, maTrongMay, nop as nopVo, thuAnh, xoaAnh } from '../bai-viet.js';
+import { HET_CHO, anhTrongMay, catTrang, luotCat, maTrongMay, nop as nopVo, xoaAnh } from '../bai-viet.js';
 import { demGio, ghiCau, lanGap } from '../lich-on.js';
-import { MET, deBai } from './luot-hoc.js';
+import { MET, danTron, deBai } from './luot-hoc.js';
 import { saiO } from './bai-thi.js';
 import { moAnh } from './nhan-xet.js';
 import { dongHo, manDiem } from './tam-kt.js';
@@ -23,25 +23,30 @@ export const quaGio = (oBanDo) => kiemTra.find((k) => { const b = ktDo(k.id), t 
 
 async function raMoi(k, f, cach) {
   const c = CACH[cach](f), may = c.may ? raDe(f, await nguonKt(k), lanGap, cuaKt(k).cau) : [], daLam = kho().viet.bai.filter((b) => b.y === `${k.id}/tl`).map((b) => b.de);
-  return { ...c, cach, them: f.chup, het: hetLuc(c.phut), o: c.may ? 'cau' : 'vo', vt: 0, hang: may, tl: c.vo ? chonTuLuan(f, daLam) : null, anh: [] };
+  return { ...c, cach, so: Date.now(), them: f.chup, het: hetLuc(c.phut), o: c.may ? 'cau' : 'vo', vt: 0, hang: may, tl: c.vo ? chonTuLuan(f, daLam) : null, anh: [] };
 }
 // Câu nào nay không còn trong kho bài thì vẫn giữ nguyên đề đã ra, chỉ mất tên bài
 async function lamTiep(k) {
+  if (luotCat.nay) await luotCat.nay;
   const b = ktDo(k.id);
   return b && { ...b, hang: await Promise.all(b.hang.map(async (x) => ({ y: { id: '', ten: '', ghi_nho: [''] }, chang: { id: '', ten: '' }, ...((await timCau(x.ma).catch(() => null)) || {}), ...x }))) };
 }
 
-export async function manKt(goc, id, cach) {
+// con: lượt mở này còn là lượt mới nhất không. Đợi nạp bài xong mà em đã sang chỗ khác thì không dựng màn nữa, kẻo hai màn cùng sống
+export async function manKt(goc, id, cach, con = () => true) {
   const k = kiemTra.find((x) => x.id === id);
   if (!k) throw new Error('Không có bài kiểm tra này.');
-  if (!moKt(k) && !dangXem()) throw new Error('Bài kiểm tra này chưa mở.');
-  const veNha = () => { location.hash = '#/'; }, f = await taiChang(id), cu = await lamTiep(k);
+  if (!moKt(k) && !ktDo(id) && !cuaKt(k).buoi && !dangXem()) throw new Error('Bài kiểm tra này chưa mở.');
+  const veNha = () => { location.hash = '#/'; }, f = await taiChang(id);
+  if (luotCat.nay && con()) goc.replaceChildren(h('div.bao-loi', {}, h('p', { role: 'status' }, 'Đang cất nốt ảnh trang vở…')));
+  const cu = await lamTiep(k);
+  if (!con()) return null;
   if (!cu && !CACH[cach]) { veNha(); return null; }
-  const b = cu || await raMoi(k, f, cach);
+  const b = cu || await raMoi(k, f, cach), anh = await Promise.all(b.anh.map(async (a) => ({ k: a, s: (await anhTrongMay(a)) || '' })));      // trang nào chưa mở được thì vẫn giữ mã, đừng bỏ khỏi bài
+  if (!con()) return null;
   history.replaceState(null, '', `#/hoc/kt/${id}`);      // tải lại trang thì làm tiếp, không ra đề mới
-  const { hang } = b, vo = b.vo ? gopTuLuan(f, b.tl) : null, anh = [], tuoi = () => (b.vo ? b.them : 0);
-  for (const a of b.anh) { const s = await anhTrongMay(a); if (s) anh.push({ k: a, s }); }
-  let hetCho = false, diem = null, dangNop = false, chuDh = '', nhac = null, luc = Date.now(), moMay = 0, daBao = '', baoHet = false, choAnh = null;
+  const { hang } = b, vo = b.vo ? gopTuLuan(f, b.tl) : null, tuoi = () => (b.vo ? b.them : 0);
+  let hetCho = false, diem = null, dangNop = false, chuDh = '', nhac = null, luc = Date.now(), moMay = 0, daBao = '', baoHet = false, choAnh = null, ket = false, roi = false, anhHong = false;      // ket: máy hết chỗ, nộp chưa được;  roi: đã rời màn;  anhHong: có trang chưa cất được
   const gio = demGio(() => b.o === 'vo' && Date.now() - luc < 20 * PHUT);      // cúi xuống viết vở thì màn hình không có ai chạm, vẫn là đang học
   const giu = () => { if (diem === null) hetCho = !luuKtDo(id, { ...b, anh: anh.map((a) => a.k), hang: hang.map(({ ma, cau, nho, du, phan }) => ({ ma, cau, nho, du, phan })) }); };
 
@@ -75,7 +80,7 @@ export async function manKt(goc, id, cach) {
     if (xem) o.hien(x.dung);
     const de = deBai(saoLa(!xem ? 'nghi' : x.dung ? 'mung' : 'dong-vien'), `Phần ${p.ten.toLowerCase().replace(',', '')}, câu ${cua.indexOf(x) + 1} trên ${cua.length}`, cau);
     // Lời dặn nằm trong bóng nói của thầy, để dưới bàn phím số thì câu có hình bị khuất
-    if (!xem) de.querySelector('.bong-noi').append(...[cau.dang === 'dien' && /làm tròn/i.test(cau.de) && 'Bấm máy một lượt, chỉ làm tròn ở kết quả cuối.', cau.toi_gian && 'Nhớ viết phân số ở dạng tối giản.'].filter(Boolean).map((t) => h('p.dan-do', {}, t)));
+    if (!xem) de.querySelector('.bong-noi').append(danTron(cau), cau.toi_gian ? h('p.dan-do', {}, 'Nhớ viết phân số ở dạng tối giản.') : '');
     giua.replaceChildren(h('div.cot-cau.loai-' + cau.dang, {}, de, than,
       xem && cau.giai ? h('div.o-loi-giai', {}, h('h2', {}, 'Lời giải'), h('ol.loi-giai', {}, cau.giai.map((g) => chu('li', g)))) : null));
     chan.className = 'chan-bai' + (!xem ? '' : x.dung ? ' dung' : ' chua');
@@ -106,19 +111,22 @@ export async function manKt(goc, id, cach) {
       moMay = Date.now(); bao.textContent = 'Đang xử lý ảnh…';
       const truoc = choAnh, nay = (async () => {
         let loi = truoc ? await truoc : '';
-        for (const t of tep.slice(0, TRANG - anh.length)) try { const a = { k: `do/${id}/${Date.now()}-${anh.length}`, s: await thuAnh(t) }; if (!dangXem()) await cat(a.k, a.s); anh.push(a); giu(); } catch (x) { loi = `${x.message || 'Chưa lưu được ảnh.'} Em chụp lại nhé.`; }
+        if (!truoc) anhHong = false;
+        const cho = TRANG - anh.length;
+        if (tep.length > cho) loi = `App nhận nhiều nhất ${TRANG} trang, còn ${tep.length - cho} trang chưa lấy. Muốn đổi thì em bỏ bớt trang rồi chọn lại.`;
+        for (const t of tep.slice(0, cho)) try { anh.push(await catTrang(`do/${id}/${Date.now()}-${anh.length}`, t)); giu(); } catch (x) { anhHong = true; loi = `${x.message || 'Chưa lưu được ảnh.'} Em chụp lại nhé.`; }
         return loi;
       })();
-      choAnh = nay; const loi = await nay;
+      choAnh = luotCat.nay = nay; const loi = await nay;
       if (choAnh !== nay) return;      // còn lượt chụp sau, đợi xong rồi vẽ lại một thể
-      choAnh = null; moMay = 0;
-      if (diem === null && b.o === 'chup') { veChup(); man.querySelector('[role="status"].phu').textContent = loi; }
+      choAnh = luotCat.nay = null; moMay = 0;
+      if (diem === null && !ket && !roi && b.o === 'chup') { veChup(); man.querySelector('[role="status"].phu').textContent = loi; }
     };
     const may = h('input', { type: 'file', accept: 'image/*', capture: 'environment', hidden: true, onchange: nhan }), san = h('input', { type: 'file', accept: 'image/*', multiple: true, hidden: true, onchange: nhan });
     const chup = (o) => { moMay = Date.now(); o.click(); }, bo = (a) => { anh.splice(anh.indexOf(a), 1); xoaAnh(a.k); veChup(); };
     const them = h('figure', {}, h('button.them', { type: 'button', onclick: () => chup(may) }, hinh('anh'), `Chụp trang ${anh.length + 1}`), h('button.nut-chu', { type: 'button', onclick: () => chup(san) }, 'Chọn ảnh có sẵn'));
-    giua.replaceChildren(h('div.cot-cau', {}, h('div.hoi', {}, saoLa('mung'), h('div.bong-noi', {}, h('p.phu', {}, het ? 'Hết giờ làm bài rồi, em đặt bút xuống nhé' : 'Phần tự luận'), chu('h1.de', anh.length ? 'Đủ các trang chưa? Đủ rồi thì em nộp nhé.' : 'Em chụp hết các trang vừa làm rồi nộp.'))),
-      h('div.chup-vo', {}, h('div.cac-trang', {}, anh.map((a, i) => h('figure', {}, h('img.anh-vo', { src: a.s, alt: `Trang ${i + 1}`, onclick: () => moAnh(a.s) }), h('button.nut-tron.bo', { type: 'button', 'aria-label': `Bỏ trang ${i + 1}`, onclick: () => bo(a) }, hinh('dong')), h('figcaption', {}, `Trang ${i + 1}`))), anh.length < TRANG ? them : null), bao, may, san)));
+    giua.replaceChildren(h('div.cot-cau', {}, h('div.hoi', {}, saoLa('mung'), h('div.bong-noi', {}, h('p.phu', {}, het ? 'Hết giờ làm bài rồi, em đặt bút xuống nhé' : 'Phần tự luận'), chu('h1.de', anh.length >= TRANG ? 'Đủ sáu trang rồi, em nộp nhé.' : anh.length ? 'Đủ các trang chưa? Đủ rồi thì em nộp nhé.' : 'Em chụp hết các trang vừa làm rồi nộp.'))),
+      h('div.chup-vo', {}, bao, h('div.cac-trang', {}, anh.map((a, i) => h('figure', {}, h('img.anh-vo', { src: a.s, alt: `Trang ${i + 1}`, onclick: () => moAnh(a.s) }), h('button.nut-tron.bo', { type: 'button', 'aria-label': `Bỏ trang ${i + 1}`, onclick: () => bo(a) }, hinh('dong')), h('figcaption', {}, `Trang ${i + 1}`))), anh.length < TRANG ? them : null), may, san)));
     chan.className = 'chan-bai';
     const khong = h('button.nut-chu', { type: 'button', onclick: () => hopHoi('Không chụp được ảnh?', 'Không sao, em cứ nộp. Rồi em đưa vở cho bố mẹ xem trực tiếp nhé.', [['Chụp lại', null, true], ['Nộp không có ảnh', () => nop()]]) }, 'Không chụp được');
     veChan([het ? '' : phu('Quay lại làm tiếp', () => veVo()), anh.length ? '' : khong], anh.length ? nut('Nộp bài', () => hoiThieu(() => nop())) : '');
@@ -128,10 +136,10 @@ export async function manKt(goc, id, cach) {
 
   // Mỗi giây xem đồng hồ một lần
   function tich() {
-    if (diem !== null || dangNop) return;
-    const nay = Date.now();
-    if (nay < b.moc) b.het -= b.moc - nay;      // đồng hồ iPad bị vặn lùi thì giờ hết bài lùi theo
-    b.moc = nay;
+    if (diem !== null || dangNop || ket) return;
+    const nay = Date.now(), lui = nay < b.moc;
+    if (lui) b.het -= b.moc - nay;      // đồng hồ iPad bị vặn lùi thì giờ hết bài lùi theo
+    b.moc = nay; if (lui) giu();
     const con = conLai(b), tt = trangThai(b, tuoi());
     if (tt === 'het' && !(moMay && Date.now() - moMay < 3 * PHUT)) return void nop(true);      // đang mở máy ảnh thì đợi nốt trang ấy
     if (tt === 'chup' && (b.o !== 'chup' || (!baoHet && !choAnh))) { document.querySelectorAll('.nen-mo').forEach((e) => e.remove()); return veChup(); }
@@ -158,15 +166,28 @@ export async function manKt(goc, id, cach) {
     hoiThieu(() => nop(), () => hopHoi('Nộp bài nhé?', `Em đã làm đủ ${hang.length} câu. Nộp rồi thì không sửa được nữa.`, [['Xem lại đã', null, true], ['Nộp bài', () => nop()]]));
   }
 
+  // Máy hết chỗ, chưa lưu được bài nộp: bài vẫn mở nguyên ở đây, đợi bố mẹ dọn máy rồi nộp lại
+  function veKet(tuDong, loiKhac) {
+    const lan = ket; ket = true;
+    giua.replaceChildren(h('div.cot-cau', {}, h('div.hoi', {}, saoLa('dong-vien'), h('div.bong-noi', {}, h('p.phu', {}, 'Bài chưa nộp được'), h('h1.de', {}, loiKhac ? 'App gặp trục trặc nên chưa lưu được bài.' : 'Máy hết chỗ nên chưa lưu được bài.'),
+      h('p', {}, h('b', {}, 'Em đừng tắt app. '), 'Bài em làm vẫn còn đây, em gọi bố mẹ giúp nhé.'))),
+      loiKhac ? h('p', {}, 'Em chờ một lát rồi bấm Nộp lại.') : h('p', {}, h('b', {}, 'Bố mẹ giúp con: '), 'để nguyên app này, về màn hình chính, xoá bớt ảnh, video hay app không dùng trên iPad. Rồi quay lại đây bấm Nộp lại.'), h('p.phu', { role: 'status' }, lan ? `Vừa thử nộp lại lúc ${new Date().toLocaleTimeString('vi-VN')}, ${loiKhac ? 'vẫn chưa được' : 'máy vẫn chưa đủ chỗ'}.` : '')));
+    chan.className = 'chan-bai'; chan.replaceChildren(h('div.hang-chan', {}, hetCho ? '' : phu('Trang Phụ huynh', () => { location.hash = '#/phu-huynh/cai-dat'; }), h('span.day'), nut('Nộp lại', () => nop(tuDong))));
+    man.className = 'lam-bai lam-kt viet-vo'; man.replaceChildren(h('header.dau-bai', {}, h('b', {}, k.ten)), giua, chan);
+  }
   async function nop(tuDong = false) {
     if (dangNop || diem !== null) return;
     dangNop = true;
-    if (choAnh && (await choAnh) && !tuDong) { dangNop = false; return; }      // đang xử lý ảnh thì đợi; trang nào hỏng thì để em chụp lại đã
+    // Đang xử lý ảnh thì đợi, kể cả lượt chọn thêm lúc đang đợi. Trang nào hỏng thì để em chụp lại đã; em rời màn rồi thì thôi, bài dở còn đó
+    let loiAnh = '';
+    while (choAnh) loiAnh = await choAnh;
+    if (roi || (loiAnh && !tuDong)) { dangNop = false; return; }
+    if (b.so && b.so === cuaKt(k).so) return veNha();      // đề này đã nộp rồi
     document.querySelectorAll('.nen-mo').forEach((e) => e.remove());
     // Bố mẹ mở sớm thì đề có câu của chặng chưa học: chấm điểm bình thường nhưng không đưa vào lịch ôn
     const chuaHoc = nuiCuaKt(k).filter(chuaQua), daHoc = (x) => (x.chang.id === id ? !chuaHoc.length : !chuaHoc.some((m) => (m.thi && m.thi.id === x.chang.id) || m.chang.some((c) => c.id === x.chang.id && !tinhTrang(c.id).sao)));
     const metDau = kho().met, truoc = cuaKt(k);
-    // Chấm và ghi kết quả một mạch, cùng lúc bỏ bài dở, nên tắt app giữa chừng cũng không nộp hai lần
+    // Chấm và ghi kết quả một mạch, lưu một lần (gomLuu), nên tắt app giữa chừng hay máy hết chỗ cũng không cộng hai lần
     const ghi = () => {
       const nay = homNay(), kt = { ...truoc, ds: truoc.ds || [] };
       for (const x of hang) {
@@ -184,21 +205,21 @@ export async function manKt(goc, id, cach) {
         kt.vua = { diem: diem.diem, ct };
       }
       if (b.cach === 'hai') kt.buoi = kt.ds[kt.ds.length - 1].ngay; else if (vo) delete kt.buoi;
-      nay.luot++; kho().kt[id] = kt; boKtDo(id); luu();
+      kt.so = b.so; nay.luot++; kho().kt[id] = kt;
     };
-    let matAnh = false;
-    try {
-      const nopBai = (ds) => nopVo({ y: `${id}/tl`, de: b.tl }, ds, ghi);
-      if (vo) try { await nopBai(anh.map((a) => a.s)); } catch (e) { if (!tuDong) throw e; matAnh = true; await nopBai([]); } else ghi();
-    } catch (e) { dangNop = false; const o = man.querySelector('.chup-vo .phu'); if (o) o.textContent = 'Máy chưa lưu được ảnh. Em thử nộp lại, hoặc bỏ bớt trang rồi nộp.'; return; }
-    maTrongMay().then((ds) => ds.filter((a) => String(a).startsWith(`do/${id}/`)).forEach(xoaAnh), () => {}); clearInterval(nhip); gio.dung();
+    let duoc = true, loi = HET_CHO;
+    try { if (vo) await nopVo({ y: `${id}/tl`, de: b.tl }, anh.map((a) => a.k), { id, ghi }); else duoc = gomLuu(ghi, id); } catch (e) { duoc = false; loi = e.message; }
+    if (!duoc) { diem = null; dangNop = false; giu(); return veKet(tuDong, loi !== HET_CHO); }
+    // Dọn ảnh nháp đã bỏ, chừa các trang của những bài đã nộp
+    const giuLai = new Set(kho().viet.bai.flatMap((x) => x.khoa || []));
+    if (!dangXem()) maTrongMay().then((ds) => ds.filter((a) => String(a).startsWith(`do/${id}/`) && !giuLai.has(a)).forEach(xoaAnh), () => {}); clearInterval(nhip); gio.dung();
     if (diem) { gocKt.replaceChildren(); dh.className = 'dong-ho'; dh.replaceChildren(`${chuDiem(diem.diem)} điểm`); }
-    manDiem(goc, k, f, { metDau, truoc, vua: diem ? kho().kt[id].vua : null, vo: !!vo, tuDong, matAnh, xemLai: diem ? () => { goc.replaceChildren(man); mo(Math.max(0, hang.findIndex((x) => !x.dung))); } : null });
+    manDiem(goc, k, f, { metDau, truoc, vua: diem ? kho().kt[id].vua : null, vo: !!vo, tuDong, matTrang: tuDong && anhHong, xemLai: diem ? () => { goc.replaceChildren(man); mo(Math.max(0, hang.findIndex((x) => !x.dung))); } : null });
   }
 
   goc.replaceChildren(man);
   const nhip = setInterval(tich, 1000), hien = () => { if (!document.hidden) tich(); };
   document.addEventListener('visibilitychange', hien);
   if (b.o === 'vo') veVo(); else if (b.o === 'chup') veChup(); else mo(b.vt);
-  return { dung() { clearInterval(nhip); document.removeEventListener('visibilitychange', hien); gio.dung(); document.querySelectorAll('.nen-mo').forEach((e) => e.remove()); } };
+  return { dung() { roi = true; giu(); clearInterval(nhip); document.removeEventListener('visibilitychange', hien); gio.dung(); document.querySelectorAll('.nen-mo').forEach((e) => e.remove()); } };
 }

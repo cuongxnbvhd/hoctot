@@ -30,10 +30,11 @@ function moTuLuan(b, { kt, viet }, nx) {
     h('header', {}, h('div', {}, h('p.phu', {}, kt.ten), h('h2', {}, `Tự luận: ${chuDiem(nx.diem)} điểm`)), h('button.nut-tron', { type: 'button', 'aria-label': 'Đóng', onclick: dong }, hinh('dong'))),
     nx.loi ? h('p.loi-nx', {}, nx.loi) : null, anh,
     viet.bai.map((x, i) => h('div.mot-bai', {}, h('h3', {}, `${x.ten}: ${chuDiem(tung[i])} trên ${chuDiem(x.diem)} điểm`), h('div.de-toan', {}, x.de.doc.split('\n').map((d) => chu('p', d))),
-      h('ul.cac-nx', {}, viet.muc.map((m, j) => m.bai === i && mucNx(m, nx.dat[j]))), baiGiai(x)))));
+      h('ul.cac-nx', {}, viet.muc.map((m, j) => m.bai === i && mucNx(m, nx.dat[j], true))), baiGiai(x)))));
   document.body.append(nen); hienAnh(b, anh);
 }
-const mucNx = (m, d) => h('li' + (d === true ? '.dat' : ''), {}, hinh(d === true ? 'tich' : 'but'), h('span', {}, h('b', {}, `${m.ten}: `), d === true ? 'được rồi' : `${d ? 'được một nửa, ' : ''}${m.sua_ngan}`));
+// kt: bài kiểm tra ghi thành câu trọn, không thì việc phải sửa nghe như lời khen
+const mucNx = (m, d, kt) => h('li' + (d === true ? '.dat' : ''), {}, hinh(d === true ? 'tich' : 'but'), h('span', {}, h('b', {}, `${m.ten}: `), d === true ? 'được rồi' : kt ? `${d ? 'được một nửa' : 'chưa được'}. Em cần ${m.sua_ngan}.` : `${d ? 'được một nửa, ' : ''}${m.sua_ngan}`));
 async function hienAnh(b, cho) {
   const cac = (await Promise.all(Array.from({ length: soTrang(b) }, (_, i) => layAnh(b, i).catch(() => null)))).filter(Boolean);
   if (cac.length) cho.replaceWith(h('div.cac-nho', {}, cac.map((a) => h('button.anh-nho', { type: 'button', 'aria-label': 'Xem trang vở', onclick: () => moAnh(a) }, h('img', { src: a, alt: '' })))));

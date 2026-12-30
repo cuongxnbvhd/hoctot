@@ -1,6 +1,6 @@
 // VIẾT VÀO VỞ: em viết, chụp (ảnh giả), nộp trên iPad giả; bố mẹ chấm trên điện thoại; nhận xét về lại iPad, chữ sai vào lịch ôn.
 // Kèm: bố mẹ bảo viết lại cả bài, app bị tắt lúc chụp, mất mạng, không chụp được, chấm ngay trên iPad, bố mẹ làm thử, đo tràn mọi bước ở ba cỡ màn. Dùng kho giả.
-// Phần dai: bài nhiều đoạn (chọn ý, dàn ý, viết từng đoạn, để mai viết tiếp, nhiều trang ảnh, chấm điểm thang 4).
+// Phần dai: ảnh đang xử lý mà bấm nộp, thoát, vào lại; kho ảnh lỗi; bài nhiều đoạn (chọn ý, dàn ý, viết từng đoạn, để mai viết tiếp, nhiều trang ảnh, chấm điểm thang 4).
 // Phần toan: bài giải Toán (xem bài mẫu, giải, dò lại, chụp, chấm từng bước, làm lại cả bài).
 //   node cong-cu/thu/viet.mjs [chinh | dai | toan | tran]
 import { cacChang, phieu, W } from './dk.mjs';
@@ -126,6 +126,31 @@ async function baiDai() {
   for (const m of [ip, dt]) dung(`${m.ten}: không lỗi JS`, !m.loi.length, m.loi.slice(0, 2).join(' || '));
 }
 
+// Ảnh trang vở còn đang xử lý mà bấm Nộp, thoát ra, vào lại ngay; kho ảnh lỗi một lúc; một ảnh hỏng không chặn các bài khác
+async function anhDangLam() {
+  const m = await c.may('iPad ảnh', 1024, 768, url), anhDo = () => kho(m, 'viet.do.anh'), soBai = () => kho(m, 'viet.bai.length'), veNha = async () => { await m.js(`location.hash='#/'`); await m.doi(`!!document.querySelector('.ban-do')`); };
+  const soAnh = (n) => m.doi(`document.querySelectorAll('.cac-trang img').length===${n}`, 15000), xong = () => m.doi(`document.body.innerText.includes('Em viết xong bài rồi')`, 15000), vao = () => m.js(`location.hash='#/hoc/y/vb5/a'`);
+  // Máy chậm: ảnh nào cũng mất hơn một giây mới mở xong
+  const cham = () => m.js(`const I=window.Image,s=Object.getOwnPropertyDescriptor(HTMLImageElement.prototype,'src');window.Image=function(){const i=new I();Object.defineProperty(i,'src',{set(v){setTimeout(()=>s.set.call(i,v),1200)},get(){return s.get.call(i)}});return i}`);
+  const chup = (roi = '') => m.js(`const c=document.createElement('canvas');c.width=900;c.height=1200;c.getContext('2d').fillText('vở',90,90);const b=await new Promise(r=>c.toBlob(r,'image/jpeg',.9)),t=new DataTransfer();t.items.add(new File([b],'vo.jpg',{type:'image/jpeg'}));const i=document.querySelector('.chup-vo input');i.files=t.files;i.dispatchEvent(new Event('change',{bubbles:true}));const nut=(s)=>[...document.querySelectorAll('button')].filter(x=>x.textContent===s).at(-1).click();${roi}`);
+  const moi = async () => { await veNha(); await m.js(`const K=await import('/app/kho.js'),v=K.kho().viet;v.do={y:'vb5/a',buoc:'chup',soat:[],soatXong:true,de:0,phe:0,li:[0,1],anh:[],kq:{dung:3,cau:3,metDau:0,sai:[]}};delete (v.gac||{})['vb5/a'];K.luu()`); await vao(); await m.doi(`!!document.querySelector('.chup-vo')`); };
+  await m.mo(); await m.kho({ tieng: false, ma: MA }); await m.mo(); await cham();
+  await moi(); await chup(); dung('ảnh chậm: chụp được trang 1', await soAnh(1)); const met = await kho(m, 'met'); await chup(`nut('Nộp bài')`); dung('bấm Nộp lúc trang 2 còn đang xử lý: đợi rồi nộp đủ hai trang', (await xong()) && (await soBai()) === 1 && (await kho(m, 'viet.bai[0].anh')) === 2);
+  await W(1500); dung('nộp xong thì màn kết quả đứng yên, cộng 20 m một lần', (await xong()) && !(await m.js(`return !!document.querySelector('.viet-vo')`)) && (await kho(m, 'met')) === met + 20);
+  await moi(); await chup(`nut('Không chụp được');nut('Nộp không có ảnh')`); dung('nộp không ảnh lúc ảnh sắp xong: nộp kèm ảnh ấy', (await xong()) && (await kho(m, 'viet.bai[1].anh')) === 1);
+  await moi(); await chup(`nut('Không chụp được')`); await soAnh(1); await m.js(`document.querySelectorAll('.nen-mo').forEach(e=>e.remove())`); await chup(`location.hash='#/'`); await W(2500); dung('thoát lúc ảnh đang xử lý: đứng yên ở bản đồ, bài dở đủ hai trang', (await m.js(`return !!document.querySelector('.ban-do')&&!document.querySelector('.viet-vo')`)) && (await anhDo()).length === 2, await anhDo());
+  await vao(); await soAnh(2); await chup(`location.hash='#/'`); await m.doi(`!!document.querySelector('.ban-do')`); await vao(); dung('vào lại ngay: đợi cất nốt ảnh', await m.doi(`/Đang cất nốt ảnh/.test(document.body.innerText)`)); dung('vào lại ngay: thấy đủ ba trang', await soAnh(3)); await chup(); await soAnh(4); dung('chụp thêm thì bài dở nhớ đủ bốn trang', (await anhDo()).length === 4, await anhDo());
+  // Kho ảnh lỗi lúc mở lại
+  await veNha(); await m.js(`window.doc0=IDBObjectStore.prototype.get;IDBObjectStore.prototype.get=()=>{throw new DOMException('lỗi','UnknownError')}`); await vao(); dung('kho ảnh lỗi: vẫn đủ bốn trang, có lời báo', (await soAnh(4)) && /chưa mở ra được/.test(await m.chu()) && (await m.js(`return document.querySelector('.chup-vo [role="status"]').getBoundingClientRect().bottom<document.querySelector('.chan-bai').getBoundingClientRect().top`))); await m.chup('viet-20-kho-anh-loi.png'); await tran(m, 'kho ảnh lỗi');
+  await chup(); await soAnh(5); dung('kho ảnh lỗi mà chụp thêm: không quên trang cũ', (await anhDo()).length === 5, await anhDo()); const n = await soBai(); await m.nut('Nộp bài'); dung('kho ảnh còn lỗi thì chưa nộp, nói rõ trang nào', (await m.doi(`/chưa mở được ảnh trang 1/.test(document.body.innerText)`)) && (await soBai()) === n);
+  await m.js(`IDBObjectStore.prototype.get=window.doc0`); await m.nut('Nộp bài'); dung('kho ảnh lành lại thì nộp đủ năm trang', (await xong()) && (await kho(m, 'viet.bai[2].anh')) === 5); dung('trang nào cũng có ảnh thật', await m.js(`const b=(await import('/app/kho.js')).kho().viet.bai[2],V=await import('/app/bai-viet.js');for(let i=0;i<5;i++)if(!/^data:image/.test(await V.anhTrongMay(i?b.id+'-'+i:b.id)))return false;return true`));
+  // Bài đầu có một ảnh đọc mãi không được: hai bài sau vẫn gửi, bài đầu còn nợ
+  const ids = await kho(m, 'viet.bai.map(b=>b.id)'), len = (i) => [...K.docs.keys()].filter((k) => k.startsWith('bai:') && k.includes(ids[i])).length; await m.js(`IDBObjectStore.prototype.get=function(k){if(k==='${ids[0]}')throw new DOMException('hỏng','UnknownError');return window.doc0.call(this,k)}`);
+  await vaoPH(m, 'cai-dat'); await dangNhap(m, 'Bật xem từ xa'); await m.doi(`document.body.innerText.includes('vừa xong')`); await m.js(`await (await import('/app/bai-viet.js')).guiBai()`); await W(2500); dung('một ảnh hỏng: các bài sau vẫn gửi đủ, bài hỏng còn nợ', len(0) === 0 && len(1) === 1 && len(2) === 5 && !(await kho(m, 'viet.bai[0].gui')) && (await kho(m, 'viet.bai[2].gui')) === true, [0, 1, 2].map(len));
+  await m.js(`IDBObjectStore.prototype.get=window.doc0;await (await import('/app/bai-viet.js')).guiBai()`); await W(1500); dung('ảnh đọc lại được thì gửi nốt bài còn nợ', len(0) === 2 && (await kho(m, 'viet.bai[0].gui')) === true, len(0));
+  dung('ảnh đang xử lý: không lỗi JS', !m.loi.length, m.loi.slice(0, 2).join(' || '));
+}
+
 // Bài giải Toán: app tự đưa đề ít gặp nhất, lần sau là đề khác; chấm từng bước theo thang điểm của bài, không hỏi chữ viết
 async function baiToan() {
   const ip = await c.may('iPad toán', 1024, 768, url), nd = coViet.find((x) => x.y.some((y) => y.viet && y.viet.toan)), y = nd.y.find((x) => x.viet), v = y.viet, tong = v.muc.reduce((x, m) => x + m.diem, 0), so = (x) => x.toLocaleString('vi-VN');
@@ -179,6 +204,6 @@ async function doTran([rong, cao]) {
 const phan = process.argv[2];      // 'chinh', 'dai', 'toan' hoặc 'tran': chỉ chạy một phần, để mở hai lệnh cùng lúc
 const chay = (v) => v().catch((e) => p.hong('dừng giữa chừng: ' + e.message));
 // Ba phần đầu chung một kho giả và có lúc giả mất mạng, nên phải chạy lần lượt, xong phần nào dọn kho phần ấy
-const hai = async () => { if (!phan || phan === 'dai') await chay(baiDai); K.docs.clear(); if (!phan || phan === 'toan') await chay(baiToan); K.docs.clear(); if (!phan || phan === 'chinh') await chay(chinh); };
+const hai = async () => { if (!phan || phan === 'dai') { await chay(baiDai); K.docs.clear(); await chay(anhDangLam); } K.docs.clear(); if (!phan || phan === 'toan') await chay(baiToan); K.docs.clear(); if (!phan || phan === 'chinh') await chay(chinh); };
 await Promise.all([hai(), ...(!phan || phan === 'tran' ? [[768, 1024], [390, 844], [1024, 768]].map((o) => chay(() => doTran(o))) : [])]);
 await dong(); p.xong('Viết vào vở'); process.exit();

@@ -1,12 +1,13 @@
 // BÀI VIẾT TAY: danh sách bài em đã nộp, ảnh trang vở, nhận xét của bố mẹ, gửi ảnh đi và lấy nhận xét về.
-//   kho().viet.bai: [{ id, y: "cd1/a", luc, de, phe, li, anh: số trang, gui: đã gửi đủ ảnh, nx: nhận xét, xem: "sau" | "xong" }]
+//   kho().viet.bai: [{ id, y: "cd1/a", luc, de, phe, li, anh: số trang, gui: đã gửi đủ ảnh, khoa: mã ảnh cất sẵn (bài kiểm tra), nx: nhận xét, xem: "sau" | "xong" }]
 //   nx.lai: bố mẹ bảo viết lại cả bài. Bài viết lại là một bài mới, có lai: mã bài cũ
 //   kho().viet.do:  bài đang viết dở (xem man-hinh/viet-vo.js);  viet.gac: { mã ý: bài dở để lại lúc em sang viết bài khác }
 //   Bài dài có điểm thì nx.dat là true, 0.5 (một nửa) hoặc false theo từng mục
 // Ảnh nặng nên để riêng trong IndexedDB, không nằm chung với tiến độ.
-import { dangXem, kho, luu, homNay, ngayISO } from './kho.js';
+import { dangXem, gomLuu, kho, luu, homNay, ngayISO } from './kho.js';
 import { docTep, docNhieu, ghiTep, taiKhoan } from './dong-bo.js';
 
+export const HET_CHO = 'Máy hết chỗ.';
 export const MET_VIET = { nop: 20, sua: 10 };
 const KHOA_CHAM = 'hoctot.cham';
 let cham = {};             // máy bố mẹ: nhận xét đã gửi mà máy của con chưa kịp nhận
@@ -21,7 +22,16 @@ async function trongKhoAnh(kieu, lam) {
 export const cat = (id, anh) => trongKhoAnh('readwrite', (k) => k.put(anh, id));
 export const xoaAnh = (id) => trongKhoAnh('readwrite', (k) => (id ? k.delete(id) : k.clear())).catch(() => {});
 export const maTrongMay = () => trongKhoAnh('readonly', (k) => k.getAllKeys());
-export const anhTrongMay = (id) => trongKhoAnh('readonly', (k) => k.get(id)).catch(() => null);
+export const docAnh = (id) => trongKhoAnh('readonly', (k) => k.get(id));
+export const anhTrongMay = (id) => docAnh(id).catch(() => null);
+// Lượt cất ảnh chưa xong, hai màn chụp dùng chung. Em rời màn rồi vào lại thì màn mới đợi lượt ấy đã, khỏi rơi trang
+export const luotCat = { nay: null };
+// Một trang vừa chụp: thu nhỏ rồi cất ngay vào máy, vì iPad có thể tắt app lúc mở máy ảnh
+export async function catTrang(k, tep) {
+  const a = { k, s: await thuAnh(tep) };
+  if (!dangXem()) await cat(a.k, a.s).catch(() => { throw new Error('Máy chưa cất được ảnh.'); });
+  return a;
+}
 
 // Thu ảnh lại cho vừa một tệp của kho gia đình (dưới 1 MB) mà chữ vẫn đọc được
 const TOI_DA = 700000;
@@ -44,6 +54,7 @@ export async function thuAnh(file) {
 // Trang đầu mang mã của bài, các trang sau thêm số. Bài nộp từ bản cũ ghi anh: true, tức là một trang
 export const soTrang = (b) => Number(b.anh || 0);
 const maTrang = (b, i) => (i ? `${b.id}-${i}` : b.id);
+const maAnh = (b, i) => (b.khoa && b.khoa[i]) || maTrang(b, i);      // ảnh trang ấy cất trong máy dưới mã nào
 export const khoaDo = (d) => (d && (d.anh === true ? ['do'] : d.anh)) || [];      // ảnh của bài đang viết dở
 // Điểm của bài dài, null nếu bài không chấm điểm
 export const diemBai = (viet, dat) => (viet.muc[0].diem ? viet.muc.reduce((x, m, i) => x + m.diem * Number(dat[i] || 0), 0) : null);
@@ -52,27 +63,32 @@ export const nhanXet = (b) => b.nx || cham[b.id] || null;
 export const baiCua = (y) => kho().viet.bai.filter((b) => b.y === y).reverse();
 export const baiCho = () => kho().viet.bai.filter((b) => !nhanXet(b));
 
-// Nộp bài: cất ảnh xong mới tính là đã nộp. Bố mẹ làm thử thì không cất, không gửi
-// rieng: phần tự luận của bài kiểm tra, không đụng bài đang viết dở; việc trong ấy được ghi vào kho cùng một lúc với bài nộp
-export async function nop(b, anh, rieng) {
+// Nộp bài: cất ảnh xong mới tính là đã nộp, máy hết chỗ thì báo lỗi và mọi thứ còn như chưa nộp. Bố mẹ làm thử thì không cất, không gửi
+// kt: phần tự luận của bài kiểm tra { id, ghi }. Trang vở đã cất từ lúc chụp nên anh là mã các trang ấy, không chép thêm bản nữa; không đụng bài đang viết dở; việc trong ghi được lưu cùng một lúc với bài nộp
+export async function nop(b, anh, kt) {
   b.id = Date.now().toString(36) + Math.random().toString(36).slice(2, 6); b.luc = new Date().toISOString(); b.anh = anh.length;
-  if (!dangXem()) { try { for (const [i, a] of anh.entries()) await cat(maTrang(b, i), a); } catch (e) { anh.forEach((a, i) => xoaAnh(maTrang(b, i))); throw e; } if (!rieng) khoaDo(kho().viet.do).forEach(xoaAnh); }
-  kho().viet.bai.push(b);
-  if (rieng) rieng(); else { kho().viet.do = null; if (kho().viet.gac) delete kho().viet.gac[b.y]; }
-  const cu = b.lai && kho().viet.bai.find((x) => x.id === b.lai), met = cu ? MET_VIET.sua : MET_VIET.nop;      // viết lại thì tính như sửa bài
-  if (cu) cu.xem = 'xong';
-  kho().met += met; homNay().met += met; luu();
+  const dang = kho().viet.do, nhap = kt || dangXem() ? [] : khoaDo(dang), boAnh = () => { if (!kt && !dangXem()) anh.forEach((a, i) => xoaAnh(maTrang(b, i))); };
+  if (kt) b.khoa = anh; else if (!dangXem()) try { for (const [i, a] of anh.entries()) await cat(maTrang(b, i), a); } catch (e) { boAnh(); throw e; }
+  const duoc = gomLuu(() => {
+    kho().viet.bai.push(b);
+    if (kt) kt.ghi(); else { kho().viet.do = null; if (kho().viet.gac) delete kho().viet.gac[b.y]; }
+    const cu = b.lai && kho().viet.bai.find((x) => x.id === b.lai), met = cu ? MET_VIET.sua : MET_VIET.nop;      // viết lại thì tính như sửa bài
+    if (cu) cu.xem = 'xong';
+    kho().met += met; homNay().met += met;
+  }, kt && kt.id);
+  if (!duoc) { b.anh = 0; boAnh(); if (!kt) kho().viet.do = dang; throw new Error(HET_CHO); }
+  nhap.forEach(xoaAnh);
   guiBai();
 }
 
 let dangGui = false;
-// Máy của con: gửi những ảnh còn nợ
+// Máy của con: gửi những ảnh còn nợ. Bài nào có ảnh chưa đọc được thì để nợ, gửi bài kế đã
 export async function guiBai() {
   if (dangGui || !taiKhoan() || taiKhoan().vai !== 'hoc' || taiKhoan().cho) return;
   dangGui = true;
   try {
-    for (const b of kho().viet.bai) if (b.anh && !b.gui && !b.nx) {
-      for (let i = b.daGui || 0; i < soTrang(b); i++) { const a = await anhTrongMay(maTrang(b, i)); if (a) await ghiTep('bai', maTrang(b, i), a); b.daGui = i + 1; luu(); }
+    bai: for (const b of kho().viet.bai) if (b.anh && !b.gui && !b.nx) {
+      for (let i = b.daGui || 0; i < soTrang(b); i++) { const a = await docAnh(maAnh(b, i)).catch(() => false); if (a === false) continue bai; if (a) await ghiTep('bai', maTrang(b, i), a); b.daGui = i + 1; luu(); }
       b.gui = true; delete b.daGui; luu();
     }
   } catch (e) { /* mất mạng thì lần sau gửi tiếp */ } finally { dangGui = false; }
@@ -104,7 +120,7 @@ export async function guiNhanXet(b, nx) {
   await ghiTep('cham', b.id, JSON.stringify(nx));
   cham[b.id] = nx; giuCham();
 }
-export async function layAnh(b, i = 0) { return i < soTrang(b) ? (await anhTrongMay(maTrang(b, i))) || (taiKhoan() ? docTep('bai', maTrang(b, i)) : null) : null; }
+export async function layAnh(b, i = 0) { return i < soTrang(b) ? (await anhTrongMay(maAnh(b, i))) || (taiKhoan() ? docTep('bai', maTrang(b, i)) : null) : null; }
 // Bố mẹ bảo viết lại: mở bài mới, vẫn đề cũ, chọn lại ý từ đầu
 export function vietLai(b) { b.xem = 'sau'; kho().viet.do = { y: b.y, buoc: 'chon', de: b.de, lai: b.id, soat: [], kq: { metDau: kho().met, dung: 0, cau: 0, sai: [] } }; luu(); }
 export function suaXong(b) { b.xem = 'xong'; kho().met += MET_VIET.sua; homNay().met += MET_VIET.sua; luu(); }

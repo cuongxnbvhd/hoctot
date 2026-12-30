@@ -76,6 +76,8 @@ export async function chonCau({ loai, nd, y }) {
 }
 
 // Đề bài trong bóng nói của sao la
+// Dặn thêm ở câu tính bằng máy tính cầm tay (lớp 9) của bài thi, bài kiểm tra: chấm một lần nên làm tròn sớm là mất điểm oan
+export const danTron = (cau) => (cau.dang === 'dien' && /làm tròn/i.test(cau.de) ? h('p.dan-do', {}, 'Bấm máy một lượt, chỉ làm tròn ở kết quả cuối.') : '');
 export const deBai = (ban, dong, cau) => h('div.hoi', {}, ban, h('div.bong-noi', {}, h('p.phu', {}, dong), chu('h1.de', cau.de), cau.hinh ? h('div.hinh-de', {}, veHinh(cau.hinh)) : null));
 
 export async function manHoc(goc, { loai, idChang, idY }) {

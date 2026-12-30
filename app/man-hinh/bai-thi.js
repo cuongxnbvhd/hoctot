@@ -2,11 +2,11 @@
 // bỏ qua hay quay lại câu nào cũng được. Nộp bài rồi mới chấm điểm và xem lời giải.
 import { h, chu, hinh, hopHoi } from '../dom.js';
 import { saoLa } from '../nhan-vat.js';
-import { baiDo, boBaiDo, dangXem, homNay, kho, luu, luuBaiDo, ngayISO } from '../kho.js';
+import { baiDo, dangXem, gomLuu, homNay, kho, luuBaiDo, ngayISO } from '../kho.js';
 import { chuDiem, diemThi, mach, taiChang, timCau } from '../hoc-lieu.js';
 import { taoCau, tron } from '../tao-cau.js';
 import { demGio, ghiCau, lanGap } from '../lich-on.js';
-import { MET, cauCua, deBai, deDenKho, layTheoKhung, napTieng } from './luot-hoc.js';
+import { MET, cauCua, danTron, deBai, deDenKho, layTheoKhung, napTieng } from './luot-hoc.js';
 import { dungMau } from '../giong-noi.js';
 import { khungNghe } from '../nghe.js';
 import { kemBai, veBai } from './bai-doc.js';
@@ -99,6 +99,7 @@ export async function manThi(goc, idMach) {
       xem && cau.giai ? h('div.o-loi-giai', {}, h('h2', {}, 'Lời giải'), h('ol.loi-giai', {}, cau.giai.map((g) => chu('li', g)))) : null));
     man.className = 'lam-bai' + (bai ? ' co-bai' : '');
     man.replaceChildren(dau, kemBai(bai, giua), chan);
+    if (!xem && m.chang[0].lop > 8) giua.querySelector('.bong-noi').append(danTron(cau));
     if (bai && xem) bai.sang(cau.doc);
     giua.scrollTop = 0;
     chan.className = 'chan-bai' + (!xem ? '' : x.dung ? ' dung' : ' chua');
@@ -121,16 +122,22 @@ export async function manThi(goc, idMach) {
 
   function nop() {
     const metDau = kho().met, truoc = diemThi(m) || { cao: 0, ds: [] };
-    for (const x of hang) {
-      const r = x.du ? DANG[x.cau.dang].ve(h('div'), x.cau, () => {}, x.nho).cham() : { dung: false };
-      x.dung = r.dung; x.vi = r.dung || !x.du ? '' : saiO(x, r);
-      ghiCau(x.ma, x.dung);
-    }
-    const dung = hang.filter((x) => x.dung).length, met = dung * MET.ngay, nay = homNay();
-    diem = (dung * 10) / n;
-    kho().met += met; nay.met += met; nay.luot++;
-    kho().thi[m.id] = { cao: Math.max(truoc.cao, diem), ds: [...truoc.ds, { ngay: ngayISO(), diem }].slice(-20) };
-    luu(); boBaiDo(); gio.dung();
+    let dung = 0;
+    // Chấm và ghi một mạch, lưu chắc rồi mới bỏ bài dở. Máy hết chỗ thì mọi thứ như chưa nộp
+    const duoc = gomLuu(() => {
+      for (const x of hang) {
+        const r = x.du ? DANG[x.cau.dang].ve(h('div'), x.cau, () => {}, x.nho).cham() : { dung: false };
+        x.dung = r.dung; x.vi = r.dung || !x.du ? '' : saiO(x, r);
+        ghiCau(x.ma, x.dung);
+      }
+      dung = hang.filter((x) => x.dung).length;
+      const met = dung * MET.ngay, nay = homNay();
+      diem = (dung * 10) / n;
+      kho().met += met; nay.met += met; nay.luot++;
+      kho().thi[m.id] = { cao: Math.max(truoc.cao, diem), ds: [...truoc.ds, { ngay: ngayISO(), diem }].slice(-20) };
+    }, true);
+    if (!duoc) { diem = null; giu(); return hopHoi('Máy hết chỗ nên chưa lưu được bài', 'Em đừng tắt app. Bài em làm vẫn còn đây, em gọi bố mẹ xoá bớt ảnh, video trên iPad rồi bấm Nộp lại nhé.', [['Đóng', null, true], ['Nộp lại', nop]]); }
+    gio.dung();
     phai.replaceChildren(h('span.met', {}, `${chuDiem(diem)} điểm`));
     // Sai nhiều ở chặng nào thì nhắc chặng ấy trước
     const sai = new Map();

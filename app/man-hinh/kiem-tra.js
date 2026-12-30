@@ -41,7 +41,7 @@ export async function manKt(goc, id, cach) {
   history.replaceState(null, '', `#/hoc/kt/${id}`);      // tải lại trang thì làm tiếp, không ra đề mới
   const { hang } = b, vo = b.vo ? gopTuLuan(f, b.tl) : null, anh = [], tuoi = () => (b.vo ? b.them : 0);
   for (const a of b.anh) { const s = await anhTrongMay(a); if (s) anh.push({ k: a, s }); }
-  let hetCho = false, diem = null, dangNop = false, chuDh = '', nhac = null, luc = Date.now(), moMay = 0, daBao = '';
+  let hetCho = false, diem = null, dangNop = false, chuDh = '', nhac = null, luc = Date.now(), moMay = 0, daBao = '', baoHet = false, choAnh = null;
   const gio = demGio(() => b.o === 'vo' && Date.now() - luc < 20 * PHUT);      // cúi xuống viết vở thì màn hình không có ai chạm, vẫn là đang học
   const giu = () => { if (diem === null) hetCho = !luuKtDo(id, { ...b, anh: anh.map((a) => a.k), hang: hang.map(({ ma, cau, nho, du, phan }) => ({ ma, cau, nho, du, phan })) }); };
 
@@ -73,15 +73,15 @@ export async function manKt(goc, id, cach) {
     const o = DANG[cau.dang].ve(than, xem ? cau : { ...cau, thi: true }, () => { x.nho = o.lay(); x.du = o.san(); veDau(); giu(); }, x.nho);
     x.nho = o.lay();        // nhớ luôn chỗ của từng ô, quay lại thì ô nào vẫn ở chỗ ấy
     if (xem) o.hien(x.dung);
-    giua.replaceChildren(h('div.cot-cau.loai-' + cau.dang, {},
-      deBai(saoLa(!xem ? 'nghi' : x.dung ? 'mung' : 'dong-vien'), `Phần ${p.ten.toLowerCase().replace(',', '')}, câu ${cua.indexOf(x) + 1} trên ${cua.length}`, cau), than,
-      !xem && cau.dang === 'dien' && /làm tròn/i.test(cau.de) ? h('p.dan-do', {}, 'Bấm máy một lượt, chỉ làm tròn ở kết quả cuối.') : null,
-      !xem && cau.toi_gian ? h('p.dan-do', {}, 'Nhớ viết phân số ở dạng tối giản.') : null,
+    const de = deBai(saoLa(!xem ? 'nghi' : x.dung ? 'mung' : 'dong-vien'), `Phần ${p.ten.toLowerCase().replace(',', '')}, câu ${cua.indexOf(x) + 1} trên ${cua.length}`, cau);
+    // Lời dặn nằm trong bóng nói của thầy, để dưới bàn phím số thì câu có hình bị khuất
+    if (!xem) de.querySelector('.bong-noi').append(...[cau.dang === 'dien' && /làm tròn/i.test(cau.de) && 'Bấm máy một lượt, chỉ làm tròn ở kết quả cuối.', cau.toi_gian && 'Nhớ viết phân số ở dạng tối giản.'].filter(Boolean).map((t) => h('p.dan-do', {}, t)));
+    giua.replaceChildren(h('div.cot-cau.loai-' + cau.dang, {}, de, than,
       xem && cau.giai ? h('div.o-loi-giai', {}, h('h2', {}, 'Lời giải'), h('ol.loi-giai', {}, cau.giai.map((g) => chu('li', g)))) : null));
     chan.className = 'chan-bai' + (!xem ? '' : x.dung ? ' dung' : ' chua');
     veChan(i ? phu('Câu trước', () => mo(i - 1)) : '', nut(!cuoi ? 'Câu tiếp' : xem ? 'Về bản đồ' : vo ? 'Sang tự luận' : 'Nộp bài', () => (!cuoi ? mo(i + 1) : xem ? veNha() : vo ? veVo() : hoiNop())),
       xem ? h('div.phan-hoi.' + (x.dung ? 'dung' : 'chua'), {}, h('strong', {}, x.dung ? 'Đúng rồi' : x.du ? 'Câu này em làm chưa đúng' : x.diem ? 'Câu này em làm chưa hết' : 'Câu này em chưa làm'), x.vi ? chu('p', x.vi) : null) : '');
-    man.className = 'lam-bai lam-kt'; man.replaceChildren(dau, giua, chan); giua.scrollTop = 0;
+    man.className = 'lam-bai lam-kt'; gocKt.before(dh); man.replaceChildren(dau, giua, chan); giua.scrollTop = 0;
     // Câu dài thì cho hai ô một hàng, đỡ phải cuộn
     if (giua.scrollHeight > giua.clientHeight + 1) than.querySelectorAll('.dai').forEach((e) => e.classList.remove('dai'));
     veDau(); giu(); tich();
@@ -93,20 +93,25 @@ export async function manKt(goc, id, cach) {
       h('div.to-de', {}, vo.bai.map((x) => h('article.bai-tl', {}, h('header', {}, h('b', {}, x.ten), h('span', {}, `${chuDiem(x.diem)} điểm`)), h('div.de-tl', {}, x.de.doc.split('\n').map((d) => chu('p', d))))))));
     chan.className = 'chan-bai';
     veChan(hang.length ? phu('Về phần trước', () => mo(hang.length - 1)) : '', nut('Làm xong, chụp trang vở', veChup));
-    man.className = 'lam-bai lam-kt'; man.replaceChildren(dau, giua, chan); giua.scrollTop = 0; veDau(); giu(); tich();
+    man.className = 'lam-bai lam-kt'; gocKt.before(dh); man.replaceChildren(dau, giua, chan); giua.scrollTop = 0; veDau(); giu(); tich();
   }
 
   // Chụp các trang vở rồi nộp. Mỗi trang cất ngay vào máy, vì iPad có thể tắt app lúc mở máy ảnh
   function veChup() {
     const het = trangThai(b, tuoi()) === 'chup', bao = h('p.phu', { role: 'status' });
-    b.o = 'chup';
+    b.o = 'chup'; baoHet = het;
     const nhan = async (e) => {
-      const tep = [...e.target.files].slice(0, TRANG - anh.length); e.target.value = '';
+      const tep = [...e.target.files]; e.target.value = '';
       if (!tep.length) { moMay = 0; return; }
       moMay = Date.now(); bao.textContent = 'Đang xử lý ảnh…';
-      let loi = '';
-      for (const t of tep) try { const a = { k: `do/${id}/${Date.now()}-${anh.length}`, s: await thuAnh(t) }; if (!dangXem()) await cat(a.k, a.s); anh.push(a); giu(); } catch (x) { loi = `${x.message || 'Chưa lưu được ảnh.'} Em chụp lại nhé.`; }
-      moMay = 0;
+      const truoc = choAnh, nay = (async () => {
+        let loi = truoc ? await truoc : '';
+        for (const t of tep.slice(0, TRANG - anh.length)) try { const a = { k: `do/${id}/${Date.now()}-${anh.length}`, s: await thuAnh(t) }; if (!dangXem()) await cat(a.k, a.s); anh.push(a); giu(); } catch (x) { loi = `${x.message || 'Chưa lưu được ảnh.'} Em chụp lại nhé.`; }
+        return loi;
+      })();
+      choAnh = nay; const loi = await nay;
+      if (choAnh !== nay) return;      // còn lượt chụp sau, đợi xong rồi vẽ lại một thể
+      choAnh = null; moMay = 0;
       if (diem === null && b.o === 'chup') { veChup(); man.querySelector('[role="status"].phu').textContent = loi; }
     };
     const may = h('input', { type: 'file', accept: 'image/*', capture: 'environment', hidden: true, onchange: nhan }), san = h('input', { type: 'file', accept: 'image/*', multiple: true, hidden: true, onchange: nhan });
@@ -129,10 +134,10 @@ export async function manKt(goc, id, cach) {
     b.moc = nay;
     const con = conLai(b), tt = trangThai(b, tuoi());
     if (tt === 'het' && !(moMay && Date.now() - moMay < 3 * PHUT)) return void nop(true);      // đang mở máy ảnh thì đợi nốt trang ấy
-    if (tt === 'chup' && b.o !== 'chup') { document.querySelectorAll('.nen-mo').forEach((e) => e.remove()); return veChup(); }
+    if (tt === 'chup' && (b.o !== 'chup' || (!baoHet && !choAnh))) { document.querySelectorAll('.nen-mo').forEach((e) => e.remove()); return veChup(); }
     const c = chuGio(tt === 'chup' ? con + b.them * PHUT : con);
     if (c !== chuDh || !dh.firstChild) { chuDh = c; dh.replaceChildren(dongHo(), c); dh.className = 'dong-ho' + (con <= SAP_HET ? ' gap' : ''); }
-    const loi = hetCho ? 'Máy sắp hết chỗ. Em đừng tắt app trước khi nộp nhé.' : tt === 'qua' ? (b.o === 'vo' ? 'Hết giờ rồi. Em làm nốt ý đang dở rồi nộp nhé.' : 'Hết giờ rồi. Em làm nốt rồi nộp bài nhé.') : tt === 'lam' && con <= SAP_HET && b.o !== 'chup' ? (b.o === 'vo' ? 'Còn 5 phút. Em viết nốt bài đang dở nhé.' : 'Còn 5 phút. Em làm nốt câu chắc nhất trước nhé.') : '';
+    const loi = hetCho ? 'Máy sắp hết chỗ. Em đừng tắt app trước khi nộp nhé.' : tt === 'qua' ? (b.o === 'vo' ? 'Hết giờ rồi. Em làm nốt ý đang dở rồi nộp nhé.' : 'Hết giờ rồi. Em làm nốt rồi nộp bài nhé.') : tt === 'lam' && con <= SAP_HET && b.o !== 'chup' ? (b.o === 'vo' ? 'Sắp hết giờ. Em viết nốt bài đang dở nhé.' : 'Sắp hết giờ. Em làm nốt câu chắc nhất trước nhé.') : '';
     if (loi !== daBao && nhac) { daBao = loi; nhac.textContent = loi; nhac.hidden = !loi; }
   }
 
@@ -155,7 +160,9 @@ export async function manKt(goc, id, cach) {
 
   async function nop(tuDong = false) {
     if (dangNop || diem !== null) return;
-    dangNop = true; document.querySelectorAll('.nen-mo').forEach((e) => e.remove());
+    dangNop = true;
+    if (choAnh && (await choAnh) && !tuDong) { dangNop = false; return; }      // đang xử lý ảnh thì đợi; trang nào hỏng thì để em chụp lại đã
+    document.querySelectorAll('.nen-mo').forEach((e) => e.remove());
     // Bố mẹ mở sớm thì đề có câu của chặng chưa học: chấm điểm bình thường nhưng không đưa vào lịch ôn
     const chuaHoc = nuiCuaKt(k).filter(chuaQua), daHoc = (x) => (x.chang.id === id ? !chuaHoc.length : !chuaHoc.some((m) => (m.thi && m.thi.id === x.chang.id) || m.chang.some((c) => c.id === x.chang.id && !tinhTrang(c.id).sao)));
     const metDau = kho().met, truoc = cuaKt(k);
@@ -179,13 +186,14 @@ export async function manKt(goc, id, cach) {
       if (b.cach === 'hai') kt.buoi = kt.ds[kt.ds.length - 1].ngay; else if (vo) delete kt.buoi;
       nay.luot++; kho().kt[id] = kt; boKtDo(id); luu();
     };
+    let matAnh = false;
     try {
       const nopBai = (ds) => nopVo({ y: `${id}/tl`, de: b.tl }, ds, ghi);
-      if (vo) try { await nopBai(anh.map((a) => a.s)); } catch (e) { if (!tuDong) throw e; await nopBai([]); } else ghi();
+      if (vo) try { await nopBai(anh.map((a) => a.s)); } catch (e) { if (!tuDong) throw e; matAnh = true; await nopBai([]); } else ghi();
     } catch (e) { dangNop = false; const o = man.querySelector('.chup-vo .phu'); if (o) o.textContent = 'Máy chưa lưu được ảnh. Em thử nộp lại, hoặc bỏ bớt trang rồi nộp.'; return; }
     maTrongMay().then((ds) => ds.filter((a) => String(a).startsWith(`do/${id}/`)).forEach(xoaAnh), () => {}); clearInterval(nhip); gio.dung();
     if (diem) { gocKt.replaceChildren(); dh.className = 'dong-ho'; dh.replaceChildren(`${chuDiem(diem.diem)} điểm`); }
-    manDiem(goc, k, f, { metDau, truoc, vua: diem ? kho().kt[id].vua : null, vo: !!vo, tuDong, xemLai: diem ? () => { goc.replaceChildren(man); mo(Math.max(0, hang.findIndex((x) => !x.dung))); } : null });
+    manDiem(goc, k, f, { metDau, truoc, vua: diem ? kho().kt[id].vua : null, vo: !!vo, tuDong, matAnh, xemLai: diem ? () => { goc.replaceChildren(man); mo(Math.max(0, hang.findIndex((x) => !x.dung))); } : null });
   }
 
   goc.replaceChildren(man);

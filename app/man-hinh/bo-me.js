@@ -53,6 +53,7 @@ async function dangHoc(c) {
   if (loai === 'on') return 'các câu ôn lại';
   if (loai === 'thi') return `Bài thi, ${(mach.find((m) => m.id === id) || { ten: '' }).ten}`;
   if (!timChang(id)) return '';
+  if (loai.startsWith('kt')) return timChang(id).chang.ten;
   const nd = await taiChang(id), k = nd.y.find((x) => x.id === y);
   return loai === 'y' && k ? k.ten : `${loai === 'thu-thach' ? 'Thử thách' : 'Kiểm tra nhanh'}, ${nd.ten}`;
 }
@@ -63,7 +64,7 @@ async function veThanh() {
   const cho = c && !trongBai && !so ? baiCho().length : 0;
   const cap = c ? `Cập nhật ${cachDay(c.luc)}` : '';
   dong.replaceChildren(h('b', {}, !c ? 'Chưa có tiến độ' : trongBai ? 'Đang xem thử' : hoc ? `${c.ten} đang học` : `App của ${c.ten}`),
-    trongBai ? h('span', {}, 'Không tính vào tiến độ của con') : cho ? h('a', { href: '#/phu-huynh/bai-viet' }, `Có ${cho} bài viết chờ bố mẹ xem`) : hoc && !loi ? h('a', { href: c.dang }, hoc) : h('span', {}, loi ? `${loi} ${cap}` : cap));
+    trongBai ? h('span', {}, 'Không tính vào tiến độ của con') : cho ? h('a', { href: '#/phu-huynh/bai-viet' }, `Có ${cho} bài viết chờ bố mẹ xem`) : hoc && !loi ? (c.dang.startsWith('#/hoc/kt') ? h('span', {}, hoc) : h('a', { href: c.dang }, hoc)) : h('span', {}, loi ? `${loi} ${cap}` : cap));
   thanh.querySelector('.den-so').textContent = so ? 'Bản đồ' : 'Số liệu';
 }
 

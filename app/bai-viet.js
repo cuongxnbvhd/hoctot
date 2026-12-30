@@ -56,7 +56,7 @@ export const baiCho = () => kho().viet.bai.filter((b) => !nhanXet(b));
 // rieng: phần tự luận của bài kiểm tra, không đụng bài đang viết dở; việc trong ấy được ghi vào kho cùng một lúc với bài nộp
 export async function nop(b, anh, rieng) {
   b.id = Date.now().toString(36) + Math.random().toString(36).slice(2, 6); b.luc = new Date().toISOString(); b.anh = anh.length;
-  if (!dangXem()) { for (const [i, a] of anh.entries()) await cat(maTrang(b, i), a); if (!rieng) khoaDo(kho().viet.do).forEach(xoaAnh); }
+  if (!dangXem()) { try { for (const [i, a] of anh.entries()) await cat(maTrang(b, i), a); } catch (e) { anh.forEach((a, i) => xoaAnh(maTrang(b, i))); throw e; } if (!rieng) khoaDo(kho().viet.do).forEach(xoaAnh); }
   kho().viet.bai.push(b);
   if (rieng) rieng(); else { kho().viet.do = null; if (kho().viet.gac) delete kho().viet.gac[b.y]; }
   const cu = b.lai && kho().viet.bai.find((x) => x.id === b.lai), met = cu ? MET_VIET.sua : MET_VIET.nop;      // viết lại thì tính như sửa bài

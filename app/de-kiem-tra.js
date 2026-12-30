@@ -26,7 +26,8 @@ export function raDe(kt, nguon, gap = () => 0, truoc = []) {
       const x = tron(nguonHang(kt, p, r, nguon).filter((c) => !co.has(c.ma) && (!Array.isArray(r.cau) || c.cau.muc === i + 1)))
         .map((c) => [hang(c), c]).sort(([a], [b]) => { const j = a.findIndex((v, t) => v !== b[t]); return j < 0 ? 0 : a[j] - b[j]; })[0];
       if (!x) throw new Error(`${kt.id}: phần "${p.ten}" thiếu câu ở ${r.tu.join(', ')}`);
-      const c = x[1]; co.add(c.ma); ds.push(c); if (c.chang.id !== kt.id) dem.set(c.chang.id, so(c.chang.id) + 1);      // câu soạn riêng không thuộc chặng nào dem.set(c.y, so(c.y) + 1);
+      const c = x[1]; co.add(c.ma); ds.push(c); dem.set(c.y, so(c.y) + 1);
+      if (c.chang.id !== kt.id) dem.set(c.chang.id, so(c.chang.id) + 1);      // câu soạn riêng không thuộc chặng nào
     }
     ds.sort((a, b) => a.cau.muc - b.cau.muc).forEach((x) => de.push({ ...x, phan: kt.phan.indexOf(p), cau: taoCau(x.cau, gap(x.ma), x.ma) }));
   });

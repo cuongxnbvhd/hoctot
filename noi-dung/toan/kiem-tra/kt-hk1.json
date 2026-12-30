@@ -37,8 +37,8 @@
         {
           "ten": "Bài 1", "diem": 1,
           "muc": [
-            { "ten": "Câu a, rút gọn", "diem": 0.5, "dat": "Quy đồng, gom tử và rút gọn ra đúng kết quả của bài giải. Làm cách khác mà đúng vẫn đạt. Kết quả viết khác bài giải thì thay $~x = 1$ vào cả hai, ra bằng nhau là đúng.", "nua": "Tìm đúng mẫu chung mà nhầm một chỗ khi nhân, gom tử hay rút gọn; hoặc dừng lại khi còn rút gọn được nữa.", "chua": "Chưa tìm được mẫu chung, lấy tử trừ tử và mẫu trừ mẫu, hoặc chỉ ghi kết quả.", "khen": "Bài 1, con rút gọn biểu thức rất gọn gàng.", "sua": "Bài 1 câu a, con phân tích mẫu thành tích, quy đồng, rồi đặt nhân tử chung ở tử mới rút gọn.", "sua_ngan": "câu rút gọn của Bài 1" },
-            { "ten": "Câu b, tìm x", "diem": 0.5, "dat": "Cho kết quả câu a bằng số đề hỏi, tìm đúng $x$ và đối chiếu điều kiện. Làm cách khác mà đúng vẫn đạt.", "nua": "Quên đối chiếu điều kiện, quên bình phương căn của $x$, tính nhầm một chỗ, hoặc chỉ thử một số thấy đúng. Câu a sai mà câu b làm đúng cách theo kết quả ấy cũng được một nửa, không cho hơn dù ra đúng số.", "chua": "Chỉ ghi đáp số, hoặc ra căn của $x$ là số âm mà vẫn bình phương lên.", "khen": "Bài 1, con tìm x đúng và đủ bước.", "sua": "Bài 1 câu b, con dùng kết quả đã rút gọn, tìm căn của x trước, bình phương lên rồi đối chiếu điều kiện.", "sua_ngan": "câu tìm x của Bài 1" }
+            { "ten": "Câu a, rút gọn", "diem": 0.5, "dat": "Quy đồng, gom tử và rút gọn ra đúng kết quả của bài giải. Làm cách khác mà đúng vẫn đạt. Kết quả viết khác bài giải thì bấm máy, thay $~x = 400$ vào cả hai, ra bằng nhau là đúng, miễn là đã rút gọn hết, mẫu không còn như trong đề.", "nua": "Tìm đúng mẫu chung mà nhầm một chỗ khi nhân, gom tử hay rút gọn; hoặc đã quy đồng đúng thành một phân thức rồi dừng, chưa rút gọn hết.", "chua": "Chưa tìm được mẫu chung, nhầm từ hai chỗ trở lên, lấy tử trừ tử và mẫu trừ mẫu, hoặc chỉ ghi kết quả.", "khen": "Bài 1, con rút gọn biểu thức rất gọn gàng.", "sua": "Bài 1 câu a, con phân tích mẫu thành tích, quy đồng, rồi đặt nhân tử chung ở tử mới rút gọn.", "sua_ngan": "câu rút gọn của Bài 1" },
+            { "ten": "Câu b, tìm x", "diem": 0.5, "dat": "Cho kết quả câu a bằng số đề hỏi, tìm đúng $x$ và đối chiếu điều kiện. Làm cách khác mà đúng vẫn đạt.", "nua": "Chỉ một lỗi: quên đối chiếu điều kiện, quên bình phương căn của $x$, hoặc tính nhầm một chỗ. Chỉ thử một số thấy đúng cũng được một nửa. Câu a sai mà câu b làm đúng cách theo kết quả ấy cũng được một nửa, không cho hơn dù ra đúng số.", "chua": "Chỉ ghi đáp số, chưa tìm ra căn của $x$, quên hoặc nhầm từ hai chỗ trở lên, hoặc ra căn của $x$ là số âm mà vẫn bình phương lên.", "khen": "Bài 1, con tìm x đúng và đủ bước.", "sua": "Bài 1 câu b, con dùng kết quả đã rút gọn, tìm căn của x trước, bình phương lên rồi đối chiếu điều kiện.", "sua_ngan": "câu tìm x của Bài 1" }
           ],
           "de": [
             {
@@ -78,8 +78,8 @@
         {
           "ten": "Bài 2", "diem": 1,
           "muc": [
-            { "ten": "Gọi ẩn, lập hệ", "diem": 0.5, "dat": "Nói rõ $x$, $y$ là gì, có điều kiện, viết đúng cả hai phương trình. Gọi ẩn khác, hoặc chỉ dùng một ẩn với một phương trình, mà đúng vẫn đạt. Phương trình viết khác bài giải thì thay hai đáp số vào, hai vế bằng nhau là đúng.", "nua": "Đúng một phương trình, hoặc hệ đúng mà không nói $x$, $y$ là gì hay quên điều kiện.", "chua": "Chưa viết đúng phương trình nào.", "khen": "Bài 2, con dịch đề thành hệ phương trình rất đúng.", "sua": "Bài 2, con ghi rõ mỗi ẩn là gì, kèm điều kiện, rồi tìm hai điều đề cho biết, mỗi điều viết thành một phương trình.", "sua_ngan": "bước lập hệ của Bài 2" },
-            { "ten": "Giải hệ, trả lời", "diem": 0.5, "dat": "Có viết các bước giải, ra đúng hai số và trả lời đúng điều đề hỏi. Thế hay cộng đại số đều được. Quên ghi câu thoả mãn điều kiện vẫn đạt.", "nua": "Đúng cách mà tính nhầm một chỗ; quên câu trả lời; hoặc lập được hệ rồi bấm máy ra đúng hai số mà không ghi bước giải. Hệ lập sai mà giải đúng hệ ấy cũng được một nửa, kể cả khi ra số vô lí mà con có nhận ra.", "chua": "Chưa giải ra, giải sai cách, hoặc chỉ ghi hai số mà không có phương trình nào.", "khen": "Bài 2, con giải hệ đủ bước và trả lời đúng câu hỏi.", "sua": "Bài 2, con viết đủ các bước giải hệ, thử lại hai số vào đề rồi mới viết câu trả lời.", "sua_ngan": "bước giải hệ và trả lời của Bài 2" }
+            { "ten": "Gọi ẩn, lập hệ", "diem": 0.5, "dat": "Nói rõ $x$, $y$ là gì, có điều kiện (chỉ ghi lớn hơn 0 cũng được), viết đúng cả hai phương trình. Gọi ẩn khác, hoặc chỉ dùng một ẩn với một phương trình, mà đúng vẫn đạt. Phương trình viết khác bài giải thì thay hai đáp số vào, hai vế bằng nhau là đúng.", "nua": "Đúng một phương trình; hoặc hệ đúng mà không nói $x$, $y$ là gì hay quên điều kiện; hoặc dùng một ẩn, viết đúng số thứ hai theo ẩn ấy (như cả nhóm 40 người, người lớn là $x$ thì trẻ em là $40 - x$) mà phương trình sai.", "chua": "Chưa tới mức một nửa, hoặc không lập phương trình nào.", "khen": "Bài 2, con dịch đề thành hệ phương trình rất đúng.", "sua": "Bài 2, con ghi rõ mỗi ẩn là gì, kèm điều kiện, rồi tìm hai điều đề cho biết, mỗi điều viết thành một phương trình.", "sua_ngan": "bước lập hệ của Bài 2" },
+            { "ten": "Giải hệ, trả lời", "diem": 0.5, "dat": "Có viết các bước giải, ra đúng hai số và trả lời đúng điều đề hỏi. Thế hay cộng đại số đều được. Quên ghi câu thoả mãn điều kiện vẫn đạt.", "nua": "Đúng cách mà tính nhầm một chỗ, hai số ra vẫn hợp lí hoặc con có nhận ra là vô lí; mới tìm đúng một trong hai số, có ghi bước giải; quên câu trả lời; hoặc lập được hệ rồi bấm máy ra đúng hai số mà không ghi bước giải. Hệ lập sai mà giải đúng hệ ấy cũng được một nửa, kể cả khi ra số vô lí mà con có nhận ra.", "chua": "Chưa giải ra, giải sai cách, tính nhầm từ hai chỗ trở lên, ra số vô lí (như 2,5 người, hay giá tiền âm) mà vẫn trả lời như thường dù chỉ nhầm một chỗ, hoặc ra hai số mà không lập phương trình nào.", "khen": "Bài 2, con giải hệ đủ bước và trả lời đúng câu hỏi.", "sua": "Bài 2, con viết đủ các bước giải hệ, thử lại hai số vào đề rồi mới viết câu trả lời.", "sua_ngan": "bước giải hệ và trả lời của Bài 2" }
           ],
           "de": [
             {
@@ -114,13 +114,13 @@
         {
           "ten": "Bài 3", "diem": 1,
           "muc": [
-            { "ten": "Vẽ hình, câu a", "diem": 0.5, "dat": "Có hình đúng đề, chứng minh đủ các bước, bước nào cũng có lí do. Hình lật ngược, xoay, hơi méo vẫn đúng. Làm cách khác mà đúng, hoặc thiếu một lí do nhỏ, vẫn đạt.", "nua": "Chứng minh đủ mà hình thiếu hoặc sai; thiếu từ hai lí do trở lên; hoặc mới làm được nửa bài, xem dòng \"Riêng đề này\".", "chua": "Không chứng minh được bước nào, hoặc chỉ nói nhìn hình thấy thế.", "khen": "Bài 3, hình con vẽ rõ, chứng minh có lí do từng bước.", "sua": "Bài 3 câu a, con vẽ hình đủ chữ, rồi mỗi bước viết thêm vì sao.", "sua_ngan": "phần chứng minh của Bài 3" },
-            { "ten": "Câu b, tính", "diem": 0.5, "dat": "Có viết cách tính, ra đúng cả góc và độ dài. Tính theo thứ tự khác mà đúng vẫn đạt. Độ dài lệch không quá 0,1 vì làm tròn sớm, quên đơn vị, hay chưa làm được câu a cũng vẫn đạt.", "nua": "Đúng một trong hai số. Góc sai mà tính độ dài đúng cách theo góc ấy, hoặc đúng cách mà bấm nhầm một phép tính, cũng được một nửa.", "chua": "Chỉ ghi đáp số mà không có cách tính, hoặc chọn sai cạnh, sai tỉ số ở cả hai phần.", "khen": "Bài 3, con tính góc và độ dài đều đúng.", "sua": "Bài 3 câu b, con tìm tam giác vuông có sẵn hai số đã biết, rồi chọn sin, cos hoặc tan cho hợp.", "sua_ngan": "phần tính toán của Bài 3" }
+            { "ten": "Vẽ hình, câu a", "diem": 0.5, "dat": "Có hình đúng đề, chứng minh đủ các bước, bước nào cũng có lí do. Hình lật ngược, xoay, hơi méo vẫn đúng. Làm cách khác mà đúng, hoặc thiếu một lí do, vẫn đạt.", "nua": "Chứng minh đủ mà hình thiếu hoặc sai; thiếu từ hai lí do trở lên; hoặc mới làm được nửa bài, xem dòng \"Riêng đề này\".", "chua": "Chưa làm tới mức một nửa, hoặc chỉ nói nhìn hình thấy thế.", "khen": "Bài 3, hình con vẽ rõ, chứng minh có lí do từng bước.", "sua": "Bài 3 câu a, con vẽ hình đủ chữ, rồi mỗi bước viết thêm vì sao.", "sua_ngan": "phần chứng minh của Bài 3" },
+            { "ten": "Câu b, tính", "diem": 0.5, "dat": "Có viết cách tính, ra đúng cả góc và độ dài. Góc chưa làm tròn vẫn là đúng, số ở dòng \"Riêng đề này\". Tính theo thứ tự khác mà đúng vẫn đạt. Độ dài lệch không quá 0,1 vì làm tròn sớm, quên đơn vị, hay chưa làm được câu a cũng vẫn đạt.", "nua": "Đúng một trong hai số, có viết cách tính. Góc sai mà tính độ dài đúng cách theo góc ấy, hoặc đúng cách mà bấm nhầm một phép tính, cũng được một nửa.", "chua": "Chỉ ghi đáp số mà không có cách tính, hoặc cả hai phần đều sai cách hay bỏ trống.", "khen": "Bài 3, con tính góc và độ dài đều đúng.", "sua": "Bài 3 câu b, con tìm tam giác vuông có sẵn hai số đã biết, rồi chọn sin, cos hoặc tan cho hợp.", "sua_ngan": "phần tính toán của Bài 3" }
           ],
           "de": [
             {
               "hoi": "Kẻ dây vuông góc với OM",
-              "cham": ["Chứng minh được hai tam giác $OAM$ và $OBM$ bằng nhau là được một nửa. Viết $~MA = MB$ vì hai tiếp tuyến cắt nhau là dùng luôn điều phải chứng minh, nên chưa đạt; viết $~MA = MB$ vì $M$ thuộc đường trung trực của $AB$ thì đúng.",""],
+              "cham": ["Chứng minh được hai tam giác $OAM$ và $OBM$ bằng nhau là được một nửa. Viết $~MA = MB$ vì hai tiếp tuyến cắt nhau là dùng luôn điều phải chứng minh, nên chấm Chưa; viết $~MA = MB$ vì $M$ thuộc đường trung trực của $AB$ thì đúng, không nói vì sao thì chỉ được một nửa. Lấy góc $OBM$ bằng 90°, hay tam giác $OBM$ vuông, làm lí do cho hai tam giác bằng nhau cũng là dùng luôn điều phải chứng minh, chấm Chưa. Còn viết \"cần chứng minh góc $OBM$ bằng 90°\" hay đánh dấu trên hình thì không sao.", "Góc chưa làm tròn: 36,87° hay 36°52'12''."],
               "doc": "Cho đường tròn $(O)$ bán kính 9 cm và điểm $M$ có $~OM = 15$ cm. Kẻ tiếp tuyến $MA$ của đường tròn, $A$ là tiếp điểm. Đường thẳng qua $A$ vuông góc với $OM$ cắt $OM$ tại $H$ và cắt đường tròn tại điểm thứ hai $B$.\na) Chứng minh $MB$ là tiếp tuyến của đường tròn.\nb) Tính số đo góc $AMO$, làm tròn đến độ, và độ dài $AB$.",
               "tg": "diem: O 0 0, M 15 0, A 5,4 7,2, B 5,4 -7,2, H 5,4 0",
               "hinh": { "loai": "phang", "diem": { "O": "0 0", "M": "15 0", "A": "5,4 7,2", "B": "5,4 -7,2", "H": "5,4 0" }, "tron": "OA", "doan": "OM MA MB OA OB AB", "vuong": "OAM AHO", "cham": "O", "ben": { "O": "trai", "M": "phai", "A": "tren", "B": "duoi", "H": "duoi phai" }, "do": { "OA": "9 cm" }, "cao": 170 },
@@ -131,7 +131,7 @@
             },
             {
               "hoi": "Đường kính và tiếp tuyến",
-              "cham": ["Làm được một trong hai điều, vuông tại $C$ hoặc hai góc bằng nhau, là được một nửa. Viết vuông tại $C$ ngay vì $AB$ là đường kính, không giải thích thêm, phần còn lại đúng, cũng được một nửa. Dùng đường trung tuyến $OC$ bằng nửa $AB$ thì đủ điểm.",""],
+              "cham": ["Làm được một trong hai điều, vuông tại $C$ hoặc hai góc bằng nhau, là được một nửa. Viết vuông tại $C$ ngay vì $AB$ là đường kính, không giải thích thêm, phần còn lại đúng, cũng được một nửa. Dùng đường trung tuyến $OC$ bằng nửa $AB$ thì phần vuông tại $C$ là đã đủ.", "Góc chưa làm tròn: 36,87° hay 36°52'12''."],
               "doc": "Cho đường tròn $(O)$ có đường kính $~AB = 20$ cm. Lấy điểm $C$ thuộc đường tròn sao cho $~AC = 12$ cm. Tiếp tuyến tại $A$ của đường tròn cắt đường thẳng $BC$ tại $D$.\na) Chứng minh tam giác $ABC$ vuông tại $C$ và góc $CAD$ bằng góc $ABC$.\nb) Tính số đo góc $ABC$, làm tròn đến độ, và độ dài $AD$.",
               "tg": "diem: O 0 0, A -10 0, B 10 0, C -2,8 9,6, D -10 15",
               "hinh": { "loai": "phang", "diem": { "O": "0 0", "A": "-10 0", "B": "10 0", "C": "-2,8 9,6", "D": "-10 15" }, "tron": "OA", "doan": "AB BD AC AD", "vuong": "BAD ACB", "cham": "O", "ben": { "O": "duoi", "A": "trai", "B": "phai", "C": "tren phai", "D": "tren" }, "do": { "AC": "12 cm" }, "cao": 190 },
@@ -142,7 +142,7 @@
             },
             {
               "hoi": "Trung điểm của dây và tiếp tuyến",
-              "cham": ["Chứng minh được hai tam giác $OAM$ và $OBM$ bằng nhau là được một nửa. Viết $~MA = MB$ vì hai tiếp tuyến cắt nhau là dùng luôn điều phải chứng minh, nên chưa đạt; viết $~MA = MB$ vì $M$ thuộc đường trung trực của $AB$ thì đúng.",""],
+              "cham": ["Chứng minh được hai tam giác $OAM$ và $OBM$ bằng nhau là được một nửa. Viết $~MA = MB$ vì hai tiếp tuyến cắt nhau là dùng luôn điều phải chứng minh, nên chấm Chưa; viết $~MA = MB$ vì $M$ thuộc đường trung trực của $AB$ thì đúng, không nói vì sao thì chỉ được một nửa. Lấy góc $OBM$ bằng 90°, hay tam giác $OBM$ vuông, làm lí do cho hai tam giác bằng nhau cũng là dùng luôn điều phải chứng minh, chấm Chưa. Còn viết \"cần chứng minh góc $OBM$ bằng 90°\" hay đánh dấu trên hình thì không sao.", "Góc chưa làm tròn: 53,13° hay 53°7'48''. Ra 37° (36,87°) là tính nhầm góc $AMO$."],
               "doc": "Cho đường tròn $(O)$ bán kính 5 cm và dây $~AB = 8$ cm. Gọi $H$ là trung điểm của $AB$. Tiếp tuyến tại $A$ của đường tròn cắt đường thẳng $OH$ tại $M$.\na) Chứng minh $MB$ là tiếp tuyến của đường tròn.\nb) Tính số đo góc $AOM$, làm tròn đến độ, và độ dài $MA$, làm tròn đến chữ số thập phân thứ nhất.",
               "tg": "diem: O 0 0, H 3 0, A 3 4, B 3 -4, M 25/3 0; O = AOM",
               "hinh": { "loai": "phang", "diem": { "O": "0 0", "H": "3 0", "A": "3 4", "B": "3 -4", "M": "25/3 0" }, "tron": "OA", "doan": "OM MA MB OA OB AB", "bang": "AH HB", "vuong": "OAM", "cham": "O", "ben": { "O": "trai", "M": "phai", "A": "tren", "B": "duoi", "H": "duoi phai" }, "do": { "OA": "5 cm" }, "cao": 180 },
@@ -156,7 +156,7 @@
       ]
     }
   ],
-  "bo": ["he3/b1", "he4/a1", "he4/b2", "he4/c1", "he4/c2", "he4/c3", "he4/c4", "he4/c6", "he7/a2", "bp6/a3", "cb8/c1", "lg2/c2", "lg2/c6", "dt9/a1", "dt9/a3", "dt9/a8", "dt9/c1", "dt9/c6", "dt1/a2", "dt2/b4", "dt3/a2", "dt4/a2", "dt4/b2", "dt6/a1", "dt6/b2", "dt6/b7", "dt7/a1", "he4/c8", "dt7/b3", "dt7/b7", "cb1/b1", "cb6/b1", "cb6/c1", "bp4/c7", "bp5/a9", "lg5/c3", "lg5/c5", "thi-bp/a3", "thi-dt/a1"],
+  "bo": ["he3/b1", "he4/a1", "he4/b2", "he4/c1", "he4/c2", "he4/c3", "he4/c4", "he4/c6", "he7/a2", "bp6/a3", "cb8/c1", "lg2/c2", "lg2/c6", "dt9/a1", "dt9/a3", "dt9/a8", "dt9/c1", "dt9/c6", "dt1/a2", "dt2/b4", "dt3/a2", "dt4/a2", "dt4/b2", "dt6/a1", "dt6/b2", "dt6/b7", "dt7/a1", "he4/c8", "dt7/b3", "dt7/b7", "cb1/b1", "cb6/b1", "cb6/c1", "bp4/c7", "bp5/a9", "lg5/c3", "lg5/c5", "thi-bp/a3", "thi-dt/a1", "dt9/b7", "dt9/b8", "dt2/a8", "he8/b3", "cb6/b4", "dt7/a7", "dt2/a7"],
   "y": [
     {
       "id": "a",
@@ -226,7 +226,7 @@
     {
       "id": "b",
       "ten": "Tổng hợp hình học học kì 1",
-      "ghi_nho": ["Tiếp tuyến vuông góc với bán kính tại tiếp điểm, đường kính nhìn một điểm trên đường tròn dưới góc vuông. Có góc vuông là dùng được sin, cos, tan.", "Biết hai cạnh của tam giác vuông thì tìm được cạnh còn lại và cả hai góc nhọn."],
+      "ghi_nho": ["Tiếp tuyến vuông góc với bán kính tại tiếp điểm, điểm thuộc đường tròn nhìn đường kính dưới góc vuông. Có góc vuông là dùng được sin, cos, tan.", "Biết hai cạnh của tam giác vuông thì tìm được cạnh còn lại và cả hai góc nhọn."],
       "cau": [
         {
           "id": "b1", "dang": "dung-sai", "muc": 3,
@@ -255,20 +255,20 @@
         },
         {
           "id": "b2", "dang": "dung-sai", "muc": 3,
-          "de": "Đường tròn $(O)$ có đường kính $~AB = 10$ cm. Điểm $C$ thuộc đường tròn và $~AC = 6$ cm. Mỗi ý sau đúng hay sai?",
+          "de": "Đường tròn $(O)$ có đường kính $~AB = 34$ cm. Điểm $C$ thuộc đường tròn và $~AC = 16$ cm. Mỗi ý sau đúng hay sai?",
           "cac_y": [
-            { "c": "Dây $BC$ dài 8 cm.", "dung": true, "vi": "$C$ thuộc đường tròn đường kính $AB$ nên góc $ACB$ vuông, $~BC = sqrt(10^2 - 6^2) = 8$ (cm).", "dt": "sqrt(10^2-6^2) = 8" },
-            { "c": "Trong tam giác $ABC$, $~cos(A) = 4/5$.", "dung": false, "vi": "$~cos(A) = AC/AB$, tức là $6/10 = 3/5$." },
-            { "c": "Khoảng cách từ $O$ đến dây $BC$ bằng 3 cm.", "dung": true, "vi": "$~BC = 8$ cm nên khoảng cách ấy là $sqrt(5^2 - 4^2) = 3$ (cm).", "dt": "sqrt(5^2-4^2) = 3" },
-            { "c": "Đường tròn tâm $A$ bán kính 6 cm tiếp xúc với đường thẳng $BC$.", "dung": true, "vi": "$AC$ vuông góc với $BC$ và $~AC = 6$ cm, nên khoảng cách từ $A$ đến $BC$ đúng bằng bán kính." }
+            { "c": "Dây $BC$ dài 30 cm.", "dung": true, "vi": "$~OC = OA = OB$ nên tam giác $ABC$ vuông tại $C$, $~BC = sqrt(34^2 - 16^2) = 30$ (cm).", "dt": "sqrt(34^2-16^2) = 30" },
+            { "c": "Trong tam giác $ABC$, $~cos(A) = 15/17$.", "dung": false, "vi": "$~cos(A) = AC/AB$, tức là $16/34 = 8/17$." },
+            { "c": "Khoảng cách từ $O$ đến dây $BC$ bằng 8 cm.", "dung": true, "vi": "$~BC = 30$ cm nên khoảng cách ấy là $sqrt(17^2 - 15^2) = 8$ (cm).", "dt": "sqrt(17^2-15^2) = 8" },
+            { "c": "Đường tròn tâm $A$ bán kính 16 cm tiếp xúc với đường thẳng $BC$.", "dung": true, "vi": "$AC$ vuông góc với $BC$ và $~AC = 16$ cm, nên khoảng cách từ $A$ đến $BC$ đúng bằng bán kính." }
           ],
           "goi_y": ["Vẽ hình. $AB$ là đường kính thì góc $ACB$ thế nào?", "Tính $BC$ trước thì xét được ý a và ý c."],
-          "giai": ["Tam giác $ABC$ vuông tại $C$, $~BC = sqrt(10^2 - 6^2) = 8$ (cm), $~cos(A) = 6/10 = 3/5$.", "Khoảng cách từ $O$ đến $BC$ là $sqrt(5^2 - 4^2) = 3$ (cm). Khoảng cách từ $A$ đến $BC$ là $~AC = 6$ cm, bằng bán kính nên tiếp xúc."],
+          "giai": ["Tam giác $ABC$ vuông tại $C$, $~BC = sqrt(34^2 - 16^2) = 30$ (cm), $~cos(A) = 16/34 = 8/17$.", "Khoảng cách từ $O$ đến $BC$ là $sqrt(17^2 - 15^2) = 8$ (cm). Khoảng cách từ $A$ đến $BC$ là $~AC = 16$ cm, bằng bán kính nên tiếp xúc."],
           "khac": [
             {
               "de": "Đường tròn $(O)$ có đường kính $~AB = 26$ cm. Điểm $C$ thuộc đường tròn và $~BC = 10$ cm. Mỗi ý sau đúng hay sai?",
               "cac_y": [
-                { "c": "Dây $AC$ dài 16 cm.", "dung": false, "vi": "$C$ thuộc đường tròn đường kính $AB$ nên góc $ACB$ vuông, $~AC = sqrt(26^2 - 10^2) = 24$ (cm).", "dt": "sqrt(26^2-10^2) = 16" },
+                { "c": "Dây $AC$ dài 16 cm.", "dung": false, "vi": "$~OC = OA = OB$ nên tam giác $ABC$ vuông tại $C$, $~AC = sqrt(26^2 - 10^2) = 24$ (cm).", "dt": "sqrt(26^2-10^2) = 16" },
                 { "c": "Trong tam giác $ABC$, $~tan(B) = 12/5$.", "dung": true, "vi": "$~AC = sqrt(26^2 - 10^2) = 24$ (cm) nên $~tan(B) = 24/10 = 12/5$." },
                 { "c": "Khoảng cách từ $O$ đến dây $AC$ bằng 12 cm.", "dung": false, "vi": "Khoảng cách ấy là $sqrt(13^2 - 12^2) = 5$ (cm).", "dt": "sqrt(13^2-12^2) = 12" },
                 { "c": "Đường thẳng $AC$ là tiếp tuyến của đường tròn tâm $B$ bán kính 10 cm.", "dung": true, "vi": "$AC$ vuông góc với $BC$ tại $C$, mà $C$ thuộc đường tròn ấy." }

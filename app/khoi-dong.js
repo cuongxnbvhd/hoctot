@@ -85,5 +85,8 @@ if (navigator.storage && navigator.storage.persist) navigator.storage.persist().
 addEventListener('hashchange', chuyen);
 khoiDongGui();
 addEventListener('nhan-xet', () => { if (!dangXem() && ranh()) chuyen(); });      // bố mẹ vừa chấm bài: đang ở bản đồ thì hiện lời nhận xét ngay
+// Bài kiểm tra hết giờ lúc em đang đứng ở bản đồ: đưa em vào chụp trang vở hoặc nộp bài
+const xemGio = () => { if (!document.hidden && !dangXem() && ranh() && quaGio(true)) chuyen(); };
+setInterval(xemGio, 20000); document.addEventListener('visibilitychange', xemGio);
 addEventListener('them-bai', () => { baoNho('Vừa tải xong bài mới trong sách', 6); if (ranh()) chuyen(); });
 khoiTao().then(chuyen).then(khoiDongBaiViet).then(khoiDongSach).catch((e) => { goc.replaceChildren(h('div.bao-loi', {}, h('h1', {}, 'Chưa mở được bài học'), h('p', {}, 'Lần đầu mở app cần có mạng. ' + e.message))); });

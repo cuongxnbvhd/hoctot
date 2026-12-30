@@ -39,7 +39,7 @@
           "giai": ["$~x + (x + 1) + (x + 2) = -{3*n}$", "$~3x + 3 = -{3*n}$", "$~3x = -{3*n+3}$, nên $~x = -{n+1}$"]
         },
         {
-          "id": "a3", "dang": "tim-loi", "muc": 3, "de": "Tìm dòng sai",
+          "id": "a3", "dang": "tim-loi", "muc": 3, "de": "Tìm dòng sai đầu tiên",
           "dong": ["$~5 - 2(x - 3) = 3x - 4$", "$~5 - 2x + 6 = 3x - 4$", "$~11 - 2x = 3x - 4$", "$~-2x - 3x = -4 + 11$", "$~x = -7/5$"], "sai": 3,
           "sua": "$~-2x - 3x = -4 - 11$, giải ra $~x = 3$",
           "goi_y": ["So từng dòng với dòng ngay trước. Số nào vừa sang vế khác? Dấu của nó đã đổi chưa?"],

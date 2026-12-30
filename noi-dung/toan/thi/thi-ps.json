@@ -116,7 +116,7 @@
           ]
         },
         {
-          "id": "b3", "dang": "tim-loi", "muc": 3, "de": "Tìm dòng sai",
+          "id": "b3", "dang": "tim-loi", "muc": 3, "de": "Tìm dòng sai đầu tiên",
           "dong": ["$(x^2 - 4)/(x^2 + 2x)$", "$= ((x - 2)(x + 2))/(x(x + 2))$", "$= (x - 2)/x$", "$= -2$"], "sai": 3,
           "sua": "Dừng ở $(x - 2)/x$ là gọn nhất rồi.",
           "goi_y": ["Gạch được khi cả tử và mẫu đều là tích. Em xem lại từng chỗ gạch."],

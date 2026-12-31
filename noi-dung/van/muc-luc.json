@@ -92,6 +92,11 @@
     { "id": "nl4", "lop": 9, "ten": "Câu rút gọn, câu đặc biệt", "file": "lop-9/nl4.json" },
     { "id": "nl5", "lop": 9, "ten": "Làm trọn phần đọc hiểu", "file": "lop-9/nl5.json" }
   ] },
+  { "id": "thong-tin-sach", "ten": "Nghị luận, thông tin và sách", "dich": "Đỉnh Thông tin và sách", "ki": 2,
+  "chang": [
+    { "id": "tb1", "lop": 9, "ten": "Đọc nghị luận xã hội", "file": "lop-9/tb1.json" },
+    { "id": "tb5", "lop": 9, "ten": "Viết bài giới thiệu danh lam", "file": "lop-9/tb5.json" }
+  ] },
   { "id": "doc-sach", "ten": "Đọc cùng sách", "dich": "Đỉnh Đọc cùng sách",
   "chang": [
     { "id": "sg1", "lop": 6, "ten": "Bài học đường đời đầu tiên", "file": "lop-6/sg1.json", "sau": "dh1", "moi": "Em đọc được truyện rồi. Thử với truyện trong sách nhé?", "sach": { "v6t1": [12, 13, 14, 15, 16, 17, 18] } },

@@ -67,7 +67,8 @@
     { "id": "vx4", "lop": 9, "ten": "Sơn Tinh – Thuỷ Tinh", "file": "lop-9/vx4.json" },
     { "id": "vx5", "lop": 9, "ten": "Nỗi niềm chinh phụ", "file": "lop-9/vx5.json" },
     { "id": "vx6", "lop": 9, "ten": "Tiếng đàn mưa", "file": "lop-9/vx6.json" },
-    { "id": "vx7", "lop": 9, "ten": "Kim – Kiều gặp gỡ", "file": "lop-9/vx7.json" }
+    { "id": "vx7", "lop": 9, "ten": "Kim – Kiều gặp gỡ", "file": "lop-9/vx7.json" },
+    { "id": "vx8", "lop": 9, "ten": "Kiều ở lầu Ngưng Bích", "file": "lop-9/vx8.json" }
   ] },
   { "id": "doc-sach", "ten": "Đọc cùng sách", "dich": "Đỉnh Đọc cùng sách",
   "chang": [

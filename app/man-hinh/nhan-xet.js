@@ -50,7 +50,7 @@ export async function moNhanXet(b, laCon) {
   // Đang dở một bài khác thì viết nốt bài ấy đã, bản đồ sẽ mời viết lại sau
   const chanLai = () => (dang && dang.lai !== b.id ? [h('p.phu', {}, `Em làm nốt bài đang dở đã, rồi ${viet.toan ? 'làm' : 'viết'} lại bài này.`), deSau('Em biết rồi')]
     : [deSau('Để sau'), h('button.nut', { type: 'button', onclick: () => { if (!dang) vietLai(b); dong(); veVo(b); } }, `${viet.toan ? 'Làm' : 'Viết'} ${dang ? 'tiếp' : `lại, +${MET_VIET.sua} m`}`)]);
-  const nen = h('div.nen-mo', {}, h('section.tam.tam-nx', { role: 'dialog', 'aria-label': 'Nhận xét của bố mẹ' },
+  const nen = h('div.nen-mo', {}, h('section.tam.tam-nx', { role: 'dialog', 'aria-label': `${viet.khong_cham ? 'Lời nhắn' : 'Nhận xét'} của bố mẹ` },
     h('header', {}, h('div', {}, h('p.phu', {}, de.hoi), h('h2', {}, laCon ? (nx.lai ? `Bố mẹ muốn em ${viet.toan ? 'làm' : 'viết'} lại bài này` : `Bố mẹ đã ${viet.khong_cham ? 'đọc thơ' : 'xem bài'} của em`) : `${viet.khong_cham ? 'Lời nhắn' : 'Nhận xét'} cho ${kho().ten}`)), laCon && !b.xem ? null : h('button.nut-tron', { type: 'button', 'aria-label': 'Đóng', onclick: dong }, hinh('dong'))),
     h('p.loi-nx', {}, nx.loi), diem === null ? null : h('p.diem-nx', {}, viet.toan ? 'Điểm bài làm ' : 'Điểm bài viết ', h('b', {}, `${chuDiem(diem)} / ${chuDiem(tongDiem(viet))}`)), anh,
     viet.muc.length ? h('ul.cac-nx', {}, viet.muc.map((m, i) => nx.dat[i] !== null && mucNx(m, nx.dat[i]))) : null,

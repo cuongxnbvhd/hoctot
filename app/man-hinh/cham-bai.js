@@ -92,7 +92,7 @@ async function manCham(goc, b, veLai, vuaXong = false) {
   async function gui() {
     dangGui = nutGui.disabled = true; bao.textContent = '';
     const sai = chuGhi().filter(([x, y]) => x && y);
-    try { await guiNhanXet(b, { luc: new Date().toISOString(), dat, chu: soChu, sai, loi: loi.value.trim() || soanLoi(viet, dat, soChu, lai), ...(lai ? { lai } : {}) }); } catch (e) { bao.textContent = `Chưa ${xa ? 'gửi' : 'lưu'} được. ${e.message}`; dangGui = nutGui.disabled = false; return; }
+    try { await guiNhanXet(b, { luc: new Date().toISOString(), dat, chu: soChu, sai, loi: loi.value.trim() || soanLoi(viet, dat, soChu, lai), ...(lai ? { lai } : {}) }); } catch (e) { bao.textContent = `Chưa ${xa ? 'gửi' : 'lưu'} được. ${e.message}`; dangGui = false; doi(); return; }
     boDo(b); tiepTheo();
   }
   doi();

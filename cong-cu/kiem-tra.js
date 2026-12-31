@@ -363,10 +363,10 @@ export function soat(chi = []) {
     if (lien.some((s) => s !== s.trim() || / {2}|\n/.test(s))) loi.add(`${noi}: câu soạn sẵn thừa dấu cách hoặc xuống dòng, app sẽ không bỏ ra được`);
     const dau = lien.map((s) => s.split(' ')).flatMap((t) => [t.slice(0, 4).join(' '), t.slice(-4).join(' ')]);
     if (lien.some((s, i) => s.split(' ').length < 5 || dau.some((x, j) => j >> 1 !== i && s.includes(x)))) loi.add(`${noi}: câu soạn sẵn phải từ năm tiếng, bốn tiếng đầu và bốn tiếng cuối không trùng với câu nào khác, vì app nhận ra câu bố mẹ đã sửa nhờ mấy tiếng ấy`);
-    if (v.mau_doc || v.chon || v.nhap || v.de.length < 2) loi.add(`${noi}: bài thơ phải có từ hai đề (bài mẫu em đọc là của đề khác), không có "mau_doc", "chon"`);
+    if (v.mau_doc || v.chon || v.de.length < 2) loi.add(`${noi}: bài thơ phải có từ hai đề (bài mẫu em đọc là của đề khác), không có "mau_doc", "chon"`);
     if (!Array.isArray(v.muc) || v.muc.length || v.dem || v.toan || v.uu_tien) loi.add(`${noi}: bài thơ không chấm thì "muc" để trống [], không có "uu_tien", "dem", "toan"`);
     v.de.forEach((d, i) => { const phan = d.phan || v.phan || []; if (/\*\*/.test(d.hoi)) loi.add(`${noi} đề ${i + 1}: tên đề hiện nguyên chữ, đừng in đậm`);
-      if (phan.length !== 1 || (d.phe || []).length !== 1 || d.phe.some((p) => p.li || p.thua) || d.cau || d.cham || d.yeu || d.doc) loi.add(`${noi} đề ${i + 1}: bài thơ chỉ có một "phan", một "phe", không có "li", "thua", "cau", "cham", "yeu", "doc"`);
+      if (phan.length !== 1 || phan.some((p) => p.y || p.nhap) || (d.phe || []).length !== 1 || d.phe.some((p) => p.li || p.thua) || d.cau || d.cham || d.yeu || d.doc) loi.add(`${noi} đề ${i + 1}: bài thơ chỉ có một "phan" (không "y", không "nhap"), một "phe", không có "li", "thua", "cau", "cham", "yeu", "doc"`);
       d.phe.forEach((p) => p.mau.forEach((m) => { const co = m.filter(Boolean); if (k.dong && (co.length < k.dong[0] || co.length > k.dong[1])) loi.add(`${noi} đề ${i + 1}: bài thơ mẫu có ${co.length} dòng, ngoài khoảng ${k.dong.join(' đến ')}`); co.forEach((s) => { const n = s.split(/\s+/).filter((x) => /[\p{L}\d]/u.test(x)).length; if (n !== k.tieng) loi.add(`${noi} đề ${i + 1}: dòng thơ "${s}" có ${n} tiếng, phải là ${k.tieng}`); }); })); });
   }
   function baiDai(v, noi, co, lop9) {

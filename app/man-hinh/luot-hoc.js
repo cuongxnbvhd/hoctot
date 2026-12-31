@@ -118,7 +118,7 @@ export async function manHoc(goc, { loai, idChang, idY }) {
     goc.replaceChildren(h('section.lam-bai.co-bai', {},
       h('header.dau-bai', {}, nutThoat(), h('div.thanh', { role: 'img', 'aria-label': `Câu ${vt + 1} trên ${hang.length}` }, h('span', { style: `width:${(vt / hang.length) * 100}%` })), h('span.met', {}, 'Đọc bài')),
       h('div.doc-truoc', {}, bai.khung),
-      h('footer.chan-bai', {}, h('div.hang-chan', {}, h('p.phu', {}, bai.so < 2 ? 'Em đọc chậm hết bài một lượt. Lúc trả lời, bài vẫn nằm ngay bên cạnh.' : cu ? 'Bài này em đọc rồi. Lướt lại cho nhớ, chạm vào số để sang phần khác.' : `Bài này dài, chia làm ${bai.so} phần. Em đọc chậm từng phần, lúc trả lời vẫn lật lại được.`), h('span.day'), nut))));
+      h('footer.chan-bai', {}, h('div.hang-chan', {}, h('p.phu', {}, bai.so < 2 ? 'Em đọc chậm hết bài một lượt. Lúc trả lời, bài vẫn nằm ngay bên cạnh.' : cu ? `Bài này chia làm ${bai.so} phần. Chạm vào số để sang phần khác.` : `Bài này dài, chia làm ${bai.so} phần. Em đọc chậm từng phần, lúc trả lời vẫn lật lại được.`), h('span.day'), nut))));
   }
   const nutThoat = () => h('button.nut-tron', { type: 'button', 'aria-label': 'Thoát', onclick: hoiThoat }, hinh('dong'));
 

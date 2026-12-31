@@ -8,7 +8,7 @@
 import { h, chu, hinhMau } from '../dom.js';
 import { anhTrang } from '../trang-sach.js';
 import { moAnh } from './nhan-xet.js';
-import { cacPhan, soDoan } from '../phan-bai.js';
+import { cacPhan, coChu, soDoan } from '../phan-bai.js';
 
 export const dongDuoi = (b) => [b.tg, b.nguon].filter(Boolean).join(', ');
 // Cả bài thành một chuỗi, dùng cho phần viết vở có đề hỏi về chính bài đọc này: đề ghi "doc": true là cả bài, "doc": 2 là riêng phần 2
@@ -38,9 +38,9 @@ export function veBai(b, doc = [], { toi = Infinity, doi } = {}) {
   const dem = h('small', {}, `${n} ${!b.tho ? 'đoạn' : anh ? 'khổ' : 'dòng'}`), nut = nhieu ? phan.map((_, i) => h('button', { type: 'button', 'aria-label': `Phần ${i + 1}`, onclick: () => mo(i) }, String(i + 1))) : [];
   const dau = h('header', {}, hinhMau('vo'), h('span', {}, b.ten), dem, nhieu ? h('nav.hang-phan', { 'aria-label': 'Các phần của bài' }, nut) : null);
   // Chữ khó hiện ở đúng những phần có chữ ấy; chữ chỉ có ở tên bài thì hiện ở phần đầu
-  const coChu = (c, i) => phan[i].muc.some((k) => String(b.doan[k]).toLowerCase().includes(c.toLowerCase()));
+  const co = (c, i) => coChu(phan[i].muc.map((k) => b.doan[k]), c);
   const than = phan.map((p, i) => {
-    const kho = (b.chu || []).filter(([c]) => !nhieu || anh || coChu(c, i) || (!i && !phan.some((_, k) => coChu(c, k))));
+    const kho = (b.chu || []).filter(([c]) => !nhieu || anh || co(c, i) || (!i && !phan.some((_, k) => co(c, k))));
     return [p.ten ? h('h3.ten-phan', {}, `Phần ${i + 1}. ${p.ten}`) : null, h('ol', {}, p.muc.map((k) => li[k])), i === phan.length - 1 && dongDuoi(b) ? h('p.tac-gia', {}, dongDuoi(b)) : null,
       kho.length ? h('dl.chu-kho', {}, kho.map(([c, y]) => h('div', {}, h('dt', {}, c), h('dd', {}, y)))) : null].filter(Boolean);
   });
@@ -49,7 +49,8 @@ export function veBai(b, doc = [], { toi = Infinity, doi } = {}) {
   let nay = -1, daSang = false;
   function mo(i) {
     const doiPhan = nay >= 0 && nay !== i;
-    nay = i; toi = Math.max(toi, i + 1); khung.replaceChildren(dau, ...than[i]);
+    if (nay !== i) { while (khung.children.length > 1) khung.lastChild.remove(); khung.append(...(nay < 0 ? [dau] : []), ...than[i]); }
+    nay = i; toi = Math.max(toi, i + 1);
     if (!nhieu) return;
     dem.textContent = `Phần ${i + 1} trên ${phan.length}`;
     nut.forEach((e, k) => { e.disabled = k >= toi; if (k === i) e.setAttribute('aria-current', 'true'); else e.removeAttribute('aria-current'); });
@@ -67,7 +68,7 @@ export function veBai(b, doc = [], { toi = Infinity, doi } = {}) {
     if (nhieu) mo(chon(ds, nay));
     daSang = true;
     const o = muc[(nhieu ? ds.find((k) => phan[nay].muc.includes(so.indexOf(k))) : ds[0]) - 1];
-    if (o) khung.scrollTop += o.getBoundingClientRect().top - khung.getBoundingClientRect().top - (nhieu ? dau.offsetHeight + 12 : 64);
+    if (o) khung.scrollTop += o.getBoundingClientRect().top - khung.getBoundingClientRect().top - (!nhieu ? 64 : getComputedStyle(dau).position === 'static' ? 6 : dau.offsetHeight + 12);
   };
   return { bai: b, khung, sang, mo, so: phan.length, nay: () => nay, giuCho: () => nhieu && daSang };
 }

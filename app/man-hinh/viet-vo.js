@@ -67,7 +67,7 @@ export function manViet(goc, { nd, y, kqCau, thoat, xong }) {
     const i = (d.de + 1) % v.de.length, k = v.de[i], p = k.phe[i === d.de ? (d.phe + 1) % k.phe.length : 0];
     if (p === phe()) return null;
     if (v.toan) return { ten: k.hoi, doan: [chu('p.de-toan', k.doc), veHinh({ loai: 'vo', dong: p.mau[0], nhan: phanCua(v, k)[0].khung.map((q) => q.ten) })] };
-    if (tho) return { ten: k.hoi, doan: [chu('p.bai-tho', p.mau[0].join('\n'))] };
+    if (tho) return { ten: k.hoi, doan: [chu('p.bai-tho', `**${p.ten}**\n${p.mau[0].join('\n')}`)] };
     const lien = !!v.muc[0].diem;      // bài văn thì nối thành đoạn; dàn ý, văn bản thì để từng dòng
     return { ten: k.hoi, doan: [ngan && k.doc && k.doc !== de().doc ? chu('p.bai-tho', chuBai(y, k)) : null, ...phanCua(v, k).map((q, a) => h('div', {}, lien ? h('span.phu', {}, k.cau ? `${q.ten}: ` : q.ten, k.cau ? chu('span', k.cau[a]) : null) : null, lien ? chu('p', p.mau[a].join(' ')) : p.mau[a].map((x, b) => chu('p', phanCua(v, k).length === 1 ? `**${q.khung[b].ten}:** ${x}` : x))))] };
   }

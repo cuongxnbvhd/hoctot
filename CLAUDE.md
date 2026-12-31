@@ -10,7 +10,7 @@ App ôn Toán, Văn, Tiếng Anh cấp 2, viết cho học sinh muốn lấy l�
 | [LO-TRINH.md](LO-TRINH.md) | Đã có bài nào, làm gì tiếp, việc còn treo | Trước khi chọn việc |
 | [SOAN-BAI.md](SOAN-BAI.md) | Chuẩn bài giảng, câu hỏi, cách viết file bài | Trước dòng nội dung đầu tiên |
 | [NUI-TIENG-ANH.md](NUI-TIENG-ANH.md) | Làm một núi Tiếng Anh từng bước, chỗ đã vấp. Năm núi lớp 6 đến 8 đã xong | Khi sửa bài Tiếng Anh, hoặc khi anh bảo làm Tiếng Anh 9 |
-| [NHIEU-NUI.md](NHIEU-NUI.md) | Làm ba núi cùng lúc: việc của phiên điều hành, lời dặn phiên soạn, kết quả bốn đợt | Khi anh bảo làm nhiều núi cùng lúc |
+| [NHIEU-NUI.md](NHIEU-NUI.md) | Làm ba núi cùng lúc: việc của phiên điều hành, lời dặn phiên soạn, kết quả các đợt | Khi anh bảo làm nhiều núi cùng lúc |
 | [HUONG-DAN.md](HUONG-DAN.md) | Cho gia đình: cài iPad, đẩy bài, xem từ xa | Khi thay đổi cách dùng app |
 
 Mỗi điều chỉ ghi ở một file. Sửa hay thêm điều gì thì tìm chỗ cũ mà sửa, đừng chép sang file khác.
@@ -134,6 +134,7 @@ node cong-cu/thu/thi.mjs                    chỉ thử bài thi: ra đề, làm
 node cong-cu/thu/kiem-tra-hk.mjs             chỉ thử bài kiểm tra học kì: hai buổi, một mạch, hết giờ, tắt giữa chừng, thi lại, mở sớm, bố mẹ chấm, cộng điểm; một phút
 node cong-cu/thu/viet.mjs [chinh|dai|toan|van9|tran]  chỉ thử phần viết vở: viết, chụp ảnh giả, nộp, chấm, viết lại; dai là bài nhiều đoạn, toan là bài giải Toán, van9 là bài chấm điểm của Văn 9, tran là chữ có tràn không; hai phút
 node cong-cu/thu/sach.mjs                   chỉ thử trang sách của nhà mình và lời mời đọc, bằng kho giả và PDF giả; nửa phút
+node cong-cu/thu/nhieu-phan.mjs             chỉ thử bài đọc dài chia nhiều phần, ba cỡ màn (đã nằm trong chay.mjs --app)
 node cong-cu/thu/chup.mjs pt1/a [--cau]     ảnh ghép mọi nhịp giảng, hoặc mọi câu hỏi kể cả câu thay
 node cong-cu/thu/web-that.mjs [pt1]         thử trang thật sau khi đẩy, tải trọn app như iPad mới nên mất chừng 25 phút, chạy nền
 ```
@@ -176,7 +177,7 @@ Cây nội dung: môn → **mạch** (một ngọn núi) → **chặng** (một 
 | `app/trang-sach.js`, `doc-pdf.js` | Trang sách của nhà mình: lấy ảnh trang từ file PDF, gửi lên kho gia đình, iPad tải về, đủ trang thì chặng mới hiện (`locNui` trong `hoc-lieu.js`) |
 | `app/dang-cau/` | Mười dạng câu hỏi. `dung-sai` (bốn ý) chỉ Toán 9 dùng; `go-chu`, `xep-chu`, `dien-khung` chỉ môn Tiếng Anh dùng |
 | `app/luyen-tu.js`, `nghe.js`, `cau-chu.js` | Môn Tiếng Anh: máy tự ra câu luyện từ theo năm nấc; loa đọc mẫu; so chữ em gõ, em ghép với đáp án |
-| `app/man-hinh/` | Bản đồ `ban-do.js`, tấm chọn núi `chon-nui.js`, giảng bài `giang-bai.js`, chọn câu và làm bài `luot-hoc.js`, bài thi `bai-thi.js`, bài kiểm tra học kì `kiem-tra.js` (ô chọn cách làm `tam-kt.js`, bố mẹ chấm `cham-kt.js`), màn kết quả `ket-qua.js`, bài đọc môn Văn `bai-doc.js`, viết vở `viet-vo.js`, bố mẹ chấm `cham-bai.js`, con xem nhận xét `nhan-xet.js`, trang phụ huynh chia mục `phu-huynh.js` (mục Bài viết ở `cham-bai.js`, mục Cài đặt ở `cai-dat.js`, khung trang sách ở `nap-sach.js`), bố mẹ xem `bo-me.js`, danh sách câu con chưa vững và màn xem lại từng câu `xem-cau.js` |
+| `app/man-hinh/` | Bản đồ `ban-do.js`, tấm chọn núi `chon-nui.js`, giảng bài `giang-bai.js`, chọn câu và làm bài `luot-hoc.js`, bài thi `bai-thi.js`, bài kiểm tra học kì `kiem-tra.js` (ô chọn cách làm `tam-kt.js`, bố mẹ chấm `cham-kt.js`), màn kết quả `ket-qua.js`, bài đọc môn Văn `bai-doc.js` (bài dài chia phần: `app/phan-bai.js`), viết vở `viet-vo.js`, bố mẹ chấm `cham-bai.js`, con xem nhận xét `nhan-xet.js`, trang phụ huynh chia mục `phu-huynh.js` (mục Bài viết ở `cham-bai.js`, mục Cài đặt ở `cai-dat.js`, khung trang sách ở `nap-sach.js`), bố mẹ xem `bo-me.js`, danh sách câu con chưa vững và màn xem lại từng câu `xem-cau.js` |
 | `app/giao-dien.css`, `nhan-vat.js`, `canh-nui.js` | Màu sắc và nút, chú sao la, cảnh núi (đã có màu cho lớp 6 đến 9). Màu dịu của trang phụ huynh đặt lại ngay ở `.phu-huynh`, sửa ở đó thì không đụng màn của cháu |
 | `app/dong-bo.js`, `cau-hinh.js` | Gửi tiến độ lên Firebase bằng REST. Khoá web để công khai là bình thường, dữ liệu được giữ bằng luật trong `cong-cu/luat-firestore.txt` |
 | `cong-cu/` | Soát (Toán 9 có phần soát riêng: `kiem-tra-he.mjs` hệ phương trình, `kiem-tra-bpt.mjs` phương trình tích, ẩn ở mẫu, bất phương trình, `kiem-tra-can.mjs` căn, `kiem-tra-luong-giac.mjs` tỉ số lượng giác, `kiem-tra-duong-tron.mjs` đường tròn, `kiem-tra-bac-hai.mjs` parabol và phương trình bậc hai, `kiem-tra-tan-so.mjs` tần số, xác suất, `kiem-tra-noi-tiep.mjs` góc nội tiếp, tứ giác nội tiếp, `kiem-tra-khoi.mjs` hình trụ, nón, cầu), đóng gói (tạo `sw.js`, file này không nằm trong git), máy chủ thử, tạo tiếng; sổ từ tiếng Anh `tu-anh.json` cùng `phien-am.mjs`, `cau-mau.mjs`, `nghe-tu.ps1`, `kiem-tra-anh.mjs`, `soan-anh.mjs`, `trang-nghe.mjs`, từ chờ soạn `tu-nui-anh.txt` là phần riêng của môn Tiếng Anh; `thu/` là các bộ thử chạy bằng Chrome ẩn; `nhieu-nui/` là công cụ khi làm nhiều núi cùng lúc: xếp hàng dùng máy, hợp sổ tiếng, thử máy soát bằng đáp án cố ý sai |

@@ -434,6 +434,16 @@ Mẫu: `noi-dung/van/lop-6/cd1.json`, đề có bài thơ thì xem `lop-7/cd6.js
 - Đề viết vở hỏi về chính bài đọc của ý thì ghi `"doc": true`, app tự kèm bài cho em lúc viết và cho bố mẹ lúc chấm.
 - Bài lấy ở đâu, bài còn bản quyền thì làm thế nào: xem núi 3 và núi riêng trong LO-TRINH.md.
 
+**Bài đọc dài, chia nhiều phần.** Mẫu: `noi-dung/van/lop-9/vx1.json`.
+
+- Bài dài thì chia phần: thêm vào `bai` trường `"phan": [{ "ten": "Vợ chồng xa nhau", "tu": 1 }, { "ten": "Nỗi oan", "tu": 5 }]`. `tu` là số thứ tự đoạn (văn xuôi) hay dòng (thơ) mở đầu phần, đếm từ 1, mục cách khổ không đếm. Đoạn vẫn đánh số liền cả bài, nên `doc` của câu hỏi ghi như cũ, app tự mở đúng phần.
+- Từ 2 đến 8 phần, `tu` đầu tiên là 1, tăng dần. Tên phần là chữ thường, nhiều nhất 40 ký tự, không dùng `$ * ~`. Văn xuôi mỗi phần 90 đến 380 chữ, thơ 6 đến 28 dòng. Bài chưa chia mà quá 450 chữ hay quá 40 dòng thơ thì máy nhắc.
+- Đề viết vở: `"doc": true` kèm cả bài (chia theo phần), `"doc": 2` chỉ kèm phần 2. Bài là ảnh trang sách thì `doc` phải là chữ tự ghi.
+- Chữ khó trong `chu` phải đứng trọn trong một đoạn, một dòng; app chỉ hiện chữ khó của phần đang mở. Ảnh trang sách thì nên cắt phần ở đầu trang.
+- Gợi ý nhắc một đoạn ở phần khác thì nói luôn phần nào ("đoạn 10 ở phần 2"): nút phần cũng đánh số 1, 2, 3, em dễ lẫn với số đoạn.
+- Bài thi cuối núi: đang thi thì mở phần 1 rồi giữ phần em đang đọc, xem lại mới mở phần có câu trả lời.
+- Mã ở `app/phan-bai.js`; thử bằng `node cong-cu/thu/nhieu-phan.mjs` (đã nằm trong `chay.mjs --app`).
+
 **Bài đọc kèm** khai thêm hai trường ở `muc-luc.json`: `"sau"` là mã chặng phải qua trước, `"moi"` là một câu cô mời em đọc. Trong núi kèm, chặng vẫn mở lần lượt, nên bài thứ hai cùng một chặng thì `sau` là bài kèm đứng trước nó.
 
 **Bài đọc là trang sách của nhà mình.** Mẫu: `noi-dung/van/lop-6/sg1.json` (truyện), `lop-7/sg2.json` (thơ). Mỗi mục của `doan` là một hay vài mảnh cắt từ trang sách; bốn số là mép trái, trên, phải, dưới, tính bằng phần trăm của trang:
@@ -677,6 +687,7 @@ Mọi chuẩn ở mục 1 đến 11 vẫn giữ, khác ở mấy điểm sau. Ch
 - Đoạn bàn chuyện đời sống: hai ô nội dung đổi thành ý kiến kèm lí do, và bằng chứng.
 - Mục 0,25 điểm chỉ có Đạt hay Chưa; mục khác có thêm Một nửa, phải nói rõ lúc nào thì một nửa.
 - Đáp ý trái chiều ít điểm nhưng sách bắt buộc: chặng dạy nó chấm riêng việc này, các bài sau đặt lên đầu `uu_tien`.
+- Lời mỗi mức phải xếp được cả ba kiểu bài hay gặp ngoài bài mẫu: làm lạc sang chuyện khác, chỉ trỏ vào chữ mà không nói gì thêm, chỉ khen hay chê suông. Hai mục cùng dính một lỗi thì ghi rõ chỉ trừ ở mục nào.
 - Hai nhịp giờ phải tập: bài học kì 7, 18, 40 phút cho câu ngắn, đoạn, bài; đề vào 10 thì 20 phút cho ba câu tự luận của phần đọc hiểu, đoạn 25, bài 50, soát 10.
 
 **Cách viết `viet` của lớp 9.** Như bài nhiều đoạn ở mục 11 (`phan`, `khung`, `mau` chia theo đoạn), thêm mấy trường. Mẫu: `lop-9/dv1.json` ý b (câu trả lời ngắn), `dv5.json` ý b (đoạn 200 chữ), `dv9.json` ý c (bốn câu hỏi về một bài thơ).

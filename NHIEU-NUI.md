@@ -1,8 +1,8 @@
 # Làm nhiều núi cùng lúc
 
-Cho phiên điều hành và ba phiên soạn. Đợt nào làm núi nào: LO-TRINH.md mục "Toán 9", phần "Ba núi cùng lúc", và mục "Văn 9", phần "Thứ tự làm". Viết từ các đợt Toán; làm môn Văn thì đọc thêm phần "Môn Văn thì đổi" ở cuối mục 3. Rút từ đợt 1 (núi 2, 3, 7, ngày 29/12/2026), đợt 2 (núi 4, 5, 6, đêm 29 sang 30/12/2026) đợt 3 (núi 8, 9, kiểm tra học kì 1, ngày 30/12/2026) và đợt 4 (kiểm tra học kì 2, cuối năm, chiều tối 30/12/2026, một phiên làm cả hai).
+Cho phiên điều hành và ba phiên soạn. Đợt nào làm núi nào: LO-TRINH.md mục "Toán 9", phần "Ba núi cùng lúc", và mục "Văn 9", phần "Thứ tự làm". Viết từ các đợt Toán; làm môn Văn thì đọc thêm phần "Môn Văn thì đổi" ở cuối mục 3. Rút từ đợt 1 (núi 2, 3, 7, ngày 29/12/2026), đợt 2 (núi 4, 5, 6, đêm 29 sang 30/12/2026) đợt 3 (núi 8, 9, kiểm tra học kì 1, ngày 30/12/2026) và đợt 4 (kiểm tra học kì 2, cuối năm, chiều tối 30/12/2026, một phiên làm cả hai), rồi đợt 2 môn Văn 9 (núi 2, 3, 4, sáng 31/12/2026).
 
-## 1. Bốn đợt thực tế ra sao
+## 1. Các đợt thực tế ra sao
 
 **Đợt 1**
 
@@ -60,6 +60,18 @@ Rút ra:
 | Đọc lại mã vừa sửa | người khác đọc, chạy thử lại, hai lượt | 1 chỗ nặng do chính lần sửa ấy gây ra: phần chấm dở ghi đè sổ nhận xét đã gửi, có thể gửi sai điểm; bộ thử vẫn báo đạt. 6 chỗ nhỏ |
 
 Bản đầu của hai bài chỉ mất 26 phút, còn lại là rà và sửa. Thang điểm là chỗ ra nhiều lỗi nhất: sáu kiểu hở ghi ở SOAN-BAI.md mục 8.
+
+**Đợt 2 môn Văn 9** (31/12/2026), ba núi cùng lúc:
+
+| Núi | Giờ làm | Rà | Tìm ra |
+|---|---|---|---|
+| 2, tám chặng | 7:45 đến 10:11 (soạn xong 8:33, rà xong 8:57, đủ tiếng 10:07), chấm lại tới 10:31 | hai vòng, 154 câu và 154 bản thay; chấm thử bốn lần, 243 bài | không đáp án sai; 18 chỗ nặng, phần lớn ở thang điểm, câu xếp có hai cách; chừng 110 chỗ nhẹ |
+| 3, mười một chặng, kèm việc nền app | 7:45 đến 11:41 (việc nền 7:54, soạn xong 9:05, rà xong 9:37, đủ tiếng 10:34) | hai vòng, một người dò riêng chữ trong bài đọc với ảnh sách; chấm thử hai lần, 90 bài; ba người đọc mã | không đáp án sai, 1 câu hai đáp án; 16 chỗ nặng, chừng 90 chỗ nhẹ; 1 lỗi app: bài thi mở sẵn đúng phần có đáp án |
+| 4, năm chặng | 7:45 đến 9:59 (soạn xong 8:23, rà xong 8:58, đủ tiếng 9:31) | hai vòng rồi rà lại trọn hai chặng; chấm thử hai lần | sáu bản câu xếp thứ tự có hai cách xếp lọt qua vòng một; cả thảy chừng 130 chỗ |
+
+Soạn và rà xong trước 9:40, phần còn lại lại là đợi tiếng và đợi bộ thử. Núi 3 chậm thêm một giờ vì bộ thử viết vở báo hỏng oan: iPad giả của phần trước còn đăng nhập, gửi lại bản cũ. Đoán mà chờ thì mất bốn lượt mười phút; ép thẳng iPad giả ấy gửi lại thì ra ngay đúng gốc.
+
+Gộp xong, một người chưa đụng núi nào làm thử như học sinh: ba đề thi, sáu lượt đề nữa, sáu chặng đều khớp đáp án, không chỗ nặng, 8 chỗ nhẹ mà hai vòng rà bỏ qua (đề thiếu một ý để hiểu, thang không nói đáp lạc thì xếp mức nào). Sửa thang rồi cho hai người mới chấm lại: lần đầu cùng điểm 25/26 bài, chỗ lệch là lời thang còn hở; sửa rồi hai người mới nữa chấm trùng nhau 29/29. Một người khác chỉ thử màn đọc truyện dài, đi thêm cả lượt ôn câu thì gặp lỗi có từ 27/12 mà bộ thử vẫn báo đạt: ôn câu xong bấm "Xem kết quả" thì màn đứng im. Bộ thử dừng ngay trước nút cuối; nay `luot.mjs` bấm cả nút ấy.
 
 ## 2. Việc của phiên điều hành
 
@@ -148,6 +160,10 @@ Rút từ đợt 4. Mỗi bài một file đề và một dòng trong `muc-luc.j
 - Bộ thử chọn câu ngẫu nhiên nên đạt một lượt chưa chắc đã hết lỗi. Từ Tiếng Anh gặp lại y hệt lúc hỏng lúc đạt: đo hết mọi từ mới ra 64 chỗ, cùng một gốc. Gặp lỗi lúc có lúc không thì viết phép đo đi hết mọi trường hợp, đừng chạy lại tới khi đạt.
 - Chữ thay trong mã Node có dấu `$` thì dùng `replace(a, () => b)`, không thì mất dấu.
 - Nghẽn ở máy, không nghẽn ở người soạn. Tạo tiếng từng hai, ba chặng ngay khi phần lời của chặng ấy đã qua hai vòng rà, đừng để cả núi tới cuối mới tạo một lượt. Giữ trọn nhật ký tạo tiếng ra file: núi 5 chỉ giữ 40 dòng cuối nên phải đo lại nhịp cả núi để tìm câu "CẦN NGHE LẠI".
+- Đừng chạy ba lệnh `viet.mjs` cùng lúc, chúng dẫm chứng chỉ thử của nhau rồi báo hỏng oan. Chạy lần lượt.
+- Lúc gộp từng núi thì `kiem-tra.js <các chặng mới>` là đủ kĩ mà chỉ mất nửa phút; soát trọn cả kho mất hơn hai phút vì phần Toán 9 nặng, để dành cho lúc gộp đủ.
+- Sửa thang điểm hay bài mẫu sau lần chấm thử cuối thì phải chấm lại. Đợt Văn 9 trả lại Núi 2 chỉ vì vài chữ như thế, chấm lại ra ngay một mục hiểu hai cách.
+- Đổi đề một câu thì dò đủ bốn thứ đi theo: đáp án, gợi ý, lời giải, `doc`. Có câu đổi đề mà sót lời giải cũ, máy soát không thấy.
 - Đăng kí hàng đợi đúng loại: bộ lẻ là `le`. Đăng kí nhầm `chay` thì đợi rất lâu.
 - Câu "tìm dòng sai" dễ có hai dòng cùng sai, câu sắp xếp dễ có hai bước đổi chỗ được cho nhau: hai đợt đều gặp, người rà nào cũng phải thử cách xếp khác.
 - Sửa mã vẽ hình thì so hình cũ với hình mới bằng máy, và đếm xem vẽ được mấy hình: có lần hai bên cùng lỗi nên báo khớp oan.

@@ -16,7 +16,7 @@ Cài lên iPad, làm một lần:
 
 1. Bật Wi-Fi, mở địa chỉ của app bằng **Safari** (không dùng Chrome).
 2. Chạm nút **Chia sẻ**, chọn **Thêm vào MH chính**, rồi **Thêm**.
-3. Mở app từ biểu tượng Học Tốt khi còn mạng, gõ tên của cháu, rồi để yên tới khi hiện dòng **Đã tải đủ bài. Giờ tắt mạng vẫn học được.** Lần đầu tải khoảng 249 MB, có khi mất hơn nửa giờ, nhớ để màn hình sáng. Lỡ tắt giữa chừng thì lần mở sau tải tiếp.
+3. Mở app từ biểu tượng Học Tốt khi còn mạng, gõ tên của cháu, rồi để yên tới khi hiện dòng **Đã tải đủ bài. Giờ tắt mạng vẫn học được.** Lần đầu tải khoảng 273 MB, có khi mất hơn nửa giờ, nhớ để màn hình sáng. Lỡ tắt giữa chừng thì lần mở sau tải tiếp.
 4. Tắt Wi-Fi, mở lại app, vào nghe thử một bài. Có tiếng là đã xong. Bật lại Wi-Fi.
 
 Tên và kết quả học chỉ nằm trong iPad này, trừ khi bật "Bố mẹ xem từ xa" (mục 4).
@@ -58,6 +58,8 @@ Mở app, chạm **Phụ huynh**, mở mục **Cài đặt**, ở khung **Bố m
 ### Xem trên điện thoại hoặc máy tính
 
 Mở địa chỉ của app, chạm **Bố mẹ đăng nhập để xem app của con**. Lần sau mở lại không phải đăng nhập. Trên điện thoại cũng có thể thêm vào màn hình chính.
+
+Đổi iPad mới cho cháu thì trên iPad cũ vào **Phụ huynh**, **Cài đặt**, bấm **Ngừng gửi**. Để cả hai cùng gửi thì điện thoại có lúc hiện bản cũ, tới khi iPad mới gửi lần tiếp.
 
 - Thấy đúng bản đồ của con, con đang học bài nào, mở được bài giảng và bài tập. Bấm **Số liệu** để mở trang Phụ huynh (mục 7).
 - Bấm làm thử thoải mái, không tính vào tiến độ của con.

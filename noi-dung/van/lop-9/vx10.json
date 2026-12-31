@@ -104,7 +104,7 @@
           ] },
         {"id":"b3","dang":"ghep","muc":2,"de":"Nối thứ chữ với đặc điểm.","cap":[["chữ Hán","ghi tiếng Hán, dùng trong thi cử thời xưa"],["chữ Nôm","người Việt làm ra, dựa vào chữ Hán"],["chữ quốc ngữ","ghi tiếng Việt bằng chữ cái La-tinh"]],"goi_y":["Chữ nào là của nước khác? Chữ nào em đang viết?"],"giai":["Chữ Nôm mượn nét chữ Hán mà ghi tiếng Việt.","Chữ quốc ngữ là chữ em đang dùng."],
           "khac": [
-            {"de":"Nối tác phẩm với thứ chữ dùng để viết ra nó.","cap":[["Truyền kì mạn lục","chữ Hán"],["Truyện Lục Vân Tiên","chữ Nôm"],["Tiếng đàn mưa","chữ quốc ngữ"]],"goi_y":["Tác phẩm nào ta phải đọc bản dịch? Tác phẩm nào viết ở thế kỉ XX?"],"giai":["Nam Xương em đọc là bản dịch từ chữ Hán.","Bích Khê sống ở thế kỉ XX, viết chữ quốc ngữ."]}
+            {"de":"Nối tác phẩm với thứ chữ dùng để viết ra nó.","cap":[["Truyền kì mạn lục","chữ Hán"],["Truyện Lục Vân Tiên","chữ Nôm"],["Tiếng đàn mưa (Bích Khê)","chữ quốc ngữ"]],"goi_y":["Tác phẩm nào ta phải đọc bản dịch? Tác phẩm nào viết ở thế kỉ XX?"],"giai":["Nam Xương em đọc là bản dịch từ chữ Hán.","Bích Khê sống ở thế kỉ XX, viết chữ quốc ngữ."]}
           ] },
         {"id":"b4","dang":"sap-xep","muc":2,"de":"Xếp theo thứ tự trước, sau.","buoc":["Ông cha ta dùng chữ Hán.","Người Việt làm ra chữ Nôm.","Chữ quốc ngữ ra đời, dùng chữ cái La-tinh.","Chữ quốc ngữ thành chữ viết chính thức."],"goi_y":["Chữ Nôm dựa vào chữ nào? Vậy chữ ấy phải có trước."],"giai":["Chữ Hán, chữ Nôm, chữ quốc ngữ ra đời, rồi thành chính thức."],
           "khac": [
@@ -145,7 +145,7 @@
         {"xoa":true,"noi":"Vẫn chưa chắc thì tra từ điển, và ghi vào một góc vở những chữ mình hay sai. Sai lần này, lần sau nhìn góc vở là nhớ.","bang":"Ngờ ngợ → **ghép từ** → **tra** → ghi **góc vở**","dang":"leo"}
       ],
       "ghi_nho": [
-        "Đứng trước **e, ê, i** thì viết **k, gh, ngh**. Trước các chữ khác thì viết c, g, ng. Âm cờ đi với u, như quà, quê, thì viết **qu**.",
+        "Đứng trước **e, ê, i** thì viết **k, gh, ngh**. Trước **y** cũng viết **k**, như kỹ. Trước các chữ khác thì viết c, g, ng. Nghe ra **quờ**, như quà, quê, thì viết **qu**.",
         "Nói theo vùng thì được, viết thì cả nước **một kiểu**. Hay lẫn: ch/tr, s/x, l/n, d/gi/r, hỏi/ngã.",
         "Chữ ngờ ngợ thì **ghép với từ khác** để đoán nghĩa, rồi tra từ điển, ghi vào góc vở."
       ],

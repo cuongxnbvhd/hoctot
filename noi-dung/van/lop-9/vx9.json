@@ -115,7 +115,7 @@
           ] }
       ],
       "viet": {
-        "phan": [{"ten":"Câu trả lời","khung":[{"ten":"Nhắc","viec":"Đoạn thơ nhắc em điều gì? Nói thành một việc làm được.","dau":"Đoạn thơ nhắc em: …"},{"ten":"Nhờ","viec":"Lời nào, việc nào trong đoạn cho em hiểu điều ấy? Chép mấy chữ.","dau":"Em hiểu điều ấy nhờ …"},{"ten":"Vì","viec":"Vì sao điều ấy đáng nhớ? Nếu ai cũng làm ngược lại thì sao?","dau":"Điều ấy đáng nhớ vì …"},{"ten":"Làm","viec":"Kể một chuyện thật của em: lúc nào, việc gì.","dau":"Có lần em …"}],"goi_y":["Việc nghĩa không cần to: nhường chỗ, nhặt của rơi, bênh một bạn bị trêu.","Nếu thấy nguy hiểm quá thì gọi người lớn, đó cũng là làm việc nghĩa.","Chuyện của em ngắn thôi, hai câu là đủ, miễn có thật."]}],
+        "phan": [{"ten":"Câu trả lời","khung":[{"ten":"Nhắc","viec":"Đoạn thơ nhắc em điều gì? Nói thành một việc làm được.","dau":"Đoạn thơ nhắc em: …"},{"ten":"Nhờ","viec":"Lời nào, việc nào trong đoạn cho em hiểu điều ấy? Chép mấy chữ.","dau":"Em hiểu điều ấy nhờ …"},{"ten":"Vì","viec":"Vì sao điều ấy đáng nhớ? Nếu ai cũng làm ngược lại thì sao?","dau":"Điều ấy đáng nhớ vì …"},{"ten":"Làm","viec":"Kể một chuyện thật của em: lúc nào, việc gì.","dau":"Có lần em …"}],"goi_y":["Việc nghĩa không cần to: nhường chỗ, nhặt của rơi, bênh một bạn bị trêu.","Nếu thấy nguy hiểm quá thì gọi người lớn, đó cũng là làm việc nghĩa.","Đề về Nguyệt Nga thì kể một lần có người giúp em, rồi em nhớ ơn, đáp lại thế nào.","Chuyện của em ngắn thôi, hai câu là đủ, miễn có thật."]}],
         "soat": ["Câu Nhắc của em là một **việc làm được**, không chung chung","Em có nhắc tới **một chữ, một việc trong đoạn thơ**","Em kể **chuyện thật**: có lúc nào, có việc gì","Em đếm được từ **năm đến bảy dòng**"],
         "uu_tien": [1,0],
         "muc": [

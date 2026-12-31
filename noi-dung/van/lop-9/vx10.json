@@ -104,7 +104,7 @@
           ] },
         {"id":"b3","dang":"ghep","muc":2,"de":"Nối thứ chữ với đặc điểm.","cap":[["chữ Hán","ghi tiếng Hán, dùng trong thi cử thời xưa"],["chữ Nôm","người Việt làm ra, dựa vào chữ Hán"],["chữ quốc ngữ","ghi tiếng Việt bằng chữ cái La-tinh"]],"goi_y":["Chữ nào là của nước khác? Chữ nào em đang viết?"],"giai":["Chữ Nôm mượn nét chữ Hán mà ghi tiếng Việt.","Chữ quốc ngữ là chữ em đang dùng."],
           "khac": [
-            {"de":"Nối tác phẩm với thứ chữ dùng để viết ra nó.","cap":[["Truyền kì mạn lục của Nguyễn Dữ","chữ Hán"],["Truyện Lục Vân Tiên của Nguyễn Đình Chiểu","chữ Nôm"],["Tiếng đàn mưa của Bích Khê","chữ quốc ngữ"]],"goi_y":["Tác phẩm nào ta phải đọc bản dịch? Ai sống ở thế kỉ XX?"],"giai":["Nam Xương em đọc là bản dịch từ chữ Hán.","Bích Khê sống ở thế kỉ XX, viết chữ quốc ngữ."]}
+            {"de":"Nối tác phẩm với thứ chữ dùng để viết ra nó.","cap":[["Truyền kì mạn lục","chữ Hán"],["Truyện Lục Vân Tiên","chữ Nôm"],["Tiếng đàn mưa","chữ quốc ngữ"]],"goi_y":["Tác phẩm nào ta phải đọc bản dịch? Tác phẩm nào viết ở thế kỉ XX?"],"giai":["Nam Xương em đọc là bản dịch từ chữ Hán.","Bích Khê sống ở thế kỉ XX, viết chữ quốc ngữ."]}
           ] },
         {"id":"b4","dang":"sap-xep","muc":2,"de":"Xếp theo thứ tự trước, sau.","buoc":["Ông cha ta dùng chữ Hán.","Người Việt làm ra chữ Nôm.","Chữ quốc ngữ ra đời, dùng chữ cái La-tinh.","Chữ quốc ngữ thành chữ viết chính thức."],"goi_y":["Chữ Nôm dựa vào chữ nào? Vậy chữ ấy phải có trước."],"giai":["Chữ Hán, chữ Nôm, chữ quốc ngữ ra đời, rồi thành chính thức."],
           "khac": [
@@ -114,7 +114,7 @@
           "khac": [
             {"de":"Vì sao **chữ quốc ngữ** được phổ biến khắp nước, còn chữ Nôm thì không?","dung":"Vì chữ quốc ngữ dễ học hơn nhiều","nhieu":[{"c":"Vì chữ quốc ngữ viết đẹp hơn chữ Nôm","vi":"Đẹp hay không tuỳ người viết. Lí do là ở chuyện học."},{"c":"Vì chữ Nôm không ghi được tiếng Việt","vi":"Chữ Nôm ghi tiếng Việt, có cả Truyện Kiều đấy."}],"goi_y":["Học chữ nào thì vài tháng là đọc được?"],"giai":["Ít chữ cái, ghép lại là đọc được."]}
           ] },
-        {"id":"b6","dang":"chon","muc":2,"de":"Bé Na bảo: “Tờ giấy của cụ viết chữ lạ, chắc không phải tiếng Việt.” Em nói lại thế nào?","dung":"Là tiếng Việt, ghi bằng chữ Nôm","nhieu":[{"c":"Là tiếng Hán, vì chữ vuông nào cũng là tiếng Hán","vi":"Chữ Nôm cũng vuông mà ghi tiếng Việt."},{"c":"Không phải tiếng gì, chỉ là hình vẽ thôi","vi":"Ông đọc lên thành lời được, đâu phải hình vẽ."}],"goi_y":["Ông đọc lên thì bé Na có hiểu không?"],"giai":["Đọc lên hiểu liền thì là tiếng Việt."],
+        {"id":"b6","dang":"chon","muc":2,"de":"Tờ giấy cũ viết chữ vuông, nhiều nét. Ông đọc lên, bé Na nghe hiểu hết, mà vẫn bảo: “Chữ lạ thế này chắc không phải tiếng Việt.” Em nói lại thế nào?","dung":"Là tiếng Việt, ghi bằng chữ Nôm","nhieu":[{"c":"Là tiếng Hán, vì chữ vuông nào cũng là tiếng Hán","vi":"Chữ Nôm cũng vuông mà ghi tiếng Việt."},{"c":"Không phải tiếng gì, chỉ là hình vẽ thôi","vi":"Ông đọc lên thành lời được, đâu phải hình vẽ."}],"goi_y":["Bé nghe ông đọc thì có hiểu không?"],"giai":["Đọc lên hiểu liền thì là tiếng Việt."],
           "khac": [
             {"de":"Nam bảo: “Trước khi có chữ quốc ngữ thì chưa có tiếng Việt.” Em nói lại thế nào?","dung":"Có tiếng Việt từ lâu rồi, chỉ là ghi bằng chữ khác","nhieu":[{"c":"Nam nói đúng, có chữ rồi thì mới có tiếng nói","vi":"Em bé chưa biết chữ vẫn biết nói đấy thôi."},{"c":"Trước đó người Việt nói tiếng Hán, không nói tiếng Việt","vi":"Chữ Nôm có từ rất lâu, chính là để ghi tiếng Việt."}],"goi_y":["Em bé chưa đi học có biết nói không?"],"giai":["Tiếng nói có trước, chữ viết đến sau."]}
           ] },
@@ -137,7 +137,7 @@
         {"xoa":true,"noi":"Mặc áo nào là có luật. Đứng trước e, ê, i thì dùng chữ ca. Đi với u thành quờ thì dùng chữ quy. Còn lại dùng chữ xê.","bang":"trước **e, ê, i** (y) → **k**: kẻ, kể, kim, kỹ\nđi với **u** thành **qu** → quà, quê\ncòn lại → **c**: ca, cô, cũ"},
         {"xoa":true,"noi":"Âm gờ với âm ngờ cũng vậy. Trước e, ê, i thì phải thêm chữ hát vào. Bởi thế cái ghế phải có chữ hát.","bang":"trước **e, ê, i**:\ng → **gh**: ghế, ghi, ghe\nng → **ngh**: nghe, nghề, nghỉ"},
         {"xoa":true,"noi":"Ngược lại, có con chữ lại đọc thành hai kiểu. Em đọc to hai tiếng này xem chữ a có giống nhau không.","bang":"t**a**i – t**a**y","cho":4},
-        {"xoa":true,"noi":"Trong tay, chữ a đọc ngắn hẳn, gần như ă. Một chữ, hai âm. Bởi vậy viết đúng thì phải nhớ, không chỉ nghe.","bang":"t**a**i: a dài | t**a**y: a ngắn, như ă\n→ một con chữ, hai âm"},
+        {"xoa":true,"noi":"Ở tiếng tay, chữ a đọc ngắn hẳn, gần như ă. Một chữ, hai âm. Bởi vậy viết đúng thì phải nhớ, không chỉ nghe.","bang":"t**a**i: a dài | t**a**y: a ngắn, như ă\n→ một con chữ, hai âm"},
         {"xoa":true,"noi":"Đến lượt em. Từ nào viết đúng?","bang":"trước **e, ê, i** thì thêm **h**","chon":["nghỉ ngơi","ngỉ ngơi","nghỉ nghơi"],"dung":0,"khen":"Ông mà dán được tờ giấy này lên ghế chắc ngồi cả ngày.","khen_lai":"Chuẩn rồi, nghỉ có chữ hát vì đứng trước i, còn ngơi thì không.","sua":[null,"Tiếng đầu có chữ i đứng sau, phải thêm gì vào em nhỉ?","Tiếng đầu đúng rồi. Còn tiếng sau, chữ đứng ngay sau có phải e, ê, i không?"]},
         {"xoa":true,"noi":"Loại lỗi thứ hai là do cách nói từng vùng. Có nơi nói chờ với trờ như nhau, có nơi sờ với xờ như nhau, hay hỏi với ngã như nhau.","bang":"Nói quen miệng → viết lẫn:\n**ch / tr**, **s / x**, **l / n**, **d / gi / r**, **hỏi / ngã**"},
         {"xoa":true,"noi":"Nói theo vùng mình thì chẳng sao, hay là khác. Nhưng viết thì cả nước viết một kiểu, để ai đọc cũng hiểu như nhau.","bang":"Nói: theo **quê mình**, không sao\nViết: **cả nước một kiểu**"},
@@ -145,7 +145,7 @@
         {"xoa":true,"noi":"Vẫn chưa chắc thì tra từ điển, và ghi vào một góc vở những chữ mình hay sai. Sai lần này, lần sau nhìn góc vở là nhớ.","bang":"Ngờ ngợ → **ghép từ** → **tra** → ghi **góc vở**","dang":"leo"}
       ],
       "ghi_nho": [
-        "Đứng trước **e, ê, i** thì viết **k, gh, ngh**. Các chữ khác thì viết c, g, ng.",
+        "Đứng trước **e, ê, i** thì viết **k, gh, ngh**. Trước các chữ khác thì viết c, g, ng. Âm cờ đi với u, như quà, quê, thì viết **qu**.",
         "Nói theo vùng thì được, viết thì cả nước **một kiểu**. Hay lẫn: ch/tr, s/x, l/n, d/gi/r, hỏi/ngã.",
         "Chữ ngờ ngợ thì **ghép với từ khác** để đoán nghĩa, rồi tra từ điển, ghi vào góc vở."
       ],
@@ -180,7 +180,7 @@
           ] },
         {"id":"c8","dang":"chon","muc":3,"de":"Dòng nào **không có** lỗi chính tả?","dung":"Nghỉ hè, em về quê, nghe bà kể chuyện.","nhieu":[{"c":"Nghỉ hè, em về quê, nge bà kể truyện.","vi":"Nge thiếu h. Kể chuyện viết ch."},{"c":"Ngỉ hè, em về quê, nghe bà kể chuyện.","vi":"Ngỉ thiếu h."}],"goi_y":["Dò từng tiếng có e, ê, i. Rồi xem kể chuyện hay kể truyện."],"giai":["Nghỉ, nghe có ngh. Kể chuyện viết ch, còn quyển truyện viết tr."],
           "khac": [
-            {"dung":"Truyện Kiều là quyển truyện bà em kể nhiều nhất.","nhieu":[{"c":"Truyện Kiều là quyển chuyện bà em kể nhiều nhất.","vi":"Quyển truyện, thứ để đọc, thì viết tr."},{"c":"Truyện Kiều là quyển truyện bà em cể nhiều nhất.","vi":"Trước ê phải viết k."}],"goi_y":["Dò từng tiếng có e, ê, i. Rồi xem quyển truyện hay quyển chuyện."],"giai":["Truyện để đọc viết tr, trò chuyện viết ch. Trước ê viết k."]}
+            {"dung":"Bà nghe thơ từ bé, thuộc cả đoạn, hay kể lại cho em.","nhieu":[{"c":"Bà nge thơ từ bé, thuộc cả đoạn, hay kể lại cho em.","vi":"Trước e phải viết ngh."},{"c":"Bà nghe thơ từ bé, thuộc cả đoạn, hay cể lại cho em.","vi":"Trước ê phải viết k."}],"goi_y":["Dò từng tiếng có e, ê, i đứng sau âm ngờ, âm cờ."],"giai":["Âm ngờ trước e viết ngh, âm cờ trước ê viết k."]}
           ] }
       ]
     }

@@ -169,7 +169,7 @@
           ] }
       ],
       "viet": {
-        "theo": "xh2/b",
+        "theo": ["xh2/b","xh1/b"],
         "phan": [{"ten":"Thực trạng","khung":[{"ten":"Trông thế nào","viec":"Chuyện ấy đang diễn ra ra sao? Cho người đọc nhìn thấy."},{"ten":"Vì đâu","viec":"Hai lí do: một dễ thấy, một nằm sâu hơn.","dau":"… Sâu hơn nữa, …"}],"goi_y":["Kể một cảnh ở nhà, một cảnh ở trường hay ngoài đường.","Đừng dừng ở “do ý thức kém”. Hỏi thêm: vì đâu nữa?"]},{"ten":"Hại gì","khung":[{"ten":"Hại gần","viec":"Người chịu hại đầu tiên là ai?","dau":"Trước hết, …"},{"ten":"Ví","viec":"Một chuyện thật: ai, việc gì, kết quả ra sao. Hoặc một tin đã đọc, nói rõ ở đâu."},{"ten":"Hại xa","viec":"Để lâu thì hại tới ai nữa?","dau":"Để lâu, …"}],"goi_y":["Câu Ví phải đỡ đúng cho câu ngay trên nó.","Không nhớ chắc con số thì kể chuyện mình thấy."]}],
         "soat": ["Câu Trông thế nào có **cảnh** nhìn thấy được, không phải “rất phổ biến”","Câu Vì đâu **không dừng** ở “ý thức kém”","Câu Ví có **người, việc, kết quả**, hoặc nói rõ đọc ở đâu","Cái hại đi **từ gần ra xa**, bước này chạm bước kia"],
         "uu_tien": [1,0],

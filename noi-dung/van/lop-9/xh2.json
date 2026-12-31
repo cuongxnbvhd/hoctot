@@ -113,7 +113,7 @@
           ] }
       ],
       "viet": {
-        "theo": "xh1/b",
+        "theo": ["xh1/b"],
         "phan": [{"ten":"Mở bài","khung":[{"ten":"Gọi","viec":"Một cảnh nhỏ em gặp, dính liền vấn đề."},{"ten":"Đề","viec":"Gọi tên vấn đề, dùng đúng chữ của đề."},{"ten":"Ý","viec":"Vì sao phải bàn chuyện này?","dau":"Chuyện này cần bàn, vì …"}],"goi_y":["Mở trang bốn câu hỏi hôm trước. Cảnh ở câu một làm câu Gọi được đấy.","Bí câu Ý thì hỏi: nếu cứ để yên thì sao?"]},{"ten":"Giải thích","khung":[{"ten":"Là gì","viec":"Nói vấn đề bằng lời dễ, như nói cho em nhỏ nghe.","dau":"… là …"},{"ten":"Rõ thêm","viec":"Gồm những việc nào, hoặc dễ nhầm với chuyện gì?"}],"goi_y":["Nói thử cho một em nhỏ nghe. Em ấy hỏi “là sao ạ” thì đổi lời dễ hơn."]}],
         "soat": ["Đọc riêng mở bài cũng biết bàn **chuyện gì**","Câu Ý nói được **vì sao phải bàn**, không chỉ “rất quan trọng”","Đoạn giải thích **không nói lại y nguyên** chữ của đề","Em xuống dòng, lùi vào khi sang đoạn thứ hai"],
         "uu_tien": [0,1],

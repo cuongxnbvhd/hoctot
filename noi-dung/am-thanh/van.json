@@ -1,6 +1,6 @@
 {
 "giong": "Đoan Trang",
-"nhip": 0.735,
+"nhip": 0.732,
 "loi": {
 "Nam với Hà cùng xin nuôi mèo. Mỗi bạn nói một câu. Em đọc thử hai câu trên bảng xem.": {
 "f": "van/5a38607e38.mp3",
@@ -34038,6 +34038,462 @@
 [
 9,
 2.2
+]
+]
+},
+"Hai trăm chữ với bốn trăm chữ, khác nhau ở đâu? Bài Từ đoạn hai trăm chữ lên bài, phần một: phân tích hay kể lại?": {
+"f": "van/0f494b0457.mp3",
+"d": 8.19,
+"m": [
+[
+11,
+3.97
+]
+]
+},
+"Tối qua Nam xem bóng đá với ông. Bình luận viên nói: bóng tới chân số mười, số mười chuyền, số chín sút, vào!": {
+"f": "van/b59dd98e71.mp3",
+"d": 8.03,
+"m": [
+[
+8,
+2.38
+]
+]
+},
+"Ông bảo: cái ấy mắt ông thấy rồi. Sang kênh khác, người kia nói: số mười nhìn sang trái mà chuyền sang phải, cả hàng thủ chạy nhầm.": {
+"f": "van/4074b45f51.mp3",
+"d": 8.58,
+"m": [
+[
+8,
+2.36
+]
+]
+},
+"Cùng một bàn thắng, hai cách nói. Theo em, ông thích nghe người nào hơn, và vì sao?": {
+"f": "van/c7effec4be.mp3",
+"d": 5.7,
+"m": [
+[
+7,
+2.29
+]
+]
+},
+"Người đầu nói lại điều ai cũng thấy. Người sau chỉ ra chỗ hay mà mình bỏ lỡ. Người chấm bài cũng như ông: truyện ấy họ đọc rồi.": {
+"f": "van/cc3fda7ec4.mp3",
+"d": 8.51,
+"m": [
+[
+8,
+2.65
+],
+[
+18,
+5.76
+]
+]
+},
+"Đoạn hai trăm chữ thì ít chỗ để kể. Lên bài bốn trăm chữ, thấy còn trống nhiều, ai cũng dễ lấy chuyện kể ra lấp vào.": {
+"f": "van/a78080a61c.mp3",
+"d": 8.7,
+"m": [
+[
+9,
+3.51
+]
+]
+},
+"Em nhìn hai câu cùng nói về cái bóng trong truyện Nam Xương. Câu nào kể lại, câu nào phân tích?": {
+"f": "van/fb81c1b277.mp3",
+"d": 5.59,
+"m": [
+[
+13,
+3.52
+]
+]
+},
+"Cô chỉ em phép thử. Che câu bên trái, người đã đọc truyện chẳng mất gì: đó là câu kể. Che câu bên phải, mất điều nàng nhớ chồng: đó là phân tích.": {
+"f": "van/4322298753.mp3",
+"d": 10.44,
+"m": [
+[
+5,
+1.81
+],
+[
+20,
+6.63
+]
+]
+},
+"Chưa chắc thì hỏi thêm hai câu. Nó chỉ vào chữ nào, việc nào trong bài? Rồi nó nói chữ ấy cho thấy điều gì?": {
+"f": "van/709a2c3ab5.mp3",
+"d": 7.74,
+"m": [
+[
+7,
+2.56
+],
+[
+16,
+4.3
+]
+]
+},
+"Ví với Thấy, bạn cũ của em đấy. Có Ví mà thiếu Thấy thì mới là kể. Có cả hai, dù trong một câu, là phân tích.": {
+"f": "van/1cf4ffda57.mp3",
+"d": 7.58,
+"m": [
+[
+8,
+2.3
+],
+[
+17,
+4.64
+]
+]
+},
+"Coi chừng bị lừa. Có hai chữ cho thấy chưa chắc đã là phân tích. Phải xem sau hai chữ ấy có điều gì mới không.": {
+"f": "van/c39289a38c.mp3",
+"d": 6.72,
+"m": [
+[
+4,
+1.83
+],
+[
+15,
+4.57
+]
+]
+},
+"Câu kể không có tội. Một câu kể làm chỗ đứng cho câu Thấy ở ngay sau thì rất tốt. Ba câu liền chỉ kể, bài mới trôi mất.": {
+"f": "van/441baddf90.mp3",
+"d": 7.94,
+"m": [
+[
+5,
+1.75
+],
+[
+20,
+5.37
+]
+]
+},
+"Đến lượt em. Lão Hạc vừa bán con chó, sang báo tin cho ông giáo. Câu nào là câu phân tích?": {
+"f": "van/b147056173.mp3",
+"d": 6.51,
+"m": [
+[
+3,
+1.46
+],
+[
+15,
+5.48
+]
+]
+},
+"Tinh lắm. Câu ấy chỉ vào một chữ, rồi nói chữ ấy để lộ điều gì.": {
+"f": "van/958279b530.mp3",
+"d": 4.71,
+"m": [
+[
+2,
+1.19
+]
+]
+},
+"Đúng rồi. Có chữ cố làm chứng, lại nói ra được lòng lão.": {
+"f": "van/f7763f3a59.mp3",
+"d": 4.45,
+"m": [
+[
+2,
+1.43
+]
+]
+},
+"Em che câu này đi xem, người đã đọc truyện có mất gì không? Em chọn lại nhé.": {
+"f": "van/c6d913c2af.mp3",
+"d": 5.16,
+"m": [
+[
+14,
+4.38
+]
+]
+},
+"Khen thế thì truyện nào nghe cũng vừa. Câu nào chỉ vào một chữ trong truyện?": {
+"f": "van/4a9f2cc6f7.mp3",
+"d": 4.49,
+"m": [
+[
+8,
+2.74
+]
+]
+},
+"Còn một việc trước khi viết: đọc đề, gạch chân. Tác phẩm nào? Cả bài hay một đoạn? Hỏi chung, hay chỉ hỏi một nhân vật?": {
+"f": "van/61a772de65.mp3",
+"d": 7.79,
+"m": [
+[
+10,
+3.44
+],
+[
+13,
+4.7
+],
+[
+18,
+6.22
+]
+]
+},
+"Giờ em làm vài câu cho quen mắt. Xong thì lấy vở, cô đưa hai câu kể, em chữa thành hai câu phân tích.": {
+"f": "van/3fc7a0414a.mp3",
+"d": 6.68,
+"m": [
+[
+8,
+2.44
+]
+]
+},
+"Câu phân tích hay mà đặt nhầm chỗ thì cũng phí. Bài Từ đoạn hai trăm chữ lên bài, phần hai: lập dàn ý.": {
+"f": "van/f88fec1288.mp3",
+"d": 7.36,
+"m": [
+[
+11,
+3.58
+]
+]
+},
+"Chú Tám may áo dài ở đầu ngõ. Khách đưa tấm lụa đẹp, chú chưa cầm kéo vội. Chú lấy thước dây ra đo, ghi vào một tờ giấy.": {
+"f": "van/e3ca067699.mp3",
+"d": 8.64,
+"m": [
+[
+8,
+2.83
+],
+[
+18,
+6.07
+]
+]
+},
+"Bé Na đứng xem, sốt ruột: sao chú không cắt luôn cho nhanh ạ? Em đoán xem chú Tám trả lời thế nào.": {
+"f": "van/a92bd4bb31.mp3",
+"d": 7.03,
+"m": [
+[
+14,
+5.14
+]
+]
+},
+"Chú bảo: cắt nhầm một đường là hỏng cả tấm lụa. Viết bài cũng thế, viết tới giữa chừng mới thấy sai thì hết giờ rồi.": {
+"f": "van/5e45b192dc.mp3",
+"d": 8.01,
+"m": [
+[
+11,
+4.26
+]
+]
+},
+"Tờ giấy đo của bài văn là dàn ý. Em không phải làm mới hết đâu, đoạn hai trăm chữ của em có gần đủ mảnh rồi.": {
+"f": "van/2dd513d6f7.mp3",
+"d": 7.16,
+"m": [
+[
+9,
+2.8
+]
+]
+},
+"Em xem cô kéo dài nó ra. Câu Tên nở thành mở bài. Mỗi đôi Chọn, Thấy nở thành một đoạn. Nhớ với Kết nở thành kết bài.": {
+"f": "van/03d596f0c5.mp3",
+"d": 8.75,
+"m": [
+[
+7,
+2.39
+],
+[
+13,
+4.2
+],
+[
+21,
+7.23
+]
+]
+},
+"Trước kết bài, thêm một đoạn nữa: cách viết. Đề thi gọi là đặc sắc nghệ thuật. Thế là năm đoạn, đúng khung lớp tám em từng dùng.": {
+"f": "van/ed34683398.mp3",
+"d": 8.87,
+"m": [
+[
+9,
+2.94
+]
+]
+},
+"Dài ngắn thì sao? Bốn trăm chữ, em chia: mở bài, kết bài mỗi đoạn chừng năm chục chữ, ba đoạn giữa mỗi đoạn chừng một trăm.": {
+"f": "van/b2531ad47b.mp3",
+"d": 8.93,
+"m": [
+[
+4,
+1.64
+]
+]
+},
+"Cô đo thử bài Nỗi niềm chinh phụ. Mỗi đoạn giữa, cô ghi hai thứ: Ý, và chữ làm chứng.": {
+"f": "van/5cd2ac27a7.mp3",
+"d": 6.61,
+"m": [
+[
+8,
+2.5
+]
+]
+},
+"Ý là trả lời câu hỏi: phần này cho thấy lòng người ra sao? Còn ghi hai người chia tay, thì mới là ghi việc.": {
+"f": "van/9e1d431cd7.mp3",
+"d": 6.81,
+"m": [
+[
+14,
+4.28
+]
+]
+},
+"Bài phân tích hay hỏng ngay từ chỗ này. Dàn ý mà toàn ghi việc, thì lúc viết thế nào cũng thành kể lại.": {
+"f": "van/e3c6378190.mp3",
+"d": 6.47,
+"m": [
+[
+9,
+2.8
+]
+]
+},
+"Đến lượt em. Cả ba dòng đều nói về lúc lão Hạc báo tin bán chó. Dòng nào là ghi ý?": {
+"f": "van/8036e3b12c.mp3",
+"d": 5.43,
+"m": [
+[
+3,
+1.5
+],
+[
+16,
+4.46
+]
+]
+},
+"Trúng rồi. Dòng ấy nói ra điều nằm trong lòng lão, viết lên là thành phân tích ngay.": {
+"f": "van/eb47dcd683.mp3",
+"d": 5.58,
+"m": [
+[
+2,
+1.33
+]
+]
+},
+"Em tìm ra rồi. Tự trách là chuyện trong lòng, không phải việc xảy ra.": {
+"f": "van/dec7630cc5.mp3",
+"d": 4.57,
+"m": [
+[
+4,
+1.93
+]
+]
+},
+"Báo tin, hỏi, khóc: ba việc liền nhau. Dòng nào nói vì sao lão khóc?": {
+"f": "van/5301ec20f5.mp3",
+"d": 4.86,
+"m": [
+[
+8,
+3.56
+]
+]
+},
+"Đấy là việc của hai người kia. Em tìm dòng nói về lòng của lão nhé.": {
+"f": "van/6ac239b7eb.mp3",
+"d": 4.16,
+"m": [
+[
+7,
+2.41
+]
+]
+},
+"Đo xong thì ướm thử: hai ý có trùng nhau không? Nàng buồn, nàng rất buồn, thì vẫn chỉ là một ý thôi.": {
+"f": "van/6c5e4a0f23.mp3",
+"d": 7.55,
+"m": [
+[
+11,
+3.74
+]
+]
+},
+"Đo mấy phút mà khỏi cắt nhầm cả bài. Em lấy vở ra, tự đo một bài thơ. Giữ kĩ trang ấy, mấy hôm nữa em may thành áo.": {
+"f": "van/11e821abd9.mp3",
+"d": 7.57,
+"m": [
+[
+9,
+2.34
+],
+[
+18,
+5.44
+]
+]
+},
+"Dàn ý trong vở em còn thiếu hai đầu. Mình học nốt bài Từ đoạn hai trăm chữ lên bài, phần ba: viết mở bài, kết bài.": {
+"f": "van/b68e32363b.mp3",
+"d": 7.85,
+"m": [
+[
+9,
+2.76
+]
+]
+},
+"Tối văn nghệ, chú dẫn chương trình bước ra, nói một tràng: đây là giọng ca tuyệt vời, làm say lòng bao người. Rồi chú lui vào.": {
+"f": "van/d4bfd32fef.mp3",
+"d": 9.23,
+"m": [
+[
+23,
+8.12
+]
+]
+},
+"Cả sân ngơ ngác. Chú quên mất điều gì rồi, em biết không?": {
+"f": "van/a0df7de13a.mp3",
+"d": 3.63,
+"m": [
+[
+4,
+1.54
 ]
 ]
 }

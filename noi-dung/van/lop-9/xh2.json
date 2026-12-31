@@ -15,7 +15,7 @@
         {"xoa":true,"noi":"Còn câu Đề, em dùng đúng chữ của đề. Đề nói mượn đồ quên trả, em đừng đổi thành ý thức của học sinh. Nghe to mà lệch.","bang":"đề: **mượn đồ mà quên trả**\n“ý thức của học sinh hiện nay” ✗ rộng quá"},
         {"xoa":true,"noi":"Đến lượt em. Mở bài trên bảng thiếu câu nào?","bang":"“Giờ ra chơi, Nam đi khắp lớp hỏi cái thước của mình. Cứ thế mãi, lớp mình sẽ không còn ai dám cho mượn.”","chon":["Thiếu câu Gọi","Thiếu câu Đề","Thiếu câu Ý"],"dung":1,"khen":"Tinh lắm! Chưa ai nói ra mấy chữ mượn mà quên trả, người đọc cứ phải đoán.","khen_lai":"Lần này em bắt được rồi: thiếu câu gọi tên vấn đề.","sua":["Nam đi hỏi cái thước là câu Gọi rồi đấy. Em dò xem câu nào nói thẳng tên vấn đề.",null,"Câu cuối đã nói để yên thì sao, đó là câu Ý. Em tìm lại xem."]},
         {"xoa":true,"noi":"Lỗi hay gặp nhất: mở bằng câu từ xưa đến nay, xã hội ngày càng phát triển. Câu ấy đặt lên đầu bài nào cũng vừa, tức là chưa nói gì cả.","bang":"“Từ xưa đến nay, xã hội…” ✗\nbài nào cũng vừa = **chưa nói gì**","dang":"nghi"},
-        {"xoa":true,"noi":"Mở bài chỉ cần chừng bốn mươi chữ, có khi hơn một chút. Nói trúng rồi thì vào việc, đừng bắt cả đội đứng đợi.","bang":"Gọi – Đề – Ý\nchừng **40 chữ**","dang":"leo"}
+        {"xoa":true,"noi":"Mở bài chỉ cần chừng năm mươi chữ, có khi hơn một chút. Nói trúng rồi thì vào việc, đừng bắt cả đội đứng đợi.","bang":"Gọi – Đề – Ý\nchừng **50 chữ**","dang":"leo"}
       ],
       "ghi_nho": [
         "Mở bài theo khung **Gọi, Đề, Ý**. Đọc riêng mở bài cũng phải biết bài bàn chuyện gì.",

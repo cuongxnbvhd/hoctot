@@ -96,6 +96,7 @@
   "chang": [
     { "id": "tb1", "lop": 9, "ten": "Đọc nghị luận xã hội", "file": "lop-9/tb1.json" },
     { "id": "tb2", "lop": 9, "ten": "Bài ca chúc Tết thanh niên", "file": "lop-9/tb2.json" },
+    { "id": "tb3", "lop": 9, "ten": "Đọc bài về danh lam, di tích", "file": "lop-9/tb3.json" },
     { "id": "tb4", "lop": 9, "ten": "Biến đổi, mở rộng câu", "file": "lop-9/tb4.json" },
     { "id": "tb5", "lop": 9, "ten": "Viết bài giới thiệu danh lam", "file": "lop-9/tb5.json" }
   ] },

@@ -59,6 +59,11 @@
     { "id": "dv8", "lop": 9, "ten": "Bàn một chuyện đời sống", "file": "lop-9/dv8.json" },
     { "id": "dv9", "lop": 9, "ten": "Làm câu đoạn văn đúng giờ", "file": "lop-9/dv9.json" }
   ] },
+  { "id": "truyen-nghi-luan", "ten": "Truyện và nghị luận văn học", "dich": "Đỉnh Truyện và nghị luận", "thi": { "id": "thi-nl", "file": "thi/thi-nl.json" }, "ki": 1,
+  "chang": [
+    { "id": "nl1", "lop": 9, "ten": "Đọc bài bàn về tác phẩm", "file": "lop-9/nl1.json" },
+    { "id": "nl2", "lop": 9, "ten": "Dẫn lời, ghi nguồn", "file": "lop-9/nl2.json" }
+  ] },
   { "id": "doc-sach", "ten": "Đọc cùng sách", "dich": "Đỉnh Đọc cùng sách",
   "chang": [
     { "id": "sg1", "lop": 6, "ten": "Bài học đường đời đầu tiên", "file": "lop-6/sg1.json", "sau": "dh1", "moi": "Em đọc được truyện rồi. Thử với truyện trong sách nhé?", "sach": { "v6t1": [12, 13, 14, 15, 16, 17, 18] } },

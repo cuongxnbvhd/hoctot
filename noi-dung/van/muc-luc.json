@@ -63,7 +63,8 @@
   "chang": [
     { "id": "vx1", "lop": 9, "ten": "Nam Xương: chuyện và người", "file": "lop-9/vx1.json" },
     { "id": "vx2", "lop": 9, "ten": "Nam Xương: cái bóng", "file": "lop-9/vx2.json" },
-    { "id": "vx3", "lop": 9, "ten": "Điển tích và chữ Hán Việt", "file": "lop-9/vx3.json" }
+    { "id": "vx3", "lop": 9, "ten": "Điển tích và chữ Hán Việt", "file": "lop-9/vx3.json" },
+    { "id": "vx4", "lop": 9, "ten": "Sơn Tinh – Thuỷ Tinh", "file": "lop-9/vx4.json" }
   ] },
   { "id": "doc-sach", "ten": "Đọc cùng sách", "dich": "Đỉnh Đọc cùng sách",
   "chang": [

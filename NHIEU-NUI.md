@@ -1,6 +1,6 @@
 # Làm nhiều núi cùng lúc
 
-Cho phiên điều hành và ba phiên soạn. Đợt nào làm núi nào: LO-TRINH.md mục "Toán 9", phần "Ba núi cùng lúc". Rút từ đợt 1 (núi 2, 3, 7, ngày 29/12/2026), đợt 2 (núi 4, 5, 6, đêm 29 sang 30/12/2026) đợt 3 (núi 8, 9, kiểm tra học kì 1, ngày 30/12/2026) và đợt 4 (kiểm tra học kì 2, cuối năm, chiều tối 30/12/2026, một phiên làm cả hai).
+Cho phiên điều hành và ba phiên soạn. Đợt nào làm núi nào: LO-TRINH.md mục "Toán 9", phần "Ba núi cùng lúc", và mục "Văn 9", phần "Thứ tự làm". Viết từ các đợt Toán; làm môn Văn thì đọc thêm phần "Môn Văn thì đổi" ở cuối mục 3. Rút từ đợt 1 (núi 2, 3, 7, ngày 29/12/2026), đợt 2 (núi 4, 5, 6, đêm 29 sang 30/12/2026) đợt 3 (núi 8, 9, kiểm tra học kì 1, ngày 30/12/2026) và đợt 4 (kiểm tra học kì 2, cuối năm, chiều tối 30/12/2026, một phiên làm cả hai).
 
 ## 1. Bốn đợt thực tế ra sao
 
@@ -75,7 +75,7 @@ Bản đầu của hai bài chỉ mất 26 phút, còn lại là rà và sửa. 
 **Gộp**, từng núi một theo số núi: `git merge --no-ff --no-commit <nhánh>`, gỡ chỗ vướng, `kiem-tra.js` hết lỗi, commit, rồi mới tới núi kế.
 
 - `noi-dung/toan/muc-luc.json`: giữ cả hai bên, xếp đúng thứ tự núi.
-- `noi-dung/am-thanh/toan.json`: `PYTHONUTF8=1 python cong-cu/nhieu-nui/hop-tieng.py <mã commit gốc> HEAD MERGE_HEAD noi-dung/am-thanh/toan.json`, phải báo thiếu file 0. Đừng chọn một bên: `tao-giong.py` xoá mọi file tiếng không có tên trong sổ rồi đọc lại từ đầu. Chỉ chạy `tao-giong.py` khi đã gộp đủ.
+- Sổ tiếng của môn, `toan.json`, `van.json` hay `anh.json`: `PYTHONUTF8=1 python cong-cu/nhieu-nui/hop-tieng.py <mã commit gốc> HEAD MERGE_HEAD noi-dung/am-thanh/<môn>.json`, phải báo đúng tên sổ và thiếu file 0. Thêm `--thu` thì chỉ đếm. Đừng chọn một bên: `tao-giong.py` xoá mọi file tiếng không có tên trong sổ rồi đọc lại từ đầu. Chỉ chạy `tao-giong.py` khi đã gộp đủ.
 - `cong-cu/kiem-tra.js`: giữ đủ của mọi bên. Phần soát riêng của mỗi núi trả về `null` nghĩa là "không phải câu của tôi", nên xếp cho phần hẹp hỏi trước, phần rộng hỏi sau (đang là: hệ, tần số, rồi `hep` gồm lượng giác, đường tròn, bậc hai, sau cùng bất phương trình, căn).
 - Ba bên cùng thêm vào một chỗ thì viết đoạn mã gỡ, thử trên bản nháp trước, `node --check` rồi mới chép vào.
 - Gộp xong thì so danh sách soát của từng chặng trước và sau khi gộp (`kiem-tra.js <chặng>` ở worktree của núi và ở đây), khác chỗ nào phải hiểu vì sao.
@@ -121,6 +121,15 @@ Công cụ tự để ảnh của mỗi worktree ra thư mục riêng và ghi gi
 - Sau vòng 2 mà còn đổi đề hay đáp án thì nhờ thêm một người giải lại đúng các câu ấy.
 
 **Báo cáo cuối**, ghi ra file ở chỗ phiên điều hành chỉ: (1) nhánh, commit cuối, file đã sửa ngoài `noi-dung/`; (2) giờ của từng khâu, lần hết hạn mức; (3) kết quả rà từng vòng; (4) bảng chặng để chép vào LO-TRINH.md; (5) ký hiệu, loại hình, trường mới để chép vào SOAN-BAI.md; (6) câu nhờ anh nghe; (7) chỗ đã vấp, phím máy tính cầm tay chưa bấm thử; (8) lệnh thử và kết quả thật, điều chưa kiểm được.
+
+### Môn Văn thì đổi
+
+- **Đọc** LO-TRINH.md mục "Môn Văn, lớp 6 đến 8" (tên khung, chuyện mở bài đã dùng) và mục "Văn 9", SOAN-BAI.md mục 1 đến 11 và 14, thay cho phần Toán 9. Bài mẫu để noi theo: `dv1`, `dv5`, `dv9`. Bản khảo sát sách và đề thi nằm ngoài kho, đọc phần bài của núi mình rồi mở lại sách.
+- **Máy gần như không soát được đúng sai**, `lam-sai.mjs` chỉ dùng cho Toán, nên người rà là chỗ dựa duy nhất. Mỗi núi ít nhất hai vòng, người rà tự làm từng câu, từng bản thay trước khi nhìn đáp án. Tìm: hai đáp án cùng đúng (`ghep-cau`, `sap-xep` thì thử hết cách xếp), hỏi điều chưa dạy, đáp án đúng dài hơn hẳn nên đoán được, trích sai chữ, trỏ `doc` sai đoạn, bài mẫu ngoài khoảng số chữ, tên khung đặt mới cho việc cũ, lời giảng không khớp bảng.
+- **Bài của tác giả** thì chỉ lấy bài có trong LO-TRINH.md hay lời giao, dò từng chữ với ít nhất hai nguồn (một là ảnh trang sách nếu sách có), ghi nguồn và chỗ dị bản vào báo cáo.
+- **Chấm thử thang điểm**: mỗi đề viết đưa cho hai người rà chưa thấy thang tự đặt điểm nào, chấm riêng ba bài không ghi tên: bài mẫu, bài chưa đủ điểm (`yeu`), một bài viết gọn mà đúng. Hai người lệch nhau hay lệch với `yeu` ở ô nào thì lời của ô ấy còn hở, sửa rồi chấm lại.
+- **Thử phần viết vở**: `viet.mjs van9`, `viet.mjs dai`, `viet.mjs tran`. Đáp án dài ngắn thì đếm bằng máy: đáp án đúng dài nhất ở quá một phần ba số câu `chon` là phải sửa.
+- **Đừng để lộ nơi thi**: tên nơi ra đề trong bản khảo sát không ghi vào bài, vào lời commit hay báo cáo nằm trong kho.
 
 ## 4. Làm thêm bài kiểm tra hay đề luyện
 

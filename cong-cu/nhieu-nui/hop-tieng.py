@@ -1,9 +1,12 @@
 # HỢP SỔ TIẾNG khi gộp một núi làm ở nhánh riêng. Giữ mọi câu của cả hai bên; câu có ở gốc mà một bên đã bỏ thì bỏ.
-#   python cong-cu/nhieu-nui/hop-tieng.py <mã commit gốc> HEAD MERGE_HEAD noi-dung/am-thanh/toan.json
-# Gọi ở gốc kho, giữa lúc "git merge --no-commit" đang vướng. Không ghi tên file ra thì chỉ đếm thử.
-import json, subprocess, sys
-goc, ta, ho = sys.argv[1:4]
-P = 'noi-dung/am-thanh/toan.json'
+#   python cong-cu/nhieu-nui/hop-tieng.py <mã commit gốc> HEAD MERGE_HEAD <sổ của môn> [--thu]
+#   sổ của môn: noi-dung/am-thanh/toan.json, van.json hay anh.json. Có --thu thì chỉ đếm, không ghi.
+# Gọi ở gốc kho, giữa lúc "git merge --no-commit" đang vướng.
+import json, os, re, subprocess, sys
+if len(sys.argv) < 5: sys.exit('Gọi: hop-tieng.py <mã commit gốc> HEAD MERGE_HEAD noi-dung/am-thanh/<môn>.json [--thu]')
+goc, ta, ho, P = sys.argv[1:5]
+P = P.replace(os.sep, '/')
+if not re.fullmatch(r'noi-dung/am-thanh/[a-z]+\.json', P): sys.exit(f'sổ tiếng phải là noi-dung/am-thanh/<môn>.json, không phải {P}')
 git = lambda *a: subprocess.run(['git', *a], capture_output=True, check=True).stdout.decode('utf-8')
 doc = lambda r: json.loads(git('show', f'{r}:{P}'))
 tep = lambda r: set(git('ls-tree', '-r', '--name-only', r, P[:-5]).split())
@@ -16,6 +19,6 @@ for k, v in list(t['loi'].items()) + [(k, v) for k, v in h['loi'].items() if k n
     khac += k in t['loi'] and k in h['loi'] and t['loi'][k] != h['loi'][k]
     loi[k] = v
 ts = tep(ta) | tep(ho); thieu = [v['f'] for v in loi.values() if 'noi-dung/am-thanh/' + v['f'] not in ts]
-print(f"gốc {len(g['loi'])}, ta {len(t['loi'])}, họ {len(h['loi'])}, hợp {len(loi)}; cùng câu khác số đo {khac} (lấy của ta); thiếu file {len(thieu)}")
-if len(sys.argv) > 4:
-    open(sys.argv[4], 'w', encoding='utf-8', newline='\n').write(json.dumps({**t, 'loi': loi}, ensure_ascii=False, indent=0) + '\n')
+print(f"{P}: gốc {len(g['loi'])}, ta {len(t['loi'])}, họ {len(h['loi'])}, hợp {len(loi)}; cùng câu khác số đo {khac} (lấy của ta); thiếu file {len(thieu)}")
+if '--thu' not in sys.argv:
+    open(P, 'w', encoding='utf-8', newline='\n').write(json.dumps({**t, 'loi': loi}, ensure_ascii=False, indent=0) + '\n')

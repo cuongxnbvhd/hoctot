@@ -1,6 +1,6 @@
 {
 "giong": "Đoan Trang",
-"nhip": 0.716,
+"nhip": 0.713,
 "loi": {
 "Chào em! Hôm nay cô dạy em một món rất được việc: muốn xin gì, nói sao cho người lớn phải gật đầu.": {
 "f": "van/8d536808f0.mp3",
@@ -22340,6 +22340,1627 @@
 [
 12,
 3.15
+]
+]
+},
+"Lớp Nam đi xem tranh. Bức nào các bạn cũng gật gù khen đẹp, rồi bước qua luôn.": {
+"f": "van/f50e66f79d.mp3",
+"d": 5.33,
+"m": [
+[
+5,
+2.18
+]
+]
+},
+"Anh dẫn khách chỉ vào một ô cửa sổ bé bằng móng tay, sáng đèn giữa làng tối. Anh bảo: có người đang đợi đấy. Cả lớp đứng lại.": {
+"f": "van/3aa719af6e.mp3",
+"d": 8.55,
+"m": [
+[
+18,
+5.13
+],
+[
+25,
+7.78
+]
+]
+},
+"Bài nghị luận về một tác phẩm làm đúng việc ấy. Người viết dắt ta tới một bài thơ, một câu chuyện, rồi chỉ: hay ở chỗ này đây.": {
+"f": "van/858a623ebb.mp3",
+"d": 9.13,
+"m": [
+[
+11,
+3.01
+]
+]
+},
+"Vẫn là cái bàn em đã quen. Mặt bàn là luận đề, ý chính của cả bài. Chân bàn là các luận điểm, đỡ lấy mặt bàn.": {
+"f": "van/9a5b87df50.mp3",
+"d": 8.74,
+"m": [
+[
+7,
+2.35
+],
+[
+17,
+6.15
+]
+]
+},
+"Đinh vẫn là lí lẽ và bằng chứng. Chỉ có một điều mới: bằng chứng ở đây là chữ lấy trong tác phẩm.": {
+"f": "van/e90222494f.mp3",
+"d": 6.12,
+"m": [
+[
+8,
+2.58
+]
+]
+},
+"Đây là một đoạn bàn về câu ăn quả nhớ kẻ trồng cây. Câu đầu là chân bàn. Chữ trong ngoặc kép là bằng chứng. Câu cuối là lí lẽ.": {
+"f": "van/6f18360259.mp3",
+"d": 8.15,
+"m": [
+[
+13,
+3.39
+],
+[
+18,
+5.06
+],
+[
+25,
+7.05
+]
+]
+},
+"Đến lượt em. Có một bài viết bàn về truyện Thánh Gióng. Câu nào đủ sức làm mặt bàn cho cả bài?": {
+"f": "van/65af11e3b7.mp3",
+"d": 5.92,
+"m": [
+[
+3,
+1.47
+],
+[
+12,
+3.84
+]
+]
+},
+"Chuẩn rồi. Em vừa chỉ đúng ô cửa sổ sáng đèn của cả câu chuyện!": {
+"f": "van/bc1f4703d0.mp3",
+"d": 3.89,
+"m": [
+[
+2,
+1.16
+]
+]
+},
+"Đúng, đấy mới là một ý kiến, đỡ được cả bài.": {
+"f": "van/456845fd76.mp3",
+"d": 3.19,
+"m": []
+},
+"Câu này chỉ nhắc lại việc trong truyện. Mặt bàn phải là một ý kiến của người viết. Em tìm lại nhé.": {
+"f": "van/cc4a512b24.mp3",
+"d": 6.0,
+"m": [
+[
+8,
+2.59
+],
+[
+18,
+5.18
+]
+]
+},
+"Đây là một chi tiết, dùng làm đinh thì được. Cả bài cần một ý rộng hơn. Em chọn lại xem.": {
+"f": "van/3588b3da07.mp3",
+"d": 6.23,
+"m": [
+[
+10,
+3.39
+],
+[
+17,
+5.35
+]
+]
+},
+"Muốn tìm mặt bàn thì vẽ bản đồ bài như hồi trước. Đọc kĩ đoạn mở bài, rồi đọc câu đầu của từng đoạn.": {
+"f": "van/4d33e27b42.mp3",
+"d": 6.37,
+"m": [
+[
+12,
+3.26
+]
+]
+},
+"Biển báo cũng y như cũ: trước hết, thứ hai, cuối cùng. Thấy biển báo là sắp thấy một cái chân bàn.": {
+"f": "van/13c7f2907d.mp3",
+"d": 7.39,
+"m": [
+[
+12,
+4.02
+]
+]
+},
+"Người viết không cần bàn hết mọi thứ. Anh dẫn khách đâu có kể cả bức tranh, anh chỉ đúng một ô cửa sổ.": {
+"f": "van/356fb7e3a1.mp3",
+"d": 6.69,
+"m": [
+[
+8,
+2.93
+]
+]
+},
+"Có một chỗ hay nhầm. Đề hỏi người viết nghĩ gì về bài thơ, thì tìm câu trả lời trong bài nghị luận, đừng lấy ý mình thay vào.": {
+"f": "van/5bc344944b.mp3",
+"d": 7.98,
+"m": [
+[
+5,
+2.03
+]
+]
+},
+"Giờ em đọc một bài bàn về Thu điếu, bài thơ đi câu em học rồi. Vừa đọc vừa hỏi: người viết chỉ cho mình nhìn vào đâu?": {
+"f": "van/60671c32b7.mp3",
+"d": 7.69,
+"m": [
+[
+16,
+4.6
+]
+]
+},
+"Bi bảo quyển truyện này buồn lắm. Nam không tin. Bi chẳng cãi, chỉ lật đúng một trang rồi đưa cho Nam.": {
+"f": "van/c33d6d7658.mp3",
+"d": 6.97,
+"m": [
+[
+7,
+2.32
+],
+[
+10,
+3.99
+]
+]
+},
+"Trang ấy có con chó ngồi đợi trước cổng, tuyết phủ trắng lưng mà chưa chịu vào nhà. Nam đọc xong thì im re.": {
+"f": "van/fb89c643ea.mp3",
+"d": 6.59,
+"m": [
+[
+18,
+5.23
+]
+]
+},
+"Lật đúng trang cho người ta xem, trong bài nghị luận gọi là đưa bằng chứng.": {
+"f": "van/8bcd64afe2.mp3",
+"d": 4.73,
+"m": []
+},
+"Đưa ra rồi còn phải nói thêm: chỗ ấy cho thấy gì. Lời giải thích của người viết gọi là lí lẽ.": {
+"f": "van/3fe792a9d1.mp3",
+"d": 6.35,
+"m": [
+[
+12,
+4.29
+]
+]
+},
+"Có mẹo để phân biệt. Em mở tác phẩm ra dò. Chữ nào, việc nào còn thấy trong ấy là bằng chứng. Không thấy thì là lời người viết.": {
+"f": "van/6a5fba9f4c.mp3",
+"d": 8.7,
+"m": [
+[
+5,
+1.71
+],
+[
+11,
+3.52
+],
+[
+22,
+7.21
+]
+]
+},
+"Thử nhé. Hai chữ tay chân có trong câu ca dao, đó là bằng chứng. Tay đau thì chân đâu có vui là lời người viết, đó là lí lẽ.": {
+"f": "van/faab4ae7aa.mp3",
+"d": 8.44,
+"m": [
+[
+2,
+1.06
+],
+[
+15,
+4.89
+]
+]
+},
+"Đến lượt em. Đây là đoạn bàn về câu lá lành đùm lá rách. Câu nào đưa ra bằng chứng?": {
+"f": "van/ceb2fd86e0.mp3",
+"d": 5.53,
+"m": [
+[
+3,
+1.57
+],
+[
+14,
+4.29
+]
+]
+},
+"Đúng câu có chữ của tục ngữ. Em lật trúng trang rồi đấy!": {
+"f": "van/43008b7b23.mp3",
+"d": 3.64,
+"m": [
+[
+7,
+2.44
+]
+]
+},
+"Phải, chữ trong ngoặc kép ấy lấy từ câu tục ngữ.": {
+"f": "van/4e22d091c1.mp3",
+"d": 3.37,
+"m": []
+},
+"Câu này nêu ý của cả đoạn, đó là chân bàn. Em tìm câu có chữ lấy từ tục ngữ nhé.": {
+"f": "van/9d3a1f6349.mp3",
+"d": 5.93,
+"m": [
+[
+11,
+3.78
+]
+]
+},
+"Mở câu tục ngữ ra, đâu có chuyện gói bánh. Đấy là lời người viết giải thích.": {
+"f": "van/3a49fc3642.mp3",
+"d": 4.96,
+"m": [
+[
+10,
+3.54
+]
+]
+},
+"Đề thi hay hỏi: bằng chứng ấy có tác dụng gì? Em trả lời hai bước. Nó làm rõ ý nào. Rồi vì sao nhờ nó mà ta tin.": {
+"f": "van/638a3220d1.mp3",
+"d": 8.77,
+"m": [
+[
+11,
+3.6
+],
+[
+16,
+5.29
+],
+[
+21,
+6.95
+]
+]
+},
+"Cô làm mẫu với đoạn lá lành, lá rách. Chép bằng chứng ra, nói nó làm rõ ý nào, rồi nói vì sao ta tin.": {
+"f": "van/38eeec8903.mp3",
+"d": 7.31,
+"m": [
+[
+9,
+3.09
+]
+]
+},
+"Đừng viết cho xong là bằng chứng làm bài văn thêm thuyết phục. Bài nào nói câu ấy cũng vừa. Phải nói rõ nó làm tin ý nào.": {
+"f": "van/dcf308d41e.mp3",
+"d": 7.29,
+"m": [
+[
+13,
+3.51
+],
+[
+20,
+5.72
+]
+]
+},
+"Giờ em đọc bài bàn về con cò đi ăn đêm. Gặp ngoặc kép thì dừng lại một nhịp, hỏi: chữ này làm chứng cho điều gì?": {
+"f": "van/896e4135c9.mp3",
+"d": 7.67,
+"m": [
+[
+11,
+3.27
+]
+]
+},
+"Đọc xong mà lật được đúng trang cho người khác xem, thế là em biết đọc bài nghị luận rồi đấy.": {
+"f": "van/7ba0e21c1e.mp3",
+"d": 5.29,
+"m": []
+},
+"Mâm cơm có bát canh mướp đắng. Ông húp một thìa, khen ngọt. Bé Na húp một thìa, mặt nhăn như khỉ.": {
+"f": "van/50bfde6bea.mp3",
+"d": 7.07,
+"m": [
+[
+7,
+2.22
+],
+[
+13,
+4.78
+]
+]
+},
+"Cùng một nồi canh, ai nói dối đây? Chẳng ai cả. Lưỡi ông đã nếm đủ đắng cay, lưỡi Na thì mới tập ăn.": {
+"f": "van/bef3298cb6.mp3",
+"d": 7.68,
+"m": [
+[
+8,
+3.15
+],
+[
+11,
+4.72
+]
+]
+},
+"Đọc văn cũng vậy. Cùng một truyện, mỗi người nếm ra một vị. Nhờ có người đọc mà tác phẩm cứ giàu thêm.": {
+"f": "van/224b37862a.mp3",
+"d": 6.89,
+"m": [
+[
+4,
+1.59
+],
+[
+13,
+4.82
+]
+]
+},
+"Vị khác nhau là vì hoàn cảnh lúc đọc khác nhau. Sách gọi đó là bối cảnh tiếp nhận. Tiếp nhận nghĩa là đọc và hiểu.": {
+"f": "van/5b89955d6a.mp3",
+"d": 7.46,
+"m": [
+[
+11,
+3.21
+],
+[
+19,
+5.57
+]
+]
+},
+"Bối cảnh ấy có hai vòng. Vòng rộng là thời đại, là xã hội quanh mình. Vòng hẹp là hoàn cảnh riêng của người đọc.": {
+"f": "van/9f2fb3a976.mp3",
+"d": 7.57,
+"m": [
+[
+6,
+2.26
+],
+[
+16,
+5.76
+]
+]
+},
+"Như bài thơ nhớ quê. Người đang ở nhà đọc thấy đẹp. Người xa quê đọc đúng đêm giao thừa thì phải quay mặt đi.": {
+"f": "van/59e3514149.mp3",
+"d": 6.57,
+"m": [
+[
+5,
+1.98
+],
+[
+12,
+3.89
+]
+]
+},
+"Đến lượt em. Năm nhiều lũ lụt, cả nước đọc lại Sơn Tinh, Thuỷ Tinh rồi bàn chuyện giữ rừng. Đó là vòng nào?": {
+"f": "van/d9d0c16e2f.mp3",
+"d": 7.5,
+"m": [
+[
+3,
+1.31
+],
+[
+20,
+6.68
+]
+]
+},
+"Chuẩn. Cả nước cùng nếm ra một vị mới trong nồi canh cũ!": {
+"f": "van/c27b901b35.mp3",
+"d": 3.44,
+"m": [
+[
+1,
+0.97
+]
+]
+},
+"Phải rồi, lũ lụt với giữ rừng là chuyện chung của mọi người.": {
+"f": "van/4e8f0ebcb3.mp3",
+"d": 3.96,
+"m": []
+},
+"Lũ lụt có phải chuyện của riêng ai đâu. Em nhìn lại hai chữ cả nước nhé.": {
+"f": "van/1f09f4d549.mp3",
+"d": 4.1,
+"m": [
+[
+9,
+2.65
+]
+]
+},
+"Truyện thì cũ, nhưng người đọc đang sống hôm nay. Em xem ai đang bàn chuyện giữ rừng.": {
+"f": "van/e9fe5d9c7b.mp3",
+"d": 5.16,
+"m": [
+[
+10,
+3.69
+]
+]
+},
+"Thế thì hiểu sao cũng được à? Không đâu. Na chê canh đắng thì được, chứ bảo đấy là bát chè thì sai mất rồi.": {
+"f": "van/d6bf7aa516.mp3",
+"d": 7.14,
+"m": [
+[
+7,
+2.11
+],
+[
+9,
+3.44
+]
+]
+},
+"Cách hiểu nào cũng phải có chỗ dựa trong tác phẩm. Không chỉ ra được chỗ nào, thì đó là mình tự nghĩ ra.": {
+"f": "van/32d6d65a62.mp3",
+"d": 6.5,
+"m": [
+[
+11,
+3.24
+]
+]
+},
+"Đề hỏi em hiểu tác phẩm thế nào, em viết ba điều. Hiểu ra điều gì, dựa vào đâu, và chuyện gì của em làm em để ý.": {
+"f": "van/428ffba430.mp3",
+"d": 8.28,
+"m": [
+[
+12,
+4.13
+]
+]
+},
+"Bạn hiểu khác mình thì đừng vội bảo bạn sai. Hỏi một câu thôi: bạn dựa vào chỗ nào?": {
+"f": "van/4aa44a30e2.mp3",
+"d": 5.58,
+"m": [
+[
+10,
+3.19
+]
+]
+},
+"Giờ em đọc bài của một người gặp truyện Cây khế ba lần trong đời. Lần nào họ hiểu đúng nhất nhỉ?": {
+"f": "van/2214f4c81a.mp3",
+"d": 5.29,
+"m": [
+[
+15,
+3.84
+]
+]
+},
+"Nhà Hà bán con bê nuôi từ hồi nó còn bú bình. Hà bảo: bán thì bán, có gì đâu. Nói xong, hai mắt đỏ hoe.": {
+"f": "van/e7f71af438.mp3",
+"d": 8.35,
+"m": [
+[
+12,
+2.92
+],
+[
+20,
+6.46
+]
+]
+},
+"Miệng nói một đằng, mắt kể một nẻo. Muốn biết lòng Hà lúc ấy, em tin bên nào?": {
+"f": "van/5ab63689bb.mp3",
+"d": 5.48,
+"m": [
+[
+8,
+3.07
+]
+]
+},
+"Tin đôi mắt chứ. Nhà văn cũng hay để nhân vật như thế: lời thì giấu, dáng thì lộ. Hai bên trái nhau ở đâu, em dừng lại ở đó.": {
+"f": "van/8a62272b58.mp3",
+"d": 8.98,
+"m": [
+[
+4,
+1.61
+],
+[
+19,
+5.12
+]
+]
+},
+"Đến lượt em. Chú Ba cười, bảo không sao đâu. Nhưng cái mũ trong tay chú đã bị vò nhàu. Lòng chú thế nào?": {
+"f": "van/ff8c55bdcf.mp3",
+"d": 7.71,
+"m": [
+[
+3,
+1.66
+],
+[
+10,
+4.14
+],
+[
+20,
+6.82
+]
+]
+},
+"Đúng thế. Miệng cười mà tay vò mũ, có khác gì Hà với đôi mắt đỏ hoe!": {
+"f": "van/7bdca40bd0.mp3",
+"d": 5.0,
+"m": [
+[
+2,
+1.3
+]
+]
+},
+"Bàn tay đã nói thật hộ chú rồi đấy.": {
+"f": "van/0d07a2ff40.mp3",
+"d": 2.14,
+"m": []
+},
+"Lời chú nói thế, nhưng em nhìn xuống bàn tay chú xem.": {
+"f": "van/b5789bb768.mp3",
+"d": 3.65,
+"m": []
+},
+"Cái mũ có làm gì đâu mà bực. Tay người ta hay vò mũ những lúc nào nhỉ?": {
+"f": "van/7d8eafe727.mp3",
+"d": 3.99,
+"m": [
+[
+8,
+2.16
+]
+]
+},
+"Hôm nay em gặp một nhân vật cũng cố giấu như thế, trong truyện Lão Hạc của nhà văn Nam Cao.": {
+"f": "van/9085c915b0.mp3",
+"d": 5.6,
+"m": []
+},
+"Lão Hạc vợ mất, chỉ có một người con trai. Con nghèo quá không cưới được vợ, buồn quá bỏ đi làm đồn điền cao su, mấy năm chưa về.": {
+"f": "van/27235b2588.mp3",
+"d": 8.61,
+"m": [
+[
+10,
+3.32
+]
+]
+},
+"Con đi, để lại con chó vàng. Lão quý nó như con, gọi nó là cậu Vàng. Nhà vắng, chỉ có lão với cậu Vàng.": {
+"f": "van/775cd2f53a.mp3",
+"d": 8.37,
+"m": [
+[
+7,
+2.72
+],
+[
+17,
+6.08
+]
+]
+},
+"Rồi lão ốm một trận, tiền để dành cho con tiêu gần hết. Lão đành bán cậu Vàng. Đoạn em đọc bắt đầu từ lúc vừa bán xong.": {
+"f": "van/e0a27be238.mp3",
+"d": 8.22,
+"m": [
+[
+13,
+4.44
+],
+[
+18,
+6.4
+]
+]
+},
+"Người kể xưng tôi là ông giáo, hàng xóm của lão. Ông ngồi ngay trước mặt lão, nên ta thấy được từng nếp nhăn.": {
+"f": "van/404a37a4c6.mp3",
+"d": 6.79,
+"m": [
+[
+11,
+3.59
+]
+]
+},
+"Em vẫn dò bốn chỗ quen thuộc: dáng, lời, việc, nghĩ. Đoạn này Nam Cao tả dáng kĩ lắm, em để ý khuôn mặt lão.": {
+"f": "van/e2985845f9.mp3",
+"d": 8.31,
+"m": [
+[
+11,
+3.68
+]
+]
+},
+"Có bạn viết: lão khóc vì nhớ con chó. Đúng, mà chưa đủ. Em nghe kĩ xem lão đang tự trách mình điều gì.": {
+"f": "van/9c64553ce3.mp3",
+"d": 7.07,
+"m": [
+[
+9,
+3.16
+],
+[
+13,
+4.89
+]
+]
+},
+"Đoạn này đọc rất xót. Em cứ đọc chậm thôi. Thấy thương lão là em đã hiểu được một nửa rồi.": {
+"f": "van/986f9742c8.mp3",
+"d": 5.73,
+"m": [
+[
+5,
+1.83
+],
+[
+10,
+3.43
+]
+]
+},
+"Bà sắp đi xa mấy hôm. Bà dán mẩu giấy lên hộp bánh: phần thằng Bi, đứa nào ăn vụng bà biết đấy.": {
+"f": "van/d634841f65.mp3",
+"d": 6.82,
+"m": [
+[
+6,
+2.17
+]
+]
+},
+"Bà không viết chữ thương nào. Vậy mà đọc mẩu giấy, cả nhà biết ngay bà thương ai.": {
+"f": "van/211dd2d579.mp3",
+"d": 5.07,
+"m": [
+[
+6,
+2.06
+]
+]
+},
+"Đọc nhân vật cũng thế. Xem người ta giữ cái gì, giữ cho ai, lo chuyện gì, là đoán được lòng họ.": {
+"f": "van/1970bfe31b.mp3",
+"d": 6.96,
+"m": [
+[
+5,
+1.99
+]
+]
+},
+"Gặp một việc đáng để ý, em hỏi hai câu. Vì sao làm thế? Việc ấy cho thấy người ấy thế nào?": {
+"f": "van/18c31abe72.mp3",
+"d": 6.52,
+"m": [
+[
+10,
+2.02
+],
+[
+14,
+3.72
+]
+]
+},
+"Thử với bà nhé. Bà dán giấy vì sợ Bi về muộn thì hết phần. Việc ấy cho thấy bà để ý tới từng đứa cháu.": {
+"f": "van/95649bce69.mp3",
+"d": 7.03,
+"m": [
+[
+4,
+1.83
+],
+[
+15,
+4.83
+]
+]
+},
+"Đến lượt em. Đi trại hè, chị Na dặn mẹ tưới hộ luống hành của ông. Việc ấy cho thấy điều gì?": {
+"f": "van/a2756923b9.mp3",
+"d": 6.73,
+"m": [
+[
+3,
+1.63
+],
+[
+16,
+5.47
+]
+]
+},
+"Đúng rồi. Chẳng có chữ thương nào, mà em đọc ra được như đọc mẩu giấy của bà!": {
+"f": "van/2f75e21788.mp3",
+"d": 4.89,
+"m": [
+[
+2,
+1.18
+]
+]
+},
+"Ừ, đi xa mà vẫn nhớ tới việc của ông.": {
+"f": "van/8d47baf859.mp3",
+"d": 2.68,
+"m": []
+},
+"Luống hành của ông kia mà, chị có nói gì tới chuyện ăn đâu. Em xem chị lo cho ai.": {
+"f": "van/3485acf880.mp3",
+"d": 5.28,
+"m": [
+[
+14,
+3.87
+]
+]
+},
+"Lười thì đã quên luôn rồi, dặn mẹ làm gì. Em nghĩ lại xem chị lo cho ai.": {
+"f": "van/64e99b7379.mp3",
+"d": 5.32,
+"m": [
+[
+10,
+3.62
+]
+]
+},
+"Trở lại truyện. Khóc cậu Vàng xong, lão Hạc nhờ ông giáo hai việc: giữ hộ vườn, giữ hộ tiền.": {
+"f": "van/ede901c2ca.mp3",
+"d": 6.06,
+"m": [
+[
+3,
+1.41
+]
+]
+},
+"Vườn ấy lão coi là của con trai. Tiền ấy là chút cuối cùng lão còn. Mà lúc này lão đang thiếu ăn.": {
+"f": "van/2e42c71357.mp3",
+"d": 7.47,
+"m": [
+[
+8,
+3.37
+],
+[
+16,
+5.89
+]
+]
+},
+"Ông giáo nghe xong thì bật cười, bảo lão lo xa quá. Người ở ngay bên cạnh mà cũng chưa hiểu hết.": {
+"f": "van/836bdbafad.mp3",
+"d": 6.16,
+"m": [
+[
+12,
+4.22
+]
+]
+},
+"Chỗ người khác thấy lạ là chỗ nhân vật khác người. Em hỏi tiếp: đói mà vẫn giữ, vậy lão giữ cho ai?": {
+"f": "van/ceb31cc174.mp3",
+"d": 7.4,
+"m": [
+[
+11,
+3.73
+]
+]
+},
+"Viết bài thì đừng kể lão nhờ hai việc rồi thôi. Phải nói ra được tấm lòng nằm trong hai việc ấy.": {
+"f": "van/49fa667c90.mp3",
+"d": 5.89,
+"m": [
+[
+11,
+3.78
+]
+]
+},
+"Đoạn này có câu rất dài, nhiều chữ xưa. Em đọc chậm, gặp chữ lạ thì xem phần chữ khó nhé.": {
+"f": "van/f3655c9026.mp3",
+"d": 6.37,
+"m": [
+[
+9,
+3.46
+]
+]
+},
+"Nam đọc truyện cho bà nghe. Tới đoạn ông cụ ngồi một mình ở bến tàu, Nam đọc ào ào. Ngẩng lên, thấy bà đang bỏ kính ra lau.": {
+"f": "van/eb35a53331.mp3",
+"d": 8.62,
+"m": [
+[
+6,
+1.95
+],
+[
+20,
+6.2
+]
+]
+},
+"Nhìn bà, Nam mới biết đoạn ấy buồn. Có khi chính người ngồi cạnh chỉ cho mình thấy cái cần thấy.": {
+"f": "van/16de721e0e.mp3",
+"d": 5.94,
+"m": [
+[
+8,
+3.43
+]
+]
+},
+"Đọc Lão Hạc, người ngồi cạnh em là ông giáo. Ông vừa kể chuyện lão, vừa để lộ lòng mình.": {
+"f": "van/24120d14cc.mp3",
+"d": 6.11,
+"m": [
+[
+10,
+3.53
+]
+]
+},
+"Muốn biết thái độ của ông với lão Hạc, em dò ba chỗ. Ông nghĩ gì, ông nói gì với lão, ông gọi lão thế nào.": {
+"f": "van/10cb5faf33.mp3",
+"d": 7.67,
+"m": [
+[
+13,
+4.03
+]
+]
+},
+"Để ý cách gọi nhé. Lão nghèo, ít chữ, mà lúc nói chuyện ông vẫn một điều cụ, hai điều cụ. Thương mà vẫn kính.": {
+"f": "van/c3051a1ea2.mp3",
+"d": 7.45,
+"m": [
+[
+5,
+1.44
+],
+[
+21,
+6.59
+]
+]
+},
+"Đến lượt em. Muốn viết về thái độ của ông giáo với lão Hạc, em lấy chữ nào làm chứng?": {
+"f": "van/3747d8e5e2.mp3",
+"d": 5.68,
+"m": [
+[
+3,
+1.52
+]
+]
+},
+"Trúng rồi. Em vừa ngẩng lên nhìn người kể, như Nam nhìn bà đấy!": {
+"f": "van/12c77c4cee.mp3",
+"d": 4.44,
+"m": [
+[
+2,
+1.33
+]
+]
+},
+"Chữ ấy cho biết chính ông giáo muốn làm gì.": {
+"f": "van/9ddc0e70f2.mp3",
+"d": 2.23,
+"m": []
+},
+"Cười như mếu là dáng của lão Hạc. Đề hỏi ông giáo kia mà, em tìm lại nhé.": {
+"f": "van/1bed780b63.mp3",
+"d": 5.55,
+"m": [
+[
+8,
+2.88
+]
+]
+},
+"Đó là thứ lão Hạc gửi, chưa cho biết ông giáo nghĩ gì. Em chọn lại xem.": {
+"f": "van/8adb4ecd41.mp3",
+"d": 5.72,
+"m": [
+[
+13,
+4.82
+]
+]
+},
+"Có điều, thương chưa chắc đã hiểu. Ông muốn khóc cùng lão, vậy mà lát sau lại bật cười, bảo lão lo xa.": {
+"f": "van/be49294616.mp3",
+"d": 6.68,
+"m": [
+[
+7,
+2.96
+]
+]
+},
+"Người ta gọi cảnh của lão là bi kịch. Bi kịch là khi hai điều đều quý, mà hoàn cảnh chỉ cho giữ một.": {
+"f": "van/a60475507a.mp3",
+"d": 6.56,
+"m": [
+[
+9,
+2.75
+]
+]
+},
+"Lão muốn sống, mà cũng muốn giữ vườn cho con. Bán vườn ăn dần thì con trắng tay. Giữ nguyên vườn thì lão đói.": {
+"f": "van/e06c0d21ad.mp3",
+"d": 7.75,
+"m": [
+[
+10,
+3.37
+],
+[
+18,
+6.39
+]
+]
+},
+"Về sau, cái nghèo dồn lão tới đường cùng. Lão chết, vườn vẫn còn nguyên cho con. Ta thương lão, và giận cái thời đã dồn người tốt tới bước ấy.": {
+"f": "van/2293f33271.mp3",
+"d": 10.15,
+"m": [
+[
+9,
+3.5
+],
+[
+17,
+6.71
+]
+]
+},
+"Lão giấu nỗi khổ, ông giáo muốn giúp lão cũng chối. Em thì đừng thế nhé. Có chuyện gì tưởng như hết đường, nói ngay với bố mẹ, thầy cô. Luôn có người nghe em.": {
+"f": "van/05077eb504.mp3",
+"d": 11.25,
+"m": [
+[
+11,
+3.73
+],
+[
+16,
+5.31
+],
+[
+30,
+10.19
+]
+]
+},
+"Viết đoạn văn thì đường đi vẫn quen: Tên, Chọn, Thấy, Nhớ, Kết. Đề hỏi ai, hỏi điều gì, trả lời ngay ở câu đầu nhé.": {
+"f": "van/3d656de079.mp3",
+"d": 8.92,
+"m": [
+[
+13,
+4.04
+]
+]
+},
+"Nam sắp đi chơi xa, bác cho một cuốn truyện chưa đọc bao giờ. Trước khi xếp vào ba lô, Nam lật bìa sau ra ngó thử.": {
+"f": "van/025684877f.mp3",
+"d": 7.54,
+"m": [
+[
+14,
+4.37
+]
+]
+},
+"Ngó mấy dòng thôi mà biết truyện kể về ai, vui hay buồn. Mở trang đầu ra, Nam hết thấy lạ.": {
+"f": "van/28bdf6a5d7.mp3",
+"d": 6.65,
+"m": [
+[
+13,
+4.38
+]
+]
+},
+"Bài trong đề thi cũng có bìa sau đấy. Đó là tên bài, tên tác giả, dòng nguồn cuối bài và phần giải nghĩa chữ khó.": {
+"f": "van/6b646c7266.mp3",
+"d": 7.3,
+"m": [
+[
+9,
+2.36
+]
+]
+},
+"Ngó xong thì đọc luôn các câu hỏi, chưa cần trả lời. Biết người ta hỏi gì, em sẽ biết chỗ nào phải đọc kĩ.": {
+"f": "van/31165c385d.mp3",
+"d": 7.2,
+"m": [
+[
+12,
+4.0
+]
+]
+},
+"Đọc truyện lạ, em chỉ cần nắm bốn điều. Ai kể? Gặp chuyện gì? Đổi ở chỗ nào? Cuối cùng còn lại điều gì?": {
+"f": "van/357088a570.mp3",
+"d": 8.22,
+"m": [
+[
+9,
+3.36
+],
+[
+11,
+4.35
+],
+[
+14,
+5.55
+],
+[
+18,
+7.11
+]
+]
+},
+"Chỗ đổi là chỗ quý nhất. Người đang giận bỗng thôi giận, người đang vui bỗng lặng đi. Đề rất hay hỏi vào đó.": {
+"f": "van/0764837df4.mp3",
+"d": 7.52,
+"m": [
+[
+6,
+2.12
+],
+[
+18,
+6.07
+]
+]
+},
+"Đến lượt em. Trong ba câu này, câu nào là chỗ đổi của câu chuyện?": {
+"f": "van/dfdfdcd890.mp3",
+"d": 4.55,
+"m": [
+[
+3,
+1.48
+]
+]
+},
+"Đúng rồi. Có chữ bỗng là em biết trang này phải đọc kĩ, giỏi hơn cả ngó bìa sau!": {
+"f": "van/53ee008fc1.mp3",
+"d": 5.05,
+"m": [
+[
+2,
+1.15
+]
+]
+},
+"Hà đang làm đều đều thì dừng phắt lại. Chỗ đổi đấy.": {
+"f": "van/6f1127c03f.mp3",
+"d": 3.54,
+"m": [
+[
+9,
+2.89
+]
+]
+},
+"Việc này sáng nào cũng thế, chưa có gì đổi. Em tìm chỗ Hà khác đi xem.": {
+"f": "van/9f05d6c7c7.mp3",
+"d": 4.88,
+"m": [
+[
+10,
+3.44
+]
+]
+},
+"Câu này mới giới thiệu mấy chậu hoa. Em tìm chỗ Hà khác đi xem.": {
+"f": "van/275f7b9275.mp3",
+"d": 4.14,
+"m": [
+[
+8,
+2.59
+]
+]
+},
+"Rồi nhìn xem câu hỏi thuộc loại nào. Hỏi tìm thì chép đúng chữ. Hỏi hiểu thì đi đường Nói, Ý, Lí em đã quen.": {
+"f": "van/6935a8aabf.mp3",
+"d": 7.36,
+"m": [
+[
+8,
+2.38
+],
+[
+14,
+4.39
+]
+]
+},
+"Hỏi tác dụng thì gọi tên phép hay kiểu câu ấy ra, rồi nói nhờ nó ta thấy gì. Hỏi em nghĩ gì thì nêu ý mình, kèm một lí do.": {
+"f": "van/37a03c964d.mp3",
+"d": 8.21,
+"m": [
+[
+19,
+5.33
+]
+]
+},
+"Hôm nay em gặp truyện lạ thật: Một cơn giận của Thạch Lam, người viết Gió lạnh đầu mùa. Chuyện xảy ra ở Hà Nội ngày xưa.": {
+"f": "van/43a0a033d4.mp3",
+"d": 7.64,
+"m": [
+[
+19,
+5.99
+]
+]
+},
+"Hồi ấy, xe tay ở ngoại ô không được vào phố đón khách. Bị bắt thì phạt rất nặng. Người khách nói một câu là quyết định cả.": {
+"f": "van/f62e27f032.mp3",
+"d": 7.97,
+"m": [
+[
+13,
+4.1
+],
+[
+19,
+6.06
+]
+]
+},
+"Giờ em ngó bìa sau, đọc câu hỏi, rồi hẵng đọc truyện nhé. Bài lạ mà cách đọc thì quen.": {
+"f": "van/52825ad8c0.mp3",
+"d": 6.79,
+"m": [
+[
+13,
+5.32
+]
+]
+},
+"Cuốn thứ hai trong ba lô của Nam dạy xếp giấy. Nam không đọc từng chữ từ đầu. Bạn ấy xem hình con hạc đã xếp xong trước.": {
+"f": "van/dff7e6d693.mp3",
+"d": 7.49,
+"m": [
+[
+11,
+3.18
+],
+[
+18,
+5.46
+]
+]
+},
+"Biết mình sắp có con hạc, Nam mới lần theo từng bước. Bước nào cũng hiểu là để làm cái cánh hay cái cổ.": {
+"f": "van/1c81174f2e.mp3",
+"d": 6.01,
+"m": [
+[
+12,
+3.75
+]
+]
+},
+"Bài nghị luận cũng thế. Em tìm mặt bàn trước đã: người viết muốn nói điều gì về tác phẩm?": {
+"f": "van/38a703d629.mp3",
+"d": 5.65,
+"m": [
+[
+5,
+2.02
+]
+]
+},
+"Mặt bàn hay nằm cuối mở bài, sau những chữ như theo tôi, vì thế, có thể nói. Phần kết thường nhắc lại lần nữa.": {
+"f": "van/1b84a16a46.mp3",
+"d": 8.14,
+"m": [
+[
+18,
+5.34
+]
+]
+},
+"Có mặt bàn rồi, em đếm chân. Đọc câu đầu mỗi đoạn, thấy trước hết, thứ hai là gặp một chân bàn.": {
+"f": "van/c2147ba1b6.mp3",
+"d": 6.95,
+"m": [
+[
+7,
+2.6
+]
+]
+},
+"Trong mỗi đoạn là đinh. Chữ lấy từ tác phẩm, thường nằm trong ngoặc kép, là bằng chứng. Lời người viết giảng cho ta hiểu là lí lẽ.": {
+"f": "van/84c5513a84.mp3",
+"d": 9.06,
+"m": [
+[
+5,
+1.89
+],
+[
+18,
+6.76
+]
+]
+},
+"Đến lượt em. Mở bài này có ba câu. Mặt bàn nằm ở câu nào?": {
+"f": "van/f5982b02a7.mp3",
+"d": 4.15,
+"m": [
+[
+3,
+1.34
+],
+[
+9,
+2.99
+]
+]
+},
+"Trúng luôn! Em thấy hình con hạc rồi, giờ đọc bước nào cũng dễ.": {
+"f": "van/52fb886097.mp3",
+"d": 4.37,
+"m": [
+[
+2,
+1.25
+]
+]
+},
+"Có chữ theo tôi, lại nói bài hay vì đâu. Mặt bàn đấy.": {
+"f": "van/f44572a80a.mp3",
+"d": 3.77,
+"m": [
+[
+10,
+3.13
+]
+]
+},
+"Câu này mới giới thiệu độ dài của bài thôi. Em tìm chữ theo tôi xem.": {
+"f": "van/2364570ae9.mp3",
+"d": 4.57,
+"m": [
+[
+10,
+3.22
+]
+]
+},
+"Câu này chỉ nói bài quen thuộc, chưa nói hay ở đâu. Em tìm chữ theo tôi xem.": {
+"f": "van/4a898c06e5.mp3",
+"d": 4.96,
+"m": [
+[
+12,
+3.72
+]
+]
+},
+"Có khi người viết nêu ý ngược lại: có người sẽ bảo thế này. Đó không phải ý của họ. Họ có thể nhận là đúng một phần, rồi mới đáp bằng chữ nhưng.": {
+"f": "van/fde1f75ee1.mp3",
+"d": 10.51,
+"m": [
+[
+14,
+4.24
+],
+[
+20,
+6.05
+]
+]
+},
+"Câu hỏi hay gặp là: bằng chứng này để làm gì? Em đáp hai phần. Nó làm rõ ý nào, và vì sao nhờ nó mà ta tin.": {
+"f": "van/1c34cda111.mp3",
+"d": 8.24,
+"m": [
+[
+11,
+3.76
+],
+[
+15,
+5.19
+]
+]
+},
+"Lại có câu hỏi: em có đồng ý với người viết không? Đồng ý hay không đều được, miễn có lí do lấy từ tác phẩm.": {
+"f": "van/98fc367193.mp3",
+"d": 7.29,
+"m": [
+[
+12,
+3.76
+]
+]
+},
+"Đừng lẫn hai người nhé. Tác giả truyện là một người, người viết bài nghị luận là người khác. Đề hỏi ai thì nói về người ấy.": {
+"f": "van/a9546c23da.mp3",
+"d": 7.65,
+"m": [
+[
+5,
+2.05
+],
+[
+19,
+6.15
+]
+]
+},
+"Bài hôm nay bàn về Gió lạnh đầu mùa. Truyện em biết rồi, bài bàn thì chưa. Em đi tìm mặt bàn trước nhé.": {
+"f": "van/0f7c7042f1.mp3",
+"d": 6.76,
+"m": [
+[
+9,
+2.56
+],
+[
+17,
+5.38
+]
+]
+},
+"Na phụ mẹ nấu cơm. Bạn ấy tỉa củ cà rốt thành bông hoa, đẹp ơi là đẹp. Tới lúc dọn mâm mới nhớ: chưa bấm nút nồi cơm.": {
+"f": "van/1d14c9d042.mp3",
+"d": 8.6,
+"m": [
+[
+5,
+1.89
+],
+[
+18,
+5.66
+]
+]
+},
+"Phần đọc hiểu cũng hay bị thế. Tô điểm mãi cho câu nửa điểm, tới đoạn văn hai điểm thì hết giờ.": {
+"f": "van/b7bd7c029c.mp3",
+"d": 6.35,
+"m": [
+[
+7,
+2.47
+]
+]
+},
+"Vì vậy, em nhìn số điểm mà viết. Nửa điểm thì một, hai dòng. Một điểm thì ba, bốn câu là vừa.": {
+"f": "van/5acb721934.mp3",
+"d": 7.22,
+"m": [
+[
+8,
+2.2
+],
+[
+14,
+4.85
+]
+]
+},
+"Đọc câu hỏi thì gạch chân hai thứ. Người ta bảo làm gì, và cần mấy cái.": {
+"f": "van/bbcbbd75ae.mp3",
+"d": 4.76,
+"m": [
+[
+8,
+2.49
+]
+]
+},
+"Đến lượt em. Câu hỏi này cần em làm những gì?": {
+"f": "van/c052492e4f.mp3",
+"d": 3.2,
+"m": [
+[
+3,
+1.43
+]
+]
+},
+"Đủ cả hai việc. Bông hoa có, mà nồi cơm cũng bấm nút rồi!": {
+"f": "van/e2aa2a88ab.mp3",
+"d": 3.67,
+"m": [
+[
+4,
+1.54
+]
+]
+},
+"Đề có hai vế thì em đáp đủ hai vế.": {
+"f": "van/133f8ca16d.mp3",
+"d": 2.56,
+"m": []
+},
+"Còn vế sau nữa em ơi: nêu tác dụng. Bỏ quên vế ấy là mất nửa số điểm.": {
+"f": "van/0324eef025.mp3",
+"d": 5.3,
+"m": [
+[
+9,
+3.22
+]
+]
+},
+"Đề không bảo chép. Em gạch chân lại xem đề bảo làm những gì.": {
+"f": "van/ac6ddb5f23.mp3",
+"d": 3.83,
+"m": [
+[
+4,
+1.78
+]
+]
+},
+"Cô làm mẫu câu nửa điểm. Hỏi ngôi kể, em gọi tên rồi nói luôn dấu hiệu. Một câu là xong.": {
+"f": "van/3fe8b21013.mp3",
+"d": 6.2,
+"m": [
+[
+6,
+1.92
+],
+[
+17,
+5.36
+]
+]
+},
+"Câu một điểm thì đủ Nói, Ý, Lí. Ba câu, câu nào ra việc câu ấy, đừng viết lan sang chuyện khác.": {
+"f": "van/9b393d3df1.mp3",
+"d": 6.87,
+"m": [
+[
+8,
+2.01
+]
+]
+},
+"Tới đoạn văn, em đã có vốn rồi. Những chữ tìm được ở câu trên, em bê xuống dùng lại.": {
+"f": "van/b7a0aa5f1c.mp3",
+"d": 5.95,
+"m": [
+[
+8,
+2.82
+]
+]
+},
+"Đề ra một bài khác, như bài ca dao, thì em tìm chữ ngay trong bài ấy. Ca dao không có tên thì gọi bằng dòng đầu của nó.": {
+"f": "van/a30f0bf922.mp3",
+"d": 7.98,
+"m": [
+[
+17,
+5.57
+]
+]
+},
+"Kẹt ở câu nào thì chừa trống mấy dòng rồi đi tiếp. Đừng đứng mãi một chỗ mà bỏ cả đoạn văn.": {
+"f": "van/2781687a60.mp3",
+"d": 5.85,
+"m": [
+[
+12,
+3.77
+]
+]
+},
+"Còn vài phút thì soát. Câu nào cũng có đáp chưa? Chép đúng chữ chưa? Có câu nào đọc lên thấy cụt không?": {
+"f": "van/710cd1d1b3.mp3",
+"d": 6.94,
+"m": [
+[
+5,
+1.97
+],
+[
+11,
+3.7
+],
+[
+15,
+5.39
+]
+]
+},
+"Giờ em làm trọn bốn câu, như trong phòng thi. Cứ bình tĩnh: ngó bìa sau, gạch chân câu hỏi, rồi đi từng câu.": {
+"f": "van/81d1871aac.mp3",
+"d": 8.05,
+"m": [
+[
+10,
+3.68
 ]
 ]
 }

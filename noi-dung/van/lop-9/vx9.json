@@ -28,7 +28,7 @@
           "khac": [
             {"de":"Nhân vật trong Truyện Lục Vân Tiên hiện ra rõ nhất qua đâu?","dung":"Việc làm và lời nói","nhieu":[{"c":"Cảnh trăng, cảnh hoa","vi":"Đó là lối tả hay gặp ở Truyện Kiều."},{"c":"Lời nghĩ thầm trong đêm","vi":"Đó là Thuý Kiều ở lầu Ngưng Bích."}],"goi_y":["Vân Tiên bẻ cây, xông vô, kêu to. Đó là những gì?"],"giai":["Chàng làm luôn, nói luôn."]}
           ] },
-        {"id":"a2","dang":"chon","muc":1,"de":"Lục Vân Tiên đánh cướp bằng gì?","dung":"Một cây gậy vừa bẻ","nhieu":[{"c":"Một thanh gươm","vi":"Gươm giáo là của bọn cướp."},{"c":"Một cây cung","vi":"Đoạn thơ không nhắc tới cung."}],"goi_y":["Đọc dòng 2."],"giai":["“Bẻ cây làm gậy nhắm làng xông vô.”"],"doc":[2],
+        {"id":"a2","dang":"chon","muc":1,"de":"Lục Vân Tiên đánh cướp bằng gì?","dung":"Một cây gậy vừa bẻ","nhieu":[{"c":"Một thanh gươm mang theo","vi":"Gươm giáo là của bọn cướp."},{"c":"Một cây cung","vi":"Đoạn thơ không nhắc tới cung."}],"goi_y":["Đọc dòng 2."],"giai":["“Bẻ cây làm gậy nhắm làng xông vô.”"],"doc":[2],
           "khac": [
             {"de":"Tên cầm đầu bọn cướp là ai?","dung":"Phong Lai","nhieu":[{"c":"Triệu Tử","vi":"Triệu Tử là vị tướng đem ra so sánh."},{"c":"Kim Liên","vi":"Kim Liên là người đi theo hầu Nguyệt Nga."}],"goi_y":["Đọc dòng 5 và dòng 13."],"giai":["“Phong Lai mặt đỏ phừng phừng”."],"doc":[5,13]}
           ] },
@@ -46,7 +46,7 @@
           ] },
         {"id":"a6","dang":"chon","muc":2,"de":"Bọn cướp **“đều quăng gươm giáo tìm đàng chạy ngay”**. Chi tiết ấy làm nổi bật điều gì?","dung":"Kẻ xấu đông mà hèn, chàng một mình mà mạnh","nhieu":[{"c":"Bọn cướp tốt bụng, nhường đường cho chàng","vi":"Chúng chạy vì sợ, không phải vì nhường."},{"c":"Gươm giáo của bọn cướp đã cũ, không dùng được","vi":"Bài không nói gươm giáo cũ hay mới."}],"goi_y":["Bên nào đông? Bên nào có gươm giáo? Bên nào chạy?"],"giai":["Đông người, có gươm giáo mà vẫn “vỡ tan”."],"doc":[11,12],
           "khac": [
-            {"de":"Vì sao nhà thơ gọi bọn cướp là **“lũ kiến chòm ong”**?","dung":"Vì chúng đông, mà bị chàng coi thường","nhieu":[{"c":"Vì chúng chăm chỉ như kiến, như ong","vi":"Bọn cướp hại dân thì chăm chỉ nỗi gì."},{"c":"Vì chúng sống ở trong rừng","vi":"Gọi như thế là nói về số đông, không nói chỗ ở."}],"goi_y":["Kiến với ong có điểm gì chung? Đứng trước Vân Tiên, chúng to hay nhỏ?"],"giai":["Đông như kiến, như ong, mà dẹp một lúc là xong."],"doc":[15]}
+            {"de":"Vì sao nhà thơ gọi bọn cướp là **“lũ kiến chòm ong”**?","dung":"Vì chúng đông, mà bị chàng coi thường","nhieu":[{"c":"Vì chúng chăm chỉ làm lụng như kiến, như ong","vi":"Bọn cướp hại dân thì chăm chỉ nỗi gì."},{"c":"Vì chúng sống ở trong rừng","vi":"Gọi như thế là nói về số đông, không nói chỗ ở."}],"goi_y":["Kiến với ong có điểm gì chung? Đứng trước Vân Tiên, chúng to hay nhỏ?"],"giai":["Đông như kiến, như ong, mà dẹp một lúc là xong."],"doc":[15]}
           ] },
         {"id":"a7","dang":"chon","muc":3,"de":"Đánh cướp xong, Vân Tiên hỏi ngay: **“Ai than khóc ở trong xe nầy?”** Lời ấy cho biết thêm điều gì về chàng?","dung":"Chàng đánh cướp là để cứu người, không để khoe tài","nhieu":[{"c":"Chàng tò mò, muốn biết trong xe có của quý gì","vi":"Chàng hỏi người khóc, không hỏi của cải."},{"c":"Chàng bực mình vì tiếng khóc làm chàng mất tập trung","vi":"Lời hỏi ấy là để giúp, không phải để trách."}],"goi_y":["Vừa đánh xong, người khoe tài sẽ nói gì? Còn chàng thì hỏi gì?"],"giai":["Điều chàng nghĩ tới đầu tiên là người bị nạn."],"doc":[15,16],
           "khac": [

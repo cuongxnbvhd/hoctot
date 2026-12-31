@@ -100,6 +100,17 @@
     { "id": "vh4", "lop": 9, "ten": "Phân tích truyện", "file": "lop-9/vh4.json" },
     { "id": "vh5", "lop": 9, "ten": "Làm trọn một đề đúng giờ", "file": "lop-9/vh5.json" }
   ] },
+  { "id": "tho-truyen", "ten": "Thơ và truyện hiện đại", "dich": "Đỉnh Thơ và truyện", "thi": { "id": "thi-tt", "file": "thi/thi-tt.json" }, "ki": 2,
+  "chang": [
+    { "id": "tt1", "lop": 9, "ten": "Câu ghép", "file": "lop-9/tt1.json" },
+    { "id": "tt2", "lop": 9, "ten": "Câu đơn hay câu ghép", "file": "lop-9/tt2.json" },
+    { "id": "tt3", "lop": 9, "ten": "Viết truyện sáng tạo", "file": "lop-9/tt3.json" },
+    { "id": "tt4", "lop": 9, "ten": "Thơ sáu, bảy, tám chữ", "file": "lop-9/tt4.json" },
+    { "id": "tt5", "lop": 9, "ten": "Thơ tự do", "file": "lop-9/tt5.json" },
+    { "id": "tt6", "lop": 9, "ten": "Nghĩa mới, từ mới", "file": "lop-9/tt6.json" },
+    { "id": "tt7", "lop": 9, "ten": "Tập làm thơ tám chữ", "file": "lop-9/tt7.json" },
+    { "id": "tt8", "lop": 9, "ten": "Làm trọn bài thơ lạ", "file": "lop-9/tt8.json" }
+  ] },
   { "id": "thong-tin-sach", "ten": "Nghị luận, thông tin và sách", "dich": "Đỉnh Thông tin và sách", "thi": { "id": "thi-tb", "file": "thi/thi-tb.json" }, "ki": 2,
   "chang": [
     { "id": "tb1", "lop": 9, "ten": "Đọc nghị luận xã hội", "file": "lop-9/tb1.json" },

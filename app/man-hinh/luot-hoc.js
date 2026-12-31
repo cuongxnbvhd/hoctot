@@ -209,7 +209,7 @@ export async function manHoc(goc, { loai, idChang, idY }) {
       giang = null; ghiXongY();
       if (roi) return;
       const c = d.kq;
-      manKetQua(goc, { metDau: c.metDau, tieuDe: `Em ${y.viet.toan ? 'làm' : 'viết'} xong bài rồi`, loiNhan: coAnh ? 'Bài đã nộp. Bố mẹ xem xong, lời nhận xét sẽ hiện ngay ở bản đồ.' : 'Em đưa vở cho bố mẹ xem nhé. Lời nhận xét sẽ hiện ngay ở bản đồ.',
+      manKetQua(goc, { metDau: c.metDau, tieuDe: y.viet.khong_cham ? 'Em làm xong bài thơ rồi' : `Em ${y.viet.toan ? 'làm' : 'viết'} xong bài rồi`, loiNhan: (coAnh ? 'Bài đã nộp. Bố mẹ xem xong, lời nhận xét sẽ hiện ngay ở bản đồ.' : 'Em đưa vở cho bố mẹ xem nhé. Lời nhận xét sẽ hiện ngay ở bản đồ.').replace('nhận xét', y.viet.khong_cham ? 'nhắn' : '$&'),
         dung: c.cau ? [c.dung, c.cau, 'đúng ngay lần đầu'] : null, xemLai: c.sai, nut: h('button.nut.lon', { type: 'button', onclick: veNha }, 'Về bản đồ') });
     } });
   }

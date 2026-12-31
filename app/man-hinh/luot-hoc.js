@@ -110,15 +110,17 @@ export async function manHoc(goc, { loai, idChang, idY }) {
   // Bài chia nhiều phần thì đọc xong phần này mới sang phần sau; ý nào em học xong rồi, hay bố mẹ xem thử, thì phần nào cũng mở sẵn
   function docBai(m) {
     daDoc.add(m.y); quenCho(m.y.bai);
-    const cu = dangXem() || !!kho().y[`${m.chang.id}/${m.y.id}`], xongHet = () => cu || daToi >= bai.so - 1, nut = h('button.nut.lon', { type: 'button', onclick: () => (xongHet() ? hetBai() : bai.mo(bai.nay() + 1)) });
+    const cu = dangXem() || !!kho().y[`${m.chang.id}/${m.y.id}`], xongHet = () => cu || daToi >= bai.so - 1, nut = h('button.nut.lon', { type: 'button', onclick: () => { if (xongHet()) return hetBai(); bai.mo(bai.nay() + 1); khoa(); } });
     let daToi = 0;
     const bai = veBai(m.y.bai, [], { toi: cu ? Infinity : 1, doi: (i) => { daToi = Math.max(daToi, i); ve(); } }), hetBai = () => { quenCho(m.y.bai); hoiCau(); };
+    const khoa = () => { nut.disabled = true; setTimeout(() => { nut.disabled = false; }, 600); };      // lỡ chạm hai lần thì không trôi mất bài đọc, không nhảy cóc một phần
     const ve = () => { nut.textContent = xongHet() ? 'Em đọc xong rồi' : `Đọc tiếp phần ${bai.nay() + 2}`; };
     ve();
     goc.replaceChildren(h('section.lam-bai.co-bai', {},
       h('header.dau-bai', {}, nutThoat(), h('div.thanh', { role: 'img', 'aria-label': `Câu ${vt + 1} trên ${hang.length}` }, h('span', { style: `width:${(vt / hang.length) * 100}%` })), h('span.met', {}, 'Đọc bài')),
       h('div.doc-truoc', {}, bai.khung),
       h('footer.chan-bai', {}, h('div.hang-chan', {}, h('p.phu', {}, bai.so < 2 ? 'Em đọc chậm hết bài một lượt. Lúc trả lời, bài vẫn nằm ngay bên cạnh.' : cu ? `Bài này chia làm ${bai.so} phần. Chạm vào số để sang phần khác.` : `Bài này dài, chia làm ${bai.so} phần. Em đọc chậm từng phần, lúc trả lời vẫn lật lại được.`), h('span.day'), nut))));
+    khoa();
   }
   const nutThoat = () => h('button.nut-tron', { type: 'button', 'aria-label': 'Thoát', onclick: hoiThoat }, hinh('dong'));
 
@@ -249,7 +251,7 @@ export async function manHoc(goc, { loai, idChang, idY }) {
       tieuDe = [kq.dung >= kq.cau * 0.4 ? 'Chưa tới đỉnh, sắp rồi' : 'Chặng này mình học lại từng ý nhé', 'Em đã lên đỉnh chặng', 'Lên đỉnh rất vững', 'Tuyệt đối, đủ 3 sao'][soSao];
       loiNhan = soSao < 3 ? 'Ôn lại những phần dưới đây rồi thử lần nữa để lấy thêm sao.' : 'Phần này em nắm rất chắc.';
     } else loiNhan = 'Mỗi lần nhớ lại đúng, câu đó sẽ lâu hơn mới hỏi lại.';
-    const cuoi = nutCuoi(doiTruoc);
+    const cuoi = nd ? nutCuoi(doiTruoc) : { nut: h('button.nut.lon', { type: 'button', onclick: veNha }, 'Về bản đồ') };      // lượt ôn câu không thuộc chặng nào
     luu();
     const yeu = [...new Map(kq.sai.map((m) => [m.y.ten, m])).values()];
     manKetQua(goc, { metDau, dau: soSao !== null ? h('div.sao-to', {}, sao(soSao)) : null, vui: soSao === 3, tieuDe, loiNhan, dung: [kq.dung, kq.cau, 'đúng ngay lần đầu'],

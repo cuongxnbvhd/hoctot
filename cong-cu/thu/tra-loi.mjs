@@ -24,7 +24,7 @@ export const TRA_LOI = `
    moCau:async(nd,y,cau)=>{ const {cau:het,giang}=y; y.cau=[cau]; if(giang) y.giang=giang.map(({tu,...n})=>n); K.kho().cau={}; K.kho().y={}; if(window.dang) window.dang.dung();
      try { window.dang=await MHoc.manHoc(document.getElementById('man'),{loai:'y',idChang:nd.id,idY:y.id}); } finally { y.cau=het; if(giang) y.giang=giang; } if(giang) T.nut('Bỏ qua'); return window.dang; },
    cauMay:(nd,y)=>{ const ds=LT.tuCuaY(y); return ds.flatMap(w=>[[1,0],[2,0],[3,0],[4,0],[4,2],[5,0],[5,1]].map(([nac,lan])=>LT.cauTu(w,ds,nac,lan))).concat(ds.length?LT.luotTu(nd,y,[],0).filter(m=>m.tu).map(m=>m.cau):[]); },
-   doc:()=>{ for(let i=0,b;i<9&&(b=document.querySelector('.doc-truoc~.chan-bai .nut.lon'));i++) b.click(); },
+   doc:()=>{ for(let i=0,b;i<9&&(b=document.querySelector('.doc-truoc~.chan-bai .nut.lon'));i++){ b.disabled=false; b.click(); } },
    kt:()=>document.querySelector('.chan-bai .nut.lon').click(),
    nut:(t)=>[...document.querySelectorAll('button')].find(b=>b.textContent.includes(t)).click() };
  }`;

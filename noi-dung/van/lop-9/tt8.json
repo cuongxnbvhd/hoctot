@@ -41,22 +41,22 @@
       "ten": "Trả lời trọn năm câu",
       "giang": [
         {"mo":true,"noi":"Lấy đồng hồ để góc bàn đi em, hôm nay mình làm như thi thật. Làm trọn bài thơ lạ, phần hai: trả lời trọn năm câu.","dang":"chao"},
-        {"xoa":true,"noi":"Hội khoẻ, lớp Hà chạy tiếp sức, năm bạn một đội. Bạn đầu hăng quá, chạy luôn hai vòng. Tới lượt bạn thứ năm thì đội kia đã về đích.","bang":"bạn 1: **2 vòng**\nbạn 5: chưa kịp chạy"},
-        {"xoa":true,"noi":"Đội Hà chạy đâu có chậm. Thế thì thua vì đâu?","bang":"thua vì …?","cho":5,"dang":"nghi"},
-        {"xoa":true,"noi":"Vì chia sức không đều. Năm câu hỏi cũng là một đội tiếp sức. Câu nửa điểm chạy đoạn ngắn, câu một điểm chạy đoạn dài.","bang":"0,5 – 0,5 – 1 – 1 – 1\n= **4 điểm**"},
+        {"xoa":true,"noi":"Hội xuân ở trường có năm gian trò chơi, gian nào qua thì được một con dấu. Na mê ném vòng, đứng mãi ở gian đầu. Trống tan hội, Na mới có hai dấu.","bang":"năm gian: ✓ ✓ … … …\nhết giờ!"},
+        {"xoa":true,"noi":"Na chơi trò nào cũng giỏi. Thế thì thiếu dấu vì đâu?","bang":"thiếu dấu vì …?","cho":5,"dang":"nghi"},
+        {"xoa":true,"noi":"Vì chia giờ không đều. Năm câu hỏi cũng là năm gian như thế. Câu nửa điểm thì ghé nhanh, câu một điểm thì đứng lâu hơn.","bang":"0,5 – 0,5 – 1 – 1 – 1\n= **4 điểm**"},
         {"xoa":true,"noi":"Cô chia thử ba mươi phút. Lần đầu em làm lâu hơn cũng không sao, vài lần là quen tay.","bang":"đọc bài, đọc đề: **5 phút**\ncâu 1: 2 – câu 2: 3\ncâu 3: 6 – câu 4: 5 – câu 5: 7\nsoát: **2 phút**"},
-        {"xoa":true,"noi":"Chạy tiếp sức thì phải chuyền gậy. Chữ em chép ra ở câu hai, mang luôn sang câu ba, câu bốn làm chứng. Khỏi phải tìm lại.","bang":"câu 2: “**thổn thức**”\n↓ chuyền gậy\ncâu 3, câu 4: dùng lại"},
+        {"xoa":true,"noi":"Có một mẹo đỡ mất giờ. Chữ em chép ra ở câu hai, nếu hợp thì mang luôn sang câu ba, câu bốn làm chứng. Khỏi phải tìm lại.","bang":"câu 2: “**thổn thức**”\n↓ hợp thì dùng lại\ncâu 3, câu 4"},
         {"xoa":true,"noi":"Cô làm thử câu ba với một dòng trong bài sân ga: những chiếc khăn màu thổn thức bay. Khăn mà biết thổn thức kìa.","hinh":{"loai":"vo","nhan":["Tên, chữ","Cảnh","Lòng"],"dong":["Dòng thơ dùng phép nhân hoá, ở chữ “thổn thức”.","Nhờ thế, chiếc khăn vẫy run lên như người đang khóc.","Qua đó, ta thấy nỗi thương của nhà thơ với những người sắp xa nhau."]}},
-        {"xoa":true,"noi":"Đến lượt em. Còn bốn phút. Câu ba em viết đã đủ ý, câu bốn chưa có chữ nào. Em làm gì?","bang":"còn **4 phút**\ncâu 3: đủ ý ✓\ncâu 4: trống","chon":["Chốt câu ba, sang câu bốn ngay.","Viết câu ba thêm cho thật hay.","Xoá câu ba, viết lại cho sạch."],"dung":0,"khen":"Buông gậy đúng lúc! Câu bốn đang chờ cả một điểm kia mà.","khen_lai":"Đủ ý là đủ điểm, đi tiếp thôi em.","sua":[null,"Đủ ý là có điểm rồi, thêm chữ không thêm điểm. Còn câu nào đang trống nhỉ?","Còn bốn phút thôi em. Viết lại một câu đã xong thì câu trống kia ai làm?"]},
+        {"xoa":true,"noi":"Đến lượt em. Còn bốn phút. Câu ba em viết đã đủ ý, câu bốn chưa có chữ nào. Em làm gì?","bang":"còn **4 phút**\ncâu 3: đủ ý ✓\ncâu 4: trống","chon":["Chốt câu ba, sang câu bốn ngay.","Viết câu ba thêm cho thật hay.","Xoá câu ba, viết lại cho sạch."],"dung":0,"khen":"Rời gian đúng lúc! Câu bốn đang chờ cả một điểm kia mà.","khen_lai":"Đủ ý là đủ điểm, đi tiếp thôi em.","sua":[null,"Đủ ý là có điểm rồi, thêm chữ không thêm điểm. Còn câu nào đang trống nhỉ?","Còn bốn phút thôi em. Viết lại một câu đã xong thì câu trống kia ai làm?"]},
         {"xoa":true,"noi":"Trình bày thì đánh số từng câu, hết câu thì xuống dòng. Không cần chép lại câu hỏi, đỡ được mấy phút.","bang":"1. Bài thơ viết theo …\n2. Hai từ ngữ ấy là …\n3. …"},
         {"xoa":true,"noi":"Đừng để trống câu nào. Bí quá thì viết một ý thôi, kèm một chữ trong bài. Có viết mới có chỗ cho điểm.","bang":"bí? → **một ý + một chữ** trong bài\n~~để trống~~"},
         {"xoa":true,"noi":"Câu bốn hay bị mất điểm vì chỉ kể lại dòng thơ. Em nhớ câu bắc cầu chứ: người ta làm thế, vì trong lòng có gì?","bang":"Nói → **vì trong lòng có gì?** → Ý → Lí"},
         {"xoa":true,"noi":"Hai phút cuối, dò ba thứ: đủ năm câu chưa, chữ chép có đúng không, câu năm đã trả lời thẳng chưa.","bang":"1. Đủ **năm câu**?\n2. **Ngoặc kép**: đúng chữ?\n3. Câu 5: **trả lời thẳng**?"},
-        {"xoa":true,"noi":"Em cầm gậy lên. Đọc hai lượt, rồi chạy từng câu một. Hết giờ mà chưa xong thì ghi giờ lại, làm nốt, lần sau sẽ nhanh hơn.","bang":"**Đọc 2 lượt → 5 câu → soát**","dang":"leo"}
+        {"xoa":true,"noi":"Bấm giờ thôi em. Đọc hai lượt, rồi đi từng câu một. Hết giờ mà chưa xong thì ghi giờ lại, làm nốt, lần sau sẽ nhanh hơn.","bang":"**Đọc 2 lượt → 5 câu → soát**","dang":"leo"}
       ],
       "ghi_nho": [
         "Chia chừng **30 phút**: đọc 5, câu ngắn 2 đến 3, câu một điểm 5 đến 7, soát 2.",
-        "Chữ chép ở câu 2 **mang sang** câu 3, câu 4.",
+        "Chữ chép ở câu 2, hợp thì **mang sang** câu 3, câu 4.",
         "**Không để trống** câu nào: một ý, kèm một chữ trong bài."
       ],
       "cau": [

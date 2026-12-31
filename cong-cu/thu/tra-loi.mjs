@@ -1,4 +1,4 @@
-// Đoạn mã nạp vào trang để bộ thử tự trả lời câu hỏi: T.tra(true) đúng, T.tra(false) sai, T.kt() bấm Kiểm tra, T.nut('chữ') bấm nút, T.doc() bấm qua màn đọc bài nếu đang ở đó.
+// Đoạn mã nạp vào trang để bộ thử tự trả lời câu hỏi: T.tra(true) đúng, T.tra(false) sai, T.kt() bấm Kiểm tra, T.nut('chữ') bấm nút, T.doc() bấm qua màn đọc bài nếu đang ở đó, bài mấy phần cũng qua hết.
 // T.moCau(nd, y, câu) mở lượt học chỉ có đúng câu ấy; T.cauMay(nd, y) là các câu luyện từ máy tự ra (môn Tiếng Anh), từ nào cũng đủ năm nấc.
 export const TRA_LOI = `
  const K=await import('/app/kho.js'), H=await import('/app/hoc-lieu.js'), D=(await import('/app/dang-cau/index.js')).default, dom=await import('/app/dom.js'), CT=await import('/app/cong-thuc.js'), LT=await import('/app/luyen-tu.js'), MHoc=await import('/app/man-hinh/luot-hoc.js');
@@ -24,7 +24,7 @@ export const TRA_LOI = `
    moCau:async(nd,y,cau)=>{ const {cau:het,giang}=y; y.cau=[cau]; if(giang) y.giang=giang.map(({tu,...n})=>n); K.kho().cau={}; K.kho().y={}; if(window.dang) window.dang.dung();
      try { window.dang=await MHoc.manHoc(document.getElementById('man'),{loai:'y',idChang:nd.id,idY:y.id}); } finally { y.cau=het; if(giang) y.giang=giang; } if(giang) T.nut('Bỏ qua'); return window.dang; },
    cauMay:(nd,y)=>{ const ds=LT.tuCuaY(y); return ds.flatMap(w=>[[1,0],[2,0],[3,0],[4,0],[4,2],[5,0],[5,1]].map(([nac,lan])=>LT.cauTu(w,ds,nac,lan))).concat(ds.length?LT.luotTu(nd,y,[],0).filter(m=>m.tu).map(m=>m.cau):[]); },
-   doc:()=>{ const b=document.querySelector('.doc-truoc~.chan-bai .nut.lon'); if(b) b.click(); },
+   doc:()=>{ for(let i=0,b;i<9&&(b=document.querySelector('.doc-truoc~.chan-bai .nut.lon'));i++) b.click(); },
    kt:()=>document.querySelector('.chan-bai .nut.lon').click(),
    nut:(t)=>[...document.querySelectorAll('button')].find(b=>b.textContent.includes(t)).click() };
  }`;

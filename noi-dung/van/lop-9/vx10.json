@@ -1,0 +1,188 @@
+{
+  "id": "vx10", "ten": "Tự tình và chữ của người Việt", "lop": 9, "sgk": "Ngữ văn 9, tập một, Bài 3, trang 65, 70, 74 và 75", "mo_ta": "Đọc thơ của Bà chúa thơ Nôm, rồi xem chữ Nôm, chữ quốc ngữ từ đâu mà có.",
+  "y": [
+    {
+      "id": "a", "ten": "Tiếng gà lúc nửa đêm",
+      "bai": {"ten":"Tự tình (bài 2)","tg":"Hồ Xuân Hương","tho":true,"doan":["Tiếng gà văng vẳng gáy trên bom,","Oán hận trông ra khắp mọi chòm.","Mõ thảm không khua mà cũng cốc.","Chuông sầu chẳng đánh cớ sao om?","Trước nghe những tiếng thêm rầu rĩ,","Sau giận vì duyên để mõm mòm.","Tài tử văn nhân ai đó tá?","Thân này đâu đã chịu già tom!"],"chu":[["Tự tình","tự bày tỏ lòng mình"],["bom","ở đây là giàn cao cho gà đậu"],["chòm","chòm xóm"],["Mõ","đồ gỗ, gõ kêu cốc cốc"],["om","ở đây là vang to, inh ỏi"],["mõm mòm","chín quá, sắp hỏng"],["Tài tử văn nhân","những chàng trai có tài, có học"],["tá","vậy, thế (tiếng để hỏi, thời xưa)"],["già tom","già sọm đi"]]},
+      "giang": [
+        {"xoa":true,"noi":"Nửa đêm, gà nhà ai gáy một tiếng. Em trở mình ngủ tiếp. Sáng ra mới biết bà đã thức từ tiếng gà ấy tới sáng.","bang":"Ò ó o …\nem **ngủ tiếp**, bà **thức luôn**","dang":"chao"},
+        {"xoa":true,"noi":"Tiếng gà không to hơn mọi hôm. Chỉ là người đang có nỗi niềm thì một tiếng động nhỏ cũng đủ làm mình tỉnh hẳn.","bang":"Lòng có nỗi niềm\n→ tiếng nhỏ cũng nghe **rất rõ**","cho":4,"dang":"nghi"},
+        {"xoa":true,"noi":"Hơn hai trăm năm trước có một người phụ nữ cũng thức vì tiếng gà. Bà là Hồ Xuân Hương, người ta gọi là Bà chúa thơ Nôm.","bang":"**Hồ Xuân Hương**, “Bà chúa thơ Nôm”\n**Tự tình** = tự bày tỏ lòng mình"},
+        {"xoa":true,"noi":"Nhìn dáng bài thơ đã. Tám dòng, dòng nào cũng bảy chữ. Bạn cũ của em từ lớp tám: bát cú Đường luật, chia bốn cặp.","bang":"8 dòng, mỗi dòng 7 chữ\n→ **thất ngôn bát cú Đường luật**\nbốn cặp: 1–2, 3–4, 5–6, 7–8"},
+        {"xoa":true,"noi":"Đọc to năm chữ cuối dòng này, em nghe thấy gì? Bom, chòm, om, mòm, tom. Toàn vần om, cái vần rất khó gieo.","bang":"bom – chòm – om – mòm – tom\n→ một vần **om**, nghe tức tối, bức bối","cho":4},
+        {"xoa":true,"noi":"Giờ vào cặp đầu. Gà gáy văng vẳng, người trông ra khắp xóm. Đêm rộng quá, mà chỉ có một người còn thức.","bang":"“Tiếng gà **văng vẳng** gáy trên bom,\n**Oán hận** trông ra khắp mọi chòm.”"},
+        {"xoa":true,"noi":"Cặp thứ hai lạ lắm. Mõ không ai khua mà cứ cốc, chuông chẳng ai đánh mà cứ om. Thế thì tiếng ấy ở đâu ra?","bang":"“**Mõ thảm** không khua mà cũng **cốc**.\n**Chuông sầu** chẳng đánh cớ sao **om**?”","cho":5,"dang":"nghi"},
+        {"xoa":true,"noi":"Ở trong lòng bà đấy. Nỗi buồn không ai gõ mà tự nó vang lên. Em nhớ mưa rơi trong ý khách chứ? Cũng một lối ấy.","bang":"mõ **thảm**, chuông **sầu**\n→ tiếng của **nỗi lòng**, không phải tiếng ngoài đường"},
+        {"xoa":true,"noi":"Cặp thứ ba nói ra lí do. Duyên phận để lâu quá, như trái cây chín nẫu trên cành, chẳng ai hái.","bang":"“Sau giận vì **duyên** để **mõm mòm**.”\n→ duyên lỡ làng"},
+        {"xoa":true,"noi":"Đến lượt em. Tới dòng cuối cùng, bà nói về mình thế nào?","bang":"“Thân này **đâu đã chịu** già tom!”","chon":["Chịu thua, coi như mình đã già.","Mong mình già thật nhanh.","Không chịu thua, còn muốn sống vui."],"dung":2,"khen":"Em nghe ra cái giọng ngang tàng của Bà chúa thơ Nôm rồi đấy.","khen_lai":"Đúng thế, đâu đã chịu nghĩa là không chịu.","sua":["Có ba chữ ngược hẳn lại đấy em: đâu đã chịu. Em đọc to lên, lên giọng ở cuối câu xem.","Bà đang giận vì tuổi xuân trôi mất cơ mà. Em đọc lại dòng cuối, nghe giọng bà thế nào?",null]},
+        {"xoa":true,"noi":"Thương ở chỗ buồn, mà quý ở chỗ không chịu. Giữa đêm tối, một người phụ nữ dám nói to điều mình muốn. Thời ấy hiếm lắm.","bang":"buồn, tủi, giận\n→ mà vẫn **không chịu thua**"},
+        {"xoa":true,"noi":"Em đọc bài thơ, rồi viết ba câu ngắn theo khung cũ: thơ nói gì, gửi ý gì, nhờ chữ nào mà biết.","bang":"**Nói → Ý → Lí**","dang":"leo"}
+      ],
+      "ghi_nho": [
+        "**Tự tình** là tự bày tỏ lòng mình. Hồ Xuân Hương, Bà chúa thơ Nôm, viết nhiều bài về nỗi lòng người phụ nữ.",
+        "**Mõ thảm, chuông sầu** là tiếng vang của nỗi lòng: không ai gõ mà vẫn kêu.",
+        "Bài thơ buồn tủi vì duyên lỡ, nhưng kết bằng giọng **ngang tàng**: “đâu đã chịu già tom!”."
+      ],
+      "cau": [
+        {"id":"a1","dang":"chon","muc":1,"de":"**“Tự tình”** nghĩa là gì?","dung":"Tự bày tỏ lòng mình","nhieu":[{"c":"Tự kể một câu chuyện cười","vi":"Tình là tình cảm, nỗi lòng."},{"c":"Tự đi tìm người thân","vi":"Tình ở đây là nỗi lòng của chính mình."}],"goi_y":["Tự là tự mình. Tình là tình cảm, nỗi lòng."],"giai":["Nói ra nỗi lòng của chính mình."],
+          "khac": [
+            {"de":"Hồ Xuân Hương hay được gọi là gì?","dung":"Bà chúa thơ Nôm","nhieu":[{"c":"Bà Huyện Thanh Quan","vi":"Đó là một nhà thơ nữ khác."},{"c":"Cụ đồ Chiểu","vi":"Đó là Nguyễn Đình Chiểu."}],"goi_y":["Bà viết thơ bằng chữ của người Việt thời xưa."],"giai":["Bà viết rất nhiều bài thơ Nôm hay."]}
+          ] },
+        {"id":"a2","dang":"chon","muc":1,"de":"Bài thơ mở ra bằng âm thanh gì?","dung":"Tiếng gà gáy","nhieu":[{"c":"Tiếng mõ khua","vi":"Dòng 3 nói mõ “không khua”."},{"c":"Tiếng chuông đánh","vi":"Dòng 4 nói chuông “chẳng đánh”."}],"goi_y":["Đọc dòng 1."],"giai":["“Tiếng gà văng vẳng gáy trên bom”."],"doc":[1],
+          "khac": [
+            {"de":"Các tiếng cuối dòng 1, 2, 4, 6, 8 cùng một vần gì?","dung":"Vần om","nhieu":[{"c":"Vần ôm","vi":"Đọc to lại: bom, chòm, om."},{"c":"Vần ong","vi":"Các tiếng này khép môi ở cuối, không phải ong."}],"goi_y":["Đọc to: bom, chòm, om, mòm, tom."],"giai":["Cả bài gieo một vần om."],"doc":[1,2,4,6,8]}
+          ] },
+        {"id":"a3","dang":"ghep","muc":2,"de":"Nối chữ với nghĩa.","cap":[["bom","giàn cao cho gà đậu"],["chòm","chòm xóm"],["mõm mòm","chín quá, sắp hỏng"],["già tom","già sọm đi"]],"goi_y":["Chữ cổ có khi khác hẳn chữ bây giờ. Xem lại phần chú thích."],"giai":["Bom ở đây không phải bom đạn.","Mõm mòm là trái chín nẫu."],"doc":[1,2,6,8],
+          "khac": [
+            {"de":"Nối cặp dòng với nội dung.","cap":[["dòng 1 – 2","nghe gà gáy, trông ra khắp xóm"],["dòng 3 – 4","mõ thảm, chuông sầu tự kêu"],["dòng 5 – 6","rầu rĩ, giận vì duyên lỡ"],["dòng 7 – 8","hỏi người, không chịu già"]],"goi_y":["Thơ bát cú chia bốn cặp. Đọc từng cặp rồi nối."],"giai":["Cảnh đêm, tiếng lòng, lí do, rồi thái độ.","Cặp cuối có “đâu đã chịu”."],"doc":[1,2,3,4,5,6,7,8]}
+          ] },
+        {"id":"a4","dang":"chon","muc":2,"de":"**“Mõ thảm không khua mà cũng cốc. / Chuông sầu chẳng đánh cớ sao om?”** Tiếng mõ, tiếng chuông ấy từ đâu ra?","dung":"Từ nỗi buồn trong lòng người","nhieu":[{"c":"Từ ngôi chùa ở đầu xóm","vi":"Mõ “không khua”, chuông “chẳng đánh” cơ mà."},{"c":"Từ đám trẻ đang chơi đùa","vi":"Lúc ấy là nửa đêm, gà vừa gáy."}],"goi_y":["Không ai gõ mà vẫn kêu. Chữ thảm, chữ sầu là của mõ, chuông hay của người?"],"giai":["Thảm, sầu là lòng người, gửi vào mõ, vào chuông."],"doc":[3,4],
+          "khac": [
+            {"de":"**“Sau giận vì duyên để mõm mòm.”** Bà ví duyên mình như thế nào?","dung":"Như trái chín quá mà chẳng ai hái","nhieu":[{"c":"Như hoa vừa mới nở buổi sáng","vi":"Mõm mòm là quá chín, không phải vừa nở."},{"c":"Như cây non chưa kịp ra hoa","vi":"Mõm mòm là quá chín, đã muộn rồi."}],"goi_y":["Mõm mòm hay dùng để nói về thứ gì?"],"giai":["Trái để lâu quá thì hỏng, duyên để lâu quá thì lỡ."],"doc":[6]}
+          ] },
+        {"id":"a5","dang":"chon","muc":2,"de":"Dòng 3 và dòng 4 **đối nhau** ở những cặp nào?","dung":"Mõ thảm – chuông sầu, không khua – chẳng đánh","nhieu":[{"c":"Tiếng gà – mọi chòm, trông ra – gáy trên","vi":"Những chữ này ở dòng 1 và dòng 2."},{"c":"Rầu rĩ – mõm mòm, trước nghe – sau giận","vi":"Những chữ này ở dòng 5 và dòng 6."}],"goi_y":["Đặt hai dòng cạnh nhau, dóng từng chữ một."],"giai":["Vật với vật, việc với việc: đối rất chỉnh."],"doc":[3,4],
+          "khac": [
+            {"de":"Dòng 5 và dòng 6 **đối nhau** ở những cặp nào?","dung":"Trước – sau, nghe – giận","nhieu":[{"c":"Mõ – chuông, cốc – om","vi":"Những chữ này ở dòng 3 và dòng 4."},{"c":"Tài tử – thân này, ai – già","vi":"Dòng 7 và dòng 8 không cần đối."}],"goi_y":["Đặt hai dòng cạnh nhau, dóng từng chữ một."],"giai":["Trước nghe rồi sau giận: buồn trước, bực sau."],"doc":[5,6]}
+          ] },
+        {"id":"a6","dang":"chon","muc":2,"de":"Dòng thơ nào cho thấy bà **không chịu thua** số phận?","dung":"“Thân này đâu đã chịu già tom!”","nhieu":[{"c":"“Oán hận trông ra khắp mọi chòm”","vi":"Dòng này nói nỗi oán hận, chưa nói không chịu thua."},{"c":"“Trước nghe những tiếng thêm rầu rĩ”","vi":"Dòng này nói nỗi buồn."}],"goi_y":["Tìm dòng có giọng thách thức, có dấu chấm than."],"giai":["“Đâu đã chịu” là nhất định không chịu."],"doc":[8],
+          "khac": [
+            {"de":"**“Tài tử văn nhân ai đó tá?”** Câu hỏi ấy cho thấy điều gì?","dung":"Bà vẫn mong gặp được người xứng với mình","nhieu":[{"c":"Bà quên mất tên mấy người bạn cũ","vi":"Đây là câu hỏi để gọi, để mong, không phải quên tên."},{"c":"Bà chê những người có tài","vi":"Dòng sau bà nói mình chưa chịu già, tức là còn mong."}],"goi_y":["Hỏi giữa đêm vắng, có ai ở đó để trả lời không? Vậy hỏi để làm gì?"],"giai":["Câu hỏi tu từ: gọi mà không ai đáp, vẫn mong."],"doc":[7]}
+          ] },
+        {"id":"a7","dang":"chon","muc":3,"de":"Cùng nghe âm thanh lúc buồn: Kiều nghe sóng, Hồ Xuân Hương nghe mõ, chuông. Hai người **khác nhau** ở đâu?","dung":"Kiều thì sợ hãi, còn bà thì tủi mà ngang tàng, không chịu","nhieu":[{"c":"Kiều thì vui, còn bà thì buồn bã suốt cả bài thơ","vi":"Kiều “buồn trông” tới bốn lần cơ mà."},{"c":"Kiều nghe tiếng thật ở ngay gần, còn bà nghe tiếng thật ở xa","vi":"Mõ không khua, chuông chẳng đánh, đâu phải tiếng thật."}],"goi_y":["So hai dòng cuối: “tiếng sóng kêu quanh ghế ngồi” với “đâu đã chịu già tom”."],"giai":["Một bên bị sóng vây, một bên cất giọng thách thức."],"doc":[3,4,8],
+          "khac": [
+            {"de":"Vì sao cả bài gieo một vần **om** mà lại hợp với lòng người trong thơ?","dung":"Vần khép môi, nghe như tiếng bực bội nén ở trong","nhieu":[{"c":"Vần mở miệng rộng, nghe tươi vui như tiếng cười","vi":"Đọc to “om, mòm, tom”: môi khép lại, đâu có mở."},{"c":"Vần dễ tìm chữ nên nhà thơ viết được bài thật nhanh","vi":"Vần om rất khó gieo, tìm được chữ mới tài."}],"goi_y":["Đọc to: bom, chòm, om. Lúc hết tiếng, môi em mở hay khép?"],"giai":["Môi khép lại, tiếng bị giữ ở trong, như nỗi lòng bị nén."],"doc":[1,2,4,6,8]}
+          ] },
+        {"id":"a8","dang":"tim-loi","muc":3,"khong_kiem":true,"de":"Minh nêu cảm xúc của người trong bài thơ, kèm chữ làm chứng. Dòng nào **không khớp**?","dong":["Oán giận: “Oán hận trông ra”.","Buồn: “rầu rĩ”.","Bằng lòng với phận mình: “đâu đã chịu”.","Tiếc duyên: “duyên để mõm mòm”."],"sai":2,"sua":"“Đâu đã chịu” là **không chịu thua**, không bằng lòng.","vi":["Khớp: có chữ oán hận.","Khớp: có chữ rầu rĩ.",null,"Khớp: duyên lỡ như trái chín nẫu."],"goi_y":["“Đâu đã chịu” là chịu hay không chịu?"],"giai":["Giọng bà ngang tàng, cứng cỏi."],"doc":[2,5,6,8],
+          "khac": [
+            {"de":"Hà ghi chép về bài thơ. Dòng nào **ghi sai**?","dong":["Bài thơ có tám dòng, mỗi dòng bảy chữ.","“Bom” trong bài là quả bom.","Dòng 3 và dòng 4 đối nhau.","Người trong bài thức giữa đêm."],"sai":1,"sua":"“Bom” trong bài là **giàn cao cho gà đậu**.","vi":["Ghi đúng: thất ngôn bát cú.",null,"Ghi đúng: mõ thảm với chuông sầu.","Ghi đúng: nghe gà gáy trong đêm."],"goi_y":["Gà thì đậu ở đâu mà gáy?"],"giai":["Đọc thơ xưa, chữ quen cũng có thể mang nghĩa khác, phải xem chú thích."],"doc":[1,3,4]}
+          ] }
+      ],
+      "viet": {
+        "phan": [{"ten":"Câu trả lời","khung":[{"ten":"Nói","viec":"Hai dòng thơ kể việc gì, cảnh gì? Một câu thôi.","dau":"Hai dòng thơ kể …"},{"ten":"Ý","viec":"Lòng người phụ nữ trong thơ lúc ấy thế nào?","dau":"Người phụ nữ ấy …"},{"ten":"Lí","viec":"Chữ nào cho em biết thế? Chép chữ, nói chữ ấy cho thấy gì.","dau":"Chữ “…” cho thấy …"}],"goi_y":["Kể việc trước cho dễ, rồi hỏi: trong lòng người ấy có gì?","Gọi đúng tên nỗi lòng: buồn, tủi, giận, lẻ loi, tiếc, không chịu thua.","Chữ khó thì xem lại nghĩa ở phần bài đọc."]}],
+        "soat": ["Em nói được **hai dòng thơ kể gì**, chỉ một câu","Em gọi đúng **tên nỗi lòng**","Em chép **một chữ** làm chứng, để trong ngoặc kép, nói chữ ấy cho thấy gì","Em không chép lại cả hai dòng thơ"],
+        "uu_tien": [0,1],
+        "muc": [
+          {"ten":"Hiểu đúng lòng người","diem":0.5,"dat":"Con gọi đúng nỗi lòng của người phụ nữ trong hai dòng thơ. Dùng chữ khác bài mẫu mà hợp thì vẫn đạt.","nua":"Mới kể lại cảnh, việc rồi nói chung chung là buồn, là cảm động, trong khi hai dòng thơ có nỗi lòng rõ hơn thế.","chua":"Chỉ kể lại hai dòng thơ, hoặc hiểu trái với bài.","khen":"Con gọi đúng nỗi lòng của người trong thơ.","sua":"Con gọi tên nỗi lòng cho rõ: tủi, giận, lẻ loi hay không chịu thua, đừng dừng ở chữ buồn.","sua_ngan":"gọi tên nỗi lòng cho rõ"},
+          {"ten":"Có chữ làm chứng","diem":0.5,"dat":"Con chép ra ít nhất một chữ trong hai dòng thơ **và** nói chữ ấy cho thấy điều gì. Quên ngoặc kép vẫn đạt.","nua":"Có chép chữ mà không nói chữ ấy cho thấy gì.","chua":"Không chép chữ nào, hoặc chép chữ không dính tới điều vừa nói.","khen":"Con chọn đúng chữ trong thơ và nói được chữ ấy cho thấy gì.","sua":"Con chép thêm một chữ trong hai dòng thơ, rồi viết tiếp: chữ ấy cho thấy điều gì.","sua_ngan":"chép một chữ, nói chữ ấy cho thấy gì"}
+        ],
+        "de": [
+          {"hoi":"Hai dòng thơ sau cho em hiểu gì về nỗi lòng của người phụ nữ?","doc":"Mõ thảm không khua mà cũng cốc.\nChuông sầu chẳng đánh cớ sao om?\n(Trích “Tự tình”, bài 2, Hồ Xuân Hương)","cham":["Nỗi buồn tủi, sầu thảm chất chứa, dồn nén, cứ tự vang lên trong lòng. Nói “sầu tủi” hay “buồn dai dẳng” đều đạt.","Chữ làm chứng: “thảm”, “sầu”, “không khua mà cũng cốc”, “chẳng đánh”, “om”. Một chữ là đủ."],"yeu":{"diem":0.5,"bai":["Hai dòng thơ kể về tiếng mõ và tiếng chuông trong đêm. Người phụ nữ nghe thấy nên rất buồn. Các chữ “mõ thảm”, “chuông sầu” rất hay và gợi cảm."],"vi":["Nói “rất buồn” còn chung chung, lại tưởng là tiếng mõ, tiếng chuông có thật: một nửa, 0,25.","Có chép chữ, nhưng chỉ khen hay, chưa nói chữ ấy cho thấy gì: một nửa, 0,25."]},"phe":[{"ten":"Bài mẫu","mau":[["Hai dòng thơ kể tiếng mõ, tiếng chuông vang lên giữa đêm, dù chẳng có ai khua, ai đánh.","Người phụ nữ ấy mang một nỗi sầu tủi chất chứa đã lâu, cứ tự nó vang lên trong lòng.","Chữ “thảm”, chữ “sầu” cho thấy đó là tiếng của lòng người, không phải tiếng ngoài đường."]]}]},
+          {"hoi":"Hai dòng thơ sau cho em hiểu gì về nỗi lòng của người phụ nữ?","doc":"Trước nghe những tiếng thêm rầu rĩ,\nSau giận vì duyên để mõm mòm.\n(Trích “Tự tình”, bài 2, Hồ Xuân Hương)","cham":["Vừa buồn vừa giận, tiếc vì duyên phận lỡ làng. Nêu được buồn tủi vì duyên lỡ, hoặc giận vì duyên lỡ là đủ.","Chữ làm chứng: “rầu rĩ”, “giận”, “duyên để mõm mòm”. Một chữ là đủ."],"yeu":{"diem":0.75,"bai":["Hai dòng thơ kể người phụ nữ nghe những tiếng động trong đêm. Bà vừa buồn vừa giận vì duyên phận của mình bị lỡ làng. Điều đó thể hiện ở chữ “mõm mòm”."],"vi":["Gọi đúng nỗi lòng, lại nói được vì sao: 0,5.","Chép đúng chữ mà chưa nói “mõm mòm” cho thấy gì: một nửa, 0,25."]},"phe":[{"ten":"Bài mẫu","mau":[["Hai dòng thơ kể lòng người thay đổi trong đêm: lúc trước nghe tiếng động thì rầu rĩ, lúc sau thì giận.","Người phụ nữ ấy tủi và giận vì duyên phận của mình để lỡ mất rồi.","Chữ “mõm mòm” cho thấy bà ví duyên mình như trái chín nẫu trên cành, để lâu quá mà chẳng ai hái."]]}]},
+          {"hoi":"Hai dòng thơ sau cho em hiểu gì về nỗi lòng của người phụ nữ?","doc":"Tài tử văn nhân ai đó tá?\nThân này đâu đã chịu già tom!\n(Trích “Tự tình”, bài 2, Hồ Xuân Hương)","cham":["Không chịu thua số phận, không chịu già, vẫn mong gặp người xứng với mình. Nêu được một ý là đủ.","Chữ làm chứng: “đâu đã chịu”, “ai đó tá?”, “già tom”. Một chữ là đủ."],"yeu":{"diem":0.25,"bai":["Hai dòng thơ nói về một người phụ nữ đang hỏi các tài tử văn nhân là ai và nói về tuổi già của mình. Đọc hai dòng thơ, em thấy người phụ nữ trong bài rất buồn và đáng thương."],"vi":["Mới nói “rất buồn”, chưa thấy giọng không chịu thua: một nửa, 0,25.","Không chép chữ nào làm chứng: chưa có điểm."]},"phe":[{"ten":"Bài mẫu","mau":[["Hai dòng thơ kể người phụ nữ cất tiếng hỏi giữa đêm, rồi nói thẳng về thân mình.","Bà tủi vì duyên lỡ, nhưng nhất định không chịu thua, không chịu nhận là mình đã già.","Ba chữ “đâu đã chịu” cho thấy giọng bà cứng cỏi, ngang tàng, như đang cãi lại số phận."]]}]}
+        ]
+      }
+    },
+    {
+      "id": "b", "ten": "Từ chữ Nôm tới chữ quốc ngữ",
+      "giang": [
+        {"xoa":true,"noi":"Dọn tủ của cụ, bé Na thấy một tờ giấy ố vàng. Chữ vuông vuông, nhiều nét, trông như chữ Trung Quốc. Mà ông bảo: đấy là tiếng Việt!","bang":"Tờ giấy trong tủ của cụ:\n**chữ lạ**, mà là **tiếng Việt**?","dang":"chao"},
+        {"xoa":true,"noi":"Tiếng Việt mà sao bé không đọc được chữ nào? Em thử đoán xem.","bang":"Tiếng nói: vẫn thế\n**Chữ viết**: khác?","cho":4,"dang":"nghi"},
+        {"xoa":true,"noi":"Tiếng nói với chữ viết là hai chuyện. Tiếng thì ông cha mình nói từ lâu lắm rồi. Còn chữ để ghi tiếng ấy thì đã thay đổi mấy lần.","bang":"**Tiếng nói** ≠ **chữ viết**\nchữ là cách **ghi lại** tiếng"},
+        {"xoa":true,"noi":"Ngày xưa ông cha ta dùng chữ Hán trong thi cử, giấy tờ. Chữ Hán ghi tiếng Hán, nên lời ăn tiếng nói của người Việt thì khó mà ghi được.","bang":"**Chữ Hán** ghi tiếng Hán\n→ không ghi được hết tiếng mình nói"},
+        {"xoa":true,"noi":"Thế là người Việt mượn nét chữ Hán, tự ghép ra một thứ chữ riêng để ghi tiếng của mình. Đấy là chữ Nôm, tờ giấy của cụ là chữ ấy.","bang":"**Chữ Nôm**: người Việt làm ra,\ndựa vào chữ Hán, để ghi **tiếng Việt**\n(có từ khoảng thế kỉ X)"},
+        {"xoa":true,"noi":"Nhờ có chữ Nôm mà có Truyện Kiều, có thơ Hồ Xuân Hương, có bản dịch Chinh phụ ngâm. Toàn những bài em vừa học đấy!","bang":"Viết bằng chữ Nôm: **Truyện Kiều**, thơ **Hồ Xuân Hương**,\nbản dịch **Chinh phụ ngâm**, **Truyện Lục Vân Tiên**"},
+        {"xoa":true,"noi":"Nhưng chữ Nôm khó học. Muốn đọc được thì thường phải biết chữ Hán đã. Thành ra dân thường rất ít người biết chữ.","bang":"Chữ Nôm: hay mà **khó học**\n→ ít người đọc được","cho":4},
+        {"xoa":true,"noi":"Rồi tới thế kỉ mười bảy, mấy giáo sĩ phương Tây cùng người Việt lấy chữ cái La-tinh ra ghi tiếng Việt. Đấy là chữ quốc ngữ.","bang":"**Chữ quốc ngữ**: dùng **chữ cái La-tinh**\n(đầu thế kỉ XVII, các giáo sĩ phương Tây và người Việt)"},
+        {"xoa":true,"noi":"Đến lượt em. Chữ em đang dùng để viết bài mỗi ngày là chữ gì?","bang":"a, ă, â, b, c …","chon":["Chữ Nôm.","Chữ quốc ngữ.","Chữ Hán."],"dung":1,"khen":"Em đang cầm trong tay món quà của mấy trăm năm đấy.","khen_lai":"Đúng rồi, ghép mấy chữ cái là ra tiếng.","sua":["Chữ Nôm là chữ vuông, nhiều nét ở tờ giấy của cụ. Vở của em có chữ nào như thế không?",null,"Chữ Hán để ghi tiếng Hán. Em viết tiếng Việt bằng a, b, c cơ mà."]},
+        {"xoa":true,"noi":"Có hơn hai chục chữ cái với năm dấu thanh mà ghi được mọi lời mình nói. Học vài tháng là biết đọc. Vì dễ như thế nên cả nước mới biết chữ.","bang":"ít chữ cái + dấu thanh\n→ **dễ học**, dễ phổ biến"},
+        {"xoa":true,"noi":"Từ năm một nghìn chín trăm bốn mươi lăm, nước mình dùng chữ quốc ngữ làm chữ viết chính thức. Người người đi học đọc, học viết.","bang":"1945: chữ quốc ngữ là **chữ viết chính thức**"},
+        {"xoa":true,"noi":"Giờ nhìn lại tờ giấy của cụ nhé. Chữ thì lạ, mà ông đọc lên thì bé Na hiểu liền. Tiếng Việt vẫn ở trong ấy, chỉ thay áo thôi.","bang":"Chữ thay **áo**,\ntiếng Việt vẫn là **tiếng Việt**","dang":"leo"}
+      ],
+      "ghi_nho": [
+        "**Chữ Nôm** do người Việt làm ra, dựa vào chữ Hán, để ghi tiếng Việt. Truyện Kiều, thơ Hồ Xuân Hương viết bằng chữ Nôm.",
+        "**Chữ quốc ngữ** dùng chữ cái La-tinh ghi tiếng Việt, có từ đầu thế kỉ XVII, thành chữ viết chính thức từ năm 1945.",
+        "Tiếng nói và chữ viết là hai chuyện: chữ thay đổi, **tiếng Việt vẫn là tiếng Việt**."
+      ],
+      "cau": [
+        {"id":"b1","dang":"chon","muc":1,"de":"**Chữ Nôm** dùng để ghi tiếng gì?","dung":"Tiếng Việt","nhieu":[{"c":"Tiếng Hán","vi":"Ghi tiếng Hán là chữ Hán."},{"c":"Tiếng Pháp","vi":"Chữ Nôm có từ trước khi người Pháp sang rất lâu."}],"goi_y":["Ông bảo tờ giấy của cụ viết tiếng gì?"],"giai":["Chữ Nôm do người Việt làm ra để ghi tiếng mình."],
+          "khac": [
+            {"de":"**Chữ quốc ngữ** dùng loại chữ nào để ghi tiếng Việt?","dung":"Chữ cái La-tinh","nhieu":[{"c":"Chữ vuông nhiều nét","vi":"Đó là chữ Nôm, dựa vào chữ Hán."},{"c":"Hình vẽ con vật","vi":"Chữ em viết hằng ngày có phải hình vẽ không?"}],"goi_y":["Em viết bài bằng a, b, c. Đó là chữ gì?"],"giai":["A, b, c là chữ cái La-tinh."]}
+          ] },
+        {"id":"b2","dang":"chon","muc":1,"de":"Tác phẩm nào được viết bằng **chữ Nôm**?","dung":"Truyện Kiều","nhieu":[{"c":"Truyền kì mạn lục","vi":"Nguyễn Dữ viết bằng chữ Hán, ta đọc bản dịch."},{"c":"Sơn Tinh – Thuỷ Tinh của Nguyễn Nhược Pháp","vi":"Nhà thơ sống ở thế kỉ XX, viết bằng chữ quốc ngữ."}],"goi_y":["Nhớ tên gọi: truyện thơ Nôm."],"giai":["Truyện Kiều là truyện thơ Nôm."],
+          "khac": [
+            {"de":"Bản nào của Chinh phụ ngâm được viết bằng **chữ Hán**?","dung":"Bản gốc của Đặng Trần Côn","nhieu":[{"c":"Bản dịch được cho là của Đoàn Thị Điểm","vi":"Bản dịch này viết bằng chữ Nôm."},{"c":"Cả hai bản đều bằng chữ Hán","vi":"Nếu thế thì cần gì phải dịch."}],"goi_y":["Có bản gốc rồi mới có bản dịch. Dịch từ tiếng Hán sang tiếng gì?"],"giai":["Bản gốc chữ Hán, bản dịch chữ Nôm."]}
+          ] },
+        {"id":"b3","dang":"ghep","muc":2,"de":"Nối thứ chữ với đặc điểm.","cap":[["chữ Hán","ghi tiếng Hán, dùng trong thi cử thời xưa"],["chữ Nôm","người Việt làm ra, dựa vào chữ Hán"],["chữ quốc ngữ","ghi tiếng Việt bằng chữ cái La-tinh"]],"goi_y":["Chữ nào là của nước khác? Chữ nào em đang viết?"],"giai":["Chữ Nôm mượn nét chữ Hán mà ghi tiếng Việt.","Chữ quốc ngữ là chữ em đang dùng."],
+          "khac": [
+            {"de":"Nối tác phẩm với thứ chữ dùng để viết ra nó.","cap":[["Truyền kì mạn lục","chữ Hán"],["Truyện Lục Vân Tiên","chữ Nôm"],["Tiếng đàn mưa (Bích Khê)","chữ quốc ngữ"]],"goi_y":["Tác phẩm nào ta phải đọc bản dịch? Tác phẩm nào viết ở thế kỉ XX?"],"giai":["Nam Xương em đọc là bản dịch từ chữ Hán.","Bích Khê sống ở thế kỉ XX, viết chữ quốc ngữ."]}
+          ] },
+        {"id":"b4","dang":"sap-xep","muc":2,"de":"Xếp theo thứ tự trước, sau.","buoc":["Ông cha ta dùng chữ Hán.","Người Việt làm ra chữ Nôm.","Chữ quốc ngữ ra đời, dùng chữ cái La-tinh.","Chữ quốc ngữ thành chữ viết chính thức."],"goi_y":["Chữ Nôm dựa vào chữ nào? Vậy chữ ấy phải có trước."],"giai":["Chữ Hán, chữ Nôm, chữ quốc ngữ ra đời, rồi thành chính thức."],
+          "khac": [
+            {"buoc":["Người Việt chưa có chữ riêng, phải mượn chữ Hán.","Hồ Xuân Hương làm thơ bằng chữ Nôm.","Cả nước học chữ quốc ngữ, năm 1945.","Em viết bài văn hôm nay."],"goi_y":["Bà Hồ Xuân Hương sống cách đây hơn hai trăm năm."],"giai":["Chữ Hán, chữ Nôm, năm 1945, rồi tới hôm nay."]}
+          ] },
+        {"id":"b5","dang":"chon","muc":2,"de":"Vì sao người Việt phải làm ra **chữ Nôm**, trong khi đã có chữ Hán?","dung":"Vì chữ Hán không ghi hết được tiếng người Việt nói","nhieu":[{"c":"Vì chữ Hán xấu, người Việt không thích viết","vi":"Lí do nằm ở chỗ ghi tiếng, không ở chỗ đẹp xấu."},{"c":"Vì chữ Nôm dễ học hơn chữ Hán rất nhiều","vi":"Ngược lại, muốn học chữ Nôm thường phải biết chữ Hán đã."}],"goi_y":["Chữ Hán làm ra để ghi tiếng nước nào?"],"giai":["Muốn ghi tiếng của mình thì phải có chữ của mình."],
+          "khac": [
+            {"de":"Vì sao **chữ quốc ngữ** được phổ biến khắp nước, còn chữ Nôm thì không?","dung":"Vì chữ quốc ngữ dễ học hơn nhiều","nhieu":[{"c":"Vì chữ quốc ngữ viết đẹp hơn chữ Nôm","vi":"Đẹp hay không tuỳ người viết. Lí do là ở chuyện học."},{"c":"Vì chữ Nôm không ghi được tiếng Việt","vi":"Chữ Nôm ghi tiếng Việt, có cả Truyện Kiều đấy."}],"goi_y":["Học chữ nào thì vài tháng là đọc được?"],"giai":["Ít chữ cái, ghép lại là đọc được."]}
+          ] },
+        {"id":"b6","dang":"chon","muc":2,"de":"Tờ giấy cũ viết chữ vuông, nhiều nét. Ông đọc lên, bé Na nghe hiểu hết, mà vẫn bảo: “Chữ lạ thế này chắc không phải tiếng Việt.” Em nói lại thế nào?","dung":"Là tiếng Việt, ghi bằng chữ Nôm","nhieu":[{"c":"Là tiếng Hán, vì chữ vuông nào cũng là tiếng Hán","vi":"Chữ Nôm cũng vuông mà ghi tiếng Việt."},{"c":"Không phải tiếng gì, chỉ là hình vẽ thôi","vi":"Ông đọc lên thành lời được, đâu phải hình vẽ."}],"goi_y":["Bé nghe ông đọc thì có hiểu không?"],"giai":["Đọc lên hiểu liền thì là tiếng Việt."],
+          "khac": [
+            {"de":"Nam bảo: “Trước khi có chữ quốc ngữ thì chưa có tiếng Việt.” Em nói lại thế nào?","dung":"Có tiếng Việt từ lâu rồi, chỉ là ghi bằng chữ khác","nhieu":[{"c":"Nam nói đúng, có chữ rồi thì mới có tiếng nói","vi":"Em bé chưa biết chữ vẫn biết nói đấy thôi."},{"c":"Trước đó người Việt nói tiếng Hán, không nói tiếng Việt","vi":"Chữ Nôm có từ rất lâu, chính là để ghi tiếng Việt."}],"goi_y":["Em bé chưa đi học có biết nói không?"],"giai":["Tiếng nói có trước, chữ viết đến sau."]}
+          ] },
+        {"id":"b7","dang":"chon","muc":3,"de":"Nguyễn Du giỏi chữ Hán, vậy mà viết Truyện Kiều bằng **chữ Nôm**. Cách hiểu nào hợp lí nhất?","dung":"Để kể chuyện bằng chính lời ăn tiếng nói của người Việt","nhieu":[{"c":"Để giấu không cho người Việt nào đọc được truyện của mình","vi":"Dân mình thuộc Truyện Kiều, kể, ngâm, ru con cũng bằng Kiều."},{"c":"Để người Trung Quốc đọc truyện dễ hơn khi mang sang bên ấy","vi":"Muốn thế thì đã viết bằng chữ Hán."}],"goi_y":["Thơ lục bát là thơ của ai? Bà ru cháu bằng thứ tiếng nào?"],"giai":["Chữ Nôm ghi được tiếng Việt, nên thơ lục bát mới vang lên được."],
+          "khac": [
+            {"de":"Vì sao nhiều bà cụ ngày xưa **không biết chữ** mà vẫn thuộc cả đoạn Truyện Kiều dài?","dung":"Vì truyện viết bằng tiếng Việt, có vần, nghe là nhớ","nhieu":[{"c":"Vì ngày xưa ai cũng được đi học chữ Nôm từ bé","vi":"Chữ Nôm khó, dân thường ít người biết."},{"c":"Vì truyện chỉ có mấy câu, đọc một lần là thuộc hết ngay","vi":"Truyện Kiều dài hơn ba nghìn câu."}],"goi_y":["Không đọc được chữ thì các bà học thuộc bằng cách nào?"],"giai":["Người này ngâm, người kia nghe: tiếng Việt có vần nên dễ nhớ."]}
+          ] },
+        {"id":"b8","dang":"tim-loi","muc":3,"khong_kiem":true,"de":"Hà ghi chép về chữ viết của nước ta. Dòng nào **ghi sai**?","dong":["Chữ Nôm dựa vào chữ Hán mà làm ra.","Chữ quốc ngữ dùng chữ cái La-tinh.","Truyện Kiều viết bằng chữ quốc ngữ.","Từ 1945, chữ quốc ngữ là chữ chính thức."],"sai":2,"sua":"Truyện Kiều viết bằng **chữ Nôm**.","vi":["Ghi đúng.","Ghi đúng: a, b, c.",null,"Ghi đúng."],"goi_y":["Tên gọi truyện thơ Nôm cho em biết điều gì?"],"giai":["Truyện Kiều là truyện thơ Nôm. Bản em đọc đã được chép lại bằng chữ quốc ngữ."],
+          "khac": [
+            {"de":"Minh ghi chép về chữ viết của nước ta. Dòng nào **ghi sai**?","dong":["Chữ Nôm do các giáo sĩ phương Tây làm ra.","Thơ Hồ Xuân Hương viết bằng chữ Nôm.","Chữ quốc ngữ dễ học nên phổ biến nhanh.","Tiếng nói có trước, chữ viết có sau."],"sai":0,"sua":"Chữ Nôm do **người Việt** làm ra.","vi":[null,"Ghi đúng: Bà chúa thơ Nôm.","Ghi đúng: ít chữ cái, ghép lại là đọc được.","Ghi đúng: em bé biết nói rồi mới biết viết."],"goi_y":["Các giáo sĩ phương Tây góp phần làm ra thứ chữ nào?"],"giai":["Các giáo sĩ góp phần làm ra chữ quốc ngữ, còn chữ Nôm có trước đó rất lâu."]}
+          ] }
+      ]
+    },
+    {
+      "id": "c", "ten": "Một âm, mấy con chữ",
+      "giang": [
+        {"xoa":true,"noi":"Bé Na dán tên lên đồ đạc trong nhà. Trên cái ghế của ông có tờ giấy, chữ nắn nót: kái gế. Ông đọc xong cười rung cả râu.","bang":"“**kái gế**”","dang":"chao"},
+        {"xoa":true,"noi":"Đọc lên thì đúng y tiếng cái ghế. Vậy bé viết sai ở đâu nhỉ?","bang":"đọc: đúng\nviết: **sai** ở đâu?","cho":4,"dang":"nghi"},
+        {"xoa":true,"noi":"Sai ở chỗ chữ quốc ngữ có lúc một âm mà viết bằng mấy con chữ. Âm cờ có tới ba áo để mặc: chữ xê, chữ ca và chữ quy.","bang":"Âm **cờ** viết bằng ba chữ:\n**c**on cá, **k**ể chuyện, **q**uả cam"},
+        {"xoa":true,"noi":"Mặc áo nào là có luật. Đứng trước e, ê, i thì dùng chữ ca. Đi với u thành quờ thì dùng chữ quy. Còn lại dùng chữ xê.","bang":"trước **e, ê, i** (y) → **k**: kẻ, kể, kim, tên Kỳ\nđi với **u** thành **qu** → quà, quê\ncòn lại → **c**: ca, cô, cũ"},
+        {"xoa":true,"noi":"Âm gờ với âm ngờ cũng vậy. Trước e, ê, i thì phải thêm chữ hát vào. Bởi thế cái ghế phải có chữ hát.","bang":"trước **e, ê, i**:\ng → **gh**: ghế, ghi, ghe\nng → **ngh**: nghe, nghề, nghỉ"},
+        {"xoa":true,"noi":"Ngược lại, có con chữ lại đọc thành hai kiểu. Em đọc to hai tiếng này xem chữ a có giống nhau không.","bang":"t**a**i – t**a**y","cho":4},
+        {"xoa":true,"noi":"Ở tiếng tay, chữ a đọc ngắn hẳn, gần như ă. Một chữ, hai âm. Bởi vậy viết đúng thì phải nhớ, không chỉ nghe.","bang":"t**a**i: a dài | t**a**y: a ngắn, như ă\n→ một con chữ, hai âm"},
+        {"xoa":true,"noi":"Đến lượt em. Từ nào viết đúng?","bang":"trước **e, ê, i** thì thêm **h**","chon":["nghỉ ngơi","ngỉ ngơi","nghỉ nghơi"],"dung":0,"khen":"Ông mà dán được tờ giấy này lên ghế chắc ngồi cả ngày.","khen_lai":"Chuẩn rồi, nghỉ có chữ hát vì đứng trước i, còn ngơi thì không.","sua":[null,"Tiếng đầu có chữ i đứng sau, phải thêm gì vào em nhỉ?","Tiếng đầu đúng rồi. Còn tiếng sau, chữ đứng ngay sau có phải e, ê, i không?"]},
+        {"xoa":true,"noi":"Loại lỗi thứ hai là do cách nói từng vùng. Có nơi nói chờ với trờ như nhau, có nơi sờ với xờ như nhau, hay hỏi với ngã như nhau.","bang":"Nói quen miệng → viết lẫn:\n**ch / tr**, **s / x**, **l / n**, **d / gi / r**, **hỏi / ngã**"},
+        {"xoa":true,"noi":"Nói theo vùng mình thì chẳng sao, hay là khác. Nhưng viết thì cả nước viết một kiểu, để ai đọc cũng hiểu như nhau.","bang":"Nói: theo **quê mình**, không sao\nViết: **cả nước một kiểu**"},
+        {"xoa":true,"noi":"Có mẹo nhỏ: gặp chữ ngờ ngợ thì ghép nó với một từ khác. Tranh giành hay tranh dành? Để dành thì là cất đi, giành giật thì là tranh lấy.","bang":"**dành**: để dành, dành dụm (cất đi)\n**giành**: tranh giành, giành giải (tranh lấy)","cho":5},
+        {"xoa":true,"noi":"Vẫn chưa chắc thì tra từ điển, và ghi vào một góc vở những chữ mình hay sai. Sai lần này, lần sau nhìn góc vở là nhớ.","bang":"Ngờ ngợ → **ghép từ** → **tra** → ghi **góc vở**","dang":"leo"}
+      ],
+      "ghi_nho": [
+        "Đứng trước **e, ê, i** thì viết **k, gh, ngh**. Trước **y** cũng viết **k**, như tên Kỳ. Trước các chữ khác thì viết c, g, ng. Nghe ra **quờ**, như quà, quê, thì viết **qu**.",
+        "Nói theo vùng thì được, viết thì cả nước **một kiểu**. Hay lẫn: ch/tr, s/x, l/n, d/gi/r, hỏi/ngã.",
+        "Chữ ngờ ngợ thì **ghép với từ khác** để đoán nghĩa, rồi tra từ điển, ghi vào góc vở."
+      ],
+      "cau": [
+        {"id":"c1","dang":"chon","muc":1,"de":"Trước **e, ê, i**, âm **ngờ** viết thế nào?","dung":"ngh","nhieu":[{"c":"ng","vi":"ng đứng trước a, o, ô, ơ, u, ư."},{"c":"gh","vi":"gh ghi âm gờ, không phải âm ngờ."}],"goi_y":["Nghe, nghề, nghỉ: nhìn chữ đầu."],"giai":["Trước e, ê, i thì thêm h: nghe, nghề, nghỉ."],
+          "khac": [
+            {"de":"Trước **e, ê, i**, âm **cờ** viết thế nào?","dung":"k","nhieu":[{"c":"c","vi":"c đứng trước a, o, ô, ơ, u, ư."},{"c":"q","vi":"q chỉ đi với u: quà, quê."}],"goi_y":["Kẻ, kể, kim: nhìn chữ đầu."],"giai":["Trước e, ê, i thì viết k: kẻ, kể, kim."]}
+          ] },
+        {"id":"c2","dang":"chon","muc":1,"de":"Từ nào viết **đúng**?","dung":"ghi nhớ","nhieu":[{"c":"gi nhớ","vi":"Trước i phải viết gh."},{"c":"nghi nhớ","vi":"ngh ghi âm ngờ, không phải âm gờ."}],"goi_y":["Trước e, ê, i, âm gờ viết thế nào?"],"giai":["Ghi: trước i thì viết gh."],
+          "khac": [
+            {"de":"Từ nào viết **đúng**?","dung":"nghề nghiệp","nhieu":[{"c":"ngề ngiệp","vi":"Trước ê, i phải viết ngh."},{"c":"nghề ngiệp","vi":"Tiếng sau cũng đứng trước i, phải viết ngh."}],"goi_y":["Trước e, ê, i, âm ngờ viết thế nào?"],"giai":["Cả hai tiếng đều đứng trước ê, i: nghề nghiệp."]}
+          ] },
+        {"id":"c3","dang":"ghep","muc":2,"de":"Nối chữ cần điền với từ còn thiếu chữ.","cap":[["k","…ì lạ"],["c","…ây cầu"],["q","…uê hương"],["gh","bàn …ế"]],"goi_y":["Nhìn chữ đứng ngay sau chỗ trống."],"giai":["Trước i viết k, trước â viết c.","Đi với u thành qu, trước ê viết gh."],
+          "khac": [
+            {"cap":[["ngh","suy …ĩ"],["ng","…ôi nhà"],["g","…ần gũi"],["k","…ể chuyện"]],"goi_y":["Nhìn chữ đứng ngay sau chỗ trống."],"giai":["Trước i viết ngh, trước ô viết ng.","Trước ầ viết g, trước ê viết k."]}
+          ] },
+        {"id":"c4","dang":"chon","muc":2,"de":"Câu nào viết **đúng** cả hai chữ in đậm?","dung":"Hai anh em **giành** nhau phần bánh mẹ để **dành**.","nhieu":[{"c":"Hai anh em **dành** nhau phần bánh mẹ để **giành**.","vi":"Ngược rồi: tranh lấy là giành, cất đi là dành."},{"c":"Hai anh em **giành** nhau phần bánh mẹ để **giành**.","vi":"Cất đi, để lại thì viết là dành."}],"goi_y":["Tranh giành là tranh lấy. Để dành là cất đi."],"giai":["Giành: tranh lấy. Dành: cất đi, để lại."],
+          "khac": [
+            {"de":"Câu nào viết **đúng** cả hai chữ in đậm?","dung":"Bà ngồi bên **sông**, kể chuyện ngày **xưa**.","nhieu":[{"c":"Bà ngồi bên **xông**, kể chuyện ngày **sưa**.","vi":"Dòng sông viết s, ngày xưa viết x."},{"c":"Bà ngồi bên **sông**, kể chuyện ngày **sưa**.","vi":"Ngày xưa viết x."}],"goi_y":["Ghép thử: sông nước, xa xưa."],"giai":["Sông nước viết s, xa xưa viết x."]}
+          ] },
+        {"id":"c5","dang":"chon","muc":2,"de":"Chữ **a** trong **tay** đọc khác chữ **a** trong **tai**. Điều ấy cho biết gì?","dung":"Một con chữ có thể ghi hai âm","nhieu":[{"c":"Một âm có thể ghi bằng hai con chữ","vi":"Ở đây chỉ có một con chữ a. Trường hợp kia là c, k, q."},{"c":"Một trong hai chữ viết sai chính tả","vi":"Cả tai lẫn tay đều viết đúng."}],"goi_y":["Đếm xem: có mấy con chữ? Có mấy cách đọc?"],"giai":["Một con chữ a, hai cách đọc: dài và ngắn."],
+          "khac": [
+            {"de":"**Cá, kẻ, quà** đều mở đầu bằng âm **cờ** mà viết bằng ba chữ khác nhau. Điều ấy cho biết gì?","dung":"Một âm có thể ghi bằng nhiều con chữ","nhieu":[{"c":"Một con chữ có thể ghi nhiều âm","vi":"Ở đây chỉ có một âm. Trường hợp kia là chữ a trong tai, tay."},{"c":"Hai trong ba chữ ấy viết sai chính tả","vi":"Cả ba đều viết đúng."}],"goi_y":["Đếm xem: có mấy âm? Có mấy con chữ?"],"giai":["Một âm cờ, ba con chữ: c, k, q."]}
+          ] },
+        {"id":"c6","dang":"tim-loi","muc":2,"khong_kiem":true,"de":"Nam chép bốn câu. Câu nào **có lỗi chính tả**?","dong":["Buổi trưa, sân trường vắng hoe.","Em ngồi nge tiếng ve kêu.","Gió lùa qua kẽ lá.","Quả bàng rụng xuống gốc cây."],"sai":1,"sua":"Em ngồi **nghe** tiếng ve kêu.","vi":["Viết đúng.",null,"Viết đúng: trước e viết k.","Viết đúng: quả có qu."],"goi_y":["Tìm tiếng có e, ê, i, nhìn chữ đứng trước nó."],"giai":["Trước e thì âm ngờ viết là ngh."],
+          "khac": [
+            {"de":"Hà chép bốn câu. Câu nào **có lỗi chính tả**?","dong":["Trời sắp mưa, chim bay thấp.","Bà ra vườn cất quần áo.","Chú mèo nằm ngủ trên gế.","Tiếng sấm nghe rất gần."],"sai":2,"sua":"Chú mèo nằm ngủ trên **ghế**.","vi":["Viết đúng.","Viết đúng: quần có qu.",null,"Viết đúng: trước e viết ngh, trước ầ viết g."],"goi_y":["Tìm tiếng có e, ê, i, nhìn chữ đứng trước nó."],"giai":["Trước ê thì âm gờ viết là gh."]}
+          ] },
+        {"id":"c7","dang":"chon","muc":3,"de":"Hà quen nói **“con châu”**. Hà băn khoăn viết **con trâu** hay **con châu**. Cách làm nào chắc nhất?","dung":"Ghép thử “trâu bò”, tra từ điển, rồi ghi vào góc vở","nhieu":[{"c":"Nói sao viết vậy, vì ở quê Hà ai cũng nói như thế","vi":"Nói theo vùng thì được, viết thì phải theo một kiểu chung."},{"c":"Bỏ luôn chữ ấy, viết sang chuyện con khác cho an toàn","vi":"Thế thì lần sau vẫn không biết viết."}],"goi_y":["Đang ngờ ngợ thì có mấy bước? Sai lần này, làm sao để lần sau nhớ?"],"giai":["Ghép từ để đoán, tra để chắc, ghi lại để nhớ."],
+          "khac": [
+            {"de":"Nam viết **“xuất xắc”**, bị khoanh đỏ. Cách làm nào giúp Nam lần sau **không sai nữa**?","dung":"Tra ra “xuất sắc”, ghi chữ ấy vào góc vở, lần sau nhìn lại","nhieu":[{"c":"Chép lại đúng y như cũ, viết chữ to và rõ ràng hơn","vi":"Chữ to mà vẫn sai thì vẫn sai."},{"c":"Xoá chữ ấy đi rồi thay ngay bằng một chữ khác dễ hơn","vi":"Thế thì lần sau vẫn không biết viết."}],"goi_y":["Tra xong thì cần làm gì để nhớ?"],"giai":["Ghi lại chữ mình hay sai là cách nhớ lâu nhất."]}
+          ] },
+        {"id":"c8","dang":"chon","muc":3,"de":"Dòng nào **không có** lỗi chính tả?","dung":"Nghỉ hè, em về quê, nghe bà kể chuyện.","nhieu":[{"c":"Nghỉ hè, em về quê, nge bà kể truyện.","vi":"Nge thiếu h. Kể chuyện viết ch."},{"c":"Ngỉ hè, em về quê, nghe bà kể chuyện.","vi":"Ngỉ thiếu h."}],"goi_y":["Dò từng tiếng có e, ê, i. Rồi xem kể chuyện hay kể truyện."],"giai":["Nghỉ, nghe có ngh. Kể chuyện viết ch, còn quyển truyện viết tr."],
+          "khac": [
+            {"dung":"Bà nghe thơ từ bé, thuộc cả đoạn, hay kể lại cho em.","nhieu":[{"c":"Bà nge thơ từ bé, thuộc cả đoạn, hay kể lại cho em.","vi":"Trước e phải viết ngh."},{"c":"Bà nghe thơ từ bé, thuộc cả đoạn, hay cể lại cho em.","vi":"Trước ê phải viết k."}],"goi_y":["Dò từng tiếng có e, ê, i đứng sau âm ngờ, âm cờ."],"giai":["Âm ngờ trước e viết ngh, âm cờ trước ê viết k."]}
+          ] }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,117 @@
+{
+  "id": "vx3", "ten": "Điển tích và chữ Hán Việt", "lop": 9, "sgk": "Ngữ văn 9, tập một, Bài 1, trang 17, 18 và 22 đến 24", "mo_ta": "Chữ ngắn có chuyện dài đằng sau, và những chữ Hán Việt nghe giống mà khác.",
+  "y": [
+    {
+      "id": "a", "ten": "Chữ ngắn, đằng sau là chuyện dài",
+      "giang": [
+        {"xoa":true,"noi":"Hôm nhà có giỗ, nồi cơm đơm mãi chẳng vơi. Bác cả cười: đúng là niêu cơm Thạch Sanh! Cả nhà hiểu ngay, chẳng ai hỏi lại.","bang":"“Đúng là **niêu cơm Thạch Sanh**!”","dang":"chao"},
+        {"xoa":true,"noi":"Có một vị khách nước ngoài ngồi cùng mâm. Bác ấy ngơ ngác: Thạch Sanh là ai? Vì sao nhà mình hiểu, mà bác ấy thì không?","bang":"Cả nhà: cười\nVị khách: Thạch Sanh là ai?","cho":4,"dang":"nghi"},
+        {"xoa":true,"noi":"Vì đằng sau mấy chữ ấy là cả một câu chuyện. Ai biết chuyện thì chỉ cần mấy chữ là đủ. Chưa biết chuyện thì đành chịu.","bang":"mấy chữ ngắn\n↓\n**cả một câu chuyện** đằng sau"},
+        {"xoa":true,"noi":"Văn xưa rất hay làm như bác cả. Những chữ ngắn mà đằng sau có một câu chuyện cũ, một câu văn cũ, gọi là điển tích, điển cố.","bang":"**Điển tích, điển cố**\nchữ ngắn, gợi ra chuyện cũ, câu văn cũ"},
+        {"xoa":true,"noi":"Gặp chữ như thế, em đừng sợ. Hỏi ba câu là gỡ được: chữ nào lạ, đằng sau là chuyện gì, ở đây muốn nói gì.","bang":"**Chữ nào? Chuyện gì? Muốn nói gì?**"},
+        {"xoa":true,"noi":"Cô làm mẫu với núi Vọng Phu. Chuyện kể một người vợ bế con lên núi ngóng chồng, đứng mãi tới hoá đá.","bang":"**Chữ nào?** núi Vọng Phu\n**Chuyện gì?** Người vợ bế con ngóng chồng, chờ tới hoá đá"},
+        {"xoa":true,"noi":"Vũ Nương bảo: đâu còn lên núi Vọng Phu kia nữa. Nàng muốn nói: đến làm người đứng chờ chồng, nàng cũng không được làm nữa rồi.","bang":"“… đâu còn có thể lại lên núi Vọng Phu kia nữa.”\n**Muốn nói gì?** Hết cả hi vọng, chờ cũng không được nữa","cho":4},
+        {"xoa":true,"noi":"Lời thề của nàng có hai chữ nữa. Mị Nương ở đây là nàng Mị Châu, chết oan, máu hoá ngọc trai. Ngu Cơ thì một lòng theo chồng, mộ mọc lên thứ cỏ đẹp.","cot":["**ngọc Mị Nương**\nMị Châu chết oan, máu hoá ngọc\n→ lòng trong sáng","**cỏ Ngu mĩ**\ncỏ mọc trên mộ Ngu Cơ\n→ lòng chung thuỷ"]},
+        {"xoa":true,"noi":"Sao nàng không nói thẳng là tôi trong sạch? Vì mượn chuyện cũ thì được ba điều. Em nhìn lên bảng nhé.","bang":"1. **Ít chữ, nhiều nghĩa**\n2. Lời văn **trang nhã**\n3. Có chuyện xưa **làm chứng**"},
+        {"xoa":true,"noi":"Bây giờ người ta vẫn dùng. A-sin là vị tướng không ai đánh nổi, chỉ có gót chân là yếu. Thành ra gót chân A-sin là chỗ yếu của người mạnh.","bang":"**gót chân A-sin**\n→ chỗ yếu của người vốn rất mạnh"},
+        {"xoa":true,"noi":"Đến lượt em. Đội bóng lớp Nam rất mạnh, riêng thủ môn hay cuống. Thầy bảo: đó là gót chân A-sin của đội. Thầy muốn nói gì?","bang":"“Đó là **gót chân A-sin** của đội.”","chon":["Thủ môn đang bị đau gót chân.","Đó là chỗ yếu của một đội mạnh.","Thủ môn chạy nhanh như A-sin."],"dung":1,"khen":"Em gỡ được một điển tích nước ngoài rồi. Chuyện là vỏ, điều muốn nói là ruột!","khen_lai":"Đúng ý thầy đấy, cả đội mạnh mà chỉ yếu có một chỗ.","sua":["Gót chân ở đây không phải cái gót chân thật. Đằng sau chữ ấy là chuyện gì, em nhớ không?",null,"Chuyện A-sin không phải chuyện chạy nhanh. Vị tướng ấy yếu ở đâu nhỉ?"]},
+        {"xoa":true,"noi":"Còn nếu chưa biết chuyện thì sao? Em đọc chú thích, đề thi thường có. Không có thì dựa vào cả câu mà đoán ý, đừng bịa ra chuyện.","bang":"Xem **chú thích** → dựa vào **cả câu** → đừng bịa chuyện","dang":"leo"}
+      ],
+      "ghi_nho": [
+        "**Điển tích, điển cố** là chữ ngắn mà đằng sau có một câu chuyện cũ, một câu văn cũ.",
+        "Gặp điển tích thì hỏi: **Chữ nào? Chuyện gì? Muốn nói gì?**",
+        "Dùng điển tích được ba điều: **ít chữ nhiều nghĩa, trang nhã, có chuyện xưa làm chứng**."
+      ],
+      "cau": [
+        {"id":"a1","dang":"chon","muc":1,"de":"**Điển tích** là gì?","dung":"Chữ ngắn, gợi ra cả một câu chuyện cũ","nhieu":[{"c":"Đoạn văn dài, kể lại một câu chuyện cũ","vi":"Điển tích chỉ có vài chữ, không kể lại chuyện."},{"c":"Chữ khó mà ai đọc cũng không hiểu được","vi":"Biết câu chuyện đằng sau thì hiểu ngay."}],"goi_y":["Nhớ “niêu cơm Thạch Sanh”: mấy chữ? Đằng sau có gì?"],"giai":["Vài chữ thôi, nhưng gọi ra cả một câu chuyện."],
+          "khac": [
+            {"de":"Vì sao người chưa biết chuyện Thạch Sanh thì không hiểu “niêu cơm Thạch Sanh”?","dung":"Vì nghĩa nằm ở câu chuyện đằng sau","nhieu":[{"c":"Vì đó là tiếng nước ngoài","vi":"Đó là tiếng Việt, chữ nào cũng quen."},{"c":"Vì mấy chữ ấy viết sai chính tả","vi":"Mấy chữ ấy viết đúng cả."}],"goi_y":["Bác khách ngơ ngác hỏi câu gì?"],"giai":["Phải biết chuyện niêu cơm ăn mãi không hết thì mới hiểu lời bác cả."]}
+          ] },
+        {"id":"a2","dang":"chon","muc":1,"de":"Gặp một điển tích, em hỏi những câu nào?","dung":"Chữ nào? Chuyện gì? Muốn nói gì?","nhieu":[{"c":"Ai viết? Viết năm nào? In ở đâu?","vi":"Những điều ấy không giúp em hiểu nghĩa của chữ."},{"c":"Mấy tiếng? Vần gì? Nhịp gì?","vi":"Đó là việc khi xem thể thơ."}],"goi_y":["Đi từ mấy chữ, tới câu chuyện, tới ý người viết."],"giai":["Tìm chữ lạ, nhớ chuyện, rồi hỏi chuyện ấy dùng ở đây để nói gì."],
+          "khac": [
+            {"de":"Câu nào có dùng điển tích?","dung":"Hồ sơ ấy là gót chân A-sin của công ty.","nhieu":[{"c":"Hồ sơ ấy là chỗ công ty làm chưa tốt.","vi":"Câu này nói thẳng, không gợi chuyện cũ nào."},{"c":"Hồ sơ ấy công ty làm suốt ba tháng trời.","vi":"Câu này kể việc, không gợi chuyện cũ nào."}],"goi_y":["Câu nào có mấy chữ gợi ra một chuyện xưa?"],"giai":["“Gót chân A-sin” gợi chuyện vị tướng chỉ yếu ở gót chân."]}
+          ] },
+        {"id":"a3","dang":"ghep","muc":2,"de":"Nối điển tích với điều người ta mượn nó để nói.","cap":[["núi Vọng Phu","người vợ mòn mỏi chờ chồng"],["ngọc Mị Nương","lòng trong sáng mà chịu oan"],["cỏ Ngu mĩ","người vợ chung thuỷ"],["gót chân A-sin","chỗ yếu của người mạnh"]],"goi_y":["Nhớ câu chuyện đằng sau: ai hoá đá, ai hoá ngọc, ai yếu ở gót chân?"],"giai":["Hoá đá vì chờ, hoá ngọc vì oan.","Cỏ mọc trên mộ người chung thuỷ, tướng mạnh chỉ yếu gót chân."],
+          "khac": [
+            {"de":"Nối câu chuyện cũ với điều người ta mượn nó để nói.","cap":[["Tào Nga nhảy xuống sông tìm cha","lòng hiếu thảo"],["Chim Tinh Vệ ngậm đá lấp biển cả","mối hờn không nguôi"],["Ngựa Hồ ở xa, thấy gió bắc thì hí","nỗi nhớ quê"],["Người vợ bế con đứng chờ, hoá đá","lòng mòn mỏi đợi chồng"]],"goi_y":["Với mỗi chuyện, hỏi: trong lòng người ấy, con vật ấy có gì?"],"giai":["Tìm cha là hiếu, lấp biển vì hờn.","Gió bắc thổi từ quê ngựa Hồ. Chờ tới hoá đá là đợi chồng."]}
+          ] },
+        {"id":"a4","dang":"chon","muc":2,"de":"Phan Lang nói với Vũ Nương: **“Nương tử nghĩa khác Tào Nga”**. Tào Nga nhảy xuống sông để tìm cha. Phan muốn nói gì?","dung":"Nàng gieo mình vì oan, không phải để tìm cha","nhieu":[{"c":"Nàng bơi giỏi chẳng kém gì Tào Nga","vi":"Chuyện Tào Nga không phải chuyện bơi giỏi."},{"c":"Nàng không hiếu thảo như Tào Nga","vi":"Phan không chê nàng. Nàng rất hiếu thảo với mẹ chồng."}],"goi_y":["Tào Nga xuống sông vì đâu? Vũ Nương xuống sông vì đâu?"],"giai":["Phan mượn chuyện cũ để nói nỗi oan của nàng: đâu có lí do gì phải chết."],
+          "khac": [
+            {"de":"Vũ Nương nói: **“ngựa Hồ gầm gió bắc, chim Việt đậu cành nam”**. Con vật ở xa còn hướng về quê. Nàng muốn nói gì?","dung":"Nàng ở cung nước mà vẫn nhớ quê","nhieu":[{"c":"Cung nước nuôi rất nhiều ngựa và chim","vi":"Ngựa, chim ở đây là trong câu chuyện cũ."},{"c":"Nàng muốn có ngựa để về cho nhanh","vi":"Nàng không xin ngựa. Nàng nói về nỗi nhớ."}],"goi_y":["Con ngựa, con chim nhớ gì? Vậy người thì sao?"],"giai":["Con vật còn nhớ quê, huống chi con người."]}
+          ] },
+        {"id":"a5","dang":"chon","muc":2,"de":"Vũ Nương không nói thẳng “tôi trong sạch” mà xin **“làm ngọc Mị Nương”**. Nói thế được thêm điều gì?","dung":"Có chuyện xưa làm chứng cho lời mình","nhieu":[{"c":"Giấu kín, không cho ai hiểu ý mình","vi":"Nàng đang thề, nàng muốn trời đất hiểu."},{"c":"Khoe mình thuộc nhiều chuyện cổ","vi":"Người sắp gieo mình thì không khoe khoang."}],"goi_y":["Nàng Mị Châu ngày xưa cũng chịu oan, rồi ngọc chứng cho điều gì?"],"giai":["Chuyện xưa đã chứng cho Mị Châu, nay chứng cho nàng."],
+          "khac": [
+            {"de":"Người xưa khen một cô gái đẹp **“nghiêng nước nghiêng thành”**. Có câu hát cũ khen người đẹp ngoảnh lại một lần là thành phải nghiêng. Nói thế thay cho “rất đẹp” thì được gì?","dung":"Nghe mà hình dung ra được cả cảnh","nhieu":[{"c":"Ai nghe lần đầu cũng hiểu ngay","vi":"Người chưa biết chuyện thì khó hiểu hơn chứ."},{"c":"Câu nói ngắn hơn hẳn hai chữ “rất đẹp”","vi":"Bốn chữ thì không ngắn hơn hai chữ."}],"goi_y":["Nghe “rất đẹp” với nghe “nghiêng nước nghiêng thành”, câu nào làm em tưởng tượng nhiều hơn?"],"giai":["Bốn chữ mà thấy cả thành luỹ phải nghiêng vì một người."]}
+          ] },
+        {"id":"a6","dang":"sap-xep","muc":2,"de":"Xếp lời giải nghĩa theo thứ tự **Chữ, Chuyện, Ý**.","buoc":["“Núi Vọng Phu” là chữ có chuyện cũ đằng sau.","Chuyện kể người vợ bế con ngóng chồng tới hoá đá.","Vũ Nương nhắc tới để nói: nàng chẳng còn gì mà chờ đợi."],"goi_y":["Chỉ ra chữ, kể chuyện thật gọn, rồi nói ý người dùng."],"giai":["Chữ nào, chuyện gì, muốn nói gì."],
+          "khac": [
+            {"buoc":["“Cỏ Ngu mĩ” là chữ có chuyện cũ đằng sau.","Chuyện kể mộ nàng Ngu Cơ mọc lên một thứ cỏ đẹp.","Vũ Nương nhắc tới để thề mình một lòng với chồng."],"goi_y":["Chỉ ra chữ, kể chuyện thật gọn, rồi nói ý người dùng."],"giai":["Chữ nào, chuyện gì, muốn nói gì."]}
+          ] },
+        {"id":"a7","dang":"chon","muc":3,"de":"Câu nào dùng điển tích **gót chân A-sin** đúng chỗ?","dung":"Nam giỏi đều, chỉ kém hình: đó là gót chân A-sin.","nhieu":[{"c":"Nam chạy nhanh nhất trường nhờ gót chân A-sin.","vi":"Gót chân A-sin là chỗ yếu, không phải chỗ mạnh."},{"c":"Nam đi giày chật, bị phồng cả gót chân A-sin.","vi":"Đây là cái gót chân thật, không phải điển tích."}],"goi_y":["Câu nào nói về chỗ yếu của một người vốn mạnh?"],"giai":["Giỏi đều mà kém một chỗ, đúng như vị tướng A-sin."],
+          "khac": [
+            {"de":"Chuyện cũ kể quân địch nấp trong con ngựa gỗ đem tặng thành Tơ-roa. Câu nào dùng **ngựa gỗ thành Tơ-roa** đúng chỗ?","dung":"Món quà lạ giấu mã độc: ngựa gỗ thành Tơ-roa.","nhieu":[{"c":"Bé Na cưỡi ngựa gỗ, thật là ngựa gỗ thành Tơ-roa.","vi":"Đây là món đồ chơi thật, không gợi chuyện cũ."},{"c":"Con ngựa ấy phi nhanh như ngựa gỗ thành Tơ-roa.","vi":"Ngựa gỗ ấy không phi nhanh. Nó giấu quân ở trong."}],"goi_y":["Trong chuyện cũ, món quà ấy giấu điều gì?"],"giai":["Ngoài là quà, trong là hoạ: đúng ruột của chuyện."]}
+          ] },
+        {"id":"a8","dang":"tim-loi","muc":3,"khong_kiem":true,"de":"Nam giải nghĩa mấy điển tích trong truyện Nam Xương. Dòng nào **sai**?","dong":["“Núi Vọng Phu”: gợi chuyện người vợ chờ chồng hoá đá.","“Ngọc Mị Nương”: chứng cho tấm lòng trong sáng.","“Cỏ Ngu mĩ”: thứ rau Vũ Nương trồng trước nhà.","“Chim Việt đậu cành nam”: gợi nỗi nhớ quê."],"sai":2,"sua":"“Cỏ Ngu mĩ”: chứng cho **lòng chung thuỷ** của người vợ.","vi":["Đúng chuyện, đúng ý.","Đúng: máu Mị Châu hoá ngọc.",null,"Đúng: con vật ở xa vẫn hướng về quê."],"goi_y":["Dòng nào không nhắc tới câu chuyện cũ nào?"],"giai":["Phải nhớ chuyện nàng Ngu Cơ thì mới hiểu lời thề."],
+          "khac": [
+            {"de":"Hà nêu tác dụng của điển tích trong văn xưa. Dòng nào **sai**?","dong":["Ít chữ mà chứa nhiều điều.","Làm cho người đọc không sao hiểu được.","Làm lời văn trang nhã hơn.","Có chuyện xưa làm chứng cho lời mình."],"sai":1,"sua":"Người đọc **nhớ ra câu chuyện cũ** thì hiểu rất sâu.","vi":["Đúng.",null,"Đúng.","Đúng."],"goi_y":["Người viết dùng điển tích để người ta hiểu, hay để người ta chịu?"],"giai":["Có chú thích thì ai cũng hiểu, lại biết thêm một câu chuyện."]}
+          ] }
+      ]
+    },
+    {
+      "id": "b", "ten": "Hán Việt: nghe giống mà khác",
+      "giang": [
+        {"xoa":true,"noi":"Nam khen em gái: tính nhẩm là yếu điểm của em đấy! Em giận, bỏ cả bữa cơm. Nam ngơ ngác: mình khen cơ mà?","bang":"“Tính nhẩm là **yếu điểm** của em đấy!”","dang":"chao"},
+        {"xoa":true,"noi":"Theo em, yếu điểm nghĩa là gì? Là chỗ giỏi như Nam nghĩ, hay là chỗ kém như em gái nghĩ?","bang":"Nam nghĩ: chỗ **giỏi**\nEm gái nghĩ: chỗ **kém**","cho":4,"dang":"nghi"},
+        {"xoa":true,"noi":"Cả hai cùng nhầm! Yếu ở đây là tiếng Hán Việt, nghĩa là quan trọng, như trong chủ yếu, trọng yếu. Yếu điểm là điểm quan trọng nhất.","bang":"**yếu điểm**: điểm quan trọng nhất\n**điểm yếu**: chỗ kém"},
+        {"xoa":true,"noi":"Hai chữ yếu nghe y hệt mà nghĩa khác xa. Đó là từ đồng âm, lớp sáu em gặp rồi. Trong tiếng Hán Việt, chữ đồng âm nhiều vô kể.","bang":"**Đồng âm**: nghe giống hệt, nghĩa khác hẳn"},
+        {"xoa":true,"noi":"Như chữ di này. Di sản là của người trước để lại. Di cư là dời đi nơi khác. Viết giống nhau, đọc giống nhau mà hai nghĩa.","cot":["**di** = để lại\ndi sản, di chúc","**di** = dời đi\ndi cư, di chuyển"]},
+        {"xoa":true,"noi":"Làm sao biết chữ di nào là di nào? Cô có một mẹo: gọi các bạn cùng nhóm của nó ra. Từ nào em quen thì từ ấy mách cho.","bang":"**Mẹo: gọi bạn cùng nhóm**\ndi chúc – di sản → để lại\ndi chuyển – di cư → dời đi"},
+        {"xoa":true,"noi":"Thử với chữ đồng. Đồng hương, đồng đội, đồng lòng: đều có nghĩa là cùng. Còn nhi đồng, mục đồng thì chỉ ai nhỉ?","cot":["**đồng** = cùng\nđồng hương, đồng đội","**đồng** = ?\nnhi đồng, mục đồng"],"cho":5},
+        {"xoa":true,"noi":"Chỉ trẻ nhỏ: mục đồng là trẻ chăn trâu. Thêm hai nhóm nữa em hay gặp: chữ bảo và chữ công.","bang":"**bảo** = giữ: bảo vệ, bảo quản\n**bảo** = quý: bảo vật, quốc bảo\n**công** = không thiên vị: công bằng, công tâm\n**công** = làm việc: công nhân, công trường"},
+        {"xoa":true,"noi":"Lại có những chữ chỉ na ná nhau, lệch một dấu, một chữ cái, mà nghĩa khác hẳn. Tri thức là điều mình biết. Trí thức là người làm việc bằng đầu óc.","bang":"**tri thức**: điều người ta hiểu biết\n**trí thức**: người làm việc bằng đầu óc"},
+        {"xoa":true,"noi":"Buồn cười nhất là cặp này. Bàng quan là đứng ngoài mà nhìn. Thêm một chữ gờ vào thì thành cái bọng chứa nước tiểu!","bang":"**bàng quan**: đứng ngoài, coi như không phải việc mình\n**bàng quang**: bọng đái"},
+        {"xoa":true,"noi":"Đến lượt em. Chọn câu dùng đúng từ nhé.","bang":"tri thức hay trí thức?","chon":["Cô Hà là một nhà tri thức.","Đọc sách cho rộng trí thức.","Đọc sách để thêm tri thức."],"dung":2,"khen":"Mắt em tinh lắm, lệch có một dấu sắc mà không lọt lưới.","khen_lai":"Đúng, đọc sách thì thêm điều hiểu biết, tức là tri thức.","sua":["Cô Hà là người. Chữ nào chỉ người làm việc bằng đầu óc nhỉ?","Đọc sách thì được thêm người, hay thêm điều hiểu biết? Em xem lại hai nghĩa.",null]},
+        {"xoa":true,"noi":"Lúc viết bài mà ngờ ngợ thì tra từ điển. Đi thi không có từ điển thì đổi sang chữ dễ mà em chắc chắn. Viết đúng vẫn hơn viết oai.","bang":"Ngờ ngợ: **tra từ điển**\nKhông tra được: **đổi sang chữ em chắc**","dang":"leo"}
+      ],
+      "ghi_nho": [
+        "Tiếng Hán Việt có nhiều chữ **nghe giống hệt mà nghĩa khác hẳn**: di sản (để lại), di cư (dời đi).",
+        "Mẹo phân biệt: **gọi bạn cùng nhóm**, tìm vài từ quen có chữ ấy rồi so nghĩa.",
+        "Có chữ chỉ **na ná**: tri thức là điều hiểu biết, trí thức là người. Ngờ ngợ thì tra từ điển."
+      ],
+      "cau": [
+        {"id":"b1","dang":"chon","muc":1,"de":"**Yếu điểm** nghĩa là gì?","dung":"Điểm quan trọng nhất","nhieu":[{"c":"Chỗ còn yếu kém","vi":"Đó là “điểm yếu”. Hai từ này ngược chỗ nhau."},{"c":"Điểm số thấp trong bài thi","vi":"“Điểm” ở đây là chỗ, không phải điểm số."}],"goi_y":["Nhớ “chủ yếu”, “trọng yếu”: chữ “yếu” ấy nghĩa là gì?"],"giai":["“Yếu” trong tiếng Hán Việt là quan trọng."],
+          "khac": [
+            {"de":"Chữ **yếu** trong “trọng yếu” nghĩa là gì?","dung":"Quan trọng","nhieu":[{"c":"Không khoẻ","vi":"Đó là chữ “yếu” trong “ốm yếu”, nghe giống mà nghĩa khác."},{"c":"Nhỏ bé","vi":"“Trọng yếu” không nói chuyện to nhỏ."}],"goi_y":["“Chủ yếu” là phần chính, phần đáng kể nhất."],"giai":["“Trọng yếu”, “chủ yếu”, “yếu điểm” đều có nghĩa quan trọng."]}
+          ] },
+        {"id":"b2","dang":"chon","muc":1,"de":"**Tri thức** là gì?","dung":"Những điều người ta hiểu biết","nhieu":[{"c":"Người làm việc bằng đầu óc","vi":"Đó là “trí thức”, có dấu sắc."},{"c":"Người rất thông minh","vi":"“Tri thức” không chỉ người."}],"goi_y":["Câu quen: “Sách mở mang tri thức”."],"giai":["Tri thức là điều hiểu biết, trí thức là người."],
+          "khac": [
+            {"de":"**Trí thức** là gì?","dung":"Người làm việc bằng đầu óc","nhieu":[{"c":"Những điều người ta hiểu biết","vi":"Đó là “tri thức”, không có dấu sắc."},{"c":"Quyển sách rất dày","vi":"Không từ nào trong hai từ ấy chỉ quyển sách."}],"goi_y":["Bác sĩ, kĩ sư, thầy cô được gọi chung là gì?"],"giai":["Trí thức chỉ người, tri thức chỉ điều hiểu biết."]}
+          ] },
+        {"id":"b3","dang":"ghep","muc":2,"de":"Nối từ với nghĩa.","cap":[["đồng hương","người cùng quê"],["nhi đồng","trẻ nhỏ"],["di cư","dời đi nơi khác sống"],["di sản","của người trước để lại"]],"goi_y":["Gọi bạn cùng nhóm: đồng đội, mục đồng, di chuyển, di chúc."],"giai":["“Đồng” có hai nghĩa: cùng, trẻ nhỏ.","“Di” có hai nghĩa: dời đi, để lại."],
+          "khac": [
+            {"cap":[["bảo quản","giữ cho khỏi hỏng"],["bảo vật","vật quý hiếm"],["công tâm","lòng không thiên vị"],["công trường","nơi nhiều người làm việc"]],"goi_y":["Gọi bạn cùng nhóm: bảo vệ, quốc bảo, công bằng, công nhân."],"giai":["“Bảo” có hai nghĩa: giữ, quý.","“Công” có hai nghĩa: không thiên vị, làm việc."]}
+          ] },
+        {"id":"b4","dang":"chon","muc":2,"de":"Chữ **di** trong từ nào nghĩa là **để lại**?","dung":"di chúc","nhieu":[{"c":"di chuyển","vi":"Đây là dời đi, từ chỗ này sang chỗ khác."},{"c":"di cư","vi":"Đây là dời đi nơi khác sống."}],"goi_y":["Từ nào chỉ lời dặn của người đã mất?"],"giai":["Di chúc là lời người mất để lại, cùng nhóm với di sản."],
+          "khac": [
+            {"de":"Chữ **bảo** trong từ nào nghĩa là **quý**?","dung":"quốc bảo","nhieu":[{"c":"bảo vệ","vi":"Đây là giữ gìn cho an toàn."},{"c":"bảo quản","vi":"Đây là giữ cho khỏi hỏng."}],"goi_y":["Từ nào chỉ một thứ quý giá của cả nước?"],"giai":["Quốc bảo là vật quý của đất nước, cùng nhóm với bảo vật."]}
+          ] },
+        {"id":"b5","dang":"chon","muc":2,"de":"Chọn từ đúng: “Thấy bạn ngã mà cứ đứng nhìn thì thật là …”","dung":"bàng quan","nhieu":[{"c":"bàng quang","vi":"Thêm chữ g là thành cái bọng đái mất rồi."},{"c":"bàng hoàng","vi":"Bàng hoàng là sững sờ, choáng váng."}],"goi_y":["Cần một từ có nghĩa: đứng ngoài, coi như không phải việc mình."],"giai":["Bàng quan là đứng ngoài mà nhìn."],
+          "khac": [
+            {"de":"Chọn từ đúng: “Buổi nói chuyện có nhiều nhà … nổi tiếng tới dự.”","dung":"trí thức","nhieu":[{"c":"tri thức","vi":"Tri thức là điều hiểu biết, không đi dự được."},{"c":"ý thức","vi":"Ý thức là sự hiểu và tự giác, không chỉ người."}],"goi_y":["Ai tới dự: người, hay điều hiểu biết?"],"giai":["Trí thức chỉ người làm việc bằng đầu óc."]}
+          ] },
+        {"id":"b6","dang":"tim-loi","muc":2,"khong_kiem":true,"de":"Câu nào **dùng sai từ**?","dong":["Sân đình là nơi nhi đồng trong xóm hay chơi.","Nam hay quên vở, đó là yếu điểm của Nam.","Thầy chấm rất công tâm, chẳng thiên vị ai.","Đàn chim di cư về phương nam tránh rét."],"sai":1,"sua":"Nam hay quên vở, đó là **điểm yếu** của Nam.","vi":["Đúng: nhi đồng là trẻ nhỏ.",null,"Đúng: công tâm là lòng không thiên vị.","Đúng: di cư là dời đi nơi khác."],"goi_y":["Câu nào nói về chỗ kém mà lại dùng từ có nghĩa là quan trọng?"],"giai":["Yếu điểm là điểm quan trọng. Chỗ kém thì gọi là điểm yếu."],
+          "khac": [
+            {"dong":["Đọc nhiều thì tri thức thêm rộng.","Phố cổ là di sản cha ông để lại.","Thấy bạn bị bắt nạt, Hà không thể bàng quang.","Hai bác là đồng hương, gặp nhau mừng lắm."],"sai":2,"sua":"Thấy bạn bị bắt nạt, Hà không thể **bàng quan**.","vi":["Đúng: tri thức là điều hiểu biết.","Đúng: di sản là của để lại.",null,"Đúng: đồng hương là người cùng quê."],"goi_y":["Câu nào thừa mất một chữ cái, làm nghĩa thành buồn cười?"],"giai":["Bàng quan là đứng ngoài mà nhìn. Có chữ g thì thành bọng đái."]}
+          ] },
+        {"id":"b7","dang":"chon","muc":3,"de":"Chữ **đồng** trong “đồng lòng” cùng nghĩa với chữ **đồng** trong từ nào?","dung":"đồng đội","nhieu":[{"c":"mục đồng","vi":"Mục đồng là trẻ chăn trâu: “đồng” là trẻ nhỏ."},{"c":"cánh đồng","vi":"“Đồng” ở đây là ruộng, không phải nghĩa cùng."}],"goi_y":["“Đồng lòng” là cùng một lòng. Từ nào cũng có nghĩa cùng?"],"giai":["Đồng đội là người cùng một đội."],
+          "khac": [
+            {"de":"Chữ **công** trong “công lí” cùng nghĩa với chữ **công** trong từ nào?","dung":"công bằng","nhieu":[{"c":"công nhân","vi":"“Công” ở đây là làm việc."},{"c":"công trường","vi":"“Công” ở đây là làm việc."}],"goi_y":["“Công lí” là lẽ phải, không thiên vị ai."],"giai":["Công bằng, công tâm, công lí đều là không thiên vị."]}
+          ] },
+        {"id":"b8","dang":"chon","muc":3,"de":"Trương Sinh mến Vũ Nương vì **“dung hạnh”**, tức là nhan sắc và nết na. Chữ **dung** chỉ vẻ mặt ấy có trong từ nào?","dung":"dung nhan","nhieu":[{"c":"dung dịch","vi":"“Dung” ở đây là hoà tan."},{"c":"dung nham","vi":"“Dung” ở đây là nóng chảy."}],"goi_y":["Từ nào nói về gương mặt, vẻ đẹp?"],"giai":["Dung nhan là vẻ mặt. Chữ “dung” trong hai từ kia nghe giống mà là chữ khác."],
+          "khac": [
+            {"de":"Phan Lang nhắc **“phần mộ tiên nhân”**, tức là mộ của cha ông đời trước. Chữ **tiên** ấy có trong từ nào?","dung":"tổ tiên","nhieu":[{"c":"nàng tiên","vi":"“Tiên” ở đây là người có phép lạ."},{"c":"tiên cảnh","vi":"“Tiên” ở đây là cõi của người có phép lạ."}],"goi_y":["Từ nào chỉ cha ông đời trước?"],"giai":["Tiên nhân, tổ tiên: “tiên” là trước, là đời trước."]}
+          ] }
+      ]
+    }
+  ]
+}

@@ -9,7 +9,7 @@ import { demGio, ghiCau, lanGap } from '../lich-on.js';
 import { MET, cauCua, danTron, deBai, deDenKho, layTheoKhung, napTieng } from './luot-hoc.js';
 import { dungMau } from '../giong-noi.js';
 import { khungNghe } from '../nghe.js';
-import { kemBai, veBai } from './bai-doc.js';
+import { kemBai, veBai, quenCho } from './bai-doc.js';
 import { manKetQua } from './ket-qua.js';
 import DANG from '../dang-cau/index.js';
 
@@ -67,6 +67,7 @@ export async function manThi(goc, idMach) {
   if (!m) throw new Error('Ngọn núi này chưa có bài thi.');
   const cu = await lamTiep(m), hang = cu ? cu.hang : await chonDe(m), n = hang.length, gio = demGio();
   await napTieng(hang);
+  hang.forEach((x) => { if (x.y.bai && x.y.bai.phan) quenCho(x.y.bai); });      // vừa học hay vừa xem lại bài này thì vào thi vẫn đọc từ phần 1
   let vt = 0, o = null, diem = null, daLam = !!cu;
   const veNha = () => { location.hash = '#/'; };
   const chuaLam = () => hang.map((x, i) => (x.du ? 0 : i + 1)).filter(Boolean);
@@ -88,7 +89,7 @@ export async function manThi(goc, idMach) {
   function mo(i) {
     dungMau();
     vt = i;
-    const x = hang[i], { cau } = x, xem = diem !== null, cuoi = i === n - 1, than = h('div.than-cau'), bai = cau.doc ? veBai(x.y.bai) : null;
+    const x = hang[i], { cau } = x, xem = diem !== null, cuoi = i === n - 1, than = h('div.than-cau'), bai = cau.doc ? veBai(x.y.bai, xem ? cau.doc : []) : null;      // đang thi thì không mở sẵn phần có câu trả lời, em tự lật mà tìm
     o = DANG[cau.dang].ve(than, xem ? cau : { ...cau, thi: true }, () => { x.nho = o.lay(); x.du = o.san(); daLam = true; veDai(); giu(); }, x.nho);
     x.nho = o.lay();        // nhớ luôn chỗ của từng ô, quay lại thì ô nào vẫn ở chỗ ấy
     if (xem) o.hien(x.dung);

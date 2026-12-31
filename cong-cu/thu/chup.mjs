@@ -31,7 +31,7 @@ async function hoi(m, ma, y) {
   if (tuCuaY(y).length) cacCau.push(...[0, 8, 16, 24, 32, 40, 48, 70].map((i) => `T.cauMay(nd,y)[${i}]`));      // câu luyện từ máy ra: mỗi nấc chụp một câu
   for (const q of cacCau) {
     await mo(q);
-    if (!daDoc && await m.js(`return !!document.querySelector('.doc-truoc')`)) { daDoc = true; anh.push(await m.chup()); }      // màn đọc trọn bài, chụp một lần
+    if (!daDoc && await m.js(`return !!document.querySelector('.doc-truoc')`)) { daDoc = true; anh.push(await m.chup()); for (const _ of (y.bai.phan || []).slice(1)) { await m.nut('Đọc tiếp phần'); anh.push(await m.chup()); } }      // màn đọc trọn bài, mỗi phần chụp một lần
     await m.js(`T.doc()`); anh.push(await m.chup()); await m.js(`T.tra(true);T.kt()`); await W(900); anh.push(await m.chup());
   }
   return anh;

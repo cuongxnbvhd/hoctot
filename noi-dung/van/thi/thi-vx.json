@@ -1,0 +1,81 @@
+{
+  "id": "thi-vx", "ten": "Bài thi Truyện và thơ xưa",
+  "de": [
+    {"tu":["vx1"],"cau":[1,1,0]},
+    {"tu":["vx2"],"cau":[0,1,0]},
+    {"tu":["vx3"],"cau":[0,1,1]},
+    {"tu":["vx4"],"cau":[1,0,0]},
+    {"tu":["vx5"],"cau":[1,1,0]},
+    {"tu":["vx6"],"cau":[0,1,0]},
+    {"tu":["vx7"],"cau":[1,1,0]},
+    {"tu":["vx8"],"cau":[0,1,0]},
+    {"tu":["vx9"],"cau":[1,0,0]},
+    {"tu":["vx10"],"cau":[0,1,1]},
+    {"tu":["vx11"],"cau":[1,0,0]},
+    {"tu":["thi-vx/a","thi-vx/b"],"cau":[0,2,2],"mot":true}
+  ],
+  "y": [
+    {
+      "id": "a", "ten": "Bài thơ xưa: Cảnh ngày xuân",
+      "bai": {"ten":"Cảnh ngày xuân","tg":"Nguyễn Du","tho":true,"nguon":"trích Truyện Kiều","doan":["Ngày xuân con én đưa thoi,","Thiều quang chín chục đã ngoài sáu mươi.","Cỏ non xanh tận chân trời,","Cành lê trắng điểm một vài bông hoa.","Thanh minh trong tiết tháng ba,","Lễ là tảo mộ, hội là đạp thanh.","Gần xa nô nức yến anh,","Chị em sắm sửa bộ hành chơi xuân.","Dập dìu tài tử giai nhân,","Ngựa xe như nước, áo quần như nêm.","Ngổn ngang gò đống kéo lên,","Thoi vàng vó rắc, tro tiền giấy bay.","Tà tà bóng ngả về tây,","Chị em thơ thẩn dan tay ra về.","Bước dần theo ngọn tiểu khê,","Lần xem phong cảnh có bề thanh thanh.","Nao nao dòng nước uốn quanh,","Dịp cầu nho nhỏ cuối ghềnh bắc ngang."],"chu":[["Thiều quang","ánh sáng đẹp của mùa xuân"],["chín chục","chín mươi ngày của mùa xuân"],["Thanh minh","tiết trời đầu tháng ba, người ta đi thăm mộ"],["tảo mộ","quét dọn, sửa sang mồ mả"],["đạp thanh","giẫm lên cỏ xanh, đi chơi xuân"],["yến anh","chim én, chim oanh, ở đây chỉ người đi hội"],["bộ hành","đi bộ"],["tài tử giai nhân","trai tài gái đẹp"],["nêm","ở đây ý nói đông chật, chen kín"],["Thoi vàng vó rắc","rắc vàng mã cho người đã mất"],["tiểu khê","khe nước nhỏ"],["đưa thoi","bay qua bay lại nhanh như cái thoi dệt vải"]]},
+      "ghi_nho": [
+        "Tả cảnh ngụ tình: cảnh **đổi nhịp** thì lòng người cũng đang đổi.",
+        "Câu trả lời trọn điểm có **chữ trong bài** và nói chữ ấy **cho thấy gì**.",
+        "Chữ khó thì xem **chú thích**, tìm họ hàng, rồi đi tiếp."
+      ],
+      "cau": [
+        {"id":"a1","dang":"chon","muc":2,"de":"**“Nao nao dòng nước uốn quanh.”** Nao nao là chữ hay dùng cho lòng người. Dùng cho dòng nước thì gợi điều gì?","dung":"Lòng người bâng khuâng lúc sắp về","nhieu":[{"c":"Dòng nước chảy xiết, rất nguy hiểm","vi":"Dòng nước ở đây nhỏ, uốn quanh, có cầu nho nhỏ."},{"c":"Chị em mừng rỡ vì tìm được nước","vi":"Nao nao là xao xuyến, không phải mừng rỡ."}],"goi_y":["Tan hội ra về, lòng người thường thế nào?"],"giai":["Cảnh mang nỗi lòng của người: đó là tả cảnh ngụ tình."],"doc":[13,14,17],
+          "khac": [
+            {"de":"**“Tà tà bóng ngả về tây, / Chị em thơ thẩn dan tay ra về.”** Hai chữ láy “tà tà”, “thơ thẩn” gợi điều gì?","dung":"Chậm rãi, còn lưu luyến chưa muốn về","nhieu":[{"c":"Vội vã, sợ trời tối mất đường","vi":"“Thơ thẩn” là đi chậm, không vội."},{"c":"Mệt mỏi, bực bội vì hội đông","vi":"Hai dòng thơ không có chữ nào tỏ ý bực bội."}],"goi_y":["Đọc to hai dòng lên, em đọc nhanh hay chậm?"],"giai":["Nắng xuống chậm, bước đi chậm: lòng còn vương."],"doc":[13,14]}
+          ] },
+        {"id":"a2","dang":"ghep","muc":2,"de":"Nối dòng thơ với cảnh.","cap":[["“Cỏ non xanh tận chân trời”","đồng cỏ mùa xuân"],["“Ngựa xe như nước, áo quần như nêm”","ngày hội đông vui"],["“Thoi vàng vó rắc, tro tiền giấy bay”","thăm viếng mồ mả"],["“Dịp cầu nho nhỏ cuối ghềnh bắc ngang”","lối về vắng lặng"]],"goi_y":["Trong tháng ba có hai việc: lễ và hội. Xong rồi thì về."],"giai":["Mở đầu là cảnh xuân, rồi hội, lễ, rồi về.","Vàng mã là để cho người đã mất."],"doc":[3,10,12,18],
+          "khac": [
+            {"de":"Nối chữ Hán Việt với nghĩa.","cap":[["tảo mộ","quét dọn mồ mả"],["đạp thanh","đi chơi xuân trên cỏ xanh"],["bộ hành","đi bộ"],["tiểu khê","khe nước nhỏ"]],"goi_y":["Tiểu là nhỏ. Thanh là xanh. Hành là đi."],"giai":["Hành có trong khởi hành, tiểu có trong tiểu học.","Thanh có trong thanh thiên: trời xanh."],"doc":[6,8,15]}
+          ] },
+        {"id":"a3","dang":"chon","muc":3,"de":"Đoạn thơ mở ra ở cảnh **“xanh tận chân trời”**, khép lại ở **“dịp cầu nho nhỏ”**. Cảnh thu nhỏ dần như thế cho thấy điều gì?","dung":"Hội tan, lòng người cũng lắng xuống","nhieu":[{"c":"Chị em đi lạc vào một nơi hẹp và rất tối tăm","vi":"“Phong cảnh có bề thanh thanh” là cảnh nhẹ, đẹp."},{"c":"Mùa xuân đã hết, cỏ cây bắt đầu héo úa dần đi","vi":"Vẫn là một ngày tháng ba, chỉ là về chiều."}],"goi_y":["Buổi sáng đi hội, buổi chiều ra về: lòng người khác nhau ra sao?"],"giai":["Sáng rộng, đông, vui. Chiều nhỏ, vắng, bâng khuâng."],"doc":[3,10,16,18],
+          "khac": [
+            {"de":"**“Cành lê trắng điểm một vài bông hoa.”** Vì sao chỉ “một vài bông” mà cảnh vẫn đẹp?","dung":"Vì vài chấm trắng nổi lên giữa nền cỏ xanh","nhieu":[{"c":"Vì nhà thơ đếm được chính xác số bông hoa","vi":"“Một vài” là không đếm. Cái đẹp nằm ở màu."},{"c":"Vì hoa đã rụng gần hết nên trông rất đáng thương","vi":"“Điểm” là chấm thêm vào cho đẹp, không phải rụng."}],"goi_y":["Dòng trên màu gì? Dòng này màu gì? Bên nào rộng, bên nào nhỏ?"],"giai":["Nền xanh thật rộng, vài chấm trắng thật nhỏ, nhìn là thấy ngay."],"doc":[3,4]}
+          ] },
+        {"id":"a4","dang":"chon","muc":3,"de":"Cùng là Nguyễn Du tả cảnh trong Truyện Kiều. Cảnh ở đây **khác** cảnh ở lầu Ngưng Bích ở điểm nào?","dung":"Ở đây trong trẻo, vui; ở lầu Ngưng Bích thì buồn, lẻ loi","nhieu":[{"c":"Ở đây có người, có cảnh; ở lầu Ngưng Bích không có người nào","vi":"Ở lầu Ngưng Bích có Thuý Kiều đang trông ra."},{"c":"Ở đây là thơ lục bát; ở lầu Ngưng Bích là song thất lục bát","vi":"Cả Truyện Kiều viết bằng thơ lục bát."}],"goi_y":["Lúc này Kiều đang đi hội với các em. Còn ở lầu Ngưng Bích thì sao?"],"giai":["Người vui thì cảnh tươi, người buồn thì cảnh buồn."],"doc":[3,4,9,10],
+          "khac": [
+            {"de":"Đề: “Nêu tác dụng của phép so sánh trong dòng 10.” Câu trả lời nào được **trọn điểm**?","dung":"“Như nước”, “như nêm” cho thấy hội rất đông, người xe chen nhau không dứt.","nhieu":[{"c":"Phép so sánh làm câu thơ thêm sinh động, gợi hình, gợi cảm, rất hấp dẫn người đọc.","vi":"Câu này lắp vào bài nào cũng được, chưa nói thấy gì."},{"c":"Dòng thơ so sánh ngựa xe với nước, so sánh áo quần với nêm, nhờ hai chữ “như”.","vi":"Mới chỉ ra phép so sánh, chưa nói tác dụng."}],"goi_y":["Nhờ hai phép so sánh, em thấy cảnh hội thế nào?"],"giai":["Có chữ trong bài, có cảnh hiện ra."],"doc":[10]}
+          ] },
+        {"id":"a5","dang":"tim-loi","muc":3,"khong_kiem":true,"de":"Hà ghi chép về đoạn thơ. Dòng nào **ghi sai**?","dong":["Đoạn thơ tả một ngày đi chơi xuân.","Tháng ba có lễ tảo mộ và hội đạp thanh.","“Yến anh” trong bài là đàn chim đang bay.","Cảnh cuối đoạn nhỏ và vắng dần."],"sai":2,"sua":"“Yến anh” trong bài chỉ **người đi hội** đông vui.","vi":["Ghi đúng: có lễ, có hội, rồi ra về.","Ghi đúng: “Lễ là tảo mộ, hội là đạp thanh”.",null,"Ghi đúng: tiểu khê, dịp cầu nho nhỏ."],"goi_y":["“Gần xa nô nức yến anh”: ai đang nô nức đi hội?"],"giai":["Người đi hội ríu rít từng đoàn như chim én, chim oanh."],"doc":[1,2,6,7,18],
+          "khac": [
+            {"de":"Minh ghi chép về đoạn thơ. Dòng nào **ghi sai**?","dong":["“Con én đưa thoi” gợi thời gian trôi nhanh.","Mùa xuân có chín mươi ngày, mới qua được sáu ngày.","“Nô nức”, “dập dìu” gợi cảnh đông vui.","“Cỏ non xanh” trải rộng tới tận chân trời."],"sai":1,"sua":"Mùa xuân đã qua **hơn sáu mươi ngày**.","vi":["Ghi đúng: én liệng như thoi dệt vải.",null,"Ghi đúng: toàn chữ gợi người đông.","Ghi đúng: “tận chân trời”."],"goi_y":["“Đã ngoài sáu mươi” là bao nhiêu ngày?"],"giai":["Chín chục ngày xuân, đã ngoài sáu mươi, tức là sang tháng ba."],"doc":[1,2,3,7,9]}
+          ] }
+      ]
+    },
+    {
+      "id": "b", "ten": "Bài thơ xưa: Ai tư vãn",
+      "bai": {"ten":"Ai tư vãn","tg":"Lê Ngọc Hân","tho":true,"nguon":"trích lời người vợ khóc vua Quang Trung","doan":["Cuộc tụ, tán, bi, hoan kíp bấy!","Kể sum vầy đã mấy năm nay?","Lênh đênh chút phận bèo mây,","Duyên kia đã vậy, thân này nương đâu!","Trằn trọc luống đêm thâu, ngày tối,","Biết cậy ai dập nỗi bi thương?","Trông mong luống những mơ màng,","Mơ hồ bằng mộng, bàng hoàng như say.","Khi trận gió, hoa bay thấp thoáng,","Ngỡ hương trời bảng lảng còn đâu:","Vội vàng sửa áo lên chầu,","Thương ôi, quạnh quẽ trước lầu nhện chăng!"],"chu":[["tụ, tán","họp lại, tan ra"],["bi, hoan","buồn, vui"],["kíp bấy","nhanh đến thế"],["sum vầy","sống bên nhau"],["đêm thâu","suốt đêm"],["dập nỗi","làm cho nguôi nỗi"],["bi thương","đau buồn, thương xót"],["luống những","chỉ toàn là"],["hương trời","ở đây là mùi hương của nhà vua"],["lên chầu","tới gặp vua"],["quạnh quẽ","vắng vẻ, trống trải"]]},
+      "ghi_nho": [
+        "Cứ hai dòng bảy, một dòng sáu, một dòng tám là **song thất lục bát**, thể thơ hay dùng để than thở.",
+        "Cảnh vắng, vật cũ nói thay lòng người: **lầu nhện chăng** là lầu không còn ai ở.",
+        "Câu trả lời trọn điểm có **chữ trong bài** và nói chữ ấy **cho thấy gì**."
+      ],
+      "cau": [
+        {"id":"b1","dang":"chon","muc":2,"de":"**“Lênh đênh chút phận bèo mây.”** Người vợ ví phận mình như bèo, như mây để nói điều gì?","dung":"Trôi nổi, không còn nơi nương tựa","nhieu":[{"c":"Nhẹ nhàng, thong thả đi khắp nơi","vi":"Lời này nằm trong bài khóc chồng, không thong thả chút nào."},{"c":"Đẹp như mây trên trời","vi":"“Lênh đênh”, “chút phận” là lời than, không phải lời khen."}],"goi_y":["Bèo có rễ bám vào đất không? Đọc thêm dòng 4."],"giai":["Chồng mất, “thân này nương đâu”."],"doc":[3,4],
+          "khac": [
+            {"de":"**“Trằn trọc luống đêm thâu, ngày tối.”** Dòng thơ cho thấy điều gì?","dung":"Nỗi nhớ thương làm nàng không sao ngủ được","nhieu":[{"c":"Nàng phải làm việc suốt ngày suốt đêm","vi":"Trằn trọc là nằm mà không ngủ được, không phải làm việc."},{"c":"Nàng sợ bóng tối nên không dám ngủ","vi":"Dòng sau nói nàng đang “bi thương”."}],"goi_y":["Trằn trọc là thế nào? Đọc thêm dòng 6."],"giai":["Ngày hay đêm cũng chỉ một nỗi đau."],"doc":[5,6]}
+          ] },
+        {"id":"b2","dang":"ghep","muc":2,"de":"Nối chữ trong bài với nghĩa.","cap":[["bi, hoan","buồn, vui"],["tụ, tán","họp lại, tan ra"],["sum vầy","sống bên nhau"],["lên chầu","tới gặp vua"]],"goi_y":["Tụ có trong tụ họp. Bi có trong bi thương."],"giai":["Tán có trong giải tán, bi có trong bi thương.","Hoan có trong hân hoan: vui."],"doc":[1,2,11],
+          "khac": [
+            {"de":"Nối dòng thơ với điều đang xảy ra trong lòng nàng.","cap":[["“Kể sum vầy đã mấy năm nay?”","tiếc những ngày bên nhau quá ngắn"],["“Biết cậy ai dập nỗi bi thương?”","đau mà không có ai san sẻ"],["“Ngỡ hương trời bảng lảng còn đâu”","thoáng chốc quên là người đã mất"],["“Thương ôi, quạnh quẽ trước lầu nhện chăng!”","sực nhớ ra, đau nhói trong lòng"]],"goi_y":["Ngỡ là tưởng. Quạnh quẽ là vắng. Cậy là nhờ."],"giai":["Tiếc, đau, ngỡ còn, rồi sực nhớ là mất.","Mỗi dòng có một chữ mở cửa: sum vầy, cậy ai, ngỡ, quạnh quẽ."],"doc":[2,6,10,12]}
+          ] },
+        {"id":"b3","dang":"chon","muc":3,"de":"**“Vội vàng sửa áo lên chầu, / Thương ôi, quạnh quẽ trước lầu nhện chăng!”** Hai dòng này đau ở chỗ nào?","dung":"Vừa mừng tưởng chồng còn đó, đã gặp ngay lầu trống","nhieu":[{"c":"Nàng tới muộn nên không được vào gặp nhà vua nữa","vi":"Vua đã mất rồi. Nàng chỉ ngỡ là vua còn."},{"c":"Nàng buồn vì cung điện không được ai quét dọn sạch sẽ","vi":"Mạng nhện ở đây để nói lầu đã vắng chủ."}],"goi_y":["“Vội vàng” là lúc nàng đang tưởng điều gì? “Thương ôi” là lúc nàng thấy điều gì?"],"giai":["Càng vội, càng mừng, lúc nhìn thấy mạng nhện càng đau."],"doc":[9,10,11,12],
+          "khac": [
+            {"de":"**“Khi trận gió, hoa bay thấp thoáng, / Ngỡ hương trời bảng lảng còn đâu”** Vì sao gió thoảng, hoa bay mà nàng lại ngỡ là hương của vua?","dung":"Vì nhớ quá, thấy gì cũng tưởng là người ấy","nhieu":[{"c":"Vì trong vườn trồng toàn loài hoa mà nhà vua rất thích","vi":"Đoạn thơ không nói vua thích hoa gì."},{"c":"Vì có người mang hương của nhà vua đi ngang qua cung","vi":"“Ngỡ” là tưởng nhầm, chẳng có ai đi qua cả."}],"goi_y":["Người mong ai thì nghe tiếng động nào cũng tưởng là ai?"],"giai":["Như người ngóng cửa, lá rơi cũng tưởng tiếng chân."],"doc":[9,10]}
+          ] },
+        {"id":"b4","dang":"chon","muc":3,"de":"Người vợ vua Quang Trung ở đây và người vợ trong Chinh phụ ngâm đều nhớ chồng. Nỗi đau ở đây **khác** ở điểm nào?","dung":"Người kia còn chờ được, người ở đây thì đã mất chồng hẳn","nhieu":[{"c":"Người kia khóc, còn người ở đây thì bình thản, không buồn","vi":"“Bi thương”, “thương ôi” thì đâu có bình thản."},{"c":"Người kia ở nhà, còn người ở đây theo chồng ra trận","vi":"Nàng ở trong cung, không ra trận."}],"goi_y":["Chồng của hai người bây giờ ở đâu?"],"giai":["Một bên là chia xa, một bên là vĩnh biệt."],"doc":[2,6,12],
+          "khac": [
+            {"de":"Đề: “Nêu tác dụng của phép so sánh trong dòng 8.” Câu trả lời nào được **trọn điểm**?","dung":"“Bằng mộng”, “như say” cho thấy nàng đau quá, không còn phân biệt được thật với mơ.","nhieu":[{"c":"Phép so sánh giúp dòng thơ giàu hình ảnh, giàu cảm xúc, để lại ấn tượng sâu đậm trong lòng người đọc.","vi":"Câu này lắp vào bài nào cũng được, chưa nói thấy gì."},{"c":"Dòng thơ có hai phép so sánh, một phép dùng chữ “bằng”, một phép dùng chữ “như”, đặt cạnh nhau.","vi":"Mới chỉ ra phép so sánh, chưa nói tác dụng."}],"goi_y":["Người đang mơ, đang say thì tỉnh táo hay lơ mơ? Vì đâu nàng ra thế?"],"giai":["Có chữ trong bài, có lòng người hiện ra."],"doc":[7,8]}
+          ] },
+        {"id":"b5","dang":"tim-loi","muc":3,"khong_kiem":true,"de":"Hà ghi chép về đoạn thơ. Dòng nào **ghi sai**?","dong":["Đoạn thơ viết theo thể song thất lục bát.","Đây là lời một người vợ khóc chồng.","Dòng 6 là câu hỏi, chờ người khác trả lời.","“Thương ôi” là tiếng kêu đau lòng."],"sai":2,"sua":"Dòng 6 là **câu hỏi tu từ**, hỏi để than, không chờ ai trả lời.","vi":["Ghi đúng: bảy, bảy, sáu, tám.","Ghi đúng: khóc vua Quang Trung.",null,"Ghi đúng: đau quá mà bật ra lời than."],"goi_y":["“Biết cậy ai dập nỗi bi thương?” Có ai ở đó để trả lời không?"],"giai":["Hỏi mà không có ai đáp, càng thấy nàng một mình."],"doc":[1,2,3,4,6,12],
+          "khac": [
+            {"de":"Minh ghi chép về đoạn thơ. Dòng nào **ghi sai**?","dong":["“Kíp bấy” là lời than ngày vui dài quá.","“Tụ, tán, bi, hoan” là bốn chữ Hán Việt.","“Đêm thâu” là suốt cả đêm.","“Quạnh quẽ” là chữ láy tả cảnh vắng."],"sai":0,"sua":"“Kíp bấy” là **nhanh đến thế**: than ngày vui trôi mau quá.","vi":[null,"Ghi đúng: họp, tan, buồn, vui.","Ghi đúng: thâu đêm là suốt đêm.","Ghi đúng: vắng vẻ, trống trải."],"goi_y":["Kíp nghĩa là gấp, là vội. Vậy ngày vui qua nhanh hay qua chậm?"],"giai":["Vừa họp đã tan, vừa vui đã buồn."],"doc":[1,5,12]}
+          ] }
+      ]
+    }
+  ]
+}

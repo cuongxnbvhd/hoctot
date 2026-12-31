@@ -1,7 +1,7 @@
 // MỘT LƯỢT HỌC: nghe giảng (nếu là ý mới) -> làm câu hỏi -> tổng kết.
 import { h, chu, hinh, hinhMau, hopHoi, sao } from '../dom.js';
 import { saoLa, saoLaSVG } from '../nhan-vat.js';
-import { kho, luu, homNay } from '../kho.js';
+import { dangXem, kho, luu, homNay } from '../kho.js';
 import { baiDoi, chonNui, mach, monCua, taiChang, timCau, timChang, tinhTrang } from '../hoc-lieu.js';
 import { taoCau, tron, chon1, loiCua, mauCua } from '../tao-cau.js';
 import { demGio, ghiCau, denHan, lanGap } from '../lich-on.js';
@@ -107,12 +107,18 @@ export async function manHoc(goc, { loai, idChang, idY }) {
   }
 
   // Lần đầu gặp một bài đọc trong lượt này: cho em đọc trọn bài, chưa hỏi gì
+  // Bài chia nhiều phần thì đọc xong phần này mới sang phần sau; ý nào em học xong rồi, hay bố mẹ xem thử, thì phần nào cũng mở sẵn
   function docBai(m) {
     daDoc.add(m.y); quenCho(m.y.bai);
+    const cu = dangXem() || !!kho().y[`${m.chang.id}/${m.y.id}`], xongHet = () => cu || daToi >= bai.so - 1, nut = h('button.nut.lon', { type: 'button', onclick: () => (xongHet() ? hetBai() : bai.mo(bai.nay() + 1)) });
+    let daToi = 0;
+    const bai = veBai(m.y.bai, [], { toi: cu ? Infinity : 1, doi: (i) => { daToi = Math.max(daToi, i); ve(); } }), hetBai = () => { quenCho(m.y.bai); hoiCau(); };
+    const ve = () => { nut.textContent = xongHet() ? 'Em đọc xong rồi' : `Đọc tiếp phần ${bai.nay() + 2}`; };
+    ve();
     goc.replaceChildren(h('section.lam-bai.co-bai', {},
       h('header.dau-bai', {}, nutThoat(), h('div.thanh', { role: 'img', 'aria-label': `Câu ${vt + 1} trên ${hang.length}` }, h('span', { style: `width:${(vt / hang.length) * 100}%` })), h('span.met', {}, 'Đọc bài')),
-      h('div.doc-truoc', {}, veBai(m.y.bai).khung),
-      h('footer.chan-bai', {}, h('div.hang-chan', {}, h('p.phu', {}, 'Em đọc chậm hết bài một lượt. Lúc trả lời, bài vẫn nằm ngay bên cạnh.'), h('span.day'), h('button.nut.lon', { type: 'button', onclick: hoiCau }, 'Em đọc xong rồi')))));
+      h('div.doc-truoc', {}, bai.khung),
+      h('footer.chan-bai', {}, h('div.hang-chan', {}, h('p.phu', {}, bai.so < 2 ? 'Em đọc chậm hết bài một lượt. Lúc trả lời, bài vẫn nằm ngay bên cạnh.' : cu ? `Bài này chia làm ${bai.so} phần. Chạm vào số để sang phần khác.` : `Bài này dài, chia làm ${bai.so} phần. Em đọc chậm từng phần, lúc trả lời vẫn lật lại được.`), h('span.day'), nut))));
   }
   const nutThoat = () => h('button.nut-tron', { type: 'button', 'aria-label': 'Thoát', onclick: hoiThoat }, hinh('dong'));
 
@@ -183,7 +189,7 @@ export async function manHoc(goc, { loai, idChang, idY }) {
     }
     const ve = () => { thanh.style.width = `${((vt + (xong ? 1 : 0)) / hang.length) * 100}%`; soMet.textContent = `+${kq.met} m`; };
     const tiep = () => { vt++; hoiCau(); };
-    const thanh = h('span'), soMet = h('b'), bai = cau.doc ? veBai(m.y.bai) : null, nghe = cau.nghe ? khungNghe(cau.nghe, { tuDoc: true }) : null;
+    const thanh = h('span'), soMet = h('b'), bai = cau.doc ? veBai(m.y.bai, cau.doc) : null, nghe = cau.nghe ? khungNghe(cau.nghe, { tuDoc: true }) : null;
     const chan = h('footer.chan-bai', {}, phanHoi, h('div.hang-chan', {}, nutGoi, thi ? null : h('button.nut-phu', { type: 'button', onclick: () => moGhiNho(m.y) }, hinh('sach'), 'Ghi nhớ'), h('span.day'), nutChinh));
     goc.replaceChildren(h('section.lam-bai' + (bai ? '.co-bai' : ''), {},
       h('header.dau-bai', {}, nutThoat(),

@@ -70,6 +70,20 @@
     { "id": "xh7", "lop": 9, "ten": "Bài về chuyện học sinh", "file": "lop-9/xh7.json" },
     { "id": "xh8", "lop": 9, "ten": "Bài về chuyện xã hội", "file": "lop-9/xh8.json" }
   ] },
+  { "id": "van-xua", "ten": "Truyện và thơ xưa", "dich": "Đỉnh Truyện và thơ xưa", "thi": { "id": "thi-vx", "file": "thi/thi-vx.json" }, "ki": 1,
+  "chang": [
+    { "id": "vx1", "lop": 9, "ten": "Nam Xương: chuyện và người", "file": "lop-9/vx1.json" },
+    { "id": "vx2", "lop": 9, "ten": "Nam Xương: cái bóng", "file": "lop-9/vx2.json" },
+    { "id": "vx3", "lop": 9, "ten": "Điển tích và chữ Hán Việt", "file": "lop-9/vx3.json" },
+    { "id": "vx4", "lop": 9, "ten": "Sơn Tinh – Thuỷ Tinh", "file": "lop-9/vx4.json" },
+    { "id": "vx5", "lop": 9, "ten": "Nỗi niềm chinh phụ", "file": "lop-9/vx5.json" },
+    { "id": "vx6", "lop": 9, "ten": "Tiếng đàn mưa", "file": "lop-9/vx6.json" },
+    { "id": "vx7", "lop": 9, "ten": "Kim – Kiều gặp gỡ", "file": "lop-9/vx7.json" },
+    { "id": "vx8", "lop": 9, "ten": "Kiều ở lầu Ngưng Bích", "file": "lop-9/vx8.json" },
+    { "id": "vx9", "lop": 9, "ten": "Lục Vân Tiên đánh cướp", "file": "lop-9/vx9.json" },
+    { "id": "vx10", "lop": 9, "ten": "Tự tình và chữ của người Việt", "file": "lop-9/vx10.json" },
+    { "id": "vx11", "lop": 9, "ten": "Làm trọn bài thơ xưa", "file": "lop-9/vx11.json" }
+  ] },
   { "id": "doc-sach", "ten": "Đọc cùng sách", "dich": "Đỉnh Đọc cùng sách",
   "chang": [
     { "id": "sg1", "lop": 6, "ten": "Bài học đường đời đầu tiên", "file": "lop-6/sg1.json", "sau": "dh1", "moi": "Em đọc được truyện rồi. Thử với truyện trong sách nhé?", "sach": { "v6t1": [12, 13, 14, 15, 16, 17, 18] } },

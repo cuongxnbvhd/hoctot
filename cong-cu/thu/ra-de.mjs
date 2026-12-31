@@ -2,7 +2,7 @@
 //   node cong-cu/thu/ra-de.mjs thi-nv [lần] [--giau]      lần 0, 1, 2 thì mỗi câu ra bản gốc, bản thay thứ nhất, thứ hai
 // Mã bài kiểm tra học kì (kt-hk1) thì ra trọn đề: ba phần máy chấm rồi tới các bài tự luận
 // --giau: in đề không có đáp án trước, đáp án của đúng đề ấy để cuối, sau dòng ĐÁP ÁN
-import { CHON, cacChang, docJSON } from './dk.mjs';
+import { CHON, cacChang, docJSON, inBai } from './dk.mjs';
 
 // Mã của app cần trình duyệt; ở đây chỉ mượn phần rút câu nên cho một trình duyệt rỗng
 const rong = new Proxy(function () {}, { get: (_, k) => (k === Symbol.toPrimitive ? () => '' : rong), apply: () => rong, construct: () => rong, set: () => true });
@@ -15,7 +15,7 @@ if (!thi) { console.log(`Không có bài thi "${ma}"`); process.exit(1); }
 for (const h of thi.de || []) {
   const nguon = h.tu.flatMap((t) => { const [id, y0] = t.split('/'), c = tat.find((x) => x.id === id); return c.y.filter((y) => !y0 || y.id === y0).flatMap((y) => cauCua(c, y)); });
   const y1 = h.mot && tron([...new Set(nguon.map((x) => x.y))])[0], cua = nguon.filter((x) => (h.mot ? x.y === y1 : !x.cau.doc));      // hàng "mot": mọi câu hỏi về cùng một bài đọc
-  if (h.mot) console.log(`BÀI ĐỌC: ${y1.bai.ten}\n${y1.bai.doan.map((d, i) => `  (${i + 1}) ${d}`).join('\n')}`);
+  if (h.mot) console.log(`BÀI ĐỌC: ${y1.bai.ten}\n${inBai(y1.bai).map((d) => '  ' + d).join('\n')}`);
   const lay = h.mot ? layMotBai(cua, h.cau) : layTheoKhung(tron(cua), h.cau), kem = (x) => h.mot && x.cau.doc;
   ds.push(...lay.filter((x) => !kem(x))); baiDoc.push(...deDenKho(tron(lay.filter(kem))));
 }

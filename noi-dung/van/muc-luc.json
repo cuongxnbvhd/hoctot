@@ -59,6 +59,12 @@
     { "id": "dv8", "lop": 9, "ten": "Bàn một chuyện đời sống", "file": "lop-9/dv8.json" },
     { "id": "dv9", "lop": 9, "ten": "Làm câu đoạn văn đúng giờ", "file": "lop-9/dv9.json" }
   ] },
+  { "id": "nghi-luan-xa-hoi", "ten": "Bài nghị luận xã hội", "dich": "Đỉnh Nghị luận xã hội", "ki": 1,
+  "chang": [
+    { "id": "xh1", "lop": 9, "ten": "Đọc đề, tìm ý", "file": "lop-9/xh1.json" },
+    { "id": "xh2", "lop": 9, "ten": "Nêu vấn đề, giải thích", "file": "lop-9/xh2.json" },
+    { "id": "xh3", "lop": 9, "ten": "Thực trạng, vì đâu, hại gì", "file": "lop-9/xh3.json" }
+  ] },
   { "id": "doc-sach", "ten": "Đọc cùng sách", "dich": "Đỉnh Đọc cùng sách",
   "chang": [
     { "id": "sg1", "lop": 6, "ten": "Bài học đường đời đầu tiên", "file": "lop-6/sg1.json", "sau": "dh1", "moi": "Em đọc được truyện rồi. Thử với truyện trong sách nhé?", "sach": { "v6t1": [12, 13, 14, 15, 16, 17, 18] } },

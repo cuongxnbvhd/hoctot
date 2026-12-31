@@ -92,7 +92,7 @@
     { "id": "nl4", "lop": 9, "ten": "Câu rút gọn, câu đặc biệt", "file": "lop-9/nl4.json" },
     { "id": "nl5", "lop": 9, "ten": "Làm trọn phần đọc hiểu", "file": "lop-9/nl5.json" }
   ] },
-  { "id": "nghi-luan-van-hoc", "ten": "Bài nghị luận văn học", "dich": "Đỉnh Nghị luận văn học", "ki": 1,
+  { "id": "nghi-luan-van-hoc", "ten": "Bài nghị luận văn học", "dich": "Đỉnh Nghị luận văn học", "thi": { "id": "thi-vh", "file": "thi/thi-vh.json" }, "ki": 1,
   "chang": [
     { "id": "vh1", "lop": 9, "ten": "Từ đoạn 200 chữ lên bài", "file": "lop-9/vh1.json" },
     { "id": "vh2", "lop": 9, "ten": "Phân tích song thất lục bát", "file": "lop-9/vh2.json" },

@@ -1,0 +1,75 @@
+{
+  "id": "thi-vh", "ten": "Bài thi Bài nghị luận văn học",
+  "de": [
+    {"tu":["vh1"],"cau":[2,1,0]},
+    {"tu":["vh2"],"cau":[1,2,0]},
+    {"tu":["vh3"],"cau":[1,2,0]},
+    {"tu":["vh4"],"cau":[1,2,1]},
+    {"tu":["vh5"],"cau":[1,1,1]},
+    {"tu":["thi-vh/a","thi-vh/b"],"cau":[0,2,2],"mot":true}
+  ],
+  "y": [
+    {
+      "id": "a", "ten": "Bài của Lan: Phân tích “Trú mưa”",
+      "bai": {"ten":"Phân tích bài thơ “Trú mưa”","nguon":"Bài viết riêng cho app, có chỗ hay, có chỗ còn vụng","doan":["Có khi người lạ lại làm mình thấy ấm. Bài thơ “Trú mưa” kể một chuyện như thế. Cả bài cho em thấy: chỉ cần nép chung một mái hiên, người ta đã kịp thương nhau.","Phần đầu kể chuyện mưa ập xuống phố. Những người lạ dồn vào một mái hiên. Chị bán xôi kéo thúng sát tường. Bác xe ôm cởi áo mưa “che cây đàn của ông cụ hát rong”. Bác chịu ướt mình, để giữ khô cho ông cụ thứ nuôi sống ông.","Bài thơ rẽ ở hai chữ “Mưa tạnh”. Mọi người đi hết rồi mà mái hiên “còn giữ lại / một khoảng khô bằng mấy vai người”. Khoảng khô ấy là chỗ mấy người lạ vừa đứng sát vào nhau. Người thì đi, hơi ấm thì ở lại.","Bài thơ viết theo thể tự do rất đặc sắc. Dòng “chỉ có hơi xôi” ngắn, đứng riêng ra, làm em cũng phải dừng lại mà hít một hơi. Hình ảnh trong bài thật gần gũi, sinh động.","Mái hiên hẹp mà đủ chỗ cho bao nhiêu tấm lòng. Ở đâu có người nhích vai nhường chỗ, ở đó hết lạ. Hôm em quên mang ô, một cô bán nước kéo ghế cho em ngồi nhờ. Em chưa kịp hỏi tên cô thì mưa đã tạnh."]},
+      "ghi_nho": [
+        "Che thử từng câu: che đi mà người đã đọc bài thơ **chẳng mất gì** thì câu ấy đang kể lại.",
+        "Gọi tên cách viết rồi phải nói **nhờ thế** ta thấy, ta nghe được gì.",
+        "Mở đoạn bằng **một ý**, đừng mở bằng một việc."
+      ],
+      "cau": [
+        {"id":"a1","dang":"chon","muc":2,"de":"Đoạn 2 trong bài của Lan, câu nào là câu **phân tích**?","dung":"Bác giữ khô cho ông cụ thứ nuôi sống ông.","nhieu":[{"c":"Chị bán xôi kéo thúng sát tường.","vi":"Nhắc lại đúng một việc trong bài thơ."},{"c":"Bác xe ôm cởi áo mưa, che cho cây đàn của ông cụ hát rong.","vi":"Nhắc lại đúng một việc trong bài thơ."}],"goi_y":["Câu nào nói được một điều mà bài thơ không nói thẳng?"],"giai":["Bài thơ chỉ kể bác che cây đàn. Bác nghĩ cho ông cụ là điều Lan hiểu ra."],"doc":[2],
+          "khac": [
+            {"de":"Đoạn 3 trong bài của Lan, câu nào là câu **phân tích**?","dung":"Người thì đi, hơi ấm thì ở lại.","nhieu":[{"c":"Bài thơ rẽ ở hai chữ “Mưa tạnh”.","vi":"Câu này chỉ ra chỗ rẽ, chưa nói chỗ ấy cho thấy gì."},{"c":"Mọi người đi hết rồi mà mái hiên còn khoảng khô.","vi":"Nhắc lại đúng một việc trong bài thơ."}],"goi_y":["Câu nào nói được một điều mà bài thơ không nói thẳng?"],"giai":["Bài thơ chỉ nói khoảng khô. Hơi ấm ở lại là điều Lan hiểu ra."],"doc":[3]}
+          ] },
+        {"id":"a2","dang":"ghep","muc":2,"de":"Nối câu trong bài của Lan với **việc nó làm**.","cap":[["“Có khi người lạ lại làm mình thấy ấm.”","gọi người đọc vào bài"],["“Bài thơ rẽ ở hai chữ …”","chỉ ra chỗ rẽ"],["“Em chưa kịp hỏi tên cô thì mưa đã tạnh.”","kể chuyện của riêng em"]],"goi_y":["Câu nào đứng đầu bài? Câu nào có chữ “em”?"],"giai":["Câu đầu gọi người đọc, câu có “rẽ” chỉ chỗ đổi, câu cuối là chuyện riêng của Lan."],"doc":[1,3,5],
+          "khac": [
+            {"de":"Nối câu trong bài của Lan với **việc nó làm**.","cap":[["“Người ta đã kịp thương nhau.”","nói điều cả bài muốn gửi"],["“Chị bán xôi kéo thúng sát tường.”","kể lại một việc"],["“Mái hiên hẹp mà đủ chỗ cho bao nhiêu tấm lòng.”","chốt lại bằng lời mới"]],"goi_y":["Câu nào nằm ở mở bài? Câu nào nằm ở kết bài?"],"giai":["Mở bài nói điều cả bài gửi, câu chị bán xôi là việc kể lại, câu mái hiên hẹp là lời chốt."],"doc":[1,2,5]}
+          ] },
+        {"id":"a3","dang":"chon","muc":3,"de":"Đoạn 4 có câu “Hình ảnh trong bài thật gần gũi, sinh động”. **Chữa** thế nào để ăn điểm?","dung":"Đo khoảng khô bằng “vai người”, em như thấy họ đứng sát nhau.","nhieu":[{"c":"Hình ảnh trong bài thật là gần gũi, sinh động và giàu sức gợi cảm.","vi":"Thêm lời khen mà vẫn chưa nói hình ảnh nào."},{"c":"Trong bài có hình ảnh thúng xôi, cây đàn, cái áo mưa và mái hiên.","vi":"Kể tên hình ảnh, chưa nói nhờ thế được gì."}],"goi_y":["Câu mới phải có đủ hai thứ: hình ảnh nào, nhờ thế thấy gì."],"giai":["Có hình ảnh khoảng khô, có điều mình thấy được: họ đứng sát nhau."],"doc":[4],
+          "khac": [
+            {"de":"Đoạn 4 có câu “Bài thơ viết theo thể tự do rất đặc sắc”. **Chữa** thế nào để ăn điểm?","dung":"Thơ tự do, dòng dài dòng ngắn, nghe như lời kể bên hiên.","nhieu":[{"c":"Bài thơ viết theo thể tự do rất đặc sắc và vô cùng độc đáo.","vi":"Thêm lời khen mà vẫn chưa nói nhờ thế được gì."},{"c":"Bài thơ viết theo thể tự do, không đếm số chữ trong mỗi dòng.","vi":"Nói đúng về thể thơ, chưa nói nhờ thế được gì."}],"goi_y":["Câu mới phải có đủ hai thứ: cách viết nào, nhờ thế nghe ra gì."],"giai":["Có thể tự do với dòng dài dòng ngắn, có điều nghe được: như lời kể."],"doc":[4]}
+          ] },
+        {"id":"a4","dang":"chon","muc":3,"de":"Đoạn 2 của Lan kể bốn câu liền. Sát giờ, nên **chữa** thế nào?","dung":"Gạch bớt, giữ bác xe ôm, thêm một câu Thấy nữa","nhieu":[{"c":"Kể thêm cậu học trò ướt cặp, để khổ thơ ấy khỏi bị sót","vi":"Thêm việc thì càng thành kể lại."},{"c":"Bỏ cả đoạn, vì bài vẫn còn bốn đoạn khác nữa rồi","vi":"Bỏ đi thì mất luôn phần đầu của bài thơ."}],"goi_y":["Trong đoạn ấy, chỗ nào đã có câu Thấy?"],"giai":["Giữ chỗ đã có câu Thấy, gạch mấy việc chỉ nhắc lại, rồi nói kĩ thêm."],"doc":[2],
+          "khac": [
+            {"de":"Gạch bớt câu kể ở đoạn 2 rồi, Lan muốn viết thêm một câu **Thấy** về chị bán xôi. Chọn câu nào?","dung":"Thúng xôi là hàng của chị, mà chị lo cho người ta trước","nhieu":[{"c":"Chị kéo thúng xôi sát vào tường, nhường chỗ cho cậu học trò","vi":"Nhắc lại đúng việc trong bài thơ."},{"c":"Chị bán xôi thật đáng quý, ai đọc tới cũng thấy cảm động","vi":"Khen mà chưa nói chị nghĩ gì, vì sao đáng quý."}],"goi_y":["Câu nào nói được điều mà bài thơ không nói thẳng?"],"giai":["Lo cho người khác trước là điều mình hiểu ra từ việc chị kéo thúng."],"doc":[2]}
+          ] },
+        {"id":"a5","dang":"chon","muc":3,"de":"Câu mở đoạn 2 mới nhắc một việc. **Thay** bằng câu nào thì thành câu Ý?","dung":"Mới gặp mà mấy người lạ đã biết nghĩ cho nhau.","nhieu":[{"c":"Phần đầu của bài thơ có ba khổ, kể chuyện trú mưa ở phố.","vi":"Đếm khổ thơ, chưa có ý."},{"c":"Phần đầu rất hay, đọc lên ai cũng thấy ấm lòng.","vi":"Khen, chưa nói phần đầu cho thấy gì."}],"goi_y":["Câu Ý phải nói phần đầu cho thấy điều gì."],"giai":["Người lạ nghĩ cho nhau: chị bán xôi, bác xe ôm đều làm chứng cho ý ấy."],"doc":[2],
+          "khac": [
+            {"de":"Lan muốn **nối** đoạn 2 với đoạn 3 cho mượt. Câu nào hợp nhất?","dung":"Mưa thì thương nhau, còn lúc tạnh mưa thì sao?","nhieu":[{"c":"Tiếp theo, em xin phân tích phần sau của bài thơ.","vi":"Báo trước việc mình làm, chưa nối được ý."},{"c":"Phần sau của bài thơ cũng hay không kém phần đầu.","vi":"Khen thì nối vào đâu cũng được."}],"goi_y":["Câu nào vừa nhắc đoạn trước, vừa mở sang đoạn sau?"],"giai":["“Mưa thì thương nhau” khép đoạn 2, “lúc tạnh mưa” mở đoạn 3."],"doc":[2,3]}
+          ] }
+      ]
+    },
+    {
+      "id": "b", "ten": "Bài của Nam: Phân tích cô Thư",
+      "bai": {"ten":"Phân tích nhân vật cô Thư","nguon":"Bài viết riêng cho app, có chỗ hay, có chỗ còn vụng. Đề: phân tích nhân vật cô Thư trong truyện “Chiếc áo để quên”","doan":["“Chiếc áo để quên” là một truyện ngắn kể về chiếc áo khoác xanh. Đọc truyện, em thấy rất hay và ý nghĩa.","Trước hết, cô Thư thương trò bằng một cách rất khéo. Cô bảo Mẩn: “Mẩn giữ hộ cô nhé. Khoác lên người cho khỏi bẩn.” Nghe như Mẩn đang giúp cô, chứ không phải cô đang cho Mẩn. Nhờ thế, em ấy được ấm mà không phải ngượng.","Mẩn cũng là một học trò ngoan, tan học là mang áo trả cô ngay. Cô nhận mình “đãng trí”, mà “hai bàn tay xoa vào nhau”. Lời thì đùa, tay thì rét: cô chịu lạnh thay trò mà không kể ra.","Truyện không nói thẳng là cô giả vờ, chỉ cho biết “quyển sổ, cây bút, cả cái còi” cô chẳng quên bao giờ. Người đọc tự ghép lại rồi mới vỡ ra. Truyện còn có cái kết bất ngờ, hấp dẫn.","Cô Thư cho đi mà cứ nhận là mình quên. Nếu ai cho cũng khéo như cô thì người nhận chẳng phải cúi đầu. Em sẽ cố gắng học thật giỏi để không phụ lòng thầy cô."]},
+      "ghi_nho": [
+        "Mở bài phải nói **nhận định chung** về đúng người, đúng tác phẩm đề hỏi.",
+        "Đề hỏi một nhân vật thì đoạn nào cũng **quay về người ấy**.",
+        "Câu **Lòng em** là chuyện thật của riêng em, không phải lời hứa ai cũng viết."
+      ],
+      "cau": [
+        {"id":"b1","dang":"chon","muc":2,"de":"Đoạn 2 trong bài của Nam, câu nào là câu **phân tích**?","dung":"Nghe như Mẩn đang giúp cô, chứ không phải cô đang cho Mẩn.","nhieu":[{"c":"Cô bảo Mẩn: “Mẩn giữ hộ cô nhé. Khoác lên người cho khỏi bẩn.”","vi":"Nhắc lại lời trong truyện, chưa nói lời ấy cho thấy gì."},{"c":"Sáng nào cô cũng để quên áo trên ghế.","vi":"Câu này không có trong bài của Nam, và cũng chỉ là kể."}],"goi_y":["Câu nào nói được một điều mà truyện không nói thẳng?"],"giai":["Truyện chỉ ghi lời cô. Lời ấy khéo ở đâu là điều Nam hiểu ra."],"doc":[2],
+          "khac": [
+            {"de":"Đoạn 3 trong bài của Nam, câu nào là câu **phân tích**?","dung":"Cô chịu lạnh thay trò mà không kể ra.","nhieu":[{"c":"Mẩn là học trò ngoan, tan học là mang áo trả cô ngay.","vi":"Nhắc lại đúng một việc trong truyện."},{"c":"Hai bàn tay cô xoa vào nhau.","vi":"Nhắc lại đúng một việc trong truyện."}],"goi_y":["Câu nào nói được một điều mà truyện không nói thẳng?"],"giai":["Truyện chỉ tả tay cô xoa vào nhau. Cô rét thay trò là điều Nam hiểu ra."],"doc":[3]}
+          ] },
+        {"id":"b2","dang":"ghep","muc":2,"de":"Nối câu trong bài của Nam với **việc nó làm**.","cap":[["“Cô Thư thương trò bằng một cách rất khéo.”","nói nét người"],["“Người đọc tự ghép lại rồi mới vỡ ra.”","nói cách kể cho ta được gì"],["“Cô Thư cho đi mà cứ nhận là mình quên.”","chốt lại cả bài"]],"goi_y":["Câu nào mở đoạn 2? Câu nào mở kết bài?"],"giai":["Câu mở đoạn 2 nói nét người, câu ở đoạn 4 nói tác dụng của cách kể, câu mở kết bài là lời chốt."],"doc":[2,4,5],
+          "khac": [
+            {"de":"Nối câu trong bài của Nam với **điều người chấm sẽ ghi**.","cap":[["“Truyện còn có cái kết bất ngờ, hấp dẫn.”","khen suông, truyện nào cũng dính"],["“Em sẽ cố gắng học thật giỏi.”","lời hứa quen, chưa có nét riêng"],["“Mẩn cũng là một học trò ngoan.”","lạc sang nhân vật khác"]],"goi_y":["Đề hỏi về ai? Câu nào dán vào truyện khác vẫn được?"],"giai":["Bất ngờ, hấp dẫn là nhãn dán, học thật giỏi là lời hứa quen, Mẩn ngoan là lạc món."],"doc":[3,4,5]}
+          ] },
+        {"id":"b3","dang":"chon","muc":3,"de":"Mở bài của Nam còn thiếu **nhận định chung**. Thay câu thứ hai bằng câu nào?","dung":"Cô Thư trong truyện cho đi mà sợ người nhận thấy ngượng.","nhieu":[{"c":"Truyện có hai nhân vật là cô giáo Thư và cậu học trò Mẩn.","vi":"Đếm nhân vật, chưa nói cô Thư là người thế nào."},{"c":"Truyện để lại trong lòng em nhiều ấn tượng thật sâu sắc.","vi":"Truyện nào cũng nói thế được."}],"goi_y":["Đề hỏi cô Thư. Nhận định chung phải nói về ai?"],"giai":["Câu ấy nói gọn cô Thư là người thế nào, đúng món đề gọi."],"doc":[1],
+          "khac": [
+            {"de":"Mở bài của Nam bị trừ điểm vì **thiếu** điều gì?","dung":"Chưa nói cô Thư là người thế nào","nhieu":[{"c":"Chưa kể hết các việc trong truyện","vi":"Mở bài không cần kể truyện."},{"c":"Chưa chép câu nào trong truyện","vi":"Mở bài không cần trích dẫn."}],"goi_y":["Đề hỏi ai? Mở bài đã nhắc tới người ấy chưa?"],"giai":["Mở bài chỉ nói chiếc áo và lời khen, chưa có nhận định về cô Thư."],"doc":[1]}
+          ] },
+        {"id":"b4","dang":"chon","muc":3,"de":"Câu đầu đoạn 3 **lạc** sang Mẩn. Thay bằng câu nào thì đúng món đề gọi?","dung":"Không chỉ khéo, cô Thư còn chịu thiệt mà không kể.","nhieu":[{"c":"Mẩn vừa ngoan, vừa thật thà, lại hay hỏi han cô.","vi":"Vẫn là khen Mẩn, đề thì hỏi cô Thư."},{"c":"Chiếc áo xanh cứ đi rồi lại về, ngày nào cũng thế.","vi":"Câu này nói về chiếc áo và mở bằng một việc."}],"goi_y":["Đoạn 3 nói tới hai bàn tay ai xoa vào nhau?"],"giai":["Câu ấy nối với nét khéo ở đoạn 2, rồi mở ra nét thứ hai của cô."],"doc":[2,3],
+          "khac": [
+            {"de":"Có bạn khuyên Nam bỏ hẳn Mẩn ra khỏi bài. Nên nghĩ thế nào?","dung":"Vẫn nhắc Mẩn, chỗ nào Mẩn giúp mình hiểu cô Thư","nhieu":[{"c":"Bỏ hẳn, đề hỏi cô Thư thì không được nhắc ai khác","vi":"Đoạn 2 mà bỏ Mẩn thì chẳng còn gì để thấy cô khéo."},{"c":"Viết riêng một đoạn về Mẩn cho đủ hai nhân vật","vi":"Đề chỉ gọi một món là cô Thư."}],"goi_y":["Nhìn đoạn 2: nhắc tới Mẩn để làm gì?"],"giai":["Nhắc Mẩn khỏi phải ngượng là để thấy cô khéo. Nhắc thế thì không lạc."],"doc":[2,3]}
+          ] },
+        {"id":"b5","dang":"chon","muc":3,"de":"Câu cuối bài của Nam là lời hứa ai cũng viết. Thay bằng ý nào để có **nét riêng**?","dung":"Bà em hay nhường em miếng cá, rồi bảo bà no rồi.","nhieu":[{"c":"Em rất kính yêu cô Thư và mọi thầy cô giáo trên đời.","vi":"Bài nào về thầy cô cũng viết thế được."},{"c":"Em mong ai cũng biết quan tâm, giúp đỡ người khác.","vi":"Đúng, nhưng chưa có gì của riêng Nam."}],"goi_y":["Ý nào là chuyện thật, chỉ nhà Nam mới có?"],"giai":["Bà cũng cho đi mà giả vờ như cô Thư: vừa riêng, vừa dính với truyện."],"doc":[5],
+          "khac": [
+            {"de":"Câu “Truyện còn có cái kết bất ngờ, hấp dẫn” là nhãn dán. **Chữa** thế nào để ăn điểm?","dung":"Truyện dừng ở mảnh giấy, để ta tự hiểu cô đã tính trước.","nhieu":[{"c":"Truyện còn có cái kết bất ngờ, hấp dẫn, đầy tính nhân văn.","vi":"Thêm một cái nhãn nữa."},{"c":"Cuối truyện, cô chuyển trường, để lại chiếc áo và mảnh giấy.","vi":"Kể lại cái kết, chưa nói nhờ thế được gì."}],"goi_y":["Câu mới phải nói truyện dừng ở đâu, nhờ thế ta hiểu gì."],"giai":["Dừng ở mảnh giấy là cách kể, tự hiểu cô đã tính trước là điều ta được."],"doc":[4]}
+          ] }
+      ]
+    }
+  ]
+}

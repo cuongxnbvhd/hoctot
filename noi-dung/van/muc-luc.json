@@ -92,7 +92,7 @@
     { "id": "nl4", "lop": 9, "ten": "Câu rút gọn, câu đặc biệt", "file": "lop-9/nl4.json" },
     { "id": "nl5", "lop": 9, "ten": "Làm trọn phần đọc hiểu", "file": "lop-9/nl5.json" }
   ] },
-  { "id": "tho-truyen", "ten": "Thơ và truyện hiện đại", "dich": "Đỉnh Thơ và truyện", "ki": 2,
+  { "id": "tho-truyen", "ten": "Thơ và truyện hiện đại", "dich": "Đỉnh Thơ và truyện", "thi": { "id": "thi-tt", "file": "thi/thi-tt.json" }, "ki": 2,
   "chang": [
     { "id": "tt1", "lop": 9, "ten": "Câu ghép", "file": "lop-9/tt1.json" },
     { "id": "tt2", "lop": 9, "ten": "Câu đơn hay câu ghép", "file": "lop-9/tt2.json" },

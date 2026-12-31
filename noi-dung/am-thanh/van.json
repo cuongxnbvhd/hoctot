@@ -1,6 +1,6 @@
 {
 "giong": "Đoan Trang",
-"nhip": 0.735,
+"nhip": 0.709,
 "loi": {
 "Nam với Hà cùng xin nuôi mèo. Mỗi bạn nói một câu. Em đọc thử hai câu trên bảng xem.": {
 "f": "van/5a38607e38.mp3",
@@ -34038,6 +34038,507 @@
 [
 9,
 2.2
+]
+]
+},
+"Lên đường thôi em! Núi mới bắt đầu bằng bài Đọc nghị luận xã hội. Phần một: đâu là thông tin, đâu là ý kiến?": {
+"f": "van/9c7bc7a110.mp3",
+"d": 7.43,
+"m": [
+[
+4,
+1.98
+],
+[
+15,
+4.55
+]
+]
+},
+"Xe khách dừng nghỉ dọc đường. Bảng điện ở trạm ghi hai mươi tám độ. Nam reo lên: trời mát quá! Bà kéo khăn che cổ: gió thế này mà mát cái gì.": {
+"f": "van/1c8c1e3384.mp3",
+"d": 9.86,
+"m": [
+[
+6,
+1.91
+],
+[
+15,
+4.24
+],
+[
+21,
+7.13
+]
+]
+},
+"Trong hai câu trên bảng, câu nào thì hai bà cháu chẳng cần cãi nhau?": {
+"f": "van/0e5841b8ef.mp3",
+"d": 3.98,
+"m": []
+},
+"Ừ nhỉ. Bà nhìn hay Nam nhìn thì bảng vẫn ghi thế. Mình xem vì sao nhé.": {
+"f": "van/e3ea9a9d39.mp3",
+"d": 4.47,
+"m": [
+[
+2,
+1.16
+],
+[
+12,
+3.55
+]
+]
+},
+"Nam thấy mát, mà bà lại thấy lạnh đấy thôi. Em thử nhìn sang cái bảng điện xem.": {
+"f": "van/cebbb7c983.mp3",
+"d": 5.31,
+"m": [
+[
+10,
+3.49
+]
+]
+},
+"Hai mươi tám độ thì ai nhìn bảng cũng thấy như nhau, dù thích hay không. Loại ấy gọi là thông tin khách quan.": {
+"f": "van/9d00de2ba4.mp3",
+"d": 6.41,
+"m": [
+[
+16,
+4.71
+]
+]
+},
+"Còn mát hay lạnh thì tuỳ người. Câu ấy nói ra cảm xúc, nhận xét, cách nghĩ của riêng mình. Loại ấy gọi là ý kiến chủ quan.": {
+"f": "van/befd95cdc0.mp3",
+"d": 8.58,
+"m": [
+[
+7,
+2.47
+],
+[
+20,
+6.86
+]
+]
+},
+"Muốn phân biệt, em bỏ túi hai câu hỏi. Kiểm lại được không? Ai kiểm cũng ra thế không? Cả hai đều có thì là thông tin khách quan.": {
+"f": "van/a3cfa49587.mp3",
+"d": 8.58,
+"m": [
+[
+9,
+3.42
+],
+[
+13,
+4.81
+],
+[
+19,
+6.61
+]
+]
+},
+"Thử với một cây cầu. Cầu dài hai trăm mét: đo lại được, ai đo cũng ra thế. Cầu đẹp nhất tỉnh: lấy thước nào mà đo?": {
+"f": "van/02fc25f845.mp3",
+"d": 8.6,
+"m": [
+[
+5,
+1.82
+],
+[
+18,
+6.29
+]
+]
+},
+"Nhìn chữ cũng đoán được phần nào. Thông tin là số liệu, ngày tháng, việc đã xảy ra. Ý kiến hay đi với tôi nghĩ, theo tôi, đáng tiếc, thú vị.": {
+"f": "van/2e617662d2.mp3",
+"d": 10.43,
+"m": [
+[
+7,
+2.48
+],
+[
+18,
+6.43
+]
+]
+},
+"Nhưng đừng thấy số là vội tin. Hà bảo: quán này tớ chấm mười điểm! Có số hẳn hoi, mà vẫn là ý kiến. Bạn khác chấm năm điểm thì sao?": {
+"f": "van/6f2ee0a82a.mp3",
+"d": 9.49,
+"m": [
+[
+7,
+2.49
+],
+[
+15,
+5.53
+],
+[
+24,
+8.04
+]
+]
+},
+"Đến lượt em. Đang ở ga tàu, câu nào là thông tin khách quan?": {
+"f": "van/5fbda0c5e2.mp3",
+"d": 4.34,
+"m": [
+[
+3,
+1.57
+]
+]
+},
+"Chuẩn! Giở đồng hồ ra, cả ga đều thấy tàu đi lúc ấy.": {
+"f": "van/1f78c37cc7.mp3",
+"d": 3.36,
+"m": [
+[
+1,
+1.06
+]
+]
+},
+"Đúng rồi, giờ tàu chạy thì ai xem đồng hồ cũng ra như nhau.": {
+"f": "van/64413156cb.mp3",
+"d": 3.73,
+"m": []
+},
+"Chậm quá là so với mong muốn của ai vậy em? Tìm câu mà cả ga cùng kiểm được nhé.": {
+"f": "van/a9e989344a.mp3",
+"d": 4.73,
+"m": [
+[
+11,
+3.0
+]
+]
+},
+"Có bạn lại thích ngồi cạnh lối đi thì sao? Em tìm câu nào ai kiểm cũng ra một kết quả.": {
+"f": "van/873d7418ea.mp3",
+"d": 5.24,
+"m": [
+[
+10,
+2.92
+]
+]
+},
+"Có câu mang cả hai thứ. Tàu trễ hai mươi phút, thật bực mình. Vế đầu kiểm được, vế sau là lòng người nói. Gặp câu như thế, em tách từng vế.": {
+"f": "van/b290032336.mp3",
+"d": 9.76,
+"m": [
+[
+6,
+2.09
+],
+[
+14,
+5.01
+],
+[
+24,
+7.93
+]
+]
+},
+"Ý kiến không phải là thứ xấu đâu em. Bài nghị luận viết ra chính là để nêu ý kiến. Mặt bàn là ý kiến, còn thông tin là những cái đinh giữ bàn cho chắc.": {
+"f": "van/544d5871e2.mp3",
+"d": 9.2,
+"m": [
+[
+9,
+2.49
+],
+[
+20,
+5.59
+]
+]
+},
+"Hai câu hỏi ấy nhẹ tênh, đi đâu cũng mang theo được. Bài đọc hôm nay nói về những ngọn đèn, em vừa đọc vừa thử từng câu nhé.": {
+"f": "van/21570f150c.mp3",
+"d": 7.42,
+"m": [
+[
+12,
+3.58
+]
+]
+},
+"In thành chữ rồi thì đã đúng hẳn chưa em? Bài Đọc nghị luận xã hội, phần hai: tự mình xét một ý kiến.": {
+"f": "van/294f9eb590.mp3",
+"d": 6.74,
+"m": [
+[
+10,
+2.81
+]
+]
+},
+"Cả nhà về quê, gặp cái biển gỗ ở ngã ba: chợ, hai cây số, mũi tên chỉ sang trái. Đi mãi mà hai bên toàn ruộng. Bố dừng xe hỏi một bác nông dân.": {
+"f": "van/d837af6898.mp3",
+"d": 11.2,
+"m": [
+[
+20,
+5.71
+],
+[
+27,
+9.59
+]
+]
+},
+"Bác cười: trận gió hôm nọ xoay cái biển đấy, chợ ở bên kia cơ. Biển vẫn đẹp, chữ vẫn to, mũi tên vẫn rõ. Vậy mà sai.": {
+"f": "van/51b01f3e5c.mp3",
+"d": 8.86,
+"m": [
+[
+15,
+4.5
+],
+[
+25,
+8.22
+]
+]
+},
+"Ý kiến trong bài viết cũng vậy. Câu chữ hay, giọng chắc nịch, chưa có nghĩa là đúng. Mình đừng vội gật, cũng đừng vội lắc. Mình hỏi ba câu.": {
+"f": "van/3c8ea5d345.mp3",
+"d": 10.01,
+"m": [
+[
+7,
+2.18
+],
+[
+18,
+6.52
+],
+[
+26,
+9.0
+]
+]
+},
+"Câu thứ nhất: thật không? Bằng chứng ấy có người, có việc, kiểm lại được không, hay chỉ là nghe nói thế?": {
+"f": "van/316d532f07.mp3",
+"d": 6.66,
+"m": [
+[
+5,
+1.9
+]
+]
+},
+"Câu thứ hai: trúng không? Bằng chứng phải đỡ đúng điều đang nói. Nên đi tàu hoả, vì ga tàu trồng nhiều hoa. Hoa thì liên quan gì tới chuyến đi?": {
+"f": "van/4967aa2922.mp3",
+"d": 9.2,
+"m": [
+[
+5,
+1.76
+],
+[
+13,
+4.09
+],
+[
+23,
+7.62
+]
+]
+},
+"Câu thứ ba: đủ không? Hôm qua xe trễ, vậy là xe khách lúc nào cũng trễ. Mới một chuyến mà kết luận cho mọi chuyến thì vội quá.": {
+"f": "van/7f3cf1e204.mp3",
+"d": 9.14,
+"m": [
+[
+5,
+1.47
+],
+[
+17,
+6.34
+]
+]
+},
+"Em thử ba câu hỏi với ý kiến này. Đọc chậm thôi, xem nó đứng vững không nhé.": {
+"f": "van/e53f44d6b0.mp3",
+"d": 4.81,
+"m": [
+[
+9,
+2.35
+]
+]
+},
+"Có sổ ghi, kiểm được, vậy là thật. Đồ bỏ quên với loa nhắc khách, vậy là trúng. Ghi cả một tháng, không phải một hôm, vậy là đủ. Ý kiến này vững.": {
+"f": "van/6d926c5f7a.mp3",
+"d": 10.64,
+"m": [
+[
+8,
+3.14
+],
+[
+18,
+5.19
+],
+[
+29,
+9.87
+]
+]
+},
+"Đến lượt em. Ý kiến của Hà hỏng ở chỗ nào?": {
+"f": "van/609d8b863e.mp3",
+"d": 2.95,
+"m": [
+[
+3,
+1.37
+]
+]
+},
+"Em bắt đúng chỗ rồi. Một lần nhầm chưa đủ để gọi là vô dụng!": {
+"f": "van/85a5098b26.mp3",
+"d": 4.09,
+"m": [
+[
+5,
+1.86
+]
+]
+},
+"Đúng thế, từ một lần mà kết luận cho mọi lần thì vội.": {
+"f": "van/5a50d69e2e.mp3",
+"d": 3.37,
+"m": []
+},
+"Chỉ nhầm đường thì đúng là chuyện của bản đồ còn gì. Em xem lại chữ một lần nhé.": {
+"f": "van/1f76bdeef9.mp3",
+"d": 4.61,
+"m": [
+[
+12,
+3.26
+]
+]
+},
+"Chê có lí do vững thì vẫn được mà em. Em đếm xem Hà đưa ra mấy bằng chứng.": {
+"f": "van/8253e26a77.mp3",
+"d": 4.89,
+"m": [
+[
+10,
+3.0
+]
+]
+},
+"Xét xong, có ba cách trả lời: đúng, chưa đúng, và đúng một phần. Đúng một phần hay gặp nhất. Khi ấy em dùng lại hai chữ quen: Nhận và Nhưng.": {
+"f": "van/1b64988de1.mp3",
+"d": 10.85,
+"m": [
+[
+14,
+4.78
+],
+[
+20,
+6.33
+]
+]
+},
+"Viết vào bài thì thế này. Nói ý em trước, nhận chỗ có lí, rồi chỉ ra chỗ hở. Bẻ ý kiến thôi, không bẻ người.": {
+"f": "van/81c850fba4.mp3",
+"d": 8.05,
+"m": [
+[
+6,
+1.96
+],
+[
+19,
+6.24
+]
+]
+},
+"Thật, trúng, đủ. Ba chữ ấy là cái la bàn của người đọc. Bài hôm nay bàn về một tấm bản đồ, em đem la bàn ra dùng luôn nhé.": {
+"f": "van/2ca2702957.mp3",
+"d": 8.35,
+"m": [
+[
+3,
+0.89
+],
+[
+13,
+4.81
+]
+]
+},
+"Đố em, một tờ giấy cũ biết kể chuyện gì? Phần cuối của bài Đọc nghị luận xã hội: hiểu bài viết từ thời của nó.": {
+"f": "van/9cc830ee0a.mp3",
+"d": 7.24,
+"m": [
+[
+10,
+3.74
+]
+]
+},
+"Hà mượn cuốn sách của ông. Trong sách kẹp một tấm vé tàu đã ố vàng. Hà nhìn giá vé, cười phá lên: rẻ thế này thì cháu đi cả năm!": {
+"f": "van/0031662743.mp3",
+"d": 8.83,
+"m": [
+[
+6,
+1.82
+],
+[
+16,
+4.61
+]
+]
+},
+"Ông cũng cười. Hồi ấy lương ông có từng này thôi, phải để dành mấy tháng mới dám về thăm nhà. Hà cầm lại tấm vé, tự nhiên thấy nó nặng hẳn.": {
+"f": "van/d908e77e51.mp3",
+"d": 8.63,
+"m": [
+[
+3,
+1.59
+],
+[
+21,
+5.91
+]
+]
+},
+"Vẫn tấm vé ấy, biết nó ở thời nào thì Hà hiểu khác hẳn. Bài viết cũng vậy. Bài nào cũng được viết ra ở một thời, giữa một chuyện đang xảy ra.": {
+"f": "van/1c3826892b.mp3",
+"d": 9.4,
+"m": [
+[
+14,
+4.35
+],
+[
+18,
+5.87
 ]
 ]
 }

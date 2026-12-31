@@ -59,7 +59,7 @@
     { "id": "dv8", "lop": 9, "ten": "Bàn một chuyện đời sống", "file": "lop-9/dv8.json" },
     { "id": "dv9", "lop": 9, "ten": "Làm câu đoạn văn đúng giờ", "file": "lop-9/dv9.json" }
   ] },
-  { "id": "van-xua", "ten": "Truyện và thơ xưa", "dich": "Đỉnh Truyện và thơ xưa", "ki": 1,
+  { "id": "van-xua", "ten": "Truyện và thơ xưa", "dich": "Đỉnh Truyện và thơ xưa", "thi": { "id": "thi-vx", "file": "thi/thi-vx.json" }, "ki": 1,
   "chang": [
     { "id": "vx1", "lop": 9, "ten": "Nam Xương: chuyện và người", "file": "lop-9/vx1.json" },
     { "id": "vx2", "lop": 9, "ten": "Nam Xương: cái bóng", "file": "lop-9/vx2.json" },

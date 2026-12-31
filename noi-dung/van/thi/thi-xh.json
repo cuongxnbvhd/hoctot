@@ -1,0 +1,78 @@
+{
+  "id": "thi-xh", "ten": "Bài thi Bài nghị luận xã hội",
+  "de": [
+    {"tu":["xh1"],"cau":[1,1,0]},
+    {"tu":["xh2"],"cau":[1,1,0]},
+    {"tu":["xh3"],"cau":[1,1,0]},
+    {"tu":["xh4"],"cau":[1,1,0]},
+    {"tu":["xh5"],"cau":[1,1,0]},
+    {"tu":["xh6"],"cau":[0,1,0]},
+    {"tu":["xh7"],"cau":[1,1,0]},
+    {"tu":["xh8"],"cau":[0,1,2]},
+    {"tu":["thi-xh/a","thi-xh/b"],"cau":[0,2,2],"mot":true}
+  ],
+  "y": [
+    {
+      "id": "a", "ten": "Bài của Minh: Cái mũ treo ở tay lái",
+      "bai": {"ten":"Cái mũ treo ở tay lái","nguon":"Bài viết riêng cho app, có chỗ hay, có chỗ còn vụng","doan":["Hôm qua, bác bảo vệ quét trước cổng trường em một cái gương xe vỡ. Chuyện nhiều bạn đi xe đạp điện mà không đội mũ bảo hiểm rất cần bàn, vì gương vỡ thì thay được, còn cái đầu thì không.","Đội mũ bảo hiểm là đội đúng loại mũ và cài quai cho chắc, khác hẳn với treo cái mũ ở tay lái cho có.","Sáng thứ hai, em đứng đếm: năm mươi bạn đi xe qua cổng thì mười bảy bạn để đầu trần. Dễ thấy nhất là vì sợ bẹp tóc. Sâu hơn nữa, ở cổng chỉ có người nhắc xuống xe, chưa ai nhắc chuyện cái mũ.","Trước hết, không có mũ thì ngã nhẹ cũng thành đau nặng. Rất nhiều nhà khoa học trên thế giới đã chứng minh điều đó. Để lâu, thói quen ấy theo mình lên cả xe máy.","Có bạn bảo: từ nhà tới trường có một đoạn ngắn, đội làm gì. Đúng là đoạn ấy chỉ mười phút. Nhưng tóc bẹp thì chải lại là xong.","Đội cờ đỏ đứng ở cổng, thấy ai để đầu trần thì nhắc, và ghi lại lớp. Nhà trường treo một tấm gương với cái lược ở nhà xe. Toàn xã hội hãy chung tay vì an toàn của học sinh.","Mảnh gương vỡ đã được quét đi, nhưng mười bảy cái đầu trần thì vẫn còn đó. Nếu ai cũng cài quai rồi mới đạp, bác bảo vệ sẽ chẳng phải quét thêm mảnh gương nào. Sáng mai, em sẽ cài quai trước khi ra khỏi ngõ."]},
+      "ghi_nho": [
+        "Bài đủ bảy đoạn: mở bài, giải thích, thực trạng, hại gì, ý trái chiều, giải pháp, kết bài.",
+        "Bằng chứng trả lời được **ai, việc gì, kết quả ra sao**, hoặc nói rõ lấy ở đâu.",
+        "Câu **Nhưng** đáp đúng điều họ vừa nói. Giải pháp đủ **ai, thế nào, kết quả**."
+      ],
+      "cau": [
+        {"id":"a1","dang":"chon","muc":2,"de":"Trong bài của Minh, câu nào nói **vì đâu**, loại **nằm sâu**?","dung":"Ở cổng chưa ai nhắc chuyện cái mũ.","nhieu":[{"c":"Năm mươi bạn thì mười bảy bạn để đầu trần.","vi":"Đây là cảnh mắt thấy: trông thế nào."},{"c":"Thói quen ấy theo mình lên cả xe máy.","vi":"Đây là cái hại xa."}],"goi_y":["Tìm câu mở bằng “sâu hơn nữa”."],"giai":["Thiếu người nhắc là con ốc lỏng, vì thế đoạn 6 mới cử đội cờ đỏ nhắc."],"doc":[3],
+          "khac": [
+            {"de":"Trong bài của Minh, câu nào cho thấy chuyện ấy **trông thế nào**?","dung":"Năm mươi bạn thì mười bảy bạn để đầu trần.","nhieu":[{"c":"Các bạn sợ đội mũ thì bẹp hết tóc.","vi":"Đây là vì đâu, loại dễ thấy."},{"c":"Ngã nhẹ cũng thành đau nặng.","vi":"Đây là cái hại gần."}],"goi_y":["Tìm câu tả điều mắt thấy được."],"giai":["Minh đứng đếm tận nơi, người đọc nhìn thấy ngay."],"doc":[3]}
+          ] },
+        {"id":"a2","dang":"ghep","muc":2,"de":"Nối câu trong bài của Minh với **việc nó làm**.","cap":[["“Khác hẳn với treo cái mũ ở tay lái cho có.”","Giải thích cho khỏi nhầm"],["“Đúng là đoạn ấy chỉ mười phút.”","Nhận chỗ người ta có lí"],["“Mảnh gương vỡ đã được quét đi.”","Gọi lại hình ảnh ở mở bài"]],"goi_y":["Câu nào nhắc lại cảnh đầu bài? Câu nào mở bằng “đúng là”?"],"giai":["“Khác hẳn với” để khỏi nhầm, “đúng là” để nhận, mảnh gương đã có ở câu đầu tiên."],"doc":[2,5,7],
+          "khac": [
+            {"de":"Nối câu trong bài của Minh với **việc nó làm**.","cap":[["“Hôm qua, bác bảo vệ quét trước cổng trường em một cái gương xe vỡ.”","Gọi người đọc vào chuyện"],["“Đội cờ đỏ đứng ở cổng, thấy ai để đầu trần thì nhắc.”","Đưa ra cách sửa"],["“Nếu ai cũng cài quai rồi mới đạp …”","Mở rộng ra cho mọi người"]],"goi_y":["Câu nào nằm ở đầu bài? Câu nào mở bằng “nếu ai cũng”?"],"giai":["Cảnh nhỏ là câu Gọi, việc của cờ đỏ là giải pháp, “nếu ai cũng” là câu Rộng."],"doc":[1,6,7]}
+          ] },
+        {"id":"a3","dang":"chon","muc":3,"de":"Đoạn 4 có một câu là **tin đồn**. Thay câu ấy bằng câu nào thì đoạn chắc hơn?","dung":"Tháng trước, bạn em trượt ở khúc cua, nhờ có mũ mà chỉ xước tay.","nhieu":[{"c":"Tất cả mọi người, ai ai cũng đều biết rõ là không đội mũ thì rất nguy hiểm.","vi":"Vẫn là tin đồn: “ai ai” là những ai?"},{"c":"Vì thế, các bạn phải luôn luôn nhớ đội mũ mỗi khi ra đường.","vi":"Đây là lời khuyên, chưa phải bằng chứng."}],"goi_y":["Câu nào trong đoạn 4 hỏi “ai nói, nói ở đâu” là tắc?","Tìm câu có người, có việc, có kết quả."],"giai":["“Nhà khoa học trên thế giới” thì không biết là ai. Chuyện bạn trượt xe có người, có việc, có kết quả."],"doc":[4],
+          "khac": [
+            {"de":"Đoạn 4 có một câu là **tin đồn**. Muốn giữ ý ấy mà **tin được**, Minh nên viết thế nào?","dung":"Theo sổ của phòng y tế trường, năm ngoái có sáu bạn ngã xe vì không đội mũ bị đau đầu.","nhieu":[{"c":"Theo các nhà khoa học nổi tiếng nhất, đã có rất nhiều cuộc nghiên cứu chứng minh rõ ràng điều đó.","vi":"Thêm chữ “nổi tiếng” vẫn không biết là ai."},{"c":"Theo em, điều đó chắc chắn là đúng, không cần phải chứng minh.","vi":"Bỏ luôn bằng chứng thì đoạn càng yếu."}],"goi_y":["Người đọc sẽ hỏi: lấy ở đâu ra?"],"giai":["Sổ của phòng y tế thì ai muốn kiểm cũng mở ra xem được."],"doc":[4]}
+          ] },
+        {"id":"a4","dang":"chon","muc":3,"de":"Câu “Nhưng” ở đoạn 5 đáp **trượt**. Thay bằng câu nào thì **trúng** điều bạn kia nói?","dung":"Nhưng cái gương vỡ hôm qua cũng nằm ngay trên đoạn đường ngắn ấy.","nhieu":[{"c":"Nhưng mũ bây giờ có nhiều màu rất đẹp, giá lại chẳng đắt chút nào.","vi":"Bạn kia nói đường ngắn, câu này lại nói mũ đẹp."},{"c":"Nhưng nói thế là lười, là coi thường luật giao thông.","vi":"Đây là bẻ người, không bẻ ý."}],"goi_y":["Bạn kia nói chữ gì? “Một đoạn ngắn”.","Mở bài có hình ảnh nào dùng lại được không?"],"giai":["Đường ngắn mà gương vẫn vỡ: đáp đúng chữ “ngắn”, lại dùng luôn hình ảnh ở mở bài."],"doc":[1,5],
+          "khac": [
+            {"de":"Câu “Nhưng” ở đoạn 5 sẽ đáp **trúng** nếu bạn kia nói câu nào?","dung":"“Đội mũ vào là bẹp hết tóc.”","nhieu":[{"c":"“Mũ bảo hiểm đắt quá, nhà em không mua nổi.”","vi":"Chải lại tóc thì mũ có rẻ đi đâu."},{"c":"“Cả lớp có ai đội đâu mà mình phải đội.”","vi":"Chải lại tóc thì chẳng dính gì tới cả lớp."}],"goi_y":["Đọc lại câu Nhưng: Minh đang nói về cái gì?"],"giai":["“Chải lại là xong” thì chỉ đáp được cho người lo bẹp tóc."],"doc":[5]}
+          ] },
+        {"id":"a5","dang":"chon","muc":3,"de":"Đọc kĩ phần giải pháp ở đoạn 6. Còn **thiếu** điều gì thì chưa được trọn điểm?","dung":"Chưa câu nào nói làm thế thì được kết quả gì","nhieu":[{"c":"Chưa câu nào nói rõ ai là người đứng ra làm","vi":"Có đấy: đội cờ đỏ, nhà trường."},{"c":"Chưa câu nào nói rõ phải làm việc gì cụ thể","vi":"Có đấy: nhắc, ghi lớp, treo gương với lược."}],"goi_y":["Dò từng câu: ai làm, làm thế nào, được kết quả gì?"],"giai":["Hai câu đầu rõ ai làm, làm gì, câu cuối là khẩu hiệu. Không câu nào nói kết quả.","Thêm: “Chải lại tóc được ngay thì chẳng ai còn ngại đội mũ.”"],"doc":[6],
+          "khac": [
+            {"de":"Đoạn 6: “Nhà trường treo một tấm gương với cái lược ở nhà xe.” Thêm câu **kết quả** nào thì vừa đủ ý, vừa **trúng chỗ Vì đâu** ở đoạn 3?","dung":"Vào tới nơi là chải lại được ngay, chẳng ai còn sợ bẹp tóc.","nhieu":[{"c":"Làm được như vậy thì trường ta sẽ ngày càng xanh, sạch, đẹp hơn.","vi":"Trường xanh sạch thì chẳng dính gì tới cái mũ."},{"c":"Tấm gương ấy nên to chừng một mét, treo ngang tầm mắt.","vi":"Vẫn đang nói cách làm, chưa nói được kết quả gì."}],"goi_y":["Đoạn 3 nói các bạn không đội mũ vì đâu?","Câu kết quả trả lời: làm thế thì được gì?"],"giai":["Vì sợ bẹp tóc nên mới treo gương, có gương thì hết sợ."],"doc":[3,6]}
+          ] }
+      ]
+    },
+    {
+      "id": "b", "ten": "Bài của Hà: Bác lao công ở tầng ba",
+      "bai": {"ten":"Bác lao công ở tầng ba","nguon":"Bài viết riêng cho app, có chỗ hay, có chỗ còn vụng","doan":["Ba năm học ở đây, tới hôm qua em mới biết bác lao công tầng ba tên là Thơm. Học sinh thờ ơ với những người làm việc thầm lặng quanh mình là chuyện cần bàn, vì ngày nào mình cũng nhờ tay họ.","Thờ ơ không phải là ghét. Thờ ơ là đi ngang qua mà coi như chỗ ấy không có người.","Bác vừa lau cầu thang xong, cả lớp em chạy rầm rập qua, in đầy vết giày, chẳng ai ngoái lại. Bọn em làm thế vì ý thức còn kém.","Trước hết, bác phải lau lại từ đầu. Hôm thứ năm, vì lau lại hai lượt mà bác lỡ chuyến xe buýt cuối, phải đi bộ về. Để lâu, mình quen miệng gọi người ta là “này”, là “ê”, và thấy thế là thường.","Có bạn bảo: bác được trả lương để dọn, mình cảm ơn làm gì. Nói như thế thật là vô tâm, đáng trách.","Mỗi lớp cử hai bạn đứng đầu cầu thang lúc bác đang lau, chỉ cho mọi người đi lối bên kia. Sàn kịp khô thì bác chỉ phải lau một lượt. Học sinh cần quan tâm tới mọi người hơn nữa.","Biết tên một người, tự dưng thấy cái cầu thang cũng khác. Bên cạnh đó, tình trạng vẽ lên bàn học cũng rất đáng lo. Sáng mai, em sẽ chào: cháu chào bác Thơm ạ."]},
+      "ghi_nho": [
+        "Đừng dừng ở “ý thức kém”. Hỏi thêm: **vì đâu nữa**?",
+        "Đáp ý trái chiều: **Nói lại, Nhận, Nhưng**. Bẻ ý kiến, không bẻ người.",
+        "Kết bài theo **Chốt, Rộng, Làm**, không mở thêm chuyện mới."
+      ],
+      "cau": [
+        {"id":"b1","dang":"chon","muc":2,"de":"Đoạn 4 của Hà có một chuyện thật. **Kết quả** của chuyện ấy là gì?","dung":"Bác lỡ chuyến xe buýt cuối, phải đi bộ về","nhieu":[{"c":"Cả lớp chạy rầm rập, in đầy vết giày lên cầu thang","vi":"Đây là cảnh ở đoạn 3, chưa phải kết quả."},{"c":"Mình quen miệng gọi người ta là “này”, là “ê”","vi":"Đây là cái hại xa, không nằm trong chuyện hôm thứ năm."}],"goi_y":["Chuyện ấy mở bằng “Hôm thứ năm”. Rồi sao nữa?"],"giai":["Có bác lao công, có việc lau lại hai lượt, có kết quả là lỡ chuyến xe."],"doc":[4],
+          "khac": [
+            {"de":"Trong đoạn 4 của Hà, câu nào là **cái hại xa**?","dung":"Mình quen miệng gọi người ta là “này”, là “ê”.","nhieu":[{"c":"Bác phải lau lại cầu thang từ đầu.","vi":"“Trước hết” mở câu này: đây là hại gần."},{"c":"Bác lỡ xe buýt, phải đi bộ về.","vi":"Đây là kết quả của chuyện hôm thứ năm."}],"goi_y":["Tìm câu mở bằng “để lâu”."],"giai":["Để lâu thì chính mình thành người vô tâm: mũi tên quay về phía mình."],"doc":[4]}
+          ] },
+        {"id":"b2","dang":"ghep","muc":2,"de":"Nối câu trong bài của Hà với **việc nó làm**.","cap":[["“Tới hôm qua em mới biết bác tên là Thơm.”","Nhận phần mình, chuyện chỉ người trong cuộc mới biết"],["“Thờ ơ không phải là ghét.”","Giải thích cho khỏi nhầm"],["“Sàn kịp khô thì bác chỉ phải lau một lượt.”","Nói kết quả của cách sửa"]],"goi_y":["Câu nào nói làm thế thì được gì? Câu nào có “không phải là”?"],"giai":["Ba năm mới biết tên là lời nhận lỗi rất thật. “Không phải là” để khỏi nhầm. Lau một lượt là cái được."],"doc":[1,2,6],
+          "khac": [
+            {"de":"Nối câu trong bài của Hà với **việc nó làm**.","cap":[["“Trước hết, bác phải lau lại từ đầu.”","Nói cái hại gần"],["“Bác được trả lương để dọn, mình cảm ơn làm gì.”","Nói lại ý người nghĩ khác"],["“Sáng mai, em sẽ chào: cháu chào bác Thơm ạ.”","Hứa một việc bé, làm được ngay"]],"goi_y":["Câu nào mở bằng “trước hết”? Câu nào là lời của người khác?"],"giai":["“Trước hết” là hại gần, lời bạn kia là ý trái chiều, “sáng mai, em sẽ” là câu Làm."],"doc":[4,5,7]}
+          ] },
+        {"id":"b3","dang":"chon","muc":3,"de":"Đoạn 3: “Bọn em làm thế vì ý thức còn kém.” Thay bằng câu nào thì **thấy được con ốc lỏng**?","dung":"Bọn em lao xuống vì có mỗi cầu thang ấy, mà chẳng ai báo sàn đang ướt.","nhieu":[{"c":"Bọn em làm thế vì ý thức thật sự còn quá kém, cần phải được giáo dục nhiều hơn.","vi":"Vẫn câu cũ, chỉ dài hơn."},{"c":"Bọn em làm thế nên cầu thang lúc nào cũng đầy vết giày bẩn.","vi":"Đây là cảnh mắt thấy, chưa phải vì đâu."}],"goi_y":["Đoạn 6 sửa bằng cách nào? Cách ấy bù vào chỗ thiếu gì?"],"giai":["Chẳng ai báo sàn ướt, nên đoạn 6 mới cử hai bạn đứng chỉ lối: cách sửa trúng chỗ vì đâu."],"doc":[3],
+          "khac": [
+            {"de":"Đoạn 6 của Hà có một câu chỉ là **khẩu hiệu**. Thay câu ấy bằng câu nào thì được thêm một giải pháp thật?","dung":"Trường dán tên các bác ở bảng tin, đi qua ai cũng biết mà chào.","nhieu":[{"c":"Học sinh cần quan tâm, yêu thương, chia sẻ với mọi người nhiều hơn nữa.","vi":"Vẫn là khẩu hiệu, chỉ thêm chữ."},{"c":"Mỗi lớp cử hẳn bốn bạn đứng ở đầu cầu thang cho thật chắc chắn.","vi":"Vẫn việc cũ, chỉ thêm người, chưa phải giải pháp mới."}],"goi_y":["Câu nào trong đoạn 6 đọc xong không biết ai làm gì?","Giải pháp có ai làm, làm thế nào, được gì."],"giai":["Có nhà trường, có việc dán tên, có cái được là ai cũng biết mà chào."],"doc":[3,6]}
+          ] },
+        {"id":"b4","dang":"chon","muc":3,"de":"Đoạn 5 đang bẻ người. Sửa lại theo **Nhận, Nhưng**, câu nào **trúng** nhất?","dung":"Đúng là bác được trả lương, nhưng lương trả cho một lượt lau, chứ đâu trả cho lượt thứ hai vì mình.","nhieu":[{"c":"Đúng là bác được trả lương, nhưng biết ơn là một truyền thống tốt đẹp của dân tộc ta từ bao đời nay.","vi":"Bạn kia nói chuyện lương, câu này lại nói chuyện truyền thống."},{"c":"Bác được trả lương thật, vì thế mình cứ đi lại bình thường, chẳng phải nghĩ ngợi gì.","vi":"Nhận xong quên Nhưng, thành đổi phe."}],"goi_y":["Bạn kia nói chữ gì? “Trả lương”.","Đoạn 4 kể bác lau mấy lượt?"],"giai":["Đáp đúng chuyện trả lương, lại dùng được chuyện hai lượt lau ở đoạn 4."],"doc":[5],
+          "khac": [
+            {"de":"Đoạn 5 của Hà **hỏng** ở chỗ nào?","dung":"Chỉ chê người ta, chưa đáp gì tới chuyện trả lương","nhieu":[{"c":"Nói lại sai ý, bạn kia nghe sẽ không nhận là lời mình","vi":"Câu đầu nói hộ rất đúng, không kèm lời mắng."},{"c":"Nhắc ý người nghĩ khác, mà bài nghị luận thì không nên nhắc","vi":"Bài nghị luận lớp 9 bắt buộc phải có ý trái chiều."}],"goi_y":["Bạn kia nói gì? Hà đã đáp vào chữ ấy chưa?"],"giai":["“Vô tâm, đáng trách” là bẻ người. Chuyện trả lương vẫn còn nguyên đó."],"doc":[5]}
+          ] },
+        {"id":"b5","dang":"chon","muc":3,"de":"Kết bài của Hà có một câu **phải bỏ**. Bỏ rồi, thay bằng câu nào cho đủ **Chốt, Rộng, Làm**?","dung":"Bỏ câu vẽ lên bàn; thêm: “Nếu ai cũng biết tên một bác, sân trường sẽ thêm bao nhiêu lời chào.”","nhieu":[{"c":"Bỏ câu biết tên một người; thêm: “Tóm lại, chúng ta cần phải biết quan tâm tới nhau nhiều hơn.”","vi":"Câu biết tên là câu Chốt rất hay, bỏ thì tiếc."},{"c":"Bỏ câu chào bác Thơm; thêm: “Ngoài ra, giờ ra chơi các bạn cũng còn hay làm ồn ở hành lang.”","vi":"Mất câu Làm, lại mở thêm một chuyện mới."}],"goi_y":["Câu nào nói sang chuyện chưa hề nhắc ở trên?","Còn thiếu bước nào: Chốt, Rộng hay Làm?"],"giai":["Chuyện vẽ lên bàn là mở thêm cửa mới. Kết bài đang thiếu câu Rộng: “nếu ai cũng …”."],"doc":[7],
+          "khac": [
+            {"de":"Câu “Biết tên một người, tự dưng thấy cái cầu thang cũng khác” ở kết bài **hay** vì đâu?","dung":"Gọi lại chuyện cái tên ở mở bài, lại là điều chính Hà thấy","nhieu":[{"c":"Dùng nhiều từ ngữ hoa mỹ, đọc lên nghe rất trang trọng","vi":"Câu này toàn chữ thường ngày."},{"c":"Đưa thêm một bằng chứng mới, có người, có việc, có kết quả","vi":"Không có chuyện nào mới ở đây cả."}],"goi_y":["Đọc lại câu đầu tiên của bài. Có chữ nào giống không?"],"giai":["Mở bài mới biết tên bác, kết bài nghĩ về cái tên ấy: hai đầu bài nhìn thấy nhau, mà chỉ Hà viết được."],"doc":[1,7]}
+          ] }
+      ]
+    }
+  ]
+}

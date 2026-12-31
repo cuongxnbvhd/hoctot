@@ -97,6 +97,7 @@
     { "id": "tt1", "lop": 9, "ten": "Câu ghép", "file": "lop-9/tt1.json" },
     { "id": "tt2", "lop": 9, "ten": "Câu đơn hay câu ghép", "file": "lop-9/tt2.json" },
     { "id": "tt3", "lop": 9, "ten": "Viết truyện sáng tạo", "file": "lop-9/tt3.json" },
+    { "id": "tt4", "lop": 9, "ten": "Thơ sáu, bảy, tám chữ", "file": "lop-9/tt4.json" },
     { "id": "tt7", "lop": 9, "ten": "Tập làm thơ tám chữ", "file": "lop-9/tt7.json" }
   ] },
   { "id": "doc-sach", "ten": "Đọc cùng sách", "dich": "Đỉnh Đọc cùng sách",

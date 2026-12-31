@@ -490,5 +490,5 @@ u { font-variant-ligatures: none; text-decoration-thickness: 3px; text-underline
 @media (max-width: 600px), (max-height: 500px) {
   .hai-nua .nhieu-phan header { padding: 6px 12px; } .hai-nua .nhieu-phan header small { display: none; } .hai-nua .nhieu-phan header > span:nth-child(2) { flex: 1 1 60px; overflow: hidden; white-space: nowrap; text-overflow: ellipsis; } .hai-nua .hang-phan { flex: 0 1 auto; min-width: 0; max-width: 100%; gap: 6px; } .hai-nua .hang-phan button { width: 44px; flex: 0 1 44px; }
 }
-@media (max-height: 500px) { .hai-nua .nhieu-phan header { position: static; } }
+@media (max-height: 500px) { .nhieu-phan.to-bai header { position: static; } }
 @media (prefers-reduced-motion: reduce) { * { transition: none !important; animation: none !important; } }

@@ -724,7 +724,7 @@ export function soat(chi = []) {
         cacCau(y.cau, noi, f.id, ma, y.bai);
         if (y.viet) soatVoNT(y.viet, (t) => loi.add(`${noi} viết vở ${t}`));
         if (y.viet) { phanViet(y.viet, noi + ' viết vở', f.lop === 9); if (!y.bai && y.viet.de.some((d) => d.doc === true)) loi.add(`${noi} viết vở: đề ghi "doc": true mà ý này không có bài đọc`);
-          y.viet.de.forEach((d, i) => { if ((d.doc === true || typeof d.doc === 'number') && y.bai && y.bai.doan.some((x) => x && x.anh)) loi.add(`${noi} viết vở đề ${i + 1}: bài đọc là ảnh trang sách thì "doc" phải tự ghi chữ`); if (typeof d.doc === 'number' && !(y.bai && y.bai.phan && y.bai.phan[d.doc - 1])) loi.add(`${noi} viết vở đề ${i + 1}: "doc": ${d.doc} phải là số thứ tự một phần của bài đọc`); });
+          y.viet.de.forEach((d, i) => { if ((d.doc === true || typeof d.doc === 'number') && y.bai && (y.bai.doan || []).some((x) => x && x.anh)) loi.add(`${noi} viết vở đề ${i + 1}: bài đọc là ảnh trang sách thì "doc" phải tự ghi chữ`); if (typeof d.doc === 'number' && !(y.bai && y.bai.phan && y.bai.phan[d.doc - 1])) loi.add(`${noi} viết vở đề ${i + 1}: "doc": ${d.doc} phải là số thứ tự một phần của bài đọc`); });
           (y.viet.theo || []).forEach((t) => { const [id, k] = t.split('/'), truoc = (id === f.id ? f : bai[id] || { y: [] }).y.find((x) => x.id === k); if (!truoc || !truoc.viet || truoc.viet.de.length !== y.viet.de.length || truoc.viet.de.some((d, i) => d.phe.length !== y.viet.de[i].phe.length)) loi.add(`${noi} viết vở: "theo" phải trỏ tới ý viết vở có cùng số đề, số phe: ${t}`); }); }
       }
       const khai = Object.entries(c.sach || {}).flatMap(([q, ds]) => ds.map((t) => `${q}-${String(t).padStart(3, '0')}`)).sort().join(), dung = [...trangDung].sort().join();

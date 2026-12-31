@@ -7,6 +7,7 @@ import { createServer } from 'node:net';
 import { tmpdir } from 'node:os';
 import { dirname, join } from 'node:path';
 import { fileURLToPath } from 'node:url';
+import { cacPhan, soDoan } from '../../app/phan-bai.js';
 
 export const GOC = join(dirname(fileURLToPath(import.meta.url)), '..', '..');
 export const TAM = join(tmpdir(), 'hoc-tot-thu');
@@ -27,6 +28,12 @@ export function cacChang(chi = CHON, caThi = false) {
   const la = chi.filter((x) => !ds.some((c) => c.id === x));
   if (la.length) { console.log('Không có chặng: ' + la.join(', ')); process.exit(1); }
   return chi.length ? ds.filter((c) => chi.includes(c.id)) : ds;
+}
+
+// Bài đọc in ra chữ: đánh số đúng như app (cũng là số ghi ở "doc" của câu hỏi), bài chia phần thì có tên từng phần
+export function inBai(b) {
+  const so = soDoan(b);
+  return cacPhan(b).flatMap((p, i) => [...(p.ten ? [`--- Phần ${i + 1}. ${p.ten} ---`] : []), ...p.muc.map((k) => { const d = b.doan[k]; return d && `(${so[k] || 'chú thích'}) ${typeof d === 'string' ? d : JSON.stringify(d)}`; })]);
 }
 
 export function phieu() {

@@ -88,7 +88,7 @@ export async function manThi(goc, idMach) {
   function mo(i) {
     dungMau();
     vt = i;
-    const x = hang[i], { cau } = x, xem = diem !== null, cuoi = i === n - 1, than = h('div.than-cau'), bai = cau.doc ? veBai(x.y.bai) : null;
+    const x = hang[i], { cau } = x, xem = diem !== null, cuoi = i === n - 1, than = h('div.than-cau'), bai = cau.doc ? veBai(x.y.bai, cau.doc) : null;
     o = DANG[cau.dang].ve(than, xem ? cau : { ...cau, thi: true }, () => { x.nho = o.lay(); x.du = o.san(); daLam = true; veDai(); giu(); }, x.nho);
     x.nho = o.lay();        // nhớ luôn chỗ của từng ô, quay lại thì ô nào vẫn ở chỗ ấy
     if (xem) o.hien(x.dung);

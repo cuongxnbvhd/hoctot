@@ -39,7 +39,7 @@ async function xemCau(goc, ds, dau) {
   await napTieng(ds);
   (function mo(i) {
     dungMau();
-    const m = ds[i], c = kho().cau[m.ma], lan = c.d + c.s, cau = taoCau(m.cau, Math.max(0, lanGap(m.ma) - 1), m.ma), than = h('div.than-cau'), bai = cau.doc ? veBai(m.y.bai) : null;
+    const m = ds[i], c = kho().cau[m.ma], lan = c.d + c.s, cau = taoCau(m.cau, Math.max(0, lanGap(m.ma) - 1), m.ma), than = h('div.than-cau'), bai = cau.doc ? veBai(m.y.bai, cau.doc) : null;
     const o = DANG[cau.dang].ve(than, cau, () => {}), giua = h('div.giua', {}, h('div.cot-cau.loai-' + cau.dang, {},
       deBai(saoLa('nghi'), `${lan ? `Con đúng ngay ${c.d} trong ${lan} lần` : 'Con viết nhầm trong vở'}: ${m.y.ten}`, cau),
       cau.nghe ? khungNghe(cau.nghe, { hien: true }).khung : null, than,

@@ -25,6 +25,7 @@ import { soTrenHinh, CHO_MEO } from '../app/bieu-do.js';
 import { cacBan, taoCau, noiDung, congThucTrong, loiCua } from '../app/tao-cau.js';
 import { chonTuLuan, cong, diemMay, diemVo, gopTuLuan, nguonHang, phanMay, phanVo, raDe, soCau as soCauPhan } from '../app/de-kiem-tra.js';
 import { cachGhep, cauGhep } from '../app/cau-chu.js';
+import { cacPhan } from '../app/phan-bai.js';
 import { tuCuaY } from '../app/luyen-tu.js';
 import { boAnh, dangAnh, soatAnh } from './kiem-tra-anh.mjs';
 import { soatBang, soatGhep, soatHe, soatY } from './kiem-tra-he.mjs';
@@ -54,7 +55,7 @@ const DINH_NGHIA = /\$~?(?:y|(?:y = )?f\(x\)) = ([^$=]*x[^$=]*)\$/g;            
 const DIEM = /\(([^();$]+);([^();$]+)\)/;                                        // toạ độ (1; 2)
 // Các trường được dùng ở mỗi chỗ; gõ sai tên trường thì app lặng lẽ bỏ qua, nên phải bắt ở đây
 const TRUONG = {
-  chang: ['id', 'ten', 'lop', 'sgk', 'mo_ta', 'y'], y: ['id', 'ten', 'giang', 'ghi_nho', 'cau', 'viet', 'bai'], bai: ['ten', 'tg', 'nguon', 'tho', 'doan', 'chu'],
+  chang: ['id', 'ten', 'lop', 'sgk', 'mo_ta', 'y'], y: ['id', 'ten', 'giang', 'ghi_nho', 'cau', 'viet', 'bai'], bai: ['ten', 'tg', 'nguon', 'tho', 'doan', 'phan', 'chu'],
   viet: ['theo', 'ghep', 'hoi', 'khung', 'goi_y', 'soat', 'hai_bai', 'uu_tien', 'muc', 'de'], bai_dai: ['toan', 'dem', 'theo', 'hoi', 'chon', 'mau_doc', 'phan', 'soat', 'uu_tien', 'muc', 'de'], phan: ['ten', 'y', 'nhap', 'khung', 'goi_y'], khung: ['ten', 'viec', 'dau'], muc: ['ten', 'diem', 'dat', 'nua', 'chua', 'khen', 'sua', 'sua_ngan'], yeu: ['diem', 'bai', 'vi'], de: ['hoi', 'doc', 'cau', 'cham', 'yeu', 'phan', 'phe', 'pt', 'dk'], phe: ['ten', 'mau', 'li', 'thua'], li: ['c', 'manh', 'thua', 'cach'], hai_bai: ['hoi', 'chung', 'that', 'khen', 'nhac'],
   nhip: ['noi', 'bang', 'cot', 'hinh', 'xoa', 'dang', 'cho', 'nghiem', 'chon', 'doan', 'dap', 'dung', 'khen', 'khen_lai', 'sua', 'toi_gian', 'tieng', 'tieng_dap', 'tieng_khen', 'tieng_khen_lai', 'tieng_sua', 'tu', 'nghe', 'giau', 'noi_theo', 'dk'],
   cau: ['id', 'dang', 'muc', 'khac', 'de', 'hinh', 'goi_y', 'giai', 'tham', 'voi', 'pt', 'hoi', 'nghiem', 'ham', 'qua', 'so_hinh', 'doc', 'nghe', 'dk', 'gt', 'cuc', 'tap'],
@@ -458,10 +459,21 @@ export function soat(chi = []) {
   const trangDung = new Set();       // các trang sách mà chặng đang soát dùng tới, phải đúng như "sach" trong muc-luc.json
   // Bài đọc của một ý: đủ tên, đủ đoạn. Câu có "doc" thì đoạn ghi trong ấy phải có thật, chữ trích trong ngoặc kép phải có trong bài
   const gon = (s) => s.toLowerCase().replace(/[^\p{L}\d]+/gu, ' ').trim();
+  // Bài dài chia nhiều phần: hai tới tám phần, nối nhau từ đoạn 1, phần nào cũng vừa một lượt đọc. Văn xuôi dài quá mà chưa chia thì nhắc
+  const demChu = (ds) => ds.join(' ').split(/\s+/).filter((x) => /[\p{L}\d]/u.test(x)).length;
+  function chiaPhan(b, noi) {
+    const so = b.doan.filter((d) => d && !d.chu).length, anh = b.doan.some((d) => d.anh);
+    if (!b.phan) { if (!anh && (b.tho ? so > 40 : demChu(b.doan) > 450)) nhac.push([[noi.split('/')[0]], `${noi}: bài đọc dài ${b.tho ? so + ' dòng' : demChu(b.doan) + ' chữ'}, nên chia phần`]); return; }
+    if (!Array.isArray(b.phan) || b.phan.length < 2 || b.phan.length > 8) return loi.add(`${noi}: "phan" của bài đọc phải có từ 2 đến 8 phần`);
+    b.phan.forEach((p, i) => { truong(p, ['ten', 'tu'], `${noi} bài đọc phần ${i + 1}`); if (!p.ten || p.ten.length > 40) loi.add(`${noi} bài đọc phần ${i + 1}: phải có tên, không quá 40 ký tự`); });
+    const tu = b.phan.map((p) => p.tu); if (tu[0] !== 1 || tu.some((t, i) => !Number.isInteger(t) || t > so || (i && t <= tu[i - 1]))) return loi.add(`${noi}: "tu" của các phần phải bắt đầu từ 1, tăng dần, không quá ${so}`);
+    if (!anh) cacPhan(b).forEach((p, i) => { const d = p.muc.map((k) => b.doan[k]).filter(Boolean), n = b.tho ? d.length : demChu(d), [it, nhieu] = b.tho ? [6, 28] : [90, 380]; if (n < it || n > nhieu) loi.add(`${noi} bài đọc phần ${i + 1}: có ${n} ${b.tho ? 'dòng' : 'chữ'}, nên từ ${it} đến ${nhieu}`); });
+  }
   function baiDoc(b, noi) {
     truong(b, TRUONG.bai, noi + ' bài đọc');
     if (!b.ten || !Array.isArray(b.doan) || !b.doan.filter(Boolean).length) return loi.add(`${noi}: bài đọc phải có "ten" và "doan"`);
     b.doan.forEach((d, i) => { if (!d.anh) return chuoi(d, `${noi} bài đọc đoạn ${i + 1}`); truong(d, ['anh', 'chu'], `${noi} bài đọc đoạn ${i + 1}`); d.anh.forEach(([t, x, y, x2, y2]) => { trangDung.add(t); if (!/^v[6-9]t[12]-\d{3}$/.test(t) || !(x >= 0 && x < x2 && x2 <= 100 && y >= 0 && y < y2 && y2 <= 100)) loi.add(`${noi} bài đọc đoạn ${i + 1}: mảnh trang sách ghi sai`); }); }); if (!b.tho && b.doan.includes('')) loi.add(`${noi}: chỉ thơ mới có dòng trống trong "doan"`);
+    chiaPhan(b, noi);
     (b.chu || []).forEach(([c]) => { if (!gon([b.ten, ...b.doan].join(' ')).includes(gon(c))) loi.add(`${noi}: chữ khó "${c}" không có trong bài đọc`); });
   }
   function soatDoc(c, bai, nq, tay) {
@@ -710,6 +722,7 @@ export function soat(chi = []) {
         cacCau(y.cau, noi, f.id, ma, y.bai);
         if (y.viet) soatVoNT(y.viet, (t) => loi.add(`${noi} viết vở ${t}`));
         if (y.viet) { phanViet(y.viet, noi + ' viết vở', f.lop === 9); if (!y.bai && y.viet.de.some((d) => d.doc === true)) loi.add(`${noi} viết vở: đề ghi "doc": true mà ý này không có bài đọc`);
+          y.viet.de.forEach((d, i) => { if (typeof d.doc === 'number' && !(y.bai && y.bai.phan && y.bai.phan[d.doc - 1])) loi.add(`${noi} viết vở đề ${i + 1}: "doc": ${d.doc} phải là số thứ tự một phần của bài đọc`); });
           (y.viet.theo || []).forEach((t) => { const [id, k] = t.split('/'), truoc = (id === f.id ? f : bai[id] || { y: [] }).y.find((x) => x.id === k); if (!truoc || !truoc.viet || truoc.viet.de.length !== y.viet.de.length || truoc.viet.de.some((d, i) => d.phe.length !== y.viet.de[i].phe.length)) loi.add(`${noi} viết vở: "theo" phải trỏ tới ý viết vở có cùng số đề, số phe: ${t}`); }); }
       }
       const khai = Object.entries(c.sach || {}).flatMap(([q, ds]) => ds.map((t) => `${q}-${String(t).padStart(3, '0')}`)).sort().join(), dung = [...trangDung].sort().join();

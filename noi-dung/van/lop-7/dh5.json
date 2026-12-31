@@ -12,7 +12,8 @@
         "Trên đường về, nắng đã lên. Tôi nghĩ mãi tới cái bàn học ở nhà, cái bàn không bao giờ biết chòng chành. Thế mà tối nào tôi cũng kêu chữ xấu là tại cái bàn."
       ], "chu": [["ghe","thuyền, tiếng gọi ở miền Nam"],["cây bẹo","cây sào treo hàng mẫu để khách nhìn từ xa"],["sánh","tràn ra ngoài vì bị lắc"],["chòng chành","nghiêng bên này, ngả bên kia"]] },
       "giang": [
-        {"xoa":true,"noi":"Hà đi biển về, khoe tấm bưu thiếp có bãi cát trắng tinh. Nam ngắm nghía một lúc rồi hỏi: cái này hiệu sách nào chẳng bán, cậu đi thật không đấy?","bang":"Nam: “Hiệu sách nào chẳng bán.\nCậu có **đi thật** không đấy?”","dang":"chao"},
+        { "mo": true, "noi": "Cô chào em! Hôm nay học bài Kí và tản văn. Đọc kí thì nhớ ba câu hỏi: đi đâu, thấy gì, nghĩ gì.", "dang": "chao" },
+        {"xoa":true,"noi":"Hà đi biển về, khoe tấm bưu thiếp có bãi cát trắng tinh. Nam ngắm nghía một lúc rồi hỏi: cái này hiệu sách nào chẳng bán, cậu đi thật không đấy?","bang":"Nam: “Hiệu sách nào chẳng bán.\nCậu có **đi thật** không đấy?”"},
         {"noi":"Theo em, Hà nên kể gì để Nam tin?","dang":"nghi","doan":true,"chon":["Kể chuyện chính mình gặp","Kể biển xanh, cát trắng"],"dap":["Ừ, chuyện chính mình gặp thì không bưu thiếp nào có.","Biển nào chẳng xanh, cát nào chẳng trắng. Phải kể cái mà chỉ người đi rồi mới biết cơ."]},
         {"xoa":true,"noi":"Hà bèn kể: tớ giẫm phải con sứa, chân đỏ rát, bà bán bánh canh chạy ra đắp cho nắm lá. Nam tin liền.","bang":"Hà: “Tớ giẫm phải con sứa.\nBà bán bánh canh đắp cho nắm lá.”"},
         {"xoa":true,"noi":"Văn cũng có kiểu kể như thế, gọi là kí. Người viết đi thật, gặp thật, rồi ghi lại.","bang":"**Kí:** ghi lại việc thật, người thật.\nNgười viết có mặt ở đó, thường xưng **tôi**"},
@@ -71,7 +72,8 @@
         "Hỡi các bà mua hàng! Chớ có thọc tay mân mê thức quà thần tiên ấy, hãy nhẹ nhàng mà nâng đỡ, chút chiu mà vuốt ve… Phải nên kính trọng cái lộc của Trời, cái khéo léo của người, và sự cố sức tiềm tàng và nhẫn nại của thần lúa."
       ], "chu": [["vừng sen","đám lá sen tròn trên hồ"],["thanh nhã","đẹp nhẹ nhàng, không loè loẹt"],["thảo mộc","cây cỏ"],["chút chiu","nâng niu từng tí"],["tiềm tàng","có sẵn bên trong mà chưa lộ ra"]] },
       "giang": [
-        {"xoa":true,"noi":"Ông nội pha trà mất mười lăm phút. Tráng ấm, thả trà, đợi, rót. Rồi ông nhấp đúng một ngụm bé xíu, nhắm mắt lại.","bang":"Mười lăm phút pha trà,\n**một ngụm** bé xíu","dang":"chao"},
+        { "mo": true, "noi": "Bài Kí và tản văn, phần hai, em đọc chậm thôi nhé. Mình xem tác giả ngắm cái gì, quý ở đâu.", "dang": "chao" },
+        {"xoa":true,"noi":"Ông nội pha trà mất mười lăm phút. Tráng ấm, thả trà, đợi, rót. Rồi ông nhấp đúng một ngụm bé xíu, nhắm mắt lại.","bang":"Mười lăm phút pha trà,\n**một ngụm** bé xíu"},
         {"noi":"Sao ông không mua chai trà đóng sẵn, tu một hơi cho nhanh nhỉ?","dang":"nghi","doan":true,"chon":["Vì ông thích chậm rãi","Vì ông tiết kiệm"],"dap":["Phải rồi. Với ông, cái chậm mới là cái ngon.","Tiết kiệm cũng tốt. Nhưng nhìn ông nhắm mắt kìa, ông đang thưởng thức đấy chứ."]},
         {"xoa":true,"noi":"Có một kiểu văn cũng nhâm nhi như thế, gọi là tản văn. Chẳng có chuyện gì li kì. Chỉ ngắm một điều nhỏ, rồi nói lòng mình.","bang":"**Tản văn:** ngắm một điều nhỏ trong đời,\nrồi nói **lòng mình** về nó"},
         {"xoa":true,"noi":"Đọc tản văn mà cứ hỏi rồi sao nữa thì chán ngay. Em đổi câu hỏi đi.","bang":"~~Rồi sao nữa?~~\n**Ngắm cái gì?**\n**Quý nó ở chỗ nào?**"},

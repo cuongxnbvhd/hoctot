@@ -182,6 +182,7 @@ button.nui-dang:active { background: var(--xanh-nhat); } .doi-nui { display: gri
 .khung-bang { display: grid; min-height: 0; padding: 11px; border: 3px solid var(--muc); border-radius: 22px; background: linear-gradient(#E3A55F, var(--go)); box-shadow: 0 6px 0 var(--muc); }
 .bang-viet { display: flex; flex-direction: column; gap: 22px; min-height: 0; padding: 26px 36px; border: 2.5px solid var(--go-dam); border-radius: 12px; background: var(--bang); color: var(--phan); font-size: 1.85em; line-height: 1.42; overflow-y: auto; }
 .bang-viet strong { color: var(--phan-vang); font-weight: 700; } .bang-viet .ct-trong { border-color: var(--phan-vang); color: var(--phan-vang); }
+.ten-bai { margin: auto 0; text-align: center; } .ten-bai strong { display: block; margin: .1em 0 .3em; font-size: 1.7em; line-height: 1.2; } .ten-bai p:first-child { font-size: .72em; opacity: .75; }
 .mau { transition: opacity .28s; } .mau.an { opacity: 0; }
 .hai-cot { display: grid; grid-template-columns: 1fr 1fr; gap: 24px; } .hai-cot > div + div { border-left: 2.5px dashed rgba(247, 251, 244, .4); padding-left: 24px; }
 .ben-duoi { display: grid; grid-template-columns: 92px minmax(0, 1fr); align-items: end; gap: 22px; }

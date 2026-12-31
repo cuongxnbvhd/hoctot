@@ -9,7 +9,8 @@
       "id": "a",
       "ten": "Dịch lời thành phương trình",
       "giang": [
-        { "dang": "chao", "noi": "Chào em! Có câu đố từ thời ông bà. Vừa gà vừa chó, bó lại cho tròn. Ba mươi sáu con, một trăm chân chẵn. Hỏi mấy gà, mấy chó?", "bang": "Gà và chó: 36 con, 100 chân", "cho": 4 },
+        { "mo": true, "noi": "Hôm nay học một bài rất có ích, tên là Giải toán bằng phương trình. Bước đầu: dịch lời văn thành phương trình.", "dang": "chao" },
+        { "noi": "Có câu đố từ thời ông bà. Vừa gà vừa chó, bó lại cho tròn. Ba mươi sáu con, một trăm chân chẵn. Hỏi mấy gà, mấy chó?", "bang": "Gà và chó: 36 con, 100 chân", "cho": 4 },
         { "noi": "Đoán mò thì lâu lắm. Nhưng giờ em đã có chữ x. Cái gì chưa biết thì đặt tên cho nó, rồi dịch từng câu thơ ra phép tính.", "bang": "Chưa biết thì **đặt tên là x**" },
         { "xoa": true, "noi": "Gọi số gà là x con. Vậy số chó là mấy? Cả đàn ba mươi sáu con, bớt đi số gà, còn ba mươi sáu trừ x.", "bang": "Gà: $x$ con. Chó: $36 - x$ con" },
         { "noi": "Gà hai chân, nên có hai x chân. Chó bốn chân, nên có bốn nhân với cả cụm ba mươi sáu trừ x.", "bang": "Chân gà: $2x$. Chân chó: $4(36 - x)$" },
@@ -43,7 +44,8 @@
       "id": "b",
       "ten": "Bài tuổi và bài mua bán",
       "giang": [
-        { "dang": "chao", "noi": "Chào em! Năm nay mẹ ba mươi sáu tuổi, Minh mười hai tuổi. Tuổi mẹ đang gấp ba tuổi Minh.", "cot": ["**Mẹ:** 36 tuổi", "**Minh:** 12 tuổi"] },
+        { "mo": true, "noi": "Em gặp bài tính tuổi bao giờ chưa? Bài Giải toán bằng phương trình, phần hai, nói về tuổi và mua bán.", "dang": "chao" },
+        { "noi": "Năm nay mẹ ba mươi sáu tuổi, Minh mười hai tuổi. Tuổi mẹ đang gấp ba tuổi Minh.", "cot": ["**Mẹ:** 36 tuổi", "**Minh:** 12 tuổi"] },
         { "noi": "Đố em, mấy năm nữa thì tuổi mẹ chỉ còn gấp đôi tuổi Minh?", "doan": true, "chon": ["Không bao giờ", "6 năm nữa", "12 năm nữa"], "dap": ["Nghe thì tưởng lúc nào cũng gấp ba. Nhưng mỗi năm cả hai đều thêm một tuổi, nên số lần gấp sẽ nhỏ dần. Để x tính cho mình nhé.", "Sáu năm nữa, mẹ bốn mươi hai, Minh mười tám. Chưa được gấp đôi đâu. Đoán thì lâu, để x tính cho mình nhé.", "Trúng rồi đấy! Nhưng gặp số khó hơn thì đoán mãi không ra. Mình để x tính cho quen tay nhé."] },
         { "xoa": true, "noi": "Bài tuổi nào thầy cũng ghi hai dòng: bây giờ, và sau x năm. Mỗi năm qua đi, ai cũng thêm một tuổi, chẳng ai đứng lại chờ ai.", "bang": "Bây giờ: mẹ $36$, Minh $12$\nSau $x$ năm: mẹ $36 + x$, Minh $12 + x$" },
         { "noi": "Lúc ấy tuổi mẹ gấp đôi tuổi Minh. Vậy lấy hai nhân với tuổi Minh, thì bằng tuổi mẹ. Nhớ đeo ngoặc cho cả cụm tuổi của Minh.", "bang": "$~36 + x = 2(12 + x)$" },
@@ -77,7 +79,8 @@
       "id": "c",
       "ten": "Bài chuyển động",
       "giang": [
-        { "dang": "chao", "noi": "Chào em! Sáng nay Nam đi bộ tới trường mà quên hộp bút. Mười phút sau chị mới phát hiện, vội đạp xe đuổi theo. Bao lâu thì chị đuổi kịp?", "cot": ["**Nam:** 60 mét mỗi phút, đi trước 10 phút", "**Chị:** 180 mét mỗi phút"] },
+        { "mo": true, "noi": "Chào em! Mình học nốt phần ba của bài Giải toán bằng phương trình: những bài chuyển động.", "dang": "chao" },
+        { "noi": "Sáng nay Nam đi bộ tới trường mà quên hộp bút. Mười phút sau chị mới phát hiện, vội đạp xe đuổi theo. Bao lâu thì chị đuổi kịp?", "cot": ["**Nam:** 60 mét mỗi phút, đi trước 10 phút", "**Chị:** 180 mét mỗi phút"] },
         { "noi": "Bài nào có đi lại, thầy cũng viết sẵn một dòng ở góc giấy nháp: quãng đường bằng vận tốc nhân thời gian.", "bang": "**Quãng đường = vận tốc · thời gian**" },
         { "xoa": true, "noi": "Gọi thời gian chị đạp xe là x phút. Nam đi trước mười phút. Vậy lúc chị đuổi kịp, Nam đã đi được bao nhiêu phút?", "bang": "Chị đi: $x$ phút. Nam đi: ?", "cho": 4 },
         { "noi": "x cộng mười phút, vì Nam đi lâu hơn chị. Nhân với vận tốc của từng người, là ra quãng đường của từng người.", "bang": "Nam: $60(x + 10)$ mét\nChị: $180x$ mét" },

@@ -4,7 +4,8 @@
     {
       "id": "a", "ten": "Nhiều người, mỗi người một tí",
       "giang": [
-        {"xoa":true,"noi":"Cổng chợ sáng nào cũng kẹt. Cô bán rau bày lấn ra một gang. Chú xe ôm đợi khách một tí. Bác mua hàng dừng xe một phút. Thế là cả trăm người đứng im.","bang":"lấn **một gang**\nđợi **một tí**\ndừng **một phút**\n→ kẹt cứng cả trăm người","dang":"chao"},
+        { "mo": true, "noi": "Hôm nay cô trò mình ra ngoài phố. Bài về chuyện xã hội, phần một: nhiều người, mỗi người một tí.", "dang": "chao" },
+        {"xoa":true,"noi":"Cổng chợ sáng nào cũng kẹt. Cô bán rau bày lấn ra một gang. Chú xe ôm đợi khách một tí. Bác mua hàng dừng xe một phút. Thế là cả trăm người đứng im.","bang":"lấn **một gang**\nđợi **một tí**\ndừng **một phút**\n→ kẹt cứng cả trăm người"},
         {"xoa":true,"noi":"Hỏi ai, người ấy cũng bảo: tôi có làm gì đâu. Đúng thật, chẳng ai làm gì to tát. Nhưng nhiều cái tí cộng lại thì thành cái cổng chợ kẹt.","bang":"“tôi có làm gì đâu”\ntí + tí + tí = **kẹt cứng**"},
         {"xoa":true,"noi":"Chuyện của cả xã hội thường như vậy: nhiều người góp vào, mỗi người một tí. Viết mà đổ hết cho một người thì chưa đúng.","bang":"chuyện xã hội = **nhiều người góp vào**"},
         {"xoa":true,"noi":"Cho nên ở câu Vì đâu, em hỏi: những ai có phần trong chuyện này? Ở câu Sửa thế nào, em hỏi: mỗi người ấy bớt được phần nào?","bang":"Vì đâu → **những ai** có phần?\nSửa thế nào → mỗi người ấy **bớt phần nào**?"},
@@ -60,7 +61,8 @@
     {
       "id": "b", "ten": "Canh giờ cho cả bài",
       "giang": [
-        {"xoa":true,"noi":"Hiệp một, đội Nam chạy như bay, dẫn hai bàn. Hiệp hai, cả đội thở không ra hơi, đứng nhìn đội bạn gỡ ba bàn. Thua ngược.","bang":"hiệp một: chạy hết sức, **2 – 0**\nhiệp hai: hết hơi, **2 – 3**","dang":"chao"},
+        { "mo": true, "noi": "Học tiếp Bài về chuyện xã hội em nhé. Phần hai: canh giờ cho cả bài, kẻo hết giờ mà chưa xong.", "dang": "chao" },
+        {"xoa":true,"noi":"Hiệp một, đội Nam chạy như bay, dẫn hai bàn. Hiệp hai, cả đội thở không ra hơi, đứng nhìn đội bạn gỡ ba bàn. Thua ngược.","bang":"hiệp một: chạy hết sức, **2 – 0**\nhiệp hai: hết hơi, **2 – 3**"},
         {"xoa":true,"noi":"Làm bài cũng có hiệp một, hiệp hai. Nhiều bạn trau chuốt mở bài cả mười lăm phút, tới giải pháp thì trống đánh. Mà giải pháp nhiều điểm nhất.","bang":"mở bài: 15 phút\ngiải pháp (**1 điểm**): trống đánh mất rồi!"},
         {"xoa":true,"noi":"Bài thi vào lớp mười, em có chừng năm mươi phút cho bài này. Bài kiểm tra học kì thì ngắn hơn, chừng bốn mươi phút.","bang":"thi vào 10: chừng **50 phút**\nkiểm tra học kì: chừng **40 phút**"},
         {"xoa":true,"noi":"Cô chia năm mươi phút ra ba khúc. Khúc đầu để nghĩ, khúc giữa để viết, khúc cuối để soát.","bang":"**8 phút**: gạch đề, nháp bảy dòng\n**37 phút**: viết\n**5 phút**: soát","cho":6},
@@ -138,7 +140,8 @@
     {
       "id": "c", "ten": "Từ 400 lên 600 chữ",
       "giang": [
-        {"xoa":true,"noi":"Hội trại, lớp Hà dựng lều cho mười người. Tới nơi thì có mười lăm. Nam bèn kéo căng tấm bạt ra cho rộng. Kéo một hồi, bạt toạc một đường.","bang":"lều 10 người → cần 15\nkéo căng tấm bạt → **toạc!**","dang":"chao"},
+        { "mo": true, "noi": "Phần cuối của Bài về chuyện xã hội đây em: từ bốn trăm lên sáu trăm chữ thì thêm vào đâu?", "dang": "chao" },
+        {"xoa":true,"noi":"Hội trại, lớp Hà dựng lều cho mười người. Tới nơi thì có mười lăm. Nam bèn kéo căng tấm bạt ra cho rộng. Kéo một hồi, bạt toạc một đường.","bang":"lều 10 người → cần 15\nkéo căng tấm bạt → **toạc!**"},
         {"xoa":true,"noi":"Hà không kéo. Hà xin thêm một tấm bạt với hai cây cọc, nối vào bên cạnh. Lều rộng thêm mà chỗ nào cũng kín.","bang":"thêm **một tấm bạt**, thêm **hai cây cọc**\n→ rộng mà vẫn kín"},
         {"xoa":true,"noi":"Có đề bảo viết khoảng sáu trăm chữ. Từ bốn trăm lên sáu trăm cũng thế: đừng kéo câu cũ cho dài ra, hãy thêm cọc mới.","bang":"400 → 600 chữ\nkéo câu cho dài ✗\n**thêm ý mới** ✓"},
         {"xoa":true,"noi":"Thêm cọc ở đâu? Có ba chỗ đáng thêm nhất.","bang":"1. **Vì đâu**: thêm lí do nằm sâu\n2. **Hại gì**: thêm một bằng chứng khác loại\n3. **Giải pháp**: thêm một người làm nữa","cho":6},

@@ -57,7 +57,7 @@ const DIEM = /\(([^();$]+);([^();$]+)\)/;                                       
 const TRUONG = {
   chang: ['id', 'ten', 'lop', 'sgk', 'mo_ta', 'y'], y: ['id', 'ten', 'giang', 'ghi_nho', 'cau', 'viet', 'bai'], bai: ['ten', 'tg', 'nguon', 'tho', 'doan', 'phan', 'chu'],
   viet: ['theo', 'ghep', 'hoi', 'khung', 'goi_y', 'soat', 'hai_bai', 'uu_tien', 'muc', 'de'], bai_dai: ['toan', 'dem', 'theo', 'hoi', 'chon', 'mau_doc', 'phan', 'soat', 'uu_tien', 'muc', 'de'], phan: ['ten', 'y', 'nhap', 'khung', 'goi_y'], khung: ['ten', 'viec', 'dau'], muc: ['ten', 'diem', 'dat', 'nua', 'chua', 'khen', 'sua', 'sua_ngan'], yeu: ['diem', 'bai', 'vi'], de: ['hoi', 'doc', 'cau', 'cham', 'yeu', 'phan', 'phe', 'pt', 'dk'], phe: ['ten', 'mau', 'li', 'thua'], li: ['c', 'manh', 'thua', 'cach'], hai_bai: ['hoi', 'chung', 'that', 'khen', 'nhac'],
-  nhip: ['noi', 'bang', 'cot', 'hinh', 'xoa', 'dang', 'cho', 'nghiem', 'chon', 'doan', 'dap', 'dung', 'khen', 'khen_lai', 'sua', 'toi_gian', 'tieng', 'tieng_dap', 'tieng_khen', 'tieng_khen_lai', 'tieng_sua', 'tu', 'nghe', 'giau', 'noi_theo', 'dk'],
+  nhip: ['mo', 'noi', 'bang', 'cot', 'hinh', 'xoa', 'dang', 'cho', 'nghiem', 'chon', 'doan', 'dap', 'dung', 'khen', 'khen_lai', 'sua', 'toi_gian', 'tieng', 'tieng_dap', 'tieng_khen', 'tieng_khen_lai', 'tieng_sua', 'tu', 'nghe', 'giau', 'noi_theo', 'dk'],
   cau: ['id', 'dang', 'muc', 'khac', 'de', 'hinh', 'goi_y', 'giai', 'tham', 'voi', 'pt', 'hoi', 'nghiem', 'ham', 'qua', 'so_hinh', 'doc', 'nghe', 'dk', 'gt', 'cuc', 'tap'],
   chon: ['dung', 'nhieu', 'bang', 'loa'], 'go-chu': ['cau_go', 'goc', 'dap', 'vi'], 'dien-khung': ['khung', 'doan', 'dap'], dien: ['dap', 'kieu', 'toi_gian', 'truoc', 'don_vi', 'nhan'], 'dung-sai': ['cac_y'], 'sap-xep': ['buoc'], ghep: ['cap'], 'tim-loi': ['dong', 'sai', 'sua', 'vi', 'khong_kiem', 'trong_cau'], 'ghep-cau': ['manh', 'thua', 'cach', 'goc', 'san', 'cuoi'],
 };
@@ -629,7 +629,7 @@ export function soat(chi = []) {
   }
 
   doc1('moc-nui.json');
-  const maChang = new Set();
+  const maChang = new Set(), loiChao = new Map();
   const tieng = { co: 0, thieu: {} };
   for (const mon of doc1('mon.json') || []) {
     const am = mon.giong && existsSync(nd(`am-thanh/${mon.id}.json`)) ? doc1(`am-thanh/${mon.id}.json`).loi : {};
@@ -653,6 +653,11 @@ export function soat(chi = []) {
         maY.add(y.id); truong(y, TRUONG.y, noi);
         const thieu = ['giang', 'ghi_nho', 'cau'].filter((k) => !Array.isArray(y[k]) || !y[k].length);
         if (thieu.length) { loi.add(`${noi}: thiếu ${thieu.join(', ')}`); continue; }
+        // Nhịp đầu là lời chào nói tên bài; số phần nói ra phải đúng thứ tự ý, câu nào cũng chỉ dùng một lần, bài sau đó không chào lại
+        const chao = y.giang[0], soPhan = /phần (một|hai|ba|bốn|năm)(?!\p{L}| mấy)/iu.exec(chao.noi || '');
+        if (!chao.mo || Object.keys(chao).some((k) => !['mo', 'noi', 'dang', 'tieng'].includes(k)) || y.giang.slice(1).some((n) => n.mo || /^Chào em/.test(n.noi))) loi.add(`${noi}: nhịp đầu, và chỉ nhịp đầu, là lời chào {"mo": true, "noi": "..."}`);
+        if (soPhan && soPhan[1].toLowerCase() !== ['một', 'hai', 'ba', 'bốn', 'năm'][f.y.indexOf(y)]) loi.add(`${noi}: lời chào nói "${soPhan[0]}" mà đây là phần thứ ${f.y.indexOf(y) + 1}`);
+        if (loiChao.has(chao.noi)) loi.add(`${noi}: lời chào trùng với ${loiChao.get(chao.noi)}`); loiChao.set(chao.noi, noi);
         const daBang = soatBang(y.giang.map((n, i) => ({ n, o: `${noi} giảng nhịp ${i + 1}` })), (t) => xem.push([f.id, t]), (t) => loi.add(t));
         const bangBpt = soatBangBpt(y.giang.map((n, i) => ({ n, o: `${noi} giảng nhịp ${i + 1}` })), (t) => xem.push([f.id, t]), (t) => loi.add(t)); bangBpt.xong.forEach((n) => daBang.add(n));
         soatBangLG(y.giang.map((n, i) => ({ n, o: `${noi} giảng nhịp ${i + 1}` })), (t) => xem.push([f.id, t]), (t) => loi.add(t)).forEach((n) => daBang.add(n));
@@ -701,7 +706,7 @@ export function soat(chi = []) {
           if (n.tieng && !existsSync(nd(n.tieng))) loi.add(`${o}: không có file tiếng ${n.tieng}`);
         });
         const coTu = tuCuaY(y).length > 0, chuan = (k, t) => k || nhac.push([[f.id], `${noi}: ${t}`]), soDang = new Set(y.cau.map((q) => q.dang)).size;
-        chuan(y.giang.length >= 10 && y.giang.length <= 14, `${y.giang.length} nhịp giảng, nên từ 10 đến 14`);
+        chuan(y.giang.length >= 11 && y.giang.length <= 15, `${y.giang.length - 1} nhịp giảng, nên từ 10 đến 14`);
         chuan(y.giang.some((n) => n.cho), 'chưa có chỗ nào dừng cho em nghĩ ("cho")');
         chuan(y.giang.some((n) => n.chon && !n.doan), 'chưa có câu hỏi giữa giờ để em tự làm');
         chuan(coTu ? y.cau.length >= 4 && y.cau.length <= 6 : y.cau.length >= 7 && y.cau.length <= 9, `${y.cau.length} câu, nên từ ${coTu ? '4 đến 6' : '7 đến 9'}`);

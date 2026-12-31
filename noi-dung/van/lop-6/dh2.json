@@ -13,7 +13,8 @@
         "Từ đó, hồ có tên là Hồ Gươm, còn gọi là hồ Hoàn Kiếm."
       ], "chu": [["Thuận Thiên","thuận theo ý trời"],["nạm","gắn vào cho đẹp"],["hoàn","trả lại"]] },
       "giang": [
-        {"xoa":true,"noi":"Ông ngoại Nam kể: hồi bé ông bơi qua sông nhanh tới mức cá phải nhảy lên xem. Cả nhà cười ầm. Mà Nam cứ đòi ông kể lại.","bang":"Ông: “Ông bơi nhanh tới mức\ncá phải nhảy lên xem!”","dang":"chao"},
+        { "mo": true, "noi": "Em có thích nghe chuyện ngày xửa ngày xưa không? Bài Truyền thuyết, cổ tích, phần một: chi tiết thần kì để làm gì?", "dang": "chao" },
+        {"xoa":true,"noi":"Ông ngoại Nam kể: hồi bé ông bơi qua sông nhanh tới mức cá phải nhảy lên xem. Cả nhà cười ầm. Mà Nam cứ đòi ông kể lại.","bang":"Ông: “Ông bơi nhanh tới mức\ncá phải nhảy lên xem!”"},
         {"noi":"Cá nào lại đi xem người bơi. Theo em, sao ông không nói luôn là ông bơi nhanh?","dang":"nghi","doan":true,"chon":["Nói thế cho nhớ","Ông thích nói dối"],"dap":["Đúng vậy. Có con cá nhảy lên xem, cả nhà nhớ chuyện ấy mãi.","Ông có lừa ai đâu, cả nhà biết thừa mà. Ông thêm con cá vào để mọi người nhớ mãi."]},
         {"xoa":true,"noi":"Truyện xưa cũng thích kể như thế. Em nhớ Thánh Gióng chứ? Trong này có mấy điều không thể có thật.","bang":"Lên ba chưa biết nói.\nNghe tin có giặc, bỗng **cất tiếng nói**.\nĂn mấy cũng không no, **vươn vai thành tráng sĩ**.","cho":6,"dang":"nghi"},
         {"xoa":true,"noi":"Những điều ấy gọi là chi tiết thần kì, có sách gọi là kì ảo. Tức là chuyện lạ lùng, ngoài đời không có.","bang":"**Chi tiết thần kì** (kì ảo):\nchuyện lạ, ngoài đời không thể có"},
@@ -74,7 +75,8 @@
         "Ra tới đảo, anh ta nhồi vàng đầy túi, còn giắt kín cả người. Bay về giữa biển, chim đuối sức, nghiêng cánh. Người anh cùng túi vàng rơi xuống nước sâu."
       ], "chu": [["gang","từ đầu ngón cái tới đầu ngón giữa khi xoè tay, chừng hai mươi xăng ti mét"],["gia tài","của cải cha mẹ để lại"]] },
       "giang": [
-        {"xoa":true,"noi":"Tối nào bà cũng kể chuyện cho Hà nghe. Nghe tới chuyện thứ mười, Hà ngồi bật dậy: sao người tốt cứ thắng mãi thế hả bà?","bang":"Hà: “Sao người tốt cứ thắng mãi thế, bà?”","dang":"chao"},
+        { "mo": true, "noi": "Đằng sau chuyện kể, người xưa gửi gắm điều gì? Mình tìm trong phần hai của bài Truyền thuyết, cổ tích.", "dang": "chao" },
+        {"xoa":true,"noi":"Tối nào bà cũng kể chuyện cho Hà nghe. Nghe tới chuyện thứ mười, Hà ngồi bật dậy: sao người tốt cứ thắng mãi thế hả bà?","bang":"Hà: “Sao người tốt cứ thắng mãi thế, bà?”"},
         {"noi":"Theo em, ngoài đời người tốt có phải lúc nào cũng thắng không?","dang":"nghi","doan":true,"chon":["Có chứ","Không phải lúc nào cũng thế"],"dap":["Cô cũng ước như em. Nhưng ngày xưa người nghèo hay bị chèn ép lắm.","Đúng đấy, buồn vậy đó. Ngày xưa người nghèo hay bị chèn ép lắm."]},
         {"xoa":true,"noi":"Ngoài đời chưa được, nên họ kể thành chuyện cho được. Truyện cổ tích là chỗ người xưa cất giấc mơ của mình.","bang":"**Truyện cổ tích:** ngày xửa ngày xưa, ở làng nọ…\nlà nơi người xưa **cất giấc mơ**"},
         {"xoa":true,"noi":"Muốn tìm giấc mơ ấy, em hỏi hai câu thật dễ. Ai được thưởng? Ai bị phạt?","bang":"**Ai được thưởng?**\n**Ai bị phạt?**"},

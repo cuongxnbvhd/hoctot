@@ -9,7 +9,8 @@
       "id": "a",
       "ten": "Hàm số bậc nhất là gì?",
       "giang": [
-        { "dang": "chao", "noi": "Chào em! Tối qua mất điện, Hà thắp một cây nến cao hai mươi xăng ti mét. Cứ mỗi giờ, nến cháy ngắn đi ba xăng ti mét.", "bang": "Lúc đầu cao 20 cm\nMỗi giờ ngắn đi 3 cm" },
+        { "mo": true, "noi": "Tên bài hôm nay là Hàm số bậc nhất. Phần một, thầy chỉ em nhận ra nó ngay từ cái nhìn đầu.", "dang": "chao" },
+        { "noi": "Tối qua mất điện, Hà thắp một cây nến cao hai mươi xăng ti mét. Cứ mỗi giờ, nến cháy ngắn đi ba xăng ti mét.", "bang": "Lúc đầu cao 20 cm\nMỗi giờ ngắn đi 3 cm" },
         { "noi": "Em đoán xem, sau hai giờ thì nến còn cao bao nhiêu?", "doan": true, "chon": ["17 cm", "14 cm", "6 cm"], "dap": ["Mười bảy là mới cháy một giờ thôi. Mình kẻ bảng theo dõi cây nến nhé.", "Nhẩm nhanh quá! Mình kẻ bảng theo dõi cây nến nhé.", "Sáu là phần đã cháy mất rồi. Thầy hỏi phần còn lại cơ. Mình kẻ bảng theo dõi nhé."] },
         { "xoa": true, "noi": "Mỗi giờ trôi qua lại bớt đi ba. Em nhìn hàng dưới xem, nó giảm đều đặn từng bậc như cầu thang ấy.", "hinh": { "loai": "bang", "hang": [["Số giờ $x$", "0", "1", "2", "3"], ["Cao $y$ (cm)", "20", "17", "14", "11"]], "luat": "20 - 3x" }, "cho": 3 },
         { "noi": "Sau x giờ, nến cháy mất ba x. Vậy phần còn lại là hai mươi trừ ba x.", "bang": "$~y = 20 - 3x$, hay $~y = -3x + 20$" },
@@ -43,7 +44,8 @@
       "id": "b",
       "ten": "Vẽ đường thẳng bằng hai điểm",
       "giang": [
-        { "dang": "chao", "noi": "Chào em! Bác thợ muốn xây một bức tường thật thẳng. Bác đóng cọc xuống đất, rồi căng một sợi dây theo cọc.", "bang": "Căng dây xây tường" },
+        { "mo": true, "noi": "Chào em! Có thước kẻ ở đó không? Bài Hàm số bậc nhất, phần hai: vẽ đồ thị của nó sao cho nhanh mà vẫn đúng.", "dang": "chao" },
+        { "noi": "Bác thợ muốn xây một bức tường thật thẳng. Bác đóng cọc xuống đất, rồi căng một sợi dây theo cọc.", "bang": "Căng dây xây tường" },
         { "noi": "Theo em, bác cần đóng ít nhất mấy cái cọc?", "doan": true, "chon": ["1 cọc", "2 cọc", "10 cọc"], "dap": ["Một cọc thì sợi dây quay vòng quanh, biết đi hướng nào. Nhớ chuyện này nhé, lát nữa mình dùng.", "Phải rồi, hai cọc là sợi dây hết đường chạy. Nhớ chuyện này nhé, lát nữa mình dùng.", "Mười cọc thì chắc lắm, nhưng bác thợ mỏi tay mất. Có cách ít hơn đấy, lát nữa mình dùng."] },
         { "xoa": true, "noi": "Giờ mình tính vài điểm trên đồ thị của hàm số bậc nhất này nhé.", "bang": "$~y = 2x - 1$", "hinh": { "loai": "bang", "hang": [["$x$", "-1", "0", "1", "2"], ["$y$", "-3", "-1", "1", "3"]], "luat": "2x - 1" } },
         { "xoa": true, "noi": "Thầy chấm cả bốn điểm lên. Em nheo mắt nhìn xem, chúng xếp hàng thế nào?", "hinh": { "loai": "toado", "x": [-3, 4], "y": [-3, 4], "diem": [{ "x": "-1", "y": "-3" }, { "x": "0", "y": "-1" }, { "x": "1", "y": "1" }, { "x": "2", "y": "3" }] }, "cho": 4 },

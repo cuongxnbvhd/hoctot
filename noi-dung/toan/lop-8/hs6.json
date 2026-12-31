@@ -9,7 +9,8 @@
       "id": "a",
       "ten": "Hàm số là gì?",
       "giang": [
-        { "dang": "chao", "noi": "Chào em! Thầy có một cái máy lạ. Em bỏ vào một số, máy kêu lạch cạch, rồi nhả ra một số khác. Thầy thử mấy lần, ghi lại đây.", "hinh": { "loai": "bang", "hang": [["Bỏ vào", "1", "2", "5"], ["Nhả ra", "3", "5", "11"]], "luat": "2x + 1" } },
+        { "mo": true, "noi": "Chào em! Bài hôm nay là Hàm số và toạ độ. Mở đầu bằng câu ai cũng hỏi: hàm số là gì?", "dang": "chao" },
+        { "noi": "Thầy có một cái máy lạ. Em bỏ vào một số, máy kêu lạch cạch, rồi nhả ra một số khác. Thầy thử mấy lần, ghi lại đây.", "hinh": { "loai": "bang", "hang": [["Bỏ vào", "1", "2", "5"], ["Nhả ra", "3", "5", "11"]], "luat": "2x + 1" } },
         { "noi": "Em thử đoán xem, nếu bỏ vào số mười thì máy nhả ra số mấy?", "doan": true, "chon": ["$16$", "$21$", "$30$"], "dap": ["Năm ra mười một là hơn sáu, nên em cộng sáu, phải không? Nhưng một ra ba thì chỉ hơn hai thôi. Mình soi tiếp nhé.", "Ồ, em đọc được bụng cái máy rồi! Mình nói rõ quy luật ra nhé.", "Một ra ba, nên em nhân ba, phải không? Nhưng hai lại ra năm cơ, đâu phải sáu. Mình soi tiếp nhé."] },
         { "noi": "Bí mật đây: máy lấy số em bỏ vào, nhân hai, rồi cộng một. Mười nhân hai là hai mươi, thêm một, ra hai mươi mốt.", "bang": "Máy làm: $~y = 2x + 1$" },
         { "xoa": true, "noi": "Cái máy ấy, trong toán gọi là hàm số. Mỗi giá trị của x, chỉ cho ra đúng một giá trị của y. Khi đó, y là hàm số của x, còn x là biến số.", "bang": "Mỗi $x$ cho **đúng một** $y$: $y$ là **hàm số** của $x$" },
@@ -42,7 +43,8 @@
       "id": "b",
       "ten": "Mặt phẳng toạ độ",
       "giang": [
-        { "dang": "chao", "noi": "Chào em! Nam đi xem phim, vé ghi: dãy ba, ghế năm. Đèn tắt tối om, Nam mò vào dãy năm, rồi ngồi xuống ghế ba.", "bang": "Vé: dãy 3, ghế 5\nNam ngồi: dãy 5, ghế 3" },
+        { "mo": true, "noi": "Mở quyển vở ô li ra nhé! Bài Hàm số và toạ độ, phần hai, mình làm quen với mặt phẳng toạ độ.", "dang": "chao" },
+        { "noi": "Nam đi xem phim, vé ghi: dãy ba, ghế năm. Đèn tắt tối om, Nam mò vào dãy năm, rồi ngồi xuống ghế ba.", "bang": "Vé: dãy 3, ghế 5\nNam ngồi: dãy 5, ghế 3" },
         { "noi": "Theo em, Nam ngồi đúng chỗ của mình chưa?", "doan": true, "chon": ["Đúng rồi", "Sai chỗ rồi"], "dap": ["Đúng là vẫn ba với năm, nhưng đảo thứ tự rồi. Lát nữa thế nào cũng có người tới đòi ghế cho xem!", "Phải rồi! Cũng ba với năm mà đảo thứ tự thì thành ghế của người khác mất rồi."] },
         { "xoa": true, "noi": "Muốn chỉ đúng một chỗ, cần hai số, theo đúng thứ tự. Trên giấy cũng vậy. Thầy đặt hai trục số vuông góc với nhau, một ngang, một đứng.", "hinh": { "loai": "toado", "x": [-4, 4], "y": [-3, 3] } },
         { "noi": "Trục nằm ngang là trục hoành, ghi chữ x. Trục đứng là trục tung, ghi chữ y. Hai trục gặp nhau ở gốc toạ độ O.", "bang": "Ngang: **trục hoành** $Ox$. Đứng: **trục tung** $Oy$" },
@@ -78,7 +80,8 @@
       "id": "c",
       "ten": "Đồ thị của hàm số",
       "giang": [
-        { "dang": "chao", "noi": "Chào em! Hà trồng một cây đậu, ngày nào cũng lấy thước ra đo. Bốn ngày, Hà ghi được cái bảng này.", "hinh": { "loai": "bang", "hang": [["Ngày thứ", "1", "2", "3", "4"], ["Cao (cm)", "1", "2", "5", "6"]] } },
+        { "mo": true, "noi": "Em ơi, phần ba của bài Hàm số và toạ độ đây rồi. Hôm nay mình biến các con số thành hình: đồ thị hàm số.", "dang": "chao" },
+        { "noi": "Hà trồng một cây đậu, ngày nào cũng lấy thước ra đo. Bốn ngày, Hà ghi được cái bảng này.", "hinh": { "loai": "bang", "hang": [["Ngày thứ", "1", "2", "3", "4"], ["Cao (cm)", "1", "2", "5", "6"]] } },
         { "noi": "Em nhìn bảng, đoán xem cây lớn vọt nhất vào khoảng nào?", "doan": true, "chon": ["Từ ngày 1 đến ngày 2", "Từ ngày 2 đến ngày 3", "Từ ngày 3 đến ngày 4"], "dap": ["Khoảng ấy cây mới nhích lên một xăng ti mét thôi. Để thầy vẽ ra, em sẽ thấy ngay.", "Mắt em nhanh thật! Nhưng nếu bảng có một trăm cột thì sao? Để thầy vẽ ra cho dễ thấy.", "Lúc ấy cây cao nhất, nhưng chưa phải lớn nhanh nhất. Để thầy vẽ ra, em sẽ thấy ngay."] },
         { "xoa": true, "noi": "Mỗi cột trong bảng có hai số. Mà hai số thì chính là toạ độ của một điểm! Ngày làm hoành độ, chiều cao làm tung độ. Thầy chấm bốn điểm lên nhé.", "hinh": { "loai": "toado", "x": [0, 5], "y": [0, 7], "diem": [{ "x": "1", "y": "1" }, { "x": "2", "y": "2" }, { "x": "3", "y": "5" }, { "x": "4", "y": "6" }] }, "cho": 3 },
         { "dang": "mung", "noi": "Thấy ngay, từ ngày hai sang ngày ba, cây nhảy vọt lên! Hình gồm các điểm này gọi là đồ thị của hàm số. Nó kể chuyện bằng tranh.", "bang": "**Đồ thị:** tập hợp các điểm $(x; f(x))$" },

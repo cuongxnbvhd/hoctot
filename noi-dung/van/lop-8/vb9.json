@@ -9,11 +9,11 @@
       "id": "a",
       "ten": "Đọc đề và chia giờ",
       "giang": [
+        { "mo": true, "noi": "Sắp tới đỉnh núi rồi em! Bài hôm nay là Làm trọn một đề. Phần một: đọc đề và chia giờ.", "dang": "chao" },
         {
           "xoa": true,
           "noi": "Mẹ dặn Nam: mua một chai nước mắm nhỏ nhé. Nam chạy ù đi, xách về một can nước tương to đùng. Nam chỉ nghe được mỗi chữ nước.",
-          "bang": "Mẹ dặn: “một chai **nước mắm nhỏ**”\nNam mua: một can **nước tương to**",
-          "dang": "chao"
+          "bang": "Mẹ dặn: “một chai **nước mắm nhỏ**”\nNam mua: một can **nước tương to**"
         },
         {
           "xoa": true,
@@ -405,11 +405,11 @@
       "id": "b",
       "ten": "Năm phút soát bài",
       "giang": [
+        { "mo": true, "noi": "Còn năm phút cuối, em làm gì? Bài Làm trọn một đề, phần hai: để dành năm phút ấy mà soát bài.", "dang": "chao" },
         {
           "xoa": true,
           "noi": "Nam nộp bài đầu tiên, đi ra oai lắm. Hôm trả bài, Nam tái mặt. Câu cuối viết: em rất yêu bà ngoại, dù bà rất hay cắn.",
-          "bang": "Nam viết: “…dù bà rất hay **cắn**.”\nNam định viết: “…dù bà rất hay **cằn nhằn**.”",
-          "dang": "chao"
+          "bang": "Nam viết: “…dù bà rất hay **cắn**.”\nNam định viết: “…dù bà rất hay **cằn nhằn**.”"
         },
         {
           "xoa": true,

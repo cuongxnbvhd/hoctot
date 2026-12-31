@@ -9,7 +9,8 @@
       "id": "a",
       "ten": "Đọc phần trăm trên hình tròn",
       "giang": [
-        { "dang": "chao", "noi": "Chào em! Hà tò mò xem thùng rác nhà mình có những gì. Cân thử suốt một tháng, Hà vẽ ra được cái hình tròn này.", "hinh": { "loai": "quat", "ten": ["Thức ăn thừa", "Nhựa", "Giấy", "Loại khác"], "so": ["50", "25", "15", "10"], "cao": 200 } },
+        { "mo": true, "noi": "Chào em nhé! Hôm nay mình học bài Biểu đồ hình quạt tròn. Phần một: đọc phần trăm trên hình tròn.", "dang": "chao" },
+        { "noi": "Hà tò mò xem thùng rác nhà mình có những gì. Cân thử suốt một tháng, Hà vẽ ra được cái hình tròn này.", "hinh": { "loai": "quat", "ten": ["Thức ăn thừa", "Nhựa", "Giấy", "Loại khác"], "so": ["50", "25", "15", "10"], "cao": 200 } },
         { "noi": "Khoan đọc số đã. Chỉ nhìn hình thôi, em đoán loại rác nào nhiều nhất?", "doan": true, "chon": ["Thức ăn thừa", "Đồ nhựa"], "dap": ["Nhìn trúng phóc! Miếng màu cam to nhất, chiếm hẳn nửa hình tròn.", "Nhựa cũng nhiều đấy, nhưng em nhìn miếng màu cam xem, nó chiếm hẳn nửa hình tròn."] },
         { "noi": "Cả hình tròn là toàn bộ số rác, tức là một trăm phần trăm. Mỗi miếng là một loại rác. Miếng càng to thì loại ấy càng nhiều." },
         { "noi": "Mỗi miếng xoè ra như cái quạt, nên hình này có tên là biểu đồ hình quạt tròn. Muốn biết miếng nào là gì thì nhìn màu ở chú thích." },
@@ -40,7 +41,8 @@
       "id": "b",
       "ten": "Từ số liệu ra hình quạt",
       "giang": [
-        { "dang": "chao", "noi": "Chào em! Minh hỏi bốn mươi bạn trong khối xem lúc rảnh thích làm gì nhất. Giờ Minh muốn vẽ một hình tròn thật đẹp lên báo tường.", "hinh": { "loai": "bang", "hang": [["Sở thích", "Đọc truyện", "Nghe nhạc", "Vẽ tranh"], ["Số bạn", "20", "12", "8"]] } },
+        { "mo": true, "noi": "Lần trước em đọc hình quạt, lần này em tự làm ra nó. Bài Biểu đồ hình quạt tròn, phần hai.", "dang": "chao" },
+        { "noi": "Minh hỏi bốn mươi bạn trong khối xem lúc rảnh thích làm gì nhất. Giờ Minh muốn vẽ một hình tròn thật đẹp lên báo tường.", "hinh": { "loai": "bang", "hang": [["Sở thích", "Đọc truyện", "Nghe nhạc", "Vẽ tranh"], ["Số bạn", "20", "12", "8"]] } },
         { "noi": "Theo em, miếng đọc truyện phải vẽ to chừng nào?", "doan": true, "chon": ["Nửa hình tròn", "Một phần tư"], "dap": ["Chuẩn đấy! Hai mươi bạn là một nửa của bốn mươi. Nhưng hai miếng kia thì khó đoán hơn.", "To hơn thế một chút. Hai mươi bạn là một nửa của bốn mươi rồi. Mình cùng tính cho chắc nhé."] },
         { "noi": "Bước một, đổi ra phần trăm: lấy số bạn chia cho tổng số bạn. Đọc truyện là hai mươi phần bốn mươi, tức năm mươi phần trăm.", "bang": "Đọc truyện: $20/40 = 50%$" },
         { "noi": "Còn nghe nhạc, mười hai bạn trong bốn mươi bạn. Em tính ra phần trăm thử xem.", "cho": 6 },

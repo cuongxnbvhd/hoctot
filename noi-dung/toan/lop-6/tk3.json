@@ -9,7 +9,8 @@
       "id": "a",
       "ten": "Kết quả có thể và sự kiện",
       "giang": [
-        { "dang": "chao", "noi": "Chào em! Nam với Hà chỉ còn đúng một cái bánh rán. Thế là oẳn tù tì! Nam xoè tay ra thì có thể ra những gì nào?", "bang": "Oẳn tù tì, ra cái gì?" },
+        { "mo": true, "noi": "Hôm nay học mà chơi thôi em! Bài Trò chơi và xác suất, phần một: kết quả có thể, và sự kiện.", "dang": "chao" },
+        { "noi": "Nam với Hà chỉ còn đúng một cái bánh rán. Thế là oẳn tù tì! Nam xoè tay ra thì có thể ra những gì nào?", "bang": "Oẳn tù tì, ra cái gì?" },
         { "noi": "Kéo, búa, hoặc bao. Trước khi ra tay thì chưa ai biết, nhưng chắc chắn là một trong ba thứ ấy. Đó gọi là các kết quả có thể.", "bang": "**Kết quả có thể**: kéo, búa, bao" },
         { "xoa": true, "noi": "Đổi sang gieo xúc xắc nhé. Gieo một lần, em liệt kê hết các kết quả có thể xem được mấy cái?", "hinh": { "loai": "vat", "kieu": "xucxac", "ds": ["1", "2", "3", "4", "5", "6"] }, "cho": 4 },
         { "noi": "Sáu mặt nên có sáu kết quả: một chấm, hai chấm, cho tới sáu chấm. Kể đủ hết, không sót cái nào.", "bang": "Có 6 kết quả có thể" },
@@ -42,7 +43,8 @@
       "id": "b",
       "ten": "Xác suất thực nghiệm",
       "giang": [
-        { "dang": "chao", "noi": "Chào em! Nam nhặt được một cái nắp chai, tung lên rồi đố Hà: nó rơi ngửa hay sấp? Mà nắp chai thì đâu có cân như đồng xu.", "bang": "Nắp chai rơi ngửa hay sấp?" },
+        { "mo": true, "noi": "Thầy chào em! Bài Trò chơi và xác suất, phần hai: thử thật, đếm thật, rồi tính xác suất thực nghiệm.", "dang": "chao" },
+        { "noi": "Nam nhặt được một cái nắp chai, tung lên rồi đố Hà: nó rơi ngửa hay sấp? Mà nắp chai thì đâu có cân như đồng xu.", "bang": "Nắp chai rơi ngửa hay sấp?" },
         { "noi": "Theo em, nắp chai hay rơi kiểu nào hơn?", "doan": true, "chon": ["Ngửa", "Sấp", "Như nhau"], "dap": ["Có thể lắm! Nhưng đoán thì chưa chắc. Cách hay nhất là tung thử thật nhiều lần.", "Cũng có lí! Muốn biết chắc hơn thì mình phải tung thử thật nhiều lần.", "Nghe công bằng đấy, mà nắp chai một bên phẳng, một bên lõm. Mình tung thử xem sao nhé."] },
         { "xoa": true, "noi": "Nam ngồi tung đủ năm mươi lần, mỗi lần gạch một vạch. Kết quả đây: ba mươi lần ngửa, hai mươi lần sấp.", "hinh": { "loai": "bang", "hang": [["Kết quả", "Ngửa", "Sấp"], ["Số lần", "30", "20"]] } },
         { "noi": "Tung năm mươi lần thì ngửa ba mươi lần. Muốn nói gọn lại bằng một phân số thì viết thế nào nhỉ?", "cho": 4 },

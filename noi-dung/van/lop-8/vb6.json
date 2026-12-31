@@ -28,11 +28,11 @@
         ]
       },
       "giang": [
+        { "mo": true, "noi": "Hôm nay mình tập Viết về một truyện. Phần một: phân tích một nhân vật em đã gặp.", "dang": "chao" },
         {
           "xoa": true,
           "noi": "Nam xin mẹ cho Bách về nhà chơi. Mẹ hỏi: bạn ấy là người thế nào? Nam bảo: bạn ấy tốt lắm! Mẹ hỏi tiếp: tốt thế nào?",
-          "bang": "Nam: “Bạn ấy **tốt lắm**!”\nMẹ: “Tốt **thế nào**?”",
-          "dang": "chao"
+          "bang": "Nam: “Bạn ấy **tốt lắm**!”\nMẹ: “Tốt **thế nào**?”"
         },
         {
           "xoa": true,
@@ -609,11 +609,11 @@
         "chu": [["nép","đứng sát vào cho khỏi ướt"],["hiên","chỗ có mái che ở trước cửa nhà"]]
       },
       "giang": [
+        { "mo": true, "noi": "Một nhân vật thì em viết được rồi. Bài Viết về một truyện, phần hai: mình phân tích cả truyện.", "dang": "chao" },
         {
           "xoa": true,
           "noi": "Bà hỏi: phim hôm qua hay không con? Hay ạ. Hay chỗ nào? Dạ… hay từ đầu tới cuối ạ. Thế là bà chẳng biết có nên xem hay không.",
-          "bang": "Bà: “Hay **chỗ nào**?”\nNam: “Dạ… hay từ đầu tới cuối ạ.”",
-          "dang": "chao"
+          "bang": "Bà: “Hay **chỗ nào**?”\nNam: “Dạ… hay từ đầu tới cuối ạ.”"
         },
         {
           "xoa": true,

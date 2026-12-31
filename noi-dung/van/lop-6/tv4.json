@@ -4,7 +4,8 @@
     {
       "id": "a", "ten": "Nở một từ thành một cụm",
       "giang": [
-        { "noi": "Mẹ nhắn Nam ra chợ mua con cá. Nam hớn hở xách về một túi nước, bên trong có con cá vàng đang bơi.", "bang": "Mẹ nhắn: \"Mua cho mẹ **con cá**.\"", "dang": "chao" },
+        { "mo": true, "noi": "Hôm nay học bài Cụm từ và trạng ngữ em nhé. Phần một: cho một từ nở ra thành cả một cụm.", "dang": "chao" },
+        { "noi": "Mẹ nhắn Nam ra chợ mua con cá. Nam hớn hở xách về một túi nước, bên trong có con cá vàng đang bơi.", "bang": "Mẹ nhắn: \"Mua cho mẹ **con cá**.\"" },
         { "noi": "Theo em, tại Nam hay tại tin nhắn?", "dang": "nghi", "doan": true, "chon": ["Tại tin nhắn thiếu chữ", "Tại Nam"], "dap": ["Cô cũng nghĩ thế. Cá thì có cả trăm loại. Thiếu mấy chữ là cá kho thành cá cảnh ngay.", "Nam nghe được chắc oan lắm. Mẹ bảo mua cá, Nam mua đúng cá rồi còn gì. Tại chữ cá rộng quá."] },
         { "xoa": true, "noi": "Giá mẹ nhắn là một con cá chép thật tươi, thì Nam hết đường nhầm. Từ một chữ, cô nở nó ra thành cả một cụm từ.", "bang": "~~con cá~~\n**một con cá chép thật tươi**" },
         { "xoa": true, "noi": "Em nhìn nhé. Phần chính đứng giữa, như cái thân cây. Đằng trước nói bao nhiêu, đằng sau nói con ấy ra sao.", "hinh": { "loai": "cau", "manh": [["một", "phần trước"], ["con cá chép", "phần chính"], ["thật tươi", "phần sau"]] } },
@@ -120,7 +121,8 @@
     {
       "id": "b", "ten": "Trạng ngữ: lúc nào, ở đâu",
       "giang": [
-        { "noi": "Nam nhắn cả nhóm: đá bóng nhé! Chiều hôm ấy, một bạn ra sân trường, một bạn ra bãi cỏ. Còn Nam thì đang ngủ ở nhà.", "bang": "Nam: \"Đá bóng nhé!\"", "dang": "chao" },
+        { "mo": true, "noi": "Bài Cụm từ và trạng ngữ, phần hai, có một thứ rất hay bị quên: trạng ngữ, cho biết lúc nào, ở đâu.", "dang": "chao" },
+        { "noi": "Nam nhắn cả nhóm: đá bóng nhé! Chiều hôm ấy, một bạn ra sân trường, một bạn ra bãi cỏ. Còn Nam thì đang ngủ ở nhà.", "bang": "Nam: \"Đá bóng nhé!\"" },
         { "noi": "Tin nhắn của Nam thiếu gì nhỉ?", "dang": "nghi", "doan": true, "chon": ["Thiếu lúc nào, ở đâu", "Thiếu tên người đá"], "dap": ["Đúng hai thứ ấy. Thiếu chúng là cả nhóm mỗi người một ngả.", "Cả nhóm thì ai cũng biết nhau rồi. Lạc nhau là vì chẳng ai biết mấy giờ, ở đâu."] },
         { "xoa": true, "noi": "Nam sửa lại: chiều mai, ở sân trường, bọn mình đá bóng nhé. Thêm có mấy chữ mà chẳng ai lạc nữa.", "bang": "**Chiều mai, ở sân trường,** bọn mình đá bóng nhé!" },
         { "xoa": true, "noi": "Phần thêm vào để nói lúc nào, ở đâu, vì sao, để làm gì cho cả câu, gọi là trạng ngữ.", "bang": "**Trạng ngữ** trả lời:\nlúc nào? ở đâu?\nvì sao? để làm gì?" },

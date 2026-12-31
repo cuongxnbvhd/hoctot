@@ -3,7 +3,8 @@
   "y": [
     { "id": "a", "ten": "Từ và âm: vẽ ngôi nhà tương lai",
       "giang": [
-        { "noi": "Chào em! Cô giáo bảo vẽ ngôi nhà em sẽ ở sau này. Cả lớp cắm cúi tô, riêng Minh vẽ cái nhà có cánh quạt trên nóc. Nhà gì thế nhỉ?", "bang": "🏠 ✏️\n**Our houses in the future**\nnhà của mình trong tương lai", "dang": "chao" },
+        { "mo": true, "noi": "Bài hôm nay có cái tên là Ngày mai. Phần một: từ mới về chỗ ở, đồ dùng, và chỗ đọc to trong từ hai tiếng.", "dang": "chao" },
+        { "noi": "Cô giáo bảo vẽ ngôi nhà em sẽ ở sau này. Cả lớp cắm cúi tô, riêng Minh vẽ cái nhà có cánh quạt trên nóc. Nhà gì thế nhỉ?", "bang": "🏠 ✏️\n**Our houses in the future**\nnhà của mình trong tương lai" },
         { "xoa": true, "noi": "Việc đầu tiên là chọn chỗ. Lan chọn một căn nhà nhỏ ở quê, bên ngoài có sân rộng cho gà chạy.", "noi_theo": 4, "tu": [{ "c": "location", "am": "/ləʊˈkeɪʃn/", "n": "vị trí", "vd": "This is a good **location** for a shop." }, { "c": "cottage", "am": "/ˈkɒtɪdʒ/", "n": "nhà nhỏ ở quê", "tranh": "🏡", "vd": "My grandparents live in a small **cottage**." }, { "c": "outside", "am": "/ˌaʊtˈsaɪd/", "n": "bên ngoài", "vd": "The children are playing **outside**." }] },
         { "xoa": true, "noi": "Nam thì đòi ở dưới biển, mở cửa sổ là thấy cá. Hà còn đòi xa hơn: treo nhà lơ lửng giữa các vì sao.", "noi_theo": 3, "tu": [{ "c": "ocean", "am": "/ˈəʊʃn/", "n": "đại dương", "tranh": "🌊", "vd": "There are many big fish in the **ocean**." }, { "c": "space", "am": "/speɪs/", "n": "vũ trụ", "tranh": "🚀", "vd": "Look! That man is walking in **space**." }] },
         { "xoa": true, "noi": "Trong nhà phải có đồ điện chứ. Có máy rửa bát này, rồi thứ gì cũng không dây cho khỏi vấp.", "noi_theo": 4, "tu": [{ "c": "appliance", "am": "/əˈplaɪəns/", "n": "đồ điện trong nhà", "tranh": "🔌", "vd": "This **appliance** can cook rice for you." }, { "c": "dishwasher", "am": "/ˈdɪʃwɒʃə/", "n": "máy rửa bát", "tranh": "🍽️", "vd": "The **dishwasher** can wash all our cups." }, { "c": "wireless", "am": "/ˈwaɪələs/", "n": "không dây", "tranh": "📶", "vd": "This **wireless** mouse works with my computer." }] },
@@ -36,7 +37,8 @@
       ] },
     { "id": "b", "ten": "Will: chiếc vé đi tương lai",
       "giang": [
-        { "noi": "Chào em! Cô giáo phát cho mỗi bạn một phong bì. Viết thư cho chính mình mười năm sau, rồi dán lại, cất đi. Hà cắn bút nghĩ mãi.", "bang": "✉️ ⏳", "dang": "chao" },
+        { "mo": true, "noi": "Lên tàu thì phải có vé, nói chuyện mai sau cũng thế. Bài Ngày mai, phần hai: chữ [will], chiếc vé đi tương lai.", "dang": "chao" },
+        { "noi": "Cô giáo phát cho mỗi bạn một phong bì. Viết thư cho chính mình mười năm sau, rồi dán lại, cất đi. Hà cắn bút nghĩ mãi.", "bang": "✉️ ⏳" },
         { "xoa": true, "noi": "Hà viết được hai câu mở đầu. Một câu tả bây giờ, một câu tả sau này. Em nghe xem chỗ động từ khác nhau thế nào.", "nghe": ["I **live** in the city now.", "I **will live** in a cottage in the future."], "bang": "**in the future** (trong tương lai)", "cho": 4, "dang": "nghi" },
         { "noi": "Chữ [will] mới chen vào kia báo cho mình tin gì?", "doan": true, "chon": ["Chuyện chưa tới", "Chuyện đã xong"], "dang": "nghi", "dap": ["Đúng thế! Mười năm nữa cơ mà, đã xảy ra đâu.", "Đã xong thì động từ phải mặc áo cũ chứ. Em nhìn mấy chữ cuối câu dưới xem."] },
         { "xoa": true, "noi": "[Will] nghĩa là sẽ, và nó cũng là một chữ trợ giúp. Vậy thì ai cũng như ai, còn động từ đứng sau để nguyên.", "bang": "I, you, he, she, it, we, they\n+ **will** + động từ để nguyên" },
@@ -82,7 +84,8 @@
       ] },
     { "id": "c", "ten": "Might: đồng xu đang xoay",
       "giang": [
-        { "noi": "Chào em! Mai lớp Nam đi chơi xa. Tối nay Nam ôm cả cái ô lẫn cái mũ ngồi trước ti vi, chờ nghe tin thời tiết.", "bang": "📺 🌦️ ☂️ 🧢", "dang": "chao" },
+        { "mo": true, "noi": "Chuyện ngày mai, có khi mình chưa chắc. Bài Ngày mai, phần ba: chữ [might], như đồng xu còn đang xoay.", "dang": "chao" },
+        { "noi": "Mai lớp Nam đi chơi xa. Tối nay Nam ôm cả cái ô lẫn cái mũ ngồi trước ti vi, chờ nghe tin thời tiết.", "bang": "📺 🌦️ ☂️ 🧢" },
         { "xoa": true, "noi": "Ti vi nói câu trên. Bác hàng xóm ngó trời, gãi đầu, nói câu dưới. Em nghe xem ai chắc chắn hơn.", "nghe": ["It **will** rain tomorrow.", "It **might** rain tomorrow."], "cho": 4, "dang": "nghi" },
         { "noi": "Em nghĩ ai chắc chắn hơn?", "doan": true, "chon": ["Bác hàng xóm", "Ti vi"], "dang": "nghi", "dap": ["Bác vừa nói vừa gãi đầu mà em. Chữ của bác nghĩa là có thể, có khi thôi.", "Đúng vậy! Ti vi bảo sẽ mưa. Bác hàng xóm chỉ dám nói là có thể mưa."] },
         { "xoa": true, "noi": "Cả hai cùng nói chuyện ngày mai. Khác nhau ở chỗ mình tin chắc tới đâu.", "cot": ["🎫 **will**\nsẽ\nmình tin chắc", "🪙 **might**\ncó thể, có khi\nmình chưa chắc"] },

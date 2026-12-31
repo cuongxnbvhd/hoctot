@@ -5,7 +5,8 @@
       "id": "a", "ten": "Tìm chữ đắt",
       "bai": {"ten":"Sông Lấp","tg":"Trần Tế Xương","tho":true,"doan":["Sông kia rày đã nên đồng,","Chỗ làm nhà cửa, chỗ trồng ngô khoai.","Vẳng nghe tiếng ếch bên tai,","Giật mình còn tưởng tiếng ai gọi đò."],"chu":[["rày","nay, bây giờ"],["vẳng nghe","nghe thấy từ xa đưa tới, không rõ"],["gọi đò","gọi người lái đò chở qua sông"]]},
       "giang": [
-        {"xoa":true,"noi":"Bà nấu nồi chè. Nam nếm rồi hỏi: sao hôm nay ngon thế hả bà? Bà cười, chỉ vào mấy lát gừng bé xíu nổi trên mặt.","bang":"nồi chè đậu\n+ **mấy lát gừng** bé xíu","dang":"chao"},
+        { "mo": true, "noi": "Hôm nay cô dạy em Phân tích bốn dòng thơ. Việc đầu tiên là tìm chữ đắt.", "dang": "chao" },
+        {"xoa":true,"noi":"Bà nấu nồi chè. Nam nếm rồi hỏi: sao hôm nay ngon thế hả bà? Bà cười, chỉ vào mấy lát gừng bé xíu nổi trên mặt.","bang":"nồi chè đậu\n+ **mấy lát gừng** bé xíu"},
         {"xoa":true,"noi":"Bỏ mấy lát gừng ra, chỉ còn lại nước đường. Bốn dòng thơ cũng có lát gừng của nó. Người ta gọi đấy là chữ đắt.","bang":"bỏ gừng → còn nước đường\nbỏ **chữ đắt** → câu thơ nhạt đi"},
         {"xoa":true,"noi":"Đề thi hay bảo: viết đoạn văn phân tích bốn dòng thơ. Phân tích ở đây là chỉ ra lát gừng, rồi nói nó làm nồi chè ngon ra sao.","bang":"“Viết đoạn văn khoảng 200 chữ, **phân tích** bốn dòng thơ sau …”"},
         {"xoa":true,"noi":"Em đọc hai dòng này. Chữ nào làm em thấy cơn mưa giống như một người?","bang":"“Mưa rón rén qua sân\nVì bà vừa chợp mắt.”","cho":6,"dang":"nghi"},
@@ -61,7 +62,8 @@
     {
       "id": "b", "ten": "Dựng thành đoạn",
       "giang": [
-        {"xoa":true,"noi":"Nam đổ cả hộp mảnh ghép ra bàn, đếm đủ không thiếu mảnh nào, rồi khoe: anh có con tàu rồi. Bé Na nhìn mãi: tàu đâu hả anh?","bang":"120 mảnh, **đủ hết**\n– Tàu đâu hả anh?","dang":"chao"},
+        { "mo": true, "noi": "Có chữ đắt trong tay rồi. Bài Phân tích bốn dòng thơ, phần hai: mình dựng thành đoạn.", "dang": "chao" },
+        {"xoa":true,"noi":"Nam đổ cả hộp mảnh ghép ra bàn, đếm đủ không thiếu mảnh nào, rồi khoe: anh có con tàu rồi. Bé Na nhìn mãi: tàu đâu hả anh?","bang":"120 mảnh, **đủ hết**\n– Tàu đâu hả anh?"},
         {"xoa":true,"noi":"Tìm được hai chữ đắt là em có đủ mảnh rồi. Nhưng để rời ra thì chưa thành đoạn văn. Giờ mình ráp lại.","bang":"hai chữ đắt = đủ **mảnh**\nráp lại → **đoạn văn**"},
         {"xoa":true,"noi":"Bản vẽ thì em có sẵn từ lớp bảy: Tên, Chọn, Thấy, Nhớ, Kết. Đoạn hai trăm chữ chỉ thêm một lần Chọn, Thấy nữa.","bang":"**Tên**\n**Chọn – Thấy** 1\n**Chọn – Thấy** 2\n**Nhớ**\n**Kết**"},
         {"xoa":true,"noi":"Cô ráp mẫu với bốn dòng lục bát này. Em đọc xem, trong nhà ai chưa ngủ?","bang":"“Võng đưa kẽo kẹt trưa hè\nBà ru khe khẽ, lắng nghe tiếng gà\nQuạt nan ru ngủ cả nhà\nRiêng tay bà thức, gió qua từng giờ.”\n(Trưa hè)","cho":8},

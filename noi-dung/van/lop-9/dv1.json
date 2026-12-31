@@ -5,7 +5,8 @@
       "id": "a", "ten": "Thể thơ, từ ngữ: chỉ đúng chỗ",
       "bai": {"ten":"Nồi cơm ủ","nguon":"Thơ viết riêng cho app","tho":true,"doan":["Đèn đã thắp mà ghế còn để trống","Nồi cơm chờ mẹ ủ giữa chăn bông","Ngoài ngõ vắng, tiếng xe nào lăn bánh","Là em nghe cả mái bếp ngóng trông.","","Bố về muộn, vai áo còn vương bụi","Vị mồ hôi mằn mặn lẫn mùi sơn","Mẹ mở chăn, hơi cơm bay lên mắt","Cả nhà cười, gian bếp chợt rộng hơn.","","Bát canh nóng chia đều trong gió bấc","Miếng cá ngon cứ gắp chuyền vòng quanh","Em chợt hiểu: ấm không vì bếp lửa","Ấm vì người biết đợi bước chân mình."],"chu":[["ủ","bọc kín cho giữ nóng"],["gió bấc","gió lạnh thổi từ phía bắc về mùa đông"]]},
       "giang": [
-        {"xoa":true,"noi":"Chào em lên lớp chín! Tan học, Nam ra lấy xe. Chú giữ xe hỏi: xe cháu là xe nào? Nam đáp: dạ, xe đạp ạ. Chú nhìn quanh, cả bãi toàn xe đạp.","bang":"– Xe cháu là xe nào?\n– Dạ, **xe đạp** ạ.","dang":"chao"},
+        { "mo": true, "noi": "Chào em, mình bắt đầu Văn lớp chín nhé. Bài đầu tiên là Câu trả lời ngắn. Đề hỏi thể thơ, từ ngữ thì chỉ cho đúng chỗ.", "dang": "chao" },
+        {"xoa":true,"noi":"Tan học, Nam ra lấy xe. Chú giữ xe hỏi: xe cháu là xe nào? Nam đáp: dạ, xe đạp ạ. Chú nhìn quanh, cả bãi toàn xe đạp.","bang":"– Xe cháu là xe nào?\n– Dạ, **xe đạp** ạ."},
         {"xoa":true,"noi":"Chú hỏi thêm: có dấu hiệu gì không? Nam reo lên: chuông xe cháu hình con vịt! Thế là tìm ra ngay. Đề thi lớp chín cũng hỏi em y như chú giữ xe.","bang":"Đề thi: “**Chỉ ra một dấu hiệu** để nhận biết thể thơ.”"},
         {"xoa":true,"noi":"Câu này dễ nhất đề, được nửa điểm. Nhưng câu trả lời phải có đủ hai phần: tên thể thơ, và dấu hiệu nào cho em biết như thế.","bang":"**Tên** thể thơ\n+ **dấu hiệu** nhìn thấy trong bài"},
         {"xoa":true,"noi":"Nhớ bài lớp bảy không em? Muốn gọi tên, mình đếm tiếng trong từng dòng. Em gõ ngón tay xuống bàn, đếm thử hai dòng này nhé.","bang":"Sáng nay trời trở gió\nLá chạy khắp sân nhà","cho":5,"dang":"nghi"},
@@ -65,7 +66,8 @@
       "id": "b", "ten": "Phép tu từ: tên, chữ, tác dụng",
       "bai": {"ten":"Đòn gánh của bà","nguon":"Thơ viết riêng cho app","tho":true,"doan":["Đòn gánh cong như trăng","Gánh cả mùa rau muống","Một đầu là nắng sớm","Một đầu là sương đêm.","","Chợ xa, đường đá sỏi","Đòn gánh thở cùng bà","Kẽo kẹt, rồi kẽo kẹt","Hát ru con đường xa.","","Nay bà không đi chợ","Đòn gánh dựa góc nhà","Vẫn cong về một phía","Như còn nhớ vai bà."],"chu":[["đòn gánh","thanh tre hoặc gỗ đặt lên vai để gánh đồ ở hai đầu"]]},
       "giang": [
-        {"xoa":true,"noi":"Bà đau họng, nhờ Nam đi mua thuốc. Nam hỏi cô bán hàng: thuốc này có tác dụng gì ạ? Cô bán hàng đáp gọn: tác dụng là rất tốt! Nam ngẩn ra.","bang":"– Thuốc này có **tác dụng** gì ạ?\n– Tác dụng là… rất tốt!","dang":"chao"},
+        { "mo": true, "noi": "Mình học tiếp bài Câu trả lời ngắn. Phần hai, hỏi phép tu từ thì đáp đủ ba thứ: tên, chữ, tác dụng.", "dang": "chao" },
+        {"xoa":true,"noi":"Bà đau họng, nhờ Nam đi mua thuốc. Nam hỏi cô bán hàng: thuốc này có tác dụng gì ạ? Cô bán hàng đáp gọn: tác dụng là rất tốt! Nam ngẩn ra.","bang":"– Thuốc này có **tác dụng** gì ạ?\n– Tác dụng là… rất tốt!"},
         {"xoa":true,"noi":"Tốt cho họng, hay tốt cho cái chân? Thế mà khi đề hỏi tác dụng của phép tu từ, nhiều bạn cũng trả lời y như cô bán thuốc.","bang":"“Phép nhân hoá làm câu thơ **hay hơn, sinh động hơn**.”\nHay hơn là hay chỗ nào?"},
         {"xoa":true,"noi":"Câu này đáng một điểm, gần như đề nào cũng có. Ba người bạn cũ Tên, Chọn, Thấy vẫn ở đây, chỉ khác là Chọn giờ lo một việc: chép chữ trong bài.","bang":"**Tên**: phép tu từ gì\n**Chọn**: chữ nào trong bài\n**Thấy**: nhờ chữ ấy, em thấy gì"},
         {"xoa":true,"noi":"Mình thử với hai dòng này. Em tìm xem có gì đang làm việc của người nhé.","bang":"“Con đường làng ngủ trưa\nDuỗi chân ra bờ ruộng.”","cho":5,"dang":"nghi"},
@@ -136,7 +138,8 @@
       "id": "c", "ten": "Dòng thơ này muốn nói gì",
       "bai": {"ten":"Hạt thóc giống","nguon":"Thơ viết riêng cho app","tho":true,"doan":["Ông giữ lại nắm thóc cuối mùa","không phải vì nhà còn thừa gạo","Năm lụt, cả nhà ăn cháo loãng","bao thóc giống vẫn treo trên xà.","","Có lần tôi hỏi: sao không nấu?","Ông cười, chỉ ra cánh đồng bùn:","Ăn hôm nay thì no một bữa","giữ lại là giữ cả mùa sau.","","Bây giờ tôi ra đi, xa lắm","ngăn kéo có mấy hạt thóc vàng","Những ngày muốn buông tay bỏ cuộc","tôi mở ra, nghe tiếng mùa màng."],"chu":[["thóc giống","thóc tốt để dành lại, mùa sau đem gieo"],["xà","thanh gỗ ngang đỡ mái nhà"]]},
       "giang": [
-        {"xoa":true,"noi":"Bố Nam đi làm công trình ở xa. Tối nào bố cũng gọi về, hỏi đúng một câu: hôm nay nhà mình ăn gì? Nam thắc mắc: bố đói hả mẹ?","bang":"“Hôm nay nhà mình ăn gì?”","dang":"chao"},
+        { "mo": true, "noi": "Bài Câu trả lời ngắn còn phần ba em ạ: đọc một dòng thơ, nói xem nó muốn gửi điều gì.", "dang": "chao" },
+        {"xoa":true,"noi":"Bố Nam đi làm công trình ở xa. Tối nào bố cũng gọi về, hỏi đúng một câu: hôm nay nhà mình ăn gì? Nam thắc mắc: bố đói hả mẹ?","bang":"“Hôm nay nhà mình ăn gì?”"},
         {"xoa":true,"noi":"Bố đâu có đói. Bố hỏi bữa cơm, mà trong lòng bố muốn nói điều khác. Em đoán thử xem là điều gì.","bang":"“Hôm nay nhà mình ăn gì?”\nBố muốn nói …?","cho":5,"dang":"nghi"},
         {"xoa":true,"noi":"Bố nhớ nhà, bố thèm được ngồi vào mâm cơm ấy. Thơ cũng hay nói như bố: nói một việc nhỏ xíu, mà gửi một điều rất lớn.","bang":"Lời nói ra: chuyện bữa cơm\nĐiều muốn gửi: **bố nhớ nhà**"},
         {"xoa":true,"noi":"Đề thi hỏi việc này bằng nhiều cách, nghe tưởng khác nhau. Em đừng ngại, việc phải làm chỉ có một thôi.","bang":"“**Em hiểu** hai dòng thơ thế nào?”\n“Nêu **ý nghĩa** của hình ảnh …”\n“Dòng thơ **gợi** cho em điều gì?”"},

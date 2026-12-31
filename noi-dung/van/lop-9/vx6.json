@@ -5,7 +5,8 @@
       "id": "a", "ten": "Mưa rơi trong lòng khách",
       "bai": {"ten":"Tiếng đàn mưa","tg":"Bích Khê","tho":true,"doan":["Mưa hoa rụng, mưa hoa xuân rụng.","Mưa xuống lầu, mưa xuống thềm lan;","Mưa rơi ngoài nẻo dặm ngàn,","Nước non rả rích giọng đàn mưa xuân.","","Lầu mưa xuống, thềm lan mưa xuống,","Cùng nước non mưa rụng hoa xuân.","Mưa rơi ngoài nội trên ngàn,","Nghe trong ý khách giọt đàn mưa rơi.","","Đầm mưa xuống, nẻo đồi mưa xuống.","Bóng dương tà… rụng bóng tà dương;","Hoa xuân rơi với bóng dương.","Mưa trong ý khách mưa cùng nước non.","","Rơi hoa hết mưa còn rả rích,","Càng mưa rơi càng tịch bóng dương","Bóng dương với khách tha hương","Mưa trong ý khách muôn hàng lệ rơi."],"chu":[["thềm lan","thềm nhà có trồng hoa lan"],["dặm ngàn","đường xa, rừng xa"],["nội","cánh đồng"],["ngàn","rừng"],["ý khách","lòng của người khách xa nhà"],["Bóng dương","ánh mặt trời"],["tà","ngả về chiều"],["tịch","lặn mất, lặng đi"],["tha hương","sống xa quê"]]},
       "giang": [
-        {"xoa":true,"noi":"Mưa rơi trên mái tôn. Lộp độp vài tiếng, rồi rào rào, rồi đều đều như có ai đang đánh trống ở trên đầu mình.","bang":"lộp độp … rào rào …\nmái tôn thành **cái trống**","dang":"chao"},
+        { "mo": true, "noi": "Tên bài hôm nay nghe đã thấy buồn em ạ: Tiếng đàn mưa. Phần một: mưa rơi trong lòng khách.", "dang": "chao" },
+        {"xoa":true,"noi":"Mưa rơi trên mái tôn. Lộp độp vài tiếng, rồi rào rào, rồi đều đều như có ai đang đánh trống ở trên đầu mình.","bang":"lộp độp … rào rào …\nmái tôn thành **cái trống**"},
         {"xoa":true,"noi":"Em nằm nghe thì thích, dễ ngủ. Còn anh Hai trọ học xa nhà, đêm nghe mưa y như thế lại thấy nhớ nhà quay quắt. Lạ chưa?","bang":"Cùng một tiếng mưa:\nem **buồn ngủ**, anh Hai **nhớ nhà**","cho":4,"dang":"nghi"},
         {"xoa":true,"noi":"Tiếng mưa thì vẫn thế, chỉ lòng người nghe là khác. Nhà thơ Bích Khê cũng nghe mưa, mà nghe ra tiếng đàn.","bang":"**Tiếng đàn mưa**\nBích Khê (1916 – 1946)"},
         {"xoa":true,"noi":"Bài có bốn khổ, khổ nào cũng bảy, bảy, sáu, tám. Đố em biết thể thơ gì? Đúng rồi, bạn cũ hôm trước đấy.","bang":"7, 7, 6, 8 → **song thất lục bát**\nba dòng cuối bài: 7, 6, 8"},
@@ -65,7 +66,8 @@
     {
       "id": "b", "ten": "Thanh bằng êm, vần vang xa",
       "giang": [
-        {"xoa":true,"noi":"Về ăn cơm đi con ơi! Tiếng mẹ gọi kéo dài, êm như ru. Em ở mãi cuối ngõ cũng nghe thấy.","bang":"“Về ăn cơm đi con ơi!”","dang":"chao"},
+        { "mo": true, "noi": "Bài Tiếng đàn mưa, phần hai, mình nghe nhạc trong thơ: thanh bằng êm, vần vang xa.", "dang": "chao" },
+        {"xoa":true,"noi":"Về ăn cơm đi con ơi! Tiếng mẹ gọi kéo dài, êm như ru. Em ở mãi cuối ngõ cũng nghe thấy.","bang":"“Về ăn cơm đi con ơi!”"},
         {"xoa":true,"noi":"Gọi ba lần chưa thấy về, mẹ đổi giọng: xuống bếp lấy bát! Nhắc mãi! Nghe thôi đã biết mẹ sắp giận rồi.","bang":"“Xuống bếp lấy bát! Nhắc mãi!”","cho":4,"dang":"nghi"},
         {"xoa":true,"noi":"Cái gì làm hai câu nghe khác nhau thế? Em nhìn vào dấu thanh. Câu trước toàn không dấu với dấu huyền.","bang":"Về ăn cơm đi con ơi\n→ không dấu, dấu huyền = **thanh bằng**: êm, dài"},
         {"xoa":true,"noi":"Câu sau thì toàn dấu sắc với dấu ngã. Tiếng nào cũng bật lên, ngắn, gắt.","bang":"Xuống bếp lấy bát, nhắc mãi\n→ sắc, ngã, cả hỏi và nặng = **thanh trắc**: ngắn, gắt"},

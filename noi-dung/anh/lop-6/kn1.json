@@ -3,7 +3,8 @@
   "y": [
     { "id": "a", "ten": "Đọc câu hỏi, đoán, nghe hai lượt",
       "giang": [
-        { "noi": "Chào em! Loa phường kêu rè rè, đọc một tràng. Bà đang rửa bát, chạy ra thì loa đã im. Nam lo quá, bà cười: cứ đứng đấy, loa đọc hai lần cơ mà!", "bang": "📢 lần một … 📢 lần hai", "dang": "chao" },
+        { "mo": true, "noi": "Cô chào em! Núi này mình luyện nghe, đọc, viết. Bài đầu là Nghe lấy ý chính: đọc câu hỏi, đoán, rồi nghe hai lượt.", "dang": "chao" },
+        { "noi": "Loa phường kêu rè rè, đọc một tràng. Bà đang rửa bát, chạy ra thì loa đã im. Nam lo quá, bà cười: cứ đứng đấy, loa đọc hai lần cơ mà!", "bang": "📢 lần một … 📢 lần hai" },
         { "xoa": true, "noi": "Bài nghe ở trường cũng đọc hai lần như thế. Em nghe thử một đoạn nhé, chưa cần hiểu hết đâu.", "nghe": ["B: Hi, I'm Tom. I don't go to school on Sunday. In the morning, I play football with my brother. Then we go home and have lunch."], "giau": true, "cho": 3, "dang": "nghi" },
         { "noi": "Nói thật cô nghe nào. Em thấy đoạn vừa rồi thế nào?", "doan": true, "chon": ["Nghe được vài chữ", "Trôi tuột hết cả"], "dang": "nghi", "dap": ["Vài chữ là quý lắm rồi. Giờ cô chỉ cách để vài chữ ấy rơi đúng chỗ người ta hỏi.", "Ai cũng thế thôi em, vì mình chưa biết phải nghe cái gì. Cô cho xem câu hỏi trước nhé."] },
         { "xoa": true, "noi": "Đây là câu hỏi. Hỏi Tom làm gì, vào buổi sáng. Vậy tai em chỉ rình một thứ thôi: tên một việc, đứng gần chữ [morning].", "bang": "What does Tom do on Sunday **morning**?", "cho": 3, "dang": "nghi" },
@@ -50,7 +51,8 @@
       ] },
     { "id": "b", "ten": "Nghe hội thoại: ai nói, nói về ai",
       "giang": [
-        { "noi": "Chào em! Nam nghe chị gái khoe qua điện thoại: dễ thương lắm, mắt to, mà hay cắn giày. Nam giật mình: chị có bạn trai à? Đâu, chị khoe con cún!", "bang": "“Dễ thương lắm, mắt to, mà hay cắn giày…” 🤔", "dang": "chao" },
+        { "mo": true, "noi": "Dỏng tai lên nào em! Bài Nghe lấy ý chính, phần hai: nghe xem ai nói, và nói về ai.", "dang": "chao" },
+        { "noi": "Nam nghe chị gái khoe qua điện thoại: dễ thương lắm, mắt to, mà hay cắn giày. Nam giật mình: chị có bạn trai à? Đâu, chị khoe con cún!", "bang": "“Dễ thương lắm, mắt to, mà hay cắn giày…” 🤔" },
         { "xoa": true, "noi": "Nghe người ta nói chuyện, chưa biết ai nói, nói về ai, là hiểu lầm ngay. Em nghe thử hai người này nhé. Họ là ai của nhau?", "nghe": ["A: Nam, where are you?\nB: I'm in my room, Mum. I'm doing my maths.\nA: It's time for dinner. Come here, please!"], "giau": true, "chon": ["hai bạn cùng lớp", "mẹ và con trai", "cô giáo và học sinh"], "dung": 1, "khen": "Bắt trúng rồi! Bạn ấy gọi một tiếng [Mum] là lộ hết rồi.", "khen_lai": "Phải rồi đấy! Có tiếng [Mum] thì chỉ có con gọi mẹ thôi.", "sua": ["Hai bạn thì chẳng ai gọi nhau ra ăn cơm tối. Em nghe xem bạn ấy gọi người kia là gì.", null, "Có chữ toán đấy, nhưng ai lại đang ở trong phòng mình? Nghe xem bạn ấy gọi người kia là gì."] },
         { "noi": "Đúng một chữ thôi mà biết hai người là mẹ với con. Vậy nghe hội thoại, em rình chữ người ta gọi nhau trước đã.", "bang": "I'm in my room, **Mum**. → con gọi mẹ" },
         { "xoa": true, "noi": "Không có tiếng gọi thì đã có câu quen miệng. Nghe câu nào, em đoán được hai người ấy là ai.", "cot": ["How much is it?\nOpen your books, please.\nWhat would you like to eat?\nGoodnight, Dad.", "người mua, người bán\ncô giáo và học sinh\nngười phục vụ và khách\ncon và bố, ở nhà"] },

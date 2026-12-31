@@ -9,7 +9,8 @@
       "id": "a",
       "ten": "Tổng và tích hai nghiệm",
       "giang": [
-        { "dang": "chao", "noi": "Chào em! Thầy úp hai lá bài. Thầy chỉ mách: cộng lại được bảy, nhân lại được mười hai. Em đoán được hai lá ấy là mấy không?", "bang": "Tổng: 7\nTích: 12", "cho": 5 },
+        { "mo": true, "noi": "Thầy chào em! Bài hôm nay là Định lí Vi ét, nhẩm nghiệm. Phần một: tổng và tích của hai nghiệm.", "dang": "chao" },
+        { "noi": "Thầy úp hai lá bài. Thầy chỉ mách: cộng lại được bảy, nhân lại được mười hai. Em đoán được hai lá ấy là mấy không?", "bang": "Tổng: 7\nTích: 12", "cho": 5 },
         { "noi": "Ba và bốn! Em vừa làm đúng việc mà ông Vi ét, một nhà toán học người Pháp, đã nghĩ ra từ hơn bốn trăm năm trước.", "bang": "$3 + 4 = 7$\n$3*4 = 12$" },
         { "dang": "nghi", "xoa": true, "noi": "Giờ nhìn phương trình này. Hai nghiệm của nó chính là ba và bốn. Em so tổng và tích của chúng với các số trong phương trình xem có gì lạ?", "bang": "$~x^2 - 7x + 12 = 0$\n$~x_1 = 4$, $~x_2 = 3$", "cho": 5 },
         { "noi": "Tổng là bảy, chính là số b đổi dấu. Tích là mười hai, chính là số c. Các số của phương trình đã mách sẵn hai nghiệm cho ta.", "bang": "Tổng: $~x_1 + x_2 = 7$\nTích: $~x_1*x_2 = 12$" },
@@ -44,7 +45,8 @@
       "id": "b",
       "ten": "Nhìn một giây ra nghiệm",
       "giang": [
-        { "dang": "chao", "noi": "Chào em! Bạn Minh nhìn phương trình này đúng một giây rồi đọc luôn hai nghiệm, không cần giấy bút. Bạn ấy có phép thuật gì vậy?", "bang": "$~5x^2 - 8x + 3 = 0$", "cho": 4 },
+        { "mo": true, "noi": "Có những phương trình khỏi cần tính đen ta. Đó là phần hai của bài Định lí Vi ét, nhẩm nghiệm.", "dang": "chao" },
+        { "noi": "Bạn Minh nhìn phương trình này đúng một giây rồi đọc luôn hai nghiệm, không cần giấy bút. Bạn ấy có phép thuật gì vậy?", "bang": "$~5x^2 - 8x + 3 = 0$", "cho": 4 },
         { "noi": "Bí mật là cộng ba số a, b, c. Năm trừ tám cộng ba bằng không! Mà cộng a, b, c chính là thay x bằng một. Vậy một là nghiệm.", "bang": "$5 - 8 + 3 = 0$\n$5*1^2 - 8*1 + 3 = 0$" },
         { "noi": "Có một nghiệm là một rồi, nghiệm kia nhờ Vi ét. Tích hai nghiệm là c chia a, nên nghiệm kia đúng bằng c chia a.", "bang": "$~x_1 = 1$\n$~x_2 = c/a = 3/5$" },
         { "xoa": true, "noi": "Chiêu thứ nhất là thế này. Cứ thấy a cộng b cộng c bằng không, thì đọc luôn: một nghiệm là một, nghiệm kia là c chia a.", "bang": "$~a + b + c = 0$: $~x_1 = 1$, $~x_2 = c/a$" },

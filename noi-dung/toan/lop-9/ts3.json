@@ -9,7 +9,8 @@
       "id": "a",
       "ten": "Số này vào nhóm nào?",
       "giang": [
-        { "dang": "chao", "noi": "Chào em! Hà hỏi hai mươi tư bạn trong lớp: đêm qua ngủ được mấy tiếng? Mỗi bạn một con số, có cả số lẻ sau dấu phẩy.", "hinh": { "loai": "solieu", "so": ["7,2", "6,5", "8", "5,8", "7,5", "6,8", "7", "8,3", "6,2", "7,8", "5,5", "7,1", "6", "7,6", "8,5", "6,9", "7,4", "7", "8,2", "6,4", "7,3", "5,9", "7,7", "8,8"], "hang": 8 } },
+        { "mo": true, "noi": "Bài hôm nay tên là Bảng ghép nhóm. Trước hết em tập một việc: số này vào nhóm nào?", "dang": "chao" },
+        { "noi": "Hà hỏi hai mươi tư bạn trong lớp: đêm qua ngủ được mấy tiếng? Mỗi bạn một con số, có cả số lẻ sau dấu phẩy.", "hinh": { "loai": "solieu", "so": ["7,2", "6,5", "8", "5,8", "7,5", "6,8", "7", "8,3", "6,2", "7,8", "5,5", "7,1", "6", "7,6", "8,5", "6,9", "7,4", "7", "8,2", "6,4", "7,3", "5,9", "7,7", "8,8"], "hang": 8 } },
         { "noi": "Nếu lập bảng tần số như bài trước, mỗi con số một cột, thì bảng trông thế nào nhỉ?", "doan": true, "chon": ["Gọn và dễ nhìn", "Dài mà chẳng thấy gì"], "dap": ["Em thử đếm xem có bao nhiêu số khác nhau: nhiều lắm! Cột nào cũng chỉ có một, hai bạn.", "Đúng thế thật. Hơn hai mươi cột, cột nào cũng chỉ một, hai bạn."] },
         { "noi": "Mẹo ở đây là gom lại. Ai ngủ từ năm đến sáu tiếng vào một nhóm, từ sáu đến bảy tiếng vào nhóm nữa. Cứ thế tới chín tiếng." },
         { "xoa": true, "noi": "Khoan đã. Có bạn ngủ đúng bảy tiếng. Bạn ấy vào nhóm từ sáu đến bảy, hay nhóm từ bảy đến tám? Em nghĩ xem.", "bang": "Từ 6 đến 7 tiếng, hay từ 7 đến 8 tiếng?\nBạn ngủ **đúng 7 tiếng** thì đứng ở đâu?", "cho": 5 },
@@ -43,7 +44,8 @@
       "id": "b",
       "ten": "Tự lập bảng ghép nhóm",
       "giang": [
-        { "dang": "chao", "noi": "Chào em! Thầy thể dục bấm giờ hai mươi bạn chạy một vòng sân. Thầy muốn biết lớp mình chạy nhanh chậm ra sao, mà nhìn đống số này thì chịu.", "hinh": { "loai": "solieu", "so": ["47", "52", "44", "58", "50", "46", "55", "49", "51", "43", "53", "48", "57", "50", "45", "54", "52", "49", "56", "41"] }, "bang": "Thời gian chạy (giây)" },
+        { "mo": true, "noi": "Thầy giao việc cho em đây. Phần hai của bài Bảng ghép nhóm: em tự lập lấy một bảng.", "dang": "chao" },
+        { "noi": "Thầy thể dục bấm giờ hai mươi bạn chạy một vòng sân. Thầy muốn biết lớp mình chạy nhanh chậm ra sao, mà nhìn đống số này thì chịu.", "hinh": { "loai": "solieu", "so": ["47", "52", "44", "58", "50", "46", "55", "49", "51", "43", "53", "48", "57", "50", "45", "54", "52", "49", "56", "41"] }, "bang": "Thời gian chạy (giây)" },
         { "noi": "Muốn chia nhóm thì phải biết số nhỏ nhất và số lớn nhất. Em dò xem là những số nào.", "cho": 6 },
         { "noi": "Nhỏ nhất là bốn mươi mốt, lớn nhất là năm mươi tám. Các nhóm phải ôm trọn từ số này tới số kia.", "bang": "Nhỏ nhất là 41, lớn nhất là 58" },
         { "xoa": true, "noi": "Thầy chọn nhóm dài năm giây cho tròn. Bắt đầu từ bốn mươi, cứ cộng thêm năm: bốn lăm, năm mươi, năm lăm, sáu mươi. Được bốn nhóm.", "bang": "$[40; 45)$, $[45; 50)$, $[50; 55)$, $[55; 60)$" },

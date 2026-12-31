@@ -3,7 +3,8 @@
   "y": [
     { "id": "a", "ten": "Từ và âm: cả làng đi hội",
       "giang": [
-        { "noi": "Chào em! Nghe tiếng trống chưa? Ngoài kia đang mở hội đấy. Mình dắt nhau đi một vòng, thấy gì thì gọi tên nấy.", "bang": "**A festival**\nngày hội", "dang": "chao" },
+        { "mo": true, "noi": "Chào em! Hôm nay học bài Hỏi có hay không. Phần một: từ và âm, cả làng mình đi hội.", "dang": "chao" },
+        { "noi": "Nghe tiếng trống chưa? Ngoài kia đang mở hội đấy. Mình dắt nhau đi một vòng, thấy gì thì gọi tên nấy.", "bang": "**A festival**\nngày hội" },
         { "xoa": true, "noi": "Ngày hội nào cũng có đoàn người diễu qua phố, ai nấy mặc trang phục thật đẹp. Ba chữ đầu tiên đây em.", "tu": [{ "c": "festival", "am": "/ˈfestɪvl/", "n": "lễ hội", "tranh": "🎉", "vd": "Many people come to the **festival**." }, { "c": "parade", "am": "/pəˈreɪd/", "n": "cuộc diễu hành", "tranh": "🎺", "vd": "Look! The **parade** is here." }, { "c": "costume", "am": "/ˈkɒstjuːm/", "n": "trang phục", "tranh": "👘", "vd": "Her **costume** is red and yellow." }], "noi_theo": 4 },
         { "xoa": true, "noi": "Trời tối, đèn lồng sáng lên, pháo hoa nổ đầy trời. Rồi cả nhà cắt cái bánh Trung thu tròn như mặt trăng.", "tu": [{ "c": "lantern", "am": "/ˈlæntən/", "n": "đèn lồng", "tranh": "🏮", "vd": "My **lantern** is a big star." }, { "c": "firework", "am": "/ˈfaɪəwɜːk/", "n": "pháo hoa", "tranh": "🎆", "vd": "Look at that big **firework**!" }, { "c": "mooncake", "am": "/ˈmuːnkeɪk/", "n": "bánh Trung thu", "tranh": "🥮", "vd": "We eat a **mooncake** with tea." }], "noi_theo": 4 },
         { "xoa": true, "noi": "Muốn vào xem thì phải có vé. Mà vào chơi trò thi tài, biết đâu em lại ôm giải thưởng về.", "tu": [{ "c": "ticket", "am": "/ˈtɪkɪt/", "n": "vé", "tranh": "🎟️", "vd": "I have a **ticket** for the show." }, { "c": "prize", "am": "/praɪz/", "n": "giải thưởng", "tranh": "🏆", "vd": "The first **prize** is a new bike." }], "noi_theo": 3 },
@@ -36,7 +37,8 @@
       ] },
     { "id": "b", "ten": "Do you, does she: hỏi mua vé",
       "giang": [
-        { "noi": "Chào em! Ở quầy vé hội chợ có một chú người Anh. Minh muốn hỏi chú có vé trẻ em không, bèn nói thế này.", "bang": "~~You have tickets for children?~~", "dang": "chao" },
+        { "mo": true, "noi": "Tập hỏi cho mạnh dạn em nhé. Bài Hỏi có hay không, phần hai: [do you], [does she], hỏi mua một cái vé.", "dang": "chao" },
+        { "noi": "Ở quầy vé hội chợ có một chú người Anh. Minh muốn hỏi chú có vé trẻ em không, bèn nói thế này.", "bang": "~~You have tickets for children?~~" },
         { "noi": "Chú ấy nghe xong hơi ngớ ra. Theo em, chú không chắc điều gì?", "doan": true, "chon": ["Vé cho ai", "Hỏi hay kể"], "dang": "nghi", "dap": ["Chữ vé cho trẻ em thì rõ rồi. Chú không biết Minh đang hỏi, hay đang kể là chú có vé. Mình nghe câu đúng nhé.", "Đúng chỗ rồi. Câu ấy nghe y như đang kể cho chú là chú có vé. Mình nghe câu đúng nhé."] },
         { "xoa": true, "noi": "Tiếng Việt thêm chữ không ở cuối là thành câu hỏi. Tiếng Anh thì báo ngay từ đầu. Em nghe xem chữ nào đứng đầu.", "nghe": ["**Do** you have tickets for children?"], "cho": 4, "dang": "nghi" },
         { "noi": "Em nhận ra bác trực không? Hôm trước bác đứng giữa nói không. Hôm nay bác chạy lên đầu câu để hỏi hộ.", "hinh": { "loai": "cau", "manh": [["Do", "bác trực hỏi hộ"], ["you", "ai"], ["have tickets", "có gì"]] } },
@@ -82,7 +84,8 @@
       ] },
     { "id": "c", "ten": "Nhà Be hay nhà Do: hai cái cổng",
       "giang": [
-        { "noi": "Chào em! Hội chợ có hai cổng, mỗi cổng một người gác. Đi nhầm cổng là bị mời quay lại. Câu hỏi tiếng Anh cũng có hai cổng như thế.", "bang": "🚪 **Are you…?**\n🚪 **Do you…?**", "dang": "chao" },
+        { "mo": true, "noi": "Nhà Be với nhà Do, nhiều bạn còn lẫn lắm. Bài Hỏi có hay không, phần ba: lúc nào hỏi bằng nhà nào?", "dang": "chao" },
+        { "noi": "Hội chợ có hai cổng, mỗi cổng một người gác. Đi nhầm cổng là bị mời quay lại. Câu hỏi tiếng Anh cũng có hai cổng như thế.", "bang": "🚪 **Are you…?**\n🚪 **Do you…?**" },
         { "xoa": true, "noi": "Bạn này hỏi thăm bạn kia mà bị sai cổng. Em nhìn xem câu ấy vướng ở đâu.", "bang": "~~Are you like the parade?~~", "cho": 4, "dang": "nghi" },
         { "noi": "Theo em, muốn biết đi cổng nào thì phải nhìn chữ nào?", "doan": true, "chon": ["Chữ chỉ người", "Chữ sau người"], "dang": "nghi", "dap": ["Chữ chỉ người thì hai cổng đều có. Phải nhìn chữ đứng ngay sau nó cơ. Cô chỉ cho em xem.", "Mắt tinh lắm. Chữ đứng ngay sau người mới cho biết đi cổng nào. Cô chỉ cho em xem."] },
         { "xoa": true, "noi": "Sau người là một việc làm thì vào cổng nhà Do. Sau người là lời tả, là nghề, là chỗ, thì vào cổng nhà Be.", "cot": ["Nhà Do: việc làm\nlike, have, play, live", "Nhà Be: tả, nghề, chỗ\ntired, a doctor, at home"] },

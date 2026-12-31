@@ -9,7 +9,8 @@
       "id": "a",
       "ten": "Căn bậc hai của một số",
       "giang": [
-        { "dang": "chao", "noi": "Chào em! Sân nhà Hà hình vuông, rộng bốn mươi chín mét vuông. Mẹ muốn căng dây đèn dọc một cạnh. Không cần thước, em có tính được cạnh sân không?", "hinh": { "loai": "phang", "diem": { "A": "0 0", "B": "4 0", "C": "4 4", "D": "0 4" }, "doan": "ABCDA", "to": ["ABCD"], "vuong": "DAB ABC BCD CDA", "do": { "AB": "? m" }, "cao": 140 }, "bang": "Diện tích: 49 m²", "cho": 5 },
+        { "mo": true, "noi": "Chào em! Hôm nay thầy trò mình học bài Căn bậc hai, làm tròn số. Phần một: căn bậc hai của một số.", "dang": "chao" },
+        { "noi": "Sân nhà Hà hình vuông, rộng bốn mươi chín mét vuông. Mẹ muốn căng dây đèn dọc một cạnh. Không cần thước, em có tính được cạnh sân không?", "hinh": { "loai": "phang", "diem": { "A": "0 0", "B": "4 0", "C": "4 4", "D": "0 4" }, "doan": "ABCDA", "to": ["ABCD"], "vuong": "DAB ABC BCD CDA", "do": { "AB": "? m" }, "cao": 140 }, "bang": "Diện tích: 49 m²", "cho": 5 },
         { "noi": "Bảy mét! Vì bảy nhân bảy là bốn mươi chín. Em vừa đi ngược phép bình phương đấy: biết bình phương rồi, tìm lại số ban đầu.", "bang": "$7^2 = 49$, nên cạnh sân dài 7 m" },
         { "xoa": true, "noi": "Đi ngược như thế có một dấu riêng, em gặp ở lớp bảy rồi: dấu căn. Căn bốn mươi chín bằng bảy, vì bảy không âm và bảy bình phương bằng bốn mươi chín.", "bang": "$sqrt(49) = 7$\nvì $7 > 0$ và $7^2 = 49$" },
         { "dang": "nghi", "xoa": true, "noi": "Giờ quên cái sân đi. Đố em: những số nào bình phương lên thì bằng chín? Không phải chỉ có một số đâu nhé.", "bang": "$~x^2 = 9$", "cho": 5 },
@@ -43,7 +44,8 @@
       "id": "b",
       "ten": "Bấm máy và làm tròn",
       "giang": [
-        { "dang": "chao", "noi": "Em từng thả viên sỏi xuống giếng rồi đếm giây chưa? Đếm giây là đoán được giếng sâu bao nhiêu. Giếng sâu hai mươi mét thì sỏi rơi mất hai giây.", "bang": "Giếng sâu $h$ mét: sỏi rơi chừng $sqrt(h/5)$ giây\n$~h = 20$: $sqrt(20/5) = sqrt(4) = 2$ (giây)" },
+        { "mo": true, "noi": "Có máy tính ở đó không em? Bài Căn bậc hai, làm tròn số, phần hai: bấm máy và làm tròn.", "dang": "chao" },
+        { "noi": "Em từng thả viên sỏi xuống giếng rồi đếm giây chưa? Đếm giây là đoán được giếng sâu bao nhiêu. Giếng sâu hai mươi mét thì sỏi rơi mất hai giây.", "bang": "Giếng sâu $h$ mét: sỏi rơi chừng $sqrt(h/5)$ giây\n$~h = 20$: $sqrt(20/5) = sqrt(4) = 2$ (giây)" },
         { "dang": "nghi", "noi": "Còn giếng nhà ông sâu mười mét, thì phải tính căn hai. Số nào nhân với chính nó ra hai nhỉ? Em thử một phẩy tư, rồi một phẩy năm xem.", "bang": "$~h = 10$: $sqrt(10/5) = sqrt(2)$, là mấy giây?", "cho": 6 },
         { "xoa": true, "noi": "Một phẩy tư thì hơi thiếu, một phẩy năm lại thừa. Vậy căn hai bị kẹp giữa hai số ấy. Không máy tính mà em vẫn ước lượng được rồi.", "hinh": { "loai": "truc", "tu": 1, "den": 2, "chia": 10, "diem": [{ "x": "1", "nhan": "$1$" }, { "x": "1,41", "nhan": "$sqrt(2)$" }, { "x": "2", "nhan": "$2$" }] }, "bang": "$1,4^2 = 1,96$ và $1,5^2 = 2,25$\n$1,4 < sqrt(2) < 1,5$" },
         { "xoa": true, "noi": "Muốn sát hơn thì lấy máy tính ra. Bấm phím dấu căn, số hai, rồi phím bằng. Máy chỉ hiện lại căn hai thì bấm thêm phím đổi sang số thập phân.", "bang": "Bấm phím **dấu căn**, **2**, **=**\nMáy hiện lại $sqrt(2)$ thì bấm thêm **S⇔D** (có máy là phím FORMAT)", "cho": 6 },
@@ -75,7 +77,8 @@
       "id": "c",
       "ten": "Căn của một số bình phương",
       "giang": [
-        { "dang": "chao", "noi": "Trò chơi nhỏ nhé! Hà nghĩ số sáu, Nam nghĩ số âm sáu. Mỗi bạn bình phương số của mình, rồi lấy căn. Đoán xem, ai nhận lại đúng số lúc đầu?", "bang": "Hà nghĩ: $6$\nNam nghĩ: $-6$", "doan": true, "chon": ["Chỉ có Hà", "Chỉ có Nam", "Cả hai bạn"], "dap": ["Em đoán trúng rồi! Mình tính ra cho rõ vì sao nhé.", "Nghe cũng lạ nhỉ. Mình tính từng bước xem Nam nhận được số nào.", "Nhiều bạn cũng nghĩ thế lắm. Mình tính từng bước xem sao nhé."] },
+        { "mo": true, "noi": "Thầy chào em! Bài Căn bậc hai, làm tròn số còn phần ba: căn của một số bình phương, dễ mắc bẫy lắm đấy.", "dang": "chao" },
+        { "noi": "Trò chơi nhỏ nhé! Hà nghĩ số sáu, Nam nghĩ số âm sáu. Mỗi bạn bình phương số của mình, rồi lấy căn. Đoán xem, ai nhận lại đúng số lúc đầu?", "bang": "Hà nghĩ: $6$\nNam nghĩ: $-6$", "doan": true, "chon": ["Chỉ có Hà", "Chỉ có Nam", "Cả hai bạn"], "dap": ["Em đoán trúng rồi! Mình tính ra cho rõ vì sao nhé.", "Nghe cũng lạ nhỉ. Mình tính từng bước xem Nam nhận được số nào.", "Nhiều bạn cũng nghĩ thế lắm. Mình tính từng bước xem sao nhé."] },
         { "xoa": true, "noi": "Bình phương xong, bạn nào cũng được ba mươi sáu. Lấy căn, bạn nào cũng ra sáu. Bình phương đã nuốt mất dấu trừ của Nam rồi.", "cot": ["$sqrt(6^2) = sqrt(36) = 6$", "$sqrt((-6)^2) = sqrt(36) = 6$"] },
         { "xoa": true, "noi": "Số không âm thì về đúng chính nó, số âm thì về số đối. Em thấy quen không? Đấy chính là giá trị tuyệt đối.", "bang": "$sqrt(a^2) = |a|$, với mọi số $a$" },
         { "noi": "Nhắc lại một chút: không âm thì giữ nguyên, âm thì đổi dấu. Đổi dấu một số âm, ta được số dương.", "bang": "$|a| = a$ nếu $~a >= 0$\n$|a| = -a$ nếu $~a < 0$" },

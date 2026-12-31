@@ -4,7 +4,8 @@
     {
       "id": "a", "ten": "Đoán trước người ta cãi gì",
       "giang": [
-        {"xoa":true,"noi":"Hội trại, lớp Hà bán vòng tay tự tết. Một cô cầm lên, lắc đầu: vòng này đeo hai hôm là tuột. Hà đứng im. Cô ấy đặt vòng xuống, đi luôn.","bang":"– Đeo hai hôm là **tuột** thôi!\n– … (Hà đứng im)","dang":"chao"},
+        { "mo": true, "noi": "Hôm nay học một bài khéo lắm: Đáp lại ý trái chiều. Phần một: đoán trước xem người ta cãi gì.", "dang": "chao" },
+        {"xoa":true,"noi":"Hội trại, lớp Hà bán vòng tay tự tết. Một cô cầm lên, lắc đầu: vòng này đeo hai hôm là tuột. Hà đứng im. Cô ấy đặt vòng xuống, đi luôn.","bang":"– Đeo hai hôm là **tuột** thôi!\n– … (Hà đứng im)"},
         {"xoa":true,"noi":"Khách sau tới, Hà không đợi hỏi nữa. Hà nói: nhiều người lo vòng bị tuột. Rồi Hà nắm hai đầu, giật ba cái thật mạnh. Khách mua liền hai cái.","bang":"Hà nói trước: “nhiều người lo **vòng tuột**”\n→ giật thử ba cái\n→ khách mua luôn"},
         {"xoa":true,"noi":"Hà đoán trước điều người ta sẽ cãi. Trong bài nghị luận, điều ấy gọi là ý kiến trái chiều. Sách lớp chín bắt buộc bài nào cũng phải có.","bang":"**ý kiến trái chiều** = điều người nghĩ khác sẽ nói\nbài nghị luận lớp 9: **bắt buộc có**"},
         {"xoa":true,"noi":"Đoán bằng cách nào? Em tự hỏi: người vẫn đang làm chuyện ấy thì lấy cớ gì? Họ lúc nào cũng có cớ.","bang":"Hỏi: người vẫn làm chuyện ấy **lấy cớ gì?**"},
@@ -60,7 +61,8 @@
     {
       "id": "b", "ten": "Nói lại, Nhận, Nhưng",
       "giang": [
-        {"xoa":true,"noi":"Nam mới học cầu lông. Quả cầu bay sang trái, Nam vung vợt bên phải, dáng đẹp như trên phim. Quả cầu rơi bộp xuống đất.","bang":"cầu bay sang **trái**\nvợt vung bên **phải**\n→ bộp!","dang":"chao"},
+        { "mo": true, "noi": "Người ta cãi thì mình đáp. Bài Đáp lại ý trái chiều, phần hai, có ba bước: Nói lại, Nhận, Nhưng.", "dang": "chao" },
+        {"xoa":true,"noi":"Nam mới học cầu lông. Quả cầu bay sang trái, Nam vung vợt bên phải, dáng đẹp như trên phim. Quả cầu rơi bộp xuống đất.","bang":"cầu bay sang **trái**\nvợt vung bên **phải**\n→ bộp!"},
         {"xoa":true,"noi":"Vung đẹp mấy mà không nhìn cầu thì cũng trượt. Đáp ý trái chiều y như thế: người ta nói chỗ nào, mình đáp đúng chỗ ấy.","bang":"họ nói chỗ nào\n→ đáp **đúng chỗ ấy**"},
         {"xoa":true,"noi":"Bài lớp tám đã cho em ba bước: Nói lại, Nhận, Nhưng. Nói lại ý của họ. Nhận chỗ họ có lí. Rồi mới tới chữ nhưng.","bang":"**Nói lại** → **Nhận** → **Nhưng**"},
         {"xoa":true,"noi":"Cô làm thử với câu có cái bút thôi. Em nhìn xem quả cầu bay tới đâu, cái vợt ở đâu.","hinh":{"loai":"vo","nhan":["Nói lại","Nhận","Nhưng"],"dong":["Có bạn bảo: có cái bút thôi, đáng bao nhiêu đâu.","Đúng là cái bút rẻ, ra cổng trường là mua được.","Nhưng đang giờ kiểm tra thì không chạy ra cổng được. Lúc ấy, cái bút đáng giá bằng cả bài làm."]},"cho":9},

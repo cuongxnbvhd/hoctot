@@ -9,7 +9,8 @@
       "id": "a",
       "ten": "Căn bậc ba của một số",
       "giang": [
-        { "dang": "chao", "noi": "Chú bán cá đặt một khối đá lạnh hình lập phương, thể tích hai mươi bảy đề xi mét khối. Muốn vừa khít cái thùng xốp thì cạnh khối đá dài mấy đề xi mét nhỉ?", "bang": "Khối đá lập phương: 27 dm³", "cho": 6 },
+        { "mo": true, "noi": "Học căn bậc hai rồi, hôm nay mình sang bài Căn bậc ba. Phần một: căn bậc ba của một số.", "dang": "chao" },
+        { "noi": "Chú bán cá đặt một khối đá lạnh hình lập phương, thể tích hai mươi bảy đề xi mét khối. Muốn vừa khít cái thùng xốp thì cạnh khối đá dài mấy đề xi mét nhỉ?", "bang": "Khối đá lập phương: 27 dm³", "cho": 6 },
         { "noi": "Ba đề xi mét, vì ba nhân ba nhân ba bằng hai mươi bảy. Lần này em đi ngược phép lập phương. Phép tính ấy gọi là lấy căn bậc ba.", "bang": "$3^3 = 27$\n$cbrt(27) = 3$" },
         { "xoa": true, "noi": "Căn bậc ba của số a là số x mà x mũ ba bằng a. Dấu của nó giống dấu căn, thêm số ba nhỏ ở góc. Quên số ba ấy là thành căn bậc hai đấy.", "bang": "$~cbrt(a) = x$ khi $~x^3 = a$\n$sqrt(64) = 8$, còn $cbrt(64) = 4$" },
         { "dang": "nghi", "xoa": true, "noi": "Số âm không có căn bậc hai. Thế có căn bậc ba không? Em tìm thử một số mà mũ ba lên bằng âm tám xem.", "bang": "$~x^3 = -8$", "cho": 5 },
@@ -42,7 +43,8 @@
       "id": "b",
       "ten": "Căn thức bậc ba, bấm máy",
       "giang": [
-        { "dang": "chao", "noi": "Chuyện cổ Hy Lạp kể rằng, thần bắt dân đảo xây lại bệ thờ hình lập phương sao cho thể tích gấp đôi. Họ bèn làm cạnh dài gấp đôi. Em nghĩ họ làm đúng chưa?", "bang": "Bệ cũ cạnh $a$: thể tích $a^3$\nBệ mới cạnh $2a$: thể tích $(2a)^3 = ?$", "cho": 6 },
+        { "mo": true, "noi": "Phần hai của bài Căn bậc ba có hai việc: làm quen với căn thức bậc ba, và tập bấm máy.", "dang": "chao" },
+        { "noi": "Chuyện cổ Hy Lạp kể rằng, thần bắt dân đảo xây lại bệ thờ hình lập phương sao cho thể tích gấp đôi. Họ bèn làm cạnh dài gấp đôi. Em nghĩ họ làm đúng chưa?", "bang": "Bệ cũ cạnh $a$: thể tích $a^3$\nBệ mới cạnh $2a$: thể tích $(2a)^3 = ?$", "cho": 6 },
         { "noi": "Chưa đúng! Cạnh gấp đôi thì thể tích gấp tám lần. Muốn gấp đúng hai lần thì cạnh chỉ nhân với căn bậc ba của hai thôi.", "bang": "$(2a)^3 = 8a^3$\nCạnh mới: $cbrt(2) * a$" },
         { "xoa": true, "noi": "Căn bậc ba của hai là bao nhiêu? Bấm máy nhé: phím síp rồi phím căn, hoặc phím có căn với số ba nhỏ, rồi bấm hai. Làm tròn thì được một phẩy hai sáu.", "bang": "SHIFT, √, 2, =\nMáy hiện 1,25992…\n$cbrt(2) ~= 1,26$" },
         { "xoa": true, "noi": "Giờ cho chữ vào trong căn, ta có căn thức bậc ba. Điều kiện là gì? Chẳng cần điều kiện gì cả, vì số âm cũng lấy căn bậc ba được.", "bang": "$cbrt(x - 5)$ xác định với mọi $x$\n$sqrt(x - 5)$ thì cần $~x >= 5$" },

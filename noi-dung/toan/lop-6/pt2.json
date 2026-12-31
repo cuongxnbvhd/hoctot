@@ -9,7 +9,8 @@
       "id": "a",
       "ten": "Cộng số nguyên",
       "giang": [
-        { "dang": "chao", "noi": "Chào em! Hôm nay lớp mình chơi kéo co. Đội dương kéo sang phải, có ba bạn. Đội âm kéo sang trái, có năm bạn. Sức ai cũng như ai.", "cot": ["**Đội âm:** 5 bạn", "**Đội dương:** 3 bạn"] },
+        { "mo": true, "noi": "Bài mới tên là Cộng, trừ số nguyên. Thầy trò mình bắt đầu bằng phép cộng nhé.", "dang": "chao" },
+        { "noi": "Hôm nay lớp mình chơi kéo co. Đội dương kéo sang phải, có ba bạn. Đội âm kéo sang trái, có năm bạn. Sức ai cũng như ai.", "cot": ["**Đội âm:** 5 bạn", "**Đội dương:** 3 bạn"] },
         { "noi": "Em đoán xem, sợi dây chạy về phía nào?", "doan": true, "chon": ["Phía đội âm", "Phía đội dương", "Đứng yên"], "dap": ["Đông hơn thì khoẻ hơn, hợp lý đấy. Nhưng thắng được bao nhiêu? Mình xếp từng cặp ra xem.", "Đội dương có ba bạn mà phải chống lại tận năm bạn cơ. Mình xếp từng cặp ra xem nhé.", "Muốn đứng yên thì hai bên phải đông bằng nhau. Mình xếp từng cặp ra xem nhé."] },
         { "xoa": true, "noi": "Một bạn bên này giữ được một bạn bên kia. Ba cặp giữ nhau, coi như hoà. Còn thừa hai bạn đội âm, nên dây chạy về phía âm.", "bang": "$3 + (-5) = -2$" },
         { "noi": "Đấy chính là phép cộng số nguyên. Còn cái ngoặc quanh âm năm, chỉ để dấu cộng với dấu trừ khỏi dính vào nhau thôi.", "bang": "Số âm đứng sau dấu phép tính thì **đeo ngoặc**" },
@@ -42,7 +43,8 @@
       "id": "b",
       "ten": "Trừ là cộng số đối",
       "giang": [
-        { "dang": "chao", "noi": "Chào em! Trong trò đố vui, mỗi câu sai bị gắn một thẻ phạt âm hai điểm. Hà đang có mười điểm. Bỗng trọng tài bảo: thẻ này gắn nhầm, gỡ ra.", "bang": "Đang có $10$ điểm. Gỡ một thẻ $-2$ điểm" },
+        { "mo": true, "noi": "Chào em, thầy đây! Bài Cộng, trừ số nguyên, phần hai: muốn trừ thì cộng với số đối.", "dang": "chao" },
+        { "noi": "Trong trò đố vui, mỗi câu sai bị gắn một thẻ phạt âm hai điểm. Hà đang có mười điểm. Bỗng trọng tài bảo: thẻ này gắn nhầm, gỡ ra.", "bang": "Đang có $10$ điểm. Gỡ một thẻ $-2$ điểm" },
         { "noi": "Theo em, gỡ thẻ phạt ra thì điểm của Hà thế nào?", "doan": true, "chon": ["Tăng lên", "Giảm đi", "Giữ nguyên"], "dap": ["Phải tăng chứ, vì hết bị phạt rồi. Giờ xem viết thành phép tính thì trông ra sao nhé.", "Gỡ là bớt đi, nên dễ nghĩ là giảm. Nhưng cái bị bớt đi lại là thẻ phạt cơ mà. Mình viết ra xem nhé.", "Thẻ ấy đang làm Hà mất hai điểm đấy. Gỡ nó đi thì phải khác chứ. Mình viết ra xem nhé."] },
         { "xoa": true, "noi": "Gỡ ra là trừ đi. Gỡ thẻ âm hai, điểm lại tăng hai. Vậy mười trừ âm hai, cũng là mười cộng hai, bằng mười hai.", "bang": "$10 - (-2) = 10 + 2 = 12$" },
         { "xoa": true, "noi": "Em chưa tin hẳn cũng được. Mình thử đường khác. Nhìn ba dòng này, số bị lấy đi cứ bé dần. Còn kết quả thì sao?", "bang": "$5 - 2 = 3$\n$5 - 1 = 4$\n$5 - 0 = 5$", "cho": 4 },

@@ -9,7 +9,8 @@
       "id": "a",
       "ten": "Tỉ số và tỉ số phần trăm",
       "giang": [
-        { "dang": "chao", "noi": "Chào em! Trời nóng, Minh và Hà mỗi bạn pha một bình nước chanh. Minh cho ba thìa đường vào hai mươi thìa nước. Hà cho bốn thìa đường vào hai mươi lăm thìa nước.", "cot": ["**Minh:** 3 thìa đường, 20 thìa nước", "**Hà:** 4 thìa đường, 25 thìa nước"] },
+        { "mo": true, "noi": "Chào em! Bài hôm nay là Tỉ số và phần trăm. Phần một: tỉ số là gì, tỉ số phần trăm là gì.", "dang": "chao" },
+        { "noi": "Trời nóng, Minh và Hà mỗi bạn pha một bình nước chanh. Minh cho ba thìa đường vào hai mươi thìa nước. Hà cho bốn thìa đường vào hai mươi lăm thìa nước.", "cot": ["**Minh:** 3 thìa đường, 20 thìa nước", "**Hà:** 4 thìa đường, 25 thìa nước"] },
         { "noi": "Em đoán xem, bình của ai ngọt hơn?", "doan": true, "chon": ["Minh", "Hà", "Ngọt như nhau"], "dap": ["Minh cho ít nước hơn thật, nhưng cũng ít đường hơn. Phải có cách so cho công bằng. Mình thử nhé.", "Hà cho nhiều đường hơn, nhưng nước cũng nhiều hơn. Để chắc chắn, mình tìm một cách so công bằng nhé.", "Hai bình trông na ná nhau thật. Nhưng na ná thì chưa phải bằng nhau. Mình tìm cách so cho kỹ nhé."] },
         { "xoa": true, "noi": "Muốn công bằng, mình hỏi: đường bằng mấy phần của nước? Lấy số thìa đường chia cho số thìa nước. Phép chia ấy có tên là tỉ số.", "cot": ["Minh: $3 : 20 = 3/20$", "Hà: $4 : 25 = 4/25$"] },
         { "noi": "Vậy tỉ số của hai số chỉ là số này chia cho số kia. Viết kiểu phép chia hay kiểu phân số đều được.", "bang": "**Tỉ số** của $a$ và $b$ là $a : b$, hay $a/b$" },
@@ -43,7 +44,8 @@
       "id": "b",
       "ten": "Tìm phần trăm của một số",
       "giang": [
-        { "dang": "chao", "noi": "Chào em! Bác Năm gieo hai trăm hạt giống rau. Trên gói ghi: tám mươi lăm phần trăm số hạt sẽ nảy mầm. Bác muốn biết sẽ được bao nhiêu cây.", "bang": "200 hạt, 85% nảy mầm" },
+        { "mo": true, "noi": "Vào học thôi em! Bài Tỉ số và phần trăm, phần hai: tìm phần trăm của một số.", "dang": "chao" },
+        { "noi": "Bác Năm gieo hai trăm hạt giống rau. Trên gói ghi: tám mươi lăm phần trăm số hạt sẽ nảy mầm. Bác muốn biết sẽ được bao nhiêu cây.", "bang": "200 hạt, 85% nảy mầm" },
         { "noi": "Em nhẩm giúp bác Năm xem nào?", "doan": true, "chon": ["85 cây", "170 cây", "195 cây"], "dap": ["Tám mươi lăm cây là khi bác gieo một trăm hạt thôi. Ở đây bác gieo nhiều hơn. Mình tính kỹ nhé.", "Em nhẩm nhanh thật đấy! Giờ mình xem vì sao lại ra con số ấy, để số nào cũng tính được nhé.", "Nếu gần như hạt nào cũng nảy mầm thì phải ghi gần một trăm phần trăm cơ. Mình tính kỹ nhé."] },
         { "xoa": true, "noi": "Tám mươi lăm phần trăm, tức là cứ một trăm hạt thì tám mươi lăm hạt nảy mầm. Hai trăm hạt là hai lần như thế.", "bang": "100 hạt: 85 cây\n200 hạt: $85 * 2 = 170$ cây" },
         { "xoa": true, "noi": "Nhưng nếu bác chỉ gieo bốn mươi hạt? Chưa đủ một trăm để mà nhân lên. Em nghĩ xem, làm cách nào bây giờ?", "bang": "40 hạt, 85% nảy mầm", "cho": 5 },
@@ -76,7 +78,8 @@
       "id": "c",
       "ten": "Tìm một số khi biết phần trăm",
       "giang": [
-        { "dang": "chao", "noi": "Chào em! Hà đang đọc truyện trên máy. Đọc hết trang bốn mươi lăm thì máy báo: em đã đọc ba mươi phần trăm quyển truyện.", "bang": "45 trang là 30% quyển truyện" },
+        { "mo": true, "noi": "Thầy trò mình lại gặp nhau rồi! Phần ba của bài Tỉ số và phần trăm hỏi ngược lại: biết một phần, tìm lại số ban đầu.", "dang": "chao" },
+        { "noi": "Hà đang đọc truyện trên máy. Đọc hết trang bốn mươi lăm thì máy báo: em đã đọc ba mươi phần trăm quyển truyện.", "bang": "45 trang là 30% quyển truyện" },
         { "noi": "Đố em, cả quyển dày bao nhiêu trang?", "doan": true, "chon": ["75 trang", "150 trang", "300 trang"], "dap": ["Chắc em cộng bốn mươi lăm với ba mươi. Nhưng một bên là số trang, một bên là phần trăm, cộng với nhau sao được. Mình xem nhé.", "Nghe hợp lý đấy! Giờ mình vẽ ra xem có đúng thế không nhé.", "Ba mươi phần trăm là gần một phần ba rồi. Ba trăm trang thì hơi dày. Mình vẽ ra xem nhé."] },
         { "xoa": true, "noi": "Chia quyển truyện thành mười phần bằng nhau, mỗi phần là mười phần trăm. Hà đã đọc ba phần, vừa đúng bốn mươi lăm trang.", "hinh": { "loai": "thanh", "ds": [{ "tu": 3, "mau": 10, "nhan": "45 trang" }] }, "cho": 3 },
         { "dang": "mung", "noi": "Ba phần là bốn mươi lăm trang, vậy mỗi phần mười lăm trang. Đủ mười phần là một trăm năm mươi trang. Cả quyển đấy!", "bang": "Một phần: $45 : 3 = 15$ (trang)\nCả quyển: $15 * 10 = 150$ (trang)" },

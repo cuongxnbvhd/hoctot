@@ -3,7 +3,8 @@
   "y": [
     { "id": "a", "ten": "Từ và âm: tấm bản đồ kho báu",
       "giang": [
-        { "noi": "Chào em! Nam lục tủ sách của ông, thấy tấm bản đồ cũ có dấu gạch chéo đỏ. Kho báu chăng? Em đi tìm cùng Nam nhé.", "bang": "🗺️ ❌\n**Natural Wonders**\nkì quan thiên nhiên", "dang": "chao" },
+        { "mo": true, "noi": "Chào em! Cô trò mình sang núi mới với bài Đếm được hay không? Phần một: mười từ cho một chuyến đi xa.", "dang": "chao" },
+        { "noi": "Nam lục tủ sách của ông, thấy tấm bản đồ cũ có dấu gạch chéo đỏ. Kho báu chăng? Em đi tìm cùng Nam nhé.", "bang": "🗺️ ❌\n**Natural Wonders**\nkì quan thiên nhiên" },
         { "xoa": true, "noi": "Dấu gạch nằm trên một hòn đảo. Muốn ra đó phải đi thuyền, và nhớ tránh mấy tảng đá. Em nghe rồi nói theo nhé.", "noi_theo": 4, "tu": [{ "c": "island", "am": "/ˈaɪlənd/", "n": "đảo", "tranh": "🏝️", "vd": "We go to the **island** by boat." }, { "c": "boat", "am": "/bəʊt/", "n": "thuyền", "tranh": "⛵", "vd": "There are five people in the **boat**." }, { "c": "rock", "am": "/rɒk/", "n": "tảng đá", "tranh": "🪨", "vd": "My cat is sleeping on a big **rock**." }] },
         { "xoa": true, "noi": "Lên bờ rồi. Bên trái là cát nóng bỏng, rộng như sa mạc. Bên phải nghe tiếng nước đổ ầm ầm từ trên cao xuống.", "noi_theo": 3, "tu": [{ "c": "desert", "am": "/ˈdezət/", "n": "sa mạc", "tranh": "🏜️", "vd": "It is very hot in the **desert**." }, { "c": "waterfall", "am": "/ˈwɔːtəfɔːl/", "n": "thác nước", "vd": "Look at that beautiful **waterfall**!" }] },
         { "xoa": true, "noi": "Nam mở đồ mang theo ra xem: ba lô để đựng đồ, la bàn để khỏi lạc, kem chống nắng để khỏi rát da.", "noi_theo": 4, "tu": [{ "c": "backpack", "am": "/ˈbækpæk/", "n": "ba lô", "tranh": "🎒", "vd": "My food and water are in my **backpack**." }, { "c": "compass", "am": "/ˈkʌmpəs/", "n": "la bàn", "tranh": "🧭", "vd": "I have a **compass**, so I know where to go." }, { "c": "suncream", "am": "/ˈsʌnkriːm/", "n": "kem chống nắng", "tranh": "🧴", "vd": "Put some **suncream** on your face." }] },
@@ -36,7 +37,8 @@
       ] },
     { "id": "b", "ten": "Giơ ngón tay ra mà đếm",
       "giang": [
-        { "noi": "Chào em! Cô nhờ hai việc nhé. Việc một, đếm hộ cô mấy tảng đá trên bãi biển. Việc hai, đếm hộ cô nước biển. Em làm việc nào?", "bang": "🪨 🪨 🪨 mấy tảng?\n🌊 mấy nước?", "dang": "chao" },
+        { "mo": true, "noi": "Giơ mấy ngón tay lên nào em! Bài Đếm được hay không, phần hai: thử đếm xem thứ gì đếm được.", "dang": "chao" },
+        { "noi": "Cô nhờ hai việc nhé. Việc một, đếm hộ cô mấy tảng đá trên bãi biển. Việc hai, đếm hộ cô nước biển. Em làm việc nào?", "bang": "🪨 🪨 🪨 mấy tảng?\n🌊 mấy nước?" },
         { "noi": "Việc hai nghe đã thấy khó rồi. Theo em, vì sao lại khó?", "doan": true, "chon": ["Vì biển rộng quá", "Vì nước không có từng cái"], "dang": "nghi", "dap": ["Thế thì cô rót cho em đúng một cốc nhé. Trong cốc có mấy nước? Vẫn bí, phải không em.", "Em tinh đấy! Nước chảy liền một dải, có tách ra từng cái đâu mà đếm."] },
         { "xoa": true, "noi": "Tiếng Anh để ý chuyện này lắm. Em nghe hai câu, nhìn đuôi của tảng đá với đuôi của nước.", "nghe": ["I can see three rock**s**.", "I can see some water."], "cho": 4, "dang": "nghi" },
         { "xoa": true, "noi": "Thứ đếm được thì như em đã học: một cái có [a], nhiều cái mọc đuôi [s]. Thứ không đếm được thì để trơn, chẳng thêm gì.", "cot": ["**đếm được**\na rock\ntwo rock**s**", "**không đếm được**\nwater\n(không a, không s)"] },
@@ -83,7 +85,8 @@
       ] },
     { "id": "c", "ten": "Some, any: thấy hay chưa thấy?",
       "giang": [
-        { "noi": "Chào em! Mai cả lớp đi cắm trại mà tối nay Hà mới xếp ba lô. Mở ra thì thứ có, thứ không. Hà gọi điện hỏi mượn Lan.", "bang": "🎒 nước ✓\n🎒 kem chống nắng ✗", "dang": "chao" },
+        { "mo": true, "noi": "Thấy rồi hay chưa thấy? Bài Đếm được hay không, phần ba: nhờ câu hỏi ấy mà chọn [some] hay [any].", "dang": "chao" },
+        { "noi": "Mai cả lớp đi cắm trại mà tối nay Hà mới xếp ba lô. Mở ra thì thứ có, thứ không. Hà gọi điện hỏi mượn Lan.", "bang": "🎒 nước ✓\n🎒 kem chống nắng ✗" },
         { "xoa": true, "noi": "Hà kể với Lan hai câu này. Hai chữ in đậm đều chỉ một ít, vài cái, mà sao lại khác nhau? Em nghe xem.", "nghe": ["I have **some** water.", "I don't have **any** suncream."], "cho": 4, "dang": "nghi" },
         { "noi": "Theo em, vì đâu mà câu dưới đổi sang [any]?", "doan": true, "chon": ["Vì nước khác kem", "Vì một câu có, một câu không"], "dang": "nghi", "dap": ["Cô đổi thử nhé: có ít kem, không có tí nước nào. Hai chữ kia vẫn đứng y chỗ cũ. Vậy không phải tại món đồ rồi.", "Em soi trúng rồi. Món đồ là gì không quan trọng, quan trọng là có hay không."] },
         { "xoa": true, "noi": "Em xem hai cột. Đồ đếm được hay không đếm được đều đi được với cả hai chữ. Chỉ khác ở chỗ có hay không có.", "cot": ["**có**\n**some** water\n**some** books", "**không có**\n**any** water\n**any** books"] },

@@ -3,7 +3,8 @@
   "y": [
     { "id": "a", "ten": "Từ và âm: buổi tập trú ẩn",
       "giang": [
-        { "noi": "Chào em! Chuông trường reo liền một hồi dài. Cả lớp chui tọt xuống gầm bàn, tay ôm đầu. Đừng sợ, đây là buổi tập thôi!", "bang": "🔔 🧎\n**Natural Disasters**\nthảm hoạ thiên nhiên", "dang": "chao" },
+        { "mo": true, "noi": "Hôm nay học bài Lúc ấy đang làm gì? Phần một: từ mới về bão lũ, động đất, và cách đọc những từ dài.", "dang": "chao" },
+        { "noi": "Chuông trường reo liền một hồi dài. Cả lớp chui tọt xuống gầm bàn, tay ôm đầu. Đừng sợ, đây là buổi tập thôi!", "bang": "🔔 🧎\n**Natural Disasters**\nthảm hoạ thiên nhiên" },
         { "xoa": true, "noi": "Bài tập đầu tiên: mặt đất rung lên. Cô bảo thứ gì cao thì dễ đổ, nên phải nấp ngay dưới gầm bàn chắc chắn.", "noi_theo": 3, "tu": [{ "c": "disaster", "am": "/dɪˈzɑːstə/", "n": "thảm hoạ", "vd": "The flood last year was a big **disaster**." }, { "c": "earthquake", "am": "/ˈɜːθkweɪk/", "n": "động đất", "vd": "The **earthquake** started at midnight." }] },
         { "xoa": true, "noi": "Màn hình chiếu cảnh gió giật ngã cây, nước ngập tới cổng, đất trên đồi đổ xuống. Cả lớp nín thở.", "noi_theo": 4, "tu": [{ "c": "storm", "am": "/stɔːm/", "n": "bão", "tranh": "⛈️", "vd": "There was a big **storm** last night." }, { "c": "flood", "am": "/flʌd/", "n": "lũ lụt", "tranh": "🌊", "vd": "After the **flood**, there was no food in the shops." }, { "c": "landslide", "am": "/ˈlændslaɪd/", "n": "sạt lở đất", "vd": "The road was closed because of a **landslide**." }] },
         { "xoa": true, "noi": "Hai thứ sau thì mình ít khi gặp, nhưng xem vẫn tròn mắt: cột gió xoáy cuốn cả mái nhà, và quả núi biết phun lửa.", "noi_theo": 3, "tu": [{ "c": "tornado", "am": "/tɔːˈneɪdəʊ/", "n": "lốc xoáy", "tranh": "🌪️", "vd": "The **tornado** is coming to the city." }, { "c": "volcano", "am": "/vɒlˈkeɪnəʊ/", "n": "núi lửa", "tranh": "🌋", "vd": "You can see that **volcano** from the plane." }] },
@@ -35,7 +36,8 @@
       ] },
     { "id": "b", "ten": "Đôi đũa mặc áo cũ",
       "giang": [
-        { "noi": "Chào em! Tám giờ tối qua, phụt một cái, cả xóm mất điện. Sáng nay tới lớp, ai cũng tranh nhau kể lúc ấy mình đang làm dở việc gì.", "bang": "🕗 💡 ➡️ 🌑", "dang": "chao" },
+        { "mo": true, "noi": "Em còn nhớ đôi đũa nhà Be và đuôi [ing] không? Bài Lúc ấy đang làm gì, phần hai: đôi đũa mặc áo cũ.", "dang": "chao" },
+        { "noi": "Tám giờ tối qua, phụt một cái, cả xóm mất điện. Sáng nay tới lớp, ai cũng tranh nhau kể lúc ấy mình đang làm dở việc gì.", "bang": "🕗 💡 ➡️ 🌑" },
         { "xoa": true, "noi": "Em nghe hai bạn nói. Câu trên là lúc này, câu dưới là lúc tám giờ tối qua. Tìm xem chữ nào thay áo.", "nghe": ["I **am** eating **now**.", "I **was** eating **at eight o'clock last night**."], "cho": 5, "dang": "nghi" },
         { "noi": "Từ câu trên xuống câu dưới, chữ nào thay áo cũ?", "doan": true, "chon": ["eating", "am"], "dang": "nghi", "dap": ["Em nhìn kĩ xem, đuôi [ing] vẫn y nguyên ở cả hai câu. Chữ thay áo là chữ đứng trước nó.", "Đúng rồi! [Am] thành [was], còn chiếc đũa có [ing] thì để nguyên."] },
         { "xoa": true, "noi": "Vẫn đôi đũa ngày trước, nhà Be với đuôi [ing]. Sang chuyện đã qua thì chỉ mình nhà Be mặc áo cũ.", "cot": ["📷 **lúc này**\nam, is + V-ing\nare + V-ing", "🎞️ **lúc ấy**\nwas + V-ing\nwere + V-ing"] },
@@ -81,7 +83,8 @@
       ] },
     { "id": "c", "ten": "When, while: sợi dây và cái kéo",
       "giang": [
-        { "noi": "Chào em! Chiều qua Nam đang gội đầu, bọt trắng xoá, thì chuông cửa kêu kính coong. Nam quấn khăn chạy ra, xà phòng chảy cả vào mắt.", "bang": "🚿 🔔 😖", "dang": "chao" },
+        { "mo": true, "noi": "Bài Lúc ấy đang làm gì, phần ba, có hai chữ để nối hai việc: [while] như sợi dây, [when] như cái kéo.", "dang": "chao" },
+        { "noi": "Chiều qua Nam đang gội đầu, bọt trắng xoá, thì chuông cửa kêu kính coong. Nam quấn khăn chạy ra, xà phòng chảy cả vào mắt.", "bang": "🚿 🔔 😖" },
         { "xoa": true, "noi": "Trong chuyện này có hai việc. Em nghe câu tiếng Anh, xem việc nào kéo dài, việc nào chỉ loáng một cái.", "nghe": ["I **was washing** my hair **when** my friend **came**."], "bang": "**when** (khi, thì)", "cho": 5, "dang": "nghi" },
         { "noi": "Việc nào ngắn, chỉ loáng một cái?", "doan": true, "chon": ["Bạn tới", "Gội đầu"], "dang": "nghi", "dap": ["Đúng rồi! Gội đầu phải cả chục phút, còn bạn tới thì kính coong một cái là xong.", "Gội đầu lâu lắm em ơi, Nam còn đang dở mà. Việc loáng một cái là việc kia."] },
         { "xoa": true, "noi": "Việc dài là sợi dây, đang kéo ra thì dùng [was], [were] với đuôi [ing]. Việc ngắn là cái kéo, cắt xoẹt một nhát: áo cũ thường.", "cot": ["🧵 **sợi dây, dài**\nwas washing\nwere sleeping", "✂️ **cái kéo, ngắn**\ncalled, came\nstarted, stopped"] },

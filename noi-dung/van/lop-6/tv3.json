@@ -4,7 +4,8 @@
     {
       "id": "a", "ten": "Tiếng Hán Việt hay gặp",
       "giang": [
-        { "noi": "Nghỉ hè, bố chở Hà ra biển. Dọc đường Hà đọc được ba tấm biển: hải sản, hải quân, ra hải đảo. Sao chỗ nào cũng có chữ hải nhỉ?", "bang": "**hải** sản\n**hải** quân\n**hải** đảo", "dang": "chao" },
+        { "mo": true, "noi": "Chào em! Hôm nay học bài Hán Việt và thành ngữ. Trước hết là những tiếng Hán Việt hay gặp.", "dang": "chao" },
+        { "noi": "Nghỉ hè, bố chở Hà ra biển. Dọc đường Hà đọc được ba tấm biển: hải sản, hải quân, ra hải đảo. Sao chỗ nào cũng có chữ hải nhỉ?", "bang": "**hải** sản\n**hải** quân\n**hải** đảo" },
         { "noi": "Em đoán xem, chữ hải nghĩa là gì?", "dang": "nghi", "doan": true, "chon": ["Biển", "Cá"], "dap": ["Trúng rồi đấy. Đồ ăn từ biển, quân giữ biển, đảo ngoài biển.", "Hải sản có cá thật. Nhưng hải quân thì đâu phải quân bắt cá. Ba chữ ấy cùng dính tới biển em ạ."] },
         { "xoa": true, "noi": "Biết một tiếng hải, em hiểu luôn cả một xâu từ. Tiếng như thế mượn từ chữ Hán ngày xưa, đọc theo kiểu của mình, gọi là Hán Việt.", "bang": "**hải** = biển\nhải sản: đồ ăn từ biển\nhải quân: quân giữ biển\nhải đảo: đảo ngoài biển" },
         { "xoa": true, "noi": "Học Hán Việt không phải học thuộc cả quyển từ điển. Em nhặt từng tiếng một, mỗi tiếng như một chiếc chìa khoá.", "bang": "**Một tiếng hiểu cả xâu từ**" },
@@ -121,7 +122,8 @@
     {
       "id": "b", "ten": "Thành ngữ hay hỏi",
       "giang": [
-        { "noi": "Chín giờ tối, Nam mới nhớ ra mai kiểm tra. Mẹ lắc đầu: đúng là nước đến chân mới nhảy. Nam nhìn xuống chân, có thấy nước đâu.", "bang": "\"Nước đến chân mới nhảy\"", "dang": "chao" },
+        { "mo": true, "noi": "Bài Hán Việt và thành ngữ, phần hai, vui lắm em ạ: toàn những thành ngữ đề thi hay hỏi.", "dang": "chao" },
+        { "noi": "Chín giờ tối, Nam mới nhớ ra mai kiểm tra. Mẹ lắc đầu: đúng là nước đến chân mới nhảy. Nam nhìn xuống chân, có thấy nước đâu.", "bang": "\"Nước đến chân mới nhảy\"" },
         { "noi": "Mẹ muốn nói gì với Nam nhỉ?", "dang": "nghi", "doan": true, "chon": ["Để sát giờ mới lo", "Nhà bị ngập"], "dap": ["Đúng ý mẹ rồi. Chẳng có giọt nước nào cả, chỉ có Nam là cuống.", "Nam cũng tưởng thế đấy. Nhưng nhà khô ráo, chỉ có việc học là để tới sát giờ mới lo."] },
         { "xoa": true, "noi": "Mấy chữ ấy bao giờ cũng đi với nhau, thứ tự không đổi, nói một hình ảnh mà ý lại nằm ở chỗ khác. Đó là thành ngữ.", "bang": "**Thành ngữ**\ncụm chữ có sẵn, không đổi thứ tự\nnói hình ảnh để chỉ ý khác" },
         { "xoa": true, "noi": "Muốn hiểu, em làm hai bước. Bước một, nhìn cho ra hình ảnh. Bước hai, hỏi hình ảnh ấy giống chuyện gì ở đời.", "bang": "**Bước 1:** thấy hình ảnh gì?\n**Bước 2:** giống chuyện gì ở đời?" },

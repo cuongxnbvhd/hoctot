@@ -3,7 +3,8 @@
   "y": [
     { "id": "a", "ten": "Từ và âm: dắt bà qua phố",
       "giang": [
-        { "noi": "Chào em! Bà ngoại Nam lần đầu ra thành phố. Vừa xuống xe, bà nắm chặt tay Nam: ôi, sao người ta đi như nước chảy thế này!", "bang": "👵 🏙️\n**Traffic**\ngiao thông", "dang": "chao" },
+        { "mo": true, "noi": "Hôm nay mình học bài Đi đường. Phần một: học từ và âm, dắt bà qua phố.", "dang": "chao" },
+        { "noi": "Bà ngoại Nam lần đầu ra thành phố. Vừa xuống xe, bà nắm chặt tay Nam: ôi, sao người ta đi như nước chảy thế này!", "bang": "👵 🏙️\n**Traffic**\ngiao thông" },
         { "xoa": true, "noi": "Nam dắt bà đi trên vỉa hè cho chắc. Bà cứ xuýt xoa: xe đâu mà lắm thế, cái to cái nhỏ, cái hai bánh cái bốn bánh.", "noi_theo": 4, "tu": [{ "c": "pavement", "am": "/ˈpeɪvmənt/", "n": "vỉa hè", "vd": "Don't ride your bike on the **pavement**." }, { "c": "pedestrian", "am": "/pəˈdestriən/", "n": "người đi bộ", "tranh": "🚶", "vd": "The bus stopped for a **pedestrian**." }, { "c": "vehicle", "am": "/ˈviːəkl/", "n": "xe cộ", "vd": "A bus is a very big **vehicle**." }] },
         { "xoa": true, "noi": "Tới ngã tư, đèn đỏ bật lên. Nam chỉ cho bà cái biển tròn, rồi mấy vạch kẻ chia đường thành từng dải.", "noi_theo": 4, "tu": [{ "c": "traffic light", "am": "/ˈtræfɪk laɪt/", "n": "đèn giao thông", "tranh": "🚦", "vd": "Turn right at the **traffic light**." }, { "c": "road sign", "am": "/ˈrəʊd saɪn/", "n": "biển báo", "tranh": "🛑", "vd": "Look at the **road sign** before you turn." }, { "c": "lane", "am": "/leɪn/", "n": "làn đường", "vd": "This **lane** is for bikes only." }] },
         { "xoa": true, "noi": "Hai bà cháu lên xe buýt. Đi được một đoạn thì đứng im cả mười phút, trước sau toàn còi là còi.", "noi_theo": 3, "tu": [{ "c": "traffic jam", "am": "/ˈtræfɪk dʒæm/", "n": "tắc đường", "vd": "We were late because of a **traffic jam**." }, { "c": "passenger", "am": "/ˈpæsɪndʒə/", "n": "hành khách", "vd": "The last **passenger** is getting on the bus." }] },
@@ -35,7 +36,8 @@
       ] },
     { "id": "b", "ten": "Biển báo nói gì?",
       "giang": [
-        { "noi": "Chào em! Lần đầu Minh tự đạp xe tới nhà Nam. Tới ngã tư thì Minh phanh cái két: bốn ngả đường, sáu cái biển, đi ngả nào bây giờ?", "bang": "🚲 ❓ 🛑", "dang": "chao" },
+        { "mo": true, "noi": "Đi ngoài đường mà không hiểu biển báo thì nguy lắm. Bài Đi đường, phần hai: từng tấm biển nói gì?", "dang": "chao" },
+        { "noi": "Lần đầu Minh tự đạp xe tới nhà Nam. Tới ngã tư thì Minh phanh cái két: bốn ngả đường, sáu cái biển, đi ngả nào bây giờ?", "bang": "🚲 ❓ 🛑" },
         { "xoa": true, "noi": "Minh gọi điện. Nam chỉ đường ngắn gọn thế này. Em nghe xem câu của Nam bắt đầu bằng chữ gì, có thiếu ai không.", "nghe": ["**Turn** left.", "**Go** straight."], "bang": "**left** (trái), **straight** (thẳng)", "cho": 4, "dang": "nghi" },
         { "noi": "Hai câu ấy thiếu cái gì so với câu bình thường?", "doan": true, "chon": ["Thiếu động từ", "Thiếu người làm"], "dang": "nghi", "dap": ["Có [turn], có [go] đứng ngay đầu câu đấy em. Cái thiếu là người cơ.", "Đúng rồi! Đang nói thẳng với Minh thì khỏi cần gọi tên, vào việc luôn."] },
         { "xoa": true, "noi": "Đó là câu ra lệnh, câu chỉ đường. Bỏ người, động từ nguyên dạng nhảy lên đầu. Biển báo ngoài phố cũng nói kiểu ấy.", "bang": "🛑 **Stop!**\n⬅️ **Turn left.**\n⬆️ **Go straight.**\n🚶 **Cross** the road here. (**cross**: đi ngang qua)" },
@@ -81,7 +83,8 @@
       ] },
     { "id": "c", "ten": "Còn bao xa nữa?",
       "giang": [
-        { "noi": "Chào em! Cả nhà Mai về quê bằng ô tô. Mới ra khỏi ngõ, em út đã hỏi: tới chưa ạ? Năm phút sau lại hỏi. Bố đếm được mười bốn lần!", "bang": "🚗 😮‍💨", "dang": "chao" },
+        { "mo": true, "noi": "Còn bao xa nữa mới tới? Phần ba của bài Đi đường dạy em hỏi câu ấy bằng tiếng Anh.", "dang": "chao" },
+        { "noi": "Cả nhà Mai về quê bằng ô tô. Mới ra khỏi ngõ, em út đã hỏi: tới chưa ạ? Năm phút sau lại hỏi. Bố đếm được mười bốn lần!", "bang": "🚗 😮‍💨" },
         { "xoa": true, "noi": "Mai dạy em út hỏi bằng tiếng Anh cho sang. Em nghe câu hỏi với câu trả lời của bố nhé.", "nghe": ["A: **How far** is it?\nB: **It is** thirty kilometres."], "bang": "**far** (xa), **kilometre** (cây số)", "cho": 5, "dang": "nghi" },
         { "noi": "Chữ [it] ở đây có phải là con vật hay đồ vật nào không?", "doan": true, "chon": ["Có, là cái ô tô", "Không, chỉ là quãng đường"], "dang": "nghi", "dap": ["Ô tô thì sao dài ba chục cây số được em. Đây là quãng đường cơ.", "Chuẩn! Nói quãng đường thì mượn chữ [it] đứng đầu cho đủ câu thôi."] },
         { "xoa": true, "noi": "Tiếng Việt nói gọn: từ nhà tới trường hai cây. Tiếng Anh phải có [it is] đứng đầu, rồi mới tới con số.", "bang": "**It is** two kilometres\n**from** my house **to** my school.\ntừ nhà mình tới trường" },

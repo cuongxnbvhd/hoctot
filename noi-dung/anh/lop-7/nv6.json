@@ -3,7 +3,8 @@
   "y": [
     { "id": "a", "ten": "Từ và âm: ngày đầu ở trường mới",
       "giang": [
-        { "noi": "Chào em! Nam vừa chuyển sang trường mới, đứng ngẩn ra giữa sân, chẳng biết lối nào vào lớp. Mai chạy lại, dắt đi một vòng.", "bang": "🏫 **A Visit to a School**\nmột chuyến thăm trường", "dang": "chao" },
+        { "mo": true, "noi": "Chào em! Tên bài hôm nay là Ở đâu, lúc nào? Phần một: từ và âm cho ngày đầu ở trường mới.", "dang": "chao" },
+        { "noi": "Nam vừa chuyển sang trường mới, đứng ngẩn ra giữa sân, chẳng biết lối nào vào lớp. Mai chạy lại, dắt đi một vòng.", "bang": "🏫 **A Visit to a School**\nmột chuyến thăm trường" },
         { "xoa": true, "noi": "Từ cổng vào, bên trái là thư viện, im phăng phắc. Bên phải là phòng tập thể dục, bóng nảy thình thịch.", "noi_theo": 4, "tu": [{ "c": "gate", "am": "/ɡeɪt/", "n": "cổng", "vd": "My father waits for me at the school **gate**." }, { "c": "library", "am": "/ˈlaɪbrəri/", "n": "thư viện", "tranh": "📚", "vd": "You can read a lot of books in the **library**." }, { "c": "gym", "am": "/dʒɪm/", "n": "phòng tập thể dục", "tranh": "🏋️", "vd": "We play badminton in the **gym** after school." }] },
         { "xoa": true, "noi": "Lên gác là phòng thí nghiệm, chai lọ lấp lánh. Phòng nào cũng có máy chiếu và thiết bị mới, mà chữ thiết bị này không đếm được đâu.", "noi_theo": 5, "tu": [{ "c": "laboratory", "am": "/ləˈbɒrətri/", "n": "phòng thí nghiệm", "tranh": "🧪", "vd": "Don't eat or drink in the **laboratory**." }, { "c": "projector", "am": "/prəˈdʒektə/", "n": "máy chiếu", "tranh": "📽️", "vd": "The teacher uses a **projector** to show us a film." }, { "c": "equipment", "am": "/ɪˈkwɪpmənt/", "n": "thiết bị", "vd": "The gym has a lot of new **equipment**." }] },
         { "xoa": true, "noi": "Mai kể lớp này nhiều bạn có năng khiếu lắm, bạn vẽ, bạn hát. Mà ai biết gì hay cũng đem ra chia sẻ cho cả lớp.", "noi_theo": 3, "tu": [{ "c": "gifted", "am": "/ˈɡɪftɪd/", "n": "có năng khiếu", "vd": "Lan is a **gifted** singer." }, { "c": "share", "am": "/ʃeə/", "n": "chia sẻ", "vd": "I always **share** my food with my friends." }] },
@@ -36,7 +37,8 @@
       ] },
     { "id": "b", "ten": "At, on, in: con mèo ở đâu?",
       "giang": [
-        { "noi": "Chào em! Cô khách người Anh tới thăm trường, bế theo con mèo. Loáng một cái, mèo biến mất! Mình đi tìm giúp cô nhé.", "bang": "🐈 💨 🏫", "dang": "chao" },
+        { "mo": true, "noi": "Muốn chỉ chỗ cho đúng thì học phần này em nhé. Bài Ở đâu, lúc nào, phần hai: chọn [at], [on] hay [in]?", "dang": "chao" },
+        { "noi": "Cô khách người Anh tới thăm trường, bế theo con mèo. Loáng một cái, mèo biến mất! Mình đi tìm giúp cô nhé.", "bang": "🐈 💨 🏫" },
         { "xoa": true, "noi": "Bác bảo vệ, bạn Nam, bạn Hà, mỗi người thấy mèo một chỗ. Em nghe xem ba câu khác nhau ở chữ nào.", "nghe": ["The cat is **at** the gate.", "The cat is **on** the wall.", "The cat is **in** the box."], "cho": 5, "dang": "nghi" },
         { "noi": "Tiếng Việt thì câu nào cũng chỉ cần một chữ ở. Sao tiếng Anh lại dùng tới ba chữ?", "doan": true, "chon": ["Vì con mèo chạy nhanh", "Vì chỗ mèo đứng khác kiểu nhau"], "dang": "nghi", "dap": ["Chạy nhanh thật, nhưng chữ không đổi theo tốc độ đâu. Em xem mèo đứng gần, đứng lên trên, hay chui vào trong.", "Đúng rồi! Lúc thì ở một điểm, lúc thì trên một mặt, lúc thì lọt vào trong."] },
         { "xoa": true, "noi": "Mẹo ba chữ đây: [at] là một điểm, [on] là một mặt, [in] là trong lòng. Em đọc to lên cho nhớ.", "bang": "📍 **at**: một điểm\n🟫 **on**: một mặt\n📦 **in**: trong lòng" },
@@ -81,7 +83,8 @@
       ] },
     { "id": "c", "ten": "In to, on ngày, at nhỏ nhất",
       "giang": [
-        { "noi": "Chào em! Hà với Lan có hai vé xem phim. Trên vé ghi đủ giờ, ngày, tháng. Hà định đọc cho bà nghe mà cứ ấp úng.", "bang": "🎫 🎬 🎫", "dang": "chao" },
+        { "mo": true, "noi": "Nói tháng, nói ngày, nói giờ, mỗi thứ đi với một chữ riêng. Đó là phần ba của bài Ở đâu, lúc nào.", "dang": "chao" },
+        { "noi": "Hà với Lan có hai vé xem phim. Trên vé ghi đủ giờ, ngày, tháng. Hà định đọc cho bà nghe mà cứ ấp úng.", "bang": "🎫 🎬 🎫" },
         { "xoa": true, "noi": "Lan đọc hộ, mỗi thứ một câu. Vẫn ba chữ hôm trước mình tìm mèo, mà giờ lại nói về thời gian. Em nghe nhé.", "nghe": ["The film is **in** May.", "It is **on** Sunday.", "It starts **at** seven o'clock."], "cho": 5, "dang": "nghi" },
         { "noi": "Tháng, ngày, giờ: cái nào dài nhất? Cái ấy đi với chữ nào?", "doan": true, "chon": ["Tháng, đi với in", "Giờ, đi với at"], "dang": "nghi", "dap": ["Đúng thế! Một tháng có ba mươi ngày, dài nhất nhà. Chữ [in] ôm được khoảng to nhất.", "Một ngày có tới hai mươi bốn giờ cơ mà. Giờ là bé nhất rồi, em so lại xem."] },
         { "xoa": true, "noi": "Vậy mẹo là: [in] to, [on] ngày, [at] nhỏ nhất. Như ba cái hộp lồng vào nhau, hộp to ôm hộp bé.", "bang": "📦 **in**: tháng, mùa, buổi\n📅 **on**: ngày\n⏰ **at**: giờ" },

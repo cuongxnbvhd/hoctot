@@ -9,7 +9,8 @@
       "id": "a",
       "ten": "Diện tích hình bình hành",
       "giang": [
-        { "dang": "chao", "noi": "Chào em! Em xếp một chồng vở ngay ngắn trên bàn. Rồi em lấy tay đẩy cho chồng vở xô nghiêng sang một bên.", "hinh": { "loai": "phang", "diem": { "a": "0 0", "b": "6 0", "c": "6 4", "d": "0 4", "e": "0 1", "f": "6 1", "g": "0 2", "h": "6 2", "i": "0 3", "j": "6 3", "k": "8 0", "l": "14 0", "m": "16 4", "n": "10 4", "o": "8,5 1", "p": "14,5 1", "q": "9 2", "r": "15 2", "s": "9,5 3", "t": "15,5 3" }, "doan": "abcda ef gh ij klmnk op qr st", "cao": 200 } },
+        { "mo": true, "noi": "Bài mới hôm nay nói về ba hình: Bình hành, thoi, hình thang. Mình tính diện tích hình bình hành trước.", "dang": "chao" },
+        { "noi": "Em xếp một chồng vở ngay ngắn trên bàn. Rồi em lấy tay đẩy cho chồng vở xô nghiêng sang một bên.", "hinh": { "loai": "phang", "diem": { "a": "0 0", "b": "6 0", "c": "6 4", "d": "0 4", "e": "0 1", "f": "6 1", "g": "0 2", "h": "6 2", "i": "0 3", "j": "6 3", "k": "8 0", "l": "14 0", "m": "16 4", "n": "10 4", "o": "8,5 1", "p": "14,5 1", "q": "9 2", "r": "15 2", "s": "9,5 3", "t": "15,5 3" }, "doan": "abcda ef gh ij klmnk op qr st", "cao": 200 } },
         { "noi": "Nhìn từ bên cạnh, hình chữ nhật đã thành hình bình hành. Theo em, diện tích có đổi không?", "doan": true, "chon": ["Vẫn thế", "Bé đi"], "dap": ["Tinh quá! Vẫn từng ấy quyển vở thì vẫn từng ấy diện tích.", "Nghiêng đi nên trông hụt thật. Mà vở có bớt quyển nào đâu, nên diện tích vẫn thế."] },
         { "xoa": true, "hinh": { "loai": "phang", "cam": "AH", "vuong": "AHC", "to": ["ADH"], "diem": { "D": "0 0", "C": "7 0", "B": "10 4", "A": "3 4", "H": "3 0" }, "doan": "ABCDA", "cao": 200 }, "noi": "Thầy cho em xem một cách khác nữa. Đây là hình bình hành. Thầy cắt rời mẩu tam giác ở bên trái." },
         { "xoa": true, "hinh": { "loai": "phang", "diem": { "D": "0 0", "H": "3 0", "C": "7 0", "K": "10 0", "A": "3 4", "B": "10 4" }, "doan": "ABKHA BC", "dut": "ADH", "to": ["BCK"], "vuong": "AHC BKC", "cao": 155 }, "cho": 4, "noi": "Rồi thầy dán mẩu ấy sang bên phải. Em nhìn xem, nó thành hình gì rồi?" },
@@ -40,7 +41,8 @@
       "id": "b",
       "ten": "Diện tích hình thoi",
       "giang": [
-        { "dang": "chao", "noi": "Chào em! Hà có cái áo len dệt toàn hình quả trám. Quả trám ấy chính là hình thoi: bốn cạnh dài bằng nhau.", "hinh": { "loai": "phang", "diem": { "a": "0 2", "b": "1,5 4", "c": "3 2", "d": "1,5 0", "e": "4,5 4", "f": "6 2", "g": "4,5 0", "h": "7,5 4", "i": "9 2", "j": "7,5 0" }, "doan": "abcda cefgc fhijf", "to": ["abcd", "fhij"], "cao": 200 } },
+        { "mo": true, "noi": "Thầy trò mình học tiếp bài Bình hành, thoi, hình thang. Đến lượt diện tích hình thoi.", "dang": "chao" },
+        { "noi": "Hà có cái áo len dệt toàn hình quả trám. Quả trám ấy chính là hình thoi: bốn cạnh dài bằng nhau.", "hinh": { "loai": "phang", "diem": { "a": "0 2", "b": "1,5 4", "c": "3 2", "d": "1,5 0", "e": "4,5 4", "f": "6 2", "g": "4,5 0", "h": "7,5 4", "i": "9 2", "j": "7,5 0" }, "doan": "abcda cefgc fhijf", "to": ["abcd", "fhij"], "cao": 200 } },
         { "xoa": true, "hinh": { "loai": "phang", "cam": "AC", "xanh": "BD", "diem": { "A": "-4 0", "C": "4 0", "B": "0 3", "D": "0 -3", "O": "0 0" }, "doan": "ABCDA", "cao": 200 }, "cho": 4, "noi": "Thầy phóng to một quả trám, vẽ thêm hai đường chéo. Em nhìn kĩ xem hai đường chéo có gì đặc biệt." },
         { "xoa": true, "hinh": { "loai": "phang", "cam": "AC", "xanh": "BD", "vuong": "BOC", "bang": "OA OC | OB OD", "diem": { "A": "-4 0", "C": "4 0", "B": "0 3", "D": "0 -3", "O": "0 0" }, "doan": "ABCDA", "cao": 200 }, "noi": "Chúng vuông góc với nhau và cắt nhau đúng chính giữa. Thế là hình thoi bị chia thành bốn tam giác vuông bằng nhau." },
         { "xoa": true, "hinh": { "loai": "phang", "cam": "AC", "xanh": "BD", "to": ["ABCD"], "diem": { "A": "-4 0", "C": "4 0", "B": "0 3", "D": "0 -3", "O": "0 0", "e": "-4 3", "f": "4 3", "g": "4 -3", "h": "-4 -3" }, "dut": "efghe", "doan": "ABCDA", "cao": 200 }, "noi": "Thầy đóng khung quanh hình thoi. Khung dài bằng đường chéo này, rộng bằng đường chéo kia. Hình thoi chiếm mấy phần cái khung?", "doan": true, "chon": ["Một nửa", "Ba phần tư"], "dap": ["Mắt em tinh ghê! Mình đếm lại cho chắc nhé.", "Trông nó đầy đặn nên dễ đoán thế lắm. Mình đếm thử nhé."] },
@@ -70,7 +72,8 @@
       "id": "c",
       "ten": "Diện tích hình thang",
       "giang": [
-        { "dang": "chao", "noi": "Chào em! Lớp Nam có loại bàn mặt hình thang. Kê một mình thì ngồ ngộ, mà ghép hai cái lại thì hay lắm.", "hinh": { "loai": "phang", "diem": { "d": "0 0", "c": "7 0", "b": "5 3", "a": "2 3" }, "doan": "abcda", "to": ["abcd"], "cao": 200 } },
+        { "mo": true, "noi": "Chào em! Còn đúng một hình nữa thôi là xong bài Bình hành, thoi, hình thang: diện tích hình thang.", "dang": "chao" },
+        { "noi": "Lớp Nam có loại bàn mặt hình thang. Kê một mình thì ngồ ngộ, mà ghép hai cái lại thì hay lắm.", "hinh": { "loai": "phang", "diem": { "d": "0 0", "c": "7 0", "b": "5 3", "a": "2 3" }, "doan": "abcda", "to": ["abcd"], "cao": 200 } },
         { "noi": "Lật ngược một cái rồi kê sát vào cái kia. Em đoán xem, hai cái bàn ghép lại thành hình gì?", "doan": true, "chon": ["Hình bình hành", "Hình vuông"], "dap": ["Tưởng tượng giỏi thế! Mình ghép thử xem nào.", "Để thầy ghép cho em xem nhé, không phải hình vuông đâu."] },
         { "xoa": true, "hinh": { "loai": "phang", "diem": { "d": "0 0", "c": "7 0", "b": "5 3", "a": "2 3", "e": "10 0", "f": "12 3" }, "doan": "abcda cefb", "to": ["abcd", "cefb"], "do": { "dc": "7 dm", "ce": "3 dm" }, "cao": 200 }, "noi": "Đây rồi, một hình bình hành! Đáy của nó gồm một đáy lớn nối với một đáy nhỏ. Chiều cao vẫn là chiều cao cái bàn." },
         { "cho": 4, "noi": "Diện tích hình bình hành này là đáy lớn cộng đáy nhỏ, rồi nhân chiều cao. Thế một cái bàn thì tính sao?" },

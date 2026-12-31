@@ -4,7 +4,8 @@
     {
       "id": "a", "ten": "Ẩn dụ: so sánh giấu một bên",
       "giang": [
-        { "noi": "Có khách tới chơi, bố khoe: cục vàng của bố đang ngủ trong kia. Khách rón rén ngó vào, thấy em Na đang ngáy khò khò.", "bang": "Bố: \"**Cục vàng** của bố đang ngủ.\"", "dang": "chao" },
+        { "mo": true, "noi": "Bài hôm nay tên là Ẩn dụ, hoán dụ. Phần một: ẩn dụ là so sánh, mà giấu đi một bên.", "dang": "chao" },
+        { "noi": "Có khách tới chơi, bố khoe: cục vàng của bố đang ngủ trong kia. Khách rón rén ngó vào, thấy em Na đang ngáy khò khò.", "bang": "Bố: \"**Cục vàng** của bố đang ngủ.\"" },
         { "noi": "Cục vàng là ai em nhỉ?", "dang": "nghi", "doan": true, "chon": ["Là em Na", "Là vàng thật"], "dap": ["Đúng rồi. Bố chẳng nhắc tên em Na, mà ai cũng hiểu.", "Vàng thật mà ngáy khò khò thì gay to. Cục vàng ở đây là em Na đấy."] },
         { "xoa": true, "noi": "Nếu bố nói em Na quý như cục vàng, thì đó là so sánh, bày đủ cả hai bên. Đằng này bố giấu hẳn em Na đi.", "bang": "**So sánh:** em Na quý như cục vàng\n**Giấu bớt:** ~~em Na quý như~~ **cục vàng**" },
         { "xoa": true, "noi": "Gọi thứ này bằng tên thứ khác vì chúng giống nhau, mà giấu thứ được ví đi. Đó là ẩn dụ. Ẩn là giấu.", "bang": "**Ẩn dụ**\nẩn: giấu\nso sánh mà **giấu thứ được ví**" },
@@ -118,7 +119,8 @@
     {
       "id": "b", "ten": "Hoán dụ, và cách khỏi lẫn",
       "giang": [
-        { "noi": "Trận bóng đang căng. Trọng tài tuýt còi, chỉ tay: áo đỏ phạm lỗi! Em Na ngồi xem thắc mắc: cái áo mà cũng biết phạm lỗi à?", "bang": "Trọng tài: \"**Áo đỏ** phạm lỗi!\"", "dang": "chao" },
+        { "mo": true, "noi": "Ẩn dụ học rồi, giờ tới người anh em của nó. Bài Ẩn dụ, hoán dụ, phần hai: hoán dụ là gì, làm sao khỏi lẫn?", "dang": "chao" },
+        { "noi": "Trận bóng đang căng. Trọng tài tuýt còi, chỉ tay: áo đỏ phạm lỗi! Em Na ngồi xem thắc mắc: cái áo mà cũng biết phạm lỗi à?", "bang": "Trọng tài: \"**Áo đỏ** phạm lỗi!\"" },
         { "noi": "Áo đỏ ở đây là gì?", "dang": "nghi", "doan": true, "chon": ["Bạn đang mặc áo đỏ", "Cái áo màu đỏ"], "dap": ["Đúng thế. Người với áo đi liền nhau, gọi áo là biết người.", "Cái áo mà phạm lỗi thì đem giặt chứ phạt gì. Trọng tài gọi bạn đang mặc áo đỏ đấy."] },
         { "xoa": true, "noi": "Gọi thứ này bằng tên thứ khác vì chúng luôn đi liền với nhau. Đó là hoán dụ. Hoán là đổi.", "bang": "**Hoán dụ**\nhoán: đổi\ngọi bằng tên thứ **đi liền** với nó" },
         { "xoa": true, "noi": "Đi liền thì có mấy kiểu. Em đọc rồi nghĩ xem chữ in đậm chỉ ai.", "bang": "Nhà có năm **miệng ăn**.\n**Cả làng** ra xem hội.\n**Áo trắng** ùa ra cổng trường.", "cho": 7, "dang": "nghi" },

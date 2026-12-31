@@ -3,7 +3,8 @@
   "y": [
     { "id": "a", "ten": "Từ và âm: một buổi xem người máy",
       "giang": [
-        { "noi": "Chào em! Mai có hai tấm vé vào xem người máy, một tấm phần em. Mình vào thôi, nghe nói có anh còn biết pha trà.", "bang": "🤖 🎫 🎫\n**Robots**\nngười máy", "dang": "chao" },
+        { "mo": true, "noi": "Chào em! Hôm nay học bài Nhất lớp. Phần một: từ và âm, trong một buổi xem người máy.", "dang": "chao" },
+        { "noi": "Mai có hai tấm vé vào xem người máy, một tấm phần em. Mình vào thôi, nghe nói có anh còn biết pha trà.", "bang": "🤖 🎫 🎫\n**Robots**\nngười máy" },
         { "xoa": true, "noi": "Vừa qua cửa, một anh người máy bắt cả hai đứng sát vào cây thước. Đo chiều cao xong, anh ấy hỏi luôn mấy tuổi.", "noi_theo": 4, "tu": [{ "c": "robot", "am": "/ˈrəʊbɒt/", "n": "người máy", "tranh": "🤖", "vd": "This **robot** can walk and talk." }, { "c": "height", "am": "/haɪt/", "n": "chiều cao", "vd": "What is your **height**, Nam?" }, { "c": "age", "am": "/eɪdʒ/", "n": "tuổi", "vd": "Lan and Mai are the same **age**." }] },
         { "xoa": true, "noi": "Bên trong, mỗi anh một việc. Anh này ủi quần áo, anh kia sửa xe, anh to nhất thì đứng canh cửa, mắt sáng như đèn pin.", "noi_theo": 4, "tu": [{ "c": "iron", "am": "/ˈaɪən/", "n": "ủi quần áo", "vd": "My father can **iron** his shirts." }, { "c": "repair", "am": "/rɪˈpeə/", "n": "sửa chữa", "tranh": "🔧", "vd": "My uncle can **repair** old bikes." }, { "c": "guard", "am": "/ɡɑːd/", "n": "canh gác", "tranh": "💂", "vd": "Two big dogs **guard** the house at night." }] },
         { "xoa": true, "noi": "Góc phòng có một anh đứng im re, một tay rơi dưới đất. Hỏng rồi! Tiếc ghê, anh ấy từng giúp được bao nhiêu việc có ích.", "noi_theo": 3, "tu": [{ "c": "broken", "am": "/ˈbrəʊkən/", "n": "bị hỏng, bị vỡ", "vd": "My phone is **broken**, so I can't call you." }, { "c": "useful", "am": "/ˈjuːsfl/", "n": "có ích", "vd": "This map is very **useful** for us." }] },
@@ -35,7 +36,8 @@
       ] },
     { "id": "b", "ten": "Đã nhất thì phải có the",
       "giang": [
-        { "noi": "Chào em! Lớp Hà đang làm một quyển sổ kỉ lục. Ai cũng muốn có tên trong sổ, kể cả bạn chuyên ngủ gật giờ ra chơi.", "bang": "🏆 📒", "dang": "chao" },
+        { "mo": true, "noi": "Đã nhất thì phải có chữ [the]. Bài Nhất lớp, phần hai, mình học đúng điều ấy.", "dang": "chao" },
+        { "noi": "Lớp Hà đang làm một quyển sổ kỉ lục. Ai cũng muốn có tên trong sổ, kể cả bạn chuyên ngủ gật giờ ra chơi.", "bang": "🏆 📒" },
         { "xoa": true, "noi": "Trang đầu là chiều cao. Hôm trước mình đã viết được câu trên. Hôm nay Hà viết câu dưới. Em nghe xem khác chỗ nào.", "nghe": ["Nam is tall**er than** Minh.", "Nam is **the** tall**est** boy in my class."], "cho": 4, "dang": "nghi" },
         { "noi": "Câu dưới đang đem Nam ra so với ai?", "doan": true, "chon": ["Với một mình Minh", "Với cả lớp"], "dang": "nghi", "dap": ["Đấy là câu trên. Em nhìn cuối câu dưới xem, đâu còn tên Minh nữa.", "Phải rồi! So với cả lớp mà vẫn cao hơn, thế thì là nhất."] },
         { "xoa": true, "noi": "Vậy có đuôi mới là [est], nghĩa là nhất. Đằng trước lại có thêm chữ [the]. Cuối câu nói nhất ở đâu.", "hinh": { "loai": "cau", "manh": [["Nam", "ai"], ["is"], ["the tallest boy", "bạn trai cao nhất"], ["in my class", "ở đâu"]] } },
@@ -82,7 +84,8 @@
       ] },
     { "id": "c", "ten": "Hơn hay nhất? Đếm người đã",
       "giang": [
-        { "noi": "Chào em! Giờ ra chơi có giải vật tay. Tám bạn vào thi, cái bàn kêu cọt kẹt, cả lớp hò hét như sân vận động.", "bang": "💪 🤝 💪", "dang": "chao" },
+        { "mo": true, "noi": "Hơn hay nhất, em còn phân vân không? Bài Nhất lớp, phần ba: cứ đếm người đã rồi hãy chọn.", "dang": "chao" },
+        { "noi": "Giờ ra chơi có giải vật tay. Tám bạn vào thi, cái bàn kêu cọt kẹt, cả lớp hò hét như sân vận động.", "bang": "💪 🤝 💪" },
         { "xoa": true, "noi": "Chung kết còn Nam với Minh, Nam thắng! Loa lớp đọc liền hai câu. Em nghe xem hai câu khen Nam khác nhau thế nào.", "nghe": ["Nam is **stronger than** Minh.", "Nam is **the strongest** in the class."], "cho": 4, "dang": "nghi" },
         { "noi": "Vẫn là Nam, vẫn khoẻ như thế. Sao câu trên dùng hơn mà câu dưới dùng nhất?", "doan": true, "chon": ["Vì số người đem ra so", "Vì Nam vừa khoẻ thêm"], "dang": "nghi", "dap": ["Đúng chỗ rồi! Câu trên so với một mình Minh, câu dưới so với cả lớp.", "Nhanh thế thì tài quá. Em nhìn cuối hai câu xem, Nam đang được so với những ai."] },
         { "xoa": true, "noi": "Vậy trước khi chọn đuôi, đếm người đã. Hai bên thì hơn. Từ ba trở lên thì nhất.", "cot": ["**hai bên: hơn**\nstrong**er than**\n**more** useful **than**", "**ba trở lên: nhất**\n**the** strong**est**\n**the most** useful"] },

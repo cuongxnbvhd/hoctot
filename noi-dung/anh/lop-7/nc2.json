@@ -3,7 +3,8 @@
   "y": [
     { "id": "a", "ten": "Từ và âm: bản kế hoạch sống khoẻ của Nam",
       "giang": [
-        { "noi": "Chào em! Nam dán đầu giường một tờ giấy to: từ mai sống khoẻ, năm giờ dậy chạy bộ! Năm giờ sáng chuông reo, Nam tắt cái tách, ngủ tiếp.", "bang": "⏰ 😴\n**Healthy Living**\nsống khoẻ", "dang": "chao" },
+        { "mo": true, "noi": "Hôm nay học bài Dựng câu từ gợi ý. Phần một: từ và âm, trong bản kế hoạch sống khoẻ của Nam.", "dang": "chao" },
+        { "noi": "Nam dán đầu giường một tờ giấy to: từ mai sống khoẻ, năm giờ dậy chạy bộ! Năm giờ sáng chuông reo, Nam tắt cái tách, ngủ tiếp.", "bang": "⏰ 😴\n**Healthy Living**\nsống khoẻ" },
         { "xoa": true, "noi": "Sáu giờ, chị lôi Nam dậy. Hai chị em chạy một vòng rồi về ăn sáng.", "noi_theo": 4, "tu": [{ "c": "healthy", "am": "/ˈhelθi/", "n": "khoẻ mạnh, lành mạnh", "vd": "Fish and eggs are **healthy** food." }, { "c": "exercise", "am": "/ˈeksəsaɪz/", "n": "tập thể dục", "tranh": "🏃", "vd": "We **exercise** in the park every morning." }, { "c": "vegetable", "am": "/ˈvedʒtəbl/", "n": "rau củ", "tranh": "🥦", "vd": "This green **vegetable** is good for you." }] },
         { "xoa": true, "noi": "Trưa nắng chang chang, Nam quên mũ mà vẫn đòi đá bóng. Chiều về, hai má đỏ như quả cà chua.", "noi_theo": 3, "tu": [{ "c": "avoid", "am": "/əˈvɔɪd/", "n": "tránh", "vd": "You should **avoid** the sun at noon." }, { "c": "sunburn", "am": "/ˈsʌnbɜːn/", "n": "cháy nắng", "tranh": "☀️", "vd": "Wear a hat, or you will get **sunburn**." }] },
         { "xoa": true, "noi": "Mẹ mở hộp thuốc trong nhà ra. Mắt đỏ thì có thứ này để nhỏ, còn viên kia thì mỗi ngày một viên.", "noi_theo": 3, "tu": [{ "c": "eye drops", "am": "/ˈaɪ drɒps/", "n": "thuốc nhỏ mắt", "tranh": "💧", "vd": "The doctor gave me some **eye drops**." }, { "c": "vitamin", "am": "/ˈvɪtəmɪn/", "n": "vi ta min", "tranh": "💊", "vd": "This **vitamin** is good for your eyes." }] },
@@ -35,7 +36,8 @@
       ] },
     { "id": "b", "ten": "Xếp khung, mặc áo, siết ốc",
       "giang": [
-        { "noi": "Chào em! Minh được tặng hộp xe lắp ráp, đổ hết ra bàn, lắp vèo cái xong. Đẩy một phát, bốn bánh văng bốn hướng. Còn nắm ốc bỏ quên trong hộp!", "bang": "🚗 🔩", "dang": "chao" },
+        { "mo": true, "noi": "Người ta cho mấy chữ rời, em dựng thành câu. Bài Dựng câu từ gợi ý, phần hai: xếp khung, mặc áo, siết ốc.", "dang": "chao" },
+        { "noi": "Minh được tặng hộp xe lắp ráp, đổ hết ra bàn, lắp vèo cái xong. Đẩy một phát, bốn bánh văng bốn hướng. Còn nắm ốc bỏ quên trong hộp!", "bang": "🚗 🔩" },
         { "xoa": true, "noi": "Đề thi cũng hay đưa một nắm chữ rời như thế. Em nhìn dòng trên, nghe câu dưới, xem có gì khác nhau.", "bang": "Nam / go / park / every Sunday", "nghe": ["Nam goes to the park every Sunday."], "cho": 5, "dang": "nghi" },
         { "noi": "Từ chữ rời thành câu, có mấy chỗ đã đổi?", "doan": true, "chon": ["Một chỗ", "Hai chỗ"], "dang": "nghi", "dap": ["Em nhìn thêm trước chữ công viên xem. Có hai chữ bé tí mới chui vào đấy.", "Mắt tinh thật! Động từ đeo thẻ, và thêm [to the] trước chữ công viên."] },
         { "xoa": true, "noi": "Trong đề, động từ nào cũng trần trụi, chưa mặc áo. Còn mấy chữ nhỏ thì bị nhặt hết ra ngoài.", "bang": "Nam **goes** **to the** park every Sunday.\n👕 áo của động từ: go**es**\n🔩 chữ nhỏ: **to the**" },

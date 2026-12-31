@@ -23,7 +23,8 @@
         {"anh":[["v7t1-016",12.5,17.9,94.3,34.02]]}
       ] },
       "giang": [
-        {"xoa":true,"noi":"Em có bao giờ thích một thứ tới mức chỉ muốn giữ cho riêng mình không? Hôm nay có hai anh em mê một con chim như thế.","bang":"**Bồng chanh đỏ**\nĐỗ Chu","dang":"chao"},
+        { "mo": true, "noi": "Cô chào em! Hôm nay đọc truyện Bồng chanh đỏ. Phần một: hai anh em và con chim lạ.", "dang": "chao" },
+        {"xoa":true,"noi":"Em có bao giờ thích một thứ tới mức chỉ muốn giữ cho riêng mình không? Trong truyện này có hai anh em mê một con chim như thế.","bang":"**Bồng chanh đỏ**\nĐỗ Chu"},
         {"noi":"Nếu bắt được một con chim thật đẹp, em sẽ làm gì?","dang":"nghi","doan":true,"chon":["Nuôi trong lồng","Thả nó đi"],"dap":["Nhiều bạn cũng muốn thế. Hai anh em trong truyện cũng vậy, em đọc rồi xem chuyện ra sao nhé.","Em giữ ý ấy nhé. Đọc xong truyện, em xem hai anh em có giống mình không."]},
         {"xoa":true,"noi":"Bồng chanh đỏ là loài chim nhỏ, họ hàng với bói cá, lông rực rỡ. Chúng đào hang ở bờ đất bên đầm để làm tổ.","bang":"**Bồng chanh đỏ:** chim nhỏ, lông rực rỡ,\nlàm tổ trong hang ở bờ đất"},
         {"xoa":true,"noi":"Trước khi đọc, cô đưa em bốn chữ để theo dõi truyện. Nhân vật muốn gì, gặp chuyện gì, làm gì, rồi xong ra sao?","bang":"**Muốn** gì? → **Gặp** gì?\n→ **Làm** gì? → **Xong** ra sao?"},
@@ -97,7 +98,8 @@
         {"anh":[["v7t1-016",12.5,17.9,94.3,34.02]]}
       ] },
       "giang": [
-        {"xoa":true,"noi":"Vườn trường có bông hoa đẹp. Một bạn ngắt đem về cắm lọ. Một bạn sáng nào cũng ra tưới. Bạn nào cũng bảo mình yêu hoa.","bang":"Bạn thứ nhất: **ngắt về**\nBạn thứ hai: **ra tưới**","dang":"chao"},
+        { "mo": true, "noi": "Mình đọc nốt truyện Bồng chanh đỏ em nhé. Phần hai: yêu chim thì để chim bay.", "dang": "chao" },
+        {"xoa":true,"noi":"Vườn trường có bông hoa đẹp. Một bạn ngắt đem về cắm lọ. Một bạn sáng nào cũng ra tưới. Bạn nào cũng bảo mình yêu hoa.","bang":"Bạn thứ nhất: **ngắt về**\nBạn thứ hai: **ra tưới**"},
         {"noi":"Theo em, bạn nào yêu hoa hơn?","dang":"nghi","doan":true,"chon":["Bạn ngắt về","Bạn ra tưới"],"dap":["Bạn ấy thích hoa thật. Nhưng ba hôm nữa bông hoa sẽ thế nào, em nhỉ?","Cô cũng nghĩ vậy. Nhờ bạn ấy mà bông hoa được tươi lâu."]},
         {"xoa":true,"noi":"Có hai kiểu yêu. Một là muốn nó thành của mình. Hai là muốn nó được sống vui, dù không phải của mình.","bang":"**Kiểu một:** muốn nó là của mình\n**Kiểu hai:** muốn nó được sống vui"},
         {"xoa":true,"noi":"Trong truyện, có nhân vật đi từ kiểu một sang kiểu hai. Muốn thấy, em so lúc đầu với lúc cuối. Em thử xem Nam đổi thế nào.","bang":"**Đầu:** Nam khóc, đòi giữ con chó lạc.\n**Cuối:** Nam dán giấy tìm chủ cho nó.","cho":6,"dang":"nghi"},

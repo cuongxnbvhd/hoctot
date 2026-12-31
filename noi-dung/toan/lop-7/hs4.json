@@ -9,7 +9,8 @@
       "id": "a",
       "ten": "Cái này gấp, cái kia cũng gấp",
       "giang": [
-        { "dang": "chao", "noi": "Chào em! Đêm mưa giông, em thấy chớp loé lên, đếm một, hai, ba rồi mới nghe tiếng sấm. Chỉ cần đếm vậy là biết sét ở cách mình bao xa.", "bang": "Đếm được 3 giây: cách khoảng 1 km" },
+        { "mo": true, "noi": "Chào em! Hôm nay mình học Đại lượng tỉ lệ thuận: cái này gấp lên, cái kia cũng gấp theo.", "dang": "chao" },
+        { "noi": "Đêm mưa giông, em thấy chớp loé lên, đếm một, hai, ba rồi mới nghe tiếng sấm. Chỉ cần đếm vậy là biết sét ở cách mình bao xa.", "bang": "Đếm được 3 giây: cách khoảng 1 km" },
         { "noi": "Ba giây là cách chừng một ki lô mét. Nếu em đếm được tới sáu giây thì sao?", "doan": true, "chon": ["Cách 2 km", "Cách 4 km", "Vẫn 1 km"], "dap": ["Nhanh trí lắm! Mình lập bảng ra xem quy luật của nó nhé.", "Thêm ba giây, em cộng thêm ba ki lô mét, phải không? Mình lập bảng ra xem có đúng thế không nhé.", "Tiếng sấm đi lâu hơn thì đường phải xa hơn chứ nhỉ. Mình lập bảng ra xem nhé."] },
         { "xoa": true, "noi": "Thời gian ở hàng trên, khoảng cách ở hàng dưới. Em nhìn xem, trên gấp lên mấy lần thì dưới thế nào?", "hinh": { "loai": "bang", "hang": [["Số giây", "3", "6", "9", "15"], ["Số km", "1", "2", "3", "5"]], "luat": "x/3" }, "cho": 4 },
         { "dang": "mung", "noi": "Trên gấp đôi, dưới gấp đôi. Trên gấp năm, dưới cũng gấp năm. Hai đại lượng đi đôi với nhau như thế, gọi là tỉ lệ thuận.", "bang": "Trên gấp mấy, dưới gấp mấy: **tỉ lệ thuận**" },
@@ -43,7 +44,8 @@
       "id": "b",
       "ten": "Giải bài toán tỉ lệ thuận",
       "giang": [
-        { "dang": "chao", "noi": "Chào em! Hà tập làm bánh. Sách ghi: bánh cho bốn người ăn thì cần ba trăm gam bột. Mà hôm nay nhà Hà có tận mười người.", "bang": "4 người: 300 g bột\n10 người: ? g bột" },
+        { "mo": true, "noi": "Học tiếp nhé em! Bài Đại lượng tỉ lệ thuận, phần hai: dùng nó để giải bài toán.", "dang": "chao" },
+        { "noi": "Hà tập làm bánh. Sách ghi: bánh cho bốn người ăn thì cần ba trăm gam bột. Mà hôm nay nhà Hà có tận mười người.", "bang": "4 người: 300 g bột\n10 người: ? g bột" },
         { "noi": "Trước khi tính, thầy hỏi em một câu thôi. Người gấp đôi, thì bột có gấp đôi không?", "cho": 3 },
         { "xoa": true, "noi": "Có chứ, thế là tỉ lệ thuận. Vậy bột chia cho số người luôn bằng nhau. Gọi lượng bột cần là x gam, ta viết được tỉ lệ thức.", "bang": "$~x/10 = 300/4$" },
         { "dang": "mung", "noi": "Rồi nhân chéo như em đã quen. Bốn x bằng ba nghìn, x bằng bảy trăm năm mươi. Hà cần bảy trăm năm mươi gam bột.", "bang": "$~4x = 300 * 10 = 3000$\n$~x = 750$ (g)" },

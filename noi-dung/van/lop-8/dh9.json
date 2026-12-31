@@ -12,7 +12,8 @@
         "Về nhà, Minh không hỏi gì. Sáng thứ Bảy sau, ông dắt xe ra, thấy chiếc xe cũ đã được lau sạch bong, xích tra dầu êm ru. Trong giỏ có thêm hai quả cam."
       ], "chu": [["lẳng lặng","im lặng làm, không để ai biết"],["cặp lồng","hộp nhiều ngăn có quai xách để đựng thức ăn"]] },
       "giang": [
-        {"xoa":true,"noi":"Trong tủ lạnh mất một miếng bánh kem. Bốn người bị nghi. Mẹ không hỏi ai ăn. Mẹ hỏi, ai chắc chắn không ăn?","bang":"Bánh kem: **mất một miếng**\nNghi can: bố, anh, Lan, bà","dang":"chao"},
+        { "mo": true, "noi": "Cô chào em! Hôm nay học bài Làm phần đọc hiểu trong đề. Gặp câu trắc nghiệm thì loại dần.", "dang": "chao" },
+        {"xoa":true,"noi":"Trong tủ lạnh mất một miếng bánh kem. Bốn người bị nghi. Mẹ không hỏi ai ăn. Mẹ hỏi, ai chắc chắn không ăn?","bang":"Bánh kem: **mất một miếng**\nNghi can: bố, anh, Lan, bà"},
         {"noi":"Sao mẹ lại hỏi ngược thế nhỉ?","dang":"nghi","doan":true,"chon":["Để loại bớt người","Để không ai giận"],"dap":["Mẹ làm thám tử đấy. Bà đang ở quê, loại. Bố kiêng ngọt, loại. Còn hai người thôi.","Cũng khéo thật. Nhưng mẹ còn đang làm thám tử nữa. Bà ở quê, loại. Bố kiêng ngọt, loại."]},
         {"xoa":true,"noi":"Làm trắc nghiệm cũng y như vậy. Đừng chỉ đi tìm câu đúng. Em đi loại câu sai trước, câu nào còn lại thì xem thật kĩ.","bang":"**Loại câu sai trước**,\ncòn lại mới chọn"},
         {"xoa":true,"noi":"Việc đầu tiên là gạch chân chữ quan trọng trong câu hỏi. Có chữ không, là câu hỏi quay ngược lại đấy.","bang":"Chi tiết nào **không** có trong bài?\nNội dung **chính** của bài là gì?"},
@@ -76,7 +77,8 @@
         "Vy đọc đi đọc lại. Rồi Vy bê chậu cây đặt lên bệ cửa sổ, quay xuống:\n– An ơi, lên đây ngồi với tớ!"
       ], "chu": [["bệ cửa sổ","chỗ bằng phẳng ở chân cửa sổ, đặt được đồ vật"]] },
       "giang": [
-        {"xoa":true,"noi":"Nam nhắn hỏi Lan: mai đi bơi không? Lan nhắn lại một tràng. Nam đọc xong, vẫn chẳng biết mai có đi hay không.","bang":"Lan: “Bể bơi mới sơn lại đẹp lắm, hôm nọ tớ qua thấy đông ơi là đông, mà kính bơi của tớ thì…”","dang":"chao"},
+        { "mo": true, "noi": "Hết trắc nghiệm thì tới tự luận. Bài Làm phần đọc hiểu trong đề, phần hai: viết ba đến năm câu.", "dang": "chao" },
+        {"xoa":true,"noi":"Nam nhắn hỏi Lan: mai đi bơi không? Lan nhắn lại một tràng. Nam đọc xong, vẫn chẳng biết mai có đi hay không.","bang":"Lan: “Bể bơi mới sơn lại đẹp lắm, hôm nọ tớ qua thấy đông ơi là đông, mà kính bơi của tớ thì…”"},
         {"noi":"Lan quên mất điều gì?","dang":"nghi","doan":true,"chon":["Quên trả lời có hay không","Quên tả bể bơi"],"dap":["Đấy, câu quan trọng nhất thì Lan quên mất.","Bể bơi thì tả kĩ quá rồi còn gì. Cái Nam cần chỉ là một chữ, đi hay không đi."]},
         {"xoa":true,"noi":"Bài làm của nhiều bạn cũng thế, viết dài mà cô tìm mãi không thấy câu trả lời. Câu đầu tiên, em trả lời thẳng luôn.","bang":"**Câu 1 trả lời thẳng** vào câu hỏi.\nMượn luôn chữ của đề"},
         {"xoa":true,"noi":"Mượn thế nào ư? Đề hỏi, vì sao Tí khóc. Em viết, Tí khóc vì, rồi viết tiếp. Vừa nhanh, vừa không lạc.","bang":"Đề: Vì sao **Tí khóc**?\n→ **Tí khóc vì** nhớ mẹ."},
@@ -315,7 +317,8 @@
         "Ba hôm sau, ổ gà biến mất. Người ta đi qua, chẳng ai xóc, cũng chẳng ai để ý. Chỉ có bà Tư nhìn theo từng chiếc xe, cười móm mém."
       ], "chu": [["ổ gà","chỗ mặt đường bị lõm thành hố nhỏ"],["giậm","lấy chân nện xuống cho chặt"]] },
       "giang": [
-        {"xoa":true,"noi":"Sáng nào mẹ cũng dặn Nam: ngoan nhé con. Nam vâng, rồi quên luôn. Bà thì dặn: qua ngã ba, nhìn bên trái, xe máy hay lao ra lắm.","bang":"Mẹ: “Ngoan nhé con!”\nBà: “Qua ngã ba, nhìn **bên trái**,\nxe máy hay lao ra lắm!”","dang":"chao"},
+        { "mo": true, "noi": "Phần ba của bài Làm phần đọc hiểu trong đề: nêu thông điệp bằng lời của em, đừng chép câu có sẵn.", "dang": "chao" },
+        {"xoa":true,"noi":"Sáng nào mẹ cũng dặn Nam: ngoan nhé con. Nam vâng, rồi quên luôn. Bà thì dặn: qua ngã ba, nhìn bên trái, xe máy hay lao ra lắm.","bang":"Mẹ: “Ngoan nhé con!”\nBà: “Qua ngã ba, nhìn **bên trái**,\nxe máy hay lao ra lắm!”"},
         {"noi":"Theo em, Nam nhớ lời dặn nào hơn?","dang":"nghi","doan":true,"chon":["Lời của bà","Lời của mẹ"],"dap":["Ừ, nghe là biết phải làm gì ngay.","Lời mẹ thương lắm, mà ngoan là làm gì thì Nam chẳng rõ. Lời bà thì nghe là biết phải làm gì ngay."]},
         {"xoa":true,"noi":"Thông điệp là điều câu chuyện muốn nhắn với mình. Viết kiểu ngoan nhé thì ai cũng gật, rồi quên.","bang":"**Thông điệp:** điều bài đọc muốn nhắn với ta\n~~Phải sống tốt. Phải yêu thương mọi người.~~"},
         {"xoa":true,"noi":"Mấy câu ấy đâu có sai. Chỉ là dán vào truyện nào cũng vừa. Đó là phép thử của mình.","bang":"**Phép thử:** dán sang truyện khác mà vẫn vừa\n→ **sáo**, phải viết lại"},

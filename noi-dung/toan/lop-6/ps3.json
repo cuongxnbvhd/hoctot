@@ -9,7 +9,8 @@
       "id": "a",
       "ten": "Cộng phân số",
       "giang": [
-        { "dang": "chao", "noi": "Chào em! Điện thoại của Hà cạn sạch pin. Buổi trưa cắm sạc, được một phần sáu pin. Buổi chiều cắm tiếp, thêm được ba phần tư pin nữa.", "cot": ["Trưa: $1/6$ pin", "Chiều: thêm $3/4$ pin"] },
+        { "mo": true, "noi": "Mở vở ra nào em! Hôm nay mình học Cộng, trừ phân số. Phần đầu chỉ có phép cộng thôi.", "dang": "chao" },
+        { "noi": "Điện thoại của Hà cạn sạch pin. Buổi trưa cắm sạc, được một phần sáu pin. Buổi chiều cắm tiếp, thêm được ba phần tư pin nữa.", "cot": ["Trưa: $1/6$ pin", "Chiều: thêm $3/4$ pin"] },
         { "noi": "Em đoán xem, pin của Hà giờ thế nào rồi?", "doan": true, "chon": ["Đầy rồi", "Gần đầy", "Chưa được nửa"], "dap": ["Nghe thì có vẻ đầy thật. Để biết chắc, mình phải cộng được hai phân số này. Đi từ chỗ dễ trước nhé.", "Em ước lượng có vẻ hợp lý đấy. Nhưng gần là gần bao nhiêu? Muốn biết chắc thì phải cộng được. Đi từ chỗ dễ trước nhé.", "Em nhìn lại xem, riêng buổi chiều đã thêm ba phần tư, quá nửa mất rồi. Muốn biết chính xác thì mình phải cộng. Đi từ chỗ dễ trước nhé."] },
         { "xoa": true, "noi": "Hai phần bảy cộng ba phần bảy. Miếng nào cũng to bằng nhau, nên cứ đếm miếng thôi. Hai miếng, thêm ba miếng nữa. Được mấy miếng em nhỉ?", "hinh": {"loai":"thanh","ds":[{"tu":2,"mau":7,"nhan":"$2/7$"},{"tu":3,"mau":7,"nhan":"$3/7$"}]}, "cho": 3 },
         { "noi": "Năm miếng, mà mỗi miếng vẫn là một phần bảy. Vậy là năm phần bảy. Số miếng thì tăng, còn cỡ miếng có đổi đâu.", "bang": "$2/7 + 3/7 = (2+3)/7 = 5/7$" },
@@ -43,7 +44,8 @@
       "id": "b",
       "ten": "Trừ phân số và dấu âm",
       "giang": [
-        { "dang": "chao", "noi": "Chào em! Trong hộp còn ba phần tư lít sữa. Em rót ra một phần sáu lít. Hỏi còn lại bao nhiêu? Phép cộng em làm được rồi, thì phép này em cũng làm được.", "bang": "$3/4 - 1/6$" },
+        { "mo": true, "noi": "Thầy chào em! Bài Cộng, trừ phân số còn một nửa nữa: trừ phân số, và cách viết dấu âm cho khỏi nhầm.", "dang": "chao" },
+        { "noi": "Trong hộp còn ba phần tư lít sữa. Em rót ra một phần sáu lít. Hỏi còn lại bao nhiêu? Phép cộng em làm được rồi, thì phép này em cũng làm được.", "bang": "$3/4 - 1/6$" },
         { "noi": "Vẫn là miếng to miếng nhỏ, nên vẫn quy đồng về mẫu mười hai. Chín phần, bớt đi hai phần, còn bảy phần. Chỉ khác mỗi dấu cộng thành dấu trừ thôi.", "bang": "$= 9/12 - 2/12 = 7/12$" },
         { "xoa": true, "noi": "Giờ thầy hỏi khó hơn. Có một phần năm, mà lại trừ đi tận ba phần năm. Có ít mà đòi lấy nhiều. Theo em thì sao?", "bang": "$1/5 - 3/5$", "doan": true, "chon": ["Không trừ được", "Ra số âm"], "dap": ["Hồi tiểu học thì đúng là chịu thật. Nhưng lên cấp hai, mình có số âm cứu rồi.", "Em nhớ số âm rồi, tốt quá! Lên cấp hai là mình có thứ ấy để dùng."] },
         { "noi": "Em nghĩ thế này cho dễ. Có một nghìn, mà mua món đồ ba nghìn, thế là nợ hai nghìn, tức là âm hai. Phân số cũng vậy. Một trừ ba là âm hai, còn mẫu vẫn là năm.", "bang": "$= (1-3)/5 = -2/5$" },

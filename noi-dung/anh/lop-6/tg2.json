@@ -3,7 +3,8 @@
   "y": [
     { "id": "a", "ten": "Từ và âm: ba ngày trước Tết",
       "giang": [
-        { "noi": "Chào em! Còn ba ngày nữa là Tết. Tờ giấy ghi việc của mẹ Mai dài chấm đầu gối. Mai chia cho em một nửa đấy, có dám nhận không?", "bang": "📝 🏮\n**Our Tet holiday**\nkì nghỉ Tết của mình", "dang": "chao" },
+        { "mo": true, "noi": "Chào em! Bài hôm nay là Nên và phải. Phần một: những từ để kể chuyện đón năm mới, và hai âm dễ lẫn.", "dang": "chao" },
+        { "noi": "Còn ba ngày nữa là Tết. Tờ giấy ghi việc của mẹ Mai dài chấm đầu gối. Mai chia cho em một nửa đấy, có dám nhận không?", "bang": "📝 🏮\n**Our Tet holiday**\nkì nghỉ Tết của mình" },
         { "xoa": true, "noi": "Việc thứ nhất là đi mua sắm, khệ nệ xách về. Việc thứ hai là dọn nhà, đồ đạc cầm nhẹ tay, đừng có ném.", "noi_theo": 3, "tu": [{ "c": "shopping", "am": "/ˈʃɒpɪŋ/", "n": "việc mua sắm", "tranh": "🛍️", "vd": "My mother loves **shopping** at weekends." }, { "c": "throw", "am": "/θrəʊ/", "n": "ném, vứt", "vd": "Please **throw** the ball to me!" }] },
         { "xoa": true, "noi": "Tối Ba mươi, cả nhà sum họp. Sang mùng Một, bọn trẻ chỉ ngóng đúng một thứ màu đỏ.", "noi_theo": 3, "tu": [{ "c": "family gathering", "am": "/ˈfæməli ˌɡæðərɪŋ/", "n": "buổi sum họp gia đình", "vd": "We have a big **family gathering** at Tet." }, { "c": "lucky money", "am": "/ˈlʌki ˌmʌni/", "n": "tiền mừng tuổi", "tranh": "🧧", "vd": "My uncle gives me **lucky money**." }] },
         { "xoa": true, "noi": "Họ hàng ở xa kéo tới. Mình ra cửa chào đón, rồi chúc nhau năm mới vui vẻ.", "noi_theo": 4, "tu": [{ "c": "relative", "am": "/ˈrelətɪv/", "n": "họ hàng", "vd": "This old man is a **relative** of my father." }, { "c": "welcome", "am": "/ˈwelkəm/", "n": "chào đón", "tranh": "👋", "vd": "Let's **welcome** our friends at the door." }, { "c": "wish", "am": "/wɪʃ/", "n": "chúc", "vd": "I **wish** you a happy new year!" }] },
@@ -36,7 +37,8 @@
       ] },
     { "id": "b", "ten": "Should: bàn tay đặt lên vai",
       "giang": [
-        { "noi": "Chào em! Sáng mùng Một, khách sắp tới mà Nam còn mặc cái áo rách, vừa đi vừa ngáp. Bà nhìn mà toát mồ hôi.", "bang": "👵 😱  🥱 👕", "dang": "chao" },
+        { "mo": true, "noi": "Muốn khuyên bạn một câu thì nói sao? Bài Nên và phải, phần hai: chữ [should], như bàn tay đặt lên vai.", "dang": "chao" },
+        { "noi": "Sáng mùng Một, khách sắp tới mà Nam còn mặc cái áo rách, vừa đi vừa ngáp. Bà nhìn mà toát mồ hôi.", "bang": "👵 😱  🥱 👕" },
         { "xoa": true, "noi": "Bà nói hai câu. Có một câu chỉ kể lại thôi, còn câu kia là khuyên. Em nghe xem câu nào là khuyên.", "nghe": ["You **are wearing** an old shirt.", "You **should wear** a new shirt."], "cho": 4, "dang": "nghi" },
         { "noi": "Câu dưới là lời khuyên. Theo em, chữ nào làm nên lời khuyên ấy?", "doan": true, "chon": ["new", "should"], "dang": "nghi", "dap": ["Chữ ấy là mới, nó tả cái áo thôi. Em nhìn chữ đứng ngay trước [wear] xem.", "Tinh mắt quá! Có chữ ấy đứng trước việc là thành lời khuyên."] },
         { "xoa": true, "noi": "[Should] là nên, [shouldn't] là không nên. Cô hình dung nó như bàn tay bà đặt lên vai: khuyên nhẹ thôi, nghe hay không là ở em.", "bang": "🤲 **should**: nên\n🤲 **shouldn't**: không nên" },
@@ -82,7 +84,8 @@
       ] },
     { "id": "c", "ten": "Must: tấm biển đỏ",
       "giang": [
-        { "noi": "Chào em! Lớp Lan đi thăm viện bảo tàng. Vừa qua cửa đã gặp một dãy biển đỏ, thêm chú gác cửa mặt nghiêm như tượng đá.", "bang": "🏛️ ⛔ 🗿", "dang": "chao" },
+        { "mo": true, "noi": "Hôm nay học nốt bài Nên và phải. Phần ba là chữ [must], nghiêm như một tấm biển đỏ.", "dang": "chao" },
+        { "noi": "Lớp Lan đi thăm viện bảo tàng. Vừa qua cửa đã gặp một dãy biển đỏ, thêm chú gác cửa mặt nghiêm như tượng đá.", "bang": "🏛️ ⛔ 🗿" },
         { "xoa": true, "noi": "Cô giáo thì thầm câu trên. Chú gác cửa chỉ tay lên biển, nói câu dưới. Em nghe xem câu nào nặng hơn.", "nghe": ["You **should** be quiet.", "You **must** be quiet."], "cho": 4, "dang": "nghi" },
         { "noi": "Nếu không làm theo câu của chú gác cửa thì sao nhỉ?", "doan": true, "chon": ["Bị mời ra ngoài", "Chẳng sao cả"], "dang": "nghi", "dap": ["Phải rồi! Đấy là nội quy, đâu phải lời khuyên.", "Lời khuyên thì đúng là chẳng sao. Nhưng chú đang chỉ lên tấm biển, đấy là nội quy cơ em."] },
         { "xoa": true, "noi": "Cả hai đều bảo mình làm một việc. Một bên là lời khuyên, một bên là luật, không làm là có chuyện.", "cot": ["🤲 **should**\nnên\nlời khuyên", "⛔ **must**\nphải\nluật, nội quy"] },

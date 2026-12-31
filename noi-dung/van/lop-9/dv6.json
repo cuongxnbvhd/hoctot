@@ -5,7 +5,8 @@
       "id": "a", "ten": "Cảm nghĩ khác phân tích",
       "bai": {"ten":"Nửa áo mưa","nguon":"Thơ viết riêng cho app","tho":true,"doan":["Mưa trắng đường, xe mẹ nghiêng nghiêng","Nửa áo mưa mẹ nhường con riêng","Con ngồi sau, khô tóc, khô giày","Lưng mẹ ướt mà con chẳng hay.","","Tới cổng trường, con chạy vào ngay","Quên ngoái lại, quên câu chào mẹ","Áo mưa mẹ gấp, run hai tay","Dặn với theo, mưa lấp khe khẽ.","","Chiều nay con tự đạp xe về","Gió tạt ngang, lưng áo ướt đầm","Chợt nhớ nửa áo mưa mẹ che","Mẹ chẳng kể, giờ con mới thấm."]},
       "giang": [
-        {"xoa":true,"noi":"Nam đi xem phim về, mắt đỏ hoe. Chị hỏi: phim hay không? Hay lắm chị ạ, cảm động lắm. Chị hỏi: đoạn nào? Nam bảo: đoạn nào cũng cảm động.","bang":"– Đoạn nào làm em khóc?\n– Đoạn nào cũng **cảm động** ạ.","dang":"chao"},
+        { "mo": true, "noi": "Cô chào em! Bài hôm nay là Cảm nghĩ về một bài thơ. Phần một: cảm nghĩ khác phân tích ở đâu?", "dang": "chao" },
+        {"xoa":true,"noi":"Nam đi xem phim về, mắt đỏ hoe. Chị hỏi: phim hay không? Hay lắm chị ạ, cảm động lắm. Chị hỏi: đoạn nào? Nam bảo: đoạn nào cũng cảm động.","bang":"– Đoạn nào làm em khóc?\n– Đoạn nào cũng **cảm động** ạ."},
         {"xoa":true,"noi":"Chị vẫn chẳng biết phim nói gì. Đề thi cũng hay hỏi như chị của Nam. Lớp bảy em viết cảm nghĩ năm câu rồi, giờ mình kéo lên hai trăm chữ.","bang":"“Viết đoạn văn khoảng 200 chữ, ghi lại **cảm nghĩ** của em về bài thơ sau.”"},
         {"xoa":true,"noi":"Cảm nghĩ với phân tích gần nhau lắm, chỉ khác ở chỗ ai đứng giữa đoạn văn.","cot":["**Phân tích**\nbài thơ đứng giữa\n“Chữ này cho thấy …”","**Cảm nghĩ**\nem đứng giữa\n“Đọc tới chữ này, em …”"]},
         {"xoa":true,"noi":"Em đọc hai dòng này, rồi nghĩ xem trong lòng mình thấy gì. Không có câu trả lời sai đâu.","bang":"“Bà cất viên kẹo trong túi áo\nCháu về, viên kẹo đã chảy mềm.”","cho":8,"dang":"nghi"},
@@ -61,7 +62,8 @@
     {
       "id": "b", "ten": "Viết cảm nghĩ mà không than ôi",
       "giang": [
-        {"xoa":true,"noi":"Nam kể chuyện ma, cứ một câu lại hét: sợ lắm, sợ kinh khủng. Cả nhà ngáp. Bé Na hạ giọng: rồi cái ghế, nó tự quay lại. Ai cũng rụt chân lên.","bang":"Nam: **sợ lắm! sợ kinh khủng!**\nNa: rồi cái ghế … nó tự quay lại","dang":"chao"},
+        { "mo": true, "noi": "Viết cảm nghĩ mà không cần than ôi, được không em? Đó là phần hai của bài Cảm nghĩ về một bài thơ.", "dang": "chao" },
+        {"xoa":true,"noi":"Nam kể chuyện ma, cứ một câu lại hét: sợ lắm, sợ kinh khủng. Cả nhà ngáp. Bé Na hạ giọng: rồi cái ghế, nó tự quay lại. Ai cũng rụt chân lên.","bang":"Nam: **sợ lắm! sợ kinh khủng!**\nNa: rồi cái ghế … nó tự quay lại"},
         {"xoa":true,"noi":"Hét lên là sợ thì chẳng ai sợ. Viết ôi, cảm động biết bao thì cũng chẳng ai cảm động. Muốn người đọc thấy, phải cho họ nhìn cái ghế.","bang":"“**Ôi**, bài thơ cảm động **biết bao**!”\n→ cái ghế đâu?"},
         {"xoa":true,"noi":"Cô viết thử một câu than, rồi tự sửa. Em nhìn xem cô thay bằng gì.","hinh":{"loai":"vo","nhan":["Than","Sửa"],"dong":["~~Ôi, đọc xong bài thơ, em xúc động nghẹn ngào biết bao!~~","Đọc xong dòng cuối, em ngồi im một lúc, rồi giở lại đọc từ đầu."]},"cho":6},
         {"xoa":true,"noi":"Cô không nói xúc động nữa. Cô kể mình đã làm gì: ngồi im, giở lại đọc. Người đọc tự hiểu là cô xúc động.","bang":"Thay lời than bằng **việc em làm**:\nngồi im, đọc lại, gọi điện, nhìn sang mẹ …"},

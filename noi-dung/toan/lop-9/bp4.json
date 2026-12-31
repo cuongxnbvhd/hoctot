@@ -9,7 +9,8 @@
       "id": "a",
       "ten": "Thêm người, bớt tiền",
       "giang": [
-        { "dang": "chao", "noi": "Chào em! Nhóm Minh thuê xe đi chơi hết một triệu hai, chia đều nhau trả. Minh rủ thêm hai bạn nữa. Mỗi người phải trả nhiều lên hay ít đi?", "bang": "Tiền thuê xe: 1200 nghìn đồng", "cho": 3 },
+        { "mo": true, "noi": "Thầy chào em! Hôm nay thầy trò mình giải Bài toán có ẩn ở mẫu. Phần một là chuyện chia tiền khi có thêm người.", "dang": "chao" },
+        { "noi": "Nhóm Minh thuê xe đi chơi hết một triệu hai, chia đều nhau trả. Minh rủ thêm hai bạn nữa. Mỗi người phải trả nhiều lên hay ít đi?", "bang": "Tiền thuê xe: 1200 nghìn đồng", "cho": 3 },
         { "noi": "Ít đi chứ! Cùng một số tiền, càng đông người thì phần mỗi người càng nhỏ. Mỗi người trả bằng tổng số tiền chia cho số người.", "bang": "Mỗi người = tổng tiền : số người" },
         { "xoa": true, "noi": "Đề cho biết thêm: nhờ có hai bạn mới, mỗi người bớt được một trăm nghìn. Hỏi lúc đầu nhóm có mấy người?", "bang": "Thuê xe hết 1200 nghìn đồng, chia đều.\nThêm 2 người thì mỗi người bớt 100 nghìn.\nLúc đầu có mấy người?" },
         { "xoa": true, "noi": "Gọi số người lúc đầu là x, là số tự nhiên khác không. Thầy kẻ bảng hai cột, lúc đầu và lúc sau, rồi điền từng ô.", "hinh": { "loai": "bang", "hang": [["Thuê xe", "Lúc đầu", "Lúc sau"], ["Số người", "$x$", "$x + 2$"], ["Mỗi người trả", "$1200/x$", "$1200/(x + 2)$"]] } },
@@ -43,7 +44,8 @@
       "id": "b",
       "ten": "Nhanh hơn thì đến sớm",
       "giang": [
-        { "dang": "chao", "noi": "Chào em! Hai chú giao hoa cùng xuất phát, cùng đi một quãng đường. Một chú đi xe máy, một chú lái ô tô chạy nhanh hơn. Ai đi mất nhiều thời gian hơn?", "bang": "Cùng xuất phát, cùng một quãng đường:\nxe máy đi chậm hơn, ô tô đi nhanh hơn", "cho": 3 },
+        { "mo": true, "noi": "Học tiếp Bài toán có ẩn ở mẫu nhé em. Phần hai là những bài đi đường: tìm vận tốc của từng xe.", "dang": "chao" },
+        { "noi": "Hai chú giao hoa cùng xuất phát, cùng đi một quãng đường. Một chú đi xe máy, một chú lái ô tô chạy nhanh hơn. Ai đi mất nhiều thời gian hơn?", "bang": "Cùng xuất phát, cùng một quãng đường:\nxe máy đi chậm hơn, ô tô đi nhanh hơn", "cho": 3 },
         { "noi": "Chú đi xe máy! Chậm hơn thì lâu hơn. Thời gian bằng quãng đường chia cho vận tốc, nên chưa biết vận tốc thì ẩn sẽ nằm ở mẫu.", "bang": "Thời gian = quãng đường : vận tốc" },
         { "xoa": true, "noi": "Em đọc đề cùng thầy. Đường dài một trăm hai mươi cây số. Mỗi giờ ô tô đi hơn xe máy hai mươi cây, nên tới sớm hơn một giờ.", "bang": "Quãng đường dài 120 km.\nMỗi giờ ô tô đi hơn xe máy 20 km\nnên tới sớm hơn 1 giờ.\nTính vận tốc mỗi xe." },
         { "xoa": true, "noi": "Gọi vận tốc xe máy là x, lớn hơn không. Ô tô là x cộng hai mươi. Kẻ bảng rồi ghi thời gian của từng xe.", "hinh": { "loai": "bang", "hang": [["Hai xe", "Xe máy", "Ô tô"], ["Vận tốc (km/h)", "$x$", "$x + 20$"], ["Thời gian (giờ)", "$120/x$", "$120/(x + 20)$"]] } },
@@ -78,7 +80,8 @@
       "id": "c",
       "ten": "Làm nhanh hơn thì xong sớm",
       "giang": [
-        { "dang": "chao", "noi": "Chào em! Cô thợ may nhận may một trăm hai mươi chiếc túi vải, đã hẹn ngày giao. Mỗi ngày cô cố may thêm mười chiếc so với dự định. Túi xong sớm hay muộn?", "bang": "Phải may 120 túi\nMỗi ngày may thêm 10 túi so với dự định", "cho": 3 },
+        { "mo": true, "noi": "Hôm nay học nốt phần ba của Bài toán có ẩn ở mẫu. Lần này là chuyện làm việc: mỗi ngày làm được bao nhiêu?", "dang": "chao" },
+        { "noi": "Cô thợ may nhận may một trăm hai mươi chiếc túi vải, đã hẹn ngày giao. Mỗi ngày cô cố may thêm mười chiếc so với dự định. Túi xong sớm hay muộn?", "bang": "Phải may 120 túi\nMỗi ngày may thêm 10 túi so với dự định", "cho": 3 },
         { "noi": "Xong sớm! Số ngày bằng tổng số túi chia cho số túi may mỗi ngày. Vẫn là phép chia, y như chia tiền thuê xe thôi.", "bang": "Số ngày = tổng số túi : số túi mỗi ngày" },
         { "xoa": true, "noi": "Đề bài thế này: nhờ may thêm mà cô xong sớm một ngày. Vậy lúc đầu cô định may mỗi ngày bao nhiêu chiếc?", "bang": "Phải may 120 túi.\nMỗi ngày may thêm 10 túi nên xong sớm 1 ngày.\nDự định mỗi ngày may mấy túi?" },
         { "xoa": true, "noi": "Gọi số túi định may mỗi ngày là x, số tự nhiên khác không. Thực tế mỗi ngày may x cộng mười. Rồi ghi số ngày của từng cột.", "hinh": { "loai": "bang", "hang": [["May túi", "Dự định", "Thực tế"], ["Mỗi ngày", "$x$", "$x + 10$"], ["Số ngày", "$120/x$", "$120/(x + 10)$"]] } },

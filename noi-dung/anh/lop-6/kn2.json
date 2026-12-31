@@ -3,7 +3,8 @@
   "y": [
     { "id": "a", "ten": "Thirteen hay thirty, giờ, ngày",
       "giang": [
-        { "noi": "Chào em! Nam gọi điện đặt bánh sinh nhật, dặn cắm [thirteen] cây nến. Bánh tới, trên mặt cắm đủ ba mươi cây! Mẹ hỏi: con ba mươi tuổi từ hôm nào đấy?", "bang": "🎂 thirteen 🕯️ … hay thirty 🕯️?", "dang": "chao" },
+        { "mo": true, "noi": "Chào em! Hôm nay học bài Nghe số, giờ, tên. Phần một dễ lẫn lắm: [thirteen] hay [thirty]?", "dang": "chao" },
+        { "noi": "Nam gọi điện đặt bánh sinh nhật, dặn cắm [thirteen] cây nến. Bánh tới, trên mặt cắm đủ ba mươi cây! Mẹ hỏi: con ba mươi tuổi từ hôm nào đấy?", "bang": "🎂 thirteen 🕯️ … hay thirty 🕯️?" },
         { "xoa": true, "noi": "Tại hai con số này nghe na ná nhau. Em nghe kĩ nhé, chúng khác nhau ở đâu?", "cot": ["**13**\nthirteen", "**30**\nthirty"], "nghe": ["Thirteen.", "Thirty."], "cho": 3, "dang": "nghi" },
         { "noi": "Theo em thì khác ở chỗ nào?", "doan": true, "chon": ["Khác ở khúc đuôi", "Khác ở khúc đầu"], "dang": "nghi", "dap": ["Tai chuẩn đấy! Khúc đầu y như nhau, còn khúc đuôi thì một bên dài, một bên cụt.", "Khúc đầu hai chữ y như nhau thôi em. Em bấm loa nghe lại, để ý khúc đuôi nhé."] },
         { "xoa": true, "noi": "Số mười mấy có đuôi [teen], kéo dài như đang ngân. Số tròn chục có đuôi [ty], ngắn cụt. Em nghe rồi nói theo.", "cot": ["14 four**teen**\n15 fif**teen**", "40 **for**ty\n50 **fif**ty"], "nghe": ["Fourteen, forty.", "Fifteen, fifty."], "noi_theo": 7 },
@@ -50,7 +51,8 @@
       ] },
     { "id": "b", "ten": "Nghe đánh vần, điền một từ",
       "giang": [
-        { "noi": "Chào em! Thầy người Anh hỏi tên, Minh đánh vần rất to: em, i, en, hát. Thầy ghi ba chữ [Men], rồi ngồi im đợi Minh hát!", "bang": "Minh: em, i, en, **hát** 🎤\nThầy: M, E, N…?", "dang": "chao" },
+        { "mo": true, "noi": "Bài Nghe số, giờ, tên, phần hai, em cầm bút sẵn nhé: nghe đánh vần, rồi điền một từ.", "dang": "chao" },
+        { "noi": "Thầy người Anh hỏi tên, Minh đánh vần rất to: em, i, en, hát. Thầy ghi ba chữ [Men], rồi ngồi im đợi Minh hát!", "bang": "Minh: em, i, en, **hát** 🎤\nThầy: M, E, N…?" },
         { "xoa": true, "noi": "Oan cho thầy quá. Chữ cái tiếng Anh đọc khác tiếng mình. Lạ nhất là ba chữ này, em nghe nhé.", "cot": ["**A** gần như ây\n**E** gần như i", "**I** gần như ai"], "nghe": ["A.", "E.", "I."], "cho": 3, "dang": "nghi" },
         { "noi": "Vậy người Anh nghe tiếng i thì viết ra chữ nào?", "doan": true, "chon": ["chữ I", "chữ E"], "dang": "nghi", "dap": ["Minh cũng tưởng thế đấy, nên thầy mới ghi nhầm. Người Anh nghe tiếng i là viết ra chữ [E].", "Hiểu ra rồi nhé! Thế nên thầy mới ghi thành [Men] chứ có phải thầy lãng tai đâu."] },
         { "xoa": true, "noi": "Năm chữ này em phải thuộc trước, vì tên nào cũng có. Nghe rồi nói theo, nói hai lượt nhé.", "bang": "A · E · I · O · U", "nghe": ["A, E, I, O, U."], "noi_theo": 7 },

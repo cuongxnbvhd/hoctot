@@ -4,7 +4,8 @@
     {
       "id": "a", "ten": "Dẫn trực tiếp, dẫn gián tiếp",
       "giang": [
-        {"xoa":true,"noi":"Ông gọi điện lên. Nam nghe máy, mẹ đang ở dưới bếp hỏi vọng ra: ông bảo gì đấy con?","bang":"Mẹ: “Ông bảo gì đấy con?”","dang":"chao"},
+        { "mo": true, "noi": "Hôm nay mình học bài Dẫn lời, ghi nguồn. Phần một: dẫn trực tiếp, dẫn gián tiếp.", "dang": "chao" },
+        {"xoa":true,"noi":"Ông gọi điện lên. Nam nghe máy, mẹ đang ở dưới bếp hỏi vọng ra: ông bảo gì đấy con?","bang":"Mẹ: “Ông bảo gì đấy con?”"},
         {"xoa":true,"noi":"Nam có hai cách trả lời. Cách một, nói lại y nguyên từng chữ của ông.","bang":"Ông bảo: **“Chủ nhật ông lên. Nhớ để phần ông cái cổ cánh.”**"},
         {"xoa":true,"noi":"Cách hai, Nam kể lại ý của ông bằng lời của mình. Chữ thì đã khác, mà ý vẫn đủ.","bang":"Ông bảo chủ nhật này ông lên, dặn nhà mình để phần ông cái cổ cánh."},
         {"xoa":true,"noi":"Cách một, giữ nguyên từng chữ, gọi là dẫn trực tiếp. Dấu hiệu dễ thấy là hai chấm và ngoặc kép.","bang":"**Dẫn trực tiếp**\ngiữ nguyên từng chữ\ncó “…”, thường có dấu :","cho":6},
@@ -36,7 +37,8 @@
     {
       "id": "b", "ten": "Ghi nguồn cho đàng hoàng",
       "giang": [
-        {"xoa":true,"noi":"Bi khoe bức tranh con hổ, bảo con vẽ đấy. Cả nhà trầm trồ. Rồi chị Na lật mặt sau, còn nguyên vết giấy than.","bang":"“Con vẽ đấy!”\nmặt sau: vết giấy than","dang":"chao"},
+        { "mo": true, "noi": "Mượn đồ thì phải nói một tiếng, mượn lời cũng vậy. Bài Dẫn lời, ghi nguồn, phần hai: ghi nguồn cho đàng hoàng.", "dang": "chao" },
+        {"xoa":true,"noi":"Bi khoe bức tranh con hổ, bảo con vẽ đấy. Cả nhà trầm trồ. Rồi chị Na lật mặt sau, còn nguyên vết giấy than.","bang":"“Con vẽ đấy!”\nmặt sau: vết giấy than"},
         {"xoa":true,"noi":"Tranh can lại thì vẫn đẹp, có gì xấu đâu. Cái làm cả nhà buồn là hai chữ con vẽ.","bang":"can lại: không sao\nbảo là **“con vẽ”**: có sao"},
         {"xoa":true,"noi":"Cũng hôm ấy, mẹ bưng ra đĩa bánh gai. Mẹ bảo: công thức của bà, mẹ làm theo. Ai cũng khen cả mẹ lẫn bà.","bang":"Mẹ: “Công thức của bà, mẹ làm theo.”\n→ khen cả mẹ, cả bà"},
         {"xoa":true,"noi":"Bài văn cũng thế. Lấy lời, lấy ý của người khác mà giấu đi thì gọi là đạo văn. Nói rõ của ai thì gọi là ghi nguồn.","bang":"giấu đi → **đạo văn**\nnói rõ của ai → **ghi nguồn**"},

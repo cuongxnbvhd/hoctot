@@ -21,7 +21,8 @@
         "Bao giờ cô lấy chồng?”"
       ], "chu": [["thầy me","bố mẹ, cách gọi ở miền Bắc ngày xưa"],["quai thao","dây tua thả hai bên vành nón của con gái ngày xưa"],["dải yếm đào","dải buộc cái yếm màu hồng"],["quần lĩnh, áo the","quần áo may bằng tơ mỏng, mặc ngày lễ"]] },
       "giang": [
-        {"xoa":true,"noi":"Bài hát mới ra, Nam nghe hai lần là thuộc. Bài cũ môn Sử, Nam đọc mười lần vẫn quên. Lạ không em?","bang":"Bài hát: nghe 2 lần, **thuộc**\nBài cũ: đọc 10 lần, **quên**","dang":"chao"},
+        { "mo": true, "noi": "Chào em! Tên bài hôm nay là Đọc thơ. Phần một nghe bằng tai: thể thơ, vần và nhịp.", "dang": "chao" },
+        {"xoa":true,"noi":"Bài hát mới ra, Nam nghe hai lần là thuộc. Bài cũ môn Sử, Nam đọc mười lần vẫn quên. Lạ không em?","bang":"Bài hát: nghe 2 lần, **thuộc**\nBài cũ: đọc 10 lần, **quên**"},
         {"noi":"Theo em, vì sao lời hát lại dễ thuộc thế?","dang":"nghi","doan":true,"chon":["Vì có vần, có nhịp","Vì lời hát ngắn"],"dap":["Chính nó. Tiếng này gọi tiếng kia, đọc câu trước là bật ra câu sau.","Ngắn cũng dễ hơn thật. Nhưng còn một bí quyết nữa, giấu trong tai mình."]},
         {"xoa":true,"noi":"Thơ cũng dùng bí quyết ấy. Đọc một bài thơ, đầu tiên em đếm: mỗi dòng mấy tiếng?","bang":"**Bước 1:** đếm số tiếng mỗi dòng"},
         {"xoa":true,"noi":"Đếm thử hai dòng này nhé. Dòng trên mấy tiếng, dòng dưới mấy tiếng?","bang":"Trâu ơi ta bảo trâu này\nTrâu ra ngoài ruộng trâu cày với ta\n(Ca dao)","cho":7,"dang":"nghi"},
@@ -99,7 +100,8 @@
         "Ôm chầm lấy lưng bà."
       ], "chu": [["ấp","áp sát vào cho ấm"],["ngỡ","tưởng như là"],["ngóng","trông chờ"]] },
       "giang": [
-        {"xoa":true,"noi":"Máy của mẹ báo có tin nhắn, chỉ vỏn vẹn một câu, từ số lạ. Thế mà mẹ đọc xong, mắt đỏ hoe.","bang":"“Trời rét rồi, nhớ mặc ấm nghe con.”","dang":"chao"},
+        { "mo": true, "noi": "Đọc thơ mà như nghe ai đó thủ thỉ. Bài Đọc thơ, phần hai: ai nói với ai, lòng ra sao?", "dang": "chao" },
+        {"xoa":true,"noi":"Máy của mẹ báo có tin nhắn, chỉ vỏn vẹn một câu, từ số lạ. Thế mà mẹ đọc xong, mắt đỏ hoe.","bang":"“Trời rét rồi, nhớ mặc ấm nghe con.”"},
         {"noi":"Theo em, ai gửi tin nhắn này?","dang":"nghi","doan":true,"chon":["Bà ngoại","Một người bạn"],"dap":["Cô cũng đoán thế. Số thì lạ, mà lời thì quen lắm.","Bạn của mẹ thì đâu có gọi mẹ là con. Em nhìn chữ cuối cùng nhé."]},
         {"xoa":true,"noi":"Chỉ một chữ con, em đoán được người nói, người nghe. Chữ rét, chữ ấm, em đoán được cả tấm lòng. Đọc thơ y hệt thế.","bang":"**Ai nói? Nói với ai?**\n**Lòng người ấy ra sao?**"},
         {"xoa":true,"noi":"Người đang nói trong bài thơ, sách gọi là nhân vật trữ tình. Người ấy chưa chắc là nhà thơ đâu nhé.","bang":"**Nhân vật trữ tình:** người đang nói lòng mình trong bài thơ"},

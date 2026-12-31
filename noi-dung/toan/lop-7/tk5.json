@@ -9,7 +9,8 @@
       "id": "a",
       "ten": "Đường gấp khúc kể chuyện gì?",
       "giang": [
-        { "dang": "chao", "noi": "Chào em! Nam chạy quanh sân trường, tay đeo cái đồng hồ đo nhịp tim. Cứ hai phút, đồng hồ lại ghi một số.", "hinh": { "loai": "bang", "hang": [["Phút thứ", "0", "2", "4", "6", "8"], ["Nhịp tim", "80", "140", "150", "160", "120"]] } },
+        { "mo": true, "noi": "Chào em! Tên bài hôm nay là Biểu đồ đoạn thẳng. Mình nghe xem đường gấp khúc kể chuyện gì.", "dang": "chao" },
+        { "noi": "Nam chạy quanh sân trường, tay đeo cái đồng hồ đo nhịp tim. Cứ hai phút, đồng hồ lại ghi một số.", "hinh": { "loai": "bang", "hang": [["Phút thứ", "0", "2", "4", "6", "8"], ["Nhịp tim", "80", "140", "150", "160", "120"]] } },
         { "noi": "Đố em, lúc nào Nam mệt nhất?", "doan": true, "chon": ["Phút thứ sáu", "Phút cuối cùng"], "dap": ["Hợp lí lắm! Phút thứ sáu tim đập nhanh nhất, một trăm sáu mươi nhịp.", "Nghe có lí, mà phút cuối tim lại đập chậm hơn rồi. Phút thứ sáu mới là nhanh nhất."] },
         { "xoa": true, "noi": "Giờ thay mỗi số bằng một chấm tròn, rồi nối các chấm liền nhau lại. Trông như một dãy núi nhỏ! Đây là biểu đồ đoạn thẳng.", "hinh": { "loai": "doan", "ten": ["Phút 0", "Phút 2", "Phút 4", "Phút 6", "Phút 8"], "so": ["80", "140", "150", "160", "120"], "den": 160, "buoc": 20, "don_vi": "nhịp", "cao": 180 } },
         { "noi": "Hàng dưới là thời gian, đi từ trái sang phải. Còn đọc số thì y như biểu đồ cột: từ chấm tròn, em dóng ngang sang trái." },
@@ -41,7 +42,8 @@
       "id": "b",
       "ten": "Tăng, giảm bao nhiêu phần trăm?",
       "giang": [
-        { "dang": "chao", "noi": "Chào em! Nhà bác của Hà có vườn tre, mấy năm nay cò kéo về đậu trắng cả ngọn. Năm nào bác cũng đếm rồi ghi lại.", "hinh": { "loai": "doan", "ten": ["Năm 1", "Năm 2", "Năm 3", "Năm 4"], "so": ["200", "250", "300", "240"], "den": 300, "buoc": 50, "don_vi": "con", "ghi": true, "cao": 180 } },
+        { "mo": true, "noi": "Tăng thì tăng bao nhiêu, giảm thì giảm mấy phần trăm? Đó là phần hai của bài Biểu đồ đoạn thẳng.", "dang": "chao" },
+        { "noi": "Nhà bác của Hà có vườn tre, mấy năm nay cò kéo về đậu trắng cả ngọn. Năm nào bác cũng đếm rồi ghi lại.", "hinh": { "loai": "doan", "ten": ["Năm 1", "Năm 2", "Năm 3", "Năm 4"], "so": ["200", "250", "300", "240"], "den": 300, "buoc": 50, "don_vi": "con", "ghi": true, "cao": 180 } },
         { "noi": "Nhìn đường gấp khúc này, em kể xem đàn cò lúc nào tăng, lúc nào giảm?", "cho": 5 },
         { "noi": "Ba năm đầu đàn cò cứ đông dần. Năm cuối thì ít đi, vì có cơn bão làm gãy mất nhiều tre." },
         { "xoa": true, "noi": "Năm thứ hai tăng bao nhiêu con? Lấy số sau trừ số trước: hai trăm năm mươi trừ hai trăm, thêm được năm mươi con.", "hinh": { "loai": "doan", "ten": ["Năm 1", "Năm 2", "Năm 3", "Năm 4"], "so": ["200", "250", "300", "240"], "den": 300, "buoc": 50, "don_vi": "con", "ghi": true, "cao": 110, "sang": [0, 1] }, "bang": "Tăng: $250 - 200 = 50$ (con)" },

@@ -9,7 +9,8 @@
       "id": "a",
       "ten": "Căn thức xác định khi nào?",
       "giang": [
-        { "dang": "chao", "noi": "Chào em! Đo vết phanh trên mặt đường khô, người ta đoán được xe chạy nhanh cỡ nào. Vết phanh mười tám mét thì xe chạy chừng sáu mươi ki lô mét một giờ.", "bang": "Vết phanh dài $s$ mét: vận tốc chừng $sqrt(200s)$ km/h\n$~s = 18$: $sqrt(200 * 18) = sqrt(3600) = 60$" },
+        { "mo": true, "noi": "Hôm nay học bài Căn thức và điều kiện. Câu hỏi của phần một: căn thức xác định khi nào?", "dang": "chao" },
+        { "noi": "Đo vết phanh trên mặt đường khô, người ta đoán được xe chạy nhanh cỡ nào. Vết phanh mười tám mét thì xe chạy chừng sáu mươi ki lô mét một giờ.", "bang": "Vết phanh dài $s$ mét: vận tốc chừng $sqrt(200s)$ km/h\n$~s = 18$: $sqrt(200 * 18) = sqrt(3600) = 60$" },
         { "dang": "nghi", "noi": "Trong dấu căn giờ có cả chữ. Muốn tính thì thay số vào chữ, rồi lấy căn. Vết phanh dài tám mét thì sao, em tính thử xem.", "bang": "$~s = 8$: $sqrt(200 * 8) = ?$", "cho": 6 },
         { "xoa": true, "noi": "Căn của một nghìn sáu trăm là bốn mươi. Dấu căn mà bên trong là một biểu thức như thế gọi là căn thức bậc hai.", "bang": "$sqrt(200 * 8) = sqrt(1600) = 40$ (km/h)\n**Căn thức bậc hai**: $sqrt(200s)$, $sqrt(x - 3)$, $sqrt(5 - 2x)$" },
         { "dang": "nghi", "xoa": true, "noi": "Lấy căn của x trừ ba nhé. Thay x bằng bảy thì được căn bốn, là hai. Còn thay x bằng một thì sao?", "bang": "$~x = 7$: $sqrt(7 - 3) = sqrt(4) = 2$\n$~x = 1$: $sqrt(1 - 3) = ?$", "cho": 4 },
@@ -43,7 +44,8 @@
       "id": "b",
       "ten": "Căn của biểu thức bình phương",
       "giang": [
-        { "dang": "chao", "noi": "Đồng hồ nhà Nam chạy nhanh năm phút, đồng hồ nhà Hà chạy chậm năm phút. Theo em, đồng hồ nhà ai lệch nhiều hơn?", "bang": "Nhà Nam: nhanh 5 phút, ghi $5$\nNhà Hà: chậm 5 phút, ghi $-5$", "doan": true, "chon": ["Nhà Nam", "Nhà Hà", "Như nhau"], "dap": ["Nhanh thì cũng là lệch thôi em ạ. Mình xem lại số phút lệch nhé.", "Chậm thì cũng là lệch thôi em ạ. Mình xem lại số phút lệch nhé.", "Đúng ý thầy rồi! Nhanh hay chậm thì cũng lệch năm phút."] },
+        { "mo": true, "noi": "Bình phương rồi lại lấy căn thì ra gì? Bài Căn thức và điều kiện, phần hai: căn của một biểu thức bình phương.", "dang": "chao" },
+        { "noi": "Đồng hồ nhà Nam chạy nhanh năm phút, đồng hồ nhà Hà chạy chậm năm phút. Theo em, đồng hồ nhà ai lệch nhiều hơn?", "bang": "Nhà Nam: nhanh 5 phút, ghi $5$\nNhà Hà: chậm 5 phút, ghi $-5$", "doan": true, "chon": ["Nhà Nam", "Nhà Hà", "Như nhau"], "dap": ["Nhanh thì cũng là lệch thôi em ạ. Mình xem lại số phút lệch nhé.", "Chậm thì cũng là lệch thôi em ạ. Mình xem lại số phút lệch nhé.", "Đúng ý thầy rồi! Nhanh hay chậm thì cũng lệch năm phút."] },
         { "noi": "Độ lệch là giá trị tuyệt đối: của năm hay của âm năm đều là năm. Dấu căn của một bình phương cũng tính kiểu ấy.", "bang": "$|5| = |-5| = 5$\n$sqrt(5^2) = sqrt((-5)^2) = 5$" },
         { "xoa": true, "noi": "Chặng trước dưới dấu căn là bình phương của số. Giờ là bình phương của cả một biểu thức, thì luật vẫn thế.", "bang": "$sqrt(A^2) = |A|$\nVí dụ: $sqrt(x^2) = |x|$, $sqrt((x - 4)^2) = |x - 4|$" },
         { "dang": "nghi", "xoa": true, "noi": "Khác ở chỗ: x là chữ, chưa biết âm hay dương. Nên đề thường cho thêm điều kiện. Cho x bé hơn không, thì căn của x bình phương là gì?", "bang": "$sqrt(x^2) = |x|$, biết $~x < 0$", "cho": 5 },
@@ -75,7 +77,8 @@
       "id": "c",
       "ten": "Điều kiện khi căn nằm ở mẫu",
       "giang": [
-        { "dang": "chao", "noi": "Cửa kho nhà ông có hai cái chốt, muốn vào thì phải mở được cả hai. Biểu thức vừa có căn vừa có mẫu cũng cài hai chốt như thế.", "bang": "$1/(sqrt(x) - 2)$" },
+        { "mo": true, "noi": "Căn mà nằm ở dưới mẫu thì phải cẩn thận gấp đôi. Đó là phần ba của bài Căn thức và điều kiện.", "dang": "chao" },
+        { "noi": "Cửa kho nhà ông có hai cái chốt, muốn vào thì phải mở được cả hai. Biểu thức vừa có căn vừa có mẫu cũng cài hai chốt như thế.", "bang": "$1/(sqrt(x) - 2)$" },
         { "noi": "Chốt thứ nhất là dấu căn: x phải không âm. Chốt thứ hai là mẫu: mẫu phải khác không, như hồi em học phân thức lớp tám.", "bang": "Dấu căn: $~x >= 0$\nMẫu: $~sqrt(x) - 2 != 0$, tức là $~sqrt(x) != 2$" },
         { "dang": "nghi", "xoa": true, "noi": "Căn x khác hai. Muốn biết x phải khác số nào, em trả lời câu này đã: căn x bằng hai khi x bằng mấy?", "bang": "$~sqrt(x) = 2$", "cho": 4 },
         { "noi": "Khi x bằng bốn, vì hai bình phương là bốn. Vậy x phải khác bốn, chứ không phải khác hai. Gộp hai chốt lại, em ghi cả hai điều kiện.", "bang": "$~sqrt(x) = 2$ khi $~x = 2^2 = 4$\nĐiều kiện: $~x >= 0$ và $~x != 4$" },

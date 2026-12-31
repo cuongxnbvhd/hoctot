@@ -9,7 +9,8 @@
       "id": "a",
       "ten": "Ba cạnh của tam giác vuông",
       "giang": [
-        { "dang": "chao", "noi": "Chào em! Nhà Hà mới mua ti vi. Người bán bảo màn hình ấy năm mươi in. Con số năm mươi đo từ chỗ nào tới chỗ nào nhỉ?", "hinh": { "loai": "phang", "cao": 150, "diem": { "a": "0 0", "b": "8 0", "c": "8 4,5", "d": "0 4,5" }, "doan": "abcda" } },
+        { "mo": true, "noi": "Chào em! Bài hôm nay nổi tiếng khắp thế giới: Định lí Pi ta go. Phần một nói về ba cạnh của tam giác vuông.", "dang": "chao" },
+        { "noi": "Nhà Hà mới mua ti vi. Người bán bảo màn hình ấy năm mươi in. Con số năm mươi đo từ chỗ nào tới chỗ nào nhỉ?", "hinh": { "loai": "phang", "cao": 150, "diem": { "a": "0 0", "b": "8 0", "c": "8 4,5", "d": "0 4,5" }, "doan": "abcda" } },
         { "noi": "Em đoán xem người ta đo kiểu gì?", "doan": true, "chon": ["Đo bề ngang", "Đo xéo từ góc này sang góc kia"], "dap": ["Nghe hợp lý, mà không phải đâu. Người ta kéo thước đo xéo cơ.", "Em rành ti vi ghê! Người ta kéo thước đo xéo đấy."] },
         { "xoa": true, "noi": "Bề ngang, bề dọc và đường xéo làm thành một tam giác vuông. Biết ngang, biết dọc, liệu có tính ra đường xéo mà khỏi đo không?", "hinh": { "loai": "phang", "cao": 170, "diem": { "a": "0 0", "b": "8 0", "c": "8 4,5", "d": "0 4,5" }, "doan": "abcda", "cam": "ac", "vuong": "abc" }, "cho": 4 },
         { "xoa": true, "noi": "Thử với tam giác vuông có hai cạnh ba và bốn. Dựng một hình vuông lên mỗi cạnh. Hai hình nhỏ có chín ô và mười sáu ô.", "hinh": { "loai": "phang", "cao": 215, "diem": { "A": "0 0", "B": "0 3", "C": "4 0", "d": "-3 0", "e": "-3 3", "f": "4 -4", "g": "0 -4", "h": "3 7", "i": "7 4" }, "doan": "ABCA AdeB CfgA BhiC", "to": ["AdeB", "ACfg"], "vuong": "BAC" } },
@@ -46,7 +47,8 @@
       "id": "b",
       "ten": "Tam giác vuông đồng dạng",
       "giang": [
-        { "dang": "chao", "noi": "Chào em, sắp lên tới đỉnh núi rồi! Minh muốn biết cây bàng ở sân trường cao mấy mét. Minh không trèo, chỉ xin một cái gương nhỏ.", "hinh": { "loai": "phang", "diem": { "A": "0 0", "B": "0 6", "G": "8 0", "C": "10 0", "D": "10 1,5" }, "doan": "AGC AB CD", "cam": "", "vuong": "BAG DCG", "cao": 190 } },
+        { "mo": true, "noi": "Sắp lên tới đỉnh núi rồi em! Bài Định lí Pi ta go, phần hai: tam giác vuông đồng dạng.", "dang": "chao" },
+        { "noi": "Minh muốn biết cây bàng ở sân trường cao mấy mét. Minh không trèo, chỉ xin một cái gương nhỏ.", "hinh": { "loai": "phang", "diem": { "A": "0 0", "B": "0 6", "G": "8 0", "C": "10 0", "D": "10 1,5" }, "doan": "AGC AB CD", "cam": "", "vuong": "BAG DCG", "cao": 190 } },
         { "noi": "Minh đặt gương nằm trên mặt đất, rồi lùi dần tới lúc thấy ngọn cây trong gương. Em đoán xem, thế đã đủ để tính chưa?", "doan": true, "chon": ["Đủ rồi", "Còn thiếu"], "dap": ["Tự tin quá! Thêm cái thước dây nữa thôi là xong.", "Đúng là còn thiếu một thứ: cái thước dây. Có nó là xong."] },
         { "xoa": true, "noi": "Ánh sáng từ ngọn cây chạm gương rồi hắt lên mắt Minh. Lúc tới và lúc hắt đi, nó tạo với mặt đất hai góc bằng nhau.", "hinh": { "loai": "phang", "diem": { "A": "0 0", "B": "0 6", "G": "8 0", "C": "10 0", "D": "10 1,5" }, "doan": "AGC AB CD", "cam": "BGD", "vuong": "BAG DCG", "cao": 190, "goc": [["BGA", "", 1], ["DGC", "", 1]] } },
         { "noi": "Cây mọc thẳng đứng, Minh đứng thẳng. Vậy ở hai bên có hai tam giác vuông. Chúng có đồng dạng không, theo cách nào?", "cho": 4 },
@@ -78,7 +80,8 @@
       "id": "c",
       "ten": "Đường cao trong tam giác vuông",
       "giang": [
-        { "dang": "chao", "noi": "Chào em! Thầy có miếng bìa hình tam giác vuông. Từ góc vuông, thầy kẻ đường cao xuống cạnh huyền, rồi cầm kéo cắt theo đường ấy.", "hinh": { "loai": "phang", "diem": { "B": "0 0", "C": "6 0", "A": "B 55 C 35", "H": "A _ BC" }, "doan": "ABHCA", "cam": "AH", "vuong": "BAC CHA", "cao": 190 } },
+        { "mo": true, "noi": "Phần cuối của bài Định lí Pi ta go đây em. Mình tìm hiểu đường cao trong tam giác vuông.", "dang": "chao" },
+        { "noi": "Thầy có miếng bìa hình tam giác vuông. Từ góc vuông, thầy kẻ đường cao xuống cạnh huyền, rồi cầm kéo cắt theo đường ấy.", "hinh": { "loai": "phang", "diem": { "B": "0 0", "C": "6 0", "A": "B 55 C 35", "H": "A _ BC" }, "doan": "ABHCA", "cam": "AH", "vuong": "BAC CHA", "cao": 190 } },
         { "noi": "Được hai mảnh nhỏ. Em đoán xem, hai mảnh ấy có cùng dáng với miếng bìa ban đầu không?", "doan": true, "chon": ["Không giống", "Cùng một dáng"], "dap": ["Trông thì một mảnh gầy, một mảnh béo thật. Mình soi từng góc xem sao nhé.", "Mắt tinh thế! Mình soi từng góc cho chắc nhé."] },
         { "xoa": true, "noi": "Mảnh bên trái có góc vuông ở H, lại dùng chung góc B với miếng to. Hai cặp góc bằng nhau, vậy là đồng dạng theo góc góc.", "hinh": { "loai": "phang", "diem": { "B": "0 0", "C": "6 0", "A": "B 55 C 35", "H": "A _ BC" }, "doan": "ABHCA", "cam": "AH", "vuong": "BAC CHA", "cao": 150, "to": ["HBA"], "goc": [["ABC", "", 1]] }, "bang": "$tg(HBA) ~~ tg(ABC)$" },
         { "xoa": true, "noi": "Còn mảnh bên phải? Nó cũng có góc vuông ở H. Em tìm xem nó dùng chung góc nào với miếng to?", "hinh": { "loai": "phang", "diem": { "B": "0 0", "C": "6 0", "A": "B 55 C 35", "H": "A _ BC" }, "doan": "ABHCA", "cam": "AH", "vuong": "BAC CHA", "cao": 190, "to": ["HAC"] }, "cho": 4 },

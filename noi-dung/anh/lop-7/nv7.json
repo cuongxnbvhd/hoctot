@@ -3,7 +3,8 @@
   "y": [
     { "id": "a", "ten": "Từ và âm: một buổi ở nhà văn hoá",
       "giang": [
-        { "noi": "Chào em! Nhà văn hoá mở cửa tự do cả ngày. Lan rủ bà đi, bà bảo xem một tí rồi về. Em cá xem bà ở lại tới mấy giờ?", "bang": "🎵 🎨\n**Music and Arts**\nâm nhạc và mĩ thuật", "dang": "chao" },
+        { "mo": true, "noi": "Hôm nay cô trò mình học bài Giống và khác. Phần một: từ mới về nhạc, tranh, múa rối, và một âm phải rung cổ.", "dang": "chao" },
+        { "noi": "Nhà văn hoá mở cửa tự do cả ngày. Lan rủ bà đi, bà bảo xem một tí rồi về. Em cá xem bà ở lại tới mấy giờ?", "bang": "🎵 🎨\n**Music and Arts**\nâm nhạc và mĩ thuật" },
         { "xoa": true, "noi": "Tầng một có hoà nhạc. Đủ thứ nhạc cụ, nhà soạn nhạc vung tay múa võ.", "noi_theo": 5, "tu": [{ "c": "concert", "am": "/ˈkɒnsət/", "n": "buổi hoà nhạc", "tranh": "🎤", "vd": "There is a **concert** at our school this evening." }, { "c": "musical instrument", "am": "/ˌmjuːzɪkl ˈɪnstrəmənt/", "n": "nhạc cụ", "tranh": "🎻", "vd": "The piano is my favourite **musical instrument**." }, { "c": "composer", "am": "/kəmˈpəʊzə/", "n": "nhà soạn nhạc", "tranh": "🎼", "vd": "The **composer** is writing a new song." }] },
         { "xoa": true, "noi": "Tầng hai là triển lãm. Tranh chân dung treo kín tường, mắt người trong tranh cứ nhìn theo bà. Giữa phòng là một con ngựa đá.", "noi_theo": 5, "tu": [{ "c": "exhibition", "am": "/ˌeksɪˈbɪʃn/", "n": "triển lãm", "vd": "There are one hundred photos in this **exhibition**." }, { "c": "portrait", "am": "/ˈpɔːtreɪt/", "n": "tranh chân dung", "tranh": "🖼️", "vd": "This is a **portrait** of my grandmother." }, { "c": "sculpture", "am": "/ˈskʌlptʃə/", "n": "tác phẩm điêu khắc", "tranh": "🗿", "vd": "There is a **sculpture** of a horse in the park." }] },
         { "xoa": true, "noi": "Góc sân đông nghịt trẻ con: múa rối! Mỗi con rối là một nhân vật, có ông vua, có chú hề, có cả con cáo láu cá.", "noi_theo": 3, "tu": [{ "c": "puppet", "am": "/ˈpʌpɪt/", "n": "con rối", "vd": "This **puppet** can dance and sing." }, { "c": "character", "am": "/ˈkærəktə/", "n": "nhân vật", "vd": "Who is your favourite **character** in this story?" }] },
@@ -36,7 +37,8 @@
       ] },
     { "id": "b", "ten": "As tall as: cái cân thăng bằng",
       "giang": [
-        { "noi": "Chào em! Khung cửa nhà Nam chi chít vạch bút chì. Cứ tới sinh nhật là hai anh em họ, Nam với Minh, đứng vào đo xem ai cao hơn.", "bang": "🚪 📏 ✏️", "dang": "chao" },
+        { "mo": true, "noi": "Chẳng ai hơn ai thì nói thế nào nhỉ? Bài Giống và khác, phần hai: so sánh ngang nhau với [as tall as].", "dang": "chao" },
+        { "noi": "Khung cửa nhà Nam chi chít vạch bút chì. Cứ tới sinh nhật là hai anh em họ, Nam với Minh, đứng vào đo xem ai cao hơn.", "bang": "🚪 📏 ✏️" },
         { "xoa": true, "noi": "Năm ngoái Nam hơn hẳn một đốt tay. Năm nay đo lại, hai vạch trùng khít nhau. Em nghe hai câu của hai năm nhé.", "nghe": ["Nam is tall**er than** Minh.", "Nam is **as** tall **as** Minh."], "cho": 4, "dang": "nghi" },
         { "noi": "Câu của năm nay nói điều gì nhỉ?", "doan": true, "chon": ["Hai bạn cao bằng nhau", "Nam vẫn cao hơn"], "dang": "nghi", "dap": ["Chuẩn! Hai vạch trùng nhau, nên cái đuôi hơn cũng biến mất luôn.", "Đấy là chuyện năm ngoái rồi. Em nhìn chữ cao ở câu dưới xem, còn đuôi hơn không?"] },
         { "xoa": true, "noi": "Cô tháo câu ấy ra cho em xem. Hai chữ [as] kẹp hai bên, chữ cao đứng giữa, để nguyên không đuôi.", "hinh": { "loai": "cau", "manh": [["Nam", "ai"], ["is"], ["as", "đĩa cân"], ["tall", "để nguyên"], ["as", "đĩa cân"], ["Minh", "với ai"]] } },
@@ -82,7 +84,8 @@
       ] },
     { "id": "c", "ten": "Like là giống, different from là khác",
       "giang": [
-        { "noi": "Chào em! Đầu tuần này lớp loạn cả lên. Mai với Lan là chị em sinh đôi, giống nhau như hai giọt nước, cô điểm danh cũng nhầm.", "bang": "👧 👧\nai là ai? 🤔", "dang": "chao" },
+        { "mo": true, "noi": "Bài Giống và khác, phần ba, có hai chữ trái ngược nhau: [like] là giống, [different from] là khác.", "dang": "chao" },
+        { "noi": "Đầu tuần này lớp loạn cả lên. Mai với Lan là chị em sinh đôi, giống nhau như hai giọt nước, cô điểm danh cũng nhầm.", "bang": "👧 👧\nai là ai? 🤔" },
         { "xoa": true, "noi": "Bạn Hà viết hai câu về hai chị em. Nhìn thoáng qua thì tưởng một. Em nghe kĩ xem khác nhau chỗ nào.", "nghe": ["Mai **is like** Lan.", "Mai **likes** Lan."], "cho": 4, "dang": "nghi" },
         { "noi": "Theo em, câu nào nói hai bạn giống nhau?", "doan": true, "chon": ["Câu dưới", "Câu trên"], "dang": "nghi", "dap": ["Câu dưới có đeo thẻ [s], tức là động từ em học từ núi trước: Mai quý Lan. Giống nhau là câu kia cơ.", "Đúng, câu trên có nhà Be đi kèm. Câu dưới có đeo thẻ, là Mai quý Lan."] },
         { "xoa": true, "noi": "Mẹo đây: có nhà Be đi kèm thì [like] là giống. Đứng một mình làm việc, đeo được thẻ, thì [like] là thích.", "cot": ["**có nhà Be: giống**\nMai **is like** Lan.\nThey **are like** cats.", "**đeo thẻ s: thích**\nMai **likes** Lan.\nShe **likes** cats."] },

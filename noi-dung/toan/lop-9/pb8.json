@@ -9,7 +9,8 @@
       "id": "a",
       "ten": "Tăng hai lần liên tiếp",
       "giang": [
-        { "dang": "chao", "noi": "Chào em! Đàn vịt nhà ông Sáu có năm trăm con. Hai năm sau đông lên thành sáu trăm linh năm con. Năm nào cũng tăng cùng một phần trăm.", "bang": "Đầu tiên: 500 con\nSau hai năm: 605 con" },
+        { "mo": true, "noi": "Thầy trò mình sang Bài toán phần trăm, lãi. Phần một: một thứ tăng hai lần liên tiếp thì tính sao?", "dang": "chao" },
+        { "noi": "Đàn vịt nhà ông Sáu có năm trăm con. Hai năm sau đông lên thành sáu trăm linh năm con. Năm nào cũng tăng cùng một phần trăm.", "bang": "Đầu tiên: 500 con\nSau hai năm: 605 con" },
         { "dang": "nghi", "noi": "Nam nhẩm: tăng một trăm linh năm con là hai mươi mốt phần trăm, chia đôi thì mỗi năm mười phẩy năm phần trăm. Em thấy có ổn không?", "bang": "$105 : 500 = 21%$\n$21% : 2 = 10,5%$ ?", "cho": 5 },
         { "xoa": true, "noi": "Chưa ổn! Năm thứ hai đàn vịt đã đông hơn rồi, phần trăm tính trên đàn đã đông ấy, chứ không tính trên năm trăm con lúc đầu nữa.", "bang": "Năm 1: tăng trên 500 con\nNăm 2: tăng trên đàn **đã đông hơn**" },
         { "xoa": true, "noi": "Ta làm từng năm. Tăng x phần trăm nghĩa là có cả đàn cũ, thêm x phần trăm nữa. Gộp lại là nhân với một cộng x phần trăm.", "bang": "$500 + 500*x/100 = 500(1 + x/100)$" },
@@ -41,7 +42,8 @@
       "id": "b",
       "ten": "Mất giá và tiền lãi",
       "giang": [
-        { "dang": "chao", "noi": "Chào em! Chị Lan mua điện thoại năm triệu đồng. Mỗi năm máy mất giá cùng một phần trăm, hai năm sau chỉ còn ba triệu hai. Mỗi năm mất mấy phần trăm?", "bang": "Lúc mua: 5 triệu đồng\nSau hai năm: 3,2 triệu đồng", "cho": 5 },
+        { "mo": true, "noi": "Đồ dùng thì mất giá, tiền gửi thì sinh lãi. Phần hai của Bài toán phần trăm, lãi nói về hai chuyện ấy.", "dang": "chao" },
+        { "noi": "Chị Lan mua điện thoại năm triệu đồng. Mỗi năm máy mất giá cùng một phần trăm, hai năm sau chỉ còn ba triệu hai. Mỗi năm mất mấy phần trăm?", "bang": "Lúc mua: 5 triệu đồng\nSau hai năm: 3,2 triệu đồng", "cho": 5 },
         { "xoa": true, "noi": "Tăng thì nhân với một cộng x phần trăm. Giảm thì ngược lại: cả chiếc máy bớt đi x phần trăm, nên nhân với một trừ x phần trăm.", "bang": "Giảm $x%$ một lần: nhân với $1 - x/100$" },
         { "xoa": true, "noi": "Giảm hai lần thì cũng nhân hai lần. Chia hai vế cho năm, vế phải còn không phẩy sáu tư.", "bang": "$~5(1 - x/100)^2 = 3,2$\n$~(1 - x/100)^2 = 0,64$" },
         { "dang": "nghi", "xoa": true, "noi": "Lấy căn, được không phẩy tám hoặc âm không phẩy tám. Hai nghiệm là hai mươi và một trăm tám mươi. Đều dương cả, em chọn số nào?", "bang": "$~1 - x/100 = 0,8$, tức là $~x = 20$\n$~1 - x/100 = -0,8$, tức là $~x = 180$", "cho": 5 },

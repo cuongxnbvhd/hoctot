@@ -15,7 +15,8 @@
         "Cá đâu đớp động dưới chân bèo."
       ], "chu": [["gợn tí","lay động rất nhẹ"],["trúc","cây cùng họ với tre, thân nhỏ"],["tựa gối","ngồi tì vào đầu gối"],["cần","cần câu cá"]] },
       "giang": [
-        {"xoa":true,"noi":"Cả nhà đi chơi ba ngày. Bố bảo Lan: con chỉ được mang một cái ba lô bé tí thôi. Lan nhìn đống đồ, thở dài.","bang":"Ba ngày đi chơi,\n**một ba lô bé tí**","dang":"chao"},
+        { "mo": true, "noi": "Chào em! Bài hôm nay là Thơ Đường luật, trào phúng. Phần một: tám câu thơ gói một nỗi lòng.", "dang": "chao" },
+        {"xoa":true,"noi":"Cả nhà đi chơi ba ngày. Bố bảo Lan: con chỉ được mang một cái ba lô bé tí thôi. Lan nhìn đống đồ, thở dài.","bang":"Ba ngày đi chơi,\n**một ba lô bé tí**"},
         {"noi":"Nếu là Lan, em sẽ làm gì?","dang":"nghi","doan":true,"chon":["Chọn thứ cần nhất, gấp gọn","Cố nhét hết vào"],"dap":["Khôn lắm. Chỗ càng bé thì càng phải chọn kĩ.","Nhét hết thì rách ba lô mất. Lan đành chọn thứ cần nhất, gấp cho thật gọn."]},
         {"xoa":true,"noi":"Thơ Đường luật cũng là một cái ba lô bé. Cả bài chỉ tám dòng, mỗi dòng bảy tiếng. Nên chữ nào có mặt cũng được chọn rất kĩ.","bang":"**Thơ Đường luật tám câu** (thất ngôn bát cú):\n8 dòng, mỗi dòng 7 tiếng"},
         {"xoa":true,"noi":"Có loại còn bé hơn, chỉ bốn dòng, gọi là tứ tuyệt. Bài Cảnh khuya của Bác Hồ là loại bốn dòng ấy.","bang":"**Bốn câu** (thất ngôn tứ tuyệt):\n4 dòng, mỗi dòng 7 tiếng"},
@@ -79,7 +80,8 @@
         "Ngoảnh cổ mà trông cảnh nước nhà."
       ], "chu": [["xướng danh","đọc to tên người thi đỗ"],["khoa","kì thi"],["sĩ tử","người đi thi"],["lọ","ống đựng bút lông của người đi thi"],["quan sứ","quan cai trị người Pháp"],["mụ đầm","bà Tây, ở đây là vợ quan Pháp"],["nhân tài","người có tài"]] },
       "giang": [
-        {"xoa":true,"noi":"Nam ra hiệu đồ chơi, mua một cái cúp vàng choé. Về nhà Nam đặt lên nóc tủ, dán chữ vô địch. Anh trai đứng ngắm, vỗ tay rõ to.","bang":"Anh trai: “Ôi, nhà mình có nhà vô địch cơ đấy!”","dang":"chao"},
+        { "mo": true, "noi": "Có tiếng cười nào mà lại đau không em? Bài Thơ Đường luật, trào phúng, phần hai: cười mà đau.", "dang": "chao" },
+        {"xoa":true,"noi":"Nam ra hiệu đồ chơi, mua một cái cúp vàng choé. Về nhà Nam đặt lên nóc tủ, dán chữ vô địch. Anh trai đứng ngắm, vỗ tay rõ to.","bang":"Anh trai: “Ôi, nhà mình có nhà vô địch cơ đấy!”"},
         {"noi":"Theo em, anh khen thật hay trêu?","dang":"nghi","doan":true,"chon":["Khen thật","Trêu đấy"],"dap":["Lời thì đúng là lời khen. Nhưng cái cúp thì mua ở đâu nhỉ?","Tinh lắm. Lời nói một đằng, sự thật một nẻo."]},
         {"xoa":true,"noi":"Thơ trào phúng cũng cười kiểu ấy. Trào phúng là dùng tiếng cười để chê cái dởm, cái xấu.","bang":"**Thơ trào phúng:** cười để **chê** cái dởm, cái xấu"},
         {"xoa":true,"noi":"Ngày xưa, Trung thu có ông tiến sĩ làm bằng giấy cho trẻ con chơi. Cụ Nguyễn Khuyến nhìn món đồ chơi ấy mà viết thế này.","bang":"Cũng cờ, cũng biển, cũng cân đai,\nCũng gọi ông nghè có kém ai.\n(Nguyễn Khuyến, Vịnh tiến sĩ giấy)","cho":6},

@@ -9,7 +9,8 @@
       "id": "a",
       "ten": "Rút gọn biểu thức số",
       "giang": [
-        { "dang": "chao", "noi": "Chú thợ sửa đồng hồ có thói quen hay lắm: tháo ra từng cụm, lau sạch từng cụm, rồi mới lắp lại. Chẳng bao giờ chú ôm cả cái đồng hồ mà lau.", "bang": "Tháo từng cụm → làm sạch → lắp lại" },
+        { "mo": true, "noi": "Chào em! Hôm nay mình học bài Rút gọn biểu thức có căn. Phần một toàn số, chưa có chữ.", "dang": "chao" },
+        { "noi": "Chú thợ sửa đồng hồ có thói quen hay lắm: tháo ra từng cụm, lau sạch từng cụm, rồi mới lắp lại. Chẳng bao giờ chú ôm cả cái đồng hồ mà lau.", "bang": "Tháo từng cụm → làm sạch → lắp lại" },
         { "xoa": true, "noi": "Biểu thức dài cũng làm vậy. Em tách ra từng số hạng, làm gọn từng cái, rồi mới cộng trừ. Nhìn dài thế thôi, chỉ có ba cụm.", "bang": "$sqrt(20) - 10/sqrt(5) + sqrt((1 - sqrt(5))^2)$" },
         { "dang": "nghi", "noi": "Cụm một: căn hai mươi là hai căn năm. Cụm hai: mười chia căn năm cũng là hai căn năm. Cụm ba mới khó. Em thử xem nó bằng gì?", "bang": "$sqrt(20) = 2sqrt(5)$, $10/sqrt(5) = 2sqrt(5)$\n$sqrt((1 - sqrt(5))^2) = ?$", "cho": 6 },
         { "xoa": true, "noi": "Căn của một bình phương thì ra giá trị tuyệt đối. Một bé hơn căn năm, trong ngoặc âm, nên lấy số đối: căn năm trừ một.", "bang": "$sqrt((1 - sqrt(5))^2) = |1 - sqrt(5)| = sqrt(5) - 1$\nvì $1 < sqrt(5)$" },
@@ -39,7 +40,8 @@
       "id": "b",
       "ten": "Phân tích biểu thức có căn",
       "giang": [
-        { "dang": "chao", "noi": "Bố Nam có tấm ván vuông rộng x mét vuông, cưa bỏ ở góc một miếng vuông cạnh hai mét. Phần còn lại xẻ đôi rồi ghép, được một tấm hình chữ nhật. Tấm ấy rộng, dài bao nhiêu nhỉ?", "hinh": { "loai": "phang", "diem": { "a": "0 0", "b": "5 0", "c": "5 3", "d": "3 3", "e": "3 5", "f": "0 5", "h": "5 5" }, "doan": "abcdefa", "dut": "che", "to": ["abcdef"], "do": { "ab": "√x m", "hc": "2 m" }, "cao": 150 }, "bang": "Cả tấm: $x$ m². Phần còn lại: $x - 4$ (m²)" },
+        { "mo": true, "noi": "Muốn rút gọn thì phải tách được đã. Bài Rút gọn biểu thức có căn, phần hai: phân tích biểu thức có căn.", "dang": "chao" },
+        { "noi": "Bố Nam có tấm ván vuông rộng x mét vuông, cưa bỏ ở góc một miếng vuông cạnh hai mét. Phần còn lại xẻ đôi rồi ghép, được một tấm hình chữ nhật. Tấm ấy rộng, dài bao nhiêu nhỉ?", "hinh": { "loai": "phang", "diem": { "a": "0 0", "b": "5 0", "c": "5 3", "d": "3 3", "e": "3 5", "f": "0 5", "h": "5 5" }, "doan": "abcdefa", "dut": "che", "to": ["abcdef"], "do": { "ab": "√x m", "hc": "2 m" }, "cao": 150 }, "bang": "Cả tấm: $x$ m². Phần còn lại: $x - 4$ (m²)" },
         { "noi": "Tấm ván vuông rộng x thì cạnh là căn x. Ghép xong, một chiều là căn x trừ hai, chiều kia là căn x cộng hai. Nhân lại đúng bằng x trừ bốn.", "bang": "$x - 4 = (sqrt(x) - 2)(sqrt(x) + 2)$ với $~x >= 0$" },
         { "xoa": true, "noi": "Bí quyết là nhìn x thành căn x bình phương. Thế thì x trừ bốn chính là hiệu hai bình phương, em gặp ở lớp tám rồi.", "bang": "Với $~x >= 0$: $x = (sqrt(x))^2$\n$x - 4 = (sqrt(x))^2 - 2^2$" },
         { "dang": "nghi", "xoa": true, "noi": "Em thử với x trừ hai mươi lăm nhé. Hai mươi lăm là bình phương của số nào? Rồi viết ra hai ngoặc.", "bang": "$x - 25$ với $~x >= 0$", "cho": 5 },
@@ -70,7 +72,8 @@
       "id": "c",
       "ten": "Rút gọn biểu thức có chữ",
       "giang": [
-        { "dang": "chao", "noi": "Trước khi xây nhà, thợ phải đi xem nền đất đã, rồi mới đào móng, xây tường, lợp mái. Bài rút gọn có chữ cũng có thứ tự như thế, không đảo được.", "bang": "Điều kiện → mẫu chung → gom tử → rút gọn" },
+        { "mo": true, "noi": "Chào em nhé! Phần ba của bài Rút gọn biểu thức có căn: rút gọn biểu thức có chữ, dạng hay gặp trong đề thi.", "dang": "chao" },
+        { "noi": "Trước khi xây nhà, thợ phải đi xem nền đất đã, rồi mới đào móng, xây tường, lợp mái. Bài rút gọn có chữ cũng có thứ tự như thế, không đảo được.", "bang": "Điều kiện → mẫu chung → gom tử → rút gọn" },
         { "noi": "Làm một bài cho quen nhé. Ba phân thức, ba mẫu. Bước một, xem nền đất: tìm điều kiện để mọi căn, mọi mẫu đều ổn.", "bang": "$~A = 1/(sqrt(x) - 2) + 1/(sqrt(x) + 2) - 4/(x - 4)$", "dk": "x >= 0; x != 4" },
         { "dang": "nghi", "noi": "Em đọc lại chặng hai giùm thầy: điều kiện của bài này là gì?", "bang": "Điều kiện: ...", "cho": 5 },
         { "noi": "x không âm và x khác bốn. Bước hai, tìm mẫu chung. Mẫu thứ ba phân tích ra thì chứa luôn hai mẫu kia.", "bang": "$~x >= 0$, $~x != 4$\n$x - 4 = (sqrt(x) - 2)(sqrt(x) + 2)$" },

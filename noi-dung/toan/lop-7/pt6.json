@@ -9,7 +9,8 @@
       "id": "a",
       "ten": "Tính giá trị khi biết x",
       "giang": [
-        { "dang": "chao", "noi": "Chào em! Bãi gửi xe treo bảng giá: vào cửa năm nghìn, rồi mỗi giờ thêm hai nghìn. Nam gửi ba giờ, Hà gửi bảy giờ. Mỗi bạn trả bao nhiêu?", "cot": ["**Nam:** gửi 3 giờ", "**Hà:** gửi 7 giờ"], "cho": 5 },
+        { "mo": true, "noi": "Lật sang trang mới nào! Bài này tên là Biểu thức có chữ. Phần một, tính giá trị khi đã biết x.", "dang": "chao" },
+        { "noi": "Bãi gửi xe treo bảng giá: vào cửa năm nghìn, rồi mỗi giờ thêm hai nghìn. Nam gửi ba giờ, Hà gửi bảy giờ. Mỗi bạn trả bao nhiêu?", "cot": ["**Nam:** gửi 3 giờ", "**Hà:** gửi 7 giờ"], "cho": 5 },
         { "noi": "Nam trả mười một nghìn, Hà trả mười chín nghìn. Em thấy không, cách tính y hệt nhau, chỉ khác mỗi số giờ.", "cot": ["$5 + 2 * 3 = 11$", "$5 + 2 * 7 = 19$"] },
         { "xoa": true, "noi": "Một ngày có cả trăm khách, chẳng lẽ viết cả trăm dòng? Ta gọi số giờ là x. Thế là một dòng này dùng được cho tất cả mọi người.", "bang": "$5 + 2x$ là một **biểu thức đại số**", "dang": "mung" },
         { "noi": "Chữ x giống như ô trống, đang chờ mình điền số vào. Còn hai x nghĩa là hai nhân x, người ta bỏ dấu nhân đi cho gọn thôi.", "bang": "$2x$ nghĩa là $2 * x$" },
@@ -42,7 +43,8 @@
       "id": "b",
       "ten": "Gom những thứ cùng loại",
       "giang": [
-        { "dang": "chao", "noi": "Chào em! Trong giỏ có ba quả táo với hai quả cam. Mẹ bỏ thêm vào bốn quả táo và một quả cam nữa. Em đếm giúp thầy xem trong giỏ có gì nào?", "bang": "3 táo + 2 cam + 4 táo + 1 cam", "cho": 4 },
+        { "mo": true, "noi": "Em khoẻ chứ? Mình học tiếp bài Biểu thức có chữ, phần hai: gom những thứ cùng loại lại với nhau.", "dang": "chao" },
+        { "noi": "Trong giỏ có ba quả táo với hai quả cam. Mẹ bỏ thêm vào bốn quả táo và một quả cam nữa. Em đếm giúp thầy xem trong giỏ có gì nào?", "bang": "3 táo + 2 cam + 4 táo + 1 cam", "cho": 4 },
         { "noi": "Bảy táo, ba cam. Chẳng ai bảo là mười quả táo cam cả. Phải cùng loại, thì mới đếm gộp được.", "bang": "= 7 táo + 3 cam" },
         { "xoa": true, "noi": "Giờ thay quả táo bằng chữ x. Ba x cộng bốn x. Ba cái x, thêm bốn cái x nữa, thì là mấy cái x?", "bang": "$3x + 4x$", "cho": 3 },
         { "dang": "mung", "noi": "Là bảy x. Chỉ cộng mấy con số đứng trước, còn chữ x giữ nguyên, y như chữ táo vậy.", "bang": "$= (3 + 4)x = 7x$" },
@@ -78,7 +80,8 @@
       "id": "c",
       "ten": "Nhân số với ngoặc",
       "giang": [
-        { "dang": "chao", "noi": "Chào em! Ba bạn rủ nhau ăn sáng. Mỗi bạn một suất, gồm bánh mì giá x nghìn, với hộp sữa bảy nghìn. Hỏi ba suất hết bao nhiêu?", "bang": "3 suất, mỗi suất $x + 7$ (nghìn)", "cho": 4 },
+        { "mo": true, "noi": "Chào em! Phần ba của bài Biểu thức có chữ đây: nhân một số với cả cái ngoặc.", "dang": "chao" },
+        { "noi": "Ba bạn rủ nhau ăn sáng. Mỗi bạn một suất, gồm bánh mì giá x nghìn, với hộp sữa bảy nghìn. Hỏi ba suất hết bao nhiêu?", "bang": "3 suất, mỗi suất $x + 7$ (nghìn)", "cho": 4 },
         { "noi": "Nam nhẩm nhanh: ba x cộng bảy. Em thấy Nam tính đủ tiền chưa?", "bang": "Nam tính: $3x + 7$", "doan": true, "chon": ["Đủ rồi", "Còn thiếu"], "dap": ["Nhìn thì gọn đấy, nhưng em đếm lại số hộp sữa xem. Ba bạn uống, mà mới trả tiền có một hộp thôi.", "Tinh ý lắm! Ba bạn uống sữa, mà Nam mới trả tiền có một hộp."] },
         { "xoa": true, "noi": "Ba suất thì có ba bánh mì, và ba hộp sữa. Ba x, cộng hai mươi mốt. Số ba phải nhân với cả hai món ở trong ngoặc.", "bang": "$3(x + 7) = 3 * x + 3 * 7 = 3x + 21$" },
         { "noi": "Em cứ coi số đứng ngoài ngoặc như người đi phát quà. Bước vào phòng là phát đủ từng bạn, không bỏ sót một ai.", "bang": "Nhân với **từng số hạng** trong ngoặc" },

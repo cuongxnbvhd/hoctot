@@ -3,7 +3,8 @@
   "y": [
     { "id": "a", "ten": "Từ và âm: một chiều ở viện dưỡng lão",
       "giang": [
-        { "noi": "Chào em! Chiều Chủ nhật, nhóm bạn Hà rủ nhau tới thăm các cụ. Vừa tới cửa, một cụ ông đã vẫy: có đứa nào biết chơi cờ không?", "bang": "👴 👵 ♟️\n**Community Service**\nviệc làm vì mọi người", "dang": "chao" },
+        { "mo": true, "noi": "Chào em! Tên bài hôm nay là Kể chuyện đã qua. Phần một: từ và âm, một chiều ở viện dưỡng lão.", "dang": "chao" },
+        { "noi": "Chiều Chủ nhật, nhóm bạn Hà rủ nhau tới thăm các cụ. Vừa tới cửa, một cụ ông đã vẫy: có đứa nào biết chơi cờ không?", "bang": "👴 👵 ♟️\n**Community Service**\nviệc làm vì mọi người" },
         { "xoa": true, "noi": "Nơi các cụ ở gọi là viện dưỡng lão. Cụ nào cũng lớn tuổi, nhưng chơi cờ thì Nam thua liền ba ván.", "noi_theo": 4, "tu": [{ "c": "elderly", "am": "/ˈeldəli/", "n": "cao tuổi", "tranh": "👵", "vd": "My friends and I often help **elderly** people." }, { "c": "nursing home", "am": "/ˈnɜːsɪŋ həʊm/", "n": "viện dưỡng lão", "vd": "My grandmother has many friends at the **nursing home**." }, { "c": "board game", "am": "/ˈbɔːd ɡeɪm/", "n": "trò chơi trên bàn cờ", "tranh": "🎲", "vd": "This **board game** is easy and fun." }] },
         { "xoa": true, "noi": "Bạn nào tới giúp mà không lấy tiền thì được cài cái huy hiệu nhỏ. Lan ngồi dạy toán cho cháu một cụ, Minh thì ra vườn.", "noi_theo": 4, "tu": [{ "c": "volunteer", "am": "/ˌvɒlənˈtɪə/", "n": "tình nguyện viên", "tranh": "🙋", "vd": "My aunt is a **volunteer** at the zoo." }, { "c": "tutor", "am": "/ˈtjuːtə/", "n": "dạy kèm", "vd": "I **tutor** my little brother in the evening." }, { "c": "plant", "am": "/plɑːnt/", "n": "trồng cây", "tranh": "🌱", "vd": "Let's **plant** some flowers in the garden." }] },
         { "xoa": true, "noi": "Ti vi đang chiếu một vùng nước lên tới mái nhà. Cả phòng lặng đi. Nhiều người vừa mất chỗ ở.", "noi_theo": 3, "tu": [{ "c": "flooded", "am": "/ˈflʌdɪd/", "n": "bị ngập lụt", "vd": "Our street is **flooded** after the rain." }, { "c": "homeless", "am": "/ˈhəʊmləs/", "n": "không có nhà ở", "vd": "They cook dinner for **homeless** people." }] },
@@ -36,7 +37,8 @@
       ] },
     { "id": "b", "ten": "Mười hai chiếc áo may riêng",
       "giang": [
-        { "noi": "Chào em! Đội văn nghệ lớp Lan phải thuộc mười hai động từ mặc áo may riêng. Học dọc thì chán, Lan bèn xếp thành vè, vừa vỗ tay vừa đọc.", "bang": "👏 🎶", "dang": "chao" },
+        { "mo": true, "noi": "Có những động từ chẳng chịu theo luật nào. Bài Kể chuyện đã qua, phần hai: mấy chiếc áo may riêng.", "dang": "chao" },
+        { "noi": "Đội văn nghệ lớp Lan phải thuộc mười hai động từ mặc áo may riêng. Học dọc thì chán, Lan bèn xếp thành vè, vừa vỗ tay vừa đọc.", "bang": "👏 🎶" },
         { "xoa": true, "noi": "Em còn nhớ không: áo may sẵn thì gắn [ed], áo may riêng thì đổi hẳn. Nghe Lan đọc thử một câu xem mấy chữ ấy có gì giống nhau.", "nghe": ["bought, brought, taught"], "cho": 4, "dang": "nghi" },
         { "noi": "Ba chữ ấy giống nhau ở chỗ nào?", "doan": true, "chon": ["Đọc lên cùng vần", "Cùng gắn đuôi ed"], "dang": "nghi", "dap": ["Đúng rồi! Cùng một vần nên đọc như vè, thuộc một chữ là kéo theo cả ba.", "Em nhìn lại cuối chữ xem, có đuôi [ed] nào đâu. Cái giống nhau là vần."] },
         { "xoa": true, "noi": "Vè số một, vần o dài. Mua, mang tới, dạy. Mấy chữ [gh] nằm giữa kia chỉ để nhìn, không đọc.", "bang": "mua, mang tới, dạy", "nghe": ["buy, **bought**", "bring, **brought**", "teach, **taught**"], "noi_theo": 7 },
@@ -82,7 +84,8 @@
       ] },
     { "id": "c", "ten": "Didn't, Did you: áo cũ cởi trả did",
       "giang": [
-        { "noi": "Chào em! Trận bóng vừa xong, Hà cầm quyển sổ chạy ra sân phỏng vấn cho báo tường. Người đầu tiên là Minh, mồ hôi nhễ nhại.", "bang": "🎤 ⚽", "dang": "chao" },
+        { "mo": true, "noi": "Kể được rồi, giờ tập nói không và tập hỏi. Bài Kể chuyện đã qua, phần ba: [didn't] và [did you].", "dang": "chao" },
+        { "noi": "Trận bóng vừa xong, Hà cầm quyển sổ chạy ra sân phỏng vấn cho báo tường. Người đầu tiên là Minh, mồ hôi nhễ nhại.", "bang": "🎤 ⚽" },
         { "xoa": true, "noi": "Hà hỏi, Minh đáp. Em nhìn chữ [came] ở câu dưới, rồi tìm xem trong câu hỏi nó biến thành chữ gì.", "nghe": ["A: **Did** your dad **come**?\nB: Yes! He **came** early."], "cho": 5, "dang": "nghi" },
         { "noi": "Trong câu hỏi, sao [came] lại thành [come]?", "doan": true, "chon": ["Hà nghe nhầm", "Did mặc áo cũ hộ rồi"], "dang": "nghi", "dap": ["Hà nghe đúng mà. Em nhìn chữ đứng đầu câu hỏi xem, nó đang mặc áo gì?", "Đúng luôn! Có [did] đứng đầu mặc áo cũ rồi, động từ khỏi mặc nữa."] },
         { "xoa": true, "noi": "Nhà Do có hai bác trực [do] và [does]. Sang chuyện đã qua thì chỉ còn một bác là [did], ai tới cũng tiếp.", "bang": "hằng ngày: **do, does**\nđã qua: **did**\nI, you, he, she, it, we, they + **did**" },

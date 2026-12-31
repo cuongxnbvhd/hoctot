@@ -1,6 +1,6 @@
 {
 "giong": "Hải Đăng",
-"nhip": 0.615,
+"nhip": 0.624,
 "loi": {
 "Bằng nhau chằn chặn! Ba phần tư với sáu phần tám, nhìn thì khác, mà hoá ra vẫn là từng ấy bánh.": {
 "f": "toan/54bd8271e8.mp3",
@@ -9,20 +9,6 @@
 [
 4,
 1.56
-]
-]
-},
-"Chào em! Hôm nay mình bắt đầu bằng một chuyện rất thật: chia bánh. Mà chia bánh thì phải để ý, không là thiệt đấy nhé.": {
-"f": "toan/324af50b29.mp3",
-"d": 7.01,
-"m": [
-[
-2,
-1.07
-],
-[
-14,
-4.16
 ]
 ]
 },
@@ -600,28 +586,6 @@
 ]
 ]
 },
-"Chào em! Thầy đố nhé. Trong ví có hai tờ năm nghìn và ba tờ hai nghìn. Tất cả là năm tờ. Nhưng nếu ai hỏi em có bao nhiêu tiền, em có trả lời là năm không?": {
-"f": "toan/6605135008.mp3",
-"d": 9.62,
-"m": [
-[
-2,
-1.06
-],
-[
-5,
-2.24
-],
-[
-17,
-5.18
-],
-[
-22,
-6.77
-]
-]
-},
 "Không đời nào, đúng không? Mỗi loại một giá, đâu có đếm gộp được. Em phải đổi hết ra nghìn đồng đã. Mười nghìn, với sáu nghìn. Lúc ấy mới gộp được, thành mười sáu nghìn.": {
 "f": "toan/0fbe173907.mp3",
 "d": 9.6,
@@ -890,28 +854,6 @@
 ]
 ]
 },
-"Chào em! Nam với Hà đang cãi nhau, chẳng ai chịu ai. Nam sút bốn quả, vào ba. Hà sút bảy quả, vào năm. Bạn nào cũng bảo mình sút chuẩn hơn.": {
-"f": "toan/a5c3ecf917.mp3",
-"d": 8.79,
-"m": [
-[
-2,
-0.92
-],
-[
-12,
-3.82
-],
-[
-18,
-5.58
-],
-[
-24,
-7.33
-]
-]
-},
 "Em làm trọng tài nhé. Chưa cần tính, cứ nhìn rồi đoán thôi. Ai sút chuẩn hơn?": {
 "f": "toan/2ee0b99f68.mp3",
 "d": 4.73,
@@ -1157,24 +1099,6 @@
 [
 16,
 4.15
-]
-]
-},
-"Chào em! Điện thoại của Hà cạn sạch pin. Buổi trưa cắm sạc, được một phần sáu pin. Buổi chiều cắm tiếp, thêm được ba phần tư pin nữa.": {
-"f": "toan/43676c0b5a.mp3",
-"d": 8.22,
-"m": [
-[
-2,
-0.99
-],
-[
-9,
-3
-],
-[
-18,
-5.52
 ]
 ]
 },
@@ -1441,28 +1365,6 @@
 ]
 ]
 },
-"Chào em! Trong hộp còn ba phần tư lít sữa. Em rót ra một phần sáu lít. Hỏi còn lại bao nhiêu? Phép cộng em làm được rồi, thì phép này em cũng làm được.": {
-"f": "toan/5adf294fae.mp3",
-"d": 9.56,
-"m": [
-[
-2,
-1.05
-],
-[
-10,
-3.34
-],
-[
-17,
-5.29
-],
-[
-22,
-6.7
-]
-]
-},
 "Vẫn là miếng to miếng nhỏ, nên vẫn quy đồng về mẫu mười hai. Chín phần, bớt đi hai phần, còn bảy phần. Chỉ khác mỗi dấu cộng thành dấu trừ thôi.": {
 "f": "toan/bd175510b4.mp3",
 "d": 8.3,
@@ -1688,24 +1590,6 @@
 [
 31,
 9.08
-]
-]
-},
-"Chào em! Trong tủ lạnh còn một phần ba cái bánh. Em lấy một nửa chỗ ấy thôi. Hỏi em ăn mấy phần của cả cái bánh?": {
-"f": "toan/5cea0a77e7.mp3",
-"d": 6.58,
-"m": [
-[
-2,
-1.1
-],
-[
-11,
-3.05
-],
-[
-18,
-4.97
 ]
 ]
 },
@@ -1948,20 +1832,6 @@
 ]
 ]
 },
-"Chào em! Có ba lít nước cam, đem rót vào mấy cái chai nửa lít. Em nhẩm xem, rót đầy được mấy chai?": {
-"f": "toan/9ec5b7f95e.mp3",
-"d": 6.37,
-"m": [
-[
-2,
-1.03
-],
-[
-15,
-4.04
-]
-]
-},
 "Mỗi lít rót được hai chai, ba lít thì được sáu chai. Khoan đã, lạ chưa! Ba chia cho một phần hai, mà lại ra sáu, to hơn cả ba. Chia mà lại tăng lên!": {
 "f": "toan/c95fd59d80.mp3",
 "d": 8.98,
@@ -2146,24 +2016,6 @@
 [
 30,
 9.05
-]
-]
-},
-"Chào em, lên lớp bảy rồi! Thầy đố nhé. Trên đỉnh núi, sáng hôm trước âm ba độ, sáng hôm sau âm năm độ. Hôm nào rét hơn?": {
-"f": "toan/bdf1a94e54.mp3",
-"d": 7.86,
-"m": [
-[
-6,
-1.85
-],
-[
-9,
-2.95
-],
-[
-24,
-7.01
 ]
 ]
 },
@@ -2417,24 +2269,6 @@
 ]
 ]
 },
-"Chào em! Lấy một tờ giấy, gập đôi lại, được hai lớp. Gập đôi nữa, bốn lớp. Giả sử cứ gập được mười lần như thế, thì có bao nhiêu lớp?": {
-"f": "toan/e8f0c21484.mp3",
-"d": 8.4,
-"m": [
-[
-2,
-1.1
-],
-[
-12,
-3.97
-],
-[
-17,
-5.49
-]
-]
-},
 "Nếu mỗi lần chỉ thêm hai lớp, thì đúng là hai mươi. Nhưng mỗi lần gập là nhân đôi cơ, nên nó tăng nhanh khủng khiếp. Hơn một nghìn lớp đấy!": {
 "f": "toan/b14c37e876.mp3",
 "d": 7.7,
@@ -2681,24 +2515,6 @@
 ]
 ]
 },
-"Chào em! Em mua một cái kẹo hai nghìn, với ba que kem, mỗi que bốn nghìn. Người bán tính: hai cộng ba là năm, nhân bốn là hai mươi nghìn. Em có trả không?": {
-"f": "toan/55878475e4.mp3",
-"d": 9.52,
-"m": [
-[
-2,
-1.08
-],
-[
-17,
-5.07
-],
-[
-31,
-8.75
-]
-]
-},
 "Khoan, em bị hớ rồi! Ba que kem hết mười hai nghìn, thêm cái kẹo hai nghìn, tất cả chỉ mười bốn nghìn thôi.": {
 "f": "toan/01c5b84b4f.mp3",
 "d": 5.97,
@@ -2931,28 +2747,6 @@
 ]
 ]
 },
-"Chào em, lên lớp tám rồi! Em mua ba quyển vở, mỗi quyển x nghìn, và ba cái bút, mỗi cái hai nghìn. Tiền vở là ba x. Tiền bút là sáu. Tất cả là ba x cộng sáu.": {
-"f": "toan/6c75ce9835.mp3",
-"d": 11.05,
-"m": [
-[
-6,
-1.9
-],
-[
-23,
-6.95
-],
-[
-28,
-8.55
-],
-[
-32,
-9.81
-]
-]
-},
 "Giờ em thử gom thành bộ, mỗi bộ một quyển vở với một cái bút. Vậy số tiền ấy còn viết được cách nào nữa?": {
 "f": "toan/269a9bd437.mp3",
 "d": 5.79,
@@ -3176,24 +2970,6 @@
 [
 28,
 7.67
-]
-]
-},
-"Chào em! Thầy đố em tính nhẩm: chín mươi chín nhân một trăm linh một. Không dùng máy tính nhé. Thầy tính xong rồi đấy, mất đúng hai giây.": {
-"f": "toan/32eb93f606.mp3",
-"d": 8.14,
-"m": [
-[
-2,
-1.04
-],
-[
-15,
-4.19
-],
-[
-20,
-5.63
 ]
 ]
 },
@@ -3439,28 +3215,6 @@
 ]
 ]
 },
-"Chào em! Em thử bấm máy tính, lấy năm chia cho không xem. Máy báo lỗi ngay. Máy xịn đến mấy cũng chịu. Vì sao vậy nhỉ?": {
-"f": "toan/7bb1a2dbd9.mp3",
-"d": 7.44,
-"m": [
-[
-2,
-1.2
-],
-[
-13,
-3.73
-],
-[
-17,
-4.96
-],
-[
-23,
-6.73
-]
-]
-},
 "Vì chẳng có số nào nhân với không mà lại ra năm cả. Nên từ lớp sáu, các thầy cô đã dặn: mẫu của phân số phải khác không.": {
 "f": "toan/5b31d52582.mp3",
 "d": 7.06,
@@ -3646,28 +3400,6 @@
 [
 28,
 7.88
-]
-]
-},
-"Chào em! Hôm nay thầy đặt hai bài cạnh nhau. Bên trái là bài lớp sáu, em làm được rồi. Bên phải là bài lớp tám, trông hơi dữ. Để xem chúng có khác nhau thật không nhé.": {
-"f": "toan/2b7747ab65.mp3",
-"d": 9.96,
-"m": [
-[
-2,
-1.15
-],
-[
-10,
-3.26
-],
-[
-20,
-5.89
-],
-[
-29,
-8.28
 ]
 ]
 },
@@ -3919,28 +3651,6 @@
 ]
 ]
 },
-"Chào em! Nhìn bảng nhé. Bên trái em làm từ lớp sáu rồi. Còn bên phải, thầy chưa dạy đâu. Nhưng thầy tin là em đoán được.": {
-"f": "toan/07ef3f3752.mp3",
-"d": 7.65,
-"m": [
-[
-2,
-1.11
-],
-[
-5,
-2.49
-],
-[
-13,
-4.4
-],
-[
-20,
-6.41
-]
-]
-},
 "Đúng như em đoán! Cùng mẫu thì cộng hai tử, mẫu giữ nguyên. Luật cũ, dùng lại y nguyên.": {
 "f": "toan/bd68ba2fd7.mp3",
 "d": 4.82,
@@ -4159,24 +3869,6 @@
 ]
 ]
 },
-"Chào em! Lại đặt hai bài cạnh nhau, bên trái lớp sáu, bên phải lớp tám. Cả hai bên đều đang vướng đúng một chuyện. Em nhìn ra chuyện gì không?": {
-"f": "toan/c98cbd91e0.mp3",
-"d": 8.57,
-"m": [
-[
-2,
-1.06
-],
-[
-16,
-5.17
-],
-[
-25,
-7.48
-]
-]
-},
 "Khác mẫu. Mà khác mẫu thì phải quy đồng. Bên trái, mẫu chung là hai nhân ba. Bên phải cũng thế, lấy hai mẫu nhân với nhau: x, nhân với cụm x cộng một.": {
 "f": "toan/610906fb0f.mp3",
 "d": 9.59,
@@ -4355,24 +4047,6 @@
 ]
 ]
 },
-"Chào em! Sắp lên tới đỉnh núi rồi đấy. Hôm nay nhẹ nhàng thôi, mình nhân phân thức. Em nhìn bên trái, rồi thử nói xem bên phải làm thế nào?": {
-"f": "toan/60c7a27fdd.mp3",
-"d": 7.59,
-"m": [
-[
-2,
-1.11
-],
-[
-9,
-2.91
-],
-[
-18,
-5.14
-]
-]
-},
 "Tử nhân tử, mẫu nhân mẫu, chẳng khác chút nào. Hai nhân năm là mười. Còn mẫu thì cứ để dạng tích như thế, đừng nhân ra.": {
 "f": "toan/1cad5734ff.mp3",
 "d": 7.17,
@@ -4526,24 +4200,6 @@
 [
 25,
 6.52
-]
-]
-},
-"Chào em! Đây là chặng cuối trước khi lên tới đỉnh. Em còn nhớ chuyện ba lít nước cam, rót vào chai nửa lít không? Chia cho một phần hai, hoá ra là nhân với hai.": {
-"f": "toan/cef6093011.mp3",
-"d": 9.54,
-"m": [
-[
-2,
-1.12
-],
-[
-11,
-3.33
-],
-[
-25,
-6.89
 ]
 ]
 },
@@ -4714,28 +4370,6 @@
 [
 14,
 3.55
-]
-]
-},
-"Chào em! Em bước vào thang máy một toà nhà. Có nút một, hai, ba. Nút không là sảnh. Nhưng dưới cùng lại có nút âm một, âm hai.": {
-"f": "toan/b1bbef8024.mp3",
-"d": 8.15,
-"m": [
-[
-2,
-0.96
-],
-[
-10,
-2.86
-],
-[
-15,
-4.52
-],
-[
-19,
-5.85
 ]
 ]
 },
@@ -4982,24 +4616,6 @@
 ]
 ]
 },
-"Chào em! Nam với Hà chơi đố vui, trả lời sai là bị trừ điểm. Hết giờ, Nam được âm tám điểm, Hà được âm ba điểm. Buồn quá, nhưng vẫn phải có người thắng.": {
-"f": "toan/d13c8f15dd.mp3",
-"d": 9.12,
-"m": [
-[
-2,
-1.12
-],
-[
-15,
-3.99
-],
-[
-27,
-7.4
-]
-]
-},
 "Em làm giám khảo nhé. Theo em, ai thắng?": {
 "f": "toan/663b9324cd.mp3",
 "d": 2.53,
@@ -5197,28 +4813,6 @@
 [
 24,
 6.47
-]
-]
-},
-"Chào em! Hôm nay lớp mình chơi kéo co. Đội dương kéo sang phải, có ba bạn. Đội âm kéo sang trái, có năm bạn. Sức ai cũng như ai.": {
-"f": "toan/c56a191067.mp3",
-"d": 8.05,
-"m": [
-[
-2,
-1.14
-],
-[
-9,
-2.93
-],
-[
-17,
-5.09
-],
-[
-25,
-7.07
 ]
 ]
 },
@@ -5475,20 +5069,6 @@
 ]
 ]
 },
-"Chào em! Trong trò đố vui, mỗi câu sai bị gắn một thẻ phạt âm hai điểm. Hà đang có mười điểm. Bỗng trọng tài bảo: thẻ này gắn nhầm, gỡ ra.": {
-"f": "toan/d8463200fe.mp3",
-"d": 7.91,
-"m": [
-[
-17,
-4.1
-],
-[
-22,
-5.64
-]
-]
-},
 "Theo em, gỡ thẻ phạt ra thì điểm của Hà thế nào?": {
 "f": "toan/a7a5e2644e.mp3",
 "d": 2.9,
@@ -5720,20 +5300,6 @@
 ]
 ]
 },
-"Chào em! Cái bể cá ở lớp bị rò. Cứ mỗi giờ, mực nước tụt hai xăng ti mét, viết là âm hai. Vậy sau ba giờ thì nước thay đổi thế nào?": {
-"f": "toan/bd3fcf55e0.mp3",
-"d": 7.87,
-"m": [
-[
-2,
-0.85
-],
-[
-23,
-6.11
-]
-]
-},
 "Tụt ba lần, mỗi lần hai, tất cả là tụt sáu. Vậy âm hai nhân ba bằng âm sáu. Nhân với ba, chẳng qua là cộng ba lần.": {
 "f": "toan/1b436d1351.mp3",
 "d": 7.06,
@@ -5941,24 +5507,6 @@
 [
 25,
 6.64
-]
-]
-},
-"Chào em! Diều của Minh đứt dây, rơi đều sáu mươi mét trong ba giây. Rơi thì viết là âm. Hỏi mỗi giây độ cao thay đổi bao nhiêu?": {
-"f": "toan/50adf31eda.mp3",
-"d": 7.74,
-"m": [
-[
-2,
-1
-],
-[
-15,
-4.46
-],
-[
-20,
-5.97
 ]
 ]
 },
@@ -6188,24 +5736,6 @@
 ]
 ]
 },
-"Chào em! Minh cầm một trăm nghìn đi mua quyển truyện giá ba mươi nghìn. Cô bán hàng bảo, hôm nay giảm năm nghìn. Minh còn lại bao nhiêu tiền?": {
-"f": "toan/01becea792.mp3",
-"d": 7.41,
-"m": [
-[
-2,
-1.06
-],
-[
-15,
-4.09
-],
-[
-24,
-6.27
-]
-]
-},
 "Có hai bạn viết hai phép tính khác nhau. Theo em, phép tính nào hợp lý?": {
 "f": "toan/0457fd687a.mp3",
 "d": 4.89,
@@ -6422,24 +5952,6 @@
 ]
 ]
 },
-"Chào em! Thầy đố tính nhẩm: chín mươi bảy, cộng bốn mươi sáu, trừ chín mươi bảy. Đừng vội cộng. Em ngắm xem có gì hay không?": {
-"f": "toan/3b8c4f0f83.mp3",
-"d": 7.64,
-"m": [
-[
-2,
-0.96
-],
-[
-17,
-4.98
-],
-[
-20,
-6.18
-]
-]
-},
 "Chín mươi bảy vừa bước vào, lại bước ra, coi như chưa có gì. Còn đúng bốn mươi sáu. Chưa tới ba giây!": {
 "f": "toan/d7e409b854.mp3",
 "d": 6.04,
@@ -6593,28 +6105,6 @@
 [
 27,
 8.25
-]
-]
-},
-"Chào em! Thầy có cái cân đang thăng bằng. Đĩa trái có túi táo với quả cân ba lạng. Đĩa phải có quả cân tám lạng. Túi táo nặng mấy lạng nhỉ?": {
-"f": "toan/29c84f82c0.mp3",
-"d": 8.37,
-"m": [
-[
-2,
-1
-],
-[
-9,
-2.82
-],
-[
-19,
-5.28
-],
-[
-26,
-7.16
 ]
 ]
 },
@@ -6809,20 +6299,6 @@
 [
 19,
 5.19
-]
-]
-},
-"Chào em! Buổi sáng em đi tất trước, rồi mới xỏ giày. Thế tối về nhà, em cởi cái nào trước?": {
-"f": "toan/ba7ac5155b.mp3",
-"d": 6.34,
-"m": [
-[
-2,
-1.13
-],
-[
-12,
-4.19
 ]
 ]
 },
@@ -7100,24 +6576,6 @@
 ]
 ]
 },
-"Chào em! Bãi gửi xe treo bảng giá: vào cửa năm nghìn, rồi mỗi giờ thêm hai nghìn. Nam gửi ba giờ, Hà gửi bảy giờ. Mỗi bạn trả bao nhiêu?": {
-"f": "toan/b10383410d.mp3",
-"d": 8.33,
-"m": [
-[
-2,
-1.25
-],
-[
-18,
-5.07
-],
-[
-26,
-7.34
-]
-]
-},
 "Nam trả mười một nghìn, Hà trả mười chín nghìn. Em thấy không, cách tính y hệt nhau, chỉ khác mỗi số giờ.": {
 "f": "toan/6ec758343c.mp3",
 "d": 6.44,
@@ -7293,24 +6751,6 @@
 [
 24,
 6.16
-]
-]
-},
-"Chào em! Trong giỏ có ba quả táo với hai quả cam. Mẹ bỏ thêm vào bốn quả táo và một quả cam nữa. Em đếm giúp thầy xem trong giỏ có gì nào?": {
-"f": "toan/e6f4e628cb.mp3",
-"d": 8.53,
-"m": [
-[
-2,
-1.16
-],
-[
-12,
-3.65
-],
-[
-24,
-6.64
 ]
 ]
 },
@@ -7497,24 +6937,6 @@
 [
 25,
 6.32
-]
-]
-},
-"Chào em! Ba bạn rủ nhau ăn sáng. Mỗi bạn một suất, gồm bánh mì giá x nghìn, với hộp sữa bảy nghìn. Hỏi ba suất hết bao nhiêu?": {
-"f": "toan/2b8230ece6.mp3",
-"d": 7.82,
-"m": [
-[
-2,
-1.22
-],
-[
-8,
-2.99
-],
-[
-23,
-6.53
 ]
 ]
 },
@@ -7710,20 +7132,6 @@
 ]
 ]
 },
-"Chào em! Thầy nghĩ một số ở trong đầu. Gấp đôi số ấy lên, rồi cộng thêm một, thì được chín. Đố em biết thầy nghĩ số nào?": {
-"f": "toan/22510b3ccb.mp3",
-"d": 7.21,
-"m": [
-[
-9,
-2.4
-],
-[
-21,
-5.85
-]
-]
-},
 "Mình thử nhé: ba gấp đôi là sáu, cộng một là bảy. Chưa tới chín. Lớn hơn một chút xem, bốn thì được đúng chín.": {
 "f": "toan/0e0ef7331a.mp3",
 "d": 6.55,
@@ -7901,24 +7309,6 @@
 [
 30,
 8.25
-]
-]
-},
-"Chào em! Hôm trước mình dò nghiệm bằng cách thử từng số. Nhưng nếu nghiệm là một trăm ba mươi bảy thì thử tới bao giờ? Phải có đường đi thẳng.": {
-"f": "toan/5471b191aa.mp3",
-"d": 7.9,
-"m": [
-[
-2,
-1.07
-],
-[
-12,
-3.89
-],
-[
-26,
-7.1
 ]
 ]
 },
@@ -8113,24 +7503,6 @@
 [
 16,
 4.24
-]
-]
-},
-"Chào em! Phương trình này trông như một căn phòng bừa bộn. Bên nào cũng có x, lại còn đồ cất trong hộp. Dọn phòng thì em làm gì trước?": {
-"f": "toan/3f409b88cc.mp3",
-"d": 7.79,
-"m": [
-[
-2,
-1.19
-],
-[
-12,
-3.5
-],
-[
-23,
-6.5
 ]
 ]
 },
@@ -8370,28 +7742,6 @@
 ]
 ]
 },
-"Chào em! Có câu đố từ thời ông bà. Vừa gà vừa chó, bó lại cho tròn. Ba mươi sáu con, một trăm chân chẵn. Hỏi mấy gà, mấy chó?": {
-"f": "toan/5247ba9e26.mp3",
-"d": 8.67,
-"m": [
-[
-2,
-0.94
-],
-[
-9,
-2.54
-],
-[
-17,
-4.61
-],
-[
-25,
-7.31
-]
-]
-},
 "Đoán mò thì lâu lắm. Nhưng giờ em đã có chữ x. Cái gì chưa biết thì đặt tên cho nó, rồi dịch từng câu thơ ra phép tính.": {
 "f": "toan/eda9c79b6c.mp3",
 "d": 7.15,
@@ -8583,20 +7933,6 @@
 [
 25,
 7.08
-]
-]
-},
-"Chào em! Năm nay mẹ ba mươi sáu tuổi, Minh mười hai tuổi. Tuổi mẹ đang gấp ba tuổi Minh.": {
-"f": "toan/f7e025d4b9.mp3",
-"d": 5.28,
-"m": [
-[
-2,
-1.09
-],
-[
-13,
-3.87
 ]
 ]
 },
@@ -8798,24 +8134,6 @@
 [
 25,
 6.04
-]
-]
-},
-"Chào em! Sáng nay Nam đi bộ tới trường mà quên hộp bút. Mười phút sau chị mới phát hiện, vội đạp xe đuổi theo. Bao lâu thì chị đuổi kịp?": {
-"f": "toan/4f8bb4979a.mp3",
-"d": 7.71,
-"m": [
-[
-2,
-1.06
-],
-[
-13,
-3.91
-],
-[
-25,
-6.69
 ]
 ]
 },
@@ -9288,24 +8606,6 @@
 ]
 ]
 },
-"Chào em! Trời nóng, Minh và Hà mỗi bạn pha một bình nước chanh. Minh cho ba thìa đường vào hai mươi thìa nước. Hà cho bốn thìa đường vào hai mươi lăm thìa nước.": {
-"f": "toan/5cefbd75d1.mp3",
-"d": 8.17,
-"m": [
-[
-2,
-1.04
-],
-[
-14,
-3.9
-],
-[
-24,
-6.37
-]
-]
-},
 "Em đoán xem, bình của ai ngọt hơn?": {
 "f": "toan/ba865e2bba.mp3",
 "d": 2.3,
@@ -9536,24 +8836,6 @@
 [
 26,
 7.04
-]
-]
-},
-"Chào em! Bác Năm gieo hai trăm hạt giống rau. Trên gói ghi: tám mươi lăm phần trăm số hạt sẽ nảy mầm. Bác muốn biết sẽ được bao nhiêu cây.": {
-"f": "toan/116456ad94.mp3",
-"d": 8.34,
-"m": [
-[
-2,
-1.07
-],
-[
-10,
-3.53
-],
-[
-23,
-6.87
 ]
 ]
 },
@@ -9790,16 +9072,6 @@
 ]
 ]
 },
-"Chào em! Hà đang đọc truyện trên máy. Đọc hết trang bốn mươi lăm thì máy báo: em đã đọc ba mươi phần trăm quyển truyện.": {
-"f": "toan/9f556678fc.mp3",
-"d": 5.91,
-"m": [
-[
-8,
-2.07
-]
-]
-},
 "Đố em, cả quyển dày bao nhiêu trang?": {
 "f": "toan/cf1adf8e24.mp3",
 "d": 2.11,
@@ -10028,24 +9300,6 @@
 ]
 ]
 },
-"Chào em! Hà có tấm ảnh nhỏ, ngang bốn, cao sáu xăng ti mét. Hà muốn phóng to để treo tường. Tiệm ảnh đưa ra hai cỡ khung.": {
-"f": "toan/0ab2a2aa78.mp3",
-"d": 7.94,
-"m": [
-[
-2,
-1.01
-],
-[
-14,
-4.74
-],
-[
-21,
-6.67
-]
-]
-},
 "Theo em, phóng vào khung nào thì mặt Hà không bị méo?": {
 "f": "toan/d185975e2b.mp3",
 "d": 3.05,
@@ -10250,24 +9504,6 @@
 [
 18,
 5.65
-]
-]
-},
-"Chào em! Cột cờ sân trường cao bao nhiêu nhỉ? Chẳng ai trèo lên mà đo được. Minh bảo, chỉ cần một cái cọc với bóng nắng là xong.": {
-"f": "toan/55bb620dc8.mp3",
-"d": 7.45,
-"m": [
-[
-2,
-1.09
-],
-[
-10,
-3.32
-],
-[
-17,
-5.19
 ]
 ]
 },
@@ -10512,24 +9748,6 @@
 ]
 ]
 },
-"Chào em! Trên bàn có hai ca nước si rô. Ca thứ nhất có hai thìa si rô, sáu thìa nước. Ca thứ hai có ba thìa si rô, chín thìa nước.": {
-"f": "toan/963f95a0a7.mp3",
-"d": 7.97,
-"m": [
-[
-2,
-1.12
-],
-[
-10,
-3.17
-],
-[
-21,
-5.7
-]
-]
-},
 "Hai ca ngọt như nhau, vì đều bằng một phần ba. Giờ thầy đổ chung cả hai vào một cái bình to. Em đoán xem, nước trong bình thế nào?": {
 "f": "toan/c93aaf7125.mp3",
 "d": 7.35,
@@ -10747,20 +9965,6 @@
 [
 21,
 6.5
-]
-]
-},
-"Chào em! Chủ nhật, ba bạn đi nhặt vỏ chai bán lấy tiền, được một trăm tám mươi nghìn. Nam làm hai giờ, Hà ba giờ, Minh làm tận bốn giờ.": {
-"f": "toan/dbb66d8e83.mp3",
-"d": 7.43,
-"m": [
-[
-2,
-0.97
-],
-[
-19,
-5.0
 ]
 ]
 },
@@ -10997,20 +10201,6 @@
 [
 18,
 5.12
-]
-]
-},
-"Chào em! Đêm mưa giông, em thấy chớp loé lên, đếm một, hai, ba rồi mới nghe tiếng sấm. Chỉ cần đếm vậy là biết sét ở cách mình bao xa.": {
-"f": "toan/32e0b563c7.mp3",
-"d": 8.89,
-"m": [
-[
-2,
-0.88
-],
-[
-19,
-6.55
 ]
 ]
 },
@@ -11252,24 +10442,6 @@
 ]
 ]
 },
-"Chào em! Hà tập làm bánh. Sách ghi: bánh cho bốn người ăn thì cần ba trăm gam bột. Mà hôm nay nhà Hà có tận mười người.": {
-"f": "toan/4f6c4d6f0e.mp3",
-"d": 7.19,
-"m": [
-[
-2,
-1.0
-],
-[
-6,
-2.2
-],
-[
-19,
-5.62
-]
-]
-},
 "Trước khi tính, thầy hỏi em một câu thôi. Người gấp đôi, thì bột có gấp đôi không?": {
 "f": "toan/a1b1c5f615.mp3",
 "d": 4.07,
@@ -11484,20 +10656,6 @@
 ]
 ]
 },
-"Chào em! Thầy có hai mươi tư cái kẹo, chia đều cho hai bạn thì mỗi bạn được mười hai cái. Nhưng lại có thêm bạn tới chơi.": {
-"f": "toan/5adc24653f.mp3",
-"d": 7.06,
-"m": [
-[
-2,
-1.18
-],
-[
-21,
-5.7
-]
-]
-},
 "Thầy ghi vào bảng nhé. Số bạn cứ tăng dần, thì số kẹo của mỗi bạn thay đổi thế nào?": {
 "f": "toan/6346131f22.mp3",
 "d": 4.87,
@@ -11706,24 +10864,6 @@
 ]
 ]
 },
-"Chào em! Lớp mình nhận dọn sân trường. Tuần trước sáu bạn dọn hết bốn mươi phút. Tuần này có tới tám bạn.": {
-"f": "toan/12feb365b6.mp3",
-"d": 6.31,
-"m": [
-[
-2,
-1.18
-],
-[
-8,
-2.94
-],
-[
-17,
-5.22
-]
-]
-},
 "Chưa cần tính đâu. Em đoán xem, tám bạn thì xong nhanh hơn hay lâu hơn?": {
 "f": "toan/11203fb773.mp3",
 "d": 3.71,
@@ -11929,24 +11069,6 @@
 [
 26,
 7.04
-]
-]
-},
-"Chào em! Thầy có một cái máy lạ. Em bỏ vào một số, máy kêu lạch cạch, rồi nhả ra một số khác. Thầy thử mấy lần, ghi lại đây.": {
-"f": "toan/9fc739b328.mp3",
-"d": 7.99,
-"m": [
-[
-2,
-1.0
-],
-[
-8,
-2.5
-],
-[
-23,
-6.44
 ]
 ]
 },
@@ -12163,20 +11285,6 @@
 ]
 ]
 },
-"Chào em! Nam đi xem phim, vé ghi: dãy ba, ghế năm. Đèn tắt tối om, Nam mò vào dãy năm, rồi ngồi xuống ghế ba.": {
-"f": "toan/8c32d564aa.mp3",
-"d": 7.44,
-"m": [
-[
-2,
-0.93
-],
-[
-12,
-4.33
-]
-]
-},
 "Theo em, Nam ngồi đúng chỗ của mình chưa?": {
 "f": "toan/2896d10415.mp3",
 "d": 2.35,
@@ -12374,16 +11482,6 @@
 [
 18,
 5.2
-]
-]
-},
-"Chào em! Hà trồng một cây đậu, ngày nào cũng lấy thước ra đo. Bốn ngày, Hà ghi được cái bảng này.": {
-"f": "toan/01a1ad29e4.mp3",
-"d": 4.84,
-"m": [
-[
-2,
-1.04
 ]
 ]
 },
@@ -12591,20 +11689,6 @@
 [
 20,
 5.47
-]
-]
-},
-"Chào em! Tối qua mất điện, Hà thắp một cây nến cao hai mươi xăng ti mét. Cứ mỗi giờ, nến cháy ngắn đi ba xăng ti mét.": {
-"f": "toan/bb97d45378.mp3",
-"d": 6.56,
-"m": [
-[
-2,
-1.07
-],
-[
-17,
-4.52
 ]
 ]
 },
@@ -12823,20 +11907,6 @@
 ]
 ]
 },
-"Chào em! Bác thợ muốn xây một bức tường thật thẳng. Bác đóng cọc xuống đất, rồi căng một sợi dây theo cọc.": {
-"f": "toan/011e1b61cc.mp3",
-"d": 5.5,
-"m": [
-[
-2,
-1.07
-],
-[
-11,
-3.25
-]
-]
-},
 "Theo em, bác cần đóng ít nhất mấy cái cọc?": {
 "f": "toan/287e990aad.mp3",
 "d": 2.71,
@@ -13024,24 +12094,6 @@
 [
 18,
 5.46
-]
-]
-},
-"Chào em! Chiều nay Minh đạp xe leo dốc. Trước mặt có hai con dốc, một cam, một xanh. Minh chỉ còn sức leo một con thôi.": {
-"f": "toan/ccd2cd69cd.mp3",
-"d": 7.11,
-"m": [
-[
-2,
-0.99
-],
-[
-9,
-2.98
-],
-[
-19,
-5.62
 ]
 ]
 },
@@ -13248,24 +12300,6 @@
 [
 24,
 6.13
-]
-]
-},
-"Chào em! Em để ý đường ray tàu hoả bao giờ chưa? Hai thanh ray chạy cạnh nhau hàng nghìn cây số, mà chẳng bao giờ đụng nhau. Đụng nhau thì tàu đổ mất!": {
-"f": "toan/b8bfc355c8.mp3",
-"d": 9.2,
-"m": [
-[
-2,
-1.03
-],
-[
-12,
-3.76
-],
-[
-28,
-7.97
 ]
 ]
 },
@@ -13491,24 +12525,6 @@
 ]
 ]
 },
-"Chào em! Hôm nay em làm thám tử. Có một đường thẳng bỏ trốn, chỉ để lại công thức bị che mất hai số. Việc của em là tìm lại hai số ấy.": {
-"f": "toan/9af4c2f356.mp3",
-"d": 7.91,
-"m": [
-[
-2,
-1.13
-],
-[
-8,
-2.74
-],
-[
-24,
-6.44
-]
-]
-},
 "Theo em, cần ít nhất mấy dấu vết thì tìm ra được?": {
 "f": "toan/2f29c073e3.mp3",
 "d": 2.81,
@@ -13715,24 +12731,6 @@
 [
 20,
 4.33
-]
-]
-},
-"Chào em! Hè này bể bơi gần nhà bán vé hai kiểu. Vé lẻ, mỗi lần ba mươi nghìn. Hoặc mua thẻ một trăm nghìn, rồi mỗi lần vào chỉ trả mười nghìn.": {
-"f": "toan/b118c80b54.mp3",
-"d": 8.77,
-"m": [
-[
-2,
-0.97
-],
-[
-12,
-3.35
-],
-[
-19,
-5.43
 ]
 ]
 },
@@ -14159,20 +13157,6 @@
 ]
 ]
 },
-"Chào em! Trời nóng, em xoè chiếc quạt giấy ra. Hai nan ngoài cùng vẫn thế, chỉ có khoảng xoè giữa chúng là rộng dần lên.": {
-"f": "toan/960c5b75cf.mp3",
-"d": 7.01,
-"m": [
-[
-2,
-1.06
-],
-[
-10,
-3.97
-]
-]
-},
 "Giờ thay bằng hai nan dài gấp đôi, nhưng xoè y như cũ. Theo em góc có to ra không?": {
 "f": "toan/7efd6681cd.mp3",
 "d": 4.69,
@@ -14376,24 +13360,6 @@
 [
 22,
 6.47
-]
-]
-},
-"Chào em, sang đất lớp bảy rồi! Em cầm cái kéo lên. Bóp hai tay cầm lại thì hai lưỡi kéo cũng khép vào. Mở tay cầm ra thì lưỡi kéo cũng mở theo.": {
-"f": "toan/e7027030eb.mp3",
-"d": 8.81,
-"m": [
-[
-7,
-2.73
-],
-[
-12,
-4.22
-],
-[
-24,
-7.03
 ]
 ]
 },
@@ -14613,20 +13579,6 @@
 ]
 ]
 },
-"Chào em! Em nhìn cái thang gỗ dựng nghiêng vào tường. Các bậc thang song song với nhau, còn thành thang thì cắt ngang qua tất cả.": {
-"f": "toan/9e1455440c.mp3",
-"d": 7.09,
-"m": [
-[
-2,
-1.15
-],
-[
-11,
-3.54
-]
-]
-},
 "Bậc nào gặp thành thang cũng tạo thành góc. Em đoán xem, góc ở bậc trên với góc ở bậc dưới có giống nhau không?": {
 "f": "toan/8c5a2a49d6.mp3",
 "d": 6.12,
@@ -14819,24 +13771,6 @@
 ]
 ]
 },
-"Chào em! Thầy vừa đóng xong cái giá sách, có hai tấm ván nằm ngang. Nhìn bằng mắt thì có vẻ song song. Nhưng có vẻ thôi thì chưa yên tâm.": {
-"f": "toan/e329c54a6e.mp3",
-"d": 8.64,
-"m": [
-[
-2,
-1.15
-],
-[
-15,
-4.87
-],
-[
-23,
-6.95
-]
-]
-},
 "Kéo dài hai tấm ván ra mãi để xem có gặp nhau không thì chịu. Theo em nên làm thế nào?": {
 "f": "toan/6aa2e9d358.mp3",
 "d": 4.69,
@@ -15022,20 +13956,6 @@
 [
 24,
 6.55
-]
-]
-},
-"Chào em! Em cắt một hình tam giác bằng giấy, to nhỏ tuỳ thích. Rồi xé rời ba cái góc của nó ra.": {
-"f": "toan/4aa1604be6.mp3",
-"d": 6.2,
-"m": [
-[
-2,
-1.03
-],
-[
-14,
-4.3
 ]
 ]
 },
@@ -15247,20 +14167,6 @@
 ]
 ]
 },
-"Chào em! Ô kính cửa sổ hình tam giác nhà Minh bị vỡ. Minh gọi điện cho thợ, nhờ cắt một tấm y hệt.": {
-"f": "toan/4ef93503b8.mp3",
-"d": 6.3,
-"m": [
-[
-2,
-1.06
-],
-[
-13,
-3.72
-]
-]
-},
 "Một tam giác có ba cạnh, ba góc, tất cả sáu số đo. Theo em Minh phải đọc cho bác thợ đủ sáu số không?": {
 "f": "toan/0558d23d47.mp3",
 "d": 6.6,
@@ -15459,20 +14365,6 @@
 ]
 ]
 },
-"Chào em! Vào rạp xiếc phải có vé, không vé thì bác bảo vệ không cho qua. Lời giải hình học cũng thế: mỗi câu nói ra đều phải có vé.": {
-"f": "toan/4d5cdf0d82.mp3",
-"d": 8.06,
-"m": [
-[
-2,
-1.12
-],
-[
-17,
-5.57
-]
-]
-},
 "Tấm vé ấy là lý do. Em thử xem câu này đã có vé chưa: hai cạnh này bằng nhau, vì em nhìn thấy thế.": {
 "f": "toan/caaf378979.mp3",
 "d": 5.9,
@@ -15650,20 +14542,6 @@
 [
 22,
 5.15
-]
-]
-},
-"Chào em! Mở tủ quần áo ra, em lấy cho thầy cái mắc áo nhé. Hai vai của nó dài bằng nhau, nên áo treo lên mới không bị lệch.": {
-"f": "toan/626107aa2e.mp3",
-"d": 7.36,
-"m": [
-[
-2,
-0.95
-],
-[
-15,
-4.17
 ]
 ]
 },
@@ -15846,20 +14724,6 @@
 [
 21,
 5.83
-]
-]
-},
-"Chào em! Nhà Nam ở điểm A, nhà Hà ở điểm B. Hai nhà góp tiền khoan chung một cái giếng, và muốn đường ra giếng dài bằng nhau.": {
-"f": "toan/09f1c7b62f.mp3",
-"d": 7.2,
-"m": [
-[
-2,
-0.95
-],
-[
-12,
-3.3
 ]
 ]
 },
@@ -16052,20 +14916,6 @@
 ]
 ]
 },
-"Chào em! Giữa công viên có bãi cỏ. Đường lát gạch thì đi vòng từ A qua B rồi tới C. Thế mà ai cũng thích băng thẳng từ A sang C.": {
-"f": "toan/5796594d11.mp3",
-"d": 7.67,
-"m": [
-[
-8,
-2.38
-],
-[
-21,
-5.38
-]
-]
-},
 "Cứ cho là được phép giẫm lên cỏ đi. Băng thẳng như thế có lúc nào lại dài hơn đi vòng không?": {
 "f": "toan/9a6a57dcc6.mp3",
 "d": 4.64,
@@ -16254,20 +15104,6 @@
 ]
 ]
 },
-"Chào em! Cắt một hình tam giác bằng bìa cứng, rồi đặt nó nằm thăng bằng trên một đầu ngón tay. Chọn sai chỗ là nó rơi ngay.": {
-"f": "toan/c776d21df9.mp3",
-"d": 7.13,
-"m": [
-[
-2,
-0.99
-],
-[
-21,
-5.72
-]
-]
-},
 "Có đúng một chỗ đặt được. Em đoán chỗ ấy tìm bằng cách nào?": {
 "f": "toan/5c03db242d.mp3",
 "d": 3.04,
@@ -16407,20 +15243,6 @@
 [
 21,
 5.77
-]
-]
-},
-"Chào em lên lớp tám! Thầy có tờ giấy bốn cạnh, méo mó, chẳng ra hình vuông cũng chẳng ra chữ nhật. Cứ có bốn cạnh khép kín thì gọi là tứ giác.": {
-"f": "toan/3c3bfb9b32.mp3",
-"d": 8.1,
-"m": [
-[
-5,
-1.65
-],
-[
-22,
-6.09
 ]
 ]
 },
@@ -16618,20 +15440,6 @@
 ]
 ]
 },
-"Chào em! Cái đèn học của Hà có cần đèn là hai thanh sắt dài bằng nhau. Kéo lên hay hạ xuống, cái chao đèn vẫn nằm ngang, không bị nghiêng.": {
-"f": "toan/4c31454f1c.mp3",
-"d": 7.7,
-"m": [
-[
-2,
-0.93
-],
-[
-17,
-4.05
-]
-]
-},
 "Theo em, lúc kéo lên hạ xuống, hai thanh sắt ấy luôn thế nào với nhau?": {
 "f": "toan/ae1554b743.mp3",
 "d": 3.97,
@@ -16805,20 +15613,6 @@
 [
 19,
 4.89
-]
-]
-},
-"Chào em! Bác thợ mộc vừa đóng xong khung cửa, hai thanh dọc bằng nhau, hai thanh ngang bằng nhau. Bác không đo góc, chỉ kéo thước đo hai đường chéo.": {
-"f": "toan/e5d849c77b.mp3",
-"d": 8.68,
-"m": [
-[
-2,
-1.05
-],
-[
-20,
-6.34
 ]
 ]
 },
@@ -17035,20 +15829,6 @@
 ]
 ]
 },
-"Chào em! Hà muốn cắt dải ruy băng thành năm phần đều nhau mà không có thước. Hà đặt xiên dải ruy băng lên trang vở kẻ dòng.": {
-"f": "toan/4b75da0d14.mp3",
-"d": 6.99,
-"m": [
-[
-2,
-1.17
-],
-[
-17,
-4.69
-]
-]
-},
 "Các dòng kẻ cách đều nhau. Dải ruy băng nằm xiên bị chúng cắt thành năm đoạn. Em đoán năm đoạn ấy có dài bằng nhau không?": {
 "f": "toan/f1635a15f9.mp3",
 "d": 6.69,
@@ -17240,20 +16020,6 @@
 [
 21,
 5.25
-]
-]
-},
-"Chào em! Sau nhà bà có cái ao cá. Minh muốn biết từ bờ B sang bờ C rộng bao nhiêu, mà không phải lội xuống nước.": {
-"f": "toan/4b5a3c125f.mp3",
-"d": 6.94,
-"m": [
-[
-2,
-1.13
-],
-[
-9,
-2.92
 ]
 ]
 },
@@ -17465,24 +16231,6 @@
 ]
 ]
 },
-"Chào em! Trong hộp bút của em có cái ê ke nhỏ. Trên bảng, thầy có cái ê ke bằng gỗ to đùng. Trông chúng y như hai anh em.": {
-"f": "toan/7038622e37.mp3",
-"d": 7.57,
-"m": [
-[
-2,
-1.17
-],
-[
-12,
-3.32
-],
-[
-23,
-6.3
-]
-]
-},
 "Ê ke của thầy to hơn hẳn. Vậy các góc của nó có lớn hơn góc ê ke của em không?": {
 "f": "toan/927ea72a61.mp3",
 "d": 4.44,
@@ -17673,20 +16421,6 @@
 ]
 ]
 },
-"Chào em! Nhà Minh vừa đi cắm trại về. Minh muốn may cho con mèo một cái lều tí hon, mặt trước giống hệt cái lều to.": {
-"f": "toan/98239ca821.mp3",
-"d": 7.22,
-"m": [
-[
-2,
-1.03
-],
-[
-9,
-3.03
-]
-]
-},
 "Muốn cho giống hệt, Minh có phải đo đủ cả ba góc, cả ba cạnh của lều to không?": {
 "f": "toan/5daeab39f4.mp3",
 "d": 4.93,
@@ -17859,20 +16593,6 @@
 [
 28,
 7.96
-]
-]
-},
-"Chào em! Nhà Hà mới mua ti vi. Người bán bảo màn hình ấy năm mươi in. Con số năm mươi đo từ chỗ nào tới chỗ nào nhỉ?": {
-"f": "toan/82042eecb7.mp3",
-"d": 6.59,
-"m": [
-[
-8,
-2.24
-],
-[
-17,
-4.32
 ]
 ]
 },
@@ -18073,20 +16793,6 @@
 ]
 ]
 },
-"Chào em, sắp lên tới đỉnh núi rồi! Minh muốn biết cây bàng ở sân trường cao mấy mét. Minh không trèo, chỉ xin một cái gương nhỏ.": {
-"f": "toan/23141bd378.mp3",
-"d": 7.17,
-"m": [
-[
-8,
-2.44
-],
-[
-19,
-4.92
-]
-]
-},
 "Minh đặt gương nằm trên mặt đất, rồi lùi dần tới lúc thấy ngọn cây trong gương. Em đoán xem, thế đã đủ để tính chưa?": {
 "f": "toan/55264528ab.mp3",
 "d": 6.58,
@@ -18229,20 +16935,6 @@
 [
 12,
 3.32
-]
-]
-},
-"Chào em! Đây là núi hình học, mình đi thong thả từ bước đầu tiên nhé. Tối nay mất điện, em bật chiếc đèn pin chiếu lên trời.": {
-"f": "toan/752c322ae4.mp3",
-"d": 6.81,
-"m": [
-[
-2,
-0.95
-],
-[
-16,
-4.49
 ]
 ]
 },
@@ -18480,20 +17172,6 @@
 ]
 ]
 },
-"Chào em! Hôm nay mình ra sân chơi nhé. Nam với Hà ngồi ở hai đầu chiếc bập bênh dài bốn mét.": {
-"f": "toan/c3ba18b8de.mp3",
-"d": 5.56,
-"m": [
-[
-2,
-1.24
-],
-[
-9,
-3.05
-]
-]
-},
 "Có lúc hai đường cắt nhau tạo ra một góc vuông. Khi ấy cả bốn góc đều vuông, và ta nói hai đường thẳng ấy vuông góc với nhau.": {
 "f": "toan/135e251dce.mp3",
 "d": 6.41,
@@ -18645,20 +17323,6 @@
 [
 14,
 3.76
-]
-]
-},
-"Chào em! Minh, Nam, Hà chơi cướp cờ, mỗi bạn đứng ở một góc sân. Cắm lá cờ ở đâu, để ba bạn chạy quãng đường dài bằng nhau?": {
-"f": "toan/e329c77e4e.mp3",
-"d": 7.63,
-"m": [
-[
-2,
-1.0
-],
-[
-15,
-4.49
 ]
 ]
 },
@@ -18955,20 +17619,6 @@
 ]
 ]
 },
-"Chào em! Thầy có miếng bìa hình tam giác vuông. Từ góc vuông, thầy kẻ đường cao xuống cạnh huyền, rồi cầm kéo cắt theo đường ấy.": {
-"f": "toan/890e417c02.mp3",
-"d": 7.25,
-"m": [
-[
-2,
-1.14
-],
-[
-10,
-3.2
-]
-]
-},
 "Được hai mảnh nhỏ. Em đoán xem, hai mảnh ấy có cùng dáng với miếng bìa ban đầu không?": {
 "f": "toan/cc2358949e.mp3",
 "d": 4.59,
@@ -19134,20 +17784,6 @@
 [
 22,
 5.99
-]
-]
-},
-"Chào em! Đây là ngọn núi của thước dây, thùng sơn và hộp quà. Mở đầu nhé: có con kiến bò một vòng quanh mép bàn học.": {
-"f": "toan/b530fea52d.mp3",
-"d": 6.78,
-"m": [
-[
-2,
-1.01
-],
-[
-14,
-4.39
 ]
 ]
 },
@@ -19340,24 +17976,6 @@
 [
 26,
 7.08
-]
-]
-},
-"Chào em! Nhà Hà sắp lát lại nền phòng. Mỗi tấm gạch là hình vuông cạnh đúng một mét. Bác thợ hỏi: cần mua mấy tấm?": {
-"f": "toan/e37e71aab2.mp3",
-"d": 7.32,
-"m": [
-[
-2,
-1.06
-],
-[
-9,
-3.25
-],
-[
-19,
-5.46
 ]
 ]
 },
@@ -19585,20 +18203,6 @@
 ]
 ]
 },
-"Chào em! Em có hay ăn bánh mì lát không? Lát bánh hình chữ nhật, mẹ cầm dao cắt một đường chéo, thế là được hai miếng.": {
-"f": "toan/ef8f4a22b0.mp3",
-"d": 6.9,
-"m": [
-[
-2,
-1.02
-],
-[
-10,
-2.91
-]
-]
-},
 "Đố em, hai miếng bánh ấy có bằng nhau không?": {
 "f": "toan/c97663cca2.mp3",
 "d": 2.65,
@@ -19804,20 +18408,6 @@
 ]
 ]
 },
-"Chào em! Em xếp một chồng vở ngay ngắn trên bàn. Rồi em lấy tay đẩy cho chồng vở xô nghiêng sang một bên.": {
-"f": "toan/c07b1caebf.mp3",
-"d": 5.97,
-"m": [
-[
-2,
-1.1
-],
-[
-11,
-3.52
-]
-]
-},
 "Nhìn từ bên cạnh, hình chữ nhật đã thành hình bình hành. Theo em, diện tích có đổi không?": {
 "f": "toan/ce466f0578.mp3",
 "d": 4.79,
@@ -19997,20 +18587,6 @@
 ]
 ]
 },
-"Chào em! Hà có cái áo len dệt toàn hình quả trám. Quả trám ấy chính là hình thoi: bốn cạnh dài bằng nhau.": {
-"f": "toan/6e0a150717.mp3",
-"d": 6.17,
-"m": [
-[
-2,
-0.96
-],
-[
-12,
-3.43
-]
-]
-},
 "Thầy phóng to một quả trám, vẽ thêm hai đường chéo. Em nhìn kĩ xem hai đường chéo có gì đặc biệt.": {
 "f": "toan/f35d1469a1.mp3",
 "d": 5.76,
@@ -20186,20 +18762,6 @@
 [
 22,
 5.75
-]
-]
-},
-"Chào em! Lớp Nam có loại bàn mặt hình thang. Kê một mình thì ngồ ngộ, mà ghép hai cái lại thì hay lắm.": {
-"f": "toan/bd20fbb08c.mp3",
-"d": 6.14,
-"m": [
-[
-2,
-1.19
-],
-[
-10,
-3.27
 ]
 ]
 },
@@ -20393,20 +18955,6 @@
 ]
 ]
 },
-"Chào em! Minh bôi một vệt sơn lên lốp xe đạp, rồi dắt xe cho bánh lăn đúng một vòng. Vệt sơn in xuống đường hai lần.": {
-"f": "toan/70ac25d006.mp3",
-"d": 6.74,
-"m": [
-[
-2,
-1.05
-],
-[
-20,
-5.34
-]
-]
-},
 "Đoán xem, quãng giữa hai vệt sơn ấy dài gấp mấy lần bề ngang cái bánh?": {
 "f": "toan/2b5c1aa757.mp3",
 "d": 3.77,
@@ -20587,16 +19135,6 @@
 [
 23,
 6.04
-]
-]
-},
-"Chào em! Tiệm pít da có hai lựa chọn cùng giá: một cái to đường kính ba mươi, hoặc hai cái nhỏ đường kính hai mươi.": {
-"f": "toan/aa2ee64db6.mp3",
-"d": 6.65,
-"m": [
-[
-2,
-1.06
 ]
 ]
 },
@@ -20786,20 +19324,6 @@
 ]
 ]
 },
-"Chào em! Phòng khách nhà Nam trông như chiếc ủng, có một góc thụt vào. Bố Nam muốn lát sàn gỗ cho căn phòng ấy.": {
-"f": "toan/283be41af0.mp3",
-"d": 6.52,
-"m": [
-[
-2,
-1.07
-],
-[
-15,
-4.54
-]
-]
-},
 "Hình chiếc ủng thì làm gì có công thức. Theo em, bố Nam phải tính sao?": {
 "f": "toan/91c2083ab7.mp3",
 "d": 4.29,
@@ -20969,20 +19493,6 @@
 ]
 ]
 },
-"Chào em! Hà có bức tranh lồng trong khung gỗ. Hà muốn sơn lại cái khung, chỉ cái khung thôi, đừng dây vào tranh.": {
-"f": "toan/7e3786377a.mp3",
-"d": 6.83,
-"m": [
-[
-2,
-0.96
-],
-[
-10,
-3.02
-]
-]
-},
 "Cắt khung thành bốn thanh gỗ rồi cộng cũng được. Theo em có cách nào nhanh hơn không?": {
 "f": "toan/d4ce5357bd.mp3",
 "d": 4.33,
@@ -21142,20 +19652,6 @@
 [
 14,
 3.76
-]
-]
-},
-"Chào em, sang lớp bảy rồi! Sinh nhật Minh, Hà có hộp quà cần bọc giấy. Bao nhiêu giấy thì vừa đủ, không thiếu cũng chẳng thừa?": {
-"f": "toan/2265c86646.mp3",
-"d": 7.3,
-"m": [
-[
-6,
-1.78
-],
-[
-16,
-4.92
 ]
 ]
 },
@@ -21334,20 +19830,6 @@
 [
 22,
 5.98
-]
-]
-},
-"Chào em! Nhà Nam mới mua bể cá. Nam phải xách từng can nước đổ vào, nên muốn biết trước bể chứa được mấy lít.": {
-"f": "toan/119f06d517.mp3",
-"d": 6.54,
-"m": [
-[
-2,
-1.12
-],
-[
-8,
-2.88
 ]
 ]
 },
@@ -21538,24 +20020,6 @@
 ]
 ]
 },
-"Chào em! Trên bàn Hà có tờ lịch để bàn. Nhìn từ đầu này thì là tam giác, nhìn từ phía trước lại là hình chữ nhật. Khối gì lạ thế?": {
-"f": "toan/90e419f249.mp3",
-"d": 8.55,
-"m": [
-[
-2,
-1.39
-],
-[
-10,
-3.33
-],
-[
-27,
-7.74
-]
-]
-},
 "Thầy dựng nó đứng lên cho dễ nhìn. Trên và dưới là hai tam giác bằng nhau. Các mặt đứng xung quanh đều là hình chữ nhật.": {
 "f": "toan/abc915646e.mp3",
 "d": 6.76,
@@ -21733,20 +20197,6 @@
 [
 16,
 3.7
-]
-]
-},
-"Chào em! Mẹ mua miếng đậu phụ hình hộp chữ nhật. Mẹ cắt chéo một nhát từ trên xuống, được hai miếng lăng trụ tam giác.": {
-"f": "toan/e1572f3d1e.mp3",
-"d": 6.35,
-"m": [
-[
-2,
-0.98
-],
-[
-11,
-3.11
 ]
 ]
 },
@@ -21949,20 +20399,6 @@
 ]
 ]
 },
-"Chào em, lên lớp tám rồi! Thầy muốn may lá cờ hình tam giác cân: hai cạnh bên năm, cạnh đáy sáu đề xi mét. Hết bao nhiêu vải?": {
-"f": "toan/069073e050.mp3",
-"d": 8.16,
-"m": [
-[
-6,
-2.46
-],
-[
-25,
-7.46
-]
-]
-},
 "Diện tích tam giác cần đáy và chiều cao. Đáy thì có rồi, là sáu. Thế còn chiều cao, đề giấu ở đâu nhỉ?": {
 "f": "toan/d0bf442c9b.mp3",
 "d": 6.58,
@@ -22142,20 +20578,6 @@
 [
 18,
 5.24
-]
-]
-},
-"Chào em! Cô chủ quán trà sữa có tấm biển nhỏ. Cô muốn làm tấm mới y như thế, dài gấp đôi, rộng cũng gấp đôi.": {
-"f": "toan/d754f5ab3e.mp3",
-"d": 6.52,
-"m": [
-[
-2,
-1.06
-],
-[
-11,
-3.26
 ]
 ]
 },
@@ -22356,24 +20778,6 @@
 [
 24,
 6.73
-]
-]
-},
-"Chào em! Em ăn bánh giò bao giờ chưa? Dưới phẳng, trên chụm lại một đầu nhọn. Hôm nay mình học những khối có đỉnh nhọn như thế.": {
-"f": "toan/338632ef0d.mp3",
-"d": 7.24,
-"m": [
-[
-2,
-1.15
-],
-[
-9,
-2.94
-],
-[
-17,
-5.13
 ]
 ]
 },
@@ -22580,20 +20984,6 @@
 ]
 ]
 },
-"Chào em! Minh có hai cái cốc nhựa: một cái hình lăng trụ, một cái hình chóp. Đáy bằng nhau, chiều cao cũng bằng nhau.": {
-"f": "toan/1964f9a31e.mp3",
-"d": 7.05,
-"m": [
-[
-2,
-1.12
-],
-[
-17,
-4.18
-]
-]
-},
 "Đổ đầy nước vào cốc hình chóp rồi trút sang cốc lăng trụ. Em đoán mấy lần thì đầy?": {
 "f": "toan/67217b90cc.mp3",
 "d": 4.6,
@@ -22764,20 +21154,6 @@
 ]
 ]
 },
-"Chào em, chặng cuối cùng rồi! Nam làm đèn Trung thu, nắp đèn là khối nhọn có đáy hình vuông. Dán nắp hết bao nhiêu giấy màu?": {
-"f": "toan/710a7a8a24.mp3",
-"d": 7.3,
-"m": [
-[
-6,
-2.13
-],
-[
-20,
-5.88
-]
-]
-},
 "Đây là hình chóp tứ giác đều. Đáy là hình vuông. Em nhìn xem có mấy mặt bên, và chúng có bằng nhau không?": {
 "f": "toan/53e573d515.mp3",
 "d": 6.23,
@@ -22929,20 +21305,6 @@
 [
 21,
 5.56
-]
-]
-},
-"Chào em, sắp chạm đỉnh núi rồi! Ở Ai Cập có kim tự tháp Kê ốp, xếp bằng đá từ hơn bốn nghìn năm trước. Nó to cỡ nào nhỉ?": {
-"f": "toan/c4a8829cd3.mp3",
-"d": 7.82,
-"m": [
-[
-7,
-1.15
-],
-[
-25,
-6.97
 ]
 ]
 },
@@ -23316,20 +21678,6 @@
 ]
 ]
 },
-"Chào em, mình lên một ngọn núi mới! Lớp Minh được nuôi một con vật ở góc lớp. Minh bảo: cả lớp ai chẳng thích cá vàng!": {
-"f": "toan/8cb458f484.mp3",
-"d": 6.8,
-"m": [
-[
-8,
-2.24
-],
-[
-18,
-4.62
-]
-]
-},
 "Theo em, làm sao biết cả lớp thích nuôi con gì nhất?": {
 "f": "toan/5fa08b3244.mp3",
 "d": 2.98,
@@ -23540,24 +21888,6 @@
 ]
 ]
 },
-"Chào em! Cô chủ nhiệm đặt áo đồng phục. Hai mươi bạn ghi cỡ áo vào mẩu giấy rồi thả vào hộp. Đổ ra thì thành thế này đây.": {
-"f": "toan/d3a5fa7991.mp3",
-"d": 6.97,
-"m": [
-[
-2,
-1.15
-],
-[
-9,
-3.01
-],
-[
-22,
-5.7
-]
-]
-},
 "Cô cần đặt mấy áo cỡ mười lăm? Em thử nhìn vào đống số ấy mà đếm, xem có rối mắt không?": {
 "f": "toan/e4fc4ecf4d.mp3",
 "d": 5.3,
@@ -23751,20 +22081,6 @@
 ]
 ]
 },
-"Chào em! Giờ ra chơi, bốn bạn thi nhảy dây trong một phút. Cô ghi số lần nhảy của từng bạn vào cái bảng này.": {
-"f": "toan/1051984b4a.mp3",
-"d": 6.38,
-"m": [
-[
-2,
-1.02
-],
-[
-13,
-3.99
-]
-]
-},
 "Nhìn bảng thì phải đọc từng số rồi mới so được. Làm sao để liếc một cái là biết ngay ai nhảy nhiều nhất?": {
 "f": "toan/37812bb479.mp3",
 "d": 5.21,
@@ -23951,20 +22267,6 @@
 ]
 ]
 },
-"Chào em! Lớp Nam và lớp Hà thi hội thao, lớp nào về cũng khoe nhiều huy chương. Cô ghi hết vào một cái bảng.": {
-"f": "toan/262ce1c9d5.mp3",
-"d": 6.53,
-"m": [
-[
-2,
-1.17
-],
-[
-18,
-5.35
-]
-]
-},
 "Nếu vẽ cho mỗi lớp một biểu đồ cột riêng, thì so hai lớp với nhau có dễ không?": {
 "f": "toan/1475b5ded5.mp3",
 "d": 4.35,
@@ -24137,24 +22439,6 @@
 [
 19,
 6.03
-]
-]
-},
-"Chào em! Nam với Hà chỉ còn đúng một cái bánh rán. Thế là oẳn tù tì! Nam xoè tay ra thì có thể ra những gì nào?": {
-"f": "toan/9f423c4abc.mp3",
-"d": 7.01,
-"m": [
-[
-2,
-1.07
-],
-[
-12,
-3.43
-],
-[
-17,
-4.9
 ]
 ]
 },
@@ -24334,20 +22618,6 @@
 [
 22,
 5.92
-]
-]
-},
-"Chào em! Nam nhặt được một cái nắp chai, tung lên rồi đố Hà: nó rơi ngửa hay sấp? Mà nắp chai thì đâu có cân như đồng xu.": {
-"f": "toan/7cb5cb51ec.mp3",
-"d": 6.94,
-"m": [
-[
-2,
-1.18
-],
-[
-19,
-5.18
 ]
 ]
 },
@@ -24549,20 +22819,6 @@
 ]
 ]
 },
-"Chào em! Hà tò mò xem thùng rác nhà mình có những gì. Cân thử suốt một tháng, Hà vẽ ra được cái hình tròn này.": {
-"f": "toan/5c4d17a468.mp3",
-"d": 6.29,
-"m": [
-[
-2,
-1.17
-],
-[
-13,
-4.01
-]
-]
-},
 "Khoan đọc số đã. Chỉ nhìn hình thôi, em đoán loại rác nào nhiều nhất?": {
 "f": "toan/c78078ba04.mp3",
 "d": 3.89,
@@ -24734,20 +22990,6 @@
 [
 22,
 5.7
-]
-]
-},
-"Chào em! Minh hỏi bốn mươi bạn trong khối xem lúc rảnh thích làm gì nhất. Giờ Minh muốn vẽ một hình tròn thật đẹp lên báo tường.": {
-"f": "toan/abca816901.mp3",
-"d": 6.78,
-"m": [
-[
-2,
-1.07
-],
-[
-16,
-4.3
 ]
 ]
 },
@@ -24938,16 +23180,6 @@
 ]
 ]
 },
-"Chào em! Nam chạy quanh sân trường, tay đeo cái đồng hồ đo nhịp tim. Cứ hai phút, đồng hồ lại ghi một số.": {
-"f": "toan/9a696aa4bd.mp3",
-"d": 6.22,
-"m": [
-[
-15,
-4.34
-]
-]
-},
 "Đố em, lúc nào Nam mệt nhất?": {
 "f": "toan/aed0ae3305.mp3",
 "d": 2.09,
@@ -25119,20 +23351,6 @@
 [
 24,
 6.96
-]
-]
-},
-"Chào em! Nhà bác của Hà có vườn tre, mấy năm nay cò kéo về đậu trắng cả ngọn. Năm nào bác cũng đếm rồi ghi lại.": {
-"f": "toan/71f5969f07.mp3",
-"d": 7.04,
-"m": [
-[
-2,
-1.03
-],
-[
-19,
-5.41
 ]
 ]
 },
@@ -25316,24 +23534,6 @@
 [
 23,
 5.94
-]
-]
-},
-"Chào em! Minh với Hà chơi cờ cá ngựa. Ngựa của Minh còn cách đích đúng bảy bước. Minh khấn: ra bảy chấm đi, ra bảy chấm đi!": {
-"f": "toan/5d9f45c26f.mp3",
-"d": 7.6,
-"m": [
-[
-2,
-1.19
-],
-[
-9,
-3.0
-],
-[
-18,
-5.11
 ]
 ]
 },
@@ -25534,20 +23734,6 @@
 ]
 ]
 },
-"Chào em! Nam với Hà đánh cầu lông, ai cũng đòi phát cầu trước. Hà rút đồng xu ra: sấp thì Nam trước, ngửa thì Hà trước.": {
-"f": "toan/42ff035fc7.mp3",
-"d": 7.58,
-"m": [
-[
-2,
-1.05
-],
-[
-14,
-4.42
-]
-]
-},
 "Em thấy chia thế có công bằng không?": {
 "f": "toan/52ccb0a798.mp3",
 "d": 1.83,
@@ -25737,20 +23923,6 @@
 ]
 ]
 },
-"Chào em! Cuối tuần Nam với Minh đi câu. Nam ngồi đếm, được bảy con cá. Minh đem cả xô lên cân, được hai phẩy bốn ki lô gam.": {
-"f": "toan/ab4cb2a6f3.mp3",
-"d": 6.76,
-"m": [
-[
-9,
-2.43
-],
-[
-16,
-4.46
-]
-]
-},
 "Có khi nào Nam đếm ra bảy phẩy ba con cá không? Còn Minh cân ra hai phẩy bốn thì có gì lạ không?": {
 "f": "toan/3a48bd1906.mp3",
 "d": 5.41,
@@ -25936,20 +24108,6 @@
 ]
 ]
 },
-"Chào em! Mẹ Hà đi mua dầu gội, thấy tấm quảng cáo ghi số khách hài lòng. Cô bán hàng bảo: chị xem, hãng Trăng hơn hẳn hãng Sao!": {
-"f": "toan/285b93b928.mp3",
-"d": 7.15,
-"m": [
-[
-2,
-1.05
-],
-[
-17,
-4.76
-]
-]
-},
 "Mới nhìn qua, em thấy hãng Trăng hơn hãng Sao chừng nào?": {
 "f": "toan/6342dab846.mp3",
 "d": 3.1,
@@ -26123,20 +24281,6 @@
 ]
 ]
 },
-"Chào em! Hội chợ có gian vòng quay may mắn, chia tám ô bằng nhau. Kim dừng ở số chia hết cho ba thì được con gấu bông to đùng!": {
-"f": "toan/bc65d0e7dc.mp3",
-"d": 8.38,
-"m": [
-[
-2,
-1.14
-],
-[
-15,
-4.98
-]
-]
-},
 "Theo em, trò này dễ trúng hay khó trúng?": {
 "f": "toan/2fed088ae3.mp3",
 "d": 2.57,
@@ -26295,24 +24439,6 @@
 [
 27,
 6.59
-]
-]
-},
-"Chào em! Sáng sớm mất điện, tối om. Minh thò tay vào ngăn kéo lấy đại một chiếc tất. Trong đó có sáu chiếc trắng và bốn chiếc xanh.": {
-"f": "toan/65408157ac.mp3",
-"d": 8.05,
-"m": [
-[
-2,
-1.11
-],
-[
-8,
-2.94
-],
-[
-19,
-5.84
 ]
 ]
 },
@@ -26501,24 +24627,6 @@
 ]
 ]
 },
-"Chào em! Liên hoan lớp thiếu tiết mục. Cô bỏ tên cả lớp vào mũ, bốc trúng ai thì người ấy lên hát. Minh ở tổ một, run quá!": {
-"f": "toan/f95c396212.mp3",
-"d": 7.08,
-"m": [
-[
-2,
-1.04
-],
-[
-8,
-2.6
-],
-[
-23,
-5.73
-]
-]
-},
 "Minh hỏi nhỏ: xác suất bốc trúng một bạn tổ một là bao nhiêu nhỉ? Muốn trả lời thì cần tìm những số nào?": {
 "f": "toan/f7885272c5.mp3",
 "d": 5.56,
@@ -26672,24 +24780,6 @@
 [
 20,
 4.63
-]
-]
-},
-"Chào em! Nam tung đồng xu năm lần thì ngửa tới bốn lần. Nam la lên: đồng xu này gian! Nó ngửa tới tám mươi phần trăm cơ!": {
-"f": "toan/259b88d3e2.mp3",
-"d": 8.1,
-"m": [
-[
-2,
-1.11
-],
-[
-13,
-4.01
-],
-[
-20,
-6.62
 ]
 ]
 },
@@ -26877,20 +24967,6 @@
 ]
 ]
 },
-"Chào em! Chú của Hà làm ở xưởng bóng đèn, mỗi ngày ra lò năm nghìn bóng. Thử từng cái một thì biết đến bao giờ mới xong!": {
-"f": "toan/cf68af2ad9.mp3",
-"d": 7.16,
-"m": [
-[
-2,
-1.11
-],
-[
-17,
-5.22
-]
-]
-},
 "Làm sao biết trong đó có chừng bao nhiêu bóng bị hỏng?": {
 "f": "toan/e9bc717f5e.mp3",
 "d": 2.41,
@@ -27053,28 +25129,6 @@
 [
 18,
 4.77
-]
-]
-},
-"Chào em! Giờ ra chơi, Nam ném bóng rổ. Ném gần được hai điểm, ném xa được ba điểm. Nam khoe được mười ba điểm. Đố em, Nam ném trúng mấy quả mỗi loại?": {
-"f": "toan/61a7f14deb.mp3",
-"d": 9.38,
-"m": [
-[
-2,
-1.05
-],
-[
-9,
-3.01
-],
-[
-19,
-4.56
-],
-[
-25,
-6.16
 ]
 ]
 },
@@ -27332,24 +25386,6 @@
 ]
 ]
 },
-"Chào em! Thầy có sợi dây dài năm mét, muốn cắt làm hai khúc. Khúc đầu x mét, khúc sau y mét. Khúc đầu hai mét, thì khúc sau mấy mét?": {
-"f": "toan/8e0b374a43.mp3",
-"d": 9.33,
-"m": [
-[
-2,
-1.19
-],
-[
-14,
-4.66
-],
-[
-22,
-7.04
-]
-]
-},
 "Ba mét. Cắt chỗ khác lại ra cặp số khác, lẻ nửa mét cũng được. Cứ ngồi kể từng cặp một, thì kể đến mai cũng chưa hết.": {
 "f": "toan/a0f3953c59.mp3",
 "d": 7.61,
@@ -27562,24 +25598,6 @@
 ]
 ]
 },
-"Chào em! Minh quên mã ổ khoá xe đạp. Mã chỉ có hai số. Minh nhớ mỗi một điều: số đầu cộng số sau bằng chín. Đố em, mã là gì?": {
-"f": "toan/6f6f630997.mp3",
-"d": 8.31,
-"m": [
-[
-2,
-1.03
-],
-[
-9,
-3.03
-],
-[
-14,
-4.77
-]
-]
-},
 "Nhiều quá phải không? Một và tám, hai và bảy, ba và sáu. Chỉ một manh mối thì cả chục mã đều hợp, Minh bấm mỏi cả tay.": {
 "f": "toan/d1a6308520.mp3",
 "d": 7.13,
@@ -27761,16 +25779,6 @@
 [
 27,
 6.67
-]
-]
-},
-"Chào em! Nam đi trên con đường màu cam, Hà đi trên con đường màu xanh. Hai bạn hẹn gặp ở chỗ nào, để chẳng ai phải rời đường của mình?": {
-"f": "toan/89c08a8575.mp3",
-"d": 7.64,
-"m": [
-[
-16,
-4.39
 ]
 ]
 },
@@ -27982,24 +25990,6 @@
 ]
 ]
 },
-"Chào em! Mẹ mua một quả dưa và hai quả cam, cả túi nặng mười bốn lạng. Cô bán hàng bảo quả dưa nặng bằng năm quả cam. Một quả cam nặng mấy lạng?": {
-"f": "toan/abf97a0ede.mp3",
-"d": 8.96,
-"m": [
-[
-2,
-1.09
-],
-[
-17,
-4.98
-],
-[
-28,
-7.82
-]
-]
-},
 "Có một mẹo hay: nhấc quả dưa ra, đặt năm quả cam vào chỗ ấy. Cân nặng đâu có đổi! Giờ trong túi toàn là cam, bảy quả, mười bốn lạng.": {
 "f": "toan/bb38269fe4.mp3",
 "d": 8.4,
@@ -28192,28 +26182,6 @@
 ]
 ]
 },
-"Chào em! Rút rồi thế thì em biết rồi. Nhưng khoan làm vội. Hệ này có tới bốn chỗ để rút. Em chọn chỗ nào cho nhàn nhất?": {
-"f": "toan/3f51f41a1a.mp3",
-"d": 7.82,
-"m": [
-[
-2,
-1.05
-],
-[
-9,
-3.06
-],
-[
-13,
-4.47
-],
-[
-21,
-6.47
-]
-]
-},
 "Chữ y ở dòng trên! Trước nó không có số nào, nên rút ra gọn gàng. Còn rút x thì phải chia cho ba, phân số lằng nhằng.": {
 "f": "toan/dd2de596de.mp3",
 "d": 7.95,
@@ -28393,24 +26361,6 @@
 [
 21,
 6.01
-]
-]
-},
-"Chào em! Hà mua hai bánh mì, một hộp sữa, hết bốn mươi hai nghìn. Nam mua hai bánh mì, ba hộp sữa, hết sáu mươi sáu nghìn. Đố em, một hộp sữa giá bao nhiêu?": {
-"f": "toan/c877469480.mp3",
-"d": 8.82,
-"m": [
-[
-2,
-1.08
-],
-[
-15,
-3.19
-],
-[
-28,
-7.39
 ]
 ]
 },
@@ -28602,24 +26552,6 @@
 ]
 ]
 },
-"Chào em! Nam leo cầu thang, mỗi bước hai bậc. Hà mỗi bước ba bậc. Cùng đi từ dưới lên, bậc nào cả hai bạn cùng đặt chân tới đầu tiên?": {
-"f": "toan/b058a5be8c.mp3",
-"d": 8.28,
-"m": [
-[
-2,
-1.16
-],
-[
-10,
-2.57
-],
-[
-15,
-3.81
-]
-]
-},
 "Bậc thứ sáu! Nam đi ba bước, Hà đi hai bước. Chuyện cầu thang này giúp em giải những hệ mà cộng hay trừ đều chưa mất ẩn.": {
 "f": "toan/10a9742f48.mp3",
 "d": 7.42,
@@ -28796,20 +26728,6 @@
 [
 19,
 4.65
-]
-]
-},
-"Chào em! Giải xong một hệ dài, em có muốn có một bạn ngồi cạnh, lặng lẽ dò lại giùm không? Bạn ấy nằm sẵn trong cặp em đấy: cái máy tính cầm tay.": {
-"f": "toan/27af98963b.mp3",
-"d": 9.22,
-"m": [
-[
-2,
-1.14
-],
-[
-21,
-6.59
 ]
 ]
 },
@@ -28994,28 +26912,6 @@
 [
 20,
 5.01
-]
-]
-},
-"Chào em! Quán chè có hai hoá đơn. Bàn một: một chè, hai trà, bốn mươi nghìn. Bàn hai: hai chè, bốn trà, chín mươi nghìn. Em thấy có gì lạ không?": {
-"f": "toan/d14469e062.mp3",
-"d": 8.92,
-"m": [
-[
-2,
-1.03
-],
-[
-8,
-2.61
-],
-[
-17,
-5.2
-],
-[
-26,
-7.81
 ]
 ]
 },
@@ -29235,24 +27131,6 @@
 ]
 ]
 },
-"Chào em! Hà làm đổ mực lên vở, che mất hai con số trong đề. May là đáp số vẫn còn: x bằng một, y bằng hai. Em cứu được đề bài không?": {
-"f": "toan/52189d8cff.mp3",
-"d": 9.71,
-"m": [
-[
-2,
-1.04
-],
-[
-15,
-4.52
-],
-[
-27,
-8.51
-]
-]
-},
 "Hai số bị che, thầy gọi là a và b. Đã là nghiệm thì phải khớp cả hai dòng. Cứ thay x bằng một, y bằng hai vào xem.": {
 "f": "toan/3353020110.mp3",
 "d": 7.58,
@@ -29434,24 +27312,6 @@
 [
 24,
 5.71
-]
-]
-},
-"Chào em! Hội trại, lớp Hà bán nước mía với nước dừa. Bán bốn mươi cốc, thu bốn trăm tám mươi nghìn, mà quên ghi mỗi loại mấy cốc. Tính lại được không?": {
-"f": "toan/a9b243ad02.mp3",
-"d": 9.33,
-"m": [
-[
-2,
-1.26
-],
-[
-12,
-4.25
-],
-[
-29,
-8.65
 ]
 ]
 },
@@ -29653,24 +27513,6 @@
 ]
 ]
 },
-"Chào em! Sơn lại cổng, bác thợ gắn ngược hai chữ số của số nhà Hà. Số mới lớn hơn số thật hai mươi bảy, thư toàn đi lạc. Số nhà thật là bao nhiêu?": {
-"f": "toan/83e03deb0c.mp3",
-"d": 9.58,
-"m": [
-[
-2,
-1.19
-],
-[
-16,
-4.71
-],
-[
-29,
-8.33
-]
-]
-},
 "Trước khi gọi ẩn, em nhìn số năm mươi tám. Chữ số năm ở đây có phải là năm đơn vị không? Không, nó đáng giá năm chục.": {
 "f": "toan/ddfd5e7dbc.mp3",
 "d": 7.57,
@@ -29857,24 +27699,6 @@
 [
 25,
 6.24
-]
-]
-},
-"Chào em! Nhà Nam cách nhà Hà sáu cây số. Hai bạn cùng lúc đạp xe lại phía nhau để trả truyện. Mỗi giờ, hai bạn gần nhau thêm bao nhiêu?": {
-"f": "toan/d64f0169a5.mp3",
-"d": 8.52,
-"m": [
-[
-2,
-0.93
-],
-[
-10,
-3.04
-],
-[
-22,
-6.14
 ]
 ]
 },
@@ -30080,24 +27904,6 @@
 ]
 ]
 },
-"Chào em! Bố chở cả nhà về quê ăn giỗ. Bố nhẩm: chạy bốn mươi cây số một giờ thì muộn một giờ, chạy sáu mươi thì sớm một giờ. Quê cách nhà bao xa?": {
-"f": "toan/5020266861.mp3",
-"d": 8.7,
-"m": [
-[
-2,
-0.93
-],
-[
-10,
-3.13
-],
-[
-30,
-7.74
-]
-]
-},
 "Vận tốc thay đổi, thời gian cũng thay đổi. Vậy trong chuyện này có thứ gì nằm im, không đổi không em?": {
 "f": "toan/d78431c128.mp3",
 "d": 5.86,
@@ -30298,28 +28104,6 @@
 ]
 ]
 },
-"Chào em! Ở siêu thị có thang cuốn. Đứng đúng chiều thì vèo cái tới nơi. Có bạn nghịch đi ngược chiều, bước hoài chẳng tới. Em nghĩ vì sao?": {
-"f": "toan/dc5595bc9a.mp3",
-"d": 8.05,
-"m": [
-[
-2,
-1.09
-],
-[
-8,
-2.73
-],
-[
-16,
-4.67
-],
-[
-26,
-7.19
-]
-]
-},
 "Đi cùng chiều, thang đẩy thêm cho mình. Đi ngược chiều, thang kéo mình lùi lại. Dòng sông với chiếc ca nô cũng y như thế.": {
 "f": "toan/ffc103da9b.mp3",
 "d": 6.46,
@@ -30503,24 +28287,6 @@
 [
 25,
 6.81
-]
-]
-},
-"Chào em! Gói hết thúng bánh chưng, mẹ làm một mình mất ba giờ, Nam làm một mình mất sáu giờ. Hai mẹ con cùng gói thì mấy giờ xong? Đoán thử nhé.": {
-"f": "toan/db45b746d6.mp3",
-"d": 9.25,
-"m": [
-[
-2,
-0.91
-],
-[
-21,
-6.35
-],
-[
-30,
-8.5
 ]
 ]
 },
@@ -30734,24 +28500,6 @@
 ]
 ]
 },
-"Chào em! Cửa hàng treo biển: áo giảm hai mươi phần trăm, quần giảm mười. Giá trên thẻ cộng lại năm trăm nghìn, Hà chỉ trả bốn trăm hai mươi. Mỗi món giá bao nhiêu?": {
-"f": "toan/56dee9deac.mp3",
-"d": 8.82,
-"m": [
-[
-2,
-0.89
-],
-[
-15,
-4.43
-],
-[
-30,
-7.8
-]
-]
-},
 "Hỏi nhỏ trước đã: giảm hai mươi phần trăm thì mình còn phải trả mấy phần trăm?": {
 "f": "toan/5aadfac75b.mp3",
 "d": 4.59,
@@ -30928,24 +28676,6 @@
 [
 21,
 5.33
-]
-]
-},
-"Chào em! Tan học, bốn bạn mà chỉ có hai chiếc xe đạp. Nam với Hà ở xóm Đông, Minh với Lan ở xóm Tây. Ghép ai với ai cho tiện đường?": {
-"f": "toan/c8cc04850f.mp3",
-"d": 8.14,
-"m": [
-[
-2,
-0.96
-],
-[
-13,
-3.9
-],
-[
-25,
-6.87
 ]
 ]
 },
@@ -31145,24 +28875,6 @@
 [
 25,
 6.23
-]
-]
-},
-"Chào em! Đây là khối gỗ hình lập phương, cạnh mười một xăng ti mét. Không đặt bút, em tính nhẩm thể tích của nó được không? Thầy thì nhẩm được đấy.": {
-"f": "toan/f14c896e13.mp3",
-"d": 8.91,
-"m": [
-[
-2,
-1.15
-],
-[
-15,
-4.84
-],
-[
-27,
-7.81
 ]
 ]
 },
@@ -31572,24 +29284,6 @@
 ]
 ]
 },
-"Chào em! Biển số xe nhà Hà có ba số cuối là chín bảy ba. Thầy liếc qua, biết ngay chín trăm bảy mươi ba bằng bảy nhân một trăm ba mươi chín. Thầy làm cách nào nhỉ?": {
-"f": "toan/755daad756.mp3",
-"d": 9.7,
-"m": [
-[
-2,
-1.15
-],
-[
-15,
-4.35
-],
-[
-33,
-8.55
-]
-]
-},
 "Ngoặc ngắn thành dấu cộng, còn dấu ở giữa ngoặc dài thành dấu trừ. Số cuối vẫn là cộng chín, vì bình phương thì không bao giờ âm.": {
 "f": "toan/b8e511a695.mp3",
 "d": 7.74,
@@ -31597,24 +29291,6 @@
 [
 14,
 4.35
-]
-]
-},
-"Chào em! Dòng điện phải đi qua cầu dao một, rồi cầu dao hai, mới tới bóng đèn. Tối nay đèn tắt mà bóng vẫn tốt. Em đoán chuyện gì đã xảy ra?": {
-"f": "toan/e8290d509a.mp3",
-"d": 8.71,
-"m": [
-[
-2,
-1.13
-],
-[
-18,
-5.35
-],
-[
-26,
-7.38
 ]
 ]
 },
@@ -31818,24 +29494,6 @@
 ]
 ]
 },
-"Chào em! Tết, Minh được hai phong bì. Cái thứ nhất có năm mươi nghìn. Cái thứ hai mỏng dính, Minh tưởng rỗng nên vứt luôn, chẳng mở. Em thấy sao?": {
-"f": "toan/bd9f7acbf0.mp3",
-"d": 7.83,
-"m": [
-[
-8,
-2.46
-],
-[
-15,
-4.1
-],
-[
-28,
-7.17
-]
-]
-},
 "Tiếc quá, nhỡ trong ấy có tờ tiền thì sao! Làm toán cũng có bạn vứt nghiệm như thế. Nam chia hai vế cho x, ra x bằng năm. Theo em đã đủ chưa?": {
 "f": "toan/ff07f6d3fa.mp3",
 "d": 8.59,
@@ -32034,20 +29692,6 @@
 ]
 ]
 },
-"Chào em! Minh xuất phát ở cột cây số không, đạp xe đi năm cây số trên con đường thẳng. Đố em biết bây giờ Minh đang ở đâu?": {
-"f": "toan/3117f42020.mp3",
-"d": 7.46,
-"m": [
-[
-2,
-1.15
-],
-[
-20,
-5.9
-]
-]
-},
 "Chưa chắc đâu nhé! Minh có thể đi về bên phải, mà cũng có thể đi về bên trái. Có tới hai chỗ cùng cách cột số không năm cây.": {
 "f": "toan/7da739b490.mp3",
 "d": 7.24,
@@ -32223,24 +29867,6 @@
 [
 25,
 5.74
-]
-]
-},
-"Chào em! Cổng rạp xiếc có chú soát vé. Ai có vé thì vào, ai không có thì mời ở ngoài. Phân thức cũng có một chú như thế. Em đoán chú chặn số nào?": {
-"f": "toan/3d5d744709.mp3",
-"d": 9.16,
-"m": [
-[
-2,
-0.93
-],
-[
-21,
-5.97
-],
-[
-29,
-7.93
 ]
 ]
 },
@@ -32443,24 +30069,6 @@
 ]
 ]
 },
-"Chào em! Minh cầm vé tới rạp xiếc, xếp hàng mãi mới đến lượt. Chú soát vé nhìn kĩ rồi bảo: vé này ghi ngày hôm qua. Minh có được vào không?": {
-"f": "toan/ada2bbbae5.mp3",
-"d": 8.53,
-"m": [
-[
-2,
-1.11
-],
-[
-14,
-4.4
-],
-[
-27,
-7.55
-]
-]
-},
 "Không rồi! Có vé trong tay vẫn chưa chắc được vào. Phương trình có ẩn ở mẫu cũng thế: tính ra x rồi, vẫn phải đem ra cổng soát lại.": {
 "f": "toan/63d16b28a1.mp3",
 "d": 7.21,
@@ -32647,24 +30255,6 @@
 ]
 ]
 },
-"Chào em! Cô bán rau có tờ hai mươi nghìn, đổi ra được hai tờ mười nghìn. Tờ to chẳng có gì lạ, chỉ là mấy tờ nhỏ gộp lại. Mẫu số cũng có loại như thế!": {
-"f": "toan/5fa2cbd653.mp3",
-"d": 8.79,
-"m": [
-[
-2,
-1.05
-],
-[
-17,
-4.41
-],
-[
-30,
-7.4
-]
-]
-},
 "Bài này có tới ba mẫu. Em nhìn mẫu thứ ba xem, nó có họ hàng gì với hai mẫu kia không?": {
 "f": "toan/428032e90e.mp3",
 "d": 5.45,
@@ -32837,24 +30427,6 @@
 [
 12,
 3.8
-]
-]
-},
-"Chào em! Nhóm Minh thuê xe đi chơi hết một triệu hai, chia đều nhau trả. Minh rủ thêm hai bạn nữa. Mỗi người phải trả nhiều lên hay ít đi?": {
-"f": "toan/de7a4ea60c.mp3",
-"d": 7.6,
-"m": [
-[
-2,
-1.13
-],
-[
-16,
-4.17
-],
-[
-22,
-5.87
 ]
 ]
 },
@@ -33047,24 +30619,6 @@
 [
 18,
 5.26
-]
-]
-},
-"Chào em! Hai chú giao hoa cùng xuất phát, cùng đi một quãng đường. Một chú đi xe máy, một chú lái ô tô chạy nhanh hơn. Ai đi mất nhiều thời gian hơn?": {
-"f": "toan/0739eb6983.mp3",
-"d": 8.61,
-"m": [
-[
-2,
-1.18
-],
-[
-14,
-3.87
-],
-[
-27,
-7.34
 ]
 ]
 },
@@ -33266,24 +30820,6 @@
 ]
 ]
 },
-"Chào em! Cô thợ may nhận may một trăm hai mươi chiếc túi vải, đã hẹn ngày giao. Mỗi ngày cô cố may thêm mười chiếc so với dự định. Túi xong sớm hay muộn?": {
-"f": "toan/88a9edaf87.mp3",
-"d": 8.95,
-"m": [
-[
-2,
-1.07
-],
-[
-18,
-5.17
-],
-[
-30,
-8.01
-]
-]
-},
 "Xong sớm! Số ngày bằng tổng số túi chia cho số túi may mỗi ngày. Vẫn là phép chia, y như chia tiền thuê xe thôi.": {
 "f": "toan/4518564b59.mp3",
 "d": 6.81,
@@ -33477,16 +31013,6 @@
 ]
 ]
 },
-"Chào em! Bố chở Minh đi chơi, gặp biển tròn viền đỏ ghi số năm mươi: tốc độ tối đa. Bố chạy đúng năm mươi thì có phạm luật không nhỉ?": {
-"f": "toan/e441247e25.mp3",
-"d": 8.0,
-"m": [
-[
-20,
-5.48
-]
-]
-},
 "Không phạm luật! Đúng năm mươi vẫn được, hơn năm mươi mới là sai. Vậy tốc độ phải nhỏ hơn hoặc bằng năm mươi.": {
 "f": "toan/b93f9a6006.mp3",
 "d": 6.35,
@@ -33654,24 +31180,6 @@
 [
 23,
 6.17
-]
-]
-},
-"Chào em! Anh Nam mười lăm tuổi, em Hà mười một tuổi. Đố em: hai mươi năm nữa ai nhiều tuổi hơn? Còn năm năm trước thì sao?": {
-"f": "toan/df6552dd1c.mp3",
-"d": 7.68,
-"m": [
-[
-2,
-1.15
-],
-[
-12,
-4.11
-],
-[
-22,
-6.6
 ]
 ]
 },
@@ -33895,20 +31403,6 @@
 ]
 ]
 },
-"Chào em! Bà có cuộn lưới dài hai mươi mét, muốn quây một vườn rau hình chữ nhật. Em đoán xem, quây thế nào thì vườn rộng nhất?": {
-"f": "toan/2480985f30.mp3",
-"d": 7.46,
-"m": [
-[
-2,
-1.21
-],
-[
-18,
-5.59
-]
-]
-},
 "Thử vài kiểu xem. Rộng một, dài chín, được chín mét vuông. Rộng ba, dài bảy, được hai mươi mốt. Rộng năm, dài năm, được hai mươi lăm.": {
 "f": "toan/7dd20d24e9.mp3",
 "d": 8.57,
@@ -34121,24 +31615,6 @@
 ]
 ]
 },
-"Chào em! Minh thích nhất trò tàu lượn. Ở cổng có kẻ vạch: phải cao từ một trăm bốn mươi xăng ti mét trở lên mới được chơi. Những ai được vào?": {
-"f": "toan/544bfed6ab.mp3",
-"d": 8.09,
-"m": [
-[
-2,
-1.02
-],
-[
-8,
-2.85
-],
-[
-28,
-7.18
-]
-]
-},
 "Bạn cao một trăm năm mươi hai được vào. Bạn cao vừa đúng một trăm bốn mươi cũng được. Không phải một chiều cao, mà rất nhiều chiều cao đều hợp.": {
 "f": "toan/6b5cff3b04.mp3",
 "d": 7.58,
@@ -34313,24 +31789,6 @@
 [
 23,
 6.04
-]
-]
-},
-"Chào em! Ở nước ta, xe đi bên phải đường. Sang nước Anh thì xe lại đi bên trái. Lái xe vẫn thế, chỉ khác đúng một chỗ, mà quên là nguy to!": {
-"f": "toan/8d7141dbd6.mp3",
-"d": 7.82,
-"m": [
-[
-2,
-0.91
-],
-[
-10,
-2.9
-],
-[
-19,
-5.11
 ]
 ]
 },
@@ -34511,24 +31969,6 @@
 ]
 ]
 },
-"Chào em! Bà đi chợ mua nửa cân đỗ với một phần năm cân tỏi. Cộng phân số thì ngại, bà đổi hết ra lạng: năm lạng với hai lạng. Nhẹ cả đầu!": {
-"f": "toan/544b9214fc.mp3",
-"d": 8.76,
-"m": [
-[
-2,
-0.96
-],
-[
-15,
-3.95
-],
-[
-30,
-8.11
-]
-]
-},
 "Bất phương trình có mẫu số cũng làm vậy. Nhân cả hai vế với mẫu chung là hết phân số. Mẫu chung là số dương nên khỏi đổi chiều.": {
 "f": "toan/f93503f075.mp3",
 "d": 7.75,
@@ -34700,24 +32140,6 @@
 [
 18,
 5.36
-]
-]
-},
-"Chào em! Con đò chở tối đa năm trăm cân. Chú lái đò nặng sáu mươi cân, còn lại là các bao thóc, mỗi bao năm mươi cân. Chở được mấy bao?": {
-"f": "toan/ee200ca4bd.mp3",
-"d": 8.3,
-"m": [
-[
-2,
-1.12
-],
-[
-10,
-3.09
-],
-[
-28,
-7.45
 ]
 ]
 },
@@ -34903,28 +32325,6 @@
 ]
 ]
 },
-"Chào em! Mẹ đang chọn gói cước điện thoại. Gói Một rẻ tiền tháng, gói Hai rẻ tiền phút. Bạn em bảo gói Một rẻ hơn. Có chắc không nhỉ?": {
-"f": "toan/7cb00f5eda.mp3",
-"d": 8.43,
-"m": [
-[
-2,
-1.02
-],
-[
-9,
-2.83
-],
-[
-19,
-5.54
-],
-[
-26,
-7.61
-]
-]
-},
 "Chưa chắc đâu, còn tuỳ mẹ gọi nhiều hay ít. Gọi mười phút thì gói Một rẻ hơn. Gọi năm mươi phút thì gói Hai lại rẻ hơn.": {
 "f": "toan/76b7d36076.mp3",
 "d": 7.16,
@@ -35100,24 +32500,6 @@
 [
 19,
 5.43
-]
-]
-},
-"Chào em! Sân nhà Hà hình vuông, rộng bốn mươi chín mét vuông. Mẹ muốn căng dây đèn dọc một cạnh. Không cần thước, em có tính được cạnh sân không?": {
-"f": "toan/1fe05ff117.mp3",
-"d": 8.91,
-"m": [
-[
-2,
-1.27
-],
-[
-13,
-4.05
-],
-[
-21,
-6.32
 ]
 ]
 },
@@ -35718,20 +33100,6 @@
 [
 21,
 5.28
-]
-]
-},
-"Chào em! Đo vết phanh trên mặt đường khô, người ta đoán được xe chạy nhanh cỡ nào. Vết phanh mười tám mét thì xe chạy chừng sáu mươi ki lô mét một giờ.": {
-"f": "toan/f372acccc8.mp3",
-"d": 8.46,
-"m": [
-[
-2,
-1.03
-],
-[
-18,
-5.45
 ]
 ]
 },
@@ -38843,24 +36211,6 @@
 ]
 ]
 },
-"Chào em! Cả mùa giải, đội bóng của Nam đá hai mươi trận. Trận nào Nam cũng ghi lại số bàn thắng của đội mình. Nhìn dãy số này mà hoa cả mắt!": {
-"f": "toan/7be55839e9.mp3",
-"d": 8.6,
-"m": [
-[
-2,
-1.11
-],
-[
-13,
-4.31
-],
-[
-25,
-7.06
-]
-]
-},
 "Đố em đoán nhanh, đừng đếm vội: đội của Nam hay ghi được mấy bàn nhất?": {
 "f": "toan/34e58fceeb.mp3",
 "d": 3.57,
@@ -39061,20 +36411,6 @@
 [
 20,
 5.46
-]
-]
-},
-"Chào em! Sắp hội thao, lớp Hà đặt giày cho cả lớp. Hà hỏi cỡ giày từng bạn, rồi lập bảng tần số gửi cho cửa hàng.": {
-"f": "toan/0d96f732ab.mp3",
-"d": 7.2,
-"m": [
-[
-2,
-0.97
-],
-[
-12,
-3.67
 ]
 ]
 },
@@ -39280,20 +36616,6 @@
 ]
 ]
 },
-"Chào em! Trường định mở câu lạc bộ bóng rổ, chọn lớp nào mê môn này hơn để tập thử. Lớp A có mười bốn bạn thích, lớp B có mười hai bạn.": {
-"f": "toan/02c476619d.mp3",
-"d": 8.31,
-"m": [
-[
-2,
-1.01
-],
-[
-20,
-5.31
-]
-]
-},
 "Theo em, lớp nào mê bóng rổ hơn?": {
 "f": "toan/34c4a8936f.mp3",
 "d": 2.26,
@@ -39467,20 +36789,6 @@
 [
 20,
 5.13
-]
-]
-},
-"Chào em! Bác nấu bếp căng tin hỏi ba mươi bạn: trưa mai muốn ăn món gì? Bác cần tỉ lệ từng món để đi chợ cho khéo.": {
-"f": "toan/cc934fcc61.mp3",
-"d": 7.05,
-"m": [
-[
-2,
-1.14
-],
-[
-17,
-4.75
 ]
 ]
 },
@@ -39686,20 +36994,6 @@
 ]
 ]
 },
-"Chào em! Giờ ra chơi, Hà đi hỏi bốn mươi bạn trong khối đang thích làm gì nhất. Hà muốn dán kết quả lên bảng tin cho thật bắt mắt.": {
-"f": "toan/49e01bd77f.mp3",
-"d": 7.79,
-"m": [
-[
-2,
-1.15
-],
-[
-18,
-5.6
-]
-]
-},
 "Cách thứ nhất, vẽ cột như bài trước. Chỉ khác một chỗ: trục đứng bây giờ ghi phần trăm, không ghi số bạn nữa.": {
 "f": "toan/437221f9ca.mp3",
 "d": 7.16,
@@ -39874,20 +37168,6 @@
 [
 18,
 5.07
-]
-]
-},
-"Chào em! Hà hỏi hai mươi tư bạn trong lớp: đêm qua ngủ được mấy tiếng? Mỗi bạn một con số, có cả số lẻ sau dấu phẩy.": {
-"f": "toan/10f06b7788.mp3",
-"d": 7.61,
-"m": [
-[
-2,
-0.97
-],
-[
-16,
-4.83
 ]
 ]
 },
@@ -40094,20 +37374,6 @@
 ]
 ]
 },
-"Chào em! Thầy thể dục bấm giờ hai mươi bạn chạy một vòng sân. Thầy muốn biết lớp mình chạy nhanh chậm ra sao, mà nhìn đống số này thì chịu.": {
-"f": "toan/b768c8c71b.mp3",
-"d": 7.7,
-"m": [
-[
-2,
-1.05
-],
-[
-14,
-3.9
-]
-]
-},
 "Muốn chia nhóm thì phải biết số nhỏ nhất và số lớn nhất. Em dò xem là những số nào.": {
 "f": "toan/53e4da2ffa.mp3",
 "d": 4.71,
@@ -40308,20 +37574,6 @@
 ]
 ]
 },
-"Chào em! Trường vừa đo chiều cao hai trăm bạn trong khối. Cô y tế có bảng này rồi, giờ cô muốn vẽ ra để dán ở phòng khám.": {
-"f": "toan/0985f585eb.mp3",
-"d": 7.44,
-"m": [
-[
-2,
-1.08
-],
-[
-12,
-3.76
-]
-]
-},
 "Cô định vẽ biểu đồ cột. Theo em, giữa hai cột cạnh nhau có nên chừa một khe trống không?": {
 "f": "toan/cc9800c3f0.mp3",
 "d": 4.99,
@@ -40501,20 +37753,6 @@
 [
 14,
 4.77
-]
-]
-},
-"Chào em! Hội thao có bốn mươi bạn thi nhảy xa. Thầy ghi lại quãng nhảy theo nhóm, rồi muốn vẽ thành đường gấp khúc xem nó lên xuống ra sao.": {
-"f": "toan/595fc48e07.mp3",
-"d": 7.97,
-"m": [
-[
-2,
-1.13
-],
-[
-11,
-3.44
 ]
 ]
 },
@@ -40704,20 +37942,6 @@
 ]
 ]
 },
-"Chào em! Lớp có sáu tổ, tổ nào cũng muốn diễn văn nghệ trước. Cô bỏ sáu tấm thẻ vào hộp, nhắm mắt rút một thẻ, trúng số nào thì tổ ấy lên đầu tiên.": {
-"f": "toan/abde423a88.mp3",
-"d": 9.26,
-"m": [
-[
-2,
-1.2
-],
-[
-14,
-4.16
-]
-]
-},
 "Trước khi cô rút, em có nói chắc được thẻ nào sẽ ra không?": {
 "f": "toan/f18ec3f4fe.mp3",
 "d": 3.52,
@@ -40902,20 +38126,6 @@
 ]
 ]
 },
-"Chào em! Quán cơm có trò vui: nhắm mắt bốc một phiếu món chính, rồi bốc một phiếu đồ uống. Trúng gì ăn nấy, không được đổi!": {
-"f": "toan/c70d0f8745.mp3",
-"d": 6.8,
-"m": [
-[
-2,
-0.95
-],
-[
-20,
-5.45
-]
-]
-},
 "Theo em, có bao nhiêu bữa trưa khác nhau có thể ra?": {
 "f": "toan/fd392e3687.mp3",
 "d": 2.95,
@@ -41097,24 +38307,6 @@
 [
 16,
 4.44
-]
-]
-},
-"Chào em! Lớp chơi lô tô. Lồng quay có hai mươi quả cầu đánh số từ một đến hai mươi. Quả rơi ra có số chia hết cho năm thì bàn mình thắng.": {
-"f": "toan/ef9718d144.mp3",
-"d": 8.11,
-"m": [
-[
-2,
-1.2
-],
-[
-6,
-2.66
-],
-[
-20,
-5.69
 ]
 ]
 },
@@ -41316,24 +38508,6 @@
 ]
 ]
 },
-"Chào em! Minh, Nam, Hà đứng thành hàng ngang chụp ảnh, ai đứng đâu là ngẫu nhiên. Hà thích đứng giữa nhất. Hà có dễ được toại nguyện không?": {
-"f": "toan/b9b694e2c1.mp3",
-"d": 8.24,
-"m": [
-[
-2,
-1.11
-],
-[
-17,
-5.42
-],
-[
-22,
-6.96
-]
-]
-},
 "Em đoán xác suất Hà đứng giữa là bao nhiêu?": {
 "f": "toan/0ba8920900.mp3",
 "d": 2.11,
@@ -41524,24 +38698,6 @@
 ]
 ]
 },
-"Chào em! Chơi cờ tỉ phú, mỗi lượt gieo hai con xúc xắc rồi cộng số chấm. Em cần đúng bảy bước để tới ô quà. Hay là mình cần mười hai bước thì dễ hơn?": {
-"f": "toan/916df4d764.mp3",
-"d": 8.25,
-"m": [
-[
-2,
-1.03
-],
-[
-17,
-4.34
-],
-[
-26,
-6.56
-]
-]
-},
 "Em đoán đi, tổng nào dễ ra hơn?": {
 "f": "toan/6434e62122.mp3",
 "d": 1.83,
@@ -41729,24 +38885,6 @@
 ]
 ]
 },
-"Chào em! Khu phố mở hội thi cho các nhà có đúng hai con. Người ta chọn ngẫu nhiên một nhà. Nhà ấy có đủ cả trai lẫn gái không nhỉ?": {
-"f": "toan/2da4ce416c.mp3",
-"d": 7.59,
-"m": [
-[
-2,
-1.07
-],
-[
-14,
-3.89
-],
-[
-21,
-5.74
-]
-]
-},
 "Coi như sinh con trai và sinh con gái đồng khả năng. Em đoán xác suất ấy là bao nhiêu?": {
 "f": "toan/0dbf7f2804.mp3",
 "d": 4.97,
@@ -41931,24 +39069,6 @@
 ]
 ]
 },
-"Chào em! Cô bỏ bốn phiếu tên vào hộp, rút hai lần để chọn người trực nhật. Phiếu đầu lau bảng, phiếu sau quét lớp. Hồi hộp quá, đừng trúng tên mình!": {
-"f": "toan/5e5a10d214.mp3",
-"d": 8.82,
-"m": [
-[
-2,
-1.19
-],
-[
-17,
-5.13
-],
-[
-25,
-7.32
-]
-]
-},
 "Rút phiếu đầu xong, theo em cô nên trả lại hộp, hay để hẳn ra ngoài?": {
 "f": "toan/4a691fd18b.mp3",
 "d": 4.1,
@@ -42130,24 +39250,6 @@
 [
 25,
 6.54
-]
-]
-},
-"Chào em! Công viên có hai cái cầu trượt cao bằng nhau. Cái bên trái trượt êm ru, cái bên phải vèo một phát đã tới đất. Vì sao lại khác nhau thế nhỉ?": {
-"f": "toan/6b392aed47.mp3",
-"d": 8.94,
-"m": [
-[
-2,
-1.12
-],
-[
-12,
-3.65
-],
-[
-27,
-7.67
 ]
 ]
 },
@@ -45060,20 +42162,6 @@
 ]
 ]
 },
-"Chào em! Bác Ba buộc chú bê vào cái cọc giữa bãi cỏ, sợi dây dài năm mét. Dây căng hết cỡ mà chú bê đi vòng quanh cọc, thì vết chân vẽ thành hình gì?": {
-"f": "toan/d9bf2a58d8.mp3",
-"d": 9.24,
-"m": [
-[
-2,
-1.01
-],
-[
-18,
-5.4
-]
-]
-},
 "Một đường tròn! Chỗ nào trên vòng ấy cũng cách cọc đúng năm mét, không hơn, không kém. Đó chính là điều làm nên một đường tròn.": {
 "f": "toan/020275e21a.mp3",
 "d": 7.21,
@@ -45261,24 +42349,6 @@
 [
 28,
 7.78
-]
-]
-},
-"Chào em! Thầy có cái đĩa giấy tròn xoe mà không đánh dấu tâm. Không thước, không compa, chỉ có hai bàn tay. Làm sao tìm ra tâm của nó?": {
-"f": "toan/15ca14cd8c.mp3",
-"d": 8.22,
-"m": [
-[
-2,
-1.07
-],
-[
-14,
-3.96
-],
-[
-23,
-6.71
 ]
 ]
 },
@@ -45510,24 +42580,6 @@
 ]
 ]
 },
-"Chào em! Bốn bạn thi ném vòng vào một cái cọc. Đứng thành hàng ngang thì bạn ở đầu hàng kêu: sao tớ xa thế! Phải đứng thế nào mới công bằng?": {
-"f": "toan/362c96c8cc.mp3",
-"d": 8.18,
-"m": [
-[
-2,
-0.89
-],
-[
-11,
-3.15
-],
-[
-25,
-7.03
-]
-]
-},
 "Đứng thành vòng tròn quanh cọc! Ai cũng cách cọc như nhau, hết cãi. Em để ý nhé: cách đều cọc thì bốn bạn tự khắc nằm trên một đường tròn.": {
 "f": "toan/643f1dd850.mp3",
 "d": 8.18,
@@ -45698,24 +42750,6 @@
 ],
 [
 24,
-6.74
-]
-]
-},
-"Chào em! Đặt quyển vở lên một cái mâm tròn. Có cái mâm nào mà cả bốn góc vở chạm vành cùng một lúc không? Em hình dung thử xem.": {
-"f": "toan/55176039a2.mp3",
-"d": 7.81,
-"m": [
-[
-2,
-1.07
-],
-[
-10,
-3.29
-],
-[
-25,
 6.74
 ]
 ]
@@ -45918,24 +42952,6 @@
 ]
 ]
 },
-"Chào em! Công viên có cái bể bơi tròn. Nam muốn bơi thẳng một mạch từ mép này sang mép kia, càng dài càng tốt để còn khoe. Nam nên bơi đường nào?": {
-"f": "toan/d36f8ac7f7.mp3",
-"d": 9.08,
-"m": [
-[
-2,
-1.19
-],
-[
-9,
-2.97
-],
-[
-28,
-8.07
-]
-]
-},
 "Trước hết đặt tên đã. Đoạn thẳng nối hai điểm trên đường tròn gọi là dây. Dây nào đi qua tâm thì có tên riêng, em biết từ lâu rồi: đường kính.": {
 "f": "toan/8c92320178.mp3",
 "d": 8.36,
@@ -46107,24 +43123,6 @@
 [
 25,
 6.22
-]
-]
-},
-"Chào em! Một ống cống tròn nằm ngang, bán kính năm mươi xăng ti mét, có nước đọng ở đáy. Mặt nước rộng sáu mươi. Không thò thước xuống, làm sao biết nước sâu bao nhiêu?": {
-"f": "toan/9833e277b5.mp3",
-"d": 9.16,
-"m": [
-[
-2,
-1.05
-],
-[
-20,
-5.58
-],
-[
-25,
-7.15
 ]
 ]
 },
@@ -46333,20 +43331,6 @@
 ]
 ]
 },
-"Chào em! Một cái đu quay khổng lồ có tám cabin cách đều nhau. Từ cabin này lên tới chỗ cabin ngay trước nó, đu phải quay bao nhiêu độ?": {
-"f": "toan/9996fe5b43.mp3",
-"d": 7.76,
-"m": [
-[
-2,
-1.11
-],
-[
-14,
-4.14
-]
-]
-},
 "Cả vòng là ba trăm sáu mươi độ, chia đều tám phần thì mỗi phần bốn mươi lăm độ. Góc em vừa tính có đỉnh ở ngay tâm, gọi là góc ở tâm.": {
 "f": "toan/f37cf9bdac.mp3",
 "d": 8.45,
@@ -46497,24 +43481,6 @@
 [
 23,
 6.11
-]
-]
-},
-"Chào em! Các bạn ngồi thành vòng tròn quanh lửa trại, chuyền tay một cây đuốc. Từ Minh tới Nam hết tám mươi độ, từ Nam tới Hà thêm sáu mươi độ. Vậy từ Minh tới Hà?": {
-"f": "toan/a69e9327b7.mp3",
-"d": 10.38,
-"m": [
-[
-2,
-1.26
-],
-[
-16,
-5.15
-],
-[
-32,
-9.38
 ]
 ]
 },
@@ -46693,24 +43659,6 @@
 [
 21,
 6.46
-]
-]
-},
-"Chào em! Em vẽ bông hoa sáu cánh bằng compa bao giờ chưa? Giữ nguyên độ mở vừa vẽ đường tròn, bấm liên tiếp trên đó. Bấm đúng sáu lần thì về chỗ cũ, không thừa không thiếu.": {
-"f": "toan/a0dfecb7d1.mp3",
-"d": 9.35,
-"m": [
-[
-2,
-0.99
-],
-[
-13,
-3.97
-],
-[
-26,
-6.9
 ]
 ]
 },
@@ -46918,24 +43866,6 @@
 ]
 ]
 },
-"Chào em! Trời mưa, cần gạt nước trên kính ô tô quét qua quét lại. Cần dài sáu mươi xăng ti mét, mỗi lượt quay một trăm hai mươi độ. Mỗi lượt, đầu cần đi được bao xa?": {
-"f": "toan/35494be1e2.mp3",
-"d": 10.03,
-"m": [
-[
-2,
-1.04
-],
-[
-15,
-4.24
-],
-[
-30,
-8.32
-]
-]
-},
 "Đầu cần vẽ ra một cung tròn. Nếu quay trọn một vòng thì đơn giản rồi: em lấy hai nhân pi nhân bán kính, đúng công thức chu vi đường tròn.": {
 "f": "toan/474afe3ae6.mp3",
 "d": 6.95,
@@ -47103,24 +44033,6 @@
 [
 30,
 7.05
-]
-]
-},
-"Chào em! Ông nội đặt một vòi tưới cây xoay qua xoay lại. Nước phun xa sáu mét, vòi xoay một góc một trăm hai mươi độ. Mảnh đất được tưới có hình gì, rộng bao nhiêu?": {
-"f": "toan/818513ccaf.mp3",
-"d": 9.74,
-"m": [
-[
-2,
-1.34
-],
-[
-13,
-4.02
-],
-[
-27,
-7.48
 ]
 ]
 },
@@ -47307,24 +44219,6 @@
 ]
 ]
 },
-"Chào em! Hè này em có định đi bơi không? Nhìn cái phao từ trên xuống: một hình tròn to, ở giữa khoét một lỗ tròn. Phần phao còn lại rộng bao nhiêu nhỉ?": {
-"f": "toan/d91f7cb3bf.mp3",
-"d": 9.14,
-"m": [
-[
-2,
-0.97
-],
-[
-10,
-2.83
-],
-[
-26,
-7.65
-]
-]
-},
 "Hai đường tròn cùng tâm như thế gọi là đồng tâm. Phần nằm giữa hai đường tròn ấy có tên là hình vành khuyên.": {
 "f": "toan/c3820de30b.mp3",
 "d": 5.45,
@@ -47484,24 +44378,6 @@
 [
 19,
 5.91
-]
-]
-},
-"Chào em! Chiều ở biển, mặt trời tròn xoe từ từ lặn xuống. Đường chân trời là một đường thẳng. Lúc lặn, đường thẳng ấy và mặt trời gặp nhau ở mấy điểm?": {
-"f": "toan/0a00129782.mp3",
-"d": 8.42,
-"m": [
-[
-2,
-0.96
-],
-[
-13,
-3.77
-],
-[
-20,
-5.79
 ]
 ]
 },
@@ -47679,24 +44555,6 @@
 [
 22,
 5.28
-]
-]
-},
-"Chào em! Quanh một hòn đảo có bãi đá ngầm hình tròn, bán kính mười ki lô mét. Tàu định chạy thẳng từ A tới B. Thuyền trưởng nhìn hải đồ rồi hỏi: có đâm vào đá không?": {
-"f": "toan/a2976b7982.mp3",
-"d": 9.8,
-"m": [
-[
-2,
-0.98
-],
-[
-18,
-5.14
-],
-[
-26,
-7.12
 ]
 ]
 },
@@ -47914,24 +44772,6 @@
 ]
 ]
 },
-"Chào em! Minh buộc hòn bi vào sợi dây rồi quay tít thành vòng tròn. Bất ngờ dây tuột khỏi hòn bi. Theo em, hòn bi văng đi theo hướng nào?": {
-"f": "toan/2bce8e525f.mp3",
-"d": 8.42,
-"m": [
-[
-2,
-1.0
-],
-[
-15,
-4.41
-],
-[
-22,
-6.25
-]
-]
-},
 "Nó văng thẳng, chỉ chạm vòng tròn ở đúng chỗ dây tuột. Đường ấy chính là tiếp tuyến em vừa học. Để ý xem, nó tạo với sợi dây một góc bao nhiêu?": {
 "f": "toan/8c4e4ead28.mp3",
 "d": 8.78,
@@ -48064,20 +44904,6 @@
 [
 21,
 5.28
-]
-]
-},
-"Chào em! Ông thợ mộc đặt thước vuông vào mép bàn tròn: một cạnh hướng về tâm, cạnh kia kẻ một đường. Đường ấy có đúng là tiếp tuyến của mép bàn không?": {
-"f": "toan/735d73e011.mp3",
-"d": 9.01,
-"m": [
-[
-2,
-1.4
-],
-[
-22,
-6.81
 ]
 ]
 },
@@ -48236,24 +45062,6 @@
 [
 24,
 6.31
-]
-]
-},
-"Chào em! Viên kem tròn nằm gọn trong ốc quế. Nhìn ngang, hai mép ốc quế là hai đường thẳng cùng chạm vào viên kem. Hai đoạn từ chóp ốc tới chỗ chạm có bằng nhau không?": {
-"f": "toan/c004c4a68c.mp3",
-"d": 9.67,
-"m": [
-[
-2,
-1.21
-],
-[
-10,
-3.55
-],
-[
-25,
-7.03
 ]
 ]
 },
@@ -48428,24 +45236,6 @@
 ]
 ]
 },
-"Chào em! Ngày có nhật thực, mặt trăng từ từ trôi qua che mặt trời. Em tưởng tượng hai hình tròn trượt lên nhau nhé. Chúng gặp nhau theo mấy kiểu?": {
-"f": "toan/2999d7d6e6.mp3",
-"d": 8.42,
-"m": [
-[
-2,
-1.04
-],
-[
-15,
-4.72
-],
-[
-25,
-7.33
-]
-]
-},
 "Lúc đầu mặt trăng còn ở xa, hai đường tròn chưa đụng nhau. Không có điểm chung nào: hai đường tròn ngoài nhau.": {
 "f": "toan/4e67ad6d21.mp3",
 "d": 5.55,
@@ -48613,20 +45403,6 @@
 ]
 ]
 },
-"Chào em! Bác thợ máy chỉ cho Nam hai cái bánh răng tròn. Muốn hai bánh khớp răng để kéo nhau quay thì phải đặt hai trục cách nhau bao nhiêu?": {
-"f": "toan/8f2180ef2c.mp3",
-"d": 7.46,
-"m": [
-[
-2,
-1.22
-],
-[
-13,
-4.02
-]
-]
-},
 "Khớp nhau nghĩa là hai vành vừa chạm: tiếp xúc ngoài. Bánh lớn bán kính mười hai, bánh nhỏ bán kính bảy, thì hai trục cách nhau mười chín xăng ti mét.": {
 "f": "toan/300454e44e.mp3",
 "d": 8.58,
@@ -48781,24 +45557,6 @@
 [
 25,
 6.57
-]
-]
-},
-"Chào em! Trận chung kết, trọng tài thổi còi, cả sân nhao nhao phản đối. Trọng tài chạy ra xem lại băng hình rồi mới quyết. Vì sao phải làm thế nhỉ?": {
-"f": "toan/e5c31aaff1.mp3",
-"d": 9.41,
-"m": [
-[
-2,
-1.12
-],
-[
-15,
-5.44
-],
-[
-26,
-8.16
 ]
 ]
 },
@@ -48973,28 +45731,6 @@
 ]
 ]
 },
-"Chào em! Hà lấy cái đĩa tròn, kẻ đường kính A B rồi chấm một điểm C bất kì trên mép. Đo góc A C B thì được chín mươi độ. Chấm chỗ khác, lại chín mươi! Trùng hợp chăng?": {
-"f": "toan/dc05dfa8a7.mp3",
-"d": 10.07,
-"m": [
-[
-2,
-0.95
-],
-[
-21,
-5.09
-],
-[
-31,
-7.36
-],
-[
-37,
-9.39
-]
-]
-},
 "Mở kho bằng chứng ra nào. Có tâm, có điểm trên đường tròn, thì kẻ bán kính. Nối O C, em được hai tam giác cân: O A C và O B C.": {
 "f": "toan/899e59aa96.mp3",
 "d": 8.84,
@@ -49149,24 +45885,6 @@
 [
 21,
 5.97
-]
-]
-},
-"Chào em! Nam mua bộ lắp ráp rô bốt. Tờ hướng dẫn nhảy một phát từ bước hai sang bước bảy, thế là chịu, không lắp nổi. Bài chứng minh nhảy bước thì người đọc cũng khổ y như vậy.": {
-"f": "toan/8a21297f08.mp3",
-"d": 9.63,
-"m": [
-[
-2,
-1.22
-],
-[
-9,
-3.16
-],
-[
-27,
-7.38
 ]
 ]
 },
@@ -49444,24 +46162,6 @@
 "d": 3.49,
 "m": []
 },
-"Chào em! Nam thả chiếc ô tô đồ chơi từ đỉnh dốc. Sau một giây, xe đi được hai đề xi mét. Em đoán xem, sau hai giây xe đi được bao nhiêu?": {
-"f": "toan/7cbb7355c1.mp3",
-"d": 8.04,
-"m": [
-[
-2,
-0.95
-],
-[
-12,
-3.19
-],
-[
-22,
-5.83
-]
-]
-},
 "Bốn thì đúng nếu xe chạy đều. Nhưng xe lao dốc thì càng lúc càng nhanh cơ.": {
 "f": "toan/ba592ac779.mp3",
 "d": 4.09,
@@ -49686,24 +46386,6 @@
 ]
 ]
 },
-"Chào em! Vẫn chiếc xe của Nam, sau x giây đi được hai x bình phương. Con dốc dài năm mươi đề xi mét. Sau mấy giây xe tới chân dốc?": {
-"f": "toan/6b5d9354f2.mp3",
-"d": 8.09,
-"m": [
-[
-2,
-0.91
-],
-[
-16,
-4.73
-],
-[
-24,
-6.77
-]
-]
-},
 "Lần này ngược lại: biết y rồi, đi tìm x. Thay y bằng năm mươi, chia hai vế cho hai, còn x bình phương bằng hai mươi lăm.": {
 "f": "toan/f40c51eaf2.mp3",
 "d": 7.51,
@@ -49887,24 +46569,6 @@
 [
 25,
 5.74
-]
-]
-},
-"Chào em! Tia nước ở vòi phun vọt lên rồi cong xuống. Dây cầu treo thì võng xuống rồi cong lên. Hai đường cong ấy là anh em ruột đấy, em có tin không?": {
-"f": "toan/ce884d22a1.mp3",
-"d": 8.59,
-"m": [
-[
-2,
-1.22
-],
-[
-12,
-3.68
-],
-[
-21,
-6.21
 ]
 ]
 },
@@ -50098,20 +46762,6 @@
 ]
 ]
 },
-"Chào em! Hà vừa vẽ xong một parabol thì đánh rơi một giọt mực xuống giấy. Em nhìn xem, giọt mực có rơi đúng lên parabol không?": {
-"f": "toan/b4c5a7ec19.mp3",
-"d": 7.61,
-"m": [
-[
-2,
-1.04
-],
-[
-16,
-4.65
-]
-]
-},
 "Sát lắm, mắt thường khó mà cãi nhau. Cách chắc chắn là thay số. Cho x bằng ba, parabol phải ở độ cao bốn phẩy năm, còn giọt mực ở độ cao bốn.": {
 "f": "toan/f51a13b0ed.mp3",
 "d": 8.73,
@@ -50260,24 +46910,6 @@
 [
 11,
 3.47
-]
-]
-},
-"Chào em! Cổng làng Nam hình parabol, rộng sáu mét, cao bốn mét rưỡi. Xe chở rơm rộng bốn mét, cao ba mét, đi đúng giữa cổng. Có lọt không?": {
-"f": "toan/f7447f53d0.mp3",
-"d": 9.27,
-"m": [
-[
-2,
-1.07
-],
-[
-14,
-3.76
-],
-[
-27,
-7.72
 ]
 ]
 },
@@ -50479,28 +47111,6 @@
 ]
 ]
 },
-"Chào em! Bức ảnh rộng mười, dài mười lăm xăng-ti-mét. Hà dán nó lên tấm bìa, chừa viền đều bốn phía. Cả tấm bìa rộng ba trăm xăng-ti-mét vuông. Viền rộng mấy?": {
-"f": "toan/61b4e416b3.mp3",
-"d": 9.37,
-"m": [
-[
-2,
-0.98
-],
-[
-10,
-3.52
-],
-[
-21,
-6.25
-],
-[
-29,
-7.39
-]
-]
-},
 "Viền có ở cả hai bên, nên chiều rộng tăng hai x, chiều dài cũng tăng hai x. Nhân lại phải được ba trăm.": {
 "f": "toan/f4c9839c8b.mp3",
 "d": 5.9,
@@ -50637,20 +47247,6 @@
 [
 24,
 6.41
-]
-]
-},
-"Chào em! Hà dán ba miếng dán hình vuông bằng nhau, phủ vừa kín một ô có diện tích bảy mươi lăm xăng-ti-mét vuông. Mỗi miếng có cạnh dài bao nhiêu?": {
-"f": "toan/eb5eeacbec.mp3",
-"d": 8.0,
-"m": [
-[
-2,
-1.19
-],
-[
-24,
-6.62
 ]
 ]
 },
@@ -50823,24 +47419,6 @@
 [
 23,
 6.29
-]
-]
-},
-"Chào em! Hà có một miếng bìa vuông cạnh x, và một dải bìa dài x, rộng sáu. Bạn muốn ghép thành một hình vuông to hơn. Em nghĩ nên cắt dải bìa thế nào?": {
-"f": "toan/10d28bb9ad.mp3",
-"d": 9.18,
-"m": [
-[
-2,
-1.01
-],
-[
-18,
-4.39
-],
-[
-27,
-7.84
 ]
 ]
 },
@@ -51027,24 +47605,6 @@
 [
 25,
 7.04
-]
-]
-},
-"Chào em! Còn nhớ tấm bìa viền ảnh của Hà không? Phương trình ấy mình để dành, vì chưa có chìa khoá. Hôm nay thầy đưa em một chìa mở được mọi ổ.": {
-"f": "toan/ae45747ffe.mp3",
-"d": 8.27,
-"m": [
-[
-2,
-1.11
-],
-[
-11,
-3.15
-],
-[
-22,
-6.38
 ]
 ]
 },
@@ -51251,24 +47811,6 @@
 ]
 ]
 },
-"Chào em! Va li thì bé, áo thì to. Gấp đôi chiếc áo lại là vừa khít. Phương trình có số b chẵn cũng làm gọn được: chỉ lấy một nửa số b, tính nhẹ hẳn đi.": {
-"f": "toan/fa3dd8be48.mp3",
-"d": 9.47,
-"m": [
-[
-2,
-1.06
-],
-[
-9,
-3.12
-],
-[
-17,
-4.97
-]
-]
-},
 "Hai mươi tám bình phương, rồi căn của sáu trăm bảy mươi sáu, nặng quá phải không? Giờ chỉ lấy một nửa số b: nửa của âm hai mươi tám là âm mười bốn.": {
 "f": "toan/f3511e9d75.mp3",
 "d": 8.64,
@@ -51451,20 +47993,6 @@
 ]
 ]
 },
-"Chào em! Con sông uốn cong hình parabol, con đường thì thẳng tắp chạy qua. Theo em, phải xây mấy cây cầu?": {
-"f": "toan/e2bdce02fd.mp3",
-"d": 6.5,
-"m": [
-[
-2,
-0.99
-],
-[
-15,
-4.78
-]
-]
-},
 "Hai cây cầu, ở hai chỗ đường cắt sông. Nhưng nếu không có hình vẽ, hoặc chỗ cắt không rơi vào mắt lưới, thì làm sao biết?": {
 "f": "toan/54f222d0c0.mp3",
 "d": 7.51,
@@ -51615,20 +48143,6 @@
 [
 13,
 2.85
-]
-]
-},
-"Chào em! Thầy úp hai lá bài. Thầy chỉ mách: cộng lại được bảy, nhân lại được mười hai. Em đoán được hai lá ấy là mấy không?": {
-"f": "toan/c9484629a3.mp3",
-"d": 6.37,
-"m": [
-[
-7,
-1.97
-],
-[
-19,
-4.73
 ]
 ]
 },
@@ -51836,20 +48350,6 @@
 ]
 ]
 },
-"Chào em! Bạn Minh nhìn phương trình này đúng một giây rồi đọc luôn hai nghiệm, không cần giấy bút. Bạn ấy có phép thuật gì vậy?": {
-"f": "toan/a3ee6f36ac.mp3",
-"d": 6.72,
-"m": [
-[
-2,
-1.17
-],
-[
-20,
-5.46
-]
-]
-},
 "Bí mật là cộng ba số a, b, c. Năm trừ tám cộng ba bằng không! Mà cộng a, b, c chính là thay x bằng một. Vậy một là nghiệm.": {
 "f": "toan/9e5933fa77.mp3",
 "d": 8.47,
@@ -52010,20 +48510,6 @@
 [
 21,
 5.85
-]
-]
-},
-"Chào em! Có hai hộp quà dán kín. Muốn biết cả hai nặng bao nhiêu, em có phải mở từng hộp ra cân không?": {
-"f": "toan/07765521d0.mp3",
-"d": 6.39,
-"m": [
-[
-2,
-0.97
-],
-[
-8,
-2.68
 ]
 ]
 },
@@ -52205,20 +48691,6 @@
 ]
 ]
 },
-"Chào em! Chú Tư kể: tấm bạt nhà chú hình chữ nhật, chu vi hai mươi sáu mét, diện tích bốn mươi mét vuông. Vậy dài mấy, rộng mấy?": {
-"f": "toan/711d913694.mp3",
-"d": 7.57,
-"m": [
-[
-2,
-1.81
-],
-[
-24,
-6.2
-]
-]
-},
 "Nửa chu vi là mười ba, tức là dài cộng rộng bằng mười ba. Diện tích là dài nhân rộng, bằng bốn mươi. Lại là trò hai lá bài úp rồi!": {
 "f": "toan/35d6b2a288.mp3",
 "d": 7.71,
@@ -52380,20 +48852,6 @@
 [
 26,
 5.96
-]
-]
-},
-"Chào em! Chiếc quạt có cái nút vặn, vặn tới đâu gió đổi tới đó. Phương trình này cũng có một cái nút vặn, là chữ m.": {
-"f": "toan/a517f63c30.mp3",
-"d": 6.68,
-"m": [
-[
-2,
-1.12
-],
-[
-15,
-4.28
 ]
 ]
 },
@@ -52598,20 +49056,6 @@
 ]
 ]
 },
-"Chào em! Bác Hải có tấm tôn dài ba mươi, rộng hai mươi xăng ti mét. Bác cắt bỏ bốn ô vuông ở bốn góc, rồi gập bốn mép lên thành cái khay.": {
-"f": "toan/7d4c7341b9.mp3",
-"d": 8.58,
-"m": [
-[
-2,
-1.22
-],
-[
-16,
-4.95
-]
-]
-},
 "Phần tô màu là đáy khay. Nếu ô vuông có cạnh x thì đáy khay dài bao nhiêu, rộng bao nhiêu? Em nghĩ thử xem.": {
 "f": "toan/12c6bd517d.mp3",
 "d": 6.63,
@@ -52792,24 +49236,6 @@
 [
 15,
 4.45
-]
-]
-},
-"Chào em! Nhà Nam và nhà Hà ở sát vách, bên dãy số chẵn. Đem hai số nhà nhân với nhau được một trăm sáu mươi tám. Hai nhà số mấy?": {
-"f": "toan/decf4c2eb5.mp3",
-"d": 8.29,
-"m": [
-[
-2,
-1.01
-],
-[
-14,
-4.5
-],
-[
-27,
-7.43
 ]
 ]
 },
@@ -52995,24 +49421,6 @@
 ]
 ]
 },
-"Chào em! Cô Tư bán bánh rán, mỗi cái lãi hai nghìn, ngày bán tám mươi cái. Tăng giá thì lãi hơn, nhưng khách lại bớt. Cô nên làm sao?": {
-"f": "toan/f8bde5374e.mp3",
-"d": 7.77,
-"m": [
-[
-2,
-1.22
-],
-[
-17,
-4.83
-],
-[
-26,
-6.23
-]
-]
-},
 "Cô để ý thấy cứ tăng một nghìn thì bán ít đi mười cái. Thử vài mức xem: lãi tăng dần, tới hai trăm năm mươi, rồi lại giảm.": {
 "f": "toan/a234e5fb63.mp3",
 "d": 6.47,
@@ -53192,24 +49600,6 @@
 ]
 ]
 },
-"Chào em! Đàn vịt nhà ông Sáu có năm trăm con. Hai năm sau đông lên thành sáu trăm linh năm con. Năm nào cũng tăng cùng một phần trăm.": {
-"f": "toan/4aedba7482.mp3",
-"d": 7.93,
-"m": [
-[
-2,
-1.14
-],
-[
-11,
-3.6
-],
-[
-22,
-6.45
-]
-]
-},
 "Nam nhẩm: tăng một trăm linh năm con là hai mươi mốt phần trăm, chia đôi thì mỗi năm mười phẩy năm phần trăm. Em thấy có ổn không?": {
 "f": "toan/6ca72e9bff.mp3",
 "d": 7.62,
@@ -53372,24 +49762,6 @@
 [
 15,
 3.82
-]
-]
-},
-"Chào em! Chị Lan mua điện thoại năm triệu đồng. Mỗi năm máy mất giá cùng một phần trăm, hai năm sau chỉ còn ba triệu hai. Mỗi năm mất mấy phần trăm?": {
-"f": "toan/506fd0f91f.mp3",
-"d": 9.13,
-"m": [
-[
-2,
-1.1
-],
-[
-10,
-3.38
-],
-[
-27,
-7.76
 ]
 ]
 },
@@ -53561,24 +49933,6 @@
 ]
 ]
 },
-"Chào em! Hai xe khách cùng chạy tuyến một trăm năm mươi cây số. Xe nhanh mỗi giờ đi hơn mười cây, nên tới sớm hơn ba mươi phút. Mỗi xe chạy nhanh bao nhiêu?": {
-"f": "toan/5255687c92.mp3",
-"d": 9.42,
-"m": [
-[
-2,
-1.0
-],
-[
-14,
-4.0
-],
-[
-29,
-8.13
-]
-]
-},
 "Em đã biết kẻ bảng từ hồi học phương trình có ẩn ở mẫu. Gọi vận tốc xe chậm là x. Thời gian thì lấy quãng đường chia cho vận tốc.": {
 "f": "toan/1db14ae7e8.mp3",
 "d": 7.09,
@@ -53744,24 +50098,6 @@
 [
 16,
 4.48
-]
-]
-},
-"Chào em! Tổ của Minh phải trồng hai trăm bốn mươi cây. Mỗi giờ các bạn trồng hơn dự định mười cây, nên xong sớm hai giờ. Dự định mỗi giờ trồng mấy cây?": {
-"f": "toan/019bf9a3c4.mp3",
-"d": 9.07,
-"m": [
-[
-2,
-1.22
-],
-[
-12,
-3.7
-],
-[
-27,
-7.73
 ]
 ]
 },
@@ -53991,20 +50327,6 @@
 [
 29,
 8.46
-]
-]
-},
-"Chào em! Đêm nhạc trên sân khấu tròn. Hai chú quay phim cùng quay một đoạn khán giả: một chú đứng đúng giữa sân khấu, chú kia đứng sát mép.": {
-"f": "toan/5408486e0c.mp3",
-"d": 8.25,
-"m": [
-[
-2,
-1.1
-],
-[
-8,
-2.89
 ]
 ]
 },
@@ -54284,24 +50606,6 @@
 ]
 ]
 },
-"Chào em! Phòng trưng bày của bảo tàng hình tròn. Bác bảo vệ gắn máy quay ở ngay mép tường, mỗi máy nhìn rộng sáu mươi độ. Muốn thấy hết mép tường thì cần mấy máy?": {
-"f": "toan/de7c7c0e1d.mp3",
-"d": 8.85,
-"m": [
-[
-2,
-1.15
-],
-[
-10,
-3.22
-],
-[
-27,
-7.23
-]
-]
-},
 "Lát nữa mình trả lời. Trước hết phải tin chắc vào định lí một nửa đã. Thầy với em thử giải thích xem vì sao nó đúng.": {
 "f": "toan/4c035e122e.mp3",
 "d": 6.34,
@@ -54499,24 +50803,6 @@
 ]
 ]
 },
-"Chào em! Cái nắp vung nhà Hà rơi mất núm. Bố muốn bắt núm mới vào đúng chính giữa, mà trong tay chỉ có tờ bìa với cây bút. Tìm tâm bằng cách nào đây?": {
-"f": "toan/641357d045.mp3",
-"d": 8.39,
-"m": [
-[
-2,
-0.96
-],
-[
-10,
-2.8
-],
-[
-29,
-7.31
-]
-]
-},
 "Tờ bìa thì có góc vuông. Ta hỏi thử: góc nội tiếp chắn đúng nửa đường tròn thì bằng bao nhiêu?": {
 "f": "toan/f1a829fee4.mp3",
 "d": 5.24,
@@ -54708,28 +50994,6 @@
 ]
 ]
 },
-"Chào em! Đêm múa rối nước, ghế xếp thành một vòng cung. Nam ngồi ghế M, Hà ngồi ghế N. Nam bảo: chỗ tớ thấy sân khấu rộng hơn. Có đúng không nhỉ?": {
-"f": "toan/010ec11d67.mp3",
-"d": 8.98,
-"m": [
-[
-2,
-0.92
-],
-[
-12,
-3.31
-],
-[
-20,
-5.98
-],
-[
-29,
-8.23
-]
-]
-},
 "Vẽ ra cho dễ xét. Sân khấu là đoạn A B, hàng ghế là cung tròn. Góc nhìn của Nam là góc A M B, góc nhìn của Hà là góc A N B.": {
 "f": "toan/de88a354c3.mp3",
 "d": 8.79,
@@ -54903,20 +51167,6 @@
 [
 21,
 6.0
-]
-]
-},
-"Chào em! Mẹ Lan làm vòng tròn treo cửa đón năm mới, căng hai sợi dây đèn bắt chéo nhau tại I. Biết ba đoạn, liệu có tính được đoạn thứ tư mà không cần thước?": {
-"f": "toan/d42d3f410d.mp3",
-"d": 9.09,
-"m": [
-[
-2,
-0.97
-],
-[
-22,
-5.99
 ]
 ]
 },
@@ -55096,20 +51346,6 @@
 ]
 ]
 },
-"Chào em! Rửa bát xong, Lan phải so đũa: cả rổ đũa lẫn lộn, tìm từng đôi bằng nhau. Bài chứng minh với đường tròn cũng là chuyện so đũa, chỉ khác là so góc.": {
-"f": "toan/e0d4af0e7a.mp3",
-"d": 9.81,
-"m": [
-[
-2,
-1.05
-],
-[
-19,
-6.3
-]
-]
-},
 "Góc bằng nhau lấy ở đâu ra? Tới giờ em có bốn nguồn. Khi bí, cứ rà lần lượt từng nguồn một.": {
 "f": "toan/07ee940ee2.mp3",
 "d": 5.01,
@@ -55270,24 +51506,6 @@
 [
 22,
 6.07
-]
-]
-},
-"Chào em! Hà có tấm bảng gỗ tròn, đóng bốn cái đinh sát mép rồi mắc một vòng chun qua cả bốn. Hà dời đinh chỗ khác, hình đổi, vậy mà có một điều không đổi. Điều gì nhỉ?": {
-"f": "toan/c080cea993.mp3",
-"d": 11.23,
-"m": [
-[
-2,
-1.17
-],
-[
-22,
-6.55
-],
-[
-36,
-10.6
 ]
 ]
 },
@@ -55457,24 +51675,6 @@
 [
 15,
 4.04
-]
-]
-},
-"Chào em! Minh làm đổ trà lên trang vở, một vệt loang che mất đúng một góc của hình vẽ. Đề bài lại hỏi góc ấy! Minh có tính ra được không?": {
-"f": "toan/87038a36ec.mp3",
-"d": 8.33,
-"m": [
-[
-2,
-0.99
-],
-[
-20,
-5.49
-],
-[
-26,
-7.25
 ]
 ]
 },
@@ -55655,24 +51855,6 @@
 ]
 ]
 },
-"Chào em! Bác thợ mộc có khúc gỗ tròn, mặt cắt có đường kính bốn mươi xăng ti mét. Bác muốn xẻ ra một thanh có mặt cắt hình vuông to nhất. Mỗi cạnh dài bao nhiêu?": {
-"f": "toan/42d087fbf3.mp3",
-"d": 9.77,
-"m": [
-[
-2,
-1.01
-],
-[
-19,
-5.53
-],
-[
-32,
-8.65
-]
-]
-},
 "Bắt đầu với hình chữ nhật. Hai đường chéo của nó bằng nhau, lại cắt nhau tại trung điểm mỗi đường. Gọi điểm ấy là O.": {
 "f": "toan/6066500994.mp3",
 "d": 6.8,
@@ -55820,24 +52002,6 @@
 [
 17,
 4.52
-]
-]
-},
-"Chào em! Bác sĩ thấy bạn Nam hắt hơi. Bác không kết luận ngay là cảm, mà hỏi thêm, khám thêm, đủ dấu hiệu mới dám nói. Làm chứng minh cũng y như thế đấy.": {
-"f": "toan/012d229da1.mp3",
-"d": 9.97,
-"m": [
-[
-2,
-1.0
-],
-[
-9,
-2.92
-],
-[
-27,
-8.57
 ]
 ]
 },
@@ -56022,20 +52186,6 @@
 ]
 ]
 },
-"Chào em! Người ta đào hầm xuyên núi bằng hai đội, mỗi đội khởi đầu ở một bên, rồi gặp nhau ở giữa. Bài chứng minh nhiều bước cũng đào như vậy.": {
-"f": "toan/65d8b78e42.mp3",
-"d": 8.5,
-"m": [
-[
-2,
-1.16
-],
-[
-23,
-6.83
-]
-]
-},
 "Đầu bên này là điều đề cho. Đầu bên kia là điều phải chứng minh. Mỗi đầu đào thêm một bước, gặp nhau là xong. Lúc viết vở thì viết xuôi một chiều.": {
 "f": "toan/ba7e1fd26a.mp3",
 "d": 8.0,
@@ -56211,20 +52361,6 @@
 ]
 ]
 },
-"Chào em! Chỉ đường cho bạn tới nhà mình chơi mà quên một ngã rẽ là bạn lạc ngay. Viết chứng minh cũng là chỉ đường: thiếu một bước, người đọc sẽ lạc.": {
-"f": "toan/219fc52eec.mp3",
-"d": 9.04,
-"m": [
-[
-2,
-1.12
-],
-[
-19,
-5.41
-]
-]
-},
 "Mình cùng viết một bài đủ hai câu. Từ điểm M ngoài đường tròn tâm O, kẻ hai tiếp tuyến M A, M B. Vẽ hình to, ghi đủ chữ trước đã.": {
 "f": "toan/e2efbe5544.mp3",
 "d": 8.83,
@@ -56363,24 +52499,6 @@
 [
 5,
 1.51
-]
-]
-},
-"Chào em! Nhà khảo cổ đào được một mảnh đĩa sứ cổ. Chỉ còn một khúc mép cong thôi, vậy mà bác ấy vẽ lại được trọn cả cái đĩa. Làm thế nào nhỉ?": {
-"f": "toan/a198d7b842.mp3",
-"d": 9.26,
-"m": [
-[
-2,
-1.32
-],
-[
-12,
-3.96
-],
-[
-30,
-8.35
 ]
 ]
 },
@@ -56561,24 +52679,6 @@
 [
 20,
 5.4
-]
-]
-},
-"Chào em! Đội văn nghệ có cái kẻng hình tam giác đều, mỗi cạnh mười tám xăng ti mét. Minh muốn đặt nó vừa khít vào một cái hộp tròn. Đáy hộp phải có bán kính bao nhiêu?": {
-"f": "toan/aceecbc9ee.mp3",
-"d": 9.63,
-"m": [
-[
-2,
-0.95
-],
-[
-19,
-5.38
-],
-[
-30,
-8.18
 ]
 ]
 },
@@ -56789,24 +52889,6 @@
 ]
 ]
 },
-"Chào em! Cô thợ da còn thừa một miếng da hình tam giác. Cô muốn cắt từ đó một cái huy hiệu tròn to nhất có thể. Phải đặt compa vào đúng chỗ nào?": {
-"f": "toan/9a33d344fb.mp3",
-"d": 8.4,
-"m": [
-[
-2,
-0.97
-],
-[
-13,
-3.59
-],
-[
-27,
-6.79
-]
-]
-},
 "To nhất thì hình tròn phải phình ra tới khi chạm cả ba cạnh. Vậy tâm phải cách đều ba cạnh của tam giác.": {
 "f": "toan/43f9ff47a2.mp3",
 "d": 5.18,
@@ -56977,24 +53059,6 @@
 [
 23,
 5.62
-]
-]
-},
-"Chào em! Đầu hồi nhà ông Nam là hình tam giác, ba cạnh năm mét, năm mét và sáu mét. Ông muốn sơn một hình tròn to nhất để trang trí. Bán kính hình tròn bằng bao nhiêu?": {
-"f": "toan/cb3b7a9fad.mp3",
-"d": 10.73,
-"m": [
-[
-2,
-1.31
-],
-[
-20,
-6.58
-],
-[
-31,
-9.28
 ]
 ]
 },
@@ -57175,28 +53239,6 @@
 ]
 ]
 },
-"Chào em! Em nhìn tổ ong bao giờ chưa? Ô nào cũng sáu cạnh, đều tăm tắp, ghép khít không hở chỗ nào. Bầy ong có biết toán không nhỉ? Mình thử tính xem.": {
-"f": "toan/73016afcb3.mp3",
-"d": 9.24,
-"m": [
-[
-2,
-1.09
-],
-[
-9,
-2.88
-],
-[
-23,
-6.4
-],
-[
-30,
-8.28
-]
-]
-},
 "Mỗi ô là một đa giác sáu cạnh. Kéo dài cạnh nào ra thì cả hình cũng nằm về một phía, không lõm vào chỗ nào. Hình như vậy gọi là đa giác lồi.": {
 "f": "toan/d145c4906a.mp3",
 "d": 8.25,
@@ -57355,24 +53397,6 @@
 ]
 ]
 },
-"Chào em! Chong chóng giấy gặp gió là quay tít. Đầu cánh đang ở điểm A, lát sau tới điểm B. Muốn kể lại cho đúng nó đã quay thế nào, em cần nói mấy điều?": {
-"f": "toan/f2a62642f8.mp3",
-"d": 9.55,
-"m": [
-[
-2,
-1.13
-],
-[
-10,
-3.13
-],
-[
-21,
-6.53
-]
-]
-},
 "Ba điều. Quay quanh điểm nào, quay theo chiều nào, và quay một góc bao nhiêu. Thiếu một điều là người nghe hình dung sai ngay.": {
 "f": "toan/c1ce575c5e.mp3",
 "d": 6.59,
@@ -57524,24 +53548,6 @@
 [
 19,
 5.73
-]
-]
-},
-"Chào em! Hộp bánh nhà Lan có cái nắp hình lục giác đều. Lan nhấc nắp lên, xoay một chút rồi đậy xuống. Trong một vòng, có mấy lần xoay mà nắp vẫn đậy vừa khít?": {
-"f": "toan/e94df97baa.mp3",
-"d": 10.15,
-"m": [
-[
-2,
-1.18
-],
-[
-13,
-4.08
-],
-[
-23,
-7.24
 ]
 ]
 },
@@ -57704,24 +53710,6 @@
 ]
 ]
 },
-"Chào em! Em chơi xếp hàng domino chưa? Đẩy quân đầu tiên, nó đổ vào quân thứ hai, rồi quân thứ ba. Bài hình nhiều ý cũng xếp y như vậy đó.": {
-"f": "toan/70ae58755d.mp3",
-"d": 9.23,
-"m": [
-[
-2,
-0.98
-],
-[
-8,
-3.23
-],
-[
-22,
-7.16
-]
-]
-},
 "Đề đây. Tam giác nhọn A B C nội tiếp đường tròn tâm O. Hai đường cao A D, B E cắt nhau tại H. Tia A D cắt đường tròn tại điểm thứ hai M.": {
 "f": "toan/e5d524e0d2.mp3",
 "d": 7.97,
@@ -57871,20 +53859,6 @@
 [
 22,
 5.46
-]
-]
-},
-"Chào em! Chú thợ sơn muốn quét tới trần nhà, chú không nhảy lên mà leo thang từng nấc. Đề bắt chứng minh hai tích bằng nhau thì em cũng leo thang ba nấc.": {
-"f": "toan/038c9e6273.mp3",
-"d": 8.85,
-"m": [
-[
-2,
-1.01
-],
-[
-19,
-4.45
 ]
 ]
 },
@@ -58073,20 +54047,6 @@
 ]
 ]
 },
-"Chào em! Đường lên đỉnh núi có ba trạm nghỉ. Lên được trạm nào là chắc trạm ấy. Bài hình ba ý cũng vậy, làm xong ý nào là có điểm ý ấy.": {
-"f": "toan/0b430176d3.mp3",
-"d": 7.98,
-"m": [
-[
-10,
-2.82
-],
-[
-18,
-4.77
-]
-]
-},
 "Đề đây. Tam giác nhọn A B C, hai đường cao A D và C F. Đọc xong, vẽ hình to, đánh dấu góc vuông, rồi nhìn cả ba câu một lượt xem chúng nối nhau thế nào.": {
 "f": "toan/e7cf0f3a35.mp3",
 "d": 9.52,
@@ -58233,20 +54193,6 @@
 [
 9,
 2.81
-]
-]
-},
-"Chào em! Toà nhà lớn hay có cửa xoay. Cánh cửa là hình chữ nhật, quay quanh cái trục đứng. Quay hết một vòng, em hình dung nó quét ra khối gì?": {
-"f": "toan/17a167a8ce.mp3",
-"d": 8.98,
-"m": [
-[
-9,
-2.61
-],
-[
-20,
-6.11
 ]
 ]
 },
@@ -58483,20 +54429,6 @@
 ]
 ]
 },
-"Chào em! Lấy một lon sữa, rạch nhãn giấy theo đường thẳng đứng, bóc ra rồi trải phẳng lên bàn. Miếng giấy ấy có hình gì?": {
-"f": "toan/7ea4720d24.mp3",
-"d": 7.15,
-"m": [
-[
-2,
-1.07
-],
-[
-20,
-6.03
-]
-]
-},
 "Một hình chữ nhật! Cạnh đứng của nó vốn chạy dọc theo lon, nên bằng chiều cao của lon.": {
 "f": "toan/bdc335654f.mp3",
 "d": 5.1,
@@ -58725,24 +54657,6 @@
 ]
 ]
 },
-"Chào em! Trên mái nhà có bồn nước hình trụ, đường kính đáy một mét, cao một mét ba. Nó chứa được chừng bao nhiêu lít nước? Đâu thể đổ từng can vào mà đếm!": {
-"f": "toan/c3e4797f28.mp3",
-"d": 9.37,
-"m": [
-[
-2,
-0.91
-],
-[
-19,
-5.72
-],
-[
-27,
-7.8
-]
-]
-},
 "Lấy đồng xu mà nghĩ. Xếp chồng các đồng xu lên, ta được một hình trụ. Lớp nào cũng to bằng đáy, càng chồng cao thì càng nhiều lớp.": {
 "f": "toan/32722fcbe0.mp3",
 "d": 7.45,
@@ -58964,24 +54878,6 @@
 [
 21,
 5.92
-]
-]
-},
-"Chào em! Chiếc nón lá treo trên vách, nhìn ngang chỉ là một hình tam giác. Cầm lên thì vành nón tròn vo. Em nghĩ xem, quay hình gì thì ra được cái nón ấy?": {
-"f": "toan/be72be148e.mp3",
-"d": 9.07,
-"m": [
-[
-2,
-1.04
-],
-[
-16,
-4.59
-],
-[
-23,
-6.51
 ]
 ]
 },
@@ -59245,20 +55141,6 @@
 ]
 ]
 },
-"Chào em! Cái mũ sinh nhật bằng bìa có hình nón. Gỡ chỗ dán ra, trải phẳng lên bàn, em đoán xem miếng bìa ấy có hình gì?": {
-"f": "toan/aa75efea4f.mp3",
-"d": 6.94,
-"m": [
-[
-2,
-0.99
-],
-[
-11,
-3.07
-]
-]
-},
 "Một hình quạt tròn! Đỉnh mũ là tâm quạt. Từ đỉnh tới mép chỗ nào cũng dài bằng đường sinh, nên bán kính của quạt chính là đường sinh.": {
 "f": "toan/078b6de72c.mp3",
 "d": 7.26,
@@ -59472,24 +55354,6 @@
 [
 26,
 7.47
-]
-]
-},
-"Chào em! Bố có cái phễu và cái ống, miệng to bằng nhau, cao bằng nhau. Bịt đầu phễu lại, múc đầy dầu rồi rót sang ống. Đoán thử mấy phễu thì ống đầy?": {
-"f": "toan/f9130f7414.mp3",
-"d": 9.8,
-"m": [
-[
-2,
-1.19
-],
-[
-16,
-5.31
-],
-[
-27,
-8.37
 ]
 ]
 },
@@ -59731,24 +55595,6 @@
 [
 25,
 6.07
-]
-]
-},
-"Chào em! Có quả dưa hấu tròn xoe, chỉ được bổ một nhát thẳng. Muốn mặt cắt to nhất thì đặt dao ở đâu? Đoán đi rồi mình xem.": {
-"f": "toan/42cd2e4831.mp3",
-"d": 8.15,
-"m": [
-[
-2,
-1.12
-],
-[
-14,
-4.75
-],
-[
-24,
-7.07
 ]
 ]
 },
@@ -59998,24 +55844,6 @@
 [
 27,
 6.4
-]
-]
-},
-"Chào em! Bổ đôi quả cam, úp xuống giấy, tô theo mép được một hình tròn. Giờ bóc hết vỏ cả quả, xé nhỏ, xếp kín vào những hình tròn như thế. Đủ mấy hình?": {
-"f": "toan/008b859e9b.mp3",
-"d": 9.03,
-"m": [
-[
-2,
-1.11
-],
-[
-16,
-4.82
-],
-[
-32,
-8.35
 ]
 ]
 },
@@ -60316,24 +56144,6 @@
 ]
 ]
 },
-"Chào em! Thả hòn bi sắt vào cốc nước. Bi chìm xuống, nước dâng lên một đoạn. Phần nước dâng lên ấy cho em biết điều gì?": {
-"f": "toan/41725393ba.mp3",
-"d": 7.17,
-"m": [
-[
-2,
-1.19
-],
-[
-9,
-3.03
-],
-[
-17,
-5.48
-]
-]
-},
 "Nó bằng đúng thể tích hòn bi! Bi chiếm chỗ bao nhiêu thì đẩy nước lên bấy nhiêu. Cục đá sần sùi, không có công thức, người ta cũng đo như vậy.": {
 "f": "toan/76cd979929.mp3",
 "d": 8.1,
@@ -60539,24 +56349,6 @@
 [
 30,
 7.39
-]
-]
-},
-"Chào em! Đây là viên thuốc con nhộng, hai đầu tròn, ở giữa thẳng. Sách không có công thức nào cho hình con nhộng cả. Vậy tính thể tích của nó kiểu gì đây?": {
-"f": "toan/2db456fbf5.mp3",
-"d": 9.34,
-"m": [
-[
-2,
-1.05
-],
-[
-14,
-3.81
-],
-[
-25,
-7.61
 ]
 ]
 },
@@ -60778,24 +56570,6 @@
 ]
 ]
 },
-"Chào em! Cây bút chì tròn vừa chuốt nhọn, nhúng cả cây vào sơn. Sơn bám ở những mặt nào? Em nhìn kĩ rồi đếm thử xem.": {
-"f": "toan/f475ca287d.mp3",
-"d": 6.94,
-"m": [
-[
-2,
-1.09
-],
-[
-14,
-3.8
-],
-[
-20,
-5.51
-]
-]
-},
 "Có ba mặt: mặt quanh thân, mặt quanh chóp nhọn, và một hình tròn ở đuôi. Còn chỗ thân dính với chóp thì nằm lẩn bên trong, sơn đâu có tới.": {
 "f": "toan/61536cc7b0.mp3",
 "d": 8.45,
@@ -60987,20 +56761,6 @@
 [
 20,
 5.32
-]
-]
-},
-"Chào em! Cuộn băng dính nhìn ngoài là hình trụ, nhưng giữa ruột lại trống không. Muốn biết phần băng chiếm bao nhiêu thể tích thì em làm thế nào?": {
-"f": "toan/d4b8356d2a.mp3",
-"d": 7.5,
-"m": [
-[
-2,
-1.14
-],
-[
-16,
-5.02
 ]
 ]
 },
@@ -61197,6 +56957,6380 @@
 [
 22,
 6.17
+]
+]
+},
+"Chào em! Hôm nay thầy trò mình học bài đầu tiên của núi này: Phân số bằng nhau. Phần một, nhân hoặc chia cả tử và mẫu.": {
+"f": "toan/585491d47d.mp3",
+"d": 6.86,
+"m": [
+[
+2,
+1.0
+],
+[
+18,
+4.65
+]
+]
+},
+"Mình bắt đầu bằng một chuyện rất thật: chia bánh. Mà chia bánh thì phải để ý, không là thiệt đấy nhé.": {
+"f": "toan/ab782fca8b.mp3",
+"d": 4.67,
+"m": [
+[
+10,
+2.42
+]
+]
+},
+"Lại gặp em rồi! Mình học tiếp bài Phân số bằng nhau, sang phần hai: rút gọn về phân số tối giản.": {
+"f": "toan/2290b8c97c.mp3",
+"d": 5.94,
+"m": [
+[
+4,
+1.48
+]
+]
+},
+"Chào em nhé! Bài hôm nay tên là Quy đồng và so sánh. Trước hết, thầy dạy em quy đồng mẫu số.": {
+"f": "toan/eac157063a.mp3",
+"d": 5.64,
+"m": [
+[
+3,
+1.13
+],
+[
+13,
+3.34
+]
+]
+},
+"Thầy đố nhé. Trong ví có hai tờ năm nghìn và ba tờ hai nghìn. Tất cả là năm tờ. Nhưng nếu ai hỏi em có bao nhiêu tiền, em có trả lời là năm không?": {
+"f": "toan/7d3292a8f5.mp3",
+"d": 9.02,
+"m": [
+[
+3,
+1.15
+],
+[
+15,
+4.03
+],
+[
+20,
+5.43
+]
+]
+},
+"Em ngồi vào bàn chưa? Vẫn là bài Quy đồng và so sánh, giờ tới chỗ hay nhất: so sánh hai phân số.": {
+"f": "toan/27eddc4d0f.mp3",
+"d": 6.2,
+"m": [
+[
+5,
+1.64
+]
+]
+},
+"Nam với Hà đang cãi nhau, chẳng ai chịu ai. Nam sút bốn quả, vào ba. Hà sút bảy quả, vào năm. Bạn nào cũng bảo mình sút chuẩn hơn.": {
+"f": "toan/63415476c7.mp3",
+"d": 7.9,
+"m": [
+[
+10,
+2.54
+],
+[
+16,
+4.43
+],
+[
+22,
+6.19
+]
+]
+},
+"Mở vở ra nào em! Hôm nay mình học Cộng, trừ phân số. Phần đầu chỉ có phép cộng thôi.": {
+"f": "toan/c85e3405e6.mp3",
+"d": 5.49,
+"m": [
+[
+5,
+1.53
+],
+[
+13,
+4.13
+]
+]
+},
+"Điện thoại của Hà cạn sạch pin. Buổi trưa cắm sạc, được một phần sáu pin. Buổi chiều cắm tiếp, thêm được ba phần tư pin nữa.": {
+"f": "toan/df39e684f5.mp3",
+"d": 7.1,
+"m": [
+[
+7,
+2.08
+],
+[
+16,
+4.81
+]
+]
+},
+"Trong hộp còn ba phần tư lít sữa. Em rót ra một phần sáu lít. Hỏi còn lại bao nhiêu? Phép cộng em làm được rồi, thì phép này em cũng làm được.": {
+"f": "toan/2736e3386f.mp3",
+"d": 7.98,
+"m": [
+[
+8,
+2.16
+],
+[
+15,
+3.88
+],
+[
+20,
+5.23
+]
+]
+},
+"Bút sẵn sàng chưa em? Bài mới đây: Nhân, chia phân số. Mình học nhân trước, nhớ rút gọn rồi hãy nhân.": {
+"f": "toan/58edb7c629.mp3",
+"d": 5.94,
+"m": [
+[
+5,
+1.47
+],
+[
+12,
+3.89
+]
+]
+},
+"Trong tủ lạnh còn một phần ba cái bánh. Em lấy một nửa chỗ ấy thôi. Hỏi em ăn mấy phần của cả cái bánh?": {
+"f": "toan/0cf819188b.mp3",
+"d": 6.07,
+"m": [
+[
+9,
+2.57
+],
+[
+16,
+4.39
+]
+]
+},
+"Chào em! Nhân thì xong rồi, hôm nay học nốt phần hai của bài Nhân, chia phân số: phép chia.": {
+"f": "toan/9139b5ed96.mp3",
+"d": 5.52,
+"m": [
+[
+2,
+1.03
+]
+]
+},
+"Có ba lít nước cam, đem rót vào mấy cái chai nửa lít. Em nhẩm xem, rót đầy được mấy chai?": {
+"f": "toan/82df016065.mp3",
+"d": 5.58,
+"m": [
+[
+13,
+3.41
+]
+]
+},
+"Lên lớp bảy rồi, chúc mừng em! Bài đầu tiên là Số hữu tỉ và luỹ thừa. Phần một, mình tính với số hữu tỉ âm.": {
+"f": "toan/120de1a6f5.mp3",
+"d": 6.77,
+"m": [
+[
+7,
+2.47
+],
+[
+17,
+4.93
+]
+]
+},
+"Thầy đố nhé. Trên đỉnh núi, sáng hôm trước âm ba độ, sáng hôm sau âm năm độ. Hôm nào rét hơn?": {
+"f": "toan/6362e2af63.mp3",
+"d": 5.84,
+"m": [
+[
+3,
+1.02
+],
+[
+18,
+4.95
+]
+]
+},
+"Hôm nay có phép tính mới, tên nghe rất oai: luỹ thừa. Đây là phần hai của bài Số hữu tỉ và luỹ thừa.": {
+"f": "toan/d97f39eb3d.mp3",
+"d": 5.77,
+"m": [
+[
+12,
+3.46
+]
+]
+},
+"Lấy một tờ giấy, gập đôi lại, được hai lớp. Gập đôi nữa, bốn lớp. Giả sử cứ gập được mười lần như thế, thì có bao nhiêu lớp?": {
+"f": "toan/785fc0e48b.mp3",
+"d": 7.02,
+"m": [
+[
+10,
+2.64
+],
+[
+15,
+4.06
+]
+]
+},
+"Thầy trò mình học nốt bài Số hữu tỉ và luỹ thừa nhé. Phần ba trả lời một câu hỏi: tính cái gì trước?": {
+"f": "toan/72496231b4.mp3",
+"d": 5.59,
+"m": [
+[
+13,
+2.9
+]
+]
+},
+"Em mua một cái kẹo hai nghìn, với ba que kem, mỗi que bốn nghìn. Người bán tính: hai cộng ba là năm, nhân bốn là hai mươi nghìn. Em có trả không?": {
+"f": "toan/524226b3e9.mp3",
+"d": 8.59,
+"m": [
+[
+15,
+3.21
+],
+[
+29,
+7.8
+]
+]
+},
+"Chào em, lên lớp tám rồi! Hôm nay mình học bài Phân tích thành nhân tử. Cách thứ nhất là đặt nhân tử chung.": {
+"f": "toan/416592c0cc.mp3",
+"d": 6.41,
+"m": [
+[
+6,
+2.52
+],
+[
+16,
+4.98
+]
+]
+},
+"Em mua ba quyển vở, mỗi quyển x nghìn, và ba cái bút, mỗi cái hai nghìn. Tiền vở là ba x. Tiền bút là sáu. Tất cả là ba x cộng sáu.": {
+"f": "toan/ee3ca5b8fc.mp3",
+"d": 8.3,
+"m": [
+[
+17,
+3.66
+],
+[
+22,
+5.72
+],
+[
+26,
+7.05
+]
+]
+},
+"Em còn nhớ bài Phân tích thành nhân tử chứ? Hôm nay thầy chỉ thêm cách thứ hai: dùng hằng đẳng thức.": {
+"f": "toan/fff7aebda3.mp3",
+"d": 5.42,
+"m": [
+[
+10,
+2.56
+]
+]
+},
+"Thầy đố em tính nhẩm: chín mươi chín nhân một trăm linh một. Không dùng máy tính nhé. Thầy tính xong rồi đấy, mất đúng hai giây.": {
+"f": "toan/f9aa210622.mp3",
+"d": 7.16,
+"m": [
+[
+13,
+3.53
+],
+[
+18,
+5.15
+]
+]
+},
+"Chào em! Bài hôm nay là Phân thức và rút gọn. Muốn làm gì với phân thức, trước hết phải biết điều kiện xác định.": {
+"f": "toan/4dd8e11e9a.mp3",
+"d": 7.24,
+"m": [
+[
+2,
+1.41
+],
+[
+11,
+3.7
+]
+]
+},
+"Em thử bấm máy tính, lấy năm chia cho không xem. Máy báo lỗi ngay. Máy xịn đến mấy cũng chịu. Vì sao vậy nhỉ?": {
+"f": "toan/63dbb72199.mp3",
+"d": 6.96,
+"m": [
+[
+11,
+3.35
+],
+[
+15,
+4.76
+]
+]
+},
+"Nào, mình đi tiếp! Bài Phân thức và rút gọn, phần hai: rút gọn phân thức.": {
+"f": "toan/e53a5f436d.mp3",
+"d": 4.78,
+"m": [
+[
+4,
+1.72
+]
+]
+},
+"Hôm nay thầy đặt hai bài cạnh nhau. Bên trái là bài lớp sáu, em làm được rồi. Bên phải là bài lớp tám, trông hơi dữ. Để xem chúng có khác nhau thật không nhé.": {
+"f": "toan/00d31ad905.mp3",
+"d": 9.05,
+"m": [
+[
+8,
+2.09
+],
+[
+18,
+4.96
+],
+[
+27,
+7.45
+]
+]
+},
+"Hôm nay học bài gì nhỉ? Bài Cộng, trừ phân thức, em ạ. Phần đầu là chỗ dễ: hai phân thức cùng mẫu.": {
+"f": "toan/90cc67274b.mp3",
+"d": 6.24,
+"m": [
+[
+6,
+1.56
+],
+[
+13,
+3.41
+]
+]
+},
+"Nhìn bảng nhé. Bên trái em làm từ lớp sáu rồi. Còn bên phải, thầy chưa dạy đâu. Nhưng thầy tin là em đoán được.": {
+"f": "toan/5da9b31366.mp3",
+"d": 6.41,
+"m": [
+[
+3,
+1.3
+],
+[
+11,
+3.23
+],
+[
+18,
+5.16
+]
+]
+},
+"Lại đặt hai bài cạnh nhau, bên trái lớp sáu, bên phải lớp tám. Cả hai bên đều đang vướng đúng một chuyện. Em nhìn ra chuyện gì không?": {
+"f": "toan/c9224f9876.mp3",
+"d": 7.4,
+"m": [
+[
+14,
+4.08
+],
+[
+23,
+6.2
+]
+]
+},
+"Sắp lên tới đỉnh núi rồi đấy, nên hôm nay nhẹ nhàng thôi. Em nhìn bên trái, rồi thử nói xem bên phải làm thế nào?": {
+"f": "toan/42a17d723e.mp3",
+"d": 6.51,
+"m": [
+[
+13,
+3.57
+]
+]
+},
+"Mời em học nốt bài Nhân, chia phân thức. Phần hai là phép chia.": {
+"f": "toan/009f7b4bb9.mp3",
+"d": 3.58,
+"m": [
+[
+9,
+2.29
+]
+]
+},
+"Đây là chặng cuối trước khi lên tới đỉnh. Em còn nhớ chuyện ba lít nước cam, rót vào chai nửa lít không? Chia cho một phần hai, hoá ra là nhân với hai.": {
+"f": "toan/76d911eb6f.mp3",
+"d": 9.03,
+"m": [
+[
+9,
+2.24
+],
+[
+23,
+6.26
+]
+]
+},
+"Chào em! Hôm nay mình học bài Số âm trên trục số. Câu hỏi đầu tiên rất thật: số âm để làm gì?": {
+"f": "toan/461f04eb25.mp3",
+"d": 6.25,
+"m": [
+[
+2,
+1.19
+],
+[
+12,
+3.81
+]
+]
+},
+"Em bước vào thang máy một toà nhà. Có nút một, hai, ba. Nút không là sảnh. Nhưng dưới cùng lại có nút âm một, âm hai.": {
+"f": "toan/e58bcd7919.mp3",
+"d": 6.18,
+"m": [
+[
+8,
+1.89
+],
+[
+17,
+4.32
+]
+]
+},
+"Em ơi, học tiếp nào! Vẫn bài Số âm trên trục số, phần hai: so sánh hai số nguyên.": {
+"f": "toan/252a293356.mp3",
+"d": 4.71,
+"m": [
+[
+5,
+1.66
+]
+]
+},
+"Nam với Hà chơi đố vui, trả lời sai là bị trừ điểm. Hết giờ, Nam được âm tám điểm, Hà được âm ba điểm. Buồn quá, nhưng vẫn phải có người thắng.": {
+"f": "toan/34a8afb287.mp3",
+"d": 8.72,
+"m": [
+[
+13,
+3.61
+],
+[
+25,
+6.97
+]
+]
+},
+"Hôm nay lớp mình chơi kéo co. Đội dương kéo sang phải, có ba bạn. Đội âm kéo sang trái, có năm bạn. Sức ai cũng như ai.": {
+"f": "toan/761f88c305.mp3",
+"d": 7.19,
+"m": [
+[
+7,
+2.0
+],
+[
+15,
+4.02
+],
+[
+23,
+6.09
+]
+]
+},
+"Chào em, thầy đây! Bài Cộng, trừ số nguyên, phần hai: muốn trừ thì cộng với số đối.": {
+"f": "toan/3de1e23329.mp3",
+"d": 5.14,
+"m": [
+[
+4,
+1.4
+]
+]
+},
+"Trong trò đố vui, mỗi câu sai bị gắn một thẻ phạt âm hai điểm. Hà đang có mười điểm. Bỗng trọng tài bảo: thẻ này gắn nhầm, gỡ ra.": {
+"f": "toan/479cd709e3.mp3",
+"d": 8.04,
+"m": [
+[
+15,
+3.57
+],
+[
+20,
+5.04
+]
+]
+},
+"Sẵn sàng chưa em? Hôm nay học bài Nhân, chia số nguyên, mở đầu bằng quy tắc dấu khi nhân.": {
+"f": "toan/3a1501a4ef.mp3",
+"d": 4.3,
+"m": [
+[
+4,
+1.42
+]
+]
+},
+"Cái bể cá ở lớp bị rò. Cứ mỗi giờ, mực nước tụt hai xăng ti mét, viết là âm hai. Vậy sau ba giờ thì nước thay đổi thế nào?": {
+"f": "toan/c3b1981d46.mp3",
+"d": 7.51,
+"m": [
+[
+7,
+1.74
+],
+[
+21,
+5.79
+]
+]
+},
+"Mình học nốt bài Nhân, chia số nguyên nhé. Phần này là phép chia, và cách biết ngay dấu của kết quả.": {
+"f": "toan/b5c866c674.mp3",
+"d": 5.72,
+"m": [
+[
+9,
+2.39
+]
+]
+},
+"Diều của Minh đứt dây, rơi đều sáu mươi mét trong ba giây. Rơi thì viết là âm. Hỏi mỗi giây độ cao thay đổi bao nhiêu?": {
+"f": "toan/11189bd97d.mp3",
+"d": 7.12,
+"m": [
+[
+13,
+3.65
+],
+[
+18,
+5.31
+]
+]
+},
+"Chào em! Bài học hôm nay là Dấu ngoặc. Phần một, thầy chỉ em bỏ ngoặc mà không sai dấu.": {
+"f": "toan/be28adebc5.mp3",
+"d": 4.78,
+"m": [
+[
+2,
+0.99
+],
+[
+9,
+2.77
+]
+]
+},
+"Minh cầm một trăm nghìn đi mua quyển truyện giá ba mươi nghìn. Cô bán hàng bảo, hôm nay giảm năm nghìn. Minh còn lại bao nhiêu tiền?": {
+"f": "toan/de4165d140.mp3",
+"d": 6.21,
+"m": [
+[
+13,
+2.77
+],
+[
+22,
+5.11
+]
+]
+},
+"Em thích tính nhanh không? Bài Dấu ngoặc, phần hai, dạy em nhóm các số lại cho dễ tính.": {
+"f": "toan/ccfb11d29e.mp3",
+"d": 4.91,
+"m": [
+[
+5,
+1.52
+]
+]
+},
+"Thầy đố tính nhẩm: chín mươi bảy, cộng bốn mươi sáu, trừ chín mươi bảy. Đừng vội cộng. Em ngắm xem có gì hay không?": {
+"f": "toan/a1d6891ff1.mp3",
+"d": 7.65,
+"m": [
+[
+15,
+5.08
+],
+[
+18,
+6.28
+]
+]
+},
+"Hôm nay thầy trò mình học bài Tìm x. Phần đầu là một quy tắc em sẽ dùng mãi: quy tắc chuyển vế.": {
+"f": "toan/699442b9e9.mp3",
+"d": 4.92,
+"m": [
+[
+9,
+2.22
+]
+]
+},
+"Thầy có cái cân đang thăng bằng. Đĩa trái có túi táo với quả cân ba lạng. Đĩa phải có quả cân tám lạng. Túi táo nặng mấy lạng nhỉ?": {
+"f": "toan/70a77cf7fa.mp3",
+"d": 7.87,
+"m": [
+[
+7,
+2.13
+],
+[
+17,
+4.76
+],
+[
+24,
+6.74
+]
+]
+},
+"Buổi sáng em đi tất trước, rồi mới xỏ giày. Thế tối về nhà, em cởi cái nào trước?": {
+"f": "toan/a2240e41ee.mp3",
+"d": 4.95,
+"m": [
+[
+10,
+2.71
+]
+]
+},
+"Lật sang trang mới nào! Bài này tên là Biểu thức có chữ. Phần một, tính giá trị khi đã biết x.": {
+"f": "toan/7a64d28e8b.mp3",
+"d": 5.47,
+"m": [
+[
+5,
+1.67
+],
+[
+13,
+3.67
+]
+]
+},
+"Bãi gửi xe treo bảng giá: vào cửa năm nghìn, rồi mỗi giờ thêm hai nghìn. Nam gửi ba giờ, Hà gửi bảy giờ. Mỗi bạn trả bao nhiêu?": {
+"f": "toan/7cbfe08d34.mp3",
+"d": 7.86,
+"m": [
+[
+16,
+4.18
+],
+[
+24,
+6.86
+]
+]
+},
+"Em khoẻ chứ? Mình học tiếp bài Biểu thức có chữ, phần hai: gom những thứ cùng loại lại với nhau.": {
+"f": "toan/882ceb198a.mp3",
+"d": 4.81,
+"m": [
+[
+3,
+1.28
+]
+]
+},
+"Trong giỏ có ba quả táo với hai quả cam. Mẹ bỏ thêm vào bốn quả táo và một quả cam nữa. Em đếm giúp thầy xem trong giỏ có gì nào?": {
+"f": "toan/5c206c9cb9.mp3",
+"d": 7.81,
+"m": [
+[
+10,
+2.52
+],
+[
+22,
+5.72
+]
+]
+},
+"Chào em! Phần ba của bài Biểu thức có chữ đây: nhân một số với cả cái ngoặc.": {
+"f": "toan/6bc0ec8722.mp3",
+"d": 4.81,
+"m": [
+[
+2,
+1.26
+]
+]
+},
+"Ba bạn rủ nhau ăn sáng. Mỗi bạn một suất, gồm bánh mì giá x nghìn, với hộp sữa bảy nghìn. Hỏi ba suất hết bao nhiêu?": {
+"f": "toan/c77d409a16.mp3",
+"d": 6.84,
+"m": [
+[
+6,
+1.7
+],
+[
+21,
+5.66
+]
+]
+},
+"Thầy chào em! Hôm nay mình bước sang bài Phương trình bậc nhất. Trước tiên phải hiểu: nghiệm là gì?": {
+"f": "toan/cf13489887.mp3",
+"d": 5.52,
+"m": [
+[
+3,
+1.63
+],
+[
+13,
+3.95
+]
+]
+},
+"Thầy nghĩ một số ở trong đầu. Gấp đôi số ấy lên, rồi cộng thêm một, thì được chín. Đố em biết thầy nghĩ số nào?": {
+"f": "toan/27c576feb5.mp3",
+"d": 7.05,
+"m": [
+[
+7,
+1.7
+],
+[
+19,
+5.68
+]
+]
+},
+"Bài Phương trình bậc nhất, phần hai. Hôm nay em sẽ tự tay giải được một phương trình.": {
+"f": "toan/b4bf98c202.mp3",
+"d": 4.09,
+"m": [
+[
+7,
+1.97
+]
+]
+},
+"Hôm trước mình dò nghiệm bằng cách thử từng số. Nhưng nếu nghiệm là một trăm ba mươi bảy thì thử tới bao giờ? Phải có đường đi thẳng.": {
+"f": "toan/1a17974e5c.mp3",
+"d": 6.96,
+"m": [
+[
+10,
+2.78
+],
+[
+24,
+6.0
+]
+]
+},
+"Phương trình này trông như một căn phòng bừa bộn. Bên nào cũng có x, lại còn đồ cất trong hộp. Dọn phòng thì em làm gì trước?": {
+"f": "toan/be48893c57.mp3",
+"d": 6.75,
+"m": [
+[
+10,
+2.27
+],
+[
+21,
+5.35
+]
+]
+},
+"Hôm nay học một bài rất có ích, tên là Giải toán bằng phương trình. Bước đầu: dịch lời văn thành phương trình.": {
+"f": "toan/68c44fe43a.mp3",
+"d": 5.61,
+"m": [
+[
+15,
+3.9
+]
+]
+},
+"Có câu đố từ thời ông bà. Vừa gà vừa chó, bó lại cho tròn. Ba mươi sáu con, một trăm chân chẵn. Hỏi mấy gà, mấy chó?": {
+"f": "toan/94387a8d64.mp3",
+"d": 7.26,
+"m": [
+[
+7,
+1.61
+],
+[
+15,
+3.82
+],
+[
+23,
+6.11
+]
+]
+},
+"Em gặp bài tính tuổi bao giờ chưa? Bài Giải toán bằng phương trình, phần hai, nói về tuổi và mua bán.": {
+"f": "toan/b06fa387f7.mp3",
+"d": 5.35,
+"m": [
+[
+8,
+1.86
+]
+]
+},
+"Năm nay mẹ ba mươi sáu tuổi, Minh mười hai tuổi. Tuổi mẹ đang gấp ba tuổi Minh.": {
+"f": "toan/c02d4d6f05.mp3",
+"d": 4.59,
+"m": [
+[
+11,
+3.15
+]
+]
+},
+"Chào em! Mình học nốt phần ba của bài Giải toán bằng phương trình: những bài chuyển động.": {
+"f": "toan/dbc599d29f.mp3",
+"d": 4.54,
+"m": [
+[
+2,
+1.03
+]
+]
+},
+"Sáng nay Nam đi bộ tới trường mà quên hộp bút. Mười phút sau chị mới phát hiện, vội đạp xe đuổi theo. Bao lâu thì chị đuổi kịp?": {
+"f": "toan/4fc5e5c159.mp3",
+"d": 7.12,
+"m": [
+[
+11,
+2.78
+],
+[
+23,
+5.92
+]
+]
+},
+"Chào em! Bài hôm nay là Tỉ số và phần trăm. Phần một: tỉ số là gì, tỉ số phần trăm là gì.": {
+"f": "toan/20559d2211.mp3",
+"d": 5.84,
+"m": [
+[
+11,
+3.05
+]
+]
+},
+"Trời nóng, Minh và Hà mỗi bạn pha một bình nước chanh. Minh cho ba thìa đường vào hai mươi thìa nước. Hà cho bốn thìa đường vào hai mươi lăm thìa nước.": {
+"f": "toan/e5ab1e9e99.mp3",
+"d": 7.19,
+"m": [
+[
+12,
+3.11
+],
+[
+22,
+5.27
+]
+]
+},
+"Vào học thôi em! Bài Tỉ số và phần trăm, phần hai: tìm phần trăm của một số.": {
+"f": "toan/c222513a47.mp3",
+"d": 4.31,
+"m": [
+[
+4,
+1.23
+]
+]
+},
+"Bác Năm gieo hai trăm hạt giống rau. Trên gói ghi: tám mươi lăm phần trăm số hạt sẽ nảy mầm. Bác muốn biết sẽ được bao nhiêu cây.": {
+"f": "toan/30a65c7164.mp3",
+"d": 7.71,
+"m": [
+[
+8,
+2.31
+],
+[
+21,
+6.17
+]
+]
+},
+"Thầy chào em! Bài Cộng, trừ phân số còn một nửa nữa: trừ phân số, và cách viết dấu âm cho khỏi nhầm.": {
+"f": "toan/de8ecedf06.mp3",
+"d": 6.11,
+"m": [
+[
+3,
+1.23
+]
+]
+},
+"Cùng mẫu thì em làm được rồi. Bài Cộng, trừ phân thức, phần hai, lên một bậc: phải làm thêm một bước nữa.": {
+"f": "toan/4e075daa4e.mp3",
+"d": 5.75,
+"m": [
+[
+7,
+1.65
+]
+]
+},
+"Thầy chào em! Mình sang bài Nhân, chia phân thức. Phần một chỉ có phép nhân thôi.": {
+"f": "toan/a3c02789ce.mp3",
+"d": 4.91,
+"m": [
+[
+3,
+1.26
+],
+[
+10,
+3.47
+]
+]
+},
+"Bài mới tên là Cộng, trừ số nguyên. Thầy trò mình bắt đầu bằng phép cộng nhé.": {
+"f": "toan/f79dcc1bce.mp3",
+"d": 4.33,
+"m": [
+[
+8,
+2.65
+]
+]
+},
+"Có khi phải qua hai, ba bước mới gặp được x. Đó là phần hai của bài Tìm x, em thử nhé.": {
+"f": "toan/43ff3df7e0.mp3",
+"d": 5.41,
+"m": [
+[
+11,
+2.81
+]
+]
+},
+"Thầy trò mình lại gặp nhau rồi! Phần ba của bài Tỉ số và phần trăm hỏi ngược lại: biết một phần, tìm lại số ban đầu.": {
+"f": "toan/58f826d414.mp3",
+"d": 6.8,
+"m": [
+[
+7,
+1.92
+]
+]
+},
+"Hà đang đọc truyện trên máy. Đọc hết trang bốn mươi lăm thì máy báo: em đã đọc ba mươi phần trăm quyển truyện.": {
+"f": "toan/b4ad682c28.mp3",
+"d": 5.66,
+"m": [
+[
+6,
+1.86
+]
+]
+},
+"Hôm nay thầy dạy em bài Tỉ lệ thức. Nghe lạ tai thôi, chứ nó chỉ là hai tỉ số bằng nhau.": {
+"f": "toan/0d2cb7ebe4.mp3",
+"d": 5.05,
+"m": [
+[
+9,
+2.09
+]
+]
+},
+"Hà có tấm ảnh nhỏ, ngang bốn, cao sáu xăng ti mét. Hà muốn phóng to để treo tường. Tiệm ảnh đưa ra hai cỡ khung.": {
+"f": "toan/2efd1841de.mp3",
+"d": 6.58,
+"m": [
+[
+12,
+3.26
+],
+[
+19,
+5.26
+]
+]
+},
+"Thầy có một mẹo rất nhanh cho em: nhân chéo để tìm x. Đó là phần hai của bài Tỉ lệ thức.": {
+"f": "toan/98591a547a.mp3",
+"d": 5.34,
+"m": [
+[
+13,
+3.77
+]
+]
+},
+"Cột cờ sân trường cao bao nhiêu nhỉ? Chẳng ai trèo lên mà đo được. Minh bảo, chỉ cần một cái cọc với bóng nắng là xong.": {
+"f": "toan/bfdbd4f4dc.mp3",
+"d": 5.9,
+"m": [
+[
+8,
+2.03
+],
+[
+15,
+3.78
+]
+]
+},
+"Em ngồi ngay ngắn chưa nào? Bài mới tên là Dãy tỉ số bằng nhau. Phần một: cộng trên, cộng dưới.": {
+"f": "toan/e096a159ea.mp3",
+"d": 5.56,
+"m": [
+[
+6,
+1.68
+],
+[
+15,
+3.85
+]
+]
+},
+"Trên bàn có hai ca nước si rô. Ca thứ nhất có hai thìa si rô, sáu thìa nước. Ca thứ hai có ba thìa si rô, chín thìa nước.": {
+"f": "toan/7081e1e750.mp3",
+"d": 6.94,
+"m": [
+[
+8,
+1.97
+],
+[
+19,
+4.59
+]
+]
+},
+"Chia sao cho công bằng? Đó là phần hai của bài Dãy tỉ số bằng nhau: chia theo tỉ lệ.": {
+"f": "toan/c3006ebf68.mp3",
+"d": 5.09,
+"m": [
+[
+5,
+1.52
+]
+]
+},
+"Chủ nhật, ba bạn đi nhặt vỏ chai bán lấy tiền, được một trăm tám mươi nghìn. Nam làm hai giờ, Hà ba giờ, Minh làm tận bốn giờ.": {
+"f": "toan/29d67aa14f.mp3",
+"d": 6.62,
+"m": [
+[
+17,
+4.09
+]
+]
+},
+"Chào em! Hôm nay mình học Đại lượng tỉ lệ thuận: cái này gấp lên, cái kia cũng gấp theo.": {
+"f": "toan/064ac0a0f1.mp3",
+"d": 5.24,
+"m": [
+[
+2,
+1.3
+]
+]
+},
+"Đêm mưa giông, em thấy chớp loé lên, đếm một, hai, ba rồi mới nghe tiếng sấm. Chỉ cần đếm vậy là biết sét ở cách mình bao xa.": {
+"f": "toan/8f5666c5f6.mp3",
+"d": 7.7,
+"m": [
+[
+17,
+5.41
+]
+]
+},
+"Học tiếp nhé em! Bài Đại lượng tỉ lệ thuận, phần hai: dùng nó để giải bài toán.": {
+"f": "toan/a0a5acd0e1.mp3",
+"d": 4.67,
+"m": [
+[
+4,
+1.28
+]
+]
+},
+"Hà tập làm bánh. Sách ghi: bánh cho bốn người ăn thì cần ba trăm gam bột. Mà hôm nay nhà Hà có tận mười người.": {
+"f": "toan/44c1d02a7a.mp3",
+"d": 6.57,
+"m": [
+[
+4,
+1.4
+],
+[
+17,
+4.89
+]
+]
+},
+"Hôm trước học tỉ lệ thuận, hôm nay thì ngược lại: bài Đại lượng tỉ lệ nghịch. Cái này tăng, cái kia giảm.": {
+"f": "toan/e19f872a31.mp3",
+"d": 5.55,
+"m": [
+[
+17,
+4.23
+]
+]
+},
+"Thầy có hai mươi tư cái kẹo, chia đều cho hai bạn thì mỗi bạn được mười hai cái. Nhưng lại có thêm bạn tới chơi.": {
+"f": "toan/92c9a5b0c2.mp3",
+"d": 6.23,
+"m": [
+[
+19,
+4.84
+]
+]
+},
+"Thầy chào em! Mình sang phần hai của bài Đại lượng tỉ lệ nghịch: giải bài toán.": {
+"f": "toan/02a0849dba.mp3",
+"d": 4.34,
+"m": [
+[
+3,
+1.29
+]
+]
+},
+"Lớp mình nhận dọn sân trường. Tuần trước sáu bạn dọn hết bốn mươi phút. Tuần này có tới tám bạn.": {
+"f": "toan/8d786525d0.mp3",
+"d": 5.59,
+"m": [
+[
+6,
+2.19
+],
+[
+15,
+4.43
+]
+]
+},
+"Chào em! Bài hôm nay là Hàm số và toạ độ. Mở đầu bằng câu ai cũng hỏi: hàm số là gì?": {
+"f": "toan/9015e26cef.mp3",
+"d": 5.61,
+"m": [
+[
+2,
+0.92
+],
+[
+11,
+3.07
+]
+]
+},
+"Thầy có một cái máy lạ. Em bỏ vào một số, máy kêu lạch cạch, rồi nhả ra một số khác. Thầy thử mấy lần, ghi lại đây.": {
+"f": "toan/92bcd94e14.mp3",
+"d": 7.45,
+"m": [
+[
+6,
+1.62
+],
+[
+21,
+5.63
+]
+]
+},
+"Mở quyển vở ô li ra nhé! Bài Hàm số và toạ độ, phần hai, mình làm quen với mặt phẳng toạ độ.": {
+"f": "toan/db6e31e45c.mp3",
+"d": 5.1,
+"m": [
+[
+7,
+1.83
+]
+]
+},
+"Nam đi xem phim, vé ghi: dãy ba, ghế năm. Đèn tắt tối om, Nam mò vào dãy năm, rồi ngồi xuống ghế ba.": {
+"f": "toan/7c5ebf5040.mp3",
+"d": 6.39,
+"m": [
+[
+10,
+3.17
+]
+]
+},
+"Em ơi, phần ba của bài Hàm số và toạ độ đây rồi. Hôm nay mình biến các con số thành hình: đồ thị hàm số.": {
+"f": "toan/fb360157ac.mp3",
+"d": 6.39,
+"m": [
+[
+13,
+3.75
+]
+]
+},
+"Hà trồng một cây đậu, ngày nào cũng lấy thước ra đo. Bốn ngày, Hà ghi được cái bảng này.": {
+"f": "toan/aa7518d2c9.mp3",
+"d": 4.92,
+"m": [
+[
+12,
+3.31
+]
+]
+},
+"Tên bài hôm nay là Hàm số bậc nhất. Phần một, thầy chỉ em nhận ra nó ngay từ cái nhìn đầu.": {
+"f": "toan/7b8073153b.mp3",
+"d": 4.9,
+"m": [
+[
+9,
+1.99
+]
+]
+},
+"Tối qua mất điện, Hà thắp một cây nến cao hai mươi xăng ti mét. Cứ mỗi giờ, nến cháy ngắn đi ba xăng ti mét.": {
+"f": "toan/9b40e1645b.mp3",
+"d": 6.48,
+"m": [
+[
+15,
+3.85
+]
+]
+},
+"Chào em! Có thước kẻ ở đó không? Bài Hàm số bậc nhất, phần hai: vẽ đồ thị của nó sao cho nhanh mà vẫn đúng.": {
+"f": "toan/804b4adedc.mp3",
+"d": 6.53,
+"m": [
+[
+2,
+1.21
+],
+[
+8,
+2.76
+]
+]
+},
+"Bác thợ muốn xây một bức tường thật thẳng. Bác đóng cọc xuống đất, rồi căng một sợi dây theo cọc.": {
+"f": "toan/1a0185a4d1.mp3",
+"d": 4.79,
+"m": [
+[
+9,
+2.46
+]
+]
+},
+"Chào em nhé! Hôm nay học bài Hệ số góc. Một con số nhỏ thôi, mà đo được độ dốc của cả đường thẳng.": {
+"f": "toan/772cbf11c9.mp3",
+"d": 6.46,
+"m": [
+[
+3,
+1.19
+],
+[
+10,
+3.24
+]
+]
+},
+"Chiều nay Minh đạp xe leo dốc. Trước mặt có hai con dốc, một cam, một xanh. Minh chỉ còn sức leo một con thôi.": {
+"f": "toan/eff24e0c26.mp3",
+"d": 7.2,
+"m": [
+[
+7,
+2.08
+],
+[
+17,
+5.62
+]
+]
+},
+"Hai đường thẳng song song hay cắt nhau, xem số là biết. Đó là phần hai của bài Hệ số góc.": {
+"f": "toan/419e6ebb43.mp3",
+"d": 5.37,
+"m": [
+[
+12,
+3.61
+]
+]
+},
+"Em để ý đường ray tàu hoả bao giờ chưa? Hai thanh ray chạy cạnh nhau hàng nghìn cây số, mà chẳng bao giờ đụng nhau. Đụng nhau thì tàu đổ mất!": {
+"f": "toan/80d1b46b93.mp3",
+"d": 7.98,
+"m": [
+[
+10,
+2.61
+],
+[
+26,
+6.86
+]
+]
+},
+"Thầy trò mình tới bài Tìm hàm số bậc nhất rồi. Phần một, em làm thám tử đi tìm a và b.": {
+"f": "toan/5337214fdd.mp3",
+"d": 5.62,
+"m": [
+[
+11,
+2.79
+]
+]
+},
+"Có một đường thẳng bỏ trốn, chỉ để lại công thức bị che mất hai số. Việc của em là tìm lại hai số ấy.": {
+"f": "toan/71e7973d29.mp3",
+"d": 5.72,
+"m": [
+[
+16,
+4.02
+]
+]
+},
+"Hàm số không chỉ nằm trong vở đâu em. Bài Tìm hàm số bậc nhất, phần hai: hàm số trong những chuyện thật.": {
+"f": "toan/2fc77f0673.mp3",
+"d": 6.29,
+"m": [
+[
+9,
+2.2
+]
+]
+},
+"Hè này bể bơi gần nhà bán vé hai kiểu. Vé lẻ, mỗi lần ba mươi nghìn. Hoặc mua thẻ một trăm nghìn, rồi mỗi lần vào chỉ trả mười nghìn.": {
+"f": "toan/1af4ffef54.mp3",
+"d": 7.46,
+"m": [
+[
+10,
+2.4
+],
+[
+17,
+4.75
+]
+]
+},
+"Chào em! Hôm nay học bài Điểm, đoạn thẳng và góc. Phần một: điểm, đường thẳng và tia.": {
+"f": "toan/275b31db95.mp3",
+"d": 5.03,
+"m": [
+[
+11,
+2.91
+]
+]
+},
+"Đây là núi hình học, mình đi thong thả từ bước đầu tiên nhé. Tối nay mất điện, em bật chiếc đèn pin chiếu lên trời.": {
+"f": "toan/70764eeff8.mp3",
+"d": 6.06,
+"m": [
+[
+14,
+3.69
+]
+]
+},
+"Mình học tiếp bài Điểm, đoạn thẳng và góc. Phần hai nói về đoạn thẳng, với cái điểm nằm chính giữa.": {
+"f": "toan/c6be7dadbc.mp3",
+"d": 5.77,
+"m": [
+[
+9,
+2.78
+]
+]
+},
+"Hôm nay mình ra sân chơi nhé. Nam với Hà ngồi ở hai đầu chiếc bập bênh dài bốn mét.": {
+"f": "toan/79b8d6b593.mp3",
+"d": 4.5,
+"m": [
+[
+7,
+2.13
+]
+]
+},
+"Em có thước đo góc không? Bài Điểm, đoạn thẳng và góc tới phần ba rồi: góc và số đo góc.": {
+"f": "toan/15f5f0cb2e.mp3",
+"d": 5.81,
+"m": [
+[
+6,
+1.64
+]
+]
+},
+"Trời nóng, em xoè chiếc quạt giấy ra. Hai nan ngoài cùng vẫn thế, chỉ có khoảng xoè giữa chúng là rộng dần lên.": {
+"f": "toan/21ff70fe27.mp3",
+"d": 5.7,
+"m": [
+[
+8,
+2.48
+]
+]
+},
+"Chào em, sang đất lớp bảy rồi! Bài mới là Góc và đường song song. Phần một: kề bù, đối đỉnh, phân giác.": {
+"f": "toan/2cfba7d990.mp3",
+"d": 5.85,
+"m": [
+[
+7,
+1.83
+],
+[
+15,
+3.83
+]
+]
+},
+"Em cầm cái kéo lên. Bóp hai tay cầm lại thì hai lưỡi kéo cũng khép vào. Mở tay cầm ra thì lưỡi kéo cũng mở theo.": {
+"f": "toan/250074b807.mp3",
+"d": 6.25,
+"m": [
+[
+5,
+1.6
+],
+[
+17,
+4.42
+]
+]
+},
+"Nhìn hình cho tinh nhé em! Bài Góc và đường song song, phần hai: góc so le trong và góc đồng vị.": {
+"f": "toan/a0ab58f34f.mp3",
+"d": 5.41,
+"m": [
+[
+6,
+1.57
+]
+]
+},
+"Em nhìn cái thang gỗ dựng nghiêng vào tường. Các bậc thang song song với nhau, còn thành thang thì cắt ngang qua tất cả.": {
+"f": "toan/e27915357d.mp3",
+"d": 5.86,
+"m": [
+[
+9,
+2.33
+]
+]
+},
+"Làm sao biết chắc hai đường song song? Phần cuối của bài Góc và đường song song sẽ trả lời em.": {
+"f": "toan/fe74768992.mp3",
+"d": 4.98,
+"m": [
+[
+8,
+2.28
+]
+]
+},
+"Thầy vừa đóng xong cái giá sách, có hai tấm ván nằm ngang. Nhìn bằng mắt thì có vẻ song song. Nhưng có vẻ thôi thì chưa yên tâm.": {
+"f": "toan/b66e52f065.mp3",
+"d": 7.13,
+"m": [
+[
+13,
+3.46
+],
+[
+21,
+5.52
+]
+]
+},
+"Hôm nay mình học bài Tam giác bằng nhau. Trước hết, mình thử cộng ba góc của một tam giác lại xem sao.": {
+"f": "toan/24749a5d85.mp3",
+"d": 5.26,
+"m": [
+[
+9,
+2.46
+]
+]
+},
+"Em cắt một hình tam giác bằng giấy, to nhỏ tuỳ thích. Rồi xé rời ba cái góc của nó ra.": {
+"f": "toan/e690e5d0e7.mp3",
+"d": 4.59,
+"m": [
+[
+12,
+2.92
+]
+]
+},
+"Chào em! Bài Tam giác bằng nhau, phần hai: ba cách nhận ra hai tam giác bằng nhau.": {
+"f": "toan/a89d70de3b.mp3",
+"d": 4.96,
+"m": [
+[
+2,
+1.09
+]
+]
+},
+"Ô kính cửa sổ hình tam giác nhà Minh bị vỡ. Minh gọi điện cho thợ, nhờ cắt một tấm y hệt.": {
+"f": "toan/d8f46039f2.mp3",
+"d": 5.32,
+"m": [
+[
+11,
+2.63
+]
+]
+},
+"Vào bài thôi em! Vẫn là Tam giác bằng nhau, phần ba: tập giải thích, bước nào cũng có lí do.": {
+"f": "toan/5fe998de15.mp3",
+"d": 4.61,
+"m": [
+[
+4,
+1.25
+]
+]
+},
+"Vào rạp xiếc phải có vé, không vé thì bác bảo vệ không cho qua. Lời giải hình học cũng thế: mỗi câu nói ra đều phải có vé.": {
+"f": "toan/4bb5b725bd.mp3",
+"d": 6.95,
+"m": [
+[
+15,
+4.4
+]
+]
+},
+"Bài hôm nay tên là Tam giác cân. Phần một, mình ngắm hai cạnh bên và hai góc đáy.": {
+"f": "toan/503d5ace41.mp3",
+"d": 4.3,
+"m": [
+[
+8,
+2.49
+]
+]
+},
+"Mở tủ quần áo ra, em lấy cho thầy cái mắc áo nhé. Hai vai của nó dài bằng nhau, nên áo treo lên mới không bị lệch.": {
+"f": "toan/4456147fa4.mp3",
+"d": 6.95,
+"m": [
+[
+13,
+3.69
+]
+]
+},
+"Hôm nay em làm quen với một đường rất đặc biệt: đường trung trực. Đây là phần hai của bài Tam giác cân.": {
+"f": "toan/fc377f032c.mp3",
+"d": 5.77,
+"m": [
+[
+14,
+4.16
+]
+]
+},
+"Nhà Nam ở điểm A, nhà Hà ở điểm B. Hai nhà góp tiền khoan chung một cái giếng, và muốn đường ra giếng dài bằng nhau.": {
+"f": "toan/7da58b3b9f.mp3",
+"d": 6.92,
+"m": [
+[
+10,
+3.06
+]
+]
+},
+"Chào em! Hôm nay học bài Cạnh, góc và đường đặc biệt. Phần đầu so cạnh dài với cạnh ngắn.": {
+"f": "toan/d44f58a9a4.mp3",
+"d": 5.77,
+"m": [
+[
+2,
+1.14
+],
+[
+12,
+4.12
+]
+]
+},
+"Giữa công viên có bãi cỏ. Đường lát gạch thì đi vòng từ A qua B rồi tới C. Thế mà ai cũng thích băng thẳng từ A sang C.": {
+"f": "toan/284584236f.mp3",
+"d": 7.51,
+"m": [
+[
+6,
+1.8
+],
+[
+19,
+5.33
+]
+]
+},
+"Trong lòng tam giác có một điểm rất hay. Bài Cạnh, góc và đường đặc biệt, phần hai: trọng tâm của tam giác.": {
+"f": "toan/a2eeb0e3c9.mp3",
+"d": 6.32,
+"m": [
+[
+9,
+2.47
+]
+]
+},
+"Cắt một hình tam giác bằng bìa cứng, rồi đặt nó nằm thăng bằng trên một đầu ngón tay. Chọn sai chỗ là nó rơi ngay.": {
+"f": "toan/42496a24d3.mp3",
+"d": 6.38,
+"m": [
+[
+19,
+4.94
+]
+]
+},
+"Mình còn phần ba của bài Cạnh, góc và đường đặc biệt. Hôm nay gặp ba đường: phân giác, trung trực, đường cao.": {
+"f": "toan/f2406004bd.mp3",
+"d": 6.54,
+"m": [
+[
+12,
+3.48
+]
+]
+},
+"Minh, Nam, Hà chơi cướp cờ, mỗi bạn đứng ở một góc sân. Cắm lá cờ ở đâu, để ba bạn chạy quãng đường dài bằng nhau?": {
+"f": "toan/5ab0e77696.mp3",
+"d": 6.58,
+"m": [
+[
+13,
+3.76
+]
+]
+},
+"Chào em lên lớp tám! Hôm nay thầy trò mình học bài Tứ giác. Phần một: bốn góc, và hình thang cân.": {
+"f": "toan/c64dc1b2e0.mp3",
+"d": 5.65,
+"m": [
+[
+5,
+1.54
+],
+[
+14,
+3.32
+]
+]
+},
+"Thầy có tờ giấy bốn cạnh, méo mó, chẳng ra hình vuông cũng chẳng ra chữ nhật. Cứ có bốn cạnh khép kín thì gọi là tứ giác.": {
+"f": "toan/b58b579e30.mp3",
+"d": 7.33,
+"m": [
+[
+17,
+5.21
+]
+]
+},
+"Học tiếp bài Tứ giác nào em. Phần hai chỉ nói về một hình: hình bình hành.": {
+"f": "toan/edd7aea8a2.mp3",
+"d": 4.58,
+"m": [
+[
+7,
+2.08
+]
+]
+},
+"Cái đèn học của Hà có cần đèn là hai thanh sắt dài bằng nhau. Kéo lên hay hạ xuống, cái chao đèn vẫn nằm ngang, không bị nghiêng.": {
+"f": "toan/ac10e267d3.mp3",
+"d": 6.96,
+"m": [
+[
+15,
+3.4
+]
+]
+},
+"Thầy chào em! Phần ba của bài Tứ giác có ba hình quen mặt: chữ nhật, thoi, vuông.": {
+"f": "toan/0f4b22c304.mp3",
+"d": 4.18,
+"m": [
+[
+3,
+1.25
+]
+]
+},
+"Bác thợ mộc vừa đóng xong khung cửa, hai thanh dọc bằng nhau, hai thanh ngang bằng nhau. Bác không đo góc, chỉ kéo thước đo hai đường chéo.": {
+"f": "toan/5f9851d8ea.mp3",
+"d": 7.27,
+"m": [
+[
+18,
+5.07
+]
+]
+},
+"Em nghe tên ông Ta lét bao giờ chưa? Hôm nay học bài Định lí Ta lét. Kẻ một đường song song là ra tỉ lệ.": {
+"f": "toan/dedf71594e.mp3",
+"d": 5.52,
+"m": [
+[
+9,
+2.04
+],
+[
+17,
+3.92
+]
+]
+},
+"Hà muốn cắt dải ruy băng thành năm phần đều nhau mà không có thước. Hà đặt xiên dải ruy băng lên trang vở kẻ dòng.": {
+"f": "toan/3704fa0666.mp3",
+"d": 5.78,
+"m": [
+[
+15,
+3.58
+]
+]
+},
+"Sau nhà bà có cái ao cá. Minh muốn biết từ bờ B sang bờ C rộng bao nhiêu, mà không phải lội xuống nước.": {
+"f": "toan/bdfc27f4f0.mp3",
+"d": 5.57,
+"m": [
+[
+7,
+1.75
+]
+]
+},
+"Hôm nay thầy dạy em bài Tam giác đồng dạng: hai hình giống hệt nhau, chỉ khác cỡ.": {
+"f": "toan/c494f48ce7.mp3",
+"d": 4.26,
+"m": []
+},
+"Trong hộp bút của em có cái ê ke nhỏ. Trên bảng, thầy có cái ê ke bằng gỗ to đùng. Trông chúng y như hai anh em.": {
+"f": "toan/cfda73391e.mp3",
+"d": 6.54,
+"m": [
+[
+10,
+2.24
+],
+[
+21,
+5.39
+]
+]
+},
+"Lại là thầy đây! Bài Tam giác đồng dạng, phần hai: ba cách nhận ra hai tam giác đồng dạng.": {
+"f": "toan/f082b361d6.mp3",
+"d": 5.24,
+"m": [
+[
+4,
+1.42
+]
+]
+},
+"Nhà Minh vừa đi cắm trại về. Minh muốn may cho con mèo một cái lều tí hon, mặt trước giống hệt cái lều to.": {
+"f": "toan/f99fa5f1d1.mp3",
+"d": 5.99,
+"m": [
+[
+7,
+1.91
+]
+]
+},
+"Chào em! Bài hôm nay nổi tiếng khắp thế giới: Định lí Pi ta go. Phần một nói về ba cạnh của tam giác vuông.": {
+"f": "toan/cb2347c7dd.mp3",
+"d": 6.42,
+"m": [
+[
+2,
+1.23
+],
+[
+15,
+4.47
+]
+]
+},
+"Nhà Hà mới mua ti vi. Người bán bảo màn hình ấy năm mươi in. Con số năm mươi đo từ chỗ nào tới chỗ nào nhỉ?": {
+"f": "toan/2ddb0a2cc3.mp3",
+"d": 5.96,
+"m": [
+[
+6,
+1.76
+],
+[
+15,
+3.97
+]
+]
+},
+"Sắp lên tới đỉnh núi rồi em! Bài Định lí Pi ta go, phần hai: tam giác vuông đồng dạng.": {
+"f": "toan/23edcb6719.mp3",
+"d": 4.83,
+"m": []
+},
+"Minh muốn biết cây bàng ở sân trường cao mấy mét. Minh không trèo, chỉ xin một cái gương nhỏ.": {
+"f": "toan/38235c1a47.mp3",
+"d": 4.17,
+"m": [
+[
+11,
+2.4
+]
+]
+},
+"Phần cuối của bài Định lí Pi ta go đây em. Mình tìm hiểu đường cao trong tam giác vuông.": {
+"f": "toan/c64a6f2fce.mp3",
+"d": 4.36,
+"m": [
+[
+11,
+2.4
+]
+]
+},
+"Thầy có miếng bìa hình tam giác vuông. Từ góc vuông, thầy kẻ đường cao xuống cạnh huyền, rồi cầm kéo cắt theo đường ấy.": {
+"f": "toan/0bec32f665.mp3",
+"d": 6.09,
+"m": [
+[
+8,
+2.11
+]
+]
+},
+"Chào em! Hôm nay học bài Chu vi và diện tích. Phần một, nhớ một câu thôi: chu vi là đi một vòng.": {
+"f": "toan/0fb1ccb9a6.mp3",
+"d": 5.88,
+"m": [
+[
+2,
+0.96
+],
+[
+11,
+3.03
+]
+]
+},
+"Núi này toàn chuyện thước dây, thùng sơn với hộp quà. Có con kiến đang bò một vòng quanh mép bàn học.": {
+"f": "toan/d619ade4c4.mp3",
+"d": 5.17,
+"m": [
+[
+11,
+3.08
+]
+]
+},
+"Em phân biệt được chu vi với diện tích chưa? Bài Chu vi và diện tích, phần hai: diện tích là phủ kín mặt.": {
+"f": "toan/665d9678d7.mp3",
+"d": 5.5,
+"m": [
+[
+10,
+2.29
+]
+]
+},
+"Nhà Hà sắp lát lại nền phòng. Mỗi tấm gạch là hình vuông cạnh đúng một mét. Bác thợ hỏi: cần mua mấy tấm?": {
+"f": "toan/04a4276227.mp3",
+"d": 6.86,
+"m": [
+[
+7,
+2.2
+],
+[
+17,
+4.84
+]
+]
+},
+"Em có hay ăn bánh mì lát không? Lát bánh hình chữ nhật, mẹ cầm dao cắt một đường chéo, thế là được hai miếng.": {
+"f": "toan/bebcc53f4c.mp3",
+"d": 6.17,
+"m": [
+[
+8,
+2.12
+]
+]
+},
+"Bài mới hôm nay nói về ba hình: Bình hành, thoi, hình thang. Mình tính diện tích hình bình hành trước.": {
+"f": "toan/60871198cc.mp3",
+"d": 4.78,
+"m": [
+[
+13,
+3.23
+]
+]
+},
+"Em xếp một chồng vở ngay ngắn trên bàn. Rồi em lấy tay đẩy cho chồng vở xô nghiêng sang một bên.": {
+"f": "toan/736f7d3e33.mp3",
+"d": 4.99,
+"m": [
+[
+9,
+2.62
+]
+]
+},
+"Thầy trò mình học tiếp bài Bình hành, thoi, hình thang. Đến lượt diện tích hình thoi.": {
+"f": "toan/b5a7a90576.mp3",
+"d": 4.41,
+"m": [
+[
+11,
+3.16
+]
+]
+},
+"Hà có cái áo len dệt toàn hình quả trám. Quả trám ấy chính là hình thoi: bốn cạnh dài bằng nhau.": {
+"f": "toan/2073b5e160.mp3",
+"d": 4.84,
+"m": [
+[
+10,
+2.45
+]
+]
+},
+"Chào em! Còn đúng một hình nữa thôi là xong bài Bình hành, thoi, hình thang: diện tích hình thang.": {
+"f": "toan/78a30c9534.mp3",
+"d": 5.32,
+"m": [
+[
+2,
+1.07
+]
+]
+},
+"Lớp Nam có loại bàn mặt hình thang. Kê một mình thì ngồ ngộ, mà ghép hai cái lại thì hay lắm.": {
+"f": "toan/29992cb852.mp3",
+"d": 5.25,
+"m": [
+[
+8,
+2.35
+]
+]
+},
+"Hôm nay học bài Hình tròn, em nhé. Phần đầu, thầy chỉ em tính chu vi hình tròn.": {
+"f": "toan/707972a53b.mp3",
+"d": 4.22,
+"m": [
+[
+8,
+1.8
+]
+]
+},
+"Minh bôi một vệt sơn lên lốp xe đạp, rồi dắt xe cho bánh lăn đúng một vòng. Vệt sơn in xuống đường hai lần.": {
+"f": "toan/99367fff89.mp3",
+"d": 6.11,
+"m": [
+[
+18,
+4.38
+]
+]
+},
+"Chào em, mình học tiếp bài Hình tròn. Phần hai: diện tích, tức là cả phần mặt nằm trong vòng tròn.": {
+"f": "toan/e222015325.mp3",
+"d": 6.13,
+"m": [
+[
+8,
+2.73
+]
+]
+},
+"Tiệm pít da có hai lựa chọn cùng giá: một cái to đường kính ba mươi, hoặc hai cái nhỏ đường kính hai mươi.": {
+"f": "toan/b419398ead.mp3",
+"d": 5.72,
+"m": []
+},
+"Có hình nào nhìn vào là rối không em? Bài Hình ghép và hình khoét sẽ gỡ cho em. Phần một: tính diện tích hình ghép.": {
+"f": "toan/bfb9bab909.mp3",
+"d": 6.51,
+"m": [
+[
+9,
+2.36
+],
+[
+19,
+4.61
+]
+]
+},
+"Phòng khách nhà Nam trông như chiếc ủng, có một góc thụt vào. Bố Nam muốn lát sàn gỗ cho căn phòng ấy.": {
+"f": "toan/fe734d7220.mp3",
+"d": 5.55,
+"m": [
+[
+13,
+3.65
+]
+]
+},
+"Chào em! Bài Hình ghép và hình khoét, phần hai: tính diện tích những hình bị khoét.": {
+"f": "toan/5df3bd9df9.mp3",
+"d": 4.54,
+"m": [
+[
+2,
+1.1
+]
+]
+},
+"Hà có bức tranh lồng trong khung gỗ. Hà muốn sơn lại cái khung, chỉ cái khung thôi, đừng dây vào tranh.": {
+"f": "toan/5855813d00.mp3",
+"d": 5.51,
+"m": [
+[
+8,
+2.09
+]
+]
+},
+"Sang đất lớp bảy rồi em! Hôm nay học bài Hộp chữ nhật, lập phương. Phần một: bọc kín chiếc hộp.": {
+"f": "toan/de383559ce.mp3",
+"d": 5.11,
+"m": [
+[
+6,
+1.64
+],
+[
+15,
+3.9
+]
+]
+},
+"Sinh nhật Minh, Hà có hộp quà cần bọc giấy. Bao nhiêu giấy thì vừa đủ, không thiếu cũng chẳng thừa?": {
+"f": "toan/1462448b45.mp3",
+"d": 5.34,
+"m": [
+[
+10,
+2.74
+]
+]
+},
+"Vào học nào em! Bài Hộp chữ nhật, lập phương, phần hai hỏi: cái hộp ấy đựng được bao nhiêu?": {
+"f": "toan/b3639bcca5.mp3",
+"d": 5.11,
+"m": [
+[
+4,
+1.51
+]
+]
+},
+"Nhà Nam mới mua bể cá. Nam phải xách từng can nước đổ vào, nên muốn biết trước bể chứa được mấy lít.": {
+"f": "toan/1273fc08ce.mp3",
+"d": 5.44,
+"m": [
+[
+6,
+1.71
+]
+]
+},
+"Thầy chào em! Bài hôm nay là Hình lăng trụ đứng. Phần một: nhận ra lăng trụ đứng và tính diện tích các mặt bên.": {
+"f": "toan/417aa7d13a.mp3",
+"d": 6.14,
+"m": [
+[
+3,
+1.19
+],
+[
+11,
+3.21
+]
+]
+},
+"Trên bàn Hà có tờ lịch để bàn. Nhìn từ đầu này thì là tam giác, nhìn từ phía trước lại là hình chữ nhật. Khối gì lạ thế?": {
+"f": "toan/a98841df73.mp3",
+"d": 7.02,
+"m": [
+[
+8,
+1.98
+],
+[
+25,
+6.12
+]
+]
+},
+"Phần hai của bài Hình lăng trụ đứng đây. Hôm nay thầy trò mình tính thể tích.": {
+"f": "toan/98b68d6ad5.mp3",
+"d": 3.79,
+"m": [
+[
+9,
+2.33
+]
+]
+},
+"Mẹ mua miếng đậu phụ hình hộp chữ nhật. Mẹ cắt chéo một nhát từ trên xuống, được hai miếng lăng trụ tam giác.": {
+"f": "toan/c91f33e460.mp3",
+"d": 5.31,
+"m": [
+[
+9,
+2.22
+]
+]
+},
+"Chào em, lên lớp tám rồi! Bài đầu tiên là Diện tích và đồng dạng. Phần một: tìm chiều cao nhờ ông Pi ta go.": {
+"f": "toan/c7f05e51e4.mp3",
+"d": 6.35,
+"m": [
+[
+6,
+2.05
+],
+[
+15,
+4.24
+]
+]
+},
+"Thầy muốn may lá cờ hình tam giác cân: hai cạnh bên năm, cạnh đáy sáu đề xi mét. Hết bao nhiêu vải?": {
+"f": "toan/4239a9147a.mp3",
+"d": 6.12,
+"m": [
+[
+19,
+5.29
+]
+]
+},
+"Phóng to một hình thì diện tích thay đổi ra sao? Đó là phần hai của bài Diện tích và đồng dạng.": {
+"f": "toan/978aaa0a9e.mp3",
+"d": 4.98,
+"m": [
+[
+11,
+2.91
+]
+]
+},
+"Cô chủ quán trà sữa có tấm biển nhỏ. Cô muốn làm tấm mới y như thế, dài gấp đôi, rộng cũng gấp đôi.": {
+"f": "toan/ed1584fd71.mp3",
+"d": 5.76,
+"m": [
+[
+9,
+2.26
+]
+]
+},
+"Hôm nay mình học bài Hình chóp tam giác đều. Phần một: ba mặt bên và trung đoạn.": {
+"f": "toan/634c4e331d.mp3",
+"d": 4.68,
+"m": [
+[
+10,
+2.61
+]
+]
+},
+"Em ăn bánh giò bao giờ chưa? Dưới phẳng, trên chụm lại một đầu nhọn. Hình chóp cũng có cái đỉnh nhọn như thế.": {
+"f": "toan/11d97aa3a5.mp3",
+"d": 6.33,
+"m": [
+[
+7,
+1.9
+],
+[
+15,
+4.59
+]
+]
+},
+"Minh có hai cái cốc nhựa: một cái hình lăng trụ, một cái hình chóp. Đáy bằng nhau, chiều cao cũng bằng nhau.": {
+"f": "toan/263740bc51.mp3",
+"d": 6.41,
+"m": [
+[
+15,
+4.3
+]
+]
+},
+"Đây là chặng cuối cùng rồi em! Bài này là Hình chóp tứ giác đều. Phần một: bốn mặt bên và nửa cạnh đáy.": {
+"f": "toan/79d6866dbc.mp3",
+"d": 6.58,
+"m": [
+[
+7,
+1.96
+],
+[
+15,
+4.19
+]
+]
+},
+"Nam làm đèn Trung thu, nắp đèn là khối nhọn có đáy hình vuông. Dán nắp hết bao nhiêu giấy màu?": {
+"f": "toan/0a3da43595.mp3",
+"d": 5.4,
+"m": [
+[
+14,
+4.0
+]
+]
+},
+"Thầy chào em, sắp chạm đỉnh núi rồi! Phần hai của bài Hình chóp tứ giác đều: thể tích, và những kim tự tháp.": {
+"f": "toan/14eddcef5e.mp3",
+"d": 6.56,
+"m": [
+[
+8,
+2.77
+]
+]
+},
+"Ở Ai Cập có kim tự tháp Kê ốp, xếp bằng đá từ hơn bốn nghìn năm trước. Nó to cỡ nào nhỉ?": {
+"f": "toan/1a4f48998f.mp3",
+"d": 5.72,
+"m": [
+[
+18,
+4.74
+]
+]
+},
+"Chào em, mình lên một ngọn núi mới! Bài mở đầu là Dữ liệu và bảng thống kê. Trước hết, dữ liệu là gì?": {
+"f": "toan/940c93cc04.mp3",
+"d": 6.33,
+"m": [
+[
+8,
+2.7
+],
+[
+18,
+5.03
+]
+]
+},
+"Lớp Minh được nuôi một con vật ở góc lớp. Minh bảo: cả lớp ai chẳng thích cá vàng!": {
+"f": "toan/f87c59e170.mp3",
+"d": 4.77,
+"m": [
+[
+10,
+2.36
+]
+]
+},
+"Em học tiếp bài Dữ liệu và bảng thống kê nhé. Phần hai: lập bảng thống kê và biểu đồ tranh.": {
+"f": "toan/776dd62bc0.mp3",
+"d": 4.81,
+"m": [
+[
+11,
+2.58
+]
+]
+},
+"Cô chủ nhiệm đặt áo đồng phục. Hai mươi bạn ghi cỡ áo vào mẩu giấy rồi thả vào hộp. Đổ ra thì thành thế này đây.": {
+"f": "toan/9e0de97100.mp3",
+"d": 6.18,
+"m": [
+[
+7,
+1.8
+],
+[
+20,
+4.94
+]
+]
+},
+"Chào em! Bài hôm nay là Biểu đồ cột. Phần một, thầy chỉ em cách đọc một biểu đồ cột.": {
+"f": "toan/f86a11ecc6.mp3",
+"d": 4.46,
+"m": [
+[
+2,
+1.06
+],
+[
+9,
+2.55
+]
+]
+},
+"Giờ ra chơi, bốn bạn thi nhảy dây trong một phút. Cô ghi số lần nhảy của từng bạn vào cái bảng này.": {
+"f": "toan/e3a5a8b1aa.mp3",
+"d": 4.81,
+"m": [
+[
+11,
+2.77
+]
+]
+},
+"Hai cột đứng sát nhau thì đọc sao đây? Bài Biểu đồ cột, phần hai: biểu đồ cột kép.": {
+"f": "toan/bd56518fb1.mp3",
+"d": 4.85,
+"m": [
+[
+9,
+2.08
+]
+]
+},
+"Lớp Nam và lớp Hà thi hội thao, lớp nào về cũng khoe nhiều huy chương. Cô ghi hết vào một cái bảng.": {
+"f": "toan/7561fd331e.mp3",
+"d": 5.49,
+"m": [
+[
+16,
+4.42
+]
+]
+},
+"Hôm nay học mà chơi thôi em! Bài Trò chơi và xác suất, phần một: kết quả có thể, và sự kiện.": {
+"f": "toan/f7a82ed9a7.mp3",
+"d": 5.27,
+"m": [
+[
+7,
+2.23
+]
+]
+},
+"Nam với Hà chỉ còn đúng một cái bánh rán. Thế là oẳn tù tì! Nam xoè tay ra thì có thể ra những gì nào?": {
+"f": "toan/baaa83b056.mp3",
+"d": 5.84,
+"m": [
+[
+10,
+2.54
+],
+[
+15,
+3.75
+]
+]
+},
+"Thầy chào em! Bài Trò chơi và xác suất, phần hai: thử thật, đếm thật, rồi tính xác suất thực nghiệm.": {
+"f": "toan/008ced8ae5.mp3",
+"d": 5.95,
+"m": [
+[
+3,
+1.2
+]
+]
+},
+"Nam nhặt được một cái nắp chai, tung lên rồi đố Hà: nó rơi ngửa hay sấp? Mà nắp chai thì đâu có cân như đồng xu.": {
+"f": "toan/e4824e186b.mp3",
+"d": 6.86,
+"m": [
+[
+17,
+4.95
+]
+]
+},
+"Chào em nhé! Hôm nay mình học bài Biểu đồ hình quạt tròn. Phần một: đọc phần trăm trên hình tròn.": {
+"f": "toan/b50bd46fc2.mp3",
+"d": 5.81,
+"m": [
+[
+3,
+1.31
+],
+[
+13,
+3.76
+]
+]
+},
+"Hà tò mò xem thùng rác nhà mình có những gì. Cân thử suốt một tháng, Hà vẽ ra được cái hình tròn này.": {
+"f": "toan/37c365ae8f.mp3",
+"d": 5.92,
+"m": [
+[
+11,
+2.62
+]
+]
+},
+"Lần trước em đọc hình quạt, lần này em tự làm ra nó. Bài Biểu đồ hình quạt tròn, phần hai.": {
+"f": "toan/ab37dbea9f.mp3",
+"d": 5.44,
+"m": [
+[
+13,
+3.53
+]
+]
+},
+"Minh hỏi bốn mươi bạn trong khối xem lúc rảnh thích làm gì nhất. Giờ Minh muốn vẽ một hình tròn thật đẹp lên báo tường.": {
+"f": "toan/5e183628b6.mp3",
+"d": 5.68,
+"m": [
+[
+14,
+3.35
+]
+]
+},
+"Chào em! Tên bài hôm nay là Biểu đồ đoạn thẳng. Mình nghe xem đường gấp khúc kể chuyện gì.": {
+"f": "toan/fec4b82107.mp3",
+"d": 4.95,
+"m": [
+[
+2,
+1.08
+],
+[
+11,
+3.24
+]
+]
+},
+"Nam chạy quanh sân trường, tay đeo cái đồng hồ đo nhịp tim. Cứ hai phút, đồng hồ lại ghi một số.": {
+"f": "toan/9509f49831.mp3",
+"d": 5.46,
+"m": [
+[
+13,
+3.54
+]
+]
+},
+"Tăng thì tăng bao nhiêu, giảm thì giảm mấy phần trăm? Đó là phần hai của bài Biểu đồ đoạn thẳng.": {
+"f": "toan/7a44e3435f.mp3",
+"d": 5.14,
+"m": [
+[
+11,
+3.39
+]
+]
+},
+"Nhà bác của Hà có vườn tre, mấy năm nay cò kéo về đậu trắng cả ngọn. Năm nào bác cũng đếm rồi ghi lại.": {
+"f": "toan/e087dbb903.mp3",
+"d": 5.75,
+"m": [
+[
+17,
+4.21
+]
+]
+},
+"Thầy trò mình sang bài Biến cố và xác suất. Phần một có ba chữ cần nhớ: chắc chắn, không thể, ngẫu nhiên.": {
+"f": "toan/d63e3ea787.mp3",
+"d": 5.86,
+"m": [
+[
+10,
+2.34
+]
+]
+},
+"Minh với Hà chơi cờ cá ngựa. Ngựa của Minh còn cách đích đúng bảy bước. Minh khấn: ra bảy chấm đi, ra bảy chấm đi!": {
+"f": "toan/63201fd204.mp3",
+"d": 6.36,
+"m": [
+[
+7,
+1.95
+],
+[
+16,
+4.17
+]
+]
+},
+"Nam với Hà đánh cầu lông, ai cũng đòi phát cầu trước. Hà rút đồng xu ra: sấp thì Nam trước, ngửa thì Hà trước.": {
+"f": "toan/7777b29d18.mp3",
+"d": 7.07,
+"m": [
+[
+12,
+3.33
+]
+]
+},
+"Bài hôm nay tên là Chọn và phân tích biểu đồ. Trước hết, chọn biểu đồ nào cho hợp?": {
+"f": "toan/16ab7fea34.mp3",
+"d": 4.85,
+"m": [
+[
+11,
+2.8
+]
+]
+},
+"Cuối tuần Nam với Minh đi câu. Nam ngồi đếm, được bảy con cá. Minh đem cả xô lên cân, được hai phẩy bốn ki lô gam.": {
+"f": "toan/3957be7313.mp3",
+"d": 6.26,
+"m": [
+[
+7,
+1.89
+],
+[
+14,
+3.86
+]
+]
+},
+"Coi chừng bị lừa nhé em! Bài Chọn và phân tích biểu đồ, phần hai: có những biểu đồ biết đánh lừa mắt.": {
+"f": "toan/0b87290e44.mp3",
+"d": 5.69,
+"m": [
+[
+6,
+1.79
+]
+]
+},
+"Mẹ Hà đi mua dầu gội, thấy tấm quảng cáo ghi số khách hài lòng. Cô bán hàng bảo: chị xem, hãng Trăng hơn hẳn hãng Sao!": {
+"f": "toan/f4fdba29cb.mp3",
+"d": 6.86,
+"m": [
+[
+15,
+3.79
+]
+]
+},
+"Chào em! Hôm nay học bài Tính xác suất bằng tỉ số. Phần một: tìm những kết quả thuận lợi.": {
+"f": "toan/278774204f.mp3",
+"d": 5.76,
+"m": [
+[
+2,
+1.06
+],
+[
+12,
+3.7
+]
+]
+},
+"Hội chợ có gian vòng quay may mắn, chia tám ô bằng nhau. Kim dừng ở số chia hết cho ba thì được con gấu bông to đùng!": {
+"f": "toan/7b9848c0e8.mp3",
+"d": 6.53,
+"m": [
+[
+13,
+3.65
+]
+]
+},
+"Em ơi, bài Tính xác suất bằng tỉ số tới phần hai rồi. Mình tính xem xác suất là mấy phần mấy.": {
+"f": "toan/3560cde886.mp3",
+"d": 6.05,
+"m": [
+[
+13,
+3.61
+]
+]
+},
+"Sáng sớm mất điện, tối om. Minh thò tay vào ngăn kéo lấy đại một chiếc tất. Trong đó có sáu chiếc trắng và bốn chiếc xanh.": {
+"f": "toan/0a5a1c7e0f.mp3",
+"d": 7.32,
+"m": [
+[
+6,
+2.04
+],
+[
+17,
+4.77
+]
+]
+},
+"Chào em nhé! Phần ba của bài Tính xác suất bằng tỉ số: chọn ngẫu nhiên từ một cái bảng.": {
+"f": "toan/a796ddd0c8.mp3",
+"d": 4.72,
+"m": [
+[
+3,
+1.17
+]
+]
+},
+"Liên hoan lớp thiếu tiết mục. Cô bỏ tên cả lớp vào mũ, bốc trúng ai thì người ấy lên hát. Minh ở tổ một, run quá!": {
+"f": "toan/4d1c312fcc.mp3",
+"d": 7.45,
+"m": [
+[
+6,
+1.88
+],
+[
+21,
+5.64
+]
+]
+},
+"Bài cuối của núi này đây em: Xác suất trong đời thật. Phần một, thử càng nhiều thì càng gần đúng.": {
+"f": "toan/89ec638c65.mp3",
+"d": 5.27,
+"m": [
+[
+12,
+3.53
+]
+]
+},
+"Nam tung đồng xu năm lần thì ngửa tới bốn lần. Nam la lên: đồng xu này gian! Nó ngửa tới tám mươi phần trăm cơ!": {
+"f": "toan/e8e3f369b5.mp3",
+"d": 7.1,
+"m": [
+[
+11,
+3.1
+],
+[
+18,
+5.52
+]
+]
+},
+"Đoán mò thì ai cũng đoán được. Bài Xác suất trong đời thật, phần hai, dạy em đoán có căn cứ.": {
+"f": "toan/aa399921bd.mp3",
+"d": 5.62,
+"m": [
+[
+7,
+2.34
+]
+]
+},
+"Chú của Hà làm ở xưởng bóng đèn, mỗi ngày ra lò năm nghìn bóng. Thử từng cái một thì biết đến bao giờ mới xong!": {
+"f": "toan/85f9e7dd73.mp3",
+"d": 6.1,
+"m": [
+[
+15,
+4.2
+]
+]
+},
+"Chào em! Hôm nay mình học bài Phương trình hai ẩn. Phần một có chuyện lạ: nghiệm không phải một số, mà là một cặp số.": {
+"f": "toan/22d23f2fb3.mp3",
+"d": 6.04,
+"m": [
+[
+11,
+2.86
+]
+]
+},
+"Giờ ra chơi, Nam ném bóng rổ. Ném gần được hai điểm, ném xa được ba điểm. Nam khoe được mười ba điểm. Đố em, Nam ném trúng mấy quả mỗi loại?": {
+"f": "toan/49c58028b7.mp3",
+"d": 8.73,
+"m": [
+[
+7,
+2.73
+],
+[
+17,
+5.37
+],
+[
+23,
+6.99
+]
+]
+},
+"Em học tiếp bài Phương trình hai ẩn nhé. Phần hai: viết hết các nghiệm, rồi vẽ chúng thành đường thẳng.": {
+"f": "toan/a8dbe235df.mp3",
+"d": 5.57,
+"m": [
+[
+9,
+2.0
+]
+]
+},
+"Thầy có sợi dây dài năm mét, muốn cắt làm hai khúc. Khúc đầu x mét, khúc sau y mét. Khúc đầu hai mét, thì khúc sau mấy mét?": {
+"f": "toan/3518c3bca9.mp3",
+"d": 7.72,
+"m": [
+[
+12,
+3.09
+],
+[
+20,
+5.77
+]
+]
+},
+"Bài hôm nay tên là Hệ và nghiệm của hệ. Phần một: một cặp số phải đúng với cả hai phương trình.": {
+"f": "toan/53f0cd40ed.mp3",
+"d": 5.21,
+"m": [
+[
+10,
+2.35
+]
+]
+},
+"Minh quên mã ổ khoá xe đạp. Mã chỉ có hai số. Minh nhớ mỗi một điều: số đầu cộng số sau bằng chín. Đố em, mã là gì?": {
+"f": "toan/c8ae6b56e1.mp3",
+"d": 8.67,
+"m": [
+[
+7,
+1.72
+],
+[
+12,
+3.39
+],
+[
+24,
+6.84
+]
+]
+},
+"Nam đi trên con đường màu cam, Hà đi trên con đường màu xanh. Hai bạn hẹn gặp ở chỗ nào, để chẳng ai phải rời đường của mình?": {
+"f": "toan/4567b3568c.mp3",
+"d": 7.23,
+"m": [
+[
+14,
+3.71
+]
+]
+},
+"Thầy chào em! Hôm nay học bài Phương pháp thế. Phần một chỉ có hai động tác: rút một ẩn, rồi thế vào.": {
+"f": "toan/c65b9bebdc.mp3",
+"d": 6.59,
+"m": [
+[
+3,
+1.2
+],
+[
+10,
+3.16
+]
+]
+},
+"Mẹ mua một quả dưa và hai quả cam, cả túi nặng mười bốn lạng. Cô bán hàng bảo quả dưa nặng bằng năm quả cam. Một quả cam nặng mấy lạng?": {
+"f": "toan/75577710c6.mp3",
+"d": 7.79,
+"m": [
+[
+15,
+4.02
+],
+[
+26,
+6.75
+]
+]
+},
+"Giải nhanh hay chậm là ở chỗ chọn ẩn. Phần hai của bài Phương pháp thế dạy em chọn cho khéo.": {
+"f": "toan/8a6b1a27e5.mp3",
+"d": 5.06,
+"m": [
+[
+9,
+2.59
+]
+]
+},
+"Rút rồi thế thì em biết rồi. Nhưng khoan làm vội. Hệ này có tới bốn chỗ để rút. Em chọn chỗ nào cho nhàn nhất?": {
+"f": "toan/8f609d622c.mp3",
+"d": 6.7,
+"m": [
+[
+7,
+1.87
+],
+[
+11,
+3.2
+],
+[
+19,
+5.43
+]
+]
+},
+"Chào em! Hôm nay thầy trò mình học bài Cộng đại số và bấm máy. Phần một: cộng hoặc trừ cho mất một ẩn.": {
+"f": "toan/b947af221b.mp3",
+"d": 6.04,
+"m": [
+[
+2,
+1.1
+],
+[
+15,
+3.83
+]
+]
+},
+"Hà mua hai bánh mì, một hộp sữa, hết bốn mươi hai nghìn. Nam mua hai bánh mì, ba hộp sữa, hết sáu mươi sáu nghìn. Đố em, một hộp sữa giá bao nhiêu?": {
+"f": "toan/9d93f68bac.mp3",
+"d": 8.0,
+"m": [
+[
+13,
+3.31
+],
+[
+26,
+6.34
+]
+]
+},
+"Vẫn bài Cộng đại số và bấm máy em nhé. Phần hai: có khi phải nhân trước rồi mới cộng được.": {
+"f": "toan/1857a43925.mp3",
+"d": 5.12,
+"m": [
+[
+10,
+2.47
+]
+]
+},
+"Nam leo cầu thang, mỗi bước hai bậc. Hà mỗi bước ba bậc. Cùng đi từ dưới lên, bậc nào cả hai bạn cùng đặt chân tới đầu tiên?": {
+"f": "toan/61981cdd5d.mp3",
+"d": 6.9,
+"m": [
+[
+8,
+2.67
+],
+[
+13,
+4.15
+]
+]
+},
+"Học nốt bài Cộng đại số và bấm máy nào em. Phần ba: làm sao để chắc đáp số đúng, và viết bài cho đủ điểm.": {
+"f": "toan/5119f799aa.mp3",
+"d": 6.74,
+"m": [
+[
+11,
+2.79
+]
+]
+},
+"Giải xong một hệ dài, em có muốn có một bạn ngồi cạnh, lặng lẽ dò lại giùm không? Bạn ấy nằm sẵn trong cặp em đấy: cái máy tính cầm tay.": {
+"f": "toan/72fd26da7a.mp3",
+"d": 7.72,
+"m": [
+[
+19,
+5.24
+]
+]
+},
+"Không phải hệ nào cũng có đúng một nghiệm. Bài Vô nghiệm, vô số nghiệm, phần một: khi cả hai ẩn cùng biến mất.": {
+"f": "toan/8e904eff1e.mp3",
+"d": 5.88,
+"m": []
+},
+"Quán chè có hai hoá đơn. Bàn một: một chè, hai trà, bốn mươi nghìn. Bàn hai: hai chè, bốn trà, chín mươi nghìn. Em thấy có gì lạ không?": {
+"f": "toan/67dd784bbe.mp3",
+"d": 8.05,
+"m": [
+[
+6,
+2.32
+],
+[
+15,
+4.57
+],
+[
+24,
+6.92
+]
+]
+},
+"Lần này làm ngược lại nhé em. Bài Vô nghiệm, vô số nghiệm, phần hai: biết nghiệm rồi, đi tìm a và b.": {
+"f": "toan/8cbd796490.mp3",
+"d": 6.19,
+"m": [
+[
+7,
+1.99
+]
+]
+},
+"Hà làm đổ mực lên vở, che mất hai con số trong đề. May là đáp số vẫn còn: x bằng một, y bằng hai. Em cứu được đề bài không?": {
+"f": "toan/14fa175e2a.mp3",
+"d": 8.08,
+"m": [
+[
+13,
+3.16
+],
+[
+25,
+6.95
+]
+]
+},
+"Mở vở ra nhé em! Bài mới là Lập hệ: tìm số, mua bán. Phần một, thầy chỉ em ba bước lập hệ.": {
+"f": "toan/f204f6a5e7.mp3",
+"d": 5.79,
+"m": [
+[
+5,
+1.4
+],
+[
+14,
+3.61
+]
+]
+},
+"Hội trại, lớp Hà bán nước mía với nước dừa. Bán bốn mươi cốc, thu bốn trăm tám mươi nghìn, mà quên ghi mỗi loại mấy cốc. Tính lại được không?": {
+"f": "toan/ebf79426f2.mp3",
+"d": 8.99,
+"m": [
+[
+10,
+3.29
+],
+[
+27,
+8.23
+]
+]
+},
+"Em thích câu đố không? Bài Lập hệ: tìm số, mua bán, phần hai, toàn những câu đố về số và chữ số.": {
+"f": "toan/5b72d4132e.mp3",
+"d": 6.33,
+"m": [
+[
+5,
+1.36
+]
+]
+},
+"Sơn lại cổng, bác thợ gắn ngược hai chữ số của số nhà Hà. Số mới lớn hơn số thật hai mươi bảy, thư toàn đi lạc. Số nhà thật là bao nhiêu?": {
+"f": "toan/209bd50c08.mp3",
+"d": 8.46,
+"m": [
+[
+14,
+4.03
+],
+[
+27,
+7.36
+]
+]
+},
+"Chào em! Hôm nay học bài Lập hệ: chuyển động. Mở đầu là hai xe đi lại phía nhau.": {
+"f": "toan/e3c0a4327b.mp3",
+"d": 4.95,
+"m": [
+[
+2,
+1.03
+],
+[
+10,
+3.17
+]
+]
+},
+"Nhà Nam cách nhà Hà sáu cây số. Hai bạn cùng lúc đạp xe lại phía nhau để trả truyện. Mỗi giờ, hai bạn gần nhau thêm bao nhiêu?": {
+"f": "toan/650005f5fa.mp3",
+"d": 7.01,
+"m": [
+[
+8,
+2.32
+],
+[
+20,
+5.07
+]
+]
+},
+"Đi nhanh thì đến sớm, đi chậm thì đến muộn. Đó là phần hai của bài Lập hệ: chuyển động.": {
+"f": "toan/935bc20ee4.mp3",
+"d": 4.9,
+"m": [
+[
+10,
+3.08
+]
+]
+},
+"Bố chở cả nhà về quê ăn giỗ. Bố nhẩm: chạy bốn mươi cây số một giờ thì muộn một giờ, chạy sáu mươi thì sớm một giờ. Quê cách nhà bao xa?": {
+"f": "toan/8d7db9f28f.mp3",
+"d": 7.91,
+"m": [
+[
+8,
+2.05
+],
+[
+28,
+6.9
+]
+]
+},
+"Ở siêu thị có thang cuốn. Đứng đúng chiều thì vèo cái tới nơi. Có bạn nghịch đi ngược chiều, bước hoài chẳng tới. Em nghĩ vì sao?": {
+"f": "toan/7a90db3fcf.mp3",
+"d": 7.53,
+"m": [
+[
+6,
+1.75
+],
+[
+14,
+3.8
+],
+[
+24,
+6.68
+]
+]
+},
+"Chào em nhé! Bài hôm nay là Làm chung việc, phần trăm. Phần một: hai người cùng làm một việc.": {
+"f": "toan/6821389c35.mp3",
+"d": 5.1,
+"m": [
+[
+3,
+1.23
+],
+[
+12,
+3.5
+]
+]
+},
+"Gói hết thúng bánh chưng, mẹ làm một mình mất ba giờ, Nam làm một mình mất sáu giờ. Hai mẹ con cùng gói thì mấy giờ xong? Đoán thử nhé.": {
+"f": "toan/aca814b440.mp3",
+"d": 8.03,
+"m": [
+[
+19,
+5.13
+],
+[
+28,
+7.28
+]
+]
+},
+"Mình học nốt bài Làm chung việc, phần trăm. Phần cuối: tăng, giảm theo phần trăm.": {
+"f": "toan/3c61eee099.mp3",
+"d": 4.41,
+"m": [
+[
+9,
+2.55
+]
+]
+},
+"Cửa hàng treo biển: áo giảm hai mươi phần trăm, quần giảm mười. Giá trên thẻ cộng lại năm trăm nghìn, Hà chỉ trả bốn trăm hai mươi. Mỗi món giá bao nhiêu?": {
+"f": "toan/7121f0537e.mp3",
+"d": 9.05,
+"m": [
+[
+13,
+4.06
+],
+[
+28,
+8.02
+]
+]
+},
+"Chào em! Hôm nay học bài Phân tích nhân tử. Phần một có hai cách: nhóm các số hạng, và tách một số hạng ra làm hai.": {
+"f": "toan/f281659932.mp3",
+"d": 7.22,
+"m": [
+[
+2,
+1.09
+],
+[
+10,
+3.04
+]
+]
+},
+"Tan học, bốn bạn mà chỉ có hai chiếc xe đạp. Nam với Hà ở xóm Đông, Minh với Lan ở xóm Tây. Ghép ai với ai cho tiện đường?": {
+"f": "toan/77e4a31fd7.mp3",
+"d": 7.66,
+"m": [
+[
+11,
+2.94
+],
+[
+23,
+6.32
+]
+]
+},
+"Em sẵn sàng chưa? Bài Phân tích nhân tử, phần hai: lập phương của một tổng, của một hiệu.": {
+"f": "toan/b119fbfac9.mp3",
+"d": 4.7,
+"m": [
+[
+4,
+1.36
+]
+]
+},
+"Đây là khối gỗ hình lập phương, cạnh mười một xăng ti mét. Không đặt bút, em tính nhẩm thể tích của nó được không? Thầy thì nhẩm được đấy.": {
+"f": "toan/dc5ec8935f.mp3",
+"d": 7.98,
+"m": [
+[
+13,
+3.74
+],
+[
+25,
+6.85
+]
+]
+},
+"Còn hai hằng đẳng thức nữa thôi. Bài Phân tích nhân tử, phần ba: tổng và hiệu hai lập phương.": {
+"f": "toan/3d5f8656cb.mp3",
+"d": 4.62,
+"m": [
+[
+7,
+1.94
+]
+]
+},
+"Biển số xe nhà Hà có ba số cuối là chín bảy ba. Thầy liếc qua, biết ngay chín trăm bảy mươi ba bằng bảy nhân một trăm ba mươi chín. Thầy làm cách nào nhỉ?": {
+"f": "toan/b530763c3d.mp3",
+"d": 8.03,
+"m": [
+[
+13,
+3.03
+],
+[
+31,
+7.05
+]
+]
+},
+"Bài hôm nay là Phương trình tích, em nhé. Phần một xoay quanh một câu hỏi: tích bằng không thì sao?": {
+"f": "toan/5e207a20c5.mp3",
+"d": 5.16,
+"m": [
+[
+9,
+2.49
+]
+]
+},
+"Dòng điện phải đi qua cầu dao một, rồi cầu dao hai, mới tới bóng đèn. Tối nay đèn tắt mà bóng vẫn tốt. Em đoán chuyện gì đã xảy ra?": {
+"f": "toan/6cf797b11b.mp3",
+"d": 8.59,
+"m": [
+[
+16,
+4.74
+],
+[
+24,
+7.11
+]
+]
+},
+"Chào em! Bài Phương trình tích, phần hai, có một lời dặn quan trọng: chuyển vế, đừng chia cho x.": {
+"f": "toan/ae8aa1cca4.mp3",
+"d": 5.15,
+"m": []
+},
+"Tết, Minh được hai phong bì. Cái thứ nhất có năm mươi nghìn. Cái thứ hai mỏng dính, Minh tưởng rỗng nên vứt luôn, chẳng mở. Em thấy sao?": {
+"f": "toan/6377440233.mp3",
+"d": 7.07,
+"m": [
+[
+6,
+2.23
+],
+[
+13,
+3.87
+]
+]
+},
+"Thầy trò mình học nốt bài Phương trình tích. Phần ba: có x bình phương, em cũng giải được.": {
+"f": "toan/2ccdd48630.mp3",
+"d": 4.93,
+"m": [
+[
+9,
+2.31
+]
+]
+},
+"Minh xuất phát ở cột cây số không, đạp xe đi năm cây số trên con đường thẳng. Đố em biết bây giờ Minh đang ở đâu?": {
+"f": "toan/a77e787a46.mp3",
+"d": 6.33,
+"m": [
+[
+18,
+4.62
+]
+]
+},
+"Chào em! Hôm nay mình học bài Phương trình có ẩn ở mẫu. Việc đầu tiên bao giờ cũng là tìm điều kiện xác định.": {
+"f": "toan/25b96ccd1e.mp3",
+"d": 6.01,
+"m": [
+[
+2,
+1.2
+],
+[
+13,
+3.78
+]
+]
+},
+"Cổng rạp xiếc có chú soát vé. Ai có vé thì vào, ai không có thì mời ở ngoài. Phân thức cũng có một chú như thế. Em đoán chú chặn số nào?": {
+"f": "toan/c5726c8a9d.mp3",
+"d": 8.64,
+"m": [
+[
+7,
+2.03
+],
+[
+19,
+5.44
+],
+[
+27,
+7.48
+]
+]
+},
+"Học tiếp thôi em! Bài Phương trình có ẩn ở mẫu, phần hai: khử mẫu, giải xong thì đối chiếu lại.": {
+"f": "toan/61d231eeb5.mp3",
+"d": 4.58,
+"m": [
+[
+4,
+1.24
+]
+]
+},
+"Minh cầm vé tới rạp xiếc, xếp hàng mãi mới đến lượt. Chú soát vé nhìn kĩ rồi bảo: vé này ghi ngày hôm qua. Minh có được vào không?": {
+"f": "toan/75d27523a6.mp3",
+"d": 8.2,
+"m": [
+[
+12,
+3.76
+],
+[
+25,
+7.22
+]
+]
+},
+"Gặp mẫu to thì đừng vội nhân. Phần ba của bài Phương trình có ẩn ở mẫu: tách mẫu ra trước.": {
+"f": "toan/d887b8ced9.mp3",
+"d": 5.1,
+"m": [
+[
+7,
+1.92
+]
+]
+},
+"Cô bán rau có tờ hai mươi nghìn, đổi ra được hai tờ mười nghìn. Tờ to chẳng có gì lạ, chỉ là mấy tờ nhỏ gộp lại. Mẫu số cũng có loại như thế!": {
+"f": "toan/306980e8a1.mp3",
+"d": 7.66,
+"m": [
+[
+15,
+3.35
+],
+[
+28,
+6.31
+]
+]
+},
+"Thầy chào em! Hôm nay thầy trò mình giải Bài toán có ẩn ở mẫu. Phần một là chuyện chia tiền khi có thêm người.": {
+"f": "toan/ed29c15968.mp3",
+"d": 5.83,
+"m": [
+[
+3,
+1.31
+],
+[
+15,
+3.88
+]
+]
+},
+"Nhóm Minh thuê xe đi chơi hết một triệu hai, chia đều nhau trả. Minh rủ thêm hai bạn nữa. Mỗi người phải trả nhiều lên hay ít đi?": {
+"f": "toan/2dc6707062.mp3",
+"d": 7.47,
+"m": [
+[
+14,
+3.9
+],
+[
+20,
+5.75
+]
+]
+},
+"Học tiếp Bài toán có ẩn ở mẫu nhé em. Phần hai là những bài đi đường: tìm vận tốc của từng xe.": {
+"f": "toan/ccb7bc6ccc.mp3",
+"d": 5.66,
+"m": [
+[
+10,
+2.43
+]
+]
+},
+"Hai chú giao hoa cùng xuất phát, cùng đi một quãng đường. Một chú đi xe máy, một chú lái ô tô chạy nhanh hơn. Ai đi mất nhiều thời gian hơn?": {
+"f": "toan/6a455a599e.mp3",
+"d": 8.32,
+"m": [
+[
+12,
+3.44
+],
+[
+25,
+7.04
+]
+]
+},
+"Hôm nay học nốt phần ba của Bài toán có ẩn ở mẫu. Lần này là chuyện làm việc: mỗi ngày làm được bao nhiêu?": {
+"f": "toan/4c86c12d8b.mp3",
+"d": 6.1,
+"m": [
+[
+13,
+3.25
+]
+]
+},
+"Cô thợ may nhận may một trăm hai mươi chiếc túi vải, đã hẹn ngày giao. Mỗi ngày cô cố may thêm mười chiếc so với dự định. Túi xong sớm hay muộn?": {
+"f": "toan/8a6b27f127.mp3",
+"d": 7.88,
+"m": [
+[
+16,
+3.9
+],
+[
+28,
+6.92
+]
+]
+},
+"Chào em nhé! Mình sang bài Bất đẳng thức. Phần một có ba thứ: tối đa, ít nhất, và bắc cầu.": {
+"f": "toan/be4aedd096.mp3",
+"d": 5.11,
+"m": [
+[
+3,
+1.07
+],
+[
+9,
+2.68
+]
+]
+},
+"Bố chở Minh đi chơi, gặp biển tròn viền đỏ ghi số năm mươi: tốc độ tối đa. Bố chạy đúng năm mươi thì có phạm luật không nhỉ?": {
+"f": "toan/7b8c7acc5a.mp3",
+"d": 7.01,
+"m": [
+[
+18,
+5.08
+]
+]
+},
+"Em còn nhớ dấu lớn hơn, bé hơn chứ? Bài Bất đẳng thức, phần hai: cộng, nhân vào cả hai vế.": {
+"f": "toan/0a0a03bd90.mp3",
+"d": 4.88,
+"m": [
+[
+9,
+2.49
+]
+]
+},
+"Anh Nam mười lăm tuổi, em Hà mười một tuổi. Đố em: hai mươi năm nữa ai nhiều tuổi hơn? Còn năm năm trước thì sao?": {
+"f": "toan/c199b84807.mp3",
+"d": 6.49,
+"m": [
+[
+10,
+2.95
+],
+[
+20,
+5.27
+]
+]
+},
+"Phần ba của bài Bất đẳng thức rất đáng học: tìm số lớn nhất, số nhỏ nhất.": {
+"f": "toan/f937c1e62d.mp3",
+"d": 4.39,
+"m": []
+},
+"Bà có cuộn lưới dài hai mươi mét, muốn quây một vườn rau hình chữ nhật. Em đoán xem, quây thế nào thì vườn rộng nhất?": {
+"f": "toan/11213d2800.mp3",
+"d": 7.11,
+"m": [
+[
+16,
+4.54
+]
+]
+},
+"Hôm nay thầy dạy em bài Bất phương trình. Phần một: nghiệm là gì, và vẽ nghiệm lên trục số.": {
+"f": "toan/29e021ece8.mp3",
+"d": 4.81,
+"m": [
+[
+9,
+2.32
+]
+]
+},
+"Minh thích nhất trò tàu lượn. Ở cổng có kẻ vạch: phải cao từ một trăm bốn mươi xăng ti mét trở lên mới được chơi. Những ai được vào?": {
+"f": "toan/50ca28a9d6.mp3",
+"d": 7.48,
+"m": [
+[
+6,
+1.79
+],
+[
+26,
+6.61
+]
+]
+},
+"Cách giải thì quen lắm, nhưng có một cái bẫy phải tránh. Đó là phần hai của bài Bất phương trình.": {
+"f": "toan/48daef465c.mp3",
+"d": 4.99,
+"m": [
+[
+12,
+3.42
+]
+]
+},
+"Ở nước ta, xe đi bên phải đường. Sang nước Anh thì xe lại đi bên trái. Lái xe vẫn thế, chỉ khác đúng một chỗ, mà quên là nguy to!": {
+"f": "toan/08cf22f495.mp3",
+"d": 7.68,
+"m": [
+[
+8,
+2.0
+],
+[
+17,
+4.18
+]
+]
+},
+"Vào học nào em! Bài Bất phương trình tới phần ba rồi: khi có ngoặc, khi có mẫu số.": {
+"f": "toan/5ee9fcccf2.mp3",
+"d": 4.86,
+"m": [
+[
+4,
+1.5
+]
+]
+},
+"Bà đi chợ mua nửa cân đỗ với một phần năm cân tỏi. Cộng phân số thì ngại, bà đổi hết ra lạng: năm lạng với hai lạng. Nhẹ cả đầu!": {
+"f": "toan/577614feb1.mp3",
+"d": 7.97,
+"m": [
+[
+13,
+3.16
+],
+[
+28,
+7.27
+]
+]
+},
+"Chào em! Tên bài hôm nay là Bất phương trình đời thật. Đề ghi ít nhất, hay ghi không quá, thì mình viết dấu gì?": {
+"f": "toan/d08171f31f.mp3",
+"d": 6.15,
+"m": [
+[
+2,
+1.09
+],
+[
+12,
+3.25
+]
+]
+},
+"Con đò chở tối đa năm trăm cân. Chú lái đò nặng sáu mươi cân, còn lại là các bao thóc, mỗi bao năm mươi cân. Chở được mấy bao?": {
+"f": "toan/51231f4b38.mp3",
+"d": 7.24,
+"m": [
+[
+8,
+2.19
+],
+[
+26,
+6.45
+]
+]
+},
+"Gói nào lợi hơn, bao giờ thì đủ tiền? Phần hai của bài Bất phương trình đời thật sẽ trả lời em.": {
+"f": "toan/5401bd968a.mp3",
+"d": 5.11,
+"m": [
+[
+9,
+2.48
+]
+]
+},
+"Mẹ đang chọn gói cước điện thoại. Gói Một rẻ tiền tháng, gói Hai rẻ tiền phút. Bạn em bảo gói Một rẻ hơn. Có chắc không nhỉ?": {
+"f": "toan/fc9e7e825b.mp3",
+"d": 7.45,
+"m": [
+[
+7,
+1.98
+],
+[
+17,
+4.68
+],
+[
+24,
+6.69
+]
+]
+},
+"Chào em! Hôm nay thầy trò mình học bài Căn bậc hai, làm tròn số. Phần một: căn bậc hai của một số.": {
+"f": "toan/d388b88e8b.mp3",
+"d": 6.23,
+"m": [
+[
+2,
+1.11
+],
+[
+15,
+4.06
+]
+]
+},
+"Sân nhà Hà hình vuông, rộng bốn mươi chín mét vuông. Mẹ muốn căng dây đèn dọc một cạnh. Không cần thước, em có tính được cạnh sân không?": {
+"f": "toan/fc9d8b3a9b.mp3",
+"d": 7.89,
+"m": [
+[
+11,
+3.2
+],
+[
+19,
+5.45
+]
+]
+},
+"Có máy tính ở đó không em? Bài Căn bậc hai, làm tròn số, phần hai: bấm máy và làm tròn.": {
+"f": "toan/cdcd2d9645.mp3",
+"d": 5.23,
+"m": [
+[
+7,
+1.63
+]
+]
+},
+"Thầy chào em! Bài Căn bậc hai, làm tròn số còn phần ba: căn của một số bình phương, dễ mắc bẫy lắm đấy.": {
+"f": "toan/df06a00158.mp3",
+"d": 6.81,
+"m": [
+[
+3,
+1.21
+]
+]
+},
+"Hôm nay học bài Căn thức và điều kiện. Câu hỏi của phần một: căn thức xác định khi nào?": {
+"f": "toan/2adc6106dc.mp3",
+"d": 5.0,
+"m": [
+[
+9,
+2.35
+]
+]
+},
+"Đo vết phanh trên mặt đường khô, người ta đoán được xe chạy nhanh cỡ nào. Vết phanh mười tám mét thì xe chạy chừng sáu mươi ki lô mét một giờ.": {
+"f": "toan/d1334b81d2.mp3",
+"d": 7.82,
+"m": [
+[
+16,
+4.46
+]
+]
+},
+"Bình phương rồi lại lấy căn thì ra gì? Bài Căn thức và điều kiện, phần hai: căn của một biểu thức bình phương.": {
+"f": "toan/f5cc8cfc3b.mp3",
+"d": 5.86,
+"m": [
+[
+9,
+2.36
+]
+]
+},
+"Căn mà nằm ở dưới mẫu thì phải cẩn thận gấp đôi. Đó là phần ba của bài Căn thức và điều kiện.": {
+"f": "toan/a07aec5d45.mp3",
+"d": 4.7,
+"m": [
+[
+12,
+2.64
+]
+]
+},
+"Chào em! Bài hôm nay là Căn của tích, thương. Phần một: nhân hai căn, và tách căn của một tích.": {
+"f": "toan/4c1b20e0f7.mp3",
+"d": 5.76,
+"m": [
+[
+2,
+1.04
+],
+[
+10,
+2.97
+]
+]
+},
+"Nhân xong thì tới chia thôi em. Bài Căn của tích, thương, phần hai: chia hai căn, tách căn của thương.": {
+"f": "toan/03082c62d9.mp3",
+"d": 5.04,
+"m": [
+[
+7,
+1.8
+]
+]
+},
+"Em ngồi vào bàn nào! Hôm nay học bài Đưa ra, đưa vào dấu căn. Phần một: đưa thừa số ra ngoài.": {
+"f": "toan/5f4f420cac.mp3",
+"d": 5.4,
+"m": [
+[
+5,
+1.54
+],
+[
+15,
+3.94
+]
+]
+},
+"Chào em! Bài Đưa ra, đưa vào dấu căn, phần hai đi ngược lại: đưa số vào trong căn để so sánh.": {
+"f": "toan/5904f31838.mp3",
+"d": 5.79,
+"m": [
+[
+2,
+1.09
+]
+]
+},
+"Mình học nốt phần ba của bài Đưa ra, đưa vào dấu căn: cộng, trừ các căn với nhau.": {
+"f": "toan/6a86ba7c22.mp3",
+"d": 4.87,
+"m": []
+},
+"Thầy chào em! Tên bài hôm nay là Trục căn thức ở mẫu. Phần một dễ thôi: mẫu chỉ có một dấu căn.": {
+"f": "toan/d8f50ae9fb.mp3",
+"d": 6.07,
+"m": [
+[
+3,
+1.19
+],
+[
+13,
+3.57
+]
+]
+},
+"Bài Trục căn thức ở mẫu, phần hai, khó hơn một chút: mẫu là một tổng hay một hiệu có căn.": {
+"f": "toan/c62e1c3e61.mp3",
+"d": 4.87,
+"m": []
+},
+"Chào em! Hôm nay mình học bài Rút gọn biểu thức có căn. Phần một toàn số, chưa có chữ.": {
+"f": "toan/6b34db9692.mp3",
+"d": 5.22,
+"m": [
+[
+2,
+1.25
+],
+[
+13,
+3.65
+]
+]
+},
+"Muốn rút gọn thì phải tách được đã. Bài Rút gọn biểu thức có căn, phần hai: phân tích biểu thức có căn.": {
+"f": "toan/3de887c02b.mp3",
+"d": 5.42,
+"m": [
+[
+8,
+2.2
+]
+]
+},
+"Chào em nhé! Phần ba của bài Rút gọn biểu thức có căn: rút gọn biểu thức có chữ, dạng hay gặp trong đề thi.": {
+"f": "toan/f0135750e1.mp3",
+"d": 6.61,
+"m": [
+[
+3,
+1.31
+]
+]
+},
+"Học căn bậc hai rồi, hôm nay mình sang bài Căn bậc ba. Phần một: căn bậc ba của một số.": {
+"f": "toan/415a051d40.mp3",
+"d": 5.49,
+"m": [
+[
+13,
+3.2
+]
+]
+},
+"Phần hai của bài Căn bậc ba có hai việc: làm quen với căn thức bậc ba, và tập bấm máy.": {
+"f": "toan/71faefce35.mp3",
+"d": 4.64,
+"m": []
+},
+"Rút gọn xong rồi thì đề hỏi gì nữa? Hôm nay học bài Câu hỏi sau khi rút gọn. Phần một: tính giá trị, tìm x.": {
+"f": "toan/42b4693891.mp3",
+"d": 6.25,
+"m": [
+[
+9,
+2.4
+],
+[
+19,
+4.79
+]
+]
+},
+"Thầy trò mình học tiếp bài Câu hỏi sau khi rút gọn. Phần hai: tìm x để biểu thức lớn hơn, bé hơn một số.": {
+"f": "toan/1f8b35f66f.mp3",
+"d": 6.0,
+"m": [
+[
+12,
+2.66
+]
+]
+},
+"Còn một câu hỏi nữa hay ra trong đề. Bài Câu hỏi sau khi rút gọn, phần ba: tìm x để giá trị là số nguyên.": {
+"f": "toan/938f48f849.mp3",
+"d": 6.31,
+"m": [
+[
+9,
+2.25
+]
+]
+},
+"Chào em! Bài mới hôm nay là sin, cô sin, tang, cô tang. Trước hết phải nhận ra cạnh đối, cạnh kề, cạnh huyền.": {
+"f": "toan/804e6fa0e2.mp3",
+"d": 6.02,
+"m": [
+[
+2,
+0.92
+],
+[
+13,
+3.84
+]
+]
+},
+"Công viên có hai cái cầu trượt cao bằng nhau. Cái bên trái trượt êm ru, cái bên phải vèo một phát đã tới đất. Vì sao lại khác nhau thế nhỉ?": {
+"f": "toan/1a058e7e80.mp3",
+"d": 7.64,
+"m": [
+[
+10,
+2.44
+],
+[
+25,
+6.33
+]
+]
+},
+"Hôm nay em gặp đủ bốn cái tên: sin, cô sin, tang, cô tang. Phần hai: bốn tỉ số của một góc nhọn.": {
+"f": "toan/762cee9f6d.mp3",
+"d": 5.18,
+"m": [
+[
+14,
+3.34
+]
+]
+},
+"Thầy chào em! Phần ba của bài sin, cô sin, tang, cô tang: biết một tỉ số, tìm ra các tỉ số còn lại.": {
+"f": "toan/d8da2b4f83.mp3",
+"d": 5.35,
+"m": [
+[
+3,
+1.22
+]
+]
+},
+"Có mấy góc em sẽ gặp hoài. Bài Góc đặc biệt, góc phụ nhau, phần một: góc ba mươi, bốn mươi lăm, sáu mươi độ.": {
+"f": "toan/fcf4718d48.mp3",
+"d": 6.19,
+"m": [
+[
+7,
+1.99
+]
+]
+},
+"Chào em nhé! Bài Góc đặc biệt, góc phụ nhau, phần hai: hai góc cộng lại chín mươi độ thì có gì hay?": {
+"f": "toan/c9ed26afc1.mp3",
+"d": 5.7,
+"m": [
+[
+3,
+1.21
+]
+]
+},
+"Lấy máy tính ra em ơi! Phần ba của bài Góc đặc biệt, góc phụ nhau: bấm máy tìm tỉ số, tìm góc.": {
+"f": "toan/86eb01ad94.mp3",
+"d": 5.54,
+"m": [
+[
+6,
+1.56
+]
+]
+},
+"Chào em! Hôm nay học bài Tính cạnh khi biết góc. Phần một: đã biết cạnh huyền.": {
+"f": "toan/1a8fc25890.mp3",
+"d": 5.13,
+"m": [
+[
+2,
+1.01
+],
+[
+11,
+3.39
+]
+]
+},
+"Vẫn là bài Tính cạnh khi biết góc. Phần hai: lần này đề chỉ cho một cạnh góc vuông.": {
+"f": "toan/3e424cb5b6.mp3",
+"d": 4.54,
+"m": [
+[
+8,
+2.06
+]
+]
+},
+"Tỉ số thì có bốn, chọn cái nào cho trúng? Bài Tính cạnh khi biết góc, phần ba: tìm cạnh huyền, chọn đúng tỉ số.": {
+"f": "toan/952071750a.mp3",
+"d": 6.58,
+"m": [
+[
+10,
+2.5
+]
+]
+},
+"Thầy chào em! Hôm nay mình học bài Giải tam giác vuông. Phần một: chỉ biết một cạnh và một góc.": {
+"f": "toan/190e8d3394.mp3",
+"d": 5.37,
+"m": [
+[
+3,
+1.34
+],
+[
+12,
+3.61
+]
+]
+},
+"Mình học tiếp bài Giải tam giác vuông nhé. Phần hai: biết hai cạnh, tìm nốt mọi thứ.": {
+"f": "toan/86fb7f6c97.mp3",
+"d": 4.65,
+"m": [
+[
+9,
+2.15
+]
+]
+},
+"Tam giác không vuông thì làm sao? Phần ba của bài Giải tam giác vuông: kẻ thêm một đường cao.": {
+"f": "toan/286f00548f.mp3",
+"d": 5.31,
+"m": [
+[
+7,
+2.28
+]
+]
+},
+"Mình sang bài Đo chiều cao, khoảng cách. Phần một: đứng dưới đất nhìn lên, tính ra chiều cao.": {
+"f": "toan/5e60d2b2ab.mp3",
+"d": 4.91,
+"m": [
+[
+8,
+2.04
+]
+]
+},
+"Lần trước nhìn lên, lần này nhìn xuống. Phần hai của bài Đo chiều cao, khoảng cách: đứng trên cao mà đo.": {
+"f": "toan/634d5d410d.mp3",
+"d": 5.8,
+"m": [
+[
+8,
+2.53
+]
+]
+},
+"Chỗ nào không tới được thì đo kiểu gì? Phần ba của bài Đo chiều cao, khoảng cách sẽ chỉ cho em.": {
+"f": "toan/ef7ccc8b6e.mp3",
+"d": 5.43,
+"m": [
+[
+9,
+2.24
+]
+]
+},
+"Chào em! Mình mở đầu núi mới bằng bài Đường tròn và đối xứng. Phần một: điểm nằm trong, nằm trên hay nằm ngoài?": {
+"f": "toan/44ad192353.mp3",
+"d": 6.23,
+"m": [
+[
+14,
+3.64
+]
+]
+},
+"Bác Ba buộc chú bê vào cái cọc giữa bãi cỏ, sợi dây dài năm mét. Dây căng hết cỡ mà chú bê đi vòng quanh cọc, thì vết chân vẽ thành hình gì?": {
+"f": "toan/3651498b09.mp3",
+"d": 7.79,
+"m": [
+[
+16,
+4.0
+]
+]
+},
+"Phần hai của bài Đường tròn và đối xứng đây em: đường tròn đối xứng theo những kiểu nào?": {
+"f": "toan/fe15425717.mp3",
+"d": 4.24,
+"m": []
+},
+"Thầy có cái đĩa giấy tròn xoe mà không đánh dấu tâm. Không thước, không compa, chỉ có hai bàn tay. Làm sao tìm ra tâm của nó?": {
+"f": "toan/7402da59a4.mp3",
+"d": 8.18,
+"m": [
+[
+12,
+2.98
+],
+[
+21,
+6.68
+]
+]
+},
+"Thầy chào em! Bài hôm nay tên là Cùng nằm trên đường tròn. Phần một, em học cách chứng minh điều ấy.": {
+"f": "toan/c934f3ce18.mp3",
+"d": 5.02,
+"m": [
+[
+3,
+1.09
+],
+[
+13,
+3.36
+]
+]
+},
+"Bốn bạn thi ném vòng vào một cái cọc. Đứng thành hàng ngang thì bạn ở đầu hàng kêu: sao tớ xa thế! Phải đứng thế nào mới công bằng?": {
+"f": "toan/af1e0dd918.mp3",
+"d": 7.09,
+"m": [
+[
+9,
+2.22
+],
+[
+23,
+5.92
+]
+]
+},
+"Em học tiếp bài Cùng nằm trên đường tròn nhé. Phần hai: bốn điểm trên cùng một đường tròn.": {
+"f": "toan/9e1962d77c.mp3",
+"d": 5.03,
+"m": [
+[
+10,
+2.58
+]
+]
+},
+"Đặt quyển vở lên một cái mâm tròn. Có cái mâm nào mà cả bốn góc vở chạm vành cùng một lúc không? Em hình dung thử xem.": {
+"f": "toan/2ffc06fe59.mp3",
+"d": 6.79,
+"m": [
+[
+8,
+2.22
+],
+[
+23,
+5.67
+]
+]
+},
+"Chào em! Hôm nay học bài Dây và đường kính. Phần một, mình đem các dây của đường tròn ra so dài ngắn.": {
+"f": "toan/dab6df4fb2.mp3",
+"d": 5.7,
+"m": [
+[
+2,
+0.93
+],
+[
+10,
+3.13
+]
+]
+},
+"Công viên có cái bể bơi tròn. Nam muốn bơi thẳng một mạch từ mép này sang mép kia, càng dài càng tốt để còn khoe. Nam nên bơi đường nào?": {
+"f": "toan/ae3e145ada.mp3",
+"d": 7.67,
+"m": [
+[
+7,
+1.79
+],
+[
+26,
+6.6
+]
+]
+},
+"Bài Dây và đường kính còn một mẹo nữa em ạ. Phần hai: kẻ vuông góc từ tâm xuống dây.": {
+"f": "toan/f350f5310b.mp3",
+"d": 5.08,
+"m": [
+[
+11,
+2.69
+]
+]
+},
+"Một ống cống tròn nằm ngang, bán kính năm mươi xăng ti mét, có nước đọng ở đáy. Mặt nước rộng sáu mươi. Không thò thước xuống, làm sao biết nước sâu bao nhiêu?": {
+"f": "toan/088e5da5b7.mp3",
+"d": 9.25,
+"m": [
+[
+18,
+5.33
+],
+[
+23,
+7.02
+]
+]
+},
+"Hôm nay thầy dạy em bài Góc ở tâm, số đo cung. Phần một: góc ở tâm mở bao nhiêu, cung đo bấy nhiêu.": {
+"f": "toan/10c2e007eb.mp3",
+"d": 6.62,
+"m": [
+[
+12,
+3.3
+]
+]
+},
+"Một cái đu quay khổng lồ có tám cabin cách đều nhau. Từ cabin này lên tới chỗ cabin ngay trước nó, đu phải quay bao nhiêu độ?": {
+"f": "toan/49cb41c145.mp3",
+"d": 7.08,
+"m": [
+[
+12,
+3.2
+]
+]
+},
+"Các bạn ngồi thành vòng tròn quanh lửa trại, chuyền tay một cây đuốc. Từ Minh tới Nam hết tám mươi độ, từ Nam tới Hà thêm sáu mươi độ. Vậy từ Minh tới Hà?": {
+"f": "toan/fe06d5680a.mp3",
+"d": 8.84,
+"m": [
+[
+14,
+3.76
+],
+[
+30,
+7.88
+]
+]
+},
+"Biết dây rồi, có suy ra được cung không? Đó là phần ba của bài Góc ở tâm, số đo cung.": {
+"f": "toan/c043e0c884.mp3",
+"d": 5.85,
+"m": [
+[
+9,
+3.01
+]
+]
+},
+"Em vẽ bông hoa sáu cánh bằng compa bao giờ chưa? Giữ nguyên độ mở vừa vẽ đường tròn, bấm liên tiếp trên đó. Bấm đúng sáu lần thì về chỗ cũ, không thừa không thiếu.": {
+"f": "toan/8cdb86f166.mp3",
+"d": 9.28,
+"m": [
+[
+11,
+2.82
+],
+[
+24,
+6.67
+]
+]
+},
+"Chào em! Tên bài hôm nay là Cung, quạt, vành khuyên. Phần một: tính độ dài một cung tròn.": {
+"f": "toan/0dc4f2dbdd.mp3",
+"d": 5.52,
+"m": [
+[
+2,
+1.0
+],
+[
+11,
+3.94
+]
+]
+},
+"Trời mưa, cần gạt nước trên kính ô tô quét qua quét lại. Cần dài sáu mươi xăng ti mét, mỗi lượt quay một trăm hai mươi độ. Mỗi lượt, đầu cần đi được bao xa?": {
+"f": "toan/9e8b5035a3.mp3",
+"d": 9.41,
+"m": [
+[
+13,
+3.73
+],
+[
+28,
+7.81
+]
+]
+},
+"Vào bài nào em! Cung, quạt, vành khuyên, phần hai: diện tích hình quạt tròn.": {
+"f": "toan/68dd335d3a.mp3",
+"d": 3.59,
+"m": [
+[
+4,
+1.17
+]
+]
+},
+"Ông nội đặt một vòi tưới cây xoay qua xoay lại. Nước phun xa sáu mét, vòi xoay một góc một trăm hai mươi độ. Mảnh đất được tưới có hình gì, rộng bao nhiêu?": {
+"f": "toan/a9926d6039.mp3",
+"d": 8.91,
+"m": [
+[
+11,
+3.03
+],
+[
+25,
+6.89
+]
+]
+},
+"Thầy chào em! Phần cuối của bài Cung, quạt, vành khuyên: tính diện tích hình vành khuyên.": {
+"f": "toan/903960d26c.mp3",
+"d": 4.83,
+"m": [
+[
+3,
+1.11
+]
+]
+},
+"Hè này em có định đi bơi không? Nhìn cái phao từ trên xuống: một hình tròn to, ở giữa khoét một lỗ tròn. Phần phao còn lại rộng bao nhiêu nhỉ?": {
+"f": "toan/5ad19501a0.mp3",
+"d": 7.59,
+"m": [
+[
+8,
+1.91
+],
+[
+24,
+6.12
+]
+]
+},
+"Bài mới là Đường thẳng và đường tròn. Phần một, thầy trò mình xem hai hình ấy nằm với nhau ra sao.": {
+"f": "toan/6550ab0561.mp3",
+"d": 5.65,
+"m": [
+[
+8,
+2.24
+]
+]
+},
+"Chiều ở biển, mặt trời tròn xoe từ từ lặn xuống. Đường chân trời là một đường thẳng. Lúc lặn, đường thẳng ấy và mặt trời gặp nhau ở mấy điểm?": {
+"f": "toan/6184e071d9.mp3",
+"d": 8.21,
+"m": [
+[
+11,
+3.16
+],
+[
+18,
+5.14
+]
+]
+},
+"Quanh một hòn đảo có bãi đá ngầm hình tròn, bán kính mười ki lô mét. Tàu định chạy thẳng từ A tới B. Thuyền trưởng nhìn hải đồ rồi hỏi: có đâm vào đá không?": {
+"f": "toan/a35b52969a.mp3",
+"d": 8.6,
+"m": [
+[
+16,
+4.35
+],
+[
+24,
+6.36
+]
+]
+},
+"Hôm nay mình học bài Tiếp tuyến của đường tròn. Phần một: tiếp tuyến và bán kính có liên hệ gì với nhau?": {
+"f": "toan/845c47eaf0.mp3",
+"d": 5.33,
+"m": [
+[
+10,
+2.72
+]
+]
+},
+"Minh buộc hòn bi vào sợi dây rồi quay tít thành vòng tròn. Bất ngờ dây tuột khỏi hòn bi. Theo em, hòn bi văng đi theo hướng nào?": {
+"f": "toan/80a6661d9b.mp3",
+"d": 7.13,
+"m": [
+[
+13,
+3.01
+],
+[
+20,
+4.92
+]
+]
+},
+"Sao biết đường này là tiếp tuyến? Bài Tiếp tuyến của đường tròn, phần hai, dạy em cách nhận biết.": {
+"f": "toan/3f1e223a7a.mp3",
+"d": 5.1,
+"m": [
+[
+7,
+1.94
+]
+]
+},
+"Ông thợ mộc đặt thước vuông vào mép bàn tròn: một cạnh hướng về tâm, cạnh kia kẻ một đường. Đường ấy có đúng là tiếp tuyến của mép bàn không?": {
+"f": "toan/8d141c6fea.mp3",
+"d": 7.02,
+"m": [
+[
+20,
+4.9
+]
+]
+},
+"Chào em nhé! Phần ba của bài Tiếp tuyến của đường tròn: khi hai tiếp tuyến cắt nhau.": {
+"f": "toan/127833a779.mp3",
+"d": 4.5,
+"m": [
+[
+3,
+1.2
+]
+]
+},
+"Viên kem tròn nằm gọn trong ốc quế. Nhìn ngang, hai mép ốc quế là hai đường thẳng cùng chạm vào viên kem. Hai đoạn từ chóp ốc tới chỗ chạm có bằng nhau không?": {
+"f": "toan/75902cfbfd.mp3",
+"d": 8.81,
+"m": [
+[
+8,
+2.12
+],
+[
+23,
+6.61
+]
+]
+},
+"Chào em! Tên bài hôm nay ngắn gọn thôi: Hai đường tròn. Phần một: gọi tên từng vị trí của chúng.": {
+"f": "toan/c1876c6371.mp3",
+"d": 6.31,
+"m": [
+[
+2,
+1.07
+],
+[
+12,
+4.09
+]
+]
+},
+"Ngày có nhật thực, mặt trăng từ từ trôi qua che mặt trời. Em tưởng tượng hai hình tròn trượt lên nhau nhé. Chúng gặp nhau theo mấy kiểu?": {
+"f": "toan/5b847f3e00.mp3",
+"d": 7.56,
+"m": [
+[
+13,
+3.59
+],
+[
+23,
+6.29
+]
+]
+},
+"Học tiếp bài Hai đường tròn nào em. Phần hai có hai đường cần nhớ: đường nối tâm và dây chung.": {
+"f": "toan/952ba8f20d.mp3",
+"d": 4.89,
+"m": [
+[
+8,
+2.23
+]
+]
+},
+"Bác thợ máy chỉ cho Nam hai cái bánh răng tròn. Muốn hai bánh khớp răng để kéo nhau quay thì phải đặt hai trục cách nhau bao nhiêu?": {
+"f": "toan/099d4ced65.mp3",
+"d": 6.93,
+"m": [
+[
+11,
+2.9
+]
+]
+},
+"Thầy chào em! Hôm nay học bài Chứng minh với đường tròn. Luật đầu tiên: mỗi câu, một bằng chứng.": {
+"f": "toan/1cb3598f17.mp3",
+"d": 5.3,
+"m": [
+[
+3,
+1.14
+],
+[
+12,
+3.38
+]
+]
+},
+"Trận chung kết, trọng tài thổi còi, cả sân nhao nhao phản đối. Trọng tài chạy ra xem lại băng hình rồi mới quyết. Vì sao phải làm thế nhỉ?": {
+"f": "toan/aab01c15b8.mp3",
+"d": 8.54,
+"m": [
+[
+13,
+4.67
+],
+[
+24,
+7.3
+]
+]
+},
+"Em làm thám tử nhé! Bài Chứng minh với đường tròn, phần hai: đi tìm xem góc vuông từ đâu ra.": {
+"f": "toan/72e57eddf7.mp3",
+"d": 5.61,
+"m": [
+[
+5,
+1.71
+]
+]
+},
+"Hà lấy cái đĩa tròn, kẻ đường kính A B rồi chấm một điểm C bất kì trên mép. Đo góc A C B thì được chín mươi độ. Chấm chỗ khác, lại chín mươi! Trùng hợp chăng?": {
+"f": "toan/14b7210e52.mp3",
+"d": 8.77,
+"m": [
+[
+19,
+3.97
+],
+[
+29,
+6.25
+],
+[
+35,
+8.13
+]
+]
+},
+"Nam mua bộ lắp ráp rô bốt. Tờ hướng dẫn nhảy một phát từ bước hai sang bước bảy, thế là chịu, không lắp nổi. Bài chứng minh nhảy bước thì người đọc cũng khổ y như vậy.": {
+"f": "toan/6536dd4a72.mp3",
+"d": 9.37,
+"m": [
+[
+7,
+2.16
+],
+[
+25,
+6.84
+]
+]
+},
+"Chào em! Hôm nay mình học bài Hàm số y bằng a x bình phương. Phần một: bình phương trước, rồi mới nhân.": {
+"f": "toan/d83849c220.mp3",
+"d": 6.19,
+"m": [
+[
+2,
+1.06
+],
+[
+15,
+4.01
+]
+]
+},
+"Nam thả chiếc ô tô đồ chơi từ đỉnh dốc. Sau một giây, xe đi được hai đề xi mét. Em đoán xem, sau hai giây xe đi được bao nhiêu?": {
+"f": "toan/715b039664.mp3",
+"d": 8.6,
+"m": [
+[
+10,
+2.66
+],
+[
+20,
+5.9
+]
+]
+},
+"Bài Hàm số y bằng a x bình phương, phần hai: biết y thì tìm x, biết cả hai thì tìm được a.": {
+"f": "toan/0308d6e400.mp3",
+"d": 5.38,
+"m": []
+},
+"Vẫn chiếc xe của Nam, sau x giây đi được hai x bình phương. Con dốc dài năm mươi đề xi mét. Sau mấy giây xe tới chân dốc?": {
+"f": "toan/f0304a570e.mp3",
+"d": 7.65,
+"m": [
+[
+14,
+4.17
+],
+[
+22,
+6.19
+]
+]
+},
+"Hôm nay em được vẽ đấy! Bài Vẽ parabol, phần một: chấm vài điểm rồi nối thành đường cong.": {
+"f": "toan/64c01385ef.mp3",
+"d": 5.25,
+"m": [
+[
+6,
+1.8
+]
+]
+},
+"Tia nước ở vòi phun vọt lên rồi cong xuống. Dây cầu treo thì võng xuống rồi cong lên. Hai đường cong ấy là anh em ruột đấy, em có tin không?": {
+"f": "toan/438912a91b.mp3",
+"d": 8.17,
+"m": [
+[
+10,
+2.84
+],
+[
+19,
+5.21
+]
+]
+},
+"Học tiếp bài Vẽ parabol em nhé. Phần hai: cách kiểm tra một điểm có thuộc parabol hay không.": {
+"f": "toan/ee1053f1ce.mp3",
+"d": 5.81,
+"m": [
+[
+7,
+2.83
+]
+]
+},
+"Hà vừa vẽ xong một parabol thì đánh rơi một giọt mực xuống giấy. Em nhìn xem, giọt mực có rơi đúng lên parabol không?": {
+"f": "toan/0df66574a0.mp3",
+"d": 6.85,
+"m": [
+[
+14,
+3.65
+]
+]
+},
+"Thầy chào em! Phần ba của bài Vẽ parabol: đem parabol ra giải một bài toán ngoài đời.": {
+"f": "toan/daef8cf9ce.mp3",
+"d": 5.22,
+"m": [
+[
+3,
+1.13
+]
+]
+},
+"Cổng làng Nam hình parabol, rộng sáu mét, cao bốn mét rưỡi. Xe chở rơm rộng bốn mét, cao ba mét, đi đúng giữa cổng. Có lọt không?": {
+"f": "toan/1dae9c4ef2.mp3",
+"d": 7.1,
+"m": [
+[
+12,
+2.43
+]
+]
+},
+"Chào em! Tên bài hôm nay là Phương trình bậc hai dễ. Phần một: nhận mặt ba số a, b, c.": {
+"f": "toan/0070fabac2.mp3",
+"d": 5.19,
+"m": [
+[
+2,
+1.08
+],
+[
+12,
+3.18
+]
+]
+},
+"Bức ảnh rộng mười, dài mười lăm xăng-ti-mét. Hà dán nó lên tấm bìa, chừa viền đều bốn phía. Cả tấm bìa rộng ba trăm xăng-ti-mét vuông. Viền rộng mấy?": {
+"f": "toan/7f36d8cccb.mp3",
+"d": 8.49,
+"m": [
+[
+8,
+2.54
+],
+[
+19,
+5.37
+],
+[
+27,
+7.74
+]
+]
+},
+"Có những phương trình trông thiếu mà lại dễ. Bài Phương trình bậc hai dễ, phần hai: vắng b, hoặc vắng c.": {
+"f": "toan/9a399ab317.mp3",
+"d": 5.63,
+"m": [
+[
+9,
+2.23
+]
+]
+},
+"Hà dán ba miếng dán hình vuông bằng nhau, phủ vừa kín một ô có diện tích bảy mươi lăm xăng-ti-mét vuông. Mỗi miếng có cạnh dài bao nhiêu?": {
+"f": "toan/27c8ff2b3d.mp3",
+"d": 7.04,
+"m": [
+[
+22,
+5.72
+]
+]
+},
+"Mình học nốt bài Phương trình bậc hai dễ, em nhé. Phần ba: ghép thêm cho đủ một hình vuông.": {
+"f": "toan/c5169d4221.mp3",
+"d": 4.33,
+"m": [
+[
+11,
+2.52
+]
+]
+},
+"Hà có một miếng bìa vuông cạnh x, và một dải bìa dài x, rộng sáu. Bạn muốn ghép thành một hình vuông to hơn. Em nghĩ nên cắt dải bìa thế nào?": {
+"f": "toan/d52e2fb522.mp3",
+"d": 7.83,
+"m": [
+[
+16,
+4.03
+],
+[
+25,
+6.38
+]
+]
+},
+"Chào em nhé! Bài này quan trọng lắm: Công thức nghiệm. Phần một, em làm quen với đen ta.": {
+"f": "toan/d240a9aa7e.mp3",
+"d": 5.09,
+"m": [
+[
+3,
+1.01
+],
+[
+11,
+3.09
+]
+]
+},
+"Còn nhớ tấm bìa viền ảnh của Hà không? Phương trình ấy mình để dành, vì chưa có chìa khoá. Hôm nay thầy đưa em một chìa mở được mọi ổ.": {
+"f": "toan/ea38d3728b.mp3",
+"d": 7.24,
+"m": [
+[
+9,
+2.08
+],
+[
+20,
+5.27
+]
+]
+},
+"Học tiếp bài Công thức nghiệm nào em. Phần hai có một bạn mới, giúp em đỡ phải tính số to: đen ta phẩy.": {
+"f": "toan/51c3b74b15.mp3",
+"d": 6.05,
+"m": [
+[
+8,
+2.02
+]
+]
+},
+"Va li thì bé, áo thì to. Gấp đôi chiếc áo lại là vừa khít. Phương trình có số b chẵn cũng làm gọn được: chỉ lấy một nửa số b, tính nhẹ hẳn đi.": {
+"f": "toan/f8798d6616.mp3",
+"d": 8.82,
+"m": [
+[
+7,
+1.94
+],
+[
+15,
+4.06
+]
+]
+},
+"Em còn nhớ parabol chứ? Bài Công thức nghiệm, phần ba: parabol gặp đường thẳng ở đâu?": {
+"f": "toan/40b25ab4f2.mp3",
+"d": 5.08,
+"m": [
+[
+5,
+1.91
+]
+]
+},
+"Con sông uốn cong hình parabol, con đường thì thẳng tắp chạy qua. Theo em, phải xây mấy cây cầu?": {
+"f": "toan/879bcf2c5e.mp3",
+"d": 5.11,
+"m": [
+[
+13,
+3.73
+]
+]
+},
+"Thầy chào em! Bài hôm nay là Định lí Vi ét, nhẩm nghiệm. Phần một: tổng và tích của hai nghiệm.": {
+"f": "toan/f957f29996.mp3",
+"d": 5.17,
+"m": [
+[
+3,
+1.32
+],
+[
+13,
+3.68
+]
+]
+},
+"Thầy úp hai lá bài. Thầy chỉ mách: cộng lại được bảy, nhân lại được mười hai. Em đoán được hai lá ấy là mấy không?": {
+"f": "toan/0bfda4128f.mp3",
+"d": 6.51,
+"m": [
+[
+5,
+1.54
+],
+[
+17,
+4.88
+]
+]
+},
+"Có những phương trình khỏi cần tính đen ta. Đó là phần hai của bài Định lí Vi ét, nhẩm nghiệm.": {
+"f": "toan/21e9be7343.mp3",
+"d": 4.53,
+"m": [
+[
+9,
+2.35
+]
+]
+},
+"Bạn Minh nhìn phương trình này đúng một giây rồi đọc luôn hai nghiệm, không cần giấy bút. Bạn ấy có phép thuật gì vậy?": {
+"f": "toan/dc2dbfba83.mp3",
+"d": 5.82,
+"m": [
+[
+18,
+4.49
+]
+]
+},
+"Chào em! Hôm nay học bài Biểu thức của hai nghiệm. Hay nhất là chỗ này: tính được mà không cần giải.": {
+"f": "toan/6d39d023a8.mp3",
+"d": 5.34,
+"m": [
+[
+2,
+1.08
+],
+[
+11,
+3.03
+]
+]
+},
+"Có hai hộp quà dán kín. Muốn biết cả hai nặng bao nhiêu, em có phải mở từng hộp ra cân không?": {
+"f": "toan/342c24178e.mp3",
+"d": 5.14,
+"m": [
+[
+6,
+1.9
+]
+]
+},
+"Bài Biểu thức của hai nghiệm, phần hai, em nhé. Biết tổng, biết tích, mình tìm ra hai số.": {
+"f": "toan/1ae8c474a3.mp3",
+"d": 4.85,
+"m": [
+[
+10,
+3.04
+]
+]
+},
+"Chú Tư kể: tấm bạt nhà chú hình chữ nhật, chu vi hai mươi sáu mét, diện tích bốn mươi mét vuông. Vậy dài mấy, rộng mấy?": {
+"f": "toan/c205808d7c.mp3",
+"d": 7.19,
+"m": [
+[
+22,
+5.47
+]
+]
+},
+"Chào em nhé! Phần cuối của bài Biểu thức của hai nghiệm là dạng rất hay gặp khi đi thi: phương trình có chữ m.": {
+"f": "toan/fc0eadbf0f.mp3",
+"d": 6.72,
+"m": [
+[
+3,
+1.28
+]
+]
+},
+"Chiếc quạt có cái nút vặn, vặn tới đâu gió đổi tới đó. Phương trình này cũng có một cái nút vặn, là chữ m.": {
+"f": "toan/fda9f8d5bf.mp3",
+"d": 5.66,
+"m": [
+[
+13,
+3.03
+]
+]
+},
+"Lập phương trình bậc hai để làm gì? Bài Hình học, tìm số, lớn nhất sẽ cho em thấy. Phần một: bài toán về hình.": {
+"f": "toan/b1ce46ef57.mp3",
+"d": 6.53,
+"m": [
+[
+8,
+1.97
+],
+[
+19,
+4.74
+]
+]
+},
+"Bác Hải có tấm tôn dài ba mươi, rộng hai mươi xăng ti mét. Bác cắt bỏ bốn ô vuông ở bốn góc, rồi gập bốn mép lên thành cái khay.": {
+"f": "toan/d46a3cfc67.mp3",
+"d": 7.66,
+"m": [
+[
+14,
+3.82
+]
+]
+},
+"Có con số đang trốn, em đi tìm nhé. Bài Hình học, tìm số, lớn nhất, phần hai: bài toán tìm số.": {
+"f": "toan/407765126b.mp3",
+"d": 5.23,
+"m": [
+[
+9,
+2.28
+]
+]
+},
+"Nhà Nam và nhà Hà ở sát vách, bên dãy số chẵn. Đem hai số nhà nhân với nhau được một trăm sáu mươi tám. Hai nhà số mấy?": {
+"f": "toan/3380668922.mp3",
+"d": 6.83,
+"m": [
+[
+12,
+2.86
+],
+[
+25,
+5.93
+]
+]
+},
+"Hôm nay em làm chủ quán nhé! Bài Hình học, tìm số, lớn nhất, phần ba: bán giá nào thì lãi nhất?": {
+"f": "toan/e1bfac2e23.mp3",
+"d": 6.2,
+"m": [
+[
+7,
+1.79
+]
+]
+},
+"Cô Tư bán bánh rán, mỗi cái lãi hai nghìn, ngày bán tám mươi cái. Tăng giá thì lãi hơn, nhưng khách lại bớt. Cô nên làm sao?": {
+"f": "toan/44d17d9d4e.mp3",
+"d": 6.52,
+"m": [
+[
+15,
+3.45
+],
+[
+24,
+5.71
+]
+]
+},
+"Thầy trò mình sang Bài toán phần trăm, lãi. Phần một: một thứ tăng hai lần liên tiếp thì tính sao?": {
+"f": "toan/91e9b0448b.mp3",
+"d": 6.18,
+"m": [
+[
+9,
+2.9
+]
+]
+},
+"Đàn vịt nhà ông Sáu có năm trăm con. Hai năm sau đông lên thành sáu trăm linh năm con. Năm nào cũng tăng cùng một phần trăm.": {
+"f": "toan/d81f69428b.mp3",
+"d": 7.08,
+"m": [
+[
+9,
+2.46
+],
+[
+20,
+5.45
+]
+]
+},
+"Đồ dùng thì mất giá, tiền gửi thì sinh lãi. Phần hai của Bài toán phần trăm, lãi nói về hai chuyện ấy.": {
+"f": "toan/051ec74afe.mp3",
+"d": 6.22,
+"m": [
+[
+10,
+3.08
+]
+]
+},
+"Chị Lan mua điện thoại năm triệu đồng. Mỗi năm máy mất giá cùng một phần trăm, hai năm sau chỉ còn ba triệu hai. Mỗi năm mất mấy phần trăm?": {
+"f": "toan/43b923a3c2.mp3",
+"d": 7.82,
+"m": [
+[
+8,
+2.1
+],
+[
+25,
+6.59
+]
+]
+},
+"Bài mới tên là Chuyển động, năng suất. Phần một: một xe chạy nhanh, một xe chạy chậm.": {
+"f": "toan/7b4dd5e478.mp3",
+"d": 5.3,
+"m": [
+[
+8,
+2.22
+]
+]
+},
+"Hai xe khách cùng chạy tuyến một trăm năm mươi cây số. Xe nhanh mỗi giờ đi hơn mười cây, nên tới sớm hơn ba mươi phút. Mỗi xe chạy nhanh bao nhiêu?": {
+"f": "toan/0a9504c2a2.mp3",
+"d": 8.34,
+"m": [
+[
+12,
+2.83
+],
+[
+27,
+7.06
+]
+]
+},
+"Bài cuối của núi này rồi em ơi! Chuyển động, năng suất, phần hai: làm nhanh hơn, và làm chung.": {
+"f": "toan/48a0706fc6.mp3",
+"d": 5.42,
+"m": [
+[
+8,
+2.15
+]
+]
+},
+"Tổ của Minh phải trồng hai trăm bốn mươi cây. Mỗi giờ các bạn trồng hơn dự định mười cây, nên xong sớm hai giờ. Dự định mỗi giờ trồng mấy cây?": {
+"f": "toan/f3186705e2.mp3",
+"d": 8.22,
+"m": [
+[
+10,
+2.36
+],
+[
+25,
+6.84
+]
+]
+},
+"Chào em! Hôm nay học bài Bảng, biểu đồ tần số. Phần một hỏi rất đơn giản: mỗi giá trị gặp mấy lần?": {
+"f": "toan/acdcfc44ff.mp3",
+"d": 5.7,
+"m": [
+[
+11,
+3.46
+]
+]
+},
+"Cả mùa giải, đội bóng của Nam đá hai mươi trận. Trận nào Nam cũng ghi lại số bàn thắng của đội mình. Nhìn dãy số này mà hoa cả mắt!": {
+"f": "toan/de1e6fc7e4.mp3",
+"d": 7.5,
+"m": [
+[
+11,
+3.09
+],
+[
+23,
+5.95
+]
+]
+},
+"Cầm bút chì lên nào em! Bài Bảng, biểu đồ tần số, phần hai: vẽ và đọc biểu đồ tần số.": {
+"f": "toan/bd91d7cab8.mp3",
+"d": 5.33,
+"m": [
+[
+6,
+1.76
+]
+]
+},
+"Sắp hội thao, lớp Hà đặt giày cho cả lớp. Hà hỏi cỡ giày từng bạn, rồi lập bảng tần số gửi cho cửa hàng.": {
+"f": "toan/dc55b787c7.mp3",
+"d": 6.63,
+"m": [
+[
+10,
+3.14
+]
+]
+},
+"Bài mới là Tần số tương đối. Phần một dạy em một việc: so sánh sao cho công bằng.": {
+"f": "toan/ecc6b8c07b.mp3",
+"d": 4.78,
+"m": [
+[
+7,
+2.0
+]
+]
+},
+"Trường định mở câu lạc bộ bóng rổ, chọn lớp nào mê môn này hơn để tập thử. Lớp A có mười bốn bạn thích, lớp B có mười hai bạn.": {
+"f": "toan/fe47eb7cd7.mp3",
+"d": 7.5,
+"m": [
+[
+18,
+4.54
+]
+]
+},
+"Thầy chào em! Bài Tần số tương đối, phần hai: làm tròn cho khéo, và tính ngược lại.": {
+"f": "toan/61d48dcfa6.mp3",
+"d": 5.14,
+"m": [
+[
+3,
+1.33
+]
+]
+},
+"Bác nấu bếp căng tin hỏi ba mươi bạn: trưa mai muốn ăn món gì? Bác cần tỉ lệ từng món để đi chợ cho khéo.": {
+"f": "toan/991c26e9b5.mp3",
+"d": 6.18,
+"m": [
+[
+15,
+4.0
+]
+]
+},
+"Học nốt bài Tần số tương đối em nhé. Phần ba: vẽ nó thành biểu đồ.": {
+"f": "toan/ece44d2a18.mp3",
+"d": 4.36,
+"m": [
+[
+9,
+2.4
+]
+]
+},
+"Giờ ra chơi, Hà đi hỏi bốn mươi bạn trong khối đang thích làm gì nhất. Hà muốn dán kết quả lên bảng tin cho thật bắt mắt.": {
+"f": "toan/b486f5da1e.mp3",
+"d": 7.04,
+"m": [
+[
+16,
+4.8
+]
+]
+},
+"Bài hôm nay tên là Bảng ghép nhóm. Trước hết em tập một việc: số này vào nhóm nào?": {
+"f": "toan/3b2e1ef46a.mp3",
+"d": 4.89,
+"m": [
+[
+8,
+2.15
+]
+]
+},
+"Hà hỏi hai mươi tư bạn trong lớp: đêm qua ngủ được mấy tiếng? Mỗi bạn một con số, có cả số lẻ sau dấu phẩy.": {
+"f": "toan/72fec13c38.mp3",
+"d": 6.58,
+"m": [
+[
+14,
+3.68
+]
+]
+},
+"Thầy giao việc cho em đây. Phần hai của bài Bảng ghép nhóm: em tự lập lấy một bảng.": {
+"f": "toan/76c95e9531.mp3",
+"d": 4.81,
+"m": [
+[
+6,
+1.91
+]
+]
+},
+"Thầy thể dục bấm giờ hai mươi bạn chạy một vòng sân. Thầy muốn biết lớp mình chạy nhanh chậm ra sao, mà nhìn đống số này thì chịu.": {
+"f": "toan/de0cd41ca2.mp3",
+"d": 6.76,
+"m": [
+[
+12,
+2.89
+]
+]
+},
+"Bài mới tên là Biểu đồ ghép nhóm. Phần một: có bảng ghép nhóm rồi, mình dựng nó thành các cột.": {
+"f": "toan/00b73efa01.mp3",
+"d": 5.54,
+"m": [
+[
+8,
+2.01
+]
+]
+},
+"Trường vừa đo chiều cao hai trăm bạn trong khối. Cô y tế có bảng này rồi, giờ cô muốn vẽ ra để dán ở phòng khám.": {
+"f": "toan/14825bbbad.mp3",
+"d": 6.57,
+"m": [
+[
+10,
+2.71
+]
+]
+},
+"Học tiếp bài Biểu đồ ghép nhóm nào em. Phần hai: không dùng cột nữa, mình chấm điểm rồi nối lại.": {
+"f": "toan/e0a77e7426.mp3",
+"d": 5.39,
+"m": [
+[
+9,
+2.33
+]
+]
+},
+"Hội thao có bốn mươi bạn thi nhảy xa. Thầy ghi lại quãng nhảy theo nhóm, rồi muốn vẽ thành đường gấp khúc xem nó lên xuống ra sao.": {
+"f": "toan/6dfd59a3cb.mp3",
+"d": 6.62,
+"m": [
+[
+9,
+2.36
+]
+]
+},
+"Hôm nay mình học bài Phép thử và không gian mẫu. Tên thì dài, việc thì dễ: kể hết mọi kết quả.": {
+"f": "toan/2e92c8a420.mp3",
+"d": 5.59,
+"m": [
+[
+11,
+2.7
+]
+]
+},
+"Lớp có sáu tổ, tổ nào cũng muốn diễn văn nghệ trước. Cô bỏ sáu tấm thẻ vào hộp, nhắm mắt rút một thẻ, trúng số nào thì tổ ấy lên đầu tiên.": {
+"f": "toan/3fba60a15e.mp3",
+"d": 8.29,
+"m": [
+[
+12,
+3.51
+]
+]
+},
+"Mình học tiếp bài Phép thử và không gian mẫu. Phần hai: có hai bước thì viết thành từng cặp.": {
+"f": "toan/a16f0c88ab.mp3",
+"d": 4.44,
+"m": [
+[
+10,
+2.49
+]
+]
+},
+"Quán cơm có trò vui: nhắm mắt bốc một phiếu món chính, rồi bốc một phiếu đồ uống. Trúng gì ăn nấy, không được đổi!": {
+"f": "toan/d55b7f810a.mp3",
+"d": 6.53,
+"m": [
+[
+18,
+5.11
+]
+]
+},
+"Chào em! Bài hôm nay là Xác suất của biến cố. Một chuyện có khả năng xảy ra bao nhiêu, mình tính được đấy.": {
+"f": "toan/b4f606fab0.mp3",
+"d": 5.6,
+"m": [
+[
+11,
+2.94
+]
+]
+},
+"Lớp chơi lô tô. Lồng quay có hai mươi quả cầu đánh số từ một đến hai mươi. Quả rơi ra có số chia hết cho năm thì bàn mình thắng.": {
+"f": "toan/1e5fcf93e9.mp3",
+"d": 7.0,
+"m": [
+[
+4,
+1.39
+],
+[
+18,
+4.8
+]
+]
+},
+"Tính đúng rồi còn phải viết cho đủ điểm. Bài Xác suất của biến cố, phần hai: trình bày bài xác suất.": {
+"f": "toan/2c57c32bfa.mp3",
+"d": 4.99,
+"m": [
+[
+9,
+2.28
+]
+]
+},
+"Minh, Nam, Hà đứng thành hàng ngang chụp ảnh, ai đứng đâu là ngẫu nhiên. Hà thích đứng giữa nhất. Hà có dễ được toại nguyện không?": {
+"f": "toan/d2b70081d7.mp3",
+"d": 7.56,
+"m": [
+[
+15,
+4.57
+],
+[
+20,
+6.24
+]
+]
+},
+"Chào em nhé! Bài hôm nay có tên Phép thử có hai bước. Phần một: gieo hai con xúc xắc.": {
+"f": "toan/63f9bb6a7a.mp3",
+"d": 5.42,
+"m": [
+[
+3,
+1.17
+],
+[
+13,
+3.53
+]
+]
+},
+"Chơi cờ tỉ phú, mỗi lượt gieo hai con xúc xắc rồi cộng số chấm. Em cần đúng bảy bước để tới ô quà. Hay là mình cần mười hai bước thì dễ hơn?": {
+"f": "toan/1f55be06ba.mp3",
+"d": 8.5,
+"m": [
+[
+15,
+4.31
+],
+[
+24,
+6.63
+]
+]
+},
+"Vẽ cây trong giờ Toán, nghe lạ không em? Bài Phép thử có hai bước, phần hai: vẽ cây để đếm cho đủ.": {
+"f": "toan/068eb36692.mp3",
+"d": 5.94,
+"m": [
+[
+9,
+2.51
+]
+]
+},
+"Khu phố mở hội thi cho các nhà có đúng hai con. Người ta chọn ngẫu nhiên một nhà. Nhà ấy có đủ cả trai lẫn gái không nhỉ?": {
+"f": "toan/43969ac84c.mp3",
+"d": 6.65,
+"m": [
+[
+12,
+2.87
+],
+[
+19,
+4.71
+]
+]
+},
+"Học nốt bài Phép thử có hai bước nào em. Phần ba: rút xong, có trả lại hay không?": {
+"f": "toan/476c5a360f.mp3",
+"d": 4.81,
+"m": [
+[
+10,
+2.37
+]
+]
+},
+"Cô bỏ bốn phiếu tên vào hộp, rút hai lần để chọn người trực nhật. Phiếu đầu lau bảng, phiếu sau quét lớp. Hồi hộp quá, đừng trúng tên mình!": {
+"f": "toan/8acc7cba75.mp3",
+"d": 7.77,
+"m": [
+[
+15,
+3.96
+],
+[
+23,
+6.16
+]
+]
+},
+"Chào em! Hôm nay thầy trò mình học bài Góc nội tiếp. Phần một: đem góc ấy so với cung nằm lọt bên trong nó.": {
+"f": "toan/c68401ecc1.mp3",
+"d": 6.66,
+"m": [
+[
+2,
+1.16
+],
+[
+12,
+3.58
+]
+]
+},
+"Đêm nhạc trên sân khấu tròn. Hai chú quay phim cùng quay một đoạn khán giả: một chú đứng đúng giữa sân khấu, chú kia đứng sát mép.": {
+"f": "toan/938a23e499.mp3",
+"d": 7.17,
+"m": [
+[
+6,
+1.73
+]
+]
+},
+"Biết là một nửa rồi, nhưng vì sao lại đúng một nửa? Đó là phần hai của bài Góc nội tiếp.": {
+"f": "toan/b15b2f3890.mp3",
+"d": 4.98,
+"m": [
+[
+12,
+3.22
+]
+]
+},
+"Phòng trưng bày của bảo tàng hình tròn. Bác bảo vệ gắn máy quay ở ngay mép tường, mỗi máy nhìn rộng sáu mươi độ. Muốn thấy hết mép tường thì cần mấy máy?": {
+"f": "toan/f69dce3482.mp3",
+"d": 8.22,
+"m": [
+[
+8,
+2.18
+],
+[
+25,
+6.55
+]
+]
+},
+"Thầy chào em! Phần ba của bài Góc nội tiếp: đi tìm góc vuông trên cái nắp vung.": {
+"f": "toan/19e650c970.mp3",
+"d": 4.72,
+"m": [
+[
+3,
+1.24
+]
+]
+},
+"Cái nắp vung nhà Hà rơi mất núm. Bố muốn bắt núm mới vào đúng chính giữa, mà trong tay chỉ có tờ bìa với cây bút. Tìm tâm bằng cách nào đây?": {
+"f": "toan/c8778963c9.mp3",
+"d": 7.79,
+"m": [
+[
+8,
+2.15
+],
+[
+27,
+6.58
+]
+]
+},
+"Chào em! Tên bài hôm nay là Góc bằng nhau nhờ cung. Phần một: những góc cùng chắn một cung thì thế nào?": {
+"f": "toan/b1b19fc9a4.mp3",
+"d": 5.68,
+"m": [
+[
+2,
+1.21
+],
+[
+12,
+3.52
+]
+]
+},
+"Đêm múa rối nước, ghế xếp thành một vòng cung. Nam ngồi ghế M, Hà ngồi ghế N. Nam bảo: chỗ tớ thấy sân khấu rộng hơn. Có đúng không nhỉ?": {
+"f": "toan/73907692df.mp3",
+"d": 8.72,
+"m": [
+[
+10,
+2.98
+],
+[
+18,
+5.44
+],
+[
+27,
+7.91
+]
+]
+},
+"Nhìn hình nhé em! Bài Góc bằng nhau nhờ cung, phần hai: khi hai dây cắt nhau.": {
+"f": "toan/dd66f94ebb.mp3",
+"d": 4.32,
+"m": [
+[
+4,
+1.18
+]
+]
+},
+"Mẹ Lan làm vòng tròn treo cửa đón năm mới, căng hai sợi dây đèn bắt chéo nhau tại I. Biết ba đoạn, liệu có tính được đoạn thứ tư mà không cần thước?": {
+"f": "toan/a64030e987.mp3",
+"d": 7.75,
+"m": [
+[
+20,
+4.88
+]
+]
+},
+"Hôm nay học nốt phần ba của bài Góc bằng nhau nhờ cung: tìm đôi góc, rồi viết chứng minh.": {
+"f": "toan/809880d79e.mp3",
+"d": 4.49,
+"m": []
+},
+"Rửa bát xong, Lan phải so đũa: cả rổ đũa lẫn lộn, tìm từng đôi bằng nhau. Bài chứng minh với đường tròn cũng là chuyện so đũa, chỉ khác là so góc.": {
+"f": "toan/5dea65d948.mp3",
+"d": 8.78,
+"m": [
+[
+17,
+5.25
+]
+]
+},
+"Lấy com pa ra nào em! Bài Đường tròn ngoại tiếp, phần một: qua ba đỉnh, có đúng một đường tròn.": {
+"f": "toan/eeace7551a.mp3",
+"d": 5.18,
+"m": [
+[
+6,
+1.7
+]
+]
+},
+"Nhà khảo cổ đào được một mảnh đĩa sứ cổ. Chỉ còn một khúc mép cong thôi, vậy mà bác ấy vẽ lại được trọn cả cái đĩa. Làm thế nào nhỉ?": {
+"f": "toan/037e79bc2f.mp3",
+"d": 7.87,
+"m": [
+[
+10,
+2.55
+],
+[
+28,
+7.13
+]
+]
+},
+"Đội văn nghệ có cái kẻng hình tam giác đều, mỗi cạnh mười tám xăng ti mét. Minh muốn đặt nó vừa khít vào một cái hộp tròn. Đáy hộp phải có bán kính bao nhiêu?": {
+"f": "toan/e1bc8c3730.mp3",
+"d": 8.86,
+"m": [
+[
+17,
+4.57
+],
+[
+28,
+7.36
+]
+]
+},
+"Hôm trước đường tròn ôm bên ngoài, hôm nay nằm gọn bên trong. Bài Đường tròn nội tiếp, phần một.": {
+"f": "toan/16b1d98ffc.mp3",
+"d": 5.08,
+"m": [
+[
+13,
+3.54
+]
+]
+},
+"Cô thợ da còn thừa một miếng da hình tam giác. Cô muốn cắt từ đó một cái huy hiệu tròn to nhất có thể. Phải đặt compa vào đúng chỗ nào?": {
+"f": "toan/370457996b.mp3",
+"d": 7.67,
+"m": [
+[
+11,
+2.78
+],
+[
+25,
+6.07
+]
+]
+},
+"Phần hai của bài Đường tròn nội tiếp đây em: tìm bán kính nhờ diện tích tam giác.": {
+"f": "toan/b62c5d25ea.mp3",
+"d": 4.1,
+"m": []
+},
+"Đầu hồi nhà ông Nam là hình tam giác, ba cạnh năm mét, năm mét và sáu mét. Ông muốn sơn một hình tròn to nhất để trang trí. Bán kính hình tròn bằng bao nhiêu?": {
+"f": "toan/8158b27c25.mp3",
+"d": 9.7,
+"m": [
+[
+18,
+5.12
+],
+[
+29,
+7.65
+]
+]
+},
+"Chào em! Mình tới bài Tứ giác nội tiếp rồi. Phần một: bốn góc của nó có một điều rất hay.": {
+"f": "toan/1051978b0a.mp3",
+"d": 5.96,
+"m": [
+[
+2,
+1.02
+],
+[
+10,
+3.26
+]
+]
+},
+"Hà có tấm bảng gỗ tròn, đóng bốn cái đinh sát mép rồi mắc một vòng chun qua cả bốn. Hà dời đinh chỗ khác, hình đổi, vậy mà có một điều không đổi. Điều gì nhỉ?": {
+"f": "toan/0e6de13d5b.mp3",
+"d": 9.95,
+"m": [
+[
+20,
+5.46
+],
+[
+34,
+9.27
+]
+]
+},
+"Bài Tứ giác nội tiếp, phần hai, em nhé. Biết vài góc, mình lần ra góc còn thiếu.": {
+"f": "toan/4dfe2378af.mp3",
+"d": 4.32,
+"m": [
+[
+9,
+2.41
+]
+]
+},
+"Minh làm đổ trà lên trang vở, một vệt loang che mất đúng một góc của hình vẽ. Đề bài lại hỏi góc ấy! Minh có tính ra được không?": {
+"f": "toan/c9bb34d18d.mp3",
+"d": 7.33,
+"m": [
+[
+18,
+4.62
+],
+[
+24,
+6.19
+]
+]
+},
+"Có hai hình em quen từ hồi lớp sáu: chữ nhật và vuông. Phần ba của bài Tứ giác nội tiếp nói về chúng.": {
+"f": "toan/ed7aa41d81.mp3",
+"d": 5.83,
+"m": [
+[
+13,
+3.53
+]
+]
+},
+"Bác thợ mộc có khúc gỗ tròn, mặt cắt có đường kính bốn mươi xăng ti mét. Bác muốn xẻ ra một thanh có mặt cắt hình vuông to nhất. Mỗi cạnh dài bao nhiêu?": {
+"f": "toan/3c7cb7e836.mp3",
+"d": 9.2,
+"m": [
+[
+17,
+4.7
+],
+[
+30,
+8.06
+]
+]
+},
+"Muốn nói bốn điểm cùng nằm trên một đường tròn thì phải chứng minh. Bài Chứng minh nội tiếp, phần một: bốn đỉnh cách đều một điểm.": {
+"f": "toan/fecf02c3f0.mp3",
+"d": 6.0,
+"m": [
+[
+14,
+3.38
+]
+]
+},
+"Bác sĩ thấy bạn Nam hắt hơi. Bác không kết luận ngay là cảm, mà hỏi thêm, khám thêm, đủ dấu hiệu mới dám nói. Làm chứng minh cũng y như thế đấy.": {
+"f": "toan/b7ddbfed98.mp3",
+"d": 8.29,
+"m": [
+[
+7,
+1.67
+],
+[
+25,
+6.93
+]
+]
+},
+"Chứng minh được nội tiếp rồi thì dùng vào việc gì? Đó là phần hai của bài Chứng minh nội tiếp.": {
+"f": "toan/93b6d2f700.mp3",
+"d": 4.81,
+"m": [
+[
+11,
+3.03
+]
+]
+},
+"Người ta đào hầm xuyên núi bằng hai đội, mỗi đội khởi đầu ở một bên, rồi gặp nhau ở giữa. Bài chứng minh nhiều bước cũng đào như vậy.": {
+"f": "toan/12ed46c9a2.mp3",
+"d": 7.28,
+"m": [
+[
+21,
+5.61
+]
+]
+},
+"Vở, bút, thước, đủ cả chưa em? Bài Chứng minh nội tiếp, phần ba: viết trọn một bài chứng minh.": {
+"f": "toan/538883c3ec.mp3",
+"d": 4.81,
+"m": [
+[
+7,
+2.23
+]
+]
+},
+"Chỉ đường cho bạn tới nhà mình chơi mà quên một ngã rẽ là bạn lạc ngay. Viết chứng minh cũng là chỉ đường: thiếu một bước, người đọc sẽ lạc.": {
+"f": "toan/5a27a3abe8.mp3",
+"d": 6.89,
+"m": [
+[
+17,
+3.58
+]
+]
+},
+"Hôm nay học một bài toàn hình đẹp: Đa giác đều, phép quay. Phần một: cạnh bằng nhau, góc bằng nhau.": {
+"f": "toan/6b2b7097ff.mp3",
+"d": 5.41,
+"m": [
+[
+13,
+3.06
+]
+]
+},
+"Em nhìn tổ ong bao giờ chưa? Ô nào cũng sáu cạnh, đều tăm tắp, ghép khít không hở chỗ nào. Bầy ong có biết toán không nhỉ? Mình thử tính xem.": {
+"f": "toan/61750489e9.mp3",
+"d": 8.45,
+"m": [
+[
+7,
+1.92
+],
+[
+21,
+5.57
+],
+[
+28,
+7.55
+]
+]
+},
+"Chào em! Bài Đa giác đều, phép quay, phần hai: tả một phép quay sao cho ai nghe cũng hiểu đúng.": {
+"f": "toan/08b9adce3f.mp3",
+"d": 6.09,
+"m": [
+[
+2,
+1.04
+]
+]
+},
+"Chong chóng giấy gặp gió là quay tít. Đầu cánh đang ở điểm A, lát sau tới điểm B. Muốn kể lại cho đúng nó đã quay thế nào, em cần nói mấy điều?": {
+"f": "toan/292bba3520.mp3",
+"d": 8.79,
+"m": [
+[
+8,
+2.35
+],
+[
+19,
+5.45
+]
+]
+},
+"Quay rồi mà hình vẫn y như cũ, có chuyện ấy không? Đó là phần ba của bài Đa giác đều, phép quay.": {
+"f": "toan/67cd24e813.mp3",
+"d": 4.93,
+"m": [
+[
+12,
+2.78
+]
+]
+},
+"Hộp bánh nhà Lan có cái nắp hình lục giác đều. Lan nhấc nắp lên, xoay một chút rồi đậy xuống. Trong một vòng, có mấy lần xoay mà nắp vẫn đậy vừa khít?": {
+"f": "toan/41e8d0e93f.mp3",
+"d": 8.08,
+"m": [
+[
+11,
+2.59
+],
+[
+21,
+5.55
+]
+]
+},
+"Chào em nhé! Hôm nay mình tập làm Bài hình nhiều ý. Bí quyết đầu tiên: dùng ý trước để làm ý sau.": {
+"f": "toan/8f602b33bd.mp3",
+"d": 5.53,
+"m": [
+[
+3,
+1.24
+],
+[
+12,
+3.09
+]
+]
+},
+"Em chơi xếp hàng domino chưa? Đẩy quân đầu tiên, nó đổ vào quân thứ hai, rồi quân thứ ba. Bài hình nhiều ý cũng xếp y như vậy đó.": {
+"f": "toan/775bafc9a4.mp3",
+"d": 7.23,
+"m": [
+[
+6,
+2.11
+],
+[
+20,
+5.44
+]
+]
+},
+"Bài hình nhiều ý, phần hai, em sẵn sàng chưa? Mình đi từ góc tới hai tích bằng nhau.": {
+"f": "toan/5046e6d27c.mp3",
+"d": 5.0,
+"m": [
+[
+10,
+3.3
+]
+]
+},
+"Chú thợ sơn muốn quét tới trần nhà, chú không nhảy lên mà leo thang từng nấc. Đề bắt chứng minh hai tích bằng nhau thì em cũng leo thang ba nấc.": {
+"f": "toan/d2045d26b8.mp3",
+"d": 7.5,
+"m": [
+[
+17,
+4.75
+]
+]
+},
+"Thầy chào em! Phần cuối của Bài hình nhiều ý: hôm nay em làm trọn một bài hình có ba ý.": {
+"f": "toan/2ef3809c9a.mp3",
+"d": 4.95,
+"m": [
+[
+3,
+1.21
+]
+]
+},
+"Đường lên đỉnh núi có ba trạm nghỉ. Lên được trạm nào là chắc trạm ấy. Bài hình ba ý cũng vậy, làm xong ý nào là có điểm ý ấy.": {
+"f": "toan/4982b10cfa.mp3",
+"d": 6.81,
+"m": [
+[
+8,
+2.07
+],
+[
+16,
+4.19
+]
+]
+},
+"Chào em! Bài hôm nay là Hình trụ. Trước hết, thầy trò mình xem hình trụ từ đâu ra.": {
+"f": "toan/777f5b2b7d.mp3",
+"d": 4.95,
+"m": [
+[
+2,
+0.97
+],
+[
+8,
+2.44
+]
+]
+},
+"Toà nhà lớn hay có cửa xoay. Cánh cửa là hình chữ nhật, quay quanh cái trục đứng. Quay hết một vòng, em hình dung nó quét ra khối gì?": {
+"f": "toan/8b95814b6b.mp3",
+"d": 7.42,
+"m": [
+[
+7,
+2.01
+],
+[
+18,
+5.1
+]
+]
+},
+"Học tiếp bài Hình trụ nào em. Phần hai tính diện tích, bằng cách bóc nhãn một lon sữa.": {
+"f": "toan/69a418cfe1.mp3",
+"d": 4.82,
+"m": [
+[
+7,
+2.27
+]
+]
+},
+"Lấy một lon sữa, rạch nhãn giấy theo đường thẳng đứng, bóc ra rồi trải phẳng lên bàn. Miếng giấy ấy có hình gì?": {
+"f": "toan/abcb0e5f61.mp3",
+"d": 5.9,
+"m": [
+[
+18,
+4.74
+]
+]
+},
+"Còn một phần nữa là xong bài Hình trụ. Phần ba: cách tính thể tích của nó.": {
+"f": "toan/b0ebb0f5cd.mp3",
+"d": 4.09,
+"m": [
+[
+9,
+2.33
+]
+]
+},
+"Trên mái nhà có bồn nước hình trụ, đường kính đáy một mét, cao một mét ba. Nó chứa được chừng bao nhiêu lít nước? Đâu thể đổ từng can vào mà đếm!": {
+"f": "toan/735ee5c231.mp3",
+"d": 8.37,
+"m": [
+[
+17,
+4.75
+],
+[
+25,
+6.79
+]
+]
+},
+"Hôm nay mình học bài Hình nón. Phần một: ngắm chiếc nón lá, và làm quen với đường sinh.": {
+"f": "toan/fc889cbf41.mp3",
+"d": 5.54,
+"m": [
+[
+7,
+1.9
+]
+]
+},
+"Chiếc nón lá treo trên vách, nhìn ngang chỉ là một hình tam giác. Cầm lên thì vành nón tròn vo. Em nghĩ xem, quay hình gì thì ra được cái nón ấy?": {
+"f": "toan/5f89f55faa.mp3",
+"d": 8.11,
+"m": [
+[
+14,
+4.08
+],
+[
+21,
+6.05
+]
+]
+},
+"Bài Hình nón, phần hai: tính diện tích một cái mũ sinh nhật. Chuẩn bị giấy bút em nhé.": {
+"f": "toan/f845187df0.mp3",
+"d": 4.69,
+"m": [
+[
+13,
+3.58
+]
+]
+},
+"Cái mũ sinh nhật bằng bìa có hình nón. Gỡ chỗ dán ra, trải phẳng lên bàn, em đoán xem miếng bìa ấy có hình gì?": {
+"f": "toan/e322b10a20.mp3",
+"d": 6.42,
+"m": [
+[
+9,
+2.0
+]
+]
+},
+"Rót dầu qua phễu cũng ra toán đấy em. Bài Hình nón, phần ba: tìm ra công thức thể tích.": {
+"f": "toan/aea8f80aac.mp3",
+"d": 5.09,
+"m": [
+[
+9,
+2.46
+]
+]
+},
+"Bố có cái phễu và cái ống, miệng to bằng nhau, cao bằng nhau. Bịt đầu phễu lại, múc đầy dầu rồi rót sang ống. Đoán thử mấy phễu thì ống đầy?": {
+"f": "toan/315cc5b2e3.mp3",
+"d": 8.42,
+"m": [
+[
+14,
+4.21
+],
+[
+25,
+7.06
+]
+]
+},
+"Trụ xong, nón xong, hôm nay tới bài Hình cầu. Phần một: hình cầu, và nhát cắt quả dưa.": {
+"f": "toan/448d421e6d.mp3",
+"d": 5.77,
+"m": [
+[
+10,
+3.18
+]
+]
+},
+"Có quả dưa hấu tròn xoe, chỉ được bổ một nhát thẳng. Muốn mặt cắt to nhất thì đặt dao ở đâu? Đoán đi rồi mình xem.": {
+"f": "toan/230bb9e00b.mp3",
+"d": 7.14,
+"m": [
+[
+12,
+3.12
+],
+[
+22,
+5.99
+]
+]
+},
+"Bổ đôi quả cam, úp xuống giấy, tô theo mép được một hình tròn. Giờ bóc hết vỏ cả quả, xé nhỏ, xếp kín vào những hình tròn như thế. Đủ mấy hình?": {
+"f": "toan/7de09a8b31.mp3",
+"d": 8.65,
+"m": [
+[
+14,
+3.8
+],
+[
+30,
+7.96
+]
+]
+},
+"Em học nốt bài Hình cầu nhé. Phần ba: tính thể tích của một hình cầu.": {
+"f": "toan/7c2ffde5f3.mp3",
+"d": 3.63,
+"m": [
+[
+7,
+1.9
+]
+]
+},
+"Thả hòn bi sắt vào cốc nước. Bi chìm xuống, nước dâng lên một đoạn. Phần nước dâng lên ấy cho em biết điều gì?": {
+"f": "toan/f964491679.mp3",
+"d": 6.35,
+"m": [
+[
+7,
+1.92
+],
+[
+15,
+4.57
+]
+]
+},
+"Chào em! Bài hôm nay là Khối ghép trong đời thật. Phần một: tính thể tích những vật có hình dáng lạ.": {
+"f": "toan/27c5959622.mp3",
+"d": 6.0,
+"m": [
+[
+2,
+1.17
+],
+[
+11,
+3.51
+]
+]
+},
+"Đây là viên thuốc con nhộng, hai đầu tròn, ở giữa thẳng. Sách không có công thức nào cho hình con nhộng cả. Vậy tính thể tích của nó kiểu gì đây?": {
+"f": "toan/fa752b5775.mp3",
+"d": 8.61,
+"m": [
+[
+12,
+2.83
+],
+[
+23,
+6.79
+]
+]
+},
+"Nhìn cây bút chì xem, có mấy khối trong đó? Bài Khối ghép trong đời thật, phần hai: tính diện tích.": {
+"f": "toan/fd60e8b45d.mp3",
+"d": 6.18,
+"m": [
+[
+10,
+2.81
+]
+]
+},
+"Cây bút chì tròn vừa chuốt nhọn, nhúng cả cây vào sơn. Sơn bám ở những mặt nào? Em nhìn kĩ rồi đếm thử xem.": {
+"f": "toan/421a604c1b.mp3",
+"d": 6.7,
+"m": [
+[
+12,
+3.27
+],
+[
+18,
+5.14
+]
+]
+},
+"Chào em! Phần cuối của bài Khối ghép trong đời thật: tính thể tích những vật bị khoét rỗng.": {
+"f": "toan/f20723d3ae.mp3",
+"d": 5.4,
+"m": [
+[
+2,
+1.21
+]
+]
+},
+"Cuộn băng dính nhìn ngoài là hình trụ, nhưng giữa ruột lại trống không. Muốn biết phần băng chiếm bao nhiêu thể tích thì em làm thế nào?": {
+"f": "toan/dd3717db63.mp3",
+"d": 6.39,
+"m": [
+[
+14,
+3.85
+]
+]
+},
+"Có những phương trình viết dài ngoằng, rối tung. Phần cuối của bài Phương trình bậc nhất dạy em dọn cho gọn rồi mới giải.": {
+"f": "toan/87633fbd79.mp3",
+"d": 5.94,
+"m": [
+[
+9,
+1.93
+]
+]
+},
+"Phần hai của bài Định lí Ta lét có hai đường em phải thuộc mặt: đường trung bình và đường phân giác.": {
+"f": "toan/f751690941.mp3",
+"d": 5.14,
+"m": []
+},
+"Hình chữ nhật, hình vuông em tính được rồi. Phần ba của bài Chu vi và diện tích: tính diện tích tam giác.": {
+"f": "toan/8170612f30.mp3",
+"d": 5.33,
+"m": [
+[
+9,
+2.64
+]
+]
+},
+"Các mặt bên tính xong cả rồi. Bài Hình chóp tam giác đều, phần hai: tìm ra công thức tính thể tích.": {
+"f": "toan/8bc02bf942.mp3",
+"d": 5.3,
+"m": [
+[
+7,
+1.79
+]
+]
+},
+"Một chuyện dễ hay khó xảy ra, mình đo được bằng con số đấy em. Phần hai của bài Biến cố và xác suất dạy em cách đo.": {
+"f": "toan/3144de52fd.mp3",
+"d": 6.46,
+"m": [
+[
+15,
+3.87
+]
+]
+},
+"Hệ phương trình mà vẽ ra hình thì trông thế nào nhỉ? Bài Hệ và nghiệm của hệ, phần hai, cho em nhìn thấy nghiệm bằng mắt.": {
+"f": "toan/4424e96ac5.mp3",
+"d": 6.11,
+"m": [
+[
+12,
+2.66
+]
+]
+},
+"Hai phần trước mình chạy xe, phần này thì đi ca nô. Học nốt bài Lập hệ: chuyển động, chuyện xuôi dòng và ngược dòng.": {
+"f": "toan/07a830eb35.mp3",
+"d": 6.38,
+"m": [
+[
+12,
+3.03
+]
+]
+},
+"Cung cũng cộng được, so sánh được, y như số. Bài Góc ở tâm, số đo cung, phần hai, dạy em hai việc ấy.": {
+"f": "toan/218eab98bf.mp3",
+"d": 6.63,
+"m": [
+[
+10,
+2.88
+]
+]
+},
+"Chỉ đoán thì chưa đủ, phải tính mới chắc. Phần hai của bài Đường thẳng và đường tròn: tính khoảng cách rồi mới xét.": {
+"f": "toan/63a4161383.mp3",
+"d": 6.15,
+"m": [
+[
+9,
+2.73
+]
+]
+},
+"Có ý trong đầu rồi, giờ viết sao cho người đọc tin? Phần cuối của bài Chứng minh với đường tròn: viết trọn một bài.": {
+"f": "toan/4d4203d0dc.mp3",
+"d": 6.06,
+"m": [
+[
+12,
+3.5
+]
+]
+},
+"Tâm thì em biết tìm rồi, còn bán kính thì sao? Bài Đường tròn ngoại tiếp, phần hai: tính bán kính.": {
+"f": "toan/965ddb4e2d.mp3",
+"d": 6.02,
+"m": [
+[
+11,
+3.26
+]
+]
+},
+"Mặt cầu cong khắp nơi, không trải phẳng ra được. Bài Hình cầu, phần hai: mượn quả cam để tính diện tích.": {
+"f": "toan/a463087773.mp3",
+"d": 5.26,
+"m": [
+[
+10,
+2.79
 ]
 ]
 }

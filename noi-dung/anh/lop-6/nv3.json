@@ -3,7 +3,8 @@
   "y": [
     { "id": "a", "ten": "Từ và âm: một vòng khu phố mới",
       "giang": [
-        { "noi": "Chào em! Nhà Minh vừa dọn tới khu phố mới, chưa thuộc đường. Chiều nay em với Minh dắt xe đi một vòng, xem quanh đây có gì.", "bang": "🚲 **My Neighbourhood**\nkhu phố của em", "dang": "chao" },
+        { "mo": true, "noi": "Cô chào em! Bài hôm nay là To hơn, đẹp hơn. Phần một: những từ về phố xá, và âm i ngắn, âm i dài.", "dang": "chao" },
+        { "noi": "Nhà Minh vừa dọn tới khu phố mới, chưa thuộc đường. Chiều nay em với Minh dắt xe đi một vòng, xem quanh đây có gì.", "bang": "🚲 **My Neighbourhood**\nkhu phố của em" },
         { "xoa": true, "noi": "Ra khỏi ngõ là quảng trường. Bên phải có nhà thờ lớn, bên trái là phòng tranh. Có hai chữ khá dài, em cứ nói chậm theo mẫu.", "noi_theo": 5, "tu": [{ "c": "square", "am": "/skweə/", "n": "quảng trường", "vd": "The children play football in the **square** every evening." }, { "c": "cathedral", "am": "/kəˈθiːdrəl/", "n": "nhà thờ lớn", "tranh": "⛪", "vd": "People sing in the **cathedral** on Sundays." }, { "c": "art gallery", "am": "/ˈɑːt ˌɡæləri/", "n": "phòng tranh", "tranh": "🖼️", "vd": "There are many beautiful photos in the **art gallery**." }] },
         { "xoa": true, "noi": "Đi quãng nữa là ga tàu hoả. Còi tàu, loa gọi khách, ồn ơi là ồn.", "noi_theo": 3, "tu": [{ "c": "railway station", "am": "/ˈreɪlweɪ ˌsteɪʃn/", "n": "ga tàu hoả", "tranh": "🚉", "vd": "We wait for the train at the **railway station**." }, { "c": "noisy", "am": "/ˈnɔɪzi/", "n": "ồn ào", "tranh": "🔊", "vd": "This street is very **noisy** at night." }] },
         { "xoa": true, "noi": "Đường trước ga rộng thênh thang. Rẽ vào ngõ thì hẹp tới mức hai xe đạp gặp nhau phải nép vào tường.", "noi_theo": 3, "tu": [{ "c": "wide", "am": "/waɪd/", "n": "rộng", "vd": "The river is very **wide**, so we go by boat." }, { "c": "narrow", "am": "/ˈnærəʊ/", "n": "hẹp", "vd": "This street is very **narrow**, so buses can't go here." }] },
@@ -36,7 +37,8 @@
       ] },
     { "id": "b", "ten": "Ngắn mọc đuôi, dài mượn more",
       "giang": [
-        { "noi": "Chào em! Đầu ngõ có hai quán trà sát vách, hai bà chủ ngày nào cũng giành khách. Sáng nay bà quán bên trái treo tấm biển mới.", "bang": "🍵 quán trái  –  quán phải 🍵", "dang": "chao" },
+        { "mo": true, "noi": "Chữ ngắn thì mọc đuôi, chữ dài thì mượn [more]. Đó là phần hai của bài To hơn, đẹp hơn.", "dang": "chao" },
+        { "noi": "Đầu ngõ có hai quán trà sát vách, hai bà chủ ngày nào cũng giành khách. Sáng nay bà quán bên trái treo tấm biển mới.", "bang": "🍵 quán trái  –  quán phải 🍵" },
         { "xoa": true, "noi": "Hôm qua tấm biển ghi câu trên, hôm nay bà sửa lại thành câu dưới. Em nghe xem bà thêm vào những gì.", "nghe": ["My tea is **cold**.", "My tea is cold**er than** her tea."], "cho": 4, "dang": "nghi" },
         { "noi": "Tiếng Việt chỉ thêm một chữ hơn là xong. Thế tiếng Anh phải thêm mấy thứ?", "doan": true, "chon": ["Một thứ", "Hai thứ"], "dang": "nghi", "dap": ["Em nhìn lại câu dưới xem. Chữ lạnh mọc đuôi rồi, mà trước quán bên kia hình như còn một chữ nữa.", "Tinh mắt đấy! Một cái đuôi, và một chữ đứng chen giữa hai bên."] },
         { "xoa": true, "noi": "Đuôi [er] nghĩa là hơn, còn [than] nghĩa là so với. Nói ai hơn ai thì phải có đủ cả hai, thiếu một là câu hụt.", "hinh": { "loai": "cau", "manh": [["My tea", "bên này"], ["is"], ["colder", "lạnh hơn"], ["than", "so với"], ["her tea", "bên kia"]] } },

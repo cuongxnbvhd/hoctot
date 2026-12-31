@@ -3,7 +3,8 @@
   "y": [
     { "id": "a", "ten": "Từ và âm: đi mua đồ cùng mẹ",
       "giang": [
-        { "noi": "Chào em! Chiều nay mẹ đưa Hà ít tiền, dặn mua sữa với bánh mì. Hà đứng trước ngõ, chưa biết nên đi chỗ nào mua.", "bang": "**Shopping**\nđi mua đồ", "dang": "chao" },
+        { "mo": true, "noi": "Chào em! Bài hôm nay là Bao lâu một lần? Trước hết là từ và âm, mình đi mua đồ cùng mẹ.", "dang": "chao" },
+        { "noi": "Chiều nay mẹ đưa Hà ít tiền, dặn mua sữa với bánh mì. Hà đứng trước ngõ, chưa biết nên đi chỗ nào mua.", "bang": "**Shopping**\nđi mua đồ" },
         { "xoa": true, "noi": "Có ba chỗ bán hàng. Chỗ có xe đẩy là siêu thị, chỗ đông có bà bán rau là chợ, còn chỗ to bán đủ quần áo, đồ dùng là cửa hàng lớn.", "tu": [{ "c": "supermarket", "am": "/ˈsuːpəmɑːkɪt/", "n": "siêu thị", "tranh": "🛒", "vd": "The **supermarket** opens at eight." }, { "c": "market", "am": "/ˈmɑːkɪt/", "n": "chợ", "vd": "My grandmother goes to the **market** early." }, { "c": "store", "am": "/stɔː/", "n": "cửa hàng lớn", "tranh": "🏪", "vd": "There is a big new **store** in our city." }], "noi_theo": 4 },
         { "xoa": true, "noi": "Bước vào siêu thị thì Hà thành khách mua hàng rồi. Trên món nào cũng có cái nhãn ghi giá tiền.", "tu": [{ "c": "customer", "am": "/ˈkʌstəmə/", "n": "khách mua hàng", "vd": "The **customer** is waiting." }, { "c": "price tag", "am": "/ˈpraɪs tæɡ/", "n": "nhãn ghi giá", "tranh": "🏷️", "vd": "Look at the **price tag** first." }], "noi_theo": 3 },
         { "xoa": true, "noi": "Món nào được giảm giá thì thành ra rẻ. Hai chữ này mà đứng cạnh nhau thì khách nào cũng dừng lại xem.", "tu": [{ "c": "discount", "am": "/ˈdɪskaʊnt/", "n": "giảm giá", "vd": "There is a big **discount** today." }, { "c": "cheap", "am": "/tʃiːp/", "n": "rẻ", "vd": "This shirt is nice and **cheap**." }], "noi_theo": 3 },
@@ -35,7 +36,8 @@
       ] },
     { "id": "b", "ten": "Always, sometimes, never và how often",
       "giang": [
-        { "noi": "Chào em! Trên tường lớp có tờ lịch trực nhật tuần này. Cô nhìn một cái là biết ai chăm, ai hay quên. Em thử xem nhé.", "hinh": { "loai": "bang", "hang": [["Bạn", "T2", "T3", "T4", "T5", "T6"], ["Mai", "✓", "✓", "✓", "✓", "✓"], ["Nam", "✓", "✗", "✗", "✓", "✗"], ["Tí", "✗", "✗", "✗", "✗", "✗"]] }, "dang": "chao" },
+        { "mo": true, "noi": "Luôn luôn, thỉnh thoảng, hay chẳng bao giờ? Bài Bao lâu một lần, phần hai: [always], [sometimes], [never] và [how often].", "dang": "chao" },
+        { "noi": "Trên tường lớp có tờ lịch trực nhật tuần này. Cô nhìn một cái là biết ai chăm, ai hay quên. Em thử xem nhé.", "hinh": { "loai": "bang", "hang": [["Bạn", "T2", "T3", "T4", "T5", "T6"], ["Mai", "✓", "✓", "✓", "✓", "✓"], ["Nam", "✓", "✗", "✗", "✓", "✗"], ["Tí", "✗", "✗", "✗", "✗", "✗"]] } },
         { "noi": "Trong ba bạn, bạn nào lúc nào cũng trực, bạn nào chẳng bao giờ trực?", "doan": true, "chon": ["Mai luôn trực", "Nam luôn trực"], "dang": "nghi", "dap": ["Đúng thế, Mai đủ cả tuần, còn Tí thì chưa buổi nào. Tiếng Anh có hẳn một bậc thang cho chuyện này.", "Nam mới được hai buổi thôi em, Mai mới đủ cả tuần. Tiếng Anh có hẳn một bậc thang cho chuyện này."] },
         { "xoa": true, "noi": "Đi từ trên xuống dưới, lần nào cũng làm, rồi thưa dần, thưa dần, tới bậc cuối là không bao giờ.", "bang": "**always** luôn luôn\n**usually** thường thường\n**often** hay\n**sometimes** thỉnh thoảng\n**never** không bao giờ" },
         { "xoa": true, "noi": "Em nghe cả năm chữ, rồi đọc theo. Đọc tới đâu, tay hạ xuống một bậc tới đó.", "nghe": ["always, usually, often", "sometimes, never"], "noi_theo": 5 },

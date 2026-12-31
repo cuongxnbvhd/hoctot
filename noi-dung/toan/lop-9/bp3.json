@@ -9,7 +9,8 @@
       "id": "a",
       "ten": "Điều kiện xác định",
       "giang": [
-        { "dang": "chao", "noi": "Chào em! Cổng rạp xiếc có chú soát vé. Ai có vé thì vào, ai không có thì mời ở ngoài. Phân thức cũng có một chú như thế. Em đoán chú chặn số nào?", "bang": "$6/(x - 2)$", "cho": 4 },
+        { "mo": true, "noi": "Chào em! Hôm nay mình học bài Phương trình có ẩn ở mẫu. Việc đầu tiên bao giờ cũng là tìm điều kiện xác định.", "dang": "chao" },
+        { "noi": "Cổng rạp xiếc có chú soát vé. Ai có vé thì vào, ai không có thì mời ở ngoài. Phân thức cũng có một chú như thế. Em đoán chú chặn số nào?", "bang": "$6/(x - 2)$", "cho": 4 },
         { "noi": "Cho số năm vào thử. Mẫu là năm trừ hai, bằng ba. Sáu chia ba được hai. Số năm qua cổng ngon lành.", "bang": "Khi $~x = 5$: $6/(5 - 2) = 6/3 = 2$ ✓" },
         { "noi": "Giờ tới số hai. Mẫu là hai trừ hai, bằng không. Mà chia cho không thì chẳng ai chia được. Chú soát vé giơ tay chặn lại!", "bang": "Khi $~x = 2$: mẫu $2 - 2 = 0$ ✗" },
         { "xoa": true, "noi": "Vậy phân thức này nhận mọi số, trừ số hai. Ta viết x khác hai. Đó là điều kiện xác định: điều kiện để mọi mẫu đều khác không.", "bang": "**Điều kiện xác định** của $6/(x - 2)$:\n$x - 2 != 0$, tức là $x != 2$" },
@@ -44,7 +45,8 @@
       "id": "b",
       "ten": "Khử mẫu rồi đối chiếu",
       "giang": [
-        { "dang": "chao", "noi": "Chào em! Minh cầm vé tới rạp xiếc, xếp hàng mãi mới đến lượt. Chú soát vé nhìn kĩ rồi bảo: vé này ghi ngày hôm qua. Minh có được vào không?", "bang": "Vé xem xiếc: ghi ngày hôm qua", "cho": 3 },
+        { "mo": true, "noi": "Học tiếp thôi em! Bài Phương trình có ẩn ở mẫu, phần hai: khử mẫu, giải xong thì đối chiếu lại.", "dang": "chao" },
+        { "noi": "Minh cầm vé tới rạp xiếc, xếp hàng mãi mới đến lượt. Chú soát vé nhìn kĩ rồi bảo: vé này ghi ngày hôm qua. Minh có được vào không?", "bang": "Vé xem xiếc: ghi ngày hôm qua", "cho": 3 },
         { "noi": "Không rồi! Có vé trong tay vẫn chưa chắc được vào. Phương trình có ẩn ở mẫu cũng thế: tính ra x rồi, vẫn phải đem ra cổng soát lại.", "bang": "Tìm ra $x$ → soát điều kiện → mới là nghiệm" },
         { "xoa": true, "noi": "Mình làm một bài nhé. Bước một: tìm điều kiện xác định, như em vừa học.", "bang": "$~4/(x - 1) = 6/(x + 1)$\n**1.** Điều kiện xác định: $x != 1$ và $x != -1$" },
         { "noi": "Bước hai: khử mẫu. Nhân cả hai vế với tích hai mẫu. Mẫu của mình thì gọn mất, còn lại mẫu của bạn. Bốn nhân x cộng một, sáu nhân x trừ một.", "bang": "**2.** $~4(x + 1) = 6(x - 1)$" },
@@ -79,7 +81,8 @@
       "id": "c",
       "ten": "Mẫu to thì tách ra trước",
       "giang": [
-        { "dang": "chao", "noi": "Chào em! Cô bán rau có tờ hai mươi nghìn, đổi ra được hai tờ mười nghìn. Tờ to chẳng có gì lạ, chỉ là mấy tờ nhỏ gộp lại. Mẫu số cũng có loại như thế!", "bang": "Tờ to = mấy tờ nhỏ gộp lại" },
+        { "mo": true, "noi": "Gặp mẫu to thì đừng vội nhân. Phần ba của bài Phương trình có ẩn ở mẫu: tách mẫu ra trước.", "dang": "chao" },
+        { "noi": "Cô bán rau có tờ hai mươi nghìn, đổi ra được hai tờ mười nghìn. Tờ to chẳng có gì lạ, chỉ là mấy tờ nhỏ gộp lại. Mẫu số cũng có loại như thế!", "bang": "Tờ to = mấy tờ nhỏ gộp lại" },
         { "dang": "nghi", "xoa": true, "noi": "Bài này có tới ba mẫu. Em nhìn mẫu thứ ba xem, nó có họ hàng gì với hai mẫu kia không?", "bang": "$~1/(x - 2) + 3/(x + 2) = 12/(x^2 - 4)$", "cho": 5 },
         { "noi": "Có chứ! Hiệu hai bình phương, tách ra đúng bằng hai mẫu kia nhân với nhau. Vậy mẫu chung chính là nó, khỏi phải nhân thêm gì.", "bang": "$x^2 - 4 = (x - 2)(x + 2)$" },
         { "noi": "Điều kiện xác định cũng nhìn từ đó ra: x khác hai và x khác âm hai. Mẫu thứ ba không chặn thêm số nào nữa.", "bang": "Điều kiện xác định: $x != 2$ và $x != -2$" },

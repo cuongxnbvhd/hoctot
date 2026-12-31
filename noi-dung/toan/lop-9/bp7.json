@@ -9,7 +9,8 @@
       "id": "a",
       "ten": "Không quá, ít nhất thì viết sao?",
       "giang": [
-        { "dang": "chao", "noi": "Chào em! Con đò chở tối đa năm trăm cân. Chú lái đò nặng sáu mươi cân, còn lại là các bao thóc, mỗi bao năm mươi cân. Chở được mấy bao?", "bang": "Đò chở tối đa 500 kg\nChú lái đò: 60 kg\nMỗi bao thóc: 50 kg", "cho": 5 },
+        { "mo": true, "noi": "Chào em! Tên bài hôm nay là Bất phương trình đời thật. Đề ghi ít nhất, hay ghi không quá, thì mình viết dấu gì?", "dang": "chao" },
+        { "noi": "Con đò chở tối đa năm trăm cân. Chú lái đò nặng sáu mươi cân, còn lại là các bao thóc, mỗi bao năm mươi cân. Chở được mấy bao?", "bang": "Đò chở tối đa 500 kg\nChú lái đò: 60 kg\nMỗi bao thóc: 50 kg", "cho": 5 },
         { "noi": "Vẫn bốn bước như giải bài toán bằng phương trình. Gọi số bao thóc là x. Nhớ ghi điều kiện: đếm bao thì x là số tự nhiên.", "bang": "Gọi số bao thóc là $x$ ($x$ là số tự nhiên)" },
         { "xoa": true, "noi": "Cả đò nặng năm mươi x cộng sáu mươi. Tối đa năm trăm nghĩa là không được vượt, nên dùng dấu nhỏ hơn hoặc bằng.", "bang": "Khối lượng trên đò: $50x + 60$ (kg)\n**Tối đa** 500 kg:\n$~50x + 60 <= 500$" },
         { "noi": "Giải ra x nhỏ hơn hoặc bằng tám phẩy tám. Nhưng làm gì có tám phẩy tám bao thóc!", "bang": "$~50x <= 440$\n$~x <= 8,8$" },
@@ -42,7 +43,8 @@
       "id": "b",
       "ten": "Gói nào lợi hơn, bao giờ thì đủ?",
       "giang": [
-        { "dang": "chao", "noi": "Chào em! Mẹ đang chọn gói cước điện thoại. Gói Một rẻ tiền tháng, gói Hai rẻ tiền phút. Bạn em bảo gói Một rẻ hơn. Có chắc không nhỉ?", "bang": "Gói Một: 20 nghìn mỗi tháng, thêm 2 nghìn mỗi phút\nGói Hai: 50 nghìn mỗi tháng, thêm 1 nghìn mỗi phút", "cho": 5 },
+        { "mo": true, "noi": "Gói nào lợi hơn, bao giờ thì đủ tiền? Phần hai của bài Bất phương trình đời thật sẽ trả lời em.", "dang": "chao" },
+        { "noi": "Mẹ đang chọn gói cước điện thoại. Gói Một rẻ tiền tháng, gói Hai rẻ tiền phút. Bạn em bảo gói Một rẻ hơn. Có chắc không nhỉ?", "bang": "Gói Một: 20 nghìn mỗi tháng, thêm 2 nghìn mỗi phút\nGói Hai: 50 nghìn mỗi tháng, thêm 1 nghìn mỗi phút", "cho": 5 },
         { "noi": "Chưa chắc đâu, còn tuỳ mẹ gọi nhiều hay ít. Gọi mười phút thì gói Một rẻ hơn. Gọi năm mươi phút thì gói Hai lại rẻ hơn.", "hinh": { "loai": "bang", "hang": [["Số phút gọi", "10", "50"], ["Gói Một (nghìn)", "40", "120"], ["Gói Hai (nghìn)", "60", "100"]] } },
         { "xoa": true, "noi": "Vậy từ phút nào thì gói Hai lợi hơn? Gọi số phút là x, viết tiền của từng gói ra trước đã.", "bang": "Gọi số phút gọi trong tháng là $x$\nGói Một: $20 + 2x$ (nghìn đồng)\nGói Hai: $50 + x$ (nghìn đồng)" },
         { "noi": "Gói Hai lợi hơn nghĩa là tiền gói Hai nhỏ hơn tiền gói Một. Lợi hơn là trả ít hơn, em nhớ kĩ chỗ này.", "bang": "$~50 + x < 20 + 2x$" },

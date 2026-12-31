@@ -9,7 +9,8 @@
       "id": "a",
       "ten": "Điểm, đường thẳng, tia",
       "giang": [
-        { "dang": "chao", "noi": "Chào em! Đây là núi hình học, mình đi thong thả từ bước đầu tiên nhé. Tối nay mất điện, em bật chiếc đèn pin chiếu lên trời.", "hinh": { "loai": "phang", "cao": 170, "diem": { "o": "0 0", "a": "o 35 7" }, "cam": "oa", "cham": "o" } },
+        { "mo": true, "noi": "Chào em! Hôm nay học bài Điểm, đoạn thẳng và góc. Phần một: điểm, đường thẳng và tia.", "dang": "chao" },
+        { "noi": "Đây là núi hình học, mình đi thong thả từ bước đầu tiên nhé. Tối nay mất điện, em bật chiếc đèn pin chiếu lên trời.", "hinh": { "loai": "phang", "cao": 170, "diem": { "o": "0 0", "a": "o 35 7" }, "cam": "oa", "cham": "o" } },
         { "noi": "Vệt sáng ấy bắt đầu từ chiếc đèn. Thế nó kết thúc ở đâu?", "doan": true, "chon": ["Ở đám mây", "Không kết thúc"], "dap": ["Mây chỉ chắn ngang thôi. Trời quang thì ánh sáng cứ đi tiếp, đi mãi. Giữ hình ảnh ấy trong đầu nhé.", "Em nghĩ xa ghê! Không bị chắn thì ánh sáng cứ đi mãi. Giữ hình ảnh ấy trong đầu nhé."] },
         { "xoa": true, "noi": "Bắt đầu từ thứ bé nhất. Chấm đầu bút xuống giấy, ta được một điểm. Mỗi điểm mang tên một chữ cái in hoa.", "hinh": { "loai": "phang", "cao": 110, "diem": { "A": "0 0", "B": "4 1,6", "C": "8 0,4" }, "cham": "ABC" }, "bang": "Điểm $A$, điểm $B$, điểm $C$" },
         { "xoa": true, "noi": "Kẻ một vạch thẳng, rồi tưởng tượng nó dài mãi về cả hai phía. Đó là đường thẳng. Nó không có đầu nào, nên chẳng ai đo được nó dài bao nhiêu.", "hinh": { "loai": "phang", "cao": 110, "diem": { "a": "0 0", "b": "9 1,8" }, "doan": "ab", "chu": { "b": "d" } }, "bang": "**Đường thẳng** $d$: kéo dài mãi về **cả hai phía**" },
@@ -50,7 +51,8 @@
       "id": "b",
       "ten": "Đoạn thẳng và trung điểm",
       "giang": [
-        { "dang": "chao", "noi": "Chào em! Hôm nay mình ra sân chơi nhé. Nam với Hà ngồi ở hai đầu chiếc bập bênh dài bốn mét.", "hinh": { "loai": "phang", "diem": { "A": "0 0", "B": "4 0" }, "doan": "AB", "cham": "AB", "chu": { "A": "Nam", "B": "Hà" }, "do": { "AB": "4 m" } } },
+        { "mo": true, "noi": "Mình học tiếp bài Điểm, đoạn thẳng và góc. Phần hai nói về đoạn thẳng, với cái điểm nằm chính giữa.", "dang": "chao" },
+        { "noi": "Hôm nay mình ra sân chơi nhé. Nam với Hà ngồi ở hai đầu chiếc bập bênh dài bốn mét.", "hinh": { "loai": "phang", "diem": { "A": "0 0", "B": "4 0" }, "doan": "AB", "cham": "AB", "chu": { "A": "Nam", "B": "Hà" }, "do": { "AB": "4 m" } } },
         { "noi": "Theo em, bác thợ nên đặt cái trụ ở đâu thì hai bạn chơi mới vui?", "doan": true, "chon": ["Đặt chính giữa", "Đặt gần Nam"], "dap": ["Có lý đấy! Nhưng chính giữa là chỗ nào, tìm bằng cách gì? Mình cùng tìm nhé.", "Thế thì Hà nặng gấp đôi rồi, Nam bị hất lên mất thôi! Mình tìm chỗ đẹp hơn nhé."] },
         { "xoa": true, "noi": "Gọi hai đầu là A và B. Nối chúng lại bằng một nét thẳng, ta có đoạn thẳng A B. Nó có hai đầu hẳn hoi, nên đo được độ dài.", "hinh": { "loai": "phang", "diem": { "A": "0 0", "B": "8 0" }, "doan": "AB", "cham": "AB", "do": { "AB": "8 cm" } }, "bang": "Đoạn thẳng $AB$ dài 8 cm" },
         { "xoa": true, "noi": "Thầy chấm điểm M nằm giữa A và B. Cả đoạn tách thành hai khúc. Em nghĩ xem, ba độ dài này liên quan gì với nhau?", "hinh": { "loai": "phang", "diem": { "A": "0 0", "B": "8 0", "M": "3 0" }, "doan": "AMB", "cham": "AMB", "do": { "AM": "3 cm", "MB": "5 cm" } }, "cho": 4 },
@@ -82,7 +84,8 @@
       "id": "c",
       "ten": "Góc và số đo góc",
       "giang": [
-        { "dang": "chao", "noi": "Chào em! Trời nóng, em xoè chiếc quạt giấy ra. Hai nan ngoài cùng vẫn thế, chỉ có khoảng xoè giữa chúng là rộng dần lên.", "hinh": { "loai": "phang", "diem": { "o": "0 0", "a": "3 0", "b": "o 30 3", "p": "5 0", "c": "8 0", "d": "p 70 3", "q": "12 0", "e": "15 0", "f": "q 120 3" }, "doan": "aob cpd eqf", "goc": [["aob"], ["cpd"], ["eqf"]] } },
+        { "mo": true, "noi": "Em có thước đo góc không? Bài Điểm, đoạn thẳng và góc tới phần ba rồi: góc và số đo góc.", "dang": "chao" },
+        { "noi": "Trời nóng, em xoè chiếc quạt giấy ra. Hai nan ngoài cùng vẫn thế, chỉ có khoảng xoè giữa chúng là rộng dần lên.", "hinh": { "loai": "phang", "diem": { "o": "0 0", "a": "3 0", "b": "o 30 3", "p": "5 0", "c": "8 0", "d": "p 70 3", "q": "12 0", "e": "15 0", "f": "q 120 3" }, "doan": "aob cpd eqf", "goc": [["aob"], ["cpd"], ["eqf"]] } },
         { "noi": "Giờ thay bằng hai nan dài gấp đôi, nhưng xoè y như cũ. Theo em góc có to ra không?", "doan": true, "chon": ["To ra", "Vẫn thế"], "dap": ["Nhiều bạn cũng nghĩ thế, vì trông cái quạt to hơn mà. Để thầy đặt chồng hai cái lên nhau xem nhé.", "Em nhìn đúng chỗ rồi đấy. Để thầy đặt chồng hai cái lên nhau cho chắc nhé."] },
         { "xoa": true, "noi": "Khít nhau! Góc chỉ đo độ xoè, không đo độ dài. Kéo hai cạnh dài tới đâu, góc vẫn thế thôi.", "hinh": { "loai": "phang", "diem": { "O": "0 0", "a": "6 0", "b": "O 40 6", "c": "3 0", "d": "O 40 3" }, "doan": "aOb", "cam": "cOd", "goc": [["aOb", "40°"]] } },
         { "xoa": true, "noi": "Hai tia chung một gốc thì làm thành một góc. Gốc chung ấy gọi là đỉnh, hai tia là hai cạnh. Khi đọc tên góc, chữ ở đỉnh luôn đứng giữa.", "hinh": { "loai": "phang", "diem": { "O": "0 0", "y": "4 0", "x": "O 55 4" }, "doan": "xOy", "chu": { "x": "x", "y": "y" }, "goc": [["xOy", ""]] }, "bang": "$goc(xOy)$: đỉnh $O$, hai cạnh $Ox$ và $Oy$" },

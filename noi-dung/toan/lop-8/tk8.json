@@ -9,7 +9,8 @@
       "id": "a",
       "ten": "Kết quả thuận lợi",
       "giang": [
-        { "dang": "chao", "noi": "Chào em! Hội chợ có gian vòng quay may mắn, chia tám ô bằng nhau. Kim dừng ở số chia hết cho ba thì được con gấu bông to đùng!", "hinh": { "loai": "quat", "ten": ["1", "2", "3", "4", "5", "6", "7", "8"], "so": ["1", "1", "1", "1", "1", "1", "1", "1"], "trong": true, "kim": true, "cao": 190 } },
+        { "mo": true, "noi": "Chào em! Hôm nay học bài Tính xác suất bằng tỉ số. Phần một: tìm những kết quả thuận lợi.", "dang": "chao" },
+        { "noi": "Hội chợ có gian vòng quay may mắn, chia tám ô bằng nhau. Kim dừng ở số chia hết cho ba thì được con gấu bông to đùng!", "hinh": { "loai": "quat", "ten": ["1", "2", "3", "4", "5", "6", "7", "8"], "so": ["1", "1", "1", "1", "1", "1", "1", "1"], "trong": true, "kim": true, "cao": 190 } },
         { "noi": "Theo em, trò này dễ trúng hay khó trúng?", "doan": true, "chon": ["Dễ trúng", "Khó trúng"], "dap": ["Mong là thế! Nhưng khoan bỏ tiền ra, mình đếm thử xem có mấy ô được gấu đã.", "Cẩn thận thế là tốt. Mình đếm thử xem có mấy ô được gấu nhé."] },
         { "xoa": true, "noi": "Đầu tiên, kể các kết quả có thể. Tám ô nên có tám kết quả, từ số một tới số tám.", "hinh": { "loai": "vat", "kieu": "the", "ds": ["1", "2", "3", "4", "5", "6", "7", "8"] }, "bang": "Có **8 kết quả có thể**" },
         { "noi": "Trong tám số ấy, những số nào làm mình được gấu bông?", "cho": 4 },
@@ -41,7 +42,8 @@
       "id": "b",
       "ten": "Xác suất là mấy phần mấy?",
       "giang": [
-        { "dang": "chao", "noi": "Chào em! Sáng sớm mất điện, tối om. Minh thò tay vào ngăn kéo lấy đại một chiếc tất. Trong đó có sáu chiếc trắng và bốn chiếc xanh.", "bang": "6 chiếc trắng, 4 chiếc xanh" },
+        { "mo": true, "noi": "Em ơi, bài Tính xác suất bằng tỉ số tới phần hai rồi. Mình tính xem xác suất là mấy phần mấy.", "dang": "chao" },
+        { "noi": "Sáng sớm mất điện, tối om. Minh thò tay vào ngăn kéo lấy đại một chiếc tất. Trong đó có sáu chiếc trắng và bốn chiếc xanh.", "bang": "6 chiếc trắng, 4 chiếc xanh" },
         { "noi": "Theo em, Minh dễ lấy trúng chiếc màu gì hơn?", "doan": true, "chon": ["Màu trắng", "Màu xanh"], "dap": ["Ừ, trắng nhiều hơn nên dễ trúng hơn. Nhưng dễ hơn tới mức nào thì phải tính.", "Vẫn có thể lắm chứ! Có điều chiếc trắng nhiều hơn, nên khả năng trúng cao hơn."] },
         { "noi": "Mười chiếc tất, sờ vào chiếc nào cũng như chiếc nào. Khi mọi kết quả đều dễ xảy ra như nhau, mình nói chúng đồng khả năng.", "bang": "10 kết quả **đồng khả năng**" },
         { "noi": "Trong mười kết quả ấy có sáu kết quả thuận lợi cho biến cố lấy được chiếc trắng. Vậy xác suất là bao nhiêu nhỉ?", "cho": 5 },
@@ -74,7 +76,8 @@
       "id": "c",
       "ten": "Chọn ngẫu nhiên từ một bảng",
       "giang": [
-        { "dang": "chao", "noi": "Chào em! Liên hoan lớp thiếu tiết mục. Cô bỏ tên cả lớp vào mũ, bốc trúng ai thì người ấy lên hát. Minh ở tổ một, run quá!", "hinh": { "loai": "bang", "hang": [["Số bạn", "Tổ 1", "Tổ 2", "Tổ 3"], ["Nam", "6", "3", "5"], ["Nữ", "4", "7", "5"]] } },
+        { "mo": true, "noi": "Chào em nhé! Phần ba của bài Tính xác suất bằng tỉ số: chọn ngẫu nhiên từ một cái bảng.", "dang": "chao" },
+        { "noi": "Liên hoan lớp thiếu tiết mục. Cô bỏ tên cả lớp vào mũ, bốc trúng ai thì người ấy lên hát. Minh ở tổ một, run quá!", "hinh": { "loai": "bang", "hang": [["Số bạn", "Tổ 1", "Tổ 2", "Tổ 3"], ["Nam", "6", "3", "5"], ["Nữ", "4", "7", "5"]] } },
         { "noi": "Minh hỏi nhỏ: xác suất bốc trúng một bạn tổ một là bao nhiêu nhỉ? Muốn trả lời thì cần tìm những số nào?", "cho": 5 },
         { "noi": "Cần hai số. Thứ nhất là số bạn cả lớp. Cộng hết các ô trong bảng, được ba mươi bạn.", "bang": "Cả lớp: $6 + 3 + 5 + 4 + 7 + 5 = 30$ (bạn)" },
         { "noi": "Thứ hai là số bạn tổ một. Cộng cột tổ một: sáu nam, bốn nữ, là mười bạn. Vậy xác suất là mười phần ba mươi, bằng một phần ba.", "bang": "Tổ 1: $(6 + 4)/30 = 10/30 = 1/3$" },

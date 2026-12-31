@@ -9,7 +9,8 @@
       "id": "a",
       "ten": "Lăng trụ đứng và mặt bên",
       "giang": [
-        { "dang": "chao", "noi": "Chào em! Trên bàn Hà có tờ lịch để bàn. Nhìn từ đầu này thì là tam giác, nhìn từ phía trước lại là hình chữ nhật. Khối gì lạ thế?", "hinh": { "loai": "phang", "diem": { "a": "0 0 0", "p": "0 8 0", "b": "4 0 0", "q": "4 8 0", "c": "2 0 3,5", "r": "2 8 3,5" }, "doan": "ab bc ac qr bq cr", "dut": "pq pr ap", "cao": 200 } },
+        { "mo": true, "noi": "Thầy chào em! Bài hôm nay là Hình lăng trụ đứng. Phần một: nhận ra lăng trụ đứng và tính diện tích các mặt bên.", "dang": "chao" },
+        { "noi": "Trên bàn Hà có tờ lịch để bàn. Nhìn từ đầu này thì là tam giác, nhìn từ phía trước lại là hình chữ nhật. Khối gì lạ thế?", "hinh": { "loai": "phang", "diem": { "a": "0 0 0", "p": "0 8 0", "b": "4 0 0", "q": "4 8 0", "c": "2 0 3,5", "r": "2 8 3,5" }, "doan": "ab bc ac qr bq cr", "dut": "pq pr ap", "cao": 200 } },
         { "xoa": true, "hinh": { "loai": "phang", "to": ["abc", "pqr"], "diem": { "a": "0 0 0", "p": "0 0 5", "b": "5 0 0", "q": "5 0 5", "c": "2 3 0", "r": "2 3 5" }, "doan": "ab pq qr pr bq ap", "dut": "bc ac cr", "cao": 200 }, "noi": "Thầy dựng nó đứng lên cho dễ nhìn. Trên và dưới là hai tam giác bằng nhau. Các mặt đứng xung quanh đều là hình chữ nhật." },
         { "noi": "Khối ấy tên là hình lăng trụ đứng tam giác. Hai tam giác là hai đáy. Cạnh đứng vuông góc với đáy, dài đúng bằng chiều cao." },
         { "xoa": true, "hinh": { "loai": "phang", "to": ["abcd", "pqrs"], "diem": { "a": "0 0 0", "p": "0 0 4", "b": "6 0 0", "q": "6 0 4", "c": "4,5 3 0", "r": "4,5 3 4", "d": "1,5 3 0", "s": "1,5 3 4" }, "doan": "ab pq qr rs ps bq ap", "dut": "bc cd ad cr ds", "cao": 200 }, "noi": "Đáy là tứ giác thì gọi là lăng trụ đứng tứ giác. Cái hộp chữ nhật bài trước cũng là người cùng một nhà đấy!" },
@@ -41,7 +42,8 @@
       "id": "b",
       "ten": "Thể tích hình lăng trụ đứng",
       "giang": [
-        { "dang": "chao", "noi": "Chào em! Mẹ mua miếng đậu phụ hình hộp chữ nhật. Mẹ cắt chéo một nhát từ trên xuống, được hai miếng lăng trụ tam giác.", "hinh": { "loai": "phang", "cam": "eg ae cg", "dut": "cd ad dh ac", "do": { "ab": "6 cm", "bc": "4 cm", "ae": "3 cm" }, "diem": { "a": "0 0 0", "b": "6 0 0", "c": "6 4 0", "d": "0 4 0", "e": "0 0 3", "f": "6 0 3", "g": "6 4 3", "h": "0 4 3" }, "doan": "ab bc ef fg gh eh bf ae cg", "cao": 200 } },
+        { "mo": true, "noi": "Phần hai của bài Hình lăng trụ đứng đây. Hôm nay thầy trò mình tính thể tích.", "dang": "chao" },
+        { "noi": "Mẹ mua miếng đậu phụ hình hộp chữ nhật. Mẹ cắt chéo một nhát từ trên xuống, được hai miếng lăng trụ tam giác.", "hinh": { "loai": "phang", "cam": "eg ae cg", "dut": "cd ad dh ac", "do": { "ab": "6 cm", "bc": "4 cm", "ae": "3 cm" }, "diem": { "a": "0 0 0", "b": "6 0 0", "c": "6 4 0", "d": "0 4 0", "e": "0 0 3", "f": "6 0 3", "g": "6 4 3", "h": "0 4 3" }, "doan": "ab bc ef fg gh eh bf ae cg", "cao": 200 } },
         { "noi": "Mỗi miếng bằng mấy phần miếng đậu ban đầu?", "doan": true, "chon": ["Một nửa", "Một phần ba"], "dap": ["Nhìn chuẩn đấy! Hai miếng y hệt nhau mà.", "Mẹ cắt có một nhát thôi, được hai miếng bằng nhau. Vậy mỗi miếng là một nửa."] },
         { "xoa": true, "bang": "Đáy cả miếng: $6 * 4 = 24$ (cm²)\nCả miếng: $24 * 3 = 72$ (cm³)\nMột nửa: $12 * 3 = 36$ (cm³)", "noi": "Cả miếng có đáy hai mươi tư, cao ba. Cắt đôi thì đáy còn mười hai, chiều cao vẫn thế. Vậy cứ lấy đáy nhân chiều cao." },
         { "xoa": true, "bang": "Lăng trụ đứng: $~V = S * h$\n$S$ là diện tích đáy, $h$ là chiều cao", "noi": "Lăng trụ đứng nào cũng tính như vậy. Thể tích bằng diện tích đáy nhân với chiều cao." },

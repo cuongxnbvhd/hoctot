@@ -4,7 +4,8 @@
     {
       "id": "a", "ten": "Thay chữ cho khỏi lặp",
       "giang": [
-        { "noi": "Em đếm giúp cô một việc: trong đoạn này có mấy lần viết chữ con mèo?", "bang": "Nhà em có con mèo. Con mèo rất lười. Con mèo ngủ cả ngày. Em rất quý con mèo.", "dang": "chao", "cho": 7 },
+        { "mo": true, "noi": "Cô chào em! Hôm nay học bài Nối câu cho liền mạch. Trước hết: thay chữ cho khỏi lặp.", "dang": "chao" },
+        { "noi": "Em đếm giúp cô một việc: trong đoạn này có mấy lần viết chữ con mèo?", "bang": "Nhà em có con mèo. Con mèo rất lười. Con mèo ngủ cả ngày. Em rất quý con mèo.", "cho": 7 },
         { "xoa": true, "noi": "Bốn câu mà đủ bốn lần con mèo. Viết không sai chữ nào, nhưng đọc cứ như cái đĩa bị vấp.", "bang": "Nhà em có **con mèo**. **Con mèo** rất lười. **Con mèo** ngủ cả ngày. Em rất quý **con mèo**." },
         { "xoa": true, "noi": "Lúc nói chuyện em có nói vậy đâu. Lần đầu em gọi con mèo, lần sau em gọi là nó, ai cũng hiểu.", "bang": "Nhà em có **con mèo**. **Nó** rất lười." },
         { "xoa": true, "noi": "Đó là cách thứ nhất: thay chữ. Nói rõ tên một lần, lần sau thay bằng nó, bạn ấy, bà, họ, việc ấy, chỗ ấy.", "bang": "con vật, đồ vật: **nó**\nngười: **bạn ấy, bà, bác ấy, họ**\nviệc, chỗ: **việc ấy, chỗ ấy**" },
@@ -142,7 +143,8 @@
     {
       "id": "b", "ten": "Chữ nối giữa các câu",
       "giang": [
-        { "noi": "Mấy câu văn giống như mấy toa tàu. Đứng cạnh nhau rồi, nhưng chưa móc vào nhau, thì đầu tàu chạy mất, toa ở lại.", "bang": "**Câu 1** … **Câu 2** … **Câu 3**\nmóc vào nhau bằng gì?", "dang": "chao" },
+        { "mo": true, "noi": "Mình học tiếp bài Nối câu cho liền mạch nào em. Phần hai: những chữ nối giữa các câu.", "dang": "chao" },
+        { "noi": "Mấy câu văn giống như mấy toa tàu. Đứng cạnh nhau rồi, nhưng chưa móc vào nhau, thì đầu tàu chạy mất, toa ở lại.", "bang": "**Câu 1** … **Câu 2** … **Câu 3**\nmóc vào nhau bằng gì?" },
         { "xoa": true, "noi": "Đây là đoạn của Hà. Từng câu đều đúng, mà đọc cứ rời rạc. Em tìm xem nó thiếu cái gì.", "hinh": { "loai": "vo", "dong": ["Em rất thích bơi.", "Nhà em xa hồ bơi.", "Em chỉ được đi mỗi tháng một lần.", "Em tập nín thở trong chậu nước."] }, "dang": "nghi", "cho": 6 },
         { "xoa": true, "noi": "Thiếu cái móc giữa các câu. Cô móc vào nhé. Em đọc lại xem, tàu chạy liền một mạch rồi.", "hinh": { "loai": "vo", "dong": ["Em rất thích bơi.", "**Nhưng** nhà em xa hồ bơi.", "**Vì vậy,** em chỉ được đi mỗi tháng một lần.", "**Trong lúc chờ,** em tập nín thở trong chậu nước."] }, "cho": 6 },
         { "xoa": true, "noi": "Có bốn loại móc hay dùng. Muốn thêm ý thì nói ngoài ra, hơn nữa. Muốn nói ngược lại thì dùng nhưng, tuy nhiên.", "bang": "**Thêm ý:** ngoài ra, hơn nữa\n**Ngược lại:** nhưng, tuy nhiên" },

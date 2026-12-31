@@ -4,7 +4,8 @@
     {
       "id": "a", "ten": "So sánh: tìm chỗ giống nhau",
       "giang": [
-        { "noi": "Năm ông thầy bói rủ nhau đi sờ voi. Ông sờ vòi bảo voi như con đỉa. Ông sờ chân bảo voi như cái cột đình. Cãi nhau ầm cả lên.", "bang": "vòi voi: **như con đỉa**\nchân voi: **như cái cột đình**\ntai voi: **như cái quạt thóc**", "dang": "chao" },
+        { "mo": true, "noi": "Chào em nhé! Hôm nay mình học bài So sánh, nhân hoá. Muốn so sánh thì phải tìm chỗ giống nhau.", "dang": "chao" },
+        { "noi": "Năm ông thầy bói rủ nhau đi sờ voi. Ông sờ vòi bảo voi như con đỉa. Ông sờ chân bảo voi như cái cột đình. Cãi nhau ầm cả lên.", "bang": "vòi voi: **như con đỉa**\nchân voi: **như cái cột đình**\ntai voi: **như cái quạt thóc**" },
         { "noi": "Lạ nhỉ. Các ông chưa nhìn thấy voi bao giờ, mà nghe xong mình lại hình dung ra được. Nhờ đâu thế em?", "dang": "nghi", "doan": true, "chon": ["Nhờ ví với thứ quen", "Nhờ các ông nói to"], "dap": ["Đúng rồi. Cột đình thì ai cũng thấy, nên nghe là hình dung ngay ra cái chân voi to tròn.", "Nói to thì chỉ điếc tai thôi. Em để ý xem các ông đem voi ví với những thứ gì, mình có quen không?"] },
         { "xoa": true, "noi": "Đặt hai thứ cạnh nhau vì chúng có chỗ giống, để người nghe hình dung rõ hơn. Đó là so sánh.", "bang": "**So sánh**\nđặt hai thứ cạnh nhau\nvì có **chỗ giống**" },
         { "xoa": true, "noi": "Một phép so sánh có hai bên và một chữ nối. Bên trái là thứ mình tả. Bên phải là thứ quen thuộc, đem ra để ví.", "hinh": { "loai": "cau", "manh": [["chân voi", "thứ mình tả"], ["như", "chữ nối"], ["cái cột đình", "thứ đem ví"]] } },
@@ -124,7 +125,8 @@
     {
       "id": "b", "ten": "Nhân hoá: cho vật sống như người",
       "giang": [
-        { "noi": "Sáu giờ sáng, cái đồng hồ báo thức gào lên. Nam quờ tay bịt miệng nó lại rồi ngủ tiếp. Khoan, đồng hồ có miệng à?", "bang": "Cái đồng hồ báo thức **gào lên**.", "dang": "chao" },
+        { "mo": true, "noi": "Học tiếp bài So sánh, nhân hoá nào em. Phần hai là nhân hoá: cho đồ vật, con vật vui buồn như người.", "dang": "chao" },
+        { "noi": "Sáu giờ sáng, cái đồng hồ báo thức gào lên. Nam quờ tay bịt miệng nó lại rồi ngủ tiếp. Khoan, đồng hồ có miệng à?", "bang": "Cái đồng hồ báo thức **gào lên**." },
         { "noi": "Đồng hồ biết gào thật không em?", "dang": "nghi", "doan": true, "chon": ["Không, tả cho vui thôi", "Có, nó kêu to mà"], "dap": ["Ừ, gào là việc của người. Cô mượn cho cái đồng hồ, thế là nó sống hẳn dậy.", "Kêu thì đúng là nó kêu. Nhưng gào, rồi có miệng, là chuyện của người. Cô mượn cho nó đấy."] },
         { "xoa": true, "noi": "Lấy chữ vốn để nói về người đem dùng cho con vật, cây cối, đồ đạc. Đó là nhân hoá. Nhân là người, em nhớ không?", "bang": "**Nhân hoá**\nnhân: người\nlấy chữ của **người** dùng cho **vật**" },
         { "xoa": true, "noi": "Có ba cách. Cách một, gọi vật như gọi người: bác gà trống, chị gió, ông mặt trời.", "bang": "**Cách 1:** gọi như người\n**bác** gà trống, **chị** gió, **ông** mặt trời" },
@@ -243,7 +245,8 @@
     {
       "id": "c", "ten": "Ba câu nêu tác dụng",
       "giang": [
-        { "noi": "Đề hỏi: nêu tác dụng của phép so sánh. Cả lớp Nam cùng viết một câu y như nhau. Cô chấm bài xong, thở dài.", "bang": "\"Phép so sánh giúp câu văn **sinh động, hấp dẫn**.\"", "dang": "chao" },
+        { "mo": true, "noi": "Phần ba của bài So sánh, nhân hoá rất cần khi đi thi. Em tập viết ba câu nêu tác dụng.", "dang": "chao" },
+        { "noi": "Đề hỏi: nêu tác dụng của phép so sánh. Cả lớp Nam cùng viết một câu y như nhau. Cô chấm bài xong, thở dài.", "bang": "\"Phép so sánh giúp câu văn **sinh động, hấp dẫn**.\"" },
         { "noi": "Theo em, câu ấy bị ít điểm vì sao?", "dang": "nghi", "doan": true, "chon": ["Nó chẳng nói gì về bài này", "Nó viết ngắn quá"], "dap": ["Trúng phóc. Câu ấy dán vào bài nào cũng vừa, thành ra chẳng nói gì về bài này.", "Ngắn không phải lỗi đâu. Em thử đem câu ấy dán sang bài thơ khác xem, vẫn vừa khít. Đấy mới là lỗi."] },
         { "xoa": true, "noi": "Cô cho em cái khung ba câu. Câu một gọi Tên. Câu hai nói vì sao tác giả Chọn. Câu ba nói em Thấy gì.", "bang": "**Tên:** phép gì, ở chữ nào?\n**Chọn:** giống nhau ở chỗ nào?\n**Thấy:** em hình dung ra gì?" },
         { "xoa": true, "noi": "Cô làm với câu thơ này nhé. Em đọc chậm, thử nghĩ ba ý trước cô xem.", "bang": "\"Tiếng suối trong **như** tiếng hát xa.\"\n(Hồ Chí Minh, Cảnh khuya)", "cho": 7, "dang": "nghi" },

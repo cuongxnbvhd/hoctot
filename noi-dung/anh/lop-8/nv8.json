@@ -3,7 +3,8 @@
   "y": [
     { "id": "a", "ten": "Từ và âm: Tết về quê Hà",
       "giang": [
-        { "noi": "Chào em! Giáp Tết, Hà rủ em về quê. Xe vừa đỗ đầu làng đã nghe trống tùng tùng ngoài sân đình. Chạy ra xem đi!", "bang": "🧧 **Customs and Traditions**\nphong tục và truyền thống", "dang": "chao" },
+        { "mo": true, "noi": "Chào em! Hôm nay học bài [A], [an], [the] hay để trống? Phần một: mười từ về phong tục, và hai âm cuối dễ lẫn.", "dang": "chao" },
+        { "noi": "Giáp Tết, Hà rủ em về quê. Xe vừa đỗ đầu làng đã nghe trống tùng tùng ngoài sân đình. Chạy ra xem đi!", "bang": "🧧 **Customs and Traditions**\nphong tục và truyền thống" },
         { "xoa": true, "noi": "Múa lân! Con lân gật gù, lũ trẻ chạy theo reo ầm ĩ. Giữa sân, các chú đang dựng một cây nêu cao vút.", "noi_theo": 4, "tu": [{ "c": "lion dance", "am": "/ˈlaɪən dɑːns/", "n": "múa lân", "tranh": "🦁", "vd": "The children love the **lion dance** at Tet." }, { "c": "bamboo pole", "am": "/ˌbæmˈbuː pəʊl/", "n": "cây nêu", "tranh": "🎋", "vd": "There is a tall **bamboo pole** in front of the house." }] },
         { "xoa": true, "noi": "Trong bếp, bà thả con cá chép vào chậu, chuẩn bị tiễn ông Táo về trời. Trên bàn, đồ lễ đã bày đâu ra đấy.", "noi_theo": 3, "tu": [{ "c": "carp", "am": "/kɑːp/", "n": "cá chép", "tranh": "🐟", "vd": "My grandmother buys a red **carp** at Tet." }, { "c": "offering", "am": "/ˈɒfərɪŋ/", "n": "đồ lễ", "vd": "There is an **offering** on the table." }] },
         { "xoa": true, "noi": "Sáng sớm cả nhà lên chùa. Nhà sư ra tận cổng đón. Người thì chắp tay cầu nguyện, người thì đứng ngắm cành đào.", "noi_theo": 4, "tu": [{ "c": "monk", "am": "/mʌŋk/", "n": "nhà sư", "vd": "The **monk** gets up at five o'clock." }, { "c": "pray", "am": "/preɪ/", "n": "cầu nguyện", "tranh": "🙏", "vd": "We **pray** for a good year." }, { "c": "admire", "am": "/ədˈmaɪə/", "n": "ngắm, chiêm ngưỡng", "vd": "People come here to **admire** the flowers." }] },
@@ -36,7 +37,8 @@
       ] },
     { "id": "b", "ten": "A gặp lần đầu, the gặp lại",
       "giang": [
-        { "noi": "Chào em! Nam đi học về, chưa kịp cởi cặp đã la lên: có chuyện này hay lắm! Mình ngồi xuống nghe Nam kể nhé.", "bang": "🎒 😆", "dang": "chao" },
+        { "mo": true, "noi": "Gặp lần đầu khác, gặp lại khác. Bài [A], [an], [the] hay để trống, phần hai: lúc nào [a], lúc nào [the]?", "dang": "chao" },
+        { "noi": "Nam đi học về, chưa kịp cởi cặp đã la lên: có chuyện này hay lắm! Mình ngồi xuống nghe Nam kể nhé.", "bang": "🎒 😆" },
         { "xoa": true, "noi": "Nam kể được hai câu, tới câu thứ hai thì cả nhà cười lăn. Em nghe xem trước chữ con chó có gì đổi không.", "nghe": ["There is **a** dog in the park.", "**The** dog is wearing a hat!"], "cho": 4, "dang": "nghi" },
         { "noi": "Vẫn con chó ấy, sao câu sau lại đổi chữ đứng trước?", "doan": true, "chon": ["Vì giờ ai cũng biết con chó nào rồi", "Vì con chó có thêm cái mũ"], "dang": "nghi", "dap": ["Đúng phóc! Câu trước vừa giới thiệu xong, câu sau là gặp lại người quen.", "Cái mũ buồn cười thật, nhưng không phải tại nó. Em xem câu trước vừa giới thiệu ai nào."] },
         { "xoa": true, "noi": "Mẹo đây: [a] gặp lần đầu, [the] gặp lại. Như tiếng Việt kể có một con chó, rồi con chó ấy đội mũ.", "cot": ["**a**: lần đầu\nmột con chó\n🐕 ❓", "**the**: gặp lại\ncon chó ấy\n🐕 👋"] },
@@ -82,7 +84,8 @@
       ] },
     { "id": "c", "ten": "Những chữ đi chân đất",
       "giang": [
-        { "noi": "Chào em! Nam viết thư cho bạn Tom ở London. Viết xong khoe Lan, Lan phì cười: chữ [the] rải khắp thư như vừng rắc bánh!", "bang": "✉️ the the the the", "dang": "chao" },
+        { "mo": true, "noi": "Có những chữ chẳng cần gì đứng trước, cô gọi là chữ đi chân đất. Bài [A], [an], [the] hay để trống, phần ba.", "dang": "chao" },
+        { "noi": "Nam viết thư cho bạn Tom ở London. Viết xong khoe Lan, Lan phì cười: chữ [the] rải khắp thư như vừng rắc bánh!", "bang": "✉️ the the the the" },
         { "xoa": true, "noi": "Lan chỉ cho Nam hai câu về mèo. Câu nào cũng đúng, nhưng nói hai chuyện khác nhau. Em nghe nhé.", "nghe": ["I like **the** cats in this photo.", "I like cats."], "cho": 4, "dang": "nghi" },
         { "noi": "Câu nào nói về mọi con mèo trên đời?", "doan": true, "chon": ["Câu trên", "Câu dưới"], "dang": "nghi", "dap": ["Câu trên có tấm ảnh kìa. Vậy là chỉ thích mấy con trong ảnh thôi.", "Đúng rồi. Nói chung mọi con mèo, chẳng chỉ vào con nào, nên trước nó để trống."] },
         { "xoa": true, "noi": "Vậy nói chung chung thì để trống. Đồ đếm được thì mọc đuôi [s], đồ không đếm được thì để trơn.", "cot": ["**nói chung**\nI like cat**s**.\nMilk is white.", "**chỉ rõ cái nào**\nI like **the** cats in this photo.\n**The** milk in the glass is hot."] },

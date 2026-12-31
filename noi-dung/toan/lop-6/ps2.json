@@ -9,7 +9,8 @@
       "id": "a",
       "ten": "Quy đồng mẫu số",
       "giang": [
-        { "dang": "chao", "noi": "Chào em! Thầy đố nhé. Trong ví có hai tờ năm nghìn và ba tờ hai nghìn. Tất cả là năm tờ. Nhưng nếu ai hỏi em có bao nhiêu tiền, em có trả lời là năm không?", "cot": ["2 tờ **5 nghìn**", "3 tờ **2 nghìn**"] },
+        { "mo": true, "noi": "Chào em nhé! Bài hôm nay tên là Quy đồng và so sánh. Trước hết, thầy dạy em quy đồng mẫu số.", "dang": "chao" },
+        { "noi": "Thầy đố nhé. Trong ví có hai tờ năm nghìn và ba tờ hai nghìn. Tất cả là năm tờ. Nhưng nếu ai hỏi em có bao nhiêu tiền, em có trả lời là năm không?", "cot": ["2 tờ **5 nghìn**", "3 tờ **2 nghìn**"] },
         { "noi": "Không đời nào, đúng không? Mỗi loại một giá, đâu có đếm gộp được. Em phải đổi hết ra nghìn đồng đã. Mười nghìn, với sáu nghìn. Lúc ấy mới gộp được, thành mười sáu nghìn.", "cot": ["là 10 nghìn", "là 6 nghìn"] },
         { "xoa": true, "noi": "Phân số cũng thế. Một phần sáu với ba phần tư là hai loại miếng, to nhỏ khác nhau. Để nguyên thế này thì khó so, mà cộng cũng chưa được.", "hinh": {"loai":"thanh","ds":[{"tu":1,"mau":6,"nhan":"$1/6$"},{"tu":3,"mau":4,"nhan":"$3/4$"}]} },
         { "noi": "Muốn gộp được, mình phải cắt lại cho mọi miếng to bằng nhau. Việc ấy có cái tên nghe rất oai, là quy đồng mẫu số. Thật ra chỉ là đổi về cùng một loại thôi.", "bang": "**Quy đồng** = đổi về **cùng một mẫu**" },
@@ -45,7 +46,8 @@
       "id": "b",
       "ten": "So sánh hai phân số",
       "giang": [
-        { "dang": "chao", "noi": "Chào em! Nam với Hà đang cãi nhau, chẳng ai chịu ai. Nam sút bốn quả, vào ba. Hà sút bảy quả, vào năm. Bạn nào cũng bảo mình sút chuẩn hơn.", "cot": ["**Nam:** vào $3/4$ số quả", "**Hà:** vào $5/7$ số quả"] },
+        { "mo": true, "noi": "Em ngồi vào bàn chưa? Vẫn là bài Quy đồng và so sánh, giờ tới chỗ hay nhất: so sánh hai phân số.", "dang": "chao" },
+        { "noi": "Nam với Hà đang cãi nhau, chẳng ai chịu ai. Nam sút bốn quả, vào ba. Hà sút bảy quả, vào năm. Bạn nào cũng bảo mình sút chuẩn hơn.", "cot": ["**Nam:** vào $3/4$ số quả", "**Hà:** vào $5/7$ số quả"] },
         { "noi": "Em làm trọng tài nhé. Chưa cần tính, cứ nhìn rồi đoán thôi. Ai sút chuẩn hơn?", "doan": true, "chon": ["Nam", "Hà", "Bằng nhau"], "dap": ["Em nghiêng về Nam à? Khoan công bố vội, trọng tài thì phải có bằng chứng. Mình đi tìm nhé.", "Hà vào nhiều quả hơn thật. Nhưng Hà cũng được sút nhiều lần hơn. Mình đi tìm bằng chứng nhé.", "Đúng là hai bạn sát nhau lắm, nhìn bằng mắt khó mà biết. Mình đi tìm bằng chứng nhé."] },
         { "xoa": true, "noi": "Làm việc dễ trước đã. Nếu các miếng to bằng nhau thì sao? Ba phần bảy với năm phần bảy, em nhìn hình là biết ngay.", "hinh": {"loai":"thanh","ds":[{"tu":3,"mau":7,"nhan":"$3/7$"},{"tu":5,"mau":7,"nhan":"$5/7$"}]} },
         { "noi": "Miếng to như nhau, thì bên nào nhiều miếng hơn, bên ấy lớn hơn. Nói theo kiểu toán học là: cùng mẫu dương, tử lớn hơn thì phân số lớn hơn.", "bang": "$3/7 < 5/7$ vì $3 < 5$" },

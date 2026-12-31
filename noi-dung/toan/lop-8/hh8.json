@@ -9,7 +9,8 @@
       "id": "a",
       "ten": "Giống nhau, khác cỡ",
       "giang": [
-        { "dang": "chao", "noi": "Chào em! Trong hộp bút của em có cái ê ke nhỏ. Trên bảng, thầy có cái ê ke bằng gỗ to đùng. Trông chúng y như hai anh em.", "hinh": { "loai": "phang", "diem": { "B": "0 0", "C": "5 0", "A": "B 60 C 30", "E": "7 0", "F": "9,25 0", "D": "E 60 F 30" }, "doan": "ABCA DEFD", "cao": 200 } },
+        { "mo": true, "noi": "Hôm nay thầy dạy em bài Tam giác đồng dạng: hai hình giống hệt nhau, chỉ khác cỡ.", "dang": "chao" },
+        { "noi": "Trong hộp bút của em có cái ê ke nhỏ. Trên bảng, thầy có cái ê ke bằng gỗ to đùng. Trông chúng y như hai anh em.", "hinh": { "loai": "phang", "diem": { "B": "0 0", "C": "5 0", "A": "B 60 C 30", "E": "7 0", "F": "9,25 0", "D": "E 60 F 30" }, "doan": "ABCA DEFD", "cao": 200 } },
         { "noi": "Ê ke của thầy to hơn hẳn. Vậy các góc của nó có lớn hơn góc ê ke của em không?", "doan": true, "chon": ["Có, nó to mà", "Không, bằng nhau"], "dap": ["Nhiều bạn cũng nghĩ thế. Mình áp thử hai cái vào nhau xem sao.", "Chắc chưa? Mình áp thử hai cái vào nhau cho rõ."] },
         { "xoa": true, "noi": "Áp góc nhỏ vào góc to: khít hoàn toàn. Ba góc bằng nhau từng đôi một, chỉ có các cạnh là dài ra, và cùng dài ra một số lần như nhau.", "hinh": { "loai": "phang", "diem": { "B": "0 0", "C": "5 0", "A": "B 60 C 30", "E": "7 0", "F": "9,25 0", "D": "E 60 F 30" }, "doan": "ABCA DEFD", "cao": 200, "goc": [["ABC", "", 1], ["DEF", "", 1], ["BCA", "", 2], ["EFD", "", 2]], "vuong": "BAC EDF" } },
         { "xoa": true, "noi": "Hai tam giác như thế gọi là đồng dạng: giống nhau về dáng, có thể khác nhau về cỡ. Góc thì bằng, cạnh thì tỉ lệ.", "bang": "$tg(ABC) ~~ tg(DEF)$ nghĩa là:\n$~goc(A) = goc(D)$, $~goc(B) = goc(E)$, $~goc(C) = goc(F)$\n$~AB/DE = BC/EF = AC/DF$" },
@@ -42,7 +43,8 @@
       "id": "b",
       "ten": "Ba cách nhận ra đồng dạng",
       "giang": [
-        { "dang": "chao", "noi": "Chào em! Nhà Minh vừa đi cắm trại về. Minh muốn may cho con mèo một cái lều tí hon, mặt trước giống hệt cái lều to.", "hinh": { "loai": "phang", "diem": { "B": "0 0", "C": "5 0", "A": "B 55 C 55", "E": "7 0", "F": "9 0", "D": "E 55 F 55" }, "doan": "ABCA DEFD", "cao": 190 } },
+        { "mo": true, "noi": "Lại là thầy đây! Bài Tam giác đồng dạng, phần hai: ba cách nhận ra hai tam giác đồng dạng.", "dang": "chao" },
+        { "noi": "Nhà Minh vừa đi cắm trại về. Minh muốn may cho con mèo một cái lều tí hon, mặt trước giống hệt cái lều to.", "hinh": { "loai": "phang", "diem": { "B": "0 0", "C": "5 0", "A": "B 55 C 55", "E": "7 0", "F": "9 0", "D": "E 55 F 55" }, "doan": "ABCA DEFD", "cao": 190 } },
         { "noi": "Muốn cho giống hệt, Minh có phải đo đủ cả ba góc, cả ba cạnh của lều to không?", "doan": true, "chon": ["Phải đo đủ", "Đo vài cái thôi"], "dap": ["Làm thế thì chắc ăn, nhưng con mèo ngủ gật mất. Có cách nhanh hơn đấy.", "Khôn đấy! Vậy đo mấy cái, và đo cái nào đây?"] },
         { "xoa": true, "noi": "Hai tam giác bằng nhau có ba cách nhận ra. Đồng dạng cũng có ba cách, gần như y hệt. Chỉ khác là cạnh thì tỉ lệ, chứ không cần bằng.", "bang": "Cạnh: **tỉ lệ**\nGóc: **bằng nhau**" },
         { "xoa": true, "noi": "Cách thứ nhất, cạnh cạnh cạnh: ba cạnh của tam giác này tỉ lệ với ba cạnh của tam giác kia.", "hinh": { "loai": "phang", "diem": { "B": "0 0", "C": "6 0", "A": "2,25 3,307", "E": "8 0", "F": "17 0", "D": "11,375 4,961" }, "doan": "ABCA DEFD", "cao": 102, "do": { "AB": "4", "BC": "6", "AC": "5", "DE": "6", "EF": "9", "DF": "7,5" } }, "bang": "$4/6 = 6/9 = 5/(7,5)$: đồng dạng **c.c.c**" },

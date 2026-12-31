@@ -3,7 +3,8 @@
   "y": [
     { "id": "a", "ten": "Từ và âm: đài truyền hình trong thùng giấy",
       "giang": [
-        { "noi": "Chào em! Minh khoét thùng các tông thành cái ti vi, chui đầu vào rồi hắng giọng: đài lớp mình xin chào! Cả lớp kéo ghế ngồi xem.", "bang": "📺\n**Television**\nti vi, truyền hình", "dang": "chao" },
+        { "mo": true, "noi": "Chào em! Mình leo núi mới, bắt đầu từ bài Và, nhưng, nên, vì. Phần một: từ mới về ti vi, và âm phải thò lưỡi.", "dang": "chao" },
+        { "noi": "Minh khoét thùng các tông thành cái ti vi, chui đầu vào rồi hắng giọng: đài lớp mình xin chào! Cả lớp kéo ghế ngồi xem.", "bang": "📺\n**Television**\nti vi, truyền hình" },
         { "xoa": true, "noi": "Ti vi thùng giấy của Minh cũng có số kênh, có giờ chiếu đàng hoàng. Xem hài trước nhé.", "noi_theo": 4, "tu": [{ "c": "channel", "am": "/ˈtʃænl/", "n": "kênh ti vi", "tranh": "📺", "vd": "There are a lot of films on this **channel**." }, { "c": "programme", "am": "/ˈprəʊɡræm/", "n": "chương trình", "vd": "My favourite **programme** starts at eight." }, { "c": "comedy", "am": "/ˈkɒmədi/", "n": "phim hài", "tranh": "😂", "vd": "This **comedy** is great fun." }] },
         { "xoa": true, "noi": "Minh thò một con thú nhồi bông ra khỏi thùng, vẫy vẫy cái đuôi. Hàng ghế đầu reo ầm lên.", "noi_theo": 3, "tu": [{ "c": "dolphin", "am": "/ˈdɒlfɪn/", "n": "cá heo", "tranh": "🐬", "vd": "We saw a **dolphin** in the sea." }, { "c": "cute", "am": "/kjuːt/", "n": "dễ thương", "vd": "Look at this **cute** little cat!" }] },
         { "xoa": true, "noi": "Tới tiết mục được chờ nhất: Lan hát, Nam múa gậy, cả lớp giơ tay chấm điểm. Ai cũng muốn giải nhất.", "noi_theo": 3, "tu": [{ "c": "talent show", "am": "/ˈtælənt ʃəʊ/", "n": "cuộc thi tài năng", "tranh": "🎤", "vd": "My sister sang in a **talent show**." }, { "c": "compete", "am": "/kəmˈpiːt/", "n": "thi đấu", "vd": "Ten students **compete** in this show." }] },
@@ -35,7 +36,8 @@
       ] },
     { "id": "b", "ten": "And, but, or: ba tấm biển nối câu",
       "giang": [
-        { "noi": "Chào em! Tối thứ Bảy, nhà Nam năm người mà chỉ có một cái điều khiển ti vi. Ai cũng giành phần nói, ồn như cái chợ.", "bang": "👨👩👵👦👧\n5 người\n📺 1 cái điều khiển", "dang": "chao" },
+        { "mo": true, "noi": "Muốn nối hai câu thì có ba tấm biển. Bài Và, nhưng, nên, vì, phần hai: [and], [but], [or].", "dang": "chao" },
+        { "noi": "Tối thứ Bảy, nhà Nam năm người mà chỉ có một cái điều khiển ti vi. Ai cũng giành phần nói, ồn như cái chợ.", "bang": "👨👩👵👦👧\n5 người\n📺 1 cái điều khiển" },
         { "xoa": true, "noi": "Nam nói liền hai câu. Hai câu này mở đầu y như nhau, em nghe xem khúc giữa đổi chữ nào.", "nghe": ["I like football, **and** my dad likes football, too.", "I like football, **but** my mum likes comedies."], "cho": 5, "dang": "nghi" },
         { "noi": "Vừa nghe tới chữ [but], em đoán được gì về nửa câu sau?", "doan": true, "chon": ["Sắp nói thêm ý giống", "Sắp quay ngược lại"], "dang": "nghi", "dap": ["Giống thì là chữ kia cơ em, bố với Nam cùng thích bóng đá. Còn mẹ thì sao nhỉ?", "Tinh lắm! Hai bố con một phe, tới mẹ thì quay ngoắt sang phim hài."] },
         { "xoa": true, "noi": "[And] như dấu cộng: thêm một ý cùng chiều. [But] như biển quay đầu xe: đang đi xuôi, bỗng ngược lại.", "cot": ["➕ **and**\nIt is short **and** fun.", "↩️ **but**\nIt is short, **but** it isn't fun."] },
@@ -81,7 +83,8 @@
       ] },
     { "id": "c", "ten": "So, because: một miếng keo thôi",
       "giang": [
-        { "noi": "Chào em! Lớp Mai dán giấy mời xem cuộc thi tài năng. Nam sợ rơi nên dán hai lớp keo chồng lên nhau, dính luôn cả tay vào tường.", "bang": "📄 🖐️", "dang": "chao" },
+        { "mo": true, "noi": "Chữ vì, chữ nên, em nói suốt ngày rồi. Bài Và, nhưng, nên, vì, phần ba: [so], [because], chỉ một miếng keo thôi.", "dang": "chao" },
+        { "noi": "Lớp Mai dán giấy mời xem cuộc thi tài năng. Nam sợ rơi nên dán hai lớp keo chồng lên nhau, dính luôn cả tay vào tường.", "bang": "📄 🖐️" },
         { "xoa": true, "noi": "Trong lúc gỡ tay cho Nam, em nghe hai câu này. Cùng một chuyện, mà chữ nối đổi, hai nửa câu cũng đổi chỗ.", "nghe": ["It was late, **so** we went home.", "We went home **because** it was late."], "cho": 5, "dang": "nghi" },
         { "noi": "Chữ nào đứng ngay trước lí do?", "doan": true, "chon": ["so", "because"], "dang": "nghi", "dap": ["Sau [so] là chuyện đi về cơ. Đi về là kết quả, còn muộn rồi mới là lí do.", "Trúng phóc! Vì muộn rồi nên mới về. Sau [because] là lí do."] },
         { "xoa": true, "noi": "[Because] là vì, kéo lí do theo sau. [So] là nên, kéo kết quả theo sau, trước nó có dấu phẩy.", "cot": ["❓ **because** + lí do\nI ate two cakes **because** I was hungry.", "👉 **so** + kết quả\nI was hungry, **so** I ate two cakes."], "bang": "**ate** (đã ăn)" },

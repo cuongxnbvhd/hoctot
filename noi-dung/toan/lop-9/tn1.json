@@ -9,7 +9,8 @@
       "id": "a",
       "ten": "Hình trụ từ đâu ra?",
       "giang": [
-        { "dang": "chao", "noi": "Chào em! Toà nhà lớn hay có cửa xoay. Cánh cửa là hình chữ nhật, quay quanh cái trục đứng. Quay hết một vòng, em hình dung nó quét ra khối gì?", "hinh": { "loai": "phang", "diem": { "A": "0 4", "B": "0 0", "C": "2 0", "D": "2 4", "m": "0 4,7", "n": "0 -0,7" }, "doan": "ABCDA", "to": ["ABCD"], "dut": "mn", "ben": { "A": "trai", "B": "trai" }, "cao": 190 }, "cho": 4 },
+        { "mo": true, "noi": "Chào em! Bài hôm nay là Hình trụ. Trước hết, thầy trò mình xem hình trụ từ đâu ra.", "dang": "chao" },
+        { "noi": "Toà nhà lớn hay có cửa xoay. Cánh cửa là hình chữ nhật, quay quanh cái trục đứng. Quay hết một vòng, em hình dung nó quét ra khối gì?", "hinh": { "loai": "phang", "diem": { "A": "0 4", "B": "0 0", "C": "2 0", "D": "2 4", "m": "0 4,7", "n": "0 -0,7" }, "doan": "ABCDA", "to": ["ABCD"], "dut": "mn", "ben": { "A": "trai", "B": "trai" }, "cao": 190 }, "cho": 4 },
         { "xoa": true, "noi": "Nó quét ra một hình trụ, thẳng và tròn đều như lon sữa. Cạnh nằm trên trục thì đứng yên, cạnh đối diện chạy vòng quanh thành mặt cong.", "hinh": { "loai": "khoi", "k": "tru", "r": "2", "h": "4", "quay": true, "ten": { "I": "A", "O": "B", "A": "C", "C": "D" }, "cao": 190 } },
         { "noi": "Còn hai cạnh trên và dưới thì sao? Chúng quét ra hai hình tròn bằng nhau, một ở trên, một ở dưới. Đó là hai đáy của hình trụ.", "bang": "$BC$ và $AD$ quét ra **hai đáy**" },
         { "xoa": true, "noi": "Gọi tên cho quen nhé. Nét cam là bán kính đáy. Nét xanh là chiều cao, tức khoảng cách giữa hai đáy. Biết hai số này là biết hết hình trụ.", "hinh": { "loai": "khoi", "k": "tru", "r": "3", "h": "5", "do": { "r": "R", "h": "h" }, "cao": 160 }, "bang": "Bán kính đáy $R$, chiều cao $h$" },
@@ -43,7 +44,8 @@
       "id": "b",
       "ten": "Diện tích: bóc nhãn lon sữa",
       "giang": [
-        { "dang": "chao", "noi": "Chào em! Lấy một lon sữa, rạch nhãn giấy theo đường thẳng đứng, bóc ra rồi trải phẳng lên bàn. Miếng giấy ấy có hình gì?", "hinh": { "loai": "khoi", "k": "tru", "r": "4", "h": "10", "to": "xq", "cam": "AC", "cao": 180 }, "cho": 4 },
+        { "mo": true, "noi": "Học tiếp bài Hình trụ nào em. Phần hai tính diện tích, bằng cách bóc nhãn một lon sữa.", "dang": "chao" },
+        { "noi": "Lấy một lon sữa, rạch nhãn giấy theo đường thẳng đứng, bóc ra rồi trải phẳng lên bàn. Miếng giấy ấy có hình gì?", "hinh": { "loai": "khoi", "k": "tru", "r": "4", "h": "10", "to": "xq", "cam": "AC", "cao": 180 }, "cho": 4 },
         { "xoa": true, "noi": "Một hình chữ nhật! Cạnh đứng của nó vốn chạy dọc theo lon, nên bằng chiều cao của lon.", "hinh": { "loai": "khoi", "k": "trai-tru", "r": "2", "h": "5", "day": false, "to": "xq", "do": { "h": "h" }, "cao": 160 } },
         { "noi": "Thế còn cạnh nằm ngang? Nhớ lại lúc chưa bóc, cạnh ấy quấn vừa đúng một vòng quanh đáy lon. Vậy nó dài bằng gì?", "cho": 5 },
         { "xoa": true, "noi": "Bằng chu vi đáy, tức hai pi nhân bán kính. Nhân với chiều cao là ra diện tích miếng giấy. Đó chính là diện tích xung quanh của hình trụ.", "hinh": { "loai": "khoi", "k": "trai-tru", "r": "2", "h": "5", "day": false, "to": "xq", "do": { "h": "h", "dai": "2πR" }, "cao": 130 }, "bang": "$~S_xq = 2pi R * h$" },
@@ -76,7 +78,8 @@
       "id": "c",
       "ten": "Thể tích: bồn nước trên mái nhà",
       "giang": [
-        { "dang": "chao", "noi": "Chào em! Trên mái nhà có bồn nước hình trụ, đường kính đáy một mét, cao một mét ba. Nó chứa được chừng bao nhiêu lít nước? Đâu thể đổ từng can vào mà đếm!", "hinh": { "loai": "khoi", "k": "tru", "r": "0,5", "h": "1,3", "do": { "d": "1 m", "h": "1,3 m" }, "cao": 180 }, "cho": 4 },
+        { "mo": true, "noi": "Còn một phần nữa là xong bài Hình trụ. Phần ba: cách tính thể tích của nó.", "dang": "chao" },
+        { "noi": "Trên mái nhà có bồn nước hình trụ, đường kính đáy một mét, cao một mét ba. Nó chứa được chừng bao nhiêu lít nước? Đâu thể đổ từng can vào mà đếm!", "hinh": { "loai": "khoi", "k": "tru", "r": "0,5", "h": "1,3", "do": { "d": "1 m", "h": "1,3 m" }, "cao": 180 }, "cho": 4 },
         { "xoa": true, "noi": "Lấy đồng xu mà nghĩ. Xếp chồng các đồng xu lên, ta được một hình trụ. Lớp nào cũng to bằng đáy, càng chồng cao thì càng nhiều lớp.", "hinh": { "loai": "khoi", "phan": [{ "k": "tru", "r": "3", "h": "1" }, { "k": "tru", "r": "3", "h": "1" }, { "k": "tru", "r": "3", "h": "1" }, { "k": "tru", "r": "3", "h": "1" }, { "k": "tru", "r": "3", "h": "1" }, { "k": "tru", "r": "3", "h": "1" }], "cao": 190 } },
         { "xoa": true, "noi": "Vậy thể tích bằng diện tích đáy nhân chiều cao, y như hình lăng trụ lớp dưới. Đáy là hình tròn nên thành pi nhân bán kính bình phương nhân chiều cao.", "bang": "$~V = S_đ * h$\n$~V = pi R^2 h$" },
         { "xoa": true, "noi": "Áp dụng cho bồn nước. Đường kính một mét thì bán kính không phẩy năm. Bấm máy một lượt, được khoảng một phẩy không hai một mét khối.", "kh": "tru r=0,5 h=1,3", "bang": "Đường kính 1 m nên $~R = 0,5$\n$~V = pi*0,5^2*1,3 ~= 1,021$ (m³)" },

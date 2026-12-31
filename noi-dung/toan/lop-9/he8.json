@@ -9,7 +9,8 @@
       "id": "a",
       "ten": "Hai người làm chung một việc",
       "giang": [
-        { "dang": "chao", "noi": "Chào em! Gói hết thúng bánh chưng, mẹ làm một mình mất ba giờ, Nam làm một mình mất sáu giờ. Hai mẹ con cùng gói thì mấy giờ xong? Đoán thử nhé.", "bang": "Mẹ gói một mình: 3 giờ\nNam gói một mình: 6 giờ", "doan": true, "chon": ["4 giờ rưỡi", "2 giờ"], "dap": ["Ơ, mẹ làm một mình có ba giờ, thêm Nam giúp mà lại lâu hơn à? Mình cùng tính lại xem.", "Em đoán hay đấy! Giờ mình tìm xem vì sao lại đúng là hai giờ."] },
+        { "mo": true, "noi": "Chào em nhé! Bài hôm nay là Làm chung việc, phần trăm. Phần một: hai người cùng làm một việc.", "dang": "chao" },
+        { "noi": "Gói hết thúng bánh chưng, mẹ làm một mình mất ba giờ, Nam làm một mình mất sáu giờ. Hai mẹ con cùng gói thì mấy giờ xong? Đoán thử nhé.", "bang": "Mẹ gói một mình: 3 giờ\nNam gói một mình: 6 giờ", "doan": true, "chon": ["4 giờ rưỡi", "2 giờ"], "dap": ["Ơ, mẹ làm một mình có ba giờ, thêm Nam giúp mà lại lâu hơn à? Mình cùng tính lại xem.", "Em đoán hay đấy! Giờ mình tìm xem vì sao lại đúng là hai giờ."] },
         { "noi": "Mỗi giờ mẹ xong một phần ba thúng, Nam xong một phần sáu. Cộng lại là nửa thúng. Một giờ được nửa thúng, vậy hai giờ là hết.", "bang": "Mỗi giờ: $1/3 + 1/6 = 1/2$ (công việc)" },
         { "xoa": true, "noi": "Bí quyết đây: đừng cộng số giờ, hãy cộng phần việc làm được trong một giờ. Còn cả công việc, dù to hay nhỏ, mình coi là một.", "bang": "Cả công việc: **1**\nMột mình 6 giờ xong: mỗi giờ được $1/6$ công việc" },
         { "xoa": true, "noi": "Giờ hỏi ngược lại. Hai đội cùng sơn trường, sáu ngày thì xong. Còn nếu đội một làm bốn ngày, đội hai làm chín ngày, thì cũng vừa xong.", "bang": "Cùng làm 6 ngày: xong\nĐội một 4 ngày, đội hai 9 ngày: xong\nMỗi đội làm một mình thì mấy ngày?" },
@@ -42,7 +43,8 @@
       "id": "b",
       "ten": "Tăng, giảm theo phần trăm",
       "giang": [
-        { "dang": "chao", "noi": "Chào em! Cửa hàng treo biển: áo giảm hai mươi phần trăm, quần giảm mười. Giá trên thẻ cộng lại năm trăm nghìn, Hà chỉ trả bốn trăm hai mươi. Mỗi món giá bao nhiêu?", "bang": "Giá trên thẻ: áo + quần = 500 nghìn\nÁo giảm 20%, quần giảm 10%\nPhải trả: 420 nghìn", "cho": 5 },
+        { "mo": true, "noi": "Mình học nốt bài Làm chung việc, phần trăm. Phần cuối: tăng, giảm theo phần trăm.", "dang": "chao" },
+        { "noi": "Cửa hàng treo biển: áo giảm hai mươi phần trăm, quần giảm mười. Giá trên thẻ cộng lại năm trăm nghìn, Hà chỉ trả bốn trăm hai mươi. Mỗi món giá bao nhiêu?", "bang": "Giá trên thẻ: áo + quần = 500 nghìn\nÁo giảm 20%, quần giảm 10%\nPhải trả: 420 nghìn", "cho": 5 },
         { "dang": "nghi", "xoa": true, "noi": "Hỏi nhỏ trước đã: giảm hai mươi phần trăm thì mình còn phải trả mấy phần trăm?", "bang": "Áo giá $x$ nghìn, giảm 20%", "cho": 3 },
         { "noi": "Tám mươi phần trăm! Tức là không phẩy tám lần giá cũ. Còn quần giảm mười phần trăm thì phải trả không phẩy chín lần.", "bang": "Áo phải trả: $100% - 20% = 80%$, là $0,8x$\nQuần phải trả: $100% - 10% = 90%$, là $0,9y$" },
         { "xoa": true, "noi": "Một phương trình cho giá trên thẻ, một phương trình cho số tiền phải trả. Có hệ rồi.", "bang": "$~he(x + y = 500; 0,8x + 0,9y = 420)$" },

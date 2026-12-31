@@ -12,7 +12,8 @@
         "Vậy nên, lần tới khi làm sai, bạn đừng sợ mình bé đi. Người dám nhận lỗi mới là người đang lớn."
       ] },
       "giang": [
-        {"xoa":true,"noi":"Lên xe về quê, Nam với anh trai tranh nhau ghế cạnh cửa sổ. Anh hét to hơn. Bố chỉ hỏi một câu: vì sao con phải ngồi đó?","bang":"Bố: “**Vì sao** con phải ngồi đó?”","dang":"chao"},
+        { "mo": true, "noi": "Hôm nay mình học bài Đọc văn nghị luận. Cô ví nó như cái bàn: có mặt bàn, và những cái chân.", "dang": "chao" },
+        {"xoa":true,"noi":"Lên xe về quê, Nam với anh trai tranh nhau ghế cạnh cửa sổ. Anh hét to hơn. Bố chỉ hỏi một câu: vì sao con phải ngồi đó?","bang":"Bố: “**Vì sao** con phải ngồi đó?”"},
         {"noi":"Theo em, bố sẽ cho ai ngồi ghế ấy?","dang":"nghi","doan":true,"chon":["Người nói có lí hơn","Người hét to hơn"],"dap":["Bố công bằng thế chứ. Nam bảo con hay say xe, lần trước nôn ra áo anh. Thế là được ghế.","Hét to thì bố chỉ thêm đau đầu thôi. Nam bảo con hay say xe, lần trước nôn ra áo anh. Thế là được ghế."]},
         {"xoa":true,"noi":"Bài văn nghị luận cũng làm việc ấy. Nó muốn mình tin một điều, và đưa ra lí để mình tin.","bang":"**Văn nghị luận:** muốn người đọc **tin** một điều,\nnên đưa ra lí lẽ, bằng chứng"},
         {"xoa":true,"noi":"Em hình dung một cái bàn. Mặt bàn là vấn đề bài đang bàn. Sách gọi là luận đề.","bang":"**Luận đề** = mặt bàn\n(cả bài bàn chuyện gì, muốn ta tin điều gì)"},
@@ -71,7 +72,8 @@
         "Tinh thần yêu nước cũng như các thứ của quý. Có khi được trưng bày trong tủ kính, trong bình pha lê, rõ ràng dễ thấy. Nhưng cũng có khi cất giấu kín đáo trong rương, trong hòm. Bổn phận của chúng ta là làm cho những của quý kín đáo ấy đều được đưa ra trưng bày. Nghĩa là phải ra sức giải thích, tuyên truyền, tổ chức, lãnh đạo, làm cho tinh thần yêu nước của tất cả mọi người đều được thực hành vào công việc yêu nước, công việc kháng chiến."
       ], "chu": [["xâm lăng","đem quân sang cướp nước"],["kiều bào","người Việt Nam sống ở nước ngoài"],["hậu phương","vùng ở phía sau, không trực tiếp đánh giặc"],["tòng quân","đi bộ đội"],["điền chủ","người có nhiều ruộng đất"],["bổn phận","việc mình phải làm"]] },
       "giang": [
-        {"xoa":true,"noi":"Cả nhà vào công viên, em Lan muốn xem voi. Đi vòng ba lượt vẫn quay lại chỗ bán kem. Bố bèn ra cổng, chụp lại tấm bản đồ.","bang":"Ba vòng công viên,\nvẫn về **chỗ bán kem**","dang":"chao"},
+        { "mo": true, "noi": "Bút chì đâu rồi em? Bài Đọc văn nghị luận, phần hai: vẽ bản đồ cho một bài văn.", "dang": "chao" },
+        {"xoa":true,"noi":"Cả nhà vào công viên, em Lan muốn xem voi. Đi vòng ba lượt vẫn quay lại chỗ bán kem. Bố bèn ra cổng, chụp lại tấm bản đồ.","bang":"Ba vòng công viên,\nvẫn về **chỗ bán kem**"},
         {"noi":"Tấm bản đồ ấy có vẽ từng cái cây, từng cái ghế không nhỉ?","dang":"nghi","doan":true,"chon":["Không, chỉ vẽ lối đi","Có, vẽ hết"],"dap":["Đúng, vẽ hết thì ai mà xem nổi. Chỉ vẽ cái chính thôi.","Vẽ hết thì tấm bản đồ to bằng cả công viên mất. Người ta chỉ vẽ cái chính thôi."]},
         {"xoa":true,"noi":"Bài nghị luận dài cũng dễ lạc như thế. Mình vẽ cho nó một tấm bản đồ, chỉ ghi ý lớn. Đó là sơ đồ bài.","bang":"**Sơ đồ bài** = bản đồ:\nchỉ ghi ý lớn, bỏ chi tiết"},
         {"xoa":true,"noi":"Bước một. Mỗi đoạn, em đọc kĩ câu đầu và câu cuối. Ý lớn hay nằm ở đấy lắm.","bang":"**Bước 1:** đọc câu **đầu** và câu **cuối** mỗi đoạn"},

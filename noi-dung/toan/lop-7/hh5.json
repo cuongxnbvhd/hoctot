@@ -9,7 +9,8 @@
       "id": "a",
       "ten": "Cạnh dài, cạnh ngắn",
       "giang": [
-        { "dang": "chao", "noi": "Chào em! Giữa công viên có bãi cỏ. Đường lát gạch thì đi vòng từ A qua B rồi tới C. Thế mà ai cũng thích băng thẳng từ A sang C.", "hinh": { "loai": "phang", "diem": { "A": "0 0", "B": "5 0", "C": "5 3" }, "doan": "ABC", "cam": "AC" } },
+        { "mo": true, "noi": "Chào em! Hôm nay học bài Cạnh, góc và đường đặc biệt. Phần đầu so cạnh dài với cạnh ngắn.", "dang": "chao" },
+        { "noi": "Giữa công viên có bãi cỏ. Đường lát gạch thì đi vòng từ A qua B rồi tới C. Thế mà ai cũng thích băng thẳng từ A sang C.", "hinh": { "loai": "phang", "diem": { "A": "0 0", "B": "5 0", "C": "5 3" }, "doan": "ABC", "cam": "AC" } },
         { "noi": "Cứ cho là được phép giẫm lên cỏ đi. Băng thẳng như thế có lúc nào lại dài hơn đi vòng không?", "doan": true, "chon": ["Không bao giờ", "Cũng có lúc"], "dap": ["Chắc như đinh đóng cột nhỉ! Điều em vừa nói là cả một định lí đấy.", "Thử vẽ xem có hình nào như thế không. Thầy đoán là em tìm mãi cũng không ra."] },
         { "xoa": true, "noi": "Trong tam giác, cộng hai cạnh bất kỳ luôn lớn hơn cạnh còn lại. Đi vòng lúc nào cũng xa hơn đi thẳng.", "hinh": { "loai": "phang", "cao": 150, "diem": { "A": "0 0", "B": "5 0", "C": "5 3" }, "doan": "ABC", "cam": "AC" }, "bang": "$~AB + BC > AC$" },
         { "xoa": true, "noi": "Vậy ba que tính dài hai, ba và sáu xăng ti mét, có ghép thành tam giác được không? Em tưởng tượng thử xem.", "bang": "Ba que: 2 cm, 3 cm, 6 cm", "cho": 5 },
@@ -42,7 +43,8 @@
       "id": "b",
       "ten": "Trọng tâm của tam giác",
       "giang": [
-        { "dang": "chao", "noi": "Chào em! Cắt một hình tam giác bằng bìa cứng, rồi đặt nó nằm thăng bằng trên một đầu ngón tay. Chọn sai chỗ là nó rơi ngay.", "hinh": { "loai": "phang", "diem": { "B": "0 0", "C": "6 0", "A": "B 65 C 45" }, "doan": "ABCA", "to": ["ABC"] } },
+        { "mo": true, "noi": "Trong lòng tam giác có một điểm rất hay. Bài Cạnh, góc và đường đặc biệt, phần hai: trọng tâm của tam giác.", "dang": "chao" },
+        { "noi": "Cắt một hình tam giác bằng bìa cứng, rồi đặt nó nằm thăng bằng trên một đầu ngón tay. Chọn sai chỗ là nó rơi ngay.", "hinh": { "loai": "phang", "diem": { "B": "0 0", "C": "6 0", "A": "B 65 C 45" }, "doan": "ABCA", "to": ["ABC"] } },
         { "noi": "Có đúng một chỗ đặt được. Em đoán chỗ ấy tìm bằng cách nào?", "doan": true, "chon": ["Thử mãi rồi cũng ra", "Kẻ vài đường là ra"], "dap": ["Thử thì cũng ra, mà rơi bìa nhiều lần đấy. Thầy chỉ em cách kẻ là ra ngay.", "Nhanh nhạy lắm! Mà kẻ đường nào bây giờ? Xem nhé."] },
         { "xoa": true, "noi": "Nối một đỉnh với trung điểm của cạnh đối diện, ta được một đường trung tuyến. Tam giác có ba đỉnh, nên có ba đường trung tuyến.", "hinh": { "loai": "phang", "diem": { "B": "0 0", "C": "6 0", "A": "B 65 C 45", "M": "BC 1/2" }, "doan": "ABCA", "cao": 170, "cam": "AM", "bang": "BM MC" }, "bang": "**Trung tuyến**: nối đỉnh với trung điểm cạnh đối diện" },
         { "xoa": true, "noi": "Kẻ đủ cả ba đường. Em nhìn kỹ giữa hình xem, có gì lạ không?", "hinh": { "loai": "phang", "diem": { "B": "0 0", "C": "6 0", "A": "B 65 C 45", "M": "BC 1/2", "N": "CA 1/2", "P": "AB 1/2" }, "doan": "ABCA", "cam": "AM BN CP" }, "cho": 4 },
@@ -75,7 +77,8 @@
       "id": "c",
       "ten": "Phân giác, trung trực, đường cao",
       "giang": [
-        { "dang": "chao", "noi": "Chào em! Minh, Nam, Hà chơi cướp cờ, mỗi bạn đứng ở một góc sân. Cắm lá cờ ở đâu, để ba bạn chạy quãng đường dài bằng nhau?", "hinh": { "loai": "phang", "diem": { "B": "0 0", "C": "6 0", "A": "B 65 C 50" }, "doan": "ABCA", "cao": 180, "chu": { "A": "Minh", "B": "Nam", "C": "Hà" }, "cham": "ABC" } },
+        { "mo": true, "noi": "Mình còn phần ba của bài Cạnh, góc và đường đặc biệt. Hôm nay gặp ba đường: phân giác, trung trực, đường cao.", "dang": "chao" },
+        { "noi": "Minh, Nam, Hà chơi cướp cờ, mỗi bạn đứng ở một góc sân. Cắm lá cờ ở đâu, để ba bạn chạy quãng đường dài bằng nhau?", "hinh": { "loai": "phang", "diem": { "B": "0 0", "C": "6 0", "A": "B 65 C 50" }, "doan": "ABCA", "cao": 180, "chu": { "A": "Minh", "B": "Nam", "C": "Hà" }, "cham": "ABC" } },
         { "noi": "Em đoán xem nên cắm cờ ở đâu?", "doan": true, "chon": ["Ở trọng tâm", "Phải tìm cách khác"], "dap": ["Trọng tâm lo chuyện thăng bằng thôi, chưa chắc cách đều ba bạn đâu. Mình tìm thử nhé.", "Biết nghi ngờ là tốt! Trọng tâm lo chuyện thăng bằng thôi. Mình tìm chỗ khác nhé."] },
         { "xoa": true, "noi": "Lo cho Nam với Hà trước. Cờ phải cách đều hai bạn, tức là nằm trên đường trung trực. Bài khoan giếng đã chỉ cho mình rồi.", "hinh": { "loai": "phang", "diem": { "B": "0 0", "C": "6 0", "A": "B 65 C 50", "m": "BC 1/2", "n": "CA 1/2", "p": "AB 1/2", "a": "m 90 1", "b": "n 220 1", "o": "ma x nb", "z": "m 90 3" }, "doan": "ABCA", "cao": 170, "cam": "mz", "bang": "Bm mC", "vuong": "Cmz", "chu": { "A": "Minh", "B": "Nam", "C": "Hà" } }, "bang": "Trên **trung trực**: cách đều Nam và Hà" },
         { "xoa": true, "noi": "Giờ lo cho Minh với Hà, thêm một đường trung trực nữa. Vậy cắm cờ ở đâu thì vừa lòng cả ba bạn?", "hinh": { "loai": "phang", "diem": { "B": "0 0", "C": "6 0", "A": "B 65 C 50", "m": "BC 1/2", "n": "CA 1/2", "p": "AB 1/2", "a": "m 90 1", "b": "n 220 1", "o": "ma x nb", "z": "m 90 3", "w": "n 220 3" }, "doan": "ABCA", "cam": "mz nw", "vuong": "Cmz Anw", "chu": { "A": "Minh", "B": "Nam", "C": "Hà" } }, "cho": 5 },

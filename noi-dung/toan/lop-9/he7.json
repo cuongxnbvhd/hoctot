@@ -9,7 +9,8 @@
       "id": "a",
       "ten": "Hai xe đi lại phía nhau",
       "giang": [
-        { "dang": "chao", "noi": "Chào em! Nhà Nam cách nhà Hà sáu cây số. Hai bạn cùng lúc đạp xe lại phía nhau để trả truyện. Mỗi giờ, hai bạn gần nhau thêm bao nhiêu?", "bang": "Nam: 14 km/h\nHà: 10 km/h\nHai nhà cách nhau 6 km", "cho": 5 },
+        { "mo": true, "noi": "Chào em! Hôm nay học bài Lập hệ: chuyển động. Mở đầu là hai xe đi lại phía nhau.", "dang": "chao" },
+        { "noi": "Nhà Nam cách nhà Hà sáu cây số. Hai bạn cùng lúc đạp xe lại phía nhau để trả truyện. Mỗi giờ, hai bạn gần nhau thêm bao nhiêu?", "bang": "Nam: 14 km/h\nHà: 10 km/h\nHai nhà cách nhau 6 km", "cho": 5 },
         { "noi": "Nam đi được mười bốn, Hà đi được mười, nên gần thêm hai mươi tư cây số. Mà chỉ cách nhau sáu cây, thế thì một phần tư giờ là gặp.", "bang": "$14 + 10 = 24$ (km mỗi giờ)\n$6 : 24 = 1/4$ (giờ), tức là 15 phút" },
         { "xoa": true, "noi": "Mọi bài chuyển động đều dựa vào một câu: quãng đường bằng vận tốc nhân thời gian. Đi ngược chiều mà gặp nhau, thì hai quãng đường ghép lại vừa đủ cả đoạn.", "bang": "Quãng đường = vận tốc · thời gian\nGặp nhau: quãng xe này + quãng xe kia = **cả đoạn**" },
         { "xoa": true, "noi": "Làm một bài thật nhé. Ô tô và xe máy cùng lúc đi lại phía nhau, hai giờ thì gặp. Mỗi giờ ô tô đi hơn xe máy ba mươi cây số.", "bang": "Hai nơi cách nhau 220 km, đi 2 giờ thì gặp\nÔ tô nhanh hơn xe máy 30 km/h" },
@@ -41,7 +42,8 @@
       "id": "b",
       "ten": "Đến sớm và đến muộn",
       "giang": [
-        { "dang": "chao", "noi": "Chào em! Bố chở cả nhà về quê ăn giỗ. Bố nhẩm: chạy bốn mươi cây số một giờ thì muộn một giờ, chạy sáu mươi thì sớm một giờ. Quê cách nhà bao xa?", "bang": "40 km/h: muộn 1 giờ\n60 km/h: sớm 1 giờ", "cho": 5 },
+        { "mo": true, "noi": "Đi nhanh thì đến sớm, đi chậm thì đến muộn. Đó là phần hai của bài Lập hệ: chuyển động.", "dang": "chao" },
+        { "noi": "Bố chở cả nhà về quê ăn giỗ. Bố nhẩm: chạy bốn mươi cây số một giờ thì muộn một giờ, chạy sáu mươi thì sớm một giờ. Quê cách nhà bao xa?", "bang": "40 km/h: muộn 1 giờ\n60 km/h: sớm 1 giờ", "cho": 5 },
         { "dang": "nghi", "noi": "Vận tốc thay đổi, thời gian cũng thay đổi. Vậy trong chuyện này có thứ gì nằm im, không đổi không em?", "cho": 4 },
         { "noi": "Quãng đường! Bố chạy nhanh hay chạy chậm thì quê vẫn ở chỗ cũ. Chìa khoá của mọi bài đến sớm, đến muộn nằm ở đúng chỗ này.", "bang": "**Quãng đường không đổi**" },
         { "xoa": true, "noi": "Gọi quãng đường là x cây số, thời gian dự định là y giờ. Muộn một giờ thì đi mất y cộng một giờ. Sớm một giờ thì chỉ đi y trừ một.", "hinh": { "loai": "bang", "hang": [["Bố chạy", "Vận tốc", "Thời gian"], ["Chậm", "40", "$y + 1$"], ["Nhanh", "60", "$y - 1$"]] }, "bang": "Quãng đường: $x$ km. Dự định: $y$ giờ" },
@@ -76,7 +78,8 @@
       "id": "c",
       "ten": "Xuôi dòng, ngược dòng",
       "giang": [
-        { "dang": "chao", "noi": "Chào em! Ở siêu thị có thang cuốn. Đứng đúng chiều thì vèo cái tới nơi. Có bạn nghịch đi ngược chiều, bước hoài chẳng tới. Em nghĩ vì sao?", "bang": "Đi cùng chiều thang: tới nhanh\nĐi ngược chiều thang: bước hoài chẳng tới", "cho": 4 },
+        { "mo": true, "noi": "Hai phần trước mình chạy xe, phần này thì đi ca nô. Học nốt bài Lập hệ: chuyển động, chuyện xuôi dòng và ngược dòng.", "dang": "chao" },
+        { "noi": "Ở siêu thị có thang cuốn. Đứng đúng chiều thì vèo cái tới nơi. Có bạn nghịch đi ngược chiều, bước hoài chẳng tới. Em nghĩ vì sao?", "bang": "Đi cùng chiều thang: tới nhanh\nĐi ngược chiều thang: bước hoài chẳng tới", "cho": 4 },
         { "noi": "Đi cùng chiều, thang đẩy thêm cho mình. Đi ngược chiều, thang kéo mình lùi lại. Dòng sông với chiếc ca nô cũng y như thế.", "bang": "Cùng chiều: được **cộng** thêm\nNgược chiều: bị **trừ** bớt" },
         { "xoa": true, "noi": "Lúc nước đứng yên, ca nô chạy x cây số một giờ, gọi là vận tốc riêng. Nước chảy y cây số một giờ. Xuôi dòng thì cộng, ngược dòng thì trừ.", "bang": "Vận tốc riêng: $x$, vận tốc dòng nước: $y$\nXuôi dòng: $x + y$\nNgược dòng: $x - y$" },
         { "xoa": true, "noi": "Ca nô chạy xuôi sáu mươi cây số hết hai giờ, quay về hết ba giờ. Em tính xem, xuôi thì mỗi giờ mấy cây số, ngược thì mỗi giờ mấy cây số?", "bang": "Xuôi 60 km: 2 giờ\nNgược 60 km: 3 giờ", "cho": 5 },

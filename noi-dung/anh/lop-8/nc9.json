@@ -3,7 +3,8 @@
   "y": [
     { "id": "a", "ten": "Từ và âm: con quái vật trên mặt trăng",
       "giang": [
-        { "noi": "Chào em! Tối nay cả nhóm lên sân thượng nhà Hà ngắm trăng. Nam ghé mắt vào ống kính rồi hét toáng: có quái vật tám chân trên mặt trăng!", "bang": "🌕 🔭 😱\n**Life on Other Planets**\nsự sống trên hành tinh khác", "dang": "chao" },
+        { "mo": true, "noi": "Tới bài cuối của núi này rồi em! Kể lại câu hỏi, phần một: từ mới về vũ trụ, và cách lên giọng, xuống giọng.", "dang": "chao" },
+        { "noi": "Tối nay cả nhóm lên sân thượng nhà Hà ngắm trăng. Nam ghé mắt vào ống kính rồi hét toáng: có quái vật tám chân trên mặt trăng!", "bang": "🌕 🔭 😱\n**Life on Other Planets**\nsự sống trên hành tinh khác" },
         { "xoa": true, "noi": "Cả nhóm xô nhau lại xem. Ôi, con gì mà to thế, lại còn ngoe nguẩy chân nữa.", "noi_theo": 3, "tu": [{ "c": "telescope", "am": "/ˈtelɪskəʊp/", "n": "kính thiên văn", "tranh": "🔭", "vd": "My uncle has a big **telescope**." }, { "c": "creature", "am": "/ˈkriːtʃə/", "n": "sinh vật", "vd": "This **creature** lives under the sea." }, { "c": "alien", "am": "/ˈeɪliən/", "n": "người ngoài hành tinh", "tranh": "👽", "vd": "I saw an **alien** in a film." }] },
         { "xoa": true, "noi": "Hà lấy khăn lau ống kính. Quái vật biến mất: hoá ra là một con nhện con! Giờ mới thấy rõ mặt trăng này.", "noi_theo": 3, "tu": [{ "c": "surface", "am": "/ˈsɜːfɪs/", "n": "bề mặt", "vd": "The **surface** of this table is very clean." }, { "c": "crater", "am": "/ˈkreɪtə/", "n": "hố lớn trên mặt trăng", "vd": "There is a big **crater** on the moon." }] },
         { "xoa": true, "noi": "Bố Hà kể, người lên đó đi một bước là bay lên, nhẹ như bóng bay.", "noi_theo": 4, "tu": [{ "c": "astronaut", "am": "/ˈæstrənɔːt/", "n": "phi hành gia", "tranh": "🧑‍🚀", "vd": "The **astronaut** is sleeping now." }, { "c": "gravity", "am": "/ˈɡrævəti/", "n": "trọng lực", "vd": "There is not much **gravity** on the moon." }] },
@@ -35,7 +36,8 @@
       ] },
     { "id": "b", "ten": "Bố hỏi gì đấy con?",
       "giang": [
-        { "noi": "Chào em! Bố gọi về, mẹ đang gội đầu, xà phòng đầy tai. Nam nghe máy hộ. Mẹ gọi với ra: bố hỏi gì đấy con?", "bang": "📞 👨 ➡️ 👦 ➡️ 👩 🧼", "dang": "chao" },
+        { "mo": true, "noi": "Ai hỏi gì, em kể lại được không? Bài Kể lại câu hỏi, phần hai: nghe một câu hỏi rồi thuật lại cho người khác.", "dang": "chao" },
+        { "noi": "Bố gọi về, mẹ đang gội đầu, xà phòng đầy tai. Nam nghe máy hộ. Mẹ gọi với ra: bố hỏi gì đấy con?", "bang": "📞 👨 ➡️ 👦 ➡️ 👩 🧼" },
         { "xoa": true, "noi": "Kể lại câu nói thì em biết rồi. Giờ là kể lại một câu hỏi. Em nghe kĩ câu hỏi thật rồi tới câu kể.", "nghe": ["Where **do you live**?", "She **asked me** where **I lived**."], "bang": "**asked** (đã hỏi)", "cho": 6, "dang": "nghi" },
         { "noi": "Sang câu kể thì chữ nào biến mất?", "doan": true, "chon": ["where", "do"], "dang": "nghi", "dap": ["Em nhìn lại xem, chữ hỏi vẫn còn nguyên đấy. Có chữ khác đã lặng lẽ đi về rồi.", "Tinh mắt lắm! Bác trực [do] đi về, vì đây đâu còn là câu hỏi nữa, chỉ là câu kể thôi."] },
         { "xoa": true, "noi": "Câu hỏi kể lại là câu hỏi đã nguội. Không ai đợi trả lời nữa, nên nó quay về làm câu kể: người trước, việc sau.", "bang": "🔥 Where **do you live?**\n🧊 She asked me where **I lived.**\n**asked** + ai + chữ hỏi + người + động từ lùi" },

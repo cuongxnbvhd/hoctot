@@ -3,7 +3,8 @@
   "y": [
     { "id": "a", "ten": "Biển báo: ai được, ai không",
       "giang": [
-        { "noi": "Chào em! Bể bơi dán tấm biển [No running]. Nam dịch: không có ai chạy cả. Thế là Nam chạy cho có người! Oạch một cái, ướt cả quần áo.", "bang": "🏊 **NO RUNNING**", "dang": "chao" },
+        { "mo": true, "noi": "Hôm nay mình học bài Biển báo, tin nhắn. Gặp cái biển thì hỏi ngay: ai được, ai không?", "dang": "chao" },
+        { "noi": "Bể bơi dán tấm biển [No running]. Nam dịch: không có ai chạy cả. Thế là Nam chạy cho có người! Oạch một cái, ướt cả quần áo.", "bang": "🏊 **NO RUNNING**" },
         { "xoa": true, "noi": "Biển thì chật, nên người ta bớt chữ đi. Em nhìn hai câu này, câu dưới nói đủ thì là gì?", "bang": "NO RUNNING\n= You **mustn't** run here.", "cho": 4, "dang": "nghi" },
         { "noi": "Vậy trên biển, thấy chữ [No] đứng trước một việc thì hiểu là gì?", "doan": true, "chon": ["Ở đây cấm làm việc ấy", "Ở đây không ai làm việc ấy"], "dang": "nghi", "dap": ["Đúng rồi. Trên biển, [No] là cấm. Nam mà biết sớm thì đã khỏi ngã.", "Nam cũng hiểu thế, rồi ngã đấy. Trên biển, [No] nghĩa là cấm em ạ."] },
         { "xoa": true, "noi": "Cả một rừng biển báo, gom lại có ba kiểu thôi: cấm, nhờ, và chỉ dành cho ai.", "cot": ["**NO** PHONES\n**PLEASE** BE QUIET\nSTUDENTS **ONLY**", "cấm dùng điện thoại\nnhờ giữ yên lặng\nchỉ học sinh được vào"] },
@@ -50,7 +51,8 @@
     { "id": "b", "ten": "Tin nhắn: ai gửi, nhờ việc gì",
       "bai": { "ten": "Four messages for Nam", "doan": ["Hi Nam! I'm at the supermarket with Dad. Can you feed the cat and wash the rice, please? We'll be home at half past five. Love, Mum", "Hi Nam, I left my maths notebook in your bag yesterday. Please bring it to school tomorrow morning. I need it! Thanks. Minh", "Dear Nam, It's my birthday on Saturday, and there's a small party at my house. It starts at three o'clock. Would you like to come? Please tell me before Thursday. Hà", "Hi, little brother! My train is late, so I won't be home for dinner. Please keep some chicken for me. Lan"], "chu": [["supermarket", "siêu thị"], ["feed", "cho ăn"], ["left", "để quên"], ["notebook", "vở ghi"], ["bring", "mang đến"], ["keep", "để dành"]] },
       "giang": [
-        { "noi": "Chào em! Mẹ để tờ giấy trên bàn: [The fish is for the cat]. Nam đọc mỗi chữ [fish], mừng quá, ăn sạch đĩa cá. Con mèo ngồi nhìn Nam, không nói gì.", "bang": "📝 “The fish is for the cat.”", "dang": "chao" },
+        { "mo": true, "noi": "Mở tin nhắn ra, việc đầu tiên là gì? Bài Biển báo, tin nhắn, phần hai: tin này ai gửi, nhờ việc gì.", "dang": "chao" },
+        { "noi": "Mẹ để tờ giấy trên bàn: [The fish is for the cat]. Nam đọc mỗi chữ [fish], mừng quá, ăn sạch đĩa cá. Con mèo ngồi nhìn Nam, không nói gì.", "bang": "📝 “The fish is for the cat.”" },
         { "xoa": true, "noi": "Đọc tin nhắn mà bỏ sót một chữ là khổ con mèo ngay. Em đọc tờ giấy này xem ai viết, viết cho ai.", "bang": "Hi Hà,\nCan you water the flowers, please? I'm at work.\nThanks!\nMum", "cho": 5, "dang": "nghi" },
         { "noi": "Tờ giấy này do ai viết?", "doan": true, "chon": ["Hà viết", "Mẹ viết"], "dang": "nghi", "dap": ["Tên Hà nằm ở dòng đầu, sau chữ chào, tức là người ta chào Hà. Người viết kí tên ở cuối cơ.", "Đúng rồi, người viết thường kí tên ở cuối."] },
         { "noi": "Tên ở đầu là người nhận, tên ở cuối là người gửi. Thư dài mấy cũng thế, nhìn hai chỗ ấy trước đã.", "cot": ["Hi **Hà**, / Dear **Hà**,\nLove, **Mum**", "người nhận\nngười gửi"] },

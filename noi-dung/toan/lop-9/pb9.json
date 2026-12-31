@@ -9,7 +9,8 @@
       "id": "a",
       "ten": "Xe nhanh, xe chậm",
       "giang": [
-        { "dang": "chao", "noi": "Chào em! Hai xe khách cùng chạy tuyến một trăm năm mươi cây số. Xe nhanh mỗi giờ đi hơn mười cây, nên tới sớm hơn ba mươi phút. Mỗi xe chạy nhanh bao nhiêu?", "bang": "Quãng đường: 150 km\nHơn 10 km/h, sớm hơn 30 phút", "cho": 4 },
+        { "mo": true, "noi": "Bài mới tên là Chuyển động, năng suất. Phần một: một xe chạy nhanh, một xe chạy chậm.", "dang": "chao" },
+        { "noi": "Hai xe khách cùng chạy tuyến một trăm năm mươi cây số. Xe nhanh mỗi giờ đi hơn mười cây, nên tới sớm hơn ba mươi phút. Mỗi xe chạy nhanh bao nhiêu?", "bang": "Quãng đường: 150 km\nHơn 10 km/h, sớm hơn 30 phút", "cho": 4 },
         { "xoa": true, "noi": "Em đã biết kẻ bảng từ hồi học phương trình có ẩn ở mẫu. Gọi vận tốc xe chậm là x. Thời gian thì lấy quãng đường chia cho vận tốc.", "hinh": { "loai": "bang", "hang": [["Hai xe", "Xe chậm", "Xe nhanh"], ["Quãng đường (km)", "150", "150"], ["Vận tốc (km/h)", "$x$", "$x + 10$"], ["Thời gian (giờ)", "$150/x$", "$150/(x + 10)$"]] } },
         { "xoa": true, "noi": "Xe chậm đi lâu hơn, nên lấy thời gian xe chậm trừ thời gian xe nhanh. Ba mươi phút phải đổi thành nửa giờ trước đã.", "bang": "$~150/x - 150/(x + 10) = 1/2$" },
         { "noi": "Khử mẫu: nhân hai vế với hai lần tích hai mẫu. Vế trái thu gọn còn ba nghìn, thế là có phương trình bậc hai.", "bang": "$~300(x + 10) - 300x = x(x + 10)$\n$~x^2 + 10x - 3000 = 0$" },
@@ -42,7 +43,8 @@
       "id": "b",
       "ten": "Làm nhanh hơn, làm chung",
       "giang": [
-        { "dang": "chao", "noi": "Chào em! Tổ của Minh phải trồng hai trăm bốn mươi cây. Mỗi giờ các bạn trồng hơn dự định mười cây, nên xong sớm hai giờ. Dự định mỗi giờ trồng mấy cây?", "bang": "Tất cả: 240 cây\nMỗi giờ hơn 10 cây, sớm 2 giờ", "cho": 4 },
+        { "mo": true, "noi": "Bài cuối của núi này rồi em ơi! Chuyển động, năng suất, phần hai: làm nhanh hơn, và làm chung.", "dang": "chao" },
+        { "noi": "Tổ của Minh phải trồng hai trăm bốn mươi cây. Mỗi giờ các bạn trồng hơn dự định mười cây, nên xong sớm hai giờ. Dự định mỗi giờ trồng mấy cây?", "bang": "Tất cả: 240 cây\nMỗi giờ hơn 10 cây, sớm 2 giờ", "cho": 4 },
         { "xoa": true, "noi": "Nhìn có quen không? Tổng số cây giống quãng đường. Số cây mỗi giờ giống vận tốc. Vậy cũng kẻ bảng ba dòng y như bài xe cộ.", "hinh": { "loai": "bang", "hang": [["Trồng cây", "Dự định", "Thực tế"], ["Tổng số cây", "240", "240"], ["Mỗi giờ (cây)", "$x$", "$x + 10$"], ["Số giờ", "$240/x$", "$240/(x + 10)$"]] } },
         { "xoa": true, "noi": "Dự định thì lâu hơn hai giờ. Lập phương trình, khử mẫu, rồi tính đen ta phẩy, là ba mươi lăm bình phương.", "bang": "$~240/x - 240/(x + 10) = 2$\n$~x^2 + 10x - 1200 = 0$\n$~phay(delta) = 25 + 1200 = 1225 = 35^2$" },
         { "xoa": true, "noi": "Loại số âm, còn lại ba mươi. Dự định mỗi giờ trồng ba mươi cây. Thử lại: tám giờ với sáu giờ, đúng là sớm hai giờ.", "bang": "$~x_1 = 30$ (nhận), $~x_2 = -40$ (loại)\n$240 : 30 = 8$, $240 : 40 = 6$" },

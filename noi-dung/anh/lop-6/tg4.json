@@ -3,7 +3,8 @@
   "y": [
     { "id": "a", "ten": "Từ và âm: gian hàng đổi rác lấy cây",
       "giang": [
-        { "noi": "Chào em! Góc sân trường có một gian hàng lạ lắm: không lấy tiền, chỉ nhận đồ bỏ đi. Mang hai chục cái chai tới là được một cây hoa.", "bang": "♻️ ➡️ 🌱\n**Our Greener World**\nthế giới xanh hơn của mình", "dang": "chao" },
+        { "mo": true, "noi": "Cô chào em! Hôm nay học bài Nếu thì. Phần một: những từ để bàn chuyện môi trường, và nhịp to nhỏ trong câu.", "dang": "chao" },
+        { "noi": "Góc sân trường có một gian hàng lạ lắm: không lấy tiền, chỉ nhận đồ bỏ đi. Mang hai chục cái chai tới là được một cây hoa.", "bang": "♻️ ➡️ 🌱\n**Our Greener World**\nthế giới xanh hơn của mình" },
         { "xoa": true, "noi": "Sau giờ ra chơi, Hà đi quanh sân nhặt được cả túi. Thứ người ta vứt đi, qua tay Hà lại thành đồ dùng được.", "noi_theo": 3, "tu": [{ "c": "pick up", "am": "/ˌpɪk ˈʌp/", "n": "nhặt lên", "vd": "**Pick up** that bottle, please." }, { "c": "rubbish", "am": "/ˈrʌbɪʃ/", "n": "rác", "tranh": "🗑️", "vd": "Don't throw your **rubbish** in the river." }] },
         { "xoa": true, "noi": "Bên trong gian hàng dán ba chữ to. Đun chảy ra làm đồ mới. Giữ nguyên mà dùng thêm lần nữa. Và bớt đi một chút.", "noi_theo": 4, "tu": [{ "c": "recycle", "am": "/ˌriːˈsaɪkl/", "n": "tái chế", "tranh": "♻️", "vd": "We can **recycle** old paper and bottles." }, { "c": "reuse", "am": "/ˌriːˈjuːz/", "n": "dùng lại", "vd": "We **reuse** our shopping bags every week." }, { "c": "reduce", "am": "/rɪˈdjuːs/", "n": "giảm bớt", "vd": "Walk to school to **reduce** the number of cars." }] },
         { "xoa": true, "noi": "Quần áo còn lành thì giặt sạch, gói lại, gửi cho người cần. Nam xách tới hẳn hai cái hộp to đùng.", "noi_theo": 4, "tu": [{ "c": "wrap", "am": "/ræp/", "n": "gói lại", "tranh": "🎁", "vd": "Can you **wrap** this book for me?" }, { "c": "container", "am": "/kənˈteɪnə/", "n": "hộp đựng", "tranh": "📦", "vd": "I put the cakes in a big **container**." }, { "c": "charity", "am": "/ˈtʃærəti/", "n": "hội từ thiện", "vd": "My family gives old clothes to **charity**." }] },
@@ -35,7 +36,8 @@
       ] },
     { "id": "b", "ten": "If: công tắc và bóng đèn",
       "giang": [
-        { "noi": "Chào em! Nam vặn vòi nước đợi đầy chậu, rồi nghe tiếng ti vi hay quá, chạy tót ra phòng khách. Nước vẫn chảy ào ào.", "bang": "🚰 💦 📺", "dang": "chao" },
+        { "mo": true, "noi": "Bật công tắc thì đèn sáng, em nhỉ? Bài Nếu thì, phần hai: câu có chữ [if] cũng chạy y như thế.", "dang": "chao" },
+        { "noi": "Nam vặn vòi nước đợi đầy chậu, rồi nghe tiếng ti vi hay quá, chạy tót ra phòng khách. Nước vẫn chảy ào ào.", "bang": "🚰 💦 📺" },
         { "xoa": true, "noi": "Chị Nam nói với vào một câu, câu dưới ấy. Em nghe xem nó khác câu trên ở chỗ nào, trước dấu phẩy và sau dấu phẩy.", "nghe": ["The tap is on. The floor is wet.", "**If** the tap **is** on, the floor **will be** wet."], "bang": "**if** (nếu)\n**tap** (vòi nước), **wet** (ướt)", "cho": 5, "dang": "nghi" },
         { "noi": "Chữ [will] nằm ở bên nào của câu dưới?", "doan": true, "chon": ["Bên có if", "Bên không có if"], "dang": "nghi", "dap": ["Em nhìn lại nhé. Bên có [if] là chữ [is], hiện tại thôi. Vé nằm bên kia dấu phẩy.", "Mắt tinh lắm! Bên có [if] chỉ là [is], còn vé tương lai nằm bên kia."] },
         { "xoa": true, "noi": "Cứ nghĩ tới công tắc và bóng đèn. Bên [if] là công tắc: phải bật nó trước. Bên kia là bóng đèn: bật rồi thì đèn mới sáng.", "cot": ["🔘 **công tắc**\nIf the tap is on,\nnếu vòi còn mở", "💡 **bóng đèn**\nthe floor will be wet.\nthì sàn sẽ ướt"] },

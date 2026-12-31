@@ -9,7 +9,8 @@
       "id": "a",
       "ten": "Thám tử tìm a và b",
       "giang": [
-        { "dang": "chao", "noi": "Chào em! Hôm nay em làm thám tử. Có một đường thẳng bỏ trốn, chỉ để lại công thức bị che mất hai số. Việc của em là tìm lại hai số ấy.", "bang": "$~y = ax + b$, với $a$ và $b$ đang bị che" },
+        { "mo": true, "noi": "Thầy trò mình tới bài Tìm hàm số bậc nhất rồi. Phần một, em làm thám tử đi tìm a và b.", "dang": "chao" },
+        { "noi": "Có một đường thẳng bỏ trốn, chỉ để lại công thức bị che mất hai số. Việc của em là tìm lại hai số ấy.", "bang": "$~y = ax + b$, với $a$ và $b$ đang bị che" },
         { "noi": "Theo em, cần ít nhất mấy dấu vết thì tìm ra được?", "doan": true, "chon": ["1 dấu vết", "2 dấu vết"], "dap": ["Thử xem nhé. Có hai số cần tìm, mà mỗi dấu vết thường chỉ giúp mình lần ra một số thôi.", "Có tố chất thám tử đấy! Hai số cần tìm, nên thường cần hai dấu vết."] },
         { "xoa": true, "noi": "Dấu vết thứ nhất: nó song song với đường y bằng hai x. Dấu vết thứ hai: nó đi qua điểm A có toạ độ một, năm. Từ dấu vết đầu, em biết ngay số nào?", "bang": "Song song với $~y = 2x$\nĐi qua $A(1; 5)$", "cho": 5 },
         { "noi": "Song song thì cùng hệ số góc, nên a bằng hai. Tìm được một nửa rồi đấy.", "bang": "$~a = 2$, nên $~y = 2x + b$" },
@@ -43,7 +44,8 @@
       "id": "b",
       "ten": "Hàm số trong chuyện thật",
       "giang": [
-        { "dang": "chao", "noi": "Chào em! Hè này bể bơi gần nhà bán vé hai kiểu. Vé lẻ, mỗi lần ba mươi nghìn. Hoặc mua thẻ một trăm nghìn, rồi mỗi lần vào chỉ trả mười nghìn.", "cot": ["**Vé lẻ:** mỗi lần 30 nghìn", "**Có thẻ:** mua thẻ 100 nghìn, mỗi lần 10 nghìn"] },
+        { "mo": true, "noi": "Hàm số không chỉ nằm trong vở đâu em. Bài Tìm hàm số bậc nhất, phần hai: hàm số trong những chuyện thật.", "dang": "chao" },
+        { "noi": "Hè này bể bơi gần nhà bán vé hai kiểu. Vé lẻ, mỗi lần ba mươi nghìn. Hoặc mua thẻ một trăm nghìn, rồi mỗi lần vào chỉ trả mười nghìn.", "cot": ["**Vé lẻ:** mỗi lần 30 nghìn", "**Có thẻ:** mua thẻ 100 nghìn, mỗi lần 10 nghìn"] },
         { "noi": "Hà định đi bơi tám lần. Em đoán xem, kiểu nào rẻ hơn?", "doan": true, "chon": ["Vé lẻ", "Có thẻ"], "dap": ["Tránh được khoản một trăm nghìn lúc đầu, nghe cũng ham. Mình tính thử cho Hà nhé.", "Tính toán đâu ra đấy! Mình viết ra cho Hà xem nhé."] },
         { "xoa": true, "noi": "Gọi số lần bơi là x, số tiền là y nghìn đồng. Vé lẻ thì y bằng ba mươi x. Còn có thẻ thì sao, em viết thử xem?", "bang": "Vé lẻ, mỗi lần 30 nghìn: $~y = 30x$\nThẻ 100 nghìn, rồi mỗi lần 10 nghìn: $~y = ?$", "cho": 5 },
         { "xoa": true, "noi": "Mỗi lần mười nghìn, nên có mười x. Cộng một trăm nghìn trả một lần lúc đầu. Tám lần thì vé lẻ hết hai trăm bốn mươi, có thẻ chỉ một trăm tám mươi.", "bang": "Vé lẻ: $~y = 30x$. Với 8 lần: $30 * 8 = 240$\nCó thẻ: $~y = 10x + 100$. Với 8 lần: $10 * 8 + 100 = 180$" },

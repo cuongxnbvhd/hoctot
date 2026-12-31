@@ -3,7 +3,8 @@
   "y": [
     { "id": "a", "ten": "Từ và âm: bạn Tom ở nhờ một tuần",
       "giang": [
-        { "noi": "Chào em! Nhà Hà đón Tom, một bạn ở nước khác, về ở cùng một tuần. Bữa đầu tiên, Tom cầm đũa mà gắp mãi không nổi miếng đậu.", "bang": "🧳 🥢\n**Lifestyles**\nlối sống", "dang": "chao" },
+        { "mo": true, "noi": "Hôm nay cô trò mình tới bài Nhìn chữ, chọn thì. Phần một: từ và âm, có bạn Tom ở nhờ một tuần.", "dang": "chao" },
+        { "noi": "Nhà Hà đón Tom, một bạn ở nước khác, về ở cùng một tuần. Bữa đầu tiên, Tom cầm đũa mà gắp mãi không nổi miếng đậu.", "bang": "🧳 🥢\n**Lifestyles**\nlối sống" },
         { "xoa": true, "noi": "Hà khoanh tay chào ông bà, Tom thì chìa tay ra bắt. Mỗi nơi một nếp, chẳng ai sai cả.", "noi_theo": 4, "tu": [{ "c": "lifestyle", "am": "/ˈlaɪfstaɪl/", "n": "lối sống", "vd": "People in the city have a busy **lifestyle**." }, { "c": "greet", "am": "/ɡriːt/", "n": "chào hỏi", "tranh": "👋", "vd": "The students always **greet** their teacher." }, { "c": "habit", "am": "/ˈhæbɪt/", "n": "thói quen", "vd": "Reading before bedtime is a good **habit**." }] },
         { "xoa": true, "noi": "Chiều đến, hai bạn ra phố ăn bánh rán nóng ở hàng bà Tư. Bà bưng ra nhanh thoăn thoắt, Tom ăn liền sáu cái.", "noi_theo": 3, "tu": [{ "c": "street food", "am": "/ˈstriːt fuːd/", "n": "đồ ăn đường phố", "tranh": "🍢", "vd": "We love the **street food** in this city." }, { "c": "serve", "am": "/sɜːv/", "n": "phục vụ", "tranh": "🛎️", "vd": "They **serve** very good chicken here." }] },
         { "xoa": true, "noi": "Tom kể ở nhà tự giặt đồ, tự đi tàu tới trường. Sáng nào cũng cuống cuồng cho kịp chuyến tàu bảy giờ.", "noi_theo": 3, "tu": [{ "c": "independent", "am": "/ˌɪndɪˈpendənt/", "n": "tự lập", "vd": "My brother is only ten, but he is very **independent**." }, { "c": "hurry", "am": "/ˈhʌri/", "n": "vội vã", "tranh": "🏃", "vd": "We have a lot of time. Don't **hurry**!" }] },
@@ -35,7 +36,8 @@
       ] },
     { "id": "b", "ten": "If vòng hai: tờ giao kèo trên tủ lạnh",
       "giang": [
-        { "noi": "Chào em! Sáng nay trên cửa tủ lạnh nhà Mai có tờ giấy lạ, chữ của bố: Giao kèo trong nhà, đọc kĩ rồi kí. Mai đọc to cho cả nhà nghe.", "bang": "📜 🖊️", "dang": "chao" },
+        { "mo": true, "noi": "Em còn nhớ chữ [if] không? Bài Nhìn chữ, chọn thì, phần hai: gặp lại nó, kĩ hơn một chút.", "dang": "chao" },
+        { "noi": "Sáng nay trên cửa tủ lạnh nhà Mai có tờ giấy lạ, chữ của bố: Giao kèo trong nhà, đọc kĩ rồi kí. Mai đọc to cho cả nhà nghe.", "bang": "📜 🖊️" },
         { "xoa": true, "noi": "Điều một đây. Em còn nhớ công tắc với bóng đèn không? Nghe rồi tìm xem bên nào là công tắc.", "nghe": ["**If** you **clean** your room, I **will make** a cake."], "cho": 4, "dang": "nghi" },
         { "noi": "Bên công tắc, động từ dùng dạng nào?", "doan": true, "chon": ["Có vé will", "Hiện tại"], "dang": "nghi", "dap": ["Vé nằm ở bên bóng đèn cơ em. Bên có [if] là [clean], áo hằng ngày thôi.", "Nhớ giỏi lắm! Bên [if] dùng hiện tại, bên kia mới cầm vé."] },
         { "xoa": true, "noi": "Giao kèo nào cũng có vế không. Mỗi bên nói không theo kiểu của mình: công tắc gọi bác trực, bóng đèn dùng [won't].", "bang": "🔘 If you **don't clean** your room,\n💡 I **won't make** a cake." },
@@ -81,7 +83,8 @@
       ] },
     { "id": "c", "ten": "Thám tử tìm dấu: năm thì",
       "giang": [
-        { "noi": "Chào em! Mai mở văn phòng thám tử ở góc lớp. Vụ đầu tiên: mấy câu tiếng Anh bị mất động từ, phải lần theo dấu mà tìm cho ra.", "bang": "🕵️ 🔎", "dang": "chao" },
+        { "mo": true, "noi": "Em làm thám tử nhé! Bài Nhìn chữ, chọn thì, phần ba: tìm dấu vết để chọn đúng một trong năm thì.", "dang": "chao" },
+        { "noi": "Mai mở văn phòng thám tử ở góc lớp. Vụ đầu tiên: mấy câu tiếng Anh bị mất động từ, phải lần theo dấu mà tìm cho ra.", "bang": "🕵️ 🔎" },
         { "xoa": true, "noi": "Tang vật đây: cùng một việc viết mà có tới năm bộ áo. Em nghe hết một lượt, bộ nào em cũng gặp rồi đấy.", "nghe": ["Lan **writes** every day. She **is writing** now.", "She **wrote** a story yesterday.", "She **was writing** at nine last night.", "She **will write** again tomorrow."], "cho": 6, "dang": "nghi" },
         { "noi": "Theo em, thám tử nên tìm dấu ở đâu trước?", "doan": true, "chon": ["Ở chữ chỉ giờ", "Ở tên người"], "dang": "nghi", "dap": ["Đúng nghề rồi! [Every day], [now], [yesterday]... mỗi chữ chỉ thẳng vào một bộ áo.", "Tên người chỉ giúp mình chọn thẻ [s]. Còn áo nào thì phải xem chữ chỉ giờ em ạ."] },
         { "xoa": true, "noi": "Hai bộ của bây giờ. Việc lặp đi lặp lại thì áo hằng ngày. Việc ngay lúc này thì đôi đũa.", "cot": ["🗓️ **thường**\nevery, usually, often\nwrite / writes", "📷 **đang**\nnow, Look!, Listen!\nam / is / are writing"] },

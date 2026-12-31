@@ -4,7 +4,8 @@
     {
       "id": "a", "ten": "Câu phải có ai và làm gì",
       "giang": [
-        { "noi": "Chào em! Sáng nay mẹ Nam thấy trên cửa tủ lạnh một mẩu giấy. Trên giấy có đúng năm chữ, mà mẹ đọc mãi không hiểu.", "bang": "**Con chó nhà bà Tư.**", "dang": "chao" },
+        { "mo": true, "noi": "Hôm nay mình học bài Câu đủ ý, đúng dấu. Phần một: câu nào cũng phải trả lời được hai điều, ai và làm gì.", "dang": "chao" },
+        { "noi": "Sáng nay mẹ Nam thấy trên cửa tủ lạnh một mẩu giấy. Trên giấy có đúng năm chữ, mà mẹ đọc mãi không hiểu.", "bang": "**Con chó nhà bà Tư.**" },
         { "noi": "Theo em, Nam định nói gì với mẹ?", "dang": "nghi", "doan": true, "chon": ["Con chó bị ốm", "Con chó vừa đẻ"], "dap": ["Có thể lắm. Mà cũng có thể là nó vừa đẻ, hay vừa tha mất dép của Nam. Mẹ chịu, không đoán nổi.", "Nghe vui đấy. Nhưng biết đâu là nó ốm, hay nó vừa tha mất dép của Nam. Mẹ chịu, không đoán nổi."] },
         { "xoa": true, "noi": "Mẩu giấy mới có tên con chó, chưa nói nó làm sao. Nghe xong, ai cũng muốn hỏi lại: con chó nhà bà Tư làm sao?", "hinh": { "loai": "cau", "manh": [["Con chó nhà bà Tư", "con gì"], ["?", "làm sao?"]] } },
         { "xoa": true, "noi": "Nam viết thêm mấy chữ nữa. Em đọc lại xem, giờ mẹ còn phải hỏi gì không?", "hinh": { "loai": "cau", "manh": [["Con chó nhà bà Tư", "con gì"], ["vừa đẻ năm con", "làm sao"]] }, "cho": 4 },
@@ -150,7 +151,8 @@
     {
       "id": "b", "ten": "Dấu chấm, dấu phẩy đúng chỗ",
       "giang": [
-        { "noi": "Em có hay viết một mạch dài, tới cuối trang mới nhớ ra dấu chấm không? Hôm nay cô với em chữa cho hết tật ấy.", "bang": "**Chấm ở đâu? Phẩy ở đâu?**", "dang": "chao" },
+        { "mo": true, "noi": "Em ơi, học tiếp bài Câu đủ ý, đúng dấu nhé. Phần hai: đặt dấu chấm, dấu phẩy cho đúng chỗ.", "dang": "chao" },
+        { "noi": "Em có hay viết một mạch dài, tới cuối trang mới nhớ ra dấu chấm không? Hôm nay cô với em chữa cho hết tật ấy.", "bang": "**Chấm ở đâu? Phẩy ở đâu?**" },
         { "xoa": true, "noi": "Mời em đọc to đoạn này, đọc một hơi, không được nghỉ nhé. Nào, hít sâu vào!", "bang": "Chiều qua em đi đá bóng với Nam trời đổ mưa hai đứa chạy vào hiên nhà bác Tư bác cho mỗi đứa một bắp ngô", "cho": 8 },
         { "noi": "Đọc xong, em thấy trong người thế nào?", "dang": "nghi", "doan": true, "chon": ["Hụt cả hơi", "Vẫn đọc được"], "dap": ["Cô cũng hụt hơi. Người chấm bài mà gặp cả trang như thế thì chỉ muốn đi ngủ thôi.", "Phổi em khoẻ thật. Nhưng người khác đọc thì rối, chẳng biết chuyện nào hết, chuyện nào mới bắt đầu."] },
         { "xoa": true, "noi": "Cô gỡ nó ra nhé. Kể xong một việc thì chấm, rồi viết hoa, kể sang việc khác. Em đếm xem đoạn này có mấy việc?", "hinh": { "loai": "vo", "dong": ["Chiều qua, em đi đá bóng với Nam.", "Trời đổ mưa.", "Hai đứa chạy vào hiên nhà bác Tư.", "Bác cho mỗi đứa một bắp ngô."] }, "cho": 5 },

@@ -4,7 +4,8 @@
     {
       "id": "a", "ten": "Trông thế nào, Vì đâu",
       "giang": [
-        {"xoa":true,"noi":"Xe đạp của Minh kêu lạch cạch. Minh mặc kệ, đạp tiếp. Hôm sau kêu to hơn. Hôm sau nữa thì tuột xích giữa đường.","bang":"lạch cạch…\nlạch cạch **to hơn**…\ntuột xích!","dang":"chao"},
+        { "mo": true, "noi": "Chào em! Bài hôm nay là Thực trạng, vì đâu, hại gì. Phần một: tả cho người ta thấy vấn đề, rồi tìm xem vì đâu mà có.", "dang": "chao" },
+        {"xoa":true,"noi":"Xe đạp của Minh kêu lạch cạch. Minh mặc kệ, đạp tiếp. Hôm sau kêu to hơn. Hôm sau nữa thì tuột xích giữa đường.","bang":"lạch cạch…\nlạch cạch **to hơn**…\ntuột xích!"},
         {"xoa":true,"noi":"Bác sửa xe thì khác. Bác dựng xe lên, quay bánh, nghe xem nó kêu thế nào. Rồi bác cúi xuống tìm: à, một con ốc lỏng.","bang":"nghe xem kêu **thế nào**\n→ tìm xem **vì đâu**"},
         {"xoa":true,"noi":"Viết về một vấn đề cũng đi đúng hai bước ấy. Trông thế nào, sách gọi là thực trạng. Vì đâu, sách gọi là nguyên nhân.","bang":"**Trông thế nào** = thực trạng\n**Vì đâu** = nguyên nhân"},
         {"xoa":true,"noi":"Trông thế nào thì viết điều mắt thấy được. Đừng viết tình trạng này rất phổ biến. Hãy cho người đọc nhìn thấy một cảnh.","bang":"“rất phổ biến” ✗ chẳng thấy gì\n“thứ sáu nào cũng có hộp bút rỗng” ✓"},
@@ -60,7 +61,8 @@
     {
       "id": "b", "ten": "Bằng chứng tin được",
       "giang": [
-        {"xoa":true,"noi":"Ngoài hành lang có tiếng reo: mai cả trường nghỉ! Lớp Nam mừng quá, cất hết sách vở. Hỏi ai bảo, thì ra bạn này nghe bạn kia, bạn kia nghe bạn nọ.","bang":"– Mai nghỉ học!\n– **Ai bảo thế?**\n– Thì… nghe bảo thế!","dang":"chao"},
+        { "mo": true, "noi": "Nói phải có sách, mách có chứng. Bài Thực trạng, vì đâu, hại gì, phần hai: bằng chứng tin được.", "dang": "chao" },
+        {"xoa":true,"noi":"Ngoài hành lang có tiếng reo: mai cả trường nghỉ! Lớp Nam mừng quá, cất hết sách vở. Hỏi ai bảo, thì ra bạn này nghe bạn kia, bạn kia nghe bạn nọ.","bang":"– Mai nghỉ học!\n– **Ai bảo thế?**\n– Thì… nghe bảo thế!"},
         {"xoa":true,"noi":"Sáng hôm sau cổng trường vẫn mở, chỉ lớp Nam là vắng teo. Tin mà không biết ai nói, nói ở đâu, thì đừng vội tin.","bang":"không biết **ai** nói, **ở đâu** ra\n→ tin đồn"},
         {"xoa":true,"noi":"Người đọc bài em cũng sẽ hỏi: ai thấy, ở đâu ra? Trả lời được thì câu em viết là bằng chứng. Không thì chỉ là tin đồn thôi.","bang":"**Bằng chứng** = trả lời được:\nai? việc gì? kết quả ra sao?"},
         {"xoa":true,"noi":"Có hai loại em dùng được. Loại một là chuyện em biết rõ. Loại hai là tin em đã đọc, và nói được đọc ở đâu.","bang":"1. **Chuyện em biết rõ**: ở nhà, ở lớp, ở xóm\n2. **Tin đã đọc**: nói được đọc ở đâu"},
@@ -116,7 +118,8 @@
     {
       "id": "c", "ten": "Hại gì: đi từ gần ra xa",
       "giang": [
-        {"xoa":true,"noi":"Trong nhà xe, một chiếc xe đạp dựng ẩu nên nghiêng. Nó tựa vào chiếc bên cạnh. Chiếc bên cạnh tựa vào chiếc nữa. Rầm! Cả hàng nằm rạp.","bang":"một chiếc nghiêng\n→ hai chiếc\n→ **cả hàng**","dang":"chao"},
+        { "mo": true, "noi": "Thấy vấn đề, biết vì đâu rồi, còn một câu hỏi nữa. Bài Thực trạng, vì đâu, hại gì, phần ba: kể cái hại, đi từ gần ra xa.", "dang": "chao" },
+        {"xoa":true,"noi":"Trong nhà xe, một chiếc xe đạp dựng ẩu nên nghiêng. Nó tựa vào chiếc bên cạnh. Chiếc bên cạnh tựa vào chiếc nữa. Rầm! Cả hàng nằm rạp.","bang":"một chiếc nghiêng\n→ hai chiếc\n→ **cả hàng**"},
         {"xoa":true,"noi":"Bạn dựng ẩu chỉ nghĩ: đổ thì mình dựng lại. Bạn đâu thấy chiếc cuối hàng gãy mất cái chuông. Cái hại hay đi xa hơn chỗ mình đứng.","bang":"chỗ mình đứng: “dựng lại là xong”\ncuối hàng: **gãy cái chuông**"},
         {"xoa":true,"noi":"Kể cái hại thì em đi từ gần ra xa, như lớp bảy đã học. Mình, người bên cạnh, cả lớp cả xóm, rồi tới sau này.","bang":"**mình** → **người bên cạnh** → **cả lớp, cả xóm** → **sau này**"},
         {"xoa":true,"noi":"Cô kể cái hại của việc quên trả đồ nhé.","hinh":{"loai":"vo","nhan":["Hại gần","Hại xa"],"dong":["Trước hết, người cho mượn thiếu đồ học ngay hôm ấy.","Để lâu, chẳng ai muốn cho ai mượn nữa. Một lớp học mà cái gì cũng giữ khư khư thì buồn lắm."]},"cho":7},

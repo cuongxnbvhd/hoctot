@@ -5,7 +5,8 @@
       "id": "a", "ten": "Tiếng gà lúc nửa đêm",
       "bai": {"ten":"Tự tình (bài 2)","tg":"Hồ Xuân Hương","tho":true,"doan":["Tiếng gà văng vẳng gáy trên bom,","Oán hận trông ra khắp mọi chòm.","Mõ thảm không khua mà cũng cốc.","Chuông sầu chẳng đánh cớ sao om?","Trước nghe những tiếng thêm rầu rĩ,","Sau giận vì duyên để mõm mòm.","Tài tử văn nhân ai đó tá?","Thân này đâu đã chịu già tom!"],"chu":[["Tự tình","tự bày tỏ lòng mình"],["bom","ở đây là giàn cao cho gà đậu"],["chòm","chòm xóm"],["Mõ","đồ gỗ, gõ kêu cốc cốc"],["om","ở đây là vang to, inh ỏi"],["mõm mòm","chín quá, sắp hỏng"],["Tài tử văn nhân","những chàng trai có tài, có học"],["tá","vậy, thế (tiếng để hỏi, thời xưa)"],["già tom","già sọm đi"]]},
       "giang": [
-        {"xoa":true,"noi":"Nửa đêm, gà nhà ai gáy một tiếng. Em trở mình ngủ tiếp. Sáng ra mới biết bà đã thức từ tiếng gà ấy tới sáng.","bang":"Ò ó o …\nem **ngủ tiếp**, bà **thức luôn**","dang":"chao"},
+        { "mo": true, "noi": "Chào em nhé! Bài hôm nay tên là Tự tình và chữ của người Việt. Phần một: tiếng gà lúc nửa đêm.", "dang": "chao" },
+        {"xoa":true,"noi":"Nửa đêm, gà nhà ai gáy một tiếng. Em trở mình ngủ tiếp. Sáng ra mới biết bà đã thức từ tiếng gà ấy tới sáng.","bang":"Ò ó o …\nem **ngủ tiếp**, bà **thức luôn**"},
         {"xoa":true,"noi":"Tiếng gà không to hơn mọi hôm. Chỉ là người đang có nỗi niềm thì một tiếng động nhỏ cũng đủ làm mình tỉnh hẳn.","bang":"Lòng có nỗi niềm\n→ tiếng nhỏ cũng nghe **rất rõ**","cho":4,"dang":"nghi"},
         {"xoa":true,"noi":"Hơn hai trăm năm trước có một người phụ nữ cũng thức vì tiếng gà. Bà là Hồ Xuân Hương, người ta gọi là Bà chúa thơ Nôm.","bang":"**Hồ Xuân Hương**, “Bà chúa thơ Nôm”\n**Tự tình** = tự bày tỏ lòng mình"},
         {"xoa":true,"noi":"Nhìn dáng bài thơ đã. Tám dòng, dòng nào cũng bảy chữ. Bạn cũ của em từ lớp tám: bát cú Đường luật, chia bốn cặp.","bang":"8 dòng, mỗi dòng 7 chữ\n→ **thất ngôn bát cú Đường luật**\nbốn cặp: 1–2, 3–4, 5–6, 7–8"},
@@ -75,7 +76,8 @@
     {
       "id": "b", "ten": "Từ chữ Nôm tới chữ quốc ngữ",
       "giang": [
-        {"xoa":true,"noi":"Dọn tủ của cụ, bé Na thấy một tờ giấy ố vàng. Chữ vuông vuông, nhiều nét, trông như chữ Trung Quốc. Mà ông bảo: đấy là tiếng Việt!","bang":"Tờ giấy trong tủ của cụ:\n**chữ lạ**, mà là **tiếng Việt**?","dang":"chao"},
+        { "mo": true, "noi": "Ngày xưa ông bà mình viết bằng chữ gì? Bài Tự tình và chữ của người Việt, phần hai: từ chữ Nôm tới chữ quốc ngữ.", "dang": "chao" },
+        {"xoa":true,"noi":"Dọn tủ của cụ, bé Na thấy một tờ giấy ố vàng. Chữ vuông vuông, nhiều nét, trông như chữ Trung Quốc. Mà ông bảo: đấy là tiếng Việt!","bang":"Tờ giấy trong tủ của cụ:\n**chữ lạ**, mà là **tiếng Việt**?"},
         {"xoa":true,"noi":"Tiếng Việt mà sao bé không đọc được chữ nào? Em thử đoán xem.","bang":"Tiếng nói: vẫn thế\n**Chữ viết**: khác?","cho":4,"dang":"nghi"},
         {"xoa":true,"noi":"Tiếng nói với chữ viết là hai chuyện. Tiếng thì ông cha mình nói từ lâu lắm rồi. Còn chữ để ghi tiếng ấy thì đã thay đổi mấy lần.","bang":"**Tiếng nói** ≠ **chữ viết**\nchữ là cách **ghi lại** tiếng"},
         {"xoa":true,"noi":"Ngày xưa ông cha ta dùng chữ Hán trong thi cử, giấy tờ. Chữ Hán ghi tiếng Hán, nên lời ăn tiếng nói của người Việt thì khó mà ghi được.","bang":"**Chữ Hán** ghi tiếng Hán\n→ không ghi được hết tiếng mình nói"},
@@ -131,7 +133,8 @@
     {
       "id": "c", "ten": "Một âm, mấy con chữ",
       "giang": [
-        {"xoa":true,"noi":"Bé Na dán tên lên đồ đạc trong nhà. Trên cái ghế của ông có tờ giấy, chữ nắn nót: kái gế. Ông đọc xong cười rung cả râu.","bang":"“**kái gế**”","dang":"chao"},
+        { "mo": true, "noi": "Có khi một âm mà viết bằng mấy con chữ khác nhau. Đó là phần ba của bài Tự tình và chữ của người Việt.", "dang": "chao" },
+        {"xoa":true,"noi":"Bé Na dán tên lên đồ đạc trong nhà. Trên cái ghế của ông có tờ giấy, chữ nắn nót: kái gế. Ông đọc xong cười rung cả râu.","bang":"“**kái gế**”"},
         {"xoa":true,"noi":"Đọc lên thì đúng y tiếng cái ghế. Vậy bé viết sai ở đâu nhỉ?","bang":"đọc: đúng\nviết: **sai** ở đâu?","cho":4,"dang":"nghi"},
         {"xoa":true,"noi":"Sai ở chỗ chữ quốc ngữ có lúc một âm mà viết bằng mấy con chữ. Âm cờ có tới ba áo để mặc: chữ xê, chữ ca và chữ quy.","bang":"Âm **cờ** viết bằng ba chữ:\n**c**on cá, **k**ể chuyện, **q**uả cam"},
         {"xoa":true,"noi":"Mặc áo nào là có luật. Đứng trước e, ê, i thì dùng chữ ca. Đi với u thành quờ thì dùng chữ quy. Còn lại dùng chữ xê.","bang":"trước **e, ê, i** (y) → **k**: kẻ, kể, kim, tên Kỳ\nđi với **u** thành **qu** → quà, quê\ncòn lại → **c**: ca, cô, cũ"},

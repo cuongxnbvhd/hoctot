@@ -9,7 +9,8 @@
       "id": "a",
       "ten": "Quy tắc chuyển vế",
       "giang": [
-        { "dang": "chao", "noi": "Chào em! Thầy có cái cân đang thăng bằng. Đĩa trái có túi táo với quả cân ba lạng. Đĩa phải có quả cân tám lạng. Túi táo nặng mấy lạng nhỉ?", "cot": ["**Đĩa trái:** túi táo + 3 lạng", "**Đĩa phải:** 8 lạng"], "cho": 4 },
+        { "mo": true, "noi": "Hôm nay thầy trò mình học bài Tìm x. Phần đầu là một quy tắc em sẽ dùng mãi: quy tắc chuyển vế.", "dang": "chao" },
+        { "noi": "Thầy có cái cân đang thăng bằng. Đĩa trái có túi táo với quả cân ba lạng. Đĩa phải có quả cân tám lạng. Túi táo nặng mấy lạng nhỉ?", "cot": ["**Đĩa trái:** túi táo + 3 lạng", "**Đĩa phải:** 8 lạng"], "cho": 4 },
         { "noi": "Muốn biết túi táo, thầy nhấc quả cân ba lạng ở bên trái ra. Nhưng thế thì cân lệch mất. Phải làm gì để cân thăng bằng trở lại?", "doan": true, "chon": ["Bớt 3 lạng ở đĩa phải", "Thêm 3 lạng vào đĩa phải"], "dap": ["Công bằng lắm! Bên này bớt ba, thì bên kia cũng bớt ba, cân mới chịu đứng yên.", "Em hình dung nhé: bên trái nhẹ đi, bên phải lại nặng thêm, cân nghiêng hẳn sang một bên. Phải bớt cả hai bên như nhau mới được."] },
         { "xoa": true, "noi": "Gọi túi táo nặng x lạng. Ta có x cộng ba bằng tám. Hai bên cùng bớt ba, thì x bằng năm. Túi táo nặng năm lạng.", "bang": "$~x + 3 = 8$\n$~x + 3 - 3 = 8 - 3$\n$~x = 5$" },
         { "noi": "Dấu bằng chính là cái cân đấy em. Làm gì ở vế trái, thì làm y như thế ở vế phải, cân sẽ không bao giờ lệch.", "bang": "Dấu bằng là **cái cân**: hai vế làm như nhau" },
@@ -40,7 +41,8 @@
       "id": "b",
       "ten": "Tìm x qua hai, ba bước",
       "giang": [
-        { "dang": "chao", "noi": "Chào em! Buổi sáng em đi tất trước, rồi mới xỏ giày. Thế tối về nhà, em cởi cái nào trước?", "bang": "Sáng: đi tất → xỏ giày", "doan": true, "chon": ["Tất", "Giày"], "dap": ["Chân còn trong giày mà cởi được tất thì tài quá! Phải cởi giày trước. Cái gì mang vào sau cùng, thì cởi ra đầu tiên.", "Tất nhiên rồi! Cái gì mang vào sau cùng, thì cởi ra đầu tiên. Tìm x cũng làm y như thế."] },
+        { "mo": true, "noi": "Có khi phải qua hai, ba bước mới gặp được x. Đó là phần hai của bài Tìm x, em thử nhé.", "dang": "chao" },
+        { "noi": "Buổi sáng em đi tất trước, rồi mới xỏ giày. Thế tối về nhà, em cởi cái nào trước?", "bang": "Sáng: đi tất → xỏ giày", "doan": true, "chon": ["Tất", "Giày"], "dap": ["Chân còn trong giày mà cởi được tất thì tài quá! Phải cởi giày trước. Cái gì mang vào sau cùng, thì cởi ra đầu tiên.", "Tất nhiên rồi! Cái gì mang vào sau cùng, thì cởi ra đầu tiên. Tìm x cũng làm y như thế."] },
         { "xoa": true, "noi": "Em nhìn chữ x này nhé. Đầu tiên nó bị nhân hai, sau đó mới cộng ba. Nó đang mang hai lớp. Lớp nào ở ngoài cùng?", "bang": "$~2x + 3 = 11$", "cho": 4 },
         { "noi": "Cộng ba là chiếc giày, cởi trước. Chuyển số ba sang vế phải, đổi dấu. Còn lại hai x bằng tám.", "bang": "$~2x = 11 - 3 = 8$" },
         { "noi": "Nhân hai là chiếc tất. Muốn bỏ phép nhân thì chia. Chia cả hai vế cho hai, được x bằng bốn.", "bang": "$~x = 8 : 2 = 4$" },

@@ -4,7 +4,8 @@
     {
       "id": "a", "ten": "200 chữ là bao nhiêu",
       "giang": [
-        {"xoa":true,"noi":"Mẹ nhờ Nam đi mua rèm. Nam liếc cái cửa sổ, bảo con nhớ rồi. Rèm mang về treo lên, dài tới đúng nửa cửa.","bang":"cửa sổ: cao **2 mét**\nrèm Nam mua: dài **1 mét**","dang":"chao"},
+        { "mo": true, "noi": "Cô chào em! Bài hôm nay là Từ tám câu lên hai trăm chữ. Phần một: hai trăm chữ thì dài chừng nào?", "dang": "chao" },
+        {"xoa":true,"noi":"Mẹ nhờ Nam đi mua rèm. Nam liếc cái cửa sổ, bảo con nhớ rồi. Rèm mang về treo lên, dài tới đúng nửa cửa.","bang":"cửa sổ: cao **2 mét**\nrèm Nam mua: dài **1 mét**"},
         {"xoa":true,"noi":"Đề thi có câu: viết đoạn văn khoảng hai trăm chữ. Nhiều bạn cũng liếc như Nam, viết được nửa chừng đã tưởng là đủ.","bang":"“Viết đoạn văn **khoảng 200 chữ**, …”"},
         {"xoa":true,"noi":"Trước hết, thế nào là một chữ? Cứ viết rời ra là tính một. Quê hương là hai chữ. Dấu phẩy, dấu chấm thì không tính.","bang":"quê | hương | em | có | sông → **5 chữ**\ndấu câu không tính"},
         {"xoa":true,"noi":"Em đừng ngồi đếm từng chữ cả đoạn, mất giờ lắm. Đếm một dòng dài vừa vừa, rồi nhân với số dòng là xong.","bang":"**18 dòng × 11 chữ** = 198 chữ\nkhoảng hai phần ba trang vở"},
@@ -61,7 +62,8 @@
     {
       "id": "b", "ten": "Viết dày mà không độn",
       "giang": [
-        {"xoa":true,"noi":"Nam gửi tặng Minh cái móc khoá. Cái hộp to quá, Nam nhét thêm giấy báo cho đầy. Minh bới mười phút mới thấy quà.","bang":"hộp to = **1 móc khoá** + 9 tờ giấy báo","dang":"chao"},
+        { "mo": true, "noi": "Viết dài thì dễ, viết dày mới khó. Bài Từ tám câu lên hai trăm chữ, phần hai: viết dày mà không độn.", "dang": "chao" },
+        {"xoa":true,"noi":"Nam gửi tặng Minh cái móc khoá. Cái hộp to quá, Nam nhét thêm giấy báo cho đầy. Minh bới mười phút mới thấy quà.","bang":"hộp to = **1 móc khoá** + 9 tờ giấy báo"},
         {"xoa":true,"noi":"Viết đoạn văn thiếu chữ, nhiều bạn cũng nhét giấy báo như Nam. Em đọc ba câu này, xem có mấy ý.","bang":"“Đọc sách rất có ích. Đọc sách mang lại nhiều lợi ích. Vì vậy, đọc sách vô cùng bổ ích.”","cho":6,"dang":"nghi"},
         {"xoa":true,"noi":"Ba câu mà chỉ có một ý, nói đi nói lại. Người ta gọi thế là viết độn. Chữ thì đầy, mà người đọc bới mãi không thấy quà.","bang":"Ba câu → **một ý**\n= viết độn"},
         {"xoa":true,"noi":"Muốn dày thật thì hỏi tiếp. Đứng ở câu Ví, em hỏi ba câu: ai, lúc nào, nhìn thấy hay nghe thấy gì.","bang":"Đứng ở **Ví**, hỏi:\n– Ai? Lúc nào?\n– Nhìn thấy gì, nghe thấy gì?\n– Rồi sao nữa?"},

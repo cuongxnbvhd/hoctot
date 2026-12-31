@@ -9,7 +9,8 @@
       "id": "a",
       "ten": "Nghiệm là gì?",
       "giang": [
-        { "dang": "chao", "noi": "Chào em! Thầy nghĩ một số ở trong đầu. Gấp đôi số ấy lên, rồi cộng thêm một, thì được chín. Đố em biết thầy nghĩ số nào?", "bang": "Gấp đôi, rồi cộng 1, được 9", "doan": true, "chon": ["3", "4", "5"], "dap": ["Mình thử nhé: ba gấp đôi là sáu, cộng một là bảy. Chưa tới chín. Lớn hơn một chút xem, bốn thì được đúng chín.", "Mình thử nhé: bốn gấp đôi là tám, cộng một là chín. Trúng phóc!", "Mình thử nhé: năm gấp đôi là mười, cộng một là mười một. Quá mất rồi. Bớt một chút, bốn thì được đúng chín."] },
+        { "mo": true, "noi": "Thầy chào em! Hôm nay mình bước sang bài Phương trình bậc nhất. Trước tiên phải hiểu: nghiệm là gì?", "dang": "chao" },
+        { "noi": "Thầy nghĩ một số ở trong đầu. Gấp đôi số ấy lên, rồi cộng thêm một, thì được chín. Đố em biết thầy nghĩ số nào?", "bang": "Gấp đôi, rồi cộng 1, được 9", "doan": true, "chon": ["3", "4", "5"], "dap": ["Mình thử nhé: ba gấp đôi là sáu, cộng một là bảy. Chưa tới chín. Lớn hơn một chút xem, bốn thì được đúng chín.", "Mình thử nhé: bốn gấp đôi là tám, cộng một là chín. Trúng phóc!", "Mình thử nhé: năm gấp đôi là mười, cộng một là mười một. Quá mất rồi. Bớt một chút, bốn thì được đúng chín."] },
         { "xoa": true, "noi": "Em vừa làm đúng việc quan trọng nhất hôm nay: thay số vào, xem có khớp không. Giờ mình viết câu đố ấy bằng chữ x.", "bang": "$~2x + 1 = 9$" },
         { "noi": "Câu đố có chữ x và dấu bằng như thế, gọi là phương trình. Còn chữ x gọi là ẩn, nghĩa là con số đang trốn.", "bang": "Đây là **phương trình** với **ẩn** x" },
         { "dang": "mung", "noi": "Khi x bằng bốn thì hai vế bằng nhau. Ta nói bốn là nghiệm của phương trình. Nghiệm, là số làm cho câu đố thành đúng.", "bang": "$2 * 4 + 1 = 9$, nên 4 là **nghiệm**" },
@@ -41,7 +42,8 @@
       "id": "b",
       "ten": "Giải phương trình bậc nhất",
       "giang": [
-        { "dang": "chao", "noi": "Chào em! Hôm trước mình dò nghiệm bằng cách thử từng số. Nhưng nếu nghiệm là một trăm ba mươi bảy thì thử tới bao giờ? Phải có đường đi thẳng.", "bang": "Thử từng số? Hay **đi thẳng tới** nghiệm?" },
+        { "mo": true, "noi": "Bài Phương trình bậc nhất, phần hai. Hôm nay em sẽ tự tay giải được một phương trình.", "dang": "chao" },
+        { "noi": "Hôm trước mình dò nghiệm bằng cách thử từng số. Nhưng nếu nghiệm là một trăm ba mươi bảy thì thử tới bao giờ? Phải có đường đi thẳng.", "bang": "Thử từng số? Hay **đi thẳng tới** nghiệm?" },
         { "noi": "Đường ấy em đi từ lớp bảy rồi, chính là tìm x. Lên lớp tám, người ta gọi là giải phương trình. Tên mới, mà việc thì cũ.", "cot": ["Lớp 7: **tìm x**", "Lớp 8: **giải phương trình**"] },
         { "xoa": true, "noi": "Năm x trừ ba mươi bằng không. Chuyển ba mươi sang vế phải, đổi dấu, được năm x bằng ba mươi.", "bang": "$~5x - 30 = 0$\n$~5x = 30$" },
         { "noi": "Chia hai vế cho năm, x bằng sáu. Cuối bài, em viết thêm một câu kết luận cho đàng hoàng.", "bang": "$~x = 30 : 5 = 6$\nVậy nghiệm của phương trình là $~x = 6$" },
@@ -75,7 +77,8 @@
       "id": "c",
       "ten": "Dọn phương trình cho gọn",
       "giang": [
-        { "dang": "chao", "noi": "Chào em! Phương trình này trông như một căn phòng bừa bộn. Bên nào cũng có x, lại còn đồ cất trong hộp. Dọn phòng thì em làm gì trước?", "bang": "$~3(x - 2) + 4 = x + 8$", "cho": 4 },
+        { "mo": true, "noi": "Có những phương trình viết dài ngoằng, rối tung. Phần cuối của bài Phương trình bậc nhất dạy em dọn cho gọn rồi mới giải.", "dang": "chao" },
+        { "noi": "Phương trình này trông như một căn phòng bừa bộn. Bên nào cũng có x, lại còn đồ cất trong hộp. Dọn phòng thì em làm gì trước?", "bang": "$~3(x - 2) + 4 = x + 8$", "cho": 4 },
         { "noi": "Mở hộp ra trước đã, tức là phá ngoặc. Ba x trừ sáu, cộng bốn. Gom hai số lại, còn ba x trừ hai.", "bang": "$~3x - 6 + 4 = x + 8$\n$~3x - 2 = x + 8$" },
         { "xoa": true, "noi": "Rồi chia phòng làm hai góc: góc trái để x, góc phải để số. Bạn nào ở nhầm góc thì chuyển sang bên kia, và nhớ đổi dấu.", "bang": "$~3x - 2 = x + 8$\n$~3x - x = 8 + 2$" },
         { "dang": "mung", "noi": "Hai x bằng mười, vậy x bằng năm. Căn phòng gọn gàng rồi! Bên trong sự bừa bộn, vẫn là bài hai bước em đã biết.", "bang": "$~2x = 10$\n$~x = 5$" },

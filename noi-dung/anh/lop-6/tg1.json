@@ -3,7 +3,8 @@
   "y": [
     { "id": "a", "ten": "Từ và âm: ngày hội thể thao",
       "giang": [
-        { "noi": "Chào em! Tuần này trường mở ngày hội thể thao. Đội lớp Hà thiếu đúng một người, mà Hà thì đang nhìn em chằm chằm kìa.", "bang": "🏟️ **Sports and games**\nthể thao và trò chơi", "dang": "chao" },
+        { "mo": true, "noi": "Cô chào em! Bài hôm nay có tên là Hôm qua. Phần một: mười từ về thể thao, và hai âm khác nhau ở độ há miệng.", "dang": "chao" },
+        { "noi": "Tuần này trường mở ngày hội thể thao. Đội lớp Hà thiếu đúng một người, mà Hà thì đang nhìn em chằm chằm kìa.", "bang": "🏟️ **Sports and games**\nthể thao và trò chơi" },
         { "xoa": true, "noi": "Đồ của đội có đủ trong túi. Xuống bể bơi thì đeo thứ đầu, ra sân cầu lông thì cầm thứ hai. Còn thích đấm đá thì tập môn thứ ba.", "noi_theo": 4, "tu": [{ "c": "goggles", "am": "/ˈɡɒɡlz/", "n": "kính bơi", "tranh": "🥽", "vd": "I wear **goggles** when I swim." }, { "c": "racket", "am": "/ˈrækɪt/", "n": "cái vợt", "tranh": "🎾", "vd": "I need a new **racket** to play badminton." }, { "c": "karate", "am": "/kəˈrɑːti/", "n": "võ karate", "tranh": "🥋", "vd": "My brother does **karate** on Sundays." }] },
         { "xoa": true, "noi": "Ai khoẻ chân thì có cuộc chạy hơn bốn mươi cây số! Chữ thứ hai là cả một giải đấu, đấu nhiều trận mới tìm ra đội nhất.", "noi_theo": 3, "tu": [{ "c": "marathon", "am": "/ˈmærəθən/", "n": "cuộc chạy đường dài", "tranh": "🏃", "vd": "My uncle runs a **marathon** every year." }, { "c": "tournament", "am": "/ˈtʊənəmənt/", "n": "giải đấu", "tranh": "🏆", "vd": "Nam plays five games in this chess **tournament**." }] },
         { "xoa": true, "noi": "Đưa bóng vào lưới là ghi bàn. Chữ sau nghĩa rộng hơn: thi hát, thi vẽ, thi chạy đều gọi là cuộc thi được cả.", "noi_theo": 3, "tu": [{ "c": "score", "am": "/skɔː/", "n": "ghi bàn", "tranh": "🥅", "vd": "Nam can **score** in every game." }, { "c": "competition", "am": "/ˌkɒmpəˈtɪʃn/", "n": "cuộc thi", "vd": "She sings in a music **competition** every summer." }] },
@@ -36,7 +37,8 @@
       ] },
     { "id": "b", "ten": "Was, were: áo cũ của nhà Be",
       "giang": [
-        { "noi": "Chào em! Chiều qua lớp Hà đá trận cuối, thắng sát nút. Sáng nay ai cũng khoe mình có mặt ở sân. Có thật không nhỉ?", "bang": "⚽ 🏆 😎", "dang": "chao" },
+        { "mo": true, "noi": "Nhà Be cũng có áo cũ đấy em. Bài Hôm qua, phần hai: hai chiếc áo cũ ấy là [was] và [were].", "dang": "chao" },
+        { "noi": "Chiều qua lớp Hà đá trận cuối, thắng sát nút. Sáng nay ai cũng khoe mình có mặt ở sân. Có thật không nhỉ?", "bang": "⚽ 🏆 😎" },
         { "xoa": true, "noi": "Em nghe hai câu về Nam. Đổi từ bây giờ sang hôm qua thì chữ nào ở giữa câu phải đổi theo?", "nghe": ["Nam **is** at the park now.", "Nam **was** at the park yesterday."], "bang": "**yesterday** (hôm qua)", "cho": 4, "dang": "nghi" },
         { "noi": "Vẫn là Nam, vẫn cái công viên ấy. Vì sao [is] lại đổi thành [was]?", "doan": true, "chon": ["Vì đi xa hơn", "Vì chuyện đã qua"], "dang": "nghi", "dap": ["Chỗ thì vẫn thế thôi em. Em nhìn chữ cuối câu xem, lúc nào nhỉ?", "Trúng rồi! Chuyện đã qua thì nhà Be phải thay áo."] },
         { "xoa": true, "noi": "Bây giờ nhà Be có ba áo. Chuyện đã qua thì chỉ còn hai: [am] với [is] mặc chung một áo, [are] mặc một áo.", "cot": ["**bây giờ**\nI **am**\nhe, she, it **is**\nyou, we, they **are**", "**đã qua**\nI **was**\nhe, she, it **was**\nyou, we, they **were**"] },
@@ -82,7 +84,8 @@
       ] },
     { "id": "c", "ten": "Played, went: động từ mặc áo cũ",
       "giang": [
-        { "noi": "Chào em! Trời mưa, Hà với bà giở cuốn ảnh cũ ra xem. Có tấm bà hồi trẻ cầm vợt đứng giữa sân, trông oai ơi là oai!", "bang": "📖 🏸 👵", "dang": "chao" },
+        { "mo": true, "noi": "Việc đã qua thì động từ cũng thay áo. Bài Hôm qua, phần ba: [played], [went] và nhiều chữ nữa.", "dang": "chao" },
+        { "noi": "Trời mưa, Hà với bà giở cuốn ảnh cũ ra xem. Có tấm bà hồi trẻ cầm vợt đứng giữa sân, trông oai ơi là oai!", "bang": "📖 🏸 👵" },
         { "xoa": true, "noi": "Bà kể chuyện đánh cầu lông, kể luôn bằng hai câu tiếng Anh. Em nghe xem chữ chơi ở hai câu có gì khác.", "nghe": ["I **play** badminton every day.", "I **played** badminton yesterday."], "cho": 4, "dang": "nghi" },
         { "noi": "Câu dưới mọc thêm đuôi [ed]. Theo em, cái đuôi ấy muốn báo tin gì?", "doan": true, "chon": ["Chuyện đã qua rồi", "Có nhiều người chơi"], "dang": "nghi", "dap": ["Trúng ý bà rồi! Thấy đuôi [ed] là biết ngay chuyện đã xong.", "Có mỗi mình bà thôi mà em. Em nhìn chữ chỉ giờ ở cuối hai câu xem."] },
         { "xoa": true, "noi": "Giờ em nhìn cột bên phải, tìm hộ cô cái thẻ [s] của khách lạ xem nó đi đâu mất rồi.", "cot": ["**ngày nào cũng**\nI play\nshe play**s**\nthey play", "**đã qua**\nI play**ed**\nshe play**ed**\nthey play**ed**"], "cho": 4, "dang": "nghi" },

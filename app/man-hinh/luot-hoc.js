@@ -262,7 +262,7 @@ export async function manHoc(goc, { loai, idChang, idY }) {
   if (y && y.viet && dangVietDo(`${nd.id}/${y.id}`)) { vietVo(); return { dung }; }
   const coGiang = y && y.giang;      // câu tổng hợp của bài thi không có phần giảng
   if (coGiang) { await chuanBi(timChang(nd.id).mach.mon.id, y.giang.flatMap(loiCua)); napMau(y.giang.flatMap(mauCua)); } else await napTieng(hang);
-  if (coGiang) giang = giangBai(goc, y, { thoat: veNha, xong: (nghe) => { giang = null; const k = `nghe:${nd.id}/${y.id}`; if (nghe) { kho().y[k] = (kho().y[k] || 0) + 1; luu(); } gio.cham(); hoiCau(); } });
+  if (coGiang) giang = giangBai(goc, y, { bai: nd.ten, phan: nd.y.indexOf(y) + 1, thoat: veNha, xong: (nghe) => { giang = null; const k = `nghe:${nd.id}/${y.id}`; if (nghe) { kho().y[k] = (kho().y[k] || 0) + 1; luu(); } gio.cham(); hoiCau(); } });
   else hoiCau();
   return { dung };
 }

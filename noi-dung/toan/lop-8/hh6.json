@@ -9,7 +9,8 @@
       "id": "a",
       "ten": "Bốn góc và hình thang cân",
       "giang": [
-        { "dang": "chao", "noi": "Chào em lên lớp tám! Thầy có tờ giấy bốn cạnh, méo mó, chẳng ra hình vuông cũng chẳng ra chữ nhật. Cứ có bốn cạnh khép kín thì gọi là tứ giác.", "hinh": { "loai": "phang", "diem": { "D": "0 0", "C": "6 0", "A": "D 75 3,4", "e": "A 10 1", "f": "C 120 1", "B": "Ae x Cf" }, "doan": "ABCDA" } },
+        { "mo": true, "noi": "Chào em lên lớp tám! Hôm nay thầy trò mình học bài Tứ giác. Phần một: bốn góc, và hình thang cân.", "dang": "chao" },
+        { "noi": "Thầy có tờ giấy bốn cạnh, méo mó, chẳng ra hình vuông cũng chẳng ra chữ nhật. Cứ có bốn cạnh khép kín thì gọi là tứ giác.", "hinh": { "loai": "phang", "diem": { "D": "0 0", "C": "6 0", "A": "D 75 3,4", "e": "A 10 1", "f": "C 120 1", "B": "Ae x Cf" }, "doan": "ABCDA" } },
         { "noi": "Ba góc của tam giác thì lúc nào cộng lại cũng bằng nhau rồi. Còn bốn góc của tứ giác thì sao, em đoán thử?", "doan": true, "chon": ["Tờ nào cũng như nhau", "Tờ méo hơn thì khác"], "dap": ["Vậy là bao nhiêu độ nhỉ? Lấy kéo ra, một nhát cắt là biết.", "Nghe cũng có lý. Lấy kéo ra, mình cắt một nhát rồi xem nhé."] },
         { "xoa": true, "noi": "Cắt thẳng một đường từ đỉnh B sang đỉnh D. Đường nối hai đỉnh đối diện như thế gọi là đường chéo. Cắt xong được mấy mảnh, mảnh hình gì?", "hinh": { "loai": "phang", "diem": { "D": "0 0", "C": "6 0", "A": "D 75 3,4", "e": "A 10 1", "f": "C 120 1", "B": "Ae x Cf" }, "doan": "ABCDA", "to": ["ABD", "BCD"], "cam": "BD" }, "cho": 3 },
         { "dang": "mung", "noi": "Hai tam giác! Mỗi mảnh có ba góc cộng lại là một trăm tám mươi độ. Hai mảnh thì được ba trăm sáu mươi độ.", "bang": "Bốn góc của tứ giác: $2 * 180° = 360°$" },
@@ -41,7 +42,8 @@
       "id": "b",
       "ten": "Hình bình hành",
       "giang": [
-        { "dang": "chao", "noi": "Chào em! Cái đèn học của Hà có cần đèn là hai thanh sắt dài bằng nhau. Kéo lên hay hạ xuống, cái chao đèn vẫn nằm ngang, không bị nghiêng.", "hinh": { "loai": "phang", "diem": { "a": "0 0", "b": "2 0", "c": "a 70 3,5", "d": "c + ab", "e": "7 0", "f": "9 0", "g": "e 35 3,5", "h": "g + ef" }, "doan": "ab cd ef gh", "cam": "ac bd eg fh" } },
+        { "mo": true, "noi": "Học tiếp bài Tứ giác nào em. Phần hai chỉ nói về một hình: hình bình hành.", "dang": "chao" },
+        { "noi": "Cái đèn học của Hà có cần đèn là hai thanh sắt dài bằng nhau. Kéo lên hay hạ xuống, cái chao đèn vẫn nằm ngang, không bị nghiêng.", "hinh": { "loai": "phang", "diem": { "a": "0 0", "b": "2 0", "c": "a 70 3,5", "d": "c + ab", "e": "7 0", "f": "9 0", "g": "e 35 3,5", "h": "g + ef" }, "doan": "ab cd ef gh", "cam": "ac bd eg fh" } },
         { "noi": "Theo em, lúc kéo lên hạ xuống, hai thanh sắt ấy luôn thế nào với nhau?", "doan": true, "chon": ["Song song", "Có lúc cắt nhau"], "dap": ["Mắt tinh đấy! Bí mật của cái đèn nằm cả ở đó.", "Em nhìn hai hình trên bảng xem, chúng có định gặp nhau ở đâu không?"] },
         { "xoa": true, "noi": "Hai thanh sắt song song, đế đèn với chao đèn cũng song song. Tứ giác có các cạnh đối song song như thế gọi là hình bình hành.", "hinh": { "loai": "phang", "diem": { "D": "0 0", "C": "5,5 0", "A": "D 60 3,4", "B": "A + DC" }, "doan": "ABCDA", "cao": 170, "song": "AB DC" }, "bang": "**Hình bình hành**: $AB // CD$ và $AD // BC$" },
         { "xoa": true, "noi": "Em ngắm kỹ hai cạnh đối diện nhau, rồi hai góc đối diện nhau. Có cái gì bằng cái gì không?", "hinh": { "loai": "phang", "diem": { "D": "0 0", "C": "5,5 0", "A": "D 60 3,4", "B": "A + DC" }, "doan": "ABCDA", "to": ["ABD", "BCD"], "dut": "BD", "cao": 160 }, "cho": 4 },
@@ -73,7 +75,8 @@
       "id": "c",
       "ten": "Chữ nhật, thoi, vuông",
       "giang": [
-        { "dang": "chao", "noi": "Chào em! Bác thợ mộc vừa đóng xong khung cửa, hai thanh dọc bằng nhau, hai thanh ngang bằng nhau. Bác không đo góc, chỉ kéo thước đo hai đường chéo.", "hinh": { "loai": "phang", "diem": { "A": "0 0", "B": "6 0", "C": "A -60 B -90", "D": "C + BA" }, "doan": "ABCDA", "xoay": 0, "dut": "AC BD" } },
+        { "mo": true, "noi": "Thầy chào em! Phần ba của bài Tứ giác có ba hình quen mặt: chữ nhật, thoi, vuông.", "dang": "chao" },
+        { "noi": "Bác thợ mộc vừa đóng xong khung cửa, hai thanh dọc bằng nhau, hai thanh ngang bằng nhau. Bác không đo góc, chỉ kéo thước đo hai đường chéo.", "hinh": { "loai": "phang", "diem": { "A": "0 0", "B": "6 0", "C": "A -60 B -90", "D": "C + BA" }, "doan": "ABCDA", "xoay": 0, "dut": "AC BD" } },
         { "noi": "Đo xong bác gật gù: bằng nhau, khung vuông vắn rồi. Em có tin cách đo ấy không?", "doan": true, "chon": ["Tin chứ", "Phải xem đã"], "dap": ["Tin thì tin, nhưng thầy muốn em biết vì sao. Mình thử làm xiêu cái khung nhé.", "Đúng kiểu người học toán rồi! Mình thử làm xiêu cái khung xem sao."] },
         { "xoa": true, "noi": "Khung bị xô xiêu thì vẫn là hình bình hành, vì cạnh đối vẫn bằng nhau. Nhưng một đường chéo dài ra, còn đường kia ngắn lại.", "hinh": { "loai": "phang", "diem": { "D": "0 0", "C": "4 0", "A": "D 55 3,5", "B": "A + DC" }, "doan": "ABCDA", "cao": 170, "cam": "AC", "xanh": "BD" }, "bang": "Khung **xiêu**: $AC$ và $BD$ khác nhau" },
         { "xoa": true, "noi": "Dựng lại cho thẳng, bốn góc đều vuông: đó là hình chữ nhật. Nó cũng là hình bình hành, nhưng có thêm một điều: hai đường chéo bằng nhau.", "hinh": { "loai": "phang", "diem": { "A": "0 0", "B": "6 0", "C": "A -35 B -90", "D": "C + BA" }, "doan": "ABCDA", "cao": 160, "cam": "AC", "xanh": "BD", "vuong": "DAB ABC BCD CDA" }, "bang": "**Chữ nhật**: bốn góc vuông, $~AC = BD$" },

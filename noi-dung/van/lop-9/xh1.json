@@ -4,7 +4,8 @@
     {
       "id": "a", "ten": "Đề giao em việc gì",
       "giang": [
-        {"xoa":true,"noi":"Bồn hoa trước sân trường bị giẫm nát. Cả lớp cử Nam ra xem thế nào. Nam chạy đi, chạy về, thở hổn hển: hoa bị giẫm rồi các bạn ạ!","bang":"– Hoa bị giẫm rồi!\n– … Rồi **sao nữa**?","dang":"chao"},
+        { "mo": true, "noi": "Chào em! Hôm nay mình học bài Đọc đề, tìm ý. Đọc đề xong phải trả lời được: đề giao em việc gì?", "dang": "chao" },
+        {"xoa":true,"noi":"Bồn hoa trước sân trường bị giẫm nát. Cả lớp cử Nam ra xem thế nào. Nam chạy đi, chạy về, thở hổn hển: hoa bị giẫm rồi các bạn ạ!","bang":"– Hoa bị giẫm rồi!\n– … Rồi **sao nữa**?"},
         {"xoa":true,"noi":"Cả lớp nhìn nhau. Chuyện ấy ai chẳng biết! Cái cả lớp cần nghe là: vì sao hoa bị giẫm, và giờ mình làm thế nào.","bang":"Cả lớp cần nghe:\n**vì sao** bị giẫm?\nmình **làm thế nào**?"},
         {"xoa":true,"noi":"Lên lớp chín, đề văn cũng cử em đi như thế. Không chỉ về báo có chuyện gì, mà phải đem về cả cách sửa.","bang":"“Viết bài văn nghị luận về một vấn đề…,\n**đề xuất giải pháp**.”\ngiải pháp = **cách sửa**"},
         {"xoa":true,"noi":"Có hai chữ rất dễ lẫn: đề tài và vấn đề. Đề tài là cả một vùng rộng. Vấn đề là chỗ đang hỏng nằm trong vùng ấy.","bang":"**đề tài**: cả một vùng rộng\n**vấn đề**: chỗ **đang hỏng**, cần sửa"},
@@ -60,7 +61,8 @@
     {
       "id": "b", "ten": "Bốn câu hỏi tìm ý",
       "giang": [
-        {"xoa":true,"noi":"Em đau bụng, mẹ đưa đi khám. Bác sĩ chưa viết đơn vội. Bác hỏi: đau ở đâu, đau ra sao, có sợ uống loại thuốc nào không?","bang":"Bác sĩ:\n**hỏi đã**, rồi mới viết đơn","dang":"chao"},
+        { "mo": true, "noi": "Không biết viết gì thì cứ hỏi. Bài Đọc đề, tìm ý, phần hai: bốn câu hỏi để tìm ý.", "dang": "chao" },
+        {"xoa":true,"noi":"Em đau bụng, mẹ đưa đi khám. Bác sĩ chưa viết đơn vội. Bác hỏi: đau ở đâu, đau ra sao, có sợ uống loại thuốc nào không?","bang":"Bác sĩ:\n**hỏi đã**, rồi mới viết đơn"},
         {"xoa":true,"noi":"Hỏi đủ thì thuốc trúng bệnh. Bài nghị luận cũng thế. Sách bày cho em bốn câu, tự hỏi, tự trả lời trước khi viết.","bang":"hỏi đủ → **trúng**\nhỏi thiếu → trật"},
         {"xoa":true,"noi":"Bốn câu đây. Trả lời xong bốn câu là em có ý cho cả bài. Em đọc chậm một lượt nhé.","bang":"1. Vấn đề cần giải quyết là gì?\n2. Ý kiến của em thế nào?\n3. Ai có thể nghĩ khác? Mình đáp ra sao?\n4. Cần có giải pháp nào?","cho":9},
         {"xoa":true,"noi":"Cô thử với chuyện mượn đồ quên trả. Câu một: vấn đề là gì? Cô nói gọn chỗ hỏng, kèm một cảnh thấy tận mắt.","hinh":{"loai":"vo","nhan":["1"],"dong":["Nhiều bạn mượn bút, mượn thước rồi quên trả. Thứ sáu tuần nào tổ em cũng có hai, ba hộp bút rỗng không."]}},

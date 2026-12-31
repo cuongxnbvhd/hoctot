@@ -3,7 +3,8 @@
   "y": [
     { "id": "a", "ten": "Từ và âm: ngày hội câu lạc bộ",
       "giang": [
-        { "noi": "Chào em! Sân trường hôm nay chật kín bàn ghế. Bàn nào cũng réo: vào câu lạc bộ mình đi! Nam đứng giữa, tay cầm sáu tờ giấy mời.", "bang": "🎪 ♟️ 🎸 🎨\n**Teenagers**\ntuổi thiếu niên", "dang": "chao" },
+        { "mo": true, "noi": "Chào em! Bài hôm nay là Do đó, nếu không. Phần một: từ và âm trong ngày hội câu lạc bộ.", "dang": "chao" },
+        { "noi": "Sân trường hôm nay chật kín bàn ghế. Bàn nào cũng réo: vào câu lạc bộ mình đi! Nam đứng giữa, tay cầm sáu tờ giấy mời.", "bang": "🎪 ♟️ 🎸 🎨\n**Teenagers**\ntuổi thiếu niên" },
         { "xoa": true, "noi": "Bàn đầu là hội cờ, bàn hai là hội làm đồ khéo tay. Ai cũng tầm mười ba, mười bốn.", "noi_theo": 4, "tu": [{ "c": "teenager", "am": "/ˈtiːneɪdʒə/", "n": "thiếu niên", "vd": "A **teenager** needs a lot of sleep." }, { "c": "club", "am": "/klʌb/", "n": "câu lạc bộ", "vd": "I play chess at the school **club**." }, { "c": "craft", "am": "/krɑːft/", "n": "đồ thủ công", "tranh": "✂️", "vd": "My aunt has a **craft** shop." }] },
         { "xoa": true, "noi": "Nam ghi tên cả sáu hội. Về nhà nhìn chồng bài, Nam ôm đầu: thôi chết, lấy đâu ra thì giờ!", "noi_theo": 4, "tu": [{ "c": "schoolwork", "am": "/ˈskuːlwɜːk/", "n": "bài vở ở trường", "vd": "I have a lot of **schoolwork** this week." }, { "c": "pressure", "am": "/ˈpreʃə/", "n": "áp lực", "vd": "There is a lot of **pressure** on students in May." }, { "c": "stressful", "am": "/ˈstresfl/", "n": "căng thẳng", "tranh": "😫", "vd": "It was a long and **stressful** day." }] },
         { "xoa": true, "noi": "Ngồi vào bàn rồi mà điện thoại cứ kêu tinh tinh. Chị Nam bảo: úp máy xuống, đầu mới gom lại một chỗ được.", "noi_theo": 3, "tu": [{ "c": "notification", "am": "/ˌnəʊtɪfɪˈkeɪʃn/", "n": "thông báo", "tranh": "🔔", "vd": "There is a new **notification** on my phone." }, { "c": "concentrate", "am": "/ˈkɒnsntreɪt/", "n": "tập trung", "tranh": "🎯", "vd": "Be quiet, please. I can't **concentrate**." }] },
@@ -35,7 +36,8 @@
       ] },
     { "id": "b", "ten": "Ba chữ có lính gác",
       "giang": [
-        { "noi": "Chào em! Sáng nay Nam kiểm tra. Mở hộp bút ra, thấy ba mẩu giấy vàng chị nhét từ tối qua. Mẩu nào cũng có một chữ dài ngoằng ở giữa.", "bang": "✏️ 🟨 🟨 🟨", "dang": "chao" },
+        { "mo": true, "noi": "Bài Do đó, nếu không, phần hai, có ba chữ rất khó tính em ạ: chữ nào cũng có lính gác hai bên.", "dang": "chao" },
+        { "noi": "Sáng nay Nam kiểm tra. Mở hộp bút ra, thấy ba mẩu giấy vàng chị nhét từ tối qua. Mẩu nào cũng có một chữ dài ngoằng ở giữa.", "bang": "✏️ 🟨 🟨 🟨" },
         { "xoa": true, "noi": "Hai mẩu đầu đây. Em nghe xem câu thứ hai của mỗi mẩu là chuyện nên tới, hay chuyện đáng sợ.", "nghe": ["You slept well. **Therefore**, you will do well.", "Read slowly. **Otherwise**, you will make mistakes."], "bang": "**slept** (đã ngủ), **mistake** (lỗi sai)", "cho": 6, "dang": "nghi" },
         { "noi": "Mẩu nào nghe như một lời doạ?", "doan": true, "chon": ["Therefore", "Otherwise"], "dang": "nghi", "dap": ["Mẩu ấy là lời khen đấy chứ: ngủ ngon rồi, do đó sẽ làm tốt. Còn mẩu kia thì sao?", "Đúng giọng chị rồi! Đọc chậm thôi, nếu không thì sai đấy."] },
         { "xoa": true, "noi": "[Therefore] là do đó, anh em với [so]. [Otherwise] là nếu không thì, anh em với [or]. Còn [however] em gặp rồi, anh em với [but].", "bang": "**Therefore** = so: do đó\n**Otherwise** = or: nếu không thì\n**However** = but: tuy nhiên" },

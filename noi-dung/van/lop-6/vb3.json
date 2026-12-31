@@ -9,11 +9,11 @@
       "id": "a",
       "ten": "Tả cảnh: lùi ra, rồi tiến lại",
       "giang": [
+        { "mo": true, "noi": "Bài hôm nay tên là Tả cảnh, tả lòng mình. Tả cảnh thì lùi ra xa, rồi tiến lại gần.", "dang": "chao" },
         {
           "xoa": true,
           "noi": "Nam được giao chụp ảnh giờ ra chơi. Tấm thứ nhất chỉ thấy một cái lỗ mũi. Tấm thứ hai toàn chấm li ti, chẳng biết ai với ai.",
-          "bang": "**Ảnh 1:** gần quá, một cái lỗ mũi\n**Ảnh 2:** xa quá, toàn chấm li ti",
-          "dang": "chao"
+          "bang": "**Ảnh 1:** gần quá, một cái lỗ mũi\n**Ảnh 2:** xa quá, toàn chấm li ti"
         },
         {
           "xoa": true,
@@ -548,11 +548,11 @@
       "id": "b",
       "ten": "Viết về một người em thương",
       "giang": [
+        { "mo": true, "noi": "Trong nhà, em thương ai nhất? Bài Tả cảnh, tả lòng mình, phần hai: viết về một người em thương.", "dang": "chao" },
         {
           "xoa": true,
           "noi": "Đề bảo viết về bà. Nam chép trong sách văn mẫu: bà em tóc bạc phơ, lưng còng, móm mém nhai trầu. Rồi Nam đọc cho bà nghe.",
-          "bang": "“Bà em tóc **bạc phơ**, lưng **còng**, **móm mém** nhai trầu.”",
-          "dang": "chao"
+          "bang": "“Bà em tóc **bạc phơ**, lưng **còng**, **móm mém** nhai trầu.”"
         },
         {
           "xoa": true,

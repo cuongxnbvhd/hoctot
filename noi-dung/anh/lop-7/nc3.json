@@ -3,7 +3,8 @@
   "y": [
     { "id": "a", "ten": "Từ và âm: rạp phim khăn trải giường",
       "giang": [
-        { "noi": "Chào em! Tối thứ Sáu, Lan căng khăn trải giường lên tường làm màn ảnh, bắp rang để đầy một chậu. Rạp nhà Lan, vé vào cửa là một nụ cười.", "bang": "🍿 🎞️\n**Films**\nphim ảnh", "dang": "chao" },
+        { "mo": true, "noi": "Chào em nhé! Bài hôm nay tên là Tuy nhưng. Phần một: từ và âm, ở rạp phim khăn trải giường.", "dang": "chao" },
+        { "noi": "Tối thứ Sáu, Lan căng khăn trải giường lên tường làm màn ảnh, bắp rang để đầy một chậu. Rạp nhà Lan, vé vào cửa là một nụ cười.", "bang": "🍿 🎞️\n**Films**\nphim ảnh" },
         { "xoa": true, "noi": "Lan dán tờ giấy ngoài cửa, ghi rõ ai làm phim, ai đóng.", "noi_theo": 4, "tu": [{ "c": "poster", "am": "/ˈpəʊstə/", "n": "áp phích", "vd": "There is a film **poster** on the wall." }, { "c": "director", "am": "/dəˈrektə/", "n": "đạo diễn", "tranh": "🎬", "vd": "The **director** of this film is very young." }, { "c": "acting", "am": "/ˈæktɪŋ/", "n": "diễn xuất", "vd": "The **acting** in this film is great." }] },
         { "xoa": true, "noi": "Phim thứ nhất nói về đời sống con voi. Thật thì thật, mà mới mười phút đã có ba bạn ngáp.", "noi_theo": 3, "tu": [{ "c": "documentary", "am": "/ˌdɒkjuˈmentri/", "n": "phim tài liệu", "vd": "We watched a **documentary** about elephants." }, { "c": "dull", "am": "/dʌl/", "n": "buồn tẻ", "tranh": "🥱", "vd": "The story was **dull**, so I went to bed." }] },
         { "xoa": true, "noi": "Phim thứ hai thì khác hẳn. Đèn vừa tắt, cả bọn chui hết xuống dưới chăn.", "noi_theo": 3, "tu": [{ "c": "horror film", "am": "/ˈhɒrə fɪlm/", "n": "phim kinh dị", "tranh": "🧟", "vd": "My sister never watches a **horror film** at night." }, { "c": "frightening", "am": "/ˈfraɪtnɪŋ/", "n": "đáng sợ", "tranh": "👻", "vd": "The dark house was very **frightening**." }] },
@@ -35,7 +36,8 @@
       ] },
     { "id": "b", "ten": "Although: hòn đá trên đường",
       "giang": [
-        { "noi": "Chào em! Phim chán ơi là chán, vậy mà Nam ngồi tới tận dòng chữ cuối cùng. Hỏi vì sao, Nam bảo: vì bắp rang còn đầy!", "bang": "🥱 🍿", "dang": "chao" },
+        { "mo": true, "noi": "Có hòn đá chắn đường mà vẫn đi được. Bài Tuy nhưng, phần hai, cô dạy em chữ [although].", "dang": "chao" },
+        { "noi": "Phim chán ơi là chán, vậy mà Nam ngồi tới tận dòng chữ cuối cùng. Hỏi vì sao, Nam bảo: vì bắp rang còn đầy!", "bang": "🥱 🍿" },
         { "xoa": true, "noi": "Em nghe hai câu kể về Nam. Nghĩa y hệt nhau, nhưng chữ nối đã đổi, mà lại đổi cả chỗ đứng.", "nghe": ["The film was dull, **but** Nam watched it all.", "**Although** the film was dull, Nam watched it all."], "cho": 5, "dang": "nghi" },
         { "noi": "Ở câu dưới, chữ [but] đi đâu mất rồi?", "doan": true, "chon": ["Quên viết", "Có although rồi nên thôi"], "dang": "nghi", "dap": ["Không quên đâu em. Nhớ chuyện miếng keo không? Có [although] nối giúp rồi.", "Chuẩn, lại là chuyện miếng keo! Một câu chỉ dán một miếng thôi."] },
         { "xoa": true, "noi": "[Although] nghĩa là dù, mặc dù. Nó gắn vào hòn đá chắn đường: cái làm mình tưởng việc kia sẽ không xảy ra.", "bang": "🪨 **Although** + hòn đá**,**\n🚲 ... vẫn đi qua\n🪨 Although it was cold,\n🚲 we went swimming." },
@@ -81,7 +83,8 @@
       ] },
     { "id": "c", "ten": "However: đi một mình một câu",
       "giang": [
-        { "noi": "Chào em! Mai viết lời bình phim cho báo tường. Cô dặn: có khen có chê mới công bằng. Mai khen xong một câu, cắn bút: giờ quay sang chê kiểu gì cho lịch sự?", "bang": "✍️ 👍 👎", "dang": "chao" },
+        { "mo": true, "noi": "Có một chữ chỉ thích đi một mình một câu: chữ [however]. Đó là phần ba của bài Tuy nhưng.", "dang": "chao" },
+        { "noi": "Mai viết lời bình phim cho báo tường. Cô dặn: có khen có chê mới công bằng. Mai khen xong một câu, cắn bút: giờ quay sang chê kiểu gì cho lịch sự?", "bang": "✍️ 👍 👎" },
         { "xoa": true, "noi": "Mai thử hai cách. Em nghe xem chữ nối đứng ở đâu, và xung quanh nó có dấu gì.", "nghe": ["The acting was good, **but** the story was dull.", "The acting was good. **However**, the story was dull."], "cho": 5, "dang": "nghi" },
         { "noi": "Trước chữ [However] là dấu gì?", "doan": true, "chon": ["Dấu phẩy", "Dấu chấm"], "dang": "nghi", "dap": ["Đấy là chỗ của [but]. Em nhìn lại dòng dưới xem, có một dấu tròn xoe chặn ở đó.", "Đúng thế! Câu khen chấm hết hẳn rồi, [However] mới bước ra mở câu mới."] },
         { "xoa": true, "noi": "[However] là tuy nhiên. Nó thích đi một mình một câu: sau lưng là dấu chấm, trước mặt là dấu phẩy, hai bên có lính gác.", "bang": "câu khen **.** 💂 **However** 💂 **,** câu chê\nThe acting was good**.** However**,** the story was dull." },

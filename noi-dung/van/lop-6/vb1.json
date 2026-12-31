@@ -9,11 +9,11 @@
       "id": "a",
       "ten": "Bài văn có ba phần",
       "giang": [
+        { "mo": true, "noi": "Chào em! Núi này mình tập viết cả bài văn. Mở đầu là Từ đoạn lên bài: bài văn nào cũng có ba phần.", "dang": "chao" },
         {
           "xoa": true,
           "noi": "Nam rủ Lan về chơi nhà mới. Vừa tới cổng, Nam kéo tuột Lan vào bếp, khoe cái tủ lạnh, rồi chạy biến đi đâu mất.",
-          "bang": "Lan đứng giữa bếp:\n“Ơ… mình đang ở đâu đây?”",
-          "dang": "chao"
+          "bang": "Lan đứng giữa bếp:\n“Ơ… mình đang ở đâu đây?”"
         },
         {
           "xoa": true,
@@ -525,11 +525,11 @@
       "id": "b",
       "ten": "Mở bài: gọi người đọc vào",
       "giang": [
+        { "mo": true, "noi": "Hôm nay học tiếp bài Từ đoạn lên bài. Phần hai là mở bài: làm sao gọi người đọc bước vào?", "dang": "chao" },
         {
           "xoa": true,
           "noi": "Tan học, trước cổng trường có ba xe kem. Cả ba đều bán kem dừa, thế mà rao chẳng giống nhau chút nào.",
-          "bang": "**Ba xe kem, ba lời rao**",
-          "dang": "chao"
+          "bang": "**Ba xe kem, ba lời rao**"
         },
         {
           "xoa": true,
@@ -1054,11 +1054,11 @@
       "id": "c",
       "ten": "Thân bài, rồi kết bài",
       "giang": [
+        { "mo": true, "noi": "Mở bài rồi thì viết gì nữa? Bài Từ đoạn lên bài, phần ba: thân bài, rồi kết bài.", "dang": "chao" },
         {
           "xoa": true,
           "noi": "Nam xin mẹ cho nuôi chó: nuôi chó vui lắm mẹ ạ. Mẹ hỏi: vui thế nào? Nam đáp: thì vui ơi là vui ạ. Mẹ lắc đầu, đi nấu cơm.",
-          "bang": "Nam: “Nuôi chó vui lắm mẹ ạ!”\nMẹ: “Vui thế nào?”\nNam: “Thì… vui ơi là vui ạ.”",
-          "dang": "chao"
+          "bang": "Nam: “Nuôi chó vui lắm mẹ ạ!”\nMẹ: “Vui thế nào?”\nNam: “Thì… vui ơi là vui ạ.”"
         },
         {
           "xoa": true,

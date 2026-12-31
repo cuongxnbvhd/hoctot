@@ -12,7 +12,8 @@
         "Tôi không kể với ai. Nhưng từ hôm đó, tôi thôi gọi Bách là đồ kiêu."
       ], "chu": [["dự bị","ngồi chờ ở ngoài, khi cần mới vào thay"],["tập tễnh","đi bước thấp bước cao vì đau chân"]] },
       "giang": [
-        {"xoa":true,"noi":"Nhà Minh ăn cơm có món gà. Đĩa thịt còn đúng một cái cánh, và thế là có chuyện. Em nghe từng người kể nhé.","bang":"Minh: “Em tranh mất cánh gà của con!”\nEm gái: “Anh ăn một cái rồi mà!”","dang":"chao"},
+        { "mo": true, "noi": "Chào em! Hôm nay học bài Đọc truyện. Câu hỏi đầu tiên khi đọc: ai kể, và kể chuyện ai?", "dang": "chao" },
+        {"xoa":true,"noi":"Nhà Minh ăn cơm có món gà. Đĩa thịt còn đúng một cái cánh, và thế là có chuyện. Em nghe từng người kể nhé.","bang":"Minh: “Em tranh mất cánh gà của con!”\nEm gái: “Anh ăn một cái rồi mà!”"},
         {"noi":"Chuyện có một mà nghe như hai chuyện khác nhau. Theo em, vì sao thế?","dang":"nghi","doan":true,"chon":["Vì mỗi người đứng một chỗ","Vì có người nói dối"],"dap":["Đúng rồi đấy. Đứng ở đâu thì kể cái mình thấy ở đó.","Chưa chắc đâu em. Có khi cả hai đều nói thật, chỉ là mỗi người kể phần mình thấy."]},
         {"xoa":true,"noi":"Truyện trong sách cũng vậy. Mở một truyện ra, việc đầu tiên em hỏi: ai đang kể cho mình nghe?","bang":"**Câu hỏi số một:**\nAi đang kể?"},
         {"xoa":true,"noi":"Em đọc hai câu này. Hai câu cùng một chuyện, mà người kể khác nhau. Khác ở chữ nào?","bang":"Tôi giấu bài kiểm tra vào cặp.\nNam giấu bài kiểm tra vào cặp.","cho":5,"dang":"nghi"},
@@ -73,7 +74,8 @@
         "Với lòng ngây thơ của tuổi trẻ, chị Lan hăm hở chạy về nhà lấy áo. Sơn đứng lặng yên đợi, trong lòng tự nhiên thấy ấm áp vui vui."
       ], "chu": [["bịu xịu","mặt xị xuống, sắp khóc"],["u","mẹ, cách gọi ở nhiều vùng quê miền Bắc"],["Duyên","em gái của Sơn, đã mất từ năm lên bốn tuổi"]] },
       "giang": [
-        {"xoa":true,"noi":"Hai bạn cùng nói một câu: tớ có giận đâu. Bạn thứ nhất chìa cho em cái kẹo. Bạn thứ hai quay ngoắt đi.","bang":"Bạn 1: “Tớ có giận đâu.” (chìa cái kẹo)\nBạn 2: “Tớ có giận đâu.” (quay ngoắt đi)","dang":"chao"},
+        { "mo": true, "noi": "Mình đọc tiếp nào em. Bài Đọc truyện, phần hai: nhân vật là người thế nào?", "dang": "chao" },
+        {"xoa":true,"noi":"Hai bạn cùng nói một câu: tớ có giận đâu. Bạn thứ nhất chìa cho em cái kẹo. Bạn thứ hai quay ngoắt đi.","bang":"Bạn 1: “Tớ có giận đâu.” (chìa cái kẹo)\nBạn 2: “Tớ có giận đâu.” (quay ngoắt đi)"},
         {"noi":"Lời y hệt nhau. Em tin bạn nào hết giận rồi?","dang":"nghi","doan":true,"chon":["Bạn chìa cái kẹo","Tin cả hai"],"dap":["Cô cũng tin bạn ấy. Tay đã chìa kẹo thì lòng hết giận thật.","Em tốt bụng quá. Nhưng nhìn cái quay ngoắt kia kìa, cô thấy vẫn còn giận đấy."]},
         {"xoa":true,"noi":"Vậy là em vừa đọc được lòng người, mà chẳng cần ai nói cho. Đọc truyện cũng y như thế.","bang":"Nhà văn ít khi viết: **Bạn ấy tốt bụng.**\nNhà văn để ta **tự nhìn ra**."},
         {"xoa":true,"noi":"Muốn hiểu một nhân vật, em nhìn qua bốn ô cửa. Người ấy trông thế nào, nói gì, làm gì, nghĩ gì.","bang":"**Dáng:** trông thế nào\n**Lời:** nói gì\n**Việc:** làm gì\n**Nghĩ:** trong bụng nghĩ gì"},
@@ -134,7 +136,8 @@
         "Chiều hôm sau, con diều vàng có một cánh đỏ lại bay trên đê. Từ xa nhìn lên, ai cũng nhận ra đó là diều của Hà."
       ], "chu": [["phất","dán giấy lên khung tre"],["cây gạo","cây thân cao, hoa đỏ, hay mọc ở đầu làng, bến sông"]] },
       "giang": [
-        {"xoa":true,"noi":"Tối qua Minh kể phim cho bố nghe. Kể từ lúc hiện chữ đầu tiên. Bốn mươi phút sau, bố ngáp, hỏi đúng một câu.","bang":"Bố: “Rốt cuộc phim kể chuyện gì hả con?”","dang":"chao"},
+        { "mo": true, "noi": "Truyện dài mấy trang, gói trong ba câu, được không em? Bài Đọc truyện, phần ba, dạy em tóm tắt.", "dang": "chao" },
+        {"xoa":true,"noi":"Tối qua Minh kể phim cho bố nghe. Kể từ lúc hiện chữ đầu tiên. Bốn mươi phút sau, bố ngáp, hỏi đúng một câu.","bang":"Bố: “Rốt cuộc phim kể chuyện gì hả con?”"},
         {"noi":"Theo em, bố cần nghe gì?","dang":"nghi","doan":true,"chon":["Vài câu là đủ","Kể lại thật kĩ"],"dap":["Đúng thế. Vài câu mà đủ đầu, đủ cuối là bố hiểu ngay.","Kĩ thế thì bố ngủ mất. Bố chỉ cần biết chuyện gì xảy ra và kết ra sao."]},
         {"xoa":true,"noi":"Nói lại một truyện dài bằng vài câu, đó là tóm tắt. Đề kiểm tra hay hỏi: truyện kể về việc gì? Trả lời được là nhờ tóm tắt.","bang":"**Tóm tắt** = kể lại thật gọn, vẫn đủ chuyện"},
         {"xoa":true,"noi":"Cô chỉ em cách ba câu. Câu một, ai gặp chuyện gì. Câu hai, người ấy làm gì. Câu ba, cuối cùng ra sao.","bang":"**Gặp:** ai gặp chuyện gì\n**Làm:** người ấy làm gì\n**Xong:** cuối cùng ra sao"},

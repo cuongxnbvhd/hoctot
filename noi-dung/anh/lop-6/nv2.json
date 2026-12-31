@@ -3,7 +3,8 @@
   "y": [
     { "id": "a", "ten": "Từ và âm: tấm bưu thiếp của chú",
       "giang": [
-        { "noi": "Chào em! Bác đưa thư vừa gõ cửa nhà Lan. Chú của Lan đi chơi nước Anh, gửi về một tấm bìa nhỏ có in hình. Mình xem ké nhé.", "bang": "✉️ **Cities of the World**\nnhững thành phố trên thế giới", "dang": "chao" },
+        { "mo": true, "noi": "Bài hôm nay có cái tên là một câu hỏi: Của ai? Phần một: những từ về chuyện đi du lịch, và hai âm dễ lẫn.", "dang": "chao" },
+        { "noi": "Bác đưa thư vừa gõ cửa nhà Lan. Chú của Lan đi chơi nước Anh, gửi về một tấm bìa nhỏ có in hình. Mình xem ké nhé.", "bang": "✉️ **Cities of the World**\nnhững thành phố trên thế giới" },
         { "xoa": true, "noi": "Tấm bìa ấy gọi là bưu thiếp. Mặt trước in một toà tháp cao vút, bên cạnh là cung điện của nhà vua. Em nghe rồi nói theo.", "noi_theo": 4, "tu": [{ "c": "postcard", "am": "/ˈpəʊstkɑːd/", "n": "bưu thiếp", "vd": "I am writing a **postcard** to my grandmother." }, { "c": "tower", "am": "/ˈtaʊə/", "n": "toà tháp", "tranh": "🗼", "vd": "We can see the **tower** from our house." }, { "c": "palace", "am": "/ˈpæləs/", "n": "cung điện", "tranh": "🏰", "vd": "The old **palace** has one hundred rooms." }] },
         { "xoa": true, "noi": "Lật mặt sau, chú vẽ hẳn một tấm bản đồ. Chỗ nào ai tới thành phố cũng ghé chụp ảnh thì chú khoanh tròn lại.", "noi_theo": 3, "tu": [{ "c": "map", "am": "/mæp/", "n": "bản đồ", "tranh": "🗺️", "vd": "Look at the **map**. The river is here." }, { "c": "landmark", "am": "/ˈlændmɑːk/", "n": "địa danh nổi tiếng", "vd": "This old palace is a **landmark** of our city." }] },
         { "xoa": true, "noi": "Chú kể: phố đông nghịt, chen mãi mới qua được. May mà hỏi đường thì ai cũng dừng lại, chỉ tận nơi.", "noi_theo": 3, "tu": [{ "c": "crowded", "am": "/ˈkraʊdɪd/", "n": "đông người", "vd": "The bus is very **crowded** in the morning." }, { "c": "helpful", "am": "/ˈhelpfl/", "n": "hay giúp đỡ", "vd": "Lan is very **helpful**. She always helps her mother." }] },
@@ -36,7 +37,8 @@
       ] },
     { "id": "b", "ten": "Nhìn người chủ, đừng nhìn đồ vật",
       "giang": [
-        { "noi": "Chào em! Tan học, trên giá còn ba cái mũ bảo hiểm xanh giống hệt nhau, của Nam, của Hà và của Lan. Cầm nhầm thì đội chật cứng. Làm sao giờ?", "bang": "🪖 🪖 🪖\nCái nào của ai?", "dang": "chao" },
+        { "mo": true, "noi": "Bài Của ai, phần hai, cô dặn em đúng một câu: nhìn người chủ, đừng nhìn đồ vật.", "dang": "chao" },
+        { "noi": "Tan học, trên giá còn ba cái mũ bảo hiểm xanh giống hệt nhau, của Nam, của Hà và của Lan. Cầm nhầm thì đội chật cứng. Làm sao giờ?", "bang": "🪖 🪖 🪖\nCái nào của ai?" },
         { "xoa": true, "noi": "Hà nghĩ ra cách dán tên. Em nghe Hà đọc cái nhãn đầu tiên, xem sau tên Nam mọc thêm cái gì.", "nghe": ["This is **Nam's** helmet."], "cho": 3, "dang": "nghi" },
         { "noi": "Sau tên người chủ có dấu phẩy trên và chữ [s]. Người chủ đứng trước, đồ vật đứng sau, ngược hẳn với tiếng Việt mình.", "bang": "mũ của Nam: **Nam's** helmet" },
         { "xoa": true, "noi": "Gọi tên mãi cũng mỏi miệng, nên có chữ ngắn hơn. Em nghe hai câu, câu trên nói về Nam, câu dưới nói về Hà.", "nghe": ["This is Nam. This is **his** helmet.", "This is Hà. This is **her** helmet."], "cho": 4, "dang": "nghi" },
@@ -82,7 +84,8 @@
       ] },
     { "id": "c", "ten": "Mine, yours: đồ vật về nhà rồi",
       "giang": [
-        { "noi": "Chào em! Cuối tuần, bác bảo vệ bày lên bàn mấy món học sinh bỏ quên: cái mũ, tấm bản đồ, quyển sách. Ai mất gì thì ra nhận.", "bang": "🪖 🗺️ 📕\n**Whose?** Của ai?", "dang": "chao" },
+        { "mo": true, "noi": "Có những chữ đứng một mình mà vẫn đủ ý. Bài Của ai, phần ba: [mine] là của tớ, [yours] là của cậu.", "dang": "chao" },
+        { "noi": "Cuối tuần, bác bảo vệ bày lên bàn mấy món học sinh bỏ quên: cái mũ, tấm bản đồ, quyển sách. Ai mất gì thì ra nhận.", "bang": "🪖 🗺️ 📕\n**Whose?** Của ai?" },
         { "xoa": true, "noi": "Bác giơ cái mũ lên hỏi. Có hai cách trả lời, em nghe xem cách nào gọn hơn, và nó bỏ bớt chữ gì.", "nghe": ["Whose helmet is this?", "It is **my** helmet.", "It is **mine**."], "cho": 4, "dang": "nghi" },
         { "noi": "Câu cuối bỏ hẳn chữ cái mũ đi, vậy mà bác vẫn hiểu. Vì sao thế nhỉ?", "doan": true, "chon": ["Vì bác vừa hỏi cái mũ", "Vì bác đoán giỏi"], "dang": "nghi", "dap": ["Đúng thế! Vừa nhắc xong, ai cũng biết đang nói cái gì, nhắc lại làm gì cho dài.", "Bác giỏi thật, nhưng ở đây chẳng cần đoán. Em xem câu hỏi của bác vừa nhắc tới món gì nào."] },
         { "xoa": true, "noi": "Em so hai cột. Bên trái, đồ vật vẫn đứng đó. Bên phải, đồ vật về nhà mất rồi, chữ của ai đứng một mình nên phải thay áo.", "cot": ["**còn đồ vật**\n**my** helmet\n**your** map\n**her** book", "**về nhà rồi**\n**mine**\n**yours**\n**hers**"] },

@@ -43,6 +43,7 @@ Phiên sau cứ theo, không hỏi lại, không tự đổi. Anh chốt thêm �
 
 **Bài học**
 - Kiểu truyện tranh, chú sao la, giọng Hải Đăng cho Toán, lối giảng sáu bước (25/12/2026). Thêm bài thì giữ nguyên.
+- Đầu bài giảng nào thầy cô cũng chào và nói tên bài, bảng hiện tên bài thật to (31/12/2026). Nhiều cách mở đầu, mỗi bài một câu riêng, nghe không bị lặp, không nhàm. Cách viết ở SOAN-BAI.md mục 2.
 - Chất lượng câu hỏi quan trọng hơn vẻ đẹp: chỉ hỏi trong phạm vi bài vừa giảng, hai, ba câu cuối mỗi ý khó hơn (26/12/2026).
 - Làm lại thì gặp câu khác cùng độ khó, đáp án đúng dời sang ô khác, lượt nào cũng từ dễ đến khó (26/12/2026).
 - Không bắt cháu làm đúng mới cho qua (30/12/2026): đã xem gợi ý mà vẫn sai thì hiện lời giải, sang câu tiếp ngay, câu ấy hôm sau app hỏi lại. Áp dụng cho cả ba môn.

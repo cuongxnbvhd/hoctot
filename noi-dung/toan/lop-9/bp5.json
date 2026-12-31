@@ -9,7 +9,8 @@
       "id": "a",
       "ten": "Tối đa, ít nhất, bắc cầu",
       "giang": [
-        { "dang": "chao", "noi": "Chào em! Bố chở Minh đi chơi, gặp biển tròn viền đỏ ghi số năm mươi: tốc độ tối đa. Bố chạy đúng năm mươi thì có phạm luật không nhỉ?", "bang": "Tốc độ tối đa: 50 km/h", "cho": 4 },
+        { "mo": true, "noi": "Chào em nhé! Mình sang bài Bất đẳng thức. Phần một có ba thứ: tối đa, ít nhất, và bắc cầu.", "dang": "chao" },
+        { "noi": "Bố chở Minh đi chơi, gặp biển tròn viền đỏ ghi số năm mươi: tốc độ tối đa. Bố chạy đúng năm mươi thì có phạm luật không nhỉ?", "bang": "Tốc độ tối đa: 50 km/h", "cho": 4 },
         { "noi": "Không phạm luật! Đúng năm mươi vẫn được, hơn năm mươi mới là sai. Vậy tốc độ phải nhỏ hơn hoặc bằng năm mươi.", "bang": "Tốc độ $x$ của xe: $~x <= 50$" },
         { "xoa": true, "noi": "Có bốn dấu để so sánh như thế. Dấu nào có thêm một gạch ở dưới thì được phép bằng nhau.", "bang": "$~a < b$: a nhỏ hơn b\n$~a > b$: a lớn hơn b\n$~a <= b$: a nhỏ hơn hoặc bằng b\n$~a >= b$: a lớn hơn hoặc bằng b" },
         { "noi": "Mỗi dòng ấy gọi là một bất đẳng thức. Bên trái dấu là vế trái, bên phải là vế phải, giống cách gọi của phương trình." },
@@ -47,7 +48,8 @@
       "id": "b",
       "ten": "Cộng, nhân vào hai vế",
       "giang": [
-        { "dang": "chao", "noi": "Chào em! Anh Nam mười lăm tuổi, em Hà mười một tuổi. Đố em: hai mươi năm nữa ai nhiều tuổi hơn? Còn năm năm trước thì sao?", "bang": "Nam 15 tuổi, Hà 11 tuổi: $15 > 11$", "cho": 3 },
+        { "mo": true, "noi": "Em còn nhớ dấu lớn hơn, bé hơn chứ? Bài Bất đẳng thức, phần hai: cộng, nhân vào cả hai vế.", "dang": "chao" },
+        { "noi": "Anh Nam mười lăm tuổi, em Hà mười một tuổi. Đố em: hai mươi năm nữa ai nhiều tuổi hơn? Còn năm năm trước thì sao?", "bang": "Nam 15 tuổi, Hà 11 tuổi: $15 > 11$", "cho": 3 },
         { "noi": "Lúc nào anh Nam cũng nhiều tuổi hơn! Mỗi năm trôi qua, cả hai cùng thêm một tuổi. Thêm bằng nhau, bớt bằng nhau thì ai hơn vẫn hơn.", "bang": "$15 + 20 > 11 + 20$\n$15 - 5 > 11 - 5$" },
         { "xoa": true, "noi": "Viết thành quy tắc nhé. Cộng cùng một số vào hai vế thì bất đẳng thức giữ nguyên chiều. Trừ cùng một số cũng vậy.", "bang": "$~a > b$ thì $~a + c > b + c$" },
         { "dang": "nghi", "xoa": true, "noi": "Còn nhân thì sao? Ba lớn hơn hai. Em nhân cả hai số với năm, rồi nhân cả hai số với âm năm. So sánh xem dấu có đổi không?", "bang": "$3 > 2$", "cho": 6 },
@@ -84,7 +86,8 @@
       "id": "c",
       "ten": "Tìm số lớn nhất, nhỏ nhất",
       "giang": [
-        { "dang": "chao", "noi": "Chào em! Bà có cuộn lưới dài hai mươi mét, muốn quây một vườn rau hình chữ nhật. Em đoán xem, quây thế nào thì vườn rộng nhất?", "bang": "Lưới dài 20 m\nChiều rộng cộng chiều dài bằng 10 m", "cho": 5 },
+        { "mo": true, "noi": "Phần ba của bài Bất đẳng thức rất đáng học: tìm số lớn nhất, số nhỏ nhất.", "dang": "chao" },
+        { "noi": "Bà có cuộn lưới dài hai mươi mét, muốn quây một vườn rau hình chữ nhật. Em đoán xem, quây thế nào thì vườn rộng nhất?", "bang": "Lưới dài 20 m\nChiều rộng cộng chiều dài bằng 10 m", "cho": 5 },
         { "noi": "Thử vài kiểu xem. Rộng một, dài chín, được chín mét vuông. Rộng ba, dài bảy, được hai mươi mốt. Rộng năm, dài năm, được hai mươi lăm.", "hinh": { "loai": "bang", "hang": [["Rộng (m)", "1", "3", "5"], ["Dài (m)", "9", "7", "5"], ["Diện tích (m²)", "9", "21", "25"]] } },
         { "xoa": true, "noi": "Có vẻ hình vuông là rộng nhất, nhưng thử vài kiểu thì chưa chắc. Muốn chắc chắn, mình dựa vào điều này: bình phương không bao giờ âm.", "bang": "$~x^2 >= 0$ với mọi số $x$\nBằng 0 khi $~x = 0$" },
         { "xoa": true, "noi": "Bình phương của một cụm cũng vậy. Cụm này nhỏ nhất bằng không, khi x bằng hai. Cộng thêm ba, thì cả biểu thức nhỏ nhất bằng ba.", "bang": "$~(x - 2)^2 >= 0$\n$~(x - 2)^2 + 3 >= 3$\nGiá trị nhỏ nhất là 3, khi $~x = 2$" },

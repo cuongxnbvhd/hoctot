@@ -9,7 +9,8 @@
       "id": "a",
       "ten": "Số âm để làm gì?",
       "giang": [
-        { "dang": "chao", "noi": "Chào em! Em bước vào thang máy một toà nhà. Có nút một, hai, ba. Nút không là sảnh. Nhưng dưới cùng lại có nút âm một, âm hai.", "bang": "Bảng nút: $3$, $2$, $1$, $0$, $-1$, $-2$" },
+        { "mo": true, "noi": "Chào em! Hôm nay mình học bài Số âm trên trục số. Câu hỏi đầu tiên rất thật: số âm để làm gì?", "dang": "chao" },
+        { "noi": "Em bước vào thang máy một toà nhà. Có nút một, hai, ba. Nút không là sảnh. Nhưng dưới cùng lại có nút âm một, âm hai.", "bang": "Bảng nút: $3$, $2$, $1$, $0$, $-1$, $-2$" },
         { "noi": "Em đoán thử xem, bấm nút âm hai thì thang máy đưa mình đi đâu?", "doan": true, "chon": ["Lên tầng 2", "Xuống tầng hầm", "Nút bị hỏng"], "dap": ["Lên tầng hai thì đã có nút hai rồi. Nút này có thêm dấu trừ, chắc phải dẫn đi chỗ khác. Mình xem nhé.", "Đúng là đi xuống hầm rồi. Em đi thang máy nhiều đấy nhỉ! Giờ xem vì sao người ta lại ghi như thế nhé.", "Nút vẫn sáng bình thường em ạ. Người ta ghi dấu trừ là có ý cả đấy. Mình xem nhé."] },
         { "xoa": true, "noi": "Mặt đất là số không. Đi lên thì đếm một, hai, ba. Đi xuống cũng đếm một, hai, nhưng phải đeo thêm dấu trừ, để khỏi lẫn với tầng trên.", "bang": "Trên mặt đất: $1$, $2$, $3$\nDưới mặt đất: $-1$, $-2$" },
         { "noi": "Nên số âm chẳng có gì bí hiểm. Dấu trừ nói cho em biết phía nào, còn con số nói cho em biết bao xa. Âm hai là phía dưới, cách mặt đất hai tầng.", "bang": "$-2$: **phía dưới** số 0, cách 2 tầng" },
@@ -42,7 +43,8 @@
       "id": "b",
       "ten": "So sánh số nguyên",
       "giang": [
-        { "dang": "chao", "noi": "Chào em! Nam với Hà chơi đố vui, trả lời sai là bị trừ điểm. Hết giờ, Nam được âm tám điểm, Hà được âm ba điểm. Buồn quá, nhưng vẫn phải có người thắng.", "cot": ["**Nam:** $-8$ điểm", "**Hà:** $-3$ điểm"] },
+        { "mo": true, "noi": "Em ơi, học tiếp nào! Vẫn bài Số âm trên trục số, phần hai: so sánh hai số nguyên.", "dang": "chao" },
+        { "noi": "Nam với Hà chơi đố vui, trả lời sai là bị trừ điểm. Hết giờ, Nam được âm tám điểm, Hà được âm ba điểm. Buồn quá, nhưng vẫn phải có người thắng.", "cot": ["**Nam:** $-8$ điểm", "**Hà:** $-3$ điểm"] },
         { "noi": "Em làm giám khảo nhé. Theo em, ai thắng?", "doan": true, "chon": ["Nam", "Hà"], "dap": ["Tám to hơn ba, nên nhìn qua dễ chọn Nam. Nhưng đây là tám điểm bị trừ cơ. Mình đặt lên trục số xem nhé.", "Em nghĩ có lý đấy, bị trừ ít hơn thì hơn. Giờ mình đặt lên trục số, để Nam chịu thua tâm phục khẩu phục."] },
         { "xoa": true, "noi": "Trên trục số, càng sang phải thì càng lớn. Hà đứng bên phải Nam. Vậy là Hà thắng.", "hinh": { "loai": "truc", "tu": -9, "den": 2, "chia": 1, "diem": [{ "x": "-8", "nhan": "Nam" }, { "x": "-3", "nhan": "Hà" }] } },
         { "noi": "Viết gọn lại: âm tám bé hơn âm ba. Lạ mắt thật, nhưng em cứ nhìn vị trí hai chấm, là thấy đúng ngay.", "bang": "$-8 < -3$" },

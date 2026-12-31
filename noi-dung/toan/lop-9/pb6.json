@@ -9,7 +9,8 @@
       "id": "a",
       "ten": "Tính mà không cần giải",
       "giang": [
-        { "dang": "chao", "noi": "Chào em! Có hai hộp quà dán kín. Muốn biết cả hai nặng bao nhiêu, em có phải mở từng hộp ra cân không?", "cho": 4, "bang": "Hai hộp quà, một cái cân" },
+        { "mo": true, "noi": "Chào em! Hôm nay học bài Biểu thức của hai nghiệm. Hay nhất là chỗ này: tính được mà không cần giải.", "dang": "chao" },
+        { "noi": "Có hai hộp quà dán kín. Muốn biết cả hai nặng bao nhiêu, em có phải mở từng hộp ra cân không?", "cho": 4, "bang": "Hai hộp quà, một cái cân" },
         { "xoa": true, "noi": "Đặt cả hai lên cân một lượt là xong. Với hai nghiệm cũng vậy: đề hỏi một biểu thức có cả hai, thì không cần tìm riêng từng nghiệm.", "bang": "$~x^2 - 8x + 3 = 0$\nTính $x_1^2 + x_2^2$" },
         { "noi": "Nếu giải ra thì hai nghiệm là bốn cộng, trừ căn mười ba, bình phương lên khá mệt. Ta chỉ cần tổng và tích từ Vi ét thôi: tám và ba.", "bang": "$~x_1 + x_2 = 8$\n$~x_1*x_2 = 3$" },
         { "xoa": true, "noi": "Tổng bình phương lấy từ đâu ra? Em nhớ hằng đẳng thức này không: bình phương của tổng dư ra hai lần tích. Bớt phần dư ấy đi là được.", "bang": "$(x_1 + x_2)^2 = x_1^2 + 2x_1x_2 + x_2^2$\n$x_1^2 + x_2^2 = (x_1 + x_2)^2 - 2x_1x_2$" },
@@ -42,7 +43,8 @@
       "id": "b",
       "ten": "Tìm hai số biết tổng và tích",
       "giang": [
-        { "dang": "chao", "noi": "Chào em! Chú Tư kể: tấm bạt nhà chú hình chữ nhật, chu vi hai mươi sáu mét, diện tích bốn mươi mét vuông. Vậy dài mấy, rộng mấy?", "bang": "Chu vi 26 m\nDiện tích 40 m²", "cho": 5 },
+        { "mo": true, "noi": "Bài Biểu thức của hai nghiệm, phần hai, em nhé. Biết tổng, biết tích, mình tìm ra hai số.", "dang": "chao" },
+        { "noi": "Chú Tư kể: tấm bạt nhà chú hình chữ nhật, chu vi hai mươi sáu mét, diện tích bốn mươi mét vuông. Vậy dài mấy, rộng mấy?", "bang": "Chu vi 26 m\nDiện tích 40 m²", "cho": 5 },
         { "noi": "Nửa chu vi là mười ba, tức là dài cộng rộng bằng mười ba. Diện tích là dài nhân rộng, bằng bốn mươi. Lại là trò hai lá bài úp rồi!", "bang": "Dài + rộng = 13\nDài × rộng = 40" },
         { "xoa": true, "noi": "Số nhỏ thì đoán được, số to hay số lẻ thì đoán mãi không ra. Có một cách chắc chắn: đi ngược định lí Vi ét.", "bang": "Hai số có tổng $S$, tích $P$\nlà hai nghiệm của $~x^2 - Sx + P = 0$" },
         { "xoa": true, "noi": "Vì sao? Em thử nhân hai ngoặc này ra mà xem. Trước x đúng là tổng hai số, kèm dấu trừ. Số cuối đúng là tích.", "bang": "$(x - u)(x - v) = x^2 - (u + v)x + uv$" },
@@ -74,7 +76,8 @@
       "id": "c",
       "ten": "Phương trình có chữ m",
       "giang": [
-        { "dang": "chao", "noi": "Chào em! Chiếc quạt có cái nút vặn, vặn tới đâu gió đổi tới đó. Phương trình này cũng có một cái nút vặn, là chữ m.", "bang": "$~x^2 - 6x + m = 0$" },
+        { "mo": true, "noi": "Chào em nhé! Phần cuối của bài Biểu thức của hai nghiệm là dạng rất hay gặp khi đi thi: phương trình có chữ m.", "dang": "chao" },
+        { "noi": "Chiếc quạt có cái nút vặn, vặn tới đâu gió đổi tới đó. Phương trình này cũng có một cái nút vặn, là chữ m.", "bang": "$~x^2 - 6x + m = 0$" },
         { "dang": "nghi", "xoa": true, "noi": "Vặn m bằng năm thì có hai nghiệm. Vặn m bằng chín thì nghiệm kép. Vặn m bằng mười thì vô nghiệm. Vậy vặn tới đâu là hết nghiệm?", "bang": "$m$ là 5: hai nghiệm 1 và 5\n$m$ là 9: nghiệm kép 3\n$m$ là 10: vô nghiệm", "cho": 5 },
         { "xoa": true, "noi": "Đề thi gọi m là tham số. Em cứ coi m như số đã biết rồi tính đen ta phẩy: chín trừ m. Muốn có nghiệm thì nó không âm, tức là m nhỏ hơn hoặc bằng chín.", "bang": "$~a = 1$, $~phay(b) = -3$, $~c = m$\n$~phay(delta) = 9 - m$\nCó nghiệm khi $~9 - m >= 0$, tức là $~m <= 9$" },
         { "xoa": true, "noi": "Đọc đề phải kĩ. Đề nói có hai nghiệm phân biệt thì đen ta dương. Đề chỉ nói có nghiệm, hay có hai nghiệm, thì đen ta lớn hơn hoặc bằng không.", "bang": "Hai nghiệm **phân biệt**: $~delta > 0$\nCó nghiệm: $~delta >= 0$\nNghiệm **kép**: $~delta = 0$" },

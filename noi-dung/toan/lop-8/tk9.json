@@ -9,7 +9,8 @@
       "id": "a",
       "ten": "Thử càng nhiều, càng gần đúng",
       "giang": [
-        { "dang": "chao", "noi": "Chào em! Nam tung đồng xu năm lần thì ngửa tới bốn lần. Nam la lên: đồng xu này gian! Nó ngửa tới tám mươi phần trăm cơ!", "bang": "Tung 5 lần, ngửa 4 lần: $4/5 = 80%$" },
+        { "mo": true, "noi": "Bài cuối của núi này đây em: Xác suất trong đời thật. Phần một, thử càng nhiều thì càng gần đúng.", "dang": "chao" },
+        { "noi": "Nam tung đồng xu năm lần thì ngửa tới bốn lần. Nam la lên: đồng xu này gian! Nó ngửa tới tám mươi phần trăm cơ!", "bang": "Tung 5 lần, ngửa 4 lần: $4/5 = 80%$" },
         { "noi": "Em có nghĩ đồng xu ấy gian không?", "doan": true, "chon": ["Gian thật", "Chưa chắc"], "dap": ["Nghe đáng ngờ thật. Nhưng mới tung có năm lần, biết đâu là tình cờ. Thử thêm đã nhé.", "Đồng ý với em. Mới có năm lần, tình cờ là chuyện thường. Thử thêm đã nhé."] },
         { "xoa": true, "noi": "Thế là Nam rủ cả lớp cùng tung tiếp, tung tới một nghìn lần. Em nhìn hàng cuối của bảng, có thấy gì hay không?", "hinh": { "loai": "bang", "hang": [["Số lần tung", "5", "50", "200", "1000"], ["Số lần ngửa", "4", "29", "106", "498"], ["Tỉ số", "0,8", "0,58", "0,53", "0,498"]] }, "cho": 6 },
         { "noi": "Lúc đầu là không phẩy tám, sau tụt dần về sát không phẩy năm. Mà không phẩy năm chính là xác suất ra ngửa của đồng xu cân đối.", "bang": "Tung càng nhiều, càng gần $0,5$" },
@@ -41,7 +42,8 @@
       "id": "b",
       "ten": "Đoán trước nhờ xác suất",
       "giang": [
-        { "dang": "chao", "noi": "Chào em! Chú của Hà làm ở xưởng bóng đèn, mỗi ngày ra lò năm nghìn bóng. Thử từng cái một thì biết đến bao giờ mới xong!", "bang": "Mỗi ngày: 5000 bóng đèn" },
+        { "mo": true, "noi": "Đoán mò thì ai cũng đoán được. Bài Xác suất trong đời thật, phần hai, dạy em đoán có căn cứ.", "dang": "chao" },
+        { "noi": "Chú của Hà làm ở xưởng bóng đèn, mỗi ngày ra lò năm nghìn bóng. Thử từng cái một thì biết đến bao giờ mới xong!", "bang": "Mỗi ngày: 5000 bóng đèn" },
         { "noi": "Làm sao biết trong đó có chừng bao nhiêu bóng bị hỏng?", "doan": true, "chon": ["Thử một phần", "Đành thử hết"], "dap": ["Thông minh đấy! Lấy ngẫu nhiên một phần ra thử, rồi suy ra cả lô.", "Thử hết thì chắc chắn thật, nhưng lâu quá. Có cách nhanh hơn: lấy ngẫu nhiên một phần ra thử."] },
         { "noi": "Chú lấy ngẫu nhiên bốn trăm bóng, cắm điện thử, thấy tám bóng không sáng.", "bang": "Thử 400 bóng, hỏng 8 bóng" },
         { "noi": "Bước một, ước lượng xác suất một bóng bị hỏng. Em làm được rồi đấy, thử xem.", "cho": 5 },

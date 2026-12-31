@@ -3,7 +3,8 @@
   "y": [
     { "id": "a", "ten": "Từ và âm: đi một vòng quanh nhà",
       "giang": [
-        { "noi": "Chào em! Hôm nay có bạn người Anh tới chơi nhà. Bạn ấy vào cửa là hỏi: đây là phòng gì? Mình dẫn bạn đi một vòng nhé.", "bang": "**My house**\nnhà của em", "dang": "chao" },
+        { "mo": true, "noi": "Chào em nhé! Mình sang bài Nhà em có gì? Phần một: tên các phòng, tên đồ đạc, và cách đọc đuôi [s].", "dang": "chao" },
+        { "noi": "Hôm nay có bạn người Anh tới chơi nhà. Bạn ấy vào cửa là hỏi: đây là phòng gì? Mình dẫn bạn đi một vòng nhé.", "bang": "**My house**\nnhà của em" },
         { "xoa": true, "noi": "Mở cửa ra là tới phòng khách, rồi phòng ngủ. Chữ sau có [bed] là cái giường, nên khỏi cần nhớ cũng đoán được.", "tu": [{ "c": "living room", "am": "/ˈlɪvɪŋ ruːm/", "n": "phòng khách", "tranh": "📺", "vd": "The TV is in the **living room**." }, { "c": "bedroom", "am": "/ˈbedruːm/", "n": "phòng ngủ", "tranh": "🛏️", "vd": "My **bedroom** is small but nice." }], "noi_theo": 3 },
         { "xoa": true, "noi": "Phòng có tiếng xèo xèo là bếp. Phòng có tiếng nước chảy là phòng tắm. Em đọc to theo nhé.", "tu": [{ "c": "kitchen", "am": "/ˈkɪtʃɪn/", "n": "nhà bếp", "tranh": "🍳", "vd": "My mother is in the **kitchen**." }, { "c": "bathroom", "am": "/ˈbɑːθruːm/", "n": "phòng tắm", "tranh": "🛁", "vd": "The **bathroom** is next to my room." }], "noi_theo": 3 },
         { "xoa": true, "noi": "Giờ đếm đồ đạc trong phòng khách. Ba thứ này em hay gặp lắm, chỉ tay vào từng cái rồi gọi tên nhé.", "tu": [{ "c": "sofa", "am": "/ˈsəʊfə/", "n": "ghế sô pha", "tranh": "🛋️", "vd": "The cat is on the **sofa**." }, { "c": "chair", "am": "/tʃeə/", "n": "ghế tựa", "tranh": "🪑", "vd": "Please sit on this **chair**." }, { "c": "lamp", "am": "/læmp/", "n": "đèn bàn", "vd": "My **lamp** is on the desk." }], "noi_theo": 4 },
@@ -35,7 +36,8 @@
       ] },
     { "id": "b", "ten": "Một cái, nhiều cái: a, an và đuôi s",
       "giang": [
-        { "noi": "Chào em! Sắp ra khỏi nhà, bạn khách nhờ Nam: lấy giúp mình [a shoe]. Nam chạy đi, mang về đúng một chiếc giày. Có oan không?", "bang": "Bạn nói: **a shoe**\nNam mang về: 👟", "dang": "chao" },
+        { "mo": true, "noi": "Có một cái hay có nhiều cái? Bài Nhà em có gì, phần hai: [a], [an], và đuôi [s].", "dang": "chao" },
+        { "noi": "Sắp ra khỏi nhà, bạn khách nhờ Nam: lấy giúp mình [a shoe]. Nam chạy đi, mang về đúng một chiếc giày. Có oan không?", "bang": "Bạn nói: **a shoe**\nNam mang về: 👟" },
         { "noi": "Theo em, Nam nghe nhầm, hay bạn khách nói thiếu?", "doan": true, "chon": ["Nam nghe nhầm", "Bạn nói thiếu"], "dang": "nghi", "dap": ["Oan cho Nam rồi. Nam làm đúng từng chữ đấy, để cô cho em nghe hai câu.", "Em bênh Nam là phải. Bạn ấy quên mất một thứ nhỏ xíu ở cuối chữ."] },
         { "xoa": true, "noi": "Một câu xin một chiếc, một câu xin cả đôi. Em nghe xem khác nhau ở những chỗ nào.", "nghe": ["I want **a** shoe.", "I want two shoe**s**."], "cho": 4, "dang": "nghi" },
         { "xoa": true, "noi": "Một cái thì đứng trước nó có chữ [a]. Từ hai cái trở lên thì bỏ [a], còn đằng đuôi mọc thêm chữ [s].", "bang": "một cái: **a** chair\nnhiều cái: chair**s**" },
@@ -79,7 +81,8 @@
       ] },
     { "id": "c", "ten": "There is, there are: con mèo trốn đâu?",
       "giang": [
-        { "noi": "Chào em! Con mèo nhà Hà trốn đâu mất rồi. Cả nhà chia nhau đi tìm, ai thấy thì gọi to lên cho Hà biết.", "bang": "🐈 **Where is the cat?**\nCon mèo đâu rồi?", "dang": "chao" },
+        { "mo": true, "noi": "Muốn kể trong phòng có những gì thì nhờ hai cụm này. Bài Nhà em có gì, phần ba: [there is] và [there are].", "dang": "chao" },
+        { "noi": "Con mèo nhà Hà trốn đâu mất rồi. Cả nhà chia nhau đi tìm, ai thấy thì gọi to lên cho Hà biết.", "bang": "🐈 **Where is the cat?**\nCon mèo đâu rồi?" },
         { "xoa": true, "noi": "Bạn khách tìm trong bếp và gọi to câu này. Em nghe xem bạn ấy mở đầu bằng chữ gì.", "nghe": ["**There is** a cat in the kitchen!"], "cho": 3, "dang": "nghi" },
         { "noi": "Hai chữ ấy nghĩa là có. Cứ muốn báo có cái gì ở đâu thì mở đầu bằng [there is], rồi tới thứ mình thấy, cuối cùng là chỗ.", "hinh": { "loai": "cau", "manh": [["There is", "có"], ["a cat", "cái gì"], ["in the kitchen", "ở đâu"]] } },
         { "xoa": true, "noi": "Khoan, hoá ra trong bếp có tới hai con. Lần này bạn ấy đổi những chỗ nào?", "nghe": ["There **is a** cat.", "There **are two** cat**s**."], "cho": 4, "dang": "nghi" },

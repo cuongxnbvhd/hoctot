@@ -4,7 +4,8 @@
     {
       "id": "a", "ten": "Nói ý kiến, kèm lí do",
       "giang": [
-        { "noi": "Chào em! Hôm nay cô dạy em một món rất được việc: muốn xin gì, nói sao cho người lớn phải gật đầu.", "bang": "**Nói sao cho người ta nghe?**", "dang": "chao" },
+        { "mo": true, "noi": "Chào em! Hôm nay cô trò mình học bài Nêu ý kiến của em. Phần một: nói ý kiến, kèm luôn lí do.", "dang": "chao" },
+        { "noi": "Học được điều này lợi lắm em: muốn xin gì, em biết nói sao cho người lớn phải gật đầu.", "bang": "**Nói sao cho người ta nghe?**" },
         { "xoa": true, "noi": "Nam với Hà cùng xin nuôi mèo. Mỗi bạn nói một câu. Em đọc thử hai câu trên bảng xem.", "cot": ["**Nam**\n“Mẹ ơi, con muốn nuôi mèo!”", "**Hà**\n“Mẹ ơi, con muốn nuôi mèo, vì nhà mình dạo này nhiều chuột quá.”"] },
         { "noi": "Nếu em là mẹ, em dễ gật đầu với bạn nào hơn? Cứ chọn theo bụng mình thôi.", "dang": "nghi", "doan": true, "chon": ["Nam", "Hà", "Cả hai như nhau"],
           "dap": ["Nam xin nghe đáng yêu thật. Nhưng mẹ hỏi lại một câu là Nam đứng hình ngay, em xem nhé.", "Cô cũng thế! Nghe Hà nói xong, mẹ thấy nuôi mèo đúng là được việc.", "Hai bạn xin cùng một thứ, đúng rồi. Nhưng nghe xong, trong đầu mẹ nghĩ khác nhau lắm đấy."] },
@@ -217,7 +218,8 @@
     {
       "id": "b", "ten": "Bốn câu: Ý, Lí, Ví, Kết",
       "giang": [
-        { "noi": "Bài trước em nói được ý kiến kèm lí do rồi. Hôm nay cô chỉ em viết đúng bốn câu thôi, mà ai đọc cũng gật gù.", "bang": "**Bốn câu là thành một đoạn văn**", "dang": "chao" },
+        { "mo": true, "noi": "Vẫn là bài Nêu ý kiến của em, giờ sang phần hai. Có bốn chữ phải thuộc: Ý, Lí, Ví, Kết.", "dang": "chao" },
+        { "noi": "Phần trước em nói được ý kiến kèm lí do rồi. Hôm nay cô chỉ em viết đúng bốn câu thôi, mà ai đọc cũng gật gù.", "bang": "**Bốn câu là thành một đoạn văn**" },
         { "xoa": true, "noi": "Đề bài là: học sinh có nên làm việc nhà không? Em đọc hai bài này đã nhé, đọc xong cô mới hỏi.", "cot": ["**Bài 1**\nLàm việc nhà rất tốt. Nó rất hay và bổ ích. Ai cũng nên làm.", "**Bài 2**\nEm nghĩ nên làm việc nhà. Bố mẹ đi làm về mệt rồi. Tối qua em rửa bát, mẹ được ngồi xem hết tập phim."], "cho": 8 },
         { "xoa": true, "noi": "Giờ không nhìn bảng nữa, em còn nhớ bài nào hơn?", "bang": "Bài nào còn ở lại trong đầu em?", "dang": "nghi", "doan": true, "chon": ["Bài 1", "Bài 2"],
           "dap": ["Thế là trí nhớ em tốt đấy. Em thử hỏi người khác xem, phần lớn chỉ nhớ chuyện mẹ ngồi xem phim thôi.", "Cô cũng vậy. Cái cảnh mẹ ngồi xem hết tập phim cứ ở lại trong đầu, phải không em?"] },

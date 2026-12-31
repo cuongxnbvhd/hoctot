@@ -4,7 +4,8 @@
     {
       "id": "a", "ten": "Kể đúng thứ tự",
       "giang": [
-        { "noi": "Ở lớp em, có bạn nào kể chuyện mà cả bàn phải quay lại nghe không? Hôm nay mình học bí quyết của bạn ấy.", "bang": "**Kể sao cho người ta muốn nghe?**", "dang": "chao" },
+        { "mo": true, "noi": "Chào em nhé! Mình tập Kể một chuyện nhỏ. Phần một dễ mà hay quên: kể cho đúng thứ tự.", "dang": "chao" },
+        { "noi": "Ở lớp em, có bạn nào kể chuyện mà cả bàn phải quay lại nghe không? Hôm nay mình học bí quyết của bạn ấy.", "bang": "**Kể sao cho người ta muốn nghe?**" },
         { "xoa": true, "noi": "Nam kể chuyện mất xe đạp thế này. Em đọc xem có theo kịp không nhé.", "bang": "Cuối cùng xe vẫn ở nhà. Em chạy đi tìm khắp nơi. Em nhớ ra sáng nay mình đi bộ. Tan học em không thấy xe đâu.", "cho": 8 },
         { "noi": "Em có hiểu đầu đuôi chuyện của Nam không?", "dang": "nghi", "doan": true, "chon": ["Rối tung lên", "Hiểu lờ mờ"], "dap": ["Rối là phải. Nam đem đoạn cuối kể lên đầu, nên mình chẳng biết đâu mà lần.", "Giỏi đấy, em tự xếp lại trong đầu rồi. Nhưng người nghe đâu phải ai cũng chịu khó xếp lại hộ Nam."] },
         { "xoa": true, "noi": "Cô xếp lại, việc nào xảy ra trước thì kể trước. Giờ em đọc lại đi, buồn cười hẳn.", "hinh": { "loai": "vo", "dong": ["Tan học, em không thấy xe đâu.", "Em chạy đi tìm khắp nơi.", "Rồi em nhớ ra sáng nay mình đi bộ.", "Cuối cùng, xe vẫn nằm ở nhà."] }, "cho": 5 },
@@ -139,7 +140,8 @@
     {
       "id": "b", "ten": "Kể cho người ta thấy",
       "giang": [
-        { "noi": "Hai câu này cùng nói một chuyện. Em đọc xem câu nào làm em sợ lây nhé.", "cot": ["**Câu 1**\nEm rất sợ.", "**Câu 2**\nEm đứng chôn chân, tim đập thình thịch."], "dang": "chao", "doan": true, "chon": ["Câu 1", "Câu 2"], "dap": ["Em dễ đồng cảm thật. Nhưng em thử đọc to câu bên cạnh xem, tim mình cũng đập theo đấy.", "Cô cũng thế! Câu ấy không hề có chữ sợ, vậy mà mình thấy sợ ngay."] },
+        { "mo": true, "noi": "Kể đúng thứ tự rồi, giờ kể cho hay. Bài Kể một chuyện nhỏ, phần hai: kể sao cho người ta như nhìn thấy.", "dang": "chao" },
+        { "noi": "Hai câu này cùng nói một chuyện. Em đọc xem câu nào làm em sợ lây nhé.", "cot": ["**Câu 1**\nEm rất sợ.", "**Câu 2**\nEm đứng chôn chân, tim đập thình thịch."], "doan": true, "chon": ["Câu 1", "Câu 2"], "dap": ["Em dễ đồng cảm thật. Nhưng em thử đọc to câu bên cạnh xem, tim mình cũng đập theo đấy.", "Cô cũng thế! Câu ấy không hề có chữ sợ, vậy mà mình thấy sợ ngay."] },
         { "xoa": true, "noi": "Câu một chỉ báo tin. Câu hai cho mình thấy. Người kể chuyện giỏi thì cho thấy nhiều, báo tin ít.", "bang": "**Báo tin:** Em rất sợ.\n**Cho thấy:** Em đứng chôn chân, tim đập thình thịch." },
         { "xoa": true, "noi": "Muốn cho thấy, em hỏi: lúc ấy tay chân mình ra sao, mặt mũi thế nào? Cảm xúc hiện hết ra ở mấy chỗ đó.", "bang": "Lúc ấy **tay, chân, mặt, tim, giọng nói** ra sao?" },
         { "xoa": true, "noi": "Vui thì chân nhảy cẫng lên. Xấu hổ thì mặt nóng bừng. Còn lúc giận thì em làm gì? Em nhớ thử xem.", "bang": "vui: **nhảy cẫng lên**\nxấu hổ: **mặt nóng bừng**\ngiận: ……", "cho": 5 },

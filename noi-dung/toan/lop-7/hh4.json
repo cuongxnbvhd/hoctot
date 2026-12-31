@@ -9,7 +9,8 @@
       "id": "a",
       "ten": "Hai cạnh bên, hai góc đáy",
       "giang": [
-        { "dang": "chao", "noi": "Chào em! Mở tủ quần áo ra, em lấy cho thầy cái mắc áo nhé. Hai vai của nó dài bằng nhau, nên áo treo lên mới không bị lệch.", "hinh": { "loai": "phang", "diem": { "B": "0 0", "C": "6 0", "A": "B 35 C 35" }, "doan": "ABCA", "bang": "AB AC" } },
+        { "mo": true, "noi": "Bài hôm nay tên là Tam giác cân. Phần một, mình ngắm hai cạnh bên và hai góc đáy.", "dang": "chao" },
+        { "noi": "Mở tủ quần áo ra, em lấy cho thầy cái mắc áo nhé. Hai vai của nó dài bằng nhau, nên áo treo lên mới không bị lệch.", "hinh": { "loai": "phang", "diem": { "B": "0 0", "C": "6 0", "A": "B 35 C 35" }, "doan": "ABCA", "bang": "AB AC" } },
         { "noi": "Hai vai dài bằng nhau rồi. Thế còn hai góc nhọn ở hai đầu vai, em đoán xem có bằng nhau không?", "doan": true, "chon": ["Bằng nhau", "Chưa chắc"], "dap": ["Thầy cũng nghi thế. Gấp đôi nó lại là biết ngay!", "Cẩn thận là tốt. Gấp đôi nó lại là biết ngay!"] },
         { "xoa": true, "noi": "Trước hết đặt tên đã. Tam giác có hai cạnh bằng nhau là tam giác cân. Hai cạnh ấy là cạnh bên, cạnh còn lại là cạnh đáy.", "hinh": { "loai": "phang", "diem": { "B": "0 0", "C": "5 0", "A": "B 65 C 65" }, "doan": "ABCA", "cao": 170, "bang": "AB AC" }, "bang": "$tg(ABC)$ **cân tại** $A$: $~AB = AC$" },
         { "xoa": true, "noi": "Gấp theo đường phân giác của góc A. Cạnh bên này chồng khít lên cạnh bên kia, hai nửa bằng nhau theo cạnh, góc, cạnh.", "hinh": { "loai": "phang", "diem": { "B": "0 0", "C": "5 0", "A": "B 65 C 65", "d": "BC 1/2" }, "doan": "ABCA", "cam": "Ad", "bang": "AB AC", "goc": [["BAd", "", 1], ["CAd", "", 1]] } },
@@ -41,7 +42,8 @@
       "id": "b",
       "ten": "Đường trung trực",
       "giang": [
-        { "dang": "chao", "noi": "Chào em! Nhà Nam ở điểm A, nhà Hà ở điểm B. Hai nhà góp tiền khoan chung một cái giếng, và muốn đường ra giếng dài bằng nhau.", "hinh": { "loai": "phang", "cao": 80, "diem": { "A": "0 0", "B": "8 0" }, "cham": "AB" } },
+        { "mo": true, "noi": "Hôm nay em làm quen với một đường rất đặc biệt: đường trung trực. Đây là phần hai của bài Tam giác cân.", "dang": "chao" },
+        { "noi": "Nhà Nam ở điểm A, nhà Hà ở điểm B. Hai nhà góp tiền khoan chung một cái giếng, và muốn đường ra giếng dài bằng nhau.", "hinh": { "loai": "phang", "cao": 80, "diem": { "A": "0 0", "B": "8 0" }, "cham": "AB" } },
         { "noi": "Đặt ở trung điểm thì được rồi. Nhưng lỡ chỗ ấy có cây to, thì còn chỗ nào khác nữa không?", "doan": true, "chon": ["Còn nhiều chỗ", "Hết chỗ rồi"], "dap": ["Nhiều là bao nhiêu nhỉ? Chúng nằm rải rác, hay xếp thành hình gì? Xem nhé.", "Thử đi lên phía trên một chút xem, biết đâu lại có."] },
         { "xoa": true, "noi": "Từ trung điểm, thầy dựng một đường vuông góc với A B. Đường này gọi là đường trung trực của đoạn thẳng A B.", "hinh": { "loai": "phang", "diem": { "A": "0 0", "B": "6 0", "I": "3 0", "d": "3 3,4", "e": "3 -1,2" }, "doan": "AIB", "cam": "dIe", "bang": "AI IB", "vuong": "BId", "chu": { "d": "d" } }, "bang": "**Trung trực**: vuông góc với đoạn thẳng **tại trung điểm**" },
         { "xoa": true, "noi": "Lấy bừa một điểm M trên đường ấy, nối với hai nhà. Em so hai đoạn vừa nối xem, chúng thế nào với nhau?", "hinh": { "loai": "phang", "diem": { "A": "0 0", "B": "6 0", "I": "3 0", "M": "3 3", "d": "3 4", "e": "3 -1" }, "doan": "AIB AMB", "cam": "dMIe", "bang": "AI IB", "vuong": "BIM" }, "cho": 4 },

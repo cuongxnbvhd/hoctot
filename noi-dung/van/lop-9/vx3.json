@@ -4,7 +4,8 @@
     {
       "id": "a", "ten": "Chữ ngắn, đằng sau là chuyện dài",
       "giang": [
-        {"xoa":true,"noi":"Hôm nhà có giỗ, nồi cơm đơm mãi chẳng vơi. Bác cả cười: đúng là niêu cơm Thạch Sanh! Cả nhà hiểu ngay, chẳng ai hỏi lại.","bang":"“Đúng là **niêu cơm Thạch Sanh**!”","dang":"chao"},
+        { "mo": true, "noi": "Chào em! Bài hôm nay là Điển tích và chữ Hán Việt. Có những chữ rất ngắn, đằng sau là cả một chuyện dài.", "dang": "chao" },
+        {"xoa":true,"noi":"Hôm nhà có giỗ, nồi cơm đơm mãi chẳng vơi. Bác cả cười: đúng là niêu cơm Thạch Sanh! Cả nhà hiểu ngay, chẳng ai hỏi lại.","bang":"“Đúng là **niêu cơm Thạch Sanh**!”"},
         {"xoa":true,"noi":"Có một vị khách nước ngoài ngồi cùng mâm. Bác ấy ngơ ngác: Thạch Sanh là ai? Vì sao nhà mình hiểu, mà bác ấy thì không?","bang":"Cả nhà: cười\nVị khách: Thạch Sanh là ai?","cho":4,"dang":"nghi"},
         {"xoa":true,"noi":"Vì đằng sau mấy chữ ấy là cả một câu chuyện. Ai biết chuyện thì chỉ cần mấy chữ là đủ. Chưa biết chuyện thì đành chịu.","bang":"mấy chữ ngắn\n↓\n**cả một câu chuyện** đằng sau"},
         {"xoa":true,"noi":"Văn xưa rất hay làm như bác cả. Những chữ ngắn mà đằng sau có một câu chuyện cũ, một câu văn cũ, gọi là điển tích, điển cố.","bang":"**Điển tích, điển cố**\nchữ ngắn, gợi ra chuyện cũ, câu văn cũ"},
@@ -60,7 +61,8 @@
     {
       "id": "b", "ten": "Hán Việt: nghe giống mà khác",
       "giang": [
-        {"xoa":true,"noi":"Nam khen em gái: tính nhẩm là yếu điểm của em đấy! Em giận, bỏ cả bữa cơm. Nam ngơ ngác: mình khen cơ mà?","bang":"“Tính nhẩm là **yếu điểm** của em đấy!”","dang":"chao"},
+        { "mo": true, "noi": "Nghe thì giống, nghĩa lại khác. Bài Điển tích và chữ Hán Việt, phần hai, giúp em khỏi nhầm.", "dang": "chao" },
+        {"xoa":true,"noi":"Nam khen em gái: tính nhẩm là yếu điểm của em đấy! Em giận, bỏ cả bữa cơm. Nam ngơ ngác: mình khen cơ mà?","bang":"“Tính nhẩm là **yếu điểm** của em đấy!”"},
         {"xoa":true,"noi":"Theo em, yếu điểm nghĩa là gì? Là chỗ giỏi như Nam nghĩ, hay là chỗ kém như em gái nghĩ?","bang":"Nam nghĩ: chỗ **giỏi**\nEm gái nghĩ: chỗ **kém**","cho":4,"dang":"nghi"},
         {"xoa":true,"noi":"Cả hai cùng nhầm! Yếu ở đây là tiếng Hán Việt, nghĩa là quan trọng, như trong chủ yếu, trọng yếu. Yếu điểm là điểm quan trọng nhất.","bang":"**yếu điểm**: điểm quan trọng nhất\n**điểm yếu**: chỗ kém"},
         {"xoa":true,"noi":"Hai chữ yếu nghe y hệt mà nghĩa khác xa. Đó là từ đồng âm, lớp sáu em gặp rồi. Trong tiếng Hán Việt, chữ đồng âm nhiều vô kể.","bang":"**Đồng âm**: nghe giống hệt, nghĩa khác hẳn"},

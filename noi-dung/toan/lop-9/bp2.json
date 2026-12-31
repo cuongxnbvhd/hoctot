@@ -9,7 +9,8 @@
       "id": "a",
       "ten": "Tích bằng 0 thì sao?",
       "giang": [
-        { "dang": "chao", "noi": "Chào em! Dòng điện phải đi qua cầu dao một, rồi cầu dao hai, mới tới bóng đèn. Tối nay đèn tắt mà bóng vẫn tốt. Em đoán chuyện gì đã xảy ra?", "bang": "Cầu dao 1 → Cầu dao 2 → Đèn", "cho": 4 },
+        { "mo": true, "noi": "Bài hôm nay là Phương trình tích, em nhé. Phần một xoay quanh một câu hỏi: tích bằng không thì sao?", "dang": "chao" },
+        { "noi": "Dòng điện phải đi qua cầu dao một, rồi cầu dao hai, mới tới bóng đèn. Tối nay đèn tắt mà bóng vẫn tốt. Em đoán chuyện gì đã xảy ra?", "bang": "Cầu dao 1 → Cầu dao 2 → Đèn", "cho": 4 },
         { "noi": "Có ít nhất một cầu dao đang ngắt. Có thể là cái thứ nhất, có thể là cái thứ hai, có khi cả hai. Chỉ cần một cái ngắt là đèn tắt." },
         { "dang": "nghi", "xoa": true, "noi": "Phép nhân cũng giống hệt vậy. Hai số nhân với nhau mà ra không, thì em biết chắc điều gì về hai số ấy?", "bang": "$~A * B = 0$", "cho": 4 },
         { "noi": "Phải có ít nhất một số bằng không! Vì hai số khác không thì nhân kiểu gì cũng ra số khác không.", "bang": "$~A * B = 0$ thì $~A = 0$ hoặc $~B = 0$" },
@@ -44,7 +45,8 @@
       "id": "b",
       "ten": "Chuyển vế, đừng chia cho x",
       "giang": [
-        { "dang": "chao", "noi": "Chào em! Tết, Minh được hai phong bì. Cái thứ nhất có năm mươi nghìn. Cái thứ hai mỏng dính, Minh tưởng rỗng nên vứt luôn, chẳng mở. Em thấy sao?", "bang": "Phong bì thứ nhất: 50 nghìn đồng\nPhong bì thứ hai: chưa mở đã vứt", "cho": 3 },
+        { "mo": true, "noi": "Chào em! Bài Phương trình tích, phần hai, có một lời dặn quan trọng: chuyển vế, đừng chia cho x.", "dang": "chao" },
+        { "noi": "Tết, Minh được hai phong bì. Cái thứ nhất có năm mươi nghìn. Cái thứ hai mỏng dính, Minh tưởng rỗng nên vứt luôn, chẳng mở. Em thấy sao?", "bang": "Phong bì thứ nhất: 50 nghìn đồng\nPhong bì thứ hai: chưa mở đã vứt", "cho": 3 },
         { "dang": "nghi", "xoa": true, "noi": "Tiếc quá, nhỡ trong ấy có tờ tiền thì sao! Làm toán cũng có bạn vứt nghiệm như thế. Nam chia hai vế cho x, ra x bằng năm. Theo em đã đủ chưa?", "bang": "$~x^2 = 5x$\nNam chia hai vế cho $x$, được $~x = 5$", "cho": 5 },
         { "noi": "Thử x bằng không xem. Vế trái là không, vế phải cũng là không. Khớp! Vậy không cũng là nghiệm, mà Nam vứt mất rồi.", "bang": "Khi $~x = 0$: $0^2 = 5 * 0$ ✓" },
         { "noi": "Vì không ai được chia cho không. Chia cho x là đã lỡ coi như x khác không. Nên em nhớ luật này: đừng chia hai vế cho thứ có chứa x.", "bang": "**Không** chia hai vế cho biểu thức chứa $x$" },
@@ -78,7 +80,8 @@
       "id": "c",
       "ten": "Có x bình phương cũng giải được",
       "giang": [
-        { "dang": "chao", "noi": "Chào em! Minh xuất phát ở cột cây số không, đạp xe đi năm cây số trên con đường thẳng. Đố em biết bây giờ Minh đang ở đâu?", "bang": "Xuất phát ở cột số 0, đi 5 km", "cho": 4 },
+        { "mo": true, "noi": "Thầy trò mình học nốt bài Phương trình tích. Phần ba: có x bình phương, em cũng giải được.", "dang": "chao" },
+        { "noi": "Minh xuất phát ở cột cây số không, đạp xe đi năm cây số trên con đường thẳng. Đố em biết bây giờ Minh đang ở đâu?", "bang": "Xuất phát ở cột số 0, đi 5 km", "cho": 4 },
         { "noi": "Chưa chắc đâu nhé! Minh có thể đi về bên phải, mà cũng có thể đi về bên trái. Có tới hai chỗ cùng cách cột số không năm cây.", "hinh": { "loai": "truc", "tu": -6, "den": 6, "chia": 1, "diem": [{ "x": "-5", "nhan": "Minh?" }, { "x": "5", "nhan": "Minh?" }] } },
         { "xoa": true, "noi": "Phương trình này cũng có hai đáp án như thế. Chuyển vế, rồi dùng hiệu hai bình phương để ra tích.", "bang": "$~x^2 = 25$\n$~x^2 - 5^2 = 0$\n$~(x - 5)(x + 5) = 0$\n$~x = 5$ hoặc $~x = -5$" },
         { "noi": "Nhiều bạn chỉ ghi x bằng năm. Đừng quên âm năm: âm nhân âm ra dương, bình phương của nó cũng là hai mươi lăm.", "bang": "$(-5)^2 = 25$" },

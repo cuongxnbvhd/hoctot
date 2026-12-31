@@ -9,7 +9,8 @@
       "id": "a",
       "ten": "Chắc chắn, không thể, ngẫu nhiên",
       "giang": [
-        { "dang": "chao", "noi": "Chào em! Minh với Hà chơi cờ cá ngựa. Ngựa của Minh còn cách đích đúng bảy bước. Minh khấn: ra bảy chấm đi, ra bảy chấm đi!", "hinh": { "loai": "vat", "kieu": "xucxac", "ds": ["1", "2", "3", "4", "5", "6"] } },
+        { "mo": true, "noi": "Thầy trò mình sang bài Biến cố và xác suất. Phần một có ba chữ cần nhớ: chắc chắn, không thể, ngẫu nhiên.", "dang": "chao" },
+        { "noi": "Minh với Hà chơi cờ cá ngựa. Ngựa của Minh còn cách đích đúng bảy bước. Minh khấn: ra bảy chấm đi, ra bảy chấm đi!", "hinh": { "loai": "vat", "kieu": "xucxac", "ds": ["1", "2", "3", "4", "5", "6"] } },
         { "noi": "Gieo một con xúc xắc thôi nhé. Theo em, Minh khấn thế có ăn thua không?", "doan": true, "chon": ["Có chứ", "Không bao giờ"], "dap": ["Em nhìn kĩ sáu mặt xem. Nhiều nhất là sáu chấm thôi, lấy đâu ra bảy!", "Em tỉnh táo đấy! Nhiều nhất là sáu chấm, có khấn cả ngày cũng vậy."] },
         { "noi": "Chuyện ra bảy chấm không bao giờ xảy ra. Mình gọi nó là biến cố không thể.", "bang": "**Biến cố không thể**: ra 7 chấm" },
         { "noi": "Biến cố là tên gọi chung cho những chuyện như ra bảy chấm, ra số chẵn. Hồi lớp sáu, em gọi nó là sự kiện đấy." },
@@ -45,7 +46,8 @@
       "id": "b",
       "ten": "Xác suất nằm từ 0 đến 1",
       "giang": [
-        { "dang": "chao", "noi": "Chào em! Nam với Hà đánh cầu lông, ai cũng đòi phát cầu trước. Hà rút đồng xu ra: sấp thì Nam trước, ngửa thì Hà trước.", "bang": "Sấp: Nam trước\nNgửa: Hà trước" },
+        { "mo": true, "noi": "Một chuyện dễ hay khó xảy ra, mình đo được bằng con số đấy em. Phần hai của bài Biến cố và xác suất dạy em cách đo.", "dang": "chao" },
+        { "noi": "Nam với Hà đánh cầu lông, ai cũng đòi phát cầu trước. Hà rút đồng xu ra: sấp thì Nam trước, ngửa thì Hà trước.", "bang": "Sấp: Nam trước\nNgửa: Hà trước" },
         { "noi": "Em thấy chia thế có công bằng không?", "doan": true, "chon": ["Công bằng", "Nam lợi hơn"], "dap": ["Ừ, công bằng! Hai mặt đồng xu như nhau, chẳng ai được lợi hơn ai.", "Thử nghĩ xem, có lí do gì để mặt sấp hay ra hơn đâu. Hai mặt như nhau mà."] },
         { "noi": "Sấp hay ngửa đều dễ ra như nhau, nên cơ hội của mỗi bạn là một nửa. Con số một phần hai ấy gọi là xác suất.", "bang": "Xác suất ra mặt sấp: $1/2$" },
         { "xoa": true, "noi": "Xác suất đo xem một biến cố dễ xảy ra tới đâu. Nó luôn nằm từ không đến một. Không thể thì bằng không, chắc chắn thì bằng một.", "hinh": { "loai": "truc", "tu": 0, "den": 1, "chia": 2, "diem": [] }, "bang": "0 là không thể, 1 là chắc chắn" },

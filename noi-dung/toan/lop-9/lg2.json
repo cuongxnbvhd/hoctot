@@ -9,7 +9,8 @@
       "id": "a",
       "ten": "Góc 30, 45, 60 độ",
       "giang": [
-        { "dang": "chao", "noi": "Nhà em có chiếc khăn vuông. Gấp chéo một cái là thành khăn quàng cổ. Đố em: hai góc nhọn của chiếc khăn đã gấp là bao nhiêu độ?", "hinh": { "loai": "phang", "diem": { "A": "0 0", "B": "0 1", "C": "1 1", "D": "1 0" }, "doan": "ABCDA", "dut": "BD", "to": ["ABD"], "vuong": "BAD", "cao": 180 }, "cho": 5 },
+        { "mo": true, "noi": "Có mấy góc em sẽ gặp hoài. Bài Góc đặc biệt, góc phụ nhau, phần một: góc ba mươi, bốn mươi lăm, sáu mươi độ.", "dang": "chao" },
+        { "noi": "Nhà em có chiếc khăn vuông. Gấp chéo một cái là thành khăn quàng cổ. Đố em: hai góc nhọn của chiếc khăn đã gấp là bao nhiêu độ?", "hinh": { "loai": "phang", "diem": { "A": "0 0", "B": "0 1", "C": "1 1", "D": "1 0" }, "doan": "ABCDA", "dut": "BD", "to": ["ABD"], "vuong": "BAD", "cao": 180 }, "cho": 5 },
         { "xoa": true, "noi": "Bốn mươi lăm độ! Góc vuông bị gấp làm đôi mà. Cho cạnh khăn dài một đơn vị, mép gấp B D sẽ dài căn hai.", "bang": "$~BD^2 = 1^2 + 1^2 = 2$ nên $~BD = sqrt(2)$", "tg": "ABD A; AB = 1; AD = 1", "hinh": { "loai": "phang", "diem": { "A": "0 0", "B": "0 1", "C": "1 1", "D": "1 0" }, "doan": "ABCDA", "dut": "BD", "to": ["ABD"], "vuong": "BAD", "cao": 150, "goc": [["ABD", "45°", 1]], "do": { "AB": "1", "AD": "1" } } },
         { "xoa": true, "noi": "Đứng ở góc bốn mươi lăm độ: đối dài một, kề dài một, huyền là căn hai. Nên sin với cô sin bằng nhau, còn tang đúng bằng một.", "bang": "$sin(45°) = cos(45°) = 1/sqrt(2) = sqrt(2)/2$\n$tan(45°) = cot(45°) = 1$" },
         { "dang": "nghi", "xoa": true, "noi": "Còn ba mươi với sáu mươi độ? Thầy lấy một tam giác đều cạnh dài hai rồi kẻ đường cao. Em thấy hai góc ấy nằm ở đâu chưa?", "hinh": { "loai": "phang", "diem": { "B": "0 0", "C": "2 0", "A": "B 60 C 60", "H": "A _ BC" }, "doan": "ABCA AH", "vuong": "AHB", "cao": 180, "do": { "AB": "2" } }, "cho": 5 },
@@ -44,7 +45,8 @@
       "id": "b",
       "ten": "Hai góc phụ nhau",
       "giang": [
-        { "dang": "chao", "noi": "Cái thang dựa vào tường. Minh đứng ở chân thang nhìn lên thấy một góc, chú thợ trên đỉnh nhìn xuống thấy góc khác. Hai góc ấy có dây mơ rễ má gì không?", "hinh": { "loai": "phang", "diem": { "A": "0 0", "B": "0 4", "C": "2,4 0" }, "doan": "ABCA", "vuong": "BAC", "goc": [["ACB", "α", 1], ["ABC", "β", 2]], "cao": 190 }, "cho": 4 },
+        { "mo": true, "noi": "Chào em nhé! Bài Góc đặc biệt, góc phụ nhau, phần hai: hai góc cộng lại chín mươi độ thì có gì hay?", "dang": "chao" },
+        { "noi": "Cái thang dựa vào tường. Minh đứng ở chân thang nhìn lên thấy một góc, chú thợ trên đỉnh nhìn xuống thấy góc khác. Hai góc ấy có dây mơ rễ má gì không?", "hinh": { "loai": "phang", "diem": { "A": "0 0", "B": "0 4", "C": "2,4 0" }, "doan": "ABCA", "vuong": "BAC", "goc": [["ACB", "α", 1], ["ABC", "β", 2]], "cao": 190 }, "cho": 4 },
         { "xoa": true, "noi": "Có đấy! Ba góc cộng lại một trăm tám mươi độ, góc vuông chiếm chín mươi rồi. Hai góc nhọn cộng lại đúng chín mươi độ, gọi là hai góc phụ nhau.", "bang": "$~alpha + beta = 90°$: hai góc **phụ nhau**", "tg": "ABC A; alpha = C; beta = B", "hinh": { "loai": "phang", "diem": { "A": "0 0", "B": "0 4", "C": "2,4 0" }, "doan": "ABCA", "vuong": "BAC", "goc": [["ACB", "α", 1], ["ABC", "β", 2]], "cao": 155 } },
         { "dang": "nghi", "xoa": true, "noi": "Với Minh, bức tường A B là cạnh đối. Với chú thợ, bức tường ấy lại là cạnh kề. Còn cái thang thì chỉ có một. Em thấy điều gì hay chưa?", "bang": "$~sin(alpha) = AB/BC$, $~cos(beta) = AB/BC$", "tg": "ABC A; alpha = C; beta = B", "hinh": { "loai": "phang", "diem": { "A": "0 0", "B": "0 4", "C": "2,4 0" }, "doan": "ABCA", "vuong": "BAC", "goc": [["ACB", "α", 1], ["ABC", "β", 2]], "cao": 122 }, "cho": 4 },
         { "xoa": true, "noi": "Hai phép chia giống hệt nhau! Sin của góc này chính là cô sin của góc kia. Đổi chỗ hai người cho nhau thì cũng vậy.", "bang": "$~sin(alpha) = cos(beta)$\n$~cos(alpha) = sin(beta)$", "tg": "ABC A; alpha = C; beta = B" },
@@ -79,7 +81,8 @@
       "id": "c",
       "ten": "Bấm máy tìm tỉ số, tìm góc",
       "giang": [
-        { "dang": "chao", "noi": "Hà và Nam cùng bấm sin ba mươi độ. Máy của Hà ra không phẩy năm, máy của Nam ra âm không phẩy chín tám tám. Máy ai đúng đây?", "bang": "Cùng bấm $sin(30°)$\nMáy của Hà: $0,5$\nMáy của Nam: $-0,988$", "cho": 5 },
+        { "mo": true, "noi": "Lấy máy tính ra em ơi! Phần ba của bài Góc đặc biệt, góc phụ nhau: bấm máy tìm tỉ số, tìm góc.", "dang": "chao" },
+        { "noi": "Hà và Nam cùng bấm sin ba mươi độ. Máy của Hà ra không phẩy năm, máy của Nam ra âm không phẩy chín tám tám. Máy ai đúng đây?", "bang": "Cùng bấm $sin(30°)$\nMáy của Hà: $0,5$\nMáy của Nam: $-0,988$", "cho": 5 },
         { "noi": "Máy của Nam sai rồi. Sin của góc nhọn phải nằm giữa không và một, làm sao mà âm được. Vậy cái máy bị làm sao?", "bang": "$~0 < sin(alpha) < 1$", "tg": "ABC A; alpha = B", "cho": 3 },
         { "xoa": true, "noi": "Nó không hỏng. Đo góc có mấy đơn vị khác nhau, và máy đang để nhầm đơn vị. Em vào phần cài đặt, tìm mục đơn vị góc, rồi chọn độ.", "bang": "Cài đặt máy → đơn vị góc → chọn **độ**" },
         { "noi": "Trước khi làm bài, em cứ bấm thử sin ba mươi độ. Ra đúng một nửa là máy sẵn sàng. Ba giây thôi mà cứu được cả bài.", "bang": "Bấm thử $sin(30°)$, ra $0,5$ hay $1/2$ là máy đã để đúng" },

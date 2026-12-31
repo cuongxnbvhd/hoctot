@@ -4,7 +4,8 @@
     {
       "id": "a", "ten": "Song song và phối hợp",
       "giang": [
-        { "noi": "Hôm trước em học hai kiểu đoạn, cứ tìm cái ô là gọi được tên. Hôm nay cô có một đoạn tìm mãi chẳng thấy ô đâu.", "bang": "**Đoạn văn không có ô?**", "dang": "chao" },
+        { "mo": true, "noi": "Cô trò mình sang bài Đoạn văn hoàn chỉnh. Phần một thêm hai kiểu đoạn nữa: song song và phối hợp.", "dang": "chao" },
+        { "noi": "Hôm trước em học hai kiểu đoạn, cứ tìm cái ô là gọi được tên. Hôm nay cô có một đoạn tìm mãi chẳng thấy ô đâu.", "bang": "**Đoạn văn không có ô?**" },
         { "xoa": true, "noi": "Em đọc cả bốn câu, xem có câu nào che được ba câu còn lại không nhé.", "hinh": { "loai": "vo", "dong": ["Xuân về, cành đào trước ngõ bung nụ hồng.", "Sang hè, phượng đỏ rực cả góc trường.", "Thu tới, hoa sữa thơm nức trên phố.", "Đông lạnh, cúc vàng vẫn nở trong chậu của bà."] }, "dang": "nghi", "cho": 8, "doan": true, "chon": ["Có, câu đầu tiên", "Không có câu nào"], "dap": ["Câu đầu chỉ nói cành đào mùa xuân thôi, cây phượng với hoa sữa không đứng nhờ được. Đoạn này không có ô thật.", "Đúng là không có. Bốn câu, mỗi câu một mùa, chẳng câu nào che câu nào."] },
         { "xoa": true, "noi": "Không có ô mà vẫn hay, vì bốn câu đứng ngang hàng, cùng cho thấy một ý: mùa nào cũng có hoa. Kiểu này tên là song song.", "bang": "**Song song**\ncác câu ngang hàng, không có câu chủ đề\nnhưng vẫn có chung **một ý**" },
         { "xoa": true, "noi": "Đọc đoạn song song, em phải tự nói ra được ý chung. Nói không ra thì đấy là mấy câu xếp cạnh nhau, chưa phải đoạn văn.", "bang": "Đào, phượng, hoa sữa, cúc vàng\nÝ chung: **mùa nào cũng có hoa**" },
@@ -150,7 +151,8 @@
     {
       "id": "b", "ten": "Đoạn tám câu có bằng chứng",
       "giang": [
-        { "noi": "Em còn nhớ ngày đầu leo núi này không? Hôm ấy em viết bốn câu: Ý, Lí, Ví, Kết. Hôm nay mình viết tám câu.", "bang": "**Ý – Lí – Ví – Kết**\ntừ bốn câu lên **tám câu**", "dang": "chao" },
+        { "mo": true, "noi": "Bài cuối của núi này rồi đấy em. Đoạn văn hoàn chỉnh, phần hai: viết đoạn tám câu có bằng chứng.", "dang": "chao" },
+        { "noi": "Em còn nhớ ngày đầu leo núi này không? Hôm ấy em viết bốn câu: Ý, Lí, Ví, Kết. Hôm nay mình viết tám câu.", "bang": "**Ý – Lí – Ví – Kết**\ntừ bốn câu lên **tám câu**" },
         { "xoa": true, "noi": "Đừng lo, vẫn mấy người bạn cũ thôi. Chỉ là lên lớp trên, người ta gọi bằng tên nghiêm trang hơn.", "bang": "**Ý** là luận điểm\n**Lí** là lí lẽ\n**Ví** là bằng chứng" },
         { "xoa": true, "noi": "Muốn người ta tin là ngủ sớm có lợi, em chọn câu nào làm bằng chứng?", "cot": ["**Câu 1**\nNgủ sớm có lợi, ai cũng biết thế.", "**Câu 2**\nHôm kia em ngủ từ chín giờ, sáng ra làm bài còn thừa mười phút."], "dang": "nghi", "cho": 5, "doan": true, "chon": ["Câu 1", "Câu 2"], "dap": ["Nghe thì xuôi, nhưng ai cũng biết là ai? Hỏi lại một câu là mình bí ngay.", "Cô cũng tin câu ấy hơn. Có hôm nào, có việc gì, chẳng ai cãi được."] },
         { "xoa": true, "noi": "Bằng chứng chắc thì có người, có lúc, có việc. Còn ai cũng biết, ai cũng thấy, thì không phải bằng chứng đâu em.", "bang": "Bằng chứng chắc:\ncó **người**, có **lúc**, có **việc**" },

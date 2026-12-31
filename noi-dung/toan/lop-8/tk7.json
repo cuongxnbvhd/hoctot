@@ -9,7 +9,8 @@
       "id": "a",
       "ten": "Chọn biểu đồ nào cho hợp?",
       "giang": [
-        { "dang": "chao", "noi": "Chào em! Cuối tuần Nam với Minh đi câu. Nam ngồi đếm, được bảy con cá. Minh đem cả xô lên cân, được hai phẩy bốn ki lô gam.", "bang": "Nam đếm: 7 con\nMinh cân: 2,4 kg" },
+        { "mo": true, "noi": "Bài hôm nay tên là Chọn và phân tích biểu đồ. Trước hết, chọn biểu đồ nào cho hợp?", "dang": "chao" },
+        { "noi": "Cuối tuần Nam với Minh đi câu. Nam ngồi đếm, được bảy con cá. Minh đem cả xô lên cân, được hai phẩy bốn ki lô gam.", "bang": "Nam đếm: 7 con\nMinh cân: 2,4 kg" },
         { "noi": "Có khi nào Nam đếm ra bảy phẩy ba con cá không? Còn Minh cân ra hai phẩy bốn thì có gì lạ không?", "cho": 5 },
         { "noi": "Đếm cá thì chỉ ra bảy con, tám con, không có lưng chừng. Số liệu đếm từng cái như vậy gọi là số liệu rời rạc.", "bang": "**Rời rạc**: đếm từng cái (số cá, số bạn)" },
         { "noi": "Còn cân nặng thì hai phẩy bốn, hai phẩy bốn lăm, số nào cũng có thể. Những thứ phải đo như vậy gọi là số liệu liên tục.", "bang": "**Liên tục**: đo mà ra (cân nặng, chiều cao)" },
@@ -44,7 +45,8 @@
       "id": "b",
       "ten": "Biểu đồ biết đánh lừa mắt",
       "giang": [
-        { "dang": "chao", "noi": "Chào em! Mẹ Hà đi mua dầu gội, thấy tấm quảng cáo ghi số khách hài lòng. Cô bán hàng bảo: chị xem, hãng Trăng hơn hẳn hãng Sao!", "hinh": { "loai": "cot", "ten": ["Hãng Sao", "Hãng Trăng"], "so": ["87", "90"], "den": 90, "buoc": 1, "tu": 86, "don_vi": "%", "cao": 170 } },
+        { "mo": true, "noi": "Coi chừng bị lừa nhé em! Bài Chọn và phân tích biểu đồ, phần hai: có những biểu đồ biết đánh lừa mắt.", "dang": "chao" },
+        { "noi": "Mẹ Hà đi mua dầu gội, thấy tấm quảng cáo ghi số khách hài lòng. Cô bán hàng bảo: chị xem, hãng Trăng hơn hẳn hãng Sao!", "hinh": { "loai": "cot", "ten": ["Hãng Sao", "Hãng Trăng"], "so": ["87", "90"], "den": 90, "buoc": 1, "tu": 86, "don_vi": "%", "cao": 170 } },
         { "noi": "Mới nhìn qua, em thấy hãng Trăng hơn hãng Sao chừng nào?", "doan": true, "chon": ["Hơn gấp mấy lần", "Hơn chút xíu"], "dap": ["Mắt ai cũng thấy thế, cột Trăng cao gấp bốn cột Sao cơ mà. Nhưng khoan tin vội!", "Ồ, em không bị cái cột cao ấy lừa. Để xem em nhìn ra điều gì nhé."] },
         { "noi": "Em soi kĩ cái trục bên trái xem, có gì là lạ không?", "cho": 5 },
         { "xoa": true, "noi": "Trục không bắt đầu từ không, mà từ tám mươi sáu! Khúc dưới của hai cột bị cắt mất rồi.", "hinh": { "loai": "cot", "ten": ["Hãng Sao", "Hãng Trăng"], "so": ["87", "90"], "den": 90, "buoc": 1, "tu": 86, "don_vi": "%", "cao": 110 }, "bang": "Trục bắt đầu từ **86**, không phải từ 0" },

@@ -4,7 +4,8 @@
     {
       "id": "a", "ten": "Ai làm, thế nào, được gì",
       "giang": [
-        {"xoa":true,"noi":"Sân khu tập thể cứ mưa là ngập. Có người treo tấm bảng thật to: quyết tâm không để sân ngập. Mưa xuống, sân vẫn ngập, tấm bảng nổi lềnh bềnh.","bang":"“**QUYẾT TÂM KHÔNG ĐỂ SÂN NGẬP!**”\n… bảng nổi lềnh bềnh","dang":"chao"},
+        { "mo": true, "noi": "Chê thì dễ, sửa mới khó. Bài Giải pháp làm được thật, phần một: ai làm, làm thế nào, được gì?", "dang": "chao" },
+        {"xoa":true,"noi":"Sân khu tập thể cứ mưa là ngập. Có người treo tấm bảng thật to: quyết tâm không để sân ngập. Mưa xuống, sân vẫn ngập, tấm bảng nổi lềnh bềnh.","bang":"“**QUYẾT TÂM KHÔNG ĐỂ SÂN NGẬP!**”\n… bảng nổi lềnh bềnh"},
         {"xoa":true,"noi":"Hôm sau, bác Tư vác xà beng ra, cạy nắp cống, móc lên một búi lá to. Mười phút là nước rút sạch. Quyết tâm thì phải có người cạy nắp cống chứ.","bang":"bác Tư **cạy nắp cống**, móc búi lá\n→ mười phút, nước rút"},
         {"xoa":true,"noi":"Đoạn giải pháp nhiều điểm nhất bài: một điểm trên bốn. Vậy mà nhiều bạn chỉ treo một tấm bảng: cần nâng cao ý thức.","bang":"Giải pháp: **1 điểm** trên 4\n“cần nâng cao ý thức” = **treo bảng**"},
         {"xoa":true,"noi":"Một giải pháp thật thì trả lời được ba câu: ai làm, làm thế nào, được kết quả gì. Em nhớ bác Tư là nhớ đủ ba câu ấy.","bang":"1. **Ai** làm? – bác Tư\n2. **Làm thế nào?** – cạy nắp cống, móc lá\n3. **Kết quả?** – nước rút"},
@@ -60,7 +61,8 @@
     {
       "id": "b", "ten": "Trúng chỗ Vì đâu, rồi kết bài",
       "giang": [
-        {"xoa":true,"noi":"Đội kéo co của lớp thua ba trận. Họp lại, ai cũng nói: lần sau phải cố gắng hơn. Trận thứ tư cố đỏ cả mặt, vẫn thua.","bang":"– Phải **cố gắng hơn**!\n→ lại thua","dang":"chao"},
+        { "mo": true, "noi": "Bài Giải pháp làm được thật, phần hai đây em. Chữa cho trúng nguyên nhân, rồi viết kết bài.", "dang": "chao" },
+        {"xoa":true,"noi":"Đội kéo co của lớp thua ba trận. Họp lại, ai cũng nói: lần sau phải cố gắng hơn. Trận thứ tư cố đỏ cả mặt, vẫn thua.","bang":"– Phải **cố gắng hơn**!\n→ lại thua"},
         {"xoa":true,"noi":"Hà ngồi xổm xuống, xem vết giày trên sân. Cả đội trượt dài. Không thiếu sức, mà là đế giày trơn! Đổi giày, trận sau thắng liền.","bang":"vì đâu thua? → **đế giày trơn**\n→ đổi giày → thắng!"},
         {"xoa":true,"noi":"Giải pháp phải đánh trúng chỗ Vì đâu. Trước khi viết, em mở lại đoạn thực trạng, nhìn câu sâu hơn nữa, rồi hỏi: chỗ này sửa thế nào?","bang":"**Vì đâu** nào → **cách sửa** nấy"},
         {"xoa":true,"noi":"Chuyện mượn đồ quên trả có hai cái vì đâu. Cô đặt cạnh mỗi cái một cách sửa.","bang":"tiện tay cất vào cặp mình → **dán tên** lên bút\nchẳng có gì nhắc → **tổ trưởng đọc tờ giấy mượn** trước giờ về","cho":8},

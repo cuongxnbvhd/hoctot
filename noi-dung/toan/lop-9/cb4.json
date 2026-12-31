@@ -9,7 +9,8 @@
       "id": "a",
       "ten": "Đưa thừa số ra ngoài dấu căn",
       "giang": [
-        { "dang": "chao", "noi": "Cổng trường có luật vui: bạn nào có đôi thì được ra, ra khỏi cổng thì cả đôi nhập làm một. Ai lẻ thì ở lại. Dấu căn cũng có luật y như vậy đấy.", "bang": "$sqrt(3 * 3 * 5)$" },
+        { "mo": true, "noi": "Em ngồi vào bàn nào! Hôm nay học bài Đưa ra, đưa vào dấu căn. Phần một: đưa thừa số ra ngoài.", "dang": "chao" },
+        { "noi": "Cổng trường có luật vui: bạn nào có đôi thì được ra, ra khỏi cổng thì cả đôi nhập làm một. Ai lẻ thì ở lại. Dấu căn cũng có luật y như vậy đấy.", "bang": "$sqrt(3 * 3 * 5)$" },
         { "noi": "Trong căn có hai số ba đi thành đôi, còn số năm lẻ. Đôi ba bước ra ngoài thành một số ba, số năm ở lại trong căn.", "bang": "$sqrt(3 * 3 * 5) = 3sqrt(5)$" },
         { "xoa": true, "noi": "Vì sao đúng? Căn của tích thì tách được, mà căn của ba bình phương là ba. Ba căn năm nghĩa là ba nhân với căn năm.", "bang": "$sqrt(3^2 * 5) = sqrt(3^2) * sqrt(5) = 3sqrt(5)$" },
         { "dang": "nghi", "xoa": true, "noi": "Đề thì ít khi viết sẵn bình phương cho em. Như căn năm mươi đây. Em tìm xem năm mươi có chứa số nào là bình phương không?", "bang": "$sqrt(50)$\nCác số bình phương: 4; 9; 16; 25; 36; 49", "cho": 6 },
@@ -41,7 +42,8 @@
       "id": "b",
       "ten": "Đưa vào trong dấu căn, so sánh",
       "giang": [
-        { "dang": "chao", "noi": "Hai anh em Nam mỗi người một sợi dây. Dây anh dài ba căn hai mét, dây em dài hai căn năm mét. Không có máy tính trong tay, làm sao biết dây ai dài hơn?", "bang": "Dây anh: $3sqrt(2)$ m\nDây em: $2sqrt(5)$ m", "cho": 6 },
+        { "mo": true, "noi": "Chào em! Bài Đưa ra, đưa vào dấu căn, phần hai đi ngược lại: đưa số vào trong căn để so sánh.", "dang": "chao" },
+        { "noi": "Hai anh em Nam mỗi người một sợi dây. Dây anh dài ba căn hai mét, dây em dài hai căn năm mét. Không có máy tính trong tay, làm sao biết dây ai dài hơn?", "bang": "Dây anh: $3sqrt(2)$ m\nDây em: $2sqrt(5)$ m", "cho": 6 },
         { "noi": "Khó so, vì ngoài thì ba lớn hơn hai, trong thì hai lại bé hơn năm. Phải đưa hết vào dấu căn thì mới so được.", "bang": "Ngoài: $3 > 2$. Trong: $2 < 5$" },
         { "xoa": true, "noi": "Đi ngược chuyện cái cổng thôi. Số ba muốn vào trong thì phải tìm lại đủ đôi, tức là bình phương lên thành chín.", "bang": "$3sqrt(2) = sqrt(3^2 * 2) = sqrt(18)$" },
         { "noi": "Hai căn năm cũng thế: hai vào trong thành bốn, nhân năm được hai mươi. Giờ so mười tám với hai mươi là xong. Dây em dài hơn!", "bang": "$2sqrt(5) = sqrt(2^2 * 5) = sqrt(20)$\n$18 < 20$ nên $3sqrt(2) < 2sqrt(5)$" },
@@ -73,7 +75,8 @@
       "id": "c",
       "ten": "Cộng, trừ các căn",
       "giang": [
-        { "dang": "chao", "noi": "Bác Hà có hai luống hoa hình vuông, tám mét vuông và mười tám mét vuông, đặt sát nhau dọc hàng rào. Hàng rào phải dài bao nhiêu mét thì vừa hai luống?", "hinh": { "loai": "phang", "diem": { "a": "0 0", "b": "2 0", "c": "2 2", "d": "0 2", "e": "5 0", "f": "5 3", "g": "2 3" }, "doan": "abcda befgb", "to": ["abcd", "befg"], "do": { "ab": "√8 m", "be": "√18 m" }, "cao": 108 }, "bang": "Hàng rào: $sqrt(8) + sqrt(18)$ (m)" },
+        { "mo": true, "noi": "Mình học nốt phần ba của bài Đưa ra, đưa vào dấu căn: cộng, trừ các căn với nhau.", "dang": "chao" },
+        { "noi": "Bác Hà có hai luống hoa hình vuông, tám mét vuông và mười tám mét vuông, đặt sát nhau dọc hàng rào. Hàng rào phải dài bao nhiêu mét thì vừa hai luống?", "hinh": { "loai": "phang", "diem": { "a": "0 0", "b": "2 0", "c": "2 2", "d": "0 2", "e": "5 0", "f": "5 3", "g": "2 3" }, "doan": "abcda befgb", "to": ["abcd", "befg"], "do": { "ab": "√8 m", "be": "√18 m" }, "cao": 108 }, "bang": "Hàng rào: $sqrt(8) + sqrt(18)$ (m)" },
         { "dang": "nghi", "noi": "Bạn Minh nhanh tay viết ngay căn hai mươi sáu. Em nhớ chặng trước rồi chứ: cộng hai căn mà gộp như thế có được không?", "bang": "Bạn Minh: $sqrt(26)$ ?", "cho": 4 },
         { "xoa": true, "noi": "Không được! Nhưng đưa thừa số ra ngoài thử xem: căn tám là hai căn hai, căn mười tám là ba căn hai. Hai số cùng có căn hai.", "bang": "$sqrt(8) = 2sqrt(2)$\n$sqrt(18) = 3sqrt(2)$" },
         { "noi": "Hai cái căn hai, thêm ba cái căn hai, được năm cái căn hai. Y như hai x cộng ba x bằng năm x thôi mà!", "bang": "$2sqrt(2) + 3sqrt(2) = 5sqrt(2)$\nGiống $2x + 3x = 5x$" },

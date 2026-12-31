@@ -12,7 +12,8 @@
         "Ngày qua, tháng qua, chẳng thấy ai tới mua cày voi. Cày to, cày nhỏ nằm chỏng chơ. Gỗ hết, vốn cũng hết. Lúc anh hiểu ra thì đã muộn."
       ], "chu": [["dốc hết vốn","bỏ ra tất cả số tiền để làm ăn"],["phá hoang","vỡ đất hoang để trồng trọt"],["chỏng chơ","nằm trơ ra, không ai ngó tới"]] },
       "giang": [
-        {"xoa":true,"noi":"Em Minh không chịu đánh răng. Mẹ không mắng, mẹ kể: ngày xưa có con thỏ nọ, tối nào cũng ăn kẹo rồi đi ngủ luôn…","bang":"Mẹ: “Ngày xưa có con thỏ nọ,\ntối nào cũng ăn kẹo rồi đi ngủ luôn…”","dang":"chao"},
+        { "mo": true, "noi": "Hôm nay mình học bài Ngụ ngôn, truyện cười. Phần một: đi tìm bài học giấu trong chuyện.", "dang": "chao" },
+        {"xoa":true,"noi":"Em Minh không chịu đánh răng. Mẹ không mắng, mẹ kể: ngày xưa có con thỏ nọ, tối nào cũng ăn kẹo rồi đi ngủ luôn…","bang":"Mẹ: “Ngày xưa có con thỏ nọ,\ntối nào cũng ăn kẹo rồi đi ngủ luôn…”"},
         {"noi":"Nghe chưa hết chuyện, em Minh đã chạy đi lấy bàn chải. Mẹ đang nói về ai thế?","dang":"nghi","doan":true,"chon":["Về con thỏ","Về em Minh"],"dap":["Vỏ ngoài là con thỏ thật. Nhưng ai mới là người đang ăn kẹo rồi đi ngủ nào?","Trúng rồi. Mượn con thỏ để nói chuyện người, nghe nhẹ mà thấm."]},
         {"xoa":true,"noi":"Kiểu chuyện ấy gọi là truyện ngụ ngôn. Mượn con vật, đồ vật, hay một người nào đó, để khuyên người ta một điều.","bang":"**Truyện ngụ ngôn:** mượn chuyện này\nđể khuyên chuyện khác"},
         {"xoa":true,"noi":"Nó như quả nhãn. Câu chuyện là vỏ, bài học là ruột. Đọc xong mà chưa bóc vỏ thì mới biết chuyện con thỏ thôi.","bang":"**Vỏ:** câu chuyện\n**Ruột:** bài học cho người"},
@@ -73,7 +74,8 @@
         "Chủ nhà hỏi tam đại con gà là thế nào. Thầy đáp:\n– Dủ dỉ là con dù dì, dù dì là chị con công, con công là ông con gà!"
       ], "chu": [["hay chữ","học giỏi, biết nhiều chữ"],["tam đại","ba đời"],["Thổ Công","vị thần trông coi đất đai, nhà cửa"],["đài âm dương","gieo hai đồng tiền để hỏi ý thần, sấp ngửa đúng kiểu là thần ưng"],["đắc chí","thích thú vì tưởng mình giỏi"],["chống chế","cãi để che chỗ sai"]] },
       "giang": [
-        {"xoa":true,"noi":"Sáng nay cả nhà cuống lên tìm kính cho bố. Tìm gầm giường, tìm cả tủ lạnh. Em có thấy cái kính ở đâu không?","bang":"Bố: “Ai lấy kính của bố rồi?”\n(cái kính đang nằm trên trán bố)","dang":"chao"},
+        { "mo": true, "noi": "Bài Ngụ ngôn, truyện cười, phần hai, em được cười thoải mái. Cười xong thì hỏi: mình cười ai, và vì sao cười?", "dang": "chao" },
+        {"xoa":true,"noi":"Sáng nay cả nhà cuống lên tìm kính cho bố. Tìm gầm giường, tìm cả tủ lạnh. Em có thấy cái kính ở đâu không?","bang":"Bố: “Ai lấy kính của bố rồi?”\n(cái kính đang nằm trên trán bố)"},
         {"noi":"Theo em, vì sao cả nhà bật cười?","dang":"nghi","doan":true,"chon":["Vì cái kính đẹp","Vì tìm thứ đang ở trên đầu"],"dap":["Kính thì vẫn là cái kính hôm qua thôi. Cái buồn cười là nó nằm ngay trên trán bố kìa.","Chuẩn. Một đằng đi tìm, một đằng kính ở ngay đấy. Hai thứ vênh nhau."]},
         {"xoa":true,"noi":"Cái cười sinh ra ở chỗ vênh. Người ta tưởng một đằng, sự thật một nẻo. Vênh càng to, cười càng to.","bang":"Tưởng một đằng ≠ Sự thật một nẻo\n→ **chỗ vênh**, chỗ bật cười"},
         {"xoa":true,"noi":"Đọc truyện cười, em hỏi hai câu. Cười ai? Vênh ở đâu? Mình thử với truyện Treo biển nhé.","bang":"Nhà hàng treo biển: **Ở đây có bán cá tươi**"},

@@ -4,7 +4,8 @@
     {
       "id": "a", "ten": "Điệp ngữ, liệt kê",
       "giang": [
-        { "noi": "Nam hát suốt buổi sáng, mà chỉ hát đúng một câu điệp khúc. Đến trưa, cả nhà ai cũng lẩm nhẩm theo, con vẹt cũng hát.", "bang": "**Điệp khúc**\ncâu hát cứ lặp đi lặp lại", "dang": "chao" },
+        { "mo": true, "noi": "Hôm nay cô có bài Lặp, nói quá, nói tránh. Phần một: điệp ngữ và liệt kê.", "dang": "chao" },
+        { "noi": "Nam hát suốt buổi sáng, mà chỉ hát đúng một câu điệp khúc. Đến trưa, cả nhà ai cũng lẩm nhẩm theo, con vẹt cũng hát.", "bang": "**Điệp khúc**\ncâu hát cứ lặp đi lặp lại" },
         { "noi": "Sao cả nhà lại thuộc nhỉ?", "dang": "nghi", "doan": true, "chon": ["Vì nghe lặp lại mãi", "Vì Nam hát hay"], "dap": ["Đúng rồi. Cái gì lặp lại thì ngấm. Người làm thơ cũng biết mẹo ấy.", "Con vẹt thì biết khen hay với dở gì đâu. Thuộc là vì câu ấy cứ lặp đi lặp lại đấy em."] },
         { "xoa": true, "noi": "Cố ý lặp lại một chữ, một cụm, một câu để nhấn cho thấm, đó là điệp ngữ. Điệp là lặp lại.", "bang": "**Điệp ngữ**\nđiệp: lặp lại\n**cố ý** lặp để nhấn mạnh" },
         { "xoa": true, "noi": "Em đọc hai câu ca dao này. Chữ nào lặp lại? Lặp mấy lần?", "bang": "\"Trông trời, trông đất, trông mây\nTrông mưa, trông nắng, trông ngày, trông đêm.\"\n(Ca dao)", "cho": 7, "dang": "nghi" },
@@ -172,7 +173,8 @@
     {
       "id": "b", "ten": "Nói quá, nói giảm nói tránh",
       "giang": [
-        { "noi": "Đá bóng về, Nam ngồi phịch xuống: con đói tới mức ăn được cả con voi! Mẹ bưng cơm ra. Ăn hai bát, Nam đã kêu no căng.", "bang": "Nam: \"Con đói **ăn được cả con voi**!\"", "dang": "chao" },
+        { "mo": true, "noi": "Có khi nói quá lên, có khi nói nhẹ đi. Đó là phần hai của bài Lặp, nói quá, nói tránh.", "dang": "chao" },
+        { "noi": "Đá bóng về, Nam ngồi phịch xuống: con đói tới mức ăn được cả con voi! Mẹ bưng cơm ra. Ăn hai bát, Nam đã kêu no căng.", "bang": "Nam: \"Con đói **ăn được cả con voi**!\"" },
         { "noi": "Nam có nói dối mẹ không em?", "dang": "nghi", "doan": true, "chon": ["Không, nói to lên cho vui", "Có, ai ăn được voi"], "dap": ["Cô cũng nghĩ thế. Nam phóng to lên để mẹ thấy mình đói cỡ nào.", "Voi thì chẳng ai ăn nổi. Nhưng mẹ nghe đâu có tưởng thật. Cả hai mẹ con đều biết là nói to lên thôi."] },
         { "xoa": true, "noi": "Phóng to sự thật lên để nhấn mạnh, mà người nghe biết ngay là phóng to. Đó là nói quá.", "bang": "**Nói quá**\nphóng to sự thật để **nhấn mạnh**" },
         { "xoa": true, "noi": "Tục ngữ có câu này. Em nghĩ xem, sự thật là gì, đã phóng to lên thế nào?", "bang": "\"Đêm tháng năm **chưa nằm đã sáng**.\"\n(Tục ngữ)", "cho": 6, "dang": "nghi" },
@@ -285,7 +287,8 @@
     {
       "id": "c", "ten": "Đảo ngữ, câu hỏi tu từ",
       "giang": [
-        { "noi": "Mẹ mở cửa phòng Nam, giật cả mình: đây là phòng hay là cái chợ thế này? Nam ngẩng lên, rất lễ phép: dạ, phòng ạ.", "bang": "Mẹ: \"Đây là **phòng** hay là **cái chợ**?\"", "dang": "chao" },
+        { "mo": true, "noi": "Em ơi, bài Lặp, nói quá, nói tránh còn phần ba: đảo ngữ, và câu hỏi tu từ.", "dang": "chao" },
+        { "noi": "Mẹ mở cửa phòng Nam, giật cả mình: đây là phòng hay là cái chợ thế này? Nam ngẩng lên, rất lễ phép: dạ, phòng ạ.", "bang": "Mẹ: \"Đây là **phòng** hay là **cái chợ**?\"" },
         { "noi": "Mẹ có cần Nam trả lời không?", "dang": "nghi", "doan": true, "chon": ["Không cần", "Có, mẹ hỏi mà"], "dap": ["Đúng thế. Mẹ biết thừa đây là phòng. Mẹ hỏi để Nam đứng dậy mà dọn.", "Nam cũng nghĩ thế, nên bị mắng thêm. Mẹ biết thừa đây là phòng, hỏi là để nhắc dọn thôi."] },
         { "xoa": true, "noi": "Hỏi mà không cần trả lời, hỏi để nói một ý khác cho thấm. Đó là câu hỏi tu từ.", "bang": "**Câu hỏi tu từ**\nhỏi mà **không cần trả lời**\n\"Phòng hay cái chợ?\" nghĩa là: dọn đi con!" },
         { "xoa": true, "noi": "Em đọc hai câu ca dao này. Người hỏi có chờ ai trả lời không?", "bang": "\"**Ai làm** cho bể kia đầy\nCho ao kia cạn, cho gầy cò con?\"\n(Ca dao)", "cho": 6, "dang": "nghi" },

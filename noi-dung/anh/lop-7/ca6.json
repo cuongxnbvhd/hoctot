@@ -3,7 +3,8 @@
   "y": [
     { "id": "a", "ten": "Từ và âm: nhà mình tốn điện quá",
       "giang": [
-        { "noi": "Chào em! Tháng này hoá đơn tiền điện nhà Minh cao gấp đôi. Bố giao cho Minh đi tìm xem thứ gì đang ngốn điện.", "bang": "**Energy at home**\nnăng lượng trong nhà", "dang": "chao" },
+        { "mo": true, "noi": "Hôm nay mình sang bài Đang làm gì đấy? Phần một: từ mới về điện nước trong nhà, và cách nhấn từ ba tiếng.", "dang": "chao" },
+        { "noi": "Tháng này hoá đơn tiền điện nhà Minh cao gấp đôi. Bố giao cho Minh đi tìm xem thứ gì đang ngốn điện.", "bang": "**Energy at home**\nnăng lượng trong nhà" },
         { "xoa": true, "noi": "Chữ to nhất là năng lượng, thứ làm cho máy móc chạy được. Trong nhà, nó tới theo đường dây điện.", "tu": [{ "c": "energy", "am": "/ˈenədʒi/", "n": "năng lượng", "tranh": "🔋", "vd": "The sun gives us **energy**." }, { "c": "electricity", "am": "/ɪˌlekˈtrɪsəti/", "n": "điện", "tranh": "⚡", "vd": "We use **electricity** every day." }], "noi_theo": 4 },
         { "xoa": true, "noi": "Minh nhìn quanh: cái bóng đèn sáng cả ngày, cái vòi nước chảy mãi, máy bơm phải chạy suốt. Thủ phạm đây rồi.", "tu": [{ "c": "light bulb", "am": "/ˈlaɪt bʌlb/", "n": "bóng đèn", "tranh": "💡", "vd": "This **light bulb** is very old." }, { "c": "tap", "am": "/tæp/", "n": "vòi nước", "tranh": "🚰", "vd": "Please turn off the **tap**." }], "noi_theo": 3 },
         { "xoa": true, "noi": "Ngoài trời lại có thứ năng lượng chẳng tốn đồng nào: gió thổi và nắng chiếu. Chữ sau là thuộc về mặt trời.", "tu": [{ "c": "wind", "am": "/wɪnd/", "n": "gió", "tranh": "🌬️", "vd": "The **wind** is strong today." }, { "c": "solar", "am": "/ˈsəʊlə/", "n": "thuộc về mặt trời", "tranh": "☀️", "vd": "We use **solar** energy at school." }], "noi_theo": 3 },
@@ -35,7 +36,8 @@
       ] },
     { "id": "b", "ten": "Am, is, are và V-ing: ngay lúc này",
       "giang": [
-        { "noi": "Chào em! Mẹ đang xào rau thì chuông điện thoại reo. Bà gọi hỏi: con đang làm gì đấy? Mẹ một tay cầm chảo, một tay cầm máy.", "bang": "🍳📞 **What are you doing?**\nCon đang làm gì đấy?", "dang": "chao" },
+        { "mo": true, "noi": "Việc đang xảy ra ngay lúc này thì nói sao? Bài Đang làm gì đấy, phần hai: [am], [is], [are] với đuôi [ing].", "dang": "chao" },
+        { "noi": "Mẹ đang xào rau thì chuông điện thoại reo. Bà gọi hỏi: con đang làm gì đấy? Mẹ một tay cầm chảo, một tay cầm máy.", "bang": "🍳📞 **What are you doing?**\nCon đang làm gì đấy?" },
         { "noi": "Nếu mẹ đáp bằng câu của bài trước, nói là mẹ nấu ăn, thì bà hiểu thế nào?", "nghe": ["I cook dinner."], "doan": true, "chon": ["Đang nấu dở", "Ngày nào cũng nấu"], "dang": "nghi", "dap": ["Nghe thì tưởng thế, nhưng câu ấy chỉ kể việc ngày nào cũng làm. Bà vẫn chưa biết lúc này mẹ bận. Mình nghe mẹ nói lại nhé.", "Đúng rồi, câu ấy kể thói quen thôi. Bà vẫn chưa biết lúc này mẹ đang bận tay. Mình nghe mẹ nói lại nhé."] },
         { "xoa": true, "noi": "Mẹ đổi sang câu này thì bà hiểu ngay, bảo thôi lát nữa gọi. Em nghe xem có thêm những gì.", "nghe": ["I **am** cook**ing** dinner now."], "cho": 4, "dang": "nghi" },
         { "noi": "Phải đủ cả đôi: nhà Be đứng trước, đuôi [ing] gắn sau động từ. Như đôi đũa, thiếu một chiếc là không gắp được.", "hinh": { "loai": "cau", "manh": [["I", "ai"], ["am", "đũa một"], ["cooking", "đũa hai"], ["dinner", "gì"]] } },
@@ -82,7 +84,8 @@
       ] },
     { "id": "c", "ten": "Đang làm hay thường làm?",
       "giang": [
-        { "noi": "Chào em! Bố Nam là đầu bếp. Thế mà Lan sang chơi, thấy bác đang lúi húi rửa xe. Lan về kể: bố Nam làm nghề rửa xe!", "bang": "👨‍🍳 đầu bếp\n🚗 đang rửa xe", "dang": "chao" },
+        { "mo": true, "noi": "Đang làm, hay thường làm? Phần ba của bài Đang làm gì đấy giúp em hết lẫn hai thứ này.", "dang": "chao" },
+        { "noi": "Bố Nam là đầu bếp. Thế mà Lan sang chơi, thấy bác đang lúi húi rửa xe. Lan về kể: bố Nam làm nghề rửa xe!", "bang": "👨‍🍳 đầu bếp\n🚗 đang rửa xe" },
         { "noi": "Lan nhầm ở đâu nhỉ?", "doan": true, "chon": ["Nhìn nhầm người", "Tưởng lúc nào cũng thế"], "dang": "nghi", "dap": ["Đúng là bác ấy đấy chứ. Lan thấy việc lúc này rồi tưởng ngày nào bác cũng làm thế. Tiếng Anh có hai câu khác nhau cho hai chuyện ấy.", "Đúng rồi. Lan thấy việc lúc này rồi tưởng ngày nào bác cũng làm thế. Tiếng Anh có hai câu khác nhau cho hai chuyện ấy."] },
         { "xoa": true, "noi": "Em nghe hai câu về cùng một người. Câu nào là nghề, câu nào là việc lúc này?", "nghe": ["He **cooks** every day.", "He **is washing** his car now."], "cho": 5, "dang": "nghi" },
         { "xoa": true, "noi": "Một bên như tờ thời khoá biểu, tuần nào cũng thế. Một bên như tấm ảnh vừa chụp, chỉ đúng lúc này thôi.", "cot": ["📅 Thời khoá biểu\nHe cook**s**.", "📷 Tấm ảnh\nHe **is** cook**ing**."] },

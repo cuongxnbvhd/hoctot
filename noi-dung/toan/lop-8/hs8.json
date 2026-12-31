@@ -9,7 +9,8 @@
       "id": "a",
       "ten": "Con số đo độ dốc",
       "giang": [
-        { "dang": "chao", "noi": "Chào em! Chiều nay Minh đạp xe leo dốc. Trước mặt có hai con dốc, một cam, một xanh. Minh chỉ còn sức leo một con thôi.", "hinh": { "loai": "toado", "x": [0, 6], "y": [0, 5], "duong": [{ "ham": "2x", "tu": 0 }, { "ham": "x/2", "tu": 0 }] } },
+        { "mo": true, "noi": "Chào em nhé! Hôm nay học bài Hệ số góc. Một con số nhỏ thôi, mà đo được độ dốc của cả đường thẳng.", "dang": "chao" },
+        { "noi": "Chiều nay Minh đạp xe leo dốc. Trước mặt có hai con dốc, một cam, một xanh. Minh chỉ còn sức leo một con thôi.", "hinh": { "loai": "toado", "x": [0, 6], "y": [0, 5], "duong": [{ "ham": "2x", "tu": 0 }, { "ham": "x/2", "tu": 0 }] } },
         { "noi": "Nếu là em, em chọn dốc nào cho đỡ mệt?", "doan": true, "chon": ["Dốc cam", "Dốc xanh"], "dap": ["Can đảm lắm! Dốc cam dựng đứng thế kia, leo xong chắc phải nghỉ một lúc. Mình đo xem nó dốc cỡ nào nhé.", "Khôn đấy, dốc xanh thoải hơn nhiều. Mình đo xem mỗi con dốc cỡ nào nhé."] },
         { "xoa": true, "noi": "Cách đo thế này. Đi sang phải một bước, xem mình lên cao mấy bước. Ở dốc cam, sang một thì lên tận hai. Dốc xanh, sang một chỉ lên có nửa.", "hinh": { "loai": "toado", "x": [0, 6], "y": [0, 5], "diem": [{ "x": "1", "y": "2", "giong": true }], "duong": [{ "ham": "2x", "nhan": "$~y = 2x$", "tai": 2, "tu": 0 }, { "ham": "x/2", "nhan": "$~y = 1/2 * x$", "tai": 4, "tu": 0 }] } },
         { "dang": "mung", "noi": "Hai và một phần hai, chính là số a đi với x trong công thức! Vì nó đo độ dốc, nên người ta gọi a là hệ số góc của đường thẳng.", "bang": "$~y = ax + b$: $a$ là **hệ số góc**" },
@@ -43,7 +44,8 @@
       "id": "b",
       "ten": "Song song hay cắt nhau?",
       "giang": [
-        { "dang": "chao", "noi": "Chào em! Em để ý đường ray tàu hoả bao giờ chưa? Hai thanh ray chạy cạnh nhau hàng nghìn cây số, mà chẳng bao giờ đụng nhau. Đụng nhau thì tàu đổ mất!", "hinh": { "loai": "toado", "x": [-3, 5], "y": [-3, 4], "duong": [{ "ham": "x + 2", "nhan": "$~y = x + 2$", "tai": -1, "ben": "trai" }, { "ham": "x - 1", "nhan": "$~y = x - 1$", "tai": 2 }] } },
+        { "mo": true, "noi": "Hai đường thẳng song song hay cắt nhau, xem số là biết. Đó là phần hai của bài Hệ số góc.", "dang": "chao" },
+        { "noi": "Em để ý đường ray tàu hoả bao giờ chưa? Hai thanh ray chạy cạnh nhau hàng nghìn cây số, mà chẳng bao giờ đụng nhau. Đụng nhau thì tàu đổ mất!", "hinh": { "loai": "toado", "x": [-3, 5], "y": [-3, 4], "duong": [{ "ham": "x + 2", "nhan": "$~y = x + 2$", "tai": -1, "ben": "trai" }, { "ham": "x - 1", "nhan": "$~y = x - 1$", "tai": 2 }] } },
         { "noi": "Hai đường thẳng trên bảng cũng thế. Nếu kéo dài mãi ra, theo em chúng có gặp nhau không?", "doan": true, "chon": ["Có, ở rất xa", "Không bao giờ"], "dap": ["Nhìn thì khó mà chắc được, phải không? Mình soi công thức của chúng nhé.", "Thầy cũng nghĩ vậy. Nhưng phải có lý do cơ. Mình soi công thức của chúng nhé."] },
         { "noi": "Cả hai có hệ số góc bằng một, tức là dốc y như nhau. Đường trên luôn cao hơn đường dưới đúng ba ô, thì gặp nhau sao được. Chúng song song.", "bang": "Cùng $~a = 1$, khác $b$: **song song**" },
         { "xoa": true, "noi": "Còn hai đường này, một lên một xuống, độ dốc khác nhau. Thế nào cũng có chỗ gặp nhau. Đó là hai đường cắt nhau.", "hinh": { "loai": "toado", "x": [-3, 6], "y": [-3, 4], "diem": [{ "x": "1", "y": "1" }], "duong": [{ "ham": "2x - 1", "nhan": "$~y = 2x - 1$", "tai": 2 }, { "ham": "-x + 2", "nhan": "$~y = -x + 2$", "tai": 3.5 }] }, "bang": "Khác $a$: **cắt nhau**" },

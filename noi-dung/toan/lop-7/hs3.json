@@ -9,7 +9,8 @@
       "id": "a",
       "ten": "Cộng trên, cộng dưới",
       "giang": [
-        { "dang": "chao", "noi": "Chào em! Trên bàn có hai ca nước si rô. Ca thứ nhất có hai thìa si rô, sáu thìa nước. Ca thứ hai có ba thìa si rô, chín thìa nước.", "cot": ["**Ca 1:** 2 si rô, 6 nước", "**Ca 2:** 3 si rô, 9 nước"] },
+        { "mo": true, "noi": "Em ngồi ngay ngắn chưa nào? Bài mới tên là Dãy tỉ số bằng nhau. Phần một: cộng trên, cộng dưới.", "dang": "chao" },
+        { "noi": "Trên bàn có hai ca nước si rô. Ca thứ nhất có hai thìa si rô, sáu thìa nước. Ca thứ hai có ba thìa si rô, chín thìa nước.", "cot": ["**Ca 1:** 2 si rô, 6 nước", "**Ca 2:** 3 si rô, 9 nước"] },
         { "noi": "Hai ca ngọt như nhau, vì đều bằng một phần ba. Giờ thầy đổ chung cả hai vào một cái bình to. Em đoán xem, nước trong bình thế nào?", "cot": ["$2/6 = 1/3$", "$3/9 = 1/3$"], "doan": true, "chon": ["Ngọt hơn", "Nhạt hơn", "Vẫn ngọt như cũ"], "dap": ["Si rô nhiều lên thật, nhưng nước cũng nhiều lên. Mình tính xem bên nào thắng nhé.", "Nước nhiều lên thật, nhưng si rô cũng nhiều lên. Mình tính xem bên nào thắng nhé.", "Em tưởng tượng giỏi đấy! Giờ mình dùng con số để chứng minh cho chắc nhé."] },
         { "xoa": true, "noi": "Đổ chung thì si rô gộp với si rô, nước gộp với nước. Được năm thìa si rô, mười lăm thìa nước. Rút gọn lại xem nào.", "bang": "$(2 + 3)/(6 + 9) = 5/15$", "cho": 3 },
         { "dang": "mung", "noi": "Vẫn đúng một phần ba! Hai ca ngọt như nhau, đổ chung vào thì vị chẳng thay đổi chút nào.", "bang": "$2/6 = 3/9 = 5/15 = 1/3$" },
@@ -41,7 +42,8 @@
       "id": "b",
       "ten": "Chia theo tỉ lệ",
       "giang": [
-        { "dang": "chao", "noi": "Chào em! Chủ nhật, ba bạn đi nhặt vỏ chai bán lấy tiền, được một trăm tám mươi nghìn. Nam làm hai giờ, Hà ba giờ, Minh làm tận bốn giờ.", "hinh": { "loai": "bang", "hang": [["Bạn", "Nam", "Hà", "Minh"], ["Số giờ", "2", "3", "4"]] }, "bang": "Được tất cả 180 nghìn" },
+        { "mo": true, "noi": "Chia sao cho công bằng? Đó là phần hai của bài Dãy tỉ số bằng nhau: chia theo tỉ lệ.", "dang": "chao" },
+        { "noi": "Chủ nhật, ba bạn đi nhặt vỏ chai bán lấy tiền, được một trăm tám mươi nghìn. Nam làm hai giờ, Hà ba giờ, Minh làm tận bốn giờ.", "hinh": { "loai": "bang", "hang": [["Bạn", "Nam", "Hà", "Minh"], ["Số giờ", "2", "3", "4"]] }, "bang": "Được tất cả 180 nghìn" },
         { "noi": "Chia thế nào cho công bằng đây? Em đoán xem, Minh nên được bao nhiêu?", "doan": true, "chon": ["60 nghìn", "80 nghìn", "90 nghìn"], "dap": ["Sáu mươi là chia đều cho ba bạn. Nhưng Minh làm lâu nhất mà, thế thì Minh hơi thiệt. Mình tính nhé.", "Em làm trọng tài được đấy! Giờ mình tính ra cho cả ba bạn cùng phục nhé.", "Chín mươi là một nửa số tiền rồi. Minh làm nhiều nhất, nhưng chưa tới một nửa số giờ đâu. Mình tính nhé."] },
         { "xoa": true, "noi": "Công bằng, nghĩa là mỗi giờ làm được trả như nhau. Vậy lấy tiền chia cho số giờ, ba bạn phải bằng nhau.", "bang": "Nam $x$, Hà $y$, Minh $z$ (nghìn)\n$~x/2 = y/3 = z/4$" },
         { "noi": "Ba tỉ số thì cũng cộng trên, cộng dưới như hai tỉ số. Trên gộp lại là cả món tiền. Dưới gộp lại là chín giờ. Mỗi giờ hai mươi nghìn.", "bang": "$~x/2 = y/3 = z/4 = (x + y + z)/(2 + 3 + 4) = 180/9 = 20$" },

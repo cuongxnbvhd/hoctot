@@ -9,7 +9,8 @@
       "id": "a",
       "ten": "Cộng, trừ cho mất một ẩn",
       "giang": [
-        { "dang": "chao", "noi": "Chào em! Hà mua hai bánh mì, một hộp sữa, hết bốn mươi hai nghìn. Nam mua hai bánh mì, ba hộp sữa, hết sáu mươi sáu nghìn. Đố em, một hộp sữa giá bao nhiêu?", "bang": "Hà: 2 bánh mì, 1 hộp sữa: 42 nghìn\nNam: 2 bánh mì, 3 hộp sữa: 66 nghìn", "cho": 5 },
+        { "mo": true, "noi": "Chào em! Hôm nay thầy trò mình học bài Cộng đại số và bấm máy. Phần một: cộng hoặc trừ cho mất một ẩn.", "dang": "chao" },
+        { "noi": "Hà mua hai bánh mì, một hộp sữa, hết bốn mươi hai nghìn. Nam mua hai bánh mì, ba hộp sữa, hết sáu mươi sáu nghìn. Đố em, một hộp sữa giá bao nhiêu?", "bang": "Hà: 2 bánh mì, 1 hộp sữa: 42 nghìn\nNam: 2 bánh mì, 3 hộp sữa: 66 nghìn", "cho": 5 },
         { "noi": "Số bánh mì như nhau. Nam trả nhiều hơn hai mươi tư nghìn, chỉ vì mua hơn hai hộp sữa. Vậy mỗi hộp mười hai nghìn. Chẳng cần rút thế gì cả!", "bang": "Hơn 2 hộp sữa: hơn 24 nghìn\nMột hộp sữa: 12 nghìn" },
         { "xoa": true, "noi": "Viết thành hệ nhé. Bánh mì x nghìn, sữa y nghìn. Lấy dòng dưới trừ dòng trên, trừ từng vế. Hai x trừ hai x là hết sạch.", "bang": "$~he(2x + y = 42; 2x + 3y = 66)$\nDưới trừ trên: $~2y = 24 => y = 12$" },
         { "noi": "Thay y bằng mười hai vào một dòng, dòng nào cũng được. Hai x cộng mười hai bằng bốn mươi hai, x bằng mười lăm.", "bang": "$~2x + 12 = 42 => x = 15$\nNghiệm: $(15; 12)$" },
@@ -41,7 +42,8 @@
       "id": "b",
       "ten": "Nhân trước rồi mới cộng",
       "giang": [
-        { "dang": "chao", "noi": "Chào em! Nam leo cầu thang, mỗi bước hai bậc. Hà mỗi bước ba bậc. Cùng đi từ dưới lên, bậc nào cả hai bạn cùng đặt chân tới đầu tiên?", "bang": "Nam: mỗi bước 2 bậc\nHà: mỗi bước 3 bậc", "cho": 4 },
+        { "mo": true, "noi": "Vẫn bài Cộng đại số và bấm máy em nhé. Phần hai: có khi phải nhân trước rồi mới cộng được.", "dang": "chao" },
+        { "noi": "Nam leo cầu thang, mỗi bước hai bậc. Hà mỗi bước ba bậc. Cùng đi từ dưới lên, bậc nào cả hai bạn cùng đặt chân tới đầu tiên?", "bang": "Nam: mỗi bước 2 bậc\nHà: mỗi bước 3 bậc", "cho": 4 },
         { "noi": "Bậc thứ sáu! Nam đi ba bước, Hà đi hai bước. Chuyện cầu thang này giúp em giải những hệ mà cộng hay trừ đều chưa mất ẩn.", "bang": "$2 * 3 = 3 * 2 = 6$" },
         { "xoa": true, "noi": "Như hệ này. Trước x là hai với ba, không bằng nhau, cũng chẳng đối nhau. Cộng hay trừ thì x vẫn còn. Làm sao bây giờ?", "bang": "$~he(2x + 5y = 1; 3x + 4y = 5)$", "cho": 4 },
         { "noi": "Cho cả hai cùng lên bậc sáu! Dòng trên nhân ba, dòng dưới nhân hai. Đã nhân là nhân hết mọi số trong dòng, kể cả vế phải.", "bang": "Trên nhân 3, dưới nhân 2:\n$~he(6x + 15y = 3; 6x + 8y = 10)$" },
@@ -76,7 +78,8 @@
       "id": "c",
       "ten": "Bấm máy dò lại, viết bài đủ điểm",
       "giang": [
-        { "dang": "chao", "noi": "Chào em! Giải xong một hệ dài, em có muốn có một bạn ngồi cạnh, lặng lẽ dò lại giùm không? Bạn ấy nằm sẵn trong cặp em đấy: cái máy tính cầm tay.", "bang": "$~he(2x - 3y = 8; 5x + 2y = 1)$" },
+        { "mo": true, "noi": "Học nốt bài Cộng đại số và bấm máy nào em. Phần ba: làm sao để chắc đáp số đúng, và viết bài cho đủ điểm.", "dang": "chao" },
+        { "noi": "Giải xong một hệ dài, em có muốn có một bạn ngồi cạnh, lặng lẽ dò lại giùm không? Bạn ấy nằm sẵn trong cặp em đấy: cái máy tính cầm tay.", "bang": "$~he(2x - 3y = 8; 5x + 2y = 1)$" },
         { "xoa": true, "noi": "Lấy máy ra để cạnh, mình bấm cùng nhau. Trước hết vào mục giải hệ hai ẩn. Máy của em loại nào thì bấm theo dòng ấy.", "bang": "fx-570VN PLUS: bấm **MODE**, **5**, **1**\nfx-580VN X: bấm **MENU**, **9**, **1**, **2**", "cho": 6 },
         { "xoa": true, "noi": "Máy hiện một bảng trống, chờ em nhập. Mỗi dòng ba số: số trước x, số trước y, rồi vế phải. Thiếu một dấu trừ là ra nghiệm khác ngay.", "hinh": { "loai": "bang", "hang": [["Dòng trên", "2", "-3", "8"], ["Dòng dưới", "5", "2", "1"]] }, "bang": "$~he(2x - 3y = 8; 5x + 2y = 1)$", "cho": 6 },
         { "noi": "Nhập mỗi số xong thì bấm phím bằng. Đủ sáu số, bấm bằng lần nữa, máy hiện x, bấm tiếp, máy hiện y. Một và âm hai, đúng chưa?", "bang": "Máy báo $~x = 1$, $~y = -2$" },

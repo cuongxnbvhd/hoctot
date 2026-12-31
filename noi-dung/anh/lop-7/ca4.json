@@ -3,7 +3,8 @@
   "y": [
     { "id": "a", "ten": "Từ và âm: rảnh thì em làm gì?",
       "giang": [
-        { "noi": "Chào em! Tới giờ ra chơi, cả lớp khoe nhau: lúc rảnh mình thích làm gì. Đến lượt em, em khoe chuyện gì nào?", "bang": "**My hobby**\nsở thích của em", "dang": "chao" },
+        { "mo": true, "noi": "Cô chào em! Bài hôm nay là Không thích, không làm. Phần một: từ mới về sở thích, và âm ơ dài, âm ơ ngắn.", "dang": "chao" },
+        { "noi": "Tới giờ ra chơi, cả lớp khoe nhau: lúc rảnh mình thích làm gì. Đến lượt em, em khoe chuyện gì nào?", "bang": "**My hobby**\nsở thích của em" },
         { "xoa": true, "noi": "Trước hết là chữ sở thích. Rồi tới hai việc người lớn hay làm buổi sáng cho khoẻ người. Em đọc to theo nhé.", "tu": [{ "c": "hobby", "am": "/ˈhɒbi/", "n": "sở thích", "vd": "My **hobby** is reading books." }, { "c": "yoga", "am": "/ˈjəʊɡə/", "n": "môn yoga", "tranh": "🧘", "vd": "My mother does **yoga** every morning." }, { "c": "jogging", "am": "/ˈdʒɒɡɪŋ/", "n": "chạy bộ cho khoẻ", "tranh": "🏃", "vd": "My father goes **jogging** at six." }], "noi_theo": 4 },
         { "xoa": true, "noi": "Hai việc này thì phải ra ngoài trời. Chữ đầu có sẵn chữ [garden] là khu vườn, nên nhìn là đoán ra ngay.", "tu": [{ "c": "gardening", "am": "/ˈɡɑːdnɪŋ/", "n": "làm vườn", "tranh": "🌱", "vd": "My grandmother loves **gardening**." }, { "c": "horse riding", "am": "/ˈhɔːs raɪdɪŋ/", "n": "cưỡi ngựa", "tranh": "🏇", "vd": "They go **horse riding** at the weekend." }], "noi_theo": 3 },
         { "xoa": true, "noi": "Có bạn lại mê sưu tầm. Chữ đầu là việc sưu tầm, hai chữ sau là thứ mang về cất trong hộp.", "tu": [{ "c": "collect", "am": "/kəˈlekt/", "n": "sưu tầm", "vd": "I **collect** old pictures." }, { "c": "coin", "am": "/kɔɪn/", "n": "đồng xu", "tranh": "🪙", "vd": "This old **coin** is my grandfather's." }, { "c": "insect", "am": "/ˈɪnsekt/", "n": "côn trùng", "tranh": "🐞", "vd": "An **insect** has six legs." }], "noi_theo": 4 },
@@ -35,7 +36,8 @@
       ] },
     { "id": "b", "ten": "Don't, doesn't: gửi thẻ ở bàn trực",
       "giang": [
-        { "noi": "Chào em! Bài trước, khách vào trường phải đeo thẻ. Hôm nay có một khách muốn mượn sân bóng, bác trực bảo: để thẻ ở bàn cho tôi giữ.", "bang": "🧑 khách đeo thẻ 🏷️\n→ gửi ở bàn trực", "dang": "chao" },
+        { "mo": true, "noi": "Muốn nói không thì nhờ ai giúp? Bài Không thích, không làm, phần hai: [don't] và [doesn't].", "dang": "chao" },
+        { "noi": "Bài trước, khách vào trường phải đeo thẻ. Hôm nay có một khách muốn mượn sân bóng, bác trực bảo: để thẻ ở bàn cho tôi giữ.", "bang": "🧑 khách đeo thẻ 🏷️\n→ gửi ở bàn trực" },
         { "noi": "Khách bước vào sân. Theo em, trên cổ khách còn cái thẻ nào không?", "doan": true, "chon": ["Còn thẻ", "Hết thẻ rồi"], "dang": "nghi", "dap": ["Bác trực đang giữ mà em. Một cái thẻ thì không nằm ở hai chỗ được. Em nhớ chuyện này, sắp dùng đến ngay.", "Đúng thế, thẻ ở chỗ bác trực rồi. Em nhớ chuyện này nhé, sắp dùng đến ngay."] },
         { "xoa": true, "noi": "Giờ nghe hai câu này. Câu dưới nói là không chơi. Em để ý xem chữ [s] chạy đi đâu mất.", "nghe": ["He play**s** chess.", "He do**es**n't play chess."], "cho": 5, "dang": "nghi" },
         { "xoa": true, "noi": "Thẻ [s] nhảy sang chữ đứng trước rồi. Chữ ấy chính là bác trực: đứng ra nói không giúp, và giữ luôn cái thẻ.", "hinh": { "loai": "cau", "manh": [["He", "ai"], ["doesn't", "bác trực, giữ thẻ"], ["play", "không còn thẻ"]] } },

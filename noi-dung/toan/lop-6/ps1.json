@@ -9,7 +9,8 @@
       "id": "a",
       "ten": "Nhân hoặc chia cả tử và mẫu",
       "giang": [
-        {"dang": "chao", "noi": "Chào em! Hôm nay mình bắt đầu bằng một chuyện rất thật: chia bánh. Mà chia bánh thì phải để ý, không là thiệt đấy nhé."},
+        { "mo": true, "noi": "Chào em! Hôm nay thầy trò mình học bài đầu tiên của núi này: Phân số bằng nhau. Phần một, nhân hoặc chia cả tử và mẫu.", "dang": "chao" },
+        {"noi": "Mình bắt đầu bằng một chuyện rất thật: chia bánh. Mà chia bánh thì phải để ý, không là thiệt đấy nhé."},
         {"noi": "Có hai cái bánh to như nhau. Bạn Nam cắt bánh làm bốn phần, ăn ba phần. Bạn Hà thì cắt nhỏ hơn, tận tám phần, và ăn sáu phần.", "cot": ["**Nam:** cắt 4, ăn 3", "**Hà:** cắt 8, ăn 6"]},
         {"noi": "Khoan tính vội. Cứ đoán thôi, sai cũng chẳng sao. Theo em, ai được ăn nhiều bánh hơn?", "doan": true, "chon": ["Nam", "Hà", "Bằng nhau"], "dap": ["Ừ, miếng của Nam to hơn thật. Nhưng Hà lại ăn nhiều miếng hơn. Mình kiểm tra xem sao nhé.", "Sáu miếng thì nhiều hơn ba miếng thật. Nhưng miếng của Hà lại bé hơn. Mình kiểm tra xem sao nhé.", "Em đoán hay đấy! Nhưng mới đoán thì Nam với Hà chưa chịu đâu. Mình phải chỉ ra cho hai bạn ấy thấy."]},
         {"xoa": true, "noi": "Thầy đặt hai cái bánh cạnh nhau. Em nhìn phần đã tô màu xem, mỗi bên dài đến đâu?", "hinh": {"loai": "thanh", "ds": [{"tu": 3, "mau": 4, "nhan": "$3/4$"},{"tu": 6, "mau": 8, "nhan": "$6/8$"}]}, "cho": 3},
@@ -46,7 +47,8 @@
       "id": "b",
       "ten": "Rút gọn về phân số tối giản",
       "giang": [
-        {"dang": "chao", "noi": "Em thử đọc to phân số này lên xem nào: bốn mươi tám phần bảy mươi hai. Dài quá, đúng không? Thật ra nó bé xíu thôi, chỉ là đang mặc áo rộng.", "bang": "$48/72$"},
+        { "mo": true, "noi": "Lại gặp em rồi! Mình học tiếp bài Phân số bằng nhau, sang phần hai: rút gọn về phân số tối giản.", "dang": "chao" },
+        {"noi": "Em thử đọc to phân số này lên xem nào: bốn mươi tám phần bảy mươi hai. Dài quá, đúng không? Thật ra nó bé xíu thôi, chỉ là đang mặc áo rộng.", "bang": "$48/72$"},
         {"noi": "Việc của mình hôm nay là cởi bớt áo cho nó: viết lại thật gọn, mà giá trị vẫn y như cũ. Việc ấy gọi là rút gọn.", "bang": "**Rút gọn:** viết gọn hơn, giá trị không đổi"},
         {"xoa": true, "noi": "Tập với số dễ hơn đã nhé. Mười hai phần mười tám. Em nhẩm thử xem, cả hai số này cùng chia hết cho mấy?", "bang": "$12/18$", "cho": 4},
         {"xoa": true, "noi": "Thầy thấy cả hai đều là số chẵn, nên thầy chia cho hai trước. Trên chia hai, dưới cũng chia hai. Vẫn là câu ấy: trên sao, dưới vậy.", "bang": "$12/18 = (12:2)/(18:2) = 6/9$"},

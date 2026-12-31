@@ -4,7 +4,8 @@
     {
       "id": "a", "ten": "Hỏi thêm cho câu rõ hơn",
       "giang": [
-        { "noi": "Hôm nay cô có một câu đúng mà dở. Đủ ai, đủ làm gì, chẳng sai dấu nào, thế mà đọc xong chẳng thấy gì.", "bang": "**Con mèo ngủ.**", "dang": "chao" },
+        { "mo": true, "noi": "Chào em! Tên bài hôm nay là Thêm chi tiết cho câu. Phần một, cô chỉ em hỏi thêm vài điều cho câu rõ hơn.", "dang": "chao" },
+        { "noi": "Cô có một câu đúng mà dở. Đủ ai, đủ làm gì, chẳng sai dấu nào, thế mà đọc xong chẳng thấy gì.", "bang": "**Con mèo ngủ.**" },
         { "noi": "Em nhắm mắt lại, nghĩ tới câu ấy. Con mèo trong đầu em trông thế nào?", "dang": "nghi", "doan": true, "chon": ["Mèo mướp gầy", "Mèo trắng béo", "Mèo tam thể"], "dap": ["Cô thì lại thấy một con mèo đen. Mỗi người thấy một con, tức là câu chưa cho ai thấy con nào cả.", "Bạn ngồi cạnh có khi lại thấy con mèo vàng. Mỗi người một con, tức là câu chưa cho ai thấy con nào cả.", "Nghe là thấy xinh rồi. Nhưng con mèo ấy ở trong đầu em, chứ câu trên bảng có nói đâu."] },
         { "xoa": true, "noi": "Muốn mọi người cùng thấy một con mèo, em chỉ việc hỏi thêm. Con mèo thế nào? Trả lời xong thì ghép ngay vào câu.", "bang": "Con mèo **mướp béo ú** ngủ." },
         { "xoa": true, "noi": "Nó ngủ ở đâu? Ngủ thế nào? Ghép tiếp hai câu trả lời ấy vào, con mèo hiện ra trước mắt luôn.", "bang": "Con mèo mướp béo ú ngủ **khì trên nóc tủ lạnh**." },
@@ -151,7 +152,8 @@
     {
       "id": "b", "ten": "Tả bằng mắt, tai, mũi, tay",
       "giang": [
-        { "noi": "Tan học về, mới tới đầu ngõ, chưa nhìn thấy bếp mà em đã biết tối nay nhà nấu gì. Em biết nhờ đâu?", "bang": "Chưa nhìn thấy mà đã biết!", "dang": "chao", "doan": true, "chon": ["Nhờ cái mũi", "Nhờ cái tai"], "dap": ["Phải rồi, mùi cá kho bay ra tận ngõ cơ mà. Thế mà lúc viết văn tả, nhiều bạn lại quên mất cái mũi.", "Cũng đúng, nghe mỡ xèo xèo là đoán được ngay. Thế mà lúc viết văn tả, nhiều bạn lại quên mất cái tai."] },
+        { "mo": true, "noi": "Mắt, tai, mũi, tay, hôm nay dùng hết em nhé. Bài Thêm chi tiết cho câu, phần hai: tả bằng các giác quan.", "dang": "chao" },
+        { "noi": "Tan học về, mới tới đầu ngõ, chưa nhìn thấy bếp mà em đã biết tối nay nhà nấu gì. Em biết nhờ đâu?", "bang": "Chưa nhìn thấy mà đã biết!", "doan": true, "chon": ["Nhờ cái mũi", "Nhờ cái tai"], "dap": ["Phải rồi, mùi cá kho bay ra tận ngõ cơ mà. Thế mà lúc viết văn tả, nhiều bạn lại quên mất cái mũi.", "Cũng đúng, nghe mỡ xèo xèo là đoán được ngay. Thế mà lúc viết văn tả, nhiều bạn lại quên mất cái tai."] },
         { "xoa": true, "noi": "Em đọc đoạn tả chợ của Minh nhé. Minh dùng mắt, dùng tai hay dùng mũi?", "bang": "Chợ sáng rất đông. Cá bày trên mẹt. Rau xếp thành đống xanh mướt.", "cho": 5 },
         { "xoa": true, "noi": "Toàn là mắt thôi. Đọc cứ như xem ti vi tắt tiếng. Chợ gì mà không có một tiếng rao, chẳng có một mùi nào.", "bang": "Chợ của Minh:\n**mắt** có rồi\ntai? mũi? tay?", "dang": "nghi" },
         { "xoa": true, "noi": "Mình có bốn người thợ: mắt nhìn, tai nghe, mũi ngửi, tay chạm. Tả cái gì thì gọi ít nhất hai người thợ ra làm.", "bang": "**Mắt** thấy gì?\n**Tai** nghe gì?\n**Mũi** ngửi thấy gì?\n**Tay** chạm vào thấy sao?" },

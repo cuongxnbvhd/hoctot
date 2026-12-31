@@ -9,7 +9,8 @@
       "id": "a",
       "ten": "Mẫu có một dấu căn",
       "giang": [
-        { "dang": "chao", "noi": "Ngày xưa thợ mộc không có máy tính cầm tay. Muốn tính một chia căn hai, bác thợ phải đặt phép chia cho một phẩy bốn một bốn. Nghĩ thôi đã thấy mệt!", "bang": "$1/sqrt(2)$, tức là 1 : 1,414…" },
+        { "mo": true, "noi": "Thầy chào em! Tên bài hôm nay là Trục căn thức ở mẫu. Phần một dễ thôi: mẫu chỉ có một dấu căn.", "dang": "chao" },
+        { "noi": "Ngày xưa thợ mộc không có máy tính cầm tay. Muốn tính một chia căn hai, bác thợ phải đặt phép chia cho một phẩy bốn một bốn. Nghĩ thôi đã thấy mệt!", "bang": "$1/sqrt(2)$, tức là 1 : 1,414…" },
         { "noi": "Rồi có người nghĩ ra mẹo hay: nhân cả tử và mẫu với căn hai. Mẫu thành hai, chỉ việc lấy một phẩy bốn một bốn chia đôi, nhẩm cũng ra.", "bang": "$1/sqrt(2) = (1 * sqrt(2))/(sqrt(2) * sqrt(2)) = sqrt(2)/2$, tức là 1,414… : 2" },
         { "xoa": true, "noi": "Nhân cả tử lẫn mẫu với cùng một số khác không thì giá trị không đổi, em biết từ hồi học phân số rồi. Việc dọn dấu căn khỏi mẫu gọi là trục căn thức ở mẫu.", "bang": "**Trục căn thức ở mẫu**: viết lại cho mẫu hết dấu căn" },
         { "dang": "nghi", "noi": "Thử năm chia căn ba nhé. Em nghĩ xem nên nhân tử và mẫu với số nào để dấu căn ở mẫu biến mất?", "bang": "$5/sqrt(3)$", "cho": 5 },
@@ -41,7 +42,8 @@
       "id": "b",
       "ten": "Mẫu là tổng, hiệu có căn",
       "giang": [
-        { "dang": "chao", "noi": "Một chiếc dép trái thì chẳng đi đâu được, phải có chiếc phải đi cùng mới thành đôi. Ở mẫu cũng có những biểu thức lẻ đôi như thế.", "bang": "$2/(sqrt(3) - 1)$" },
+        { "mo": true, "noi": "Bài Trục căn thức ở mẫu, phần hai, khó hơn một chút: mẫu là một tổng hay một hiệu có căn.", "dang": "chao" },
+        { "noi": "Một chiếc dép trái thì chẳng đi đâu được, phải có chiếc phải đi cùng mới thành đôi. Ở mẫu cũng có những biểu thức lẻ đôi như thế.", "bang": "$2/(sqrt(3) - 1)$" },
         { "dang": "nghi", "noi": "Nhân thử với căn ba như bài trước xem sao. Mẫu thành ba trừ căn ba. Em thấy dấu căn đã hết chưa?", "bang": "$(sqrt(3) - 1) * sqrt(3) = 3 - sqrt(3)$", "cho": 4 },
         { "xoa": true, "noi": "Vẫn còn! Phải tìm đúng chiếc dép kia. Em nhớ hằng đẳng thức này không: hiệu nhân tổng thì ra hiệu hai bình phương.", "bang": "$(A - B)(A + B) = A^2 - B^2$" },
         { "noi": "Có bình phương thì dấu căn mất. Vậy căn ba trừ một phải đi đôi với căn ba cộng một. Nhân vào còn ba trừ một, bằng hai.", "bang": "$(sqrt(3) - 1)(sqrt(3) + 1) = (sqrt(3))^2 - 1^2 = 3 - 1 = 2$" },

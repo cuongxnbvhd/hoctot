@@ -3,7 +3,8 @@
   "y": [
     { "id": "a", "ten": "Đọc lệnh đề, chia giờ làm",
       "giang": [
-        { "noi": "Chào em! Nhà có cỗ, Nam ngồi ngay cạnh nồi canh, chén liền bốn bát, no căng bụng. Đúng lúc ấy mẹ bưng đĩa gà rán ra!", "bang": "🥣🥣🥣🥣 … 🍗😭", "dang": "chao" },
+        { "mo": true, "noi": "Chào em! Sắp tới đỉnh rồi, bài này là Làm trọn một đề. Phần một: đọc lệnh đề, chia giờ làm.", "dang": "chao" },
+        { "noi": "Nhà có cỗ, Nam ngồi ngay cạnh nồi canh, chén liền bốn bát, no căng bụng. Đúng lúc ấy mẹ bưng đĩa gà rán ra!", "bang": "🥣🥣🥣🥣 … 🍗😭" },
         { "xoa": true, "noi": "Làm bài kiểm tra cũng như ăn cỗ, phải ngó hết mâm rồi mới gắp. Em xem tình huống này: chỉ còn từng ấy phút, mà còn hai việc chưa làm.", "bang": "Còn **20 phút**\n✏️ Đoạn văn: **2 điểm**\n❓ Một câu chọn từ khó: **0,2 điểm**", "cho": 5, "dang": "nghi" },
         { "noi": "Em làm việc nào trước?", "doan": true, "chon": ["đoạn văn", "câu chọn từ khó"], "dang": "nghi", "dap": ["Đúng rồi, gà rán trước đã! Đoạn văn nhiều điểm gấp mười lần câu kia.", "Khoan, đấy là bát canh đấy! Đoạn văn nhiều điểm gấp mười lần, phải để giờ cho nó trước."] },
         { "xoa": true, "noi": "Vậy phút đầu tiên đừng đặt bút vội. Lật xem đề có mấy phần, phần nào nhiều điểm, rồi ghi giờ ra lề. Đề một tiếng thì chia chừng thế này.", "cot": ["Ngó cả đề\nNghe\nTừ và ngữ pháp\nĐọc hiểu\nViết\nSoát bài", "2 phút\n10 phút, theo băng\n12 phút\n15 phút\n16 phút\n5 phút"] },
@@ -50,7 +51,8 @@
       ] },
     { "id": "b", "ten": "Soát bốn trạm trước khi nộp",
       "giang": [
-        { "noi": "Chào em! Sáng nào ra cửa mẹ cũng soát Nam: mũ, áo, cặp, giày. Hôm mẹ bận, Nam tự đi. Tới lớp cúi xuống mới thấy: một chân giày, một chân dép!", "bang": "🎩 👕 🎒 👟🩴", "dang": "chao" },
+        { "mo": true, "noi": "Làm xong đừng vội nộp em nhé. Bài Làm trọn một đề, phần hai: đi soát đủ bốn trạm.", "dang": "chao" },
+        { "noi": "Sáng nào ra cửa mẹ cũng soát Nam: mũ, áo, cặp, giày. Hôm mẹ bận, Nam tự đi. Tới lớp cúi xuống mới thấy: một chân giày, một chân dép!", "bang": "🎩 👕 🎒 👟🩴" },
         { "xoa": true, "noi": "Bài viết cũng phải soát trước khi ra khỏi cửa. Đoạn này có đúng bốn lỗi, em đọc một lượt xem bắt được mấy lỗi.", "bang": "My sister like music.\nYesterday, she buy guitar.\nIt is beautifull.", "cho": 8, "dang": "nghi" },
         { "noi": "Em bắt được đủ bốn chưa?", "doan": true, "chon": ["đủ cả bốn", "chưa đủ bốn"], "dang": "nghi", "dap": ["Mắt tinh thật! Nhưng bài dài thì đọc một lượt dễ sót lắm, nên mình cứ soát từng thứ một cho chắc.", "Ai đọc một lượt cũng sót thế thôi. Vì vậy mình soát từng thứ một, mỗi lượt chỉ tìm một kiểu lỗi."] },
         { "xoa": true, "noi": "Bốn lỗi ấy nằm ở bốn trạm. Bài nào cũng hay hỏng ở đúng bốn chỗ này, nên mình đi qua từng trạm.", "cot": ["**Đuôi s**\n**Thì**\n**a, an, the**\n**Chính tả**", "My sister like**s** music.\nshe **bought** (đã mua)\n**a** guitar\nbeautifu**l**"] },

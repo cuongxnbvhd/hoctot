@@ -9,11 +9,11 @@
       "id": "a",
       "ten": "Đóng vai, kể lại truyện cổ tích",
       "giang": [
+        { "mo": true, "noi": "Hôm nay em được đóng vai đấy! Bài Kể lại theo cách của em, phần một: đóng vai, kể lại truyện cổ tích.", "dang": "chao" },
         {
           "xoa": true,
           "noi": "Tan trận bóng, thủ môn kể: cả buổi tôi đứng một mình, lạnh run. Tiền đạo kể: tôi chạy đứt cả hơi. Mà hai người đá cùng một trận!",
-          "bang": "**Thủ môn:** “Tôi đứng một mình, lạnh run.”\n**Tiền đạo:** “Tôi chạy đứt cả hơi!”",
-          "dang": "chao"
+          "bang": "**Thủ môn:** “Tôi đứng một mình, lạnh run.”\n**Tiền đạo:** “Tôi chạy đứt cả hơi!”"
         },
         {
           "xoa": true,
@@ -546,11 +546,11 @@
       "id": "b",
       "ten": "Kể chuyện thật về người xưa",
       "giang": [
+        { "mo": true, "noi": "Lần này không phải cổ tích nữa. Bài Kể lại theo cách của em, phần hai: kể chuyện thật về một người xưa.", "dang": "chao" },
         {
           "xoa": true,
           "noi": "Nam kể chuyện Trần Quốc Toản. Nam viết: bị vua cho về, Quốc Toản buồn quá, mở điện thoại ra nhắn tin cho mẹ. Cả lớp cười ầm.",
-          "bang": "Trần Quốc Toản, năm 1282:\n“Mẹ ơi, con buồn quá 😢”",
-          "dang": "chao"
+          "bang": "Trần Quốc Toản, năm 1282:\n“Mẹ ơi, con buồn quá 😢”"
         },
         {
           "xoa": true,

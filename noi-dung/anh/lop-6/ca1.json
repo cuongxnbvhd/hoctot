@@ -3,7 +3,8 @@
   "y": [
     { "id": "a", "ten": "Từ và âm: tả một người bạn",
       "giang": [
-        { "noi": "Chào em! Tuần này cô rủ cả lớp đi dã ngoại, mỗi bạn được mời thêm một người. Em sẽ kể gì về bạn ấy để cô gật đầu?", "bang": "**My friend**\nbạn của em", "dang": "chao" },
+        { "mo": true, "noi": "Chào em! Bài tiếng Anh đầu tiên tên là Em là ai? Phần một, cô dạy từ và âm để tả một người bạn.", "dang": "chao" },
+        { "noi": "Tuần này cô rủ cả lớp đi dã ngoại, mỗi bạn được mời thêm một người. Em sẽ kể gì về bạn ấy để cô gật đầu?", "bang": "**My friend**\nbạn của em" },
         { "xoa": true, "noi": "Muốn kể thì phải có chữ đã. Ba chữ đầu tiên này, chữ nào hợp với bạn em? Em nghe rồi nhẩm theo nhé.", "tu": [{ "c": "kind", "am": "/kaɪnd/", "n": "tốt bụng", "vd": "My grandmother is very **kind**." }, { "c": "funny", "am": "/ˈfʌni/", "n": "vui tính", "tranh": "🤡", "vd": "Nam is a **funny** boy." }, { "c": "friendly", "am": "/ˈfrendli/", "n": "thân thiện", "tranh": "🤗", "vd": "Our new teacher is **friendly**." }], "noi_theo": 4 },
         { "xoa": true, "noi": "Ba chữ nữa, toàn chữ khen người ta học giỏi, làm việc kĩ, biết chờ đợi. Em đọc to lên, đừng ngại.", "tu": [{ "c": "clever", "am": "/ˈklevə/", "n": "thông minh", "tranh": "🧠", "vd": "My dog is **clever**." }, { "c": "careful", "am": "/ˈkeəfl/", "n": "cẩn thận", "vd": "Please be **careful** with the box." }, { "c": "patient", "am": "/ˈpeɪʃnt/", "n": "kiên nhẫn", "vd": "A good teacher is **patient**." }], "noi_theo": 4 },
         { "xoa": true, "noi": "Hai chữ này tả hai bạn rất khác nhau. Một bạn chạy nhảy cả ngày, một bạn cứ đứng nép sau cánh cửa.", "tu": [{ "c": "active", "am": "/ˈæktɪv/", "n": "năng động", "tranh": "🤸", "vd": "Minh is **active**. He likes sports." }, { "c": "shy", "am": "/ʃaɪ/", "n": "nhút nhát", "tranh": "🙈", "vd": "The little girl is **shy**." }], "noi_theo": 3 },
@@ -35,7 +36,8 @@
       ] },
     { "id": "b", "ten": "I am, you are, he is",
       "giang": [
-        { "noi": "Chào em! Minh muốn nhắn cho bạn người Anh là mình mệt. Bạn ấy tra từng chữ một, rồi gửi đi đúng hai chữ này.", "bang": "mình → **I**\nmệt → **tired**\nMinh gửi: **I tired**", "dang": "chao" },
+        { "mo": true, "noi": "Ai đi với chữ nào em nhỉ? Bài Em là ai, phần hai: học [I am], [you are], [he is].", "dang": "chao" },
+        { "noi": "Minh muốn nhắn cho bạn người Anh là mình mệt. Bạn ấy tra từng chữ một, rồi gửi đi đúng hai chữ này.", "bang": "mình → **I**\nmệt → **tired**\nMinh gửi: **I tired**" },
         { "noi": "Bạn kia đọc xong cứ ngẩn ra. Theo em, câu của Minh làm sao?", "doan": true, "chon": ["Thừa một chữ", "Hụt một chữ"], "dang": "nghi", "dap": ["Có hai chữ thôi mà em, bớt nữa thì còn gì để nói. Mình nghe câu đúng xem sao nhé.", "Em cũng thấy hẫng một nhịp đúng không? Mình nghe câu đúng xem hụt mất chữ nào."] },
         { "xoa": true, "noi": "Đây là câu người Anh vẫn nói. Em để ý chỗ giữa nhé.", "nghe": ["I **am** tired."], "cho": 3, "dang": "nghi" },
         { "noi": "Tiếng Việt nói mình mệt là đủ. Tiếng Anh thì ở giữa phải có một chữ đứng làm cầu. Thiếu cầu, câu gãy làm đôi.", "bang": "~~I tired.~~" },
@@ -82,7 +84,8 @@
       ] },
     { "id": "c", "ten": "Nói không và hỏi: đảo lên",
       "giang": [
-        { "noi": "Chào em! Mình chơi đoán bạn nhé. Cô nghĩ tới một bạn trong lớp. Em được hỏi thoải mái, còn cô chỉ đáp có hoặc không.", "bang": "🙋 **Ai đây nhỉ?**", "dang": "chao" },
+        { "mo": true, "noi": "Mình học nốt bài Em là ai nhé. Phần ba: nói không, và muốn hỏi thì chỉ việc đảo lên.", "dang": "chao" },
+        { "noi": "Mình chơi đoán bạn nhé. Cô nghĩ tới một bạn trong lớp. Em được hỏi thoải mái, còn cô chỉ đáp có hoặc không.", "bang": "🙋 **Ai đây nhỉ?**" },
         { "xoa": true, "noi": "Muốn chơi thì phải biết nói không đã. Em nghe hai câu này, câu dưới mọc thêm chữ gì?", "nghe": ["She is shy.", "She is **not** shy."], "cho": 4, "dang": "nghi" },
         { "noi": "Thêm đúng một chữ [not], đứng ngay sau nhà Be. Thế là thành câu nói không.", "bang": "am, is, are + **not**" },
         { "xoa": true, "noi": "Nói nhanh thì dính lại. Riêng câu của [I] thì dính ở đằng trước. Em nghe rồi nói theo nhé.", "nghe": ["She **isn't** shy.", "They **aren't** tired.", "I**'m not** tired."], "noi_theo": 5 },

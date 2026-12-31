@@ -9,11 +9,11 @@
       "id": "a",
       "ten": "Chọn một chuyện nhỏ của mình",
       "giang": [
+        { "mo": true, "noi": "Chào em! Hôm nay học bài Kể một trải nghiệm. Khỏi cần chuyện to tát, em chọn một chuyện nhỏ của mình thôi.", "dang": "chao" },
         {
           "xoa": true,
           "noi": "Đề bảo: kể lại một trải nghiệm của em. Nam cắn bút nửa tiếng, rồi kêu lên: em có gặp cướp biển bao giờ đâu mà kể!",
-          "bang": "Đề: Kể lại một **trải nghiệm** của em.\nNam: “Em chẳng có cái nào cả!”",
-          "dang": "chao"
+          "bang": "Đề: Kể lại một **trải nghiệm** của em.\nNam: “Em chẳng có cái nào cả!”"
         },
         {
           "xoa": true,
@@ -484,11 +484,11 @@
       "id": "b",
       "ten": "Tới chỗ rẽ thì quay chậm",
       "giang": [
+        { "mo": true, "noi": "Chỗ nào nên kể nhanh, chỗ nào nên kể chậm? Bài Kể một trải nghiệm, phần hai: tới chỗ rẽ thì quay chậm.", "dang": "chao" },
         {
           "xoa": true,
           "noi": "Xem bóng đá, cả trận chỉ chiếu một lần. Riêng bàn thắng thì ti vi chiếu lại, mà còn chiếu thật chậm, từng bước chân một.",
-          "bang": "**VÀOOO!**\n(xem lại, quay chậm)",
-          "dang": "chao"
+          "bang": "**VÀOOO!**\n(xem lại, quay chậm)"
         },
         {
           "xoa": true,
@@ -1077,11 +1077,11 @@
       "id": "c",
       "ten": "Chuyến đi: đừng kể như giờ tàu",
       "giang": [
+        { "mo": true, "noi": "Phần ba của bài Kể một trải nghiệm đây em: kể một chuyến đi, mà đừng đọc như loa báo giờ tàu.", "dang": "chao" },
         {
           "xoa": true,
           "noi": "Loa ở ga tàu đọc thế này: sáu giờ khởi hành, tám giờ tới ga, mười hai giờ dừng ăn trưa. Nghe xong, em có muốn đi chơi không?",
-          "bang": "**6 giờ** khởi hành.\n**8 giờ** tới ga.\n**12 giờ** dừng ăn trưa.",
-          "dang": "chao"
+          "bang": "**6 giờ** khởi hành.\n**8 giờ** tới ga.\n**12 giờ** dừng ăn trưa."
         },
         {
           "xoa": true,

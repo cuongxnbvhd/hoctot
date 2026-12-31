@@ -4,7 +4,8 @@
     {
       "id": "a", "ten": "Đọc đề: khoanh đúng một việc",
       "giang": [
-        {"xoa":true,"noi":"Mẹ nhắn: con cọ hộ mẹ cái nồi cháy. Nam lau bếp, xếp bát, quét nhà, bóng loáng. Mẹ về, cái nồi vẫn đen sì trong chậu.","bang":"“Con cọ hộ mẹ **cái nồi cháy**.”\nbếp ✓  bát ✓  nhà ✓\nnồi ✗","dang":"chao"},
+        { "mo": true, "noi": "Hôm nay cô trò mình học bài Bàn một chuyện đời sống. Phần một: đọc đề, khoanh đúng một việc.", "dang": "chao" },
+        {"xoa":true,"noi":"Mẹ nhắn: con cọ hộ mẹ cái nồi cháy. Nam lau bếp, xếp bát, quét nhà, bóng loáng. Mẹ về, cái nồi vẫn đen sì trong chậu.","bang":"“Con cọ hộ mẹ **cái nồi cháy**.”\nbếp ✓  bát ✓  nhà ✓\nnồi ✗"},
         {"xoa":true,"noi":"Nam làm được bao nhiêu việc, trừ đúng việc được nhờ. Viết đoạn văn về đời sống mà lạc đề cũng tiếc y như thế.","bang":"Viết hay + **lạc đề**\n→ mất gần hết điểm nội dung"},
         {"xoa":true,"noi":"Trước khi viết, em khoanh hai chỗ trong đề. Chỗ thứ nhất: chuyện gì. Chỗ thứ hai: đề hỏi gì về chuyện ấy.","bang":"Khoanh **1**: chuyện gì?\nKhoanh **2**: hỏi gì về chuyện ấy?"},
         {"xoa":true,"noi":"Cô khoanh thử một đề. Chuyện gì đây? Lời xin lỗi, mà phải là trong gia đình. Hỏi gì? Hỏi ý nghĩa.","bang":"“Viết đoạn văn khoảng 200 chữ về __ý nghĩa__ của __lời xin lỗi trong gia đình__.”"},
@@ -60,7 +61,8 @@
     {
       "id": "b", "ten": "Đoạn có bằng chứng, có đáp lại",
       "giang": [
-        {"xoa":true,"noi":"Nam rủ cả tổ góp tiền mua quả bóng. Mới nói được một câu, Hùng hỏi: mua về ai giữ? Hỏng thì ai đền? Nam đứng hình.","bang":"– Góp tiền mua bóng đi!\n– Ai giữ? Hỏng thì **ai đền**?","dang":"chao"},
+        { "mo": true, "noi": "Nói suông thì ai tin? Bài Bàn một chuyện đời sống, phần hai: viết đoạn có bằng chứng, có đáp lại.", "dang": "chao" },
+        {"xoa":true,"noi":"Nam rủ cả tổ góp tiền mua quả bóng. Mới nói được một câu, Hùng hỏi: mua về ai giữ? Hỏng thì ai đền? Nam đứng hình.","bang":"– Góp tiền mua bóng đi!\n– Ai giữ? Hỏng thì **ai đền**?"},
         {"xoa":true,"noi":"Hôm sau Nam nghĩ sẵn: bóng để ở tủ lớp, mỗi tuần một bạn giữ. Vừa nói ra là cả tổ góp ngay. Nam đã lo trước điều người khác sẽ hỏi.","bang":"Nam lo trước câu hỏi của Hùng\n→ cả tổ **góp ngay**"},
         {"xoa":true,"noi":"Đoạn văn cũng thế. Em có Ý, Lí, Ví, Kết rồi. Thêm một chỗ nữa, em học từ lớp bảy: Khác và Đáp.","bang":"Ý\nLí 1 – Ví 1\nLí 2 – Ví 2\n**Khác – Đáp**\nKết"},
         {"xoa":true,"noi":"Đoạn hai trăm chữ thì Khác, Đáp chỉ cần hai câu ngắn. Không có vẫn được điểm, nhưng có thì đoạn chắc hẳn lên. Sang bài văn dài, sách bắt buộc phải có.","bang":"đoạn 200 chữ: **2 câu ngắn** là đủ\nbài dài: **bắt buộc**"},

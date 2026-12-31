@@ -9,7 +9,8 @@
       "id": "a",
       "ten": "Nhận mặt ba số a, b, c",
       "giang": [
-        { "dang": "chao", "noi": "Chào em! Bức ảnh rộng mười, dài mười lăm xăng-ti-mét. Hà dán nó lên tấm bìa, chừa viền đều bốn phía. Cả tấm bìa rộng ba trăm xăng-ti-mét vuông. Viền rộng mấy?", "bang": "Ảnh: 10 cm và 15 cm\nCả tấm bìa: 300 cm²\nViền rộng $x$ cm", "cho": 4 },
+        { "mo": true, "noi": "Chào em! Tên bài hôm nay là Phương trình bậc hai dễ. Phần một: nhận mặt ba số a, b, c.", "dang": "chao" },
+        { "noi": "Bức ảnh rộng mười, dài mười lăm xăng-ti-mét. Hà dán nó lên tấm bìa, chừa viền đều bốn phía. Cả tấm bìa rộng ba trăm xăng-ti-mét vuông. Viền rộng mấy?", "bang": "Ảnh: 10 cm và 15 cm\nCả tấm bìa: 300 cm²\nViền rộng $x$ cm", "cho": 4 },
         { "xoa": true, "noi": "Viền có ở cả hai bên, nên chiều rộng tăng hai x, chiều dài cũng tăng hai x. Nhân lại phải được ba trăm.", "bang": "Rộng: $10 + 2x$, dài: $15 + 2x$\n$~(10 + 2x)(15 + 2x) = 300$" },
         { "xoa": true, "noi": "Nhân ra, chuyển hết sang một vế, chia cho hai cho gọn. Trong phương trình có x bình phương, khác hẳn những bài trước.", "bang": "$~150 + 50x + 4x^2 = 300$\n$~4x^2 + 50x - 150 = 0$\n$~2x^2 + 25x - 75 = 0$" },
         { "xoa": true, "noi": "Đó là phương trình bậc hai một ẩn. Dạng chung là a x bình phương, cộng b x, cộng c, bằng không. Số a phải khác không.", "bang": "$~ax^2 + bx + c = 0$, với $~a != 0$" },
@@ -42,7 +43,8 @@
       "id": "b",
       "ten": "Vắng b hoặc vắng c thì dễ",
       "giang": [
-        { "dang": "chao", "noi": "Chào em! Hà dán ba miếng dán hình vuông bằng nhau, phủ vừa kín một ô có diện tích bảy mươi lăm xăng-ti-mét vuông. Mỗi miếng có cạnh dài bao nhiêu?", "bang": "3 miếng vuông cạnh $x$ cm\nTổng diện tích 75 cm²", "cho": 4 },
+        { "mo": true, "noi": "Có những phương trình trông thiếu mà lại dễ. Bài Phương trình bậc hai dễ, phần hai: vắng b, hoặc vắng c.", "dang": "chao" },
+        { "noi": "Hà dán ba miếng dán hình vuông bằng nhau, phủ vừa kín một ô có diện tích bảy mươi lăm xăng-ti-mét vuông. Mỗi miếng có cạnh dài bao nhiêu?", "bang": "3 miếng vuông cạnh $x$ cm\nTổng diện tích 75 cm²", "cho": 4 },
         { "xoa": true, "noi": "Ba x bình phương trừ bảy mươi lăm bằng không. Chuyển vế, chia ba, x bình phương bằng hai mươi lăm. Cạnh thì phải dương, nên x bằng năm.", "bang": "$~3x^2 - 75 = 0$\n$~3x^2 = 75 => x^2 = 25$\n$~x = 5$ (nhận) hoặc $~x = -5$ (loại)" },
         { "xoa": true, "noi": "Đó là kiểu vắng b. Cách làm: để x bình phương đứng một mình, rồi lấy cả hai số đối nhau. Có dấu căn cũng chẳng sao.", "bang": "$~2x^2 - 24 = 0 => x^2 = 12$\n$~x = sqrt(12) = 2sqrt(3)$\nhoặc $~x = -2sqrt(3)$" },
         { "xoa": true, "noi": "Còn khi x bình phương bằng một số âm thì dừng lại ngay. Không số nào bình phương ra số âm cả, nên phương trình vô nghiệm.", "bang": "$~2x^2 + 8 = 0 => x^2 = -4$\nPhương trình **vô nghiệm**" },
@@ -76,7 +78,8 @@
       "id": "c",
       "ten": "Ghép cho đủ hình vuông",
       "giang": [
-        { "dang": "chao", "noi": "Chào em! Hà có một miếng bìa vuông cạnh x, và một dải bìa dài x, rộng sáu. Bạn muốn ghép thành một hình vuông to hơn. Em nghĩ nên cắt dải bìa thế nào?", "bang": "Miếng vuông: $x^2$\nDải bìa: $6x$", "cho": 5 },
+        { "mo": true, "noi": "Mình học nốt bài Phương trình bậc hai dễ, em nhé. Phần ba: ghép thêm cho đủ một hình vuông.", "dang": "chao" },
+        { "noi": "Hà có một miếng bìa vuông cạnh x, và một dải bìa dài x, rộng sáu. Bạn muốn ghép thành một hình vuông to hơn. Em nghĩ nên cắt dải bìa thế nào?", "bang": "Miếng vuông: $x^2$\nDải bìa: $6x$", "cho": 5 },
         { "xoa": true, "noi": "Cắt đôi! Mỗi nửa rộng ba, dán vào hai cạnh của miếng vuông. Gần thành hình vuông rồi, chỉ hụt một góc nhỏ.", "hinh": { "loai": "phang", "phac": true, "cao": 190, "diem": { "a": "0 0", "b": "4 0", "c": "4 4", "d": "0 4", "e": "6 0", "f": "6 4", "g": "4 6", "h": "0 6", "k": "6 6" }, "doan": "abcda befc dcghd", "dut": "gkf", "to": ["abcd"], "do": { "ab": "x", "be": "3", "ad": "x", "dh": "3", "gk": "3", "kf": "3" } } },
         { "xoa": true, "noi": "Góc hụt là ô vuông cạnh ba, diện tích chín. Thêm chín vào là đủ hình vuông cạnh x cộng ba. Đấy chính là chiêu thêm cho đủ bình phương.", "bang": "$x^2 + 6x + 9 = (x + 3)^2$\nLấy một nửa của 6 là 3, rồi bình phương" },
         { "xoa": true, "noi": "Dùng chiêu ấy để giải phương trình nhé. Chuyển số đứng riêng sang phải, rồi thêm chín vào cả hai vế.", "bang": "$~x^2 + 6x - 16 = 0$\n$~x^2 + 6x = 16$\n$~x^2 + 6x + 9 = 16 + 9$\n$~(x + 3)^2 = 25$" },

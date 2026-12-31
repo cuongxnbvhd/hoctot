@@ -4,7 +4,8 @@
     {
       "id": "a", "ten": "Tìm câu chủ đề",
       "giang": [
-        { "noi": "Có khi nào em kể xong một hồi mà mẹ hỏi: tóm lại là sao hả con? Mẹ hỏi thế là vì bài nói của em thiếu mất một câu.", "bang": "**\"Tóm lại là sao hả con?\"**", "dang": "chao" },
+        { "mo": true, "noi": "Chào em! Bài học hôm nay là Câu chủ đề của đoạn. Đọc một đoạn, mình đi tìm câu quan trọng nhất.", "dang": "chao" },
+        { "noi": "Có khi nào em kể xong một hồi mà mẹ hỏi: tóm lại là sao hả con? Mẹ hỏi thế là vì bài nói của em thiếu mất một câu.", "bang": "**\"Tóm lại là sao hả con?\"**" },
         { "xoa": true, "noi": "Đoạn này cũng thiếu câu ấy. Theo em, người viết muốn nói bà là người thế nào?", "hinh": { "loai": "vo", "dong": ["Bà dậy từ bốn giờ nấu nước.", "Sáng, bà ra vườn tưới rau.", "Trưa, bà ngồi vá áo.", "Tối, bà còn gói bánh cho kịp chợ."] }, "dang": "nghi", "doan": true, "chon": ["Bà rất chăm chỉ", "Bà hay thương người"], "dap": ["Cô cũng nghĩ thế. Bốn câu, câu nào cũng thấy bà luôn tay luôn chân.", "Chắc là bà cũng thương người lắm. Nhưng bốn câu này toàn kể việc bà làm, từ sáng tới tối không nghỉ."] },
         { "xoa": true, "noi": "Đừng bắt người đọc phải đoán. Cô viết hẳn điều ấy thành một câu, đặt lên đầu đoạn. Đọc phát hiểu ngay.", "hinh": { "loai": "vo", "dong": ["Bà em chăm chỉ suốt ngày.", "Bà dậy từ bốn giờ nấu nước.", "Sáng, bà ra vườn tưới rau.", "Tối, bà còn gói bánh cho kịp chợ."], "sang": [0] } },
         { "xoa": true, "noi": "Câu ấy tên là câu chủ đề. Nó nói ý chính của cả đoạn. Mấy câu còn lại là câu kể, làm cho ý chính rõ ra.", "bang": "**Câu chủ đề:** nói ý chính của cả đoạn\n**Câu kể:** làm cho ý chính rõ ra" },
@@ -148,7 +149,8 @@
     {
       "id": "b", "ten": "Diễn dịch và quy nạp",
       "giang": [
-        { "noi": "Có tin vui, em hay khoe kiểu nào: nói luôn cho cả nhà biết, hay kể một hồi rồi mới chịu nói?", "bang": "Khoe luôn, hay để dành tới cuối?", "dang": "chao", "doan": true, "chon": ["Nói luôn", "Kể một hồi rồi mới nói"], "dap": ["Thẳng thắn đấy, ai cũng biết ngay để mà mừng. Đoạn văn cũng có một kiểu y như thế.", "Thích làm người ta hồi hộp đây mà. Đoạn văn cũng có một kiểu y như thế."] },
+        { "mo": true, "noi": "Học tiếp bài Câu chủ đề của đoạn em nhé. Phần hai có hai kiểu đoạn: diễn dịch và quy nạp.", "dang": "chao" },
+        { "noi": "Có tin vui, em hay khoe kiểu nào: nói luôn cho cả nhà biết, hay kể một hồi rồi mới chịu nói?", "bang": "Khoe luôn, hay để dành tới cuối?", "doan": true, "chon": ["Nói luôn", "Kể một hồi rồi mới nói"], "dap": ["Thẳng thắn đấy, ai cũng biết ngay để mà mừng. Đoạn văn cũng có một kiểu y như thế.", "Thích làm người ta hồi hộp đây mà. Đoạn văn cũng có một kiểu y như thế."] },
         { "xoa": true, "noi": "Kiểu thứ nhất: nói luôn ý chính ở câu đầu, rồi mới kể ra cho rõ. Kiểu này tên là diễn dịch.", "hinh": { "loai": "vo", "nhan": ["Chủ đề", "Kể", "Kể", "Kể"], "dong": ["Bà em chăm chỉ suốt ngày.", "Trời chưa sáng, bà đã dậy nấu nước.", "Tưới xong luống rau, bà mới ăn sáng.", "Tối, bà còn ngồi đan rổ."], "sang": [0] } },
         { "xoa": true, "noi": "Kiểu thứ hai: kể trước đã, tới câu cuối mới chốt ý chính. Kiểu này tên là quy nạp.", "hinh": { "loai": "vo", "nhan": ["Kể", "Kể", "Kể", "Chủ đề"], "dong": ["Trời chưa sáng, bà đã dậy nấu nước.", "Tưới xong luống rau, bà mới ăn sáng.", "Tối, bà còn ngồi đan rổ.", "Cả ngày, chẳng mấy khi em thấy bà ngơi tay."], "sang": [3] } },
         { "xoa": true, "noi": "Hai cái tên nghe lạ tai, nhưng em chỉ cần nhìn chỗ cái ô. Ô ở đầu là diễn dịch. Ô ở cuối là quy nạp.", "cot": ["**Diễn dịch**\nô ở **đầu** đoạn", "**Quy nạp**\nô ở **cuối** đoạn"], "cho": 4 },

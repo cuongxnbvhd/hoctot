@@ -9,7 +9,8 @@
       "id": "a",
       "ten": "Hai con xúc xắc",
       "giang": [
-        { "dang": "chao", "noi": "Chào em! Chơi cờ tỉ phú, mỗi lượt gieo hai con xúc xắc rồi cộng số chấm. Em cần đúng bảy bước để tới ô quà. Hay là mình cần mười hai bước thì dễ hơn?", "bang": "Gieo hai xúc xắc cân đối, cộng số chấm\nTổng bằng 7 hay tổng bằng 12 dễ ra hơn?" },
+        { "mo": true, "noi": "Chào em nhé! Bài hôm nay có tên Phép thử có hai bước. Phần một: gieo hai con xúc xắc.", "dang": "chao" },
+        { "noi": "Chơi cờ tỉ phú, mỗi lượt gieo hai con xúc xắc rồi cộng số chấm. Em cần đúng bảy bước để tới ô quà. Hay là mình cần mười hai bước thì dễ hơn?", "bang": "Gieo hai xúc xắc cân đối, cộng số chấm\nTổng bằng 7 hay tổng bằng 12 dễ ra hơn?" },
         { "noi": "Em đoán đi, tổng nào dễ ra hơn?", "doan": true, "chon": ["Tổng bằng 7", "Tổng bằng 12", "Như nhau"], "dap": ["Nghe như dân chơi cờ lâu năm! Mình kiểm lại nhé.", "Mười hai nghe oai thật. Kẻ bảng ra xem nó có dễ không.", "Nhiều bạn cũng nghĩ thế. Mình kẻ bảng xem sao."] },
         { "xoa": true, "noi": "Mỗi con có sáu mặt, nên bảng có sáu hàng, sáu cột. Hàng là con thứ nhất, cột là con thứ hai. Trong ô, thầy ghi luôn tổng.", "hinh": { "loai": "haichieu", "doc": ["1", "2", "3", "4", "5", "6"], "ngang": ["1", "2", "3", "4", "5", "6"], "chu": ["Con 1", "Con 2"], "o": "a + b", "cao": 240 } },
         { "xoa": true, "noi": "Sáu nhân sáu là ba mươi sáu kết quả. Xúc xắc cân đối nên ba mươi sáu ô này đồng khả năng.", "bang": "$~n(Omega) = 6 * 6 = 36$\nCác kết quả **đồng khả năng**" },
@@ -46,7 +47,8 @@
       "id": "b",
       "ten": "Vẽ cây để đếm cho đủ",
       "giang": [
-        { "dang": "chao", "noi": "Chào em! Khu phố mở hội thi cho các nhà có đúng hai con. Người ta chọn ngẫu nhiên một nhà. Nhà ấy có đủ cả trai lẫn gái không nhỉ?", "bang": "Chọn một nhà có **hai con**\nE: \"Có cả con trai và con gái\"" },
+        { "mo": true, "noi": "Vẽ cây trong giờ Toán, nghe lạ không em? Bài Phép thử có hai bước, phần hai: vẽ cây để đếm cho đủ.", "dang": "chao" },
+        { "noi": "Khu phố mở hội thi cho các nhà có đúng hai con. Người ta chọn ngẫu nhiên một nhà. Nhà ấy có đủ cả trai lẫn gái không nhỉ?", "bang": "Chọn một nhà có **hai con**\nE: \"Có cả con trai và con gái\"" },
         { "noi": "Coi như sinh con trai và sinh con gái đồng khả năng. Em đoán xác suất ấy là bao nhiêu?", "doan": true, "chon": ["$1/3$", "$1/2$"], "dap": ["Nhiều người lớn cũng trả lời y như em. Mình vẽ cây ra xem.", "Em có lí do chưa? Vẽ cây ra cho chắc nhé."] },
         { "xoa": true, "noi": "Con đầu là trai hoặc gái. Từ mỗi nhánh ấy, con thứ hai lại là trai hoặc gái. Thầy ghi tê là trai, giê là gái.", "hinh": { "loai": "cay", "chu": ["Con đầu", "Con thứ hai"], "nhanh": [["T", ["T", "G"]], ["G", ["T", "G"]]], "cao": 185 } },
         { "xoa": true, "noi": "Bốn đường đi, bốn kết quả, đồng khả năng.", "bang": "T là trai, G là gái\n$~Omega = tap((T, T); (T, G); (G, T); (G, G))$\n$~n(Omega) = 4$" },
@@ -79,7 +81,8 @@
       "id": "c",
       "ten": "Trả lại hay không trả lại?",
       "giang": [
-        { "dang": "chao", "noi": "Chào em! Cô bỏ bốn phiếu tên vào hộp, rút hai lần để chọn người trực nhật. Phiếu đầu lau bảng, phiếu sau quét lớp. Hồi hộp quá, đừng trúng tên mình!", "bang": "Phiếu: An, Bình, Chi, Dũng\nPhiếu đầu lau bảng, phiếu sau quét lớp" },
+        { "mo": true, "noi": "Học nốt bài Phép thử có hai bước nào em. Phần ba: rút xong, có trả lại hay không?", "dang": "chao" },
+        { "noi": "Cô bỏ bốn phiếu tên vào hộp, rút hai lần để chọn người trực nhật. Phiếu đầu lau bảng, phiếu sau quét lớp. Hồi hộp quá, đừng trúng tên mình!", "bang": "Phiếu: An, Bình, Chi, Dũng\nPhiếu đầu lau bảng, phiếu sau quét lớp" },
         { "noi": "Rút phiếu đầu xong, theo em cô nên trả lại hộp, hay để hẳn ra ngoài?", "doan": true, "chon": ["Trả lại hộp", "Để ra ngoài"], "dap": ["Trả lại thì có bạn có thể bị trúng cả hai việc đấy. Xem thử nhé.", "Để ra ngoài thì chắc chắn được hai bạn khác nhau. Mình so hai cách nhé."] },
         { "xoa": true, "noi": "Nếu trả lại hộp, lần hai vẫn đủ bốn phiếu. Bốn hàng, bốn cột, mười sáu kết quả, có cả ô An rồi lại An.", "hinh": { "loai": "haichieu", "doc": ["An", "Bình", "Chi", "Dũng"], "ngang": ["An", "Bình", "Chi", "Dũng"], "chu": ["Lần 1", "Lần 2"], "cao": 175 }, "bang": "Có trả lại: $4 * 4 = 16$ kết quả" },
         { "xoa": true, "noi": "Nếu để ra ngoài, lần hai chỉ còn ba phiếu. Bốn ô trên đường chéo không thể xảy ra, gạch đi, còn mười hai.", "hinh": { "loai": "haichieu", "doc": ["An", "Bình", "Chi", "Dũng"], "ngang": ["An", "Bình", "Chi", "Dũng"], "chu": ["Lần 1", "Lần 2"], "bo": ["1 1", "2 2", "3 3", "4 4"], "cao": 175 }, "bang": "Không trả lại: $4 * 3 = 12$ kết quả" },

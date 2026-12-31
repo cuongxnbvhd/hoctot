@@ -4,7 +4,8 @@
     {
       "id": "a", "ten": "Mở bài gọi đúng vấn đề",
       "giang": [
-        {"xoa":true,"noi":"Cả đội đang xỏ giày. Đội trưởng chạy tới, kể trời đẹp, kể sáng nay ăn gì, kể con mèo nhà bên. Kể xong mới nhớ ra: à quên, đổi sân rồi! Thì sân bên kia đã thổi còi.","bang":"– Trời đẹp quá…\n– Con mèo nhà bên…\n– À quên, **đổi sân** rồi!","dang":"chao"},
+        { "mo": true, "noi": "Cô chào em! Tên bài hôm nay là Nêu vấn đề, giải thích. Phần một: mở bài phải gọi đúng vấn đề.", "dang": "chao" },
+        {"xoa":true,"noi":"Cả đội đang xỏ giày. Đội trưởng chạy tới, kể trời đẹp, kể sáng nay ăn gì, kể con mèo nhà bên. Kể xong mới nhớ ra: à quên, đổi sân rồi! Thì sân bên kia đã thổi còi.","bang":"– Trời đẹp quá…\n– Con mèo nhà bên…\n– À quên, **đổi sân** rồi!"},
         {"xoa":true,"noi":"Điều cả đội cần nghe nhất lại nói sau cùng. Mở bài cũng thế: người đọc cần biết ngay một điều, bài này bàn chuyện gì.","bang":"Mở bài:\nđọc xong phải biết **bàn chuyện gì**"},
         {"xoa":true,"noi":"Khung mở bài em có sẵn rồi: Gọi, Đề, Ý. Gọi là một chuyện nhỏ. Đề là vấn đề đề giao. Ý là điều mình nghĩ.","bang":"**Gọi**: một chuyện nhỏ\n**Đề**: vấn đề đề giao\n**Ý**: điều mình nghĩ"},
         {"xoa":true,"noi":"Lên lớp chín, chỗ Ý có việc mới: nói vì sao chuyện này phải bàn. Sách gọi là nêu sự cần thiết phải bàn về vấn đề.","bang":"**Ý** của lớp 9:\nvì sao **phải bàn** chuyện này?"},
@@ -60,7 +61,8 @@
     {
       "id": "b", "ten": "Giải thích cho rõ vấn đề",
       "giang": [
-        {"xoa":true,"noi":"Giữa hành lang có tấm biển viết đúng hai chữ: cẩn thận. Bạn thì nhìn xuống chân, bạn thì ngó lên trần, bạn thì đứng im luôn.","bang":"**CẨN THẬN!**\n… cẩn thận **cái gì**?","dang":"chao"},
+        { "mo": true, "noi": "Học tiếp bài Nêu vấn đề, giải thích nào em. Phần hai: giải thích sao cho ai đọc cũng rõ.", "dang": "chao" },
+        {"xoa":true,"noi":"Giữa hành lang có tấm biển viết đúng hai chữ: cẩn thận. Bạn thì nhìn xuống chân, bạn thì ngó lên trần, bạn thì đứng im luôn.","bang":"**CẨN THẬN!**\n… cẩn thận **cái gì**?"},
         {"xoa":true,"noi":"Hoá ra sàn vừa lau, còn trơn. Thêm hai chữ sàn trơn là ai cũng hiểu. Đoạn giải thích trong bài văn làm đúng việc ấy.","bang":"**CẨN THẬN: SÀN TRƠN**"},
         {"xoa":true,"noi":"Mở bài xong, em giải thích ngay. Người đọc với em phải cùng hiểu vấn đề như nhau thì mới bàn tiếp được.","bang":"Mở bài → **Giải thích** → bàn tiếp\nchừng **40 đến 60 chữ**"},
         {"xoa":true,"noi":"Đoạn này chỉ trả lời hai câu hỏi. Một: vấn đề ấy là gì? Hai: rõ thêm, gồm những việc nào, dễ nhầm với chuyện gì?","bang":"1. **Là gì?** nói bằng lời dễ\n2. **Rõ thêm**: gồm việc nào, dễ nhầm với gì?"},

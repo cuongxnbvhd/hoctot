@@ -4,7 +4,8 @@
     {
       "id": "a", "ten": "Từ tượng hình, từ tượng thanh",
       "giang": [
-        { "noi": "Em mở truyện tranh ra, trang nào cũng có mấy chữ to đùng. Thử xoá hết đi xem, đánh nhau mà cứ im như tờ.", "bang": "**RẦM! BỤP! VÈO!**", "dang": "chao" },
+        { "mo": true, "noi": "Hôm nay cô trò mình học bài Những loại từ hay hỏi. Phần một: từ tượng hình, từ tượng thanh.", "dang": "chao" },
+        { "noi": "Em mở truyện tranh ra, trang nào cũng có mấy chữ to đùng. Thử xoá hết đi xem, đánh nhau mà cứ im như tờ.", "bang": "**RẦM! BỤP! VÈO!**" },
         { "noi": "Mấy chữ ấy để làm gì nhỉ?", "dang": "nghi", "doan": true, "chon": ["Để mình nghe thấy tiếng", "Để kín trang giấy"], "dap": ["Đúng rồi. Giấy thì câm, chữ rầm làm cho nó kêu lên.", "Kín giấy thì vẽ thêm mây cũng được. Mấy chữ ấy để mình đọc mà như nghe thấy tiếng đấy em."] },
         { "xoa": true, "noi": "Từ bắt chước tiếng của người, của vật, gọi là từ tượng thanh. Thanh là tiếng.", "bang": "**Từ tượng thanh**\nthanh: tiếng\nrì rào, khúc khích, lộp độp" },
         { "xoa": true, "noi": "Còn từ gợi ra dáng vẻ, hình thù, kiểu đi đứng, gọi là từ tượng hình. Hình là dáng.", "bang": "**Từ tượng hình**\nhình: dáng vẻ\nlom khom, gập ghềnh, tròn xoe" },
@@ -179,7 +180,8 @@
     {
       "id": "b", "ten": "Số từ, phó từ, trợ từ, thán từ",
       "giang": [
-        { "noi": "Nam khoe với mẹ: con ăn có hai bát thôi. Em Na mách luôn: anh ăn những hai bát! Cùng là hai bát, sao nghe khác hẳn nhau?", "bang": "ăn **có** hai bát\năn **những** hai bát", "dang": "chao" },
+        { "mo": true, "noi": "Có bốn cái tên nghe na ná nhau: số từ, phó từ, trợ từ, thán từ. Đó là phần hai của bài Những loại từ hay hỏi.", "dang": "chao" },
+        { "noi": "Nam khoe với mẹ: con ăn có hai bát thôi. Em Na mách luôn: anh ăn những hai bát! Cùng là hai bát, sao nghe khác hẳn nhau?", "bang": "ăn **có** hai bát\năn **những** hai bát" },
         { "noi": "Câu nào nghe như chê ăn nhiều?", "dang": "nghi", "doan": true, "chon": ["Ăn những hai bát", "Ăn có hai bát"], "dap": ["Đúng rồi. Một chữ bé tí mà đổi cả thái độ của người nói.", "Em đọc to lên xem. Có hai bát thôi, nghe như còn thòm thèm. Câu có chữ những mới là chê nhiều."] },
         { "xoa": true, "noi": "Những chữ bé tí như thế, đề hay bảo em gọi tên. Hôm nay mình làm quen bốn loại, nhận ra được là đủ.", "bang": "**số từ – phó từ – trợ từ – thán từ**" },
         { "xoa": true, "noi": "Số từ dễ nhất. Nó chỉ bao nhiêu, hoặc thứ mấy.", "bang": "**Số từ**\n**ba** con gà, **hai mươi** bạn\nbàn thứ **hai**, lớp **sáu**" },
@@ -294,7 +296,8 @@
     {
       "id": "c", "ten": "Từ địa phương, biệt ngữ",
       "giang": [
-        { "noi": "Nam vào miền Nam chơi. Dì bảo: con lấy trái thơm cho dì. Nam cúi ngửi hết cả mâm quả, trái nào cũng thơm, biết lấy trái nào?", "bang": "Dì: \"Con lấy **trái thơm** cho dì!\"", "dang": "chao" },
+        { "mo": true, "noi": "Mỗi vùng một tiếng, mỗi nhóm một kiểu nói. Bài Những loại từ hay hỏi, phần ba: từ địa phương, biệt ngữ.", "dang": "chao" },
+        { "noi": "Nam vào miền Nam chơi. Dì bảo: con lấy trái thơm cho dì. Nam cúi ngửi hết cả mâm quả, trái nào cũng thơm, biết lấy trái nào?", "bang": "Dì: \"Con lấy **trái thơm** cho dì!\"" },
         { "noi": "Trái thơm là quả gì em nhỉ?", "dang": "nghi", "doan": true, "chon": ["Quả dứa", "Quả nào có mùi thơm"], "dap": ["Đúng rồi. Trong Nam gọi quả dứa là trái thơm.", "Nam cũng nghĩ thế nên mới đi ngửi cả mâm. Trong Nam, trái thơm là quả dứa đấy em."] },
         { "xoa": true, "noi": "Từ chỉ dùng ở một vùng, gọi là từ ngữ địa phương. Từ mà cả nước đều hiểu, gọi là từ toàn dân.", "cot": ["**Địa phương**\ntrái thơm\nbắp\nheo", "**Toàn dân**\nquả dứa\nngô\nlợn"] },
         { "xoa": true, "noi": "Miền Trung có mấy chữ nghe rất ngộ. Mô là đâu, tê là kia, răng là sao, rứa là thế. Đi mô rứa, tức là đi đâu thế.", "bang": "**mô:** đâu – **tê:** kia\n**răng:** sao – **rứa:** thế\nĐi mô rứa? = Đi đâu thế?" },

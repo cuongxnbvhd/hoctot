@@ -9,7 +9,8 @@
       "id": "a",
       "ten": "Kể hết mọi kết quả",
       "giang": [
-        { "dang": "chao", "noi": "Chào em! Lớp có sáu tổ, tổ nào cũng muốn diễn văn nghệ trước. Cô bỏ sáu tấm thẻ vào hộp, nhắm mắt rút một thẻ, trúng số nào thì tổ ấy lên đầu tiên.", "hinh": { "loai": "vat", "kieu": "the", "ds": ["1", "2", "3", "4", "5", "6"] } },
+        { "mo": true, "noi": "Hôm nay mình học bài Phép thử và không gian mẫu. Tên thì dài, việc thì dễ: kể hết mọi kết quả.", "dang": "chao" },
+        { "noi": "Lớp có sáu tổ, tổ nào cũng muốn diễn văn nghệ trước. Cô bỏ sáu tấm thẻ vào hộp, nhắm mắt rút một thẻ, trúng số nào thì tổ ấy lên đầu tiên.", "hinh": { "loai": "vat", "kieu": "the", "ds": ["1", "2", "3", "4", "5", "6"] } },
         { "noi": "Trước khi cô rút, em có nói chắc được thẻ nào sẽ ra không?", "doan": true, "chon": ["Nói chắc được", "Không thể"], "dap": ["Giá mà được thế thì hay quá! Nhưng nhắm mắt rút thì chẳng ai biết trước đâu.", "Phải, chẳng ai biết trước được. Đó mới là chỗ hồi hộp."] },
         { "noi": "Không biết trước thẻ nào ra, nhưng biết chắc nó là một trong sáu thẻ kia. Một việc như vậy gọi là phép thử ngẫu nhiên.", "bang": "**Phép thử ngẫu nhiên**:\nchưa biết trước kết quả, nhưng biết **mọi kết quả có thể xảy ra**" },
         { "xoa": true, "noi": "Còn đun nước tới một trăm độ thì sôi, hôm nào cũng vậy. Biết trước rồi thì không phải ngẫu nhiên.", "bang": "Rút một thẻ, gieo xúc xắc: ngẫu nhiên ✓\nĐun nước tới 100 độ thì sôi: ngẫu nhiên ✗" },
@@ -51,7 +52,8 @@
       "id": "b",
       "ten": "Hai bước thì viết thành cặp",
       "giang": [
-        { "dang": "chao", "noi": "Chào em! Quán cơm có trò vui: nhắm mắt bốc một phiếu món chính, rồi bốc một phiếu đồ uống. Trúng gì ăn nấy, không được đổi!", "bang": "Món chính: Phở, Cơm, Bún\nĐồ uống: Trà, Sữa" },
+        { "mo": true, "noi": "Mình học tiếp bài Phép thử và không gian mẫu. Phần hai: có hai bước thì viết thành từng cặp.", "dang": "chao" },
+        { "noi": "Quán cơm có trò vui: nhắm mắt bốc một phiếu món chính, rồi bốc một phiếu đồ uống. Trúng gì ăn nấy, không được đổi!", "bang": "Món chính: Phở, Cơm, Bún\nĐồ uống: Trà, Sữa" },
         { "noi": "Theo em, có bao nhiêu bữa trưa khác nhau có thể ra?", "doan": true, "chon": ["5 bữa", "6 bữa"], "dap": ["Em lấy ba cộng hai phải không? Để xem kể ra có đúng vậy không nhé.", "Em ghép thử trong đầu rồi à? Mình kể ra cho chắc."] },
         { "xoa": true, "noi": "Mỗi bữa có hai thứ, nên viết thành một cặp trong ngoặc: món chính viết trước, đồ uống viết sau. Trúng phở và sữa thì viết thế này.", "bang": "$('Phở', 'Sữa')$\nmón chính trước, đồ uống sau" },
         { "xoa": true, "noi": "Kể tay thì dễ sót. Kẻ một cái bảng đi: mỗi hàng một món, mỗi cột một đồ uống. Mỗi ô là một kết quả.", "hinh": { "loai": "haichieu", "doc": ["Phở", "Cơm", "Bún"], "ngang": ["Trà", "Sữa"], "chu": ["Món", "Đồ uống"], "cao": 170 } },

@@ -9,7 +9,8 @@
       "id": "a",
       "ten": "Nghiệm là một cặp số",
       "giang": [
-        { "dang": "chao", "noi": "Chào em! Giờ ra chơi, Nam ném bóng rổ. Ném gần được hai điểm, ném xa được ba điểm. Nam khoe được mười ba điểm. Đố em, Nam ném trúng mấy quả mỗi loại?", "bang": "Ném gần: 2 điểm. Ném xa: 3 điểm\nTổng cộng: 13 điểm", "cho": 5 },
+        { "mo": true, "noi": "Chào em! Hôm nay mình học bài Phương trình hai ẩn. Phần một có chuyện lạ: nghiệm không phải một số, mà là một cặp số.", "dang": "chao" },
+        { "noi": "Giờ ra chơi, Nam ném bóng rổ. Ném gần được hai điểm, ném xa được ba điểm. Nam khoe được mười ba điểm. Đố em, Nam ném trúng mấy quả mỗi loại?", "bang": "Ném gần: 2 điểm. Ném xa: 3 điểm\nTổng cộng: 13 điểm", "cho": 5 },
         { "noi": "Có bạn đoán năm quả gần, một quả xa. Mười cộng ba, đúng mười ba. Bạn khác đoán hai quả gần, ba quả xa. Bốn cộng chín, cũng đúng luôn!", "bang": "$5 * 2 + 1 * 3 = 13$\n$2 * 2 + 3 * 3 = 13$" },
         { "xoa": true, "noi": "Lạ chưa, một câu đố mà hai đáp án. Tại vì có tới hai điều mình chưa biết. Thế thì đặt hai chữ: x quả ném gần, y quả ném xa.", "bang": "Ném gần: $x$ quả. Ném xa: $y$ quả" },
         { "noi": "Dịch câu đố ra: hai x cộng ba y bằng mười ba. Có hai ẩn, ẩn nào cũng đứng riêng, không có mũ, nên gọi là phương trình bậc nhất hai ẩn.", "bang": "$~2x + 3y = 13$" },
@@ -44,7 +45,8 @@
       "id": "b",
       "ten": "Viết hết nghiệm, vẽ đường thẳng",
       "giang": [
-        { "dang": "chao", "noi": "Chào em! Thầy có sợi dây dài năm mét, muốn cắt làm hai khúc. Khúc đầu x mét, khúc sau y mét. Khúc đầu hai mét, thì khúc sau mấy mét?", "bang": "$~x + y = 5$", "cho": 4 },
+        { "mo": true, "noi": "Em học tiếp bài Phương trình hai ẩn nhé. Phần hai: viết hết các nghiệm, rồi vẽ chúng thành đường thẳng.", "dang": "chao" },
+        { "noi": "Thầy có sợi dây dài năm mét, muốn cắt làm hai khúc. Khúc đầu x mét, khúc sau y mét. Khúc đầu hai mét, thì khúc sau mấy mét?", "bang": "$~x + y = 5$", "cho": 4 },
         { "noi": "Ba mét. Cắt chỗ khác lại ra cặp số khác, lẻ nửa mét cũng được. Cứ ngồi kể từng cặp một, thì kể đến mai cũng chưa hết.", "hinh": { "loai": "bang", "hang": [["$x$", "1", "1,5", "2", "4"], ["$y$", "4", "3,5", "3", "1"]], "luat": "5 - x" } },
         { "xoa": true, "noi": "Vậy thầy không kể nữa, thầy viết công thức. Khúc sau bằng năm trừ khúc đầu. Có x là có ngay y.", "bang": "$~x + y = 5$\n$~y = 5 - x$" },
         { "noi": "Thế là mọi nghiệm nằm gọn trong một dòng. Số đứng trước là x, tuỳ em chọn. Số đứng sau là năm trừ x.", "bang": "Nghiệm: $(x; 5 - x)$ với $x$ tuỳ ý" },

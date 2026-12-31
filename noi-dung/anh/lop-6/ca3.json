@@ -3,7 +3,8 @@
   "y": [
     { "id": "a", "ten": "Từ và âm: cái cặp và lớp học",
       "giang": [
-        { "noi": "Chào em! Sáng nay Hà đến lớp mới biết mình quên cặp ở nhà. Em thử kể xem trong cái cặp ấy có những gì nào.", "bang": "**My school bag**\ncặp sách của em", "dang": "chao" },
+        { "mo": true, "noi": "Hôm nay cô trò mình học bài Ngày nào cũng làm. Phần một: từ và âm về cái cặp và lớp học.", "dang": "chao" },
+        { "noi": "Sáng nay Hà đến lớp mới biết mình quên cặp ở nhà. Em thử kể xem trong cái cặp ấy có những gì nào.", "bang": "**My school bag**\ncặp sách của em" },
         { "xoa": true, "noi": "Mở cặp ra nhé. Ba thứ này sáng nào em cũng cầm tới, vậy mà nhiều bạn chưa gọi được tên tiếng Anh.", "tu": [{ "c": "school bag", "am": "/ˈskuːl bæɡ/", "n": "cặp sách", "tranh": "🎒", "vd": "My **school bag** is very old." }, { "c": "ruler", "am": "/ˈruːlə/", "n": "thước kẻ", "tranh": "📏", "vd": "This **ruler** is long." }, { "c": "notebook", "am": "/ˈnəʊtbʊk/", "n": "vở ghi", "tranh": "📓", "vd": "I write new words in my **notebook**." }], "noi_theo": 4 },
         { "xoa": true, "noi": "Trên người Hà là bộ đồng phục, trông rất gọn gàng. Chữ thứ hai người Anh dùng để khen ai ăn mặc chỉnh tề.", "tu": [{ "c": "uniform", "am": "/ˈjuːnɪfɔːm/", "n": "đồng phục", "tranh": "👔", "vd": "Our school **uniform** is blue and white." }, { "c": "smart", "am": "/smɑːt/", "n": "gọn gàng, chỉnh tề", "vd": "You look **smart** in this shirt." }], "noi_theo": 3 },
         { "xoa": true, "noi": "Vào lớp thì có môn học, có giờ vẽ. Nhớ là môn mĩ thuật chỉ có đúng một tiếng, đọc mở miệng thật to.", "tu": [{ "c": "subject", "am": "/ˈsʌbdʒɪkt/", "n": "môn học", "vd": "My favourite **subject** is maths." }, { "c": "art", "am": "/ɑːt/", "n": "môn mĩ thuật", "tranh": "🎨", "vd": "We have **art** on Tuesdays." }], "noi_theo": 3 },
@@ -36,7 +37,8 @@
       ] },
     { "id": "b", "ten": "Một khách lạ, đeo thẻ s",
       "giang": [
-        { "noi": "Chào em! Em có để ý không, khách vào trường mình thì bác bảo vệ đưa cho một cái thẻ đeo ở cổ. Còn học sinh thì khỏi.", "bang": "🧑 khách: đeo thẻ 🏷️\n🎒 học sinh: khỏi đeo", "dang": "chao" },
+        { "mo": true, "noi": "Em khoẻ không? Bài Ngày nào cũng làm, phần hai: có một vị khách lạ, phải đeo thẻ [s].", "dang": "chao" },
+        { "noi": "Em có để ý không, khách vào trường mình thì bác bảo vệ đưa cho một cái thẻ đeo ở cổ. Còn học sinh thì khỏi.", "bang": "🧑 khách: đeo thẻ 🏷️\n🎒 học sinh: khỏi đeo" },
         { "xoa": true, "noi": "Động từ tiếng Anh cũng có luật y như thế. Em nghe hai câu này, xem chữ ở giữa có gì khác nhau.", "nghe": ["I **play** football.", "He **plays** football."], "cho": 4, "dang": "nghi" },
         { "noi": "Theo em, vì sao câu dưới mọc thêm chữ [s]?", "doan": true, "chon": ["Vì đổi người chơi", "Vì chơi nhiều trận"], "dang": "nghi", "dap": ["Em nhìn trúng chỗ rồi đấy. Cô đổi thêm vài người nữa cho em xem.", "Nghe cũng có lí, vì đuôi ấy từng chỉ nhiều cái ghế. Nhưng đây là việc làm, không đếm được. Em nhìn tiếp nhé."] },
         { "xoa": true, "noi": "Cô chia người chơi ra hai cột. Em nhìn kĩ cột bên phải, xem toàn là những ai.", "cot": ["I, you, we, they\n**play**", "he, she, it\n**plays**"], "cho": 4, "dang": "nghi" },
@@ -82,7 +84,8 @@
       ] },
     { "id": "c", "ten": "Đoàn tàu câu: ai làm gì, ở đâu, khi nào",
       "giang": [
-        { "noi": "Chào em! Minh nhắn cho bạn người Anh: mình tối nào cũng ở nhà đọc sách. Bạn ấy dịch lần lượt từng chữ một, ra thế này.", "bang": "mình tối nào cũng ở nhà đọc sách\n~~I every evening at home read books.~~", "dang": "chao" },
+        { "mo": true, "noi": "Xếp câu cũng như nối toa tàu em ạ. Bài Ngày nào cũng làm, phần ba: ai làm gì, ở đâu, khi nào.", "dang": "chao" },
+        { "noi": "Minh nhắn cho bạn người Anh: mình tối nào cũng ở nhà đọc sách. Bạn ấy dịch lần lượt từng chữ một, ra thế này.", "bang": "mình tối nào cũng ở nhà đọc sách\n~~I every evening at home read books.~~" },
         { "noi": "Bạn kia đọc xong phải đoán mãi. Chữ nào cũng đúng, sao cả câu lại khó hiểu nhỉ?", "doan": true, "chon": ["Vì thiếu chữ", "Vì xếp sai chỗ"], "dang": "nghi", "dap": ["Em đếm thử xem, đủ cả đấy: ai, làm, gì, ở đâu, khi nào. Lạ nhỉ, mình nghe câu đúng xem.", "Em nhìn ra rồi. Đủ chữ mà toa nọ nối nhầm toa kia. Mình nghe câu đúng nhé."] },
         { "xoa": true, "noi": "Câu tiếng Anh như một đoàn tàu, toa nào chạy đúng chỗ toa ấy. Em nghe xem chữ chỉ giờ nằm ở toa nào.", "nghe": ["I read books at home every evening."], "cho": 4, "dang": "nghi" },
         { "xoa": true, "noi": "Năm toa, thường nối theo thứ tự này. Ai kéo đầu tàu, còn chữ chỉ giờ thì ngồi toa cuối.", "hinh": { "loai": "cau", "manh": [["I", "Ai"], ["read", "Làm"], ["books", "Gì"], ["at home", "Ở đâu"], ["every evening", "Khi nào"]] } },

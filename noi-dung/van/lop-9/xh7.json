@@ -4,7 +4,8 @@
     {
       "id": "a", "ten": "Người trong cuộc lên tiếng",
       "giang": [
-        {"xoa":true,"noi":"Nhóm chat của lớp Hà có chín mươi chín tin chưa đọc. Cô nhìn qua, hỏi: có gì vui mà rôm rả thế? Hà thở dài: chẳng vui gì đâu cô ạ.","bang":"nhóm chat lớp: **99 tin chưa đọc**\n– Vui thế?\n– Chẳng vui gì đâu ạ…","dang":"chao"},
+        { "mo": true, "noi": "Chào em! Hôm nay là Bài về chuyện học sinh. Phần một: để chính người trong cuộc lên tiếng.", "dang": "chao" },
+        {"xoa":true,"noi":"Nhóm chat của lớp Hà có chín mươi chín tin chưa đọc. Cô nhìn qua, hỏi: có gì vui mà rôm rả thế? Hà thở dài: chẳng vui gì đâu cô ạ.","bang":"nhóm chat lớp: **99 tin chưa đọc**\n– Vui thế?\n– Chẳng vui gì đâu ạ…"},
         {"xoa":true,"noi":"Cô ở ngoài, chỉ thấy con số. Hà ở trong mới biết: gần hết là cãi nhau, còn một bạn thì lặng lẽ rời nhóm từ tối qua.","bang":"người ngoài: thấy **con số**\nngười trong: thấy **một bạn lặng lẽ rời nhóm**"},
         {"xoa":true,"noi":"Đề về chuyện học sinh thì em chính là người ở trong. Điều chỉ học sinh mới biết, em viết ra được, thế là bài có nét riêng.","bang":"đề chuyện học sinh\n→ em là **người trong cuộc**\n→ ăn điểm **nét riêng**"},
         {"xoa":true,"noi":"Người trong cuộc lên tiếng thì có ba điều nhớ.","bang":"1. Kể **điều chỉ người trong mới biết**\n2. **Giấu tên** bạn\n3. **Nhận cả phần mình**","cho":6},
@@ -60,7 +61,8 @@
     {
       "id": "b", "ten": "Hiểu cả hai phía",
       "giang": [
-        {"xoa":true,"noi":"Hai bạn khiêng cái bàn qua cửa. Bạn trước kéo, bạn sau đẩy, bàn kẹt cứng. Cả hai cùng kêu: tại cậu đấy!","bang":"bàn **kẹt cứng**\n– Tại cậu!\n– Tại cậu chứ!","dang":"chao"},
+        { "mo": true, "noi": "Có chuyện nào mà cả hai bên đều có lí không? Bài về chuyện học sinh, phần hai: hiểu cả hai phía.", "dang": "chao" },
+        {"xoa":true,"noi":"Hai bạn khiêng cái bàn qua cửa. Bạn trước kéo, bạn sau đẩy, bàn kẹt cứng. Cả hai cùng kêu: tại cậu đấy!","bang":"bàn **kẹt cứng**\n– Tại cậu!\n– Tại cậu chứ!"},
         {"xoa":true,"noi":"Hà bảo đổi chỗ thử xem. Bạn đứng trước ra đằng sau, à lên một tiếng: đứng đây chẳng nhìn thấy cái cửa! Nghiêng bàn một tí là qua.","bang":"đổi chỗ → “**đứng đây chẳng nhìn thấy cái cửa!**”\n→ nghiêng bàn → qua"},
         {"xoa":true,"noi":"Chuyện học sinh hay có hai phía như thế. Muốn viết câu Vì đâu cho sâu, em thử đứng sang phía bên kia một lần.","bang":"**Vì đâu** sâu = nhìn từ **cả hai phía**"},
         {"xoa":true,"noi":"Đây là chuyện một bạn giận cả nhóm vì đi chơi mà không rủ. Cô ghi hai phía ra nhé.","hinh":{"loai":"vo","nhan":["Phía này","Phía kia"],"dong":["Bạn ấy nghĩ: cả nhóm cố tình bỏ mình.","Cả nhóm lại nghĩ: hôm ấy bạn bận học đàn, rủ chỉ làm bạn khó xử."]},"cho":7},

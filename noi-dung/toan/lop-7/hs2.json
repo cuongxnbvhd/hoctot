@@ -9,7 +9,8 @@
       "id": "a",
       "ten": "Hai tỉ số bằng nhau",
       "giang": [
-        { "dang": "chao", "noi": "Chào em! Hà có tấm ảnh nhỏ, ngang bốn, cao sáu xăng ti mét. Hà muốn phóng to để treo tường. Tiệm ảnh đưa ra hai cỡ khung.", "bang": "Ảnh gốc: ngang 4 cm, cao 6 cm" },
+        { "mo": true, "noi": "Hôm nay thầy dạy em bài Tỉ lệ thức. Nghe lạ tai thôi, chứ nó chỉ là hai tỉ số bằng nhau.", "dang": "chao" },
+        { "noi": "Hà có tấm ảnh nhỏ, ngang bốn, cao sáu xăng ti mét. Hà muốn phóng to để treo tường. Tiệm ảnh đưa ra hai cỡ khung.", "bang": "Ảnh gốc: ngang 4 cm, cao 6 cm" },
         { "noi": "Theo em, phóng vào khung nào thì mặt Hà không bị méo?", "cot": ["**Khung 1:** ngang 10 cm, cao 15 cm", "**Khung 2:** ngang 10 cm, cao 12 cm"], "doan": true, "chon": ["Khung 1", "Khung 2", "Khung nào cũng được"], "dap": ["Mắt em tinh đấy! Nhưng nhìn thôi thì tiệm ảnh chưa tin. Mình tính cho họ xem nhé.", "Khung hai trông gọn gàng thật. Nhưng thử tính xem ảnh có bị kéo bè ra không nhé.", "Phóng thì được cả, nhưng có khung làm mặt Hà bè ra đấy. Mình tính xem khung nào nhé."] },
         { "xoa": true, "noi": "Ảnh không méo, khi chiều ngang so với chiều cao vẫn y như cũ. Mình lấy ngang chia cao ở cả ba tấm. Em nhìn xem, tấm nào giống tấm gốc?", "bang": "Gốc: $4/6 = 2/3$\nKhung 1: $10/15 = 2/3$\nKhung 2: $10/12 = 5/6$", "cho": 4 },
         { "xoa": true, "dang": "mung", "noi": "Khung một có tỉ số giống hệt tấm gốc, nên ảnh đẹp như thật. Hai tỉ số ấy bằng nhau, thầy viết chúng cạnh nhau.", "bang": "$4/6 = 10/15$" },
@@ -43,7 +44,8 @@
       "id": "b",
       "ten": "Nhân chéo để tìm x",
       "giang": [
-        { "dang": "chao", "noi": "Chào em! Cột cờ sân trường cao bao nhiêu nhỉ? Chẳng ai trèo lên mà đo được. Minh bảo, chỉ cần một cái cọc với bóng nắng là xong.", "bang": "Đo cột cờ bằng bóng nắng" },
+        { "mo": true, "noi": "Thầy có một mẹo rất nhanh cho em: nhân chéo để tìm x. Đó là phần hai của bài Tỉ lệ thức.", "dang": "chao" },
+        { "noi": "Cột cờ sân trường cao bao nhiêu nhỉ? Chẳng ai trèo lên mà đo được. Minh bảo, chỉ cần một cái cọc với bóng nắng là xong.", "bang": "Đo cột cờ bằng bóng nắng" },
         { "xoa": true, "noi": "Cọc cao hai mét, bóng dài ba mét. Cùng lúc ấy, bóng cột cờ dài mười hai mét. Em đoán cột cờ cao mấy mét?", "cot": ["**Cọc:** cao 2 m, bóng 3 m", "**Cột cờ:** cao ? m, bóng 12 m"], "doan": true, "chon": ["6 m", "8 m", "11 m"], "dap": ["Sáu mét thì chỉ bằng nửa cái bóng thôi. Mà cọc hai mét, bóng ba mét, cọc cao hơn nửa bóng cơ. Mình tính kỹ nhé.", "Em có con mắt của thợ đo đấy! Giờ mình tính xem có đúng không.", "Bóng dài thêm chín mét nên em cộng thêm chín, phải không? Nhưng nắng không cộng, nắng nhân lên. Mình tính nhé."] },
         { "xoa": true, "noi": "Cùng một ông mặt trời, nên chiều cao chia cho bóng, ở đâu cũng như nhau. Gọi cột cờ cao x mét, mình có một tỉ lệ thức.", "bang": "$~x/12 = 2/3$" },
         { "xoa": true, "noi": "Khoan tìm x. Em ngắm một tỉ lệ thức đã biết trước đã. Nhân chéo hai đường xem, em thấy điều gì lạ?", "bang": "$2/3 = 8/12$\nNhân chéo: $2 * 12 = 24$ và $3 * 8 = 24$", "cho": 4 },

@@ -4,7 +4,8 @@
     {
       "id": "a", "ten": "Từ đơn, từ ghép, từ láy",
       "giang": [
-        { "noi": "Chào em! Em bé nhà Hà mới tập nói. Cả ngày nó chỉ nói ba tiếng: bà, cơm, mèo. Vậy mà cả nhà ai cũng hiểu.", "bang": "**bà – cơm – mèo**", "dang": "chao" },
+        { "mo": true, "noi": "Chào em! Mình sang núi mới bằng bài Từ và nghĩa của từ. Phần một: từ đơn, từ ghép, từ láy.", "dang": "chao" },
+        { "noi": "Em bé nhà Hà mới tập nói. Cả ngày nó chỉ nói ba tiếng: bà, cơm, mèo. Vậy mà cả nhà ai cũng hiểu.", "bang": "**bà – cơm – mèo**" },
         { "noi": "Theo em, vì sao mỗi lần có một tiếng mà ai cũng hiểu?", "dang": "nghi", "doan": true, "chon": ["Vì bé nói rất to", "Vì tiếng nào cũng có nghĩa"], "dap": ["Bé hét cũng to thật. Nhưng hét chữ gì vô nghĩa thì cả nhà cũng chịu thôi em ạ.", "Đúng chỗ rồi đấy. Bà là bà, cơm là cơm, một tiếng là đủ biết bé muốn gì."] },
         { "xoa": true, "noi": "Một tiếng, có nghĩa, đứng một mình được, thì gọi là từ đơn. Nhà, cây, chạy, ngon, đều là từ đơn cả.", "bang": "**Từ đơn:** một tiếng\nnhà, cây, chạy, ngon" },
         { "xoa": true, "noi": "Giờ em lấy chữ xe, thêm một tiếng nữa vào sau. Xe đạp, xe máy, xe bò. Em nghĩ thêm được xe gì nữa không?", "bang": "xe + đạp\nxe + máy\nxe + bò\nxe + ……", "cho": 5, "dang": "nghi" },
@@ -136,7 +137,8 @@
     {
       "id": "b", "ten": "Đoán nghĩa nhờ chữ đứng cạnh",
       "giang": [
-        { "noi": "Hà về quê chơi. Bà ngoại đang bê nồi canh nóng, vội gọi: lấy hộ bà cái rế! Hà đứng ngẩn ra, rế là cái gì nhỉ?", "bang": "\"Lấy hộ bà cái **rế**, bà đặt nồi canh xuống!\"", "dang": "chao" },
+        { "mo": true, "noi": "Gặp chữ lạ thì em làm gì? Bài Từ và nghĩa của từ, phần hai: đoán nghĩa nhờ những chữ đứng cạnh.", "dang": "chao" },
+        { "noi": "Hà về quê chơi. Bà ngoại đang bê nồi canh nóng, vội gọi: lấy hộ bà cái rế! Hà đứng ngẩn ra, rế là cái gì nhỉ?", "bang": "\"Lấy hộ bà cái **rế**, bà đặt nồi canh xuống!\"" },
         { "noi": "Em đoán thử giúp Hà xem, cái rế là cái gì?", "dang": "nghi", "doan": true, "chon": ["Cái để lót nồi", "Cái để múc canh"], "dap": ["Cô cũng đoán thế. Bà đang cần chỗ đặt nồi xuống cơ mà.", "Cũng có lí, vì có nồi canh. Nhưng em đọc nốt xem, bà cần để múc hay để đặt nồi xuống?"] },
         { "xoa": true, "noi": "Chẳng ai dạy Hà chữ ấy, vậy mà đoán ra được. Nhờ mấy chữ đứng cạnh nó mách cho đấy: đặt nồi canh xuống.", "bang": "\"Lấy hộ bà cái **rế**, bà **đặt nồi canh xuống**!\"\nrế: đồ đan bằng tre để lót nồi" },
         { "xoa": true, "noi": "Mấy chữ đứng quanh một từ, sách gọi là ngữ cảnh. Gặp từ lạ, đừng hoảng. Em cứ hỏi hàng xóm của nó trước.", "bang": "**Ngữ cảnh**\nnhững chữ đứng quanh, mách nghĩa cho từ lạ" },

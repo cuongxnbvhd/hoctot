@@ -9,7 +9,8 @@
       "id": "a",
       "ten": "Nhìn lên, đo chiều cao",
       "giang": [
-        { "dang": "chao", "noi": "Không thang, không dây dài, mà hôm nay thầy trò mình đo được cả toà nhà. Đồ nghề chỉ có cái thước đo độ, cái ống hút với sợi chỉ buộc hòn sỏi thôi.", "bang": "Thước đo độ + ống hút + sợi chỉ" },
+        { "mo": true, "noi": "Mình sang bài Đo chiều cao, khoảng cách. Phần một: đứng dưới đất nhìn lên, tính ra chiều cao.", "dang": "chao" },
+        { "noi": "Không thang, không dây dài, mà hôm nay thầy trò mình đo được cả toà nhà. Đồ nghề chỉ có cái thước đo độ, cái ống hút với sợi chỉ buộc hòn sỏi thôi.", "bang": "Thước đo độ + ống hút + sợi chỉ" },
         { "noi": "Dán ống hút dọc cạnh thẳng của thước, nhìn qua ống tới nóc nhà. Sợi chỉ rủ xuống số năm mươi thì góc ngắm lên là chín mươi trừ năm mươi, bốn mươi độ.", "bang": "Sợi chỉ ở vạch $50°$\n**Góc ngắm lên**: $90° - 50° = 40°$" },
         { "dang": "nghi", "xoa": true, "noi": "Nam đứng cách toà nhà hai mươi mét, ngắm nóc nhà thì được bốn mươi độ so với phương ngang. Em tìm xem tam giác vuông nằm ở đâu?", "hinh": { "loai": "phang", "diem": { "N": "0 0", "M": "0 1,5", "A": "20 0", "B": "20 1,5", "C": "M 40 B 90" }, "doan": "MNAC MC", "dut": "MB", "vuong": "MBC", "goc": [["BMC", "40°", 1]], "do": { "NA": "20 m" }, "cao": 195 }, "cho": 5 },
         { "xoa": true, "noi": "Nó bắt đầu từ mắt Nam trở lên, vuông ở B. Nhìn từ M: hai mươi mét là cạnh kề, khúc nhà cao hơn mắt là cạnh đối. Vậy gọi tang.", "bang": "$~BC = MB * tan(40°)$\n$~BC = 20 * tan(40°) ~= 16,8$ (m)", "tg": "diem: N 0 0, M 0 1,5, A 20 0, B 20 1,5, C 20 (1,5+20*tan(40°))" },
@@ -45,7 +46,8 @@
       "id": "b",
       "ten": "Nhìn từ trên xuống",
       "giang": [
-        { "dang": "chao", "noi": "Trên ngọn hải đăng cao sáu mươi mét, bác gác đèn thấy một con thuyền đang vào. Bác phải cúi xuống hai mươi lăm độ. Thuyền còn cách chân đèn bao xa?", "hinh": { "loai": "phang", "diem": { "H": "0 0", "A": "0 60", "x": "110 60", "C": "128,67 0" }, "doan": "AHCA", "dut": "Ax", "vuong": "AHC", "goc": [["xAC", "25°", 1]], "do": { "AH": "60 m", "HC": "?" }, "cao": 170 }, "cho": 5 },
+        { "mo": true, "noi": "Lần trước nhìn lên, lần này nhìn xuống. Phần hai của bài Đo chiều cao, khoảng cách: đứng trên cao mà đo.", "dang": "chao" },
+        { "noi": "Trên ngọn hải đăng cao sáu mươi mét, bác gác đèn thấy một con thuyền đang vào. Bác phải cúi xuống hai mươi lăm độ. Thuyền còn cách chân đèn bao xa?", "hinh": { "loai": "phang", "diem": { "H": "0 0", "A": "0 60", "x": "110 60", "C": "128,67 0" }, "doan": "AHCA", "dut": "Ax", "vuong": "AHC", "goc": [["xAC", "25°", 1]], "do": { "AH": "60 m", "HC": "?" }, "cao": 170 }, "cho": 5 },
         { "dang": "nghi", "noi": "Góc hai mươi lăm độ này nằm giữa đường ngang với hướng nhìn, tức là ở ngoài tam giác. Có cách nào đưa nó vào trong không nhỉ?", "bang": "Góc cúi xuống nằm **ngoài** tam giác", "cho": 4 },
         { "xoa": true, "noi": "Đường ngang tầm mắt song song với mặt biển. Hai góc so le trong thì bằng nhau! Thế nên góc ở chỗ con thuyền cũng là hai mươi lăm độ.", "bang": "$~goc(ACH) = 25°$ (so le trong)", "tg": "diem: H 0 0, A 0 60, C 60*cot(25°) 0, x 100 60; C = ACH; A = HAC", "hinh": { "loai": "phang", "diem": { "H": "0 0", "A": "0 60", "x": "110 60", "C": "128,67 0" }, "doan": "AHCA", "dut": "Ax", "vuong": "AHC", "goc": [["xAC", "25°", 1], ["ACH", "25°", 1]], "cao": 150 } },
         { "xoa": true, "noi": "Còn lại là việc quen tay. Biết cạnh đối sáu mươi, tìm cạnh kề, vậy lấy sáu mươi chia tang hai mươi lăm độ. Thuyền còn cách khoảng một trăm hai chín mét.", "bang": "$~HC = AH * cot(C)$\n$~HC = 60 : tan(25°) ~= 129$ (m)", "tg": "diem: H 0 0, A 0 60, C 60*cot(25°) 0, x 100 60; C = ACH; A = HAC" },
@@ -79,7 +81,8 @@
       "id": "c",
       "ten": "Đo chỗ không tới được",
       "giang": [
-        { "dang": "chao", "noi": "Khúc sông nước xiết, không ai lội qua được. Bờ bên kia có một cái cây. Đứng yên bên này mà đo được bề rộng con sông, em có tin không?", "hinh": { "loai": "phang", "diem": { "B": "1,1 1,9", "p": "-0,7 0", "q": "3,7 0", "r": "-0,7 1,9", "s": "3,7 1,9" }, "doan": "pq rs", "cham": "B", "cao": 140 }, "cho": 4 },
+        { "mo": true, "noi": "Chỗ nào không tới được thì đo kiểu gì? Phần ba của bài Đo chiều cao, khoảng cách sẽ chỉ cho em.", "dang": "chao" },
+        { "noi": "Khúc sông nước xiết, không ai lội qua được. Bờ bên kia có một cái cây. Đứng yên bên này mà đo được bề rộng con sông, em có tin không?", "hinh": { "loai": "phang", "diem": { "B": "1,1 1,9", "p": "-0,7 0", "q": "3,7 0", "r": "-0,7 1,9", "s": "3,7 1,9" }, "doan": "pq rs", "cham": "B", "cao": 140 }, "cho": 4 },
         { "xoa": true, "noi": "Đóng hai cái cọc A với C ở bờ bên này, cách nhau ba mươi mét. Đứng ở mỗi cọc ngắm cái cây, đo góc: một bên sáu mươi độ, một bên bốn mươi lăm độ.", "hinh": { "loai": "phang", "diem": { "A": "0 0", "C": "3 0", "B": "A 60 C 45", "p": "-0,7 0", "q": "3,7 0", "r": "-0,7 1,9019", "s": "3,7 1,9019" }, "doan": "pq rs AB CB", "goc": [["BAC", "60°", 1], ["BCA", "45°", 2]], "do": { "AC": "30 m" }, "cao": 165 } },
         { "dang": "nghi", "xoa": true, "noi": "Bề rộng sông là đường cao B H. Khổ nỗi, biết A H dài bao nhiêu đâu, C H cũng thế. Tam giác nào cũng thiếu một cạnh. Em có kế gì không?", "bang": "Bề rộng: $~BH = ?$", "hinh": { "loai": "phang", "diem": { "A": "0 0", "C": "3 0", "B": "A 60 C 45", "H": "B _ AC", "p": "-0,7 0", "q": "3,7 0", "r": "-0,7 1,9019", "s": "3,7 1,9019" }, "doan": "pq rs AB CB", "cam": "BH", "vuong": "BHC", "goc": [["BAC", "60°", 1], ["BCA", "45°", 2]], "cao": 150 }, "cho": 5 },
         { "xoa": true, "noi": "Chưa biết thì gọi nó là x, trò này mình quen lắm rồi. Từ x mà tính ra hai khúc dưới: khúc nào cũng là cạnh kề, nên nhân cô tang.", "bang": "$~AH = x * cot(60°)$\n$~CH = x * cot(45°)$", "tg": "diem: A 0 0, C 30 0, B A 60 C 45, H B _ AC; x = BH; A = BAC; C = BCA" },

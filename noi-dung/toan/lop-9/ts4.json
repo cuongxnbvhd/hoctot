@@ -9,7 +9,8 @@
       "id": "a",
       "ten": "Cột đứng sát nhau",
       "giang": [
-        { "dang": "chao", "noi": "Chào em! Trường vừa đo chiều cao hai trăm bạn trong khối. Cô y tế có bảng này rồi, giờ cô muốn vẽ ra để dán ở phòng khám.", "hinh": { "loai": "bang", "hang": [["Chiều cao (cm)", "Tần số", "Tần số tương đối"], ["[150; 155)", "30", "15%"], ["[155; 160)", "70", "35%"], ["[160; 165)", "60", "30%"], ["[165; 170)", "40", "20%"]] } },
+        { "mo": true, "noi": "Bài mới tên là Biểu đồ ghép nhóm. Phần một: có bảng ghép nhóm rồi, mình dựng nó thành các cột.", "dang": "chao" },
+        { "noi": "Trường vừa đo chiều cao hai trăm bạn trong khối. Cô y tế có bảng này rồi, giờ cô muốn vẽ ra để dán ở phòng khám.", "hinh": { "loai": "bang", "hang": [["Chiều cao (cm)", "Tần số", "Tần số tương đối"], ["[150; 155)", "30", "15%"], ["[155; 160)", "70", "35%"], ["[160; 165)", "60", "30%"], ["[165; 170)", "40", "20%"]] } },
         { "noi": "Cô định vẽ biểu đồ cột. Theo em, giữa hai cột cạnh nhau có nên chừa một khe trống không?", "doan": true, "chon": ["Có chừa khe", "Không chừa"], "dap": ["Mấy bài trước đúng là có khe. Nhưng lần này trục ngang khác rồi, mình nhìn kĩ nhé.", "Em tinh ý thật. Cùng xem vì sao nhé."] },
         { "noi": "Nhóm thứ nhất dừng ở một trăm năm mươi lăm, thì nhóm thứ hai bắt đầu luôn từ đó. Giữa hai nhóm không hở chút nào, nên hai cột cũng đứng sát nhau." },
         { "xoa": true, "noi": "Đây, bốn cột kề vai nhau. Dưới chân cột không ghi tên nhóm nữa, mà ghi các mốc ở đúng mép cột.", "hinh": { "loai": "nhom", "kieu": "cot", "moc": ["150", "155", "160", "165", "170"], "so": ["15", "35", "30", "20"], "den": 40, "buoc": 10, "don_vi": "%", "truc": "Chiều cao (cm)", "cao": 150 } },
@@ -41,7 +42,8 @@
       "id": "b",
       "ten": "Vẽ thành đường gấp khúc",
       "giang": [
-        { "dang": "chao", "noi": "Chào em! Hội thao có bốn mươi bạn thi nhảy xa. Thầy ghi lại quãng nhảy theo nhóm, rồi muốn vẽ thành đường gấp khúc xem nó lên xuống ra sao.", "hinh": { "loai": "bang", "hang": [["Quãng nhảy (cm)", "Tần số", "Tần số tương đối"], ["[180; 200)", "6", "15%"], ["[200; 220)", "12", "30%"], ["[220; 240)", "14", "35%"], ["[240; 260)", "8", "20%"]] } },
+        { "mo": true, "noi": "Học tiếp bài Biểu đồ ghép nhóm nào em. Phần hai: không dùng cột nữa, mình chấm điểm rồi nối lại.", "dang": "chao" },
+        { "noi": "Hội thao có bốn mươi bạn thi nhảy xa. Thầy ghi lại quãng nhảy theo nhóm, rồi muốn vẽ thành đường gấp khúc xem nó lên xuống ra sao.", "hinh": { "loai": "bang", "hang": [["Quãng nhảy (cm)", "Tần số", "Tần số tương đối"], ["[180; 200)", "6", "15%"], ["[200; 220)", "12", "30%"], ["[220; 240)", "14", "35%"], ["[240; 260)", "8", "20%"]] } },
         { "noi": "Muốn có đường thì phải chấm điểm. Mà mỗi nhóm là cả một đoạn dài. Theo em, nên chấm ở đâu?", "doan": true, "chon": ["Ở đầu nhóm", "Ở chính giữa nhóm"], "dap": ["Chấm ở đầu thì hơi thiệt cho các bạn nhảy xa hơn. Người ta chọn chỗ công bằng hơn cơ.", "Hợp lí lắm. Chỗ giữa thì chẳng nghiêng về bên nào."] },
         { "xoa": true, "noi": "Lấy số ở chính giữa để thay mặt cả nhóm, gọi là giá trị đại diện. Cộng hai đầu lại rồi chia đôi.", "bang": "**Giá trị đại diện** của nhóm $[a; b)$ là $(a + b)/2$\nNhóm $[180; 200)$: $(180 + 200)/2 = 190$" },
         { "noi": "Nhóm tiếp theo, từ hai trăm đến dưới hai trăm hai mươi. Giá trị đại diện là bao nhiêu nào?", "cho": 5 },

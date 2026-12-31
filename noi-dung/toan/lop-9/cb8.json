@@ -9,7 +9,8 @@
       "id": "a",
       "ten": "Tính giá trị, tìm x",
       "giang": [
-        { "dang": "chao", "noi": "Leo lên cao thì nhìn được xa hơn, em có thấy thế không? Đứng ở độ cao h mét trên mặt biển, ta nhìn xa được chừng ba phẩy sáu nhân căn h ki lô mét.", "bang": "Cao $h$ mét thì nhìn xa chừng $3,6 * sqrt(h)$ km\n$~h = 100$: $3,6 * sqrt(100) = 36$ (km)" },
+        { "mo": true, "noi": "Rút gọn xong rồi thì đề hỏi gì nữa? Hôm nay học bài Câu hỏi sau khi rút gọn. Phần một: tính giá trị, tìm x.", "dang": "chao" },
+        { "noi": "Leo lên cao thì nhìn được xa hơn, em có thấy thế không? Đứng ở độ cao h mét trên mặt biển, ta nhìn xa được chừng ba phẩy sáu nhân căn h ki lô mét.", "bang": "Cao $h$ mét thì nhìn xa chừng $3,6 * sqrt(h)$ km\n$~h = 100$: $3,6 * sqrt(100) = 36$ (km)" },
         { "dang": "nghi", "noi": "Giờ hỏi ngược lại: muốn nhìn xa năm mươi bốn ki lô mét thì phải đứng cao bao nhiêu mét? Em nghĩ xem.", "bang": "$~3,6 * sqrt(h) = 54$", "dk": "h >= 0", "cho": 7 },
         { "noi": "Căn h bằng năm mươi tư chia ba phẩy sáu, là mười lăm. Vậy h bằng hai trăm hai mươi lăm. Biết h thì tính được tầm nhìn, biết tầm nhìn thì tìm được h.", "bang": "$~sqrt(h) = 54 : 3,6 = 15$\n$~h = 15^2 = 225$ (m)" },
         { "xoa": true, "noi": "Bài thi cũng hỏi đúng hai chiều ấy. Rút gọn xong thì cho x, bắt tính giá trị; hoặc cho giá trị, bắt tìm x.", "bang": "$~A = (sqrt(x) + 1)/(sqrt(x) - 2)$ với $~x >= 0$, $~x != 4$" },
@@ -42,7 +43,8 @@
       "id": "b",
       "ten": "Tìm x để lớn hơn, bé hơn",
       "giang": [
-        { "dang": "chao", "noi": "Thùng nước có cái vòi sát đáy. Nước trong thùng càng cao thì vòi chảy càng mạnh, vận tốc tính theo mét trên giây chừng căn của hai mươi h.", "bang": "Mực nước cao $h$ mét: vận tốc chừng $sqrt(20h)$ m/s\n$~h = 0,2$: $sqrt(20 * 0,2) = sqrt(4) = 2$" },
+        { "mo": true, "noi": "Thầy trò mình học tiếp bài Câu hỏi sau khi rút gọn. Phần hai: tìm x để biểu thức lớn hơn, bé hơn một số.", "dang": "chao" },
+        { "noi": "Thùng nước có cái vòi sát đáy. Nước trong thùng càng cao thì vòi chảy càng mạnh, vận tốc tính theo mét trên giây chừng căn của hai mươi h.", "bang": "Mực nước cao $h$ mét: vận tốc chừng $sqrt(20h)$ m/s\n$~h = 0,2$: $sqrt(20 * 0,2) = sqrt(4) = 2$" },
         { "dang": "nghi", "noi": "Muốn nước chảy nhanh hơn bốn mét trên giây thì mực nước phải cao hơn bao nhiêu? Lần này là dấu lớn hơn, không phải dấu bằng nữa.", "bang": "$~sqrt(20h) > 4$", "dk": "h >= 0", "cho": 6 },
         { "noi": "Bốn là căn của mười sáu. Hai mươi h lớn hơn mười sáu, vậy h lớn hơn không phẩy tám mét. Đổi số thành căn, rồi so hai số trong căn.", "bang": "$~sqrt(20h) > sqrt(16)$\n$~20h > 16$, nên $~h > 0,8$" },
         { "xoa": true, "noi": "Căn x lớn hơn ba thì x lớn hơn chín. Còn căn x bé hơn ba? Nhiều bạn viết ngay x bé hơn chín, và mất điểm.", "bang": "$~sqrt(x) > 3$: $~x > 9$\n$~sqrt(x) < 3$: $~x < 9$ ✗" },
@@ -74,7 +76,8 @@
       "id": "c",
       "ten": "Tìm x để giá trị là số nguyên",
       "giang": [
-        { "dang": "chao", "noi": "Có mười hai viên gạch vuông, xếp kín thành một hình chữ nhật. Ba hàng thì mỗi hàng bốn viên. Năm hàng thì không được. Những số hàng nào xếp được nhỉ?", "bang": "12 viên, 3 hàng: $12 : 3 = 4$\n12 viên, 5 hàng: không chia hết", "cho": 6 },
+        { "mo": true, "noi": "Còn một câu hỏi nữa hay ra trong đề. Bài Câu hỏi sau khi rút gọn, phần ba: tìm x để giá trị là số nguyên.", "dang": "chao" },
+        { "noi": "Có mười hai viên gạch vuông, xếp kín thành một hình chữ nhật. Ba hàng thì mỗi hàng bốn viên. Năm hàng thì không được. Những số hàng nào xếp được nhỉ?", "bang": "12 viên, 3 hàng: $12 : 3 = 4$\n12 viên, 5 hàng: không chia hết", "cho": 6 },
         { "noi": "Một, hai, ba, bốn, sáu, mười hai. Đó là các ước của mười hai, em học từ lớp sáu. Tính cả số âm thì mỗi ước có thêm một số đối.", "bang": "Ước của 12: 1; 2; 3; 4; 6; 12\nvà $-1$; $-2$; $-3$; $-4$; $-6$; $-12$" },
         { "dang": "nghi", "xoa": true, "noi": "Câu cuối của bài rút gọn hay hỏi thế này: tìm số nguyên x để A là số nguyên. Theo em, căn x trừ hai phải là những số nào?", "bang": "$~A = 3/(sqrt(x) - 2)$ với $~x >= 0$, $~x != 4$", "cho": 6 },
         { "noi": "Phải là ước của ba, có cả ước âm: một, âm một, ba, âm ba. Ba chia cho số khác thì không ra số nguyên.", "bang": "$sqrt(x) - 2$ là ước của 3: $1$; $-1$; $3$; $-3$", "dk": "x >= 0; x != 4" },

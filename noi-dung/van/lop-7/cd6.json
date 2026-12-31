@@ -4,7 +4,8 @@
     {
       "id": "a", "ten": "Chọn một hình ảnh mình thích",
       "giang": [
-        { "noi": "Nhiều bạn sợ thơ, vì nghĩ mình phải đoán trúng ý nhà thơ. Không phải đâu em. Đọc thơ là xem trong đầu mình hiện ra cái gì.", "bang": "**Đọc thơ: thấy gì, nghe gì, nghĩ tới ai?**", "dang": "chao" },
+        { "mo": true, "noi": "Hôm nay mình tập viết Cảm nghĩ về bài thơ. Phần một nhẹ thôi: chọn một hình ảnh mình thích.", "dang": "chao" },
+        { "noi": "Nhiều bạn sợ thơ, vì nghĩ mình phải đoán trúng ý nhà thơ. Không phải đâu em. Đọc thơ là xem trong đầu mình hiện ra cái gì.", "bang": "**Đọc thơ: thấy gì, nghe gì, nghĩ tới ai?**" },
         { "xoa": true, "noi": "Bài ca dao này chắc em từng nghe. Em đọc chậm thôi, vừa đọc vừa nhìn trong đầu nhé.", "bang": "Trong đầm gì đẹp bằng sen\nLá xanh bông trắng lại chen nhị vàng\nNhị vàng bông trắng lá xanh\nGần bùn mà chẳng hôi tanh mùi bùn.\n(Ca dao)", "cho": 10 },
         { "noi": "Trong đầu em, cái gì hiện ra trước?", "dang": "nghi", "doan": true, "chon": ["Màu trắng, màu vàng", "Bùn dưới đầm"], "dap": ["Nhiều người cũng thế. Trắng, vàng, xanh cứ đổi chỗ cho nhau, như mình đang xoay bông hoa mà ngắm.", "Em tinh đấy! Chính nhờ có bùn ở đó mà bông sen thơm mới đáng khen."] },
         { "xoa": true, "noi": "Thế là em đọc thơ rồi đấy. Bước một: chọn một hình ảnh, hoặc một chữ em thấy rõ nhất. Một thôi, đừng ôm cả bài.", "bang": "**Bước 1.** Chọn **một** hình ảnh, hoặc **một** chữ hay" },
@@ -122,7 +123,8 @@
     {
       "id": "b", "ten": "Đoạn cảm nghĩ năm câu",
       "giang": [
-        { "noi": "Hôm trước em chọn được một hình ảnh trong thơ rồi. Hôm nay mình viết thành một đoạn năm câu, đọc lên là thấy có em ở trong đó.", "bang": "**Đoạn cảm nghĩ năm câu**", "dang": "chao" },
+        { "mo": true, "noi": "Bài Cảm nghĩ về bài thơ sang phần hai rồi em: viết một đoạn cảm nghĩ, vừa đúng năm câu.", "dang": "chao" },
+        { "noi": "Hôm trước em chọn được một hình ảnh trong thơ rồi. Từ hình ảnh ấy, mình viết sao cho đọc lên là thấy có em ở trong đó.", "bang": "**Đoạn cảm nghĩ năm câu**" },
         { "xoa": true, "noi": "Hai bạn cùng viết về bài ca dao hoa sen. Em đọc cả hai đoạn đã nhé.", "cot": ["**Đoạn 1**\nBài ca dao rất hay. Nó nói về hoa sen. Hoa sen rất đẹp. Em rất thích bài này.", "**Đoạn 2**\nEm thích câu \"Gần bùn mà chẳng hôi tanh mùi bùn\". Đọc tới đó, em nhớ bác Tư nghèo mà nhặt được ví vẫn đem trả."], "cho": 9 },
         { "noi": "Nếu em là cô giáo, em chấm đoạn nào điểm cao hơn?", "dang": "nghi", "doan": true, "chon": ["Đoạn 1", "Đoạn 2"], "dap": ["Đoạn ấy không sai câu nào. Nhưng đem khen hoa hồng thì cũng viết y như vậy được, nên cô khó cho điểm cao.", "Cô cũng chấm thế. Có chữ của bài thơ, lại có bác Tư ngoài đời, chẳng ai viết giống được."] },
         { "xoa": true, "noi": "Cô chia đoạn thành năm việc, mỗi việc một câu, cho dễ nhớ: Tên, Chọn, Thấy, Nhớ, Kết.", "hinh": { "loai": "vo", "nhan": ["Tên", "Chọn", "Thấy", "Nhớ", "Kết"], "dong": ["Bài gì, của ai, nói về điều gì?", "Em thích câu nào, chữ nào nhất?", "Nó cho em thấy gì trong đầu?", "Nó làm em nhớ tới ai, chuyện gì?", "Đọc xong, em muốn gì, nghĩ gì?"] } },

@@ -9,7 +9,8 @@
       "id": "a",
       "ten": "Điều kiện xác định",
       "giang": [
-        { "dang": "chao", "noi": "Chào em! Em thử bấm máy tính, lấy năm chia cho không xem. Máy báo lỗi ngay. Máy xịn đến mấy cũng chịu. Vì sao vậy nhỉ?", "bang": "$~5 : 0 = ?$", "cho": 4 },
+        { "mo": true, "noi": "Chào em! Bài hôm nay là Phân thức và rút gọn. Muốn làm gì với phân thức, trước hết phải biết điều kiện xác định.", "dang": "chao" },
+        { "noi": "Em thử bấm máy tính, lấy năm chia cho không xem. Máy báo lỗi ngay. Máy xịn đến mấy cũng chịu. Vì sao vậy nhỉ?", "bang": "$~5 : 0 = ?$", "cho": 4 },
         { "noi": "Vì chẳng có số nào nhân với không mà lại ra năm cả. Nên từ lớp sáu, các thầy cô đã dặn: mẫu của phân số phải khác không.", "bang": "Mẫu **phải khác 0**" },
         { "xoa": true, "noi": "Lên lớp tám, em gặp phân thức. Nó là anh em ruột của phân số. Phân số có tử và mẫu là số. Còn phân thức có tử và mẫu là đa thức.", "cot": ["Phân số: $3/5$", "Phân thức: $(x + 1)/(x - 2)$"] },
         { "noi": "Đã là anh em thì chung luật nhà: mẫu phải khác không. Mẫu là số thì nhìn là biết ngay. Nhưng mẫu có chữ x, mà x thì thay đổi được.", "cot": ["Mẫu $5 != 0$", "Mẫu $x - 2 != 0$"] },
@@ -39,7 +40,8 @@
       "id": "b",
       "ten": "Rút gọn phân thức",
       "giang": [
-        { "dang": "chao", "noi": "Chào em! Hôm nay thầy đặt hai bài cạnh nhau. Bên trái là bài lớp sáu, em làm được rồi. Bên phải là bài lớp tám, trông hơi dữ. Để xem chúng có khác nhau thật không nhé.", "cot": ["$6/9$", "$(3x + 6)/(x^2 + 2x)$"] },
+        { "mo": true, "noi": "Nào, mình đi tiếp! Bài Phân thức và rút gọn, phần hai: rút gọn phân thức.", "dang": "chao" },
+        { "noi": "Hôm nay thầy đặt hai bài cạnh nhau. Bên trái là bài lớp sáu, em làm được rồi. Bên phải là bài lớp tám, trông hơi dữ. Để xem chúng có khác nhau thật không nhé.", "cot": ["$6/9$", "$(3x + 6)/(x^2 + 2x)$"] },
         { "noi": "Hồi lớp sáu em làm gì với bài bên trái? Viết sáu là hai nhân ba, chín là ba nhân ba, tức là viết thành tích. Vậy bên phải, em có viết thành tích được không?", "cho": 4 },
         { "noi": "Được chứ, bằng cách đặt nhân tử chung. Tử thì chung số ba. Mẫu thì chung chữ x. Hiện ra rồi kìa, cả trên lẫn dưới đều có cụm x cộng hai.", "cot": ["$= (2*3)/(3*3)$", "$= (3(x + 2))/(x(x + 2))$"] },
         { "dang": "mung", "noi": "Bên trái, chia cả tử và mẫu cho ba. Bên phải, chia cả tử và mẫu cho cụm x cộng hai. Hai bên làm y như nhau! Phân thức chỉ là phân số mặc thêm cái áo có chữ thôi.", "cot": ["$= 2/3$", "$= 3/x$"] },

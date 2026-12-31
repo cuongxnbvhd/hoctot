@@ -9,7 +9,8 @@
       "id": "a",
       "ten": "Bình phương rồi mới nhân",
       "giang": [
-        { "dang": "chao", "noi": "Chào em! Nam thả chiếc ô tô đồ chơi từ đỉnh dốc. Sau một giây, xe đi được hai đề xi mét. Em đoán xem, sau hai giây xe đi được bao nhiêu?", "bang": "Sau 1 giây: 2 dm\nSau 2 giây: ? dm", "doan": true, "chon": ["4 dm", "8 dm"], "dap": ["Bốn thì đúng nếu xe chạy đều. Nhưng xe lao dốc thì càng lúc càng nhanh cơ.", "Em đoán giỏi thế! Xe càng lao xuống càng nhanh, nên đi xa hơn hẳn."] },
+        { "mo": true, "noi": "Chào em! Hôm nay mình học bài Hàm số y bằng a x bình phương. Phần một: bình phương trước, rồi mới nhân.", "dang": "chao" },
+        { "noi": "Nam thả chiếc ô tô đồ chơi từ đỉnh dốc. Sau một giây, xe đi được hai đề xi mét. Em đoán xem, sau hai giây xe đi được bao nhiêu?", "bang": "Sau 1 giây: 2 dm\nSau 2 giây: ? dm", "doan": true, "chon": ["4 dm", "8 dm"], "dap": ["Bốn thì đúng nếu xe chạy đều. Nhưng xe lao dốc thì càng lúc càng nhanh cơ.", "Em đoán giỏi thế! Xe càng lao xuống càng nhanh, nên đi xa hơn hẳn."] },
         { "xoa": true, "noi": "Nam đo lại, được tám đề xi mét. Sau ba giây thì mười tám. Giây sau xe luôn đi xa hơn giây trước.", "hinh": { "loai": "bang", "hang": [["Thời gian (giây)", "1", "2", "3"], ["Quãng đường (dm)", "2", "8", "18"]] } },
         { "dang": "nghi", "noi": "Thời gian gấp đôi thì quãng đường gấp bốn. Thời gian gấp ba thì quãng đường gấp chín. Bốn với chín, em thấy quen không?", "bang": "Gấp 2 thì được gấp 4\nGấp 3 thì được gấp 9", "cho": 4 },
         { "xoa": true, "noi": "Toàn là số bình phương! Quãng đường chính là hai nhân với bình phương của thời gian.", "bang": "$2*1^2 = 2$\n$2*2^2 = 8$\n$2*3^2 = 18$" },
@@ -45,7 +46,8 @@
       "id": "b",
       "ten": "Biết y tìm x, biết cả hai tìm a",
       "giang": [
-        { "dang": "chao", "noi": "Chào em! Vẫn chiếc xe của Nam, sau x giây đi được hai x bình phương. Con dốc dài năm mươi đề xi mét. Sau mấy giây xe tới chân dốc?", "bang": "$~y = 2x^2$\nDốc dài 50 dm, tìm $x$", "cho": 4 },
+        { "mo": true, "noi": "Bài Hàm số y bằng a x bình phương, phần hai: biết y thì tìm x, biết cả hai thì tìm được a.", "dang": "chao" },
+        { "noi": "Vẫn chiếc xe của Nam, sau x giây đi được hai x bình phương. Con dốc dài năm mươi đề xi mét. Sau mấy giây xe tới chân dốc?", "bang": "$~y = 2x^2$\nDốc dài 50 dm, tìm $x$", "cho": 4 },
         { "xoa": true, "noi": "Lần này ngược lại: biết y rồi, đi tìm x. Thay y bằng năm mươi, chia hai vế cho hai, còn x bình phương bằng hai mươi lăm.", "bang": "$~2x^2 = 50$\n$~x^2 = 25$" },
         { "dang": "nghi", "noi": "Số nào bình phương lên bằng hai mươi lăm? Khoan đã, có mấy số như thế?", "cho": 4 },
         { "noi": "Có hai số: năm và âm năm. Nhưng x là thời gian, đâu có âm được. Vậy sau năm giây xe tới chân dốc.", "bang": "$~x = 5$ hoặc $~x = -5$\n$x$ là thời gian nên $~x = 5$" },

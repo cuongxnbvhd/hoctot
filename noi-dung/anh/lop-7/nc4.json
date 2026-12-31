@@ -3,7 +3,8 @@
   "y": [
     { "id": "a", "ten": "Từ và âm: quay quả địa cầu",
       "giang": [
-        { "noi": "Chào em! Hà quay quả địa cầu thật mạnh, nhắm mắt, chỉ bừa một ngón tay. Trúng đâu, cả nhóm đi du lịch bằng miệng tới đó!", "bang": "🌍 👉\n**English-speaking Countries**\nnhững nước nói tiếng Anh", "dang": "chao" },
+        { "mo": true, "noi": "Cô chào em! Hôm nay học bài Viết lại câu, lượt một. Phần một: những từ để kể về các nước, và giọng của câu hỏi.", "dang": "chao" },
+        { "noi": "Hà quay quả địa cầu thật mạnh, nhắm mắt, chỉ bừa một ngón tay. Trúng đâu, cả nhóm đi du lịch bằng miệng tới đó!", "bang": "🌍 👉\n**English-speaking Countries**\nnhững nước nói tiếng Anh" },
         { "xoa": true, "noi": "Lần đầu trúng nước Anh. Nhìn đâu cũng thấy thứ đã mấy trăm tuổi.", "noi_theo": 4, "tu": [{ "c": "capital", "am": "/ˈkæpɪtl/", "n": "thủ đô", "vd": "London is the **capital** of England." }, { "c": "castle", "am": "/ˈkɑːsl/", "n": "lâu đài", "tranh": "🏰", "vd": "We can see the **castle** from our window." }, { "c": "ancient", "am": "/ˈeɪnʃənt/", "n": "cổ xưa", "vd": "There is an **ancient** tree near the river." }] },
         { "xoa": true, "noi": "Quay lần hai, ngón tay rơi đúng nước Úc. Một bạn nhảy tưng tưng chào em, còn em bé thì thò đầu ra khỏi túi.", "noi_theo": 3, "tu": [{ "c": "kangaroo", "am": "/ˌkæŋɡəˈruː/", "n": "chuột túi", "tranh": "🦘", "vd": "The baby **kangaroo** is very cute." }, { "c": "native", "am": "/ˈneɪtɪv/", "n": "bản xứ", "vd": "Tom is a **native** speaker of English." }] },
         { "xoa": true, "noi": "Đi dọc bờ biển phía nam nước Úc, trời sập tối, một đàn chim lạch bạch từ dưới nước đi lên.", "noi_theo": 4, "tu": [{ "c": "coastline", "am": "/ˈkəʊstlaɪn/", "n": "đường bờ biển", "vd": "Vietnam has a very long **coastline**." }, { "c": "sunset", "am": "/ˈsʌnset/", "n": "hoàng hôn", "tranh": "🌇", "vd": "We watched the **sunset** by the sea." }, { "c": "penguin", "am": "/ˈpeŋɡwɪn/", "n": "chim cánh cụt", "tranh": "🐧", "vd": "A **penguin** can swim, but it can't fly." }] },
@@ -35,7 +36,8 @@
       ] },
     { "id": "b", "ten": "Cái bập bênh: so sánh đổi chiều",
       "giang": [
-        { "noi": "Chào em! Ở công viên, Nam ngồi một đầu bập bênh, bé Na ngồi đầu kia. Nam xuống thì Na lên tít, cười như nắc nẻ, đòi đổi đầu.", "bang": "⬇️ Nam ⚖️ Na ⬆️", "dang": "chao" },
+        { "mo": true, "noi": "Nam cao hơn Minh, vậy Minh thế nào với Nam? Bài Viết lại câu, lượt một, phần hai: so sánh đổi chiều.", "dang": "chao" },
+        { "noi": "Ở công viên, Nam ngồi một đầu bập bênh, bé Na ngồi đầu kia. Nam xuống thì Na lên tít, cười như nắc nẻ, đòi đổi đầu.", "bang": "⬇️ Nam ⚖️ Na ⬆️" },
         { "xoa": true, "noi": "Câu so sánh cũng có hai đầu như thế. Em nghe hai câu này, xem đổi đầu rồi thì chữ ở giữa ra sao.", "nghe": ["Nam is **taller** than Minh.", "Minh is **shorter** than Nam."], "cho": 5, "dang": "nghi" },
         { "noi": "Hai câu ấy nói cùng một chuyện hay hai chuyện?", "doan": true, "chon": ["Hai chuyện", "Cùng một chuyện"], "dang": "nghi", "dap": ["Em tưởng tượng hai bạn đứng cạnh nhau xem. Câu nào thì người cao hơn cũng là Nam cả.", "Đúng rồi! Người cao hơn vẫn là Nam. Chỉ có cách nói là đổi."] },
         { "xoa": true, "noi": "Vậy đổi hai người cho nhau thì chữ tả cũng phải lật sang chữ ngược nghĩa. Lật cả hai bên, bập bênh mới giữ nguyên nghĩa.", "cot": ["⚖️ **cặp ngược**\ntall – short\nbig – small\nold – young", "⚖️ **cặp ngược**\nfast – slow\nhot – cold\neasy – difficult"] },
@@ -81,7 +83,8 @@
       ] },
     { "id": "c", "ten": "Một món quà, hai cách gói",
       "giang": [
-        { "noi": "Chào em! Sinh nhật Lan, Mai với Nam mua chung một con gấu. Nam bọc giấy đỏ, Mai chê, bóc ra bọc giấy xanh. Con gấu bên trong thì vẫn thế.", "bang": "🎁 🟥 → 🎁 🟦\n🧸 vẫn một con gấu", "dang": "chao" },
+        { "mo": true, "noi": "Phần ba của bài Viết lại câu, lượt một: đổi [there is] sang [have], [my] sang [mine], mà nghĩa vẫn thế.", "dang": "chao" },
+        { "noi": "Sinh nhật Lan, Mai với Nam mua chung một con gấu. Nam bọc giấy đỏ, Mai chê, bóc ra bọc giấy xanh. Con gấu bên trong thì vẫn thế.", "bang": "🎁 🟥 → 🎁 🟦\n🧸 vẫn một con gấu" },
         { "xoa": true, "noi": "Câu chữ cũng gói được hai kiểu. Em nghe xem hai câu này gói cùng một món quà gì.", "nghe": ["**There are** ten rooms in the castle.", "The castle **has** ten rooms."], "cho": 5, "dang": "nghi" },
         { "noi": "Câu dưới có ai đứng đầu câu?", "doan": true, "chon": ["Mười căn phòng", "Toà lâu đài"], "dang": "nghi", "dap": ["Em nhìn lại chữ mở đầu xem. Chỗ chốn ở cuối câu trên đã chạy lên đứng đầu rồi.", "Chính nó! Chỗ chốn chạy lên đầu, rồi dùng chữ có là [has]."] },
         { "xoa": true, "noi": "Cặp giấy gói thứ nhất. Ở đâu có gì thì [there is], [there are]. Đưa chỗ chốn lên đầu thì chuyển sang [have], [has].", "bang": "There **are** thirty students **in my class**.\n→ **My class has** thirty students." },

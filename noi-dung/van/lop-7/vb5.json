@@ -9,11 +9,11 @@
       "id": "a",
       "ten": "Tán thành: đừng chỉ vỗ tay theo",
       "giang": [
+        { "mo": true, "noi": "Cô trò mình sang bài Bàn một chuyện đời sống. Phần một: tán thành, nhưng đừng chỉ vỗ tay theo.", "dang": "chao" },
         {
           "xoa": true,
           "noi": "Cô hỏi: ai đồng ý với bạn Lan? Cả lớp giơ tay rào rào. Cô hỏi tiếp: vì sao? Nam đứng lên: thưa cô, vì bạn Lan nói đúng ạ!",
-          "bang": "Cô: “Vì sao em đồng ý?”\nNam: “Vì bạn nói **đúng** ạ!”",
-          "dang": "chao"
+          "bang": "Cô: “Vì sao em đồng ý?”\nNam: “Vì bạn nói **đúng** ạ!”"
         },
         {
           "xoa": true,
@@ -651,11 +651,11 @@
       "id": "b",
       "ten": "Phản đối: bẻ ý kiến, không bẻ người",
       "giang": [
+        { "mo": true, "noi": "Không đồng ý thì nói sao cho phải? Bài Bàn một chuyện đời sống, phần hai: bẻ ý kiến, không bẻ người.", "dang": "chao" },
         {
           "xoa": true,
           "noi": "Minh bảo: đá bóng thì cần gì học Văn. Hà đốp lại: cậu ngốc thế! Hai bạn giận nhau, còn chuyện học Văn thì vẫn chưa ai nói tới.",
-          "bang": "Minh: “Đá bóng thì cần gì học Văn.”\nHà: “Cậu **ngốc** thế!”",
-          "dang": "chao"
+          "bang": "Minh: “Đá bóng thì cần gì học Văn.”\nHà: “Cậu **ngốc** thế!”"
         },
         {
           "xoa": true,
@@ -1277,11 +1277,11 @@
       "id": "c",
       "ten": "Bàn về một thói xấu",
       "giang": [
+        { "mo": true, "noi": "Phần ba của bài Bàn một chuyện đời sống, em ạ: viết về một thói xấu, để người ta muốn bỏ.", "dang": "chao" },
         {
           "xoa": true,
           "noi": "Nhà có cái vòi rỉ nước. Bố không đứng mắng cái vòi. Bố xem nó rỉ ở đâu, vì sao rỉ, tốn bao nhiêu nước, rồi lấy đồ ra sửa.",
-          "bang": "Tách… tách… tách…",
-          "dang": "chao"
+          "bang": "Tách… tách… tách…"
         },
         {
           "xoa": true,

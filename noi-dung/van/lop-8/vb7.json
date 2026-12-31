@@ -16,11 +16,11 @@
         "chu": [["cổ thụ","cây to, sống đã lâu năm"],["lồng","cái này đan vào trong cái kia"],["nỗi nước nhà","việc của đất nước"]]
       },
       "giang": [
+        { "mo": true, "noi": "Chào em nhé! Bài hôm nay là Viết về một bài thơ. Phần một: phân tích một bài thơ Đường luật.", "dang": "chao" },
         {
           "xoa": true,
           "noi": "Bà hỏi: bài thơ này hay ở đâu hả Nam? Nam đáp: dạ, tức là có cỏ, có cây, có đá, có hoa ạ. Bà bảo: thế để bà đọc thơ còn hơn!",
-          "bang": "“Cỏ cây chen đá, lá chen hoa”\nNam: “Tức là có cỏ, có cây, có đá, có hoa ạ.”",
-          "dang": "chao"
+          "bang": "“Cỏ cây chen đá, lá chen hoa”\nNam: “Tức là có cỏ, có cây, có đá, có hoa ạ.”"
         },
         {
           "xoa": true,
@@ -587,11 +587,11 @@
         ]
       },
       "giang": [
+        { "mo": true, "noi": "Học nốt bài Viết về một bài thơ em nhé. Phần hai: phân tích một bài thơ trào phúng.", "dang": "chao" },
         {
           "xoa": true,
           "noi": "Em Bi làm đổ cả cốc sữa. Nam bảo: giỏi quá, lau bàn bằng sữa cơ đấy! Em Bi tưởng khen, vỗ tay. Cả nhà cười.",
-          "bang": "Nam: “**Giỏi quá**, lau bàn bằng sữa cơ đấy!”",
-          "dang": "chao"
+          "bang": "Nam: “**Giỏi quá**, lau bàn bằng sữa cơ đấy!”"
         },
         {
           "xoa": true,

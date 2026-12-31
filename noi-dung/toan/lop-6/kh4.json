@@ -9,7 +9,8 @@
       "id": "a",
       "ten": "Cắt ra rồi cộng lại",
       "giang": [
-        { "dang": "chao", "noi": "Chào em! Phòng khách nhà Nam trông như chiếc ủng, có một góc thụt vào. Bố Nam muốn lát sàn gỗ cho căn phòng ấy.", "hinh": { "loai": "phang", "diem": { "a": "0 0", "b": "8 0", "c": "8 3", "d": "4 3", "e": "4 7", "f": "0 7", "g": "0 3", "k": "4 0" }, "doan": "abcdefa", "cao": 200 } },
+        { "mo": true, "noi": "Có hình nào nhìn vào là rối không em? Bài Hình ghép và hình khoét sẽ gỡ cho em. Phần một: tính diện tích hình ghép.", "dang": "chao" },
+        { "noi": "Phòng khách nhà Nam trông như chiếc ủng, có một góc thụt vào. Bố Nam muốn lát sàn gỗ cho căn phòng ấy.", "hinh": { "loai": "phang", "diem": { "a": "0 0", "b": "8 0", "c": "8 3", "d": "4 3", "e": "4 7", "f": "0 7", "g": "0 3", "k": "4 0" }, "doan": "abcdefa", "cao": 200 } },
         { "noi": "Hình chiếc ủng thì làm gì có công thức. Theo em, bố Nam phải tính sao?", "doan": true, "chon": ["Cắt nhỏ ra", "Chịu thôi"], "dap": ["Đúng ý thầy! Cắt ra thành hình quen thuộc là tính được ngay.", "Đừng chịu thua sớm thế! Mình cầm bút kẻ thử một đường xem."] },
         { "xoa": true, "hinh": { "loai": "phang", "dut": "gd", "to": ["abcg", "gdef"], "diem": { "a": "0 0", "b": "8 0", "c": "8 3", "d": "4 3", "e": "4 7", "f": "0 7", "g": "0 3", "k": "4 0" }, "doan": "abcdefa", "cao": 200 }, "noi": "Kẻ một đường thôi, là hiện ra hai hình chữ nhật quen thuộc." },
         { "xoa": true, "hinh": { "loai": "phang", "dut": "gd", "to": ["abcg", "gdef"], "do": { "ab": "8 m", "bc": "3 m", "de": "4 m", "ef": "4 m" }, "diem": { "a": "0 0", "b": "8 0", "c": "8 3", "d": "4 3", "e": "4 7", "f": "0 7", "g": "0 3", "k": "4 0" }, "doan": "abcdefa", "cao": 120 }, "bang": "$8 * 3 = 24$ và $4 * 4 = 16$\n$24 + 16 = 40$ (m²)", "noi": "Hình dưới dài tám, rộng ba, được hai mươi tư. Hình trên dài bốn, rộng bốn, được mười sáu. Cộng lại là bốn mươi mét vuông." },
@@ -40,7 +41,8 @@
       "id": "b",
       "ten": "Khoét ra thì trừ đi",
       "giang": [
-        { "dang": "chao", "noi": "Chào em! Hà có bức tranh lồng trong khung gỗ. Hà muốn sơn lại cái khung, chỉ cái khung thôi, đừng dây vào tranh.", "hinh": { "loai": "phang", "diem": { "d": "0 0", "c": "9 0", "b": "9 6", "a": "0 6", "e": "1 5", "f": "8 5", "g": "8 1", "h": "1 1" }, "doan": "abcda efghe", "to": ["abcd efgh"], "cao": 200 } },
+        { "mo": true, "noi": "Chào em! Bài Hình ghép và hình khoét, phần hai: tính diện tích những hình bị khoét.", "dang": "chao" },
+        { "noi": "Hà có bức tranh lồng trong khung gỗ. Hà muốn sơn lại cái khung, chỉ cái khung thôi, đừng dây vào tranh.", "hinh": { "loai": "phang", "diem": { "d": "0 0", "c": "9 0", "b": "9 6", "a": "0 6", "e": "1 5", "f": "8 5", "g": "8 1", "h": "1 1" }, "doan": "abcda efghe", "to": ["abcd efgh"], "cao": 200 } },
         { "noi": "Cắt khung thành bốn thanh gỗ rồi cộng cũng được. Theo em có cách nào nhanh hơn không?", "doan": true, "chon": ["Có chứ", "Chắc là không"], "dap": ["Tự tin đấy! Mình xem có trùng ý em không nhé.", "Có đấy em ạ, mà lại nhanh hơn nhiều. Em xem nhé."] },
         { "xoa": true, "hinh": { "loai": "phang", "diem": { "d": "0 0", "c": "9 0", "b": "9 6", "a": "0 6", "e": "1 5", "f": "8 5", "g": "8 1", "h": "1 1" }, "doan": "abcda efghe", "to": ["abcd efgh"], "do": { "ab": "9 dm", "bc": "6 dm", "ef": "7 dm", "he": "4 dm" }, "cao": 120 }, "bang": "Khung = cả tấm trừ tranh", "noi": "Lấy cả tấm to, trừ đi phần tranh ở giữa. Phần còn lại đúng là cái khung!" },
         { "bang": "$9 * 6 - 7 * 4 = 54 - 28 = 26$ (dm²)", "noi": "Cả tấm: chín nhân sáu, năm mươi tư. Tranh dài bảy, rộng bốn, được hai mươi tám. Vậy khung còn hai mươi sáu đề xi mét vuông." },

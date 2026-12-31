@@ -14,7 +14,7 @@ Mẫu để bắt chước: `noi-dung/toan/lop-6/ps1.json` ý a (bài mở đầ
 
 ## 2. Lời giảng
 
-Bản đầu tiên từng bị chê là như máy đọc. Bản được duyệt đi theo sáu bước:
+Bản đầu tiên từng bị chê là như máy đọc. Bản được duyệt mở bằng một lời chào, rồi đi theo sáu bước:
 
 1. **Gợi tò mò** bằng một chuyện thật hoặc một câu đố, cho em đoán trước khi học.
 2. **Cho em nhìn và tự phát hiện**, hỏi rồi chờ em nghĩ, chưa vội nêu quy tắc.
@@ -22,6 +22,13 @@ Bản đầu tiên từng bị chê là như máy đọc. Bản được duyệt
 4. **Làm mẫu và nói ra cách nghĩ**: nhìn vào đâu trước, vì sao làm bước đó.
 5. **Em thử ngay** bằng một câu hỏi giữa giờ.
 6. **Dặn lỗi hay gặp, rồi chốt**: học xong dùng vào việc gì.
+
+**Lời chào** (31/12/2026) là nhịp đầu của mọi bài giảng, để ai nghe cũng biết đang học bài nào: `{ "mo": true, "noi": "Hôm nay mình học bài Hình nón. Phần một: ngắm chiếc nón lá, và làm quen với đường sinh.", "dang": "chao" }`. Bảng tự hiện tên bài, tên phần, sang nhịp sau tự xoá. Khi đếm 10 đến 14 nhịp thì không kể nhịp này.
+
+- Nói đủ tên chặng và phần này học gì, một tới ba câu ngắn, dưới 150 ký tự. Nói số phần thì phải đúng thứ tự ý. Tên có số, ký hiệu thì viết bằng chữ như mọi lời giảng.
+- Lời chào em chỉ để ở phần một của chặng, và cũng không phải bài nào cũng dùng. Phần hai trở đi vào thẳng bằng một câu hỏi, một câu nối hay một nhận xét: học liền hai phần mà thầy cô lại chào như mới gặp thì gượng. Ví dụ phần hai: "Mặt cầu cong khắp nơi, không trải phẳng ra được. Bài Hình cầu, phần hai: mượn quả cam để tính diện tích."
+- Mỗi bài một câu riêng, cả app không câu nào trùng câu nào. Đổi cách mở đầu: khi chào, khi hỏi một câu, khi rủ lấy vở, lấy com pa, khi nhắc bài trước. Mấy bài liền nhau không mở giống nhau.
+- Nhịp ngay sau vào thẳng chuyện: không chào lại, không "Hôm nay mình học", không nhắc lại điều lời chào vừa nói. Lời chào cũng đừng nói lộ câu đố của nhịp ấy.
 
 Cách viết:
 
@@ -114,6 +121,7 @@ Cách viết:
 
 | Thêm vào nhịp | Tác dụng |
 |---|---|
+| `"mo": true` | lời chào, chỉ ở nhịp đầu tiên: bảng hiện to tên chặng và tên ý (mục 2) |
 | `"xoa": true` | xoá bảng trước khi viết |
 | `"cot": ["$3/5$", "$(x + 1)/(x - 2)$"]` | hai cột cạnh nhau để so sánh; nhịp sau viết `$= ...$` thì nối tiếp cột đó |
 | `"hinh": {"loai": "thanh", "ds": [{"tu": 3, "mau": 4, "nhan": "$3/4$"}]}` | thanh chia phần, tô màu 3 trong 4 phần |

@@ -9,7 +9,8 @@
       "id": "a",
       "ten": "Mỗi giá trị gặp mấy lần?",
       "giang": [
-        { "dang": "chao", "noi": "Chào em! Cả mùa giải, đội bóng của Nam đá hai mươi trận. Trận nào Nam cũng ghi lại số bàn thắng của đội mình. Nhìn dãy số này mà hoa cả mắt!", "bang": "Số bàn thắng của 20 trận", "hinh": { "loai": "solieu", "so": ["1", "2", "0", "1", "3", "1", "2", "1", "0", "2", "1", "4", "2", "1", "0", "3", "1", "2", "1", "2"] } },
+        { "mo": true, "noi": "Chào em! Hôm nay học bài Bảng, biểu đồ tần số. Phần một hỏi rất đơn giản: mỗi giá trị gặp mấy lần?", "dang": "chao" },
+        { "noi": "Cả mùa giải, đội bóng của Nam đá hai mươi trận. Trận nào Nam cũng ghi lại số bàn thắng của đội mình. Nhìn dãy số này mà hoa cả mắt!", "bang": "Số bàn thắng của 20 trận", "hinh": { "loai": "solieu", "so": ["1", "2", "0", "1", "3", "1", "2", "1", "0", "2", "1", "4", "2", "1", "0", "3", "1", "2", "1", "2"] } },
         { "noi": "Đố em đoán nhanh, đừng đếm vội: đội của Nam hay ghi được mấy bàn nhất?", "doan": true, "chon": ["1 bàn", "2 bàn"], "dap": ["Mắt em tinh đấy. Nhưng nhìn áng chừng thì chưa chắc, mình đếm cho rõ nhé.", "Số hai cũng gặp nhiều thật. Muốn biết có nhiều nhất không thì phải đếm thôi."] },
         { "xoa": true, "noi": "Thầy đếm rồi đây. Có ba trận không bàn nào, tám trận một bàn, sáu trận hai bàn, hai trận ba bàn, và một trận bốn bàn.", "hinh": { "loai": "bang", "hang": [["Số bàn thắng", "0", "1", "2", "3", "4"], ["Tần số", "3", "8", "6", "2", "1"]] } },
         { "noi": "Số lần một giá trị xuất hiện gọi là tần số của giá trị ấy. Ở đây giá trị một xuất hiện tám lần, nên tần số của nó là tám.", "bang": "**Tần số** của một giá trị: số lần nó xuất hiện" },
@@ -43,7 +44,8 @@
       "id": "b",
       "ten": "Vẽ và đọc biểu đồ tần số",
       "giang": [
-        { "dang": "chao", "noi": "Chào em! Sắp hội thao, lớp Hà đặt giày cho cả lớp. Hà hỏi cỡ giày từng bạn, rồi lập bảng tần số gửi cho cửa hàng.", "hinh": { "loai": "bang", "hang": [["Cỡ giày", "36", "37", "38", "39", "40", "41"], ["Tần số", "4", "9", "12", "8", "5", "2"]] } },
+        { "mo": true, "noi": "Cầm bút chì lên nào em! Bài Bảng, biểu đồ tần số, phần hai: vẽ và đọc biểu đồ tần số.", "dang": "chao" },
+        { "noi": "Sắp hội thao, lớp Hà đặt giày cho cả lớp. Hà hỏi cỡ giày từng bạn, rồi lập bảng tần số gửi cho cửa hàng.", "hinh": { "loai": "bang", "hang": [["Cỡ giày", "36", "37", "38", "39", "40", "41"], ["Tần số", "4", "9", "12", "8", "5", "2"]] } },
         { "noi": "Cô bán hàng bảo: cháu vẽ ra cho cô, cô liếc một cái là hiểu. Theo em, nên vẽ biểu đồ nào?", "doan": true, "chon": ["Biểu đồ cột", "Biểu đồ đoạn thẳng"], "dap": ["Vẽ cột được đấy. Mà vẽ đoạn thẳng cũng được, thầy cho em xem cả hai.", "Vẽ đoạn thẳng được đấy. Mà vẽ cột cũng được, thầy cho em xem cả hai."] },
         { "xoa": true, "noi": "Vẽ cột trước. Trục ngang ghi các giá trị, ở đây là cỡ giày. Trục đứng ghi tần số. Mỗi cột cao đúng bằng tần số của nó.", "hinh": { "loai": "cot", "ten": ["36", "37", "38", "39", "40", "41"], "so": ["4", "9", "12", "8", "5", "2"], "den": 12, "buoc": 2, "don_vi": "Tần số (bạn)", "cao": 170, "ghi": true } },
         { "noi": "Liếc một cái là thấy: cột ba mươi tám cao nhất. Cỡ ấy nhiều bạn đi nhất, tới mười hai bạn." },

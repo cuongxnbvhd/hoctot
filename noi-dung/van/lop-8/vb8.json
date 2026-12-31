@@ -9,11 +9,11 @@
       "id": "a",
       "ten": "Nói cho người chưa biết hiểu",
       "giang": [
+        { "mo": true, "noi": "Chào em! Hôm nay học bài Giới thiệu, tường trình. Phần một: nói sao cho người chưa biết cũng hiểu.", "dang": "chao" },
         {
           "xoa": true,
           "noi": "Nam dạy bà chơi ô ăn quan: thì bà cứ rải sỏi đi, rồi ăn thôi ạ! Bà bốc một viên sỏi lên, ngắm nghía: ăn thế nào, răng bà yếu lắm.",
-          "bang": "Nam: “Bà cứ **rải**, rồi **ăn** thôi ạ!”\nBà: “Ăn thế nào?”",
-          "dang": "chao"
+          "bang": "Nam: “Bà cứ **rải**, rồi **ăn** thôi ạ!”\nBà: “Ăn thế nào?”"
         },
         {
           "xoa": true,
@@ -540,11 +540,11 @@
       "id": "d",
       "ten": "Vì sao lại có cầu vồng",
       "giang": [
+        { "mo": true, "noi": "Em thấy cầu vồng bao giờ chưa? Bài Giới thiệu, tường trình, phần hai: giải thích vì sao lại có cầu vồng.", "dang": "chao" },
         {
           "xoa": true,
           "noi": "Mưa vừa tạnh, em Bi chỉ lên trời reo: ai vẽ đẹp thế? Nam bảo: chẳng ai vẽ cả, tự nhiên nó có thôi. Em Bi nhíu mày: tự nhiên là ai?",
-          "bang": "Em Bi: “Ai vẽ thế?”\nNam: “**Tự nhiên** nó có thôi.”\nEm Bi: “Tự nhiên là ai?”",
-          "dang": "chao"
+          "bang": "Em Bi: “Ai vẽ thế?”\nNam: “**Tự nhiên** nó có thôi.”\nEm Bi: “Tự nhiên là ai?”"
         },
         {
           "xoa": true,
@@ -1084,11 +1084,11 @@
       "id": "b",
       "ten": "Viết bản tường trình",
       "giang": [
+        { "mo": true, "noi": "Bài Giới thiệu, tường trình tới phần ba rồi em: viết một bản tường trình, chuyện sao kể vậy.", "dang": "chao" },
         {
           "xoa": true,
           "noi": "Choang! Cửa kính lớp vỡ tan. Cô hỏi chuyện gì. Nam bảo: tại Minh. Minh bảo: tại quả bóng. Hà bảo: tại trời hôm nay nhiều gió ạ.",
-          "bang": "Nam: “Tại **Minh**!”\nMinh: “Tại **quả bóng**!”\nHà: “Tại **gió** ạ!”",
-          "dang": "chao"
+          "bang": "Nam: “Tại **Minh**!”\nMinh: “Tại **quả bóng**!”\nHà: “Tại **gió** ạ!”"
         },
         {
           "xoa": true,
@@ -1591,11 +1591,11 @@
       "id": "c",
       "ten": "Viết bản kiến nghị",
       "giang": [
+        { "mo": true, "noi": "Muốn xin điều gì cho cả lớp thì viết thế nào? Bài Giới thiệu, tường trình, phần bốn: bản kiến nghị.", "dang": "chao" },
         {
           "xoa": true,
           "noi": "Cái quạt lớp em kêu cọt kẹt cả tháng. Ngày nào cũng có người than: quạt với chả quạt! Than xong, ai lại ngồi vào chỗ nấy. Quạt vẫn kêu.",
-          "bang": "“Quạt với chả quạt!”\nCọt kẹt… cọt kẹt…",
-          "dang": "chao"
+          "bang": "“Quạt với chả quạt!”\nCọt kẹt… cọt kẹt…"
         },
         {
           "xoa": true,

@@ -3,7 +3,8 @@
   "y": [
     { "id": "a", "ten": "Từ và âm: cuộc gọi đứng hình",
       "giang": [
-        { "noi": "Chào em! Lớp Mai gọi có hình cho một lớp bên Nhật. Mai vừa há miệng định chào thì mạng đơ, cả hai lớp ngắm cái miệng ấy suốt một phút!", "bang": "📹 😮\n**Communication in the Future**\ngiao tiếp trong tương lai", "dang": "chao" },
+        { "mo": true, "noi": "Chào em! Mình học bài Viết lại câu, lượt hai. Phần một: từ và âm, trong một cuộc gọi đứng hình.", "dang": "chao" },
+        { "noi": "Lớp Mai gọi có hình cho một lớp bên Nhật. Mai vừa há miệng định chào thì mạng đơ, cả hai lớp ngắm cái miệng ấy suốt một phút!", "bang": "📹 😮\n**Communication in the Future**\ngiao tiếp trong tương lai" },
         { "xoa": true, "noi": "Trước giờ gọi, cô dặn mang đủ đồ nghề. Có bạn quên cắm sạc, máy còn đúng một phần trăm.", "noi_theo": 4, "tu": [{ "c": "charge", "am": "/tʃɑːdʒ/", "n": "sạc pin", "tranh": "🔋", "vd": "I **charge** my phone every night." }, { "c": "tablet", "am": "/ˈtæblət/", "n": "máy tính bảng", "vd": "We read books on a **tablet**." }, { "c": "smartphone", "am": "/ˈsmɑːtfəʊn/", "n": "điện thoại thông minh", "tranh": "📱", "vd": "My grandfather has a new **smartphone**." }] },
         { "xoa": true, "noi": "Rồi chuông reo, bên kia hiện lên. Bấm một cái là thấy nhau liền, dù cách nhau cả một vùng biển.", "noi_theo": 3, "tu": [{ "c": "video call", "am": "/ˈvɪdiəʊ kɔːl/", "n": "cuộc gọi có hình", "tranh": "📹", "vd": "We had a **video call** with our aunt." }, { "c": "instantly", "am": "/ˈɪnstəntli/", "n": "ngay lập tức", "vd": "She answered me **instantly**." }] },
         { "xoa": true, "noi": "Hai lớp cùng cười, mà nói thì chẳng ai hiểu ai. Mai bèn lấy máy ra dịch, bạn bên kia giơ hình mặt cười.", "noi_theo": 3, "tu": [{ "c": "language barrier", "am": "/ˈlæŋɡwɪdʒ ˌbæriə/", "n": "rào cản ngôn ngữ", "vd": "We use our hands when there is a **language barrier**." }, { "c": "translate", "am": "/trænzˈleɪt/", "n": "dịch", "vd": "Can you **translate** this song?" }, { "c": "emoji", "am": "/ɪˈməʊdʒi/", "n": "hình cảm xúc", "tranh": "😀", "vd": "I like this yellow **emoji**." }] },
@@ -35,7 +36,8 @@
       ] },
     { "id": "b", "ten": "Một ý, hai cách nói",
       "giang": [
-        { "noi": "Chào em! Bà ngoại Mai bán bánh rán. Có chú khách Tây ăn một miếng, mắt sáng lên, nói một tràng. Bà quay sang Mai cầu cứu.", "bang": "👵 🍩 👨‍🦰 💬", "dang": "chao" },
+        { "mo": true, "noi": "Một ý mà nói được hai cách. Bài Viết lại câu, lượt hai, phần hai, mình tập đúng việc ấy.", "dang": "chao" },
+        { "noi": "Bà ngoại Mai bán bánh rán. Có chú khách Tây ăn một miếng, mắt sáng lên, nói một tràng. Bà quay sang Mai cầu cứu.", "bang": "👵 🍩 👨‍🦰 💬" },
         { "xoa": true, "noi": "Bà chưa kịp hiểu, chú lại nói một câu khác. Em nghe thử xem chú có đổi ý không.", "nghe": ["I **enjoy** eating cakes!", "I **am keen on** eating cakes!"], "cho": 5, "dang": "nghi" },
         { "noi": "Hai câu ấy, nghĩa thế nào với nhau?", "doan": true, "chon": ["Khác nhau", "Như nhau"], "dang": "nghi", "dap": ["Nghe khác thật, nhưng câu nào chú cũng đang thích ăn bánh cả. Mai dịch một lần là đủ.", "Đúng rồi! Câu nào cũng là chú thích ăn bánh. Một ý, hai cái khung."] },
         { "xoa": true, "noi": "Mai nhớ ba ngón tay: giữ nghĩa, đổi khung, soát thì. Khung bên phải phải mở cổng nhà Be. Còn đuôi [ing] thì bên nào cũng có.", "cot": ["😋 **enjoy**, **like**\nI enjoy cook**ing**.\nHe likes cook**ing**.", "😋 **keen on**, **fond of**\nI **am** keen on cook**ing**.\nHe **is** fond of cook**ing**."] },
@@ -82,7 +84,8 @@
       ] },
     { "id": "c", "ten": "Bẻ lái mà không lạc đường",
       "giang": [
-        { "noi": "Chào em! Bố chở Nam về nhà bà thì gặp biển cấm đường. Bố bẻ lái sang lối bờ đê. Nam níu áo bố: lạc mất thôi bố ơi!", "bang": "🛵 🚧 ↪️", "dang": "chao" },
+        { "mo": true, "noi": "Bài Viết lại câu, lượt hai, phần ba: thay [so] bằng [because], [but] bằng [although], ý vẫn giữ nguyên.", "dang": "chao" },
+        { "noi": "Bố chở Nam về nhà bà thì gặp biển cấm đường. Bố bẻ lái sang lối bờ đê. Nam níu áo bố: lạc mất thôi bố ơi!", "bang": "🛵 🚧 ↪️" },
         { "xoa": true, "noi": "Bố cười: đường nào cũng về nhà bà. Câu cũng thế, em nghe hai câu này xem có về cùng một chỗ không.", "nghe": ["It was raining**, so** we stayed at home.", "We stayed at home **because** it was raining."], "cho": 6, "dang": "nghi" },
         { "noi": "Nghĩa y nguyên. Vậy cái gì đã đổi chỗ?", "doan": true, "chon": ["Hai nửa câu", "Chẳng có gì"], "dang": "nghi", "dap": ["Đúng rồi! Nửa trời mưa đang đứng đầu thì chạy ra cuối, đứng sau [because].", "Em nhìn lại xem trời mưa đứng ở đâu nhé. Câu trên nó ở đầu, câu dưới nó chạy ra cuối rồi."] },
         { "xoa": true, "noi": "[So] đứng ngay trước kết quả, [because] đứng ngay trước lí do. Để chữ nối ở giữa câu thì bẻ lái phải đổi chỗ hai nửa.", "bang": "🌧️ lí do, **so** 🏠 kết quả\n🏠 kết quả **because** 🌧️ lí do" },

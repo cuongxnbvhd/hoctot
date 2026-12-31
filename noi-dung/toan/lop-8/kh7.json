@@ -9,7 +9,8 @@
       "id": "a",
       "ten": "Tìm chiều cao nhờ Pythagore",
       "giang": [
-        { "dang": "chao", "noi": "Chào em, lên lớp tám rồi! Thầy muốn may lá cờ hình tam giác cân: hai cạnh bên năm, cạnh đáy sáu đề xi mét. Hết bao nhiêu vải?", "hinh": { "loai": "phang", "diem": { "B": "-3 0", "C": "3 0", "A": "0 4" }, "doan": "ABCA", "bang": "AB AC", "do": { "AB": "5 dm", "AC": "5 dm", "BC": "6 dm" }, "cao": 200 } },
+        { "mo": true, "noi": "Chào em, lên lớp tám rồi! Bài đầu tiên là Diện tích và đồng dạng. Phần một: tìm chiều cao nhờ ông Pi ta go.", "dang": "chao" },
+        { "noi": "Thầy muốn may lá cờ hình tam giác cân: hai cạnh bên năm, cạnh đáy sáu đề xi mét. Hết bao nhiêu vải?", "hinh": { "loai": "phang", "diem": { "B": "-3 0", "C": "3 0", "A": "0 4" }, "doan": "ABCA", "bang": "AB AC", "do": { "AB": "5 dm", "AC": "5 dm", "BC": "6 dm" }, "cao": 200 } },
         { "xoa": true, "bang": "$~S = (a * h)/2$\nĐáy $~a = 6$, chiều cao $~h = ?$", "cho": 4, "noi": "Diện tích tam giác cần đáy và chiều cao. Đáy thì có rồi, là sáu. Thế còn chiều cao, đề giấu ở đâu nhỉ?" },
         { "xoa": true, "hinh": { "loai": "phang", "cam": "AH", "vuong": "AHC", "do": { "AB": "5 dm", "HC": "3 dm" }, "bang": "BH HC", "diem": { "B": "-3 0", "C": "3 0", "A": "0 4", "H": "0 0" }, "doan": "ABCA", "cao": 120 }, "noi": "Đề không cho thì mình tự tìm. Kẻ đường cao từ đỉnh. Tam giác cân nên nó rơi đúng giữa đáy, chia sáu thành ba và ba." },
         { "bang": "$~AH^2 = 5^2 - 3^2 = 16 = 4^2$\nnên $~AH = 4$ (dm)", "noi": "Thấy tam giác vuông chưa? Cạnh huyền năm, một cạnh góc vuông ba. Gọi ông Pi ta go ra là có chiều cao ngay." },
@@ -40,7 +41,8 @@
       "id": "b",
       "ten": "Phóng to thì tốn gấp mấy?",
       "giang": [
-        { "dang": "chao", "noi": "Chào em! Cô chủ quán trà sữa có tấm biển nhỏ. Cô muốn làm tấm mới y như thế, dài gấp đôi, rộng cũng gấp đôi.", "hinh": { "loai": "phang", "diem": { "a": "0 0", "b": "3 0", "c": "3 2", "d": "0 2", "e": "5 0", "f": "11 0", "g": "11 4", "h": "5 4" }, "doan": "abcda efghe", "to": ["abcd"], "cao": 200 } },
+        { "mo": true, "noi": "Phóng to một hình thì diện tích thay đổi ra sao? Đó là phần hai của bài Diện tích và đồng dạng.", "dang": "chao" },
+        { "noi": "Cô chủ quán trà sữa có tấm biển nhỏ. Cô muốn làm tấm mới y như thế, dài gấp đôi, rộng cũng gấp đôi.", "hinh": { "loai": "phang", "diem": { "a": "0 0", "b": "3 0", "c": "3 2", "d": "0 2", "e": "5 0", "f": "11 0", "g": "11 4", "h": "5 4" }, "doan": "abcda efghe", "to": ["abcd"], "cao": 200 } },
         { "noi": "Sơn tấm cũ hết đúng một hộp sơn. Theo em, sơn tấm mới hết mấy hộp?", "doan": true, "chon": ["Hai hộp", "Bốn hộp"], "dap": ["Cô chủ quán cũng nghĩ vậy, nên mua thiếu sơn mất rồi! Mình xem vì sao nhé.", "Em cứu cô chủ quán một chuyến ra cửa hàng rồi đấy! Mình xem vì sao nhé."] },
         { "xoa": true, "hinh": { "loai": "phang", "diem": { "e": "0 0", "f": "6 0", "g": "6 4", "h": "0 4", "i": "3 0", "j": "3 4", "k": "0 2", "l": "6 2", "m": "3 2" }, "doan": "efghe", "dut": "ij kl", "to": ["eimk"], "cao": 155 }, "bang": "$2 * 2 = 4$ (lần)", "noi": "Đặt thử tấm cũ lên tấm mới. Vừa khít bốn tấm! Dài gấp đôi, rộng gấp đôi, nên diện tích gấp bốn." },
         { "xoa": true, "hinh": { "loai": "phang", "diem": { "a": "0 0", "b": "3 0", "c": "1 2", "d": "5 0", "e": "11 0", "f": "7 4", "m": "de 1/2", "n": "ef 1/2", "p": "df 1/2" }, "doan": "abca defd", "dut": "mnpm", "to": ["abc", "dmp"], "cao": 200 }, "cho": 5, "noi": "Tam giác cũng thế. Hai tam giác này đồng dạng, cạnh gấp đôi nhau. Em đếm xem tam giác to gồm mấy tam giác nhỏ." },

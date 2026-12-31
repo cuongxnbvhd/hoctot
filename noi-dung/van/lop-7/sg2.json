@@ -11,7 +11,8 @@
         {"anh":[["v7t1-043",11.1,78.39,62.9,88.83]]}
       ] },
       "giang": [
-        {"xoa":true,"noi":"Có mùi nào cứ ngửi thấy là em nhớ ngay một người không? Cô thì cứ thấy mùi khói bếp là nhớ bà.","bang":"Mùi khói bếp → nhớ **bà**","dang":"chao"},
+        { "mo": true, "noi": "Hôm nay mình đọc một bài thơ rất thơm: Gặp lá cơm nếp. Phần một: mùi xôi giữa rừng.", "dang": "chao" },
+        {"xoa":true,"noi":"Có mùi nào cứ ngửi thấy là em nhớ ngay một người không? Cô thì cứ thấy mùi khói bếp là nhớ bà.","bang":"Mùi khói bếp → nhớ **bà**"},
         {"noi":"Còn em, thứ gì làm em nhớ một người nhanh nhất?","dang":"nghi","doan":true,"chon":["Một mùi quen","Một tiếng quen"],"dap":["Giống người trong bài thơ hôm nay đấy.","Tiếng nói, tiếng dép cũng làm mình nhớ ngay. Người trong bài thơ hôm nay thì nhớ nhờ một mùi."]},
         {"xoa":true,"noi":"Bài thơ của nhà thơ Thanh Thảo. Người nói trong bài là một anh bộ đội xa nhà đã lâu. Anh đang ở đâu, lát nữa em đọc rồi tìm nhé.","bang":"**Gặp lá cơm nếp**\nThanh Thảo"},
         {"xoa":true,"noi":"Trong rừng có một loài cây nhỏ, lá thơm y như mùi nếp mới. Người ta gọi luôn là lá cơm nếp.","bang":"**Lá cơm nếp:** cây nhỏ trong rừng,\nlá có mùi thơm như cơm nếp"},
@@ -74,7 +75,8 @@
         {"anh":[["v7t1-043",11.1,78.39,62.9,88.83]]}
       ] },
       "giang": [
-        {"xoa":true,"noi":"Có một cái bánh, chia đều cho hai anh em thì mỗi người được một nửa. Còn nỗi nhớ thì chia thế nào?","bang":"Chia **bánh**: mỗi người một nửa\nChia **nỗi nhớ**: … ?","dang":"chao"},
+        { "mo": true, "noi": "Đọc nốt bài Gặp lá cơm nếp cùng cô nhé em. Phần hai: tìm những chữ nhà thơ dùng rất lạ.", "dang": "chao" },
+        {"xoa":true,"noi":"Có một cái bánh, chia đều cho hai anh em thì mỗi người được một nửa. Còn nỗi nhớ thì chia thế nào?","bang":"Chia **bánh**: mỗi người một nửa\nChia **nỗi nhớ**: … ?"},
         {"noi":"Em đi xa, nhớ cả ông lẫn bà. Em nhớ mỗi người thế nào?","dang":"nghi","doan":true,"chon":["Mỗi người một nửa","Nhớ ai cũng đầy"],"dap":["Nghe như chia bánh ấy nhỉ. Em nghĩ kĩ xem, thương thêm một người thì có phải bớt thương người kia không?","Đúng vậy. Thương thêm một người, đâu có phải bớt của người kia."]},
         {"xoa":true,"noi":"Chữ chia vốn dùng cho bánh, cho kẹo. Nhà thơ đem nó dùng cho nỗi nhớ. Thơ hay làm thế lắm.","bang":"**chia** bánh: việc của tay\n**chia** nỗi nhớ: việc trong lòng"},
         {"xoa":true,"noi":"Gặp một chữ dùng lạ như thế, em dừng lại, hỏi hai câu này.","bang":"**1.** Chữ này thường dùng cho cái gì?\n**2.** Ở đây nó nói gì về lòng người?"},

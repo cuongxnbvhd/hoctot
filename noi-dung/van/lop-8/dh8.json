@@ -12,7 +12,8 @@
         "**Vì sao sắp mất?**\nNguy hiểm nhất là bẫy dây. Người ta đặt bẫy để bắt lợn rừng, hoẵng, nhưng sao la cũng mắc phải. Rừng lại ngày càng bị chia nhỏ. Hiện nay, sao la được xếp vào mức cực kì nguy cấp, chỉ cách tuyệt chủng trong tự nhiên một bậc."
       ], "chu": [["khảo sát","đi xem xét tận nơi"],["nguy cấp","nguy hiểm và gấp gáp"],["tuyệt chủng","chết hết, không còn con nào"]] },
       "giang": [
-        {"xoa":true,"noi":"Nhà mới mua nồi cơm điện. Quyển hướng dẫn dày ba mươi trang. Bố thì chỉ muốn biết nấu cháo bấm nút nào.","bang":"Quyển hướng dẫn: **30 trang**\nBố cần: **1 dòng**","dang":"chao"},
+        { "mo": true, "noi": "Chào em! Bài học hôm nay là Văn bản thông tin. Phần một: đọc nhanh mà vẫn tìm trúng.", "dang": "chao" },
+        {"xoa":true,"noi":"Nhà mới mua nồi cơm điện. Quyển hướng dẫn dày ba mươi trang. Bố thì chỉ muốn biết nấu cháo bấm nút nào.","bang":"Quyển hướng dẫn: **30 trang**\nBố cần: **1 dòng**"},
         {"noi":"Nếu là em, em tìm thế nào?","dang":"nghi","doan":true,"chon":["Xem mục lục, tìm chữ cháo","Đọc từ trang đầu"],"dap":["Nhanh gọn. Lật mục lục, thấy chữ cháo là nhảy tới luôn.","Đọc từ đầu thì cháo nguội mất. Lật mục lục, thấy chữ cháo là nhảy tới luôn."]},
         {"xoa":true,"noi":"Hướng dẫn, bản tin, bài giới thiệu, đều là văn bản thông tin. Nó viết ra để mình biết và để mình dùng.","bang":"**Văn bản thông tin:** viết để ta **biết** và **dùng**\n(bản tin, hướng dẫn, bài giới thiệu…)"},
         {"xoa":true,"noi":"Đọc loại này, em khỏi phải đọc đều đều từ đầu tới cuối. Em đi ba bước.","bang":"**Bước 1:** lướt tên bài và các **đề mục**\n**Bước 2:** đoán câu trả lời ở mục nào\n**Bước 3:** vào đúng mục, tìm **chữ khoá**"},
@@ -70,7 +71,8 @@
         "Tới thứ Sáu chỉ còn 20 cái. Lớp trưởng dán biểu đồ ở cửa lớp, kèm một dòng: “Tuần sau, mình thử xuống 10 nhé!”"
       ] },
       "giang": [
-        {"xoa":true,"noi":"Nam chạy về khoe bố: con được mười điểm! Bố mừng lắm, rồi hỏi: mười trên bao nhiêu hả con?","bang":"Nam: “Con được **10** điểm!”\nBố: “10 trên **bao nhiêu**?”","dang":"chao"},
+        { "mo": true, "noi": "Em ơi, bài Văn bản thông tin còn phần hai: hình, số, sơ đồ cũng biết nói, mình học cách đọc nhé.", "dang": "chao" },
+        {"xoa":true,"noi":"Nam chạy về khoe bố: con được mười điểm! Bố mừng lắm, rồi hỏi: mười trên bao nhiêu hả con?","bang":"Nam: “Con được **10** điểm!”\nBố: “10 trên **bao nhiêu**?”"},
         {"noi":"Theo em, sao bố phải hỏi thêm câu ấy?","dang":"nghi","doan":true,"chon":["Vì chưa biết thang điểm","Vì bố không tin Nam"],"dap":["Ừ. Mười trên mười thì giỏi, mười trên một trăm thì, thôi khỏi khoe.","Bố tin chứ. Nhưng mười trên mười thì giỏi, còn mười trên một trăm thì phải nói chuyện khác."]},
         {"xoa":true,"noi":"Một con số đứng một mình thì câm. Nó chỉ nói khi được đặt cạnh số khác.","bang":"**Số đứng một mình thì câm.**\nHỏi: so với cái gì?"},
         {"xoa":true,"noi":"Bài thông tin hay có hình, bảng, biểu đồ đi kèm. Em đọc hình trước, theo ba bước.","bang":"**1.** Đọc tên hình: hình nói về cái gì?\n**2.** Đọc đơn vị: đếm bằng gì?\n**3.** So: cao nhất, thấp nhất, tăng hay giảm?"},

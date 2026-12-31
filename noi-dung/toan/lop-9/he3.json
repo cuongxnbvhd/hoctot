@@ -9,7 +9,8 @@
       "id": "a",
       "ten": "Rút một ẩn rồi thế vào",
       "giang": [
-        { "dang": "chao", "noi": "Chào em! Mẹ mua một quả dưa và hai quả cam, cả túi nặng mười bốn lạng. Cô bán hàng bảo quả dưa nặng bằng năm quả cam. Một quả cam nặng mấy lạng?", "bang": "1 dưa và 2 cam: 14 lạng\n1 dưa nặng bằng 5 cam", "cho": 5 },
+        { "mo": true, "noi": "Thầy chào em! Hôm nay học bài Phương pháp thế. Phần một chỉ có hai động tác: rút một ẩn, rồi thế vào.", "dang": "chao" },
+        { "noi": "Mẹ mua một quả dưa và hai quả cam, cả túi nặng mười bốn lạng. Cô bán hàng bảo quả dưa nặng bằng năm quả cam. Một quả cam nặng mấy lạng?", "bang": "1 dưa và 2 cam: 14 lạng\n1 dưa nặng bằng 5 cam", "cho": 5 },
         { "noi": "Có một mẹo hay: nhấc quả dưa ra, đặt năm quả cam vào chỗ ấy. Cân nặng đâu có đổi! Giờ trong túi toàn là cam, bảy quả, mười bốn lạng.", "bang": "Thay dưa bằng 5 cam: 7 cam nặng 14 lạng" },
         { "noi": "Vậy mỗi quả cam hai lạng, quả dưa mười lạng. Em vừa giải một hệ phương trình đấy, chỉ bằng cách thay cái này bằng cái kia.", "bang": "Cam 2 lạng, dưa 10 lạng" },
         { "xoa": true, "noi": "Viết thành toán nhé. Dưa nặng x lạng, cam nặng y lạng. Dòng trên nói x bằng năm y. Dòng dưới là cả túi.", "bang": "$~he(x = 5y; x + 2y = 14)$" },
@@ -43,7 +44,8 @@
       "id": "b",
       "ten": "Chọn ẩn nào cho nhàn?",
       "giang": [
-        { "dang": "chao", "noi": "Chào em! Rút rồi thế thì em biết rồi. Nhưng khoan làm vội. Hệ này có tới bốn chỗ để rút. Em chọn chỗ nào cho nhàn nhất?", "bang": "$~he(3x + y = 5; 2x - 5y = 9)$", "cho": 5 },
+        { "mo": true, "noi": "Giải nhanh hay chậm là ở chỗ chọn ẩn. Phần hai của bài Phương pháp thế dạy em chọn cho khéo.", "dang": "chao" },
+        { "noi": "Rút rồi thế thì em biết rồi. Nhưng khoan làm vội. Hệ này có tới bốn chỗ để rút. Em chọn chỗ nào cho nhàn nhất?", "bang": "$~he(3x + y = 5; 2x - 5y = 9)$", "cho": 5 },
         { "noi": "Chữ y ở dòng trên! Trước nó không có số nào, nên rút ra gọn gàng. Còn rút x thì phải chia cho ba, phân số lằng nhằng.", "bang": "Nhàn: $~y = 5 - 3x$\nVất vả: $~x = (5 - y)/3$" },
         { "xoa": true, "noi": "Thế xuống dòng dưới. Trước y là trừ năm, nên trừ năm nhân với cả cụm trong ngoặc. Chỗ này em đi thật chậm nhé.", "bang": "Rút: $~y = 5 - 3x$\nThế: $~2x - 5(5 - 3x) = 9$" },
         { "noi": "Trừ năm nhân năm là trừ hai mươi lăm. Trừ năm nhân trừ ba x thì thành cộng mười lăm x. Trừ nhân trừ ra cộng.", "bang": "$~2x - 25 + 15x = 9$" },

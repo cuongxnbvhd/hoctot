@@ -9,7 +9,8 @@
       "id": "a",
       "ten": "Nhân phân số, rút gọn trước khi nhân",
       "giang": [
-        { "dang": "chao", "noi": "Chào em! Trong tủ lạnh còn một phần ba cái bánh. Em lấy một nửa chỗ ấy thôi. Hỏi em ăn mấy phần của cả cái bánh?", "hinh": {"loai":"thanh","ds":[{"tu":1,"mau":3,"nhan":"$1/3$"}]} },
+        { "mo": true, "noi": "Bút sẵn sàng chưa em? Bài mới đây: Nhân, chia phân số. Mình học nhân trước, nhớ rút gọn rồi hãy nhân.", "dang": "chao" },
+        { "noi": "Trong tủ lạnh còn một phần ba cái bánh. Em lấy một nửa chỗ ấy thôi. Hỏi em ăn mấy phần của cả cái bánh?", "hinh": {"loai":"thanh","ds":[{"tu":1,"mau":3,"nhan":"$1/3$"}]} },
         { "noi": "Em đoán thử nhé, chưa cần tính.", "doan": true, "chon": ["$1/5$", "$1/6$", "$2/3$"], "dap": ["Em lấy hai cộng ba, phải không? Mình cắt bánh ra, xem có đúng thế không nhé.", "Nghe có lý đấy. Mình cắt bánh ra, xem có đúng thế không nhé.", "Hai phần ba thì nhiều hơn cả chỗ bánh còn trong tủ rồi. Mình cắt bánh ra xem nhé."] },
         { "xoa": true, "noi": "Thầy cắt đôi miếng một phần ba ấy. Muốn biết nó là mấy phần của cả cái, thì hai miếng kia cũng phải cắt đôi theo. Tất cả là sáu miếng nhỏ, em ăn một.", "hinh": {"loai":"thanh","ds":[{"tu":1,"mau":6,"nhan":"$1/6$"}]} },
         { "noi": "Em để ý nhé. Lấy một nửa của một phần ba, trong toán chính là phép nhân: một phần hai nhân một phần ba. Trên nhân trên, dưới nhân dưới, ra đúng một phần sáu.", "bang": "$1/2 * 1/3 = (1*1)/(2*3) = 1/6$" },
@@ -43,7 +44,8 @@
       "id": "b",
       "ten": "Chia phân số",
       "giang": [
-        { "dang": "chao", "noi": "Chào em! Có ba lít nước cam, đem rót vào mấy cái chai nửa lít. Em nhẩm xem, rót đầy được mấy chai?", "bang": "$3 : 1/2$", "cho": 4 },
+        { "mo": true, "noi": "Chào em! Nhân thì xong rồi, hôm nay học nốt phần hai của bài Nhân, chia phân số: phép chia.", "dang": "chao" },
+        { "noi": "Có ba lít nước cam, đem rót vào mấy cái chai nửa lít. Em nhẩm xem, rót đầy được mấy chai?", "bang": "$3 : 1/2$", "cho": 4 },
         { "dang": "mung", "noi": "Mỗi lít rót được hai chai, ba lít thì được sáu chai. Khoan đã, lạ chưa! Ba chia cho một phần hai, mà lại ra sáu, to hơn cả ba. Chia mà lại tăng lên!", "bang": "$= 6$" },
         { "xoa": true, "noi": "Em nhìn xem, ba làm gì để thành sáu? Nhân hai. Vậy chia cho một phần hai, hoá ra chính là nhân với hai.", "bang": "$3 : 1/2 = 3 * 2 = 6$" },
         { "xoa": true, "noi": "Một phần hai với hai là một cặp đặc biệt, lật ngược số này thì được số kia. Ba phần tư, lật ngược lại là bốn phần ba. Toán học gọi hai số như thế là nghịch đảo của nhau.", "bang": "$3/4$ lật ngược thành $4/3$: hai số **nghịch đảo**" },

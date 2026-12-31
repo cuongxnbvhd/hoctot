@@ -9,7 +9,8 @@
       "id": "a",
       "ten": "Dữ liệu là gì?",
       "giang": [
-        { "dang": "chao", "noi": "Chào em, mình lên một ngọn núi mới! Lớp Minh được nuôi một con vật ở góc lớp. Minh bảo: cả lớp ai chẳng thích cá vàng!", "bang": "Lớp mình nuôi con gì bây giờ?" },
+        { "mo": true, "noi": "Chào em, mình lên một ngọn núi mới! Bài mở đầu là Dữ liệu và bảng thống kê. Trước hết, dữ liệu là gì?", "dang": "chao" },
+        { "noi": "Lớp Minh được nuôi một con vật ở góc lớp. Minh bảo: cả lớp ai chẳng thích cá vàng!", "bang": "Lớp mình nuôi con gì bây giờ?" },
         { "noi": "Theo em, làm sao biết cả lớp thích nuôi con gì nhất?", "doan": true, "chon": ["Nghe theo Minh", "Hỏi từng bạn", "Nhìn mặt mà đoán"], "dap": ["Minh mới nói ý của Minh thôi. Còn mấy chục bạn khác thì sao? Mình phải hỏi cho rõ.", "Chuẩn cách của người làm thống kê đấy! Hỏi rồi ghi lại, hết cãi nhau.", "Đoán mò thì dễ trật lắm. Có cách chắc hơn nhiều, mình xem nhé."] },
         { "xoa": true, "noi": "Hà cầm sổ đi hỏi từng bạn, ai trả lời gì thì ghi lại hết. Những thông tin Hà ghi được ấy có tên là dữ liệu.", "bang": "cá, thỏ, cá, rùa, thỏ, cá, cá, ...\nThông tin thu được gọi là **dữ liệu**" },
         { "xoa": true, "noi": "Hà hỏi thêm: nhà bạn có mấy người? Giờ trong sổ có hai loại dữ liệu. Em nhìn xem chúng khác nhau ở chỗ nào?", "cot": ["Con vật thích nuôi:\ncá, thỏ, rùa, cá", "Số người trong nhà:\n4, 3, 5, 4"], "cho": 4 },
@@ -45,7 +46,8 @@
       "id": "b",
       "ten": "Bảng thống kê và biểu đồ tranh",
       "giang": [
-        { "dang": "chao", "noi": "Chào em! Cô chủ nhiệm đặt áo đồng phục. Hai mươi bạn ghi cỡ áo vào mẩu giấy rồi thả vào hộp. Đổ ra thì thành thế này đây.", "bang": "15; 14; 15; 16; 15; 14; 15; 15; 16; 14\n15; 16; 15; 14; 15; 16; 15; 14; 15; 15" },
+        { "mo": true, "noi": "Em học tiếp bài Dữ liệu và bảng thống kê nhé. Phần hai: lập bảng thống kê và biểu đồ tranh.", "dang": "chao" },
+        { "noi": "Cô chủ nhiệm đặt áo đồng phục. Hai mươi bạn ghi cỡ áo vào mẩu giấy rồi thả vào hộp. Đổ ra thì thành thế này đây.", "bang": "15; 14; 15; 16; 15; 14; 15; 15; 16; 14\n15; 16; 15; 14; 15; 16; 15; 14; 15; 15" },
         { "noi": "Cô cần đặt mấy áo cỡ mười lăm? Em thử nhìn vào đống số ấy mà đếm, xem có rối mắt không?", "cho": 5 },
         { "noi": "Rối thật đấy! Thử cách này nhé: đọc từng số, gặp cỡ nào thì gạch một vạch vào cỡ ấy. Đủ năm vạch thì tách ra một nhóm.", "bang": "Cỡ 14: |||||\nCỡ 15: ||||| ||||| |\nCỡ 16: ||||" },
         { "xoa": true, "noi": "Gạch xong thì đổi vạch thành số, rồi kẻ khung lại. Thế là có bảng thống kê. Cỡ nào cần mấy áo, liếc một cái là thấy.", "hinh": { "loai": "bang", "hang": [["Cỡ áo", "14", "15", "16"], ["Số áo", "5", "11", "4"]] } },

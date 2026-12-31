@@ -4,7 +4,8 @@
     {
       "id": "a", "ten": "Câu kể, câu hỏi, câu khiến, câu cảm",
       "giang": [
-        { "noi": "Cả nhà đang ăn cơm, Hà nhìn ra cửa sổ rồi buột miệng hai chữ: mưa rồi. Thế mà mẹ hỏi, bố hỏi, bà cũng hỏi lại.", "bang": "Hà: \"Mưa rồi\"", "dang": "chao" },
+        { "mo": true, "noi": "Cô chào em! Bài hôm nay là Câu, ý ngầm và dấu câu. Phần một: câu kể, câu hỏi, câu khiến, câu cảm.", "dang": "chao" },
+        { "noi": "Cả nhà đang ăn cơm, Hà nhìn ra cửa sổ rồi buột miệng hai chữ: mưa rồi. Thế mà mẹ hỏi, bố hỏi, bà cũng hỏi lại.", "bang": "Hà: \"Mưa rồi\"" },
         { "noi": "Theo em, sao cả nhà phải hỏi lại?", "dang": "nghi", "doan": true, "chon": ["Vì chưa rõ ý Hà", "Vì Hà nói nhỏ quá"], "dap": ["Đúng thế. Hà báo tin, Hà hỏi, hay Hà mừng? Mỗi giọng một nghĩa.", "Hà nói rõ lắm đấy. Khổ nỗi hai chữ ấy nói giọng nào cũng được, mà mỗi giọng một nghĩa."] },
         { "xoa": true, "noi": "Em đọc to ba câu này. Nhìn dấu ở cuối câu mà đổi giọng nhé.", "bang": "Mưa rồi.\nMưa rồi à?\nMưa rồi, thích quá!", "cho": 6 },
         { "xoa": true, "noi": "Câu một để kể, để báo tin. Câu hai để hỏi. Câu ba bật ra vì sướng, gọi là câu cảm.", "bang": "Mưa rồi. **câu kể**\nMưa rồi à? **câu hỏi**\nMưa rồi, thích quá! **câu cảm**" },
@@ -117,7 +118,8 @@
     {
       "id": "b", "ten": "Nói thẳng và nói ý",
       "giang": [
-        { "noi": "Bà ngồi bên cửa, thở dài: nhà này im quá, chẳng nghe tiếng chổi đâu. Nam đang chơi, gật đầu lia lịa: vâng, im thật bà ạ.", "bang": "Bà: \"Nhà này im quá, chẳng nghe **tiếng chổi** đâu.\"", "dang": "chao" },
+        { "mo": true, "noi": "Người ta nói thế, mà ý có đúng thế không? Bài Câu, ý ngầm và dấu câu, phần hai: nói thẳng và nói ý.", "dang": "chao" },
+        { "noi": "Bà ngồi bên cửa, thở dài: nhà này im quá, chẳng nghe tiếng chổi đâu. Nam đang chơi, gật đầu lia lịa: vâng, im thật bà ạ.", "bang": "Bà: \"Nhà này im quá, chẳng nghe **tiếng chổi** đâu.\"" },
         { "noi": "Bà muốn nói gì nhỉ?", "dang": "nghi", "doan": true, "chon": ["Nhắc Nam quét nhà", "Khen nhà yên tĩnh"], "dap": ["Em tinh hơn Nam rồi đấy. Bà nhắc quét nhà mà chẳng nói thẳng ra.", "Nam cũng tưởng thế, nên cứ ngồi chơi tiếp. Bà nhắc tiếng chổi là để có người đứng dậy quét nhà đấy."] },
         { "xoa": true, "noi": "Câu của bà có hai lớp. Lớp ngoài là nghĩa của từng chữ, nói thẳng ra. Lớp trong là ý bà muốn mình tự hiểu.", "bang": "**Nghĩa tường minh:** nói thẳng ra bằng chữ\n**Nghĩa hàm ẩn:** giấu bên trong, tự hiểu" },
         { "xoa": true, "noi": "Muốn mở lớp trong, em hỏi ba câu. Ai nói với ai? Lúc ấy có chuyện gì? Nói thế để mong điều gì?", "bang": "**Ai** nói với ai?\n**Lúc ấy** có chuyện gì?\nNói thế để **mong** điều gì?" },
@@ -286,7 +288,8 @@
     {
       "id": "c", "ten": "Bốn dấu câu hay hỏi",
       "giang": [
-        { "noi": "Nam đọc tấm biển trước quán: phở bò, mà chữ bò lại nằm trong ngoặc kép. Nam kéo tay bố: thôi, mình sang quán khác đi ạ.", "bang": "Biển quán: **PHỞ \"BÒ\"**", "dang": "chao" },
+        { "mo": true, "noi": "Dấu câu nhỏ xíu mà đề hay hỏi lắm. Bài Câu, ý ngầm và dấu câu, phần ba: bốn dấu câu hay gặp.", "dang": "chao" },
+        { "noi": "Nam đọc tấm biển trước quán: phở bò, mà chữ bò lại nằm trong ngoặc kép. Nam kéo tay bố: thôi, mình sang quán khác đi ạ.", "bang": "Biển quán: **PHỞ \"BÒ\"**" },
         { "noi": "Sao Nam lại sợ thế nhỉ?", "dang": "nghi", "doan": true, "chon": ["Ngoặc kép làm chữ bò đáng ngờ", "Nam không thích phở bò"], "dap": ["Đúng rồi. Hai cái ngoặc bé tí làm mình tự hỏi: bò thật hay bò gì đây?", "Nam mê phở bò lắm đấy. Tại hai cái ngoặc làm Nam tự hỏi: bò thật hay bò gì đây?"] },
         { "xoa": true, "noi": "Ngoặc kép có ba việc. Chép đúng lời người khác. Ghi tên sách, tên bài. Và báo rằng chữ này có ý khác, có khi là ý mỉa.", "bang": "**Ngoặc kép**\nBà dặn: \"Về sớm nhé!\"\ntruyện \"Lão Hạc\"\nPhở \"bò\"" },
         { "xoa": true, "noi": "Phở bò trong ngoặc là việc thứ ba, nên ai đọc cũng nghi. Chủ quán chắc chỉ định trang trí cho đẹp thôi.", "bang": "Phở \"bò\": nghe như **không phải bò thật**\n~~Phở \"bò\"~~ Phở bò" },

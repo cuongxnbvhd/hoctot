@@ -9,7 +9,8 @@
       "id": "a",
       "ten": "Cái này tăng, cái kia giảm",
       "giang": [
-        { "dang": "chao", "noi": "Chào em! Thầy có hai mươi tư cái kẹo, chia đều cho hai bạn thì mỗi bạn được mười hai cái. Nhưng lại có thêm bạn tới chơi.", "bang": "24 cái kẹo, chia đều cho các bạn" },
+        { "mo": true, "noi": "Hôm trước học tỉ lệ thuận, hôm nay thì ngược lại: bài Đại lượng tỉ lệ nghịch. Cái này tăng, cái kia giảm.", "dang": "chao" },
+        { "noi": "Thầy có hai mươi tư cái kẹo, chia đều cho hai bạn thì mỗi bạn được mười hai cái. Nhưng lại có thêm bạn tới chơi.", "bang": "24 cái kẹo, chia đều cho các bạn" },
         { "xoa": true, "noi": "Thầy ghi vào bảng nhé. Số bạn cứ tăng dần, thì số kẹo của mỗi bạn thay đổi thế nào?", "hinh": { "loai": "bang", "hang": [["Số bạn", "2", "3", "4", "6"], ["Kẹo mỗi bạn", "12", "8", "6", "4"]], "luat": "24/x" }, "cho": 4 },
         { "noi": "Càng đông thì phần mỗi bạn càng ít. Em để ý nhé: số bạn gấp đôi, từ hai lên bốn, thì kẹo mỗi bạn chỉ còn đúng một nửa.", "bang": "Số bạn **gấp đôi** thì kẹo mỗi bạn còn **một nửa**" },
         { "xoa": true, "noi": "Bài trước mình lấy hàng dưới chia hàng trên. Lần này chia thì mỗi cột ra một số khác. Em thử nhân trên với dưới xem sao?", "hinh": { "loai": "bang", "hang": [["Số bạn", "2", "3", "4", "6"], ["Kẹo mỗi bạn", "12", "8", "6", "4"]], "luat": "24/x" }, "cho": 5 },
@@ -44,7 +45,8 @@
       "id": "b",
       "ten": "Giải bài toán tỉ lệ nghịch",
       "giang": [
-        { "dang": "chao", "noi": "Chào em! Lớp mình nhận dọn sân trường. Tuần trước sáu bạn dọn hết bốn mươi phút. Tuần này có tới tám bạn.", "bang": "6 bạn: 40 phút\n8 bạn: ? phút" },
+        { "mo": true, "noi": "Thầy chào em! Mình sang phần hai của bài Đại lượng tỉ lệ nghịch: giải bài toán.", "dang": "chao" },
+        { "noi": "Lớp mình nhận dọn sân trường. Tuần trước sáu bạn dọn hết bốn mươi phút. Tuần này có tới tám bạn.", "bang": "6 bạn: 40 phút\n8 bạn: ? phút" },
         { "noi": "Chưa cần tính đâu. Em đoán xem, tám bạn thì xong nhanh hơn hay lâu hơn?", "doan": true, "chon": ["Nhanh hơn", "Lâu hơn"], "dap": ["Phải rồi, đông tay thì vỗ nên kêu. Giờ mình xem nhanh hơn bao nhiêu nhé.", "Nếu vừa làm vừa đùa thì có khi lâu hơn thật! Nhưng giả sử bạn nào cũng chăm như nhau, thì đông hơn phải nhanh hơn chứ."] },
         { "noi": "Số bạn gấp đôi, thời gian còn một nửa. Vậy là tỉ lệ nghịch. Tích của số bạn với số phút không đổi.", "bang": "Số bạn nhân số phút: **không đổi**" },
         { "xoa": true, "dang": "mung", "noi": "Gọi thời gian là x phút. Tám nhân x phải bằng sáu nhân bốn mươi. x bằng ba mươi. Ít hơn bốn mươi, đúng như mình đoán.", "bang": "$~8x = 6 * 40 = 240$\n$~x = 240 : 8 = 30$ (phút)" },

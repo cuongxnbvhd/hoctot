@@ -4,7 +4,8 @@
     {
       "id": "a", "ten": "Ta làm gì, nó trả lại gì",
       "giang": [
-        {"xoa":true,"noi":"Bác Tư trồng một giàn bí. Thấy ong bay vo ve, bác sợ đốt, phun thuốc sạch cả đàn. Giàn bí năm ấy hoa vàng rực, đẹp lắm.","bang":"giàn bí **hoa vàng rực**\nđàn ong: hết","dang":"chao"},
+        { "mo": true, "noi": "Cô chào em! Hôm nay học Bài về con người, tự nhiên. Ta làm gì với tự nhiên, nó trả lại ta cái đó.", "dang": "chao" },
+        {"xoa":true,"noi":"Bác Tư trồng một giàn bí. Thấy ong bay vo ve, bác sợ đốt, phun thuốc sạch cả đàn. Giàn bí năm ấy hoa vàng rực, đẹp lắm.","bang":"giàn bí **hoa vàng rực**\nđàn ong: hết"},
         {"xoa":true,"noi":"Hoa đẹp, mà chẳng đậu quả nào. Hoa bí phải có con ong chuyền phấn từ hoa này sang hoa kia thì mới thành quả. Bác đuổi ong, hoá ra bác đuổi luôn nồi canh bí.","bang":"hết ong → hoa không đậu quả\n→ **hết canh bí**"},
         {"xoa":true,"noi":"Đề về con người với tự nhiên, đề nào cũng có hai chiều như thế. Ta làm gì với nó, rồi nó trả lại ta cái gì.","bang":"**người → tự nhiên**: ta làm gì nó\n**tự nhiên → người**: nó trả lại ta cái gì"},
         {"xoa":true,"noi":"Bốn câu hỏi tìm ý vẫn dùng, chỉ đổi lời cho hợp đề. Thêm một câu lên đầu: thứ ấy đang cho ta cái gì? Em nhớ giữ câu về người nghĩ khác nhé.","bang":"1. Nó đang **cho ta** gì?\n2. Ta đang **làm gì** nó? Vì đâu?\n3. Nó **trả lại** ta cái gì?\n4. **Ai nghĩ khác**?\n5. Sửa thế nào?","cho":7},
@@ -60,7 +61,8 @@
     {
       "id": "b", "ten": "Ghép bảy đoạn thành một bài",
       "giang": [
-        {"xoa":true,"noi":"Hội khoẻ, lớp Minh chạy tiếp sức. Bốn bạn chạy nhanh nhất khối. Thế mà thua, vì tới chỗ đổi người, cây gậy rơi hai lần.","bang":"chạy: nhanh nhất khối\ntrao gậy: **rơi hai lần** → thua","dang":"chao"},
+        { "mo": true, "noi": "Viết từng đoạn quen tay rồi, giờ viết trọn bài nhé. Bài về con người, tự nhiên, phần hai: ghép bảy đoạn.", "dang": "chao" },
+        {"xoa":true,"noi":"Hội khoẻ, lớp Minh chạy tiếp sức. Bốn bạn chạy nhanh nhất khối. Thế mà thua, vì tới chỗ đổi người, cây gậy rơi hai lần.","bang":"chạy: nhanh nhất khối\ntrao gậy: **rơi hai lần** → thua"},
         {"xoa":true,"noi":"Em cũng có bảy đoạn chạy tốt rồi đấy. Hôm nay ghép lại thành một bài. Chỗ dễ rơi gậy nhất là chỗ hết đoạn này, sang đoạn kia.","bang":"đoạn 1 ➝ đoạn 2 ➝ … ➝ đoạn 7\nchỗ nào dễ **rơi gậy**?"},
         {"xoa":true,"noi":"Trao gậy bằng một câu nối ở đầu đoạn sau. Câu ấy cầm lại một chữ của đoạn trước, rồi mới chạy tiếp.","bang":"cầm lại **chữ của đoạn trước**\n+ chạy sang **ý mới**"},
         {"xoa":true,"noi":"Cô nối đoạn cái hại sang đoạn ý trái chiều cho chuyện mượn đồ. Em xem cô cầm lại chữ nào.","hinh":{"loai":"vo","nhan":["Hại xa","Câu nối"],"dong":["… Một lớp học mà cái gì cũng giữ khư khư thì buồn lắm.","Buồn thế, mà vẫn có bạn bảo: có cái bút thôi, đáng bao nhiêu."],"sang":[1]},"cho":6},

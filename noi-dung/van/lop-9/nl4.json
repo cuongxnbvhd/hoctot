@@ -4,7 +4,8 @@
     {
       "id": "a", "ten": "Câu rút gọn",
       "giang": [
-        {"xoa":true,"noi":"Mẹ nhắn: con ăn cơm chưa? Nam nhắn lại đúng một chữ: rồi. Mẹ hiểu ngay, chẳng phải hỏi thêm.","bang":"Mẹ: Con ăn cơm chưa?\nNam: **Rồi.**","dang":"chao"},
+        { "mo": true, "noi": "Hôm nay mình học bài Câu rút gọn, câu đặc biệt. Phần một là câu rút gọn: bớt đi mà vẫn đủ ý.", "dang": "chao" },
+        {"xoa":true,"noi":"Mẹ nhắn: con ăn cơm chưa? Nam nhắn lại đúng một chữ: rồi. Mẹ hiểu ngay, chẳng phải hỏi thêm.","bang":"Mẹ: Con ăn cơm chưa?\nNam: **Rồi.**"},
         {"xoa":true,"noi":"Một chữ mà mẹ nghe ra cả câu: con ăn cơm rồi. Mấy chữ kia đi đâu? Chúng nằm sẵn trong câu hỏi của mẹ.","bang":"**Rồi.**\n= (Con ăn cơm) **rồi**."},
         {"xoa":true,"noi":"Chủ ngữ, vị ngữ là hai thành phần chính của câu. Câu được bớt đi một, hoặc cả hai thành phần như thế, gọi là câu rút gọn.","bang":"**Câu rút gọn**\nbớt chủ ngữ, vị ngữ, hoặc cả hai\nmà người đọc **vẫn hiểu**","cho":6},
         {"xoa":true,"noi":"Có câu bớt chủ ngữ. Bà đang làm gì ạ? Nhặt rau. Thiếu mất chữ bà rồi, mà ai cũng hiểu.","bang":"– Bà đang làm gì ạ?\n– **Nhặt rau.**\n(Bà) nhặt rau. → bớt **chủ ngữ**"},
@@ -36,7 +37,8 @@
     {
       "id": "b", "ten": "Câu đặc biệt",
       "giang": [
-        {"xoa":true,"noi":"Bà vừa mua rổ cua về để dưới bếp. Bi thò tay vào nghịch. Ối! Cả nhà chạy ào xuống.","bang":"– **Ối!**","dang":"chao"},
+        { "mo": true, "noi": "Bài Câu rút gọn, câu đặc biệt, phần hai, nói về cái tên còn lại: câu đặc biệt.", "dang": "chao" },
+        {"xoa":true,"noi":"Bà vừa mua rổ cua về để dưới bếp. Bi thò tay vào nghịch. Ối! Cả nhà chạy ào xuống.","bang":"– **Ối!**"},
         {"xoa":true,"noi":"Thử trả lại chữ xem nào. Ai ối? Ối cái gì? Chẳng có chữ nào để trả. Vậy mà nghe thế là hiểu trọn.","bang":"(?) **Ối!** (?)\nkhông có chữ nào bị bớt cả"},
         {"xoa":true,"noi":"Câu chỉ là một từ, một cụm từ, không chia được chủ ngữ với vị ngữ, gọi là câu đặc biệt.","bang":"**Câu đặc biệt**\nmột từ, hoặc một cụm từ\nkhông chia được chủ ngữ, vị ngữ","cho":7},
         {"xoa":true,"noi":"Câu đặc biệt hay làm bốn việc. Việc thứ nhất, bộc lộ cảm xúc: đau, mừng, sợ, ngạc nhiên.","bang":"1. **Bộc lộ cảm xúc**\nỐi! – Trời ơi! – Ôi chao!"},
@@ -69,7 +71,8 @@
       "id": "c", "ten": "Phân biệt, nêu tác dụng",
       "bai": {"ten":"Canh nồi bánh","nguon":"Truyện viết riêng cho app","doan":["Hai chín Tết. Gió bấc. Bếp củi ngoài sân cháy rừng rực. Hai bà cháu ngồi canh nồi bánh chưng.","– Bi đâu rồi cháu?\n– Ngủ rồi ạ.\nBà cười. Đẩy thêm một thanh củi vào bếp. Rồi lại ngồi bó gối.","Một tiếng nổ nhỏ trong bếp. Tàn lửa bay lên. Hà ngước nhìn theo, thấy trời đầy sao.","– Bà ơi!\n– Ơi!\n– Hồi bé, bà canh bánh với ai?\n– Với mẹ của bà.","Nửa đêm. Hà nép sát vào bà. Nồi bánh vẫn sôi lục bục, như có ai đang kể nốt câu chuyện."],"chu":[["gió bấc","gió mùa đông bắc, lạnh và khô"],["bó gối","ngồi co chân, vòng tay ôm lấy đầu gối"],["tàn lửa","đốm lửa nhỏ bay lên từ củi đang cháy"]]},
       "giang": [
-        {"xoa":true,"noi":"Nam xem phim mà tắt tiếng, chỉ đọc dòng chữ chạy bên dưới. Cảnh đầu tiên hiện đúng một chữ: mưa.","bang":"(chữ dưới màn hình)\n**Mưa.**","dang":"chao"},
+        { "mo": true, "noi": "Rút gọn hay đặc biệt, nhìn qua rất dễ nhầm. Bài Câu rút gọn, câu đặc biệt, phần ba: phân biệt, rồi nêu tác dụng.", "dang": "chao" },
+        {"xoa":true,"noi":"Nam xem phim mà tắt tiếng, chỉ đọc dòng chữ chạy bên dưới. Cảnh đầu tiên hiện đúng một chữ: mưa.","bang":"(chữ dưới màn hình)\n**Mưa.**"},
         {"xoa":true,"noi":"Cảnh sau, mẹ hỏi: bé đang làm gì? Lại hiện đúng một chữ: ngủ. Cùng một chữ mà hai loại câu khác nhau đấy.","bang":"– Bé đang làm gì?\n– **Ngủ.**"},
         {"xoa":true,"noi":"Đem phép thử ra dùng. Ai ngủ? Bé ngủ. Câu hỏi của mẹ cho ta chữ để trả lại. Vậy đó là câu rút gọn.","bang":"– Bé đang làm gì?\n– (Bé) **ngủ**.\ntrả lại được → **câu rút gọn**"},
         {"xoa":true,"noi":"Còn chữ mưa? Chung quanh chẳng có câu nào cho ta chữ để trả. Nó chỉ báo là có mưa. Vậy đó là câu đặc biệt.","bang":"**Mưa.**\nkhông có gì để trả lại → **câu đặc biệt**"},

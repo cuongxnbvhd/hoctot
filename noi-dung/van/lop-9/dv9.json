@@ -4,7 +4,8 @@
     {
       "id": "a", "ten": "Chia giờ, bám đồng hồ",
       "giang": [
-        {"xoa":true,"noi":"Trường tổ chức thi vẽ. Nam tô mây rất kĩ, đám nào cũng bồng bềnh. Hết giờ, mấy người trong tranh vẫn chưa có mặt mũi.","bang":"mây ✓✓✓\nngười: **chưa kịp vẽ**","dang":"chao"},
+        { "mo": true, "noi": "Em nhìn đồng hồ chưa? Bài hôm nay là Làm câu đoạn văn đúng giờ. Phần một: chia giờ, bám đồng hồ.", "dang": "chao" },
+        {"xoa":true,"noi":"Trường tổ chức thi vẽ. Nam tô mây rất kĩ, đám nào cũng bồng bềnh. Hết giờ, mấy người trong tranh vẫn chưa có mặt mũi.","bang":"mây ✓✓✓\nngười: **chưa kịp vẽ**"},
         {"xoa":true,"noi":"Mây đẹp thật, nhưng bức tranh dở dang. Trong phòng thi cũng vậy: một câu viết rất hay mà bỏ trống câu sau thì vẫn thiệt.","bang":"Một câu thật hay + một câu **bỏ trống**\n< hai câu vừa vừa"},
         {"xoa":true,"noi":"Đoạn văn hai trăm chữ được hai điểm, nên giờ cho nó cũng có hạn thôi. Thi học kì là mười tám phút, thi vào lớp mười chừng hai mươi lăm.","bang":"Đoạn văn 200 chữ: **2 điểm**\nthi học kì: **18 phút**\nthi vào 10: **25 phút**"},
         {"xoa":true,"noi":"Số phút ấy chia làm ba việc: nháp, viết, soát. Phần viết dài nhất, nhưng hai phần kia không được bỏ.","bang":"**18 phút**\n3 nháp + **13 viết** + 2 soát\n**25 phút**\n5 nháp + **18 viết** + 2 soát","cho":8},
@@ -60,7 +61,8 @@
     {
       "id": "b", "ten": "Soát hai phút, tự chấm thử",
       "giang": [
-        {"xoa":true,"noi":"Nam viết cho ông một lá thư ba trang, kể đủ chuyện. Dán tem, bỏ thùng thư xong mới nhớ ra: chưa ghi địa chỉ.","bang":"Thư 3 trang ✓\nTem ✓\nĐịa chỉ **✗**","dang":"chao"},
+        { "mo": true, "noi": "Viết xong chưa phải là xong đâu em. Bài Làm câu đoạn văn đúng giờ, phần hai: soát hai phút, rồi tự chấm thử.", "dang": "chao" },
+        {"xoa":true,"noi":"Nam viết cho ông một lá thư ba trang, kể đủ chuyện. Dán tem, bỏ thùng thư xong mới nhớ ra: chưa ghi địa chỉ.","bang":"Thư 3 trang ✓\nTem ✓\nĐịa chỉ **✗**"},
         {"xoa":true,"noi":"Chỉ cần liếc lại phong bì năm giây thôi là ông có thư. Hai phút soát đoạn văn cũng đáng giá như năm giây ấy.","bang":"5 giây nhìn lại → ông **nhận được thư**\n2 phút soát → giữ được **điểm**"},
         {"xoa":true,"noi":"Hai phút thì không đọc lan man được. Em soát theo thứ tự, chỗ nào hỏng là hỏng cả đoạn thì soát trước.","bang":"1. **Câu đầu** đúng đề, có tên bài?\n2. **Ngoặc kép**: chép đúng chữ?\n3. **Câu cụt**?\n4. **Chính tả**?\n5. **Đếm dòng**?","cho":9},
         {"xoa":true,"noi":"Câu cụt là câu đọc lên thấy hụt, người nghe phải hỏi: rồi sao nữa. Em đọc thầm mà thấy muốn hỏi thế là phải nối lại.","bang":"“Khi tiếng rao xa dần.”\n→ **rồi sao nữa?**\n“Khi tiếng rao xa dần, em mới ngủ được.” ✓"},
@@ -117,7 +119,8 @@
       "id": "c", "ten": "Làm trọn một bài thơ lạ",
       "bai": {"ten":"Cầu của bố","nguon":"Thơ viết riêng cho app","tho":true,"doan":["Bố đi suốt những công trường xa lắc","Nối đôi bờ cho người lạ qua sông","Nhà mình cũng có một con suối nhỏ","Mẹ vẫn cõng con lội nước mùa đông.","","Mỗi lần về, áo bố còn mùi sắt","Bàn tay thô đặt nhẹ mái đầu con","Con hờn dỗi: bố thương cầu hơn cả","Bố lặng im, nhìn nước chảy đá mòn.","","Rồi một sớm, suối có cầu bằng gỗ","Bố đóng đinh từ lúc trăng chưa tàn","Nhịp cầu bé bằng vài ba bước nhỏ","Mà con đi thấy cả biển mênh mang."]},
       "giang": [
-        {"xoa":true,"noi":"Hùng được tặng bộ cờ lạ. Mở hộp ra là chơi luôn, thua một mạch ba ván. Tới lúc lật tờ luật chơi ra đọc mới vỡ lẽ.","bang":"Mở hộp → chơi luôn\nthua, thua, thua\n→ **đọc luật** đã","dang":"chao"},
+        { "mo": true, "noi": "Tới lúc làm trọn vẹn rồi em. Bài Làm câu đoạn văn đúng giờ, phần ba: gặp một bài thơ lạ.", "dang": "chao" },
+        {"xoa":true,"noi":"Hùng được tặng bộ cờ lạ. Mở hộp ra là chơi luôn, thua một mạch ba ván. Tới lúc lật tờ luật chơi ra đọc mới vỡ lẽ.","bang":"Mở hộp → chơi luôn\nthua, thua, thua\n→ **đọc luật** đã"},
         {"xoa":true,"noi":"Trong phòng thi, bài thơ gần như chắc chắn là bài em chưa gặp. Không sao cả, ai trong phòng cũng chưa gặp như em thôi.","bang":"bài thơ trong đề = **bài lạ**\nai cũng gặp lần đầu"},
         {"xoa":true,"noi":"Lượt thứ nhất, đọc trọn bài, chưa cầm bút. Chỉ cần trả lời ba chữ: ai, ở đâu, có chuyện gì.","bang":"**Lượt 1**: đọc trọn, chưa viết\nai? – ở đâu? – chuyện gì?"},
         {"xoa":true,"noi":"Rồi đọc hết các câu hỏi trong đề. Câu hỏi hay mách nước lắm: đề hỏi dòng nào thì dòng ấy là chỗ đắt của bài.","bang":"Đề hỏi hai dòng cuối\n→ hai dòng cuối **đắt**\n→ dùng luôn cho đoạn văn","cho":6},

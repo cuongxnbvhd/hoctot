@@ -9,7 +9,8 @@
       "id": "a",
       "ten": "Ba bước lập hệ",
       "giang": [
-        { "dang": "chao", "noi": "Chào em! Hội trại, lớp Hà bán nước mía với nước dừa. Bán bốn mươi cốc, thu bốn trăm tám mươi nghìn, mà quên ghi mỗi loại mấy cốc. Tính lại được không?", "bang": "Nước mía: 10 nghìn một cốc\nNước dừa: 15 nghìn một cốc\nBán 40 cốc, thu 480 nghìn", "cho": 5 },
+        { "mo": true, "noi": "Mở vở ra nhé em! Bài mới là Lập hệ: tìm số, mua bán. Phần một, thầy chỉ em ba bước lập hệ.", "dang": "chao" },
+        { "noi": "Hội trại, lớp Hà bán nước mía với nước dừa. Bán bốn mươi cốc, thu bốn trăm tám mươi nghìn, mà quên ghi mỗi loại mấy cốc. Tính lại được không?", "bang": "Nước mía: 10 nghìn một cốc\nNước dừa: 15 nghìn một cốc\nBán 40 cốc, thu 480 nghìn", "cho": 5 },
         { "xoa": true, "noi": "Lớp tám em chỉ gọi một ẩn, số kia phải tự suy ra. Giờ có hai điều chưa biết thì gọi luôn hai ẩn, nhàn hơn hẳn. Nhớ ghi điều kiện cho ẩn nhé.", "bang": "Gọi số cốc nước mía là $x$, nước dừa là $y$\nĐiều kiện: $x$, $y$ là số tự nhiên khác 0" },
         { "noi": "Giờ dịch từng câu trong đề. Bán bốn mươi cốc: x cộng y bằng bốn mươi. Xong một phương trình.", "bang": "Bán 40 cốc: $~x + y = 40$" },
         { "noi": "Thu bốn trăm tám mươi nghìn: tiền mía là mười x, tiền dừa là mười lăm y. Cộng lại, thế là xong phương trình thứ hai.", "bang": "Thu 480 nghìn: $~10x + 15y = 480$" },
@@ -44,7 +45,8 @@
       "id": "b",
       "ten": "Đố về số và chữ số",
       "giang": [
-        { "dang": "chao", "noi": "Chào em! Sơn lại cổng, bác thợ gắn ngược hai chữ số của số nhà Hà. Số mới lớn hơn số thật hai mươi bảy, thư toàn đi lạc. Số nhà thật là bao nhiêu?", "bang": "Số nhà có hai chữ số, tổng hai chữ số là 9\nGắn ngược thì được số lớn hơn số thật 27", "cho": 5 },
+        { "mo": true, "noi": "Em thích câu đố không? Bài Lập hệ: tìm số, mua bán, phần hai, toàn những câu đố về số và chữ số.", "dang": "chao" },
+        { "noi": "Sơn lại cổng, bác thợ gắn ngược hai chữ số của số nhà Hà. Số mới lớn hơn số thật hai mươi bảy, thư toàn đi lạc. Số nhà thật là bao nhiêu?", "bang": "Số nhà có hai chữ số, tổng hai chữ số là 9\nGắn ngược thì được số lớn hơn số thật 27", "cho": 5 },
         { "xoa": true, "noi": "Trước khi gọi ẩn, em nhìn số năm mươi tám. Chữ số năm ở đây có phải là năm đơn vị không? Không, nó đáng giá năm chục.", "bang": "$58 = 10 * 5 + 8$\nGắn ngược: $85 = 10 * 8 + 5$" },
         { "noi": "Vậy chữ số hàng chục là x, hàng đơn vị là y, thì số ấy bằng mười x cộng y. Gắn ngược lại thì thành mười y cộng x.", "bang": "Số thật: $10x + y$\nGắn ngược: $10y + x$" },
         { "xoa": true, "noi": "Dịch đề thôi. Tổng hai chữ số bằng chín. Số gắn ngược trừ số thật bằng hai mươi bảy. Hai câu, hai phương trình.", "bang": "Điều kiện: $x$, $y$ là chữ số, $~x != 0$, $~y != 0$\n$~x + y = 9$\n$~(10y + x) - (10x + y) = 27$" },

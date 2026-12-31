@@ -3,7 +3,8 @@
   "y": [
     { "id": "a", "ten": "Từ và âm: chiều thứ Bảy rảnh rỗi",
       "giang": [
-        { "noi": "Chào em! Chiều thứ Bảy, bài tập xong hết rồi, cả nhóm bạn rủ nhau mà mãi chưa biết chơi gì. Em bày giúp các bạn nhé.", "bang": "**Free time**\nlúc rảnh rỗi", "dang": "chao" },
+        { "mo": true, "noi": "Hôm nay cô dạy em bài Thích, muốn, biết làm. Phần một: từ mới về lúc rảnh rỗi, và âm u ngắn, âm u dài.", "dang": "chao" },
+        { "noi": "Chiều thứ Bảy, bài tập xong hết rồi, cả nhóm bạn rủ nhau mà mãi chưa biết chơi gì. Em bày giúp các bạn nhé.", "bang": "**Free time**\nlúc rảnh rỗi" },
         { "xoa": true, "noi": "Chữ đầu tiên chính là lúc rảnh. Còn chữ sau là tụ tập đi chơi loanh quanh với bạn, chẳng cần làm gì to tát.", "tu": [{ "c": "free time", "am": "/ˌfriː ˈtaɪm/", "n": "lúc rảnh", "vd": "I read books in my **free time**." }, { "c": "hang out", "am": "/ˌhæŋ ˈaʊt/", "n": "đi chơi với bạn", "vd": "I **hang out** with my friends on Sundays." }], "noi_theo": 3 },
         { "xoa": true, "noi": "Trời mưa thì ở nhà: xếp hình, đan len, làm vòng tay tặng nhau. Ba thứ này chỉ cần hai bàn tay khéo.", "tu": [{ "c": "puzzle", "am": "/ˈpʌzl/", "n": "trò xếp hình", "tranh": "🧩", "vd": "This **puzzle** is not easy." }, { "c": "knitting", "am": "/ˈnɪtɪŋ/", "n": "đan len", "tranh": "🧶", "vd": "My aunt loves **knitting**." }, { "c": "bracelet", "am": "/ˈbreɪslət/", "n": "vòng tay", "tranh": "📿", "vd": "She has a yellow **bracelet**." }], "noi_theo": 4 },
         { "xoa": true, "noi": "Trời đẹp thì ra ngoài thôi. Chữ đầu là ở ngoài trời, chữ sau là trượt ván, nhớ đội mũ vào.", "tu": [{ "c": "outdoors", "am": "/ˌaʊtˈdɔːz/", "n": "ở ngoài trời", "tranh": "🏕️", "vd": "The children play **outdoors** every day." }, { "c": "skateboarding", "am": "/ˈskeɪtbɔːdɪŋ/", "n": "trượt ván", "tranh": "🛹", "vd": "They go **skateboarding** in the park." }], "noi_theo": 3 },
@@ -35,7 +36,8 @@
       ] },
     { "id": "b", "ten": "Thích làm gì: enjoy và đuôi ing",
       "giang": [
-        { "noi": "Chào em! Lớp Nam góp một tờ danh sách: ai thích làm gì, ai không thích gì, để cô chia nhóm. Nam viết câu của mình thế này.", "bang": "Nam: I **like play** chess.", "dang": "chao" },
+        { "mo": true, "noi": "Thích một việc thì nói thế nào? Bài Thích, muốn, biết làm, phần hai: chữ [enjoy], với đuôi [ing].", "dang": "chao" },
+        { "noi": "Lớp Nam góp một tờ danh sách: ai thích làm gì, ai không thích gì, để cô chia nhóm. Nam viết câu của mình thế này.", "bang": "Nam: I **like play** chess." },
         { "noi": "Câu ấy có hai việc đứng sát nhau. Theo em, chữ thứ hai có để nguyên được không?", "doan": true, "chon": ["Để nguyên được", "Phải đổi dạng"], "dang": "nghi", "dap": ["Tiếng Việt thì để nguyên: thích chơi cờ. Tiếng Anh thì hai việc đứng sát nhau là chữ sau phải đổi. Mình nghe câu đúng nhé.", "Em đoán trúng rồi. Hai việc đứng sát nhau thì chữ sau phải đổi. Mình nghe câu đúng nhé."] },
         { "xoa": true, "noi": "Em nghe hai câu này, để ý chữ đứng ngay sau chữ thích.", "nghe": ["I like play**ing** chess.", "She enjoys knit**ting**."], "cho": 4, "dang": "nghi" },
         { "noi": "Thích một việc tức là mình đã nếm thử rồi, coi nó như một món. Muốn biến việc thành món thì gắn đuôi [ing].", "hinh": { "loai": "cau", "manh": [["I", "ai"], ["enjoy", "thích"], ["reading books", "món đã nếm"]] } },
@@ -82,7 +84,8 @@
       ] },
     { "id": "c", "ten": "Muốn làm gì, biết làm gì: to hay để trống",
       "giang": [
-        { "noi": "Chào em! Minh vào quán, gọi to: tôi muốn nước cam! Cô bán hàng vẫn cười, nhưng hơi giật mình. Minh nói sai ngữ pháp à?", "bang": "🍊 I want an orange juice!", "dang": "chao" },
+        { "mo": true, "noi": "Lúc nào cần chữ [to], lúc nào để trống? Bài Thích, muốn, biết làm, phần ba: nói muốn làm gì, biết làm gì.", "dang": "chao" },
+        { "noi": "Minh vào quán, gọi to: tôi muốn nước cam! Cô bán hàng vẫn cười, nhưng hơi giật mình. Minh nói sai ngữ pháp à?", "bang": "🍊 I want an orange juice!" },
         { "noi": "Theo em thì sao?", "doan": true, "chon": ["Sai ngữ pháp", "Đúng mà hơi cụt"], "dang": "nghi", "dap": ["Câu ấy đúng hết đấy em, chỉ là nghe như ra lệnh. Có một cách nói khác, cũng nghĩa là muốn mà dễ thương hơn nhiều.", "Đúng rồi, chẳng sai chữ nào, chỉ là nghe như ra lệnh. Có một cách nói khác dễ thương hơn nhiều."] },
         { "xoa": true, "noi": "Em nghe cách nói ấy. Lúc nói thì viết tắt, chỉ còn nghe một tiếng đờ rất nhẹ sau chữ [I].", "nghe": ["I **would like** an orange juice, please.", "I**'d like** an orange juice, please."], "noi_theo": 6 },
         { "xoa": true, "noi": "Muốn một món thì thế là đủ. Còn muốn làm một việc thì sao? Em nghe xem trước việc ấy có chữ gì.", "nghe": ["I want **to go** home.", "I'd like **to see** the film."], "cho": 5, "dang": "nghi" },

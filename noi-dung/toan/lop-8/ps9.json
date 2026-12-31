@@ -9,7 +9,8 @@
       "id": "a",
       "ten": "Nhân phân thức",
       "giang": [
-        { "dang": "chao", "noi": "Chào em! Sắp lên tới đỉnh núi rồi đấy. Hôm nay nhẹ nhàng thôi, mình nhân phân thức. Em nhìn bên trái, rồi thử nói xem bên phải làm thế nào?", "cot": ["$2/3 * 5/7 = 10/21$", "$2/x * 5/(x + 1)$"], "cho": 5 },
+        { "mo": true, "noi": "Thầy chào em! Mình sang bài Nhân, chia phân thức. Phần một chỉ có phép nhân thôi.", "dang": "chao" },
+        { "noi": "Sắp lên tới đỉnh núi rồi đấy, nên hôm nay nhẹ nhàng thôi. Em nhìn bên trái, rồi thử nói xem bên phải làm thế nào?", "cot": ["$2/3 * 5/7 = 10/21$", "$2/x * 5/(x + 1)$"], "cho": 5 },
         { "noi": "Tử nhân tử, mẫu nhân mẫu, chẳng khác chút nào. Hai nhân năm là mười. Còn mẫu thì cứ để dạng tích như thế, đừng nhân ra.", "cot": ["Tử nhân tử, mẫu nhân mẫu", "$= 10/(x(x + 1))$"] },
         { "xoa": true, "noi": "Mẹo cũ của thầy vẫn còn nguyên: ngắm trước, rút gọn trước, rồi mới nhân. Bên phải, cụm x cộng một có ở cả trên lẫn dưới, bỏ đi. Còn x bình phương với x, thì rút gọn còn một chữ x.", "cot": ["$3/4 * 8/9 = 2/3$", "$(x + 1)/x * x^2/(x + 1) = x$"] },
         { "xoa": true, "noi": "Giờ ta làm hẳn một bài đầy đủ. Em đừng sợ nó dài. Cứ hỏi mình một câu: chỗ nào tách được thành tích?", "bang": "$(x^2 - 4)/(3x) * 6/(x + 2)$", "cho": 4 },
@@ -43,7 +44,8 @@
       "id": "b",
       "ten": "Chia phân thức",
       "giang": [
-        { "dang": "chao", "noi": "Chào em! Đây là chặng cuối trước khi lên tới đỉnh. Em còn nhớ chuyện ba lít nước cam, rót vào chai nửa lít không? Chia cho một phần hai, hoá ra là nhân với hai.", "bang": "$3 : 1/2 = 3 * 2 = 6$" },
+        { "mo": true, "noi": "Mời em học nốt bài Nhân, chia phân thức. Phần hai là phép chia.", "dang": "chao" },
+        { "noi": "Đây là chặng cuối trước khi lên tới đỉnh. Em còn nhớ chuyện ba lít nước cam, rót vào chai nửa lít không? Chia cho một phần hai, hoá ra là nhân với hai.", "bang": "$3 : 1/2 = 3 * 2 = 6$" },
         { "xoa": true, "noi": "Phân thức cũng thế, chia là nhân với nghịch đảo. Ba chữ cũ vẫn dùng được: giữ, đổi, đảo.", "cot": ["$2/5 : 3/4 = 2/5 * 4/3$", "$2/x : 3/(x + 1) = 2/x * (x + 1)/3$"] },
         { "noi": "Em nhìn cả hai bên xem. Phân thức đầu chẳng ai động vào. Chỉ có dấu chia đổi thành dấu nhân, và phân thức đứng sau thì lật ngược lại.", "bang": "**Giữ → Đổi → Đảo**" },
         { "xoa": true, "noi": "Làm một bài đầy đủ nhé. Trước khi thầy viết, em nhẩm thử ba việc trong đầu: giữ gì, đổi gì, đảo gì?", "bang": "$(x^2 - 9)/x : (x + 3)/(2x)$", "cho": 5 },

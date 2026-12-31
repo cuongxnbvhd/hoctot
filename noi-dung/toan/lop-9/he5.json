@@ -9,7 +9,8 @@
       "id": "a",
       "ten": "Khi cả hai ẩn cùng biến mất",
       "giang": [
-        { "dang": "chao", "noi": "Chào em! Quán chè có hai hoá đơn. Bàn một: một chè, hai trà, bốn mươi nghìn. Bàn hai: hai chè, bốn trà, chín mươi nghìn. Em thấy có gì lạ không?", "bang": "Bàn một: 1 chè, 2 trà: 40 nghìn\nBàn hai: 2 chè, 4 trà: 90 nghìn", "cho": 5 },
+        { "mo": true, "noi": "Không phải hệ nào cũng có đúng một nghiệm. Bài Vô nghiệm, vô số nghiệm, phần một: khi cả hai ẩn cùng biến mất.", "dang": "chao" },
+        { "noi": "Quán chè có hai hoá đơn. Bàn một: một chè, hai trà, bốn mươi nghìn. Bàn hai: hai chè, bốn trà, chín mươi nghìn. Em thấy có gì lạ không?", "bang": "Bàn một: 1 chè, 2 trà: 40 nghìn\nBàn hai: 2 chè, 4 trà: 90 nghìn", "cho": 5 },
         { "noi": "Bàn hai gọi gấp đôi bàn một, nên chỉ phải trả tám mươi nghìn. Ghi chín mươi là tính nhầm rồi! Chẳng có giá nào khớp được cả hai tờ.", "bang": "Gấp đôi bàn một: $2 * 40 = 80$ (nghìn)" },
         { "xoa": true, "noi": "Giờ xem phép tính nói gì nhé. Chè x nghìn, trà y nghìn. Nhân dòng trên với hai để hai số trước x bằng nhau.", "bang": "$~he(x + 2y = 40; 2x + 4y = 90)$\nTrên nhân 2: $~he(2x + 4y = 80; 2x + 4y = 90)$" },
         { "dang": "nghi", "noi": "Lấy dưới trừ trên. x mất, mà y cũng mất theo! Vế trái còn không, vế phải còn mười. Không mà lại bằng mười, em có tin nổi không?", "bang": "Dưới trừ trên: $~0x + 0y = 10$", "cho": 4 },
@@ -48,7 +49,8 @@
       "id": "b",
       "ten": "Biết nghiệm rồi, tìm a và b",
       "giang": [
-        { "dang": "chao", "noi": "Chào em! Hà làm đổ mực lên vở, che mất hai con số trong đề. May là đáp số vẫn còn: x bằng một, y bằng hai. Em cứu được đề bài không?", "bang": "$~he(ax + y = 5; 3x + by = 11)$\nNghiệm: $(1; 2)$", "cho": 5 },
+        { "mo": true, "noi": "Lần này làm ngược lại nhé em. Bài Vô nghiệm, vô số nghiệm, phần hai: biết nghiệm rồi, đi tìm a và b.", "dang": "chao" },
+        { "noi": "Hà làm đổ mực lên vở, che mất hai con số trong đề. May là đáp số vẫn còn: x bằng một, y bằng hai. Em cứu được đề bài không?", "bang": "$~he(ax + y = 5; 3x + by = 11)$\nNghiệm: $(1; 2)$", "cho": 5 },
         { "noi": "Hai số bị che, thầy gọi là a và b. Đã là nghiệm thì phải khớp cả hai dòng. Cứ thay x bằng một, y bằng hai vào xem.", "bang": "Dòng trên: $~a * 1 + 2 = 5$\nDòng dưới: $~3 * 1 + b * 2 = 11$" },
         { "noi": "Dòng trên chỉ còn a, dòng dưới chỉ còn b. Toàn phương trình lớp tám! a bằng ba, b bằng bốn. Cứu được rồi nhé.", "bang": "$~a = 3$ và $~b = 4$" },
         { "dang": "nghi", "xoa": true, "noi": "Lần này khó hơn: hai chữ cùng có mặt ở cả hai dòng. Nghiệm là hai và một. Giờ làm sao đây?", "bang": "$~he(ax + by = 7; bx - ay = 4)$\nNghiệm: $(2; 1)$", "cho": 4 },

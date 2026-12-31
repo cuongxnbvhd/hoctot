@@ -9,7 +9,8 @@
       "id": "a",
       "ten": "Delta, chìa khoá mở mọi ổ",
       "giang": [
-        { "dang": "chao", "noi": "Chào em! Còn nhớ tấm bìa viền ảnh của Hà không? Phương trình ấy mình để dành, vì chưa có chìa khoá. Hôm nay thầy đưa em một chìa mở được mọi ổ.", "bang": "$~2x^2 + 25x - 75 = 0$" },
+        { "mo": true, "noi": "Chào em nhé! Bài này quan trọng lắm: Công thức nghiệm. Phần một, em làm quen với đen ta.", "dang": "chao" },
+        { "noi": "Còn nhớ tấm bìa viền ảnh của Hà không? Phương trình ấy mình để dành, vì chưa có chìa khoá. Hôm nay thầy đưa em một chìa mở được mọi ổ.", "bang": "$~2x^2 + 25x - 75 = 0$" },
         { "xoa": true, "noi": "Người ta đem chiêu thêm cho đủ bình phương, làm một lần với ba chữ a, b, c, để dùng mãi mãi. Dòng này em chỉ cần ngó qua, không phải thuộc.", "bang": "$~ax^2 + bx + c = 0$\n$~(x + b/(2a))^2 = (b^2 - 4ac)/(4a^2)$" },
         { "xoa": true, "noi": "Mẫu là bốn a bình phương, lúc nào cũng dương. Vậy có nghiệm hay không là do cụm ở trên quyết định: b bình phương trừ bốn a c. Người ta đặt cho nó cái tên đen ta, viết như hình tam giác nhỏ.", "bang": "$~delta = b^2 - 4ac$" },
         { "xoa": true, "noi": "Đen ta giống đèn giao thông. Dương là đèn xanh: có hai nghiệm phân biệt. Bằng không là đèn vàng: hai nghiệm chập làm một. Âm là đèn đỏ: vô nghiệm.", "bang": "$~delta > 0$: hai nghiệm phân biệt\n$~delta = 0$: nghiệm kép\n$~delta < 0$: vô nghiệm" },
@@ -46,7 +47,8 @@
       "id": "b",
       "ten": "b chẵn thì chia đôi cho gọn",
       "giang": [
-        { "dang": "chao", "noi": "Chào em! Va li thì bé, áo thì to. Gấp đôi chiếc áo lại là vừa khít. Phương trình có số b chẵn cũng làm gọn được: chỉ lấy một nửa số b, tính nhẹ hẳn đi.", "bang": "$~3x^2 - 28x + 9 = 0$\n$~delta = (-28)^2 - 4*3*9 = 784 - 108 = 676$" },
+        { "mo": true, "noi": "Học tiếp bài Công thức nghiệm nào em. Phần hai có một bạn mới, giúp em đỡ phải tính số to: đen ta phẩy.", "dang": "chao" },
+        { "noi": "Va li thì bé, áo thì to. Gấp đôi chiếc áo lại là vừa khít. Phương trình có số b chẵn cũng làm gọn được: chỉ lấy một nửa số b, tính nhẹ hẳn đi.", "bang": "$~3x^2 - 28x + 9 = 0$\n$~delta = (-28)^2 - 4*3*9 = 784 - 108 = 676$" },
         { "xoa": true, "noi": "Hai mươi tám bình phương, rồi căn của sáu trăm bảy mươi sáu, nặng quá phải không? Giờ chỉ lấy một nửa số b: nửa của âm hai mươi tám là âm mười bốn.", "bang": "$~b = -28$\n$~phay(b) = -28/2 = -14$ (đọc là b phẩy)" },
         { "xoa": true, "noi": "Dùng nửa ấy thay cho b thì có đen ta phẩy: b phẩy bình phương trừ a c. Em để ý, số bốn biến mất rồi.", "bang": "$~phay(delta) = phay(b)^2 - ac$" },
         { "noi": "Công thức nghiệm cũng gọn theo. Trừ b phẩy, cộng hoặc trừ căn đen ta phẩy, rồi chỉ chia cho a, không phải hai a.", "bang": "$~x_1 = (-phay(b) + sqrt(phay(delta)))/a$, $~x_2 = (-phay(b) - sqrt(phay(delta)))/a$" },
@@ -79,7 +81,8 @@
       "id": "c",
       "ten": "Parabol gặp đường thẳng",
       "giang": [
-        { "dang": "chao", "noi": "Chào em! Con sông uốn cong hình parabol, con đường thì thẳng tắp chạy qua. Theo em, phải xây mấy cây cầu?", "cho": 4, "hinh": { "loai": "toado", "cao": 235, "x": [-4, 5], "y": [0, 5], "duong": [{ "ham": "x^2", "nhan": "$~y = x^2$", "tai": -2, "ben": "trai" }, { "ham": "x + 2", "nhan": "$~y = x + 2$", "tai": 2.6, "ben": "duoi" }] } },
+        { "mo": true, "noi": "Em còn nhớ parabol chứ? Bài Công thức nghiệm, phần ba: parabol gặp đường thẳng ở đâu?", "dang": "chao" },
+        { "noi": "Con sông uốn cong hình parabol, con đường thì thẳng tắp chạy qua. Theo em, phải xây mấy cây cầu?", "cho": 4, "hinh": { "loai": "toado", "cao": 235, "x": [-4, 5], "y": [0, 5], "duong": [{ "ham": "x^2", "nhan": "$~y = x^2$", "tai": -2, "ben": "trai" }, { "ham": "x + 2", "nhan": "$~y = x + 2$", "tai": 2.6, "ben": "duoi" }] } },
         { "xoa": true, "noi": "Hai cây cầu, ở hai chỗ đường cắt sông. Nhưng nếu không có hình vẽ, hoặc chỗ cắt không rơi vào mắt lưới, thì làm sao biết?", "hinh": { "loai": "toado", "cao": 235, "x": [-4, 5], "y": [0, 5], "diem": [{ "x": "-1", "y": "1" }, { "x": "2", "y": "4" }], "duong": [{ "ham": "x^2", "nhan": "$~y = x^2$", "tai": -2, "ben": "trai" }, { "ham": "x + 2", "nhan": "$~y = x + 2$", "tai": 2.6, "ben": "duoi" }] } },
         { "xoa": true, "noi": "Ở chỗ gặp nhau, hai đường có cùng x và cùng y. Vậy hai biểu thức của y phải bằng nhau. Ta gọi đó là phương trình hoành độ giao điểm.", "bang": "$~x^2 = x + 2$\n$~x^2 - x - 2 = 0$" },
         { "noi": "Phương trình bậc hai rồi, có chìa khoá đen ta trong tay. Đen ta bằng chín, hai nghiệm là hai và âm một.", "bang": "$~delta = (-1)^2 - 4*1*(-2) = 9$\n$~x_1 = (1 + 3)/2 = 2$, $~x_2 = (1 - 3)/2 = -1$" },

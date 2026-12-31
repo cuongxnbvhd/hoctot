@@ -3,7 +3,8 @@
   "y": [
     { "id": "a", "ten": "Giới thiệu, cảm ơn, khen, xin lỗi",
       "giang": [
-        { "noi": "Chào em! Trên xe buýt, Nam giẫm phải chân ông khách người Anh, cuống quá nói ngay: [You're welcome]! Nghĩa là: không có chi ạ. Ông khách ôm chân, ngẩn cả người.", "bang": "🦶💥 “**You're welcome!**” 🤔", "dang": "chao" },
+        { "mo": true, "noi": "Gặp người nước ngoài thì chào hỏi ra sao? Bài Nói chuyện hằng ngày, phần một: giới thiệu, cảm ơn, khen, xin lỗi.", "dang": "chao" },
+        { "noi": "Trên xe buýt, Nam giẫm phải chân ông khách người Anh, cuống quá nói ngay: [You're welcome]! Nghĩa là: không có chi ạ. Ông khách ôm chân, ngẩn cả người.", "bang": "🦶💥 “**You're welcome!**” 🤔" },
         { "xoa": true, "noi": "Câu nói cũng đi có đôi như đôi dép, lấy nhầm chiếc là đi cà nhắc ngay. Em nghe hai đôi này nhé.", "nghe": ["A: Thank you for your help!\nB: You're welcome.", "A: I'm so sorry!\nB: That's all right."], "cho": 4, "dang": "nghi" },
         { "noi": "Vậy lúc giẫm phải chân người ta, Nam phải nói câu nào?", "doan": true, "chon": ["I'm so sorry!", "That's all right."], "dang": "nghi", "dap": ["Đúng rồi, xin lỗi trước đã. Còn [That's all right] là câu của ông khách, nghĩa là không sao đâu.", "Khoan, câu ấy nghĩa là không sao đâu. Để ông khách nói mới phải! Nam thì nói [I'm so sorry]."] },
         { "xoa": true, "noi": "Hai đôi dép đầu tiên: cảm ơn và xin lỗi. Mỗi bên có vài câu đáp, em thuộc một câu là đủ dùng.", "cot": ["**Thank you.**\n\n**I'm sorry.**\n", "You're welcome.\nNo problem.\nThat's all right.\nDon't worry."] },
@@ -49,7 +50,8 @@
       ] },
     { "id": "b", "ten": "Rủ, nhờ, khuyên, nhắc nhở",
       "giang": [
-        { "noi": "Chào em! Ở bể bơi, Nam muốn rủ Tom xuống nước, bèn hỏi: [Can you swim]? Tom gật đầu: [Yes, I can]! Rồi Tom ngồi ăn kem tiếp.", "bang": "Nam: **Can you swim?**\nTom: Yes, I can! 🍦", "dang": "chao" },
+        { "mo": true, "noi": "Bài Nói chuyện hằng ngày còn phần hai em ạ: những câu để rủ, nhờ, khuyên và nhắc nhở bạn.", "dang": "chao" },
+        { "noi": "Ở bể bơi, Nam muốn rủ Tom xuống nước, bèn hỏi: [Can you swim]? Tom gật đầu: [Yes, I can]! Rồi Tom ngồi ăn kem tiếp.", "bang": "Nam: **Can you swim?**\nTom: Yes, I can! 🍦" },
         { "xoa": true, "noi": "Tom có lỗi gì đâu, Nam hỏi gì thì Tom đáp nấy. Em nghe hai câu này, câu nào mới là rủ?", "nghe": ["Can you swim?", "Shall we go swimming?"], "cot": ["Can you swim?", "Shall we go swimming?"], "cho": 4, "dang": "nghi" },
         { "noi": "Theo em, câu nào là câu rủ?", "doan": true, "chon": ["Can you swim?", "Shall we go swimming?"], "dang": "nghi", "dap": ["Câu này chỉ hỏi bạn có biết bơi không thôi. Câu rủ phải có chữ [we], hai đứa mình.", "Đúng rồi! Có chữ [we], hai đứa mình cùng đi thì mới là rủ."] },
         { "xoa": true, "noi": "Muốn rủ thì có ba câu này. Nhìn cho kĩ: sau [shall we] và [let's] thì việc để nguyên, còn sau [how about] thì thêm đuôi [ing].", "bang": "**Shall we** go swimming?\n**Let's** go swimming!\n**How about** go**ing** swimming?" },

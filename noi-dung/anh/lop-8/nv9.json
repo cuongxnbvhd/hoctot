@@ -3,7 +3,8 @@
   "y": [
     { "id": "a", "ten": "Từ và âm: mùa gặt ở quê ngoại",
       "giang": [
-        { "noi": "Chào em! Nghỉ hè, Minh về quê ngoại đúng mùa gặt. Mũ thì gió thổi bay từ lúc còn trên sông rồi. Mình theo Minh nhé.", "bang": "🌾 **Life in the Countryside**\ncuộc sống ở nông thôn", "dang": "chao" },
+        { "mo": true, "noi": "Chào em! Bài hôm nay là Chạy nhanh hơn. Phần một: từ mới về đồng ruộng, và mấy cái đuôi đọc thật nhẹ.", "dang": "chao" },
+        { "noi": "Nghỉ hè, Minh về quê ngoại đúng mùa gặt. Mũ thì gió thổi bay từ lúc còn trên sông rồi. Mình theo Minh nhé.", "bang": "🌾 **Life in the Countryside**\ncuộc sống ở nông thôn" },
         { "xoa": true, "noi": "Muốn về làng phải qua một chuyến phà. Lên bờ là một vùng rộng mênh mông, ruộng lúa vàng rực tới tận chân trời.", "noi_theo": 4, "tu": [{ "c": "ferry", "am": "/ˈferi/", "n": "phà", "tranh": "⛴️", "vd": "We go to the island by **ferry**." }, { "c": "vast", "am": "/vɑːst/", "n": "rộng mênh mông", "vd": "The desert is **vast** and hot." }, { "c": "paddy field", "am": "/ˈpædi fiːld/", "n": "ruộng lúa", "vd": "My uncle works in the **paddy field** every day." }] },
         { "xoa": true, "noi": "Ngoài đồng, chỗ này đang thu hoạch, máy chạy rì rì. Chỗ kia gặt xong rồi, bác Ba cày ruộng để gieo vụ mới.", "noi_theo": 3, "tu": [{ "c": "harvest", "am": "/ˈhɑːvɪst/", "n": "thu hoạch", "tranh": "🌾", "vd": "Farmers **harvest** rice this month." }, { "c": "plough", "am": "/plaʊ/", "n": "cày ruộng", "vd": "My uncle and my father **plough** with two strong cows." }] },
         { "xoa": true, "noi": "Minh được giao việc hẳn hoi: cho đàn trâu bò ăn. Làm xong thì theo mấy anh ra sông bắt cá, ướt từ đầu tới chân.", "noi_theo": 4, "tu": [{ "c": "cattle", "am": "/ˈkætl/", "n": "trâu bò", "tranh": "🐄", "vd": "The **cattle** are drinking water in the river." }, { "c": "feed", "am": "/fiːd/", "n": "cho ăn", "vd": "I **feed** my chickens every morning." }, { "c": "catch", "am": "/kætʃ/", "n": "bắt, đánh bắt", "tranh": "🎣", "vd": "My brother can **catch** big fish." }] },
@@ -36,7 +37,8 @@
       ] },
     { "id": "b", "ten": "Tả người để nguyên, tả việc mọc đuôi",
       "giang": [
-        { "noi": "Chào em! Quê Minh có chuyến xe của bác Ba, nổi tiếng cả vùng. Không phải vì đẹp, mà vì có con vịt đi bộ vượt qua nó.", "bang": "🦆 💨  🚌 …", "dang": "chao" },
+        { "mo": true, "noi": "Bài Chạy nhanh hơn, phần hai, có một luật gọn lắm em: tả người thì chữ để nguyên, tả việc làm thì chữ mọc đuôi.", "dang": "chao" },
+        { "noi": "Quê Minh có chuyến xe của bác Ba, nổi tiếng cả vùng. Không phải vì đẹp, mà vì có con vịt đi bộ vượt qua nó.", "bang": "🦆 💨  🚌 …" },
         { "xoa": true, "noi": "Minh ngồi trên xe, ngáp dài, viết vào sổ hai câu. Em nghe xem chữ chậm ở hai câu có y như nhau không.", "nghe": ["The bus is **slow**.", "The bus goes **slowly**."], "bang": "**slow** (chậm)", "cho": 4, "dang": "nghi" },
         { "noi": "Câu dưới, chữ chậm mọc thêm cái đuôi. Nó đang tả cái gì?", "doan": true, "chon": ["Tả cái xe", "Tả việc đi"], "dang": "nghi", "dap": ["Tả cái xe là câu trên cơ. Câu dưới có thêm việc đi, em nhìn chữ đứng ngay trước nó xem.", "Đúng rồi! Đi thế nào? Đi chậm. Chữ có đuôi bám vào việc làm."] },
         { "xoa": true, "noi": "Tả người, tả vật thì để nguyên, gọi là tính từ. Tả việc làm thì mọc đuôi [ly], gọi là trạng từ.", "cot": ["**tính từ**\ntả người, vật\na **slow** bus", "**trạng từ**\ntả việc làm\ngo **slowly**"] },
@@ -82,7 +84,8 @@
       ] },
     { "id": "c", "ten": "Làm nhanh hơn, chậm hơn, giỏi hơn",
       "giang": [
-        { "noi": "Chào em! Hội làng có thi cấy lúa. Hai xóm xắn quần tới gối, bùn văng tung toé, bác trưởng làng gõ trống liên hồi.", "bang": "🌱 🥁 🌱", "dang": "chao" },
+        { "mo": true, "noi": "Phần cuối của bài Chạy nhanh hơn rồi em. Mình nói chuyện ai làm nhanh hơn, chậm hơn, giỏi hơn.", "dang": "chao" },
+        { "noi": "Hội làng có thi cấy lúa. Hai xóm xắn quần tới gối, bùn văng tung toé, bác trưởng làng gõ trống liên hồi.", "bang": "🌱 🥁 🌱" },
         { "xoa": true, "noi": "Loa đọc liền ba câu, so việc làm của ba bạn. Em nghe xem nhanh hơn thì nói thế nào, chậm hơn thì nói thế nào.", "nghe": ["Nam works fast.", "Minh works **faster than** Nam.", "Mai works **more slowly than** Nam."], "cho": 5, "dang": "nghi" },
         { "noi": "Sao chữ nhanh thì mọc đuôi, còn chữ chậm lại đi mượn?", "doan": true, "chon": ["Vì chữ slowly đã có một cái đuôi rồi", "Vì đi chậm thì phải xin phép"], "dang": "nghi", "dap": ["Tinh thật! Có đuôi [ly] rồi, gắn thêm đuôi nữa thì vướng chân.", "Cô phì cười luôn. Em nhìn cuối chữ ấy xem, nó đang đeo sẵn cái gì?"] },
         { "xoa": true, "noi": "Mẹo là: mỗi chữ một đuôi thôi. Có đuôi [ly] rồi thì đi mượn [more]. Chữ bướng chưa có đuôi nào thì mọc đuôi [er].", "cot": ["**có ly: mượn more**\n**more** slowly\n**more** quietly", "**chữ bướng: er**\nfast**er**, hard**er**\nearli**er**, lat**er**"] },

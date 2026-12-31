@@ -9,7 +9,8 @@
       "id": "a",
       "ten": "Đọc biểu đồ cột",
       "giang": [
-        { "dang": "chao", "noi": "Chào em! Giờ ra chơi, bốn bạn thi nhảy dây trong một phút. Cô ghi số lần nhảy của từng bạn vào cái bảng này.", "hinh": { "loai": "bang", "hang": [["Bạn", "Nam", "Hà", "Minh", "Lan"], ["Số lần", "40", "60", "50", "35"]] } },
+        { "mo": true, "noi": "Chào em! Bài hôm nay là Biểu đồ cột. Phần một, thầy chỉ em cách đọc một biểu đồ cột.", "dang": "chao" },
+        { "noi": "Giờ ra chơi, bốn bạn thi nhảy dây trong một phút. Cô ghi số lần nhảy của từng bạn vào cái bảng này.", "hinh": { "loai": "bang", "hang": [["Bạn", "Nam", "Hà", "Minh", "Lan"], ["Số lần", "40", "60", "50", "35"]] } },
         { "noi": "Nhìn bảng thì phải đọc từng số rồi mới so được. Làm sao để liếc một cái là biết ngay ai nhảy nhiều nhất?", "doan": true, "chon": ["Vẽ thành các cột", "Đọc thật nhanh"], "dap": ["Đúng ý thầy rồi! Mỗi bạn một cột, ai nhảy nhiều thì cột cao.", "Đọc nhanh cũng được, nhưng lỡ có ba mươi bạn thì mệt lắm. Mình vẽ thành hình nhé."] },
         { "xoa": true, "noi": "Đây rồi. Mỗi bạn một cột, nhảy càng nhiều thì cột càng cao. Khỏi cần đọc số cũng thấy ngay: cột của Hà cao nhất.", "hinh": { "loai": "cot", "ten": ["Nam", "Hà", "Minh", "Lan"], "so": ["40", "60", "50", "35"], "don_vi": "lần", "den": 60, "buoc": 10, "cao": 190 } },
         { "noi": "Hình này gọi là biểu đồ cột. Hàng dưới ghi tên từng bạn. Bên trái là các vạch số, giống cái thước dựng đứng để đo chiều cao của cột." },
@@ -40,7 +41,8 @@
       "id": "b",
       "ten": "Biểu đồ cột kép",
       "giang": [
-        { "dang": "chao", "noi": "Chào em! Lớp Nam và lớp Hà thi hội thao, lớp nào về cũng khoe nhiều huy chương. Cô ghi hết vào một cái bảng.", "hinh": { "loai": "bang", "hang": [["Huy chương", "Vàng", "Bạc", "Đồng"], ["Lớp Nam", "4", "6", "3"], ["Lớp Hà", "5", "2", "6"]] } },
+        { "mo": true, "noi": "Hai cột đứng sát nhau thì đọc sao đây? Bài Biểu đồ cột, phần hai: biểu đồ cột kép.", "dang": "chao" },
+        { "noi": "Lớp Nam và lớp Hà thi hội thao, lớp nào về cũng khoe nhiều huy chương. Cô ghi hết vào một cái bảng.", "hinh": { "loai": "bang", "hang": [["Huy chương", "Vàng", "Bạc", "Đồng"], ["Lớp Nam", "4", "6", "3"], ["Lớp Hà", "5", "2", "6"]] } },
         { "noi": "Nếu vẽ cho mỗi lớp một biểu đồ cột riêng, thì so hai lớp với nhau có dễ không?", "doan": true, "chon": ["Dễ mà", "Hơi mỏi mắt"], "dap": ["Hai hình nằm hai nơi, mắt phải nhảy qua nhảy lại đấy. Thầy có cách gọn hơn.", "Ừ, mắt cứ phải chạy qua chạy lại. Vậy sao mình không ghép chung vào một hình nhỉ?"] },
         { "xoa": true, "noi": "Ghép vào một hình là xong! Mỗi loại huy chương có hai cột đứng sát nhau: cột cam của lớp Nam, cột xanh của lớp Hà.", "hinh": { "loai": "cot", "ten": ["Vàng", "Bạc", "Đồng"], "so": ["4", "6", "3"], "so2": ["5", "2", "6"], "chu": ["Lớp Nam", "Lớp Hà"], "den": 6, "buoc": 1, "cao": 180 } },
         { "noi": "Đây là biểu đồ cột kép. Việc đầu tiên khi đọc nó là nhìn dòng chú thích ở trên, xem màu nào là của ai." },

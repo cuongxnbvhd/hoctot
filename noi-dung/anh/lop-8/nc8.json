@@ -3,7 +3,8 @@
   "y": [
     { "id": "a", "ten": "Từ và âm: ngày hội khoa học",
       "giang": [
-        { "noi": "Chào em! Ngày hội khoa học, Nam khoe rô bốt lau bàn làm từ hộp sữa. Bấm nút một cái, nó lau sạch bàn, lau luôn cả cốc trà của thầy!", "bang": "🤖 🧽 🍵\n**Science and Technology**\nkhoa học và công nghệ", "dang": "chao" },
+        { "mo": true, "noi": "Chào em nhé! Hôm nay học bài Kể lại lời người khác. Phần một: từ mới về phát minh, và chữ nào trong câu đọc to.", "dang": "chao" },
+        { "noi": "Ngày hội khoa học, Nam khoe rô bốt lau bàn làm từ hộp sữa. Bấm nút một cái, nó lau sạch bàn, lau luôn cả cốc trà của thầy!", "bang": "🤖 🧽 🍵\n**Science and Technology**\nkhoa học và công nghệ" },
         { "xoa": true, "noi": "Thầy vẩy vẩy tay áo ướt rồi cười: ai làm ra đồ mới mà chẳng hỏng vài lần.", "noi_theo": 4, "tu": [{ "c": "technology", "am": "/tekˈnɒlədʒi/", "n": "công nghệ", "vd": "We use **technology** every day." }, { "c": "invent", "am": "/ɪnˈvent/", "n": "phát minh ra", "tranh": "💡", "vd": "He wants to **invent** a new game." }, { "c": "develop", "am": "/dɪˈveləp/", "n": "phát triển", "tranh": "📈", "vd": "They will **develop** a new phone." }] },
         { "xoa": true, "noi": "Bàn bên cạnh, Hà nhỏ một giọt vào cốc nước, cả cốc đổi sang màu tím. Ai cũng ồ lên.", "noi_theo": 3, "tu": [{ "c": "experiment", "am": "/ɪkˈsperɪmənt/", "n": "thí nghiệm", "tranh": "⚗️", "vd": "We did an **experiment** with milk and water." }, { "c": "discover", "am": "/dɪˈskʌvə/", "n": "khám phá ra", "tranh": "🔍", "vd": "Doctors **discover** new viruses every year." }] },
         { "xoa": true, "noi": "Minh thì làm cái hộp khoá, chạm đúng ngón tay mới mở. Khổ nỗi, tay dính bánh rán nên nó chẳng nhận ra Minh.", "noi_theo": 3, "tu": [{ "c": "screen", "am": "/skriːn/", "n": "màn hình", "tranh": "🖥️", "vd": "Don't eat in front of the **screen**." }, { "c": "fingerprint", "am": "/ˈfɪŋɡəprɪnt/", "n": "dấu vân tay", "vd": "This box opens with my **fingerprint**." }, { "c": "solution", "am": "/səˈluːʃn/", "n": "giải pháp", "vd": "That is a good **solution**." }] },
@@ -35,7 +36,8 @@
       ] },
     { "id": "b", "ten": "Trò truyền tin",
       "giang": [
-        { "noi": "Chào em! Lớp chơi truyền tin. Cô thì thầm vào tai bạn đầu hàng: Nam đói. Mỗi bạn truyền một lần, tới cuối hàng Lan đứng lên hô: Nam bán chổi!", "bang": "👂🤫 ➡️ 👂 ➡️ 👂 ➡️ 🧹❓", "dang": "chao" },
+        { "mo": true, "noi": "Em chơi trò truyền tin bao giờ chưa? Bài Kể lại lời người khác, phần hai, giống hệt trò ấy.", "dang": "chao" },
+        { "noi": "Lớp chơi truyền tin. Cô thì thầm vào tai bạn đầu hàng: Nam đói. Mỗi bạn truyền một lần, tới cuối hàng Lan đứng lên hô: Nam bán chổi!", "bang": "👂🤫 ➡️ 👂 ➡️ 👂 ➡️ 🧹❓" },
         { "xoa": true, "noi": "Muốn kể lại lời người khác cho đúng thì có luật cả đấy. Câu trên là lời Nam nói, câu dưới là Lan kể lại.", "nghe": ["I **am** hungry.", "Nam **said that** he **was** hungry."], "bang": "**said** (đã nói), **that** (rằng)", "cho": 5, "dang": "nghi" },
         { "noi": "Kể lại thì [am] đã đổi thành chữ nào?", "doan": true, "chon": ["was", "is"], "dang": "nghi", "dap": ["Đúng rồi! [Am] lùi một bước thành [was]. Lời đã nói ra là thành chuyện đã qua.", "Em nhìn câu dưới kĩ xem, sau chữ [he] là chữ nào. Nhà Be đã thay áo cũ rồi đấy."] },
         { "xoa": true, "noi": "Lời đã nói ra là chuyện đã qua. Ở trường, kể lại thì em cứ lùi động từ một bước cho chắc: áo mới thay thành áo cũ.", "cot": ["🗣️ **lúc nói**\nam, is\nare\nlike, likes\ndon't like", "📣 **kể lại**\nwas\nwere\nlik**ed**\n**didn't** like"] },
@@ -82,7 +84,8 @@
       ] },
     { "id": "c", "ten": "Tin nhắn đọc muộn một ngày",
       "giang": [
-        { "noi": "Chào em! Tối thứ Sáu, Nam nhắn: mai tớ sang nhà cậu. Máy Minh hết pin, thứ Bảy mới đọc được. Thế là Minh ngồi đợi Nam cả ngày Chủ nhật!", "bang": "💬 \"I will come tomorrow.\"\n🔋🪫 📅❓", "dang": "chao" },
+        { "mo": true, "noi": "Phần ba của bài Kể lại lời người khác hơi lạ em ạ: tin nhắn đọc muộn một ngày thì phải đổi những gì?", "dang": "chao" },
+        { "noi": "Tối thứ Sáu, Nam nhắn: mai tớ sang nhà cậu. Máy Minh hết pin, thứ Bảy mới đọc được. Thế là Minh ngồi đợi Nam cả ngày Chủ nhật!", "bang": "💬 \"I will come tomorrow.\"\n🔋🪫 📅❓" },
         { "xoa": true, "noi": "Lời thì đúng, nhưng ngày đã trôi. Vậy kể lại vào hôm khác thì phải đổi cả giờ, cả chỗ. Em nghe xem có gì thay đổi.", "nghe": ["I am **here now**.", "Nam said that he was **there then**."], "bang": "**then** (lúc ấy)", "cho": 5, "dang": "nghi" },
         { "noi": "Kể lại thì [here] đã đổi thành chữ nào?", "doan": true, "chon": ["then", "there"], "dang": "nghi", "dap": ["Chữ này là lúc ấy, nó thay cho [now] cơ. Còn chỗ đây thì thành chỗ kia, em nhìn lại xem.", "Đúng rồi! Mình không còn đứng ở chỗ ấy nữa, nên chỗ đây thành chỗ kia."] },
         { "xoa": true, "noi": "Nên kể lại có ba việc, em đếm trên ba ngón tay: đổi người, lùi thì, dời giờ. Ngón nào cũng phải soát.", "bang": "1️⃣ **đổi người**: I → he, she\n2️⃣ **lùi thì**: am → was\n3️⃣ **dời giờ, dời chỗ**: now → then, here → there" },

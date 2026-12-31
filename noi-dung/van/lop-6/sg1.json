@@ -29,7 +29,8 @@
         {"anh":[["v6t1-018",12.2,85.06,91.8,89.84]],"chu":true}
       ] },
       "giang": [
-        {"xoa":true,"noi":"Em có quen ai đi đâu cũng khoe mình giỏi nhất không? Hôm nay cô giới thiệu một bạn như thế. Bạn ấy là một con dế.","bang":"**Bài học đường đời đầu tiên**\nTrích Dế Mèn phiêu lưu kí, Tô Hoài","dang":"chao"},
+        { "mo": true, "noi": "Chào em! Hôm nay cô trò mình đọc truyện Bài học đường đời đầu tiên. Phần một: anh chàng oai nhất xóm.", "dang": "chao" },
+        {"xoa":true,"noi":"Em có quen ai đi đâu cũng khoe mình giỏi nhất không? Cô giới thiệu với em một bạn như thế. Bạn ấy là một con dế.","bang":"**Bài học đường đời đầu tiên**\nTrích Dế Mèn phiêu lưu kí, Tô Hoài"},
         {"noi":"Em đoán xem, bạn dế ấy lấy gì ra mà khoe?","dang":"nghi","doan":true,"chon":["Khoe sức khoẻ","Khoe học giỏi"],"dap":["Trúng rồi. Bạn ấy vừa khoẻ vừa đẹp, và biết rõ điều đó lắm.","Bạn ấy chưa đi học ngày nào đâu. Bạn ấy khoe sức khoẻ cơ."]},
         {"xoa":true,"noi":"Nhà văn Tô Hoài hồi nhỏ hay chơi dế ngoài bãi. Nên con dế ông viết ra đi đứng, vuốt râu y như dế thật.","bang":"**Tô Hoài** nhìn dế thật, viết ra Dế Mèn"},
         {"xoa":true,"noi":"Dế mà biết nghĩ, biết nói, biết xấu hổ như người. Truyện kiểu ấy gọi là truyện đồng thoại.","bang":"**Truyện đồng thoại:** con vật, đồ vật\nbiết nghĩ, biết nói như người"},
@@ -110,7 +111,8 @@
         {"anh":[["v6t1-018",12.2,85.06,91.8,89.84]],"chu":true}
       ] },
       "giang": [
-        {"xoa":true,"noi":"Nam rung tổ ong cho vui rồi chạy mất. Hà đi sau, bị ong đốt sưng tay. Nam cãi: tớ có đốt cậu đâu!","bang":"Nam: “Tớ có đốt cậu đâu!”","dang":"chao"},
+        { "mo": true, "noi": "Chàng dế hôm trước giờ ra sao nhỉ? Bài học đường đời đầu tiên, phần hai: trò đùa và cái giá.", "dang": "chao" },
+        {"xoa":true,"noi":"Nam rung tổ ong cho vui rồi chạy mất. Hà đi sau, bị ong đốt sưng tay. Nam cãi: tớ có đốt cậu đâu!","bang":"Nam: “Tớ có đốt cậu đâu!”"},
         {"noi":"Theo em, Nam có lỗi không?","dang":"nghi","doan":true,"chon":["Có lỗi","Không có lỗi"],"dap":["Cô cũng nghĩ thế. Mình cùng tìm cách nói cho Nam hiểu nhé.","Nhiều người cũng nghĩ như em. Nhưng em thử xem chuyện bắt đầu từ đâu đã."]},
         {"xoa":true,"noi":"Cô xếp lại thành một chuỗi, việc trước kéo theo việc sau.","bang":"Nam rung tổ ong\n→ ong bay ra\n→ **Hà bị đốt**"},
         {"xoa":true,"noi":"Bây giờ cô gạch việc đầu tiên đi. Em xem, những việc sau còn không?","bang":"~~Nam rung tổ ong~~\n→ ong bay ra?\n→ Hà bị đốt?","cho":5,"dang":"nghi"},

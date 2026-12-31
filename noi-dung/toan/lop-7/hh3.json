@@ -9,7 +9,8 @@
       "id": "a",
       "ten": "Ba góc cộng lại bằng 180 độ",
       "giang": [
-        { "dang": "chao", "noi": "Chào em! Em cắt một hình tam giác bằng giấy, to nhỏ tuỳ thích. Rồi xé rời ba cái góc của nó ra.", "hinh": { "loai": "phang", "diem": { "B": "0 0", "C": "6 0", "A": "B 60 C 50" }, "doan": "ABCA", "goc": [["ABC", "", 1], ["BCA", "", 2], ["CAB", "", 3]] } },
+        { "mo": true, "noi": "Hôm nay mình học bài Tam giác bằng nhau. Trước hết, mình thử cộng ba góc của một tam giác lại xem sao.", "dang": "chao" },
+        { "noi": "Em cắt một hình tam giác bằng giấy, to nhỏ tuỳ thích. Rồi xé rời ba cái góc của nó ra.", "hinh": { "loai": "phang", "diem": { "B": "0 0", "C": "6 0", "A": "B 60 C 50" }, "doan": "ABCA", "goc": [["ABC", "", 1], ["BCA", "", 2], ["CAB", "", 3]] } },
         { "noi": "Giờ đặt ba góc ấy sát cạnh nhau, chụm chung một đỉnh. Em đoán xem, ghép lại sẽ ra góc gì?", "doan": true, "chon": ["Góc vuông", "Góc bẹt", "Mỗi hình một khác"], "dap": ["Chín mươi độ thôi à? Ba góc cơ mà. Mình ghép thử xem nhé.", "Em đoán táo bạo đấy! Mình ghép thử xem có thẳng băng thật không.", "Nghe hợp lý, vì tam giác có muôn hình vạn trạng. Vậy mà điều bất ngờ sắp tới đây."] },
         { "xoa": true, "noi": "Thẳng băng! Ba góc ghép vừa khít một góc bẹt, một trăm tám mươi độ. Tam giác nào cũng thế, không trừ hình nào.", "hinh": { "loai": "phang", "cao": 150, "diem": { "o": "0 0", "a": "4 0", "b": "o 60 4", "c": "o 130 4", "d": "-4 0" }, "doan": "aod bo co", "goc": [["aob", "60°", 1], ["boc", "70°", 3], ["cod", "50°", 2]] }, "bang": "$60° + 70° + 50° = 180°$" },
         { "xoa": true, "noi": "Vì sao lại vậy? Thầy kẻ qua A một đường song song với cạnh đáy. Hai góc cam so le trong, bằng nhau. Hai góc xanh cũng thế.", "hinh": { "loai": "phang", "diem": { "B": "0 0", "C": "6 0", "A": "B 60 C 50", "x": "A 180 3", "y": "A 0 3" }, "doan": "ABCA", "dut": "xAy", "song": "xy BC", "goc": [["ABC", "", 1], ["xAB", "", 1], ["BCA", "", 2], ["yAC", "", 2]] } },
@@ -42,7 +43,8 @@
       "id": "b",
       "ten": "Ba cách nhận ra bằng nhau",
       "giang": [
-        { "dang": "chao", "noi": "Chào em! Ô kính cửa sổ hình tam giác nhà Minh bị vỡ. Minh gọi điện cho thợ, nhờ cắt một tấm y hệt.", "hinh": { "loai": "phang", "diem": { "B": "0 0", "C": "6 0", "A": "B 60 C 50" }, "doan": "ABCA", "to": ["ABC"] } },
+        { "mo": true, "noi": "Chào em! Bài Tam giác bằng nhau, phần hai: ba cách nhận ra hai tam giác bằng nhau.", "dang": "chao" },
+        { "noi": "Ô kính cửa sổ hình tam giác nhà Minh bị vỡ. Minh gọi điện cho thợ, nhờ cắt một tấm y hệt.", "hinh": { "loai": "phang", "diem": { "B": "0 0", "C": "6 0", "A": "B 60 C 50" }, "doan": "ABCA", "to": ["ABC"] } },
         { "noi": "Một tam giác có ba cạnh, ba góc, tất cả sáu số đo. Theo em Minh phải đọc cho bác thợ đủ sáu số không?", "doan": true, "chon": ["Phải đủ sáu số", "Ít hơn cũng được"], "dap": ["Cẩn thận thế cũng tốt, nhưng leo trèo đo sáu lần thì mỏi lắm. Xem có đỡ được số nào không nhé.", "Khéo lắm! Vậy ít nhất là mấy số, và là những số nào? Mình tìm nhé."] },
         { "xoa": true, "noi": "Hai tam giác bằng nhau là chồng lên nhau thì khít. Khi đó cả ba cạnh và ba góc tương ứng đều bằng nhau.", "hinh": { "loai": "phang", "diem": { "B": "0 0", "C": "5 0", "A": "B 60 C 50", "E": "8 0", "F": "13 0", "D": "E 60 F 50" }, "doan": "ABCA DEFD", "goc": [["ABC", "", 1], ["DEF", "", 1], ["BCA", "", 2], ["EFD", "", 2]], "bang": "AB DE|BC EF|CA FD" }, "bang": "$~tg(ABC) = tg(DEF)$" },
         { "noi": "Để ý thứ tự chữ nhé. A đi với D, B đi với E, C đi với chữ cuối. Viết đúng thứ tự thì đọc tên là biết ngay cạnh nào bằng cạnh nào.", "bang": "$~AB = DE$, $~goc(A) = goc(D)$" },
@@ -76,7 +78,8 @@
       "id": "c",
       "ten": "Tập giải thích từng bước",
       "giang": [
-        { "dang": "chao", "noi": "Chào em! Vào rạp xiếc phải có vé, không vé thì bác bảo vệ không cho qua. Lời giải hình học cũng thế: mỗi câu nói ra đều phải có vé.", "bang": "Mỗi câu đều phải kèm **lý do**" },
+        { "mo": true, "noi": "Vào bài thôi em! Vẫn là Tam giác bằng nhau, phần ba: tập giải thích, bước nào cũng có lí do.", "dang": "chao" },
+        { "noi": "Vào rạp xiếc phải có vé, không vé thì bác bảo vệ không cho qua. Lời giải hình học cũng thế: mỗi câu nói ra đều phải có vé.", "bang": "Mỗi câu đều phải kèm **lý do**" },
         { "noi": "Tấm vé ấy là lý do. Em thử xem câu này đã có vé chưa: hai cạnh này bằng nhau, vì em nhìn thấy thế.", "doan": true, "chon": ["Có vé rồi", "Chưa có vé"], "dap": ["Mắt mình hay bị lừa lắm, bác bảo vệ không nhận đâu. Xem vé thật trông thế nào nhé.", "Tinh ý đấy! Mắt nhìn thì chưa phải lý do. Xem vé thật trông thế nào nhé."] },
         { "xoa": true, "noi": "Có ba loại vé dùng được: điều đề bài cho, thứ dùng chung, và điều đã học. Ngoài ba loại ấy thì đừng viết.", "bang": "1. Đề bài cho\n2. Cạnh chung, góc chung\n3. Điều đã học: đối đỉnh, so le trong..." },
         { "xoa": true, "noi": "Vào bài thật nhé. Cái diều A B C D có hai cạnh trên bằng nhau, hai cạnh dưới bằng nhau. Mình muốn chỉ ra góc B bằng góc D.", "hinh": { "loai": "phang", "diem": { "A": "0 0", "B": "-2 -1,6", "D": "2 -1,6", "C": "0 -5" }, "doan": "ABCDA", "bang": "AB AD|CB CD", "cao": 158 }, "bang": "Biết: $~AB = AD$, $~CB = CD$" },

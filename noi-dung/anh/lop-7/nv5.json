@@ -3,7 +3,8 @@
   "y": [
     { "id": "a", "ten": "Từ và âm: bếp nhà Minh",
       "giang": [
-        { "noi": "Chào em! Mẹ đi vắng, Minh xung phong nấu bữa tối. Cả nhà hồi hộp lắm, nhất là cái chảo. Em vào bếp phụ một tay nhé.", "bang": "👨‍🍳 **Food and Drink**\nđồ ăn và thức uống", "dang": "chao" },
+        { "mo": true, "noi": "Em có hay vào bếp không? Bài Nhiều hay ít, phần một: từ và âm trong bếp nhà Minh.", "dang": "chao" },
+        { "noi": "Mẹ đi vắng, Minh xung phong nấu bữa tối. Cả nhà hồi hộp lắm, nhất là cái chảo. Em vào bếp phụ một tay nhé.", "bang": "👨‍🍳 **Food and Drink**\nđồ ăn và thức uống" },
         { "xoa": true, "noi": "Chưa biết nấu thì giở sổ của mẹ ra. Sổ ghi công thức từng món. Món đầu tiên, dễ nhất: trứng tráng.", "noi_theo": 4, "tu": [{ "c": "recipe", "am": "/ˈresəpi/", "n": "công thức nấu ăn", "vd": "I have a good **recipe** for fish." }, { "c": "dish", "am": "/dɪʃ/", "n": "món ăn", "vd": "Chicken with rice is my favourite **dish**." }, { "c": "omelette", "am": "/ˈɒmlət/", "n": "trứng tráng", "tranh": "🍳", "vd": "I make an **omelette** with three eggs." }] },
         { "xoa": true, "noi": "Cho bơ vào chảo, thơm lừng. Rồi thái hành tây. Thái tới củ thứ hai thì Minh khóc như mưa, mà có ai mắng đâu.", "noi_theo": 3, "tu": [{ "c": "butter", "am": "/ˈbʌtə/", "n": "bơ", "tranh": "🧈", "vd": "I like bread with **butter**." }, { "c": "onion", "am": "/ˈʌnjən/", "n": "hành tây", "tranh": "🧅", "vd": "He is crying because of this **onion**!" }] },
         { "xoa": true, "noi": "Món thứ hai là một nồi bún to. Bố thích thịt bò, ông thích thịt lợn, thế là Minh cho cả hai vào.", "noi_theo": 4, "tu": [{ "c": "noodles", "am": "/ˈnuːdlz/", "n": "bún, mì, phở", "tranh": "🍜", "vd": "We have **noodles** for breakfast." }, { "c": "beef", "am": "/biːf/", "n": "thịt bò", "tranh": "🥩", "vd": "My father cooks **beef** very well." }, { "c": "pork", "am": "/pɔːk/", "n": "thịt lợn", "vd": "My family eats **pork** and rice for dinner." }] },
@@ -36,7 +37,8 @@
       ] },
     { "id": "b", "ten": "Many đếm được, much không đếm nổi",
       "giang": [
-        { "noi": "Chào em! Bà đau lưng, nhờ Lan đi chợ hộ. Lan xách làn chạy vèo ra ngõ, tới nơi mới sực nhớ: quên hỏi mua bao nhiêu!", "bang": "🧺 🥚 🍚 ❓", "dang": "chao" },
+        { "mo": true, "noi": "Phần hai của bài Nhiều hay ít có hai chữ dễ lẫn em ạ: lúc nào dùng [many], lúc nào dùng [much]?", "dang": "chao" },
+        { "noi": "Bà đau lưng, nhờ Lan đi chợ hộ. Lan xách làn chạy vèo ra ngõ, tới nơi mới sực nhớ: quên hỏi mua bao nhiêu!", "bang": "🧺 🥚 🍚 ❓" },
         { "xoa": true, "noi": "Lan gọi về cho bà, hỏi trứng trước, gạo sau. Em nghe xem hai câu hỏi khác nhau ở chữ nào.", "nghe": ["How **many** eggs do we need?", "How **much** rice do we need?"], "cho": 4, "dang": "nghi" },
         { "noi": "Cùng là hỏi bao nhiêu, sao lại dùng hai chữ khác nhau?", "doan": true, "chon": ["Vì trứng đếm được, gạo thì không", "Vì trứng rẻ hơn gạo"], "dang": "nghi", "dap": ["Em nhớ dai đấy! Vẫn là phép giơ ngón tay hôm nào. Trứng thì đếm từng quả, gạo thì chịu.", "Lan còn chưa hỏi giá đâu. Em giơ ngón tay đếm thử xem: một quả trứng, hai quả trứng. Còn gạo?"] },
         { "xoa": true, "noi": "Vậy [many] đi với đồ đếm được, có đuôi [s]. Còn [much] đi với đồ không đếm nổi, để trơn.", "cot": ["**many**\nmany egg**s**\nmany onion**s**", "**much**\nmuch rice\nmuch salt"] },
@@ -82,7 +84,8 @@
       ] },
     { "id": "c", "ten": "A few thì đếm, a little thì đong",
       "giang": [
-        { "noi": "Chào em! Chiều Chủ nhật, Nam mở tủ lạnh ra: trống hoác, gió thổi qua được. Mẹ thì tối mới về. Có gì ăn không nhỉ?", "bang": "🧊 🚪 😮", "dang": "chao" },
+        { "mo": true, "noi": "Mình học nốt bài Nhiều hay ít em nhé. Phần ba: [a few] thì đếm, [a little] thì đong.", "dang": "chao" },
+        { "noi": "Chiều Chủ nhật, Nam mở tủ lạnh ra: trống hoác, gió thổi qua được. Mẹ thì tối mới về. Có gì ăn không nhỉ?", "bang": "🧊 🚪 😮" },
         { "xoa": true, "noi": "Soi kĩ thì vẫn còn tí chút. Nam gọi điện khoe với Hà hai câu. Em nghe xem chỗ còn một ít được nói thế nào.", "nghe": ["I have **a few** eggs.", "I have **a little** butter."], "cho": 4, "dang": "nghi" },
         { "noi": "Cùng là còn một ít, sao trứng đi với chữ này, bơ lại đi với chữ kia?", "doan": true, "chon": ["Vì trứng ngon hơn bơ", "Vì trứng đếm được, bơ thì không"], "dang": "nghi", "dap": ["Nam cũng nghĩ thế, nhưng chữ thì không biết ngon dở. Em giơ ngón tay đếm trứng, rồi đếm bơ xem.", "Lại là phép giơ ngón tay! Em dùng quen tay rồi đấy."] },
         { "xoa": true, "noi": "Vậy [a few] đi với đồ đếm được, là vài cái. Còn [a little] đi với đồ không đếm nổi, là một chút.", "cot": ["**a few**: vài cái\na few egg**s**\na few bowl**s**", "**a little**: một chút\na little butter\na little milk"] },

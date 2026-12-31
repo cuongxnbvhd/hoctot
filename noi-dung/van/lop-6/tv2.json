@@ -4,7 +4,8 @@
     {
       "id": "a", "ten": "Từ nhiều nghĩa, từ đồng âm",
       "giang": [
-        { "noi": "Đố em nhé. Cái bàn có chân, cái kiềng có chân, ngọn núi cũng có chân. Thế sao núi chẳng bao giờ đi đâu?", "bang": "chân bàn – chân kiềng – **chân núi**", "dang": "chao" },
+        { "mo": true, "noi": "Hôm nay cô dạy em bài Một chữ, nhiều nghĩa. Phần một: từ nhiều nghĩa khác từ đồng âm ở chỗ nào?", "dang": "chao" },
+        { "noi": "Đố em nhé. Cái bàn có chân, cái kiềng có chân, ngọn núi cũng có chân. Thế sao núi chẳng bao giờ đi đâu?", "bang": "chân bàn – chân kiềng – **chân núi**" },
         { "noi": "Theo em, chân núi có dính gì tới cái chân của mình không?", "dang": "nghi", "doan": true, "chon": ["Có dính", "Chẳng dính gì"], "dap": ["Cô cũng nghĩ thế. Mà dính ở chỗ nào thì mình tìm tiếp nhé.", "Khoan đã. Em thử nghĩ xem chân mình nằm ở trên hay ở dưới người?"] },
         { "xoa": true, "noi": "Chân người ở dưới cùng, đỡ cả thân mình. Chân bàn cũng ở dưới cùng. Chân núi cũng ở dưới cùng. Có một sợi dây nối cả ba đấy.", "bang": "**chân** người, **chân** bàn, **chân** núi\nđều là phần **dưới cùng**" },
         { "xoa": true, "noi": "Một từ mà có mấy nghĩa, nghĩa này dính với nghĩa kia, thì gọi là từ nhiều nghĩa. Sách còn gọi là từ đa nghĩa.", "bang": "**Từ nhiều nghĩa**\nmấy nghĩa, có dây nối với nhau" },
@@ -125,7 +126,8 @@
     {
       "id": "b", "ten": "Chọn chữ hợp chỗ",
       "giang": [
-        { "noi": "Sinh nhật ông, Nam viết thiệp chúc mừng. Mẹ đọc xong thì cười chảy nước mắt. Em xem Nam viết gì nào.", "bang": "\"Cháu chúc ông **sống dai**!\"", "dang": "chao" },
+        { "mo": true, "noi": "Chọn sai một chữ là người ta hiểu sang chuyện khác. Bài Một chữ, nhiều nghĩa, phần hai: chọn chữ cho hợp chỗ.", "dang": "chao" },
+        { "noi": "Sinh nhật ông, Nam viết thiệp chúc mừng. Mẹ đọc xong thì cười chảy nước mắt. Em xem Nam viết gì nào.", "bang": "\"Cháu chúc ông **sống dai**!\"" },
         { "noi": "Theo em, Nam có ý xấu không?", "dang": "nghi", "doan": true, "chon": ["Không, Nam chúc thật lòng", "Có, Nam trêu ông"], "dap": ["Đúng thế. Nam muốn ông sống thật lâu. Khổ nỗi chữ Nam chọn nghe lại như chê.", "Oan cho Nam rồi. Bạn ấy chúc thật lòng đấy, chỉ tội chọn nhầm chữ thôi."] },
         { "xoa": true, "noi": "Sống dai với sống lâu, tính ra cùng một nghĩa. Nhưng một chữ nghe quý mến, một chữ nghe như đang mong cho hết. Em nghe ra không?", "cot": ["**sống lâu**\nnghe quý mến", "**sống dai**\nnghe như chê"], "cho": 4 },
         { "xoa": true, "noi": "Phần quý mến hay chê bai đi kèm theo chữ, sách gọi là sắc thái. Em hiểu nôm na, đó là cái mặt cười hay mặt nhăn của chữ.", "bang": "**Sắc thái của từ**\nchữ khen – chữ chê – chữ kể bình thường" },

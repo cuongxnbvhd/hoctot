@@ -9,7 +9,8 @@
       "id": "a",
       "ten": "Đứng sao cho công bằng?",
       "giang": [
-        { "dang": "chao", "noi": "Chào em! Bốn bạn thi ném vòng vào một cái cọc. Đứng thành hàng ngang thì bạn ở đầu hàng kêu: sao tớ xa thế! Phải đứng thế nào mới công bằng?", "hinh": { "loai": "phang", "diem": { "O": "0 3", "a": "-4 0", "b": "-1,4 0", "c": "1,4 0", "d": "4 0" }, "dut": "Oa Ob Oc Od", "cham": "Oabcd", "chu": { "O": "cọc" }, "ben": { "O": "tren" }, "cao": 170 }, "cho": 4 },
+        { "mo": true, "noi": "Thầy chào em! Bài hôm nay tên là Cùng nằm trên đường tròn. Phần một, em học cách chứng minh điều ấy.", "dang": "chao" },
+        { "noi": "Bốn bạn thi ném vòng vào một cái cọc. Đứng thành hàng ngang thì bạn ở đầu hàng kêu: sao tớ xa thế! Phải đứng thế nào mới công bằng?", "hinh": { "loai": "phang", "diem": { "O": "0 3", "a": "-4 0", "b": "-1,4 0", "c": "1,4 0", "d": "4 0" }, "dut": "Oa Ob Oc Od", "cham": "Oabcd", "chu": { "O": "cọc" }, "ben": { "O": "tren" }, "cao": 170 }, "cho": 4 },
         { "xoa": true, "noi": "Đứng thành vòng tròn quanh cọc! Ai cũng cách cọc như nhau, hết cãi. Em để ý nhé: cách đều cọc thì bốn bạn tự khắc nằm trên một đường tròn.", "hinh": { "loai": "phang", "ne": true, "diem": { "O": "0 0", "A": "O 30 3", "B": "O 115 3", "C": "O 200 3", "D": "O 300 3" }, "tron": "OA", "doan": "OA OB OC OD", "bang": "OA OB OC OD", "cham": "OABCD", "cao": 200 } },
         { "noi": "Bài toán hay hỏi: chứng minh mấy điểm này cùng nằm trên một đường tròn. Nghe thì to tát, thật ra chỉ cần tìm ra cái cọc ở đâu.", "bang": "Tìm một điểm $O$ **cách đều** tất cả các điểm đã cho" },
         { "xoa": true, "noi": "Thử với tam giác vuông. Góc vuông ở A, cạnh huyền là B C. Có chỗ nào cách đều cả ba đỉnh không? Em ngắm hình rồi đoán xem cắm cọc ở đâu.", "hinh": { "loai": "phang", "diem": { "B": "0 0", "C": "10 0", "A": "B 53,13 6" }, "doan": "ABCA", "vuong": "BAC", "cao": 180 }, "cho": 5 },
@@ -42,7 +43,8 @@
       "id": "b",
       "ten": "Bốn điểm trên một đường tròn",
       "giang": [
-        { "dang": "chao", "noi": "Chào em! Đặt quyển vở lên một cái mâm tròn. Có cái mâm nào mà cả bốn góc vở chạm vành cùng một lúc không? Em hình dung thử xem.", "hinh": { "loai": "phang", "diem": { "a": "0 0", "b": "8 0", "c": "8 6", "d": "0 6" }, "doan": "abcda", "to": ["abcd"], "cao": 170 }, "cho": 4 },
+        { "mo": true, "noi": "Em học tiếp bài Cùng nằm trên đường tròn nhé. Phần hai: bốn điểm trên cùng một đường tròn.", "dang": "chao" },
+        { "noi": "Đặt quyển vở lên một cái mâm tròn. Có cái mâm nào mà cả bốn góc vở chạm vành cùng một lúc không? Em hình dung thử xem.", "hinh": { "loai": "phang", "diem": { "a": "0 0", "b": "8 0", "c": "8 6", "d": "0 6" }, "doan": "abcda", "to": ["abcd"], "cao": 170 }, "cho": 4 },
         { "xoa": true, "noi": "Cắm cọc ở đâu cho cách đều bốn góc? Kẻ hai đường chéo ra. Hình chữ nhật có hai đường chéo bằng nhau, lại cắt nhau ngay chính giữa.", "hinh": { "loai": "phang", "diem": { "A": "0 6", "B": "8 6", "C": "8 0", "D": "0 0", "O": "AC 1/2" }, "doan": "ABCDA", "cam": "AC BD", "bang": "OA OB OC OD", "ben": { "O": "tren" }, "cao": 160 }, "bang": "$~OA = OB = OC = OD$" },
         { "xoa": true, "noi": "Bốn đoạn bằng nhau, thế là bốn đỉnh cùng nằm trên đường tròn tâm O. Có cái mâm ấy thật, và bán kính của nó bằng nửa đường chéo.", "hinh": { "loai": "phang", "ne": true, "diem": { "A": "0 6", "B": "8 6", "C": "8 0", "D": "0 0", "O": "AC 1/2" }, "tron": "OA", "doan": "ABCDA", "dut": "AC BD", "cham": "O", "ben": { "O": "tren" }, "cao": 165 }, "bang": "Tâm: giao điểm hai đường chéo\nBán kính: **nửa đường chéo**" },
         { "xoa": true, "noi": "Làm mẫu nhé. Hình chữ nhật dài mười sáu, rộng mười hai xăng ti mét. Tính đường chéo trước rồi chia đôi.", "bang": "$~AC^2 = 16^2 + 12^2 = 400$ nên $~AC = 20$\nBán kính: $20 : 2 = 10$ (cm)" },

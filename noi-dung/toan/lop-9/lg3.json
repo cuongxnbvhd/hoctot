@@ -9,7 +9,8 @@
       "id": "a",
       "ten": "Biết cạnh huyền",
       "giang": [
-        { "dang": "chao", "noi": "Máy bay vừa rời đường băng, bay thẳng lên, nghiêng mười hai độ so với mặt đất. Bay được năm ki-lô-mét thì nó đang ở cao bao nhiêu? Em đoán thử xem.", "hinh": { "loai": "phang", "diem": { "A": "0 0", "C": "5 0", "B": "A 90 C 12" }, "doan": "ABCA", "vuong": "BAC", "goc": [["ACB", "12°", 1]], "do": { "BC": "5 km", "AB": "?" }, "cao": 130 }, "cho": 5 },
+        { "mo": true, "noi": "Chào em! Hôm nay học bài Tính cạnh khi biết góc. Phần một: đã biết cạnh huyền.", "dang": "chao" },
+        { "noi": "Máy bay vừa rời đường băng, bay thẳng lên, nghiêng mười hai độ so với mặt đất. Bay được năm ki-lô-mét thì nó đang ở cao bao nhiêu? Em đoán thử xem.", "hinh": { "loai": "phang", "diem": { "A": "0 0", "C": "5 0", "B": "A 90 C 12" }, "doan": "ABCA", "vuong": "BAC", "goc": [["ACB", "12°", 1]], "do": { "BC": "5 km", "AB": "?" }, "cao": 130 }, "cho": 5 },
         { "dang": "nghi", "xoa": true, "noi": "Nhìn từ góc C mười hai độ: đường bay B C là cạnh huyền, độ cao A B là cạnh đối. Đối với huyền thì có trong tỉ số nào nhỉ?", "bang": "Góc $C$: đối là $AB$, huyền là $BC$", "tg": "ABC A; BC = 5; C = 12", "hinh": { "loai": "phang", "diem": { "A": "0 0", "C": "5 0", "B": "A 90 C 12" }, "doan": "ABCA", "vuong": "BAC", "goc": [["ACB", "12°", 1]], "do": { "BC": "5 km", "AB": "?" }, "cam": "AB", "xanh": "BC", "cao": 120 }, "cho": 3 },
         { "xoa": true, "noi": "Sin! Độ cao chia cho năm bằng sin mười hai độ. Muốn có độ cao thì nhân ngược lại: lấy năm nhân với sin mười hai độ.", "bang": "$~sin(C) = AB/BC$\nnên $~AB = BC * sin(C)$", "tg": "ABC A; BC = 5; C = 12" },
         { "noi": "Bấm máy thôi. Năm nhân sin mười hai độ, được khoảng một phẩy không bốn. Máy bay đã ở cao hơn một ki-lô-mét rồi.", "bang": "$~AB = 5 * sin(12°) ~= 1,04$ (km)", "tg": "ABC A; BC = 5; C = 12" },
@@ -42,7 +43,8 @@
       "id": "b",
       "ten": "Biết một cạnh góc vuông",
       "giang": [
-        { "dang": "chao", "noi": "Khúc sông rộng tám mươi mét. Con đò từ A nhắm thẳng sang B mà nước đẩy xiên đi ba mươi lăm độ, thành ra cập bờ ở C. Đò bị trôi bao xa?", "hinh": { "loai": "phang", "diem": { "A": "0 0", "B": "0 3", "C": "2,1 3", "p": "-1,2 0", "q": "3,4 0", "r": "-1,2 3", "s": "3,4 3" }, "doan": "pq rs AB AC", "vuong": "ABC", "goc": [["BAC", "35°", 1]], "do": { "AB": "80 m" }, "cao": 175 }, "cho": 5 },
+        { "mo": true, "noi": "Vẫn là bài Tính cạnh khi biết góc. Phần hai: lần này đề chỉ cho một cạnh góc vuông.", "dang": "chao" },
+        { "noi": "Khúc sông rộng tám mươi mét. Con đò từ A nhắm thẳng sang B mà nước đẩy xiên đi ba mươi lăm độ, thành ra cập bờ ở C. Đò bị trôi bao xa?", "hinh": { "loai": "phang", "diem": { "A": "0 0", "B": "0 3", "C": "2,1 3", "p": "-1,2 0", "q": "3,4 0", "r": "-1,2 3", "s": "3,4 3" }, "doan": "pq rs AB AC", "vuong": "ABC", "goc": [["BAC", "35°", 1]], "do": { "AB": "80 m" }, "cao": 175 }, "cho": 5 },
         { "dang": "nghi", "xoa": true, "noi": "Nhìn từ góc A: A B là cạnh kề, biết rồi. B C là cạnh đối, đang cần tìm. Cạnh huyền A C thì đề chẳng nhắc tới. Tỉ số nào không cần cạnh huyền?", "bang": "Biết **kề** $AB$, tìm **đối** $BC$", "hinh": { "loai": "phang", "diem": { "A": "0 0", "B": "0 3", "C": "2,1 3", "p": "-1,2 0", "q": "3,4 0", "r": "-1,2 3", "s": "3,4 3" }, "doan": "pq rs AB AC", "vuong": "ABC", "goc": [["BAC", "35°", 1]], "do": { "AB": "80 m" }, "cao": 150, "cam": "BC", "xanh": "AB" }, "cho": 4 },
         { "xoa": true, "noi": "Tang chứ còn ai! Đối chia kề bằng tang ba mươi lăm độ. Vậy B C bằng tám mươi nhân tang ba mươi lăm độ, khoảng năm mươi sáu mét.", "bang": "$~tan(A) = BC/AB$ nên $~BC = AB * tan(A)$\n$~BC = 80 * tan(35°) ~= 56$ (m)", "tg": "ABC B; AB = 80; A = 35" },
         { "xoa": true, "noi": "Quy tắc thứ hai đây: cạnh góc vuông này bằng cạnh góc vuông kia nhân với tang góc đối, hoặc nhân với cô tang góc kề.", "bang": "Cạnh góc vuông = cạnh góc vuông kia × **tan** góc đối\nCạnh góc vuông = cạnh góc vuông kia × **cot** góc kề" },
@@ -74,7 +76,8 @@
       "id": "c",
       "ten": "Tìm cạnh huyền, chọn đúng tỉ số",
       "giang": [
-        { "dang": "chao", "noi": "Có người kẹt ở cửa sổ, cao hơn gốc thang của xe cứu hoả hai mươi mét. Thang nghiêng sáu mươi lăm độ so với phương ngang. Phải vươn thang dài bao nhiêu?", "hinh": { "loai": "phang", "diem": { "A": "0 0", "C": "1,5 0", "B": "A 90 C 65" }, "doan": "ABCA", "vuong": "BAC", "goc": [["ACB", "65°", 1]], "do": { "AB": "20 m", "BC": "?" }, "cao": 190 }, "cho": 5 },
+        { "mo": true, "noi": "Tỉ số thì có bốn, chọn cái nào cho trúng? Bài Tính cạnh khi biết góc, phần ba: tìm cạnh huyền, chọn đúng tỉ số.", "dang": "chao" },
+        { "noi": "Có người kẹt ở cửa sổ, cao hơn gốc thang của xe cứu hoả hai mươi mét. Thang nghiêng sáu mươi lăm độ so với phương ngang. Phải vươn thang dài bao nhiêu?", "hinh": { "loai": "phang", "diem": { "A": "0 0", "C": "1,5 0", "B": "A 90 C 65" }, "doan": "ABCA", "vuong": "BAC", "goc": [["ACB", "65°", 1]], "do": { "AB": "20 m", "BC": "?" }, "cao": 190 }, "cho": 5 },
         { "xoa": true, "noi": "Thang chính là cạnh huyền, còn chiều cao hai mươi mét là cạnh đối của góc sáu mươi lăm độ. Đối với huyền thì lại là sin.", "bang": "$~sin(C) = AB/BC$", "tg": "ABC A; AB = 20; C = 65", "hinh": { "loai": "phang", "diem": { "A": "0 0", "C": "1,5 0", "B": "A 90 C 65" }, "doan": "ABCA", "vuong": "BAC", "goc": [["ACB", "65°", 1]], "do": { "AB": "20 m", "BC": "?" }, "cam": "BC", "cao": 150 } },
         { "xoa": true, "noi": "Lần này cạnh cần tìm nằm dưới mẫu. Muốn tìm số chia thì lấy số bị chia chia cho thương. Vậy lấy hai mươi chia cho sin sáu mươi lăm độ.", "bang": "$~sin(65°) = 20/BC$\nnên $~BC = 20 : sin(65°) ~= 22,1$ (m)", "tg": "ABC A; AB = 20; C = 65" },
         { "xoa": true, "noi": "Tìm cạnh huyền thì chia: lấy cạnh đối chia sin, hoặc lấy cạnh kề chia cô sin. Vẫn là hệ thức hôm nay, chỉ chuyển vế thôi.", "bang": "Cạnh huyền = cạnh đối : **sin**\nCạnh huyền = cạnh kề : **cos**" },

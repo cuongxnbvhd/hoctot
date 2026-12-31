@@ -9,7 +9,8 @@
       "id": "a",
       "ten": "Chu vi là đi một vòng",
       "giang": [
-        { "dang": "chao", "noi": "Chào em! Đây là ngọn núi của thước dây, thùng sơn và hộp quà. Mở đầu nhé: có con kiến bò một vòng quanh mép bàn học.", "hinh": { "loai": "phang", "diem": { "d": "0 0", "c": "12 0", "b": "12 6", "a": "0 6" }, "doan": "abcda", "cao": 200 } },
+        { "mo": true, "noi": "Chào em! Hôm nay học bài Chu vi và diện tích. Phần một, nhớ một câu thôi: chu vi là đi một vòng.", "dang": "chao" },
+        { "noi": "Núi này toàn chuyện thước dây, thùng sơn với hộp quà. Có con kiến đang bò một vòng quanh mép bàn học.", "hinh": { "loai": "phang", "diem": { "d": "0 0", "c": "12 0", "b": "12 6", "a": "0 6" }, "doan": "abcda", "cao": 200 } },
         { "noi": "Con kiến phải bò bao xa nhỉ? Em đoán xem, mình cần đo mấy cạnh của mặt bàn?", "doan": true, "chon": ["Đo cả bốn cạnh", "Chỉ hai cạnh"], "dap": ["Đo cả bốn thì chắc chắn đúng, chỉ hơi tốn công. Mình xem có cách nào đỡ hơn không nhé.", "Em tinh đấy! Đo hai cạnh là đủ. Mình xem vì sao nhé."] },
         { "xoa": true, "hinh": { "loai": "phang", "do": { "ab": "12", "bc": "6", "cd": "12", "da": "6" }, "diem": { "d": "0 0", "c": "12 0", "b": "12 6", "a": "0 6" }, "doan": "abcda", "cao": 155 }, "noi": "Bàn dài mười hai gang tay, rộng sáu gang. Kiến đi hết chiều dài, rẽ sang chiều rộng, rồi lại chiều dài, lại chiều rộng." },
         { "bang": "Chu vi: $12 + 6 + 12 + 6 = 36$ (gang)", "noi": "Quãng đường ấy gọi là chu vi. Chu vi là độ dài một vòng quanh hình. Cộng hết các cạnh lại là ra." },
@@ -40,7 +41,8 @@
       "id": "b",
       "ten": "Diện tích là phủ kín mặt",
       "giang": [
-        { "dang": "chao", "noi": "Chào em! Nhà Hà sắp lát lại nền phòng. Mỗi tấm gạch là hình vuông cạnh đúng một mét. Bác thợ hỏi: cần mua mấy tấm?", "hinh": { "loai": "phang", "do": { "ab": "5 m", "bc": "3 m" }, "diem": { "d": "0 0", "c": "5 0", "b": "5 3", "a": "0 3" }, "doan": "abcda", "cao": 200 } },
+        { "mo": true, "noi": "Em phân biệt được chu vi với diện tích chưa? Bài Chu vi và diện tích, phần hai: diện tích là phủ kín mặt.", "dang": "chao" },
+        { "noi": "Nhà Hà sắp lát lại nền phòng. Mỗi tấm gạch là hình vuông cạnh đúng một mét. Bác thợ hỏi: cần mua mấy tấm?", "hinh": { "loai": "phang", "do": { "ab": "5 m", "bc": "3 m" }, "diem": { "d": "0 0", "c": "5 0", "b": "5 3", "a": "0 3" }, "doan": "abcda", "cao": 200 } },
         { "xoa": true, "hinh": { "loai": "phang", "diem": { "d": "0 0", "c": "5 0", "b": "5 3", "a": "0 3" }, "luoi": "5 3", "doan": "abcda", "cao": 155 }, "cho": 5, "noi": "Thầy kẻ nền nhà ra thành từng ô như thế này. Em đếm giúp thầy xem có mấy ô. Có cách nào khỏi đếm từng ô một không?" },
         { "bang": "$5 * 3 = 15$ (ô)", "noi": "Có ba hàng, hàng nào cũng năm ô. Năm nhân ba là mười lăm. Mười lăm tấm gạch, khỏi phải chỉ tay đếm từng ô." },
         { "xoa": true, "bang": "**Diện tích** = số ô vuông phủ kín hình\nÔ vuông cạnh 1 m: 1 m²\nÔ vuông cạnh 1 cm: 1 cm²", "noi": "Số ô vuông phủ kín mặt hình gọi là diện tích. Ô cạnh một mét là một mét vuông. Ô cạnh một xăng ti mét là một xăng ti mét vuông." },
@@ -72,7 +74,8 @@
       "id": "c",
       "ten": "Diện tích tam giác",
       "giang": [
-        { "dang": "chao", "noi": "Chào em! Em có hay ăn bánh mì lát không? Lát bánh hình chữ nhật, mẹ cầm dao cắt một đường chéo, thế là được hai miếng.", "hinh": { "loai": "phang", "cam": "ac", "diem": { "d": "0 0", "c": "6 0", "b": "6 4", "a": "0 4" }, "doan": "abcda", "cao": 200 } },
+        { "mo": true, "noi": "Hình chữ nhật, hình vuông em tính được rồi. Phần ba của bài Chu vi và diện tích: tính diện tích tam giác.", "dang": "chao" },
+        { "noi": "Em có hay ăn bánh mì lát không? Lát bánh hình chữ nhật, mẹ cầm dao cắt một đường chéo, thế là được hai miếng.", "hinh": { "loai": "phang", "cam": "ac", "diem": { "d": "0 0", "c": "6 0", "b": "6 4", "a": "0 4" }, "doan": "abcda", "cao": 200 } },
         { "noi": "Đố em, hai miếng bánh ấy có bằng nhau không?", "doan": true, "chon": ["Bằng nhau", "Một miếng to hơn"], "dap": ["Chuẩn! Xoay một miếng lại là chồng khít lên miếng kia.", "Nhìn thì dễ nghĩ thế. Mà em thử xoay một miếng xem, nó chồng khít lên miếng kia đấy."] },
         { "xoa": true, "hinh": { "loai": "phang", "to": ["adc"], "cam": "ac", "do": { "cd": "6 cm", "da": "4 cm" }, "diem": { "d": "0 0", "c": "6 0", "b": "6 4", "a": "0 4" }, "doan": "abcda", "cao": 155 }, "bang": "$6 * 4 : 2 = 12$ (cm²)", "noi": "Vậy mỗi miếng là một nửa hình chữ nhật. Diện tích tam giác vuông bằng dài nhân rộng, rồi chia hai." },
         { "xoa": true, "hinh": { "loai": "phang", "doan": "ABCA", "cam": "AH", "vuong": "AHC", "diem": { "B": "0 0", "C": "7 0", "A": "2,5 4", "H": "2,5 0" }, "cao": 200 }, "cho": 4, "noi": "Còn tam giác không có góc vuông thì sao? Từ đỉnh, thầy kẻ một đường xuống vuông góc với cạnh dưới. Em thấy gì nào?" },

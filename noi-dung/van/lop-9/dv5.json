@@ -5,7 +5,8 @@
       "id": "a", "ten": "Đề hỏi gì: nội dung, nghệ thuật",
       "bai": {"ten":"Xuân về","tg":"Nguyễn Bính","tho":true,"doan":["Đã thấy xuân về với gió đông,","Với trên màu má gái chưa chồng.","Bên hiên hàng xóm, cô hàng xóm","Ngước mắt nhìn giời, đôi mắt trong.","","Từng đàn con trẻ chạy xun xoe,","Mưa tạnh trời quang, nắng mới hoe.","Lá nõn, nhành non ai tráng bạc?","Gió về từng trận, gió bay đi...","","Thong thả, dân gian nghỉ việc đồng,","Lúa thì con gái mượt như nhung","Đầy vườn hoa bưởi hoa cam rụng,","Ngào ngạt hương bay, bướm vẽ vòng.","","Trên đường cát mịn, một đôi cô,","Yếm đỏ, khăn thâm, trẩy hội chùa.","Gậy trúc dắt bà già tóc bạc,","Lần lần tràng hạt niệm nam vô."],"chu":[["gió đông","gió xuân, thổi từ phía đông"],["giời","trời"],["xun xoe","ở đây: chạy tíu tít, vui vẻ"],["tráng bạc","phủ một lớp sáng như bạc"],["lúa thì con gái","lúa đang lớn, xanh mướt"],["khăn thâm","khăn màu đen"],["trẩy hội","rủ nhau đi hội"],["tràng hạt","chuỗi hạt cầm tay, lần từng hạt khi niệm Phật"],["niệm nam vô","đọc thầm lời cầu Phật"]]},
       "giang": [
-        {"xoa":true,"noi":"Có chú khách hỏi Nam: bưu điện đi lối nào hả cháu? Nam kể say sưa: bưu điện sơn vàng, hai tầng, cô bán tem hiền lắm ạ. Chú gãi đầu.","bang":"– Bưu điện đi **lối nào**?\n– Dạ, bưu điện sơn vàng, hai tầng …","dang":"chao"},
+        { "mo": true, "noi": "Chào em! Hôm nay học bài Phân tích cả bài thơ. Phần một, đọc kĩ xem đề hỏi gì: nội dung hay nghệ thuật.", "dang": "chao" },
+        {"xoa":true,"noi":"Có chú khách hỏi Nam: bưu điện đi lối nào hả cháu? Nam kể say sưa: bưu điện sơn vàng, hai tầng, cô bán tem hiền lắm ạ. Chú gãi đầu.","bang":"– Bưu điện đi **lối nào**?\n– Dạ, bưu điện sơn vàng, hai tầng …"},
         {"xoa":true,"noi":"Nam nói câu nào cũng đúng, mà không đúng cái chú đang cần. Đi thi cũng vậy, viết hay mấy mà lệch đề thì vẫn mất điểm.","bang":"Viết đúng, mà không đúng **điều đề hỏi**\n→ vẫn mất điểm"},
         {"xoa":true,"noi":"Đề phân tích thơ hay có hai chữ: nội dung và nghệ thuật. Nghe thì to tát, em cứ nghĩ tới một bát canh là hiểu ngay.","bang":"“Phân tích **nội dung** …”\n“Phân tích nét đặc sắc **nghệ thuật** …”"},
         {"xoa":true,"noi":"Nội dung là trong bát có món gì. Nghệ thuật là nấu bằng cách nào mà ngon thế.","cot":["**Nội dung**: nói gì\n– cảnh gì, người thế nào\n– tình cảm gì","**Nghệ thuật**: nói bằng cách nào\n– chữ, hình ảnh\n– phép tu từ, vần, nhịp"],"cho":7},
@@ -61,7 +62,8 @@
     {
       "id": "b", "ten": "Chọn hai, ba chỗ, đừng đi hết",
       "giang": [
-        {"xoa":true,"noi":"Cả nhà đi sở thú có một tiếng. Nam chạy hết mấy chục chuồng, về chẳng nhớ con gì. Bé Na đứng xem mỗi con voi, về kể cả tuần.","bang":"Nam: **40 chuồng**, một tiếng\nNa: **1 con voi**, một tiếng","dang":"chao"},
+        { "mo": true, "noi": "Bài Phân tích cả bài thơ, phần hai, có một lời dặn thôi: chọn hai, ba chỗ, đừng đi hết.", "dang": "chao" },
+        {"xoa":true,"noi":"Cả nhà đi sở thú có một tiếng. Nam chạy hết mấy chục chuồng, về chẳng nhớ con gì. Bé Na đứng xem mỗi con voi, về kể cả tuần.","bang":"Nam: **40 chuồng**, một tiếng\nNa: **1 con voi**, một tiếng"},
         {"xoa":true,"noi":"Viết về cả bài thơ cũng thế. Mười sáu dòng thơ mà chỉ có hai trăm chữ. Đi hết từng dòng thì dòng nào cũng chỉ kịp ngó qua.","bang":"200 chữ : 16 dòng ≈ **12 chữ** một dòng\n→ chỉ kịp kể lại"},
         {"xoa":true,"noi":"Bí quyết là làm như bé Na: chọn hai, ba chỗ, đứng lại thật lâu. Nhưng chọn chỗ nào bây giờ?","bang":"chọn **2, 3 chỗ**\nchỗ nào cũng nói kĩ"},
         {"xoa":true,"noi":"Em nhìn vào câu Tên. Câu ấy nói bài thơ cho thấy điều gì, thì em chọn đúng những chỗ đỡ cho điều ấy.","bang":"**Tên**: bài thơ cho thấy …\n↑ Chọn, Thấy 1\n↑ Chọn, Thấy 2"},

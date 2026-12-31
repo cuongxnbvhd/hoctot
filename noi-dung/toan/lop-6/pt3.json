@@ -9,7 +9,8 @@
       "id": "a",
       "ten": "Quy tắc dấu khi nhân",
       "giang": [
-        { "dang": "chao", "noi": "Chào em! Cái bể cá ở lớp bị rò. Cứ mỗi giờ, mực nước tụt hai xăng ti mét, viết là âm hai. Vậy sau ba giờ thì nước thay đổi thế nào?", "bang": "Mỗi giờ: $-2$. Sau 3 giờ: ?", "cho": 3 },
+        { "mo": true, "noi": "Sẵn sàng chưa em? Hôm nay học bài Nhân, chia số nguyên, mở đầu bằng quy tắc dấu khi nhân.", "dang": "chao" },
+        { "noi": "Cái bể cá ở lớp bị rò. Cứ mỗi giờ, mực nước tụt hai xăng ti mét, viết là âm hai. Vậy sau ba giờ thì nước thay đổi thế nào?", "bang": "Mỗi giờ: $-2$. Sau 3 giờ: ?", "cho": 3 },
         { "noi": "Tụt ba lần, mỗi lần hai, tất cả là tụt sáu. Vậy âm hai nhân ba bằng âm sáu. Nhân với ba, chẳng qua là cộng ba lần.", "bang": "$(-2) * 3 = (-2) + (-2) + (-2) = -6$" },
         { "xoa": true, "noi": "Giờ mới tới chỗ hay. Em quay ngược đồng hồ về ba giờ trước, tức là âm ba giờ. Lúc ấy nước cao hơn hay thấp hơn bây giờ?", "bang": "3 giờ **trước**: $(-2) * (-3)$", "doan": true, "chon": ["Cao hơn", "Thấp hơn"], "dap": ["Đúng, vì từ lúc ấy tới giờ nước cứ tụt dần. Em vừa tự nghĩ ra điều mà nhiều người phải học thuộc đấy.", "Nước tụt dần theo thời gian, nên càng về trước thì bể càng đầy. Em hình dung cái bể lúc chưa rò nhiều mà xem."] },
         { "noi": "Ba giờ trước, nước cao hơn bây giờ sáu xăng ti mét. Vậy âm hai nhân âm ba, bằng sáu. Âm nhân âm ra dương, là có lý do cả.", "bang": "$(-2) * (-3) = 6$", "dang": "mung" },
@@ -43,7 +44,8 @@
       "id": "b",
       "ten": "Chia và dấu của kết quả",
       "giang": [
-        { "dang": "chao", "noi": "Chào em! Diều của Minh đứt dây, rơi đều sáu mươi mét trong ba giây. Rơi thì viết là âm. Hỏi mỗi giây độ cao thay đổi bao nhiêu?", "bang": "3 giây: $-60$ mét. 1 giây: ?", "cho": 3 },
+        { "mo": true, "noi": "Mình học nốt bài Nhân, chia số nguyên nhé. Phần này là phép chia, và cách biết ngay dấu của kết quả.", "dang": "chao" },
+        { "noi": "Diều của Minh đứt dây, rơi đều sáu mươi mét trong ba giây. Rơi thì viết là âm. Hỏi mỗi giây độ cao thay đổi bao nhiêu?", "bang": "3 giây: $-60$ mét. 1 giây: ?", "cho": 3 },
         { "noi": "Sáu mươi chia ba là hai mươi. Mà diều đang rơi, nên mỗi giây là âm hai mươi mét. Âm chia dương thì ra âm.", "bang": "$(-60) : 3 = -20$" },
         { "noi": "Làm sao biết chắc là đúng? Vì chia chính là nhân đi ngược. Lấy âm hai mươi nhân ba, quay về đúng âm sáu mươi.", "bang": "vì $(-20) * 3 = -60$" },
         { "xoa": true, "noi": "Nhờ đi ngược như thế, mình tìm được hết các trường hợp còn lại. Mười hai chia âm bốn. Số nào nhân với âm bốn thì ra mười hai?", "bang": "$12 : (-4)$", "cho": 5 },

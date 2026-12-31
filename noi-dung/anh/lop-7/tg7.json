@@ -3,7 +3,8 @@
   "y": [
     { "id": "a", "ten": "Từ và âm: ngồi thử xe không người lái",
       "giang": [
-        { "noi": "Chào em! Hội chợ khoa học có một chiếc xe trống trơn, không vô lăng, không bác tài. Nam xếp hàng nửa tiếng để được ngồi thử một vòng.", "bang": "🚘 ❓\n**Travelling in the Future**\nđi lại trong tương lai", "dang": "chao" },
+        { "mo": true, "noi": "Chào em nhé! Bài hôm nay là Chuyện tương lai. Phần một: những từ về xe cộ sau này, và cách đọc [will], [won't].", "dang": "chao" },
+        { "noi": "Hội chợ khoa học có một chiếc xe trống trơn, không vô lăng, không bác tài. Nam xếp hàng nửa tiếng để được ngồi thử một vòng.", "bang": "🚘 ❓\n**Travelling in the Future**\nđi lại trong tương lai" },
         { "xoa": true, "noi": "Cửa tự mở, ghế êm như ghế nhà. Nam chỉ bấm một nút là xe tự lăn bánh, chẳng phải động chân động tay.", "noi_theo": 4, "tu": [{ "c": "driverless", "am": "/ˈdraɪvələs/", "n": "không người lái", "vd": "This **driverless** bus can stop at a red light." }, { "c": "comfortable", "am": "/ˈkʌmftəbl/", "n": "thoải mái", "vd": "The beds on this train are very **comfortable**." }, { "c": "convenient", "am": "/kənˈviːniənt/", "n": "tiện lợi", "vd": "Shopping by phone is quick and **convenient**." }] },
         { "xoa": true, "noi": "Màn hình hiện một dãy nút, mỗi nút làm một việc. Nam bấm nút chạy nhanh, con số nhảy lên vùn vụt.", "noi_theo": 3, "tu": [{ "c": "function", "am": "/ˈfʌŋkʃn/", "n": "chức năng", "vd": "This phone has a new **function**." }, { "c": "speed", "am": "/spiːd/", "n": "tốc độ", "tranh": "⏱️", "vd": "The **speed** of this train is fantastic." }] },
         { "xoa": true, "noi": "Gian bên cạnh còn lạ hơn: tàu đi lên trời. Có cái đuôi phun lửa, có cái tròn như cái đĩa. Bên kia thì là xe đạp bay!", "noi_theo": 4, "tu": [{ "c": "rocket", "am": "/ˈrɒkɪt/", "n": "tên lửa", "tranh": "🚀", "vd": "The **rocket** is flying to the moon." }, { "c": "spaceship", "am": "/ˈspeɪsʃɪp/", "n": "tàu vũ trụ", "tranh": "🛸", "vd": "Three men are living in that **spaceship**." }, { "c": "pedal", "am": "/ˈpedl/", "n": "đạp xe", "tranh": "🚲", "vd": "I **pedal** to school with my sister." }] },
@@ -35,7 +36,8 @@
       ] },
     { "id": "b", "ten": "Will: vé tàu lên Mặt Trăng",
       "giang": [
-        { "noi": "Chào em! Quầy vé ở hội chợ treo tấm biển: Hai mươi năm nữa, mời bạn lên Mặt Trăng chơi! Hà đứng tần ngần, hỏi chị bán vé đủ thứ.", "bang": "🎫 🌕", "dang": "chao" },
+        { "mo": true, "noi": "Gặp lại chữ [will] rồi em. Bài Chuyện tương lai, phần hai: dùng chữ ấy để hỏi chuyện mai sau.", "dang": "chao" },
+        { "noi": "Quầy vé ở hội chợ treo tấm biển: Hai mươi năm nữa, mời bạn lên Mặt Trăng chơi! Hà đứng tần ngần, hỏi chị bán vé đủ thứ.", "bang": "🎫 🌕" },
         { "xoa": true, "noi": "Câu đầu tiên Hà hỏi là thế này. Em nhớ lại xem khi hỏi thì chiếc vé [will] đứng ở đâu.", "nghe": ["A: **Will we go** by rocket?\nB: Yes, we **will**."], "cho": 4, "dang": "nghi" },
         { "noi": "Giờ Hà muốn hỏi bao giờ tàu bay. Theo em, chữ [when] đứng ở đâu?", "doan": true, "chon": ["Trước will", "Sau will"], "dang": "nghi", "dap": ["Đúng rồi! Chữ hỏi lúc nào cũng đứng đầu, trước cả chiếc vé.", "Em nhớ câu [Where do], câu [What did] không? Chữ hỏi đứng đầu, rồi mới tới trợ giúp."] },
         { "xoa": true, "noi": "Vậy đoàn tàu câu hỏi là: chữ hỏi, vé, người, rồi động từ nguyên dạng. Bốn toa, đổi chữ hỏi nào cũng thế.", "nghe": ["**When will** the rocket **fly**?", "**What will** we **eat** there?", "**Where will** we **sleep**?"], "noi_theo": 9 },
@@ -81,7 +83,8 @@
       ] },
     { "id": "c", "ten": "Thường, đang, sẽ: ba khung giờ",
       "giang": [
-        { "noi": "Chào em! Bố Nam lái xe buýt. Lớp Nam xin đi theo bố một ngày để làm báo tường, ai cũng vác theo sổ với máy ảnh.", "bang": "🚌 📷", "dang": "chao" },
+        { "mo": true, "noi": "Thường, đang, sẽ, là ba khung giờ khác nhau. Mình xếp chúng lại, ở phần ba của bài Chuyện tương lai.", "dang": "chao" },
+        { "noi": "Bố Nam lái xe buýt. Lớp Nam xin đi theo bố một ngày để làm báo tường, ai cũng vác theo sổ với máy ảnh.", "bang": "🚌 📷" },
         { "xoa": true, "noi": "Cùng một ông bố, cùng một việc lái xe, mà sổ của Hà ghi tới ba câu. Em nghe xem chỗ động từ đổi ra sao.", "nghe": ["He **drives** a bus every day.", "Look! He **is driving** now.", "He **will drive** a school bus next year."], "cho": 6, "dang": "nghi" },
         { "noi": "Muốn biết dùng câu nào, em nhìn vào đâu trước?", "doan": true, "chon": ["Chữ chỉ giờ", "Tên người"], "dang": "nghi", "dap": ["Đúng ý cô! [Every day], [now], [next year]: ba chữ ấy mách nước cho mình.", "Người thì vẫn là bố Nam cả thôi. Cái đổi là lúc nào kia. Em tìm chữ chỉ giờ xem."] },
         { "xoa": true, "noi": "Cô chia làm ba khung. Khung một là thời khoá biểu: việc lặp đi lặp lại. Động từ mặc áo hằng ngày, khách lạ thì đeo thẻ.", "bang": "🗓️ **thường**\nevery day, usually, often, on Mondays\nHe **drives**. He **doesn't drive**. **Does** he **drive**?" },

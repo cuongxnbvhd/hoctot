@@ -9,7 +9,8 @@
       "id": "a",
       "ten": "Nối các điểm thành đường cong",
       "giang": [
-        { "dang": "chao", "noi": "Chào em! Tia nước ở vòi phun vọt lên rồi cong xuống. Dây cầu treo thì võng xuống rồi cong lên. Hai đường cong ấy là anh em ruột đấy, em có tin không?", "bang": "Tia nước: đường cong úp\nDây cầu treo: đường cong ngửa", "cho": 3 },
+        { "mo": true, "noi": "Hôm nay em được vẽ đấy! Bài Vẽ parabol, phần một: chấm vài điểm rồi nối thành đường cong.", "dang": "chao" },
+        { "noi": "Tia nước ở vòi phun vọt lên rồi cong xuống. Dây cầu treo thì võng xuống rồi cong lên. Hai đường cong ấy là anh em ruột đấy, em có tin không?", "bang": "Tia nước: đường cong úp\nDây cầu treo: đường cong ngửa", "cho": 3 },
         { "xoa": true, "noi": "Mình vẽ thử một đường nhé. Bắt đầu với y bằng x bình phương. Đầu tiên lập bảng, lấy số không và các cặp số đối nhau.", "hinh": { "loai": "bang", "hang": [["$x$", "-2", "-1", "0", "1", "2"], ["$~y = x^2$", "4", "1", "0", "1", "4"]], "luat": "x^2" } },
         { "dang": "nghi", "xoa": true, "noi": "Mỗi cột cho một điểm. Đánh dấu năm điểm lên mặt phẳng toạ độ. Theo em, có nối chúng bằng thước kẻ được không?", "cho": 4, "hinh": { "loai": "toado", "x": [-3, 3], "y": [0, 5], "diem": [{ "x": "-2", "y": "4" }, { "x": "-1", "y": "1" }, { "x": "0", "y": "0" }, { "x": "1", "y": "1" }, { "x": "2", "y": "4" }] } },
         { "xoa": true, "noi": "Không được đâu! Giữa hai điểm còn rất nhiều điểm khác nữa. Khi x bằng một phẩy năm thì y bằng hai phẩy hai mươi lăm. Nối lại, nó cong mềm thế này.", "hinh": { "loai": "toado", "x": [-3, 3], "y": [0, 5], "diem": [{ "x": "-2", "y": "4" }, { "x": "-1", "y": "1" }, { "x": "0", "y": "0" }, { "x": "1", "y": "1" }, { "x": "2", "y": "4" }], "duong": [{ "ham": "x^2", "nhan": "$~y = x^2$", "tai": 2, "ben": "phai" }] } },
@@ -44,7 +45,8 @@
       "id": "b",
       "ten": "Điểm này có nằm trên parabol?",
       "giang": [
-        { "dang": "chao", "noi": "Chào em! Hà vừa vẽ xong một parabol thì đánh rơi một giọt mực xuống giấy. Em nhìn xem, giọt mực có rơi đúng lên parabol không?", "cho": 4, "hinh": { "loai": "toado", "x": [-4, 4], "y": [0, 6], "diem": [{ "x": "3", "y": "4", "nhan": "$M(3; 4)$", "ben": "trai" }], "duong": [{ "ham": "x^2/2", "nhan": "$~y = x^2/2$", "tai": -2, "ben": "trai" }] } },
+        { "mo": true, "noi": "Học tiếp bài Vẽ parabol em nhé. Phần hai: cách kiểm tra một điểm có thuộc parabol hay không.", "dang": "chao" },
+        { "noi": "Hà vừa vẽ xong một parabol thì đánh rơi một giọt mực xuống giấy. Em nhìn xem, giọt mực có rơi đúng lên parabol không?", "cho": 4, "hinh": { "loai": "toado", "x": [-4, 4], "y": [0, 6], "diem": [{ "x": "3", "y": "4", "nhan": "$M(3; 4)$", "ben": "trai" }], "duong": [{ "ham": "x^2/2", "nhan": "$~y = x^2/2$", "tai": -2, "ben": "trai" }] } },
         { "xoa": true, "noi": "Sát lắm, mắt thường khó mà cãi nhau. Cách chắc chắn là thay số. Cho x bằng ba, parabol phải ở độ cao bốn phẩy năm, còn giọt mực ở độ cao bốn.", "bang": "$~x = 3$ thì $~y = 3^2/2 = 4,5$\n$~4,5 != 4$ nên $M$ **không** nằm trên parabol" },
         { "xoa": true, "noi": "Quy tắc đơn giản thôi. Thay số đứng trước vào x, tính ra y. Khớp với số đứng sau thì điểm ấy nằm trên parabol.", "bang": "Điểm $(x; y)$ thuộc đồ thị\nkhi thay vào $~y = ax^2$ thì **đúng**" },
         { "xoa": true, "noi": "Thêm một giọt nữa, ở điểm có x bằng âm hai, y bằng hai. Âm hai bình phương là bốn, chia hai được hai. Khớp rồi, nằm đúng trên parabol.", "bang": "$N(-2; 2)$ và $~y = x^2/2$\n$~(-2)^2/2 = 4/2 = 2$ ✓" },
@@ -75,7 +77,8 @@
       "id": "c",
       "ten": "Xe có chui lọt cổng parabol?",
       "giang": [
-        { "dang": "chao", "noi": "Chào em! Cổng làng Nam hình parabol, rộng sáu mét, cao bốn mét rưỡi. Xe chở rơm rộng bốn mét, cao ba mét, đi đúng giữa cổng. Có lọt không?", "bang": "Cổng: rộng 6 m, cao 4,5 m\nXe rơm: rộng 4 m, cao 3 m", "doan": true, "chon": ["Lọt", "Không lọt"], "dap": ["Bốn mét rưỡi cao hơn ba mét thật. Nhưng đó là chỗ giữa cổng, còn hai góc xe thì sao?", "Em cẩn thận đấy! Mình tính để biết chắc nhé."] },
+        { "mo": true, "noi": "Thầy chào em! Phần ba của bài Vẽ parabol: đem parabol ra giải một bài toán ngoài đời.", "dang": "chao" },
+        { "noi": "Cổng làng Nam hình parabol, rộng sáu mét, cao bốn mét rưỡi. Xe chở rơm rộng bốn mét, cao ba mét, đi đúng giữa cổng. Có lọt không?", "bang": "Cổng: rộng 6 m, cao 4,5 m\nXe rơm: rộng 4 m, cao 3 m", "doan": true, "chon": ["Lọt", "Không lọt"], "dap": ["Bốn mét rưỡi cao hơn ba mét thật. Nhưng đó là chỗ giữa cổng, còn hai góc xe thì sao?", "Em cẩn thận đấy! Mình tính để biết chắc nhé."] },
         { "xoa": true, "noi": "Đặt gốc toạ độ ngay đỉnh cổng. Vậy cổng chính là một parabol úp xuống, có dạng y bằng a x bình phương, a âm.", "hinh": { "loai": "toado", "x": [-4, 4], "y": [-5, 0], "diem": [{ "x": "-3", "y": "-4,5", "nhan": "$A$", "ben": "trai" }, { "x": "3", "y": "-4,5", "nhan": "$B$", "ben": "phai" }], "duong": [{ "ham": "-x^2/2" }] } },
         { "xoa": true, "noi": "Chân cổng bên phải ở đâu nhỉ? Hai chân cách nhau sáu mét, đỉnh ở giữa, nên chân cổng cách đường giữa ba mét. Và thấp hơn đỉnh bốn mét rưỡi.", "bang": "Rộng 6 m: $~x = 6/2 = 3$\nThấp hơn đỉnh 4,5 m: $~y = -4,5$\nChân cổng: $B(3; -4,5)$" },
         { "xoa": true, "noi": "Có một điểm rồi thì tìm được a. Chín a bằng âm bốn phẩy năm, a bằng âm một phần hai.", "bang": "$~-4,5 = a*3^2$\n$~9a = -4,5 => a = -1/2$\nCổng: $~y = -x^2/2$" },

@@ -9,7 +9,8 @@
       "id": "a",
       "ten": "Đúng cả hai phương trình",
       "giang": [
-        { "dang": "chao", "noi": "Chào em! Minh quên mã ổ khoá xe đạp. Mã chỉ có hai số. Minh nhớ mỗi một điều: số đầu cộng số sau bằng chín. Đố em, mã là gì?", "bang": "Số đầu $x$, số sau $y$\n$~x + y = 9$", "cho": 4 },
+        { "mo": true, "noi": "Bài hôm nay tên là Hệ và nghiệm của hệ. Phần một: một cặp số phải đúng với cả hai phương trình.", "dang": "chao" },
+        { "noi": "Minh quên mã ổ khoá xe đạp. Mã chỉ có hai số. Minh nhớ mỗi một điều: số đầu cộng số sau bằng chín. Đố em, mã là gì?", "bang": "Số đầu $x$, số sau $y$\n$~x + y = 9$", "cho": 4 },
         { "noi": "Nhiều quá phải không? Một và tám, hai và bảy, ba và sáu. Chỉ một manh mối thì cả chục mã đều hợp, Minh bấm mỏi cả tay.", "hinh": { "loai": "bang", "hang": [["$x$", "1", "2", "3", "4"], ["$y$", "8", "7", "6", "5"]], "luat": "9 - x" } },
         { "xoa": true, "noi": "May quá, Minh nhớ thêm: số đầu lớn hơn số sau năm đơn vị. Giờ có hai manh mối, mã đúng phải hợp với cả hai.", "bang": "$~x + y = 9$\n$~x - y = 5$", "cho": 4 },
         { "noi": "Bảy và hai! Bảy cộng hai bằng chín, bảy trừ hai bằng năm. Cả hai manh mối đều khớp. Tách một cái, khoá mở.", "bang": "$(7; 2)$: $7 + 2 = 9$ ✓\n$(7; 2)$: $7 - 2 = 5$ ✓" },
@@ -44,7 +45,8 @@
       "id": "b",
       "ten": "Chỗ hai đường thẳng gặp nhau",
       "giang": [
-        { "dang": "chao", "noi": "Chào em! Nam đi trên con đường màu cam, Hà đi trên con đường màu xanh. Hai bạn hẹn gặp ở chỗ nào, để chẳng ai phải rời đường của mình?", "hinh": { "loai": "toado", "x": [-1, 6], "y": [-1, 4], "duong": [{ "ham": "x - 1" }, { "ham": "5 - x" }] }, "cho": 4 },
+        { "mo": true, "noi": "Hệ phương trình mà vẽ ra hình thì trông thế nào nhỉ? Bài Hệ và nghiệm của hệ, phần hai, cho em nhìn thấy nghiệm bằng mắt.", "dang": "chao" },
+        { "noi": "Nam đi trên con đường màu cam, Hà đi trên con đường màu xanh. Hai bạn hẹn gặp ở chỗ nào, để chẳng ai phải rời đường của mình?", "hinh": { "loai": "toado", "x": [-1, 6], "y": [-1, 4], "duong": [{ "ham": "x - 1" }, { "ham": "5 - x" }] }, "cho": 4 },
         { "xoa": true, "noi": "Đúng ngay chỗ hai con đường cắt nhau. Cả mặt phẳng rộng thế, mà chỉ một điểm ấy nằm trên cả hai đường.", "hinh": { "loai": "toado", "x": [-1, 6], "y": [-1, 4], "duong": [{ "ham": "x - 1" }, { "ham": "5 - x" }], "diem": [{ "x": "3", "y": "2", "giong": true }] } },
         { "xoa": true, "noi": "Giờ nhớ lại nhé: mỗi phương trình hai ẩn là một đường thẳng. Hệ có hai phương trình, vậy là có hai đường thẳng.", "bang": "$~he(x - y = 1; x + y = 5)$\nMỗi dòng là một đường thẳng" },
         { "xoa": true, "noi": "Nghiệm của hệ phải đúng cả hai dòng, nghĩa là điểm ấy nằm trên cả hai đường. Chính là chỗ gặp nhau lúc nãy! Nhìn hình, thầy đọc được ba và hai.", "hinh": { "loai": "toado", "x": [-1, 6], "y": [-1, 4], "diem": [{ "x": "3", "y": "2", "nhan": "$(3; 2)$", "ben": "tren", "giong": true }], "duong": [{ "ham": "x - 1", "nhan": "$~x - y = 1$", "tai": 4.5 }, { "ham": "5 - x", "nhan": "$~x + y = 5$", "tai": 0.9, "ben": "phai" }] } },

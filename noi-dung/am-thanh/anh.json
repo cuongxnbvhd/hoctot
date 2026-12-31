@@ -1,21 +1,7 @@
 {
 "giong": "Ngọc Huyền",
-"nhip": 0.663,
+"nhip": 0.66,
 "loi": {
-"Chào em! Tuần này cô rủ cả lớp đi dã ngoại, mỗi bạn được mời thêm một người. Em sẽ kể gì về bạn ấy để cô gật đầu?": {
-"f": "anh/79ad158355.mp3",
-"d": 7.34,
-"m": [
-[
-2,
-1.12
-],
-[
-18,
-5.4
-]
-]
-},
 "Muốn kể thì phải có chữ đã. Ba chữ đầu tiên này, chữ nào hợp với bạn em? Em nghe rồi nhẩm theo nhé.": {
 "f": "anh/274d8caee6.mp3",
 "d": 6.04,
@@ -370,24 +356,6 @@
 ]
 ]
 },
-"Chào em! Mình chơi đoán bạn nhé. Cô nghĩ tới một bạn trong lớp. Em được hỏi thoải mái, còn cô chỉ đáp có hoặc không.": {
-"f": "anh/5f0520b167.mp3",
-"d": 7.41,
-"m": [
-[
-2,
-1.03
-],
-[
-7,
-2.62
-],
-[
-14,
-4.48
-]
-]
-},
 "Muốn chơi thì phải biết nói không đã. Em nghe hai câu này, câu dưới mọc thêm chữ gì?": {
 "f": "anh/0b429d7b9c.mp3",
 "d": 4.86,
@@ -604,24 +572,6 @@
 ]
 ]
 },
-"Chào em! Hôm nay có bạn người Anh tới chơi nhà. Bạn ấy vào cửa là hỏi: đây là phòng gì? Mình dẫn bạn đi một vòng nhé.": {
-"f": "anh/7f49c6c53c.mp3",
-"d": 7.2,
-"m": [
-[
-2,
-1.06
-],
-[
-11,
-3.16
-],
-[
-21,
-5.93
-]
-]
-},
 "Mở cửa ra là tới phòng khách, rồi phòng ngủ. Chữ sau có [bed] là cái giường, nên khỏi cần nhớ cũng đoán được.": {
 "f": "anh/074e9f2c7f.mp3",
 "d": 5.93,
@@ -781,24 +731,6 @@
 [
 7,
 1.83
-]
-]
-},
-"Chào em! Sắp ra khỏi nhà, bạn khách nhờ Nam: lấy giúp mình [a shoe]. Nam chạy đi, mang về đúng một chiếc giày. Có oan không?": {
-"f": "anh/dde3eac691.mp3",
-"d": 7.91,
-"m": [
-[
-2,
-1.04
-],
-[
-15,
-5.0
-],
-[
-24,
-7.28
 ]
 ]
 },
@@ -974,20 +906,6 @@
 ]
 ]
 },
-"Chào em! Con mèo nhà Hà trốn đâu mất rồi. Cả nhà chia nhau đi tìm, ai thấy thì gọi to lên cho Hà biết.": {
-"f": "anh/fe329e41ab.mp3",
-"d": 6.35,
-"m": [
-[
-2,
-1.06
-],
-[
-10,
-3.1
-]
-]
-},
 "Bạn khách tìm trong bếp và gọi to câu này. Em nghe xem bạn ấy mở đầu bằng chữ gì.": {
 "f": "anh/ffbc38d43f.mp3",
 "d": 4.61,
@@ -1134,20 +1052,6 @@
 ]
 ]
 },
-"Chào em! Sáng nay Hà đến lớp mới biết mình quên cặp ở nhà. Em thử kể xem trong cái cặp ấy có những gì nào.": {
-"f": "anh/078e495ba9.mp3",
-"d": 6.43,
-"m": [
-[
-2,
-1.07
-],
-[
-14,
-4.11
-]
-]
-},
 "Mở cặp ra nhé. Ba thứ này sáng nào em cũng cầm tới, vậy mà nhiều bạn chưa gọi được tên tiếng Anh.": {
 "f": "anh/679f22320f.mp3",
 "d": 5.93,
@@ -1291,20 +1195,6 @@
 [
 18,
 5.65
-]
-]
-},
-"Chào em! Em có để ý không, khách vào trường mình thì bác bảo vệ đưa cho một cái thẻ đeo ở cổ. Còn học sinh thì khỏi.": {
-"f": "anh/f39aa577d6.mp3",
-"d": 7.03,
-"m": [
-[
-2,
-1.1
-],
-[
-23,
-5.97
 ]
 ]
 },
@@ -1653,20 +1543,6 @@
 ]
 ]
 },
-"Chào em! Tới giờ ra chơi, cả lớp khoe nhau: lúc rảnh mình thích làm gì. Đến lượt em, em khoe chuyện gì nào?": {
-"f": "anh/8fc3567dd2.mp3",
-"d": 7.35,
-"m": [
-[
-2,
-1.11
-],
-[
-16,
-5.56
-]
-]
-},
 "Trước hết là chữ sở thích. Rồi tới hai việc người lớn hay làm buổi sáng cho khoẻ người. Em đọc to theo nhé.": {
 "f": "anh/0463a40569.mp3",
 "d": 6.1,
@@ -1790,20 +1666,6 @@
 [
 8,
 2.35
-]
-]
-},
-"Chào em! Bài trước, khách vào trường phải đeo thẻ. Hôm nay có một khách muốn mượn sân bóng, bác trực bảo: để thẻ ở bàn cho tôi giữ.": {
-"f": "anh/604c6a4584.mp3",
-"d": 7.54,
-"m": [
-[
-2,
-1.05
-],
-[
-10,
-3.74
 ]
 ]
 },
@@ -1979,24 +1841,6 @@
 ]
 ]
 },
-"Chào em! Nghe tiếng trống chưa? Ngoài kia đang mở hội đấy. Mình dắt nhau đi một vòng, thấy gì thì gọi tên nấy.": {
-"f": "anh/a157341eef.mp3",
-"d": 6.91,
-"m": [
-[
-2,
-1.08
-],
-[
-6,
-2.47
-],
-[
-12,
-4.09
-]
-]
-},
 "Ngày hội nào cũng có đoàn người diễu qua phố, ai nấy mặc trang phục thật đẹp. Ba chữ đầu tiên đây em.": {
 "f": "anh/d0a7224a89.mp3",
 "d": 5.91,
@@ -2122,20 +1966,6 @@
 [
 7,
 2.07
-]
-]
-},
-"Chào em! Ở quầy vé hội chợ có một chú người Anh. Minh muốn hỏi chú có vé trẻ em không, bèn nói thế này.": {
-"f": "anh/86fd1259b0.mp3",
-"d": 6.39,
-"m": [
-[
-2,
-1.07
-],
-[
-12,
-3.46
 ]
 ]
 },
@@ -2342,24 +2172,6 @@
 [
 5,
 1.7
-]
-]
-},
-"Chào em! Hội chợ có hai cổng, mỗi cổng một người gác. Đi nhầm cổng là bị mời quay lại. Câu hỏi tiếng Anh cũng có hai cổng như thế.": {
-"f": "anh/7adf2ea35b.mp3",
-"d": 8.14,
-"m": [
-[
-2,
-1.11
-],
-[
-12,
-4.04
-],
-[
-20,
-6.19
 ]
 ]
 },
@@ -2570,20 +2382,6 @@
 ]
 ]
 },
-"Chào em! Tháng này hoá đơn tiền điện nhà Minh cao gấp đôi. Bố giao cho Minh đi tìm xem thứ gì đang ngốn điện.": {
-"f": "anh/ae7a41f280.mp3",
-"d": 6.12,
-"m": [
-[
-2,
-1.11
-],
-[
-13,
-3.83
-]
-]
-},
 "Chữ to nhất là năng lượng, thứ làm cho máy móc chạy được. Trong nhà, nó tới theo đường dây điện.": {
 "f": "anh/afb99c1cda.mp3",
 "d": 5.91,
@@ -2675,24 +2473,6 @@
 [
 10,
 3.31
-]
-]
-},
-"Chào em! Mẹ đang xào rau thì chuông điện thoại reo. Bà gọi hỏi: con đang làm gì đấy? Mẹ một tay cầm chảo, một tay cầm máy.": {
-"f": "anh/98a151f581.mp3",
-"d": 8.26,
-"m": [
-[
-2,
-1.07
-],
-[
-11,
-3.44
-],
-[
-19,
-5.92
 ]
 ]
 },
@@ -2854,24 +2634,6 @@
 [
 9,
 3.07
-]
-]
-},
-"Chào em! Bố Nam là đầu bếp. Thế mà Lan sang chơi, thấy bác đang lúi húi rửa xe. Lan về kể: bố Nam làm nghề rửa xe!": {
-"f": "anh/55681bc25c.mp3",
-"d": 7.9,
-"m": [
-[
-2,
-1.06
-],
-[
-7,
-2.56
-],
-[
-19,
-5.9
 ]
 ]
 },
@@ -3056,24 +2818,6 @@
 ]
 ]
 },
-"Chào em! Hè này Lan được lên bản chơi nhà bạn. Xe chạy mãi, hết dốc này sang dốc khác. Em đi cùng Lan nhé.": {
-"f": "anh/7e0191edc1.mp3",
-"d": 6.75,
-"m": [
-[
-2,
-1.02
-],
-[
-11,
-3.24
-],
-[
-20,
-5.74
-]
-]
-},
 "Nhìn ra cửa xe là núi, rồi tới một bản làng nằm giữa cánh đồng lúa. Ba chữ này em đọc to theo nhé.": {
 "f": "anh/71c5876bd0.mp3",
 "d": 5.88,
@@ -3243,24 +2987,6 @@
 [
 10,
 2.73
-]
-]
-},
-"Chào em! Có bác bị mất xe đạp, chạy vào báo chú công an. Chú mở sổ ra. Theo em, chú sẽ hỏi những gì để tìm được xe?": {
-"f": "anh/a848acbec5.mp3",
-"d": 8.21,
-"m": [
-[
-2,
-1.07
-],
-[
-14,
-4.08
-],
-[
-18,
-5.6
 ]
 ]
 },
@@ -3438,20 +3164,6 @@
 [
 14,
 4.09
-]
-]
-},
-"Chào em! Bạn Nam ngồi xe buýt, nghe chị ngồi trước nói chuyện điện thoại. Chỉ nghe được câu trả lời, mà Nam đoán ra hết câu hỏi.": {
-"f": "anh/041728cf5b.mp3",
-"d": 7.75,
-"m": [
-[
-2,
-1.33
-],
-[
-15,
-4.82
 ]
 ]
 },
@@ -3641,20 +3353,6 @@
 ]
 ]
 },
-"Chào em! Chiều nay mẹ đưa Hà ít tiền, dặn mua sữa với bánh mì. Hà đứng trước ngõ, chưa biết nên đi chỗ nào mua.": {
-"f": "anh/b36edc112f.mp3",
-"d": 6.99,
-"m": [
-[
-2,
-1.17
-],
-[
-15,
-4.38
-]
-]
-},
 "Bước vào siêu thị thì Hà thành khách mua hàng rồi. Trên món nào cũng có cái nhãn ghi giá tiền.": {
 "f": "anh/382fc24fe4.mp3",
 "d": 4.99,
@@ -3817,24 +3515,6 @@
 ]
 ]
 },
-"Chào em! Trên tường lớp có tờ lịch trực nhật tuần này. Cô nhìn một cái là biết ai chăm, ai hay quên. Em thử xem nhé.": {
-"f": "anh/9339cc0b7a.mp3",
-"d": 7.49,
-"m": [
-[
-2,
-1.26
-],
-[
-12,
-3.52
-],
-[
-23,
-6.68
-]
-]
-},
 "Trong ba bạn, bạn nào lúc nào cũng trực, bạn nào chẳng bao giờ trực?": {
 "f": "anh/8ab07299db.mp3",
 "d": 4.03,
@@ -3994,20 +3674,6 @@
 [
 12,
 2.89
-]
-]
-},
-"Chào em! Chiều thứ Bảy, bài tập xong hết rồi, cả nhóm bạn rủ nhau mà mãi chưa biết chơi gì. Em bày giúp các bạn nhé.": {
-"f": "anh/34efdd8b89.mp3",
-"d": 7.2,
-"m": [
-[
-2,
-1.1
-],
-[
-21,
-6.11
 ]
 ]
 },
@@ -4176,20 +3842,6 @@
 [
 7,
 1.87
-]
-]
-},
-"Chào em! Lớp Nam góp một tờ danh sách: ai thích làm gì, ai không thích gì, để cô chia nhóm. Nam viết câu của mình thế này.": {
-"f": "anh/8bfdc47051.mp3",
-"d": 8.28,
-"m": [
-[
-2,
-1.13
-],
-[
-21,
-5.55
 ]
 ]
 },
@@ -4392,24 +4044,6 @@
 [
 13,
 4.35
-]
-]
-},
-"Chào em! Minh vào quán, gọi to: tôi muốn nước cam! Cô bán hàng vẫn cười, nhưng hơi giật mình. Minh nói sai ngữ pháp à?": {
-"f": "anh/3f367cca76.mp3",
-"d": 7.61,
-"m": [
-[
-2,
-1.11
-],
-[
-11,
-3.18
-],
-[
-20,
-6.42
 ]
 ]
 },
@@ -4622,20 +4256,6 @@
 ]
 ]
 },
-"Chào em! Minh muốn nhắn cho bạn người Anh là mình mệt. Bạn ấy tra từng chữ một, rồi gửi đi đúng hai chữ này.": {
-"f": "anh/c8a6441232.mp3",
-"d": 6.68,
-"m": [
-[
-2,
-1.19
-],
-[
-12,
-3.68
-]
-]
-},
 "Tiếng Việt nói mình mệt là đủ. Tiếng Anh thì ở giữa phải có một chữ đứng làm cầu. Thiếu cầu, câu gãy làm đôi.": {
 "f": "anh/85c1e1dbfe.mp3",
 "d": 6.36,
@@ -4771,20 +4391,6 @@
 [
 24,
 7.26
-]
-]
-},
-"Chào em! Minh nhắn cho bạn người Anh: mình tối nào cũng ở nhà đọc sách. Bạn ấy dịch lần lượt từng chữ một, ra thế này.": {
-"f": "anh/722a1b4e03.mp3",
-"d": 7.2,
-"m": [
-[
-2,
-1.15
-],
-[
-16,
-4.63
 ]
 ]
 },
@@ -5131,24 +4737,6 @@
 ]
 ]
 },
-"Chào em! Nam lục tủ sách của ông, thấy tấm bản đồ cũ có dấu gạch chéo đỏ. Kho báu chăng? Em đi tìm cùng Nam nhé.": {
-"f": "anh/ebd003f682.mp3",
-"d": 6.84,
-"m": [
-[
-2,
-0.96
-],
-[
-18,
-4.57
-],
-[
-21,
-5.74
-]
-]
-},
 "Dấu gạch nằm trên một hòn đảo. Muốn ra đó phải đi thuyền, và nhớ tránh mấy tảng đá. Em nghe rồi nói theo nhé.": {
 "f": "anh/f96678822e.mp3",
 "d": 6.8,
@@ -5319,28 +4907,6 @@
 [
 22,
 6.41
-]
-]
-},
-"Chào em! Cô nhờ hai việc nhé. Việc một, đếm hộ cô mấy tảng đá trên bãi biển. Việc hai, đếm hộ cô nước biển. Em làm việc nào?": {
-"f": "anh/14b3ed82f1.mp3",
-"d": 8.02,
-"m": [
-[
-2,
-0.98
-],
-[
-7,
-2.51
-],
-[
-18,
-5.4
-],
-[
-25,
-7.2
 ]
 ]
 },
@@ -5543,24 +5109,6 @@
 [
 16,
 4.16
-]
-]
-},
-"Chào em! Mai cả lớp đi cắm trại mà tối nay Hà mới xếp ba lô. Mở ra thì thứ có, thứ không. Hà gọi điện hỏi mượn Lan.": {
-"f": "anh/523587bdaf.mp3",
-"d": 7.42,
-"m": [
-[
-2,
-1.03
-],
-[
-16,
-4.06
-],
-[
-23,
-6.25
 ]
 ]
 },
@@ -5778,24 +5326,6 @@
 ]
 ]
 },
-"Chào em! Bác đưa thư vừa gõ cửa nhà Lan. Chú của Lan đi chơi nước Anh, gửi về một tấm bìa nhỏ có in hình. Mình xem ké nhé.": {
-"f": "anh/1ea88573bc.mp3",
-"d": 7.87,
-"m": [
-[
-2,
-1.0
-],
-[
-10,
-3.06
-],
-[
-26,
-7.0
-]
-]
-},
 "Tấm bìa ấy gọi là bưu thiếp. Mặt trước in một toà tháp cao vút, bên cạnh là cung điện của nhà vua. Em nghe rồi nói theo.": {
 "f": "anh/9ddba3e462.mp3",
 "d": 7.45,
@@ -5971,24 +5501,6 @@
 [
 8,
 2.5
-]
-]
-},
-"Chào em! Tan học, trên giá còn ba cái mũ bảo hiểm xanh giống hệt nhau, của Nam, của Hà và của Lan. Cầm nhầm thì đội chật cứng. Làm sao giờ?": {
-"f": "anh/f9f3a672e4.mp3",
-"d": 8.99,
-"m": [
-[
-2,
-0.97
-],
-[
-23,
-6.65
-],
-[
-29,
-8.26
 ]
 ]
 },
@@ -6190,20 +5702,6 @@
 ]
 ]
 },
-"Chào em! Cuối tuần, bác bảo vệ bày lên bàn mấy món học sinh bỏ quên: cái mũ, tấm bản đồ, quyển sách. Ai mất gì thì ra nhận.": {
-"f": "anh/299c7582f8.mp3",
-"d": 8.4,
-"m": [
-[
-2,
-1.03
-],
-[
-23,
-7.24
-]
-]
-},
 "Bác giơ cái mũ lên hỏi. Có hai cách trả lời, em nghe xem cách nào gọn hơn, và nó bỏ bớt chữ gì.": {
 "f": "anh/0aaa19666d.mp3",
 "d": 6.51,
@@ -6401,20 +5899,6 @@
 ]
 ]
 },
-"Chào em! Nhà Minh vừa dọn tới khu phố mới, chưa thuộc đường. Chiều nay em với Minh dắt xe đi một vòng, xem quanh đây có gì.": {
-"f": "anh/a906cb0e72.mp3",
-"d": 7.93,
-"m": [
-[
-2,
-1.13
-],
-[
-13,
-4.54
-]
-]
-},
 "Ra khỏi ngõ là quảng trường. Bên phải có nhà thờ lớn, bên trái là phòng tranh. Có hai chữ khá dài, em cứ nói chậm theo mẫu.": {
 "f": "anh/b7b1b6a91f.mp3",
 "d": 7.61,
@@ -6572,20 +6056,6 @@
 [
 9,
 2.37
-]
-]
-},
-"Chào em! Đầu ngõ có hai quán trà sát vách, hai bà chủ ngày nào cũng giành khách. Sáng nay bà quán bên trái treo tấm biển mới.": {
-"f": "anh/a0a87bb61d.mp3",
-"d": 7.5,
-"m": [
-[
-2,
-0.95
-],
-[
-18,
-5.32
 ]
 ]
 },
@@ -6802,20 +6272,6 @@
 ]
 ]
 },
-"Chào em! Mai có hai tấm vé vào xem người máy, một tấm phần em. Mình vào thôi, nghe nói có anh còn biết pha trà.": {
-"f": "anh/5053d3c5f8.mp3",
-"d": 7.23,
-"m": [
-[
-2,
-1.09
-],
-[
-15,
-4.65
-]
-]
-},
 "Vừa qua cửa, một anh người máy bắt cả hai đứng sát vào cây thước. Đo chiều cao xong, anh ấy hỏi luôn mấy tuổi.": {
 "f": "anh/46d8caec5c.mp3",
 "d": 6.57,
@@ -6983,20 +6439,6 @@
 [
 10,
 3.21
-]
-]
-},
-"Chào em! Lớp Hà đang làm một quyển sổ kỉ lục. Ai cũng muốn có tên trong sổ, kể cả bạn chuyên ngủ gật giờ ra chơi.": {
-"f": "anh/5b7c4e93e7.mp3",
-"d": 6.91,
-"m": [
-[
-2,
-1.05
-],
-[
-11,
-3.38
 ]
 ]
 },
@@ -7186,20 +6628,6 @@
 [
 19,
 5.38
-]
-]
-},
-"Chào em! Giờ ra chơi có giải vật tay. Tám bạn vào thi, cái bàn kêu cọt kẹt, cả lớp hò hét như sân vận động.": {
-"f": "anh/51aae82931.mp3",
-"d": 7.12,
-"m": [
-[
-2,
-1.09
-],
-[
-9,
-2.97
 ]
 ]
 },
@@ -7404,24 +6832,6 @@
 ]
 ]
 },
-"Chào em! Mẹ đi vắng, Minh xung phong nấu bữa tối. Cả nhà hồi hộp lắm, nhất là cái chảo. Em vào bếp phụ một tay nhé.": {
-"f": "anh/39db20e69c.mp3",
-"d": 7.31,
-"m": [
-[
-2,
-1.02
-],
-[
-11,
-3.48
-],
-[
-20,
-6.04
-]
-]
-},
 "Chưa biết nấu thì giở sổ của mẹ ra. Sổ ghi công thức từng món. Món đầu tiên, dễ nhất: trứng tráng.": {
 "f": "anh/d2d57995fd.mp3",
 "d": 6.1,
@@ -7608,20 +7018,6 @@
 ]
 ]
 },
-"Chào em! Bà đau lưng, nhờ Lan đi chợ hộ. Lan xách làn chạy vèo ra ngõ, tới nơi mới sực nhớ: quên hỏi mua bao nhiêu!": {
-"f": "anh/de7cdc4b5a.mp3",
-"d": 7.47,
-"m": [
-[
-2,
-1.04
-],
-[
-10,
-3.42
-]
-]
-},
 "Lan gọi về cho bà, hỏi trứng trước, gạo sau. Em nghe xem hai câu hỏi khác nhau ở chữ nào.": {
 "f": "anh/8738cce5fa.mp3",
 "d": 5.92,
@@ -7790,24 +7186,6 @@
 [
 12,
 3.57
-]
-]
-},
-"Chào em! Chiều Chủ nhật, Nam mở tủ lạnh ra: trống hoác, gió thổi qua được. Mẹ thì tối mới về. Có gì ăn không nhỉ?": {
-"f": "anh/2a73d09718.mp3",
-"d": 7.86,
-"m": [
-[
-2,
-1.0
-],
-[
-16,
-5.39
-],
-[
-21,
-6.91
 ]
 ]
 },
@@ -7986,20 +7364,6 @@
 ]
 ]
 },
-"Chào em! Nam vừa chuyển sang trường mới, đứng ngẩn ra giữa sân, chẳng biết lối nào vào lớp. Mai chạy lại, dắt đi một vòng.": {
-"f": "anh/0f15917327.mp3",
-"d": 8.19,
-"m": [
-[
-2,
-1.05
-],
-[
-19,
-6.25
-]
-]
-},
 "Từ cổng vào, bên trái là thư viện, im phăng phắc. Bên phải là phòng tập thể dục, bóng nảy thình thịch.": {
 "f": "anh/c78258d668.mp3",
 "d": 6.41,
@@ -8171,24 +7535,6 @@
 [
 9,
 2.92
-]
-]
-},
-"Chào em! Cô khách người Anh tới thăm trường, bế theo con mèo. Loáng một cái, mèo biến mất! Mình đi tìm giúp cô nhé.": {
-"f": "anh/8a6fa4e7eb.mp3",
-"d": 7.17,
-"m": [
-[
-2,
-1.06
-],
-[
-13,
-3.72
-],
-[
-19,
-6.06
 ]
 ]
 },
@@ -8365,24 +7711,6 @@
 [
 17,
 5.03
-]
-]
-},
-"Chào em! Hà với Lan có hai vé xem phim. Trên vé ghi đủ giờ, ngày, tháng. Hà định đọc cho bà nghe mà cứ ấp úng.": {
-"f": "anh/3161c63eb2.mp3",
-"d": 7.45,
-"m": [
-[
-2,
-0.98
-],
-[
-10,
-3.08
-],
-[
-17,
-4.47
 ]
 ]
 },
@@ -8588,24 +7916,6 @@
 ]
 ]
 },
-"Chào em! Nhà văn hoá mở cửa tự do cả ngày. Lan rủ bà đi, bà bảo xem một tí rồi về. Em cá xem bà ở lại tới mấy giờ?": {
-"f": "anh/0ab6edfabf.mp3",
-"d": 8.71,
-"m": [
-[
-2,
-1.2
-],
-[
-11,
-3.53
-],
-[
-22,
-6.95
-]
-]
-},
 "Tầng hai là triển lãm. Tranh chân dung treo kín tường, mắt người trong tranh cứ nhìn theo bà. Giữa phòng là một con ngựa đá.": {
 "f": "anh/b5834b7f7e.mp3",
 "d": 6.72,
@@ -8771,20 +8081,6 @@
 [
 6,
 1.96
-]
-]
-},
-"Chào em! Khung cửa nhà Nam chi chít vạch bút chì. Cứ tới sinh nhật là hai anh em họ, Nam với Minh, đứng vào đo xem ai cao hơn.": {
-"f": "anh/10f91739da.mp3",
-"d": 7.23,
-"m": [
-[
-2,
-1.09
-],
-[
-11,
-3.34
 ]
 ]
 },
@@ -8989,20 +8285,6 @@
 ]
 ]
 },
-"Chào em! Đầu tuần này lớp loạn cả lên. Mai với Lan là chị em sinh đôi, giống nhau như hai giọt nước, cô điểm danh cũng nhầm.": {
-"f": "anh/1422bcd6ba.mp3",
-"d": 7.62,
-"m": [
-[
-2,
-1.17
-],
-[
-9,
-3.13
-]
-]
-},
 "Bạn Hà viết hai câu về hai chị em. Nhìn thoáng qua thì tưởng một. Em nghe kĩ xem khác nhau chỗ nào.": {
 "f": "anh/907fb83c5b.mp3",
 "d": 5.86,
@@ -9166,24 +8448,6 @@
 [
 14,
 4.56
-]
-]
-},
-"Chào em! Giáp Tết, Hà rủ em về quê. Xe vừa đỗ đầu làng đã nghe trống tùng tùng ngoài sân đình. Chạy ra xem đi!": {
-"f": "anh/13f9d0bcab.mp3",
-"d": 7.49,
-"m": [
-[
-2,
-1.05
-],
-[
-9,
-3.53
-],
-[
-22,
-6.67
 ]
 ]
 },
@@ -9369,20 +8633,6 @@
 ]
 ]
 },
-"Chào em! Nam đi học về, chưa kịp cởi cặp đã la lên: có chuyện này hay lắm! Mình ngồi xuống nghe Nam kể nhé.": {
-"f": "anh/079f6763ba.mp3",
-"d": 7.04,
-"m": [
-[
-2,
-1.05
-],
-[
-18,
-5.73
-]
-]
-},
 "Nam kể được hai câu, tới câu thứ hai thì cả nhà cười lăn. Em nghe xem trước chữ con chó có gì đổi không.": {
 "f": "anh/d1026636b4.mp3",
 "d": 6.08,
@@ -9560,20 +8810,6 @@
 ]
 ]
 },
-"Chào em! Nam viết thư cho bạn Tom ở London. Viết xong khoe Lan, Lan phì cười: chữ [the] rải khắp thư như vừng rắc bánh!": {
-"f": "anh/dbf0eaccfa.mp3",
-"d": 7.25,
-"m": [
-[
-2,
-1.21
-],
-[
-10,
-3.48
-]
-]
-},
 "Lan chỉ cho Nam hai câu về mèo. Câu nào cũng đúng, nhưng nói hai chuyện khác nhau. Em nghe nhé.": {
 "f": "anh/f8e5121616.mp3",
 "d": 5.88,
@@ -9740,24 +8976,6 @@
 ]
 ]
 },
-"Chào em! Nghỉ hè, Minh về quê ngoại đúng mùa gặt. Mũ thì gió thổi bay từ lúc còn trên sông rồi. Mình theo Minh nhé.": {
-"f": "anh/76ef0d9c3c.mp3",
-"d": 7.35,
-"m": [
-[
-2,
-1.04
-],
-[
-11,
-4.01
-],
-[
-22,
-6.64
-]
-]
-},
 "Ngoài đồng, chỗ này đang thu hoạch, máy chạy rì rì. Chỗ kia gặt xong rồi, bác Ba cày ruộng để gieo vụ mới.": {
 "f": "anh/9f0b2e44e7.mp3",
 "d": 6.49,
@@ -9911,20 +9129,6 @@
 [
 10,
 3.06
-]
-]
-},
-"Chào em! Quê Minh có chuyến xe của bác Ba, nổi tiếng cả vùng. Không phải vì đẹp, mà vì có con vịt đi bộ vượt qua nó.": {
-"f": "anh/ba8042a9dc.mp3",
-"d": 7.53,
-"m": [
-[
-2,
-1.03
-],
-[
-14,
-4.42
 ]
 ]
 },
@@ -10123,20 +9327,6 @@
 [
 14,
 3.86
-]
-]
-},
-"Chào em! Hội làng có thi cấy lúa. Hai xóm xắn quần tới gối, bùn văng tung toé, bác trưởng làng gõ trống liên hồi.": {
-"f": "anh/1f78a1e4e0.mp3",
-"d": 6.71,
-"m": [
-[
-2,
-1.12
-],
-[
-8,
-2.84
 ]
 ]
 },
@@ -10371,20 +9561,6 @@
 ]
 ]
 },
-"Chào em! Tuần này trường mở ngày hội thể thao. Đội lớp Hà thiếu đúng một người, mà Hà thì đang nhìn em chằm chằm kìa.": {
-"f": "anh/75238e06c0.mp3",
-"d": 6.99,
-"m": [
-[
-2,
-1.21
-],
-[
-10,
-3.22
-]
-]
-},
 "Đồ của đội có đủ trong túi. Xuống bể bơi thì đeo thứ đầu, ra sân cầu lông thì cầm thứ hai. Còn thích đấm đá thì tập môn thứ ba.": {
 "f": "anh/cb2d0e680e.mp3",
 "d": 7.78,
@@ -10534,24 +9710,6 @@
 [
 8,
 2.7
-]
-]
-},
-"Chào em! Chiều qua lớp Hà đá trận cuối, thắng sát nút. Sáng nay ai cũng khoe mình có mặt ở sân. Có thật không nhỉ?": {
-"f": "anh/1b38286eca.mp3",
-"d": 7.4,
-"m": [
-[
-2,
-1.03
-],
-[
-12,
-4.03
-],
-[
-22,
-6.61
 ]
 ]
 },
@@ -10753,20 +9911,6 @@
 ]
 ]
 },
-"Chào em! Trời mưa, Hà với bà giở cuốn ảnh cũ ra xem. Có tấm bà hồi trẻ cầm vợt đứng giữa sân, trông oai ơi là oai!": {
-"f": "anh/2a011aa1bc.mp3",
-"d": 7.87,
-"m": [
-[
-2,
-1.06
-],
-[
-13,
-4.48
-]
-]
-},
 "Bà kể chuyện đánh cầu lông, kể luôn bằng hai câu tiếng Anh. Em nghe xem chữ chơi ở hai câu có gì khác.": {
 "f": "anh/c2b9f848ae.mp3",
 "d": 5.81,
@@ -10961,24 +10105,6 @@
 ]
 ]
 },
-"Chào em! Còn ba ngày nữa là Tết. Tờ giấy ghi việc của mẹ Mai dài chấm đầu gối. Mai chia cho em một nửa đấy, có dám nhận không?": {
-"f": "anh/65bdbdfc76.mp3",
-"d": 8.25,
-"m": [
-[
-2,
-1.05
-],
-[
-8,
-2.97
-],
-[
-19,
-5.71
-]
-]
-},
 "Việc thứ nhất là đi mua sắm, khệ nệ xách về. Việc thứ hai là dọn nhà, đồ đạc cầm nhẹ tay, đừng có ném.": {
 "f": "anh/dea8c806db.mp3",
 "d": 6.4,
@@ -11146,20 +10272,6 @@
 [
 18,
 4.69
-]
-]
-},
-"Chào em! Sáng mùng Một, khách sắp tới mà Nam còn mặc cái áo rách, vừa đi vừa ngáp. Bà nhìn mà toát mồ hôi.": {
-"f": "anh/84882de777.mp3",
-"d": 7.0,
-"m": [
-[
-2,
-1.11
-],
-[
-19,
-5.8
 ]
 ]
 },
@@ -11349,20 +10461,6 @@
 ]
 ]
 },
-"Chào em! Lớp Lan đi thăm viện bảo tàng. Vừa qua cửa đã gặp một dãy biển đỏ, thêm chú gác cửa mặt nghiêm như tượng đá.": {
-"f": "anh/b57df95776.mp3",
-"d": 6.91,
-"m": [
-[
-2,
-1.06
-],
-[
-9,
-3.03
-]
-]
-},
 "Cô giáo thì thầm câu trên. Chú gác cửa chỉ tay lên biển, nói câu dưới. Em nghe xem câu nào nặng hơn.": {
 "f": "anh/58c46ca2cd.mp3",
 "d": 6.25,
@@ -11536,24 +10634,6 @@
 [
 13,
 4.44
-]
-]
-},
-"Chào em! Cô giáo bảo vẽ ngôi nhà em sẽ ở sau này. Cả lớp cắm cúi tô, riêng Minh vẽ cái nhà có cánh quạt trên nóc. Nhà gì thế nhỉ?": {
-"f": "anh/1ce80b070a.mp3",
-"d": 8.52,
-"m": [
-[
-2,
-1.03
-],
-[
-13,
-3.81
-],
-[
-28,
-7.71
 ]
 ]
 },
@@ -11735,24 +10815,6 @@
 ]
 ]
 },
-"Chào em! Cô giáo phát cho mỗi bạn một phong bì. Viết thư cho chính mình mười năm sau, rồi dán lại, cất đi. Hà cắn bút nghĩ mãi.": {
-"f": "anh/4edafdb7aa.mp3",
-"d": 8.06,
-"m": [
-[
-2,
-1.06
-],
-[
-11,
-3.18
-],
-[
-24,
-6.97
-]
-]
-},
 "Hà viết được hai câu mở đầu. Một câu tả bây giờ, một câu tả sau này. Em nghe xem chỗ động từ khác nhau thế nào.": {
 "f": "anh/bb45b8d6db.mp3",
 "d": 6.84,
@@ -11925,20 +10987,6 @@
 [
 6,
 1.87
-]
-]
-},
-"Chào em! Mai lớp Nam đi chơi xa. Tối nay Nam ôm cả cái ô lẫn cái mũ ngồi trước ti vi, chờ nghe tin thời tiết.": {
-"f": "anh/9bcc1f768b.mp3",
-"d": 6.89,
-"m": [
-[
-2,
-1.22
-],
-[
-8,
-3.09
 ]
 ]
 },
@@ -12122,20 +11170,6 @@
 ]
 ]
 },
-"Chào em! Góc sân trường có một gian hàng lạ lắm: không lấy tiền, chỉ nhận đồ bỏ đi. Mang hai chục cái chai tới là được một cây hoa.": {
-"f": "anh/5f04f0385e.mp3",
-"d": 7.74,
-"m": [
-[
-2,
-1.05
-],
-[
-19,
-5.68
-]
-]
-},
 "Sau giờ ra chơi, Hà đi quanh sân nhặt được cả túi. Thứ người ta vứt đi, qua tay Hà lại thành đồ dùng được.": {
 "f": "anh/cb14b32b02.mp3",
 "d": 6.77,
@@ -12302,20 +11336,6 @@
 [
 16,
 4.31
-]
-]
-},
-"Chào em! Nam vặn vòi nước đợi đầy chậu, rồi nghe tiếng ti vi hay quá, chạy tót ra phòng khách. Nước vẫn chảy ào ào.": {
-"f": "anh/e03bb2f213.mp3",
-"d": 7.62,
-"m": [
-[
-2,
-1.13
-],
-[
-21,
-6.51
 ]
 ]
 },
@@ -12494,20 +11514,6 @@
 ]
 ]
 },
-"Chào em! Chiều Chủ nhật, nhóm bạn Hà rủ nhau tới thăm các cụ. Vừa tới cửa, một cụ ông đã vẫy: có đứa nào biết chơi cờ không?": {
-"f": "anh/319a6a4fa7.mp3",
-"d": 8.14,
-"m": [
-[
-2,
-1.06
-],
-[
-14,
-4.47
-]
-]
-},
 "Nơi các cụ ở gọi là viện dưỡng lão. Cụ nào cũng lớn tuổi, nhưng chơi cờ thì Nam thua liền ba ván.": {
 "f": "anh/e0a5f06fce.mp3",
 "d": 5.86,
@@ -12679,20 +11685,6 @@
 [
 12,
 3.63
-]
-]
-},
-"Chào em! Đội văn nghệ lớp Lan phải thuộc mười hai động từ mặc áo may riêng. Học dọc thì chán, Lan bèn xếp thành vè, vừa vỗ tay vừa đọc.": {
-"f": "anh/d4bba28d0d.mp3",
-"d": 7.86,
-"m": [
-[
-2,
-1.05
-],
-[
-17,
-4.38
 ]
 ]
 },
@@ -12872,20 +11864,6 @@
 "d": 4.06,
 "m": []
 },
-"Chào em! Trận bóng vừa xong, Hà cầm quyển sổ chạy ra sân phỏng vấn cho báo tường. Người đầu tiên là Minh, mồ hôi nhễ nhại.": {
-"f": "anh/9211339a68.mp3",
-"d": 7.52,
-"m": [
-[
-2,
-0.97
-],
-[
-18,
-5.34
-]
-]
-},
 "Hà hỏi, Minh đáp. Em nhìn chữ [came] ở câu dưới, rồi tìm xem trong câu hỏi nó biến thành chữ gì.": {
 "f": "anh/045c689baa.mp3",
 "d": 6.16,
@@ -13037,20 +12015,6 @@
 [
 10,
 3.25
-]
-]
-},
-"Chào em! Bà ngoại Nam lần đầu ra thành phố. Vừa xuống xe, bà nắm chặt tay Nam: ôi, sao người ta đi như nước chảy thế này!": {
-"f": "anh/28fdf36af0.mp3",
-"d": 8.25,
-"m": [
-[
-2,
-1.16
-],
-[
-10,
-3.34
 ]
 ]
 },
@@ -13232,20 +12196,6 @@
 ]
 ]
 },
-"Chào em! Lần đầu Minh tự đạp xe tới nhà Nam. Tới ngã tư thì Minh phanh cái két: bốn ngả đường, sáu cái biển, đi ngả nào bây giờ?": {
-"f": "anh/09ade72f11.mp3",
-"d": 7.66,
-"m": [
-[
-2,
-1.07
-],
-[
-11,
-3.36
-]
-]
-},
 "Minh gọi điện. Nam chỉ đường ngắn gọn thế này. Em nghe xem câu của Nam bắt đầu bằng chữ gì, có thiếu ai không.": {
 "f": "anh/bc3c8cd38a.mp3",
 "d": 6.28,
@@ -13413,28 +12363,6 @@
 ]
 ]
 },
-"Chào em! Cả nhà Mai về quê bằng ô tô. Mới ra khỏi ngõ, em út đã hỏi: tới chưa ạ? Năm phút sau lại hỏi. Bố đếm được mười bốn lần!": {
-"f": "anh/8adde354a3.mp3",
-"d": 8.7,
-"m": [
-[
-2,
-0.97
-],
-[
-10,
-2.98
-],
-[
-21,
-6.06
-],
-[
-26,
-7.58
-]
-]
-},
 "Mai dạy em út hỏi bằng tiếng Anh cho sang. Em nghe câu hỏi với câu trả lời của bố nhé.": {
 "f": "anh/4d44a23d60.mp3",
 "d": 4.6,
@@ -13595,20 +12523,6 @@
 [
 21,
 6.34
-]
-]
-},
-"Chào em! Hội chợ khoa học có một chiếc xe trống trơn, không vô lăng, không bác tài. Nam xếp hàng nửa tiếng để được ngồi thử một vòng.": {
-"f": "anh/a4e0a66ba4.mp3",
-"d": 7.65,
-"m": [
-[
-2,
-1.1
-],
-[
-18,
-5.42
 ]
 ]
 },
@@ -13786,20 +12700,6 @@
 ]
 ]
 },
-"Chào em! Quầy vé ở hội chợ treo tấm biển: Hai mươi năm nữa, mời bạn lên Mặt Trăng chơi! Hà đứng tần ngần, hỏi chị bán vé đủ thứ.": {
-"f": "anh/96c6f7abf5.mp3",
-"d": 7.63,
-"m": [
-[
-2,
-1.06
-],
-[
-20,
-5.51
-]
-]
-},
 "Câu đầu tiên Hà hỏi là thế này. Em nhớ lại xem khi hỏi thì chiếc vé [will] đứng ở đâu.": {
 "f": "anh/42b90d30e6.mp3",
 "d": 4.55,
@@ -13960,20 +12860,6 @@
 [
 11,
 3.25
-]
-]
-},
-"Chào em! Bố Nam lái xe buýt. Lớp Nam xin đi theo bố một ngày để làm báo tường, ai cũng vác theo sổ với máy ảnh.": {
-"f": "anh/73c844ac96.mp3",
-"d": 6.98,
-"m": [
-[
-2,
-1.04
-],
-[
-7,
-2.61
 ]
 ]
 },
@@ -14158,24 +13044,6 @@
 ]
 ]
 },
-"Chào em! Chuông trường reo liền một hồi dài. Cả lớp chui tọt xuống gầm bàn, tay ôm đầu. Đừng sợ, đây là buổi tập thôi!": {
-"f": "anh/ec7e19dfe1.mp3",
-"d": 6.85,
-"m": [
-[
-2,
-1.03
-],
-[
-9,
-2.87
-],
-[
-19,
-5.47
-]
-]
-},
 "Bài tập đầu tiên: mặt đất rung lên. Cô bảo thứ gì cao thì dễ đổ, nên phải nấp ngay dưới gầm bàn chắc chắn.": {
 "f": "anh/0642cf95bc.mp3",
 "d": 6.55,
@@ -14336,20 +13204,6 @@
 [
 22,
 6.39
-]
-]
-},
-"Chào em! Tám giờ tối qua, phụt một cái, cả xóm mất điện. Sáng nay tới lớp, ai cũng tranh nhau kể lúc ấy mình đang làm dở việc gì.": {
-"f": "anh/ac0ae65e81.mp3",
-"d": 8.31,
-"m": [
-[
-2,
-1.13
-],
-[
-13,
-4.58
 ]
 ]
 },
@@ -14537,20 +13391,6 @@
 ]
 ]
 },
-"Chào em! Chiều qua Nam đang gội đầu, bọt trắng xoá, thì chuông cửa kêu kính coong. Nam quấn khăn chạy ra, xà phòng chảy cả vào mắt.": {
-"f": "anh/aa1a9bf966.mp3",
-"d": 8.56,
-"m": [
-[
-2,
-1.03
-],
-[
-17,
-5.84
-]
-]
-},
 "Trong chuyện này có hai việc. Em nghe câu tiếng Anh, xem việc nào kéo dài, việc nào chỉ loáng một cái.": {
 "f": "anh/6b82d19924.mp3",
 "d": 5.98,
@@ -14714,20 +13554,6 @@
 ]
 ]
 },
-"Chào em! Nhà Hà đón Tom, một bạn ở nước khác, về ở cùng một tuần. Bữa đầu tiên, Tom cầm đũa mà gắp mãi không nổi miếng đậu.": {
-"f": "anh/546756d970.mp3",
-"d": 8.06,
-"m": [
-[
-2,
-1.04
-],
-[
-16,
-5.08
-]
-]
-},
 "Hà khoanh tay chào ông bà, Tom thì chìa tay ra bắt. Mỗi nơi một nếp, chẳng ai sai cả.": {
 "f": "anh/c8e5068891.mp3",
 "d": 5.47,
@@ -14877,20 +13703,6 @@
 [
 12,
 3.48
-]
-]
-},
-"Chào em! Sáng nay trên cửa tủ lạnh nhà Mai có tờ giấy lạ, chữ của bố: Giao kèo trong nhà, đọc kĩ rồi kí. Mai đọc to cho cả nhà nghe.": {
-"f": "anh/c8da1d5102.mp3",
-"d": 8.41,
-"m": [
-[
-2,
-0.99
-],
-[
-25,
-7.02
 ]
 ]
 },
@@ -15054,20 +13866,6 @@
 [
 12,
 3.65
-]
-]
-},
-"Chào em! Mai mở văn phòng thám tử ở góc lớp. Vụ đầu tiên: mấy câu tiếng Anh bị mất động từ, phải lần theo dấu mà tìm cho ra.": {
-"f": "anh/939373556a.mp3",
-"d": 7.96,
-"m": [
-[
-2,
-1.17
-],
-[
-11,
-3.39
 ]
 ]
 },
@@ -15272,20 +14070,6 @@
 ]
 ]
 },
-"Chào em! Minh khoét thùng các tông thành cái ti vi, chui đầu vào rồi hắng giọng: đài lớp mình xin chào! Cả lớp kéo ghế ngồi xem.": {
-"f": "anh/3ce37b9252.mp3",
-"d": 7.96,
-"m": [
-[
-2,
-1.19
-],
-[
-22,
-6.72
-]
-]
-},
 "Ti vi thùng giấy của Minh cũng có số kênh, có giờ chiếu đàng hoàng. Xem hài trước nhé.": {
 "f": "anh/5cf7f56aec.mp3",
 "d": 4.88,
@@ -15455,20 +14239,6 @@
 ]
 ]
 },
-"Chào em! Tối thứ Bảy, nhà Nam năm người mà chỉ có một cái điều khiển ti vi. Ai cũng giành phần nói, ồn như cái chợ.": {
-"f": "anh/76df4826b7.mp3",
-"d": 7.44,
-"m": [
-[
-2,
-1.13
-],
-[
-18,
-5.09
-]
-]
-},
 "Nam nói liền hai câu. Hai câu này mở đầu y như nhau, em nghe xem khúc giữa đổi chữ nào.": {
 "f": "anh/3c06c990a9.mp3",
 "d": 5.24,
@@ -15632,20 +14402,6 @@
 [
 12,
 3.53
-]
-]
-},
-"Chào em! Lớp Mai dán giấy mời xem cuộc thi tài năng. Nam sợ rơi nên dán hai lớp keo chồng lên nhau, dính luôn cả tay vào tường.": {
-"f": "anh/97ed8df7e3.mp3",
-"d": 7.69,
-"m": [
-[
-2,
-1.12
-],
-[
-12,
-3.85
 ]
 ]
 },
@@ -15830,20 +14586,6 @@
 ]
 ]
 },
-"Chào em! Nam dán đầu giường một tờ giấy to: từ mai sống khoẻ, năm giờ dậy chạy bộ! Năm giờ sáng chuông reo, Nam tắt cái tách, ngủ tiếp.": {
-"f": "anh/9377cead63.mp3",
-"d": 9.01,
-"m": [
-[
-2,
-1.03
-],
-[
-19,
-5.88
-]
-]
-},
 "Sáu giờ, chị lôi Nam dậy. Hai chị em chạy một vòng rồi về ăn sáng.": {
 "f": "anh/0e58b37695.mp3",
 "d": 4.35,
@@ -16015,24 +14757,6 @@
 [
 16,
 4.56
-]
-]
-},
-"Chào em! Minh được tặng hộp xe lắp ráp, đổ hết ra bàn, lắp vèo cái xong. Đẩy một phát, bốn bánh văng bốn hướng. Còn nắm ốc bỏ quên trong hộp!": {
-"f": "anh/245df51290.mp3",
-"d": 8.96,
-"m": [
-[
-2,
-1.09
-],
-[
-17,
-5.24
-],
-[
-25,
-7.66
 ]
 ]
 },
@@ -16211,20 +14935,6 @@
 ]
 ]
 },
-"Chào em! Tối thứ Sáu, Lan căng khăn trải giường lên tường làm màn ảnh, bắp rang để đầy một chậu. Rạp nhà Lan, vé vào cửa là một nụ cười.": {
-"f": "anh/ddefeb981c.mp3",
-"d": 8.14,
-"m": [
-[
-2,
-1.07
-],
-[
-21,
-5.63
-]
-]
-},
 "Lan dán tờ giấy ngoài cửa, ghi rõ ai làm phim, ai đóng.": {
 "f": "anh/f255de513c.mp3",
 "d": 3.59,
@@ -16386,20 +15096,6 @@
 [
 18,
 5.58
-]
-]
-},
-"Chào em! Phim chán ơi là chán, vậy mà Nam ngồi tới tận dòng chữ cuối cùng. Hỏi vì sao, Nam bảo: vì bắp rang còn đầy!": {
-"f": "anh/2a5aebddfd.mp3",
-"d": 7.2,
-"m": [
-[
-2,
-1.07
-],
-[
-17,
-5.05
 ]
 ]
 },
@@ -16586,24 +15282,6 @@
 ]
 ]
 },
-"Chào em! Mai viết lời bình phim cho báo tường. Cô dặn: có khen có chê mới công bằng. Mai khen xong một câu, cắn bút: giờ quay sang chê kiểu gì cho lịch sự?": {
-"f": "anh/d1b6e1e590.mp3",
-"d": 10.26,
-"m": [
-[
-2,
-1.1
-],
-[
-10,
-3.43
-],
-[
-19,
-6.25
-]
-]
-},
 "Mai thử hai cách. Em nghe xem chữ nối đứng ở đâu, và xung quanh nó có dấu gì.": {
 "f": "anh/bc13f3e0c6.mp3",
 "d": 5.04,
@@ -16768,20 +15446,6 @@
 ]
 ]
 },
-"Chào em! Hà quay quả địa cầu thật mạnh, nhắm mắt, chỉ bừa một ngón tay. Trúng đâu, cả nhóm đi du lịch bằng miệng tới đó!": {
-"f": "anh/4e06051789.mp3",
-"d": 7.8,
-"m": [
-[
-2,
-0.98
-],
-[
-16,
-5.07
-]
-]
-},
 "Lần đầu trúng nước Anh. Nhìn đâu cũng thấy thứ đã mấy trăm tuổi.": {
 "f": "anh/ee4271e815.mp3",
 "d": 3.4,
@@ -16939,20 +15603,6 @@
 [
 21,
 5.96
-]
-]
-},
-"Chào em! Ở công viên, Nam ngồi một đầu bập bênh, bé Na ngồi đầu kia. Nam xuống thì Na lên tít, cười như nắc nẻ, đòi đổi đầu.": {
-"f": "anh/c131a143af.mp3",
-"d": 8.14,
-"m": [
-[
-2,
-1.07
-],
-[
-16,
-4.73
 ]
 ]
 },
@@ -17145,24 +15795,6 @@
 ]
 ]
 },
-"Chào em! Sinh nhật Lan, Mai với Nam mua chung một con gấu. Nam bọc giấy đỏ, Mai chê, bóc ra bọc giấy xanh. Con gấu bên trong thì vẫn thế.": {
-"f": "anh/87f2da7e07.mp3",
-"d": 8.28,
-"m": [
-[
-2,
-0.99
-],
-[
-13,
-3.8
-],
-[
-24,
-6.84
-]
-]
-},
 "Câu chữ cũng gói được hai kiểu. Em nghe xem hai câu này gói cùng một món quà gì.": {
 "f": "anh/908afdae5a.mp3",
 "d": 4.45,
@@ -17318,24 +15950,6 @@
 [
 16,
 4.88
-]
-]
-},
-"Chào em! Sân trường hôm nay chật kín bàn ghế. Bàn nào cũng réo: vào câu lạc bộ mình đi! Nam đứng giữa, tay cầm sáu tờ giấy mời.": {
-"f": "anh/7e8662c826.mp3",
-"d": 8.6,
-"m": [
-[
-2,
-1.04
-],
-[
-10,
-3.22
-],
-[
-20,
-6.22
 ]
 ]
 },
@@ -17502,24 +16116,6 @@
 [
 10,
 2.54
-]
-]
-},
-"Chào em! Sáng nay Nam kiểm tra. Mở hộp bút ra, thấy ba mẩu giấy vàng chị nhét từ tối qua. Mẩu nào cũng có một chữ dài ngoằng ở giữa.": {
-"f": "anh/9d93d5c857.mp3",
-"d": 7.75,
-"m": [
-[
-2,
-0.99
-],
-[
-7,
-2.6
-],
-[
-21,
-5.88
 ]
 ]
 },
@@ -17708,20 +16304,6 @@
 ]
 ]
 },
-"Chào em! Sáu giờ sáng, lớp Mai ra bãi biển nhặt rác. Mai vừa cúi xuống đã thấy một chú rùa con, cổ mắc vào cái vòng ni lông.": {
-"f": "anh/94100c5343.mp3",
-"d": 8.12,
-"m": [
-[
-2,
-1.01
-],
-[
-12,
-4.41
-]
-]
-},
 "Về trường, lớp trồng thêm một hàng cây và hẹn nhau từ mai đi xe đạp.": {
 "f": "anh/d454ce4d5f.mp3",
 "d": 3.64,
@@ -17832,24 +16414,6 @@
 [
 14,
 3.74
-]
-]
-},
-"Chào em! Minh nấu mì gói lần đầu. Minh đổ gia vị, bỏ mì, rồi mới nhớ ra là chưa đổ nước. Nồi kêu xèo xèo, khói bay mù bếp!": {
-"f": "anh/eb0250b7b5.mp3",
-"d": 8.56,
-"m": [
-[
-2,
-1.11
-],
-[
-8,
-2.75
-],
-[
-22,
-6.41
 ]
 ]
 },
@@ -18032,20 +16596,6 @@
 ]
 ]
 },
-"Chào em! Ngã tư đèn đỏ. Mẹ chống chân đợi, Na ngồi sau nhìn chằm chằm cái đèn, tay nắm chặt áo mẹ, miệng đếm ba, hai, một...": {
-"f": "anh/dd16d1becb.mp3",
-"d": 8.15,
-"m": [
-[
-2,
-1.01
-],
-[
-6,
-2.35
-]
-]
-},
 "Na nghe mẹ dặn hai câu. Một câu nói lúc đèn còn đỏ, một câu nói lúc đèn vừa xanh.": {
 "f": "anh/1c9f649a1e.mp3",
 "d": 5.13,
@@ -18217,20 +16767,6 @@
 ]
 ]
 },
-"Chào em! Lớp Mai gọi có hình cho một lớp bên Nhật. Mai vừa há miệng định chào thì mạng đơ, cả hai lớp ngắm cái miệng ấy suốt một phút!": {
-"f": "anh/70b89561ba.mp3",
-"d": 7.53,
-"m": [
-[
-2,
-1.15
-],
-[
-12,
-3.53
-]
-]
-},
 "Trước giờ gọi, cô dặn mang đủ đồ nghề. Có bạn quên cắm sạc, máy còn đúng một phần trăm.": {
 "f": "anh/db6ed93fb9.mp3",
 "d": 5.64,
@@ -18379,24 +16915,6 @@
 [
 14,
 3.81
-]
-]
-},
-"Chào em! Bà ngoại Mai bán bánh rán. Có chú khách Tây ăn một miếng, mắt sáng lên, nói một tràng. Bà quay sang Mai cầu cứu.": {
-"f": "anh/a28657afb3.mp3",
-"d": 8.02,
-"m": [
-[
-2,
-1.06
-],
-[
-8,
-2.85
-],
-[
-21,
-6.75
 ]
 ]
 },
@@ -18600,24 +17118,6 @@
 [
 19,
 4.95
-]
-]
-},
-"Chào em! Bố chở Nam về nhà bà thì gặp biển cấm đường. Bố bẻ lái sang lối bờ đê. Nam níu áo bố: lạc mất thôi bố ơi!": {
-"f": "anh/353700ec0b.mp3",
-"d": 7.35,
-"m": [
-[
-2,
-1.1
-],
-[
-13,
-3.58
-],
-[
-20,
-5.42
 ]
 ]
 },
@@ -18923,20 +17423,6 @@
 ]
 ]
 },
-"Chào em! Ngày hội khoa học, Nam khoe rô bốt lau bàn làm từ hộp sữa. Bấm nút một cái, nó lau sạch bàn, lau luôn cả cốc trà của thầy!": {
-"f": "anh/5178614d32.mp3",
-"d": 8.86,
-"m": [
-[
-2,
-1.13
-],
-[
-16,
-4.88
-]
-]
-},
 "Thầy vẩy vẩy tay áo ướt rồi cười: ai làm ra đồ mới mà chẳng hỏng vài lần.": {
 "f": "anh/97d31c7539.mp3",
 "d": 4.09,
@@ -19099,24 +17585,6 @@
 [
 15,
 4.28
-]
-]
-},
-"Chào em! Lớp chơi truyền tin. Cô thì thầm vào tai bạn đầu hàng: Nam đói. Mỗi bạn truyền một lần, tới cuối hàng Lan đứng lên hô: Nam bán chổi!": {
-"f": "anh/3d6c792c6e.mp3",
-"d": 8.75,
-"m": [
-[
-2,
-1.04
-],
-[
-6,
-2.44
-],
-[
-16,
-4.88
 ]
 ]
 },
@@ -19323,24 +17791,6 @@
 ]
 ]
 },
-"Chào em! Tối thứ Sáu, Nam nhắn: mai tớ sang nhà cậu. Máy Minh hết pin, thứ Bảy mới đọc được. Thế là Minh ngồi đợi Nam cả ngày Chủ nhật!": {
-"f": "anh/b7ff3e05ca.mp3",
-"d": 8.66,
-"m": [
-[
-2,
-1.0
-],
-[
-12,
-3.12
-],
-[
-21,
-6.96
-]
-]
-},
 "Lời thì đúng, nhưng ngày đã trôi. Vậy kể lại vào hôm khác thì phải đổi cả giờ, cả chỗ. Em nghe xem có gì thay đổi.": {
 "f": "anh/c2b8ced04c.mp3",
 "d": 7.82,
@@ -19535,20 +17985,6 @@
 ]
 ]
 },
-"Chào em! Tối nay cả nhóm lên sân thượng nhà Hà ngắm trăng. Nam ghé mắt vào ống kính rồi hét toáng: có quái vật tám chân trên mặt trăng!": {
-"f": "anh/58f1e30306.mp3",
-"d": 7.63,
-"m": [
-[
-2,
-1.13
-],
-[
-13,
-3.81
-]
-]
-},
 "Cả nhóm xô nhau lại xem. Ôi, con gì mà to thế, lại còn ngoe nguẩy chân nữa.": {
 "f": "anh/5636a4dcbc.mp3",
 "d": 5.07,
@@ -19715,24 +18151,6 @@
 [
 16,
 4.04
-]
-]
-},
-"Chào em! Bố gọi về, mẹ đang gội đầu, xà phòng đầy tai. Nam nghe máy hộ. Mẹ gọi với ra: bố hỏi gì đấy con?": {
-"f": "anh/86c3cd6f41.mp3",
-"d": 7.49,
-"m": [
-[
-2,
-1.03
-],
-[
-13,
-4.39
-],
-[
-17,
-5.63
 ]
 ]
 },
@@ -19946,24 +18364,6 @@
 "f": "anh/9fba70e9b2.mp3",
 "d": 4.33,
 "m": []
-},
-"Chào em! Loa phường kêu rè rè, đọc một tràng. Bà đang rửa bát, chạy ra thì loa đã im. Nam lo quá, bà cười: cứ đứng đấy, loa đọc hai lần cơ mà!": {
-"f": "anh/15e48eab55.mp3",
-"d": 9.71,
-"m": [
-[
-2,
-1.01
-],
-[
-10,
-2.53
-],
-[
-20,
-6.39
-]
-]
 },
 "Bài nghe ở trường cũng đọc hai lần như thế. Em nghe thử một đoạn nhé, chưa cần hiểu hết đâu.": {
 "f": "anh/06039eb317.mp3",
@@ -20201,24 +18601,6 @@
 [
 17,
 4.8
-]
-]
-},
-"Chào em! Nam nghe chị gái khoe qua điện thoại: dễ thương lắm, mắt to, mà hay cắn giày. Nam giật mình: chị có bạn trai à? Đâu, chị khoe con cún!": {
-"f": "anh/a14ae4c535.mp3",
-"d": 9.82,
-"m": [
-[
-2,
-0.98
-],
-[
-19,
-5.84
-],
-[
-27,
-8.53
 ]
 ]
 },
@@ -20468,24 +18850,6 @@
 ]
 ]
 },
-"Chào em! Nam gọi điện đặt bánh sinh nhật, dặn cắm [thirteen] cây nến. Bánh tới, trên mặt cắm đủ ba mươi cây! Mẹ hỏi: con ba mươi tuổi từ hôm nào đấy?": {
-"f": "anh/b73fc20ebe.mp3",
-"d": 9.74,
-"m": [
-[
-2,
-1.25
-],
-[
-14,
-4.84
-],
-[
-23,
-7.25
-]
-]
-},
 "Tại hai con số này nghe na ná nhau. Em nghe kĩ nhé, chúng khác nhau ở đâu?": {
 "f": "anh/ac4e729a77.mp3",
 "d": 4.61,
@@ -20703,20 +19067,6 @@
 ]
 ]
 },
-"Chào em! Thầy người Anh hỏi tên, Minh đánh vần rất to: em, i, en, hát. Thầy ghi ba chữ [Men], rồi ngồi im đợi Minh hát!": {
-"f": "anh/c7e536ba83.mp3",
-"d": 8.84,
-"m": [
-[
-2,
-1.06
-],
-[
-16,
-5.54
-]
-]
-},
 "Vậy người Anh nghe tiếng i thì viết ra chữ nào?": {
 "f": "anh/034dd40900.mp3",
 "d": 2.28,
@@ -20888,28 +19238,6 @@
 [
 16,
 5.0
-]
-]
-},
-"Chào em! Bể bơi dán tấm biển [No running]. Nam dịch: không có ai chạy cả. Thế là Nam chạy cho có người! Oạch một cái, ướt cả quần áo.": {
-"f": "anh/426c19fa54.mp3",
-"d": 8.84,
-"m": [
-[
-2,
-1.05
-],
-[
-9,
-3.01
-],
-[
-16,
-5.41
-],
-[
-23,
-7.19
 ]
 ]
 },
@@ -21110,24 +19438,6 @@
 ]
 ]
 },
-"Chào em! Mẹ để tờ giấy trên bàn: [The fish is for the cat]. Nam đọc mỗi chữ [fish], mừng quá, ăn sạch đĩa cá. Con mèo ngồi nhìn Nam, không nói gì.": {
-"f": "anh/d5eec1c90a.mp3",
-"d": 9.93,
-"m": [
-[
-2,
-1.13
-],
-[
-14,
-4.44
-],
-[
-25,
-7.88
-]
-]
-},
 "Đọc tin nhắn mà bỏ sót một chữ là khổ con mèo ngay. Em đọc tờ giấy này xem ai viết, viết cho ai.": {
 "f": "anh/980f679db4.mp3",
 "d": 5.99,
@@ -21314,24 +19624,6 @@
 [
 13,
 3.77
-]
-]
-},
-"Chào em! Bà đưa Minh tấm ảnh cả trường, bảo: chỉ bạn Hà cho bà xem. Minh dò từng mặt, tới mặt thứ hai trăm thì hoa cả mắt. Bà hỏi: Hà hay cài nơ đỏ cơ mà?": {
-"f": "anh/b5bc06f0ff.mp3",
-"d": 9.58,
-"m": [
-[
-2,
-1.05
-],
-[
-16,
-4.58
-],
-[
-29,
-7.73
 ]
 ]
 },
@@ -21552,24 +19844,6 @@
 ]
 ]
 },
-"Chào em! Nam xin bố mua điện thoại: [All] các bạn con đều có rồi! Bố hỏi tên từng bạn. Nam đếm đi đếm lại, có đúng hai bạn.": {
-"f": "anh/18f1e52df1.mp3",
-"d": 8.25,
-"m": [
-[
-2,
-1.08
-],
-[
-15,
-4.55
-],
-[
-20,
-6.13
-]
-]
-},
 "Người ra đề cũng hay nói quá như Nam. Em so hai câu này, xem câu in đậm có đúng không.": {
 "f": "anh/f88d3c7ff3.mp3",
 "d": 5.18,
@@ -21762,24 +20036,6 @@
 [
 13,
 4.54
-]
-]
-},
-"Chào em! Bộ xếp hình của em Bi thiếu một mảnh. Bi lấy miếng bánh quy nhét vào, vừa khít! Tranh xong rồi, chỉ có đàn kiến là kéo tới mỗi lúc một đông.": {
-"f": "anh/189f5c7008.mp3",
-"d": 9.51,
-"m": [
-[
-2,
-1.04
-],
-[
-11,
-3.37
-],
-[
-20,
-6.28
 ]
 ]
 },
@@ -22018,28 +20274,6 @@
 ]
 ]
 },
-"Chào em! Nam khoe với thầy: [I am decoration]. Ý Nam là em đang trang trí lớp. Thầy nghe thành: em là đồ trang trí! Thế là thầy treo lên cổ Nam cái đèn lồng.": {
-"f": "anh/1dee77e6fd.mp3",
-"d": 10.33,
-"m": [
-[
-2,
-0.99
-],
-[
-9,
-2.35
-],
-[
-17,
-6.15
-],
-[
-25,
-8.49
-]
-]
-},
 "Ba chữ này cùng một gốc, chỉ khác cái đuôi. Em nhìn xem mỗi chữ đứng ở chỗ nào trong câu.": {
 "f": "anh/c75dbab932.mp3",
 "d": 5.35,
@@ -22248,24 +20482,6 @@
 ]
 ]
 },
-"Chào em! Chuột gặm quyển truyện của Hà, thủng chín lỗ. Hà ngồi đoán từng chữ mà vá. Con chuột này chắc học giỏi, toàn gặm trúng chỗ ngữ pháp!": {
-"f": "anh/9cea38cd7d.mp3",
-"d": 8.83,
-"m": [
-[
-2,
-1.09
-],
-[
-11,
-4.05
-],
-[
-18,
-5.9
-]
-]
-},
 "Bài điền từ trong đề kiểm tra y như thế. Lỗ này là một việc đã biết, [go], nhưng phải mặc áo nào? Em tìm chữ mách mình trong câu nhé.": {
 "f": "anh/47b9932d25.mp3",
 "d": 8.31,
@@ -22446,24 +20662,6 @@
 [
 17,
 5.31
-]
-]
-},
-"Chào em! Trên xe buýt, Nam giẫm phải chân ông khách người Anh, cuống quá nói ngay: [You're welcome]! Nghĩa là: không có chi ạ. Ông khách ôm chân, ngẩn cả người.": {
-"f": "anh/f3bd126670.mp3",
-"d": 9.66,
-"m": [
-[
-2,
-0.97
-],
-[
-19,
-5.1
-],
-[
-25,
-8.05
 ]
 ]
 },
@@ -22660,24 +20858,6 @@
 ]
 ]
 },
-"Chào em! Ở bể bơi, Nam muốn rủ Tom xuống nước, bèn hỏi: [Can you swim]? Tom gật đầu: [Yes, I can]! Rồi Tom ngồi ăn kem tiếp.": {
-"f": "anh/ad274827be.mp3",
-"d": 8.21,
-"m": [
-[
-2,
-1.05
-],
-[
-16,
-4.95
-],
-[
-22,
-6.98
-]
-]
-},
 "Tom có lỗi gì đâu, Nam hỏi gì thì Tom đáp nấy. Em nghe hai câu này, câu nào mới là rủ?": {
 "f": "anh/bde15ccd07.mp3",
 "d": 5.86,
@@ -22848,20 +21028,6 @@
 [
 16,
 5.19
-]
-]
-},
-"Chào em! Bà kể: con chó đuổi con mèo, rồi nó trèo tót lên cây. Nam trố mắt: chó nhà mình biết trèo cây từ bao giờ hả bà?": {
-"f": "anh/590ebdeb9b.mp3",
-"d": 8.39,
-"m": [
-[
-2,
-1.01
-],
-[
-15,
-5.25
 ]
 ]
 },
@@ -23040,24 +21206,6 @@
 [
 18,
 4.55
-]
-]
-},
-"Chào em! Bà bổ sầu riêng, hỏi: đứa nào không ăn thì giơ tay. Nam nghe hụt chữ không, giơ tay nhanh nhất nhà! Thế là Nam ngồi nhìn cả nhà ăn.": {
-"f": "anh/27af793291.mp3",
-"d": 8.7,
-"m": [
-[
-2,
-0.98
-],
-[
-14,
-4.43
-],
-[
-24,
-7.23
 ]
 ]
 },
@@ -23263,20 +21411,6 @@
 ]
 ]
 },
-"Chào em! Nam đọc truyện trinh thám, gặp chữ lạ nào cũng dừng lại tra. Tới lúc biết ai là trộm thì Nam quên mất nhà ai bị mất đồ!": {
-"f": "anh/ecd308d496.mp3",
-"d": 7.67,
-"m": [
-[
-2,
-1.07
-],
-[
-15,
-4.84
-]
-]
-},
 "Gặp chữ lạ đừng dừng vội, nhìn quanh nó đã. Chữ in đậm này em chưa học, nhưng cứ đọc hết câu xem.": {
 "f": "anh/e8542dcdc7.mp3",
 "d": 6.22,
@@ -23454,20 +21588,6 @@
 [
 14,
 4.36
-]
-]
-},
-"Chào em! Nam gửi cho Tom lá thư đúng một câu: chụp ảnh con mèo gửi ngay! Tom hoảng quá, tưởng có kẻ định bắt mèo, đem giấu nó xuống gầm giường.": {
-"f": "anh/44f26f6b42.mp3",
-"d": 9.06,
-"m": [
-[
-2,
-1.05
-],
-[
-17,
-5.0
 ]
 ]
 },
@@ -23689,24 +21809,6 @@
 ]
 ]
 },
-"Chào em! Đề bảo viết về sở thích. Lan viết: tôi thích nấu ăn, tôi rất thích nấu ăn, tôi thích nấu ăn lắm. Con vẹt nhà Lan nghe xong thuộc luôn!": {
-"f": "anh/b686d64bc8.mp3",
-"d": 8.53,
-"m": [
-[
-2,
-1.06
-],
-[
-8,
-2.9
-],
-[
-24,
-6.9
-]
-]
-},
 "Hai bên đều có ba câu. Em đọc thử, xem bên nào cho mình biết nhiều chuyện hơn.": {
 "f": "anh/21074cead1.mp3",
 "d": 4.77,
@@ -23898,20 +22000,6 @@
 [
 26,
 8.14
-]
-]
-},
-"Chào em! Nam xin bố mua điện thoại, viết hẳn một bài: điện thoại tốt, điện thoại xấu, hết. Bố đọc xong hỏi: thế là con muốn mua, hay không muốn mua?": {
-"f": "anh/c32b00dbca.mp3",
-"d": 9.59,
-"m": [
-[
-2,
-1.06
-],
-[
-19,
-6.18
 ]
 ]
 },
@@ -24120,20 +22208,6 @@
 [
 25,
 7.7
-]
-]
-},
-"Chào em! Nhà có cỗ, Nam ngồi ngay cạnh nồi canh, chén liền bốn bát, no căng bụng. Đúng lúc ấy mẹ bưng đĩa gà rán ra!": {
-"f": "anh/2f41a1599d.mp3",
-"d": 7.77,
-"m": [
-[
-2,
-1.09
-],
-[
-18,
-5.95
 ]
 ]
 },
@@ -24364,24 +22438,6 @@
 [
 20,
 6.1
-]
-]
-},
-"Chào em! Sáng nào ra cửa mẹ cũng soát Nam: mũ, áo, cặp, giày. Hôm mẹ bận, Nam tự đi. Tới lớp cúi xuống mới thấy: một chân giày, một chân dép!": {
-"f": "anh/d47d96b77d.mp3",
-"d": 11.05,
-"m": [
-[
-2,
-1.08
-],
-[
-14,
-4.74
-],
-[
-20,
-6.83
 ]
 ]
 },
@@ -24865,6 +22921,2738 @@
 [
 12,
 3.6
+]
+]
+},
+"Chào em! Bài tiếng Anh đầu tiên tên là Em là ai? Phần một, cô dạy từ và âm để tả một người bạn.": {
+"f": "anh/b31bbe47b3.mp3",
+"d": 6.06,
+"m": [
+[
+2,
+1.01
+],
+[
+12,
+3.42
+]
+]
+},
+"Tuần này cô rủ cả lớp đi dã ngoại, mỗi bạn được mời thêm một người. Em sẽ kể gì về bạn ấy để cô gật đầu?": {
+"f": "anh/df9dbef290.mp3",
+"d": 6.5,
+"m": [
+[
+16,
+4.51
+]
+]
+},
+"Ai đi với chữ nào em nhỉ? Bài Em là ai, phần hai: học [I am], [you are], [he is].": {
+"f": "anh/eb565838a7.mp3",
+"d": 5.1,
+"m": [
+[
+7,
+1.83
+]
+]
+},
+"Minh muốn nhắn cho bạn người Anh là mình mệt. Bạn ấy tra từng chữ một, rồi gửi đi đúng hai chữ này.": {
+"f": "anh/aa78ef78f2.mp3",
+"d": 5.56,
+"m": [
+[
+10,
+2.4
+]
+]
+},
+"Mình học nốt bài Em là ai nhé. Phần ba: nói không, và muốn hỏi thì chỉ việc đảo lên.": {
+"f": "anh/26f785db7c.mp3",
+"d": 5.06,
+"m": [
+[
+8,
+2.17
+]
+]
+},
+"Mình chơi đoán bạn nhé. Cô nghĩ tới một bạn trong lớp. Em được hỏi thoải mái, còn cô chỉ đáp có hoặc không.": {
+"f": "anh/394b2ce7a3.mp3",
+"d": 6.17,
+"m": [
+[
+5,
+1.75
+],
+[
+12,
+3.62
+]
+]
+},
+"Chào em nhé! Mình sang bài Nhà em có gì? Phần một: tên các phòng, tên đồ đạc, và cách đọc đuôi [s].": {
+"f": "anh/a3e99359da.mp3",
+"d": 6.79,
+"m": [
+[
+3,
+1.19
+],
+[
+10,
+3.02
+]
+]
+},
+"Hôm nay có bạn người Anh tới chơi nhà. Bạn ấy vào cửa là hỏi: đây là phòng gì? Mình dẫn bạn đi một vòng nhé.": {
+"f": "anh/e04e131543.mp3",
+"d": 5.99,
+"m": [
+[
+9,
+2.22
+],
+[
+19,
+4.73
+]
+]
+},
+"Có một cái hay có nhiều cái? Bài Nhà em có gì, phần hai: [a], [an], và đuôi [s].": {
+"f": "anh/e434ca7b7c.mp3",
+"d": 5.59,
+"m": [
+[
+7,
+2.11
+]
+]
+},
+"Sắp ra khỏi nhà, bạn khách nhờ Nam: lấy giúp mình [a shoe]. Nam chạy đi, mang về đúng một chiếc giày. Có oan không?": {
+"f": "anh/f2c081ecc9.mp3",
+"d": 7.63,
+"m": [
+[
+13,
+4.22
+],
+[
+22,
+6.98
+]
+]
+},
+"Muốn kể trong phòng có những gì thì nhờ hai cụm này. Bài Nhà em có gì, phần ba: [there is] và [there are].": {
+"f": "anh/a56ec97c9f.mp3",
+"d": 6.71,
+"m": [
+[
+12,
+3.08
+]
+]
+},
+"Con mèo nhà Hà trốn đâu mất rồi. Cả nhà chia nhau đi tìm, ai thấy thì gọi to lên cho Hà biết.": {
+"f": "anh/9631c40cf8.mp3",
+"d": 5.49,
+"m": [
+[
+8,
+2.11
+]
+]
+},
+"Hôm nay cô trò mình học bài Ngày nào cũng làm. Phần một: từ và âm về cái cặp và lớp học.": {
+"f": "anh/9418c82071.mp3",
+"d": 5.3,
+"m": [
+[
+11,
+2.68
+]
+]
+},
+"Sáng nay Hà đến lớp mới biết mình quên cặp ở nhà. Em thử kể xem trong cái cặp ấy có những gì nào.": {
+"f": "anh/cf2415b156.mp3",
+"d": 5.31,
+"m": [
+[
+12,
+3.08
+]
+]
+},
+"Em khoẻ không? Bài Ngày nào cũng làm, phần hai: có một vị khách lạ, phải đeo thẻ [s].": {
+"f": "anh/60e35bb9f2.mp3",
+"d": 5.9,
+"m": [
+[
+3,
+1.35
+]
+]
+},
+"Em có để ý không, khách vào trường mình thì bác bảo vệ đưa cho một cái thẻ đeo ở cổ. Còn học sinh thì khỏi.": {
+"f": "anh/52997426de.mp3",
+"d": 5.93,
+"m": [
+[
+21,
+4.92
+]
+]
+},
+"Xếp câu cũng như nối toa tàu em ạ. Bài Ngày nào cũng làm, phần ba: ai làm gì, ở đâu, khi nào.": {
+"f": "anh/2e76356e27.mp3",
+"d": 5.77,
+"m": [
+[
+9,
+2.25
+]
+]
+},
+"Minh nhắn cho bạn người Anh: mình tối nào cũng ở nhà đọc sách. Bạn ấy dịch lần lượt từng chữ một, ra thế này.": {
+"f": "anh/28f68f075d.mp3",
+"d": 6.57,
+"m": [
+[
+14,
+3.88
+]
+]
+},
+"Cô chào em! Bài hôm nay là Không thích, không làm. Phần một: từ mới về sở thích, và âm ơ dài, âm ơ ngắn.": {
+"f": "anh/6087a32e91.mp3",
+"d": 7.01,
+"m": [
+[
+3,
+1.17
+],
+[
+11,
+3.23
+]
+]
+},
+"Tới giờ ra chơi, cả lớp khoe nhau: lúc rảnh mình thích làm gì. Đến lượt em, em khoe chuyện gì nào?": {
+"f": "anh/e0cc8afe35.mp3",
+"d": 6.61,
+"m": [
+[
+14,
+4.47
+]
+]
+},
+"Muốn nói không thì nhờ ai giúp? Bài Không thích, không làm, phần hai: [don't] và [doesn't].": {
+"f": "anh/3e3a409b44.mp3",
+"d": 5.79,
+"m": [
+[
+7,
+2.01
+]
+]
+},
+"Bài trước, khách vào trường phải đeo thẻ. Hôm nay có một khách muốn mượn sân bóng, bác trực bảo: để thẻ ở bàn cho tôi giữ.": {
+"f": "anh/d540ed896a.mp3",
+"d": 6.93,
+"m": [
+[
+8,
+2.89
+]
+]
+},
+"Chào em! Hôm nay học bài Hỏi có hay không. Phần một: từ và âm, cả làng mình đi hội.": {
+"f": "anh/01d8c4917f.mp3",
+"d": 5.27,
+"m": [
+[
+2,
+1.21
+],
+[
+10,
+3.29
+]
+]
+},
+"Nghe tiếng trống chưa? Ngoài kia đang mở hội đấy. Mình dắt nhau đi một vòng, thấy gì thì gọi tên nấy.": {
+"f": "anh/62e4609689.mp3",
+"d": 6.02,
+"m": [
+[
+4,
+1.5
+],
+[
+10,
+3.21
+]
+]
+},
+"Tập hỏi cho mạnh dạn em nhé. Bài Hỏi có hay không, phần hai: [do you], [does she], hỏi mua một cái vé.": {
+"f": "anh/255ff903fe.mp3",
+"d": 6.33,
+"m": [
+[
+7,
+1.91
+]
+]
+},
+"Ở quầy vé hội chợ có một chú người Anh. Minh muốn hỏi chú có vé trẻ em không, bèn nói thế này.": {
+"f": "anh/21d13699b4.mp3",
+"d": 5.57,
+"m": [
+[
+10,
+2.58
+]
+]
+},
+"Nhà Be với nhà Do, nhiều bạn còn lẫn lắm. Bài Hỏi có hay không, phần ba: lúc nào hỏi bằng nhà nào?": {
+"f": "anh/a0e60b5a41.mp3",
+"d": 6.67,
+"m": [
+[
+10,
+3.22
+]
+]
+},
+"Hội chợ có hai cổng, mỗi cổng một người gác. Đi nhầm cổng là bị mời quay lại. Câu hỏi tiếng Anh cũng có hai cổng như thế.": {
+"f": "anh/7ffad6b48d.mp3",
+"d": 7.11,
+"m": [
+[
+10,
+3.04
+],
+[
+18,
+5.2
+]
+]
+},
+"Hôm nay mình sang bài Đang làm gì đấy? Phần một: từ mới về điện nước trong nhà, và cách nhấn từ ba tiếng.": {
+"f": "anh/c258f54d5d.mp3",
+"d": 6.27,
+"m": [
+[
+9,
+2.51
+]
+]
+},
+"Tháng này hoá đơn tiền điện nhà Minh cao gấp đôi. Bố giao cho Minh đi tìm xem thứ gì đang ngốn điện.": {
+"f": "anh/596e9feeb3.mp3",
+"d": 5.17,
+"m": [
+[
+11,
+2.87
+]
+]
+},
+"Việc đang xảy ra ngay lúc này thì nói sao? Bài Đang làm gì đấy, phần hai: [am], [is], [are] với đuôi [ing].": {
+"f": "anh/230670f064.mp3",
+"d": 6.98,
+"m": [
+[
+10,
+2.68
+]
+]
+},
+"Mẹ đang xào rau thì chuông điện thoại reo. Bà gọi hỏi: con đang làm gì đấy? Mẹ một tay cầm chảo, một tay cầm máy.": {
+"f": "anh/ab1022a7f9.mp3",
+"d": 7.14,
+"m": [
+[
+9,
+2.51
+],
+[
+17,
+5.14
+]
+]
+},
+"Đang làm, hay thường làm? Phần ba của bài Đang làm gì đấy giúp em hết lẫn hai thứ này.": {
+"f": "anh/9c6d1d3855.mp3",
+"d": 4.93,
+"m": [
+[
+5,
+0.98
+]
+]
+},
+"Bố Nam là đầu bếp. Thế mà Lan sang chơi, thấy bác đang lúi húi rửa xe. Lan về kể: bố Nam làm nghề rửa xe!": {
+"f": "anh/28ca6b31da.mp3",
+"d": 7.23,
+"m": [
+[
+5,
+1.64
+],
+[
+17,
+4.99
+]
+]
+},
+"Cô chào em! Tên bài hôm nay là Hỏi cho ra chuyện. Phần một: từ mới về làng bản vùng cao, và hai âm đầu dễ lẫn.": {
+"f": "anh/302c8305c2.mp3",
+"d": 7.0,
+"m": [
+[
+3,
+1.08
+],
+[
+12,
+3.25
+]
+]
+},
+"Hè này Lan được lên bản chơi nhà bạn. Xe chạy mãi, hết dốc này sang dốc khác. Em đi cùng Lan nhé.": {
+"f": "anh/aaf444f4d7.mp3",
+"d": 6.16,
+"m": [
+[
+9,
+2.33
+],
+[
+18,
+5.2
+]
+]
+},
+"Muốn hỏi gì cũng cần sáu chữ này. Bài Hỏi cho ra chuyện, phần hai: [what], [where], [when], [who], [why], [how].": {
+"f": "anh/cc34faf1fc.mp3",
+"d": 7.31,
+"m": [
+[
+8,
+2.2
+]
+]
+},
+"Có bác bị mất xe đạp, chạy vào báo chú công an. Chú mở sổ ra. Theo em, chú sẽ hỏi những gì để tìm được xe?": {
+"f": "anh/9223b71e71.mp3",
+"d": 6.8,
+"m": [
+[
+12,
+3.23
+],
+[
+16,
+4.64
+]
+]
+},
+"Đề thi hay có dạng này lắm em. Bài Hỏi cho ra chuyện, phần ba: đặt câu hỏi cho phần gạch chân.": {
+"f": "anh/2e5f1d5bff.mp3",
+"d": 6.06,
+"m": [
+[
+8,
+2.22
+]
+]
+},
+"Bạn Nam ngồi xe buýt, nghe chị ngồi trước nói chuyện điện thoại. Chỉ nghe được câu trả lời, mà Nam đoán ra hết câu hỏi.": {
+"f": "anh/bae1457bf8.mp3",
+"d": 6.79,
+"m": [
+[
+13,
+3.78
+]
+]
+},
+"Chào em! Bài hôm nay là Bao lâu một lần? Trước hết là từ và âm, mình đi mua đồ cùng mẹ.": {
+"f": "anh/ff4562ee97.mp3",
+"d": 5.44,
+"m": [
+[
+2,
+1.07
+],
+[
+10,
+3.14
+]
+]
+},
+"Chiều nay mẹ đưa Hà ít tiền, dặn mua sữa với bánh mì. Hà đứng trước ngõ, chưa biết nên đi chỗ nào mua.": {
+"f": "anh/edcd2ff0e7.mp3",
+"d": 6.35,
+"m": [
+[
+13,
+3.73
+]
+]
+},
+"Luôn luôn, thỉnh thoảng, hay chẳng bao giờ? Bài Bao lâu một lần, phần hai: [always], [sometimes], [never] và [how often].": {
+"f": "anh/7b67081a8f.mp3",
+"d": 6.99,
+"m": [
+[
+8,
+2.74
+]
+]
+},
+"Trên tường lớp có tờ lịch trực nhật tuần này. Cô nhìn một cái là biết ai chăm, ai hay quên. Em thử xem nhé.": {
+"f": "anh/a209477404.mp3",
+"d": 6.27,
+"m": [
+[
+10,
+2.44
+],
+[
+21,
+5.49
+]
+]
+},
+"Hôm nay cô dạy em bài Thích, muốn, biết làm. Phần một: từ mới về lúc rảnh rỗi, và âm u ngắn, âm u dài.": {
+"f": "anh/904ae9d9cd.mp3",
+"d": 7.28,
+"m": [
+[
+10,
+3.31
+]
+]
+},
+"Chiều thứ Bảy, bài tập xong hết rồi, cả nhóm bạn rủ nhau mà mãi chưa biết chơi gì. Em bày giúp các bạn nhé.": {
+"f": "anh/fe192209b5.mp3",
+"d": 6.59,
+"m": [
+[
+19,
+5.49
+]
+]
+},
+"Thích một việc thì nói thế nào? Bài Thích, muốn, biết làm, phần hai: chữ [enjoy], với đuôi [ing].": {
+"f": "anh/7aab12f631.mp3",
+"d": 5.58,
+"m": [
+[
+7,
+1.96
+]
+]
+},
+"Lớp Nam góp một tờ danh sách: ai thích làm gì, ai không thích gì, để cô chia nhóm. Nam viết câu của mình thế này.": {
+"f": "anh/6b35d49dfd.mp3",
+"d": 7.07,
+"m": [
+[
+19,
+5.8
+]
+]
+},
+"Lúc nào cần chữ [to], lúc nào để trống? Bài Thích, muốn, biết làm, phần ba: nói muốn làm gì, biết làm gì.": {
+"f": "anh/1653dc0a93.mp3",
+"d": 6.91,
+"m": [
+[
+9,
+2.88
+]
+]
+},
+"Minh vào quán, gọi to: tôi muốn nước cam! Cô bán hàng vẫn cười, nhưng hơi giật mình. Minh nói sai ngữ pháp à?": {
+"f": "anh/805cbdf67e.mp3",
+"d": 7.04,
+"m": [
+[
+9,
+3.02
+],
+[
+18,
+5.89
+]
+]
+},
+"Chào em! Cô trò mình sang núi mới với bài Đếm được hay không? Phần một: mười từ cho một chuyến đi xa.": {
+"f": "anh/4215ded067.mp3",
+"d": 6.1,
+"m": [
+[
+2,
+1.06
+],
+[
+14,
+3.78
+]
+]
+},
+"Nam lục tủ sách của ông, thấy tấm bản đồ cũ có dấu gạch chéo đỏ. Kho báu chăng? Em đi tìm cùng Nam nhé.": {
+"f": "anh/3a48467a97.mp3",
+"d": 6.5,
+"m": [
+[
+16,
+4.1
+],
+[
+19,
+5.38
+]
+]
+},
+"Giơ mấy ngón tay lên nào em! Bài Đếm được hay không, phần hai: thử đếm xem thứ gì đếm được.": {
+"f": "anh/5d092cd132.mp3",
+"d": 5.71,
+"m": [
+[
+7,
+2.09
+]
+]
+},
+"Cô nhờ hai việc nhé. Việc một, đếm hộ cô mấy tảng đá trên bãi biển. Việc hai, đếm hộ cô nước biển. Em làm việc nào?": {
+"f": "anh/fc934b2fe9.mp3",
+"d": 7.76,
+"m": [
+[
+5,
+1.61
+],
+[
+16,
+4.97
+],
+[
+23,
+6.95
+]
+]
+},
+"Thấy rồi hay chưa thấy? Bài Đếm được hay không, phần ba: nhờ câu hỏi ấy mà chọn [some] hay [any].": {
+"f": "anh/05800d70e4.mp3",
+"d": 5.85,
+"m": [
+[
+5,
+1.7
+]
+]
+},
+"Mai cả lớp đi cắm trại mà tối nay Hà mới xếp ba lô. Mở ra thì thứ có, thứ không. Hà gọi điện hỏi mượn Lan.": {
+"f": "anh/744769028e.mp3",
+"d": 7.19,
+"m": [
+[
+14,
+3.24
+],
+[
+21,
+5.95
+]
+]
+},
+"Bài hôm nay có cái tên là một câu hỏi: Của ai? Phần một: những từ về chuyện đi du lịch, và hai âm dễ lẫn.": {
+"f": "anh/76604ed345.mp3",
+"d": 6.45,
+"m": [
+[
+12,
+3.15
+]
+]
+},
+"Bác đưa thư vừa gõ cửa nhà Lan. Chú của Lan đi chơi nước Anh, gửi về một tấm bìa nhỏ có in hình. Mình xem ké nhé.": {
+"f": "anh/ae9c6214f3.mp3",
+"d": 6.96,
+"m": [
+[
+8,
+2.19
+],
+[
+24,
+6.13
+]
+]
+},
+"Bài Của ai, phần hai, cô dặn em đúng một câu: nhìn người chủ, đừng nhìn đồ vật.": {
+"f": "anh/f5e07c1af9.mp3",
+"d": 4.6,
+"m": []
+},
+"Tan học, trên giá còn ba cái mũ bảo hiểm xanh giống hệt nhau, của Nam, của Hà và của Lan. Cầm nhầm thì đội chật cứng. Làm sao giờ?": {
+"f": "anh/d659430bcb.mp3",
+"d": 8.05,
+"m": [
+[
+21,
+5.74
+],
+[
+27,
+7.28
+]
+]
+},
+"Có những chữ đứng một mình mà vẫn đủ ý. Bài Của ai, phần ba: [mine] là của tớ, [yours] là của cậu.": {
+"f": "anh/cc40eb45af.mp3",
+"d": 6.23,
+"m": [
+[
+10,
+2.44
+]
+]
+},
+"Cuối tuần, bác bảo vệ bày lên bàn mấy món học sinh bỏ quên: cái mũ, tấm bản đồ, quyển sách. Ai mất gì thì ra nhận.": {
+"f": "anh/2f56bce985.mp3",
+"d": 7.61,
+"m": [
+[
+21,
+5.54
+]
+]
+},
+"Cô chào em! Bài hôm nay là To hơn, đẹp hơn. Phần một: những từ về phố xá, và âm i ngắn, âm i dài.": {
+"f": "anh/5e1ef06142.mp3",
+"d": 6.85,
+"m": [
+[
+3,
+1.11
+],
+[
+11,
+3.17
+]
+]
+},
+"Nhà Minh vừa dọn tới khu phố mới, chưa thuộc đường. Chiều nay em với Minh dắt xe đi một vòng, xem quanh đây có gì.": {
+"f": "anh/c965ee30e8.mp3",
+"d": 6.25,
+"m": [
+[
+11,
+3.31
+]
+]
+},
+"Chữ ngắn thì mọc đuôi, chữ dài thì mượn [more]. Đó là phần hai của bài To hơn, đẹp hơn.": {
+"f": "anh/a77d8c2724.mp3",
+"d": 6.79,
+"m": [
+[
+10,
+3.21
+]
+]
+},
+"Đầu ngõ có hai quán trà sát vách, hai bà chủ ngày nào cũng giành khách. Sáng nay bà quán bên trái treo tấm biển mới.": {
+"f": "anh/dc827a6465.mp3",
+"d": 6.55,
+"m": [
+[
+16,
+4.44
+]
+]
+},
+"Chào em! Hôm nay học bài Nhất lớp. Phần một: từ và âm, trong một buổi xem người máy.": {
+"f": "anh/f5b823c226.mp3",
+"d": 5.17,
+"m": [
+[
+2,
+1.01
+],
+[
+8,
+2.55
+]
+]
+},
+"Mai có hai tấm vé vào xem người máy, một tấm phần em. Mình vào thôi, nghe nói có anh còn biết pha trà.": {
+"f": "anh/e8a63754fe.mp3",
+"d": 6.68,
+"m": [
+[
+13,
+3.94
+]
+]
+},
+"Đã nhất thì phải có chữ [the]. Bài Nhất lớp, phần hai, mình học đúng điều ấy.": {
+"f": "anh/ca98802d98.mp3",
+"d": 4.74,
+"m": [
+[
+7,
+2.08
+]
+]
+},
+"Lớp Hà đang làm một quyển sổ kỉ lục. Ai cũng muốn có tên trong sổ, kể cả bạn chuyên ngủ gật giờ ra chơi.": {
+"f": "anh/19ac16b2aa.mp3",
+"d": 6.04,
+"m": [
+[
+9,
+2.4
+]
+]
+},
+"Hơn hay nhất, em còn phân vân không? Bài Nhất lớp, phần ba: cứ đếm người đã rồi hãy chọn.": {
+"f": "anh/7447ba3d05.mp3",
+"d": 5.88,
+"m": [
+[
+8,
+2.66
+]
+]
+},
+"Giờ ra chơi có giải vật tay. Tám bạn vào thi, cái bàn kêu cọt kẹt, cả lớp hò hét như sân vận động.": {
+"f": "anh/b2e31bc623.mp3",
+"d": 6.29,
+"m": [
+[
+7,
+1.92
+]
+]
+},
+"Em có hay vào bếp không? Bài Nhiều hay ít, phần một: từ và âm trong bếp nhà Minh.": {
+"f": "anh/b4c00dfadf.mp3",
+"d": 5.08,
+"m": [
+[
+6,
+1.64
+]
+]
+},
+"Mẹ đi vắng, Minh xung phong nấu bữa tối. Cả nhà hồi hộp lắm, nhất là cái chảo. Em vào bếp phụ một tay nhé.": {
+"f": "anh/9b540c1935.mp3",
+"d": 6.67,
+"m": [
+[
+9,
+2.95
+],
+[
+18,
+5.37
+]
+]
+},
+"Phần hai của bài Nhiều hay ít có hai chữ dễ lẫn em ạ: lúc nào dùng [many], lúc nào dùng [much]?": {
+"f": "anh/855cd461ea.mp3",
+"d": 5.59,
+"m": []
+},
+"Bà đau lưng, nhờ Lan đi chợ hộ. Lan xách làn chạy vèo ra ngõ, tới nơi mới sực nhớ: quên hỏi mua bao nhiêu!": {
+"f": "anh/80aef9d7d7.mp3",
+"d": 7.06,
+"m": [
+[
+8,
+2.7
+]
+]
+},
+"Mình học nốt bài Nhiều hay ít em nhé. Phần ba: [a few] thì đếm, [a little] thì đong.": {
+"f": "anh/9e89f96b8b.mp3",
+"d": 5.24,
+"m": [
+[
+9,
+2.29
+]
+]
+},
+"Chiều Chủ nhật, Nam mở tủ lạnh ra: trống hoác, gió thổi qua được. Mẹ thì tối mới về. Có gì ăn không nhỉ?": {
+"f": "anh/29514d01fb.mp3",
+"d": 7.06,
+"m": [
+[
+14,
+4.47
+],
+[
+19,
+6.05
+]
+]
+},
+"Chào em! Tên bài hôm nay là Ở đâu, lúc nào? Phần một: từ và âm cho ngày đầu ở trường mới.": {
+"f": "anh/47bf66c330.mp3",
+"d": 5.78,
+"m": [
+[
+2,
+1.02
+],
+[
+11,
+3.39
+]
+]
+},
+"Nam vừa chuyển sang trường mới, đứng ngẩn ra giữa sân, chẳng biết lối nào vào lớp. Mai chạy lại, dắt đi một vòng.": {
+"f": "anh/cd6ec88d30.mp3",
+"d": 7.22,
+"m": [
+[
+17,
+5.35
+]
+]
+},
+"Muốn chỉ chỗ cho đúng thì học phần này em nhé. Bài Ở đâu, lúc nào, phần hai: chọn [at], [on] hay [in]?": {
+"f": "anh/edddad4536.mp3",
+"d": 6.63,
+"m": [
+[
+11,
+2.74
+]
+]
+},
+"Cô khách người Anh tới thăm trường, bế theo con mèo. Loáng một cái, mèo biến mất! Mình đi tìm giúp cô nhé.": {
+"f": "anh/3888ceff14.mp3",
+"d": 6.28,
+"m": [
+[
+11,
+3.26
+],
+[
+17,
+5.08
+]
+]
+},
+"Nói tháng, nói ngày, nói giờ, mỗi thứ đi với một chữ riêng. Đó là phần ba của bài Ở đâu, lúc nào.": {
+"f": "anh/a6422df0e0.mp3",
+"d": 6.38,
+"m": [
+[
+13,
+4.39
+]
+]
+},
+"Hà với Lan có hai vé xem phim. Trên vé ghi đủ giờ, ngày, tháng. Hà định đọc cho bà nghe mà cứ ấp úng.": {
+"f": "anh/6855f04340.mp3",
+"d": 6.72,
+"m": [
+[
+8,
+2.18
+],
+[
+15,
+4.01
+]
+]
+},
+"Hôm nay cô trò mình học bài Giống và khác. Phần một: từ mới về nhạc, tranh, múa rối, và một âm phải rung cổ.": {
+"f": "anh/230d2865da.mp3",
+"d": 7.06,
+"m": [
+[
+10,
+2.48
+]
+]
+},
+"Nhà văn hoá mở cửa tự do cả ngày. Lan rủ bà đi, bà bảo xem một tí rồi về. Em cá xem bà ở lại tới mấy giờ?": {
+"f": "anh/294e4a161d.mp3",
+"d": 7.32,
+"m": [
+[
+9,
+2.35
+],
+[
+20,
+5.58
+]
+]
+},
+"Chẳng ai hơn ai thì nói thế nào nhỉ? Bài Giống và khác, phần hai: so sánh ngang nhau với [as tall as].": {
+"f": "anh/5ba0ec275a.mp3",
+"d": 5.9,
+"m": [
+[
+9,
+2.28
+]
+]
+},
+"Khung cửa nhà Nam chi chít vạch bút chì. Cứ tới sinh nhật là hai anh em họ, Nam với Minh, đứng vào đo xem ai cao hơn.": {
+"f": "anh/05f069892f.mp3",
+"d": 6.91,
+"m": [
+[
+9,
+2.43
+]
+]
+},
+"Bài Giống và khác, phần ba, có hai chữ trái ngược nhau: [like] là giống, [different from] là khác.": {
+"f": "anh/f48e33f565.mp3",
+"d": 5.79,
+"m": []
+},
+"Đầu tuần này lớp loạn cả lên. Mai với Lan là chị em sinh đôi, giống nhau như hai giọt nước, cô điểm danh cũng nhầm.": {
+"f": "anh/435f6057ea.mp3",
+"d": 6.62,
+"m": [
+[
+7,
+1.95
+]
+]
+},
+"Chào em! Hôm nay học bài [A], [an], [the] hay để trống? Phần một: mười từ về phong tục, và hai âm cuối dễ lẫn.": {
+"f": "anh/4e548aebdf.mp3",
+"d": 7.84,
+"m": [
+[
+2,
+1.0
+],
+[
+12,
+4.55
+]
+]
+},
+"Giáp Tết, Hà rủ em về quê. Xe vừa đỗ đầu làng đã nghe trống tùng tùng ngoài sân đình. Chạy ra xem đi!": {
+"f": "anh/7d8337cddd.mp3",
+"d": 6.61,
+"m": [
+[
+7,
+2.62
+],
+[
+20,
+5.77
+]
+]
+},
+"Gặp lần đầu khác, gặp lại khác. Bài [A], [an], [the] hay để trống, phần hai: lúc nào [a], lúc nào [the]?": {
+"f": "anh/fbc9068c43.mp3",
+"d": 5.39,
+"m": [
+[
+7,
+1.29
+]
+]
+},
+"Nam đi học về, chưa kịp cởi cặp đã la lên: có chuyện này hay lắm! Mình ngồi xuống nghe Nam kể nhé.": {
+"f": "anh/3aa80bff26.mp3",
+"d": 5.84,
+"m": [
+[
+16,
+4.46
+]
+]
+},
+"Có những chữ chẳng cần gì đứng trước, cô gọi là chữ đi chân đất. Bài [A], [an], [the] hay để trống, phần ba.": {
+"f": "anh/34d6918520.mp3",
+"d": 6.85,
+"m": [
+[
+15,
+3.74
+]
+]
+},
+"Nam viết thư cho bạn Tom ở London. Viết xong khoe Lan, Lan phì cười: chữ [the] rải khắp thư như vừng rắc bánh!": {
+"f": "anh/b0ea3d09e7.mp3",
+"d": 6.74,
+"m": [
+[
+8,
+2.52
+]
+]
+},
+"Chào em! Bài hôm nay là Chạy nhanh hơn. Phần một: từ mới về đồng ruộng, và mấy cái đuôi đọc thật nhẹ.": {
+"f": "anh/3ff11ce2b1.mp3",
+"d": 6.73,
+"m": [
+[
+2,
+1.18
+],
+[
+9,
+3.26
+]
+]
+},
+"Nghỉ hè, Minh về quê ngoại đúng mùa gặt. Mũ thì gió thổi bay từ lúc còn trên sông rồi. Mình theo Minh nhé.": {
+"f": "anh/35d4c0d670.mp3",
+"d": 6.5,
+"m": [
+[
+9,
+3.07
+],
+[
+20,
+5.7
+]
+]
+},
+"Bài Chạy nhanh hơn, phần hai, có một luật gọn lắm em: tả người thì chữ để nguyên, tả việc làm thì chữ mọc đuôi.": {
+"f": "anh/56038e1327.mp3",
+"d": 7.12,
+"m": []
+},
+"Quê Minh có chuyến xe của bác Ba, nổi tiếng cả vùng. Không phải vì đẹp, mà vì có con vịt đi bộ vượt qua nó.": {
+"f": "anh/4faf53e91c.mp3",
+"d": 6.82,
+"m": [
+[
+12,
+3.52
+]
+]
+},
+"Phần cuối của bài Chạy nhanh hơn rồi em. Mình nói chuyện ai làm nhanh hơn, chậm hơn, giỏi hơn.": {
+"f": "anh/406472baa6.mp3",
+"d": 6.65,
+"m": [
+[
+9,
+2.44
+]
+]
+},
+"Hội làng có thi cấy lúa. Hai xóm xắn quần tới gối, bùn văng tung toé, bác trưởng làng gõ trống liên hồi.": {
+"f": "anh/0d6f0254e6.mp3",
+"d": 6.39,
+"m": [
+[
+6,
+1.78
+]
+]
+},
+"Cô chào em! Bài hôm nay có tên là Hôm qua. Phần một: mười từ về thể thao, và hai âm khác nhau ở độ há miệng.": {
+"f": "anh/c1991575aa.mp3",
+"d": 7.04,
+"m": [
+[
+3,
+1.32
+],
+[
+11,
+3.3
+]
+]
+},
+"Tuần này trường mở ngày hội thể thao. Đội lớp Hà thiếu đúng một người, mà Hà thì đang nhìn em chằm chằm kìa.": {
+"f": "anh/915c2b65be.mp3",
+"d": 5.87,
+"m": [
+[
+8,
+2.32
+]
+]
+},
+"Nhà Be cũng có áo cũ đấy em. Bài Hôm qua, phần hai: hai chiếc áo cũ ấy là [was] và [were].": {
+"f": "anh/11f1e0564c.mp3",
+"d": 5.61,
+"m": [
+[
+8,
+2.21
+]
+]
+},
+"Chiều qua lớp Hà đá trận cuối, thắng sát nút. Sáng nay ai cũng khoe mình có mặt ở sân. Có thật không nhỉ?": {
+"f": "anh/fb9e86af81.mp3",
+"d": 6.29,
+"m": [
+[
+10,
+3.17
+],
+[
+20,
+5.53
+]
+]
+},
+"Việc đã qua thì động từ cũng thay áo. Bài Hôm qua, phần ba: [played], [went] và nhiều chữ nữa.": {
+"f": "anh/226646fa62.mp3",
+"d": 6.08,
+"m": [
+[
+9,
+2.31
+]
+]
+},
+"Trời mưa, Hà với bà giở cuốn ảnh cũ ra xem. Có tấm bà hồi trẻ cầm vợt đứng giữa sân, trông oai ơi là oai!": {
+"f": "anh/edb0bd16ec.mp3",
+"d": 6.81,
+"m": [
+[
+11,
+3.42
+]
+]
+},
+"Chào em! Bài hôm nay là Nên và phải. Phần một: những từ để kể chuyện đón năm mới, và hai âm dễ lẫn.": {
+"f": "anh/29a5aaa890.mp3",
+"d": 6.74,
+"m": [
+[
+2,
+1.0
+],
+[
+9,
+2.9
+]
+]
+},
+"Còn ba ngày nữa là Tết. Tờ giấy ghi việc của mẹ Mai dài chấm đầu gối. Mai chia cho em một nửa đấy, có dám nhận không?": {
+"f": "anh/0dfe9eb8db.mp3",
+"d": 7.09,
+"m": [
+[
+6,
+1.69
+],
+[
+17,
+4.44
+]
+]
+},
+"Muốn khuyên bạn một câu thì nói sao? Bài Nên và phải, phần hai: chữ [should], như bàn tay đặt lên vai.": {
+"f": "anh/d6fe0a1f8c.mp3",
+"d": 5.86,
+"m": [
+[
+8,
+2.13
+]
+]
+},
+"Sáng mùng Một, khách sắp tới mà Nam còn mặc cái áo rách, vừa đi vừa ngáp. Bà nhìn mà toát mồ hôi.": {
+"f": "anh/f9c79d3cc0.mp3",
+"d": 5.89,
+"m": [
+[
+17,
+4.71
+]
+]
+},
+"Hôm nay học nốt bài Nên và phải. Phần ba là chữ [must], nghiêm như một tấm biển đỏ.": {
+"f": "anh/d717729c6c.mp3",
+"d": 4.84,
+"m": [
+[
+8,
+2.22
+]
+]
+},
+"Lớp Lan đi thăm viện bảo tàng. Vừa qua cửa đã gặp một dãy biển đỏ, thêm chú gác cửa mặt nghiêm như tượng đá.": {
+"f": "anh/7d155519fe.mp3",
+"d": 6.47,
+"m": [
+[
+7,
+2.35
+]
+]
+},
+"Bài hôm nay có cái tên là Ngày mai. Phần một: từ mới về chỗ ở, đồ dùng, và chỗ đọc to trong từ hai tiếng.": {
+"f": "anh/a9bdd4d114.mp3",
+"d": 6.83,
+"m": [
+[
+9,
+2.24
+]
+]
+},
+"Cô giáo bảo vẽ ngôi nhà em sẽ ở sau này. Cả lớp cắm cúi tô, riêng Minh vẽ cái nhà có cánh quạt trên nóc. Nhà gì thế nhỉ?": {
+"f": "anh/0e85200050.mp3",
+"d": 7.39,
+"m": [
+[
+11,
+2.6
+],
+[
+26,
+6.6
+]
+]
+},
+"Lên tàu thì phải có vé, nói chuyện mai sau cũng thế. Bài Ngày mai, phần hai: chữ [will], chiếc vé đi tương lai.": {
+"f": "anh/9b4feec3d4.mp3",
+"d": 6.57,
+"m": [
+[
+12,
+3.39
+]
+]
+},
+"Cô giáo phát cho mỗi bạn một phong bì. Viết thư cho chính mình mười năm sau, rồi dán lại, cất đi. Hà cắn bút nghĩ mãi.": {
+"f": "anh/960d67a0fd.mp3",
+"d": 7.3,
+"m": [
+[
+9,
+2.3
+],
+[
+22,
+6.2
+]
+]
+},
+"Chuyện ngày mai, có khi mình chưa chắc. Bài Ngày mai, phần ba: chữ [might], như đồng xu còn đang xoay.": {
+"f": "anh/f9de3bfce1.mp3",
+"d": 6.36,
+"m": [
+[
+8,
+2.62
+]
+]
+},
+"Mai lớp Nam đi chơi xa. Tối nay Nam ôm cả cái ô lẫn cái mũ ngồi trước ti vi, chờ nghe tin thời tiết.": {
+"f": "anh/aa2e35f51b.mp3",
+"d": 5.83,
+"m": [
+[
+6,
+1.88
+]
+]
+},
+"Cô chào em! Hôm nay học bài Nếu thì. Phần một: những từ để bàn chuyện môi trường, và nhịp to nhỏ trong câu.": {
+"f": "anh/718b531fae.mp3",
+"d": 6.91,
+"m": [
+[
+3,
+1.29
+],
+[
+9,
+3.01
+]
+]
+},
+"Góc sân trường có một gian hàng lạ lắm: không lấy tiền, chỉ nhận đồ bỏ đi. Mang hai chục cái chai tới là được một cây hoa.": {
+"f": "anh/1df2f3527f.mp3",
+"d": 6.96,
+"m": [
+[
+17,
+4.85
+]
+]
+},
+"Bật công tắc thì đèn sáng, em nhỉ? Bài Nếu thì, phần hai: câu có chữ [if] cũng chạy y như thế.": {
+"f": "anh/ef5f58533c.mp3",
+"d": 6.03,
+"m": [
+[
+8,
+1.84
+]
+]
+},
+"Nam vặn vòi nước đợi đầy chậu, rồi nghe tiếng ti vi hay quá, chạy tót ra phòng khách. Nước vẫn chảy ào ào.": {
+"f": "anh/f5a0df1247.mp3",
+"d": 6.71,
+"m": [
+[
+19,
+5.62
+]
+]
+},
+"Chào em! Tên bài hôm nay là Kể chuyện đã qua. Phần một: từ và âm, một chiều ở viện dưỡng lão.": {
+"f": "anh/179d493384.mp3",
+"d": 6.02,
+"m": [
+[
+2,
+1.01
+],
+[
+11,
+3.32
+]
+]
+},
+"Chiều Chủ nhật, nhóm bạn Hà rủ nhau tới thăm các cụ. Vừa tới cửa, một cụ ông đã vẫy: có đứa nào biết chơi cờ không?": {
+"f": "anh/59a51debcd.mp3",
+"d": 6.72,
+"m": [
+[
+12,
+3.36
+]
+]
+},
+"Có những động từ chẳng chịu theo luật nào. Bài Kể chuyện đã qua, phần hai: mấy chiếc áo may riêng.": {
+"f": "anh/f566f63dec.mp3",
+"d": 5.29,
+"m": [
+[
+9,
+2.49
+]
+]
+},
+"Đội văn nghệ lớp Lan phải thuộc mười hai động từ mặc áo may riêng. Học dọc thì chán, Lan bèn xếp thành vè, vừa vỗ tay vừa đọc.": {
+"f": "anh/aa5328b509.mp3",
+"d": 7.11,
+"m": [
+[
+15,
+3.34
+]
+]
+},
+"Kể được rồi, giờ tập nói không và tập hỏi. Bài Kể chuyện đã qua, phần ba: [didn't] và [did you].": {
+"f": "anh/b8abc0a961.mp3",
+"d": 6.02,
+"m": [
+[
+10,
+2.94
+]
+]
+},
+"Trận bóng vừa xong, Hà cầm quyển sổ chạy ra sân phỏng vấn cho báo tường. Người đầu tiên là Minh, mồ hôi nhễ nhại.": {
+"f": "anh/4b8d0f575e.mp3",
+"d": 6.27,
+"m": [
+[
+16,
+4.41
+]
+]
+},
+"Hôm nay mình học bài Đi đường. Phần một: học từ và âm, dắt bà qua phố.": {
+"f": "anh/44848c716f.mp3",
+"d": 4.83,
+"m": [
+[
+7,
+1.84
+]
+]
+},
+"Bà ngoại Nam lần đầu ra thành phố. Vừa xuống xe, bà nắm chặt tay Nam: ôi, sao người ta đi như nước chảy thế này!": {
+"f": "anh/90858148b2.mp3",
+"d": 7.36,
+"m": [
+[
+8,
+2.29
+]
+]
+},
+"Đi ngoài đường mà không hiểu biển báo thì nguy lắm. Bài Đi đường, phần hai: từng tấm biển nói gì?": {
+"f": "anh/92e9b990ff.mp3",
+"d": 5.42,
+"m": [
+[
+11,
+2.69
+]
+]
+},
+"Lần đầu Minh tự đạp xe tới nhà Nam. Tới ngã tư thì Minh phanh cái két: bốn ngả đường, sáu cái biển, đi ngả nào bây giờ?": {
+"f": "anh/1347a75a36.mp3",
+"d": 7.11,
+"m": [
+[
+9,
+2.56
+]
+]
+},
+"Còn bao xa nữa mới tới? Phần ba của bài Đi đường dạy em hỏi câu ấy bằng tiếng Anh.": {
+"f": "anh/452abfb6a8.mp3",
+"d": 4.36,
+"m": [
+[
+6,
+1.82
+]
+]
+},
+"Cả nhà Mai về quê bằng ô tô. Mới ra khỏi ngõ, em út đã hỏi: tới chưa ạ? Năm phút sau lại hỏi. Bố đếm được mười bốn lần!": {
+"f": "anh/f2a24023cb.mp3",
+"d": 8.62,
+"m": [
+[
+8,
+2.11
+],
+[
+19,
+5.88
+],
+[
+24,
+7.45
+]
+]
+},
+"Chào em nhé! Bài hôm nay là Chuyện tương lai. Phần một: những từ về xe cộ sau này, và cách đọc [will], [won't].": {
+"f": "anh/18f21bfd13.mp3",
+"d": 7.05,
+"m": [
+[
+3,
+1.15
+],
+[
+10,
+2.89
+]
+]
+},
+"Hội chợ khoa học có một chiếc xe trống trơn, không vô lăng, không bác tài. Nam xếp hàng nửa tiếng để được ngồi thử một vòng.": {
+"f": "anh/cb4a17d031.mp3",
+"d": 6.76,
+"m": [
+[
+16,
+4.52
+]
+]
+},
+"Gặp lại chữ [will] rồi em. Bài Chuyện tương lai, phần hai: dùng chữ ấy để hỏi chuyện mai sau.": {
+"f": "anh/12ee980843.mp3",
+"d": 5.47,
+"m": [
+[
+6,
+1.79
+]
+]
+},
+"Quầy vé ở hội chợ treo tấm biển: Hai mươi năm nữa, mời bạn lên Mặt Trăng chơi! Hà đứng tần ngần, hỏi chị bán vé đủ thứ.": {
+"f": "anh/e36393029b.mp3",
+"d": 7.02,
+"m": [
+[
+18,
+4.88
+]
+]
+},
+"Thường, đang, sẽ, là ba khung giờ khác nhau. Mình xếp chúng lại, ở phần ba của bài Chuyện tương lai.": {
+"f": "anh/544c739248.mp3",
+"d": 5.54,
+"m": [
+[
+9,
+2.78
+]
+]
+},
+"Bố Nam lái xe buýt. Lớp Nam xin đi theo bố một ngày để làm báo tường, ai cũng vác theo sổ với máy ảnh.": {
+"f": "anh/4c94df1a74.mp3",
+"d": 5.92,
+"m": [
+[
+5,
+1.67
+]
+]
+},
+"Hôm nay học bài Lúc ấy đang làm gì? Phần một: từ mới về bão lũ, động đất, và cách đọc những từ dài.": {
+"f": "anh/1104874b65.mp3",
+"d": 6.16,
+"m": [
+[
+9,
+2.28
+]
+]
+},
+"Chuông trường reo liền một hồi dài. Cả lớp chui tọt xuống gầm bàn, tay ôm đầu. Đừng sợ, đây là buổi tập thôi!": {
+"f": "anh/2705c6f9db.mp3",
+"d": 6.81,
+"m": [
+[
+7,
+2.1
+],
+[
+17,
+5.06
+]
+]
+},
+"Em còn nhớ đôi đũa nhà Be và đuôi [ing] không? Bài Lúc ấy đang làm gì, phần hai: đôi đũa mặc áo cũ.": {
+"f": "anh/3cf06a93a6.mp3",
+"d": 6.28,
+"m": [
+[
+11,
+2.77
+]
+]
+},
+"Tám giờ tối qua, phụt một cái, cả xóm mất điện. Sáng nay tới lớp, ai cũng tranh nhau kể lúc ấy mình đang làm dở việc gì.": {
+"f": "anh/3403c9864c.mp3",
+"d": 7.59,
+"m": [
+[
+11,
+2.49
+]
+]
+},
+"Bài Lúc ấy đang làm gì, phần ba, có hai chữ để nối hai việc: [while] như sợi dây, [when] như cái kéo.": {
+"f": "anh/f4eb078d1c.mp3",
+"d": 6.1,
+"m": []
+},
+"Chiều qua Nam đang gội đầu, bọt trắng xoá, thì chuông cửa kêu kính coong. Nam quấn khăn chạy ra, xà phòng chảy cả vào mắt.": {
+"f": "anh/56847e22ff.mp3",
+"d": 7.45,
+"m": [
+[
+15,
+4.72
+]
+]
+},
+"Hôm nay cô trò mình tới bài Nhìn chữ, chọn thì. Phần một: từ và âm, có bạn Tom ở nhờ một tuần.": {
+"f": "anh/a7ecbe16b8.mp3",
+"d": 6.33,
+"m": [
+[
+11,
+3.08
+]
+]
+},
+"Nhà Hà đón Tom, một bạn ở nước khác, về ở cùng một tuần. Bữa đầu tiên, Tom cầm đũa mà gắp mãi không nổi miếng đậu.": {
+"f": "anh/9cad11f87e.mp3",
+"d": 7.45,
+"m": [
+[
+14,
+4.44
+]
+]
+},
+"Em còn nhớ chữ [if] không? Bài Nhìn chữ, chọn thì, phần hai: gặp lại nó, kĩ hơn một chút.": {
+"f": "anh/8bb63b92ac.mp3",
+"d": 5.8,
+"m": [
+[
+6,
+1.64
+]
+]
+},
+"Sáng nay trên cửa tủ lạnh nhà Mai có tờ giấy lạ, chữ của bố: Giao kèo trong nhà, đọc kĩ rồi kí. Mai đọc to cho cả nhà nghe.": {
+"f": "anh/dc2801c757.mp3",
+"d": 8.11,
+"m": [
+[
+23,
+6.66
+]
+]
+},
+"Em làm thám tử nhé! Bài Nhìn chữ, chọn thì, phần ba: tìm dấu vết để chọn đúng một trong năm thì.": {
+"f": "anh/4bd9124bb9.mp3",
+"d": 5.7,
+"m": [
+[
+5,
+1.56
+]
+]
+},
+"Mai mở văn phòng thám tử ở góc lớp. Vụ đầu tiên: mấy câu tiếng Anh bị mất động từ, phải lần theo dấu mà tìm cho ra.": {
+"f": "anh/6b95ea9353.mp3",
+"d": 7.02,
+"m": [
+[
+9,
+2.44
+]
+]
+},
+"Chào em! Mình leo núi mới, bắt đầu từ bài Và, nhưng, nên, vì. Phần một: từ mới về ti vi, và âm phải thò lưỡi.": {
+"f": "anh/f314039c53.mp3",
+"d": 7.68,
+"m": [
+[
+2,
+0.97
+],
+[
+14,
+4.4
+]
+]
+},
+"Minh khoét thùng các tông thành cái ti vi, chui đầu vào rồi hắng giọng: đài lớp mình xin chào! Cả lớp kéo ghế ngồi xem.": {
+"f": "anh/888efa9ff8.mp3",
+"d": 6.89,
+"m": [
+[
+20,
+5.62
+]
+]
+},
+"Muốn nối hai câu thì có ba tấm biển. Bài Và, nhưng, nên, vì, phần hai: [and], [but], [or].": {
+"f": "anh/5b21105fb0.mp3",
+"d": 5.94,
+"m": [
+[
+9,
+2.16
+]
+]
+},
+"Tối thứ Bảy, nhà Nam năm người mà chỉ có một cái điều khiển ti vi. Ai cũng giành phần nói, ồn như cái chợ.": {
+"f": "anh/e0e99f05e9.mp3",
+"d": 6.45,
+"m": [
+[
+16,
+4.18
+]
+]
+},
+"Chữ vì, chữ nên, em nói suốt ngày rồi. Bài Và, nhưng, nên, vì, phần ba: [so], [because], chỉ một miếng keo thôi.": {
+"f": "anh/7e6dca34a3.mp3",
+"d": 7.36,
+"m": [
+[
+9,
+1.84
+]
+]
+},
+"Lớp Mai dán giấy mời xem cuộc thi tài năng. Nam sợ rơi nên dán hai lớp keo chồng lên nhau, dính luôn cả tay vào tường.": {
+"f": "anh/f84db3b009.mp3",
+"d": 6.64,
+"m": [
+[
+10,
+2.83
+]
+]
+},
+"Hôm nay học bài Dựng câu từ gợi ý. Phần một: từ và âm, trong bản kế hoạch sống khoẻ của Nam.": {
+"f": "anh/b92f9e640d.mp3",
+"d": 5.33,
+"m": [
+[
+9,
+2.21
+]
+]
+},
+"Nam dán đầu giường một tờ giấy to: từ mai sống khoẻ, năm giờ dậy chạy bộ! Năm giờ sáng chuông reo, Nam tắt cái tách, ngủ tiếp.": {
+"f": "anh/61fd0a2081.mp3",
+"d": 8.38,
+"m": [
+[
+17,
+5.32
+]
+]
+},
+"Người ta cho mấy chữ rời, em dựng thành câu. Bài Dựng câu từ gợi ý, phần hai: xếp khung, mặc áo, siết ốc.": {
+"f": "anh/74ac6b4a8a.mp3",
+"d": 6.56,
+"m": [
+[
+10,
+2.96
+]
+]
+},
+"Minh được tặng hộp xe lắp ráp, đổ hết ra bàn, lắp vèo cái xong. Đẩy một phát, bốn bánh văng bốn hướng. Còn nắm ốc bỏ quên trong hộp!": {
+"f": "anh/c8bd2b84d1.mp3",
+"d": 8.44,
+"m": [
+[
+15,
+4.5
+],
+[
+23,
+7.11
+]
+]
+},
+"Chào em nhé! Bài hôm nay tên là Tuy nhưng. Phần một: từ và âm, ở rạp phim khăn trải giường.": {
+"f": "anh/6e51e377f4.mp3",
+"d": 5.7,
+"m": [
+[
+3,
+1.07
+],
+[
+10,
+2.93
+]
+]
+},
+"Tối thứ Sáu, Lan căng khăn trải giường lên tường làm màn ảnh, bắp rang để đầy một chậu. Rạp nhà Lan, vé vào cửa là một nụ cười.": {
+"f": "anh/4cf373b300.mp3",
+"d": 7.86,
+"m": [
+[
+19,
+5.45
+]
+]
+},
+"Có hòn đá chắn đường mà vẫn đi được. Bài Tuy nhưng, phần hai, cô dạy em chữ [although].": {
+"f": "anh/c36d293d70.mp3",
+"d": 4.97,
+"m": [
+[
+9,
+2.16
+]
+]
+},
+"Phim chán ơi là chán, vậy mà Nam ngồi tới tận dòng chữ cuối cùng. Hỏi vì sao, Nam bảo: vì bắp rang còn đầy!": {
+"f": "anh/c9dd8c6e15.mp3",
+"d": 6.83,
+"m": [
+[
+15,
+4.36
+]
+]
+},
+"Có một chữ chỉ thích đi một mình một câu: chữ [however]. Đó là phần ba của bài Tuy nhưng.": {
+"f": "anh/f67149ba6d.mp3",
+"d": 5.19,
+"m": [
+[
+12,
+3.62
+]
+]
+},
+"Mai viết lời bình phim cho báo tường. Cô dặn: có khen có chê mới công bằng. Mai khen xong một câu, cắn bút: giờ quay sang chê kiểu gì cho lịch sự?": {
+"f": "anh/a70d1c0371.mp3",
+"d": 9.24,
+"m": [
+[
+8,
+2.26
+],
+[
+17,
+5.14
+]
+]
+},
+"Cô chào em! Hôm nay học bài Viết lại câu, lượt một. Phần một: những từ để kể về các nước, và giọng của câu hỏi.": {
+"f": "anh/451662786c.mp3",
+"d": 7.15,
+"m": [
+[
+3,
+1.26
+],
+[
+12,
+3.65
+]
+]
+},
+"Hà quay quả địa cầu thật mạnh, nhắm mắt, chỉ bừa một ngón tay. Trúng đâu, cả nhóm đi du lịch bằng miệng tới đó!": {
+"f": "anh/3d233e5555.mp3",
+"d": 6.82,
+"m": [
+[
+14,
+4.25
+]
+]
+},
+"Nam cao hơn Minh, vậy Minh thế nào với Nam? Bài Viết lại câu, lượt một, phần hai: so sánh đổi chiều.": {
+"f": "anh/5d40dd0832.mp3",
+"d": 6.76,
+"m": [
+[
+10,
+3.14
+]
+]
+},
+"Ở công viên, Nam ngồi một đầu bập bênh, bé Na ngồi đầu kia. Nam xuống thì Na lên tít, cười như nắc nẻ, đòi đổi đầu.": {
+"f": "anh/73b486caba.mp3",
+"d": 6.87,
+"m": [
+[
+14,
+3.88
+]
+]
+},
+"Phần ba của bài Viết lại câu, lượt một: đổi [there is] sang [have], [my] sang [mine], mà nghĩa vẫn thế.": {
+"f": "anh/1a24efa4e0.mp3",
+"d": 6.35,
+"m": []
+},
+"Sinh nhật Lan, Mai với Nam mua chung một con gấu. Nam bọc giấy đỏ, Mai chê, bóc ra bọc giấy xanh. Con gấu bên trong thì vẫn thế.": {
+"f": "anh/09ccced62c.mp3",
+"d": 8.26,
+"m": [
+[
+11,
+3.47
+],
+[
+22,
+6.83
+]
+]
+},
+"Chào em! Bài hôm nay là Do đó, nếu không. Phần một: từ và âm trong ngày hội câu lạc bộ.": {
+"f": "anh/846131bc7e.mp3",
+"d": 6.0,
+"m": [
+[
+2,
+0.91
+],
+[
+10,
+3.53
+]
+]
+},
+"Sân trường hôm nay chật kín bàn ghế. Bàn nào cũng réo: vào câu lạc bộ mình đi! Nam đứng giữa, tay cầm sáu tờ giấy mời.": {
+"f": "anh/a84dbed447.mp3",
+"d": 7.79,
+"m": [
+[
+8,
+2.28
+],
+[
+18,
+5.37
+]
+]
+},
+"Bài Do đó, nếu không, phần hai, có ba chữ rất khó tính em ạ: chữ nào cũng có lính gác hai bên.": {
+"f": "anh/d77dce48f5.mp3",
+"d": 6.25,
+"m": []
+},
+"Sáng nay Nam kiểm tra. Mở hộp bút ra, thấy ba mẩu giấy vàng chị nhét từ tối qua. Mẩu nào cũng có một chữ dài ngoằng ở giữa.": {
+"f": "anh/365fc01ec2.mp3",
+"d": 7.46,
+"m": [
+[
+5,
+1.73
+],
+[
+19,
+5.46
+]
+]
+},
+"Hôm nay mình học bài Trước, sau, trong lúc. Phần một: từ và âm, sáng Chủ nhật ngoài bãi biển.": {
+"f": "anh/fe7935673d.mp3",
+"d": 6.04,
+"m": [
+[
+9,
+2.85
+]
+]
+},
+"Sáu giờ sáng, lớp Mai ra bãi biển nhặt rác. Mai vừa cúi xuống đã thấy một chú rùa con, cổ mắc vào cái vòng ni lông.": {
+"f": "anh/d02e2c2378.mp3",
+"d": 7.02,
+"m": [
+[
+10,
+3.2
+]
+]
+},
+"Việc nào trước, việc nào sau, cứ đánh số là rõ. Mình tập ở phần hai của bài Trước, sau, trong lúc.": {
+"f": "anh/79e707a429.mp3",
+"d": 6.41,
+"m": [
+[
+11,
+3.71
+]
+]
+},
+"Minh nấu mì gói lần đầu. Minh đổ gia vị, bỏ mì, rồi mới nhớ ra là chưa đổ nước. Nồi kêu xèo xèo, khói bay mù bếp!": {
+"f": "anh/232b8f09a6.mp3",
+"d": 7.68,
+"m": [
+[
+6,
+1.83
+],
+[
+20,
+5.56
+]
+]
+},
+"Đèn đỏ thì đợi, đèn xanh thì đi. Bài Trước, sau, trong lúc, phần ba: [until] và [as soon as].": {
+"f": "anh/121f64c76d.mp3",
+"d": 6.83,
+"m": [
+[
+8,
+2.63
+]
+]
+},
+"Ngã tư đèn đỏ. Mẹ chống chân đợi, Na ngồi sau nhìn chằm chằm cái đèn, tay nắm chặt áo mẹ, miệng đếm ba, hai, một...": {
+"f": "anh/a9d268bbbf.mp3",
+"d": 7.53,
+"m": [
+[
+4,
+1.49
+]
+]
+},
+"Chào em! Mình học bài Viết lại câu, lượt hai. Phần một: từ và âm, trong một cuộc gọi đứng hình.": {
+"f": "anh/8d93fb3b1d.mp3",
+"d": 5.76,
+"m": [
+[
+2,
+1.07
+],
+[
+10,
+3.19
+]
+]
+},
+"Lớp Mai gọi có hình cho một lớp bên Nhật. Mai vừa há miệng định chào thì mạng đơ, cả hai lớp ngắm cái miệng ấy suốt một phút!": {
+"f": "anh/20dabb8aba.mp3",
+"d": 6.94,
+"m": [
+[
+10,
+2.51
+]
+]
+},
+"Một ý mà nói được hai cách. Bài Viết lại câu, lượt hai, phần hai, mình tập đúng việc ấy.": {
+"f": "anh/cda49bf8d9.mp3",
+"d": 5.27,
+"m": [
+[
+7,
+1.95
+]
+]
+},
+"Bà ngoại Mai bán bánh rán. Có chú khách Tây ăn một miếng, mắt sáng lên, nói một tràng. Bà quay sang Mai cầu cứu.": {
+"f": "anh/5dfac2c286.mp3",
+"d": 6.81,
+"m": [
+[
+6,
+1.85
+],
+[
+19,
+5.54
+]
+]
+},
+"Bài Viết lại câu, lượt hai, phần ba: thay [so] bằng [because], [but] bằng [although], ý vẫn giữ nguyên.": {
+"f": "anh/e0185fc007.mp3",
+"d": 6.44,
+"m": []
+},
+"Bố chở Nam về nhà bà thì gặp biển cấm đường. Bố bẻ lái sang lối bờ đê. Nam níu áo bố: lạc mất thôi bố ơi!": {
+"f": "anh/22fd3caaa2.mp3",
+"d": 6.55,
+"m": [
+[
+11,
+2.81
+],
+[
+18,
+4.67
+]
+]
+},
+"Chào em nhé! Hôm nay học bài Kể lại lời người khác. Phần một: từ mới về phát minh, và chữ nào trong câu đọc to.": {
+"f": "anh/06d690aa63.mp3",
+"d": 7.16,
+"m": [
+[
+3,
+1.26
+],
+[
+12,
+3.56
+]
+]
+},
+"Ngày hội khoa học, Nam khoe rô bốt lau bàn làm từ hộp sữa. Bấm nút một cái, nó lau sạch bàn, lau luôn cả cốc trà của thầy!": {
+"f": "anh/57482b2b8a.mp3",
+"d": 7.25,
+"m": [
+[
+14,
+3.67
+]
+]
+},
+"Em chơi trò truyền tin bao giờ chưa? Bài Kể lại lời người khác, phần hai, giống hệt trò ấy.": {
+"f": "anh/832cef206b.mp3",
+"d": 5.48,
+"m": [
+[
+8,
+2.17
+]
+]
+},
+"Lớp chơi truyền tin. Cô thì thầm vào tai bạn đầu hàng: Nam đói. Mỗi bạn truyền một lần, tới cuối hàng Lan đứng lên hô: Nam bán chổi!": {
+"f": "anh/1f443ceeb5.mp3",
+"d": 7.38,
+"m": [
+[
+4,
+1.44
+],
+[
+14,
+4.12
+]
+]
+},
+"Phần ba của bài Kể lại lời người khác hơi lạ em ạ: tin nhắn đọc muộn một ngày thì phải đổi những gì?": {
+"f": "anh/dde2e2007c.mp3",
+"d": 5.41,
+"m": []
+},
+"Tối thứ Sáu, Nam nhắn: mai tớ sang nhà cậu. Máy Minh hết pin, thứ Bảy mới đọc được. Thế là Minh ngồi đợi Nam cả ngày Chủ nhật!": {
+"f": "anh/039968b1a3.mp3",
+"d": 8.44,
+"m": [
+[
+10,
+3.8
+],
+[
+19,
+5.09
+]
+]
+},
+"Tới bài cuối của núi này rồi em! Kể lại câu hỏi, phần một: từ mới về vũ trụ, và cách lên giọng, xuống giọng.": {
+"f": "anh/f84d0bfc7e.mp3",
+"d": 7.48,
+"m": [
+[
+8,
+2.14
+]
+]
+},
+"Tối nay cả nhóm lên sân thượng nhà Hà ngắm trăng. Nam ghé mắt vào ống kính rồi hét toáng: có quái vật tám chân trên mặt trăng!": {
+"f": "anh/15dff72829.mp3",
+"d": 6.8,
+"m": [
+[
+11,
+2.96
+]
+]
+},
+"Ai hỏi gì, em kể lại được không? Bài Kể lại câu hỏi, phần hai: nghe một câu hỏi rồi thuật lại cho người khác.": {
+"f": "anh/f279bfee7a.mp3",
+"d": 6.91,
+"m": [
+[
+8,
+2.7
+]
+]
+},
+"Bố gọi về, mẹ đang gội đầu, xà phòng đầy tai. Nam nghe máy hộ. Mẹ gọi với ra: bố hỏi gì đấy con?": {
+"f": "anh/1f14bbc05b.mp3",
+"d": 7.22,
+"m": [
+[
+11,
+3.99
+],
+[
+15,
+5.32
+]
+]
+},
+"Cô chào em! Núi này mình luyện nghe, đọc, viết. Bài đầu là Nghe lấy ý chính: đọc câu hỏi, đoán, rồi nghe hai lượt.": {
+"f": "anh/1df370d2d2.mp3",
+"d": 7.91,
+"m": [
+[
+3,
+1.17
+],
+[
+10,
+3.18
+]
+]
+},
+"Loa phường kêu rè rè, đọc một tràng. Bà đang rửa bát, chạy ra thì loa đã im. Nam lo quá, bà cười: cứ đứng đấy, loa đọc hai lần cơ mà!": {
+"f": "anh/a5719e321a.mp3",
+"d": 8.36,
+"m": [
+[
+8,
+2.36
+],
+[
+18,
+4.85
+]
+]
+},
+"Dỏng tai lên nào em! Bài Nghe lấy ý chính, phần hai: nghe xem ai nói, và nói về ai.": {
+"f": "anh/138a7ac7f5.mp3",
+"d": 5.26,
+"m": [
+[
+5,
+1.56
+]
+]
+},
+"Nam nghe chị gái khoe qua điện thoại: dễ thương lắm, mắt to, mà hay cắn giày. Nam giật mình: chị có bạn trai à? Đâu, chị khoe con cún!": {
+"f": "anh/6e9429681d.mp3",
+"d": 8.69,
+"m": [
+[
+17,
+5.19
+],
+[
+25,
+7.5
+]
+]
+},
+"Chào em! Hôm nay học bài Nghe số, giờ, tên. Phần một dễ lẫn lắm: [thirteen] hay [thirty]?": {
+"f": "anh/64af01e4d8.mp3",
+"d": 5.86,
+"m": [
+[
+2,
+1.06
+],
+[
+10,
+3.3
+]
+]
+},
+"Nam gọi điện đặt bánh sinh nhật, dặn cắm [thirteen] cây nến. Bánh tới, trên mặt cắm đủ ba mươi cây! Mẹ hỏi: con ba mươi tuổi từ hôm nào đấy?": {
+"f": "anh/866ebc786c.mp3",
+"d": 8.72,
+"m": [
+[
+12,
+3.84
+],
+[
+21,
+6.26
+]
+]
+},
+"Bài Nghe số, giờ, tên, phần hai, em cầm bút sẵn nhé: nghe đánh vần, rồi điền một từ.": {
+"f": "anh/c2653fe21f.mp3",
+"d": 6.29,
+"m": []
+},
+"Thầy người Anh hỏi tên, Minh đánh vần rất to: em, i, en, hát. Thầy ghi ba chữ [Men], rồi ngồi im đợi Minh hát!": {
+"f": "anh/353a74572b.mp3",
+"d": 7.45,
+"m": [
+[
+14,
+4.93
+]
+]
+},
+"Hôm nay mình học bài Biển báo, tin nhắn. Gặp cái biển thì hỏi ngay: ai được, ai không?": {
+"f": "anh/53c63d23ef.mp3",
+"d": 5.79,
+"m": [
+[
+9,
+2.83
+]
+]
+},
+"Bể bơi dán tấm biển [No running]. Nam dịch: không có ai chạy cả. Thế là Nam chạy cho có người! Oạch một cái, ướt cả quần áo.": {
+"f": "anh/531e6774cd.mp3",
+"d": 8.02,
+"m": [
+[
+7,
+2.17
+],
+[
+14,
+4.55
+],
+[
+21,
+6.46
+]
+]
+},
+"Mở tin nhắn ra, việc đầu tiên là gì? Bài Biển báo, tin nhắn, phần hai: tin này ai gửi, nhờ việc gì.": {
+"f": "anh/7be5bf3a52.mp3",
+"d": 6.04,
+"m": [
+[
+9,
+2.74
+]
+]
+},
+"Mẹ để tờ giấy trên bàn: [The fish is for the cat]. Nam đọc mỗi chữ [fish], mừng quá, ăn sạch đĩa cá. Con mèo ngồi nhìn Nam, không nói gì.": {
+"f": "anh/4c4875b50f.mp3",
+"d": 9.09,
+"m": [
+[
+12,
+3.52
+],
+[
+23,
+7.36
+]
+]
+},
+"Chào em! Bài hôm nay là Đúng hay sai theo bài. Có ba bước: xem hỏi gì, tìm chữ, rồi đọc quanh chữ ấy.": {
+"f": "anh/a6ebbca99c.mp3",
+"d": 6.68,
+"m": [
+[
+2,
+1.04
+],
+[
+11,
+3.21
+]
+]
+},
+"Bà đưa Minh tấm ảnh cả trường, bảo: chỉ bạn Hà cho bà xem. Minh dò từng mặt, tới mặt thứ hai trăm thì hoa cả mắt. Bà hỏi: Hà hay cài nơ đỏ cơ mà?": {
+"f": "anh/5659ff92b7.mp3",
+"d": 9.36,
+"m": [
+[
+14,
+4.63
+],
+[
+27,
+7.48
+]
+]
+},
+"Coi chừng chữ bẫy em ơi! Bài Đúng hay sai theo bài, phần hai: [all], [only], [never].": {
+"f": "anh/2390104726.mp3",
+"d": 5.65,
+"m": [
+[
+6,
+1.62
+]
+]
+},
+"Nam xin bố mua điện thoại: [All] các bạn con đều có rồi! Bố hỏi tên từng bạn. Nam đếm đi đếm lại, có đúng hai bạn.": {
+"f": "anh/745a009644.mp3",
+"d": 7.14,
+"m": [
+[
+13,
+3.42
+],
+[
+18,
+4.96
+]
+]
+},
+"Cô chào em! Hôm nay học bài Điền chữ vào bài. Nhìn trước, nhìn sau, rồi đoán xem thiếu loại chữ gì.": {
+"f": "anh/36b85e77f1.mp3",
+"d": 6.46,
+"m": [
+[
+3,
+1.2
+],
+[
+11,
+3.22
+]
+]
+},
+"Bộ xếp hình của em Bi thiếu một mảnh. Bi lấy miếng bánh quy nhét vào, vừa khít! Tranh xong rồi, chỉ có đàn kiến là kéo tới mỗi lúc một đông.": {
+"f": "anh/04228ce794.mp3",
+"d": 8.33,
+"m": [
+[
+9,
+2.54
+],
+[
+18,
+4.45
+]
+]
+},
+"Đổi cái đuôi là đổi luôn loại chữ. Bài Điền chữ vào bài, phần hai, dạy em cách đổi đuôi.": {
+"f": "anh/8d22fe4bbe.mp3",
+"d": 5.51,
+"m": [
+[
+8,
+2.13
+]
+]
+},
+"Nam khoe với thầy: [I am decoration]. Ý Nam là em đang trang trí lớp. Thầy nghe thành: em là đồ trang trí! Thế là thầy treo lên cổ Nam cái đèn lồng.": {
+"f": "anh/4dbc8b776c.mp3",
+"d": 9.7,
+"m": [
+[
+7,
+1.57
+],
+[
+15,
+5.29
+],
+[
+23,
+6.33
+]
+]
+},
+"Bài Điền chữ vào bài còn phần ba, em nhé: điền ngữ pháp vào một đoạn văn.": {
+"f": "anh/c03564cea0.mp3",
+"d": 4.41,
+"m": []
+},
+"Chuột gặm quyển truyện của Hà, thủng chín lỗ. Hà ngồi đoán từng chữ mà vá. Con chuột này chắc học giỏi, toàn gặm trúng chỗ ngữ pháp!": {
+"f": "anh/a16b529b8a.mp3",
+"d": 7.68,
+"m": [
+[
+9,
+2.95
+],
+[
+16,
+4.9
+]
+]
+},
+"Gặp người nước ngoài thì chào hỏi ra sao? Bài Nói chuyện hằng ngày, phần một: giới thiệu, cảm ơn, khen, xin lỗi.": {
+"f": "anh/c9b4149287.mp3",
+"d": 6.66,
+"m": [
+[
+9,
+2.48
+]
+]
+},
+"Trên xe buýt, Nam giẫm phải chân ông khách người Anh, cuống quá nói ngay: [You're welcome]! Nghĩa là: không có chi ạ. Ông khách ôm chân, ngẩn cả người.": {
+"f": "anh/cfc1a72470.mp3",
+"d": 9.28,
+"m": [
+[
+17,
+5.51
+],
+[
+23,
+7.64
+]
+]
+},
+"Bài Nói chuyện hằng ngày còn phần hai em ạ: những câu để rủ, nhờ, khuyên và nhắc nhở bạn.": {
+"f": "anh/6fc3328414.mp3",
+"d": 5.0,
+"m": []
+},
+"Ở bể bơi, Nam muốn rủ Tom xuống nước, bèn hỏi: [Can you swim]? Tom gật đầu: [Yes, I can]! Rồi Tom ngồi ăn kem tiếp.": {
+"f": "anh/a5f116f2bc.mp3",
+"d": 7.59,
+"m": [
+[
+14,
+4.5
+],
+[
+20,
+6.46
+]
+]
+},
+"Hôm nay cô trò mình học bài Đọc hiểu cả bài. Phần một: tìm ý chính, và xem chữ [they] chỉ ai.": {
+"f": "anh/e068eb856d.mp3",
+"d": 5.85,
+"m": [
+[
+11,
+2.64
+]
+]
+},
+"Bà kể: con chó đuổi con mèo, rồi nó trèo tót lên cây. Nam trố mắt: chó nhà mình biết trèo cây từ bao giờ hả bà?": {
+"f": "anh/f4982cb12e.mp3",
+"d": 7.38,
+"m": [
+[
+13,
+4.23
+]
+]
+},
+"Đọc xong mới tới lúc trả lời. Bài Đọc hiểu cả bài, phần hai: câu nào không đúng, và cách trả lời ngắn.": {
+"f": "anh/44af365a91.mp3",
+"d": 5.82,
+"m": [
+[
+7,
+1.96
+]
+]
+},
+"Bà bổ sầu riêng, hỏi: đứa nào không ăn thì giơ tay. Nam nghe hụt chữ không, giơ tay nhanh nhất nhà! Thế là Nam ngồi nhìn cả nhà ăn.": {
+"f": "anh/355dce766e.mp3",
+"d": 7.87,
+"m": [
+[
+12,
+3.54
+],
+[
+22,
+6.41
+]
+]
+},
+"Gặp từ lạ thì đừng vội tra em nhé. Bài Đọc hiểu cả bài, phần ba: đoán nghĩa, tìm từ gần nghĩa, trái nghĩa.": {
+"f": "anh/0d04d6376f.mp3",
+"d": 6.27,
+"m": [
+[
+9,
+2.21
+]
+]
+},
+"Nam đọc truyện trinh thám, gặp chữ lạ nào cũng dừng lại tra. Tới lúc biết ai là trộm thì Nam quên mất nhà ai bị mất đồ!": {
+"f": "anh/6e335d0918.mp3",
+"d": 6.63,
+"m": [
+[
+13,
+3.96
+]
+]
+},
+"Chào em! Tên bài hôm nay là Viết thư, viết đoạn. Phần một: thư gửi bạn, đủ năm ngón tay.": {
+"f": "anh/304f45ecff.mp3",
+"d": 6.34,
+"m": [
+[
+2,
+1.1
+],
+[
+11,
+3.66
+]
+]
+},
+"Nam gửi cho Tom lá thư đúng một câu: chụp ảnh con mèo gửi ngay! Tom hoảng quá, tưởng có kẻ định bắt mèo, đem giấu nó xuống gầm giường.": {
+"f": "anh/d33033ef6f.mp3",
+"d": 8.02,
+"m": [
+[
+15,
+3.99
+]
+]
+},
+"Viết thư xong thì tới đoạn văn. Bài Viết thư, viết đoạn, phần hai: sáu mươi chữ về thói quen, sở thích.": {
+"f": "anh/c55e5a49bd.mp3",
+"d": 6.52,
+"m": [
+[
+7,
+1.95
+]
+]
+},
+"Đề bảo viết về sở thích. Lan viết: tôi thích nấu ăn, tôi rất thích nấu ăn, tôi thích nấu ăn lắm. Con vẹt nhà Lan nghe xong thuộc luôn!": {
+"f": "anh/3f59837099.mp3",
+"d": 8.67,
+"m": [
+[
+6,
+1.79
+],
+[
+22,
+7.0
+]
+]
+},
+"Cái gì cũng có hai mặt. Bài Viết thư, viết đoạn, phần ba: viết tám mươi chữ về cái lợi và cái hại.": {
+"f": "anh/c3ea0e3b11.mp3",
+"d": 6.29,
+"m": [
+[
+6,
+1.71
+]
+]
+},
+"Nam xin bố mua điện thoại, viết hẳn một bài: điện thoại tốt, điện thoại xấu, hết. Bố đọc xong hỏi: thế là con muốn mua, hay không muốn mua?": {
+"f": "anh/40a8b32d5a.mp3",
+"d": 8.37,
+"m": [
+[
+17,
+5.31
+]
+]
+},
+"Chào em! Sắp tới đỉnh rồi, bài này là Làm trọn một đề. Phần một: đọc lệnh đề, chia giờ làm.": {
+"f": "anh/d5e2b1f652.mp3",
+"d": 6.17,
+"m": [
+[
+2,
+0.9
+],
+[
+13,
+3.93
+]
+]
+},
+"Nhà có cỗ, Nam ngồi ngay cạnh nồi canh, chén liền bốn bát, no căng bụng. Đúng lúc ấy mẹ bưng đĩa gà rán ra!": {
+"f": "anh/c0afb9fc13.mp3",
+"d": 7.22,
+"m": [
+[
+16,
+4.14
+]
+]
+},
+"Làm xong đừng vội nộp em nhé. Bài Làm trọn một đề, phần hai: đi soát đủ bốn trạm.": {
+"f": "anh/03c363c964.mp3",
+"d": 5.39,
+"m": [
+[
+7,
+2.05
+]
+]
+},
+"Sáng nào ra cửa mẹ cũng soát Nam: mũ, áo, cặp, giày. Hôm mẹ bận, Nam tự đi. Tới lớp cúi xuống mới thấy: một chân giày, một chân dép!": {
+"f": "anh/2b75df49f3.mp3",
+"d": 9.59,
+"m": [
+[
+12,
+4.28
+],
+[
+18,
+6.08
 ]
 ]
 }

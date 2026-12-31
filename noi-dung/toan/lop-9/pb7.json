@@ -9,7 +9,8 @@
       "id": "a",
       "ten": "Bài toán về hình",
       "giang": [
-        { "dang": "chao", "noi": "Chào em! Bác Hải có tấm tôn dài ba mươi, rộng hai mươi xăng ti mét. Bác cắt bỏ bốn ô vuông ở bốn góc, rồi gập bốn mép lên thành cái khay.", "hinh": { "loai": "phang", "phac": true, "cao": 200, "diem": { "a": "0 0", "b": "30 0", "c": "30 20", "d": "0 20", "e": "5 0", "f": "5 5", "g": "0 5", "h": "25 0", "i": "25 5", "k": "30 5", "l": "30 15", "m": "25 15", "n": "25 20", "o": "5 20", "p": "5 15", "q": "0 15" }, "doan": "abcda efg hik lmn opq", "dut": "fimpf", "to": ["fimp"], "do": { "ab": "30 cm", "ad": "20 cm", "gf": "x" } } },
+        { "mo": true, "noi": "Lập phương trình bậc hai để làm gì? Bài Hình học, tìm số, lớn nhất sẽ cho em thấy. Phần một: bài toán về hình.", "dang": "chao" },
+        { "noi": "Bác Hải có tấm tôn dài ba mươi, rộng hai mươi xăng ti mét. Bác cắt bỏ bốn ô vuông ở bốn góc, rồi gập bốn mép lên thành cái khay.", "hinh": { "loai": "phang", "phac": true, "cao": 200, "diem": { "a": "0 0", "b": "30 0", "c": "30 20", "d": "0 20", "e": "5 0", "f": "5 5", "g": "0 5", "h": "25 0", "i": "25 5", "k": "30 5", "l": "30 15", "m": "25 15", "n": "25 20", "o": "5 20", "p": "5 15", "q": "0 15" }, "doan": "abcda efg hik lmn opq", "dut": "fimpf", "to": ["fimp"], "do": { "ab": "30 cm", "ad": "20 cm", "gf": "x" } } },
         { "dang": "nghi", "xoa": true, "noi": "Phần tô màu là đáy khay. Nếu ô vuông có cạnh x thì đáy khay dài bao nhiêu, rộng bao nhiêu? Em nghĩ thử xem.", "cho": 5, "hinh": { "loai": "phang", "phac": true, "cao": 200, "diem": { "a": "0 0", "b": "30 0", "c": "30 20", "d": "0 20", "e": "5 0", "f": "5 5", "g": "0 5", "h": "25 0", "i": "25 5", "k": "30 5", "l": "30 15", "m": "25 15", "n": "25 20", "o": "5 20", "p": "5 15", "q": "0 15" }, "doan": "abcda efg hik lmn opq", "dut": "fimpf", "to": ["fimp"], "do": { "ab": "30 cm", "ad": "20 cm", "gf": "x" } } },
         { "xoa": true, "noi": "Mỗi chiều bị cắt cả hai đầu, nên phải trừ đi hai lần x, chứ không phải một lần. Nhiều bạn quên đúng chỗ này đấy.", "bang": "Dài: $30 - 2x$\nRộng: $20 - 2x$" },
         { "noi": "x phải dương. Mà cắt cũng không được hết chiều rộng, nên hai mươi trừ hai x phải dương, tức là x nhỏ hơn mười.", "bang": "Điều kiện: $~0 < x < 10$" },
@@ -42,7 +43,8 @@
       "id": "b",
       "ten": "Bài toán tìm số",
       "giang": [
-        { "dang": "chao", "noi": "Chào em! Nhà Nam và nhà Hà ở sát vách, bên dãy số chẵn. Đem hai số nhà nhân với nhau được một trăm sáu mươi tám. Hai nhà số mấy?", "bang": "Hai số chẵn liền nhau\nTích: 168", "cho": 5 },
+        { "mo": true, "noi": "Có con số đang trốn, em đi tìm nhé. Bài Hình học, tìm số, lớn nhất, phần hai: bài toán tìm số.", "dang": "chao" },
+        { "noi": "Nhà Nam và nhà Hà ở sát vách, bên dãy số chẵn. Đem hai số nhà nhân với nhau được một trăm sáu mươi tám. Hai nhà số mấy?", "bang": "Hai số chẵn liền nhau\nTích: 168", "cho": 5 },
         { "xoa": true, "noi": "Bên dãy số chẵn, hai nhà liền nhau hơn kém hai đơn vị. Gọi số nhà bé là x, thì số nhà kia là x cộng hai.", "bang": "Số bé: $x$\nSố lớn: $x + 2$" },
         { "noi": "Tích bằng một trăm sáu mươi tám, ta có phương trình. Đen ta phẩy bằng một trăm sáu mươi chín, hai nghiệm là mười hai và âm mười bốn.", "bang": "$~x(x + 2) = 168$\n$~x^2 + 2x - 168 = 0$\n$~phay(delta) = 1 + 168 = 169$\n$~x_1 = 12$, $~x_2 = -14$" },
         { "xoa": true, "noi": "Số nhà thì không âm, loại âm mười bốn. Vậy hai nhà là số mười hai và mười bốn. Thử lại: mười hai nhân mười bốn đúng là một trăm sáu mươi tám.", "bang": "$12*14 = 168$" },
@@ -73,7 +75,8 @@
       "id": "c",
       "ten": "Bán giá nào thì lãi nhất?",
       "giang": [
-        { "dang": "chao", "noi": "Chào em! Cô Tư bán bánh rán, mỗi cái lãi hai nghìn, ngày bán tám mươi cái. Tăng giá thì lãi hơn, nhưng khách lại bớt. Cô nên làm sao?", "bang": "Lãi 2 nghìn đồng một cái\nMỗi ngày bán 80 cái", "cho": 4 },
+        { "mo": true, "noi": "Hôm nay em làm chủ quán nhé! Bài Hình học, tìm số, lớn nhất, phần ba: bán giá nào thì lãi nhất?", "dang": "chao" },
+        { "noi": "Cô Tư bán bánh rán, mỗi cái lãi hai nghìn, ngày bán tám mươi cái. Tăng giá thì lãi hơn, nhưng khách lại bớt. Cô nên làm sao?", "bang": "Lãi 2 nghìn đồng một cái\nMỗi ngày bán 80 cái", "cho": 4 },
         { "xoa": true, "noi": "Cô để ý thấy cứ tăng một nghìn thì bán ít đi mười cái. Thử vài mức xem: lãi tăng dần, tới hai trăm năm mươi, rồi lại giảm.", "hinh": { "loai": "bang", "hang": [["Tăng", "0", "1", "2", "3", "4", "5"], ["Lãi", "160", "210", "240", "250", "240", "210"]] } },
         { "dang": "nghi", "noi": "Lên rồi lại xuống, giống tia nước vòi phun em đã gặp. Đỉnh ở đâu? Thử từng số thì mệt, và biết đâu tăng hai nghìn rưỡi còn hơn." },
         { "xoa": true, "noi": "Gọi x là số nghìn đồng cô tăng thêm. Khi ấy mỗi cái lãi hai cộng x, và cô bán được tám mươi trừ mười x cái.", "bang": "Lãi mỗi cái: $2 + x$ (nghìn đồng)\nBán được: $80 - 10x$ (cái)" },

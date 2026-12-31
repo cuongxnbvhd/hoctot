@@ -3,7 +3,8 @@
   "y": [
     { "id": "a", "ten": "Từ và âm: sáng Chủ nhật ngoài bãi biển",
       "giang": [
-        { "noi": "Chào em! Sáu giờ sáng, lớp Mai ra bãi biển nhặt rác. Mai vừa cúi xuống đã thấy một chú rùa con, cổ mắc vào cái vòng ni lông.", "bang": "🐢 🏖️\n**Environmental Protection**\nbảo vệ môi trường", "dang": "chao" },
+        { "mo": true, "noi": "Hôm nay mình học bài Trước, sau, trong lúc. Phần một: từ và âm, sáng Chủ nhật ngoài bãi biển.", "dang": "chao" },
+        { "noi": "Sáu giờ sáng, lớp Mai ra bãi biển nhặt rác. Mai vừa cúi xuống đã thấy một chú rùa con, cổ mắc vào cái vòng ni lông.", "bang": "🐢 🏖️\n**Environmental Protection**\nbảo vệ môi trường" },
         { "xoa": true, "noi": "Nam gỡ được cái vòng ra. Rùa con lật đật lách qua mấy mẩu san hô, bò về phía sóng.", "noi_theo": 4, "tu": [{ "c": "protect", "am": "/prəˈtekt/", "n": "bảo vệ", "tranh": "🛡️", "vd": "We must **protect** our rivers and trees." }, { "c": "coral", "am": "/ˈkɒrəl/", "n": "san hô", "vd": "The **coral** here is red and pink." }, { "c": "pollution", "am": "/pəˈluːʃn/", "n": "sự ô nhiễm", "tranh": "🏭", "vd": "There is a lot of **pollution** in big cities." }] },
         { "xoa": true, "noi": "Lẫn trong cát có cái can nhựa lạ, mùi hắc xì. Cô giáo la to: đừng đụng vào!", "noi_theo": 3, "tu": [{ "c": "plastic", "am": "/ˈplæstɪk/", "n": "nhựa", "vd": "Don't buy water in **plastic** bottles." }, { "c": "toxic", "am": "/ˈtɒksɪk/", "n": "độc hại", "tranh": "☠️", "vd": "This water is **toxic**, so don't drink it." }, { "c": "product", "am": "/ˈprɒdʌkt/", "n": "sản phẩm", "vd": "This **product** is good for your hair." }] },
         { "xoa": true, "noi": "Bác ngư dân kể: nhà của rùa ở dưới kia, mà giờ rùa còn ít lắm.", "noi_theo": 3, "tu": [{ "c": "habitat", "am": "/ˈhæbɪtæt/", "n": "nơi sinh sống", "vd": "The sea is the **habitat** of many animals." }, { "c": "endangered species", "am": "/ɪnˌdeɪndʒəd ˈspiːʃiːz/", "n": "loài sắp tuyệt chủng", "tranh": "🐼", "vd": "This bird is an **endangered species**." }] },
@@ -35,7 +36,8 @@
       ] },
     { "id": "b", "ten": "Đánh số cho hai việc",
       "giang": [
-        { "noi": "Chào em! Minh nấu mì gói lần đầu. Minh đổ gia vị, bỏ mì, rồi mới nhớ ra là chưa đổ nước. Nồi kêu xèo xèo, khói bay mù bếp!", "bang": "🍜 💨", "dang": "chao" },
+        { "mo": true, "noi": "Việc nào trước, việc nào sau, cứ đánh số là rõ. Mình tập ở phần hai của bài Trước, sau, trong lúc.", "dang": "chao" },
+        { "noi": "Minh nấu mì gói lần đầu. Minh đổ gia vị, bỏ mì, rồi mới nhớ ra là chưa đổ nước. Nồi kêu xèo xèo, khói bay mù bếp!", "bang": "🍜 💨" },
         { "xoa": true, "noi": "Làm gì cũng phải có trước có sau. Em nghe hai câu, xem việc nào làm trước.", "nghe": ["Wash your hands **before** you eat.", "You can eat **after** you wash your hands."], "cho": 5, "dang": "nghi" },
         { "noi": "Ở câu dưới, việc nào làm trước?", "doan": true, "chon": ["Ăn", "Rửa tay"], "dang": "nghi", "dap": ["Chữ ăn được nói trước, nhưng chưa chắc đã làm trước. Em xem chữ [after] đứng cạnh việc nào.", "Tinh ý lắm! Nói sau mà làm trước. Bí mật nằm ở chữ [after]."] },
         { "xoa": true, "noi": "Mẹo là đánh số. Việc đứng ngay sau [after] là số một. Việc đứng ngay sau [before] là số hai. Đánh xong là hết nhầm.", "bang": "after + 1️⃣\nbefore + 2️⃣\nYou can eat 2️⃣ **after** you wash your hands 1️⃣.\nWash your hands 1️⃣ **before** you eat 2️⃣." },
@@ -81,7 +83,8 @@
       ] },
     { "id": "c", "ten": "Until, as soon as: đèn đỏ, đèn xanh",
       "giang": [
-        { "noi": "Chào em! Ngã tư đèn đỏ. Mẹ chống chân đợi, Na ngồi sau nhìn chằm chằm cái đèn, tay nắm chặt áo mẹ, miệng đếm ba, hai, một...", "bang": "🛵 🔴 3 2 1", "dang": "chao" },
+        { "mo": true, "noi": "Đèn đỏ thì đợi, đèn xanh thì đi. Bài Trước, sau, trong lúc, phần ba: [until] và [as soon as].", "dang": "chao" },
+        { "noi": "Ngã tư đèn đỏ. Mẹ chống chân đợi, Na ngồi sau nhìn chằm chằm cái đèn, tay nắm chặt áo mẹ, miệng đếm ba, hai, một...", "bang": "🛵 🔴 3 2 1" },
         { "xoa": true, "noi": "Na nghe mẹ dặn hai câu. Một câu nói lúc đèn còn đỏ, một câu nói lúc đèn vừa xanh.", "nghe": ["Wait here **until** the light is green.", "We can go **as soon as** the light is green."], "cho": 6, "dang": "nghi" },
         { "noi": "Câu nào bảo mình đứng yên?", "doan": true, "chon": ["Câu có until", "Câu có as soon as"], "dang": "nghi", "dap": ["Đúng thế, [until] là cho tới khi. Cứ đợi mãi, đợi tới đúng lúc ấy thì thôi.", "Câu ấy là được đi rồi, xanh cái là phóng luôn. Đứng yên là câu kia cơ em."] },
         { "xoa": true, "noi": "[Until] là vạch dừng: việc kia kéo dài mãi, tới vạch thì hết. [As soon as] là tiếng còi: vừa có hiệu là làm ngay.", "cot": ["🛑 **until**\ncho tới khi\n━━━━━━🛑", "📣 **as soon as**\nngay khi\n📣➡️"] },

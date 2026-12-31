@@ -9,7 +9,8 @@
       "id": "a",
       "ten": "Bỏ dấu ngoặc",
       "giang": [
-        { "dang": "chao", "noi": "Chào em! Minh cầm một trăm nghìn đi mua quyển truyện giá ba mươi nghìn. Cô bán hàng bảo, hôm nay giảm năm nghìn. Minh còn lại bao nhiêu tiền?", "bang": "Có 100 nghìn. Giá 30 nghìn, giảm 5 nghìn" },
+        { "mo": true, "noi": "Chào em! Bài học hôm nay là Dấu ngoặc. Phần một, thầy chỉ em bỏ ngoặc mà không sai dấu.", "dang": "chao" },
+        { "noi": "Minh cầm một trăm nghìn đi mua quyển truyện giá ba mươi nghìn. Cô bán hàng bảo, hôm nay giảm năm nghìn. Minh còn lại bao nhiêu tiền?", "bang": "Có 100 nghìn. Giá 30 nghìn, giảm 5 nghìn" },
         { "noi": "Có hai bạn viết hai phép tính khác nhau. Theo em, phép tính nào hợp lý?", "doan": true, "chon": ["$100 - 30 - 5$", "$100 - 30 + 5$"], "dap": ["Trừ thêm năm nữa, thì hoá ra được giảm giá mà Minh lại tốn thêm tiền. Mình tính thật kỹ xem nhé.", "Em nghĩ thực tế đấy! Được giảm giá thì phải còn nhiều tiền hơn chứ. Mình tính thật kỹ xem có đúng không nhé."] },
         { "xoa": true, "noi": "Cách một, tính giá thật trước. Ba mươi bớt năm, còn hai mươi lăm. Một trăm trừ hai mươi lăm, còn bảy mươi lăm.", "bang": "$100 - (30 - 5) = 100 - 25 = 75$" },
         { "noi": "Cách hai, Minh đưa hẳn ba mươi, rồi cô trả lại năm. Cũng còn bảy mươi lăm. Được trả lại, nên là cộng năm.", "bang": "$100 - 30 + 5 = 75$" },
@@ -44,7 +45,8 @@
       "id": "b",
       "ten": "Tính nhanh nhờ nhóm số",
       "giang": [
-        { "dang": "chao", "noi": "Chào em! Thầy đố tính nhẩm: chín mươi bảy, cộng bốn mươi sáu, trừ chín mươi bảy. Đừng vội cộng. Em ngắm xem có gì hay không?", "bang": "$97 + 46 - 97$", "cho": 4 },
+        { "mo": true, "noi": "Em thích tính nhanh không? Bài Dấu ngoặc, phần hai, dạy em nhóm các số lại cho dễ tính.", "dang": "chao" },
+        { "noi": "Thầy đố tính nhẩm: chín mươi bảy, cộng bốn mươi sáu, trừ chín mươi bảy. Đừng vội cộng. Em ngắm xem có gì hay không?", "bang": "$97 + 46 - 97$", "cho": 4 },
         { "dang": "mung", "noi": "Chín mươi bảy vừa bước vào, lại bước ra, coi như chưa có gì. Còn đúng bốn mươi sáu. Chưa tới ba giây!", "bang": "$97 + 46 - 97 = 97 - 97 + 46 = 46$" },
         { "xoa": true, "noi": "Làm được thế, là nhờ trong một dãy cộng trừ, các số được đổi chỗ cho nhau. Chỉ có một điều kiện: đi đâu cũng mang theo dấu đứng trước mình.", "bang": "Đổi chỗ được, nhưng phải **mang theo dấu đứng trước**" },
         { "noi": "Giống như em đổi chỗ ngồi trong lớp, thì phải xách cặp của mình theo. Trừ hai mươi, chuyển đi đâu vẫn là trừ hai mươi.", "bang": "$35 - 20 + 65 = 35 + 65 - 20 = 80$" },

@@ -1,17 +1,7 @@
 {
 "giong": "Đoan Trang",
-"nhip": 0.729,
+"nhip": 0.735,
 "loi": {
-"Chào em! Hôm nay cô dạy em một món rất được việc: muốn xin gì, nói sao cho người lớn phải gật đầu.": {
-"f": "van/8d536808f0.mp3",
-"d": 7.09,
-"m": [
-[
-2,
-1.26
-]
-]
-},
 "Nam với Hà cùng xin nuôi mèo. Mỗi bạn nói một câu. Em đọc thử hai câu trên bảng xem.": {
 "f": "van/5a38607e38.mp3",
 "d": 5.37,
@@ -235,16 +225,6 @@
 ]
 ]
 },
-"Bài trước em nói được ý kiến kèm lí do rồi. Hôm nay cô chỉ em viết đúng bốn câu thôi, mà ai đọc cũng gật gù.": {
-"f": "van/8cbee40b03.mp3",
-"d": 6.46,
-"m": [
-[
-11,
-2.88
-]
-]
-},
 "Đề bài là: học sinh có nên làm việc nhà không? Em đọc hai bài này đã nhé, đọc xong cô mới hỏi.": {
 "f": "van/5344c047b4.mp3",
 "d": 6.8,
@@ -463,20 +443,6 @@
 [
 14,
 4.38
-]
-]
-},
-"Chào em! Sáng nay mẹ Nam thấy trên cửa tủ lạnh một mẩu giấy. Trên giấy có đúng năm chữ, mà mẹ đọc mãi không hiểu.": {
-"f": "van/b0b94ef35b.mp3",
-"d": 7.9,
-"m": [
-[
-2,
-1.32
-],
-[
-14,
-4.65
 ]
 ]
 },
@@ -887,16 +853,6 @@
 [
 12,
 4.27
-]
-]
-},
-"Hôm nay cô có một câu đúng mà dở. Đủ ai, đủ làm gì, chẳng sai dấu nào, thế mà đọc xong chẳng thấy gì.": {
-"f": "van/debabfbe27.mp3",
-"d": 7.37,
-"m": [
-[
-9,
-2.61
 ]
 ]
 },
@@ -2272,16 +2228,6 @@
 "d": 6.88,
 "m": []
 },
-"Hôm trước em chọn được một hình ảnh trong thơ rồi. Hôm nay mình viết thành một đoạn năm câu, đọc lên là thấy có em ở trong đó.": {
-"f": "van/3c99982f2e.mp3",
-"d": 7.15,
-"m": [
-[
-11,
-3.19
-]
-]
-},
 "Hai bạn cùng viết về bài ca dao hoa sen. Em đọc cả hai đoạn đã nhé.": {
 "f": "van/490c897b0b.mp3",
 "d": 4.13,
@@ -3208,24 +3154,6 @@
 [
 21,
 6.5
-]
-]
-},
-"Chào em! Em bé nhà Hà mới tập nói. Cả ngày nó chỉ nói ba tiếng: bà, cơm, mèo. Vậy mà cả nhà ai cũng hiểu.": {
-"f": "van/ec454c7375.mp3",
-"d": 8.52,
-"m": [
-[
-2,
-1.17
-],
-[
-9,
-3.01
-],
-[
-19,
-6.01
 ]
 ]
 },
@@ -11813,20 +11741,6 @@
 ]
 ]
 },
-"Em có quen ai đi đâu cũng khoe mình giỏi nhất không? Hôm nay cô giới thiệu một bạn như thế. Bạn ấy là một con dế.": {
-"f": "van/763093e205.mp3",
-"d": 6.7,
-"m": [
-[
-12,
-3.4
-],
-[
-21,
-5.59
-]
-]
-},
 "Em đoán xem, bạn dế ấy lấy gì ra mà khoe?": {
 "f": "van/4852f74d9b.mp3",
 "d": 3.0,
@@ -12447,16 +12361,6 @@
 [
 22,
 5.74
-]
-]
-},
-"Em có bao giờ thích một thứ tới mức chỉ muốn giữ cho riêng mình không? Hôm nay có hai anh em mê một con chim như thế.": {
-"f": "van/a41fe54fc6.mp3",
-"d": 6.36,
-"m": [
-[
-16,
-4.31
 ]
 ]
 },
@@ -17732,28 +17636,6 @@
 [
 6,
 2.35
-]
-]
-},
-"Chào em lên lớp chín! Tan học, Nam ra lấy xe. Chú giữ xe hỏi: xe cháu là xe nào? Nam đáp: dạ, xe đạp ạ. Chú nhìn quanh, cả bãi toàn xe đạp.": {
-"f": "van/97c7f69928.mp3",
-"d": 10.74,
-"m": [
-[
-5,
-1.89
-],
-[
-11,
-3.82
-],
-[
-20,
-6.24
-],
-[
-26,
-7.92
 ]
 ]
 },
@@ -32326,6 +32208,1836 @@
 [
 24,
 8.31
+]
+]
+},
+"Chào em! Hôm nay cô trò mình học bài Nêu ý kiến của em. Phần một: nói ý kiến, kèm luôn lí do.": {
+"f": "van/7f37794c58.mp3",
+"d": 6.8,
+"m": [
+[
+2,
+1.1
+],
+[
+14,
+4.08
+]
+]
+},
+"Học được điều này lợi lắm em: muốn xin gì, em biết nói sao cho người lớn phải gật đầu.": {
+"f": "van/ef3047d8e1.mp3",
+"d": 5.83,
+"m": []
+},
+"Vẫn là bài Nêu ý kiến của em, giờ sang phần hai. Có bốn chữ phải thuộc: Ý, Lí, Ví, Kết.": {
+"f": "van/b32cbb696e.mp3",
+"d": 7.71,
+"m": [
+[
+12,
+4.02
+]
+]
+},
+"Phần trước em nói được ý kiến kèm lí do rồi. Hôm nay cô chỉ em viết đúng bốn câu thôi, mà ai đọc cũng gật gù.": {
+"f": "van/46d6959270.mp3",
+"d": 6.49,
+"m": [
+[
+11,
+2.92
+]
+]
+},
+"Hôm nay mình học bài Câu đủ ý, đúng dấu. Phần một: câu nào cũng phải trả lời được hai điều, ai và làm gì.": {
+"f": "van/eacf5fa978.mp3",
+"d": 7.33,
+"m": [
+[
+10,
+3.64
+]
+]
+},
+"Sáng nay mẹ Nam thấy trên cửa tủ lạnh một mẩu giấy. Trên giấy có đúng năm chữ, mà mẹ đọc mãi không hiểu.": {
+"f": "van/46a057edb0.mp3",
+"d": 6.59,
+"m": [
+[
+12,
+3.36
+]
+]
+},
+"Em ơi, học tiếp bài Câu đủ ý, đúng dấu nhé. Phần hai: đặt dấu chấm, dấu phẩy cho đúng chỗ.": {
+"f": "van/1040d44fdf.mp3",
+"d": 7.49,
+"m": [
+[
+11,
+4.41
+]
+]
+},
+"Chào em! Tên bài hôm nay là Thêm chi tiết cho câu. Phần một, cô chỉ em hỏi thêm vài điều cho câu rõ hơn.": {
+"f": "van/76308bff4b.mp3",
+"d": 7.13,
+"m": [
+[
+2,
+1.38
+],
+[
+12,
+3.8
+]
+]
+},
+"Cô có một câu đúng mà dở. Đủ ai, đủ làm gì, chẳng sai dấu nào, thế mà đọc xong chẳng thấy gì.": {
+"f": "van/96b1d53531.mp3",
+"d": 7.2,
+"m": [
+[
+7,
+2.29
+]
+]
+},
+"Mắt, tai, mũi, tay, hôm nay dùng hết em nhé. Bài Thêm chi tiết cho câu, phần hai: tả bằng các giác quan.": {
+"f": "van/fefd30ac09.mp3",
+"d": 7.59,
+"m": [
+[
+10,
+4.34
+]
+]
+},
+"Chào em nhé! Mình tập Kể một chuyện nhỏ. Phần một dễ mà hay quên: kể cho đúng thứ tự.": {
+"f": "van/c39036448b.mp3",
+"d": 5.68,
+"m": [
+[
+3,
+1.43
+],
+[
+9,
+3.19
+]
+]
+},
+"Kể đúng thứ tự rồi, giờ kể cho hay. Bài Kể một chuyện nhỏ, phần hai: kể sao cho người ta như nhìn thấy.": {
+"f": "van/f796baf65f.mp3",
+"d": 7.38,
+"m": [
+[
+9,
+3.3
+]
+]
+},
+"Cô chào em! Hôm nay học bài Nối câu cho liền mạch. Trước hết: thay chữ cho khỏi lặp.": {
+"f": "van/caac6d7a69.mp3",
+"d": 5.59,
+"m": [
+[
+3,
+1.39
+],
+[
+12,
+3.7
+]
+]
+},
+"Mình học tiếp bài Nối câu cho liền mạch nào em. Phần hai: những chữ nối giữa các câu.": {
+"f": "van/07c96fd7a2.mp3",
+"d": 5.35,
+"m": [
+[
+11,
+3.04
+]
+]
+},
+"Hôm nay mình tập viết Cảm nghĩ về bài thơ. Phần một nhẹ thôi: chọn một hình ảnh mình thích.": {
+"f": "van/5cb660443f.mp3",
+"d": 4.98,
+"m": [
+[
+10,
+2.61
+]
+]
+},
+"Bài Cảm nghĩ về bài thơ sang phần hai rồi em: viết một đoạn cảm nghĩ, vừa đúng năm câu.": {
+"f": "van/99cbdb9cfb.mp3",
+"d": 5.61,
+"m": []
+},
+"Hôm trước em chọn được một hình ảnh trong thơ rồi. Từ hình ảnh ấy, mình viết sao cho đọc lên là thấy có em ở trong đó.": {
+"f": "van/b6837867e5.mp3",
+"d": 7.46,
+"m": [
+[
+11,
+3.23
+]
+]
+},
+"Chào em! Bài học hôm nay là Câu chủ đề của đoạn. Đọc một đoạn, mình đi tìm câu quan trọng nhất.": {
+"f": "van/18dd2f164d.mp3",
+"d": 6.5,
+"m": [
+[
+2,
+1.36
+],
+[
+12,
+3.87
+]
+]
+},
+"Học tiếp bài Câu chủ đề của đoạn em nhé. Phần hai có hai kiểu đoạn: diễn dịch và quy nạp.": {
+"f": "van/ec7856d5e4.mp3",
+"d": 5.7,
+"m": [
+[
+10,
+2.58
+]
+]
+},
+"Cô trò mình sang bài Đoạn văn hoàn chỉnh. Phần một thêm hai kiểu đoạn nữa: song song và phối hợp.": {
+"f": "van/48d6a461c4.mp3",
+"d": 6.02,
+"m": [
+[
+9,
+2.61
+]
+]
+},
+"Bài cuối của núi này rồi đấy em. Đoạn văn hoàn chỉnh, phần hai: viết đoạn tám câu có bằng chứng.": {
+"f": "van/58473e357e.mp3",
+"d": 6.6,
+"m": [
+[
+8,
+2.5
+]
+]
+},
+"Chào em! Mình sang núi mới bằng bài Từ và nghĩa của từ. Phần một: từ đơn, từ ghép, từ láy.": {
+"f": "van/68a847c2c9.mp3",
+"d": 7.5,
+"m": [
+[
+2,
+1.15
+],
+[
+13,
+4.41
+]
+]
+},
+"Em bé nhà Hà mới tập nói. Cả ngày nó chỉ nói ba tiếng: bà, cơm, mèo. Vậy mà cả nhà ai cũng hiểu.": {
+"f": "van/b587d2be13.mp3",
+"d": 7.59,
+"m": [
+[
+7,
+2.34
+],
+[
+17,
+5.04
+]
+]
+},
+"Gặp chữ lạ thì em làm gì? Bài Từ và nghĩa của từ, phần hai: đoán nghĩa nhờ những chữ đứng cạnh.": {
+"f": "van/e4f07b90a5.mp3",
+"d": 6.11,
+"m": [
+[
+7,
+2.16
+]
+]
+},
+"Hôm nay cô dạy em bài Một chữ, nhiều nghĩa. Phần một: từ nhiều nghĩa khác từ đồng âm ở chỗ nào?": {
+"f": "van/31705ee6da.mp3",
+"d": 6.37,
+"m": [
+[
+10,
+3.5
+]
+]
+},
+"Chọn sai một chữ là người ta hiểu sang chuyện khác. Bài Một chữ, nhiều nghĩa, phần hai: chọn chữ cho hợp chỗ.": {
+"f": "van/10830f3bbb.mp3",
+"d": 6.51,
+"m": [
+[
+11,
+2.9
+]
+]
+},
+"Chào em! Hôm nay học bài Hán Việt và thành ngữ. Trước hết là những tiếng Hán Việt hay gặp.": {
+"f": "van/afad209c62.mp3",
+"d": 5.56,
+"m": [
+[
+2,
+1.19
+],
+[
+11,
+3.77
+]
+]
+},
+"Bài Hán Việt và thành ngữ, phần hai, vui lắm em ạ: toàn những thành ngữ đề thi hay hỏi.": {
+"f": "van/baf4967ed2.mp3",
+"d": 5.8,
+"m": []
+},
+"Hôm nay học bài Cụm từ và trạng ngữ em nhé. Phần một: cho một từ nở ra thành cả một cụm.": {
+"f": "van/6e79cb1896.mp3",
+"d": 5.58,
+"m": [
+[
+11,
+2.84
+]
+]
+},
+"Bài Cụm từ và trạng ngữ, phần hai, có một thứ rất hay bị quên: trạng ngữ, cho biết lúc nào, ở đâu.": {
+"f": "van/d4ede2f6ae.mp3",
+"d": 6.76,
+"m": []
+},
+"Chào em nhé! Hôm nay mình học bài So sánh, nhân hoá. Muốn so sánh thì phải tìm chỗ giống nhau.": {
+"f": "van/bb62d8fdaf.mp3",
+"d": 6.8,
+"m": [
+[
+3,
+1.44
+],
+[
+12,
+4.83
+]
+]
+},
+"Học tiếp bài So sánh, nhân hoá nào em. Phần hai là nhân hoá: cho đồ vật, con vật vui buồn như người.": {
+"f": "van/3443fbc473.mp3",
+"d": 7.15,
+"m": [
+[
+9,
+3.41
+]
+]
+},
+"Phần ba của bài So sánh, nhân hoá rất cần khi đi thi. Em tập viết ba câu nêu tác dụng.": {
+"f": "van/455e8e2d41.mp3",
+"d": 6.38,
+"m": [
+[
+13,
+4.45
+]
+]
+},
+"Bài hôm nay tên là Ẩn dụ, hoán dụ. Phần một: ẩn dụ là so sánh, mà giấu đi một bên.": {
+"f": "van/8ecd0e1abb.mp3",
+"d": 5.82,
+"m": [
+[
+9,
+2.78
+]
+]
+},
+"Ẩn dụ học rồi, giờ tới người anh em của nó. Bài Ẩn dụ, hoán dụ, phần hai: hoán dụ là gì, làm sao khỏi lẫn?": {
+"f": "van/392325588e.mp3",
+"d": 8.62,
+"m": [
+[
+11,
+3.84
+]
+]
+},
+"Hôm nay cô có bài Lặp, nói quá, nói tránh. Phần một: điệp ngữ và liệt kê.": {
+"f": "van/dba9855764.mp3",
+"d": 5.5,
+"m": [
+[
+10,
+3.2
+]
+]
+},
+"Có khi nói quá lên, có khi nói nhẹ đi. Đó là phần hai của bài Lặp, nói quá, nói tránh.": {
+"f": "van/d47f678894.mp3",
+"d": 6.77,
+"m": [
+[
+10,
+3.5
+]
+]
+},
+"Em ơi, bài Lặp, nói quá, nói tránh còn phần ba: đảo ngữ, và câu hỏi tu từ.": {
+"f": "van/1175fbbb15.mp3",
+"d": 5.63,
+"m": []
+},
+"Hôm nay cô trò mình học bài Những loại từ hay hỏi. Phần một: từ tượng hình, từ tượng thanh.": {
+"f": "van/226aca4bb2.mp3",
+"d": 5.93,
+"m": [
+[
+12,
+3.22
+]
+]
+},
+"Có bốn cái tên nghe na ná nhau: số từ, phó từ, trợ từ, thán từ. Đó là phần hai của bài Những loại từ hay hỏi.": {
+"f": "van/c67d676f38.mp3",
+"d": 8.0,
+"m": [
+[
+16,
+4.86
+]
+]
+},
+"Mỗi vùng một tiếng, mỗi nhóm một kiểu nói. Bài Những loại từ hay hỏi, phần ba: từ địa phương, biệt ngữ.": {
+"f": "van/d710216130.mp3",
+"d": 8.06,
+"m": [
+[
+9,
+3.8
+]
+]
+},
+"Cô chào em! Bài hôm nay là Câu, ý ngầm và dấu câu. Phần một: câu kể, câu hỏi, câu khiến, câu cảm.": {
+"f": "van/948ef3a107.mp3",
+"d": 7.91,
+"m": [
+[
+3,
+1.25
+],
+[
+13,
+4.03
+]
+]
+},
+"Người ta nói thế, mà ý có đúng thế không? Bài Câu, ý ngầm và dấu câu, phần hai: nói thẳng và nói ý.": {
+"f": "van/6aff42f419.mp3",
+"d": 6.75,
+"m": [
+[
+10,
+3.13
+]
+]
+},
+"Dấu câu nhỏ xíu mà đề hay hỏi lắm. Bài Câu, ý ngầm và dấu câu, phần ba: bốn dấu câu hay gặp.": {
+"f": "van/596db625bf.mp3",
+"d": 6.54,
+"m": [
+[
+9,
+2.7
+]
+]
+},
+"Chào em! Hôm nay học bài Đọc truyện. Câu hỏi đầu tiên khi đọc: ai kể, và kể chuyện ai?": {
+"f": "van/8cd25ae480.mp3",
+"d": 7.39,
+"m": [
+[
+2,
+1.53
+],
+[
+8,
+3.26
+]
+]
+},
+"Mình đọc tiếp nào em. Bài Đọc truyện, phần hai: nhân vật là người thế nào?": {
+"f": "van/4a03bcf879.mp3",
+"d": 5.01,
+"m": [
+[
+5,
+1.87
+]
+]
+},
+"Truyện dài mấy trang, gói trong ba câu, được không em? Bài Đọc truyện, phần ba, dạy em tóm tắt.": {
+"f": "van/1a2bcb4c9b.mp3",
+"d": 6.4,
+"m": [
+[
+11,
+2.86
+]
+]
+},
+"Em có thích nghe chuyện ngày xửa ngày xưa không? Bài Truyền thuyết, cổ tích, phần một: chi tiết thần kì để làm gì?": {
+"f": "van/5207aef441.mp3",
+"d": 7.07,
+"m": [
+[
+10,
+2.78
+]
+]
+},
+"Đằng sau chuyện kể, người xưa gửi gắm điều gì? Mình tìm trong phần hai của bài Truyền thuyết, cổ tích.": {
+"f": "van/0168796d03.mp3",
+"d": 6.59,
+"m": [
+[
+10,
+3.77
+]
+]
+},
+"Hôm nay mình học bài Ngụ ngôn, truyện cười. Phần một: đi tìm bài học giấu trong chuyện.": {
+"f": "van/eec9c2d225.mp3",
+"d": 5.09,
+"m": [
+[
+9,
+2.7
+]
+]
+},
+"Bài Ngụ ngôn, truyện cười, phần hai, em được cười thoải mái. Cười xong thì hỏi: mình cười ai, và vì sao cười?": {
+"f": "van/18104c9272.mp3",
+"d": 7.41,
+"m": [
+[
+12,
+4.44
+]
+]
+},
+"Chào em! Tên bài hôm nay là Đọc thơ. Phần một nghe bằng tai: thể thơ, vần và nhịp.": {
+"f": "van/6e6e7ec397.mp3",
+"d": 6.03,
+"m": [
+[
+2,
+1.19
+],
+[
+9,
+2.94
+]
+]
+},
+"Đọc thơ mà như nghe ai đó thủ thỉ. Bài Đọc thơ, phần hai: ai nói với ai, lòng ra sao?": {
+"f": "van/b2c4ff263f.mp3",
+"d": 6.09,
+"m": [
+[
+9,
+2.28
+]
+]
+},
+"Cô chào em! Hôm nay học bài Kí và tản văn. Đọc kí thì nhớ ba câu hỏi: đi đâu, thấy gì, nghĩ gì.": {
+"f": "van/3907e2b782.mp3",
+"d": 7.19,
+"m": [
+[
+3,
+1.38
+],
+[
+11,
+3.32
+]
+]
+},
+"Bài Kí và tản văn, phần hai, em đọc chậm thôi nhé. Mình xem tác giả ngắm cái gì, quý ở đâu.": {
+"f": "van/1f1cf68c5e.mp3",
+"d": 7.33,
+"m": [
+[
+12,
+4.71
+]
+]
+},
+"Chào em! Bài hôm nay là Thơ Đường luật, trào phúng. Phần một: tám câu thơ gói một nỗi lòng.": {
+"f": "van/4610e1b2b4.mp3",
+"d": 6.52,
+"m": [
+[
+2,
+1.28
+],
+[
+11,
+4.08
+]
+]
+},
+"Có tiếng cười nào mà lại đau không em? Bài Thơ Đường luật, trào phúng, phần hai: cười mà đau.": {
+"f": "van/37d9cba1fa.mp3",
+"d": 6.39,
+"m": [
+[
+9,
+2.44
+]
+]
+},
+"Hôm nay mình học bài Đọc văn nghị luận. Cô ví nó như cái bàn: có mặt bàn, và những cái chân.": {
+"f": "van/19ccae2372.mp3",
+"d": 6.69,
+"m": [
+[
+9,
+2.61
+]
+]
+},
+"Bút chì đâu rồi em? Bài Đọc văn nghị luận, phần hai: vẽ bản đồ cho một bài văn.": {
+"f": "van/d88ef54357.mp3",
+"d": 6.28,
+"m": [
+[
+5,
+1.86
+]
+]
+},
+"Chào em! Bài học hôm nay là Văn bản thông tin. Phần một: đọc nhanh mà vẫn tìm trúng.": {
+"f": "van/8e8b4a32d0.mp3",
+"d": 5.64,
+"m": [
+[
+2,
+1.07
+],
+[
+11,
+3.31
+]
+]
+},
+"Em ơi, bài Văn bản thông tin còn phần hai: hình, số, sơ đồ cũng biết nói, mình học cách đọc nhé.": {
+"f": "van/a51df26c95.mp3",
+"d": 7.31,
+"m": []
+},
+"Cô chào em! Hôm nay học bài Làm phần đọc hiểu trong đề. Gặp câu trắc nghiệm thì loại dần.": {
+"f": "van/345b34e667.mp3",
+"d": 5.58,
+"m": [
+[
+3,
+1.27
+],
+[
+13,
+4.04
+]
+]
+},
+"Hết trắc nghiệm thì tới tự luận. Bài Làm phần đọc hiểu trong đề, phần hai: viết ba đến năm câu.": {
+"f": "van/5034ca90da.mp3",
+"d": 6.52,
+"m": [
+[
+7,
+2.4
+]
+]
+},
+"Phần ba của bài Làm phần đọc hiểu trong đề: nêu thông điệp bằng lời của em, đừng chép câu có sẵn.": {
+"f": "van/5ffbebe06a.mp3",
+"d": 6.58,
+"m": []
+},
+"Chào em! Núi này mình tập viết cả bài văn. Mở đầu là Từ đoạn lên bài: bài văn nào cũng có ba phần.": {
+"f": "van/6bf6ff52a0.mp3",
+"d": 7.11,
+"m": [
+[
+2,
+1.39
+],
+[
+10,
+3.74
+]
+]
+},
+"Hôm nay học tiếp bài Từ đoạn lên bài. Phần hai là mở bài: làm sao gọi người đọc bước vào?": {
+"f": "van/f97173b3b7.mp3",
+"d": 5.88,
+"m": [
+[
+9,
+2.66
+]
+]
+},
+"Mở bài rồi thì viết gì nữa? Bài Từ đoạn lên bài, phần ba: thân bài, rồi kết bài.": {
+"f": "van/260859a307.mp3",
+"d": 6.24,
+"m": [
+[
+7,
+2.22
+]
+]
+},
+"Chào em! Hôm nay học bài Kể một trải nghiệm. Khỏi cần chuyện to tát, em chọn một chuyện nhỏ của mình thôi.": {
+"f": "van/74eb365fc8.mp3",
+"d": 7.27,
+"m": [
+[
+2,
+1.33
+],
+[
+10,
+3.33
+]
+]
+},
+"Chỗ nào nên kể nhanh, chỗ nào nên kể chậm? Bài Kể một trải nghiệm, phần hai: tới chỗ rẽ thì quay chậm.": {
+"f": "van/81999d21a5.mp3",
+"d": 7.68,
+"m": [
+[
+10,
+3.74
+]
+]
+},
+"Phần ba của bài Kể một trải nghiệm đây em: kể một chuyến đi, mà đừng đọc như loa báo giờ tàu.": {
+"f": "van/4583d65218.mp3",
+"d": 5.9,
+"m": []
+},
+"Bài hôm nay tên là Tả cảnh, tả lòng mình. Tả cảnh thì lùi ra xa, rồi tiến lại gần.": {
+"f": "van/e559244bd3.mp3",
+"d": 5.36,
+"m": [
+[
+10,
+3.18
+]
+]
+},
+"Trong nhà, em thương ai nhất? Bài Tả cảnh, tả lòng mình, phần hai: viết về một người em thương.": {
+"f": "van/4318ea79bf.mp3",
+"d": 6.75,
+"m": [
+[
+6,
+2.82
+]
+]
+},
+"Hôm nay em được đóng vai đấy! Bài Kể lại theo cách của em, phần một: đóng vai, kể lại truyện cổ tích.": {
+"f": "van/76ec462739.mp3",
+"d": 6.71,
+"m": [
+[
+7,
+2.05
+]
+]
+},
+"Lần này không phải cổ tích nữa. Bài Kể lại theo cách của em, phần hai: kể chuyện thật về một người xưa.": {
+"f": "van/d9e3b36861.mp3",
+"d": 6.47,
+"m": [
+[
+7,
+2.34
+]
+]
+},
+"Cô trò mình sang bài Bàn một chuyện đời sống. Phần một: tán thành, nhưng đừng chỉ vỗ tay theo.": {
+"f": "van/08d56edd2f.mp3",
+"d": 5.63,
+"m": [
+[
+10,
+2.81
+]
+]
+},
+"Không đồng ý thì nói sao cho phải? Bài Bàn một chuyện đời sống, phần hai: bẻ ý kiến, không bẻ người.": {
+"f": "van/2c0af00167.mp3",
+"d": 6.02,
+"m": [
+[
+8,
+2.19
+]
+]
+},
+"Phần ba của bài Bàn một chuyện đời sống, em ạ: viết về một thói xấu, để người ta muốn bỏ.": {
+"f": "van/3bd25601f0.mp3",
+"d": 6.63,
+"m": []
+},
+"Hôm nay mình tập Viết về một truyện. Phần một: phân tích một nhân vật em đã gặp.": {
+"f": "van/bc0c6ace84.mp3",
+"d": 5.02,
+"m": [
+[
+8,
+2.63
+]
+]
+},
+"Một nhân vật thì em viết được rồi. Bài Viết về một truyện, phần hai: mình phân tích cả truyện.": {
+"f": "van/05593d0818.mp3",
+"d": 6.21,
+"m": [
+[
+8,
+2.55
+]
+]
+},
+"Chào em nhé! Bài hôm nay là Viết về một bài thơ. Phần một: phân tích một bài thơ Đường luật.": {
+"f": "van/c6203fa17c.mp3",
+"d": 5.81,
+"m": [
+[
+3,
+1.47
+],
+[
+12,
+3.94
+]
+]
+},
+"Học nốt bài Viết về một bài thơ em nhé. Phần hai: phân tích một bài thơ trào phúng.": {
+"f": "van/e25e678e1b.mp3",
+"d": 5.02,
+"m": [
+[
+10,
+2.45
+]
+]
+},
+"Chào em! Hôm nay học bài Giới thiệu, tường trình. Phần một: nói sao cho người chưa biết cũng hiểu.": {
+"f": "van/8f8543a605.mp3",
+"d": 6.24,
+"m": [
+[
+2,
+1.36
+],
+[
+10,
+3.92
+]
+]
+},
+"Em thấy cầu vồng bao giờ chưa? Bài Giới thiệu, tường trình, phần hai: giải thích vì sao lại có cầu vồng.": {
+"f": "van/7d75655b50.mp3",
+"d": 6.17,
+"m": [
+[
+7,
+2.06
+]
+]
+},
+"Bài Giới thiệu, tường trình tới phần ba rồi em: viết một bản tường trình, chuyện sao kể vậy.": {
+"f": "van/aa0c3eaf0a.mp3",
+"d": 6.13,
+"m": []
+},
+"Muốn xin điều gì cho cả lớp thì viết thế nào? Bài Giới thiệu, tường trình, phần bốn: bản kiến nghị.": {
+"f": "van/5697af9580.mp3",
+"d": 6.14,
+"m": [
+[
+11,
+2.93
+]
+]
+},
+"Sắp tới đỉnh núi rồi em! Bài hôm nay là Làm trọn một đề. Phần một: đọc đề và chia giờ.": {
+"f": "van/78161bc8f5.mp3",
+"d": 6.1,
+"m": [
+[
+6,
+1.98
+],
+[
+14,
+4.01
+]
+]
+},
+"Còn năm phút cuối, em làm gì? Bài Làm trọn một đề, phần hai: để dành năm phút ấy mà soát bài.": {
+"f": "van/a6dfa4a69d.mp3",
+"d": 6.97,
+"m": [
+[
+7,
+2.98
+]
+]
+},
+"Chào em, mình bắt đầu Văn lớp chín nhé. Bài đầu tiên là Câu trả lời ngắn. Đề hỏi thể thơ, từ ngữ thì chỉ cho đúng chỗ.": {
+"f": "van/7d7686b105.mp3",
+"d": 8.27,
+"m": [
+[
+9,
+3.12
+],
+[
+17,
+5.37
+]
+]
+},
+"Tan học, Nam ra lấy xe. Chú giữ xe hỏi: xe cháu là xe nào? Nam đáp: dạ, xe đạp ạ. Chú nhìn quanh, cả bãi toàn xe đạp.": {
+"f": "van/c79420dcbd.mp3",
+"d": 10.91,
+"m": [
+[
+6,
+2.48
+],
+[
+15,
+5.56
+],
+[
+21,
+8.65
+]
+]
+},
+"Mình học tiếp bài Câu trả lời ngắn. Phần hai, hỏi phép tu từ thì đáp đủ ba thứ: tên, chữ, tác dụng.": {
+"f": "van/b7132f8125.mp3",
+"d": 8.13,
+"m": [
+[
+8,
+2.37
+]
+]
+},
+"Bài Câu trả lời ngắn còn phần ba em ạ: đọc một dòng thơ, nói xem nó muốn gửi điều gì.": {
+"f": "van/ba64d9036f.mp3",
+"d": 5.58,
+"m": []
+},
+"Hôm nay câu trả lời dài hơn rồi. Bài Trả lời năm đến bảy dòng, phần một: nêu thông điệp, kèm một chuyện thật.": {
+"f": "van/c2c9cf3ed4.mp3",
+"d": 7.08,
+"m": [
+[
+8,
+2.25
+]
+]
+},
+"Bài Trả lời năm đến bảy dòng, phần hai, có hai kiểu câu hỏi: em đồng ý không, và đọc xong em nghĩ khác đi điều gì?": {
+"f": "van/327c48350a.mp3",
+"d": 7.89,
+"m": []
+},
+"Cô chào em! Bài hôm nay là Từ tám câu lên hai trăm chữ. Phần một: hai trăm chữ thì dài chừng nào?": {
+"f": "van/eb81d24635.mp3",
+"d": 6.82,
+"m": [
+[
+3,
+1.66
+],
+[
+14,
+4.38
+]
+]
+},
+"Viết dài thì dễ, viết dày mới khó. Bài Từ tám câu lên hai trăm chữ, phần hai: viết dày mà không độn.": {
+"f": "van/fba1450312.mp3",
+"d": 7.02,
+"m": [
+[
+8,
+3.27
+]
+]
+},
+"Hôm nay cô dạy em Phân tích bốn dòng thơ. Việc đầu tiên là tìm chữ đắt.": {
+"f": "van/3fcb2aa722.mp3",
+"d": 4.83,
+"m": [
+[
+10,
+3.53
+]
+]
+},
+"Có chữ đắt trong tay rồi. Bài Phân tích bốn dòng thơ, phần hai: mình dựng thành đoạn.": {
+"f": "van/c0d106413f.mp3",
+"d": 5.05,
+"m": [
+[
+6,
+2.0
+]
+]
+},
+"Chào em! Hôm nay học bài Phân tích cả bài thơ. Phần một, đọc kĩ xem đề hỏi gì: nội dung hay nghệ thuật.": {
+"f": "van/ac3d2cfe59.mp3",
+"d": 7.48,
+"m": [
+[
+2,
+1.27
+],
+[
+11,
+3.95
+]
+]
+},
+"Bài Phân tích cả bài thơ, phần hai, có một lời dặn thôi: chọn hai, ba chỗ, đừng đi hết.": {
+"f": "van/0ddb9989e7.mp3",
+"d": 7.04,
+"m": []
+},
+"Cô chào em! Bài hôm nay là Cảm nghĩ về một bài thơ. Phần một: cảm nghĩ khác phân tích ở đâu?": {
+"f": "van/0c792aa4e6.mp3",
+"d": 6.11,
+"m": [
+[
+3,
+1.37
+],
+[
+13,
+3.9
+]
+]
+},
+"Viết cảm nghĩ mà không cần than ôi, được không em? Đó là phần hai của bài Cảm nghĩ về một bài thơ.": {
+"f": "van/c96238a7e2.mp3",
+"d": 6.09,
+"m": [
+[
+11,
+3.77
+]
+]
+},
+"Chào em! Mình sang bài Nhân vật, chi tiết trong truyện. Phần một: đề cần gì ở nhân vật thì nói đúng điều ấy.": {
+"f": "van/06b626d7cd.mp3",
+"d": 7.83,
+"m": [
+[
+2,
+1.59
+],
+[
+11,
+3.1
+]
+]
+},
+"Một chi tiết nhỏ xíu mà nói được điều rất lớn. Bài Nhân vật, chi tiết trong truyện, phần hai.": {
+"f": "van/38706217f0.mp3",
+"d": 6.56,
+"m": [
+[
+11,
+3.31
+]
+]
+},
+"Hôm nay cô trò mình học bài Bàn một chuyện đời sống. Phần một: đọc đề, khoanh đúng một việc.": {
+"f": "van/1741dc6451.mp3",
+"d": 5.84,
+"m": [
+[
+12,
+3.03
+]
+]
+},
+"Nói suông thì ai tin? Bài Bàn một chuyện đời sống, phần hai: viết đoạn có bằng chứng, có đáp lại.": {
+"f": "van/8d55bb2768.mp3",
+"d": 6.96,
+"m": [
+[
+5,
+2.09
+]
+]
+},
+"Em nhìn đồng hồ chưa? Bài hôm nay là Làm câu đoạn văn đúng giờ. Phần một: chia giờ, bám đồng hồ.": {
+"f": "van/73b0c0606d.mp3",
+"d": 6.3,
+"m": [
+[
+5,
+1.79
+],
+[
+15,
+4.1
+]
+]
+},
+"Viết xong chưa phải là xong đâu em. Bài Làm câu đoạn văn đúng giờ, phần hai: soát hai phút, rồi tự chấm thử.": {
+"f": "van/adb33642b9.mp3",
+"d": 7.38,
+"m": [
+[
+8,
+2.19
+]
+]
+},
+"Tới lúc làm trọn vẹn rồi em. Bài Làm câu đoạn văn đúng giờ, phần ba: gặp một bài thơ lạ.": {
+"f": "van/e0155e4a21.mp3",
+"d": 6.27,
+"m": [
+[
+7,
+2.39
+]
+]
+},
+"Chào em! Hôm nay mình học bài Đọc đề, tìm ý. Đọc đề xong phải trả lời được: đề giao em việc gì?": {
+"f": "van/286b68e319.mp3",
+"d": 7.57,
+"m": [
+[
+2,
+1.3
+],
+[
+11,
+3.37
+]
+]
+},
+"Không biết viết gì thì cứ hỏi. Bài Đọc đề, tìm ý, phần hai: bốn câu hỏi để tìm ý.": {
+"f": "van/c13ad4bc3e.mp3",
+"d": 6.16,
+"m": [
+[
+7,
+2.13
+]
+]
+},
+"Cô chào em! Tên bài hôm nay là Nêu vấn đề, giải thích. Phần một: mở bài phải gọi đúng vấn đề.": {
+"f": "van/1eeaab7942.mp3",
+"d": 7.13,
+"m": [
+[
+3,
+1.68
+],
+[
+13,
+4.81
+]
+]
+},
+"Học tiếp bài Nêu vấn đề, giải thích nào em. Phần hai: giải thích sao cho ai đọc cũng rõ.": {
+"f": "van/34078854ae.mp3",
+"d": 5.85,
+"m": [
+[
+10,
+3.16
+]
+]
+},
+"Chào em! Bài hôm nay là Thực trạng, vì đâu, hại gì. Phần một: tả cho người ta thấy vấn đề, rồi tìm xem vì đâu mà có.": {
+"f": "van/0a19373453.mp3",
+"d": 8.89,
+"m": [
+[
+2,
+1.2
+],
+[
+12,
+4.85
+]
+]
+},
+"Nói phải có sách, mách có chứng. Bài Thực trạng, vì đâu, hại gì, phần hai: bằng chứng tin được.": {
+"f": "van/31a3dd8938.mp3",
+"d": 7.03,
+"m": [
+[
+7,
+2.9
+]
+]
+},
+"Thấy vấn đề, biết vì đâu rồi, còn một câu hỏi nữa. Bài Thực trạng, vì đâu, hại gì, phần ba: kể cái hại, đi từ gần ra xa.": {
+"f": "van/56e0a4d6c3.mp3",
+"d": 9.73,
+"m": [
+[
+12,
+4.31
+]
+]
+},
+"Hôm nay học một bài khéo lắm: Đáp lại ý trái chiều. Phần một: đoán trước xem người ta cãi gì.": {
+"f": "van/2985bf64b1.mp3",
+"d": 5.82,
+"m": [
+[
+12,
+3.93
+]
+]
+},
+"Người ta cãi thì mình đáp. Bài Đáp lại ý trái chiều, phần hai, có ba bước: Nói lại, Nhận, Nhưng.": {
+"f": "van/af855ac65e.mp3",
+"d": 7.12,
+"m": [
+[
+6,
+1.88
+]
+]
+},
+"Chê thì dễ, sửa mới khó. Bài Giải pháp làm được thật, phần một: ai làm, làm thế nào, được gì?": {
+"f": "van/54e7981269.mp3",
+"d": 7.13,
+"m": [
+[
+6,
+2.87
+]
+]
+},
+"Bài Giải pháp làm được thật, phần hai đây em. Chữa cho trúng nguyên nhân, rồi viết kết bài.": {
+"f": "van/584b2be74f.mp3",
+"d": 6.0,
+"m": [
+[
+10,
+3.39
+]
+]
+},
+"Cô chào em! Hôm nay học Bài về con người, tự nhiên. Ta làm gì với tự nhiên, nó trả lại ta cái đó.": {
+"f": "van/b5b075c5fb.mp3",
+"d": 7.41,
+"m": [
+[
+3,
+1.41
+],
+[
+12,
+4.61
+]
+]
+},
+"Viết từng đoạn quen tay rồi, giờ viết trọn bài nhé. Bài về con người, tự nhiên, phần hai: ghép bảy đoạn.": {
+"f": "van/955d46b6bd.mp3",
+"d": 6.85,
+"m": [
+[
+11,
+3.72
+]
+]
+},
+"Chào em! Hôm nay là Bài về chuyện học sinh. Phần một: để chính người trong cuộc lên tiếng.": {
+"f": "van/16d4930ef2.mp3",
+"d": 6.12,
+"m": [
+[
+2,
+1.27
+],
+[
+10,
+3.72
+]
+]
+},
+"Có chuyện nào mà cả hai bên đều có lí không? Bài về chuyện học sinh, phần hai: hiểu cả hai phía.": {
+"f": "van/6fa445ca52.mp3",
+"d": 6.03,
+"m": [
+[
+11,
+2.64
+]
+]
+},
+"Hôm nay cô trò mình ra ngoài phố. Bài về chuyện xã hội, phần một: nhiều người, mỗi người một tí.": {
+"f": "van/6c9bcec65a.mp3",
+"d": 7.08,
+"m": [
+[
+8,
+2.48
+]
+]
+},
+"Học tiếp Bài về chuyện xã hội em nhé. Phần hai: canh giờ cho cả bài, kẻo hết giờ mà chưa xong.": {
+"f": "van/cdf76e568c.mp3",
+"d": 6.66,
+"m": [
+[
+9,
+2.52
+]
+]
+},
+"Phần cuối của Bài về chuyện xã hội đây em: từ bốn trăm lên sáu trăm chữ thì thêm vào đâu?": {
+"f": "van/f93a4bcf91.mp3",
+"d": 6.62,
+"m": []
+},
+"Chào em! Mình sang truyện xưa, bài Nam Xương: chuyện và người. Phần một: truyện truyền kì là gì, Vũ Nương là ai?": {
+"f": "van/0cadad9876.mp3",
+"d": 7.86,
+"m": [
+[
+2,
+1.19
+],
+[
+12,
+4.63
+]
+]
+},
+"Chuyện nàng Vũ Nương buồn từ đây. Bài Nam Xương: chuyện và người, phần hai: nỗi oan từ một lời con trẻ.": {
+"f": "van/f219e07518.mp3",
+"d": 6.25,
+"m": [
+[
+7,
+2.05
+]
+]
+},
+"Mình đọc nốt chuyện nàng Vũ Nương nhé em. Bài Nam Xương: chuyện và người, phần ba: chốn cung nước và lời hẹn.": {
+"f": "van/27fb6d01d4.mp3",
+"d": 7.35,
+"m": [
+[
+9,
+2.77
+]
+]
+},
+"Hôm nay học bài Nam Xương: cái bóng. Phần một, em nhìn thật kĩ cái bóng trên vách.": {
+"f": "van/8b6717f8b9.mp3",
+"d": 5.6,
+"m": [
+[
+8,
+2.64
+]
+]
+},
+"Đang kể việc đời thật, sao nhà văn lại xen điều kì lạ? Bài Nam Xương: cái bóng, phần hai: chuyện lạ để làm gì?": {
+"f": "van/23038d3892.mp3",
+"d": 7.78,
+"m": [
+[
+13,
+4.26
+]
+]
+},
+"Em lắng tai nghe nhé. Bài Nam Xương: cái bóng, phần ba: ai đang nói trong truyện?": {
+"f": "van/dc114423f8.mp3",
+"d": 5.34,
+"m": [
+[
+5,
+1.59
+]
+]
+},
+"Chào em! Bài hôm nay là Điển tích và chữ Hán Việt. Có những chữ rất ngắn, đằng sau là cả một chuyện dài.": {
+"f": "van/8dc6001cef.mp3",
+"d": 7.19,
+"m": [
+[
+2,
+0.98
+],
+[
+12,
+4.16
+]
+]
+},
+"Nghe thì giống, nghĩa lại khác. Bài Điển tích và chữ Hán Việt, phần hai, giúp em khỏi nhầm.": {
+"f": "van/8abb2dd8c5.mp3",
+"d": 6.54,
+"m": [
+[
+6,
+2.75
+]
+]
+},
+"Hôm nay có chuyện vua Hùng kén rể đây em. Bài Sơn Tinh, Thuỷ Tinh, phần một: hai vị thần đi hỏi vợ.": {
+"f": "van/8c6e7de988.mp3",
+"d": 7.03,
+"m": [
+[
+10,
+2.79
+]
+]
+},
+"Một nàng công chúa mà hai vị thần cùng đòi cưới. Bài Sơn Tinh, Thuỷ Tinh, phần hai: trận đánh ghen vang trời.": {
+"f": "van/32f6eeed0a.mp3",
+"d": 6.55,
+"m": [
+[
+11,
+3.17
+]
+]
+},
+"Cô chào em! Hôm nay mình đọc bài Nỗi niềm chinh phụ. Phần một: nhìn nhau mà chẳng thấy nhau.": {
+"f": "van/a649d26738.mp3",
+"d": 6.24,
+"m": [
+[
+3,
+1.51
+],
+[
+12,
+4.05
+]
+]
+},
+"Học tiếp bài Nỗi niềm chinh phụ em nhé. Phần hai có một thể thơ mới, đếm ra bảy, bảy, sáu, tám tiếng.": {
+"f": "van/509522dd98.mp3",
+"d": 7.81,
+"m": [
+[
+9,
+2.58
+]
+]
+},
+"Mời em học nốt phần ba của bài Nỗi niềm chinh phụ: chơi chữ, lúc thì cho vui, lúc thì cho đau.": {
+"f": "van/5b54e259ee.mp3",
+"d": 6.8,
+"m": []
+},
+"Tên bài hôm nay nghe đã thấy buồn em ạ: Tiếng đàn mưa. Phần một: mưa rơi trong lòng khách.": {
+"f": "van/299da9a5f8.mp3",
+"d": 5.8,
+"m": [
+[
+13,
+3.71
+]
+]
+},
+"Bài Tiếng đàn mưa, phần hai, mình nghe nhạc trong thơ: thanh bằng êm, vần vang xa.": {
+"f": "van/54ede8cefe.mp3",
+"d": 6.08,
+"m": []
+},
+"Hôm nay em gặp Truyện Kiều. Bài Kim, Kiều gặp gỡ, phần một: trong như đã, ngoài còn e.": {
+"f": "van/d36e70da3f.mp3",
+"d": 6.39,
+"m": [
+[
+6,
+2.02
+]
+]
+},
+"Truyện thơ xưa hay đi qua ba chặng: gặp gỡ, chia li, đoàn tụ. Mình học ở phần hai của bài Kim, Kiều gặp gỡ.": {
+"f": "van/42bf1cf448.mp3",
+"d": 7.47,
+"m": [
+[
+14,
+4.89
+]
+]
+},
+"Cô chào em! Hôm nay học bài Kiều ở lầu Ngưng Bích. Phần một: nàng nói thầm với lòng mình.": {
+"f": "van/c89f657da0.mp3",
+"d": 5.61,
+"m": [
+[
+3,
+1.47
+],
+[
+12,
+3.62
+]
+]
+},
+"Đứng trên lầu cao, Kiều nhìn thấy những gì? Bài Kiều ở lầu Ngưng Bích, phần hai: cảnh nào cảnh chẳng đeo sầu.": {
+"f": "van/7a608f355d.mp3",
+"d": 7.09,
+"m": [
+[
+9,
+3.03
+]
+]
+},
+"Chào em! Bài hôm nay là Lục Vân Tiên đánh cướp. Phần một: một chàng trai, một cây gậy, giữa đường gặp cướp.": {
+"f": "van/0a4d4ba711.mp3",
+"d": 7.52,
+"m": [
+[
+2,
+1.17
+],
+[
+11,
+3.76
+]
+]
+},
+"Học tiếp bài Lục Vân Tiên đánh cướp em nhé. Cứu người xong, chàng nói: làm ơn há dễ trông người trả ơn.": {
+"f": "van/3ca6bdfa73.mp3",
+"d": 6.53,
+"m": [
+[
+10,
+2.76
+]
+]
+},
+"Chào em nhé! Bài hôm nay tên là Tự tình và chữ của người Việt. Phần một: tiếng gà lúc nửa đêm.": {
+"f": "van/528849bd2a.mp3",
+"d": 6.29,
+"m": [
+[
+3,
+1.42
+],
+[
+15,
+4.23
+]
+]
+},
+"Ngày xưa ông bà mình viết bằng chữ gì? Bài Tự tình và chữ của người Việt, phần hai: từ chữ Nôm tới chữ quốc ngữ.": {
+"f": "van/d1a0bbf17b.mp3",
+"d": 7.39,
+"m": [
+[
+9,
+2.5
+]
+]
+},
+"Có khi một âm mà viết bằng mấy con chữ khác nhau. Đó là phần ba của bài Tự tình và chữ của người Việt.": {
+"f": "van/b567f80c1f.mp3",
+"d": 6.34,
+"m": [
+[
+12,
+3.18
+]
+]
+},
+"Hôm nay em tự leo nhé, cô đi bên cạnh. Bài Làm trọn bài thơ xưa, phần một: gặp chữ khó, cứ đi tiếp.": {
+"f": "van/7c7a4477d0.mp3",
+"d": 6.97,
+"m": [
+[
+10,
+3.22
+]
+]
+},
+"Lần này em làm như trong phòng thi. Bài Làm trọn bài thơ xưa, phần hai: tự trả lời đủ bốn câu hỏi.": {
+"f": "van/cac86baef2.mp3",
+"d": 6.05,
+"m": [
+[
+8,
+2.43
+]
+]
+},
+"Chào em! Mình sang núi mới, bắt đầu với Đọc bài bàn về tác phẩm. Phần một: xem người ta khen một bài thơ ra sao.": {
+"f": "van/21be1c5587.mp3",
+"d": 7.85,
+"m": [
+[
+2,
+1.27
+],
+[
+15,
+5.12
+]
+]
+},
+"Người ta khen thơ hay, dựa vào đâu? Đọc bài bàn về tác phẩm, phần hai: bằng chứng và lí lẽ.": {
+"f": "van/7860997d44.mp3",
+"d": 6.82,
+"m": [
+[
+8,
+2.99
+]
+]
+},
+"Đọc bài bàn về tác phẩm, phần ba, có một điều thú vị em ạ: cùng một tác phẩm, mỗi người đọc ra một điều.": {
+"f": "van/b3126c068e.mp3",
+"d": 7.46,
+"m": []
+},
+"Hôm nay mình học bài Dẫn lời, ghi nguồn. Phần một: dẫn trực tiếp, dẫn gián tiếp.": {
+"f": "van/e80a97a050.mp3",
+"d": 6.04,
+"m": [
+[
+9,
+3.32
+]
+]
+},
+"Mượn đồ thì phải nói một tiếng, mượn lời cũng vậy. Bài Dẫn lời, ghi nguồn, phần hai: ghi nguồn cho đàng hoàng.": {
+"f": "van/03bda050b9.mp3",
+"d": 7.44,
+"m": [
+[
+11,
+3.59
+]
+]
+},
+"Hôm nay cô trò mình đọc truyện Lão Hạc. Phần một: Lão Hạc khóc vì cậu Vàng.": {
+"f": "van/d6e662f9e6.mp3",
+"d": 5.09,
+"m": [
+[
+9,
+2.67
+]
+]
+},
+"Mình đọc tiếp truyện Lão Hạc em nhé. Phần hai: lão gửi vườn, gửi tiền.": {
+"f": "van/6d575dd786.mp3",
+"d": 4.25,
+"m": [
+[
+8,
+2.23
+]
+]
+},
+"Trong truyện còn một người nữa, em để ý chưa? Bài Lão Hạc, phần ba: ông giáo và nỗi khổ của lão.": {
+"f": "van/c66faf8e16.mp3",
+"d": 6.93,
+"m": [
+[
+10,
+3.45
+]
+]
+},
+"Hôm nay mình học bài Câu rút gọn, câu đặc biệt. Phần một là câu rút gọn: bớt đi mà vẫn đủ ý.": {
+"f": "van/4687cb6251.mp3",
+"d": 6.57,
+"m": [
+[
+11,
+3.53
+]
+]
+},
+"Bài Câu rút gọn, câu đặc biệt, phần hai, nói về cái tên còn lại: câu đặc biệt.": {
+"f": "van/1000b9133f.mp3",
+"d": 5.77,
+"m": []
+},
+"Rút gọn hay đặc biệt, nhìn qua rất dễ nhầm. Bài Câu rút gọn, câu đặc biệt, phần ba: phân biệt, rồi nêu tác dụng.": {
+"f": "van/2387716ba5.mp3",
+"d": 8.52,
+"m": [
+[
+10,
+3.84
+]
+]
+},
+"Chào em nhé! Hôm nay học bài Làm trọn phần đọc hiểu. Phần một: gặp một truyện lạ thì đọc thế nào?": {
+"f": "van/f5dcb87136.mp3",
+"d": 6.34,
+"m": [
+[
+3,
+1.42
+],
+[
+12,
+3.87
+]
+]
+},
+"Bài Làm trọn phần đọc hiểu, phần hai. Lần này không phải truyện, mà là một bài nghị luận lạ.": {
+"f": "van/eea981cd2b.mp3",
+"d": 6.15,
+"m": [
+[
+8,
+3.2
+]
+]
+},
+"Tới lúc em tự làm rồi. Phần cuối của bài Làm trọn phần đọc hiểu: đủ bốn câu hỏi, như đi thi thật.": {
+"f": "van/df129f02dc.mp3",
+"d": 6.72,
+"m": [
+[
+6,
+2.09
+]
+]
+},
+"Chào em! Hôm nay cô trò mình đọc truyện Bài học đường đời đầu tiên. Phần một: anh chàng oai nhất xóm.": {
+"f": "van/e496f5671b.mp3",
+"d": 6.99,
+"m": [
+[
+2,
+1.26
+],
+[
+15,
+4.57
+]
+]
+},
+"Em có quen ai đi đâu cũng khoe mình giỏi nhất không? Cô giới thiệu với em một bạn như thế. Bạn ấy là một con dế.": {
+"f": "van/72b3ddaede.mp3",
+"d": 6.73,
+"m": [
+[
+12,
+3.16
+],
+[
+21,
+5.49
+]
+]
+},
+"Chàng dế hôm trước giờ ra sao nhỉ? Bài học đường đời đầu tiên, phần hai: trò đùa và cái giá.": {
+"f": "van/5a933b2a1b.mp3",
+"d": 6.13,
+"m": [
+[
+8,
+2.43
+]
+]
+},
+"Hôm nay mình đọc một bài thơ rất thơm: Gặp lá cơm nếp. Phần một: mùi xôi giữa rừng.": {
+"f": "van/51e7bbc9b7.mp3",
+"d": 5.78,
+"m": [
+[
+13,
+3.88
+]
+]
+},
+"Đọc nốt bài Gặp lá cơm nếp cùng cô nhé em. Phần hai: tìm những chữ nhà thơ dùng rất lạ.": {
+"f": "van/dcde628f0a.mp3",
+"d": 6.04,
+"m": [
+[
+11,
+3.19
+]
+]
+},
+"Cô chào em! Hôm nay đọc truyện Bồng chanh đỏ. Phần một: hai anh em và con chim lạ.": {
+"f": "van/8e672c5757.mp3",
+"d": 5.82,
+"m": [
+[
+3,
+1.33
+],
+[
+10,
+3.42
+]
+]
+},
+"Em có bao giờ thích một thứ tới mức chỉ muốn giữ cho riêng mình không? Trong truyện này có hai anh em mê một con chim như thế.": {
+"f": "van/bebce34744.mp3",
+"d": 7.54,
+"m": [
+[
+16,
+4.78
+]
+]
+},
+"Mình đọc nốt truyện Bồng chanh đỏ em nhé. Phần hai: yêu chim thì để chim bay.": {
+"f": "van/81a4a2537b.mp3",
+"d": 4.62,
+"m": [
+[
+9,
+2.2
 ]
 ]
 }

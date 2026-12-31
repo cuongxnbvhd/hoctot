@@ -9,7 +9,8 @@
       "id": "a",
       "ten": "Nhân hai căn, tách căn của tích",
       "giang": [
-        { "dang": "chao", "noi": "Phòng khách hình vuông trải vừa kín bốn tấm thảm vuông như nhau, mỗi tấm rộng chín mét vuông. Đố em, cạnh phòng dài mấy mét?", "hinh": { "loai": "phang", "diem": { "a": "0 0", "b": "2 0", "c": "2 2", "d": "0 2", "e": "1 0", "f": "1 2", "g": "0 1", "h": "2 1" }, "doan": "abcda ef gh", "cao": 130 }, "bang": "4 tấm thảm, mỗi tấm 9 m²", "cho": 6 },
+        { "mo": true, "noi": "Chào em! Bài hôm nay là Căn của tích, thương. Phần một: nhân hai căn, và tách căn của một tích.", "dang": "chao" },
+        { "noi": "Phòng khách hình vuông trải vừa kín bốn tấm thảm vuông như nhau, mỗi tấm rộng chín mét vuông. Đố em, cạnh phòng dài mấy mét?", "hinh": { "loai": "phang", "diem": { "a": "0 0", "b": "2 0", "c": "2 2", "d": "0 2", "e": "1 0", "f": "1 2", "g": "0 1", "h": "2 1" }, "doan": "abcda ef gh", "cao": 130 }, "bang": "4 tấm thảm, mỗi tấm 9 m²", "cho": 6 },
         { "xoa": true, "noi": "Có hai cách. Cả phòng ba mươi sáu mét vuông, lấy căn được sáu. Hoặc mỗi tấm cạnh ba mét, một hàng hai tấm, cũng là sáu.", "bang": "$sqrt(4 * 9) = sqrt(36) = 6$\n$sqrt(4) * sqrt(9) = 2 * 3 = 6$" },
         { "noi": "Hai cách ra một kết quả, và lúc nào cũng thế. Căn của một tích bằng tích các căn. Các số dưới căn phải không âm.", "bang": "$sqrt(A * B) = sqrt(A) * sqrt(B)$ với $~A >= 0$, $~B >= 0$" },
         { "xoa": true, "noi": "Dùng xuôi: gặp tích của những số quen thì tách ra cho dễ nhẩm. Khỏi phải nhân ra số to rồi ngồi mò.", "bang": "$sqrt(25 * 49) = sqrt(25) * sqrt(49) = 5 * 7 = 35$" },
@@ -42,7 +43,8 @@
       "id": "b",
       "ten": "Chia hai căn, tách căn của thương",
       "giang": [
-        { "dang": "chao", "noi": "Em nhìn đồng hồ quả lắc bao giờ chưa? Dây treo càng dài thì quả lắc đưa càng chậm. Dây dài một mét, mỗi lượt đi về mất chừng hai giây.", "bang": "Dây dài $d$ mét: một lượt đi về chừng $2sqrt(d)$ giây\n$~d = 1$: $2sqrt(1) = 2$ (giây)" },
+        { "mo": true, "noi": "Nhân xong thì tới chia thôi em. Bài Căn của tích, thương, phần hai: chia hai căn, tách căn của thương.", "dang": "chao" },
+        { "noi": "Em nhìn đồng hồ quả lắc bao giờ chưa? Dây treo càng dài thì quả lắc đưa càng chậm. Dây dài một mét, mỗi lượt đi về mất chừng hai giây.", "bang": "Dây dài $d$ mét: một lượt đi về chừng $2sqrt(d)$ giây\n$~d = 1$: $2sqrt(1) = 2$ (giây)" },
         { "dang": "nghi", "noi": "Nếu dây dài gấp bốn lần thì mỗi lượt có lâu gấp bốn lần không? Em tính thử rồi so nhé.", "bang": "$~d = 4$: $2sqrt(4) = ?$", "cho": 5 },
         { "xoa": true, "noi": "Chỉ lâu gấp hai thôi, vì dấu căn đã biến gấp bốn thành gấp hai. Chia hai căn cho nhau cũng giống như chia trước rồi mới lấy căn.", "bang": "$2sqrt(4) = 4$ (giây), gấp 2 lần\n$sqrt(4)/sqrt(1) = sqrt(4/1) = 2$" },
         { "xoa": true, "noi": "Thử với số khác cho chắc: ba mươi sáu chia bốn. Lấy căn trước hay chia trước thì vẫn ra ba.", "cot": ["$sqrt(36/4) = sqrt(9) = 3$", "$sqrt(36)/sqrt(4) = 6/2 = 3$"] },

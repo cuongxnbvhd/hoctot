@@ -3,7 +3,8 @@
   "y": [
     { "id": "a", "ten": "Thư gửi bạn: đủ năm ngón tay",
       "giang": [
-        { "noi": "Chào em! Nam gửi cho Tom lá thư đúng một câu: chụp ảnh con mèo gửi ngay! Tom hoảng quá, tưởng có kẻ định bắt mèo, đem giấu nó xuống gầm giường.", "bang": "✉️ “**Send me a photo of your cat. Now!**”\n🐈😱", "dang": "chao" },
+        { "mo": true, "noi": "Chào em! Tên bài hôm nay là Viết thư, viết đoạn. Phần một: thư gửi bạn, đủ năm ngón tay.", "dang": "chao" },
+        { "noi": "Nam gửi cho Tom lá thư đúng một câu: chụp ảnh con mèo gửi ngay! Tom hoảng quá, tưởng có kẻ định bắt mèo, đem giấu nó xuống gầm giường.", "bang": "✉️ “**Send me a photo of your cat. Now!**”\n🐈😱" },
         { "xoa": true, "noi": "Thật ra Nam chỉ nhớ con mèo thôi. Em đọc lá thư Nam viết lại, xem khác lá cũ ở đâu nhé.", "bang": "Dear Tom,\nHow are you? I miss (nhớ) your cat.\nCan you send (gửi) me a photo of it?\nLove, Nam", "cho": 6, "dang": "nghi" },
         { "noi": "Theo em, lá sau hơn lá trước ở chỗ nào?", "doan": true, "chon": ["Có chào, có hỏi thăm", "Có nhiều chữ khó"], "dang": "nghi", "dap": ["Đúng rồi. Vẫn là xin ảnh mèo, mà có chào hỏi thì Tom biết ngay là bạn mình.", "Em nhìn kĩ mà xem, toàn chữ dễ thôi. Cái hơn là có chào, có hỏi thăm, có kí tên."] },
         { "xoa": true, "noi": "Thư gửi bạn có năm phần, em đếm trên năm ngón tay cho dễ nhớ: chào, hỏi thăm, kể, hẹn, kí tên. Gập hết năm ngón là đủ một lá thư.", "bang": "🖐️ **Chào** · **Hỏi thăm** · **Kể** · **Hẹn** · **Kí tên**" },
@@ -71,7 +72,8 @@
           { "hoi": "Write a letter (about 60 words) to your aunt. Thank her for a present.\n(Viết thư cảm ơn cô hay dì đã tặng quà cho em.)", "phe": [{ "ten": "Cảm ơn món quà", "mau": [["Dear Aunt Mai,", "How are you? I hope you are not too busy."], ["Thank you for the lovely blue schoolbag (cặp sách).", "I took it to school on Monday, and all my friends liked it. It is big, so I can carry (mang) all my books. My old bag had a hole (lỗ thủng) in it!", "I love my new bag!"], ["Will you visit us at Tet? I hope to see you soon.", "Love,\nNam"]] }] }] } },
     { "id": "b", "ten": "Đoạn 60 chữ: thói quen, sở thích",
       "giang": [
-        { "noi": "Chào em! Đề bảo viết về sở thích. Lan viết: tôi thích nấu ăn, tôi rất thích nấu ăn, tôi thích nấu ăn lắm. Con vẹt nhà Lan nghe xong thuộc luôn!", "bang": "🦜 “I like cooking! I like cooking! I like cooking!”", "dang": "chao" },
+        { "mo": true, "noi": "Viết thư xong thì tới đoạn văn. Bài Viết thư, viết đoạn, phần hai: sáu mươi chữ về thói quen, sở thích.", "dang": "chao" },
+        { "noi": "Đề bảo viết về sở thích. Lan viết: tôi thích nấu ăn, tôi rất thích nấu ăn, tôi thích nấu ăn lắm. Con vẹt nhà Lan nghe xong thuộc luôn!", "bang": "🦜 “I like cooking! I like cooking! I like cooking!”" },
         { "xoa": true, "noi": "Hai bên đều có ba câu. Em đọc thử, xem bên nào cho mình biết nhiều chuyện hơn.", "cot": ["I like cooking.\nI like it very much.\nCooking is good.", "I like cooking.\nI cook with my aunt on Sunday.\nWe always make fish soup (canh)."], "cho": 6, "dang": "nghi" },
         { "noi": "Bên nào kể được nhiều hơn?", "doan": true, "chon": ["bên trái", "bên phải"], "dang": "nghi", "dap": ["Bên trái nói đi nói lại một điều, y như con vẹt. Bên phải mới có thêm ai, lúc nào, nấu món gì.", "Đúng rồi. Mỗi câu thêm một điều mới: với ai, lúc nào, nấu món gì."] },
         { "xoa": true, "noi": "Bí thì em tự hỏi mình bốn câu. Trả lời hết bốn câu là gần xong cả đoạn văn rồi.", "cot": ["**What?**\n**When?**\n**Who with?**\n**Why?**", "thích gì, làm gì\nlúc nào, mấy lần\nvới ai\nvì sao thích"] },
@@ -138,7 +140,8 @@
           { "hoi": "Write a paragraph (about 60 words) about your favourite day of the week.\n(Viết một đoạn chừng 60 chữ về ngày em thích nhất trong tuần.)", "phe": [{ "ten": "Ngày em thích nhất", "mau": [["My favourite day of the week is Friday.", "I finish school at four, and I don't have any homework.", "In the evening, my family has dinner at my grandparents' house. My grandmother makes noodles (mì), and my cousins (anh em họ) play the drums (trống) for us."], ["I love Friday because we are all together and nobody (không ai) is busy.", "It always makes me happy, and my grandpa, too!"]] }] }] } },
     { "id": "c", "ten": "Đoạn 80 chữ: lợi và hại",
       "giang": [
-        { "noi": "Chào em! Nam xin bố mua điện thoại, viết hẳn một bài: điện thoại tốt, điện thoại xấu, hết. Bố đọc xong hỏi: thế là con muốn mua, hay không muốn mua?", "bang": "📱 “Phones are good. Phones are bad. The end.”", "dang": "chao" },
+        { "mo": true, "noi": "Cái gì cũng có hai mặt. Bài Viết thư, viết đoạn, phần ba: viết tám mươi chữ về cái lợi và cái hại.", "dang": "chao" },
+        { "noi": "Nam xin bố mua điện thoại, viết hẳn một bài: điện thoại tốt, điện thoại xấu, hết. Bố đọc xong hỏi: thế là con muốn mua, hay không muốn mua?", "bang": "📱 “Phones are good. Phones are bad. The end.”" },
         { "xoa": true, "noi": "Bài của Nam chưa có lí lẽ nào cả. Em đọc bốn câu này, xem mỗi câu đang làm việc gì.", "bang": "I think dogs are good pets.\nThey help to keep our house safe (an toàn).\nFor example, my dog barks (sủa) at night.\nSo every farm needs a dog.", "cho": 6, "dang": "nghi" },
         { "noi": "Câu có chữ [For example] làm việc gì?", "doan": true, "chon": ["kể một ví dụ", "chốt lại cả đoạn"], "dang": "nghi", "dap": ["Đúng rồi. Nói suông thì khó tin, có con chó thật sủa thật thì người ta tin ngay.", "Chốt lại là việc của câu cuối, có chữ [So]. Còn câu này kể một ví dụ thật cho người ta tin."] },
         { "xoa": true, "noi": "Bốn việc ấy gọi là Ý, Lí, Ví, Kết. Mỗi việc có một chữ mở đầu, em cứ thế mà bám.", "cot": ["**Ý**: I think ...\n**Lí**: because ... / First, ...\n**Ví**: For example, ...\n**Kết**: So ...", "em nghĩ gì\nvì sao\nchuyện thật\nchốt lại"] },

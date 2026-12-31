@@ -9,7 +9,8 @@
       "id": "a",
       "ten": "Tính với số hữu tỉ âm",
       "giang": [
-        { "dang": "chao", "noi": "Chào em, lên lớp bảy rồi! Thầy đố nhé. Trên đỉnh núi, sáng hôm trước âm ba độ, sáng hôm sau âm năm độ. Hôm nào rét hơn?", "doan": true, "chon": ["Hôm $-3$ độ", "Hôm $-5$ độ"], "dap": ["Ba bé hơn năm, nên dễ tưởng âm ba rét hơn. Nhưng em nghĩ tới cái nhiệt kế mà xem, âm năm còn tụt sâu hơn nữa.", "Chuẩn rồi. Âm năm tụt sâu hơn, nên rét hơn. Gặp số âm, cứ nghĩ tới cái nhiệt kế như thế."] },
+        { "mo": true, "noi": "Lên lớp bảy rồi, chúc mừng em! Bài đầu tiên là Số hữu tỉ và luỹ thừa. Phần một, mình tính với số hữu tỉ âm.", "dang": "chao" },
+        { "noi": "Thầy đố nhé. Trên đỉnh núi, sáng hôm trước âm ba độ, sáng hôm sau âm năm độ. Hôm nào rét hơn?", "doan": true, "chon": ["Hôm $-3$ độ", "Hôm $-5$ độ"], "dap": ["Ba bé hơn năm, nên dễ tưởng âm ba rét hơn. Nhưng em nghĩ tới cái nhiệt kế mà xem, âm năm còn tụt sâu hơn nữa.", "Chuẩn rồi. Âm năm tụt sâu hơn, nên rét hơn. Gặp số âm, cứ nghĩ tới cái nhiệt kế như thế."] },
         { "xoa": true, "noi": "Đặt cái nhiệt kế nằm ngang, ta có trục số. Số âm ở bên trái số không. Càng sang trái thì càng nhỏ. Âm ba phần tư nằm bên này, còn một phần hai nằm bên kia.", "hinh": {"loai":"truc","tu":-2,"den":2,"chia":4,"diem":[{"x":"-3/4","nhan":"$-3/4$"},{"x":"1/2","nhan":"$1/2$"}]} },
         { "xoa": true, "noi": "Những số viết được thành phân số, kể cả số âm, số nguyên, hay không phẩy năm, đều có chung một tên: số hữu tỉ. Tên thì mới, nhưng toàn người quen cả.", "bang": "$0,5 = 1/2$ và $-3 = (-3)/1$ đều là **số hữu tỉ**" },
         { "xoa": true, "noi": "Nhân chia với số âm, thầy không tính vội. Dấu trước, số sau. Hai số cùng dấu thì ra dương. Hai số khác dấu thì ra âm.", "bang": "**Cùng dấu:** ra dương. **Khác dấu:** ra âm." },
@@ -44,7 +45,8 @@
       "id": "b",
       "ten": "Luỹ thừa",
       "giang": [
-        { "dang": "chao", "noi": "Chào em! Lấy một tờ giấy, gập đôi lại, được hai lớp. Gập đôi nữa, bốn lớp. Giả sử cứ gập được mười lần như thế, thì có bao nhiêu lớp?", "bang": "Gập 1 lần: 2 lớp. Gập 2 lần: 4 lớp. Gập 10 lần: ?", "doan": true, "chon": ["20 lớp", "100 lớp", "Hơn 1000 lớp"], "dap": ["Nếu mỗi lần chỉ thêm hai lớp, thì đúng là hai mươi. Nhưng mỗi lần gập là nhân đôi cơ, nên nó tăng nhanh khủng khiếp. Hơn một nghìn lớp đấy!", "Còn nhiều hơn nữa em ạ. Mỗi lần gập là nhân đôi, nên nó tăng nhanh khủng khiếp. Hơn một nghìn lớp đấy!", "Em đoán gan đấy, mà lại đúng! Mỗi lần gập là nhân đôi, nên nó tăng nhanh khủng khiếp."] },
+        { "mo": true, "noi": "Hôm nay có phép tính mới, tên nghe rất oai: luỹ thừa. Đây là phần hai của bài Số hữu tỉ và luỹ thừa.", "dang": "chao" },
+        { "noi": "Lấy một tờ giấy, gập đôi lại, được hai lớp. Gập đôi nữa, bốn lớp. Giả sử cứ gập được mười lần như thế, thì có bao nhiêu lớp?", "bang": "Gập 1 lần: 2 lớp. Gập 2 lần: 4 lớp. Gập 10 lần: ?", "doan": true, "chon": ["20 lớp", "100 lớp", "Hơn 1000 lớp"], "dap": ["Nếu mỗi lần chỉ thêm hai lớp, thì đúng là hai mươi. Nhưng mỗi lần gập là nhân đôi cơ, nên nó tăng nhanh khủng khiếp. Hơn một nghìn lớp đấy!", "Còn nhiều hơn nữa em ạ. Mỗi lần gập là nhân đôi, nên nó tăng nhanh khủng khiếp. Hơn một nghìn lớp đấy!", "Em đoán gan đấy, mà lại đúng! Mỗi lần gập là nhân đôi, nên nó tăng nhanh khủng khiếp."] },
         { "xoa": true, "noi": "Viết mười số hai nhân với nhau thì mỏi tay lắm. Nên người ta nghĩ ra cách viết tắt: hai mũ mười. Số mũ chỉ để đếm xem có bao nhiêu thừa số thôi.", "bang": "$2^10 = 1024$: mười số 2 nhân với nhau" },
         { "noi": "Hai mũ ba, là ba số hai nhân với nhau, bằng tám. Chứ không phải hai nhân ba đâu nhé. Nhầm chỗ này là sai cả bài đấy.", "bang": "$2^3 = 2*2*2 = 8$, **không phải** $2*3$" },
         { "noi": "Phân số mà mũ lên thì sao? Hai phần ba, mũ hai, là hai phần ba nhân hai phần ba. Tử mũ lên, mẫu cũng mũ lên, chẳng ai đứng ngoài.", "bang": "$(2/3)^2 = 2^2/3^2 = 4/9$" },
@@ -77,7 +79,8 @@
       "id": "c",
       "ten": "Tính cái gì trước?",
       "giang": [
-        { "dang": "chao", "noi": "Chào em! Em mua một cái kẹo hai nghìn, với ba que kem, mỗi que bốn nghìn. Người bán tính: hai cộng ba là năm, nhân bốn là hai mươi nghìn. Em có trả không?", "bang": "$2 + 3 * 4$", "doan": true, "chon": ["Trả 20 nghìn", "Không trả"], "dap": ["Khoan, em bị hớ rồi! Ba que kem hết mười hai nghìn, thêm cái kẹo hai nghìn, tất cả chỉ mười bốn nghìn thôi.", "Phải thế chứ! Ba que kem hết mười hai nghìn, thêm cái kẹo hai nghìn, tất cả chỉ mười bốn nghìn thôi."] },
+        { "mo": true, "noi": "Thầy trò mình học nốt bài Số hữu tỉ và luỹ thừa nhé. Phần ba trả lời một câu hỏi: tính cái gì trước?", "dang": "chao" },
+        { "noi": "Em mua một cái kẹo hai nghìn, với ba que kem, mỗi que bốn nghìn. Người bán tính: hai cộng ba là năm, nhân bốn là hai mươi nghìn. Em có trả không?", "bang": "$2 + 3 * 4$", "doan": true, "chon": ["Trả 20 nghìn", "Không trả"], "dap": ["Khoan, em bị hớ rồi! Ba que kem hết mười hai nghìn, thêm cái kẹo hai nghìn, tất cả chỉ mười bốn nghìn thôi.", "Phải thế chứ! Ba que kem hết mười hai nghìn, thêm cái kẹo hai nghìn, tất cả chỉ mười bốn nghìn thôi."] },
         { "xoa": true, "noi": "Người bán cộng không sai, nhân cũng không sai, chỉ sai thứ tự thôi. Phải nhân trước, cộng sau. Vì tính xong tiền kem, rồi mới gộp với tiền kẹo được.", "bang": "$2 + 3 * 4 = 2 + 12 = 14$" },
         { "xoa": true, "noi": "Thêm luỹ thừa vào thì sao? Em xem thầy đi từng bước nhé. Luỹ thừa khoẻ nhất, nên làm trước. Bốn mũ hai là mười sáu.", "bang": "$2 + 3 * 4^2 = 2 + 3 * 16$" },
         { "noi": "Rồi đến phép nhân. Ba nhân mười sáu là bốn mươi tám. Cuối cùng mới tới phép cộng. Hai cộng bốn mươi tám, là năm mươi.", "bang": "$= 2 + 48 = 50$" },

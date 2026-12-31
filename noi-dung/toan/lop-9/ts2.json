@@ -9,7 +9,8 @@
       "id": "a",
       "ten": "So sao cho công bằng?",
       "giang": [
-        { "dang": "chao", "noi": "Chào em! Trường định mở câu lạc bộ bóng rổ, chọn lớp nào mê môn này hơn để tập thử. Lớp A có mười bốn bạn thích, lớp B có mười hai bạn.", "bang": "Lớp A: 14 bạn thích, cả lớp 40 bạn\nLớp B: 12 bạn thích, cả lớp 32 bạn" },
+        { "mo": true, "noi": "Bài mới là Tần số tương đối. Phần một dạy em một việc: so sánh sao cho công bằng.", "dang": "chao" },
+        { "noi": "Trường định mở câu lạc bộ bóng rổ, chọn lớp nào mê môn này hơn để tập thử. Lớp A có mười bốn bạn thích, lớp B có mười hai bạn.", "bang": "Lớp A: 14 bạn thích, cả lớp 40 bạn\nLớp B: 12 bạn thích, cả lớp 32 bạn" },
         { "noi": "Theo em, lớp nào mê bóng rổ hơn?", "doan": true, "chon": ["Lớp A", "Lớp B"], "dap": ["Lớp A nhiều người thích hơn thật. Nhưng lớp A cũng đông hơn, so vậy đã công bằng chưa nhỉ?", "Em để ý đến sĩ số rồi phải không? Mình tính cho chắc nhé."] },
         { "noi": "Lớp A đông hơn lớp B tám bạn cơ mà. Muốn công bằng, đừng so số người. Hãy so xem người thích chiếm bao nhiêu phần của lớp mình." },
         { "xoa": true, "noi": "Lớp A có mười bốn trên bốn mươi, là ba mươi lăm phần trăm. Còn lớp B, em lấy số nào chia cho số nào?", "bang": "Lớp A: $14/40 * 100% = 35%$\nLớp B: 12 bạn thích, cả lớp 32 bạn", "cho": 5 },
@@ -42,7 +43,8 @@
       "id": "b",
       "ten": "Làm tròn và tính ngược",
       "giang": [
-        { "dang": "chao", "noi": "Chào em! Bác nấu bếp căng tin hỏi ba mươi bạn: trưa mai muốn ăn món gì? Bác cần tỉ lệ từng món để đi chợ cho khéo.", "hinh": { "loai": "bang", "hang": [["Món", "Phở", "Cơm gà", "Bún chả", "Mì xào"], ["Tần số", "11", "8", "5", "6"]] } },
+        { "mo": true, "noi": "Thầy chào em! Bài Tần số tương đối, phần hai: làm tròn cho khéo, và tính ngược lại.", "dang": "chao" },
+        { "noi": "Bác nấu bếp căng tin hỏi ba mươi bạn: trưa mai muốn ăn món gì? Bác cần tỉ lệ từng món để đi chợ cho khéo.", "hinh": { "loai": "bang", "hang": [["Món", "Phở", "Cơm gà", "Bún chả", "Mì xào"], ["Tần số", "11", "8", "5", "6"]] } },
         { "noi": "Phở có mười một bạn trên ba mươi. Bấm máy thì ra ba mươi sáu phẩy sáu sáu sáu, kéo dài mãi không hết. Viết vào bảng thế nào đây?", "bang": "$11/30 * 100% = '36,666…%'$", "cho": 4 },
         { "xoa": true, "noi": "Thì làm tròn. Muốn giữ một chữ số sau dấu phẩy, em nhìn chữ số thứ hai. Từ năm trở lên thì chữ số trước nó tăng thêm một.", "bang": "Làm tròn đến hàng phần mười:\n36,6**6**… thành 36,7 (6 từ 5 trở lên: tăng)\n23,3**3**… thành 23,3 (3 nhỏ hơn 5: giữ)" },
         { "xoa": true, "noi": "Làm tròn cả bốn món thì được bảng này. Bây giờ em cộng thử hàng phần trăm xem.", "hinh": { "loai": "bang", "hang": [["Món", "Phở", "Cơm gà", "Bún chả", "Mì xào"], ["Tần số", "11", "8", "5", "6"], ["Tần số tương đối", "36,7%", "26,7%", "16,7%", "20%"]] }, "cho": 5 },
@@ -75,7 +77,8 @@
       "id": "c",
       "ten": "Biểu đồ tần số tương đối",
       "giang": [
-        { "dang": "chao", "noi": "Chào em! Giờ ra chơi, Hà đi hỏi bốn mươi bạn trong khối đang thích làm gì nhất. Hà muốn dán kết quả lên bảng tin cho thật bắt mắt.", "hinh": { "loai": "bang", "hang": [["Trò", "Đá cầu", "Trò chuyện", "Đọc truyện", "Nhảy dây"], ["Tần số tương đối", "40%", "25%", "20%", "15%"]] } },
+        { "mo": true, "noi": "Học nốt bài Tần số tương đối em nhé. Phần ba: vẽ nó thành biểu đồ.", "dang": "chao" },
+        { "noi": "Giờ ra chơi, Hà đi hỏi bốn mươi bạn trong khối đang thích làm gì nhất. Hà muốn dán kết quả lên bảng tin cho thật bắt mắt.", "hinh": { "loai": "bang", "hang": [["Trò", "Đá cầu", "Trò chuyện", "Đọc truyện", "Nhảy dây"], ["Tần số tương đối", "40%", "25%", "20%", "15%"]] } },
         { "xoa": true, "noi": "Cách thứ nhất, vẽ cột như bài trước. Chỉ khác một chỗ: trục đứng bây giờ ghi phần trăm, không ghi số bạn nữa.", "hinh": { "loai": "cot", "ten": ["Đá cầu", "Trò chuyện", "Đọc truyện", "Nhảy dây"], "so": ["40", "25", "20", "15"], "den": 40, "buoc": 10, "don_vi": "%", "ghi": true, "cao": 170 } },
         { "xoa": true, "noi": "Cách thứ hai, vẽ hình quạt tròn. Cả hình tròn là một trăm phần trăm, tức là tất cả các bạn. Miếng nào to thì nhiều bạn chọn.", "hinh": { "loai": "quat", "ten": ["Đá cầu", "Trò chuyện", "Đọc truyện", "Nhảy dây"], "so": ["40", "25", "20", "15"], "cao": 190 } },
         { "noi": "Đẹp đấy. Nhưng muốn vẽ cho đúng thì miếng đá cầu phải mở góc bao nhiêu độ? Nhớ rằng cả vòng tròn là ba trăm sáu mươi độ.", "cho": 5 },

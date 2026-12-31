@@ -3,6 +3,7 @@
 //   {chon, dung, khen, khen_lai, sua}: sua là một câu chung, hoặc mỗi lựa chọn một câu gợi ý (khi đó em được chọn lại)
 //   {chon, doan: true, dap}: đoán thử, không chấm đúng sai, mỗi lựa chọn một câu đáp lại
 // Môn Tiếng Anh: tu (thẻ từ), nghe (câu mẫu) được đọc sau lời cô, đọc tới đâu hiện tới đó; giau: chỉ nghe, chưa hiện chữ;
+// Nhịp đầu tiên của bài nào cũng là lời chào (mo): thầy cô nói tên bài, bảng hiện tên bài thật to, sang nhịp sau thì xoá
 //   noi_theo: chừng ấy giây cho em nói theo; chữ tiếng Anh cô tự đọc trong lời giảng thì kẹp ngoặc vuông: "Đi với [he] thì..."
 import { h, chu, hinh } from '../dom.js';
 import { kho, luu } from '../kho.js';
@@ -34,7 +35,7 @@ function tachLoi(s) {
   return s.split(/\s+/).filter(Boolean).map((t) => { if (t.includes('[')) anh = true; const e = h('span' + (anh ? '.en' : ''), {}, t.replace(/[[\]]/g, '') + ' '); if (t.includes(']')) anh = false; return e; });
 }
 
-export function giangBai(goc, y, { xong, thoat }) {
+export function giangBai(goc, y, { bai, phan, xong, thoat }) {
   const nhip = y.giang;
   let i = 0, dangChay = false, may = null, daHet = false, hen = null, doi = null;      // doi: đang đợi em (nghĩ, nói theo, trả lời), xong thì gọi lại để đợi tiếp
   const sau = (ms, viec) => { clearTimeout(hen); hen = setTimeout(() => { if (dangChay) viec(); }, ms); };
@@ -64,6 +65,7 @@ export function giangBai(goc, y, { xong, thoat }) {
 
   function vietDong(n) {
     const khoi = [];
+    if (n.mo) khoi.push(h('div.dong-bang.ten-bai', {}, h('p', {}, 'Bài học hôm nay'), h('strong', {}, bai), h('p', {}, `Phần ${phan}: ${y.ten}`)));
     if (n.hinh) khoi.push(h('div.dong-bang', {}, veHinh(n.hinh)));
     if (n.cot) khoi.push(h('div.dong-bang.hai-cot', {}, n.cot.map((c) => chu('div', c))));
     if (n.bang) khoi.push(chu('div.dong-bang', n.bang));
@@ -91,7 +93,7 @@ export function giangBai(goc, y, { xong, thoat }) {
   // Dựng lại bảng như trước nhịp k
   function dungBang(k) {
     let dau = 0;
-    for (let j = 0; j <= k; j++) if (nhip[j].xoa) dau = j;
+    for (let j = 0; j <= k; j++) if (nhip[j].xoa || (j && nhip[j - 1].mo)) dau = j;
     bang.replaceChildren(...nhip.slice(dau, k).flatMap(vietDong));
     bang.querySelectorAll('.cho-doc').forEach((e) => e.classList.remove('cho-doc'));
   }

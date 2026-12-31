@@ -3,7 +3,8 @@
   "y": [
     { "id": "a", "ten": "Nhìn trước, nhìn sau, đoán loại",
       "giang": [
-        { "noi": "Chào em! Bộ xếp hình của em Bi thiếu một mảnh. Bi lấy miếng bánh quy nhét vào, vừa khít! Tranh xong rồi, chỉ có đàn kiến là kéo tới mỗi lúc một đông.", "bang": "🧩🧩🍪🧩 … 🐜🐜🐜", "dang": "chao" },
+        { "mo": true, "noi": "Cô chào em! Hôm nay học bài Điền chữ vào bài. Nhìn trước, nhìn sau, rồi đoán xem thiếu loại chữ gì.", "dang": "chao" },
+        { "noi": "Bộ xếp hình của em Bi thiếu một mảnh. Bi lấy miếng bánh quy nhét vào, vừa khít! Tranh xong rồi, chỉ có đàn kiến là kéo tới mỗi lúc một đông.", "bang": "🧩🧩🍪🧩 … 🐜🐜🐜" },
         { "xoa": true, "noi": "Chỗ trống trong câu cũng thế, phải nhét đúng loại mảnh. Em thử nhét từng chữ này vào xem chữ nào vừa.", "bang": "Mai has a very ___ dog.\nrun · small · table", "cho": 5, "dang": "nghi" },
         { "noi": "Theo em, chữ nào vừa chỗ ấy?", "doan": true, "chon": ["small", "table"], "dang": "nghi", "dap": ["Vừa khít! [A very small dog], một con chó rất nhỏ.", "Con chó rất cái bàn à? Nghe buồn cười quá. Phải là [small], rất nhỏ, thì mới xuôi."] },
         { "noi": "Bí quyết là nhìn trước, nhìn sau. Trước nó là [very], sau nó là [dog]. Vậy ở giữa phải là một chữ để tả con chó.", "bang": "a **very** ___ **dog** → chữ để tả" },
@@ -51,7 +52,8 @@
       ] },
     { "id": "b", "ten": "Đổi loại chữ: đổi cái đuôi",
       "giang": [
-        { "noi": "Chào em! Nam khoe với thầy: [I am decoration]. Ý Nam là em đang trang trí lớp. Thầy nghe thành: em là đồ trang trí! Thế là thầy treo lên cổ Nam cái đèn lồng.", "bang": "I am **decoration**. 🏮😳", "dang": "chao" },
+        { "mo": true, "noi": "Đổi cái đuôi là đổi luôn loại chữ. Bài Điền chữ vào bài, phần hai, dạy em cách đổi đuôi.", "dang": "chao" },
+        { "noi": "Nam khoe với thầy: [I am decoration]. Ý Nam là em đang trang trí lớp. Thầy nghe thành: em là đồ trang trí! Thế là thầy treo lên cổ Nam cái đèn lồng.", "bang": "I am **decoration**. 🏮😳" },
         { "xoa": true, "noi": "Ba chữ này cùng một gốc, chỉ khác cái đuôi. Em nhìn xem mỗi chữ đứng ở chỗ nào trong câu.", "cot": ["We **decorate** the class.\nIt's a nice **decoration**.\nIt's a **decorative** lantern.", "việc làm: trang trí\nđồ vật: đồ trang trí\nđể tả: đèn để trang trí"], "cho": 6, "dang": "nghi" },
         { "noi": "Vì sao cái đuôi phải đổi?", "doan": true, "chon": ["Vì chỗ đứng khác nhau", "Vì nói thế cho hay"], "dang": "nghi", "dap": ["Trúng phóc! Đứng chỗ của việc làm thì mặc áo việc làm, đứng chỗ của đồ vật thì thay áo khác.", "Không phải cho hay đâu em. Mỗi chỗ đứng đòi một loại chữ, nên đuôi phải đổi theo."] },
         { "xoa": true, "noi": "Cái đuôi như đồng phục. Nhìn đồng phục là biết chữ ấy thuộc loại nào. Mấy đuôi này là của danh từ.", "cot": ["decora**tion**, invita**tion**\nmove**ment**\nhappi**ness**\nteach**er**, visit**or**", "việc hay đồ vật\nviệc: sự chuyển động\nđiều: niềm vui\nngười: cô giáo, vị khách"] },
@@ -99,7 +101,8 @@
     { "id": "c", "ten": "Điền ngữ pháp vào đoạn văn",
       "bai": { "ten": "Our school fair", "doan": ["Last Saturday, our school **(1)** ___ (have) a fair for poor children. My class was very busy. We got up **(2)** ___ five o'clock and took everything to school **(3)** ___ bike.", "We had two tables. Hà and Lan sold cakes, and the boys sold old books and toys. Our cakes were not beautiful, **(4)** ___ they were very good. At first, there weren't **(5)** ___ people at our table. Then Minh put **(6)** ___ funny hat on his head and sang very loudly. Everybody laughed and came to see him!", "At noon, there weren't any cakes on the table. We were tired **(7)** ___ very happy. Our two tables **(8)** ___ (make) a lot of money. Next year, we **(9)** ___ (sell) cakes again, and Minh will bring a bigger hat."], "chu": [["fair", "hội chợ"], ["poor", "nghèo"], ["sold", "đã bán"], ["funny", "buồn cười"], ["loudly", "thật to"], ["laughed", "đã cười"], ["noon", "giữa trưa"], ["got up", "đã dậy"], ["took", "đã mang"], ["everything", "mọi thứ"], ["head", "đầu"], ["Everybody", "mọi người"]] },
       "giang": [
-        { "noi": "Chào em! Chuột gặm quyển truyện của Hà, thủng chín lỗ. Hà ngồi đoán từng chữ mà vá. Con chuột này chắc học giỏi, toàn gặm trúng chỗ ngữ pháp!", "bang": "🐭📖 chín lỗ thủng", "dang": "chao" },
+        { "mo": true, "noi": "Bài Điền chữ vào bài còn phần ba, em nhé: điền ngữ pháp vào một đoạn văn.", "dang": "chao" },
+        { "noi": "Chuột gặm quyển truyện của Hà, thủng chín lỗ. Hà ngồi đoán từng chữ mà vá. Con chuột này chắc học giỏi, toàn gặm trúng chỗ ngữ pháp!", "bang": "🐭📖 chín lỗ thủng" },
         { "xoa": true, "noi": "Bài điền từ trong đề kiểm tra y như thế. Lỗ này là một việc đã biết, [go], nhưng phải mặc áo nào? Em tìm chữ mách mình trong câu nhé.", "bang": "Last Sunday, we ___ to the zoo. (**go**)", "cho": 4, "dang": "nghi" },
         { "noi": "Chữ nào mách em?", "doan": true, "chon": ["Last Sunday", "the zoo"], "dang": "nghi", "dap": ["Chính nó. Chủ nhật trước là chuyện đã qua, nên [go] phải mặc áo cũ: [went].", "Sở thú thì hôm nào đi cũng được. Chữ mách mình là [Last Sunday]: chuyện đã qua, nên là [went]."] },
         { "xoa": true, "noi": "Lỗ thứ nhất là lỗ động từ. Thấy một việc thì đi tìm mốc giờ.", "cot": ["every day, usually\nnow, Look!\nyesterday, last week\ntomorrow, next year", "play, play**s**\n**is** play**ing**\nplay**ed**, went\n**will** play"] },

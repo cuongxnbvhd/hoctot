@@ -64,7 +64,8 @@
     { "id": "nl1", "lop": 9, "ten": "Đọc bài bàn về tác phẩm", "file": "lop-9/nl1.json" },
     { "id": "nl2", "lop": 9, "ten": "Dẫn lời, ghi nguồn", "file": "lop-9/nl2.json" },
     { "id": "nl3", "lop": 9, "ten": "Lão Hạc", "file": "lop-9/nl3.json" },
-    { "id": "nl4", "lop": 9, "ten": "Câu rút gọn, câu đặc biệt", "file": "lop-9/nl4.json" }
+    { "id": "nl4", "lop": 9, "ten": "Câu rút gọn, câu đặc biệt", "file": "lop-9/nl4.json" },
+    { "id": "nl5", "lop": 9, "ten": "Làm trọn phần đọc hiểu", "file": "lop-9/nl5.json" }
   ] },
   { "id": "doc-sach", "ten": "Đọc cùng sách", "dich": "Đỉnh Đọc cùng sách",
   "chang": [

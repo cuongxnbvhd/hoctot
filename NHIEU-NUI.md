@@ -73,6 +73,20 @@ Soạn và rà xong trước 9:40, phần còn lại lại là đợi tiếng v�
 
 Gộp xong, một người chưa đụng núi nào làm thử như học sinh: ba đề thi, sáu lượt đề nữa, sáu chặng đều khớp đáp án, không chỗ nặng, 8 chỗ nhẹ mà hai vòng rà bỏ qua (đề thiếu một ý để hiểu, thang không nói đáp lạc thì xếp mức nào). Sửa thang rồi cho hai người mới chấm lại: lần đầu cùng điểm 25/26 bài, chỗ lệch là lời thang còn hở; sửa rồi hai người mới nữa chấm trùng nhau 29/29. Một người khác chỉ thử màn đọc truyện dài, đi thêm cả lượt ôn câu thì gặp lỗi có từ 27/12 mà bộ thử vẫn báo đạt: ôn câu xong bấm "Xem kết quả" thì màn đứng im. Bộ thử dừng ngay trước nút cuối; nay `luot.mjs` bấm cả nút ấy.
 
+**Đợt 3 môn Văn 9** (31/12/2026 và 1/1/2027), ba núi cùng lúc, tạm dừng từ 18:52 tới 2:02:
+
+| Núi | Giờ làm | Rà | Tìm ra |
+|---|---|---|---|
+| 5, năm chặng | 17:16 đến 18:52, 2:02 đến 3:00 (soạn xong 18:09, rà xong 18:36, đủ tiếng 2:15) | hai vòng trọn núi, thêm hai lượt cho câu vừa đổi; chấm thử bốn lần, lần cuối khớp 22/22 | không đáp án sai |
+| 6, tám chặng, kèm màn bài thơ em tự làm | 17:16 đến 19:00, 2:02 đến 4:03 (soạn xong 18:38, rà xong 2:20, đủ tiếng 3:38) | hai vòng trọn núi, ba lượt cho câu vừa đổi; chấm thử khớp 48/48 rồi 36/36; ba người đọc mã, một người thử app | không đáp án sai |
+| 7, tám chặng | 17:16 đến 18:52, 2:02 đến 3:30 (soạn xong 18:18, rà xong 2:25, đủ tiếng 3:24) | hai vòng trọn núi, ba lượt cho câu vừa đổi; chấm thử bảy lần | không đáp án sai; một câu ghép mảnh có cách xếp thứ hai lọt tới vòng bốn |
+
+Câu ghép mảnh có hai cách xếp là lỗi nhiều nhất, thang bài thuyết minh là thang khó chấm nhất. Dừng giữa chừng không mất gì: mỗi phiên lưu trên máy rồi ghi sổ tiến độ, lúc làm tiếp chỉ cần nhắn "làm tiếp theo sổ".
+
+Gộp xong, một người chưa đụng núi nào làm thử như học sinh: chín đề thi và sáu chặng, 452 câu đều khớp đáp án, không chỗ nặng, 4 chỗ vừa, 10 chỗ nhẹ hay nghi. Bốn chỗ vừa đều nằm ở phần viết vở: hai câu thang hiểu được hai cách, thang này có câu nới độ dài mà thang kia không, hai đề thơ xưa thiếu lời chú chữ cổ. Sửa thang xong phải cho người mới chấm lại, vì câu sửa cũng có thể hở: đợt này phải ba vòng mới hết lệch (41/44 và 43/44 bài, rồi 94/96 mục, rồi 40/40 mục). Bài yếu và lời giải thích điểm phải sửa theo thang mới, đừng chỉ sửa thang.
+
+Bộ thử báo hỏng oan nhiều lần cùng một câu "Invalid URL": `dk.mjs` đọc cổng của Chrome lúc file mới ghi nửa chừng. Đã sửa. Chia các bộ thử ra nhiều việc `le` rồi thả vào hàng đợi một lượt thì trọn phần khung xong trong 9 phút, thay vì 17 phút.
+
 ## 2. Việc của phiên điều hành
 
 **Trước khi mở.** `git status` sạch, đợt trước đã nằm trong `main`. Tra giờ, tra hạn mức. Ghi sổ điều hành ra thư mục nháp ngay từ đầu (nhánh, mã phiên, mã commit gốc, giờ), vì phiên dài sẽ bị tóm tắt giữa chừng.

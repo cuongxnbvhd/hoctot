@@ -133,7 +133,7 @@ node cong-cu/thu/bai-giang.mjs pt1          chỉ thử phần giảng (cau-hoi.
 node cong-cu/thu/bi.mjs pt1                 cháu bí: xem gợi ý vẫn sai, để trống, sai mãi, thì có sang được câu sau và hẹn đúng hôm sau không
 node cong-cu/thu/thi.mjs                    chỉ thử bài thi: ra đề, làm, nộp, chấm, thi lại, biển trên bản đồ; hai phút
 node cong-cu/thu/kiem-tra-hk.mjs             chỉ thử bài kiểm tra học kì: hai buổi, một mạch, hết giờ, tắt giữa chừng, thi lại, mở sớm, bố mẹ chấm, cộng điểm; một phút
-node cong-cu/thu/viet.mjs [chinh|dai|toan|van9|tran]  chỉ thử phần viết vở: viết, chụp ảnh giả, nộp, chấm, viết lại; dai là bài nhiều đoạn, toan là bài giải Toán, van9 là bài chấm điểm của Văn 9, tran là chữ có tràn không; hai phút
+node cong-cu/thu/viet.mjs [chinh|dai|toan|van9|tho|tran]  chỉ thử phần viết vở: viết, chụp ảnh giả, nộp, chấm, viết lại; dai là bài nhiều đoạn, toan là bài giải Toán, van9 là bài chấm điểm của Văn 9, tho là bài thơ em tự làm, tran là chữ có tràn không; hai phút
 node cong-cu/thu/sach.mjs                   chỉ thử trang sách của nhà mình và lời mời đọc, bằng kho giả và PDF giả; nửa phút
 node cong-cu/thu/nhieu-phan.mjs             chỉ thử bài đọc dài chia nhiều phần, ba cỡ màn (đã nằm trong chay.mjs --app)
 node cong-cu/thu/chup.mjs pt1/a [--cau]     ảnh ghép mọi nhịp giảng, hoặc mọi câu hỏi kể cả câu thay

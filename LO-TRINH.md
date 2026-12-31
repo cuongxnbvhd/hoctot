@@ -1,6 +1,6 @@
 # Lộ trình nội dung
 
-Cập nhật 31/12/2026. Thứ tự các mạch đã được chủ dự án đồng ý. Danh sách chặng của mạch chưa làm là dự kiến, phiên nào làm mạch đó thì xem lại sách rồi chốt; riêng năm núi Tiếng Anh lớp 6 đến 8 anh đã duyệt cả danh sách chặng. Tên và số bài theo mục lục sách Kết nối tri thức với cuộc sống.
+Cập nhật 01/01/2027. Thứ tự các mạch đã được chủ dự án đồng ý. Danh sách chặng của mạch chưa làm là dự kiến, phiên nào làm mạch đó thì xem lại sách rồi chốt; riêng năm núi Tiếng Anh lớp 6 đến 8 anh đã duyệt cả danh sách chặng. Tên và số bài theo mục lục sách Kết nối tri thức với cuộc sống.
 
 | Mạch | Nội dung | Tình trạng |
 |---|---|---|
@@ -13,7 +13,7 @@ Cập nhật 31/12/2026. Thứ tự các mạch đã được chủ dự án đ�
 | Toán 9 | Chín núi theo chương sách, ba bài kiểm tra (học kì 1, học kì 2, cuối năm), rồi luyện đề | Anh duyệt phương án 29/12/2026. **Núi 1 xong**, đã đẩy lên 29/12/2026. **Núi 2, 3 và 7 xong**, đã đẩy lên 29/12/2026. **Núi 4, 5 và 6 xong**, đã đẩy lên 30/12/2026. **Núi 8, 9 và Kiểm tra học kì 1 xong**, đã đẩy lên 30/12/2026. **Kiểm tra học kì 2 và cuối năm xong**, đã đẩy lên 30/12/2026. Sau đó là luyện đề |
 | Văn | Trọng tâm lớp 6 đến 8, bốn núi (giọng Đoan Trang, xưng cô) | **Núi 1 xong**, đã đẩy lên 27/12/2026. **Núi 2 xong**, đã đẩy lên 27/12/2026. **Núi 3 xong**, đã đẩy lên 27/12/2026. **Núi riêng Đọc cùng sách** mới có 3 chặng, đã đẩy lên 27/12/2026. **Núi 4 xong**, đã đẩy lên 27/12/2026 |
 | Tiếng Anh | Trọng tâm lớp 6 đến 8, năm núi | **Núi 1 xong**, đã đẩy lên 28/12/2026. **Núi 2 xong**, đã đẩy lên 28/12/2026. **Núi 3 xong**, đã đẩy lên 29/12/2026. **Núi 4 xong**, đã đẩy lên 29/12/2026. **Núi 5 xong**, đã đẩy lên 29/12/2026. Vậy là đủ năm núi lớp 6 đến 8 |
-| Văn 9 | Bảy núi, ba bài kiểm tra, núi riêng Đọc cùng sách lớp 9, rồi luyện đề | Anh duyệt phương án 30/12/2026. Núi 1 xong, đã đẩy 31/12/2026. Núi 2, 3 và 4 xong, đã đẩy 31/12/2026 |
+| Văn 9 | Bảy núi, ba bài kiểm tra, núi riêng Đọc cùng sách lớp 9, rồi luyện đề | Anh duyệt phương án 30/12/2026. Núi 1 xong, đã đẩy 31/12/2026. Núi 2, 3 và 4 xong, đã đẩy 31/12/2026. Núi 5, 6 và 7 xong 01/01/2027, chưa đẩy |
 | Tiếng Anh 9 | Đi chi tiết hơn | Để sau, khi anh yêu cầu |
 
 ## Đã xong
@@ -748,7 +748,7 @@ Ba núi viết (1, 2, 5) lấy 6 điểm phần viết. Bốn núi theo sách (3
 |---|---|---|---|---|
 | 1 | Núi 1, một phiên | Nền của mọi phần viết, đặt thang điểm và lối chấm cho các núi sau | Thang điểm 1 và 2 điểm, mục 0,25 không có Một nửa, dòng "Riêng đề này", bài mẫu một nửa, ô ghi số chữ, màn chấm nhớ phần chấm dở | Xong, đã đẩy 31/12/2026 |
 | 2 | Núi 2, 3, 4 cùng lúc | Gần như không dính nhau | Núi 3: truyện dài chia nhiều phần đọc | Xong, đã đẩy 31/12/2026 |
-| 3 | Núi 5, 6, 7 cùng lúc | Núi 5 cần thơ xưa của núi 3, cách trích dẫn của núi 4 | Núi 6: bài thơ em tự làm, không chấm điểm | Chưa |
+| 3 | Núi 5, 6, 7 cùng lúc | Núi 5 cần thơ xưa của núi 3, cách trích dẫn của núi 4 | Núi 6: bài thơ em tự làm, không chấm điểm | Xong 01/01/2027, chưa đẩy |
 | 4 | Ba bài kiểm tra, một phiên | Cần đủ bảy núi | Các việc ở trên | Chưa |
 | 5 | Đọc cùng sách lớp 9, 8 chặng | Không núi nào chờ, chen vào lúc nào cũng được | Không | Chưa |
 | Sau đó | Ba chặng và bốn bài đang đợi; luyện đề vào 10 | Đợi bản chính thức của chương trình, đợi đề minh hoạ | | |
@@ -849,6 +849,64 @@ Phần viết vở: nl1/b hai đề chỉ ra và nêu tác dụng của bằng c
 
 Bài thi `thi-nl`: 20 câu.
 
+### Núi 5. Bài nghị luận văn học (mã `nghi-luan-van-hoc`)
+
+5 chặng, 12 ý, 151 nhịp giảng, 96 câu hỏi (câu nào cũng có câu thay), 8 phần viết vở với 24 đề, khoảng 24 phút tiếng (5,4 MB). Chặng vh6 Phân tích kịch chưa soạn, đợi bản chính thức của chương trình.
+
+| Chặng | Các ý: điều mới (chuyện mở bài) |
+|---|---|
+| vh1 Từ đoạn 200 chữ lên bài | Phân tích hay kể lại: **che thử một câu** (hai bình luận viên bóng đá). Lập dàn ý: ghi ý, không ghi việc (chú Tám đo áo dài). Mở bài **Gọi, Đề, Ý**, kết bài **Chốt, Rộng, Lòng em** (người dẫn chương trình quên tên ca sĩ) |
+| vh2 Phân tích song thất lục bát | Nói về thể thơ: **gọi tên, nhờ thế được gì** (bác đan rổ). Đi hết bài mà không kể lại: mỗi phần dừng một, hai chỗ (chú thợ ảnh đám cưới chọn ba tấm) |
+| vh3 Phân tích bài thơ lạ | Lục bát, tám chữ, tự do, mỗi thể giúp được gì (bà Tư bán chiếu). Tìm **chỗ bài thơ rẽ** để chia hai phần (khúc quẹo của xe khách) |
+| vh4 Phân tích truyện | Nói về nhân vật: **Ý, Ví, Thấy** (bác Ba thợ mộc lật úp ghế). Cách kể: ai kể, chi tiết đắt, cái kết, kì ảo (múa rối nước). Đề hỏi tới đâu viết tới đó (tô bún không hành) |
+| vh5 Làm trọn một đề đúng giờ | Chia giờ cho bài 40 và 50 phút (hai hiệu ảnh lấy ngay). Soát năm phút, rồi nộp (cô phi công dò danh sách) |
+
+Phần viết vở: vh1/a chữa hai câu kể (1 điểm), vh1/b lập dàn ý (2 điểm), vh1/c mở bài và kết bài (1 điểm), vh4/a đoạn thân bài thứ nhất (1 điểm); vh2/b, vh3/b, vh4/c, vh5/b bài 400 chữ, 4 điểm, chung một thang bảy ô. Mỗi phần ba đề: Tiếng đàn mưa, Khóc Dương Khuê, Ai tư vãn (vh1, vh2); Thề non nước, Tiếng máy khâu, Bút đỏ (vh3); Vũ Nương, lão Hạc, Dưới bóng hoàng lan (vh4); Ngọn đèn dầu 40 phút, Nét chữ của bố và Chiếc thứ mười 50 phút (vh5).
+
+Bài thi `thi-vh`: 16 câu lấy từ năm chặng, 4 câu cuối về một bài viết của học sinh để nhận xét, mỗi lần thi bốc bài của Lan (viết về Trú mưa) hoặc của Nam (viết về cô Thư).
+
+Chuyện riêng đã dùng trong bài mẫu, đừng lặp: đêm mưa ở nhà bác, ông nội bày cờ đợi ông Thìn, bà xới dư bát cơm, bố lái xe đường dài, bố quét sân năm giờ sáng, cô hỏi "Đỡ mệt chưa em?", giận Hà vì nghe đồn, bà nội cất hộp bánh, bà xoay quạt, mẹ giả vờ tưới cây, ông nhắn "an com", ông mua cây bưởi con.
+
+### Núi 6. Thơ và truyện hiện đại (mã `tho-truyen`)
+
+8 chặng, 22 ý, 270 nhịp giảng, 176 câu hỏi (câu nào cũng có câu thay), 8 phần viết vở với 20 đề, khoảng 40 phút tiếng (8,6 MB). Chặng tt9 Truyện trinh thám chưa soạn, đợi bản chính thức của chương trình.
+
+| Chặng | Các ý: điều mới (chuyện mở bài) |
+|---|---|
+| tt1 Câu ghép | Đếm **cụm chủ vị**, kẻ một vạch giữa hai vế (kê thêm bàn, kéo ngăn bàn ra). Đẳng lập: **hai vế ngang hàng** và cách nối (đua thuyền hai mái chèo). Chính phụ: **vế chính, vế phụ** (trò "nếu như", nói nửa câu rồi im) |
+| tt2 Câu đơn hay câu ghép | **Tách rời hay nối liền** cho hợp ý mình (tay trống múa lân). Đổi chỗ hai vế thì **trọng tâm** đổi theo (hai lời khen chê quán chè) |
+| tt3 Viết truyện sáng tạo | **Ai, Muốn, Vướng, Rẽ, Kết** (chiếc giày trên cành bàng). Nhân vật tự hiện ra qua **dáng, lời, việc, nghĩ**, truyện 400 chữ (rối nước chú Tễu). Truyện mới từ truyện cũ: đổi người kể, kể tiếp, đổi kết thúc (nồi canh chua từ cá kho) |
+| tt4 Thơ sáu, bảy, tám chữ | **Đếm tiếng, tìm vần, gõ nhịp** (dấu chân gà vịt trên sân). Mưa xuân: lòng lộ qua việc nhỏ (Na lật điện thoại đợi tin nhắn). Hai lần mưa bay: hình ảnh **quay lại mà đổi khác** (cùng cơn mưa, Nam chán, Na vui) |
+| tt5 Thơ tự do | Dòng dài, dòng ngắn đều có cớ (con mương và con suối). Tình sông núi: đi qua từng miền, **mạch cảm xúc** (bà nghe dự báo thời tiết tới Quảng Ngãi). **Chủ đề, cảm hứng chủ đạo, nhan đề** (ba biệt danh Đồng Hồ, Máy Hát, Thủ Kho) |
+| tt6 Nghĩa mới, từ mới | Nghĩa mới có **dây nối** với nghĩa gốc: cả câu, nghĩa gốc, dây nối (ông nghe "con chuột không chạy nữa" đi tìm mèo). Từ mới: **ghép chữ, mượn chữ** (gỗ xếp hình đoàn tàu). Nghĩa của chữ khi vào thơ, ôn từ láy, thành ngữ, phép tu từ (Nam canh bếp, bà ngoài sân hỏi "chín chưa", Nam đáp "mới tám giờ") |
+| tt7 Tập làm thơ tám chữ | Đủ tám tiếng, gieo cho có vần, **không ép vần** (chế lời mới cho điệu hát). Tự làm một bài: nhìn vào **một góc nhỏ**, năm bước (trốn tìm, hai cái chân dưới gầm bàn). Đoạn cảm nghĩ, thêm một câu **thể thơ giúp gì** (một bản nhạc, sáo trúc và đàn ghi ta) |
+| tt8 Làm trọn bài thơ lạ | Đọc hai lượt, năm câu hỏi câu nào cũng có **khung cũ** (bạn mới vào lớp, hôm đầu tưởng lạnh lùng). Chia giờ, chữ chép ở câu hai mang sang câu ba, câu bốn (năm gian trò chơi, thiếu con dấu) |
+
+Phần viết vở: tt3/a lập dàn ý (2 điểm), tt3/b viết tiếp thành truyện 400 chữ (4): vật bị bỏ quên; người và con vật giúp nhau. tt3/c truyện 400 chữ (4): Thỏ và Rùa một năm sau; Ếch ngồi đáy giếng kết thúc khác. tt4/c hình ảnh quay lại (1): Mưa xuân, Sân trường, Đèn cửa biển. tt5/c 5 đến 7 dòng (1): Tình sông núi, Tập xe, Hạt đậu ván. tt7/b bài thơ em tự làm, không chấm: cái cây, con vật, cơn mưa hay mùa, chia tay lớp Chín. tt7/c đoạn cảm nghĩ 200 chữ (2): Trận bóng cuối cùng, Nước về đồng. tt8/b trọn năm câu (4): Cuộc chia ly màu đỏ, Giàn mướp tầng năm.
+
+Bài thi `thi-tt`: 16 câu lấy từ tám chặng, 4 câu cuối về một bài thơ chưa gặp, mỗi lần thi bốc Dây diều hoặc Góc hiên chừa lại.
+
+### Núi 7. Nghị luận, thông tin và sách (mã `thong-tin-sach`)
+
+8 chặng, 23 ý, 278 nhịp giảng, 184 câu hỏi (câu nào cũng có câu thay), 8 phần viết vở với 25 đề, khoảng 47 phút tiếng (10,6 MB).
+
+| Chặng | Các ý: điều mới (chuyện mở bài) |
+|---|---|
+| tb1 Đọc nghị luận xã hội | Thông tin hay ý kiến: hai câu hỏi thử, có cách nào kiểm không, ai kiểm cũng ra thế không (bảng điện 28 độ, hai bà cháu cãi nhau trời mát hay lạnh). Ý kiến ấy đúng hay sai: Thật, Trúng, Đủ (tấm biển gỗ chỉ đường ra chợ). Bài viết và thời của nó: vì sao viết, viết cho ai, nay còn dùng được gì (tấm vé tàu cũ) |
+| tb2 Bài ca chúc Tết thanh niên | Tiếng gọi lúc gà gáy: người nói, người nghe, nỗi đau và lời giục (bác Tư bật đài đêm giao thừa). Đổi mới cho ra đổi mới: lời dặn thanh niên, việc nước và việc sửa mình (loa tàu nhắc hành khách). Tên viết tắt của tổ chức quốc tế: đọc thế nào, viết thế nào, lần đầu phải ghi đủ tên (Na đón cô ở sân bay) |
+| tb3 Đọc bài về danh lam, di tích | Bài ấy cho ta biết những gì: năm câu khách hay hỏi (tấm bưu thiếp chỉ ghi "đẹp lắm"). Thông tin xếp theo lối nào: thời gian, nguyên nhân – kết quả, phân loại, so sánh (quầy gửi đồ trong nhà ga). Hình, số liệu đi cùng chữ: hình gì, đi với đoạn nào, cho thấy rõ thêm gì (sơ đồ tuyến xe) |
+| tb4 Biến đổi, mở rộng câu | Đổi chỗ chữ, gói câu lại thành cụm danh từ (xếp hành lí). Câu chủ động, bị động: chọn câu theo điều người đọc cần nghe trước (chiếc ba lô xanh ở ga). Mở rộng câu: trạng ngữ, phụ chú, cụm chủ ngữ – vị ngữ nằm trong một phần của câu (bà Sáu viết biển "Chợ") |
+| tb5 Viết bài giới thiệu danh lam | Từ tờ tư liệu, chọn gì, bỏ gì (Nam dẫn khách ở nhà truyền thống, đọc hết cả tờ). Nét đặc sắc: Nét, Tả, Số và So, che tên đi vẫn nhận ra. Ghép lại, thêm hình vẽ tay (Na vẽ đường cho Hà) |
+| tb6 Văn học qua các thời | Hai dòng văn học, hai thời kì: dân gian và viết, trung đại và hiện đại (quyển gia phả). Biết thời, hiểu bài hơn (đôi dép lốp). Đọc và chuẩn bị phỏng vấn: câu mở, câu đóng, rộng rồi mới hẹp (Na hỏi bác xe ôm toàn câu đáp "có") |
+| tb7 Viết quảng cáo sách | Nói gì để người ta muốn đọc: năm câu hỏi, điều cụ thể thay lời khen (hai tờ rơi quán phở). Làm trọn một tờ quảng cáo: nhan đề, hình, ba dòng, lời mời (Bi dán tờ giấy kín đặc chữ) |
+| tb8 Làm trọn đề đọc hiểu | Gặp một bài thông tin lạ: ghi bên lề mỗi đoạn một tấm biển (vào siêu thị mua gói muối). Gặp một bài bàn chuyện đời: ý kiến, lí lẽ, bằng chứng (Bi hỏi đường ở bến xe). Làm trọn năm câu, nhìn điểm mà viết (bảng giờ tàu) |
+
+Phần viết vở: tb1/c tinh thần "ai có súng dùng súng" còn ý nghĩa không; việc nhỏ của một người có đáng không; có máy làm thay thì có nên tự làm không. tb2/b "đổi mới" ngày nay; "đừng ham chơi"; "xúm vai vào". tb3/c ba đề nêu tác dụng của cách trình bày thông tin. tb5/b (2 điểm) và tb5/c (4 điểm, khoảng 400 chữ, có hình vẽ tay): cột cờ Lũng Cú, Chùa Cầu, địa đạo Củ Chi, một nơi em từng tới. tb6/c (1 điểm) hỏi người lớn tuổi về chuyện đi học ngày xưa, hỏi người làm nghề, hỏi một bạn về việc bạn làm rất giỏi. tb7/b (2 điểm) quảng cáo Gió đầu mùa, Hai vạn dặm dưới biển, Truyền kì mạn lục. tb8/c (4 điểm) hai đề năm câu: bài thông tin "Ngọn đèn trên đảo đá", bài nghị luận "Cái cân cuối chợ".
+
+Bài thi `thi-tb`: 16 câu lấy từ tám chặng, 4 câu cuối về một bài chưa gặp, mỗi lần thi bốc Cái hang trong trí nhớ hoặc Tên con đường trước cửa nhà.
+
+Chuyện nhỏ đã dùng trong câu hỏi và bài mẫu (đừng lặp): điện thoại hết pin lúc tan học; tổ báo tường mùa lũ; chủ nhật đá bóng quên bài; thư viện chép tên sách; bến tàu chỗ làm của bố; bà Sáu quán nước đầu bến; chú Bảy giữ ngọn đèn biển; bác bảo vệ nhặt rác, dập tàn lửa trong rừng; chú cứu hộ, cô làm vườn được phỏng vấn; bà bán nước ở bến xe; cái cân của bà Tám; đường Trần Quốc Toản.
+
 ### Bài đọc đã dùng ở Văn 9
 
 Bài kiểm tra và núi sau không ra lại những bài này.
@@ -856,10 +914,19 @@ Bài kiểm tra và núi sau không ra lại những bài này.
 - Của tác giả: Sông Lấp (Trần Tế Xương), Xuân về (Nguyễn Bính), Bài học quét nhà (trích, Nam Cao).
 - Của tác giả, núi 3: Chuyện người con gái Nam Xương (Nguyễn Dữ, Trúc Khê dịch), Sơn Tinh – Thuỷ Tinh (Nguyễn Nhược Pháp), Nỗi niềm chinh phụ (trích Chinh phụ ngâm), Tiếng đàn mưa (Bích Khê), Kim – Kiều gặp gỡ, Kiều ở lầu Ngưng Bích, Cảnh ngày xuân (trích Truyện Kiều), Lục Vân Tiên đánh cướp (Nguyễn Đình Chiểu), Tự tình bài 2 (Hồ Xuân Hương), Nỗi sầu oán của người cung nữ (Nguyễn Gia Thiều), Khóc Dương Khuê và Bạn đến chơi nhà (Nguyễn Khuyến), Ai tư vãn (Lê Ngọc Hân).
 - Của tác giả, núi 4: Lão Hạc (Nam Cao, đoạn sách in), Một cơn giận (trích, Thạch Lam). Ca dao: Con cò mà đi ăn đêm, Râu tôm nấu với ruột bầu, Cày đồng đang buổi ban trưa, Chiều chiều ra đứng ngõ sau. Có bài bàn về Thu điếu, Cây khế, Gió lạnh đầu mùa.
-- Viết riêng cho app, thơ: Nồi cơm ủ, Đòn gánh của bà, Hạt thóc giống, Trú mưa, Chiếc bình lệch, Bác gác chắn tàu, Chuyện cái ao, Nhà bên, Cốc nước cam, Đường sạch, Tay cha, Lớp học trên đảo, Chợ sớm, Đêm trải chiếu, Cô thủ thư, Nửa áo mưa, Cầu của bố, Tiếng rao đêm, Vạch chì, Tiếng trống ông Hai, Bạn cùng bàn.
-- Viết riêng cho app, truyện: Chiếc đồng hồ chậm, Chiếc áo để quên, Đôi găng thủ môn, Đàn vịt nghe thơ, Canh nồi bánh, Cuốn vở trong ngăn bàn, Trang cuối.
-- Viết riêng cho app, bài nghị luận: Cái lặng trong ao thu, Con cò không chỉ là con cò, Ba lần gặp cây khế, Mượn chữ, Cuốn sổ chép tay, Chiếc áo và cái nhìn, Một cái gật đầu, Chỗ đứng ở ngõ sau, Cái mũ treo ở tay lái, Bác lao công ở tầng ba.
-- Định để dành cho núi sau và bài kiểm tra: Hàn Mặc Tử (Mùa xuân chín), Nguyễn Bính (Chân quê, Thư gửi thầy mẹ), Hoàng Lộc (Viếng bạn), Hồng Nguyên (Nhớ), Tản Đà (Thề non nước), Chị em Thuý Kiều, Lục Vân Tiên gặp nạn, truyện khác của Truyền kì mạn lục, Thạch Lam (Trở về, Người bạn trẻ), Nam Cao (Mua nhà, Từ ngày mẹ chết), Tắt đèn, truyện của Vũ Trọng Phụng, Trần Đăng, Nguyễn Thi.
+- Của tác giả, núi 5: Thề non nước (Tản Đà), Dưới bóng hoàng lan (trích, Thạch Lam), Tình cảnh lẻ loi của người chinh phụ (trích Chinh phụ ngâm, 12 dòng). Phân tích lại các bài thơ xưa của núi 3, Nam Xương và Lão Hạc.
+- Của tác giả, núi 6: Mưa xuân, Những bóng người trên sân ga (Nguyễn Bính), Tình sông núi (Trần Mai Ninh), Cuộc chia ly màu đỏ (trích, Nguyễn Mỹ); một câu của Tuyên ngôn Độc lập.
+- Của tác giả, núi 7: Lời kêu gọi toàn quốc kháng chiến (Hồ Chí Minh), Bài ca chúc Tết thanh niên (Phan Bội Châu).
+- Viết riêng cho app, thơ: Nồi cơm ủ, Đòn gánh của bà, Hạt thóc giống, Trú mưa, Chiếc bình lệch, Bác gác chắn tàu, Chuyện cái ao, Nhà bên, Cốc nước cam, Đường sạch, Tay cha, Lớp học trên đảo, Chợ sớm, Đêm trải chiếu, Cô thủ thư, Nửa áo mưa, Cầu của bố, Tiếng rao đêm, Vạch chì, Tiếng trống ông Hai, Bạn cùng bàn, Tiếng máy khâu, Bút đỏ, Ghế cắt tóc của ông, Ngọn đèn dầu, Nét chữ của bố, Chiếc thứ mười, Hạt đậu ván, Sân trường, Đèn cửa biển, Tập xe, Cây bàng ngoài đảo, Trận bóng cuối cùng, Nước về đồng, Giàn mướp tầng năm, Dây diều, Góc hiên chừa lại.
+- Viết riêng cho app, truyện: Chiếc đồng hồ chậm, Chiếc áo để quên, Đôi găng thủ môn, Đàn vịt nghe thơ, Canh nồi bánh, Cuốn vở trong ngăn bàn, Trang cuối, Tấm biển kẻ tay.
+- Viết riêng cho app, bài nghị luận: Cái lặng trong ao thu, Con cò không chỉ là con cò, Ba lần gặp cây khế, Mượn chữ, Cuốn sổ chép tay, Chiếc áo và cái nhìn, Một cái gật đầu, Chỗ đứng ở ngõ sau, Cái mũ treo ở tay lái, Bác lao công ở tầng ba, Một giờ tắt đèn, Đừng vội cất tấm bản đồ, Đèn vàng, Cái cân cuối chợ, Tên con đường trước cửa nhà.
+- Viết riêng cho app, bài thông tin: Toà nhà sau cánh cổng sắt (Dinh Độc Lập), Bãi đá như chồng đĩa (Gành Đá Đĩa), Hồ ba nhánh giữa núi đá (Ba Bể), Cây cầu biết che mưa (cầu ngói Thanh Toàn), Hai dòng sông chữ, Sạp báo cuối phố, Hai tờ quảng cáo, một cuốn sách, Chín chiếc đỉnh kể chuyện non sông (Cửu đỉnh), Ngọn đèn trên đảo đá (hải đăng Kê Gà), Cái hang trong trí nhớ (Sơn Đoòng). Nơi đã ra đề thuyết minh: cột cờ Lũng Cú, Chùa Cầu, địa đạo Củ Chi.
+- **Để dành cho ba bài kiểm tra của đợt 4**, chưa núi nào đụng tới, kể cả trích trong lời giảng:
+  - Thơ: Chị em Thuý Kiều (Nguyễn Du); Lục Vân Tiên gặp nạn (Nguyễn Đình Chiểu); Mùa xuân chín (Hàn Mặc Tử); Chân quê, Thư gửi thầy mẹ (Nguyễn Bính); Viếng bạn (Hoàng Lộc); Nhớ (Hồng Nguyên).
+  - Truyện: Trở về, Người bạn trẻ (Thạch Lam); Mua nhà, Từ ngày mẹ chết (Nam Cao); Tắt đèn (Ngô Tất Tố); truyện của Trần Đăng; truyện khác của Truyền kì mạn lục.
+  - Nghị luận: Thư gửi các học sinh tháng 9 năm 1945, Chống nạn thất học (Hồ Chí Minh); Theo giòng, đoạn bàn về đọc sách, viết văn (Thạch Lam).
+  - Thông tin: Tết Trung thu trong Việt Nam phong tục (Phan Kế Bính); bài tự viết về Thành nhà Hồ; bài tự viết về cây tre hay con trâu trong đời sống người Việt.
+- Còn nguyên, dùng lúc nào cũng được: truyện của Vũ Trọng Phụng, Nguyễn Thi; thơ Thâm Tâm, Thôi Hữu, Lê Anh Xuân.
 - Đề nghị luận xã hội để dành cho bài kiểm tra, chưa núi nào dùng: lãng phí thức ăn; người lớn tuổi bỡ ngỡ với công nghệ; phó mặc bài tập cho máy trả lời sẵn; lười vận động; tiếng ồn khu dân cư; rác ở sông, bãi biển; trẻ em đuối nước; ngại nói trước đám đông; đua đòi mua sắm; chưa thấu hiểu nỗi vất vả của cha mẹ; thiếu tôn trọng nét riêng của người khác; thiếu ngủ.
 
 ## Việc còn treo
@@ -869,7 +936,14 @@ Bài kiểm tra và núi sau không ra lại những bài này.
 - Nhờ anh nghe thử ở Núi 2 Văn 9: "số một một một, không mất tiền" (xh7 ý b nhịp 9), "nhóm chat của lớp Hà có chín mươi chín tin" (xh7 ý a nhịp 1), tên khung có ngắt rõ từng chữ không: "Gọi, Đề, Ý" (xh2 ý a nhịp 3), "Nói lại, Nhận, Nhưng" (xh4 ý b nhịp 3), "Chốt, Rộng, Làm" (xh5 ý b nhịp 7); "Rầm! Cả hàng nằm rạp" (xh3 ý c nhịp 1).
 - Nhờ anh nghe thử ở Núi 3 Văn 9: "kái gế" cố ý viết sai (vx10 ý c nhịp 1), tên chữ xê, ca, quy (vx10 ý c nhịp 3), "e, ê, i", "quờ" (nhịp 4), "chờ với trờ, sờ với xờ" (nhịp 9), "bom, chòm, om, mòm, tom" (vx10 ý a nhịp 5), "Mị Nương, Mị Châu, Ngu Cơ" (vx3 ý a nhịp 8), "Bích Khê" (vx6 ý a nhịp 3), "Vân Tiên, Triệu Tử" (vx9 ý a nhịp 10).
 - Nhờ anh nghe thử ở Núi 4 Văn 9: "Ối! Cả nhà chạy ào xuống", "Ai ối? Ối cái gì?" (nl4 ý b nhịp 1, 2), "đúng một chữ: rồi" (nl4 ý a nhịp 1), đoạn lão Hạc mất và lời dặn sau đó (nl3 ý c nhịp 10, 11), "đẹp ơi là đẹp" (nl5 ý c nhịp 1).
-- Núi 2, 3, 4 Văn 9 chưa có thầy cô dạy Văn đọc, chưa thử trên iPad thật. Thang điểm mới chấm thử bằng bài do máy viết, người chấm cũng là máy đóng vai bố mẹ.
+- Nhờ anh nghe thử ở Núi 5 Văn 9: "Thay bỗng bằng đã thì sao?" (vh2 ý b nhịp 10), "Rẽ ở chữ Chiều nay" (vh3 ý b nhịp 5), câu khen "Vừa đẹp. Tám phút nháp" (vh5 ý a nhịp 13).
+- Nhờ anh nghe thử ở Núi 6 Văn 9: "Vì, nên. Vế phụ nói nguyên nhân" (tt1 ý c nhịp 6), "Tới hai chữ Quảng Ngãi, bà ngừng tay" (tt5 ý b nhịp 2), "những chiếc khăn màu thổn thức bay" (tt8 ý b nhịp 7).
+- Nhờ anh nghe thử ở Núi 7 Văn 9: tên đọc từng chữ như "a xê an" (tb2 ý c nhịp 2), "vê kép, hát, ô" (tb2 ý c nhịp 6), "ngày một mới, lại ngày một mới" (tb2 ý b nhịp 11).
+- Núi 5, 6, 7: hai bài thơ lạ ở Núi 6 (Những bóng người trên sân ga, Cuộc chia ly màu đỏ) và ba văn bản xưa ở Núi 5 (Thề non nước, Dưới bóng hoàng lan, Tình cảnh lẻ loi của người chinh phụ) mới dò trên mạng, chưa có bản in để so. Vài sự thật trong bài thuyết minh Núi 7 chỉ có một nguồn.
+- Thang bài 200 chữ ở dv3 đến dv9, nl3, nl5 và bài 400 chữ ở xh6 đến xh8 chưa có câu "Lệch một, hai chục chữ thì bỏ qua" như Núi 5, 6, 7. Nên chép sang cho chấm đều tay.
+- Mục Tổng quan của bố mẹ ghi "1 bài viết chưa chấm", nút "Chấm ngay", cả với bài thơ vốn không chấm. Đề nghị đổi thành "chờ bố mẹ xem", "Xem ngay", chờ anh quyết.
+- Mấy chỗ nhỏ của app thấy lúc làm Núi 6 mà để lại, phần lớn có từ trước: câu nối cặp chữ dài thì số thứ tự lấn vào chữ đầu; câu tìm lỗi dài phải cuộn mới thấy dòng sửa; bố mẹ ghi chữ sai mà bỏ trống một ô thì app lặng lẽ bỏ qua; đang được bảo viết lại mà em bấm lại ý ấy thì ra đề mới; hai điện thoại cùng nhắn một bài thì lời gửi sau có thể không tới iPad (mới nghi, chưa thử); ở `cham-kt.js` đang gửi mà chạm ô chấm thì nút gửi mở lại.
+- Núi 2 đến 7 Văn 9 chưa có thầy cô dạy Văn đọc, chưa thử trên iPad thật. Thang điểm mới chấm thử bằng bài do máy viết, người chấm cũng là máy đóng vai bố mẹ.
 - "Một cơn giận" (nl5) mới dò với ba bản trên mạng, chưa có sách in để so.
 - Thu điếu của Nguyễn Khuyến đang chép hai kiểu: "khẽ đưa vèo" ở `cd6`, "sẽ đưa vèo" ở `dh6`, `vb7`. Nên dò sách rồi thống nhất một bản.
 - Mục "Câu đầu đúng đề" trong thang điểm ở dv3 đến dv9 còn hở: bài tới câu thứ hai mới đúng đề thì không biết xếp mức nào. nl3, nl5 đã viết lại lời ấy, chép sang rồi cho chấm thử lại.
@@ -907,7 +981,7 @@ Bài kiểm tra và núi sau không ra lại những bài này.
 - Phím máy tính cầm tay dạy ở núi Tỉ số lượng giác (lg2 ý c) và núi Đường tròn (dt5 ý a) chưa được bấm thử trên máy thật: đưa máy về chế độ độ (Deg), SHIFT rồi sin, cos, tan để tìm góc, phím °'" để ra độ, phút, giây, phím π.
 - Phím máy tính cầm tay dạy ở núi Căn bậc hai, căn bậc ba chưa được bấm thử trên máy thật: phím S⇔D (có đời máy là FORMAT) để đổi căn ra số thập phân ở cb1 ý b, SHIFT rồi phím dấu căn để tính căn bậc ba ở cb7 ý b.
 - Trang Phụ huynh, mục Bài học, môn Toán nay có 13 dòng núi, dài gần ba màn điện thoại. Có thể chia "Lớp 6 đến 8" và "Lớp 9" như tấm chọn núi. Là đổi bố cục nên phải vẽ cho anh xem trước.
-- Mỗi mạch thêm chừng 10 MB tiếng, nhiều mạch thì lần tải đầu sẽ nặng (thêm lời chào đầu bài là 13188 file, 286 MB; thêm Núi 2, 3, 4 Văn 9 là 12611 file, 273 MB; Núi 1 Văn 9 là 11612 file, 249 MB; 30/12/2026, sau chín núi Toán 9 và ba bài kiểm tra: 11274 file, 241 MB, máy mới tải từ trang thật mất 28 phút, trước đó vài giờ là 25 phút; lúc 223 MB mất 22 phút, 197 MB là 20 phút, 173 MB là 24 phút, lúc còn 164 MB là 18 phút, 151 MB là 16 phút, 113 MB là 11 phút; iPad đang dùng chỉ tải phần mới). Có thể chỉ tải mạch đang học và mạch kế tiếp, đổi lại mở mạch chưa tải lúc mất mạng thì không có tiếng. Mới là đề xuất, làm thì phải hỏi anh.
+- Mỗi mạch thêm chừng 10 MB tiếng, nhiều mạch thì lần tải đầu sẽ nặng (thêm Núi 5, 6, 7 Văn 9 là 14198 file, 311 MB; thêm lời chào đầu bài là 13188 file, 286 MB; thêm Núi 2, 3, 4 Văn 9 là 12611 file, 273 MB; Núi 1 Văn 9 là 11612 file, 249 MB; 30/12/2026, sau chín núi Toán 9 và ba bài kiểm tra: 11274 file, 241 MB, máy mới tải từ trang thật mất 28 phút, trước đó vài giờ là 25 phút; lúc 223 MB mất 22 phút, 197 MB là 20 phút, 173 MB là 24 phút, lúc còn 164 MB là 18 phút, 151 MB là 16 phút, 113 MB là 11 phút; iPad đang dùng chỉ tải phần mới). Có thể chỉ tải mạch đang học và mạch kế tiếp, đổi lại mở mạch chưa tải lúc mất mạng thì không có tiếng. Mới là đề xuất, làm thì phải hỏi anh.
 
 - **Thông báo trên màn hình chờ iPhone khi cháu nộp bài** (anh hỏi 27/12/2026, chưa làm, chờ anh chốt). Làm được bằng thông báo của chính app (Web Push): bố mẹ thêm app vào màn hình chính iPhone, cần iOS 16.4 trở lên, rồi bấm cho phép. Phải có thêm một trạm gửi nhỏ trên mạng vì app không có máy chủ, anh tự tạo tài khoản. Lời báo không ghi tên cháu. Không dùng ntfy.sh được, nơi ấy chặn trang web khác gửi tới.
 - Giọng cô Đoan Trang nói chung anh đã nghe, ổn (27/12/2026). Còn nhờ anh nghe riêng: ở núi 2 mấy chữ miền Trung mô, tê, răng, rứa (tv8 ý c), các từ láy (tv1 ý a, tv8 ý a), câu "ăn những hai bát" (tv8 ý b).

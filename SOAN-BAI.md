@@ -717,3 +717,38 @@ Mọi chuẩn ở mục 1 đến 11 vẫn giữ, khác ở mấy điểm sau. Ch
 - `de[].cau`: đề có nhiều câu hỏi về một bài đọc thì mỗi `phan` một câu hỏi; `dem` khi ấy chỉ đếm phần cuối cùng, là đoạn văn.
 - Câu hỏi phép tu từ 1 điểm chia 0,5 cho gọi đúng phép và chỉ đúng chữ, 0,5 cho tác dụng nói đủ cảnh và lòng.
 - Bài mẫu và bài chưa đủ điểm viết xong thì **tự chấm theo đúng sáu ô**, đừng ước.
+
+**Bài phân tích tác phẩm 400 chữ** (mẫu: `lop-9/vh4.json` ý c, thang bảy ô chung cho cả núi 5).
+- Phải tách được phân tích với kể lại: che thử một câu, người đã đọc truyện mất gì không; mất một điều mới là phân tích. Thang coi câu chỉ trỏ vào một chữ rồi bỏ đó cũng là câu kể.
+- "Ngôn ngữ, hình ảnh, giọng văn" là chữ bài nào cũng dùng được, không tính là gọi tên cách viết. Ô "Hay ở chỗ nào" đòi hai chỗ thì danh sách tự soát phải nói trước với em.
+
+**Truyện sáng tạo và bài thuyết minh**, đều 4 điểm, tự đặt thang (mẫu: `tt3.json` ý b, c; `tb5.json` ý c).
+- Truyện: chỗ rẽ phải do nhân vật chính tự làm; nói rõ ai là nhân vật chính, lời kể lại không tính là lời nói, kể lại y truyện cũ thì mức nào.
+- Thuyết minh: em chọn trong tờ tư liệu app đưa. Thang phải ghi ví dụ ngay ở "Riêng đề này" cho hai ranh giới khó nhất: chỗ nào là lời của con, chỗ nào là chép tư liệu; số đo để trơ và số đo có nói to chừng nào. Nói rõ thế nào là đoạn kết.
+
+**Bài thơ em tự làm**, bố mẹ đọc rồi nhắn lại chứ không chấm: khai `khong_cham` (mẫu: `tt7.json` ý b).
+
+```json
+"viet": {
+  "khong_cham": { "khen": ["câu khen 1", "câu khen 2"], "hoi": ["câu hỏi gợi 1", "câu hỏi gợi 2"], "tieng": 8, "dong": [4, 8] },
+  "phan": [{ "ten": "Bài thơ", "khung": [{ "ten": "Câu đầu", "viec": "" }], "goi_y": [""] }],
+  "soat": [""], "muc": [],
+  "de": [{ "hoi": "", "phan": [], "phe": [{ "ten": "tên bài thơ mẫu", "mau": [["dòng 1", "dòng 2", "", "dòng 3"]] }] }]
+}
+```
+
+- Từ hai đề trở lên, em đọc bài mẫu của đề khác. Mỗi đề đúng một `phan`, một `phe`; dòng rỗng trong bài mẫu là cách khổ. `tieng` là số tiếng một dòng, `dong` là số dòng ít nhất, nhiều nhất: máy đếm bài mẫu theo hai số ấy.
+- Câu soạn sẵn đi thẳng vào lời nhắn: viết trọn câu, từ năm tiếng, bốn tiếng đầu và bốn tiếng cuối không trùng câu khác.
+- Không dùng cùng `uu_tien`, `dem`, `toan`, `mau_doc`, `chon`, `cau`, `cham`, `yeu`, `doc`, `li`, `thua`; trong `phan` không ghi `y`, `nhap`. Khai sai thì `kiem-tra.js` báo.
+- Em nộp là xong ý. Bố mẹ xem ảnh, chạm câu có sẵn hay tự gõ rồi gửi, bảo viết lại được. Không điểm, không vào thống kê điểm.
+
+**Chỗ hay vấp khi soạn, rút từ ba núi 5, 6, 7:**
+- Câu ghép mảnh hay còn cách xếp thứ hai, tới vòng rà thứ tư vẫn gặp. Đặt dấu phẩy vào mảnh vế phụ, viết hoa mảnh đầu, rồi thử đủ mọi thứ tự kể cả với mảnh thừa.
+- Bài thi có thể ra bản gốc của câu này cùng bản thay của câu kia: dò lộ đáp án chéo giữa các bản.
+- Lời ba đề hiện ở màn chọn đề (`hoi`) không hiểu dấu in đậm, em thấy nguyên dấu sao. App cũng không hiểu một dấu sao; chữ cần nhấn trong bài đọc thì gạch chân `__…__`.
+- Nhịp bảo em nhìn lại bảng thì đừng đặt `xoa`, bảng cũ mất. Nhãn của khung `vo` có số như "Khổ 6" dễ xuống dòng, viết "Khổ sáu".
+- Câu cần đọc bài mới làm được thì phải ghi `doc`, không thì app hỏi trước khi em đọc và bốc cả vào bài thi.
+- Đề viết về thơ xưa thì giải nghĩa chữ cổ ngay cuối `doc`, đúng như lời chú ở chặng dạy bài ấy.
+- Nhắc truyện đã học ở núi khác thì kèm nửa câu kể lại, vì em được chọn leo núi nào trước cũng được.
+- Mục đủ dài của mọi thang có câu "Lệch một, hai chục chữ thì bỏ qua."
+- Xem độ dài các lựa chọn: ở vh2 đáp án đúng ngắn nhất 16 trên 20 câu, em nhìn dài ngắn cũng đoán ra.

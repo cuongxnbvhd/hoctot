@@ -61,7 +61,8 @@
   ] },
   { "id": "van-xua", "ten": "Truyện và thơ xưa", "dich": "Đỉnh Truyện và thơ xưa", "ki": 1,
   "chang": [
-    { "id": "vx1", "lop": 9, "ten": "Nam Xương: chuyện và người", "file": "lop-9/vx1.json" }
+    { "id": "vx1", "lop": 9, "ten": "Nam Xương: chuyện và người", "file": "lop-9/vx1.json" },
+    { "id": "vx2", "lop": 9, "ten": "Nam Xương: cái bóng", "file": "lop-9/vx2.json" }
   ] },
   { "id": "doc-sach", "ten": "Đọc cùng sách", "dich": "Đỉnh Đọc cùng sách",
   "chang": [

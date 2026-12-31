@@ -66,7 +66,9 @@ export async function mayTinh({ kho = 9, them = [], hoSo = mkdtempSync(join(TAM,
   con.add(p);
   const tat = new Promise((r) => p.once('exit', r));
   let dia = null;
-  for (let i = 0; i < 80 && !dia; i++) { await W(150); try { const [c, d] = readFileSync(join(hoSo, 'DevToolsActivePort'), 'utf8').split('\n'); dia = `ws://127.0.0.1:${c}${d}`; } catch (e) { /* chưa mở xong */ } }
+  // Máy bận thì Chrome mở lâu, có lúc file này mới ghi được nửa chừng: phải đủ cả cổng lẫn đường dẫn
+  for (let i = 0; i < 400 && !dia; i++) { await W(150); try { const [c, d] = readFileSync(join(hoSo, 'DevToolsActivePort'), 'utf8').split('\n'); if (c && /^\/devtools\/browser\/[\w-]{36}$/.test((d || '').trim())) dia = `ws://127.0.0.1:${c}${d.trim()}`; } catch (e) { /* chưa mở xong */ } }
+  if (!dia) throw new Error('Đợi một phút mà Chrome chưa mở xong');
   const ws = new WebSocket(dia); await new Promise((r) => { ws.onopen = r; });
   let id = 0; const cho = {}, nghe = {};
   ws.onmessage = (m) => { const d = JSON.parse(m.data); if (cho[d.id]) { cho[d.id](d); delete cho[d.id]; } else if (nghe[d.sessionId]) nghe[d.sessionId](d); };

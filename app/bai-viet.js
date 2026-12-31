@@ -2,7 +2,7 @@
 //   kho().viet.bai: [{ id, y: "cd1/a", luc, de, phe, li, anh: số trang, gui: đã gửi đủ ảnh, khoa: mã ảnh cất sẵn (bài kiểm tra), dem: số chữ em đếm được (Văn 9), nx: nhận xét, xem: "sau" | "xong" }]
 //   nx.lai: bố mẹ bảo viết lại cả bài. Bài viết lại là một bài mới, có lai: mã bài cũ
 //   kho().viet.do:  bài đang viết dở (xem man-hinh/viet-vo.js);  viet.gac: { mã ý: bài dở để lại lúc em sang viết bài khác }
-//   Bài dài có điểm thì nx.dat là true, 0.5 (một nửa) hoặc false theo từng mục
+//   Bài dài có điểm thì nx.dat là true, 0.5 (một nửa) hoặc false theo từng mục. Bài thơ em tự làm (viet.khong_cham) không có mục nào: nx.dat là [], chỉ có lời nhắn
 // Ảnh nặng nên để riêng trong IndexedDB, không nằm chung với tiến độ.
 import { dangXem, gomLuu, kho, luu, homNay, ngayISO } from './kho.js';
 import { docTep, docNhieu, ghiTep, taiKhoan } from './dong-bo.js';
@@ -58,7 +58,7 @@ const maTrang = (b, i) => (i ? `${b.id}-${i}` : b.id);
 const maAnh = (b, i) => (b.khoa && b.khoa[i]) || maTrang(b, i);      // ảnh trang ấy cất trong máy dưới mã nào
 export const khoaDo = (d) => (d && (d.anh === true ? ['do'] : d.anh)) || [];      // ảnh của bài đang viết dở
 // Điểm của bài dài, null nếu bài không chấm điểm
-export const diemBai = (viet, dat) => (viet.muc[0].diem ? viet.muc.reduce((x, m, i) => x + m.diem * Number(dat[i] || 0), 0) : null);
+export const diemBai = (viet, dat) => (viet.muc.length && viet.muc[0].diem ? viet.muc.reduce((x, m, i) => x + m.diem * Number(dat[i] || 0), 0) : null);
 export const tongDiem = (viet) => viet.muc.reduce((x, m) => x + (m.diem || 0), 0);      // bài văn 4 điểm, bài Toán tuỳ bài
 export const nhanXet = (b) => b.nx || cham[b.id] || null;
 export const baiCua = (y) => kho().viet.bai.filter((b) => b.y === y).reverse();
@@ -132,7 +132,7 @@ export function suaXong(b) { b.xem = 'xong'; kho().met += MET_VIET.sua; homNay()
 export function soanLoi(viet, dat, chu, lai) {
   const uu = viet.uu_tien || viet.muc.map((_, i) => i), tim = (...ds) => ds.map((x) => uu.find((i) => dat[i] === x)).find((i) => i !== undefined), k = viet.bai ? tim(true) : tim(true, 0.5), s = tim(false, 0.5);
   return [k === undefined ? (lai ? '' : `Con đã chịu khó ${viet.toan ? 'làm' : 'viết'}, thế là tốt rồi.`) : viet.muc[k].khen, s === undefined ? (lai || (viet.bai && dat.includes(null)) ? '' : viet.toan ? `${viet.bai ? 'Cả phần tự luận con' : 'Bài này'} làm trọn vẹn rồi, lần sau con cứ trình bày như thế nhé.` : 'Bài này đủ ý rồi, lần sau con viết như thế nhé.') : viet.muc[s].sua,
-    chu === 2 ? (lai ? 'Chữ bài này khó đọc quá.' : 'Con chép lại hai dòng khó đọc nhất cho rõ.') : chu === 0 ? 'Chữ con dễ đọc.' : '', lai && viet.toan ? 'Con làm lại cả bài này vào vở nhé, đừng nhìn bài cũ, viết đủ từng bước.' : lai ? `Con viết lại cả bài này nhé, viết chậm thôi, đủ từng ${viet.khung ? 'câu' : 'phần'} trong khung.` : ''].filter(Boolean).join(' ');
+    chu === 2 ? (lai ? 'Chữ bài này khó đọc quá.' : 'Con chép lại hai dòng khó đọc nhất cho rõ.') : chu === 0 ? 'Chữ con dễ đọc.' : '', lai && viet.toan ? 'Con làm lại cả bài này vào vở nhé, đừng nhìn bài cũ, viết đủ từng bước.' : lai && viet.khong_cham ? 'Con làm lại bài thơ này nhé. Câu nào con thích nhất thì giữ, câu khác con thử tìm chữ hay hơn.' : lai ? `Con viết lại cả bài này nhé, viết chậm thôi, đủ từng ${viet.khung ? 'câu' : 'phần'} trong khung.` : ''].filter(Boolean).join(' ');
 }
 
 export function khoiDongBaiViet() {

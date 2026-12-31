@@ -244,7 +244,9 @@ async function doTran([rong, cao]) {
 }
 const phan = process.argv[2];      // 'chinh', 'dai', 'toan', 'van9' hoặc 'tran': chỉ chạy một phần, để mở hai lệnh cùng lúc
 const chay = (v) => v().catch((e) => p.hong('dừng giữa chừng: ' + e.message));
-// Ba phần đầu chung một kho giả và có lúc giả mất mạng, nên phải chạy lần lượt, xong phần nào dọn kho phần ấy
-const hai = async () => { if (!phan || phan === 'dai') { await chay(baiDai); K.docs.clear(); await chay(anhDangLam); } K.docs.clear(); if (!phan || phan === 'toan') await chay(baiToan); K.docs.clear(); if (!phan || phan === 'van9') await chay(baiVan9); K.docs.clear(); if (!phan || phan === 'chinh') await chay(chinh); };
+// Ba phần đầu chung một kho giả và có lúc giả mất mạng, nên phải chạy lần lượt, xong phần nào dọn kho phần ấy,
+// thu luôn thẻ đăng nhập: iPad giả của phần trước vẫn mở, máy chạy chậm là nó kịp gửi lại bản cũ, phần sau tưởng nhà có hai máy
+const don = () => { K.docs.clear(); K.the.clear(); K.lamMoi.clear(); };
+const hai = async () => { if (!phan || phan === 'dai') { await chay(baiDai); don(); await chay(anhDangLam); } don(); if (!phan || phan === 'toan') await chay(baiToan); don(); if (!phan || phan === 'van9') await chay(baiVan9); don(); if (!phan || phan === 'chinh') await chay(chinh); };
 await Promise.all([hai(), ...(!phan || phan === 'tran' ? [[768, 1024], [390, 844], [1024, 768]].map((o) => chay(() => doTran(o))) : [])]);
 await dong(); p.xong('Viết vào vở'); process.exit();

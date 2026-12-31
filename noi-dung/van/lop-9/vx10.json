@@ -134,7 +134,7 @@
         {"xoa":true,"noi":"Bé Na dán tên lên đồ đạc trong nhà. Trên cái ghế của ông có tờ giấy, chữ nắn nót: kái gế. Ông đọc xong cười rung cả râu.","bang":"“**kái gế**”","dang":"chao"},
         {"xoa":true,"noi":"Đọc lên thì đúng y tiếng cái ghế. Vậy bé viết sai ở đâu nhỉ?","bang":"đọc: đúng\nviết: **sai** ở đâu?","cho":4,"dang":"nghi"},
         {"xoa":true,"noi":"Sai ở chỗ chữ quốc ngữ có lúc một âm mà viết bằng mấy con chữ. Âm cờ có tới ba áo để mặc: chữ xê, chữ ca và chữ quy.","bang":"Âm **cờ** viết bằng ba chữ:\n**c**on cá, **k**ể chuyện, **q**uả cam"},
-        {"xoa":true,"noi":"Mặc áo nào là có luật. Đứng trước e, ê, i thì dùng chữ ca. Đi với u thành quờ thì dùng chữ quy. Còn lại dùng chữ xê.","bang":"trước **e, ê, i** (y) → **k**: kẻ, kể, kim, kỹ\nđi với **u** thành **qu** → quà, quê\ncòn lại → **c**: ca, cô, cũ"},
+        {"xoa":true,"noi":"Mặc áo nào là có luật. Đứng trước e, ê, i thì dùng chữ ca. Đi với u thành quờ thì dùng chữ quy. Còn lại dùng chữ xê.","bang":"trước **e, ê, i** (y) → **k**: kẻ, kể, kim, tên Kỳ\nđi với **u** thành **qu** → quà, quê\ncòn lại → **c**: ca, cô, cũ"},
         {"xoa":true,"noi":"Âm gờ với âm ngờ cũng vậy. Trước e, ê, i thì phải thêm chữ hát vào. Bởi thế cái ghế phải có chữ hát.","bang":"trước **e, ê, i**:\ng → **gh**: ghế, ghi, ghe\nng → **ngh**: nghe, nghề, nghỉ"},
         {"xoa":true,"noi":"Ngược lại, có con chữ lại đọc thành hai kiểu. Em đọc to hai tiếng này xem chữ a có giống nhau không.","bang":"t**a**i – t**a**y","cho":4},
         {"xoa":true,"noi":"Ở tiếng tay, chữ a đọc ngắn hẳn, gần như ă. Một chữ, hai âm. Bởi vậy viết đúng thì phải nhớ, không chỉ nghe.","bang":"t**a**i: a dài | t**a**y: a ngắn, như ă\n→ một con chữ, hai âm"},
@@ -145,7 +145,7 @@
         {"xoa":true,"noi":"Vẫn chưa chắc thì tra từ điển, và ghi vào một góc vở những chữ mình hay sai. Sai lần này, lần sau nhìn góc vở là nhớ.","bang":"Ngờ ngợ → **ghép từ** → **tra** → ghi **góc vở**","dang":"leo"}
       ],
       "ghi_nho": [
-        "Đứng trước **e, ê, i** thì viết **k, gh, ngh**. Trước **y** cũng viết **k**, như kỹ. Trước các chữ khác thì viết c, g, ng. Nghe ra **quờ**, như quà, quê, thì viết **qu**.",
+        "Đứng trước **e, ê, i** thì viết **k, gh, ngh**. Trước **y** cũng viết **k**, như tên Kỳ. Trước các chữ khác thì viết c, g, ng. Nghe ra **quờ**, như quà, quê, thì viết **qu**.",
         "Nói theo vùng thì được, viết thì cả nước **một kiểu**. Hay lẫn: ch/tr, s/x, l/n, d/gi/r, hỏi/ngã.",
         "Chữ ngờ ngợ thì **ghép với từ khác** để đoán nghĩa, rồi tra từ điển, ghi vào góc vở."
       ],

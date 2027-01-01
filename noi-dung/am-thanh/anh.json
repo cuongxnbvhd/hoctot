@@ -38050,6 +38050,52 @@
 7.51
 ]
 ]
+},
+"Còn kể chuyện của hai người khác thì sao? Ông hỏi chị Mai, vậy [you] là chị Mai. Em kể lại thì gọi chị ấy là [she].": {
+"f": "anh/eb4a1afdd5.mp3",
+"d": 7.1,
+"m": [
+[
+9,
+2.46
+],
+[
+18,
+5.36
+]
+]
+},
+"Gắn thêm cái đuôi như trên bảng là ra chữ để tả: nơi nào dễ tới, dễ vào. Riêng chữ này, dài ra thì chỗ đọc mạnh cũng dời sang vần thứ hai. Em đọc theo nhé.": {
+"f": "anh/b6966076de.mp3",
+"d": 10.15,
+"m": [
+[
+18,
+5.17
+],
+[
+33,
+9.37
+]
+]
+},
+"Gặp [he], [she], [him], [her] thì hỏi: ai đấy? Là chính người đang nói thì trả về [I], [me]. Là người đang nghe thì trả về [you]. Là người khác hẳn thì để nguyên.": {
+"f": "anh/98c6ef9c75.mp3",
+"d": 10.13,
+"m": [
+[
+9,
+3.27
+],
+[
+19,
+6.77
+],
+[
+27,
+8.75
+]
+]
 }
 },
 "mau": {
@@ -40877,6 +40923,8 @@
 "He asked me: “Is the lorry old?” It carried our bags.": "anh/m1010a4d3f8.mp3",
 "B: Hi, Mum! We visited a cave today. The guide asked us something before we went in.\nA: Did he ask if you were tired?\nB: No. I thought he wanted to know where we came from, but he asked if we were afraid of the dark. Tom said no. Then the light went off, and Tom held my hand for an hour!": "anh/me4bddcf529.mp3",
 "A: Nice photo! Is the girl who is wearing a red jumper your cousin?\nB: No, that's my neighbour.\nA: So is it the girl whose hair is long?\nB: No, she's my sister's friend. My cousin is behind the cake. You can only see her hand.\nA: Oh! The hand that is taking some cake?\nB: Yes, that's her!": "anh/mcc23d27bc2.mp3",
-"A: This fish soup is great! Did you learn to cook at a cooking school?\nB: I went to one for a week, but I was always tired.\nA: From books, then?\nB: I bought three, and they still look new! No, I picked it up from my neighbour, who sells noodles. I helped her every morning for a year. Now I never want to eat noodles again!": "anh/mc42d04e55e.mp3"
+"A: This fish soup is great! Did you learn to cook at a cooking school?\nB: I went to one for a week, but I was always tired.\nA: From books, then?\nB: I bought three, and they still look new! No, I picked it up from my neighbour, who sells noodles. I helped her every morning for a year. Now I never want to eat noodles again!": "anh/mc42d04e55e.mp3",
+"access, accessible": "anh/md9816888f9.mp3",
+"The river is accessible by bike.": "anh/me8f7fb78e9.mp3"
 }
 }

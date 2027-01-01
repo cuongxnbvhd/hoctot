@@ -75,5 +75,6 @@
     { "id": "xn3", "lop": 9, "ten": "Đọc, nghe, viết: ngày xưa", "file": "lop-9/xn3.json" },
     { "id": "xn4", "lop": 9, "ten": "Đã từng chưa", "file": "lop-9/xn4.json" },
     { "id": "xn5", "lop": 9, "ten": "Xong chưa, được bao lâu", "file": "lop-9/xn5.json" },
-    { "id": "xn6", "lop": 9, "ten": "Đã xong hay vẫn còn", "file": "lop-9/xn6.json" }
+    { "id": "xn6", "lop": 9, "ten": "Đã xong hay vẫn còn", "file": "lop-9/xn6.json" },
+    { "id": "xn7", "lop": 9, "ten": "Đọc, nghe, viết: trải nghiệm", "file": "lop-9/xn7.json" }
   ] } ] }

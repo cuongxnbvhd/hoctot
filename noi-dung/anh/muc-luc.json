@@ -71,5 +71,6 @@
   { "id": "mai-nay", "ten": "Mai này", "dich": "Đỉnh Câu bị động, câu đề nghị lớp 9", "ki": 2,
   "chang": [
     { "id": "mn1", "lop": 9, "ten": "Việc được làm", "file": "lop-9/mn1.json" },
-    { "id": "mn2", "lop": 9, "ten": "Sẽ được, phải được", "file": "lop-9/mn2.json" }
+    { "id": "mn2", "lop": 9, "ten": "Sẽ được, phải được", "file": "lop-9/mn2.json" },
+    { "id": "mn3", "lop": 9, "ten": "Đọc, nghe, viết: Trái Đất", "file": "lop-9/mn3.json" }
   ] } ] }

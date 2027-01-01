@@ -28,7 +28,17 @@ export const M = (manh, { thua, ...con }, goi, giai) => ({ ...con, manh: manh.sp
 export const L = (trong_cau, sai, sua, vi, goi, giai, them = {}) => ({ ...them, trong_cau, sai, sua, vi, goi_y: dong(goi), giai: dong(giai) });
 export const D = (khung, doan, dap, goi, giai, them = {}) => ({ ...them, khung: khung.split(', '), doan, dap: dap.split(', '), goi_y: dong(goi), giai: dong(giai) });
 export const P = (cap, goi, giai, them = {}) => ({ ...them, cap: cap.map((s) => s.split('|')), goi_y: dong(goi), giai: dong(giai) });
-export const cau = (id, dang, muc, de, dau, ...khac) => ({ id, dang, muc, ...(typeof de === 'string' ? { de } : de), ...dau, ...(khac.length ? { khac } : {}) });
+// Bản 1 có đề riêng thì bản 2, 3 vẫn theo đề chung. Chú nghĩa "(từ: nghĩa)" trong đề mà bản ấy không dùng chữ đó thì tự bỏ
+const gonDe = (de, { goi_y, giai, ...b }) => {
+  if (b.doc) return de;
+  const chu = (`${JSON.stringify({ ...b, de: 0 })} ${de.replace(/\([^()]*: [^()]*\)/g, '')}`).replace(/__|\*\*|[[\]]/g, '').toLowerCase(), dung = (w) => chu.includes(w.slice(0, Math.max(3, w.length - 2)));
+  return de.replace(/ ?\(([a-z][a-z' -]*): [^()]*\)/gi, (m, tu) => (tu.toLowerCase().split(' ').some((w) => w !== 'the' && dung(w)) ? m : '')).split('\n').map((d) => d.trim()).filter(Boolean).join('\n');
+};
+export const cau = (id, dang, muc, de, dau, ...khac) => {
+  const { de: chung, ...them } = typeof de === 'string' ? { de } : de, mot = gonDe(dau.de ?? chung, dau);
+  const ban = khac.map((k) => { const d = gonDe(k.de ?? chung, k), { de: _, ...b } = k; return d === mot ? b : { ...b, de: d }; });
+  return { id, dang, muc, de: mot, ...them, ...dau, de: mot, ...(ban.length ? { khac: ban } : {}) };
+};
 export const y = (id, ten, giang, ghi_nho, cacCau) => ({ id, ten, ...(giang ? { giang } : {}), ghi_nho: dong(ghi_nho), cau: cacCau });
 export const T = (c, am, n, vd, tranh) => ({ c, am: `/${am}/`, n, ...(tranh ? { tranh } : {}), vd });
 export const chang = (id, ten, lop, sgk, mo_ta, ...cacY) => ghi(`lop-${lop}/${id}.json`, { id, ten, lop, sgk, mo_ta, y: cacY });

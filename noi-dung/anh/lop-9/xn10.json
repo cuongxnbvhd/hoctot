@@ -6,7 +6,7 @@
       "giang": [
         { "mo": true, "noi": "Giữa trang một quyển sách cũ, Hà thấy một mẩu bìa ghi tên người lạ. Bài Đọc, nghe, viết: nếp nhà, phần một: đọc chuyện học của ba đời.", "dang": "chao" },
         { "noi": "Hoá ra hồi bé bố mở hẳn một thư viện cho bạn bè. Ai mượn cũng phải ghi phiếu. Phiếu này hẹn trả thứ Sáu, mà đã ba mươi năm rồi!", "bang": "📚 **Phiếu mượn**\nHẹn trả: thứ Sáu 🗓️\n... 30 năm ⏳" },
-        { "xoa": true, "noi": "Trong bài có chữ [depend], là phụ thuộc. Nó có cả một họ nhà chữ. Thêm [in] vào đầu là lật ngược nghĩa lại.", "cot": ["**depend** on (phụ thuộc vào)\n**dependent** (phụ thuộc)", "**independent** (tự lập)\n**independence** (sự tự lập)"] },
+        { "xoa": true, "noi": "Trong bài có chữ [depend], là phụ thuộc. Nó có cả một họ nhà chữ. Thêm [in] vào đầu là lật ngược nghĩa lại.", "bang": "**depend** on → phụ thuộc vào\n**dependent** → phụ thuộc\n**in**dependent → tự lập\n**in**dependence → sự tự lập" },
         { "xoa": true, "noi": "Em đọc theo nhé. Cả bốn chữ đều đọc mạnh ở [pen], chữ dài mấy cũng thế.", "nghe": ["de**pend**, de**pen**dent", "inde**pen**dent, inde**pen**dence", "I want to be independent."], "noi_theo": 8 },
         { "xoa": true, "noi": "Chọn chữ nào thì nhìn chỗ đứng. Với họ chữ này, sau nhà Be hay sau [very] là chữ để tả, sau [her], [the] là tên của một thứ.", "bang": "She is very **independent**.\nShe loves **her independence**.\nShe doesn't **depend on** her parents." },
         { "xoa": true, "noi": "Ba chữ em gặp ở hai bài trước cũng có họ hàng đấy. Nhìn một lượt cho biết mặt.", "cot": ["**free** (tự do)\n**private** (riêng tư)\n**memory** (trí nhớ)", "free**dom** (sự tự do)\npriva**cy** (sự riêng tư)\nmemor**ise** (học thuộc)"] },

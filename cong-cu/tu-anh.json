@@ -114,6 +114,8 @@
       "met": "met", "since": "sɪns", "slept": "slept", "hobby": "ˈhɒbi", "fit": "fɪt", "pet": "pet", "travel": "ˈtrævl", "cousin": "ˈkʌzn", "keep": "kiːp" },
     "kn9": { "rewrite": "ˌriːˈraɪt", "complete": "kəmˈpliːt", "tick": "tɪk", "brackets": "ˈbrækɪts", "pronounced": "prəˈnaʊnst", "differently": "ˈdɪfrəntli",
       "stress": "stres", "person": "ˈpɜːsn", "place": "pleɪs", "order": "ˈɔːdə" },
+    "dk1": { "whether": "ˈweðə", "following": "ˈfɒləʊɪŋ" },
+    "dk3": { "beauty": "ˈbjuːti", "explore": "ɪkˈsplɔː", "explorer": "ɪkˈsplɔːrə", "explorers": "ɪkˈsplɔːrəz", "exploration": "ˌekspləˈreɪʃn", "ahead": "əˈhed", "afraid": "əˈfreɪd" },
     "ns1": { "whom": "huːm", "wonder": "ˈwʌndə", "wondering": "ˈwʌndərɪŋ", "decide": "dɪˈsaɪd" },
     "ns2": { "sold": "səʊld", "passed": "pɑːst", "handed": "ˈhændɪd", "around": "əˈraʊnd", "care": "keə", "cut": "kʌt", "cutting": "ˈkʌtɪŋ", "cuts": "kʌts" },
     "ns3": { "preservation": "ˌprezəˈveɪʃn", "preserved": "prɪˈzɜːvd", "mind": "maɪnd", "feed": "fiːd", "feeding": "ˈfiːdɪŋ", "carry": "ˈkæri", "carrying": "ˈkæriɪŋ", "neighbour": "ˈneɪbə", "lucky": "ˈlʌki", "friendly": "ˈfrendli", "patient": "ˈpeɪʃnt", "funny": "ˈfʌni", "guard": "ɡɑːd", "repair": "rɪˈpeə" },
@@ -125,6 +127,10 @@
     "ns9": { "anxious": "ˈæŋkʃəs", "anxiously": "ˈæŋkʃəsli", "firstly": "ˈfɜːstli", "addition": "əˈdɪʃn", "finally": "ˈfaɪnəli", "lemon": "ˈlemən", "lemons": "ˈlemənz", "melon": "ˈmelən", "melons": "ˈmelənz", "pardon": "ˈpɑːdn", "beg": "beɡ", "station": "ˈsteɪʃn", "way": "weɪ", "list": "lɪst", "balance": "ˈbæləns", "communication": "kəˌmjuːnɪˈkeɪʃn" }
   },
   "khac": {
+    "guest": "ɡest", "count": "kaʊnt",
+    "somebody": "ˈsʌmbədi", "winter": "ˈwɪntə", "cave": "keɪv", "camp": "kæmp", "borrow": "ˈbɒrəʊ", "north": "nɔːθ", "south": "saʊθ", "lake": "leɪk",
+    "passport": "ˈpɑːspɔːt", "passports": "ˈpɑːspɔːts",
+    "snow": "snəʊ", "slice": "slaɪs", "slope": "sləʊp", "snack": "snæk", "snake": "sneɪk", "guide": "ɡaɪd", "race": "reɪs", "join": "dʒɔɪn", "spring": "sprɪŋ",
     "pot": "pɒt", "drop": "drɒp", "railway": "ˈreɪlweɪ", "station": "ˈsteɪʃn", "gallery": "ˈɡæləri", "space": "speɪs", "ready": "ˈredi", "runner": "ˈrʌnə", "swimmer": "ˈswɪmə", "grass": "ɡrɑːs", "thin": "θɪn", "pagoda": "pəˈɡəʊdə", "uk": "ˌjuːˈkeɪ", "usa": "ˌjuːesˈeɪ", "lion": "ˈlaɪən", "bamboo": "ˌbæmˈbuː", "pole": "pəʊl", "paddy": "ˈpædi", "basketball": "ˈbɑːskɪtbɔːl", "test": "test", "musical": "ˈmjuːzɪkl", "instrument": "ˈɪnstrəmənt", "television": "ˈtelɪvɪʒn", "spot": "spɒt", "top": "tɒp", "tag": "tæɡ", "pull": "pʊl", "pool": "puːl",     "rainy": "ˈreɪni", "fruit": "fruːt", "gold": "ɡəʊld", "coat": "kəʊt", "grow": "ɡrəʊ", "ethnic": "ˈeθnɪk", "group": "ɡruːp",
     "stilt": "stɪlt", "field": "fiːld", "surfer": "ˈsɜːfə", "bark": "bɑːk", "bath": "bɑːθ", "path": "pɑːθ", "pack": "pæk",     "where's": "weəz", "who's": "huːz", "shower": "ˈʃaʊə", "forest": "ˈfɒrɪst", "butter": "ˈbʌtə", "worst": "wɜːst", "popular": "ˈpɒpjələ",
     "sell": "sel", "museum": "mjuˈziːəm", "touch": "tʌtʃ", "rule": "ruːl",

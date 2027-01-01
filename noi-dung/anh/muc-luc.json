@@ -67,4 +67,10 @@
     { "id": "ns7", "lop": 9, "ten": "Khoẻ người, khoẻ trí", "file": "lop-9/ns7.json" },
     { "id": "ns8", "lop": 9, "ten": "Hết giờ rồi", "file": "lop-9/ns8.json" },
     { "id": "ns9", "lop": 9, "ten": "Đọc, nghe, viết: sống khoẻ", "file": "lop-9/ns9.json" }
+  ] },
+  { "id": "di-khap-noi", "ten": "Đi khắp nơi", "dich": "Đỉnh Mệnh đề quan hệ lớp 9", "ki": 2,
+  "chang": [
+    { "id": "dk1", "lop": 9, "ten": "Người ta hỏi có hay không", "file": "lop-9/dk1.json" },
+    { "id": "dk2", "lop": 9, "ten": "Kể lại câu hỏi, lượt hai", "file": "lop-9/dk2.json" },
+    { "id": "dk3", "lop": 9, "ten": "Đọc, nghe, viết: kì quan", "file": "lop-9/dk3.json" }
   ] } ] }

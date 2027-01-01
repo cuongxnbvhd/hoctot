@@ -12,6 +12,14 @@ import { nutLoa } from '../nghe.js';
 import { veHinh } from '../hinh-ve.js';
 import { saoLa, saoLaSVG } from '../nhan-vat.js';
 
+// Hai cột cùng số dòng thì mỗi dòng nằm một hàng: dòng dài phải xuống hàng thì cột kia vẫn ngang với nó. Cột trái vẫn đứng trước, để chữ hiện ra đúng thứ tự.
+// Chữ đậm vắt qua nhiều dòng thì không tách được, để nguyên hai khối
+function haiCot(cot) {
+  const c = cot.map((x) => x.split('\n')), vat = (d) => ['**', '~~', '__', '$'].some((k) => d.replace(/_{3,}/g, '').split(k).length % 2 === 0);
+  if (c[0].length !== c[1].length || c.flat().some(vat)) return h('div.dong-bang.hai-cot', {}, cot.map((x) => chu('div', x)));
+  return h('div.dong-bang.hai-cot.deu', {}, c.map((ds, j) => ds.map((d, i) => { const e = chu(j ? 'div.phai' : 'div', d || '\u00a0'); e.style.gridArea = `${i + 1} / ${j + 1}`; return e; })));
+}
+
 // Tách phần vừa viết lên bảng thành từng mẩu nhỏ để hiện dần
 function tachMau(goc) {
   const mau = [];
@@ -67,9 +75,9 @@ export function giangBai(goc, y, { bai, phan, xong, thoat }) {
     const khoi = [];
     if (n.mo) khoi.push(h('div.dong-bang.ten-bai', {}, h('p', {}, 'Bài học hôm nay'), h('strong', {}, bai), h('p', {}, `Phần ${phan}: ${y.ten}`)));
     if (n.hinh) khoi.push(h('div.dong-bang', {}, veHinh(n.hinh)));
-    if (n.cot) khoi.push(h('div.dong-bang.hai-cot', {}, n.cot.map((c) => chu('div', c))));
+    if (n.cot) khoi.push(haiCot(n.cot));
     if (n.bang) khoi.push(chu('div.dong-bang', n.bang));
-    if (n.tu) khoi.push(h('div.the-tu', {}, n.tu.map((t) => h('div.cho-doc', {}, t.tranh ? h('span.tranh', {}, t.tranh) : null, h(/[a-z]{13}/.test(t.c) ? 'b.dai' : 'b', {}, t.c), h('span.am', {}, t.am), h('span.nghia', {}, t.n), nutLoa(t.c, '.sang', bamLoa)))));
+    if (n.tu) khoi.push(h('div.the-tu', { style: `--so:${n.tu.length}` }, n.tu.map((t) => h('div.cho-doc', {}, t.tranh ? h('span.tranh', {}, t.tranh) : null, h('b', { style: `--dai:${Math.max(...t.c.split(/[ -]/).map((x) => x.length))}` }, t.c), h('span.am', {}, t.am), h('span.nghia', {}, t.n), nutLoa(t.c, '.sang', bamLoa)))));
     (n.nghe || []).forEach((s, k) => khoi.push(h('div.dong-bang.cau-mau.cho-doc', {}, nutLoa(s, '', bamLoa), n.giau ? h('b', {}, String(k + 1)) : chu('span', s))));
     return khoi;
   }

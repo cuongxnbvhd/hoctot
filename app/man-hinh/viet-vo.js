@@ -118,7 +118,7 @@ export function manViet(goc, { nd, y, kqCau, thoat, xong }) {
       man(v.toan ? 'Trước khi làm, em xem kĩ một bài giải mẫu nhé. Bài mẫu trình bày thế nào thì lát nữa em trình bày như thế.' : `Trước khi ${tho ? 'làm thơ, em đọc thử' : 'viết, em đọc trọn'} một bài mẫu nhé.`, [h('p.cau-mo', {}, h('span.phu', {}, 'Bài mẫu này làm đề khác:'), h('b', {}, mau().ten)), h('div.bai-doc-mau', {}, mau().doan)],
         { dong: de().hoi, cacNut: [doiDuoc() ? phu('Chọn lại', chonLai, 'lui') : null, h('span.day'), nut(v.toan ? 'Em xem xong rồi' : 'Em đọc xong rồi', () => di(sauDoc()))] });
     },
-    // Dàn ý: chọn ý trong kho (có ý lạc) trước, đủ ý rồi mới hiện cả dàn ý để ghi ra nháp
+    // Dàn ý: chọn ý trong kho (có ý lạc) trước, đủ ý rồi mới hiện cả dàn ý để ghi ra nháp. Bài một đoạn không có kho ý thì mỗi ô của khung một dòng, lời gợi lấy từ "nhap"
     dany() {
       const { li: ds = [], thua = [] } = phe(), cac = phan(), can = ds.length ? v.chon : 0, da = d.li = d.li || [], du = da.length >= can;
       const kho1 = ds.map((x, i) => [x, i]); thua.forEach((x, k) => kho1.splice((d.de * 2 + d.phe + k * 2 + 1) % (kho1.length + 1), 0, [x, -1]));
@@ -126,8 +126,8 @@ export function manViet(goc, { nd, y, kqCau, thoat, xong }) {
       const tenY = cac.filter((p) => p.y).map((p) => p.ten), hang = (ten, s1) => h('div.cho' + (s1 ? '' : '.cho-trong'), {}, h('b.nhan-y', {}, ten), h('span', {}, s1 || 'Chạm vào một ý bên dưới'));
       const y1 = (i) => da[i] !== undefined && ds[da[i]].c, cham1 = ([x, i]) => { if (i < 0) return noi('nhac', chu('p', x.vi)); if (da.includes(i)) da.splice(da.indexOf(i), 1); else da.push(i); luu(); buoc.dany(); };
       const hangY = () => Array.from({ length: can }, (_, i) => hang(tenY[i] || `Ý ${i + 1}`, y1(i))); let so = 0;
-      man(!du ? hoi[1] : cac.length > 1 ? 'Em ghi dàn ý ra nháp nhé. Mỗi dòng vài chữ thôi.' : 'Hai ý này được đấy. Giờ em viết dàn ý nhé.', [baiTho(), moVo(),
-        h('div.dan-y', {}, !du || cac.length === 1 ? hangY() : cac.map((p) => hang(p.ten, p.y ? y1(so++) : p.nhap || 'Để viết sau'))),
+      man(!du ? hoi[1] : cac.length > 1 || !can ? 'Em ghi dàn ý ra nháp nhé. Mỗi dòng vài chữ thôi.' : 'Hai ý này được đấy. Giờ em viết dàn ý nhé.', [baiTho(), moVo(),
+        h('div.dan-y', {}, !du || (cac.length === 1 && can) ? hangY() : cac.length === 1 ? cac[0].khung.map((k, i) => hang(k.ten, cac[0].nhap.split('\n')[i])) : cac.map((p) => hang(p.ten, p.y ? y1(so++) : p.nhap || 'Để viết sau'))),
         du ? null : h('div.kho-y', {}, kho1.map((x) => h('button.lua', { type: 'button', 'aria-pressed': String(da.includes(x[1])), onclick: () => cham1(x) }, x[0].c)))],
       { dang: 'nghi', dong: de().hoi, cacNut: [da.length || doiDuoc() ? phu('Chọn lại', () => { if (da.length) { d.li = []; luu(); buoc.dany(); } else chonLai(); }, 'lui') : null, nutMau(), h('span.day'), nut('Xong dàn ý', () => di('doan'), { disabled: !du })] });
     },

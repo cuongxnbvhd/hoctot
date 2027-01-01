@@ -386,8 +386,10 @@ export function soat(chi = []) {
     v.de.forEach((d, i) => {
       const o = `${noi} đề ${i + 1}`, phan = d.phan || v.phan; co(d, 'de', o); if (d.phan) bo(d.phan, o); if (typeof d.doc === 'string') chuoi(d.doc, o + ' bài đọc');
       if (!phan) return loi.add(`${o}: thiếu "phan"`);
+      if (/\*\*|~~/.test(d.hoi)) loi.add(`${o}: lời đề "hoi" hiện chữ trơn, đừng đánh dấu đậm hay gạch`);
       if (v.toan) mauVo(d, d.phe[0].mau[0], noi.split('/')[0], o);
       if (d.phe.length > 1 && !(v.hoi || [])[0]) loi.add(`${o}: có nhiều phe mà thiếu câu hỏi chọn phe`);
+      if (phan.length === 1 && phan[0].nhap && phan[0].nhap.split('\n').length !== (phan[0].khung || []).length) loi.add(`${o}: bài một đoạn thì "nhap" phải có đúng một dòng cho mỗi ô của khung`);
       const nhap = phan.filter((p) => !p.y && p.nhap).length; if (nhap && nhap < phan.filter((p) => !p.y).length) loi.add(`${o}: đoạn thì có câu gợi dàn ý "nhap", đoạn thì không`);
       d.phe.forEach((p) => {
         const q = `${o} "${p.ten}"`; truong(p, TRUONG.phe, q);

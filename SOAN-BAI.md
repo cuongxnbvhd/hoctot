@@ -514,7 +514,7 @@ Mẫu: `noi-dung/van/lop-6/cd1.json`, đề có bài thơ thì xem `lop-7/cd6.js
 }
 ```
 
-- `y: true` là đoạn ứng với một ý em chọn, số đoạn ấy bằng `chon`; em chạm ý nào trước thì viết trước. Không có `li` thì bỏ `chon`. Không đoạn nào có `nhap`, cũng không có `li` thì app bỏ bước dàn ý. Chỉ một `phan` là bài lập dàn ý.
+- `y: true` là đoạn ứng với một ý em chọn, số đoạn ấy bằng `chon`; em chạm ý nào trước thì viết trước. Không có `li` thì bỏ `chon`. Không đoạn nào có `nhap`, cũng không có `li` thì app bỏ bước dàn ý. Chỉ một `phan` mà có `li` là bài lập dàn ý. Bài một đoạn không có `li` mà muốn có bước dàn ý thì `nhap` ghi mỗi ô của khung một dòng, ngăn bằng `\n`.
 - `mau` xếp theo từng đoạn, mỗi mục ứng một dòng khung, một mục được gồm hai ba câu. **Em cũng đọc `mau`** (của đề khác), nên phải đáng học, và chuyện trong đó không trùng chuyện cô giảng, chuyện trong câu hỏi. Bài văn chừng 260 đến 340 chữ. Muốn em đọc bài riêng thì thêm `"mau_doc": { "ten": "", "doan": ["", ["giua", ""], ["phai", ""]] }`.
 - Một đề được có một phe. Đề nào cần bộ đoạn riêng thì để `phan` trong đề ấy (mẫu: vb9 ý b).
 - `theo`: bài viết tiếp bài hôm trước, app giữ đúng đề, đúng phe đã chọn, nên hai ý phải cùng số đề, số phe, cùng thứ tự.
@@ -782,7 +782,7 @@ Mọi chuẩn ở mục 1, 2, 3, 7, 8, 10, 12 vẫn giữ: lối giảng sáu b�
 
 Đề của chặng này viết bằng tiếng Anh như đề thật, kèm nghĩa trong ngoặc. Các chặng khác đề bằng tiếng Việt như núi 1 đến 4.
 
-**Viết vở, thang 1 điểm**, bốn ô mỗi ô 0,25, đúng khuôn đề học kì: Đủ ý; Câu đúng (có động từ, đúng thì); Từ và chính tả; Mở, kết, chữ nối. Khai như Văn 9 (mục 14): `dem` là [80, 125, 100], một `phan`, mỗi đề có `cham` (dòng "Riêng đề này"), `yeu` (bài chưa đủ điểm, kèm vì sao), `phe` một bài mẫu. Thêm `dich` ở trong `phe`: bản dịch cả bài mẫu, chỉ hiện cho bố mẹ lúc chấm. Ít nhất hai đề một ý, vì em được đọc bài mẫu của đề kia. Lời mỗi ô viết cho người **không biết tiếng Anh** cũng chấm được: nhìn chữ nào, đếm cái gì.
+**Viết vở, thang 1 điểm**, bốn ô mỗi ô 0,25, đúng khuôn đề học kì: Đủ ý; Câu đúng (có động từ, đúng thì); Từ và chính tả; Mở, kết, chữ nối. Khai như Văn 9 (mục 14): `dem` là [80, 125, 100], một `phan` có `nhap` (lời gợi lúc ghi dàn ý, mỗi ô của khung một dòng, vài chữ), lời đề `hoi` không đánh dấu đậm, mỗi đề có `cham` (dòng "Riêng đề này"), `yeu` (bài chưa đủ điểm, kèm vì sao), `phe` một bài mẫu. Thêm `dich` ở trong `phe`: bản dịch cả bài mẫu, chỉ hiện cho bố mẹ lúc chấm. Ít nhất hai đề một ý, vì em được đọc bài mẫu của đề kia. Lời mỗi ô viết cho người **không biết tiếng Anh** cũng chấm được: nhìn chữ nào, đếm cái gì.
 
 **Từ có gạch nối** (well-balanced, eco-tour): thẻ từ ghi đúng như sách, em gõ dấu cách thay cho gạch nối, máy coi là một. Trong `dap` tự soạn cũng ghi dấu cách.
 

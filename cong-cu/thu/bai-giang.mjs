@@ -1,5 +1,5 @@
 // BÀI GIẢNG: đi hết mọi nhịp của mọi ý. Câu hỏi giữa giờ làm hai lần: sai cả hai lần thì app phải tự hiện đáp án, rồi sai một lần xong bấm đúng.
-// Đo ở từng nhịp: bảng có bị cuộn không, bong bóng lời và nút có đè nhau không, lời đáp có khớp không.
+// Đo ở từng nhịp: bảng có bị cuộn không, chữ trong thẻ từ có bị gãy đôi không, bong bóng lời và nút có đè nhau không, lời đáp có khớp không.
 //   node cong-cu/thu/bai-giang.mjs [--co=1024x768] [mã chặng...]
 import { CO, NGHE_LAI, SAI_HET, cacChang, mayTinh, moApp, phieu, W } from './dk.mjs';
 const [rong, cao] = CO, p = phieu(), app = await moApp(), c = await mayTinh();
@@ -23,6 +23,10 @@ await Promise.all([0, 1, 2, 3, 4].slice(0, tong).map(async (k) => {
         const n = y.giang[i], o = i + 1;
         if (!(await m.doi(`document.querySelector('.loi-giang')?.innerText.trim()===${JSON.stringify(hien(n.noi))}`, 7000))) { p.hong(`${ten}: không tới nhịp ${o}`); break; }
         nhip++; await do1(o);
+        if (n.tu) {      // thẻ từ hẹp quá thì một chữ bị bẻ làm đôi
+          const gay = await m.js(`return [...document.querySelectorAll('.the-tu b')].flatMap(b=>{const t=b.firstChild;return [...t.data.matchAll(/[^ -]+/g)].filter(x=>{const r=document.createRange();r.setStart(t,x.index);r.setEnd(t,x.index+x[0].length);return new Set([...r.getClientRects()].map(k=>Math.round(k.top))).size>1;}).map(x=>x[0]);})`);
+          if (gay.length) p.hong(`${ten} nhịp ${o}: chữ bị gãy đôi: ${gay.join(', ')}`);
+        }
         if (n.chon) {
           if (!(await m.doi(`document.querySelectorAll('.hoi-lop .lua').length===${n.chon.length}`, 6000))) { p.hong(`${ten} nhịp ${o}: không hiện lựa chọn`); break; }
           await do1(o + ' (lựa chọn)');

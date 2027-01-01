@@ -70,5 +70,6 @@
   ] },
   { "id": "xua-va-nay", "ten": "Xưa và nay", "dich": "Đỉnh Hiện tại hoàn thành lớp 9", "ki": 1,
   "chang": [
-    { "id": "xn1", "lop": 9, "ten": "Lúc ấy đang làm gì", "file": "lop-9/xn1.json" }
+    { "id": "xn1", "lop": 9, "ten": "Lúc ấy đang làm gì", "file": "lop-9/xn1.json" },
+    { "id": "xn2", "lop": 9, "ten": "Ước gì", "file": "lop-9/xn2.json" }
   ] } ] }

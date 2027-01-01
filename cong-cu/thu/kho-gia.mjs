@@ -53,10 +53,10 @@ async function moKhoGia() {
   return { K, cong: sv.address().port, tat: () => { sv.closeAllConnections(); sv.close(); } };
 }
 
-// Bản sao của app đã trỏ sang kho giả, kèm Chrome nối vào kho ấy. Dùng xong gọi dong()
-export async function moNhaGia() {
+// Bản sao của app đã trỏ sang kho giả, kèm Chrome nối vào kho ấy. Dùng xong gọi dong(). Tiếng nặng nên không chép, trừ các file ghi trong tep
+export async function moNhaGia(tep = []) {
   const sao = mkdtempSync(join(TAM, 'xa-')), ch = join(sao, 'app', 'cau-hinh.js');
-  for (const f of ['app', 'noi-dung', 'hinh', 'cong-cu', 'index.html', 'manifest.webmanifest', 'package.json']) cpSync(join(GOC, f), join(sao, f), { recursive: true, filter: (x) => !x.endsWith('.mp3') });
+  for (const f of ['app', 'noi-dung', 'hinh', 'cong-cu', 'index.html', 'manifest.webmanifest', 'package.json']) cpSync(join(GOC, f), join(sao, f), { recursive: true, filter: (x) => !x.endsWith('.mp3') || tep.some((t) => x.replace(/\\/g, '/').endsWith(t)) });
   const moi = readFileSync(ch, 'utf8').replace(/(duAn:\s*)'[^']*'/, `$1'${DU_AN}'`).replace(/(khoa:\s*)'[^']*'/, `$1'${KHOA}'`);
   if (!moi.includes(DU_AN) || !moi.includes(KHOA)) throw new Error('không đổi được cau-hinh.js sang kho giả');
   writeFileSync(ch, moi);

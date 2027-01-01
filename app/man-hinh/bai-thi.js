@@ -5,11 +5,13 @@ import { saoLa } from '../nhan-vat.js';
 import { baiDo, dangXem, gomLuu, homNay, kho, luuBaiDo, ngayISO } from '../kho.js';
 import { chuDiem, diemThi, mach, taiChang, timCau } from '../hoc-lieu.js';
 import { taoCau, tron } from '../tao-cau.js';
+import { moiDap } from '../cau-chu.js';
 import { demGio, ghiCau, lanGap } from '../lich-on.js';
-import { MET, cauCua, danTron, deBai, deDenKho, layTheoKhung, napTieng } from './luot-hoc.js';
+import { MET, cauCua, danTron, deBai, deDenKho, lanNhom, layBaiNghe, layTheoKhung, lopCau, napTieng } from './luot-hoc.js';
 import { dungMau } from '../giong-noi.js';
 import { khungNghe } from '../nghe.js';
 import { kemBai, veBai, quenCho } from './bai-doc.js';
+import { khoangNhom, manNghe } from './bai-nghe.js';
 import { manKetQua } from './ket-qua.js';
 import DANG from '../dang-cau/index.js';
 
@@ -26,24 +28,28 @@ export const layMotBai = (bai, khung) => layTheoKhung(tron(bai.filter(({ cau }) 
 
 // Ra đề theo khung "de" trong file bài thi. Câu ít gặp được lấy trước, câu gặp lại thì đổi số hoặc đổi đề.
 // Hàng có "mot": chọn một ý trong "tu" (một bài đọc) rồi hỏi mấy câu liền về bài ấy, mức nào thiếu mới lấy câu không cần bài đọc và xếp nó vào phần đầu đề; các hàng khác không lấy câu phải nhìn vào bài đọc
+// Hàng có "nghe": 1 thì lấy trọn một bài nghe nhiều câu trong "tu", nằm đầu đề như đề thật
 export async function chonDe(m) {
-  const ds = [], baiDoc = [];
+  const ds = [], baiDoc = [], baiNghe = [];
   for (const r of (await taiChang(m.thi.id)).de) {
     const nguon = [];
     for (const t of r.tu) { const [id, idY] = t.split('/'), c = await taiChang(id); c.y.filter((y) => !idY || y.id === idY).forEach((y) => nguon.push(...cauCua(c, y))); }
+    if (r.nghe) { baiNghe.push(...layBaiNghe(nguon, r.nghe, [], tron)[0]); continue; }
     if (!r.mot) { ds.push(...layTheoKhung(tron(nguon.filter((x) => !x.cau.doc)), r.cau)); continue; }
     const gap = (y) => nguon.reduce((t, x) => t + (x.y === y ? lanGap(x.ma) : 0), 0), y = tron([...new Set(nguon.map((x) => x.y))]).sort((a, b) => gap(a) - gap(b))[0];
     const lay = layMotBai(nguon.filter((x) => x.y === y), r.cau);
     ds.push(...lay.filter((x) => !x.cau.doc)); baiDoc.push(...deDenKho(tron(lay.filter((x) => x.cau.doc))));
   }
-  return [...deDenKho(tron(ds)), ...baiDoc].map((x) => ({ ...x, cau: taoCau(x.cau, lanGap(x.ma), x.ma) }));
+  const gapNghe = (x) => lanNhom(baiNghe.filter((z) => z.y === x.y && z.cau.nhom === x.cau.nhom));
+  return [...baiNghe, ...deDenKho(tron(ds)), ...baiDoc].map((x) => ({ ...x, cau: taoCau(x.cau, x.cau.nhom ? gapNghe(x) : lanGap(x.ma), x.ma) }));
 }
 
 // Câu sai thì nói rõ sai ở đâu, để lúc xem lại em biết mình đã trả lời gì
 export function saiO({ cau, nho }, r) {
-  if (r.nhac) return r.nhac;
+  if (r.nhac) return cau.cau_goc && /chưa trọn/.test(r.nhac) ? 'Câu này em viết chưa hết.' : r.nhac;
   if (cau.dang === 'chon') return r.vi;
-  if (cau.dang === 'go-chu') return `Em viết “${nho.trim()}”, còn đáp án là **${cau.dap[0]}**.`;
+  if (cau.cau_goc) return r.vi || 'Em đọc đáp án bên trên, so từng chữ với câu của em.';
+  if (cau.dang === 'go-chu') return `Em viết “${nho.trim()}”, còn đáp án là **${moiDap(cau)[0]}**.`;
   if (cau.dang === 'dien-khung') return `Em điền đúng ${nho.o.filter((x, i) => x === cau.dap[i]).length} trên ${cau.dap.length} chỗ trống.`;
   if (cau.dang === 'dung-sai') return `Em làm đúng ${nho.filter((x, i) => x === cau.cac_y[i].dung).length} trên ${cau.cac_y.length} ý, câu này phải đúng cả ${cau.cac_y.length} ý mới có điểm.`;
   if (cau.dang === 'xep-chu') return `Em xếp thành “${nho.xep.map((i) => cau.tu[i]).join('')}”.`;
@@ -68,7 +74,7 @@ export async function manThi(goc, idMach) {
   const cu = await lamTiep(m), hang = cu ? cu.hang : await chonDe(m), n = hang.length, gio = demGio();
   await napTieng(hang);
   hang.forEach((x) => { if (x.y.bai && x.y.bai.phan) quenCho(x.y.bai); });      // vừa học hay vừa xem lại bài này thì vào thi vẫn đọc từ phần 1
-  let vt = 0, o = null, diem = null, daLam = !!cu;
+  let vt = 0, o = null, diem = null, daLam = !!cu, nhomMo = null;      // nhomMo: bài nghe nhiều câu đang mở
   const veNha = () => { location.hash = '#/'; };
   const chuaLam = () => hang.map((x, i) => (x.du ? 0 : i + 1)).filter(Boolean);
   const giu = () => { if (daLam && diem === null) luuBaiDo({ mach: m.id, vt, hang: hang.map(({ ma, cau, nho, du }) => ({ ma, cau, nho, du })) }); };
@@ -82,18 +88,33 @@ export async function manThi(goc, idMach) {
     hang.forEach((x, i) => {
       so[i].className = diem !== null ? (x.dung ? 'dung' : 'sai') : x.du ? 'xong' : '';
       so[i].setAttribute('aria-label', `Câu ${i + 1}, ${diem !== null ? (x.dung ? 'đúng' : 'sai') : x.du ? 'đã làm' : 'chưa làm'}`);
-      if (i === vt) so[i].setAttribute('aria-current', 'true'); else so[i].removeAttribute('aria-current');
+      if (i === vt || (nhomMo && i >= nhomMo.a && i <= nhomMo.b)) so[i].setAttribute('aria-current', 'true'); else so[i].removeAttribute('aria-current');
     });
   }
 
+  // Một bài nghe, mấy câu cùng màn
+  function moNghe(a, c, i) {
+    vt = i;
+    const ds = hang.slice(a, c + 1), xem = diem !== null, cuoi = c === n - 1, dung = ds.filter((x) => x.dung).length;
+    nhomMo = { a, b: c, ...manNghe(ds, { ten: 'Bài nghe', so: (x) => hang.indexOf(x) + 1, xem, doi: (x) => { vt = hang.indexOf(x); daLam = true; veDai(); giu(); } }) };
+    giua.replaceChildren(nhomMo.cot); man.className = 'lam-bai' + (nhomMo.phim ? ' co-ban-phim' : ''); man.replaceChildren(dau, giua, nhomMo.phim, chan); giua.scrollTop = 0; nhomMo.nhin(i - a);
+    chan.className = 'chan-bai' + (!xem ? '' : dung === ds.length ? ' dung' : ' chua');
+    chan.replaceChildren(xem ? h('div.phan-hoi.' + (dung === ds.length ? 'dung' : 'chua'), {}, h('strong', {}, `Đúng ${dung} trên ${ds.length} câu`)) : '',
+      h('div.hang-chan', {}, a ? h('button.nut-phu', { type: 'button', onclick: () => mo(a - 1) }, 'Câu trước') : null, h('span.day'),
+        h('button.nut.lon', { type: 'button', onclick: () => (!cuoi ? mo(c + 1) : xem ? veNha() : hoiNop()) }, !cuoi ? 'Câu tiếp' : xem ? 'Về bản đồ' : 'Nộp bài')));
+    veDai(); giu();
+  }
   function mo(i) {
-    dungMau();
+    const g = khoangNhom(hang, i);
+    if (g && nhomMo && nhomMo.a === g[0]) { vt = i; nhomMo.nhin(i - g[0]); veDai(); return giu(); }      // vẫn bài nghe ấy thì đừng dựng lại, kẻo ngắt tiếng
+    dungMau(); nhomMo = null;
+    if (g) return moNghe(...g, i);
     vt = i;
     const x = hang[i], { cau } = x, xem = diem !== null, cuoi = i === n - 1, than = h('div.than-cau'), bai = cau.doc ? veBai(x.y.bai, xem ? cau.doc : []) : null;      // đang thi thì không mở sẵn phần có câu trả lời, em tự lật mà tìm
     o = DANG[cau.dang].ve(than, xem ? cau : { ...cau, thi: true }, () => { x.nho = o.lay(); x.du = o.san(); daLam = true; veDai(); giu(); }, x.nho);
     x.nho = o.lay();        // nhớ luôn chỗ của từng ô, quay lại thì ô nào vẫn ở chỗ ấy
     if (xem) o.hien(x.dung);
-    giua.replaceChildren(h('div.cot-cau.loai-' + cau.dang, {},
+    giua.replaceChildren(h('div.cot-cau' + lopCau(cau), {},
       deBai(saoLa(!xem ? 'nghi' : x.dung ? 'mung' : 'dong-vien'), `Câu ${i + 1}${x.cau.muc === 3 ? ', nâng cao' : ''}${xem ? `: ${x.y.ten}` : ''}`, cau),
       cau.nghe ? khungNghe(cau.nghe, { hien: xem }).khung : null, than,
       !xem && cau.toi_gian ? h('p.dan-do', {}, 'Nhớ viết phân số ở dạng tối giản.') : null,
@@ -138,7 +159,7 @@ export async function manThi(goc, idMach) {
       kho().thi[m.id] = { cao: Math.max(truoc.cao, diem), ds: [...truoc.ds, { ngay: ngayISO(), diem }].slice(-20) };
     }, true);
     if (!duoc) { diem = null; giu(); return hopHoi('Máy hết chỗ nên chưa lưu được bài', 'Em đừng tắt app. Bài em làm vẫn còn đây, em gọi bố mẹ xoá bớt ảnh, video trên iPad rồi bấm Nộp lại nhé.', [['Đóng', null, true], ['Nộp lại', nop]]); }
-    gio.dung();
+    gio.dung(); dungMau(); nhomMo = null;
     phai.replaceChildren(h('span.met', {}, `${chuDiem(diem)} điểm`));
     // Sai nhiều ở chặng nào thì nhắc chặng ấy trước
     const sai = new Map();

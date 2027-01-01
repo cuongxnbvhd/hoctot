@@ -40,7 +40,7 @@ export function moChonNui(m, chon) {
       ...(hai ? [h('div.nhom-lop', { role: 'group', 'aria-label': 'Chọn lớp' }, NHOM.map(([ten, k]) => h('button', { type: 'button', 'aria-pressed': String(k === lop9), onclick: () => { lop9 = k; ve(); } }, ten)))] : []), than);
     // Bài kiểm tra đứng ngay sau ngọn núi cuối cùng của nó
     const sau = (x) => kiemTra.filter((k) => k.mon === mon && ds.filter((m1) => k.nui.includes(m1.id)).pop() === x).map((k) => theKt(k, () => { dong(); moTamKt(k); }));
-    than.replaceChildren(...ds.flatMap((x) => [...(x.ki && x.ki !== ki ? [h('h3.hoc-ki', {}, `Học kì ${ki = x.ki}`)] : []), the(x), ...sau(x)])); than.scrollTop = 0;
+    than.replaceChildren(...ds.flatMap((x) => [...(x.ki && x.ki !== ki ? [h('h3.hoc-ki', {}, (ki = x.ki) > 2 ? 'Cả năm' : `Học kì ${ki}`)] : []), the(x), ...sau(x)])); than.scrollTop = 0;
     tam.classList.toggle('it', cacMon().length < 2 && mach.length < 3);
   };
   ve();

@@ -5,21 +5,10 @@ import { chonTuLuan, cong, diemMay, diemVo, gopTuLuan, phanMay, phanVo, raDe, so
 const TRUONG_BAI = ['thang', 'doc', 'dan', 'dem', 'mau', 'cham', 'yeu'], gon = (s) => s.toLowerCase().replace(/[^\p{L}\d]+/gu, ' ').trim();
 const chieu = (loi) => (/bài văn/i.test(loi) ? 'bài' : /đoạn văn/i.test(loi) ? 'đoạn' : 'ngắn');
 
-// d: { loi, nhac, truong, chuoi, day, cacCau, demChu, MUC, YEU, khac: các file kiểm tra khác cùng môn, daDoc: Map tên bài đọc → nơi đã dùng, daHoi: Map câu hỏi → nơi đã dùng }
-export function soatBoDe(f, d) {
-  const { loi, nhac, truong, chuoi, day } = d, bao = (o, t) => loi.add(`${o}: ${t}`), may = phanMay(f), vo = phanVo(f), ma = new Set();
-  if (f.trang !== undefined && ![6, 8].includes(f.trang)) bao(f.id, '"trang" chỉ là 6 hoặc 8');
-  if (f.phan.length !== 2 || may.length !== 1 || !vo) return bao(f.id, 'đề Văn có đúng hai phần: câu máy chấm rồi câu viết vào vở');
-  truong(may[0], ['ten', 'dang', 'diem', 'lay'], `${f.id} phần máy chấm`); truong(vo, ['ten', 'bai'], `${f.id} phần viết`);
-  if (!f.phan[1].bai) return bao(f.id, 'phần máy chấm đứng trước, phần viết đứng sau');
-  const [k, ml] = d.nui, theoKi = (ki) => ml.mach.filter((m) => m.ki && ki.includes(m.ki)).map((m) => m.id).join(), caNam = f.id.endsWith('-nam');
-  if (k.nui.join() !== theoKi(caNam ? [1, 2] : [k.ki])) bao(f.id, `"nui" phải là ${theoKi(caNam ? [1, 2] : [k.ki])}, đúng thứ tự trong muc-luc.json`);
-  if (may[0].dang !== 'doc' || !(may[0].diem > 0) || may[0].lay.length !== 1 || !Array.isArray(may[0].lay[0].cau) || may[0].lay[0].cau.length !== 3) return bao(f.id, 'phần máy chấm phải là {"dang": "doc", "diem": ..., "lay": [{"cau": [dễ, vừa, khó]}]}');
-  const can = may[0].lay[0].cau, n = soCau(may[0]);
-  vo.bai.forEach((b, i) => { truong(b, ['ten', 'diem'], `${f.id} câu viết ${i + 1}`); if (b.ten !== `Câu ${n + i + 1}`) bao(f.id, `câu viết thứ ${i + 1} phải tên là "Câu ${n + i + 1}"`); });
-
+// Thang điểm dùng chung trong file; thang cùng tên ở bài kiểm tra khác phải giống hệt, để bố mẹ chấm bài nào cũng một cách. Hỏng tới mức không chấm thử được thì trả về true
+export function soatThang(f, d) {
+  const { loi, truong, chuoi } = d, bao = (o, t) => loi.add(`${o}: ${t}`);
   let hong = !f.thang; if (hong) bao(f.id, 'thiếu "thang"');
-  // Thang điểm dùng chung trong file; thang cùng tên ở bài kiểm tra khác phải giống hệt, để bố mẹ chấm bài nào cũng một cách
   for (const [ten, t] of Object.entries(f.thang || {})) {
     const o = `${f.id} thang "${ten}"`; truong(t, ['uu_tien', 'muc'], o); if (!Array.isArray(t.muc)) { bao(o, 'thiếu "muc"'); hong = true; continue; }
     t.muc.forEach((m, j) => {
@@ -34,8 +23,24 @@ export function soatBoDe(f, d) {
     d.khac.forEach((g) => { if (g.thang && g.thang[ten] && JSON.stringify(g.thang[ten]) !== JSON.stringify(t)) bao(o, `khác với thang cùng tên ở ${g.id}`); });
     if (!f.bo_de.some((b) => b.bai.some((x) => x.thang === ten))) bao(o, 'không câu viết nào dùng');
   }
+  return hong;
+}
 
-  if (hong) return;
+// d: { loi, nhac, truong, chuoi, day, cacCau, demChu, MUC, YEU, khac: các file kiểm tra khác cùng môn, daDoc: Map tên bài đọc → nơi đã dùng, daHoi: Map câu hỏi → nơi đã dùng }
+export function soatBoDe(f, d) {
+  const { loi, nhac, truong, chuoi, day } = d, bao = (o, t) => loi.add(`${o}: ${t}`), may = phanMay(f), vo = phanVo(f), ma = new Set();
+  if (f.trang !== undefined && ![6, 8].includes(f.trang)) bao(f.id, '"trang" chỉ là 6 hoặc 8');
+  if (f.phan.length !== 2 || may.length !== 1 || !vo) return bao(f.id, 'đề Văn có đúng hai phần: câu máy chấm rồi câu viết vào vở');
+  truong(may[0], ['ten', 'dang', 'diem', 'lay'], `${f.id} phần máy chấm`); truong(vo, ['ten', 'bai'], `${f.id} phần viết`);
+  if (!f.phan[1].bai) return bao(f.id, 'phần máy chấm đứng trước, phần viết đứng sau');
+  const [k, ml] = d.nui, theoKi = (ki) => ml.mach.filter((m) => m.ki && ki.includes(m.ki)).map((m) => m.id).join(), caNam = f.id.endsWith('-nam');
+  if (k.nui.join() !== theoKi(caNam ? [1, 2] : [k.ki])) bao(f.id, `"nui" phải là ${theoKi(caNam ? [1, 2] : [k.ki])}, đúng thứ tự trong muc-luc.json`);
+  if (may[0].dang !== 'doc' || !(may[0].diem > 0) || may[0].lay.length !== 1 || !Array.isArray(may[0].lay[0].cau) || may[0].lay[0].cau.length !== 3) return bao(f.id, 'phần máy chấm phải là {"dang": "doc", "diem": ..., "lay": [{"cau": [dễ, vừa, khó]}]}');
+  const can = may[0].lay[0].cau, n = soCau(may[0]);
+  vo.bai.forEach((b, i) => { truong(b, ['ten', 'diem'], `${f.id} câu viết ${i + 1}`); if (b.ten !== `Câu ${n + i + 1}`) bao(f.id, `câu viết thứ ${i + 1} phải tên là "Câu ${n + i + 1}"`); });
+
+
+  let hong = soatThang(f, d); if (hong) return;
   for (const y of f.y) {
     const o = `${f.id}/${y.id}`; truong(y, ['id', 'ten', 'ghi_nho', 'bai', 'cau'], o); day(y.ghi_nho, o + ' ghi nhớ');
     if (!String(y.ten || '').trim()) bao(o, 'thiếu "ten": lúc ôn lại câu sai và ở danh sách câu chưa vững app hiện tên này');

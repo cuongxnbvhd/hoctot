@@ -308,6 +308,7 @@ Soạn sau khi cả mạch đã xong. Không soạn lại 20 câu: phần lớn 
 - 4 câu nâng cao: hai câu lấy của các chặng cuối, hai câu lấy của phần tổng hợp.
 - Mỗi hàng lấy `n` câu ở mức nào thì nguồn phải có ít nhất `2n` câu mức ấy, để thi lại còn câu khác mà đổi.
 - Môn Văn, Tiếng Anh có bài đọc: hàng thêm `"mot": true` thì mỗi lần thi bốc **một** ý trong `tu` rồi lấy mọi câu của hàng từ ý ấy, để các câu cùng hỏi một bài. Hàng không có `mot` thì bỏ qua câu có `doc`, vì hỏi lẻ một câu mà bắt đọc cả bài. Trong hàng `mot`, mức nào đủ câu có `doc` thì máy chỉ lấy câu ấy; thiếu mới lấy câu không cần bài đọc và xếp nó lên phần đầu đề. Mẫu: `noi-dung/van/thi/thi-dh.json`.
+- Môn Tiếng Anh có bài nghe nhiều câu (mục 12): hàng thêm `"nghe": 1` thì bốc trọn **một** bài nghe trong `tu`, nằm đầu đề. `cau` của hàng phải đúng số câu dễ, vừa, khó của mỗi bài, nên các bài trong `tu` phải chia mức như nhau. Hàng thường không lấy câu của bài nghe.
 
 **Câu tổng hợp `y`**: 8 đến 10 câu, đều `"muc": 3`, chia hai ý, mỗi ý có `ghi_nho` như một ý thường. Đây là câu chỉ gặp trong bài thi, mỗi câu phải ghép **từ hai bài trở lên** của mạch (rút gọn rồi mới thay số; giải phương trình rồi tính diện tích). Vẫn chỉ dùng điều đã giảng trong mạch. Viết như câu thường ở mục 7: có `tham` hoặc `khac`, có `goi_y` (câu sai vào lịch ôn, lúc ôn em được xem gợi ý), có `giai`. Đáp số là phân số thì chọn số sao cho lời giải dừng ở phân số đã tối giản.
 
@@ -339,6 +340,23 @@ Ra đề theo **bộ**: một bài đọc, câu máy chấm và câu viết vở
 - Câu kể chuyện thật: đề ghi "của em hay của người em biết", vì nhiều em không có chuyện của mình. Đề bảo "nhiều giải pháp" thì nói rõ "hai cách".
 - Chuyện trong bài mẫu phải có ai, lúc nào, ra sao, không trùng chuyện đã dùng ở LO-TRINH.md.
 - Thử bằng `kiem-tra.js kt-van-hk1`, `thu/kiem-tra-van.mjs`, rồi `thu/ra-de.mjs kt-van-hk1 0 --giau` (0, 1, 2 là ba bộ câu gốc, 3, 4, 5 là câu thay) để tự làm trọn một đề.
+
+### Bài kiểm tra học kì môn Tiếng Anh
+
+Cũng ra đề theo **bộ**, nhưng mỗi bộ có hai bài nghe, hai bài đọc và một phần trộn nhiều dạng câu. Không lấy câu, bài đọc, bài nghe của các núi. Cách khai từng trường ghi ở đầu `app/de-kiem-tra.js`, máy giữ khung ở `cong-cu/kiem-tra-bo-de-anh.mjs`. Thang 10: máy chấm 36 câu, mỗi câu 0,25; đoạn văn 1 điểm bố mẹ chấm.
+
+- `phan` có bốn phần máy chấm `{ "ten": "Nghe", "dang": "bo", "diem": 0.25, "lay": [{ "cau": 8 }] }`, rồi "Ngôn ngữ" 10, "Đọc" 10, "Viết" 8, cuối cùng `{ "ten": "Đoạn văn", "bai": [{ "ten": "Đoạn văn", "diem": 1 }] }`. `trang` là 2.
+- `bo_de` mỗi bộ là `{ "phan": [["n1a", "n1b"], ["g1"], ["bb1", "dd1", "dh1"], ["v1"]], "bai": [{...}] }`: mỗi mã là một ý ở `y`, đề lấy hết câu của ý ấy, **đúng thứ tự đã soạn**. Một ý chỉ dùng ở một bộ.
+- **Nghe**: bài một hai người nói, bốn câu chọn A, B, C. Bài hai một người nói, bốn câu đúng sai hoặc bốn câu điền một từ, một số. Mỗi bài một ý.
+- **Ngôn ngữ**: câu 1 hỏi âm, câu 2 hỏi trọng âm, câu nào cũng bốn đáp án, không câu nào có `loa`. Mã ý theo loại kiến thức thì lúc ôn lại `ghi_nho` mới trúng chỗ em sai, nên chia phần này thành ba, bốn ý.
+- **Đọc**: một ý chỉ có câu biển báo; một ý có bài điền 80 đến 160 từ, chỗ trống ghi `(1) ___` tới `(4) ___`; một ý có bài hiểu 140 đến 260 từ, năm câu. Câu có bài đọc thì có `doc`.
+- **Viết**: hai câu đổi dạng chữ (`go-chu` có `goc`), bốn câu viết lại (ít nhất hai câu gõ cả câu), hai câu dựng câu (`ghep-cau`).
+- Câu nào cũng có ít nhất một `khac`. Gặp lại bộ ấy thì mọi câu ra câu thay. Bài nghe thì câu thay hỏi chỗ khác của **cùng một lời nghe**, hoặc cả bốn câu cùng đổi sang một lời nghe khác.
+- **Đoạn văn** ở `bai`: `thang`, `doc` (lời đề tiếng Anh, có "about 100 words"), `nghia` (lời dịch đề, chỉ bố mẹ thấy), `dan` (nhãn nhắc, có số 100), `dem` [80, 125, 100], `mau`, `dich` (bản dịch bài mẫu, số đoạn bằng `mau`), `cham` (dòng "Riêng đề này", bốn dòng), `yeu` (bài chưa đủ điểm). Thang ở `thang`: bốn mục, mỗi mục 0,25, chỉ Đạt hay Chưa, lời viết cho người không biết tiếng Anh.
+- Trong một đề, câu này không được trả lời hộ câu kia; bài đọc, bài nghe không được là bài mẫu cho đoạn văn.
+- **Đã phát hành thì không đổi thứ tự** `bo_de`, không đổi thứ tự mục trong `thang`.
+- Đề cuối năm chưa có khuôn: thêm vào `KHUON` ở máy soát, và chỉnh app cho bài không có phần viết vở.
+- Thử bằng `kiem-tra.js kt-anh-hk1`, `thu/kiem-tra-anh.mjs`, rồi `thu/ra-de.mjs kt-anh-hk1 0 --giau` (0, 1, 2 là ba bộ câu gốc, 3, 4, 5 là câu thay). Lời bài nghe in sau cùng: làm thử phần Nghe trước khi đọc tới đó, đoán trúng nhiều là câu hỏng.
 
 ## 9. Máy soát được gì
 
@@ -600,10 +618,11 @@ Từ lỗi thật của người Việt học tiếng Anh, mỗi lỗi một câ
 | Nối từ với nghĩa, nối câu hỏi với câu đáp, nối hai nửa câu | `ghep` | ý a, kn6, núi 4 |
 | Chọn A, B, C, D | `chon` | mọi ý |
 | Nghe rồi chọn, đúng hay sai | `chon` có thêm `nghe`. Nghe lại thoải mái, có nút nghe chậm, làm xong mới hiện lời | ý a, kn1, kn2 |
+| Một bài nghe, bốn câu | `chon` hoặc `go-chu` có `nhom`: bốn câu cùng một màn, xem "Bài nghe nhiều câu" bên dưới | Núi 6 lớp 9, bài kiểm tra |
 | Chia động từ, đổi dạng chữ trong ngoặc, điền một từ, nghe rồi viết từ | `go-chu`, bàn phím chữ riêng của app nên máy không tự sửa hộ. Nhiều nhất ba từ | mọi ý |
 | Tìm lỗi trong câu có gạch chân A, B, C, D | `tim-loi` có `trong_cau`: chạm vào chỗ sai, xong thì hiện chỗ sửa | núi 1 đến 4 |
 | Sắp chữ thành câu, dựng câu từ gợi ý | `ghep-cau`, cho tới 8 mảnh | núi 1 đến 4 |
-| Viết lại câu giữ nguyên nghĩa | `ghep-cau` thêm `goc` (câu gốc), `san` (chữ cho sẵn ở đầu); hoặc `go-chu` | nc4, nc7, bài thi |
+| Viết lại câu giữ nguyên nghĩa | `ghep-cau` thêm `goc` (câu gốc), `san` (chữ cho sẵn ở đầu); hoặc `go-chu`; lớp 9 thì gõ cả câu bằng `go-chu` có `cau_goc` | nc4, nc7, bài thi, núi 5 lớp 9 |
 | Xếp câu thành đoạn hội thoại | `sap-xep` | kn6 |
 | Đọc rồi điền, đọc rồi chọn, trả lời ngắn | `bai` và `doc` như môn Văn, hỏi bằng `chon` hoặc `go-chu` | kn3 đến kn7 |
 | Viết thư, viết đoạn văn | `viet`, viết vào vở, bố mẹ chấm | kn8, kn9 |
@@ -623,6 +642,7 @@ nhịp giảng   "tu": [{ "c": "ruler", "am": "/ˈruːlə/", "n": "thước kẻ
 câu hỏi      "nghe": "A: Is this your bag?\nB: No, it's Nam's."        A là Heart, B là Fenrir; làm xong mới hiện lời
              "loa": true                             mỗi đáp án một loa, cho câu âm khác
              { "dang": "go-chu", "cau_go": "My brother ___ TV.", "goc": "watch", "dap": ["watches"], "vi": { "watchs": "..." } }
+             { "dang": "go-chu", "cau_goc": "I can't swim.", "cau_go": "I wish ___.", "dap": ["I {could/was able to} swim"] }      gõ cả câu
              { "dang": "dien-khung", "khung": ["uniform", "lunch", "ruler", "art", "homework"], "doan": "Hà has a blue ___ ...", "dap": ["uniform", "lunch", "homework"] }
              { "dang": "tim-loi", "trong_cau": "[Nam and Hà] [plays] badminton [on Sundays].", "sai": 1, "sua": "play", "vi": ["...", null, "..."] }
              { "dang": "ghep-cau", "goc": "Nam plays chess.", "san": "They", "manh": ["play", "chess"], "thua": [...], "cuoi": "?" }
@@ -632,10 +652,28 @@ mọi nơi      __ea__ gạch chân        ___ chỗ trống        [play] tiế
 - Thẻ từ: mỗi nhịp 2, 3 thẻ, mười thẻ một chặng, đều ở ý a. `vd` là câu ví dụ, in đậm đúng một chỗ, máy lấy luôn làm câu điền. `tranh` là hình có sẵn trong bộ chữ của iPad; từ nào không có hình hợp thì bỏ, đừng ép.
 - `nghe` nhiều nhất 4 dòng một nhịp, không để chung nhịp với `tu`. `noi_theo` là số giây cho em nói theo.
 - `go-chu`: máy coi viết tắt và viết đủ là một (doesn't, does not), nên `dap` ghi một cách là đủ. `vi` là lời nhắc riêng cho lỗi hay gặp. Đề cần mấy từ thì ghi rõ trong `de`.
+- **Gõ cả câu**: `cau_goc` là câu cho sẵn, `cau_go` có chữ đầu rồi `___`, em gõ phần còn lại, có hàng phím số và dấu phẩy. `dap` phải kể **mọi cách viết đúng**. Ghi gọn: `[that]` là có cũng được, `{could/was able to}` là chọn một, không lồng hai ngoặc vào nhau; câu đầu tiên mở ra là câu đem làm mẫu. Hoa thường, dấu chấm phẩy, viết tắt, 7.30 với 7:30 máy tự coi là một; số viết bằng chữ thì không, ghi `{two/2}`. Câu chừng mười hai từ trở lại cho vừa điện thoại. Soạn xong xem mục "phải tự làm lại" của `kiem-tra.js`: máy in hết các cách nó nhận. Thử gõ như em: bỏ that, đổi vị trí chữ chỉ thời gian, dùng thì khác mà vẫn đúng. Câu có quá nhiều cách viết đúng thì cho chọn một trong bốn hoặc ghép mảnh.
+- **Sai mà gần đúng** thì app nói em viết đúng tới chữ nào, thiếu đoạn cuối, hay lệch một chữ cái; `vi` chỉ cần ghi lỗi hay gặp nhất của câu ấy (cả phần em gõ).
 - `tim-loi`: `trong_cau` có 3 đến 5 chỗ trong ngoặc vuông, `sai` đếm từ 0, `vi` đủ từng chỗ, chỗ sai để null.
 - `ghep-cau`: tới 8 mảnh, không có hai mảnh giống nhau. `goc` có loa đọc nên cũng cần tiếng.
 - Bản nào ghi `de` riêng thì lời đề chung không hiện nữa, nên `de` ấy phải nói đủ việc cần làm.
 - Lời cô không có chữ số, ký hiệu, nhiều nhất 180 ký tự như các môn khác; chữ tiếng Anh nào cũng kẹp ngoặc vuông.
+
+### Bài nghe nhiều câu
+
+Một lời nghe, ba đến năm câu (đề thật là bốn) nằm cùng một màn. Lượt học và bài thi cuối núi thì nghe bao nhiêu lần cũng được, có nghe chậm; bài kiểm tra học kì chỉ được hai lần. Nộp rồi mới hiện lời.
+
+```
+ý        "nhom": { "n1": { "de": "Listen and choose A, B or C.", "viec": "Nghe hai bạn nói chuyện." } }, "bai_nghe": 2
+câu      { "id": "a1", "dang": "chon", "muc": 1, "de": "What ...?", "nhom": "n1", "nghe": "A: ...\nB: ...", "dung": "...", "nhieu": ["...", "..."], "khac": [...] }
+bản gọn  ...N('n1', 'A: ...\nB: ...', [cau('a1', 'chon', 1, 'What ...?', C(...), C(...), C(...)), x4])      mỗi bản một lời nghe riêng thì thay bằng ['lời 1', 'lời 2', 'lời 3']
+```
+
+- Các câu đứng liền nhau, cùng một kiểu: chọn A, B, C (hai đáp án sai); đúng sai (đáp án là True và False, không được cả bốn câu cùng một bên); hoặc `go-chu` có `cau_go`, điền một từ, một số. Câu điền thì `de` là lời dặn chung, câu hỏi nằm ở `cau_go`.
+- Lời nghe 45 đến 170 từ. Câu hỏi theo đúng thứ tự trong lời nghe. Câu nào cũng cùng số câu thay; câu thay thứ hai của cả bốn câu cùng đi với một lời nghe.
+- `viec` bỏ được, app tự ghi "Đọc trước cả bốn câu rồi mới bấm nghe". `bai_nghe` là mỗi lượt học nghe mấy bài, không ghi là một. Ý có bài nghe thì 8 đến 14 câu, không buộc đủ ba dạng.
+- App hỏi trọn cả bài, không xé lẻ; hôm sau ôn lại thì hỏi riêng câu em sai, kèm nút nghe, nên câu nào cũng phải đứng một mình được.
+- Không câu nào trả lời được khi chưa nghe: thử che lời nghe mà đoán cả bốn câu. Hai đáp án sai phải là điều có nhắc tới trong lời nghe.
 
 ### Tạo tiếng tiếng Anh
 
@@ -797,3 +835,5 @@ Mọi chuẩn ở mục 1, 2, 3, 7, 8, 10, 12 vẫn giữ: lối giảng sáu b�
 - Không đổi áo: put put put; cut cut cut; read read read (viết một kiểu, hai áo sau đọc như red).
 
 Đừng bắt thuộc cả bảng trong một ý: mỗi ý lấy tám tới mười chữ hay gặp nhất, chia theo nhóm.
+
+**Núi 5, Núi 6 học được từ học kì 1**: khai `"ki": 3` (đầu mục "Cả năm" trong tấm Chọn núi) và `"ki2_tu"` là mã chặng đầu tiên cần kiến thức học kì 2 (`dc5`, `td7`). Các chặng trước chặng ấy, máy chỉ cho dùng chữ của Núi 1, 2; câu ngoài bài thi cuối núi cũng vậy. Hai núi không có thẻ từ. Chữ mới trong bài đọc ghi ở `chu`, trong câu hỏi thì ghi nghĩa ngay cạnh. Bài nghe nhiều câu, gõ cả câu: cách viết ở mục 12.

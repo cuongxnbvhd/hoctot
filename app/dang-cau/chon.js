@@ -13,7 +13,7 @@ export default {
     const goc = [{ c: cau.dung, dung: true }, ...cau.nhieu.map((n) => (typeof n === 'string' ? { c: n } : n))];
     let ds = goc.slice();
     if (nho) ds = nho.ds.map((i) => goc[i]);
-    else if (ds.some((x) => x.c === 'Đúng')) ds.sort((a) => (a.c === 'Đúng' ? -1 : 1));
+    else if (ds.length < 3 && ds.some((x) => x.c === 'Đúng' || x.c === 'True')) ds.sort((a) => (a.c === 'Đúng' || a.c === 'True' ? -1 : 1));
     else if (ds.length < 3) ds = tron(ds);
     else { const [dung, ...sai] = ds; ds = tron(sai); ds.splice(cau.cho % (sai.length + 1), 0, dung); }      // gặp lại câu này thì đáp án đúng nằm ở ô khác
     let chon = nho && nho.chon >= 0 ? goc[nho.chon] : null;

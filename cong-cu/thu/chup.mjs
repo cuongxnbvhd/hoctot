@@ -27,7 +27,8 @@ async function giang(m, ma, y) {
 async function hoi(m, ma, y) {
   const anh = []; let daDoc = false; await m.js(TRA_LOI);
   const mo = (cau) => m.js(`const nd=await T.H.taiChang('${ma}'), y=nd.y.find(k=>k.id==='${y.id}'); await T.moCau(nd,y,${cau});`);
-  const cacCau = y.cau.flatMap((x) => cacBan(x).map((_, i) => `(await import('/app/tao-cau.js')).cacBan(y.cau.find(c=>c.id==='${x.id}'))[${i}]`));
+  const cacCau = y.cau.filter((x) => !x.nhom).flatMap((x) => cacBan(x).map((_, i) => `(await import('/app/tao-cau.js')).cacBan(y.cau.find(c=>c.id==='${x.id}'))[${i}]`));
+  for (const g of Object.keys(y.nhom || {})) cacCau.push(...cacBan(y.cau.find((x) => x.nhom === g)).map((_, i) => `await (async()=>{const T1=await import('/app/tao-cau.js');return y.cau.filter(c=>c.nhom==='${g}').map(c=>T1.cacBan(c)[${i}])})()`));      // bài nghe nhiều câu: chụp cả bài
   if (tuCuaY(y).length) cacCau.push(...[0, 8, 16, 24, 32, 40, 48, 70].map((i) => `T.cauMay(nd,y)[${i}]`));      // câu luyện từ máy ra: mỗi nấc chụp một câu
   for (const q of cacCau) {
     await mo(q);

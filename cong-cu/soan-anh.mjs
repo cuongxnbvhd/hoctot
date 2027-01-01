@@ -9,11 +9,14 @@
 //   cau('b1', 'chon', 1, 'lời đề chung' hoặc { de, loa, cuoi }, bản 1, bản 2, bản 3)      mỗi bản là một trong các hàm dưới; bản nào có lời đề riêng thì thêm { de }
 //   chon         C('đáp án đúng', ['sai|vì sao sai', x3], 'gợi ý', 'giải', { nghe, de })
 //   go-chu       G('My brother ___ TV.', 'watch', 'watches', { watchs: 'lời nhắc' }, 'gợi ý', 'giải', { de })      nhiều đáp án đúng: 'enjoys knitting|likes knitting'
+//                viết lại cả câu: V('I can\'t swim.', 'I wish ___.', 'I {could/was able to} swim|I knew how to swim', { lỗi: 'lời nhắc' }, 'gợi ý', 'giải')      [có cũng được], {chọn/một}
 //   ghep-cau     M('we|study|art', { de, thua: ['studies|vì sao thừa'], cach: ['art | we | study'], goc, san, cuoi: '?' }, 'gợi ý', 'giải')
 //   tim-loi      L('[Nam and Hà] [plays] chess [on Sundays].', 1, 'play', ['...', null, '...'], 'gợi ý', 'giải')      3 đến 5 chỗ trong ngoặc, đếm từ 0; mỗi chỗ một lời vì sao đúng, chỗ sai để null
 //   dien-khung   D('năm, từ, trong, khung, đây', 'đoạn có ba chỗ ___', 'ba, đáp, án', 'gợi ý', 'giải')
 //   ghep         P(['trái|phải', x4], 'gợi ý', 'giải')
 //   sap-xep      { buoc: [các dòng đúng thứ tự], goi_y: [...], giai: [...] }      viết thẳng, không có hàm riêng
+// Bài nghe nhiều câu cùng màn: ...N('n1', 'A: ...\nB: ...', [cau(...), x4]) nằm trong danh sách câu của ý, và ý gắn thêm { ...y(...), nhom: { n1: { de: 'Listen and choose A, B or C.' } } }. Mỗi bản một lời nghe riêng thì ghi danh sách ba lời
+// Bài kiểm tra học kì: ghi('kiem-tra/kt-anh-hk1.json', { id, ten, phut, buoi, chup, trang, phan, thang, bo_de, y: [y(mã, tên, null, ghi nhớ, [câu])] }), khuôn ở đầu app/de-kiem-tra.js
 // Ý có bài đọc hay phần viết vở thì gắn thêm: { ...y(...), bai: { ten, doan: [...], chu: [['từ', 'nghĩa']] }, viet: { ... } }, khuôn như môn Văn
 import { mkdirSync, readFileSync, writeFileSync } from 'node:fs';
 import { dirname, join } from 'node:path';
@@ -24,6 +27,7 @@ const dong = (s) => (s ? s.split('\n') : []);
 const nhieu = (ds) => ds.map((s) => { const [c, ...vi] = s.split('|'); return vi.length ? { c, vi: vi.join('|') } : c; });
 export const C = (dung, sai, goi, giai, them = {}) => ({ ...them, dung, nhieu: nhieu(sai), goi_y: dong(goi), giai: dong(giai) });
 export const G = (cau_go, goc, dap, vi, goi, giai, them = {}) => ({ ...them, ...(cau_go ? { cau_go } : {}), ...(goc ? { goc } : {}), dap: dap.split('|'), ...(vi ? { vi } : {}), goi_y: dong(goi), giai: dong(giai) });
+export const V = (cau_goc, cau_go, dap, vi, goi, giai, them = {}) => ({ ...them, cau_goc, cau_go, dap: dap.split('|'), ...(vi ? { vi } : {}), goi_y: dong(goi), giai: dong(giai) });
 export const M = (manh, { thua, ...con }, goi, giai) => ({ ...con, manh: manh.split('|'), ...(thua ? { thua: nhieu(thua) } : {}), goi_y: dong(goi), giai: dong(giai) });
 export const L = (trong_cau, sai, sua, vi, goi, giai, them = {}) => ({ ...them, trong_cau, sai, sua, vi, goi_y: dong(goi), giai: dong(giai) });
 export const D = (khung, doan, dap, goi, giai, them = {}) => ({ ...them, khung: khung.split(', '), doan, dap: dap.split(', '), goi_y: dong(goi), giai: dong(giai) });
@@ -39,6 +43,7 @@ export const cau = (id, dang, muc, de, dau, ...khac) => {
   const ban = khac.map((k) => { const d = gonDe(k.de ?? chung, k), { de: _, ...b } = k; return d === mot ? b : { ...b, de: d }; });
   return { id, dang, muc, de: mot, ...them, ...dau, de: mot, ...(ban.length ? { khac: ban } : {}) };
 };
+export const N = (nhom, nghe, cac) => cac.map(({ id, dang, muc, de, khac = [], ...q }) => ({ id, dang, muc, de, nhom, ...q, nghe: [].concat(nghe)[0], ...(khac.length ? { khac: khac.map((k, i) => (Array.isArray(nghe) ? { ...k, nghe: nghe[i + 1] } : k)) } : {}) }));
 export const y = (id, ten, giang, ghi_nho, cacCau) => ({ id, ten, ...(giang ? { giang } : {}), ghi_nho: dong(ghi_nho), cau: cacCau });
 export const T = (c, am, n, vd, tranh) => ({ c, am: `/${am}/`, n, ...(tranh ? { tranh } : {}), vd });
 export const chang = (id, ten, lop, sgk, mo_ta, ...cacY) => ghi(`lop-${lop}/${id}.json`, { id, ten, lop, sgk, mo_ta, y: cacY });
@@ -47,9 +52,9 @@ export const chang = (id, ten, lop, sgk, mo_ta, ...cacY) => ghi(`lop-${lop}/${id
 const mot = (x) => (Array.isArray(x) ? (x.length ? `[${x.map(mot).join(', ')}]` : '[]') : x && typeof x === 'object' ? `{ ${Object.entries(x).map(([k, v]) => `"${k}": ${mot(v)}`).join(', ')} }` : JSON.stringify(x));
 const cauDong = ({ khac, ...c }) => { const s = mot(c); return khac ? `${s.slice(0, -2)}, "khac": [\n          ${khac.map(mot).join(',\n          ')}] }` : s; };
 const viet = ({ phan = [], soat = [], muc = [], de = [], ...v }) => `{ ${Object.entries({ ...v }).map(([k, x]) => `"${k}": ${mot(x)}`).join(', ')}${Object.entries({ phan, soat, muc, de }).filter(([, x]) => x.length).map(([k, x]) => `,\n        "${k}": [\n          ${x.map(mot).join(',\n          ')}]`).join('')} }`;
-const yDong = (k) => `    { "id": "${k.id}", "ten": ${JSON.stringify(k.ten)},\n${k.bai ? `      "bai": ${mot(k.bai)},\n` : ''}${k.giang ? `      "giang": [\n        ${k.giang.map(mot).join(',\n        ')}\n      ],\n` : ''}      "ghi_nho": [\n        ${k.ghi_nho.map(mot).join(',\n        ')}\n      ],\n      "cau": [\n        ${k.cau.map(cauDong).join(',\n        ')}\n      ]${k.viet ? `,\n      "viet": ${viet(k.viet)}` : ''} }`;
+const yDong = (k) => `    { "id": "${k.id}", "ten": ${JSON.stringify(k.ten)},\n${['bai', 'nhom', 'bai_nghe'].filter((t) => k[t]).map((t) => `      "${t}": ${mot(k[t])},\n`).join('')}${k.giang ? `      "giang": [\n        ${k.giang.map(mot).join(',\n        ')}\n      ],\n` : ''}      "ghi_nho": [\n        ${k.ghi_nho.map(mot).join(',\n        ')}\n      ],\n      "cau": [\n        ${k.cau.map(cauDong).join(',\n        ')}\n      ]${k.viet ? `,\n      "viet": ${viet(k.viet)}` : ''} }`;
 export function ghi(file, { y: cacY, ...dau }) {
-  const s = `{\n  ${Object.entries(dau).map(([k, v]) => (k === 'de' ? `"de": [\n    ${v.map(mot).join(',\n    ')}\n  ]` : `"${k}": ${mot(v)}`)).join(', ')},\n  "y": [\n${cacY.map(yDong).join(',\n')}\n  ]\n}\n`;
+  const s = `{\n  ${Object.entries(dau).map(([k, v]) => (['de', 'phan', 'bo_de'].includes(k) ? `\n  "${k}": [\n    ${v.map(mot).join(',\n    ')}\n  ]` : `"${k}": ${mot(v)}`)).join(', ')},\n  "y": [\n${cacY.map(yDong).join(',\n')}\n  ]\n}\n`;
   JSON.parse(s); mkdirSync(dirname(join(KHO, file)), { recursive: true }); writeFileSync(join(KHO, file), s); console.log(`đã ghi ${file}, ${Math.round(s.length / 1024)} KB`);
 }
 
@@ -60,6 +65,7 @@ const co = (o) => Object.keys(o).length > 0, sai = (ds) => ds.map((x) => (typeof
 function ban(dang, { goi_y = [], giai = [], ...b }) {
   const cuoi = [chu(goi_y.join('\n')), chu(giai.join('\n'))], ham = (h, dau, them) => `${h}(${[...dau, ...cuoi, ...(co(them) ? [vat(them)] : [])].join(', ')})`;
   if (dang === 'chon') { const { dung, nhieu: n, ...t } = b; return ham('C', [chu(dung), vat(sai(n))], t); }
+  if (b.cau_goc) { const { cau_goc, cau_go, dap, vi, ...t } = b; return ham('V', [chu(cau_goc), chu(cau_go), chu(dap.join('|')), vi ? vat(vi) : 'null'], t); }
   if (dang === 'go-chu') { const { cau_go, goc, dap, vi, ...t } = b; return ham('G', [chu(cau_go || ''), chu(goc || ''), chu(dap.join('|')), vi ? vat(vi) : 'null'], t); }
   if (dang === 'ghep-cau') { const { manh, thua, ...t } = b; return ham('M', [chu(manh.join('|')), vat({ ...t, ...(thua ? { thua: sai(thua) } : {}) }).replace(/^\{ {2}\}$/, '{}')], {}); }
   if (dang === 'tim-loi') { const { trong_cau, sai: s, sua, vi, ...t } = b; return ham('L', [chu(trong_cau), s, chu(sua), vat(vi)], t); }
@@ -70,10 +76,10 @@ function ban(dang, { goi_y = [], giai = [], ...b }) {
 function gonLai(d, file) {
   const the = ({ c, am, n, vd, tranh }) => `T(${[c, am.slice(1, -1), n, vd, ...(tranh ? [tranh] : [])].map(chu).join(', ')})`;
   const nhip = ({ tu, ...n }) => (tu ? vat({ ...n, tu: '@' }).replace("tu: '@'", () => `tu: [\n    ${tu.map(the).join(', ')}]`) : vat(n));
-  const cauHoi = ({ id, dang, muc, de, loa, cuoi, khac = [], ...dau }) => `  cau(${chu(id)}, ${chu(dang)}, ${muc}, ${loa || cuoi ? vat({ de, ...(loa ? { loa } : {}), ...(cuoi ? { cuoi } : {}) }) : chu(de)},\n    ${[dau, ...khac].map((b) => ban(dang, b)).join(',\n    ')})`;
-  const phan = ({ bai, viet, ...k }) => `${bai || viet ? '{ ...' : ''}y(${chu(k.id)}, ${chu(k.ten)}, ${k.giang ? `[\n  ${k.giang.map(nhip).join(',\n  ')}]` : 'null'},\n${chu(k.ghi_nho.join('\n'))},\n[\n${k.cau.map(cauHoi).join(',\n')},\n])${bai ? `, bai: ${vat(bai)}` : ''}${viet ? `, viet: ${vat(viet)}` : ''}${bai || viet ? ' }' : ''}`;
-  const { y: cacY, ...dau } = d, mo = `import { C, D, G, L, M, P, T, cau, chang, ghi, y } from '${import.meta.url}';\n`;
-  return mo + (d.de ? `ghi(${chu(file)}, { ${Object.entries(dau).map(([k, v]) => (k === 'de' ? `de: [\n  ${v.map(vat).join(',\n  ')}]` : `${k}: ${vat(v)}`)).join(', ')}, y: [\n${cacY.map(phan).join(',\n')}] });\n`
+  const cauHoi = ({ id, dang, muc, de, loa, cuoi, nhom, so, khac = [], ...dau }) => `  cau(${chu(id)}, ${chu(dang)}, ${muc}, ${loa || cuoi || nhom || so ? vat({ de, ...(loa ? { loa } : {}), ...(cuoi ? { cuoi } : {}), ...(nhom ? { nhom } : {}), ...(so ? { so } : {}) }) : chu(de)},\n    ${[dau, ...khac].map((b) => ban(dang, b)).join(',\n    ')})`;
+  const phan = ({ bai, viet, nhom, bai_nghe, ...k }) => `${bai || viet || nhom ? '{ ...' : ''}y(${chu(k.id)}, ${chu(k.ten)}, ${k.giang ? `[\n  ${k.giang.map(nhip).join(',\n  ')}]` : 'null'},\n${chu(k.ghi_nho.join('\n'))},\n[\n${k.cau.map(cauHoi).join(',\n')},\n])${bai ? `, bai: ${vat(bai)}` : ''}${viet ? `, viet: ${vat(viet)}` : ''}${nhom ? `, nhom: ${vat(nhom)}` : ''}${bai_nghe ? `, bai_nghe: ${bai_nghe}` : ''}${bai || viet || nhom ? ' }' : ''}`;
+  const { y: cacY, ...dau } = d, mo = `import { C, D, G, L, M, N, P, T, V, cau, chang, ghi, y } from '${import.meta.url}';\n`;
+  return mo + (d.de || d.phan ? `ghi(${chu(file)}, { ${Object.entries(dau).map(([k, v]) => (['de', 'phan', 'bo_de'].includes(k) ? `${k}: [\n  ${v.map(vat).join(',\n  ')}]` : `${k}: ${vat(v)}`)).join(', ')}, y: [\n${cacY.map(phan).join(',\n')}] });\n`
     : `chang(${chu(d.id)}, ${chu(d.ten)}, ${d.lop}, ${chu(d.sgk)}, ${chu(d.mo_ta)},\n${cacY.map(phan).join(',\n')});\n`);
 }
 // Khung trống cho một chặng mới. Chữ ngoài danh sách được dùng thì phải ghi nghĩa cạnh, kiem-tra.js sẽ báo
@@ -87,7 +93,7 @@ async function khung(ma) {
   const nhip = (ds) => ['lời chào: mo true, noi có tên chặng và phần này học gì (chao)', ...ds].map((d, i) => `  // ${i}. ${d}\n`).join(''), trong = { chon: "C('', ['|', '|', '|'], '', '')", 'go-chu': "G(' ___ .', '', '', {}, '', '')", 'ghep-cau': "M('||', { thua: ['|'] }, '', '')", 'tim-loi': "L('[] [] [].', 0, '', [null, '', ''], '', '')", 'dien-khung': "D(', , , , ', ' ___ ___ ___ ', ', , ', '', '')" };
   const c = (id, dang, muc, viec) => `  // ${id}: ${viec}\n  cau('${id}', '${dang}', ${muc}, '',\n    ${Array(3).fill(trong[dang]).join(',\n    ')}),\n`;
   const nguPhap = (k) => `y('${k}', '', [\n${nhip(['chuyện mở bài, một cảnh đời thường', 'hai câu đặt cạnh nhau, đổi đúng một chỗ: nghe, cho 4 (nghi)', 'đoán thử vì sao: doan, chon hai ý, dap hai lời (nghi)', 'thêm ví dụ, hai cột đối nhau', 'gọi tên luật bằng một mẹo có tên', 'trường hợp còn lại của luật', 'làm mẫu một câu, nghĩ thành lời', 'nghe rồi nói theo: nghe, noi_theo 4', 'em thử: chon ba ý, dung, khen, khen_lai, sua', 'lỗi hay gặp thứ nhất, ~~sai~~ **đúng**', 'lỗi thứ hai, hoặc chỗ ngoại lệ', 'chốt bằng một câu tự hỏi (mung)'])}],\n'',\n[\n${c('b1', 'chon', 1, 'nghe rồi chọn, mỗi bản có { nghe }')}${c('b2', 'chon', 1, 'nhận ra đúng sai')}${c('b3', 'go-chu', 2, 'viết đúng dạng')}${c('b4', 'tim-loi', 2, 'chạm chỗ sai')}${c('b5', 'ghep-cau', 2, 'xếp thành câu, thừa một mảnh')}${c('b6', 'chon', 2, 'cần nghĩ')}${c('b7', 'go-chu', 3, 'đọc hai, ba câu rồi điền; hoặc ghép với luật của chặng trước')}${c('b8', 'ghep-cau', 3, 'viết lại câu: goc, san')}]),\n`.replace(/'b(\d)'|b(\d): /g, (_, x, z) => (x ? `'${k}${x}'` : `${k}${z}: `));
-  return `import { C, D, G, L, M, P, T, cau, chang, ghi, y } from '${import.meta.url}';
+  return `import { C, D, G, L, M, N, P, T, V, cau, chang, ghi, y } from '${import.meta.url}';
 // Chỉ dùng các chữ dưới đây (đuôi s, es, ing, ed, er, est, ly thì được). Chữ khác: ghi nghĩa trong ngoặc ngay cạnh, và thêm phiên âm vào "khac" của tu-anh.json.
 ` + dong('Từ nền', Object.keys(SO.nen)) + dong('Chữ ngữ pháp đã dạy', Object.keys(SO.bai).filter((k) => truoc(k) || k === ma || cu.some((x) => x.id === k)).flatMap((k) => Object.keys(SO.bai[k]))) + dong('Từ của núi này đã học', Object.keys(tu).filter(truoc).flatMap((k) => tu[k].map((t) => t[0])))
     + dong('Từ của núi trước, dùng được nhưng phải ghi nghĩa cạnh', cu.flatMap((x) => x.y.flatMap(tuCuaY)).map((t) => t.c)) + `// Chủ đề và âm: ${am}. Các ý sau ý a: ${cacY}
@@ -105,7 +111,7 @@ ${nguPhap('b')}${nguPhap('c')});
 }
 if (process.argv[1] && fileURLToPath(import.meta.url) === process.argv[1]) {
   if (process.argv[2] === '--khung') { process.stdout.write(await khung(process.argv[3])); process.exit(0); }
-  const ma = process.argv[2], f = JSON.parse(readFileSync(join(KHO, 'muc-luc.json'), 'utf8')).mach.flatMap((m) => [...m.chang, m.thi]).find((c) => c && c.id === ma);
+  const ma = process.argv[2], ml = JSON.parse(readFileSync(join(KHO, 'muc-luc.json'), 'utf8')), f = [...ml.mach.flatMap((m) => [...m.chang, m.thi]), ...(ml.kiem_tra || [])].find((c) => c && c.id === ma);
   if (!f) { console.error(`Không có mã "${ma}" trong noi-dung/anh/muc-luc.json`); process.exit(1); }
   process.stdout.write(gonLai(JSON.parse(readFileSync(join(KHO, f.file), 'utf8')), f.file));
 }

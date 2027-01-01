@@ -66,7 +66,7 @@ export function khungAnh(b) {
 }
 
 // Bài mẫu chưa đủ điểm, kèm vì sao, để bố mẹ có cái mà so
-export const mauYeu = (y, tren) => h('details.doan-mau', {}, h('summary', {}, `Bài chỉ được ${chuDiem(y.diem)} trên ${chuDiem(tren)} điểm, và vì sao`), h('div.bai-doc-mau', {}, y.bai.map((x) => chu('p', x))), h('ul.vi-sao', {}, y.vi.map((x) => chu('li', x))));
+export const mauYeu = (y, tren, ten = `Bài chỉ được ${chuDiem(y.diem)} trên ${chuDiem(tren)} điểm, và vì sao`) => h('details.doan-mau', {}, h('summary', {}, ten), h('div.bai-doc-mau', {}, y.bai.map((x) => chu('p', x))), h('ul.vi-sao', {}, y.vi.map((x) => chu('li', x))));
 
 // Ô ghi chữ con viết sai, hôm sau app hỏi lại con. lay: mọi dòng đang có;  du: những dòng đã ghi đủ cả hai ô
 export function oChuSai(san, giu) {

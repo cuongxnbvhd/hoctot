@@ -10,7 +10,12 @@ import { tuCuaY } from '../app/luyen-tu.js';
 const goc = join(dirname(fileURLToPath(import.meta.url)), '..'), doc = (f) => JSON.parse(readFileSync(join(goc, f), 'utf8'));
 export const SO = doc('cong-cu/tu-anh.json');
 const mon = doc('noi-dung/mon.json').find((m) => m.giong_mau);
-export const cacChang = () => (mon ? doc(`noi-dung/${mon.thu_muc}/muc-luc.json`).mach.flatMap((m) => [...m.chang, ...(m.thi ? [m.thi] : [])].flatMap((c) => { try { return [doc(`noi-dung/${mon.thu_muc}/${c.file}`)]; } catch (e) { return []; } })) : []);      // file hỏng thì kiem-tra.js báo
+// Mọi chặng, bài thi cuối núi, bài kiểm tra học kì của môn Tiếng Anh
+export function cacChang() {
+  if (!mon) return [];
+  const ml = doc(`noi-dung/${mon.thu_muc}/muc-luc.json`);
+  return [...ml.mach.flatMap((m) => [...m.chang, ...(m.thi ? [m.thi] : [])]), ...(ml.kiem_tra || [])].flatMap((c) => { try { return [doc(`noi-dung/${mon.thu_muc}/${c.file}`)]; } catch (e) { return []; } });      // file hỏng thì kiem-tra.js báo
+}
 const bo = (am) => am.replace(/\//g, '');
 const THE = Object.fromEntries((mon ? cacChang() : []).flatMap((c) => c.y.flatMap(tuCuaY)).filter((t) => t.c && t.am).map((t) => [t.c, bo(t.am)]));
 

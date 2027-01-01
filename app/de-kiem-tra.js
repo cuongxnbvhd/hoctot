@@ -9,6 +9,10 @@
 //   phan: [{ ten, dang: "doc", diem, lay: [{ cau: [dễ, vừa, khó] }] }, { ten, bai: [{ ten: "Câu 7", diem }] }]
 //   thang: { "tên": { uu_tien, muc: [như "muc" của viết vở] } };  trang: chụp được nhiều nhất mấy trang vở, không ghi là 6
 //   bo_de: [{ y: "a", bai: [{ thang: "tên", doc: lời đề, dan: ["5 đến 7 dòng"], mau: [từng đoạn bài mẫu], cham, yeu }] }]      y là ý có "bai" (bài đọc) và các câu máy chấm
+// Môn Tiếng Anh cũng ra đề theo BỘ, mỗi bộ nhiều bài nghe, bài đọc, mỗi phần trộn nhiều dạng câu:
+//   phan: [{ ten: "Nghe", dang: "bo", diem: 0.25, lay: [{ cau: 8 }] }, ..., { ten: "Đoạn văn", bai: [{ ten: "Đoạn văn", diem: 1 }] }]      cau: phần ấy có mấy câu
+//   bo_de: [{ phan: [["n1a", "n1b"], ["nn1"], ["bb1", "dd1", "dh1"], ["v1"]], bai: [{ thang, doc, dan, nghia: lời dịch đề cho bố mẹ, mau, dich: [bản dịch bài mẫu], cham, yeu }] }]
+//   Mỗi mã trong "phan" là một ý; đề lấy hết câu của ý ấy, đúng thứ tự đã soạn. Ý có thể có "nhom" (bài nghe, xem man-hinh/bai-nghe.js) hay "bai" (bài đọc)
 import { taoCau, tron } from './tao-cau.js';
 
 export const phanMay = (kt) => kt.phan.filter((p) => p.dang);
@@ -17,6 +21,7 @@ export const phanVo = (kt) => kt.phan.find((p) => p.bai);
 const LOI = {
   toan: { vo: 'phần tự luận', ngan: 'tự luận', bai: 'bài', buoi: 'buổi tự luận', may: (n) => `${n} bài tự luận`, cac: 'Cả bốn phần', moi: 'Bốn phần, thang điểm 10', do: 'vở, bút, thước, compa và máy tính cầm tay', mon: '', som: 'Mở sớm thì trong đề vẫn có câu của các chặng ấy' },
   van: { vo: 'phần viết', ngan: 'phần viết', bai: 'câu', buoi: 'buổi viết', may: (n) => `${n} câu viết`, cac: 'Cả hai phần', moi: 'Đọc hiểu và viết, thang điểm 10', do: 'vở và bút', mon: ', môn Văn', som: 'Mở sớm thì có thể gặp dạng câu hỏi, dạng bài viết con chưa học' },
+  anh: { vo: 'đoạn văn', ngan: 'đoạn văn', bai: 'đoạn', buoi: 'buổi viết đoạn văn', may: () => 'một đoạn văn chừng 100 chữ', cac: 'Cả năm phần', moi: 'Nghe, đọc, viết, thang điểm 10', do: 'vở và bút', mon: ', Tiếng Anh', som: 'Mở sớm thì trong đề có từ, có kiểu câu con chưa học' },
 };
 export const loiKt = (k) => LOI[k.mon.id] || LOI.toan;
 export const hoaDau = (s) => s[0].toUpperCase() + s.slice(1);
@@ -47,7 +52,10 @@ export function raDe(kt, nguon, gap = () => 0, truoc = [], bo = 0) {
 }
 // Môn Văn: mọi câu của đề đều hỏi về bài đọc của bộ thứ bo. Câu gặp lại thì ra câu thay
 export const yCuaBo = (kt, bo) => kt.y.find((y) => y.id === kt.bo_de[bo].y);
+// Bài đọc nằm bên cạnh suốt cả đề của bộ ấy. Môn Tiếng Anh mỗi bộ nhiều bài đọc, bài nào đi với câu nấy, nên không có
+export const baiCuaBo = (kt, bo) => (kt.bo_de[bo].y ? yCuaBo(kt, bo).bai : null);
 function raBo(kt, gap, bo) {
+  if (kt.bo_de[bo].phan) return phanMay(kt).flatMap((p, i) => kt.bo_de[bo].phan[i].flatMap((id) => { const y = kt.y.find((k) => k.id === id); return y.cau.map((c) => { const ma = `${kt.id}/${c.id}`; return { ma, cau: taoCau(c, gap(ma), ma), y, chang: kt, phan: kt.phan.indexOf(p) }; }); }));
   const y = yCuaBo(kt, bo), co = new Set(), ma = (c) => `${kt.id}/${c.id}`;
   return phanMay(kt).flatMap((p) => p.lay.flatMap((r) => r.cau.flatMap((n, i) => tron(y.cau.filter((c) => c.muc === i + 1 && !co.has(c))).sort((a, b) => gap(ma(a)) - gap(ma(b))).slice(0, n).map((c) => { co.add(c); return c; })))
     .sort((a, b) => a.muc - b.muc).map((c) => ({ ma: ma(c), cau: taoCau(c, gap(ma(c)), ma(c)), y, chang: kt, phan: kt.phan.indexOf(p) })));
@@ -62,11 +70,11 @@ export function gopTuLuan(kt, chon) {
   if (kt.bo_de) return gopBo(kt, bai, chon[0]);
   return { toan: true, muc: bai.flatMap((b, i) => b.muc.map((m, j) => ({ ...m, bai: i, buoc: j }))), bai: bai.map((b, i) => ({ ten: b.ten, diem: b.diem, muc: b.muc, de: b.de[chon[i]] })) };
 }
-// Môn Văn: thang điểm đi theo từng câu của bộ đề. Lời khen, lời dặn soạn chung cho mọi câu nên thêm "Câu 8:" ở đầu. Câu nhiều điểm thì khen, dặn trước
+// Đề theo bộ: thang điểm đi theo từng câu của bộ đề. Lời khen, lời dặn soạn chung cho mọi câu nên thêm "Câu 8:" ở đầu, chỉ có một bài viết thì thôi. Câu nhiều điểm thì khen, dặn trước
 function gopBo(kt, khung, bo) {
-  const bai = khung.map((b, i) => { const de = kt.bo_de[bo].bai[i], { muc, uu_tien } = kt.thang[de.thang], them = (s) => `${b.ten}: ${s[0].toLowerCase()}${s.slice(1)}`; return { ten: b.ten, diem: b.diem, de, uu: uu_tien || muc.map((_, j) => j), muc: muc.map((m) => ({ ...m, khen: them(m.khen), sua: them(m.sua) })) }; });
+  const bai = khung.map((b, i) => { const de = kt.bo_de[bo].bai[i], { muc, uu_tien } = kt.thang[de.thang], them = (s) => (khung.length < 2 ? s : `${b.ten}: ${s[0].toLowerCase()}${s.slice(1)}`); return { ten: b.ten, diem: b.diem, de, uu: uu_tien || muc.map((_, j) => j), muc: muc.map((m) => ({ ...m, khen: them(m.khen), sua: them(m.sua) })) }; });
   const muc = bai.flatMap((b, i) => b.muc.map((m, j) => ({ ...m, bai: i, buoc: j })));
-  return { van: true, doc: yCuaBo(kt, bo).bai, muc, bai, uu_tien: [...bai.keys()].sort((x, y) => bai[y].diem - bai[x].diem).flatMap((i) => bai[i].uu.map((j) => muc.findIndex((m) => m.bai === i && m.buoc === j))) };
+  return { van: true, doc: baiCuaBo(kt, bo), muc, bai, uu_tien: [...bai.keys()].sort((x, y) => bai[y].diem - bai[x].diem).flatMap((i) => bai[i].uu.map((j) => muc.findIndex((m) => m.bai === i && m.buoc === j))) };
 }
 
 /* Điểm. Cộng theo phần trăm điểm cho khỏi lệch kiểu 0,1 + 0,2 */

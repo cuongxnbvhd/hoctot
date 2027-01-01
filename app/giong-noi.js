@@ -44,23 +44,31 @@ export async function moMau(mon) {
   try { const r = await fetch(`noi-dung/am-thanh/${mon}.json`); if (r.ok) { mau = (await r.json()).mau || {}; monMau = mon; } } catch (e) { /* chưa có tiếng thì thôi */ }
 }
 export const napMau = (cac) => cac.map(loiMau).forEach((s) => { if (mau[s]) lay('am-thanh/' + mau[s]); });
+// Tải sẵn mấy câu, báo về đã đủ tiếng chưa. Bài kiểm tra phải đủ tiếng mới cho đồng hồ chạy
+export const duMau = async (cac) => (await Promise.all(cac.map((s) => mau[loiMau(s)] && lay('am-thanh/' + mau[loiMau(s)])))).every(Boolean);
 export const dungMau = () => { if (dungPhat) dungPhat(); };
 // toc: tốc độ; nut: nút loa sáng lên trong lúc đọc; tuDoc: app tự đọc, nên tắt tiếng thì thôi; xong: đọc hết thì làm gì tiếp
-export async function phatMau(loi, { toc = 1, nut = null, tuDoc = false, xong = null } = {}) {
+// Bài nghe trong đề thi cần biết thêm: dau: tiếng bắt đầu phát;  dut: bị ngắt giữa chừng;  hong: máy không phát được
+export async function phatMau(loi, { toc = 1, nut = null, tuDoc = false, xong = null, dau = null, dut = null, hong = null } = {}) {
   dungMau();
   let het = false;
-  const ket = (tron) => { if (het) return; het = true; if (dungPhat === dung) dungPhat = null; if (nut) nut.classList.remove('dang-phat'); if (tron && xong) xong(); };
+  const ket = (tron) => { if (het) return; het = true; if (dungPhat === dung) dungPhat = null; if (nut) nut.classList.remove('dang-phat'); if (tron && xong) xong(); if (!tron && dut) dut(); };
   const dung = () => { if (!het) { loa.pause(); ket(false); } };
   dungPhat = dung;
   if (tuDoc && !kho().tieng) return ket(true);
   if (nut) nut.classList.add('dang-phat');
   const f = mau[loiMau(loi)], u = f && await lay('am-thanh/' + f);
   if (het) return;
-  if (!u) { setTimeout(() => ket(true), 300); return; }
-  loa.onended = loa.onerror = () => ket(true);
+  const loi1 = () => { if (!hong) return ket(true); if (!het) { ket(false); hong(); } };
+  if (!u) { if (hong) loi1(); else setTimeout(() => ket(true), 300); return; }
+  loa.onended = () => ket(true); loa.onerror = loi1;
   loa.src = u; loa.defaultPlaybackRate = loa.playbackRate = toc;
-  try { await loa.play(); } catch (e) { ket(true); }
+  try { await loa.play(); } catch (e) { return loi1(); }
+  if (!het && dau) dau();
 }
+// App xuống nền là iPad ngừng tiếng mà không báo. Quay lại thì đọc tiếp từ chỗ dở; iPad chưa cho tự phát thì trả về false, đợi em bấm
+export const dangNgung = () => !!dungPhat && loa.paused && !loa.ended;
+export const docTiep = () => loa.play().then(() => true, () => false);
 
 export const thuLaiGiong = () => { hong = 0; };
 export const coGiong = () => { if (!giong) tim(); return !!giong; };

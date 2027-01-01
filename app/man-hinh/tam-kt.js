@@ -2,9 +2,11 @@
 import { h, chu, hinh, hinhMau, hopHoi } from '../dom.js';
 import { dangXem, kho, ktDo, luu } from '../kho.js';
 import { chuDiem, chuaQua, cuaKt, kiemTra, moKt, nuiCuaKt, taiChang, tinhTrang } from '../hoc-lieu.js';
-import { cong, diemToiDa, loiKt, phanMay, phanVo, soCau } from '../de-kiem-tra.js';
+import { moMau } from '../giong-noi.js';
+import { baiCuaBo, cong, diemToiDa, loiKt, phanMay, phanVo, soCau } from '../de-kiem-tra.js';
 import { nhanXet } from '../bai-viet.js';
 import { moNhanXet } from './nhan-xet.js';
+import { nutThuLoa } from './bai-nghe.js';
 import { manKetQua } from './ket-qua.js';
 
 const V = '#1A2150';
@@ -59,15 +61,18 @@ function moTam(k, dongTren, than) {
     h('header', {}, h('span.so-chang', {}, hinhMau('vo')), h('div', {}, h('p.phu', {}, dongTren), h('h2', {}, k.ten)), h('button.nut-tron', { type: 'button', 'aria-label': 'Đóng', onclick: dong }, hinh('dong'))), than(dong)));
   document.body.append(nen);
 }
+const coNghe = (f) => f.y && f.y.some((y) => y.nhom);
 export function chonCach(k, f) {
+  if (coNghe(f)) moMau(k.mon.id);      // để nút thử loa có tiếng
   const nui = nuiCuaKt(k), loi = loiKt(k), may = phanMay(f), vo = phanVo(f), so = may.reduce((t, p) => t + soCau(p), 0), [b1, b2] = f.buoi, y = (...ds) => h('ul', {}, ds.map((x) => h('li', {}, x)));
   const nut = (dong, cach, lop, ten, nhan, ...ds) => h('button' + lop, { type: 'button', onclick: () => { dong(); di(k, cach); } }, h('span.ten-cach', {}, h('b', {}, ten), nhan ? h('span.nhan-nui', {}, nhan) : null), y(...ds));
   moTam(k, `${k.mon.ten} 9, từ ${nui[0].ten} đến ${nui[nui.length - 1].ten}`, (dong) => [
-    h('div.cac-phan-kt' + (f.phan.length < 3 ? '.hai' : ''), {}, f.phan.map((p) => h('div', {}, h('b', {}, p.ten), h('span', {}, `${p.bai ? `${p.bai.length} ${loi.bai}` : `${soCau(p)} câu`}, ${chuDiem(diemToiDa(p))} điểm`), h('span.phu', {}, p.bai ? 'Làm vào vở' : 'Làm trên máy')))),
+    h('div.cac-phan-kt' + (f.phan.length < 3 ? '.hai' : f.phan.length > 4 ? '.nam' : ''), {}, f.phan.map((p) => h('div', {}, h('b', {}, p.ten), h('span', {}, `${p.bai ? `${p.bai.length} ${loi.bai}` : `${soCau(p)} câu`},${f.phan.length > 4 ? '\n' : '\u00a0'}${chuDiem(diemToiDa(p))}\u00a0điểm`), h('span.phu', {}, p.bai ? 'Làm vào vở' : 'Làm trên máy')))),
     h('h3', {}, 'Em muốn làm thế nào?'),
     h('div.cach-lam', {}, nut(dong, 'hai', '.nen', 'Chia hai buổi', 'Hợp lần đầu', `Buổi này: ${so} câu trên máy, ${b1} phút.`, `Buổi sau, hôm khác cũng được: ${loi.may(vo.bai.length)}, ${b2} phút.`, 'Hết giờ app chỉ nhắc, em vẫn làm nốt được.'),
       nut(dong, 'mach', '', 'Một mạch như thi thật', '', `${loi.cac} liền nhau, ${f.phut} phút.`, `Hết giờ còn thêm ${f.chup} phút để chụp trang vở, rồi app tự nộp bài.`)),
-    h('p.phu', {}, `Chuẩn bị sẵn giấy nháp, ${loi.do}. Bấm chọn là đồng hồ chạy ngay, thoát ra ngoài đồng hồ vẫn chạy.`)]);
+    h('p.phu', {}, `Chuẩn bị sẵn giấy nháp, ${loi.do}. Bấm chọn là đồng hồ chạy ngay, thoát ra ngoài đồng hồ vẫn chạy.`),
+    coNghe(f) ? h('div.thu-truoc', {}, nutThuLoa(), h('p', {}, 'Bài có phần nghe, mỗi bài chỉ nghe hai lần. Em ngồi chỗ yên tĩnh và thử loa trước nhé.')) : null]);
 }
 
 // Bố mẹ chấm tự luận rồi thì lúc nào cũng mở lại được lời dặn và bài giải mẫu
@@ -77,7 +82,7 @@ function tamBuoiSau(k, f, d, kt) {
   const loi = loiKt(k), vo = phanVo(f), so = phanMay(f).reduce((t, p) => t + soCau(p), 0), hang = (lop, icon, ten, phu, diem) => h('li' + lop, {}, h('span.o-y' + lop, {}, hinh(icon)), h('span', {}, h('b', {}, ten), h('span.phu', {}, phu)), h('b', {}, diem));
   moTam(k, 'Buổi thứ hai', (dong) => [
     h('ul.hai-buoi', {}, hang('.xong', 'tich', `Buổi 1: ${so} câu trên máy`, `Nộp ngày ${chuNgay(kt.buoi)}`, `${chuDiem(kt.vua.diem)} / ${chuDiem(tongMay(f))}`), hang('', 'but', `Buổi 2: ${loi.may(vo.bai.length)}`, `Viết vào vở, ${f.buoi[1]} phút`, `… / ${chuDiem(diemToiDa(vo))}`)), xemTl(k, d),
-    h('p', {}, `Chuẩn bị sẵn ${loi.do}. ${f.bo_de ? 'Em viết tiếp về đúng bài đã đọc ở buổi 1, bài ấy vẫn nằm ngay bên cạnh. ' : ''}Hết giờ app chỉ nhắc, em vẫn làm nốt được.`),
+    h('p', {}, `Chuẩn bị sẵn ${loi.do}. ${f.bo_de && baiCuaBo(f, 0) ? 'Em viết tiếp về đúng bài đã đọc ở buổi 1, bài ấy vẫn nằm ngay bên cạnh. ' : ''}Hết giờ app chỉ nhắc, em vẫn làm nốt được.`),
     // Làm lại cả bài mà đổi ý thì bỏ được buổi 2, điểm tự luận lần trước vẫn giữ
     h('footer', {}, d.tong === null ? null : h('button.nut-chu', { type: 'button', onclick: () => { dong(); delete kho().kt[k.id].buoi; luu(); moTamKt(k); } }, 'Bỏ buổi 2, giữ điểm cũ'), d.tong === null ? null : h('span.day'), h('button.nut.vien', { type: 'button', onclick: dong }, 'Để sau'), h('button.nut', { type: 'button', onclick: () => { dong(); di(k, 'vo'); } }, 'Vào làm, tính giờ'))]);
 }

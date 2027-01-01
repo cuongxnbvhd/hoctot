@@ -7,8 +7,9 @@ import { taoCau } from '../tao-cau.js';
 import { lanGap } from '../lich-on.js';
 import { dungMau } from '../giong-noi.js';
 import { khungNghe } from '../nghe.js';
-import { deBai, napTieng } from './luot-hoc.js';
+import { deBai, lopCau, napTieng } from './luot-hoc.js';
 import { kemBai, veBai } from './bai-doc.js';
+import { cauLe } from './bai-nghe.js';
 import DANG from '../dang-cau/index.js';
 
 const HIEN = 4;      // hiện sẵn mấy bài, còn lại chạm nút mới hiện
@@ -39,8 +40,8 @@ async function xemCau(goc, ds, dau) {
   await napTieng(ds);
   (function mo(i) {
     dungMau();
-    const m = ds[i], c = kho().cau[m.ma], lan = c.d + c.s, cau = taoCau(m.cau, Math.max(0, lanGap(m.ma) - 1), m.ma), than = h('div.than-cau'), bai = cau.doc ? veBai(m.y.bai, cau.doc) : null;
-    const o = DANG[cau.dang].ve(than, cau, () => {}), giua = h('div.giua', {}, h('div.cot-cau.loai-' + cau.dang, {},
+    const m = ds[i], c = kho().cau[m.ma], lan = c.d + c.s, cau = cauLe(m, taoCau(m.cau, Math.max(0, lanGap(m.ma) - 1), m.ma)), than = h('div.than-cau'), bai = cau.doc ? veBai(m.y.bai, cau.doc) : null;
+    const o = DANG[cau.dang].ve(than, cau, () => {}), giua = h('div.giua', {}, h('div.cot-cau' + lopCau(cau), {},
       deBai(saoLa('nghi'), `${lan ? `Con đúng ngay ${c.d} trong ${lan} lần` : 'Con viết nhầm trong vở'}: ${m.y.ten}`, cau),
       cau.nghe ? khungNghe(cau.nghe, { hien: true }).khung : null, than,
       cau.giai ? h('div.o-loi-giai', {}, h('h2', {}, 'Cách giải'), h('ol.loi-giai', {}, cau.giai.map((g) => chu('li', g)))) : null));

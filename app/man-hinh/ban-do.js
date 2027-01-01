@@ -65,10 +65,12 @@ function dongKt({ kt, ten }) {
 }
 function moThiTam(m) {
   const dong = () => nen.remove(), t = diemThi(m), dangDo = !!baiDo(m.id);
+  const luat = h('ul.ghi-nho', {}, h('li', {}, `Em làm trong khoảng ${THI.phut} phút, không có gợi ý. Lấy sẵn giấy nháp nhé.`), h('li', {}, 'Câu nào khó thì bỏ qua, làm xong câu khác rồi quay lại.'), h('li', {}, 'Nộp bài xong mới chấm điểm và xem lời giải. Thi lại thì gặp câu khác.'));
+  taiChang(m.thi.id).then((d) => { if (d.de.some((r) => r.nghe)) luat.prepend(h('li', {}, 'Mở đầu là một bài nghe. Em ngồi chỗ yên tĩnh, hoặc cắm tai nghe.')); }).catch(() => {});
   const nen = h('div.nen-mo', { onclick: (e) => { if (e.target === nen) dong(); } }, h('section.tam', { role: 'dialog', 'aria-label': 'Bài thi' },
     h('header', {}, h('span.so-chang', {}, hinhMau('dinh')), h('div', {}, h('p.phu', {}, m.ten), h('h2', {}, 'Bài thi lên đỉnh núi')), h('button.nut-tron', { type: 'button', 'aria-label': 'Đóng', onclick: dong }, hinh('dong'))),
     h('p', {}, `${THI.cau} câu trộn từ mọi chặng, mỗi câu 0,5 điểm. Bài trọng tâm có nhiều câu hơn, 4 câu cuối là câu nâng cao để lấy điểm 10.`),
-    h('ul.ghi-nho', {}, h('li', {}, `Em làm trong khoảng ${THI.phut} phút, không có gợi ý. Lấy sẵn giấy nháp nhé.`), h('li', {}, 'Câu nào khó thì bỏ qua, làm xong câu khác rồi quay lại.'), h('li', {}, 'Nộp bài xong mới chấm điểm và xem lời giải. Thi lại thì gặp câu khác.')),
+    luat,
     t ? h('p', {}, h('b', {}, `Điểm cao nhất: ${chuDiem(t.cao)}. `), t.ds.length > 1 ? `Các lần gần đây: ${t.ds.slice(-6).map((x) => chuDiem(x.diem)).join('; ')}.` : null) : null,
     h('footer', {}, h('button.nut', { type: 'button', onclick: () => { dong(); diThi(m); } }, dangDo ? 'Làm tiếp' : t ? 'Thi lại' : 'Vào thi'))));
   document.body.append(nen);

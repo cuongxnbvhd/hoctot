@@ -9,12 +9,30 @@ export const cachGhep = (cau) => [cau.manh.map((_, i) => i), ...(cau.cach || [])
 export const cauGhep = (cau, k = 0) => { const s = hoa([cau.san, ...(k ? tach(cau.cach[k - 1]) : cau.manh)].filter(Boolean).join(' ')); return /[.?!]$/.test(s) ? s : s + (cau.cuoi || '.'); };
 
 // Gõ chữ: viết tắt hay viết đủ đều được, doesn't và does not là một
-const DU = [[/’/g, "'"], [/\bcan't\b|\bcan not\b/g, 'cannot'], [/\bwon't\b/g, 'will not'], [/n't\b/g, ' not'], [/'m\b/g, ' am'], [/'re\b/g, ' are'], [/'ll\b/g, ' will'], [/'ve\b/g, ' have'], [/'d better\b/g, ' had better'], [/'d\b/g, ' would'], [/\b(he|she|it|what|where|when|who|how|that|there|name)'s\b/g, '$1 is']];
-const chuanHoa = (s) => DU.reduce((t, [a, b]) => t.replace(a, b), s.trim().toLowerCase().replace(/\s+/g, ' '));
+const DU = [[/’/g, "'"], [/(\d)[.,:](?=\d{2,3}(?!\d))/g, '$1'], [/[.,?!;](?!\d)/g, ''], [/-/g, ' '], [/\bcan't\b|\bcan not\b/g, 'cannot'], [/\bwon't\b/g, 'will not'], [/n't\b/g, ' not'], [/'m\b/g, ' am'], [/'re\b/g, ' are'], [/'ll\b/g, ' will'], [/'ve\b/g, ' have'], [/'d better\b/g, ' had better'], [/'d\b/g, ' would'], [/\b(he|she|it|what|where|when|who|how|that|there|name)'s\b/g, '$1 is']];
+const chuanHoa = (s) => DU.reduce((t, [a, b]) => t.replace(a, b), s.trim().toLowerCase()).replace(/\s+/g, ' ').trim();
 // She's là she is, mà đứng trước động từ áo thứ ba thì cũng là she has (She's been there); hai cách hiểu, trùng một cách là đúng
 const CO_HAS = /\b(he|she|it|what|where|when|who|how|that|there|name)'s(?= (?:(?:never|ever|just|already|always|also|only|not) )*(?:[a-z]+ed|been|become|begun|bought|broken|brought|built|caught|chosen|come|cut|done|drawn|driven|drunk|eaten|fallen|felt|flown|forgotten|found|given|gone|got|grown|had|heard|hurt|kept|known|learnt|left|lost|made|met|paid|put|read|run|said|seen|sent|sold|spent|spoken|sung|swum|taken|taught|thought|told|won|worn|written)\b)/g;
 const cachHieu = (s) => { const t = s.trim().toLowerCase().replace(/’/g, "'").replace(/\s+/g, ' '); return [t, t.replace(CO_HAS, '$1 has')].map(chuanHoa); };
 export const trungChu = (a, b) => { const k = cachHieu(b); return cachHieu(a).some((x) => k.includes(x)); };
+// Nhiều cách viết đúng ghi gọn trong một dòng: [that] là có cũng được, {could/was able to} là chọn một. Mở ra thành từng câu đủ, câu đầu là câu đem làm mẫu
+export function moRa(s) {
+  const m = /\[([^[\]{}]*)\]|\{([^[\]{}]*)\}/.exec(s);
+  if (!m) return [s.replace(/\s+/g, ' ').replace(/ ([,.?!])/g, '$1').trim()];
+  return (m[1] !== undefined ? [m[1], ''] : m[2].split('/')).flatMap((x) => moRa(s.slice(0, m.index) + x + s.slice(m.index + m[0].length)));
+}
+export const moiDap = (cau) => cau.dap.flatMap(moRa);
+// Gõ cả câu mà chưa đúng: em viết đúng tới chữ nào, so với cách viết gần nhất. thieu: mới viết được phần đầu;  sai: chữ duy nhất viết lệch một chữ cái
+export function soCau(s, cac) {
+  const tach = (t) => t.trim().replace(/[.,?!]/g, '').split(/\s+/).filter(Boolean), a = tach(s), thap = a.map((x) => x.toLowerCase());
+  let dung = 0, thieu = false, sai = '';
+  for (const c of cac) {
+    const b = tach(c).map((x) => x.toLowerCase()), k = thap.findIndex((x, i) => x !== b[i]), n = k < 0 ? a.length : k, lech = thap.map((x, i) => i).filter((i) => thap[i] !== b[i]);
+    dung = Math.max(dung, n); if (n === a.length && a.length < b.length) thieu = true;
+    if (a.length === b.length && lech.length === 1 && b[lech[0]].length > 3 && lechMot(thap[lech[0]], b[lech[0]])) sai = a[lech[0]];
+  }
+  return { dung: a.slice(0, dung), thieu, sai };
+}
 // Lệch đúng một chữ cái (thừa, thiếu hoặc nhầm một chữ)
 export function lechMot(a, b) {
   if (Math.abs(a.length - b.length) > 1 || a === b) return false;

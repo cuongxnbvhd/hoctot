@@ -140,7 +140,7 @@ def cau_mau(mon, chi, lai):
     kho = GOC / 'am-thanh'; vao = json.loads(subprocess.run(['node', str(CC / 'cau-mau.mjs')], check=True, stdout=subprocess.PIPE).stdout.decode('utf8')); ds = vao['ds']
     vai = dict(zip('AB', mon['giong_mau'])); ten = lambda x: f"{mon['id']}/m{hashlib.sha256(json.dumps([x['c'], [[v['vai'], v['am']] for v in x['doan']], vai, MOI[0]], ensure_ascii=False).encode()).hexdigest()[:10]}.mp3"
     moi = {x['c']: ten(x) for x in ds if (kho / ten(x)).exists()}
-    can = [x for x in ds if (lai and lai in x['c']) or (not lai and x['c'] not in moi and (not chi or x['chang'] in chi))]
+    can = [x for x in ds if (lai and lai in x['c']) or (not lai and x['c'] not in moi and (not chi or not x['chang'] or x['chang'] in chi))]
     print(f"{mon['ten']}, câu mẫu giọng {', '.join(mon['giong_mau'])}: cần đọc {len(can)}, đã có {len(moi)}", flush=True)
     if not can: return moi, 0
     noi = bo_doc(); luu = lambda x, a: ((kho / ten(x)).write_bytes(mp3(a, HM)), moi.__setitem__(x['c'], ten(x))); chu = lambda ds: ' '.join(t for t, _ in ds if t != '-').lower(); la = []

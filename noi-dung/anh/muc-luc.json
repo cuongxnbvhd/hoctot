@@ -67,4 +67,17 @@
     { "id": "ns7", "lop": 9, "ten": "Khoẻ người, khoẻ trí", "file": "lop-9/ns7.json" },
     { "id": "ns8", "lop": 9, "ten": "Hết giờ rồi", "file": "lop-9/ns8.json" },
     { "id": "ns9", "lop": 9, "ten": "Đọc, nghe, viết: sống khoẻ", "file": "lop-9/ns9.json" }
+  ] },
+  { "id": "xua-va-nay", "ten": "Xưa và nay", "dich": "Đỉnh Hiện tại hoàn thành lớp 9", "thi": { "id": "thi-xn", "file": "thi/thi-xn.json" }, "ki": 1,
+  "chang": [
+    { "id": "xn1", "lop": 9, "ten": "Lúc ấy đang làm gì", "file": "lop-9/xn1.json" },
+    { "id": "xn2", "lop": 9, "ten": "Ước gì", "file": "lop-9/xn2.json" },
+    { "id": "xn3", "lop": 9, "ten": "Đọc, nghe, viết: ngày xưa", "file": "lop-9/xn3.json" },
+    { "id": "xn4", "lop": 9, "ten": "Đã từng chưa", "file": "lop-9/xn4.json" },
+    { "id": "xn5", "lop": 9, "ten": "Xong chưa, được bao lâu", "file": "lop-9/xn5.json" },
+    { "id": "xn6", "lop": 9, "ten": "Đã xong hay vẫn còn", "file": "lop-9/xn6.json" },
+    { "id": "xn7", "lop": 9, "ten": "Đọc, nghe, viết: trải nghiệm", "file": "lop-9/xn7.json" },
+    { "id": "xn8", "lop": 9, "ten": "To hay ing, hai cái hộp", "file": "lop-9/xn8.json" },
+    { "id": "xn9", "lop": 9, "ten": "To hay ing, trộn lại", "file": "lop-9/xn9.json" },
+    { "id": "xn10", "lop": 9, "ten": "Đọc, nghe, viết: nếp nhà", "file": "lop-9/xn10.json" }
   ] } ] }

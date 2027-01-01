@@ -3,7 +3,7 @@
 //   nghe: "ruler", dap: ["ruler"], không có cau_go                    nghe rồi viết lại từ
 //   vi: { "watchs": "..." }   lời nhắc riêng cho lỗi hay gặp
 import { h, hinh, chu } from '../dom.js';
-import { chuanHoa, hoa, lechMot } from '../cau-chu.js';
+import { hoa, lechMot, trungChu } from '../cau-chu.js';
 
 export default {
   ve(khung, cau, doi, nho = '') {
@@ -27,15 +27,15 @@ export default {
     };
     addEventListener('keydown', nghe);
     ve();
-    const dap = cau.dap.map(chuanHoa), boPhay = (t) => t.replace(/'/g, '');
+    const boPhay = (t) => t.replace(/'/g, '');
     return {
       san: () => !!s.trim(),
       lay: () => s,
       cham() {
-        const t = chuanHoa(s), tho = s.trim().toLowerCase();
-        if (dap.includes(t)) return { dung: true };
+        const tho = s.trim().toLowerCase();
+        if (cau.dap.some((d) => trungChu(d, s))) return { dung: true };
         if (cau.dap.some((d) => d.includes("'") && !tho.includes("'") && boPhay(d.toLowerCase()) === tho)) return { nhac: 'Chữ viết tắt phải có dấu phẩy ở trên. Em thêm vào nhé.' };
-        const rieng = Object.entries(cau.vi || {}).find(([k]) => chuanHoa(k) === t);
+        const rieng = Object.entries(cau.vi || {}).find(([k]) => trungChu(k, s));
         return { dung: false, vi: rieng ? rieng[1] : !cau.goc && cau.dap.some((d) => d.length > 3 && lechMot(tho, d.toLowerCase())) ? 'Sát lắm rồi, chỉ lệch đúng một chữ cái. Em soát từng chữ xem.' : '' };
       },
       thuLai() { s = ''; ve(); },

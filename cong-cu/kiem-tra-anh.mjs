@@ -1,5 +1,5 @@
 // SOÁT RIÊNG MÔN TIẾNG ANH, kiem-tra.js gọi: thẻ từ, từ lạ, cách đọc của câu mẫu, tiếng đã tạo đủ chưa, và các dạng bài chỉ môn này có.
-import { LA_HINH, cauSua, chuanHoa, tachKhuc } from '../app/cau-chu.js';
+import { LA_HINH, cauSua, tachKhuc, trungChu } from '../app/cau-chu.js';
 import { cauTu, tuCuaY } from '../app/luyen-tu.js';
 import { cacBan, loiMau, mauCua, noiDung } from '../app/tao-cau.js';
 import { SO, cacVai, phienAm, tachTu, traTu } from './phien-am.mjs';
@@ -15,8 +15,8 @@ export function dangAnh(c, sai) {
     if (!c.cau_go && !c.nghe && !/nghĩa là/.test(c.de)) sai('không có "cau_go" thì phải có "nghe"');
     if (!Array.isArray(c.dap) || !c.dap.length) return sai('thiếu "dap", viết thành danh sách');
     c.dap.forEach((d) => { if (!/^[A-Za-z' ]{1,26}$/.test(d) || d.split(' ').length > 3) sai(`đáp án "${d}" không gõ được bằng bàn phím của app, nhiều nhất ba từ`); });
-    if (new Set(c.dap.map(chuanHoa)).size < c.dap.length) sai('có hai đáp án máy coi là một (viết tắt và viết đủ thì chỉ ghi một)');
-    Object.keys(c.vi || {}).forEach((k) => { if (c.dap.map(chuanHoa).includes(chuanHoa(k))) sai(`"vi" nhắc lỗi "${k}" mà chữ ấy lại đúng`); });
+    if (c.dap.some((d, i) => c.dap.slice(0, i).some((e) => trungChu(d, e)))) sai('có hai đáp án máy coi là một (viết tắt và viết đủ thì chỉ ghi một)');
+    Object.keys(c.vi || {}).forEach((k) => { if (c.dap.some((d) => trungChu(d, k))) sai(`"vi" nhắc lỗi "${k}" mà chữ ấy lại đúng`); });
   } else if (c.dang === 'dien-khung') {
     const o = (c.doan || '').split('___').length - 1, k = c.khung || [], d = c.dap || [];
     if (k.length !== 5 || new Set(k).size < 5) sai('"khung" phải có 5 từ khác nhau');
@@ -98,7 +98,7 @@ export function soatAnh(cacBai, mau, { loi, xem, nhac }, truoc = []) {
         if (n.nghe && (!Array.isArray(n.nghe) || n.nghe.length > 4)) loi.add(`${o}: "nghe" là danh sách, nhiều nhất 4 câu`);
         if (n.giau && !n.nghe) loi.add(`${o}: có "giau" mà không có "nghe"`);
         if (n.noi_theo && (n.cho || n.chon || !(n.tu || n.nghe))) loi.add(`${o}: "noi_theo" chỉ đi với thẻ từ hoặc câu nghe, không đi cùng "cho", "chon"`);
-        soatMau(n, o); (n.tu || []).forEach((t) => tuLa(t.vd, o)); (n.nghe || []).forEach((s) => tuLa(s, o)); (n.chon || []).forEach((s) => tuLa(s, o, false));
+        soatMau(n, o); (n.tu || []).forEach((t) => tuLa(t.vd, o)); (n.nghe || []).forEach((s) => tuLa(s, o)); (n.chon || []).forEach((s) => { tuLa(s, o, false); if (/[[\]]/.test(s)) loi.add(`${o}: nút "${s}" có ngoặc vuông, app hiện nguyên cả ngoặc; bỏ ngoặc đi`); });
         for (const s of [n.noi, n.khen, n.khen_lai].concat(n.sua || [], n.dap || [])) for (const [, t] of ('' + (s || '')).matchAll(/\[([^\]]+)\]/g)) tuLa(t, o + ' lời cô', false);
       });
       const trongY = daGiai;

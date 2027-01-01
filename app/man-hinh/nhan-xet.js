@@ -14,6 +14,8 @@ export async function deCua(b) {
   const [id, k] = b.y.split('/'), y = (await taiChang(id)).y.find((x) => x.id === k), de = y.viet.de[b.de];
   return { y, viet: y.viet, de, phe: de.phe[b.phe], phan: phanCua(y.viet, de) };
 }
+// Đề dài có cả ghi chú, câu gợi ý ở dưới: trong danh sách thì chỉ kể câu lệnh và lời dịch
+export const tenDe = (de) => de.hoi.split('\n').slice(0, 2).join(' ');
 // Xem ảnh trang vở thật to, chạm lần nữa thì về cỡ vừa màn
 export function moAnh(anh, ten = 'Trang vở') {
   const dong = () => nen.remove(), a = h('img', { src: anh, alt: ten, onclick: () => a.classList.toggle('to') });
@@ -52,7 +54,7 @@ export async function moNhanXet(b, laCon) {
   const chanLai = () => (dang && dang.lai !== b.id ? [h('p.phu', {}, `Em làm nốt bài đang dở đã, rồi ${viet.toan ? 'làm' : 'viết'} lại bài này.`), deSau('Em biết rồi')]
     : [deSau('Để sau'), h('button.nut', { type: 'button', onclick: () => { if (!dang) vietLai(b); dong(); veVo(b); } }, `${viet.toan ? 'Làm' : 'Viết'} ${dang ? 'tiếp' : `lại, +${MET_VIET.sua} m`}`)]);
   const nen = h('div.nen-mo', {}, h('section.tam.tam-nx', { role: 'dialog', 'aria-label': `${viet.khong_cham ? 'Lời nhắn' : 'Nhận xét'} của bố mẹ` },
-    h('header', {}, h('div', {}, h('p.phu', {}, de.hoi), h('h2', {}, laCon ? (nx.lai ? `Bố mẹ muốn em ${viet.toan ? 'làm' : 'viết'} lại bài này` : `Bố mẹ đã ${viet.khong_cham ? 'đọc thơ' : 'xem bài'} của em`) : `${viet.khong_cham ? 'Lời nhắn' : 'Nhận xét'} cho ${kho().ten}`)), laCon && !b.xem ? null : h('button.nut-tron', { type: 'button', 'aria-label': 'Đóng', onclick: dong }, hinh('dong'))),
+    h('header', {}, h('div', {}, h('p.phu', {}, tenDe(de)), h('h2', {}, laCon ? (nx.lai ? `Bố mẹ muốn em ${viet.toan ? 'làm' : 'viết'} lại bài này` : `Bố mẹ đã ${viet.khong_cham ? 'đọc thơ' : 'xem bài'} của em`) : `${viet.khong_cham ? 'Lời nhắn' : 'Nhận xét'} cho ${kho().ten}`)), laCon && !b.xem ? null : h('button.nut-tron', { type: 'button', 'aria-label': 'Đóng', onclick: dong }, hinh('dong'))),
     h('p.loi-nx', {}, nx.loi), diem === null ? null : h('p.diem-nx', {}, viet.toan ? 'Điểm bài làm ' : 'Điểm bài viết ', h('b', {}, `${chuDiem(diem)} / ${chuDiem(tongDiem(viet))}`)), anh,
     viet.muc.length ? h('ul.cac-nx', {}, viet.muc.map((m, i) => nx.dat[i] !== null && mucNx(m, nx.dat[i]))) : null,
     chinhTa(nx),
@@ -70,6 +72,6 @@ export function cacBaiDaViet(nd) {
   if (!ds.length) return null;
   return h('div.da-viet', {}, h('h3', {}, 'Bài em đã viết'), ds.map((b) => {
     const v = nd.y.find((y) => b.y === `${nd.id}/${y.id}`).viet, de = v.de[b.de], nx = nhanXet(b), tho = v.khong_cham;
-    return h('button.dong-bai', { type: 'button', disabled: !nx, onclick: () => { document.querySelectorAll('.nen-mo').forEach((e) => e.remove()); moNhanXet(b, !dangXem()); } }, chu('span', de.hoi), h('span.phu', {}, nx ? (b.xem === 'xong' ? `Xem ${tho ? 'lời nhắn' : 'nhận xét'}` : nx.lai ? 'Bố mẹ dặn viết lại' : tho ? 'Có lời nhắn' : 'Có nhận xét, chưa sửa') : `Nộp ${cachDay(b.luc)}, chờ bố mẹ xem`));
+    return h('button.dong-bai', { type: 'button', disabled: !nx, onclick: () => { document.querySelectorAll('.nen-mo').forEach((e) => e.remove()); moNhanXet(b, !dangXem()); } }, chu('span', tenDe(de)), h('span.phu', {}, nx ? (b.xem === 'xong' ? `Xem ${tho ? 'lời nhắn' : 'nhận xét'}` : nx.lai ? 'Bố mẹ dặn viết lại' : tho ? 'Có lời nhắn' : 'Có nhận xét, chưa sửa') : `Nộp ${cachDay(b.luc)}, chờ bố mẹ xem`));
   }));
 }

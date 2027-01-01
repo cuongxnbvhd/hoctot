@@ -9,8 +9,12 @@ export const cachGhep = (cau) => [cau.manh.map((_, i) => i), ...(cau.cach || [])
 export const cauGhep = (cau, k = 0) => { const s = hoa([cau.san, ...(k ? tach(cau.cach[k - 1]) : cau.manh)].filter(Boolean).join(' ')); return /[.?!]$/.test(s) ? s : s + (cau.cuoi || '.'); };
 
 // Gõ chữ: viết tắt hay viết đủ đều được, doesn't và does not là một
-const DU = [[/’/g, "'"], [/\bcan't\b|\bcan not\b/g, 'cannot'], [/\bwon't\b/g, 'will not'], [/n't\b/g, ' not'], [/'m\b/g, ' am'], [/'re\b/g, ' are'], [/'ll\b/g, ' will'], [/\b(he|she|it|what|where|when|who|how|that|there|name)'s\b/g, '$1 is']];
-export const chuanHoa = (s) => DU.reduce((t, [a, b]) => t.replace(a, b), s.trim().toLowerCase().replace(/\s+/g, ' '));
+const DU = [[/’/g, "'"], [/\bcan't\b|\bcan not\b/g, 'cannot'], [/\bwon't\b/g, 'will not'], [/n't\b/g, ' not'], [/'m\b/g, ' am'], [/'re\b/g, ' are'], [/'ll\b/g, ' will'], [/'ve\b/g, ' have'], [/'d better\b/g, ' had better'], [/'d\b/g, ' would'], [/\b(he|she|it|what|where|when|who|how|that|there|name)'s\b/g, '$1 is']];
+const chuanHoa = (s) => DU.reduce((t, [a, b]) => t.replace(a, b), s.trim().toLowerCase().replace(/\s+/g, ' '));
+// She's là she is, mà đứng trước động từ áo thứ ba thì cũng là she has (She's been there); hai cách hiểu, trùng một cách là đúng
+const CO_HAS = /\b(he|she|it|what|where|when|who|how|that|there|name)'s(?= (?:(?:never|ever|just|already|always|also|only|not) )*(?:[a-z]+ed|been|become|begun|bought|broken|brought|built|caught|chosen|come|cut|done|drawn|driven|drunk|eaten|fallen|felt|flown|forgotten|found|given|gone|got|grown|had|heard|hurt|kept|known|learnt|left|lost|made|met|paid|put|read|run|said|seen|sent|sold|spent|spoken|sung|swum|taken|taught|thought|told|won|worn|written)\b)/g;
+const cachHieu = (s) => { const t = s.trim().toLowerCase().replace(/’/g, "'").replace(/\s+/g, ' '); return [t, t.replace(CO_HAS, '$1 has')].map(chuanHoa); };
+export const trungChu = (a, b) => { const k = cachHieu(b); return cachHieu(a).some((x) => k.includes(x)); };
 // Lệch đúng một chữ cái (thừa, thiếu hoặc nhầm một chữ)
 export function lechMot(a, b) {
   if (Math.abs(a.length - b.length) > 1 || a === b) return false;

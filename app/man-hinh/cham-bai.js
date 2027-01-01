@@ -11,7 +11,7 @@ import { baiCho, diemBai, guiNhanXet, layAnh, nhanXet, soTrang, soanLoi, tongDie
 import { boDo, giuDo, layDo } from '../cham-do.js';
 import { chuBai } from './bai-doc.js';
 import { manChamKt } from './cham-kt.js';
-import { deCua, moAnh, moNhanXet } from './nhan-xet.js';
+import { deCua, moAnh, moNhanXet, tenDe } from './nhan-xet.js';
 
 const chuNgay = (d) => `${d.getDate()}/${d.getMonth() + 1}`, chuThang = (d) => `Tháng ${d.getMonth() + 1}${d.getFullYear() === new Date().getFullYear() ? '' : ` năm ${d.getFullYear()}`}`;
 let thangMo = null;      // tháng nào đang mở ở danh sách bài đã chấm
@@ -24,7 +24,7 @@ export async function mucBaiViet({ goc, veLai }) {
   const ds = (await Promise.all(kho().viet.bai.map(async (b) => ({ b, d: new Date(b.luc), nx: nhanXet(b), ...(await deCua(b).catch(() => ({}))) })))).filter((x) => x.de);
   if (!ds.length) return [h('section.rong', {}, h('div.chua-co', {}, saoLa('chao'), h('p', {}, 'Con chưa nộp bài viết nào. Bài viết tay nằm trong môn Văn, môn Tiếng Anh và Toán lớp 9, con nộp là bố mẹ thấy ở đây.')))];
   const toanTho = (cac) => cac.every((x) => x.viet.khong_cham), cho = ds.filter((x) => !x.nx), xong = ds.filter((x) => x.nx).reverse(), thang = [...new Set(xong.map((x) => chuThang(x.d)))];
-  const hang = (x, phu, nut) => h('li', {}, h('span', {}, h('b', {}, x.de.hoi), h('span.phu', {}, phu)), nut);
+  const hang = (x, phu, nut) => h('li', {}, h('span', {}, h('b', {}, tenDe(x.de)), h('span.phu', {}, phu)), nut);
   const theCho = h('section.rong.bai-cho', {}, h('h2', {}, cho.length ? `${toanTho(cho) ? 'Chờ bố mẹ đọc' : 'Chờ chấm'}: ${cho.length} bài` : `Không còn bài nào chờ ${toanTho(ds) ? 'bố mẹ' : 'chấm'}`), cho.length ? h('ul.ds-bai', {}, cho.map((x) => hang(x, `${x.b.lai ? 'Bài viết lại, nộp' : 'Nộp'} ${cachDay(x.b.luc)}`, h('button.nut.diu', { type: 'button', onclick: () => manCham(goc, x.b, veLai) }, x.viet.khong_cham ? 'Đọc thơ' : 'Chấm')))) : h('p.phu', {}, 'Con nộp bài mới thì bài hiện ở đây.'));
   if (!xong.length) return [theCho];
   if (!thang.includes(thangMo)) thangMo = thang[0];

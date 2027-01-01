@@ -1,6 +1,6 @@
 # Làm một núi Tiếng Anh
 
-Cả năm núi lớp 6 đến 8 đã xong (29/12/2026). Sổ này giữ lại cho hai việc: **sửa bài đã có** (bước 2, bước 4, bước 5 và mục 4) và **làm tiếp lớp 9** khi anh yêu cầu. Lớp 9 chưa có danh sách chặng: lập bản thiết kế cho anh duyệt trước, chốt rồi thì làm trọn núi theo sổ này, xong mới báo anh và hỏi một điều duy nhất: có đẩy lên mạng không.
+Cả năm núi lớp 6 đến 8 đã xong (29/12/2026), lớp 9 xong Núi 1 (ns1 đến ns9, `thi-ns`, 01/01/2027). Sổ này dùng cho hai việc: **sửa bài đã có** (bước 2, bước 4, bước 5 và mục 4) và **làm tiếp lớp 9**. Anh đã duyệt danh sách chặng của cả sáu núi lớp 9 (LO-TRINH.md mục "Tiếng Anh 9"), nên cứ làm trọn núi theo sổ này, xong mới báo anh và hỏi một điều duy nhất: có đẩy lên mạng không. Chuẩn soạn riêng của lớp 9 ở SOAN-BAI.md mục 15. **Lớp 9 rà hai vòng rồi làm thử**, cách làm ở bước 3.
 
 Anh đã chốt: **Opus soạn, Opus khác rà**. Nếu phiên này không chạy bằng Opus thì báo anh một câu để anh đổi, trước khi soạn.
 
@@ -57,13 +57,19 @@ Riêng chặng đầu của núi làm trọn tới cả tiếng và ảnh (bư�
 
 ### Bước 3. Bài thi, rồi nhờ rà độc lập
 
-Đủ chín chặng thì soạn bài thi theo SOAN-BAI.md mục 8. Mẫu: `node cong-cu/soan-anh.mjs thi-ca`. Rút thử vài đề rồi tự làm như em học sinh, xem có câu nào đọc lên không biết phải làm gì:
+Đủ chín chặng thì soạn bài thi theo SOAN-BAI.md mục 8. Mẫu: `node cong-cu/soan-anh.mjs thi-ca`, lớp 9 thì `thi-ns`. Rút thử vài đề rồi tự làm như em học sinh, xem có câu nào đọc lên không biết phải làm gì:
 
 ```
 node cong-cu/thu/ra-de.mjs thi-nc 1 2>/dev/null
 ```
 
 Sau đó xuất cả núi ra chữ và nhờ **ba người rà, đều là Opus** (công cụ Agent, loại general-purpose, `model: "opus"`, gọi cùng lúc, mỗi người ba chặng, người cuối thêm bài thi). Lời giao ở mục 5, chép nguyên. Ở núi 1, ba người tìm ra chừng một trăm chỗ mà máy và người soạn đều không thấy, núi 2 chừng bảy mươi, núi 3 chừng chín mươi, núi 4 chừng tám mươi, trong đó có câu hai đáp án đúng. **Không được bỏ bước này.** Người rà cũng có lúc sai: chỗ nào họ báo thì tự kiểm lại rồi mới sửa. Sửa xong chạy lại `kiem-tra.js`.
+
+**Lớp 9 rà thêm** (anh chốt 01/01/2027):
+
+1. Người rà phải **tự giải trước**. In đề giấu đáp án: `node cong-cu/thu/ban-doc.mjs ns1 ns2 ns3 --giau`, mỗi chặng ra hai file, `ns1-de.txt` chỉ có câu hỏi, `ns1.txt` có đủ. Dặn người rà giải hết file `-de`, ghi đáp án ra nháp, rồi mới mở file kia. Nhờ thế mới thấy câu có hai đáp án đúng.
+2. Sửa xong vòng một thì xuất lại, gọi **ba Opus mới** rà vòng hai, chia chặng kiểu khác (1, 6, 8 và 2, 5, 9 và 3, 4, 7 cùng bài thi). Dặn thêm: vòng sửa dễ đẻ ra lỗi mới, như lời giải còn sót của câu cũ, chú nghĩa làm lộ đáp án, hai bản của một câu giống nhau.
+3. Sửa xong vòng hai thì một Opus chưa đụng tới **làm thử như học sinh**: chỉ đưa đề giấu đáp án của vài chặng và đề thi (`ra-de.mjs thi-ns 1 --giau`), làm xong mới so.
 
 ### Bước 4. Tạo tiếng
 
@@ -129,6 +135,18 @@ PYTHONUTF8=1 D:/Hoc-Tot-giong-doc/moi-truong/Scripts/python.exe cong-cu/thu/soat
 
 Máy không bắt được những lỗi này, chỉ có đọc lại mới thấy. Xếp theo mức hay gặp.
 
+**Thêm từ Núi 1 lớp 9**
+
+- **Mảnh thừa vẫn ghép ra câu đúng** là lỗi nặng nhất của `ghep-cau`, `cach` không cứu được. Mảnh thừa phải sai dù đặt ở chỗ nào: `to cut down on` sau should, `does` cho I.
+- Hai mảnh giống hệt nhau (hai chữ the) là máy chấm oan. Gộp với chữ bên cạnh. Dấu phẩy giữa câu nằm luôn trong mảnh: `come,`.
+- `tim-loi`: If, Unless **để ngoài ngoặc**, vì đổi If thành Unless cũng thành câu đúng. Ba bản của một câu đừng dồn lỗi về cùng một vị trí.
+- can't với mustn't, can với may hay cùng đúng. Đề phải nói rõ: biển cấm, hay là không làm nổi.
+- Bản 2, 3 không ghi `de`, `cuoi` thì mượn của bản 1. `soan-anh.mjs` nay tự bỏ chú nghĩa `(từ: nghĩa)` mà bản ấy không có chữ đó; còn câu tiếng Việt, dấu hỏi thì vẫn phải tự xem.
+- Chú nghĩa ở đề làm lộ đáp án: hỏi nghĩa chữ nào thì đừng ghi nghĩa chữ ấy, kể cả ở câu bên cạnh.
+- Câu hỏi chép y câu trên bảng, hoặc trùng câu của chặng khác trong núi. Đổi người, đổi việc.
+- Tên người mới thì thêm vào ngăn `ten` của `tu-anh.json`, không phải `khac`. Từ mới trên thẻ của núi lớp dưới vẫn tính là từ lạ: ghi lại nghĩa.
+- Đổi nhiều chỗ một lúc thì sửa ở bản viết gọn rồi ghi lại JSON. Sửa thẳng JSON là lần sau ghi đè mất.
+
 **Câu có hai đáp án đúng**
 
 - Đáp án nhiễu vô tình cũng đúng. Với từng đáp án sai, hỏi: người Anh có nói câu này trong cảnh này không? Nếu có thì đổi. Chữ chỉ giờ, chỉ người phải có trong đề để chỉ còn một cách.
@@ -184,6 +202,8 @@ Máy không bắt được những lỗi này, chỉ có đọc lại mới th�
 - Câu ví dụ của thẻ từ được đọc trọn thành tiếng, nên đừng ghi nghĩa tiếng Việt trong ngoặc ở đó.
 - Từ nào máy nghe chưa chắc thì đừng cho vào câu có `loa`. Núi 2 phải thay từ ở 14 câu, núi 3 ở 7 câu, núi 4 ở 5 câu, sau khi đã có tiếng. Muốn khỏi phải thay thì cho máy đọc thử từ trước khi soạn câu âm. Các từ nền máy nghe rõ, dùng được ngay: read, clean, speak, teach, great, these, we, pen, pink, six, milk, live, nice, name, table, famous, five, high, box, phone, hot, shop, mother, work, sport, morning, horse, story, cat, ball, tall, water, school, teacher, children, much, girl, orange, juice, child, share, dish, boat, cup, car, cold, song, long, young, strong, drink, doctor, farmer, class, fast, music, English, racket, family, today, enjoy, again, temple, cottage, price, bridge, plane, train, light, drive, played, cleaned, rained, cooked, washed, watched, planted, needed, birthday, month, mouth, path, fourth, then, brother, very, virus, vitamin, vegetable, flower, year, deer, engineer, careful, wear, airport, toy, boy, tourist, block, blind, clock, club, clothes, Japanese, Vietnamese, Chinese, trainee, holiday, hospital, elephant. Máy nghe không chắc: hat, happy, before, outside, called, loved, helped, opened, black, many, man, men, bread, breakfast, eat, big, fish, she, he, me, her, age, cake, chicken, evening, short, bag, gate, thin, thing, easy, bring, sing, teeth, tooth, three, thirty, thank, maths, health, north, south, both, they, together, clear, near, here, hear, ear, hair, where, blue, blow, blood, blanket, blog, animal, referee, avoid.
 - `chay.mjs` báo hỏng: chạy riêng bộ ấy một lần nữa rồi hãy sửa. Quá hai lệnh cùng lúc thì báo hỏng oan. `cap-nhat.mjs` cần hơn 3 phút, bị cắt giờ thì cũng in như hỏng; cho hẳn 10 phút hoặc chạy nền.
+- Một chữ từ 13 chữ cái trở lên (neighbourhood, entertainment) thì app tự thu nhỏ cho vừa thẻ. Từ ghép dài (public amenities, construction site) thì xuống dòng, nên xếp một thẻ dài với hai thẻ ngắn.
+- Nhịp không có `xoa` thì bảng của nhịp trước còn nguyên, hai bảng dồn lại là phải cuộn. Nhịp trước quá hai dòng thì nhịp sau ghi `xoa: true`.
 - Nhịp có hai cột chữ dài, thẻ từ có nghĩa dài là hay tràn. Ba thẻ có hình mà một thẻ hai chữ (railway station, musical instrument) lại có `noi_theo` thì lời cô chỉ được một dòng, dưới 70 chữ. Đo ngay khi chưa có tiếng: `node cong-cu/thu/bai-giang.mjs nc1`. Rút chữ, dùng ✓ ✗ thay cho "đúng", "sai".
 - `go-chu` nhiều chữ thì phím dấu cách tụt sát đáy màn: chỉ hai dòng, dòng đầu chừng 65 chữ. Câu có bài đọc thì đề chỉ rộng nửa màn, mỗi dòng chừng 30 chữ, cả đề bốn dòng là hết chỗ: "Correct this **false** sentence.", "(Câu sai. Em thay chữ gạch bỏ.)".
 - Bảng hai cột mà dòng bên trái dài quá 24 chữ thì tự xuống dòng, lệch hàng với cột bên phải. Bảng hai cột ba dòng kèm ba câu `nghe` là cao quá màn: bớt một dòng.

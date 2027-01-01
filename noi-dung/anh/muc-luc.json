@@ -113,5 +113,7 @@
     { "id": "dc3", "lop": 9, "ten": "Viết lại câu, lượt một", "file": "lop-9/dc3.json" },
     { "id": "dc4", "lop": 9, "ten": "Viết lại câu, lượt hai", "file": "lop-9/dc4.json" },
     { "id": "dc5", "lop": 9, "ten": "Khuôn câu sách ít nhắc", "file": "lop-9/dc5.json" },
-    { "id": "dc6", "lop": 9, "ten": "Trạng từ, động từ, chữ trái nghĩa", "file": "lop-9/dc6.json" }
+    { "id": "dc6", "lop": 9, "ten": "Trạng từ, động từ, chữ trái nghĩa", "file": "lop-9/dc6.json" },
+    { "id": "dc7", "lop": 9, "ten": "Viết lại câu, lượt ba", "file": "lop-9/dc7.json" },
+    { "id": "dc8", "lop": 9, "ten": "Tìm lỗi, dựng câu", "file": "lop-9/dc8.json" }
   ] } ] }

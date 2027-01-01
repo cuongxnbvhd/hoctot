@@ -56,7 +56,7 @@
     { "id": "kn8", "lop": 8, "ten": "Viết thư, viết đoạn", "file": "lop-8/kn8.json" },
     { "id": "kn9", "lop": 8, "ten": "Làm trọn một đề", "file": "lop-8/kn9.json" }
   ] },
-  { "id": "noi-em-song", "ten": "Nơi em sống", "dich": "Đỉnh Khu em sống lớp 9", "ki": 1,
+  { "id": "noi-em-song", "ten": "Nơi em sống", "dich": "Đỉnh Khu em sống lớp 9", "thi": { "id": "thi-ns", "file": "thi/thi-ns.json" }, "ki": 1,
   "chang": [
     { "id": "ns1", "lop": 9, "ten": "Những người giúp ta", "file": "lop-9/ns1.json" },
     { "id": "ns2", "lop": 9, "ten": "Làng nghề, đặc sản", "file": "lop-9/ns2.json" },

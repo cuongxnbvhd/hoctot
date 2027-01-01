@@ -62,7 +62,7 @@
      "ten": "Lí do và chuyện thật",
      "diem": 0.5,
      "dat": "Con nói được vì sao **và** kể một chuyện thật, có ai, có việc gì. Lí do phải viết thành câu, trả lời được chữ “vì sao”, lí do ai cũng nghĩ ra cũng tính; chỉ viết vui, sợ, nhớ mãi thì chưa phải lí do.",
-     "nua": "Chỉ có lí do; hoặc chỉ có chuyện; hoặc có cả hai mà chuyện còn chung chung, như “nhiều bạn”, “mọi người”, không rõ ai, việc gì.",
+     "nua": "Chỉ có lí do; hoặc chỉ có chuyện; hoặc có cả hai mà chuyện còn chung chung, như “nhiều bạn”, “mọi người”, không rõ ai, việc gì. Hoặc chuyện lại đi ngược với ý con vừa nêu, như bảo nên kể mà chuyện thì kể ra lại khổ thêm.",
      "chua": "Không có lí do, cũng không có chuyện thật.",
      "khen": "Con có lí do rõ ràng, lại có chuyện thật đi kèm nên đọc rất tin.",
      "sua": "Con thêm cho đủ hai thứ: vì sao con nghĩ thế, và một chuyện thật có ai, có việc gì.",
@@ -360,7 +360,7 @@
     {
      "ten": "Giải pháp làm được",
      "diem": 1,
-     "dat": "Có ít nhất hai giải pháp mà mỗi cái đọc lên đều biết ai làm, làm thế nào, và được kết quả gì. Kết quả phải viết ra thành chữ, việc đã thành hay sẽ thành đều được: “hộp đồ bày sẵn nên ra chơi ai cũng thử” là kết quả, “hôm nào lười cũng có người gọi” cũng là kết quả, “sẽ tốt hơn nhiều” thì chưa. Có thêm cái thứ ba kể thiếu, hay câu khuyên chung, cũng không trừ.",
+     "dat": "Có ít nhất hai giải pháp, cái nào đọc lên cũng biết ai làm, làm thế nào, **và** ít nhất một cái nói được kết quả gì. Kết quả phải viết ra thành chữ, việc đã thành hay sẽ thành đều được: “hộp đồ bày sẵn nên ra chơi ai cũng thử” là kết quả, “hôm nào lười cũng có người gọi” cũng là kết quả, “sẽ tốt hơn nhiều” thì chưa. Có thêm cái thứ ba kể thiếu, hay câu khuyên chung, cũng không trừ.",
      "nua": "Có ít nhất một giải pháp biết ai làm, làm gì, nhưng chưa đủ như trên.",
      "chua": "Không có giải pháp, hoặc chỉ khuyên chung: nâng cao ý thức, tuyên truyền, “Nhà nước xử lí nghiêm”, cố gắng.",
      "khen": "Con đưa giải pháp có người làm, có cách làm, có kết quả.",

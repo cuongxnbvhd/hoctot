@@ -70,7 +70,7 @@
      "ten": "Lí do và chuyện thật",
      "diem": 0.5,
      "dat": "Con nói được vì sao **và** kể một chuyện thật, có ai, có việc gì. Lí do phải viết thành câu, trả lời được chữ “vì sao”, lí do ai cũng nghĩ ra cũng tính; chỉ viết vui, sợ, nhớ mãi thì chưa phải lí do.",
-     "nua": "Chỉ có lí do; hoặc chỉ có chuyện; hoặc có cả hai mà chuyện còn chung chung, như “nhiều bạn”, “mọi người”, không rõ ai, việc gì.",
+     "nua": "Chỉ có lí do; hoặc chỉ có chuyện; hoặc có cả hai mà chuyện còn chung chung, như “nhiều bạn”, “mọi người”, không rõ ai, việc gì. Hoặc chuyện lại đi ngược với ý con vừa nêu, như bảo nên kể mà chuyện thì kể ra lại khổ thêm.",
      "chua": "Không có lí do, cũng không có chuyện thật.",
      "khen": "Con có lí do rõ ràng, lại có chuyện thật đi kèm nên đọc rất tin.",
      "sua": "Con thêm cho đủ hai thứ: vì sao con nghĩ thế, và một chuyện thật có ai, có việc gì.",
@@ -368,7 +368,7 @@
     {
      "ten": "Giải pháp làm được",
      "diem": 1,
-     "dat": "Có ít nhất hai giải pháp mà mỗi cái đọc lên đều biết ai làm, làm thế nào, và được kết quả gì. Kết quả phải viết ra thành chữ, việc đã thành hay sẽ thành đều được: “hộp đồ bày sẵn nên ra chơi ai cũng thử” là kết quả, “hôm nào lười cũng có người gọi” cũng là kết quả, “sẽ tốt hơn nhiều” thì chưa. Có thêm cái thứ ba kể thiếu, hay câu khuyên chung, cũng không trừ.",
+     "dat": "Có ít nhất hai giải pháp, cái nào đọc lên cũng biết ai làm, làm thế nào, **và** ít nhất một cái nói được kết quả gì. Kết quả phải viết ra thành chữ, việc đã thành hay sẽ thành đều được: “hộp đồ bày sẵn nên ra chơi ai cũng thử” là kết quả, “hôm nào lười cũng có người gọi” cũng là kết quả, “sẽ tốt hơn nhiều” thì chưa. Có thêm cái thứ ba kể thiếu, hay câu khuyên chung, cũng không trừ.",
      "nua": "Có ít nhất một giải pháp biết ai làm, làm gì, nhưng chưa đủ như trên.",
      "chua": "Không có giải pháp, hoặc chỉ khuyên chung: nâng cao ý thức, tuyên truyền, “Nhà nước xử lí nghiêm”, cố gắng.",
      "khen": "Con đưa giải pháp có người làm, có cách làm, có kết quả.",
@@ -429,9 +429,9 @@
     {
      "ten": "Hiểu đúng, có chữ làm chứng",
      "diem": 1,
-     "dat": "Con nói được câu ấy muốn cho ta hiểu điều gì **và** chép ra một chữ trong bài làm chứng. Chữ ấy để trong ngoặc kép, lấy luôn chữ có sẵn trong câu hỏi cũng được, miễn là con nói nó cho thấy gì. Hiểu khác bài mẫu mà có chữ làm chứng thì vẫn đạt.",
-     "nua": "Nói đúng mà không chép chữ nào của bài, hay dùng lại chữ của bài mà không để trong ngoặc kép; hoặc có chỉ ra chữ mà mới hiểu được một phần.",
-     "chua": "Chỉ nói lại chính câu ấy bằng chữ khác, chỉ hiểu nghĩa đen; mới hiểu một phần mà không chép chữ nào; hoặc hiểu trái với bài. Đề có dặn riêng thì theo lời dặn của đề.",
+     "dat": "Con nói được câu ấy muốn cho ta hiểu điều gì, không chỉ nghĩa đen, **và** nhắc tới ít nhất một chữ, một hình ảnh hay một con số trong câu, nói nó cho thấy gì. Kể lại bằng lời con cũng được, quên ngoặc kép thì nhắc con chứ không trừ. Hiểu khác bài mẫu mà dựa được vào bài thì vẫn đạt.",
+     "nua": "Hiểu đúng hướng mà mới được một phần, hay còn sơ sài; hoặc nói đúng mà không dựa vào chữ nào, hình ảnh nào của bài, hay nhắc tới rồi chỉ khen đẹp.",
+     "chua": "Chỉ nói lại chính câu ấy bằng chữ khác, chỉ hiểu nghĩa đen; hoặc hiểu trái với bài.",
      "khen": "Con hiểu đúng câu ấy, có chữ trong bài làm chứng.",
      "sua": "Con viết đủ ba câu: câu ấy nói gì, muốn cho ta hiểu điều gì, chữ nào cho biết thế.",
      "sua_ngan": "nói điều hiểu được và chỉ ra chữ làm chứng"
@@ -479,7 +479,7 @@
       "Hai dòng này nói hoa chanh thì nở trong vườn chanh, còn nhà mình từ bố mẹ tới con đều là người quê. Anh con trai muốn nói: sống hợp với nơi sinh ra mình thì tự nhiên đã đẹp, chẳng việc gì phải xấu hổ. Chữ “chanh” có ở cả hoa lẫn vườn, cho thấy hoa nào thì hợp với vườn ấy."
      ],
      "cham": [
-      "Ý chính: người quê giữ nếp quê thì mới hợp, mới đẹp; hay: đừng quên gốc của mình. Nói được một ý, có một chữ trong ngoặc kép và nói chữ ấy cho thấy gì là đạt. Chỉ nói “bố mẹ và hai người đều ở quê” là mới hiểu nghĩa đen: chưa có điểm."
+      "Ý chính: người quê giữ nếp quê thì mới hợp, mới đẹp; hay: đừng quên gốc của mình. Nói được một ý, nhắc tới một chữ, một hình ảnh trong câu và nói nó cho thấy gì là đạt, quên ngoặc kép cũng không trừ. Chỉ nói “bố mẹ và hai người đều ở quê” là mới hiểu nghĩa đen: chưa có điểm."
      ]
     },
     {
@@ -630,7 +630,7 @@
       "Câu này nói Ninh đang tức mà không rõ mình tức ai. Thật ra chẳng ai đáng để Ninh tức: Chúc đòi lại phần cơm của nó, còn Đật thì đói. Ninh tức vì cảnh khổ của hai chị em, vì mình không lo nổi cho em. Hai chữ “chẳng biết” cho thấy nỗi tức ấy không có chỗ nào để trút."
      ],
      "cham": [
-      "Ý chính: không ai có lỗi; Ninh tức cái đói, tức cảnh nhà, tức vì mình không lo được cho em. Nói được một ý, có một chữ trong ngoặc kép và nói chữ ấy cho thấy gì là đạt. Chỉ nói “Ninh tức mà không rõ tức ai” là mới hiểu nghĩa đen: chưa có điểm. Nói “Ninh tức cả Chúc lẫn Đật” là hiểu lệch: cũng chưa có điểm."
+      "Ý chính: không ai có lỗi; Ninh tức cái đói, tức cảnh nhà, tức vì mình không lo được cho em. Nói được một ý, nhắc tới một chữ, một hình ảnh trong câu và nói nó cho thấy gì là đạt, quên ngoặc kép cũng không trừ. Chỉ nói “Ninh tức mà không rõ tức ai” là mới hiểu nghĩa đen: chưa có điểm. Nói “Ninh tức cả Chúc lẫn Đật” là hiểu lệch: cũng chưa có điểm."
      ]
     },
     {
@@ -757,7 +757,7 @@
       "Đoạn 2 xếp thông tin theo thời gian: “Năm 1397”, “Ba năm sau”, “Năm 1407”. Nhờ thế, người đọc thấy rõ thành xây rất nhanh, mà nhà Hồ ở đó cũng chẳng được lâu: từ lúc lên ngôi tới lúc mất nước chỉ có bảy năm."
      ],
      "cham": [
-      "Nói “theo thời gian” là đạt, không bắt buộc chép các mốc năm. Chỉ chép mốc năm mà không gọi tên lối xếp thì một nửa.",
+      "Nói “theo thời gian” là đạt, không bắt buộc chép các mốc năm. Có chép mốc năm mà không gọi tên, hay gọi sai tên lối xếp, thì một nửa.",
       "Nói được điều hiểu ra về toà thành hay nhà Hồ: xây nhanh, làm kinh đô ngắn, việc gì trước việc gì sau. “Dễ hiểu, rõ ràng” thì chưa."
      ]
     },
@@ -777,7 +777,7 @@
       "Hai câu này nói nhà vua chỉ ở toà thành một thời gian ngắn, còn người dân thì vẫn sống ở đó tới giờ. Người viết muốn nói: ngai vàng qua đi rất nhanh, chính những người bình thường mới là người gắn bó lâu bền với mảnh đất. Hai con số “bảy năm” và “hơn sáu trăm năm” đặt cạnh nhau cho thấy bên nào bền hơn."
      ],
      "cham": [
-      "Ý chính: quyền thế thì ngắn, người dân thì bền; hay: người dân mới là chủ lâu dài của đất này. Nói được một ý, có một chữ trong ngoặc kép và nói chữ ấy cho thấy gì là đạt. Chỉ nói “vua ở ít, dân ở lâu” là mới nhắc lại câu hỏi: chưa có điểm."
+      "Ý chính: quyền thế thì ngắn, người dân thì bền; hay: người dân mới là chủ lâu dài của đất này. Nói được một ý, nhắc tới một chữ, một hình ảnh trong câu và nói nó cho thấy gì là đạt, quên ngoặc kép cũng không trừ. Chỉ nói “vua ở ít, dân ở lâu” là mới nhắc lại câu hỏi: chưa có điểm."
      ]
     },
     {

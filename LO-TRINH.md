@@ -13,7 +13,7 @@ Cập nhật 01/01/2027. Thứ tự các mạch đã được chủ dự án đ�
 | Toán 9 | Chín núi theo chương sách, ba bài kiểm tra (học kì 1, học kì 2, cuối năm), rồi luyện đề | Anh duyệt phương án 29/12/2026. **Núi 1 xong**, đã đẩy lên 29/12/2026. **Núi 2, 3 và 7 xong**, đã đẩy lên 29/12/2026. **Núi 4, 5 và 6 xong**, đã đẩy lên 30/12/2026. **Núi 8, 9 và Kiểm tra học kì 1 xong**, đã đẩy lên 30/12/2026. **Kiểm tra học kì 2 và cuối năm xong**, đã đẩy lên 30/12/2026. Sau đó là luyện đề |
 | Văn | Trọng tâm lớp 6 đến 8, bốn núi (giọng Đoan Trang, xưng cô) | **Núi 1 xong**, đã đẩy lên 27/12/2026. **Núi 2 xong**, đã đẩy lên 27/12/2026. **Núi 3 xong**, đã đẩy lên 27/12/2026. **Núi riêng Đọc cùng sách** mới có 3 chặng, đã đẩy lên 27/12/2026. **Núi 4 xong**, đã đẩy lên 27/12/2026 |
 | Tiếng Anh | Trọng tâm lớp 6 đến 8, năm núi | **Núi 1 xong**, đã đẩy lên 28/12/2026. **Núi 2 xong**, đã đẩy lên 28/12/2026. **Núi 3 xong**, đã đẩy lên 29/12/2026. **Núi 4 xong**, đã đẩy lên 29/12/2026. **Núi 5 xong**, đã đẩy lên 29/12/2026. Vậy là đủ năm núi lớp 6 đến 8 |
-| Văn 9 | Bảy núi, ba bài kiểm tra, núi riêng Đọc cùng sách lớp 9, rồi luyện đề | Anh duyệt phương án 30/12/2026. Núi 1 xong, đã đẩy 31/12/2026. Núi 2, 3 và 4 xong, đã đẩy 31/12/2026. Núi 5, 6 và 7 xong, đã đẩy 01/01/2027 |
+| Văn 9 | Bảy núi, ba bài kiểm tra, núi riêng Đọc cùng sách lớp 9, rồi luyện đề | Anh duyệt phương án 30/12/2026. Núi 1 xong, đã đẩy 31/12/2026. Núi 2, 3 và 4 xong, đã đẩy 31/12/2026. Núi 5, 6 và 7 xong, đã đẩy 01/01/2027. Ba bài kiểm tra xong 01/01/2027, chưa đẩy |
 | Tiếng Anh 9 | Đi chi tiết hơn | Để sau, khi anh yêu cầu |
 
 ## Đã xong
@@ -740,7 +740,7 @@ Ba núi viết (1, 2, 5) lấy 6 điểm phần viết. Bốn núi theo sách (3
 - Buổi một chỉ có câu máy chấm, mọi câu viết nằm ở buổi hai. Mỗi bài kiểm tra ít nhất ba bộ đề, mỗi bộ một bài đọc riêng, có cả hai chiều: đoạn về bài đọc rồi bài nghị luận xã hội, hoặc đoạn nghị luận xã hội rồi bài phân tích tác phẩm.
 - Thi lại vẫn chỉ làm phần máy chấm; riêng cuối năm máy chỉ chấm 1 điểm nên nút chính là làm lại cả bài.
 - Dùng lại nguyên của Toán 9: ô trong tấm Chọn núi, Mở sớm, hai buổi hay một mạch, đồng hồ, tự nộp, chụp trang vở, làm dở, máy hết chỗ, giữ điểm cao, khung ở trang Phụ huynh, chấm từng câu có nhớ phần chấm dở.
-- App phải thêm: "bộ đề" gồm một bài đọc kèm câu máy chấm, câu viết, đoạn, bài văn (nay `raDe` bỏ mọi câu có `doc`, tự luận bốc riêng từng bài, buổi hai bốc lại từ đầu; phải nhớ bộ đề giữa hai buổi). Bài đọc nằm bên trái cả lúc làm câu máy chấm lẫn lúc viết vở. Màn bố mẹ chấm có bài đọc, bài mẫu đủ điểm, bài mẫu một nửa, chữ sai thành câu ôn (`gopTuLuan` đang đặt `toan: true`, `cham-kt.js` đang gửi `chu: 1, sai: []`). Lời theo môn ở `tam-kt.js`, `hoc-lieu.js` (thước, compa, "Cả bốn phần"). Máy soát khung đề Văn: không đòi chặng nào cũng có câu, không đòi tên "Bài 1", không soi bài mẫu như bài giải Toán. Xem lại mức tối đa 6 trang vở.
+- Các việc app phải thêm đã xong 01/01/2027. Cách soạn một bài: SOAN-BAI.md mục 8.
 
 **Thứ tự làm**
 
@@ -749,7 +749,7 @@ Ba núi viết (1, 2, 5) lấy 6 điểm phần viết. Bốn núi theo sách (3
 | 1 | Núi 1, một phiên | Nền của mọi phần viết, đặt thang điểm và lối chấm cho các núi sau | Thang điểm 1 và 2 điểm, mục 0,25 không có Một nửa, dòng "Riêng đề này", bài mẫu một nửa, ô ghi số chữ, màn chấm nhớ phần chấm dở | Xong, đã đẩy 31/12/2026 |
 | 2 | Núi 2, 3, 4 cùng lúc | Gần như không dính nhau | Núi 3: truyện dài chia nhiều phần đọc | Xong, đã đẩy 31/12/2026 |
 | 3 | Núi 5, 6, 7 cùng lúc | Núi 5 cần thơ xưa của núi 3, cách trích dẫn của núi 4 | Núi 6: bài thơ em tự làm, không chấm điểm | Xong, đã đẩy 01/01/2027 |
-| 4 | Ba bài kiểm tra, một phiên | Cần đủ bảy núi | Các việc ở trên | Chưa |
+| 4 | Ba bài kiểm tra, một phiên | Cần đủ bảy núi | Các việc ở trên | Xong 01/01/2027, chưa đẩy |
 | 5 | Đọc cùng sách lớp 9, 8 chặng | Không núi nào chờ, chen vào lúc nào cũng được | Không | Chưa |
 | Sau đó | Ba chặng và bốn bài đang đợi; luyện đề vào 10 | Đợi bản chính thức của chương trình, đợi đề minh hoạ | | |
 
@@ -907,6 +907,26 @@ Bài thi `thi-tb`: 16 câu lấy từ tám chặng, 4 câu cuối về một bà
 
 Chuyện nhỏ đã dùng trong câu hỏi và bài mẫu (đừng lặp): điện thoại hết pin lúc tan học; tổ báo tường mùa lũ; chủ nhật đá bóng quên bài; thư viện chép tên sách; bến tàu chỗ làm của bố; bà Sáu quán nước đầu bến; chú Bảy giữ ngọn đèn biển; bác bảo vệ nhặt rác, dập tàn lửa trong rừng; chú cứu hộ, cô làm vườn được phỏng vấn; bà bán nước ở bến xe; cái cân của bà Tám; đường Trần Quốc Toản.
 
+### Ba bài kiểm tra (mã `kt-van-hk1`, `kt-van-hk2`, `kt-van-nam`)
+
+Mỗi bài ba bộ đề, mỗi câu máy chấm có một câu thay. Hai bài học kì 18 câu, bài cuối năm 6 câu, chưa kể câu thay.
+
+| Bài | Bài đọc | Đoạn văn 200 chữ | Bài văn 400 chữ |
+|---|---|---|---|
+| Học kì 1, bộ 1 | Lục Vân Tiên gặp nạn (Nguyễn Đình Chiểu) | vì sao nên tập nói trước đám đông | phân tích đoạn trích |
+| Học kì 1, bộ 2 | Trở về (trích, Thạch Lam) | tình cảm của người mẹ | lãng phí thức ăn |
+| Học kì 1, bộ 3 | Thư gửi các học sinh, tháng 9 năm 1945 (Hồ Chí Minh) | sức thuyết phục của bức thư | lười vận động |
+| Học kì 2, bộ 1 | Mùa xuân chín (Hàn Mặc Tử) | tôn trọng nét riêng của người khác | phân tích bài thơ |
+| Học kì 2, bộ 2 | Chống nạn thất học (trích, Hồ Chí Minh) | tình cảm của Bác với người chưa biết chữ | giao hết bài tập cho AI |
+| Học kì 2, bộ 3 | Tết Trung thu (trích Việt Nam phong tục, Phan Kế Bính) | nét đẹp Trung thu xưa | rác ở sông hoặc bãi biển |
+| Cuối năm, bộ 1 | Chân quê (Nguyễn Bính) | tâm trạng người con trai | người lớn tuổi bỡ ngỡ với công nghệ |
+| Cuối năm, bộ 2 | Từ ngày mẹ chết (trích, Nam Cao) | vì sao không nên đua đòi mua sắm | phân tích đoạn trích |
+| Cuối năm, bộ 3 | Toà thành đá ở Vĩnh Lộc (viết riêng, Thành nhà Hồ) | cảm nhận về người thợ xây thành | trẻ em đuối nước |
+
+Mỗi bài qua hai vòng rà độc lập, người làm thử như học sinh, hai người chấm riêng ba mức bài yếu, vừa, khá.
+
+Chuyện đã dùng (đừng lặp): mang thêm một cây bút cho bạn mượn; run lúc đọc bản tin đầu giờ; Nam xin kê lại bàn cho đỡ chói; chú lái đò quay lại đón; bác về nhặt rau với bà; bà ngoại gõ cửa kính xe; nhà ăn có quầy lấy thêm, chậu xôi sau giỗ, ông tráng bát bằng nước canh; đừng cười bạn đọc sai tiếng Anh; hộp dây nhảy ở góc sân; hát lúc bóc lạc; Hà nói giọng Nghệ An, Nam vẽ đàn kiến trên áp phích; giảng cho Minh bằng trục số; Phúc chép lời giải của máy; ông Ba Bị dưới ao; kéo co bằng ống tưới cây; cậu Thành kéo lưới toàn rác, đổi rác lấy đá ướp cá; áo chống nắng vướng xích; chị đi học xa về uốn tóc; dạy ông dùng điện thoại; bố bạn Quân gãy chân; Vy mua bình nước, móc khoá thỏ bông; rang cơm cháy cho em Bi; cây gạo cụt ngọn cứu người trong năm lụt; xếp đá kè bờ ao; Bin ngã ao, chú Hải dạy bơi ở kênh.
+
 ### Bài đọc đã dùng ở Văn 9
 
 Bài kiểm tra và núi sau không ra lại những bài này.
@@ -921,16 +941,21 @@ Bài kiểm tra và núi sau không ra lại những bài này.
 - Viết riêng cho app, truyện: Chiếc đồng hồ chậm, Chiếc áo để quên, Đôi găng thủ môn, Đàn vịt nghe thơ, Canh nồi bánh, Cuốn vở trong ngăn bàn, Trang cuối, Tấm biển kẻ tay.
 - Viết riêng cho app, bài nghị luận: Cái lặng trong ao thu, Con cò không chỉ là con cò, Ba lần gặp cây khế, Mượn chữ, Cuốn sổ chép tay, Chiếc áo và cái nhìn, Một cái gật đầu, Chỗ đứng ở ngõ sau, Cái mũ treo ở tay lái, Bác lao công ở tầng ba, Một giờ tắt đèn, Đừng vội cất tấm bản đồ, Đèn vàng, Cái cân cuối chợ, Tên con đường trước cửa nhà.
 - Viết riêng cho app, bài thông tin: Toà nhà sau cánh cổng sắt (Dinh Độc Lập), Bãi đá như chồng đĩa (Gành Đá Đĩa), Hồ ba nhánh giữa núi đá (Ba Bể), Cây cầu biết che mưa (cầu ngói Thanh Toàn), Hai dòng sông chữ, Sạp báo cuối phố, Hai tờ quảng cáo, một cuốn sách, Chín chiếc đỉnh kể chuyện non sông (Cửu đỉnh), Ngọn đèn trên đảo đá (hải đăng Kê Gà), Cái hang trong trí nhớ (Sơn Đoòng). Nơi đã ra đề thuyết minh: cột cờ Lũng Cú, Chùa Cầu, địa đạo Củ Chi.
-- **Để dành cho ba bài kiểm tra của đợt 4**, chưa núi nào đụng tới, kể cả trích trong lời giảng:
-  - Thơ: Chị em Thuý Kiều (Nguyễn Du); Lục Vân Tiên gặp nạn (Nguyễn Đình Chiểu); Mùa xuân chín (Hàn Mặc Tử); Chân quê, Thư gửi thầy mẹ (Nguyễn Bính); Viếng bạn (Hoàng Lộc); Nhớ (Hồng Nguyên).
-  - Truyện: Trở về, Người bạn trẻ (Thạch Lam); Mua nhà, Từ ngày mẹ chết (Nam Cao); Tắt đèn (Ngô Tất Tố); truyện của Trần Đăng; truyện khác của Truyền kì mạn lục.
-  - Nghị luận: Thư gửi các học sinh tháng 9 năm 1945, Chống nạn thất học (Hồ Chí Minh); Theo giòng, đoạn bàn về đọc sách, viết văn (Thạch Lam).
-  - Thông tin: Tết Trung thu trong Việt Nam phong tục (Phan Kế Bính); bài tự viết về Thành nhà Hồ; bài tự viết về cây tre hay con trâu trong đời sống người Việt.
+- Của tác giả và bài viết riêng trong ba bài kiểm tra: xem bảng ở trên.
+- **Còn để dành**, chưa núi nào đụng tới, dùng cho luyện đề hay bộ đề thêm:
+  - Thơ: Chị em Thuý Kiều (Nguyễn Du); Thư gửi thầy mẹ (Nguyễn Bính); Viếng bạn (Hoàng Lộc); Nhớ (Hồng Nguyên).
+  - Truyện: Người bạn trẻ (Thạch Lam); Mua nhà (Nam Cao); Tắt đèn (Ngô Tất Tố); truyện của Trần Đăng; truyện khác của Truyền kì mạn lục.
+  - Nghị luận: Theo giòng, đoạn bàn về đọc sách, viết văn (Thạch Lam).
+  - Thông tin: bài tự viết về cây tre hay con trâu trong đời sống người Việt.
 - Còn nguyên, dùng lúc nào cũng được: truyện của Vũ Trọng Phụng, Nguyễn Thi; thơ Thâm Tâm, Thôi Hữu, Lê Anh Xuân.
-- Đề nghị luận xã hội để dành cho bài kiểm tra, chưa núi nào dùng: lãng phí thức ăn; người lớn tuổi bỡ ngỡ với công nghệ; phó mặc bài tập cho máy trả lời sẵn; lười vận động; tiếng ồn khu dân cư; rác ở sông, bãi biển; trẻ em đuối nước; ngại nói trước đám đông; đua đòi mua sắm; chưa thấu hiểu nỗi vất vả của cha mẹ; thiếu tôn trọng nét riêng của người khác; thiếu ngủ.
+- Đề nghị luận xã hội còn để dành, chưa chỗ nào dùng: tiếng ồn khu dân cư; chưa thấu hiểu nỗi vất vả của cha mẹ; thiếu ngủ.
 
 ## Việc còn treo
 
+- **Giờ làm ba bài kiểm tra Văn 9, chờ anh quyết** (người làm thử ước, chưa có em học sinh nào làm): buổi trên máy thừa giờ, buổi viết sát giờ. Học kì 1, học kì 2: trên máy chỉ hết 10 đến 20 phút trong 25, viết trung bình 65 đến 70 phút trong 65, em viết chậm 76 đến 80. Cuối năm: trên máy hết 6 đến 10 phút trong 15, viết trung bình 98 đến 100 phút trong 105, em viết chậm 110 đến 125. Đề nghị chia lại 20 và 70, cuối năm 10 và 110, tổng giờ giữ nguyên. Sửa ở `buoi` trong ba file đề và chỗ ghi giờ trong sổ này. Vở hết 3 đến 5 trang, cuối năm 4 đến 6.
+- Câu trả lời 5 đến 7 dòng trong ba bài ấy hơi chật: người làm thử viết tự nhiên ra 9, 10 dòng. Thang không trừ điểm viết dài.
+- Thang của ba bài kiểm tra Văn 9 nới hơn thang ở các núi hai chỗ, sau khi chấm thử thấy điểm ra vô lí: câu "em hiểu … thế nào" quên ngoặc kép thì không trừ (tb8 còn trừ một nửa); hai giải pháp rõ ai làm, làm thế nào thì chỉ cần một cái nói được kết quả (xh6 đến xh8 đòi cả hai). Nên chép sang các núi cho chấm đều tay.
+- Ba bài kiểm tra Văn 9: chưa có thầy cô dạy Văn đọc, chưa thử trên iPad thật, bài chấm thử do máy viết. Văn bản của tác giả dò với ít nhất hai bản trên mạng, chưa so sách in; bản Chân quê khác nhau giữa các nguồn, app dùng bản quen thuộc; chữ "nhảy vô" trong Tết Trung thu chưa rõ là trò chơi gì.
 - Số nhịp ghi trong sổ này đếm từ nhịp ngay sau lời chào. Lời chào đầu bài thêm sau cùng cho cả 577 bài giảng (31/12/2026), nên trên app nhịp nào cũng đứng sau thêm một chỗ.
 - Nhờ anh nghe thử vài lời chào đầu bài, chỗ máy dễ đọc vấp: "sin, cô sin, tang, cô tang" (lg1), "Vi ét, nhẩm nghiệm" (pb5), "bảy, bảy, sáu, tám tiếng" (vx5 ý b), sáu chữ tiếng Anh đọc liền (ca7 ý b), "[A], [an], [the] hay để trống?" (nv8 ý a), "Của ai?" (nv2 ý a).
 - Nhờ anh nghe thử ở Núi 2 Văn 9: "số một một một, không mất tiền" (xh7 ý b nhịp 9), "nhóm chat của lớp Hà có chín mươi chín tin" (xh7 ý a nhịp 1), tên khung có ngắt rõ từng chữ không: "Gọi, Đề, Ý" (xh2 ý a nhịp 3), "Nói lại, Nhận, Nhưng" (xh4 ý b nhịp 3), "Chốt, Rộng, Làm" (xh5 ý b nhịp 7); "Rầm! Cả hàng nằm rạp" (xh3 ý c nhịp 1).

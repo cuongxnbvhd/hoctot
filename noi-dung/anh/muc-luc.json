@@ -111,5 +111,7 @@
     { "id": "dc1", "lop": 9, "ten": "Danh từ", "file": "lop-9/dc1.json" },
     { "id": "dc2", "lop": 9, "ten": "Tính từ", "file": "lop-9/dc2.json" },
     { "id": "dc3", "lop": 9, "ten": "Viết lại câu, lượt một", "file": "lop-9/dc3.json" },
-    { "id": "dc4", "lop": 9, "ten": "Viết lại câu, lượt hai", "file": "lop-9/dc4.json" }
+    { "id": "dc4", "lop": 9, "ten": "Viết lại câu, lượt hai", "file": "lop-9/dc4.json" },
+    { "id": "dc5", "lop": 9, "ten": "Khuôn câu sách ít nhắc", "file": "lop-9/dc5.json" },
+    { "id": "dc6", "lop": 9, "ten": "Trạng từ, động từ, chữ trái nghĩa", "file": "lop-9/dc6.json" }
   ] } ] }

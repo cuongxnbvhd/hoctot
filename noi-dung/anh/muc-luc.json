@@ -59,5 +59,6 @@
   { "id": "noi-em-song", "ten": "Nơi em sống", "dich": "Đỉnh Khu em sống lớp 9", "ki": 1,
   "chang": [
     { "id": "ns1", "lop": 9, "ten": "Những người giúp ta", "file": "lop-9/ns1.json" },
-    { "id": "ns2", "lop": 9, "ten": "Làng nghề, đặc sản", "file": "lop-9/ns2.json" }
+    { "id": "ns2", "lop": 9, "ten": "Làng nghề, đặc sản", "file": "lop-9/ns2.json" },
+    { "id": "ns3", "lop": 9, "ten": "Đọc, nghe, viết: nơi em sống", "file": "lop-9/ns3.json" }
   ] } ] }

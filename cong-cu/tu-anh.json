@@ -115,7 +115,8 @@
     "kn9": { "rewrite": "ˌriːˈraɪt", "complete": "kəmˈpliːt", "tick": "tɪk", "brackets": "ˈbrækɪts", "pronounced": "prəˈnaʊnst", "differently": "ˈdɪfrəntli",
       "stress": "stres", "person": "ˈpɜːsn", "place": "pleɪs", "order": "ˈɔːdə" },
     "ns1": { "wonder": "ˈwʌndə", "wondering": "ˈwʌndərɪŋ", "decide": "dɪˈsaɪd" },
-    "ns2": { "passed": "pɑːst", "handed": "ˈhændɪd", "around": "əˈraʊnd", "care": "keə", "cut": "kʌt", "cutting": "ˈkʌtɪŋ", "cuts": "kʌts" }
+    "ns2": { "passed": "pɑːst", "handed": "ˈhændɪd", "around": "əˈraʊnd", "care": "keə", "cut": "kʌt", "cutting": "ˈkʌtɪŋ", "cuts": "kʌts" },
+    "ns3": { "preservation": "ˌprezəˈveɪʃn", "preserved": "prɪˈzɜːvd", "mind": "maɪnd", "feed": "fiːd", "feeding": "ˈfiːdɪŋ", "carry": "ˈkæri", "carrying": "ˈkæriɪŋ", "neighbour": "ˈneɪbə", "lucky": "ˈlʌki", "friendly": "ˈfrendli", "patient": "ˈpeɪʃnt", "funny": "ˈfʌni", "guard": "ɡɑːd", "repair": "rɪˈpeə" }
   },
   "khac": {
     "pot": "pɒt", "drop": "drɒp", "railway": "ˈreɪlweɪ", "station": "ˈsteɪʃn", "gallery": "ˈɡæləri", "space": "speɪs", "ready": "ˈredi", "runner": "ˈrʌnə", "swimmer": "ˈswɪmə", "grass": "ɡrɑːs", "thin": "θɪn", "pagoda": "pəˈɡəʊdə", "uk": "ˌjuːˈkeɪ", "usa": "ˌjuːesˈeɪ", "lion": "ˈlaɪən", "bamboo": "ˌbæmˈbuː", "pole": "pəʊl", "paddy": "ˈpædi", "basketball": "ˈbɑːskɪtbɔːl", "test": "test", "musical": "ˈmjuːzɪkl", "instrument": "ˈɪnstrəmənt", "television": "ˈtelɪvɪʒn", "spot": "spɒt", "top": "tɒp", "tag": "tæɡ", "pull": "pʊl", "pool": "puːl",     "rainy": "ˈreɪni", "fruit": "fruːt", "gold": "ɡəʊld", "coat": "kəʊt", "grow": "ɡrəʊ", "ethnic": "ˈeθnɪk", "group": "ɡruːp",
@@ -153,7 +154,9 @@
     "neighbours": "ˈneɪbəz", "storm": "stɔːm", "upstairs": "ˌʌpˈsteəz", "noodle": "ˈnuːdl", "cutting": "ˈkʌtɪŋ", "cuts": "kʌts", "paint": "peɪnt",
     "town": "taʊn", "sugar": "ˈʃʊɡə", "hotel": "həʊˈtel", "job": "dʒɒb", "halves": "hɑːvz", "bank": "bæŋk",
     "garbage": "ˈɡɑːbɪdʒ", "delivery": "dɪˈlɪvəri", "police": "pəˈliːs", "officer": "ˈɒfɪsə", "head": "hed", "machine": "məˈʃiːn",
-    "attraction": "əˈtrækʃn", "heart": "hɑːt", "everything": "ˈevriθɪŋ", "over": "ˈəʊvə", "cut": "kʌt"
+    "attraction": "əˈtrækʃn", "heart": "hɑːt", "everything": "ˈevriθɪŋ", "over": "ˈəʊvə", "cut": "kʌt",
+    "hill": "hɪl", "another": "əˈnʌðə", "fresh": "freʃ", "fire": "ˈfaɪə", "dong": "dɒŋ", "security": "sɪˈkjʊərəti", "smile": "smaɪl", "smiles": "smaɪlz", "alone": "əˈləʊn",
+    "thousand": "ˈθaʊznd"
   },
   "ten": {
       "Nam": "nɑːm", "Minh": "mɪn", "Hà": "hɑː", "Ha": "hɑː", "Lan": "lɑːn", "Mai": "maɪ", "Noi": "nɔɪ", "Viet": "vjet", "Tom": "tɒm", "Anna": "ˈænə",

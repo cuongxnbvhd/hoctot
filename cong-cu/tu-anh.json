@@ -118,7 +118,11 @@
     "ns2": { "passed": "pɑːst", "handed": "ˈhændɪd", "around": "əˈraʊnd", "care": "keə", "cut": "kʌt", "cutting": "ˈkʌtɪŋ", "cuts": "kʌts" },
     "ns3": { "preservation": "ˌprezəˈveɪʃn", "preserved": "prɪˈzɜːvd", "mind": "maɪnd", "feed": "fiːd", "feeding": "ˈfiːdɪŋ", "carry": "ˈkæri", "carrying": "ˈkæriɪŋ", "neighbour": "ˈneɪbə", "lucky": "ˈlʌki", "friendly": "ˈfrendli", "patient": "ˈpeɪʃnt", "funny": "ˈfʌni", "guard": "ɡɑːd", "repair": "rɪˈpeə" },
     "ns4": { "road": "rəʊd", "roads": "rəʊdz", "crowded": "ˈkraʊdɪd" },
-    "ns5": { "practise": "ˈpræktɪs", "practises": "ˈpræktɪsɪz" }
+    "ns5": { "practise": "ˈpræktɪs", "practises": "ˈpræktɪsɪz", "plan": "plæn", "life": "laɪf" },
+    "ns6": { "pollute": "pəˈluːt", "polluted": "pəˈluːtɪd", "pollution": "pəˈluːʃn", "conclusion": "kənˈkluːʒn", "reason": "ˈriːzn", "reasons": "ˈriːznz", "air": "eə", "really": "ˈrɪəli", "tried": "traɪd" },
+    "ns7": { "health": "helθ", "healthy": "ˈhelθi", "ticket": "ˈtɪkɪt", "pool": "puːl", "medicine": "ˈmedsn", "enough": "ɪˈnʌf", "rule": "ruːl", "advice": "ədˈvaɪs", "honest": "ˈɒnɪst", "hurt": "hɜːt" },
+    "ns8": { "raincoat": "ˈreɪnkəʊt", "dry": "draɪ", "wet": "wet", "hurry": "ˈhʌri", "miss": "mɪs", "missed": "mɪst", "receipt": "rɪˈsiːt", "change": "tʃeɪndʒ", "try": "traɪ", "fail": "feɪl", "unless": "ənˈles", "pray": "preɪ", "away": "əˈweɪ", "later": "ˈleɪtə" },
+    "ns9": { "anxious": "ˈæŋkʃəs", "anxiously": "ˈæŋkʃəsli", "firstly": "ˈfɜːstli", "addition": "əˈdɪʃn", "finally": "ˈfaɪnəli", "lemon": "ˈlemən", "lemons": "ˈlemənz", "melon": "ˈmelən", "melons": "ˈmelənz", "pardon": "ˈpɑːdn", "beg": "beɡ", "station": "ˈsteɪʃn", "way": "weɪ", "list": "lɪst", "balance": "ˈbæləns", "communication": "kəˌmjuːnɪˈkeɪʃn" }
   },
   "khac": {
     "pot": "pɒt", "drop": "drɒp", "railway": "ˈreɪlweɪ", "station": "ˈsteɪʃn", "gallery": "ˈɡæləri", "space": "speɪs", "ready": "ˈredi", "runner": "ˈrʌnə", "swimmer": "ˈswɪmə", "grass": "ɡrɑːs", "thin": "θɪn", "pagoda": "pəˈɡəʊdə", "uk": "ˌjuːˈkeɪ", "usa": "ˌjuːesˈeɪ", "lion": "ˈlaɪən", "bamboo": "ˌbæmˈbuː", "pole": "pəʊl", "paddy": "ˈpædi", "basketball": "ˈbɑːskɪtbɔːl", "test": "test", "musical": "ˈmjuːzɪkl", "instrument": "ˈɪnstrəmənt", "television": "ˈtelɪvɪʒn", "spot": "spɒt", "top": "tɒp", "tag": "tæɡ", "pull": "pʊl", "pool": "puːl",     "rainy": "ˈreɪni", "fruit": "fruːt", "gold": "ɡəʊld", "coat": "kəʊt", "grow": "ɡrəʊ", "ethnic": "ˈeθnɪk", "group": "ɡruːp",
@@ -160,7 +164,14 @@
     "hill": "hɪl", "another": "əˈnʌðə", "fresh": "freʃ", "fire": "ˈfaɪə", "dong": "dɒŋ", "security": "sɪˈkjʊərəti", "smile": "smaɪl", "smiles": "smaɪlz", "alone": "əˈləʊn",
     "thousand": "ˈθaʊznd",
     "rush": "rʌʃ", "construction": "kənˈstrʌkʃn", "site": "saɪt", "concrete": "ˈkɒŋkriːt", "jungle": "ˈdʒʌŋɡl",
-    "public": "ˈpʌblɪk", "amenities": "əˈmiːnətiz", "air": "eə", "runny": "ˈrʌni", "project": "ˈprɒdʒekt", "flu": "fluː", "plan": "plæn", "classmates": "ˈklɑːsmeɪts", "classmate": "ˈklɑːsmeɪt"
+    "public": "ˈpʌblɪk", "amenities": "əˈmiːnətiz", "air": "eə", "runny": "ˈrʌni", "project": "ˈprɒdʒekt", "flu": "fluː", "plan": "plæn", "classmates": "ˈklɑːsmeɪts", "classmate": "ˈklɑːsmeɪt",
+    "just": "dʒʌst", "chi": "tʃiː", "office": "ˈɒfɪs", "flat": "flæt", "bins": "bɪnz", "bin": "bɪn", "taxi": "ˈtæksi",
+    "badly": "ˈbædli", "clearly": "ˈklɪəli", "entry": "ˈentri", "motorbike": "ˈməʊtəbaɪk", "helmet": "ˈhelmɪt", "vegetables": "ˈvedʒtəblz", "chips": "tʃɪps", "library": "ˈlaɪbrəri", "possible": "ˈpɒsəbl",
+    "balanced": "ˈbælənst", "linh": "lɪn",
+    "pie": "paɪ", "page": "peɪdʒ", "burn": "bɜːn", "shout": "ʃaʊt", "wake": "weɪk", "sweets": "swiːts", "study": "ˈstʌdi",
+    "due": "djuː", "date": "deɪt",
+    "felt": "felt", "communication": "kəˌmjuːnɪˈkeɪʃn", "mary": "ˈmeəri", "nick": "nɪk", "tim": "tɪm", "terrible": "ˈterəbl", "body": "ˈbɒdi",
+    "calendar": "ˈkælɪndə", "anything": "ˈeniθɪŋ"
   },
   "ten": {
       "Nam": "nɑːm", "Minh": "mɪn", "Hà": "hɑː", "Ha": "hɑː", "Lan": "lɑːn", "Mai": "maɪ", "Noi": "nɔɪ", "Viet": "vjet", "Tom": "tɒm", "Anna": "ˈænə",

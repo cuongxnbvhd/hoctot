@@ -119,6 +119,7 @@
     "dk4": { "tour": "tʊə", "tours": "tʊəz", "guide": "ɡaɪd", "guides": "ɡaɪdz", "guided": "ˈɡaɪdɪd", "trip": "trɪp", "trips": "trɪps", "suitcase": "ˈsuːtkeɪs", "suitcases": "ˈsuːtkeɪsɪz", "pocket": "ˈpɒkɪt", "pockets": "ˈpɒkɪts", "sells": "selz", "map": "mæp", "maps": "mæps", "fantastic": "fænˈtæstɪk", "traffic": "ˈtræfɪk", "delicious": "dɪˈlɪʃəs", "serious": "ˈsɪəriəs", "artistic": "ɑːˈtɪstɪk", "French": "frentʃ", "package": "ˈpækɪdʒ", "self": "self", "agency": "ˈeɪdʒənsi", "entrance": "ˈentrəns", "holidaymakers": "ˈhɒlədeɪˌmeɪkəz" },
     "dk5": { "beach": "biːtʃ", "beaches": "ˈbiːtʃɪz", "hotel": "həʊˈtel", "town": "taʊn", "café": "ˈkæfeɪ", "cafés": "ˈkæfeɪz", "public": "ˈpʌblɪk", "curious": "ˈkjʊəriəs", "lost": "lɒst", "cheap": "tʃiːp", "cheaper": "ˈtʃiːpə", "cheapest": "ˈtʃiːpɪst", "key": "kiː", "season": "ˈsiːzn", "buildings": "ˈbɪldɪŋz", "building": "ˈbɪldɪŋ" },
     "dk6": { "attract": "əˈtrækt", "attractive": "əˈtræktɪv", "consideration": "kənˌsɪdəˈreɪʃn", "considerate": "kənˈsɪdərət", "necessary": "ˈnesəsəri", "flag": "flæɡ", "finally": "ˈfaɪnəli" },
+    "dk7": { "language": "ˈlæŋɡwɪdʒ", "languages": "ˈlæŋɡwɪdʒɪz", "ability": "əˈbɪləti", "activity": "ækˈtɪvəti", "nationality": "ˌnæʃəˈnæləti", "nation": "ˈneɪʃn", "immigrants": "ˈɪmɪɡrənts", "varieties": "vəˈraɪətiz" },
     "ns1": { "whom": "huːm", "wonder": "ˈwʌndə", "wondering": "ˈwʌndərɪŋ", "decide": "dɪˈsaɪd" },
     "ns2": { "sold": "səʊld", "passed": "pɑːst", "handed": "ˈhændɪd", "around": "əˈraʊnd", "care": "keə", "cut": "kʌt", "cutting": "ˈkʌtɪŋ", "cuts": "kʌts" },
     "ns3": { "preservation": "ˌprezəˈveɪʃn", "preserved": "prɪˈzɜːvd", "mind": "maɪnd", "feed": "fiːd", "feeding": "ˈfiːdɪŋ", "carry": "ˈkæri", "carrying": "ˈkæriɪŋ", "neighbour": "ˈneɪbə", "lucky": "ˈlʌki", "friendly": "ˈfrendli", "patient": "ˈpeɪʃnt", "funny": "ˈfʌni", "guard": "ɡɑːd", "repair": "rɪˈpeə" },
@@ -130,6 +131,8 @@
     "ns9": { "anxious": "ˈæŋkʃəs", "anxiously": "ˈæŋkʃəsli", "firstly": "ˈfɜːstli", "addition": "əˈdɪʃn", "finally": "ˈfaɪnəli", "lemon": "ˈlemən", "lemons": "ˈlemənz", "melon": "ˈmelən", "melons": "ˈmelənz", "pardon": "ˈpɑːdn", "beg": "beɡ", "station": "ˈsteɪʃn", "way": "weɪ", "list": "lɪst", "balance": "ˈbæləns", "communication": "kəˌmjuːnɪˈkeɪʃn" }
   },
   "khac": {
+    "exchange": "ɪksˈtʃeɪndʒ", "official": "əˈfɪʃl", "sound": "saʊnd", "suitcase": "ˈsuːtkeɪs",
+    "pronunciation": "prəˌnʌnsiˈeɪʃn", "sushi": "ˈsuːʃi",
     "yourself": "jɔːˈself",
     "cannot": "ˈkænɒt", "silk": "sɪlk", "whole": "həʊl", "cheese": "tʃiːz",
     "classic": "ˈklæsɪk",

@@ -84,7 +84,7 @@
     { "id": "c", "ten": "Chữ should biết tàng hình",
       "giang": [
         { "mo": true, "noi": "Người đứng trước là [she], mà động từ lại không đeo thẻ. Em có tin không? Bài Đề nghị, khuyên, phần ba: [suggest that].", "dang": "chao" },
-        { "noi": "Nhóm của Hà họp chuẩn bị ngày hội khoa học. Năm bạn nói cùng một lúc. Hà làm nhóm trưởng, ghi mỏi cả tay: ai nên làm việc gì.", "bang": "✍️ 👧\n🗣️🗣️🗣️🗣️🗣️" },
+        { "noi": "Nhóm của Hà họp chuẩn bị ngày hội khoa học. Năm bạn nói cùng một lúc. Hà làm nhóm trưởng, ghi mỏi cả tay: ai nên làm việc gì.", "bang": "✍️ 👧\n💬💬💬💬💬" },
         { "xoa": true, "noi": "Hà ghi cùng một ý mà viết hai kiểu. Em so hai câu xem khác nhau chỗ nào.", "nghe": ["Tom suggests that Lan **should bring** a camera.", "Tom suggests that Lan **bring** a camera."], "bang": "**camera** (máy ảnh)", "cho": 8, "dang": "nghi" },
         { "noi": "Câu dưới mất đi cái gì?", "doan": true, "chon": ["Mất thẻ s của bring", "Mất chữ should"], "dang": "nghi", "dap": ["Em nhìn câu trên xem: [bring] ở đó cũng có đeo thẻ đâu. Cái mất đi là chữ đứng ngay trước nó cơ.", "Mắt tinh lắm! Chữ [should] biến mất, mà nghĩa không đổi. Nó chỉ tàng hình thôi."] },
         { "xoa": true, "noi": "Muốn nói rõ ai nên làm thì mượn khuôn này: đề nghị, rằng, ai, nên, làm gì. Động từ cuối để nguyên.", "bang": "Tom suggests **that Lan should bring** it.\nsuggest + **that** + ai + **should** + để nguyên" },

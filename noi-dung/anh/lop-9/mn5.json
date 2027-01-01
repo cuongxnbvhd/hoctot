@@ -85,7 +85,7 @@
     { "id": "c", "ten": "Phích nào, ổ nấy",
       "giang": [
         { "mo": true, "noi": "Phích cắm ba chân, ổ điện hai lỗ: cắm kiểu gì? Bài Đề nghị, lượt hai, phần ba: động từ nào, đuôi nấy.", "dang": "chao" },
-        { "noi": "Cái quạt mới của bà có phích chân vuông, ổ nhà bà lại lỗ tròn. Ông định đẽo chân phích cho vừa. Cả nhà hét lên: đừng!", "bang": "🔌 ⬛ ≠ ⚫" },
+        { "noi": "Cái quạt mới của bà có phích chân vuông, ổ nhà bà lại lỗ tròn. Ông định đẽo chân phích cho vừa. Cả nhà hét lên: đừng!", "bang": "🔌 🟨 ≠ 🟡" },
         { "xoa": true, "noi": "Động từ cũng như ổ cắm: ổ nào chỉ nhận phích nấy. Em nhìn ba câu này, xem đuôi chữ nghe nhạc đổi ra sao.", "bang": "I want **to listen**.\nI enjoy **listening**.\nI suggest that he **listen**.", "cho": 7, "dang": "nghi" },
         { "noi": "Ai quyết định cái đuôi?", "doan": true, "chon": ["Động từ đứng trước", "Người đứng đầu câu"], "dang": "nghi", "dap": ["Đúng ổ rồi! Hai câu đầu cùng là [I], mà đuôi vẫn khác nhau. Vậy là động từ đứng trước quyết định.", "Hai câu đầu cùng là [I] đấy, mà một bên có [to], một bên có [ing]. Em nhìn chữ ngay sau [I] xem."] },
         { "xoa": true, "noi": "Em xếp mấy chữ quen vào hai ổ. Bên trái nhận đuôi [ing]. Bên phải nhận mũi tên [to].", "cot": ["🔌 **ing**\nenjoy\nsuggest\nrecommend\ninterested in", "🔌 **to**\nwant\nwould like\nadvise **ai**"] },

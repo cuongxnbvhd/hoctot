@@ -1,6 +1,6 @@
 {
 "giong": "Ngọc Huyền",
-"nhip": 0.669,
+"nhip": 0.674,
 "loi": {
 "Muốn kể thì phải có chữ đã. Ba chữ đầu tiên này, chữ nào hợp với bạn em? Em nghe rồi nhẩm theo nhé.": {
 "f": "anh/274d8caee6.mp3",
@@ -33105,6 +33105,214 @@
 3.36
 ]
 ]
+},
+"Em chọn giữ câu nào?": {
+"f": "anh/c444981b6e.mp3",
+"d": 1.1,
+"m": []
+},
+"Câu ấy không sai, nhưng hồi bé của ai dán vào cũng vừa. Câu kia có đôi chân trần với tàu lá chuối cơ mà.": {
+"f": "anh/e65c561028.mp3",
+"d": 6.04,
+"m": [
+[
+13,
+3.8
+]
+]
+},
+"Cô thấy luôn một cậu bé chân đất, ôm sách gói lá chuối. Cứ có vật thật là người đọc nhìn thấy.": {
+"f": "anh/c556a8d23f.mp3",
+"d": 5.5,
+"m": [
+[
+13,
+3.73
+]
+]
+},
+"Một trăm chữ là năm ý, mỗi ý hai câu. Ai kể, đi học ra sao, lớp học thế nào, một chuyện nhớ mãi, rồi em thấy gì.": {
+"f": "anh/7da26b96f6.mp3",
+"d": 7.82,
+"m": [
+[
+10,
+2.91
+]
+]
+},
+"Câu mở nói ngay là chuyện của ai. Mượn khuôn này là chắc chắn đúng.": {
+"f": "anh/acd2dca81d.mp3",
+"d": 3.63,
+"m": [
+[
+8,
+2.24
+]
+]
+},
+"Chuyện ngày xưa thì động từ mặc áo cũ, sót một chữ là lộ ngay. Còn câu mở, câu kết nói chuyện bây giờ: [tells], [wish], [feel] thì để nguyên.": {
+"f": "anh/69d6e9d79c.mp3",
+"d": 8.72,
+"m": [
+[
+15,
+4.03
+]
+]
+},
+"Tả lớp học thì nói có gì, không có gì. Một thứ thì [was], nhiều thứ thì [were].": {
+"f": "anh/cbd7c0b20e.mp3",
+"d": 5.21,
+"m": [
+[
+10,
+2.99
+]
+]
+},
+"Ý thứ tư đáng viết nhất. Mượn sợi dây và cái kéo: đang làm gì, thì có chuyện gì.": {
+"f": "anh/da54b1440c.mp3",
+"d": 5.05,
+"m": [
+[
+6,
+1.77
+]
+]
+},
+"Nam còn phân vân cho phần một chuyện nhớ mãi. Em chọn giúp Nam câu nào?": {
+"f": "anh/c10b3ea4fa.mp3",
+"d": 4.01,
+"m": [
+[
+10,
+2.78
+]
+]
+},
+"Con bò ăn mất bài tập! Cô giáo hồi ấy chắc cũng khó mà tin. Chuyện thật thì phải thế.": {
+"f": "anh/8d3de2a467.mp3",
+"d": 5.0,
+"m": [
+[
+6,
+1.64
+],
+[
+15,
+3.94
+]
+]
+},
+"Giữ con bò lại là bài có linh hồn. Người đọc nhớ mãi con bò ấy.": {
+"f": "anh/a46a4ab14f.mp3",
+"d": 3.85,
+"m": [
+[
+9,
+2.34
+]
+]
+},
+"Thú vị ở chỗ nào thì câu này chưa kể. Câu nào có một chuyện xảy ra thật?": {
+"f": "anh/5ef830537b.mp3",
+"d": 4.2,
+"m": [
+[
+10,
+2.72
+]
+]
+},
+"Nhớ nhiều chuyện, mà là chuyện gì? Em tìm câu kể hẳn một chuyện ra xem.": {
+"f": "anh/0354b5e608.mp3",
+"d": 4.4,
+"m": [
+[
+7,
+2.56
+]
+]
+},
+"Kết bài, em có một món rất hợp: câu ước. Ước ngược với sự thật, động từ lùi một bước.": {
+"f": "anh/04238c0098.mp3",
+"d": 5.93,
+"m": [
+[
+10,
+3.49
+]
+]
+},
+"Ba chỗ bố mẹ hay gạch bút đỏ: sót áo cũ giữa bài, [was] với [were], và thêm áo cũ sau [didn't].": {
+"f": "anh/719235dfc5.mp3",
+"d": 6.16,
+"m": []
+},
+"Nam viết gần xong thì vướng một chỗ trống. Em soát giúp Nam.": {
+"f": "anh/c903439ea6.mp3",
+"d": 3.53,
+"m": [
+[
+9,
+2.57
+]
+]
+},
+"Khớp áo với [wrote] rồi. Chuyện xưa cùng một kiểu áo, đọc trôi hẳn.": {
+"f": "anh/2b767c7c9b.mp3",
+"d": 3.59,
+"m": [
+[
+5,
+1.64
+]
+]
+},
+"Chuyện hồi ấy thì động từ nào cũng áo cũ. Em soát kĩ thật.": {
+"f": "anh/986ba8bca0.mp3",
+"d": 3.7,
+"m": [
+[
+10,
+2.88
+]
+]
+},
+"Em nhìn động từ đầu câu: [wrote] đang mặc áo gì? Hai bạn phải mặc giống nhau.": {
+"f": "anh/fcdb71c6ee.mp3",
+"d": 4.73,
+"m": [
+[
+11,
+3.48
+]
+]
+},
+"Đeo thẻ là chuyện bây giờ, mà lại của một người. Em nhìn chữ [wrote] xem.": {
+"f": "anh/b63a67fe58.mp3",
+"d": 4.48,
+"m": [
+[
+11,
+3.31
+]
+]
+},
+"Nam đọc bài cho ông nghe. Mới tới chỗ con bò, lại nghe tiếng ngáy! Thôi, tối nay em hỏi ông bà, bố mẹ một chuyện rồi viết nhé.": {
+"f": "anh/2d927b8ada.mp3",
+"d": 7.85,
+"m": [
+[
+6,
+1.77
+],
+[
+15,
+4.69
+]
+]
 }
 },
 "mau": {
@@ -35310,6 +35518,8 @@
 "craft, class, heart": "anh/m5f041203f1.mp3",
 "speciality, pen, head": "anh/m49a4773bba.mp3",
 "The artisans here are famous for their pottery.": "anh/m4210c3f6dc.mp3",
+"traffic": "anh/m3eda841d6b.mp3",
+"badminton": "anh/m81f1f1e33f.mp3",
 "Nam looked at the cups.": "anh/m41168f8b4a.mp3",
 "Nam looked around the shop.": "anh/mca060576a7.mp3",
 "I want to find out more about this village.": "anh/m81d9acb0a0.mp3",
@@ -35482,6 +35692,9 @@
 "car, doctor": "anh/m9d27d49b14.mp3",
 "Who is the happy girl?": "anh/m04783c2429.mp3",
 "She runs for an hour every morning.": "anh/m07949950ff.mp3",
+"honest": "anh/m5bb47fa694.mp3",
+"hospital": "anh/mb62589c64e.mp3",
+"whose": "anh/meeba520005.mp3",
 "what": "anh/m0a660b1e4c.mp3",
 "white": "anh/m24a876b24c.mp3",
 "why": "anh/me26de6bfea.mp3",
@@ -35580,11 +35793,132 @@
 "A: You look tired, Tom. Are you ill?\nB: No. I eat well, and I run every morning.\nA: Do you drink tea at night?\nB: Never. But I have a lot of homework, so I go to bed at one.\nA: One? You don't need a doctor! If you want to feel better, you should go to bed before eleven.": "anh/mfd96e84c4f.mp3",
 "A: Excuse me. Can I walk to the night market from here?\nB: It's too far. And don't take the bus: it's the rush hour, so the roads are congested.\nA: What about a taxi?\nB: It's very pricey. The metro is near here, and it's never late.\nA: Great. I'll do that. Thank you!": "anh/m815b434688.mp3",
 "A: Let's visit the craft village on Saturday morning.\nB: OK! No, wait. I have a swimming lesson on Saturday. What about Sunday?\nA: Sunday is fine, but not in the afternoon. I must finish my assignment then.\nB: So let's go in the morning.\nA: Great!": "anh/m5a9296990c.mp3",
-"traffic": "anh/m3eda841d6b.mp3",
-"badminton": "anh/m81f1f1e33f.mp3",
-"weather": "anh/m7525d9af89.mp3",
-"honest": "anh/m5bb47fa694.mp3",
-"hospital": "anh/mb62589c64e.mp3",
-"whose": "anh/meeba520005.mp3"
+"communal house": "anh/mf0f4a85760.mp3",
+"monument": "anh/m8092ffa453.mp3",
+"complex": "anh/m41d1c24d54.mp3",
+"structure": "anh/mb4ac16f83e.mp3",
+"heritage": "anh/m005f6db1ae.mp3",
+"magnificent": "anh/m1211f657c2.mp3",
+"religious": "anh/me311663b4c.mp3",
+"occupied": "anh/m6b101db8a3.mp3",
+"anniversary": "anh/m675f9b549f.mp3",
+"recognise": "anh/m75e9cc6776.mp3",
+"walk": "anh/m96ebb32602.mp3",
+"talk": "anh/m059a2514c8.mp3",
+"wall": "anh/m3f67905d9e.mp3",
+"chalk": "anh/m60b4e6c2b0.mp3",
+"apple": "anh/mad3caa1590.mp3",
+"world": "anh/m99e47853c7.mp3",
+"old": "anh/mf3f4dfc40b.mp3",
+"barefoot": "anh/mf27a8bde34.mp3",
+"generation": "anh/m754b142db9.mp3",
+"ancestor": "anh/m0254899826.mp3",
+"face to face": "anh/mb14fc6147f.mp3",
+"basic": "anh/m2b19fec6fe.mp3",
+"takeaway": "anh/mc449153e97.mp3",
+"deep-rooted": "anh/m4a54a5915c.mp3",
+"observe": "anh/meef32048a7.mp3",
+"promote": "anh/m62af5a486b.mp3",
+"contribute": "anh/m8f2a3a9dd3.mp3",
+"could": "anh/m90d8d50818.mp3",
+"calm": "anh/mce0a243943.mp3",
+"The old men play chess at the communal house.": "anh/mcc810ec95c.mp3",
+"We took photos in front of the monument.": "anh/md7f9157b04.mp3",
+"There are five old houses in this complex.": "anh/m8af385f12f.mp3",
+"This structure is three hundred years old.": "anh/m06b224ea1d.mp3",
+"These old songs are part of our heritage.": "anh/m060db8229f.mp3",
+"From the river, the old city looks magnificent.": "anh/m159b2a93cb.mp3",
+"They sing religious songs every Sunday.": "anh/m4116420ebe.mp3",
+"The old house by the river is still occupied.": "anh/m7ad5df2ba7.mp3",
+"Tomorrow is my grandparents' anniversary.": "anh/me827f1aec0.mp3",
+"We want the world to recognise our heritage.": "anh/m6875c21f03.mp3",
+"long, light": "anh/m40142140c5.mp3",
+"school, cold, milk": "anh/m6e0fdb8020.mp3",
+"walk, talk": "anh/m1bbc8094e7.mp3",
+"monument, magnificent": "anh/m0481ef48dc.mp3",
+"home, time, room": "anh/m2c8d83144f.mp3",
+"The communal house was magnificent.": "anh/mc464539ec0.mp3",
+"People still live in this old complex.": "anh/m06ad286a3e.mp3",
+"My brother was cleaning the floor.": "anh/m8d4abcd605.mp3",
+"My parents were sleeping upstairs.": "anh/m6d5aab96c8.mp3",
+"We were making cakes all morning.": "anh/m23e4176a8d.mp3",
+"I was working for hours.": "anh/mc22e8f9ab4.mp3",
+"A: What were you doing at nine?\nB: I was cleaning the floor.": "anh/md35b9794c7.mp3",
+"A: Were you eating my cake?\nB: No, I wasn't!": "anh/mdad10d37d0.mp3",
+"My brother was watching a film at nine o'clock last night.": "anh/me4260f5bcb.mp3",
+"We were waiting for the bus at this time yesterday.": "anh/m4919763fe5.mp3",
+"Lan was writing a letter to her friend at eight.": "anh/m7f803caff3.mp3",
+"Lan started cooking dinner for her family at five and finished at seven.": "anh/m6cd05ef490.mp3",
+"We played football in the park from four to six yesterday.": "anh/m9de4c8c634.mp3",
+"Minh helped his uncle in the garden from eight to ten this morning.": "anh/mea67974045.mp3",
+"I was watching TV when you came home.": "anh/mdf52f5abbc.mp3",
+"While I was watching TV, you came home.": "anh/mcca9dbab31.mp3",
+"Hà was singing while Nam was playing the guitar.": "anh/mdb0257a7b5.mp3",
+"While I was feeding the cat, you came home.": "anh/m1ff49e830d.mp3",
+"Grandma was sleeping when you opened the door.": "anh/m8518346a67.mp3",
+"I was reading in bed when Tom called me.": "anh/mbd337d136b.mp3",
+"While we were playing football, it started to rain.": "anh/m9640b87ad8.mp3",
+"Mum was driving to work when she saw an elephant in the street!": "anh/mfff680eb28.mp3",
+"Lan was reading when her uncle called.": "anh/m0b1afcc13c.mp3",
+"While we were having a picnic, a dog ate our cake.": "anh/m167fa03cc5.mp3",
+"The children were sleeping when their father came home.": "anh/m5af98df58a.mp3",
+"Grandma walked to school barefoot.": "anh/m4eecd926cd.mp3",
+"My grandpa's generation didn't have phones.": "anh/mc797ca14c5.mp3",
+"Her ancestor was a good doctor.": "anh/m07514bc0d5.mp3",
+"Let's meet and talk face to face.": "anh/mcd4fa9f312.mp3",
+"Rice is a basic food in Vietnam.": "anh/mdada6158e2.mp3",
+"We're tired, so let's buy a takeaway tonight.": "anh/ma024c6aeb6.mp3",
+"Our love for this old song is deep-rooted.": "anh/m93a3d12360.mp3",
+"At Tet, we still observe many old customs.": "anh/mbf2c931d06.mp3",
+"This film will promote our city.": "anh/mec1c424c57.mp3",
+"Everyone can contribute an idea.": "anh/mcf9af67f02.mp3",
+"could, should, would": "anh/mf88c713f05.mp3",
+"tell, ten": "anh/m27b74d309c.mp3",
+"well, when": "anh/m0b87262bf9.mp3",
+"school, soon": "anh/m3ec5d4af5d.mp3",
+"My mum could walk ten kilometres barefoot.": "anh/m0296cc6689.mp3",
+"We still observe this custom at home.": "anh/md07ad4a254.mp3",
+"I wish I had a new bike.": "anh/me73dbbebac.mp3",
+"I can't swim. I wish I could swim.": "anh/m1e70ff3169.mp3",
+"I have to work. I wish I didn't have to work.": "anh/m7321b9f431.mp3",
+"Hà wishes she had a sister.": "anh/mb5c16116ac.mp3",
+"They wish they lived near the sea.": "anh/m457d6df674.mp3",
+"A: What do you wish for?\nB: I wish I could fly!": "anh/m8efa90bb95.mp3",
+"A: I wish I could fly, too.\nB: Then let's ask the machine!": "anh/m7eca59c767.mp3",
+"I wish I had a dog.": "anh/mb17609f751.mp3",
+"Nam wishes he could swim.": "anh/m995c6a9cd1.mp3",
+"I wish my grandma lived near us.": "anh/m750589e00a.mp3",
+"I don't live near my school.": "anh/med596bfefa.mp3",
+"Our classroom doesn't have big windows.": "anh/m247b63f3a4.mp3",
+"Grandpa has to get up early every day.": "anh/m35ba61d44a.mp3",
+"I wish it weren't cold.": "anh/m25f5e50e05.mp3",
+"I wish I could sleep.": "anh/m3e33c9478b.mp3",
+"A: What do you wish for, Nam?\nB: I wish I were taller!": "anh/m537c0dd03d.mp3",
+"A: And your sister?\nB: She wishes she didn't have homework.": "anh/m5cd0936360.mp3",
+"I can't drive.": "anh/mb474bebedd.mp3",
+"This bag is so big!": "anh/m98d34282fd.mp3",
+"We don't have a car.": "anh/m1db94bfda4.mp3",
+"I can't go to the beach with you.": "anh/m94911579ed.mp3",
+"Hà isn't good at maths.": "anh/mec864db7e9.mp3",
+"My parents are busy every weekend.": "anh/mfe9c3e7bba.mp3",
+"contribute, contribution": "anh/m9839b041b0.mp3",
+"Thank you very much for teaching us.": "anh/m67ece987c2.mp3",
+"Thanks a lot for the beautiful bowls.": "anh/m7f97248c6c.mp3",
+"A: Thank you very much for helping me.\nB: You're welcome.": "anh/m82bea50e93.mp3",
+"A: Thanks a lot for the photos!\nB: No problem.": "anh/m8cb902d445.mp3",
+"B: When I was young, I walked to school, and it took an hour. Now my children go by bus. It takes ten minutes.": "anh/m5e7da25f3f.mp3",
+"Thank you very much for helping me with my bags.": "anh/mcf6e99a8ff.mp3",
+"Would you like some cake?": "anh/m1630098759.mp3",
+"Thank you for coming to our school today.": "anh/m8501cf4e8c.mp3",
+"A: How did you go to school, Grandpa?\nB: I walked. It was five kilometres from my home, so I got up at five.\nA: Were you alone?\nB: No, I walked with my two sisters. We had no shoes, so we went barefoot.\nA: In winter, too?\nB: Yes, in winter, too!": "anh/m388d908754.mp3",
+"A: What did you play with when you were a boy, Grandpa?\nB: We had no toys, so we made them. I made kites with old paper.\nA: Did they fly well?\nB: Not always. One day, my best kite flew away, and I ran after it for an hour.\nA: Did you get it back?\nB: No, but a farmer gave me a banana!": "anh/m4d8896192c.mp3",
+"A: Did your family have a TV, Grandpa?\nB: No. There was only one TV in our village. It was in the communal house.\nA: So where did you watch films?\nB: There, every Saturday night. A hundred people sat on the floor.\nA: Could you see well?\nB: No! I always sat behind a very tall man.": "anh/m61bb78124b.mp3",
+"My first school was very small. It had only three classrooms and two teachers. There was a big old tree in front of the door. When it was too hot, we took our books and had our lessons under it. I liked those lessons best, but the birds were very noisy!": "anh/mc387c4ed93.mp3",
+"My uncle has a very old shop near the station. My grandfather opened it sixty years ago. At first, he sold bread and milk. Now my uncle sells only tea, but he has a hundred different kinds! People come to talk with him face to face, and they often stay for hours.": "anh/m831d099d51.mp3",
+"A: When is the festival in your street?\nB: It's usually in March, but this year it's in April.\nA: Why?\nB: It rains too much in March. Last year, all our cakes were wet!\nA: Can I come with you?\nB: Sure. Don't forget your umbrella.": "anh/ma2d2887218.mp3",
+"B: I'll tell you about Tet when I was ten. There were no takeaways then, and we had no money for the shops. My mother made all our cakes at home. She started two days before Tet. At night, I had to watch the fire, but I was always too tired!": "anh/m1a165d2679.mp3",
+"A: My grandma's generation always talked face to face. After dinner at seven, all the neighbours came out and sat in front of our house. They had tea and told funny stories. The children played in the street until nine. Now everybody stays at home with a phone. I wish we had evenings like that!": "anh/m357416a55c.mp3",
+"B: Welcome to our old communal house. It is two hundred years old, and everyone in the village loves it. Every March, people come here to remember their ancestors. Please take off your shoes at the door, but keep your hats with you. You can take photos in the garden, but not in the house.": "anh/m941a6c6ca6.mp3",
+"My grandpa often tells me about his school days.": "anh/md04a1b960a.mp3"
 }
 }

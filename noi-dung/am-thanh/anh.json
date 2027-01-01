@@ -1,6 +1,6 @@
 {
 "giong": "Ngọc Huyền",
-"nhip": 0.668,
+"nhip": 0.669,
 "loi": {
 "Muốn kể thì phải có chữ đã. Ba chữ đầu tiên này, chữ nào hợp với bạn em? Em nghe rồi nhẩm theo nhé.": {
 "f": "anh/274d8caee6.mp3",
@@ -32685,6 +32685,424 @@
 [
 5,
 1.69
+]
+]
+},
+"Khách hỏi món này có gì hay. Bà nhờ em viết thêm một dòng lên tường.": {
+"f": "anh/3fd7da74a6.mp3",
+"d": 3.77,
+"m": [
+[
+7,
+2.02
+]
+]
+},
+"Bà treo ngay lên, cạnh tên món. Phía sau có [dish] đang chờ được tả, em nhìn ra rồi.": {
+"f": "anh/d7ebc99644.mp3",
+"d": 5.56,
+"m": [
+[
+7,
+2.62
+]
+]
+},
+"Dòng chữ này ở trên tường đẹp lắm. Tả món ăn thì cần đuôi [al].": {
+"f": "anh/a8f5f6ba4e.mp3",
+"d": 3.66,
+"m": [
+[
+8,
+2.25
+]
+]
+},
+"Chữ này là tên gọi. Em nhìn chữ đứng ngay sau chỗ trống: cái gì đang chờ được tả?": {
+"f": "anh/2efc60b467.mp3",
+"d": 4.95,
+"m": [
+[
+5,
+1.69
+]
+]
+},
+"Thêm đuôi [s] thì vẫn là tên gọi, mà lại thành nhiều. Em nhìn chữ đứng sau chỗ trống xem.": {
+"f": "anh/c21388f440.mp3",
+"d": 5.47,
+"m": [
+[
+12,
+3.73
+]
+]
+},
+"Bài đọc hôm nay kể cả xưa lẫn nay. Mấy chữ chỉ thời gian là cột mốc, em gạch chân chúng trước đã.": {
+"f": "anh/acd073dafd.mp3",
+"d": 5.72,
+"m": [
+[
+9,
+2.4
+]
+]
+},
+"Đề hay hỏi thứ gì đổi, thứ gì còn nguyên. Cô làm mẫu: [still] và [the same] báo là còn nguyên, [now] hay báo là đã đổi.": {
+"f": "anh/7b63997a40.mp3",
+"d": 7.51,
+"m": [
+[
+10,
+3.13
+]
+]
+},
+"Tới em. Hồi mới mở, quán có bao nhiêu khách một ngày?": {
+"f": "anh/434e020e62.mp3",
+"d": 3.53,
+"m": [
+[
+2,
+1.08
+]
+]
+},
+"Em về đúng bên xưa mà tìm. [Forty years ago] là cột mốc, ngay sau nó là hai mươi khách.": {
+"f": "anh/b8b1794f21.mp3",
+"d": 5.27,
+"m": [
+[
+7,
+1.95
+]
+]
+},
+"Hai mươi khách thôi, mà giờ gấp mười! Em bám vào cột mốc là không lạc.": {
+"f": "anh/58ca4b1f1b.mp3",
+"d": 4.35,
+"m": [
+[
+8,
+2.82
+]
+]
+},
+"Con số này đứng cạnh [Today]. Câu hỏi hỏi hồi mới mở cơ mà. Em tìm lại nhé.": {
+"f": "anh/f77144b980.mp3",
+"d": 4.93,
+"m": [
+[
+6,
+2.0
+],
+[
+14,
+4.1
+]
+]
+},
+"Đây là số năm, không phải số khách. Em đọc tiếp nửa sau của câu ấy xem.": {
+"f": "anh/236c85a623.mp3",
+"d": 4.65,
+"m": [
+[
+8,
+2.84
+]
+]
+},
+"Khách ăn xong lại hỏi: mai bà bán món gì? Bà chỉ lên tường! Giờ em đọc cả câu chuyện của quán nhé.": {
+"f": "anh/e78d5cb3f1.mp3",
+"d": 6.18,
+"m": [
+[
+10,
+3.09
+],
+[
+14,
+4.53
+]
+]
+},
+"Có bạn cảm ơn bằng ba thứ tiếng mà người nghe vẫn ngơ ngác. Bài Đọc, nghe, viết: ngày xưa, phần hai: nghe, và cảm ơn cho đủ câu.": {
+"f": "anh/652e374263.mp3",
+"d": 8.89,
+"m": [
+[
+14,
+4.03
+]
+]
+},
+"Bác thợ gốm dạy cả lớp nặn bát. Nam chạy theo cảm ơn bằng tiếng Việt, tiếng Anh, cả tiếng Nhật. Bác gãi đầu: ừ, mà cháu cảm ơn bác chuyện gì?": {
+"f": "anh/e031c005eb.mp3",
+"d": 9.01,
+"m": [
+[
+8,
+2.11
+],
+[
+21,
+6.23
+]
+]
+},
+"Hà đỡ lời. Em nghe hai câu của Hà, để ý chữ đứng sau [Thank you] xem nói thêm được điều gì.": {
+"f": "anh/7961aee59a.mp3",
+"d": 5.31,
+"m": [
+[
+3,
+1.32
+]
+]
+},
+"Muốn nói cảm ơn vì một việc, sau chữ [for] động từ mọc thêm gì?": {
+"f": "anh/2a4555d7e0.mp3",
+"d": 3.47,
+"m": []
+},
+"Hai chữ nhỏ [for] và [to] mà đứng sát nhau thì chen chúc lắm! Em nhìn lại chữ [teaching] của Hà xem.": {
+"f": "anh/705c2d9a51.mp3",
+"d": 5.39,
+"m": [
+[
+14,
+3.64
+]
+]
+},
+"Chuẩn rồi: [for teaching]. Giờ thì bác thợ gốm biết mình được cảm ơn vì chuyện gì.": {
+"f": "anh/5434e87254.mp3",
+"d": 4.93,
+"m": [
+[
+4,
+1.01
+]
+]
+},
+"Khuôn cảm ơn đủ câu đây. Sau [for] là một việc thì đuôi [ing], là một món đồ thì để nguyên.": {
+"f": "anh/99147f8218.mp3",
+"d": 5.04,
+"m": [
+[
+6,
+1.74
+]
+]
+},
+"Chuyện này em gặp rồi: [fond of], [interested in] cũng đi với đuôi [ing]. Mấy chữ bé tí như [of], [in], [for] đều thích cái đuôi ấy.": {
+"f": "anh/ea4b65ab40.mp3",
+"d": 8.26,
+"m": [
+[
+14,
+4.85
+]
+]
+},
+"Người ta cảm ơn thì mình đáp lại. Câu nói có đôi như đôi dép, em đóng cả hai vai nhé.": {
+"f": "anh/6ebc08aff0.mp3",
+"d": 5.16,
+"m": [
+[
+8,
+2.28
+]
+]
+},
+"Với thầy cô, người lớn thì dùng câu trên. Với bạn bè thì câu dưới, nghe thân hơn.": {
+"f": "anh/faee3910d2.mp3",
+"d": 5.28,
+"m": [
+[
+9,
+2.99
+]
+]
+},
+"Bác thợ gốm mở hòm cho cả lớp xem ảnh cũ. Em cảm ơn bác đi, lần này cho đủ câu.": {
+"f": "anh/c8eeb75f8c.mp3",
+"d": 5.3,
+"m": [
+[
+11,
+2.99
+]
+]
+},
+"Bác cười, lấy thêm một tập ảnh nữa. Sau [for], động từ mọc đuôi [ing], em nhớ rồi.": {
+"f": "anh/5cef08b337.mp3",
+"d": 4.9,
+"m": [
+[
+8,
+2.68
+]
+]
+},
+"Bác hiểu ngay em cảm ơn vì chuyện gì. Đủ cả [for] lẫn đuôi [ing].": {
+"f": "anh/943682d8c2.mp3",
+"d": 3.58,
+"m": [
+[
+9,
+2.35
+]
+]
+},
+"Sau chữ bé tí [for] thì động từ mọc thêm cái đuôi. Em nhớ câu Hà cảm ơn bác không?": {
+"f": "anh/993b4d467d.mp3",
+"d": 4.73,
+"m": [
+[
+12,
+3.21
+]
+]
+},
+"Hai chữ bé tí đứng cạnh nhau thì chật quá. Em nhìn lại câu Hà cảm ơn bác xem.": {
+"f": "anh/e0701c9d08.mp3",
+"d": 4.6,
+"m": [
+[
+10,
+2.82
+]
+]
+},
+"Đề hay cho hai câu rời, bắt em gộp lại. Cô bỏ [You], thêm [for], rồi gắn đuôi cho động từ.": {
+"f": "anh/782e7e2d5c.mp3",
+"d": 5.54,
+"m": [
+[
+10,
+2.64
+]
+]
+},
+"Giờ luyện tai. Bài nghe kể chuyện xưa thì hay có hai con số: một của ngày xưa, một của bây giờ. Đọc câu hỏi xem nó hỏi bên nào.": {
+"f": "anh/79a9ba0121.mp3",
+"d": 8.3,
+"m": [
+[
+3,
+1.4
+],
+[
+22,
+6.8
+]
+]
+},
+"Em thử nhé. Ngày xưa, ông đi học mất bao lâu?": {
+"f": "anh/284d8e8809.mp3",
+"d": 2.88,
+"m": [
+[
+3,
+1.23
+]
+]
+},
+"Tai em chọn đúng bên xưa rồi! [When I was young] đi với một tiếng.": {
+"f": "anh/40810ae93d.mp3",
+"d": 3.69,
+"m": [
+[
+7,
+2.09
+]
+]
+},
+"Một tiếng đi bộ, mỏi chân lắm. Nghe ra cột mốc là chọn được đúng số.": {
+"f": "anh/f594bfcbe2.mp3",
+"d": 4.49,
+"m": [
+[
+7,
+2.51
+]
+]
+},
+"Mười phút là đi xe buýt bây giờ. Câu hỏi hỏi ngày xưa cơ. Em nghe lại nhé.": {
+"f": "anh/0dd4f0786a.mp3",
+"d": 4.58,
+"m": [
+[
+8,
+2.11
+],
+[
+14,
+3.85
+]
+]
+},
+"Đừng cộng hai số lại em ơi. Một số của xưa, một số của nay. Em nghe lại xem.": {
+"f": "anh/e43699a54a.mp3",
+"d": 4.99,
+"m": [
+[
+7,
+1.92
+],
+[
+15,
+4.07
+]
+]
+},
+"Ba lỗi hay gặp: quên đuôi, chen [to] vào, và ghép [Thanks] với [you].": {
+"f": "anh/cf451ddd68.mp3",
+"d": 3.92,
+"m": []
+},
+"Lúc về, bác thợ gốm cũng cảm ơn cả lớp: cảm ơn các cháu vì mới làm vỡ có ba cái bát! Còn em, hôm nay muốn cảm ơn ai, vì chuyện gì?": {
+"f": "anh/ebc8e5793f.mp3",
+"d": 8.89,
+"m": [
+[
+22,
+5.77
+]
+]
+},
+"Mượn điện thoại, bấm ghi âm, rồi nhờ ông kể chuyện. Bài Đọc, nghe, viết: ngày xưa, phần ba: viết về hồi ông bà đi học.": {
+"f": "anh/7eb91e3f9f.mp3",
+"d": 7.7,
+"m": [
+[
+11,
+3.24
+]
+]
+},
+"Ông kể, Nam nằm nghe, điện thoại để cạnh gối. Hôm sau mở ra, nửa đầu là chuyện đi học, nửa sau toàn tiếng ông ngáy!": {
+"f": "anh/c7a895ebb3.mp3",
+"d": 7.37,
+"m": [
+[
+10,
+3.36
+]
+]
+},
+"Nửa đầu cũng đủ viết rồi. Nam thử hai câu. Em nghĩ xem câu nào đọc xong nhìn thấy ông hồi bé.": {
+"f": "anh/8f7b8cc978.mp3",
+"d": 5.68,
+"m": [
+[
+6,
+1.93
+],
+[
+10,
+3.36
 ]
 ]
 }

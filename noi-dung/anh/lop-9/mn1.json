@@ -94,14 +94,14 @@
         { "xoa": true, "noi": "Cô làm mẫu. Bà bán mấy cái mũ này. Mũ lên ghế đầu. Câu gốc áo thường, mũ thì nhiều, nên [are]. Áo thứ ba là [sold]. Rồi tới [by] và bà.", "bang": "My grandma **sells** these hats.\n→ These hats **are sold** by my grandma." },
         { "xoa": true, "noi": "Người làm là [someone], [people], tức là nói cũng bằng không, thì bỏ luôn cả [by]. Giống bản tin ban nãy đấy.", "bang": "**Someone** (ai đó) took my bike.\n→ My bike was taken.\n**People** speak English here.\n→ English is spoken here." },
         { "xoa": true, "noi": "Còn [he], [she], [they] mà xuống ghế sau thì phải thay áo, thành [him], [her], [them].", "bang": "**She** wrote this letter.\n→ This letter was written by ~~she~~ **her**." },
-        { "xoa": true, "noi": "Muốn hỏi, muốn nói không thì nhà Be tự lo hết, chẳng phải nhờ ai. Nam thanh minh đây, em nói theo cho đúng giọng oan ức nhé.", "bang": "I **didn't break** it.\n→ It **wasn't broken** by me.", "nghe": ["The window **wasn't** broken by me!", "**Was** it broken by the ball?"], "noi_theo": 8 },
+        { "xoa": true, "noi": "Muốn hỏi, muốn nói không thì nhà Be tự lo hết, chẳng phải nhờ ai. Nam thanh minh đây, em nói theo cho đúng giọng oan ức nhé.", "bang": "I **didn't** break it. (didn't: đã qua)\n→ It **wasn't** broken by me.", "nghe": ["The window **wasn't** broken by me!", "**Was** it broken by the ball?"], "noi_theo": 8 },
         { "xoa": true, "noi": "Lan viết một mẩu thanh minh hộ Nam, dán ở cửa lớp. Em đổi câu này giúp Lan.", "bang": "Lan **wrote** this note. (note: mẩu giấy)\n→ This note ___.", "chon": ["wrote by Lan", "is written by Lan", "was written by Lan"], "dung": 2, "khen": "Mẩu giấy dán ngay ngắn. Câu gốc áo cũ nên [was], áo thứ ba [written], rồi [by Lan], đủ ba bước!", "khen_lai": "Được rồi. Câu gốc mặc áo cũ, nên người dắt là [was].", "sua": ["Mẩu giấy tự cầm bút viết à? Thiếu người dắt, mà áo cũng chưa phải áo thứ ba. Em chọn lại xem.", "Gần đúng rồi. Câu gốc đang mặc áo cũ kìa, vậy ai dắt? Em chọn lại nhé.", null] },
         { "xoa": true, "noi": "Câu có chữ chỉ giờ thì thường để nó đứng cuối, sau người làm. Và nhớ ba chỗ hay sai này.", "bang": "The cake was eaten **by Grandpa last night**.\nThe cake ~~ate~~ **was eaten** by Grandpa.\nIt ~~is~~ **was** eaten last night." },
         { "xoa": true, "noi": "Hôm sau loa đọc thêm một câu: cửa sổ vỡ vì gió! Nam được cả lớp mời kem. Lần sau nghe đồn, nhớ hỏi: bởi ai?", "bang": "The window was broken **by the wind**. 🌬️\n**wind** (gió)\n1️⃣ lên ghế đầu 2️⃣ Be + áo thứ ba 3️⃣ **by** + người làm", "dang": "mung" }
       ],
       "ghi_nho": [
         "Ba bước đổi ghế: thứ bị làm lên đầu; **nhà Be dắt áo thứ ba**; **by** + người làm. Nam **broke** the window. = The window **was broken by** Nam.",
-        "Câu gốc áo thường thì **is, are**. Câu gốc áo cũ thì **was, were**.",
+        "Câu gốc áo thường thì **is, are**. Câu gốc áo cũ thì **was, were**. Có **don't, doesn't** thì **isn't, aren't**; có **didn't** thì **wasn't, weren't**.",
         "Người làm là someone, people thì bỏ luôn by. Sau by: **him, her, them, me**."
       ],
       "cau": [

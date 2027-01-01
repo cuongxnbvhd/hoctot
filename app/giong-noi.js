@@ -23,7 +23,7 @@ const loa = new Audio();
 addEventListener('click', () => { if (!loa.src) { loa.src = 'data:audio/wav;base64,UklGRsQAAABXQVZFZm10IBAAAAABAAEAQB8AAEAfAAABAAgAZGF0YaAAAACAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICA'; loa.play().catch(() => {}); } }, { capture: true });
 
 let ds = {}, daTai = {};    // ds: lời giảng -> { f: file, d: số giây, m: [[tiếng thứ mấy, giây]] }
-let mau = {}, monMau = '', dungPhat = null;      // mau: câu mẫu tiếng Anh -> file, do Heart và Fenrir đọc
+let mau = {}, monMau = '', monCan = '', dungPhat = null;      // mau: câu mẫu tiếng Anh -> file, do Heart và Fenrir đọc
 async function lay(f) {
   // Lấy cả file rồi mới phát: Safari không phát được tiếng trực tiếp từ bộ nhớ không mạng
   if (!daTai[f]) daTai[f] = fetch('noi-dung/' + f).then((r) => { if (!r.ok) throw new Error(f); return r.blob(); }).then((b) => URL.createObjectURL(b));
@@ -40,16 +40,19 @@ export async function chuanBi(mon, cacLoi) {
 
 // CÂU MẪU tiếng Anh. Lượt không có phần giảng (ôn, thi) thì chỉ cần nạp sổ câu mẫu; napMau lấy sẵn vài câu sắp dùng
 export async function moMau(mon) {
+  monCan = mon;
   if (monMau === mon) return;
   try { const r = await fetch(`noi-dung/am-thanh/${mon}.json`); if (r.ok) { mau = (await r.json()).mau || {}; monMau = mon; } } catch (e) { /* chưa có tiếng thì thôi */ }
 }
+// Sổ tiếng đã mở mà không có câu này, tức là bản mới đã sửa lời
+export const thieuMau = (s) => monMau === monCan && !!monMau && !mau[loiMau(s)];
 export const napMau = (cac) => cac.map(loiMau).forEach((s) => { if (mau[s]) lay('am-thanh/' + mau[s]); });
 // Tải sẵn mấy câu, báo về đã đủ tiếng chưa. Bài kiểm tra phải đủ tiếng mới cho đồng hồ chạy
 export const duMau = async (cac) => (await Promise.all(cac.map((s) => mau[loiMau(s)] && lay('am-thanh/' + mau[loiMau(s)])))).every(Boolean);
 export const dungMau = () => { if (dungPhat) dungPhat(); };
 // toc: tốc độ; nut: nút loa sáng lên trong lúc đọc; tuDoc: app tự đọc, nên tắt tiếng thì thôi; xong: đọc hết thì làm gì tiếp
-// Bài nghe trong đề thi cần biết thêm: dau: tiếng bắt đầu phát;  dut: bị ngắt giữa chừng;  hong: máy không phát được
-export async function phatMau(loi, { toc = 1, nut = null, tuDoc = false, xong = null, dau = null, dut = null, hong = null } = {}) {
+// Bài nghe trong đề thi cần biết thêm: dau: tiếng bắt đầu phát;  ngung: máy tự ngừng giữa chừng (rút tai nghe, có cuộc gọi);  dut: bị cắt hẳn;  hong: máy không phát được
+export async function phatMau(loi, { toc = 1, nut = null, tuDoc = false, xong = null, dau = null, ngung = null, dut = null, hong = null } = {}) {
   dungMau();
   let het = false;
   const ket = (tron) => { if (het) return; het = true; if (dungPhat === dung) dungPhat = null; if (nut) nut.classList.remove('dang-phat'); if (tron && xong) xong(); if (!tron && dut) dut(); };
@@ -57,11 +60,12 @@ export async function phatMau(loi, { toc = 1, nut = null, tuDoc = false, xong = 
   dungPhat = dung;
   if (tuDoc && !kho().tieng) return ket(true);
   if (nut) nut.classList.add('dang-phat');
+  if (!mau[loiMau(loi)] && monCan) await moMau(monCan);      // lúc mở màn mạng trục trặc thì giờ nạp lại sổ
   const f = mau[loiMau(loi)], u = f && await lay('am-thanh/' + f);
   if (het) return;
   const loi1 = () => { if (!hong) return ket(true); if (!het) { ket(false); hong(); } };
   if (!u) { if (hong) loi1(); else setTimeout(() => ket(true), 300); return; }
-  loa.onended = () => ket(true); loa.onerror = loi1;
+  loa.onended = () => ket(true); loa.onerror = loi1; loa.onpause = () => { if (!het && loa.paused && !loa.ended && ngung) ngung(); };
   loa.src = u; loa.defaultPlaybackRate = loa.playbackRate = toc;
   try { await loa.play(); } catch (e) { return loi1(); }
   if (!het && dau) dau();

@@ -4,8 +4,8 @@
 // Mỗi câu vẫn là một câu riêng trong đề, trong lịch ôn: hỏi lẻ một câu thì hiện như câu nghe thường.
 import { h, chu, hinh } from '../dom.js';
 import { banPhim } from '../ban-phim.js';
-import { dangNgung, docTiep, dungMau, napMau, phatMau } from '../giong-noi.js';
-import { THU_LOA } from '../tao-cau.js';
+import { dangNgung, docTiep, dungMau, napMau, phatMau, thieuMau } from '../giong-noi.js';
+import { THU_LOA, cacBan } from '../tao-cau.js';
 import { nutLoa } from '../nghe.js';
 import DANG from '../dang-cau/index.js';
 
@@ -20,6 +20,19 @@ export function khoangNhom(hang, i) {
   while (cung(hang[a - 1], hang[i])) a--;
   while (cung(hang[b + 1], hang[i])) b++;
   return b > a ? [a, b] : null;
+}
+
+// Bài làm dở cất sẵn lời nghe, mà bản mới đã sửa lời thì tiếng cũ không còn: đổi sang lời mới. Câu hỏi cũng đã sửa thì ra lại câu ấy, em làm lại. Trả về mã những bài phải nghe lại từ đầu
+export function vaBaiNghe(hang) {
+  const lai = new Set();
+  for (let i = 0; i < hang.length; i++) {
+    const [a, c] = khoangNhom(hang, i) || [i, i]; i = c;
+    if (!hang[a].cau.nhom || hang[a].on || !thieuMau(hang[a].cau.nghe)) continue;
+    const ds = hang.slice(a, c + 1), ban = ds.map((x) => cacBan(x.y.cau.find((q) => x.ma.endsWith('/' + q.id)) || x.cau)), khop = (x, b) => b && ['de', 'cau_go', 'dung', 'nhieu', 'dap'].every((t) => JSON.stringify(x.cau[t]) === JSON.stringify(b[t]));
+    const k = Math.max(0, ban[0].findIndex((_, j) => ds.some((x, n) => khop(x, ban[n][j]))));
+    ds.forEach((x, n) => { const b = ban[n][k] || ban[n][0]; if (khop(x, b)) { x.cau.nghe = b.nghe; return; } x.cau = { ...b, cho: x.cau.cho }; x.nho = undefined; x.du = false; lai.add(`${x.y.id}/${b.nhom}`); });
+  }
+  return lai;
 }
 
 // Nút thử loa: đọc một câu ngắn, không tính lượt nghe
@@ -41,15 +54,14 @@ export function khungBaiNghe(loi, { ten, de, viec, so = 4, toiDa = 0, daNghe = 0
   }
   function bam(toc = 1) {
     if (dang === 'ngung') return docTiep().then((duoc) => { if (duoc) { dang = 'doc'; ve(); } });
-    hong = false;
+    const truoc = n; hong = false; if (toiDa && !hien) nut.disabled = true;      // bấm đúp không mất hai lượt
     // Lượt nghe tính từ lúc tiếng thật sự phát ra: máy trục trặc thì không mất lượt, mà tắt app giữa chừng cũng không được thêm lượt
-    phatMau(loi, { nut, toc, dau: () => { dang = 'doc'; if (!hien) { n++; dem(n); } ve(); }, xong: () => { dang = ''; ve(); }, dut: () => { dang = ''; ve(); }, hong: () => { dang = ''; hong = true; ve(); } });
-    if (toiDa && !hien) nut.disabled = true;      // bấm đúp không mất hai lượt
+    phatMau(loi, { nut, toc, dau: () => { dang = 'doc'; if (!hien) { n++; dem(n); } ve(); }, xong: () => { dang = ''; ve(); }, ngung: () => { dang = 'ngung'; ve(); }, dut: () => { dang = ''; ve(); }, hong: () => { dang = ''; hong = true; if (n > truoc) { n = truoc; dem(n); } ve(); } });      // tiếng hỏng giữa chừng thì trả lại lượt
   }
   // Em ra ngoài rồi quay lại lúc đang đọc dở: đọc tiếp, không tính thêm lượt
   const quayLai = () => {
     if (!khung.isConnected && !dang) return document.removeEventListener('visibilitychange', quayLai);
-    if (!document.hidden && dang && dangNgung()) docTiep().then((duoc) => { if (!duoc) { dang = 'ngung'; ve(); } });
+    if (!document.hidden && dang && dangNgung()) docTiep().then((duoc) => { dang = duoc ? 'doc' : 'ngung'; ve(); });
   };
   document.addEventListener('visibilitychange', quayLai);
   ve();

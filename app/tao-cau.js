@@ -49,8 +49,11 @@ export function taoCau(khuon, lan = 0, ma = '') {
   let cau = lamCau(k);
   for (let i = 0; k.tham && i < 20 && JSON.stringify(cau) === lanTruoc.get(ma); i++) cau = lamCau(k);
   lanTruoc.set(ma, JSON.stringify(cau));
-  return { ...cau, cho: oDau(ma) + lan };
+  return { ...cau, cho: (khuon.nhom ? oNhom(ma, khuon.nhom) : oDau(ma)) + lan };
 }
+// Bốn câu cùng một bài nghe thì rải ô theo một trong tám kiểu dưới đây, để không có bài nào cả bốn câu cùng ô
+const KIEU_O = [[0, 1, 2, 0], [0, 2, 1, 1], [1, 0, 2, 2], [2, 1, 0, 1], [1, 2, 0, 0], [2, 0, 1, 2], [0, 1, 0, 2], [2, 2, 1, 0]];
+const oNhom = (ma, nhom) => { const so = /\d+$/.exec(ma), i = so ? +so[0] : 0; return KIEU_O[oDau(ma.replace(/\d+$/, '') + nhom + Math.floor((i - 1) / 4)) % KIEU_O.length][i % 4]; };
 // Ô của lần gặp đầu: mỗi câu một khác, rải đều các ô
 function oDau(ma) {
   let h = 2166136261;

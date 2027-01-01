@@ -24,15 +24,15 @@ export function moAnh(anh, ten = 'Trang vở') {
 }
 
 // Bài giải mẫu của một bài tự luận, gập sẵn. Môn Văn thì là bài mẫu đủ điểm, từng đoạn một
-export const baiGiai = ({ de }, van) => van ? h('details.doan-mau', {}, h('summary', {}, de.dich ? 'Bài mẫu đủ điểm, có bản dịch' : 'Bài mẫu được đủ điểm'), h('div.bai-doc-mau', {}, de.mau.map((d) => chu('p', d)), de.dich ? h('div.ban-dich', {}, h('b', {}, 'Bản dịch'), de.dich.map((d) => chu('p', d))) : null)) : h('details.doan-mau', {}, h('summary', {}, 'Xem bài giải mẫu'), de.hinh ? veHinh(de.hinh) : null, veHinh({ loai: 'vo', dong: de.mau.flatMap((d) => d.split('\n')) }));
+export const baiGiai = ({ de: { dich, ...de } }, van, dichCho = dich) => van ? h('details.doan-mau', {}, h('summary', {}, dichCho ? 'Bài mẫu đủ điểm, có bản dịch' : 'Bài mẫu được đủ điểm'), h('div.bai-doc-mau', {}, de.mau.map((d) => chu('p', d)), dichCho ? h('div.ban-dich', {}, h('b', {}, 'Bản dịch'), dichCho.map((d) => chu('p', d))) : null)) : h('details.doan-mau', {}, h('summary', {}, 'Xem bài giải mẫu'), de.hinh ? veHinh(de.hinh) : null, veHinh({ loai: 'vo', dong: de.mau.flatMap((d) => d.split('\n')) }));
 // Con xem lại phần tự luận đã chấm: từng bài được mấy điểm, mục nào cần sửa, kèm bài giải mẫu
 function moTuLuan(b, { kt, viet }, nx) {
   const dong = () => nen.remove(), anh = h('div'), tung = diemVo(viet, nx.dat), ten = hoaDau(loiKt(kt).ngan);
   const nen = h('div.nen-mo', {}, h('section.tam.tam-nx', { role: 'dialog', 'aria-label': hoaDau(loiKt(kt).vo) },
     h('header', {}, h('div', {}, h('p.phu', {}, kt.ten), h('h2', {}, `${ten}: ${chuDiem(nx.diem)} điểm`)), h('button.nut-tron', { type: 'button', 'aria-label': 'Đóng', onclick: dong }, hinh('dong'))),
     nx.loi ? h('p.loi-nx', {}, nx.loi) : null, anh,
-    viet.bai.map((x, i) => h('div.mot-bai', {}, h('h3', {}, `${x.ten}: ${chuDiem(tung[i])} trên ${chuDiem(x.diem)} điểm`), h('div.de-toan', {}, x.de.doc.split('\n').map((d) => chu('p', d)), x.de.nghia ? h('p.phu', {}, x.de.nghia) : null),
-      h('ul.cac-nx', {}, viet.muc.map((m, j) => m.bai === i && mucNx(m, nx.dat[j], true))), baiGiai(x, viet.van))), chinhTa(nx)));
+    viet.bai.map((x, i) => h('div.mot-bai', {}, h('h3', {}, `${x.ten}: ${chuDiem(tung[i])} trên ${chuDiem(x.diem)} điểm`), h('div.de-toan', {}, x.de.doc.split('\n').map((d) => chu('p', d)), x.de.nghia && dangXem() ? h('p.phu', {}, x.de.nghia) : null),
+      h('ul.cac-nx', {}, viet.muc.map((m, j) => m.bai === i && mucNx(m, nx.dat[j], true))), baiGiai(x, viet.van, dangXem() && x.de.dich))), chinhTa(nx)));
   document.body.append(nen); hienAnh(b, anh);
 }
 const chinhTa = (nx) => ((nx.sai || []).length ? h('p', {}, h('b', {}, 'Chính tả: '), nx.sai.map(([x, y], i) => [i ? ', ' : '', h('s', {}, x), ' ', h('b', {}, y)]), '. Mai app sẽ hỏi lại các chữ này.') : null);

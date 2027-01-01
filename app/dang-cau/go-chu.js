@@ -16,8 +16,8 @@ export default {
     let s = nho || '', khoa = false, vt = s.length;      // vt: con trỏ đứng sau chữ thứ mấy
     const [truoc, sau] = (cau.cau_go || '___').split('___'), dauCau = !!cau.cau_go && /(^|[.?!:\n]\s*)$/.test(truoc);
     // Tên riêng trong đáp án thì tự viết hoa, vì bàn phím không có phím hoa
-    const ten = ca ? new Map(dap.flatMap((d) => d.split(' ').slice(dauCau ? 1 : 0)).filter((t) => /^[A-Z]/.test(t)).map((t) => [t.toLowerCase().replace(/[,.?!]$/, ''), t])) : null;
-    const hienChu = (t) => { let x = (dauCau ? hoa(t) : t).replace(/\bi\b/g, 'I'); if (ten) x = x.replace(/[a-z']+/g, (w) => (ten.has(w) ? hoa(w) : w)); return x; };
+    const ten = ca ? new Map(dap.flatMap((d) => d.split(' ').slice(dauCau ? 1 : 0)).filter((t) => /^[A-Z]/.test(t)).map((t) => t.replace(/[,.?!]$/, '')).map((t) => [t.toLowerCase(), t])) : null;
+    const hienChu = (t) => { let x = (dauCau ? hoa(t) : t).replace(/\bi\b/g, 'I'); if (ten) x = x.replace(/[a-z']+/g, (w) => ten.get(w) || w); return x; };
     const o = h('span.o-chu'), con = h('i'), cum = dap.some((d) => d.includes(' ')), soChu = dap[0].split(' ').map((t) => t.length).join(' và ');
     // Gõ cả câu thì chạm vào chữ nào, con trỏ về cuối chữ ấy để sửa, khỏi phải xoá từ cuối lên
     const veCau = () => {
@@ -36,7 +36,7 @@ export default {
       if (!ca) vt = s.length;
       const dau = s.slice(0, vt), cuoi = s.slice(vt);
       if (p === 'xoa') { s = dau.slice(0, -1) + cuoi; vt = Math.max(0, vt - 1); }
-      else if (s.length < tren && !(p === ' ' && (!dau || dau.endsWith(' ') || cuoi.startsWith(' ')))) { s = dau + p + cuoi; vt++; }
+      else if (s.length < tren && !(p === ' ' && (!dau || dau.endsWith(' ')))) { s = dau + p + cuoi; vt++; }
       ve(); doi();
     };
     const phim = chung || banPhim({ so: ca || !!cau.so, cach: !!cau.cau_go || cum, phay: ca });

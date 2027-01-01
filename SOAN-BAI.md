@@ -349,12 +349,12 @@ Cũng ra đề theo **bộ**, nhưng mỗi bộ có hai bài nghe, hai bài đ�
 - `bo_de` mỗi bộ là `{ "phan": [["n1a", "n1b"], ["g1"], ["bb1", "dd1", "dh1"], ["v1"]], "bai": [{...}] }`: mỗi mã là một ý ở `y`, đề lấy hết câu của ý ấy, **đúng thứ tự đã soạn**. Một ý chỉ dùng ở một bộ.
 - **Nghe**: bài một hai người nói, bốn câu chọn A, B, C. Bài hai một người nói, bốn câu đúng sai hoặc bốn câu điền một từ, một số. Mỗi bài một ý.
 - **Ngôn ngữ**: câu 1 hỏi âm, câu 2 hỏi trọng âm, câu nào cũng bốn đáp án, không câu nào có `loa`. Mã ý theo loại kiến thức thì lúc ôn lại `ghi_nho` mới trúng chỗ em sai, nên chia phần này thành ba, bốn ý.
-- **Đọc**: một ý chỉ có câu biển báo; một ý có bài điền 80 đến 160 từ, chỗ trống ghi `(1) ___` tới `(4) ___`; một ý có bài hiểu 140 đến 260 từ, năm câu. Câu có bài đọc thì có `doc`.
+- **Đọc**: một ý chỉ có câu biển báo; một ý có bài điền 80 đến 160 từ, chỗ trống ghi `(1) ___` tới `(4) ___` lần lượt từ trên xuống, `de` của câu nào nói rõ chỗ trống số mấy; một ý có bài hiểu 140 đến 260 từ, năm câu. Câu có bài đọc thì có `doc`.
 - **Viết**: hai câu đổi dạng chữ (`go-chu` có `goc`), bốn câu viết lại (ít nhất hai câu gõ cả câu), hai câu dựng câu (`ghep-cau`).
 - Câu nào cũng có ít nhất một `khac`. Gặp lại bộ ấy thì mọi câu ra câu thay. Bài nghe thì câu thay hỏi chỗ khác của **cùng một lời nghe**, hoặc cả bốn câu cùng đổi sang một lời nghe khác.
-- **Đoạn văn** ở `bai`: `thang`, `doc` (lời đề tiếng Anh, có "about 100 words"), `nghia` (lời dịch đề, chỉ bố mẹ thấy), `dan` (nhãn nhắc, có số 100), `dem` [80, 125, 100], `mau`, `dich` (bản dịch bài mẫu, số đoạn bằng `mau`), `cham` (dòng "Riêng đề này", bốn dòng), `yeu` (bài chưa đủ điểm). Thang ở `thang`: bốn mục, mỗi mục 0,25, chỉ Đạt hay Chưa, lời viết cho người không biết tiếng Anh.
+- **Đoạn văn** ở `bai`: `thang`, `doc` (lời đề tiếng Anh, có "about 100 words"), `nghia` (lời dịch đề), `dan` (nhãn nhắc, có số 100), `dem` [80, 125, 100], `mau`, `dich` (bản dịch bài mẫu, số đoạn bằng `mau`), `cham` (dòng "Riêng đề này", bốn dòng), `yeu` (bài chưa đủ điểm). `nghia` và `dich` chỉ hiện trên máy bố mẹ, chấm xong rồi em xem lại cũng không thấy. Thang ở `thang`: bốn mục, mỗi mục 0,25, chỉ Đạt hay Chưa, lời viết cho người không biết tiếng Anh.
 - Trong một đề, câu này không được trả lời hộ câu kia; bài đọc, bài nghe không được là bài mẫu cho đoạn văn.
-- **Đã phát hành thì không đổi thứ tự** `bo_de`, không đổi thứ tự mục trong `thang`.
+- **Đã phát hành thì không đổi thứ tự** `bo_de`, không đổi thứ tự mục trong `thang`. Lời bài nghe cũng đừng sửa khi không thật cần: em đang làm dở mà lời đổi thì app phải đổi theo.
 - Đề cuối năm chưa có khuôn: thêm vào `KHUON` ở máy soát, và chỉnh app cho bài không có phần viết vở.
 - Thử bằng `kiem-tra.js kt-anh-hk1`, `thu/kiem-tra-anh.mjs`, rồi `thu/ra-de.mjs kt-anh-hk1 0 --giau` (0, 1, 2 là ba bộ câu gốc, 3, 4, 5 là câu thay). Lời bài nghe in sau cùng: làm thử phần Nghe trước khi đọc tới đó, đoán trúng nhiều là câu hỏng.
 
@@ -651,7 +651,7 @@ mọi nơi      __ea__ gạch chân        ___ chỗ trống        [play] tiế
 
 - Thẻ từ: mỗi nhịp 2, 3 thẻ, mười thẻ một chặng, đều ở ý a. `vd` là câu ví dụ, in đậm đúng một chỗ, máy lấy luôn làm câu điền. `tranh` là hình có sẵn trong bộ chữ của iPad; từ nào không có hình hợp thì bỏ, đừng ép.
 - `nghe` nhiều nhất 4 dòng một nhịp, không để chung nhịp với `tu`. `noi_theo` là số giây cho em nói theo.
-- `go-chu`: máy coi viết tắt và viết đủ là một (doesn't, does not), nên `dap` ghi một cách là đủ. `vi` là lời nhắc riêng cho lỗi hay gặp. Đề cần mấy từ thì ghi rõ trong `de`.
+- `go-chu`: máy coi viết tắt và viết đủ là một (doesn't, does not), nên `dap` ghi một cách là đủ. Riêng 's và 'd đứng trước động từ áo thứ ba hiểu được hai kiểu (it's made, I'd seen) thì ghi đủ is, has, would, had; em gõ tắt vẫn đúng. Bàn phím không có dấu chấm nên không dùng số thập phân. `vi` là lời nhắc riêng cho lỗi hay gặp. Đề cần mấy từ thì ghi rõ trong `de`.
 - **Gõ cả câu**: `cau_goc` là câu cho sẵn, `cau_go` có chữ đầu rồi `___`, em gõ phần còn lại, có hàng phím số và dấu phẩy. `dap` phải kể **mọi cách viết đúng**. Ghi gọn: `[that]` là có cũng được, `{could/was able to}` là chọn một, không lồng hai ngoặc vào nhau; câu đầu tiên mở ra là câu đem làm mẫu. Hoa thường, dấu chấm phẩy, viết tắt, 7.30 với 7:30 máy tự coi là một; số viết bằng chữ thì không, ghi `{two/2}`. Câu chừng mười hai từ trở lại cho vừa điện thoại. Soạn xong xem mục "phải tự làm lại" của `kiem-tra.js`: máy in hết các cách nó nhận. Thử gõ như em: bỏ that, đổi vị trí chữ chỉ thời gian, dùng thì khác mà vẫn đúng. Câu có quá nhiều cách viết đúng thì cho chọn một trong bốn hoặc ghép mảnh.
 - **Sai mà gần đúng** thì app nói em viết đúng tới chữ nào, thiếu đoạn cuối, hay lệch một chữ cái; `vi` chỉ cần ghi lỗi hay gặp nhất của câu ấy (cả phần em gõ).
 - `tim-loi`: `trong_cau` có 3 đến 5 chỗ trong ngoặc vuông, `sai` đếm từ 0, `vi` đủ từng chỗ, chỗ sai để null.
@@ -673,7 +673,8 @@ bản gọn  ...N('n1', 'A: ...\nB: ...', [cau('a1', 'chon', 1, 'What ...?', C(.
 - Lời nghe 45 đến 170 từ. Câu hỏi theo đúng thứ tự trong lời nghe. Câu nào cũng cùng số câu thay; câu thay thứ hai của cả bốn câu cùng đi với một lời nghe.
 - `viec` bỏ được, app tự ghi "Đọc trước cả bốn câu rồi mới bấm nghe". `bai_nghe` là mỗi lượt học nghe mấy bài, không ghi là một. Ý có bài nghe thì 8 đến 14 câu, không buộc đủ ba dạng.
 - App hỏi trọn cả bài, không xé lẻ; hôm sau ôn lại thì hỏi riêng câu em sai, kèm nút nghe, nên câu nào cũng phải đứng một mình được.
-- Không câu nào trả lời được khi chưa nghe: thử che lời nghe mà đoán cả bốn câu. Hai đáp án sai phải là điều có nhắc tới trong lời nghe.
+- Không câu nào trả lời được khi chưa nghe: thử che lời nghe mà đoán cả bốn câu. Hai đáp án sai phải là điều có nhắc tới trong lời nghe. Câu điền thì đáp án phải có y nguyên trong lời nghe, máy nhắc khi không thấy.
+- Mã câu trong một bài nghe đánh số liền nhau (n1 tới n4): app rải ô đáp án theo số ấy, máy báo khi cả bài rơi cùng một ô.
 
 ### Tạo tiếng tiếng Anh
 
@@ -822,7 +823,7 @@ Mọi chuẩn ở mục 1, 2, 3, 7, 8, 10, 12 vẫn giữ: lối giảng sáu b�
 
 **Viết vở, thang 1 điểm**, bốn ô mỗi ô 0,25, đúng khuôn đề học kì: Đủ ý; Câu đúng (có động từ, đúng thì); Từ và chính tả; Mở, kết, chữ nối. Khai như Văn 9 (mục 14): `dem` là [80, 125, 100], một `phan` có `nhap` (lời gợi lúc ghi dàn ý, mỗi ô của khung một dòng, vài chữ), lời đề `hoi` không đánh dấu đậm, mỗi đề có `cham` (dòng "Riêng đề này"), `yeu` (bài chưa đủ điểm, kèm vì sao), `phe` một bài mẫu. Thêm `dich` ở trong `phe`: bản dịch cả bài mẫu, chỉ hiện cho bố mẹ lúc chấm. Ít nhất hai đề một ý, vì em được đọc bài mẫu của đề kia. Lời mỗi ô viết cho người **không biết tiếng Anh** cũng chấm được: nhìn chữ nào, đếm cái gì.
 
-**Từ có gạch nối** (well-balanced, eco-tour): thẻ từ ghi đúng như sách, em gõ dấu cách thay cho gạch nối, máy coi là một. Trong `dap` tự soạn cũng ghi dấu cách.
+**Từ có gạch nối** (well-balanced, eco-tour): thẻ từ ghi đúng như sách, em gõ dấu cách thay cho gạch nối, máy coi là một. Trong `dap` tự soạn cũng ghi đúng gạch nối, vì đáp án hiện cho em xem.
 
 **Áo thứ ba và bảng động từ**, dùng chung cho Núi 2 (have, has) và Núi 4 (câu bị động). Hai núi soạn cùng lúc nên mỗi núi tự dạy, cùng tên mẹo, cùng cách chia nhóm:
 

@@ -46,18 +46,19 @@ export function soatBoDeAnh(f, d) {
     if (nhom.length !== 2 || nhom.some((ds) => ds.length !== 4)) bao(o, 'phần Nghe phải có hai bài, mỗi bài bốn câu');
     else {
       const haiVai = (s) => /^A: /m.test(s) && /^B: /m.test(s);
-      if (!haiVai(nhom[0][0].nghe) || nhom[0].some((q) => cacBan(q).some((c) => c.dang !== 'chon' || c.nhieu.length !== 2))) bao(o, 'bài nghe một phải là hai người nói chuyện, bốn câu chọn A, B, C');
-      if (haiVai(nhom[1][0].nghe) || nhom[1].some((q) => cacBan(q).some((c) => c.dang !== 'go-chu' && !(c.dang === 'chon' && c.nhieu.length === 1)))) bao(o, 'bài nghe hai phải là một người nói, bốn câu đúng sai hoặc bốn câu điền');
+      if (cacBan(nhom[0][0]).some((c) => !haiVai(c.nghe)) || nhom[0].some((q) => cacBan(q).some((c) => c.dang !== 'chon' || c.nhieu.length !== 2))) bao(o, 'bài nghe một phải là hai người nói chuyện, bốn câu chọn A, B, C');
+      if (cacBan(nhom[1][0]).some((c) => haiVai(c.nghe)) || nhom[1].some((q) => cacBan(q).some((c) => c.dang !== 'go-chu' && !(c.dang === 'chon' && c.nhieu.length === 1)))) bao(o, 'bài nghe hai phải là một người nói, bốn câu đúng sai hoặc bốn câu điền');
     }
     // Ngôn ngữ: câu 1 âm, câu 2 trọng âm, mọi câu bốn đáp án
     nn.forEach((y) => cacCau(y).forEach(([c, noi]) => { if (!bon(c)) bao(noi, 'phần Ngôn ngữ câu nào cũng bốn đáp án'); if (c.doc || c.nghe) bao(noi, 'phần Ngôn ngữ không có bài đọc, bài nghe'); }));
-    const ca = nn.flatMap((y) => y.cau); [[0, /âm|pronounc|sound/i, 'phát âm'], [1, /nhấn|trọng âm|stress/i, 'trọng âm']].forEach(([j, mau, ten]) => { if (ca[j] && cacBan(ca[j]).some((c) => !mau.test(c.de))) bao(o, `câu ${j + 1} phần Ngôn ngữ phải hỏi về ${ten}`); });
+    const ca = nn.flatMap((y) => y.cau); [[0, (s) => /âm|pronounc|sound/i.test(s.replace(/trọng âm/gi, '')), 'phát âm'], [1, (s) => /nhấn|trọng âm|stress/i.test(s), 'trọng âm']].forEach(([j, hop, ten]) => { if (ca[j] && cacBan(ca[j]).some((c) => !hop(c.de))) bao(o, `câu ${j + 1} phần Ngôn ngữ phải hỏi về ${ten}`); });
     // Đọc: một biển báo, một bài điền bốn chỗ, một bài hiểu năm câu
     const coBai = doc.filter((y) => y.bai), chuBai = (y) => chuTrong(y.bai.doan.join(' '));
     if (doc.length !== 3 || doc[0].bai || doc[0].cau.length !== 1 || coBai.length !== 2 || coBai[0].cau.length !== 4 || coBai[1].cau.length !== 5) bao(o, 'phần Đọc gồm một câu biển báo, một bài điền bốn câu, một bài hiểu năm câu, đúng thứ tự ấy');
     else {
       [[coBai[0], 80, 160], [coBai[1], 140, 260]].forEach(([y, it, nhieu]) => { const n = chuBai(y); if (n < it || n > nhieu) bao(`${f.id}/${y.id}`, `bài đọc có ${n} từ, phải từ ${it} đến ${nhieu}`); });
-      const ca1 = coBai[0].bai.doan.join(' '); [1, 2, 3, 4].forEach((n) => { if (!ca1.includes(`(${n}) ___`)) bao(`${f.id}/${coBai[0].id}`, `bài điền thiếu chỗ trống "(${n}) ___"`); });
+      const ca1 = coBai[0].bai.doan.join(' '); if ((ca1.match(/\(\d\) ___|___/g) || []).join() !== '(1) ___,(2) ___,(3) ___,(4) ___') bao(`${f.id}/${coBai[0].id}`, 'bài điền phải có đúng bốn chỗ trống "(1) ___" tới "(4) ___", lần lượt từ trên xuống');
+      coBai[0].cau.forEach((q, j) => cacBan(q).forEach((c) => { const so = /\((\d)\)/.exec(c.de); if (!so || +so[1] !== j + 1) bao(`${f.id}/${coBai[0].id}/${q.id}`, `đề phải nói rõ chỗ trống (${j + 1})`); }));
       doc.forEach((y) => cacCau(y).forEach(([c, noi]) => { if (!bon(c)) bao(noi, 'phần Đọc câu nào cũng bốn đáp án'); if (y.bai && !c.doc) bao(noi, 'thiếu "doc": đoạn có câu trả lời, hỏi về cả bài thì ghi []'); }));
     }
     // Viết: hai câu đổi dạng chữ, bốn câu viết lại, hai câu dựng câu

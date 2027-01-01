@@ -13,7 +13,7 @@ import { demGio, ghiCau, lanGap } from '../lich-on.js';
 import { MET, danTron, deBai, lopCau, napTieng } from './luot-hoc.js';
 import { saiO } from './bai-thi.js';
 import { kemBai, quenCho, veBai } from './bai-doc.js';
-import { NGHE_TOI_DA, khoangNhom, manNghe } from './bai-nghe.js';
+import { NGHE_TOI_DA, khoangNhom, manNghe, vaBaiNghe } from './bai-nghe.js';
 import { dungMau, duMau } from '../giong-noi.js';
 import { moAnh } from './nhan-xet.js';
 import { dongHo, manDiem } from './tam-kt.js';
@@ -61,6 +61,7 @@ export async function manKt(goc, id, cach, con = () => true) {
   const baiNghe = b.nghe || (b.nghe = {});      // đã nghe mỗi bài mấy lần: cất cùng bài dở, tắt app mở lại cũng không được thêm lượt
   await napTieng(hang);
   if (!con()) return null;
+  if (cu) vaBaiNghe(hang).forEach((khoa) => { delete baiNghe[khoa]; });
   let nhomMo = null;      // bài nghe đang mở: { a, b, ...manNghe }
   let hetCho = false, diem = null, dangNop = false, chuDh = '', nhac = null, luc = Date.now(), moMay = 0, daBao = '', baoHet = false, choAnh = null, ket = false, roi = false, anhHong = false;      // ket: máy hết chỗ, nộp chưa được;  roi: đã rời màn;  anhHong: có trang chưa cất được
   const gio = demGio(() => (!!nhomMo && nhomMo.dangDoc()) || b.o === 'vo' && Date.now() - luc < (f.bo_de ? f.buoi[1] : 20) * PHUT);      // cúi xuống viết vở thì màn hình không có ai chạm, vẫn là đang học

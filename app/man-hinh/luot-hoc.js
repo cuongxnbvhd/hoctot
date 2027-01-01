@@ -216,8 +216,8 @@ export async function manHoc(goc, { loai, idChang, idY }) {
 
   // Một bài nghe, mấy câu cùng màn: nghe bao nhiêu lần cũng được, làm đủ rồi kiểm tra một thể. Câu sai được nghe lại mà sửa một lần
   function hoiNghe(ds) {
-    const gap = lanNhom(ds), cac = ds.map((m) => taoCau(m.cau, gap, m.ma)), { y: yNay, cau: { nhom: ten } } = ds[0], kqua = ds.map(() => null), dau = ds.map(() => false);      // kqua: câu nào xong thì đúng hay sai;  dau: đúng ngay lần đầu
-    let lan = 0, xong = false;
+    const gap = lanNhom(ds), cac = ds.map((m) => taoCau(m.cau, gap, m.ma)), { y: yNay, cau: { nhom: ten } } = ds[0], kqua = ds.map(() => null), dau = ds.map(() => false), sai = ds.map(() => false), daNhac = ds.map(() => false);      // kqua: câu nào xong thì đúng hay sai;  dau: đúng ngay lần đầu;  daNhac: thiếu dấu phẩy trên thì nhắc một lần, chưa tính là sai
+    let xong = false;
     const phanHoi = h('div.phan-hoi', { 'aria-live': 'polite' }), thanh = h('span'), soMet = h('b'), nghe = khungBaiNghe(cac[0].nghe, { ten: 'Bài nghe', ...yNay.nhom[ten], so: ds.length });
     const conLai = () => ds.map((_, i) => i).filter((i) => kqua[i] === null), du = () => conLai().every((i) => luoi.the[i].o.san());
     const nutChinh = h('button.nut.lon', { type: 'button', disabled: true, onclick: () => (xong ? tiep() : cham()) }, 'Kiểm tra'), nutBo = h('button.nut-phu', { type: 'button', onclick: hoiBo }, thi ? 'Bỏ qua' : 'Lời giải');
@@ -229,19 +229,21 @@ export async function manHoc(goc, { loai, idChang, idY }) {
     function cham() {
       conLai().forEach((i) => {
         const t = luoi.the[i], r = t.o.cham();
-        if (r.dung) { dau[i] = !lan; return chot(i, true); }
-        if (thi || lan || t.o.soLan === 1) return chot(i, false, r.vi || r.nhac);
+        if (r.dung) { dau[i] = !sai[i]; return chot(i, true); }
+        if (r.nhac && !daNhac[i]) daNhac[i] = true;
+        else if (thi || sai[i] || t.o.soLan === 1) return chot(i, false, r.vi || r.nhac);
+        else sai[i] = true;
         t.o.thuLai(); t.khung.classList.add('lam-lai'); t.loi.replaceChildren(chu('p.vi-the', r.vi || r.nhac || (cac[i].goi_y || [])[0] || 'Em nghe lại rồi sửa câu này nhé.'));
       });
-      lan++; bao(!conLai().length && !kqua.includes(false));
+      bao(!conLai().length && !kqua.includes(false));
       const con = conLai();
       if (!con.length) return ketThuc();
       nutChinh.disabled = true; luoi.nhin(con[0]);
       noi('chua', h('strong', {}, `Còn ${con.length} câu chưa đúng`), h('p', {}, 'Em nghe lại một lượt, rồi sửa những câu viền hồng.'));
     }
     function hoiBo() {
-      const bo = () => { conLai().forEach((i) => { const o = luoi.the[i].o, r = o.san() ? o.cham() : {}; dau[i] = !!r.dung && !lan; chot(i, !!r.dung, r.vi); }); ketThuc(); };
-      if (thi || lan) return bo();
+      const bo = () => { conLai().forEach((i) => { const o = luoi.the[i].o, r = o.san() ? o.cham() : {}; dau[i] = !!r.dung && !sai[i]; chot(i, !!r.dung, r.vi); }); ketThuc(); };
+      if (thi || sai.includes(true)) return bo();
       hopHoi('Xem lời giải luôn?', 'Em nghe thêm một lần nữa rồi đoán thử cũng được. Xem lời giải thì mấy câu này mai mình làm lại.', [['Xem lời giải', bo, true], ['Để em thử']]);
     }
     function ketThuc() {

@@ -120,7 +120,7 @@
     "dk5": { "beach": "biːtʃ", "beaches": "ˈbiːtʃɪz", "hotel": "həʊˈtel", "town": "taʊn", "café": "ˈkæfeɪ", "cafés": "ˈkæfeɪz", "public": "ˈpʌblɪk", "curious": "ˈkjʊəriəs", "lost": "lɒst", "cheap": "tʃiːp", "cheaper": "ˈtʃiːpə", "cheapest": "ˈtʃiːpɪst", "key": "kiː", "season": "ˈsiːzn", "buildings": "ˈbɪldɪŋz", "building": "ˈbɪldɪŋ" },
     "dk6": { "attract": "əˈtrækt", "attractive": "əˈtræktɪv", "consideration": "kənˌsɪdəˈreɪʃn", "considerate": "kənˈsɪdərət", "necessary": "ˈnesəsəri", "flag": "flæɡ", "finally": "ˈfaɪnəli" },
     "dk7": { "language": "ˈlæŋɡwɪdʒ", "languages": "ˈlæŋɡwɪdʒɪz", "ability": "əˈbɪləti", "activity": "ækˈtɪvəti", "nationality": "ˌnæʃəˈnæləti", "nation": "ˈneɪʃn", "immigrants": "ˈɪmɪɡrənts", "varieties": "vəˈraɪətiz" },
-    "dk8": { "community": "kəˈmjuːnəti", "possibility": "ˌpɒsəˈbɪləti", "university": "ˌjuːnɪˈvɜːsəti", "dictionary": "ˈdɪkʃənri", "lesson": "ˈlesn", "lessons": "ˈlesnz", "everything": "ˈevriθɪŋ", "jumpers": "ˈdʒʌmpəz", "flats": "flæts", "pick": "pɪk", "picked": "pɪkt", "over": "ˈəʊvə", "notebook": "ˈnəʊtbʊk", "notebooks": "ˈnəʊtbʊks", "club": "klʌb", "test": "test" },
+    "dk8": { "community": "kəˈmjuːnəti", "possibility": "ˌpɒsəˈbɪləti", "university": "ˌjuːnɪˈvɜːsəti", "dictionary": "ˈdɪkʃənri", "lesson": "ˈlesn", "lessons": "ˈlesnz", "everything": "ˈevriθɪŋ", "jumpers": "ˈdʒʌmpəz", "flats": "flæts", "pick": "pɪk", "picked": "pɪkt", "over": "ˈəʊvə", "notebook": "ˈnəʊtbʊk", "notebooks": "ˈnəʊtbʊks", "club": "klʌb", "test": "test", "figure": "ˈfɪɡə" },
     "ns1": { "whom": "huːm", "wonder": "ˈwʌndə", "wondering": "ˈwʌndərɪŋ", "decide": "dɪˈsaɪd" },
     "ns2": { "sold": "səʊld", "passed": "pɑːst", "handed": "ˈhændɪd", "around": "əˈraʊnd", "care": "keə", "cut": "kʌt", "cutting": "ˈkʌtɪŋ", "cuts": "kʌts" },
     "ns3": { "preservation": "ˌprezəˈveɪʃn", "preserved": "prɪˈzɜːvd", "mind": "maɪnd", "feed": "fiːd", "feeding": "ˈfiːdɪŋ", "carry": "ˈkæri", "carrying": "ˈkæriɪŋ", "neighbour": "ˈneɪbə", "lucky": "ˈlʌki", "friendly": "ˈfrendli", "patient": "ˈpeɪʃnt", "funny": "ˈfʌni", "guard": "ɡɑːd", "repair": "rɪˈpeə" },
@@ -132,6 +132,7 @@
     "ns9": { "anxious": "ˈæŋkʃəs", "anxiously": "ˈæŋkʃəsli", "firstly": "ˈfɜːstli", "addition": "əˈdɪʃn", "finally": "ˈfaɪnəli", "lemon": "ˈlemən", "lemons": "ˈlemənz", "melon": "ˈmelən", "melons": "ˈmelənz", "pardon": "ˈpɑːdn", "beg": "beɡ", "station": "ˈsteɪʃn", "way": "weɪ", "list": "lɪst", "balance": "ˈbæləns", "communication": "kəˌmjuːnɪˈkeɪʃn" }
   },
   "khac": {
+    "kitten": "ˈkɪtn",
     "roses": "ˈrəʊzɪz", "nurse": "nɜːs", "boat": "bəʊt", "planet": "ˈplænɪt",
     "pizza": "ˈpiːtsə", "Italian": "ɪˈtæliən", "italian": "ɪˈtæliən",
     "let": "let", "through": "θruː", "learnt": "lɜːnt", "chair": "tʃeə", "pages": "ˈpeɪdʒɪz",

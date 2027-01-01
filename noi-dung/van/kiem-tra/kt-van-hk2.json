@@ -1,0 +1,2099 @@
+{
+ "id": "kt-van-hk2",
+ "ten": "Kiểm tra học kì 2",
+ "phut": 90,
+ "buoi": [
+  25,
+  65
+ ],
+ "chup": 5,
+ "trang": 6,
+ "phan": [
+  {
+   "ten": "Đọc hiểu",
+   "dang": "doc",
+   "diem": 0.5,
+   "lay": [
+    {
+     "cau": [
+      2,
+      2,
+      2
+     ]
+    }
+   ]
+  },
+  {
+   "ten": "Viết vào vở",
+   "bai": [
+    {
+     "ten": "Câu 7",
+     "diem": 1
+    },
+    {
+     "ten": "Câu 8",
+     "diem": 2
+    },
+    {
+     "ten": "Câu 9",
+     "diem": 4
+    }
+   ]
+  }
+ ],
+ "thang": {
+  "ngan-xh": {
+   "uu_tien": [
+    1,
+    0
+   ],
+   "muc": [
+    {
+     "ten": "Trả lời thẳng",
+     "diem": 0.5,
+     "dat": "Đọc hai, ba câu đầu là biết con trả lời thế nào, và cả câu trả lời giữ đúng ý ấy. Đồng ý một phần mà nói rõ phần nào thì vẫn đạt.",
+     "nua": "Có trả lời nhưng lửng lơ, như “cũng có phần đúng” rồi thôi, hay phải đọc tới cuối mới đoán ra; hoặc tới cuối lại nói ngược câu đầu.",
+     "chua": "Không trả lời điều đề hỏi, chỉ kể lại hay khen bài đọc.",
+     "khen": "Con trả lời thẳng ngay câu đầu và giữ đúng ý tới cuối.",
+     "sua": "Con trả lời thẳng điều đề hỏi ngay ở câu đầu, rồi giữ đúng ý ấy tới câu cuối.",
+     "sua_ngan": "trả lời thẳng điều đề hỏi ngay câu đầu"
+    },
+    {
+     "ten": "Lí do và chuyện thật",
+     "diem": 0.5,
+     "dat": "Con nói được vì sao **và** kể một chuyện thật, có ai, có việc gì. Lí do phải viết thành câu, trả lời được chữ “vì sao”, lí do ai cũng nghĩ ra cũng tính; chỉ viết vui, sợ, nhớ mãi thì chưa phải lí do.",
+     "nua": "Chỉ có lí do; hoặc chỉ có chuyện; hoặc có cả hai mà chuyện còn chung chung, như “nhiều bạn”, “mọi người”, không rõ ai, việc gì.",
+     "chua": "Không có lí do, cũng không có chuyện thật.",
+     "khen": "Con có lí do rõ ràng, lại có chuyện thật đi kèm nên đọc rất tin.",
+     "sua": "Con thêm cho đủ hai thứ: vì sao con nghĩ thế, và một chuyện thật có ai, có việc gì.",
+     "sua_ngan": "nói rõ vì sao và kể một chuyện thật"
+    }
+   ]
+  },
+  "doan-vh": {
+   "uu_tien": [
+    2,
+    3,
+    1,
+    0,
+    5,
+    4
+   ],
+   "muc": [
+    {
+     "ten": "Một đoạn, đủ dài",
+     "diem": 0.25,
+     "dat": "Viết liền một mạch, không xuống dòng giữa chừng, dài chừng 160 đến 240 chữ, tức là khoảng 15 đến 22 dòng vở. Lệch một, hai chục chữ thì bỏ qua.",
+     "chua": "Tách thành hai, ba đoạn, hoặc quá ngắn, quá dài.",
+     "khen": "Con viết liền một đoạn, độ dài vừa đẹp.",
+     "sua": "Con viết liền một mạch, đừng xuống dòng giữa chừng, và giữ khoảng hai trăm chữ.",
+     "sua_ngan": "viết liền một đoạn, khoảng hai trăm chữ"
+    },
+    {
+     "ten": "Câu đầu đúng đề",
+     "diem": 0.25,
+     "dat": "Câu đầu có tên bài, và trả lời thẳng điều đề hỏi.",
+     "chua": "Thiếu tên bài, hoặc câu đầu chưa nói tới điều đề hỏi, phải đọc sang câu sau mới biết.",
+     "khen": "Con viết câu đầu có tên bài và nói đúng điều đề hỏi.",
+     "sua": "Con viết lại câu đầu cho có tên bài và trả lời thẳng điều đề hỏi.",
+     "sua_ngan": "câu đầu có tên bài và trả lời thẳng đề"
+    },
+    {
+     "ten": "Hiểu đúng, hiểu sâu",
+     "diem": 0.5,
+     "dat": "Con hiểu đúng điều đề hỏi **và** nói được điều nằm bên trong, không chỉ thấy bề ngoài. Hiểu khác bài mẫu mà có chữ trong bài làm chứng thì vẫn đạt.",
+     "nua": "Hiểu đúng mà mới nói bề ngoài, một nét chung chung; hoặc phần lớn là kể lại, diễn lại bài, ý bên trong chỉ lướt qua một câu. Ý chính đúng mà hiểu ngược một chi tiết thì cũng là một nửa.",
+     "chua": "Hiểu trái với bài, hoặc chỉ chép lại lời trong bài rồi khen hay, cảm động.",
+     "khen": "Con hiểu đúng, lại nói được cả điều nằm bên trong.",
+     "sua": "Con nói thêm: chi tiết ấy, chữ ấy cho ta hiểu điều gì sâu hơn.",
+     "sua_ngan": "nói rõ điều nằm bên trong chi tiết"
+    },
+    {
+     "ten": "Hay ở chỗ nào",
+     "diem": 0.5,
+     "dat": "Con chọn từ hai chỗ, chép đúng chữ trong ngoặc kép, chỗ nào cũng nói nhờ chữ ấy mà thấy được gì, nói trước hay nói sau chỗ chép đều tính. Chỗ chép sai chữ hay quên ngoặc kép thì bỏ chỗ ấy, đếm những chỗ còn lại.",
+     "nua": "Chỉ một chỗ làm đủ như thế; hoặc gọi đúng tên phép ở hai chỗ mà chưa nói thấy gì.",
+     "chua": "Không chép chữ nào của bài; hoặc chép một hay nhiều chỗ mà chỉ khen hay, không nói nhờ chữ ấy thấy được gì; hoặc mới gọi tên phép ở một chỗ rồi bỏ đó.",
+     "khen": "Con chọn đúng chữ đáng nói, chép đúng và chỉ ra được chữ ấy hay ở đâu.",
+     "sua": "Con chọn hai chỗ trong bài, chép đúng chữ vào ngoặc kép, rồi viết: nhờ chữ ấy em thấy gì.",
+     "sua_ngan": "chọn hai chỗ, chép đúng chữ, nói nhờ chữ ấy thấy gì"
+    },
+    {
+     "ten": "Câu và chữ",
+     "diem": 0.25,
+     "dat": "Câu nào đọc lên cũng trọn ý, cả đoạn sai không quá 3 lỗi chính tả. Câu ngắn nối tiếp câu ngay trước, đọc liền vẫn hiểu, thì không phải câu cụt. Một chữ sai nhiều lần tính một lỗi, dấu đặt lệch chỗ không tính.",
+     "chua": "Có câu đọc lên thấy cụt, hoặc sai hơn 3 lỗi chính tả.",
+     "khen": "Con viết câu nào cũng trọn ý, chữ đúng chính tả.",
+     "sua": "Con đọc to cả đoạn lên, câu nào nghe cụt thì nối lại, chữ nào ngờ ngợ thì tra lại.",
+     "sua_ngan": "đọc to để sửa câu cụt và lỗi chính tả"
+    },
+    {
+     "ten": "Nét riêng",
+     "diem": 0.25,
+     "dat": "Có ít nhất một câu chỉ con mới viết được: một chuyện nhỏ, một cách nói lạ, một điều con tự thấy.",
+     "chua": "Câu nào cũng quen quen, đem sang bài của bạn khác vẫn vừa.",
+     "khen": "Con có một câu chỉ con mới viết được, đọc là nhận ra con ngay.",
+     "sua": "Con thêm một câu của riêng mình: một điều con tự thấy, tự nhớ, đừng dùng câu ai cũng viết.",
+     "sua_ngan": "thêm một câu của riêng em"
+    }
+   ]
+  },
+  "doan-xh": {
+   "uu_tien": [
+    2,
+    3,
+    1,
+    0,
+    5,
+    4
+   ],
+   "muc": [
+    {
+     "ten": "Một đoạn, đủ dài",
+     "diem": 0.25,
+     "dat": "Viết liền một mạch, không xuống dòng giữa chừng, dài chừng 160 đến 240 chữ, tức là khoảng 15 đến 22 dòng vở. Lệch một, hai chục chữ thì bỏ qua.",
+     "chua": "Tách thành hai, ba đoạn, hoặc quá ngắn, quá dài.",
+     "khen": "Con viết liền một đoạn, độ dài vừa đẹp.",
+     "sua": "Con viết liền một mạch, đừng xuống dòng giữa chừng, và giữ khoảng hai trăm chữ.",
+     "sua_ngan": "viết liền một đoạn, khoảng hai trăm chữ"
+    },
+    {
+     "ten": "Câu đầu đúng đề",
+     "diem": 0.25,
+     "dat": "Đọc một mình câu đầu cũng biết đề hỏi chuyện gì và con nghĩ sao.",
+     "chua": "Mở đầu bằng chuyện khác; hoặc câu đầu chưa nói tới điều đề hỏi, phải đọc sang câu sau mới biết.",
+     "khen": "Con viết câu đầu nói đúng điều đề hỏi.",
+     "sua": "Con viết lại câu đầu, nói ngay chuyện đề hỏi và con nghĩ thế nào.",
+     "sua_ngan": "câu đầu nói ngay điều đề hỏi"
+    },
+    {
+     "ten": "Ý kiến và lí do",
+     "diem": 0.5,
+     "dat": "Có từ hai lí do khác nhau, lí do nào cũng dính tới chuyện đề hỏi.",
+     "nua": "Chỉ có một lí do, hoặc hai lí do mà nói cùng một ý bằng lời khác.",
+     "chua": "Chỉ khen chê, không nói vì sao.",
+     "khen": "Con nêu được hai lí do khác nhau, đọc thấy thuyết phục.",
+     "sua": "Con tìm đủ hai lí do khác nhau. Cứ nêu một lí do rồi hỏi: còn vì sao nữa?",
+     "sua_ngan": "nêu đủ hai lí do khác nhau"
+    },
+    {
+     "ten": "Bằng chứng",
+     "diem": 0.5,
+     "dat": "Có hai chuyện thật, mỗi lí do một chuyện, đọc lên biết ai, lúc nào, việc gì, và chuyện nào cũng đỡ đúng cho lí do.",
+     "nua": "Mới có một chuyện như thế; hoặc có hai chuyện mà kể thiếu ai, lúc nào, việc gì; hoặc chuyện chưa ăn khớp với lí do.",
+     "chua": "Không có chuyện của người nào cụ thể, chỉ có “nhiều người”, “ai cũng biết”, “khoa học đã chứng minh”.",
+     "khen": "Con đưa chuyện thật, có người, có lúc, có việc, rất đáng tin.",
+     "sua": "Con thêm chuyện thật cho lí do: ai, lúc nào, làm việc gì, kết quả ra sao.",
+     "sua_ngan": "thêm chuyện thật có người, có lúc, có việc"
+    },
+    {
+     "ten": "Câu và chữ",
+     "diem": 0.25,
+     "dat": "Câu nào đọc lên cũng trọn ý, cả đoạn sai không quá 3 lỗi chính tả. Câu ngắn nối tiếp câu ngay trước, đọc liền vẫn hiểu, thì không phải câu cụt. Một chữ sai nhiều lần tính một lỗi, dấu đặt lệch chỗ không tính.",
+     "chua": "Có câu đọc lên thấy cụt, hoặc sai hơn 3 lỗi chính tả.",
+     "khen": "Con viết câu nào cũng trọn ý, chữ đúng chính tả.",
+     "sua": "Con đọc to cả đoạn lên, câu nào nghe cụt thì nối lại, chữ nào ngờ ngợ thì tra lại.",
+     "sua_ngan": "đọc to để sửa câu cụt và lỗi chính tả"
+    },
+    {
+     "ten": "Nét riêng",
+     "diem": 0.25,
+     "dat": "Có ít nhất một câu chỉ con mới viết được: một chuyện nhỏ, một cách nói lạ, một điều con tự thấy.",
+     "chua": "Câu nào cũng quen quen, đem sang bài của bạn khác vẫn vừa.",
+     "khen": "Con có một câu chỉ con mới viết được, đọc là nhận ra con ngay.",
+     "sua": "Con thêm một câu của riêng mình: một điều con tự thấy, tự nhớ, đừng dùng câu ai cũng viết.",
+     "sua_ngan": "thêm một câu của riêng em"
+    }
+   ]
+  },
+  "bai-vh": {
+   "uu_tien": [
+    4,
+    2,
+    3,
+    1,
+    0,
+    6,
+    5
+   ],
+   "muc": [
+    {
+     "ten": "Đủ ba phần, đủ dài",
+     "diem": 0.5,
+     "dat": "Có mở bài, thân bài, kết bài; thân bài tách thành vài đoạn; cả bài dài chừng 340 đến 480 chữ, khoảng 30 đến 45 dòng vở. Lệch một, hai chục chữ thì bỏ qua.",
+     "nua": "Có đủ ba phần nhưng ngắn quá hoặc dài quá; hoặc thân bài dồn hết vào một đoạn; mắc cả hai lỗi cũng vẫn là một nửa. Hoặc có câu kết mà viết dính vào đoạn cuối của thân bài.",
+     "chua": "Thiếu mở bài hay kết bài, hoặc cả bài viết liền một khối.",
+     "khen": "Con viết đủ mở, thân, kết, dài vừa đẹp.",
+     "sua": "Con xem lại cho đủ mở, thân, kết, xong một ý thì xuống dòng, và đếm lại số chữ.",
+     "sua_ngan": "đủ mở, thân, kết, mỗi ý một đoạn, đếm lại số chữ"
+    },
+    {
+     "ten": "Mở bài",
+     "diem": 0.25,
+     "dat": "Đọc riêng mở bài đã biết tên tác phẩm, tên tác giả nếu đề có ghi, và cả bài gửi điều gì. Có nói tới một tình cảm, một nét tính của người trong tác phẩm (thương con, giữ lời, yêu nghề…) là được, dù câu ấy viết “nói về”. Bài viết liền một khối thì đọc câu đầu.",
+     "chua": "Thiếu tên tác phẩm hay tên tác giả; hoặc chỉ khen hay, chỉ nói tác phẩm viết về ai, về vật gì.",
+     "khen": "Con mở bài gọi đúng tên tác phẩm, lại nói đúng điều cả bài gửi.",
+     "sua": "Con xem lại mở bài còn thiếu gì: tên tác phẩm, tên tác giả nếu đề có ghi, hay một câu nói cả bài gửi điều gì.",
+     "sua_ngan": "mở bài đủ tên tác phẩm, tác giả, điều cả bài gửi"
+    },
+    {
+     "ten": "Tác phẩm gửi gắm điều gì",
+     "diem": 1,
+     "dat": "Ở thân bài, con nói được từ hai điều khác nhau về tình cảm, suy nghĩ hay tính nết của người trong tác phẩm, điều nào cũng có một chữ hay một việc trong tác phẩm làm chứng. Hiểu khác bài mẫu mà có chữ làm chứng thì vẫn tính. Câu ấy nằm ở đoạn nào của thân bài cũng được. Điều chỉ nói bằng chữ chung như “buồn”, “tốt bụng” thì không đếm.",
+     "nua": "Mới được một điều như thế; hoặc nói đúng mà không dựa vào chữ nào, việc nào; hoặc có làm chứng mà chỉ nói được những chữ chung như “buồn”, “tốt bụng”.",
+     "chua": "Cả bài chỉ kể lại, chỉ khen hay, hoặc hiểu trái với tác phẩm.",
+     "khen": "Con hiểu đúng điều tác phẩm gửi, điều nào cũng có chữ trong bài làm chứng.",
+     "sua": "Con xem lại từng đoạn thân bài: việc ấy, chữ ấy cho thấy trong lòng người ta có gì? Viết thêm câu trả lời.",
+     "sua_ngan": "nói rõ trong lòng người ta có gì, có chữ trong bài làm chứng"
+    },
+    {
+     "ten": "Hay ở chỗ nào",
+     "diem": 1,
+     "dat": "Có từ hai chỗ, mỗi chỗ đủ hai việc: **chỉ ra** một chữ chép trong ngoặc kép hay tên một cách viết (so sánh, chữ lặp, thể thơ, cái kết…), **và nói** nhờ thế mà thấy, nghe hay hiểu được gì. Viết “chữ … cho thấy …” là đủ; câu nói ấy đứng ngay sau chỗ chép cũng tính. Nói gọn mà đúng tâm trạng, tính nết ở ngay chỗ ấy, như “cho thấy ông rất vui vẻ, yêu đời”, vẫn tính. Chỉ kể tiếp, chỉ khen “rất hay”, chỉ nói mỗi chữ “buồn” thì chưa. Không chép chữ, không gọi tên cách viết thì tính ở mục trên thôi. Câu đã tính ở mục trên, ở đây vẫn tính.",
+     "nua": "Mới một chỗ đủ như thế; hoặc gọi tên từ hai cách viết mà chỉ khen “rất hay”, “sinh động”, “nhấn mạnh”, hay gọi tên rồi bỏ đó.",
+     "chua": "Không nói gì tới cách viết; hoặc gọi tên đúng một cách rồi chỉ khen. Chữ bài nào cũng dùng được, như “ngôn ngữ”, “hình ảnh”, “giọng văn”, không tính là gọi tên.",
+     "khen": "Con chỉ ra được chỗ hay, lại nói được nhờ đâu mà hay.",
+     "sua": "Con chọn hai chỗ viết hay, gọi tên cách viết, rồi nói nhờ thế con thấy, con nghe được gì.",
+     "sua_ngan": "gọi tên hai cách viết, nói nhờ thế được gì"
+    },
+    {
+     "ten": "Chép đúng chữ, không kể lại",
+     "diem": 0.5,
+     "dat": "Có từ ba chỗ chép đúng chữ của tác phẩm, để trong ngoặc kép, **và** không có ba câu liền nhau chỉ kể. Câu chỉ kể là câu che đi thì người đã đọc tác phẩm chẳng mất gì, kể cả câu chỉ trỏ ra một chữ rồi bỏ đó. Câu vừa nhắc việc vừa nói việc ấy cho thấy gì thì không phải câu chỉ kể. Chép hai dòng mà sai một dòng thì bỏ dòng sai, đếm những chỗ còn lại. Thơ thì mỗi dòng chép đúng tính một chỗ.",
+     "nua": "Đủ ba chỗ chép mà vẫn có ba câu liền chỉ kể; hoặc mới một, hai chỗ chép nhưng không có ba câu liền chỉ kể.",
+     "chua": "Không chép chữ nào; hoặc mới một, hai chỗ chép mà lại có ba câu liền chỉ kể. Tên tác phẩm, hay một chữ nằm trong dòng đã chép ở trên, không tính là chỗ chép mới. Chuyện của riêng con không tính là kể.",
+     "khen": "Con chép đúng chữ làm chứng, và không sa vào kể lại.",
+     "sua": "Con tìm chỗ mấy câu liền chỉ kể, gạch bớt, giữ một việc, chép đúng chữ rồi nói việc ấy cho thấy gì.",
+     "sua_ngan": "bớt câu kể, chép đúng chữ rồi nói chữ ấy cho thấy gì"
+    },
+    {
+     "ten": "Câu và chữ",
+     "diem": 0.25,
+     "dat": "Câu nào đọc lên cũng trọn ý, cả bài sai không quá 5 lỗi chính tả. Câu ngắn nối tiếp câu ngay trước, đọc liền vẫn hiểu, thì không phải câu cụt. Một chữ sai nhiều lần tính một lỗi, dấu đặt lệch chỗ không tính.",
+     "chua": "Có câu đọc lên thấy cụt, hoặc sai hơn 5 lỗi chính tả.",
+     "khen": "Con viết câu nào cũng trọn ý, chữ đúng chính tả.",
+     "sua": "Con đọc to cả bài lên, câu nào nghe cụt thì nối lại, chữ nào ngờ ngợ thì tra lại.",
+     "sua_ngan": "đọc to để sửa câu cụt và lỗi chính tả"
+    },
+    {
+     "ten": "Nét riêng",
+     "diem": 0.5,
+     "dat": "Có một chuyện của con hay của người con quen, dính tới điều đang bàn, kể liền từ hai câu trở lên (hay một câu dài có vài việc nối nhau); hoặc có hai điều nhỏ khác nhau chỉ con mới viết được: một chuyện nhắc một câu, một cách hiểu, một cách nói của con. Câu ai cũng viết được như “em rất thương”, “em sẽ cố gắng”, hay câu hứa đứng sau chuyện, thì không tính.",
+     "nua": "Chỉ có một điều nhỏ như thế. Bài đã lạc sang chuyện khác đề thì nhiều nhất là một nửa.",
+     "chua": "Không có điều nào của riêng con, đem cả bài sang tên bạn khác vẫn vừa.",
+     "khen": "Con có những điều chỉ con mới viết được.",
+     "sua": "Con thay vài câu ai cũng viết được bằng điều chính con nhớ, con thấy, con nghĩ.",
+     "sua_ngan": "thêm vài câu của riêng em"
+    }
+   ]
+  },
+  "bai-xh": {
+   "uu_tien": [
+    5,
+    6,
+    4,
+    3,
+    1,
+    2,
+    0,
+    8,
+    7
+   ],
+   "muc": [
+    {
+     "ten": "Đủ ba phần, đủ dài",
+     "diem": 0.5,
+     "dat": "Có mở bài, thân bài, kết bài; thân bài tách thành vài đoạn; cả bài dài chừng 340 đến 480 chữ, khoảng 30 đến 45 dòng vở. Lệch một, hai chục chữ thì bỏ qua.",
+     "nua": "Có đủ ba phần nhưng ngắn quá hoặc dài quá; hoặc thân bài dồn hết vào một đoạn; mắc cả hai lỗi cũng vẫn là một nửa. Hoặc có câu kết mà viết dính vào đoạn cuối của thân bài.",
+     "chua": "Thiếu mở bài hay kết bài, hoặc cả bài viết liền một khối.",
+     "khen": "Con viết đủ mở, thân, kết, dài vừa đẹp.",
+     "sua": "Con xem lại cho đủ mở, thân, kết, xong một ý thì xuống dòng, và đếm lại số chữ.",
+     "sua_ngan": "đủ mở, thân, kết, mỗi ý một đoạn, đếm lại số chữ"
+    },
+    {
+     "ten": "Mở bài đúng vấn đề",
+     "diem": 0.25,
+     "dat": "Đọc riêng mở bài cũng biết con bàn chuyện gì, đúng chuyện đề giao. Bài viết liền một khối thì đọc câu đầu.",
+     "chua": "Đọc hết mở bài vẫn chưa biết con bàn chuyện gì, hoặc nói chuyện rộng hơn đề nhiều.",
+     "khen": "Con mở bài nói trúng ngay chuyện đề giao.",
+     "sua": "Con thêm vào mở bài một câu nói rõ vấn đề, dùng đúng chữ của đề.",
+     "sua_ngan": "nói rõ vấn đề ngay trong mở bài"
+    },
+    {
+     "ten": "Giải thích vấn đề",
+     "diem": 0.25,
+     "dat": "Có ít nhất một câu nói rõ vấn đề ấy là gì, hoặc gồm những việc nào.",
+     "chua": "Vào khen chê ngay, không có câu nào giải thích. Câu kể chuyện đang diễn ra thì tính ở mục sau, không tính ở đây.",
+     "khen": "Con giải thích vấn đề rất dễ hiểu.",
+     "sua": "Con thêm một câu giải thích: chuyện ấy là gì, gồm những việc nào.",
+     "sua_ngan": "thêm một câu giải thích vấn đề là gì"
+    },
+    {
+     "ten": "Trông thế nào, Vì đâu, Hại gì",
+     "diem": 0.5,
+     "dat": "Có đủ cả ba: kể được ít nhất một việc cụ thể đang diễn ra, nói vì sao có, và nói hại ai, hại gì. Cả ba điều phải là của chính việc đề đang bàn.",
+     "nua": "Có hai trong ba điều ấy. Chỉ nói “có nhiều”, “rất phổ biến” thì chưa phải kể việc cụ thể.",
+     "chua": "Chỉ có một điều, hoặc chỉ chê chung chung.",
+     "khen": "Con nói đủ chuyện ấy trông thế nào, vì đâu mà có, hại những gì.",
+     "sua": "Con xem ba câu hỏi trông thế nào, vì đâu, hại gì, câu nào chưa trả lời thì viết thêm.",
+     "sua_ngan": "trả lời đủ ba câu: trông thế nào, vì đâu, hại gì"
+    },
+    {
+     "ten": "Bằng chứng thật",
+     "diem": 0.5,
+     "dat": "Có ít nhất một chuyện thật đọc lên biết ai (chính con cũng được), việc gì, kết quả ra sao, kể một câu cũng được; hoặc một con số, một tin có nói lấy ở đâu.",
+     "nua": "Có nhắc một chuyện thật nhưng kể thiếu một hay vài điều ấy, kể cả cảnh thật ở trường con, xóm con mà không rõ ai; hoặc chuyện đủ mà không cho thấy cái hại của việc đề đang bàn.",
+     "chua": "Chỉ có “nhiều người”, “ai cũng biết”, hoặc con số không biết ở đâu ra.",
+     "khen": "Con đưa được chuyện thật, đọc là tin.",
+     "sua": "Con thêm một chuyện thật con biết: ai, việc gì, kết quả ra sao.",
+     "sua_ngan": "thêm một chuyện thật có người, có việc, có kết quả"
+    },
+    {
+     "ten": "Đáp ý trái chiều",
+     "diem": 0.25,
+     "dat": "Có nhắc ý của người nghĩ khác, và đáp trúng điều họ nói: họ chê đắt thì đáp chuyện tiền, họ bảo chật thì đáp chuyện chỗ.",
+     "chua": "Không nhắc tới ai nghĩ khác; nhắc mà quên đáp, hay đáp sang chuyện khác (họ chê đắt, con đáp “sức khoẻ là quý”); hoặc chỉ chê người ta, hay chỉ bảo ý ấy sai mà không nói vì sao.",
+     "khen": "Con nói hộ được người nghĩ khác, rồi đáp lại rất trúng.",
+     "sua": "Con thêm một đoạn ngắn: có người bảo gì, rồi đáp trúng điều họ nói.",
+     "sua_ngan": "thêm ý của người nghĩ khác và lời đáp trúng ý ấy"
+    },
+    {
+     "ten": "Giải pháp làm được",
+     "diem": 1,
+     "dat": "Có ít nhất hai giải pháp mà mỗi cái đọc lên đều biết ai làm, làm thế nào, và được kết quả gì. Kết quả phải viết ra thành chữ, việc đã thành hay sẽ thành đều được: “hộp đồ bày sẵn nên ra chơi ai cũng thử” là kết quả, “hôm nào lười cũng có người gọi” cũng là kết quả, “sẽ tốt hơn nhiều” thì chưa. Có thêm cái thứ ba kể thiếu, hay câu khuyên chung, cũng không trừ.",
+     "nua": "Có ít nhất một giải pháp biết ai làm, làm gì, nhưng chưa đủ như trên.",
+     "chua": "Không có giải pháp, hoặc chỉ khuyên chung: nâng cao ý thức, tuyên truyền, “Nhà nước xử lí nghiêm”, cố gắng.",
+     "khen": "Con đưa giải pháp có người làm, có cách làm, có kết quả.",
+     "sua": "Con viết lại phần giải pháp cho đủ ba điều: ai làm, làm thế nào, được kết quả gì.",
+     "sua_ngan": "giải pháp nào cũng đủ ai làm, làm thế nào, kết quả gì"
+    },
+    {
+     "ten": "Câu và chữ",
+     "diem": 0.25,
+     "dat": "Câu nào đọc lên cũng trọn ý, cả bài sai không quá 5 lỗi chính tả. Câu ngắn nối tiếp câu ngay trước, đọc liền vẫn hiểu, thì không phải câu cụt. Một chữ sai nhiều lần tính một lỗi, dấu đặt lệch chỗ không tính.",
+     "chua": "Có câu đọc lên thấy cụt, hoặc sai hơn 5 lỗi chính tả.",
+     "khen": "Con viết câu nào cũng trọn ý, chữ đúng chính tả.",
+     "sua": "Con đọc to cả bài lên, câu nào nghe cụt thì nối lại, chữ nào ngờ ngợ thì tra lại.",
+     "sua_ngan": "đọc to để sửa câu cụt và lỗi chính tả"
+    },
+    {
+     "ten": "Nét riêng",
+     "diem": 0.5,
+     "dat": "Có một chuyện của con hay của người con quen, dính tới điều đang bàn, kể liền từ hai câu trở lên (hay một câu dài có vài việc nối nhau); hoặc có hai điều nhỏ khác nhau chỉ con mới viết được: một chuyện nhắc một câu, một chi tiết con tự để ý, một cách nói của con. Cảnh ai đi qua cũng thấy, điều nhà nào cũng nói được thì chưa tính. Nhắc lại chuyện cũ ở đoạn khác thì không đếm thêm. Điều đã được điểm ở mục khác thì ở đây vẫn tính.",
+     "nua": "Chỉ có một điều nhỏ như thế. Hoặc chuyện thật là của con mà cái hại, cái lợi trong chuyện đến từ việc khác với đề. Bài đã lạc sang chuyện khác đề thì nhiều nhất là một nửa.",
+     "chua": "Không có điều nào của riêng con, đem cả bài sang tên bạn khác vẫn vừa.",
+     "khen": "Con có những điều chỉ con mới viết được.",
+     "sua": "Con thay vài câu chung chung bằng điều chính con thấy, con nghĩ.",
+     "sua_ngan": "thêm vài câu của riêng em"
+    }
+   ]
+  }
+ },
+ "bo_de": [
+  {
+   "y": "a",
+   "bai": [
+    {
+     "thang": "ngan-xh",
+     "doc": "Theo em, lúc đang làm việc mệt, hát lên có giúp gì cho mình không? Trả lời trong 5 đến 7 dòng: nói rõ vì sao, rồi kể gọn một chuyện thật của em hay của người em biết.",
+     "dan": [
+      "5 đến 7 dòng",
+      "Chừng 7 phút"
+     ],
+     "dem": [
+      45,
+      100,
+      75
+     ],
+     "mau": [
+      "Theo em, có giúp nhiều. Vì mải hát thì mình quên nhìn đồng hồ, tay cứ thế mà làm. Hè rồi, bà giao cho em với chị Lan hai rổ lạc phải bóc. Được một lúc, đầu ngón tay đau, hai chị em cứ thở dài. Chị Lan cất giọng hát, em hát theo, hết bài này sang bài khác. Lúc bà ra gọi ăn cơm thì rổ thứ hai đã cạn."
+     ],
+     "cham": [
+      "Có, không, hay tuỳ việc đều được, miễn là nói rõ. Ví dụ: hát lúc nhổ cỏ thì vui, hát lúc làm Toán thì rối.",
+      "Vì sao, ví dụ: quên mệt, làm đều tay, mải hát nên quên đếm giờ; hay: mất tập trung, làm phiền người bên cạnh. Chỉ viết “vì vui” thì chưa thành lí do."
+     ]
+    },
+    {
+     "thang": "doan-xh",
+     "doc": "Viết đoạn văn (khoảng 200 chữ) trình bày suy nghĩ của em về việc cần tôn trọng nét riêng của người khác, như giọng nói, sở thích, cách nghĩ.",
+     "dan": [
+      "Một đoạn, khoảng 200 chữ",
+      "Chừng 18 phút"
+     ],
+     "dem": [
+      160,
+      240,
+      200
+     ],
+     "mau": [
+      "Ai cũng có một nét riêng, và tôn trọng nét riêng ấy là để người ta được yên tâm làm chính mình. Hồi đầu năm, bạn Hà ở Nghệ An chuyển tới lớp em, hễ mở miệng là có mấy bạn nói lại theo giọng ấy rồi cười. Hà đâm ra ít nói, cô gọi cũng chỉ lắc đầu. Hôm lớp nói chuyện về quê hương, cô nhờ Hà đọc một bài ca dao bằng đúng giọng quê mình. Cả lớp im phắc. Từ đó không ai trêu nữa, mà Hà lại hay giơ tay. Tôn trọng nét riêng còn có lợi cho cả nhóm, vì mỗi người thấy được một thứ người khác bỏ sót. Nam ngồi đâu cũng vẽ, hay bị chê là lơ đãng. Hôm tổ em làm áp phích giới thiệu sách, ai cũng lo viết cho đầy, chỉ Nam nhận ra tờ giấy đặc chữ, chẳng có chỗ cho mắt nghỉ. Bạn vẽ một đàn kiến bò ngang tờ giấy, và ai tới xem cũng dừng lại chỗ đàn kiến. Có người hỏi: thế nói tục, đi muộn cũng là nét riêng à? Không. Nét riêng là cái khác mình mà chẳng hại ai, còn đã làm phiền người khác thì phải góp ý. Giờ gặp người khác mình, em tập hỏi “Sao cậu thích thế?” trước khi cười."
+     ],
+     "cham": [
+      "",
+      "Câu đầu phải có chuyện nét riêng của mỗi người và ý “nên tôn trọng”, hoặc nói ngay vì sao. Chỉ nói “ai cũng khác nhau” thì chưa.",
+      "Ví dụ hai lí do khác nhau: người ta được tự tin là mình; nhóm có thêm cách nhìn; mình học được điều mới; bớt cãi cọ, tổn thương. “Vui hơn” và “hạnh phúc hơn” là một lí do nói hai lần.",
+      "Ví dụ: “nhiều người bị chê nên buồn bã” chưa phải chuyện thật, vì không biết ai, việc gì.",
+      "",
+      "Một nét riêng có thật của người con quen, hay của chính con, kể ra được một chi tiết nhỏ là đạt."
+     ],
+     "yeu": {
+      "diem": 1,
+      "bai": [
+       "Xã hội ngày càng phát triển, cuộc sống của con người ngày càng đầy đủ hơn. Trong cuộc sống ấy, mỗi người sinh ra đều mang một vẻ, không ai giống ai. Chúng ta cần phải tôn trọng nét riêng của người khác. Vì khi được tôn trọng, người ta mới dám sống đúng là mình, không phải giấu giếm. Ngoài ra, một tập thể có nhiều người khác nhau thì mới có nhiều ý kiến hay để mà chọn. Nếu ai cũng giống ai thì cuộc sống sẽ rất nhàm chán. Vậy mà hiện nay vẫn có nhiều người hay chê bai, cười nhạo người khác chỉ vì họ không giống mình. Việc làm đó thật đáng phê phán. Có người vì bị chê nhiều quá mà trở nên buồn bã, khép kín. Mỗi chúng ta hãy biết lắng nghe, biết cảm thông với mọi người xung quanh. Là học sinh, em sẽ luôn tôn trọng bạn bè, đoàn kết với các bạn trong lớp để cùng nhau tiến bộ."
+      ],
+      "vi": [
+       "Một đoạn liền, đủ dài: 0,25. Câu chữ sạch: 0,25.",
+       "Câu đầu nói chuyện xã hội phát triển, tới câu thứ ba mới vào đề: chưa có điểm.",
+       "Có hai lí do khác nhau, được sống đúng là mình và tập thể có nhiều ý kiến: 0,5.",
+       "Chỉ có “nhiều người”, “có người”, không biết ai, việc gì: chưa có điểm.",
+       "Câu nào cũng quen, chưa có gì của riêng con: chưa có điểm."
+      ]
+     }
+    },
+    {
+     "thang": "bai-vh",
+     "doc": "Viết bài văn (khoảng 400 chữ) phân tích bài thơ “Mùa xuân chín” của Hàn Mặc Tử.",
+     "dan": [
+      "Khoảng 400 chữ",
+      "Chừng 40 phút"
+     ],
+     "dem": [
+      340,
+      480,
+      400
+     ],
+     "mau": [
+      "Có lúc cảnh đang đẹp nhất thì người ta bỗng thấy tiếc. Bài thơ “Mùa xuân chín” của Hàn Mặc Tử nói đúng cái lúc ấy: nhà thơ yêu cảnh xuân, yêu những người đang trẻ, và càng yêu thì càng sợ mất.",
+      "Trước hết là tình yêu của một người nhìn cảnh quê rất kĩ. Ông thấy được cả những đốm nắng “lấm tấm vàng” trên mái tranh. Ông nghe được cả tiếng áo: “Sột soạt gió trêu tà áo biếc”. Chữ “sột soạt” đứng ngay đầu dòng, nên ta nghe thấy tiếng trước rồi mới nhìn ra áo, như có ai vừa đi sát qua mình. Gió mà biết “trêu” thì gió cũng đang vui, và người nghe ra gió trêu chắc còn vui hơn.",
+      "Nhà thơ còn mê cả tiếng hát. “Vắt vẻo” vốn để nói người ngồi trên cành cao, ở đây lại nói tiếng ca, nên ta nghe mà như thấy tiếng hát đang đu đưa giữa núi. Tiếng ca còn “hổn hển”, như người vừa chạy vừa hát. Phải lắng tai lắm mới nghe ra cả hơi thở của người ta như thế.",
+      "Đang vui, lòng ông chợt chùng xuống. Nghe các cô hát trên đồi, ông nghĩ ngay tới ngày mai: “Có kẻ theo chồng bỏ cuộc chơi...”. Lấy chồng là chuyện mừng, vậy mà ông gọi là “bỏ cuộc chơi”, nghe tiếc như lúc đang chơi thì có bạn bị gọi về. Dấu ba chấm để câu thơ lửng ra, như một tiếng thở dài không muốn ai nghe. Em hiểu thêm nhan đề: quả chín là lúc ngọt nhất, mà cũng là lúc sắp rụng.",
+      "Tới khổ cuối, nỗi tiếc thành nỗi nhớ. Khách “sực nhớ làng”, và cả cái làng ấy hiện ra chỉ bằng một người: chị gánh thóc “Dọc bờ sông trắng nắng chang chang”. Ở đầu bài nắng mới “ửng”, tới đây nắng đã gắt, đổ xuống vai người đang gánh nặng. Khách hỏi “năm nay còn gánh thóc” đâu phải để biết chuyện thóc. Khách sợ chị cũng đã đi đâu mất, như các cô trên đồi ngày mai.",
+      "“Mùa xuân chín” tả mùa xuân đúng lúc đẹp nhất, để ta biết quý cái đang có trước khi nó qua. Hồi chị họ em sắp lấy chồng, tối cuối ở nhà, chị ra sân chơi ô ăn quan với lũ em. Chị thua liền hai ván, cười mãi không dứt, rồi tự dưng ngồi im. Lúc ấy em cứ tưởng chị cay cú. Giờ đọc câu thơ “bỏ cuộc chơi”, em nghĩ là em hiểu."
+     ],
+     "cham": [
+      "",
+      "Có tên bài thơ, có tên Hàn Mặc Tử. Điều cả bài gửi: yêu cảnh xuân, yêu cuộc đời, tiếc tuổi trẻ sắp qua, nhớ quê, nhớ người.",
+      "Ví dụ: vui, say trước cảnh xuân; tiếc cho tuổi xuân của các cô gái; nhớ làng, thương chị gánh thóc. Nói được hai điều khác nhau là đạt.",
+      "Ví dụ: “sột soạt” đặt đầu dòng; gió “trêu” là nhân hoá; tiếng ca “vắt vẻo”, “hổn hển”; chữ “chín” ở nhan đề; dấu ba chấm; câu hỏi cuối bài.",
+      "",
+      "",
+      "Một chuyện của con về lúc vui mà chợt tiếc, một người ở quê con nhớ tới, hay một cách hiểu riêng về chữ “chín” đều hợp."
+     ],
+     "yeu": {
+      "diem": 1.75,
+      "bai": [
+       "“Mùa xuân chín” của Hàn Mặc Tử là một bài thơ hay viết về mùa xuân. Bài thơ cho thấy nhà thơ rất yêu cảnh xuân ở làng quê.",
+       "Mở đầu bài thơ là cảnh nắng ửng, khói tan. Hai mái nhà tranh có nắng vàng. Gió thổi vào tà áo, trên giàn thiên lí bóng xuân đã sang. Khổ thơ thứ hai có cỏ xanh tới tận chân trời và có các cô thôn nữ hát trên đồi. Ngày mai sẽ có cô đi lấy chồng. Khổ thứ ba nói về tiếng hát ở lưng chừng núi.",
+       "Khổ cuối nói về một người khách đi xa. Gặp lúc mùa xuân chín, khách nhớ làng: “Lòng trí bâng khuâng sực nhớ làng”. Chữ “sực” cho thấy nỗi nhớ đến rất bất ngờ, khách không định nhớ mà vẫn nhớ. Khách nhớ tới chị gánh thóc bên bờ sông nắng chang chang.",
+       "Bài thơ sử dụng hình ảnh gần gũi, ngôn ngữ giàu sức gợi hình, gợi cảm. Điều đó làm cho bài thơ thêm sinh động và hấp dẫn người đọc.",
+       "Tóm lại, “Mùa xuân chín” là một bài thơ rất hay. Đọc bài thơ, em càng thêm yêu mùa xuân và yêu quê hương đất nước. Em hứa sẽ học thật giỏi để xây dựng quê hương ngày càng giàu đẹp."
+      ],
+      "vi": [
+       "Đủ ba phần nhưng mới chừng 220 chữ: một nửa, 0,25. Mở bài có tên bài, tên tác giả, có tình yêu cảnh xuân ở làng quê: 0,25.",
+       "Thân bài chỉ làm rõ một điều là nỗi nhớ làng đến bất ngờ: một nửa, 0,5.",
+       "Một chỗ là chữ “sực” có nói cho thấy gì, “hình ảnh gần gũi” chỉ là lời khen: một nửa, 0,5.",
+       "Đoạn hai kể liền sáu câu, cả bài mới chép một chỗ: chưa có điểm.",
+       "Câu chữ sạch: 0,25. Kết bài câu nào cũng quen, chưa có gì của riêng con: chưa có điểm."
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "y": "b",
+   "bai": [
+    {
+     "thang": "ngan-xh",
+     "doc": "Bài kêu gọi viết: “Những người đã biết chữ hãy dạy cho những người chưa biết chữ”. Theo em, khi chỉ bài cho bạn, người chỉ có được lợi gì không? Trả lời trong 5 đến 7 dòng: nói rõ vì sao, rồi kể gọn một chuyện thật của em hay của người em biết.",
+     "dan": [
+      "5 đến 7 dòng",
+      "Chừng 7 phút"
+     ],
+     "dem": [
+      45,
+      100,
+      75
+     ],
+     "mau": [
+      "Theo em, người chỉ bài cũng được lợi, mà lợi nhiều. Vì muốn nói cho bạn hiểu thì mình phải tìm ra chỗ chính mình còn lơ mơ. Tuần trước, Minh hỏi em vì sao âm nhân âm lại ra dương. Bài nào em cũng làm đúng, vậy mà đứng ngẩn ra, không nói được. Tối ấy em giở lại sách, vẽ hẳn một trục số, sáng sau mới dám giảng cho Minh. Giờ ai hỏi lại câu ấy, em nói được ngay."
+     ],
+     "cham": [
+      "Có, không, hay có một phần đều được, miễn là nói rõ. Nói được một cái lợi ngay câu đầu càng tốt.",
+      "Cái lợi con nêu ra chính là câu trả lời “vì sao”. Chuyện phải có người được chỉ và việc được chỉ, môn gì, việc gì cũng tính, kể cả dạy em buộc dây giày, **và** cho thấy người chỉ được gì. Chuyện chỉ nói cái lợi của người được chỉ thì mục này một nửa."
+     ]
+    },
+    {
+     "thang": "doan-vh",
+     "doc": "Viết đoạn văn (khoảng 200 chữ) phân tích tình cảm của Bác Hồ với những người dân chưa biết chữ, thể hiện trong đoạn trích “Chống nạn thất học”.",
+     "dan": [
+      "Một đoạn, khoảng 200 chữ",
+      "Chừng 18 phút"
+     ],
+     "dem": [
+      160,
+      240,
+      200
+     ],
+     "mau": [
+      "Qua đoạn trích “Chống nạn thất học”, em thấy Bác Hồ thương người không biết chữ mà không hề coi thường họ. Bác nói trước hết tới kẻ đã gây ra nạn mù chữ: chúng “không muốn cho dân ta biết chữ để dễ lừa dối dân ta”. Nghe thế, người mù chữ bớt tủi, vì lỗi đâu phải tại mình lười. Bác còn lo cho mỗi người có sẵn một ông thầy ở ngay trong nhà: “Vợ chưa biết thì chồng bảo, em chưa biết thì anh bảo, cha mẹ không biết thì con bảo”. Câu văn cứ “chưa biết thì… bảo” lặp đi lặp lại, nghe như Bác đang đi qua từng nhà, tới nhà nào cũng dặn một câu. Ở đây Bác không viết “dạy” mà viết “bảo”. Người nhà bảo nhau thì chẳng ai phải xấu hổ. Em thích nhất chỗ cha mẹ được con bảo. Bà ngoại em hồi nhỏ không được đi học, mỗi lần có giấy mời họp là bà đưa cho em, nói là bà quên kính. Kính thì vẫn cài trên tóc bà. Đọc đoạn trích này, em mới hiểu vì sao bà phải nói thế, và lần sau em sẽ ngồi xuống đọc cùng bà, chỉ từng chữ một."
+     ],
+     "cham": [
+      "",
+      "Có tên bài và nói ngay tình cảm ấy là gì: thương, lo, tôn trọng, tin người dân học được… đều đạt.",
+      "Nói được Bác thương, Bác lo cho dân mà dừng ở đó là một nửa. Điều nằm bên trong, ví dụ: không trách người mù chữ; lo cho từng người có chỗ học; nhớ tới cả người ăn người làm, tá điền, phụ nữ; tin ai cũng học được.",
+      "Ví dụ: “để dễ lừa dối dân ta”; lối nói lặp “chưa biết thì… bảo”; chữ “bảo”; “tất cả mọi người Việt Nam”; “giúp đồng bào thất học”.",
+      "",
+      "Một người con biết từng không được đi học, hay một điều con tự thấy trong lời kêu gọi đều được. Câu hứa “em sẽ cố gắng học tập” thì không tính."
+     ],
+     "yeu": {
+      "diem": 1,
+      "bai": [
+       "Trong đoạn trích “Chống nạn thất học”, Bác Hồ đã thể hiện tình yêu thương đối với những người dân chưa biết chữ. Bác nói khi xưa Pháp cai trị nước ta thì hạn chế mở trường học, nên hầu hết người Việt Nam mù chữ. Bác nói như thế thì không tiến bộ được. Vì vậy, Bác kêu gọi tất cả mọi người Việt Nam đều phải biết chữ quốc ngữ. Người biết chữ thì dạy cho người chưa biết chữ, người chưa biết chữ thì phải gắng sức mà học. Vợ chưa biết thì chồng bảo, em chưa biết thì anh bảo. Phụ nữ cũng cần phải học. Qua đó, em thấy Bác rất quan tâm tới nhân dân, Bác muốn ai cũng được học hành. Đây là một tình cảm rất cao đẹp và đáng quý. Lời văn của Bác giản dị, dễ hiểu, dễ nhớ nên ai đọc cũng thấy cảm động. Em rất kính yêu Bác Hồ. Em sẽ cố gắng học tập thật tốt để xứng đáng là cháu ngoan của Bác."
+      ],
+      "vi": [
+       "Một đoạn liền, đủ dài: 0,25. Câu đầu có tên bài, nói đúng tình cảm đề hỏi: 0,25. Câu chữ sạch: 0,25.",
+       "Phần lớn là kể lại bài, chỉ có một câu “Bác muốn ai cũng được học hành”: một nửa, 0,25.",
+       "Có nhắc lại lời trong bài mà không để trong ngoặc kép, rồi chỉ khen “giản dị, dễ nhớ”: chưa có điểm.",
+       "Câu nào cũng quen, chưa có gì của riêng con: chưa có điểm."
+      ]
+     }
+    },
+    {
+     "thang": "bai-xh",
+     "doc": "Viết bài văn nghị luận (khoảng 400 chữ) bàn về tình trạng học sinh giao hết bài tập cho trí tuệ nhân tạo (AI) làm hộ, đề xuất giải pháp.",
+     "dan": [
+      "Khoảng 400 chữ",
+      "Chừng 40 phút"
+     ],
+     "dem": [
+      340,
+      480,
+      400
+     ],
+     "mau": [
+      "Hồi lớp tám, tối nào nhóm nhắn tin của lớp em cũng có câu: “Ai ra bài năm chưa?” Dạo này câu ấy vắng hẳn. Không phải vì bạn nào cũng tự làm được, mà vì chỉ cần chụp đề lên, vài giây sau trí tuệ nhân tạo đã đưa ra cả lời giải. Chép bài của máy đang thành thói quen, và em thấy lo.",
+      "Giao hết bài tập cho trí tuệ nhân tạo là để máy nghĩ thay từ đầu tới cuối, còn mình chỉ làm người chép. Hỏi máy một chữ khó rồi tự làm tiếp thì chưa phải.",
+      "Vì sao nhiều bạn làm thế? Có hôm bốn môn cùng giao bài, mười giờ đêm vẫn còn hai trang. Có bạn hổng từ lớp dưới, nhìn đề không biết bắt đầu từ đâu. Lại có bạn chỉ sợ vở trống, chép đầy vở rồi thì yên tâm. Nhưng vở đầy mà đầu rỗng. Bạn Phúc tổ em suốt tháng Hai chép của máy, bài nào cũng đúng, cách giải còn gọn hơn sách. Hôm kiểm tra, đề y dạng ở nhà, Phúc ngồi xoay bút, nộp tờ giấy có mỗi hai chữ “Bài làm”. Bạn bảo em: “Tớ nhớ là tớ làm rồi, mà chẳng nhớ làm thế nào.”",
+      "Có bạn nói: sau này đi làm ai chẳng dùng máy, tập dần từ giờ là vừa. Biết dùng máy thì tốt thật. Nhưng máy cũng có lúc trả lời sai, mà người chưa từng tự làm thì không biết nó sai ở đâu.",
+      "Tổ em đang thử hai cách. Cách thứ nhất, ai cũng tự làm mười lăm phút trước, bí thì mới hỏi máy, và chỉ hỏi: “Bước đầu tiên là gì?” Hỏi xong thì cất máy, tự viết nốt, nên trong vở lúc nào cũng có phần của mình. Cách thứ hai, sáng hôm sau, tổ trưởng chỉ một bài bất kì cho một bạn giảng lại. Biết thế nào cũng có ngày tới lượt, chẳng ai dám chép suông nữa. Được ba tuần thì Phúc giảng trọn một bài, còn quay xuống hỏi cả tổ: “Có ai chưa hiểu không?”",
+      "Máy giải được bài, nhưng không ai đem máy vào phòng thi, cũng không ai lớn lên thay mình được. Bài năm tối nay em vẫn chưa ra. Trang nháp gạch xoá trông như ổ kiến vỡ. Máy để ngay bên cạnh. Em úp nó xuống, đợi mình thêm mười phút nữa xem sao."
+     ],
+     "cham": [
+      "",
+      "",
+      "Phải có một câu kiểu “Giao hết bài tập cho máy là…”, ví dụ: là để máy nghĩ thay, mình chỉ chép. Phân biệt với hỏi máy một chỗ khó cũng là giải thích. Câu kể “nhiều bạn tối nào cũng chụp đề rồi chép” thì tính ở mục sau.",
+      "Vì đâu, ví dụ: bài nhiều, hổng kiến thức, lười, sợ điểm kém. Hại, ví dụ: đi thi không làm được, không biết mình hổng chỗ nào, mất thói quen nghĩ, tin cả điều máy nói sai.",
+      "Một bạn cụ thể, việc cụ thể, kết quả cụ thể là đủ, kể cả chuyện của chính con.",
+      "Người nghĩ khác hay nói: máy giải nhanh, đỡ mất giờ; sau này ai cũng dùng máy; chép rồi cũng nhớ được. Lời đáp phải trúng đúng điều ấy.",
+      "“Cấm dùng điện thoại” mà không nói ai cấm thì chưa có điểm. “Bố mẹ giữ điện thoại tới lúc con làm xong bài” mà chưa nói được gì thì một nửa.",
+      "",
+      ""
+     ],
+     "yeu": {
+      "diem": 1.75,
+      "bai": [
+       "Ngày nay, khoa học công nghệ phát triển rất nhanh. Nhờ đó mà học sinh có thể tìm được lời giải bài tập ở trên máy. Nhưng nhiều bạn lại giao hết bài tập cho trí tuệ nhân tạo, đây là một việc làm đáng lo ngại.",
+       "Hiện nay, có nhiều bạn cứ tối đến là lấy điện thoại ra chụp đề bài, rồi chép nguyên lời giải của máy vào vở. Các bạn ấy làm như vậy vì lười suy nghĩ, vì sợ bị điểm kém và vì bài tập nhiều. Việc này làm cho học sinh không hiểu bài, tới lúc kiểm tra thì không làm được.",
+       "Có người nói dùng máy cho nhanh. Ý kiến đó là hoàn toàn sai lầm, chúng ta không nên nghe theo.",
+       "Để khắc phục tình trạng này, học sinh cần phải nâng cao ý thức tự học. Bố mẹ nên giữ điện thoại của con từ tám giờ tới lúc con làm xong bài. Nhà trường cần tuyên truyền cho học sinh hiểu rõ tác hại của việc chép bài trên máy. Xã hội cũng cần quan tâm tới vấn đề này nhiều hơn nữa.",
+       "Tóm lại, giao hết bài tập cho máy làm hộ là một thói quen xấu. Là học sinh, chúng ta phải chăm chỉ học tập, rèn luyện để sau này trở thành người có ích cho xã hội."
+      ],
+      "vi": [
+       "Đủ ba phần nhưng mới chừng 230 chữ: một nửa, 0,25. Mở bài nói đúng chuyện đề giao: 0,25.",
+       "Chỉ kể các bạn chụp đề rồi chép, chưa có câu nào nói giao hết bài tập cho máy là gì: chưa có điểm.",
+       "Có việc cụ thể, có vì đâu, có hại gì: 0,5. Nhưng không có chuyện thật nào biết ai, việc gì, kết quả ra sao: chưa có điểm.",
+       "Nhắc người nghĩ khác mà chỉ bảo họ sai, không nói vì sao: chưa có điểm.",
+       "Chỉ việc bố mẹ giữ điện thoại là có người làm, có cách làm, còn lại là khuyên chung: một nửa, 0,5.",
+       "Câu chữ sạch: 0,25. Chưa có gì của riêng con: chưa có điểm."
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "y": "c",
+   "bai": [
+    {
+     "thang": "ngan-xh",
+     "doc": "Bài đọc có kể chuyện cá chép thành yêu. Theo em, những chuyện tưởng tượng như thế có ích gì cho người nghe không? Trả lời trong 5 đến 7 dòng: nói rõ vì sao, rồi kể gọn một chuyện thật của em hay của người em biết.",
+     "dan": [
+      "5 đến 7 dòng",
+      "Chừng 7 phút"
+     ],
+     "dem": [
+      45,
+      100,
+      75
+     ],
+     "mau": [
+      "Theo em, có ích, vì một chuyện tưởng tượng làm mình nhớ lâu hơn một lời dặn. Hồi nhỏ, em hay chạy ra bờ ao một mình, mẹ cấm mấy lần không được. Bà kể dưới ao có ông Ba Bị ngồi đếm trẻ con. Từ hôm ấy, em chỉ dám chơi trong sân. Giờ em biết làm gì có ông nào, mà đi ngang ao vẫn bước chậm lại."
+     ],
+     "cham": [
+      "Có ích, vô ích, hay có cả lợi lẫn hại đều được, miễn là nói rõ.",
+      "Vì sao, ví dụ: chuyện làm mình nhớ lâu hơn một lời dặn; thấy người hiền được giúp nên muốn sống tốt; biết tránh chỗ nguy hiểm; hay: trẻ nhỏ nghe xong tối không dám ngủ một mình. Chỉ viết “vì vui”, “vì hay” thì chưa thành lí do. Chuyện thật là một lần con hay người con quen nghe, kể chuyện như thế. Chỉ tóm tắt một truyện cổ tích thì chưa phải chuyện thật."
+     ]
+    },
+    {
+     "thang": "doan-vh",
+     "doc": "Viết đoạn văn (khoảng 200 chữ) nêu cảm nhận của em về nét đẹp của Tết Trung thu xưa trong đoạn trích “Tết Trung thu” của Phan Kế Bính.",
+     "dan": [
+      "Một đoạn, khoảng 200 chữ",
+      "Chừng 18 phút"
+     ],
+     "dem": [
+      160,
+      240,
+      200
+     ],
+     "mau": [
+      "Đọc đoạn trích “Tết Trung thu” của Phan Kế Bính, em thấy cái đẹp nhất của đêm rằm xưa là ai cũng góp tay vào cuộc vui. Trên mâm cỗ có cả thứ người nhà tự tay làm. Con gái hàng phố “thi nhau tài khéo”, gọt đu đủ thành hoa, “nặn bột làm con tôm, con cá”. Chữ “thi nhau” làm em nghĩ cuộc vui đã bắt đầu từ trước khi trăng lên, lúc mấy chị ngó sang mâm nhà bên xem hoa ai khéo hơn. Tối đến thì đường phố là của trẻ con: “đám thì nhảy vô, đám thì kéo co”. Mấy chữ “đám thì” nối nhau dồn dập, đọc lên như đang đứng giữa đường, ngó bên nào cũng thấy có trò. Không đứa nào chơi một mình, bài chỉ thấy “từng đàn từng lũ”. Em thích điều ấy nhất, vì Trung thu nhà em hay có một hộp bánh to và mấy chị em mỗi người một góc ghế. Năm ngoái, chú bảo vệ xóm em bày trò kéo co giữa ngõ, dây là cái ống tưới cây cũ. Em Tí ngã ngồi xuống đất mà cười to nhất đám. Đêm ấy mà ông Phan Kế Bính đi ngang qua, chắc ông cũng nhận ra là Trung thu."
+     ],
+     "cham": [
+      "",
+      "Có tên đoạn trích và nói ngay một nét đẹp: đông vui, khéo tay, nhớ tổ tiên, trẻ con được chơi thoả thích… đều được. Chỉ nói “rất đẹp”, “rất ý nghĩa” thì chưa.",
+      "Kể ra được có cỗ, có đèn, có trò chơi bằng lời của con mà dừng ở đó là một nửa; chép lại lời bài đọc thì chưa có điểm. Điều nằm bên trong, ví dụ: ai cũng góp tay làm; cả phố vui chung; người lớn bỏ công, bỏ của cho trẻ con được vui; quý sự khéo léo.",
+      "Ví dụ: “thi nhau tài khéo”; “sặc sỡ, xanh, đỏ, trắng, vàng”; “từng đàn từng lũ”; mấy chữ “đám thì” lặp lại; “vang cả đường”.",
+      "",
+      "Một đêm Trung thu của chính con, hay một điều con tự nghĩ ra khi đọc, kể được một chi tiết nhỏ là đạt. Nhắc lại chuyện đồ chơi sắt tây đã có ở phần trên máy thì không tính."
+     ],
+     "yeu": {
+      "diem": 1,
+      "bai": [
+       "Tết Trung thu là một ngày Tết truyền thống rất đẹp của dân tộc Việt Nam ta. Trong đoạn trích, tác giả kể ban ngày người ta làm cỗ cúng gia tiên, tối đến thì bày cỗ thưởng nguyệt. Cỗ có bánh mặt trăng và nhiều thứ bánh trái, hoa quả nhuộm nhiều màu. Con gái thì gọt đu đủ thành hoa, nặn bột làm con tôm, con cá. Trẻ con có nhiều đồ chơi bằng giấy như voi, ngựa, kì lân, sư tử. Buổi tối, trẻ con rủ nhau đi chơi, “trống, thanh la đánh vang cả đường”. Chữ “vang cả đường” cho thấy không khí đêm Trung thu rất náo nhiệt, chỗ nào cũng nghe thấy tiếng vui. Qua đoạn trích, em thấy Tết Trung thu ngày xưa rất vui và có nhiều ý nghĩa. Ngày nay, chúng ta cần phải giữ gìn và phát huy những nét đẹp truyền thống đó của dân tộc. Em rất thích Tết Trung thu và em mong năm nào cũng được đón Tết Trung thu cùng với gia đình."
+      ],
+      "vi": [
+       "Một đoạn liền, đủ dài: 0,25. Câu chữ sạch: 0,25.",
+       "Câu đầu chỉ khen Trung thu nói chung, chưa nói tới đoạn trích và nét đẹp nào: chưa có điểm.",
+       "Phần lớn là kể lại bài, chỉ thấy được một nét là náo nhiệt: một nửa, 0,25.",
+       "Chỉ một chỗ “vang cả đường” đủ cả chép chữ lẫn nói thấy gì: một nửa, 0,25.",
+       "Câu nào cũng quen, chưa có gì của riêng con: chưa có điểm."
+      ]
+     }
+    },
+    {
+     "thang": "bai-xh",
+     "doc": "Viết bài văn nghị luận (khoảng 400 chữ) bàn về tình trạng rác thải ở sông hoặc ở bãi biển, đề xuất giải pháp.",
+     "dan": [
+      "Khoảng 400 chữ",
+      "Chừng 40 phút"
+     ],
+     "dem": [
+      340,
+      480,
+      400
+     ],
+     "mau": [
+      "Hè năm ngoái, đi mười bước trên bãi biển, em nhặt được một chiếc dép trẻ con, một chai nhựa và nửa cái hộp xốp. Còn vỏ ốc thì cả buổi em mới tìm được hai cái. Sông và biển nước mình đang phải chứa quá nhiều rác.",
+      "Rác ở sông, ở biển là những thứ người ta dùng xong rồi bỏ: túi, chai, hộp xốp, lưới rách. Có thứ vứt thẳng xuống nước, có thứ vứt ngoài phố, mưa cuốn xuống cống rồi cũng trôi ra tới sông.",
+      "Nhiều người vứt vì thấy nước cuốn đi là hết. Có nơi lại thiếu chỗ bỏ: cả bãi tắm dài có hai cái thùng, thùng nào cũng đầy từ trưa. Nhưng cái túi trôi khỏi chỗ mình thì lại tới chỗ người khác. Nhà em có cậu Thành đánh cá ở cửa sông. Có sáng em theo cậu ra thuyền, mẻ lưới đầu nặng trĩu, cậu mừng, kéo lên thì quá nửa là túi ni lông. Cậu ngồi gỡ gần hai tiếng, lưới rách ba chỗ, cá được chưa đầy một rổ.",
+      "Có người bảo: đã có đội vệ sinh, người ta được trả lương để dọn mà. Đúng là có đội dọn. Nhưng họ chỉ nhặt được trên bờ, còn cái túi đã chìm xuống đáy thì chẳng ai với tới.",
+      "Vậy thì vừa phải vớt rác lên, vừa phải chặn rác ngay từ trên bờ. Ở bến của cậu em, mỗi thuyền buộc một cái bao tải bên mạn, rác vướng lưới thì bỏ vào bao, chiều về đem tới vựa cá, cô chủ vựa đổi cho mỗi bao một túi đá ướp cá. Thuyền nào cũng cần đá, nên không ai vứt lại nữa. Sau một mùa, cậu khoe lưới mới phải vá đúng một lần. Bãi tắm cũng làm được thế: quán nước thu thêm hai nghìn tiền vỏ chai, khách trả vỏ thì trả lại tiền. Chai nào cũng đáng hai nghìn thì sẽ chẳng còn chai nào nằm trên cát.",
+      "Rác không tự bơi ra biển. Tay người thả xuống thì tay người cũng giữ lại được. Hôm về, em mang theo hai cái vỏ ốc và mấy thứ rác nhặt được. Vỏ ốc em để trên bàn học. Mấy thứ kia thì em ôm tới tận bến xe mới gặp một cái thùng còn chỗ."
+     ],
+     "cham": [
+      "",
+      "",
+      "Ví dụ: rác ấy gồm những thứ gì, từ đâu ra, trôi xuống bằng đường nào.",
+      "Vì đâu, ví dụ: thấy nước cuốn đi là xong, thiếu thùng, khách đông, quen tay. Hại, ví dụ: cá tôm chết, rách lưới, mất khách du lịch, bẩn nước ăn.",
+      "Một con kênh, con sông gần nhà con cũng tính, miễn là biết ai, việc gì, kết quả ra sao.",
+      "Người nghĩ khác hay nói: đã có người dọn; sông rộng, biển rộng, một cái túi đáng gì; không có thùng thì biết bỏ đâu. Lời đáp phải trúng đúng điều ấy.",
+      "“Mọi người cần có ý thức giữ gìn vệ sinh” là khuyên chung, chưa phải giải pháp.",
+      "",
+      ""
+     ],
+     "yeu": {
+      "diem": 1.5,
+      "bai": [
+       "Việt Nam ta có rất nhiều sông và bãi biển đẹp. Nhưng hiện nay, sông và biển đang bị ô nhiễm vì có quá nhiều rác thải. Đây là một vấn đề mà chúng ta cần phải quan tâm.",
+       "Rác thải ở sông, ở biển là những thứ như túi ni lông, chai nhựa, vỏ hộp mà con người vứt xuống nước. Ở nhiều bãi biển, du khách ăn uống xong thì vứt luôn vỏ hộp ra cát. Rác nhiều làm cho nước bị bẩn, cá tôm bị chết, khách du lịch không muốn tới nữa.",
+       "Con sông ở gần nhà em cũng có rất nhiều rác. Mỗi lần đi qua cầu, em đều ngửi thấy mùi hôi rất khó chịu.",
+       "Vì vậy, mỗi người dân cần phải nâng cao ý thức bảo vệ môi trường. Chúng ta cần lên án những hành vi vứt rác bừa bãi. Nhà trường cần tuyên truyền, giáo dục cho học sinh. Chúng ta hãy chung tay để sông, biển luôn xanh, sạch, đẹp.",
+       "Tóm lại, rác thải ở sông và ở biển gây ra rất nhiều tác hại. Em mong mọi người hãy bỏ rác đúng nơi quy định để bảo vệ sông, biển của nước ta."
+      ],
+      "vi": [
+       "Đủ ba phần nhưng mới chừng 200 chữ: một nửa, 0,25. Mở bài nói đúng chuyện đề giao: 0,25. Có câu nói rác ấy gồm những gì: 0,25.",
+       "Có việc cụ thể, có hại gì, thiếu vì đâu: một nửa, 0,25. Con sông gần nhà là cảnh thật mà chưa biết ai, kết quả ra sao: một nửa, 0,25.",
+       "Không nhắc tới người nghĩ khác: chưa có điểm.",
+       "Toàn lời khuyên chung, không biết làm thế nào: chưa có điểm.",
+       "Câu chữ sạch: 0,25. Mùi hôi ở cầu thì ai đi qua cũng thấy: chưa có điểm nét riêng."
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "y": [
+  {
+   "id": "a",
+   "ten": "Mùa xuân chín",
+   "ghi_nho": [
+    "Tìm vần thì nhìn **tiếng cuối dòng**, đọc to lên mà nghe.",
+    "Tìm cái lõi của câu thì hỏi: **ai** hay **cái gì**, **làm sao**? Phần còn lại là phần thêm."
+   ],
+   "bai": {
+    "ten": "Mùa xuân chín",
+    "tg": "Hàn Mặc Tử",
+    "nguon": "trích tập Đau thương",
+    "tho": true,
+    "doan": [
+     "Trong làn nắng ửng: khói mơ tan,",
+     "Đôi mái nhà tranh lấm tấm vàng.",
+     "Sột soạt gió trêu tà áo biếc,",
+     "Trên giàn thiên lí. Bóng xuân sang.",
+     "",
+     "Sóng cỏ xanh tươi gợn tới trời",
+     "Bao cô thôn nữ hát trên đồi;",
+     "- Ngày mai trong đám xuân xanh ấy,",
+     "Có kẻ theo chồng bỏ cuộc chơi...",
+     "",
+     "Tiếng ca vắt vẻo lưng chừng núi,",
+     "Hổn hển như lời của nước mây,",
+     "Thầm thĩ với ai ngồi dưới trúc,",
+     "Nghe ra ý vị và thơ ngây...",
+     "",
+     "Khách xa gặp lúc mùa xuân chín,",
+     "Lòng trí bâng khuâng sực nhớ làng:",
+     "- “Chị ấy, năm nay còn gánh thóc",
+     "Dọc bờ sông trắng nắng chang chang?”"
+    ],
+    "chu": [
+     [
+      "mái nhà tranh",
+      "mái lợp bằng cỏ tranh, rạ"
+     ],
+     [
+      "biếc",
+      "xanh, trông tươi mát"
+     ],
+     [
+      "thiên lí",
+      "cây leo thành giàn, hoa màu vàng xanh, thơm nhẹ"
+     ],
+     [
+      "thôn nữ",
+      "cô gái làng quê"
+     ],
+     [
+      "xuân xanh",
+      "tuổi trẻ"
+     ],
+     [
+      "theo chồng",
+      "đi lấy chồng, về ở nhà chồng"
+     ],
+     [
+      "trúc",
+      "cây cùng họ với tre, thân nhỏ"
+     ],
+     [
+      "ý vị",
+      "có cái hay, càng nghĩ càng thấm"
+     ],
+     [
+      "bâng khuâng",
+      "xao xuyến, nhớ nhung khó tả"
+     ]
+    ]
+   },
+   "cau": [
+    {
+     "id": "a1",
+     "dang": "chon",
+     "muc": 1,
+     "de": "Theo khổ 2, **ai** đang hát trên đồi?",
+     "dung": "Những cô gái trong làng",
+     "nhieu": [
+      {
+       "c": "Người khách từ xa tới",
+       "vi": "Tới khổ 4 mới nhắc tới khách, và khách không hát."
+      },
+      {
+       "c": "Chị gánh thóc",
+       "vi": "Chị gánh thóc đi dọc bờ sông, ở khổ 4."
+      },
+      {
+       "c": "Người ngồi dưới trúc",
+       "vi": "Khổ 3 chỉ nói có người ngồi nghe dưới trúc."
+      }
+     ],
+     "goi_y": [
+      "Đọc dòng có chữ “hát”."
+     ],
+     "giai": [
+      "“Bao cô thôn nữ hát trên đồi”: thôn nữ là cô gái làng quê."
+     ],
+     "doc": [
+      6
+     ],
+     "khac": [
+      {
+       "de": "Chị gánh thóc trong bài đi **ở đâu**?",
+       "dung": "Dọc bờ sông",
+       "nhieu": [
+        {
+         "c": "Trên đồi cỏ",
+         "vi": "Trên đồi là các cô thôn nữ."
+        },
+        {
+         "c": "Dưới khóm trúc",
+         "vi": "Dưới trúc là người đang ngồi."
+        },
+        {
+         "c": "Bên giàn thiên lí",
+         "vi": "Giàn thiên lí ở khổ 1, lúc ấy chưa nhắc tới chị."
+        }
+       ],
+       "goi_y": [
+        "Đọc hai dòng cuối bài."
+       ],
+       "giai": [
+        "“Dọc bờ sông trắng nắng chang chang”: chị gánh thóc dọc bờ sông."
+       ],
+       "doc": [
+        15,
+        16
+       ]
+      }
+     ]
+    },
+    {
+     "id": "a2",
+     "dang": "chon",
+     "muc": 1,
+     "de": "Ở khổ 1, “bóng xuân” sang **ở đâu**?",
+     "dung": "Trên giàn thiên lí",
+     "nhieu": [
+      {
+       "c": "Trên đồi cỏ",
+       "vi": "Đồi cỏ ở khổ 2, nơi các cô hát."
+      },
+      {
+       "c": "Dưới khóm trúc",
+       "vi": "Khóm trúc ở khổ 3."
+      },
+      {
+       "c": "Dọc bờ sông",
+       "vi": "Bờ sông ở khổ 4."
+      }
+     ],
+     "goi_y": [
+      "Đọc dòng cuối của khổ 1."
+     ],
+     "giai": [
+      "“Trên giàn thiên lí. Bóng xuân sang.”"
+     ],
+     "doc": [
+      4
+     ],
+     "khac": [
+      {
+       "de": "Ở khổ 1, **cái gì** “lấm tấm vàng”?",
+       "dung": "Mái nhà tranh",
+       "nhieu": [
+        {
+         "c": "Giàn hoa thiên lí",
+         "vi": "Giàn thiên lí ở dòng 4, nơi “bóng xuân sang”."
+        },
+        {
+         "c": "Tà áo biếc",
+         "vi": "Biếc là màu xanh."
+        },
+        {
+         "c": "Sóng cỏ trên đồi",
+         "vi": "Sóng cỏ ở khổ 2, lại “xanh tươi”."
+        }
+       ],
+       "goi_y": [
+        "Đọc lại dòng có chữ “vàng” từ đầu dòng."
+       ],
+       "giai": [
+        "“Đôi mái nhà tranh lấm tấm vàng”: đứng ngay trước ba chữ ấy là mái nhà tranh."
+       ],
+       "doc": [
+        2
+       ]
+      }
+     ]
+    },
+    {
+     "id": "a3",
+     "dang": "chon",
+     "muc": 2,
+     "de": "Ở **khổ 3**, hai tiếng cuối dòng nào hiệp vần với nhau, gọi là vần gì?",
+     "dung": "mây – ngây, vần cách",
+     "nhieu": [
+      {
+       "c": "núi – mây, vần liền",
+       "vi": "“Núi” và “mây” đọc lên không cùng vần."
+      },
+      {
+       "c": "trúc – ngây, vần liền",
+       "vi": "“Trúc” và “ngây” đọc lên không cùng vần."
+      },
+      {
+       "c": "núi – trúc, vần cách",
+       "vi": "Hai dòng này đúng là cách nhau, nhưng “núi” với “trúc” không cùng vần."
+      }
+     ],
+     "goi_y": [
+      "Đọc to bốn tiếng cuối dòng: núi, mây, trúc, ngây. Rồi xem hai dòng ấy đứng liền hay cách nhau."
+     ],
+     "giai": [
+      "“Mây” cuối dòng hai, “ngây” cuối dòng bốn, ở giữa cách một dòng: vần cách."
+     ],
+     "doc": [
+      9,
+      10,
+      11,
+      12
+     ],
+     "khac": [
+      {
+       "de": "Ở **khổ 4**, hai tiếng cuối dòng nào hiệp vần với nhau, gọi là vần gì?",
+       "dung": "làng – chang, vần cách",
+       "nhieu": [
+        {
+         "c": "chín – làng, vần liền",
+         "vi": "“Chín” và “làng” đọc lên không cùng vần."
+        },
+        {
+         "c": "thóc – chang, vần liền",
+         "vi": "“Thóc” và “chang” đọc lên không cùng vần."
+        },
+        {
+         "c": "chín – thóc, vần cách",
+         "vi": "Hai dòng này đúng là cách nhau, nhưng “chín” với “thóc” không cùng vần."
+        }
+       ],
+       "goi_y": [
+        "Đọc to bốn tiếng cuối dòng: chín, làng, thóc, chang. Rồi xem hai dòng ấy đứng liền hay cách nhau."
+       ],
+       "giai": [
+        "“Làng” cuối dòng hai, “chang” cuối dòng bốn, ở giữa cách một dòng: vần cách."
+       ],
+       "doc": [
+        13,
+        14,
+        15,
+        16
+       ]
+      }
+     ]
+    },
+    {
+     "id": "a4",
+     "dang": "chon",
+     "muc": 2,
+     "de": "Đọc dòng “Tiếng ca vắt vẻo lưng chừng núi” thì nên **nghỉ hơi** ở đâu?",
+     "dung": "Tiếng ca vắt vẻo / lưng chừng núi",
+     "nhieu": [
+      {
+       "c": "Tiếng ca vắt / vẻo lưng chừng núi",
+       "vi": "Cắt đôi chữ “vắt vẻo”."
+      },
+      {
+       "c": "Tiếng ca vắt vẻo lưng / chừng núi",
+       "vi": "Cắt đôi chữ “lưng chừng”."
+      },
+      {
+       "c": "Tiếng / ca vắt vẻo lưng chừng núi",
+       "vi": "Cắt đôi chữ “tiếng ca”."
+      }
+     ],
+     "goi_y": [
+      "Những tiếng nào phải đi liền nhau mới có nghĩa? Đừng cắt vào giữa chúng."
+     ],
+     "giai": [
+      "Cụm đầu nói tiếng ca thế nào, cụm sau nói ở đâu: nghỉ ở giữa hai cụm thì không chữ nào bị cắt đôi."
+     ],
+     "doc": [
+      9
+     ],
+     "khac": [
+      {
+       "de": "Đọc dòng “Khách xa gặp lúc mùa xuân chín” thì nên **nghỉ hơi** ở đâu?",
+       "dung": "Khách xa gặp lúc / mùa xuân chín",
+       "nhieu": [
+        {
+         "c": "Khách xa gặp lúc mùa / xuân chín",
+         "vi": "Cắt đôi chữ “mùa xuân”."
+        },
+        {
+         "c": "Khách / xa gặp lúc mùa xuân chín",
+         "vi": "Cắt đôi chữ “khách xa”."
+        },
+        {
+         "c": "Khách xa gặp lúc mùa xuân / chín",
+         "vi": "Để chữ “chín” đứng trơ một mình, rời khỏi “mùa xuân”."
+        }
+       ],
+       "goi_y": [
+        "Những tiếng nào phải đi liền nhau mới có nghĩa? Đừng cắt vào giữa chúng."
+       ],
+       "giai": [
+        "“Khách xa” và “mùa xuân chín” đều phải đọc liền, nên nghỉ ở giữa."
+       ],
+       "doc": [
+        13
+       ]
+      }
+     ]
+    },
+    {
+     "id": "a5",
+     "dang": "chon",
+     "muc": 3,
+     "de": "Cách nào gói dòng “Bao cô thôn nữ hát trên đồi” thành **một cụm danh từ**?",
+     "dung": "tiếng hát của bao cô thôn nữ trên đồi",
+     "nhieu": [
+      {
+       "c": "trên đồi, bao cô thôn nữ cùng cất tiếng hát",
+       "vi": "Vẫn đủ ai, làm gì: đây còn là một câu."
+      },
+      {
+       "c": "ở trên đồi có bao cô thôn nữ đang hát",
+       "vi": "Đã nói trọn: trên đồi có ai, đang làm gì. Đây còn là một câu."
+      },
+      {
+       "c": "hát trên đồi cùng với bao cô thôn nữ",
+       "vi": "Chữ đứng đầu là “hát”, chỉ việc làm: đây là cụm động từ."
+      }
+     ],
+     "goi_y": [
+      "Gói lại rồi thì cả cụm gọi tên một thứ. Chữ đứng đầu cụm phải là tên của thứ ấy."
+     ],
+     "giai": [
+      "“Tiếng hát” là danh từ, các chữ sau nói rõ tiếng hát của ai, ở đâu."
+     ],
+     "doc": [
+      6
+     ],
+     "khac": [
+      {
+       "de": "Bỏ phần thêm đi, **cái lõi** của dòng “Trong làn nắng ửng: khói mơ tan” là gì?",
+       "dung": "khói mơ tan",
+       "nhieu": [
+        {
+         "c": "làn nắng ửng",
+         "vi": "Cụm này nằm sau chữ “trong”, chỉ nói cảnh ở đâu."
+        },
+        {
+         "c": "trong làn nắng",
+         "vi": "Đây là phần thêm, chưa nói cái gì làm gì."
+        },
+        {
+         "c": "nắng ửng tan",
+         "vi": "Ghép nhầm: cái tan là khói, không phải nắng."
+        }
+       ],
+       "goi_y": [
+        "Cái gì, làm sao? Cụm bắt đầu bằng chữ “trong” chỉ trả lời câu hỏi “ở đâu”."
+       ],
+       "giai": [
+        "“Trong làn nắng ửng” là trạng ngữ. Lõi câu là “khói mơ tan”."
+       ],
+       "doc": [
+        1
+       ]
+      }
+     ]
+    },
+    {
+     "id": "a6",
+     "dang": "tim-loi",
+     "muc": 3,
+     "khong_kiem": true,
+     "de": "Nam tập nhận câu đơn, câu ghép. Dòng nào Nam ghi **nhầm**?",
+     "dong": [
+      "“Sóng cỏ xanh tươi gợn tới trời”: câu đơn.",
+      "“Chị ấy, năm nay còn gánh thóc”: câu ghép.",
+      "“Tiếng ca vắt vẻo lưng chừng núi”: câu đơn.",
+      "Nắng ửng lên, khói tan dần: câu ghép."
+     ],
+     "sai": 1,
+     "sua": "“Chị ấy, năm nay còn gánh thóc” là **câu đơn**.",
+     "vi": [
+      "Ghi đúng: chỉ có một cụm chủ vị, “sóng cỏ xanh tươi” và “gợn tới trời”.",
+      null,
+      "Ghi đúng: chỉ có một cụm chủ vị, “tiếng ca” và “vắt vẻo lưng chừng núi”.",
+      "Ghi đúng: “nắng ửng lên” và “khói tan dần” là hai cụm chủ vị."
+     ],
+     "goi_y": [
+      "Có dấu phẩy chưa chắc là câu ghép. Thử kẻ một vạch ở dấu phẩy, xem hai bên có đủ chủ vị không."
+     ],
+     "giai": [
+      "Trước dấu phẩy chỉ có “chị ấy”, sau dấu phẩy là “năm nay còn gánh thóc”: cả câu mới có một cụm chủ vị."
+     ],
+     "doc": [
+      5,
+      9,
+      15
+     ],
+     "khac": [
+      {
+       "de": "Hà ghi nghĩa mấy chữ trong bài thơ. Dòng nào **ghi sai**?",
+       "dong": [
+        "“Gợn”: nổi lên thành từng nếp nhỏ.",
+        "“Lưng chừng”: ở khoảng giữa, chưa tới đỉnh.",
+        "“Thơ ngây”: biết tính toán, biết lo xa.",
+        "“Thầm thĩ”: nói nhỏ, chỉ đủ cho nhau nghe."
+       ],
+       "sai": 2,
+       "sua": "“Thơ ngây” là **hồn nhiên, trong sáng** như trẻ nhỏ.",
+       "vi": [
+        "Ghi đúng: mặt nước lặng, có gió thì gợn sóng.",
+        "Ghi đúng: lưng chừng dốc là giữa dốc.",
+        null,
+        "Ghi đúng: cùng họ với thì thầm."
+       ],
+       "goi_y": [
+        "Thử đặt từng chữ vào một câu thường ngày, xem nghĩa Hà ghi có hợp không."
+       ],
+       "giai": [
+        "Ta hay nói “đôi mắt thơ ngây của em bé”: em bé thì chưa biết tính toán."
+       ],
+       "doc": [
+        5,
+        9,
+        11,
+        12
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "b",
+   "ten": "Chống nạn thất học",
+   "ghi_nho": [
+    "**Thông tin** thì kiểm lại được. **Ý kiến** thì có người đồng ý, có người không.",
+    "Muốn biết câu đơn hay câu ghép thì đếm cụm chủ vị, đừng đếm dấu phẩy."
+   ],
+   "bai": {
+    "ten": "Chống nạn thất học",
+    "tg": "Hồ Chí Minh",
+    "nguon": "trích, tháng 10 năm 1945",
+    "doan": [
+     "[…] Khi xưa Pháp cai trị nước ta, chúng thi hành chính sách ngu dân. Chúng hạn chế mở trường học, chúng không muốn cho dân ta biết chữ để dễ lừa dối dân ta và bóc lột dân ta.",
+     "Số người Việt Nam thất học so với số người trong nước là 95 phần trăm, nghĩa là hầu hết người Việt Nam mù chữ. Như thế thì tiến bộ làm sao được?",
+     "Nay chúng ta đã giành được quyền độc lập. Một trong những công việc phải thực hiện cấp tốc trong lúc này, là nâng cao dân trí.",
+     "Chính phủ đã ra hạn trong một năm, tất cả mọi người Việt Nam đều phải biết chữ quốc ngữ. Chính phủ đã lập một Nha Bình dân học vụ để trông nom việc học của dân chúng. […]",
+     "Những người đã biết chữ hãy dạy cho những người chưa biết chữ, hãy góp sức vào bình dân học vụ, như các anh chị em trong sáu, bảy năm nay đã gây phong trào truyền bá quốc ngữ, giúp đồng bào thất học.",
+     "Những người chưa biết chữ hãy gắng sức mà học cho biết đi. Vợ chưa biết thì chồng bảo, em chưa biết thì anh bảo, cha mẹ không biết thì con bảo, người ăn người làm không biết thì chủ nhà bảo, các người giàu có thì mở lớp học ở tư gia dạy cho những người không biết chữ ở hàng xóm láng giềng, các chủ ấp, chủ đồn điền, chủ hầm mỏ, nhà máy thì mở lớp học cho những tá điền, những người làm của mình.",
+     "Phụ nữ lại càng cần phải học, đã lâu chị em bị kìm hãm, đây là lúc chị em phải cố gắng để kịp nam giới, để xứng đáng mình là một phần tử trong nước, có quyền bầu cử và ứng cử.",
+     "Công việc này, mong anh chị em thanh niên sốt sắng giúp sức."
+    ],
+    "chu": [
+     [
+      "thất học",
+      "không được đi học"
+     ],
+     [
+      "ngu dân",
+      "cố ý làm cho dân không được học, không hiểu biết"
+     ],
+     [
+      "dân trí",
+      "mức hiểu biết của người dân"
+     ],
+     [
+      "Nha",
+      "cơ quan của Chính phủ, cách gọi thời ấy"
+     ],
+     [
+      "Bình dân học vụ",
+      "phong trào dạy chữ cho người dân"
+     ],
+     [
+      "quốc ngữ",
+      "chữ viết ta dùng ngày nay"
+     ],
+     [
+      "truyền bá",
+      "đem phổ biến cho nhiều người biết"
+     ],
+     [
+      "người ăn người làm",
+      "người giúp việc trong nhà"
+     ],
+     [
+      "tư gia",
+      "nhà riêng"
+     ],
+     [
+      "chủ ấp",
+      "người có nhiều ruộng cho thuê ở một ấp"
+     ],
+     [
+      "đồn điền",
+      "vùng đất lớn trồng cao su, cà phê, chè…"
+     ],
+     [
+      "tá điền",
+      "người thuê ruộng của chủ để cày"
+     ],
+     [
+      "kìm hãm",
+      "giữ lại, không cho tiến lên"
+     ],
+     [
+      "phần tử",
+      "một người trong số đông"
+     ],
+     [
+      "bầu cử",
+      "chọn người thay mặt mình"
+     ],
+     [
+      "ứng cử",
+      "ra để người ta chọn mình"
+     ],
+     [
+      "sốt sắng",
+      "hăng hái, làm ngay"
+     ]
+    ]
+   },
+   "cau": [
+    {
+     "id": "b1",
+     "dang": "chon",
+     "muc": 1,
+     "de": "Ngày ấy, trong 100 người Việt Nam thì chừng **bao nhiêu người** thất học?",
+     "dung": "95 người",
+     "nhieu": [
+      {
+       "c": "5 người",
+       "vi": "Đó là số người còn lại, được đi học."
+      },
+      {
+       "c": "50 người",
+       "vi": "Một nửa thì chưa thể gọi là “hầu hết”."
+      },
+      {
+       "c": "100 người",
+       "vi": "“Hầu hết” chưa phải là tất cả."
+      }
+     ],
+     "goi_y": [
+      "Đoạn 2 có một con số phần trăm."
+     ],
+     "giai": [
+      "“95 phần trăm” nghĩa là cứ 100 người thì 95 người thất học."
+     ],
+     "doc": [
+      2
+     ],
+     "khac": [
+      {
+       "de": "Theo đoạn 6, các người giàu có nên mở lớp học **ở đâu**?",
+       "dung": "Ở nhà riêng của mình",
+       "nhieu": [
+        {
+         "c": "Ở nhà máy, hầm mỏ",
+         "vi": "Đó là lớp của chủ nhà máy, chủ hầm mỏ."
+        },
+        {
+         "c": "Ở trường trong làng",
+         "vi": "Bài không nhắc tới trường làng."
+        },
+        {
+         "c": "Ở cơ quan Chính phủ",
+         "vi": "Cơ quan ấy trông nom việc học chung, không phải chỗ mở lớp."
+        }
+       ],
+       "goi_y": [
+        "Tìm chữ “giàu có” ở đoạn 6, rồi xem chú thích."
+       ],
+       "giai": [
+        "“Các người giàu có thì mở lớp học ở tư gia”: tư gia là nhà riêng."
+       ],
+       "doc": [
+        6
+       ]
+      }
+     ]
+    },
+    {
+     "id": "b2",
+     "dang": "chon",
+     "muc": 1,
+     "de": "Người **mù chữ** là người thế nào?",
+     "dung": "Không biết đọc, không biết viết",
+     "nhieu": [
+      {
+       "c": "Mắt kém, không nhìn rõ chữ",
+       "vi": "Đó là nghĩa của “mù” khi nói về mắt, ở đây không phải."
+      },
+      {
+       "c": "Biết đọc mà chưa biết viết",
+       "vi": "Đọc được thì không còn là mù chữ."
+      },
+      {
+       "c": "Biết chữ mà viết sai nhiều",
+       "vi": "Đó là viết sai chính tả."
+      }
+     ],
+     "goi_y": [
+      "Câu có chữ này nói tới “thất học”. Người ấy thấy chữ thì sao?"
+     ],
+     "giai": [
+      "“Mù” ở đây là nghĩa mới: thấy chữ mà không hiểu, như không thấy gì."
+     ],
+     "doc": [
+      2
+     ],
+     "khac": [
+      {
+       "de": "“Công việc phải thực hiện **cấp tốc**” là công việc thế nào?",
+       "dung": "Phải làm thật gấp",
+       "nhieu": [
+        {
+         "c": "Phải làm thật kín",
+         "vi": "Việc này kêu gọi cả nước cùng làm."
+        },
+        {
+         "c": "Phải làm từng bước",
+         "vi": "Làm từng bước thì thong thả, trái với “tốc”."
+        },
+        {
+         "c": "Phải có cấp trên làm",
+         "vi": "“Cấp” trong chữ này không phải là cấp trên, cấp dưới."
+        }
+       ],
+       "goi_y": [
+        "“Tốc” cũng có trong “tốc độ”, “tốc hành”."
+       ],
+       "giai": [
+        "“Cấp” là gấp, như cấp cứu. “Tốc” là nhanh. Cấp tốc là thật gấp."
+       ],
+       "doc": [
+        3
+       ]
+      }
+     ]
+    },
+    {
+     "id": "b3",
+     "dang": "chon",
+     "muc": 2,
+     "de": "Câu nào nêu **thông tin kiểm lại được**?",
+     "dung": "“Chính phủ đã lập một Nha Bình dân học vụ”",
+     "nhieu": [
+      {
+       "c": "“Phụ nữ lại càng cần phải học”",
+       "vi": "Chữ “cần phải” nêu điều người viết cho là nên."
+      },
+      {
+       "c": "“Như thế thì tiến bộ làm sao được?”",
+       "vi": "Câu này hỏi để nói ý mình, không đưa tin gì."
+      },
+      {
+       "c": "“hãy gắng sức mà học cho biết đi”",
+       "vi": "Đây là lời khuyên."
+      }
+     ],
+     "goi_y": [
+      "Câu nào tra lại giấy tờ thời ấy là biết đúng hay sai?"
+     ],
+     "giai": [
+      "Có lập cơ quan ấy hay không thì giấy tờ còn ghi: kiểm lại được."
+     ],
+     "doc": [
+      2,
+      4,
+      6,
+      7
+     ],
+     "khac": [
+      {
+       "de": "Câu nào nêu **ý kiến** của người viết, không phải thông tin?",
+       "dung": "“Phụ nữ lại càng cần phải học”",
+       "nhieu": [
+        {
+         "c": "“Chính phủ đã ra hạn trong một năm”",
+         "vi": "Việc ra hạn có giấy tờ ghi lại, tra được."
+        },
+        {
+         "c": "“Nay chúng ta đã giành được quyền độc lập”",
+         "vi": "Đây là một việc đã xảy ra, sử sách có ghi."
+        },
+        {
+         "c": "“Chúng hạn chế mở trường học”",
+         "vi": "Thời ấy có bao nhiêu trường thì đếm, tra lại được."
+        }
+       ],
+       "goi_y": [
+        "Câu nào nói điều nên làm, chứ không kể điều đã xảy ra?"
+       ],
+       "giai": [
+        "Chữ “cần phải” cho biết đây là điều người viết cho là nên."
+       ],
+       "doc": [
+        1,
+        3,
+        4,
+        7
+       ]
+      }
+     ]
+    },
+    {
+     "id": "b4",
+     "dang": "chon",
+     "muc": 2,
+     "de": "Minh tóm tắt bài bằng một câu: “Nước đã độc lập, ai cũng phải biết chữ.” Đây là câu gì, **vì sao**?",
+     "dung": "Câu ghép, vì câu có hai cụm chủ vị",
+     "nhieu": [
+      {
+       "c": "Câu ghép, vì câu có một dấu phẩy",
+       "vi": "Có dấu phẩy chưa chắc là câu ghép, phải đếm cụm chủ vị."
+      },
+      {
+       "c": "Câu đơn, vì cả câu chỉ nói về việc học",
+       "vi": "Không tính theo chuyện được nói, mà đếm cụm chủ vị."
+      },
+      {
+       "c": "Câu đơn, vì câu có một cụm chủ vị",
+       "vi": "Sau dấu phẩy còn một cụm nữa."
+      }
+     ],
+     "goi_y": [
+      "Kẻ một vạch ở dấu phẩy. Mỗi bên có đủ ai hay cái gì, làm sao không?"
+     ],
+     "giai": [
+      "“Nước / đã độc lập” và “ai / cũng phải biết chữ”: hai cụm chủ vị, vậy là câu ghép."
+     ],
+     "doc": [
+      3,
+      4
+     ],
+     "khac": [
+      {
+       "de": "“Những người **chưa biết chữ** hãy gắng sức mà học cho biết đi.” Đây là câu gì, **vì sao**?",
+       "dung": "Câu đơn, vì câu có một cụm chủ vị",
+       "nhieu": [
+        {
+         "c": "Câu ghép, vì câu có hai cụm chủ vị",
+         "vi": "“Chưa biết chữ” chỉ nói rõ là những người nào, không đứng riêng thành một vế."
+        },
+        {
+         "c": "Câu ghép, vì có chữ “mà” nối hai vế",
+         "vi": "Sau chữ “mà” chỉ có việc học, không có chủ ngữ mới."
+        },
+        {
+         "c": "Câu đơn, vì câu không có dấu phẩy nào",
+         "vi": "Câu ghép cũng có khi không có dấu phẩy."
+        }
+       ],
+       "goi_y": [
+        "Chữ in đậm nói rõ những người nào. Gạch phần ấy đi rồi đếm lại."
+       ],
+       "giai": [
+        "“Những người chưa biết chữ” là chủ ngữ, phần còn lại là vị ngữ."
+       ],
+       "doc": [
+        6
+       ]
+      }
+     ]
+    },
+    {
+     "id": "b5",
+     "dang": "chon",
+     "muc": 3,
+     "de": "“Chính phủ đã lập một Nha Bình dân học vụ.” Đổi thành câu **bị động** thì viết thế nào?",
+     "dung": "Một Nha Bình dân học vụ đã được Chính phủ lập.",
+     "nhieu": [
+      {
+       "c": "Chính phủ đã được lập một Nha Bình dân học vụ.",
+       "vi": "Chủ ngữ vẫn là Chính phủ, mà Chính phủ là bên làm việc."
+      },
+      {
+       "c": "Một Nha Bình dân học vụ đã lập được Chính phủ.",
+       "vi": "Đổi mất người làm: Nha không lập ra Chính phủ."
+      },
+      {
+       "c": "Việc Chính phủ đã lập một Nha Bình dân học vụ.",
+       "vi": "Đây mới là một cụm danh từ, chưa thành câu."
+      }
+     ],
+     "goi_y": [
+      "Trong câu bị động, thứ chịu việc đứng đầu câu. Ở đây cái gì được lập?"
+     ],
+     "giai": [
+      "Nha Bình dân học vụ chịu việc “lập” nên đứng đầu, rồi “được”, rồi bên làm."
+     ],
+     "doc": [
+      4
+     ],
+     "khac": [
+      {
+       "de": "Minh đổi câu “Xã hội cũ kìm hãm chị em.” thành câu **bị động**. Câu nào đúng?",
+       "dung": "Chị em bị xã hội cũ kìm hãm.",
+       "nhieu": [
+        {
+         "c": "Xã hội cũ bị chị em kìm hãm.",
+         "vi": "Đổi mất bên làm: chị em không kìm hãm ai."
+        },
+        {
+         "c": "Chị em kìm hãm xã hội cũ.",
+         "vi": "Câu này chủ động, mà người làm cũng sai."
+        },
+        {
+         "c": "Xã hội cũ bị kìm hãm chị em.",
+         "vi": "Chủ ngữ phải là bên chịu việc, tức là chị em."
+        }
+       ],
+       "goi_y": [
+        "Trong câu bị động, bên chịu việc đứng đầu câu. Ở đây ai chịu?"
+       ],
+       "giai": [
+        "Chị em chịu việc nên đứng đầu, rồi “bị”, rồi bên làm. Trong bài, người viết bỏ luôn bên làm: “chị em bị kìm hãm”."
+       ],
+       "doc": [
+        7
+       ]
+      }
+     ]
+    },
+    {
+     "id": "b6",
+     "dang": "tim-loi",
+     "muc": 3,
+     "khong_kiem": true,
+     "de": "Nam ghi chép về bài kêu gọi. Dòng nào **ghi sai**?",
+     "dong": [
+      "Trước kia, Pháp mở rất ít trường học ở nước ta.",
+      "Nâng cao dân trí là một trong nhiều việc phải làm.",
+      "Chỉ người giàu mới được kêu gọi dạy chữ.",
+      "Bài mong thanh niên giúp sức vào việc này."
+     ],
+     "sai": 2,
+     "sua": "**Ai đã biết chữ** cũng được kêu gọi dạy người chưa biết.",
+     "vi": [
+      "Ghi đúng: “Chúng hạn chế mở trường học”.",
+      "Ghi đúng: “Một trong những công việc phải thực hiện”.",
+      null,
+      "Ghi đúng: “mong anh chị em thanh niên sốt sắng giúp sức”."
+     ],
+     "goi_y": [
+      "Với mỗi dòng, tìm đúng đoạn nói chuyện ấy, rồi so xem bài có nói rộng hơn hay hẹp hơn không."
+     ],
+     "giai": [
+      "“Những người đã biết chữ hãy dạy cho những người chưa biết chữ”: câu này không chừa riêng ai."
+     ],
+     "doc": [
+      1,
+      3,
+      5,
+      8
+     ],
+     "khac": [
+      {
+       "de": "Hà ghi chép về bài kêu gọi. Dòng nào **ghi sai**?",
+       "dong": [
+        "Trước đó, Pháp mở rất ít trường học ở nước ta.",
+        "Phong trào dạy quốc ngữ bắt đầu sau ngày độc lập.",
+        "Chính phủ lập riêng một cơ quan lo việc học.",
+        "Bài được viết khi nước ta vừa giành lại độc lập."
+       ],
+       "sai": 1,
+       "sua": "Phong trào dạy quốc ngữ đã có từ **sáu, bảy năm trước**.",
+       "vi": [
+        "Ghi đúng: “Chúng hạn chế mở trường học”.",
+        null,
+        "Ghi đúng: “đã lập một Nha Bình dân học vụ”.",
+        "Ghi đúng: “Nay chúng ta đã giành được quyền độc lập”."
+       ],
+       "goi_y": [
+        "Dòng nào nói về thời gian? Tìm chữ chỉ thời gian trong đoạn 5 mà so."
+       ],
+       "giai": [
+        "“Trong sáu, bảy năm nay đã gây phong trào truyền bá quốc ngữ”: có từ trước ngày độc lập."
+       ],
+       "doc": [
+        1,
+        3,
+        4,
+        5
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "c",
+   "ten": "Tết Trung thu",
+   "ghi_nho": [
+    "Có những chữ báo cho ta người viết **chưa dám chắc**, như “nghe nói”, “hình như”.",
+    "Đọc bài viết đã lâu, hỏi thêm: chi tiết nào là của **thời ấy**?"
+   ],
+   "bai": {
+    "ten": "Tết Trung thu",
+    "tg": "Phan Kế Bính",
+    "nguon": "trích Việt Nam phong tục, sách viết đầu thế kỉ 20",
+    "doan": [
+     "Rằm tháng 8 là Tết Trung thu. Tết này ta thường gọi là Tết trẻ con, nhưng có nhà tổn phí nhiều lắm.",
+     "Ban ngày làm cỗ cúng gia tiên, tối đến bày cỗ thưởng nguyệt. Đầu cỗ là bánh mặt trăng, và dùng nhiều thứ bánh trái hoa quả, nhuộm các màu các sắc, sặc sỡ, xanh, đỏ, trắng, vàng. Con gái hàng phố thi nhau tài khéo, gọt đu đủ thành các thứ hoa nọ hoa kia, nặn bột làm con tôm, con cá, coi cũng đẹp.",
+     "Đồ trẻ con chơi trong Tết này, toàn là các thứ bồi bằng giấy, như là: voi, ngựa, kì lân, sư tử, rồng, hươu, tôm cá, bươm bướm, bọ ngựa, cho chí cành hoa, giàn mướp, đèn cù […]. Có nhà một vụ Tết, bán các đồ ấy được tới một vài trăm bạc. Mười năm nay họ lại chế ra đồ chơi bằng sắt tây, cũng tranh được mối lợi của trẻ con ít nhiều.",
+     "Trẻ con tối hôm ấy, dắt díu nhau từng đàn từng lũ, đám thì nhảy vô, đám thì kéo co, đám thì bắt cái hồ khoan, đám thì rước đèn, rước sư tử, trống, thanh la đánh vang cả đường, tiếng reo hò, tiếng đùa rầm rĩ. […]",
+     "Tục treo đèn bày cỗ, chắc do ở điển vua Đường Minh Hoàng. Hôm ấy là ngày sinh nhật vua Minh Hoàng, truyền cho thiên hạ đâu đâu cũng treo đèn, bày tiệc ăn mừng, rồi ta cũng theo mà thành tục.",
+     "Tục rước đèn thì do tự đời nhà Tống. Vì tục truyền rằng: trong đời vua Nhân Tôn, có con cá chép thành yêu, cứ đêm trăng hiện lên là con gái mà đi hại người. Bấy giờ ông Bao Công mới sức cho dân gian làm đèn con cá giống như hình nó mà đem rong chơi ngoài đường, để cho nó sợ mà không dám hại người nữa. Lời ấy huyền hoặc lắm, vị tất đã thật."
+    ],
+    "chu": [
+     [
+      "tổn phí",
+      "tốn tiền"
+     ],
+     [
+      "hàng phố",
+      "người ở các phố buôn bán"
+     ],
+     [
+      "bồi",
+      "dán nhiều lớp giấy cho cứng"
+     ],
+     [
+      "cho chí",
+      "cho tới cả"
+     ],
+     [
+      "kì lân",
+      "con vật trong truyện xưa, đầu có sừng"
+     ],
+     [
+      "đèn cù",
+      "đèn lồng có hình quay tròn bên trong"
+     ],
+     [
+      "mối lợi",
+      "món lời khi buôn bán"
+     ],
+     [
+      "trăm bạc",
+      "trăm đồng, thời ấy là món tiền lớn"
+     ],
+     [
+      "sắt tây",
+      "sắt lá mỏng, tráng thiếc"
+     ],
+     [
+      "bắt cái hồ khoan",
+      "một người hát trước, cả đám hò theo"
+     ],
+     [
+      "thanh la",
+      "nhạc cụ bằng đồng, đánh kêu vang"
+     ],
+     [
+      "điển",
+      "chuyện cũ trong sách"
+     ],
+     [
+      "Đường Minh Hoàng",
+      "vua Trung Quốc, sống cách nay hơn một nghìn năm"
+     ],
+     [
+      "đời nhà Tống",
+      "một triều vua Trung Quốc, sau thời Đường Minh Hoàng"
+     ],
+     [
+      "Bao Công",
+      "vị quan đời Tống, nổi tiếng xử án công bằng"
+     ],
+     [
+      "nhảy vô",
+      "một trò chơi của trẻ con ngày ấy"
+     ],
+     [
+      "thiên hạ",
+      "mọi người trong cả nước"
+     ],
+     [
+      "Nhân Tôn",
+      "một ông vua nhà Tống"
+     ],
+     [
+      "thành yêu",
+      "biến thành con vật có phép, đi hại người"
+     ],
+     [
+      "sức",
+      "truyền lệnh xuống cho dân"
+     ],
+     [
+      "huyền hoặc",
+      "kì lạ, khó tin"
+     ],
+     [
+      "vị tất",
+      "chưa chắc"
+     ]
+    ]
+   },
+   "cau": [
+    {
+     "id": "c1",
+     "dang": "chon",
+     "muc": 1,
+     "de": "Theo đoạn 1, người ta hay gọi Tết Trung thu là **Tết gì**?",
+     "dung": "Tết trẻ con",
+     "nhieu": [
+      {
+       "c": "Tết trông trăng",
+       "vi": "Ngày nay có người gọi thế, nhưng đoạn 1 không nhắc."
+      },
+      {
+       "c": "Tết đoàn viên",
+       "vi": "Tên này cũng có người gọi, nhưng bài không nhắc."
+      },
+      {
+       "c": "Tết đèn lồng",
+       "vi": "Bài có nói rước đèn, mà không gọi là Tết đèn lồng."
+      }
+     ],
+     "goi_y": [
+      "Tìm chữ “thường gọi”."
+     ],
+     "giai": [
+      "“Tết này ta thường gọi là Tết trẻ con.”"
+     ],
+     "doc": [
+      1
+     ],
+     "khac": [
+      {
+       "de": "Theo đoạn 2, **bánh gì** đứng đầu mâm cỗ buổi tối?",
+       "dung": "Bánh mặt trăng",
+       "nhieu": [
+        {
+         "c": "Bánh hình con cá",
+         "vi": "Con cá ở đoạn này không phải tên bánh."
+        },
+        {
+         "c": "Bánh nhuộm xanh đỏ",
+         "vi": "Đây là cách làm cho bánh trái có màu, không phải tên bánh."
+        },
+        {
+         "c": "Bánh đu đủ",
+         "vi": "Bài không nhắc tới bánh nào làm bằng đu đủ."
+        }
+       ],
+       "goi_y": [
+        "Tìm chữ “đầu cỗ” ở đoạn 2."
+       ],
+       "giai": [
+        "“Đầu cỗ là bánh mặt trăng.”"
+       ],
+       "doc": [
+        2
+       ]
+      }
+     ]
+    },
+    {
+     "id": "c2",
+     "dang": "chon",
+     "muc": 1,
+     "de": "“Tối đến bày cỗ **thưởng nguyệt**.” Thưởng nguyệt là làm gì?",
+     "dung": "Ngắm trăng",
+     "nhieu": [
+      {
+       "c": "Thưởng quà cho trẻ con",
+       "vi": "“Thưởng” ở đây không phải là cho quà."
+      },
+      {
+       "c": "Ăn cỗ ngoài trời",
+       "vi": "Cỗ bày ra để vừa ăn vừa ngắm, chưa phải nghĩa của chữ này."
+      },
+      {
+       "c": "Đợi trăng lặn",
+       "vi": "Chữ này không có ý chờ trăng lặn."
+      }
+     ],
+     "goi_y": [
+      "“Thưởng” cũng có trong “thưởng hoa”, “thưởng trà”. Đêm rằm thì có gì để thưởng?"
+     ],
+     "giai": [
+      "“Thưởng” là thong thả ngắm, nếm cái đẹp, cái ngon. “Thưởng nguyệt” là ngắm trăng."
+     ],
+     "doc": [
+      2
+     ],
+     "khac": [
+      {
+       "de": "“Ban ngày làm cỗ cúng **gia tiên**.” Gia tiên là ai?",
+       "dung": "Tổ tiên trong nhà",
+       "nhieu": [
+        {
+         "c": "Ông tiên trên trời",
+         "vi": "“Tiên” ở đây không phải là tiên trong truyện cổ."
+        },
+        {
+         "c": "Người già trong làng",
+         "vi": "“Gia” là nhà, không phải là già."
+        },
+        {
+         "c": "Khách tới nhà chơi",
+         "vi": "Khách thì mời cỗ, không cúng."
+        }
+       ],
+       "goi_y": [
+        "“Gia” có trong “gia đình”. Ngày giỗ, nhà mình thắp hương cúng ai?"
+       ],
+       "giai": [
+        "“Gia” là nhà, “tiên” là người đời trước: tổ tiên trong nhà."
+       ],
+       "doc": [
+        2
+       ]
+      }
+     ]
+    },
+    {
+     "id": "c3",
+     "dang": "chon",
+     "muc": 2,
+     "de": "Đoạn 6 kể chuyện con cá chép thành yêu rồi mới có đèn cá. Thông tin xếp theo lối nào?",
+     "dung": "Nguyên nhân – kết quả",
+     "nhieu": [
+      {
+       "c": "So sánh hai thứ",
+       "vi": "Không có hai thứ nào được đặt cạnh nhau để so."
+      },
+      {
+       "c": "Phân loại",
+       "vi": "Đoạn này không chia đèn ra từng loại."
+      },
+      {
+       "c": "Từ gần ra xa",
+       "vi": "Đoạn này không đi từ chỗ này sang chỗ khác."
+      }
+     ],
+     "goi_y": [
+      "Tìm chữ dấu hiệu đứng đầu câu thứ hai của đoạn."
+     ],
+     "giai": [
+      "Chữ “Vì” mở đầu câu kể: vì có chuyện ấy nên mới có tục rước đèn."
+     ],
+     "doc": [
+      6
+     ],
+     "khac": [
+      {
+       "de": "Câu đầu đoạn 2 nói việc cúng và việc bày cỗ. Hai việc ấy xếp theo lối nào?",
+       "dung": "Trình tự thời gian",
+       "nhieu": [
+        {
+         "c": "Nguyên nhân – kết quả",
+         "vi": "Cúng ban ngày không phải là lí do để tối bày cỗ."
+        },
+        {
+         "c": "So sánh hai thứ",
+         "vi": "Bài không đặt hai việc cạnh nhau để so hơn kém."
+        },
+        {
+         "c": "Từ gần ra xa",
+         "vi": "Đoạn này không đi từ chỗ này sang chỗ khác."
+        }
+       ],
+       "goi_y": [
+        "Mỗi vế của câu ấy mở đầu bằng chữ gì?"
+       ],
+       "giai": [
+        "“Ban ngày …, tối đến …”: việc trước kể trước, việc sau kể sau."
+       ],
+       "doc": [
+        2
+       ]
+      }
+     ]
+    },
+    {
+     "id": "c4",
+     "dang": "chon",
+     "muc": 2,
+     "de": "Câu nào cho thấy người viết **chưa tin** chuyện cá chép thành yêu?",
+     "dung": "“Lời ấy huyền hoặc lắm, vị tất đã thật.”",
+     "nhieu": [
+      {
+       "c": "“Tục rước đèn thì do tự đời nhà Tống.”",
+       "vi": "Câu này nói tục có từ bao giờ, không nói tin hay ngờ."
+      },
+      {
+       "c": "“cứ đêm trăng hiện lên là con gái mà đi hại người”",
+       "vi": "Đây là chuyện người ta truyền nhau, người viết kể lại."
+      },
+      {
+       "c": "“ông Bao Công mới sức cho dân gian làm đèn con cá”",
+       "vi": "Câu này kể việc ông Bao Công làm, không nói tin hay ngờ."
+      }
+     ],
+     "goi_y": [
+      "Tìm câu có lời nhận xét của người viết, không phải câu kể chuyện."
+     ],
+     "giai": [
+      "Chữ “vị tất” là chưa chắc: người viết kể lại, rồi nói rõ mình chưa tin."
+     ],
+     "doc": [
+      6
+     ],
+     "khac": [
+      {
+       "de": "Ở đoạn 5, **chữ nào** cho biết người viết chỉ đoán, chưa dám nói chắc?",
+       "dung": "“chắc do”",
+       "nhieu": [
+        {
+         "c": "“truyền cho”",
+         "vi": "Chữ này nói nhà vua ra lệnh."
+        },
+        {
+         "c": "“đâu đâu cũng”",
+         "vi": "Chữ này nói khắp nơi đều làm."
+        },
+        {
+         "c": "“cũng theo”",
+         "vi": "Chữ này nói ta làm theo."
+        }
+       ],
+       "goi_y": [
+        "Thử bỏ từng chữ đi. Bỏ chữ nào thì câu thành nói quả quyết?"
+       ],
+       "giai": [
+        "“Tục treo đèn bày cỗ, chắc do…”: “chắc” ở đây là có lẽ."
+       ],
+       "doc": [
+        5
+       ]
+      }
+     ]
+    },
+    {
+     "id": "c5",
+     "dang": "chon",
+     "muc": 3,
+     "de": "Chi tiết nào cho ta biết bài này viết **đã lâu lắm rồi**?",
+     "dung": "Đồ chơi sắt tây còn là thứ mới có",
+     "nhieu": [
+      {
+       "c": "Trẻ con rủ nhau đi rước đèn buổi tối",
+       "vi": "Ngày nay trẻ con vẫn rước đèn."
+      },
+      {
+       "c": "Cỗ Trung thu có bánh và hoa quả",
+       "vi": "Ngày nay mâm cỗ vẫn có bánh, có quả."
+      },
+      {
+       "c": "Tết Trung thu vào rằm tháng tám",
+       "vi": "Ngày nay Trung thu vẫn vào ngày ấy."
+      }
+     ],
+     "goi_y": [
+      "Chi tiết nào ngày nay đã khác hẳn? Để ý chữ “mười năm nay”."
+     ],
+     "giai": [
+      "“Mười năm nay họ lại chế ra đồ chơi bằng sắt tây”: bây giờ thứ ấy đã thành đồ chơi xưa, ít thấy."
+     ],
+     "doc": [
+      3
+     ],
+     "khac": [
+      {
+       "de": "“Có nhà một vụ Tết, bán các đồ ấy được tới **một vài trăm bạc**.” Từ đó suy ra được điều gì?",
+       "dung": "Đồ chơi Trung thu ngày ấy bán rất chạy",
+       "nhieu": [
+        {
+         "c": "Trẻ con ngày ấy nhà nào cũng nhiều tiền",
+         "vi": "Có người mua nhiều, chưa chắc nhà nào cũng nhiều tiền."
+        },
+        {
+         "c": "Nhà nào cũng bỏ việc để đi làm đồ chơi",
+         "vi": "Bài chỉ nói “có nhà”, không phải nhà nào cũng thế."
+        },
+        {
+         "c": "Đồ bằng giấy đắt hơn đồ bằng sắt tây",
+         "vi": "Bài không so giá hai thứ."
+        }
+       ],
+       "goi_y": [
+        "Xem chú thích “trăm bạc”. Chỉ trong “một vụ Tết” mà thu được chừng ấy thì sao?"
+       ],
+       "giai": [
+        "Một mùa Trung thu ngắn mà thu món tiền lớn thì đồ phải bán rất chạy."
+       ],
+       "doc": [
+        3
+       ]
+      }
+     ]
+    },
+    {
+     "id": "c6",
+     "dang": "tim-loi",
+     "muc": 3,
+     "khong_kiem": true,
+     "de": "Hà ghi chép về bài đọc. Dòng nào **ghi sai**?",
+     "dong": [
+      "Ban ngày làm cỗ cúng, tối đến lại bày một cỗ nữa.",
+      "Đồ chơi bằng giấy có cả con vật lẫn cây cối.",
+      "Theo lời truyền, đèn cá do ông Bao Công bảo dân làm.",
+      "Tục treo đèn do vua nước ta bày ra."
+     ],
+     "sai": 3,
+     "sua": "Tục treo đèn có lẽ do **vua Đường Minh Hoàng** bên Trung Quốc.",
+     "vi": [
+      "Ghi đúng: “Ban ngày làm cỗ cúng gia tiên, tối đến bày cỗ thưởng nguyệt”.",
+      "Ghi đúng: có voi, ngựa, có cả “cành hoa, giàn mướp”.",
+      "Ghi đúng: “ông Bao Công mới sức cho dân gian làm đèn con cá”.",
+      null
+     ],
+     "goi_y": [
+      "Với mỗi dòng ghi chép, tìm đúng đoạn nói chuyện ấy. Gặp tên người thì xem chú thích."
+     ],
+     "giai": [
+      "“Chắc do ở điển vua Đường Minh Hoàng … rồi ta cũng theo mà thành tục”: ta làm theo, không phải ta bày ra."
+     ],
+     "doc": [
+      2,
+      3,
+      5,
+      6
+     ],
+     "khac": [
+      {
+       "de": "Minh ghi chép về bài đọc. Dòng nào **ghi sai**?",
+       "dong": [
+        "Tới sinh nhật vua Minh Hoàng, đâu đâu cũng treo đèn.",
+        "Dân làm đèn con cá để rước cho cá chép vui.",
+        "Theo lời truyền, tục rước đèn có từ đời nhà Tống.",
+        "Đồ chơi sắt tây bán tranh với đồ chơi giấy."
+       ],
+       "sai": 1,
+       "sua": "Dân làm đèn con cá để cho con cá thành yêu **sợ**.",
+       "vi": [
+        "Ghi đúng: “truyền cho thiên hạ đâu đâu cũng treo đèn”.",
+        null,
+        "Ghi đúng: “do tự đời nhà Tống”.",
+        "Ghi đúng: “cũng tranh được mối lợi”."
+       ],
+       "goi_y": [
+        "Với mỗi dòng, tìm đúng đoạn nói chuyện ấy rồi đọc lại trọn câu."
+       ],
+       "giai": [
+        "“Để cho nó sợ mà không dám hại người nữa.”"
+       ],
+       "doc": [
+        3,
+        5,
+        6
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,5 +1,7 @@
 { "kiem_tra": [
-    { "id": "kt-van-hk1", "ten": "Kiểm tra học kì 1", "file": "kiem-tra/kt-van-hk1.json", "ki": 1, "phut": 90, "nui": ["doan-van", "nghi-luan-xa-hoi", "van-xua", "truyen-nghi-luan", "nghi-luan-van-hoc"] }
+    { "id": "kt-van-hk1", "ten": "Kiểm tra học kì 1", "file": "kiem-tra/kt-van-hk1.json", "ki": 1, "phut": 90, "nui": ["doan-van", "nghi-luan-xa-hoi", "van-xua", "truyen-nghi-luan", "nghi-luan-van-hoc"] },
+    { "id": "kt-van-hk2", "ten": "Kiểm tra học kì 2", "file": "kiem-tra/kt-van-hk2.json", "ki": 2, "phut": 90, "nui": ["tho-truyen", "thong-tin-sach"] },
+    { "id": "kt-van-nam", "ten": "Kiểm tra cuối năm", "file": "kiem-tra/kt-van-nam.json", "ki": 2, "phut": 120, "nui": ["doan-van", "nghi-luan-xa-hoi", "van-xua", "truyen-nghi-luan", "nghi-luan-van-hoc", "tho-truyen", "thong-tin-sach"] }
   ],
   "mach": [ { "id": "cau-doan", "ten": "Từ câu đến đoạn", "dich": "Đỉnh Đoạn văn lớp 8",
   "thi": { "id": "thi-cd", "file": "thi/thi-cd.json" },

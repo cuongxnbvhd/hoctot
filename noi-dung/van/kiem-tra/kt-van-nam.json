@@ -1,0 +1,1432 @@
+{
+ "id": "kt-van-nam",
+ "ten": "Kiểm tra cuối năm",
+ "phut": 120,
+ "buoi": [
+  15,
+  105
+ ],
+ "chup": 5,
+ "trang": 8,
+ "phan": [
+  {
+   "ten": "Đọc hiểu",
+   "dang": "doc",
+   "diem": 0.5,
+   "lay": [
+    {
+     "cau": [
+      1,
+      1,
+      0
+     ]
+    }
+   ]
+  },
+  {
+   "ten": "Viết vào vở",
+   "bai": [
+    {
+     "ten": "Câu 3",
+     "diem": 1
+    },
+    {
+     "ten": "Câu 4",
+     "diem": 1
+    },
+    {
+     "ten": "Câu 5",
+     "diem": 1
+    },
+    {
+     "ten": "Câu 6",
+     "diem": 2
+    },
+    {
+     "ten": "Câu 7",
+     "diem": 4
+    }
+   ]
+  }
+ ],
+ "thang": {
+  "ngan-xh": {
+   "uu_tien": [
+    1,
+    0
+   ],
+   "muc": [
+    {
+     "ten": "Trả lời thẳng",
+     "diem": 0.5,
+     "dat": "Đọc hai, ba câu đầu là biết con trả lời thế nào, và cả câu trả lời giữ đúng ý ấy. Đồng ý một phần mà nói rõ phần nào thì vẫn đạt.",
+     "nua": "Có trả lời nhưng lửng lơ, như “cũng có phần đúng” rồi thôi, hay phải đọc tới cuối mới đoán ra; hoặc tới cuối lại nói ngược câu đầu.",
+     "chua": "Không trả lời điều đề hỏi, chỉ kể lại hay khen bài đọc.",
+     "khen": "Con trả lời thẳng ngay câu đầu và giữ đúng ý tới cuối.",
+     "sua": "Con trả lời thẳng điều đề hỏi ngay ở câu đầu, rồi giữ đúng ý ấy tới câu cuối.",
+     "sua_ngan": "trả lời thẳng điều đề hỏi ngay câu đầu"
+    },
+    {
+     "ten": "Lí do và chuyện thật",
+     "diem": 0.5,
+     "dat": "Con nói được vì sao **và** kể một chuyện thật, có ai, có việc gì. Lí do phải viết thành câu, trả lời được chữ “vì sao”, lí do ai cũng nghĩ ra cũng tính; chỉ viết vui, sợ, nhớ mãi thì chưa phải lí do.",
+     "nua": "Chỉ có lí do; hoặc chỉ có chuyện; hoặc có cả hai mà chuyện còn chung chung, như “nhiều bạn”, “mọi người”, không rõ ai, việc gì.",
+     "chua": "Không có lí do, cũng không có chuyện thật.",
+     "khen": "Con có lí do rõ ràng, lại có chuyện thật đi kèm nên đọc rất tin.",
+     "sua": "Con thêm cho đủ hai thứ: vì sao con nghĩ thế, và một chuyện thật có ai, có việc gì.",
+     "sua_ngan": "nói rõ vì sao và kể một chuyện thật"
+    }
+   ]
+  },
+  "doan-vh": {
+   "uu_tien": [
+    2,
+    3,
+    1,
+    0,
+    5,
+    4
+   ],
+   "muc": [
+    {
+     "ten": "Một đoạn, đủ dài",
+     "diem": 0.25,
+     "dat": "Viết liền một mạch, không xuống dòng giữa chừng, dài chừng 160 đến 240 chữ, tức là khoảng 15 đến 22 dòng vở. Lệch một, hai chục chữ thì bỏ qua.",
+     "chua": "Tách thành hai, ba đoạn, hoặc quá ngắn, quá dài.",
+     "khen": "Con viết liền một đoạn, độ dài vừa đẹp.",
+     "sua": "Con viết liền một mạch, đừng xuống dòng giữa chừng, và giữ khoảng hai trăm chữ.",
+     "sua_ngan": "viết liền một đoạn, khoảng hai trăm chữ"
+    },
+    {
+     "ten": "Câu đầu đúng đề",
+     "diem": 0.25,
+     "dat": "Câu đầu có tên bài, và trả lời thẳng điều đề hỏi.",
+     "chua": "Thiếu tên bài, hoặc câu đầu chưa nói tới điều đề hỏi, phải đọc sang câu sau mới biết.",
+     "khen": "Con viết câu đầu có tên bài và nói đúng điều đề hỏi.",
+     "sua": "Con viết lại câu đầu cho có tên bài và trả lời thẳng điều đề hỏi.",
+     "sua_ngan": "câu đầu có tên bài và trả lời thẳng đề"
+    },
+    {
+     "ten": "Hiểu đúng, hiểu sâu",
+     "diem": 0.5,
+     "dat": "Con hiểu đúng điều đề hỏi **và** nói được điều nằm bên trong, không chỉ thấy bề ngoài. Hiểu khác bài mẫu mà có chữ trong bài làm chứng thì vẫn đạt.",
+     "nua": "Hiểu đúng mà mới nói bề ngoài, một nét chung chung; hoặc phần lớn là kể lại, diễn lại bài, ý bên trong chỉ lướt qua một câu. Ý chính đúng mà hiểu ngược một chi tiết thì cũng là một nửa.",
+     "chua": "Hiểu trái với bài, hoặc chỉ chép lại lời trong bài rồi khen hay, cảm động.",
+     "khen": "Con hiểu đúng, lại nói được cả điều nằm bên trong.",
+     "sua": "Con nói thêm: chi tiết ấy, chữ ấy cho ta hiểu điều gì sâu hơn.",
+     "sua_ngan": "nói rõ điều nằm bên trong chi tiết"
+    },
+    {
+     "ten": "Hay ở chỗ nào",
+     "diem": 0.5,
+     "dat": "Con chọn từ hai chỗ, chép đúng chữ trong ngoặc kép, chỗ nào cũng nói nhờ chữ ấy mà thấy được gì, nói trước hay nói sau chỗ chép đều tính. Chỗ chép sai chữ hay quên ngoặc kép thì bỏ chỗ ấy, đếm những chỗ còn lại.",
+     "nua": "Chỉ một chỗ làm đủ như thế; hoặc gọi đúng tên phép ở hai chỗ mà chưa nói thấy gì.",
+     "chua": "Không chép chữ nào của bài; hoặc chép một hay nhiều chỗ mà chỉ khen hay, không nói nhờ chữ ấy thấy được gì; hoặc mới gọi tên phép ở một chỗ rồi bỏ đó.",
+     "khen": "Con chọn đúng chữ đáng nói, chép đúng và chỉ ra được chữ ấy hay ở đâu.",
+     "sua": "Con chọn hai chỗ trong bài, chép đúng chữ vào ngoặc kép, rồi viết: nhờ chữ ấy em thấy gì.",
+     "sua_ngan": "chọn hai chỗ, chép đúng chữ, nói nhờ chữ ấy thấy gì"
+    },
+    {
+     "ten": "Câu và chữ",
+     "diem": 0.25,
+     "dat": "Câu nào đọc lên cũng trọn ý, cả đoạn sai không quá 3 lỗi chính tả. Câu ngắn nối tiếp câu ngay trước, đọc liền vẫn hiểu, thì không phải câu cụt. Một chữ sai nhiều lần tính một lỗi, dấu đặt lệch chỗ không tính.",
+     "chua": "Có câu đọc lên thấy cụt, hoặc sai hơn 3 lỗi chính tả.",
+     "khen": "Con viết câu nào cũng trọn ý, chữ đúng chính tả.",
+     "sua": "Con đọc to cả đoạn lên, câu nào nghe cụt thì nối lại, chữ nào ngờ ngợ thì tra lại.",
+     "sua_ngan": "đọc to để sửa câu cụt và lỗi chính tả"
+    },
+    {
+     "ten": "Nét riêng",
+     "diem": 0.25,
+     "dat": "Có ít nhất một câu chỉ con mới viết được: một chuyện nhỏ, một cách nói lạ, một điều con tự thấy.",
+     "chua": "Câu nào cũng quen quen, đem sang bài của bạn khác vẫn vừa.",
+     "khen": "Con có một câu chỉ con mới viết được, đọc là nhận ra con ngay.",
+     "sua": "Con thêm một câu của riêng mình: một điều con tự thấy, tự nhớ, đừng dùng câu ai cũng viết.",
+     "sua_ngan": "thêm một câu của riêng em"
+    }
+   ]
+  },
+  "doan-xh": {
+   "uu_tien": [
+    2,
+    3,
+    1,
+    0,
+    5,
+    4
+   ],
+   "muc": [
+    {
+     "ten": "Một đoạn, đủ dài",
+     "diem": 0.25,
+     "dat": "Viết liền một mạch, không xuống dòng giữa chừng, dài chừng 160 đến 240 chữ, tức là khoảng 15 đến 22 dòng vở. Lệch một, hai chục chữ thì bỏ qua.",
+     "chua": "Tách thành hai, ba đoạn, hoặc quá ngắn, quá dài.",
+     "khen": "Con viết liền một đoạn, độ dài vừa đẹp.",
+     "sua": "Con viết liền một mạch, đừng xuống dòng giữa chừng, và giữ khoảng hai trăm chữ.",
+     "sua_ngan": "viết liền một đoạn, khoảng hai trăm chữ"
+    },
+    {
+     "ten": "Câu đầu đúng đề",
+     "diem": 0.25,
+     "dat": "Đọc một mình câu đầu cũng biết đề hỏi chuyện gì và con nghĩ sao.",
+     "chua": "Mở đầu bằng chuyện khác; hoặc câu đầu chưa nói tới điều đề hỏi, phải đọc sang câu sau mới biết.",
+     "khen": "Con viết câu đầu nói đúng điều đề hỏi.",
+     "sua": "Con viết lại câu đầu, nói ngay chuyện đề hỏi và con nghĩ thế nào.",
+     "sua_ngan": "câu đầu nói ngay điều đề hỏi"
+    },
+    {
+     "ten": "Ý kiến và lí do",
+     "diem": 0.5,
+     "dat": "Có từ hai lí do khác nhau, lí do nào cũng dính tới chuyện đề hỏi.",
+     "nua": "Chỉ có một lí do, hoặc hai lí do mà nói cùng một ý bằng lời khác.",
+     "chua": "Chỉ khen chê, không nói vì sao.",
+     "khen": "Con nêu được hai lí do khác nhau, đọc thấy thuyết phục.",
+     "sua": "Con tìm đủ hai lí do khác nhau. Cứ nêu một lí do rồi hỏi: còn vì sao nữa?",
+     "sua_ngan": "nêu đủ hai lí do khác nhau"
+    },
+    {
+     "ten": "Bằng chứng",
+     "diem": 0.5,
+     "dat": "Có hai chuyện thật, mỗi lí do một chuyện, đọc lên biết ai, lúc nào, việc gì, và chuyện nào cũng đỡ đúng cho lí do.",
+     "nua": "Mới có một chuyện như thế; hoặc có hai chuyện mà kể thiếu ai, lúc nào, việc gì; hoặc chuyện chưa ăn khớp với lí do.",
+     "chua": "Không có chuyện của người nào cụ thể, chỉ có “nhiều người”, “ai cũng biết”, “khoa học đã chứng minh”.",
+     "khen": "Con đưa chuyện thật, có người, có lúc, có việc, rất đáng tin.",
+     "sua": "Con thêm chuyện thật cho lí do: ai, lúc nào, làm việc gì, kết quả ra sao.",
+     "sua_ngan": "thêm chuyện thật có người, có lúc, có việc"
+    },
+    {
+     "ten": "Câu và chữ",
+     "diem": 0.25,
+     "dat": "Câu nào đọc lên cũng trọn ý, cả đoạn sai không quá 3 lỗi chính tả. Câu ngắn nối tiếp câu ngay trước, đọc liền vẫn hiểu, thì không phải câu cụt. Một chữ sai nhiều lần tính một lỗi, dấu đặt lệch chỗ không tính.",
+     "chua": "Có câu đọc lên thấy cụt, hoặc sai hơn 3 lỗi chính tả.",
+     "khen": "Con viết câu nào cũng trọn ý, chữ đúng chính tả.",
+     "sua": "Con đọc to cả đoạn lên, câu nào nghe cụt thì nối lại, chữ nào ngờ ngợ thì tra lại.",
+     "sua_ngan": "đọc to để sửa câu cụt và lỗi chính tả"
+    },
+    {
+     "ten": "Nét riêng",
+     "diem": 0.25,
+     "dat": "Có ít nhất một câu chỉ con mới viết được: một chuyện nhỏ, một cách nói lạ, một điều con tự thấy.",
+     "chua": "Câu nào cũng quen quen, đem sang bài của bạn khác vẫn vừa.",
+     "khen": "Con có một câu chỉ con mới viết được, đọc là nhận ra con ngay.",
+     "sua": "Con thêm một câu của riêng mình: một điều con tự thấy, tự nhớ, đừng dùng câu ai cũng viết.",
+     "sua_ngan": "thêm một câu của riêng em"
+    }
+   ]
+  },
+  "bai-vh": {
+   "uu_tien": [
+    4,
+    2,
+    3,
+    1,
+    0,
+    6,
+    5
+   ],
+   "muc": [
+    {
+     "ten": "Đủ ba phần, đủ dài",
+     "diem": 0.5,
+     "dat": "Có mở bài, thân bài, kết bài; thân bài tách thành vài đoạn; cả bài dài chừng 340 đến 480 chữ, khoảng 30 đến 45 dòng vở. Lệch một, hai chục chữ thì bỏ qua.",
+     "nua": "Có đủ ba phần nhưng ngắn quá hoặc dài quá; hoặc thân bài dồn hết vào một đoạn; mắc cả hai lỗi cũng vẫn là một nửa. Hoặc có câu kết mà viết dính vào đoạn cuối của thân bài.",
+     "chua": "Thiếu mở bài hay kết bài, hoặc cả bài viết liền một khối.",
+     "khen": "Con viết đủ mở, thân, kết, dài vừa đẹp.",
+     "sua": "Con xem lại cho đủ mở, thân, kết, xong một ý thì xuống dòng, và đếm lại số chữ.",
+     "sua_ngan": "đủ mở, thân, kết, mỗi ý một đoạn, đếm lại số chữ"
+    },
+    {
+     "ten": "Mở bài",
+     "diem": 0.25,
+     "dat": "Đọc riêng mở bài đã biết tên tác phẩm, tên tác giả nếu đề có ghi, và cả bài gửi điều gì. Có nói tới một tình cảm, một nét tính của người trong tác phẩm (thương con, giữ lời, yêu nghề…) là được, dù câu ấy viết “nói về”. Bài viết liền một khối thì đọc câu đầu.",
+     "chua": "Thiếu tên tác phẩm hay tên tác giả; hoặc chỉ khen hay, chỉ nói tác phẩm viết về ai, về vật gì.",
+     "khen": "Con mở bài gọi đúng tên tác phẩm, lại nói đúng điều cả bài gửi.",
+     "sua": "Con xem lại mở bài còn thiếu gì: tên tác phẩm, tên tác giả nếu đề có ghi, hay một câu nói cả bài gửi điều gì.",
+     "sua_ngan": "mở bài đủ tên tác phẩm, tác giả, điều cả bài gửi"
+    },
+    {
+     "ten": "Tác phẩm gửi gắm điều gì",
+     "diem": 1,
+     "dat": "Ở thân bài, con nói được từ hai điều khác nhau về tình cảm, suy nghĩ hay tính nết của người trong tác phẩm, điều nào cũng có một chữ hay một việc trong tác phẩm làm chứng. Hiểu khác bài mẫu mà có chữ làm chứng thì vẫn tính. Câu ấy nằm ở đoạn nào của thân bài cũng được. Điều chỉ nói bằng chữ chung như “buồn”, “tốt bụng” thì không đếm.",
+     "nua": "Mới được một điều như thế; hoặc nói đúng mà không dựa vào chữ nào, việc nào; hoặc có làm chứng mà chỉ nói được những chữ chung như “buồn”, “tốt bụng”.",
+     "chua": "Cả bài chỉ kể lại, chỉ khen hay, hoặc hiểu trái với tác phẩm.",
+     "khen": "Con hiểu đúng điều tác phẩm gửi, điều nào cũng có chữ trong bài làm chứng.",
+     "sua": "Con xem lại từng đoạn thân bài: việc ấy, chữ ấy cho thấy trong lòng người ta có gì? Viết thêm câu trả lời.",
+     "sua_ngan": "nói rõ trong lòng người ta có gì, có chữ trong bài làm chứng"
+    },
+    {
+     "ten": "Hay ở chỗ nào",
+     "diem": 1,
+     "dat": "Có từ hai chỗ, mỗi chỗ đủ hai việc: **chỉ ra** một chữ chép trong ngoặc kép hay tên một cách viết (so sánh, chữ lặp, thể thơ, cái kết…), **và nói** nhờ thế mà thấy, nghe hay hiểu được gì. Viết “chữ … cho thấy …” là đủ; câu nói ấy đứng ngay sau chỗ chép cũng tính. Nói gọn mà đúng tâm trạng, tính nết ở ngay chỗ ấy, như “cho thấy ông rất vui vẻ, yêu đời”, vẫn tính. Chỉ kể tiếp, chỉ khen “rất hay”, chỉ nói mỗi chữ “buồn” thì chưa. Không chép chữ, không gọi tên cách viết thì tính ở mục trên thôi. Câu đã tính ở mục trên, ở đây vẫn tính.",
+     "nua": "Mới một chỗ đủ như thế; hoặc gọi tên từ hai cách viết mà chỉ khen “rất hay”, “sinh động”, “nhấn mạnh”, hay gọi tên rồi bỏ đó.",
+     "chua": "Không nói gì tới cách viết; hoặc gọi tên đúng một cách rồi chỉ khen. Chữ bài nào cũng dùng được, như “ngôn ngữ”, “hình ảnh”, “giọng văn”, không tính là gọi tên.",
+     "khen": "Con chỉ ra được chỗ hay, lại nói được nhờ đâu mà hay.",
+     "sua": "Con chọn hai chỗ viết hay, gọi tên cách viết, rồi nói nhờ thế con thấy, con nghe được gì.",
+     "sua_ngan": "gọi tên hai cách viết, nói nhờ thế được gì"
+    },
+    {
+     "ten": "Chép đúng chữ, không kể lại",
+     "diem": 0.5,
+     "dat": "Có từ ba chỗ chép đúng chữ của tác phẩm, để trong ngoặc kép, **và** không có ba câu liền nhau chỉ kể. Câu chỉ kể là câu che đi thì người đã đọc tác phẩm chẳng mất gì, kể cả câu chỉ trỏ ra một chữ rồi bỏ đó. Câu vừa nhắc việc vừa nói việc ấy cho thấy gì thì không phải câu chỉ kể. Chép hai dòng mà sai một dòng thì bỏ dòng sai, đếm những chỗ còn lại. Thơ thì mỗi dòng chép đúng tính một chỗ.",
+     "nua": "Đủ ba chỗ chép mà vẫn có ba câu liền chỉ kể; hoặc mới một, hai chỗ chép nhưng không có ba câu liền chỉ kể.",
+     "chua": "Không chép chữ nào; hoặc mới một, hai chỗ chép mà lại có ba câu liền chỉ kể. Tên tác phẩm, hay một chữ nằm trong dòng đã chép ở trên, không tính là chỗ chép mới. Chuyện của riêng con không tính là kể.",
+     "khen": "Con chép đúng chữ làm chứng, và không sa vào kể lại.",
+     "sua": "Con tìm chỗ mấy câu liền chỉ kể, gạch bớt, giữ một việc, chép đúng chữ rồi nói việc ấy cho thấy gì.",
+     "sua_ngan": "bớt câu kể, chép đúng chữ rồi nói chữ ấy cho thấy gì"
+    },
+    {
+     "ten": "Câu và chữ",
+     "diem": 0.25,
+     "dat": "Câu nào đọc lên cũng trọn ý, cả bài sai không quá 5 lỗi chính tả. Câu ngắn nối tiếp câu ngay trước, đọc liền vẫn hiểu, thì không phải câu cụt. Một chữ sai nhiều lần tính một lỗi, dấu đặt lệch chỗ không tính.",
+     "chua": "Có câu đọc lên thấy cụt, hoặc sai hơn 5 lỗi chính tả.",
+     "khen": "Con viết câu nào cũng trọn ý, chữ đúng chính tả.",
+     "sua": "Con đọc to cả bài lên, câu nào nghe cụt thì nối lại, chữ nào ngờ ngợ thì tra lại.",
+     "sua_ngan": "đọc to để sửa câu cụt và lỗi chính tả"
+    },
+    {
+     "ten": "Nét riêng",
+     "diem": 0.5,
+     "dat": "Có một chuyện của con hay của người con quen, dính tới điều đang bàn, kể liền từ hai câu trở lên (hay một câu dài có vài việc nối nhau); hoặc có hai điều nhỏ khác nhau chỉ con mới viết được: một chuyện nhắc một câu, một cách hiểu, một cách nói của con. Câu ai cũng viết được như “em rất thương”, “em sẽ cố gắng”, hay câu hứa đứng sau chuyện, thì không tính.",
+     "nua": "Chỉ có một điều nhỏ như thế. Bài đã lạc sang chuyện khác đề thì nhiều nhất là một nửa.",
+     "chua": "Không có điều nào của riêng con, đem cả bài sang tên bạn khác vẫn vừa.",
+     "khen": "Con có những điều chỉ con mới viết được.",
+     "sua": "Con thay vài câu ai cũng viết được bằng điều chính con nhớ, con thấy, con nghĩ.",
+     "sua_ngan": "thêm vài câu của riêng em"
+    }
+   ]
+  },
+  "bai-xh": {
+   "uu_tien": [
+    5,
+    6,
+    4,
+    3,
+    1,
+    2,
+    0,
+    8,
+    7
+   ],
+   "muc": [
+    {
+     "ten": "Đủ ba phần, đủ dài",
+     "diem": 0.5,
+     "dat": "Có mở bài, thân bài, kết bài; thân bài tách thành vài đoạn; cả bài dài chừng 340 đến 480 chữ, khoảng 30 đến 45 dòng vở. Lệch một, hai chục chữ thì bỏ qua.",
+     "nua": "Có đủ ba phần nhưng ngắn quá hoặc dài quá; hoặc thân bài dồn hết vào một đoạn; mắc cả hai lỗi cũng vẫn là một nửa. Hoặc có câu kết mà viết dính vào đoạn cuối của thân bài.",
+     "chua": "Thiếu mở bài hay kết bài, hoặc cả bài viết liền một khối.",
+     "khen": "Con viết đủ mở, thân, kết, dài vừa đẹp.",
+     "sua": "Con xem lại cho đủ mở, thân, kết, xong một ý thì xuống dòng, và đếm lại số chữ.",
+     "sua_ngan": "đủ mở, thân, kết, mỗi ý một đoạn, đếm lại số chữ"
+    },
+    {
+     "ten": "Mở bài đúng vấn đề",
+     "diem": 0.25,
+     "dat": "Đọc riêng mở bài cũng biết con bàn chuyện gì, đúng chuyện đề giao. Bài viết liền một khối thì đọc câu đầu.",
+     "chua": "Đọc hết mở bài vẫn chưa biết con bàn chuyện gì, hoặc nói chuyện rộng hơn đề nhiều.",
+     "khen": "Con mở bài nói trúng ngay chuyện đề giao.",
+     "sua": "Con thêm vào mở bài một câu nói rõ vấn đề, dùng đúng chữ của đề.",
+     "sua_ngan": "nói rõ vấn đề ngay trong mở bài"
+    },
+    {
+     "ten": "Giải thích vấn đề",
+     "diem": 0.25,
+     "dat": "Có ít nhất một câu nói rõ vấn đề ấy là gì, hoặc gồm những việc nào.",
+     "chua": "Vào khen chê ngay, không có câu nào giải thích. Câu kể chuyện đang diễn ra thì tính ở mục sau, không tính ở đây.",
+     "khen": "Con giải thích vấn đề rất dễ hiểu.",
+     "sua": "Con thêm một câu giải thích: chuyện ấy là gì, gồm những việc nào.",
+     "sua_ngan": "thêm một câu giải thích vấn đề là gì"
+    },
+    {
+     "ten": "Trông thế nào, Vì đâu, Hại gì",
+     "diem": 0.5,
+     "dat": "Có đủ cả ba: kể được ít nhất một việc cụ thể đang diễn ra, nói vì sao có, và nói hại ai, hại gì. Cả ba điều phải là của chính việc đề đang bàn.",
+     "nua": "Có hai trong ba điều ấy. Chỉ nói “có nhiều”, “rất phổ biến” thì chưa phải kể việc cụ thể.",
+     "chua": "Chỉ có một điều, hoặc chỉ chê chung chung.",
+     "khen": "Con nói đủ chuyện ấy trông thế nào, vì đâu mà có, hại những gì.",
+     "sua": "Con xem ba câu hỏi trông thế nào, vì đâu, hại gì, câu nào chưa trả lời thì viết thêm.",
+     "sua_ngan": "trả lời đủ ba câu: trông thế nào, vì đâu, hại gì"
+    },
+    {
+     "ten": "Bằng chứng thật",
+     "diem": 0.5,
+     "dat": "Có ít nhất một chuyện thật đọc lên biết ai (chính con cũng được), việc gì, kết quả ra sao, kể một câu cũng được; hoặc một con số, một tin có nói lấy ở đâu.",
+     "nua": "Có nhắc một chuyện thật nhưng kể thiếu một hay vài điều ấy, kể cả cảnh thật ở trường con, xóm con mà không rõ ai; hoặc chuyện đủ mà không cho thấy cái hại của việc đề đang bàn.",
+     "chua": "Chỉ có “nhiều người”, “ai cũng biết”, hoặc con số không biết ở đâu ra.",
+     "khen": "Con đưa được chuyện thật, đọc là tin.",
+     "sua": "Con thêm một chuyện thật con biết: ai, việc gì, kết quả ra sao.",
+     "sua_ngan": "thêm một chuyện thật có người, có việc, có kết quả"
+    },
+    {
+     "ten": "Đáp ý trái chiều",
+     "diem": 0.25,
+     "dat": "Có nhắc ý của người nghĩ khác, và đáp trúng điều họ nói: họ chê đắt thì đáp chuyện tiền, họ bảo chật thì đáp chuyện chỗ.",
+     "chua": "Không nhắc tới ai nghĩ khác; nhắc mà quên đáp, hay đáp sang chuyện khác (họ chê đắt, con đáp “sức khoẻ là quý”); hoặc chỉ chê người ta, hay chỉ bảo ý ấy sai mà không nói vì sao.",
+     "khen": "Con nói hộ được người nghĩ khác, rồi đáp lại rất trúng.",
+     "sua": "Con thêm một đoạn ngắn: có người bảo gì, rồi đáp trúng điều họ nói.",
+     "sua_ngan": "thêm ý của người nghĩ khác và lời đáp trúng ý ấy"
+    },
+    {
+     "ten": "Giải pháp làm được",
+     "diem": 1,
+     "dat": "Có ít nhất hai giải pháp mà mỗi cái đọc lên đều biết ai làm, làm thế nào, và được kết quả gì. Kết quả phải viết ra thành chữ, việc đã thành hay sẽ thành đều được: “hộp đồ bày sẵn nên ra chơi ai cũng thử” là kết quả, “hôm nào lười cũng có người gọi” cũng là kết quả, “sẽ tốt hơn nhiều” thì chưa. Có thêm cái thứ ba kể thiếu, hay câu khuyên chung, cũng không trừ.",
+     "nua": "Có ít nhất một giải pháp biết ai làm, làm gì, nhưng chưa đủ như trên.",
+     "chua": "Không có giải pháp, hoặc chỉ khuyên chung: nâng cao ý thức, tuyên truyền, “Nhà nước xử lí nghiêm”, cố gắng.",
+     "khen": "Con đưa giải pháp có người làm, có cách làm, có kết quả.",
+     "sua": "Con viết lại phần giải pháp cho đủ ba điều: ai làm, làm thế nào, được kết quả gì.",
+     "sua_ngan": "giải pháp nào cũng đủ ai làm, làm thế nào, kết quả gì"
+    },
+    {
+     "ten": "Câu và chữ",
+     "diem": 0.25,
+     "dat": "Câu nào đọc lên cũng trọn ý, cả bài sai không quá 5 lỗi chính tả. Câu ngắn nối tiếp câu ngay trước, đọc liền vẫn hiểu, thì không phải câu cụt. Một chữ sai nhiều lần tính một lỗi, dấu đặt lệch chỗ không tính.",
+     "chua": "Có câu đọc lên thấy cụt, hoặc sai hơn 5 lỗi chính tả.",
+     "khen": "Con viết câu nào cũng trọn ý, chữ đúng chính tả.",
+     "sua": "Con đọc to cả bài lên, câu nào nghe cụt thì nối lại, chữ nào ngờ ngợ thì tra lại.",
+     "sua_ngan": "đọc to để sửa câu cụt và lỗi chính tả"
+    },
+    {
+     "ten": "Nét riêng",
+     "diem": 0.5,
+     "dat": "Có một chuyện của con hay của người con quen, dính tới điều đang bàn, kể liền từ hai câu trở lên (hay một câu dài có vài việc nối nhau); hoặc có hai điều nhỏ khác nhau chỉ con mới viết được: một chuyện nhắc một câu, một chi tiết con tự để ý, một cách nói của con. Cảnh ai đi qua cũng thấy, điều nhà nào cũng nói được thì chưa tính. Nhắc lại chuyện cũ ở đoạn khác thì không đếm thêm. Điều đã được điểm ở mục khác thì ở đây vẫn tính.",
+     "nua": "Chỉ có một điều nhỏ như thế. Hoặc chuyện thật là của con mà cái hại, cái lợi trong chuyện đến từ việc khác với đề. Bài đã lạc sang chuyện khác đề thì nhiều nhất là một nửa.",
+     "chua": "Không có điều nào của riêng con, đem cả bài sang tên bạn khác vẫn vừa.",
+     "khen": "Con có những điều chỉ con mới viết được.",
+     "sua": "Con thay vài câu chung chung bằng điều chính con thấy, con nghĩ.",
+     "sua_ngan": "thêm vài câu của riêng em"
+    }
+   ]
+  },
+  "tim-chi-ra": {
+   "uu_tien": [
+    1,
+    0
+   ],
+   "muc": [
+    {
+     "ten": "Chỉ ra đúng",
+     "diem": 0.5,
+     "dat": "Con nêu được đúng thứ đề hỏi, chép chữ hay kể gọn lại đều được. Đề có nhiều chỗ thì nêu một chỗ cũng đạt.",
+     "nua": "Có nói trúng thứ đề hỏi nhưng lờ mờ, chẳng hạn chỉ viết “mấy chữ ấy”, “chi tiết trên”, không nêu rõ ra.",
+     "chua": "Không nêu, hoặc nêu nhầm thứ khác.",
+     "khen": "Con chỉ ra đúng chỗ đề hỏi.",
+     "sua": "Con nêu rõ ra: chữ nào, chi tiết nào trong bài.",
+     "sua_ngan": "nêu rõ chữ nào, chi tiết nào trong bài"
+    },
+    {
+     "ten": "Nói tác dụng",
+     "diem": 0.5,
+     "dat": "Con nói được nhờ chỗ ấy mà người đọc hiểu rõ điều gì về **chính chuyện trong bài**. Khác bài mẫu mà hợp với đoạn thì vẫn nhận.",
+     "nua": "Có nói tới chuyện trong bài nhưng còn chung chung, như “hiểu rõ hơn về nhân vật”, chưa nói hiểu rõ điều gì.",
+     "chua": "Không nói tác dụng; hoặc chỉ có câu dùng cho bài nào cũng được: rõ ràng, sinh động, thuyết phục.",
+     "khen": "Con nói được nhờ chỗ ấy mà ta hiểu rõ điều gì.",
+     "sua": "Con nói rõ: nhờ chỗ ấy, người đọc hiểu thêm điều gì của chính bài này.",
+     "sua_ngan": "nói rõ nhờ chỗ ấy ta hiểu thêm điều gì"
+    }
+   ]
+  },
+  "hieu": {
+   "muc": [
+    {
+     "ten": "Hiểu đúng, có chữ làm chứng",
+     "diem": 1,
+     "dat": "Con nói được câu ấy muốn cho ta hiểu điều gì **và** chép ra một chữ trong bài làm chứng. Chữ ấy để trong ngoặc kép, lấy luôn chữ có sẵn trong câu hỏi cũng được, miễn là con nói nó cho thấy gì. Hiểu khác bài mẫu mà có chữ làm chứng thì vẫn đạt.",
+     "nua": "Nói đúng mà không chép chữ nào của bài, hay dùng lại chữ của bài mà không để trong ngoặc kép; hoặc có chỉ ra chữ mà mới hiểu được một phần.",
+     "chua": "Chỉ nói lại chính câu ấy bằng chữ khác, chỉ hiểu nghĩa đen; mới hiểu một phần mà không chép chữ nào; hoặc hiểu trái với bài. Đề có dặn riêng thì theo lời dặn của đề.",
+     "khen": "Con hiểu đúng câu ấy, có chữ trong bài làm chứng.",
+     "sua": "Con viết đủ ba câu: câu ấy nói gì, muốn cho ta hiểu điều gì, chữ nào cho biết thế.",
+     "sua_ngan": "nói điều hiểu được và chỉ ra chữ làm chứng"
+    }
+   ]
+  }
+ },
+ "bo_de": [
+  {
+   "y": "a",
+   "bai": [
+    {
+     "thang": "tim-chi-ra",
+     "doc": "Chỉ ra ít nhất một chữ được lặp lại trong bốn dòng từ dòng 5 đến dòng 8, và nêu tác dụng của cách lặp ấy.",
+     "dan": [
+      "Chừng 2 đến 4 dòng",
+      "Chừng 5 phút"
+     ],
+     "dem": [
+      20,
+      70,
+      40
+     ],
+     "mau": [
+      "Chữ được lặp là “nào đâu” ở đầu dòng 5, dòng 7 và chữ “cái”. Nhờ lặp như thế, người đọc thấy anh con trai như đang tìm từng món đồ cũ trên người cô gái mà không thấy, tiếc hết món này lại tiếc món kia."
+     ],
+     "cham": [
+      "Nêu “nào đâu” hay “cái”, một trong hai cũng đạt.",
+      "Nói được anh tiếc, anh hụt hẫng, anh hỏi dồn, anh nhớ từng món đồ cũ: một điều là đạt. “Nhấn mạnh” mà không nói nhấn mạnh điều gì thì chưa."
+     ]
+    },
+    {
+     "thang": "hieu",
+     "doc": "Em hiểu hai dòng thơ “Hoa chanh nở giữa vườn chanh, / Thầy u mình với chúng mình chân quê.” thế nào?",
+     "dan": [
+      "Chừng 3 đến 5 dòng",
+      "Chừng 6 phút"
+     ],
+     "dem": [
+      30,
+      90,
+      55
+     ],
+     "mau": [
+      "Hai dòng này nói hoa chanh thì nở trong vườn chanh, còn nhà mình từ bố mẹ tới con đều là người quê. Anh con trai muốn nói: sống hợp với nơi sinh ra mình thì tự nhiên đã đẹp, chẳng việc gì phải xấu hổ. Chữ “chanh” có ở cả hoa lẫn vườn, cho thấy hoa nào thì hợp với vườn ấy."
+     ],
+     "cham": [
+      "Ý chính: người quê giữ nếp quê thì mới hợp, mới đẹp; hay: đừng quên gốc của mình. Nói được một ý, có một chữ trong ngoặc kép và nói chữ ấy cho thấy gì là đạt. Chỉ nói “bố mẹ và hai người đều ở quê” là mới hiểu nghĩa đen: chưa có điểm."
+     ]
+    },
+    {
+     "thang": "ngan-xh",
+     "doc": "Theo em, có nên thay đổi cách ăn mặc để giống với bạn bè xung quanh không? Trả lời trong 5 đến 7 dòng: nói rõ vì sao, rồi kể gọn một chuyện thật của em hay của người em biết.",
+     "dan": [
+      "5 đến 7 dòng",
+      "Chừng 8 phút"
+     ],
+     "dem": [
+      45,
+      100,
+      75
+     ],
+     "mau": [
+      "Theo em, giống một chút thì được, nhưng đừng bỏ thứ hợp với mình, vì mặc đồ không hợp thì cả ngày chỉ lo kéo áo, chẳng còn vui. Đầu năm học, cả nhóm em mua áo chống nắng dài, em cũng xin mẹ một cái. Áo dài chấm gót, đạp xe cứ vướng vào xích. Giờ em mặc lại cái áo vàng cũ, Hà bảo: “Thế từ xa tớ mới nhận ra cậu.”"
+     ],
+     "cham": [
+      "Nên, không nên, hay chỉ nên một phần đều được, miễn là nói rõ.",
+      "Chuyện của con hay của người con quen đều tính: một cái áo, một kiểu tóc, một đôi dép cũng được."
+     ]
+    },
+    {
+     "thang": "doan-vh",
+     "doc": "Viết đoạn văn (khoảng 200 chữ) phân tích tâm trạng của người con trai trong bài thơ “Chân quê” của Nguyễn Bính.",
+     "dan": [
+      "Một đoạn, khoảng 200 chữ",
+      "Chừng 25 phút"
+     ],
+     "dem": [
+      160,
+      240,
+      200
+     ],
+     "mau": [
+      "Trong bài thơ “Chân quê” của Nguyễn Bính, người con trai vừa xót vừa sợ, vì người mình thương đang đổi khác đi. Anh ra đón từ xa, “ở mãi con đê đầu làng”. Chữ “mãi” cho thấy anh mong lắm. Vậy mà gặp nhau, anh chỉ kêu được một tiếng: “em làm khổ tôi!”. Đáng thương hơn là anh không dám trách nặng. Anh “sợ mất lòng em”, rồi hạ giọng xuống tới mức “Van em!”. Người ta chỉ van khi sắp mất một thứ quý lắm. Em nghĩ anh không ghét khăn nhung hay khuy bấm. Anh sợ hôm nay cô đổi cái áo, mai kia cô đổi cả lòng. Câu cuối nói rất khẽ mà buồn: “Hương đồng gió nội bay đi ít nhiều”. Mới “ít nhiều” thôi, nhưng anh đã nhận ra ngay. Hôm chị em đi học xa về, tóc uốn xoăn, nói giọng lạ, cả nhà khen đẹp, riêng em đứng ở cửa bếp, tự dưng không biết nói gì. Em không chê mái tóc, em chỉ sợ chị không còn là chị. Anh con trai trên con đê hôm ấy chắc cũng sợ như thế."
+     ],
+     "cham": [
+      "",
+      "Có tên bài thơ và nói ngay tâm trạng: buồn, tiếc, lo, sợ mất, thương… đều được.",
+      "Nói được anh buồn vì em ăn mặc khác đi mà dừng ở đó là một nửa. Điều nằm bên trong, ví dụ: thương mà không dám trách nặng; sợ cô gái đổi cả lòng; lo mất nếp quê.",
+      "Ví dụ: chữ “mãi”; “em làm khổ tôi!”; “nào đâu” lặp lại; “Van em!”; “ít nhiều”. Chỗ đã nói ở câu 3, câu 4 mà viết lại ở đây vẫn tính.",
+      "",
+      "Một lần con thấy người thân đổi khác, hay một cách hiểu riêng về anh con trai đều được."
+     ],
+     "yeu": {
+      "diem": 1,
+      "bai": [
+       "Nguyễn Bính là nhà thơ nổi tiếng với những bài thơ viết về làng quê Việt Nam. Ông có nhiều bài thơ hay được nhiều người yêu thích. Bài thơ “Chân quê” kể về một người con trai đứng đợi người yêu đi tỉnh về. Cô gái đi về thì mặc khăn nhung, quần lĩnh, áo cài khuy bấm. Người con trai thấy thế thì rất buồn. Anh hỏi cái yếm lụa sồi đâu, cái dây lưng đũi đâu, cái áo tứ thân đâu. Anh bảo cô gái hãy giữ nguyên quê mùa như hôm đi lễ chùa. Chữ “van” trong câu “Van em!” cho thấy anh tha thiết lắm, anh gần như cầu xin cô gái. Anh còn nói bố mẹ và hai người đều là người chân quê. Cuối cùng anh thấy hương đồng gió nội đã bay đi ít nhiều. Qua bài thơ, em thấy người con trai là người yêu quê hương. Bài thơ sử dụng thể thơ lục bát nhẹ nhàng, tình cảm, rất hay. Chúng ta cần phải giữ gìn bản sắc văn hoá của dân tộc mình."
+      ],
+      "vi": [
+       "Một đoạn liền, đủ dài: 0,25. Câu chữ sạch: 0,25.",
+       "Câu đầu giới thiệu nhà thơ, chưa nói tới bài thơ và tâm trạng đề hỏi: chưa có điểm.",
+       "Phần lớn là kể lại, tâm trạng chỉ lướt qua “rất buồn”, “tha thiết”, chưa nói anh sợ mất điều gì: một nửa, 0,25.",
+       "Chỉ một chỗ là chữ “van” có nói cho thấy gì, thể lục bát chỉ được khen hay: một nửa, 0,25.",
+       "Câu nào cũng quen, chưa có gì của riêng con: chưa có điểm."
+      ]
+     }
+    },
+    {
+     "thang": "bai-xh",
+     "doc": "Viết bài văn nghị luận (khoảng 400 chữ) bàn về tình trạng nhiều người lớn tuổi bỡ ngỡ với công nghệ, đề xuất giải pháp.",
+     "dan": [
+      "Khoảng 400 chữ",
+      "Chừng 50 phút"
+     ],
+     "dem": [
+      340,
+      480,
+      400
+     ],
+     "mau": [
+      "Tháng trước, ông nội em đi khám mắt rồi lại về, mắt thì chưa được khám. Ông bảo: “Ở đấy giờ toàn phải nói chuyện với cái máy.” Muốn lấy số phải chạm vào màn hình, mà ông chưa chạm bao giờ. Nhiều người lớn tuổi đang bỡ ngỡ như thế trước những thứ mới.",
+      "Bỡ ngỡ với công nghệ là khi một việc quen bỗng phải làm bằng điện thoại, bằng máy, mà người ta không biết bắt đầu từ đâu. Không phải các cụ kém. Ông em tháo lắp được cả cái máy bơm.",
+      "Chữ trên màn hình thì nhỏ, nút bấm vừa nhớ xong đã đổi chỗ. Các cụ lại sợ bấm sai là hỏng, là mất tiền. Sợ nhất là bị giục. Hôm ấy, ông em vừa tìm ra chữ “Khám mắt” thì người đứng sau đã thở dài. Ông nhường chỗ, nhường tới người thứ năm thì bỏ về. Mắt ông phải mờ thêm nửa tháng nữa mới được chữa.",
+      "Có người nói: các cụ cần gì học, cứ để con cháu làm hộ cho nhanh. Nhanh thì nhanh thật. Nhưng con cháu đâu ở cạnh cả ngày, mà việc gì cũng phải nhờ thì người già dễ thấy mình thừa.",
+      "Ở nhà, em thử dạy ông theo cách của ông. Mỗi tối chỉ một việc, ông tự bấm, em khoanh tay ngồi nhìn. Ông chép từng bước vào sổ, có cả hình vẽ cái nút. Sau hai tuần, ông tự gọi được cho bà cô ở xa, hai người già cứ hỏi nhau: “Thấy tôi chưa?” Còn ở bệnh viện, nên giữ lại một bàn có người ngồi ghi số, và cho một anh chị tình nguyện đứng cạnh máy chỉ cho từng người. Làm thế thì hàng đi nhanh hơn mà chẳng cụ nào phải bỏ về.",
+      "Người già không cần ta làm thay, chỉ cần ta chậm lại một chút. Hồi em tập viết, ông ngồi cạnh xem em tô từng nét, tô hỏng thì ông lật trang mới, không giục câu nào. Tối nay hai ông cháu học tới bài xoá ảnh. Ông vừa xoá nhầm mất ảnh em, còn em thì đang tập không thở dài."
+     ],
+     "cham": [
+      "",
+      "",
+      "Phải có câu nói bỡ ngỡ là thế nào, ví dụ: là khi việc quen bỗng phải làm bằng máy mà không biết bắt đầu từ đâu. Câu “Nhiều ông bà không biết gọi có hình” là kể chuyện đang diễn ra, tính ở mục sau.",
+      "Vì đâu, ví dụ: chữ nhỏ, máy đổi luôn, sợ hỏng, ngại hỏi, con cháu bận. Hại, ví dụ: lỡ việc, dễ bị lừa, thấy mình thừa, xa con cháu.",
+      "Ông bà, hàng xóm, bác bán hàng đều được, miễn là biết ai, việc gì, kết quả ra sao.",
+      "Người nghĩ khác hay nói: để con cháu làm hộ cho nhanh; già rồi học làm gì. Lời đáp phải trúng đúng điều ấy.",
+      "Ví dụ: dạy từng việc nhỏ, ghi sổ chữ to, giữ một quầy có người, phường mở buổi chỉ dẫn.",
+      "",
+      ""
+     ],
+     "yeu": {
+      "diem": 2.25,
+      "bai": [
+       "Hiện nay, công nghệ phát triển rất nhanh và có ở khắp mọi nơi. Tuy nhiên, nhiều người lớn tuổi lại đang bỡ ngỡ với công nghệ. Đây là một vấn đề cần được quan tâm.",
+       "Nhiều ông bà không biết gọi điện có hình, không biết trả tiền bằng điện thoại. Nguyên nhân là do mắt kém, tay run, trí nhớ không còn tốt, lại ngại hỏi con cháu. Vì vậy, các ông bà gặp nhiều khó khăn trong cuộc sống, có khi còn bị kẻ xấu lừa mất tiền.",
+       "Bà ngoại em cũng không biết dùng điện thoại thông minh. Bà hay phải nhờ em gọi cho bác em ở xa.",
+       "Để giúp người lớn tuổi, con cháu cần quan tâm tới ông bà nhiều hơn. Mỗi tối, con cháu nên dành mười phút chỉ cho ông bà một việc để ông bà tự gọi được cho người thân. Nhà nước cần có những chính sách phù hợp. Mọi người trong xã hội cũng cần chung tay giúp đỡ người già.",
+       "Tóm lại, người lớn tuổi bỡ ngỡ với công nghệ là vấn đề đáng lo. Em mong mọi người hãy luôn quan tâm, yêu thương ông bà của mình. Là học sinh, em sẽ cố gắng học thật giỏi để ông bà vui lòng."
+      ],
+      "vi": [
+       "Đủ ba phần nhưng mới chừng 200 chữ: một nửa, 0,25. Mở bài nói đúng chuyện đề giao: 0,25.",
+       "Không có câu nào nói bỡ ngỡ với công nghệ là thế nào: chưa có điểm.",
+       "Có việc cụ thể, có vì đâu, có hại gì: 0,5. Chuyện bà ngoại là thật mà chưa nói kết quả ra sao: một nửa, 0,25.",
+       "Không nhắc tới người nghĩ khác: chưa có điểm.",
+       "Chỉ việc dành mười phút mỗi tối là có người làm, có cách làm, có kết quả, còn lại là khuyên chung: một nửa, 0,5.",
+       "Câu chữ sạch: 0,25. Có một chuyện của riêng con là chuyện bà ngoại, mới nhắc qua: một nửa, 0,25."
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "y": "b",
+   "bai": [
+    {
+     "thang": "tim-chi-ra",
+     "doc": "Chỉ ra một chi tiết cho thấy hai chị em rất đói, và nêu tác dụng của chi tiết ấy.",
+     "dan": [
+      "Chừng 2 đến 4 dòng",
+      "Chừng 5 phút"
+     ],
+     "dem": [
+      20,
+      70,
+      40
+     ],
+     "mau": [
+      "Chi tiết hai chị em nướng củ ráy lên ăn, dù “Ráy nước, ăn ngứa lắm”, cho thấy các em rất đói. Nhờ đó, người đọc hiểu cái đói ấy lớn tới mức ngứa cổ cũng không còn đáng kể."
+     ],
+     "cham": [
+      "Ví dụ: nhịn từ chiều hôm qua; một củ dong chia đôi; ăn ráy ngứa; Đật “ăn tợn lắm”; Đật mếu vì mất nắm cơm. Một chi tiết là đủ.",
+      "Nói được đói tới mức nào, khổ tới mức nào, hay vì sao ta thấy thương hai đứa trẻ. “Làm câu chuyện sinh động” thì chưa."
+     ]
+    },
+    {
+     "thang": "hieu",
+     "doc": "Em hiểu câu “Chẳng biết tức Chúc hay tức Đật.” thế nào?",
+     "dan": [
+      "Chừng 3 đến 5 dòng",
+      "Chừng 6 phút"
+     ],
+     "dem": [
+      30,
+      90,
+      55
+     ],
+     "mau": [
+      "Câu này nói Ninh đang tức mà không rõ mình tức ai. Thật ra chẳng ai đáng để Ninh tức: Chúc đòi lại phần cơm của nó, còn Đật thì đói. Ninh tức vì cảnh khổ của hai chị em, vì mình không lo nổi cho em. Hai chữ “chẳng biết” cho thấy nỗi tức ấy không có chỗ nào để trút."
+     ],
+     "cham": [
+      "Ý chính: không ai có lỗi; Ninh tức cái đói, tức cảnh nhà, tức vì mình không lo được cho em. Nói được một ý, có một chữ trong ngoặc kép và nói chữ ấy cho thấy gì là đạt. Chỉ nói “Ninh tức mà không rõ tức ai” là mới hiểu nghĩa đen: chưa có điểm. Nói “Ninh tức cả Chúc lẫn Đật” là hiểu lệch: cũng chưa có điểm."
+     ]
+    },
+    {
+     "thang": "ngan-xh",
+     "doc": "Theo em, có nên kể chuyện khó khăn của nhà mình cho bạn bè biết không? Trả lời trong 5 đến 7 dòng: nói rõ vì sao, rồi kể gọn một chuyện thật của em hay của người em biết.",
+     "dan": [
+      "5 đến 7 dòng",
+      "Chừng 8 phút"
+     ],
+     "dem": [
+      45,
+      100,
+      75
+     ],
+     "mau": [
+      "Theo em, nên kể, nhưng chỉ kể với người mình tin, vì giấu mãi thì bạn bè dễ hiểu lầm, mà muốn giúp cũng không biết đường. Đầu năm học, bạn Quân cứ nộp tiền quỹ muộn, cả tổ trách bạn tính toán. Mãi sau, Quân mới nói nhỏ với tổ trưởng là bố bạn ngã gãy chân, phải nghỉ làm. Tổ trưởng không kể lại, chỉ bảo cả tổ: “Quân nộp sau, tớ biết lí do rồi.” Từ hôm đó, không ai trách Quân nữa."
+     ],
+     "cham": [
+      "Nên, không nên, hay chỉ nên kể với vài người đều được, miễn là nói rõ.",
+      "Chuyện của con hay của người con quen đều tính, không cần là chuyện thiếu tiền: nhà có người ốm, bố mẹ vắng lâu ngày cũng được."
+     ]
+    },
+    {
+     "thang": "doan-xh",
+     "doc": "Viết đoạn văn (khoảng 200 chữ) trình bày suy nghĩ của em về vấn đề: vì sao học sinh không nên đua đòi mua sắm?",
+     "dan": [
+      "Một đoạn, khoảng 200 chữ",
+      "Chừng 25 phút"
+     ],
+     "dem": [
+      160,
+      240,
+      200
+     ],
+     "mau": [
+      "Học sinh không nên đua đòi mua sắm, trước hết vì chạy theo người khác thì không bao giờ tới đích. Hồi lớp tám, bạn Vy, ngồi sau em, về nằn nì mẹ mua bằng được cái bình nước giống bạn lớp trưởng. Cái bình đắt bằng hai buổi chợ của mẹ Vy. Ba tuần sau, lớp trưởng dùng bình khác. Vy nhìn cái bình còn mới nguyên của mình mà bảo trông cũ hẳn. Bình có cũ đâu, chỉ có mắt Vy đổi thôi. Mua theo người khác còn làm ta quên mất mình thích gì. Tết vừa rồi, cả nhóm rủ nhau treo móc khoá thỏ bông, Vy mua liền bốn cái, trong khi bạn mê máy bay từ hồi bé tí. Giờ cả bốn con nằm trong ngăn kéo. Thích đồ đẹp thì không phải là đua đòi. Thích rồi để dành tiền mà mua, mua về dùng cho tới hỏng, thì cái đẹp ấy là của mình. Còn mua chỉ để bằng người ta thì món đồ nào cũng như đi mượn. Giờ trước khi xin mẹ thứ gì, em thử hỏi: nếu không ai nhìn thấy thì mình có còn muốn nó không? Có lần hỏi xong, em gấp tờ quảng cáo lại làm cái thuyền cho em Bi."
+     ],
+     "cham": [
+      "",
+      "Câu đầu phải có chuyện đua đòi mua sắm và ý “không nên”, hoặc nói ngay vì sao.",
+      "Ví dụ hai lí do khác nhau: tốn tiền của bố mẹ; mua mãi không thấy đủ; quên mất điều mình thật sự thích; xao nhãng học hành; bạn bè so bì nhau. “Lãng phí” và “tốn tiền” là một lí do nói hai lần.",
+      "Ví dụ: “nhiều bạn đòi bố mẹ mua điện thoại đắt tiền” chưa phải chuyện thật, vì không biết ai, việc gì.",
+      "",
+      "Một món đồ con từng đòi mua, hay một câu con tự hỏi mình đều được."
+     ],
+     "yeu": {
+      "diem": 1.25,
+      "bai": [
+       "Học sinh không nên đua đòi mua sắm vì đó là một thói quen xấu. Hiện nay, có rất nhiều bạn học sinh thích mua quần áo đẹp, điện thoại đẹp để khoe với bạn bè. Việc đua đòi mua sắm làm tốn tiền của bố mẹ. Bố mẹ phải đi làm rất vất vả mới có tiền nuôi chúng ta ăn học. Nếu chúng ta đua đòi thì bố mẹ sẽ càng vất vả hơn. Ngoài ra, khi chỉ lo nghĩ tới chuyện mua sắm thì học sinh sẽ không còn tập trung vào việc học, kết quả học tập sẽ giảm sút. Nhiều bạn vì không được mua đồ mà giận dỗi bố mẹ, bỏ cả ăn cơm. Điều đó thật đáng buồn. Có bạn còn nói dối bố mẹ để lấy tiền mua đồ. Vì vậy, mỗi học sinh chúng ta cần phải biết tiết kiệm, không đua đòi theo bạn bè. Chúng ta nên dùng tiền để mua sách vở và những thứ cần thiết. Là học sinh, em sẽ cố gắng học tập thật tốt, sống giản dị để bố mẹ vui lòng."
+      ],
+      "vi": [
+       "Một đoạn liền, đủ dài: 0,25. Câu đầu nói đúng điều đề hỏi: 0,25. Câu chữ sạch: 0,25.",
+       "Có hai lí do khác nhau, tốn tiền của bố mẹ và xao nhãng học hành: 0,5.",
+       "Chỉ có “nhiều bạn”, “có bạn”, không biết ai, việc gì: chưa có điểm.",
+       "Câu nào cũng quen, chưa có gì của riêng con: chưa có điểm."
+      ]
+     }
+    },
+    {
+     "thang": "bai-vh",
+     "doc": "Viết bài văn (khoảng 400 chữ) phân tích đoạn trích truyện “Từ ngày mẹ chết” của Nam Cao.",
+     "dan": [
+      "Khoảng 400 chữ",
+      "Chừng 50 phút"
+     ],
+     "dem": [
+      340,
+      480,
+      400
+     ],
+     "mau": [
+      "Mẹ mất rồi, ai lau nước mắt cho em? Trong đoạn trích truyện “Từ ngày mẹ chết” của Nam Cao, việc ấy rơi vào tay Ninh, một đứa trẻ cũng đang đói. Nhà văn cho ta thấy một đứa trẻ phải làm mẹ quá sớm: đói, tủi, cáu, mà vẫn thương em hơn thương mình.",
+      "Ninh lo cho em trước đã. Nhà hết gạo, với mình thì Ninh nghĩ gọn lỏn: “Không có ăn thì nhịn!”. Nhưng em vừa khóc là Ninh không bắt em nhịn theo mình, Ninh đi đào củ dong về. “Đật một nửa. Ninh một nửa.” Hai câu ngắn ngủn, dài bằng nhau chằn chặn, đọc lên như thấy củ dong bị bẻ đôi trước mắt. Ninh lớn hơn mà không lấy phần hơn.",
+      "Thương em thế mà Ninh vẫn đánh em. Thấy Đật bị giằng mất nắm cơm, Ninh “nghẹn ngào cả cổ”, rồi “nhảy xổ lại, tát đen đét vào má Đật”. Đánh xong thì cả hai cùng khóc, như thể người đánh cũng đau chẳng kém người bị đánh. Em nghĩ cái tát ấy đâu nhằm vào Đật. Ninh giận cái đói, giận mình không có nổi nắm cơm cho em, mà chẳng biết trút vào đâu.",
+      "Giận xong, Ninh lại thương em nhiều hơn. Ninh tìm củ khác về nướng, rồi “lau nước mắt cho nó”. Người mẹ ngày xưa chắc cũng làm đúng như vậy. Nhà văn còn cho ta nghe được cả tiếng Ninh nghĩ trong đầu: “Có bực mình hay không?”. Câu ấy giống hệt lời một bà mẹ mắng yêu con, mà người nghĩ thì vẫn còn là trẻ con. Nam Cao không bảo ta phải thương Ninh. Ông cứ kể gọn, kể khô, để ta tự thấy nghẹn.",
+      "Đoạn trích khép lại mà mẹ vẫn không về, chỉ còn đứa con gái đang tập làm mẹ. Hồi em lên mười, mẹ về quê chăm bà một tuần, em ở nhà trông em Bi. Em rang cơm cháy đen một góc chảo, Bi không ăn, em quát nó rồi ngồi khóc cạnh bếp. Bi lại gần, xúc một thìa chỗ chưa cháy rồi bảo: “Ăn được mà chị.” Em chỉ phải làm mẹ có bảy ngày."
+     ],
+     "cham": [
+      "",
+      "Có tên truyện, có tên Nam Cao. Điều cả đoạn gửi: chị em thương nhau trong cảnh đói khổ, trẻ mồ côi phải lớn quá sớm, nhà văn xót thương trẻ nghèo.",
+      "Ví dụ: nhường nhịn, lo cho em; đánh em vì tủi, vì bất lực; thương em nhiều hơn sau khi đánh; cái đói làm trẻ con khổ. Nói được hai điều khác nhau là đạt.",
+      "Ví dụ: câu ngắn “Đật một nửa. Ninh một nửa.”; “nghẹn ngào cả cổ”; “tát đen đét”; câu nghĩ thầm “Có bực mình hay không?”; lối kể gọn, khô. Chỗ đã nói ở câu 3, câu 4 mà viết lại ở đây vẫn tính.",
+      "",
+      "",
+      "Một lần con trông em, một lần con giận rồi thương, hay một cách hiểu riêng về cái tát đều được."
+     ],
+     "yeu": {
+      "diem": 1.5,
+      "bai": [
+       "Nam Cao là nhà văn lớn của nước ta. Ông viết nhiều truyện về người nông dân nghèo. Đoạn trích “Từ ngày mẹ chết” của ông rất hay và cảm động.",
+       "Mẹ mất, hai chị em Ninh và Đật không có gì ăn. Ninh đi đào được một củ dong về nướng, mỗi người ăn một nửa. Đật vẫn đói nên chạy sang nhà bác Vụ. Bác Vụ lấy nắm cơm của Chúc đưa cho Đật. Chúc biết nên chạy theo giằng lại. Đật vừa chạy về thì bị Ninh tát. Hai chị em cùng khóc.",
+       "Ninh là một người chị rất thương em. Sau khi đánh em, Ninh lại đi tìm đồ ăn cho em. Ninh “lau nước mắt cho nó”. Chi tiết ấy cho thấy Ninh thương em, chăm em dịu dàng như mẹ.",
+       "Truyện có ngôn ngữ giản dị, gần gũi, cách kể chuyện rất hấp dẫn. Nhân vật được miêu tả sinh động.",
+       "Đọc đoạn trích, em rất thương hai chị em Ninh. Em thấy mình thật may mắn vì có bố mẹ ở bên. Em sẽ cố gắng học tập thật tốt để bố mẹ vui lòng."
+      ],
+      "vi": [
+       "Đủ ba phần nhưng mới chừng 190 chữ: một nửa, 0,25.",
+       "Mở bài có tên truyện, tên tác giả mà chỉ khen hay, cảm động, chưa nói truyện gửi gắm điều gì: chưa có điểm.",
+       "Chỉ làm rõ một điều là Ninh thương em: một nửa, 0,5.",
+       "Một chỗ “lau nước mắt cho nó” có nói cho thấy gì, “ngôn ngữ giản dị” không tính: một nửa, 0,5.",
+       "Đoạn hai kể liền bảy câu, cả bài mới chép một chỗ: chưa có điểm.",
+       "Câu chữ sạch: 0,25. Chưa có gì của riêng con: chưa có điểm."
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "y": "c",
+   "bai": [
+    {
+     "thang": "tim-chi-ra",
+     "doc": "Chỉ ra lối xếp thông tin ở đoạn 2 và nêu tác dụng của lối xếp ấy.",
+     "dan": [
+      "Chừng 2 đến 4 dòng",
+      "Chừng 5 phút"
+     ],
+     "dem": [
+      20,
+      70,
+      40
+     ],
+     "mau": [
+      "Đoạn 2 xếp thông tin theo thời gian: “Năm 1397”, “Ba năm sau”, “Năm 1407”. Nhờ thế, người đọc thấy rõ thành xây rất nhanh, mà nhà Hồ ở đó cũng chẳng được lâu: từ lúc lên ngôi tới lúc mất nước chỉ có bảy năm."
+     ],
+     "cham": [
+      "Nói “theo thời gian” là đạt, không bắt buộc chép các mốc năm. Chỉ chép mốc năm mà không gọi tên lối xếp thì một nửa.",
+      "Nói được điều hiểu ra về toà thành hay nhà Hồ: xây nhanh, làm kinh đô ngắn, việc gì trước việc gì sau. “Dễ hiểu, rõ ràng” thì chưa."
+     ]
+    },
+    {
+     "thang": "hieu",
+     "doc": "Em hiểu hai câu cuối bài, “Vua ở đây được bảy năm. Người làm ruộng thì đã ở đây hơn sáu trăm năm.”, thế nào?",
+     "dan": [
+      "Chừng 3 đến 5 dòng",
+      "Chừng 6 phút"
+     ],
+     "dem": [
+      30,
+      90,
+      55
+     ],
+     "mau": [
+      "Hai câu này nói nhà vua chỉ ở toà thành một thời gian ngắn, còn người dân thì vẫn sống ở đó tới giờ. Người viết muốn nói: ngai vàng qua đi rất nhanh, chính những người bình thường mới là người gắn bó lâu bền với mảnh đất. Hai con số “bảy năm” và “hơn sáu trăm năm” đặt cạnh nhau cho thấy bên nào bền hơn."
+     ],
+     "cham": [
+      "Ý chính: quyền thế thì ngắn, người dân thì bền; hay: người dân mới là chủ lâu dài của đất này. Nói được một ý, có một chữ trong ngoặc kép và nói chữ ấy cho thấy gì là đạt. Chỉ nói “vua ở ít, dân ở lâu” là mới nhắc lại câu hỏi: chưa có điểm."
+     ]
+    },
+    {
+     "thang": "ngan-xh",
+     "doc": "Theo em, học sinh có cần biết chuyện ngày xưa ở nơi mình sống hay ở quê mình không? Trả lời trong 5 đến 7 dòng: nói rõ vì sao, rồi kể gọn một chuyện thật của em hay của người em biết.",
+     "dan": [
+      "5 đến 7 dòng",
+      "Chừng 8 phút"
+     ],
+     "dem": [
+      45,
+      100,
+      75
+     ],
+     "mau": [
+      "Theo em, rất cần biết, vì nhờ chuyện ngày trước, ta mới thôi coi thường những thứ cũ quanh mình. Đầu ngõ nhà em có cây gạo cụt ngọn, em hay lấy phấn vẽ bậy lên thân. Bác Tư kể năm lụt, ba người trong xóm trèo lên cây ấy mà thoát chết. Chiều hôm đó, em xách nước ra lau sạch từng vết phấn."
+     ],
+     "cham": [
+      "Cần, không cần, hay chỉ cần một phần đều được, miễn là nói rõ.",
+      "Chuyện một cái cây, một cái tên ngõ, một ngôi đình, hay một chuyện ông bà kể đều tính, miễn là biết ai, việc gì."
+     ]
+    },
+    {
+     "thang": "doan-vh",
+     "doc": "Viết đoạn văn (khoảng 200 chữ) nêu cảm nhận của em về những người thợ xây thành ngày xưa qua bài “Toà thành đá ở Vĩnh Lộc”.",
+     "dan": [
+      "Một đoạn, khoảng 200 chữ",
+      "Chừng 25 phút"
+     ],
+     "dem": [
+      160,
+      240,
+      200
+     ],
+     "mau": [
+      "Đọc bài “Toà thành đá ở Vĩnh Lộc”, em phục những người thợ xây thành ngày xưa vì họ vừa khoẻ, vừa khéo tới mức khó tin. Nhiều phiến đá “nặng từ 10 đến 20 tấn”, tức là bằng mấy con voi, mà ngày ấy “chưa có máy cẩu, chưa có xe tải”. Hai lần “chưa có” đi liền nhau làm em hình dung ra toàn là vai với tay người. Nhưng chỉ khoẻ thì đá mới thành đống, chưa thành tường. Người thợ phải “đẽo cho đá khít vào nhau”. Không có vữa nghĩa là không được làm ẩu, đẽo lệch một chút là hở ra ngay, chẳng có gì che hộ. Em phục nhất là họ biến cái khổ thành cái lợi: sức nặng hành họ suốt dọc đường lại chính là thứ “giữ lấy đá”. Vậy mà “không ai biết tên” họ. Hè vừa rồi, em phụ bố xếp đá kè bờ ao, tới hàng thứ ba thì đổ sạch. Bố bảo: “Hòn nào cũng có chỗ của nó, phải tìm.” Cả buổi chiều, hai bố con tìm được chỗ cho một đoạn dài bằng cái chiếu. Sáu trăm năm trước, có những người đã tìm xong chỗ cho cả một toà thành."
+     ],
+     "cham": [
+      "",
+      "Có tên bài và nói ngay cảm nhận về người thợ: phục, thương, biết ơn… đều được.",
+      "Nói được họ giỏi, họ vất vả mà dừng ở đó là một nửa. Điều nằm bên trong, ví dụ: khéo tới mức không cần vữa; làm việc nặng mà không được ghi tên; biết dùng chính sức nặng của đá.",
+      "Ví dụ: số liệu “10 đến 20 tấn”; “chưa có máy cẩu”; “đẽo cho đá khít vào nhau”; “không ai biết tên”. Chép số liệu rồi nói số ấy cho thấy gì cũng tính.",
+      "",
+      "Một việc nặng con từng làm, một người thợ con quen, hay một điều con tự nghĩ ra đều được."
+     ],
+     "yeu": {
+      "diem": 1,
+      "bai": [
+       "Bài “Toà thành đá ở Vĩnh Lộc” cho em thấy những người thợ xây thành ngày xưa thật đáng khâm phục. Thành nhà Hồ ở tỉnh Thanh Hoá, được xây năm 1397. Thành gần như vuông, mỗi cạnh dài hơn 800 mét, có bốn cổng. Cổng phía nam lớn nhất. Các phiến đá rất nặng, có phiến hơn 26 tấn. Người thợ đẽo cho đá khít vào nhau mà không cần vữa. Việc xây thành chỉ mất chừng ba tháng. Năm 2011, thành được UNESCO ghi vào danh sách Di sản Văn hoá Thế giới. Qua đó, em thấy người thợ ngày xưa rất tài giỏi và chăm chỉ. Họ đã phải làm việc rất vất vả. Bài viết có nhiều số liệu rõ ràng, chính xác, làm cho người đọc dễ hiểu và thấy thú vị. Chúng ta cần phải biết ơn những người đi trước và giữ gìn di sản mà họ để lại. Là học sinh, em sẽ cố gắng học tập thật tốt để góp phần xây dựng đất nước ngày càng giàu đẹp."
+      ],
+      "vi": [
+       "Một đoạn liền, đủ dài: 0,25. Câu đầu có tên bài, nói đúng cảm nhận đề hỏi: 0,25. Câu chữ sạch: 0,25.",
+       "Phần lớn là chép lại thông tin, về người thợ mới nói tài giỏi, vất vả: một nửa, 0,25.",
+       "Không chỗ nào để trong ngoặc kép rồi nói cho thấy gì, số liệu chỉ được khen rõ ràng: chưa có điểm.",
+       "Câu nào cũng quen, chưa có gì của riêng con: chưa có điểm."
+      ]
+     }
+    },
+    {
+     "thang": "bai-xh",
+     "doc": "Viết bài văn nghị luận (khoảng 400 chữ) bàn về tình trạng trẻ em bị đuối nước, đề xuất giải pháp.",
+     "dan": [
+      "Khoảng 400 chữ",
+      "Chừng 50 phút"
+     ],
+     "dem": [
+      340,
+      480,
+      400
+     ],
+     "mau": [
+      "Cái ao đầu xóm em có tấm biển “Nước sâu, nguy hiểm”, chữ sơn đỏ, rất to. Chỉ tiếc là biển được cắm sau ngày cu Bin ngã xuống đó. Hè nào ta cũng lại nghe tin trẻ em đuối nước, và lần nào người lớn cũng nói hai chữ “giá như”.",
+      "Đuối nước là khi người ta chìm trong nước và không thở được nữa. Nó xảy ra ở sông, ở biển, mà cả ở con mương trước cửa. Chỉ vài phút là không kịp.",
+      "Nghỉ hè, bố mẹ vẫn đi làm, trời thì nóng, nước thì ngay cạnh nhà, mà nhiều bạn không biết bơi. Hôm ấy, Bin với theo quả bóng rồi trượt chân. Mấy đứa trên bờ cứ tưởng nó nghịch, vì nó chẳng kêu được tiếng nào. May có bác Tư đang vớt bèo nhảy xuống kịp. Bin sống, nhưng tới giờ, mỗi lần tắm, nó vẫn nắm chặt lấy thành chậu.",
+      "Có người bảo: cứ cấm trẻ con ra chỗ có nước là xong. Trông chừng thì phải trông. Nhưng xóm em ba mặt là kênh, cấm sao cho hết, mà đứa chưa từng xuống nước lại là đứa dễ chìm nhất khi lỡ chân.",
+      "Sau chuyện của Bin, xóm em làm hai việc. Các bác quây lưới quanh ao, chừa một cửa có then cài cao quá đầu trẻ con, nên từ đó không đứa nào tự vào được. Chú Hải, hồi trước dạy bơi ở bể bơi huyện, mở lớp ở khúc kênh nước chỉ tới ngực chúng em, lúc nào cũng có người lớn đứng hai đầu. Hết hè, hai mươi đứa thì mười bảy đứa tự nổi được mà không cần phao. Nhưng bài đầu tiên chú dạy lại ở trên bờ: thấy bạn ngã thì hô thật to gọi người lớn, ném cho bạn cái can nhựa rỗng đậy chặt nắp, hay nằm sát xuống bờ mà chìa cây sào, tuyệt đối không được nhảy theo. Trường nào cũng dạy được bài ấy ngay giữa sân, chẳng cần bể bơi.",
+      "Đuối nước không báo trước, nên ta phải lo trước. Giờ cạnh tấm biển chữ đỏ treo thêm một cái phao. Chú Hải cho Bin chọn màu. Bin chọn màu vàng, vì “ở dưới nước nhìn lên cũng thấy”."
+     ],
+     "cham": [
+      "",
+      "",
+      "Ví dụ: chìm trong nước, không thở được; xảy ra cả ở ao, mương, chậu nước trong nhà.",
+      "Vì đâu, ví dụ: không biết bơi, không ai trông, ao hồ không rào, nhảy xuống cứu bạn. Hại, ví dụ: mất mạng, nhà mất con, người sống sót sợ nước.",
+      "Chuyện nghe trên tin tức mà biết ai, ở đâu, kết quả ra sao cũng tính. Chuyện suýt chết rồi được cứu cũng tính.",
+      "Người nghĩ khác hay nói: cứ cấm ra chỗ nước là xong; biết bơi rồi thì không sợ. Lời đáp phải trúng đúng điều ấy.",
+      "Ví dụ: rào ao, treo phao, lớp dạy bơi, dạy cách gọi người lớn và ném đồ nổi. “Mọi người cần nâng cao ý thức” thì chưa.",
+      "",
+      ""
+     ],
+     "yeu": {
+      "diem": 1.5,
+      "bai": [
+       "Mùa hè là thời gian các bạn nhỏ được nghỉ ngơi, vui chơi. Nhưng mùa hè cũng là lúc nhiều trẻ em bị đuối nước. Đây là một vấn đề rất đau lòng.",
+       "Ở nhiều nơi, trẻ em rủ nhau ra sông, ra hồ tắm mà không có người lớn đi cùng. Nhiều bạn không biết bơi nhưng vẫn xuống nước. Có bạn thấy bạn mình bị chìm thì nhảy xuống cứu rồi cũng bị chìm theo. Đuối nước làm cho nhiều em nhỏ mất đi mạng sống, làm cho bố mẹ đau khổ.",
+       "Có ý kiến cho rằng chỉ cần cấm trẻ em ra sông, ra hồ là đủ. Nhưng cấm thì trẻ em vẫn có thể trốn đi, vì bố mẹ không thể ở nhà trông cả ngày.",
+       "Vì vậy, chúng ta cần phải có biện pháp để ngăn chặn tình trạng này. Gia đình cần quan tâm tới con em mình nhiều hơn. Nhà trường cần tuyên truyền cho học sinh hiểu về sự nguy hiểm của đuối nước. Địa phương cần có những việc làm thiết thực. Mỗi học sinh cần nâng cao ý thức bảo vệ bản thân.",
+       "Tóm lại, đuối nước là một tai nạn rất nguy hiểm. Mỗi chúng ta hãy cùng nhau hành động để mùa hè luôn là mùa hè vui vẻ và an toàn."
+      ],
+      "vi": [
+       "Đủ ba phần nhưng mới chừng 200 chữ: một nửa, 0,25. Mở bài nói đúng chuyện đề giao: 0,25.",
+       "Không có câu nào nói đuối nước là gì: chưa có điểm.",
+       "Có việc cụ thể, có vì đâu, có hại gì: 0,5. Chỉ có “nhiều bạn”, “có bạn”, không phải chuyện thật biết ai: chưa có điểm.",
+       "Nhắc người nghĩ khác và đáp trúng điều họ nói: 0,25.",
+       "Toàn lời khuyên chung, không biết làm thế nào: chưa có điểm.",
+       "Câu chữ sạch: 0,25. Chưa có gì của riêng con: chưa có điểm."
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "y": [
+  {
+   "id": "a",
+   "ten": "Chân quê",
+   "ghi_nho": [
+    "Hỏi thể thơ thì **đếm tiếng** từng dòng. Gặp chữ lạ thì nhìn **chữ đứng cạnh nó**."
+   ],
+   "bai": {
+    "ten": "Chân quê",
+    "tg": "Nguyễn Bính",
+    "nguon": "viết năm 1936",
+    "tho": true,
+    "doan": [
+     "Hôm qua em đi tỉnh về,",
+     "Đợi em ở mãi con đê đầu làng.",
+     "Khăn nhung, quần lĩnh rộn ràng.",
+     "Áo cài khuy bấm, em làm khổ tôi!",
+     "Nào đâu cái yếm lụa sồi?",
+     "Cái dây lưng đũi nhuộm hồi sang xuân?",
+     "Nào đâu cái áo tứ thân?",
+     "Cái khăn mỏ quạ, cái quần nái đen?",
+     "Nói ra sợ mất lòng em,",
+     "Van em! Em hãy giữ nguyên quê mùa.",
+     "Như hôm em đi lễ chùa,",
+     "Cứ ăn mặc thế cho vừa lòng anh.",
+     "Hoa chanh nở giữa vườn chanh,",
+     "Thầy u mình với chúng mình chân quê.",
+     "Hôm qua em đi tỉnh về,",
+     "Hương đồng gió nội bay đi ít nhiều."
+    ],
+    "chu": [
+     [
+      "nhung",
+      "vải dày, mặt mịn và mượt, ngày ấy là đồ sang"
+     ],
+     [
+      "lĩnh",
+      "lụa bóng, ngày ấy là đồ đẹp"
+     ],
+     [
+      "khuy bấm",
+      "cúc bằng kim loại, ngày ấy là kiểu mới"
+     ],
+     [
+      "yếm",
+      "áo che ngực của phụ nữ ngày xưa"
+     ],
+     [
+      "lụa sồi",
+      "lụa dệt bằng tơ thô ở quê"
+     ],
+     [
+      "đũi",
+      "vải tơ thô, mặc mát"
+     ],
+     [
+      "hồi sang xuân",
+      "lúc vừa sang mùa xuân"
+     ],
+     [
+      "áo tứ thân",
+      "áo dài có bốn vạt của phụ nữ miền Bắc xưa"
+     ],
+     [
+      "quần nái",
+      "quần may bằng vải tơ thô"
+     ],
+     [
+      "thầy u",
+      "bố mẹ, cách gọi ngày xưa ở quê miền Bắc"
+     ],
+     [
+      "quê mùa",
+      "mộc mạc kiểu nhà quê, ở đây không có ý chê"
+     ],
+     [
+      "chân quê",
+      "thật thà, mộc mạc kiểu người quê"
+     ]
+    ]
+   },
+   "cau": [
+    {
+     "id": "a1",
+     "dang": "chon",
+     "muc": 1,
+     "de": "Bài thơ viết theo **thể thơ** nào?",
+     "dung": "Lục bát",
+     "nhieu": [
+      {
+       "c": "Song thất lục bát",
+       "vi": "Thể ấy có thêm hai dòng bảy tiếng, bài này thì không."
+      },
+      {
+       "c": "Thơ bảy chữ",
+       "vi": "Đếm dòng 1: chỉ có sáu tiếng."
+      },
+      {
+       "c": "Thơ tám chữ",
+       "vi": "Chỉ các dòng chẵn 2, 4, 6… mới có tám tiếng."
+      }
+     ],
+     "goi_y": [
+      "Đếm số tiếng ở dòng 1 và dòng 2, rồi xem các dòng sau có lặp lại như thế không."
+     ],
+     "giai": [
+      "Cứ một dòng sáu tiếng lại tới một dòng tám tiếng: đó là thơ lục bát."
+     ],
+     "doc": [
+      1,
+      2
+     ],
+     "khac": [
+      {
+       "de": "“Hôm qua em **đi tỉnh** về.” Ngày ấy, đi tỉnh là đi đâu?",
+       "dung": "Lên phố",
+       "nhieu": [
+        {
+         "c": "Ra đồng",
+         "vi": "Đồng ruộng ở ngay làng, không gọi là đi tỉnh."
+        },
+        {
+         "c": "Về quê",
+         "vi": "Cô gái đang sống ở quê, từ tỉnh trở về."
+        },
+        {
+         "c": "Đi lễ chùa",
+         "vi": "Đi lễ chùa là một hôm khác, ở dòng 11."
+        }
+       ],
+       "goi_y": [
+        "Cô gái về với “khuy bấm”. Ngày ấy ở đâu bán thứ đó?"
+       ],
+       "giai": [
+        "“Tỉnh” ở đây là tỉnh lị, nơi có phố xá, cửa hàng."
+       ],
+       "doc": [
+        1,
+        4
+       ]
+      }
+     ]
+    },
+    {
+     "id": "a2",
+     "dang": "chon",
+     "muc": 2,
+     "de": "“Hương đồng gió **nội**.” Chữ “nội” ở đây cùng nghĩa với chữ “nội” trong từ nào?",
+     "dung": "đồng nội",
+     "nhieu": [
+      {
+       "c": "bà nội",
+       "vi": "“Nội” này là bên họ nhà bố."
+      },
+      {
+       "c": "nội trợ",
+       "vi": "“Nội” này là việc ở trong nhà."
+      },
+      {
+       "c": "nội dung",
+       "vi": "“Nội” này là phần ở bên trong."
+      }
+     ],
+     "goi_y": [
+      "Hương thì của cánh đồng. Còn gió thì thổi từ đâu tới?"
+     ],
+     "giai": [
+      "“Đồng” và “nội” đều chỉ cánh đồng. “Nội” này khác hẳn chữ “nội” có nghĩa là bên trong."
+     ],
+     "doc": [
+      16
+     ],
+     "khac": [
+      {
+       "de": "Cái khăn **mỏ quạ** được gọi như thế là nhờ điều gì?",
+       "dung": "Dáng khăn gập nhọn ở trước trán",
+       "nhieu": [
+        {
+         "c": "Màu khăn đen như lông con quạ",
+         "vi": "Nếu gọi theo màu thì đã không nhắc tới cái mỏ."
+        },
+        {
+         "c": "Hình con quạ thêu ở góc khăn",
+         "vi": "Khăn này thường để trơn, không thêu."
+        },
+        {
+         "c": "Tên người thợ đầu tiên làm khăn",
+         "vi": "Mỏ quạ không phải tên người."
+        }
+       ],
+       "goi_y": [
+        "Chữ “mỏ” chỉ phần nào của con chim, phần ấy trông ra sao?"
+       ],
+       "giai": [
+        "Khăn vuông gập chéo, trùm lên đầu thì phía trước nhọn ra như mỏ con quạ. Đây là lối gọi tên theo hình dáng, như tóc đuôi gà, mũ lưỡi trai."
+       ],
+       "doc": [
+        8
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "b",
+   "ten": "Từ ngày mẹ chết",
+   "ghi_nho": [
+    "Hỏi chi tiết thì dò lại đúng câu trong bài. Hỏi câu đơn, câu ghép thì **đếm cụm chủ vị**."
+   ],
+   "bai": {
+    "ten": "Từ ngày mẹ chết",
+    "tg": "Nam Cao",
+    "nguon": "trích truyện ngắn cùng tên. Mẹ mất, bố đi biền biệt. Ninh và em là Đật ăn nhờ nhà bác Vụ, rồi nhà bác cũng hết gạo",
+    "doan": [
+     "Không có ăn thì nhịn! Ninh nhịn từ bữa chiều hôm qua. Đật khóc, Ninh đi moi được một củ dong về nướng. Đật một nửa. Ninh một nửa. Ninh bảo Đật ăn cho đỡ đói thôi, còn cố nhịn, đợi thầy về, ăn nữa. Nhưng Đật không nhịn được. Đật chạy sang nhà bác Vụ. Bác ấy phải lấy trộm nắm cơm tối của thằng cu Chúc nhà bác ấy, đưa cho Đật, Đật mới ăn được một miếng thì Chúc biết. Chúc chạy vào nhà tìm nắm cơm của nó. Thấy mất, nó biết là nắm cơm của nó đương ở trong tay Đật. Nó chạy theo, giằng lại. Đật mất ăn, mếu xệch mồm đi, chạy về. Ninh đứng ở hè bên này, trông rõ cả. Ninh tức lắm. Chẳng biết tức Chúc hay tức Đật. Chỉ biết Ninh nghẹn ngào cả cổ. Vừa thấy Đật, Ninh nhảy xổ lại, tát đen đét vào má Đật. Đật òa lên khóc. Ninh òa khóc theo.",
+     "Một lát sau, Ninh nghĩ thương em quá, Ninh lại đi tìm dong, nhưng hết. Ninh moi luôn một củ ráy. Ráy nước, ăn ngứa lắm. Nhưng đói còn biết gì là ngứa? Ninh đem về nướng. Ninh gọi Đật về, lau nước mắt cho nó, rồi chị em ăn ráy nước. Đật ăn tợn lắm, chẳng thấy kêu ca gì cả. Ninh rơi nước mắt. Ninh dặn em: “Từ giờ đừng ăn cơm nhà thằng Chúc nữa”. Đật gật đầu. Thế mà hôm nay nó lại lần sang nhà bác Vụ. Có bực mình hay không?"
+    ],
+    "chu": [
+     [
+      "thầy",
+      "bố, cách gọi ngày xưa ở quê miền Bắc"
+     ],
+     [
+      "dong",
+      "cây có củ nhiều bột, luộc hay nướng ăn được"
+     ],
+     [
+      "cu Chúc",
+      "cu là cách gọi con trai nhỏ ở quê"
+     ],
+     [
+      "đương",
+      "đang"
+     ],
+     [
+      "hè",
+      "hiên nhà"
+     ],
+     [
+      "ráy nước",
+      "cây mọc hoang chỗ ẩm, củ ăn vào ngứa miệng"
+     ],
+     [
+      "tợn",
+      "nhiều và nhanh, hăm hở"
+     ],
+     [
+      "lần sang",
+      "mò sang, tìm sang"
+     ]
+    ]
+   },
+   "cau": [
+    {
+     "id": "b1",
+     "dang": "chon",
+     "muc": 1,
+     "de": "Ai đưa **nắm cơm** cho Đật?",
+     "dung": "Bác Vụ",
+     "nhieu": [
+      {
+       "c": "Chị Ninh",
+       "vi": "Ninh đứng ở hè bên này, chỉ nhìn sang."
+      },
+      {
+       "c": "Cu Chúc",
+       "vi": "Lúc ấy Chúc còn chưa biết chuyện."
+      },
+      {
+       "c": "Thầy của Đật",
+       "vi": "Hai chị em đang đợi mà thầy chưa về."
+      }
+     ],
+     "goi_y": [
+      "Đật chạy sang nhà ai?"
+     ],
+     "giai": [
+      "“Bác ấy phải lấy trộm nắm cơm tối của thằng cu Chúc nhà bác ấy, đưa cho Đật.”"
+     ],
+     "doc": [
+      1
+     ],
+     "khac": [
+      {
+       "de": "Lúc Đật bị giằng nắm cơm, Ninh **đứng ở đâu**?",
+       "dung": "Ở hè nhà mình",
+       "nhieu": [
+        {
+         "c": "Trong bếp nhà bác Vụ",
+         "vi": "Ninh không sang nhà bác Vụ."
+        },
+        {
+         "c": "Ngoài vườn, đang moi củ dong",
+         "vi": "Ninh moi củ dong từ trước đó."
+        },
+        {
+         "c": "Ngoài ngõ, đang đợi thầy",
+         "vi": "Bài không nói Ninh ra ngõ."
+        }
+       ],
+       "goi_y": [
+        "Tìm câu có chữ “trông rõ cả”."
+       ],
+       "giai": [
+        "“Ninh đứng ở hè bên này, trông rõ cả.”"
+       ],
+       "doc": [
+        1
+       ]
+      }
+     ]
+    },
+    {
+     "id": "b2",
+     "dang": "chon",
+     "muc": 2,
+     "de": "“**Nó** chạy theo, giằng lại.” (“Nó” là cu Chúc.) Đây là câu gì, **vì sao**?",
+     "dung": "Câu đơn, vì hai việc chung một chủ ngữ",
+     "nhieu": [
+      {
+       "c": "Câu ghép, vì có hai việc nối bằng dấu phẩy",
+       "vi": "Hai việc chung một chủ ngữ thì vẫn là một cụm chủ vị."
+      },
+      {
+       "c": "Câu ghép, vì trong chuyện có cả Chúc và Đật",
+       "vi": "Câu này chỉ có một chủ ngữ là “nó”."
+      },
+      {
+       "c": "Câu đơn, vì cả câu chỉ có năm chữ",
+       "vi": "Câu ngắn vẫn có thể là câu ghép."
+      }
+     ],
+     "goi_y": [
+      "Với từng việc, hỏi: ai chạy theo, ai giằng lại?"
+     ],
+     "giai": [
+      "Một chủ ngữ “nó”, hai vị ngữ nối nhau: một cụm chủ vị, vậy là câu đơn."
+     ],
+     "doc": [
+      1
+     ],
+     "khac": [
+      {
+       "de": "Hà chép riêng ra một câu: “Đật mới ăn được một miếng **thì** Chúc biết.” Đây là câu gì, **vì sao**?",
+       "dung": "Câu ghép, vì có “Đật mới ăn” và “Chúc biết”",
+       "nhieu": [
+        {
+         "c": "Câu đơn, vì không có dấu phẩy nào ở giữa câu",
+         "vi": "Hai vế có thể nối với nhau bằng chữ “thì”, không cần dấu phẩy."
+        },
+        {
+         "c": "Câu đơn, vì cả câu chỉ kể chuyện một nắm cơm",
+         "vi": "Không tính theo chuyện được kể, mà đếm cụm chủ vị."
+        },
+        {
+         "c": "Câu ghép, vì câu có hai việc là ăn và biết",
+         "vi": "Hai việc chưa chắc là câu ghép, phải xem có chung chủ ngữ không."
+        }
+       ],
+       "goi_y": [
+        "Với từng việc, hỏi: ai mới ăn, ai biết?"
+       ],
+       "giai": [
+        "Hai chủ ngữ, mỗi chủ ngữ có vị ngữ của mình: câu ghép."
+       ],
+       "doc": [
+        1
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "c",
+   "ten": "Toà thành đá ở Vĩnh Lộc",
+   "ghi_nho": [
+    "Hỏi chi tiết thì tìm **chữ trong câu hỏi** ở trong bài. Hỏi chọn hình thì xem đoạn ấy **nói về điều gì**."
+   ],
+   "bai": {
+    "ten": "Toà thành đá ở Vĩnh Lộc",
+    "tg": "Viết riêng cho app",
+    "nguon": "theo tài liệu về di sản Thành nhà Hồ",
+    "doan": [
+     "Ở vùng Vĩnh Lộc, tỉnh Thanh Hoá, giữa những ruộng lúa có một toà thành bằng đá đã hơn sáu trăm tuổi. Người ta gọi đó là Thành nhà Hồ.",
+     "Năm 1397, Hồ Quý Ly cho xây thành. Theo sử cũ, việc xây chỉ mất chừng ba tháng. Ba năm sau, ông lên ngôi vua, đặt tên nước là Đại Ngu, đóng đô ở đây. Năm 1407, nhà Hồ mất nước.",
+     "Thành gần như vuông, mỗi cạnh dài hơn 800 mét. Bốn phía có bốn cổng, cổng phía nam lớn nhất, có ba lối vào cuốn vòm. Mặt ngoài tường ghép bằng những phiến đá lớn, nhiều phiến nặng từ 10 đến 20 tấn, có phiến hơn 26 tấn. Giữa các phiến đá không có vữa. Người thợ đẽo cho đá khít vào nhau, rồi để chính sức nặng của đá giữ lấy đá.",
+     "Ngày ấy chưa có máy cẩu, chưa có xe tải. Sử chép tên vua, chép cả tên vị quan trông coi việc xây. Còn hàng nghìn người đã đục đá, kéo đá thì không ai biết tên.",
+     "Năm 2011, UNESCO ghi tên thành vào danh sách Di sản Văn hoá Thế giới. Cung điện bên trong nay đã mất, nền cũ thành ruộng. Trong lòng thành, tới mùa, người ta vẫn cấy lúa. Vua ở đây được bảy năm. Người làm ruộng thì đã ở đây hơn sáu trăm năm."
+    ],
+    "chu": [
+     [
+      "đóng đô",
+      "lấy một nơi làm kinh đô"
+     ],
+     [
+      "Đại Ngu",
+      "“ngu” ở đây là yên vui, không phải là dốt"
+     ],
+     [
+      "cuốn vòm",
+      "xây cong ở phía trên, như hình cầu vồng"
+     ],
+     [
+      "vữa",
+      "xi măng hay vôi trộn cát, dùng để gắn gạch đá"
+     ],
+     [
+      "UNESCO",
+      "tổ chức của Liên hợp quốc lo về giáo dục, khoa học và văn hoá"
+     ],
+     [
+      "di sản",
+      "thứ quý mà người đời trước để lại"
+     ]
+    ]
+   },
+   "cau": [
+    {
+     "id": "c1",
+     "dang": "chon",
+     "muc": 1,
+     "de": "Trong bốn cổng thành, cổng nào **lớn nhất**?",
+     "dung": "Cổng phía nam",
+     "nhieu": [
+      {
+       "c": "Cổng phía bắc",
+       "vi": "Bài chỉ nói cổng phía nam lớn nhất."
+      },
+      {
+       "c": "Cổng phía đông",
+       "vi": "Bài chỉ nói cổng phía nam lớn nhất."
+      },
+      {
+       "c": "Cổng phía tây",
+       "vi": "Bài chỉ nói cổng phía nam lớn nhất."
+      }
+     ],
+     "goi_y": [
+      "Tìm chữ “lớn nhất” ở đoạn 3."
+     ],
+     "giai": [
+      "“Cổng phía nam lớn nhất, có ba lối vào cuốn vòm.”"
+     ],
+     "doc": [
+      3
+     ],
+     "khac": [
+      {
+       "de": "Dưới thời nhà Hồ, nước ta **tên là gì**?",
+       "dung": "Đại Ngu",
+       "nhieu": [
+        {
+         "c": "Vĩnh Lộc",
+         "vi": "Đó là vùng đất có toà thành."
+        },
+        {
+         "c": "Thanh Hoá",
+         "vi": "Đó là tên tỉnh ngày nay."
+        },
+        {
+         "c": "Đại Việt",
+         "vi": "Tên này có trước, bài không nhắc tới."
+        }
+       ],
+       "goi_y": [
+        "Tìm chữ “đặt tên nước” ở đoạn 2."
+       ],
+       "giai": [
+        "“Ông lên ngôi vua, đặt tên nước là Đại Ngu.”"
+       ],
+       "doc": [
+        2
+       ]
+      }
+     ]
+    },
+    {
+     "id": "c2",
+     "dang": "chon",
+     "muc": 2,
+     "de": "Muốn người đọc dễ hình dung **đoạn 3**, nên đặt cạnh hình nào?",
+     "dung": "Hình vẽ toà thành nhìn từ trên xuống, ghi số đo",
+     "nhieu": [
+      {
+       "c": "Chân dung vua Hồ Quý Ly mặc áo thêu rồng, tay cầm sách",
+       "vi": "Đoạn 3 tả toà thành, không tả ông vua."
+      },
+      {
+       "c": "Bản đồ nước ta, tô màu riêng tỉnh Thanh Hoá",
+       "vi": "Hình này hợp với đoạn 1, nơi nói thành ở đâu."
+      },
+      {
+       "c": "Bảng ghi số khách tới thăm thành trong từng năm",
+       "vi": "Bài không nói tới số khách."
+      }
+     ],
+     "goi_y": [
+      "Đoạn 3 kể những gì về toà thành? Hình nào có đủ những thứ ấy?"
+     ],
+     "giai": [
+      "Đoạn 3 nói dáng thành, số đo, bốn cổng: nhìn hình vẽ là hiểu ngay."
+     ],
+     "doc": [
+      3
+     ],
+     "khac": [
+      {
+       "de": "Muốn người đọc dễ hình dung **đoạn 1**, nên đặt cạnh hình nào?",
+       "dung": "Bản đồ tỉnh Thanh Hoá, chấm đỏ chỗ toà thành",
+       "nhieu": [
+        {
+         "c": "Hình vẽ bốn cổng thành, ghi rõ tên từng cổng",
+         "vi": "Hình này hợp với đoạn 3, nơi tả các cổng."
+        },
+        {
+         "c": "Chân dung vua Hồ Quý Ly mặc áo thêu rồng, tay cầm sách",
+         "vi": "Đoạn 1 chưa nhắc tới ông vua."
+        },
+        {
+         "c": "Ảnh chụp lá cờ của UNESCO trong một cuộc họp",
+         "vi": "UNESCO ở đoạn 5, mà ảnh này cũng không cho ta biết gì về thành."
+        }
+       ],
+       "goi_y": [
+        "Đoạn 1 trả lời câu hỏi nào: ai, ở đâu, hay thế nào?"
+       ],
+       "giai": [
+        "Đoạn 1 cho biết thành ở đâu: nhìn bản đồ là rõ nhất."
+       ],
+       "doc": [
+        1
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

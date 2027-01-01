@@ -38,6 +38,7 @@ export function soatBoDe(f, d) {
   if (hong) return;
   for (const y of f.y) {
     const o = `${f.id}/${y.id}`; truong(y, ['id', 'ten', 'ghi_nho', 'bai', 'cau'], o); day(y.ghi_nho, o + ' ghi nhớ');
+    if (!String(y.ten || '').trim()) bao(o, 'thiếu "ten": lúc ôn lại câu sai và ở danh sách câu chưa vững app hiện tên này');
     if (!(y.ghi_nho || []).length) bao(o, 'thiếu ghi_nho');
     if (!y.bai) { bao(o, 'thiếu bài đọc'); continue; }
     if (y.bai.phan) bao(o, 'bài đọc của đề thi không chia phần, chọn đoạn trích ngắn hơn');

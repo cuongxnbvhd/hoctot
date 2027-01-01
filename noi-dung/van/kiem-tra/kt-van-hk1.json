@@ -111,7 +111,7 @@
     {
      "ten": "Hay ở chỗ nào",
      "diem": 0.5,
-     "dat": "Con chọn từ hai chỗ, chép đúng chữ trong ngoặc kép, chỗ nào cũng nói nhờ chữ ấy mà thấy được gì. Chỗ chép sai chữ hay quên ngoặc kép thì bỏ chỗ ấy, đếm những chỗ còn lại.",
+     "dat": "Con chọn từ hai chỗ, chép đúng chữ trong ngoặc kép, chỗ nào cũng nói nhờ chữ ấy mà thấy được gì, nói trước hay nói sau chỗ chép đều tính. Chỗ chép sai chữ hay quên ngoặc kép thì bỏ chỗ ấy, đếm những chỗ còn lại.",
      "nua": "Chỉ một chỗ làm đủ như thế; hoặc gọi đúng tên phép ở hai chỗ mà chưa nói thấy gì.",
      "chua": "Không chép chữ nào của bài; hoặc chép một hay nhiều chỗ mà chỉ khen hay, không nói nhờ chữ ấy thấy được gì; hoặc mới gọi tên phép ở một chỗ rồi bỏ đó.",
      "khen": "Con chọn đúng chữ đáng nói, chép đúng và chỉ ra được chữ ấy hay ở đâu.",
@@ -221,7 +221,7 @@
      "ten": "Đủ ba phần, đủ dài",
      "diem": 0.5,
      "dat": "Có mở bài, thân bài, kết bài; thân bài tách thành vài đoạn; cả bài dài chừng 340 đến 480 chữ, khoảng 30 đến 45 dòng vở. Lệch một, hai chục chữ thì bỏ qua.",
-     "nua": "Có đủ ba phần nhưng ngắn quá hoặc dài quá; hoặc thân bài dồn hết vào một đoạn; mắc cả hai lỗi cũng vẫn là một nửa.",
+     "nua": "Có đủ ba phần nhưng ngắn quá hoặc dài quá; hoặc thân bài dồn hết vào một đoạn; mắc cả hai lỗi cũng vẫn là một nửa. Hoặc có câu kết mà viết dính vào đoạn cuối của thân bài.",
      "chua": "Thiếu mở bài hay kết bài, hoặc cả bài viết liền một khối.",
      "khen": "Con viết đủ mở, thân, kết, dài vừa đẹp.",
      "sua": "Con xem lại cho đủ mở, thân, kết, xong một ý thì xuống dòng, và đếm lại số chữ.",
@@ -249,7 +249,7 @@
     {
      "ten": "Hay ở chỗ nào",
      "diem": 1,
-     "dat": "Đếm đủ hai chỗ, mỗi chỗ có chữ chép trong ngoặc kép hay tên một cách viết, và một câu nói nhờ thế mà thấy gì. Nói rõ thêm: có từ hai chỗ con gọi tên cách viết (một chữ đắt, so sánh, chữ lặp, thể thơ, người kể, chi tiết, cái kết…) **và** nói nhờ thế mà thấy, nghe hay hiểu được gì. Viết “chữ … cho thấy …” cũng là gọi tên. Chép chữ của tác phẩm trong ngoặc kép, rồi câu ấy hay câu ngay sau trỏ lại chỗ vừa chép mà nói nó cho thấy gì (“điều đó cho thấy”, “nói vậy vì”, “nghe như”) thì cũng tính. Câu sau chỉ kể tiếp, chỉ nói lại lời vừa chép bằng chữ khác, hay chỉ nói chữ chung như “buồn”, thì chưa tính. Câu đã tính ở mục trên thì ở đây vẫn tính. Câu không chép chữ nào, chỉ nói một việc cho thấy gì, như “bà đi đợi con, thế là bà lo cho con”, thì tính ở mục trên thôi.",
+     "dat": "Có từ hai chỗ, mỗi chỗ đủ hai việc: **chỉ ra** một chữ chép trong ngoặc kép hay tên một cách viết (so sánh, chữ lặp, thể thơ, cái kết…), **và nói** nhờ thế mà thấy, nghe hay hiểu được gì. Viết “chữ … cho thấy …” là đủ; câu nói ấy đứng ngay sau chỗ chép cũng tính. Nói gọn mà đúng tâm trạng, tính nết ở ngay chỗ ấy, như “cho thấy ông rất vui vẻ, yêu đời”, vẫn tính. Chỉ kể tiếp, chỉ khen “rất hay”, chỉ nói mỗi chữ “buồn” thì chưa. Không chép chữ, không gọi tên cách viết thì tính ở mục trên thôi. Câu đã tính ở mục trên, ở đây vẫn tính.",
      "nua": "Mới một chỗ đủ như thế; hoặc gọi tên từ hai cách viết mà chỉ khen “rất hay”, “sinh động”, “nhấn mạnh”, hay gọi tên rồi bỏ đó.",
      "chua": "Không nói gì tới cách viết; hoặc gọi tên đúng một cách rồi chỉ khen. Chữ bài nào cũng dùng được, như “ngôn ngữ”, “hình ảnh”, “giọng văn”, không tính là gọi tên.",
      "khen": "Con chỉ ra được chỗ hay, lại nói được nhờ đâu mà hay.",
@@ -259,7 +259,7 @@
     {
      "ten": "Chép đúng chữ, không kể lại",
      "diem": 0.5,
-     "dat": "Có từ ba chỗ chép đúng chữ của tác phẩm, để trong ngoặc kép, **và** không có ba câu liền nhau chỉ kể. Câu chỉ kể là câu che đi thì người đã đọc tác phẩm chẳng mất gì, kể cả câu chỉ trỏ ra một chữ rồi bỏ đó. Câu vừa nhắc việc vừa nói việc ấy cho thấy gì thì không phải câu chỉ kể. Chép hai dòng mà sai một dòng thì bỏ dòng sai, đếm những chỗ còn lại.",
+     "dat": "Có từ ba chỗ chép đúng chữ của tác phẩm, để trong ngoặc kép, **và** không có ba câu liền nhau chỉ kể. Câu chỉ kể là câu che đi thì người đã đọc tác phẩm chẳng mất gì, kể cả câu chỉ trỏ ra một chữ rồi bỏ đó. Câu vừa nhắc việc vừa nói việc ấy cho thấy gì thì không phải câu chỉ kể. Chép hai dòng mà sai một dòng thì bỏ dòng sai, đếm những chỗ còn lại. Thơ thì mỗi dòng chép đúng tính một chỗ.",
      "nua": "Đủ ba chỗ chép mà vẫn có ba câu liền chỉ kể; hoặc mới một, hai chỗ chép nhưng không có ba câu liền chỉ kể.",
      "chua": "Không chép chữ nào; hoặc mới một, hai chỗ chép mà lại có ba câu liền chỉ kể. Tên tác phẩm, hay một chữ nằm trong dòng đã chép ở trên, không tính là chỗ chép mới. Chuyện của riêng con không tính là kể.",
      "khen": "Con chép đúng chữ làm chứng, và không sa vào kể lại.",
@@ -279,7 +279,7 @@
      "ten": "Nét riêng",
      "diem": 0.5,
      "dat": "Có một chuyện của con hay của người con quen, dính tới điều đang bàn, kể liền từ hai câu trở lên (hay một câu dài có vài việc nối nhau); hoặc có hai điều nhỏ khác nhau chỉ con mới viết được: một chuyện nhắc một câu, một cách hiểu, một cách nói của con. Câu ai cũng viết được như “em rất thương”, “em sẽ cố gắng”, hay câu hứa đứng sau chuyện, thì không tính.",
-     "nua": "Chỉ có một điều nhỏ như thế.",
+     "nua": "Chỉ có một điều nhỏ như thế. Bài đã lạc sang chuyện khác đề thì nhiều nhất là một nửa.",
      "chua": "Không có điều nào của riêng con, đem cả bài sang tên bạn khác vẫn vừa.",
      "khen": "Con có những điều chỉ con mới viết được.",
      "sua": "Con thay vài câu ai cũng viết được bằng điều chính con nhớ, con thấy, con nghĩ.",
@@ -304,7 +304,7 @@
      "ten": "Đủ ba phần, đủ dài",
      "diem": 0.5,
      "dat": "Có mở bài, thân bài, kết bài; thân bài tách thành vài đoạn; cả bài dài chừng 340 đến 480 chữ, khoảng 30 đến 45 dòng vở. Lệch một, hai chục chữ thì bỏ qua.",
-     "nua": "Có đủ ba phần nhưng ngắn quá hoặc dài quá; hoặc thân bài dồn hết vào một đoạn; mắc cả hai lỗi cũng vẫn là một nửa.",
+     "nua": "Có đủ ba phần nhưng ngắn quá hoặc dài quá; hoặc thân bài dồn hết vào một đoạn; mắc cả hai lỗi cũng vẫn là một nửa. Hoặc có câu kết mà viết dính vào đoạn cuối của thân bài.",
      "chua": "Thiếu mở bài hay kết bài, hoặc cả bài viết liền một khối.",
      "khen": "Con viết đủ mở, thân, kết, dài vừa đẹp.",
      "sua": "Con xem lại cho đủ mở, thân, kết, xong một ý thì xuống dòng, và đếm lại số chữ.",
@@ -360,9 +360,9 @@
     {
      "ten": "Giải pháp làm được",
      "diem": 1,
-     "dat": "Có ít nhất hai giải pháp mà mỗi cái đọc lên đều biết ai làm, làm thế nào, và được kết quả gì. Kết quả phải viết ra thành chữ, việc đã thành hay sẽ thành đều được: “hộp đồ bày sẵn nên ra chơi ai cũng thử” là kết quả, “sẽ tốt hơn nhiều” thì chưa. Có thêm cái thứ ba kể thiếu, hay câu khuyên chung, cũng không trừ.",
+     "dat": "Có ít nhất hai giải pháp mà mỗi cái đọc lên đều biết ai làm, làm thế nào, và được kết quả gì. Kết quả phải viết ra thành chữ, việc đã thành hay sẽ thành đều được: “hộp đồ bày sẵn nên ra chơi ai cũng thử” là kết quả, “hôm nào lười cũng có người gọi” cũng là kết quả, “sẽ tốt hơn nhiều” thì chưa. Có thêm cái thứ ba kể thiếu, hay câu khuyên chung, cũng không trừ.",
      "nua": "Có ít nhất một giải pháp biết ai làm, làm gì, nhưng chưa đủ như trên.",
-     "chua": "Không có giải pháp, hoặc chỉ khuyên chung: nâng cao ý thức, tuyên truyền, cố gắng.",
+     "chua": "Không có giải pháp, hoặc chỉ khuyên chung: nâng cao ý thức, tuyên truyền, “Nhà nước xử lí nghiêm”, cố gắng.",
      "khen": "Con đưa giải pháp có người làm, có cách làm, có kết quả.",
      "sua": "Con viết lại phần giải pháp cho đủ ba điều: ai làm, làm thế nào, được kết quả gì.",
      "sua_ngan": "giải pháp nào cũng đủ ai làm, làm thế nào, kết quả gì"
@@ -380,7 +380,7 @@
      "ten": "Nét riêng",
      "diem": 0.5,
      "dat": "Có một chuyện của con hay của người con quen, dính tới điều đang bàn, kể liền từ hai câu trở lên (hay một câu dài có vài việc nối nhau); hoặc có hai điều nhỏ khác nhau chỉ con mới viết được: một chuyện nhắc một câu, một chi tiết con tự để ý, một cách nói của con. Cảnh ai đi qua cũng thấy, điều nhà nào cũng nói được thì chưa tính. Nhắc lại chuyện cũ ở đoạn khác thì không đếm thêm. Điều đã được điểm ở mục khác thì ở đây vẫn tính.",
-     "nua": "Chỉ có một điều nhỏ như thế. Hoặc chuyện thật là của con mà cái hại, cái lợi trong chuyện đến từ việc khác với đề.",
+     "nua": "Chỉ có một điều nhỏ như thế. Hoặc chuyện thật là của con mà cái hại, cái lợi trong chuyện đến từ việc khác với đề. Bài đã lạc sang chuyện khác đề thì nhiều nhất là một nửa.",
      "chua": "Không có điều nào của riêng con, đem cả bài sang tên bạn khác vẫn vừa.",
      "khen": "Con có những điều chỉ con mới viết được.",
      "sua": "Con thay vài câu chung chung bằng điều chính con thấy, con nghĩ.",
@@ -395,7 +395,7 @@
    "bai": [
     {
      "thang": "ngan-xh",
-     "doc": "Đoạn trích kể chuyện một người được cứu sống. Theo em, được người khác giúp mà mình chưa có gì đền lại thì nên làm gì? Trả lời trong 5 đến 7 dòng: nói rõ vì sao, rồi kể gọn một chuyện thật.",
+     "doc": "Đoạn trích kể chuyện một người được cứu sống. Theo em, được người khác giúp mà mình chưa có gì đền lại thì nên làm gì? Trả lời trong 5 đến 7 dòng: nói rõ vì sao, rồi kể gọn một chuyện thật của em hay của người em biết.",
      "dan": [
       "5 đến 7 dòng",
       "Chừng 7 phút"
@@ -582,7 +582,7 @@
       "",
       "Ví dụ: bỏ mứa, mua dư để hỏng, làm cỗ quá nhiều. Chỉ nói “lãng phí là không tiết kiệm” thì vẫn nhận, vì có giải nghĩa.",
       "Hại có thể là: tốn tiền, phí công người làm ra, thêm rác, trong khi có người còn thiếu ăn.",
-      "Con số mà không nói lấy ở đâu thì chưa tính. Một chậu xôi, một khay cơm của người con biết là đủ, nhớ có kết quả: phải đổ đi, mất bao nhiêu. Thấy cả nhà ăn bỏ mứa mà không rõ ai thì một nửa.",
+      "Con số mà không nói lấy ở đâu thì chưa tính. Một chậu xôi, một khay cơm của người con biết là đủ, nhớ có kết quả: phải đổ đi, mất bao nhiêu. Thấy cả nhà ăn bỏ mứa mà không rõ ai thì một nửa; chính con khiêng xô cơm thừa đi đổ thì tính đủ.",
       "Người nghĩ khác hay nói: tiền của tôi; bỏ một chút có sao; để dành thì sợ hỏng, mất vệ sinh; khách đến phải tươm tất. Lời đáp phải trúng đúng điều ấy.",
       "“Mọi người cần có ý thức tiết kiệm” là khuyên chung, chưa phải giải pháp.",
       "",
@@ -614,7 +614,7 @@
    "bai": [
     {
      "thang": "ngan-xh",
-     "doc": "Trong thư có lời khuyên “yêu bạn”. Theo em, ở lớp học bây giờ, yêu bạn trước hết là làm việc gì? Trả lời trong 5 đến 7 dòng: nói rõ vì sao, rồi kể gọn một chuyện thật.",
+     "doc": "Trong thư có lời khuyên “yêu bạn”. Theo em, ở lớp học bây giờ, yêu bạn trước hết là làm việc gì? Trả lời trong 5 đến 7 dòng: nói rõ vì sao, rồi kể gọn một chuyện thật của em hay của người em biết.",
      "dan": [
       "5 đến 7 dòng",
       "Chừng 7 phút"
@@ -724,7 +724,7 @@
  "y": [
   {
    "id": "a",
-   "ten": "",
+   "ten": "Lục Vân Tiên gặp nạn",
    "ghi_nho": [
     "Đọc thơ xưa: tìm **ai**, **làm gì**, **nói với ai** trước, chữ khó xem chú thích.",
     "Câu thơ bỏ chủ ngữ thì nhìn dòng trước mà trả lại."
@@ -1258,7 +1258,7 @@
   },
   {
    "id": "b",
-   "ten": "",
+   "ten": "Trở về",
    "ghi_nho": [
     "Đọc truyện: để ý lời nhân vật **nói ra** có khớp với điều nhân vật **nghĩ** không.",
     "Câu hỏi trong truyện có khi không ai nói thành tiếng, chỉ là nhân vật nghĩ thầm."
@@ -1701,7 +1701,7 @@
   },
   {
    "id": "c",
-   "ten": "",
+   "ten": "Thư gửi các học sinh",
    "ghi_nho": [
     "Chữ Hán Việt lạ thì tìm **họ hàng** của nó trong những chữ mình đã quen.",
     "Dẫn lời người khác: giữ nguyên thì phải có **ngoặc kép**, nói lại thì không được đổi ý."

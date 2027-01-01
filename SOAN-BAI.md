@@ -327,6 +327,19 @@ Lấy câu từ nhiều núi. Mẫu: `noi-dung/toan/kiem-tra/kt-hk1.json`. Bài 
 
 Soạn tự luận mỗi bài ít nhất ba đề. Thang điểm: nghĩ năm bài làm sai hay gặp rồi chấm thử, bài nào cũng phải rơi vào đúng một mức. Dòng "thay số vào thử" dùng số có căn đẹp khác 1, vì thay 1 thì kết quả sai cũng khớp. Mỗi ô dưới 90 chữ. Sáu chỗ mà hai bài sau của đợt 4 bị rà ra nhiều nhất, viết xong thì dò lại: mục nào cũng có câu "cách khác mà đúng vẫn đạt"; sai ở câu a kéo sang câu b thì không trừ lần nữa; `nua` và `chua` không cùng nhận một bài làm; làm đúng tới giữa chừng rồi dừng thì được mức nào; tính nhầm mà ra vô nghiệm hay số vô lí thì được mức nào; làm tròn sớm, làm tròn khác chỗ đề bảo thì được mức nào. Thử bằng `kiem-tra.js kt-hk1`, `lam-sai.mjs kt-hk1`, `thu/kiem-tra-hk.mjs`, rồi `thu/ra-de.mjs kt-hk1 1 --giau` để tự làm trọn một đề.
 
+### Bài kiểm tra học kì môn Văn
+
+Ra đề theo **bộ**: một bài đọc, câu máy chấm và câu viết vở cùng hỏi về bài ấy, không lấy câu của các núi. Mẫu: `noi-dung/van/kiem-tra/kt-van-hk1.json`. Cách khai từng trường ghi ở đầu `app/de-kiem-tra.js`, máy soát khung ở `cong-cu/kiem-tra-bo-de.mjs`.
+
+- `y` là các ý "a", "b", "c", mỗi ý có `bai` (bài đọc, dưới 450 chữ, ghi tác giả, nguồn) và các câu máy chấm, câu nào cũng có một `khac`. `bo_de` nối mỗi ý với các câu viết: lời đề, bài mẫu, dòng "Riêng đề này" (`cham`), bài chưa đủ điểm (`yeu`). `thang` là các thang điểm dùng chung, tên thang đời sống kết bằng `-xh`.
+- **Đã phát hành thì không đổi thứ tự** `bo_de`, không đổi thứ tự mục trong `thang`: bài đã nộp nhớ theo số thứ tự. Thêm thì thêm vào cuối. Ba bài dùng thang cùng tên thì lời phải giống hệt nhau, máy soát chỗ này.
+- Lần đầu gặp một bộ thì ra toàn câu gốc, gặp lại bộ ấy thì ra toàn câu thay. Câu gốc và câu thay của một câu tìm lỗi không được sai cùng một dòng.
+- **Không câu máy chấm nào làm lộ phần viết.** Tính cả lựa chọn, lời "vì sao sai", gợi ý, lời giải, câu thay, chú thích, `ghi_nho`, và lời đề câu 7. So với hai chỗ: các ý nêu ở "Riêng đề này" và ở bài mẫu. Câu máy chấm cứ hỏi chi tiết có sẵn, vần, nhịp, cấu tạo câu, nghĩa chữ thường; đừng hỏi tâm trạng, tác dụng, chủ đề, vì đó là việc của câu viết.
+- Trong một đề, câu này không được trả lời hộ câu kia. Dò cả lời các câu in nguyên một dòng của bài đọc.
+- Câu kể chuyện thật: đề ghi "của em hay của người em biết", vì nhiều em không có chuyện của mình. Đề bảo "nhiều giải pháp" thì nói rõ "hai cách".
+- Chuyện trong bài mẫu phải có ai, lúc nào, ra sao, không trùng chuyện đã dùng ở LO-TRINH.md.
+- Thử bằng `kiem-tra.js kt-van-hk1`, `thu/kiem-tra-van.mjs`, rồi `thu/ra-de.mjs kt-van-hk1 0 --giau` (0, 1, 2 là ba bộ câu gốc, 3, 4, 5 là câu thay) để tự làm trọn một đề.
+
 ## 9. Máy soát được gì
 
 `node cong-cu/kiem-tra.js pt1` in ba danh sách: chỗ sai phải sửa, chỗ chưa theo chuẩn soạn bài, và chỗ máy không soát được.

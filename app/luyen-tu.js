@@ -10,7 +10,7 @@ const timTu = (nd, c) => { const y = nd.y.find((k) => tuCuaY(k).some((w) => w.c 
 
 // Một câu luyện từ w ở nấc cho trước; lan: đã gặp mấy lần, để lần sau đổi kiểu hỏi. ds: các từ cùng chặng, lấy làm đáp án nhiễu
 export function cauTu(w, ds, nac, lan = 0) {
-  const khac = tron(ds.filter((x) => x.c !== w.c && x.n !== w.n)), soChu = w.c.split(' ').map((t) => t.length).join(' và ');
+  const khac = tron(ds.filter((x) => x.c !== w.c && x.n !== w.n)), go = (s) => s.replace(/-/g, ' '), soChu = go(w.c).split(' ').map((t) => t.length).join(' và ');      // go: từ có gạch nối thì em gõ dấu cách, bàn phím của app không có gạch nối
   const chung = { id: w.c, muc: MUC[nac - 1], giai: [`**${w.c}** ${w.am} là **${w.n}**.`, w.vd] }, mo = `Từ này bắt đầu bằng chữ “${w.c[0]}”, có ${soChu} chữ cái.`;
   if (nac === 1) {
     const hinh = khac.filter((x, i) => x.tranh && x.tranh !== w.tranh && khac.findIndex((z) => z.tranh === x.tranh) === i), co = w.tranh && hinh.length >= 3;
@@ -20,11 +20,11 @@ export function cauTu(w, ds, nac, lan = 0) {
   if (nac === 2) return { ...chung, dang: 'chon', de: `Từ nào nghĩa là **${w.n}**? ${w.tranh || ''}`.trim(), dung: w.c, nhieu: khac.slice(0, 3).map((x) => ({ c: x.c, vi: `**${x.c}** là ${x.n}.` })), goi_y: [mo] };
   if (nac === 3 && xepDuoc(w)) return { ...chung, dang: 'xep-chu', de: 'Xếp các chữ cái thành từ', tu: w.c, tranh: w.tranh, nghia: w.n, goi_y: [`Hai chữ đầu là “${w.c.slice(0, 2)}”.`] };
   if (nac === 5) {
-    const dap = /\*\*(.+?)\*\*/.exec(w.vd)[1], cau = w.vd.replace(/\*\*.+?\*\*/, '___');
+    const dap = go(/\*\*(.+?)\*\*/.exec(w.vd)[1]), cau = w.vd.replace(/\*\*.+?\*\*/, '___');
     return { ...chung, dang: 'go-chu', cau_go: cau, dap: [dap], goi_y: [mo], ...(lan % 2 ? { nghe: loiMau(w.vd), de: 'Nghe cả câu rồi điền từ còn thiếu' } : { goc: w.n, de: 'Điền từ còn thiếu vào câu' }) };
   }
-  return (xepDuoc(w) ? lan % 4 < 2 : lan % 2 === 0) ? { ...chung, dang: 'go-chu', de: 'Nghe rồi viết lại từ em nghe được', nghe: w.c, dap: [w.c], goi_y: [`Nghĩa của từ ấy là **${w.n}**.`, mo] }
-    : { ...chung, dang: 'go-chu', de: `Viết từ tiếng Anh nghĩa là **${w.n}** ${w.tranh || ''}`.trim(), tranh: w.tranh, dap: [w.c], goi_y: [mo] };
+  return (xepDuoc(w) ? lan % 4 < 2 : lan % 2 === 0) ? { ...chung, dang: 'go-chu', de: 'Nghe rồi viết lại từ em nghe được', nghe: w.c, dap: [go(w.c)], goi_y: [`Nghĩa của từ ấy là **${w.n}**.`, mo] }
+    : { ...chung, dang: 'go-chu', de: `Viết từ tiếng Anh nghĩa là **${w.n}** ${w.tranh || ''}`.trim(), tranh: w.tranh, dap: [go(w.c)], goi_y: [mo] };
 }
 
 // Nấc hợp với từng độ khó; gặp lại thì luân phiên hai nấc

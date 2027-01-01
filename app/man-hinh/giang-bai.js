@@ -69,7 +69,7 @@ export function giangBai(goc, y, { bai, phan, xong, thoat }) {
     if (n.hinh) khoi.push(h('div.dong-bang', {}, veHinh(n.hinh)));
     if (n.cot) khoi.push(h('div.dong-bang.hai-cot', {}, n.cot.map((c) => chu('div', c))));
     if (n.bang) khoi.push(chu('div.dong-bang', n.bang));
-    if (n.tu) khoi.push(h('div.the-tu', {}, n.tu.map((t) => h('div.cho-doc', {}, t.tranh ? h('span.tranh', {}, t.tranh) : null, h('b', {}, t.c), h('span.am', {}, t.am), h('span.nghia', {}, t.n), nutLoa(t.c, '.sang', bamLoa)))));
+    if (n.tu) khoi.push(h('div.the-tu', {}, n.tu.map((t) => h('div.cho-doc', {}, t.tranh ? h('span.tranh', {}, t.tranh) : null, h(/[a-z]{13}/.test(t.c) ? 'b.dai' : 'b', {}, t.c), h('span.am', {}, t.am), h('span.nghia', {}, t.n), nutLoa(t.c, '.sang', bamLoa)))));
     (n.nghe || []).forEach((s, k) => khoi.push(h('div.dong-bang.cau-mau.cho-doc', {}, nutLoa(s, '', bamLoa), n.giau ? h('b', {}, String(k + 1)) : chu('span', s))));
     return khoi;
   }

@@ -1,6 +1,6 @@
 {
 "giong": "Ngọc Huyền",
-"nhip": 0.66,
+"nhip": 0.659,
 "loi": {
 "Muốn kể thì phải có chữ đã. Ba chữ đầu tiên này, chữ nào hợp với bạn em? Em nghe rồi nhẩm theo nhé.": {
 "f": "anh/274d8caee6.mp3",
@@ -25655,6 +25655,617 @@
 6.08
 ]
 ]
+},
+"Chào em! Mình mở đầu lớp chín bằng bài Những người giúp ta. Phần một: gọi tên những cô chú ấy, và ba kiểu mở miệng.": {
+"f": "anh/1fa5d9a132.mp3",
+"d": 6.88,
+"m": [
+[
+2,
+1.04
+],
+[
+13,
+3.64
+]
+]
+},
+"Năm giờ sáng, leng keng, leng keng! Xe rác tới rồi! Cả ngõ nhà Hà bật dậy, người xách túi, người còn đi nhầm dép.": {
+"f": "anh/0fff4095ad.mp3",
+"d": 7.53,
+"m": [
+[
+7,
+1.85
+],
+[
+11,
+4.28
+]
+]
+},
+"Người thứ nhất làm cả ngõ thức dậy. Người thứ hai thì bấm chuông lúc em đang đợi gói hàng.": {
+"f": "anh/45213ac859.mp3",
+"d": 4.64,
+"m": [
+[
+8,
+2.35
+]
+]
+},
+"Ba người này, có việc gấp là mình gọi ngay.": {
+"f": "anh/f40a7461e3.mp3",
+"d": 2.52,
+"m": []
+},
+"Còn đây là chỗ mình ở. Xa trung tâm thì gọi là gì, quanh nhà mình gọi là gì, có những chỗ nào cho mọi người dùng?": {
+"f": "anh/13c11fdedd.mp3",
+"d": 6.98,
+"m": [
+[
+6,
+1.84
+]
+]
+},
+"Tất cả những người sống cùng một nơi gộp lại là một cộng đồng. Chữ sau là việc mẹ em làm cả ngày: nhắc!": {
+"f": "anh/4f81403e6a.mp3",
+"d": 5.79,
+"m": [
+[
+14,
+3.23
+]
+]
+},
+"Chữ [remind] có hai bạn đi cùng. Nhắc làm một việc thì đi với [to]. Làm ai nhớ tới một người, một nơi thì đi với [of].": {
+"f": "anh/9b8641791e.mp3",
+"d": 6.97,
+"m": [
+[
+7,
+2.18
+],
+[
+15,
+4.26
+]
+]
+},
+"Mẹ Hà mở một bài hát cũ, tự nhiên rưng rưng. Bài hát làm mẹ nhớ tới ngôi làng ngày bé. Em điền chữ nào?": {
+"f": "anh/ba23ef49aa.mp3",
+"d": 6.6,
+"m": [
+[
+11,
+3.28
+],
+[
+21,
+5.82
+]
+]
+},
+"Mẹ quay sang cười, kể luôn chuyện hồi bé tắm sông. Làm nhớ tới là [remind of], em ghép chuẩn rồi.": {
+"f": "anh/35711be3ca.mp3",
+"d": 6.12,
+"m": [
+[
+11,
+3.33
+]
+]
+},
+"Ngôi làng là một nơi, nên đi với [of]. Giờ thì em phân biệt được hai bạn ấy rồi.": {
+"f": "anh/ba901aed11.mp3",
+"d": 5.01,
+"m": [
+[
+9,
+3.12
+]
+]
+},
+"Chữ này đi với một việc, như gọi điện. Còn ngôi làng là việc hay là nơi? Em chọn lại xem.": {
+"f": "anh/34dc8cf37d.mp3",
+"d": 6.14,
+"m": [
+[
+9,
+2.98
+],
+[
+17,
+5.13
+]
+]
+},
+"Chữ này là cùng với. Ở đây là nhớ tới một nơi cơ. Em chọn lại nhé.": {
+"f": "anh/3fc8b16ec1.mp3",
+"d": 4.76,
+"m": [
+[
+5,
+1.86
+],
+[
+13,
+3.99
+]
+]
+},
+"Giờ thử tai. Ba chữ này chỉ khác nhau ở giữa. Em nghe xem chữ nào ngân dài nhất.": {
+"f": "anh/cc448a440a.mp3",
+"d": 5.03,
+"m": [
+[
+3,
+1.31
+],
+[
+11,
+3.55
+]
+]
+},
+"Chữ một, miệng há rộng, bật nhanh. Chữ hai há to như lúc khám họng, ngân dài ra. Chữ ba, miệng chỉ mở vừa, thật gọn.": {
+"f": "anh/2ef106bce1.mp3",
+"d": 7.91,
+"m": [
+[
+7,
+1.89
+],
+[
+18,
+4.92
+]
+]
+},
+"Mỗi hàng một kiểu miệng, vẫn theo thứ tự vừa rồi. Em nhìn chữ cuối hàng ba: viết [ea] mà đọc vẫn gọn.": {
+"f": "anh/b0cdc1c371.mp3",
+"d": 6.18,
+"m": [
+[
+11,
+3.32
+]
+]
+},
+"Hà kể cho bạn mới nghe về khu nhà mình. Em nghe rồi kể theo, kể cho thật tự hào.": {
+"f": "anh/13f6db269d.mp3",
+"d": 5.0,
+"m": [
+[
+10,
+2.54
+]
+]
+},
+"Leng keng, xe rác sang ngõ bên rồi, ngõ nhà Hà sạch bong. Trong mười chữ này, em gặp ai ở khu nhà mình rồi?": {
+"f": "anh/715815ed96.mp3",
+"d": 7.28,
+"m": [
+[
+13,
+4.4
+]
+]
+},
+"Không biết làm gì, không biết đi đâu, nói sao cho gọn? Bài Những người giúp ta, phần hai: chữ hỏi cầm mũi tên [to].": {
+"f": "anh/fee3d2ee7f.mp3",
+"d": 6.9,
+"m": [
+[
+12,
+3.67
+]
+]
+},
+"Ở ga tàu, Nam khát khô cả cổ, nhét tiền vào máy bán nước. Cái máy đứng im. Trên màn hình toàn chữ tiếng Anh. Bấm vào đâu bây giờ?": {
+"f": "anh/95a3493b7a.mp3",
+"d": 7.95,
+"m": [
+[
+14,
+4.04
+],
+[
+18,
+5.28
+],
+[
+25,
+7.05
+]
+]
+},
+"Trong đầu Nam có ba câu này. Em nghe, rồi để ý xem ngay sau chữ hỏi là chữ gì.": {
+"f": "anh/d7d43d6230.mp3",
+"d": 4.85,
+"m": [
+[
+7,
+1.92
+]
+]
+},
+"Câu nào cũng có một chữ đứng ngay sau chữ hỏi. Đó là chữ gì nhỉ?": {
+"f": "anh/7d9cce0c3a.mp3",
+"d": 3.67,
+"m": [
+[
+11,
+2.7
+]
+]
+},
+"Em nhìn lại xem, từ chữ hỏi tới động từ làm gì có ai. Chỉ có một chữ bé tí thôi.": {
+"f": "anh/d9d39c1faa.mp3",
+"d": 5.24,
+"m": [
+[
+14,
+3.9
+]
+]
+},
+"Tinh mắt lắm! Câu nào cũng có chữ [to] đứng đấy.": {
+"f": "anh/5d739ff280.mp3",
+"d": 2.88,
+"m": [
+[
+3,
+1.29
+]
+]
+},
+"Em coi chữ [to] là mũi tên. Chữ hỏi cầm mũi tên, chỉ thẳng vào việc nên làm. Động từ ở đầu mũi tên thì để nguyên.": {
+"f": "anh/88b4e97797.mp3",
+"d": 6.79,
+"m": [
+[
+7,
+1.83
+],
+[
+18,
+5.08
+]
+]
+},
+"Năm chữ hỏi đều cầm được mũi tên ấy. Riêng chữ [why] thì không, em đừng đưa cho nó nhé.": {
+"f": "anh/1dc51cecac.mp3",
+"d": 5.11,
+"m": [
+[
+9,
+2.47
+]
+]
+},
+"Có một cụm em sẽ gặp suốt: [how to] là cách làm. Biết bơi tức là biết cách bơi, nên hai câu này gần như một.": {
+"f": "anh/a0489077a5.mp3",
+"d": 6.91,
+"m": [
+[
+12,
+3.6
+]
+]
+},
+"Đề hay bắt chọn chữ hỏi. Cô làm mẫu nhé: cô chưa vội chọn, cô đọc tới đuôi câu đã. Đuôi câu là hai giờ tàu, vậy thiếu chữ hỏi giờ.": {
+"f": "anh/124d49d91d.mp3",
+"d": 8.4,
+"m": [
+[
+6,
+1.81
+],
+[
+20,
+5.74
+]
+]
+},
+"Mẹo ấy tên là nhìn đuôi, chọn đầu. Đuôi câu là giờ, là chỗ, là người hay là cách đi thì chữ hỏi phải khớp.": {
+"f": "anh/e4771a867b.mp3",
+"d": 6.84,
+"m": [
+[
+8,
+2.81
+]
+]
+},
+"Nam thở phào, quay ra sau hỏi một chú mặc đồng phục. Em nói theo Nam nhé.": {
+"f": "anh/005bc7e769.mp3",
+"d": 4.58,
+"m": [
+[
+12,
+3.57
+]
+]
+},
+"Chú chỉ vào một cái nút xanh, rồi hỏi lại xem Nam đã hiểu chưa. Em giúp Nam nói: giờ cháu biết dùng rồi ạ!": {
+"f": "anh/ef471f39f5.mp3",
+"d": 6.6,
+"m": [
+[
+15,
+4.17
+]
+]
+},
+"Cạch! Chai nước lăn ra, lạnh buốt. Chữ hỏi, mũi tên, động từ để nguyên, chuẩn từng bước.": {
+"f": "anh/09cea62198.mp3",
+"d": 4.79,
+"m": [
+[
+7,
+1.93
+]
+]
+},
+"Chai nước rơi ra rồi kìa. Có mũi tên, động từ lại để nguyên, thế là chạy.": {
+"f": "anh/f9a075146a.mp3",
+"d": 4.94,
+"m": [
+[
+6,
+1.86
+]
+]
+},
+"Chữ hỏi đang đi tay không kìa em. Nó cần cầm cái gì nữa? Em chọn lại xem.": {
+"f": "anh/40a8540013.mp3",
+"d": 5.1,
+"m": [
+[
+8,
+2.31
+],
+[
+14,
+4.17
+]
+]
+},
+"Có mũi tên rồi, nhưng động từ ở đầu mũi tên thì có mọc đuôi không? Em chọn lại nhé.": {
+"f": "anh/e8bca6467e.mp3",
+"d": 5.0,
+"m": [
+[
+16,
+4.15
+]
+]
+},
+"Hai lỗi hay mất điểm. Một là quên mũi tên. Hai là cho động từ mọc đuôi, dù đầu câu đang kể chuyện hôm qua.": {
+"f": "anh/b78d7b6671.mp3",
+"d": 6.32,
+"m": [
+[
+5,
+1.56
+],
+[
+10,
+3.08
+]
+]
+},
+"Tàu tới, Nam ôm chai nước chạy lên toa, không quên vẫy chú mặc đồng phục. Lần sau em bí chuyện gì, thử nói một câu xem!": {
+"f": "anh/37835111e3.mp3",
+"d": 7.65,
+"m": [
+[
+16,
+4.95
+]
+]
+},
+"Câu dài rút được thành câu ngắn, em thích không? Bài Những người giúp ta, phần ba: [where I should go] thành [where to go].": {
+"f": "anh/1895d4bd76.mp3",
+"d": 6.87,
+"m": [
+[
+10,
+3.08
+]
+]
+},
+"Một chú khách hỏi đường bà cụ bán trà đá. Chú nói một câu thật dài. Bà nặng tai, nghiêng đầu: Hả? Cháu hỏi cái gì?": {
+"f": "anh/67b5d54f44.mp3",
+"d": 7.15,
+"m": [
+[
+10,
+2.58
+],
+[
+16,
+4.28
+],
+[
+22,
+6.31
+]
+]
+},
+"Chú nghĩ một lát, bớt đi mấy chữ rồi hỏi lại. Em nghe hai lần hỏi ấy xem.": {
+"f": "anh/4588f207c4.mp3",
+"d": 4.78,
+"m": [
+[
+11,
+3.41
+]
+]
+},
+"Câu sau ngắn hơn. Nghĩa của nó có khác câu trước không?": {
+"f": "anh/634de1276c.mp3",
+"d": 3.07,
+"m": [
+[
+4,
+1.5
+]
+]
+},
+"Em thử dịch cả hai xem. Câu nào cũng là: bà chỉ giúp cháu, cháu nên đi đâu ạ?": {
+"f": "anh/3a16a6ea15.mp3",
+"d": 4.93,
+"m": [
+[
+6,
+1.9
+]
+]
+},
+"Đúng rồi. Vẫn là hỏi nên đi đâu, chỉ bớt lời thôi.": {
+"f": "anh/311955debe.mp3",
+"d": 3.14,
+"m": [
+[
+2,
+1.04
+]
+]
+},
+"Chỗ này chỉ có một phép thay: bỏ người, bỏ [should], đưa mũi tên [to] vào. Hai chữ đi ra, một chữ đi vào.": {
+"f": "anh/96f10de8c2.mp3",
+"d": 6.23,
+"m": [
+[
+16,
+4.52
+]
+]
+},
+"Không chỉ [should] đâu. Chỗ ấy là [can], hay [have to], nghĩa là phải, thì cũng thay bằng mũi tên như thế.": {
+"f": "anh/c546a6b0d9.mp3",
+"d": 6.33,
+"m": [
+[
+4,
+1.39
+]
+]
+},
+"Đứng trước chữ hỏi thường là một trong năm động từ này. Hai chữ cuối em mới gặp: tự hỏi, và quyết định.": {
+"f": "anh/3475d039df.mp3",
+"d": 6.13,
+"m": [
+[
+12,
+3.02
+]
+]
+},
+"Nghe hai câu có chữ mới, rồi nói theo nhé.": {
+"f": "anh/ae654e8fd9.mp3",
+"d": 2.59,
+"m": []
+},
+"Giờ viết lại câu, vẫn đếm ba ngón tay. Giữ nghĩa: không biết nên hỏi ai. Đổi khung: bỏ [she should], đưa [to] vào. Soát: động từ để nguyên.": {
+"f": "anh/dd4f1565ec.mp3",
+"d": 8.59,
+"m": [
+[
+9,
+2.73
+],
+[
+16,
+4.76
+],
+[
+24,
+6.98
+]
+]
+},
+"Có câu thì không rút được. Người biết là mình, người sống ở đó lại là Lan. Hai người khác nhau thì giữ nguyên câu dài.": {
+"f": "anh/834d5905f7.mp3",
+"d": 6.73,
+"m": [
+[
+6,
+1.69
+],
+[
+17,
+4.93
+]
+]
+},
+"Chú khách muốn hỏi bà thêm một câu nữa, lần này hỏi gọn ngay từ đầu. Em giúp chú rút lại nhé.": {
+"f": "anh/b90f4c5a89.mp3",
+"d": 5.54,
+"m": [
+[
+16,
+4.38
+]
+]
+},
+"Bà cụ à lên một tiếng, chỉ tay sang đường. Chú hỏi gọn lỏn mà bà nghe ra ngay!": {
+"f": "anh/27386e5c13.mp3",
+"d": 4.74,
+"m": [
+[
+10,
+3.06
+]
+]
+},
+"Bà cụ gật gù, chỉ đường liền. Người đi ra, mũi tên đi vào, thế là gọn.": {
+"f": "anh/8f8eb7457a.mp3",
+"d": 4.6,
+"m": [
+[
+7,
+2.19
+]
+]
+},
+"Mũi tên vào rồi thì người phải nhường chỗ chứ. Em chọn lại xem.": {
+"f": "anh/146a66ca3c.mp3",
+"d": 3.53,
+"m": [
+[
+10,
+2.67
+]
+]
+},
+"Người đi ra rồi, nhưng chưa có ai vào thế chỗ. Em chọn lại nhé.": {
+"f": "anh/6d19b5584f.mp3",
+"d": 4.25,
+"m": [
+[
+11,
+3.37
+]
+]
+},
+"Lỗi hay gặp là rút nửa vời: người còn đó mà mũi tên đã vào, hoặc [should] đi rồi mà [to] chưa tới.": {
+"f": "anh/e6a2947029.mp3",
+"d": 5.73,
+"m": []
+},
+"Chú khách mua một cốc trà đá, cảm ơn bà, rồi đi đúng hướng chợ. Em thử rút gọn một câu hỏi của em hôm nay xem!": {
+"f": "anh/0715526d13.mp3",
+"d": 6.91,
+"m": [
+[
+15,
+4.75
+]
+]
 }
 },
 "mau": {
@@ -27784,6 +28395,60 @@
 "B: Can you go swimming with me on Tuesday?\nA: I'd love to, but I'm visiting my grandma. How about Thursday?\nB: Thursday is fine. And don't forget our film on Saturday!": "anh/mb6c297a46d.mp3",
 "B: Welcome to the chess club! What's your name?\nA: Jane. That's J, A, N, E.\nB: Thanks. And how old are you, Jane?\nA: I'm thirteen.": "anh/m36ddbca5e8.mp3",
 "A: Excuse me. Where can I take the bus to the zoo?\nB: The bus stop is on this street. It's next to the bank, not the school.\nA: Thank you!": "anh/ma0c0c675b5.mp3",
-"A: Hi, Tom. How is your dog?\nB: It was very ill last week, but it's better now. It ate all its dinner!\nA: Oh, that's great.": "anh/me6ff45e2dc.mp3"
+"A: Hi, Tom. How is your dog?\nB: It was very ill last week, but it's better now. It ate all its dinner!\nA: Oh, that's great.": "anh/me6ff45e2dc.mp3",
+"garbage collector": "anh/m0fe1489b99.mp3",
+"delivery person": "anh/m82d53d5827.mp3",
+"police officer": "anh/m7b82539567.mp3",
+"firefighter": "anh/m3030b30b1e.mp3",
+"electrician": "anh/m834b20556c.mp3",
+"suburb": "anh/ma51a956113.mp3",
+"neighbourhood": "anh/mf5774b2a0d.mp3",
+"facilities": "anh/mbc1e8d43f5.mp3",
+"community": "anh/m54f1533ea1.mp3",
+"remind": "anh/ma1acb3b85e.mp3",
+"had": "anh/m5e6a3e72c5.mp3",
+"hard": "anh/m3375a72e39.mp3",
+"head": "anh/m5b4ab58ee8.mp3",
+"garbage": "anh/mb3ebddd9b4.mp3",
+"apple": "anh/mad3caa1590.mp3",
+"car": "anh/mcb3d8c537f.mp3",
+"person": "anh/m557d3f2ded.mp3",
+"collector": "anh/m45233694a2.mp3",
+"The garbage collector comes at five o'clock.": "anh/m146e3ba377.mp3",
+"The delivery person is at the door.": "anh/medb5955918.mp3",
+"My uncle is a police officer.": "anh/me8fc88eee9.mp3",
+"A firefighter must be strong.": "anh/m3bfcdf7877.mp3",
+"The lights are off. Let's call an electrician.": "anh/m55f5b59f9d.mp3",
+"We live in a quiet suburb.": "anh/m8dade17d16.mp3",
+"There are three parks in our neighbourhood.": "anh/mcf0432f34e.mp3",
+"The sports facilities here are very good.": "anh/mb108aab9e4.mp3",
+"Everyone in our community is very kind.": "anh/m9e8f2e638d.mp3",
+"Please remind me to call Grandma.": "anh/m11f2eaf510.mp3",
+"family, cat, black": "anh/mf111198d95.mp3",
+"garbage, farmer, class": "anh/mc0ac176db2.mp3",
+"collector, electrician, bread": "anh/mc28c889e87.mp3",
+"Our garbage collector is never late.": "anh/m666c9108ee.mp3",
+"I love the people in my neighbourhood.": "anh/m4551904cf6.mp3",
+"I don't know what to do.": "anh/ma3d30d8e7e.mp3",
+"I don't know where to go.": "anh/m46644cbbbd.mp3",
+"I don't know who to ask.": "anh/m0e8610eb09.mp3",
+"I can swim.": "anh/m3e894ac17f.mp3",
+"I know how to swim.": "anh/m7c79810351.mp3",
+"Excuse me, I don't know what to do.": "anh/m52b1fc5bfb.mp3",
+"Do you know how to use this machine?": "anh/md6b067fab3.mp3",
+"I don't know when to start.": "anh/m794ca972c6.mp3",
+"Can you tell me where I should go?": "anh/m3a79f1ea02.mp3",
+"Can you tell me where to go?": "anh/m47374c4c1c.mp3",
+"I wonder what to buy for my mum.": "anh/m17edc00411.mp3",
+"We can't decide where to eat.": "anh/md5b48f76f7.mp3",
+"I don't know what I should do.": "anh/mdcc298a0c9.mp3",
+"I wonder where I should sit.": "anh/m786f783614.mp3",
+"Please tell me how I can open this box.": "anh/m66989048b8.mp3",
+"I don't know where I can buy a kite.": "anh/m2d12d4fa95.mp3",
+"She is wondering what she should bring to the party.": "anh/me10e65f3b9.mp3",
+"Tom asked me when he should call you.": "anh/mec8692c2c3.mp3",
+"When should we start the game? Please tell us.": "anh/m6c7a4cf331.mp3",
+"How can I make a kite? Can you show me?": "anh/mac7712fb7e.mp3",
+"Where should he put this big box? He isn't sure.": "anh/m78477fa059.mp3"
 }
 }

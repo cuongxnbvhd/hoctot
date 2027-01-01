@@ -69,9 +69,9 @@ function gonLai(d, file) {
 // Khung trống cho một chặng mới. Chữ ngoài danh sách được dùng thì phải ghi nghĩa cạnh, kiem-tra.js sẽ báo
 async function khung(ma) {
   const { SO, cacChang } = await import('./phien-am.mjs'), { tuCuaY } = await import('../app/luyen-tu.js');
-  const tu = Object.fromEntries(readFileSync(join(KHO, '../../cong-cu/tu-nui-anh.txt'), 'utf8').split('\n').filter((d) => /^[a-z]+\d: /.test(d)).map((d) => [d.slice(0, d.indexOf(':')), d.slice(d.indexOf(':') + 2).split('; ').map((s) => /^([a-z ]+) \/([^/]+)\/ (.+?)(?: ([^\s\p{L},]+))?$/u.exec(s).slice(1))]));
+  const tu = Object.fromEntries(readFileSync(join(KHO, '../../cong-cu/tu-nui-anh.txt'), 'utf8').split('\n').filter((d) => /^[a-z]+\d+: /.test(d)).map((d) => [d.slice(0, d.indexOf(':')), d.slice(d.indexOf(':') + 2).split('; ').map((s) => /^([a-z -]+) \/([^/]+)\/ (.+?)(?: ([^\s\p{L},]+))?$/u.exec(s).slice(1))]));
   if (!tu[ma]) throw new Error(`chưa có mười từ của "${ma}" trong cong-cu/tu-nui-anh.txt`);
-  const nui = ma.replace(/\d/, ''), so = +ma.slice(nui.length), truoc = (k) => k.startsWith(nui) && +k.slice(nui.length) < so, cu = cacChang().filter((c) => !c.id.startsWith(nui) && c.de === undefined);
+  const nui = ma.replace(/\d+$/, ''), so = +ma.slice(nui.length), truoc = (k) => k.startsWith(nui) && +k.slice(nui.length) < so, cu = cacChang().filter((c) => !c.id.startsWith(nui) && c.de === undefined);
   const [, ten = '', lop = 6, unit = '', am = '', cacY = ''] = new RegExp(`^\\| ${ma} (.+?) \\| Lớp (\\d) Unit (\\d+), (.+?) \\| (.+?) \\|$`, 'm').exec(readFileSync(join(KHO, '../../LO-TRINH.md'), 'utf8')) || [];
   const dong = (ten, ds) => `// ${ten}: ${ds.join(', ')}\n`, the = ([c, am, n, h]) => `    T(${[c, am, n, '', ...(h ? [h] : [])].map(chu).join(', ')}),`;
   const nhip = (ds) => ['lời chào: mo true, noi có tên chặng và phần này học gì (chao)', ...ds].map((d, i) => `  // ${i}. ${d}\n`).join(''), trong = { chon: "C('', ['|', '|', '|'], '', '')", 'go-chu': "G(' ___ .', '', '', {}, '', '')", 'ghep-cau': "M('||', { thua: ['|'] }, '', '')", 'tim-loi': "L('[] [] [].', 0, '', [null, '', ''], '', '')", 'dien-khung': "D(', , , , ', ' ___ ___ ___ ', ', , ', '', '')" };

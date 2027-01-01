@@ -56,13 +56,13 @@ export function soatAnh(cacBai, mau, { loi, xem, nhac }, truoc = []) {
     the.forEach((t) => {
       const o = `${f.id} thẻ từ "${t.c}"`;
       Object.keys(t).forEach((k) => { if (!['c', 'am', 'n', 'tranh', 'vd'].includes(k)) loi.add(`${o}: không có trường "${k}"`); });
-      if (!/^[a-z]+( [a-z]+){0,2}$/.test(t.c || '')) loi.add(`${o}: từ phải viết thường, không có dấu nối`);
+      if (!/^[a-z]+([ -][a-z]+){0,2}$/.test(t.c || '')) loi.add(`${o}: từ phải viết thường, không có chữ số, nhiều nhất ba tiếng`);
       if (!AM.test(t.am || '')) loi.add(`${o}: phiên âm "${t.am}" viết sai, mẫu /ˈruːlə/`);
       if (!t.n) loi.add(`${o}: thiếu nghĩa "n"`);
       if (t.tranh && !LA_HINH.test(t.tranh)) loi.add(`${o}: "tranh" phải là một hình`);
       const m = (t.vd || '').match(/\*\*(.+?)\*\*/g) || [], dang = m[0] && m[0].slice(2, -2).toLowerCase();
       if (m.length !== 1) loi.add(`${o}: "vd" phải có đúng một chỗ in đậm là từ ấy`); else if (dang !== t.c.toLowerCase()) loi.add(`${o}: chỗ in đậm "${dang}" phải viết y như trên thẻ, vì máy lấy nó làm đáp án cho em gõ`);
-      if (daCo.has(t.c)) loi.add(`${o}: đã dạy ở ${daCo.get(t.c)}`); daCo.set(t.c, f.id); duoc.add(t.c); t.c.split(' ').forEach((x) => duoc.add(x));
+      if (daCo.has(t.c)) loi.add(`${o}: đã dạy ở ${daCo.get(t.c)}`); daCo.set(t.c, f.id); duoc.add(t.c); tachTu(t.c).forEach((x) => duoc.add(x));
     });
     ['n', 'tranh'].forEach((k) => { const g = the.map((t) => t[k]).filter(Boolean); if (new Set(g).size < g.length) loi.add(`${f.id}: hai thẻ từ trùng ${k === 'n' ? 'nghĩa' : 'hình'}`); });
     if (the.length === 10) for (const t of the) for (const nac of [1, 2, 3, 4, 5]) { const c = cauTu(t, the, nac, nac % 2); if (c.dang === 'chon' && new Set([c.dung, ...c.nhieu.map(noiDung)]).size < 4) loi.add(`${f.id}: máy không ra đủ bốn đáp án cho từ "${t.c}"`); }

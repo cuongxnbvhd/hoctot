@@ -108,5 +108,8 @@
   ] },
   { "id": "doi-chu-doi-cau", "ten": "Đổi chữ, đổi câu", "dich": "Đỉnh Viết lại câu lớp 9", "ki": 3, "ki2_tu": "dc5",
   "chang": [
-    { "id": "dc1", "lop": 9, "ten": "Danh từ", "file": "lop-9/dc1.json" }
+    { "id": "dc1", "lop": 9, "ten": "Danh từ", "file": "lop-9/dc1.json" },
+    { "id": "dc2", "lop": 9, "ten": "Tính từ", "file": "lop-9/dc2.json" },
+    { "id": "dc3", "lop": 9, "ten": "Viết lại câu, lượt một", "file": "lop-9/dc3.json" },
+    { "id": "dc4", "lop": 9, "ten": "Viết lại câu, lượt hai", "file": "lop-9/dc4.json" }
   ] } ] }

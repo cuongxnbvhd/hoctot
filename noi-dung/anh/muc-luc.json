@@ -72,5 +72,6 @@
   "chang": [
     { "id": "dk1", "lop": 9, "ten": "Người ta hỏi có hay không", "file": "lop-9/dk1.json" },
     { "id": "dk2", "lop": 9, "ten": "Kể lại câu hỏi, lượt hai", "file": "lop-9/dk2.json" },
-    { "id": "dk3", "lop": 9, "ten": "Đọc, nghe, viết: kì quan", "file": "lop-9/dk3.json" }
+    { "id": "dk3", "lop": 9, "ten": "Đọc, nghe, viết: kì quan", "file": "lop-9/dk3.json" },
+    { "id": "dk4", "lop": 9, "ten": "Who, which", "file": "lop-9/dk4.json" }
   ] } ] }

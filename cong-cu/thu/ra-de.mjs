@@ -1,6 +1,7 @@
 // RÚT THỬ MỘT ĐỀ THI ra chữ, đúng cách app rút, để tự làm như em học sinh: mỗi lần chạy một đề khác.
 //   node cong-cu/thu/ra-de.mjs thi-nv [lần] [--giau]      lần 0, 1, 2 thì mỗi câu ra bản gốc, bản thay thứ nhất, thứ hai
 // Mã bài kiểm tra học kì (kt-hk1) thì ra trọn đề: ba phần máy chấm rồi tới các bài tự luận
+// Bài kiểm tra môn Văn (kt-van-hk1) thì lần 0, 1, 2 là ba bộ đề, 3, 4, 5 là ba bộ ấy với câu thay; có cả bài đọc, câu viết, bài mẫu đủ điểm, bài chưa đủ điểm
 // --giau: in đề không có đáp án trước, đáp án của đúng đề ấy để cuối, sau dòng ĐÁP ÁN
 import { CHON, cacChang, docJSON, inBai } from './dk.mjs';
 
@@ -8,7 +9,7 @@ import { CHON, cacChang, docJSON, inBai } from './dk.mjs';
 const rong = new Proxy(function () {}, { get: (_, k) => (k === Symbol.toPrimitive ? () => '' : rong), apply: () => rong, construct: () => rong, set: () => true });
 Object.defineProperty(globalThis, 'localStorage', { value: { getItem: () => null, setItem() {}, removeItem() {} }, configurable: true });
 Object.assign(globalThis, { window: globalThis, document: rong, addEventListener() {}, matchMedia: () => rong, location: { hash: '', href: '' }, Audio: rong, AudioContext: rong });
-const { cauCua, deDenKho, layTheoKhung } = await import('../../app/man-hinh/luot-hoc.js'), { layMotBai } = await import('../../app/man-hinh/bai-thi.js'), { taoCau, tron } = await import('../../app/tao-cau.js'), { phanVo, raDe } = await import('../../app/de-kiem-tra.js');
+const { cauCua, deDenKho, layTheoKhung } = await import('../../app/man-hinh/luot-hoc.js'), { layMotBai } = await import('../../app/man-hinh/bai-thi.js'), { taoCau, tron } = await import('../../app/tao-cau.js'), { gopTuLuan, phanVo, raDe, yCuaBo } = await import('../../app/de-kiem-tra.js');
 
 const [ma, lan = 0] = CHON, tat = cacChang([], true), thi = tat.find((c) => c.id === ma && (c.de || c.phan)), ds = [], baiDoc = [];
 if (!thi) { console.log(`Không có bài thi "${ma}"`); process.exit(1); }
@@ -19,20 +20,28 @@ for (const h of thi.de || []) {
   const lay = h.mot ? layMotBai(cua, h.cau) : layTheoKhung(tron(cua), h.cau), kem = (x) => h.mot && x.cau.doc;
   ds.push(...lay.filter((x) => !kem(x))); baiDoc.push(...deDenKho(tron(lay.filter(kem))));
 }
-const bo = ['id', 'dang', 'muc', 'de', 'goi_y', 'giai', 'khac'], giau = process.argv.includes('--giau'), dapAn = [];
+const bo_qua = ['id', 'dang', 'muc', 'de', 'goi_y', 'giai', 'khac'], giau = process.argv.includes('--giau'), dapAn = [];
 // Phần của câu mà học sinh nhìn thấy, các lựa chọn đã xáo
 const hien = (c) => [...(c.dang === 'chon' ? tron([c.dung, ...c.nhieu.map((x) => x.c ?? x)]).map((x, i) => `${'ABCD'[i]}. ${x}`) : []), ...(c.cac_y || []).map((y, i) => `ý ${'abcd'[i]}: ${y.c}`), ...(c.buoc ? tron(c.buoc).map((x) => `bước: ${x}`) : []), ...(c.cap ? [`cột trái: ${c.cap.map((x) => x[0]).join('  |  ')}`, `cột phải: ${tron(c.cap.map((x) => x[1])).join('  |  ')}`] : []), ...(c.manh ? [`mảnh: ${tron([...c.manh, ...(c.thua || []).map((x) => x.c)]).join('  |  ')}`] : []), ...['dong', 'hinh', 'nghe', 'cau_go', 'goc', 'khung', 'doan', 'kieu', 'nhan', 'truoc', 'don_vi'].filter((k) => c[k] != null).map((k) => `${k}: ${typeof c[k] === 'string' ? c[k] : JSON.stringify(c[k])}`)];
 // Bài kiểm tra học kì lấy câu của mọi núi khai trong muc-luc.json
 function deKiemTra() {
+  if (thi.bo_de) return raDe(thi, [], () => Math.floor(+lan / thi.bo_de.length), [], bo);
   const ml = docJSON(`${thi.mon.thu_muc}/muc-luc.json`), nui = ml.kiem_tra.find((k) => k.id === ma).nui, co = new Set([ma, ...ml.mach.filter((m) => nui.includes(m.id)).flatMap((m) => [...m.chang, m.thi].map((c) => c && c.id))]);
   return raDe(thi, tat.filter((c) => co.has(c.id)).flatMap((c) => c.y.flatMap((y) => y.cau.map((cau) => ({ ma: `${c.id}/${cau.id}`, cau, y, chang: c })))), () => +lan);
 }
+const bo = thi.bo_de && +lan % thi.bo_de.length;
+if (thi.bo_de) { const b = yCuaBo(thi, bo).bai; console.log(`BỘ ĐỀ ${bo + 1}\nBÀI ĐỌC: ${b.ten}\n${inBai(b).map((d) => '  ' + d).join('\n')}\n  ${[b.tg, b.nguon].filter(Boolean).join(', ')}\n  Chú thích: ${(b.chu || []).map((x) => x.join(': ')).join('; ')}`); }
 let phan = -1;
 (thi.phan ? deKiemTra() : [...deDenKho(tron(ds)), ...baiDoc].map((x) => ({ ...x, cau: taoCau(x.cau, +lan, x.ma) }))).forEach((x, i) => {
   if (thi.phan && x.phan !== phan) { phan = x.phan; console.log(`\n===== PHẦN ${phan + 1}. ${thi.phan[phan].ten.toUpperCase()} =====`); }
-  const c = x.cau, dau = `\n${i + 1}. [${x.ma}, ${c.dang}, mức ${c.muc}]`, het = Object.entries(c).filter(([k]) => !bo.includes(k)).map(([k, v]) => `     ${k}: ${typeof v === 'string' ? v : JSON.stringify(v)}`);
+  const c = x.cau, dau = `\n${i + 1}. [${x.ma}, ${c.dang}, mức ${c.muc}]`, het = Object.entries(c).filter(([k]) => !bo_qua.includes(k)).map(([k, v]) => `     ${k}: ${typeof v === 'string' ? v : JSON.stringify(v)}`);
   console.log(`${dau} ${(c.de || '').replace(/\n/g, ' / ')}`); (giau ? hien(c).map((d) => '     ' + d) : het).forEach((d) => console.log(d)); dapAn.push(dau, ...het);
 });
-if (thi.phan) phanVo(thi).bai.forEach((b) => { const d = b.de[+lan % b.de.length]; console.log(`\n===== TỰ LUẬN, ${b.ten} (${b.diem} điểm) =====\n${d.doc}`); const dap = [`\n${b.ten}. Bài giải mẫu`, ...d.mau.map((m, i) => `  [${b.muc[i].ten}, ${b.muc[i].diem} điểm]\n  ${m.replace(/\n/g, '\n  ')}`)]; if (giau) dapAn.push(...dap); else console.log(dap.join('\n')); });
+if (thi.bo_de) gopTuLuan(thi, [bo]).bai.forEach((b) => {
+  const d = b.de; console.log(`\n===== ${b.ten} (${b.diem} điểm) =====\n${d.doc}\n(${d.dan.join('; ')})`);
+  const dap = [`\n${b.ten}. Bài mẫu đủ điểm`, ...d.mau.map((m) => '  ' + m), ...(d.yeu ? [`${b.ten}. Bài chỉ được ${d.yeu.diem} điểm`, ...d.yeu.bai.map((m) => '  ' + m), ...d.yeu.vi.map((m) => '  vì: ' + m)] : []), `${b.ten}. Thang điểm`, ...b.muc.map((m, i) => `  [${m.ten}, ${m.diem} điểm]\n    Đạt: ${m.dat}${m.nua ? '\n    Một nửa: ' + m.nua : ''}\n    Chưa: ${m.chua}${d.cham[i] ? '\n    Riêng đề này: ' + d.cham[i] : ''}`)];
+  if (giau) dapAn.push(...dap); else console.log(dap.join('\n'));
+});
+else if (thi.phan) phanVo(thi).bai.forEach((b) => { const d = b.de[+lan % b.de.length]; console.log(`\n===== TỰ LUẬN, ${b.ten} (${b.diem} điểm) =====\n${d.doc}`); const dap = [`\n${b.ten}. Bài giải mẫu`, ...d.mau.map((m, i) => `  [${b.muc[i].ten}, ${b.muc[i].diem} điểm]\n  ${m.replace(/\n/g, '\n  ')}`)]; if (giau) dapAn.push(...dap); else console.log(dap.join('\n')); });
 if (giau) console.log('\n===== ĐÁP ÁN =====' + dapAn.join('\n'));
 process.exit(0);

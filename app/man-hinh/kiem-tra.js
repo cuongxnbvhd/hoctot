@@ -1,21 +1,23 @@
 // BÀI KIỂM TRA HỌC KÌ: phần máy chấm (chọn đáp án, đúng sai, trả lời ngắn) và phần tự luận viết vào vở, có đồng hồ.
+// Môn Văn: câu nào cũng về một bài đọc, bài nằm bên trái cả lúc trả lời lẫn lúc viết vở; buổi sau viết tiếp về đúng bài ấy.
 //   Cách làm:  mach: cả bài một mạch, hết giờ tự nộp, thêm mấy phút chụp trang vở.   hai: buổi đầu phần máy chấm.   vo: buổi sau phần tự luận.   lai: thi lại phần máy chấm
 // Đang làm tới đâu lưu tới đó, tắt app thì đồng hồ vẫn chạy. Phần tính toán ở de-kiem-tra.js, tấm mở đầu và bảng điểm ở tam-kt.js.
 import { h, chu, hinh, hinhMau, hopHoi } from '../dom.js';
 import { saoLa } from '../nhan-vat.js';
-import { dangXem, gomLuu, homNay, kho, ktDo, luuKtDo, ngayISO } from '../kho.js';
+import { boKtDo, dangXem, gomLuu, homNay, kho, ktDo, luuKtDo, ngayISO } from '../kho.js';
 import { chuDiem, chuaQua, cuaKt, kiemTra, moKt, nguonKt, nuiCuaKt, taiChang, timCau, tinhTrang } from '../hoc-lieu.js';
-import { SAP_HET, chonTuLuan, chuGio, conLai, diemCau, diemMay, gopTuLuan, hetLuc, phanMay, raDe, soYDung, trangThai } from '../de-kiem-tra.js';
+import { SAP_HET, chonTuLuan, chuGio, conLai, diemCau, diemMay, diemToiDa, gopTuLuan, hetLuc, hoaDau, loiKt, phanMay, raDe, soYDung, trangThai, yCuaBo } from '../de-kiem-tra.js';
 import { HET_CHO, anhTrongMay, catTrang, luotCat, maTrongMay, nop as nopVo, xoaAnh } from '../bai-viet.js';
 import { demGio, ghiCau, lanGap } from '../lich-on.js';
 import { MET, danTron, deBai } from './luot-hoc.js';
 import { saiO } from './bai-thi.js';
+import { kemBai, quenCho, veBai } from './bai-doc.js';
 import { moAnh } from './nhan-xet.js';
 import { dongHo, manDiem } from './tam-kt.js';
 import DANG from '../dang-cau/index.js';
 
 const cacBai = (ten) => (ten.length > 3 ? `là bài mấy, từ ${ten[0]} đến ${ten[ten.length - 1]}` : ten.join(', '));      // nhiều bài thì chỉ kể bài đầu, bài cuối
-const TRANG = 6, PHUT = 60000;      // chụp được nhiều nhất chừng này trang vở
+const PHUT = 60000, CHU_SO = { 6: 'sáu', 8: 'tám' };
 const CACH = { hai: (f) => ({ may: true, phut: f.buoi[0] }), vo: (f) => ({ vo: true, phut: f.buoi[1] }), mach: (f) => ({ may: true, vo: true, phut: f.phut, tuNop: true }), lai: (f) => ({ may: true, phut: f.buoi[0] }) };
 
 // Bài đã quá giờ mà app đang tắt: mở app ra là phải nộp ngay.
@@ -23,8 +25,10 @@ const CACH = { hai: (f) => ({ may: true, phut: f.buoi[0] }), vo: (f) => ({ vo: t
 export const quaGio = (oBanDo) => kiemTra.find((k) => { const b = ktDo(k.id), t = b && trangThai(b, b.vo ? b.them : 0); return t === 'het' || (oBanDo && t === 'chup'); });
 
 async function raMoi(k, f, cach) {
-  const c = CACH[cach](f), may = c.may ? raDe(f, await nguonKt(k), lanGap, cuaKt(k).cau) : [], daLam = kho().viet.bai.filter((b) => b.y === `${k.id}/tl`).map((b) => b.de);
-  return { ...c, cach, so: Date.now(), them: f.chup, het: hetLuc(c.phut), o: c.may ? 'cau' : 'vo', vt: 0, hang: may, tl: c.vo ? chonTuLuan(f, daLam) : null, anh: [] };
+  // Môn Văn: buổi sau viết về đúng bộ đề của buổi đầu, còn lại thì lấy bộ em ít làm nhất
+  const c = CACH[cach](f), boCu = ((f.bo_de && cuaKt(k).bo) || []).filter((x) => f.bo_de[x]), bo = !f.bo_de ? undefined : cach === 'vo' && boCu.length ? boCu[boCu.length - 1] : chonTuLuan(f, boCu.map((x) => [x]))[0], gap = f.bo_de ? () => boCu.filter((x) => x === bo).length : lanGap;
+  const may = c.may ? raDe(f, await nguonKt(k), gap, cuaKt(k).cau, bo) : [], daLam = kho().viet.bai.filter((b) => b.y === `${k.id}/tl`).map((b) => b.de);
+  return { ...c, cach, so: Date.now(), them: f.chup, het: hetLuc(c.phut), o: c.may ? 'cau' : 'vo', vt: 0, hang: may, tl: !c.vo ? null : f.bo_de ? [bo] : chonTuLuan(f, daLam), bo, anh: [] };
 }
 // Câu nào nay không còn trong kho bài thì vẫn giữ nguyên đề đã ra, chỉ mất tên bài
 async function lamTiep(k) {
@@ -40,15 +44,16 @@ export async function manKt(goc, id, cach, con = () => true) {
   if (!moKt(k) && !ktDo(id) && !cuaKt(k).buoi && !dangXem()) throw new Error('Bài kiểm tra này chưa mở.');
   const veNha = () => { location.hash = '#/'; }, f = await taiChang(id);
   if (luotCat.nay && con()) goc.replaceChildren(h('div.bao-loi', {}, h('p', { role: 'status' }, 'Đang cất nốt ảnh trang vở…')));
-  const cu = await lamTiep(k);
+  let cu = await lamTiep(k);
   if (!con()) return null;
+  if (cu && f.bo_de && !f.bo_de[cu.bo]) { boKtDo(id); cu = null; }      // bộ đề không còn thì bỏ bài dở, đừng để em kẹt ở màn báo lỗi
   if (!cu && !CACH[cach]) { veNha(); return null; }
   const b = cu || await raMoi(k, f, cach), anh = await Promise.all(b.anh.map(async (a) => ({ k: a, s: (await anhTrongMay(a)) || '' })));      // trang nào chưa mở được thì vẫn giữ mã, đừng bỏ khỏi bài
   if (!con()) return null;
   history.replaceState(null, '', `#/hoc/kt/${id}`);      // tải lại trang thì làm tiếp, không ra đề mới
-  const { hang } = b, vo = b.vo ? gopTuLuan(f, b.tl) : null, tuoi = () => (b.vo ? b.them : 0);
+  const { hang } = b, TRANG = f.trang || 6, loiMon = loiKt(k), bai = f.bo_de ? yCuaBo(f, b.bo).bai : null, vo = b.vo ? gopTuLuan(f, b.tl) : null, tuoi = () => (b.vo ? b.them : 0);
   let hetCho = false, diem = null, dangNop = false, chuDh = '', nhac = null, luc = Date.now(), moMay = 0, daBao = '', baoHet = false, choAnh = null, ket = false, roi = false, anhHong = false;      // ket: máy hết chỗ, nộp chưa được;  roi: đã rời màn;  anhHong: có trang chưa cất được
-  const gio = demGio(() => b.o === 'vo' && Date.now() - luc < 20 * PHUT);      // cúi xuống viết vở thì màn hình không có ai chạm, vẫn là đang học
+  const gio = demGio(() => b.o === 'vo' && Date.now() - luc < (f.bo_de ? f.buoi[1] : 20) * PHUT);      // cúi xuống viết vở thì màn hình không có ai chạm, vẫn là đang học
   const giu = () => { if (diem === null) hetCho = !luuKtDo(id, { ...b, anh: anh.map((a) => a.k), hang: hang.map(({ ma, cau, nho, du, phan }) => ({ ma, cau, nho, du, phan })) }); };
 
   const giua = h('div.giua'), chan = h('footer.chan-bai'), dai = h('div.dai-cau', { role: 'group', 'aria-label': 'Các câu trong phần này' }), dh = h('span.dong-ho', { role: 'timer' }), gocKt = h('div.goc-kt', {}, h('button.nut-phu', { type: 'button', onclick: hoiNop }, 'Nộp bài'));
@@ -62,7 +67,7 @@ export async function manKt(goc, id, cach, con = () => true) {
     const nay = b.o === 'cau' ? hang[b.vt].phan : -1;
     cacPhan.forEach((x) => {
       const dang = x.p.bai ? b.o !== 'cau' : x.i === nay, du = x.cua.filter((y) => y.du).length;
-      x.nut.className = !x.p.bai && du === x.cua.length ? 'xong' : ''; x.so.textContent = x.p.bai ? `${x.p.bai.length} bài` : `${du}/${x.cua.length} câu`;
+      x.nut.className = !x.p.bai && du === x.cua.length ? 'xong' : ''; x.so.textContent = x.p.bai ? `${x.p.bai.length} ${loiMon.bai}${bai ? `, ${chuDiem(diemToiDa(x.p))} điểm` : ''}` : `${du}/${x.cua.length} câu`;
       if (dang) x.nut.setAttribute('aria-current', 'step'); else x.nut.removeAttribute('aria-current');
       if (diem !== null && x.p.bai) x.nut.remove();
     });
@@ -79,27 +84,35 @@ export async function manKt(goc, id, cach, con = () => true) {
     const o = DANG[cau.dang].ve(than, xem ? cau : { ...cau, thi: true }, () => { x.nho = o.lay(); x.du = o.san(); veDau(); giu(); }, x.nho);
     x.nho = o.lay();        // nhớ luôn chỗ của từng ô, quay lại thì ô nào vẫn ở chỗ ấy
     if (xem) o.hien(x.dung);
-    const de = deBai(saoLa(!xem ? 'nghi' : x.dung ? 'mung' : 'dong-vien'), `Phần ${p.ten.toLowerCase().replace(',', '')}, câu ${cua.indexOf(x) + 1} trên ${cua.length}`, cau);
+    const de = deBai(saoLa(!xem ? 'nghi' : x.dung ? 'mung' : 'dong-vien'), `${bai ? p.ten : `Phần ${p.ten.toLowerCase().replace(',', '')}`}, câu ${cua.indexOf(x) + 1} trên ${cua.length}${bai ? `, ${chuDiem(p.diem)} điểm` : ''}`, cau);
     // Lời dặn nằm trong bóng nói của thầy, để dưới bàn phím số thì câu có hình bị khuất
     if (!xem) de.querySelector('.bong-noi').append(danTron(cau), cau.toi_gian ? h('p.dan-do', {}, 'Nhớ viết phân số ở dạng tối giản.') : '');
     giua.replaceChildren(h('div.cot-cau.loai-' + cau.dang, {}, de, than,
       xem && cau.giai ? h('div.o-loi-giai', {}, h('h2', {}, 'Lời giải'), h('ol.loi-giai', {}, cau.giai.map((g) => chu('li', g)))) : null));
     chan.className = 'chan-bai' + (!xem ? '' : x.dung ? ' dung' : ' chua');
-    veChan(i ? phu('Câu trước', () => mo(i - 1)) : '', nut(!cuoi ? 'Câu tiếp' : xem ? 'Về bản đồ' : vo ? 'Sang tự luận' : 'Nộp bài', () => (!cuoi ? mo(i + 1) : xem ? veNha() : vo ? veVo() : hoiNop())),
+    veChan(i ? phu('Câu trước', () => mo(i - 1)) : '', nut(!cuoi ? 'Câu tiếp' : xem ? 'Về bản đồ' : vo ? `Sang ${loiMon.ngan}` : 'Nộp bài', () => (!cuoi ? mo(i + 1) : xem ? veNha() : vo ? veVo() : hoiNop())),
       xem ? h('div.phan-hoi.' + (x.dung ? 'dung' : 'chua'), {}, h('strong', {}, x.dung ? 'Đúng rồi' : x.du ? 'Câu này em làm chưa đúng' : x.diem ? 'Câu này em làm chưa hết' : 'Câu này em chưa làm'), x.vi ? chu('p', x.vi) : null) : '');
-    man.className = 'lam-bai lam-kt'; gocKt.before(dh); man.replaceChildren(dau, giua, chan); giua.scrollTop = 0;
+    dungMan(xem ? cau.doc : null);
     // Câu dài thì cho hai ô một hàng, đỡ phải cuộn
     if (giua.scrollHeight > giua.clientHeight + 1) than.querySelectorAll('.dai').forEach((e) => e.classList.remove('dai'));
     veDau(); giu(); tich();
   }
 
+  // Môn Văn thì bài đọc nằm bên trái. sang: đã chấm xong thì những đoạn có câu trả lời sáng lên
+  function dungMan(sang) {
+    const to = bai && veBai(bai, sang || []);
+    man.className = 'lam-bai lam-kt' + (bai ? ' co-bai' : ''); gocKt.before(dh); man.replaceChildren(dau, kemBai(to, giua), chan); giua.scrollTop = 0;
+    if (to && sang) queueMicrotask(() => to.sang(sang));      // đợi bài đặt lại chỗ cuộn cũ xong, kẻo mất lần cuộn tới đoạn sáng
+  }
+
   function veVo() {
     b.o = 'vo'; luc = Date.now();
-    giua.replaceChildren(h('div.cot-cau', {}, h('p.dan-tl', {}, hinhMau('vo'), h('span', {}, h('b', {}, 'Làm vào vở. '), `Bài nào trước cũng được, đầu mỗi bài ghi rõ ${cacBai(vo.bai.map((x) => x.ten.replace(' ', '\u00a0')))}. App nhận nhiều nhất sáu trang vở.`)),
-      h('div.to-de', {}, vo.bai.map((x) => h('article.bai-tl', {}, h('header', {}, h('b', {}, x.ten), h('span', {}, `${chuDiem(x.diem)} điểm`)), h('div.de-tl', {}, x.de.doc.split('\n').map((d) => chu('p', d))))))));
+    const dan = h('p.dan-tl', {}, hinhMau('vo'), h('span', {}, h('b', {}, 'Làm vào vở. '), `${hoaDau(loiMon.bai)} nào trước cũng được, đầu mỗi ${loiMon.bai} ghi rõ ${cacBai(vo.bai.map((x) => x.ten.replace(' ', '\u00a0')))}. App nhận nhiều nhất ${CHU_SO[TRANG]} trang vở.`));
+    giua.replaceChildren(h('div.cot-cau', {}, bai ? null : dan,
+      h('div.to-de', {}, vo.bai.map((x) => h('article.bai-tl', {}, h('header', {}, h('b', {}, x.ten), h('span', {}, `${chuDiem(x.diem)} điểm`)), h('div.de-tl', {}, x.de.doc.split('\n').map((d) => chu('p', d)), x.de.dan ? h('p.dan-nhan', {}, x.de.dan.map((d) => h('span', {}, d))) : null)))), bai ? dan : null));
     chan.className = 'chan-bai';
-    veChan(hang.length ? phu('Về phần trước', () => mo(hang.length - 1)) : '', nut('Làm xong, chụp trang vở', veChup));
-    man.className = 'lam-bai lam-kt'; gocKt.before(dh); man.replaceChildren(dau, giua, chan); giua.scrollTop = 0; veDau(); giu(); tich();
+    veChan(hang.length ? phu(bai ? `Về phần ${f.phan[0].ten.toLowerCase()}` : 'Về phần trước', () => mo(hang.length - 1)) : '', nut('Làm xong, chụp trang vở', veChup));
+    dungMan(); veDau(); giu(); tich();
   }
 
   // Chụp các trang vở rồi nộp. Mỗi trang cất ngay vào máy, vì iPad có thể tắt app lúc mở máy ảnh
@@ -126,7 +139,7 @@ export async function manKt(goc, id, cach, con = () => true) {
     const may = h('input', { type: 'file', accept: 'image/*', capture: 'environment', hidden: true, onchange: nhan }), san = h('input', { type: 'file', accept: 'image/*', multiple: true, hidden: true, onchange: nhan });
     const chup = (o) => { moMay = Date.now(); o.click(); }, bo = (a) => { anh.splice(anh.indexOf(a), 1); xoaAnh(a.k); veChup(); };
     const them = h('figure', {}, h('button.them', { type: 'button', onclick: () => chup(may) }, hinh('anh'), `Chụp trang ${anh.length + 1}`), h('button.nut-chu', { type: 'button', onclick: () => chup(san) }, 'Chọn ảnh có sẵn'));
-    giua.replaceChildren(h('div.cot-cau', {}, h('div.hoi', {}, saoLa('mung'), h('div.bong-noi', {}, h('p.phu', {}, het ? 'Hết giờ làm bài rồi, em đặt bút xuống nhé' : 'Phần tự luận'), chu('h1.de', anh.length >= TRANG ? 'Đủ sáu trang rồi, em nộp nhé.' : anh.length ? 'Đủ các trang chưa? Đủ rồi thì em nộp nhé.' : 'Em chụp hết các trang vừa làm rồi nộp, nhiều nhất sáu trang.'))),
+    giua.replaceChildren(h('div.cot-cau', {}, h('div.hoi', {}, saoLa('mung'), h('div.bong-noi', {}, h('p.phu', {}, het ? 'Hết giờ làm bài rồi, em đặt bút xuống nhé' : hoaDau(loiMon.vo)), chu('h1.de', anh.length >= TRANG ? `Đủ ${CHU_SO[TRANG]} trang rồi, em nộp nhé.` : anh.length ? 'Đủ các trang chưa? Đủ rồi thì em nộp nhé.' : `Em chụp hết các trang vừa làm rồi nộp, nhiều nhất ${CHU_SO[TRANG]} trang.`))),
       h('div.chup-vo', {}, bao, h('div.cac-trang', {}, anh.map((a, i) => h('figure', {}, h('img.anh-vo', { src: a.s, alt: `Trang ${i + 1}`, onclick: () => moAnh(a.s) }), h('button.nut-tron.bo', { type: 'button', 'aria-label': `Bỏ trang ${i + 1}`, onclick: () => bo(a) }, hinh('dong')), h('figcaption', {}, `Trang ${i + 1}`))), anh.length < TRANG ? them : null), may, san)));
     chan.className = 'chan-bai';
     const khong = h('button.nut-chu', { type: 'button', onclick: () => hopHoi('Không chụp được ảnh?', 'Không sao, em cứ nộp. Rồi em đưa vở cho bố mẹ xem trực tiếp nhé.', [['Chụp lại', null, true], ['Nộp không có ảnh', () => nop()]]) }, 'Không chụp được');
@@ -146,7 +159,7 @@ export async function manKt(goc, id, cach, con = () => true) {
     if (tt === 'chup' && (b.o !== 'chup' || (!baoHet && !choAnh))) { document.querySelectorAll('.nen-mo').forEach((e) => e.remove()); return veChup(); }
     const c = chuGio(tt === 'chup' ? con + b.them * PHUT : con);
     if (c !== chuDh || !dh.firstChild) { chuDh = c; dh.replaceChildren(dongHo(), c); dh.className = 'dong-ho' + (con <= SAP_HET ? ' gap' : ''); }
-    const loi = hetCho ? 'Máy sắp hết chỗ. Em đừng tắt app trước khi nộp nhé.' : tt === 'qua' ? (b.o === 'vo' ? 'Hết giờ rồi. Em làm nốt ý đang dở rồi nộp nhé.' : 'Hết giờ rồi. Em làm nốt rồi nộp bài nhé.') : tt === 'lam' && con <= SAP_HET && b.o !== 'chup' ? (b.o === 'vo' ? 'Sắp hết giờ. Em viết nốt bài đang dở nhé.' : 'Sắp hết giờ. Em làm nốt câu chắc nhất trước nhé.') : '';
+    const loi = hetCho ? 'Máy sắp hết chỗ. Em đừng tắt app trước khi nộp nhé.' : tt === 'qua' ? (b.o === 'vo' ? 'Hết giờ rồi. Em làm nốt ý đang dở rồi nộp nhé.' : 'Hết giờ rồi. Em làm nốt rồi nộp bài nhé.') : tt === 'lam' && con <= SAP_HET && b.o !== 'chup' ? (b.o === 'vo' ? `Sắp hết giờ. Em viết nốt ${loiMon.bai} đang dở nhé.` : 'Sắp hết giờ. Em làm nốt câu chắc nhất trước nhé.') : '';
     if (loi !== daBao && nhac) { daBao = loi; nhac.textContent = loi; nhac.hidden = !loi; }
   }
 
@@ -202,6 +215,7 @@ export async function manKt(goc, id, cach, con = () => true) {
         const met = hang.filter((x) => x.dung).length * MET.ngay, ct = phanMay(f).map((p, i) => ({ dung: diem.phan[i].dung, diem: diem.phan[i].diem, ...(p.bac ? { y: hang.filter((x) => f.phan[x.phan] === p).map((x) => soYDung(x.cau, x.nho)) } : {}) }));
         kho().met += met; nay.met += met;
         kt.ds = [...kt.ds, { ngay: ngayISO(), diem: diem.diem }].slice(-20); kt.lan = (truoc.lan || 0) + 1; kt.cau = hang.map((x) => x.ma);
+        if (f.bo_de) kt.bo = [...(truoc.bo || []), b.bo].slice(-20);
         if (!truoc.may || diem.diem > truoc.may.diem) kt.may = { diem: diem.diem, ct };
         kt.vua = { diem: diem.diem, ct };
       }
@@ -218,6 +232,7 @@ export async function manKt(goc, id, cach, con = () => true) {
     manDiem(goc, k, f, { metDau, truoc, vua: diem ? kho().kt[id].vua : null, vo: !!vo, tuDong, matTrang: tuDong && anhHong, xemLai: diem ? () => { goc.replaceChildren(man); mo(Math.max(0, hang.findIndex((x) => !x.dung))); } : null });
   }
 
+  if (bai && !cu) quenCho(bai);      // vừa xem lại bài này ở chỗ khác thì vào thi vẫn đọc từ đầu
   goc.replaceChildren(man);
   const nhip = setInterval(tich, 1000), hien = () => { if (!document.hidden) tich(); };
   document.addEventListener('visibilitychange', hien);

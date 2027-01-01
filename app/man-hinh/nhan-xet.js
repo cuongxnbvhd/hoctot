@@ -2,7 +2,7 @@
 import { h, chu, hinh } from '../dom.js';
 import { dangXem, kho, luu } from '../kho.js';
 import { chuDiem, kiemTra, phanCua, taiChang } from '../hoc-lieu.js';
-import { diemVo, gopTuLuan } from '../de-kiem-tra.js';
+import { diemVo, gopTuLuan, hoaDau, loiKt } from '../de-kiem-tra.js';
 import { veHinh } from '../hinh-ve.js';
 import { cachDay } from '../dong-bo.js';
 import { MET_VIET, baiCua, diemBai, layAnh, nhanXet, soTrang, suaXong, tongDiem, vietLai } from '../bai-viet.js';
@@ -10,7 +10,7 @@ import { MET_VIET, baiCua, diemBai, layAnh, nhanXet, soTrang, suaXong, tongDiem,
 // Bài viết thuộc ý nào, đề nào. Phần tự luận của bài kiểm tra thì có thêm kt: bài kiểm tra ấy
 export async function deCua(b) {
   const kt = kiemTra.find((k) => b.y === `${k.id}/tl`);
-  if (kt) return { kt, viet: gopTuLuan(await taiChang(kt.id), b.de), de: { hoi: `Phần tự luận, ${kt.ten}` } };
+  if (kt) return { kt, viet: gopTuLuan(await taiChang(kt.id), b.de), de: { hoi: `${hoaDau(loiKt(kt).vo)}, ${kt.ten}` } };
   const [id, k] = b.y.split('/'), y = (await taiChang(id)).y.find((x) => x.id === k), de = y.viet.de[b.de];
   return { y, viet: y.viet, de, phe: de.phe[b.phe], phan: phanCua(y.viet, de) };
 }
@@ -21,18 +21,19 @@ export function moAnh(anh, ten = 'Trang vở') {
   document.body.append(nen);
 }
 
-// Bài giải mẫu của một bài tự luận, gập sẵn
-export const baiGiai = ({ de }) => h('details.doan-mau', {}, h('summary', {}, 'Xem bài giải mẫu'), de.hinh ? veHinh(de.hinh) : null, veHinh({ loai: 'vo', dong: de.mau.flatMap((d) => d.split('\n')) }));
+// Bài giải mẫu của một bài tự luận, gập sẵn. Môn Văn thì là bài mẫu đủ điểm, từng đoạn một
+export const baiGiai = ({ de }, van) => van ? h('details.doan-mau', {}, h('summary', {}, 'Bài mẫu được đủ điểm'), h('div.bai-doc-mau', {}, de.mau.map((d) => chu('p', d)))) : h('details.doan-mau', {}, h('summary', {}, 'Xem bài giải mẫu'), de.hinh ? veHinh(de.hinh) : null, veHinh({ loai: 'vo', dong: de.mau.flatMap((d) => d.split('\n')) }));
 // Con xem lại phần tự luận đã chấm: từng bài được mấy điểm, mục nào cần sửa, kèm bài giải mẫu
 function moTuLuan(b, { kt, viet }, nx) {
-  const dong = () => nen.remove(), anh = h('div'), tung = diemVo(viet, nx.dat);
-  const nen = h('div.nen-mo', {}, h('section.tam.tam-nx', { role: 'dialog', 'aria-label': 'Phần tự luận' },
-    h('header', {}, h('div', {}, h('p.phu', {}, kt.ten), h('h2', {}, `Tự luận: ${chuDiem(nx.diem)} điểm`)), h('button.nut-tron', { type: 'button', 'aria-label': 'Đóng', onclick: dong }, hinh('dong'))),
+  const dong = () => nen.remove(), anh = h('div'), tung = diemVo(viet, nx.dat), ten = hoaDau(loiKt(kt).ngan);
+  const nen = h('div.nen-mo', {}, h('section.tam.tam-nx', { role: 'dialog', 'aria-label': hoaDau(loiKt(kt).vo) },
+    h('header', {}, h('div', {}, h('p.phu', {}, kt.ten), h('h2', {}, `${ten}: ${chuDiem(nx.diem)} điểm`)), h('button.nut-tron', { type: 'button', 'aria-label': 'Đóng', onclick: dong }, hinh('dong'))),
     nx.loi ? h('p.loi-nx', {}, nx.loi) : null, anh,
     viet.bai.map((x, i) => h('div.mot-bai', {}, h('h3', {}, `${x.ten}: ${chuDiem(tung[i])} trên ${chuDiem(x.diem)} điểm`), h('div.de-toan', {}, x.de.doc.split('\n').map((d) => chu('p', d))),
-      h('ul.cac-nx', {}, viet.muc.map((m, j) => m.bai === i && mucNx(m, nx.dat[j], true))), baiGiai(x)))));
+      h('ul.cac-nx', {}, viet.muc.map((m, j) => m.bai === i && mucNx(m, nx.dat[j], true))), baiGiai(x, viet.van))), chinhTa(nx)));
   document.body.append(nen); hienAnh(b, anh);
 }
+const chinhTa = (nx) => ((nx.sai || []).length ? h('p', {}, h('b', {}, 'Chính tả: '), nx.sai.map(([x, y], i) => [i ? ', ' : '', h('s', {}, x), ' ', h('b', {}, y)]), '. Mai app sẽ hỏi lại các chữ này.') : null);
 // kt: bài kiểm tra ghi thành câu trọn, không thì việc phải sửa nghe như lời khen
 const mucNx = (m, d, kt) => h('li' + (d === true ? '.dat' : ''), {}, hinh(d === true ? 'tich' : 'but'), h('span', {}, h('b', {}, `${m.ten}: `), d === true ? 'được rồi' : kt ? `${d ? 'được một nửa' : 'chưa được'}. Em cần ${m.sua_ngan}.` : `${d ? 'được một nửa, ' : ''}${m.sua_ngan}`));
 async function hienAnh(b, cho) {
@@ -54,7 +55,7 @@ export async function moNhanXet(b, laCon) {
     h('header', {}, h('div', {}, h('p.phu', {}, de.hoi), h('h2', {}, laCon ? (nx.lai ? `Bố mẹ muốn em ${viet.toan ? 'làm' : 'viết'} lại bài này` : `Bố mẹ đã ${viet.khong_cham ? 'đọc thơ' : 'xem bài'} của em`) : `${viet.khong_cham ? 'Lời nhắn' : 'Nhận xét'} cho ${kho().ten}`)), laCon && !b.xem ? null : h('button.nut-tron', { type: 'button', 'aria-label': 'Đóng', onclick: dong }, hinh('dong'))),
     h('p.loi-nx', {}, nx.loi), diem === null ? null : h('p.diem-nx', {}, viet.toan ? 'Điểm bài làm ' : 'Điểm bài viết ', h('b', {}, `${chuDiem(diem)} / ${chuDiem(tongDiem(viet))}`)), anh,
     viet.muc.length ? h('ul.cac-nx', {}, viet.muc.map((m, i) => nx.dat[i] !== null && mucNx(m, nx.dat[i]))) : null,
-    (nx.sai || []).length ? h('p', {}, h('b', {}, 'Chính tả: '), nx.sai.map(([x, y], i) => [i ? ', ' : '', h('s', {}, x), ' ', h('b', {}, y)]), '. Mai app sẽ hỏi lại các chữ này.') : null,
+    chinhTa(nx),
     laCon && b.xem !== 'xong' ? h('footer', {}, nx.lai ? chanLai() : [can ? deSau('Để sau') : null,
       h('button.nut', { type: 'button', onclick: () => { suaXong(b); dong(); dispatchEvent(new Event('hashchange')); } }, `${can ? 'Em sửa trong vở rồi' : 'Em xem rồi'}, +${MET_VIET.sua} m`)]) : null));
   document.body.append(nen); await hienAnh(b, anh);

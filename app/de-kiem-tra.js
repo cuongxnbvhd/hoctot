@@ -5,10 +5,21 @@
 //         [{ ten, bai }]               phần tự luận: mỗi bài { ten, diem, muc, de }, xem gopTuLuan
 //   lay:  [{ tu, cau }]                tu: mã chặng "he4", một ý "he4/b" hay đúng một câu "he4/b4".  cau: [dễ, vừa, khó], hoặc một số: mức nào cũng được
 //   bo:   mã những câu học thì hay mà không hợp đề thi;  y: câu soạn riêng cho bài này
+// Môn Văn ra đề theo BỘ, mỗi bộ một bài đọc: câu máy chấm và câu viết vở cùng hỏi về bài ấy, không lấy câu của các núi.
+//   phan: [{ ten, dang: "doc", diem, lay: [{ cau: [dễ, vừa, khó] }] }, { ten, bai: [{ ten: "Câu 7", diem }] }]
+//   thang: { "tên": { uu_tien, muc: [như "muc" của viết vở] } };  trang: chụp được nhiều nhất mấy trang vở, không ghi là 6
+//   bo_de: [{ y: "a", bai: [{ thang: "tên", doc: lời đề, dan: ["5 đến 7 dòng"], mau: [từng đoạn bài mẫu], cham, yeu }] }]      y là ý có "bai" (bài đọc) và các câu máy chấm
 import { taoCau, tron } from './tao-cau.js';
 
 export const phanMay = (kt) => kt.phan.filter((p) => p.dang);
 export const phanVo = (kt) => kt.phan.find((p) => p.bai);
+// Lời theo môn: Toán làm bài tự luận, Văn viết câu trả lời, đoạn văn, bài văn
+const LOI = {
+  toan: { vo: 'phần tự luận', ngan: 'tự luận', bai: 'bài', buoi: 'buổi tự luận', may: (n) => `${n} bài tự luận`, cac: 'Cả bốn phần', moi: 'Bốn phần, thang điểm 10', do: 'vở, bút, thước, compa và máy tính cầm tay', mon: '', som: 'Mở sớm thì trong đề vẫn có câu của các chặng ấy' },
+  van: { vo: 'phần viết', ngan: 'phần viết', bai: 'câu', buoi: 'buổi viết', may: (n) => `${n} câu viết`, cac: 'Cả hai phần', moi: 'Đọc hiểu và viết, thang điểm 10', do: 'vở và bút', mon: ', môn Văn', som: 'Mở sớm thì có thể gặp dạng câu hỏi, dạng bài viết con chưa học' },
+};
+export const loiKt = (k) => LOI[k.mon.id] || LOI.toan;
+export const hoaDau = (s) => s[0].toUpperCase() + s.slice(1);
 
 /* Ra đề */
 const khop = (t, x) => { const [id, k] = t.split('/'); return x.chang.id === id && (!k || x.y.id === k || x.cau.id === k); };
@@ -17,7 +28,8 @@ export const nguonHang = (kt, p, r, nguon) => nguon.filter((x) => x.cau.dang ===
 
 // nguon: mọi câu [{ ma, cau, y, chang }] của các núi và câu soạn riêng.  gap(ma): em gặp câu ấy mấy lần rồi.  truoc: mã các câu của đề lần trước
 // Trong một hàng thì nhường lần lượt: câu không có ở đề trước, chặng rồi ý chưa có câu nào trong đề, câu em ít gặp. Còn lại thì bốc thăm
-export function raDe(kt, nguon, gap = () => 0, truoc = []) {
+export function raDe(kt, nguon, gap = () => 0, truoc = [], bo = 0) {
+  if (kt.bo_de) return raBo(kt, gap, bo);
   const dem = new Map(), co = new Set(), de = [], so = (k) => dem.get(k) || 0;
   phanMay(kt).forEach((p) => {
     const ds = [];
@@ -33,14 +45,28 @@ export function raDe(kt, nguon, gap = () => 0, truoc = []) {
   });
   return de;
 }
-// Mỗi bài tự luận lấy một đề; đề nào em làm ít lần nhất thì lấy trước, bằng nhau thì lấy đề làm lâu nhất rồi, để không gặp lại ngay đề vừa làm. daLam: các lần trước, mỗi lần [số đề của bài 1, bài 2, ...]
-export const chonTuLuan = (kt, daLam = []) => phanVo(kt).bai.map((b, i) => { const da = daLam.map((x) => x && x[i]), lan = (d) => da.filter((x) => x === d).length; return tron([...b.de.keys()]).sort((x, y) => lan(x) - lan(y) || da.lastIndexOf(x) - da.lastIndexOf(y))[0]; });
+// Môn Văn: mọi câu của đề đều hỏi về bài đọc của bộ thứ bo. Câu gặp lại thì ra câu thay
+export const yCuaBo = (kt, bo) => kt.y.find((y) => y.id === kt.bo_de[bo].y);
+function raBo(kt, gap, bo) {
+  const y = yCuaBo(kt, bo), co = new Set(), ma = (c) => `${kt.id}/${c.id}`;
+  return phanMay(kt).flatMap((p) => p.lay.flatMap((r) => r.cau.flatMap((n, i) => tron(y.cau.filter((c) => c.muc === i + 1 && !co.has(c))).sort((a, b) => gap(ma(a)) - gap(ma(b))).slice(0, n).map((c) => { co.add(c); return c; })))
+    .sort((a, b) => a.muc - b.muc).map((c) => ({ ma: ma(c), cau: taoCau(c, gap(ma(c)), ma(c)), y, chang: kt, phan: kt.phan.indexOf(p) })));
+}
+// Mỗi bài tự luận lấy một đề; đề nào em làm ít lần nhất thì lấy trước, bằng nhau thì lấy đề làm lâu nhất rồi, để không gặp lại ngay đề vừa làm. daLam: các lần trước, mỗi lần [số đề của bài 1, bài 2, ...]. Môn Văn thì mỗi lần là [số bộ đề]
+export const chonTuLuan = (kt, daLam = []) => (kt.bo_de ? [{ de: kt.bo_de }] : phanVo(kt).bai).map((b, i) => { const da = daLam.map((x) => x && x[i]), lan = (d) => da.filter((x) => x === d).length; return tron([...b.de.keys()]).sort((x, y) => lan(x) - lan(y) || da.lastIndexOf(x) - da.lastIndexOf(y))[0]; });
 
 // Phần tự luận của một lần thi, xếp lại như một bài viết vở để dùng chung phần chấm: mục của các bài nối nhau, mỗi mục nhớ mình thuộc bài nào
 //   Bài: { ten, diem, muc: [như "muc" của viết vở], de: [{ hoi, doc, hinh, mau }] }, mau có một bước cho mỗi mục nên chấm mục nào thì nhìn đúng bước ấy
 export function gopTuLuan(kt, chon) {
   const { bai } = phanVo(kt);
+  if (kt.bo_de) return gopBo(kt, bai, chon[0]);
   return { toan: true, muc: bai.flatMap((b, i) => b.muc.map((m, j) => ({ ...m, bai: i, buoc: j }))), bai: bai.map((b, i) => ({ ten: b.ten, diem: b.diem, muc: b.muc, de: b.de[chon[i]] })) };
+}
+// Môn Văn: thang điểm đi theo từng câu của bộ đề. Lời khen, lời dặn soạn chung cho mọi câu nên thêm "Câu 8:" ở đầu. Câu nhiều điểm thì khen, dặn trước
+function gopBo(kt, khung, bo) {
+  const bai = khung.map((b, i) => { const de = kt.bo_de[bo].bai[i], { muc, uu_tien } = kt.thang[de.thang], them = (s) => `${b.ten}: ${s[0].toLowerCase()}${s.slice(1)}`; return { ten: b.ten, diem: b.diem, de, uu: uu_tien || muc.map((_, j) => j), muc: muc.map((m) => ({ ...m, khen: them(m.khen), sua: them(m.sua) })) }; });
+  const muc = bai.flatMap((b, i) => b.muc.map((m, j) => ({ ...m, bai: i, buoc: j })));
+  return { van: true, doc: yCuaBo(kt, bo).bai, muc, bai, uu_tien: [...bai.keys()].sort((x, y) => bai[y].diem - bai[x].diem).flatMap((i) => bai[i].uu.map((j) => muc.findIndex((m) => m.bai === i && m.buoc === j))) };
 }
 
 /* Điểm. Cộng theo phần trăm điểm cho khỏi lệch kiểu 0,1 + 0,2 */

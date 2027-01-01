@@ -35,6 +35,7 @@ import { coCan, dieuKien, dkDung, ganDung, soatCan, soatRutGon, soatYCan, thieuD
 import { soatBangLG, soatDong, soatLuongGiac } from './kiem-tra-luong-giac.mjs';
 import { soatDuongTron, soatHinhTron, soatNhipTron } from './kiem-tra-duong-tron.mjs';
 import { bangTaiNghiem, nhoBang, soatBacHai, soatBangBacHai, soatMauBacHai } from './kiem-tra-bac-hai.mjs';
+import { soatBoDe } from './kiem-tra-bo-de.mjs';
 import { soatBangNT, soatHinhNT, soatVoNT } from './kiem-tra-noi-tiep.mjs';
 import { doiKhoi, soatGiangKhoi, soatHinhKhoi, soatVoKhoi } from './kiem-tra-khoi.mjs';
 import { HINH_TS, soatHinhTS, soatKS, soatMauKS, soatNhipKS } from './kiem-tra-tan-so.mjs';
@@ -581,12 +582,23 @@ export function soat(chi = []) {
     m.chang.forEach((c) => { if (!co.has(c.id)) loi.add(`${f.id}: khung đề chưa có câu nào của chặng ${c.id}`); });
   }
 
+  // Bài đọc và câu hỏi mà các chặng, bài thi của môn đã dùng; ba bài kiểm tra ghi tiếp vào cùng sổ này nên cũng không trùng nhau
+  function daDung(mon, ml) {
+    if (!soDaDung.has(mon.id)) {
+      const daDoc = new Map(), daHoi = new Map(), gon = (s) => s.toLowerCase().replace(/[^\p{L}\d]+/gu, ' ').trim();
+      ml.mach.flatMap((m) => [...m.chang, ...(m.thi ? [m.thi] : [])]).map((c) => doc1(`${mon.thu_muc}/${c.file}`)).filter(Boolean).forEach((c) => c.y.forEach((y) => { const o = `${c.id}/${y.id}`; if (y.bai) daDoc.set(gon(y.bai.ten), o); y.cau.forEach((q) => cacBan(q).forEach((b) => daHoi.set(gon(`${b.de} ${b.dung || JSON.stringify(b.cap || b.buoc || b.dong || '')}`), `${o}/${q.id}`))); }));
+      soDaDung.set(mon.id, { daDoc, daHoi });
+    }
+    return soDaDung.get(mon.id);
+  }
+  const soDaDung = new Map();
+
   // Bài kiểm tra học kì: đề lấy từ nhiều mạch, chia phần, có phần tự luận viết vở. Cách khai ở đầu app/de-kiem-tra.js
   function baiKiemTra(k, mon, ml) {
     const f = doc1(`${mon.thu_muc}/${k.file}`);
     if (!f) return;
     soThi++;
-    truong(k, ['id', 'ten', 'file', 'ki', 'phut', 'nui'], `kiem_tra ${k.id}`); truong(f, ['id', 'ten', 'phut', 'buoi', 'chup', 'phan', 'bo', 'y'], f.id);
+    truong(k, ['id', 'ten', 'file', 'ki', 'phut', 'nui'], `kiem_tra ${k.id}`); truong(f, ['id', 'ten', 'phut', 'buoi', 'chup', 'phan', 'y', ...(f.bo_de ? ['trang', 'thang', 'bo_de'] : ['bo'])], f.id);
     if (f.id !== k.id || f.ten !== k.ten || f.phut !== k.phut) loi.add(`${k.id}: mã, tên hoặc số phút trong file khác với muc-luc.json`);
     if (maChang.has(f.id)) loi.add(`${f.id}: mã bài kiểm tra trùng với mã khác`);
     maChang.add(f.id);
@@ -594,6 +606,9 @@ export function soat(chi = []) {
     if (!(f.chup > 0)) loi.add(`${f.id}: thiếu "chup", số phút để chụp trang vở`);
     const ma = new Set(), nui = k.nui.map((id) => ml.mach.find((m) => m.id === id));
     if (nui.some((m) => !m)) return loi.add(`${f.id}: "nui" có mã mạch không có trong muc-luc.json`);
+    if (!k.ki) loi.add(`${f.id}: thiếu "ki" trong muc-luc.json`);
+    if (new Set(k.nui).size !== k.nui.length) loi.add(`${f.id}: "nui" ghi trùng một núi`);
+    if (f.bo_de) return soatBoDe(f, { nui: [k, ml], gon, tay: (o, t) => xem.push([f.id, `${o}: ${t}`]), loi, nhac, truong, chuoi, day, cacCau, demChu, MUC: TRUONG.muc, YEU: TRUONG.yeu, khac: ml.kiem_tra.filter((x) => x !== k).map((x) => doc1(`${mon.thu_muc}/${x.file}`)).filter(Boolean), ...daDung(mon, ml) });
     for (const y of f.y) {
       const noi = `${f.id}/${y.id}`;
       truong(y, ['id', 'ten', 'ghi_nho', 'cau'], noi); day(y.ghi_nho, noi + ' ghi nhớ');
@@ -604,7 +619,6 @@ export function soat(chi = []) {
     (f.bo || []).forEach((t) => { if (!nguon.some((x) => x.ma === t)) loi.add(`${f.id}: "bo" có câu không tồn tại: ${t}`); });
     const co = new Set(), nuiCo = new Set(); let du = true;
     if (new Set(k.nui).size < k.nui.length) loi.add(`${f.id}: "nui" có mã mạch ghi hai lần`);
-    if (!k.ki) loi.add(`${f.id}: thiếu "ki" trong muc-luc.json`);
     f.phan.forEach((p, i) => { if (!p.dang === !p.bai || !!p.bai !== (i === f.phan.length - 1)) loi.add(`${f.id} phần "${p.ten}": các phần đầu có "dang", phần cuối cùng và chỉ phần ấy có "bai"`); });
     phanMay(f).forEach((p) => {
       const o = `${f.id} phần "${p.ten}"`; truong(p, ['ten', 'dang', 'diem', 'bac', 'lay'], o);

@@ -1,6 +1,7 @@
 // Đọc các file trong noi-dung/. Thêm môn, thêm mạch, thêm chặng chỉ cần thêm file, không sửa mã.
 import { baiDo, kho, ktDo } from './kho.js';
 import { cauOn } from './luyen-tu.js';
+import { loiKt } from './de-kiem-tra.js';
 
 const tai = async (d) => { const r = await fetch('noi-dung/' + d); if (!r.ok) throw new Error('Không mở được ' + d); return r.json(); };
 export let mach = [];      // mọi mạch đang hiện của mọi môn
@@ -68,13 +69,14 @@ export const diemThi = (m) => kho().thi[m.id] || null;
 export const chuDiem = (x) => x.toLocaleString('vi-VN');
 
 // Bài kiểm tra học kì: mở khi mọi chặng của các núi trong bài đã có sao, hoặc bố mẹ bấm Mở sớm
-// kho().kt[mã]: { som: bố mẹ mở sớm, lan: đã thi mấy lần, ds: [{ ngay, diem }] điểm phần máy chấm mỗi lần, may: lần cao nhất { diem, ct: từng phần }, vua: lần gần nhất, cau: mã các câu của đề gần nhất, buoi: ngày làm buổi đầu, còn đợi buổi tự luận }
+// kho().kt[mã]: { som: bố mẹ mở sớm, lan: đã thi mấy lần, ds: [{ ngay, diem }] điểm phần máy chấm mỗi lần, may: lần cao nhất { diem, ct: từng phần }, vua: lần gần nhất, cau: mã các câu của đề gần nhất, buoi: ngày làm buổi đầu, còn đợi buổi tự luận, bo: [các bộ đề đã làm] của môn Văn }
 // Phần tự luận là một bài trong viet.bai: { y: "<mã>/tl", de: [số đề của từng bài] }, bố mẹ chấm thì nx có thêm diem
 export const cuaKt = (k) => kho().kt[k.id] || {};
 export const nuiCuaKt = (k) => k.nui.map((id) => mach.find((m) => m.id === id)).filter(Boolean);
 export const moKt = (k) => { const ds = nuiCuaKt(k); return !!cuaKt(k).som || (ds.length === k.nui.length && ds.every((m) => !chuaQua(m))); };
 // Mọi câu dùng để ra đề: của các chặng, của bài thi cuối núi và câu soạn riêng
 export async function nguonKt(k) {
+  if ((await taiChang(k.id)).bo_de) return [];      // môn Văn: câu hỏi nằm sẵn trong bộ đề
   const file = await Promise.all([...nuiCuaKt(k).flatMap((m) => [...m.chang, ...(m.thi ? [m.thi] : [])]), k].map((c) => taiChang(c.id)));
   return file.flatMap((c) => c.y.flatMap((y) => y.cau.map((cau) => ({ ma: `${c.id}/${cau.id}`, cau, y, chang: c }))));
 }
@@ -94,7 +96,7 @@ export async function viecTiep(m) {
   const thi = (ten) => ({ loai: 'thi', mach: m, ten, phut: THI.phut }), t = diemThi(m);
   if (m.thi && baiDo(m.id)) return thi('Làm tiếp bài thi');
   const kt2 = cacKt.find((k) => cuaKt(k).buoi), kt1 = cacKt.find((k) => moKt(k) && !cuaKt(k).lan);
-  if (kt2) { const { buoi, phan } = await taiChang(kt2.id), so = phan[phan.length - 1].bai.length; return viecKt(kt2, 'Làm phần tự luận', `${so} bài viết vào vở`, buoi[1]); }
+  if (kt2) { const { buoi, phan } = await taiChang(kt2.id), so = phan[phan.length - 1].bai.length; return viecKt(kt2, `Làm ${loiKt(kt2).vo}`, `${so} ${loiKt(kt2).bai} viết vào vở`, buoi[1]); }
   for (const c of m.chang) {
     const t = tinhTrang(c.id);
     if (t.sao > 0) continue;
@@ -106,7 +108,7 @@ export async function viecTiep(m) {
     return { loai: 'thu-thach', chang: c, ten: 'Thử thách lên đỉnh chặng', phut: 8 };
   }
   if (m.thi && !t) return thi('Bài thi lên đỉnh núi');
-  if (kt1) return viecKt(kt1, kt1.ten, 'Bốn phần, thang điểm 10', kt1.phut);      // xong cả chặng lẫn bài thi của núi đang leo mới mời
+  if (kt1) return viecKt(kt1, kt1.ten, loiKt(kt1).moi, kt1.phut);      // xong cả chặng lẫn bài thi của núi đang leo mới mời
   const c = m.chang.find((x) => tinhTrang(x.id).sao < 3);
   if (c) return { loai: 'thu-thach', chang: c, ten: 'Thử thách lấy đủ 3 sao', phut: 8 };
   return m.thi && t.cao < 10 ? thi('Thi lại lấy điểm 10') : null;

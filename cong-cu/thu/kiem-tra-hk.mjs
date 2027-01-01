@@ -6,7 +6,7 @@ import { TRA_LOI } from './tra-loi.mjs';
 import { chonTuLuan, chuGio, cong, conLai, diemCau, diemMay, diemToiDa, diemVo, gopTuLuan, hetLuc, phanMay, phanVo, raDe, soCau, soYDung, trangThai } from '../../app/de-kiem-tra.js';
 
 const PHAN = ['tinh', 'lam', 'ket', 'nha', 'tran'], chi = CHON.filter((x) => PHAN.includes(x)), ma0 = CHON.filter((x) => !PHAN.includes(x)), co = (x) => !chi.length || chi.includes(x);
-const p = phieu(), cacBai = docJSON('mon.json').flatMap((mon) => { const ml = docJSON(`${mon.thu_muc}/muc-luc.json`); return (ml.kiem_tra || []).map((k) => ({ ...k, f: docJSON(`${mon.thu_muc}/${k.file}`), file: [...ml.mach.filter((m) => k.nui.includes(m.id)).flatMap((m) => [...m.chang, ...(m.thi ? [m.thi] : [])]), k].map((c) => docJSON(`${mon.thu_muc}/${c.file}`)) })); }).filter((k) => !ma0.length || ma0.includes(k.id));
+const p = phieu(), cacBai = docJSON('mon.json').filter((mon) => mon.id === 'toan').flatMap((mon) => { const ml = docJSON(`${mon.thu_muc}/muc-luc.json`); return (ml.kiem_tra || []).map((k) => ({ ...k, f: docJSON(`${mon.thu_muc}/${k.file}`), file: [...ml.mach.filter((m) => k.nui.includes(m.id)).flatMap((m) => [...m.chang, ...(m.thi ? [m.thi] : [])]), k].map((c) => docJSON(`${mon.thu_muc}/${c.file}`)) })); }).filter((k) => !ma0.length || ma0.includes(k.id));
 const nguonCua = (k) => k.file.flatMap((c) => c.y.flatMap((y) => y.cau.map((cau) => ({ ma: `${c.id}/${cau.id}`, cau, y, chang: c }))));
 
 /* Hàm tính, không cần màn hình */
@@ -68,7 +68,7 @@ async function lam(k) {
   await m.js(`location.hash='#/hoc/kt/${k.id}/mach'`); await W(500); dung('gõ thẳng địa chỉ cũng không vào được', !(await m.js(`return !!document.querySelector('.dau-kt')`)) && !(await dangDo(m, k)));
   await m.mo('#/phu-huynh/bai-hoc'); await m.doi(`!!document.querySelector('.ban-phim')`); await m.ma(MA); await m.doi(`!!document.querySelector('.ds-kt')`); await m.chup(`${k.id}-1-mo-som.png`); await m.js(`[...${dongKt(k)}.querySelectorAll('button')].find(b=>/Mở sớm/.test(b.textContent)).click()`); await m.doi(`!!document.querySelector('.nen-mo')`); await m.chup(`${k.id}-2-hoi.png`); await m.js(`[...document.querySelectorAll('.nen-mo .nut')].pop().click()`);
   dung('bố mẹ bấm Mở sớm thì ghi lại', (await luuMay(m)).kt[k.id].som === true && (await m.doi(`/đã mở sớm/i.test(${dongKt(k)}.innerText)`)));
-  await m.js(`[...document.querySelectorAll('.chon-mon .nut-phu')].find(b=>!/Toán/.test(b.textContent)).click()`); dung('sang môn khác thì khung bài kiểm tra ẩn đi', await m.doi(`document.querySelector('.o-kt').hidden`));
+  await m.js(`[...document.querySelectorAll('.chon-mon .nut-phu')].find(b=>/Anh/.test(b.textContent)).click()`); dung('sang môn khác thì khung bài kiểm tra ẩn đi', await m.doi(`document.querySelector('.o-kt').hidden`));
   await veNha(m); dung('mở sớm mà núi đang leo còn việc thì bản đồ vẫn mời việc của núi', !/Vào kiểm tra/.test(await m.js(`return document.querySelector('.viec-tiep').innerText`))); await m.js(`document.querySelector('.nui-dang').click()`); await m.js(`${the(k)}.click()`); dung('có tấm chọn cách làm', await m.doi(`document.querySelectorAll('.cach-lam button').length===2`)); await m.chup(`${k.id}-3-cach.png`); await tran(m, 'tấm chọn cách');
   // Một mạch: làm dở, tắt app, mở lại đúng câu, đúng bài
   await m.js(TRA_LOI); await m.nut('Một mạch như thi thật'); await m.doi(`!!document.querySelector('.dau-kt')`); dung('vào thi có đồng hồ đúng số phút', (await m.js(`return document.querySelector('.dong-ho').innerText`)).trim() === `${k.f.phut} phút`);

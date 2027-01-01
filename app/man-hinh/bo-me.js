@@ -53,7 +53,7 @@ async function dangHoc(c) {
   if (loai === 'on') return 'các câu ôn lại';
   if (loai === 'thi') return `Bài thi, ${(mach.find((m) => m.id === id) || { ten: '' }).ten}`;
   if (!timChang(id)) return '';
-  if (loai.startsWith('kt')) return timChang(id).chang.ten;
+  if (loai.startsWith('kt')) { const k = timChang(id); return k.chang.ten + (k.mach.mon.id === 'van' ? ', môn Văn' : ''); }
   const nd = await taiChang(id), k = nd.y.find((x) => x.id === y);
   return loai === 'y' && k ? k.ten : `${loai === 'thu-thach' ? 'Thử thách' : 'Kiểm tra nhanh'}, ${nd.ten}`;
 }

@@ -106,7 +106,7 @@
     { "id": "mn8", "lop": 9, "ten": "Such that, viết lại", "file": "lop-9/mn8.json" },
     { "id": "mn9", "lop": 9, "ten": "Đọc, nghe, viết: chọn nghề", "file": "lop-9/mn9.json" }
   ] },
-  { "id": "doi-chu-doi-cau", "ten": "Đổi chữ, đổi câu", "dich": "Đỉnh Viết lại câu lớp 9", "ki": 3, "ki2_tu": "dc5",
+  { "id": "doi-chu-doi-cau", "ten": "Đổi chữ, đổi câu", "dich": "Đỉnh Viết lại câu lớp 9", "thi": { "id": "thi-dc", "file": "thi/thi-dc.json" }, "ki": 3, "ki2_tu": "dc5",
   "chang": [
     { "id": "dc1", "lop": 9, "ten": "Danh từ", "file": "lop-9/dc1.json" },
     { "id": "dc2", "lop": 9, "ten": "Tính từ", "file": "lop-9/dc2.json" },

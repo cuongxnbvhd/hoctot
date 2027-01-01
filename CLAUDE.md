@@ -9,7 +9,7 @@ App ôn Toán, Văn, Tiếng Anh cấp 2, viết cho học sinh muốn lấy l�
 | CLAUDE.md | Luật, điều anh đã chốt, quy trình, lệnh, chỗ hay vấp | Đầu mỗi phiên |
 | [LO-TRINH.md](LO-TRINH.md) | Đã có bài nào, làm gì tiếp, việc còn treo | Trước khi chọn việc |
 | [SOAN-BAI.md](SOAN-BAI.md) | Chuẩn bài giảng, câu hỏi, cách viết file bài | Trước dòng nội dung đầu tiên |
-| [NUI-TIENG-ANH.md](NUI-TIENG-ANH.md) | Làm một núi Tiếng Anh từng bước, chỗ đã vấp. Năm núi lớp 6 đến 8 đã xong | Khi sửa bài Tiếng Anh, hoặc khi anh bảo làm Tiếng Anh 9 |
+| [NUI-TIENG-ANH.md](NUI-TIENG-ANH.md) | Làm một núi Tiếng Anh từng bước, chỗ đã vấp | Khi sửa bài Tiếng Anh, khi làm Tiếng Anh 9 |
 | [NHIEU-NUI.md](NHIEU-NUI.md) | Làm ba núi cùng lúc: việc của phiên điều hành, lời dặn phiên soạn, kết quả các đợt | Khi anh bảo làm nhiều núi cùng lúc |
 | [HUONG-DAN.md](HUONG-DAN.md) | Cho gia đình: cài iPad, đẩy bài, xem từ xa | Khi thay đổi cách dùng app |
 
@@ -36,7 +36,7 @@ Mỗi điều chỉ ghi ở một file. Sửa hay thêm điều gì thì tìm ch
 Phiên sau cứ theo, không hỏi lại, không tự đổi. Anh chốt thêm điều gì thì ghi tiếp vào đây, kèm ngày.
 
 **Cách làm**
-- Xong Toán lớp 6 đến 8 thì sang Văn, cũng ôn trọng tâm lớp 6 đến 8. Toán 9 và Văn 9 đi chi tiết hơn, chỉ làm khi anh yêu cầu (26/12/2026). Anh đã bảo làm Toán 9 (29/12/2026), Văn 9 (30/12/2026).
+- Xong Toán lớp 6 đến 8 thì sang Văn, cũng ôn trọng tâm lớp 6 đến 8. Toán 9 và Văn 9 đi chi tiết hơn, chỉ làm khi anh yêu cầu (26/12/2026). Anh đã bảo làm Toán 9 (29/12/2026), Văn 9 (30/12/2026), Tiếng Anh 9 (01/01/2027).
 - Thứ tự các mạch như bảng trong LO-TRINH.md (25/12/2026). Chèn "Chu vi, diện tích và hình khối" thành mạch 5, trước Thống kê (26/12/2026).
 - Đổi bố cục màn hình thì vẽ cho anh xem trước, anh duyệt mới sửa app (26/12/2026).
 - Xong việc thì dọn mã thừa, lưu thành một commit riêng, không làm đổi giao diện hay cách chạy (26/12/2026).
@@ -84,12 +84,19 @@ Phiên sau cứ theo, không hỏi lại, không tự đổi. Anh chốt thêm �
 - Bài còn bản quyền trong sách: làm trước 8 bài đọc chính, 17 bài đọc thêm để sau (30/12/2026).
 
 **Môn Tiếng Anh**
-- Lớp 6 đến 8 tóm tắt kiến thức cơ bản, lớp 9 đi chi tiết hơn, làm sau (28/12/2026).
+- Lớp 6 đến 8 tóm tắt kiến thức cơ bản, lớp 9 đi chi tiết hơn (28/12/2026).
 - Anh đã duyệt bản thiết kế (28/12/2026): năm núi, danh sách chặng ở LO-TRINH.md; cách giảng, dạng bài, các màn mới ở SOAN-BAI.md mục 12. Phiên sau bám vào đó mà làm.
 - Anh chỉ nhắn "Làm tiếp Núi 2 Tiếng Anh" (hay núi sau) là phiên ấy làm trọn núi theo NUI-TIENG-ANH.md, không hỏi giữa chừng (28/12/2026).
 - Các núi Tiếng Anh do Opus soạn, soạn xong giao cho Opus khác rà độc lập (28/12/2026).
 - Bài tập phải có dạng luyện được từ mới (28/12/2026).
 - Giọng cô giảng: Ngọc Huyền (28/12/2026). Giọng đọc mẫu tiếng Anh: Heart, vai nam Fenrir, đọc theo phiên âm kiểu Anh của sách (28/12/2026). Đừng tìm giọng khác: anh không muốn gắn thẻ ngân hàng hay đăng ký dịch vụ.
+
+**Môn Tiếng Anh lớp 9**
+- Anh duyệt phương án và ba màn mẫu (01/01/2027): sáu núi, 54 chặng, ba bài kiểm tra, bốn đợt, ghi ở LO-TRINH.md mục "Tiếng Anh 9"; chuẩn soạn riêng ở SOAN-BAI.md mục 15. Phiên sau bám vào đó: anh chỉ nhắn "Làm đợt 2 Tiếng Anh 9" là làm được, không hỏi giữa chừng.
+- Mục tiêu là điểm trên lớp và nền để lên lớp 10. Kì thi vào lớp 10 hè 2028 chỉ có Toán và Văn, nên chưa soạn phần luyện đề vào 10 (01/01/2027).
+- Bài kiểm tra học kì 1, học kì 2: máy chấm 9 điểm, bố mẹ chấm 1 điểm (đoạn văn). Cuối năm: 40 câu trắc nghiệm, máy chấm hết (01/01/2027).
+- Chưa biết cháu học ở tỉnh, thành nào, nên bài kiểm tra theo khuôn nhiều nơi dùng nhất. Anh cho biết thì tìm khung đề của sở mà chỉnh, không ghi tên nơi ấy vào kho.
+- Mỗi núi rà độc lập ít nhất hai vòng, người rà tự giải trước khi xem đáp án, rồi một Opus chưa đụng tới làm thử như học sinh (01/01/2027).
 
 **Màn hình**
 - Leo từ thấp lên cao (26/12/2026): trong một núi, chặng chỉ mở khi mọi chặng bên dưới đã có ít nhất 1 sao; chặng đã có sao thì luôn mở. Mỗi núi tính riêng, em chọn núi nào trước cũng được. Bố mẹ xem từ xa thấy khoá như con nhưng vẫn xem trước được bài.

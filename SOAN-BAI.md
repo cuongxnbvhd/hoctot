@@ -1,6 +1,6 @@
 # Soạn bài: chuẩn và cách viết
 
-Đọc trọn file này trước khi viết dòng nội dung đầu tiên. Môn Văn đọc thêm mục 11, môn Tiếng Anh đọc thêm mục 12, Toán lớp 9 đọc thêm mục 13, Văn lớp 9 đọc cả mục 11 và mục 14. Các mạch đã làm đều theo chuẩn này; làm mạch mới thì theo y như vậy, không tự nghĩ ra chuẩn khác.
+Đọc trọn file này trước khi viết dòng nội dung đầu tiên. Môn Văn đọc thêm mục 11, môn Tiếng Anh đọc thêm mục 12, Toán lớp 9 đọc thêm mục 13, Văn lớp 9 đọc cả mục 11 và mục 14, Tiếng Anh lớp 9 đọc cả mục 12 và mục 15. Các mạch đã làm đều theo chuẩn này; làm mạch mới thì theo y như vậy, không tự nghĩ ra chuẩn khác.
 
 Mẫu để bắt chước: `noi-dung/toan/lop-6/ps1.json` ý a (bài mở đầu, anh đã nghe và duyệt; bắt chước giọng giảng, đừng theo số nhịp, bài này hơi dài), `noi-dung/toan/lop-8/ps7.json` ý b (bài lớp 8 nối với lớp 6), `noi-dung/toan/lop-6/pt1.json` (bài mới nhất về cách soạn).
 
@@ -765,3 +765,35 @@ Mọi chuẩn ở mục 1 đến 11 vẫn giữ, khác ở mấy điểm sau. Ch
 - Nhắc truyện đã học ở núi khác thì kèm nửa câu kể lại, vì em được chọn leo núi nào trước cũng được.
 - Mục đủ dài của mọi thang có câu "Lệch một, hai chục chữ thì bỏ qua."
 - Xem độ dài các lựa chọn: ở vh2 đáp án đúng ngắn nhất 16 trên 20 câu, em nhìn dài ngắn cũng đoán ra.
+
+## 15. Riêng Tiếng Anh lớp 9
+
+Mọi chuẩn ở mục 1, 2, 3, 7, 8, 10, 12 vẫn giữ: lối giảng sáu bước, năm nấc luyện từ, bốn câu viết tay của ý "Từ và âm", tám câu của ý ngữ pháp, mỗi câu ba bản. Chia núi, chặng, chuyện mở bài: LO-TRINH.md mục "Tiếng Anh 9". Mẫu để bắt chước: `lop-9/ns1.json` (từ và ngữ pháp), `lop-9/ns3.json` (đọc, nghe, viết). Khác lớp 6 đến 8 ở mấy điểm sau.
+
+**Nhắc trước, mới sau.** Luật mới dựa vào luật nào thì có hai, ba nhịp nhắc lại luật ấy, gọi đúng **tên mẹo cũ** (danh sách ở LO-TRINH.md dưới từng núi), rồi mới vào bài. Ví dụ so sánh kép thì nhắc "ngắn mọc đuôi, dài mượn more"; if với should thì nhắc "nhóm chữ không vé". Không giảng lại cả bài cũ, không đặt tên mới cho việc cũ.
+
+**Ngữ pháp đi hai lượt.** Ý đầu hiểu và làm câu dễ. Ý sau hoặc chặng sau làm kiểu đề hay hỏi: viết lại câu, tìm lỗi, câu có bẫy. Điều sách bắt học mà đề không hỏi thì nói gọn.
+
+**Chặng "Đọc, nghe, viết"** đứng cuối mỗi bài của sách, không có thẻ từ, ba ý:
+
+1. **Ý a, đọc**: bài tự viết 150 đến 200 từ, đúng chủ đề và kiểu bài của sách (tờ giới thiệu, thư góp ý, lời kể), không chép câu nào của sách. Từ khó ghi ở `chu`. Nhịp giảng dạy một việc đọc, kèm một **họ nhà chữ**: bốn, năm chữ cùng gốc, mỗi chữ một chỗ đứng (preserve, preserved, preservation). Câu hỏi: đủ kiểu đề của bài ấy trong sách, một câu đổi dạng chữ.
+2. **Ý b, nghe và nói với nhau**: hai kiểu nghe của sách (điền một từ, đúng sai, chọn đáp án) và mẫu câu Everyday English của bài. Bài nghe 40 đến 70 từ, không câu nào trả lời được mà chưa nghe.
+3. **Ý c, viết vở** 80 đến 120 từ, bố mẹ chấm 1 điểm: xem dưới.
+
+Đề của chặng này viết bằng tiếng Anh như đề thật, kèm nghĩa trong ngoặc. Các chặng khác đề bằng tiếng Việt như núi 1 đến 4.
+
+**Viết vở, thang 1 điểm**, bốn ô mỗi ô 0,25, đúng khuôn đề học kì: Đủ ý; Câu đúng (có động từ, đúng thì); Từ và chính tả; Mở, kết, chữ nối. Khai như Văn 9 (mục 14): `dem` là [80, 125, 100], một `phan`, mỗi đề có `cham` (dòng "Riêng đề này"), `yeu` (bài chưa đủ điểm, kèm vì sao), `phe` một bài mẫu. Thêm `dich` ở trong `phe`: bản dịch cả bài mẫu, chỉ hiện cho bố mẹ lúc chấm. Ít nhất hai đề một ý, vì em được đọc bài mẫu của đề kia. Lời mỗi ô viết cho người **không biết tiếng Anh** cũng chấm được: nhìn chữ nào, đếm cái gì.
+
+**Từ có gạch nối** (well-balanced, eco-tour): thẻ từ ghi đúng như sách, em gõ dấu cách thay cho gạch nối, máy coi là một. Trong `dap` tự soạn cũng ghi dấu cách.
+
+**Áo thứ ba và bảng động từ**, dùng chung cho Núi 2 (have, has) và Núi 4 (câu bị động). Hai núi soạn cùng lúc nên mỗi núi tự dạy, cùng tên mẹo, cùng cách chia nhóm:
+
+- Tên mẹo: động từ có ba cái áo. Áo thường (go), **áo cũ** (went, đã học ở tg5), **áo thứ ba** (gone). Áo thứ ba không tự ra đường một mình, phải có người dắt: have, has dắt đi (Núi 2), hoặc am, is, are, was, were dắt đi (Núi 4).
+- Áo may sẵn: áo cũ và áo thứ ba đều là ed (played, watched, cleaned, visited, collected, recycled).
+- Hai áo giống nhau: buy bought bought; bring brought brought; teach taught taught; think thought thought; catch caught caught; make made made; have had had; meet met met; find found found; tell told told; sell sold sold; build built built; lose lost lost; leave left left; send sent sent; keep kept kept; hear heard heard.
+- Áo thứ ba đuôi n: see saw seen; eat ate eaten; give gave given; take took taken; write wrote written; speak spoke spoken; break broke broken; know knew known; grow grew grown; fly flew flown; ride rode ridden; drive drove driven; wear wore worn; forget forgot forgotten; go went gone; do did done; be was been.
+- Vần i, a, u: sing sang sung; swim swam swum; drink drank drunk; begin began begun.
+- Quay về áo thường: come came come; become became become; run ran run.
+- Không đổi áo: put put put; cut cut cut; read read read (viết một kiểu, hai áo sau đọc như red).
+
+Đừng bắt thuộc cả bảng trong một ý: mỗi ý lấy tám tới mười chữ hay gặp nhất, chia theo nhóm.

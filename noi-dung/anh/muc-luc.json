@@ -80,4 +80,17 @@
     { "id": "xn8", "lop": 9, "ten": "To hay ing, hai cái hộp", "file": "lop-9/xn8.json" },
     { "id": "xn9", "lop": 9, "ten": "To hay ing, trộn lại", "file": "lop-9/xn9.json" },
     { "id": "xn10", "lop": 9, "ten": "Đọc, nghe, viết: nếp nhà", "file": "lop-9/xn10.json" }
+  ] },
+  { "id": "di-khap-noi", "ten": "Đi khắp nơi", "dich": "Đỉnh Mệnh đề quan hệ lớp 9", "thi": { "id": "thi-dk", "file": "thi/thi-dk.json" }, "ki": 2,
+  "chang": [
+    { "id": "dk1", "lop": 9, "ten": "Người ta hỏi có hay không", "file": "lop-9/dk1.json" },
+    { "id": "dk2", "lop": 9, "ten": "Kể lại câu hỏi, lượt hai", "file": "lop-9/dk2.json" },
+    { "id": "dk3", "lop": 9, "ten": "Đọc, nghe, viết: kì quan", "file": "lop-9/dk3.json" },
+    { "id": "dk4", "lop": 9, "ten": "Who, which", "file": "lop-9/dk4.json" },
+    { "id": "dk5", "lop": 9, "ten": "Whose và where", "file": "lop-9/dk5.json" },
+    { "id": "dk6", "lop": 9, "ten": "Đọc, nghe, viết: du lịch", "file": "lop-9/dk6.json" },
+    { "id": "dk7", "lop": 9, "ten": "Khi nào bỏ được", "file": "lop-9/dk7.json" },
+    { "id": "dk8", "lop": 9, "ten": "Mỗi nơi một kiểu nói", "file": "lop-9/dk8.json" },
+    { "id": "dk9", "lop": 9, "ten": "Hai dấu phẩy", "file": "lop-9/dk9.json" },
+    { "id": "dk10", "lop": 9, "ten": "Đọc, nghe, viết: tiếng Anh khắp nơi", "file": "lop-9/dk10.json" }
   ] } ] }

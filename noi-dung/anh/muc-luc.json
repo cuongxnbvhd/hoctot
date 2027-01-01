@@ -111,5 +111,6 @@
     { "id": "td1", "lop": 9, "ten": "Âm và trọng âm", "file": "lop-9/td1.json" },
     { "id": "td2", "lop": 9, "ten": "Nghe chọn, đúng sai", "file": "lop-9/td2.json" },
     { "id": "td3", "lop": 9, "ten": "Nghe điền", "file": "lop-9/td3.json" },
-    { "id": "td4", "lop": 9, "ten": "Điền đoạn văn", "file": "lop-9/td4.json" }
+    { "id": "td4", "lop": 9, "ten": "Điền đoạn văn", "file": "lop-9/td4.json" },
+    { "id": "td5", "lop": 9, "ten": "Đọc hiểu bài dài", "file": "lop-9/td5.json" }
   ] } ] }

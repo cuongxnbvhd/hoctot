@@ -1,6 +1,6 @@
 # Làm nhiều núi cùng lúc
 
-Cho phiên điều hành và ba phiên soạn. Đợt nào làm núi nào: LO-TRINH.md mục "Toán 9", phần "Ba núi cùng lúc", và mục "Văn 9", phần "Thứ tự làm". Viết từ các đợt Toán; làm môn Văn thì đọc thêm phần "Môn Văn thì đổi" ở cuối mục 3. Rút từ đợt 1 (núi 2, 3, 7, ngày 29/12/2026), đợt 2 (núi 4, 5, 6, đêm 29 sang 30/12/2026) đợt 3 (núi 8, 9, kiểm tra học kì 1, ngày 30/12/2026) và đợt 4 (kiểm tra học kì 2, cuối năm, chiều tối 30/12/2026, một phiên làm cả hai), rồi đợt 2 môn Văn 9 (núi 2, 3, 4, sáng 31/12/2026).
+Cho phiên điều hành và ba phiên soạn. Đợt nào làm núi nào: LO-TRINH.md mục "Toán 9", phần "Ba núi cùng lúc", và mục "Văn 9", phần "Thứ tự làm". Viết từ các đợt Toán; làm môn Văn, môn Tiếng Anh thì đọc thêm phần "Môn Văn thì đổi", "Môn Tiếng Anh thì đổi" ở cuối mục 3. Rút từ đợt 1 (núi 2, 3, 7, ngày 29/12/2026), đợt 2 (núi 4, 5, 6, đêm 29 sang 30/12/2026) đợt 3 (núi 8, 9, kiểm tra học kì 1, ngày 30/12/2026) và đợt 4 (kiểm tra học kì 2, cuối năm, chiều tối 30/12/2026, một phiên làm cả hai), rồi đợt 2 môn Văn 9 (núi 2, 3, 4, sáng 31/12/2026).
 
 ## 1. Các đợt thực tế ra sao
 
@@ -87,6 +87,20 @@ Gộp xong, một người chưa đụng núi nào làm thử như học sinh: c
 
 Bộ thử báo hỏng oan nhiều lần cùng một câu "Invalid URL": `dk.mjs` đọc cổng của Chrome lúc file mới ghi nửa chừng. Đã sửa. Chia các bộ thử ra nhiều việc `le` rồi thả vào hàng đợi một lượt thì trọn phần khung xong trong 9 phút, thay vì 17 phút.
 
+**Đợt 2 môn Tiếng Anh 9** (01/01/2027), ba núi cùng lúc:
+
+| Núi | Giờ làm | Rà | Tìm ra |
+|---|---|---|---|
+| 2, mười chặng | 17:52 đến 23:26 (soạn xong 19:09, rà xong 19:36, đủ tiếng 23:21) | hai vòng, câu nào cũng đủ ba bản, ba chặng thêm vòng ba; hai người học thử; chấm thử hai lượt, 18 bài trùng 71/72 ô | 385 chỗ, chừng 70 câu có hai đáp án hay thiếu cách viết, 11 chỗ giảng sai hay nói quá |
+| 3, mười chặng | 17:52 đến 23:31 (soạn xong 19:39, rà xong 20:11, đủ tiếng 23:20) | hai vòng, 648 bản câu, vòng ba cho câu đổi; một lượt học thử; chấm thử 18 bài, khớp hết | 438 chỗ, 13 đáp án hay lời sai hẳn, 66 chỗ có thể hai đáp án; học thử ra thêm năm chỗ giảng thiếu |
+| 4, chín chặng | 17:52 đến 23:27 (soạn xong 19:07, rà xong 19:50, đủ tiếng 22:01, câu sửa sau đó 23:20) | hai vòng, 599 bản câu, vòng ba, vòng bốn cho câu đổi; một lượt học thử; chấm thử hai lượt, lượt sau khớp 18/18 | chừng 290 chỗ, người rà không giải ra khác đáp án câu nào, chừng 70 câu có hai đáp án hay thiếu cách xếp |
+
+Soạn và rà xong trước 20:15, còn lại ba tiếng phần lớn là đợi một máy đọc: nó đọc được từ 8 tới 16 câu một phút, cả đợt hơn 2700 câu.
+
+Trong lúc đợi tiếng, phiên điều hành gộp nháp, in đề cho một người chưa đụng núi nào làm thử: ba đề thi và sáu chặng, 192/192 khớp đáp án, mà vẫn ra 20 chỗ các vòng rà bỏ qua: khung điền chữ chỉ có một chữ viết hoa nên lộ chỗ đầu câu, câu đổi dạng chữ không ghi số từ, chữ thừa đặt vào vẫn đúng. Thấy một chỗ thì quét cả ba núi tìm chỗ cùng kiểu: hai kiểu ấy còn ở 38 bản câu nữa. Làm trước khi đủ tiếng thì sửa xong máy đọc luôn một lượt, không phải gộp lại.
+
+Cuối đợt, mười một lệnh `kiem-tra.js` chạy cùng lúc ngoài hàng đợi làm máy cạn RAM, bộ thử báo "không tới nhịp" oan. Lệnh ấy cũng nặng (mỗi cái chừng 350 MB): ghi nhiều mã chặng vào một lệnh, đừng mở mỗi chặng một lệnh.
+
 ## 2. Việc của phiên điều hành
 
 **Trước khi mở.** `git status` sạch, đợt trước đã nằm trong `main`. Tra giờ, tra hạn mức. Ghi sổ điều hành ra thư mục nháp ngay từ đầu (nhánh, mã phiên, mã commit gốc, giờ), vì phiên dài sẽ bị tóm tắt giữa chừng.
@@ -156,6 +170,17 @@ Công cụ tự để ảnh của mỗi worktree ra thư mục riêng và ghi gi
 - **Chấm thử thang điểm**: mỗi đề viết đưa cho hai người rà chưa thấy thang tự đặt điểm nào, chấm riêng ba bài không ghi tên: bài mẫu, bài chưa đủ điểm (`yeu`), một bài viết gọn mà đúng. Hai người lệch nhau hay lệch với `yeu` ở ô nào thì lời của ô ấy còn hở, sửa rồi chấm lại.
 - **Thử phần viết vở**: `viet.mjs van9`, `viet.mjs dai`, `viet.mjs tran`. Đáp án dài ngắn thì đếm bằng máy: đáp án đúng dài nhất ở quá một phần ba số câu `chon` là phải sửa.
 - **Đừng để lộ nơi thi**: tên nơi ra đề trong bản khảo sát không ghi vào bài, vào lời commit hay báo cáo nằm trong kho.
+
+### Môn Tiếng Anh thì đổi
+
+- **Đọc** NUI-TIENG-ANH.md, SOAN-BAI.md mục 12 và 15, LO-TRINH.md mục "Tiếng Anh 9", và đúng phần bài của núi mình trong bản khảo sát ngoài kho, thay cho phần Toán 9. Bài mẫu: `ns1` (từ, ngữ pháp), `ns3` (đọc, nghe, viết).
+- **Bốn file ba núi cùng sửa**: `muc-luc.json`, sổ tiếng `anh.json`, sổ từ `cong-cu/tu-anh.json`, từ chờ soạn `tu-nui-anh.txt`. Mỗi phiên chỉ thêm dòng của mình, không dời, không gỡ dòng cũ. Trong sổ từ, phiên âm riêng của chặng để ở ngăn `bai`, tên người để ở ngăn `ten`. Mẹo dùng chung (áo thứ ba) thì chốt tên mẹo, cách chia nhóm trong SOAN-BAI.md trước khi mở phiên.
+- **So phiên âm của ba núi trước khi tạo tiếng**: một chữ hai núi ghi khác nhau là tiếng đã đọc phải đọc lại. Đợt 2 lệch hai chữ trên 1454: history, camera.
+- **Cả máy chỉ có một máy đọc, và đó là chỗ tắc.** Hai chặng mất chừng 15 phút lúc máy rảnh, gấp đôi khi bộ thử trình duyệt đang chạy. Rà cuốn chiếu, xếp hàng tạo tiếng từng hai, ba chặng; đo màn và xem ảnh làm trước khi có tiếng; `chay.mjs` cả núi để lúc máy đọc đã nghỉ.
+- **Từ cho câu âm và câu có loa thì cho máy đọc thử ngay lúc soạn**, 20 tới 25 từ một lô. Chữ nghe rõ trong câu vẫn có thể nhầm khi đứng một mình.
+- **Câu nào đổi sau vòng rà cuối thì phải có người khác giải lại**, kể cả đổi vì máy nghe không rõ. Phiên điều hành tự tìm: in đề giấu đáp án của bản cuối (`ban-doc.mjs --giau`) ra một thư mục, rồi `node cong-cu/nhieu-nui/chua-giai.mjs <thư mục ấy> <các thư mục đề người rà đã giải>`, câu nào in ra thì giao người mới. Đợt 2 còn 39 trên 1899 bản như thế mà báo cáo không nhắc.
+- **Chấm thử thang 1 điểm** như môn Văn: hai người, chín bài mỗi lượt (ba đề, mỗi đề bài mẫu, bài yếu, bài gọn mà đúng). Thang ghi số đếm được, đừng ghi "hầu hết", "khá".
+- **Gộp**: sau `git merge --no-commit` thì `node cong-cu/nhieu-nui/gop-anh.mjs <mã commit gốc>` gộp mục lục và sổ từ, dòng "CHẠM NHAU" là chữ hai bên ghi khác nhau, phải tra lại. Sổ tiếng có thêm mục `mau` (giọng đọc mẫu), `hop-tieng.py` gộp cả hai mục, mục nào cũng phải thiếu file 0. Hai núi có cùng một câu mẫu thì file tiếng trùng tên, lấy bản nào cũng được. Gộp thử ở một worktree không kèm file tiếng (`git sparse-checkout set --no-cone '/*' '!*.mp3'`) mất nửa phút, làm được từ lúc còn đợi máy đọc, để biết trước chỗ vướng và in đề cho người làm thử.
 
 ## 4. Làm thêm bài kiểm tra hay đề luyện
 

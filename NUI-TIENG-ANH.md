@@ -1,6 +1,6 @@
 # Làm một núi Tiếng Anh
 
-Cả năm núi lớp 6 đến 8 đã xong (29/12/2026), lớp 9 xong Núi 1 (ns1 đến ns9, `thi-ns`, 01/01/2027). Sổ này dùng cho hai việc: **sửa bài đã có** (bước 2, bước 4, bước 5 và mục 4) và **làm tiếp lớp 9**. Anh đã duyệt danh sách chặng của cả sáu núi lớp 9 (LO-TRINH.md mục "Tiếng Anh 9"), nên cứ làm trọn núi theo sổ này, xong mới báo anh và hỏi một điều duy nhất: có đẩy lên mạng không. Chuẩn soạn riêng của lớp 9 ở SOAN-BAI.md mục 15. **Lớp 9 rà hai vòng rồi làm thử**, cách làm ở bước 3.
+Cả năm núi lớp 6 đến 8 đã xong (29/12/2026), lớp 9 xong bốn núi: Núi 1 (ns1 đến ns9), Núi 2 (xn1 đến xn10), Núi 3 (dk1 đến dk10), Núi 4 (mn1 đến mn9), mỗi núi một bài thi (01/01/2027). Sổ này dùng cho hai việc: **sửa bài đã có** (bước 2, bước 4, bước 5 và mục 4) và **làm tiếp lớp 9**. Anh đã duyệt danh sách chặng của cả sáu núi lớp 9 (LO-TRINH.md mục "Tiếng Anh 9"), nên cứ làm trọn núi theo sổ này, xong mới báo anh và hỏi một điều duy nhất: có đẩy lên mạng không. Chuẩn soạn riêng của lớp 9 ở SOAN-BAI.md mục 15. **Lớp 9 rà hai vòng rồi làm thử**, cách làm ở bước 3.
 
 Anh đã chốt: **Opus soạn, Opus khác rà**. Nếu phiên này không chạy bằng Opus thì báo anh một câu để anh đổi, trước khi soạn.
 
@@ -148,6 +148,27 @@ Máy không bắt được những lỗi này, chỉ có đọc lại mới th�
 - Câu hỏi chép y câu trên bảng, hoặc trùng câu của chặng khác trong núi. Đổi người, đổi việc.
 - Tên người mới thì thêm vào ngăn `ten` của `tu-anh.json`, không phải `khac`. Từ mới trên thẻ của núi lớp dưới vẫn tính là từ lạ: ghi lại nghĩa.
 - Đổi nhiều chỗ một lúc thì sửa ở bản viết gọn rồi ghi lại JSON. Sửa thẳng JSON là lần sau ghi đè mất.
+
+**Thêm từ Núi 2, 3, 4 lớp 9**
+
+- **Ba bản của một câu, và các câu cùng lượt, đừng chung một đáp án.** App lấy bản một của mọi câu cho lượt một. Cả lượt toàn who, hay toàn whose, thì từng câu đúng mà em vẫn đoán được. Hai vòng rà đọc theo câu không thấy, phải đọc theo lượt.
+- Kể lại câu hỏi: dạy "you thành I" bằng chuyện của chính em là chưa đủ, phải có một mẫu hai người khác nói với nhau, và cả chiều ngược lại.
+- whose: "nhìn chữ ngay sau" chưa đủ, vì sau where, which cũng có thể là người nhà (where my uncle works). Dạy thêm: chữ ấy có phải **của** người đứng trước không.
+- that đúng ở hầu hết chỗ who, which không có phẩy: đề phải chặn, hoặc đáp án nhận cả hai. Câu nối hai câu thì thử lấy câu sau làm câu chính, đề nói rõ câu đầu giữ nguyên.
+- suggest, recommend, advise: "recommend someone to do" có trong từ điển, đừng lấy làm đáp án nhiễu. Viết lại với such thì nhận cả "so big a cake". Câu vì, tuy thì cho sẵn Since, Although ở đầu câu xếp chữ.
+- so ... that ở câu tìm lỗi: "very tired, so" cũng đúng, để chữ sai ở chỗ chỉ sửa được một cách.
+- **Giọng mẫu không lên giọng ở câu kể có dấu hỏi.** Dạy bằng mũi tên ↗️ ↘️ trên bảng, đừng hỏi "em nghe thấy lên hay xuống".
+- read ở quá khứ viết như hiện tại, máy đọc theo hiện tại: đừng cho vào câu có tiếng. Thẻ từ và câu mẫu không có chữ số (3D printer đổi thành printer).
+- Máy hay nghe nhầm khi đọc rời: half, should, would, one, away, help, letter, people, us, up. Chữ l câm thì dùng walk, talk, could, chalk, calm.
+- Nút trả lời giữa bài (`chon`) không được có ngoặc vuông, app hiện nguyên cả ngoặc; máy soát nay báo lỗi.
+- `dap` chỉ ghi bản viết đủ: máy tự hiểu I've, she'd, it's been. Ghi cả hai thì máy soát báo trùng.
+- Nhãn dàn ý của bài viết: chữ đầu từ 5 chữ cái trở xuống, dài hơn thì chạm vạch hồng của trang vở trên điện thoại; bộ thử tràn chữ không thấy, chỉ ảnh mới thấy.
+- Dặn độ dài bài viết bằng số câu, số dòng vở: mười câu ngắn của em yếu mới được chừng 75 chữ. Thang chấm phủ kín từ Đạt tới Chưa, kể cả khoảng 70 đến 79 chữ, quên viết hoa, thiếu tên.
+- **Câu kể lại lời hứa có rất nhiều cách viết đúng**: to, not to, never to, to never, he won't, he'd never, he'll never, that he'd, me he'd. Liệt kê đủ ngay lúc soạn, hay ghi sẵn một phần câu cho hẹp lại.
+- Câu đổi dạng chữ phải ghi "điền **một từ**", không thì "a permit", "is dependent" cũng đúng. Khung điền chữ có chữ viết hoa thì phải có hai chữ viết hoa trở lên.
+- **Bài mẫu phần viết: đọc nhãn cạnh từng ô** ở màn bố mẹ chấm. Máy chỉ đếm đủ số ô; ở dk10 ô "Vì sao" lại đứng cạnh câu Firstly, qua hết các vòng rà mới thấy trên ảnh.
+- **Bảng hai cột, khung viết vở phải xem ở cỡ điện thoại** bằng mắt: bộ thử đo phần giảng báo đạt mà chữ vẫn đè qua vạch.
+- Mẹo có hình ảnh (một đầu một mũ, chìa vạn năng) mà dùng ở lời chữa thì nói thêm nghĩa thẳng, vì em có thể gặp câu ôn lẻ.
 
 **Câu có hai đáp án đúng**
 

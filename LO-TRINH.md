@@ -13,7 +13,7 @@ Cập nhật 01/01/2027. Thứ tự các mạch đã được chủ dự án đ�
 | Toán 9 | Chín núi theo chương sách, ba bài kiểm tra (học kì 1, học kì 2, cuối năm), rồi luyện đề | Anh duyệt phương án 29/12/2026. **Núi 1 xong**, đã đẩy lên 29/12/2026. **Núi 2, 3 và 7 xong**, đã đẩy lên 29/12/2026. **Núi 4, 5 và 6 xong**, đã đẩy lên 30/12/2026. **Núi 8, 9 và Kiểm tra học kì 1 xong**, đã đẩy lên 30/12/2026. **Kiểm tra học kì 2 và cuối năm xong**, đã đẩy lên 30/12/2026. Sau đó là luyện đề |
 | Văn | Trọng tâm lớp 6 đến 8, bốn núi (giọng Đoan Trang, xưng cô) | **Núi 1 xong**, đã đẩy lên 27/12/2026. **Núi 2 xong**, đã đẩy lên 27/12/2026. **Núi 3 xong**, đã đẩy lên 27/12/2026. **Núi riêng Đọc cùng sách** mới có 3 chặng, đã đẩy lên 27/12/2026. **Núi 4 xong**, đã đẩy lên 27/12/2026 |
 | Tiếng Anh | Trọng tâm lớp 6 đến 8, năm núi | **Núi 1 xong**, đã đẩy lên 28/12/2026. **Núi 2 xong**, đã đẩy lên 28/12/2026. **Núi 3 xong**, đã đẩy lên 29/12/2026. **Núi 4 xong**, đã đẩy lên 29/12/2026. **Núi 5 xong**, đã đẩy lên 29/12/2026. Vậy là đủ năm núi lớp 6 đến 8 |
-| Tiếng Anh 9 | Sáu núi, 54 chặng, ba bài kiểm tra (học kì 1, học kì 2, cuối năm) | Anh duyệt phương án 01/01/2027. **Núi 1 xong** 01/01/2027, đã đẩy lên |
+| Tiếng Anh 9 | Sáu núi, 54 chặng, ba bài kiểm tra (học kì 1, học kì 2, cuối năm) | Anh duyệt phương án 01/01/2027. Núi 1 xong 01/01/2027, đã đẩy lên. **Núi 2, 3, 4 xong** 01/01/2027, chưa đẩy lên. Tiếp theo là đợt 3 |
 | Văn 9 | Bảy núi, ba bài kiểm tra, núi riêng Đọc cùng sách lớp 9, rồi luyện đề | Anh duyệt phương án 30/12/2026. Núi 1 xong, đã đẩy 31/12/2026. Núi 2, 3 và 4 xong, đã đẩy 31/12/2026. Núi 5, 6 và 7 xong, đã đẩy 01/01/2027. Ba bài kiểm tra xong, đã đẩy 01/01/2027 |
 
 ## Đã xong
@@ -964,10 +964,10 @@ Bài kiểm tra và núi sau không ra lại những bài này.
 | Núi, mã | Leo xong thì em làm được gì | Lấy điểm ở đâu | Chặng | Tình trạng |
 |---|---|---|---|---|
 | 1. Nơi em sống, ns1 đến ns9, Bài 1 đến 3 | Hỏi đường, hỏi cách làm; nói "càng, càng"; khuyên bằng câu if; viết 100 từ | Học kì 1: cụm động từ, từ hỏi với to V, if, so sánh kép | 9 | **Xong**, đã đẩy lên |
-| 2. Xưa và nay, xn1 đến xn10, Bài 4 đến 6 | Kể chuyện xưa, ước, nói điều đã từng làm, chọn to V hay V-ing | Học kì 1: wish, hiện tại hoàn thành, quá khứ tiếp diễn. Nhiều điểm nhất học kì 1 | 10 | Chưa |
+| 2. Xưa và nay, xn1 đến xn10, Bài 4 đến 6 | Kể chuyện xưa, ước, nói điều đã từng làm, chọn to V hay V-ing | Học kì 1: wish, hiện tại hoàn thành, quá khứ tiếp diễn. Nhiều điểm nhất học kì 1 | 10 | **Xong** 01/01/2027, chưa đẩy lên |
 | **Kiểm tra học kì 1**, `kt-anh-hk1` | Núi 1, 2 | | | Chưa |
-| 3. Đi khắp nơi, dk1 đến dk10, Bài 7 đến 9 và mệnh đề quan hệ của Bài 10 | Kể lại câu người ta hỏi; nối hai câu bằng who, which, whose | Học kì 2: mệnh đề quan hệ, tường thuật. Nhiều điểm nhất học kì 2 | 10 | Chưa |
-| 4. Mai này, mn1 đến mn9, Bài 10 đến 12 | Nói câu bị động; đề nghị, khuyên; nói nguyên nhân, kết quả | Học kì 2: suggest và advise, although, so that, viết lại câu | 9 | Chưa |
+| 3. Đi khắp nơi, dk1 đến dk10, Bài 7 đến 9 và mệnh đề quan hệ của Bài 10 | Kể lại câu người ta hỏi; nối hai câu bằng who, which, whose | Học kì 2: mệnh đề quan hệ, tường thuật. Nhiều điểm nhất học kì 2 | 10 | **Xong** 01/01/2027, chưa đẩy lên |
+| 4. Mai này, mn1 đến mn9, Bài 10 đến 12 | Nói câu bị động; đề nghị, khuyên; nói nguyên nhân, kết quả | Học kì 2: suggest và advise, although, so that, viết lại câu | 9 | **Xong** 01/01/2027, chưa đẩy lên |
 | **Kiểm tra học kì 2**, `kt-anh-hk2` | Núi 3, 4, vài câu học kì 1 | | | Chưa |
 | 5. Đổi chữ, đổi câu, dc1 đến dc8 | Đổi dạng chữ trong ngoặc, viết lại câu, tìm lỗi | Phần viết, 2 đến 3 điểm cả hai học kì | 8 | Chưa |
 | 6. Làm trọn đề, td1 đến td8 | Làm đủ mọi dạng nghe, đọc, viết trong 60 phút | Nghe 2 điểm, đọc 2 đến 3, đoạn văn 1 | 8 | Chưa |
@@ -1003,7 +1003,7 @@ Cộng lại 54 chặng, 144 ý, 240 từ mới, sáu bài thi cuối núi. Chia
 | Đợt | Làm | Chú ý | Tình trạng |
 |---|---|---|---|
 | 1 | Núi 1, một phiên | Làm mẫu cho các núi sau | **Xong** 01/01/2027, đã đẩy lên |
-| 2 | Núi 2, 3, 4 cùng lúc, theo NHIEU-NUI.md | Không núi nào cần bài của núi kia. Câu bị động ở Núi 4 tự dạy bảng động từ, chưa dùng has been. Tên mẹo "áo thứ ba" và bảng động từ dùng chung ở SOAN-BAI.md mục 15. Cả máy chỉ có một máy đọc: soạn xong hai, ba chặng thì xếp hàng tạo tiếng ngay | Chưa |
+| 2 | Núi 2, 3, 4 cùng lúc, theo NHIEU-NUI.md | Không núi nào cần bài của núi kia. Câu bị động ở Núi 4 tự dạy bảng động từ, chưa dùng has been. Tên mẹo "áo thứ ba" và bảng động từ dùng chung ở SOAN-BAI.md mục 15. Cả máy chỉ có một máy đọc: soạn xong hai, ba chặng thì xếp hàng tạo tiếng ngay | **Xong** 01/01/2027, chưa đẩy lên |
 | 3 | Việc app ở trên, rồi Núi 5, Núi 6, kiểm tra học kì 1 | Núi 5 cần đủ bốn núi; bài học kì 1 chỉ cần Núi 1, 2 | Chưa |
 | 4 | Kiểm tra học kì 2, cuối năm, một phiên | Cần đủ sáu núi | Chưa |
 
@@ -1033,7 +1033,7 @@ Lời chào đầu bài của núi này đã dùng nhiều tiếng động và c
 
 ### Núi 2. Xưa và nay (mã `xua-va-nay`)
 
-29 ý, 60 từ mới. Trong `muc-luc.json`: `dich` là "Đỉnh Hiện tại hoàn thành lớp 9", `ki` là 1. Chưa soạn.
+29 ý, 60 từ mới. Trong `muc-luc.json`: `dich` là "Đỉnh Hiện tại hoàn thành lớp 9", `ki` là 1. 376 nhịp giảng, 208 câu hỏi (mỗi câu ba bản), 3 bài đọc (One dish for forty years; Two letters from summer camp; Ten books, a card and a tablet), 3 phần viết vở với 6 đề, 53 phút lời cô và 21 phút câu mẫu. Hai vòng rà độc lập (ba chặng thêm vòng ba), hai người học thử như học sinh 416 lượt câu, chấm thử thang 18 bài khớp 71/72 ô.
 
 | Chặng | Bài trong sách (chủ đề, âm) | Các ý (và chuyện mở bài) |
 |---|---|---|
@@ -1045,12 +1045,22 @@ Lời chào đầu bài của núi này đã dùng nhiều tiếng động và c
 | xn6 Đã xong hay vẫn còn | Lớp 9 Unit 5, Our Experiences | Hiện tại hoàn thành hay quá khứ đơn: có ngày giờ cụ thể thì áo cũ (ảnh có ghi ngày và ảnh không ghi ngày). Viết lại: The last time, started … ago, the first time (quyển lịch bỏ quên từ tháng Ba) |
 | xn7 Đọc, nghe, viết: trải nghiệm | Lớp 9 Unit 5, Our Experiences | Đọc hai lời kể trại hè, họ nhà chữ (lá thư nhà viết ở trại hè). Nghe; xin lỗi và đáp lại (nhắn nhầm vào nhóm lớp). Viết một lần đáng nhớ (đêm ngủ lều đầu tiên, trời mưa) |
 | xn8 To hay ing, hai cái hộp | Lớp 9 Unit 6, Vietnamese Lifestyle: Then and Now, /fl/ và /fr/ | Từ và âm /fl/, /fr/ (bữa cơm bốn đời mười một cái bát). Want, promise, decide, agree, learn, plan + to V (đơn xin vào đội kịch). Enjoy, finish, mind, avoid, suggest + V-ing (bảng phân công trực nhật, việc nào cũng có người né) |
-| xn9 To hay ing, trộn lại | Lớp 9 Unit 6, Vietnamese Lifestyle: Then and Now, /fl/ và /fr/, lượt hai | Từ và âm (quần ống loe của bố lại thành mốt). Chọn nhanh, đúng dạng trong đoạn văn, tìm lỗi (hộp kim chỉ để lẫn ốc vít). Hứa: I promise to, I'll; viết lại lời hứa (tờ giấy hứa có chữ "nếu rảnh") |
+| xn9 To hay ing, trộn lại | Lớp 9 Unit 6, Vietnamese Lifestyle: Then and Now, /fl/ và /fr/, lượt hai | Từ và âm (quần ống loe của bố lại thành mốt). Chọn nhanh, đúng dạng trong đoạn văn, tìm lỗi (hộp bánh quy của bà, mở ra toàn kim chỉ). Hứa: I promise to, I'll; viết lại lời hứa (tờ giấy hứa có chữ "nếu rảnh") |
 | xn10 Đọc, nghe, viết: nếp nhà | Lớp 9 Unit 6, Vietnamese Lifestyle: Then and Now | Đọc cách học xưa và nay, họ nhà chữ (tủ sách cũ của bố có phiếu mượn). Nghe; hứa và đáp lại (hứa tưới cây hộ). Email 100 từ (email đầu tiên gửi đi không có tiêu đề) |
+
+Bài thi `thi-xn`: 20 câu, đủ mười chặng, 10 câu tổng hợp soạn riêng. Có tiếng nghe.
+
+Viết vở: xn3 ý c (chuyện đi học ngày xưa), xn7 ý c (một lần đáng nhớ), xn10 ý c (email kể nếp nhà đổi thay). Thang 1 điểm, bốn ô.
+
+Mẹo có tên của núi này, núi sau dùng lại: **bấm dừng cuốn phim** (quá khứ tiếp diễn), sợi dây và cái kéo (while, when); **câu ước là cái gương**, lật ngược sự thật rồi lùi một bước; cột mốc xưa, nay; **quyển hộ chiếu và dấu mộc** (hiện tại hoàn thành), have, has dắt áo thứ ba; been to là đi rồi về, gone to là chưa về; just 🔥, already ✅, yet ⏳; **for là thước dây, since là cái cọc**; **ảnh ghi ngày và ảnh không ghi ngày** (quá khứ đơn hay hiện tại hoàn thành); ful là đầy, less là không có; **hai cái hộp** to ➡️ và ing 🐒, lùi lại tìm động từ gần nhất; hai khung hứa I'll và promise to, đừng chồng khung; năm cột mốc của một chuyện đáng nhớ; email là thư năm ngón tay thêm tiêu đề.
+
+Họ nhà chữ: tradition, culture, contribute, protect (xn3); help, forget (xn7); depend, independent, free, private, memory (xn10). `generate` mới có generation ở thẻ từ xn2, chưa dạy thành họ: Núi 5 gom vào.
+
+Lời chào đầu bài của núi này là một câu kể mở cảnh ("Bà vừa lục hòm", "Tin nhắn bay đi rồi", "Trên nóc tủ nhà bà có một hộp bánh quy"): núi sau tìm kiểu khác.
 
 ### Núi 3. Đi khắp nơi (mã `di-khap-noi`)
 
-29 ý, 60 từ mới. Trong `muc-luc.json`: `dich` là "Đỉnh Mệnh đề quan hệ lớp 9", `ki` là 2. Chưa soạn.
+29 ý, 60 từ mới. Trong `muc-luc.json`: `dich` là "Đỉnh Mệnh đề quan hệ lớp 9", `ki` là 2. 369 nhịp giảng, 208 câu hỏi (mỗi câu ba bản), 3 bài đọc (The Silver Mountains are waiting for you!; Follow the flag or follow the map?; Our Friday visitors), 3 phần viết vở với 6 đề, 57 phút lời cô và 20 phút câu mẫu. Ba vòng rà độc lập, một người học thử đúng ngay 196/208 câu và chỉ ra năm chỗ cô giảng thiếu, đã thêm; chấm thử thang 18 bài khớp 72/72 ô.
 
 | Chặng | Bài trong sách (chủ đề, âm) | Các ý (và chuyện mở bài) |
 |---|---|---|
@@ -1065,9 +1075,19 @@ Lời chào đầu bài của núi này đã dùng nhiều tiếng động và c
 | dk9 Hai dấu phẩy | Lớp 9 Unit 10, Planet Earth | Mệnh đề chỉ để kể thêm, bỏ đi câu vẫn đủ (dòng chữ dưới ảnh cưới của ông bà). Có phẩy hay không phẩy, không dùng that, nối câu kiểu đề học kì 2 ("em trai tôi ở Huế": một hay mấy em trai) |
 | dk10 Đọc, nghe, viết: tiếng Anh khắp nơi | Lớp 9 Unit 9, World Englishes | Đọc về tiếng Anh ở các nước, họ nhà chữ (ba người nói tiếng Anh, ba giọng). Nghe cách học từ; chúc may mắn (chúc sáu kiểu trước giờ diễn). Viết điều khó nhất khi học tiếng Anh (quyển sổ từ chỉ ghi được ba trang) |
 
+Bài thi `thi-dk`: 20 câu, đủ mười chặng, 9 câu soạn riêng. Có tiếng nghe.
+
+Viết vở: dk3 ý c (tả một cảnh đẹp), dk6 ý c (giới thiệu một tour nửa ngày), dk10 ý c (điều khó nhất khi học tiếng Anh). Thang 1 điểm, bốn ô.
+
+Mẹo có tên của núi này, núi sau dùng lại: **bắc cầu if** rồi **ba ngón tay kể lại** (đổi người, lùi thì, dời giờ), mỗi câu hỏi một cây cầu, hâm nóng câu hỏi khi đi ngược về lời thật; lời khoe và sự thật (đọc quảng cáo); Can I là xin phép, Can you là nhờ; **nhãn hành lí, chữ móc** (who, which, whose, where), tìm mép rách rồi dán; nhìn chữ ngay sau chữ móc, hỏi "phần sau khuyết chữ gì"; **một đầu một mũ** (đừng nhắc lại it, him); vai chính, vai phụ và **hành lí quá cân** (khi nào bỏ được chữ móc); that là **chìa vạn năng chịu thua ba cửa**; it, them chui vào giữa cụm động từ; **hai cái kẹp** (hai dấu phẩy), đếm xem có mấy; mỗi người một tấm thẻ (đọc về nhiều người), đợi but now (nghe).
+
+Họ nhà chữ: access (dk2), beauty, explore (dk3), attract, consider (dk6), nation (dk7, dk10).
+
+Lời chào đầu bài của núi này là một câu hỏi bất ngờ ("Ô của ai bỏ quên đây, ra nhận nào!", "Một dấu phẩy thì nặng mấy lạng?"): núi sau tìm kiểu khác.
+
 ### Núi 4. Mai này (mã `mai-nay`)
 
-27 ý, 60 từ mới. Trong `muc-luc.json`: `dich` là "Đỉnh Câu bị động, câu đề nghị lớp 9", `ki` là 2. Chưa soạn.
+27 ý, 60 từ mới. Trong `muc-luc.json`: `dich` là "Đỉnh Câu bị động, câu đề nghị lớp 9", `ki` là 2. 351 nhịp giảng, 192 câu hỏi (mỗi câu ba bản), 3 bài đọc (Friends all around us; This week at our shop; Three Big Changes), 3 phần viết vở với 6 đề, 50 phút lời cô và 19 phút câu mẫu. Bốn vòng rà độc lập, một người học thử sai 1/192 câu, chấm thử thang 18 bài khớp hết.
 
 | Chặng | Bài trong sách (chủ đề, âm) | Các ý (và chuyện mở bài) |
 |---|---|---|
@@ -1080,6 +1100,18 @@ Lời chào đầu bài của núi này đã dùng nhiều tiếng động và c
 | mn7 Tuy, vì, đến nỗi | Lớp 9 Unit 12, Career Choices, câu kể lên giọng để hỏi | Từ và câu kể lên giọng (một buổi theo mẹ đi làm). Nhắc although, because; thêm since nghĩa là vì (lương cao mà không ai xin việc). So … that (canh nóng đến nỗi không ai dám húp) |
 | mn8 Such that, viết lại | Lớp 9 Unit 12, Career Choices, câu kể lên giọng để hỏi, lượt hai | Từ và âm (điền phiếu hỏi "em muốn làm nghề gì"). Such a … that (chiếc bánh to không lọt cửa). Viết lại giữa so that, such that, because, although (cùng một chuyện, bốn người kể) |
 | mn9 Đọc, nghe, viết: chọn nghề | Lớp 9 Unit 12, Career Choices | Đọc về việc làm đang đổi, họ nhà chữ (nghề của ông nay không còn). Nghe; nói điều mình mong (gieo hạt rồi ngày nào cũng ra ngó). Email kể nghề em thích (bạn hỏi lại đúng câu em quên trả lời) |
+
+Bài thi `thi-mn`: 20 câu, đủ chín chặng. Có tiếng nghe.
+
+Viết vở: mn3 ý c (tóm tắt từ ghi chú), mn6 ý c (món đồ điện tử em thích), mn9 ý c (email kể nghề em thích, trả lời đúng ba câu bạn hỏi). Thang 1 điểm, bốn ô.
+
+Mẹo có tên của núi này, núi sau dùng lại: **ba bước đổi ghế** (chủ động sang bị động), ai dắt, áo nào; tự làm hay được làm; câu có NOT thì tìm ý bài không có; ghi chú là xương, câu phải đắp thịt; hội đuôi ing (suggest, recommend), **chữ should tàng hình** 👻, **phích nào, ổ nấy**; săn chữ bé if, but, only, not (đọc quảng cáo); năm ô tả món đồ; of + chất liệu, by + người làm; mũi tên ↗️ cho câu kể lên giọng; **bánh mì so ... that**, so chỉ ôm chữ tả, such ôm cả món đồ; hai câu hỏi khi viết lại (xuôi hay cãi nhau, đề cho sẵn đầu câu gì); câu đầu đoạn là cái ô; gạch chân từng câu bạn hỏi.
+
+Họ nhà chữ: destroy, ecology (mn3), addict, collect (mn6), employ, benefit (mn9).
+
+Giọng mẫu không lên giọng ở câu kể có dấu hỏi, nên hai chặng mn7, mn8 dạy bằng mũi tên trên bảng, không hỏi em nghe thấy lên hay xuống.
+
+Lời chào đầu bài của núi này là một câu đố hay một cảnh tưởng tượng ("Tưởng tượng em ngồi trong trạm vũ trụ"): núi sau tìm kiểu khác.
 
 ### Núi 5. Đổi chữ, đổi câu (mã `doi-chu-doi-cau`)
 
@@ -1167,7 +1199,7 @@ Lời chào đầu bài của núi này đã dùng nhiều tiếng động và c
 - Phím máy tính cầm tay dạy ở núi Tỉ số lượng giác (lg2 ý c) và núi Đường tròn (dt5 ý a) chưa được bấm thử trên máy thật: đưa máy về chế độ độ (Deg), SHIFT rồi sin, cos, tan để tìm góc, phím °'" để ra độ, phút, giây, phím π.
 - Phím máy tính cầm tay dạy ở núi Căn bậc hai, căn bậc ba chưa được bấm thử trên máy thật: phím S⇔D (có đời máy là FORMAT) để đổi căn ra số thập phân ở cb1 ý b, SHIFT rồi phím dấu căn để tính căn bậc ba ở cb7 ý b.
 - Trang Phụ huynh, mục Bài học, môn Toán nay có 13 dòng núi, dài gần ba màn điện thoại. Có thể chia "Lớp 6 đến 8" và "Lớp 9" như tấm chọn núi. Là đổi bố cục nên phải vẽ cho anh xem trước.
-- Mỗi mạch thêm chừng 10 MB tiếng, nhiều mạch thì lần tải đầu sẽ nặng (thêm Núi 1 Tiếng Anh 9 là 15085 file, 329 MB; thêm Núi 5, 6, 7 Văn 9 là 14198 file, 311 MB; thêm lời chào đầu bài là 13188 file, 286 MB; thêm Núi 2, 3, 4 Văn 9 là 12611 file, 273 MB; Núi 1 Văn 9 là 11612 file, 249 MB; 30/12/2026, sau chín núi Toán 9 và ba bài kiểm tra: 11274 file, 241 MB, máy mới tải từ trang thật mất 28 phút, trước đó vài giờ là 25 phút; lúc 223 MB mất 22 phút, 197 MB là 20 phút, 173 MB là 24 phút, lúc còn 164 MB là 18 phút, 151 MB là 16 phút, 113 MB là 11 phút; iPad đang dùng chỉ tải phần mới). Có thể chỉ tải mạch đang học và mạch kế tiếp, đổi lại mở mạch chưa tải lúc mất mạng thì không có tiếng. Mới là đề xuất, làm thì phải hỏi anh.
+- Mỗi mạch thêm chừng 10 MB tiếng, nhiều mạch thì lần tải đầu sẽ nặng (thêm Núi 2, 3, 4 Tiếng Anh 9 là 17944 file, 385 MB; Núi 1 Tiếng Anh 9 là 15085 file, 329 MB; thêm Núi 5, 6, 7 Văn 9 là 14198 file, 311 MB; thêm lời chào đầu bài là 13188 file, 286 MB; thêm Núi 2, 3, 4 Văn 9 là 12611 file, 273 MB; Núi 1 Văn 9 là 11612 file, 249 MB; 30/12/2026, sau chín núi Toán 9 và ba bài kiểm tra: 11274 file, 241 MB, máy mới tải từ trang thật mất 28 phút, trước đó vài giờ là 25 phút; lúc 223 MB mất 22 phút, 197 MB là 20 phút, 173 MB là 24 phút, lúc còn 164 MB là 18 phút, 151 MB là 16 phút, 113 MB là 11 phút; iPad đang dùng chỉ tải phần mới). Có thể chỉ tải mạch đang học và mạch kế tiếp, đổi lại mở mạch chưa tải lúc mất mạng thì không có tiếng. Mới là đề xuất, làm thì phải hỏi anh.
 
 - **Thông báo trên màn hình chờ iPhone khi cháu nộp bài** (anh hỏi 27/12/2026, chưa làm, chờ anh chốt). Làm được bằng thông báo của chính app (Web Push): bố mẹ thêm app vào màn hình chính iPhone, cần iOS 16.4 trở lên, rồi bấm cho phép. Phải có thêm một trạm gửi nhỏ trên mạng vì app không có máy chủ, anh tự tạo tài khoản. Lời báo không ghi tên cháu. Không dùng ntfy.sh được, nơi ấy chặn trang web khác gửi tới.
 - Giọng cô Đoan Trang nói chung anh đã nghe, ổn (27/12/2026). Còn nhờ anh nghe riêng: ở núi 2 mấy chữ miền Trung mô, tê, răng, rứa (tv8 ý c), các từ láy (tv1 ý a, tv8 ý a), câu "ăn những hai bát" (tv8 ý b).
@@ -1178,6 +1210,10 @@ Lời chào đầu bài của núi này đã dùng nhiều tiếng động và c
 - Nhờ anh nghe thử ở núi Đọc, nghe, viết (Tiếng Anh): tên chữ cái A, E, I, H, R; thirteen với thirty; các đoạn đánh vần tên ở kn2 ý b, và các câu trong trang "Nghe thử núi 5.html", cùng chỗ với bốn trang trước. Phần thirteen, thirty và đánh vần là bài học bằng tai, nên nghe trước.
 - Bài cũ cầm ngang trên iPad thật: app chỉ còn cao 748 (thanh giờ của iPad chiếm 20), mà bộ thử xưa nay đo ở 768. Đo lại 01/01/2027: 102 nhịp ở 44 chặng cũ dài hơn bảng từ 1 tới 20 điểm, nhiều nhất là mép dưới hụt chừng nửa dòng; nhiều nhất là hh, hs, lg, nt. Tiếng Anh 9 đã vừa ở cỡ này. Sửa thì thu chiều cao hình hay thêm `xoa`, đo bằng `bai-giang.mjs --co=1024x748`.
 - Nhờ anh nghe thử ở núi Nơi em sống (Tiếng Anh 9): garbage collector, electrician, facilities, remind, handicraft, metro, rush hour, itchy, liveable, anxiety, mental, well-balanced, maintain, eye, accomplish, had, hard, head, và 9 câu trong trang "Nghe thử Tiếng Anh 9 núi 1.html", cùng chỗ với năm trang trước. Các từ này không nằm trong câu bắt em phân biệt âm. Nghe thêm hai chỗ dạy bằng tai: "pay, play, pray" (ns8 ý a nhịp 10), chữ "sorry" lên giọng (ns9 ý b nhịp 3).
+- Nhờ anh nghe thử ở Núi 2 Tiếng Anh 9: 21 từ, 13 câu trong trang "Nghe thử Tiếng Anh 9 núi 2.html", cùng chỗ với các trang trước (magnificent, religious, occupied, ancestor, exhilarating, memorable, material...). Thêm hai câu cô giảng: "Sau want, promise, decide là gì?", "Sau enjoy, mind, avoid là gì?" (xn8, xn9).
+- Nhờ anh nghe thử ở Núi 3 Tiếng Anh 9: 18 từ, 8 câu trong trang "Nghe thử Tiếng Anh 9 núi 3.html" (ecosystem, biodiversity, accommodation, bilingual, establish...). Thêm hai câu cô giảng ở dk10: "Trúng ô rồi: nationality, quốc tịch", "Vào khuôn rồi: the most challenging"; và cặp access, accessible ở dk2 ý a, xem đọc có rõ đuôi không.
+- Nhờ anh nghe thử ở Núi 4 Tiếng Anh 9: 19 từ, 12 câu trong trang "Nghe thử Tiếng Anh 9 núi 4.html" (threat, orbit, appreciate, leaflet, sew, vocational...). Thêm các câu kể lên giọng ở mn7, mn8 ý a như "He is a surgeon?": giọng mẫu không lên giọng, bài dạy bằng mũi tên, nhờ anh nghe xem có chướng tai không.
+- Núi 2, 3, 4 Tiếng Anh 9 chưa có thầy cô tiếng Anh đọc, chưa thử trên iPad thật; người rà, người học thử, người chấm thử đều là máy.
 - Tám câu phân biệt âm ở núi Câu đầu tiên (ca3 đến ca6, ca9) có từ máy nghe chưa chắc: hand, learn, surf, bird, turn, under, kitchen, banana, cook, put, good. Anh nghe thấy rõ thì thôi, chưa rõ thì thay bằng từ trong danh sách ở NUI-TIENG-ANH.md mục 4, núi 2 đã thay.
 - Nhờ anh nghe thử ở núi Viết bài bảy câu hỏi ngắn máy đọc nhanh hơn hẳn các câu khác: vb1 ý b nhịp 3, vb2 ý c nhịp 3, vb3 ý b nhịp 3, vb4 ý b nhịp 2, vb5 ý c nhịp 5, vb6 ý a nhịp 6, vb9 ý a nhịp 5.
 

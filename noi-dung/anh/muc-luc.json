@@ -60,5 +60,7 @@
   "chang": [
     { "id": "ns1", "lop": 9, "ten": "Những người giúp ta", "file": "lop-9/ns1.json" },
     { "id": "ns2", "lop": 9, "ten": "Làng nghề, đặc sản", "file": "lop-9/ns2.json" },
-    { "id": "ns3", "lop": 9, "ten": "Đọc, nghe, viết: nơi em sống", "file": "lop-9/ns3.json" }
+    { "id": "ns3", "lop": 9, "ten": "Đọc, nghe, viết: nơi em sống", "file": "lop-9/ns3.json" },
+    { "id": "ns4", "lop": 9, "ten": "Thành phố đông đúc", "file": "lop-9/ns4.json" },
+    { "id": "ns5", "lop": 9, "ten": "Thành phố đáng sống", "file": "lop-9/ns5.json" }
   ] } ] }

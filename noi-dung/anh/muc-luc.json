@@ -72,5 +72,6 @@
   "chang": [
     { "id": "xn1", "lop": 9, "ten": "Lúc ấy đang làm gì", "file": "lop-9/xn1.json" },
     { "id": "xn2", "lop": 9, "ten": "Ước gì", "file": "lop-9/xn2.json" },
-    { "id": "xn3", "lop": 9, "ten": "Đọc, nghe, viết: ngày xưa", "file": "lop-9/xn3.json" }
+    { "id": "xn3", "lop": 9, "ten": "Đọc, nghe, viết: ngày xưa", "file": "lop-9/xn3.json" },
+    { "id": "xn4", "lop": 9, "ten": "Đã từng chưa", "file": "lop-9/xn4.json" }
   ] } ] }

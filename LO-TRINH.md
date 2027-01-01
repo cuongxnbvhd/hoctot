@@ -13,9 +13,8 @@ Cập nhật 01/01/2027. Thứ tự các mạch đã được chủ dự án đ�
 | Toán 9 | Chín núi theo chương sách, ba bài kiểm tra (học kì 1, học kì 2, cuối năm), rồi luyện đề | Anh duyệt phương án 29/12/2026. **Núi 1 xong**, đã đẩy lên 29/12/2026. **Núi 2, 3 và 7 xong**, đã đẩy lên 29/12/2026. **Núi 4, 5 và 6 xong**, đã đẩy lên 30/12/2026. **Núi 8, 9 và Kiểm tra học kì 1 xong**, đã đẩy lên 30/12/2026. **Kiểm tra học kì 2 và cuối năm xong**, đã đẩy lên 30/12/2026. Sau đó là luyện đề |
 | Văn | Trọng tâm lớp 6 đến 8, bốn núi (giọng Đoan Trang, xưng cô) | **Núi 1 xong**, đã đẩy lên 27/12/2026. **Núi 2 xong**, đã đẩy lên 27/12/2026. **Núi 3 xong**, đã đẩy lên 27/12/2026. **Núi riêng Đọc cùng sách** mới có 3 chặng, đã đẩy lên 27/12/2026. **Núi 4 xong**, đã đẩy lên 27/12/2026 |
 | Tiếng Anh | Trọng tâm lớp 6 đến 8, năm núi | **Núi 1 xong**, đã đẩy lên 28/12/2026. **Núi 2 xong**, đã đẩy lên 28/12/2026. **Núi 3 xong**, đã đẩy lên 29/12/2026. **Núi 4 xong**, đã đẩy lên 29/12/2026. **Núi 5 xong**, đã đẩy lên 29/12/2026. Vậy là đủ năm núi lớp 6 đến 8 |
-| Tiếng Anh 9 | Sáu núi, 54 chặng, ba bài kiểm tra (học kì 1, học kì 2, cuối năm) | Anh duyệt phương án 01/01/2027. Núi 1 đang làm |
+| Tiếng Anh 9 | Sáu núi, 54 chặng, ba bài kiểm tra (học kì 1, học kì 2, cuối năm) | Anh duyệt phương án 01/01/2027. **Núi 1 xong** 01/01/2027, chưa đẩy lên |
 | Văn 9 | Bảy núi, ba bài kiểm tra, núi riêng Đọc cùng sách lớp 9, rồi luyện đề | Anh duyệt phương án 30/12/2026. Núi 1 xong, đã đẩy 31/12/2026. Núi 2, 3 và 4 xong, đã đẩy 31/12/2026. Núi 5, 6 và 7 xong, đã đẩy 01/01/2027. Ba bài kiểm tra xong, đã đẩy 01/01/2027 |
-| Tiếng Anh 9 | Đi chi tiết hơn | Để sau, khi anh yêu cầu |
 
 ## Đã xong
 
@@ -964,7 +963,7 @@ Bài kiểm tra và núi sau không ra lại những bài này.
 
 | Núi, mã | Leo xong thì em làm được gì | Lấy điểm ở đâu | Chặng | Tình trạng |
 |---|---|---|---|---|
-| 1. Nơi em sống, ns1 đến ns9, Bài 1 đến 3 | Hỏi đường, hỏi cách làm; nói "càng, càng"; khuyên bằng câu if; viết 100 từ | Học kì 1: cụm động từ, từ hỏi với to V, if, so sánh kép | 9 | Đang làm |
+| 1. Nơi em sống, ns1 đến ns9, Bài 1 đến 3 | Hỏi đường, hỏi cách làm; nói "càng, càng"; khuyên bằng câu if; viết 100 từ | Học kì 1: cụm động từ, từ hỏi với to V, if, so sánh kép | 9 | **Xong**, chưa đẩy lên |
 | 2. Xưa và nay, xn1 đến xn10, Bài 4 đến 6 | Kể chuyện xưa, ước, nói điều đã từng làm, chọn to V hay V-ing | Học kì 1: wish, hiện tại hoàn thành, quá khứ tiếp diễn. Nhiều điểm nhất học kì 1 | 10 | Chưa |
 | **Kiểm tra học kì 1**, `kt-anh-hk1` | Núi 1, 2 | | | Chưa |
 | 3. Đi khắp nơi, dk1 đến dk10, Bài 7 đến 9 và mệnh đề quan hệ của Bài 10 | Kể lại câu người ta hỏi; nối hai câu bằng who, which, whose | Học kì 2: mệnh đề quan hệ, tường thuật. Nhiều điểm nhất học kì 2 | 10 | Chưa |
@@ -1003,14 +1002,14 @@ Cộng lại 54 chặng, 144 ý, 240 từ mới, sáu bài thi cuối núi. Chia
 
 | Đợt | Làm | Chú ý | Tình trạng |
 |---|---|---|---|
-| 1 | Núi 1, một phiên | Làm mẫu cho các núi sau | Đang làm |
+| 1 | Núi 1, một phiên | Làm mẫu cho các núi sau | **Xong** 01/01/2027, chưa đẩy lên |
 | 2 | Núi 2, 3, 4 cùng lúc, theo NHIEU-NUI.md | Không núi nào cần bài của núi kia. Câu bị động ở Núi 4 tự dạy bảng động từ, chưa dùng has been. Tên mẹo "áo thứ ba" và bảng động từ dùng chung ở SOAN-BAI.md mục 15. Cả máy chỉ có một máy đọc: soạn xong hai, ba chặng thì xếp hàng tạo tiếng ngay | Chưa |
 | 3 | Việc app ở trên, rồi Núi 5, Núi 6, kiểm tra học kì 1 | Núi 5 cần đủ bốn núi; bài học kì 1 chỉ cần Núi 1, 2 | Chưa |
 | 4 | Kiểm tra học kì 2, cuối năm, một phiên | Cần đủ sáu núi | Chưa |
 
 ### Núi 1. Nơi em sống (mã `noi-em-song`)
 
-26 ý, 60 từ mới. Trong `muc-luc.json`: `dich` là "Đỉnh Khu em sống lớp 9", `ki` là 1. Chưa soạn.
+26 ý, 60 từ mới. Trong `muc-luc.json`: `dich` là "Đỉnh Khu em sống lớp 9", `ki` là 1. 339 nhịp giảng, 184 câu hỏi (mỗi câu ba bản), 3 bài đọc, 3 phần viết vở với 6 đề, @PHUT@. @RA@
 
 | Chặng | Bài trong sách (chủ đề, âm) | Các ý (và chuyện mở bài) |
 |---|---|---|
@@ -1023,6 +1022,14 @@ Cộng lại 54 chặng, 144 ý, 240 từ mới, sáu bài thi cuối núi. Chia
 | ns7 Khoẻ người, khoẻ trí | Lớp 9 Unit 3, Healthy Living for Teens, /h/ và /r/ | Từ và âm /h/, /r/ (bạn thân im lặng cả ngày). Nhắc if loại một, rồi if với can, may, might (bảng nội quy phòng tập bơi). If với should, must (tờ hướng dẫn trong hộp thuốc) |
 | ns8 Hết giờ rồi | Lớp 9 Unit 3, Healthy Living for Teens, /h/ và /r/, lượt hai | Từ và âm (tối Chủ nhật sực nhớ bài nộp thứ Hai). Câu ra lệnh + and, or đổi sang If (bà dặn mang áo mưa kẻo ướt). Unless là if không (cửa hàng đổi đồ: không có hoá đơn thì thôi) |
 | ns9 Đọc, nghe, viết: sống khoẻ | Lớp 9 Unit 3, Healthy Living for Teens | Đọc lời khuyên của một bạn lớp trên, họ nhà chữ (chiếc ba lô nhồi đủ sách cả tuần). Nghe; Sorry? I beg your pardon (gọi điện giữa chợ). Viết cách em chia giờ (thời gian biểu chia từng phút, hỏng từ phút thứ năm) |
+
+Bài thi `thi-ns`: 20 câu, đủ chín chặng, 4 câu nâng cao (2 câu soạn riêng, trộn nhiều chặng). Có tiếng nghe.
+
+Viết vở: ns3 ý c (một người giúp ích cho khu em), ns6 ý c (điều thích và chưa thích ở nơi em sống), ns9 ý c (cách em chia giờ, cách em giữ sức khoẻ). Thang 1 điểm, bốn ô.
+
+Mẹo có tên của núi này, núi sau dùng lại: **chữ hỏi cầm mũi tên to** (what to do), nhìn đuôi câu mà chọn chữ hỏi; **động từ bắt tay chữ nhỏ** (cụm động từ), học cụm **theo bạn đi cùng** (carry out a project, come down with a cold); nhìn hàng xóm của chỗ trống (đổi dạng chữ); **xe đạp hai bánh** (The hơn, the hơn), the more dắt theo đồ vật, gạch If rồi kéo chữ hơn lên đầu; thư góp ý nửa đầu bực mình, nửa sau cách sửa; ghi sẵn tên từng người rồi mới nghe; **công tắc cũ thay bóng đèn mới** (if với can, may, should, must: bóng xanh, bóng nhấp nháy, bóng vàng, bóng đỏ); **and giữ nguyên, or lật ngược** (câu ra lệnh đổi sang if); **unless đã nuốt chữ không**, gỡ don't thì nhớ trả thẻ; Why tìm lí do, How tìm việc đã làm; nghe "No, wait" thì lấy chữ đến sau; Sorry? với bạn, I beg your pardon? với người lớn; đoạn 100 từ kể cách làm: Ý, Firstly, In addition, Finally, câu kết có if. Họ nhà chữ đã dạy: preserve, pollute, communicate, anxious. Hai họ perform, promote chia cho núi này mà chưa dạy, để Núi 5.
+
+Lời chào đầu bài của núi này đã dùng nhiều tiếng động và câu cảm ("Lên phố nào em!", "Tích tắc, tích tắc!", "Alô, alô"): núi sau tìm kiểu khác.
 
 ### Núi 2. Xưa và nay (mã `xua-va-nay`)
 

@@ -69,7 +69,9 @@ Sau đó xuất cả núi ra chữ và nhờ **ba người rà, đều là Opus*
 
 1. Người rà phải **tự giải trước**. In đề giấu đáp án: `node cong-cu/thu/ban-doc.mjs ns1 ns2 ns3 --giau`, mỗi chặng ra hai file, `ns1-de.txt` chỉ có câu hỏi, `ns1.txt` có đủ. Dặn người rà giải hết file `-de`, ghi đáp án ra nháp, rồi mới mở file kia. Nhờ thế mới thấy câu có hai đáp án đúng.
 2. Sửa xong vòng một thì xuất lại, gọi **ba Opus mới** rà vòng hai, chia chặng kiểu khác (1, 6, 8 và 2, 5, 9 và 3, 4, 7 cùng bài thi). Dặn thêm: vòng sửa dễ đẻ ra lỗi mới, như lời giải còn sót của câu cũ, chú nghĩa làm lộ đáp án, hai bản của một câu giống nhau.
-3. Sửa xong vòng hai thì một Opus chưa đụng tới **làm thử như học sinh**: chỉ đưa đề giấu đáp án của vài chặng và đề thi (`ra-de.mjs thi-ns 1 --giau`), làm xong mới so.
+3. Sửa xong vòng hai thì một Opus chưa đụng tới **làm thử như học sinh**: đưa phần giảng của chín chặng, đề giấu đáp án và hai đề thi (`ra-de.mjs thi-ns 1 --giau`), làm xong mới mở đáp án. Dặn bạn ấy đóng vai em mất gốc, chỉ dùng điều cô đã giảng, rồi kể: câu nào phải đoán, chữ nào chưa được dạy, chỗ nào cô giảng thiếu, chỗ nào nhàm. Tách phần giảng với đáp án thì tìm thử chữ "ĐÚNG" trong file trước khi đưa.
+
+Ở núi Nơi em sống, vòng một ra chừng ba mươi bản có thêm đáp án đúng, vòng hai chừng mười bản, học thử ra 11 chỗ phải đoán. Cả ba bước đều đáng làm.
 
 ### Bước 4. Tạo tiếng
 
@@ -207,6 +209,9 @@ Máy không bắt được những lỗi này, chỉ có đọc lại mới th�
 - Nhịp có hai cột chữ dài, thẻ từ có nghĩa dài là hay tràn. Ba thẻ có hình mà một thẻ hai chữ (railway station, musical instrument) lại có `noi_theo` thì lời cô chỉ được một dòng, dưới 70 chữ. Đo ngay khi chưa có tiếng: `node cong-cu/thu/bai-giang.mjs nc1`. Rút chữ, dùng ✓ ✗ thay cho "đúng", "sai".
 - `go-chu` nhiều chữ thì phím dấu cách tụt sát đáy màn: chỉ hai dòng, dòng đầu chừng 65 chữ. Câu có bài đọc thì đề chỉ rộng nửa màn, mỗi dòng chừng 30 chữ, cả đề bốn dòng là hết chỗ: "Correct this **false** sentence.", "(Câu sai. Em thay chữ gạch bỏ.)".
 - Bảng hai cột mà dòng bên trái dài quá 24 chữ thì tự xuống dòng, lệch hàng với cột bên phải. Bảng hai cột ba dòng kèm ba câu `nghe` là cao quá màn: bớt một dòng.
+- Đo câu hỏi có vừa màn iPad không, chưa cần tiếng: `node cong-cu/thu/cau-hoi.mjs --co=1024x748 ns1 ns2 ...`, rồi `--co=768x1004`. Bài giảng thì `bai-giang.mjs --co=1024x748`. Câu có bài đọc bên trái là hay tràn nhất: đề hỏi tiếng Anh kèm nghĩa tiếng Việt chỉ nên bốn dòng.
+- Đoạn của bài đọc đã có số trên màn, đừng ghi thêm "(1)" ở đầu đoạn.
+- Năm câu xếp chữ cùng một ý: nhiều nhất hai câu dài quá 46 chữ cái. Ba bản của một câu tìm lỗi thì chỗ sai nằm ở ba vị trí khác nhau.
 - Xem ảnh `--cau` đừng lướt: núi 2 có bốn lỗi chỉ ảnh mới lộ (dấu hỏi thừa, mất vạch gạch chân, bàn phím tụt, bảng không khớp lời).
 - Thư mục tạm mất khi khởi động lại máy. Bài đã ghi ra JSON và đã commit thì không mất.
 - Đường dẫn trên máy này có tên riêng. Đừng để đường dẫn đầy đủ lọt vào file nào trong kho.

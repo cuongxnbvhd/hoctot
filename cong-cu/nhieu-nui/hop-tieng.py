@@ -1,4 +1,4 @@
-# HỢP SỔ TIẾNG khi gộp một núi làm ở nhánh riêng. Giữ mọi câu của cả hai bên; câu có ở gốc mà một bên đã bỏ thì bỏ.
+# HỢP SỔ TIẾNG khi gộp một núi làm ở nhánh riêng. Giữ mọi câu của cả hai bên, kể cả giọng đọc mẫu môn Tiếng Anh (mục "mau"); câu có ở gốc mà một bên đã bỏ thì bỏ.
 #   python cong-cu/nhieu-nui/hop-tieng.py <mã commit gốc> HEAD MERGE_HEAD <sổ của môn> [--thu]
 #   sổ của môn: noi-dung/am-thanh/toan.json, van.json hay anh.json. Có --thu thì chỉ đếm, không ghi.
 # Gọi ở gốc kho, giữa lúc "git merge --no-commit" đang vướng.
@@ -12,13 +12,17 @@ doc = lambda r: json.loads(git('show', f'{r}:{P}'))
 tep = lambda r: set(git('ls-tree', '-r', '--name-only', r, P[:-5]).split())
 g, t, h = doc(goc), doc(ta), doc(ho)
 for k in t:
-    if k not in ('loi', 'nhip') and t[k] != h.get(k): sys.exit(f'khác nhau ở {k}: {t[k]} / {h.get(k)}')
-loi, khac = {}, 0
-for k, v in list(t['loi'].items()) + [(k, v) for k, v in h['loi'].items() if k not in t['loi']]:
-    if k in g['loi'] and (k not in t['loi'] or k not in h['loi']): continue
-    khac += k in t['loi'] and k in h['loi'] and t['loi'][k] != h['loi'][k]
-    loi[k] = v
-ts = tep(ta) | tep(ho); thieu = [v['f'] for v in loi.values() if 'noi-dung/am-thanh/' + v['f'] not in ts]
-print(f"{P}: gốc {len(g['loi'])}, ta {len(t['loi'])}, họ {len(h['loi'])}, hợp {len(loi)}; cùng câu khác số đo {khac} (lấy của ta); thiếu file {len(thieu)}")
+    if k not in ('loi', 'nhip', 'mau') and t[k] != h.get(k): sys.exit(f'khác nhau ở {k}: {t[k]} / {h.get(k)}')
+ts = tep(ta) | tep(ho); ra = dict(t)
+for muc in ('loi', 'mau'):
+    G, T, H = (x.get(muc, {}) for x in (g, t, h)); hop, khac = {}, 0
+    if not T and not H: continue
+    for k, v in list(T.items()) + [(k, v) for k, v in H.items() if k not in T]:
+        if k in G and (k not in T or k not in H): continue
+        khac += k in T and k in H and T[k] != H[k]
+        hop[k] = v
+    thieu = [f for f in (v['f'] if muc == 'loi' else v for v in hop.values()) if 'noi-dung/am-thanh/' + f not in ts]
+    print(f"{P}, mục {muc}: gốc {len(G)}, ta {len(T)}, họ {len(H)}, hợp {len(hop)}; cùng câu khác số đo {khac} (lấy của ta); thiếu file {len(thieu)}")
+    ra[muc] = hop
 if '--thu' not in sys.argv:
-    open(P, 'w', encoding='utf-8', newline='\n').write(json.dumps({**t, 'loi': loi}, ensure_ascii=False, indent=0) + '\n')
+    open(P, 'w', encoding='utf-8', newline='\n').write(json.dumps(ra, ensure_ascii=False, indent=0) + '\n')

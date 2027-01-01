@@ -85,18 +85,18 @@
     { "id": "c", "ten": "Phích nào, ổ nấy",
       "giang": [
         { "mo": true, "noi": "Phích cắm ba chân, ổ điện hai lỗ: cắm kiểu gì? Bài Đề nghị, lượt hai, phần ba: động từ nào, đuôi nấy.", "dang": "chao" },
-        { "noi": "Cái quạt mới của bà có phích chân vuông, ổ nhà bà lại lỗ tròn. Ông định đẽo chân phích cho vừa. Cả nhà hét lên: đừng!", "bang": "🔌 🟨 ≠ 🟡" },
+        { "noi": "Cái quạt mới của bà có phích chân vuông, ổ nhà bà lại lỗ tròn. Ông định đẽo chân phích cho vừa. Cả nhà hét lên: đừng!", "bang": "⚡ 🟨 ≠ 🟡" },
         { "xoa": true, "noi": "Động từ cũng như ổ cắm: ổ nào chỉ nhận phích nấy. Em nhìn ba câu này, xem đuôi chữ nghe nhạc đổi ra sao.", "bang": "I want **to listen**.\nI enjoy **listening**.\nI suggest that he **listen**.", "cho": 7, "dang": "nghi" },
         { "noi": "Ai quyết định cái đuôi?", "doan": true, "chon": ["Động từ đứng trước", "Người đứng đầu câu"], "dang": "nghi", "dap": ["Đúng ổ rồi! Hai câu đầu cùng là [I], mà đuôi vẫn khác nhau. Vậy là động từ đứng trước quyết định.", "Hai câu đầu cùng là [I] đấy, mà một bên có [to], một bên có [ing]. Em nhìn chữ ngay sau [I] xem."] },
-        { "xoa": true, "noi": "Em xếp mấy chữ quen vào hai ổ. Bên trái nhận đuôi [ing]. Bên phải nhận mũi tên [to].", "cot": ["🔌 **ing**\nenjoy\nsuggest\nrecommend\ninterested in", "🔌 **to**\nwant\nwould like\nadvise **ai**"] },
-        { "xoa": true, "noi": "Ổ thứ ba nhận động từ để nguyên: sau [can], [must], [should], và sau [suggest that], nơi chữ [should] tàng hình.", "bang": "🔌 **để nguyên**\nHe must **stop**.\nI suggest that he 👻 **stop**." },
+        { "xoa": true, "noi": "Em xếp mấy chữ quen vào hai ổ. Ổ đầu nhận đuôi [ing]. Ổ sau nhận mũi tên [to].", "cot": ["⚡ **ing**\nenjoy\nsuggest\nrecommend\ninterested in", "⚡ **to**\nwant\nwould like\nadvise **ai**"] },
+        { "xoa": true, "noi": "Ổ thứ ba nhận động từ để nguyên: sau [can], [must], [should], và sau [suggest that], nơi chữ [should] tàng hình.", "bang": "⚡ **để nguyên**\nHe must **stop**.\nI suggest that he 👻 **stop**." },
         { "xoa": true, "noi": "Trong bảng này, [advise] cắm được cả hai ổ. Có người ở giữa thì [to], trống người thì [ing].", "bang": "I advise **you to read** it.\nI advise **reading** it." },
         { "xoa": true, "noi": "Cô làm mẫu. Chỗ trống đứng sau [enjoy], ổ [ing]: [watching]. Từ chỗ trống nhìn ngược về động từ gần nhất, xem giữa đường có ai, có [that] không.", "bang": "Grandpa enjoys ___ (**watch**) birds.\n👀 **enjoys** → ổ **ing** → **watching**" },
         { "xoa": true, "noi": "Câu dài thì hay có hai ổ. Cắm từng cái một, đừng vội.", "bang": "He wants ___ (**buy**) a phone, so I suggest ___ (**go**) to that shop.\n→ **to buy**, **going**" },
         { "xoa": true, "noi": "Ông nhắn hỏi Nam chuyện cái quạt. Em điền giúp Nam câu trả lời.", "bang": "👦 Grandpa, I suggest ___ a new plug!\n(plug: phích cắm)", "chon": ["to buy", "buy", "buying"], "dung": 2, "khen": "Cắm một phát vừa khít! [Suggest] trống người là ổ [ing].", "khen_lai": "Giờ thì vừa ổ rồi. Sau [suggest] trống người là [buying].", "sua": ["Phích này là của [want] cơ. [Suggest] trống người thì nhận phích nào? Em chọn lại xem.", "Để nguyên là khi có [that], có người rồi cơ. Ở đây trống trơn. Em chọn lại nhé.", null] },
         { "xoa": true, "noi": "Em nói theo, nhấn vào cái đuôi cho tai nó quen.", "nghe": ["I **want** to **sleep**.", "I **enjoy** **sleeping**.", "I **suggest** **sleeping** **here**."], "noi_theo": 9 },
         { "xoa": true, "noi": "Ba lỗi cắm nhầm ổ hay gặp nhất. Em nhìn cho quen, lần sau thấy là giật mình.", "bang": "I suggest ~~to go~~ **going**.\nI want ~~going~~ **to go**.\nI suggest that she ~~goes~~ **go**." },
-        { "xoa": true, "noi": "Ông mua cái phích mới, cắm vào, quạt quay vù vù, mái tóc bà vừa chải xù lên hết! Bà bảo: biết thế để ông đẽo cho xong.", "bang": "👀 nhìn ngược về **động từ gần nhất**\n🔌 enjoy, suggest → **ing**\n🔌 want, advise ai → **to**\n🔌 suggest that + ai → **để nguyên**", "dang": "mung" }
+        { "xoa": true, "noi": "Ông mua cái phích mới, cắm vào, quạt quay vù vù, mái tóc bà vừa chải xù lên hết! Bà bảo: biết thế để ông đẽo cho xong.", "bang": "👀 nhìn ngược về **động từ gần nhất**\n⚡ enjoy, suggest → **ing**\n⚡ want, advise ai → **to**\n⚡ suggest that + ai → **để nguyên**", "dang": "mung" }
       ],
       "ghi_nho": [
         "Từ chỗ trống nhìn ngược về **động từ gần nhất**, xem giữa đường có người, có that không.",

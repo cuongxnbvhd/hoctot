@@ -670,7 +670,7 @@ bản gọn  ...N('n1', 'A: ...\nB: ...', [cau('a1', 'chon', 1, 'What ...?', C(.
 ```
 
 - Các câu đứng liền nhau, cùng một kiểu: chọn A, B, C (hai đáp án sai); đúng sai (đáp án là True và False, không được cả bốn câu cùng một bên); hoặc `go-chu` có `cau_go`, điền một từ, một số. Câu điền thì `de` là lời dặn chung, câu hỏi nằm ở `cau_go`.
-- Lời nghe 45 đến 170 từ. Câu hỏi theo đúng thứ tự trong lời nghe. Câu nào cũng cùng số câu thay; câu thay thứ hai của cả bốn câu cùng đi với một lời nghe.
+- Lời nghe 45 đến 170 từ. Từ 80 từ trở lên thì `tao-giong.py` tự đọc chậm hơn và nghỉ dài hơn giữa các câu, chừng 150 chữ một phút (câu mẫu ngắn chừng 185): 120 từ là chừng 50 giây. Câu hỏi theo đúng thứ tự trong lời nghe. Câu nào cũng cùng số câu thay; câu thay thứ hai của cả bốn câu cùng đi với một lời nghe.
 - `viec` bỏ được, app tự ghi "Đọc trước cả bốn câu rồi mới bấm nghe". `bai_nghe` là mỗi lượt học nghe mấy bài, không ghi là một. Ý có bài nghe thì 8 đến 14 câu, không buộc đủ ba dạng.
 - App hỏi trọn cả bài, không xé lẻ; hôm sau ôn lại thì hỏi riêng câu em sai, kèm nút nghe, nên câu nào cũng phải đứng một mình được.
 - Không câu nào trả lời được khi chưa nghe: thử che lời nghe mà đoán cả bốn câu. Hai đáp án sai phải là điều có nhắc tới trong lời nghe. Câu điền thì đáp án phải có y nguyên trong lời nghe, máy nhắc khi không thấy.

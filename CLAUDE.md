@@ -135,7 +135,7 @@ node cong-cu/kiem-tra.js [pt1]              soát nội dung; có mã chặng th
 node cong-cu/dong-goi.js                    soát và đóng gói; bài chưa có tiếng thì dừng (thử trên máy thì thêm --chua-du-tieng)
 node cong-cu/may-chu.js                     mở thử ở http://localhost:8123
 node cong-cu/thu/chay.mjs pt1 pt2           thử các chặng này (giảng, câu hỏi, tiếng): hai chặng khoảng 1 phút, sáu chặng khoảng 3 phút
-node cong-cu/thu/chay.mjs --app             thử khung: lượt học, bài thi, viết vở, màn hình, cập nhật, tắt mạng, xem từ xa, trang sách, 2 đến 5 phút
+node cong-cu/thu/chay.mjs --app             thử khung: lượt học, bài thi, viết vở, màn hình, cập nhật, tắt mạng, xem từ xa, trang sách, hơn 10 phút nên chạy nền, đừng đặt hạn giờ
 node cong-cu/thu/bai-giang.mjs pt1          chỉ thử phần giảng (cau-hoi.mjs: câu hỏi, tieng.mjs: tiếng, luot.mjs: học đi học lại sáu lượt)
 node cong-cu/thu/bi.mjs pt1                 cháu bí: xem gợi ý vẫn sai, để trống, sai mãi, thì có sang được câu sau và hẹn đúng hôm sau không
 node cong-cu/thu/thi.mjs                    chỉ thử bài thi: ra đề, làm, nộp, chấm, thi lại, biển trên bản đồ; hai phút, thêm mã như thi-pt thì chỉ thử bài ấy

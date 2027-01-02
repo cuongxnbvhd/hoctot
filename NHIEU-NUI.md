@@ -118,6 +118,20 @@ Người làm thử như học sinh tới sau các vòng rà mà vẫn ra 46 gó
 - Gộp xong, một người mới nữa thi `thi-dc`, `thi-td` cả lần đầu lẫn lần hai (`ra-de.mjs … that` rồi `2`): 80 câu không lệch câu nào, nhưng ra thêm hai cặp câu lộ đáp án nhau, **đều ở lần hai**, vì các bản thay cùng số hay ra cùng một đề. Nên đọc cả đề lần hai, và rút thử chừng 25 đề cho máy dò chữ trùng giữa các câu.
 - `cap-nhat.mjs` chạy chung với bộ khác thì báo hỏng oan 8 chỗ vì mỗi bước chỉ đợi 60 giây: để tới cuối, chạy một mình.
 
+**Đợt 4 môn Tiếng Anh 9** (02/01/2027), một phiên làm cả hai bài kiểm tra, mỗi bài một người soạn, từ 12 giờ rưỡi tới 16 giờ rưỡi:
+
+| | Người khác xem lại | Ra gì |
+|---|---|---|
+| App cho bài máy chấm hết | một Opus khác rà mã | app không lỗi, máy soát hở 3 chỗ |
+| Kiểm tra học kì 2, 216 câu | hai vòng rà, một người làm thử trọn ba bộ, một người giải lại sau cùng, bốn người chấm thử thang | lệch đáp án 0 |
+| Kiểm tra cuối năm, 240 câu | ba vòng rà, một người làm thử trọn ba bộ, một người giải lại sau cùng | lệch đáp án 0 |
+
+- Đáp án không sai câu nào suốt cả đợt, nhưng vòng nào cũng còn ô sai cãi được ("open for Monday") và câu đoán được khi chưa đọc. Người làm thử trọn ba bộ thấy điều người rà từng bộ không thấy: một chữ làm nhiễu lặp qua nhiều đề.
+- Hai bài kiểm tra không cần worktree: hai người soạn, mỗi người một file bài, phiên điều hành giữ `muc-luc.json` và commit.
+- Tạo tiếng mười hai bài nghe mất gần hai mươi phút mà máy không in gì: nó đọc liền cả lượt rồi mới nghe lại. Trong lúc đó chạy bộ thử của hai môn kia được.
+- Đo `kiem-tra-anh.mjs tran` ngay khi có tiếng: bốn màn điện thoại mất phím dấu cách, phải rút lời đề rồi nhờ giải lại.
+- `cap-nhat.mjs` một lần báo hỏng oan dù chạy một mình: app nay 412 MB mà mỗi bước chỉ đợi 60 giây, đã nới thành 180 giây.
+
 ## 2. Việc của phiên điều hành
 
 **Trước khi mở.** `git status` sạch, đợt trước đã nằm trong `main`. Tra giờ, tra hạn mức. Ghi sổ điều hành ra thư mục nháp ngay từ đầu (nhánh, mã phiên, mã commit gốc, giờ), vì phiên dài sẽ bị tóm tắt giữa chừng.

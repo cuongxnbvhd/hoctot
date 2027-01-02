@@ -13,7 +13,7 @@ Cập nhật 01/01/2027. Thứ tự các mạch đã được chủ dự án đ�
 | Toán 9 | Chín núi theo chương sách, ba bài kiểm tra (học kì 1, học kì 2, cuối năm), rồi luyện đề | Anh duyệt phương án 29/12/2026. **Núi 1 xong**, đã đẩy lên 29/12/2026. **Núi 2, 3 và 7 xong**, đã đẩy lên 29/12/2026. **Núi 4, 5 và 6 xong**, đã đẩy lên 30/12/2026. **Núi 8, 9 và Kiểm tra học kì 1 xong**, đã đẩy lên 30/12/2026. **Kiểm tra học kì 2 và cuối năm xong**, đã đẩy lên 30/12/2026. Sau đó là luyện đề |
 | Văn | Trọng tâm lớp 6 đến 8, bốn núi (giọng Đoan Trang, xưng cô) | **Núi 1 xong**, đã đẩy lên 27/12/2026. **Núi 2 xong**, đã đẩy lên 27/12/2026. **Núi 3 xong**, đã đẩy lên 27/12/2026. **Núi riêng Đọc cùng sách** mới có 3 chặng, đã đẩy lên 27/12/2026. **Núi 4 xong**, đã đẩy lên 27/12/2026 |
 | Tiếng Anh | Trọng tâm lớp 6 đến 8, năm núi | **Núi 1 xong**, đã đẩy lên 28/12/2026. **Núi 2 xong**, đã đẩy lên 28/12/2026. **Núi 3 xong**, đã đẩy lên 29/12/2026. **Núi 4 xong**, đã đẩy lên 29/12/2026. **Núi 5 xong**, đã đẩy lên 29/12/2026. Vậy là đủ năm núi lớp 6 đến 8 |
-| Tiếng Anh 9 | Sáu núi, 54 chặng, ba bài kiểm tra (học kì 1, học kì 2, cuối năm) | Anh duyệt phương án 01/01/2027. Núi 1 xong 01/01/2027, đã đẩy lên. **Núi 2, 3, 4 xong** 01/01/2027, đã đẩy lên 02/01/2027. **Núi 5, Núi 6 và kiểm tra học kì 1 xong** 02/01/2027, đã đẩy lên. Tiếp theo là đợt 4: kiểm tra học kì 2, cuối năm |
+| Tiếng Anh 9 | Sáu núi, 54 chặng, ba bài kiểm tra (học kì 1, học kì 2, cuối năm) | Anh duyệt phương án 01/01/2027. Núi 1 xong 01/01/2027, đã đẩy lên. **Núi 2, 3, 4 xong** 01/01/2027, đã đẩy lên 02/01/2027. **Núi 5, Núi 6 và kiểm tra học kì 1 xong** 02/01/2027, đã đẩy lên. **Kiểm tra học kì 2 và cuối năm xong** 02/01/2027, chưa đẩy lên. Vậy là đủ cả môn Tiếng Anh 9 |
 | Văn 9 | Bảy núi, ba bài kiểm tra, núi riêng Đọc cùng sách lớp 9, rồi luyện đề | Anh duyệt phương án 30/12/2026. Núi 1 xong, đã đẩy 31/12/2026. Núi 2, 3 và 4 xong, đã đẩy 31/12/2026. Núi 5, 6 và 7 xong, đã đẩy 01/01/2027. Ba bài kiểm tra xong, đã đẩy 01/01/2027 |
 
 ## Đã xong
@@ -968,10 +968,10 @@ Bài kiểm tra và núi sau không ra lại những bài này.
 | **Kiểm tra học kì 1**, `kt-anh-hk1` | Núi 1, 2 | | | **Xong** 02/01/2027, đã đẩy lên |
 | 3. Đi khắp nơi, dk1 đến dk10, Bài 7 đến 9 và mệnh đề quan hệ của Bài 10 | Kể lại câu người ta hỏi; nối hai câu bằng who, which, whose | Học kì 2: mệnh đề quan hệ, tường thuật. Nhiều điểm nhất học kì 2 | 10 | **Xong** 01/01/2027, đã đẩy lên 02/01/2027 |
 | 4. Mai này, mn1 đến mn9, Bài 10 đến 12 | Nói câu bị động; đề nghị, khuyên; nói nguyên nhân, kết quả | Học kì 2: suggest và advise, although, so that, viết lại câu | 9 | **Xong** 01/01/2027, đã đẩy lên 02/01/2027 |
-| **Kiểm tra học kì 2**, `kt-anh-hk2` | Núi 3, 4, vài câu học kì 1 | | | Chưa |
+| **Kiểm tra học kì 2**, `kt-anh-hk2` | Núi 3, 4, bốn câu học kì 1 | | | **Xong** 02/01/2027, chưa đẩy lên |
 | 5. Đổi chữ, đổi câu, dc1 đến dc8 | Đổi dạng chữ trong ngoặc, viết lại câu, tìm lỗi | Phần viết, 2 đến 3 điểm cả hai học kì | 8 | **Xong** 02/01/2027, đã đẩy lên |
 | 6. Làm trọn đề, td1 đến td8 | Làm đủ mọi dạng nghe, đọc, viết trong 60 phút | Nghe 2 điểm, đọc 2 đến 3, đoạn văn 1 | 8 | **Xong** 02/01/2027, đã đẩy lên |
-| **Kiểm tra cuối năm**, `kt-anh-nam` | Cả sáu núi | | | Chưa |
+| **Kiểm tra cuối năm**, `kt-anh-nam` | Cả sáu núi | | | **Xong** 02/01/2027, chưa đẩy lên |
 
 Cộng lại 54 chặng, 144 ý, 240 từ mới, sáu bài thi cuối núi. Chia như thế vì:
 - Mệnh đề quan hệ sách rải ở Bài 8, 9, 10: gom hết về Núi 3 để ba núi của đợt 2 không phải chờ nhau. Chỗ trống ở Bài 10 đem dạy câu bị động, sách dùng nhiều mà không dạy.
@@ -990,7 +990,7 @@ Cộng lại 54 chặng, 144 ý, 240 từ mới, sáu bài thi cuối núi. Chia
 | Viết, máy chấm | Đổi dạng chữ 2, viết lại câu 4, dựng câu 2 | 2 |
 | Viết, bố mẹ chấm | Một đoạn chừng 100 từ, bốn ô mỗi ô 0,25 | 1 |
 
-- Học kì 1 chắc chắn có wish, hiện tại hoàn thành, quá khứ tiếp diễn, từ hỏi với to V, if, so sánh kép, cụm động từ; đổi dạng chữ chỉ lấy họ chữ đã dạy ở Núi 1, 2. Học kì 2 chắc chắn có ít nhất bốn câu mệnh đề quan hệ, tường thuật có hay không, suggest và advise, although hoặc so that, thêm bốn câu của học kì 1.
+- Học kì 1 chắc chắn có wish, hiện tại hoàn thành, quá khứ tiếp diễn, từ hỏi với to V, if, so sánh kép, cụm động từ; đổi dạng chữ chỉ lấy họ chữ đã dạy ở Núi 1, 2. Học kì 2 chắc chắn có ít nhất bốn câu mệnh đề quan hệ, tường thuật có hay không, suggest và advise, although hoặc so ... that (đến nỗi), thêm bốn câu của học kì 1.
 - Cuối năm là 40 câu toàn trắc nghiệm, máy chấm đủ 10 điểm: nghe 8, âm và trọng âm 4, từ và ngữ pháp 6, biển báo 2, thông báo 4, điền đoạn 4, xếp đoạn và chọn câu kết 2, câu gần nghĩa 3, dựng câu 2, đọc hiểu 5.
 
 **App đã thêm gì** ở đầu đợt 3 (02/01/2027, theo ba ảnh `mau-*.png` trong thư mục khảo sát, anh đã xem). Cách viết ở SOAN-BAI.md mục 8 và mục 12.
@@ -1005,7 +1005,7 @@ Cộng lại 54 chặng, 144 ý, 240 từ mới, sáu bài thi cuối núi. Chia
 | 1 | Núi 1, một phiên | Làm mẫu cho các núi sau | **Xong** 01/01/2027, đã đẩy lên |
 | 2 | Núi 2, 3, 4 cùng lúc, theo NHIEU-NUI.md | Không núi nào cần bài của núi kia. Câu bị động ở Núi 4 tự dạy bảng động từ, chưa dùng has been. Tên mẹo "áo thứ ba" và bảng động từ dùng chung ở SOAN-BAI.md mục 15. Cả máy chỉ có một máy đọc: soạn xong hai, ba chặng thì xếp hàng tạo tiếng ngay | **Xong** 01/01/2027, đã đẩy lên 02/01/2027 |
 | 3 | Việc app ở trên, rồi Núi 5, Núi 6, kiểm tra học kì 1 | Núi 5 cần đủ bốn núi; bài học kì 1 chỉ cần Núi 1, 2 | **Xong** 02/01/2027, đã đẩy lên |
-| 4 | Kiểm tra học kì 2, cuối năm, một phiên | Cần đủ sáu núi: đã đủ. Bài cuối năm phải sửa app trước, xem mục "Kiểm tra học kì 1" ở dưới | Chưa |
+| 4 | Kiểm tra học kì 2, cuối năm, một phiên | Sửa app cho bài máy chấm hết trước, rồi hai bài cùng lúc, mỗi bài một người soạn | **Xong** 02/01/2027, chưa đẩy lên |
 
 ### Núi 1. Nơi em sống (mã `noi-em-song`)
 
@@ -1182,7 +1182,37 @@ Họ nhà chữ đã hỏi, đều đã học: pollute, preserve, anxious, tradi
 
 Sáu vòng rà, một người làm thử trọn cả 216 câu, không lệch đáp án câu nào. Chấm thử thang ba lượt, mỗi lượt hai người mới, lượt cuối khớp nhau 24/24 ô. Người làm thử ước em yếu hết 38 đến 42 phút cho phần trên máy, 13,5 đến 16 phút cho đoạn văn: kịp nhưng sát. Cháu làm thật thấy thiếu giờ thì anh bảo, chỉnh số phút ở đầu `kt-anh-hk1.json`.
 
-**Đợt 4 làm tiếp**: bài học kì 2 dùng lại nguyên khung này. Bài cuối năm 40 câu trắc nghiệm, không có phần viết vở, thì app và máy soát chưa biết: phải sửa chỗ chọn cách làm (`chonCach`), phần viết vở (`phanVo`) và khuôn đề (`KHUON` trong `kiem-tra-bo-de-anh.mjs`) trước khi soạn.
+### Kiểm tra học kì 2 (mã `kt-anh-hk2`)
+
+Cùng khung với bài học kì 1: ba bộ, 36 câu máy chấm và một đoạn văn, câu nào cũng có câu thay, 216 câu. Kiến thức Núi 3, 4 và bốn câu học kì 1. Bộ nào cũng có bốn câu mệnh đề quan hệ, câu hỏi có hay không, suggest, advise, although hoặc so ... that.
+
+| | Bộ 1 | Bộ 2 | Bộ 3 |
+|---|---|---|---|
+| Nghe hai người | Mike kể mười ngày ở nhà dân tại Canada, mùa tuyết | Trả máy in: in ra toàn voi hồng | Peter viết thư cho bạn ở Ấn Độ, chưa gặp bao giờ |
+| Nghe một người | Dì của Mai lái xe tải chở cá ban đêm (đúng sai) | Lời chào trên chuyến tàu đêm (điền chữ, số) | Cả toà nhà tắt đèn một tiếng (đúng sai) |
+| Điền chỗ trống | Three dishes for three people: thực đơn không đọc được | Who took the eggs?: ai lấy trứng ban đêm | Ten oranges: để lại mười quả trên cây |
+| Đọc hiểu | Walks on the beach: đếm rùa biển | One hundred and twenty steps: người giữ hải đăng | Tea without words: quán không ai gọi phục vụ |
+| Đoạn văn | Một việc nhỏ em làm để giúp Trái Đất | Một nơi em muốn tới | Một người có nghề em quý |
+| Bài mẫu đủ điểm | Nhặt chai cũ với chị sáng Chủ nhật | Đi Huế với bà | Dì làm tóc |
+| Bài mẫu một nửa | Tắt đèn khi ra khỏi phòng | Đi Đà Nẵng | Chú thợ máy |
+
+Hai vòng rà, một người làm thử trọn cả 216 câu, một người giải lại mọi câu đổi sau cùng: không lệch đáp án câu nào. Chấm thử thang hai lượt, mỗi lượt hai người mới: cả 18 bài khớp nhau và khớp khoá. Người làm thử ước em yếu hết 39 đến 42 phút cho phần trên máy, 11 đến 14,5 phút cho đoạn văn. Bộ 2 nhỉnh hơn hai bộ kia chừng nửa điểm vì bài nghe phải điền chữ.
+
+### Kiểm tra cuối năm (mã `kt-anh-nam`)
+
+Ba bộ, mỗi bộ 40 câu trắc nghiệm, câu nào cũng có câu thay, 240 câu, kiến thức cả sáu núi. 60 phút, một mạch, hết giờ tự nộp, máy chấm đủ 10 điểm, không viết vở. Khuôn từng câu ở SOAN-BAI.md mục 8.
+
+| | Bộ 1 | Bộ 2 | Bộ 3 |
+|---|---|---|---|
+| Nghe hai người | Ben gãy răng vì cắn nắp chai, gọi phòng khám | Nam và Mai tìm quà chia tay cô Hoa | Quả dưa 22 kí của Hung ở hội chợ |
+| Nghe một người | Trạm xe đạp mới của thị trấn | Đồng hồ nhà ga chạy nhanh mười phút (đúng sai) | Bà làm mũ cho em bé mới sinh |
+| Điền thông báo | Star night at school | Whose bag is this? | Sorry, the café is closed! |
+| Điền đoạn | The umbrella shelf: giá ô dùng chung | A week without sugar: bố nhịn đường | The rooster that got up too early: gà gáy lúc ba giờ |
+| Đọc hiểu | The box behind the wall: chiếc hộp trong tường | The bus with no wheels: cả đoàn đi bộ tới trường | The green bench: ghế dành cho người muốn nói chuyện |
+| Xếp đoạn | Bà cụ ba cái túi; bánh bị chó ăn | Máy hút bụi ăn tất của ông; diều mắc cây | Con chim học nói; bà đi máy bay lần đầu |
+| Câu kết | Rạp phim cũ; ngày đầu ở trường mới | Chiếc xe đạp mười tuổi; ảnh đầu tiên của bà | Bác tài thuộc tên cả xe; mưa trên mái tôn |
+
+Ba vòng rà, một người làm thử trọn cả 240 câu, một người giải lại mọi câu đổi sau cùng: không lệch đáp án câu nào. Em yếu làm hết chừng 50 phút. Trắc nghiệm nên điểm dễ cao: mò hết được khoảng 2,7, nắm nửa kiến thức khoảng 6,5; bố mẹ xem điểm nên biết điều ấy.
 
 ## Việc còn treo
 
@@ -1240,7 +1270,7 @@ Sáu vòng rà, một người làm thử trọn cả 216 câu, không lệch đ
 - Phím máy tính cầm tay dạy ở núi Tỉ số lượng giác (lg2 ý c) và núi Đường tròn (dt5 ý a) chưa được bấm thử trên máy thật: đưa máy về chế độ độ (Deg), SHIFT rồi sin, cos, tan để tìm góc, phím °'" để ra độ, phút, giây, phím π.
 - Phím máy tính cầm tay dạy ở núi Căn bậc hai, căn bậc ba chưa được bấm thử trên máy thật: phím S⇔D (có đời máy là FORMAT) để đổi căn ra số thập phân ở cb1 ý b, SHIFT rồi phím dấu căn để tính căn bậc ba ở cb7 ý b.
 - Trang Phụ huynh, mục Bài học, môn Toán nay có 13 dòng núi, dài gần ba màn điện thoại. Có thể chia "Lớp 6 đến 8" và "Lớp 9" như tấm chọn núi. Là đổi bố cục nên phải vẽ cho anh xem trước.
-- Mỗi mạch thêm chừng 10 MB tiếng, nhiều mạch thì lần tải đầu sẽ nặng (thêm Núi 5, 6 và kiểm tra học kì 1 Tiếng Anh 9 là 18974 file, 410 MB; thêm Núi 2, 3, 4 Tiếng Anh 9 là 17944 file, 385 MB; Núi 1 Tiếng Anh 9 là 15085 file, 329 MB; thêm Núi 5, 6, 7 Văn 9 là 14198 file, 311 MB; thêm lời chào đầu bài là 13188 file, 286 MB; thêm Núi 2, 3, 4 Văn 9 là 12611 file, 273 MB; Núi 1 Văn 9 là 11612 file, 249 MB; 30/12/2026, sau chín núi Toán 9 và ba bài kiểm tra: 11274 file, 241 MB, máy mới tải từ trang thật mất 28 phút, trước đó vài giờ là 25 phút; lúc 223 MB mất 22 phút, 197 MB là 20 phút, 173 MB là 24 phút, lúc còn 164 MB là 18 phút, 151 MB là 16 phút, 113 MB là 11 phút; iPad đang dùng chỉ tải phần mới). Có thể chỉ tải mạch đang học và mạch kế tiếp, đổi lại mở mạch chưa tải lúc mất mạng thì không có tiếng. Mới là đề xuất, làm thì phải hỏi anh.
+- Mỗi mạch thêm chừng 10 MB tiếng, nhiều mạch thì lần tải đầu sẽ nặng (thêm kiểm tra học kì 2, cuối năm Tiếng Anh 9 là 18988 file, 412 MB; thêm Núi 5, 6 và kiểm tra học kì 1 Tiếng Anh 9 là 18974 file, 410 MB; thêm Núi 2, 3, 4 Tiếng Anh 9 là 17944 file, 385 MB; Núi 1 Tiếng Anh 9 là 15085 file, 329 MB; thêm Núi 5, 6, 7 Văn 9 là 14198 file, 311 MB; thêm lời chào đầu bài là 13188 file, 286 MB; thêm Núi 2, 3, 4 Văn 9 là 12611 file, 273 MB; Núi 1 Văn 9 là 11612 file, 249 MB; 30/12/2026, sau chín núi Toán 9 và ba bài kiểm tra: 11274 file, 241 MB, máy mới tải từ trang thật mất 28 phút, trước đó vài giờ là 25 phút; lúc 223 MB mất 22 phút, 197 MB là 20 phút, 173 MB là 24 phút, lúc còn 164 MB là 18 phút, 151 MB là 16 phút, 113 MB là 11 phút; iPad đang dùng chỉ tải phần mới). Có thể chỉ tải mạch đang học và mạch kế tiếp, đổi lại mở mạch chưa tải lúc mất mạng thì không có tiếng. Mới là đề xuất, làm thì phải hỏi anh.
 
 - **Thông báo trên màn hình chờ iPhone khi cháu nộp bài** (anh hỏi 27/12/2026, chưa làm, chờ anh chốt). Làm được bằng thông báo của chính app (Web Push): bố mẹ thêm app vào màn hình chính iPhone, cần iOS 16.4 trở lên, rồi bấm cho phép. Phải có thêm một trạm gửi nhỏ trên mạng vì app không có máy chủ, anh tự tạo tài khoản. Lời báo không ghi tên cháu. Không dùng ntfy.sh được, nơi ấy chặn trang web khác gửi tới.
 - Giọng cô Đoan Trang nói chung anh đã nghe, ổn (27/12/2026). Còn nhờ anh nghe riêng: ở núi 2 mấy chữ miền Trung mô, tê, răng, rứa (tv8 ý c), các từ láy (tv1 ý a, tv8 ý a), câu "ăn những hai bát" (tv8 ý b).
@@ -1256,9 +1286,9 @@ Sáu vòng rà, một người làm thử trọn cả 216 câu, không lệch đ
 - Nhờ anh nghe thử ở Núi 4 Tiếng Anh 9: 19 từ, 12 câu trong trang "Nghe thử Tiếng Anh 9 núi 4.html" (threat, orbit, appreciate, leaflet, sew, vocational...). Thêm các câu kể lên giọng ở mn7, mn8 ý a như "He is a surgeon?": giọng mẫu không lên giọng, bài dạy bằng mũi tên, nhờ anh nghe xem có chướng tai không.
 - Nhờ anh nghe thử Núi 5 Tiếng Anh 9: trang "Nghe thử Tiếng Anh 9 núi 5.html", 2 câu mẫu máy nghe chưa ra và 10 lời cô có mẩu đuôi chữ đứng một mình (ment, al, ous, ed, ing, en, ise, un, im, dis).
 - Nhờ anh nghe thử Núi 6 Tiếng Anh 9: trang "Nghe thử Tiếng Anh 9 núi 6.html", từ guitar, cặp "live, lived", "at quarter past nine", và 18 bài nghe đọc chậm. Để ý: Mr Cook đánh vần C, double O, K; eighteen với eighty ở lớp nấu ăn; lời nhắn chuyến cắm trại nhanh hơn các bài khác.
-- Nhờ anh nghe thử sáu bài nghe của kiểm tra học kì 1: trang "Nghe thử Tiếng Anh 9 kiểm tra học kì 1.html". Đọc chậm hơn câu mẫu (chừng 145 chữ một phút), nghỉ dài hơn giữa các câu: nghe xem có tự nhiên không.
-- Bài nghe tối đa hai lượt chưa thử trên iPad thật: rút tai nghe, có cuộc gọi, gọi Siri giữa chừng thì app phải cho nghe tiếp, không mất lượt. Cháu làm thật bài học kì 1 xem có kịp 45 phút không: người làm thử ước em yếu hết 38 đến 42 phút.
-- Núi 2 đến Núi 6 và kiểm tra học kì 1 Tiếng Anh 9 chưa có thầy cô tiếng Anh đọc, chưa thử trên iPad thật; người rà, người học thử, người chấm thử đều là máy.
+- Nhờ anh nghe thử các bài nghe của ba bài kiểm tra, mỗi bài sáu đoạn: trang "Nghe thử Tiếng Anh 9 kiểm tra học kì 1.html", "... học kì 2.html", "... cuối năm.html". Ba chỗ máy nghe lại không chắc, nhờ anh để ý: "Fantastic!" ở bài Mike đi Canada, "Never!" và câu có "cut it tomorrow" ở bài quả dưa của Hung. Đọc chậm hơn câu mẫu (chừng 145 chữ một phút), nghỉ dài hơn giữa các câu: nghe xem có tự nhiên không.
+- Bài nghe tối đa hai lượt chưa thử trên iPad thật: rút tai nghe, có cuộc gọi, gọi Siri giữa chừng thì app phải cho nghe tiếp, không mất lượt. Cháu làm thật xem có kịp giờ không: người làm thử ước em yếu hết 38 đến 42 phút trong 45 ở hai bài học kì, chừng 50 phút trong 60 ở bài cuối năm.
+- Núi 2 đến Núi 6 và ba bài kiểm tra Tiếng Anh 9 chưa có thầy cô tiếng Anh đọc, chưa thử trên iPad thật; người rà, người học thử, người chấm thử đều là máy.
 - Tám câu phân biệt âm ở núi Câu đầu tiên (ca3 đến ca6, ca9) có từ máy nghe chưa chắc: hand, learn, surf, bird, turn, under, kitchen, banana, cook, put, good. Anh nghe thấy rõ thì thôi, chưa rõ thì thay bằng từ trong danh sách ở NUI-TIENG-ANH.md mục 4, núi 2 đã thay.
 - Nhờ anh nghe thử ở núi Viết bài bảy câu hỏi ngắn máy đọc nhanh hơn hẳn các câu khác: vb1 ý b nhịp 3, vb2 ý c nhịp 3, vb3 ý b nhịp 3, vb4 ý b nhịp 2, vb5 ý c nhịp 5, vb6 ý a nhịp 6, vb9 ý a nhịp 5.
 

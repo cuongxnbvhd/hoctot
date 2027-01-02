@@ -1,6 +1,6 @@
 # Làm một núi Tiếng Anh
 
-Cả năm núi lớp 6 đến 8 đã xong (29/12/2026), lớp 9 đủ sáu núi: Núi 1 (ns1 đến ns9), Núi 2 (xn1 đến xn10), Núi 3 (dk1 đến dk10), Núi 4 (mn1 đến mn9), Núi 5 (dc1 đến dc8), Núi 6 (td1 đến td8), mỗi núi một bài thi, và bài kiểm tra học kì 1 `kt-anh-hk1` (02/01/2027). Còn kiểm tra học kì 2 và cuối năm. Sổ này dùng cho hai việc: **sửa bài đã có** (bước 2, bước 4, bước 5 và mục 4) và **làm tiếp lớp 9**. Anh đã duyệt danh sách chặng của cả sáu núi lớp 9 (LO-TRINH.md mục "Tiếng Anh 9"), nên cứ làm trọn núi theo sổ này, xong mới báo anh và hỏi một điều duy nhất: có đẩy lên mạng không. Chuẩn soạn riêng của lớp 9 ở SOAN-BAI.md mục 15. **Lớp 9 rà hai vòng rồi làm thử**, cách làm ở bước 3.
+Cả năm núi lớp 6 đến 8 đã xong (29/12/2026), lớp 9 đủ sáu núi: Núi 1 (ns1 đến ns9), Núi 2 (xn1 đến xn10), Núi 3 (dk1 đến dk10), Núi 4 (mn1 đến mn9), Núi 5 (dc1 đến dc8), Núi 6 (td1 đến td8), mỗi núi một bài thi, và ba bài kiểm tra `kt-anh-hk1`, `kt-anh-hk2`, `kt-anh-nam` (02/01/2027). Vậy là đủ. Sổ này từ nay chủ yếu để **sửa bài đã có** (bước 2, bước 4, bước 5 và mục 4). Anh đã duyệt danh sách chặng của cả sáu núi lớp 9 (LO-TRINH.md mục "Tiếng Anh 9"), nên cứ làm trọn núi theo sổ này, xong mới báo anh và hỏi một điều duy nhất: có đẩy lên mạng không. Chuẩn soạn riêng của lớp 9 ở SOAN-BAI.md mục 15. **Lớp 9 rà hai vòng rồi làm thử**, cách làm ở bước 3.
 
 Anh đã chốt: **Opus soạn, Opus khác rà**. Nếu phiên này không chạy bằng Opus thì báo anh một câu để anh đổi, trước khi soạn.
 
@@ -273,6 +273,13 @@ Máy không bắt được những lỗi này, chỉ có đọc lại mới th�
 - Xem ảnh `--cau` đừng lướt: núi 2 có bốn lỗi chỉ ảnh mới lộ (dấu hỏi thừa, mất vạch gạch chân, bàn phím tụt, bảng không khớp lời).
 - Thư mục tạm mất khi khởi động lại máy. Bài đã ghi ra JSON và đã commit thì không mất.
 - Đường dẫn trên máy này có tên riêng. Đừng để đường dẫn đầy đủ lọt vào file nào trong kho.
+- Lời hỏi cũng chỉ dùng chữ đã dạy: bài học gọi chỗ trống là **gap**, đề học kì 1 lại hỏi "blank". Nay cả ba bài kiểm tra hỏi một lời: "Choose the best answer for gap (1)."
+- Em gõ sai thì app hiện dòng **đầu** của `dap` làm câu mẫu, mở cả chữ trong `[ ]`. Nên dòng đầu là câu gọn, tự nhiên nhất, cách viết dài hơn để dòng sau.
+- Câu xếp đoạn, chọn câu kết trong bài kiểm tra: cả đoạn nằm trong đề, app tự thu chữ khi dài hơn màn. Giữ bốn câu xếp dưới 60 chữ thì cầm ngang thấy đủ bốn ô.
+- Câu gõ viết lại trên điện thoại: lời đề ba dòng, chừng 27 chữ cái một dòng, dài hơn là mất phím dấu cách. "Join the two sentences." chứ không thêm "into one".
+- Lời đề tiếng Việt của đoạn văn chỉ bố mẹ thấy. Điều cháu cần biết thì phải có trong lời đề tiếng Anh.
+- Thang chấm nói cả chuyện con chép bài đọc, và câu có because mà nói chuyện khác: hai người chấm thử nào cũng phân vân ở đó.
+- Ba ô đúng mà câu thứ tư là câu duy nhất có chữ chỉ thời gian, hay một chữ làm ô sai ở năm đề liền (urgent): em đoán ra mà không cần đọc. Soạn đủ ba bộ thì đếm lại cả ba.
 
 ## 5. Lời giao cho người rà
 

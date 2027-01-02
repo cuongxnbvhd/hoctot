@@ -15,7 +15,6 @@ import { phanCua } from '../hoc-lieu.js';
 import { chuBai } from './bai-doc.js';
 import { moAnh } from './nhan-xet.js';
 import GHEP from '../dang-cau/ghep-cau.js';
-import { cauGhep } from '../cau-chu.js';
 
 const BUOC = { chon: 'Chọn ý', ghep: 'Ghép câu', vo: 'Viết vào vở', soat: 'Tự soát bài', chup: 'Chụp trang vở' }, BUOC_DAI = { chon: 'Chọn đề', doc: 'Đọc bài mẫu', dany: 'Dàn ý', doan: 'Viết từng đoạn', soat: 'Tự soát bài', chup: 'Chụp trang vở' }, BUOC_TOAN = { doc: 'Xem bài mẫu', doan: 'Giải vào vở', soat: 'Dò lại bài', chup: 'Chụp trang vở' };
 const TRANG = 6;      // bài dài chụp được nhiều nhất chừng này trang

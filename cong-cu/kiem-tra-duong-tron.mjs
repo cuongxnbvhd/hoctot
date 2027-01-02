@@ -6,7 +6,7 @@
 //   "3^2 + 4^2 = 5^2"   chỉ ở câu bốn ý: ý ấy đúng khi đẳng thức, phép so sánh này đúng
 //   câu ghép thì "dt" là danh sách, mỗi cặp một mục
 // Số không được có dấu cách bên trong khi viết ở diem, duong, hai-tron.
-import { bang, doc, dungKhong, gan, lamTronSo, nhan, raChuoi, soSanh, tinh } from '../app/cong-thuc.js';
+import { bang, dungKhong, gan, lamTronSo, nhan, raChuoi, soSanh, tinh } from '../app/cong-thuc.js';
 import { dai, doCung, lech, tru } from '../app/hinh-phang.js';
 import { noiDung } from '../app/tao-cau.js';
 import { lamTron } from './kiem-tra-can.mjs';

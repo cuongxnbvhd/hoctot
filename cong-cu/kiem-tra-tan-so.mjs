@@ -9,7 +9,7 @@
 //   lựa chọn là nhóm [150; 155) thì dùng lo, hi, hoi phải ra đúng, sai.
 //   Lựa chọn là tập hợp thì máy so với cả không gian mẫu (hoi: "Omega") hoặc với tập các kết quả thuận lợi (hoi: "tap(E)").
 //   Câu ghép, câu bốn ý: mỗi vế, mỗi ý một biểu thức, để ở "cap" (danh sách) hoặc "ks" của từng ý.
-import { cacBien, doc, dungKhong, raChuoi, tinh } from '../app/cong-thuc.js';
+import { cacBien, doc, tinh } from '../app/cong-thuc.js';
 import { noiDung } from '../app/tao-cau.js';
 import { HINH_TAN_SO, oHop } from '../app/hinh-tan-so.js';
 

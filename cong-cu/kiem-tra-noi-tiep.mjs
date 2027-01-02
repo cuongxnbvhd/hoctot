@@ -8,7 +8,7 @@
 //   "kt" ở từng ý đúng sai là khẳng định để máy xét ý ấy; không ghi thì máy đọc khẳng định ngay trong lời của ý
 //   "nt": "giu 6"   phép quay nào giữ nguyên lục giác đều: máy xét số độ trong từng lựa chọn, từng ý
 // Chạy riêng "node cong-cu/kiem-tra-noi-tiep.mjs nt1": kể những khẳng định máy không đọc được.
-import { bang, doc, lamTronSo, tinh } from '../app/cong-thuc.js';
+import { bang, doc, tinh } from '../app/cong-thuc.js';
 import { cacDiem, dai, doCung, gocDo, lech, tru } from '../app/hinh-phang.js';
 import { noiDung } from '../app/tao-cau.js';
 import { lamTron } from './kiem-tra-can.mjs';

@@ -8,7 +8,6 @@ import { congThucTrong, noiDung } from '../app/tao-cau.js';
 const CO_CAN = /(?:sqrt|cbrt)\(/, HE = /he\(/;
 export const coCan = (c) => { const s = JSON.stringify(c); return !HE.test(s) && (CO_CAN.test(s) || !!c.dk || !!c.tap || /\^2/.test(c.pt)); };
 const laQH = (p) => { try { const n = doc(p); return n.k === 'qh' && n.ve.every(Boolean) && !/[?']/.test(p) ? n : null; } catch (e) { return null; } };
-const tachDk = (s) => (s ? s.split(';').map((x) => x.trim()).filter(Boolean) : []);
 
 // Các điều kiện viết bằng lời trong một dòng: sau chữ "với", "khi", "điều kiện"..., nối tiếp nhau bằng dấu phẩy hay chữ "và"
 export function dieuKien(s) {

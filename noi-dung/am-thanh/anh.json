@@ -1,6 +1,6 @@
 {
 "giong": "Ngọc Huyền",
-"nhip": 0.672,
+"nhip": 0.665,
 "loi": {
 "Muốn kể thì phải có chữ đã. Ba chữ đầu tiên này, chữ nào hợp với bạn em? Em nghe rồi nhẩm theo nhé.": {
 "f": "anh/274d8caee6.mp3",
@@ -51264,26 +51264,6 @@
 ]
 ]
 },
-"Chuyện xưa với chuyện nay cũng là một kiểu đổi. Nghe [used to] là biết bây giờ khác rồi.": {
-"f": "anh/a8724d60bd.mp3",
-"d": 4.6,
-"m": [
-[
-10,
-2.78
-]
-]
-},
-"Chuẩn đấy! Lái xe là chuyện hồi xưa, giờ bố đi bộ rồi.": {
-"f": "anh/e8d254ccbe.mp3",
-"d": 3.58,
-"m": [
-[
-2,
-1.04
-]
-]
-},
 "Ừ, sai rồi. Câu hỏi nói chuyện bây giờ mà.": {
 "f": "anh/b994679817.mp3",
 "d": 2.56,
@@ -51291,16 +51271,6 @@
 [
 3,
 1.3
-]
-]
-},
-"[Used to] kể chuyện hồi xưa. Còn bây giờ bố đi làm bằng gì?": {
-"f": "anh/9fb06adb20.mp3",
-"d": 3.4,
-"m": [
-[
-6,
-1.91
 ]
 ]
 },
@@ -51449,16 +51419,6 @@
 [
 9,
 2.4
-]
-]
-},
-"Hai số cùng vang lên thì nhớ bài gọi món hôm trước: gạch chữ cũ, lấy chữ sau. Nhà cô ấy số mấy?": {
-"f": "anh/d46ec2f3c7.mp3",
-"d": 6.08,
-"m": [
-[
-18,
-5.1
 ]
 ]
 },
@@ -51684,16 +51644,6 @@
 ]
 ]
 },
-"Ra rồi, phòng mười. Một chỗ là hồi xưa, một chỗ là hàng xóm thôi.": {
-"f": "anh/e55eb090d9.mp3",
-"d": 4.25,
-"m": [
-[
-4,
-1.0
-]
-]
-},
 "Chỗ này nằm bên cạnh thôi em. Nghe chữ [now] nhé.": {
 "f": "anh/c67376591e.mp3",
 "d": 2.93,
@@ -51701,16 +51651,6 @@
 [
 7,
 2.03
-]
-]
-},
-"[Used to] kể chuyện hồi xưa mà em. Nghe chữ [now] nhé.": {
-"f": "anh/78048f66b5.mp3",
-"d": 3.0,
-"m": [
-[
-8,
-2.17
 ]
 ]
 },
@@ -53193,30 +53133,6 @@
 ]
 ]
 },
-"Ơ, sáu tấm ảnh mà có mỗi một cái áo à? Bài Viết đoạn, viết thư, phần một: một cái khung một trăm chữ, dùng cho sáu đề hay gặp.": {
-"f": "anh/635f315190.mp3",
-"d": 8.25,
-"m": [
-[
-11,
-2.67
-]
-]
-},
-"Hà đi chơi xa, vội quá chỉ nhét được một cái áo xanh. Hôm thì quàng khăn, hôm cài nơ, hôm khoác áo của bố. Ai cũng hỏi: mang mấy va li đấy?": {
-"f": "anh/b70f55d7ea.mp3",
-"d": 8.79,
-"m": [
-[
-13,
-3.59
-],
-[
-25,
-6.88
-]
-]
-},
 "Đề viết cũng thế. Đây là sáu đề hay gặp nhất. Em nghĩ xem chúng giống nhau ở chỗ nào?": {
 "f": "anh/159d7a2574.mp3",
 "d": 5.15,
@@ -53319,16 +53235,6 @@
 ]
 ]
 },
-"Cùng cái khung, nhưng đề khác thì áo của động từ khác. Nhìn đề là chọn được áo ngay.": {
-"f": "anh/f9cf5876cc.mp3",
-"d": 4.91,
-"m": [
-[
-12,
-3.52
-]
-]
-},
 "Chọn áo cho đề này nhé.": {
 "f": "anh/1acb2442c8.mp3",
 "d": 1.25,
@@ -53384,20 +53290,6 @@
 ]
 ]
 },
-"Đề bắt viết thư thì sao? Vẫn cái khung ấy, khoác thêm áo ngoài: chào ở đầu, hỏi thăm một câu, tạm biệt ở cuối. Thư năm ngón tay em biết rồi.": {
-"f": "anh/3ceeee9080.mp3",
-"d": 8.9,
-"m": [
-[
-6,
-1.7
-],
-[
-25,
-7.61
-]
-]
-},
 "Dòng nào để ở cuối thư cho bạn?": {
 "f": "anh/7d33756ffb.mp3",
 "d": 1.64,
@@ -53427,20 +53319,6 @@
 "f": "anh/2fd3c1feb8.mp3",
 "d": 2.73,
 "m": []
-},
-"Hà khoe ảnh, em trai chỉ ngay một vết tương ớt: tấm nào cũng có! Áo dùng nhiều thì phải giặt, bài viết xong thì phải soát. Chuyện ấy để phần hai nhé.": {
-"f": "anh/a931993f17.mp3",
-"d": 9.1,
-"m": [
-[
-15,
-4.64
-],
-[
-27,
-7.95
-]
-]
 },
 "Nửa điểm! Bài này tớ cho đúng nửa điểm thôi! Bài Viết đoạn, viết thư, phần hai: tự soát bài của mình, năm chỗ hay mất điểm.": {
 "f": "anh/a0e221c926.mp3",
@@ -53681,16 +53559,6 @@
 ]
 ]
 },
-"Lỗi hay gặp nữa là soi năm chỗ cùng một lúc, thành ra chẳng thấy gì. Năm lượt, mỗi lượt chưa tới nửa phút, vẫn nhanh hơn viết lại.": {
-"f": "anh/f2d5af4250.mp3",
-"d": 7.83,
-"m": [
-[
-16,
-4.28
-]
-]
-},
 "Nam sửa xong, cô cho trọn điểm. Nam mừng quá, phê thêm vào bài: bạn này tiến bộ vượt bậc, đề nghị thưởng kem! Giờ em làm cô giáo nhé.": {
 "f": "anh/9687a2ddb5.mp3",
 "d": 9.12,
@@ -53702,6 +53570,730 @@
 [
 24,
 6.64
+]
+]
+},
+"Chuyện xưa với chuyện nay cũng là một kiểu đổi. Nghe [last year] rồi nghe [but now] là biết bây giờ khác rồi.": {
+"f": "anh/37bf445144.mp3",
+"d": 5.3,
+"m": [
+[
+10,
+2.63
+]
+]
+},
+"Chuẩn đấy! Lái xe là chuyện năm ngoái, giờ bố đi bộ rồi.": {
+"f": "anh/86e548841e.mp3",
+"d": 3.92,
+"m": [
+[
+2,
+1.04
+]
+]
+},
+"Lái xe là chuyện năm ngoái. Còn bây giờ bố đi làm bằng gì?": {
+"f": "anh/6c1dcbbb5c.mp3",
+"d": 3.29,
+"m": [
+[
+6,
+1.86
+]
+]
+},
+"Hai số cùng vang lên thì nhớ bài gọi món hôm trước: gạch chữ cũ, lấy chữ sau. Riêng nghe chữ [not] thì bỏ số đứng sau nó. Nhà cô ấy số mấy?": {
+"f": "anh/aa6ec27088.mp3",
+"d": 8.78,
+"m": [
+[
+18,
+5.2
+],
+[
+28,
+7.79
+]
+]
+},
+"Ra rồi, phòng mười. Một chỗ là năm ngoái, một chỗ là hàng xóm thôi.": {
+"f": "anh/14f6a24b9d.mp3",
+"d": 4.28,
+"m": [
+[
+4,
+1.01
+]
+]
+},
+"Chỗ này là của năm ngoái mà em. Nghe chữ [now] nhé.": {
+"f": "anh/d970bcf805.mp3",
+"d": 3.14,
+"m": [
+[
+8,
+2.26
+]
+]
+},
+"Ơ, sáu tấm ảnh mà có mỗi một cái mũ à? Bài Viết đoạn, viết thư, phần một: một cái khung một trăm chữ, dùng cho sáu đề hay gặp.": {
+"f": "anh/6868134102.mp3",
+"d": 7.37,
+"m": [
+[
+11,
+2.69
+]
+]
+},
+"Hà đi chơi xa, vội quá chỉ nhét được một cái mũ vải. Hôm thì cài nơ, hôm gắn bông hoa, hôm quấn khăn. Ai cũng hỏi: mang mấy cái mũ đấy?": {
+"f": "anh/be0fbe148e.mp3",
+"d": 8.58,
+"m": [
+[
+13,
+3.52
+],
+[
+24,
+6.63
+]
+]
+},
+"Bốn câu của một ý lấy đâu ra? Nói việc gì, vì sao. Kể một chuyện thật. Rồi sao nữa? Lúc ấy em thấy thế nào? Thế là đủ bốn.": {
+"f": "anh/1f560a769a.mp3",
+"d": 8.95,
+"m": [
+[
+8,
+2.06
+],
+[
+13,
+4.12
+],
+[
+17,
+5.34
+],
+[
+20,
+6.57
+],
+[
+26,
+8.13
+]
+]
+},
+"Cùng cái khung, nhưng đề khác thì áo của động từ khác. Đề hỏi nên làm gì thì có [should], [can], động từ sau đó để nguyên.": {
+"f": "anh/c9549cf39c.mp3",
+"d": 6.48,
+"m": [
+[
+12,
+2.92
+]
+]
+},
+"Đề bắt viết thư thì sao? Vẫn cái khung ấy, bỏ thêm vào phong bì: chào ở đầu, hỏi thăm một câu, tạm biệt ở cuối. Thư năm ngón tay em biết rồi.": {
+"f": "anh/402a39f74e.mp3",
+"d": 8.75,
+"m": [
+[
+6,
+1.77
+],
+[
+26,
+7.4
+]
+]
+},
+"Hà khoe ảnh, em trai chỉ ngay một vết tương ớt: tấm nào cũng có! Mũ đội nhiều thì phải giặt, bài viết xong thì phải soát. Chuyện ấy để phần hai nhé.": {
+"f": "anh/96c0dc4f55.mp3",
+"d": 9.33,
+"m": [
+[
+15,
+4.66
+],
+[
+27,
+8.13
+]
+]
+},
+"Lỗi hay gặp nữa là soi năm chỗ cùng một lúc, thành ra chẳng thấy gì. Đủ năm lượt hết chừng năm phút. Phòng thi còn ít giờ thì soi chỗ một, chỗ hai trước.": {
+"f": "anh/a5fb266248.mp3",
+"d": 9.01,
+"m": [
+[
+16,
+4.24
+],
+[
+23,
+6.18
+]
+]
+},
+"Bố ơi, hai cái va li chưa lên xe mà cốp đã đầy ắp rồi! Bài Làm trọn một đề, phần một: sáu mươi phút, chia cho phần nào bao nhiêu?": {
+"f": "anh/44522d6568.mp3",
+"d": 8.16,
+"m": [
+[
+15,
+4.03
+]
+]
+},
+"Nhà Nam về quê. Nam nhanh tay xếp đồ trước: gối ôm, cái diều, con gấu bông, sáu quả bóng. Đóng cốp cái rầm! Quay lại, hai cái va li vẫn đứng dưới sân.": {
+"f": "anh/ca29b1a398.mp3",
+"d": 9.82,
+"m": [
+[
+4,
+1.33
+],
+[
+20,
+6.1
+],
+[
+24,
+7.46
+]
+]
+},
+"Phải dỡ ra xếp lại từ đầu. Theo em thì cho món nào lên trước, món nào lên sau?": {
+"f": "anh/d936dc180b.mp3",
+"d": 4.78,
+"m": [
+[
+7,
+2.02
+]
+]
+},
+"Va li lên trước, gấu bông nhét vào kẽ. Đề thi cũng vậy: xem món nào to đã. Đề học kì của mình có năm món thế này.": {
+"f": "anh/5022bd46d1.mp3",
+"d": 7.73,
+"m": [
+[
+9,
+3.22
+],
+[
+18,
+4.39
+]
+]
+},
+"Đề lớp chín khác đề lớp tám nên mình chia lại: bốn mươi lăm phút trên máy, mười lăm phút viết vở. Vào giờ là em chép mấy con số này ra nháp.": {
+"f": "anh/8f4926e556.mp3",
+"d": 8.16,
+"m": [
+[
+22,
+6.05
+]
+]
+},
+"Nam làm phần Ngôn ngữ đã hết bảy phút, mà còn hai câu nghĩ mãi chưa ra. Nam nên làm gì?": {
+"f": "anh/c589a59279.mp3",
+"d": 5.47,
+"m": [
+[
+17,
+4.59
+]
+]
+},
+"Xếp đồ khéo đấy! Ghi số hai câu này ra nháp, lát nữa quay lại.": {
+"f": "anh/6c01147b56.mp3",
+"d": 4.33,
+"m": [
+[
+4,
+1.78
+]
+]
+},
+"Phải rồi, có sẵn một đáp án, có số câu ngoài nháp để quay lại.": {
+"f": "anh/c77bfdc4a9.mp3",
+"d": 4.01,
+"m": []
+},
+"Nghĩ tiếp thì phần Đọc mất giờ. Hai câu này được bao nhiêu điểm nào?": {
+"f": "anh/767252f362.mp3",
+"d": 3.52,
+"m": [
+[
+7,
+2.01
+]
+]
+},
+"Trống thì chắc chắn không có điểm. Còn cách nào hay hơn không?": {
+"f": "anh/fa2c1d12b4.mp3",
+"d": 3.35,
+"m": [
+[
+7,
+2.09
+]
+]
+},
+"Phần Nghe làm đầu tiên, lúc tai còn tươi. Mỗi bài nghe được hai lần. Nhưng khoan bấm loa vội, đọc câu hỏi trước đã.": {
+"f": "anh/8f53a58f3b.mp3",
+"d": 6.76,
+"m": [
+[
+9,
+2.94
+],
+[
+15,
+4.66
+]
+]
+},
+"Đề thật mở đầu bằng mấy câu lệnh tiếng Anh. Em nghe rồi nói theo cho quen tai.": {
+"f": "anh/b4564afe4a.mp3",
+"d": 4.3,
+"m": [
+[
+10,
+2.69
+]
+]
+},
+"Phần Đọc thì đi từ bài ngắn tới bài dài. Bài dài vẫn theo ba bước em đã học: câu hỏi trước, bài sau.": {
+"f": "anh/b298c79e7a.mp3",
+"d": 6.27,
+"m": [
+[
+10,
+2.51
+]
+]
+},
+"Trong bài dài có năm câu hỏi. Câu nào em để làm sau cùng?": {
+"f": "anh/4d0e13d819.mp3",
+"d": 3.32,
+"m": [
+[
+7,
+1.98
+]
+]
+},
+"Nhớ giỏi lắm! Làm xong mấy câu nhỏ là tự nhiên hiểu cả bài.": {
+"f": "anh/5dafa486d8.mp3",
+"d": 3.42,
+"m": [
+[
+3,
+1.28
+]
+]
+},
+"Chính nó. Ý chính thì phải đi hết bài mới thấy.": {
+"f": "anh/19d7128ed9.mp3",
+"d": 2.77,
+"m": [
+[
+2,
+0.98
+]
+]
+},
+"Câu này đề chỉ sẵn đoạn, làm trước được. Câu nào cần hiểu cả bài?": {
+"f": "anh/9fe1632803.mp3",
+"d": 4.11,
+"m": [
+[
+9,
+2.89
+]
+]
+},
+"Chi tiết thì tìm chữ là ra, làm trước được. Câu nào cần hiểu cả bài?": {
+"f": "anh/33254dc414.mp3",
+"d": 4.39,
+"m": [
+[
+10,
+3.2
+]
+]
+},
+"Mười lăm phút viết vở cũng chia ba phần. Mười câu, mỗi câu một phút. Viết câu ngắn thôi là kịp em ạ.": {
+"f": "anh/20fbd5c95e.mp3",
+"d": 6.2,
+"m": [
+[
+9,
+2.32
+],
+[
+15,
+4.77
+]
+]
+},
+"Lỗi đau nhất: mải cãi nhau với một câu đọc khó, hết giờ, đoạn văn bỏ trắng. Em so hai món này xem món nào là va li, rồi giữ sẵn giờ cho nó. Giữ giờ thôi, chứ không viết nó trước.": {
+"f": "anh/fe236b7eff.mp3",
+"d": 11.36,
+"m": [
+[
+17,
+4.06
+],
+[
+34,
+9.71
+]
+]
+},
+"Buổi viết vở chỉ còn mười phút mà Nam chưa có dàn ý. Nam nên làm gì?": {
+"f": "anh/31aed0055b.mp3",
+"d": 3.97,
+"m": [
+[
+13,
+3.07
+]
+]
+},
+"Tính giờ như người lớn! Một phút ấy đỡ cho em khoản viết rồi lại xoá.": {
+"f": "anh/57c751385f.mp3",
+"d": 3.69,
+"m": [
+[
+5,
+1.5
+]
+]
+},
+"Một phút thôi, mà dàn ý ngắn vẫn hơn không có.": {
+"f": "anh/36a49ad6f9.mp3",
+"d": 2.92,
+"m": []
+},
+"Viết luôn thì hay lạc đề, hay thiếu ý. Có cách nào vẫn nhanh mà chắc hơn?": {
+"f": "anh/feb971fe59.mp3",
+"d": 4.73,
+"m": [
+[
+9,
+3.15
+]
+]
+},
+"Kĩ quá thì không còn giờ viết. Còn có mười phút thôi em.": {
+"f": "anh/a220824e79.mp3",
+"d": 3.12,
+"m": [
+[
+7,
+1.93
+]
+]
+},
+"Xe lăn bánh, va li nằm gọn, gấu bông nhét kẽ vừa khít. Đi được một đoạn, mẹ hỏi: ơ, bố đâu? Bố còn đang khoá cổng! Đấy, xong rồi vẫn phải soát.": {
+"f": "anh/f7aad0d93a.mp3",
+"d": 9.79,
+"m": [
+[
+13,
+4.03
+],
+[
+22,
+6.98
+],
+[
+27,
+8.48
+]
+]
+},
+"Còn năm phút bù giờ! Chưa hết trận đâu, chạy đi! Bài Làm trọn một đề, phần hai: nghe lạc một câu thì sao, còn năm phút thì làm gì.": {
+"f": "anh/7861d5e935.mp3",
+"d": 8.22,
+"m": [
+[
+5,
+1.59
+],
+[
+11,
+2.81
+]
+]
+},
+"Lớp Nam đang thua một bàn. Trọng tài báo bù giờ năm phút. Đội bên kia tưởng xong, kéo nhau ra chụp ảnh ăn mừng. Thế là lớp Nam ghi liền hai bàn!": {
+"f": "anh/1511151ec0.mp3",
+"d": 8.62,
+"m": [
+[
+6,
+1.89
+],
+[
+13,
+3.69
+],
+[
+25,
+7.06
+]
+]
+},
+"Giờ thi cũng thế, lỡ một câu chưa phải là thua. Coi mỗi câu là một toa tàu: câu hai trôi mất thì đừng đuổi, nhảy lên toa sau, rình chữ gạch chân của câu ba.": {
+"f": "anh/204bbfde29.mp3",
+"d": 9.29,
+"m": [
+[
+11,
+3.27
+]
+]
+},
+"Thử nhé. Em lạc mất câu một rồi. Nghe đoạn này xem tàu đang ở toa nào.": {
+"f": "anh/96a0b0f0ff.mp3",
+"d": 4.42,
+"m": [
+[
+2,
+0.98
+],
+[
+8,
+2.65
+]
+]
+},
+"Nhảy lên toa giữa ngon lành! Nghe thấy [opens] là biết ngay.": {
+"f": "anh/087b301142.mp3",
+"d": 3.46,
+"m": [
+[
+6,
+1.91
+]
+]
+},
+"Toa giữa đấy. Chữ [opens] khớp với chữ gạch chân.": {
+"f": "anh/5221e531e1.mp3",
+"d": 2.84,
+"m": [
+[
+3,
+1.28
+]
+]
+},
+"Câu này hỏi giá vé. Loa có nói tới tiền không em?": {
+"f": "anh/95df39e96d.mp3",
+"d": 3.03,
+"m": [
+[
+5,
+1.65
+]
+]
+},
+"Câu này hỏi ngày nghỉ. Loa vừa nói tới mấy giờ cơ mà.": {
+"f": "anh/6618a81116.mp3",
+"d": 3.16,
+"m": [
+[
+5,
+1.59
+]
+]
+},
+"Nghe đủ hai lần mà vẫn bí thì đoán cho có lí. Em nhìn hai câu này xem chỗ trống cần loại chữ gì.": {
+"f": "anh/7385e74e27.mp3",
+"d": 5.47,
+"m": [
+[
+12,
+3.01
+]
+]
+},
+"Chỗ cần một giờ thì ghi một giờ, chỗ cần một món thì ghi một món. Đoán có lí vẫn hơn bỏ trắng.": {
+"f": "anh/e30c893b58.mp3",
+"d": 5.71,
+"m": [
+[
+16,
+4.27
+]
+]
+},
+"Giờ tới năm phút bù giờ. Đồng hồ sắp hết thì đếm từng giây, em đừng cuống. Cứ làm theo thứ tự này.": {
+"f": "anh/4b911bd2a1.mp3",
+"d": 6.26,
+"m": [
+[
+6,
+1.87
+],
+[
+17,
+5.13
+]
+]
+},
+"Còn đúng năm phút. Nam có hai câu trống, một câu dấu sao, ba câu viết lại chưa soát. Làm gì trước?": {
+"f": "anh/ac90c484f0.mp3",
+"d": 6.28,
+"m": [
+[
+4,
+1.4
+],
+[
+19,
+5.61
+]
+]
+},
+"Ghi bàn! Câu trống chắc chắn không có điểm, chọn một cái là có cơ hội.": {
+"f": "anh/e2d6daf4a7.mp3",
+"d": 4.23,
+"m": [
+[
+2,
+1.04
+]
+]
+},
+"Phải rồi, lấp chỗ trống trước đã, còn lại tính sau.": {
+"f": "anh/04afca4f64.mp3",
+"d": 3.44,
+"m": []
+},
+"Câu này đã có đáp án tạm rồi. Câu nào đang chưa có gì?": {
+"f": "anh/0a9dfe7c11.mp3",
+"d": 3.38,
+"m": [
+[
+8,
+2.21
+]
+]
+},
+"Ba câu này viết rồi, biết đâu đúng cả. Câu nào đang chưa có gì?": {
+"f": "anh/0355f2034f.mp3",
+"d": 4.19,
+"m": [
+[
+9,
+3.0
+]
+]
+},
+"Lúc soát hay ngứa tay đổi đáp án. Chỉ đổi khi ngón tay chỉ được vào chứng cứ. Còn thấy ngờ ngợ thì để yên.": {
+"f": "anh/3615f4dca2.mp3",
+"d": 6.3,
+"m": [
+[
+8,
+2.27
+],
+[
+18,
+4.86
+]
+]
+},
+"Nam đã chọn một đáp án. Giờ nhìn sang đáp án bên cạnh thấy cũng hay hay, mà hỏi vì sao thì không nói được. Nam nên làm gì?": {
+"f": "anh/a95e888fbb.mp3",
+"d": 7.63,
+"m": [
+[
+6,
+1.97
+],
+[
+25,
+6.76
+]
+]
+},
+"Giữ khung thành vững quá! Chưa có chứng cứ thì chưa đổi.": {
+"f": "anh/bf5b743235.mp3",
+"d": 3.17,
+"m": [
+[
+5,
+1.73
+]
+]
+},
+"Để yên là đúng. Ngờ ngợ chưa phải là lí do.": {
+"f": "anh/920309accd.mp3",
+"d": 2.79,
+"m": [
+[
+4,
+1.41
+]
+]
+},
+"Đổi thì phải nói được vì sao. Nam có nói được không?": {
+"f": "anh/3a2c407dc3.mp3",
+"d": 3.14,
+"m": [
+[
+7,
+2.12
+]
+]
+},
+"Trống thì chắc chắn mất điểm rồi em.": {
+"f": "anh/d6811cc2e5.mp3",
+"d": 1.7,
+"m": []
+},
+"Cuống lên thì mắt đọc mà đầu không hiểu. Đặt bút xuống, thở một hơi, tự nhủ hai câu này. Em nói theo nhé.": {
+"f": "anh/669435a39a.mp3",
+"d": 6.69,
+"m": [
+[
+9,
+2.18
+],
+[
+20,
+5.89
+]
+]
+},
+"Lỗi hay gặp: làm xong sớm là nộp luôn, y như đội chụp ảnh ăn mừng. Còn phút nào thì vẫn còn điểm để nhặt.": {
+"f": "anh/14d49c473d.mp3",
+"d": 6.73,
+"m": [
+[
+16,
+5.0
+]
+]
+},
+"Tấm ảnh ăn mừng ấy giờ treo ở phòng đội bên kia, bên dưới ghi: chưa hết giờ thì đừng chụp! Em vào làm phần còn lại của đề nhé.": {
+"f": "anh/938ca6d028.mp3",
+"d": 7.37,
+"m": [
+[
+21,
+5.74
 ]
 ]
 }
@@ -57348,11 +57940,81 @@
 "She is very funny.": "anh/me04ab7238d.mp3",
 "I like cats very much.": "anh/m2cb81edfb9.mp3",
 "There are four people in my family.": "anh/mb80af98dc9.mp3",
-"A: Hi, Ben! Did you have a good weekend in the city?\nB: Yes, it was great! I stayed with my uncle. He has just moved to a flat near the river.\nA: Did you go there by train?\nB: No, I missed it. The next bus was at noon, so Dad took me there in his car.\nA: What did you do?\nB: It rained all day on Saturday, so we played chess. On Sunday, we went to the zoo.\nA: Did you buy anything for your mum?\nB: No, she has everything! I bought this cup for my sister. I wanted a T-shirt for me, but it was too pricey, and the hats were too small.\nA: Will you go there again?\nB: Yes, next month. My uncle has promised to take me to a football match.": "anh/m49dc82939e.mp3",
-"Hi, I'm Hà. Last year, my health was not very good. I felt tired all day, and I came down with a cold every month. My grandpa is seventy-five, but he is never ill, so I asked him for help. “Come and run with me,” he said. The first morning was very hard. He ran around the park three times, and I stopped after ten minutes! But I came back the next day.\nNow we run every morning before breakfast, but not on Sundays, because Grandpa has tea with his friends. I still eat cakes, but only at the weekend. I feel much stronger now. Next month, we are going to run ten kilometres together. I hope I can finish before him!": "anh/m1da522512d.mp3",
-"B: Hello! Are you new here?\nA: Yes, I'm Anna. My family moved to number nine last Friday.\nB: Nice to meet you! I'm Nam, from number five. Do you like it here?\nA: I do, but it's very noisy in the morning.\nB: Oh, that's the construction site behind your house. It's going to be a new school.\nA: I see. Where can I buy some fruit? My mum wants oranges.\nB: At the small market near the station. The shops downtown are too pricey.\nA: Thanks. Is there a swimming pool, too?\nB: Yes, in the park. I go there every Saturday. Would you like to come?\nA: I'd love to, but I have to visit my aunt on Saturday. What about Sunday?\nB: Great! See you on Sunday at nine.": "anh/m3a0337a3bb.mp3",
-"Welcome to our library! Many people don't know this, but it was a train station in the past. It opened ninety years ago. In those days, only two trains stopped here every day, and people often waited for three or four hours. They played chess or slept on the floor. The last train left in nineteen eighty-five, and after that, nobody used the station for a long time.\nThen a group of students came. They cleaned every room and brought their own books. Now we have over eight hundred books. We open at eight, and we close at half past five, but we don't open on Mondays. You can't buy train tickets here, but some visitors still ask for them!": "anh/m6e0f597b18.mp3",
-"A: Where were you yesterday, Minh? I called you three times!\nB: Sorry, Lan. My class went to a craft village. I left home at six in the morning.\nA: Did you go by bus?\nB: No, the road was congested, so we took the train.\nA: What did you do there?\nB: We made pottery. Hoa made a lovely cup. I made a bowl, but it broke on the way home!\nA: Oh no! And what did you do after lunch?\nB: It rained, so we went into the communal house and learned a tribal dance. I liked that best!\nA: Really? There is a dance class at my school every Sunday.\nB: Oh, I'm busy on Sundays. I have to help my dad.\nA: Don't worry! There is one on Saturdays, too.\nB: Great! See you there!": "anh/mbf7955c6d5.mp3",
-"Hi, I'm Mai. My grandma is the oldest student in our swimming class. She is seventy-two! When she was a child, she lived near a river, but she never learned to swim because she had to work all day. Last summer, I started a swimming class, and she came to watch me. After two weeks, she said, “I want to try, too!”\nThe first day was very difficult for her. She didn't want to put her head in the water. But she came to every class, and she practised at home, too. After three months, she could swim without any help. Dad took a photo of her, and it is on our kitchen wall now. Grandma isn't going to stop. Next summer, she wants to swim in the sea!": "anh/mb21bc728d7.mp3"
+"A: Hi, Ben! Did you have a good weekend in the city?\nB: Yes, it was great! I stayed with my uncle. He has just moved to a flat near the river.\nA: Did you go there by train?\nB: No, I missed it. The next bus was at noon, so Dad took me there in his car.\nA: What did you do?\nB: It rained all day on Saturday, so we played chess. On Sunday, we went to the zoo.\nA: Did you buy anything for your mum?\nB: No, she has everything! I bought this cup for my sister. I wanted a T-shirt for me, but it was too pricey, and the hats were too small.\nA: Will you go there again?\nB: Yes, next month. My uncle has promised to take me to a football match.": "anh/mc6c512eed8.mp3",
+"Hi, I'm Hà. Last year, my health was not very good. I felt tired all day, and I came down with a cold every month. My grandpa is seventy-five, but he is never ill, so I asked him for help. “Come and run with me,” he said. The first morning was very hard. He ran around the park three times, and I stopped after ten minutes! But I came back the next day.\nNow we run every morning before breakfast, but not on Sundays, because Grandpa has tea with his friends. I still eat cakes, but only at the weekend. I feel much stronger now. Next month, we are going to run ten kilometres together. I hope I can finish before him!": "anh/m60637ddf5c.mp3",
+"B: Hello! Are you new here?\nA: Yes, I'm Anna. My family moved to number nine last Friday.\nB: Nice to meet you! I'm Nam, from number five. Do you like it here?\nA: I do, but it's very noisy in the morning.\nB: Oh, that's the construction site behind your house. It's going to be a new school.\nA: I see. Where can I buy some fruit? My mum wants oranges.\nB: At the small market near the station. The shops downtown are too pricey.\nA: Thanks. Is there a swimming pool, too?\nB: Yes, in the park. I go there every Saturday. Would you like to come?\nA: I'd love to, but I have to visit my aunt on Saturday. What about Sunday?\nB: Great! See you on Sunday at nine.": "anh/mf9e789cdbc.mp3",
+"Welcome to our library! Many people don't know this, but it was a train station in the past. It opened ninety years ago. In those days, only two trains stopped here every day, and people often waited for three or four hours. They played chess or slept on the floor. The last train left in nineteen eighty-five, and after that, nobody used the station for a long time.\nThen a group of students came. They cleaned every room and brought their own books. Now we have over eight hundred books. We open at eight, and we close at half past five, but we don't open on Mondays. You can't buy train tickets here, but some visitors still ask for them!": "anh/m2d00393ad2.mp3",
+"A: Where were you yesterday, Minh? I called you three times!\nB: Sorry, Lan. My class went to a craft village. I left home at six in the morning.\nA: Did you go by bus?\nB: No, the road was congested, so we took the train.\nA: What did you do there?\nB: We made pottery. Hoa made a lovely cup. I made a bowl, but it broke on the way home!\nA: Oh no! And what did you do after lunch?\nB: It rained, so we went into the communal house and learned a tribal dance. I liked that best!\nA: Really? There is a dance class at my school every Sunday.\nB: Oh, I'm busy on Sundays. I have to help my dad.\nA: Don't worry! There is one on Saturdays, too.\nB: Great! See you there!": "anh/mf41e2a7deb.mp3",
+"Hi, I'm Mai. My grandma is the oldest student in our swimming class. She is seventy-two! When she was a child, she lived near a river, but she never learned to swim because she had to work all day. Last summer, I started a swimming class, and she came to watch me. After two weeks, she said, “I want to try, too!”\nThe first day was very difficult for her. She didn't want to put her head in the water. But she came to every class, and she practised at home, too. After three months, she could swim without any help. Dad took a photo of her, and it is on our kitchen wall now. Grandma isn't going to stop. Next summer, she wants to swim in the sea!": "anh/m5c09f88d53.mp3",
+"speak, teach, clean": "anh/mcd83ad4216.mp3",
+"head, bread": "anh/m4392118eed.mp3",
+"walked, cleaned": "anh/mf611f03758.mp3",
+"like, liked": "anh/m7b57ae2788.mp3",
+"live, lived": "anh/m8ec59e646e.mp3",
+"hats, cups, trees, dogs": "anh/m492411eb91.mp3",
+"buses, dishes": "anh/m4565463a72.mp3",
+"table, tables": "anh/mc6fd415470.mp3",
+"honest, know, write": "anh/me7efbf3026.mp3",
+"walk, talk, listen": "anh/m0ffaca26b6.mp3",
+"We cleaned the kitchen yesterday.": "anh/m4d5ae16be3.mp3",
+"She walked to school last week.": "anh/m7334df565f.mp3",
+"My brother planted three trees last Sunday.": "anh/md4a45a56b8.mp3",
+"window, market, monkey": "anh/m6721bf1bd7.mp3",
+"remind, protect, forget": "anh/m62e716202d.mp3",
+"visit, listen, open, finish, answer": "anh/m48927da430.mp3",
+"guitar, Japan": "anh/m0abd2af5d1.mp3",
+"hospital, elephant, holiday": "anh/me3e927e632.mp3",
+"remember, important, tomorrow": "anh/m02dafaa2b5.mp3",
+"Vietnamese, Japanese": "anh/m864eb0bebd.mp3",
+"dangerous, traditional, forgetful": "anh/maef540846b.mp3",
+"We must protect the river.": "anh/mf6b89cd171.mp3",
+"I can't remember her name.": "anh/mf96e2d24f8.mp3",
+"This letter is very important.": "anh/m1ed4794e60.mp3",
+"Your uncle is wearing a yellow hat. He has a black bag, and his shirt is blue.": "anh/m993474c1e2.mp3",
+"You don't have to pay. It's free.": "anh/m57c060ac03.mp3",
+"He walks to work. He goes on foot.": "anh/m9c91b7fa67.mp3",
+"I can't come on Sunday because I have to help my mum.": "anh/m578b915b96.mp3",
+"My bag is black, and my hat is yellow.": "anh/m89c8c8ee9a.mp3",
+"A: Excuse me. I can't find my dog. He ran out of our garden this morning. He tried last night too, but I stopped him.\nB: Oh no. What does he look like?\nA: He's small and brown, but one foot is white.\nB: Is he wearing anything?\nA: Yes, a red hat. My grandma made it. He didn't like the blue one.\nB: What's his name?\nA: Kem. But he never comes when I call his name. He only comes for cake.\nB: And where did you last see him?\nA: Near the school. He was following an ice cream man.\nB: OK. I'll call the ice cream man first!": "anh/m255067a6d0.mp3",
+"A: Dad, I'm at the bus station. I can't find your friend Mr Hung. There are so many tall men here!\nB: Look for an old green shirt. He always wears it. His new white shirt is still in the box.\nA: Is he carrying a big bag?\nB: No, he lost it last year. He's bringing us some eggs.\nA: I can see two men in green shirts. One has short black hair, and one has long white hair.\nB: Mr Hung hasn't cut his hair for ten years.\nA: Oh, I see him now! He's near the ticket window. He isn't buying a ticket, Dad. He's sleeping!\nB: That's him! Buy him a cup of tea, please.": "anh/m623d769272.mp3",
+"B: Good morning, everyone. Here is some news about our sports day. It's on Saturday, not Friday. We'll meet at the school at half past seven. Please don't go to the park on your own. A bus will take us there. Wear your class T-shirt and bring a hat.\nB: You don't need to bring lunch, because the school will give everyone noodles and fruit. But please bring your own bottle. We don't want to use paper cups. Your parents can come too. They can run too! Last year, my mother finished first. She was seventy!": "anh/m8ccd567eaa.mp3",
+"A: Hello, students. This is Miss Lan from the school library. We're painting the walls, so you can't come in on Monday or Tuesday. Don't worry about your books. You can keep them until Friday. On Wednesday morning, we'll open again, and you'll see two new things. The first is a quiet room with six computers.\nA: The second is a cat! Her name is Lucy. You can read to her, but please don't feed her. She's already very big. One more thing. We still need students to help on Thursday afternoons. You only need to put the books back in the right place. If you want to help, come and see me, not the cat!": "anh/m9767dd0b00.mp3",
+"Can I have noodles, please? No, wait. I'll have rice.": "anh/m34e34c2e56.mp3",
+"No, wait. I'll have rice.": "anh/m1852960faa.mp3",
+"On Friday. Sorry, I mean Sunday.": "anh/m273c1b89ad.mp3",
+"The red shirt is nice, but it's too big for me. I'll take the blue one.": "anh/mc64c0290c4.mp3",
+"A: Shall we go by bus? It's only two kilometres.\nB: It's very slow. How about our bikes?\nA: Good idea!": "anh/m4844c3a0f3.mp3",
+"A: It's Mai's birthday on Sunday. What shall we buy her?\nB: How about a book? She loves reading.\nA: She does, but she has hundreds of books. And her school bag is really old. Let's buy her a new one.\nB: Good idea. A pink one?\nA: She liked pink when she was five. Now it's green, green, green!\nB: OK, green. And I can make a cake.\nA: No, wait. You made one for me last year, remember? My dog didn't want it!\nB: OK, OK. Let's buy one. Shall we meet at the cake shop at nine?\nA: I have a swimming lesson at nine. Ten is better.\nB: Fine. Ten o'clock, and no dog!": "anh/m5a4f6202b1.mp3",
+"A: Hello. Two tickets for The Last Monkey, please.\nB: For the five o'clock film?\nA: Yes, please. Oh, no, wait. My brother has football until five. What about the next one?\nB: It's at half past seven.\nA: That's fine.\nB: Would you like to sit at the front?\nA: My brother likes the front, but my eyes hurt there. At the back, please.\nB: OK. That's ten pounds.\nA: Do students pay less?\nB: Only on Mondays. Today is Tuesday, sorry.\nA: OK. And a big bottle of water, please. Sorry, I mean two small ones. My brother never leaves any for me!": "anh/mec3ec737d7.mp3",
+"B: Hi, Anna. It's Ben. I'm calling about our camping trip. We wanted to leave on Friday evening, but Dad has to work then. So we're leaving on Saturday, at six in the morning. Sorry, I mean seven! You don't need to bring a tent. We have two big ones.\nB: I wanted to take my guitar, but the car is too small for it, so we'll just sing. Oh, and about the food. My sister didn't like fish last year, but now she eats it every day. So Dad will cook some by the river. And if it rains, we won't go home. My uncle has a house near there, and we can sleep on his floor. See you soon!": "anh/mbb6cca46c0.mp3",
+"A: Every Saturday, I help my grandma at the market. Two years ago, she sold flowers, but now she sells eggs. Last year, we left home at five, but last month Grandma bought a small car, so now we leave at six. Last week was funny. A man asked for ten eggs.\nA: Then he said, \"No, sorry, twelve.\" Then his mother called him, and he wanted twenty! Grandma put them all in his bag. He walked to his bike, and the bag broke. He looked at the eggs and said, \"OK, ten, please.\" Grandma didn't get angry. She gave him ten more eggs, and she only took money for ten.": "anh/mbaff98d189.mp3",
+"My name is Anna. That's A, double N, A.": "anh/me343105c2e.mp3",
+"That's fourteen pounds, please.": "anh/m9fb49314ae.mp3",
+"at half past seven": "anh/m1e4268801a.mp3",
+"at quarter past nine": "anh/m6948d4e60f.mp3",
+"My house is number eighteen. No, sorry, number eighty.": "anh/m329dd4688a.mp3",
+"B: Hello. Can I speak to your mum, please?\nA: Sorry, she isn't at home. Can I take a message?\nB: Yes, please. This is Mr Cook from the bike shop. That's C, double O, K.\nA: OK, Mr Cook.\nB: I finished her bike this morning. The old light was broken, so I put a new one on.\nA: Great. How much is it?\nB: It's thirteen pounds.\nA: And when can she come?\nB: Any day before Friday. But please tell her we close at half past five.\nA: OK. Is that all?\nB: No. Your cat is here too. She's sleeping on the bike, and she won't get off!": "anh/ma5746dd826.mp3",
+"A: Good morning. Cake shop.\nB: Hi. I need a birthday cake, please.\nA: Of course. Who is it for?\nB: My sister Jenny. That's J, E, double N, Y.\nA: And how old is she?\nB: She's nine. No, wait, she's ten now.\nA: Would she like a banana cake?\nB: She had one last year. Can you make an orange one?\nA: Sure. When do you need it?\nB: Today, at quarter past four.\nA: Fine. That's thirty pounds.\nB: Oh, and can you write \"Sorry I'm late\" on it? Her birthday was on Monday!": "anh/mab2aaeff63.mp3",
+"A: Hello. I'd like to join the cooking class.\nB: Great. What's your name?\nA: Lucy.\nB: OK, Lucy. We meet twice a week, on Tuesdays and Saturdays.\nA: What time do you start?\nB: At half past four, and we finish at six.\nA: And which room is it?\nB: Room eighteen, next to the library. Not Room eighty. We don't have a Room eighty!\nA: Is it free?\nB: Yes, but you need to bring an old shirt.\nA: Why?\nB: Last week, we made soup. I'm still washing it out of my hair!": "anh/mce16df75be.mp3",
+"A: Excuse me. I left my bag on the bus this morning.\nB: What colour is it?\nA: Blue. No, sorry, the blue one is my sister's. It's black.\nB: Which bus was it?\nA: Number seventeen, from the zoo.\nB: And what time was that?\nA: At about quarter past eight. My class started at half past nine.\nB: What was in your bag?\nA: Two books, a hat and a fish.\nB: A fish? Oh, that's why all the cats are in this room!\nA: Can I have it back, please? It's for my cat!": "anh/mb33db121ff.mp3",
+"First, cut the fruit.": "anh/m512dfcc5ab.mp3",
+"Then put it in the cups.": "anh/md29475006a.mp3",
+"You can buy one ticket for six pounds, or two tickets for ten pounds.": "anh/m3ad918d4f7.mp3",
+"Last year, we met in the library, but now we use Room ten. It's next to the kitchen.": "anh/mfe4a29fe4e.mp3",
+"A: Hello, and welcome to Kitchen Time. I'm Kate. Today we're making egg soup. It's easy, and you only need fifteen minutes. For four people, you need three eggs and a small chicken. First, wash and cut the chicken. Then cook it in hot water for ten minutes. Next, put the eggs in.\nA: Don't walk away now! Last week, I answered the phone, and my soup went all over the floor. Wait for two more minutes, and it's finished. Eat it hot, with some bread. Tomorrow we'll make a fish dish, so go to the market early and buy some fresh fish. Goodbye!": "anh/m7c6afb3246.mp3",
+"B: Good afternoon, everyone. Our film evenings start again next Wednesday. The first film is about a monkey and his best friend, a bus driver. It's not a long film, only ninety minutes. Please come at half past five, because we start at six.\nB: You can bring some water, but please don't bring any hot food. Last time, someone brought fish soup, and we all had to open the windows! Tickets are two pounds for students and five pounds for teachers. After the film, we'll sit together and talk about it. See you there!": "anh/m56fb8a1395.mp3",
+"A: Good evening. Here is the weather for the weekend. On Saturday morning, it will be cold and wet, so take an umbrella. The rain will stop at about two o'clock, but you won't see the sun. Sunday will be much better. It'll be hot and sunny, so wear a hat and drink a lot of water.\nA: But be careful on Sunday night. There will be heavy rain near the river, so stay at home and close your windows. Last week, I lost my umbrella, and I found it in my neighbour's tree! On Monday, it will be cool and dry. Sorry, children, you still have to go to school! Good night!": "anh/m6ea34ebd00.mp3",
+"B: OK, boys, please listen. Our next football match is on Sunday. It's not at our school this time. It's at Green Park, near the old market. The bus leaves at eight, so be here at half past seven. Last month, Tom was late, and we had to play with only ten boys.\nB: Wear your blue shirts, because the other school has red ones. Everyone should bring two bottles of water. Please don't bring ice cream, Tom! After the match, we'll have lunch together, and we'll be back at about two o'clock. Any questions? Good. Now, who has my ball?": "anh/m575592fd1e.mp3",
+"It was cold, but we went out.": "anh/m9fe86ab6a8.mp3",
+"It was cold, so we stayed at home.": "anh/md5c973e1ca.mp3",
+"Tom found a cat. It was very small.": "anh/mae93971409.mp3",
+"I went to Hue. I met my aunts there.": "anh/mb3a80332ff.mp3",
+"You have sixty minutes.": "anh/m240a99e951.mp3",
+"You will hear each conversation twice.": "anh/mc211d62b44.mp3",
+"It opens at eight, but on Sundays you can come in at seven.": "anh/mcf57f5581f.mp3",
+"Don't worry.": "anh/mbfa89fd7cc.mp3",
+"Read the question again.": "anh/m56fba57100.mp3",
+"A: Ben, have you finished our film for the English class?\nB: Nearly. I've cut it from ten minutes to five.\nA: Good. And do we have any music?\nB: Yes. I wanted to use a funny song, but Miss Hoa told us not to. So my sister is playing the piano.\nA: Great! Where did you make the last part?\nB: We tried the park, but it was too noisy. So we used my grandma's kitchen.\nA: A kitchen? In a film about the moon?\nB: It was dark, and Grandma's eggs looked like little moons! We'll show it on Thursday.\nA: Not Friday?\nB: No, we have a maths test then.": "anh/mc63f17680d.mp3",
+"A: How was your day as a zoo helper, Minh?\nB: Great, but I got up at four! The monkeys have breakfast at six.\nA: Did you give the elephants their food, too?\nB: I wanted to, but it's too dangerous. I washed fruit for the birds.\nA: What was the hardest part? Cleaning?\nB: No, that was easy. It was answering questions. One little boy asked me sixty!\nA: Sixty! So do you still want to work there one day?\nB: I used to. Now I'd like to be an animal doctor. They can help the elephants, and they don't have to get up so early!": "anh/mfdb15264dd.mp3"
 }
 }

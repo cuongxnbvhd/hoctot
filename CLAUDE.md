@@ -106,6 +106,7 @@ Phiên sau cứ theo, không hỏi lại, không tự đổi. Anh chốt thêm �
 - Trên bản đồ không để thứ gì che nhau: nhãn lớp, biển đỉnh núi, sao la (26/12/2026).
 - Trang Phụ huynh (26/12/2026): chia mục Tổng quan, Bài viết, Bài học, Quà, Cài đặt, mỗi lần mở một mục. Hàng mục luôn nằm trên, cả trên điện thoại. Màu nhẹ, viền mảnh cho bố mẹ; phần của cháu vẫn kiểu truyện tranh. Danh sách dài thì gom lại (bài theo tháng, chặng theo núi), nút cùng hàng thì bằng nhau. Nút của bố mẹ dáng viên thuốc, viền một nét, chữ vừa đậm; mỗi khung chỉ việc chính mới dùng nút xanh đặc, nút lặp lại ở nhiều dòng dùng xanh nhạt (`.nut.diu`).
 - Danh sách "câu con chưa vững" ở mục Tổng quan (28/12/2026): ghi ngắn gọn tên bài và số câu cho bố mẹ biết ở đâu, không chép câu hỏi ra. Chạm vào câu nào thì mới hiện câu ấy như trang của cháu, kèm đáp án và cách giải.
+- Bố mẹ giao con làm lại câu sai (duyệt ảnh mẫu 02/01/2027): nút nằm dưới danh sách câu chưa vững, hoặc giao riêng câu đang xem; bấm trên điện thoại hay iPad đều được. Mỗi lần nhiều nhất 8 câu, hơn thì chọn 8 câu yếu nhất. iPad của con hiện "Bố mẹ giao" ở ô việc tiếp theo, làm xong mới vào bài khác được; bài đang làm dở vẫn vào tiếp được. Bắt làm lại chứ không bắt phải đúng. Có "Bỏ giao" để rút lại.
 - Loa của thẻ từ nằm sát đáy thẻ, thẳng hàng nhau (28/12/2026).
 - Không ghi lúc cháu rời app, không theo dõi cháu dùng app khác (26/12/2026). Muốn chặn thì khoá iPad theo HUONG-DAN.md mục 5.
 
@@ -139,11 +140,12 @@ node cong-cu/thu/chay.mjs pt1 pt2           thử các chặng này (giảng, c�
 node cong-cu/thu/chay.mjs --app             thử khung: lượt học, bài thi, viết vở, màn hình, cập nhật, tắt mạng, xem từ xa, trang sách, hơn 10 phút nên chạy nền, đừng đặt hạn giờ
 node cong-cu/thu/bai-giang.mjs pt1          chỉ thử phần giảng (cau-hoi.mjs: câu hỏi, tieng.mjs: tiếng, luot.mjs: học đi học lại sáu lượt)
 node cong-cu/thu/bi.mjs pt1                 cháu bí: xem gợi ý vẫn sai, để trống, sai mãi, thì có sang được câu sau và hẹn đúng hôm sau không
-node cong-cu/thu/thi.mjs                    chỉ thử bài thi: ra đề, làm, nộp, chấm, thi lại, biển trên bản đồ; hai phút, thêm mã như thi-pt thì chỉ thử bài ấy
+node cong-cu/thu/thi.mjs                    chỉ thử bài thi: ra đề, làm, nộp, chấm, thi lại, biển trên bản đồ; đủ 37 núi thì lâu, chia đôi số mã mà chạy song song thì mất chừng bốn phút; thêm mã như thi-pt thì chỉ thử bài ấy
 node cong-cu/thu/kiem-tra-hk.mjs             chỉ thử bài kiểm tra học kì: hai buổi, một mạch, hết giờ, tắt giữa chừng, thi lại, mở sớm, bố mẹ chấm, cộng điểm; một phút
 node cong-cu/thu/kiem-tra-van.mjs [tinh|lam|nha|tran] [kt-van-hk1]   chỉ thử bài kiểm tra môn Văn: đề theo bộ, bài đọc bên trái, bố mẹ chấm, thi lại, chữ có tràn không; bốn phần chừng năm phút, chạy song song được
 node cong-cu/thu/kiem-tra-anh.mjs [tinh|lam|nha|tran|ngoai] [kt-anh-hk1]   chỉ thử bài kiểm tra môn Tiếng Anh: đề theo bộ, hai lượt nghe, gõ cả câu, bố mẹ chấm, hết giờ tự nộp, chữ có tràn không; ngoai là tấm mở đầu, tấm thi lại, màn điểm, trang Phụ huynh ở ba cỡ màn; chạy song song được
 node cong-cu/thu/viet.mjs [chinh|dai|toan|van9|tho|tran]  chỉ thử phần viết vở: viết, chụp ảnh giả, nộp, chấm, viết lại; dai là bài nhiều đoạn, toan là bài giải Toán, van9 là bài chấm điểm của Văn 9, tho là bài thơ em tự làm, tran là chữ có tràn không; hai phút
+node cong-cu/thu/giao-lai.mjs               chỉ thử bố mẹ giao làm lại: giao từ điện thoại, iPad nhận, chặn bài khác, báo kết quả; nửa phút
 node cong-cu/thu/sach.mjs                   chỉ thử trang sách của nhà mình và lời mời đọc, bằng kho giả và PDF giả; nửa phút
 node cong-cu/thu/nhieu-phan.mjs             chỉ thử bài đọc dài chia nhiều phần, ba cỡ màn (đã nằm trong chay.mjs --app)
 node cong-cu/thu/chup.mjs pt1/a [--cau]     ảnh ghép mọi nhịp giảng, hoặc mọi câu hỏi kể cả câu thay
@@ -184,6 +186,7 @@ Cây nội dung: môn → **mạch** (một ngọn núi) → **chặng** (một 
 | `app/hinh-ve.js` | Hình vẽ từ dữ liệu. Đã có `thanh` (thanh chia phần), `truc` (trục số), `bang` (bảng giá trị), `toado` (mặt phẳng toạ độ), `phang` (hình phẳng, hình tròn, hình khối vẽ chếch; mã nằm ở `app/hinh-phang.js`), biểu đồ `cot`, `doan`, `quat`, `tranh`, đồ vật `vat`, chữ chỉ chỗ `cho` (mã nằm ở `app/bieu-do.js`), câu tách phần `cau`, trang vở `vo`, hình của phần tần số, xác suất lớp 9 `solieu`, `nhom`, `haichieu`, `cay` (mã nằm ở `app/hinh-tan-so.js`), hình trụ, nón, cầu `khoi` (mã nằm ở `app/hinh-khoi-tron.js`). Parabol trong `toado` vẽ ở `app/hinh-parabol.js`. Tô miền nghiệm trên trục số ở `app/truc-so.js`, đọc miền ấy ở `app/khoang.js` |
 | `app/de-kiem-tra.js` | Bài kiểm tra học kì: ra đề từ nhiều núi, cộng điểm, đồng hồ theo giờ kết thúc. Bài đang làm dở nằm ở chỗ riêng (`hoctot.kt`), không dùng chung với bài thi cuối núi |
 | `app/bai-viet.js` | Bài viết tay môn Văn và bài giải Toán 9: ảnh trang vở cất trong máy (IndexedDB), gửi lên kho gia đình, lấy nhận xét về, chữ sai thành câu ôn |
+| `app/giao-lai.js` | Bố mẹ giao con làm lại câu chưa vững: gửi từ điện thoại, iPad nhận, ghi kết quả. Luật chặn bài khác là `phaiDoi` trong `khoi-dong.js`, khung nút ở `xem-cau.js` |
 | `app/cham-do.js` | Phần bố mẹ đang chấm dở, dùng chung cho bài viết vở và bài kiểm tra, chỉ nhớ trên máy đang chấm |
 | `app/trang-sach.js`, `doc-pdf.js` | Trang sách của nhà mình: lấy ảnh trang từ file PDF, gửi lên kho gia đình, iPad tải về, đủ trang thì chặng mới hiện (`locNui` trong `hoc-lieu.js`) |
 | `app/dang-cau/` | Mười dạng câu hỏi. `dung-sai` (bốn ý) chỉ Toán 9 dùng; `go-chu`, `xep-chu`, `dien-khung` chỉ môn Tiếng Anh dùng |

@@ -101,7 +101,7 @@ async function mucTongQuan({ goc, veLai, mo }) {
   return [theViecCho(goc, veLai, mo),
     h('section.rong.bay-ngay', {}, h('h2', {}, 'Số phút học 7 ngày qua'),
       h('dl.so-lieu', {}, [['Tổng cộng', `${phut(tong.giay)} phút`], ['Đúng ngay lần đầu', tong.cau ? `${Math.round((tong.dung / tong.cau) * 100)}%` : 'Chưa có'], ['Chuỗi ngày học', `${chuoiNgay()} ngày`], ['Nghe hết bài giảng', `${nghe} lần`]].map(([t, x]) => h('div', {}, h('dt', {}, t), h('dd', {}, x)))), bieuDo()),
-    ...(await Promise.all([theDangHoc(), theCauChuaVung(goc)]))];
+    ...(await Promise.all([theDangHoc(), theCauChuaVung(goc, veLai)]))];
 }
 
 /* Bài học: mỗi núi một dòng, chạm vào mới hiện các chặng, mỗi lần mở một núi */

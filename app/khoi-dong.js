@@ -1,16 +1,18 @@
 // Mở app, chuyển màn hình và bật chế độ không cần mạng.
-import { h } from './dom.js';
+import { h, hopHoi } from './dom.js';
 import { canhNen } from './canh-nui.js';
 import { saoLa } from './nhan-vat.js';
 import { dongAi, logo } from './thuong-hieu.js';
 import { khoiTao, kiemTra, locNui } from './hoc-lieu.js';
-import { dangXem, kho, luu, veBanGoc } from './kho.js';
+import { baiDo, dangXem, kho, ktDo, luu, veBanGoc } from './kho.js';
 import { coKho, khoiDongGui, taiKhoan } from './dong-bo.js';
 import { khoiDongBaiViet } from './bai-viet.js';
+import { conGiao } from './giao-lai.js';
 import { khoiDongSach } from './trang-sach.js';
 import { batCheDoXem, coCon, manChuaCo, manDangNhap } from './man-hinh/bo-me.js';
 import { manBanDo } from './man-hinh/ban-do.js';
 import { manHoc } from './man-hinh/luot-hoc.js';
+import { dangVietDo } from './man-hinh/viet-vo.js';
 import { manThi } from './man-hinh/bai-thi.js';
 import { manKt, quaGio } from './man-hinh/kiem-tra.js';
 import { manDiemKt } from './man-hinh/tam-kt.js';
@@ -19,11 +21,15 @@ import { manPhuHuynh } from './man-hinh/phu-huynh.js';
 const goc = document.getElementById('man');
 let dangMo = null, luotMo = 0;
 
+// Bố mẹ giao làm lại thì xong việc ấy đã. Bài đang làm dở vẫn vào tiếp được, vì có bài đồng hồ đang chạy
+const phaiDoi = ([loai, id, y]) => !dangXem() && conGiao().length > 0 && !(loai === 'giao' || loai === 'kt-diem' || (loai === 'kt' && ktDo(id)) || (loai === 'thi' && baiDo(id)) || (loai === 'y' && dangVietDo(`${id}/${y}`)));
+const nhacGiao = (n) => hopHoi('Bố mẹ giao việc trước đã', `Em làm lại ${n} câu bố mẹ giao, chừng ${n + 2} phút, rồi vào bài khác nhé.`, [['Đóng', null, true], ['Làm ngay', () => { location.hash = '#/hoc/giao'; }]]);
+
 async function chuyen() {
   const nay = ++luotMo;
   if (dangMo && dangMo.dung) dangMo.dung();
   dangMo = null;
-  const [, man, ...ts] = location.hash.split('/');
+  let [, man, ...ts] = location.hash.split('/');
   try {
     const laBoMe = taiKhoan() && taiKhoan().vai === 'xem';
     if (laBoMe) {
@@ -33,13 +39,15 @@ async function chuyen() {
     } else if (man === 'dang-nhap' && coKho()) return manDangNhap(goc, chuyen);
     locNui();
     if (!kho().ten) return chao();
+    const doi = man === 'hoc' && phaiDoi(ts);
+    if (doi) { history.replaceState(null, '', '#/'); man = ''; }
     const treo = man !== 'hoc' && man !== 'phu-huynh' && quaGio(!man);      // bài kiểm tra hết giờ lúc app đang tắt: nộp luôn. Bố mẹ vẫn vào được trang của mình
     if (treo) { location.hash = `#/hoc/kt/${treo.id}`; return; }
     if (man === 'hoc' && ts[0] === 'kt') { const moi = await manKt(goc, ts[1], ts[2], () => nay === luotMo); if (nay === luotMo) dangMo = moi; }
     else if (man === 'hoc' && ts[0] === 'kt-diem') dangMo = await manDiemKt(goc, kiemTra.find((k) => k.id === ts[1]));
     else if (man === 'hoc') dangMo = await (ts[0] === 'thi' ? manThi(goc, ts[1]) : manHoc(goc, { loai: ts[0], idChang: ts[1], idY: ts[2] }));
     else if (man === 'phu-huynh') dangMo = manPhuHuynh(goc);
-    else dangMo = await manBanDo(goc);
+    else { dangMo = await manBanDo(goc); if (doi && nay === luotMo) nhacGiao(conGiao().length); }
   } catch (e) {
     console.error(e);
     goc.replaceChildren(h('div.bao-loi', {}, h('h1', {}, 'Phần này chưa mở được'), h('p', {}, e.message),

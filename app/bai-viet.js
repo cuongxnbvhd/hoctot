@@ -7,6 +7,7 @@
 import { dangXem, gomLuu, kho, luu, homNay, ngayISO } from './kho.js';
 import { docTep, docNhieu, ghiTep, taiKhoan } from './dong-bo.js';
 import { KHOA_CHAM_DO } from './cham-do.js';
+import { nhanGiao } from './giao-lai.js';
 
 export const HET_CHO = 'Máy hết chỗ.';
 export const MET_VIET = { nop: 20, sua: 10 };
@@ -136,7 +137,7 @@ export function soanLoi(viet, dat, chu, lai) {
 }
 
 export function khoiDongBaiViet() {
-  const di = () => { if (document.hidden) return; guiBai(); if (!dangXem()) layNhanXet(); };       // máy bố mẹ hỏi cùng lúc lấy tiến độ, xem bo-me.js
+  const di = () => { if (document.hidden) return; guiBai(); if (!dangXem()) { layNhanXet(); nhanGiao(); } };       // máy bố mẹ hỏi cùng lúc lấy tiến độ, xem bo-me.js
   addEventListener('online', di); document.addEventListener('visibilitychange', di);
   setInterval(di, 120000); di();
 }

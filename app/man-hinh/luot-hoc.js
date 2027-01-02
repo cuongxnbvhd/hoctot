@@ -5,6 +5,7 @@ import { dangXem, kho, luu, homNay } from '../kho.js';
 import { baiDoi, chonNui, mach, monCua, taiChang, timCau, timChang, tinhTrang } from '../hoc-lieu.js';
 import { taoCau, tron, chon1, loiCua, mauCua } from '../tao-cau.js';
 import { demGio, ghiCau, denHan, lanGap } from '../lich-on.js';
+import { boGiao, conGiao, ghiGiao } from '../giao-lai.js';
 import { bao, chuanBi, dungMau, moMau, napMau } from '../giong-noi.js';
 import { cauLuyen, luotTu, tuCuaY } from '../luyen-tu.js';
 import { khungNghe } from '../nghe.js';
@@ -73,6 +74,7 @@ async function yTruoc(nd, y) {
 
 export async function chonCau({ loai, nd, y }) {
   if (loai === 'on') return deDenKho(tron((await Promise.all(denHan().slice(0, 8).map(timCau))).filter(Boolean).map((m) => ({ ...m, on: true }))));
+  if (loai === 'giao') return deDenKho((await Promise.all(conGiao().map(async (ma) => { const m = await timCau(ma).catch(() => null); return m ? { ...m, on: true, giao: ma } : boGiao(ma); }))).filter(Boolean));
   if (loai !== 'y') {
     const tatCa = nd.y.flatMap((k) => cauCua(nd, k)), [nghe, con] = layBaiNghe(tatCa, 1, KHUNG[loai], tron);
     if (loai === 'thu-thach' && tatCa.every((m) => m.cau.nhom)) return nd.y.flatMap((k) => layBaiNghe(cauCua(nd, k), 1, [], tron)[0]);      // chặng chỉ có bài nghe: mỗi ý một bài bốn câu, đủ thử thách 8 câu
@@ -185,6 +187,7 @@ export async function manHoc(goc, { loai, idChang, idY }) {
       xong = true;
       const ngay = dungRoi && lan === 0 && daGoi === 0;
       const met = !dungRoi ? 0 : ngay ? MET.ngay : MET.goi;
+      if (m.giao) ghiGiao(m.giao, ngay);
       (m.tu || [m.ma]).forEach((ma, i) => ghiCau(ma, ngay || (!!m.tu && !(saiDau || []).includes(i)), i > 0)); (m.kem || []).forEach((ma) => ghiCau(ma, ngay, true));
       kq.cau++; if (ngay) kq.dung++; else kq.sai.push(m);
       kho().met += met; kq.met += met; homNay().met += met; luu();
@@ -212,7 +215,7 @@ export async function manHoc(goc, { loai, idChang, idY }) {
       h('header.dau-bai', {}, nutThoat(),
         h('div.thanh', { role: 'img', 'aria-label': `Câu ${vt + 1} trên ${hang.length}` }, thanh), h('span.met', {}, hinhMau('nui'), soMet)),
       kemBai(bai, h('div.giua', {}, h('div.cot-cau' + lopCau(cau), {},
-        deBai(ban, m.on ? `Ôn bài cũ: ${m.y.ten}` : `Câu ${vt + 1}${m.cau.muc === 3 ? ', nâng cao' : ''}: ${m.y.ten}`, cau),
+        deBai(ban, m.giao ? `Làm lại: ${m.y.ten}` : m.on ? `Ôn bài cũ: ${m.y.ten}` : `Câu ${vt + 1}${m.cau.muc === 3 ? ', nâng cao' : ''}: ${m.y.ten}`, cau),
         nghe && nghe.khung, than, cacGoi, loiGiai))),
       chan));
     ve();
@@ -313,6 +316,9 @@ export async function manHoc(goc, { loai, idChang, idY }) {
       t.sao = Math.max(t.sao, soSao); kho().chang[nd.id] = t;
       tieuDe = [kq.dung >= kq.cau * 0.4 ? 'Chưa tới đỉnh, sắp rồi' : 'Chặng này mình học lại từng ý nhé', 'Em đã lên đỉnh chặng', 'Lên đỉnh rất vững', 'Tuyệt đối, đủ 3 sao'][soSao];
       loiNhan = soSao < 3 ? 'Ôn lại những phần dưới đây rồi thử lần nữa để lấy thêm sao.' : 'Phần này em nắm rất chắc.';
+    } else if (loai === 'giao') {
+      tieuDe = 'Xong việc bố mẹ giao';
+      loiNhan = kq.sai.length ? 'Câu nào chưa chắc thì mai mình làm lại.' : 'Em làm đúng hết ngay từ lần đầu.';
     } else loiNhan = 'Mỗi lần nhớ lại đúng, câu đó sẽ lâu hơn mới hỏi lại.';
     const cuoi = nd ? nutCuoi(doiTruoc) : { nut: h('button.nut.lon', { type: 'button', onclick: veNha }, 'Về bản đồ') };      // lượt ôn câu không thuộc chặng nào
     luu();

@@ -10,7 +10,7 @@ let the = null, hetHan = 0, hen = null, dangGui = false, dem = 0;
 
 export const coKho = () => !!(CH.duAn && CH.khoa);
 // Mã riêng của máy này, giữ nguyên khi đăng xuất rồi đăng nhập lại để không sinh ra hai bản của cùng một bạn
-function mayNay() { let m = localStorage.getItem(KHOA_MAY); if (!m) { m = Math.random().toString(36).slice(2, 12); localStorage.setItem(KHOA_MAY, m); } return m; }
+export function mayNay() { let m = localStorage.getItem(KHOA_MAY); if (!m) { m = Math.random().toString(36).slice(2, 12); localStorage.setItem(KHOA_MAY, m); } return m; }
 export const taiKhoan = () => (coKho() ? tk : null);
 const ghi = () => { if (tk) localStorage.setItem(KHOA, JSON.stringify(tk)); else localStorage.removeItem(KHOA); dispatchEvent(new Event('dong-bo')); };
 

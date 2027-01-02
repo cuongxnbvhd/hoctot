@@ -4,12 +4,14 @@ import { saoLa } from '../nhan-vat.js';
 import { xemKho } from '../kho.js';
 import { mach, taiChang, timChang } from '../hoc-lieu.js';
 import { baiCho, boCham, layNhanXet } from '../bai-viet.js';
+import { layGiao, xemMay } from '../giao-lai.js';
 import { cachDay, dangNhap, dangXuat, layVe, quenMatKhau, taiKhoan } from '../dong-bo.js';
 
 const KHOA = 'hoctot.con';      // bản lấy về gần nhất, để mở là thấy ngay kể cả khi mất mạng
 let ds = [], chon = '', loi = '', thanh = null, dong = null, dangTai = null;
 try { const c = JSON.parse(localStorage.getItem(KHOA) || '{}'); ds = c.ds || []; chon = c.chon || ''; } catch (e) { /* lấy lại từ đầu */ }
 const con = () => ds.find((d) => d.id === chon) || ds[0];
+const xemCon = (doiNgay) => { xemMay(con().id); xemKho(con().dl, doiNgay); };
 
 // Ô đăng nhập dùng chung cho máy bố mẹ và máy của con
 export function oDangNhap(vai, xong, chuNut) {
@@ -38,10 +40,10 @@ export async function lamMoi() {
   dangTai = (async () => {
     const cu = con() ? con().luc : '';
     try { ds = await layVe(); loi = ''; localStorage.setItem(KHOA, JSON.stringify({ ds, chon })); } catch (e) { loi = e.message; if (e.hetPhien) { thoat(); return false; } }
-    if (con()) xemKho(con().dl, !location.hash.startsWith('#/hoc'));   // đang làm thử một bài thì để yên, xong bài mới đổi số
-    if (con()) await layNhanXet();
+    if (con()) xemCon(!location.hash.startsWith('#/hoc'));   // đang làm thử một bài thì để yên, xong bài mới đổi số
+    const giaoMoi = con() && (await Promise.all([layGiao(ds.map((d) => d.id)), layNhanXet()]))[0];
     veThanh();
-    return !!con() && con().luc !== cu;
+    return !!con() && (giaoMoi || con().luc !== cu);
   })();
   try { return await dangTai; } finally { dangTai = null; }
 }
@@ -51,6 +53,7 @@ async function dangHoc(c) {
   const [, , loai, id, y] = (c.dang || '').split('/');
   if (!/^#\/hoc\//.test(c.dang || '') || Date.now() - new Date(c.luc) > 180000) return '';
   if (loai === 'on') return 'các câu ôn lại';
+  if (loai === 'giao') return 'các câu bố mẹ giao';
   if (loai === 'thi') return `Bài thi, ${(mach.find((m) => m.id === id) || { ten: '' }).ten}`;
   if (!timChang(id)) return '';
   if (loai.startsWith('kt')) { const k = timChang(id); return k.chang.ten + (k.mach.mon.id === 'van' ? ', môn Văn' : ''); }
@@ -77,7 +80,7 @@ export async function batCheDoXem(veLai) {
     h('button.nut-phu', { type: 'button', onclick: () => { if (confirm('Đăng xuất khỏi máy này?')) thoat(); } }, 'Thoát'));
   document.body.classList.add('xem-con'); document.body.prepend(thanh);
   addEventListener('hashchange', veThanh);
-  if (con()) xemKho(con().dl);
+  if (con()) xemCon();
   veThanh();
   const hoi = async () => { if (document.hidden) return; const moi = await lamMoi(); if (moi && !location.hash.startsWith('#/hoc') && !document.querySelector('.nen-mo, .cham-bai, .xem-cau')) veLai(); };
   document.addEventListener('visibilitychange', hoi); addEventListener('online', hoi); setInterval(hoi, 60000);
@@ -85,7 +88,7 @@ export async function batCheDoXem(veLai) {
 }
 export const coCon = () => !!con();
 export const cacCon = () => ds.map((d) => ({ id: d.id, ten: d.ten, luc: d.luc, dang: d === con() }));
-export function chonCon(id) { chon = id; localStorage.setItem(KHOA, JSON.stringify({ ds, chon })); xemKho(con().dl); veThanh(); }
+export function chonCon(id) { chon = id; localStorage.setItem(KHOA, JSON.stringify({ ds, chon })); xemCon(); veThanh(); }
 export function manChuaCo(goc) {
   goc.replaceChildren(h('div.bao-loi', {}, saoLa('nghi'), h('h1', {}, 'Chưa có tiến độ của con'),
     h('p', {}, loi || `Trên iPad của con: mở app, vào Phụ huynh, mở mục Cài đặt, ở khung "Bố mẹ xem từ xa" đăng nhập bằng ${taiKhoan().email}. Màn này sẽ tự hiện ra sau khoảng một phút.`)));

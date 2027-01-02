@@ -1,5 +1,6 @@
 // RÚT THỬ MỘT ĐỀ THI ra chữ, đúng cách app rút, để tự làm như em học sinh: mỗi lần chạy một đề khác.
 //   node cong-cu/thu/ra-de.mjs thi-nv [lần] [--giau]      lần 0, 1, 2 thì mỗi câu ra bản gốc, bản thay thứ nhất, thứ hai
+// Lần ghi là that: như em thi lần đầu trên app, câu riêng của bài thi ra bản gốc, câu của các chặng em đã gặp một lần nên ra bản thay thứ nhất. Dò câu này lộ câu kia thì dùng cách này
 // Mã bài kiểm tra học kì (kt-hk1) thì ra trọn đề: ba phần máy chấm rồi tới các bài tự luận
 // Bài kiểm tra môn Văn (kt-van-hk1) thì lần 0, 1, 2 là ba bộ đề, 3, 4, 5 là ba bộ ấy với câu thay; có cả bài đọc, câu viết, bài mẫu đủ điểm, bài chưa đủ điểm
 // Bài kiểm tra môn Tiếng Anh (kt-anh-hk1) cũng lần 0, 1, 2 là ba bộ đề, 3, 4, 5 là ba bộ ấy với câu thay. Lời bài nghe nhiều câu in riêng ở mục LỜI NGHE, sau các câu hỏi: đoán thử trước khi đọc, đoán được là câu hỏng
@@ -24,7 +25,7 @@ for (const h of thi.de || []) {
 }
 const bo_qua = ['id', 'dang', 'muc', 'de', 'goi_y', 'giai', 'khac', 'nhom', 'so', 'cho'], loiNghe = [], giau = process.argv.includes('--giau'), dapAn = [];
 // Phần của câu mà học sinh nhìn thấy, các lựa chọn đã xáo
-const hien = (c) => [...(c.dang === 'chon' ? tron([c.dung, ...c.nhieu.map((x) => x.c ?? x)]).map((x, i) => `${'ABCD'[i]}. ${x}`) : []), ...(c.cac_y || []).map((y, i) => `ý ${'abcd'[i]}: ${y.c}`), ...(c.buoc ? tron(c.buoc).map((x) => `bước: ${x}`) : []), ...(c.cap ? [`cột trái: ${c.cap.map((x) => x[0]).join('  |  ')}`, `cột phải: ${tron(c.cap.map((x) => x[1])).join('  |  ')}`] : []), ...(c.manh ? [`mảnh: ${tron([...c.manh, ...(c.thua || []).map((x) => x.c)]).join('  |  ')}`] : []), ...(c.dang === 'xep-chu' ? [`chữ cái: ${tron([...c.tu]).join(' ')}`, `nghĩa: ${c.nghia}`] : []), ...['trong_cau', 'dong', 'hinh', ...(c.nhom ? [] : ['nghe']), 'cau_goc', 'cau_go', 'goc', 'khung', 'doan', 'kieu', 'nhan', 'truoc', 'don_vi'].filter((k) => c[k] != null).map((k) => `${k}: ${typeof c[k] === 'string' ? c[k] : JSON.stringify(c[k])}`)];
+const hien = (c) => [...(c.dang === 'chon' ? (/^(True|False)$/.test(c.dung) ? ['True', 'False'] : tron([c.dung, ...c.nhieu.map((x) => x.c ?? x)])).map((x, i) => `${'ABCD'[i]}. ${x}`) : []), ...(c.cac_y || []).map((y, i) => `ý ${'abcd'[i]}: ${y.c}`), ...(c.buoc ? tron(c.buoc).map((x) => `bước: ${x}`) : []), ...(c.cap ? [`cột trái: ${c.cap.map((x) => x[0]).join('  |  ')}`, `cột phải: ${tron(c.cap.map((x) => x[1])).join('  |  ')}`] : []), ...(c.manh ? [`mảnh: ${tron([...c.manh, ...(c.thua || []).map((x) => x.c)]).join('  |  ')}`] : []), ...(c.dang === 'xep-chu' ? [`chữ cái: ${tron([...c.tu]).join(' ')}`, `nghĩa: ${c.nghia}`] : []), ...['trong_cau', 'dong', 'hinh', ...(c.nhom ? [] : ['nghe']), 'cau_goc', 'cau_go', 'goc', 'khung', 'doan', 'kieu', 'nhan', 'truoc', 'don_vi'].filter((k) => c[k] != null).map((k) => `${k}: ${typeof c[k] === 'string' ? c[k] : JSON.stringify(c[k])}`)];
 // Bài kiểm tra học kì lấy câu của mọi núi khai trong muc-luc.json
 function deKiemTra() {
   if (thi.bo_de) return raDe(thi, [], () => Math.floor(+lan / thi.bo_de.length), [], bo);
@@ -35,7 +36,7 @@ const bo = thi.bo_de && +lan % thi.bo_de.length;
 if (thi.bo_de) console.log(`BỘ ĐỀ ${bo + 1}`);
 if (thi.bo_de && thi.bo_de[bo].y) { const b = yCuaBo(thi, bo).bai; console.log(`BÀI ĐỌC: ${b.ten}\n${inBai(b).map((d) => '  ' + d).join('\n')}\n  ${[b.tg, b.nguon].filter(Boolean).join(', ')}\n  Chú thích: ${(b.chu || []).map((x) => x.join(': ')).join('; ')}`); }
 let phan = -1, truoc = null;
-(thi.phan ? deKiemTra() : [...baiNghe, ...deDenKho(tron(ds)), ...baiDoc].map((x) => ({ ...x, cau: taoCau(x.cau, +lan, x.ma) }))).forEach((x, i) => {
+(thi.phan ? deKiemTra() : [...baiNghe, ...deDenKho(tron(ds)), ...baiDoc].map((x) => ({ ...x, cau: taoCau(x.cau, lan !== 'that' ? +lan : x.ma.startsWith(ma + '/') ? 0 : 1, x.ma) }))).forEach((x, i) => {
   if (thi.phan && x.phan !== phan) { phan = x.phan; console.log(`\n===== PHẦN ${phan + 1}. ${thi.phan[phan].ten.toUpperCase()} =====`); }
   // Môn Tiếng Anh: bài đọc, bài nghe nào đi với câu nấy, in một lần trước câu đầu
   if (x.cau.nhom && (!truoc || truoc.y !== x.y || truoc.cau.nhom !== x.cau.nhom)) { console.log(`\nBÀI NGHE ${loiNghe.length + 1}: ${x.y.nhom[x.cau.nhom].de}`); loiNghe.push(x.cau.nghe); }

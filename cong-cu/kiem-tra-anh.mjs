@@ -109,14 +109,14 @@ export function soatAnh(cacBai, mau, { loi, xem, nhac }, truoc = [], { the: theC
 
     // Từ lạ. chac: chữ chắc chắn đúng tiếng Anh, nên không có trong sổ là lỗi; còn đáp án nhiễu thì có thể cố tình viết sai
     let daGiai = new Set();      // từ đã có nghĩa: ở phần giảng thì tính cả ý, ở câu hỏi thì tính riêng từng bản
-    const tuLa = (s, o, chac = true) => {
+    const tuLa = (s, o, chac = true, canNghia = true) => {
       if (typeof s === 'string') s = s.replace(/ \([^)]*\)/g, '');      // nghĩa ghi trong ngoặc
       if (typeof s !== 'string' || s === 'Ai' || CO_DAU.test(s.replace(/\bHà\b/g, ''))) return;
       tachTu(loiMau(s).replace(/^([AB]): /gm, '').replace(/~~.+?~~/g, '')).forEach((t) => {
         const k = traTu(t), g = k && k.goc;
         if (!k && daGiai.has(t.toLowerCase())) return;      // chữ khó đã giải nghĩa dưới bài đọc, không cần biết cách đọc
         if (!k) { if (chac) loi.add(`${o}: "${t}" chưa có trong cong-cu/tu-anh.json`); return; }
-        if (!duoc.has(g) && !daGiai.has(g)) nhac.push([[f.id], `${o}: từ lạ "${t}" chưa có nghĩa ngay cạnh: ${s.slice(0, 60)}`]);
+        if (canNghia && !duoc.has(g) && !daGiai.has(g)) nhac.push([[f.id], `${o}: từ lạ "${t}" chưa có nghĩa ngay cạnh: ${s.slice(0, 60)}`]);
       });
     };
     const soatMau = (x, o) => {
@@ -146,7 +146,8 @@ export function soatAnh(cacBai, mau, { loi, xem, nhac }, truoc = [], { the: theC
       const trongY = daGiai;
       for (const q of y.cau) cacBan(q).forEach((c, i) => {
         const o = `${f.id}/${y.id}/${q.id}${i ? ` bản ${i + 1}` : ''}`;
-        daGiai = new Set([...coNghia({ ...c, goi_y: 0, giai: 0 }), ...(c.loa ? trongY : []), ...(c.doc ? khoDuoiBai : [])]); soatMau(c, o); c.de.split('\n').forEach((s) => tuLa(s, o, false)); (c.dap && Array.isArray(c.dap) ? c.dap : []).concat(c.nghe || [], c.goc && c.dang === 'ghep-cau' ? c.goc : [], c.manh || [], c.san || [], c.khung || [], (c.doan || '').replace(/_+/g, ' '), (c.cau_go || '').replace(/_+/g, ' '), c.cau_goc || '', c.trong_cau ? cauSua(c) : [], (c.cap || []).flat(), c.dung || []).forEach((s) => tuLa(s, o));
+        daGiai = new Set([...coNghia({ ...c, goi_y: 0, giai: 0 }), ...(c.loa ? trongY : []), ...(c.doc ? khoDuoiBai : [])]); soatMau(c, o); c.de.split('\n').forEach((s) => tuLa(s, o, false)); (Array.isArray(c.dap) ? c.dap.slice(1) : []).forEach((s) => tuLa(s, o, true, false));      // cách viết được nhận thêm: em không nhìn thấy nên không cần nghĩa
+        (Array.isArray(c.dap) ? c.dap.slice(0, 1) : []).concat(c.nghe || [], c.goc && c.dang === 'ghep-cau' ? c.goc : [], c.manh || [], c.san || [], c.khung || [], (c.doan || '').replace(/_+/g, ' '), (c.cau_go || '').replace(/_+/g, ' '), c.cau_goc || '', c.trong_cau ? cauSua(c) : [], (c.cap || []).flat(), c.dung || []).forEach((s) => tuLa(s, o));
         (c.nhieu || []).map(noiDung).concat((c.thua || []).map((t) => t.c)).forEach((s) => tuLa(s, o, false));
       });
       if (y.giang && !y.giang.some((n) => n.noi_theo)) nhac.push([[f.id], `${f.id}/${y.id}: chưa có chỗ nào cho em nói theo ("noi_theo")`]);

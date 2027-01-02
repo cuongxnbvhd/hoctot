@@ -119,4 +119,16 @@
     { "id": "dc6", "lop": 9, "ten": "Trạng từ, động từ, chữ trái nghĩa", "file": "lop-9/dc6.json" },
     { "id": "dc7", "lop": 9, "ten": "Viết lại câu, lượt ba", "file": "lop-9/dc7.json" },
     { "id": "dc8", "lop": 9, "ten": "Tìm lỗi, dựng câu", "file": "lop-9/dc8.json" }
+  ] },
+  { "id": "lam-tron-de", "ten": "Làm trọn đề", "dich": "Đỉnh Đề kiểm tra lớp 9", "ki": 3, "ki2_tu": "td7",
+  "thi": { "id": "thi-td", "file": "thi/thi-td.json" },
+  "chang": [
+    { "id": "td1", "lop": 9, "ten": "Âm và trọng âm", "file": "lop-9/td1.json" },
+    { "id": "td2", "lop": 9, "ten": "Nghe chọn, đúng sai", "file": "lop-9/td2.json" },
+    { "id": "td3", "lop": 9, "ten": "Nghe điền", "file": "lop-9/td3.json" },
+    { "id": "td4", "lop": 9, "ten": "Điền đoạn văn", "file": "lop-9/td4.json" },
+    { "id": "td5", "lop": 9, "ten": "Đọc hiểu bài dài", "file": "lop-9/td5.json" },
+    { "id": "td6", "lop": 9, "ten": "Biển báo, thông báo, xếp đoạn", "file": "lop-9/td6.json" },
+    { "id": "td7", "lop": 9, "ten": "Viết đoạn, viết thư", "file": "lop-9/td7.json" },
+    { "id": "td8", "lop": 9, "ten": "Làm trọn một đề", "file": "lop-9/td8.json" }
   ] } ] }

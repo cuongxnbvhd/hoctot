@@ -74,11 +74,11 @@ async function bien([rong, cao]) {
     }
     await m.chup(`thi-luat-${x.id}-${rong}.png`); await m.js(`document.querySelector('.nen-mo').remove();location.hash='#/hoc/thi/${x.id}'`); await m.doi(`!!document.querySelector('.dai-cau')`); let tr = await m.tran() || await m.js(`return [...document.querySelectorAll('.dai-cau button')].some(b=>b.clientWidth<26||b.scrollWidth>b.clientWidth)?'dải số câu bị bẹp':''`); if (tr) p.hong(`${m.ten}: màn thi tràn ${tr}`); await m.chup(`thi-lam-${x.id}-${rong}.png`);
     await m.mo('#/phu-huynh/bai-hoc'); await m.ma('2580'); await m.doi(`!!document.querySelector('.hang-nui')`); await m.js(`const b=document.querySelector('[data-nui="${x.id}"]');if(b.getAttribute('aria-expanded')==='false')b.click()`); await m.doi(`!!document.querySelector('.cac-chang .thi')`); const t = await m.js(`return document.querySelector('.cac-chang .thi.xong')?.innerText||''`); if (!/8,5 điểm/.test(t)) p.hong(`${m.ten}: trang phụ huynh chưa thấy điểm thi: ${t}`); tr = await m.tran(); if (tr) p.hong(`${m.ten}: phụ huynh tràn ${tr}`); await m.js(`document.querySelector('.cac-chang .thi.xong').scrollIntoView({block:'center'})`); await m.chup(`thi-phu-huynh-${x.id}-${rong}.png`);
-    // Màn kết quả: leo tới đâu thì sao la cũng nằm trong khung, không che biển tên núi
-    for (const met of [0, 150, 640]) { await m.js(`const K=await import('/app/kho.js'),R=await import('/app/man-hinh/ket-qua.js'),g=document.createElement('div');K.kho().met=${met}+60;R.manKetQua(document.getElementById('man'),{metDau:${met},dau:null,vui:false,tieuDe:'Thử',loiNhan:'',dung:[1,1,''],xemLai:[],nut:g})`); await W(2100);
+    // Màn kết quả: leo tới đâu thì sao la cũng nằm trong khung, không che biển tên núi. Màn này như nhau ở mọi núi nên mỗi cỡ màn xem một lần
+    if (x === mach[0]) for (const met of [0, 150, 640]) { await m.js(`const K=await import('/app/kho.js'),R=await import('/app/man-hinh/ket-qua.js'),g=document.createElement('div');K.kho().met=${met}+60;R.manKetQua(document.getElementById('man'),{metDau:${met},dau:null,vui:false,tieuDe:'Thử',loiNhan:'',dung:[1,1,''],xemLai:[],nut:g})`); await W(2100);
       const r = await m.js(`const o=e=>e.getBoundingClientRect(),k=o(document.querySelector('.canh-ket-qua')),s=o(document.querySelector('.canh-ket-qua > .nhan-vat')),b=o(document.querySelector('.bien-nui'));return s.top<b.bottom-1&&s.left<b.right&&s.right>b.left?'che biển tên núi':s.top<k.top||s.bottom>k.bottom+1?'ra ngoài khung':''`); if (r) p.hong(`${m.ten}: màn kết quả lúc ${met} m, sao la ${r}`); }
     if (m.loi.length) p.hong(`${m.ten} lỗi JS ${m.loi[0]}`);
-    await m.dong();
+    console.log(`     ${m.ten}: đã xem bản đồ, màn thi, trang phụ huynh`); await m.dong();
   }
 }
 const doiLam = [...mach], lam = async () => { while (doiLam.length) { const x = doiLam.shift(); await lamBai(x).catch((e) => p.hong(e.message)); } };

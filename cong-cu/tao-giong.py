@@ -92,6 +92,18 @@ KIEU = [(0, '.', 0.9), (0, '.', 1.0), (1, '.', 0.9), (1, '.', 0.8), (2, '.', 0.9
 THANG = (None, '', 0.92)                                                                                             # đọc thẳng, không mồi
 KIEU_CAU = [(0, '', 0.92), (1, '', 0.92), (2, '', 0.88), THANG]                                                      # câu thì đọc một kiểu, máy nghe không ra mới đọc kiểu sau
 
+# Bài nghe nhiều câu (từ 80 chữ trở lên, trong bài kiểm tra chỉ được nghe hai lần): đọc chậm hơn và nghỉ dài hơn giữa các câu, còn chừng 150 chữ một phút thay vì 185
+DAI, KIEU_DAI, NGHI = 80, [(0, '', 0.8), (1, '', 0.8), (2, '', 0.8), (None, '', 0.8)], 0.3
+def them_nghi(a):
+    """Chỗ nào giọng đã lặng từ 0,18 giây trở lên (hết câu, dấu phẩy rõ) thì lặng thêm NGHI giây"""
+    K = HM // 100; n = len(a) // K; im = np.sqrt((a[:n * K].reshape(n, K) ** 2).mean(1)) <= 0.004; ra, i, cat = [], 0, 0
+    while i < n:
+        j = i
+        while j < n and im[j]: j += 1
+        if j - i >= 18 and i > 0 and j < n: giua = (i + j) // 2 * K; ra += [a[cat:giua], np.zeros(int(HM * NGHI), np.float32)]; cat = giua
+        i = max(j, i + 1)
+    return np.concatenate([*ra, a[cat:]])
+
 def bo_doc():
     import onnxruntime as ort
     o = ort.SessionOptions(); o.intra_op_num_threads = 4; may = ort.InferenceSession(str(MAU / 'model.onnx'), o, providers=['CPUExecutionProvider'])
@@ -138,7 +150,7 @@ def nghe(cac, ngu):
 def cau_mau(mon, chi, lai):
     """Đọc mọi câu mẫu, từ mới còn thiếu. Trả về {chữ: file}; tên file gắn với cả chữ lẫn phiên âm, nên sửa phiên âm là đọc lại"""
     kho = GOC / 'am-thanh'; vao = json.loads(subprocess.run(['node', str(CC / 'cau-mau.mjs')], check=True, stdout=subprocess.PIPE).stdout.decode('utf8')); ds = vao['ds']
-    vai = dict(zip('AB', mon['giong_mau'])); ten = lambda x: f"{mon['id']}/m{hashlib.sha256(json.dumps([x['c'], [[v['vai'], v['am']] for v in x['doan']], vai, MOI[0]], ensure_ascii=False).encode()).hexdigest()[:10]}.mp3"
+    vai = dict(zip('AB', mon['giong_mau'])); dai_loi = lambda x: sum(len([1 for t, _ in v['ngu'] if t != '-']) for v in x['doan']) >= DAI; ten = lambda x: f"{mon['id']}/m{hashlib.sha256(json.dumps([x['c'], [[v['vai'], v['am']] for v in x['doan']], vai, MOI[0], *([KIEU_DAI, NGHI] if dai_loi(x) else [])], ensure_ascii=False).encode()).hexdigest()[:10]}.mp3"
     moi = {x['c']: ten(x) for x in ds if (kho / ten(x)).exists()}
     can = [x for x in ds if (lai and lai in x['c']) or (not lai and x['c'] not in moi and (not chi or not x['chang'] or x['chang'] in chi))]
     print(f"{mon['ten']}, câu mẫu giọng {', '.join(mon['giong_mau'])}: cần đọc {len(can)}, đã có {len(moi)}", flush=True)
@@ -158,10 +170,13 @@ def cau_mau(mon, chi, lai):
         d, a, n = ra[x['c']]; luu(x, a); print(f"  từ {x['c']}: rõ {d:.2f}" if d > 0 else f"  CẦN NGHE LẠI từ: {x['c']} (máy nghe ra {n})", flush=True)
     cau = [x for x in can if not x['tu']]; ngu = [v['ngu'] for x in ds if not x['tu'] for v in x['doan']]
     for i in range(0, len(cau), 40):                                                                   # đọc tới đâu lưu tới đó, lỡ dừng giữa chừng thì lần sau đọc tiếp
-        lo = cau[i:i + 40]; r = chon([((x['c'], j), v['am'], vai[v['vai']], v['ngu']) for x in lo for j, v in enumerate(x['doan'])], ngu, KIEU_CAU, False); la += [(k[0], v[2]) for k, v in r.items() if v[0] < 0]
-        for x in lo: luu(x, np.concatenate([a for j in range(len(x['doan'])) for a in (r[(x['c'], j)][1], np.zeros(int(HM * 0.3), np.float32))][:-1]))
+        lo = cau[i:i + 40]; r = {}
+        for nhom, kieu in (([x for x in lo if not dai_loi(x)], KIEU_CAU), ([x for x in lo if dai_loi(x)], KIEU_DAI)):
+            if nhom: r.update(chon([((x['c'], j), v['am'], vai[v['vai']], v['ngu']) for x in nhom for j, v in enumerate(x['doan'])], ngu, kieu, False))
+        la += [(*k, v[2]) for k, v in r.items() if v[0] < 0]
+        for x in lo: luu(x, np.concatenate([a for j in range(len(x['doan'])) for a in (them_nghi(r[(x['c'], j)][1]) if dai_loi(x) else r[(x['c'], j)][1], np.zeros(int(HM * (0.6 if dai_loi(x) else 0.3)), np.float32))][:-1]))
         print(f'  đã đọc {i + len(lo)}/{len(cau)} câu', flush=True)
-    for c, n in la: print(f'  câu máy nghe nhầm: {c!r} thành {n!r}', flush=True)
+    for c, j, n in la: print(f'  câu máy nghe nhầm: {c!r} thành {n!r}, lượt lời thứ {j + 1}', flush=True)
     return moi, len(can)
 
 def main():

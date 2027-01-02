@@ -232,7 +232,7 @@ s { text-decoration-thickness: .1em; text-decoration-color: #FF7A8A; opacity: .8
 .cot-cau { display: grid; gap: 18px; width: min(880px, 100%); margin: 0 auto; padding: 10px 24px 22px; } .cot-cau > * { min-width: 0; } .loai-sap-xep, .loai-dien { width: min(980px, 100%); }
 .hoi { display: grid; grid-template-columns: 90px minmax(0, 1fr); align-items: end; gap: 18px; } .hoi .nhan-vat { position: relative; } .hoi .nay svg { animation: nay .55s; transform-origin: 50% 100%; }
 .hoi .bong-noi { display: grid; gap: 6px; align-content: center; min-height: 118px; padding: 16px 24px 18px; }
-.de { font-size: 1.5em; font-weight: 700; line-height: 1.5; text-wrap: wrap; } .de .ct-ps { margin-top: .12em; margin-bottom: .12em; } .hinh-de { padding-top: 6px; }
+.de { font-size: 1.5em; font-weight: 700; line-height: 1.5; text-wrap: wrap; } .hoi.gon .de { font-size: 1.2em; } .de .ct-ps { margin-top: .12em; margin-bottom: .12em; } .hinh-de { padding-top: 6px; }
 .chan-bai { display: grid; gap: 12px; padding: 13px 22px max(18px, env(safe-area-inset-bottom)); background: #fff; border-top: 3px solid var(--muc); }
 .hang-chan { display: flex; align-items: center; gap: 13px; } .chan-bai.dung { background: var(--dung-nhat); } .chan-bai.chua { background: var(--chua-nhat); } .chan-bai.nhac { background: var(--vang-nhat); }
 .lua { min-height: 64px; padding: 11px 20px; border-radius: 18px; background: #fff; color: var(--muc); text-align: left; font-size: 1.12em; font-weight: 600; box-shadow: 0 5px 0 var(--muc); }

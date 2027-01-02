@@ -132,6 +132,8 @@ export async function manKt(goc, id, cach, con = () => true) {
     dungMan(xem ? cau.doc : null, baiRieng);
     // Câu dài thì cho hai ô một hàng, đỡ phải cuộn
     if (giua.scrollHeight > giua.clientHeight + 1) than.querySelectorAll('.dai').forEach((e) => e.classList.remove('dai'));
+    // Câu xếp đoạn, câu chọn câu kết: cả đoạn văn nằm trong đề, thu chữ lại cho em thấy đủ bốn ô
+    if (k.mon.id === 'anh' && giua.scrollHeight > giua.clientHeight + 40) de.classList.add('gon');
     veDau(); giu(); tich();
   }
 

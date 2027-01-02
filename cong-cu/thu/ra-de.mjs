@@ -1,5 +1,6 @@
 // RÚT THỬ MỘT ĐỀ THI ra chữ, đúng cách app rút, để tự làm như em học sinh: mỗi lần chạy một đề khác.
 //   node cong-cu/thu/ra-de.mjs thi-nv [lần] [--giau]      lần 0, 1, 2 thì mỗi câu ra bản gốc, bản thay thứ nhất, thứ hai
+// Lần ghi là that: như em thi lần đầu trên app, câu riêng của bài thi ra bản gốc, câu của các chặng em đã gặp một lần nên ra bản thay thứ nhất. Dò câu này lộ câu kia thì dùng cách này
 // Mã bài kiểm tra học kì (kt-hk1) thì ra trọn đề: ba phần máy chấm rồi tới các bài tự luận
 // Bài kiểm tra môn Văn (kt-van-hk1) thì lần 0, 1, 2 là ba bộ đề, 3, 4, 5 là ba bộ ấy với câu thay; có cả bài đọc, câu viết, bài mẫu đủ điểm, bài chưa đủ điểm
 // Bài kiểm tra môn Tiếng Anh (kt-anh-hk1) cũng lần 0, 1, 2 là ba bộ đề, 3, 4, 5 là ba bộ ấy với câu thay. Lời bài nghe nhiều câu in riêng ở mục LỜI NGHE, sau các câu hỏi: đoán thử trước khi đọc, đoán được là câu hỏng
@@ -35,7 +36,7 @@ const bo = thi.bo_de && +lan % thi.bo_de.length;
 if (thi.bo_de) console.log(`BỘ ĐỀ ${bo + 1}`);
 if (thi.bo_de && thi.bo_de[bo].y) { const b = yCuaBo(thi, bo).bai; console.log(`BÀI ĐỌC: ${b.ten}\n${inBai(b).map((d) => '  ' + d).join('\n')}\n  ${[b.tg, b.nguon].filter(Boolean).join(', ')}\n  Chú thích: ${(b.chu || []).map((x) => x.join(': ')).join('; ')}`); }
 let phan = -1, truoc = null;
-(thi.phan ? deKiemTra() : [...baiNghe, ...deDenKho(tron(ds)), ...baiDoc].map((x) => ({ ...x, cau: taoCau(x.cau, +lan, x.ma) }))).forEach((x, i) => {
+(thi.phan ? deKiemTra() : [...baiNghe, ...deDenKho(tron(ds)), ...baiDoc].map((x) => ({ ...x, cau: taoCau(x.cau, lan !== 'that' ? +lan : x.ma.startsWith(ma + '/') ? 0 : 1, x.ma) }))).forEach((x, i) => {
   if (thi.phan && x.phan !== phan) { phan = x.phan; console.log(`\n===== PHẦN ${phan + 1}. ${thi.phan[phan].ten.toUpperCase()} =====`); }
   // Môn Tiếng Anh: bài đọc, bài nghe nào đi với câu nấy, in một lần trước câu đầu
   if (x.cau.nhom && (!truoc || truoc.y !== x.y || truoc.cau.nhom !== x.cau.nhom)) { console.log(`\nBÀI NGHE ${loiNghe.length + 1}: ${x.y.nhom[x.cau.nhom].de}`); loiNghe.push(x.cau.nghe); }

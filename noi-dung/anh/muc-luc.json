@@ -114,5 +114,6 @@
     { "id": "td4", "lop": 9, "ten": "Điền đoạn văn", "file": "lop-9/td4.json" },
     { "id": "td5", "lop": 9, "ten": "Đọc hiểu bài dài", "file": "lop-9/td5.json" },
     { "id": "td6", "lop": 9, "ten": "Biển báo, thông báo, xếp đoạn", "file": "lop-9/td6.json" },
-    { "id": "td7", "lop": 9, "ten": "Viết đoạn, viết thư", "file": "lop-9/td7.json" }
+    { "id": "td7", "lop": 9, "ten": "Viết đoạn, viết thư", "file": "lop-9/td7.json" },
+    { "id": "td8", "lop": 9, "ten": "Làm trọn một đề", "file": "lop-9/td8.json" }
   ] } ] }

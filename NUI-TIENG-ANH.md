@@ -170,6 +170,17 @@ Máy không bắt được những lỗi này, chỉ có đọc lại mới th�
 - **Bảng hai cột, khung viết vở phải xem ở cỡ điện thoại** bằng mắt: bộ thử đo phần giảng báo đạt mà chữ vẫn đè qua vạch.
 - Mẹo có hình ảnh (một đầu một mũ, chìa vạn năng) mà dùng ở lời chữa thì nói thêm nghĩa thẳng, vì em có thể gặp câu ôn lẻ.
 
+**Thêm từ bài kiểm tra học kì 1 lớp 9**
+
+- **App đổi riêng từng câu sang câu thay**, nên câu này lộ đáp án câu kia phải soát cả khi trộn câu gốc với câu thay, không chỉ soát trọn bản gốc rồi trọn bản thay.
+- Dòng ghi nhớ hay nêu đúng chữ là đáp án: ví dụ trong ghi nhớ lấy chữ không hỏi.
+- Màn bài kiểm tra hẹp hơn màn lượt học vì có dải câu và đồng hồ. Câu gõ có dòng chú nghĩa thứ ba là hàng phím cuối bị che. `cau-hoi.mjs` không thấy, `kiem-tra-anh.mjs tran` mới thấy.
+- Câu nghe đúng sai hỏi về việc làm thì dễ đoán, hỏi chi tiết (số tuổi, ngày nghỉ) mới phải nghe.
+- Phải có tiếng rồi mới chạy `kiem-tra-anh.mjs lam`, `tran`, không thì dừng với lỗi khó hiểu "reading 'bo'". `thu/tieng.mjs` không nhận mã bài kiểm tra, `chay.mjs` thì nhận.
+- Viết lại câu thì dò trùng với bài đã học: ba lần người rà mới thấy câu y hệt ở ns1, xn6, ns6.
+- "have không đi với chữ để nguyên" sai với come, run, put: nói "chữ này mặc áo thường".
+- Thang ô "Câu đúng" phải ghi cách đếm: mỗi động từ sai, thiếu hay thừa là một chỗ, cùng một chữ sai y như cũ thì không đếm thêm.
+
 **Câu có hai đáp án đúng**
 
 - Đáp án nhiễu vô tình cũng đúng. Với từng đáp án sai, hỏi: người Anh có nói câu này trong cảnh này không? Nếu có thì đổi. Chữ chỉ giờ, chỉ người phải có trong đề để chỉ còn một cách.

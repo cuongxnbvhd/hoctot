@@ -1143,6 +1143,26 @@ Lời chào đầu bài của núi này là một câu đố hay một cảnh t�
 | td7 Viết đoạn, viết thư | Khung 100 từ cho sáu đề hay gặp (một cái áo sáu cách phối). Sửa bài của mình: năm chỗ mất điểm (tự chấm bài của bạn giấu tên) |
 | td8 Làm trọn một đề | Chia 60 phút, phần nào trước (xếp đồ lên xe trước chuyến đi xa). Nghe lạc một câu thì sao, còn năm phút thì làm gì (trận bóng còn phút bù giờ) |
 
+### Kiểm tra học kì 1 (mã `kt-anh-hk1`)
+
+Ba bộ đề, mỗi bộ 36 câu máy chấm và một đoạn văn. Câu nào cũng có một câu thay: 216 câu, 6 bài nghe (chừng 5 phút tiếng), 6 bài đọc. Chỉ dùng kiến thức Núi 1, 2. Học hai buổi thì 45 phút trên máy, 15 phút viết vở.
+
+| | Bộ 1 | Bộ 2 | Bộ 3 |
+|---|---|---|---|
+| Nghe hai người | Ben ở nhà cậu trên phố cuối tuần | Anna mới chuyển tới, hỏi Nam chỗ chợ, hồ bơi | Minh kể cho Lan chuyến tới làng gốm |
+| Nghe một người | Hà chạy bộ với ông 75 tuổi (đúng sai) | Thư viện vốn là nhà ga cũ (điền chữ, số) | Bà học bơi ở tuổi 72 (đúng sai) |
+| Điền chỗ trống | The wrong flat: vào nhầm căn hộ | Breakfast with friends: bỏ bữa sáng rồi ăn cùng bạn | The first light: ngọn đèn điện đầu tiên ở làng, 1978 |
+| Đọc hiểu | Mr Long's table: bàn sửa đồ miễn phí sáng Chủ nhật | Two photos: hai tấm ảnh một con phố | Ten o'clock: cả lớp thử đi ngủ trước mười giờ |
+| Đoạn văn | Một truyền thống, nếp quen trong nhà | Một việc đã học làm được | Một điều chưa ổn ở nơi em sống |
+| Bài mẫu đủ điểm | Ông ghi chiều cao lên cửa bếp sáng mồng một | Học nấu cơm với bà | Hàng xóm hát to ban đêm |
+| Bài mẫu một nửa | Gói bánh trước Tết | Học đi xe đạp | Rác ngoài phố |
+
+Họ nhà chữ đã hỏi, đều đã học: pollute, preserve, anxious, tradition, culture, depend, contribute, protect, forget, memory.
+
+Sáu vòng rà, một người làm thử trọn cả 216 câu, không lệch đáp án câu nào. Chấm thử thang ba lượt, mỗi lượt hai người mới, lượt cuối khớp nhau 24/24 ô. Người làm thử ước em yếu hết 38 đến 42 phút cho phần trên máy, 13,5 đến 16 phút cho đoạn văn: kịp nhưng sát. Cháu làm thật thấy thiếu giờ thì anh bảo, chỉnh số phút ở đầu `kt-anh-hk1.json`.
+
+**Đợt 4 làm tiếp**: bài học kì 2 dùng lại nguyên khung này. Bài cuối năm 40 câu trắc nghiệm, không có phần viết vở, thì app và máy soát chưa biết: phải sửa chỗ chọn cách làm (`chonCach`), phần viết vở (`phanVo`) và khuôn đề (`KHUON` trong `kiem-tra-bo-de-anh.mjs`) trước khi soạn.
+
 ## Việc còn treo
 
 - **Giờ làm ba bài kiểm tra Văn 9, chờ anh quyết** (người làm thử ước, chưa có em học sinh nào làm): buổi trên máy thừa giờ, buổi viết sát giờ. Học kì 1, học kì 2: trên máy chỉ hết 10 đến 20 phút trong 25, viết trung bình 65 đến 70 phút trong 65, em viết chậm 76 đến 80. Cuối năm: trên máy hết 6 đến 10 phút trong 15, viết trung bình 98 đến 100 phút trong 105, em viết chậm 110 đến 125. Đề nghị chia lại 20 và 70, cuối năm 10 và 110, tổng giờ giữ nguyên. Sửa ở `buoi` trong ba file đề và chỗ ghi giờ trong sổ này. Vở hết 3 đến 5 trang, cuối năm 4 đến 6.

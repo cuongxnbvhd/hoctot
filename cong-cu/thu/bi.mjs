@@ -45,7 +45,7 @@ const di = (id, loai, y) => `${DAU} const MH=await import('/app/man-hinh/luot-ho
 const m = may[0], mau = CHON.length ? ds.filter((d) => !d.de && !d.phan).slice(0, 3) : ['toan', 'van', 'anh'].map((k) => ds.find((d) => d.mon.id === k && !d.de && !d.phan)).filter(Boolean);
 for (const d of mau) for (const [loai, y] of [['kiem-tra'], ['thu-thach'], ...d.y.map((x) => ['y', x.id])]) {
   const r = await m.js(di(d.id, loai, y)).catch((e) => ({ loi: e.message }));
-  p.dung(`${d.id} ${loai}${y ? ' ' + y : ''}: bí cả lượt vẫn đi hết ${r.n} câu, ${r.mai} mục hẹn ngày mai`, !r.loi && !r.het && r.n >= (loai === 'y' && d.y.find((x) => x.id === y).nhom ? 3 : 5) && r.luu >= r.n && r.mai === r.luu, JSON.stringify(r));
+  p.dung(`${d.id} ${loai}${y ? ' ' + y : ''}: bí cả lượt vẫn đi hết ${r.n} câu, ${r.mai} mục hẹn ngày mai`, !r.loi && !r.het && r.n >= (loai === 'y' && d.y.find((x) => x.id === y).nhom ? 3 : loai === 'kiem-tra' && d.y.every((x) => x.cau.every((q) => q.nhom)) ? 4 : loai === 'thu-thach' ? 8 : 5) && r.luu >= r.n && r.mai === r.luu, JSON.stringify(r));
 }
 const s = await m.js(`const L=await import('/app/lich-on.js'), k=T.K.kho(), BD=await import('/app/man-hinh/ban-do.js'), goc=document.getElementById('man'), n=Object.keys(k.cau).length, nay=L.denHan().length; T.K.luu();
  const D0=Date; window.Date=class extends D0{ constructor(...a){ if(a.length) super(...a); else super(D0.now()+864e5); } static now(){ return D0.now()+864e5; } };

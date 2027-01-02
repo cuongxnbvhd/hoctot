@@ -51,9 +51,9 @@ export const cauCua = (nd, y) => [...cauTay(nd, y), ...cauLuyen(nd, y)];
 // Nạp sổ câu mẫu tiếng Anh nếu trong lượt có câu cần nghe
 export const napTieng = async (hang) => { const m = hang.map((x) => timChang(x.chang.id)).find((x) => x && x.mach.mon.giong_mau); if (m) await moMau(m.mach.mon.id); };
 
-// Lấy câu theo khung, rải đều các ý, ưu tiên câu ít gặp nhất
-export function layTheoKhung(tatCa, khung) {
-  const dem = new Map(), ds = [];
+// Lấy câu theo khung, rải đều các ý, ưu tiên câu ít gặp nhất. daCo: mấy câu đã lấy sẵn (bài nghe), để câu lẻ rơi vào ý còn lại
+export function layTheoKhung(tatCa, khung, daCo = []) {
+  const dem = new Map(), ds = []; daCo.forEach((m) => dem.set(m.y, (dem.get(m.y) || 0) + 1));
   khung.forEach((can, i) => {
     const con = tatCa.filter((m) => m.cau.muc === i + 1 && !m.cau.nhom && !ds.some((x) => x.ma === m.ma));      // một từ tiếng Anh có câu ở cả ba mức, chỉ hỏi một lần
     for (let k = 0; k < can && con.length; k++) {
@@ -73,8 +73,11 @@ async function yTruoc(nd, y) {
 
 export async function chonCau({ loai, nd, y }) {
   if (loai === 'on') return deDenKho(tron((await Promise.all(denHan().slice(0, 8).map(timCau))).filter(Boolean).map((m) => ({ ...m, on: true }))));
-  if (loai !== 'y') { const tatCa = nd.y.flatMap((k) => cauCua(nd, k)), [nghe, con] = layBaiNghe(tatCa, loai === 'thu-thach' && tatCa.every((m) => m.cau.nhom) ? 2 : 1, KHUNG[loai], tron);      // chặng chỉ có bài nghe: hai bài bốn câu mới đủ thử thách 8 câu
-    return [...theoBai(tron(layTheoKhung(tron(tatCa), con))), ...nghe]; }
+  if (loai !== 'y') {
+    const tatCa = nd.y.flatMap((k) => cauCua(nd, k)), [nghe, con] = layBaiNghe(tatCa, 1, KHUNG[loai], tron);
+    if (loai === 'thu-thach' && tatCa.every((m) => m.cau.nhom)) return nd.y.flatMap((k) => layBaiNghe(cauCua(nd, k), 1, [], tron)[0]);      // chặng chỉ có bài nghe: mỗi ý một bài bốn câu, đủ thử thách 8 câu
+    return [...theoBai(tron(layTheoKhung(tron(tatCa), con, nghe))), ...nghe];
+  }
   // Lần đầu học thì đi đúng thứ tự đã soạn, học lại thì đảo trong từng nấc
   const cuaY = cauCua(nd, y), lan = (kho().y[`${nd.id}/${y.id}`] || {}).lan || 0, lanDau = !lan, tu = tuCuaY(y).length > 0, cuaTay = cauTay(nd, y), [nghe, khung] = layBaiNghe(cuaTay, y.bai_nghe || 1, tu ? TAY : y.viet ? KHUNG.viet : KHUNG.y);      // bai_nghe: mỗi lượt nghe mấy bài, không ghi là một
   const cu1 = layTheoKhung(lanDau ? cuaTay : tron(cuaTay), khung), ds = tu ? deDenKho(luotTu(nd, y, cu1, lan)) : cu1;

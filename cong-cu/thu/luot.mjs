@@ -14,12 +14,12 @@ const mot = (id) => `${DAU}
   for(let lan=0;lan<6;lan++){
    const ds=await MH.chonCau({loai,nd,y}), t=ten+' lượt '+(lan+1); ra.luot++;
    if(ds.some((m,i)=>i&&bai(m)===bai(ds[i-1])&&!m.cau.nhom&&m.cau.muc<ds[i-1].cau.muc)) hong(t+': không xếp từ dễ đến khó: '+ds.map(m=>m.cau.muc));
-   const dem=[1,2,3].map(v=>ds.filter(m=>!m.on&&m.cau.muc===v).length), nghe=[1,2,3].map(v=>ds.filter(m=>!m.on&&m.cau.nhom&&m.cau.muc===v).length), can=y&&y.cau.every(q=>q.nhom)?nghe:khung.map((n,i)=>Math.max(n,nghe[i])); if(dem.join()!==can.join()) hong(t+': khung độ khó '+dem+', đáng lẽ '+can);
+   const dem=[1,2,3].map(v=>ds.filter(m=>!m.on&&m.cau.muc===v).length), nghe=[1,2,3].map(v=>ds.filter(m=>!m.on&&m.cau.nhom&&m.cau.muc===v).length), chiNghe=(y?[y]:nd.y).every(z=>z.cau.every(q=>q.nhom)), can=chiNghe?nghe:khung.map((n,i)=>Math.max(n,nghe[i])); if(dem.join()!==can.join()) hong(t+': khung độ khó '+dem+', đáng lẽ '+can);
    if(y&&y.nhom&&new Set(ds.filter(m=>m.cau.nhom&&!m.on).map(bai)).size!==(y.bai_nghe||1)) hong(t+': sai số bài nghe');
    if(new Set(ds.filter((m,i)=>!i||bai(m)!==bai(ds[i-1])).map(bai)).size<ds.filter((m,i)=>!i||bai(m)!==bai(ds[i-1])).length) hong(t+': câu cùng một bài đọc không đứng liền nhau');
    if(ds.some(m=>m.cau.nhom&&!m.on&&ds.filter(x=>bai(x)===bai(m)).length!==m.y.cau.filter(q=>q.nhom===m.cau.nhom).length)) hong(t+': bài nghe bị xé lẻ');
    if(new Set(ds.map(m=>m.ma)).size<ds.length) hong(t+': một câu hỏi hai lần');
-   if(!y){ const cua=nd.y.map(z=>ds.filter(m=>m.y===z).length); if(Math.max(...cua)-Math.min(...cua)>khung.length) hong(t+': các ý lệch nhau '+cua); }
+   if(!y){ const cua=nd.y.map(z=>ds.filter(m=>m.y===z).length); if(Math.max(...cua)-Math.min(...cua)>(chiNghe&&loai==='kiem-tra'?4:khung.length)) hong(t+': các ý lệch nhau '+cua); }
    if(y&&!lan&&ds.some((m,i)=>i&&bai(m)===bai(ds[i-1])&&m.cau.muc===ds[i-1].cau.muc&&y.cau.indexOf(m.cau)<y.cau.indexOf(ds[i-1].cau))) hong(t+': lần đầu phải theo thứ tự đã soạn');
    const nay=new Map(ds.map(m=>[m.ma,[TC.taoCau(m.cau,L.lanGap(m.ma),m.ma),m.cau]]));
    if(truoc) for(const [ma,[x,q]] of nay) if(truoc.has(ma)){ ra.chung++; if(!q.tham&&noi(x)===noi(truoc.get(ma)[0])){ ra.trung++; hong(t+': '+ma+' y hệt lượt trước'); } }

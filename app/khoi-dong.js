@@ -2,6 +2,7 @@
 import { h } from './dom.js';
 import { canhNen } from './canh-nui.js';
 import { saoLa } from './nhan-vat.js';
+import { dongAi, logo } from './thuong-hieu.js';
 import { khoiTao, kiemTra, locNui } from './hoc-lieu.js';
 import { dangXem, kho, luu, veBanGoc } from './kho.js';
 import { coKho, khoiDongGui, taiKhoan } from './dong-bo.js';
@@ -50,11 +51,11 @@ function chao() {
   const o = h('input', { type: 'text', id: 'ten', maxlength: '20', autocomplete: 'off', placeholder: 'Ví dụ: Minh' });
   goc.replaceChildren(h('section.man-chao', {}, h('div.canh', { 'aria-hidden': 'true', html: canhNen() }), saoLa('chao'),
     h('form.chao', { onsubmit: (e) => { e.preventDefault(); const t = o.value.trim(); if (!t) { o.focus(); return; } kho().ten = t; luu(); chuyen(); } },
-      h('h1', {}, 'Mỗi ngày leo một chặng'),
+      logo(), h('h1', {}, 'Mỗi ngày leo một chặng'),
       h('p', {}, 'Nghe giảng một ý, rồi làm vài câu, chừng 10 đến 15 phút. Sai cũng không sao, app sẽ gợi ý từng bước.'),
       h('label', { for: 'ten' }, 'Em tên là gì?'), o,
       h('button.nut.lon', { type: 'submit' }, 'Bắt đầu leo'),
-      coKho() ? h('a.nut-chu', { href: '#/dang-nhap' }, 'Bố mẹ đăng nhập để xem app của con') : null)));
+      coKho() ? h('a.nut-chu', { href: '#/dang-nhap' }, 'Bố mẹ đăng nhập để xem app của con') : null), dongAi()));
 }
 
 const ranh = () => (!location.hash || location.hash === '#/') && !document.querySelector('.nen-mo') && !/^(INPUT|TEXTAREA)$/.test(document.activeElement ? document.activeElement.tagName : '');

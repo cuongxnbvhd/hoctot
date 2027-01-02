@@ -5,6 +5,7 @@ import { cachDay, coKho, dangXuat, doiChon, gui, layVe, nhanTiep, taiKhoan } fro
 import { oDangNhap } from './bo-me.js';
 import { xoaAnh } from '../bai-viet.js';
 import { coGiong, tenGiong } from '../giong-noi.js';
+import { theVeApp } from '../thuong-hieu.js';
 
 // Bật gửi tiến độ để bố mẹ xem ở máy khác
 function theTuXa(veLai) {
@@ -54,4 +55,4 @@ function theSaoLuu(veLai) {
 }
 
 export const mucCaiDat = ({ veLai }) => [coKho() ? theTuXa(veLai) : null, theSaoLuu(veLai),
-  h('section.giong', {}, h('h2', {}, 'Giọng giảng bài'), h('p', {}, coGiong() ? `Bài có tiếng tạo sẵn thì phát tiếng đó. Bài chưa có thì dùng giọng "${tenGiong()}" của máy.` : 'Bài có tiếng tạo sẵn thì phát tiếng đó. Bài chưa có thì chỉ chạy chữ, vì máy này chưa có giọng đọc tiếng Việt. Trên iPad: Cài đặt, Trợ năng, Nội dung được đọc, Giọng nói, Tiếng Việt.'))];
+  h('section.giong', {}, h('h2', {}, 'Giọng giảng bài'), h('p', {}, coGiong() ? `Bài có tiếng tạo sẵn thì phát tiếng đó. Bài chưa có thì dùng giọng "${tenGiong()}" của máy.` : 'Bài có tiếng tạo sẵn thì phát tiếng đó. Bài chưa có thì chỉ chạy chữ, vì máy này chưa có giọng đọc tiếng Việt. Trên iPad: Cài đặt, Trợ năng, Nội dung được đọc, Giọng nói, Tiếng Việt.')), theVeApp()];

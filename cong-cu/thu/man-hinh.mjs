@@ -79,6 +79,14 @@ async function chonNui([rong, cao]) {
 }
 
 // Giả làm iPad (cảm ứng, không chuột): chọn từng ô và từng nút, không được có khung bao quanh. Máy tính đi bằng phím Tab thì vẫn phải thấy.
+// Logo và tên người làm app: luôn thấy trọn ở màn chính, kể cả hôm cột phải đầy nhất; màn chào không đẩy chú sao la ra ngoài
+async function thuongHieu([rong, cao]) {
+  const m = await c.may(`logo ${rong}`, rong, cao, app.url), trong = (s) => m.js(`const e=document.querySelector('${s}'),b=e&&e.getBoundingClientRect();return !!b&&b.width>0&&b.top>=0&&b.bottom<=innerHeight&&b.right<=innerWidth`);
+  await m.mo(); p.dung(`${m.ten}: màn chào thấy trọn logo, sao la, tên người làm`, (await trong('.chao .logo')) && (await trong('.man-chao > .nhan-vat')) && (await trong('.ai-lam span')));
+  const cau = Object.fromEntries(Array.from({ length: 9 }, (_, i) => ['x' + i, { den: '2026-01-01', h: 0, d: 0, s: 1 }])), qua = [{ met: 600, qua: 'Cả nhà đi xem phim rồi ăn kem ở trung tâm', nhan: false }];
+  for (const [ten, dl] of [['ngày thường', {}], ['hôm có câu cần ôn', { cau }]]) { await m.kho({ met: 420, thuong: qua, tieng: false, ...dl }); await m.mo(); const du = await m.js(`const a=document.querySelector('.bang-ben');return a.scrollHeight-a.clientHeight`); p.dung(`${m.ten}, ${ten}: thấy trọn logo, cột không phải cuộn`, (await trong('.hieu .logo')) && (await trong('.hieu p')) && du <= 0, 'dư ' + du); }
+}
+
 async function khung() {
   const m = await c.may('chạm', 1024, 768, app.url), tab = async () => { for (const type of ['keyDown', 'keyUp']) await m.G('Input.dispatchKeyEvent', { type, key: 'Tab', code: 'Tab', windowsVirtualKeyCode: 9 }); };
   const kieu = (hover, pointer) => m.G('Emulation.setEmulatedMedia', { features: [{ name: 'hover', value: hover }, { name: 'pointer', value: pointer }] }); await kieu('none', 'coarse'); await m.G('Emulation.setTouchEmulationEnabled', { enabled: true });
@@ -86,5 +94,5 @@ async function khung() {
   await m.mo(); await soat('màn chào'); await m.kho(nhieuCau); await m.mo(); await soat('bản đồ'); await vaoPH(m); await soat('phụ huynh'); await m.mo(cacMan[1]); await soat('nghe giảng'); await m.nut('làm bài luôn'); await W(700); await soat('làm bài');
   await m.G('Emulation.setTouchEmulationEnabled', { enabled: false }); await kieu('hover', 'fine'); await tab(); p.dung('máy tính đi bằng phím Tab vẫn thấy nút đang chọn', (await m.js(`const b=[...document.querySelectorAll('button')].find(x=>x.getBoundingClientRect().width&&!x.disabled);b.focus();return getComputedStyle(b).outlineStyle`)) === 'solid');
 }
-await Promise.all([[1024, 768], [768, 1024], [390, 844], [1440, 900]].map(tran).concat(phuHuynh(), nhieuThang([390, 844, true]), nhieuThang([1024, 768, false]), khoaChang(), khung(), chonNui([1024, 768]), chonNui([390, 844])).map((v) => v.catch((e) => p.hong(e.message))));
+await Promise.all([[1024, 768], [768, 1024], [390, 844], [1440, 900]].map(tran).concat(phuHuynh(), nhieuThang([390, 844, true]), nhieuThang([1024, 768, false]), khoaChang(), khung(), thuongHieu([1024, 748]), thuongHieu([768, 1004]), chonNui([1024, 768]), chonNui([390, 844])).map((v) => v.catch((e) => p.hong(e.message))));
 await c.dong(); await app.tat(); p.xong('Các màn hình'); process.exit();

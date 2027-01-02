@@ -2,6 +2,7 @@
 import { h, hinh, hinhMau, hopHoi, sao } from '../dom.js';
 import { canhBanDo } from '../canh-nui.js';
 import { saoLa } from '../nhan-vat.js';
+import { chanHieu } from '../thuong-hieu.js';
 import { baiDo, dangXem, kho, ktDo } from '../kho.js';
 import { THI, chonNui, chuDiem, chuaQua, coViet, cuaKt, daMo, diemThi, mach, moThi, nui, nuiDang, taiChang, tinhTrang, viecTiep, yXong } from '../hoc-lieu.js';
 import { bayNgay, chuoiNgay, denHan } from '../lich-on.js';
@@ -135,7 +136,8 @@ export async function manBanDo(goc) {
           h('div.cham-ngay', {}, bayNgay().map((d, i) => h('span' + (d.hoc ? '.co' : '') + (i === 6 ? '.nay' : ''), { title: d.ngay }, i === 6 ? 'Nay' : ['CN', 'T2', 'T3', 'T4', 'T5', 'T6', 'T7'][new Date(d.ngay + 'T12:00').getDay()])))),
         h('div.do-cao', {}, h('p.dau-hang', {}, hinhMau('nui'), h('b', {}, `${so(kho().met)}\u00a0m`), h('span.phu', {}, moc ? `${moc.ten} còn ${so(moc.met - kho().met)}\u00a0m` : 'Cao hơn mọi ngọn núi')),
           moc ? h('div.thanh', {}, h('span', { style: `width:${Math.max(4, day)}%` })) : null,
-          qua ? h('p.qua', {}, hinhMau('qua'), h('span', {}, kho().met >= qua.met ? `Đã đạt ${so(qua.met)} m, nhớ nhận quà: ${qua.qua}` : `${qua.qua} khi tới ${so(qua.met)}\u00a0m`)) : null)))));
+          qua ? h('p.qua', {}, hinhMau('qua'), h('span', {}, kho().met >= qua.met ? `Đã đạt ${so(qua.met)} m, nhớ nhận quà: ${qua.qua}` : `${qua.qua} khi tới ${so(qua.met)}\u00a0m`)) : null)),
+      chanHieu(!!theOn))));
   const ve = () => veBanDo(khung, m, tiep, (c) => (daMo(m, c) ? moChang(c) : baoKhoa(m, c)), () => (moThi(m) ? moThiTam(m) : baoKhoa(m)));
   ve();
   if (!dangXem()) moNhanXetMoi();

@@ -108,4 +108,15 @@
     { "id": "mn7", "lop": 9, "ten": "Tuy, vì, đến nỗi", "file": "lop-9/mn7.json" },
     { "id": "mn8", "lop": 9, "ten": "Such that, viết lại", "file": "lop-9/mn8.json" },
     { "id": "mn9", "lop": 9, "ten": "Đọc, nghe, viết: chọn nghề", "file": "lop-9/mn9.json" }
+  ] },
+  { "id": "doi-chu-doi-cau", "ten": "Đổi chữ, đổi câu", "dich": "Đỉnh Viết lại câu lớp 9", "thi": { "id": "thi-dc", "file": "thi/thi-dc.json" }, "ki": 3, "ki2_tu": "dc5",
+  "chang": [
+    { "id": "dc1", "lop": 9, "ten": "Danh từ", "file": "lop-9/dc1.json" },
+    { "id": "dc2", "lop": 9, "ten": "Tính từ", "file": "lop-9/dc2.json" },
+    { "id": "dc3", "lop": 9, "ten": "Viết lại câu, lượt một", "file": "lop-9/dc3.json" },
+    { "id": "dc4", "lop": 9, "ten": "Viết lại câu, lượt hai", "file": "lop-9/dc4.json" },
+    { "id": "dc5", "lop": 9, "ten": "Khuôn câu sách ít nhắc", "file": "lop-9/dc5.json" },
+    { "id": "dc6", "lop": 9, "ten": "Trạng từ, động từ, chữ trái nghĩa", "file": "lop-9/dc6.json" },
+    { "id": "dc7", "lop": 9, "ten": "Viết lại câu, lượt ba", "file": "lop-9/dc7.json" },
+    { "id": "dc8", "lop": 9, "ten": "Tìm lỗi, dựng câu", "file": "lop-9/dc8.json" }
   ] } ] }

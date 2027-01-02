@@ -107,6 +107,7 @@
     { "id": "mn9", "lop": 9, "ten": "Đọc, nghe, viết: chọn nghề", "file": "lop-9/mn9.json" }
   ] },
   { "id": "lam-tron-de", "ten": "Làm trọn đề", "dich": "Đỉnh Đề kiểm tra lớp 9", "ki": 3, "ki2_tu": "td7",
+  "thi": { "id": "thi-td", "file": "thi/thi-td.json" },
   "chang": [
     { "id": "td1", "lop": 9, "ten": "Âm và trọng âm", "file": "lop-9/td1.json" },
     { "id": "td2", "lop": 9, "ten": "Nghe chọn, đúng sai", "file": "lop-9/td2.json" },

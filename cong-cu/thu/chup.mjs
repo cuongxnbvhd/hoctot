@@ -45,7 +45,7 @@ await Promise.all([0, 1, 2].slice(0, viec.length).map(async (k) => {
     for (let i = 0; i < anh.length; i += mot) {
       const phan = anh.slice(i, i + mot), f = `${ma}${y.id}${cau || !y.giang ? '-cau' : ''}-${rong}${anh.length > mot ? '-' + (i / mot + 1) : ''}.png`;
       const g = await c.may('ghép', w, Math.ceil(phan.length / cot) * (Math.round((moi * cao) / rong) + 6), 'about:blank'); await g.G('Page.navigate', { url: 'about:blank' }); await W(150);
-      await g.js(`document.body.style.margin=0;document.body.innerHTML=${JSON.stringify(phan.map((a) => `<img style="width:${moi}px;margin:2px;vertical-align:top" src="data:image/png;base64,${a}">`).join(''))}`); await W(500); await g.chup(f); console.log(join(TAM, f));
+      await g.js(`document.body.style.margin=0;document.body.innerHTML=${JSON.stringify(phan.map((a) => `<img style="width:${moi}px;margin:2px;vertical-align:top" src="data:image/png;base64,${a}">`).join(''))}`); await W(500); await g.chup(f); await g.dong(); console.log(join(TAM, f));
     }
   }
 }));

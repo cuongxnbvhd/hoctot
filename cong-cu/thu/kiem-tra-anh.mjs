@@ -124,7 +124,7 @@ async function ngoai([rong, cao], app, c) {
 // Chia hai buổi, bố mẹ chấm đoạn văn trên điện thoại
 async function nha(k) {
   if (!phanVo(k.f)) return;
-  const { K, c, url, dong } = await moNhaGia(k.f.y.flatMap((y) => y.cau).filter((c) => c.nhom).flatMap((c) => [c, ...(c.khac || [])]).map((c) => c.nghe && so.mau[c.nghe]).filter(Boolean)), f = k.f, dung = (t, x, them) => p.dung(`${k.id}: ${t}`, x, them), ip = await c.may('iPad', 1024, 748, url), dt = await c.may('điện thoại', 390, 844, url);
+  const { c, url, dong } = await moNhaGia(k.f.y.flatMap((y) => y.cau).filter((c) => c.nhom).flatMap((c) => [c, ...(c.khac || [])]).map((c) => c.nghe && so.mau[c.nghe]).filter(Boolean)), f = k.f, dung = (t, x, them) => p.dung(`${k.id}: ${t}`, x, them), ip = await c.may('iPad', 1024, 748, url), dt = await c.may('điện thoại', 390, 844, url);
   const dn = async (m, nut) => { await m.dien('#dn-email', 'giadinh@vidu.test'); await m.dien('#dn-mk', 'thu-matkhau-1'); await m.nut(nut); };
   await ip.mo(); await ip.kho({ tieng: false, ma: MA, met: 40, mach: k.nui[0], chang: duSao(k) }); await ip.mo('#/phu-huynh/cai-dat'); await ip.doi(`!!document.querySelector('.ban-phim')`); await ip.ma(MA); await ip.doi(`!!document.querySelector('#dn-email')`); await dn(ip, 'Bật xem từ xa'); await ip.doi(`document.body.innerText.includes('vừa xong')`);
   await vao(ip, k, 'hai'); const bo = (await dangDo(ip, k)).bo; await diHet(ip, () => ip.js(`T.tra(true)`)); dung('buổi đầu không có nút sang đoạn văn', !/Sang đoạn văn/.test(await chan(ip))); await nopHet(ip); let s = await luuMay(ip); dung('buổi đầu xong: đủ điểm máy, còn đợi buổi viết', s.kt[k.id].may.diem === trenMay(k) && !!s.kt[k.id].buoi && !s.viet?.bai?.length, JSON.stringify(s.kt)); await ip.chup(`${k.id}-20-buoi1.png`);

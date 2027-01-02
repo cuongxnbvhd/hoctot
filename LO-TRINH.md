@@ -13,7 +13,7 @@ Cập nhật 01/01/2027. Thứ tự các mạch đã được chủ dự án đ�
 | Toán 9 | Chín núi theo chương sách, ba bài kiểm tra (học kì 1, học kì 2, cuối năm), rồi luyện đề | Anh duyệt phương án 29/12/2026. **Núi 1 xong**, đã đẩy lên 29/12/2026. **Núi 2, 3 và 7 xong**, đã đẩy lên 29/12/2026. **Núi 4, 5 và 6 xong**, đã đẩy lên 30/12/2026. **Núi 8, 9 và Kiểm tra học kì 1 xong**, đã đẩy lên 30/12/2026. **Kiểm tra học kì 2 và cuối năm xong**, đã đẩy lên 30/12/2026. Sau đó là luyện đề |
 | Văn | Trọng tâm lớp 6 đến 8, bốn núi (giọng Đoan Trang, xưng cô) | **Núi 1 xong**, đã đẩy lên 27/12/2026. **Núi 2 xong**, đã đẩy lên 27/12/2026. **Núi 3 xong**, đã đẩy lên 27/12/2026. **Núi riêng Đọc cùng sách** mới có 3 chặng, đã đẩy lên 27/12/2026. **Núi 4 xong**, đã đẩy lên 27/12/2026 |
 | Tiếng Anh | Trọng tâm lớp 6 đến 8, năm núi | **Núi 1 xong**, đã đẩy lên 28/12/2026. **Núi 2 xong**, đã đẩy lên 28/12/2026. **Núi 3 xong**, đã đẩy lên 29/12/2026. **Núi 4 xong**, đã đẩy lên 29/12/2026. **Núi 5 xong**, đã đẩy lên 29/12/2026. Vậy là đủ năm núi lớp 6 đến 8 |
-| Tiếng Anh 9 | Sáu núi, 54 chặng, ba bài kiểm tra (học kì 1, học kì 2, cuối năm) | Anh duyệt phương án 01/01/2027. Núi 1 xong 01/01/2027, đã đẩy lên. **Núi 2, 3, 4 xong** 01/01/2027, đã đẩy lên 02/01/2027. **Núi 5, Núi 6 và kiểm tra học kì 1 xong** 02/01/2027, đã đẩy lên. **Kiểm tra học kì 2 và cuối năm xong** 02/01/2027, chưa đẩy lên. Vậy là đủ cả môn Tiếng Anh 9 |
+| Tiếng Anh 9 | Sáu núi, 54 chặng, ba bài kiểm tra (học kì 1, học kì 2, cuối năm) | Anh duyệt phương án 01/01/2027. Núi 1 xong 01/01/2027, đã đẩy lên. **Núi 2, 3, 4 xong** 01/01/2027, đã đẩy lên 02/01/2027. **Núi 5, Núi 6 và kiểm tra học kì 1 xong** 02/01/2027, đã đẩy lên. **Kiểm tra học kì 2 và cuối năm xong** 02/01/2027, đã đẩy lên. Vậy là đủ cả môn Tiếng Anh 9 |
 | Văn 9 | Bảy núi, ba bài kiểm tra, núi riêng Đọc cùng sách lớp 9, rồi luyện đề | Anh duyệt phương án 30/12/2026. Núi 1 xong, đã đẩy 31/12/2026. Núi 2, 3 và 4 xong, đã đẩy 31/12/2026. Núi 5, 6 và 7 xong, đã đẩy 01/01/2027. Ba bài kiểm tra xong, đã đẩy 01/01/2027 |
 
 ## Đã xong
@@ -968,10 +968,10 @@ Bài kiểm tra và núi sau không ra lại những bài này.
 | **Kiểm tra học kì 1**, `kt-anh-hk1` | Núi 1, 2 | | | **Xong** 02/01/2027, đã đẩy lên |
 | 3. Đi khắp nơi, dk1 đến dk10, Bài 7 đến 9 và mệnh đề quan hệ của Bài 10 | Kể lại câu người ta hỏi; nối hai câu bằng who, which, whose | Học kì 2: mệnh đề quan hệ, tường thuật. Nhiều điểm nhất học kì 2 | 10 | **Xong** 01/01/2027, đã đẩy lên 02/01/2027 |
 | 4. Mai này, mn1 đến mn9, Bài 10 đến 12 | Nói câu bị động; đề nghị, khuyên; nói nguyên nhân, kết quả | Học kì 2: suggest và advise, although, so that, viết lại câu | 9 | **Xong** 01/01/2027, đã đẩy lên 02/01/2027 |
-| **Kiểm tra học kì 2**, `kt-anh-hk2` | Núi 3, 4, bốn câu học kì 1 | | | **Xong** 02/01/2027, chưa đẩy lên |
+| **Kiểm tra học kì 2**, `kt-anh-hk2` | Núi 3, 4, bốn câu học kì 1 | | | **Xong** 02/01/2027, đã đẩy lên |
 | 5. Đổi chữ, đổi câu, dc1 đến dc8 | Đổi dạng chữ trong ngoặc, viết lại câu, tìm lỗi | Phần viết, 2 đến 3 điểm cả hai học kì | 8 | **Xong** 02/01/2027, đã đẩy lên |
 | 6. Làm trọn đề, td1 đến td8 | Làm đủ mọi dạng nghe, đọc, viết trong 60 phút | Nghe 2 điểm, đọc 2 đến 3, đoạn văn 1 | 8 | **Xong** 02/01/2027, đã đẩy lên |
-| **Kiểm tra cuối năm**, `kt-anh-nam` | Cả sáu núi | | | **Xong** 02/01/2027, chưa đẩy lên |
+| **Kiểm tra cuối năm**, `kt-anh-nam` | Cả sáu núi | | | **Xong** 02/01/2027, đã đẩy lên |
 
 Cộng lại 54 chặng, 144 ý, 240 từ mới, sáu bài thi cuối núi. Chia như thế vì:
 - Mệnh đề quan hệ sách rải ở Bài 8, 9, 10: gom hết về Núi 3 để ba núi của đợt 2 không phải chờ nhau. Chỗ trống ở Bài 10 đem dạy câu bị động, sách dùng nhiều mà không dạy.
@@ -1005,7 +1005,7 @@ Cộng lại 54 chặng, 144 ý, 240 từ mới, sáu bài thi cuối núi. Chia
 | 1 | Núi 1, một phiên | Làm mẫu cho các núi sau | **Xong** 01/01/2027, đã đẩy lên |
 | 2 | Núi 2, 3, 4 cùng lúc, theo NHIEU-NUI.md | Không núi nào cần bài của núi kia. Câu bị động ở Núi 4 tự dạy bảng động từ, chưa dùng has been. Tên mẹo "áo thứ ba" và bảng động từ dùng chung ở SOAN-BAI.md mục 15. Cả máy chỉ có một máy đọc: soạn xong hai, ba chặng thì xếp hàng tạo tiếng ngay | **Xong** 01/01/2027, đã đẩy lên 02/01/2027 |
 | 3 | Việc app ở trên, rồi Núi 5, Núi 6, kiểm tra học kì 1 | Núi 5 cần đủ bốn núi; bài học kì 1 chỉ cần Núi 1, 2 | **Xong** 02/01/2027, đã đẩy lên |
-| 4 | Kiểm tra học kì 2, cuối năm, một phiên | Sửa app cho bài máy chấm hết trước, rồi hai bài cùng lúc, mỗi bài một người soạn | **Xong** 02/01/2027, chưa đẩy lên |
+| 4 | Kiểm tra học kì 2, cuối năm, một phiên | Sửa app cho bài máy chấm hết trước, rồi hai bài cùng lúc, mỗi bài một người soạn | **Xong** 02/01/2027, đã đẩy lên |
 
 ### Núi 1. Nơi em sống (mã `noi-em-song`)
 

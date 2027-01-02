@@ -1,6 +1,6 @@
 # Làm một núi Tiếng Anh
 
-Cả năm núi lớp 6 đến 8 đã xong (29/12/2026), lớp 9 xong bốn núi: Núi 1 (ns1 đến ns9), Núi 2 (xn1 đến xn10), Núi 3 (dk1 đến dk10), Núi 4 (mn1 đến mn9), mỗi núi một bài thi (01/01/2027). Sổ này dùng cho hai việc: **sửa bài đã có** (bước 2, bước 4, bước 5 và mục 4) và **làm tiếp lớp 9**. Anh đã duyệt danh sách chặng của cả sáu núi lớp 9 (LO-TRINH.md mục "Tiếng Anh 9"), nên cứ làm trọn núi theo sổ này, xong mới báo anh và hỏi một điều duy nhất: có đẩy lên mạng không. Chuẩn soạn riêng của lớp 9 ở SOAN-BAI.md mục 15. **Lớp 9 rà hai vòng rồi làm thử**, cách làm ở bước 3.
+Cả năm núi lớp 6 đến 8 đã xong (29/12/2026), lớp 9 đủ sáu núi: Núi 1 (ns1 đến ns9), Núi 2 (xn1 đến xn10), Núi 3 (dk1 đến dk10), Núi 4 (mn1 đến mn9), Núi 5 (dc1 đến dc8), Núi 6 (td1 đến td8), mỗi núi một bài thi, và bài kiểm tra học kì 1 `kt-anh-hk1` (02/01/2027). Còn kiểm tra học kì 2 và cuối năm. Sổ này dùng cho hai việc: **sửa bài đã có** (bước 2, bước 4, bước 5 và mục 4) và **làm tiếp lớp 9**. Anh đã duyệt danh sách chặng của cả sáu núi lớp 9 (LO-TRINH.md mục "Tiếng Anh 9"), nên cứ làm trọn núi theo sổ này, xong mới báo anh và hỏi một điều duy nhất: có đẩy lên mạng không. Chuẩn soạn riêng của lớp 9 ở SOAN-BAI.md mục 15. **Lớp 9 rà hai vòng rồi làm thử**, cách làm ở bước 3.
 
 Anh đã chốt: **Opus soạn, Opus khác rà**. Nếu phiên này không chạy bằng Opus thì báo anh một câu để anh đổi, trước khi soạn.
 
@@ -86,8 +86,10 @@ Chạy nền. Mỗi chặng chừng 5 đến 10 phút, cả núi chừng một g
 Xong thì gom những từ, những câu máy nghe không chắc thành một trang cho anh bấm nghe. Tạo tiếng nhiều lần thì mỗi lần ghi ra một file `T/tieng1.txt`, `T/tieng2.txt`, rồi đưa hết vào lệnh này. Trang để ngoài kho:
 
 ```
-node cong-cu/trang-nghe.mjs "../Sách Tiếng Anh 6-9/Nghe thử núi 4.html" "Nối câu, đổi câu" T/tieng.txt
+node cong-cu/trang-nghe.mjs "../Sách Tiếng Anh 6-9/Nghe thử núi 4.html" "núi Nối câu, đổi câu" T/tieng.txt
 ```
+
+Thêm `--bai=td2,td3` để gom cả bài nghe dài của các chặng ấy, `--loi="khúc chữ|khúc chữ"` để thêm mấy lời cô cần nghe.
 
 ### Bước 5. Xem bằng mắt và thử
 

@@ -149,7 +149,7 @@ node cong-cu/thu/chup.mjs pt1/a [--cau]     ảnh ghép mọi nhịp giảng, ho
 node cong-cu/thu/web-that.mjs [pt1]         thử trang thật sau khi đẩy, tải trọn app như iPad mới nên mất chừng 25 phút, chạy nền
 ```
 
-Riêng môn Tiếng Anh có thêm `soan-anh.mjs`, `trang-nghe.mjs`, `thu/ban-doc.mjs`, `thu/ra-de.mjs`, `thu/soat-phien-am.py`: cách gọi ở NUI-TIENG-ANH.md. `ban-doc` và `ra-de` dùng được cho cả Toán, Văn; `ra-de.mjs thi-bp 1 --giau` in đề không đáp án để tự làm trước, đáp án để cuối.
+Riêng môn Tiếng Anh có thêm `soan-anh.mjs`, `trang-nghe.mjs`, `thu/ban-doc.mjs`, `thu/ra-de.mjs`, `thu/soat-phien-am.py`: cách gọi ở NUI-TIENG-ANH.md. `ban-doc` và `ra-de` dùng được cho cả Toán, Văn; `ra-de.mjs thi-bp 1 --giau` in đề không đáp án để tự làm trước, đáp án để cuối; thay số 1 bằng `that` thì ra đúng đề em gặp ở lần thi đầu.
 
 Mã bài thi như `thi-pt`, mã bài kiểm tra như `kt-hk1`, `kt-van-hk1`, `kt-anh-hk1` dùng được ở `kiem-tra`, `chay`, `cau-hoi`, `chup` như một chặng. Thêm `--co=768x1024` cho `bai-giang`, `cau-hoi`, `chup` để đổi cỡ màn. Ảnh nằm ở thư mục tạm `hoc-tot-thu`, lệnh nào cũng in ra đường dẫn. Cần Node 22 trở lên và Chrome, máy này có đủ.
 

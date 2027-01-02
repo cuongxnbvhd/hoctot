@@ -170,6 +170,17 @@ Máy không bắt được những lỗi này, chỉ có đọc lại mới th�
 - **Bảng hai cột, khung viết vở phải xem ở cỡ điện thoại** bằng mắt: bộ thử đo phần giảng báo đạt mà chữ vẫn đè qua vạch.
 - Mẹo có hình ảnh (một đầu một mũ, chìa vạn năng) mà dùng ở lời chữa thì nói thêm nghĩa thẳng, vì em có thể gặp câu ôn lẻ.
 
+**Thêm từ Núi 5 lớp 9**
+
+- **Câu viết lại hay lộ nhau theo cặp**: câu gốc của câu này là đáp án của câu kia. Dò cả chặng khác và bài thi. Lần thi đầu, câu riêng của bài thi ra bản 1, câu của chặng ra bản 2: in đúng đề em gặp bằng `ra-de.mjs thi-dc that`.
+- Khung đề thi chỉ ghi "chặng, số câu" thì hai chặng ôn cùng một điều hay ra trùng. Ghi tới từng ý, rồi bốc vài chục đề mà đếm câu cùng nhóm.
+- Đổi câu gốc là phải viết lại cả lời nhắc của ba đáp án sai: chép y lời cũ sang rất dễ sót.
+- Câu gõ "chữa chữ sai" thì để chữ sai trong ngoặc, vì câu gõ cần đúng một chỗ trống. Câu dẫn tiếng Việt phải khớp cách viết được nhận: "chán ăn mì lắm" mời em viết very, so.
+- such ... that giữ it ở cuối, chỉ too, enough mới bỏ it. Viết `[ it]` cho gọn là nhận nhầm.
+- Dạy treo biển trái nghĩa (un, im, dis) thì phải có câu để nguyên chữ, không thì cứ treo là trúng.
+- Người học thử báo chỗ nhồi: mỗi nhịp một khuôn, khuôn nào không hỏi thì đừng dạy, cứ hai khuôn là cho em thử một lần.
+- Lời cô không đọc chữ cái rời (h, q, k): chuyển lên bảng.
+
 **Thêm từ bài kiểm tra học kì 1 lớp 9**
 
 - **App đổi riêng từng câu sang câu thay**, nên câu này lộ đáp án câu kia phải soát cả khi trộn câu gốc với câu thay, không chỉ soát trọn bản gốc rồi trọn bản thay.

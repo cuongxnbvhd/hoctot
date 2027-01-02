@@ -1115,18 +1115,29 @@ Lời chào đầu bài của núi này là một câu đố hay một cảnh t�
 
 ### Núi 5. Đổi chữ, đổi câu (mã `doi-chu-doi-cau`)
 
-17 ý, chừng 50 họ chữ, không thẻ từ. Trong `muc-luc.json`: `dich` là "Đỉnh Viết lại câu lớp 9"; `ki` quyết ở đợt 3, vì nửa dưới học được từ học kì 1. Chưa soạn.
+17 ý, không thẻ từ, không bài đọc, không viết vở. Trong `muc-luc.json`: `dich` là "Đỉnh Viết lại câu lớp 9"; `ki` là 3 (đầu mục "Cả năm"), `ki2_tu` là dc5: dc1 đến dc4 chỉ dùng kiến thức học kì 1. 236 nhịp giảng, 136 câu hỏi (mỗi câu ba bản), 25 phút lời cô. Chín vòng rà, hai người học thử, 435 bản câu không còn bản nào chưa có người khác giải.
 
 | Chặng | Các ý (và chuyện mở bài) |
 |---|---|
-| dc1 Danh từ | Đuôi tion, ment, ity, ness, ance (xưởng dán nhãn áo). Danh từ chỉ người, một hay nhiều (danh thiếp in nhầm "I am a tour") |
-| dc2 Tính từ | Đuôi ful, less, al, ous, able (một củ khoai, năm món). Đuôi ed hay ing: người thấy chán hay phim chán (bình luận phim viết nhầm một đuôi). Chỗ đứng: trước danh từ hay sau nhà Be (xếp chỗ ngồi chụp ảnh lớp) |
-| dc3 Viết lại câu học kì 1, phần một | Wish; The last time, started … ago, the first time (thợ may sửa áo cũ thành áo mới). Khác nhau một chữ, sai cả câu: soát thì sau khi đổi (bản dịch phụ đề lệch một giây) |
-| dc4 Viết lại câu học kì 1, phần hai | If, unless, and, or; who to ask (bốn đường cùng về một nhà). The more; thay bằng cụm động từ (đổi tờ tiền lớn ra tiền lẻ). **Hết chặng này là đủ cho học kì 1** |
-| dc5 Khuôn câu sách ít nhắc | Used to, spend, It takes (ông kể: hồi ấy đi bộ hai tiếng). Too … to, enough to, prefer, look forward to (áo năm ngoái mặc không vừa) |
-| dc6 Trạng từ, động từ, chữ trái nghĩa | Đuôi ly, ise, en; chỗ đứng của trạng từ (lời dặn dán nhầm chỗ). Un, in, im, dis, less (cửa ghi Đẩy mà cứ kéo) |
-| dc7 Viết lại câu học kì 2 | Nối bằng who, which, whose; tường thuật; suggest (nối ba toa tàu). Bị động các thì, kể cả has been; although với despite, because với because of (đổi ổ cắm khi sang nước khác) |
-| dc8 Tìm lỗi, dựng câu | Năm loại lỗi đề hay gài (biên tập viên cầm bút đỏ). Dựng câu từ gợi ý có who, if, when (đơn đặt hàng viết tắt) |
+| dc1 Danh từ | Năm cái nhãn của danh từ (thợ may mới dán nhãn lộn, bố chui kẹt cổ áo em bé). Người hay vật, một hay nhiều (bác Ba in danh thiếp nhầm thành "chuyến du lịch") |
+| dc2 Tính từ | Một gốc chữ, năm cái đuôi (rổ khoai nấu năm món). Đuôi ed hay ing (Nam bình luận "I am so boring"). Hai chỗ ngồi của tính từ (chụp ảnh lớp, Minh cao nhất đứng hàng đầu) |
+| dc3 Viết lại câu, lượt một | Wish, the first time, started (rèm cửa may thành váy, con mèo vẫn leo). Khác một chữ, sai cả câu (phụ đề phim lệch một giây) |
+| dc4 Viết lại câu, lượt hai | If, unless, and, or, who to ask (bốn anh em về thăm bà). The more, cụm động từ (bà mua rau, ví béo không khoá được). **Hết chặng này là đủ cho học kì 1** |
+| dc5 Khuôn câu sách ít nhắc | Used to, spend, It takes (chuyện ông kể mỗi lần một dài). Too, enough, prefer, look forward to (áo khoác năm ngoái, cúc bắn vào cốc trà của ông) |
+| dc6 Trạng từ, động từ, chữ trái nghĩa | Đuôi ly, ise, en (tờ giấy "tưới thật nhiều" dán trên ti vi). Un, im, in, dis (bác Ba kéo cửa ghi chữ Đẩy) |
+| dc7 Viết lại câu, lượt ba | Nối bằng who, which, whose; kể lại; suggest (toa cuối tuột móc, bác Ba ngủ quên). Bị động, although với despite, because với because of (nồi cơm điện sang nước Anh, ổ cắm khác) |
+| dc8 Tìm lỗi, dựng câu | Năm lỗi đề hay gài (bác biên tập gạch cả thực đơn phở bồ). Dựng câu từ gợi ý (đơn đặt hàng viết tắt: 1 phở, ko h) |
+
+Bài thi `thi-dc`: 20 câu, đủ tám chặng, khung ghi tới từng ý, đề nào cũng có câu gõ cả câu và một câu kể lại, rủ hay khuyên.
+
+Mẹo có tên của núi này, núi sau dùng lại: năm cái nhãn danh từ; **cái loa** (ing) và **cái tai** (ed); hai cái ghế của tính từ; may áo mới từ vải cũ; khoanh chỗ khác nhau, ba ngón tay nghĩa, khung, thì; bốn đường về một nhà; đổi tờ to ra tiền lẻ; người tiêu thời gian (spend), việc ngốn thời gian (It takes); tờ giấy dặn (trạng từ); tấm biển lật ngược (un, im, in, dis); ba toa tàu và cái móc (who, which, whose); đầu cắm (although nhận câu, despite nhận cụm); năm cái chuông báo lỗi; đơn đặt hàng bốn bước (ai, áo, chữ nhỏ, chữ nối).
+
+Họ nhà chữ: 47 họ dạy mới, cộng họ của bốn núi trước là hơn 60.
+- dc1: perform, promote, generate, develop, agree, happy, kind, possible; act, invent, tour, science, music, art, visit.
+- dc2: peace, colour, home, nature, danger, fame, comfort; bore, interest, excite, tire, surprise, relax, disappoint; health, noise.
+- dc6: quick, easy, good, modern, wide, short, strong, dark; friendly, polite, patient, possible, correct, honest, like, appear.
+
+Lời chào đầu bài của núi này mời em làm ngay một việc nhỏ (sờ cổ áo tìm nhãn, bước sang phải một bước, xoè tay đếm ngón): bài sau tìm kiểu khác.
 
 ### Núi 6. Làm trọn đề (mã `lam-tron-de`)
 

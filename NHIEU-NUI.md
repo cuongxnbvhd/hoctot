@@ -115,6 +115,8 @@ Người làm thử như học sinh tới sau các vòng rà mà vẫn ra 46 gó
 - Trong lúc đợi, phiên điều hành gộp nháp ở một worktree tạm (bỏ mp3) để thử lệnh gộp, xem tấm Chọn núi.
 - Đổi `tao-giong.py` hay công cụ chung giữa đợt thì nhắn mọi phiên cùng lúc, và sau khi họ gộp `main` phải so sổ tiếng: hai phiên đều rơi mất sáu bài nghe của bài kiểm tra vì chuyện này, `dong-goi.js` mới lộ ra.
 - `chua-giai.mjs` chỉ nói câu ấy có nằm trong đề đã giao, không nói người rà đã giải: so thêm với danh sách câu đổi của từng vòng.
+- Gộp xong, một người mới nữa thi `thi-dc`, `thi-td` cả lần đầu lẫn lần hai (`ra-de.mjs … that` rồi `2`): 80 câu không lệch câu nào, nhưng ra thêm hai cặp câu lộ đáp án nhau, **đều ở lần hai**, vì các bản thay cùng số hay ra cùng một đề. Nên đọc cả đề lần hai, và rút thử chừng 25 đề cho máy dò chữ trùng giữa các câu.
+- `cap-nhat.mjs` chạy chung với bộ khác thì báo hỏng oan 8 chỗ vì mỗi bước chỉ đợi 60 giây: để tới cuối, chạy một mình.
 
 ## 2. Việc của phiên điều hành
 

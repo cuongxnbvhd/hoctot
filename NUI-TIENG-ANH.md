@@ -117,7 +117,7 @@ Mở từng ảnh ra xem: chữ có tràn, thẻ từ có bị cắt, bảng có
 | Máy báo | Làm gì |
 |---|---|
 | `"x" chưa có trong cong-cu/tu-anh.json` | Hay gặp nhất. Trước hết thử **thay bằng chữ có trong danh sách**. Cần giữ thì ghi nghĩa ngay cạnh, `the field (cánh đồng)`, và thêm phiên âm vào `khac`. Chữ được dạy trong phần ngữ pháp thì vào `bai.<chặng>` |
-| `từ lạ "x" chưa có nghĩa ngay cạnh` | Từ mới của núi trước cũng là từ lạ, em có thể đã quên. Trong câu hỏi: ghi nghĩa trong ngoặc ở **mỗi bản** có chữ ấy, ở câu, ở bảng hay ở đề: `sand (cát)`, `(market: chợ)`. Trong lời giảng: cô nói luôn nghĩa, "vứt rác là [drop litter]", hoặc ghi trên bảng `**drop** (vứt)`, cả ý chỉ cần một lần. Đừng ghi ngoặc tròn trong lời cô, cô sẽ đọc cả ngoặc. Đừng thêm từ thường vào `bai` cho hết báo |
+| `từ lạ "x" chưa có nghĩa ngay cạnh` | Ở `dap` máy chỉ hỏi cách viết đầu tiên; cách viết nhận thêm thì em không nhìn thấy, nên xếp từ cách thứ hai trở đi. Từ mới của núi trước cũng là từ lạ, em có thể đã quên. Trong câu hỏi: ghi nghĩa trong ngoặc ở **mỗi bản** có chữ ấy, ở câu, ở bảng hay ở đề: `sand (cát)`, `(market: chợ)`. Trong lời giảng: cô nói luôn nghĩa, "vứt rác là [drop litter]", hoặc ghi trên bảng `**drop** (vứt)`, cả ý chỉ cần một lần. Đừng ghi ngoặc tròn trong lời cô, cô sẽ đọc cả ngoặc. Đừng thêm từ thường vào `bai` cho hết báo |
 | `chữ tiếng Anh trong lời cô phải kẹp ngoặc vuông` | Mọi chữ tiếng Anh trong `noi`, `khen`, `sua`, `dap` đều kẹp, kể cả một chữ `[s]`. Tên Nam, Hà thì không cần |
 | `số phải viết bằng chữ` | Trong câu tiếng Anh viết `seven o'clock`, không viết 7. Giọng mẫu bỏ qua chữ số mà không báo |
 | `"trong_cau" phải có 3 đến 5 chỗ` | Câu dài thì gộp chữ vào một ngoặc, hoặc để chữ không hỏi tới ở ngoài ngoặc |

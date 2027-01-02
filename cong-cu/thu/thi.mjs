@@ -29,10 +29,12 @@ async function lamBai(x) {
   p.dung(x.id + ': qua mọi chặng thì việc tiếp theo là bài thi', /Bài thi lên đỉnh núi/i.test(await m.js(`return document.querySelector('.viec-tiep').innerText`)));
   await m.nut('Vào thi'); p.dung(x.id + ': có tấm nói luật thi', /mỗi câu 0,5 điểm/.test(await m.js(`return document.querySelector('.nen-mo .tam')?.innerText||''`))); await m.js(`[...document.querySelectorAll('.nen-mo .nut')].at(-1).click()`); await m.doi(`!!document.querySelector('.dai-cau')`);
   // Đề mở đầu bằng bài nghe mấy câu cùng màn (Núi 6 Tiếng Anh): d là số câu ấy, làm đúng cả trước khi thử
-  const d = await m.js(`return document.querySelectorAll('.the-cau').length`), C = (i) => String(d + i), o = (i) => `document.querySelectorAll('.dai-cau button')[${i}].click();`;
+  const o = (i) => `document.querySelectorAll('.dai-cau button')[${i}].click();`, dau = []; let d = 0;
+  for (let k; (k = await m.js(`${o(d)}return document.querySelectorAll('.the-cau').length`)); d += k) dau.push(d);      // đề có thể mở đầu bằng hai bài nghe
+  const C = (i) => String(d + i); await m.js(o(0));
   p.dung(x.id + `: đủ ${n} câu, không có nút Gợi ý`, (await m.js(`return document.querySelectorAll('.dai-cau button').length`)) === n && !/Gợi ý|Ghi nhớ/.test(await m.chu()));
   // Vào xem rồi ra ngay thì không tính là đang làm dở
-  await m.js(`T.nut('Câu tiếp')`); p.dung(x.id + ': chưa trả lời câu nào thì chưa lưu bài dở', !(await do_(m))); await m.js(o(0)); if (d) await m.js(`T.tra(true);${o(d)}`);
+  await m.js(`T.nut('Câu tiếp')`); p.dung(x.id + ': chưa trả lời câu nào thì chưa lưu bài dở', !(await do_(m))); await m.js(o(0)); for (const i of dau) await m.js(`${o(i)}T.tra(true)`); await m.js(o(d));
   // Trả lời sai câu 1, bỏ qua câu 2, làm đúng các câu còn lại
   await m.js(`T.tra(false);`); const c1 = await cau(m); await m.js(`T.kt();T.kt();T.tra(true);`); const c3 = await cau(m);
   p.dung(x.id + ': bỏ qua được câu 2, không báo đúng sai', c3.so === C(3) && c3.xong === d + 2 && !(await m.js(`return !!document.querySelector('.chan-bai.dung,.chan-bai.chua,.lua.dung,.lua.sai')`)), JSON.stringify(c3));
@@ -52,7 +54,7 @@ async function lamBai(x) {
   const hong = await m.js(`const r=[];for(const b of document.querySelectorAll('.dai-cau button')){b.click();const k=document.querySelector('.giua');if(k.scrollWidth>k.clientWidth+1||/undefined|NaN|\\[object/.test(document.body.innerText)||!document.querySelector('.o-loi-giai,.the-nghe .loi-nghe')||[...document.querySelectorAll('.than-cau .lua')].some(e=>!e.disabled))r.push(b.textContent)}return r.join()`); p.dung(x.id + ': xem lại đủ 20 câu, không câu nào hỏng', !hong, hong);
   // Thi lại, đúng hết thì 10 điểm; điểm cao nhất được giữ khi lần sau thấp hơn
   await m.js(`location.hash='#/'`); await m.doi(`!!document.querySelector('.ban-do')`); await m.js(`location.hash='#/hoc/thi/${x.id}'`); await m.doi(`!!document.querySelector('.dai-cau')&&!document.querySelector('.dai-cau .dung')`);
-  for (let i = 0; i < n; i++) if (!i || i >= d) await m.js(`${o(i)}T.tra(true)`);
+  for (let i = 0; i < n; i++) if (dau.includes(i) || i >= d) await m.js(`${o(i)}T.tra(true)`);
   await m.js(`T.nut('Nộp bài')`); await m.js(`[...document.querySelectorAll('.nen-mo .nut')].at(-1).click()`); await m.doi(`!!document.querySelector('.diem-thi')`); t = await m.js(`return document.querySelector('.noi-dung').innerText`); k = await thiDat(m);
   p.dung(x.id + ': thi lại làm đúng hết thì 10 điểm', /^10\s*điểm/.test(t) && /tuyệt đối/i.test(t) && k.thi[x.id].cao === 10 && k.thi[x.id].ds.map((d) => d.diem).join() === '9,10', t + JSON.stringify(k.thi));
   await m.js(`location.hash='#/'`); await m.doi(`!!document.querySelector('.ban-do')`); p.dung(x.id + ': biển trên đỉnh ghi điểm cao nhất', /10 điểm/.test(await m.js(`return document.querySelector('.dich').innerText`)));

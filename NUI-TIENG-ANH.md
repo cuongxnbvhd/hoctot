@@ -181,6 +181,19 @@ Máy không bắt được những lỗi này, chỉ có đọc lại mới th�
 - Người học thử báo chỗ nhồi: mỗi nhịp một khuôn, khuôn nào không hỏi thì đừng dạy, cứ hai khuôn là cho em thử một lần.
 - Lời cô không đọc chữ cái rời (h, q, k): chuyển lên bảng.
 
+**Thêm từ Núi 6 lớp 9**
+
+- **Liệt kê các khuôn câu CHƯA dạy trước khi soạn, rồi dò bằng lệnh** cả lời nghe, bài đọc, đáp án sai. used to, it takes ... to, câu kể lại với said lọt qua ba vòng rà vì nghe rất tự nhiên; người làm thử mới thấy.
+- Bốn câu cùng một bài nghe, hai câu trong một đề hay cho biết đáp án của nhau: đọc liền cả nhóm, chưa nghe mà đoán được thì đổi.
+- Bảng nghe điền chép y lời loa thì em chỉ cần rình chữ. Từ mức vừa trở lên đổi cách nói mà giữ nghĩa, và đừng ghi sẵn "một giờ", "một ngày": cô vừa dạy em tự đoán loại chữ.
+- Khung viết phải ghi số câu cho từng ô: điền đúng khung năm ô mới ra chừng 50 chữ.
+- Vai B của bài nghe là giọng nam: đặt tên nam cho vai ấy.
+- Câu hỏi về cách làm bài (nên làm gì trước) dễ có hai đáp án cãi được. Hỏi số phút, hỏi thứ tự thì chắc hơn.
+- Biển có until: dạy là kéo dài tới lúc ấy thì thôi, đừng dịch là "tới lúc ấy thì mở".
+- Đáp án sai chỉ sai dạng động từ mà câu không có chữ chỉ lúc thì thành hai đáp án đúng.
+- Trên bảng chỉ `**đậm**` và `~~gạch~~` được vẽ, một dấu sao đơn hiện nguyên ra màn hình. Nhịp hỏi có `xoa` mà không có gì khác thì bảng trống: lời cô phải nói trọn câu hỏi.
+- **Gộp `main` lúc công cụ tiếng vừa đổi** mà tiếng chưa đọc lại thì công cụ bỏ tiếng của bài khác khỏi sổ. Gộp xong so sổ tiếng với `main`: `main` có mà mình thiếu phải là 0. Hai núi cùng vấp.
+
 **Thêm từ bài kiểm tra học kì 1 lớp 9**
 
 - **App đổi riêng từng câu sang câu thay**, nên câu này lộ đáp án câu kia phải soát cả khi trộn câu gốc với câu thay, không chỉ soát trọn bản gốc rồi trọn bản thay.

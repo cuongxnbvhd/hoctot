@@ -1141,18 +1141,28 @@ Lời chào đầu bài của núi này mời em làm ngay một việc nhỏ (s
 
 ### Núi 6. Làm trọn đề (mã `lam-tron-de`)
 
-16 ý, không từ mới. Trong `muc-luc.json`: `dich` là "Đỉnh Đề kiểm tra lớp 9"; `ki` như Núi 5. Chưa soạn.
+16 ý, không từ mới, không dạy họ nhà chữ mới. Trong `muc-luc.json`: `dich` là "Đỉnh Đề kiểm tra lớp 9"; `ki` là 3 (đầu mục "Cả năm"), `ki2_tu` là td7: td1 đến td6 chỉ dùng kiến thức học kì 1. 207 nhịp giảng, 132 câu hỏi (mỗi câu ba bản), 32 phút lời cô, 5 bài đọc, 18 lời nghe, một phần viết vở hai đề. Bảy vòng rà, hai người làm thử, chấm thử thang ba lượt, lượt cuối khớp hết.
 
 | Chặng | Các ý (và chuyện mở bài) |
 |---|---|
-| td1 Âm và trọng âm | Đuôi ed, đuôi s, chữ câm, một chữ mấy cách đọc (gọi điện đánh vần tên phố). Trọng âm từ hai, ba âm tiết và các đuôi đã học (vỗ tay theo tên bạn) |
-| td2 Nghe chọn, đúng sai | Một bài, bốn câu, nghe hai lần: đọc trước cả bốn câu (nghe tả để nhận người ở bến xe). Bẫy nói lại, đổi ý (gọi món rồi đổi) |
-| td3 Nghe điền | Điền một từ, một số, tên, giờ, giá tiền (ghi lời nhắn hộ mẹ). Nghe một người nói dài, điền bảng (ghi chép buổi họp đội) |
-| td4 Điền đoạn văn | Chữ nối, giới từ, mạo từ, who hay which (đoạn đường lát gạch thiếu viên). Điền cả cụm, cả câu (bức tranh tường bong một mảng) |
-| td5 Đọc hiểu bài dài | Ý chính, nhan đề, câu nào không đúng (đọc hợp đồng thuê xe đạp). Đoán nghĩa, they chỉ gì, suy ra (đoán người từ chiếc bàn học) |
-| td6 Biển báo, thông báo, xếp đoạn | Biển báo, thông báo có chỗ trống (bảng tin đầu ngõ). Xếp hội thoại, xếp đoạn rồi chọn câu kết (truyện tranh rơi khỏi gáy). **Hết chặng này là đủ cho học kì 1** |
-| td7 Viết đoạn, viết thư | Khung 100 từ cho sáu đề hay gặp (một cái áo sáu cách phối). Sửa bài của mình: năm chỗ mất điểm (tự chấm bài của bạn giấu tên) |
-| td8 Làm trọn một đề | Chia 60 phút, phần nào trước (xếp đồ lên xe trước chuyến đi xa). Nghe lạc một câu thì sao, còn năm phút thì làm gì (trận bóng còn phút bù giờ) |
+| td1 Âm và trọng âm | Phần gạch chân đọc thế nào: ed, s, chữ câm (bánh giao nhầm phố Trà, phố Chà). Trọng âm (vỗ tay gọi tên bạn) |
+| td2 Nghe chọn, đúng sai | Đọc trước bốn câu rồi mới nghe (ra bến xe đón bác đội mũ vàng). Nói lại, đổi ý (gọi món rồi đổi) |
+| td3 Nghe điền | Một từ, một con số (cô gọi điện hỏi mẹ, Tom quên ghi tên). Một người nói dài, điền bảng (chép lời chú huấn luyện viên đội bóng) |
+| td4 Điền đoạn văn | Lấp những chữ nhỏ (vỉa hè thiếu gạch). Lấp cả cụm, cả câu (tranh tường trâu mọc đầu gà) |
+| td5 Đọc hiểu bài dài | Ý chính, tên bài, câu nào không đúng (kí giấy thuê xe không phanh). Đoán nghĩa, they chỉ gì, suy ra (bàn học này của ai) |
+| td6 Biển báo, thông báo, xếp đoạn | Biển báo, thông báo (bảng tin nhoè: mang ghế hay mang ghẹ). Xếp hội thoại, xếp đoạn, câu kết (truyện tranh bung gáy). **Hết chặng này là đủ cho học kì 1** |
+| td7 Viết đoạn, viết thư | Một cái khung, sáu đề (một cái mũ, sáu tấm ảnh). Năm chỗ hay mất điểm (chấm bài của bạn giấu tên), rồi viết vở |
+| td8 Làm trọn một đề | Chia giờ cho năm phần (xếp va li lên xe). Nghe lạc, và năm phút cuối (bù giờ bóng đá) |
+
+Bài đọc: Bim goes to the shop (chú chó đi chợ hộ), Friday evenings in our street (cả ngõ xem phim trên tường), A day with Mrs Green (phòng đồ thất lạc ở bến xe), The Hat Man (người bán mũ, bán ô và con mèo biết trời mưa), The notice board.
+
+Bài nghe: tìm chó lạc; đón chú Hùng ở bến xe; tin ngày hội thể thao; thư viện sơn lại tường; quà sinh nhật Mai; mua vé xem phim; lời nhắn chuyến cắm trại; giúp bà ở chợ; lời nhắn tiệm sửa xe; đặt bánh sinh nhật; đăng kí lớp nấu ăn; để quên túi trên xe buýt; nấu canh trứng; buổi chiếu phim; dự báo thời tiết; lời dặn đội bóng; làm phim cho lớp; một ngày phụ việc ở sở thú.
+
+Bài thi `thi-td`: 20 câu, đề nào cũng mở đầu bằng hai bài nghe (bốn câu chọn, bốn câu gõ), rồi các câu lẻ, một câu viết lại, một bài đọc hiểu.
+
+Mẹo có tên của núi này, núi sau dùng lại: con lạc đàn; cái móc (it, they, there móc vào câu trước); đo cái lỗ trước khi lấp; cộng manh mối; nói nốt nửa câu sau của biển báo; một cái khung, sáu đề; bài của bạn giấu tên, mỗi lượt soi một chỗ; va li trước, gấu bông nhét kẽ; chọn tạm, đánh sao, đi tiếp; nhảy lên toa sau (nghe lạc); chỉ tay vào chứng cứ mới đổi.
+
+Lời chào đầu bài của núi này là một tiếng kêu, một câu gọi giữa chuyện rồi mới nói tên bài ("Ai lấy mất đầu trâu rồi?"): bài sau tìm kiểu khác.
 
 ### Kiểm tra học kì 1 (mã `kt-anh-hk1`)
 

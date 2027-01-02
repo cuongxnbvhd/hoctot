@@ -1,5 +1,7 @@
 { "kiem_tra": [
-    { "id": "kt-anh-hk1", "ten": "Kiểm tra học kì 1", "file": "kiem-tra/kt-anh-hk1.json", "ki": 1, "phut": 60, "nui": ["noi-em-song", "xua-va-nay"] }
+    { "id": "kt-anh-hk1", "ten": "Kiểm tra học kì 1", "file": "kiem-tra/kt-anh-hk1.json", "ki": 1, "phut": 60, "nui": ["noi-em-song", "xua-va-nay"] },
+    { "id": "kt-anh-hk2", "ten": "Kiểm tra học kì 2", "file": "kiem-tra/kt-anh-hk2.json", "ki": 2, "phut": 60, "nui": ["di-khap-noi", "mai-nay"] },
+    { "id": "kt-anh-nam", "ten": "Kiểm tra cuối năm", "file": "kiem-tra/kt-anh-nam.json", "ki": 3, "phut": 60, "nui": ["noi-em-song", "xua-va-nay", "di-khap-noi", "mai-nay", "doi-chu-doi-cau", "lam-tron-de"], "may_cham_het": true }
   ],
   "mach": [ { "id": "cau-anh", "ten": "Câu đầu tiên", "dich": "Đỉnh Câu hiện tại lớp 8",
   "thi": { "id": "thi-ca", "file": "thi/thi-ca.json" },

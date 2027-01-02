@@ -1,23 +1,32 @@
-// SOÁT BÀI KIỂM TRA MÔN TIẾNG ANH: mỗi bộ đề hai bài nghe, mười câu ngôn ngữ, hai bài đọc và một biển báo, tám câu viết, một đoạn văn. Cách khai ở đầu app/de-kiem-tra.js.
+// SOÁT BÀI KIỂM TRA MÔN TIẾNG ANH. Học kì: mỗi bộ đề hai bài nghe, mười câu ngôn ngữ, hai bài đọc và một biển báo, tám câu viết, một đoạn văn.
+// Cuối năm: 40 câu chọn đáp án, máy chấm hết, có thêm tờ thông báo, xếp đoạn, câu kết, câu gần nghĩa. Cách khai ở đầu app/de-kiem-tra.js.
 // Máy giữ khung đề, thang điểm, độ dài; câu có đoán được đáp án không, câu dịch có sát không thì người rà phải tự đọc.
 import { chonTuLuan, cong, diemMay, diemVo, gopTuLuan, phanMay, phanVo, raDe, soCau } from '../app/de-kiem-tra.js';
 import { cacBan } from '../app/tao-cau.js';
 import { soatThang } from './kiem-tra-bo-de.mjs';
 
-// Khuôn đề học kì. Đề cuối năm (40 câu trắc nghiệm, không có đoạn văn) chưa làm: thêm khuôn ở đây, và chỉnh app cho bài không có phần viết vở
-const KHUON = { Nghe: 8, 'Ngôn ngữ': 10, Đọc: 10, Viết: 8 };
+const HOC_KI = { Nghe: 8, 'Ngôn ngữ': 10, Đọc: 10, Viết: 8 }, CUOI_NAM = { Nghe: 8, 'Ngôn ngữ': 10, Đọc: 15, Viết: 7 };
 const TRUONG_BAI = ['thang', 'doc', 'nghia', 'dan', 'dem', 'mau', 'dich', 'cham', 'yeu'], chuTrong = (s) => (s.match(/[A-Za-z0-9']+/g) || []).length;
+
+// Phần Viết của đề cuối năm, toàn câu chọn: xếp đoạn, câu kết, ba câu gần nghĩa, hai câu dựng từ gợi ý. Câu dựng thì gợi ý nằm trong đề, ngăn bằng dấu gạch chéo
+function soatVietNam(v, o, bao, bon) {
+  const thuTu = (s) => /^[a-e]( – [a-e]){2,}$/.test(s), goiY = (s) => / \/ .* \/ /.test(s), cauTrongDe = (c) => (c.de.match(/^[a-e](?=\. )/gm) || []).join();
+  const la = [(c) => [c.dung, ...c.nhieu.map((x) => x.c ?? x)].every((s) => thuTu(s) && s.split(' – ').sort().join() === cauTrongDe(c)), (c) => /___$/m.test(c.de) && !goiY(c.de), (c) => !goiY(c.de) && !/___/.test(c.de), (c) => goiY(c.de)];
+  const ten = ['xếp đoạn: các câu ghi a. b. c. mỗi câu một dòng, đáp án kiểu "b – a – c" đủ các câu ấy', 'câu kết: đoạn văn có ___ ở cuối', 'câu gần nghĩa', 'dựng câu: gợi ý ngăn bằng " / "'];
+  if (v.length === 7) v.forEach((q, j) => { const t = j < 2 ? j : j < 5 ? 2 : 3; if (cacBan(q).some((c) => !bon(c) || c.doc || !la[t](c))) bao(`${o} câu viết ${j + 1}`, `phải là câu bốn đáp án, ${ten[t]}`); });
+}
 
 // d: như soatBoDe ở kiem-tra-bo-de.mjs; khoa(câu): chữ để nhận ra hai câu hỏi giống hệt nhau
 export function soatBoDeAnh(f, d) {
-  const { loi, nhac, truong, chuoi, day } = d, bao = (o, t) => loi.add(`${o}: ${t}`), may = phanMay(f), vo = phanVo(f), ma = new Set(), [k, ml] = d.nui;
-  if (/-nam$/.test(f.id)) return bao(f.id, 'chưa có khuôn đề cuối năm, khai trong cong-cu/kiem-tra-bo-de-anh.mjs trước');
-  if (k.nui.join() !== ml.mach.filter((m) => m.ki === k.ki).map((m) => m.id).join()) bao(f.id, '"nui" phải là mọi núi của học kì ấy, đúng thứ tự trong muc-luc.json');
-  if (f.trang !== 2) bao(f.id, '"trang" phải là 2: đoạn văn nhiều nhất hai trang vở');
-  if (may.map((p) => p.ten).join() !== Object.keys(KHUON).join() || !vo || f.phan.length !== 5) return bao(f.id, `các phần phải là ${Object.keys(KHUON).join(', ')} rồi tới Đoạn văn`);
+  const { loi, nhac, truong, chuoi, day } = d, bao = (o, t) => loi.add(`${o}: ${t}`), may = phanMay(f), vo = phanVo(f), ma = new Set(), [k, ml] = d.nui, KHUON = vo ? HOC_KI : CUOI_NAM;
+  if (k.nui.join() !== ml.mach.filter((m) => (k.ki > 2 ? m.ki : m.ki === k.ki)).map((m) => m.id).join()) bao(f.id, '"nui" phải là mọi núi của học kì ấy (cuối năm: cả hai học kì), đúng thứ tự trong muc-luc.json');
+  if (!vo !== k.ki > 2) bao(f.id, 'bài học kì thì có Đoạn văn, bài cuối năm ("ki": 3) thì máy chấm hết');
+  if (f.phut !== 60) bao(f.id, '"phut" phải là 60');
+  if (vo && f.trang !== 2) bao(f.id, '"trang" phải là 2: đoạn văn nhiều nhất hai trang vở');
+  if (may.map((p) => p.ten).join() !== Object.keys(KHUON).join() || f.phan.length !== (vo ? 5 : 4)) return bao(f.id, `các phần phải là ${Object.keys(KHUON).join(', ')}${vo ? ' rồi tới Đoạn văn' : ''}`);
   may.forEach((p) => { const o = `${f.id} phần ${p.ten}`; truong(p, ['ten', 'dang', 'diem', 'lay'], o); if (p.dang !== 'bo' || p.diem !== 0.25 || soCau(p) !== KHUON[p.ten] || p.lay.length !== 1) bao(o, `phải là {"dang": "bo", "diem": 0.25, "lay": [{"cau": ${KHUON[p.ten]}}]}`); });
-  truong(vo, ['ten', 'bai'], `${f.id} phần viết`); if (vo.ten !== 'Đoạn văn' || vo.bai.length !== 1 || vo.bai[0].diem !== 1) return bao(f.id, 'phần cuối là {"ten": "Đoạn văn", "bai": [{"ten": "Đoạn văn", "diem": 1}]}');
-  if (soatThang(f, d)) return;
+  if (vo) truong(vo, ['ten', 'bai'], `${f.id} phần viết`); if (vo && (vo.ten !== 'Đoạn văn' || vo.bai.length !== 1 || vo.bai[0].diem !== 1)) return bao(f.id, 'phần cuối là {"ten": "Đoạn văn", "bai": [{"ten": "Đoạn văn", "diem": 1}]}');
+  if (vo && soatThang(f, d)) return;
 
   const daDung = new Map(), cacCau = (y) => y.cau.flatMap((q) => cacBan(q).map((c, i) => [c, `${f.id}/${y.id}/${q.id}${i ? ` bản ${i + 1}` : ''}`]));
   for (const y of f.y) {
@@ -35,34 +44,38 @@ export function soatBoDeAnh(f, d) {
 
   if (f.bo_de.length < 3) bao(f.id, 'cần ít nhất ba bộ đề');
   f.bo_de.forEach((b, i) => {
-    const o = `${f.id} bộ ${i + 1}`; truong(b, ['phan', 'bai'], o);
-    if (!Array.isArray(b.phan) || b.phan.length !== 4 || !Array.isArray(b.bai) || b.bai.length !== 1) return bao(o, '"phan" phải có bốn danh sách mã ý, "bai" có một đề đoạn văn');
+    const o = `${f.id} bộ ${i + 1}`; truong(b, vo ? ['phan', 'bai'] : ['phan'], o);
+    if (!Array.isArray(b.phan) || b.phan.length !== 4 || (vo && (!Array.isArray(b.bai) || b.bai.length !== 1))) return bao(o, '"phan" phải có bốn danh sách mã ý, "bai" có một đề đoạn văn');
     const cacY = b.phan.map((ds) => ds.map((id) => { const y = f.y.find((z) => z.id === id); if (!y) bao(o, `không có ý "${id}"`); if (daDung.has(id)) bao(o, `ý "${id}" đã dùng ở bộ ${daDung.get(id)}`); daDung.set(id, i + 1); return y; }));
     if (cacY.flat().some((y) => !y)) return;
     may.forEach((p, j) => { const n = cacY[j].reduce((t, y) => t + y.cau.length, 0); if (n !== KHUON[p.ten]) bao(o, `phần ${p.ten} có ${n} câu, phải đủ ${KHUON[p.ten]}`); });
     const [nghe, nn, doc, viet] = cacY, bon = (c) => c.dang === 'chon' && c.nhieu.length === 3;
-    // Nghe: bài đầu hai người nói, chọn A B C; bài sau một người nói, đúng sai hoặc điền chữ, điền số
+    if (!vo) cacY.flat().forEach((y) => cacCau(y).forEach(([c, noi]) => { if (c.dang !== 'chon') bao(noi, 'đề cuối năm chỉ có câu chọn đáp án'); }));
+    // Nghe: bài đầu hai người nói, chọn A B C; bài sau một người nói, đúng sai, hoặc điền chữ, điền số, cuối năm thì đúng sai hoặc chọn A B C
     const nhom = nghe.flatMap((y) => Object.keys(y.nhom || {}).map((ten) => y.cau.filter((q) => q.nhom === ten)));
     if (nhom.length !== 2 || nhom.some((ds) => ds.length !== 4)) bao(o, 'phần Nghe phải có hai bài, mỗi bài bốn câu');
     else {
       const haiVai = (s) => /^A: /m.test(s) && /^B: /m.test(s);
       if (cacBan(nhom[0][0]).some((c) => !haiVai(c.nghe)) || nhom[0].some((q) => cacBan(q).some((c) => c.dang !== 'chon' || c.nhieu.length !== 2))) bao(o, 'bài nghe một phải là hai người nói chuyện, bốn câu chọn A, B, C');
-      if (cacBan(nhom[1][0]).some((c) => haiVai(c.nghe)) || nhom[1].some((q) => cacBan(q).some((c) => c.dang !== 'go-chu' && !(c.dang === 'chon' && c.nhieu.length === 1)))) bao(o, 'bài nghe hai phải là một người nói, bốn câu đúng sai hoặc bốn câu điền');
+      if (cacBan(nhom[1][0]).some((c) => haiVai(c.nghe)) || nhom[1].some((q) => cacBan(q).some((c) => (vo ? c.dang !== 'go-chu' : (c.nhieu || []).length !== 2) && !(c.dang === 'chon' && c.nhieu.length === 1)))) bao(o, `bài nghe hai phải là một người nói, bốn câu đúng sai hoặc bốn câu ${vo ? 'điền' : 'chọn A, B, C'}`);
     }
-    // Ngôn ngữ: câu 1 âm, câu 2 trọng âm, mọi câu bốn đáp án
+    // Ngôn ngữ: câu đầu hỏi âm, câu sau trọng âm (cuối năm mỗi loại hai câu), mọi câu bốn đáp án
     nn.forEach((y) => cacCau(y).forEach(([c, noi]) => { if (!bon(c)) bao(noi, 'phần Ngôn ngữ câu nào cũng bốn đáp án'); if (c.doc || c.nghe) bao(noi, 'phần Ngôn ngữ không có bài đọc, bài nghe'); }));
-    const ca = nn.flatMap((y) => y.cau); [[0, (s) => /âm|pronounc|sound/i.test(s.replace(/trọng âm/gi, '')), 'phát âm'], [1, (s) => /nhấn|trọng âm|stress/i.test(s), 'trọng âm']].forEach(([j, hop, ten]) => { if (ca[j] && cacBan(ca[j]).some((c) => !hop(c.de))) bao(o, `câu ${j + 1} phần Ngôn ngữ phải hỏi về ${ten}`); });
-    // Đọc: một biển báo, một bài điền bốn chỗ, một bài hiểu năm câu
-    const coBai = doc.filter((y) => y.bai), chuBai = (y) => chuTrong(y.bai.doan.join(' '));
-    if (doc.length !== 3 || doc[0].bai || doc[0].cau.length !== 1 || coBai.length !== 2 || coBai[0].cau.length !== 4 || coBai[1].cau.length !== 5) bao(o, 'phần Đọc gồm một câu biển báo, một bài điền bốn câu, một bài hiểu năm câu, đúng thứ tự ấy');
+    const ca = nn.flatMap((y) => y.cau), laAm = (s) => /âm|pronounc|sound/i.test(s.replace(/trọng âm/gi, '')), laNhan = (s) => /nhấn|trọng âm|stress/i.test(s);
+    (vo ? [[0, laAm, 'phát âm'], [1, laNhan, 'trọng âm']] : [[0, laAm, 'phát âm'], [1, laAm, 'phát âm'], [2, laNhan, 'trọng âm'], [3, laNhan, 'trọng âm']]).forEach(([j, hop, ten]) => { if (ca[j] && cacBan(ca[j]).some((c) => !hop(c.de))) bao(o, `câu ${j + 1} phần Ngôn ngữ phải hỏi về ${ten}`); });
+    // Đọc: biển báo, (cuối năm: một tờ thông báo điền bốn chỗ,) một bài điền bốn chỗ, một bài hiểu năm câu
+    const [bien, ...coBai] = doc, hieu = coBai[coBai.length - 1], dien = coBai.slice(0, -1), chuBai = (y) => chuTrong(y.bai.doan.join(' '));
+    if (doc.length !== (vo ? 3 : 4) || bien.bai || bien.cau.length !== (vo ? 1 : 2) || coBai.some((y) => !y.bai) || dien.some((y) => y.cau.length !== 4) || hieu.cau.length !== 5) bao(o, `phần Đọc gồm ${vo ? 'một câu biển báo' : 'hai câu biển báo, một tờ thông báo điền bốn câu'}, một bài điền bốn câu, một bài hiểu năm câu, đúng thứ tự ấy`);
     else {
-      [[coBai[0], 80, 160], [coBai[1], 140, 260]].forEach(([y, it, nhieu]) => { const n = chuBai(y); if (n < it || n > nhieu) bao(`${f.id}/${y.id}`, `bài đọc có ${n} từ, phải từ ${it} đến ${nhieu}`); });
-      const ca1 = coBai[0].bai.doan.join(' '); if ((ca1.match(/\(\d\) ___|___/g) || []).join() !== '(1) ___,(2) ___,(3) ___,(4) ___') bao(`${f.id}/${coBai[0].id}`, 'bài điền phải có đúng bốn chỗ trống "(1) ___" tới "(4) ___", lần lượt từ trên xuống');
-      coBai[0].cau.forEach((q, j) => cacBan(q).forEach((c) => { const so = /\((\d)\)/.exec(c.de); if (!so || +so[1] !== j + 1) bao(`${f.id}/${coBai[0].id}/${q.id}`, `đề phải nói rõ chỗ trống (${j + 1})`); }));
+      [...(vo ? [] : [[dien[0], 40, 110]]), [dien[dien.length - 1], 80, 160], [hieu, 140, 260]].forEach(([y, it, nhieu]) => { const n = chuBai(y); if (n < it || n > nhieu) bao(`${f.id}/${y.id}`, `bài đọc có ${n} từ, phải từ ${it} đến ${nhieu}`); });
+      dien.forEach((y) => { const ca1 = y.bai.doan.join(' '); if ((ca1.match(/\(\d\) ___|___/g) || []).join() !== '(1) ___,(2) ___,(3) ___,(4) ___') bao(`${f.id}/${y.id}`, 'bài điền phải có đúng bốn chỗ trống "(1) ___" tới "(4) ___", lần lượt từ trên xuống'); });
+      dien.forEach((y) => y.cau.forEach((q, j) => cacBan(q).forEach((c) => { const so = /\((\d)\)/.exec(c.de); if (!so || +so[1] !== j + 1) bao(`${f.id}/${y.id}/${q.id}`, `đề phải nói rõ chỗ trống (${j + 1})`); })));
       doc.forEach((y) => cacCau(y).forEach(([c, noi]) => { if (!bon(c)) bao(noi, 'phần Đọc câu nào cũng bốn đáp án'); if (y.bai && !c.doc) bao(noi, 'thiếu "doc": đoạn có câu trả lời, hỏi về cả bài thì ghi []'); }));
     }
+    const v = viet.flatMap((y) => y.cau);
+    if (!vo) return soatVietNam(v, o, bao, bon);
     // Viết: hai câu đổi dạng chữ, bốn câu viết lại, hai câu dựng câu
-    const v = viet.flatMap((y) => y.cau), la = [(c) => c.dang === 'go-chu' && c.goc, (c) => c.cau_goc || bon(c), (c) => c.dang === 'ghep-cau'], ten = ['đổi dạng chữ (go-chu có "goc")', 'viết lại câu (có "cau_goc", hoặc chọn một trong bốn)', 'dựng câu (ghep-cau)'];
+    const la = [(c) => c.dang === 'go-chu' && c.goc, (c) => c.cau_goc || bon(c), (c) => c.dang === 'ghep-cau'], ten = ['đổi dạng chữ (go-chu có "goc")', 'viết lại câu (có "cau_goc", hoặc chọn một trong bốn)', 'dựng câu (ghep-cau)'];
     if (v.length === 8) v.forEach((q, j) => { const t = j < 2 ? 0 : j < 6 ? 1 : 2; if (cacBan(q).some((c) => !la[t](c))) bao(`${o} câu viết ${j + 1}`, `phải là ${ten[t]}`); });
     if (v.slice(2, 6).filter((q) => q.cau_goc).length < 2) bao(o, 'bốn câu viết lại thì ít nhất hai câu em phải gõ cả câu');
 

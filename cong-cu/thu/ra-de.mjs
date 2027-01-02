@@ -46,11 +46,11 @@ let phan = -1, truoc = null;
   console.log(`${dau} ${(c.de || '').replace(/\n/g, ' / ')}`); (giau ? hien(c).map((d) => '     ' + d) : het).forEach((d) => console.log(d)); dapAn.push(dau, ...het);
 });
 if (loiNghe.length) console.log('\n===== LỜI NGHE =====' + loiNghe.map((s, i) => `\nBài nghe ${i + 1}\n  ${s.replace(/\n/g, '\n  ')}`).join(''));
-if (thi.bo_de) gopTuLuan(thi, [bo]).bai.forEach((b) => {
+if (thi.bo_de && phanVo(thi)) gopTuLuan(thi, [bo]).bai.forEach((b) => {
   const d = b.de; console.log(`\n===== ${b.ten} (${b.diem} điểm) =====\n${d.doc}\n(${d.dan.join('; ')})${d.nghia ? `\nLời dịch đề: ${d.nghia}` : ''}`);
   const dap = [`\n${b.ten}. Bài mẫu đủ điểm`, ...d.mau.map((m) => '  ' + m), ...(d.dich ? ['  Bản dịch:', ...d.dich.map((m) => '  ' + m)] : []), ...(d.yeu ? [`${b.ten}. Bài chỉ được ${d.yeu.diem} điểm`, ...d.yeu.bai.map((m) => '  ' + m), ...d.yeu.vi.map((m) => '  vì: ' + m)] : []), `${b.ten}. Thang điểm`, ...b.muc.map((m, i) => `  [${m.ten}, ${m.diem} điểm]\n    Đạt: ${m.dat}${m.nua ? '\n    Một nửa: ' + m.nua : ''}\n    Chưa: ${m.chua}${d.cham[i] ? '\n    Riêng đề này: ' + d.cham[i] : ''}`)];
   if (giau) dapAn.push(...dap); else console.log(dap.join('\n'));
 });
-else if (thi.phan) phanVo(thi).bai.forEach((b) => { const d = b.de[+lan % b.de.length]; console.log(`\n===== TỰ LUẬN, ${b.ten} (${b.diem} điểm) =====\n${d.doc}`); const dap = [`\n${b.ten}. Bài giải mẫu`, ...d.mau.map((m, i) => `  [${b.muc[i].ten}, ${b.muc[i].diem} điểm]\n  ${m.replace(/\n/g, '\n  ')}`)]; if (giau) dapAn.push(...dap); else console.log(dap.join('\n')); });
+else if (thi.phan && phanVo(thi)) phanVo(thi).bai.forEach((b) => { const d = b.de[+lan % b.de.length]; console.log(`\n===== TỰ LUẬN, ${b.ten} (${b.diem} điểm) =====\n${d.doc}`); const dap = [`\n${b.ten}. Bài giải mẫu`, ...d.mau.map((m, i) => `  [${b.muc[i].ten}, ${b.muc[i].diem} điểm]\n  ${m.replace(/\n/g, '\n  ')}`)]; if (giau) dapAn.push(...dap); else console.log(dap.join('\n')); });
 if (giau) console.log('\n===== ĐÁP ÁN =====' + dapAn.join('\n'));
 process.exit(0);

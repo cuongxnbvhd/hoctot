@@ -5,6 +5,7 @@
 //         [{ ten, bai }]               phần tự luận: mỗi bài { ten, diem, muc, de }, xem gopTuLuan
 //   lay:  [{ tu, cau }]                tu: mã chặng "he4", một ý "he4/b" hay đúng một câu "he4/b4".  cau: [dễ, vừa, khó], hoặc một số: mức nào cũng được
 //   bo:   mã những câu học thì hay mà không hợp đề thi;  y: câu soạn riêng cho bài này
+// Bài máy chấm trọn 10 điểm (cuối năm môn Tiếng Anh): "phan" không có phần viết vở, cũng không có buoi, chup, trang, thang; "bo_de" chỉ có "phan". Dòng khai trong muc-luc.json thêm "may_cham_het": true
 // Môn Văn ra đề theo BỘ, mỗi bộ một bài đọc: câu máy chấm và câu viết vở cùng hỏi về bài ấy, không lấy câu của các núi.
 //   phan: [{ ten, dang: "doc", diem, lay: [{ cau: [dễ, vừa, khó] }] }, { ten, bai: [{ ten: "Câu 7", diem }] }]
 //   thang: { "tên": { uu_tien, muc: [như "muc" của viết vở] } };  trang: chụp được nhiều nhất mấy trang vở, không ghi là 6

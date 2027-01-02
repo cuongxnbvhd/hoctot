@@ -355,8 +355,26 @@ Cũng ra đề theo **bộ**, nhưng mỗi bộ có hai bài nghe, hai bài đ�
 - **Đoạn văn** ở `bai`: `thang`, `doc` (lời đề tiếng Anh, có "about 100 words"), `nghia` (lời dịch đề), `dan` (nhãn nhắc, có số 100), `dem` [80, 125, 100], `mau`, `dich` (bản dịch bài mẫu, số đoạn bằng `mau`), `cham` (dòng "Riêng đề này", bốn dòng), `yeu` (bài chưa đủ điểm). `nghia` và `dich` chỉ hiện trên máy bố mẹ, chấm xong rồi em xem lại cũng không thấy. Thang ở `thang`: bốn mục, mỗi mục 0,25, chỉ Đạt hay Chưa, lời viết cho người không biết tiếng Anh.
 - Trong một đề, câu này không được trả lời hộ câu kia; bài đọc, bài nghe không được là bài mẫu cho đoạn văn.
 - **Đã phát hành thì không đổi thứ tự** `bo_de`, không đổi thứ tự mục trong `thang`. Lời bài nghe cũng đừng sửa khi không thật cần: em đang làm dở mà lời đổi thì app phải đổi theo.
-- Đề cuối năm chưa có khuôn: thêm vào `KHUON` ở máy soát, và chỉnh app cho bài không có phần viết vở.
 - Thử bằng `kiem-tra.js kt-anh-hk1`, `thu/kiem-tra-anh.mjs`, rồi `thu/ra-de.mjs kt-anh-hk1 0 --giau` (0, 1, 2 là ba bộ câu gốc, 3, 4, 5 là câu thay). Lời bài nghe in sau cùng: làm thử phần Nghe trước khi đọc tới đó, đoán trúng nhiều là câu hỏng.
+
+**Bài cuối năm** (`kt-anh-nam`) máy chấm trọn 10 điểm: 40 câu `chon`, mỗi câu 0,25, làm một mạch 60 phút, hết giờ app tự nộp, bố mẹ không phải chấm gì. Khác bài học kì ở mấy chỗ:
+
+- Dòng khai trong `muc-luc.json` có `"ki": 3` và `"may_cham_het": true`. File bài không có `buoi`, `chup`, `trang`, `thang`, không có phần nào có `bai`; mỗi bộ chỉ có `phan`.
+- `phan`: Nghe 8, Ngôn ngữ 10, Đọc 15, Viết 7, xếp đúng thứ tự này:
+
+| Câu | Loại | Ghi chú |
+|---|---|---|
+| 1 đến 4, 5 đến 8 | Nghe hai người, nghe một người | Cả hai bài đều chọn đáp án |
+| 9, 10; 11, 12; 13 đến 18 | Âm; trọng âm; từ và ngữ pháp | |
+| 19, 20 | Biển báo | |
+| 21 đến 24 | Điền thông báo | Thông báo 40 đến 110 từ |
+| 25 đến 28 | Điền đoạn văn | 80 đến 160 từ |
+| 29 đến 33 | Đọc hiểu | 140 đến 260 từ |
+| 34, 35 | Xếp câu thành đoạn, chọn câu kết | Đáp án câu xếp viết kiểu "b – a – c"; câu kết có chỗ trống `___` |
+| 36 đến 38; 39, 40 | Câu gần nghĩa; dựng câu từ gợi ý | Gợi ý ngăn nhau bằng " / " |
+
+- Đề lấy kiến thức cả sáu núi, nên từ nào đã dạy ở Núi 1 đến Núi 6 đều dùng được.
+- Không câu nào phải gõ, nên em đoán bừa cũng trúng một phần tư: nhiễu phải là lỗi em hay mắc thật, không có nhiễu để cho đủ số.
 
 ## 9. Máy soát được gì
 

@@ -607,12 +607,14 @@ export function soat(chi = []) {
     const f = doc1(`${mon.thu_muc}/${k.file}`);
     if (!f) return;
     soThi++;
-    truong(k, ['id', 'ten', 'file', 'ki', 'phut', 'nui'], `kiem_tra ${k.id}`); truong(f, ['id', 'ten', 'phut', 'buoi', 'chup', 'phan', 'y', ...(f.bo_de ? ['trang', 'thang', 'bo_de'] : ['bo'])], f.id);
+    // Bài máy chấm hết (cuối năm môn Tiếng Anh) không có phần viết vở nên không có giờ viết, giờ chụp, thang điểm
+    const coVo = !!phanVo(f); truong(k, ['id', 'ten', 'file', 'ki', 'phut', 'nui', 'may_cham_het'], `kiem_tra ${k.id}`); truong(f, ['id', 'ten', 'phut', 'phan', 'y', ...(coVo ? ['buoi', 'chup'] : []), ...(f.bo_de ? ['bo_de', ...(coVo ? ['trang', 'thang'] : [])] : ['bo'])], f.id);
+    if (coVo !== !k.may_cham_het) loi.add(`${f.id}: bài không có phần viết vở, và chỉ bài ấy, phải ghi "may_cham_het": true trong muc-luc.json`);
     if (f.id !== k.id || f.ten !== k.ten || f.phut !== k.phut) loi.add(`${k.id}: mã, tên hoặc số phút trong file khác với muc-luc.json`);
     if (maChang.has(f.id)) loi.add(`${f.id}: mã bài kiểm tra trùng với mã khác`);
     maChang.add(f.id);
-    if ((f.buoi || []).length !== 2 || f.buoi[0] + f.buoi[1] !== f.phut) loi.add(`${f.id}: "buoi" phải là hai số phút cộng lại đúng ${f.phut}`);
-    if (!(f.chup > 0)) loi.add(`${f.id}: thiếu "chup", số phút để chụp trang vở`);
+    if (coVo && ((f.buoi || []).length !== 2 || f.buoi[0] + f.buoi[1] !== f.phut)) loi.add(`${f.id}: "buoi" phải là hai số phút cộng lại đúng ${f.phut}`);
+    if (coVo && !(f.chup > 0)) loi.add(`${f.id}: thiếu "chup", số phút để chụp trang vở`);
     const ma = new Set(), nui = k.nui.map((id) => ml.mach.find((m) => m.id === id));
     if (nui.some((m) => !m)) return loi.add(`${f.id}: "nui" có mã mạch không có trong muc-luc.json`);
     if (!k.ki) loi.add(`${f.id}: thiếu "ki" trong muc-luc.json`);
@@ -677,10 +679,10 @@ export function soat(chi = []) {
     Object.entries(mauDoc).forEach(([s, f]) => { if (!existsSync(nd('am-thanh/' + f))) loi.add(`thiếu file tiếng ${f} của câu mẫu: ${s.slice(0, 60)}`); });
     Object.entries(am).forEach(([s, v]) => { if (!existsSync(nd('am-thanh/' + v.f))) loi.add(`thiếu file tiếng ${v.f} của câu: ${s.slice(0, 60)}`); });
     const ml = doc1(`${mon.thu_muc}/muc-luc.json`);
-    // Từ lạ, cách đọc, tiếng của môn Tiếng Anh. Núi ôn cả năm ("ki": 3): các chặng trước "ki2_tu" học được từ học kì 1, nên chữ ngữ pháp của núi học kì 2 chưa được dùng
+    // Từ lạ, cách đọc, tiếng của môn Tiếng Anh. Núi ôn cả năm ("ki": 3): các chặng trước "ki2_tu" học được từ học kì 1, nên chữ ngữ pháp của núi học kì 2 chưa được dùng. Bài kiểm tra (có "nui") thì em đã học hết các núi trước nó
     const soatChu = (ds, m, truoc) => {
-      const sau = m.ki === 3 ? truoc.filter((x) => x.ki === 2) : [], id = (cac) => cac.flatMap((x) => x.chang.map((c) => c.id)), the = truoc.filter((x) => m.nui || (m.ki === 3 && x.ki)).flatMap((x) => x.chang.map((c) => [x.ki === 2 && m.ki === 3 ? 2 : 1, doc1(`${mon.thu_muc}/${c.file}`)])).filter(([, f]) => f);
-      if (m.ki === 3 && !m.nui && !m.chang.some((c) => c.id === m.ki2_tu)) loi.add(`mạch ${m.id}: "ki": 3 thì phải ghi "ki2_tu", mã chặng đầu tiên cần kiến thức học kì 2`);
+      const onNam = m.ki === 3 && !m.nui, sau = onNam ? truoc.filter((x) => x.ki === 2) : [], id = (cac) => cac.flatMap((x) => x.chang.map((c) => c.id)), the = truoc.filter((x) => m.nui || (m.ki === 3 && x.ki)).flatMap((x) => x.chang.map((c) => [x.ki === 2 && onNam ? 2 : 1, doc1(`${mon.thu_muc}/${c.file}`)])).filter(([, f]) => f);
+      if (onNam && !m.chang.some((c) => c.id === m.ki2_tu)) loi.add(`mạch ${m.id}: "ki": 3 thì phải ghi "ki2_tu", mã chặng đầu tiên cần kiến thức học kì 2`);
       Object.entries(soatAnh(ds.filter(Boolean), mauDoc, { loi, xem, nhac }, id(truoc.filter((x) => !sau.includes(x))), { the: the.filter(([k]) => k === 1).map(([, f]) => f), tu: m.ki2_tu, themBai: id(sau), themThe: the.filter(([k]) => k === 2).map(([, f]) => f) })).forEach(([k, v]) => { tieng.thieu[k] = (tieng.thieu[k] || 0) + v; });
     };
     for (const m of (ml && ml.mach) || []) { const oDung = [0, 0, 0], khen = {}; if (!m.id || !m.ten || !m.dich) loi.add(`muc-luc.json: mạch "${m.id || m.ten}" phải có đủ id, ten, dich`); const bai = {}; for (const c of m.chang) {

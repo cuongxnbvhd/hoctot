@@ -53,7 +53,7 @@ export function soatNhom(y, o, { loi, nhac }, id) {
     if (y.cau.slice(vt, vt + ds.length).some((q) => q.nhom !== g)) bao(`${p}: các câu phải đứng liền nhau`);
     if (vt < truoc) bao(`${p}: thứ tự trong "nhom" phải như thứ tự câu`); truoc = vt;
     if (new Set(ban.map((b) => b.length)).size > 1) { bao(`${p}: câu nào cũng phải cùng số câu thay`); continue; }
-    if (new Set(ds.map((q) => (q.dang === 'chon' ? q.nhieu.length : q.dang))).size > 1 || ds.some((q) => q.dang !== 'chon' && q.dang !== 'go-chu')) bao(`${p}: cả bài một kiểu câu, chọn đáp án hoặc gõ chữ`);
+    if (new Set(ds.map((q) => (q.dang === 'chon' ? q.nhieu.length : q.dang))).size > 1 || ds.some((q) => q.dang !== 'chon' && q.dang !== 'go-chu')) { bao(`${p}: cả bài một kiểu câu, chọn đáp án hoặc gõ chữ`); continue; }
     if (ds[0].dang === 'chon' && ds[0].nhieu.length > 1 && new Set(ds.map((q) => taoCau(q, 0, `${id}/${q.id}`).cho % (q.nhieu.length + 1))).size < 2) bao(`${p}: đáp án đúng của cả bài rơi vào cùng một ô, đặt lại mã câu`);
     ban[0].forEach((_, v) => {
       const cau = ban.map((b) => b[v]), loiNghe = cau[0].nghe || '', so = (loiNghe.replace(/^[AB]: /gm, '').match(/[A-Za-z']+/g) || []).length, q = `${p}${v ? ` bản ${v + 1}` : ''}`;

@@ -2,12 +2,13 @@
 // Môn Văn: câu nào cũng về một bài đọc, bài nằm bên trái cả lúc trả lời lẫn lúc viết vở; buổi sau viết tiếp về đúng bài ấy.
 // Môn Tiếng Anh: câu nào có bài đọc riêng thì bài ấy nằm bên trái; một bài nghe và bốn câu của nó nằm chung một màn (bai-nghe.js), nghe nhiều nhất hai lần.
 //   Cách làm:  mach: cả bài một mạch, hết giờ tự nộp, thêm mấy phút chụp trang vở.   hai: buổi đầu phần máy chấm.   vo: buổi sau phần tự luận.   lai: thi lại phần máy chấm
+//   Bài không có phần viết vở thì chỉ có một cách: làm một mạch, hết giờ tự nộp
 // Đang làm tới đâu lưu tới đó, tắt app thì đồng hồ vẫn chạy. Phần tính toán ở de-kiem-tra.js, tấm mở đầu và bảng điểm ở tam-kt.js.
 import { h, chu, hinh, hinhMau, hopHoi } from '../dom.js';
 import { saoLa } from '../nhan-vat.js';
 import { boKtDo, dangXem, gomLuu, homNay, kho, ktDo, luuKtDo, ngayISO } from '../kho.js';
 import { chuDiem, chuaQua, cuaKt, kiemTra, moKt, nguonKt, nuiCuaKt, taiChang, timCau, tinhTrang } from '../hoc-lieu.js';
-import { SAP_HET, chonTuLuan, chuGio, conLai, diemCau, diemMay, diemToiDa, gopTuLuan, hetLuc, hoaDau, loiKt, phanMay, raDe, soYDung, trangThai, baiCuaBo } from '../de-kiem-tra.js';
+import { SAP_HET, chonTuLuan, chuGio, conLai, diemCau, diemMay, diemToiDa, gopTuLuan, hetLuc, hoaDau, loiKt, phanMay, phanVo, raDe, soYDung, trangThai, baiCuaBo } from '../de-kiem-tra.js';
 import { HET_CHO, anhTrongMay, catTrang, luotCat, maTrongMay, nop as nopVo, xoaAnh } from '../bai-viet.js';
 import { demGio, ghiCau, lanGap } from '../lich-on.js';
 import { MET, danTron, deBai, lopCau, napTieng } from './luot-hoc.js';
@@ -21,7 +22,7 @@ import DANG from '../dang-cau/index.js';
 
 const cacBai = (ten) => (ten.length > 3 ? `là bài mấy, từ ${ten[0]} đến ${ten[ten.length - 1]}` : ten.join(', '));      // nhiều bài thì chỉ kể bài đầu, bài cuối
 const PHUT = 60000, CHU_SO = { 2: 'hai', 3: 'ba', 4: 'bốn', 6: 'sáu', 8: 'tám' };
-const CACH = { hai: (f) => ({ may: true, phut: f.buoi[0] }), vo: (f) => ({ vo: true, phut: f.buoi[1] }), mach: (f) => ({ may: true, vo: true, phut: f.phut, tuNop: true }), lai: (f) => ({ may: true, phut: f.buoi[0] }) };
+const CACH = { hai: (f) => ({ may: true, phut: f.buoi[0] }), vo: (f) => ({ vo: true, phut: f.buoi[1] }), mach: (f) => ({ may: true, vo: !!phanVo(f), phut: f.phut, tuNop: true }), lai: (f) => ({ may: true, phut: f.buoi[0] }) };
 
 // Bài đã quá giờ mà app đang tắt: mở app ra là phải nộp ngay.
 // Còn trong mấy phút chụp trang vở thì cũng vào thẳng màn chụp, vì iPad hay tắt app lúc mở máy ảnh
@@ -54,7 +55,7 @@ export async function manKt(goc, id, cach, con = () => true) {
   if (!con()) return null;
   if (cu && f.bo_de && !f.bo_de[cu.bo]) { boKtDo(id); cu = null; }      // bộ đề không còn thì bỏ bài dở, đừng để em kẹt ở màn báo lỗi
   if (!cu && !CACH[cach]) { veNha(); return null; }
-  const b = cu || await raMoi(k, f, cach), anh = await Promise.all(b.anh.map(async (a) => ({ k: a, s: (await anhTrongMay(a)) || '' })));      // trang nào chưa mở được thì vẫn giữ mã, đừng bỏ khỏi bài
+  const b = cu || await raMoi(k, f, phanVo(f) ? cach : 'mach'), anh = await Promise.all(b.anh.map(async (a) => ({ k: a, s: (await anhTrongMay(a)) || '' })));      // trang nào chưa mở được thì vẫn giữ mã, đừng bỏ khỏi bài
   if (!con()) return null;
   history.replaceState(null, '', `#/hoc/kt/${id}`);      // tải lại trang thì làm tiếp, không ra đề mới
   const { hang } = b, TRANG = f.trang || 6, loiMon = loiKt(k), bai = f.bo_de ? baiCuaBo(f, b.bo) : null, vo = b.vo ? gopTuLuan(f, b.tl) : null, tuoi = () => (b.vo ? b.them : 0);

@@ -141,7 +141,7 @@ node cong-cu/thu/bi.mjs pt1                 cháu bí: xem gợi ý vẫn sai, �
 node cong-cu/thu/thi.mjs                    chỉ thử bài thi: ra đề, làm, nộp, chấm, thi lại, biển trên bản đồ; hai phút, thêm mã như thi-pt thì chỉ thử bài ấy
 node cong-cu/thu/kiem-tra-hk.mjs             chỉ thử bài kiểm tra học kì: hai buổi, một mạch, hết giờ, tắt giữa chừng, thi lại, mở sớm, bố mẹ chấm, cộng điểm; một phút
 node cong-cu/thu/kiem-tra-van.mjs [tinh|lam|nha|tran] [kt-van-hk1]   chỉ thử bài kiểm tra môn Văn: đề theo bộ, bài đọc bên trái, bố mẹ chấm, thi lại, chữ có tràn không; bốn phần chừng năm phút, chạy song song được
-node cong-cu/thu/kiem-tra-anh.mjs [tinh|lam|nha|tran] [kt-anh-hk1]   chỉ thử bài kiểm tra môn Tiếng Anh: đề theo bộ, hai lượt nghe, gõ cả câu, bố mẹ chấm, chữ có tràn không; chạy song song được
+node cong-cu/thu/kiem-tra-anh.mjs [tinh|lam|nha|tran|ngoai] [kt-anh-hk1]   chỉ thử bài kiểm tra môn Tiếng Anh: đề theo bộ, hai lượt nghe, gõ cả câu, bố mẹ chấm, hết giờ tự nộp, chữ có tràn không; ngoai là tấm mở đầu, tấm thi lại, màn điểm, trang Phụ huynh ở ba cỡ màn; chạy song song được
 node cong-cu/thu/viet.mjs [chinh|dai|toan|van9|tho|tran]  chỉ thử phần viết vở: viết, chụp ảnh giả, nộp, chấm, viết lại; dai là bài nhiều đoạn, toan là bài giải Toán, van9 là bài chấm điểm của Văn 9, tho là bài thơ em tự làm, tran là chữ có tràn không; hai phút
 node cong-cu/thu/sach.mjs                   chỉ thử trang sách của nhà mình và lời mời đọc, bằng kho giả và PDF giả; nửa phút
 node cong-cu/thu/nhieu-phan.mjs             chỉ thử bài đọc dài chia nhiều phần, ba cỡ màn (đã nằm trong chay.mjs --app)

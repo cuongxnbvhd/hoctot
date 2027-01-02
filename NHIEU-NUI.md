@@ -101,6 +101,21 @@ Trong lúc đợi tiếng, phiên điều hành gộp nháp, in đề cho một 
 
 Cuối đợt, mười một lệnh `kiem-tra.js` chạy cùng lúc ngoài hàng đợi làm máy cạn RAM, bộ thử báo "không tới nhịp" oan. Lệnh ấy cũng nặng (mỗi cái chừng 350 MB): ghi nhiều mã chặng vào một lệnh, đừng mở mỗi chặng một lệnh.
 
+**Đợt 3 môn Tiếng Anh 9** (02/01/2027), phiên điều hành làm việc app trước, rồi hai núi và bài kiểm tra học kì 1 cùng lúc:
+
+| Phần | Giờ làm | Rà | Tìm ra |
+|---|---|---|---|
+| Việc app, năm việc | 4:25 đến 5:47 | một Opus khác rà mã | 5 lỗi nặng, 3 lỗi vừa, sửa hết trước khi mở phiên soạn |
+| Núi 5, tám chặng | 5:52 đến 9:03 (soạn xong 6:53, rà xong 7:35, đủ tiếng 7:55) | bảy vòng trước khi gộp, hai vòng sau khi làm thử; 435 bản câu | chừng 290 mục, không đáp án nào sai; hay nhất là câu này lộ câu kia và cách viết đúng máy chưa nhận |
+| Núi 6, tám chặng | 5:52 đến 9:08 (soạn xong 7:23, đủ tiếng 8:56) | bảy vòng, 429 bản câu, chấm thử thang ba lượt | chừng 200 mục; used to chưa dạy nằm ở bốn chặng, qua ba vòng rà không ai thấy |
+| Kiểm tra học kì 1, ba bộ đề | 5:52 đến 8:23 (xong bản đầu 7:23) | sáu vòng, 216 câu, chấm thử thang ba lượt | chừng 150 mục, lệch đáp án 0 |
+
+Người làm thử như học sinh tới sau các vòng rà mà vẫn ra 46 góp ý, trong đó ba chỗ nặng: bài nghe đọc 190 chữ một phút (em yếu không kịp), used to hỏi trước khi dạy, và ba câu trong một đề cùng hỏi một điều. Vì thế:
+- Cho người làm thử vào **ngay khi phiên soạn báo xong vòng hai**, trước khi tạo tiếng và chạy bộ thử: hai phiên phải đọc lại tiếng, thử lại từ đầu.
+- Trong lúc đợi, phiên điều hành gộp nháp ở một worktree tạm (bỏ mp3) để thử lệnh gộp, xem tấm Chọn núi.
+- Đổi `tao-giong.py` hay công cụ chung giữa đợt thì nhắn mọi phiên cùng lúc, và sau khi họ gộp `main` phải so sổ tiếng: hai phiên đều rơi mất sáu bài nghe của bài kiểm tra vì chuyện này, `dong-goi.js` mới lộ ra.
+- `chua-giai.mjs` chỉ nói câu ấy có nằm trong đề đã giao, không nói người rà đã giải: so thêm với danh sách câu đổi của từng vòng.
+
 ## 2. Việc của phiên điều hành
 
 **Trước khi mở.** `git status` sạch, đợt trước đã nằm trong `main`. Tra giờ, tra hạn mức. Ghi sổ điều hành ra thư mục nháp ngay từ đầu (nhánh, mã phiên, mã commit gốc, giờ), vì phiên dài sẽ bị tóm tắt giữa chừng.
